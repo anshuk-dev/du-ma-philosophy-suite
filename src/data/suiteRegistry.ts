@@ -65,6 +65,10 @@ const SUITE_LOADERS: Record<string, SuiteLoader> = {
   sem3_dse_37: () => import('./suites/sem3_dse_37'),
   sem3_dse_38: () => import('./suites/sem3_dse_38'),
   sem3_dse_39: () => import('./suites/sem3_dse_39'),
+  sem3_dse_40: () => import('./suites/sem3_dse_40'),
+  sem3_dse_41: () => import('./suites/sem3_dse_41'),
+  sem3_dse_42: () => import('./suites/sem3_dse_42'),
+  sem3_dse_43: () => import('./suites/sem3_dse_43'),
   sem4_dsc_9: () => import('./suites/sem4_dsc_9'),
   sem4_dsc_10: () => import('./suites/sem4_dsc_10'),
 };
