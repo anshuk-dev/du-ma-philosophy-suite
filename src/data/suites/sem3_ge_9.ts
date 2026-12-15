@@ -1,0 +1,1881 @@
+import type { CourseStudySuite } from '../../types/duSuite';
+
+const suite: CourseStudySuite = {
+  courseId: 'sem3_ge_9',
+  code: 'GE 9',
+  semester: 3,
+  title: 'Applied Ethics',
+  guideWords: 'METHODOLOGY — CORPORATE VALUES — CLIMATE JUSTICE — INDIC TOLERATION',
+  orientation: {
+    whatIsIt:
+      '**Applied Ethics (`DU GE 9 / CBCS PHIL 225`)** investigates how moral philosophy confronts concrete crises across four interlocking domains: the **epistemic methodology of applied ethics itself** (`Beauchamp`, `Gert`), **corporate purpose and organizational integrity** (`Duska`, `Bishop`), **climate disruption and ecological consciousness** (`Jamieson`, `Lal`), and **pluralistic human rights, equality, and political toleration** (`Peetush`, `Boxill & Boxill`, `Majumdar`). Rather than treating applied ethics as a passive checklist or an abstract appendage to pure theory, GE 9 asks how moral judgment actually operates when principles collide, markets distort values, global emissions scatter causation across generations, and culturally diverse democracies seek deeper foundations for mutual respect than fragile political truces.',
+    whyItMatters:
+      'Modern citizens inhabit institutions—corporations, carbon-intensive economies, and pluralistic constitutional states—whose routine operations generate moral hazards far outstripping face-to-face folk morality. GE 9 trains you to cut through four seductive cultural myths: *(1)* that applied ethics is merely a mechanical “top-down” deduction from Kant or Mill (`Beauchamp 2003; Gert 1984`); *(2)* that business ethics is either an oxymoron or a profitable marketing ploy (`Duska 2000; Bishop 2013`); *(3)* that global warming is purely a technical engineering or cost-benefit puzzle (`Jamieson 1993; Lal 2015`); and *(4)* that human rights and political toleration are exclusively Western liberal inventions alien to South Asian thought (`Peetush 2015`).',
+    unitArc:
+      '**Unit 1 (*Nature of Applied Ethics*)** builds the methodological engine: **Tom L. Beauchamp (2003)** dismantles naive deductivism in favor of **specification, balancing, and reflective equilibrium**, while **Bernard Gert (1984)** roots practical judgment in **common morality**—a public system of moral rules and ideals rather than a mechanical algorithm. **Unit 2 (*Business Ethics*)** applies this rigor to commerce: **Ronald F. Duska (2000)** distinguishes the **social purpose of business** from pure profit-egoism and shallow “ethics pays” instrumentalism, while **William H. Bishop (2013)** shows how 21st-century organizations embed integrity into culture, leadership, and governance. **Unit 3 (*Environment and Climate Ethics*)** scales up to planetary survival: **Dale Jamieson (1993)** demonstrates why climate change breaks classical individual-harm paradigms and calls for new global values, while **Vinay Lal (2015)** draws on Hindu *bhūmi*, *ṛta*, *prakṛti*, and Gandhian restraint while warning against both techno-fixes and nationalist complacency. **Unit 4 (*Creating Equality, Building Toleration*)** turns to social coexistence: **Ashwani Peetush (2015)** grounds human rights and toleration in Jaina *anekāntavāda*, Upaniṣadic interconnectedness, and Sikh *mirī-pīrī*, linked with **Boxill & Boxill (2003)** on affirmative action and **M. Majumdar (2010)** on *sādhāraṇa dharma* versus *svadharma*.',
+    progressionLadder: [
+      {
+        tier: 'Basic',
+        focus: 'Core Concepts, Methodological Models & Foundational Contrasts',
+        competency:
+          'Distinguish **top-down deductivism** from **bottom-up casuistry** (`Beauchamp 2003`), **moral rules** from **moral ideals** (`Gert 1984`), business’s **social purpose** from profit (`Duska 2000`), classical **localized harm** from **climate harm** (`Jamieson 1993`), and Western **modus vivendi** from Indic **multiplicity** (`Peetush 2015`).',
+        diagnosticCheck:
+          'Can you explain why **Beauchamp (2003)** calls naive top-down application the “engineering model,” and why **Duska (2000)** insists profit is a means/scorecard rather than business’s ultimate *telos*?',
+      },
+      {
+        tier: 'Intermediate',
+        focus: 'Textual Arguments & Cross-Cultural Mechanisms',
+        competency:
+          'Reconstruct **specification and balancing** (`Beauchamp 2003`), **Gert’s** public-advocacy criterion for rule violations, **Bishop’s (2013)** cultural-integrity diagnosis, **Lal’s (2015)** critique of technocratic greenwashing, and **Peetush’s (2015)** synthesis of *anekāntavāda*, Advaitic unity, and *mirī-pīrī*.',
+        diagnosticCheck:
+          'Can you trace why **Duska (2000)** criticizes *both* Milton Friedman’s pure-profit egoism *and* the naive slogan “good ethics is good business”?',
+      },
+      {
+        tier: 'Advanced',
+        focus: 'Dialectical Polemics, Objections & Suggested-Reading Bridges',
+        competency:
+          'Evaluate **reflective equilibrium** against pure casuistry (`Beauchamp`), **Rajendra Prasad (2010)** and **Shashi Motilal (2015)** on theory-practice integration, **Jamieson (1993)** vs. economic cost-benefit reductionism (`Shiva 2009`), **Lal’s** warning against Hindu right-wing eco-triumphalism, and **Boxill & Boxill (2003)** on backward- vs. forward-looking affirmative action.',
+        diagnosticCheck:
+          'Can you explain why **Jamieson (1993)** argues that global warming defeats standard cost-benefit analysis, and how **Boxill & Boxill (2003)** pair compensatory and forward-looking arguments for affirmative action?',
+      },
+      {
+        tier: 'Expert',
+        focus: 'Conceptual Edge Cases, Indic Nuances & Exam Trap Shields',
+        competency:
+          'Master subtle distinctions: **specification vs. arbitrary ad hoc exception** (`Beauchamp`); **moral rules vs. ideals** in Gert’s impartial rationality test; **constitutive vs. instrumental business values** (`Duska`); **Gandhian *aparigraha* vs. romanticized eco-nationalism** (`Lal`); and ***sādhāraṇa dharma* overriding *svadharma*** (`Majumdar 2010`) alongside **Peetush’s** non-relativistic *anekāntavāda*.',
+        diagnosticCheck:
+          'Can you show why **Peetush (2015)** insists Jaina ***anekāntavāda*** supports principled human rights and critical toleration *without* collapsing into “anything-goes” moral relativism?',
+      },
+    ],
+  },
+
+  unitsContent: [
+    // =========================================================================
+    // UNIT 1: NATURE OF APPLIED ETHICS
+    // =========================================================================
+    {
+      unitNumber: 1,
+      unitTitle: 'Nature of Applied Ethics',
+      whatThisUnitCovers:
+        'Examines what makes ethics genuinely “applied” and how theoretical principles interact with concrete practical judgment through **Tom L. Beauchamp (2003)** (*“The Nature of Applied Ethics”*, in *A Companion to Applied Ethics*, pp. 1–16) and **Bernard Gert (1984)** (*“Moral Theory and Applied Ethics”*, *The Monist* 67(4): 532–548), enriched by **James Rachels (2012)**, **Rajendra Prasad (2010)**, and **Shashi Motilal (2015a)**. Covers top-down deductivism, bottom-up casuistry, specification and balancing, reflective equilibrium, and common morality as a public system of rules and ideals.',
+      concepts: [
+        {
+          id: 'u1_c1',
+          name: 'Top-Down Deductivism vs. Bottom-Up Casuistry and Reflective Equilibrium (Beauchamp 2003)',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In *“The Nature of Applied Ethics”* (`2003, pp. 1–16`), **Tom L. Beauchamp** defines **applied ethics** as the philosophical investigation of specific moral issues in private and public life—such as clinical medicine, business, environment, and social justice—requiring judgment rather than passive rule-recitation. He maps three competing methodological paradigms: **top-down models (deductivism)**, **bottom-up models (inductivism/casuistry)**, and **coherentist reflective equilibrium** combining both.',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine a judge deciding a novel privacy dispute involving AI medical records. Under a naive **top-down “engineering model,”** ethics would work like punching numbers into a calculator: `Supreme Principle (Kant/Mill) + Empirical Fact = Automatic Verdict`. In reality, general principles clash and underdetermine new technologies. Conversely, a pure **bottom-up casuist** works like common-law precedent—comparing new cases solely to clear paradigm cases—yet risks locking in inherited cultural prejudices unless checked by wider principles. **Reflective equilibrium** corrects both extremes through two-way mutual adjustment.',
+          layer3_deepMechanism:
+            'Beauchamp (`2003, pp. 1–16`) diagnoses the methodological structure of applied ethics across three models:\n**(1) Top-Down Models (`Deductivism / Covering-Law Model`):** Treat general moral theories (utilitarianism, Kantianism) or mid-level rules as authoritative premises from which concrete verdicts are logically deduced (`Rule + Minor Factual Premise ⊢ Verdict`). *Failure mode:* General rules are too abstract to settle conflict without interpretation, and different foundational theories (e.g., act-utility vs. deontology) frequently generate rival verdicts.\n**(2) Bottom-Up Models (`Casuistry, Virtue & Particularism`):** Begin from concrete cases, paradigm moral exemplars, historical analogies, and lived social practices, reasoning upward to provisional maxims rather than downward from universal axioms. *Strength:* Captures rich contextual nuance (`e.g., clinical bedside judgment`). *Failure mode:* Without higher-level critical principles, paradigm analogies can blindly reproduce patriarchal, caste, or exploitative customs.\n**(3) Coherentism (`Wide Reflective Equilibrium`):** Inspired by John Rawls and Norman Daniels, Beauchamp defends **bidirectional revision**—testing considered judgments about particular cases against general principles and background theories, modifying *either* side whenever incoherence appears until a stable, publicly defensible equilibrium emerges.',
+          layer4_dialecticalObjections:
+            'Committed **principlists** warn that bottom-up casuistry degenerates into unprincipled intuitionism or conservative precedent-worship, while **anti-theory particularists** object that grand ethical theories distort messy human contexts. Beauchamp replies that **pure top-down deductivism** is a myth even inside physics (rules never apply themselves without practical judgment), while **pure bottom-up casuistry** already smuggles implicit universal norms whenever it judges two cases “relevantly similar.” Only **two-way reflective equilibrium** honors both conceptual rigor and lived particularity—a view echoed in **Shashi Motilal’s (2015a)** argument against opposing ethical theory to moral practice.',
+          layer5_expertFrontierAndTrap:
+            '**Exam Precision Trap (`Beauchamp 2003`):** Never define “applied ethics” as *merely applying one pre-selected theory (like utilitarianism) to cases*! Beauchamp explicitly argues the very word “applied” is misleading if read as **simple deduction**; authentic applied ethics routinely *modifies, refines, and generates* theoretical insight from hard practical cases.',
+          primarySource: 'Tom L. Beauchamp (2003), “The Nature of Applied Ethics,” A Companion to Applied Ethics, pp. 1–16',
+          recallAnchor: '**Beauchamp (2003):** Rejects naive **top-down deductivism** and uncritical **bottom-up casuistry** in favor of two-way **Reflective Equilibrium**.',
+        },
+        {
+          id: 'u1_c2',
+          name: 'Specification and Balancing as Tools of Practical Judgment (Beauchamp 2003)',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'To bridge abstract moral principles and concrete dilemmas without arbitrary intuitionism, **Beauchamp (2003)** (drawing on Henry Richardson) highlights two disciplined operations: **specification**—narrowing the indeterminate scope of a general norm by adding explicit contextual conditions (*who, what, where, when, why, by what means*)—and **balancing**—determining which *prima facie* norm carries greater moral weight in a specific conflict.',
+          layer2_whyItMattersAndAnalogy:
+            'Consider the rule *“Respect patient confidentiality”* versus *“Protect third parties from grave preventable harm.”* As bare slogans, they collide head-on when an HIV-positive or dangerously violent patient refuses to warn an endangered partner. **Specification** refuses to throw away either rule; instead it refines confidentiality into a more determinate norm: *“Maintain patient confidentiality unless credible, imminent, lethal harm threatens an identifiable person who cannot otherwise be warned.”* Where even specified norms collide in unique emergencies, **balancing** weighs their relative stringency under public justification constraints.',
+          layer3_deepMechanism:
+            'Beauchamp (`2003, pp. 1–16`) distinguishes how specification and balancing operate together:\n**(1) Why General Norms Need Specification:** Universal norms (e.g., *do not kill*, *tell the truth*, *do not cause harm*) are necessarily open-textured and *prima facie* (binding unless overridden). **Deduction** cannot operate until vague terms are specified for real institutional contexts.\n**(2) How Specification Works:** Rather than discarding a rule, an ethicist adds **explicit qualifying clauses** that preserve coherence with the broader web of moral norms (`e.g., specifying “do not deceive” in placebo clinical trials or emergency rescue contexts`). Good specifications are *non-arbitrary*: they must expand coherence across accepted norms and remain generalizable beyond a single partisan convenience.\n**(3) How Balancing Works (`Non-Arbitrary Constraints`):** Unlike bare gut-feeling (“I just feel privacy outweighs safety”), principled balancing requires: *(i)* showing genuine necessity (no non-infringing alternative exists); *(ii)* choosing the **least-infringing** option; *(iii)* minimizing the adverse effects of overriding the displaced norm; and *(iv)* providing transparent reasons capable of surviving impartial scrutiny.\n**(4) Theory–Practice Feedback:** Every successful specification enriches moral theory itself, turning applied ethics into a creative laboratory rather than a passive downstream consumer.',
+          layer4_dialecticalObjections:
+            'Critics charge that **specification** risks degenerating into **gerrymandering**—inventing self-serving exceptions (*“never lie—except when lying increases my quarterly corporate bonus”*). Similarly, **balancing** faces the charge of subjective intuitionism (“how many ounces of justice outweigh mercy?”). Beauchamp answers via **coherentist constraints**: ad hoc loopholes fail **universalizability**, **impartiality**, and **wide reflective equilibrium** with **common morality**, exposing self-serving excuses cleanly.',
+          layer5_expertFrontierAndTrap:
+            '**Exam Distinction Trap:** Do NOT treat **specification** and **balancing** as synonyms! **Specification** narrows the *content and scope* of a rule so conflicts diminish systematically across recurring classes of cases; **balancing** adjudicates the *relative weight* of competing *prima facie* obligations in a concrete clash where residual tension (**moral remainder**) often persists.',
+          primarySource: 'Tom L. Beauchamp (2003), “The Nature of Applied Ethics,” pp. 1–16',
+          recallAnchor: '**Specification** = refines a norm’s scope/conditions coherently; **Balancing** = weighs competing *prima facie* norms under strict least-infringement constraints.',
+        },
+        {
+          id: 'u1_c3',
+          name: 'Common Morality as a Public System: Rules vs. Ideals (Gert 1984; Prasad 2010)',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'In *“Moral Theory and Applied Ethics”* (`The Monist, 1984, pp. 532–548`), **Bernard Gert** argues that applied ethicists routinely misunderstand what a moral theory can do. Morality is not a secret mathematical formula for discovering esoteric truths; it is a **public system of universal rules and ideals** (*common morality*) already understood by rational persons, and moral theory’s true task is to clarify that system’s structure and **justified exceptions**.',
+          layer2_whyItMattersAndAnalogy:
+            'Think of traffic law versus civil engineering. A moral philosopher is not an oracle inventing brand-new duties out of thin air (*“surprise! honesty is actually evil!”*); rather, she maps the implicit **common morality** that every rational person wants *everyone else* to follow toward them. When a surgeon cuts open a consenting patient’s chest—technically “causing pain and disability”—we do not abandon the moral rule *“Do not cause pain”*; we examine whether an **impartial rational person could publicly advocate** allowing that exception for everyone in relevantly similar circumstances.',
+          layer3_deepMechanism:
+            'Gert (`1984, pp. 532–548`) constructs a rigorous public-system architecture for applied ethics:\n**(1) Morality as a Public System:** To bind all rational agents, moral rules must be **knowable by everyone** (`publicity`) and **irrational for no one to follow** without good reason—excluding arcane calculus or private esoteric principles.\n**(2) Moral Rules vs. Moral Ideals (Crucial Asymmetry):**\n  - **Moral Rules** prohibit causing harms (*do not kill, do not cause pain, do not disable, do not deprive of freedom, do not deprive of pleasure, do not deceive, keep promises, do not cheat, obey the law, do your duty*). Violating a moral rule without adequate justification merits **punishment/blame**.\n  - **Moral Ideals** encourage *preventing or relieving* harm and promoting well-being (*e.g., charitable giving, heroic rescue*). Failing to follow a moral ideal is *not* automatically punishable unless coupled with a specific duty, though ideals can occasionally justify breaking a lesser moral rule.\n**(3) Justifying Violations (`The Impartial Public-Advocacy Test`):** An exception to a moral rule is justified **only if** a rational impartial person could **publicly advocate** that *anyone* facing the same morally relevant features (`what harm is prevented, what harm is caused, consent, emergency, etc.`) be permitted to act similarly.\n**(4) Bridges to Indian Context (`Prasad 2010; Motilal 2015a`):** **Rajendra Prasad (2010)** enriches this model by analyzing *modes, motives, and levels of moral commitment* (distinguishing half-hearted social conformity from authentic internal commitment), while **Shashi Motilal (2015a)** insists ethical theory and moral practice cannot be cleanly severed because practical dilemmas test and refine theoretical adequacy.',
+          layer4_dialecticalObjections:
+            'Act-utilitarians object that Gert’s sharp divide between **rules (not harming)** and **ideals (helping)** understates our positive duty to rescue distant strangers (as Peter Singer famously challenges) and leaves unclear how much harm-prevention justifies breaking a promise. Gert counters that flattening ideals into mandatory rules makes *every* ordinary moment a punishable crime (turning morality tyrannical and unworkable as a public system), whereas his **two-step justification** still permits breaking minor rules to prevent catastrophic harms whenever impartiality and publicity endorse it.',
+          layer5_expertFrontierAndTrap:
+            '**Exam Precision Trap (`Gert 1984`):** Never claim Gert makes moral rules **absolute without exceptions**! Unlike rigid absolutism, Gert explicitly builds **justified rule violations** into common morality—*provided* the agent identifies all morally relevant features and passes the **public-advocacy test** (could this exception be openly endorsed as universal public policy, not secret convenience?).',
+          primarySource: 'Bernard Gert (1984), “Moral Theory and Applied Ethics,” The Monist 67(4): 532–548; Prasad (2010); Motilal (2015a)',
+          recallAnchor: '**Gert (1984):** **Common Morality** = Public System of **Moral Rules** (don’t harm; punishable) vs. **Moral Ideals** (prevent/relieve harm); exceptions require **impartial public advocacy**.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u1_a1',
+          title: 'Beauchamp’s Critique of Pure Deductivism and Defense of Reflective Equilibrium',
+          proponent: 'Tom L. Beauchamp',
+          sourceWork: '“The Nature of Applied Ethics,” A Companion to Applied Ethics (2003), pp. 1–16',
+          premises: [
+            'P1 (Indeterminacy of Abstract Theory): High-level ethical theories (e.g., Kantianism, utilitarianism) and general principles are too abstract and open-textured to yield unambiguous verdicts across complex empirical contexts by deductive logic alone.',
+            'P2 (Blindness of Pure Casuistry): Purely bottom-up case reasoning without critical general principles lacks an independent standard to detect entrenched cultural bias or inconsistent precedent.',
+            'P3 (Dialectical Feedback): Concrete applied dilemmas routinely force ethicists to refine, specify, and rebalance theoretical norms to achieve wider coherence.',
+          ],
+          bridgeRule:
+            'An adequate methodology for applied ethics must neither assume deductive self-sufficiency from above nor surrender critical normativity to unexamined precedent from below.',
+          conclusion:
+            'Therefore, applied ethics is not mechanical top-down rule-application (“the engineering model”), but an interactive process of **specification, balancing, and wide reflective equilibrium** between principles and concrete cases.',
+          classicObjection:
+            'Strict foundationalists argue that unless a single supreme principle justifies everything from the top down, reflective equilibrium becomes circular—merely systematizing whatever prejudices we already hold.',
+          counterReply:
+            'Beauchamp replies that **wide reflective equilibrium** does not merely tidy up raw intuitions; it subjects initial judgments to rigorous testing against competing background theories, empirical facts, and **common morality** constraints, forcing substantive revisions rather than circular self-affirmation.',
+        },
+        {
+          id: 'u1_a2',
+          title: 'Gert’s Public-System Argument Separating Moral Rules from Moral Ideals',
+          proponent: 'Bernard Gert',
+          sourceWork: '“Moral Theory and Applied Ethics,” The Monist 67(4) (1984), pp. 532–548',
+          premises: [
+            'P1 (Publicity & Practicality Constraint): To govern every rational moral agent reliably, morality must operate as an intelligible public system—not a covert or hyper-complex calculus accessible only to elite philosophers.',
+            'P2 (Asymmetry of Harm vs. Benefit): Everyone can continuously obey prohibitions against inflicting harm (moral rules like not killing, deceiving, or stealing), whereas nobody can continuously maximize every conceivable good for every stranger.',
+            'P3 (Impartial Public Advocacy): When a rule violation is contemplated, legitimacy depends on whether an impartial rational person could publicly advocate permitting anyone to break that rule under identical morally relevant features.',
+          ],
+          bridgeRule:
+            'A public normative system must distinguish universally enforceable baseline prohibitions from aspirational ideals while anchoring exceptions in open impartiality.',
+          conclusion:
+            'Therefore, moral theory aids applied ethics not by replacing **common morality** with a mechanical algorithm, but by clarifying the distinction between **moral rules** and **moral ideals** and disciplining exceptions through **impartial public advocacy**.',
+          classicObjection:
+            'Utilitarians object that common morality’s rule/ideal divide shields affluent apathy toward preventable suffering and fails when rapid technological shifts outpace traditional public intuition.',
+          counterReply:
+            'Gert maintains that moral ideals *do* authorize breaking lesser rules to prevent severe suffering (e.g., breaking a dinner promise to aid an injured stranger), while refusing to collapse all benevolence into punishable crime—preserving moral sanity alongside critical reform.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Deductivism (Top-Down Model)',
+          tradition: 'Applied Ethics Methodology (Beauchamp 2003)',
+          literalMeaning: 'Reasoning downward from general premises to particular conclusions.',
+          technicalMeaning:
+            'The view that applied ethics consists in deducing specific moral judgments by subsuming factual cases under universal ethical theories or general rules (`Theory + Facts ⊢ Verdict`).',
+          contrastTerm: 'Casuistry / Inductivism (Bottom-Up Model)',
+          sourceAnchor: 'Beauchamp (2003), pp. 1–16',
+        },
+        {
+          term: 'Casuistry',
+          tradition: 'Case-Based Ethics (Beauchamp 2003)',
+          literalMeaning: 'From Latin *casus* (“case” or “occurrence”).',
+          technicalMeaning:
+            'A bottom-up method that resolves hard moral problems by comparing them closely to clear paradigm cases and tracing analogies, maxims, and contextual circumstances rather than applying abstract axioms.',
+          contrastTerm: 'Principlism / Top-Down Deductivism',
+          sourceAnchor: 'Beauchamp (2003), pp. 1–16',
+        },
+        {
+          term: 'Specification & Balancing',
+          tradition: 'Coherentist Applied Ethics (Beauchamp 2003)',
+          literalMeaning: 'Adding determinate conditions vs. weighing comparative stringency.',
+          technicalMeaning:
+            'Specification narrows a general norm’s scope with explicit contextual clauses to eliminate conflict; balancing weighs competing *prima facie* principles in concrete clashes under least-infringement and proportionality constraints.',
+          contrastTerm: 'Mechanical Subsumption / Arbitrary Intuitionism',
+          sourceAnchor: 'Beauchamp (2003), pp. 1–16',
+        },
+        {
+          term: 'Common Morality (Rules vs. Ideals)',
+          tradition: 'Public-System Moral Theory (Gert 1984)',
+          literalMeaning: 'The shared moral framework understood by all rational persons.',
+          technicalMeaning:
+            'Gert’s model of morality as an impartial public system distinguishing **moral rules** (strict prohibitions on causing harm, punishable unless publicly justified) from **moral ideals** (praiseworthy aims to prevent/relieve harm).',
+          contrastTerm: 'Esoteric / Mechanical Ethical Calculus',
+          sourceAnchor: 'Gert (1984), pp. 532–548',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 2: BUSINESS ETHICS
+    // =========================================================================
+    {
+      unitNumber: 2,
+      unitTitle: 'Business Ethics',
+      whatThisUnitCovers:
+        'Explores the philosophical relationship between commerce, corporate purpose, and moral values through **Ronald F. Duska (2000)** (*“Business Ethics: Oxymoron or Good Business?”*, *Business Ethics Quarterly* 10(1): 111–129) and **William H. Bishop (2013)** (*“The Role of Ethics in 21st Century Organizations”*, *Journal of Business Ethics* 118(3): 635–637), integrated with **Rajendra Prasad (2010)** on moral commitment and course themes of **whistleblowing, CSR, governance ethics, and ethical leadership**.',
+      concepts: [
+        {
+          id: 'u2_c1',
+          name: 'Refuting the “Business Ethics Is an Oxymoron” Skepticism (Duska 2000)',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In *“Business Ethics: Oxymoron or Good Business?”* (`2000, pp. 111–129`), **Ronald F. Duska** confronts the cynical joke that “business ethics” is a contradiction in terms—like “military intelligence” or “jumbo shrimp.” He proves this skepticism rests on a fatal confusion between **the genuine social purpose of business** (providing useful goods and services for human flourishing) and **profit** (an essential survival mechanism and performance metric, never the sole intrinsic end).',
+          layer2_whyItMattersAndAnalogy:
+            'Consider an analogy with **medicine** or **education**. A hospital must stay solvent (`collect revenue above costs`) to survive, yet no sane person defines the *purpose* of medicine as maximizing billing—when billing overrides healing, medicine becomes malpractice! Similarly, **Albert Carr** compared business to poker (where bluffing is expected) and **Milton Friedman** famously claimed a firm’s sole responsibility is maximizing shareholder profit within legal rules. Duska shows both analogies collapse: society charters corporations not as predatory poker tables, but as cooperative institutions fulfilling human needs.',
+          layer3_deepMechanism:
+            'Duska (`2000, pp. 111–129`) dismantles the “oxymoron” myth in four Aristotelian-teleological steps:\n**(1) Diagnosing the Two Sources of Skepticism:** *(a)* Anti-capitalist critics who see all commerce as legalized greed; and *(b)* laissez-faire **egoists / Friedmanites** who argue managers hold a fiduciary duty exclusively to maximize shareholder wealth.\n**(2) Separating *Telos* (Purpose) from *Means / Necessary Condition*:** A heart must beat to keep a pianist alive, yet the purpose of a piano recital is making music, not pumping blood! Likewise, **profit is necessary for business survival** and tracks efficiency, yet **the constitutive purpose (*raison d’être*) of business is producing quality goods and services** that improve human life.\n**(3) Rebutting the “Business Is Like Poker” Analogy:** Poker players enter a closed, voluntary game whose explicit rules permit deception (`bluffing`) with zero essential external victims. Business, by contrast, relies on pervasive social trust, contracts, worker safety, consumer reliance, and ecological commons—if deception became universal, commerce itself would implode.\n**(4) Constitutive Morality:** Because fair exchange, honest representation, and non-exploitation are **internal conditions** making markets possible, “ethical business” is not an oxymoron—unethical business is self-defeating parasitism.',
+          layer4_dialecticalObjections:
+            'Milton Friedman’s defenders object that **shareholder primacy** is itself a moral duty—because managers are agents spending *owners’* money, diverting profits toward vague social causes amounts to unauthorized “taxation without representation.” Duska replies that shareholders do *not* own society’s infrastructure, consumers’ health, or employees’ dignity; agency fiduciary duty is strictly bounded by **moral non-harm, fair dealing, and the social contract** granting corporations limited liability in the first place.',
+          layer5_expertFrontierAndTrap:
+            '**Exam Precision Trap (`Duska 2000`):** Do NOT summarize Duska as anti-profit or anti-market! Duska explicitly affirms profit as an indispensable **necessary condition and efficiency constraint**—his target is **profit-fetishism** (mistaking a necessary means/measure for the sole normative end of commerce).',
+          primarySource: 'Ronald F. Duska (2000), “Business Ethics: Oxymoron or Good Business?”, Business Ethics Quarterly 10(1): 111–129',
+          recallAnchor: '**Duska (2000):** Profit = **necessary condition/scorecard**, NOT business’s *telos*. **Social purpose** (goods & services for human flourishing) refutes the “oxymoron” myth.',
+        },
+        {
+          id: 'u2_c2',
+          name: 'Critique of Instrumental “Ethics Pays” Reductionism (Duska 2000)',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'Having refuted the cynic who says business and ethics conflict, **Duska (2000)** turns his sharpest critique against the *naive optimist* who defends corporate morality with the slogan **“Good ethics is good business”** (meaning: be ethical because it boosts profits, stock price, and brand image). Duska warns that reducing ethics to a profit-maximizing tool destroys authentic ethics.',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine a friend who is only loyal to you whenever your social status helps his career, and drops you the instant loyalty costs him money. Was he ever truly a friend? Likewise, if a pharmaceutical firm recalls a risky drug *only* when bad press threatens quarterly earnings—but quietly conceals side effects whenever secrecy is profitable—it is practicing **clever PR egoism, not ethics**. Genuine moral commitment binds **precisely when** honesty, safety, or worker fairness *reduces* short-term profit!',
+          layer3_deepMechanism:
+            'Duska (`2000, pp. 111–129`) exposes the conceptual flaw inside the “ethics pays” thesis:\n**(1) The Semantic Ambiguity of “Good Business”:**\n  - **Reading A (*Profit-Instrumental*):** “Ethical behavior always maximizes financial ROI.” *Empirical reality:* False! While trust and reputation *often* help long-term profitability, many moral duties—whistleblowing, refusing profitable bribes, paying living wages in competitive low-margin markets, voluntarily retiring toxic products early—incur real financial losses.\n  - **Reading B (*Normative Excellence*):** “A business is *truly good as a human institution* only when it operates ethically.” *Truth:* Yes—because commerce exists to serve human well-being, an abusive firm failing moral standards is bad business even if its ledger shows massive cash!\n**(2) Why Instrumentalism Backfires:** When corporate ethics trainers pitch integrity strictly on “ROI grounds,” executives logically conclude: *“Whenever misconduct yields higher expected profit than compliance, discard ethics!”* Thus “ethics pays” ironically **re-establishes Friedmanite egoism** under a polite disguise.\n**(3) Authentic Moral Motivation (`linking Prasad 2010`):** As **Rajendra Prasad (2010)** emphasizes in his analysis of *modes and motives of commitment*, moral principles possess **categorical overridingness**—requiring agents to do what is right *because it is right*, not merely when convenient.',
+          layer4_dialecticalObjections:
+            'Pragmatic business educators object that in ruthless capital markets, appealing to enlightened long-term self-interest (`reputational capital`) is the *only* persuasive language CEOs and boards listen to—so shouldn’t ethicists use “ethics pays” as a strategic hook? Duska grants that reminding managers of reputational ruin is useful *rhetorical pedagogy* to dispel naive cynicism, yet insists ethicists must never confuse **prudential persuasion** with **moral justification**—otherwise ethics evaporates the moment a quiet, lucrative shortcut appears.',
+          layer5_expertFrontierAndTrap:
+            '**Exam Distinction Trap (`Duska 2000`):** Master the **two readings of “Good Ethics is Good Business”**! If an MCQ asks whether Duska endorses the claim that *“ethics always pays financially,”* the answer is **NO**—he explicitly refutes instrumental ROI reductionism, defending ethics as **constitutive of business’s moral excellence** rather than an optional profit strategy.',
+          primarySource: 'Ronald F. Duska (2000), Business Ethics Quarterly 10(1): 111–129; Prasad (2010)',
+          recallAnchor: '**Duska’s Double Critique:** Rejects **both** amoral profit-egoism *and* shallow **“ethics pays” instrumentalism**; ethics binds even when profit drops.',
+        },
+        {
+          id: 'u2_c3',
+          name: 'Organizational Ethical Culture, Leadership, Governance & CSR (Bishop 2013)',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'In *“The Role of Ethics in 21st Century Organizations”* (`Journal of Business Ethics, 2013, pp. 635–637`), **William H. Bishop** shifts focus from individual psychology to **institutional architecture**. Writing in the aftermath of 21st-century corporate scandals and financial crises, he argues that sustainable ethical conduct requires **embedded ethical culture, authentic leadership modeling, transparent governance, and stakeholder accountability**—never cosmetic compliance manuals.',
+          layer2_whyItMattersAndAnalogy:
+            'Suppose a corporation hangs a glossy “Integrity First” poster in the lobby while tying 90% of manager bonuses solely to aggressive sales quotas and punishing anyone who questions corner-cutting. Every employee immediately learns which rule is *real* and which is *theater*. As Bishop stresses, organizational culture is the invisible climate employees breathe daily: if governance structures reward reckless short-termism, good individuals get silenced or forced out while misconduct becomes systemic.',
+          layer3_deepMechanism:
+            'Synthesizing **Bishop (2013, pp. 635–637)** with the GE 9 course themes (`whistleblowing, CSR, governance ethics, ethical leadership`) reveals four structural pillars of 21st-century organizational ethics:\n**(1) Ethical Leadership & Tone at the Top:** Leaders do not merely issue memos; their daily resource allocations, promotions, and crisis responses define the organization’s real moral code. Ethical failure at senior tiers legitimizes misconduct downward.\n**(2) Culture vs. Compliance-Box Ticking:** Legalistic compliance asks *“What can we get away with?”* True **ethical culture** cultivates shared norms of transparency, fairness, and respect across all stakeholders (employees, customers, suppliers, communities).\n**(3) Governance Ethics & Whistleblowing Protection:** Healthy corporate governance installs independent oversight boards, conflict-of-interest firewalls, and **psychologically safe reporting channels** so internal whistleblowers exposing fraud or safety hazards are protected as guardians of institutional integrity rather than scapegoated.\n**(4) Genuine Corporate Social Responsibility (`CSR`) vs. Greenwashing:** Beyond philanthropic PR donations after causing harm, genuine CSR integrates social and ecological responsibility into core supply chains, labor fairness, and product safety—a normative priority reinforced by **Crawford’s (2005)** Indic emphasis on *dharma* as categorical duty overriding narrow utilitarian greed.',
+          layer4_dialecticalObjections:
+            'Hard-nosed realists object that building robust whistleblower channels, rigorous governance audits, and genuine CSR slows decision speed and burdens firms against unscrupulous global competitors. Bishop responds that in interconnected 21st-century markets, **eroded public trust and systemic governance failures** trigger catastrophic institutional collapse (as the 2008 financial and corporate accounting crises proved), making ethical culture an existential condition of legitimate organizational survival.',
+          layer5_expertFrontierAndTrap:
+            '**Exam Synthesis Shield (`Bishop 2013 + Duska 2000`):** Connect Unit 2’s two essential readings cleanly! **Duska** supplies the **philosophical foundation** (*why* business has intrinsic social and moral obligations beyond ROI), while **Bishop** supplies the **21st-century institutional translation** (*how* leadership, governance, whistleblower protection, and organizational culture operationalize ethics inside real firms).',
+          primarySource: 'William H. Bishop (2013), Journal of Business Ethics 118(3): 635–637; Duska (2000); Crawford (2005)',
+          recallAnchor: '**Bishop (2013):** Ethics in 21st-century organizations requires **embedded ethical culture, leadership modeling, governance transparency, whistleblower safety, and genuine CSR**—not PR posters.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u2_a1',
+          title: 'Duska’s Teleological Refutation of Friedmanite Profit-Only Business Egoism',
+          proponent: 'Ronald F. Duska',
+          sourceWork: '“Business Ethics: Oxymoron or Good Business?”, BEQ 10(1) (2000), pp. 111–129',
+          premises: [
+            'P1 (Social Charter of Institutions): Complex social institutions (such as medicine, law, universities, and business enterprises) exist and receive public legitimacy only because they fulfill fundamental human and social needs.',
+            'P2 (Distinction Between Purpose and Survival Condition): While generating net revenue/profit is an indispensable survival condition and feedback mechanism for a firm, a survival condition is not identical with the institution’s constitutive end (telos).',
+            'P3 (Constitutive Social Purpose of Commerce): Society permits corporations to operate in order to produce needed goods, services, and meaningful livelihoods efficiently and fairly—not merely to enrich shareholders regardless of harm.',
+          ],
+          bridgeRule:
+            'An institution’s normative obligations are governed by its constitutive social purpose and the moral constraints of public trust, never solely by an internal financial scorecard.',
+          conclusion:
+            'Therefore, defining business solely as profit maximization commits a **means-end reversal**, and “business ethics” is not an oxymoron but an internal requirement of legitimate commerce.',
+          classicObjection:
+            'Friedmanites counter that corporate executives are contractual agents of shareholders whose money they hold in trust, making social spending an unauthorized breach of fiduciary duty.',
+          counterReply:
+            'Duska replies that no principal can legitimately authorize an agent to violate basic moral duties against deception, harm, or exploitation—and corporate charters themselves derive from social permission conditioned on public benefit.',
+        },
+        {
+          id: 'u2_a2',
+          title: 'Duska & Bishop’s Argument Against “Ethics Pays” Instrumentalism and Compliance-Only Governance',
+          proponent: 'Ronald F. Duska & William H. Bishop',
+          sourceWork: 'Duska (2000), pp. 111–129; Bishop (2013), pp. 635–637',
+          premises: [
+            'P1 (Contingency of Financial Payoff): In imperfect markets, ethical conduct (e.g., recalling profitable unsafe products, protecting whistleblowers, declining quiet bribes) does not always maximize short-term profit.',
+            'P2 (Self-Defeat of Instrumentalism): If ethics is justified solely because “ethics pays,” any situation where misconduct pays better logically licenses abandoning ethics.',
+            'P3 (Institutional Vulnerability of Checklist Compliance): Without authentic leadership modeling and ethical organizational culture (Bishop 2013), paper compliance rules fail whenever financial incentives pressure employees to cut corners.',
+          ],
+          bridgeRule:
+            'True moral accountability must remain binding independently of contingent profit spikes and must be embedded structurally across organizational culture.',
+          conclusion:
+            'Therefore, 21st-century business ethics must reject **purely instrumental “ROI ethics”** and cultivate **intrinsically grounded ethical leadership, governance transparency, and stakeholder integrity**.',
+          classicObjection:
+            'Corporate strategists object that unless ethics can be translated into measurable shareholder value, boards will never allocate budget for compliance or CSR programs.',
+          counterReply:
+            'Duska and Bishop clarify that highlighting the real long-term costs of scandals is legitimate *prudence*, yet governance and leadership fail unless moral integrity stands as an **independent institutional commitment** overriding opportunistic profit.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Shareholder Primacy vs. Social Purpose',
+          tradition: 'Business Ethics (Duska 2000)',
+          literalMeaning: 'Owner-only financial return vs. societal goods-and-services mission.',
+          technicalMeaning:
+            'Shareholder primacy (Friedman) restricts corporate duty to legal profit-maximization; Duska counters that profit is a survival means/metric while producing socially beneficial goods and services is business’s constitutive *telos*.',
+          contrastTerm: 'Instrumental Profit Egoism / “Business as Poker”',
+          sourceAnchor: 'Duska (2000), pp. 111–129',
+        },
+        {
+          term: 'Instrumental Ethics (“Ethics Pays” Fallacy)',
+          tradition: 'Corporate Moral Philosophy (Duska 2000)',
+          literalMeaning: 'Treating morality strictly as a profit-generating instrument.',
+          technicalMeaning:
+            'The flawed defense of business ethics solely via expected financial ROI or brand PR—which collapses whenever dishonesty or corner-cutting promises higher short-term earnings.',
+          contrastTerm: 'Categorical / Constitutive Ethical Integrity',
+          sourceAnchor: 'Duska (2000), pp. 111–129; Prasad (2010)',
+        },
+        {
+          term: 'Organizational Ethical Culture',
+          tradition: '21st-Century Management Ethics (Bishop 2013)',
+          literalMeaning: 'Shared moral climate governing actual workplace behavior.',
+          technicalMeaning:
+            'The lived system of leadership modeling, incentive alignment, accountability norms, and open dialogue that determines whether employees act ethically—far deeper than formal legal compliance posters.',
+          contrastTerm: 'Cosmetic Compliance / Window-Dressing',
+          sourceAnchor: 'Bishop (2013), pp. 635–637',
+        },
+        {
+          term: 'Whistleblowing & CSR',
+          tradition: 'Corporate Governance Ethics (Bishop 2013 / GE 9)',
+          literalMeaning: 'Internal/public exposure of wrongdoing & corporate social accountability.',
+          technicalMeaning:
+            'Whistleblowing is the principled disclosure of organizational fraud, safety danger, or illegality; CSR integrates social, labor, and ecological duties into core business operations rather than post-hoc philanthropy.',
+          contrastTerm: 'Institutional Silencing / Greenwashing',
+          sourceAnchor: 'Bishop (2013), pp. 635–637; GE 9 Syllabus',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 3: ENVIRONMENT AND CLIMATE ETHICS
+    // =========================================================================
+    {
+      unitNumber: 3,
+      unitTitle: 'Environment and Climate Ethics',
+      whatThisUnitCovers:
+        'Investigates why global climate change confronts humanity with an unprecedented moral crisis rather than a purely scientific or economic puzzle, pairing **Dale Jamieson (1993)** (*“Ethics, Public Policy, and Global Warming”*, in *Applied Ethics: A Reader*, pp. 313–328) with **Vinay Lal (2015)** (*“Climate Change: Insights from Hinduism”*, *Journal of the American Academy of Religion* 83(2): 388–406), contextualized by **Vandana Shiva (2009)** on environmental justice and **Shashi Motilal (2015b)** on sustainable development obligations.',
+      concepts: [
+        {
+          id: 'u3_c1',
+          name: 'Why Global Warming Breaks Classical Moral Responsibility (Jamieson 1993)',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In *“Ethics, Public Policy, and Global Warming”* (`1993, pp. 313–328`), **Dale Jamieson** argues that anthropogenic climate change is fundamentally a **new moral problem** that our inherited common-sense ethics struggles even to recognize. Traditional morality evolved around **clear, localized individual harms** (Person A intentionally steals Person B’s bicycle right now); climate change, by contrast, involves billions of ordinary, non-malicious actions whose cumulative emissions harm unnamed strangers and future generations decades later.',
+          layer2_whyItMattersAndAnalogy:
+            'Compare **Jack intentionally smashing your car windshield** with **two billion commuters driving to work or running air-conditioners**, collectively destabilizing monsoons and flooding coastal Bangladesh fifty years from now. In the windshield case, moral alarms blare instantly: identifiable villain, clear intention, immediate victim, visible damage. In the climate case, nobody *intends* to drown a Bangladeshi village, no single tailpipe causes a specific cyclone, and victims may not even be born yet—so ordinary conscience stays oddly silent despite vastly larger catastrophe!',
+          layer3_deepMechanism:
+            'Jamieson (`1993, pp. 313–328`) isolates four structural features that shatter our **classical paradigm of moral responsibility**:\n**(1) Dispersion of Causal Agency:** Emissions come from billions of everyday acts (`commuting, heating, industrial farming`) rather than a few identifiable villains, diluting felt personal guilt.\n**(2) Spatial and Temporal Lag:** Greenhouse gases mix globally and persist for centuries; those enjoying high-carbon luxuries today rarely live next to or in the same century as the hardest-hit victims (`intergenerational and global asymmetry`).\n**(3) Absence of Malicious Intention:** Driving to buy groceries carries zero hatred toward future islanders, yet collective outcomes are devastating—exposing how intention-heavy folk ethics under-polices structural harm.\n**(4) Failure of Purely Technical Management:** Because climate risks involve deep scientific uncertainties, irreversible tipping points, and unequal burdens across nations, “wait for scientific certainty” or “let engineers handle it” evades unavoidable **value choices** about who bears sacrifice and what forms of life we value.',
+          layer4_dialecticalObjections:
+            'Causal-impotence skeptics argue that if my individual decision to fly or drive makes zero measurable change to global temperature, holding individual consumers morally responsible stretches blame past breaking point (*“ought implies can”*). Jamieson replies that precisely *because* isolated individual restraint cannot fix systemic emissions alone, our primary moral crisis demands **reforming collective values, public policy, and institutional structures**—cultivating new virtues of restraint and solidarity rather than hiding behind personal powerlessness.',
+          layer5_expertFrontierAndTrap:
+            '**Exam Precision Trap (`Jamieson 1993`):** Never portray Jamieson as saying climate change is *not* an individual moral issue, OR as claiming simple individual consumer guilt solves everything! His exact thesis is that climate change **exceeds our inherited individualistic harm paradigm**, requiring **fundamental expansion of our value system and public-policy ethics**.',
+          primarySource: 'Dale Jamieson (1993), “Ethics, Public Policy, and Global Warming,” Applied Ethics: A Reader, pp. 313–328',
+          recallAnchor: '**Jamieson (1993):** Classical harm = **identifiable agent + intent + proximate victim**. Climate harm = **dispersed, non-malicious, global, intergenerational** → demands new moral paradigms.',
+        },
+        {
+          id: 'u3_c2',
+          name: 'Critique of Economic Cost-Benefit Reductionism & Global Climate Justice (Jamieson 1993; Shiva 2009; Motilal 2015b)',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            '**Jamieson (1993)** warns against handing climate policy over to narrow **economic cost-benefit analysis (CBA)**—which reduces forests, species, island cultures, and future human lives to discounted monetary prices—arguing instead for **non-economic moral values** of equity, humility, and planetary stewardship. **Vandana Shiva (2009)** (*Soil Not Oil*) and **Shashi Motilal (2015b)** reinforce this critique from the Global South, exposing how fossil-capitalist inequalities offload climate ruin onto vulnerable agrarian and poor communities.',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine an economist calculating whether to save a coastal village by comparing the “market value of the villagers’ low-income huts” against “the profit of building a coal power plant.” Because poor communities have lower cash GDP, cold cost-benefit math routinely values their displacement cheaply—even though losing their ancestral home, biodiversity, and lives is morally catastrophic! Similarly, **discounting** future harms at high interest rates makes the survival of children born in 2100 look financially trivial today.',
+          layer3_deepMechanism:
+            'Integrating **Jamieson (1993, pp. 313–328)** with Suggested Readings **Shiva (2009)** and **Motilal (2015b)** reveals three structural failures of market-only climate policy:\n**(1) Incommensurability & Discounting Distortion (`Jamieson 1993`):** Cost-benefit economics assumes every good (biodiversity, human health, cultural survival) has an exchangeable cash price and applies **future discount rates** that mathematically erase long-term ecological devastation.\n**(2) Distributional & Procedural Injustice (`Shiva 2009; Jamieson 1993`):** High-emitting affluent nations and elites enjoy the energy benefits while impoverished agrarian populations—contributing minimal historical emissions—face droughts, floods, and displacement (`“climate apartheid”` / *Soil Not Oil*).\n**(3) Ends–Means Ethics in Sustainable Development (`Motilal 2015b`):** Drawing on Gandhian insights into **Sustainable Development Goals (SDGs)**, **Shashi Motilal (2015b)** argues that noble sustainability ends cannot be achieved through exploitative, extractive, or unequal means; genuine moral obligation binds humanity to **non-violent, equitable pathways** (`soil over oil`, decentralized ecological democracy, modest consumption).',
+          layer4_dialecticalObjections:
+            'Welfare economists defend **CBA** as an indispensable tool for preventing wasteful policy spending: without pricing carbon or comparing policy costs, finite public budgets could be squandered on ineffective green subsidies while harming the poor through energy price spikes. Jamieson does not oppose empirical economic data as *input*, yet insists **economics cannot dictate ultimate ethical values**—distributional fairness, rights of future generations, and reverence for non-human nature must frame economic tools rather than being priced away by them.',
+          layer5_expertFrontierAndTrap:
+            '**Exam Distinction Trap (`Jamieson 1993`):** Distinguish carefully between **scientific uncertainty** (what climate models project) and **value uncertainty / moral failure** (what we owe future beings and vulnerable nations). Jamieson emphasizes that waiting for 100% predictive certainty is an **ethical evasion**, because acting under uncertainty already embeds moral choices about irreversible harm.',
+          primarySource: 'Dale Jamieson (1993), pp. 313–328; Vandana Shiva (2009), pp. 19–23; Shashi Motilal (2015b), pp. 24–31',
+          recallAnchor: '**Jamieson + Shiva + Motilal:** Climate policy cannot bow to **CBA discounting** or fossil inequality; requires **intergenerational justice, non-monetary values, and ethical means–ends alignment**.',
+        },
+        {
+          id: 'u3_c3',
+          name: 'Hindu Ecological Consciousness vs. Technocratic & Nationalist Complacency (Vinay Lal 2015)',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'In *“Climate Change: Insights from Hinduism”* (`JAAR, 2015, pp. 388–406`), **Vinay Lal** explores how Indic cosmological and Gandhian resources—such as ***Bhūmi*** (sacred Earth), ***ṛta*** (cosmic moral-natural order), ***prakṛti***, ***karma***, and ***aparigraha*** (non-possessiveness)—offer radical alternatives to limitless industrial growth, while fiercely critiquing **both** Western technocratic “green fixes” **and** contemporary Hindu triumphalism that boasts of ancient eco-wisdom while chasing consumerist hyper-growth.',
+          layer2_whyItMattersAndAnalogy:
+            'Think of a wealthy motorist who buys a luxury SUV and pays a $20 “carbon offset” fee so he feels morally spotless while burning twice the fuel, alongside a cultural nationalist who brags *“our ancestors worshipped rivers 3,000 years ago”* while dumping untreated toxic factory effluent into the Yamuna and Ganga today! **Vinay Lal** exposes *both* illusions as dangerous moral anesthesia: authentic religious insight must disrupt our addiction to consumption and growth, never serve as an alibi for ecological destruction.',
+          layer3_deepMechanism:
+            'Lal (`2015, pp. 388–406`) constructs a nuanced, double-edged philosophical intervention:\n**(1) Positive Indic Ontological Resources:** Classical Hindu sensibilities refuse the sharp Cartesian dualism reducing nature to dead, inert matter for human conquest. The *Atharvaveda* (*Bhūmi Sūkta*), concepts of ***ṛta*** (interlocking cosmic and moral order), ***pañcamahābhūta*** (five great elements shared by human body and cosmos), ***ahiṃsā***, and ***karma*** embed human beings *inside* a living ecological web (`vasudhaiva kuṭumbakam` extended beyond humans).\n**(2) The Gandhian Pivot (`Limits vs. Limitless Growth`):** Following **M. K. Gandhi’s** civilizational critique in *Hind Swaraj*, Lal argues climate crisis stems from modern industrial civilization’s **insatiable multiplication of wants**. Real ecological response demands **voluntary simplicity, *aparigraha* (non-hoarding), and self-restraint**—precisely the opposite of treating “development” as infinite GDP expansion.\n**(3) Critique of Technocratic Managerialism:** Carbon trading, geoengineering, and “green capitalism” treat the climate crisis as a purely mechanical glitch solvable without changing human desires or imperial consumption asymmetries.\n**(4) Critique of Hindu Right-Wing / Nationalist Complacency:** Lal sharply warns against simplistic “Vedic eco-romanticism” that claims *“Hinduism is inherently green, therefore India needs no deep self-critique,”* pointing directly to glaring contradictions between sacred river veneration and severe urban pollution, consumerist aspiration, and ecological neglect in contemporary India.',
+          layer4_dialecticalObjections:
+            'Secular climate activists sometimes dismiss religious eco-ethics altogether as pre-modern nostalgia powerless against multinational fossil corporations; conversely, Hindu apologists accuse Lal of downplaying genuine indigenous conservation traditions (sacred groves, *Bishnoi* sacrifice). Lal threads the needle with rigor: he affirms living Indic traditions of **restraint and non-anthropocentrism** as vital cultural medicine, yet insists any tradition becomes morally bankrupt the instant it substitutes **past textual glory for present political and lifestyle transformation**.',
+          layer5_expertFrontierAndTrap:
+            '**Exam Precision Trap (`Lal 2015`):** Never write a flat essay saying *“Vinay Lal argues Hinduism automatically solves climate change!”* That completely misses Lal’s sharpest punch! You MUST highlight **both halves** of his thesis: *(a)* rich Hindu/Gandhian categories (*bhūmi, ṛta, aparigraha*) challenging limitless growth, AND *(b)* his **blistering critique** of both **technocratic carbon-offsetting** and **complacent Hindu eco-nationalism**.',
+          primarySource: 'Vinay Lal (2015), “Climate Change: Insights from Hinduism,” JAAR 83(2): 388–406',
+          recallAnchor: '**Vinay Lal (2015):** Mobilizes ***bhūmi, ṛta, aparigraha*, and Gandhian restraint** against limitless growth, while exposing **techno-fixes** AND **complacent eco-nationalism**.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u3_a1',
+          title: 'Jamieson’s Argument That Climate Change Demands Value Transformation Beyond CBA',
+          proponent: 'Dale Jamieson',
+          sourceWork: '“Ethics, Public Policy, and Global Warming,” Applied Ethics: A Reader (1993), pp. 313–328',
+          premises: [
+            'P1 (Breakup of Folk Harm Models): Inherited common-sense morality recognizes clear responsibility chiefly when an identifiable agent intentionally inflicts localized harm on an identifiable contemporary victim.',
+            'P2 (Structural Nature of Climate Change): Anthropogenic global warming arises from billions of uncoordinated, non-malicious everyday acts whose harms fall predominantly on distant, impoverished, and future populations.',
+            'P3 (Failure of Technical & Economic Reductionism): Pure scientific management cannot supply normative priorities, while economic cost-benefit analysis systematically undervalues non-market ecological goods and discounts future human lives.',
+          ],
+          bridgeRule:
+            'When an unprecedented global hazard defeats both traditional individual-blame intuitions and narrow market pricing, policy itself must be anchored in transformed moral norms.',
+          conclusion:
+            'Therefore, confronting global warming requires **fundamental ethical and value change**—centering intergenerational fairness, global solidarity, and non-economic respect for nature—rather than technocratic or CBA deferral.',
+          classicObjection:
+            'Policy economists object that rejecting CBA leaves governments blind to opportunity costs, potentially diverting scarce funds from immediate poverty relief to inefficient climate projects.',
+          counterReply:
+            'Jamieson clarifies that economic analysis remains useful for choosing cost-effective means *once* moral goals are set, yet monetary valuation must never usurp foundational ethical questions of justice, rights, and irreversible planetary ruin.',
+        },
+        {
+          id: 'u3_a2',
+          title: 'Vinay Lal’s Dual Critique of Techno-Capitalism and Religious Eco-Complacency',
+          proponent: 'Vinay Lal',
+          sourceWork: '“Climate Change: Insights from Hinduism,” JAAR 83(2) (2015), pp. 388–406',
+          premises: [
+            'P1 (Civilizational Root of Crisis): Anthropogenic climate destabilization is driven not merely by faulty energy tech, but by an industrial ethos celebrating limitless want-multiplication and human domination over nature.',
+            'P2 (Indic & Gandhian Alternatives): Hindu concepts of Earth’s sacredness (bhūmi), cosmic order (ṛta), interconnected life, and Gandhian aparigraha (voluntary restraint) provide deep philosophical counters to consumerist excess.',
+            'P3 (Failure of Both Techno-Fixes and Nostalgic Triumphalism): Market offsets preserve high-consumption lifestyles unchanged, while Hindu nationalist boasting about ancient river-worship ignores rampant contemporary pollution and fossil-fueled aspiration.',
+          ],
+          bridgeRule:
+            'Philosophical and religious resources combat ecological collapse only when translated into genuine self-restraint and structural critique rather than ideological self-congratulation.',
+          conclusion:
+            'Therefore, authentic Hindu insights on climate change point toward **Gandhian humility, reduced consumption, and ecological accountability**, rejecting **both** technocratic managerialism and complacent cultural triumphalism.',
+          classicObjection:
+            'Defenders of rapid industrial growth in the Global South object that preaching Gandhian restraint unfairly denies developing nations the energy prosperity enjoyed by the West.',
+          counterReply:
+            'Lal distinguishes **basic sufficiency for the impoverished** (which Gandhi championed fiercely!) from **imitation of destructive elite hyper-consumption**, arguing Global South societies can pioneer sustainable equity without repeating Western ecological suicide.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Dispersed / Collective Harm',
+          tradition: 'Climate Ethics (Jamieson 1993)',
+          literalMeaning: 'Scattered, cumulative injury without a single malicious perpetrator.',
+          technicalMeaning:
+            'Jamieson’s term for hazards like global warming caused by billions of ordinary, non-malicious acts across borders and decades—breaking the classical paradigm of identifiable, proximate, intentional harm.',
+          contrastTerm: 'Classical Localized Individual Harm',
+          sourceAnchor: 'Jamieson (1993), pp. 313–328',
+        },
+        {
+          term: 'Intergenerational & Environmental Justice',
+          tradition: 'Global Climate Policy (Jamieson 1993; Shiva 2009)',
+          literalMeaning: 'Fairness across future cohorts and marginalized ecosystems/peoples.',
+          technicalMeaning:
+            'The moral requirement that present affluent emitters neither offload catastrophic climate burdens onto future humans (against economic discounting) nor exploit poor agrarian communities (*Soil Not Oil*).',
+          contrastTerm: 'Discounted Cost-Benefit Reductionism',
+          sourceAnchor: 'Jamieson (1993), pp. 313–328; Shiva (2009), pp. 19–23',
+        },
+        {
+          term: 'Ṛta, Prakṛti & Bhūmi',
+          tradition: 'Indic Ecological Philosophy (Lal 2015)',
+          literalMeaning: 'Cosmic order (*ṛta*), living nature (*prakṛti*), sacred Earth (*bhūmi*).',
+          technicalMeaning:
+            'Foundational Hindu categories framing the natural world as a dynamic, morally ordered, sacred community of life rather than dead raw material for limitless industrial extraction.',
+          contrastTerm: 'Mechanistic Anthropocentric Mastery',
+          sourceAnchor: 'Lal (2015), pp. 388–406',
+        },
+        {
+          term: 'Aparigraha & Gandhian Restraint',
+          tradition: 'Gandhian & Indic Eco-Ethics (Lal 2015; Motilal 2015b)',
+          literalMeaning: 'Non-grasping, non-hoarding, voluntary simplicity.',
+          technicalMeaning:
+            'Disciplined limitation of material wants and rejection of extractive means even for “development” goals—contrasted against both carbon-offset greenwashing and complacent religious nationalism.',
+          contrastTerm: 'Technocratic Growthism / Green Consumerism',
+          sourceAnchor: 'Lal (2015), pp. 388–406; Motilal (2015b), pp. 24–31',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 4: CREATING EQUALITY, BUILDING TOLERATION
+    // =========================================================================
+    {
+      unitNumber: 4,
+      unitTitle: 'Creating Equality, Building Toleration',
+      whatThisUnitCovers:
+        'Examines pluralistic foundations for human rights, equality, and political toleration beyond Eurocentric assumptions through **Ashwani Peetush (2015)** (*“Human Rights and Political Toleration in India: Multiplicity, Self and Interconnectedness”*, in *Human Rights: India and the West*, pp. 205–228), paired with **Bernard Boxill & Jan Boxill (2003)** (*“Affirmative Action”*, *Companion to Applied Ethics*, pp. 118–127) and **M. Majumdar (2010)** (*“‘Moral Obligation’ to Fight for the Prevention of Greater Calamity: A Debate between Sādharana Dharma and Sva Dharma”*, pp. 293–314).',
+      concepts: [
+        {
+          id: 'u4_c1',
+          name: 'Beyond Western Modus Vivendi: Indic Foundations for Political Toleration (Peetush 2015)',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In *“Human Rights and Political Toleration in India: Multiplicity, Self and Interconnectedness”* (`2015, pp. 205–228`), **Ashwani Peetush** challenges the widespread narrative that **human rights and political toleration** are uniquely Western liberal achievements exported to a supposedly intolerant East. Rather than grounding toleration merely in post-war exhaustion (**Hobbesian *modus vivendi***) or privatized state neutrality (**Lockean secularism**), Indian traditions articulate positive, substantive moral grounds for pluralism.',
+          layer2_whyItMattersAndAnalogy:
+            'Think of the difference between **two exhausted boxers agreeing to stop punching because both are bleeding** (*modus vivendi* truce) versus **two musicians genuinely appreciating that multiple ragas reveal facets of beauty neither single instrument captures alone**. In classical Western accounts (`Locke’s Letter Concerning Toleration` after Europe’s Wars of Religion), toleration often began negatively: *“we tolerate heretics only because forcing belief doesn’t work and state peace needs a truce.”* Peetush shows that India’s multi-millennial coexistence of fiercely debating traditions—Vedic, Buddhist, Jaina, Cārvāka, Sikh, Bhakti—developed **positive philosophical resources** valuing multiplicity itself.',
+          layer3_deepMechanism:
+            'Peetush (`2015, pp. 205–228`) contrasts Western liberal models with an **intercultural, non-Eurocentric human-rights genealogy**:\n**(1) Limits of Purely Western Liberal Narratives:** Standard Western accounts trace human rights to atomistic self-ownership (`Locke`), abstract rational autonomy (`Kant`), or pragmatic truce-making (`modus vivendi`)—often assuming non-Western cultures lack internal resources for equality and toleration unless Westernized.\n**(2) Negative Truce vs. Positive Recognition:** A *modus vivendi* survives only while power balances remain equal; once one sect gains overwhelming force, the truce collapses! Similarly, strict public-square secular privatization often alienates deeply religious citizens by demanding they leave core moral identities outside civic dialogue.\n**(3) Overlapping Consensus via Indigenous Idioms:** Echoing cross-cultural dialogue (`similar to Charles Taylor / Rawlsian overlapping consensus broadened globally`), Peetush argues human rights gain **deeper democratic legitimacy in India** when rooted in **indigenous traditions of multiplicity, relational selfhood, and civic protection** alongside constitutional rights—without erasing India’s real historical struggles with caste and communal violence.',
+          layer4_dialecticalObjections:
+            'Western universalists worry that rooting human rights in culturally particular South Asian metaphysics risks weakening universal individual protections—or sliding into hierarchical caste accommodation in the name of “harmony.” Peetush answers directly: appealing to Indic philosophy does *not* mean romanticizing caste hierarchy or excusing oppression; rather, **anti-authoritarian, egalitarian, and pluralist strands inside Indian thought** (Jaina, Buddhist, Upaniṣadic-Advaitic, Bhakti, Sikh) supply powerful *internal* weapons to critique caste, sectarianism, and state tyranny.',
+          layer5_expertFrontierAndTrap:
+            '**Exam Precision Trap (`Peetush 2015`):** Never frame Peetush as *rejecting* universal human rights or Western constitutionalism! His thesis is **complementary grounding**: universal human rights and political toleration need **non-Eurocentric, pluralistic foundations** so diverse civilizations affirm them from *within* their deepest moral vocabularies rather than experiencing them as foreign impositions.',
+          primarySource: 'Ashwani Peetush (2015), “Human Rights and Political Toleration in India: Multiplicity, Self and Interconnectedness,” pp. 205–228',
+          recallAnchor: '**Peetush (2015):** Toleration is not solely a Western **modus vivendi** or Lockean truce; Indic thought offers **positive philosophical grounds** for human rights and deep pluralism.',
+        },
+        {
+          id: 'u4_c2',
+          name: 'Multiplicity, Relational Self, and Dialogical Courage: Anekāntavāda, Advaita & Sikh Mirī-Pīrī (Peetush 2015)',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'To substantiate India’s positive architecture for pluralism and human rights, **Peetush (2015)** reconstructs three complementary Indic philosophical pillars: **(1) Jaina *anekāntavāda*** (*non-one-sidedness / multiplicity of truth*); **(2) Upaniṣadic / Advaitic interconnectedness of self**; and **(3) Sikh *mirī-pīrī* and dialogical courage** linking spiritual equality with active defense of others’ conscience.',
+          layer2_whyItMattersAndAnalogy:
+            'Remember the classic South Asian parable of the **blindfolded persons touching an elephant**: one touches the trunk and insists *“an elephant is a snake!”*, another touches a leg and insists *“it is a pillar!”* **Dogmatic absolutism** murders anyone who disagrees about the pillar; **cynical relativism** says *“actually there is no elephant at all, believe anything you like!”* Jaina ***anekāntavāda*** charts the razor-sharp middle way: **the real elephant genuinely has trunk-aspects and leg-aspects**, so humility and dialogue are obligatory without abandoning objective truth.',
+          layer3_deepMechanism:
+            'Peetush (`2015, pp. 205–228`) maps how three Indic streams reinforce political toleration and human rights:\n**(1) Epistemic Multiplicity (`Jaina Anekāntavāda & Syādvāda`):** Reality (*sat*) is infinitely complex (*ananta-dharmātmaka*). Human standpoints (*naya*) capture real yet **partial facets** (`syāt` = “from a certain perspective”). Recognizing partiality destroys intellectual fanaticism (*ekānta-vāda*) and cultivates **ahimsa in thought** (`intellectual non-violence`), anchoring genuine epistemic respect for ideological rivals.\n**(2) Ontological Interconnectedness (`Upaniṣadic / Advaitic Selfhood`):** Against Western hyper-individualism (*atomistic ego claiming defensive territory*), Upaniṣadic interconnectedness (`seeing the self in all beings and all beings in the self`) transforms care for the stranger’s dignity from cold contractual duty into **empathetic solidarity**—harming the vulnerable other wounds the shared fabric of being.\n**(3) Civic Protection & Spiritual-Political Integrity (`Sikh Mirī-Pīrī`):** Multiplicity never means passive surrender to tyranny! **Sikh *mirī-pīrī*** (uniting temporal justice/protection, *mirī*, with spiritual truth, *pīrī*—exemplified historically by Guru Tegh Bahadur’s martyrdom defending Kashmiri Pandits’ religious freedom, and *Guru Granth Sahib*’s inclusion of diverse Hindu and Muslim poet-saints) models **robust protection of the *other’s* right to differ**, uniting toleration with equality.',
+          layer4_dialecticalObjections:
+            'Analytic philosophers raise two sharp challenges: *(i)* Doesn’t *anekāntavāda* collapse into **self-refuting relativism** (if all views are partial, isn’t *“human rights are universal”* merely partial too, permitting oppression)? *(ii)* Doesn’t Advaitic non-duality erase the **distinct individual person** needed for individual rights? Peetush replies: *(i)* *anekāntavāda* is **perspectival realism, NOT anything-goes relativism**—Jaina ethics strictly condemns cruelty (*hiṃsā*) across *every* valid standpoint (`consistent with Gandhi & Ambedkar`); and *(ii)* relational interconnectedness deepens respect for empirical persons rather than erasing injustice, especially when paired with Sikh *mirī-pīrī*’s fierce commitment to oppressed dignity.',
+          layer5_expertFrontierAndTrap:
+            '**Exam Precision Trap (`Peetush 2015`):** On DU exams, never confuse ***anekāntavāda*** with **subjective moral relativism**! *Anekāntavāda* affirms an objective, multi-faceted reality accessible through respectful dialogue while firmly rejecting violence (*hiṃsā*)—a key distinction explicitly flagged by GE 9’s Course Objectives (`Objective #3`).',
+          primarySource: 'Ashwani Peetush (2015), “Human Rights and Political Toleration in India,” pp. 205–228',
+          recallAnchor: '**Peetush’s 3 Pillars:** **Anekāntavāda** (epistemic humility ≠ relativism) + **Upaniṣadic Interconnectedness** (relational solidarity) + **Sikh Mirī-Pīrī** (defending others’ conscience).',
+        },
+        {
+          id: 'u4_c3',
+          name: 'Equality, Affirmative Action, and Sādhāraṇa Dharma vs. Svadharma (Boxill & Boxill 2003; Majumdar 2010)',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'Toleration without structural equality leaves historic victims trapped at the margins. Linking Unit 4’s *Creating Equality* theme via Suggested Readings, **Bernard Boxill and Jan Boxill (2003)** (*“Affirmative Action”*, pp. 118–127) evaluate **backward-looking (compensatory)** and **forward-looking (equal-opportunity/diversity)** justifications for preferential policies, while **M. Majumdar (2010)** (*“Moral Obligation to Fight for the Prevention of Greater Calamity”*, pp. 293–314) examines when universal human duty (**sādhāraṇa dharma**) must override narrow station-duties (**svadharma**).',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine a 400-meter race where one runner’s ankles were chained for the first 300 meters while rivals sprinted ahead; simply unlocking the chains at meter 300 and shouting *“everyone is equal now, no special help!”* freezes structural injustice in place (`Boxill & Boxill`). Meanwhile, suppose a quiet scholar or caste-assigned citizen sees a social calamity unfolding and says *“fighting injustice isn’t my station’s job (*svadharma*)”*—**Majumdar (2010)** exposes when universal moral obligation (*sādhāraṇa dharma*) compels every person to step beyond narrow role boundaries to prevent greater ruin.',
+          layer3_deepMechanism:
+            'Bringing **Boxill & Boxill (2003, pp. 118–127)** and **Majumdar (2010, pp. 293–314)** together deepens Unit 4’s equality analysis:\n**(1) Backward-Looking Argument for Affirmative Action (`Compensatory Justice`):** Historic discrimination (slavery, racial exclusion, caste deprivation) inflicted measurable wrongful disadvantages whose structural ripple effects persist across generations. Affirmative action compensates for unfair competitive handicaps rather than rewarding mere identity.\n**(2) Forward-Looking Arguments (`Diversity, Role Models & Anti-Subordination`):** Even apart from individual past proof, preferential inclusion breaks entrenched elite monopolies, supplies visible role models, improves public institutions (police, courts, medicine, universities) serving diverse citizens, and builds an equal future.\n**(3) Answering the “Reverse Discrimination” Charge:** Critics charge affirmative action violates color-blind or merit-only fairness. Boxill & Boxill argue that **“merit” in biased institutions already encodes unearned privilege**, and temporary corrective measures restore *genuine* equal opportunity rather than inventing unfair privilege—provided policies avoid humiliating stigma and target persistent structural barriers.\n**(4) *Sādhāraṇa Dharma* vs. *Svadharma* (`Majumdar 2010`):** Within Indian ethical discourse, ***svadharma*** designates station-, vocation-, or role-specific obligations, whereas ***sādhāraṇa dharma*** designates universal moral duties binding all humans (*ahiṃsā, satya, compassion, resisting catastrophe*). Majumdar argues that when grave social injustice or collective calamity looms, clinging rigidly to narrow *svadharma* becomes moral cowardice—**sādhāraṇa dharma overrides role-compartmentalization**.',
+          layer4_dialecticalObjections:
+            'Libertarian critics (and merit-purists) object to **backward-looking affirmative action** on grounds of **non-identity / non-guilt**: why should an innocent 18-year-old applicant today bear the cost of ancestral wrongs he personally never committed? Boxill & Boxill reply that even an innocent contemporary beneficiary of skewed institutions does not possess a vested moral right to **unearned competitive advantages** extracted from historical exclusion; shifting toward equalized access removes an unfair windfall rather than punishing innocence, especially when paired with **forward-looking social integration**.',
+          layer5_expertFrontierAndTrap:
+            '**Exam Distinction Trap (`Boxill & Boxill 2003; Majumdar 2010`):** Distinguish **backward-looking** (*rectifying past injustice*) from **forward-looking** (*building diverse, equal institutions*) affirmative action cleanly—and remember how **Majumdar (2010)** aligns ***sādhāraṇa dharma*** (universal obligation) as the critical corrective whenever static ***svadharma*** rationalizes passivity before systemic injustice.',
+          primarySource: 'Boxill & Boxill (2003), A Companion to Applied Ethics, pp. 118–127; M. Majumdar (2010), pp. 293–314',
+          recallAnchor: '**Boxill & Boxill (2003):** **Backward-looking** (compensation) + **Forward-looking** (diversity/breaking hierarchy) defend affirmative action. **Majumdar (2010):** Universal ***sādhāraṇa dharma*** overrides narrow ***svadharma*** against calamity.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u4_a1',
+          title: 'Peetush’s Argument Grounding Toleration and Human Rights in Indic Pluralism',
+          proponent: 'Ashwani Peetush',
+          sourceWork: '“Human Rights and Political Toleration in India: Multiplicity, Self and Interconnectedness” (2015), pp. 205–228',
+          premises: [
+            'P1 (Fragility of Modus Vivendi): Political toleration conceived merely as a pragmatic balance-of-power truce or privatized Lockean neutrality lacks deep moral resilience when majorities gain unchecked power.',
+            'P2 (Eurocentric Blindspot): Assuming human rights depend exclusively on Western atomistic individualism alienates non-Western traditions and ignores indigenous pluralist ethics.',
+            'P3 (Indic Philosophical Resources): Jaina anekāntavāda (epistemic humility before multi-faceted reality), Upaniṣadic interconnectedness (relational solidarity), and Sikh mirī-pīrī (defending others’ freedom of conscience) supply positive internal grounds for pluralism and equality.',
+          ],
+          bridgeRule:
+            'Cross-cultural democratic stability is strongest when universal human rights are affirmed through overlapping indigenous moral frameworks that honor multiplicity without abandoning justice.',
+          conclusion:
+            'Therefore, India’s traditions of **multiplicity, relational selfhood, and civic-spiritual courage** provide robust, non-Eurocentric foundations for **political toleration and human rights**.',
+          classicObjection:
+            'Secular modernists object that appealing to traditional South Asian religions risks legitimizing caste hierarchy or majoritarian religious interference in constitutional law.',
+          counterReply:
+            'Peetush distinguishes oppressive social distortions from India’s anti-dogmatic, egalitarian traditions (*Jaina, Buddhist, Bhakti, Sikh*), using these very traditions alongside constitutional secularism to critique caste and communal exclusion.',
+        },
+        {
+          id: 'u4_a2',
+          title: 'Boxill & Boxill’s Dual Defense of Affirmative Action Against “Reverse Discrimination”',
+          proponent: 'Bernard Boxill & Jan Boxill',
+          sourceWork: '“Affirmative Action,” A Companion to Applied Ethics (2003), pp. 118–127',
+          premises: [
+            'P1 (Lingering Structural Handicap): Historical exclusions along racial or caste lines leave enduring educational, economic, and network inequalities that formal “color-blind” rules leave intact.',
+            'P2 (Backward- & Forward-Looking Reasons): Preferential policies both compensate for systemic competitive disadvantages and build diverse, trusted institutions with accessible role models.',
+            'P3 (Critique of False Merit Neutrality): Current test scores and credentials often measure unequal historical access rather than pure innate potential, meaning status-quo admissions are not already “neutral.”',
+          ],
+          bridgeRule:
+            'When baseline competition is structurally skewed, targeted corrective preference restores fair equality of opportunity rather than violating it.',
+          conclusion:
+            'Therefore, well-designed **affirmative action** is morally justified on **both compensatory and forward-looking egalitarian grounds**, refuting simplistic claims of “reverse discrimination.”',
+          classicObjection:
+            'Critics argue affirmative action unfairly harms innocent younger applicants from non-preferred groups and stigmatizes beneficiaries as less qualified.',
+          counterReply:
+            'Boxill & Boxill reply that removing an unearned structural head-start does not violate any innocent candidate’s rights, and shifting evaluation toward holistic potential and inclusive institutional outreach counters stigma directly.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Modus Vivendi vs. Principled Toleration',
+          tradition: 'Political Philosophy (Peetush 2015)',
+          literalMeaning: '“Way of living” (pragmatic truce) vs. morally grounded mutual respect.',
+          technicalMeaning:
+            'A *modus vivendi* restrains conflict solely out of stalemate or exhaustion; principled toleration—supported in India by epistemic humility and relational solidarity—affirms citizens’ equal dignity even from positions of power.',
+          contrastTerm: 'Pragmatic Balance-of-Power Truce',
+          sourceAnchor: 'Peetush (2015), pp. 205–228',
+        },
+        {
+          term: 'Anekāntavāda & Syādvāda',
+          tradition: 'Jaina Philosophy (Peetush 2015 / GE 9 Syllabus)',
+          literalMeaning: 'Doctrine of non-one-sidedness (*an-ekānta*) & qualified predication (*syāt*).',
+          technicalMeaning:
+            'The Jaina ontological-epistemic insight that reality possesses infinite facets, so human claims hold true from specific perspectives (*naya*), fostering intellectual *ahiṃsā* without collapsing into anything-goes relativism.',
+          contrastTerm: 'Ekāntavāda (Dogmatic Absolutism) / Moral Relativism',
+          sourceAnchor: 'Peetush (2015), pp. 205–228; GE 9 Objective #3',
+        },
+        {
+          term: 'Mirī-Pīrī & Interconnected Selfhood',
+          tradition: 'Sikh & Upaniṣadic Traditions (Peetush 2015)',
+          literalMeaning: 'Temporal civic sovereignty (*mirī*) + spiritual truth (*pīrī*); relational *ātman*.',
+          technicalMeaning:
+            'Peetush pairs Upaniṣadic interconnectedness (recognizing oneself in all beings) with Sikh *mirī-pīrī* (actively defending oppressed strangers’ freedom of conscience) as dual pillars of active Indian pluralism.',
+          contrastTerm: 'Atomistic Self-Ownership / Passive Quietism',
+          sourceAnchor: 'Peetush (2015), pp. 205–228',
+        },
+        {
+          term: 'Affirmative Action & Sādhāraṇa Dharma',
+          tradition: 'Equality Ethics (Boxill & Boxill 2003; Majumdar 2010)',
+          literalMeaning: 'Corrective inclusion & universal human moral duty.',
+          technicalMeaning:
+            'Boxill & Boxill distinguish backward-looking compensation from forward-looking diversity/equality; Majumdar argues universal *sādhāraṇa dharma* overrides narrow *svadharma* when preventing grave social calamity.',
+          contrastTerm: 'Status-Quo “Neutrality” / Narrow Svadharma',
+          sourceAnchor: 'Boxill & Boxill (2003), pp. 118–127; Majumdar (2010), pp. 293–314',
+        },
+      ],
+    },
+  ],
+
+  assessments: {
+    mcqs: [
+      // --- UNIT 1 MCQs (5: A, B, C, D, A) ---
+      {
+        id: 'u1_q1',
+        unitNumber: 1,
+        tier: 'Basic',
+        questionType: 'Primary-Text',
+        topic: 'Critique of the Top-Down “Engineering Model”',
+        sourceAnchor: 'Tom L. Beauchamp (2003), pp. 1–16',
+        stem: 'In **Tom L. Beauchamp’s (2003)** *“The Nature of Applied Ethics”*, why is the **pure top-down (deductivist) model** rejected as an adequate account of applied ethics?',
+        options: [
+          'General moral principles and theories are too abstract and often conflict, requiring **specification, balancing, and bidirectional adjustment** with concrete cases rather than mechanical deduction.',
+          'Applied ethics has nothing to do with moral principles and relies exclusively on empirical opinion surveys.',
+          'Philosophers have unanimously agreed on a single supreme normative theory whose theorems automatically solve every dilemma.',
+          'Deductive logic itself is invalid outside pure mathematics and cannot apply to moral propositions.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Beauchamp (2003, pp. 1–16) shows that viewing applied ethics as mechanical top-down deduction (“Theory + Facts ⊢ Verdict”) ignores both the **indeterminacy of abstract norms** and the **bidirectional learning** whereby tough concrete cases reshape and specify ethical theory.',
+        teachingTakeaway:
+          '**Beauchamp (2003):** Applied ethics is **not** a passive top-down vending machine; concrete cases actively test, specify, and refine general principles.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Descriptive-Ethics Collapse',
+            whyTempting:
+              'Confuses Beauchamp’s respect for concrete empirical realities with abandoning normative reasoning.',
+            refutation:
+              'Beauchamp affirms strong normative principles—he rejects *mechanical deductivism*, not normative ethics!',
+          },
+          2: {
+            trapName: 'Monistic Fantasy',
+            whyTempting:
+              'Assumes utilitarianism or Kantianism enjoys universal uncontested supremacy.',
+            refutation:
+              'Beauchamp explicitly stresses that rival foundational theories persist and frequently clash over practical priorities.',
+          },
+          3: {
+            trapName: 'Anti-Logic Hyperbole',
+            whyTempting:
+              'Misreads criticism of *pure deductivism* as hostility toward logical reasoning.',
+            refutation:
+              'Logic remains vital in coherentist justification; deduction simply cannot operate until norms are *specified* and balanced.',
+          },
+        },
+      },
+      {
+        id: 'u1_q2',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        questionType: 'Conceptual',
+        topic: 'Specification vs. Balancing',
+        sourceAnchor: 'Tom L. Beauchamp (2003), pp. 1–16',
+        stem: 'How does **specification** differ from **balancing** in **Beauchamp’s (2003)** coherentist methodology?',
+        options: [
+          'Specification uses mathematical utility scores, whereas balancing uses divine revelation.',
+          '**Specification** narrows and enriches a general norm’s content by adding explicit contextual conditions, whereas **balancing** weighs the relative stringency of competing *prima facie* norms in a concrete conflict.',
+          'Specification applies exclusively to business ethics, whereas balancing applies exclusively to medicine.',
+          'Balancing alters general principles permanently, whereas specification forbids adding any qualifying clauses.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Exact methodological distinction! **Specification** (following Richardson) makes indeterminate norms more concrete by adding contextual conditions (*who, when, under what constraints*), shrinking recurring conflicts; **balancing** weighs which *prima facie* obligation prevails when specified norms still clash in a given situation.',
+        teachingTakeaway:
+          '**Beauchamp’s Two Tools:** **Specification** = *refine rule scope*; **Balancing** = *weigh competing duties under least-infringement constraints*.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Caricatured Quantification',
+            whyTempting:
+              'Associates “specification” with technical precision and “balancing” with mystical intuition.',
+            refutation:
+              'Neither involves divine revelation nor purely numeric utility; both operate through rational coherentist justification.',
+          },
+          2: {
+            trapName: 'Domain Siloing',
+            whyTempting:
+              'Beauchamp is famous in bioethics (*Principles of Biomedical Ethics*), tempting narrow domain labeling.',
+            refutation:
+              'In *“The Nature of Applied Ethics”*, Beauchamp develops specification and balancing across *all* fields of applied ethics.',
+          },
+          3: {
+            trapName: 'Definition Reversal',
+            whyTempting:
+              'Swaps the structural roles of the two operations.',
+            refutation:
+              'It is **specification** that explicitly adds qualifying clauses to narrow and clarify a general norm’s scope.',
+          },
+        },
+      },
+      {
+        id: 'u1_q3',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        questionType: 'Assertion-Reason',
+        topic: 'Gert on Moral Rules vs. Moral Ideals',
+        sourceAnchor: 'Bernard Gert (1984), pp. 532–548',
+        stem: '**Assertion [A]:** In **Bernard Gert’s (1984)** account of **common morality**, failing to follow a **moral ideal** (such as heroically rescuing a stranger at great personal risk) does not automatically warrant blame or punishment in the way an unjustified violation of a **moral rule** does.\n**Reason [R]:** Every rational agent can consistently obey moral rules prohibiting harm, whereas nobody can continuously fulfill all moral ideals; moreover, morality as a public system limits punishable coercion to unjustified rule violations.',
+        options: [
+          'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
+          '[A] is true, but [R] is false.',
+          'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
+          '[A] is false, but [R] is true.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Bull’s-eye! Gert (1984, pp. 532–548) draws a sharp structural distinction inside **common morality**: **moral rules** prohibit causing harm (*do not kill, cause pain, deceive, cheat, break promises*) and can be obeyed continuously by everyone, making unjustified violations punishable; **moral ideals** urge preventing or relieving harm and are aspirational rather than universally enforceable.',
+        teachingTakeaway:
+          '**Gert’s Asymmetry:** **Rules** (prohibiting harm) = enforceable baseline; **Ideals** (preventing harm) = praiseworthy aspiration capable of justifying minor rule exceptions.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Broken Explanatory Link',
+            whyTempting:
+              'Recognizes both claims from Gert yet hesitates to connect feasibility/publicity to punishability.',
+            refutation:
+              '[R] directly explains *why* Gert’s public system separates punishable rules from non-punishable ideals!',
+          },
+          1: {
+            trapName: 'Utilitarian Flattening Trap',
+            whyTempting:
+              'Assumes failing to help whenever possible is morally indistinguishable from inflicting harm.',
+            refutation:
+              'Gert explicitly rejects flattening rules and ideals—insisting universalizability and practicability require that distinction.',
+          },
+          3: {
+            trapName: 'Absolutist Misreading',
+            whyTempting:
+              'Thinks Gert makes *both* rules and ideals equally mandatory.',
+            refutation:
+              'Gert’s entire framework in *The Monist* hinges on separating **moral rules** from **moral ideals**.',
+          },
+        },
+      },
+      {
+        id: 'u1_q4',
+        unitNumber: 1,
+        tier: 'Advanced',
+        questionType: 'Formal-Logic',
+        topic: 'Deductivism vs. Prima Facie Specification & Gert’s Public Advocacy',
+        sourceAnchor: 'Beauchamp (2003), pp. 1–16; Gert (1984), pp. 532–548',
+        stem: 'Consider a schematic formulation of **pure deductivism** versus **Gert’s justified exception rule**:\n- **Naive Deductivism:** `(∀x)(Rule(x) → Forbidden(x)) ∧ Rule(a) ⊢ Forbidden(a)`\n- **Gert’s Public-System Exception (`J(a)`):** Violation `a` of a moral rule `R` is justified **iff** an impartial rational person can **publicly advocate** allowing anyone to perform `a` under identical morally relevant features (`F(a)`).\nWhich logical diagnosis captures why **both Beauchamp (2003) and Gert (1984)** reject Naive Deductivism?',
+        options: [
+          'Because `Forbidden(a)` is meaningless unless `Rule(x)` comes from religious scripture.',
+          'Because `Rule(a)` is always empirically false in every real-world profession.',
+          'Because `Modus Ponens` is logically invalid in classical propositional logic.',
+          'Because moral rules function as **non-absolute *prima facie* / *pro tanto* norms**: unless qualified by **specification (`Beauchamp`)** or **publicly advocate-able relevant features `F(a)` (`Gert`)**, strict universal closure `(∀x)(Rule(x) → Forbidden(x))` yields false absolute bans (e.g., banning life-saving surgery as “causing pain”).',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Exact formal insight! The flaw in Naive Deductivism is not `Modus Ponens`, but treating open-textured moral rules as **exceptionless universal quantifiers** `(∀x)(Rule(x) → Forbidden(x))`. Both **Beauchamp (specification)** and **Gert (public advocacy under morally relevant features)** explain how real moral judgment qualifies rules without collapsing into arbitrariness.',
+        teachingTakeaway:
+          '**Logical Hygiene:** Rules remain binding *prima facie*, qualified systematically via **specification (`Beauchamp`)** and **impartial public advocacy (`Gert`)**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Theological Reduction Trap',
+            whyTempting:
+              'Confuses moral authority with divine command.',
+            refutation:
+              'Both Beauchamp and Gert construct secular, rational common-morality frameworks independent of sectarian dogma.',
+          },
+          1: {
+            trapName: 'Rule-Nihilism Trap',
+            whyTempting:
+              'Thinks rejecting *absolute* rules means rules never apply anywhere.',
+            refutation:
+              'Deception and killing remain genuinely wrong in standard cases (`Rule(a)` holds!)—exceptions require rigorous public justification.',
+          },
+          2: {
+            trapName: 'Formal Logic Blunder',
+            whyTempting:
+              'Blames deductive validity instead of the universalized major premise.',
+            refutation:
+              '`Modus Ponens` is rock-solid; what fails is the overly rigid major premise lacking qualification.',
+          },
+        },
+      },
+      {
+        id: 'u1_q5',
+        unitNumber: 1,
+        tier: 'Expert',
+        questionType: 'Multi-Statement',
+        topic: 'Cross-Dialogue: Beauchamp, Gert, Prasad & Motilal',
+        sourceAnchor: 'Beauchamp (2003); Gert (1984); Prasad (2010); Motilal (2015a)',
+        stem: 'Evaluate three statements about **theoretical and applied ethics**:\n(I) **Beauchamp (2003)** emphasizes that **casuistry** reasons from paradigm cases and analogies, yet needs **reflective equilibrium** with general principles to guard against uncritical cultural bias.\n(II) **Gert (1984)** claims moral theory’s true contribution to applied ethics is replacing flawed common morality with a brand-new esoteric mathematical calculus.\n(III) **Shashi Motilal (2015a)** argues ethical theory cannot coherently be opposed to moral practice, complementing **Rajendra Prasad’s (2010)** attention to agents’ modes and motives of moral commitment.\nWhich statements are accurate?',
+        options: [
+          '(I) and (III) only',
+          '(I) and (II) only',
+          '(II) and (III) only',
+          '(I), (II), and (III)',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          '**(I)** accurately captures Beauchamp’s balanced assessment of casuistry and reflective equilibrium, and **(III)** captures Motilal (2015a) and Prasad (2010) from the Suggested Readings. **(II)** flatly reverses **Gert (1984)**, who defends **common morality as an intelligible public system** and mocks esoteric “theory-as-algorithm” illusions!',
+        teachingTakeaway:
+          '**Gert’s Core Warning:** Moral theory **illuminates** public common morality—it does **not** overthrow it with an esoteric calculus.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Gert Position Inversion',
+            whyTempting:
+              'Assumes any philosopher writing on “Moral Theory” wants to replace folk morality with technical algorithms.',
+            refutation:
+              'Gert explicitly defends common morality as a public system already grasped by rational people!',
+          },
+          2: {
+            trapName: 'Casuistry Oversimplification',
+            whyTempting:
+              'Misses Beauchamp’s nuanced synthesis while accepting false statement (II).',
+            refutation:
+              '(I) is directly central to Beauchamp (2003), while (II) contradicts Gert (1984).',
+          },
+          3: {
+            trapName: 'Blanket Endorsement Trap',
+            whyTempting:
+              'All three sentences use polished Unit 1 terminology.',
+            refutation:
+              'Look closely at “esoteric mathematical calculus” in (II)—the exact opposite of Gert’s publicity thesis.',
+          },
+        },
+      },
+
+      // --- UNIT 2 MCQs (5: B, C, D, A, B) ---
+      {
+        id: 'u2_q1',
+        unitNumber: 2,
+        tier: 'Basic',
+        questionType: 'Primary-Text',
+        topic: 'Refuting “Business Ethics Is an Oxymoron”',
+        sourceAnchor: 'Ronald F. Duska (2000), pp. 111–129',
+        stem: 'How does **Ronald F. Duska (2000)** refute the skeptical claim that **“business ethics” is an oxymoron**?',
+        options: [
+          'By admitting business is purely a profit-maximizing poker game and advising corporations to abandon profits altogether.',
+          'By distinguishing **profit** (a necessary survival condition and performance measure) from **business’s constitutive social purpose** (producing useful goods and services for human flourishing).',
+          'By proving that every corporation automatically acts morally whenever left completely unregulated.',
+          'By restricting business ethics strictly to charitable donations after taxes.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Spot-on! In *“Business Ethics: Oxymoron or Good Business?”* (`2000, pp. 111–129`), Duska exposes a classic **means–end reversal**: just as medicine needs revenue to survive yet exists for *healing*, business needs profit as a scorecard and fuel yet exists to **serve human needs through goods and services**—making ethics internal, not contradictory, to commerce.',
+        teachingTakeaway:
+          '**Duska’s Means–End Clarity:** **Profit** = survival condition/metric; **Goods & Services for human flourishing** = business’s true *telos*.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Anti-Commerce Caricature',
+            whyTempting:
+              'Confuses rejecting *profit-only dogma* with rejecting *profit itself*.',
+            refutation:
+              'Duska explicitly affirms profit as necessary for enterprise survival and efficiency—never telling firms to go bankrupt!',
+          },
+          2: {
+            trapName: 'Laissez-Faire Panglossianism',
+            whyTempting:
+              'Echoes naive invisible-hand mythology.',
+            refutation:
+              'Duska forcefully critiques egoistic unregulated greed and defends genuine normative accountability.',
+          },
+          3: {
+            trapName: 'Post-Hoc Philanthropy Reduction',
+            whyTempting:
+              'Reduces CSR to writing charity checks after ruthless profit extraction.',
+            refutation:
+              'Ethics governs *how* core goods, labor, pricing, and truth-telling operate daily.',
+          },
+        },
+      },
+      {
+        id: 'u2_q2',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        questionType: 'Conceptual',
+        topic: 'Critique of “Ethics Pays” Instrumentalism',
+        sourceAnchor: 'Ronald F. Duska (2000), pp. 111–129',
+        stem: 'Why does **Duska (2000)** reject defending corporate morality solely on the grounds that **“good ethics is good business” (ethics pays financially)**?',
+        options: [
+          'Because ethical firms are mathematically guaranteed to lose money in every market.',
+          'Because shareholders legally forbid firms from improving brand reputation.',
+          'Because justifying ethics purely as a profit-making instrument **collapses whenever unethical behavior yields higher profit**, reducing morality back to clever egoism.',
+          'Because ethics applies only to non-profit NGOs and never to commercial enterprises.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Duska’s sharpest dialectical move! If executives adopt honesty or safety *only* because it raises ROI, then whenever concealing a defect quietly maximizes earnings, instrumentalism logically endorses dishonesty. Authentic ethics binds **categorically**—making business *truly good* as a human institution rather than merely profitable.',
+        teachingTakeaway:
+          '**Duska’s Anti-Instrumentalism:** Never ground morality purely on ROI—ethics matters most precisely when doing right **costs** money.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Reverse Determinism',
+            whyTempting:
+              'Thinks rejecting “ethics always pays” means claiming “ethics never pays.”',
+            refutation:
+              'Duska acknowledges trust often helps long-term business; he denies only that financial payoff is *guaranteed* or serves as ethics’ *moral foundation*.',
+          },
+          1: {
+            trapName: 'Legal Fabrication',
+            whyTempting:
+              'Sounds vaguely like fiduciary-duty jargon.',
+            refutation:
+              'Even Friedmanites allow reputation-building PR; Duska critiques *philosophical instrumentalism*, not branding law.',
+          },
+          3: {
+            trapName: 'Sector Exclusion Trap',
+            whyTempting:
+              'Resurrects the very “oxymoron” myth Duska refutes in Part I of his essay!',
+            refutation:
+              'Commercial enterprises are deeply subject to constitutive moral duties.',
+          },
+        },
+      },
+      {
+        id: 'u2_q3',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        questionType: 'Assertion-Reason',
+        topic: '21st-Century Organizational Ethical Culture',
+        sourceAnchor: 'William H. Bishop (2013), pp. 635–637',
+        stem: '**Assertion [A]:** According to **William H. Bishop (2013)**, merely printing formal codes of conduct and legal compliance checklists fails to prevent corporate misconduct in 21st-century organizations.\n**Reason [R]:** Ethical conduct depends on **embedded organizational culture, authentic leadership modeling, transparent governance, and safe accountability structures** rather than cosmetic policy documents.',
+        options: [
+          '[A] is true, but [R] is false.',
+          '[A] is false, but [R] is true.',
+          'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
+          'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Exact fit! In *“The Role of Ethics in 21st Century Organizations”* (`JBE, 2013, pp. 635–637`), Bishop argues that after devastating corporate scandals, organizations must cultivate **lived ethical culture and leadership integrity**—because paper codes fail whenever incentives, leadership silence, or fear of retaliation signal the opposite.',
+        teachingTakeaway:
+          '**Bishop (2013):** **Culture + Leadership Integrity > Paper Compliance Codes.**',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Checklist Realism Trap',
+            whyTempting:
+              'Assumes corporate compliance manuals automatically govern employee behavior.',
+            refutation:
+              'Many collapsed corporations (Enron, 2008 financial actors) possessed glossy ethics codes on paper!',
+          },
+          1: {
+            trapName: 'Self-Contradictory Split',
+            whyTempting:
+              'Accepts culture while defending paper checklists as sufficient.',
+            refutation:
+              'If embedded culture and leadership are decisive ([R]), paper checklists alone fail ([A]).',
+          },
+          2: {
+            trapName: 'Causal Disconnect Trap',
+            whyTempting:
+              'Hesitates on the explanatory link.',
+            refutation:
+              '[R] identifies the exact structural reality explaining *why* purely formal codes fail in [A].',
+          },
+        },
+      },
+      {
+        id: 'u2_q4',
+        unitNumber: 2,
+        tier: 'Advanced',
+        questionType: 'Multi-Statement',
+        topic: 'Whistleblowing, Governance, Commitments & Dharma',
+        sourceAnchor: 'Bishop (2013); Duska (2000); Prasad (2010); Crawford (2005)',
+        stem: 'Analyze the following claims integrating Unit 2 Essential and Suggested Readings:\n(I) **Bishop (2013)** and contemporary governance ethics highlight transparent oversight and **whistleblower protection** as vital safeguards against institutional corruption.\n(II) **Duska (2000)** endorses **Albert Carr’s “business is like poker”** analogy, agreeing that strategic deception toward customers is an expected rule of the market game.\n(III) **Rajendra Prasad (2010)** distinguishes genuine internal moral commitment from outward prudential conformity, complementing **Duska’s** critique of “ethics pays” opportunism.\nWhich statements are accurate?',
+        options: [
+          '(I) and (III) only',
+          '(I) and (II) only',
+          '(II) and (III) only',
+          '(I), (II), and (III)',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          '**(I)** and **(III)** are completely accurate! **(II)** is false because **Duska (2000)** explicitly attacks Carr’s poker analogy: poker is an isolated recreational game where bluffing harms no non-consenting society, whereas commercial deception erodes the public trust that markets require to exist.',
+        teachingTakeaway:
+          '**Poker ≠ Commerce:** Duska demolishes Carr’s bluffing analogy because markets rely on non-deceptive social trust.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Poker-Analogy Reversal',
+            whyTempting:
+              'Duska discusses Carr’s poker analogy prominently, tempting students who forget *which side* Duska takes.',
+            refutation:
+              'Duska cites Carr purely as a **pūrvapakṣa** (opponent thesis) to refute it!',
+          },
+          2: {
+            trapName: 'Governance Blindspot',
+            whyTempting:
+              'Overlooks Bishop’s core institutional focus while falling for (II).',
+            refutation:
+              '(I) is true and (II) is false.',
+          },
+          3: {
+            trapName: 'Unfiltered Synthesis Trap',
+            whyTempting:
+              'Assumes all named authors in the stem are reported sympathetically.',
+            refutation:
+              'Statement (II) directly contradicts Duska’s central refutation of market-as-poker cynicism.',
+          },
+        },
+      },
+      {
+        id: 'u2_q5',
+        unitNumber: 2,
+        tier: 'Expert',
+        questionType: 'Conceptual',
+        topic: 'Two Senses of “Good Business” (Duska 2000)',
+        sourceAnchor: 'Ronald F. Duska (2000), pp. 111–129',
+        stem: 'Which formulation captures **Duska’s (2000)** nuanced distinction between **two meanings** of the phrase *“Good ethics is good business”*?',
+        options: [
+          'Meaning 1 (*“Ethics always increases share price”*) is **true**, whereas Meaning 2 (*“Ethical firms fulfill business’s human purpose”*) is **irrelevant**.',
+          'Meaning 1 (*“Ethics always maximizes financial ROI”*) is **empirically false and morally corrupting**, whereas Meaning 2 (*“Operating ethically makes a firm genuinely excellent at business’s social purpose”*) is **philosophically true**.',
+          'Both meanings are logically contradictory and prove corporations should be abolished.',
+          'Meaning 1 applies to Hindu firms under *dharma*, while Meaning 2 applies only to Western banks.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Doctoral precision! Duska disambiguates *“good business”* into *(1)* **financially lucrative** (empirically untrue in hard cases and destructive as a moral rationale) versus *(2)* **qualitatively fulfilling the true human end of commerce** (producing valuable goods fairly and safely)—showing why ethics is **constitutive** of truly good business.',
+        teachingTakeaway:
+          '**Two Senses of “Good Business” (`Duska 2000`):** Reject **ROI reductionism**; affirm **teleological institutional excellence**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Exact Inversion',
+            whyTempting:
+              'Echoes corporate motivational slogans rather than Duska’s philosophical analysis.',
+            refutation:
+              'Duska argues the exact reverse: ROI-reductionism fails, while teleological social excellence stands.',
+          },
+          2: {
+            trapName: 'Anti-Institutional Leap',
+            whyTempting:
+              'Overreacts to Duska’s critique of capitalism’s excesses.',
+            refutation:
+              'Duska seeks **ethical reform of corporate purpose**, not abolition of markets.',
+          },
+          3: {
+            trapName: 'Artificial East-West Split',
+            whyTempting:
+              'Imports Suggested Reading terms (*dharma*) into a false geographic division.',
+            refutation:
+              'Duska’s semantic distinction applies universally across organizations.',
+          },
+        },
+      },
+
+      // --- UNIT 3 MCQs (5: C, D, A, B, C) ---
+      {
+        id: 'u3_q1',
+        unitNumber: 3,
+        tier: 'Basic',
+        questionType: 'Primary-Text',
+        topic: 'Jamieson on Classical vs. Climate Harm Paradigms',
+        sourceAnchor: 'Dale Jamieson (1993), pp. 313–328',
+        stem: 'According to **Dale Jamieson (1993)** in *“Ethics, Public Policy, and Global Warming”*, why do our **inherited moral intuitions** struggle to recognize climate change as an urgent moral wrong?',
+        options: [
+          'Because fossil fuel companies invented climate change solely as a mathematical abstraction with zero physical impacts.',
+          'Because ancient religious scriptures explicitly encouraged limitless carbon emissions.',
+          'Because classical morality tracks **identifiable individuals intentionally causing immediate, localized harm**, whereas climate harm stems from **dispersed, non-malicious everyday acts** harming distant and future strangers.',
+          'Because climate scientists refuse to publish any empirical data on atmospheric warming.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Core Unit 3 insight! Jamieson (1993, pp. 313–328) illustrates with his famous example (*Jack stealing Jill’s bicycle* vs. millions driving cars): folk morality handles localized, intentional, identifiable injuries effortlessly, yet malfunctions when **dispersed collective agency**, **absence of malice**, and **global/intergenerational time lags** obscure causal responsibility.',
+        teachingTakeaway:
+          '**Jamieson’s Diagnosis:** Global warming breaks the **Identifiable Agent + Intent + Proximate Victim** template of traditional folk morality.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Physical Reality Denial',
+            whyTempting:
+              'Patently absurd denial of climate science.',
+            refutation:
+              'Jamieson treats anthropogenic warming as an urgent physical and moral crisis.',
+          },
+          1: {
+            trapName: 'Anachronistic Attribution',
+            whyTempting:
+              'Randomly blames ancient texts.',
+            refutation:
+              'Industrial fossil-fuel civilization—not ancient scripture—created anthropogenic greenhouse warming.',
+          },
+          3: {
+            trapName: 'Scientific Scapegoating',
+            whyTempting:
+              'Blames scientists for political inaction.',
+            refutation:
+              'Jamieson notes that even robust scientific consensus fails to trigger action without **ethical value transformation**.',
+          },
+        },
+      },
+      {
+        id: 'u3_q2',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        questionType: 'Conceptual',
+        topic: 'Limits of Economic Cost-Benefit Analysis (CBA)',
+        sourceAnchor: 'Dale Jamieson (1993), pp. 313–328; Vandana Shiva (2009)',
+        stem: 'Why does **Dale Jamieson (1993)**—reinforced by **Vandana Shiva’s (2009)** environmental justice critique—reject making **economic cost-benefit analysis (CBA)** the supreme arbiter of climate policy?',
+        options: [
+          'Because CBA forbids calculating financial budgets for clean energy transitions.',
+          'Because economic markets automatically eliminate carbon emissions without policy intervention.',
+          'Because climate change affects only wealthy coastal resorts and leaves impoverished farmers untouched.',
+          'Because CBA forces **incommensurable values** (ecosystems, species, human lives, justice) into distorted market prices and **discounts future generations’ survival** while masking unequal global burdens.',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Exact critique! Jamieson shows that pricing non-market ecological goods and discounting long-term harms mathematically trivializes catastrophic futures, while **Shiva (2009)** exposes how fossil-market metrics ignore the livelihoods, biodiversity, and survival of agrarian communities in the Global South.',
+        teachingTakeaway:
+          '**Ethics Above Pricing:** Market **CBA + discounting** cannot adjudicate irreversible loss of lives, species, and intergenerational justice.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Budget Blindness Misreading',
+            whyTempting:
+              'Assumes critiquing CBA means banning all financial planning.',
+            refutation:
+              'Jamieson rejects *treating CBA as our ultimate moral judge*, not tracking practical costs once ethical priorities are chosen.',
+          },
+          1: {
+            trapName: 'Market Magic Fallacy',
+            whyTempting:
+              'Confuses market optimism with Jamieson’s policy critique.',
+            refutation:
+              'Externalized carbon costs are a textbook market failure requiring ethical and political transformation.',
+          },
+          2: {
+            trapName: 'Distributional Inversion',
+            whyTempting:
+              'Reverses who suffers most from droughts, heatwaves, and rising seas.',
+            refutation:
+              'Both Jamieson and Shiva stress that **impoverished and agrarian populations** bear the brunt despite emitting the least.',
+          },
+        },
+      },
+      {
+        id: 'u3_q3',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Vinay Lal on Hinduism, Gandhi & Dual Critique (2015)',
+        sourceAnchor: 'Vinay Lal (2015), pp. 388–406',
+        stem: 'In **Vinay Lal’s (2015)** *“Climate Change: Insights from Hinduism”*, what **double critique** accompanies his appeal to Hindu concepts (*bhūmi, ṛta, aparigraha*) and Gandhian simplicity?',
+        options: [
+          'He critiques **both** technocratic “carbon-offset / green-capitalist” fixes that leave consumption untouched **and** complacent Hindu nationalist claims boasting of ancient eco-wisdom while ignoring contemporary pollution and growth greed.',
+          'He critiques **both** Mahatma Gandhi as an industrialist **and** the *Atharvaveda* as anti-ecological.',
+          'He critiques **both** renewable solar power **and** all forms of human agriculture.',
+          'He rejects Hindu philosophical concepts entirely in favor of pure neoclassical cost-benefit analysis.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Crucial Unit 3 mastery! Lal (2015, pp. 388–406) refuses nostalgic self-congratulation just as firmly as technocratic managerialism: Hindu veneration of *Bhūmi* and Gandhian *aparigraha* genuinely challenge modern want-multiplication, **only if** they confront contemporary Indian pollution, fossil aspiration, and right-wing complacency rather than masking them.',
+        teachingTakeaway:
+          '**Vinay Lal’s Two Targets:** **(1)** **Techno-capitalist offsets** avoiding restraint + **(2)** **Hindu eco-triumphalism** ignoring present ecological degradation.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Total Source Inversion',
+            whyTempting:
+              'Inverts Lal’s high regard for Gandhi and *Bhūmi* traditions.',
+            refutation:
+              'Gandhi’s critique of industrial civilization and Vedic *Bhūmi / ṛta* consciousness are Lal’s *positive* resources!',
+          },
+          2: {
+            trapName: 'Luddite Caricature',
+            whyTempting:
+              'Reduces Gandhian simplicity to hating solar panels and farming.',
+            refutation:
+              'Lal targets *limitless industrial consumption*, not humane sustainable agriculture or clean survival.',
+          },
+          3: {
+            trapName: 'CBA Switcheroo',
+            whyTempting:
+              'Confuses Lal with a neoclassical market economist.',
+            refutation:
+              'Lal treats market greenwashing as part of the civilizational problem.',
+          },
+        },
+      },
+      {
+        id: 'u3_q4',
+        unitNumber: 3,
+        tier: 'Advanced',
+        questionType: 'Assertion-Reason',
+        topic: 'Gandhian Restraint & Ends–Means Sustainability',
+        sourceAnchor: 'Vinay Lal (2015), pp. 388–406; Shashi Motilal (2015b), pp. 24–31',
+        stem: '**Assertion [A]:** Both **Vinay Lal (2015)** and **Shashi Motilal (2015b)** insist that addressing climate crisis and sustainable development requires **constraining human greed (*aparigraha*) and aligning ends with ethical means**, rather than chasing infinite economic growth.\n**Reason [R]:** If “sustainability” goals are pursued through extractive, hyper-consumptive, or unjust means that treat nature purely as raw commodity, the ecological and moral crisis merely reproduces itself in greener packaging.',
+        options: [
+          'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
+          'Both [A] and [R] are true, and [R] is the correct explanation of [A].',
+          '[A] is true, but [R] is false.',
+          '[A] is false, but [R] is true.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Seamless match between Essential and Suggested Readings! **Lal (2015)** centers Gandhian limits on wants (*aparigraha*), while **Motilal (2015b)** argues that **Sustainable Development Goals (SDGs)** require **non-exploitative means–ends coherence**—because extractive “green” expansion perpetuates ecological violence.',
+        teachingTakeaway:
+          '**Gandhian Eco-Principle:** Sustainable ends demand **non-violent, restrained means** (*aparigraha* over extractive hyper-growth).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Missed Causal Link',
+            whyTempting:
+              'Accepts both claims individually without linking means–ends reproduction.',
+            refutation:
+              '[R] explains *precisely why* ethical ends–means discipline and restraint ([A]) are indispensable.',
+          },
+          2: {
+            trapName: 'Green-Growth Dogmatism',
+            whyTempting:
+              'Believes infinite material extraction can somehow turn permanently “green.”',
+            refutation:
+              'Both Lal and Motilal explicitly critique limitless extractive growth paradigms.',
+          },
+          3: {
+            trapName: 'Consistency Error',
+            whyTempting:
+              'Negates [A] despite affirming [R].',
+            refutation:
+              '[A] accurately states the shared Gandhian-ethical thesis of Lal (2015) and Motilal (2015b).',
+          },
+        },
+      },
+      {
+        id: 'u3_q5',
+        unitNumber: 3,
+        tier: 'Expert',
+        questionType: 'Multi-Statement',
+        topic: 'Scientific Uncertainty, Non-Human Value & Global North–South Equity',
+        sourceAnchor: 'Jamieson (1993); Lal (2015); Shiva (2009)',
+        stem: 'Consider three nuanced claims in Unit 3:\n(I) **Jamieson (1993)** holds that acting under **scientific uncertainty** about regional climate impacts already embeds **value choices**—so delaying policy until 100% predictive certainty arrives is not neutral prudence, but an ethical gamble against vulnerable populations.\n(II) **Lal (2015)** argues that because **karma** rewards pious temple rituals automatically, traditional Hindus bear zero ecological obligation to curb carbon consumption.\n(III) **Shiva (2009)** contrasts corporate industrial **“oil”** economies with biodiversity-rooted **“soil”** justice protecting small farmers and ecological commons.\nWhich statements are accurate?',
+        options: [
+          '(I) and (II) only',
+          '(II) and (III) only',
+          '(I) and (III) only',
+          '(I), (II), and (III)',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          '**(I)** captures Jamieson’s acute point that “wait for full certainty” hides an implicit value judgment favoring status-quo polluters, and **(III)** captures Shiva’s *Soil Not Oil* contrast. **(II)** caricatures **karma** and directly contradicts **Lal (2015)**, who mobilizes *karma* and *ṛta* toward **active moral accountability and restraint**, never ritual fatalism!',
+        teachingTakeaway:
+          '**No Delay Under Uncertainty (`Jamieson`) + Active *Karma* Responsibility (`Lal`):** Uncertainty demands precaution, and *karma* deepens ecological accountability.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Fatalistic Karma Misreading',
+            whyTempting:
+              'Confuses popular fatalism with Lal’s ethical reconstruction of Hindu categories.',
+            refutation:
+              'Lal sharply condemns complacency that treats ancient piety or ritual as an excuse for ecological inaction.',
+          },
+          1: {
+            trapName: 'Inverted Jamieson + False Karma',
+            whyTempting:
+              'Misses Jamieson’s philosophy-of-science insight in (I).',
+            refutation:
+              '(I) is explicitly argued by Jamieson (1993), while (II) is false.',
+          },
+          3: {
+            trapName: 'Unchecked Statement (II)',
+            whyTempting:
+              'Both (I) and (III) read cleanly, tempting an “all true” selection.',
+            refutation:
+              'Statement (II) directly violates Lal’s entire thesis.',
+          },
+        },
+      },
+
+      // --- UNIT 4 MCQs (5: D, A, B, C, D) ---
+      {
+        id: 'u4_q1',
+        unitNumber: 4,
+        tier: 'Basic',
+        questionType: 'Primary-Text',
+        topic: 'Western Modus Vivendi vs. Indic Positive Toleration',
+        sourceAnchor: 'Ashwani Peetush (2015), pp. 205–228',
+        stem: 'What central assumption about **human rights and political toleration** does **Ashwani Peetush (2015)** challenge in *“Human Rights and Political Toleration in India”*?',
+        options: [
+          'The claim that minority rights require any constitutional protection in modern democracies.',
+          'The claim that Jaina or Sikh thinkers ever discussed pluralism before the 21st century.',
+          'The claim that toleration requires rejecting all moral judgments against violence.',
+          'The Eurocentric narrative that political toleration and human rights belong exclusively to Western liberal **modus vivendi** or Lockean neutrality, lacking deep positive roots in Indian philosophy.',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Foundational Unit 4 insight! Peetush (2015, pp. 205–228) contests the myth that toleration originated solely from Europe’s post-Reformation exhaustion (*modus vivendi* / Lockean privatization), showing instead how Indian traditions articulate **positive epistemic and ontological foundations** for pluralism and human rights.',
+        teachingTakeaway:
+          '**Peetush’s Core Thesis:** Toleration in India rests on **positive traditions of multiplicity and interconnectedness**, not merely borrowed Western truces.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Anti-Constitutional Leap',
+            whyTempting:
+              'Assumes defending indigenous pluralism means abandoning legal human rights.',
+            refutation:
+              'Peetush explicitly seeks *stronger cross-cultural grounding for human rights*, not their abolition.',
+          },
+          1: {
+            trapName: 'Historical Erasure',
+            whyTempting:
+              'Absurdly denies classical Jaina and Sikh pluralist heritage.',
+            refutation:
+              'Peetush’s entire chapter traces classical Jaina *anekāntavāda*, Upaniṣads, and Sikh *mirī-pīrī*!',
+          },
+          2: {
+            trapName: 'Relativism Confusion',
+            whyTempting:
+              'Conflates toleration with tolerating violent oppression.',
+            refutation:
+              'Sikh *mirī-pīrī* and Jaina *ahiṃsā* demand **resisting oppression**, never passively tolerating tyranny.',
+          },
+        },
+      },
+      {
+        id: 'u4_q2',
+        unitNumber: 4,
+        tier: 'Intermediate',
+        questionType: 'Conceptual',
+        topic: 'Anekāntavāda: Perspectival Realism vs. Relativism',
+        sourceAnchor: 'Ashwani Peetush (2015), pp. 205–228',
+        stem: 'How does **Jaina *anekāntavāda*** (*non-one-sidedness*) function in **Peetush’s (2015)** defense of political toleration—and why does it avoid collapsing into **anything-goes moral relativism**?',
+        options: [
+          'It holds that reality possesses multiple genuine facets so human viewpoints are partial (*cultivating epistemic humility and dialogue*), **without** denying objective truth or abandoning the universal prohibition against cruelty (*ahiṃsā*).',
+          'It claims reality has no objective structure whatsoever, so every violent or peaceful opinion is equally true.',
+          'It argues that only one sectarian scripture captures 100% of reality while rival views are illusions.',
+          'It replaces all legal courts with silent meditation.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Exact Jaina philosophical accuracy! *Anekāntavāda* is **perspectival realism** (`like viewing different real aspects of an elephant`), never nihilistic relativism. Because each standpoint (*naya*) captures real yet partial truth, **dogmatic absolutism (*ekāntavāda*)** becomes irrational while **dialogue and *ahiṃsā*** become epistemically obligatory.',
+        teachingTakeaway:
+          '***Anekāntavāda* = Perspectival Realism ≠ Relativism:** Real truth has many sides; humility and non-violence anchor dialogue.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Subjective Relativism Trap',
+            whyTempting:
+              'Most common student error: assuming “many-sidedness” means “truth doesn’t exist.”',
+            refutation:
+              'Jaina philosophy treats *sat* (being) as objectively real and condemns *hiṃsā* categorically!',
+          },
+          2: {
+            trapName: 'Ekāntavāda Reversal',
+            whyTempting:
+              'Describes the exact dogmatic absolutism *anekāntavāda* dismantles.',
+            refutation:
+              '*An-ekānta* literally negates *ekānta* (one-sided dogmatism).',
+          },
+          3: {
+            trapName: 'Quietist Caricature',
+            whyTempting:
+              'Reduces political pluralism to apolitical withdrawal.',
+            refutation:
+              'Peetush ties epistemic multiplicity directly to **democratic civic dialogue and human rights**.',
+          },
+        },
+      },
+      {
+        id: 'u4_q3',
+        unitNumber: 4,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Upaniṣadic Interconnectedness & Sikh Mirī-Pīrī',
+        sourceAnchor: 'Ashwani Peetush (2015), pp. 205–228',
+        stem: 'In **Peetush’s (2015)** triad of Indic pluralist pillars, what distinctive contribution do **Upaniṣadic interconnectedness** and **Sikh *mirī-pīrī*** add beyond Jaina epistemic humility?',
+        options: [
+          'Upaniṣadic thought defends atomistic libertarian property rights, while Sikh *mirī-pīrī* separates religion completely from defending oppressed people.',
+          '**Upaniṣadic interconnectedness** grounds empathetic solidarity in relational selfhood (harming the other wounds shared reality), while **Sikh *mirī-pīrī*** unites spiritual equality with **active civic courage defending others’ freedom of conscience**.',
+          'Both traditions teach that political injustice should be ignored as mere *māyā* (illusion).',
+          'Both recommend converting all minority citizens to a single uniform ritual code.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Mastery of Peetush’s tripartite synthesis! Epistemic humility (*anekāntavāda*) alone might remain detached or intellectual; **Upaniṣadic interconnectedness** supplies affective/ontological solidarity across difference, and **Sikh *mirī-pīrī*** (exemplified by Guru Tegh Bahadur defending others’ religious liberty and the *Guru Granth Sahib*’s multi-tradition voices) unites **toleration with active protection against tyranny**.',
+        teachingTakeaway:
+          '**Peetush’s Triad:** **Anekāntavāda** (epistemic humility) + **Upaniṣadic Self** (relational solidarity) + **Sikh *Mirī-Pīrī*** (active civic protection).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Individualist Reversal',
+            whyTempting:
+              'Projects Lockean atomism onto the Upaniṣads and misunderstands *mirī-pīrī*.',
+            refutation:
+              'Upaniṣadic selfhood is *relational/interconnected*, and *mirī-pīrī* explicitly fuses temporal justice (*mirī*) with spiritual truth (*pīrī*).',
+          },
+          2: {
+            trapName: 'Quietist Māyā Stereotype',
+            whyTempting:
+              'Repeats colonial clichés claiming Indian spirituality ignores injustice.',
+            refutation:
+              'Peetush explicitly deploys Sikh *mirī-pīrī* and relational *ātman* to **refute quietist stereotypes**!',
+          },
+          3: {
+            trapName: 'Homogenizing Trap',
+            whyTempting:
+              'Confuses unity with coerced uniformity.',
+            refutation:
+              'Guru Tegh Bahadur famously sacrificed his life defending *another* community’s right to wear its own sacred symbols!',
+          },
+        },
+      },
+      {
+        id: 'u4_q4',
+        unitNumber: 4,
+        tier: 'Advanced',
+        questionType: 'Conceptual',
+        topic: 'Backward- vs. Forward-Looking Affirmative Action',
+        sourceAnchor: 'Bernard Boxill & Jan Boxill (2003), pp. 118–127',
+        stem: 'How do **Bernard Boxill and Jan Boxill (2003)** structure the moral defense of **affirmative action** against the charge of “reverse discrimination”?',
+        options: [
+          'They argue affirmative action is justified solely as permanent punishment against innocent younger applicants regardless of merit.',
+          'They claim historical discrimination ended completely fifty years ago, leaving modern competitions perfectly neutral.',
+          'They combine **backward-looking (compensatory)** arguments for lingering structural handicaps with **forward-looking** arguments for diversity, role models, and dismantling entrenched inequality—showing existing “merit” tests often mask unequal access.',
+          'They reject all affirmative action policies as inherently unconstitutional.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Exact Boxill & Boxill (2003, pp. 118–127) taxonomy! Pairing **backward-looking rectification** (correcting persistent competitive disadvantages rooted in past exclusion) with **forward-looking institutional goods** (diverse leadership, role models, dismantling caste/racial hierarchy) exposes how uncritical “color-blind merit” entrenches unearned structural head-starts.',
+        teachingTakeaway:
+          '**Boxill & Boxill (2003):** **Backward-looking compensation** + **Forward-looking equal opportunity** answer “reverse discrimination” objections.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Punitive Caricature',
+            whyTempting:
+              'Echoes polemical slogans claiming affirmative action aims to punish innocent youth.',
+            refutation:
+              'Compensation removes *unearned structural privilege*, rather than punishing innocent individuals.',
+          },
+          1: {
+            trapName: 'Status-Quo Blindness',
+            whyTempting:
+              'Reflects naive formal equality (“treat everyone identically starting today”).',
+            refutation:
+              'Boxill & Boxill explain why formal neutrality preserves historical structural handicaps.',
+          },
+          3: {
+            trapName: 'Authorial Reversal',
+            whyTempting:
+              'Assumes the article attacks affirmative action.',
+            refutation:
+              'Boxill & Boxill present a sustained philosophical defense of well-crafted affirmative action.',
+          },
+        },
+      },
+      {
+        id: 'u4_q5',
+        unitNumber: 4,
+        tier: 'Expert',
+        questionType: 'Multi-Statement',
+        topic: 'Sādhāraṇa Dharma vs. Svadharma & Pluralist Rights',
+        sourceAnchor: 'Peetush (2015); Majumdar (2010), pp. 293–314; Boxill & Boxill (2003)',
+        stem: 'Examine three advanced claims synthesizing Unit 4 Essential and Suggested Readings:\n(I) **M. Majumdar (2010)** argues that when confronting grave social injustice or looming calamity, **universal human obligation (*sādhāraṇa dharma*)** overrides passive retreat behind narrow role-bound **svadharma**.\n(II) **Peetush (2015)** argues that because **modus vivendi** toleration depends purely on precarious balances of power, it collapses whenever a dominant faction acquires unchecked majority control.\n(III) **Peetush (2015)** concludes that India’s historic caste exclusions prove Indian philosophy contains zero genuine egalitarian or pluralist concepts.\nWhich statements are accurate?',
+        options: [
+          '(I) and (III) only',
+          '(II) and (III) only',
+          '(I), (II), and (III)',
+          '(I) and (II) only',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          '**(I)** accurately captures Majumdar’s (2010) dharma debate, and **(II)** captures Peetush’s critique of Hobbesian *modus vivendi* fragility. **(III)** fails completely: while Peetush honestly acknowledges historical caste and communal failures, his central thesis proves Indian traditions (`Jaina, Buddhist, Upaniṣadic, Bhakti, Sikh`) possess **rich indigenous resources for pluralism and human rights** to combat those failures!',
+        teachingTakeaway:
+          '**Critical Fidelity:** Acknowledge historical hierarchies *without* erasing India’s powerful anti-dogmatic egalitarian traditions (**Peetush 2015; Majumdar 2010**).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Historical-Determinism Trap',
+            whyTempting:
+              'Confuses acknowledging caste injustice with claiming Indian thought has zero egalitarian resources.',
+            refutation:
+              'Statement (III) directly contradicts Peetush’s entire positive thesis in *Human Rights: India and the West*.',
+          },
+          1: {
+            trapName: 'Missed Majumdar Synthesis',
+            whyTempting:
+              'Overlooks Majumdar (2010) while mistakenly accepting (III).',
+            refutation:
+              '(I) is an accurate summary of Majumdar (2010), whereas (III) is false.',
+          },
+          2: {
+            trapName: 'Unfiltered “All Three” Trap',
+            whyTempting:
+              '(I) and (II) are authoritative, luring quick selection of “all.”',
+            refutation:
+              'Check the extreme claim “zero genuine egalitarian concepts” in (III)—Peetush spends 24 pages refuting precisely that claim!',
+          },
+        },
+      },
+    ],
+
+    matchingColumns: [
+      {
+        id: 'u1_m1',
+        unitNumber: 1,
+        tier: 'Basic',
+        title: 'Unit 1: Applied Ethics Methodologies (Beauchamp, Gert, Prasad, Motilal)',
+        instruction: 'Match each Unit 1 concept or thinker to its exact methodological role.',
+        columnAHeader: 'Thinker / Method',
+        columnBHeader: 'Exact Philosophical Position',
+        pairs: [
+          {
+            id: 'p1',
+            left: 'Top-Down Deductivism (Beauchamp 2003)',
+            right: '“Engineering model” deriving case verdicts purely by subsuming facts under abstract general theories',
+            rationale: 'Rejected by Beauchamp because abstract principles conflict and underdetermine complex contexts.',
+          },
+          {
+            id: 'p2',
+            left: 'Bottom-Up Casuistry (Beauchamp 2003)',
+            right: 'Resolves hard dilemmas via paradigm cases and analogies, needing principle-check against bias',
+            rationale: 'Captures concrete particularity yet risks precedent-blindness without reflective equilibrium.',
+          },
+          {
+            id: 'p3',
+            left: 'Specification & Balancing (Beauchamp 2003)',
+            right: 'Refining open-textured rules with contextual clauses & weighing *prima facie* norms non-arbitrarily',
+            rationale: 'Two core tools driving coherentist wide reflective equilibrium.',
+          },
+          {
+            id: 'p4',
+            left: 'Common Morality: Rules vs. Ideals (Gert 1984)',
+            right: 'Public system separating punishable harm-prohibitions from aspirational harm-prevention ideals',
+            rationale: 'Exceptions to moral rules require impartial public-advocacy justification.',
+          },
+          {
+            id: 'p5',
+            left: 'Motives & Theory–Practice Unity (Prasad 2010; Motilal 2015a)',
+            right: 'Analyzes levels of internal moral commitment and refuses to sever ethical theory from lived practice',
+            rationale: 'Connects Unit 1 Western methodology to Indian applied moral philosophy.',
+          },
+        ],
+      },
+      {
+        id: 'u2_m1',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        title: 'Unit 2: Corporate Purpose & Organizational Integrity (Duska, Bishop, Friedman, Carr)',
+        instruction: 'Match each Unit 2 position or figure to its accurate business-ethics claim.',
+        columnAHeader: 'Position / Thinker',
+        columnBHeader: 'Core Argument / Critique',
+        pairs: [
+          {
+            id: 'p1',
+            left: 'Business’s Constitutive Telos (Duska 2000)',
+            right: 'Producing goods and services for human flourishing, treating profit as survival condition/scorecard',
+            rationale: 'Exposes profit-only dogma as a means–end reversal.',
+          },
+          {
+            id: 'p2',
+            left: '“Ethics Pays” Fallacy (Duska 2000)',
+            right: 'Justifying morality purely via ROI collapses whenever dishonesty promises higher short-term profit',
+            rationale: 'Distinguishes financial prudence from genuine categorical moral obligation.',
+          },
+          {
+            id: 'p3',
+            left: '“Business as Poker” Critique (Duska vs. Carr)',
+            right: 'Rejects equating commerce with closed-game bluffing because markets require broad social trust',
+            rationale: 'Deceptive commerce undermines the very social infrastructure enabling exchange.',
+          },
+          {
+            id: 'p4',
+            left: 'Ethical Organizational Culture (Bishop 2013)',
+            right: 'Embeds leadership integrity, governance accountability, and trust far deeper than paper compliance codes',
+            rationale: 'Explains why 21st-century scandals persisted despite formal rulebooks.',
+          },
+          {
+            id: 'p5',
+            left: 'Whistleblowing & Authentic CSR (Bishop 2013 / GE 9)',
+            right: 'Protects internal truth-tellers and embeds stakeholder responsibility inside core operations',
+            rationale: 'Distinguishes systemic governance ethics from cosmetic greenwashing.',
+          },
+        ],
+      },
+      {
+        id: 'u3_m1',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        title: 'Unit 3: Climate Ethics & Indic Eco-Consciousness (Jamieson, Lal, Shiva, Motilal)',
+        instruction: 'Match each Unit 3 theorist or Sanskrit term to its exact ecological thesis.',
+        columnAHeader: 'Thinker / Term',
+        columnBHeader: 'Philosophical Significance',
+        pairs: [
+          {
+            id: 'p1',
+            left: 'Dispersed Collective Harm (Jamieson 1993)',
+            right: 'Billions of non-malicious everyday emissions harming distant/future strangers break folk blame paradigms',
+            rationale: 'Shows why global warming demands expanded moral norms, not just technical fixes.',
+          },
+          {
+            id: 'p2',
+            left: 'Critique of Economic CBA (Jamieson 1993)',
+            right: 'Warns against pricing incommensurable nature and discounting future lives via market formulas',
+            rationale: 'Insists ethics must govern economic instruments rather than vice versa.',
+          },
+          {
+            id: 'p3',
+            left: 'Bhūmi, Ṛta & Prakṛti (Lal 2015)',
+            right: 'Hindu cosmological categories framing Earth and cosmos as a sacred moral-ecological order',
+            rationale: 'Challenges dualistic human mastery over inert nature.',
+          },
+          {
+            id: 'p4',
+            left: 'Lal’s Double Critique (2015)',
+            right: 'Exposes both carbon-offset greenwashing and Hindu nationalist complacency ignoring present pollution',
+            rationale: 'Demands Gandhian *aparigraha* (voluntary restraint) over nostalgic boasting.',
+          },
+          {
+            id: 'p5',
+            left: 'Soil Not Oil & Ends–Means SDGs (Shiva 2009; Motilal 2015b)',
+            right: 'Links climate equity to agrarian commons and rejects extractive means for “sustainable” goals',
+            rationale: 'Grounds Global South environmental justice ethically.',
+          },
+        ],
+      },
+      {
+        id: 'u4_m1',
+        unitNumber: 4,
+        tier: 'Advanced',
+        title: 'Unit 4: Toleration, Multiplicity & Equality (Peetush, Boxill & Boxill, Majumdar)',
+        instruction: 'Match each Unit 4 concept or author to its exact philosophical meaning.',
+        columnAHeader: 'Concept / Thinker',
+        columnBHeader: 'Role in Equality & Toleration',
+        pairs: [
+          {
+            id: 'p1',
+            left: 'Modus Vivendi vs. Indic Pluralism (Peetush 2015)',
+            right: 'Contrasts fragile balance-of-power truces with positive indigenous grounds for human rights',
+            rationale: 'Counters Eurocentric claims that toleration is solely a Western invention.',
+          },
+          {
+            id: 'p2',
+            left: 'Anekāntavāda & Syādvāda (Peetush 2015)',
+            right: 'Perspectival realism fostering epistemic humility and dialogue without collapsing into relativism',
+            rationale: 'Rejects dogmatic *ekāntavāda* while keeping non-violence (*ahiṃsā*) binding.',
+          },
+          {
+            id: 'p3',
+            left: 'Upaniṣadic Self & Sikh Mirī-Pīrī (Peetush 2015)',
+            right: 'Unites relational solidarity across beings with active civic courage protecting others’ conscience',
+            rationale: 'Prevents pluralism from degenerating into passive indifference before oppression.',
+          },
+          {
+            id: 'p4',
+            left: 'Backward- vs. Forward-Looking Affirmative Action (Boxill & Boxill 2003)',
+            right: 'Pairs compensating structural handicaps with building diverse, genuinely equal institutions',
+            rationale: 'Exposes how status-quo “merit” encodes unearned historical head-starts.',
+          },
+          {
+            id: 'p5',
+            left: 'Sādhāraṇa Dharma vs. Svadharma (Majumdar 2010)',
+            right: 'Affirms universal duty to prevent grave calamity overriding narrow station-bound role excuses',
+            rationale: 'Mobilizes classical *dharma* discourse for active social justice.',
+          },
+        ],
+      },
+    ],
+
+    writtenQAs: [
+      // --- UNIT 1 ---
+      {
+        id: 'u1_w1',
+        unitNumber: 1,
+        tier: 'Basic',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Explain **Tom L. Beauchamp’s (2003)** distinction between **top-down deductivism**, **bottom-up casuistry**, and **coherentist reflective equilibrium** in applied ethics.',
+        keyTermsToInclude: [
+          'Top-down deductivism (“engineering model”)',
+          'Bottom-up casuistry / paradigm cases',
+          'Wide reflective equilibrium',
+          'Specification and balancing',
+        ],
+        answerOutline: [
+          'Define **top-down deductivism** (`applying general ethical theories mechanically to facts`) and explain why Beauchamp rejects it (`indeterminacy and principle conflicts`).',
+          'Define **bottom-up casuistry** (`reasoning via paradigm cases and analogy`) and state its limitation (`risk of reinforcing inherited bias without critical principles`).',
+          'Show how **reflective equilibrium** integrates both via **specification** and **balancing**.',
+        ],
+        modelAnswer:
+          'In *“The Nature of Applied Ethics”* (`2003, pp. 1–16`), **Tom L. Beauchamp** dismantles the naive “engineering model” of applied philosophy—the assumption that ethicists simply plug factual data into a supreme moral theory and deduce verdicts mechanically.\n\n1. **Top-Down Models (Deductivism):** Treat universal theories (such as utilitarianism or Kantianism) or mid-level rules as authoritative axioms from which concrete duties follow deductively. Beauchamp argues this fails because general norms are too abstract to settle complex dilemmas unaided, and rival theories frequently collide.\n2. **Bottom-Up Models (Casuistry & Inductivism):** Begin from concrete lived contexts, paradigm moral cases, and analogical reasoning rather than high-level axioms. While richly attentive to practical detail, pure casuistry lacks critical distance to challenge entrenched cultural prejudices.\n3. **Coherentism (Wide Reflective Equilibrium):** Beauchamp defends a **two-way mutual adjustment** between general principles, background theories, and considered case judgments. Using **specification** (adding contextual conditions to narrow vague rules) and **balancing** (weighing competing *prima facie* obligations under strict least-infringement criteria), applied ethics both illuminates practical crises and refines moral theory itself.',
+        examinerNote:
+          'Ensure all three models are clearly contrasted and **specification + balancing** appear inside the coherentist synthesis.',
+        sourceAnchor: 'Tom L. Beauchamp (2003), A Companion to Applied Ethics, pp. 1–16',
+      },
+      {
+        id: 'u1_w2',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        length: 'Medium',
+        marksLabel: '10 Marks · 400–600w',
+        question:
+          'Critically examine **Bernard Gert’s (1984)** thesis that morality operates as a **public system of common morality**, explaining his distinction between **moral rules** and **moral ideals** and how justified exceptions work.',
+        keyTermsToInclude: [
+          'Common morality as a public system',
+          'Moral rules (harm prohibitions; punishable)',
+          'Moral ideals (harm prevention/relief; aspirational)',
+          'Morally relevant features & public advocacy',
+          'Critique of mechanical theory application',
+        ],
+        answerOutline: [
+          'State Gert’s critique of viewing moral theory as an esoteric decision-algorithm replacing ordinary moral understanding.',
+          'Explain **publicity** and **impartial rationality** as conditions of common morality.',
+          'Contrast **moral rules** (`not killing, deceiving, causing pain, breaking promises`) with **moral ideals** (`relieving suffering, generosity`), showing how **public advocacy** disciplines justified rule violations.',
+          'Evaluate utilitarian objections and Gert’s defense of moral sanity; briefly link **Prasad (2010)** / **Motilal (2015a)**.',
+        ],
+        modelAnswer:
+          'In *“Moral Theory and Applied Ethics”* (`The Monist, 1984, pp. 532–548`), **Bernard Gert** challenges an entrenched professional illusion: that moral philosophers invent arcane formulas allowing applied ethicists to crank out answers inaccessible to ordinary people.\n\n**1. Morality as a Public System:** Because morality binds *every* rational agent, it must be a **public system**—knowable and intelligible to all rational persons (`excluding private esoteric rules or hyper-complex utility calculators`). Moral theory’s genuine role is clarifying the internal architecture of **common morality**, not replacing it.\n\n**2. Moral Rules vs. Moral Ideals:** Gert isolates a crucial structural asymmetry:\n- **Moral Rules** prohibit causing harms (`do not kill, do not cause pain, do not disable, do not deprive of freedom or pleasure, do not deceive, keep promises, do not cheat, obey the law, do your duty`). Every rational agent can obey these rules continuously; hence violating a moral rule without adequate justification properly warrants blame or punishment.\n- **Moral Ideals** encourage *preventing or relieving* harm and promoting well-being (`e.g., charitable aid, heroic rescue`). Because finite human beings cannot ceaselessly maximize good everywhere, failing to fulfill an ideal is not punishable—though ideals remain praiseworthy and can justify breaking minor rules.\n\n**3. Disciplined Exceptions via Public Advocacy:** Unlike rigid absolutism, Gert’s rules permit exceptions (`e.g., a surgeon inflicting temporary pain to save a consenting patient’s life`). However, an exception is justified **only if** an impartial rational person—weighing all **morally relevant features** (harms caused vs. prevented, consent, emergencies)—could **publicly advocate** allowing *anyone* to break that rule under identical conditions.\n\n**4. Critical Appraisal:** Act-utilitarians criticize Gert’s rule/ideal divide for understating positive obligations toward distant suffering, yet Gert rightly preserves a humane boundary between baseline non-harm and saintly heroism—complementing **Shashi Motilal’s (2015a)** refusal to oppose theory to lived moral practice and **Rajendra Prasad’s (2010)** attention to genuine internal moral commitment.',
+        examinerNote:
+          'Highlight the **public-advocacy test** for justified violations so students never misread Gert as either a rigid absolutist or a loose relativist.',
+        sourceAnchor: 'Bernard Gert (1984), The Monist 67(4): 532–548; Prasad (2010); Motilal (2015a)',
+      },
+
+      // --- UNIT 2 ---
+      {
+        id: 'u2_w1',
+        unitNumber: 2,
+        tier: 'Basic',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'How does **Ronald F. Duska (2000)** refute **both** the claim that “business ethics is an oxymoron” **and** the slogan “good ethics is good business”?',
+        keyTermsToInclude: [
+          'Social purpose (telos) vs. profit as survival condition',
+          'Refutation of “business as poker” (Carr) & Friedmanite egoism',
+          'Two meanings of “good business”',
+          'Rejection of ROI instrumentalism',
+        ],
+        answerOutline: [
+          'Explain Duska’s refutation of the “oxymoron” myth (`profit = necessary means/scorecard; goods & services for human flourishing = social purpose`).',
+          'Briefly note his rejection of Albert Carr’s “poker” analogy (`commerce depends on social trust`).',
+          'Distinguish the two meanings of “good ethics is good business” (`reject ROI-reductionism; affirm constitutive institutional excellence`).',
+        ],
+        modelAnswer:
+          'In *“Business Ethics: Oxymoron or Good Business?”* (`2000, pp. 111–129`), **Ronald F. Duska** steers business ethics cleanly between two opposite errors.\n\nFirst, against cynics and Friedmanite egoists who claim “business ethics” is a contradiction in terms—comparing commerce to amoral poker (`Albert Carr`) or reducing firms solely to shareholder profit—Duska exposes a **means–end reversal**. Just as hospitals need revenue to survive while existing to *heal*, businesses need **profit** as a survival constraint and efficiency metric, yet society charters corporations for a **constitutive social purpose**: producing quality goods and services that enhance human life. Because fair dealing and non-deception sustain the public trust markets depend upon, ethics is internal to commerce.\n\nSecond, Duska dismantles the shallow corporate defense **“Good ethics is good business”** whenever read instrumentally as *“ethics always maximizes profit.”* Empirically, honesty, recalls, and fair wages sometimes *reduce* short-term profit; justifying ethics purely by ROI implies abandoning morality whenever misconduct pays better. Only in the **normative teleological sense**—that ethical conduct makes an enterprise genuinely good at fulfilling its human purpose—is good ethics truly good business.',
+        examinerNote:
+          'Both halves of Duska’s title question (*oxymoron?* AND *good business?*) must receive direct, balanced answers.',
+        sourceAnchor: 'Ronald F. Duska (2000), Business Ethics Quarterly 10(1): 111–129',
+      },
+      {
+        id: 'u2_w2',
+        unitNumber: 2,
+        tier: 'Advanced',
+        length: 'Medium',
+        marksLabel: '10 Marks · 400–600w',
+        question:
+          'Analyze **William H. Bishop’s (2013)** account of **the role of ethics in 21st-century organizations**, showing how **organizational culture, ethical leadership, whistleblower protection, and CSR** address the philosophical gaps exposed by **Duska (2000)** and **Prasad (2010)**.',
+        keyTermsToInclude: [
+          'Organizational ethical culture vs. paper compliance',
+          'Ethical leadership & tone at the top',
+          'Governance ethics & whistleblower safety',
+          'Authentic CSR vs. greenwashing',
+          'Intrinsic commitment (Duska 2000; Prasad 2010)',
+        ],
+        answerOutline: [
+          'Situate **Bishop (2013)** in post-crisis 21st-century organizations (`why formal compliance rules alone fail`).',
+          'Analyze his institutional pillars: **ethical culture**, **leadership modeling**, **stakeholder trust**, and **governance accountability** (`including whistleblowing and CSR`).',
+          'Synthesize with **Duska (2000)** and **Prasad (2010)** (`shifting from extrinsic prudential compliance to embedded institutional integrity`).',
+        ],
+        modelAnswer:
+          'Writing amid recurring 21st-century corporate collapses and trust deficits, **William H. Bishop (2013)** (*“The Role of Ethics in 21st Century Organizations,” JBE 118(3): 635–637*) shifts business ethics from abstract individual intentions to **organizational architecture**.\n\n**1. Failure of Cosmetic Compliance:** Bishop observes that scandals regularly erupt inside firms boasting formal ethics manuals and legal departments. When performance bonuses reward aggressive short-term earnings above safety or honesty, paper codes function merely as PR window-dressing.\n\n**2. Building Ethical Culture & Leadership Integrity:** Bishop argues ethics must permeate **organizational culture**—the informal and formal norms shaping everyday decisions. Crucial mechanisms include:\n- **Ethical Leadership:** Senior executives set the operational standard through promotions, crisis transparency, and willingness to sacrifice unethical profits.\n- **Governance & Whistleblower Protection:** Sound corporate governance pairs independent oversight with safe internal reporting channels so employees exposing fraud or environmental hazards are protected rather than silenced.\n- **Substantive Corporate Social Responsibility (`CSR`):** Rather than treating CSR as charitable afterthought, 21st-century firms owe transparent accountability across employees, consumers, communities, and ecosystems.\n\n**3. Philosophical Integration (`Duska 2000; Prasad 2010`):** Bishop’s institutional model operationalizes **Duska’s** refusal of ROI-reductionism and **Rajendra Prasad’s (2010)** distinction between fearful external conformity and genuine internal moral commitment: healthy organizational cultures make integrity normal, supported, and non-negotiable even when shortcuts tempt quarterly balance sheets.',
+        examinerNote:
+          'Connect Bishop’s concise 2013 intervention explicitly with GE 9’s keywords (`whistleblowing, CSR, governance ethics, ethical leadership`) and Duska/Prasad.',
+        sourceAnchor: 'William H. Bishop (2013), pp. 635–637; Duska (2000); Prasad (2010)',
+      },
+
+      // --- UNIT 3 ---
+      {
+        id: 'u3_w1',
+        unitNumber: 3,
+        tier: 'Basic',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Why does **Dale Jamieson (1993)** argue that **global warming** defeats both our **classical paradigm of moral responsibility** and **narrow economic cost-benefit analysis (CBA)**?',
+        keyTermsToInclude: [
+          'Identifiable agent / proximate victim model',
+          'Dispersed agency & absence of malice',
+          'Spatial & intergenerational time lag',
+          'Incommensurability & discounting in CBA',
+        ],
+        answerOutline: [
+          'Contrast classical harm (`localized, intentional, identifiable victim`) with dispersed, non-malicious, intergenerational climate harm.',
+          'Explain why CBA fails (`pricing incommensurable nature and discounting future survival`).',
+          'Conclude with Jamieson’s call for new ethical norms and global values.',
+        ],
+        modelAnswer:
+          'In *“Ethics, Public Policy, and Global Warming”* (`1993, pp. 313–328`), **Dale Jamieson** demonstrates that climate change is fundamentally an ethical crisis exceeding our inherited moral and economic tools.\n\nFirst, **classical folk morality** evolved for clear, proximate injuries where an identifiable perpetrator intentionally harms an identifiable victim (`e.g., someone stealing your bicycle`). Global warming reverses every feature: emissions stem from billions of ordinary, non-malicious everyday acts (`driving, heating, manufacturing`); harms disperse globally and strike hardest decades or centuries later against impoverished nations and unborn generations. Consequently, ordinary moral guilt stays muted despite catastrophic collective damage.\n\nSecond, handing policy over to **economic cost-benefit analysis (CBA)** fails equally. CBA forces priceless, incommensurable goods—species, coastal homelands, ecological stability, human lives—into market prices that systematically undervalue the poor, while **discount rates** mathematically shrink the survival of future generations. Jamieson concludes that technological tinkering alone cannot save us: humanity must cultivate **new ethical values** of intergenerational equity, humility, and planetary solidarity.',
+        examinerNote:
+          'Cover *both* legs of Jamieson’s argument: *(1)* breakdown of the folk harm model AND *(2)* critique of economic CBA.',
+        sourceAnchor: 'Dale Jamieson (1993), Applied Ethics: A Reader, pp. 313–328',
+      },
+      {
+        id: 'u3_w2',
+        unitNumber: 3,
+        tier: 'Expert',
+        length: 'Long',
+        marksLabel: '20 Marks · 900–1200w',
+        question:
+          'Critically evaluate **Vinay Lal’s (2015)** exploration of **Hindu ecological insights** alongside **Dale Jamieson’s (1993)** ethical diagnosis of global warming, **Vandana Shiva’s (2009)** environmental justice, and **Shashi Motilal’s (2015b)** ends–means sustainability.',
+        keyTermsToInclude: [
+          'Dispersed climate harm & non-economic values (Jamieson 1993)',
+          'Bhūmi, ṛta, prakṛti, pañcamahābhūta, karma (Lal 2015)',
+          'Gandhian aparigraha & limits on want-multiplication',
+          'Critique of technocratic carbon-offsetting',
+          'Critique of Hindu nationalist eco-complacency',
+          'Soil Not Oil (Shiva 2009) & SDG ends–means (Motilal 2015b)',
+        ],
+        answerOutline: [
+          '**Introduction**: Frame Unit 3’s dual insight—why climate disruption is a civilizational moral crisis demanding both global philosophical restructuring (`Jamieson`) and critical religious-cultural engagement (`Lal`).',
+          '**Section 1 — Dale Jamieson (1993)**: Reconstruct the failure of folk individual-blame morality, scientific uncertainty excuses, and economic CBA, calling for value transformation.',
+          '**Section 2 — Vinay Lal (2015) on Positive Hindu & Gandhian Resources**: Analyze *bhūmi*, *ṛta*, *prakṛti*, interconnected *karma*, and Gandhian restraint (*aparigraha*) opposing modern industrial hyper-consumption.',
+          '**Section 3 — Lal’s Sharp Double Critique**: Detail his rejection of *(a)* technocratic carbon-offsets / green capitalism leaving consumption intact and *(b)* triumphalist Hindu nationalism boasting about ancient sacred rivers while ignoring contemporary Indian pollution and fossil consumerism.',
+          '**Section 4 — Global South Synthesis (`Shiva 2009; Motilal 2015b`)**: Integrate *Soil Not Oil* agrarian climate justice and Motilal’s Gandhian ends–means ethics of Sustainable Development Goals.',
+          '**Conclusion**: Weigh secular vs. religious climate ethics and highlight how critical self-examination turns tradition into genuine planetary solidarity.',
+        ],
+        modelAnswer:
+          '**1. Introduction: Climate Change as Civilizational and Moral Crisis**\nClimate breakdown exposes the poverty of treating planetary survival merely as an atmospheric engineering puzzle or a market pricing exercise. Unit 3 pairs **Dale Jamieson’s (1993)** analytical indictment of Western policy paradigms with **Vinay Lal’s (2015)** critical mobilization of Hindu and Gandhian ecological sensibilities—reinforced by **Vandana Shiva (2009)** and **Shashi Motilal (2015b)**. Together, they reveal why only deep **ethical, cultural, and structural transformation** can confront the Anthropocene honestly.\n\n**2. Dale Jamieson (1993): Why Climate Harm Defeats Folk Morality and CBA**\nIn *“Ethics, Public Policy, and Global Warming”* (`pp. 313–328`), **Jamieson** shows that human moral psychology evolved around localized, intentional, identifiable injuries. Anthropogenic warming upends all three criteria: billions of non-malicious everyday energy choices mix globally in the atmosphere, imposing severe flood, drought, and displacement harms across borders and across centuries. Waiting for total predictive certainty before acting is itself a biased moral choice gambling with irreversible ruin. Furthermore, **economic cost-benefit analysis (CBA)** distorts climate ethics by assigning unequal cash prices to poor lives vs. rich assets, reducing non-market nature to commodity value, and discounting future generations. Consequently, **Jamieson** argues climate policy demands **fundamental value change** centered on global fairness and non-economic respect for Earth.\n\n**3. Vinay Lal (2015): Positive Hindu and Gandhian Ecological Resources**\nTurning toward South Asian philosophy in *“Climate Change: Insights from Hinduism”* (`JAAR 83(2): 388–406`), **Vinay Lal** asks what non-Western traditions contribute to the value transformation Jamieson seeks. Classical Hindu thought resists the mechanistic Cartesian split that turns nature into dead raw material for human conquest:\n- **Sacred Cosmos (*Bhūmi, Ṛta, Prakṛti*):** Vedic hymns such as the *Bhūmi Sūkta* (*Atharvaveda*), the principle of ***ṛta*** (cosmic-moral order), and shared materiality (*pañcamahābhūta*) locate human life *inside* a living, morally responsive web.\n- **Interconnected *Karma* & *Ahiṃsā*:** Extending non-harm across sentient and ecological communities undercuts human supremacism.\n- **The Gandhian Pivot (*Aparigraha* & Civilizational Critique):** Drawing deeply on **M. K. Gandhi’s** critique of modern industrial civilization, **Lal** insists the crisis originates not in faulty smokestacks alone, but in an ethos worshipping **limitless multiplication of wants**. Authentic ecological sanity requires **voluntary simplicity and *aparigraha*** (non-grasping)—redefining prosperity around sufficiency rather than endless GDP consumption.\n\n**4. Lal’s Critical Edge: Against Techno-Fixes AND Eco-Nationalist Complacency**\nCrucially, **Lal (2015)** refuses romanticized religious apologetics. His essay delivers an uncompromising **double critique**:\n- **Against Technocratic Managerialism:** Carbon trading, geoengineering, and “green consumerism” reassure elites they can purchase ecological absolution without surrendering hyper-consumptive lifestyles or imperial resource inequities.\n- **Against Hindu Nationalist Triumphalism:** Lal sharply indicts contemporary cultural chauvinism that boasts *“ancient Hindus already solved ecology by worshipping rivers and trees”* while presiding over toxic industrial waste in the Ganga and Yamuna, unchecked urban sprawl, and uncritical emulation of Western high-carbon consumerism. When ancient sacred vocabulary becomes an ideological anesthesia masking contemporary greed, religion betrays rather than serves planetary ethics.\n\n**5. Environmental Justice and Means–Ends Integrity (`Shiva 2009; Motilal 2015b`)**\n**Vandana Shiva’s (2009)** *Soil Not Oil* sharpens Lal and Jamieson’s justice critique from the vantage of marginalized farmers: fossil-capitalist “solutions” (`biofuels displacing food crops, carbon markets`) punish communities who emitted least while protecting high-carbon privilege. Complementing this, **Shashi Motilal (2015b)** grounds **Sustainable Development Goals (SDGs)** in Gandhian **ends–means unity**: genuine sustainability cannot be engineered through extractive, violent, or inequitable means—fairness to poor populations and living soil are constitutive of the goal itself.\n\n**6. Critical Evaluation**\nWhile secular critics worry religious idioms may alienate pluralist policy forums and Global South growth advocates warn against denying energy access to the impoverished, **Lal** and **Jamieson** jointly answer both concerns: **basic human sufficiency** for the global poor demands rapid clean redistribution, whereas **elite hyper-consumption** requires cultural and ethical restraint. Only by uniting **Jamieson’s intergenerational policy justice**, **Lal’s non-complacent Gandhian *aparigraha***, and **Shiva/Motilal’s ecological equity** can humanity build a livable future.',
+        examinerNote:
+          'Top marks depend on capturing **Lal’s double critique** (techno-fixes AND Hindu right-wing/nationalist complacency) alongside **Jamieson’s CBA critique** and **Shiva/Motilal**.',
+        sourceAnchor: 'Jamieson (1993); Lal (2015); Shiva (2009); Motilal (2015b)',
+      },
+
+      // --- UNIT 4 ---
+      {
+        id: 'u4_w1',
+        unitNumber: 4,
+        tier: 'Intermediate',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Explain **Ashwani Peetush’s (2015)** critique of purely Western **modus vivendi** toleration, and summarize how **Jaina *anekāntavāda*** contributes to pluralism without degenerating into relativism.',
+        keyTermsToInclude: [
+          'Modus vivendi fragility (balance of power)',
+          'Eurocentric narrative of human rights',
+          'Anekāntavāda (non-one-sidedness) & syādvāda',
+          'Perspectival realism vs. relativism',
+          'Ahiṃsā constraint',
+        ],
+        answerOutline: [
+          'Define **modus vivendi** toleration (`pragmatic truce collapsing when power shifts`) and note Peetush’s challenge to Eurocentric human-rights narratives.',
+          'Explain **Jaina *anekāntavāda*** (`multi-faceted reality; partial standpoints (*naya*) fostering epistemic humility`).',
+          'Show why *anekāntavāda* avoids **anything-goes relativism** (`objective reality + strict ethical condemnation of hiṃsā`).',
+        ],
+        modelAnswer:
+          'In *“Human Rights and Political Toleration in India: Multiplicity, Self and Interconnectedness”* (`2015, pp. 205–228`), **Ashwani Peetush** challenges the assumption that human rights and toleration are uniquely Western inventions exported to an intolerant East. Standard Western accounts often frame toleration negatively as a post-war **modus vivendi** (a reluctant peace treaty among exhausted rivals) or privatized Lockean neutrality. As Peetush observes, a mere *modus vivendi* is inherently fragile: whenever one group gains overwhelming dominance, pragmatic restraint collapses.\n\nBy contrast, **Jaina *anekāntavāda*** (*doctrine of non-one-sidedness*) and ***syādvāda*** supply a **positive epistemic foundation** for pluralism. Because complex reality (*sat*) possesses innumerable facets, every human standpoint (*naya*) grasps real yet **partial** truth—rendering dogmatic absolutism (*ekāntavāda*) irrational and cultivating intellectual *ahiṃsā* toward rivals. Crucially, *anekāntavāda* is **perspectival realism, NOT anything-goes moral relativism**: it affirms an objective world while insisting that **non-violence (*ahiṃsā*) and respect for life** remain binding across all valid standpoints.',
+        examinerNote:
+          'Be crystal clear on *modus vivendi* fragility AND why *anekāntavāda* is **not** moral relativism.',
+        sourceAnchor: 'Ashwani Peetush (2015), Human Rights: India and the West, pp. 205–228',
+      },
+      {
+        id: 'u4_w2',
+        unitNumber: 4,
+        tier: 'Expert',
+        length: 'Long',
+        marksLabel: '20 Marks · 900–1200w',
+        question:
+          'Critically assess **Ashwani Peetush’s (2015)** Indic framework for **human rights and political toleration** (`multiplicity, interconnected self, Sikh mirī-pīrī`), integrating **Boxill & Boxill (2003)** on **affirmative action** and **M. Majumdar (2010)** on ***sādhāraṇa dharma* versus *svadharma*** to articulate a robust philosophy of **equality and pluralism**.',
+        keyTermsToInclude: [
+          'Modus vivendi & Lockean neutrality vs. positive pluralism (Peetush 2015)',
+          'Jaina anekāntavāda / syādvāda',
+          'Upaniṣadic / Advaitic relational interconnectedness',
+          'Sikh mirī-pīrī & protecting others’ conscience',
+          'Backward- vs. Forward-looking affirmative action (Boxill & Boxill 2003)',
+          'Sādhāraṇa dharma overriding svadharma (Majumdar 2010)',
+        ],
+        answerOutline: [
+          '**Introduction**: Frame Unit 4’s twin challenge—*building toleration* across deep religious/cultural diversity while *creating real structural equality* across historic hierarchies.',
+          '**Section 1 — Peetush (2015) Against Eurocentrism**: Critique *modus vivendi* and privatized liberal neutrality, arguing for intercultural overlapping foundations for human rights.',
+          '**Section 2 — Peetush’s Three Indic Pillars**: Explicate **Jaina *anekāntavāda*** (epistemic humility without relativism), **Upaniṣadic interconnectedness** (relational selfhood vs. atomistic ego), and **Sikh *mirī-pīrī*** (active civic defense of others’ liberty).',
+          '**Section 3 — From Toleration to Structural Equality (`Boxill & Boxill 2003; Majumdar 2010`)**: Present backward- and forward-looking arguments for **affirmative action**, rebutting “reverse discrimination,” and trace Majumdar’s argument that universal ***sādhāraṇa dharma*** overrides narrow ***svadharma*** against calamity.',
+          '**Section 4 — Critical Objections & Synthesis**: Address feminist/anti-caste concerns (`ensuring Indic philosophy critiques hierarchy rather than shielding it`) and show how **pluralist toleration + structural equality** sustain democratic human rights.',
+        ],
+        modelAnswer:
+          '**1. Introduction: Why Toleration Requires Equality—and Plural Foundations**\nA genuinely just pluralistic democracy faces two inseparable challenges: **building toleration** across profound metaphysical and religious disagreements without collapsing into majoritarian coercion, and **creating substantive equality** where historical caste, racial, or gender hierarchies persist. Unit 4 addresses both fronts by pairing **Ashwani Peetush’s (2015)** non-Eurocentric grounding of human rights and toleration (`pp. 205–228`) with **Bernard and Jan Boxill’s (2003)** defense of affirmative action (`pp. 118–127`) and **M. Majumdar’s (2010)** moral analysis of *sādhāraṇa dharma* versus *svadharma* (`pp. 293–314`).\n\n**2. Ashwani Peetush (2015): Moving Beyond Western Modus Vivendi**\nStandard political theory often narrates toleration as a uniquely European achievement forged after post-Reformation Wars of Religion—either as a Hobbesian **modus vivendi** (`a strategic truce between exhausted opponents`) or **Lockean state neutrality** (`privatizing religion outside civic argument`). **Peetush** exposes two flaws in treating this model as the sole global template: first, a *modus vivendi* endures only while power remains balanced, collapsing once a dominant faction gains unchecked power; second, asserting that human rights belong strictly to Western atomistic individualism alienates non-Western citizens and erases indigenous pluralist traditions.\n\nPeetush proposes **intercultural grounding**: universal constitutional rights attain deeper legitimacy in India when anchored in **positive South Asian philosophical idioms** rather than being viewed as colonial imports.\n\n**3. Three Indic Pillars of Pluralism and Human Rights (`Peetush 2015`)**\n- **Multiplicity (`Jaina Anekāntavāda & Syādvāda`):** Reality (*sat*) is infinitely complex, so every human perspective (*naya*) grasps valid yet partial truth. Epistemic humility dismantles dogmatic absolutism (*ekāntavāda*) and mandates intellectual non-violence—while remaining **perspectival realism rather than moral relativism**, preserving categorical condemnation of *hiṃsā*.\n- **Relational Self (`Upaniṣadic / Advaitic Interconnectedness`):** Whereas liberal atomism often imagines isolated individuals guarding property fences, Upaniṣadic interconnectedness views the self in deep relation with all beings—transforming human-rights care from grudging non-interference into active empathy and shared vulnerability.\n- **Dialogical Civic Courage (`Sikh Mirī-Pīrī`):** Epistemic openness and relational unity could risk passive quietism before tyrants without moral resistance. **Sikh *mirī-pīrī***—integrating temporal justice (*mirī*) with spiritual truth (*pīrī*), vividly embodied in Guru Tegh Bahadur’s sacrifice defending Kashmiri Pandits’ freedom of conscience and the *Guru Granth Sahib*’s inclusion of diverse Hindu and Muslim saints—anchors **active defense of the *other’s* equal dignity**.\n\n**4. Creating Structural Equality: Affirmative Action and Sādhāraṇa Dharma**\nToleration alone cannot heal entrenched socio-economic exclusion. Here Unit 4’s Suggested Readings bridge pluralism to distributive justice:\n- **Affirmative Action (`Boxill & Boxill 2003`):** Boxill and Boxill organize the defense of preferential inclusion around **backward-looking (compensatory)** grounds—rectifying lingering competitive handicaps from historical oppression—and **forward-looking** grounds—creating diverse institutions, accessible role models, and equalized futures. Against “reverse discrimination” complaints, they demonstrate that status-quo “merit” metrics already reflect unearned historical privileges; targeted corrective policy restores fair competition rather than violating it.\n- **Universal Duty Over Station-Duty (`Majumdar 2010`):** Within Indian normative ethics, **M. Majumdar** probes the collision between ***svadharma*** (narrow role- or station-specific duty) and ***sādhāraṇa dharma*** (universal human moral obligation such as *ahiṃsā, satya*, and preventing catastrophe). When structural injustice or collective calamity threatens society, clinging to static *svadharma* becomes ethical evasion—**universal *sādhāraṇa dharma* commands active moral intervention**.\n\n**5. Critical Evaluation and Synthesis**\nSecular and anti-caste critics (`echoing Ambedkar’s radical critique of hierarchical dharma`) rightly caution against romanticizing South Asian traditions: historical caste oppression and communal violence are undeniable realities. **Peetush (2015)** and **Majumdar (2010)** answer this warning not by concealing caste or patriarchy, but by deploying India’s **anti-dogmatic, egalitarian resources**—Jaina *anekāntavāda*, relational unity, Sikh *mirī-pīrī*, and universal *sādhāraṇa dharma*—*alongside* constitutional equality and **Boxill & Boxill’s** corrective justice. Together, **pluralistic toleration** and **affirmative structural equality** form two halves of one coherent democratic ethic.',
+        examinerNote:
+          'Reward essays that weave **all three of Peetush’s pillars** (`anekāntavāda`, `Upaniṣadic interconnectedness`, `Sikh mirī-pīrī`) cleanly into **Boxill & Boxill’s** affirmative action taxonomy and **Majumdar’s** *sādhāraṇa dharma* critique without romanticizing caste.',
+        sourceAnchor: 'Peetush (2015); Boxill & Boxill (2003); Majumdar (2010)',
+      },
+    ],
+  },
+};
+
+export default suite;

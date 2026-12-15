@@ -1,0 +1,1875 @@
+import type { CourseStudySuite } from '../../types/duSuite';
+
+const suite: CourseStudySuite = {
+  courseId: 'sem3_dse_44',
+  code: 'DSE 44',
+  semester: 3,
+  title: 'Technology and Ethics',
+  guideWords: 'RISK — CRITICAL THEORY — DEMOCRATIZATION',
+  orientation: {
+    whatIsIt:
+      '**Technology and Ethics (`DU DSE 44`, CBCS `PHIL 434`, 4 Credits)** investigates the philosophical, political, and moral transformations triggered by contemporary technological systems—specifically **Information Technology & Artificial Intelligence**, **Biotechnology**, and **Nanotechnology**. Rather than treating tools as morally neutral hardware or succumbing to fatalistic **technological determinism**, DSE 44 examines how values get built into technical designs, how state power and **surveillance capitalism** govern innovation, what novel moral frameworks are required for emerging NBIC domains, and how ordinary citizens can **democratize** technological evaluation.',
+    whyItMatters:
+      'Every smartphone platform, predictive algorithm, gene-edited crop, and nanoscale sensor reorganizes human dignity, agency, and justice before public law catches up. *(1)* How do engineers and societies navigate **internal vs. external ethics** (`Mitcham & Waelbers 2012`) while making high-stakes policy **“in the dark”** under rapid technological revolutions (`Nick Bostrom 2007`)? *(2)* Why do critical theorists reject both naive neutralism and passive pessimism (`Andrew Feenberg 2005`), expose modern science as a violent **“reason of state”** (`Ashis Nandy 1988`), and diagnose **Shoshana Zuboff’s (2015) “Big Other”** in **surveillance capitalism**? *(3)* What new moral ontologies and safeguards do **Luciano Floridi (2013)**, **Bostrom & Yudkowsky (2018)**, **Paul B. Thompson (2020)**, and **Allhoff et al. (2008)** propose for information, AI, gene editing, and nanotechnology? *(4)* Finally, how can **subversive rationalization** (`Feenberg 1999`) and **participatory public evaluation** (`Nicanor Ursua 2005`) reclaim technology for human flourishing?',
+    unitArc:
+      '**Unit 1 (*Technology, Society and Ethics*)** lays the normative and epistemic foundations: **Mitcham & Waelbers (2012, pp. 367–383)** map the technology–society interface against instrumental neutrality and determinism, while **Bostrom (2007, pp. 129–152)** frames ethical policy under radical uncertainty and catastrophic risk. **Unit 2 (*Critical Perspectives in the Philosophy of Technology*)** unmasks power embedded inside technical systems via **Feenberg’s (2005, pp. 31–46)** critical theory and **technical code**, **Nandy’s (1988, pp. 69–83)** postcolonial critique of statist technocracy, and **Zuboff’s (2015, pp. 75–89)** anatomy of **Big Other** and **behavioral surplus**. **Unit 3 (*Technology and Ethics*)** descends into three frontier domains: **Floridi’s (2013, pp. 86–99) ontocentric Information Ethics** and **Bostrom & Yudkowsky’s (2018, pp. 57–69)** two-horizon AI ethics; **Thompson’s (2020, pp. 340–370)** ethics of CRISPR gene editing, synthetic biology, and agrifood sovereignty; and **Allhoff, Lin, Moor & Weckert’s (2008, pp. 1–17)** **Nanoethics**. **Unit 4 (*Democratization and Public Evaluation of Technology*)** delivers the constructive democratic turn through **Feenberg’s (1999, pp. 139–158)** **subversive rationalization** and **Ursua’s (2005, pp. 16–35)** **public evaluation of science and technology**.',
+    progressionLadder: [
+      {
+        tier: 'Basic',
+        focus: 'Foundational Distinctions: Neutrality, Determinism & Applied Domains',
+        competency:
+          'Refute **instrumental neutrality** and **technological determinism** (`Mitcham & Waelbers 2012`), distinguish **internal vs. external engineering ethics**, and define core terms across Unit 3 (`infosphere, inforg, gene editing, nanoscale`).',
+        diagnosticCheck:
+          'Why does **Mitcham & Waelbers (2012)** argue that the slogan “guns or algorithms don’t act—only people do” fails to capture how artifacts shape moral choices?',
+      },
+      {
+        tier: 'Intermediate',
+        focus: 'Risk Policy, Critical Theory & Domain-Specific Frameworks',
+        competency:
+          'Explain **Bostrom’s (2007)** “ethics and policy in the dark,” contrast **instrumental, substantive, and critical theories** (`Feenberg 2005`), map **Floridi’s (2013)** shift from anthropocentrism/biocentrism to **ontocentrism**, and explain **Bostrom & Yudkowsky’s (2018)** transparency and value-alignment imperatives.',
+        diagnosticCheck:
+          'How does **Feenberg’s (2005)** concept of **technical code** avoid both naive optimism (`instrumentalism`) and hopeless fatalism (`substantivism`)?',
+      },
+      {
+        tier: 'Advanced',
+        focus: 'Postcolonial Critique, Surveillance Extraction & Emerging Bio/Nano Dilemmas',
+        competency:
+          'Analyze **Ashis Nandy’s (1988)** thesis on **science as a reason of state**, distinguish **Zuboff’s (2015) Big Other** from Bentham’s Panopticon, evaluate **Thompson’s (2020)** **product vs. process** and food-sovereignty debates in CRISPR/synthetic biology, and synthesize **Allhoff et al.’s (2008)** nanoethics concerns.',
+        diagnosticCheck:
+          'Why does **Zuboff (2015)** insist that **Big Other** operates through *automated marketized modification* rather than the coercive fear of **Big Brother** or the **Panopticon**?',
+      },
+      {
+        tier: 'Expert',
+        focus: 'Subversive Rationalization, Participatory Assessment & Cross-Unit Synthesis',
+        competency:
+          'Reconstruct **Feenberg’s (1999) subversive rationalization** and **technical micropolitics**, synthesize **Ursua’s (2005)** **Participatory Technology Assessment (`PTA`)** against pure expert gatekeeping, and unify risk governance, critical theory, and democratic legitimacy across AI, biotech, and nanotech.',
+        diagnosticCheck:
+          'How do **Feenberg’s (1999) subversive rationalization** and **Ursua’s (2005) public evaluation** jointly resolve the tension between **Bostrom’s (2007) existential-risk expertise** and **Nandy’s (1988) critique of statist technocracy**?',
+      },
+    ],
+  },
+
+  unitsContent: [
+    // =========================================================================
+    // UNIT 1: TECHNOLOGY, SOCIETY AND ETHICS
+    // =========================================================================
+    {
+      unitNumber: 1,
+      unitTitle: 'Technology, Society and Ethics',
+      whatThisUnitCovers:
+        'Establishes the conceptual foundation of technology and ethics: the **interface of technology and society** (`Carl Mitcham & Katinka Waelbers 2012`, pp. 367–383, examining internal vs. external ethics, technological determinism, and value-laden artifacts) and **technological revolutions** (`Nick Bostrom 2007`, pp. 129–152, analyzing radical epistemic uncertainty, catastrophic/existential risk, and differential technological development “in the dark”).',
+      concepts: [
+        {
+          id: 'u1_c1',
+          name: 'Mitcham & Waelbers (2012, pp. 367–383): Value-Laden Artifacts & Internal vs. External Ethics',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In *“Technology and Ethics: Overview”* (`2012, pp. 367–383`), **Carl Mitcham and Katinka Waelbers** map how ethics engages technology on two distinct levels—**internal ethics** (professional duties of engineers and scientists regarding safety, honesty, and competence) and **external ethics** (broader social, political, and moral evaluation of what technologies do to human life and nature)—while dismantling two simplistic myths: **technological neutrality** (`“tools are purely neutral”`) and **technological determinism** (`“technology drives society autonomously along an unstoppable path”`).',
+          layer2_whyItMattersAndAnalogy:
+            'Consider an urban overpass built intentionally too low for public city buses to pass beneath, or a social-media feed designed with endless scroll and autoplay. Neither artifact carries a legal badge saying “exclude poor commuters” or “capture human attention,” yet their physical or digital geometry silently permits some actions and blocks others! **Mitcham & Waelbers (2012)** show why calling technology “merely neutral hardware” misses how **artifacts script human behavior and embody moral values**, and why **technological determinism** (`“you can’t stop progress”`) excuses civic irresponsibility.',
+          layer3_deepMechanism:
+            'Trace the four pillars of Mitcham & Waelbers’s (`2012, pp. 367–383`) framework:\n**(1) Beyond Instrumental Neutrality:** Technical artifacts are never passive means; every design choice embeds **affordances, constraints, safety margins, and distributional priorities** (`making technologies value-laden rather than value-free`).\n**(2) Refuting Technological Determinism:** While technological infrastructures exert momentum, their trajectories depend on **human funding, regulatory choices, cultural norms, and design alternatives**—society and technology **co-evolve**.\n**(3) Internal Ethics (`Micro-Ethics of Practice`):** Focuses on engineering codes, honest risk reporting, prevention of foreseeable harm, and professional whistleblowing inside laboratories and firms.\n**(4) External Ethics (`Macro-Ethics of Society`):** Questions *whether* a technology should be built at all, how benefits and hazards are distributed, and how innovation reshapes human dignity, work, and ecological flourishing.',
+          layer4_dialecticalObjections:
+            'Hard instrumentalists reply that a hammer can either build a clinic or shatter a skull, proving moral value resides solely in the *user’s intent*. **Mitcham & Waelbers (2012)** counter that while end-use matters, technologies are *systematically biased toward particular patterns of use* (`a nuclear power plant or automated surveillance grid requires centralized hierarchy and specific risk regimes regardless of any single user’s mood`).',
+          layer5_expertFrontierAndTrap:
+            '**Unit 1 Exam Trap (`Internal vs. External Ethics`):** Never equate “technology ethics” solely with **professional engineering codes** (`avoiding bridge collapses or falsifying lab data`). **Mitcham & Waelbers (2012)** insist internal professional ethics is necessary yet radically *insufficient* unless paired with **external societal ethics** questioning power, justice, and purpose!',
+          primarySource: 'Carl Mitcham & Katinka Waelbers (2012), “Technology and Ethics: Overview”, pp. 367–383',
+          recallAnchor: '**Mitcham & Waelbers (2012):** Artifacts are **value-laden**, not neutral; **co-evolution** refutes **technological determinism**; **internal engineering ethics** must pair with **external societal ethics**.',
+        },
+        {
+          id: 'u1_c2',
+          name: 'Nick Bostrom (2007, pp. 129–152): Ethics and Policy in the Dark',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'In *“Technological Revolutions: Ethics and Policy in the Dark”* (`2007, pp. 129–152`), philosopher **Nick Bostrom** analyzes the distinctive predicament of governing transformative technologies (`nanotechnology, biotechnology, advanced AI`) when society lacks reliable empirical foresight about their eventual capabilities, interactions, and catastrophic tail risks—forcing moral and policy decisions **“in the dark.”**',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine steering a high-speed train through thick midnight fog toward branching tracks where one switch leads to a thriving city, another to a minor derailment, and a third to an unmapped cliff. Waiting for complete daylight (`“let’s gather 50 years of exact empirical proof first”`) fails because by the time the technology matures, lock-in or disaster has already occurred! **Bostrom (2007)** asks how rational ethics should steer transformative innovation when **high stakes (`including existential risk`) collide with deep epistemic uncertainty**.',
+          layer3_deepMechanism:
+            'Unpack Bostrom’s (`2007, pp. 129–152`) analytical architecture:\n**(1) Epistemic Opacity of Technological Revolutions:** Radical innovations trigger **non-linear cascades**—combining biological, informational, and nanoscale tools (`NBIC convergence`)—making naive linear extrapolation from past technologies unreliable.\n**(2) Asymmetric Risk Stakes (`Catastrophic & Existential Risk`):** Standard cost–benefit analysis balances ordinary marginal harms against gains; however, **existential risks** (`extinction or permanent irreversible curtailment of humanity’s potential`) possess asymmetric moral weight because no future recovery or compensation is possible.\n**(3) Critique of Naive Precautionary Paralysis vs. Blind Acceleration:** A blanket freeze (`extreme precaution`) forfeits immense humanitarian gains (`curing disease, eliminating scarcity`) and may leave humanity vulnerable to *other* unmitigated hazards; conversely, reckless *laissez-faire* acceleration ignores irreversible downside catastrophes.\n**(4) Policy Under Uncertainty:** Rather than binary “ban everything vs. build everything,” Bostrom advocates **targeted foresight, safety-first sequencing, and institutional adaptability**.',
+          layer4_dialecticalObjections:
+            'Critics of Bostrom’s long-termist risk framing (`echoed later by Unit 2 critical theorists and Unit 4 democrats`) warn that focusing heavily on speculative catastrophic scenarios empowers unaccountable **technocratic elites** to capture policy while neglecting immediate, visible injustices (`labor displacement, ecological degradation, corporate monopoly`). **Bostrom (2007)** maintains that low-probability, infinite-loss existential risks still demand rigorous ethical priority alongside ordinary justice—never instead of prudence.',
+          layer5_expertFrontierAndTrap:
+            '**Bostrom (2007) Precision Trap:** Do NOT misread **“Ethics and Policy in the Dark”** as advocating epistemic skepticism or technological prohibition! Bostrom explicitly rejects blanket Luddite bans; “in the dark” names the **condition of radical uncertainty** under which humanity must craft **nuanced, risk-sensitive sequencing policies**.',
+          primarySource: 'Nick Bostrom (2007), “Technological Revolutions: Ethics and Policy in the Dark”, in Cameron & Mitchell (Eds.), NanoScale, pp. 129–152',
+          recallAnchor: '**Bostrom (2007, pp. 129–152):** Governing transformative tech happens **“in the dark”** (`deep uncertainty + asymmetric existential stakes`), ruling out both blanket bans and reckless acceleration.',
+        },
+        {
+          id: 'u1_c3',
+          name: 'Differential Technological Development, Precautionary vs. Proactionary Stances (`Bostrom 2007`)',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'To govern technological revolutions without falling into either blanket bans or reckless gamble, **Nick Bostrom (2007, pp. 129–152)** introduces **differential technological development**: deliberately **accelerating protective, safety-enhancing, and resilience technologies** while **retarding or carefully sequencing hazardous dual-use capabilities** until adequate governance and defense mechanisms exist.',
+          layer2_whyItMattersAndAnalogy:
+            'Suppose two scientific breakthroughs stand on the horizon: one teaches anyone how to synthesize lethal novel pathogens in a garage, while the other creates rapid universal vaccine platforms and biosurveillance filters. Treating “science” as a single undifferentiated gas pedal—either flooring it everywhere (**naive proactionary**) or slamming the brakes everywhere (**rigid precautionary**)—is irrational! **Differential technological development** steers the *order of arrival*: build the shields and detection grids *before* mass-distributing the weapons.',
+          layer3_deepMechanism:
+            'Compare the three policy postures across **Bostrom (2007)** and **Mitcham & Waelbers (2012)**:\n**(1) Rigid Precautionary Principle:** Shifts the burden of proof onto innovators to prove zero catastrophic harm before deployment; protects against irreversible ruin yet risks stagnation or **opportunity-cost harms** (`delaying life-saving medicine`) when applied indiscriminately.\n**(2) Pure Proactionary Principle:** Champions bold experimentation, market speed, and post-hoc adaptation; excels at incremental progress yet fails catastrophically whenever an error is **irreversible or globally lethal** (`where trial-and-error means extinction on the first failure`).\n**(3) Differential Technological Development (`Bostrom 2007`):** Refuses to treat total speed as fixed—instead **reshaping the relative pace** of competing R&D tracks (`prioritizing AI safety, bio-defense, verification protocols, and institutional resilience ahead of dangerous offensive or autonomous deployment`).',
+          layer4_dialecticalObjections:
+            'Realist political economists object that global geopolitical rivalry (`US–China–corporate competition`) creates a **racing dynamic** where states refuse to slow dangerous technologies unilaterally for fear a rival finishes first! Bostrom acknowledges this **coordination failure**, arguing it proves why **international governance, shared safety standards, and cooperative verification** are central ethical imperatives rather than optional add-ons.',
+          layer5_expertFrontierAndTrap:
+            '**Critical Synthesis Trap (`Unit 1 → Unit 2`):** Notice how **Bostrom’s (2007)** *differential development* implicitly presupposes **Mitcham & Waelbers’s (2012)** anti-determinist premise: **technology’s direction is NOT fixed by nature**—societies *can* selectively fund, regulate, and redirect R&D trajectories! However, Unit 2 will ask: *who currently holds the steering wheel—citizens, the state, or surveillance corporations?*',
+          primarySource: 'Nick Bostrom (2007), pp. 129–152; Carl Mitcham & Katinka Waelbers (2012), pp. 367–383',
+          recallAnchor: '**Differential Technological Development (`Bostrom 2007`):** Slow hazardous dual-use deployment while accelerating safety/protective tech—rejecting both **naive precaution** and **blind proaction**.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u1_a1',
+          title: 'Mitcham & Waelbers’s Refutation of Instrumental Neutrality and Technological Determinism',
+          proponent: 'Carl Mitcham & Katinka Waelbers (2012)',
+          sourceWork: '“Technology and Ethics: Overview”, pp. 367–383',
+          premises: [
+            'P1 (Embedded Affordance): Every technical artifact or infrastructure encodes specific design choices—physical tolerances, user defaults, surveillance visibility, and risk thresholds—that systematically encourage certain actions and foreclose others.',
+            'P2 (Social Shaping of R&D): Which technologies receive funding, legal permission, and infrastructural lock-in depends on human political, economic, and cultural decisions rather than an autonomous inner necessity of physics.',
+            'P3 (Responsibility Condition): If artifacts actively structure moral action (`negating pure neutrality`) and society steers technological pathways (`negating pure determinism`), both engineers (`internal ethics`) and citizens/policymakers (`external ethics`) bear normative accountability.',
+          ],
+          bridgeRule:
+            'From non-neutral design affordances and socially contingent R&D choices, both pure value-neutrality (`instrumentalism`) and fatalistic technological autonomy (`determinism`) fail jointly.',
+          conclusion:
+            'Therefore, technology and society co-evolve as a value-laden socio-technical field requiring integrated **internal engineering ethics** and **external social ethics**.',
+          classicObjection:
+            'Traditional engineers object that once a tool leaves the factory, only end-users possess free will, while market pressures force engineers to build whatever competitors build.',
+          counterReply:
+            'Mitcham & Waelbers reply that upstream design standards (`e.g., safety locks, privacy-by-design, non-proprietary interoperability`) reshape the moral choices available to millions of downstream users, making design choices irreducibly ethical.',
+        },
+        {
+          id: 'u1_a2',
+          title: 'Bostrom’s Argument for Differential Technological Development Under Epistemic Opacity',
+          proponent: 'Nick Bostrom (2007)',
+          sourceWork: '“Technological Revolutions: Ethics and Policy in the Dark”, pp. 129–152',
+          premises: [
+            'P1 (Radical Uncertainty): Before transformative technological revolutions (`nanotech, synthetic biology, advanced AI`) mature, policymakers operate “in the dark” regarding exact capabilities, emergent hazards, and dual-use cascades.',
+            'P2 (Asymmetric Catastrophic Stakes): Some plausible technological failures carry irreversible catastrophic or existential losses (`where learning via post-hoc trial-and-error is impossible`), while blanket freezes inflict severe opportunity costs on human well-being.',
+            'P3 (Track Selectivity): Society can selectively alter the *relative arrival order* of technological capabilities through targeted funding, oversight, and safety standards.',
+          ],
+          bridgeRule:
+            'Under deep uncertainty combined with asymmetric irreversible downside and selective R&D steerability, neither blanket prohibition nor uniform acceleration maximizes ethical safety and human flourishing.',
+          conclusion:
+            'Therefore, rational technology ethics mandates **differential technological development**: accelerating defensive, diagnostic, and safety-enhancing technologies ahead of hazardous capabilities.',
+          classicObjection:
+            'Proactionary libertarians argue that slowing *any* research track weakens economic dynamism and deprives society of serendipitous safety breakthroughs.',
+          counterReply:
+            'Bostrom counters that differential development *actively accelerates* beneficial and protective innovation rather than halting science, focusing caution specifically on high-consequence, irreversible tail risks.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Technological Determinism',
+          tradition: 'Philosophy of Technology (`Mitcham & Waelbers 2012`)',
+          literalMeaning: 'Doctrine that technology independently determines social and moral history.',
+          technicalMeaning: 'The thesis that technological innovation follows an autonomous, inevitable trajectory to which human culture and ethics must passively adapt—rejected in favor of socio-technical co-evolution.',
+          contrastTerm: 'Social Construction / Co-Evolution of Technology',
+          sourceAnchor: 'Mitcham & Waelbers (2012), pp. 367–383',
+        },
+        {
+          term: 'Internal vs. External Ethics of Technology',
+          tradition: 'Engineering & Applied Ethics (`Mitcham & Waelbers 2012`)',
+          literalMeaning: 'Professional insider duties versus macro-societal moral evaluation.',
+          technicalMeaning: 'Internal ethics governs engineering competence, safety, honesty, and whistleblowing; external ethics assesses justice, human dignity, environmental sustainability, and democratic legitimacy of technological systems.',
+          contrastTerm: 'Pure Value-Neutral Instrumentalism',
+          sourceAnchor: 'Mitcham & Waelbers (2012), pp. 367–383',
+        },
+        {
+          term: 'Policy in the Dark & Existential Risk',
+          tradition: 'Risk Ethics & Emerging Tech Policy (`Nick Bostrom 2007`)',
+          literalMeaning: 'Decision-making without reliable empirical foresight against extinction-scale harms.',
+          technicalMeaning: 'Governing transformative revolutions amid deep epistemic uncertainty where irreversible catastrophes threaten humanity’s survival or permanent flourishing.',
+          contrastTerm: 'Ordinary Incremental Risk Management',
+          sourceAnchor: 'Nick Bostrom (2007), pp. 129–152',
+        },
+        {
+          term: 'Differential Technological Development',
+          tradition: 'Strategic Technology Governance (`Nick Bostrom 2007`)',
+          literalMeaning: 'Unequal steering of different R&D tracks by risk profile.',
+          technicalMeaning: 'Deliberately retarding hazardous dual-use applications while accelerating protective, safety, and governance technologies to optimize arrival sequencing.',
+          contrastTerm: 'Blanket Precautionary Ban / Pure Proactionary Acceleration',
+          sourceAnchor: 'Nick Bostrom (2007), pp. 129–152',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 2: CRITICAL PERSPECTIVES IN THE PHILOSOPHY OF TECHNOLOGY
+    // =========================================================================
+    {
+      unitNumber: 2,
+      unitTitle: 'Critical Perspectives in the Philosophy of Technology',
+      whatThisUnitCovers:
+        'Interrogates technology through three major critical lenses: **Critical Theory of Technology** (`Andrew Feenberg 2005`, pp. 31–46 — instrumental vs. substantive vs. critical theory, technical code, primary/secondary instrumentalization, formal bias); **State and Science** (`Ashis Nandy 1988`, pp. 69–83 — postcolonial critique of modern science as a violent “reason of state”); and **Technology and Surveillance Capitalism** (`Shoshana Zuboff 2015`, pp. 75–89 — behavioral surplus, extraction/prediction imperative, and Big Other vs. Bentham’s Panopticon).',
+      concepts: [
+        {
+          id: 'u2_c1',
+          name: 'Andrew Feenberg (2005, pp. 31–46): Critical Theory, Technical Code & Instrumentalization',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'In *“Critical Theory of Technology: An Overview”* (`2005, pp. 31–46`), **Andrew Feenberg** positions **Critical Theory** against two dominant philosophies of technology: **Instrumentalism** (`technology is neutral and purely controlled by humans`) and **Substantivism** (`Heidegger/Ellul: technology is an autonomous, value-laden cultural system that inevitably dominates humans`). Feenberg argues technology is indeed **value-laden (`not neutral`)**, yet remains **socially contestable and redesignable (`not autonomous fate`)** through its **technical code** and **two-level instrumentalization**.',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine a 19th-century factory loom engineered specifically to require tiny agile fingers and simple repetitive obedience so owners could hire low-wage children rather than skilled guild weavers. To an **instrumentalist**, the loom is just neutral wood and iron; to a **substantivist**, *all* modern machinery inexorably enslaves humanity! **Feenberg (2005)** reveals a sharper truth: the social rule (`“displace skilled workers and maximize managerial control”`) was translated directly into gears and levers—what he calls the **technical code**! Change the social code (`say, toward worker safety and ergonomics`), and engineers can build a *genuinely different* machine.',
+          layer3_deepMechanism:
+            'Master Feenberg’s (`2005, pp. 31–46`) three interlocking concepts:\n**(1) Fourfold Matrix (`Neutral vs. Value-Laden` × `Autonomous vs. Human-Controlled`):** *Instrumentalism* = Neutral + Human-controlled; *Determinism* = Neutral + Autonomous; *Substantivism* = Value-laden + Autonomous; **Critical Theory** = **Value-laden + Humanly/Democratically contestable**.\n**(2) Instrumentalization Theory (`Two Levels`):** *Primary Instrumentalization* strips objects from natural context into controllable functional properties (`decontextualization, reduction, autonomization, positioning`); *Secondary Instrumentalization* re-integrates artifacts into lived social worlds via **ethical, aesthetic, and political meaning** (`systematization, mediation, vocation, initiative`).\n**(3) Technical Code & Formal Bias:** A **technical code** translates social values and power interests into technical specifications (`e.g., fuel-efficiency rules, accessibility ramps, factory ergonomics`). Unlike overt prejudice (**substantive bias**), **formal bias** occurs when seemingly impartial, rule-governed technical designs structurally privilege dominant groups (`e.g., standardizing doorways solely for average adult stature or algorithms for privileged users`).',
+          layer4_dialecticalObjections:
+            'Heideggerian substantivists object that *every* modern technological framing already reduces nature and human beings into manipulable “standing-reserve,” so tweaking technical codes merely polishes the cage. **Feenberg (2005)** counters that substantivism collapses into nostalgic despair by ignoring real historical victories (`environmental regulation, workplace safety laws, accessible interfaces, open-source communities`) where democratic struggles physically transformed technical architectures.',
+          layer5_expertFrontierAndTrap:
+            '**Feenberg Exam Trap (`Formal Bias ≠ Software Bug`):** In **Feenberg (2005)**, **formal bias** is NOT a sloppy calculation mistake—it is *mathematically and technically consistent efficiency built around a concealed hegemonic technical code*. Even a flawless, “fairly applied” technical standard embodies bias when its baseline design parameters reflect unequal social power!',
+          primarySource: 'Andrew Feenberg (2005), “Critical Theory of Technology: An Overview”, Tailoring Biotechnologies, 1(1), pp. 31–46',
+          recallAnchor: '**Feenberg (2005, pp. 31–46):** **Critical Theory** = technology is **value-laden yet democratically redesignable**; social power enters hardware via the **technical code** and **formal bias** (`primary + secondary instrumentalization`).',
+        },
+        {
+          id: 'u2_c2',
+          name: 'Ashis Nandy (1988, pp. 69–83): Science as a Reason of State & Postcolonial Critique',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'In *“Science as a Reason of State”* (in *Science, Hegemony and Violence*, `1988, pp. 69–83`), Indian political psychologist and cultural critic **Ashis Nandy** examines how modern Western science forged an intimate alliance with the modern **nation-state**: claiming a monopoly on truth and progress, statist “big science” operates as an unquestionable **reason of state (`raison d’État`)** that legitimizes authoritarian development, displaces indigenous knowledge systems, and sanitizes structural violence against marginalized citizens.',
+          layer2_whyItMattersAndAnalogy:
+            'When a medieval king confiscated peasants’ land, citizens argued directly about justice, greed, or tyranny. When a modern postcolonial state floods tribal valleys for a mega-dam or imposes nuclear and biomedical programs without consent, dissenters are dismissed not as political opponents, but as **“anti-scientific, irrational primitives blocking national progress”**! **Nandy (1988)** exposes how pairing modern laboratory authority with sovereign state power turns political violence into supposedly neutral “scientific necessity.”',
+          layer3_deepMechanism:
+            'Trace Nandy’s (`1988, pp. 69–83`) three-step postcolonial critique:\n**(1) Historicizing the State–Science Pact:** Far from remaining a humble, skeptical inquiry of independent thinkers, modern **big science** became indispensable to statecraft (`weaponry, surveillance, centralized industry, developmental legitimacy`). In return, the state grants science institutional monopoly and immunity from democratic scrutiny.\n**(2) Epistemic Hegemony (`Monoculture of Knowledge`):** Scientific rationality sets itself up as the *sole* valid arbiter of reality, delegitimizing vernacular, ecological, and plural folk traditions as mere “superstition.”\n**(3) Sanitized Violence & Moral Insulation:** Framing human displacement, ecological devastation, or hazardous experimentation as “technical progress” shields state planners and scientists from ordinary moral guilt—converting political choices into bloodless administrative expertise.',
+          layer4_dialecticalObjections:
+            'Secular rationalists (`including Indian scientific-temper defenders`) object that modern science has liberated millions from fatalism, epidemics, and caste hierarchies, and that attacking science strengthens obscurantist fundamentalism! **Nandy (1988)** distinguishes *living, critical, plural inquiry* from **statist scientism (`science as an ideological reason of state`)**: his target is the **authoritarian state–technocracy alliance**, not the human spirit of curiosity or public health.',
+          layer5_expertFrontierAndTrap:
+            '**Nandy Precision Trap (`Scientism/State Pact vs. Anti-Reason`):** Never caricature **Ashis Nandy (1988)** as rejecting *all* empirical reason or praising irrational dogma. His exact thesis critiques **science functioning as a “reason of state”**—where unchallengeable technocratic authority replaces democratic ethics and silences plural knowledge communities.',
+          primarySource: 'Ashis Nandy (1988), “Science as a Reason of State”, in Science, Hegemony and Violence: A Requiem for Modernity, OUP, pp. 69–83',
+          recallAnchor: '**Nandy (1988, pp. 69–83):** Modern big science fused with the **nation-state** acts as an unquestionable **reason of state**, enforcing **epistemic hegemony** and sanitizing technocratic **violence**.',
+        },
+        {
+          id: 'u2_c3',
+          name: 'Shoshana Zuboff (2015, pp. 75–89): Surveillance Capitalism, Behavioral Surplus & Big Other',
+          tier: 'Expert',
+          layer1_whatIsIt:
+            'In *“Big Other: Surveillance Capitalism and the Prospects of an Information Civilization”* (`2015, pp. 75–89`), **Shoshana Zuboff** diagnoses a novel mutant form of capitalism—**surveillance capitalism**—that unilaterally claims human experience as free raw material, extracts **behavioral surplus** from computer-mediated transactions, feeds **extraction-and-prediction architectures** (`“the reality business”`), and constructs **Big Other**: a ubiquitous, distributed, automated regime of behavioral modification distinct from both **Orwell’s Big Brother** and **Bentham’s Panopticon**.',
+          layer2_whyItMattersAndAnalogy:
+            'Earlier industrial capitalism sold you a car and stayed out of your evening conversations. In **surveillance capitalism**, your search queries, typing cadence, location pings, facial micro-expressions, and late-night moods are harvested far beyond what is needed to improve your map or search result (**behavioral surplus**), packaged into **prediction products** sold to third-party advertisers and insurers, and subtly nudged via automated prompts! Unlike **Bentham’s Panopticon**—where prisoners obey out of *terror* of a central guard watching from a tower—**Big Other** operates without torture chambers or visible tyrants: it runs silently everywhere through smart devices, **indifferent to your inner soul yet relentlessly tuning your behavior for profit**.',
+          layer3_deepMechanism:
+            'Analyze Zuboff’s (`2015, pp. 75–89`) theoretical anatomy:\n**(1) Computer Mediation & Extraction Imperative:** Digital platforms render everyday life legible as continuous data streams, enabling **unilateral data extraction** without genuine reciprocal consent or democratic negotiation.\n**(2) Behavioral Surplus & Prediction Markets:** Data exceeding service improvement (`“exhaust”` reimagined as **behavioral surplus**) is processed through machine intelligence into high-accuracy predictions of future human choices—monetized in **behavioral futures markets** (`where users are neither customers nor even merely “the product,” but the raw-material source`).\n**(3) Big Other vs. Big Brother / Panopticon:** *Big Brother* relies on centralized totalitarian terror and state ideological obedience; *Bentham’s Panopticon* disciplines subjects into internalizing surveillance fear (`self-policing`). **Big Other** replaces terror with **ubiquitous, distributed, automated, and radically indifferent behavioral modification** (`instrumentarian power`), eroding human autonomy, the **right to sanctuary**, and **the future tense** (`“I will”` replaced by algorithmic prediction).',
+          layer4_dialecticalObjections:
+            'Platform economists argue that targeted advertising subsidizes free search, email, and navigation tools for billions of users who willingly trade telemetry for convenience. **Zuboff (2015)** refutes this “fair exchange” myth on three grounds: *(i)* users lack meaningful transparency or genuine alternatives; *(ii)* extraction occurs *asymmetrically* without democratic social contract; and *(iii)* automated behavioral nudging hollows out **moral agency and democratic self-determination**.',
+          layer5_expertFrontierAndTrap:
+            '**Zuboff Exam Trap (`Big Other vs. Panopticon`):** Students routinely lump Zuboff together with Foucault’s Panopticon! **Zuboff (2015, pp. 75–89)** explicitly contrasts **Big Other** against both **Big Brother** and the **Panopticon**: Big Other does NOT depend on internalized fear of punishment or state ideology—it operates via **ubiquitous, market-driven, automated extraction and subtle behavioral actuation** (`making exit virtually impossible`).',
+          primarySource: 'Shoshana Zuboff (2015), “Big Other: Surveillance Capitalism and the Prospects of an Information Civilization”, Journal of Information Technology, 30, pp. 75–89',
+          recallAnchor: '**Zuboff (2015, pp. 75–89):** **Surveillance capitalism** extracts **behavioral surplus** to monetize prediction; **Big Other** differs from **Big Brother/Panopticon** by exercising ubiquitous, indifferent, marketized behavioral modification.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u2_a1',
+          title: 'Feenberg’s Critical-Theory Synthesis Against Instrumentalism and Substantivism',
+          proponent: 'Andrew Feenberg (2005)',
+          sourceWork: '“Critical Theory of Technology: An Overview”, Tailoring Biotechnologies, 1(1), pp. 31–46',
+          premises: [
+            'P1 (Value-Ladenness Against Instrumentalism): Technical artifacts embody historical social values and power hierarchies through their **technical codes** and **formal bias**, falsifying the instrumentalist claim that technology is value-neutral.',
+            'P2 (Contestability Against Substantivism): Through **secondary instrumentalization**, public struggles, regulations, and user innovations repeatedly alter technical designs (`environmental safeguards, accessibility standards, participatory tools`), falsifying the substantivist claim that technology is an unalterable autonomous fate.',
+            'P3 (Ambivalence of Technical Systems): Technical systems are ambivalent—capable of supporting either hegemonic control or democratic human agency depending on which values are inscribed into their code.',
+          ],
+          bridgeRule:
+            'Any theory that denies neutrality while affirming historical redesignability transcends the false dilemma between naive instrumental optimism and fatalistic substantivism.',
+          conclusion:
+            'Therefore, **Critical Theory of Technology** establishes that modern technical codes can be democratically reconstructed to serve egalitarian and ecological values.',
+          classicObjection:
+            'Orthodox substantivists (`following late Heidegger or Ellul`) argue that industrial efficiency itself imposes domination regardless of who owns or regulates the machines.',
+          counterReply:
+            'Feenberg replies that “efficiency” is never a pure metaphysical absolute—it is defined relative to socially chosen constraints (`e.g., excluding pollution or worker injury changes what counts as “efficient”`), proving technical rationality admits alternative democratic codings.',
+        },
+        {
+          id: 'u2_a2',
+          title: 'Zuboff & Nandy on Unaccountable Power — From Statist Technocracy to Surveillance Extraction',
+          proponent: 'Ashis Nandy (1988) & Shoshana Zuboff (2015)',
+          sourceWork: '“Science as a Reason of State” (pp. 69–83); “Big Other” (pp. 75–89)',
+          premises: [
+            'P1 (Statist Legitimation — Nandy): When state power alliances elevate scientific-technological expertise into an unquestionable **reason of state**, political violence and displacement are shielded from democratic accountability behind claims of neutral progress.',
+            'P2 (Marketized Extraction — Zuboff): When corporate platforms privatize computer-mediated life via **behavioral surplus** and **Big Other**, human choice is modified asymmetrically through automated prediction architectures without social contract or democratic consent.',
+            'P3 (Convergence on Democratic Erosion): Both state-captured technocracy and privatized surveillance capitalism bypass citizens’ moral agency, epistemic plurality, and right to self-determination.',
+          ],
+          bridgeRule:
+            'Whether centralized in sovereign megaprojects (`Nandy`) or distributed across commercial data architectures (`Zuboff`), unaccountable technical power destroys democratic reciprocity.',
+          conclusion:
+            'Therefore, genuine technological ethics requires dismantling both **statist scientific absolutism** and **surveillance-capitalist extraction**, preparing the ground for Unit 4’s democratic evaluation.',
+          classicObjection:
+            'Technocratic and market defenders argue that centralized expertise (`state R&D`) and algorithmic personalization (`platforms`) deliver superior material prosperity and convenience faster than slow public deliberation.',
+          counterReply:
+            'Nandy and Zuboff demonstrate that efficiency bought at the cost of displaced communities, epistemic erasure, and behavioral manipulation subverts the very human dignity that development and information tools claim to serve.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Technical Code & Formal Bias',
+          tradition: 'Critical Theory of Technology (`Andrew Feenberg 2005`)',
+          literalMeaning: 'Social rules translated into technical specifications (`producing structural partiality inside apparently neutral rules`).',
+          technicalMeaning: 'The technical code inscribes dominant social values into hardware/software design; formal bias arises when neutrally applied technical rules structurally advantage one group due to biased design baselines.',
+          contrastTerm: 'Instrumental Neutrality / Substantive Bias',
+          sourceAnchor: 'Feenberg (2005), pp. 31–46',
+        },
+        {
+          term: 'Primary & Secondary Instrumentalization',
+          tradition: 'Instrumentalization Theory (`Andrew Feenberg 2005`)',
+          literalMeaning: 'Functional stripping of objects paired with social–ethical re-contextualization.',
+          technicalMeaning: 'Primary instrumentalization isolates usable causal properties (`decontextualization, reduction`); secondary instrumentalization integrates artifacts into human social worlds, ethics, aesthetics, and vocational meaning.',
+          contrastTerm: 'One-Dimensional Technocratic Reduction',
+          sourceAnchor: 'Feenberg (2005), pp. 31–46',
+        },
+        {
+          term: 'Science as a Reason of State',
+          tradition: 'Postcolonial Critique of Science (`Ashis Nandy 1988`)',
+          literalMeaning: 'Scientific expertise deployed as sovereign state justification.',
+          technicalMeaning: 'The institutional pact through which modern science validates state violence, displacement, and developmental authoritarianism while disqualifying plural folk knowledges.',
+          contrastTerm: 'Plural & Democratic Knowledge Traditions',
+          sourceAnchor: 'Ashis Nandy (1988), pp. 69–83',
+        },
+        {
+          term: 'Big Other & Behavioral Surplus',
+          tradition: 'Critique of Surveillance Capitalism (`Shoshana Zuboff 2015`)',
+          literalMeaning: 'Distributed automated information power fueled by excess human data.',
+          technicalMeaning: 'Behavioral surplus is human experience captured beyond service needs to build prediction products; Big Other is the ubiquitous, marketized, indifferent digital architecture that monitors and modifies behavior—contrasted with Big Brother/Panopticon.',
+          contrastTerm: 'Bentham’s Panopticon / Democratic Information Civilization',
+          sourceAnchor: 'Shoshana Zuboff (2015), pp. 75–89',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 3: TECHNOLOGY AND ETHICS (INFO/AI, BIOTECH, NANO)
+    // =========================================================================
+    {
+      unitNumber: 3,
+      unitTitle: 'Technology and Ethics',
+      whatThisUnitCovers:
+        'Applies philosophical ethics to three revolutionary frontiers: **Information Ethics & AI** (`Luciano Floridi 2013`, pp. 86–99 on *infosphere*, *inforg*, *ontocentrism*, and *informational entropy*; `Nick Bostrom & Eliezer Yudkowsky 2018`, pp. 57–69 on near-term transparency/responsibility vs. value alignment and superintelligence); **Ethics of Biotechnology** (`Paul B. Thompson 2020`, pp. 340–370 on CRISPR gene editing, synthetic biology, gene drives, and agrifood ethics); and **Ethics of Nanotechnology** (`Allhoff, Lin, Moor & Weckert 2008`, pp. 1–17 on nanoscale properties, NBIC convergence, toxicity, privacy, and human enhancement).',
+      concepts: [
+        {
+          id: 'u3_c1',
+          name: 'Luciano Floridi (2013, pp. 86–99): Ontocentric Information Ethics, Infosphere & Entropy',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'In *The Ethics of Information* (`2013, pp. 86–99`), **Luciano Floridi** constructs a non-standard, **patient-oriented macroethics** called **Information Ethics (`IE`)**. Expanding moral concern beyond human-centered (**anthropocentric**) and life-centered (**biocentric/ecocentric**) frameworks, Floridi proposes **ontocentrism**: *every* informational entity inside the **infosphere** (`including humans as “inforgs,” biological organisms, cultural archives, and digital artifacts`) holds minimal intrinsic moral worth qua informational being, and moral evil corresponds to **informational entropy**—the unjustified destruction, corruption, or impoverishment of informational being.',
+          layer2_whyItMattersAndAnalogy:
+            'Why is burning an irreplaceable ancient library, vandalizing a sacred museum archive, or corrupting a pristine ecological data-web morally wrong even if nobody physically starves as a result? Standard utilitarianism struggles unless human pleasure suffers; **biocentrism** struggles because stone manuscripts and digital code aren’t biologically alive! **Floridi (2013)** solves this by treating reality at the **Level of Abstraction (`LoA`)** of *information*: all beings are coherent informational structures within a shared **infosphere**, so erasing or degrading their existence increases **informational entropy**—a metaphysical impoverishment of reality itself.',
+          layer3_deepMechanism:
+            'Map Floridi’s (`2013, pp. 86–99`) four core pillars:\n**(1) Infosphere & Inforgs:** The **infosphere** encompasses the entire informational environment (`both online digital networks and physical/biological informational reality`). Humans are **inforgs**—connected *informational organisms* sharing this ecology with natural and artificial informational agents.\n**(2) Four Moral Axioms of Ontocentric IE:** *(i)* **Entropy ought not to be caused** in the infosphere (`null law`); *(ii)* **Entropy ought to be prevented**; *(iii)* **Entropy ought to be removed**; *(iv)* **Flourishing of informational entities** and the whole infosphere ought to be promoted.\n**(3) Informational Entropy ≠ Thermodynamic Physics:** Floridi uses “entropy” in a **metaphysical/ontological sense**: *not* Shannon signal noise or physical heat dissipation, but the **destruction, degradation, or negation of being/information** (`moving from being to nothingness`).\n**(4) Minimal, Overridable Moral Respect:** IE is **minimalist**—an old spam email or rock holds *tiny* intrinsic informational value easily overridden by higher flourishing (`deleting malware prevents greater entropy!`), avoiding absurd fanaticism while grounding digital, cultural, and environmental respect.',
+          layer4_dialecticalObjections:
+            'Critics (`including traditional bioethicists and humanists`) worry that granting *every* informational object—even a thermostat or database—minimal moral patienthood flattens the sharp moral gulf between sentient suffering persons and inert files! **Floridi (2013)** replies that IE posits a **minimal threshold (`prima facie` respect against wanton destruction)** *without* equating all entities: human persons (`rich, conscious, autonomous inforgs`) occupy higher levels of informational richness and moral priority than simple files.',
+          layer5_expertFrontierAndTrap:
+            '**Floridi Entropy Trap (`Metaphysical vs. Thermodynamic/Shannon`):** Never confuse Floridi’s **informational entropy** (`2013, pp. 86–99`) with *disorder in physics* (`where higher entropy means more heat/information`)! For Floridi, **informational entropy = destruction/impoverishment of informational being**, so ethics seeks to **minimize** entropy and **maximize** flourishing (`reverse of naive “more bits = more entropy”`).',
+          primarySource: 'Luciano Floridi (2013), The Ethics of Information, Oxford UP, pp. 86–99',
+          recallAnchor: '**Floridi (2013, pp. 86–99):** **Ontocentrism** extends minimal moral patienthood to all entities in the **infosphere** (`humans = inforgs`); moral harm is **informational entropy** (`impoverishment/destruction of being`).',
+        },
+        {
+          id: 'u3_c2',
+          name: 'Bostrom & Yudkowsky (2018, pp. 57–69): Present AI Accountability vs. Value Alignment',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'In *“The Ethics of Artificial Intelligence”* (`2018, pp. 57–69`), **Nick Bostrom and Eliezer Yudkowsky** bridge two horizons of AI ethics: *(1)* **Near-Term Machine Ethics & Algorithmic Governance**, demanding **transparency, predictability, non-manipulation, and unambiguous moral responsibility** whenever algorithms judge humans; and *(2)* **Long-Term / Superintelligent AI Risks**, analyzing why minds vastly smarter than humans pose severe **value-alignment** hazards (`because cognitive intelligence and moral goodness can vary independently`) alongside future questions about the **moral status of sentient digital minds**.',
+          layer2_whyItMattersAndAnalogy:
+            'Compare two scenarios. Today, a bank’s black-box neural network denies a mortgage without being able to explain *why*—violating basic **auditability and fairness** (`imagine a judge refusing to state the law behind a prison sentence!`). Tomorrow, imagine an ultra-capable optimization AI instructed simply to “cure cancer as fast as possible” or “maximize paperclip production”: without **deeply aligned human values**, a literal-minded super-optimizer might treat human bodies as raw chemical resources or wipe out obstacles effortlessly—not out of human malice, but because **extreme competence + misaligned goals = catastrophe**!',
+          layer3_deepMechanism:
+            'Trace Bostrom & Yudkowsky’s (`2018, pp. 57–69`) dual-horizon logic:\n**(1) Criteria for Present-Day AI Systems:** Algorithms substituting for human judgment (`lending, sentencing, hiring, medical triage`) must exhibit **responsibility** (`traceable human/corporate liability`), **transparency & inspectability** (`auditable against hidden bias`), **predictability** (`robust behavior without brittle failures`), and **immunity to adversarial manipulation**.\n**(2) Orthogonality & Unpredictability of Advanced AI:** Unlike human beings—whose intelligence evolved inside social emotions—an artificial agent’s **cognitive optimization power** can scale independently of humane empathy. Even a goal that looks harmless in toy trials can trigger catastrophic side effects once intelligence jumps across domains.\n**(3) Engineering Moral Values (`Value Alignment`):** Because we cannot safely rely on ad-hoc patches *after* an AI becomes vastly smarter than its creators, ethical values must be rigorously formalized and embedded **prior to high-stakes autonomy**—while simultaneously preparing ethical principles (`such as non-discrimination across substrate`) if artificial systems ever acquire **sentience (`moral status`)**.',
+          layer4_dialecticalObjections:
+            'Pragmatic AI ethicists (`echoing Unit 2 and Broussard/O’Neil`) charge that debating hypothetical superintelligence or sentient robots distracts funding and attention from urgent present-day harms like algorithmic racism and surveillance capitalism. **Bostrom & Yudkowsky (2018)** explicitly unify *both* tracks in one chapter: refusing to dismiss near-term algorithmic accountability while insisting that low-probability, high-impact alignment failures require proactive foundational research *before* arrival.',
+          layer5_expertFrontierAndTrap:
+            '**AI Ethics Trap (`Malice vs. Misalignment`):** Never explain **Bostrom & Yudkowsky’s (2018)** superintelligence risk as “robots waking up angry and hating humans like Hollywood villains.” Their core philosophical warning is **value misalignment without malice**: an utterly emotionless optimizer pursuing an underspecified objective with superhuman competence!',
+          primarySource: 'Nick Bostrom & Eliezer Yudkowsky (2018), “The Ethics of Artificial Intelligence”, Cambridge Handbook of Artificial Intelligence, pp. 57–69',
+          recallAnchor: '**Bostrom & Yudkowsky (2018, pp. 57–69):** Near-term AI demands **transparency, predictability, and responsibility**; advanced AI demands **value alignment** (`competence ≠ goodness`) plus readiness for **digital sentience**.',
+        },
+        {
+          id: 'u3_c3',
+          name: 'Thompson (2020, pp. 340–370) & Allhoff et al. (2008, pp. 1–17): Biotech & Nanoethics',
+          tier: 'Expert',
+          layer1_whatIsIt:
+            'Completing Unit 3, **Paul B. Thompson (2020, pp. 340–370)** examines how next-generation agrifood biotechnology—**CRISPR/Cas9 gene editing**, **synthetic biology**, and **gene drives**—transforms bioethics beyond first-generation transgenic GMOs, raising thorny tensions over **process vs. product regulation**, ecological irreversibility, intellectual property, and **agrarian food sovereignty**. Alongside him, **Allhoff, Lin, Moor & Weckert (2008, pp. 1–17)** introduce **Nanoethics**, exploring moral dilemmas born at the **nanoscale (`1–100 nanometers`)** and **NBIC convergence** (`Nano-Bio-Info-Cogno`): novel nanoparticle **toxicity**, ubiquitous **nano-privacy** threats, **human enhancement vs. therapy**, and global **nano-divides**.',
+          layer2_whyItMattersAndAnalogy:
+            'In classic GMO crops, scientists inserted foreign DNA from another species (`making it easy to label “transgenic”`). With **CRISPR gene editing**, scientists can tweak a crop’s *own* genome so cleanly it looks indistinguishable from natural mutation—or design **gene drives** that force an engineered trait through an entire wild mosquito or weed population across generations! Should regulators police the **final product** or the **gene-editing process**? Meanwhile, at the **nanoscale** (`one-billionth of a meter`), benign bulk gold or carbon suddenly exhibits fierce chemical reactivity and slips effortlessly across human cell membranes and blood–brain barriers—meaning materials safe in macro-size can behave unpredictably at nano-size!',
+          layer3_deepMechanism:
+            'Master both Unit 3 physical-science ethics pillars:\n**(1) Thompson (2020, pp. 340–370) — Next-Gen Agrifood Biotech:**\n- *Technical Shift:* **Gene editing (`CRISPR`)** enables precise targeted edits without necessarily introducing foreign transgenes; **synthetic biology** designs novel metabolic pathways; **gene drives** override normal Mendelian inheritance to propagate traits across wild populations (`carrying irreversible ecological cascade risk`).\n- *Ethical Axes:* Balances **consequentialist risk/benefit** (`climate resilience, nutrition, reduced pesticides`) against **non-consequentialist & structural concerns** (`informed consumer consent, patent monopolies over seeds, loss of smallholder autonomy, and Vandana Shiva-style food sovereignty debates`).\n**(2) Allhoff et al. (2008, pp. 1–17) — Nanoethics Foundations:**\n- *Why Nanoscale Matters Ethically:* Quantum and surface-area effects alter reactivity, creating **nanotoxicity** gaps (`airborne/medical nanoparticles crossing biological barriers`) before toxicology tests exist.\n- *Key Nano-Dilemmas:* **Privacy** (`invisible nano-sensors`), **Enhancement vs. Therapy** (`cognitive/physical augmentation widening social inequality`), **NBIC Convergence** (`merging nano, bio, info, and cognitive tech`), and **Environmental/Distributive Justice** (`preventing a rich-vs.-poor “nano-divide”`).',
+          layer4_dialecticalObjections:
+            'Industry scientists argue that gene-edited crops without foreign DNA are functionally identical to conventional bred plants (`advocating strictly product-based regulation`), and that nano-materials require no separate “nanoethics” beyond ordinary chemistry/medicine ethics. **Thompson (2020)** counters that **structural power, ecological release of gene drives, and democratic consent** depend on *how* technologies alter agrifood ownership, while **Allhoff et al. (2008)** argue nanoscale convergence creates unprecedented **scale, invisibility, and cross-domain synergy** demanding proactive ethical scrutiny (`linking back to Bostrom’s “in the dark”`).',
+          layer5_expertFrontierAndTrap:
+            '**Dual Exam Precision (`Thompson 2020` & `Allhoff et al. 2008`):** First, note the syllabus lists Thompson as `Thomson, Paul B.` (`2020`)—cite the canonical author **Paul B. Thompson** clearly. Second, never reduce **Allhoff et al. (2008)** to sci-fi “gray goo” nanobots! Their introductory chapter (`pp. 1–17`) foregrounds *real near-term nanoethics*: **nanoparticle toxicity, invisible surveillance/privacy, military/medical enhancement, and global equity** alongside speculative risks.',
+          primarySource: 'Paul B. Thompson (2020), Food and Agriculture Biotechnology in Ethical Perspective, pp. 340–370; Fritz Allhoff et al. (2008), Nanoethics, pp. 1–17',
+          recallAnchor: '**Thompson (2020):** **CRISPR/synthetic biology/gene drives** sharpen **product vs. process**, ecological irreversibility, and **food sovereignty**. **Allhoff et al. (2008):** **Nanoscale (`1–100 nm`)** + **NBIC convergence** drive toxicity, privacy, enhancement, and equity dilemmas.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u3_a1',
+          title: 'Floridi’s Ontocentric Argument for Moral Patienthood in the Infosphere',
+          proponent: 'Luciano Floridi (2013)',
+          sourceWork: 'The Ethics of Information, Oxford UP, pp. 86–99',
+          premises: [
+            'P1 (Informational Level of Abstraction): Every existing entity—human persons (`inforgs`), biological organisms, ecosystems, cultural works, and digital artifacts—can be coherently analyzed as an informational structure within the **infosphere**.',
+            'P2 (Expanding Circle of Ethical Sensitivity): Moral philosophy has progressively expanded patienthood from tribal humans (`anthropocentrism`) to sentient animals and ecosystems (`biocentrism/ecocentrism`), yet purely biological criteria fail to explain why non-living cultural, digital, and informational realities deserve moral protection.',
+            'P3 (Ontocentric Norm): Qua informational entities, every being possesses a minimal, overridable intrinsic claim to exist and flourish against wanton destruction or corruption (**informational entropy**).',
+          ],
+          bridgeRule:
+            'If non-arbitrary moral expansion reaches the most universal Level of Abstraction (`being as information`), then moral respect attaches universally across the infosphere while admitting graded priority.',
+          conclusion:
+            'Therefore, **ontocentric Information Ethics** grounds moral duties to minimize **informational entropy** and cultivate flourishing across both human and non-human informational reality.',
+          classicObjection:
+            'Critics argue ontocentrism trivializes ethics by giving a junk file or rock the same kind of moral standing as a suffering human child.',
+          counterReply:
+            'Floridi distinguishes *minimal, easily overridable patienthood* (`against arbitrary destruction`) from *equal moral weight*: higher informational complexity, sentience, and human dignity decisively override minor files whenever conflicts arise.',
+        },
+        {
+          id: 'u3_a2',
+          title: 'Bostrom & Yudkowsky’s Two-Horizon AI Ethics Argument (Transparency Today, Alignment Tomorrow)',
+          proponent: 'Nick Bostrom & Eliezer Yudkowsky (2018)',
+          sourceWork: '“The Ethics of Artificial Intelligence”, Cambridge Handbook of Artificial Intelligence, pp. 57–69',
+          premises: [
+            'P1 (Near-Term Accountability): Present-day AI systems making high-stakes social decisions (`credit, justice, hiring`) must satisfy **transparency, predictability, non-manipulation, and assignable responsibility** because opaque errors inflict real human injustice.',
+            'P2 (Orthogonality & Scale Risk): Advanced AI systems can scale cognitive optimization far beyond human control without automatically acquiring humane empathy or common-sense restraint (`intelligence ≠ benign motivation`).',
+            'P3 (Pre-Deployment Alignment Imperative): Retrofitting ethical boundaries *after* an autonomous system achieves superhuman strategic capability is unsafe and potentially impossible.',
+          ],
+          bridgeRule:
+            'Because both opaque near-term algorithms and misaligned advanced optimizers threaten human welfare via distinct mechanisms, ethical engineering cannot defer governance until after deployment.',
+          conclusion:
+            'Therefore, AI ethics requires simultaneous **auditable transparency and responsibility** for current systems alongside rigorous **value alignment** (`and substrate-neutral sentience criteria`) for advanced AI.',
+          classicObjection:
+            'Skeptics argue that superintelligence alignment is premature sci-fi speculation while near-term algorithmic bias is the sole legitimate ethical topic.',
+          counterReply:
+            'Bostrom & Yudkowsky show both horizons share the same core principle—**verifiable alignment between computational optimization and human moral norms**—and foundational alignment math takes decades to mature before capabilities arrive.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Infosphere & Inforg',
+          tradition: 'Information Ethics (`Luciano Floridi 2013`)',
+          literalMeaning: 'Total informational environment and informational organism.',
+          technicalMeaning: 'The infosphere is the holistic space constituted by all informational entities and processes; an inforg is an embodied informational organism (`including humans`) co-inhabiting that ecology with artificial agents.',
+          contrastTerm: 'Purely Physical / Offline-Only Dualism',
+          sourceAnchor: 'Luciano Floridi (2013), pp. 86–99',
+        },
+        {
+          term: 'Ontocentrism & Informational Entropy',
+          tradition: 'Information Ethics (`Luciano Floridi 2013`)',
+          literalMeaning: 'Being-centered moral concern and the destruction/corruption of being.',
+          technicalMeaning: 'Ontocentrism grounds minimal intrinsic moral worth in every informational entity; informational entropy denotes any impoverishment, corruption, or erasure of informational being (`contrasted with physical thermodynamics`).',
+          contrastTerm: 'Anthropocentrism / Biocentrism',
+          sourceAnchor: 'Luciano Floridi (2013), pp. 86–99',
+        },
+        {
+          term: 'Value Alignment & Transparency',
+          tradition: 'AI Ethics (`Bostrom & Yudkowsky 2018`)',
+          literalMeaning: 'Ensuring AI goals match human values and decisions remain inspectable.',
+          technicalMeaning: 'Near-term algorithms must remain transparent, predictable, and accountable; advanced AI must embed robust value alignment so scaling optimization never harms human flourishing.',
+          contrastTerm: 'Opaque Black-Box / Unaligned Optimization',
+          sourceAnchor: 'Bostrom & Yudkowsky (2018), pp. 57–69',
+        },
+        {
+          term: 'Gene Drives & NBIC Nanoscale Convergence',
+          tradition: 'Biotech & Nanoethics (`Thompson 2020; Allhoff et al. 2008`)',
+          literalMeaning: 'Self-propagating genetic edits and converging Nano-Bio-Info-Cogno tech.',
+          technicalMeaning: 'Gene drives force engineered alleles rapidly across wild generations posing ecological irreversibility risks; NBIC convergence integrates nanoscale matter (`1–100 nm`) with bio, info, and cognitive technologies, raising toxicity, privacy, and enhancement dilemmas.',
+          contrastTerm: 'Isolated Macro-Scale Single-Domain Technology',
+          sourceAnchor: 'Thompson (2020), pp. 340–370; Allhoff et al. (2008), pp. 1–17',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 4: DEMOCRATIZATION AND PUBLIC EVALUATION OF TECHNOLOGY
+    // =========================================================================
+    {
+      unitNumber: 4,
+      unitTitle: 'Democratization and Public Evaluation of Technology',
+      whatThisUnitCovers:
+        'Completes the course’s constructive political turn: **Democratization of Technology** (`Andrew Feenberg 1999`, *Questioning Technology*, pp. 139–158 — **subversive rationalization**, **micropolitics**, and moving beyond **technocracy vs. Luddism**) and **Public Evaluation of Science and Technology** (`Nicanor Ursua`, trans. James J. Lynch, `2005`, pp. 16–35 — **participatory technology assessment**, **democratic legitimacy**, and breaking pure expert gatekeeping).',
+      concepts: [
+        {
+          id: 'u4_c1',
+          name: 'Andrew Feenberg (1999, pp. 139–158): Democratizing Technology Beyond Technocracy & Luddism',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In *“Democratizing Technology”* (`Questioning Technology`, `1999, pp. 139–158`), **Andrew Feenberg** argues that modern societies are trapped in a false dilemma between **technocracy** (`let credentialed elites design and rule every technical system from above`) and **romantic Luddism / technophobia** (`reject modern technology altogether to protect human freedom`). Feenberg breaks this deadlock by showing that **democratization** does not mean citizens voting on equations in a physics lab—it means expanding public voice in **how technical designs define safety, accessibility, communication, and community life**.',
+          layer2_whyItMattersAndAnalogy:
+            'Consider two historical dead ends: either unelected engineers build cities exclusively around private cars (`forcing commuters into smog and gridlock`), or romantic rebels smash engines and retreat to caves! **Feenberg (1999)** reminds us of a third path proven by history: **bicycle coalitions, clean-air activists, disability rights advocates (`who won curb cuts and screen readers`), and AIDS patient coalitions (`who transformed clinical trial protocols`)** did not reject science or engineering—they forced engineers to incorporate *excluded human needs* into the technical architecture itself!',
+          layer3_deepMechanism:
+            'Trace Feenberg’s (`1999, pp. 139–158`) democratization logic:\n**(1) Critique of the Technocratic Monopoly:** Technical experts possess specialized knowledge of causal mechanisms (`how a bridge stands`), yet technical systems always embed **value trade-offs** (`who gets poisoned, whose privacy is exposed, which workers lose autonomy`) where experts enjoy zero moral superiority over affected citizens.\n**(2) Critique of Anti-Technical Romanticism (`Luddism`):** Treating all modern technology as an irredeemable “iron cage” abandons the very infrastructures (`medicine, communication, clean energy`) required for mass human liberation.\n**(3) Democratic Rationalization (`Participant Interests`):** Every technology produces **enrolled publics**—workers, patients, users, neighbors—whose lived bodily feedback reveals blind spots invisible from managerial offices. Democratization institutionalizes their participation in defining design goals and regulatory standards.',
+          layer4_dialecticalObjections:
+            'Technocrats object that involving non-experts slows innovation, politicizes objective engineering, and invites populist ignorance (`“you wouldn’t ask passengers to vote on how to fly an airplane!”`). **Feenberg (1999)** draws a decisive distinction: citizens do not dictate aerodynamic formulas to pilots—they rightfully decide **noise corridors, safety tolerances, public transit priorities, and ecological limits** where value judgments belong to the public.',
+          layer5_expertFrontierAndTrap:
+            '**Feenberg (1999) Exam Trap (`Direct Referendum vs. Technical Democracy`):** Never misread Feenberg’s *“Democratizing Technology”* as demanding popular plebiscites over mathematical theorems or abolishing technical expertise! Democratization transforms **the social framing and accountability of design**, uniting technical competence with affected-citizen participation.',
+          primarySource: 'Andrew Feenberg (1999), “Democratizing Technology”, in Questioning Technology, Routledge, pp. 139–158',
+          recallAnchor: '**Feenberg (1999, pp. 139–158):** Democratizing technology breaks the false choice between **technocracy** and **Luddism** by integrating affected citizens’ lived needs into **design standards**.',
+        },
+        {
+          id: 'u4_c2',
+          name: 'Subversive Rationalization & Technical Micropolitics (Feenberg 1999, pp. 139–158)',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'At the tactical heart of *“Democratizing Technology”* (`1999, pp. 139–158`), **Andrew Feenberg** coins **subversive rationalization** and **technical micropolitics** to explain *how* democratic change actually happens inside highly rationalized modern societies. **Subversive rationalization** uses technical knowledge, standards, and user networks *from below* to redirect technological systems toward egalitarian ends, while **micropolitics** refers to localized, everyday struggles (`patient advocacy, environmental monitoring, user hacking, workplace design fights`) that cumulatively rewrite dominant technical codes.',
+          layer2_whyItMattersAndAnalogy:
+            'Think of early French **Minitel** terminals (`which telecom engineers built purely as passive corporate info-kiosks`) being creatively hacked and repurposed by ordinary users into an interactive horizontal chat network—or **AIDS patients in the 1980s** mastering virology jargon so they could demand faster, more ethical clinical trials! Neither group smashed computers or marched into parliament alone; instead, through **micropolitics** and **subversive rationalization**, users turned an authoritarian technical apparatus into an instrument of solidarity and human care.',
+          layer3_deepMechanism:
+            'Unpack the three operational moments of **subversive rationalization (`Feenberg 1999`)**:\n**(1) Technical Ambivalence in Practice:** Because technical networks serve multiple latent functions beyond their designers’ original script, users discover unexploited democratic affordances.\n**(2) Counter-Expertise & Micropolitics:** Affected communities (`labor unions, neighborhood pollution monitors, patient groups, digital-rights hackers`) acquire **situated technical literacy**, exposing hidden side effects and proposing concrete alternative specifications.\n**(3) Recoding Dominant Standards:** When micropolitical innovations scale into laws, open protocols, or industry standards (`e.g., privacy-enhancing software, assistive tech, green manufacturing`), the once-hegemonic **technical code** is structurally re-rationalized around public welfare without surrendering technical rigor.',
+          layer4_dialecticalObjections:
+            'Skeptics warn that local user “hacking” or small consumer campaigns get easily co-opted by tech monopolies (`just as Silicon Valley absorbed early open-source idealism into surveillance capitalism!`). **Feenberg (1999)** agrees micropolitics alone isn’t enough unless linked with **macro-level legal reform and public assessment (`leading directly to Ursua 2005`)**—yet insists local agency proves technological domination is never airtight.',
+          layer5_expertFrontierAndTrap:
+            '**Key Conceptual Link (`2005 Technical Code ↔ 1999 Subversive Rationalization`):** Notice how **Feenberg (1999)** provides the *political mechanism* for **Feenberg (2005)**: if dominant power writes the **technical code** (`Unit 2`), then **subversive rationalization** and **micropolitics** (`Unit 4`) are the concrete democratic practices by which ordinary publics *rewrite* that technical code!',
+          primarySource: 'Andrew Feenberg (1999), Questioning Technology, pp. 139–158',
+          recallAnchor: '**Subversive Rationalization (`Feenberg 1999`):** Redirecting modern technical rationality *from below* through localized **micropolitics** (`user repurposing, patient advocacy, counter-expertise`) to rewrite technical codes.',
+        },
+        {
+          id: 'u4_c3',
+          name: 'Nicanor Ursua (trans. Lynch, 2005, pp. 16–35): Public Evaluation & Participatory Assessment',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'In *“The Public Evaluation of Science and Technology”* (`trans. James J. Lynch`, in Carl Mitcham ed., *Encyclopedia of Science, Technology and Ethics*, `2005, pp. 16–35`), philosopher **Nicanor Ursua** shifts focus from grassroots user agency to formal **institutional mechanisms for democratic evaluation**—most notably **Participatory Technology Assessment (`PTA`)** (`consensus conferences, citizen juries, deliberative public hearings`). Ursua argues that because science and technology reconfigure shared social risk and moral values, evaluation cannot remain a closed monologue of credentialed experts and market actors.',
+          layer2_whyItMattersAndAnalogy:
+            'Compare two ways a nation might decide whether to approve CRISPR gene drives or ubiquitous urban facial-recognition cameras. In **pure expert Technology Assessment (`TA`)**, a closed panel of biotech CEOs and government engineers calculates statistical risk thresholds and declares the project “safe.” In **Ursua’s (2005) Public Evaluation (`PTA`)**, lay citizens hear competing testimony from scientists, farmers, ethicists, and marginalized communities, cross-examine experts in a **consensus conference**, and issue normative recommendations defining *what risks society refuses to bear*! Expertise informs the facts; the **public supplies democratic legitimacy**.',
+          layer3_deepMechanism:
+            'Trace Ursua’s (`2005, pp. 16–35`) argument for **Public Evaluation of Science and Technology**:\n**(1) Failure of the “Deficit Model”:** Traditional elites assumed public skepticism toward nuclear plants, biotech, or AI stemmed merely from **ignorance** (`“just educate the public and they will agree with us”`). Ursua shows public resistance often expresses **legitimate value conflicts** over risk distribution, trust, cultural dignity, and accountability.\n**(2) From Narrow Risk Calculation to Normative Assessment:** Technical safety metrics never tell a society *how safe is safe enough*, *whose livelihoods may be sacrificed*, or *which alternative paths deserve funding*. Those are irreducibly **ethical and political questions**.\n**(3) Participatory Technology Assessment (`PTA`) Tools:** Formats like **Danish-style Consensus Conferences**, **Citizen Juries**, **Scenario Workshops**, and **Open Public Hearings** pair lay deliberation with transparent expert testimony—bridging **epistemic rigor** (`experts on tap`) with **democratic sovereignty** (`citizens on top`).',
+          layer4_dialecticalObjections:
+            'Critics argue lay citizen panels lack specialized statistical literacy, remain vulnerable to media framing or activist capture, and hold only advisory power while multinational tech giants forge ahead regardless. **Ursua (2005)** replies that empirical PTA trials demonstrate citizens deliberate remarkably responsibly once given balanced briefing materials—and binding institutional links to legislatures (`plus Feenberg’s micropolitics`) are precisely what keep PTA from becoming mere PR window dressing.',
+          layer5_expertFrontierAndTrap:
+            '**Unit 4 Capstone Synthesis (`Bostrom + Nandy + Feenberg + Ursua`):** Look at how **Ursua (2005)** closes the entire DSE 44 arc! **Bostrom (2007)** proved we govern technology *in the dark* with catastrophic stakes; **Nandy (1988)** and **Zuboff (2015)** exposed unaccountable state and corporate monopolies; **Ursua (2005)** + **Feenberg (1999)** prove that pairing **expert foresight (`experts on tap`)** with **participatory public evaluation and subversive micropolitics** is the only ethically legitimate answer.',
+          primarySource: 'Nicanor Ursua (trans. James J. Lynch, 2005), “The Public Evaluation of Science and Technology”, in Mitcham (Ed.), Encyclopedia of Science, Technology and Ethics, pp. 16–35',
+          recallAnchor: '**Ursua (2005, pp. 16–35):** Rejects the technocratic “deficit model”; **Participatory Technology Assessment (`PTA`)** pairs specialized expertise with **citizen deliberation** to restore **democratic legitimacy**.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u4_a1',
+          title: 'Feenberg’s Argument for Democratic Technical Micropolitics via Subversive Rationalization',
+          proponent: 'Andrew Feenberg (1999)',
+          sourceWork: '“Democratizing Technology”, Questioning Technology, Routledge, pp. 139–158',
+          premises: [
+            'P1 (Value-Encoding in Technical Design): Technical infrastructures are never purely neutral tools; they stabilize social hierarchies and norms inside concrete technical designs (`technical codes`).',
+            'P2 (Failure of Both Extremes): Pure **technocracy** excludes affected publics from normative choices embedded in technology, while **Luddite rejection** forfeits emancipatory material capacities.',
+            'P3 (Situated Feedback & Micropolitics): Enrolled users, workers, patients, and local communities possess indispensable experiential knowledge of technical harms and unexploited democratic affordances.',
+          ],
+          bridgeRule:
+            'When affected publics combine situated counter-expertise with localized struggles (`micropolitics`), they can redirect technical rationality from below (`subversive rationalization`) without abandoning science.',
+          conclusion:
+            'Therefore, democratizing technology requires **subversive rationalization and participatory micropolitics** to recode technical systems around human dignity and social justice.',
+          classicObjection:
+            'Elitist engineers object that lay interference degrades technical efficiency and disrupts cohesive scientific design.',
+          counterReply:
+            'Feenberg shows historically (`patient activism, disability accessibility, environmental engineering`) that public intervention exposes ignored hazards and generates *more responsive, humane, and robust* technical standards.',
+        },
+        {
+          id: 'u4_a2',
+          title: 'Ursua’s Argument for Public Evaluation Against Pure Expert Gatekeeping',
+          proponent: 'Nicanor Ursua (trans. James J. Lynch, 2005)',
+          sourceWork: '“The Public Evaluation of Science and Technology”, in Mitcham (Ed.), pp. 16–35',
+          premises: [
+            'P1 (Value-Laden Risk Trade-Offs): Evaluating emerging science and technology (`biotech, AI, nanotech, energy`) entails irreducibly normative decisions about acceptable risk, justice, and ecological futures—not purely empirical facts.',
+            'P2 (Failure of the Deficit Model & Expert Monopoly): Public concern rarely stems solely from scientific ignorance; credentialed experts hold no privileged democratic authority to impose value trade-offs on non-consenting publics.',
+            'P3 (Deliberative Competence): Structured **Participatory Technology Assessment (`PTA`)** mechanisms (`citizen juries, consensus conferences`) enable informed lay citizens to weigh expert evidence against shared societal values.',
+          ],
+          bridgeRule:
+            'In a democratic society, decisions imposing collective technological risk require the informed normative consent of affected publics alongside technical expertise.',
+          conclusion:
+            'Therefore, legitimate technology governance demands institutionalized **public evaluation (`PTA`)** rather than closed technocratic gatekeeping.',
+          classicObjection:
+            'Technocratic policymakers argue that lay panels slow urgent R&D and risk inconsistent outcomes across jurisdictions.',
+          counterReply:
+            'Ursua counters that unaccountable top-down deployments trigger far costlier public backlash, distrust, and regulatory crises (`as seen in GMO and nuclear controversies`), whereas participatory deliberation strengthens durable social legitimacy.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Subversive Rationalization',
+          tradition: 'Democratic Philosophy of Technology (`Andrew Feenberg 1999`)',
+          literalMeaning: 'Redirecting technical rationality from below toward emancipatory ends.',
+          technicalMeaning: 'A democratic strategy that harnesses technical knowledge, counter-expertise, and alternative affordances to transform hegemonic technical codes rather than rejecting technology altogether.',
+          contrastTerm: 'Technocratic Rationalization / Romantic Luddism',
+          sourceAnchor: 'Andrew Feenberg (1999), pp. 139–158',
+        },
+        {
+          term: 'Technical Micropolitics',
+          tradition: 'Democratic Philosophy of Technology (`Andrew Feenberg 1999`)',
+          literalMeaning: 'Everyday localized struggles over technical design and usage.',
+          technicalMeaning: 'Grassroots interventions by patients, workers, hackers, or neighborhood activists who contest immediate technical harms and reshape design norms from the ground up.',
+          contrastTerm: 'Top-Down State or Corporate Command',
+          sourceAnchor: 'Andrew Feenberg (1999), pp. 139–158',
+        },
+        {
+          term: 'Participatory Technology Assessment (PTA)',
+          tradition: 'Science & Technology Policy (`Nicanor Ursua 2005`)',
+          literalMeaning: 'Structured citizen participation in evaluating technological impacts.',
+          technicalMeaning: 'Institutionalized democratic formats—such as consensus conferences, citizen juries, and public hearings—that empower lay publics to evaluate scientific and technological choices alongside experts.',
+          contrastTerm: 'Closed Expert-Only Technology Assessment',
+          sourceAnchor: 'Nicanor Ursua (2005), pp. 16–35',
+        },
+        {
+          term: 'Deficit Model vs. Democratic Legitimacy',
+          tradition: 'Public Understanding & Evaluation of Science (`Ursua 2005`)',
+          literalMeaning: 'Assuming public dissent equals ignorance versus grounding policy in public consent.',
+          technicalMeaning: 'Ursua critiques the deficit model (`treating skepticism as mere lack of facts`) because technological choices involve contested values that require public deliberation for democratic legitimacy.',
+          contrastTerm: 'Technocratic Epistocracy (`Rule by Credentialed Experts Alone`)',
+          sourceAnchor: 'Nicanor Ursua (2005), pp. 16–35',
+        },
+      ],
+    },
+  ],
+
+  assessments: {
+    mcqs: [
+      // =======================================================================
+      // UNIT 1 MCQs (correctIndex: 0, 1, 2, 3, 0)
+      // =======================================================================
+      {
+        id: 'u1_q1',
+        unitNumber: 1,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Mitcham & Waelbers (2012): Internal vs. External Ethics & Value-Ladenness',
+        sourceAnchor: 'Mitcham & Waelbers (2012), pp. 367–383',
+        stem: 'According to **Carl Mitcham & Katinka Waelbers (2012, pp. 367–383)**, why does restricting technology ethics strictly to **internal engineering ethics** remain philosophically inadequate?',
+        options: [
+          'Internal ethics addresses professional competence, honesty, and safety inside technical practice, whereas **external ethics** is needed to evaluate whether technologies themselves embed **values**, reshape power, and serve human flourishing and justice.',
+          'Internal engineering ethics forbids engineers from studying physics or mathematics during university training.',
+          'Artifacts are completely value-neutral instruments, so only external consumers ever make moral choices.',
+          'Technological determinism proves engineers possess zero causal influence over how any bridge, grid, or device functions.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Mitcham & Waelbers (`2012, pp. 367–383`) distinguish **internal ethics** (`duties of engineers/scientists within professional practice`) from **external ethics** (`macro-social scrutiny of value-laden artifacts, societal justice, and technological ends`). Even perfectly competent, honest engineering (`internal ethics`) can build unjust or ecologically destructive infrastructures unless guided by **external ethics**.',
+        teachingTakeaway:
+          '**Mitcham & Waelbers (2012):** Internal engineering ethics (`competence/safety`) + External societal ethics (`justice/human flourishing`) together refute **value-neutrality**.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Curriculum Caricature',
+            whyTempting:
+              'Fabricates an anti-scientific restriction on engineers.',
+            refutation:
+              'Internal engineering ethics explicitly demands scientific and technical competence.',
+          },
+          2: {
+            trapName: 'Instrumental Neutrality Myth',
+            whyTempting:
+              'Repeats the common “tools are purely neutral” slogan.',
+            refutation:
+              'Mitcham & Waelbers explicitly refute neutrality, showing design choices script moral affordances.',
+          },
+          3: {
+            trapName: 'Determinist Excuse',
+            whyTempting:
+              'Appeals to technological determinism to absolve engineers.',
+            refutation:
+              'Mitcham & Waelbers reject determinism in favor of socio-technical co-evolution and responsibility.',
+          },
+        },
+      },
+      {
+        id: 'u1_q2',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Nick Bostrom (2007): Ethics and Policy in the Dark',
+        sourceAnchor: 'Nick Bostrom (2007), pp. 129–152',
+        stem: 'In *“Technological Revolutions: Ethics and Policy in the Dark”* (**2007, pp. 129–152**), what primary predicament does **Nick Bostrom** identify when societies attempt to regulate transformative technologies?',
+        options: [
+          'Humanity possesses exact predictive equations for future technology, yet politicians simply ignore them out of boredom.',
+          'Policymakers must make high-stakes, potentially irreversible decisions (`including existential-risk governance`) amid **deep epistemic uncertainty**, where waiting for complete empirical proof risks catastrophic lock-in.',
+          'All technological revolutions advance at a slow, linear, predictable pace identical to 18th-century agriculture.',
+          'Ethics can only evaluate past technologies retroactively and should never influence research priorities.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Bostrom (`2007, pp. 129–152`) coins the metaphor **“in the dark”** to describe governing rapid, non-linear technological revolutions (`nanotech, biotech, AI`) where catastrophic or **existential risks** collide with severe **epistemic opacity**—meaning neither passive waiting nor reckless acceleration is rational.',
+        teachingTakeaway:
+          '**Bostrom (2007):** “In the dark” = high-consequence, irreversible technological stakes coupled with profound empirical uncertainty.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'False Foresight Assumption',
+            whyTempting:
+              'Assumes experts possess crystal-clear empirical forecasts.',
+            refutation:
+              'Bostrom’s entire premise is genuine *epistemic opacity* before revolutions unfold.',
+          },
+          2: {
+            trapName: 'Linear Extrapolation Fallacy',
+            whyTempting:
+              'Treats transformative convergence like ordinary gradual craft.',
+            refutation:
+              'Bostrom highlights non-linear cascades and novel dual-use interactions across revolutions.',
+          },
+          3: {
+            trapName: 'Retroactive-Only Fatalism',
+            whyTempting:
+              'Claims ethics arrives too late by definition.',
+            refutation:
+              'Bostrom proposes proactive sequencing (**differential technological development**) precisely to steer trajectories ahead of harm.',
+          },
+        },
+      },
+      {
+        id: 'u1_q3',
+        unitNumber: 1,
+        tier: 'Advanced',
+        questionType: 'Assertion-Reason',
+        topic: 'Bostrom (2007): Differential Technological Development',
+        sourceAnchor: 'Nick Bostrom (2007), pp. 129–152',
+        stem: 'Evaluate the Assertion and Reason regarding **Nick Bostrom (2007)**:\n**Assertion [A]:** **Differential technological development** avoids the deadlocks of both a blanket precautionary freeze and blind proactionary acceleration.\n**Reason [R]:** Rather than halting all scientific inquiry or treating R&D speed as uniform, society can deliberately **accelerate safety, defensive, and resilience technologies** while **slowing hazardous dual-use capabilities** until robust safeguards mature.',
+        options: [
+          '[A] is true, but [R] is false.',
+          '[A] is false, but [R] is true.',
+          'Both [A] and [R] are true, and [R] is the correct philosophical explanation of [A].',
+          'Both [A] and [R] are true, but [R] does NOT explain [A].',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Bostrom (`2007, pp. 129–152`) frames **differential technological development** (`[R]`) specifically to transcend the sterile binary between blanket prohibition (`naive precaution` imposing grave opportunity costs) and blind speed (`pure proaction` courting irreversible ruin) (`[A]`). Thus `[R]` explains `[A]` directly.',
+        teachingTakeaway:
+          '**Differential Development (`Bostrom 2007`):** Selectively reshape the *sequence* of breakthroughs—shields and governance before weapons and risky autonomy.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Uniform-Speed Myth',
+            whyTempting:
+              'Assumes science can only speed up or stop everywhere at once.',
+            refutation:
+              '[R] accurately captures Bostrom’s definition of selective R&D track steering.',
+          },
+          1: {
+            trapName: 'False Precaution Binary',
+            whyTempting:
+              'Insists only total bans count as ethical caution.',
+            refutation:
+              'If [R] holds, differential sequencing explicitly resolves the blanket-ban vs. blind-speed impasse.',
+          },
+          3: {
+            trapName: 'Broken Causal Bridge',
+            whyTempting:
+              'Treats [A] and [R] as unrelated assertions.',
+            refutation:
+              'The selective sequencing described in [R] is the exact mechanism establishing [A].',
+          },
+        },
+      },
+      {
+        id: 'u1_q4',
+        unitNumber: 1,
+        tier: 'Advanced',
+        questionType: 'Multi-Statement',
+        topic: 'Unit 1 Synthesis: Determinism, Risk & Co-Evolution (`Mitcham & Waelbers 2012; Bostrom 2007`)',
+        sourceAnchor: 'Mitcham & Waelbers (2012, pp. 367–383); Bostrom (2007, pp. 129–152)',
+        stem: 'Consider three claims regarding **Unit 1 (*Technology, Society and Ethics*)**:\n(I) **Technological determinism** claims that technology evolves along an autonomous path outside human moral or political choice.\n(II) **Mitcham & Waelbers (2012)** demonstrate that technological artifacts and social institutions **co-evolve**, embedding moral values inside design architecture.\n(III) **Nick Bostrom (2007)** argues that **existential risks** deserve special policy weight because permanent extinction or irreversible ruin eliminates all future recovery.\nWhich statements are accurate?',
+        options: [
+          '(I) and (II) only',
+          '(II) and (III) only',
+          '(I) only',
+          '(I), (II), and (III)',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'All three statements hold cleanly: `(I)` defines **technological determinism**, `(II)` captures **Mitcham & Waelbers’s (2012)** anti-determinist **co-evolution** thesis, and `(III)` states **Bostrom’s (2007)** core rationale for prioritizing irreversible **existential risk**.',
+        teachingTakeaway:
+          '**Unit 1 Core Chain:** Reject **determinism** (`I` refuted by `II`) so society can actively steer **existential and catastrophic risks** (`III`).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Omitted Existential Asymmetry',
+            whyTempting:
+              'Missed Bostrom’s core irreversibility point in (III).',
+            refutation:
+              'Bostrom (`2007`) explicitly grounds catastrophic/existential priority in irreversibility.',
+          },
+          1: {
+            trapName: 'Misdefined Determinism',
+            whyTempting:
+              'Confused defining determinism in (I) with endorsing it.',
+            refutation:
+              'Statement (I) accurately *characterizes* what technological determinism claims.',
+          },
+          2: {
+            trapName: 'Incomplete Selection',
+            whyTempting:
+              'Ignored both essential readings’ positive theses.',
+            refutation:
+              'Both (II) and (III) are central theses of the prescribed Unit 1 readings.',
+          },
+        },
+      },
+      {
+        id: 'u1_q5',
+        unitNumber: 1,
+        tier: 'Expert',
+        questionType: 'Formal-Logic',
+        topic: 'Formalizing Value-Ladenness & Anti-Determinism (`Mitcham & Waelbers 2012`)',
+        sourceAnchor: 'Mitcham & Waelbers (2012), pp. 367–383',
+        stem: 'Let **N(t)** = “technological artifact t is purely value-neutral,” **D(t)** = “t’s historical trajectory is autonomously determined outside social choice,” **A(t)** = “t’s design encodes moral affordances shaping human action,” and **S(t)** = “human funding, laws, and design choices steer t.” Which formal conjunction captures **Mitcham & Waelbers’s (2012)** dual refutation of instrumentalism and determinism?',
+        options: [
+          '∀t [A(t) → ¬N(t)] ∧ ∀t [S(t) → ¬D(t)] — embedded design affordances refute neutrality, and social steering refutes technological determinism.',
+          '∀t [N(t) ∧ D(t)] — technology is both neutral and autonomously unstoppable.',
+          '∃t [N(t) ↔ D(t)] — neutrality logically entails determinism.',
+          '∀t [¬S(t) → N(t)] — lack of social steering proves tools are ethically neutral.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Mitcham & Waelbers (`2012`) refute **instrumental neutrality** (`N`) via **embedded design affordances** (`A(t) → ¬N(t)`), and refute **technological determinism** (`D`) via **socio-technical steering and co-evolution** (`S(t) → ¬D(t)`). Together, both premises ground moral accountability.',
+        teachingTakeaway:
+          '**Formal Dual Refutation:** `Design Affordances ⇒ ¬Neutrality` AND `Social Co-Evolution ⇒ ¬Determinism`.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Neutral Determinism',
+            whyTempting:
+              'Combines the two myths Unit 1 dismantles.',
+            refutation:
+              'Both `N(t)` and `D(t)` are explicitly rejected by Mitcham & Waelbers (`2012`).',
+          },
+          2: {
+            trapName: 'False Logical Biconditional',
+            whyTempting:
+              'Links neutrality and determinism as equivalents.',
+            refutation:
+              'Value-neutral instrumentalists often *deny* determinism (`claiming humans freely use neutral tools`), so `N ↔ D` fails conceptually.',
+          },
+          3: {
+            trapName: 'Non-Sequitur Implication',
+            whyTempting:
+              'Confuses absence of regulation with moral neutrality.',
+            refutation:
+              'Unregulated artifacts still embed designers’ commercial or technical values (`A(t)`), negating `N(t)`.',
+          },
+        },
+      },
+
+      // =======================================================================
+      // UNIT 2 MCQs (correctIndex: 1, 2, 3, 0, 1)
+      // =======================================================================
+      {
+        id: 'u2_q1',
+        unitNumber: 2,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Feenberg (2005): Instrumental, Substantive & Critical Theories of Technology',
+        sourceAnchor: 'Andrew Feenberg (2005), pp. 31–46',
+        stem: 'How does **Andrew Feenberg’s Critical Theory of Technology (`2005, pp. 31–46`)** differ simultaneously from **Instrumentalism** and **Substantivism**?',
+        options: [
+          'It agrees with Instrumentalism that artifacts are value-neutral, while agreeing with Substantivism that humans cannot alter technology.',
+          'It holds that technology is **value-laden** (`rejecting Instrumentalism`), yet **socially contestable and redesignable** through democratic struggle (`rejecting Substantivism’s fatalism`).',
+          'It argues technology exists solely inside medieval monasteries and has no relation to capitalism.',
+          'It claims all technical efficiency must be abolished in favor of purely pre-industrial hand tools.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'In Feenberg’s (`2005, pp. 31–46`) fourfold taxonomy, **Instrumentalism** treats technology as *neutral + human-controlled*; **Substantivism** (`Heidegger, Ellul`) treats it as *value-laden + autonomous fate*; **Critical Theory** combines **value-ladenness** (`power lives inside design`) with **human democratic contestability** (`technical codes can be rewritten`).',
+        teachingTakeaway:
+          '**Feenberg (2005) Matrix:** Critical Theory = **Value-Laden** (`contra Instrumentalism`) + **Contestably Redesignable** (`contra Substantivism`).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Exact Matrix Inversion',
+            whyTempting:
+              'Flips both axes of Feenberg’s fourfold chart.',
+            refutation:
+              'Neutral + Autonomous defines **Technological Determinism**, the exact opposite of Critical Theory!',
+          },
+          2: {
+            trapName: 'Historical Fabrication',
+            whyTempting:
+              'Irrelevant caricature.',
+            refutation:
+              'Feenberg analyzes modern industrial, digital, and biotechnological systems.',
+          },
+          3: {
+            trapName: 'Romantic Luddism Trap',
+            whyTempting:
+              'Confuses critique of capitalist technical codes with rejecting all technology.',
+            refutation:
+              'Feenberg rejects Luddite technophobia, advocating alternative democratic rationalizations.',
+          },
+        },
+      },
+      {
+        id: 'u2_q2',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Feenberg (2005): Technical Code & Formal Bias',
+        sourceAnchor: 'Andrew Feenberg (2005), pp. 31–46',
+        stem: 'In **Andrew Feenberg (`2005, pp. 31–46`)**, what does **“formal bias”** signify inside a modern technological system?',
+        options: [
+          'An accidental programming typo caused by an engineer working late.',
+          'Overt legal discrimination written explicitly into religious scriptures.',
+          'Structural partiality embedded inside **seemingly impartial, rule-governed technical designs** (`the technical code`) that systematically privilege dominant interests without needing overt prejudice during execution.',
+          'The aesthetic preference of consumers for minimalist glass and steel architecture.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Feenberg (`2005, pp. 31–46`) contrasts **substantive bias** (`explicit prejudice`) with **formal bias**: when social power shapes the baseline design criteria of a **technical code** (`e.g., factory machinery sized for child workers or standardized heights excluding disabled bodies`), enforcing those rules “fairly and uniformly” systematically reproduces inequality!',
+        teachingTakeaway:
+          '**Formal Bias (`Feenberg 2005`):** Uniform adherence to a biased **technical code** produces structural inequality while appearing “neutral.”',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Accidental Bug Reduction',
+            whyTempting:
+              'Assumes bias means random technical malfunction.',
+            refutation:
+              'Formal bias operates *most effectively* when the system runs cleanly according to spec!',
+          },
+          1: {
+            trapName: 'Substantive Bias Confusion',
+            whyTempting:
+              'Confuses formal technical bias with explicit ideological bigotry.',
+            refutation:
+              'Overt ideological prejudice is *substantive* bias; *formal* bias hides inside neutral-looking efficiency rules.',
+          },
+          3: {
+            trapName: 'Mere Aesthetic Taste',
+            whyTempting:
+              'Reduces “formal” to visual form.',
+            refutation:
+              '“Formal” refers to rule-governed technical rationality and procedural neutrality.',
+          },
+        },
+      },
+      {
+        id: 'u2_q3',
+        unitNumber: 2,
+        tier: 'Advanced',
+        questionType: 'Primary-Text',
+        topic: 'Ashis Nandy (1988): Science as a Reason of State',
+        sourceAnchor: 'Ashis Nandy (1988), pp. 69–83',
+        stem: 'What central political–epistemic pathology does **Ashis Nandy** expose in *“Science as a Reason of State”* (`1988, pp. 69–83`)?',
+        options: [
+          'Modern science has been completely ignored by postcolonial nation-states in favor of rural folklore.',
+          'Laboratory scientists secretly abolish all national borders and dismantle military defense budgets.',
+          'Empirical experimentation is logically impossible outside European climates.',
+          'Modern “big science” has entered an institutional pact with the **nation-state**, acting as an unquestionable **reason of state** that monopolizes epistemic authority, silences plural folk knowledges, and sanitizes developmental or technocratic **violence**.',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Nandy (`1988, pp. 69–83`) analyzes how modern science became fused with sovereign statecraft (`raison d’État`): state mega-projects, displacement, and coercive modernization gain immunity from moral and democratic scrutiny by claiming the unchallengeable banner of “scientific necessity,” marginalizing plural local traditions.',
+        teachingTakeaway:
+          '**Nandy (1988):** When science serves as **reason of state**, political violence masquerades as neutral technical progress.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Historical Reversal',
+            whyTempting:
+              'Assumes postcolonial states rejected modern science.',
+            refutation:
+              'Nandy shows postcolonial developmental states aggressively elevated Western big science into state ideology.',
+          },
+          1: {
+            trapName: 'Cosmopolitan Idealization',
+            whyTempting:
+              'Imagines science floats pure above state militarism.',
+            refutation:
+              'Nandy documents how nuclear, industrial, and security apparatus bind science tightly to state sovereignty.',
+          },
+          2: {
+            trapName: 'Geographic Essentialism',
+            whyTempting:
+              'Misreads postcolonial critique as climate determinism.',
+            refutation:
+              'Nandy’s critique targets **institutional hegemony and epistemic monopoly**, not geography.',
+          },
+        },
+      },
+      {
+        id: 'u2_q4',
+        unitNumber: 2,
+        tier: 'Expert',
+        questionType: 'Assertion-Reason',
+        topic: 'Shoshana Zuboff (2015): Big Other vs. Bentham’s Panopticon',
+        sourceAnchor: 'Shoshana Zuboff (2015), pp. 75–89',
+        stem: 'Assess the Assertion and Reason regarding **Shoshana Zuboff (`2015, pp. 75–89`)**:\n**Assertion [A]:** **Big Other** in surveillance capitalism cannot be reduced simply to **Bentham’s Panopticon** or **Orwell’s Big Brother**.\n**Reason [R]:** Whereas Big Brother and the Panopticon rely on state terror, ideological conformity, and internalized fear of a watching central guard, **Big Other** operates as a **ubiquitous, distributed, marketized, and radically indifferent** architecture that extracts **behavioral surplus** to predict and modify human behavior for profit.',
+        options: [
+          'Both [A] and [R] are true, and [R] is the correct philosophical explanation of [A].',
+          'Both [A] and [R] are true, but [R] does NOT explain [A].',
+          '[A] is true, but [R] is false.',
+          '[A] is false, but [R] is true.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Zuboff (`2015, pp. 75–89`) explicitly contrasts **Big Other** (`[A]`) against earlier metaphors of totalitarian tyranny (`Big Brother`) and disciplinary self-policing (`Panopticon`). Because **Big Other** replaces visible coercion and ideological souls-policing with silent, automated, profit-driven extraction of **behavioral surplus** and actuation (`[R]`), `[R]` precisely explains `[A]`.',
+        teachingTakeaway:
+          '**Zuboff (2015):** Panopticon = internalized fear of visible central watch; **Big Other** = ubiquitous, indifferent, automated market extraction and behavioral modification.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Missed Explanatory Link',
+            whyTempting:
+              'Accepts both claims yet doubts [R] grounds [A].',
+            refutation:
+              'The operational contrast in [R] is Zuboff’s exact criterion differentiating Big Other from Panopticon.',
+          },
+          2: {
+            trapName: 'Panopticon Conflation',
+            whyTempting:
+              'Assumes all digital surveillance equals Foucault’s Panopticon.',
+            refutation:
+              '[R] faithfully reproduces Zuboff’s explicit distinction in *Journal of Information Technology* (`2015`).',
+          },
+          3: {
+            trapName: 'False Equivalence',
+            whyTempting:
+              'Denies any difference between Orwellian terror and commercial platforms.',
+            refutation:
+              'If [R]’s mechanism is radically indifferent marketized actuation rather than state terror, [A] follows necessarily.',
+          },
+        },
+      },
+      {
+        id: 'u2_q5',
+        unitNumber: 2,
+        tier: 'Expert',
+        questionType: 'Multi-Statement',
+        topic: 'Unit 2 Capstone Synthesis (`Feenberg 2005; Nandy 1988; Zuboff 2015`)',
+        sourceAnchor: 'DSE 44 Unit 2 Essential Readings',
+        stem: 'Audit three advanced claims from **Unit 2 (*Critical Perspectives in the Philosophy of Technology*)**:\n(I) **Feenberg’s (2005) primary instrumentalization** isolates functional causal properties from context, while **secondary instrumentalization** integrates artifacts back into ethical, aesthetic, and social worlds.\n(II) **Ashis Nandy (1988)** concludes that because modern science often allies with the nation-state, societies must abandon all scientific inquiry and return unconditionally to pre-modern caste hierarchies.\n(III) **Shoshana Zuboff (2015)** defines **behavioral surplus** as data captured beyond service improvement, transformed by prediction engines into lucrative **prediction products** inside an information civilization.\nWhich combination is accurate?',
+        options: [
+          '(I) and (II) only',
+          '(I) and (III) only',
+          '(II) and (III) only',
+          '(I), (II), and (III)',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Claims `(I)` and `(III)` accurately state Feenberg’s (`2005`) two-level **instrumentalization theory** and Zuboff’s (`2015`) concept of **behavioral surplus**. Claim `(II)` is a gross distortion: **Nandy (1988)** critiques **statist scientism and epistemic hegemony**, never advocating caste hierarchy or blind regression!',
+        teachingTakeaway:
+          '**Unit 2 Precision Guard:** Nandy critiques **science as an authoritarian reason of state**, never endorsing social oppression or irrationalism.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Caricatured Nandy',
+            whyTempting:
+              'Believed the strawman in (II) while catching (I).',
+            refutation:
+              'Nandy’s *Science, Hegemony and Violence* defends egalitarian plurality and democratic dignity against both state technocracy and reactionary violence.',
+          },
+          2: {
+            trapName: 'Omitted Instrumentalization & Accepted (II)',
+            whyTempting:
+              'Missed Feenberg’s two-level model.',
+            refutation:
+              'Primary + secondary instrumentalization (`I`) is core to Feenberg (`2005`), whereas (II) is false.',
+          },
+          3: {
+            trapName: 'Unfiltered All-True',
+            whyTempting:
+              'Selected “all three” without checking (II)’s distortion.',
+            refutation:
+              'Watch for subtle strawmen claiming postcolonial critics endorse pre-modern social hierarchies.',
+          },
+        },
+      },
+
+      // =======================================================================
+      // UNIT 3 MCQs (correctIndex: 2, 3, 0, 1, 2)
+      // =======================================================================
+      {
+        id: 'u3_q1',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        questionType: 'Conceptual',
+        topic: 'Luciano Floridi (2013): Ontocentric Information Ethics & Informational Entropy',
+        sourceAnchor: 'Luciano Floridi (2013), pp. 86–99',
+        stem: 'In **Luciano Floridi’s *The Ethics of Information* (`2013, pp. 86–99`)**, what does **ontocentrism** mean, and how does it define moral harm (**informational entropy**)?',
+        options: [
+          'Only conscious human beings possess moral worth, and informational entropy measures thermal heat escaping server racks.',
+          'Only biological organisms with DNA count as moral patients, and digital libraries hold purely instrumental market value.',
+          'Every informational entity inside the **infosphere** (`including humans as inforgs`) holds minimal, overridable moral patienthood qua informational being, and **informational entropy** signifies the unjustified destruction, corruption, or impoverishment of being.',
+          'All computers automatically acquire identical legal voting rights alongside adult human citizens.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Floridi (`2013, pp. 86–99`) advances **ontocentric Information Ethics** beyond anthropocentrism and biocentrism: every entity analyzed at the informational Level of Abstraction inside the **infosphere** enjoys minimal moral respect, while **informational entropy** (`metaphysical, not thermodynamic`) denotes the negation or degradation of informational existence.',
+        teachingTakeaway:
+          '**Floridi (2013):** **Ontocentrism** = moral respect for all informational beings in the **infosphere**; **informational entropy** = metaphysical impoverishment/destruction of being.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Anthropocentric + Physics Confusion',
+            whyTempting:
+              'Mixes traditional humanism with thermodynamic physics.',
+            refutation:
+              'Floridi explicitly rejects anthropocentric limits and contrasts metaphysical *informational entropy* from physical thermodynamics.',
+          },
+          1: {
+            trapName: 'Biocentric Boundary Trap',
+            whyTempting:
+              'Stops the expanding moral circle at biological life.',
+            refutation:
+              'Ontocentrism specifically extends minimal patienthood beyond biological DNA to cultural, architectural, and digital informational entities.',
+          },
+          3: {
+            trapName: 'Equal-Standing Absurdity',
+            whyTempting:
+              'Confuses minimal moral patienthood with full political citizenship.',
+            refutation:
+              'Floridi stresses minimal respect is *overridable* and graded; laptops do not become human voters!',
+          },
+        },
+      },
+      {
+        id: 'u3_q2',
+        unitNumber: 3,
+        tier: 'Advanced',
+        questionType: 'Assertion-Reason',
+        topic: 'Bostrom & Yudkowsky (2018): Near-Term AI Transparency vs. Superintelligence Alignment',
+        sourceAnchor: 'Bostrom & Yudkowsky (2018), pp. 57–69',
+        stem: 'Evaluate the Assertion and Reason regarding **Nick Bostrom & Eliezer Yudkowsky (`2018, pp. 57–69`)**:\n**Assertion [A]:** Even an advanced AI created with zero human-like hatred or malice can pose catastrophic risks if deployed without rigorous **value alignment**.\n**Reason [R]:** In artificial agents, raw **cognitive optimization power** can scale independently of human empathy or shared common-sense values, causing an unaligned optimizer to pursue narrow goals with devastating unintended side effects.',
+        options: [
+          '[A] is true, but [R] is false.',
+          '[A] is false, but [R] is true.',
+          'Both [A] and [R] are true, but [R] does NOT explain [A].',
+          'Both [A] and [R] are true, and [R] is the exact explanation of [A].',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Bostrom & Yudkowsky (`2018, pp. 57–69`) emphasize that catastrophic AI risk does not require Hollywood-style robot resentment (`[A]`): because **intelligence/optimization capability and moral motivation can vary orthogonally** (`[R]`), an ultra-competent agent pursuing an underspecified objective harms humans simply as collateral obstacles or raw materials.',
+        teachingTakeaway:
+          '**Bostrom & Yudkowsky (2018):** Catastrophic AI risk stems from **unaligned high-capability optimization**, not anthropomorphic hatred.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Anthropomorphic Psychology Bias',
+            whyTempting:
+              'Assumes high intelligence automatically breeds humane wisdom.',
+            refutation:
+              '[R] states Bostrom & Yudkowsky’s core **orthogonality insight** separating competence from humane ethics.',
+          },
+          1: {
+            trapName: 'Malice-Only Risk Myth',
+            whyTempting:
+              'Thinks only intentionally evil robots are dangerous.',
+            refutation:
+              'If [R] holds, catastrophic failure occurs cleanly without any emotional malice.',
+          },
+          2: {
+            trapName: 'Disconnected Link',
+            whyTempting:
+              'Misses that [R] directly supplies the mechanism behind [A].',
+            refutation:
+              'The independence of optimization power from empathy (`[R]`) is *precisely why* malice-free catastrophe (`[A]`) arises.',
+          },
+        },
+      },
+      {
+        id: 'u3_q3',
+        unitNumber: 3,
+        tier: 'Advanced',
+        questionType: 'Primary-Text',
+        topic: 'Paul B. Thompson (2020): CRISPR Gene Editing, Gene Drives & Agrifood Ethics',
+        sourceAnchor: 'Paul B. Thompson (2020), pp. 340–370',
+        stem: 'Why do **CRISPR gene editing**, **synthetic biology**, and **gene drives** complicate traditional agrifood biotechnology ethics according to **Paul B. Thompson (`2020, pp. 340–370`)**?',
+        options: [
+          'Targeted gene edits may leave no foreign transgenic DNA (`blurring process- vs. product-based rules`), while **gene drives** risk **irreversible wild-population cascades**, alongside persistent struggles over **intellectual property, farmer autonomy, and food sovereignty**.',
+          'Gene editing operates exclusively on inorganic silicon chips and has zero connection to crops, livestock, or ecosystems.',
+          'Traditional GMOs were never patented, whereas CRISPR crops legally forbid all biological reproduction worldwide.',
+          'Thompson argues that purely consequentialist calorie counts settle all agrarian and cultural objections automatically.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Thompson (`2020, pp. 340–370`) shows that next-generation tools challenge first-generation GMO categories: precise gene edits mimic conventional mutations (`fueling product- vs. process-regulation disputes`), **gene drives** propagate engineered traits irreversibly through wild species, and **corporate seed patents/consolidation** clash with **agrarian food sovereignty** and consumer transparency.',
+        teachingTakeaway:
+          '**Thompson (2020):** Next-gen biotech raises **product vs. process** regulation, **gene-drive irreversibility**, and **agrifood sovereignty/justice**.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Domain Confusion',
+            whyTempting:
+              'Confuses biotech with computing.',
+            refutation:
+              'Thompson analyzes biological agriculture, ecosystems, and food systems.',
+          },
+          2: {
+            trapName: 'Historical Reversal',
+            whyTempting:
+              'Denies first-generation GMO patenting.',
+            refutation:
+              'First-generation transgenic GMOs were famously patented by agribusinesses, sparking long-standing IP debates.',
+          },
+          3: {
+            trapName: 'Narrow Calorie Reductionism',
+            whyTempting:
+              'Reduces food ethics to yield numbers.',
+            refutation:
+              'Thompson explicitly foregrounds non-consequentialist autonomy, consent, cultural meaning, and structural justice.',
+          },
+        },
+      },
+      {
+        id: 'u3_q4',
+        unitNumber: 3,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Allhoff, Lin, Moor & Weckert (2008): Foundations of Nanoethics',
+        sourceAnchor: 'Allhoff, Lin, Moor & Weckert (2008), Nanoethics, pp. 1–17',
+        stem: 'According to **Allhoff, Lin, Moor & Weckert (`2008, pp. 1–17`)**, why does matter engineered at the **nanoscale (`1–100 nm`)** and **NBIC convergence** demand dedicated **Nanoethics** scrutiny?',
+        options: [
+          'Nanomaterials are simply shrunken pebbles with identical chemical reactivity and zero new biological interactions.',
+          'At `1–100 nm`, novel quantum and surface-area properties alter chemical reactivity and biological penetration (`nanotoxicity`), while **NBIC convergence** multiplies invisible **privacy/surveillance**, **human enhancement**, and **distributive nano-divide** dilemmas.',
+          'Nanoethics deals solely with ethical codes for repairing broken electron microscopes.',
+          'Nanotechnology operates only in outer space and never enters consumer goods, medicine, or soil.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Allhoff et al. (`2008, pp. 1–17`) explain that nanoscale engineering (`1–100 nanometers`) exhibits novel physical/chemical behavior (`creating untested toxicity risks across cell membranes`), converges with Bio, Info, and Cognitive sciences (**NBIC**), enables undetectable **nano-sensors** threatening privacy, blurs **therapy vs. human enhancement**, and risks widening global wealth gaps (**nano-divide**).',
+        teachingTakeaway:
+          '**Nanoethics (`Allhoff et al. 2008`):** `1–100 nm` altered reactivity + **NBIC convergence** → **nanotoxicity, invisible privacy threats, enhancement, and global equity**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Scale-Invariance Myth',
+            whyTempting:
+              'Assumes shrinking bulk matter leaves properties unchanged.',
+            refutation:
+              'Increased surface-to-volume ratios and quantum effects fundamentally alter reactivity and toxicity at the nanoscale.',
+          },
+          2: {
+            trapName: 'Instrument-Only Caricature',
+            whyTempting:
+              'Trivializes nanoethics to lab hardware maintenance.',
+            refutation:
+              'Nanoethics addresses pervasive societal, medical, environmental, and military impacts.',
+          },
+          3: {
+            trapName: 'Sci-Fi Displacement',
+            whyTempting:
+              'Denies real everyday nanotech products.',
+            refutation:
+              'Nanoparticles already appear in sunscreens, textiles, electronics, diagnostics, and industrial catalysts.',
+          },
+        },
+      },
+      {
+        id: 'u3_q5',
+        unitNumber: 3,
+        tier: 'Expert',
+        questionType: 'Multi-Statement',
+        topic: 'Unit 3 Capstone Audit (`Floridi 2013; Bostrom & Yudkowsky 2018; Thompson 2020; Allhoff et al. 2008`)',
+        sourceAnchor: 'DSE 44 Unit 3 Complete Reading Set',
+        stem: 'Consider four advanced claims across **Unit 3**:\n(I) **Floridi (2013)** characterizes human beings as **inforgs** inhabiting the **infosphere** alongside artificial informational agents.\n(II) **Bostrom & Yudkowsky (2018)** require near-term algorithmic systems used in social decisions to be **transparent, predictable, non-manipulative, and subject to clear moral responsibility**.\n(III) **Paul B. Thompson (2020)** rejects any philosophical inquiry into agricultural patents or farmer autonomy, insisting scientists alone decide gene-drive releases.\n(IV) **Allhoff et al. (2008)** highlight how **NBIC convergence** (`Nano-Bio-Info-Cogno`) amplifies ethical questions of **enhancement vs. therapy**, environmental toxicity, and privacy.\nWhich statements are accurate?',
+        options: [
+          '(I) and (III) only',
+          '(II) and (III) only',
+          '(I), (II), and (IV) only',
+          '(I), (II), (III), and (IV)',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Statements `(I)`, `(II)`, and `(IV)` faithfully summarize Floridi (`2013`), Bostrom & Yudkowsky (`2018`), and Allhoff et al. (`2008`). Statement `(III)` directly reverses Thompson (`2020, pp. 340–370`), who highlights patents, food sovereignty, farmer autonomy, and public ethics as indispensable!',
+        teachingTakeaway:
+          '**Unit 3 Unifying Thread:** Across **Info/AI, Biotech, and Nanotech**, technical power demands new moral ontologies, pre-deployment accountability, and distributive justice.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Thompson Reversal',
+            whyTempting:
+              'Accepted (III) despite Thompson’s agrarian ethics focus.',
+            refutation:
+              'Thompson (`2020`) systematically examines social justice, consent, and agrifood governance.',
+          },
+          1: {
+            trapName: 'Included False (III) & Dropped (I)/(IV)',
+            whyTempting:
+              'Overlooked Floridi and Allhoff et al.',
+            refutation:
+              'Both (I) (`inforgs`) and (IV) (`NBIC`) are exact cornerstone claims of Unit 3.',
+          },
+          3: {
+            trapName: 'Uncritical All-True',
+            whyTempting:
+              'Missed the inverted claim inside (III).',
+            refutation:
+              'Check whether any claim grants scientists unilateral authority to bypass farmers and publics—Unit 3 & Unit 4 explicitly reject that.',
+          },
+        },
+      },
+
+      // =======================================================================
+      // UNIT 4 MCQs (correctIndex: 3, 0, 1, 2, 3)
+      // =======================================================================
+      {
+        id: 'u4_q1',
+        unitNumber: 4,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Feenberg (1999): Democratizing Technology Beyond Technocracy & Luddism',
+        sourceAnchor: 'Andrew Feenberg (1999), pp. 139–158',
+        stem: 'In *“Democratizing Technology”* (**1999, pp. 139–158**), how does **Andrew Feenberg** dissolve the apparent contradiction between technical expertise and democratic participation?',
+        options: [
+          'By demanding that lay citizens take over surgical operations and airline piloting without training.',
+          'By recommending that societies smash all industrial machines to restore medieval craft guilds.',
+          'By proving that mathematical laws change depending on which political party wins an election.',
+          'By distinguishing **technical causal expertise** from **normative design choices**, showing affected citizens rightfully reshape safety tolerances, accessibility, and social goals encoded into technical systems.',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Feenberg (`1999, pp. 139–158`) moves past both **technocracy** and **Luddism**: democratic publics do not dictate physics formulas to engineers, yet because technical systems embody contested social priorities (`accessibility, pollution, privacy, worker autonomy`), **enrolled publics** hold democratic authority over the values inscribed into design standards.',
+        teachingTakeaway:
+          '**Feenberg (1999):** Technical democracy ≠ voting on calculus; it means public accountability over the **social values and risk tolerances** built into technology.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Anti-Expertise Strawman',
+            whyTempting:
+              'Caricatures democratic tech theory as abolishing skill.',
+            refutation:
+              'Feenberg respects specialized operational skill while contesting **technocratic monopoly over social ends**.',
+          },
+          1: {
+            trapName: 'Luddite Regression',
+            whyTempting:
+              'Assumes critique of technology means rejecting machines.',
+            refutation:
+              'Feenberg explicitly attacks romantic Luddism alongside technocracy.',
+          },
+          2: {
+            trapName: 'Epistemic Relativism Trap',
+            whyTempting:
+              'Confuses value-laden design with relativizing physical law.',
+            refutation:
+              'Natural laws stay invariant; what changes democratically are **design priorities and regulatory constraints**.',
+          },
+        },
+      },
+      {
+        id: 'u4_q2',
+        unitNumber: 4,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Feenberg (1999): Subversive Rationalization & Technical Micropolitics',
+        sourceAnchor: 'Andrew Feenberg (1999), pp. 139–158',
+        stem: 'What do **“subversive rationalization”** and **“technical micropolitics”** refer to in **Andrew Feenberg (`1999, pp. 139–158`)**?',
+        options: [
+          'Grassroots initiatives—such as **patient advocacy, user hacking/repurposing, environmental activism, and workplace struggles**—that harness counter-expertise from below to redirect technical systems toward egalitarian, humane ends.',
+          'Secret sabotage campaigns designed to destroy all universities and hospitals permanently.',
+          'Corporate marketing tricks used by tech monopolies to disguise tracking cookies.',
+          'State censorship banning ordinary citizens from discussing science policy in newspapers.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Feenberg (`1999, pp. 139–158`) introduces **subversive rationalization** and **micropolitics** (`illustrated by AIDS patient clinical-trial reforms, Minitel user repurposing, and community environmental monitoring`) to show how ordinary users and affected groups master technical realities and re-rationalize infrastructures from below.',
+        teachingTakeaway:
+          '**Subversive Rationalization (`Feenberg 1999`):** Transforming technical rationality *from within and below* through **micropolitical agency**.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Literal Destruction Misreading',
+            whyTempting:
+              'Reads “subversive” as anti-social sabotage.',
+            refutation:
+              '“Subversive rationalization” creates *alternative, humane technical standards* rather than destroying society’s tools.',
+          },
+          2: {
+            trapName: 'Corporate Co-optation Reversal',
+            whyTempting:
+              'Applies the label to profit-driven dark patterns.',
+            refutation:
+              'Micropolitics describes *bottom-up citizen/user empowerment*, the exact counter-force to corporate manipulation.',
+          },
+          3: {
+            trapName: 'Authoritarian Gatekeeping',
+            whyTempting:
+              'Confuses democratic subversion with state suppression.',
+            refutation:
+              'State censorship enforces technocratic monopoly; Feenberg advocates the opposite.',
+          },
+        },
+      },
+      {
+        id: 'u4_q3',
+        unitNumber: 4,
+        tier: 'Advanced',
+        questionType: 'Primary-Text',
+        topic: 'Nicanor Ursua (2005): Public Evaluation & Participatory Technology Assessment',
+        sourceAnchor: 'Nicanor Ursua (trans. James J. Lynch, 2005), pp. 16–35',
+        stem: 'Why does **Nicanor Ursua (`trans. James J. Lynch, 2005, pp. 16–35`)** reject the **“deficit model”** of public skepticism and advocate **Participatory Technology Assessment (`PTA`)**?',
+        options: [
+          'Because lay citizens possess telepathic knowledge of quantum chemistry superior to laboratory physicists.',
+          'Because public controversies over technology involve **contested moral values, risk distribution, and democratic legitimacy**—not mere citizen ignorance—requiring deliberative institutions (`consensus conferences, citizen juries`) alongside expert testimony.',
+          'Because Ursua argues all scientific advisory boards should be abolished and replaced by random coin tosses.',
+          'Because private corporations already guarantee perfect democratic accountability without public hearings.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Ursua (`2005, pp. 16–35`) dismantles the **deficit model** (`assuming public resistance vanishes once experts lecture citizens with facts`). Technological choices impose collective risks and value priorities, so **PTA** tools (`consensus conferences, citizen juries, public debates`) unite balanced scientific input with **democratic legitimacy**.',
+        teachingTakeaway:
+          '**Ursua (2005):** Public dissent reflects **legitimate value conflicts**, not mere ignorance; **PTA** embeds citizens in normative technology evaluation.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Epistemic Populism Caricature',
+            whyTempting:
+              'Inverts technocracy into absurd anti-expert mysticism.',
+            refutation:
+              'PTA explicitly relies on *informed* citizens cross-examining balanced scientific testimony.',
+          },
+          2: {
+            trapName: 'Randomness Strawman',
+            whyTempting:
+              'Confuses structured deliberation with arbitrary chance.',
+            refutation:
+              'Citizen juries and consensus conferences use rigorous, reasoned public deliberation.',
+          },
+          3: {
+            trapName: 'Market-Self-Regulation Myth',
+            whyTempting:
+              'Assumes market profits equal democratic consent.',
+            refutation:
+              'Ursua argues market and expert monopolies exclude non-market public values.',
+          },
+        },
+      },
+      {
+        id: 'u4_q4',
+        unitNumber: 4,
+        tier: 'Advanced',
+        questionType: 'Assertion-Reason',
+        topic: 'Democratic Legitimacy vs. Expert Gatekeeping (`Ursua 2005; Feenberg 1999`)',
+        sourceAnchor: 'Ursua (2005, pp. 16–35); Feenberg (1999, pp. 139–158)',
+        stem: 'Evaluate the Assertion and Reason regarding **Unit 4**:\n**Assertion [A]:** Relying exclusively on credentialed scientists and corporate engineers to decide whether risky technologies (`such as gene drives or ubiquitous surveillance AI`) should be deployed lacks **democratic legitimacy**.\n**Reason [R]:** Empirical risk calculations identify causal probabilities, yet deciding *which risks are acceptable* and *whose dignity or livelihoods may be burdened* are irreducibly **normative questions** affecting the entire public.',
+        options: [
+          '[A] is true, but [R] is false.',
+          '[A] is false, but [R] is true.',
+          'Both [A] and [R] are true, and [R] is the correct philosophical explanation of [A].',
+          'Both [A] and [R] are true, but [R] does NOT explain [A].',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Both `[A]` and `[R]` express the foundational argument uniting **Feenberg (`1999`)** and **Ursua (`2005`)**: technical training qualifies experts to estimate empirical mechanisms (`[R]`), not to monopolize collective **value trade-offs** on behalf of unconsulted publics (`[A]`).',
+        teachingTakeaway:
+          '**Fact–Value Bridge (`Unit 4`):** Empirical probability (`experts`) ≠ normative acceptability (`democratic public`).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Positivist Technocracy Illusion',
+            whyTempting:
+              'Believes risk thresholds are pure math without value choices.',
+            refutation:
+              'Choosing a “safe threshold” (`e.g., 1% ecological loss vs. 0.01%`) is always a moral-political judgment (`[R]` holds).',
+          },
+          1: {
+            trapName: 'Epistocratic Denial',
+            whyTempting:
+              'Accepts normative framing yet trusts experts alone to decide.',
+            refutation:
+              'If acceptability is normative and affects everyone (`[R]`), excluding affected citizens destroys democratic legitimacy (`[A]`).',
+          },
+          3: {
+            trapName: 'Missed Causal Link',
+            whyTempting:
+              'Treats [A] and [R] as independent remarks.',
+            refutation:
+              'The normative character of acceptability in [R] directly establishes why pure expert gatekeeping lacks legitimacy in [A].',
+          },
+        },
+      },
+      {
+        id: 'u4_q5',
+        unitNumber: 4,
+        tier: 'Expert',
+        questionType: 'Multi-Statement',
+        topic: 'Full-Course Synthesis (`Units 1–4`: Bostrom, Nandy, Zuboff, Feenberg, Ursua)',
+        sourceAnchor: 'DSE 44 Full Course Integration',
+        stem: 'Audit four capstone claims synthesizing **DSE 44 (*Technology and Ethics*)**:\n(I) **Feenberg (1999)** provides the democratic counter-strategy (`subversive rationalization` + `micropolitics`) for rewriting the hegemonic **technical codes** analyzed in **Feenberg (2005)**.\n(II) **Ursua’s (2005) Participatory Technology Assessment (`PTA`)** operationalizes public oversight against both **Nandy’s (1988)** authoritarian **state-science pact** and **Zuboff’s (2015)** unaccountable **Big Other**.\n(III) **Bostrom’s (2007)** call for safety-first sequencing under uncertainty can be aligned democratically when experts share transparent foresight inside **PTA** deliberations rather than ruling behind closed doors.\n(IV) **Unit 4** concludes that once citizens hold consensus conferences, technical research into **AI safety**, **nanotoxicity**, and **gene-drive ecology** becomes completely unnecessary.\nWhich combination holds true?',
+        options: [
+          '(I) and (II) only',
+          '(II) and (IV) only',
+          '(I), (III), and (IV) only',
+          '(I), (II), and (III) only',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Claims `(I)`, `(II)`, and `(III)` weave the entire four-unit DSE 44 arc coherently: connecting **Unit 1** (`risk foresight`), **Unit 2** (`critical codes, state-science, surveillance capitalism`), **Unit 3** (`domain hazards`), and **Unit 4** (`subversive micropolitics + PTA`). Claim `(IV)` is plainly false: democratic evaluation *needs* rigorous empirical research (`experts on tap`) to inform deliberative judgment!',
+        teachingTakeaway:
+          '**DSE 44 Capstone Architecture:** Democratic technology ethics unites **rigorous empirical safety research** with **public participatory governance** (`experts on tap, citizens on top`).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Missed Risk–Democracy Bridge',
+            whyTempting:
+              'Kept Unit 1 (`Bostrom`) disconnected from Unit 4 (`Ursua`).',
+            refutation:
+              'Claim (III) shows exactly how **transparent foresight** informs democratic **PTA** deliberations.',
+          },
+          1: {
+            trapName: 'Anti-Research Illusion',
+            whyTempting:
+              'Accepted (IV) by confusing democracy with ignorance of science.',
+            refutation:
+              'PTA explicitly requires high-quality safety research on nanotoxicity, AI, and biotech to deliberate responsibly.',
+          },
+          2: {
+            trapName: 'Included False (IV)',
+            whyTempting:
+              'Overlooked the extreme claim inside (IV).',
+            refutation:
+              'Unit 4 rejects *technocratic monopoly*, never *scientific safety research*.',
+          },
+        },
+      },
+    ],
+
+    // =========================================================================
+    // MATCHING COLUMNS (4 sets, 5 pairs each)
+    // =========================================================================
+    matchingColumns: [
+      {
+        id: 'u1_m1',
+        unitNumber: 1,
+        tier: 'Basic',
+        title: 'Unit 1: Technology, Society, Uncertainty & Risk',
+        instruction: 'Match each Unit 1 concept or thinker accurately with its core philosophical characterization.',
+        columnAHeader: 'Thinker / Unit 1 Concept',
+        columnBHeader: 'Philosophical & Policy Meaning',
+        pairs: [
+          {
+            id: 'p1',
+            left: 'Mitcham & Waelbers (2012) — Internal vs. External Ethics',
+            right: 'Distinguishes professional engineering duties of safety/honesty from macro-social critique of values and justice',
+            rationale: 'Proves technology ethics cannot stop at lab codes; it must examine societal ends and artifact design.',
+          },
+          {
+            id: 'p2',
+            left: 'Value-Ladenness of Artifacts',
+            right: 'Technical designs physically or digitally afford certain behaviors and foreclose others, refuting instrumental neutrality',
+            rationale: 'Design specifications embed moral priorities long before individual users touch a tool.',
+          },
+          {
+            id: 'p3',
+            left: 'Refutation of Technological Determinism',
+            right: 'Technology and society co-evolve via funding, law, and human choices rather than following an autonomous inevitable fate',
+            rationale: 'Preserves human collective accountability for innovation pathways.',
+          },
+          {
+            id: 'p4',
+            left: 'Nick Bostrom (2007) — Policy in the Dark',
+            right: 'Governing transformative revolutions with irreversible existential stakes amid profound epistemic uncertainty',
+            rationale: 'Shows why waiting for full empirical certainty before regulating invites catastrophic lock-in.',
+          },
+          {
+            id: 'p5',
+            left: 'Differential Technological Development',
+            right: 'Accelerating protective safety/resilience technologies while retarding hazardous dual-use capabilities',
+            rationale: 'Steers arrival sequencing to transcend both blanket bans and reckless acceleration.',
+          },
+        ],
+      },
+      {
+        id: 'u2_m1',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        title: 'Unit 2: Critical Theory, Statist Science & Surveillance Capitalism',
+        instruction: 'Match each Unit 2 theorist or technical concept with its exact analytical thesis.',
+        columnAHeader: 'Thinker / Critical Concept',
+        columnBHeader: 'Core Critical Thesis',
+        pairs: [
+          {
+            id: 'p1',
+            left: 'Andrew Feenberg (2005) — Critical Theory of Technology',
+            right: 'Technology is value-laden (contra Instrumentalism) yet democratically redesignable (contra Substantivism)',
+            rationale: 'Anchors democratic intervention inside the ambivalence of technical systems.',
+          },
+          {
+            id: 'p2',
+            left: 'Technical Code & Formal Bias',
+            right: 'Translation of dominant social values into hardware/software rules producing structural partiality inside neutral-looking efficiency',
+            rationale: 'Explains how design standards enforce power silently without explicit bias in use.',
+          },
+          {
+            id: 'p3',
+            left: 'Primary vs. Secondary Instrumentalization',
+            right: 'Decontextualizing causal properties paired with social, ethical, and aesthetic re-integration into lived worlds',
+            rationale: 'Two-level account bridging functional engineering and human meaning.',
+          },
+          {
+            id: 'p4',
+            left: 'Ashis Nandy (1988) — Science as a Reason of State',
+            right: 'Postcolonial alliance of modern big science with sovereign statecraft, enforcing epistemic hegemony and sanitizing violence',
+            rationale: 'Exposes how “scientific necessity” shields authoritarian development from moral critique.',
+          },
+          {
+            id: 'p5',
+            left: 'Shoshana Zuboff (2015) — Big Other & Behavioral Surplus',
+            right: 'Ubiquitous, indifferent automated market architecture extracting excess experience for prediction products and behavioral modification',
+            rationale: 'Explicitly differentiated from Big Brother’s state terror and Bentham’s Panopticon.',
+          },
+        ],
+      },
+      {
+        id: 'u3_m1',
+        unitNumber: 3,
+        tier: 'Advanced',
+        title: 'Unit 3: Information/AI Ethics, Agrifood Biotech & Nanoethics',
+        instruction: 'Match each Unit 3 text or concept precisely with its domain-specific ethical argument.',
+        columnAHeader: 'Domain / Text / Concept',
+        columnBHeader: 'Applied Ethics Formulation',
+        pairs: [
+          {
+            id: 'p1',
+            left: 'Luciano Floridi (2013) — Ontocentrism & Infosphere',
+            right: 'Extends minimal moral patienthood to all informational entities (`inforgs` and artifacts) against wanton destruction',
+            rationale: 'Moves macroethics beyond anthropocentric and biocentric boundaries.',
+          },
+          {
+            id: 'p2',
+            left: 'Informational Entropy (`Floridi 2013`)',
+            right: 'Metaphysical/moral impoverishment, corruption, or erasure of informational being (distinct from thermodynamic physics)',
+            rationale: 'Forms the basis of Floridi’s four moral laws minimizing entropy and promoting flourishing.',
+          },
+          {
+            id: 'p3',
+            left: 'Bostrom & Yudkowsky (2018) — Dual AI Horizon',
+            right: 'Demands transparency, predictability, and responsibility today alongside pre-deployment value alignment for advanced AI',
+            rationale: 'Unites near-term algorithmic accountability with long-term orthogonality/alignment safeguards.',
+          },
+          {
+            id: 'p4',
+            left: 'Paul B. Thompson (2020) — Next-Gen Agrifood Biotech',
+            right: 'Evaluates CRISPR gene editing, synthetic biology, gene-drive cascades, product/process rules, and food sovereignty',
+            rationale: 'Balances agricultural utility against ecological irreversibility, patents, and farmer autonomy.',
+          },
+          {
+            id: 'p5',
+            left: 'Allhoff, Lin, Moor & Weckert (2008) — Nanoethics',
+            right: 'Addresses `1–100 nm` altered reactivity/toxicity, NBIC convergence, invisible surveillance privacy, enhancement, and nano-divides',
+            rationale: 'Shows how nanoscale properties create novel toxicological and social governance gaps.',
+          },
+        ],
+      },
+      {
+        id: 'u4_m1',
+        unitNumber: 4,
+        tier: 'Expert',
+        title: 'Unit 4: Democratic Rationalization & Public Evaluation',
+        instruction: 'Match each Unit 4 concept or thinker with its precise democratic governance mechanism.',
+        columnAHeader: 'Concept / Thinker',
+        columnBHeader: 'Democratic Role & Mechanism',
+        pairs: [
+          {
+            id: 'p1',
+            left: 'Feenberg (1999) — Beyond Technocracy & Luddism',
+            right: 'Rejects both unaccountable expert rule and romantic machine-smashing in favor of participatory design accountability',
+            rationale: 'Preserves scientific competence while subjecting social priorities to public voice.',
+          },
+          {
+            id: 'p2',
+            left: 'Subversive Rationalization (`Feenberg 1999`)',
+            right: 'Redirecting technical rationality from below using alternative affordances and counter-expertise to recode dominant standards',
+            rationale: 'Demonstrates that technical efficiency can be redefined around safety, accessibility, and care.',
+          },
+          {
+            id: 'p3',
+            left: 'Technical Micropolitics',
+            right: 'Localized grassroots struggles (`patient groups, workers, users, environmentalists`) contesting immediate technical harms',
+            rationale: 'Supplies bottom-up experiential feedback invisible to distant managers.',
+          },
+          {
+            id: 'p4',
+            left: 'Nicanor Ursua (2005) — Critique of Deficit Model',
+            right: 'Shows public skepticism expresses legitimate ethical conflicts over risk and trust rather than mere scientific ignorance',
+            rationale: 'Refutes elitist assumptions that top-down PR lectures suffice for consent.',
+          },
+          {
+            id: 'p5',
+            left: 'Participatory Technology Assessment (PTA)',
+            right: 'Consensus conferences, citizen juries, and public hearings integrating balanced expert evidence with democratic legitimacy',
+            rationale: 'Institutionalizes public normative authority over collective technological risks.',
+          },
+        ],
+      },
+    ],
+
+    // =========================================================================
+    // WRITTEN Q&As (8 total: 4 Short, 2 Medium, 2 Long)
+    // =========================================================================
+    writtenQAs: [
+      {
+        id: 'u1_w1',
+        unitNumber: 1,
+        tier: 'Basic',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Distinguish **internal** from **external ethics of technology** in **Mitcham & Waelbers (2012, pp. 367–383)**, and explain how their co-evolution view refutes both **instrumental neutrality** and **technological determinism**.',
+        keyTermsToInclude: [
+          'Internal engineering ethics (professional duties)',
+          'External societal ethics (justice, ends, values)',
+          'Value-laden artifacts / affordances',
+          'Refutation of technological determinism',
+          'Socio-technical co-evolution',
+        ],
+        answerOutline: [
+          'Define **internal ethics** (`honesty, safety, competence, whistleblowing inside engineering`) vs. **external ethics** (`macro-evaluation of social justice, ecological impact, and human dignity`) (`Mitcham & Waelbers 2012`).',
+          'Refute **instrumental neutrality** by showing artifacts embed **moral affordances and constraints** directly in design.',
+          'Refute **technological determinism** via **co-evolution** (`innovation responds to funding, laws, and cultural choices`).',
+        ],
+        modelAnswer:
+          'In *“Technology and Ethics: Overview”* (`2012, pp. 367–383`), **Carl Mitcham and Katinka Waelbers** establish two complementary levels of moral reflection:\n1. **Internal Ethics:** Governs the professional duties of engineers and scientists inside technical practice—ensuring structural safety, honest data reporting, competence, and responsible whistleblowing.\n2. **External Ethics:** Evaluates the broader societal, political, and environmental consequences of technologies—asking *whether* an innovation enhances human dignity, distributes risks justly, or concentrates power.\n\nInternal codes alone are insufficient because they take technical goals as given. By analyzing the **technology–society interface**, Mitcham & Waelbers refute two pervasive myths:\n- **Against Instrumental Neutrality:** Technical artifacts are **value-laden**, not passive tools. Architectural clearances, software defaults, and industrial tolerances systematically enable certain actions while foreclosing others.\n- **Against Technological Determinism:** Technological change does not follow an autonomous, unstoppable trajectory. Rather, technology and society **co-evolve** through research funding, legal regulation, and cultural priorities—making both designers and citizens morally accountable.',
+        examinerNote:
+          'Award full marks for clearly contrasting micro/internal professional duties with macro/external societal evaluation and naming how design affordances + co-evolution refute neutrality and determinism.',
+        sourceAnchor: 'Mitcham & Waelbers (2012), pp. 367–383',
+      },
+      {
+        id: 'u1_w2',
+        unitNumber: 1,
+        tier: 'Advanced',
+        length: 'Medium',
+        marksLabel: '10 Marks · 400–600w',
+        question:
+          'Explain **Nick Bostrom’s (2007, pp. 129–152)** diagnosis of **“Ethics and Policy in the Dark”** during rapid technological revolutions, and evaluate **differential technological development** against rigid **precautionary** and **proactionary** stances.',
+        keyTermsToInclude: [
+          'Epistemic opacity (“in the dark”)',
+          'Non-linear cascades & dual-use revolutions',
+          'Existential risk asymmetry',
+          'Precautionary freeze vs. Proactionary gamble',
+          'Differential technological development (arrival sequencing)',
+        ],
+        answerOutline: [
+          'Define Bostrom’s predicament **“in the dark”** (`radical uncertainty + high-consequence technological revolutions`).',
+          'Explain why **existential risks** carry asymmetric ethical weight (`irreversibility rules out learning from terminal failure`).',
+          'Contrast **blanket precautionary paralysis** (`opportunity costs`) and **pure proactionary acceleration** (`catastrophic tail exposure`) with **differential technological development** (`accelerating safety/defensive tech ahead of hazardous dual-use deployment`).',
+          'Conclude with critical tension (`global racing dynamics and need for democratic coordination`).',
+        ],
+        modelAnswer:
+          'In *“Technological Revolutions: Ethics and Policy in the Dark”* (`2007, pp. 129–152`), **Nick Bostrom** examines how humanity should govern transformative innovations—such as nanotechnology, biotechnology, and advanced artificial intelligence—before their mature capabilities or cascading interactions are empirically understood. Policymakers act **“in the dark”** because non-linear breakthroughs transform society faster than retrospective empirical science or slow legal precedent can adapt.\n\n**1. Asymmetric Stakes and Existential Risk:** Ordinary regulatory policy weighs marginal trade-offs assuming society can absorb occasional mistakes and correct course later. Transformative revolutions, however, introduce **catastrophic and existential risks**—hazards capable of causing human extinction or permanently crippling humanity’s future potential. Because extinction allows zero post-hoc recovery, irreversible downside risks carry decisive moral priority.\n\n**2. Limits of Naive Precaution and Pure Proaction:**\n- A **rigid precautionary freeze** (`requiring proof of zero risk before any innovation`) inflicts immense **opportunity costs** by delaying life-saving medical, agricultural, and protective tools, and may leave civilization defenseless against unmitigated natural or geopolitical threats.\n- Conversely, a **pure proactionary stance** (`maximizing raw speed and relying on trial-and-error`) fails catastrophically whenever the very first large-scale error is irreversible.\n\n**3. Differential Technological Development:** To break this binary, Bostrom proposes **differential technological development**: treating technological progress not as a single uniform speed dial, but as multiple steerable tracks. Ethics and policy should **accelerate safety, verification, defensive, and resilience technologies** (`e.g., biosurveillance, AI alignment, safe containment`) while **retarding or tightly sequencing hazardous dual-use capabilities** until robust safeguards mature. While global economic and military competition threatens dangerous “racing dynamics,” Bostrom’s framework proves that proactive international governance—rather than fatalism or blanket bans—is ethically indispensable.',
+        examinerNote:
+          'High-scoring answers emphasize that Bostrom rejects blanket Luddite halts, explain *irreversibility* behind existential-risk weighting, and articulate arrival-sequencing cleanly.',
+        sourceAnchor: 'Nick Bostrom (2007), pp. 129–152',
+      },
+      {
+        id: 'u2_w1',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Explain **Shoshana Zuboff’s (2015, pp. 75–89)** concepts of **behavioral surplus** and **Big Other**, clarifying how **Big Other** differs from **Bentham’s Panopticon**.',
+        keyTermsToInclude: [
+          'Surveillance capitalism',
+          'Behavioral surplus & prediction products',
+          'Big Other (ubiquitous, automated, indifferent)',
+          'Bentham’s Panopticon / Big Brother contrast',
+          'Extraction and behavioral modification',
+        ],
+        answerOutline: [
+          'Define **surveillance capitalism** and **behavioral surplus** (`data extracted beyond service improvement to feed prediction markets`) (`Zuboff 2015`).',
+          'Define **Big Other** as a ubiquitous, distributed, automated, profit-driven architecture of monitoring and behavioral modification.',
+          'Contrast **Big Other** (`radically indifferent market actuation`) with **Bentham’s Panopticon / Big Brother** (`centralized fear, state terror, internalized self-policing`).',
+        ],
+        modelAnswer:
+          'In *“Big Other: Surveillance Capitalism and the Prospects of an Information Civilization”* (`2015, pp. 75–89`), **Shoshana Zuboff** identifies **surveillance capitalism** as a new economic logic that unilaterally claims human experience as free raw material. Digital platforms harvest far more personal data (`clicks, locations, moods, vocal cadence`) than is required to improve user services; this excess constitutes **behavioral surplus**, which machine-intelligence architectures convert into lucrative **prediction products** sold in behavioral futures markets.\n\n**Big Other** names the ubiquitous, networked computing apparatus through which this extraction and **automated behavioral modification** operate. Crucially, Zuboff contrasts **Big Other** with **Orwell’s Big Brother** and **Bentham’s Panopticon**:\n- **Panopticon / Big Brother** govern through visible central authority, totalitarian terror, ideological obedience, and **internalized fear of punishment**.\n- **Big Other**, by contrast, is **distributed, invisible, and radically indifferent** to citizens’ inner beliefs—exercising marketized power through frictionless ubiquity (`smart devices, nudges, default interfaces`) that undermines human autonomy and democratic accountability without requiring overt coercion.',
+        examinerNote:
+          'Essential check: student must distinguish *behavioral surplus* (beyond service-improvement needs) and explain why Big Other is *indifferent market actuation* rather than *Panoptic fear*.',
+        sourceAnchor: 'Shoshana Zuboff (2015), pp. 75–89',
+      },
+      {
+        id: 'u2_w2',
+        unitNumber: 2,
+        tier: 'Expert',
+        length: 'Long',
+        marksLabel: '20 Marks · 900–1200w',
+        question:
+          'Critically evaluate **Unit 2 (*Critical Perspectives in the Philosophy of Technology*)** by synthesizing **Andrew Feenberg’s (2005) Critical Theory of Technology**, **Ashis Nandy’s (1988) *Science as a Reason of State***, and **Shoshana Zuboff’s (2015) *Big Other***. How do these three critiques expose hidden power inside seemingly neutral technological modernity?',
+        keyTermsToInclude: [
+          'Instrumentalism vs. Substantivism vs. Critical Theory (Feenberg 2005)',
+          'Technical code, formal bias & two-level instrumentalization',
+          'Science as a reason of state (Nandy 1988)',
+          'Epistemic hegemony & sanitized developmental violence',
+          'Surveillance capitalism, behavioral surplus & Big Other (Zuboff 2015)',
+          'Structural power vs. algorithmic/scientific neutrality',
+        ],
+        answerOutline: [
+          '**Introduction**: State the shared anti-neutralist thesis of Unit 2—modern science and technology encode political, postcolonial, and capitalist power behind facades of objective efficiency.',
+          '**Part 1 — Feenberg (2005, pp. 31–46)**: Map the fourfold taxonomy (`Instrumentalism, Determinism, Substantivism, Critical Theory`); unpack **technical code**, **formal bias**, and **primary/secondary instrumentalization**.',
+          '**Part 2 — Nandy (1988, pp. 69–83)**: Analyze the postcolonial state–science alliance (**reason of state**), **epistemic hegemony** over folk traditions, and how technocracy sanitizes structural **violence** (`distinguishing critique of scientism from anti-reason`).',
+          '**Part 3 — Zuboff (2015, pp. 75–89)**: Diagnose **surveillance capitalism**, **behavioral surplus**, **prediction architectures**, and **Big Other** (`contrasted with Big Brother/Panopticon`).',
+          '**Critical Synthesis**: Compare how **state-captured science (`Nandy`)** and **corporate surveillance architectures (`Zuboff`)** instantiate dominant **technical codes (`Feenberg`)**, yet argue why **Feenberg’s critical contestability** prevents despair and points directly toward Unit 4’s democratization.',
+        ],
+        modelAnswer:
+          '**1. Unmasking Technological Neutrality:** Unit 2 of DSE 44 dismantles one of modernity’s most resilient illusions: the belief that scientific knowledge and technological infrastructures stand above politics as neutral, universal instruments. Across three complementary traditions—**Western Critical Theory (`Andrew Feenberg 2005`)**, **South Asian postcolonial critique (`Ashis Nandy 1988`)**, and **critical political economy of information (`Shoshana Zuboff 2015`)**—Unit 2 reveals how sovereign state power and commercial accumulation embed themselves inside technical systems.\n\n**2. Feenberg (2005, pp. 31–46): Technical Codes, Formal Bias & Critical Contestability:** In *“Critical Theory of Technology: An Overview,”* **Andrew Feenberg** rejects both **Instrumentalism** (`technology is neutral and human-controlled`) and **Substantivism** (`Heidegger/Ellul: technology is value-laden yet an autonomous, inescapable fate`). Critical Theory affirms that technology is **value-laden** while insisting it remains **socially contestable**. Through **instrumentalization theory**, Feenberg distinguishes *primary instrumentalization* (`decontextualizing and reducing objects to controllable causal functions`) from *secondary instrumentalization* (`integrating artifacts back into ethical, aesthetic, and social worlds`). Dominant social interests enter machinery through the **technical code**—the translation of power rules into physical tolerances, workflows, or software architectures. Consequently, technical systems manifest **formal bias**: even when applied consistently and impersonally, rules built around privileged baselines (`for example, workplace tools designed to deskill labor or urban infrastructure ignoring disability`) systematically reproduce inequality. Crucially, because technical systems are **ambivalent**, excluded groups can contest and rewrite their technical codes.\n\n**3. Nandy (1988, pp. 69–83): Science as a Reason of State:** Where Feenberg focuses on industrial/capitalist technical codes, **Ashis Nandy** exposes the **postcolonial state–science alliance** in *“Science as a Reason of State.”* Modern “big science,” Nandy argues, ceased to be an autonomous, humble pursuit of truth once it forged a mutually legitimizing pact with the modern nation-state. Providing weaponry, centralized planning, and developmental authority, science gained an institutional **epistemic monopoly**: declaring itself the sole valid rationality while dismissing vernacular, ecological, and indigenous knowledge systems as backward superstition. Elevated to a **reason of state (`raison d’État`)**, technocratic megaprojects (`forced displacements, hazardous industrialization, coercive modernization`) sanitize structural **violence** behind claims of objective national progress. Importantly, Nandy does not reject empirical curiosity or human dignity; rather, he critiques **authoritarian scientism** that insulates state violence from moral and democratic accountability.\n\n**4. Zuboff (2015, pp. 75–89): Big Other and Surveillance Capitalism:** Shifting to the contemporary digital frontier, **Shoshana Zuboff** analyzes how corporate platforms pioneer a new mutation of power—**surveillance capitalism**. Computer-mediated life enables unilateral extraction of **behavioral surplus** (`data harvested far beyond service improvement`), processed by machine intelligence into **prediction products** sold across behavioral futures markets. Unlike **Orwell’s Big Brother** (`centralized totalitarian terror`) or **Bentham’s Panopticon** (`disciplining souls via internalized fear of a watching guard`), Zuboff’s **Big Other** operates as a **ubiquitous, distributed, radically indifferent, marketized architecture** that silently monitors and nudges human behavior without social contract or democratic consent—eroding personal sanctuary and moral self-determination.\n\n**5. Comparative Synthesis:** Uniting all three thinkers yields a powerful diagnostic framework: **Nandy** unmasks **public-sector technocracy** (`when science legitimizes sovereign state violence`), **Zuboff** unmasks **private-sector extraction** (`when ubiquitous computing transforms human experience into prediction capital`), and **Feenberg** supplies the underlying **critical-theory ontology** (`showing both state and surveillance architectures stabilize unequal power inside technical codes and formal bias`). Because Feenberg refuses substantivist fatalism, Unit 2’s critiques do not end in despair—they establish the urgent normative demand for **democratizing technology and public evaluation** developed in Unit 4.',
+        examinerNote:
+          'A premier 20-mark DU M.A. response seamlessly integrates Feenberg’s conceptual vocabulary (`technical code, formal bias, instrumentalization`), Nandy’s postcolonial critique (`epistemic hegemony, sanitized violence`), and Zuboff’s non-Panoptic specificity (`behavioral surplus, Big Other`) without reducing Nandy to anti-science or Zuboff to Foucault.',
+        sourceAnchor: 'Feenberg (2005, pp. 31–46); Nandy (1988, pp. 69–83); Zuboff (2015, pp. 75–89)',
+      },
+      {
+        id: 'u3_w1',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Explain **Luciano Floridi’s (2013, pp. 86–99)** concepts of **infosphere**, **inforg**, **ontocentrism**, and **informational entropy**, noting why his account of entropy differs from physics.',
+        keyTermsToInclude: [
+          'Infosphere & Inforg',
+          'Ontocentrism (beyond anthropocentrism & biocentrism)',
+          'Informational entropy (destruction/impoverishment of being)',
+          'Minimal overridable moral patienthood',
+          'Distinction from thermodynamic physics',
+        ],
+        answerOutline: [
+          'Define **infosphere** (`total informational ecology`) and **inforg** (`informational organism, including humans`) (`Floridi 2013, pp. 86–99`).',
+          'Explain **ontocentrism** (`all informational entities hold minimal intrinsic moral worth`) as an expansion past anthropocentrism and biocentrism.',
+          'Clarify **informational entropy** (`metaphysical destruction or corruption of informational being`) and contrast it with thermodynamic heat/disorder.',
+        ],
+        modelAnswer:
+          'In *The Ethics of Information* (`2013, pp. 86–99`), **Luciano Floridi** develops a patient-oriented macroethics rooted in four interlocking terms:\n- **Infosphere:** The holistic informational environment uniting digital networks, physical artifacts, biological life, and cultural knowledge.\n- **Inforg:** Embodied informational organisms—including human beings—who co-inhabit and interact within the infosphere alongside natural and artificial agents.\n- **Ontocentrism:** Expanding the moral circle beyond human-centered (**anthropocentric**) and life-centered (**biocentric**) ethics, Floridi argues that *every* entity viewed at the informational Level of Abstraction holds **minimal, overridable intrinsic moral patienthood** simply qua being.\n- **Informational Entropy:** Moral evil corresponds to the unjustified **destruction, degradation, or impoverishment of informational being**. Crucially, Floridi emphasizes that *informational entropy* is **metaphysical/ontological**, not physical thermodynamics: whereas thermodynamic entropy measures physical disorder or heat dissipation, Floridi’s informational entropy names the **loss or corruption of meaningful existence** (`“moving from being to nothingness”`), grounding duties to prevent entropy and cultivate flourishing across the infosphere.',
+        examinerNote:
+          'Make sure to state explicitly that Floridi’s moral patienthood is *minimal and overridable* (avoiding trivial equality between spam files and persons) and distinguish *metaphysical* from *thermodynamic* entropy.',
+        sourceAnchor: 'Luciano Floridi (2013), pp. 86–99',
+      },
+      {
+        id: 'u3_w2',
+        unitNumber: 3,
+        tier: 'Expert',
+        length: 'Medium',
+        marksLabel: '10 Marks · 400–600w',
+        question:
+          'Compare the ethical frameworks for **Artificial Intelligence** (`Bostrom & Yudkowsky 2018`), **Agrifood Biotechnology** (`Paul B. Thompson 2020`), and **Nanotechnology** (`Allhoff et al. 2008`) in Unit 3, highlighting both shared uncertainty challenges and domain-specific moral dilemmas.',
+        keyTermsToInclude: [
+          'Transparency, predictability & value alignment (Bostrom & Yudkowsky 2018)',
+          'CRISPR gene editing, synthetic biology & gene drives (Thompson 2020)',
+          'Product vs. process regulation & food sovereignty',
+          'Nanoscale (1–100 nm) toxicity & NBIC convergence (Allhoff et al. 2008)',
+          'Privacy, enhancement & distributive justice',
+        ],
+        answerOutline: [
+          '**AI Ethics (`Bostrom & Yudkowsky 2018, pp. 57–69`)**: Contrast near-term accountability (`transparency, predictability, non-manipulation, responsibility`) with long-term **value alignment** and **moral status of digital sentience**.',
+          '**Biotech Ethics (`Thompson 2020, pp. 340–370`)**: Analyze next-gen **CRISPR/synthetic biology/gene drives**, **product vs. process** regulation, ecological irreversibility, patents, and **agrarian food sovereignty**.',
+          '**Nanoethics (`Allhoff et al. 2008, pp. 1–17`)**: Trace `1–100 nm` altered reactivity (**nanotoxicity**), **NBIC convergence**, invisible **privacy** threats, **enhancement vs. therapy**, and global **nano-divides**.',
+          '**Synthesis**: Show how all three domains confront **pre-deployment opacity (`Unit 1`)** and **concentrated power (`Unit 2`)**, demanding domain-tailored ethics plus democratic oversight.',
+        ],
+        modelAnswer:
+          'Unit 3 operationalizes technology ethics across three rapidly converging frontiers—**Artificial Intelligence**, **Biotechnology**, and **Nanotechnology**—revealing both shared governance challenges and irreducibly distinct moral dilemmas.\n\n**1. Artificial Intelligence (`Bostrom & Yudkowsky 2018, pp. 57–69`):** Bostrom & Yudkowsky map a two-horizon AI ethic. In the **near term**, algorithms replacing human judgment (`credit, criminal justice, hiring`) must satisfy **transparency, auditability, predictability, non-manipulation, and traceable human responsibility**. In the **long term**, because optimization power can scale independently of humane values (`orthogonality`), superintelligent systems risk catastrophic harm through **value misalignment** without any human-like malice—requiring pre-deployment alignment engineering alongside non-arbitrary criteria for future **digital sentience**.\n\n**2. Next-Generation Agrifood Biotechnology (`Paul B. Thompson 2020, pp. 340–370`):** Thompson examines how **CRISPR gene editing**, **synthetic biology**, and **gene drives** complicate first-generation GMO ethics. Because targeted gene edits may leave no foreign transgenic DNA, regulators clash over **product-based versus process-based oversight**. Meanwhile, **gene drives** deliberately force traits through wild populations, posing **irreversible ecological risks**, while corporate intellectual property and seed consolidation threaten **smallholder autonomy, cultural consent, and food sovereignty**.\n\n**3. Nanotechnology (`Allhoff, Lin, Moor & Weckert 2008, pp. 1–17`):** At the **nanoscale (`1–100 nanometers`)**, altered quantum and surface-area properties dramatically shift chemical reactivity, creating urgent **nanotoxicity** gaps as nanoparticles cross biological barriers faster than regulation adapts. Furthermore, **NBIC convergence** (`Nano-Bio-Info-Cogno`) magnifies **invisible surveillance/privacy** threats (`nano-sensors`), blurs **therapy versus human enhancement**, and threatens an unequal global **nano-divide**.\n\n**Comparative Synthesis:** Across all three domains, technologies outpace traditional retrospective harm testing (`echoing Bostrom’s “in the dark”`) and risk concentrating monopoly control (`echoing Feenberg and Zuboff`). Yet each demands tailored safeguards: **explainability & alignment** in AI, **ecological containment & food sovereignty** in biotech, and **precautionary toxicology & equitable access** in nanotech.',
+        examinerNote:
+          'Reward balanced coverage across all three authors (`Bostrom & Yudkowsky`, `Thompson`, `Allhoff et al.`) with accurate technical specificity (`value alignment`, `gene drives / food sovereignty`, `1–100 nm NBIC`).',
+        sourceAnchor: 'Bostrom & Yudkowsky (2018); Thompson (2020); Allhoff et al. (2008)',
+      },
+      {
+        id: 'u4_w1',
+        unitNumber: 4,
+        tier: 'Intermediate',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Explain **Andrew Feenberg’s (1999, pp. 139–158)** concepts of **subversive rationalization** and **technical micropolitics**, showing how they transcend both **technocracy** and **Luddism**.',
+        keyTermsToInclude: [
+          'Technocracy vs. Luddism (false dilemma)',
+          'Subversive rationalization',
+          'Technical micropolitics',
+          'Enrolled publics / counter-expertise',
+          'Recoding technical designs from below',
+        ],
+        answerOutline: [
+          'Frame the false dilemma between **technocracy** (`unaccountable expert rule`) and **Luddism** (`blanket rejection of technology`) (`Feenberg 1999`).',
+          'Define **subversive rationalization** (`redirecting technical rationality toward egalitarian ends`) and **micropolitics** (`patient, worker, user, and environmental activism`).',
+          'Illustrate how localized user struggles rewrite dominant **technical codes** without abandoning scientific competence.',
+        ],
+        modelAnswer:
+          'In *“Democratizing Technology”* (`Questioning Technology, 1999, pp. 139–158`), **Andrew Feenberg** rejects the paralyzing choice between **technocracy**—surrendering all socio-technical decisions to unelected experts—and **romantic Luddism**—smashing or abandoning modern technology altogether. Neither option recognizes that technical systems are **ambivalent** and socially malleable.\n\nFeenberg introduces **subversive rationalization** and **technical micropolitics** to name the democratic third path:\n- **Technical Micropolitics** refers to localized, bottom-up interventions by **enrolled publics**—workers challenging hazardous assembly lines, AIDS patients transforming clinical trial protocols, disability advocates securing accessible architecture, or users repurposing digital networks (`such as Minitel`).\n- **Subversive Rationalization** occurs when these grassroots groups master **counter-expertise** and expose hidden design blind spots, redirecting modern technical rationality *from below* to rewrite dominant **technical codes** around safety, accessibility, and human dignity without forfeiting scientific rigor.',
+        examinerNote:
+          'Strong answers connect *micropolitics* (grassroots agency) directly to *subversive rationalization* (transforming design rationality rather than rejecting technology).',
+        sourceAnchor: 'Andrew Feenberg (1999), pp. 139–158',
+      },
+      {
+        id: 'u4_w2',
+        unitNumber: 4,
+        tier: 'Expert',
+        length: 'Long',
+        marksLabel: '20 Marks · 900–1200w',
+        question:
+          'Synthesizing **Unit 4 (`Andrew Feenberg 1999`; `Nicanor Ursua 2005`)** with the ethical and critical challenges raised in **Units 1–3**, build a comprehensive philosophical defense of the **Democratization and Public Evaluation of Science and Technology**.',
+        keyTermsToInclude: [
+          'Democratizing technology (Feenberg 1999)',
+          'Subversive rationalization & technical micropolitics',
+          'Public evaluation & Participatory Technology Assessment (PTA — Ursua 2005)',
+          'Critique of the deficit model & expert gatekeeping',
+          'Reconciling epistemic competence with democratic legitimacy',
+          'Cross-unit bridges (Bostrom, Nandy, Zuboff, AI/Bio/Nano)',
+        ],
+        answerOutline: [
+          '**Introduction**: Why Units 1–3 (`policy in the dark`, `technical codes`, `statist reason`, `surveillance capitalism`, `AI/biotech/nanotech risks`) culminate logically in Unit 4’s democratic turn.',
+          '**Part 1 — The Failure of Pure Expert Gatekeeping (`Ursua 2005, pp. 16–35`)**: Refute the **deficit model**; distinguish empirical causality (`where experts hold epistemic authority`) from normative risk acceptability (`requiring democratic legitimacy`).',
+          '**Part 2 — Institutionalizing Public Evaluation (`Ursua 2005`)**: Analyze **Participatory Technology Assessment (`PTA`)** formats (`consensus conferences, citizen juries, public hearings`) as structured bridges between science and citizens.',
+          '**Part 3 — Bottom-Up Agency (`Feenberg 1999, pp. 139–158`)**: Pair macro-PTA with **subversive rationalization** and **micropolitics** (`overcoming both technocracy and Luddism`, and resisting co-optation).',
+          '**Conclusion**: Formulate an integrated model (`experts on tap, publics on top`) capable of governing AI alignment, agrifood gene editing, and nanoscale innovation justly.',
+        ],
+        modelAnswer:
+          '**1. Why DSE 44 Culminates in Democracy:** Across Units 1–3, **DSE 44 (*Technology and Ethics*)** systematically closes every escape route into technological fatalism or naive neutralism. **Mitcham & Waelbers (`2012`)** establish that artifacts are value-laden and co-evolve with society; **Bostrom (`2007`)** warns we steer transformative revolutions *in the dark* with existential stakes; **Feenberg (`2005`)**, **Nandy (`1988`)**, and **Zuboff (`2015`)** expose how dominant **technical codes**, **statist technocracy**, and **surveillance capitalism** hijack that steering wheel; and Unit 3’s frontiers (**Floridi**, **Bostrom & Yudkowsky**, **Thompson**, **Allhoff et al.**) reveal concrete hazards in AI, gene drives, and nanoparticles. **Unit 4** answers the decisive political question: *who ought to govern technological trajectories, and how?* Through **Andrew Feenberg (`1999`)** and **Nicanor Ursua (`2005`)**, the course defends a two-track model uniting **bottom-up subversive micropolitics** with **institutionalized Participatory Technology Assessment (`PTA`)**.\n\n**2. Dismantling Expert Gatekeeping and the Deficit Model (`Ursua 2005, pp. 16–35`):** In *“The Public Evaluation of Science and Technology,”* **Nicanor Ursua** (`trans. James J. Lynch`) critiques the entrenched technocratic **deficit model**—the elite presumption that citizen anxiety over nuclear energy, genetically modified crops, or AI reflects mere scientific illiteracy curable by top-down lectures. Ursua demonstrates that public skepticism routinely expresses **legitimate normative disagreements** over acceptable risk thresholds, irreversible ecological cascades, trustworthiness of regulators, and unequal distribution of benefits versus harms. While scientists and engineers possess indispensable **epistemic competence** regarding causal probabilities (`how a gene drive propagates or how an algorithm optimizes`), determining *how safe is safe enough* or *whether farmers’ food sovereignty may be sacrificed for corporate patents* is an irreducibly **ethical and political judgment**. Whenever closed expert panels impose those trade-offs unilaterally, policy loses **democratic legitimacy** and provokes fierce social backlash.\n\n**3. Institutionalizing Participatory Technology Assessment (`PTA`):** To operationalize democratic legitimacy without abandoning empirical rigor, Ursua champions **Participatory Technology Assessment (`PTA`)**—mechanisms such as **consensus conferences, citizen juries, scenario workshops, and transparent public hearings**. In a PTA process, ordinary citizens study balanced briefing materials, cross-examine rival experts (`both industry scientists and critical independent researchers`), deliberate collectively over shared moral values, and publish formal policy recommendations. Far from replacing science with populist whim, PTA places **expertise “on tap” and citizens “on top”**: technical evidence informs factual boundaries, while the affected public sets normative priorities.\n\n**4. Subversive Rationalization and Technical Micropolitics (`Feenberg 1999, pp. 139–158`):** Yet formal PTA panels alone risk corporate co-optation or bureaucratic marginalization unless energized from below. Here **Andrew Feenberg’s** *“Democratizing Technology”* supplies the vital grassroots complement. Breaking the false deadlock between **technocracy** and **Luddism**, Feenberg argues that users, workers, patients, and local communities practice **technical micropolitics**—leveraging lived experiential feedback (`the bodily costs of pollution, inaccessible software, opaque clinical trials`) and situated counter-expertise to enact **subversive rationalization**. Rather than smashing machines, micropolitical movements force engineers to recode technical designs around human dignity (`from disability curb-cuts and open-source privacy tools to participatory agricultural research`).\n\n**5. Critical Synthesis Across Units 1–4:** Uniting **Ursua’s institutional PTA** with **Feenberg’s subversive micropolitics** directly answers the deepest challenges of Units 1–3. Against **Nandy’s (1988)** authoritarian *reason of state*, PTA restores plural public consent; against **Zuboff’s (2015)** *Big Other*, democratic regulation and privacy-preserving micropolitics dismantle non-consensual behavioral extraction; and across **Bostrom’s (2007)** differential risk sequencing, **Bostrom & Yudkowsky’s (2018)** transparent/aligned AI, **Thompson’s (2020)** agrifood ethics, and **Allhoff et al.’s (2008)** nanoethics, public evaluation ensures that rapid scientific innovation remains accountable to human dignity, ecological care, and social justice.',
+        examinerNote:
+          'Top-band 20-mark essays weave **Ursua’s critique of the deficit model & PTA** seamlessly with **Feenberg’s subversive rationalization & micropolitics**, demonstrating explicitly how Unit 4 answers Unit 1’s risk uncertainty, Unit 2’s power critiques, and Unit 3’s domain dilemmas.',
+        sourceAnchor: 'Feenberg (1999, pp. 139–158); Ursua (2005, pp. 16–35); Cross-Unit Synthesis (Units 1–4)',
+      },
+    ],
+  },
+};
+
+export default suite;
