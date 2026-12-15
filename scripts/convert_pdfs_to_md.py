@@ -326,6 +326,8 @@ def parse_course_section(block_text: str, semester: int, code: str, title: str, 
     for idx, um in enumerate(unit_matches):
         u_raw_num = um.group(1)
         u_num = roman_map.get(u_raw_num, idx + 1)
+        if any(u["unitNumber"] == u_num for u in units):
+            u_num = idx + 1
         u_head_rest = um.group(2).strip()
         u_start = um.end()
         u_end = unit_matches[idx + 1].start() if idx + 1 < len(unit_matches) else len(text)
