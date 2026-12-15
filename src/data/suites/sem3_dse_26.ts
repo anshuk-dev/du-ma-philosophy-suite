@@ -1,0 +1,1750 @@
+import type { CourseStudySuite } from '../../types/duSuite';
+
+const suite: CourseStudySuite = {
+  courseId: 'sem3_dse_26',
+  code: 'DSE 26',
+  semester: 3,
+  title: 'Indian Philosophy of Language',
+  guideWords: 'ŚAKTI — SPHOṬA — APOHA',
+  orientation: {
+    whatIsIt:
+      '**Indian Philosophy of Language (`DU DSE 26 / CBCS PHIL 315`, 4 Credits)** investigates classical India’s deepest debates over how fleeting audible sounds carry determinate, shareable meaning and hook onto reality—moving from foundational semantics (**V. N. Jha 1991**; **K. Kunjunni Raja 1963**) on ***abhidhā* (*śakti*), *lakṣaṇā*, *vyañjanā*, the *vyakti–ākṛti–jāti* dispute (*Nyāyasūtra* 2.2.58–68), and *śābdabodha* conditions (*ākāṅkṣā, yogyatā, āsatti, tātparya*)**, through **Bhartṛhari’s holistic *Sphoṭavāda*** and **Buddhist nominalist *Apohavāda*** (**Raja 1977**; **B. K. Matilal 1990**), straight into the titanic epistemological clash between **Dignāga’s *Pramāṇasamuccaya* Chapter V (*Anyāpohapariccheda*)** (**R. P. Hayes 1988**; **O. H. Pind**) and **Kumārila Bhaṭṭa’s *Ślokavārttika* Chapter XVII (*Apohavāda*)** (**G. Jha 1909**; **Kataoka & Taber 2021**).',
+    whyItMatters:
+      'Think through four enduring puzzles that drive **DSE 26**: *(1)* When a speaker utters *"Bring a cow"*, what does the word `"cow"` primarily denote—one individual animal (*vyakti*), a visible shape (*ākṛti*), or an eternal shared universal (*jāti*)? Why do isolated dictionary definitions still fail to yield sentence understanding without **ākāṅkṣā, yogyatā, āsatti, and tātparya**? *(2)* Since syllables in a spoken sentence vanish the instant they are pronounced (`"g"` disappears before `"a"` and `"u"` arrive), how can the mind ever grasp a unified meaning at all—unless **Bhartṛhari’s *akhaṇḍa-vākya-sphoṭa*** flashes whole meaning beyond passing sounds? *(3)* If reality consists strictly of momentary, unique particulars (*svalakṣaṇas*) with zero eternal Platonic universals (*jāti*), how do general words work? **Dignāga’s *Anyāpoha*** answers boldly: a word is an **inferential sign (*anumāna*)** that works strictly by **excluding what it is not (*atadvyāvṛtti*)**! *(4)* Yet **Kumārila Bhaṭṭa** strikes back ferociously: does hearing `"cow"` really make you think *"not-non-cow"*—or doesn’t negative *apoha* collapse into **vicious circularity (*anyonyāśraya*)**, fail on co-referential adjectives like *"blue lotus"*, and turn *"all knowables"* completely empty?',
+    unitArc:
+      '**Unit 1 (*Language and Meaning*)** lays the classical semantic grid via **V. N. Jha (1991)** and **K. Kunjunni Raja (1963, pp. 1–15)**, covering *abhidhā/śakti*, *lakṣaṇā*, *vyañjanā*, the *vyakti–ākṛti–jāti* controversy (*Nyāyasūtra* 2.2.58–68), and the four conditions of *śābdabodha*. **Unit 2 (*Indian Linguistic Theories*)** contrasts **Bhartṛhari’s *Sphoṭavāda*** (*prākṛta/vaikṛta dhvani*, *paśyantī–madhyamā–vaikharī*, *akhaṇḍa-vākya-sphoṭa*) with **Buddhist *Apohavāda*** via **Raja (1977, pp. 78–94)** and **Matilal (1990, pp. 77–105)**. **Unit 3 (*Pramāṇa-samuccaya — Dignāga*)** enters Dignāga’s primary text **Chapter V (*Anyāpohapariccheda*)** through **Hayes (1988, Ch. VII)** and **Pind**, examining *śabda* as *anumāna* (*trairūpya*), word relations (*sāmānādhikaraṇya* without universals), and Dignāga’s five-fold dismantling of realist *jāti*. **Unit 4 (*Ślokavārttika — Kumārila Bhaṭṭa*)** stages the Mīmāṃsā counter-offensive from **Chapter XVII (*Apohavāda*)** (**G. Jha 1909, pp. 295–328**; **Kataoka & Taber 2021**), pairing Kumārila’s positive *ākṛti/jāti* semantics and *abhihitānvayavāda* against his devastating critiques of *apoha*.',
+    progressionLadder: [
+      {
+        tier: 'Basic',
+        focus: 'Semantic Powers, Referent Options & Sentential Conditions',
+        competency:
+          'Distinguish **abhidhā (*śakti*), lakṣaṇā (*mukhyārtha-bādha*), and vyañjanā**, summarize the **vyakti–ākṛti–jāti** debate (*Nyāyasūtra* 2.2.58–68), and apply **ākāṅkṣā, yogyatā, āsatti, and tātparya** to test sentence intelligibility.',
+        diagnosticCheck:
+          'Why does `"He sprinkles the garden with fire"` satisfy grammatical **ākāṅkṣā** yet fail **yogyatā**—whereas `"cottage on the Ganges"` triggers **lakṣaṇā**?',
+      },
+      {
+        tier: 'Intermediate',
+        focus: 'Sphoṭavāda Architecture, Apoha Logic & Mīmāṃsā Positive Semantics',
+        competency:
+          'Contrast **Bhartṛhari’s *sphoṭa* (*prākṛta* vs. *vaikṛta dhvani*; *paśyantī, madhyamā, vaikharī*)** against **varṇavāda**, state the Buddhist **apoha** thesis (*atadvyāvṛtti*), and explain **Kumārila’s *abhihitānvayavāda*** vs. **Prābhākara *anvitābhidhānavāda***.',
+        diagnosticCheck:
+          'How does **Bhartṛhari** distinguish **prākṛta-dhvani** from **vaikṛta-dhvani** when two speakers pronounce `"gauḥ"` at different speeds and pitches?',
+      },
+      {
+        tier: 'Advanced',
+        focus: 'Dignāga’s Semiotic Reduction & Kumārila’s Dialectic of Negation',
+        competency:
+          'Reconstruct **Dignāga’s (*PS* V)** reduction of *śabda* to *anumāna* (*trairūpya* of words, *sāmānādhikaraṇya* via intersecting exclusions, critique of *jāti*) alongside **Kumārila’s (*ŚV* XVII)** *anubhava*, *anyonyāśraya*, and *nīlotpala* objections.',
+        diagnosticCheck:
+          'Why does **Dignāga** reject **sva-lakṣaṇa** as the direct referent of general words on grounds of **ānantya** (`infinite particulars`) and **vyabhicāra** (`deviation`)?',
+      },
+      {
+        tier: 'Expert',
+        focus: 'Double Negation Logic, Ontological Parsimony & Subtle Exam Traps',
+        competency:
+          'Navigate **paryudāsa vs. prasajya-pratiṣedha** (`Herzberger 1975`; `Matilal 1990`), Dignāga’s **vṛtti-vikalpa** dilemma against Nyāya *samavāya*, and Kumārila’s edge-case traps (**prameya / sarva** having no complement to exclude, and why *apoha* ≠ bare *abhāva*).',
+        diagnosticCheck:
+          'How does the **paryudāsa vs. prasajya** distinction clarify why *apoha* is NOT simple Aristotelian contraposition, yet still leaves **Kumārila** pressing **anyonyāśraya**?',
+      },
+    ],
+  },
+
+  unitsContent: [
+    // =========================================================================
+    // UNIT 1: LANGUAGE AND MEANING
+    // =========================================================================
+    {
+      unitNumber: 1,
+      unitTitle: 'Language and Meaning',
+      whatThisUnitCovers:
+        'Examines the foundational Indian inquiry into word–object reference, semantic powers (*abhidhā, lakṣaṇā, vyañjanā*), the classical **vyakti–ākṛti–jāti** debate (*Nyāyasūtra* 2.2.58–68), and the four conditions of **śābdabodha** (*ākāṅkṣā, yogyatā, āsatti, tātparya*) through **V. N. Jha (1991)** and **K. Kunjunni Raja (1963, pp. 1–15)**.',
+      concepts: [
+        {
+          id: 'u1_c1',
+          name: 'The Semantic Triad: Abhidhā (Śakti), Lakṣaṇā, and Vyañjanā',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'Classical Indian philosophy of language classifies how an utterance conveys meaning into three ascending semantic powers (**śabda-vṛttis**): **abhidhā** (primary literal denotation rooted in **śakti**, the expressive convention linking word and referent), **lakṣaṇā** (secondary or metaphorical indication triggered when literal sense breaks down), and **vyañjanā** (suggestive resonance beyond both literal and secondary sense, championed by poetics and analyzed by **K. Kunjunni Raja 1963** and **V. N. Jha 1991**).',
+          layer2_whyItMattersAndAnalogy:
+            'Think of words like keys opening semantic locks. **Abhidhā** is the standard master key engraved by convention (**saṅketa**): hear `"gaṅgā"` (`the river Ganges`) and your mind immediately unlocks a flowing stream of water. Now suppose someone says `"gaṅgāyāṃ ghoṣaḥ"` (**"a cowherds’ hamlet ON the Ganges"**). Because cattle huts cannot float underwater on rapids, the literal key jams (**mukhyārtha-bādha**)! **Lakṣaṇā** steps in as a smart adapter key, sliding from `"stream"` to `"cool, sacred riverbank"` via contiguity (**sāmīpya**). Yet why did the speaker say `"on the Ganges"` instead of simply `"on the riverbank"`? That extra aura of **coolness and sanctity** radiates via **vyañjanā**!',
+          layer3_deepMechanism:
+            'Trace how Indian schools map **śakti** and secondary transfer (**Raja 1963, pp. 1–15**; **Jha 1991**):\n**(1) Source of *Śakti* (Primary Significative Power):** Early **Nyāya** defines *śakti* as divine convention (**īśvarecchā** / *īśvarasaṅketa*: *"May this word denote this object"*), while **Navya-Nyāya** includes human stipulation (*ādhunika saṅketa* for proper names and technical terms). By contrast, **Mīmāṃsā** holds the word–meaning relation (*autpattika sambandha*) to be **innate and eternal**, revealed rather than invented by convention.\n**(2) Three Conditions of *Lakṣaṇā*:** *(a)* **Mukhyārtha-bādha** (incompatibility of primary sense), *(b)* **Mukhyārtha-yoga** (established relation like proximity, similarity, or part–whole to the primary referent), and *(c)* **Rūḍhi** (established usage, e.g., `"kuśala"` = skilled, literally grass-gatherer) or **Prayojana** (expressive purpose). Varieties include *jahat-svārthā* (abandoning literal sense, `"village on the Ganges"`), *ajahat-svārthā* (retaining literal sense plus extras, `"protect the curd from crows"` = crows and all pests), and *jahad-ajahat-svārthā* (partial retention, used in Advaita *mahāvākyas*).\n**(3) *Vyañjanā* vs. *Tātparya*:** Naiyāyikas and Mīmāṃsakas resist positing *vyañjanā* as an independent *vṛtti*, reducing implied meanings to **anumāna** (inference) or extended **tātparya** (speaker purport), whereas Ānandavardhana defends *vyañjanā* as irreducible.',
+          layer4_dialecticalObjections:
+            'Mīmāṃsā and Nyāya object sharply to **vyañjanā**: if `"hamlet on the Ganges"` conveys coolness and purity, why invent a third mysterious word-power? Isn’t `"coolness"` simply inferred from proximity to water (*anumāna*) or intended as pragmatic speaker motive (*tātparya*)? **Raja (1963)** documents how rhetoricians counter that inference requires invariable concomitance (*vyāpti*), which poetic suggestion lacks—and even where literal meaning stays completely unblocked (*unlike lakṣaṇā!*), suggestion operates instantaneously.',
+          layer5_expertFrontierAndTrap:
+            '**Critical Exam Trap (`Lakṣaṇā ≠ Vyañjanā`):** Never treat *lakṣaṇā* and *vyañjanā* as mere degrees of metaphor! **Lakṣaṇā** *strictly requires* **mukhyārtha-bādha** (literal absurdity/blockage) and delivers the *transferred* referent (`riverbank`); **vyañjanā** can operate even when the literal sentence is 100% factually true, and conveys the *non-denotative expressive purpose* (`sanctity/coolness`) that motivated the metaphor.',
+          primarySource: 'K. Kunjunni Raja (1963), pp. 1–15; V. N. Jha (1991), pp. 589–598',
+          recallAnchor: '**Abhidhā** (`śakti` = literal key) → **Lakṣaṇā** (needs *mukhyārtha-bādha* + relation) → **Vyañjanā** (suggestive aura beyond both).',
+        },
+        {
+          id: 'u1_c2',
+          name: 'The Referent Debate: Vyakti, Ākṛti, and Jāti (Nyāyasūtra 2.2.58–68)',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'What exact ontological entity does a common noun like `"cow"` (*gauḥ*) primarily signify? **V. N. Jha (1991)** and **Raja (1963)** highlight India’s classic four-way debate crystallized in **Gautama’s *Nyāyasūtra* 2.2.58–68**: **(1) *Vyaktivāda*** (it denotes the concrete individual), **(2) *Ākṛtivāda*** (it denotes the characteristic structural configuration/shape), **(3) *Jātivāda*** (it denotes the eternal universal, *gotva* / cow-ness), and **(4) Nyāya’s synthetic *Jātiviśiṣṭa-vyakti*** (it denotes the concrete individual as qualified by both universal and configuration).',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine teaching a child the word `"chair"` by pointing to one wooden dining chair. If `"chair"` only meant *that exact wooden specimen* (**pure *vyakti***), the child could never recognize a metal folding chair tomorrow—and every new chair in history would force an infinite dictionary (**ānantya**) with no steady rule (**vyabhicāra**)! Yet if `"chair"` meant *pure abstract "chair-ness"* floating outside space and time (**pure *jāti***), then saying `"Bring the chair"` would be absurd—nobody can lift an invisible eternal Platonic universal! Only **qualified individuality (*jātiviśiṣṭa-vyakti*)** lets you pick up *this* physical chair precisely *because* it embodies the shared universal type and recognizable form.',
+          layer3_deepMechanism:
+            'Step through the dialectical elimination in **Nyāyasūtra 2.2.58–68** and **V. N. Jha (1991)**:\n**(1) Pure *Vyaktivāda* Rejected:** Fails on **ānantya** (infinitely many cows cannot each receive a separate *saṅketa* convention) and **vyabhicāra** (a term fixed to cow-A fails on cow-B). Moreover, in `"The cow is eternal"` or `"Cow is not a horse"`, we speak of the kind, not one mortal beast.\n**(2) Pure *Ākṛtivāda* (Shape/Configuration) Tested:** Proponents note we recognize a cow by dewlap, horns, and hoof arrangement (*ākṛti*). *Refutation:* A clay toy cow shares the exact visible *ākṛti* of a cow, yet we do not milk it or apply genuine cow-predicates (*gotva*); conversely, a mutilated hornless cow still qualifies as a cow!\n**(3) Pure *Jātivāda* (Mīmāṃsā / Patañjali’s *śabdo jātiḥ* variant) Tested:** While *jāti* accounts for generality across countless individuals, injunctions like `"Give the cow"` or `"Wash the pot"` demand physical action (*kriyā*), which cannot target an immutable, non-spatial universal directly (*Mīmāṃsakas rescue this by saying *jāti* is directly denoted via *abhidhā*, while *vyakti* is obtained indirectly via *ākṣepa* / implication or *lakṣaṇā*!*).\n**(4) Gautama’s Synthesis (*Nyāyasūtra* 2.2.68: *vyaktyākṛtijātayas tu padārthaḥ*):** A word simultaneously signifies **all three**—with context shifting prominence (**vyakti** primary in `"Tie up the cow"`, **jāti** primary in `"The cow is a sacred species"`, **ākṛti** primary in `"Make a clay cow"`), unified formally as **jātiviśiṣṭa-vyakti** (an individual qualified by *jāti* and *ākṛti*).',
+          layer4_dialecticalObjections:
+            'Mīmāṃsā counters Nyāya’s triple package (*jātiviśiṣṭa-vyakti*) using semantic parsimony (**lāghava**): if *jāti* alone receives *śakti*, then since no universal ever appears in experience stripped of an individual locus (*avinābhāva*), the *vyakti* comes along automatically by **ākṣepa** (presupposition/implication) without overloading *abhidhā*! Nyāya rejoins that hearing `"Bring a cow"` immediately presents a *cow-qualified individual* in direct verbal cognition (*śābdabodha*), not a two-step inference from disembodied cow-ness.',
+          layer5_expertFrontierAndTrap:
+            '**Precision Check (`Ākṛti` Across Schools):** Watch carefully! In **Nyāyasūtra 2.2.65**, *ākṛti* strictly means **bodily arrangement/configuration** (*avayava-saṃsthāna*, distinct from *jāti*). In **early Mīmāṃsā (*Śabara / Jaimini* 1.3.33)** and **Kumārila (*Ślokavārttika*)**, however, the term ***ākṛti*** is often used synonymously with ***jāti / sāmānya*** (universal form), contrasting with *vyakti*! Always check which school is speaking before translating *ākṛti*.',
+          primarySource: 'V. N. Jha (1991), pp. 589–598; K. Kunjunni Raja (1963), pp. 1–15; Nyāyasūtra 2.2.58–68',
+          recallAnchor: 'Pure **vyakti** fails *ānantya/vyabhicāra*; pure **ākṛti** fails on clay cows; pure **jāti** cannot be tied or milked → **Nyāya** unites all three as **jātiviśiṣṭa-vyakti**.',
+        },
+        {
+          id: 'u1_c3',
+          name: 'Sentential Cognition (Śābdabodha) and Its Four Conditions',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'Merely stringing dictionary entries together (`"cow horse man elephant"`) never creates a sentence. Indian semanticists (**V. N. Jha 1991**; **Raja 1963, pp. 1–15**) explain how discrete word-meanings (*padārthas*) synthesize into a unified sentence-meaning (**vākyārtha** / **śābdabodha**) only when four strict conditions operate together: **ākāṅkṣā** (syntactic expectancy), **yogyatā** (semantic compatibility), **āsatti / sannidhi** (spatiotemporal contiguity), and **tātparya** (speaker’s contextual purport/intention).',
+          layer2_whyItMattersAndAnalogy:
+            'Think of building a bridge out of stone blocks. **Ākāṅkṣā** is the interlocking mortar-groove on each stone: `"brings"` cries out for *"who?"* and *"what?"*—without grooves, `"cow horse elephant"` stays a loose gravel pile. **Yogyatā** checks structural physics: `"He waters the plants with fire"` has perfect grammar grooves, yet water-and-fire clash physically so the bridge collapses into nonsense. **Āsatti** ensures you lay the stones together in time/space—shouting `"Bring"` on Monday and `"the cow"` on Friday leaves no bridge! Finally, **tātparya** acts like the architect’s blueprint: if a king seated at lunch says `"Bring saindhava"` (`which means both "salt" and "horse"`), **tātparya** ensures you pass the salt shaker rather than galloping a horse into the dining hall!',
+          layer3_deepMechanism:
+            'Analyze how **Nyāya** and **Mīmāṃsā** formalize these four causal factors of **śābdabodha** (**Jha 1991**; **Raja 1963**):\n**(1) *Ākāṅkṣā* (Syntactic Expectancy):** Psychological/grammatical incompleteness of a word without its correlative term (a transitive verb *kriyā* expects an agent *kartṛ* and object *karman* via *kāraka* case endings). Navya-Nyāya sharpens *ākāṅkṣā* into a formal structural order of morphemes (*ānupūrvī*): `"pot-accusative bring"` works; `"pot bring-accusative"` fails.\n**(2) *Yogyatā* (Semantic Fitness / Non-contradiction):** Absence of known incompatibility (*bādha-abhāva*) between connected word-meanings. Crucially, *yogyatā* tests **conceivable coherence**, not verified truth: `"The rabbit has horns"` fails empirical truth for some realists or passes *yogyatā* as syntactically intelligible falsehood depending on the school, whereas `"irrigates with fire"` (*vahninā siñcati*) is the canonical textbook failure of *yogyatā*.\n**(3) *Āsatti / Sannidhi* (Contiguity):** Uninterrupted temporal proximity in speech (or spatial proximity in writing) so earlier words remain fresh in memory (*smṛti*) when later words arrive.\n**(4) *Tātparya* (Contextual Intention / Purport):** Required especially to disambiguate polysemous words (*nānārtha*, like *saindhava*), ironies, and Vedic injunctions. Nyāya links *tātparya* to speaker’s desire (**vaktricchā**); Mīmāṃsā—which denies any divine/human author for the Veda (*apauruṣeyatva*)—redefines *tātparya* objectively as **contextual capacity of the text itself** (*tatpratīti-janana-yogyatva*) determined by hermeneutic canons (*upakrama-upasaṃhāra*).',
+          layer4_dialecticalObjections:
+            'Two sharp disputes arise inside Indian semantics: *(a)* Does **yogyatā** belong inside *grammatical* semantics or *factual epistemology*? **Bhartṛhari** (Unit 2) notes that `"He wets with fire"` is still *understood* first in order to be rejected as false/absurd—suggesting sentence comprehension precedes factual verification! *(b)* If **tātparya** depends on speaker’s private mind (*vaktricchā*), how can an impersonal Vedic sentence have *tātparya*? Mīmāṃsā solves this by grounding *tātparya* in textual context rather than psychology.',
+          layer5_expertFrontierAndTrap:
+            '**Exam Trap (`Yogyatā` vs. Truth & `Tātparya` Definition):** Do NOT define *yogyatā* as *"empirical truth of the sentence"*! False sentences still generate **śābdabodha** as long as *bādha* (decisive contradiction blocking fitness) is not actively cognized during comprehension (`yogyatā-jñāna` vs. `bādha-niścaya-abhāva`). And always remember the **Nyāya (`vaktricchā`) vs. Mīmāṃsā (`textual capacity`)** split on **tātparya**!',
+          primarySource: 'V. N. Jha (1991), pp. 589–598; K. Kunjunni Raja (1963), pp. 1–15',
+          recallAnchor: '**Śābdabodha = Ākāṅkṣā** (grammar-grooves) + **Yogyatā** (no `"wet with fire"` clash) + **Āsatti** (no multi-day gap) + **Tātparya** (`saindhava` = salt at lunch, horse in war).',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u1_a1',
+          title: 'Nyāya’s Elimination Argument for Jātiviśiṣṭa-vyakti (Nyāyasūtra 2.2.58–68)',
+          proponent: 'Gautama (Nyāyasūtra) & V. N. Jha (1991)',
+          sourceWork: 'Nyāyasūtra 2.2.58–68; V. N. Jha (1991), ABORI 72/73: 589–598',
+          premises: [
+            '**P1 (`Failure of Pure Vyakti`):** If a common noun (`"cow"`) signified solely bare individuals (*vyakti*), learning the word would require infinitely many conventions (**ānantya**) and fail to cover unperceived cows (**vyabhicāra**).',
+            '**P2 (`Failure of Pure Ākṛti`):** If it signified solely visible bodily configuration (*ākṛti*), it would falsely include clay models of cows while wrongly excluding mutilated cows.',
+            '**P3 (`Failure of Pure Jāti`):** If it signified solely an abstract universal (*jāti*), ordinary action-sentences like `"Bring a cow"` or `"Milk the cow"` would become impossible since universals cannot walk or be milked.',
+          ],
+          bridgeRule:
+            'Because linguistic usage simultaneously requires generality across cases (*jāti*), recognition by distinctive form (*ākṛti*), and concrete action on particular things (*vyakti*), primary meaning cannot exclude any of the three.',
+          conclusion:
+            'The primary padārtha (`word-referent`) is **vyakti-ākṛti-jāti** unified as **jātiviśiṣṭa-vyakti** (the individual qualified by universal and configuration).',
+          classicObjection:
+            'Mīmāṃsā objects via parsimony (**lāghava**): why pack all three into *śakti* when positing *śakti* solely for *jāti/ākṛti* automatically delivers *vyakti* through invariable implication (*ākṣepa*)?',
+          counterReply:
+            'Nyāya responds that introspection of **śābdabodha** reveals immediate cognition of a qualified individual (`"a cow-universal-bearing particular"`), not a two-stage inferential leap from an unlocated universal.',
+        },
+        {
+          id: 'u1_a2',
+          title: 'Why Dictionary Meaning Alone Fails Without Ākāṅkṣā, Yogyatā, Āsatti, and Tātparya',
+          proponent: 'Classical Indian Semantic Consensus (Nyāya & Mīmāṃsā)',
+          sourceWork: 'K. Kunjunni Raja (1963), pp. 1–15; V. N. Jha (1991)',
+          premises: [
+            '**P1 (`Non-Concatenative Unity`):** A string of meaningful words (`"cow horse man elephant"`) lacks unified sentential cognition (**śābdabodha**) despite every individual word possessing valid **śakti**.',
+            '**P2 (`Failure Under Missing Conditions`):** Unconnected words fail **ākāṅkṣā** (syntactic expectancy); `"waters with fire"` fails **yogyatā** (semantic fitness); words separated by hours fail **āsatti** (contiguity); ambiguous words like `"saindhava"` fail determinate grasp without **tātparya** (purport).',
+          ],
+          bridgeRule:
+            'Sentential cognition arises only when atomic word-meanings (*padārthas*) enter a qualified relational synthesis (*saṃsarga / anvaya*) governed by all four auxiliary conditions.',
+          conclusion:
+            '**Ākāṅkṣā, yogyatā, āsatti, and tātparya** are individually necessary and jointly constitutive conditions of **śābdabodha**.',
+          classicObjection:
+            'Poetic and figurative utterances (`"The river laughs"`, `"Village on the Ganges"`) seem to violate literal *yogyatā* yet still produce vivid comprehension.',
+          counterReply:
+            'Indian semanticists clarify that literal *yogyatā*-blockage (**mukhyārtha-bādha**) does not terminate meaning; instead, it pivots the listener from **abhidhā** into **lakṣaṇā**, where compatibility is restored at the secondary level.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Śakti / Abhidhā',
+          transliteration: 'śakti / abhidhā',
+          tradition: 'Nyāya, Mīmāṃsā, Alaṃkāra-śāstra',
+          literalMeaning: 'Power / naming-function',
+          technicalMeaning:
+            'Primary significative power connecting a word (*pada*) directly to its conventional referent (*padārtha*)—grounded in divine/human *saṅketa* (Nyāya) or eternal *autpattika* relation (Mīmāṃsā).',
+          contrastTerm: 'Lakṣaṇā (secondary indication)',
+          sourceAnchor: 'Raja (1963), pp. 1–15; V. N. Jha (1991)',
+        },
+        {
+          term: 'Lakṣaṇā',
+          transliteration: 'lakṣaṇā',
+          tradition: 'Pan-Indian Semantics',
+          literalMeaning: 'Indirect pointing / secondary marking',
+          technicalMeaning:
+            'Secondary significative function triggered strictly by **mukhyārtha-bādha** (literal incompatibility) plus an established relation (*sambandha*) and usage/purpose (*rūḍhi/prayojana*), as in `"gaṅgāyāṃ ghoṣaḥ"`.',
+          contrastTerm: 'Vyañjanā (suggestion without requiring literal blockage)',
+          sourceAnchor: 'Raja (1963), pp. 1–15',
+        },
+        {
+          term: 'Jātiviśiṣṭa-vyakti',
+          transliteration: 'jātiviśiṣṭa-vyakti',
+          tradition: 'Nyāya (Gautama, NS 2.2.68)',
+          literalMeaning: 'Particular qualified by a universal',
+          technicalMeaning:
+            'Nyāya’s synthetic theory of word-reference holding that a general noun signifies an individual (*vyakti*) characterized by its class-universal (*jāti*) and configuration (*ākṛti*).',
+          contrastTerm: 'Śuddha-jātivāda (pure universal view) / Vyaktivāda',
+          sourceAnchor: 'V. N. Jha (1991); Nyāyasūtra 2.2.58–68',
+        },
+        {
+          term: 'Ākāṅkṣā–Yogyatā–Āsatti–Tātparya',
+          transliteration: 'ākāṅkṣā, yogyatā, āsatti, tātparya',
+          tradition: 'Nyāya & Mīmāṃsā Sentential Semantics',
+          literalMeaning: 'Expectancy, fitness, proximity, purport',
+          technicalMeaning:
+            'The four indispensable auxiliary causes enabling discrete word-meanings (*padārthas*) to fuse into unified sentence-cognition (**śābdabodha**).',
+          contrastTerm: 'Padajñāna (isolated word awareness)',
+          sourceAnchor: 'V. N. Jha (1991); Raja (1963), pp. 1–15',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 2: INDIAN LINGUISTIC THEORIES (SPHOṬAVĀDA & APOHAVĀDA)
+    // =========================================================================
+    {
+      unitNumber: 2,
+      unitTitle: 'Indian Linguistic Theories',
+      whatThisUnitCovers:
+        'Contrasts **Bhartṛhari’s *Sphoṭavāda*** (*prākṛta-dhvani* vs. *vaikṛta-dhvani*, *paśyantī–madhyamā–vaikharī*, *akhaṇḍa-vākya-sphoṭa* vs. *varṇavāda*) with the **Buddhist *Apohavāda*** (meaning through exclusion / double negation) via **K. Kunjunni Raja (1977, pp. 78–94)** and **B. K. Matilal (1990, pp. 77–105)**.',
+      concepts: [
+        {
+          id: 'u2_c1',
+          name: 'Bhartṛhari’s Sphoṭavāda: Holistic Meaning vs. Varṇavāda',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In his masterwork *Vākyapadīya*, the 5th-century grammarian-philosopher **Bhartṛhari** argues that linguistic meaning is NOT built piecemeal out of vanishing physical letters (**varṇavāda**). Instead, the real bearer of meaning is **sphoṭa** (from √*sphuṭ*, *"to burst forth"*): an indivisible, timeless, partless linguistic unit that flashes instantaneously into the listener’s consciousness once sequentially uttered sounds (**dhvani**) manifest it (**Raja 1977, pp. 78–94**; **Matilal 1990, pp. 77–105**).',
+          layer2_whyItMattersAndAnalogy:
+            'Try catching a spoken word `"g-a-u-ḥ"` (`cow`) in slow motion. The instant your throat produces `"a"`, the preceding `"g"` has already vanished into thin air! When `"uḥ"` finishes, `"g"` and `"a"` no longer exist. How can things that **never exist at the same instant** ever combine to create a single whole meaning? Bhartṛhari offers a brilliant analogy: **peacock-egg yolk or a painter’s canvas**! A painter sketches a figure step by step—first an eye, then a robe, then a crown—yet when you step back, you grasp *one unified painting* all at once. Similarly, each sequential phoneme (`dhvani`) progressively clarifies and reveals one timeless, partless **sphoṭa** (`like repeatedly reading a memorized verse until the whole snaps into crystal focus`)!',
+          layer3_deepMechanism:
+            'Master the exact mechanics of **Bhartṛhari’s *Sphoṭa–Dhvani* theory** (**Raja 1977, pp. 78–94**; **Matilal 1990, pp. 77–105**):\n**(1) *Śabda* Has Two Aspects:** Every significant utterance splits into *(a)* **dhvani** (audible acoustic sound produced in time, *kārya-śabda*) and *(b)* **sphoṭa** (the non-temporal semantic/expressive principle revealed by *dhvani*).\n**(2) *Prākṛta-dhvani* vs. *Vaikṛta-dhvani*:** Bhartṛhari further splits *dhvani* cleanly! **Prākṛta-dhvani** is the primary phonological pattern essential to manifest the *sphoṭa* (the invariant structural difference between `"pat"` and `"bat"`). **Vaikṛta-dhvani** is the secondary contingent acoustic variation—whispering vs. shouting, fast vs. slow tempo, male vs. female timbre, regional accent—which alters *only* the speaker’s delivery without touching the indivisible *sphoṭa*!\n**(3) Hierarchy Leading to *Akhaṇḍa-vākya-sphoṭa*:** Though beginners analyze *varṇa-sphoṭa* (letter) and *pada-sphoṭa* (word), Bhartṛhari’s ultimate philosophical position is **akhaṇḍa-vākya-sphoṭa** (the indivisible **sentence-sphoṭa**): isolated words and stem–suffix divisions are merely analytical grammatical fictions (*apoddhāra*) extracted after the fact from a single living sentence-thought!',
+          layer4_dialecticalObjections:
+            'Both **Mīmāṃsā (*Kumārila*)** and **Nyāya** attack *sphoṭa* fiercely via **varṇavāda**: why invent a mysterious unperceived metaphysical entity called *sphoṭa* when memory-impressions (**saṃskāras**) left by earlier phonemes (`"g"`, `"a"`) combine with the final phoneme (`"uḥ"`) inside consciousness to yield meaning? **Bhartṛhari** replies devastatingly: *saṃskāras* of individual letters only reproduce memories of isolated letters (`g + a + uḥ`)—and a memory-sum of meaningless parts still lacks the holistic structural unity that grasps an entire sentence-thought at once!',
+          layer5_expertFrontierAndTrap:
+            '**Critical Distinction (`Sphoṭa` ≠ `Meaning/Artha`):** Do NOT define *sphoṭa* crudely as *"meaning itself"*! Strictly speaking in *Vākyapadīya* (`Kāṇḍa I`), **sphoṭa** is the **indivisible expressive signifier-essence (*vācaka*)** distinct from the external object (*vācya / artha*), though at the highest metaphysical level of *paśyantī* and *Śabdabrahman*, word and meaning fuse non-dually.',
+          primarySource: 'K. Kunjunni Raja (1977), pp. 78–94; B. K. Matilal (1990), pp. 77–105',
+          recallAnchor: '**Prākṛta-dhvani** (essential sound-pattern) reveals timeless **Sphoṭa**, while **Vaikṛta-dhvani** (pitch/speed) varies; real linguistic unit = **Akhaṇḍa-vākya-sphoṭa**.',
+        },
+        {
+          id: 'u2_c2',
+          name: 'Stages of Speech (Paśyantī, Madhyamā, Vaikharī) and Śabdabrahman',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'In *Vākyapadīya* Kāṇḍa I (*Brahmakāṇḍa*), **Bhartṛhari** embeds linguistics inside a sweeping philosophy of consciousness (**Śabdādvaita**): Ultimate Reality itself is **Śabdabrahman** (Word-Principle), and every human utterance unfolds downward from non-sequential intuition into physical speech across three classical levels—**paśyantī** (luminous undifferentiated vision), **madhyamā** (internal mental speech with latent sequence), and **vaikharī** (gross audible articulation) (**Matilal 1990, pp. 77–105**; **Raja 1977**).',
+          layer2_whyItMattersAndAnalogy:
+            'Notice what happens right before you speak a complex insight aloud. First comes a sudden, wordless `"Aha!"` flash where the entire idea stands whole in your mind (**paśyantī**—like a peacock’s multicolored plumage folded invisibly inside a single peahen’s egg, *mayūrāṇḍarasavat*). Next, inside silent thought, you mentally rehearse the sentence-structure in Bengali, Hindi, or English without moving your lips (**madhyamā**). Finally, breath strikes vocal cords and lips to release audible airwaves into the room (**vaikharī**). Thus speech isn’t an external label slapped onto language-free thoughts; thought itself is woven through **śabda-tattva**!',
+          layer3_deepMechanism:
+            'Trace **Bhartṛhari’s cognitive-linguistic idealism** (**Matilal 1990, pp. 77–105**):\n**(1) *Paśyantī* ("The Seeing One"):** Highest accessible speech-level where signifier (*vācaka*) and signified (*vācya*) are completely undivided, free of temporal sequence (*krama-rahita*), resembling yogic intuition (*pratibhā*).\n**(2) *Madhyamā* ("The Intermediate One"):** Inner intellectual speech residing in *buddhi* (intellect), possessing potential sequence yet completely silent, unlinked to physical breath (*prāṇa*).\n**(3) *Vaikharī* ("The Elaborated/Manifest One"):** Physical, sequential, audible speech produced by vocal organs and breath—the realm of *dhvani*, accent, and phonetic variation.\n**(4) No Non-Linguistic Determinate Cognition:** Bhartṛhari’s famous dictum (*VP* 1.123 / 1.131 in variant numbering: *"na so ’sti pratyayo loke yaḥ śabdānugamād ṛte"*) declares that **no determinate cognition in the world exists without being interpenetrated by language**—language does not merely *report* pre-formed concepts; it actively structures all conceptual awareness (*vikalpa*)!',
+          layer4_dialecticalObjections:
+            'Pre-linguistic infants, animals, and Buddhist **pratyakṣa** (bare non-conceptual perception of *svalakṣaṇa*, Dignāga!) pose an acute challenge: doesn’t direct sensory perception grasp an apple *before* words arrive? **Matilal (1990)** explains how Bhartṛhari distinguishes *mere sensory contact* from *determinate cognition* (`"This is red"`): the moment cognition becomes articulate, shareable, or memorable, linguistic seed-potency (**śabda-bhāvanā**) is already active—a point that ironically inspired **Dignāga’s** own account of *kalpanā* (`conceptual construction = association with names`)!',
+          layer5_expertFrontierAndTrap:
+            '**Textual Count Trap (`3 vs. 4 Stages`):** Later Kashmir Śaiva Tantra and commentators (*Puṇyarāja* / Nāgeśa) emphasize **four** stages by elevating **Parā** above *Paśyantī* (`Parā → Paśyantī → Madhyamā → Vaikharī`). In **Bhartṛhari’s own *Vākyapadīya* (*Kāṇḍa I*)**, however, the explicit triad is **Paśyantī, Madhyamā, Vaikharī** (`with *paśyantī* itself sometimes identified as the supreme or directly rooted in *Śabdabrahman*`)!',
+          primarySource: 'B. K. Matilal (1990), pp. 77–105; K. Kunjunni Raja (1977), pp. 78–94',
+          recallAnchor: '**Paśyantī** (timeless whole flash) → **Madhyamā** (silent sequenced thought) → **Vaikharī** (audible breath-speech); *no determinate cognition without śabda*!',
+        },
+        {
+          id: 'u2_c3',
+          name: 'Buddhist Apohavāda: Meaning via Exclusion (Anyāpoha) and Double Negation',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'Pioneered by **Dignāga** and refined by Dharmakīrti and Śāntarakṣita, **Apohavāda** (*anyāpoha* = *"exclusion of the other"*) is Buddhism’s radical nominalist alternative to Nyāya–Mīmāṃsā universal realism. Rejecting eternal shared essences (*jāti*) in favor of momentary unique particulars (**svalakṣaṇas**), *apohavāda* holds that a general word like `"cow"` does NOT positively point to a real shared entity `"cow-ness"`—it functions solely by **excluding everything that is non-cow (*atadvyāvṛtti / ago-vyāvṛtti*)** (**Matilal 1990, pp. 77–105**; **Raja 1977, pp. 78–94**).',
+          layer2_whyItMattersAndAnalogy:
+            'Suppose every single snowflake is completely unique—no eternal `"Snowflake-ness"` floats in heaven—yet we still sort them cleanly using one word, `"snowflake"`. How? Think of a **sculptor or a sieve**: instead of pointing to an invisible positive essence inside every cow, the word `"cow"` acts like a linguistic fence that **pushes away horses, rocks, trees, and clouds** (*non-cows*). Once `"not non-cow"` (**double negation**: excluding the complement of cow) cuts away everything else, what remains pragmatically inside your field of action is precisely the creatures you call cows!',
+          layer3_deepMechanism:
+            'Unpack the logical & historical architecture of **Apohavāda** (**Matilal 1990, pp. 77–105**; **H. G. Herzberger 1975**):\n**(1) Ontological Motivation (*Kṣaṇabhaṅgavāda* + *Svalakṣaṇa*):** Only unique, causally efficacious momentary particulars (*svalakṣaṇas*) are ultimately real (*paramārtha-sat*); shared universals (*sāmānyalakṣaṇas*) are mental fictions (*vikalpa*) useful for practical action (*arthakriyā*).\n**(2) Two Kinds of Negation (`Paryudāsa` vs. `Prasajya-pratiṣedha`):** Crucial to **Matilal (1990)** and **H. G. Herzberger (1975)**! A **prasajya-pratiṣedha** (propositional/non-implicative negation: `"X is not Y"`) simply cancels a predicate without affirming anything else. A **paryudāsa-pratiṣedha** (term/implicative negation: `"non-cow"`) cancels `"cow"` while implicitly pointing to positive other things (`horses, pots...`). Applying exclusion twice (`exclusion of non-cow`) operates via conceptual contrast without collapsing back into a real Platonic universal.\n**(3) Three Historical Phases of *Apoha*:**\n- *Phase 1 (Dignāga):* Strongly **negative**—words denote *anyāpoha* (mere exclusion of others) acting like inferential marks.\n- *Phase 2 (Dharmakīrti):* **Epistemological–causal**—links *apoha* to a mental image (*ākāra / vikalpa*) formed by common causal effects (*ekārthakriyā*, e.g., yielding milk/carrying loads) mistakenly projected outward.\n- *Phase 3 (Śāntarakṣita & Ratnakīrti):* **Synthesized (*anyonya-apoha*)**—word expresses a positive mental image *qualified* by exclusion of others.',
+          layer4_dialecticalObjections:
+            'Realists (**Kumārila Bhaṭṭa**, Unit 4, and **Uddyotakara**) pounce immediately: *(a)* Pure negation cannot explain our immediate **positive mental picture** when hearing `"cow"`; *(b)* Defining `"cow"` via `"non-cow"` commits **circularity (*anyonyāśraya*)** because you cannot identify `"non-cow"` unless `"cow"` is already known! Later Buddhists (*Śāntarakṣita, Ratnakīrti*) concede that psychologically a positive mental image (*pratibhāsa*) appears first, while exclusion (*apoha*) operates analytically to preserve nominalist ontology.',
+          layer5_expertFrontierAndTrap:
+            '**Logical Trap (`Apoha` ≠ Simple Classical Double Negation `¬¬P ≡ P`!):** As **H. G. Herzberger (1975)** and **Matilal (1990)** demonstrate, Buddhist *apoha* does NOT treat `"not non-cow"` as a redundant round-trip back to an eternal realist `"cow-ness"` (`¬¬P = P`)! Rather, **double negation (`paryudāsa` / exclusion-of-exclusion)** is an epistemic-pragmatic device showing how finite minds classify incomparable particulars via **mutual contrast (*bhedāgraha*)** without assuming any real positive universal.',
+          primarySource: 'B. K. Matilal (1990), pp. 77–105; K. Kunjunni Raja (1977), pp. 78–94; H. G. Herzberger (1975)',
+          recallAnchor: '**Apoha** = meaning via **exclusion of others (*atadvyāvṛtti*)** (`svalakṣaṇa` nominalism): **Dignāga** (pure exclusion) → **Dharmakīrti** (common causal *arthakriyā* + *vikalpa*) → **Ratnakīrti** (qualified positive mental construct).',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u2_a1',
+          title: 'Bhartṛhari’s Temporal-Unity Argument for Sphoṭa Over Varṇavāda',
+          proponent: 'Bhartṛhari (Vākyapadīya Kāṇḍa I–II)',
+          sourceWork: 'K. Kunjunni Raja (1977), pp. 78–94; B. K. Matilal (1990), pp. 77–105',
+          premises: [
+            '**P1 (`Succession & Evanescence of Phonemes`):** Spoken phonemes (*varṇas* / *dhvanis*) are produced sequentially in time and perish immediately after utterance; no two phonemes of a word or sentence ever co-exist physically.',
+            '**P2 (`Condition of Co-presence for Semantic Unity`):** A group of elements can jointly produce a unified single cognition (*vākyārtha*) only if they coexist as parts of an integral whole—which fleeting phonemes cannot do.',
+            '**P3 (`Inadequacy of Memory-Traces`):** Mīmāṃsā’s appeal to accumulated memory traces (*saṃskāras*) only recalls successive individual sounds in order, failing to explain why a whole unified sentence-sense flashes simultaneously as one gestalt.',
+          ],
+          bridgeRule:
+            'Since successive sounds cannot co-exist yet unified holistic meaning undeniably occurs, the true semantic bearer must be an **indivisible, non-sequential entity (*sphoṭa*)** progressively manifested by **prākṛta-dhvani**.',
+          conclusion:
+            'Meaning resides strictly in the partless **akhaṇḍa-vākya-sphoṭa**, not in aggregates of physical letters (*varṇavāda*).',
+          classicObjection:
+            'Kumārila (*Ślokavārttika*, *Sphoṭavāda*) replies that just as successive steps in a ritual or individual moments of eating together produce one result (*unseen potency / satisfaction*), successive letters assisted by memory (*saṃskāra*) produce one meaning without positing *sphoṭa*.',
+          counterReply:
+            'Bhartṛhari rejoins that ritual steps produce a *new* subsequent effect, whereas meaning-grasping is an *internal cognitive illumination*—and without an underlying holistic *sphoṭa*, why should `"n-a-d-ī"` (`river`) and `"d-ī-n-a"` (`poor`), sharing the exact same phonemes, manifest totally different meanings?',
+        },
+        {
+          id: 'u2_a2',
+          title: 'The Buddhist Nominalist Case for Apohavāda Against Realist Jāti',
+          proponent: 'Buddhist Logicians (Dignāga–Dharmakīrti Tradition)',
+          sourceWork: 'B. K. Matilal (1990), pp. 77–105; H. G. Herzberger (1975)',
+          premises: [
+            '**P1 (`Particularist Ontology`):** Only unique, momentary, causally efficacious particulars (**svalakṣaṇas**) exist in reality; no single eternal entity (*jāti*) can subsist simultaneously across distinct changing things.',
+            '**P2 (`Failure of Direct Reference to Particulars`):** General words cannot directly name every unique particular individually (**ānantya** and **vyabhicāra**).',
+            '**P3 (`Pragmatic Classification via Exclusion`):** Speakers successfully coordinate action (`"Fetch a cow"`) merely by mentally contrasting items that share desired causal effects (*arthakriyā*) against everything lacking those effects (**non-cow**).',
+          ],
+          bridgeRule:
+            'Whenever exclusion of the complement class (**anyāpoha**) suffices to explain intersubjective linguistic competence and action without positing eternal metaphysical universals, ontological parsimony forbids admitting real *jāti*.',
+          conclusion:
+            'General terms signify exclusively through **exclusion of the other (*apoha*)**, not by denoting real universals.',
+          classicObjection:
+            'Realists object that saying `"non-cow"` presupposes positive knowledge of `"cow"`, trapping *apohavāda* in vicious circularity (**anyonyāśraya**).',
+          counterReply:
+            'Later *Apohavādins* reply that practical perceptual familiarity (*bhedāgraha* — failing to notice differences among cows yielding milk) creates a conventional mental construct (*vikalpa*) first; *apoha* describes the *logical-semantic* mechanism of concepts, not chronological baby-talk.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Sphoṭa (Akhaṇḍa-vākya-sphoṭa)',
+          transliteration: 'sphoṭa / akhaṇḍa-vākya-sphoṭa',
+          tradition: 'Vyākaraṇa (Bhartṛhari, Vākyapadīya)',
+          literalMeaning: 'That from which meaning bursts forth; indivisible sentence-sphoṭa',
+          technicalMeaning:
+            'The partless, non-temporal linguistic symbol manifested sequentially by *dhvani* sounds; Bhartṛhari holds the undivided sentence (*vākya-sphoṭa*) to be the primary real unit of speech.',
+          contrastTerm: 'Varṇavāda (atomistic letter-aggregation theory)',
+          sourceAnchor: 'Raja (1977), pp. 78–94; Matilal (1990), pp. 77–105',
+        },
+        {
+          term: 'Prākṛta-dhvani vs. Vaikṛta-dhvani',
+          transliteration: 'prākṛta-dhvani / vaikṛta-dhvani',
+          tradition: 'Vyākaraṇa (Bhartṛhari)',
+          literalMeaning: 'Primary/natural sound vs. modified/contingent sound',
+          technicalMeaning:
+            '*Prākṛta-dhvani* is the invariant phonological pattern strictly required to manifest *sphoṭa*; *vaikṛta-dhvani* comprises contingent speaker variations (speed, loudness, timbre) perceived after *sphoṭa* is manifested.',
+          contrastTerm: 'Sphoṭa (the timeless revealed symbol)',
+          sourceAnchor: 'Raja (1977), pp. 78–94',
+        },
+        {
+          term: 'Paśyantī–Madhyamā–Vaikharī',
+          transliteration: 'paśyantī, madhyamā, vaikharī',
+          tradition: 'Vyākaraṇa / Śabdādvaita (Bhartṛhari)',
+          literalMeaning: 'Seeing, intermediate, elaborated speech',
+          technicalMeaning:
+            'The three descending stages of *vāk* from timeless intuitive flash (*paśyantī*), through silent mental articulation (*madhyamā*), down to gross physical spoken sounds (*vaikharī*).',
+          contrastTerm: 'Śabdabrahman (non-dual ultimate source)',
+          sourceAnchor: 'Matilal (1990), pp. 77–105',
+        },
+        {
+          term: 'Anyāpoha (Paryudāsa vs. Prasajya)',
+          transliteration: 'anyāpoha / atadvyāvṛtti',
+          tradition: 'Buddhist Epistemology (Dignāga–Dharmakīrti)',
+          literalMeaning: 'Exclusion of the other',
+          technicalMeaning:
+            'Semantic doctrine that words signify not positive universals (*jāti*) but exclusion of complement classes (`"non-cow"`), analyzed using *paryudāsa* (implicative term negation) vs. *prasajya* (pure propositional negation).',
+          contrastTerm: 'Jātivāda / Vidhivāda (positive universal denotation)',
+          sourceAnchor: 'Matilal (1990), pp. 77–105; H. G. Herzberger (1975)',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 3: PRAMĀṆA-SAMUCCAYA — DIGNĀGA
+    // =========================================================================
+    {
+      unitNumber: 3,
+      unitTitle: 'Pramāṇa-samuccaya — Dignāga',
+      whatThisUnitCovers:
+        'Analyzes **Dignāga’s *Pramāṇasamuccaya* Chapter V (*Anyāpohapariccheda*)** via **R. P. Hayes (1988, Ch. VII, pp. 252–308)** and **Ole Holten Pind**: the reduction of linguistic testimony (*śabda*) to inference (*anumāna*) via *trairūpya*, word-to-word relations (*sāmānādhikaraṇya* and *viśeṣaṇa–viśeṣya*) without universals, and Dignāga’s systematic demolition of realist *jāti*.',
+      concepts: [
+        {
+          id: 'u3_c1',
+          name: 'Word as Inferential Sign (Śabda = Anumāna) and Trairūpya in Pramāṇasamuccaya V',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'Opening **Pramāṇasamuccaya Chapter V (`Anyāpohapariccheda`, *PS* V.1)**, **Dignāga** declares boldly: ***"Na pramāṇāntaraṃ śābdam anumānāt"*** — **verbal testimony (*śabda*) is NOT a separate *pramāṇa* independent of inference (*anumāna*)!** Just like smoke proves fire through the three conditions of a valid logical mark (**trairūpya**), a spoken word signifies its object exclusively through **exclusion of the other (*anyāpoha*)** (**Hayes 1988, pp. 252–308**; **Pind**).',
+          layer2_whyItMattersAndAnalogy:
+            'Why does Dignāga refuse Nyāya’s claim that **śabda** is a fourth independent source of knowledge alongside perception, inference, and comparison? Because in Dignāga’s strict two-*pramāṇa* epistemology, **perception (*pratyakṣa*)** touches only raw, unverbalized momentary reality (*svalakṣaṇa*), whereas every thought or word operating with general concepts (*sāmānyalakṣaṇa*) relies on learned invariant connections (**vyāpti**). Hearing a reliable speaker say `"cow"` works like seeing smoke on a distant hill: from the linguistic sign `"cow"`, your mind infers what it applies to precisely by **excluding everything outside its conventional domain (`non-cows`)**—no direct magical tether to real objects needed!',
+          layer3_deepMechanism:
+            'Trace **Dignāga’s semiotic argument in *PS* V** (**Hayes 1988, pp. 252–308**; **Pind**):\n**(1) Why Words Cannot Express Positive Real Entities Directly:** Dignāga systematically rejects all four realist candidate referents:\n- *Not Particulars (*bhedas / vyaktis*):* Fails via **ānantya** (infinite particulars make learning impossible) and **vyabhicāra** (a word learned on one individual fails when applied to others).\n- *Not Real Universals (*jāti*):* Metaphysically incoherent (see `u3_c3`).\n- *Not Relation (*sambandha*) or Possessor of Universal (*tadvat*):* Suffers the same flaws as *jāti* plus failure of independence (**svātantrya**—`"white"` doesn’t just mean `"white-possessor"` interchangeably with `"snow"`).\n**(2) How *Trairūpya* Governs Words:** Like a valid *hetu* (reason) in logic (*PS* V.1; V.34), a word (*śabda*) fulfills the three inferential marks:\n- *Pakṣadharmatva:* The word applies to entities within its conventional extension (e.g., `"tree"` applies to *śiṃśapā* trees).\n- *Sapakṣa-sattva:* It holds where *non-X* is absent (positive co-presence within similar cases, *anvaya*).\n- *Vipakṣa-asattva:* Crucially, it is **absent from all dissimilar cases** (*vyatireka* — never applied to *non-trees* like pots!). Dignāga argues linguistic certainty (*niścaya*) rests precisely on *vyatireka*—observing non-application to complements (*anyāpoha*), since one cannot observe infinitely many positive *sapakṣas*!',
+          layer4_dialecticalObjections:
+            'Realists (**Kumārila** and **Uddyotakara**) object that inference (*anumāna*) relies on a **natural causal/identity link** (`smoke ← fire`), whereas words link to meanings by **arbitrary human convention (*saṅketa*)** (`"cow"` could have meant `"horse"`!). **Dignāga** replies (**Hayes 1988**) that a speaker’s utterance *is* naturally tied to the speaker’s cognitive intention (*vivakṣā*) via cause-and-effect, while the word’s semantic scope (*svārtha*) acts identically to an inferential *liṅga* via learned *vyatireka* exclusions!',
+          layer5_expertFrontierAndTrap:
+            '**Nuance Check (`Svārtha` vs. `Vivakṣā` in *PS* V):** Watch **Hayes (1988)** and **Pind** carefully! Dignāga separates **two levels** of verbal inference: *(a)* inferring the **speaker’s mental intention** (*vivakṣā* — *"the speaker intends X"*), and *(b)* how the **word itself (*śabda*) conveys its conceptual referent (*svārtha*)** via *anyāpoha*. Never confuse the two—both operate inferentially (*anumāna*), yet *anyāpoha* specifically explains *(b)* word-meaning!',
+          primarySource: 'Dignāga, Pramāṇasamuccaya V.1–36; R. P. Hayes (1988), pp. 252–308; O. H. Pind',
+          recallAnchor: '**PS V.1:** *Śabda* = **Anumāna** (`2 pramāṇas only`); general words fail on *svalakṣaṇas* (**ānantya + vyabhicāra**), succeeding via **trairūpya** (`vyatireka` exclusion of complements).',
+        },
+        {
+          id: 'u3_c2',
+          name: 'Relation Between Words: Sāmānādhikaraṇya and Viśeṣaṇa–Viśeṣya Without Universals',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'If words signify nothing positive—only exclusions (*anyāpoha*)—how can two words combine meaningfully into a compound phrase like **“blue lotus” (*nīlotpala*)** (**sāmānādhikaraṇya**, co-reference, and **viśeṣaṇa–viśeṣya**, qualifier–qualified relation)? **Dignāga (*PS* V)** solves this nominalistically: **“blue” excludes non-blue things, “lotus” excludes non-lotus things, and placing them in apposition narrows the field to their intersection without any real inhering universal!** (**Hayes 1988, pp. 252–308**; **Pind**).',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine two searchlights overlapping on a dark stage. Spotlight 1 blocks out everything *not-blue* (`red, yellow, green...`); Spotlight 2 blocks out everything *not-lotus* (`roses, rocks, cows...`). Neither spotlight projects an invisible Platonic substance called `"Blue-ness"` onto the stage! Where their two dark shadows leave an unexcluded bright spot—*that* is the `"blue lotus"`. Similarly, why can you say `"This śiṃśapā is a tree"` without contradiction, yet NOT `"This horse is a cow"`? Because `"tree"` excludes non-trees (which leaves *śiṃśapā* intact), whereas `"cow"` excludes non-cows (which actively blocks `"horse"`)!',
+          layer3_deepMechanism:
+            'Master **Dignāga’s structural taxonomy of word-relations in *PS* V** (**Hayes 1988**; **Pind**):\n**(1) *Sāmānādhikaraṇya* (Co-referentiality, e.g., `"nīlotpala"`):** Realists claim `"blue"` denotes universal *nīlatva* and `"lotus"` denotes *utpalatva*, both inhering in one substance. Dignāga counters that if `"blue"` literally denoted pure quality *blue-ness*, `"blue"` and `"lotus"` could NEVER be co-referential (*blue-ness ≠ lotus-ness*)! Instead, because each term only excludes its opposite (`non-blue` ∩ `non-lotus`), both exclusions converge compatibly on the *same* excluded domain (`ekārtha-vṛtti`) without claiming identity of two real universals.\n**(2) *Viśeṣaṇa–Viśeṣya* (Qualifier–Qualified):** Each word restricts (*bhedaka*) the ambiguity (*saṃśaya*) left by the other: `"lotus"` narrows `"blue"` (`eliminating blue sapphires`), while `"blue"` narrows `"lotus"` (`eliminating red/white lotuses`).\n**(3) Nested Exclusion Hierarchy (`Sat → Dravya → Pṛthivī → Vṛkṣa → Śiṃśapā`):** Why does a genus term (`"tree"`) neither entail every species (`"śiṃśapā"`) nor exclude it? **Dignāga (*PS* V.25–35)** rules: *(a)* a **wider term** (`"tree"`) creates doubt regarding narrower species (`"śiṃśapā"` vs. `"mango"`), *(b)* a **narrower term** (`"śiṃśapā"`) entails the wider term (`"tree"`) because excluding *non-śiṃśapā* automatically excludes *non-tree*, and *(c)* **co-ordinate terms** (`"śiṃśapā"` and `"mango"`, or `"white"` and `"black"`) mutually exclude (*bādhā*) one another!',
+          layer4_dialecticalObjections:
+            'Realists ask: If `"blue"` merely means `"exclusion of non-blue"`, and `"lotus"` means `"exclusion of non-lotus"`, don’t two **bare negations** have *nothing* positive in common (*unlike* one real lotus holding both *nīlatva* and *utpalatva*)? **Dignāga** turns the tables cleanly: it is *the realist* who cannot explain `"blue lotus"` without admitting either *(1)* a third mysterious *samavāya* glue, OR *(2)* contradiction (`two distinct universals cannot share identical essence`). Under exclusion, **excluding incompatible things automatically leaves compatible items unified**!',
+          layer5_expertFrontierAndTrap:
+            '**Exam Trap (`Tree` ↔ `Śiṃśapā` Asymmetric Relation):** Memorize **Dignāga’s exact directional rule (*PS* V)**: **Species (`śiṃśapā`) → Genus (`tree`)** holds via **non-exclusion (*apoha* compatibility)**—knowing it is a *śiṃśapā* settles it is a *tree* (`vyāpti`), whereas **Genus (`tree`) → Species (`śiṃśapā`)** causes **uncertainty (*saṃśaya*)**, NOT exclusion! Co-species (`śiṃśapā` ↔ `palāśa`) **mutually exclude**.',
+          primarySource: 'Dignāga, Pramāṇasamuccaya V (esp. V.25–35); R. P. Hayes (1988), pp. 252–308; O. H. Pind',
+          recallAnchor: '**Nīlotpala** = `¬(non-blue) ∩ ¬(non-lotus)` (narrowing mutual doubt without *samavāya*); **śiṃśapā** includes *tree*, excludes *palāśa*, while *tree* leaves *śiṃśapā* open!',
+        },
+        {
+          id: 'u3_c3',
+          name: 'Dignāga’s Systematic Critique of Realist Universals (Jāti / Sāmānya)',
+          tier: 'Expert',
+          layer1_whatIsIt:
+            'Before *apoha* can stand as the sole credible semantics, **Dignāga (*PS* V)** must demolish the Nyāya–Vaiśeṣika and Mīmāṃsā belief in real, eternal, mind-independent universals (**jāti / sāmānya**). He deploys a devastating logical battery targeting **subsistence dilemmas (*vṛtti-vikalpa*)**, **infinite regress (*anavasthā*)**, **identity–difference paradoxes (*bhedābheda*)**, and **epistemic redundancy** (**Hayes 1988, pp. 252–308**; **Pind**; **Dravid 1972**).',
+          layer2_whyItMattersAndAnalogy:
+            'Suppose a realist insists there is one eternal, indivisible entity called **Cow-ness (*gotva*)** present inside a cow in Delhi AND inside a cow in Chennai simultaneously. Ask one devastating common-sense question: **Is the *entire* Cow-ness inside the Delhi cow, or only *part* of it?** If the *entire* Cow-ness lives inside the Delhi cow, there is none left over for the Chennai cow (`like one blanket too small for two beds`)! If only a *part* of Cow-ness lives in each cow, then Cow-ness is divisible and perishable (`no longer a single eternal universal`), AND neither cow is a *complete* cow! Either way, realist *jāti* collapses under its own geometry.',
+          layer3_deepMechanism:
+            'Reconstruct **Dignāga’s five classic arguments against *Jāti*** (**Hayes 1988**; **Pind**; **Dravid 1972**):\n**(1) The Subsistence Dilemma (*Kārtsnya–Ekadeśa Vikalpa*):** Does one indivisible universal reside *wholly* (*kārtsnyena*) in each particular (violating unity—one entity cannot be wholly in two separated places simultaneously!) or *partially* (*ekadeśena*) (destroying partlessness and eternity)?\n**(2) The Generation & Destruction Paradox:** When a calf is born, did *gotva* travel to it from a dead cow (`violating immobility`), appear out of nowhere (`violating eternity`), or already lurk in empty space before the calf existed (`making empty space a cow!`)?\n**(3) *Samavāya* Infinite Regress (*Anavasthā*):** To glue *gotva* to a cow, Nyāya–Vaiśeṣika invents inherence (**samavāya**). Yet how is *samavāya* itself related to *gotva* and the cow? Either via another inherence (*infinite regress*) or by its own nature (*svabhāva*)—in which case particulars could relate directly without *samavāya* or *jāti*!\n**(4) *Bhedābheda* Contradiction (Mīmāṃsā Variant):** Kumārila and some Mīmāṃsakas claim *jāti* is simultaneously **identical with and different from (*bhedābheda*)** individuals. Dignāga strikes cleanly: two things cannot be *both* identical (`making *jāti* mortal like the cow`) and *distinct* (`breaking the link between *jāti* and the cow`)!\n**(5) Semantic Failures of *Tadvat* (Universal-Possessor):** Even if *jāti* existed, a word like `"cow"` cannot signify `"that which possesses cow-ness"` (*jātimat*), because *jāti* and *jātimat* would require distinct conventions and *jāti* remains perceptually redundant.',
+          layer4_dialecticalObjections:
+            'Nyāya–Vaiśeṣika (**Uddyotakara**) replies that universals are **non-spatial (*amūrta*)**, so spatial dilemmas (`"wholly vs. partially"`) do not apply to *gotva* any more than to number or soul; and *samavāya* is self-linking (*svabhāva-sambandha*) by definition (`no regress!`). Dignāga’s followers counter that calling an invisible entity *"non-spatial yet visible inside spatial cows"* merely replaces an unexplained problem with an unintelligible mystery!',
+          layer5_expertFrontierAndTrap:
+            '**Distinction Guard (`Jāti` vs. `Sāmānyalakṣaṇa`):** Remember **Dignāga** does NOT deny that human minds form **general concepts (*sāmānyalakṣaṇa*)**! What he annihilates is the **realist claim** that *sāmānya / jāti* is an **eternal, mind-independent *padārtha* (*dravyādi* external real)** existing outside conceptual thought (*kalpanā / vikalpa*).',
+          primarySource: 'Dignāga, Pramāṇasamuccaya V; R. P. Hayes (1988), pp. 252–308; O. H. Pind; R. G. Dravid (1972)',
+          recallAnchor: 'Dignāga’s 5 arrows vs. *Jāti*: **(1)** *Wholly/partially* subsistence trap, **(2)** Birth/death travel trap, **(3)** *Samavāya* regress, **(4)** *Bhedābheda* contradiction, **(5)** *Tadvat* failure.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u3_a1',
+          title: 'Dignāga’s Reduction of Śabda to Anumāna via Trairūpya (Pramāṇasamuccaya V.1)',
+          proponent: 'Dignāga',
+          sourceWork: 'Pramāṇasamuccaya, Chapter V (Anyāpohapariccheda); Hayes (1988), pp. 252–308; Pind',
+          premises: [
+            '**P1 (`Twofold Pramāṇa Architecture`):** Every valid cognition grasps either an ineffable unique particular (*svalakṣaṇa* via *pratyakṣa*) or a conceptual generality (*sāmānyalakṣaṇa* via *anumāna*).',
+            '**P2 (`Failure of Direct Denotation of Particulars or Universals`):** Words cannot express particulars directly (**ānantya, vyabhicāra**), and real universals (*jāti*) are logically incoherent.',
+            '**P3 (`Trairūpya of the Linguistic Sign`):** Like an inferential mark (*liṅga*), a word communicates its conceptual scope strictly by satisfying *trairūpya*: applying within its conventional domain and being uniformly absent from all complement cases (*vyatireka / anyāpoha*).',
+          ],
+          bridgeRule:
+            'Any cognitive instrument that grasps a general conceptual object (*sāmānyalakṣaṇa*) exclusively via learned absence-from-dissimilars (*vyatireka / trairūpya*) is epistemically identical to **anumāna**.',
+          conclusion:
+            '**Śabda** (*verbal testimony / linguistic sign*) is NOT an independent *pramāṇa*, but a species of **anumāna** operating through **anyāpoha**.',
+          classicObjection:
+            'Nyāya objects that linguistic comprehension arises instantaneously from hearing a word without consciously constructing a three-membered syllogism (*hetu-sādhya* inference).',
+          counterReply:
+            'Dignāga clarifies that *anumāna* as *svārthānumāna* (inference for oneself) requires no spoken syllogism—just grasping a sign linked via *vyāpti* (`learned convention of *anvaya–vyatireka*`), which operates swiftly whenever a familiar word is heard.',
+        },
+        {
+          id: 'u3_a2',
+          title: 'Dignāga’s Subsistence Dilemma Against Eternal Realist Universals (Jāti)',
+          proponent: 'Dignāga',
+          sourceWork: 'Pramāṇasamuccaya, Chapter V; Hayes (1988), pp. 252–308; Dravid (1972)',
+          premises: [
+            '**P1 (`Exhaustive Exhaustion of Subsistence`):** If an eternal, unitary real universal (*gotva*) subsists in multiple separated cows simultaneously, it must subsist in each cow either **wholly (*kārtsnyena*)** or **partially (*ekadeśena*)**.',
+            '**P2 (`Collapse of Both Horns`):** If *gotva* subsists *wholly* in Cow A, then none of it remains for Cow B (or else *gotva* multiplies into many universals, losing unity); if it subsists *partially*, then *gotva* possesses parts, contradicting its simplicity and eternity.',
+          ],
+          bridgeRule:
+            'Every consistent realist universal must coherently relate to its multiple instances; since neither whole-subsistence nor part-subsistence is possible (nor *samavāya* without infinite regress), real *jāti* cannot exist.',
+          conclusion:
+            'Mind-independent real universals (*jāti*) are metaphysically impossible; linguistic generality must be grounded in **anyāpoha**.',
+          classicObjection:
+            'Kumārila (*Ślokavārttika*) responds that spatial analogies (`whole vs. part`) misrepresent non-composite universals, which manifest completely in each instance like one face reflected in a thousand mirrors.',
+          counterReply:
+            'Dignāga’s school counters that the mirror reflection is an *optical illusion/image* (*pratibimba*), NOT the real physical face multiplied across mirrors—so Kumārila’s own analogy concedes generality is merely a **mental appearance (*vikalpa*)**, not a real external universal!',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Svalakṣaṇa vs. Sāmānyalakṣaṇa',
+          transliteration: 'svalakṣaṇa / sāmānyalakṣaṇa',
+          tradition: 'Buddhist Pramāṇavāda (Dignāga)',
+          literalMeaning: 'Self-characterized (unique particular) vs. generally characterized',
+          technicalMeaning:
+            '*Svalakṣaṇa* is the momentary, ineffable, causally potent real grasped only by non-conceptual perception (*pratyakṣa*); *sāmānyalakṣaṇa* is the conceptual generality grasped by inference (*anumāna*) and language (*śabda*).',
+          contrastTerm: 'Paramārtha-sat vs. Saṃvṛti-sat',
+          sourceAnchor: 'Hayes (1988), pp. 252–308; Pind',
+        },
+        {
+          term: 'Trairūpya (Linguistic Sign)',
+          transliteration: 'trairūpya',
+          tradition: 'Dignāga (Pramāṇasamuccaya V)',
+          literalMeaning: 'Three-fold condition (of a valid inferential mark)',
+          technicalMeaning:
+            'Presence in the subject (*pakṣadharmatva*), presence in similar cases (*sapakṣa-sattva*), and decisive absence from all dissimilar cases (*vipakṣa-asattva / vyatireka*)—applied by Dignāga to show how words operate as inferential signs via *anyāpoha*.',
+          contrastTerm: 'Pratyakṣa (non-inferential immediate cognition)',
+          sourceAnchor: 'Dignāga, PS V.1; Hayes (1988), pp. 252–308',
+        },
+        {
+          term: 'Sāmānādhikaraṇya & Viśeṣaṇa–Viśeṣya',
+          transliteration: 'sāmānādhikaraṇya / viśeṣaṇa-viśeṣya',
+          tradition: 'Dignāga (PS V) & Classical Semantics',
+          literalMeaning: 'Having a common substratum; qualifier–qualified relation',
+          technicalMeaning:
+            'Co-referential apposition of terms (like `"blue lotus"`, *nīlotpala*): Dignāga explains it without real universals as the intersection of mutual exclusions (`non-blue excluded` ∩ `non-lotus excluded`).',
+          contrastTerm: 'Samavāya-based qualification (Nyāya)',
+          sourceAnchor: 'Hayes (1988), pp. 252–308; Pind',
+        },
+        {
+          term: 'Vṛtti-vikalpa (Kārtsnya–Ekadeśa)',
+          transliteration: 'vṛtti-vikalpa (kārtsnya / ekadeśa)',
+          tradition: 'Dignāga’s Critique of Universals',
+          literalMeaning: 'Dilemma of subsistence (wholly vs. partially)',
+          technicalMeaning:
+            'Dignāga’s standard logical fork proving real universals (*jāti*) can neither reside *wholly* in one instance (destroying ubiquity) nor *partially* (destroying partlessness/eternity).',
+          contrastTerm: 'Bhedābheda (Mīmāṃsā identity-in-difference)',
+          sourceAnchor: 'Hayes (1988); Dravid (1972)',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 4: ŚLOKAVĀRTTIKA — KUMĀRILA BHAṬṬA
+    // =========================================================================
+    {
+      unitNumber: 4,
+      unitTitle: 'Ślokavārttika — Kumārila Bhaṭṭa',
+      whatThisUnitCovers:
+        'Studies **Kumārila Bhaṭṭa’s *Ślokavārttika*, Chapter XVII (*Apohavāda*)** via **Ganganatha Jha (1909, pp. 295–328)** and **Kataoka & Taber (2021, pp. 223–249)**: Mīmāṃsā’s positive theory of meaning (*ākṛti / jāti*, *autpattika* relation, *abhihitānvayavāda* vs. *anvitābhidhānavāda*) and Kumārila’s multi-pronged refutation of Dignāga’s *apohavāda*.',
+      concepts: [
+        {
+          id: 'u4_c1',
+          name: 'Mīmāṃsā Theory of Positive Meaning: Ākṛti / Jāti and Abhihitānvayavāda',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'Before dismantling Dignāga’s *apoha*, **Kumārila Bhaṭṭa** anchors **Pūrva Mīmāṃsā’s** positive realism of language (**Ślokavārttika**; **G. Jha 1909, pp. 295–328**; **Kataoka & Taber 2021**). For Mīmāṃsā, words possess an innate, beginningless (**autpattika**) relation to real positive universals (**ākṛti / jāti**), and Kumārila explains sentence meaning via **abhihitānvayavāda**: individual words first denote their isolated positive universals independently, and *then* those expressed word-meanings combine syntactically into sentence-meaning (**vākyārtha**).',
+          layer2_whyItMattersAndAnalogy:
+            'Why does Mīmāṃsā care so intensely about eternal positive universals and an innate word–meaning bond? Because Mīmāṃsā’s entire philosophical mission is to defend the **infallibility of the authorless Vedas (*apauruṣeya*)**! If words only shifted dynamically by arbitrary human whims or negative exclusions (*apoha*), eternal Vedic dharma-injunctions (`"Perform Agnihotra"`) would evaporate. Think of **Kumārila’s *abhihitānvayavāda*** like **beads on a necklace**: first each word contributes a bright, self-standing pearl (`"cow"`, `"bring"` = isolated positive meanings *abhihita*); *then* syntactic relations (*ākāṅkṣā, yogyatā, āsatti*, and *tātparya*) act like an invisible thread stringing those pearls together (**anvaya**). By contrast, Kumārila’s rival pupil **Prabhākara (*anvitābhidhānavāda*)** claims pearls only appear *already strung* inside an action-sentence!',
+          layer3_deepMechanism:
+            'Unpack the three pillars of **Mīmāṃsā semantics** (**G. Jha 1909**; **Raja 1963**; **Dwivedi 1994**):\n**(1) *Autpattika Sambandha* & Eternal *Śabda*:** Following Jaimini (*MS* 1.1.5), words (*varṇas*, not *sphoṭa*!) are eternal and naturally connected to their objects; human teachers merely *remind* children of an already existing semantic power (*śakti*), never invent it.\n**(2) *Ākṛti / Jāti* as Positive Primary Meaning:** Unlike Nyāya’s *jātiviśiṣṭa-vyakti*, Kumārila upholds *jāti* (**ākṛti** in Śabara/Kumārila’s sense of universal class-form, *bhedābheda*—both distinct from and identical with particulars!) as the primary denotation (*abhidhā*), while concrete particulars (*vyakti*) are apprehended either via secondary indication (**lakṣaṇā**) or invariable presumption (**ākṣepa**).\n**(3) *Abhihitānvayavāda* (Kumārila / Bhāṭṭa) vs. *Anvitābhidhānavāda* (Prabhākara):**\n- *Kumārila (Abhihitānvaya):* Words denote isolated, unrelated meanings (*abhihita*) first; sentence meaning (*anvaya*) is subsequently produced via **tātparya-śakti** / *lakṣaṇā* guided by *ākāṅkṣā, yogyatā, āsatti*.\n- *Prabhākara (Anvitābhidhāna):* Since children learn language solely from whole imperative sentences (`"Bring the cow"`), a word never denotes an isolated meaning—it expresses its own meaning *only as already syntactically connected* (*anvita*) with other meanings in a sentence!',
+          layer4_dialecticalObjections:
+            'Notice the fierce intra-Mīmāṃsā debate: **Prābhākaras** accuse **Kumārila** of redundancy—if words first express isolated meanings and *then* those meanings somehow generate a second sentence-meaning via *lakṣaṇā*, words would lose direct connection to the sentence! Conversely, **Bhāṭṭas (Kumārila)** charge **Prābhākaras** with **anyonyāśraya** (`if "cow" already expresses its connection to "bring", and "bring" already expresses its connection to "cow", each single word swallows the whole sentence before the next word arrives!`).',
+          layer5_expertFrontierAndTrap:
+            '**Classic Exam Trap (`Abhihitānvaya` vs. `Anvitābhidhāna`):** Keep the Sanskrit order crystal clear! **`Abhihita → Anvaya`** (*Kumārila / Bhāṭṭa + Nyāya*): **first** words express isolated meanings (*abhihita*), **then** comes relation (*anvaya*). **`Anvita → Abhidhāna`** (*Prabhākara*): words directly express meanings **already related** (*anvita*). Never invert these two names!',
+          primarySource: 'Kumārila Bhaṭṭa, Ślokavārttika XVII (G. Jha 1909, pp. 295–328); Kataoka & Taber (2021); Dwivedi (1994)',
+          recallAnchor: '**Kumārila (Bhāṭṭa)** = *autpattika* positive **ākṛti/jāti** + **Abhihitānvayavāda** (`expressed first → connected second`); **Prabhākara** = **Anvitābhidhānavāda** (`connected already when expressed`).',
+        },
+        {
+          id: 'u4_c2',
+          name: 'Kumārila’s Core Assault on Apoha: Positive Anubhava and Anyonyāśraya',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'In **Ślokavārttika Chapter XVII (*Apohavāda*)** (**G. Jha 1909, pp. 295–328**; **Kataoka & Taber 2021, pp. 223–249**), **Kumārila Bhaṭṭa** launches classical India’s sharpest refutation of Dignāga’s exclusion theory. His twin foundational blows are: **(1) The Phenomenology Objection (*Anubhava*)**—hearing `"cow"` produces an unmistakable **positive cognition** (*vidhi-pratīti*), never a negative exclusion; and **(2) The Circularity Objection (*Anyonyāśraya*)**—defining `"cow"` as `"exclusion of non-cow"` presupposes positive `"cow"` to define `"non-cow"`!',
+          layer2_whyItMattersAndAnalogy:
+            'Close your eyes and hear someone say the word `"Mango"`. What flashes inside your mind? A bright, sweet, golden fruit—a **positive presence**! Nobody mentally pictures an infinite checklist of *"not-bicycle, not-elephant, not-cloud, not-rock"*! Even worse, suppose a dictionary prints only two entries: **Entry 1: `Cow` = anything that is NOT a `Non-Cow`. Entry 2: `Non-Cow` = anything that is NOT a `Cow`.** A student who does not yet know what a `"cow"` is will bounce hopelessly between Entry 1 and Entry 2 forever without learning anything—that is **anyonyāśraya** (`vicious mutual dependence`)!',
+          layer3_deepMechanism:
+            'Reconstruct **Kumārila’s multi-step demolition in *Ślokavārttika* XVII** (**G. Jha 1909, pp. 295–328**; **Kataoka & Taber 2021**):\n**(1) Positive Cognition (*Vidhi-anubhava*) Violation:** Every linguistic awareness of `"cow"` reveals a positive, determinate form (*gotva-ākṛti*), whereas negations (`"not-cow"`, `"no pot"`) depend on an explicit negative particle (`nañ`) and feel phenomenologically negative.\n**(2) Ontological Indistinguishability of Negations:** What *is* *apoha* (`exclusion of non-cow`)? If it is **mere non-existence (*abhāva* / *tuccha*)**, then pure nothingness has no internal qualities or subdivisions! Consequently, `"exclusion of non-cow"` and `"exclusion of non-horse"` would be indistinguishable blanks—unable to explain why `"cow"` and `"horse"` mean different things unless each implicitly leans on a **positive real basis (`gotva` vs. `aśvatva`)**!\n**(3) Vicious Circularity (*Anyonyāśraya*):** Every negation (*apoha*) requires a **counter-correlative (*pratiyogin*)**—what is negated. To negate `"non-cow"` (*ago*), `"non-cow"` must first be established; yet `"non-cow"` is simply the negation of `"cow"` (*go*). If `"cow"` itself only means `"negation of non-cow"`, **neither concept can ever get off the ground** (or else positive `"cow"` sneaks in first to define `"non-cow"`, refuting *apoha*!).',
+          layer4_dialecticalObjections:
+            'How do later Buddhists (**Śāntarakṣita, Kamalaśīla, Ratnakīrti**) salvage *apoha* from Kumārila’s razor? They **concede** Kumārila’s phenomenology (*yes, a positive mental image `pratibhāsa / ākāra` appears in consciousness!*), yet deny that this mental image corresponds to an **external eternal real universal (`jāti`)**! Meanwhile, they dodge *anyonyāśraya* by grounding perceptual sorting in **non-conceptual perceptual similarity/causal utility (*arthakriyā*)** prior to language—though Kumārila insists that *"common causal utility"* itself silently reintroduces a positive real universal!',
+          layer5_expertFrontierAndTrap:
+            '**Primary-Text Nuance (`Kataoka & Taber 2021`):** Notice that **Kumārila** begins *Ślokavārttika* XVII (`vv. 1–10`) by attacking the Buddhist premise that *apoha* can replace a real positive **universal (*sāmānya*)**, arguing brilliantly that **even *apoha* itself ends up behaving just like a positive universal (*vidhirūpa*)** if it is treated as a real distinct property shared by all cows—or else dissolves into sheer incoherent nothingness if treated as pure *abhāva*!',
+          primarySource: 'Kumārila Bhaṭṭa, Ślokavārttika XVII (G. Jha 1909, pp. 295–328; Kataoka & Taber 2021, pp. 223–249)',
+          recallAnchor: 'Kumārila’s twin knockout blows: **(1) Positive *anubhava*** (`"cow"` feels positive, not `"¬non-cow"`), **(2) *Anyonyāśraya*** (`"cow" ↔ "non-cow"` circle), plus **empty *abhāva* has no diversity**!',
+        },
+        {
+          id: 'u4_c3',
+          name: 'Failure of Co-reference ("Blue Lotus"), Grammatical Particles, and "All Knowables"',
+          tier: 'Expert',
+          layer1_whatIsIt:
+            'Beyond phenomenology and circularity, **Kumārila (*Ślokavārttika* XVII)** tests **apohavāda** against actual Sanskrit grammar and boundary-case concepts—proving exclusion theory fails on **(1) Co-referential adjectives (`"blue lotus"`, *nīlotpala*)**, **(2) Universal-scope terms (`"knowable"`, *prameya / jñeya*, or `"existent"`, *sat*)**, and **(3) Verbs, suffixes, and negative particles (`"not-cow"`, *nañ*)** (**G. Jha 1909, pp. 295–328**; **Kataoka & Taber 2021**).',
+          layer2_whyItMattersAndAnalogy:
+            'Suppose Dignāga’s exclusion trick works nicely for medium-sized nouns like `"cow"` or `"tree"`. Now stress-test it at the extremes! First, take **“All Knowables” (*sarva / prameya*)**. To define a word by exclusion, there MUST be something *outside* it to push away. What exists *outside* `"everything"` or `"all knowables"`? **Literally nothing!** A fence with nothing outside it encloses nothing—meaning `"knowable"` and `"existent"` collapse into empty sounds under *apoha*! Second, take **“Blue Lotus”**: if `"blue"` means merely `"not non-blue"` and `"lotus"` means merely `"not non-lotus"`, two abstract negations are like two empty holes—how do two negations ever stick together inside *one* glowing flower without a real positive substrate holding both positive qualities?',
+          layer3_deepMechanism:
+            'Analyze **Kumārila’s three surgical semantic counterexamples (*ŚV* XVII)** (**G. Jha 1909**; **Kataoka & Taber 2021**):\n**(1) Collapse of *Sāmānādhikaraṇya* (`"Blue Lotus"` / *Nīlotpala*):** Kumārila insists co-referential qualification (*viśeṣaṇa–viśeṣya*) demands a single positive substratum (*āśraya*) bearing both positive qualities (*nīlatva* and *utpalatva*). Under pure *apoha*, `"exclusion of non-blue"` and `"exclusion of non-lotus"` are separate absences (*abhāvas*) that neither qualify one another nor combine into a single unified lotus—any more than `"non-pot"` and `"non-cloth"` unify!\n**(2) Universal Terms (`"Knowable"`, `"Existent"`, `"Nameable"`):** For *anyāpoha* (`exclusion of the other`) to operate, there must exist a non-empty **vipakṣa** (complement class). For universal terms like **prameya** (*knowable*), **jñeya**, or **sat** (*existent*), **vipakṣa = ∅** (there are no unknowable real things to exclude!). Therefore, Dignāga’s *trairūpya* (`vipakṣa-asattva` via exclusion) leaves the highest philosophical terms utterly vacuous!\n**(3) Verbs (*Bhāva / Kriyā*), Sentences, and Negatives (`"Not-Cow"`):** What does `"cooks"` exclude—`"not-cooking"`? What does `"and"` or `"not"` exclude? If `"cow"` already means `"not non-cow"`, then `"not-cow"` becomes `"not (not non-cow)"`—forcing unnatural double-negation layers across ordinary syntax, and failing to show how sentences direct positive ritual or everyday action (*vidhi*).',
+          layer4_dialecticalObjections:
+            'How does the **Dignāga–Dharmakīrti** camp respond to the **"All Knowables" (*prameya*) trap**? Later Buddhist epistemologists reply subtly that even `"knowable"` or `"existent"` excludes **fictional/imaginary unrealities** (*alīka / tuccha*, like a rabbit’s horn or son of a barren woman) or conceptually contrasted properties—while Kumārila presses back sharply that excluding a *non-existent fiction* (a second layer of non-existence!) proves *apoha* relies on conceptual positivity rather than real worldly exclusions.',
+          layer5_expertFrontierAndTrap:
+            '**Synthesis Trap (`Unit 3 vs. Unit 4` on `"Blue Lotus"`):** Notice the exact symmetry! **Dignāga (*PS* V)** proudly cites **`nīlotpala` ("blue lotus")** as his *star showcase* proving intersecting exclusions explain co-reference without universals; **Kumārila (*ŚV* XVII)** turns around and attacks the *exact same example* (**`nīlotpala`**), arguing two bare exclusions cannot genuinely qualify or co-inhere without a real positive substratum!',
+          primarySource: 'Kumārila Bhaṭṭa, Ślokavārttika XVII (G. Jha 1909, pp. 295–328; Kataoka & Taber 2021, pp. 223–249)',
+          recallAnchor: 'Kumārila’s 3 edge-case traps: **(1)** `"Blue lotus"` (`nīlotpala`) negations can’t co-qualify without positive ground; **(2)** `"All knowables"` (*prameya*) has **vipakṣa = ∅**; **(3)** Verbs, `"and"`, and `"not-cow"` collapse.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u4_a1',
+          title: 'Kumārila’s Anyonyāśraya (Circularity) and Positive-Anubhava Refutation of Apoha',
+          proponent: 'Kumārila Bhaṭṭa',
+          sourceWork: 'Ślokavārttika, Chapter XVII (Apohavāda) — G. Jha (1909), pp. 295–328; Kataoka & Taber (2021)',
+          premises: [
+            '**P1 (`Requirement of Positive Counter-Correlative`):** Every negation or exclusion (*apoha*) requires prior cognition of its counter-correlative (**pratiyogin**)—one cannot grasp `"not-X"` without first knowing `"X"`.',
+            '**P2 (`Circularity of Apoha`):** If `"cow"` (*go*) means `"exclusion of non-cow"`, and `"non-cow"` (*ago*) means `"that which is not cow"`, then `"cow"` depends on `"non-cow"` and `"non-cow"` depends on `"cow"`, yielding **anyonyāśraya** (vicious mutual dependence).',
+            '**P3 (`Phenomenological Testimony`):** Direct linguistic experience (*anubhava*) upon hearing `"cow"` is unmistakably positive (*vidhi-rūpa*), whereas pure non-existence (*abhāva*) lacks the internal differentiation needed to separate `"cow"` from `"horse"`.',
+          ],
+          bridgeRule:
+            'A semantic theory that violates immediate positive experience (*anubhava*), cannot differentiate distinct word-meanings without sneaking in positive bases, and traps learning in circularity (*anyonyāśraya*) cannot account for human language.',
+          conclusion:
+            '**Apohavāda** is untenable; words must primarily signify positive real universals (**jāti / ākṛti**).',
+          classicObjection:
+            'Buddhist defenders (*Śāntarakṣita / Ratnakīrti*) argue that circularity disappears because non-conceptual perception (*pratyakṣa*) grasps an individual cow first, generating a positive mental construct (*vikalpa*) before any exclusion analysis begins.',
+          counterReply:
+            'Kumārila’s tradition counters that if the shared positive mental construct arises across many distinct cows due to a real objective common feature, **jāti realism** has already been conceded under a disguised name (*ākāra*)!',
+        },
+        {
+          id: 'u4_a2',
+          title: 'Kumārila’s Abhihitānvayavāda Against Holistic Sphoṭa and Prābhākara Anvitābhidhāna',
+          proponent: 'Kumārila Bhaṭṭa (Bhāṭṭa Mīmāṃsā)',
+          sourceWork: 'Ślokavārttika; G. Jha (1909); Raja (1963); Dwivedi (1994)',
+          premises: [
+            '**P1 (`Compositional Reusability of Words`):** The same word `"cow"` retains identical lexical meaning across countless different sentences (`"Bring the cow"`, `"The cow sleeps"`, `"The cow is white"`).',
+            '**P2 (`Refutation of Anvitābhidhāna`):** If `"cow"` already expressed its full syntactic connection to other words (*Prābhākara*), learning a single word would require knowing every possible sentence, and each word would needlessly repeat the rest of the sentence.',
+            '**P3 (`Refutation of Sphoṭa`):** If sentences were utterly partless wholes (*Bhartṛhari*), substituting a single word inside a sentence could not systematically alter only one component of the resulting thought.',
+          ],
+          bridgeRule:
+            'Semantic compositionality is best preserved when stable word-meanings (**abhihita** via positive *jāti*) are expressed first and subsequently integrated (**anvaya**) by *ākāṅkṣā, yogyatā, āsatti*, and *tātparya*.',
+          conclusion:
+            'Sentential meaning arises compositionally via **abhihitānvayavāda** (`expressed meanings subsequently connected`), not via holistic *sphoṭa* or pre-connected *anvitābhidhāna*.',
+          classicObjection:
+            'Prābhākaras object that isolated word-meanings are never found in real communication—children learn language from whole action-sentences (*vṛddha-vyavahāra*), so syntactic relation must belong to *abhidhā* itself.',
+          counterReply:
+            'Bhāṭṭas respond that through positive and negative substitution across sentences (`"Bring the cow"` vs. `"Bring the horse"`), children isolate stable individual word-powers (*anvaya–vyatireka*) while preserving the compositional link (*tātparya*) at the sentential stage.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Ākṛti / Jāti (Mīmāṃsā)',
+          transliteration: 'ākṛti / jāti',
+          tradition: 'Pūrva Mīmāṃsā (Jaimini, Śabara, Kumārila)',
+          literalMeaning: 'Generic form / class-universal',
+          technicalMeaning:
+            'The positive, eternal universal pattern denoted primarily (*abhidhā*) by common nouns; Kumārila treats *jāti* as standing in a *bhedābheda* (identity-in-difference) relation with concrete particulars (*vyakti*).',
+          contrastTerm: 'Anyāpoha (Buddhist negative exclusion)',
+          sourceAnchor: 'G. Jha (1909), pp. 295–328; Kataoka & Taber (2021)',
+        },
+        {
+          term: 'Abhihitānvayavāda',
+          transliteration: 'abhihitānvayavāda',
+          tradition: 'Bhāṭṭa Mīmāṃsā (Kumārila Bhaṭṭa)',
+          literalMeaning: 'Doctrine of the connection of the already-expressed',
+          technicalMeaning:
+            'Theory of sentence meaning holding that words first express their isolated positive meanings (*abhihita*) independently, which are then syntactically connected (*anvaya*) via *ākāṅkṣā, yogyatā, āsatti*, and *tātparya*.',
+          contrastTerm: 'Anvitābhidhānavāda (Prābhākara) / Akhaṇḍa-vākya-sphoṭa (Bhartṛhari)',
+          sourceAnchor: 'Raja (1963); Dwivedi (1994)',
+        },
+        {
+          term: 'Anyonyāśraya',
+          transliteration: 'anyonyāśraya',
+          tradition: 'Kumārila’s Critique of Apoha (ŚV XVII)',
+          literalMeaning: 'Mutual dependence / vicious circularity',
+          technicalMeaning:
+            'Kumārila’s flagship logical objection to *apohavāda*: `"cow"` is defined as `"exclusion of non-cow"`, while `"non-cow"` presupposes `"cow"`, leaving both terms ungrounded.',
+          contrastTerm: 'Svataḥ-prāmāṇya / direct positive anubhava',
+          sourceAnchor: 'Ślokavārttika XVII; G. Jha (1909), pp. 295–328; Kataoka & Taber (2021)',
+        },
+        {
+          term: 'Nīlotpala (Sāmānādhikaraṇya Critique)',
+          transliteration: 'nīlotpala',
+          tradition: 'Kumārila vs. Dignāga Debate',
+          literalMeaning: 'Blue lotus',
+          technicalMeaning:
+            'Shared flagship test-case: Dignāga claims `"blue"` and `"lotus"` co-refer via intersecting exclusions (`¬non-blue ∩ ¬non-lotus`), whereas Kumārila argues two pure absences cannot co-qualify without a positive substratum.',
+          contrastTerm: 'Prameya / Sarva (universal-scope empty-complement trap)',
+          sourceAnchor: 'G. Jha (1909), pp. 295–328; Kataoka & Taber (2021)',
+        },
+      ],
+    },
+  ],
+  assessments: {
+    mcqs: [
+      // =====================================================================
+      // UNIT 1 MCQs (correctIndex: 0, 1, 2, 3, 0 -> A:2, B:1, C:1, D:1)
+      // =====================================================================
+      {
+        id: 'u1_q1',
+        unitNumber: 1,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Abhidhā vs. Lakṣaṇā vs. Vyañjanā',
+        sourceAnchor: 'K. Kunjunni Raja (1963), pp. 1–15; V. N. Jha (1991)',
+        stem: 'In the classical Indian example **`“gaṅgāyāṃ ghoṣaḥ”`** (`“a cowherds’ hamlet on the Ganges”`), what exact semantic mechanism supplies the referent **`“riverbank”`** versus the implied sense of **`“coolness and sanctity”`**?',
+        options: [
+          '**Lakṣaṇā** supplies *“riverbank”* because literal *abhidhā* faces **mukhyārtha-bādha** (huts cannot sit on water), whereas **vyañjanā** conveys the extra aura of *“coolness and sanctity”*.',
+          '**Abhidhā** directly denotes *“riverbank”* by primary *śakti*, whereas **lakṣaṇā** conveys *“coolness and sanctity”*.',
+          '**Vyañjanā** supplies *“riverbank”* through blocked literal sense, whereas **tātparya** supplies the Ganges water.',
+          '**Lakṣaṇā** operates without any incompatibility in primary meaning (**mukhyārtha-bādha** is optional).',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          '**Raja (1963, pp. 1–15)** uses `“gaṅgāyāṃ ghoṣaḥ”` as the paradigm separating the three semantic functions: literal incompatibility (**mukhyārtha-bādha**) forces **lakṣaṇā** to transfer reference to the contiguous *riverbank*, while the speaker’s expressive reason—invoking *coolness and holiness*—operates via **vyañjanā**.',
+        teachingTakeaway: '**Lakṣaṇā** = riverbank (triggered by *mukhyārtha-bādha*); **Vyañjanā** = coolness/sanctity.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Abhidhā–Lakṣaṇā Shift',
+            whyTempting: 'Assumes common metaphors become primary dictionary meanings.',
+            refutation: 'By primary *śakti* (*abhidhā*), `gaṅgā` denotes strictly the flowing stream, not the bank.',
+          },
+          2: {
+            trapName: 'Vyañjanā–Lakṣaṇā Swap',
+            whyTempting: 'Conflates secondary transfer with poetic suggestion.',
+            refutation: 'Blocked literal meaning triggers **lakṣaṇā** first; **vyañjanā** resonates beyond the transferred referent.',
+          },
+          3: {
+            trapName: 'Missing Bādha Condition',
+            whyTempting: 'Confuses *lakṣaṇā* with *vyañjanā*, which needs no literal blockage.',
+            refutation: 'Classical semantics makes **mukhyārtha-bādha** (incompatibility of primary sense) mandatory for *lakṣaṇā*.',
+          },
+        },
+      },
+      {
+        id: 'u1_q2',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Vyakti–Ākṛti–Jāti Debate (Nyāyasūtra 2.2.58–68)',
+        sourceAnchor: 'V. N. Jha (1991), pp. 589–598; Nyāyasūtra 2.2.58–68',
+        stem: 'Why does **Gautama (*Nyāyasūtra* 2.2.58–68)** reject **pure *Vyaktivāda*** (`that a common noun like “cow” signifies only a bare individual`) and **pure *Ākṛtivāda*** (`that it signifies only bodily shape/configuration`), synthesizing all three as **jātiviśiṣṭa-vyakti**?',
+        options: [
+          'Pure *vyakti* violates *sphoṭa* holism, whereas pure *ākṛti* violates Buddhist *apohavāda*.',
+          'Pure *vyakti* leads to **ānantya** (infinite conventions) and **vyabhicāra** (failure across unseen cows), pure *ākṛti* wrongly includes clay toy cows, and pure *jāti* cannot be physically tied or milked.',
+          'Pure *vyakti* applies solely to Vedic injunctions, whereas pure *jāti* applies solely to proper names.',
+          'Gautama holds that **ākṛti** is identical with eternal *śabdabrahman* and **vyakti** is an illusion.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          '**V. N. Jha (1991)** highlights Gautama’s three-way elimination in *Nyāyasūtra* 2.2.58–68: bare **vyakti** fails due to infinite particulars (**ānantya**) and deviation (**vyabhicāra**); bare **ākṛti** fails on clay figurines resembling cows; bare **jāti** cannot undergo physical actions (`“Bring the cow”`), yielding **jātiviśiṣṭa-vyakti**.',
+        teachingTakeaway: '**Vyakti** (`ānantya/vyabhicāra`) + **Ākṛti** (`clay cow`) + **Jāti** (`unmilkable universal`) → **Jātiviśiṣṭa-vyakti**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Cross-School Anachronism',
+            whyTempting: 'Imports Unit 2/3 theories (*sphoṭa*, *apoha*) into *Nyāyasūtra*.',
+            refutation: '*Nyāyasūtra* 2.2.58–68 predates Bhartṛhari and Dignāga and argues strictly via *ānantya*, clay models, and action-predication.',
+          },
+          2: {
+            trapName: 'Vedic–Proper Name Inversion',
+            whyTempting: 'Mixes up Mīmāṃsā Vedic concerns with Nyāya semantics.',
+            refutation: 'Proper names denote individuals, whereas Mīmāṃsā argues Vedic injunctions denote eternal *ākṛti/jāti*, the exact opposite of this distractor.',
+          },
+          3: {
+            trapName: 'Advaita / Vyākaraṇa Conflation',
+            whyTempting: 'Confuses Nyāya realism with Śabdādvaita monism.',
+            refutation: 'Nyāya is staunchly realist: particulars (*vyakti*), universals (*jāti*), and configurations (*ākṛti*) are all real.',
+          },
+        },
+      },
+      {
+        id: 'u1_q3',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        questionType: 'Conceptual',
+        topic: 'Conditions of Śābdabodha',
+        sourceAnchor: 'V. N. Jha (1991), pp. 589–598; Raja (1963), pp. 1–15',
+        stem: 'Compare the two utterances: **(i) `“He sprinkles the garden with fire” (*vahninā siñcati*)`** and **(ii) `“Bring *saindhava*”`** spoken by a king seated for lunch. Which conditions of **śābdabodha** diagnose **(i)** and **(ii)** respectively?',
+        options: [
+          '(i) fails **ākāṅkṣā**; (ii) requires **āsatti**.',
+          '(i) fails **āsatti**; (ii) fails **yogyatā**.',
+          '(i) fails **yogyatā** (semantic compatibility, since fire cannot wet plants); (ii) requires **tātparya** (contextual speaker purport to select *“salt”* over *“horse”*).',
+          '(i) fails **tātparya**; (ii) fails **ākāṅkṣā**.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          '`“Vahninā siñcati”` has flawless grammar (**ākāṅkṣā** satisfied) and proximity (**āsatti** satisfied), yet collapses due to **yogyatā-abhāva** (semantic incompatibility between fire and wetting). `“Bring saindhava”` is syntactically complete and compatible for either meaning, so **tātparya** (dinner context) disambiguates *salt* over *horse* (**Raja 1963**; **Jha 1991**).',
+        teachingTakeaway: '`Vahninā siñcati` = **Yogyatā failure**; `Bring saindhava` = **Tātparya disambiguation**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Grammar–Physics Confusion',
+            whyTempting: 'Thinks any absurd sentence must be ungrammatical.',
+            refutation: 'Instrumental case + verb (`vahninā siñcati`) fulfills **ākāṅkṣā** completely; the clash is semantic compatibility (**yogyatā**).',
+          },
+          1: {
+            trapName: 'Contiguity Misdiagnosis',
+            whyTempting: 'Matches unfamiliar Sanskrit labels randomly.',
+            refutation: '**Āsatti** concerns temporal/spatial gap between words, which neither example violates.',
+          },
+          3: {
+            trapName: 'Reverse Swap',
+            whyTempting: 'Mixes up the four *śābdabodha* conditions.',
+            refutation: 'Ambiguity resolution is the classic job of **tātparya**, while incompatibility of fire-wetting is the textbook failure of **yogyatā**.',
+          },
+        },
+      },
+      {
+        id: 'u1_q4',
+        unitNumber: 1,
+        tier: 'Advanced',
+        questionType: 'Multi-Statement',
+        topic: 'Śakti, Tātparya & Mīmāṃsā vs. Nyāya Semantics',
+        sourceAnchor: 'K. Kunjunni Raja (1963), pp. 1–15; V. N. Jha (1991)',
+        stem: 'Evaluate the following statements about **Indian theories of primary meaning (*abhidhā / śakti*) and *tātparya***:\n1. Early **Nyāya** defines *śakti* as convention established by divine will (**īśvarecchā**), whereas **Mīmāṃsā** treats the word–meaning relation (**autpattika sambandha**) as beginningless and eternal.\n2. Because Mīmāṃsā holds the Vedas to be authorless (**apauruṣeya**), it defines **tātparya** not as a speaker’s personal psychological desire (**vaktricchā**), but as the objective contextual capacity of the text.\n3. In **Nyāyasūtra 2.2.65**, *ākṛti* and *jāti* are treated as strictly identical synonyms.\n\nWhich of the above statements are **CORRECT**?',
+        options: [
+          'Only 1',
+          'Only 2 and 3',
+          'Only 1 and 3',
+          '1 and 2 only',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Statements **1** and **2** accurately reflect the Nyāya–Mīmāṃsā divide (**Raja 1963, pp. 1–15**). Statement **3** is false: **Nyāyasūtra 2.2.65–68** carefully distinguishes **ākṛti** (bodily arrangement of parts) from **jāti** (the universal that produces common cognition), even though *Mīmāṃsā* often uses *ākṛti* interchangeably with *jāti*.',
+        teachingTakeaway: '**Nyāya** separates **ākṛti** (shape) from **jāti** (universal) AND grounds *tātparya* in *vaktricchā*, whereas **Mīmāṃsā** keeps *tātparya* objective.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Omitted Apauruṣeya Consequence',
+            whyTempting: 'Misses how Vedic authorlessness transforms Mīmāṃsā’s definition of *tātparya*.',
+            refutation: 'Statement 2 is a classic Mīmāṃsā distinction (*tatpratīti-janana-yogyatva* vs. Nyāya’s *vaktricchā*).',
+          },
+          1: {
+            trapName: 'Mīmāṃsā–Nyāya Ākṛti Trap',
+            whyTempting: 'Confuses Mīmāṃsā’s equation of *ākṛti = jāti* with *Nyāyasūtra* 2.2.65.',
+            refutation: 'Gautama’s *Nyāyasūtra* explicitly separates **vyakti**, **ākṛti** (form/configuration), and **jāti** (universal) as three distinct factors!',
+          },
+          2: {
+            trapName: 'Inverse Selection Error',
+            whyTempting: 'Accepts 1 but misidentifies 3 as true.',
+            refutation: 'Statement 3 contradicts Gautama’s core distinction in *Nyāyasūtra* 2.2.65–68.',
+          },
+        },
+      },
+      {
+        id: 'u1_q5',
+        unitNumber: 1,
+        tier: 'Expert',
+        questionType: 'Assertion-Reason',
+        topic: 'Yogyatā vs. Empirical Truth',
+        sourceAnchor: 'V. N. Jha (1991), pp. 589–598; Raja (1963), pp. 1–15',
+        stem: '**Assertion (`A`):** Semantic fitness (**yogyatā**) required for sentential cognition (**śābdabodha**) is NOT identical with the empirical truth of a sentence.\n**Reason (`R`):** A listener can grasp the unified meaning (**śābdabodha**) of a false claim (e.g., *“There is a pot on the table”* when the table is bare) so long as decisive incompatibility (**bādha-niścaya**) between its word-meanings is absent during comprehension.',
+        options: [
+          'Both `A` and `R` are true, and `R` is the correct explanation of `A`.',
+          'Both `A` and `R` are true, yet `R` is NOT the correct explanation of `A`.',
+          '`A` is true, yet `R` is false.',
+          '`A` is false, yet `R` is true.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Both **A** and **R** are true and causally linked: if **yogyatā** meant factual truth, no one could ever *understand* a false sentence well enough to disagree with it! Instead, *yogyatā* requires merely the *absence of cognized incompatibility* (*bādha-niścaya-abhāva*), letting false yet coherent sentences generate **śābdabodha** (**Jha 1991**).',
+        teachingTakeaway: '**Yogyatā** = coherence (*bādha-abhāva*), NOT empirical truth—otherwise false assertions would be unintelligible gibberish.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Disconnected Coherence Logic',
+            whyTempting: 'Knows both claims but misses that false intelligibility proves *yogyatā ≠ truth*.',
+            refutation: '`R` directly demonstrates *why* `A` holds by showing meaningful falsehoods still yield *śābdabodha*.',
+          },
+          2: {
+            trapName: 'Prāmāṇya Confusion',
+            whyTempting: 'Confuses *śābdabodha* (linguistic understanding) with *śabda-pramāṇa* (valid true testimony).',
+            refutation: 'Even an unreliable speaker’s coherent falsehood produces *śābdabodha*; only *prāmāṇya* demands truth.',
+          },
+          3: {
+            trapName: 'Truth-Conditional Reduction',
+            whyTempting: 'Assumes meaning equals actual truth-conditions.',
+            refutation: 'Classical Indian semantics separates **yogyatā** (compatibility for comprehension) cleanly from **prāmāṇya** (epistemic validity).',
+          },
+        },
+      },
+
+      // =====================================================================
+      // UNIT 2 MCQs (correctIndex: 1, 2, 3, 0, 1 -> A:1, B:2, C:1, D:1)
+      // =====================================================================
+      {
+        id: 'u2_q1',
+        unitNumber: 2,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Bhartṛhari’s Sphoṭavāda vs. Varṇavāda',
+        sourceAnchor: 'K. Kunjunni Raja (1977), pp. 78–94; B. K. Matilal (1990), pp. 77–105',
+        stem: 'Why does **Bhartṛhari** argue in the *Vākyapadīya* that the real bearer of linguistic meaning must be an indivisible **sphoṭa** rather than a sequence of spoken phonemes (**varṇavāda**)?',
+        options: [
+          'Because Sanskrit grammar forbids speakers from pronouncing vowels and consonants in sequence.',
+          'Because sequential phonemes (**dhvanis**) perish the instant they are uttered and never co-exist simultaneously to form a unified whole, whereas **sphoṭa** is a partless, timeless unit progressively manifested by those sounds.',
+          'Because **sphoṭa** means *“exclusion of non-cow”* (*anyāpoha*) inferred after silence.',
+          'Because spoken sounds are eternal while meanings are momentary physical atoms.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          '**Raja (1977, pp. 78–94)** and **Matilal (1990, pp. 77–105)** highlight Bhartṛhari’s core temporal paradox: since earlier letters vanish before later ones are spoken, they cannot physically combine into a single word or sentence. Instead, successive **dhvani** sounds progressively reveal a timeless, indivisible **sphoṭa**—just as repeated readings clarify a verse in memory.',
+        teachingTakeaway: 'Evanescent phonemes cannot co-exist → **Sphoṭa** flashes whole meaning progressively revealed by *dhvani*.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Phonetic Denial Myth',
+            whyTempting: 'Misreads Bhartṛhari’s rejection of *varṇavāda* as denying spoken phonetics.',
+            refutation: 'Bhartṛhari explicitly affirms sequential utterance (*dhvani*) as the *manifesting medium* (*vyañjaka*) of *sphoṭa*.',
+          },
+          2: {
+            trapName: 'Sphoṭa–Apoha Conflation',
+            whyTempting: 'Merges the two rival Unit 2 theories.',
+            refutation: '*Anyāpoha* (exclusion) is Dignāga’s Buddhist nominalism, diametrically opposed to Bhartṛhari’s holistic *sphoṭa*.',
+          },
+          3: {
+            trapName: 'Varṇa-Nityatva Reversal',
+            whyTempting: 'Confuses Mīmāṃsā’s eternal letters with Bhartṛhari.',
+            refutation: 'For Bhartṛhari, audible *vaikṛta-dhvani* sounds are fleeting physical manifestations; **sphoṭa** (and *Śabdabrahman*) is the indivisible abiding reality.',
+          },
+        },
+      },
+      {
+        id: 'u2_q2',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        questionType: 'Conceptual',
+        topic: 'Prākṛta-dhvani vs. Vaikṛta-dhvani',
+        sourceAnchor: 'K. Kunjunni Raja (1977), pp. 78–94',
+        stem: 'When an elderly scholar slowly whispers **`“gauḥ”`** (`cow`) and a child shouts **`“gauḥ”`** rapidly in a high pitch, both listeners grasp the exact same word-sphoṭa. How does **Bhartṛhari** account for the difference between what stays invariant and what varies acoustically?',
+        options: [
+          'The child uses *paśyantī* while the elder uses *madhyamā*.',
+          'Both acoustic delivery differences belong to **prākṛta-dhvani**, whereas the meaning itself is **vaikṛta-dhvani**.',
+          'The invariant phonological pattern required to manifest *sphoṭa* is **prākṛta-dhvani**, while contingent speed, pitch, and volume variations belong to **vaikṛta-dhvani**.',
+          'Both differences prove **sphoṭa** splits into short and long physical pieces.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          '**Raja (1977, pp. 78–94)** explains Bhartṛhari’s vital distinction: **prākṛta-dhvani** is the primary sound-structure essential to manifest the *sphoṭa* (preserving phonemic identity), whereas **vaikṛta-dhvani** consists of secondary contingent variations (speed, pitch, loudness, personal accent) perceived *after* *sphoṭa* is manifested, leaving *sphoṭa* completely untouched.',
+        teachingTakeaway: '**Prākṛta-dhvani** = essential phonological pattern; **Vaikṛta-dhvani** = contingent pitch/tempo/volume.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Speech-Level Category Error',
+            whyTempting: 'Remembers Bhartṛhari’s triad *paśyantī–madhyamā–vaikharī*.',
+            refutation: 'Both the whispering elder and shouting child are speaking audibly—both utterances occur at the **vaikharī** level!',
+          },
+          1: {
+            trapName: 'Prākṛta–Vaikṛta Reversal',
+            whyTempting: 'Swaps the two Sanskrit modifiers.',
+            refutation: '*Prākṛta* (primary/natural) is essential to reveal *sphoṭa*; *vaikṛta* (modified) accounts for pitch and speed differences.',
+          },
+          3: {
+            trapName: 'Divisible Sphoṭa Trap',
+            whyTempting: 'Projects temporal length of speech onto *sphoṭa* itself.',
+            refutation: 'Bhartṛhari stresses that speed (`slow` vs. `fast`) belongs solely to *vaikṛta-dhvani*, never to timeless, partless *sphoṭa*.',
+          },
+        },
+      },
+      {
+        id: 'u2_q3',
+        unitNumber: 2,
+        tier: 'Advanced',
+        questionType: 'Primary-Text',
+        topic: 'Akhaṇḍa-vākya-sphoṭa and Levels of Speech',
+        sourceAnchor: 'B. K. Matilal (1990), pp. 77–105; Raja (1977), pp. 78–94',
+        stem: 'Which statement accurately captures **Bhartṛhari’s ultimate semantic and cognitive position** in the *Vākyapadīya* (**Matilal 1990, pp. 77–105**)?',
+        options: [
+          'Individual stems and suffixes (*apoddhāra*) are ultimately real atoms, while sentences are artificial composites.',
+          'Thought exists completely independent of language in *paśyantī* and only borrows words later in *vaikharī*.',
+          'Only **varṇa-sphoṭa** is real; sentence meaning arises solely through Nyāya *ākāṅkṣā*.',
+          'Determinate human cognition is always interpenetrated by language (*śabdānugata*), and the primary indivisible unit of meaning is the whole sentence (**akhaṇḍa-vākya-sphoṭa**), from which words are merely analytical abstractions.',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          '**Matilal (1990, pp. 77–105)** and **Raja (1977, pp. 78–94)** underscore both pillars of Bhartṛhari’s linguistic philosophy: *(1)* all determinate awareness is shot through with *śabda* (*na so ’sti pratyayo loke yaḥ śabdānugamād ṛte*), and *(2)* the indivisible sentence (**akhaṇḍa-vākya-sphoṭa**) is primary, while stems, suffixes, and isolated words (*apoddhāra*) are pedagogical abstractions.',
+        teachingTakeaway: 'Cognition is **śabdānugata**; the primary semantic reality is **akhaṇḍa-vākya-sphoṭa** (sentence holism).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Atomistic Reversal',
+            whyTempting: 'Takes grammatical analysis (*apoddhāra*) as ontologically foundational.',
+            refutation: 'Bhartṛhari insists grammatical dissection into roots and words is merely a pragmatic analytical tool (*apoddhāra*), never the primary unit.',
+          },
+          1: {
+            trapName: 'Language-Free Thought Myth',
+            whyTempting: 'Assumes *paśyantī* is pre-linguistic thought.',
+            refutation: '*Paśyantī* IS already the highest holistic level of *vāk* (*Śabdabrahman*), where word and thought are non-dual.',
+          },
+          2: {
+            trapName: 'Varṇa-Sphoṭa Reduction',
+            whyTempting: 'Confuses pedagogical steps of *sphoṭa* with Bhartṛhari’s final *siddhānta*.',
+            refutation: 'Bhartṛhari explicitly subordinates *varṇa-sphoṭa* and *pada-sphoṭa* to **akhaṇḍa-vākya-sphoṭa**.',
+          },
+        },
+      },
+      {
+        id: 'u2_q4',
+        unitNumber: 2,
+        tier: 'Advanced',
+        questionType: 'Formal-Logic',
+        topic: 'Apoha Double Negation: Paryudāsa vs. Prasajya',
+        sourceAnchor: 'B. K. Matilal (1990), pp. 77–105; H. G. Herzberger (1975)',
+        stem: 'Why do **B. K. Matilal (1990)** and **H. G. Herzberger (1975)** warn against equating Buddhist **apoha** (`“cow” = exclusion of non-cow`) with classical Boolean double-negation elimination (`¬¬Cow ≡ Cow`)?',
+        options: [
+          'Because Buddhist *apoha* deploys **paryudāsa-pratiṣedha** (implicative term exclusion) and **prasajya-pratiṣedha** as nominalist sorting contrasts among unique *svalakṣaṇas*—never returning to an eternal Platonic universal (`Cow-ness`).',
+          'Because Buddhism rejects the Law of Non-Contradiction in every logical context.',
+          'Because *apoha* applies exclusively to proper names like `“Devadatta”` and never to common nouns.',
+          'Because Dharmakīrti proved that `¬¬Cow` actually denotes *“horse”*.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          '**Herzberger (1975)** and **Matilal (1990, pp. 77–105)** show that classical `¬¬P ≡ P` assumes an underlying positive realist property `P` (`gotva`). In **apohavāda**, `“non-cow”` (`paryudāsa` term-negation) and its exclusion (`prasajya` / `anyāpoha`) serve as nominalist boundary-drawing among *svalakṣaṇas* grounded in shared causal utility (*arthakriyā*) without positing any real *jāti*.',
+        teachingTakeaway: '**Apoha** uses **paryudāsa/prasajya** nominalist contrast, NOT realist `¬¬P ≡ P` returning to eternal *jāti*.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Paraconsistent Projection',
+            whyTempting: 'Confuses Dignāga’s logic with *Catuṣkoṭi* dialetheic readings of Nāgārjuna.',
+            refutation: 'Dignāga and Dharmakīrti uphold strict non-contradiction (*paraspara-parihāra*) in *pramāṇa* logic!',
+          },
+          2: {
+            trapName: 'Scope Inversion Error',
+            whyTempting: 'Inverts general terms and proper names.',
+            refutation: '*Apohavāda* was invented specifically to explain *general terms* (`“cow”`, `“blue”`, `“tree”`) without *jāti*.',
+          },
+          3: {
+            trapName: 'Absurd Equivalence Fabrication',
+            whyTempting: 'Misunderstands double exclusion as cross-species collapse.',
+            refutation: 'Excluding *non-cows* excludes horses, never identifies cows with horses.',
+          },
+        },
+      },
+      {
+        id: 'u2_q5',
+        unitNumber: 2,
+        tier: 'Expert',
+        questionType: 'Assertion-Reason',
+        topic: 'Evolution of Apohavāda: Dignāga to Dharmakīrti & Ratnakīrti',
+        sourceAnchor: 'K. Kunjunni Raja (1977), pp. 78–94; B. K. Matilal (1990), pp. 77–105',
+        stem: '**Assertion (`A`):** Later Buddhist philosophers (**Dharmakīrti, Śāntarakṣita, Ratnakīrti**) modified Dignāga’s early negative formulation of *apoha* by introducing an internal conceptual image (**ākāra / vikalpa**) grounded in common causal efficacy (**ekārthakriyā**).\n**Reason (`R`):** Pure negative exclusion (*anyāpoha*) alone struggled against Kumārila’s phenomenological objection that hearing a word like *“cow”* immediately presents a positive mental appearance rather than a mere list of absences.',
+        options: [
+          'Both `A` and `R` are true, yet `R` is NOT the correct explanation of `A`.',
+          'Both `A` and `R` are true, and `R` is the correct explanation of `A`.',
+          '`A` is true, yet `R` is false.',
+          '`A` is false, yet `R` is true.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          '**Raja (1977, pp. 78–94)** and **Matilal (1990)** trace the exact three-stage evolution of *apoha*: facing fierce realist attacks (*especially Kumārila’s positive `anubhava` objection*), Dharmakīrti linked conceptual images (*vikalpa*) to shared causal effects (*ekārthakriyā*), and Śāntarakṣita/Ratnakīrti explicitly framed *apoha* as a **positive mental appearance qualified by exclusion of others**—preserving nominalism while answering phenomenology.',
+        teachingTakeaway: '**Dignāga** (negative exclusion) → **Dharmakīrti/Ratnakīrti** (positive mental *ākāra* + exclusion) to answer Kumārila’s *anubhava* objection.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Ahistorical Separation',
+            whyTempting: 'Knows Dharmakīrti introduced *ākāra/arthakriyā* without linking it to realist pressure.',
+            refutation: 'Answering realist phenomenological critiques (`R`) was the direct dialectical engine driving the post-Dignāga synthesis (`A`).',
+          },
+          2: {
+            trapName: 'Phenomenology Denial',
+            whyTempting: 'Assumes Buddhists never acknowledged Kumārila’s challenge.',
+            refutation: 'Śāntarakṣita (*Tattvasaṅgraha*) and Ratnakīrti (*Apohasiddhi*) explicitly debate Kumārila’s positive-cognition critique!',
+          },
+          3: {
+            trapName: 'Monolithic Apoha Myth',
+            whyTempting: 'Treats *Apohavāda* as frozen unchanged after Dignāga.',
+            refutation: '**Raja (1977)** explicitly distinguishes Dignāga’s pure-negation phase from Dharmakīrti’s and Śāntarakṣita/Ratnakīrti’s constructive phases.',
+          },
+        },
+      },
+
+      // =====================================================================
+      // UNIT 3 MCQs (correctIndex: 2, 3, 0, 1, 2 -> A:1, B:1, C:2, D:1)
+      // =====================================================================
+      {
+        id: 'u3_q1',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Śabda as Anumāna in Pramāṇasamuccaya V.1',
+        sourceAnchor: 'Dignāga, Pramāṇasamuccaya V.1; Hayes (1988), pp. 252–308; Pind',
+        stem: 'Opening **Pramāṇasamuccaya Chapter V (*Anyāpohapariccheda*)**, how does **Dignāga** classify **śabda** (verbal testimony / linguistic signs) within his epistemology?',
+        options: [
+          'As a distinct fourth *pramāṇa* founded on eternal *Vedic* *autpattika* relation.',
+          'As direct non-conceptual perception (**pratyakṣa**) grasping unique *svalakṣaṇas*.',
+          'As NOT a separate *pramāṇa* independent of **anumāna** (inference), because words convey general conceptual meanings strictly by excluding non-X (**anyāpoha**) via **trairūpya**.',
+          'As an invalid error (*apramā*) lacking any pragmatic utility.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          '*PS* V.1 famously opens: **`“na pramāṇāntaraṃ śābdam anumānāt”`** (*“Verbal cognition is not a distinct means of valid cognition from inference”*). Because a word operates on general concepts (*sāmānyalakṣaṇa*) via learned **vyatireka** (exclusion of complements, *anyāpoha*), it obeys **trairūpya** just like an inferential mark (**Hayes 1988, pp. 252–308**; **Pind**).',
+        teachingTakeaway: '**PS V.1:** *Śabda* = **Anumāna** (`2 pramāṇas` only: *pratyakṣa* & *anumāna*) operating via **anyāpoha**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Nyāya / Mīmāṃsā Intrusion',
+            whyTempting: 'Attributes orthodox *śabda-pramāṇa* realism to Dignāga.',
+            refutation: 'Dignāga accepts strictly *two* *pramāṇas* (*pratyakṣa* and *anumāna*), explicitly rejecting Nyāya–Mīmāṃsā’s independent *śabda-pramāṇa*.',
+          },
+          1: {
+            trapName: 'Svalakṣaṇa Misattribution',
+            whyTempting: 'Confuses word-cognition with pure sensory perception.',
+            refutation: 'Unique *svalakṣaṇas* are completely ineffable (*abhilāpa-saṃsarga-ayogya*); words never enter *pratyakṣa*.',
+          },
+          3: {
+            trapName: 'Skeptical Overstatement',
+            whyTempting: 'Confuses nominalism (`no real universals`) with semantic nihilism (`useless words`).',
+            refutation: 'Dignāga grants *śabda* genuine inferential validity (**anumāna**) for practical worldly action (*vyavahāra*).',
+          },
+        },
+      },
+      {
+        id: 'u3_q2',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        questionType: 'Conceptual',
+        topic: 'Why Words Cannot Denote Particulars Directly',
+        sourceAnchor: 'Hayes (1988), pp. 252–308; Pind, Pramāṇasamuccaya V',
+        stem: 'According to **Dignāga (*PS* V)**, what two fatal defects rule out the view that a general word like **`“white”`** or **`“cow”`** directly expresses individual particulars (**bhedas / svalakṣaṇas**)?',
+        options: [
+          'Circularity (**anyonyāśraya**) and positive *anubhava*.',
+          'Holistic *sphoṭa* and *vaikṛta-dhvani* variation.',
+          'Absence of *mukhyārtha-bādha* and failure of *āsatti*.',
+          '**Ānantya** (infinitely many particulars cannot each be linked by convention) and **vyabhicāra** (a word learned on one particular fails or deviates when applied to distinct particulars).',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          '**Hayes (1988, pp. 252–308)** and **Pind** record Dignāga’s opening refutation of particularism (*bhedavāda*): since *svalakṣaṇas* are infinite (**ānantya**) and strictly distinct from one another, learning a convention on one instance cannot fix invariable connection across others (**vyabhicāra**)—making linguistic communication impossible without *anyāpoha*.',
+        teachingTakeaway: 'Direct particularism fails on **ānantya** (`infinitude`) + **vyabhicāra** (`failure of uniform extension`).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Kumārila Counter-Charge Swap',
+            whyTempting: 'Recalls famous terms from Unit 4.',
+            refutation: '*Anyonyāśraya* and positive *anubhava* are **Kumārila’s** objections *against* Dignāga’s *apoha*, not Dignāga’s objections against particulars!',
+          },
+          1: {
+            trapName: 'Bhartṛhari Mix-Up',
+            whyTempting: 'Imports Unit 2 *Sphoṭavāda* terminology.',
+            refutation: '*Vaikṛta-dhvani* belongs to Bhartṛhari’s theory of speech-manifestation, not *PS* V’s critique of *bhedavāda*.',
+          },
+          2: {
+            trapName: 'Unit 1 Misapplication',
+            whyTempting: 'Pulls *lakṣaṇā* and *śābdabodha* conditions into *PS* V.',
+            refutation: '*Mukhyārtha-bādha* and *āsatti* govern metaphor and sentence contiguity, not the *bhedavāda* problem.',
+          },
+        },
+      },
+      {
+        id: 'u3_q3',
+        unitNumber: 3,
+        tier: 'Advanced',
+        questionType: 'Formal-Logic',
+        topic: 'Word-to-Word Relations: Sāmānādhikaraṇya & Nested Exclusions',
+        sourceAnchor: 'Dignāga, PS V (Hayes 1988, pp. 252–308; Pind)',
+        stem: 'Consider **Dignāga’s nested-exclusion analysis (*PS* V.25–35)** of the taxonomic chain **`Existent (sat) → Substance (dravya) → Earth (pṛthivī) → Tree (vṛkṣa) → Śiṃśapā`**. Which logical relation holds among these terms under **anyāpoha**?',
+        options: [
+          'A narrower term (`“śiṃśapā”`) entails the wider term (`“tree”`) because excluding *non-śiṃśapā* automatically excludes *non-tree*; a wider term (`“tree”`) produces **doubt (*saṃśaya*)** regarding specific species (`“śiṃśapā”` vs. `“palāśa”`); and co-species (`“śiṃśapā”` and `“palāśa”`) mutually exclude (**bādhā**).',
+          'A wider term (`“tree”`) entails every narrower species (`“śiṃśapā”`), while narrower terms create doubt about wider genera.',
+          'Co-species (`“śiṃśapā”` and `“palāśa”`) enter **sāmānādhikaraṇya** just like `“blue”` and `“lotus”` (`nīlotpala`).',
+          'No entailment holds anywhere because every term excludes all other terms equally, including its own genus.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          '**Hayes (1988, pp. 252–308)** and **Pind** detail Dignāga’s exact rules: *(1)* **Species → Genus** (`śiṃśapā → tree`) holds unconditionally (`since non-tree ⊆ non-śiṃśapā`); *(2)* **Genus → Species** (`tree → ?`) leaves **doubt (*saṃśaya*)** (`“Is it śiṃśapā or mango?”`), NOT exclusion; *(3)* **Co-species** (`śiṃśapā ↔ palāśa`) **mutually exclude (*bādhā*)**, unlike compatible cross-cutting qualifiers (`“blue”` and `“lotus”` in *nīlotpala*).',
+        teachingTakeaway: '**Species → Genus** (entailment); **Genus → Species** (doubt *saṃśaya*); **Co-species** (mutual exclusion *bādhā*).',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Upward–Downward Reversal',
+            whyTempting: 'Flips the direction of set inclusion.',
+            refutation: 'Knowing an object is a *tree* never proves it is a *śiṃśapā* (`could be mango!`); knowing it is a *śiṃśapā* does prove it is a *tree*.',
+          },
+          2: {
+            trapName: 'Incompatible Co-Reference Error',
+            whyTempting: 'Confuses cross-cutting qualifiers (`blue + lotus`) with disjoint species.',
+            refutation: 'A lotus can be blue (*sāmānādhikaraṇya*), whereas a *śiṃśapā* tree cannot simultaneously be a *palāśa* tree (*bādhā*)!',
+          },
+          3: {
+            trapName: 'Blanket Exclusion Fallacy',
+            whyTempting: 'Assumes *anyāpoha* excludes literally every other word.',
+            refutation: 'Dignāga explicitly proves a word excludes only *incompatible* terms (*vipakṣa*), not its own superordinate genus (*sapakṣa*)!',
+          },
+        },
+      },
+      {
+        id: 'u3_q4',
+        unitNumber: 3,
+        tier: 'Advanced',
+        questionType: 'Conceptual',
+        topic: 'Dignāga’s Critique of Universals (Vṛtti-vikalpa & Samavāya)',
+        sourceAnchor: 'Hayes (1988), pp. 252–308; Dravid (1972)',
+        stem: 'How does **Dignāga’s *vṛtti-vikalpa* (*kārtsnya–ekadeśa*) dilemma** attack the Nyāya–Vaiśeṣika claim that one eternal universal (**gotva**, cow-ness) inheres (**samavāya**) in millions of separate cows?',
+        options: [
+          'It argues that cows lack sensory visibility and therefore *gotva* cannot be perceived.',
+          'It shows that *gotva* can subsist in each cow neither **wholly** (which exhausts it in one cow or destroys its unity across separated places) nor **partially** (which divides an allegedly partless, eternal entity)—while **samavāya** itself triggers an **infinite regress (*anavasthā*)**.',
+          'It claims *samavāya* exists exclusively inside *Vedic* Sanskrit verbs, not concrete nouns.',
+          'It argues *gotva* is identical with *sphoṭa* and therefore exists only in human breath.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          '**Hayes (1988)** and **Dravid (1972)** highlight Dignāga’s razor against *jāti*: *(a)* whole-subsistence (*kārtsnyena*) makes one entity simultaneously wholly localized in disconnected bodies; *(b)* partial-subsistence (*ekadeśena*) makes the universal composite and mortal; and *(c)* invoking **samavāya** (inherence) demands a further link between *samavāya* and its relata ad infinitum (**anavasthā**).',
+        teachingTakeaway: '**Vṛtti-vikalpa** = neither *wholly* (`unity collapses`) nor *partially* (`partlessness collapses`) + **samavāya regress**. ',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Perceptual Denial Simplification',
+            whyTempting: 'Reduces Dignāga’s structural critique to bare empiricist skepticism.',
+            refutation: 'Nyāya claims *gotva* IS directly perceived; Dignāga uses internal *logical dilemmas* (*kārtsnya–ekadeśa* and *anavasthā*) to show *jāti* is self-contradictory.',
+          },
+          2: {
+            trapName: 'Part-of-Speech Fabrication',
+            whyTempting: 'Invents a grammatical restriction on *samavāya*.',
+            refutation: 'In Vaiśeṣika–Nyāya, *samavāya* relates universals to substances, qualities, and actions alike—and Dignāga attacks its metaphysical regress.',
+          },
+          3: {
+            trapName: 'Sphoṭa Intrusion',
+            whyTempting: 'Conflates Dignāga’s critique of Nyāya *jāti* with Bhartṛhari.',
+            refutation: 'Dignāga’s *PS* V critiques Nyāya *samavāya* and Mīmāṃsā *bhedābheda*, not breath-bound *sphoṭa*.',
+          },
+        },
+      },
+      {
+        id: 'u3_q5',
+        unitNumber: 3,
+        tier: 'Expert',
+        questionType: 'Multi-Statement',
+        topic: 'Dignāga on Sāmānādhikaraṇya & Bhedābheda',
+        sourceAnchor: 'Dignāga, Pramāṇasamuccaya V; Hayes (1988), pp. 252–308; Pind',
+        stem: 'Evaluate the following three statements regarding **Dignāga’s *Anyāpohapariccheda* (*PS* V)**:\n1. In **`“nīlotpala”`** (`“blue lotus”`), Dignāga argues that realists cannot explain co-referentiality if *“blue”* directly denotes an abstract quality universal (*nīlatva*) distinct from *utpalatva*; under *apoha*, both terms converge simply by intersecting exclusions (`¬non-blue` ∩ `¬non-lotus`).\n2. Dignāga accepts the Mīmāṃsā doctrine of **bhedābheda** (that a universal is both identical with and different from its individuals) as a valid compromise.\n3. Dignāga’s *trairūpya* account of words places decisive epistemic weight on **vyatireka** (absence of application to dissimilar *vipakṣa* cases), because positive enumeration of infinitely many similar cases is impossible.\n\nWhich are **CORRECT**?',
+        options: [
+          'Only 1',
+          'Only 2 and 3',
+          '1 and 3 only',
+          '1, 2, and 3',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Statements **1** (`nīlotpala` via intersecting exclusions) and **3** (`vyatireka` supremacy over exhaustive positive *anvaya* due to infinity) are cornerstones of **Hayes (1988, pp. 252–308)** and **Pind**. Statement **2** is false: Dignāga fiercely *attacks* **bhedābheda** as a self-contradiction (`one thing cannot be both identical with mortal particulars and distinct/eternal`).',
+        teachingTakeaway: '**1 + 3 true** (*nīlotpala* intersection + *vyatireka* certainty); Dignāga **rejects** *bhedābheda* (`not 2`).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Missed Vyatireka Epistemology',
+            whyTempting: 'Recognizes *nīlotpala* while forgetting why *PS* V favors *vyatireka*.',
+            refutation: 'Statement 3 accurately captures why Dignāga anchors linguistic certainty in *vipakṣa-asattva* (*vyatireka*) rather than infinite positive observation.',
+          },
+          1: {
+            trapName: 'Bhedābheda Misattribution',
+            whyTempting: 'Remembers *bhedābheda* appears in *PS* V debates.',
+            refutation: '*Bhedābheda* is the **opponent’s** (Mīmāṃsā/realist) thesis that Dignāga refutes, never his own position!',
+          },
+          3: {
+            trapName: 'Unfiltered Inclusion Trap',
+            whyTempting: 'Accepts all plausible-sounding statements indiscriminately.',
+            refutation: 'Statement 2 directly contradicts Dignāga’s anti-realist critique of *bhedābheda*.',
+          },
+        },
+      },
+
+      // =====================================================================
+      // UNIT 4 MCQs (correctIndex: 3, 0, 1, 2, 3 -> A:1, B:1, C:1, D:2)
+      // =====================================================================
+      {
+        id: 'u4_q1',
+        unitNumber: 4,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Abhihitānvayavāda vs. Anvitābhidhānavāda',
+        sourceAnchor: 'Ślokavārttika; G. Jha (1909); Raja (1963); Dwivedi (1994)',
+        stem: 'How does **Kumārila Bhaṭṭa’s Bhāṭṭa Mīmāṃsā theory of sentence meaning (*Abhihitānvayavāda*)** differ cleanly from **Prabhākara’s (*Anvitābhidhānavāda*)**?',
+        options: [
+          'Kumārila holds sentences are completely indivisible *sphoṭa* wholes, whereas Prabhākara reduces sentences to *apoha*.',
+          'Prabhākara claims words first express isolated meanings and connect them later, whereas Kumārila denies words have any stable lexical meaning.',
+          'Both agree that words express exclusively negative exclusions (*anyāpoha*) before connecting.',
+          '**Kumārila (*Abhihitānvaya*)** holds that words first express their isolated positive meanings (*abhihita*) independently and then combine syntactically (*anvaya*) via *ākāṅkṣā, yogyatā, āsatti, tātparya*, whereas **Prabhākara (*Anvitābhidhāna*)** holds words express meaning only as already syntactically related.',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'This classic intra-Mīmāṃsā contrast is captured in the Sanskrit compounds themselves: **Abhihita-anvaya** (Kumārila: *expressed* first, *connected* second) vs. **Anvita-abhidhāna** (Prabhākara: *already-connected* when *expressed* via imperative action sentences).',
+        teachingTakeaway: '**Kumārila** = *Abhihitānvaya* (isolated first → linked second); **Prabhākara** = *Anvitābhidhāna* (linked when expressed).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Sphoṭa / Apoha Attribution Error',
+            whyTempting: 'Imports Unit 2 theories into Mīmāṃsā.',
+            refutation: 'Both Kumārila and Prabhākara are staunch Mīmāṃsā *varṇavādins* and anti-Buddhist realists who reject both *sphoṭa* and *apoha*.',
+          },
+          1: {
+            trapName: 'Bhāṭṭa–Prābhākara Inversion',
+            whyTempting: 'Swaps the two rival Mīmāṃsā camps.',
+            refutation: 'It is *Kumārila* (Bhāṭṭa) who defends isolated lexical meaning (*abhihita*) first, and *Prabhākara* who insists words mean only in syntactic connection (*anvita*).',
+          },
+          2: {
+            trapName: 'Nominalist Intrusion',
+            whyTempting: 'Confuses Mīmāṃsā *jāti* realism with Buddhist exclusion.',
+            refutation: 'Both Mīmāṃsā branches maintain positive *jāti/ākṛti* realism against Buddhist *apoha*.',
+          },
+        },
+      },
+      {
+        id: 'u4_q2',
+        unitNumber: 4,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Kumārila’s Positive Anubhava & Anyonyāśraya Objections',
+        sourceAnchor: 'Kumārila Bhaṭṭa, Ślokavārttika XVII (G. Jha 1909, pp. 295–328; Kataoka & Taber 2021)',
+        stem: 'In **Ślokavārttika Chapter XVII (*Apohavāda*)**, what is **Kumārila’s *anyonyāśraya* (mutual dependence / circularity) objection** against Dignāga’s claim that **`“cow”`** means **`“exclusion of non-cow”`**?',
+        options: [
+          'Every negation requires prior cognition of its counter-correlative (*pratiyogin*): to understand *“exclusion of non-cow”*, one must already know *“non-cow”*, yet *“non-cow”* presupposes positive knowledge of *“cow”*—creating a vicious circle unless positive *gotva* comes first.',
+          'Because Sanskrit grammar prohibits forming compound words beginning with the negative prefix *a-* (`a-go`).',
+          'Because *apoha* depends on *paśyantī* speech, which depends on *vaikharī* breath.',
+          'Because Mīmāṃsā holds that cows and horses share the exact same eternal *jāti*.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          '**G. Jha (1909, pp. 295–328)** and **Kataoka & Taber (2021, pp. 223–249)** highlight **anyonyāśraya** as Kumārila’s sharpest logical strike: *“cow”* = `¬(non-cow)`, while *“non-cow”* = `¬(cow)`. Neither can be grasped without the other unless positive *cow-ness* (*gotva / ākṛti*) is cognized positively first—backed by direct experience (**anubhava**)!',
+        teachingTakeaway: '**Anyonyāśraya:** `"cow"` needs `"non-cow"`, `"non-cow"` needs `"cow"`—escape requires positive *jāti* first!',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Grammatical Fabrication',
+            whyTempting: 'Invents a fake Pāṇinian rule.',
+            refutation: 'Sanskrit freely forms *nañ-tatpuruṣa* compounds like *a-brāhmaṇa* and *a-go*; Kumārila’s objection is purely logical-epistemological.',
+          },
+          2: {
+            trapName: 'Sphoṭa Cross-Wire',
+            whyTempting: 'Mixes Bhartṛhari’s levels of speech into *Ślokavārttika* XVII.',
+            refutation: 'Kumārila argues against Dignāga’s *apoha* here, not Bhartṛhari’s *paśyantī–vaikharī* hierarchy.',
+          },
+          3: {
+            trapName: 'Universal Collapse Absurdity',
+            whyTempting: 'Misstates Mīmāṃsā’s realist ontology.',
+            refutation: 'Mīmāṃsā insists *gotva* (cow-ness) and *aśvatva* (horse-ness) are strictly distinct positive universals.',
+          },
+        },
+      },
+      {
+        id: 'u4_q3',
+        unitNumber: 4,
+        tier: 'Advanced',
+        questionType: 'Conceptual',
+        topic: 'The "All Knowables" (Prameya) and "Blue Lotus" (Nīlotpala) Counterexamples',
+        sourceAnchor: 'Ślokavārttika XVII (G. Jha 1909, pp. 295–328; Kataoka & Taber 2021)',
+        stem: 'Why does **Kumārila (*Ślokavārttika* XVII)** target universal terms like **`“knowable”` (*prameya / jñeya*)** and **`“existent”` (*sat*)** as decisive counterexamples against **Apohavāda**?',
+        options: [
+          'Because Mīmāṃsā denies that existence or knowability can ever be spoken of in Sanskrit.',
+          'Because *apoha* requires excluding a non-empty complement (*vipakṣa*), yet outside *“all knowables”* (**prameya**) or *“everything”* (**sarva**) there is NOTHING real left to exclude—rendering such words completely meaningless under pure exclusion!',
+          'Because *prameya* denotes strictly a concrete cow rather than an abstract universal.',
+          'Because Dignāga claimed *“knowable”* is an example of *vyakti* rather than *ākṛti*.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          '**G. Jha (1909)** and **Kataoka & Taber (2021)** document Kumārila’s devastating universal-domain trap: if meaning consists exclusively in *anyāpoha* (`exclusion of what falls outside`), then all-inclusive terms like **jñeya / prameya** (*knowable*) or **sat** (*existent*) have **zero external complement (*vipakṣa = ∅*)**—meaning *apoha* makes them utterly empty!',
+        teachingTakeaway: 'For universal terms (**prameya / sarva**), **vipakṣa = ∅**—so *apoha* has nothing left to exclude!',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Ineffability Projection',
+            whyTempting: 'Projects Advaita or Buddhist ineffability onto Mīmāṃsā.',
+            refutation: 'Mīmāṃsā affirms words clearly and positively signify *sat* and *prameya*—that is precisely why *apoha’s* failure on them refutes *apoha*!',
+          },
+          2: {
+            trapName: 'Category Collapse',
+            whyTempting: 'Confuses universal scope with concrete particulars.',
+            refutation: '*Prameya* spans every knowable thing in the universe, leaving no non-knowable real complement.',
+          },
+          3: {
+            trapName: 'Dignāga Distortion',
+            whyTempting: 'Attaches Unit 1 labels arbitrarily to Dignāga.',
+            refutation: 'Dignāga never treats *prameya* as a *vyakti*; rather, universal terms pose an acute formal edge-case for *vipakṣa-asattva*.',
+          },
+        },
+      },
+      {
+        id: 'u4_q4',
+        unitNumber: 4,
+        tier: 'Advanced',
+        questionType: 'Formal-Logic',
+        topic: 'Ontological Dilemma for Apoha & Nīlotpala',
+        sourceAnchor: 'Ślokavārttika XVII (G. Jha 1909, pp. 295–328; Kataoka & Taber 2021)',
+        stem: 'In **Ślokavārttika XVII (`Apohavāda`)**, Kumārila traps the Buddhist over the ontological status of *apoha* (`“exclusion of non-cow”`) and the co-referential phrase **`“blue lotus”` (*nīlotpala*)**. Which dilemma best expresses his argument?',
+        options: [
+          'If *apoha* is a positive universal, it supports Dignāga; if it is an eternal *sphoṭa*, it supports Bhartṛhari.',
+          'If *nīlotpala* relies on *lakṣaṇā*, then *abhidhā* fails completely across all nouns.',
+          'Either *apoha* is **mere non-existence (*abhāva*)**—in which case pure nothingness has no diversity to distinguish *“cow”* from *“horse”* or let two absences co-qualify in *“blue lotus”*—OR *apoha* is a **positive shared property** differentiating classes, which concedes Mīmāṃsā’s positive **jāti**!',
+          'Because *“blue”* and *“lotus”* are co-species like *śiṃśapā* and *palāśa*, they automatically cancel each other out.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          '**Kataoka & Taber (2021, pp. 223–249)** and **G. Jha (1909, pp. 295–328)** spotlight Kumārila’s opening fork in *ŚV* XVII: **Horn 1 (`apoha = bare abhāva`)** makes all exclusions identical blank nothingness (unable to separate `"cow"` from `"horse"` or unify `"blue"` + `"lotus"` in one locus); **Horn 2 (`apoha = real positive basis`)** surrenders nominalism and reinstates positive *sāmānya / jāti*!',
+        teachingTakeaway: '**Kumārila’s Fork:** *Apoha* = **empty *abhāva*** (no diversity, no *nīlotpala* unity) OR **positive property** (concedes *jāti*)!',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Proponent Inversion',
+            whyTempting: 'Forgets who wins if *apoha* turns out to be a positive universal.',
+            refutation: 'If *apoha* becomes a positive shared universal, **Kumārila** wins and Dignāga loses!',
+          },
+          1: {
+            trapName: 'Lakṣaṇā Misdirection',
+            whyTempting: 'Imports Unit 1 secondary transfer unnecessarily.',
+            refutation: 'Kumārila argues *nīlotpala* requires positive real attributes (*nīlatva*, *utpalatva*) in a common substratum, not *lakṣaṇā*.',
+          },
+          3: {
+            trapName: 'Co-Species Confusion',
+            whyTempting: 'Applies *śiṃśapā–palāśa* incompatibility to compatible qualifiers.',
+            refutation: '*Blue* and *lotus* are compatible cross-cutting attributes, not mutually exclusive tree species!',
+          },
+        },
+      },
+      {
+        id: 'u4_q5',
+        unitNumber: 4,
+        tier: 'Expert',
+        questionType: 'Assertion-Reason',
+        topic: 'Mīmāṃsā Autpattika Semantics & Critique of Apoha',
+        sourceAnchor: 'Ślokavārttika XVII; G. Jha (1909), pp. 295–328; Kataoka & Taber (2021)',
+        stem: '**Assertion (`A`):** For **Kumārila Bhaṭṭa**, words must primarily signify positive real universals (**ākṛti / jāti**) grounded in an eternal, innate relation (**autpattika sambandha**), rather than negative exclusions (**apoha**).\n**Reason (`R`):** Only positive real universals can simultaneously satisfy direct positive linguistic cognition (**vidhi-anubhava**), escape **anyonyāśraya** (`“cow ↔ non-cow”` circularity), account for co-referential qualification (**nīlotpala**), and preserve the non-arbitrary authority of authorless (**apauruṣeya**) Vedic injunctions.',
+        options: [
+          'Both `A` and `R` are true, yet `R` is NOT the correct explanation of `A`.',
+          '`A` is true, yet `R` is false.',
+          '`A` is false, yet `R` is true.',
+          'Both `A` and `R` are true, and `R` is the correct explanation of `A`.',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Both **A** and **R** capture the full philosophical unity of **Kumārila’s *Ślokavārttika*** (**G. Jha 1909**; **Kataoka & Taber 2021**): Kumārila’s defense of positive *jāti/ākṛti* and *autpattika* word–meaning relation is driven both by semantic/phenomenological arguments (*anubhava*, *anyonyāśraya*, *nīlotpala*) and by Mīmāṃsā’s overarching commitment to eternal Vedic *dharma*-injunctions.',
+        teachingTakeaway: '**Kumārila’s Positive Realism** unites semantics (*anubhava, nīlotpala*) + logic (*no anyonyāśraya*) + Vedic *apauruṣeyatva*.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Disconnected Rationale Error',
+            whyTempting: 'Knows both clauses independently without seeing how `R` grounds `A`.',
+            refutation: 'Each factor in `R` (`anubhava`, avoiding circularity, *nīlotpala*, Vedic *apauruṣeyatva*) is Kumārila’s explicit reason for asserting `A`.',
+          },
+          1: {
+            trapName: 'Vedic Context Omission',
+            whyTempting: 'Thinks *Ślokavārttika* is purely secular linguistics unrelated to the Veda.',
+            refutation: 'Protecting authorless Vedic injunctions (*apauruṣeya*) is Mīmāṃsā’s core motivation for *autpattika* positive semantics.',
+          },
+          2: {
+            trapName: 'Nominalist Reversal',
+            whyTempting: 'Assumes Kumārila favored Buddhist nominalism.',
+            refutation: 'Kumārila is classical India’s foremost defender of positive *jāti/ākṛti* realism against Dignāga’s *apoha*.',
+          },
+        },
+      },
+    ],
+
+    matchingColumns: [
+      {
+        id: 'u1_m1',
+        unitNumber: 1,
+        tier: 'Basic',
+        title: 'Unit 1: Semantic Powers, Referent Theories & Śābdabodha Conditions',
+        instruction: 'Match each **Unit 1 concept** (`Column A`) to its exact **definition or classical diagnostic case** (`Column B`).',
+        columnAHeader: 'Semantic Concept',
+        columnBHeader: 'Exact Definition / Diagnostic Case',
+        pairs: [
+          {
+            id: 'u1_m1_p1',
+            left: 'Abhidhā (Śakti)',
+            right: 'Primary conventional significative power linking a word directly to its literal referent',
+            rationale: '**Raja (1963, pp. 1–15)** — rooted in *saṅketa* (Nyāya) or *autpattika* relation (Mīmāṃsā).',
+          },
+          {
+            id: 'u1_m1_p2',
+            left: 'Lakṣaṇā',
+            right: 'Secondary transfer triggered by mukhyārtha-bādha, e.g. “hamlet on the Ganges” → riverbank',
+            rationale: 'Requires blocked literal sense + relation + *rūḍhi/prayojana*.',
+          },
+          {
+            id: 'u1_m1_p3',
+            left: 'Jātiviśiṣṭa-vyakti',
+            right: 'Nyāyasūtra 2.2.68 synthesis uniting individual, configuration, and universal as primary referent',
+            rationale: '**V. N. Jha (1991)** — avoids *ānantya* of pure *vyakti* and unactionability of pure *jāti*.',
+          },
+          {
+            id: 'u1_m1_p4',
+            left: 'Yogyatā',
+            right: 'Semantic compatibility whose failure makes “He sprinkles with fire” unintelligible',
+            rationale: 'Tests absence of known incompatibility (*bādha-abhāva*), not factual truth.',
+          },
+          {
+            id: 'u1_m1_p5',
+            left: 'Tātparya',
+            right: 'Contextual purport disambiguating polysemous “Bring saindhava” as salt at lunch vs. horse in war',
+            rationale: 'Speaker’s intention (*vaktricchā*) in Nyāya; textual capacity in Mīmāṃsā.',
+          },
+        ],
+      },
+      {
+        id: 'u2_m1',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        title: 'Unit 2: Sphoṭavāda Architecture & Buddhist Apohavāda',
+        instruction: 'Match each **Unit 2 concept** (`Column A`) to its exact **philosophical characterization** (`Column B`).',
+        columnAHeader: 'Linguistic Concept',
+        columnBHeader: 'Core Philosophical Role',
+        pairs: [
+          {
+            id: 'u2_m1_p1',
+            left: 'Akhaṇḍa-vākya-sphoṭa',
+            right: 'Bhartṛhari’s indivisible, timeless sentence-symbol from which words are mere analytical abstractions',
+            rationale: '**Raja (1977, pp. 78–94)** & **Matilal (1990, pp. 77–105)** — overcomes evanescence of phonemes.',
+          },
+          {
+            id: 'u2_m1_p2',
+            left: 'Prākṛta-dhvani',
+            right: 'Invariant essential phonological pattern strictly required to manifest sphoṭa',
+            rationale: 'Contrasts cleanly with contingent speaker speed, pitch, and loudness (*vaikṛta-dhvani*).',
+          },
+          {
+            id: 'u2_m1_p3',
+            left: 'Paśyantī–Madhyamā–Vaikharī',
+            right: 'Descending stages of speech from non-sequential intuition through silent thought to audible utterance',
+            rationale: 'Embeds *Vākyapadīya* linguistics inside *Śabdādvaita* cognition.',
+          },
+          {
+            id: 'u2_m1_p4',
+            left: 'Anyāpoha (Atadvyāvṛtti)',
+            right: 'Nominalist doctrine that general words signify solely by excluding complement classes (non-X)',
+            rationale: 'Replaces eternal realist *jāti* across *svalakṣaṇas*.',
+          },
+          {
+            id: 'u2_m1_p5',
+            left: 'Paryudāsa vs. Prasajya',
+            right: 'Implicative term negation versus pure propositional negation analyzing Buddhist double negation',
+            rationale: '**H. G. Herzberger (1975)** & **Matilal (1990)** — prevents collapse into realist `¬¬P ≡ P`.',
+          },
+        ],
+      },
+      {
+        id: 'u3_m1',
+        unitNumber: 3,
+        tier: 'Advanced',
+        title: 'Unit 3: Dignāga’s Pramāṇasamuccaya V (Anyāpohapariccheda)',
+        instruction: 'Match each **Unit 3 Dignāga concept** (`Column A`) to its exact **argument or role** (`Column B`).',
+        columnAHeader: 'Dignāga Concept',
+        columnBHeader: 'Exact Thesis in PS V',
+        pairs: [
+          {
+            id: 'u3_m1_p1',
+            left: 'Śabda as Anumāna (PS V.1)',
+            right: 'Reduces verbal cognition to inference governed by trairūpya and vyatireka exclusion',
+            rationale: '**Hayes (1988, pp. 252–308)** & **Pind** — preserves strictly two *pramāṇas*.',
+          },
+          {
+            id: 'u3_m1_p2',
+            left: 'Ānantya & Vyabhicāra',
+            right: 'Twin defects proving general words cannot denote infinitely many unique svalakṣaṇas directly',
+            rationale: 'Makes convention-learning impossible without general exclusion.',
+          },
+          {
+            id: 'u3_m1_p3',
+            left: 'Nīlotpala (Sāmānādhikaraṇya)',
+            right: 'Co-reference explained without real universals as intersecting exclusions (¬non-blue ∩ ¬non-lotus)',
+            rationale: 'Eliminates Nyāya’s *samavāya* between distinct quality/substance universals.',
+          },
+          {
+            id: 'u3_m1_p4',
+            left: 'Śiṃśapā vs. Vṛkṣa (Tree)',
+            right: 'Species entails genus via non-exclusion, whereas genus yields doubt (saṃśaya) regarding species',
+            rationale: 'Core asymmetric exclusion rule of *PS* V.25–35.',
+          },
+          {
+            id: 'u3_m1_p5',
+            left: 'Vṛtti-vikalpa (Kārtsnya–Ekadeśa)',
+            right: 'Dilemma showing eternal jāti can reside in particulars neither wholly nor partially',
+            rationale: 'Paired with *samavāya* regress (*anavasthā*) and *bhedābheda* contradiction.',
+          },
+        ],
+      },
+      {
+        id: 'u4_m1',
+        unitNumber: 4,
+        tier: 'Advanced',
+        title: 'Unit 4: Kumārila Bhaṭṭa’s Ślokavārttika XVII (Apohavāda)',
+        instruction: 'Match each **Unit 4 Mīmāṃsā doctrine or critique** (`Column A`) to its exact **philosophical target** (`Column B`).',
+        columnAHeader: 'Mīmāṃsā Thesis / Critique',
+        columnBHeader: 'Philosophical Content',
+        pairs: [
+          {
+            id: 'u4_m1_p1',
+            left: 'Autpattika Sambandha',
+            right: 'Innate, eternal relation between word and positive ākṛti/jāti grounding authorless Vedic authority',
+            rationale: 'Opposes arbitrary human convention and Buddhist nominalism.',
+          },
+          {
+            id: 'u4_m1_p2',
+            left: 'Abhihitānvayavāda (Kumārila)',
+            right: 'Words first express isolated positive meanings independently, then connect via ākāṅkṣā–yogyatā–āsatti–tātparya',
+            rationale: 'Contrasts directly with Prābhākara *anvitābhidhānavāda*.',
+          },
+          {
+            id: 'u4_m1_p3',
+            left: 'Vidhi-Anubhava Objection',
+            right: 'Direct linguistic experience of “cow” is unmistakably positive, never a negative list of non-cows',
+            rationale: '**G. Jha (1909, pp. 295–328)** & **Kataoka & Taber (2021)**.',
+          },
+          {
+            id: 'u4_m1_p4',
+            left: 'Anyonyāśraya (Circularity)',
+            right: 'Defining “cow” via “non-cow” and “non-cow” via “cow” leaves both concepts ungrounded',
+            rationale: 'Every negation demands prior knowledge of its positive counter-correlative (*pratiyogin*).',
+          },
+          {
+            id: 'u4_m1_p5',
+            left: 'Prameya / Sarva Trap',
+            right: 'Universal-scope terms (“all knowables”) leave zero external complement (vipakṣa = ∅) to exclude',
+            rationale: 'Shows *apoha* collapses into vacuity at the highest ontological concepts.',
+          },
+        ],
+      },
+    ],
+
+    writtenQAs: [
+      {
+        id: 'u1_w1',
+        unitNumber: 1,
+        tier: 'Basic',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Explain the **vyakti–ākṛti–jāti debate** in *Nyāyasūtra* 2.2.58–68 and show how Nyāya synthesizes all three into **jātiviśiṣṭa-vyakti** (**V. N. Jha 1991**).',
+        keyTermsToInclude: [
+          'Vyaktivāda (ānantya & vyabhicāra)',
+          'Ākṛtivāda (bodily configuration vs. clay cow)',
+          'Jātivāda (action-predication failure)',
+          'Jātiviśiṣṭa-vyakti (Nyāyasūtra 2.2.68)',
+        ],
+        answerOutline: [
+          'State the core question: what is the primary referent (*padārtha*) of a general noun like `“cow”`?',
+          'Briefly eliminate the three one-sided views (`vyakti` → *ānantya/vyabhicāra*; `ākṛti` → clay toy cows; `jāti` → cannot be tied or milked).',
+          'State Gautama’s synthesis (*NS* 2.2.68): all three form the referent as **jātiviśiṣṭa-vyakti**, with context highlighting one element.',
+        ],
+        modelAnswer:
+          'In *Nyāyasūtra* 2.2.58–68, as reconstructed by **V. N. Jha (1991, pp. 589–598)** and **K. Kunjunni Raja (1963)**, Indian philosophers debate the primary referent (*padārtha*) denoted by a common noun like `“cow”` (*gauḥ*).\n\n1. **Pure *Vyaktivāda* (Particularism):** If `“cow”` denoted only one concrete individual, learning a word would demand infinitely many separate conventions (**ānantya**) and fail whenever applied to an unperceived cow (**vyabhicāra**).\n2. **Pure *Ākṛtivāda* (Configuration):** If it denoted merely visible bodily shape (*avayava-saṃsthāna*), a clay figurine shaped like a cow would falsely qualify, while a hornless cow might fail.\n3. **Pure *Jātivāda* (Universalism):** If it denoted solely an eternal universal (*gotva*), injunctions like *“Bring the cow”* or *“Milk the cow”* would be unintelligible since abstract universals cannot walk or be milked.\n\n**Gautama’s Synthesis (*NS* 2.2.68):** Rejecting exclusivity, Nyāya holds that a word signifies **vyakti, ākṛti, and jāti** unified as **jātiviśiṣṭa-vyakti**—the concrete individual qualified by its class-universal and recognizable configuration, with pragmatic context foregrounding whichever factor the sentence requires.',
+        examinerNote:
+          'Verify exact elimination reasons (`ānantya/vyabhicāra`, clay-cow counterexample, action-verb failure) and clear statement of **jātiviśiṣṭa-vyakti**.',
+        sourceAnchor: 'V. N. Jha (1991), pp. 589–598; Nyāyasūtra 2.2.58–68',
+      },
+      {
+        id: 'u1_w2',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        length: 'Medium',
+        marksLabel: '10 Marks · 400–600w',
+        question:
+          'Distinguish **abhidhā (*śakti*)**, **lakṣaṇā**, and **vyañjanā**, and examine how **ākāṅkṣā, yogyatā, āsatti, and tātparya** jointly make sentential cognition (**śābdabodha**) possible (**Raja 1963**; **Jha 1991**).',
+        keyTermsToInclude: [
+          'Abhidhā / Śakti (saṅketa vs. autpattika)',
+          'Lakṣaṇā (mukhyārtha-bādha, sambandha, rūḍhi/prayojana)',
+          'Vyañjanā (suggestive resonance beyond literal blockage)',
+          'Ākāṅkṣā, Yogyatā, Āsatti, Tātparya (Nyāya vs. Mīmāṃsā)',
+        ],
+        answerOutline: [
+          'Contrast the three word-powers (**śabda-vṛttis**) using `“gaṅgāyāṃ ghoṣaḥ”` (*abhidhā* → river; *lakṣaṇā* → bank; *vyañjanā* → coolness/sanctity).',
+          'Note Nyāya–Mīmāṃsā disputes over whether *śakti* is conventional (*saṅketa*) or eternal (*autpattika*), and whether *vyañjanā* reduces to *anumāna* or *tātparya*.',
+          'Explain all four conditions of **śābdabodha** with diagnostic counterexamples (`“cow horse man”`, `“vahninā siñcati”`, delayed words, `“Bring saindhava”`).',
+        ],
+        modelAnswer:
+          'Classical Indian semantics (**K. Kunjunni Raja 1963, pp. 1–15**; **V. N. Jha 1991**) operates across two distinct levels: how single words signify (*śabda-vṛttis*) and how words unite into sentence cognition (**śābdabodha**).\n\n**1. The Three Word-Functions:**\n- **Abhidhā (*Śakti*):** The primary significative power directly linking a word to its literal referent. Nyāya roots *śakti* in divine/human convention (*īśvarasaṅketa* / *ādhunika saṅketa*), whereas Mīmāṃsā holds the word–meaning relation (*autpattika sambandha*) to be eternal.\n- **Lakṣaṇā (Secondary Indication):** Activated strictly when primary meaning faces incompatibility (**mukhyārtha-bādha**), provided there is a known relation (*sambandha*) and either usage (*rūḍhi*) or expressive purpose (*prayojana*). In `“gaṅgāyāṃ ghoṣaḥ”` (*“hamlet on the Ganges”*), huts cannot sit on water, so *lakṣaṇā* transfers meaning to the contiguous *riverbank*.\n- **Vyañjanā (Suggestion):** Conveys further evocative resonance—such as the *coolness and holiness* of the Ganges hamlet—even when literal sense is unblocked. While rhetoricians uphold *vyañjanā* as irreducible, Nyāya and Mīmāṃsā often subsume it under *anumāna* or *tātparya*.\n\n**2. Four Conditions of *Śābdabodha*:**\nMere strings of meaningful words (`“cow horse man”`) fail to yield sentence cognition without:\n- **Ākāṅkṣā (Syntactic Expectancy):** Grammatical mutual need between verb, agent, and object (*kārakas*).\n- **Yogyatā (Semantic Fitness):** Absence of known incompatibility (*bādha-abhāva*). `“He sprinkles with fire”` (*vahninā siñcati*) satisfies grammar yet fails *yogyatā*; crucially, *yogyatā* tests conceivable coherence, not empirical truth.\n- **Āsatti / Sannidhi (Contiguity):** Uninterrupted temporal/spatial proximity of uttered words.\n- **Tātparya (Contextual Purport):** Essential to disambiguate polysemous terms (`“Bring saindhava”` = salt at lunch, horse in battle). Nyāya defines *tātparya* via speaker intention (**vaktricchā**), whereas Mīmāṃsā—defending authorless (*apauruṣeya*) Vedas—defines it as objective textual capacity.\n\nTogether, word-powers supply semantic building blocks while the four sentential conditions synthesize them into unified relational cognition.',
+        examinerNote:
+          'Look for crisp differentiation of **lakṣaṇā** (*needs mukhyārtha-bādha*) from **vyañjanā**, plus accurate Nyāya vs. Mīmāṃsā nuance on *śakti* and *tātparya*.',
+        sourceAnchor: 'K. Kunjunni Raja (1963), pp. 1–15; V. N. Jha (1991), pp. 589–598',
+      },
+      {
+        id: 'u2_w1',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Explain **Bhartṛhari’s distinction between *sphoṭa*, *prākṛta-dhvani*, and *vaikṛta-dhvani***, and state why he defends **akhaṇḍa-vākya-sphoṭa** against *varṇavāda* (**Raja 1977**; **Matilal 1990**).',
+        keyTermsToInclude: [
+          'Evanescence of sequential phonemes (varṇas)',
+          'Sphoṭa (partless, timeless semantic bearer)',
+          'Prākṛta-dhvani vs. Vaikṛta-dhvani',
+          'Akhaṇḍa-vākya-sphoṭa & Apoddhāra',
+        ],
+        answerOutline: [
+          'State the temporal paradox against *varṇavāda*: spoken letters perish one by one and never co-exist to generate unified meaning.',
+          'Define **sphoṭa** as the indivisible symbol revealed progressively by sound (*dhvani*), separating essential **prākṛta-dhvani** from contingent **vaikṛta-dhvani** (speed, pitch, volume).',
+          'Conclude with **akhaṇḍa-vākya-sphoṭa**: the undivided sentence is primary; isolated words (*apoddhāra*) are analytical abstractions.',
+        ],
+        modelAnswer:
+          'In the *Vākyapadīya* (**Raja 1977, pp. 78–94**; **Matilal 1990, pp. 77–105**), **Bhartṛhari** refutes **varṇavāda** (the claim that fleeting letters convey meaning) through a temporal paradox: spoken phonemes (*varṇas*) are produced sequentially and vanish immediately, so no two letters ever co-exist to form a unified whole—nor can memory-traces (*saṃskāras*) of meaningless parts produce a holistic gestalt.\n\nTherefore, the true linguistic bearer is **sphoṭa** (*“that which bursts forth meaning”*)—a timeless, partless entity progressively manifested by audible **dhvani** sounds. Bhartṛhari separates two layers of sound: **prākṛta-dhvani** (the invariant phonological pattern strictly essential to manifest the *sphoṭa*) and **vaikṛta-dhvani** (secondary speaker variations in pitch, speed, and loudness that do not divide or alter *sphoṭa*).\n\nUltimately, Bhartṛhari champions **akhaṇḍa-vākya-sphoṭa** (the indivisible sentence-*sphoṭa*): human communication grasps unified sentence-thoughts directly, while stems, suffixes, and isolated words are merely post-hoc grammatical abstractions (**apoddhāra**).',
+        examinerNote:
+          'Check exact contrast between **prākṛta-dhvani** (invariant pattern) and **vaikṛta-dhvani** (contingent delivery), and clear grasp of **apoddhāra**.',
+        sourceAnchor: 'K. Kunjunni Raja (1977), pp. 78–94; B. K. Matilal (1990), pp. 77–105',
+      },
+      {
+        id: 'u2_w2',
+        unitNumber: 2,
+        tier: 'Expert',
+        length: 'Long',
+        marksLabel: '20 Marks · 900–1200w',
+        question:
+          'Critically compare **Bhartṛhari’s *Sphoṭavāda*** and **Buddhist *Apohavāda*** as rival answers to the problem of linguistic unity, conceptual thought, and universals (**Raja 1977**; **Matilal 1990**; **Herzberger 1975**).',
+        keyTermsToInclude: [
+          'Śabdabrahman & Paśyantī–Madhyamā–Vaikharī',
+          'Śabdānugata cognition vs. Svalakṣaṇa perception',
+          'Akhaṇḍa-vākya-sphoṭa vs. Varṇavāda',
+          'Anyāpoha (Paryudāsa vs. Prasajya)',
+          'Dignāga–Dharmakīrti–Ratnakīrti evolution',
+        ],
+        answerOutline: [
+          '**Introduction**: Frame Unit 2’s fundamental divide—**Grammarian Linguistic Holism (*Sphoṭavāda*)** versus **Buddhist Epistemological Nominalism (*Apohavāda*)**.',
+          '**Part 1 — Bhartṛhari’s *Sphoṭavāda***: Temporal unity argument against *varṇavāda*, *prākṛta/vaikṛta dhvani*, *paśyantī–madhyamā–vaikharī*, *akhaṇḍa-vākya-sphoṭa*, and the thesis that all determinate cognition is **śabdānugata** (*Matilal 1990*).',
+          '**Part 2 — Buddhist *Apohavāda***: *Svalakṣaṇa* ontology rejecting *jāti*, meaning as exclusion of non-X (*atadvyāvṛtti*), **paryudāsa vs. prasajya** double-negation logic (*Herzberger 1975*), and post-Dignāga shifts (*Dharmakīrti’s ekārthakriyā + vikalpa*, *Ratnakīrti’s positive-cum-exclusion synthesis*).',
+          '**Part 3 — Dialectical Comparison**: Compare their views on **(a) Ontology** (*Śabdabrahman* monism vs. momentary *svalakṣaṇa* pluralism), **(b) Thought & Language** (*non-dual śabdānugata* vs. *kalpanā* separation from *pratyakṣa*), and **(c) Sentence Unity** (*akhaṇḍa-sphoṭa* vs. *intersecting exclusions*).',
+          '**Conclusion**: Show how **Bhartṛhari’s** insight into *vikalpa*’s linguistic character paradoxically shaped **Dignāga’s** sharp boundary between bare perception and conceptual language.',
+        ],
+        modelAnswer:
+          '**1. Introduction: Two Polar Responses to the Mystery of Meaning**\nClassical Indian philosophy of language reaches a philosophical watershed in Unit 2 (**Raja 1977, pp. 78–94**; **Matilal 1990, pp. 77–105**). Faced with the puzzle of how transient acoustic sounds convey stable, shareable concepts across diverse particulars, **Bhartṛhari’s *Sphoṭavāda*** and **Buddhist *Apohavāda*** advance diametrically opposed metaphysical visions—yet share a surprising historical affinity in recognizing the constructive role of linguistic conceptualization (**vikalpa**).\n\n**2. Bhartṛhari’s *Sphoṭavāda*: Holism and *Śabdabrahman***\nIn the *Vākyapadīya*, **Bhartṛhari** confronts **varṇavāda** (held by Nyāya and Mīmāṃsā) with a sharp temporal dilemma: since spoken phonemes perish sequentially, they cannot co-exist to build a unified meaning, and memory-traces (*saṃskāras*) of isolated letters remain merely additive. Hence, the true expressive bearer is **sphoṭa**—an indivisible, timeless linguistic reality manifested step by step through **prākṛta-dhvani** (essential phonological patterns), while contingent pitch, speed, and accent belong solely to **vaikṛta-dhvani**.\n\nCrucially, Bhartṛhari’s linguistic holism culminates in **akhaṇḍa-vākya-sphoṭa**: the entire undivided sentence is the primary semantic unit, whereas stems, roots, and isolated words are merely analytical fictions (**apoddhāra**) invented by grammarians. Metaphysically, this linguistics rests on **Śabdādvaita** (*Śabdabrahman*): speech descends through **paśyantī** (non-sequential intuitive flash where word and object fuse), **madhyamā** (silent mental speech with latent sequence), and **vaikharī** (physical breath-speech). Thus Bhartṛhari declares that *no determinate human cognition occurs free of language* (*śabdānugata*).\n\n**3. Buddhist *Apohavāda*: Nominalism and Exclusion (*Anyāpoha*)**\nWhereas Bhartṛhari elevates *śabda* to ultimate reality, Buddhist epistemologists (**Dignāga, Dharmakīrti, Śāntarakṣita, Ratnakīrti**) embrace a radical nominalist ontology of momentary, unique particulars (**svalakṣaṇas**). Rejecting eternal Platonic universals (*jāti*) as incoherent fictions, Buddhism must explain how general terms (`“cow”`) apply uniformly across distinct beasts. **Apohavāda** answers: words signify NOT by grasping a positive shared essence, but by **excluding everything that is non-X (*atadvyāvṛtti*)**.\n\nAs **H. G. Herzberger (1975)** and **Matilal (1990)** clarify, Buddhist exclusion is NOT trivial classical double-negation elimination (`¬¬Cow ≡ Cow` returning to realist *gotva*). Rather, it distinguishes **prasajya-pratiṣedha** (pure propositional denial) from **paryudāsa-pratiṣedha** (implicative term negation, `“non-cow”`), using conceptual contrast to coordinate practical action (*arthakriyā*). Under fierce realist attack (especially Kumārila’s positive-*anubhava* and circularity charges), *apohavāda* evolved across three stages: Dignāga’s strongly negative exclusion, Dharmakīrti’s grounding of mental images (*vikalpa / ākāra*) in common causal effects (*ekārthakriyā*), and Śāntarakṣita–Ratnakīrti’s synthesis of a positive mental construct qualified by exclusion of others.\n\n**4. Comparative Evaluation Across Three Axes**\n- **Ontology of Universals and Meaning:** Bhartṛhari affirms holistic linguistic reality (**Śabdabrahman** and **sphoṭa**), treating words as real manifestations of a unified cosmos; Buddhism reduces universals and *sphoṭa* alike to mental constructions (*kalpanā*) projected over momentary *svalakṣaṇas*.\n- **Perception vs. Language:** For Bhartṛhari, language penetrates all determinate awareness (*śabdānugata*); Dignāga agrees that *all conceptual thought* is linguistic (*kalpanā = abhilāpa-saṃsarga-yogya*), yet preserves a strict realm of non-linguistic, ineffable **pratyakṣa** touching raw *svalakṣaṇas*—using Bhartṛhari’s own thesis ironically to sever *śabda* from ultimate reality!\n- **Sentential Unity:** Bhartṛhari achieves sentential unity *top-down* (**akhaṇḍa-vākya-sphoṭa**); Dignāga achieves it *bottom-up* through intersecting negative exclusions (*nīlotpala* = `¬non-blue ∩ ¬non-lotus`).\n\n**5. Conclusion**\n**Sphoṭavāda** excels at explaining the instantaneous gestalt phenomenology of sentence understanding and the inseparability of thought and grammar, though realists critique *sphoṭa* as ontologically extravagant. **Apohavāda** achieves formidable ontological parsimony without Platonic universals, yet struggles with positive cognition and co-referential syntax—setting the stage directly for the titanic clash between Dignāga (Unit 3) and Kumārila Bhaṭṭa (Unit 4).',
+        examinerNote:
+          'High-scoring 20-mark essays integrate **Raja (1977)**, **Matilal (1990)**, and **Herzberger (1975)** with precise Sanskrit terminology (*prākṛta/vaikṛta*, *paryudāsa/prasajya*, *svalakṣaṇa*, *apoddhāra*) and balanced comparative evaluation.',
+        sourceAnchor: 'K. Kunjunni Raja (1977), pp. 78–94; B. K. Matilal (1990), pp. 77–105; H. G. Herzberger (1975)',
+      },
+      {
+        id: 'u3_w1',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'How does **Dignāga (*Pramāṇasamuccaya* V.1)** reduce **śabda** (verbal testimony / words) to **anumāna** (inference), and what role does **trairūpya** play in linguistic signification (**Hayes 1988**; **Pind**)?',
+        keyTermsToInclude: [
+          'Na pramāṇāntaraṃ śābdam anumānāt (PS V.1)',
+          'Svalakṣaṇa (pratyakṣa) vs. Sāmānyalakṣaṇa (anumāna)',
+          'Trairūpya & Vyatireka (vipakṣa-asattva)',
+          'Vivakṣā vs. Svārtha (speaker intention vs. word-scope)',
+        ],
+        answerOutline: [
+          'Cite *PS* V.1: Dignāga recognizes strictly two *pramāṇas* (*pratyakṣa* and *anumāna*), classifying *śabda* under *anumāna*.',
+          'Explain why words cannot denote *svalakṣaṇas* (**ānantya, vyabhicāra**) nor real *jāti*, leaving conceptual *sāmānyalakṣaṇa* grasped via **anyāpoha**.',
+          'Show how **trairūpya**—especially **vyatireka** (absence from dissimilar *vipakṣas*)—governs words identically to logical signs (*liṅga*).',
+        ],
+        modelAnswer:
+          'At the opening of **Pramāṇasamuccaya Chapter V (*Anyāpohapariccheda*, *PS* V.1)** (**Hayes 1988, pp. 252–308**; **Pind**), **Dignāga** declares: *“Verbal cognition (*śābda*) is not a distinct *pramāṇa* separate from inference (*anumāna*).”* Within Dignāga’s dual-*pramāṇa* framework, perception (*pratyakṣa*) grasps solely ineffable unique particulars (*svalakṣaṇas*), whereas inference (*anumāna*) grasps conceptual generalities (*sāmānyalakṣaṇas*).\n\nSince general words cannot denote infinite particulars directly (**ānantya** and **vyabhicāra**) and real universals (*jāti*) are contradictory, a word operates like an inferential sign (**liṅga**) in two respects: it allows listeners to infer the speaker’s communicative intention (*vivakṣā*), and its own semantic object (*svārtha*) is determined via **trairūpya**. Crucially, just as a valid *hetu* must be absent from all dissimilar cases (**vipakṣa-asattva / vyatireka**), a word fixes meaning by uniformly **excluding non-referents (*anyāpoha*)**, because observing infinitely many positive similar cases (*sapakṣas*) is impossible.',
+        examinerNote:
+          'Verify exact *PS* V.1 thesis (`śabda = anumāna`), *ānantya/vyabhicāra*, and decisive role of **vyatireka** inside **trairūpya**.',
+        sourceAnchor: 'Dignāga, Pramāṇasamuccaya V.1; R. P. Hayes (1988), pp. 252–308; O. H. Pind',
+      },
+      {
+        id: 'u3_w2',
+        unitNumber: 3,
+        tier: 'Advanced',
+        length: 'Medium',
+        marksLabel: '10 Marks · 400–600w',
+        question:
+          'Reconstruct **Dignāga’s (*PS* V)** account of **word-to-word relations (*sāmānādhikaraṇya* and *viśeṣaṇa–viśeṣya*) without real universals**, and summarize his core arguments against Nyāya–Mīmāṃsā **jāti** (**Hayes 1988**; **Pind**).',
+        keyTermsToInclude: [
+          'Nīlotpala (intersecting exclusions ¬non-blue ∩ ¬non-lotus)',
+          'Taxonomic exclusions (śiṃśapā → tree vs. saṃśaya & bādhā)',
+          'Vṛtti-vikalpa (kārtsnya vs. ekadeśa)',
+          'Samavāya regress (anavasthā) & Bhedābheda paradox',
+        ],
+        answerOutline: [
+          'Explain the nominalist challenge of **`nīlotpala` ("blue lotus")** (*sāmānādhikaraṇya* and *viśeṣaṇa–viśeṣya*) and Dignāga’s solution via intersecting exclusions that mutually remove doubt (*bhedaka*).',
+          'Summarize Dignāga’s *PS* V.25–35 rules for *sat → dravya → pṛthivī → vṛkṣa → śiṃśapā* (species entails genus; genus yields *saṃśaya*; co-species exclude via *bādhā*).',
+          'Reconstruct Dignāga’s battery against realist *jāti*: **vṛtti-vikalpa** (*wholly vs. partially*), birth/destruction paradox, **samavāya** *anavasthā*, and **bhedābheda** contradiction.',
+        ],
+        modelAnswer:
+          'A decisive test for **Dignāga’s *Anyāpohapariccheda* (*PS* V)** (**Hayes 1988, pp. 252–308**; **Pind**) is explaining how multiple words combine meaningfully—especially co-referential qualification (**sāmānādhikaraṇya** and **viśeṣaṇa–viśeṣya**) like **`“nīlotpala”` (`“blue lotus”`)**—after abolishing real universals.\n\n**1. Word Relations Without Universals:** Dignāga turns the realist’s own assumption against them: if `“blue”` directly denoted a positive quality-universal (*nīlatva*) and `“lotus”` denoted a substance-universal (*utpalatva*), the two terms could never be co-referential (*blue-ness ≠ lotus-ness*) without inventing a third metaphysical glue (*samavāya*). Under *apoha*, `“blue”` merely excludes *non-blue* items and `“lotus”` excludes *non-lotus* items. In apposition, they function as **mutually narrowing qualifiers (*bhedaka*)**: `“lotus”` removes ambiguity over blue sapphires, while `“blue”` removes ambiguity over red lotuses—converging compatibly on the unexcluded domain (`¬non-blue ∩ ¬non-lotus`). Similarly, across taxonomic hierarchies (`sat → dravya → vṛkṣa → śiṃśapā`), a narrower species (`śiṃśapā`) entails its genus (`tree`) via non-exclusion, a wider genus leaves **doubt (*saṃśaya*)** about specific species, and co-ordinate species (`śiṃśapā` vs. `palāśa`) mutually exclude (**bādhā**).\n\n**2. Demolition of Realist *Jāti*:** Dignāga justifies this nominalism by exposing fatal flaws in Nyāya–Vaiśeṣika and Mīmāṃsā *jāti*:\n- **Vṛtti-vikalpa:** An indivisible universal can reside in separated cows neither *wholly* (*kārtsnyena*, violating unity across space) nor *partially* (*ekadeśena*, destroying partlessness and eternity).\n- **Origin/Destruction Paradox:** When a calf is born, *gotva* cannot move from another cow (`immobile`), arise anew (`non-eternal`), or pre-exist in empty space.\n- **Samavāya Regress (*Anavasthā*):** Positing *samavāya* to bind *jāti* to particulars forces endless further links.\n- **Bhedābheda Contradiction:** Claiming *jāti* is simultaneously identical with and different from particulars violates non-contradiction. Thus *anyāpoha* remains the sole logically coherent semantics.',
+        examinerNote:
+          'Ensure balanced treatment of *both* **positive word-relation mechanics** (*nīlotpala* + *śiṃśapā/tree*) and **negative critique of *jāti*** (*vṛtti-vikalpa*, *samavāya*, *bhedābheda*).',
+        sourceAnchor: 'Dignāga, PS V; R. P. Hayes (1988), pp. 252–308; O. H. Pind',
+      },
+      {
+        id: 'u4_w1',
+        unitNumber: 4,
+        tier: 'Intermediate',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Explain **Kumārila Bhaṭṭa’s *abhihitānvayavāda*** and his defense of **positive *ākṛti / jāti*** against **Prabhākara’s *anvitābhidhānavāda*** (**G. Jha 1909**; **Dwivedi 1994**).',
+        keyTermsToInclude: [
+          'Autpattika sambandha & positive ākṛti/jāti',
+          'Abhihitānvayavāda (Kumārila / Bhāṭṭa)',
+          'Anvitābhidhānavāda (Prabhākara)',
+          'Ākāṅkṣā, Yogyatā, Āsatti, Tātparya',
+        ],
+        answerOutline: [
+          'State Mīmāṃsā’s premise: eternal *varṇas* have an innate (*autpattika*) relation to positive *ākṛti/jāti* to safeguard *apauruṣeya* Vedic authority.',
+          'Contrast **Kumārila’s *abhihitānvayavāda*** (words first denote isolated meanings *abhihita*; syntax connects them *anvaya* afterward) with **Prabhākara’s *anvitābhidhānavāda*** (words denote meanings only as already connected in action-sentences).',
+          'Note Kumārila’s compositional advantage (reusable stable word-meanings across sentences).',
+        ],
+        modelAnswer:
+          'To defend the eternal, authorless (*apauruṣeya*) authority of the Vedas (**G. Jha 1909**; **Dwivedi 1994**), **Pūrva Mīmāṃsā** holds that words possess an innate, beginningless (**autpattika**) relation to positive universals (**ākṛti / jāti**), with individual particulars (*vyakti*) grasped via implication (*ākṣepa*) or *lakṣaṇā*. Yet Mīmāṃsakas divide over how words build a sentence.\n\n**Kumārila Bhaṭṭa’s *Abhihitānvayavāda*** maintains a two-stage compositional model: first, each word independently denotes its own isolated positive universal (*abhihita*); second, those expressed word-meanings enter syntactic connection (**anvaya**) via *ākāṅkṣā, yogyatā, āsatti*, and *tātparya* (often via sentential *lakṣaṇā* of the word-meanings). By contrast, **Prabhākara’s *Anvitābhidhānavāda*** insists that because children learn language from whole imperative sentences (*“Bring the cow”*), words never express isolated meanings—they directly signify meanings *only as already syntactically related* (*anvita*).\n\nKumārila critiques Prabhākara for making every single word carry the burden of the entire sentence and threatening circularity, whereas *abhihitānvayavāda* cleanly explains why a stable word like `“cow”` keeps identical lexical meaning across endlessly varied sentences.',
+        examinerNote:
+          'Verify exact contrast between **Abhihitānvaya** (`expressed first → connected second`) and **Anvitābhidhāna** (`connected when expressed`).',
+        sourceAnchor: 'Kumārila Bhaṭṭa, Ślokavārttika; G. Jha (1909), pp. 295–328; R. C. Dwivedi (1994)',
+      },
+      {
+        id: 'u4_w2',
+        unitNumber: 4,
+        tier: 'Expert',
+        length: 'Long',
+        marksLabel: '20 Marks · 900–1200w',
+        question:
+          'Critically examine **Kumārila Bhaṭṭa’s systematic refutation of Buddhist *Apohavāda* in *Ślokavārttika* Chapter XVII** (**G. Jha 1909, pp. 295–328**; **Kataoka & Taber 2021**), and evaluate how later Buddhist epistemologists respond to his strongest objections.',
+        keyTermsToInclude: [
+          'Ślokavārttika XVII (Apohavāda)',
+          'Positive Anubhava (vidhi-pratīti) & Abhāva indistinguishability',
+          'Anyonyāśraya (cow ↔ non-cow circularity)',
+          'Nīlotpala (collapse of sāmānādhikaraṇya)',
+          'Prameya / Sarva (vipakṣa = ∅) & Verbs/Negatives',
+          'Śāntarakṣita–Ratnakīrti defense (ākāra / ekārthakriyā)',
+        ],
+        answerOutline: [
+          '**Introduction**: Situate *Ślokavārttika* XVII as Mīmāṃsā’s decisive defense of positive *jāti/ākṛti* realism against Dignāga’s *Pramāṇasamuccaya* V.',
+          '**Part 1 — The Ontological Fork (*Abhāva* vs. Positive Property)**: Show why treating *apoha* as bare *abhāva* eliminates diversity (`“cow”` vs. `“horse”`), while treating it as a positive property concedes *jāti* (*Kataoka & Taber 2021*).',
+          '**Part 2 — Phenomenology & Circularity**: Reconstruct Kumārila’s **vidhi-anubhava** argument and his flagship **anyonyāśraya** (`“cow ↔ non-cow”` dependence on *pratiyogin*).',
+          '**Part 3 — Grammar & Edge-Case Counterexamples**: Detail the collapse of **`nīlotpala`** (`sāmānādhikaraṇya` requires positive ground), **`prameya / sarva`** (`vipakṣa = ∅`), and verbs/particles/negatives (`“not-cow”`).',
+          '**Part 4 — Buddhist Counter-Moves & Critical Appraisal**: Evaluate **Dharmakīrti, Śāntarakṣita, and Ratnakīrti’s** reply (*ākāra* / common *arthakriyā* + *alīka* exclusion for *prameya*), weighing whether Buddhist concession of a positive mental image salvages nominalism or covertly yields to Kumārila.',
+        ],
+        modelAnswer:
+          '**1. Introduction: The Realist Counter-Offensive**\nIn **Chapter XVII (*Apohavāda*) of the *Ślokavārttika*** (**G. Jha 1909, pp. 295–328**; **Kataoka & Taber 2021, pp. 223–249**), **Kumārila Bhaṭṭa** delivers classical India’s most devastating critique of **Dignāga’s *anyāpoha*** doctrine (*PS* V). Defending Mīmāṃsā’s positive realist semantics (*autpattika* link between eternal words and positive *ākṛti/jāti*), Kumārila argues that defining meaning through mere exclusion collapses ontologically, phenomenologically, logically, and grammatically.\n\n**2. The Ontological Fork: Bare *Abhāva* vs. Disguised *Jāti***\nKumārila opens (*ŚV* XVII.1–10) with an inescapable dilemma: what *is* *apoha* (`“exclusion of non-cow”`)? If it is **mere non-existence (*abhāva* / *tuccha*)**, pure nothingness lacks internal differentiation; consequently, *“exclusion of non-cow”* and *“exclusion of non-horse”* would be indistinguishable voids—unless each leans implicitly on a positive distinguishing essence (*gotva* vs. *aśvatva*). Conversely, if *apoha* is a **positive, distinct property** shared across cows, Kumārila has already won: the Buddhist has merely renamed positive **jāti**!\n\n**3. Positive *Anubhava* and *Anyonyāśraya* (Circularity)**\nKumārila pairs this dilemma with two lethal blows:\n- **Phenomenological Testimony (*Anubhava*):** Hearing `“cow”` immediately yields a clear, positive awareness (*vidhi-pratīti*) of a horned, dewlap-bearing form—never an infinite negative consciousness of *“not-horse, not-pot, not-tree”*. Negative awareness arises only when an explicit negative particle (`nañ`) is used.\n- **Vicious Circularity (*Anyonyāśraya*):** Every negation presupposes cognition of its counter-correlative (**pratiyogin**). If `“cow”` (*go*) means `“exclusion of non-cow”` (*ago*), one must first know `“non-cow”`; yet `“non-cow”` simply means `“what is not cow”`, presupposing positive `“cow”`. Without a primary positive cognition of *gotva*, language can never even begin.\n\n**4. Collapse of Co-reference (*Nīlotpala*), Universal Terms (*Prameya*), and Syntax**\nKumārila then strikes directly at Dignāga’s proudest semantic showcases:\n- **`“Blue Lotus”` (*Nīlotpala*):** Dignāga claimed intersecting exclusions explain co-reference (*sāmānādhikaraṇya*) without universals. Kumārila retorts that two bare negations (`“exclusion of non-blue”` and `“exclusion of non-lotus”`) cannot qualify one another or inhabit a shared locus without a real positive substratum bearing real positive attributes (*nīlatva*, *utpalatva*).\n- **`“All Knowables”` (*Prameya / Jñeya*):** *Anyāpoha* requires a non-empty complement class (*vipakṣa*) to exclude. For all-encompassing terms like **prameya** (*knowable*) or **sat** (*existent*), **vipakṣa = ∅**—there are no real unknowables outside them to exclude, reducing the highest philosophical terms to empty sounds!\n- **Verbs, Particles, and Double Negatives:** Action-verbs (*“cooks”*), conjunctions (`“and”`), and negations (`“not-cow”`) defy pure exclusion—turning `“not-cow”` into an absurd `“not (not non-cow)”`.\n\n**5. Later Buddhist Replies and Philosophical Verdict**\nKumārila’s critique forced a profound transformation within Buddhist semantics (**Raja 1977**; **Matilal 1990**). **Dharmakīrti**, **Śāntarakṣita**, and **Ratnakīrti** conceded Kumārila’s phenomenological point: hearing `“cow”` *does* evoke a positive mental image (**ākāra / pratibhāsa**) formed from shared causal utility (**ekārthakriyā**), while *anyāpoha* operates analytically as its negative qualifier—and *prameya* excludes *fictional unrealities* (*alīka*, like rabbit horns). Yet Kumārila’s tradition presses a piercing final question: if distinct *svalakṣaṇas* consistently produce a shared mental *ākāra* and shared causal effects across every cow, has Buddhism genuinely escaped objective generality, or merely relocated realist *jāti* from the external pasture into mental *vikalpa*?',
+        examinerNote:
+          'A 20-mark distinction essay covers **all 5 pillars of *ŚV* XVII** (*abhāva/jāti* fork, *anubhava*, *anyonyāśraya*, *nīlotpala*, *prameya* + verbs/negatives) and evaluates the **Dharmakīrti–Ratnakīrti** rejoinder fairly.',
+        sourceAnchor: 'Kumārila Bhaṭṭa, Ślokavārttika XVII (G. Jha 1909, pp. 295–328; Kataoka & Taber 2021, pp. 223–249)',
+      },
+    ],
+  },
+};
+
+export default suite;
+

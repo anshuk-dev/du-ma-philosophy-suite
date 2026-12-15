@@ -1,0 +1,1270 @@
+import type { CourseStudySuite } from '../../types/duSuite';
+
+const suite: CourseStudySuite = {
+  courseId: 'sem2_sbc_7',
+  code: 'SBC 7',
+  semester: 2,
+  title: 'Existential Philosophy and Therapeutic Practice',
+  guideWords: 'AUTHENTICITY — GIVENS — ENCOUNTER',
+  orientation: {
+    whatIsIt:
+      '**Existential Philosophy and Therapeutic Practice (`DU SBC 7`, CBCS PHIL 441, 2 Credits)** bridges **19th–20th century European existential ontology** (`Kierkegaard, Nietzsche, Heidegger, Sartre`) with **applied clinical psychotherapy and experiential counselling craft** (`Viktor Frankl, Rollo May, Irvin Yalom, Emmy van Deurzen`). Rather than treating despair, anxiety, or alienation solely as biochemical glitches to medicate away, SBC 7 explores how human distress frequently arises when an embodied agent confronts the **ineliminable structures of human existence**—finitude, freedom, isolation, and the burden of creating meaning—and teaches students concrete relational micro-skills, phenomenological assessment, and triad supervision.',
+    whyItMatters:
+      'Every clinical encounter, crisis hotline, or reflective human conversation eventually hits questions that symptom checklists cannot answer: *(1)* Why does **Jean-Paul Sartre (2007)** insist that **“existence precedes essence”** leaves us **“condemned to be free”**, and how does **Betty Cannon (1991)** translate Sartrean **bad faith (`mauvaise foi`)** into clinical metatheory? *(2)* Why does **Viktor Frankl (2006)** argue that modern suffering stems less from repressed drives than from an **existential vacuum** cured by the **will to meaning**, while **Rollo May (1983)** distinguishes healthy **ontological anxiety** from crippling **neurotic anxiety**? *(3)* How do **Irvin Yalom’s (1980) Four Ultimate Givens** (`Death, Freedom, Isolation, Meaninglessness`) generate covert psychological defenses? *(4)* Inside real sessions, how does **Emmy van Deurzen’s (2002) Four-Worlds framework** (`Umwelt, Mitwelt, Eigenwelt, Überwelt`) locate client **“stuckness”**, and how do **Yalom’s (2002) “fellow-traveler” stance, silence, metaphor, confrontation, paradox, and triad supervision** operate ethically without imposing the therapist’s values?',
+    unitArc:
+      '**Unit 1 (*Philosophical Foundations of Existential Therapy: Core Themes and Therapeutic Processes*)** moves from the philosophical roots in **Kierkegaard** (*despair/anxiety*), **Nietzsche**, **Heidegger** (*Being-toward-death, authenticity*), and **Sartre** (`2007, pp. 17–55`; alongside **Betty Cannon 1991**), clarifies the distinction between **academic existential philosophy and clinical psychotherapy**, and masters the four therapeutic pillars—**Viktor Frankl** (`2006, pp. 65–96`), **Irvin Yalom** (`1980, pp. 3–42`), **Rollo May** (`1983, pp. 23–52`), and **Emmy van Deurzen**—culminating in presence and authenticity in the encounter. **Unit 2 (*Techniques and Methodologies: Applied Practice and Supervision*)** translates theory into clinical craft: phenomenological assessment of **“stuckness” across van Deurzen’s Four Worlds** (`2002, pp. 45–91`), relational micro-skills and **“fellow-traveler” immediacy** (`Yalom 2002, pp. 1–50`), core techniques (**silence, metaphor, confrontation, paradox**), modality integration (`Cooper 2016`), **triad practicum & group supervision**, and ethical navigation of existential crises (`Laing, Camus, Beauvoir`).',
+    progressionLadder: [
+      {
+        tier: 'Basic',
+        focus: 'Existential Roots, Four Givens & Four Worlds Vocabulary',
+        competency:
+          'Define **“existence precedes essence”** (`Sartre 2007`), name **Yalom’s Four Ultimate Givens** (`Death, Freedom, Isolation, Meaninglessness`), state **Frankl’s Will to Meaning**, and map **van Deurzen’s Four Worlds** (`Umwelt, Mitwelt, Eigenwelt, Überwelt`).',
+        diagnosticCheck:
+          'Why does Sartre say humans lack a fixed pre-written blueprint (`essence`), and what happens in our choices when we pretend otherwise (`bad faith`)?',
+      },
+      {
+        tier: 'Intermediate',
+        focus: 'Clinical Distinctions, Psychodynamics & Applied Micro-Skills',
+        competency:
+          'Distinguish **ontological vs. neurotic anxiety** (`Rollo May 1983`), **will to meaning vs. existential vacuum** (`Frankl 2006`), **Freudian drive conflict vs. Yalom’s existential conflict** (`1980`), and apply **here-and-now immediacy, silence, metaphor, and paradox** (`Yalom 2002`).',
+        diagnosticCheck:
+          'How does a therapist respond differently when treating **normal existential anxiety** facing a major career leap versus **neurotic anxiety** built to avoid responsibility?',
+      },
+      {
+        tier: 'Advanced',
+        focus: 'Phenomenological “Stuckness”, Triad Practicum & Modality Integration',
+        competency:
+          'Diagnose paradoxical **“stuckness” across the Four Worlds** (`van Deurzen 2002`), calibrate **therapist self-disclosure** (`Yalom 2002`), articulate **Betty Cannon’s (1991)** Sartrean critique of deterministic psychoanalysis, and evaluate how existential posture integrates with CBT or psychodynamic work (`Cooper 2016`).',
+        diagnosticCheck:
+          'When a client insists “Nothing I do matters because everyone dies anyway,” how do you identify which **Four-Worlds poles** are collapsed and choose between **paradox, confrontation, or silence**?',
+      },
+      {
+        tier: 'Expert',
+        focus: 'Crisis Ethics, Ontological Insecurity & Philosophical Subtlety',
+        competency:
+          'Separate **existential crisis** from psychiatric emergency while safeguarding autonomy, link **R. D. Laing’s (1976) ontological insecurity**, **Camus’s (2013) revolt against suicide**, and **Beauvoir’s (2015) ethics of ambiguity**, and defeat classic exam traps conflating **philosophical nihilism** with existential therapy.',
+        diagnosticCheck:
+          'Why is Sartre’s claim “we are abandoned and must invent values” neither **moral relativism (“anything goes”)** nor a license for a therapist to remain detached or impose personal beliefs?',
+      },
+    ],
+  },
+
+  unitsContent: [
+    // =========================================================================
+    // UNIT 1: PHILOSOPHICAL FOUNDATIONS OF EXISTENTIAL THERAPY
+    // =========================================================================
+    {
+      unitNumber: 1,
+      unitTitle: 'Philosophical Foundations of Existential Therapy: Core Themes and Therapeutic Processes',
+      whatThisUnitCovers:
+        'Traces existential psychotherapy’s philosophical lineage (**Kierkegaard, Nietzsche, Heidegger, Sartre** `2007, pp. 17–55`; **Betty Cannon 1991**), distinguishes philosophical ontology from clinical psychotherapy, and examines the core existential frameworks of **Viktor Frankl** (`2006, pp. 65–96`), **Irvin Yalom** (`1980, pp. 3–42`), **Rollo May** (`1983, pp. 23–52`), and **Emmy van Deurzen**, culminating in presence and authenticity in the therapeutic encounter.',
+      concepts: [
+        {
+          id: 'u1_c1',
+          name: 'Sartre (2007), Kierkegaard & Heidegger: Existence Precedes Essence, Anguish & Bad Faith',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'Existential philosophy begins with a radical inversion of classical metaphysics: for a human being, **existence precedes essence** (`Jean-Paul Sartre, Existentialism is a Humanism, 2007, pp. 17–55`). Unlike a paper-knife designed in a craftsman’s mind before manufacture, humans first show up in the world—existing, choosing, encountering limits—and **define who they are through free projects**. That radical freedom is shadowed by **Kierkegaardian anxiety (`the dizziness of freedom`) and despair**, **Heideggerian `Dasein` confronting mortality (`Being-toward-death`)**, and Sartre’s trio of **anguish, abandonment, and despair**—alongside the constant temptation of **bad faith (`mauvaise foi`)**.',
+          layer2_whyItMattersAndAnalogy:
+            'Think of an actor stepping onto an empty stage with no script, no director in the wings, and an audience already watching. Most of us rush backstage to glue a pre-printed job title onto our foreheads—*“I’m just an anxious person,” “My childhood forced me,” “Society left me no option”*—pretending we are **objects (`être-en-soi`)** rather than **free consciousness (`être-pour-soi`)**! Clinically, **Betty Cannon (1991)** shows why this matters: if therapists explain a client’s suffering purely via deterministic childhood “drives” or chemical labels, therapy itself colludes with **bad faith** by excusing present choice.',
+          layer3_deepMechanism:
+            'Trace the four interlocking philosophical anchors of Unit 1:\n**(1) Kierkegaard & Nietzsche (19th-Century Roots):** **Søren Kierkegaard** (*The Sickness unto Death*, 1980) analyzes **anxiety** as freedom confronting sheer possibility and **despair** as a misrelation within the self (`refusing to be oneself or desperately wanting to be a fixed thing`); **Friedrich Nietzsche** critiques herd conformity and calls for creative self-overcoming (`amor fati`).\n**(2) Heidegger (*Being and Time*, 1962):** Human existence is **`Dasein`** (“being-there”), always already thrown into a world (`Geworfenheit`) and absorbed in the anonymous crowd (**`das Man` / “the They”**). Confronting one’s ownmost, non-relational mortality (**Being-toward-death / `Sein-zum-Tode`**) pulls `Dasein` out of tranquillized chatter into **authenticity (`Eigentlichkeit`)**.\n**(3) Sartre (2007, pp. 17–55):** Because no divine blueprint predetermines human nature (**abandonment**), we bear inescapable responsibility not only for ourselves but as legislators choosing an image of humanity (**anguish**), acting without guarantees (**despair** = limiting reliance to what depends on our will). Fleeing this responsibility into rigid social roles (`the overly mechanical waiter`) or determinism is **bad faith (`mauvaise foi`)**.\n**(4) Betty Cannon (1991, *Sartre and Psychoanalysis*):** Replaces Freud’s deterministic unconscious mechanics with Sartre’s **fundamental project** and **prereflective consciousness**: symptoms express intelligible, lived choices that can be re-chosen.',
+          layer4_dialecticalObjections:
+            'Classical Marxists and determinists object that Sartrean freedom looks bourgeois and blind to trauma, class oppression, and neurobiology: *how can a starving or traumatized client simply “choose” differently?* **Sartre** (`and **Simone de Beauvoir 2015** in *The Ethics of Ambiguity*`) answers through **facticity and situation**: freedom never means omnipotence (`you cannot wish away poverty or paralysis by positive thinking`), yet within every concrete **situation**, how you take up, resist, or surrender to your facticity remains an irreducible interpretive stance.',
+          layer5_expertFrontierAndTrap:
+            '**Reading Precision (`Sartre 2007, pp. 17–55`):** Students routinely misread Sartre’s word **“despair” (`désespoir`)** in *Existentialism is a Humanism* as clinical hopelessness or clinical depression! In Sartre’s technical lecture usage, **despair** specifically means **reckoning only with what lies within our will and realistic probabilities**, refusing wishful illusions (`like expecting cosmic rescue without action`)—and **“subjectivism”** means humans cannot step outside human subjectivity, NOT “anything goes” relativism, because every choice affirms a universal value for all humanity.',
+          primarySource: 'J.-P. Sartre (2007), Existentialism is a Humanism, pp. 17–55; Betty Cannon (1991); Heidegger (1962); Kierkegaard (1980)',
+          recallAnchor: '**Existence → Essence:** **Kierkegaard** (`anxiety/despair`) + **Heidegger** (`Dasein, Being-toward-death`) + **Sartre** (`anguish, abandonment, bad faith`) → **Cannon (1991)**: symptoms reflect lived **fundamental projects**, not mechanical drives.',
+        },
+        {
+          id: 'u1_c2',
+          name: 'Irvin Yalom (1980, pp. 3–42): The Four Ultimate Givens of Existence & Dynamic Conflict',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'In the opening manifesto of *Existential Psychotherapy* (1980, pp. 3–42), psychiatrist **Irvin D. Yalom** builds a rigorous clinical model analogous to Freudian psychodynamics yet rooted in existence itself. Instead of locating inner conflict in repressed instincts (`Freud`) or internalized parents (`object relations`), Yalom defines existential psychotherapy as a **dynamic approach focusing on concerns rooted in the individual’s existence**—specifically the confrontation with **Four Ultimate Concerns (Givens of Existence)**: **Death, Freedom, Isolation, and Meaninglessness**.',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine building an elaborate fortress of compulsive perfectionism, workaholism, or clinging dependency—and wondering why no amount of praise or behavioral relaxation ever quiets the dread inside. **Yalom (1980)** compares **Death** to staring directly at the sun: we cannot look steadily at it for long, so we build psychological sunglasses—**“specialness”** (`the delusion that death hits others, never me`) or the **“ultimate rescuer”** (`believing a powerful partner, guru, or institution will eternally shield me`). Psychotherapy exposes how everyday symptoms (`compulsions, codependency, paralysis`) serve as costly shields against raw **existential realities**.',
+          layer3_deepMechanism:
+            'Compare **Yalom’s Existential Conflict Formula (`pp. 3–42`)** step by step against orthodox psychodynamics:\n**(1) Structural Shift:**\n  - *Freudian Formula:* Instinctual Drive → Anxiety → Defense Mechanism.\n  - *Yalom’s Existential Formula:* **Awareness of an Ultimate Concern → Existential Anxiety → Defense Mechanism (`maladaptive symptom or rigid character armor`)**.\n**(2) The Four Ultimate Givens:**\n  - **Death:** The tension between **awareness of inevitable mortality** and the **wish to continue to be** (`defended via belief in personal specialness or an ultimate rescuer`).\n  - **Freedom:** Groundlessness (`Bodenlosigkeit`)—no external cosmic floor guarantees our choices; **we are authors of our own world** (`defended via compulsivity, displacing responsibility, or passive victimhood`).\n  - **Isolation:** Not mere social loneliness (`interpersonal isolation`) or self-alienation (`intrapersonal isolation`), but **fundamental existential isolation**—an unbridgeable gap between self and others (`each enters and leaves existence alone`), which collides with our **wish for contact, protection, and fusion** (`defended via pathological merging or serial conquest`).\n  - **Meaninglessness:** If we are finite, groundless, and fundamentally alone, **what meaning can an individual construct inside an apparently indifferent universe?**',
+          layer4_dialecticalObjections:
+            'Empirical cognitive-behavioral clinicians critique Yalom’s Four Givens as overly abstract or unmeasurable compared to concrete panic triggers (`e.g., agoraphobia or social appraisal fear`). Yalom (`1980`) counters with clinical evidence from **boundary situations** (`terminal illness, bereavement, sudden life rupture` — echoing Karl Jaspers): when everyday distractions strip away, clients spontaneously confront death, groundlessness, and cosmic solitude, proving these concerns operate beneath surface symptoms all along.',
+          layer5_expertFrontierAndTrap:
+            '**Exam Trap (`Three Types of Isolation`):** Yalom (`1980`) carefully separates **Interpersonal Isolation** (`lack of friends/social skills`), **Intrapersonal Isolation** (`splitting off parts of one’s own psyche/feelings`), and **Existential Isolation** (`the unbridgeable ontological gulf between any two consciousnesses, present even inside loving marriage!`). Never treat Yalom’s Third Given as simple “loneliness cured by joining a club”—even the most popular person still faces **existential isolation**.',
+          primarySource: 'Irvin D. Yalom (1980), Existential Psychotherapy, Basic Books, pp. 3–42',
+          recallAnchor: '**Yalom (1980):** **Awareness of Ultimate Given (`Death, Freedom, Isolation, Meaninglessness`) → Existential Anxiety → Defense**; distinguish **existential isolation** from mere social loneliness.',
+        },
+        {
+          id: 'u1_c3',
+          name: 'Viktor Frankl (2006, pp. 65–96) & Rollo May (1983, pp. 23–52): Will to Meaning, Existential Vacuum & Ontological Anxiety',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'Two towering clinician-philosophers anchor Unit 1’s bridge between suffering and agency: **Viktor E. Frankl** (*Man’s Search for Meaning*, 2006, pp. 65–96) founds **Logotherapy (`logos = meaning`)**, arguing humanity’s primary motivational drive is the **will to meaning** rather than Freud’s *will to pleasure* or Adler’s *will to power*; meanwhile, **Rollo May** (*The Discovery of Being*, 1983, pp. 23–52) introduces European **Daseinanalysis** to American psychology, defining **ontological (normal) anxiety** as the healthy encounter with threatened existence and freedom, distinct from **neurotic anxiety** that shrinks our world to avoid responsibility.',
+          layer2_whyItMattersAndAnalogy:
+            'Compare two people sitting quietly on a Sunday afternoon once work stops. One person feels flooded by hollow boredom, scrolling compulsively or chasing status purely to numb the silence—what **Frankl (2006)** calls **“Sunday neurosis”** inside a wider **existential vacuum**. Why? Because **pleasure is a side-effect (`by-product`) of pursuing a cause or person beyond oneself**, never a direct target (`hyper-intention backfires`!). Likewise, **Rollo May (1983)** notes that if a student feels anxious before delivering a risky, honest thesis, rushing to tranquilize that tremor misunderstands it: **ontological anxiety signals growth at the edge of freedom** (`like standing on a cliff edge where you realize you can choose`).',
+          layer3_deepMechanism:
+            'Integrate **Frankl’s Logotherapy (`pp. 65–96`)** and **May’s Daseinanalysis (`pp. 23–52`)**:\n**(1) Frankl’s Core Architecture:**\n  - **Existential Frustration & Vacuum:** Widespread sense of inner emptiness (`noögenic neurosis`—originating in the *noölogical*/spiritual-meaning dimension rather than repressed drives), manifested in **conformism** (`doing what others do`) or **totalitarianism** (`doing what others wish`).\n  - **Noö-dynamics:** Healthy tension between **who we are** and **what we ought to become**—mental health needs *meaningful tension*, not conflict-free equilibrium (`homeostasis`)!\n  - **Three Avenues to Meaning:** *(a)* **Creative values** (`creating a work or doing a deed`), *(b)* **Experiential values** (`experiencing truth, beauty, nature, or loving another person`), and *(c)* **Attitudinal values** (`the stance chosen toward unavoidable suffering—turning tragedy into human triumph`: **Tragic Optimism** against the **tragic triad** of pain, guilt, and death).\n**(2) Rollo May’s Core Architecture (`1983, pp. 23–52`):**\n  - **The “I-Am” Experience:** Direct ontological awareness of one’s own concrete existence (*“I am the being who can say no or yes”*)—prior to conceptual knowledge about oneself.\n  - **Normal (Ontological) vs. Neurotic Anxiety:** Normal anxiety is **proportionate to an objective threat to existence/values**, involves **no repression**, and can be **faced constructively** (`requiring Paul Tillich’s 1952 Courage to Be`); **neurotic anxiety** is **disproportionate**, involves **intra-psychic repression/blockage**, and **paralyses** growth by fleeing ontological risk.',
+          layer4_dialecticalObjections:
+            'Yalom (`1980`) and Sartrean existentialists gently push back on Frankl’s claim that meaning sits waiting objectively “out there” to be *discovered* rather than *created*: if cosmic meaning is pre-packaged, doesn’t that risk sneaking back an objective “essence” prior to human choice? Frankl responds that meaning is **both objective to the situation (`a unique ethical call addressed to me by life`) and uniquely personal**—avoiding arbitrary self-indulgence while respecting individual responsibility.',
+          layer5_expertFrontierAndTrap:
+            '**Critical Distinction (`Frankl pp. 65–96`):** Never confuse **Noö-dynamics** with pathological stress! Frankl explicitly warns **against the psychiatric myth that humans primarily seek “homeostasis” (a tensionless state)**; stripping away healthy meaning-tension produces the **existential vacuum**. Equally, in **May (1983)**, never equate **“absence of anxiety”** with mental health—only **neurotic anxiety** signals defensive constriction, whereas **ontological anxiety** accompanies every authentic creative act.',
+          primarySource: 'Viktor E. Frankl (2006), Man’s Search for Meaning, pp. 65–96; Rollo May (1983), The Discovery of Being, pp. 23–52; Paul Tillich (1952)',
+          recallAnchor: '**Frankl (`pp. 65–96`):** **Will to Meaning** > pleasure/power; **Existential Vacuum** vs. **Noö-dynamics**; **3 meaning avenues (`creative, experiential, attitudinal`)**. **May (`pp. 23–52`):** **Ontological Anxiety** (`facing freedom`) ≠ **Neurotic Anxiety** (`repression & paralysis`).',
+        },
+        {
+          id: 'u1_c4',
+          name: 'Philosophical vs. Psychotherapeutic Existentialism & The Authentic Therapeutic Encounter',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'Although existential therapy draws its concepts from philosophy, **philosophical existentialism and psychotherapeutic existentialism are not identical enterprises**. Academic existential philosophy (`Kierkegaard, Nietzsche, Heidegger, Sartre`) investigates universal ontological structures of human being (`freedom, thrownness, mortality, ambiguity`) through phenomenology and critical essays; **existential psychotherapy (`Frankl, May, Yalom, van Deurzen`)** translates those insights into a **lived relational encounter** characterized by **presence, authenticity, and phenomenological curiosity**, helping specific suffering persons reclaim agency within concrete relationships.',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine reading a brilliant treatise on swimming hydrodynamics (`philosophical ontology`) versus stepping into deep water alongside an attentive coach (`psychotherapeutic encounter`). A therapist who lectures a grieving client about Heidegger’s `Sein-zum-Tode` or Sartre’s `pour-soi` commits a classic category error—turning **living encounter** into **intellectualized avoidance**! **Rollo May (1983)** warns fiercely against letting existential jargon turn into a new mechanical technique; what heals is **presence**—meeting the client as a real whole person (`I-Thou`) rather than a diagnostic specimen (`I-It`).',
+          layer3_deepMechanism:
+            'Trace how Unit 1 maps **Philosophy → Clinical Encounter** cleanly:\n**(1) Three Differences Between Philosophical and Psychotherapeutic Existentialism:**\n  - *Goal:* Philosophy seeks **clarification of universal human existence**; therapy seeks **relief of stuckness and expansion of lived freedom** for a concrete client.\n  - *Method:* Philosophy uses **phenomenological analysis and conceptual argument**; therapy uses **dialogical presence, relational immediacy, and experiential exploration**.\n  - *Arena:* Philosophy tolerates solitary radical reflection (`Nietzsche’s Zarathustra`); therapy unfolds inside **complex human relationship**, where defenses, transference, and mutual vulnerability appear live.\n**(2) Complexities of Human Relationship & Authenticity (`Beauvoir, Buber/May, van Deurzen`):** **Simone de Beauvoir (2015, *The Ethics of Ambiguity*)** shows human existence is irreducibly **ambiguous** (`both free subject and embodied object for others`)—meaning **my own authentic freedom requires willing the freedom of others**, never dominating or collapsing into them.\n**(3) Presence & Authenticity in the Therapeutic Encounter (`May 1983; Yalom 1980; van Deurzen`):** Authentic therapeutic presence means *(i)* **bracketing premature diagnostic labels**, *(ii)* staying **emotionally available and honest** (`avoiding the blank-screen authoritarian mask`), and *(iii)* trusting the relationship itself as a **microcosm** where the client tests new ways of being-with-others.',
+          layer4_dialecticalObjections:
+            'Positivist psychiatry and manualized protocol defenders challenge “authentic presence” as vague, unstandardized, and vulnerable to therapist bias: *if every encounter relies on unique subjective presence, how do you train novices or verify efficacy?* **Mick Cooper (2016)** and **Schneider & Krug (2010)** reply that empirical psychotherapy research consistently identifies the **therapeutic alliance and therapist genuineness**—not rigid manual adherence—as the strongest predictor of healing, and phenomenological competencies (`open questioning, presence, tracking lived meaning`) can be systematically practiced and supervised.',
+          layer5_expertFrontierAndTrap:
+            '**Clinical Trap (`Authenticity ≠ Unfiltered Impulse`):** Being an **“authentic therapist”** never means dumping raw personal moods or unedited irritation onto a vulnerable client in the name of “honesty.” Both **Rollo May (1983)** and **Emmy van Deurzen** emphasize **disciplined, client-serving authenticity**: staying genuinely present and non-defensive while holding strict ethical responsibility for the client’s existential space.',
+          primarySource: 'Rollo May (1983), pp. 23–52; Emmy van Deurzen (2002/2010); Simone de Beauvoir (2015); Mick Cooper (2016)',
+          recallAnchor: '**Philosophy vs. Therapy:** Universal ontology (`arguments`) vs. lived clinical encounter (**presence & authenticity**); **Beauvoir**: authentic freedom must **will the freedom of others**; presence ≠ unfiltered impulse.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u1_a1',
+          title: 'Sartre’s “Existence Precedes Essence” Argument Against Determinism and Bad Faith',
+          proponent: 'Jean-Paul Sartre (with clinical extension by Betty Cannon)',
+          sourceWork: 'Existentialism is a Humanism (2007, pp. 17–55); Betty Cannon (1991)',
+          premises: [
+            'P1 (Manufactured vs. Human Being): Unlike artifacts (`a paper-knife designed prior to production`), human beings possess no pre-given creator-blueprint or fixed innate nature determining who they must become.',
+            'P2 (Self-Definition Through Action): First a human exists, encounters the world, and subsequently defines their character solely through free choices and ongoing projects (`“man is nothing else but what he makes of himself”`).',
+            'P3 (Rejection of Excuses): Attributing present actions deterministically to temperament, cosmic destiny, or unconscious drives treats conscious freedom as if it were an inert material object (`être-en-soi`).',
+          ],
+          bridgeRule:
+            'Any being whose identity is constituted through unscripted choices bears inescapable responsibility for its values and cannot coherently appeal to an antecedent essence as an alibi.',
+          conclusion:
+            'Therefore, existence precedes essence: humans are “condemned to be free,” experiencing anguish before responsibility, while deterministic excuses constitute self-deceptive bad faith (`mauvaise foi`).',
+          classicObjection:
+            'Psychoanalytic and biological determinists object that deep unconscious trauma, genetics, and socioeconomic oppression severely constrain or pre-shape desire before conscious choice ever begins.',
+          counterReply:
+            'Sartre and Betty Cannon (`1991`) reply that constraints define our **situation (`facticity`)**, not a mechanical cause of our **meaning-response**: even a client shaped by trauma still takes an active, prereflective stance toward that past—and therapy restores capacity to revise that fundamental project.',
+        },
+        {
+          id: 'u1_a2',
+          title: 'Yalom’s Existential Psychodynamics: Ultimate Givens as the Root of Clinical Anxiety',
+          proponent: 'Irvin D. Yalom (1980)',
+          sourceWork: 'Existential Psychotherapy (1980, pp. 3–42)',
+          premises: [
+            'P1 (Inescapable Existential Givens): Every reflective human being confronts four non-negotiable boundary conditions of existence: **Death, Freedom, Existential Isolation, and Meaninglessness**.',
+            'P2 (Dread and Defensive Architecture): Direct awareness of mortality, groundlessness, ultimate aloneness, and cosmic silence generates acute **existential anxiety** (`distinct from fear of a specific external object`).',
+            'P3 (Clinical Patterning): To quell this dread, individuals erect rigid characterological defenses—such as believing in personal **specialness**, seeking an **ultimate rescuer**, fleeing agency via **compulsivity**, or collapsing into **pathological fusion**.',
+          ],
+          bridgeRule:
+            'Where psychological symptoms systematically organize around shielding a person from Death, Freedom, Isolation, or Meaninglessness, symptom persistence tracks unresolved existential conflict rather than merely repressed instinctual drives.',
+          conclusion:
+            'Therefore, enduring therapeutic transformation requires illuminating the underlying **Ultimate Concerns** behind defensive symptoms and cultivating courage to face existence directly (`Awareness → Anxiety → Defense → Reclaimed Choice`).',
+          classicObjection:
+            'Strict drive theorists and biomedical psychiatrists contend that existential dread is merely a secondary philosophical rationalization of primary neurochemical imbalance or early infantile libido conflict.',
+          counterReply:
+            'Yalom (`1980`) cites clinical evidence from **boundary experiences** (`cancer diagnoses, grief, sudden bereavement`): facing mortality routinely dissolves trivial neurotic facades and brings death, freedom, isolation, and meaning directly to the foreground—demonstrating their primary causal force.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Mauvaise Foi (Bad Faith)',
+          transliteration: 'French: mauvaise foi',
+          tradition: 'Sartrean Existentialism & Clinical Metatheory (Sartre 2007; Cannon 1991)',
+          literalMeaning: 'Bad faith / self-deception',
+          technicalMeaning: 'Lying to oneself by fleeing radical freedom and responsibility—either treating oneself as an inert, determined object (`“I have no choice; my nature made me do it”`) or denying concrete facticity.',
+          contrastTerm: 'Authenticity / Good-faith ownership of freedom',
+          sourceAnchor: 'Sartre (2007), Existentialism is a Humanism, pp. 17–55; Cannon (1991)',
+        },
+        {
+          term: 'Dasein & Sein-zum-Tode (Being-toward-Death)',
+          transliteration: 'German: Dasein / Sein-zum-Tode',
+          tradition: 'Heideggerian Phenomenology & Daseinanalysis (Heidegger 1962; May 1983)',
+          literalMeaning: 'Being-there / Being-toward-death',
+          technicalMeaning: '`Dasein` designates the human entity for whom its own Being is an issue; confronting its ownmost, non-transferable mortality (`Sein-zum-Tode`) breaks the tranquillized conformity of `das Man` (“the They”) and awakens authentic choice.',
+          contrastTerm: 'Inauthenticity / Absorption in das Man (“the They”)',
+          sourceAnchor: 'Heidegger (1962), Being and Time; Rollo May (1983), pp. 23–52',
+        },
+        {
+          term: 'Existential Vacuum & Noögenic Neurosis',
+          transliteration: 'German: Existenzvakuum / noogene Neurose',
+          tradition: 'Logotherapy (Viktor Frankl 2006)',
+          literalMeaning: 'Emptiness of existence / mind-spirit-born neurosis',
+          technicalMeaning: 'Widespread inner emptiness and boredom (`“Sunday neurosis”`) arising from frustration of the **will to meaning** (`existential vacuum`), producing clinical distress rooted in value-conflict rather than repressed biological drives (`noögenic neurosis`).',
+          contrastTerm: 'Will to Meaning / Noö-dynamics',
+          sourceAnchor: 'Viktor E. Frankl (2006), Man’s Search for Meaning, pp. 65–96',
+        },
+        {
+          term: 'Ontological vs. Neurotic Anxiety',
+          tradition: 'Existential Psychology (Rollo May 1983; Paul Tillich 1952)',
+          literalMeaning: 'Anxiety rooted in Being vs. repressive defensive anxiety',
+          technicalMeaning: '**Ontological (normal) anxiety** is a proportionate, unrepressed awareness of threats to existence, freedom, or core values that invites creative courage; **neurotic anxiety** is disproportionate, repressed, and shrinks awareness to evade choice.',
+          contrastTerm: 'Neurotic constriction / defensive avoidance',
+          sourceAnchor: 'Rollo May (1983), The Discovery of Being, pp. 23–52; Tillich (1952)',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 2: TECHNIQUES AND METHODOLOGIES: APPLIED PRACTICE AND SUPERVISION
+    // =========================================================================
+    {
+      unitNumber: 2,
+      unitTitle: 'Techniques and Methodologies: Applied Practice and Supervision',
+      whatThisUnitCovers:
+        'Translates existential philosophy into practical clinical craft: phenomenological assessment of **“stuckness” across Emmy van Deurzen’s Four Worlds** (`2002, pp. 45–91`), relational micro-skills and **“fellow-traveler” immediacy** (`Irvin Yalom 2002, pp. 1–50`), core techniques (**silence, metaphor, confrontation, paradox**), integration with other modalities (`Cooper 2016`), **triad practicum & group supervision**, and ethical navigation of existential crises (`Laing, Camus, Beauvoir`).',
+      concepts: [
+        {
+          id: 'u2_c1',
+          name: 'Emmy van Deurzen (2002, pp. 45–91): Existential Assessment & “Stuckness” Across the Four Worlds',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'Rather than reducing a suffering person to a static DSM diagnostic label (`“Major Depressive Disorder”`), **Emmy van Deurzen** (*Existential Counselling and Psychotherapy in Practice*, 2002, pp. 45–91) conducts a **phenomenological existential assessment** across **Four Interlocking Worlds (Dimensions of Existence)**: the physical (**`Umwelt`**), social (**`Mitwelt`**), personal (**`Eigenwelt`**), and spiritual/worldview (**`Überwelt`**). Every dimension holds inescapable **paradoxical tensions** (`life vs. death, belonging vs. isolation, integrity vs. disintegration, meaning vs. absurdity`). Client **“stuckness”** occurs when someone denies one pole of a paradox (`refusing grief, rejecting conflict, or clinging rigidly to certainty`) instead of navigating the dynamic tension between poles.',
+          layer2_whyItMattersAndAnalogy:
+            'Picture a compass with four cardinal directions instead of a broken-car repair checklist. Suppose a brilliant graduate walks into counselling saying “I cannot sleep, hate my job, and feel numb.” A checklist asks only *how many symptoms for how many weeks*; **van Deurzen’s Four-Worlds compass** explores where life got **stuck**: Is her body exhausted and ignoring limits (**`Umwelt`**)? Is she trapped pleasing parental expectations while fearing rejection (**`Mitwelt`**)? Has she lost touch with her private desires and strengths (**`Eigenwelt`**)? Or did an inherited religious/political ideal collapse, leaving a void (**`Überwelt`**)? Mapping stuckness reveals *what existential paradox needs re-engaging*, restoring dignity rather than pathologizing human struggle.',
+          layer3_deepMechanism:
+            'Master **van Deurzen’s Four Worlds (`2002, pp. 45–91`)** and their signature **paradoxes & stuckness patterns**:\n**(1) `Umwelt` (Physical / Natural World):** Relation to body, environment, material resources, health, aging, and mortality. *Core Tension:* **Life / Pleasure / Expansion vs. Death / Pain / Limitation**. *Stuckness:* Hypochondria, somatic denial, workaholic refusal of physical limits, or reckless numbness.\n**(2) `Mitwelt` (Social / Public World):** Relation to others, culture, class, race, belonging, authority, and conflict. *Core Tension:* **Belonging / Love / Cooperation vs. Isolation / Rejection / Competition**. *Stuckness:* People-pleasing fusion (`losing oneself in others`) or defensive cynicism (`“all people betray you”`).\n**(3) `Eigenwelt` (Personal / Private World):** Relation to self, intimacy, memory, identity, vulnerability, and character. *Core Tension:* **Self-Integrity / Authenticity vs. Self-Doubt / Disintegration**. *Stuckness:* Rigid perfectionist ego-armoring or chronic self-erasure (`failing to stand by personal values`).\n**(4) `Überwelt` (Spiritual / Ideal Worldview Dimension):** Relation to overarching beliefs, values, philosophy, religion, ethics, and cosmic purpose. *Core Tension:* **Meaning / Hope / Ideal vs. Absurdity / Futility / Nihilism**. *Stuckness:* Dogmatic fundamentalism (`fleeing doubt into certainty`) or cynical nihilism (`“since nothing is guaranteed, nothing matters”`).',
+          layer4_dialecticalObjections:
+            'Psychiatric and medical-insurance systems object that descriptive Four-Worlds mapping avoids clear diagnostic categories needed for medication referrals or standardized outcome tracking. **van Deurzen (2002; 2010)** agrees medical screening matters when organic or acute risk exists (`e.g., thyroid disease or imminent psychosis`), yet insists **medical diagnosis never captures the *meaning* of a human crisis**—treating existential despair purely as neurochemical malfunction hides the lived dilemmas the client must resolve.',
+          layer5_expertFrontierAndTrap:
+            '**Taxonomy Trap (`Überwelt` ≠ Strictly Organized Religion!):** On exams, students often shrink **`Überwelt`** (`spiritual/ideal world`) into “going to temple or church.” In **van Deurzen (2002, pp. 45–91)**, **`Überwelt`** covers **every person’s overarching philosophical worldview and value-system**—including committed atheism, humanism, scientific naturalism, or political idealism (`how we make sense of the whole of existence`). Equally, never treat the Four Worlds as rigid separate boxes: **every human crisis echoes across all four simultaneously**.',
+          primarySource: 'Emmy van Deurzen (2002), Existential Counselling and Psychotherapy in Practice, pp. 45–91; van Deurzen (2010)',
+          recallAnchor: '**van Deurzen (`pp. 45–91`):** Assess **stuckness** across **`Umwelt`** (`physical`), **`Mitwelt`** (`social`), **`Eigenwelt`** (`personal`), **`Überwelt`** (`worldview/values`, including secular ideologies!)—each governed by **paradoxical poles**.',
+        },
+        {
+          id: 'u2_c2',
+          name: 'Irvin Yalom (2002, pp. 1–50): “Fellow Travelers”, Here-and-Now Immediacy & Self-Disclosure',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'In *The Gift of Therapy* (2002, pp. 1–50), **Irvin Yalom** distills decades of clinical wisdom into accessible relational principles grounded in one signature image: **therapists and clients are “fellow travelers”** (*echoing Rilke’s reminder that we are all in the same human predicament*). Instead of hiding behind an all-knowing diagnostic pedestal, the existential therapist uses **here-and-now immediacy** (`treating the live therapeutic relationship as a real-time social microcosm`), avoids rigid **diagnostic stereotyping**, and practices **disciplined therapist self-disclosure** strictly in the service of the client’s growth.',
+          layer2_whyItMattersAndAnalogy:
+            'Think of the difference between a distant judge peering over eyeglasses at a case file versus an experienced mountain guide roped to the same cliff face. If a client repeatedly feels unseen by partners outside the room and simultaneously keeps glancing at the clock or apologizing for “boring” the therapist inside the room, talking for months about her childhood misses the gold right in front of both people! Using **here-and-now immediacy**, the therapist gently illuminates what is happening *between us right this second*—creating a safe laboratory where new, authentic relating happens live rather than remaining abstract advice.',
+          layer3_deepMechanism:
+            'Unpack the four clinical micro-skills from **Yalom (`2002, pp. 1–50`)**:\n**(1) “Fellow Travelers” (`Egalitarian Vulnerability`):** Abandon the illusion of a “cured expert” treating a “broken specimen.” Existential givens (`grief, aging, uncertainty, death`) touch therapist and client alike; humility builds deep trust.\n**(2) Avoid Diagnostic Labeling (`Create a New Therapy for Each Patient`):** Premature diagnostic pigeonholing closes off phenomenological curiosity (`turning a living person into “a Borderline” or “a Depressive”`). Tailor the encounter to the unique individual.\n**(3) Here-and-Now Immediacy (`Process > Content`):** Shift gently from *“What happened last Tuesday with your boss?”* (**content**) to *“Notice how your voice drops whenever I ask what you want from me today”* (**process**)—linking in-session relational patterns directly to the client’s outside world.\n**(4) Disciplined Self-Disclosure (`Transparency vs. Exhibitionism`):** **Yalom (`2002`)** distinguishes *counterproductive confession* (`dumping personal problems onto the client`) from *therapeutic transparency* (`sharing immediate emotional reactions in the here-and-now—e.g., “When you apologize five times, I notice myself feeling held at arm’s length”—to illuminate interpersonal impact and normalize human struggle`).',
+          layer4_dialecticalObjections:
+            'Traditional Freudian analysts warn that therapist self-disclosure contaminates the **“blank screen”** needed to project pure transference, risking boundary blurring and role reversal. **Yalom (2002)** counters that the completely opaque “blank screen” is a myth anyway (`every posture, office book, and silence communicates`), and selective, client-centered **here-and-now disclosure** accelerates real corrective emotional experience far better than artificial coldness.',
+          layer5_expertFrontierAndTrap:
+            '**Boundary Trap (`Self-Disclosure Rule`):** Never interpret **Yalom’s (2002)** endorsement of therapist self-disclosure as encouraging casual buddy-chat or unloading the therapist’s own grief onto a paying client! Yalom insists on an iron filter: **“Does disclosing this right now genuinely serve *the client’s* healing and awareness?”**—if it merely relieves the therapist’s anxiety or gratifies ego, **withhold it**.',
+          primarySource: 'Irvin D. Yalom (2002), The Gift of Therapy, Harper Perennial, pp. 1–50',
+          recallAnchor: '**Yalom (`2002, pp. 1–50`):** **Fellow travelers** (shared human vulnerability) + **No rigid labeling** + **Here-and-Now Immediacy (`process over content`)** + **Client-serving self-disclosure**.',
+        },
+        {
+          id: 'u2_c3',
+          name: 'Applied Existential Techniques: Silence, Metaphor, Confrontation, Paradox & Modality Integration',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'Existential therapy famously resists cookbook technique manuals—yet Unit 2 trains students in four potent, phenomenologically grounded clinical moves—**Silence, Metaphor, Confrontation, and Paradox**—while clarifying how existential philosophy integrates coherently with **other therapeutic modalities** (`CBT, psychodynamic, person-centered`; **Mick Cooper 2016**; **Schneider & Krug 2010**). Rather than imposing tricks *onto* passive clients, each move invites deeper experiential awareness and freedom.',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine trying to rush a grieving friend with rapid-fire advice (`“Have you tried journaling? Look on the bright side!”`): the noise smothers what actually needs to surface. **Therapeutic Silence** clears away social small-talk so deeper existential truth can speak; **Metaphor** gives shape to wordless dread (`“living behind frosted glass”`); **Confrontation** holds up an honest mirror when a client hides in excuses; and **Paradox** (`like Frankl’s paradoxical intention`) breaks vicious spirals where fighting anxiety furiously only feeds it.',
+          layer3_deepMechanism:
+            'Master **the four Unit 2 techniques plus modality integration**:\n**(1) Silence (`Phenomenological Space`):** Not punitive coldness or therapist awkwardness, but **attentive, reverent spaciousness** allowing clients to sit with unscripted emotion, notice bodily tension, and hear their own evasive chatter fade.\n**(2) Metaphor (`Lived Phenomenological Language`):** Entering and unfolding the client’s own imagery (*“walking on eggshells,” “carrying an invisible backpack,” “treading water”*) rather than overwriting it with clinical jargon—allowing safe exploration of threatening existential themes (`van Deurzen 2002`).\n**(3) Confrontation (`Caring Challenge to Bad Faith`):** Gently yet firmly naming contradictions between a client’s **stated values** and **lived avoidance** (*“You say you long for closeness, yet every time someone asks how you feel, you joke and change the subject”*)—always grounded in **presence**, never hostility.\n**(4) Paradox (`Frankl’s Paradoxical Intention & Dereflection; van Deurzen’s Dialectical Tension`):** When **hyper-intention** worsens symptoms (`insomnia from trying desperately to sleep, panic from fearing blushing`), **paradoxical intention** invites the client humorously to *wish for the feared symptom* (`“try to sweat as impressively as possible!”`), creating self-detachment; **dereflection** shifts obsessive self-monitoring outward toward meaningful engagement; and **van Deurzen’s paradoxical framing** refuses false either/or binaries.\n**(5) Integrating with Other Modalities (`Cooper 2016; Schneider & Krug 2010`):** Because existential therapy is primarily an **overarching philosophical stance (`attitude toward existence`)** rather than a closed symptom protocol, clinicians can integrate CBT cognitive restructuring (`for panic spirals`), mindfulness (`for embodied grounding`), or psychodynamic insight (`for early attachment`)—**provided behavioral tools never obscure ultimate freedom and meaning**.',
+          layer4_dialecticalObjections:
+            'Purist existential phenomenologists (`such as strict British-school followers of van Deurzen`) warn that mixing CBT symptom-elimination techniques with existential inquiry risks **philosophical incoherence**: CBT often treats anxiety as an irrational distortion to eliminate, whereas existentialism treats anxiety as a **meaningful messenger of freedom**! **Mick Cooper (2016)** answers pragmatically via **pluralistic integration**: behavioral tools can stabilize acute panic *so that* the client gains breathing room to engage deeper existential questions, provided the therapist stays transparent about which lens is being used.',
+          layer5_expertFrontierAndTrap:
+            '**Technique Trap (`Paradoxical Intention ≠ Reverse Psychology Manipulation`):** Never confuse **Viktor Frankl’s Paradoxical Intention** with sneaky parental reverse psychology (`tricking someone into doing X by banning X`). Paradoxical intention is **transparent, collaborative, and grounded in uniquely human humor (`self-detachment`)**—never appropriate for suicidal despair or genuine trauma flashbacks where ironic exaggeration would harm rather than liberate.',
+          primarySource: 'E. van Deurzen (2002), pp. 45–91; I. Yalom (2002), pp. 1–50; V. Frankl (2006); M. Cooper (2016), Existential Therapies; Schneider & Krug (2010)',
+          recallAnchor: '**4 Techniques:** **Silence** (`spacious presence`), **Metaphor** (`unfolding client imagery`), **Confrontation** (`caring mirror to bad faith`), **Paradox** (`Frankl’s paradoxical intention + dereflection`); **Cooper (2016)**: existentialism works as an **integrative philosophical posture**.',
+        },
+        {
+          id: 'u2_c4',
+          name: 'Triad Practicum, Existential Crises, R. D. Laing & Clinical Ethics',
+          tier: 'Expert',
+          layer1_whatIsIt:
+            'Unit 2 grounds theory in **experiential supervision and ethical responsibility**: students practice inside **Practicum Triads (`Therapist, Client, Observer`)** supported by **guided peer feedback logs**; learn to distinguish **existential crises** (`ruptures of meaning, mortality shock, ontological insecurity`) from acute medical emergencies; and uphold **existential clinical ethics**—honoring client autonomy (`Beauvoir 2015`) without abandoning vulnerable persons in despair (`Camus 2013; R. D. Laing 1976`).',
+          layer2_whyItMattersAndAnalogy:
+            'No one learns existential presence solely from reading books—any more than a musician learns jazz without playing with a live ensemble and listening back to recordings. Inside a **Triad Practicum**, the **Therapist** feels the real anxiety of not having a clever scripted fix; the **Client** experiences how silence or confrontation actually lands emotionally; and the **Observer** spots subtle moments where the therapist rushed to rescue, labeled prematurely, or dodged the here-and-now! When real clients later face **dark existential crises** (`bereavement, suicidal questioning, identity collapse`), that embodied supervision prevents both **panic-driven control** and **neglectful hands-off relativism**.',
+          layer3_deepMechanism:
+            'Synthesize **practicum methodology, crisis dynamics, and existential ethics**:\n**(1) Triad Practicum & Group Supervision (`Unit 2 Core Methodology`):**\n  - *Therapist Role:* Practices phenomenological listening (`staying with uncertainty`), presence, and process tracking rather than “fixing.”\n  - *Client Role:* Explores an authentic personal theme (`not a fake theatrical crisis`), noticing when the therapist’s presence opens or closes space.\n  - *Observer Role:* Tracks **nonverbal shifts, moments of rushing/rescuing, missed metaphors, and power dynamics** for structured, non-judgmental **peer feedback logs**.\n**(2) Existential Crises & Ontological Insecurity (`R. D. Laing 1976; Camus 2013`):** In *The Divided Self* (`1976`), **R. D. Laing** shows how severe distress or psychosis can involve **ontological insecurity** (`engulfment, implosion, petrification`)—making standard behaviorist dismissal alienating (*also **Laing & Esterson 2016** on family mystification*). Meanwhile, **Albert Camus (2013, *The Myth of Sisyphus*)** treats **suicide** as the one truly serious philosophical problem, yet **rejects suicide** as false escape: authentic dignity lies in **lucid revolt** against the absurd.\n**(3) Ethical Considerations in Existential Therapy:** *(a)* **Non-imposition of meaning:** Never preach the therapist’s religion, politics, or lifestyle as “authentic”; *(b)* **Relational boundaries:** Yalom’s self-disclosure must never exploit client vulnerability or turn therapy into friendship; *(c)* **Duty of care vs. Autonomy:** When acute suicidal intent arises, ethical care requires balancing **Beauvoir’s respect for freedom (`2015`)** with **protective life-preserving intervention** (`safety planning, psychiatric collaboration`), never hiding behind philosophical neutrality while a life is at imminent risk.',
+          layer4_dialecticalObjections:
+            'Critics of **R. D. Laing (`1976`)** caution that romanticizing schizophrenia or deep crisis solely as “intelligible existential protest” can delay life-saving medical care or dangerously blame families (`Sanity, Madness and the Family`, 2016). Contemporary existential-humanistic clinicians (`Cooper 2016; van Deurzen 2010`) hold a balanced synthesis: **phenomenological empathy (`making the person’s terror intelligible`) works *alongside* prudent clinical risk assessment and medical referral whenever biological vulnerability or imminent self-harm threatens safety**.',
+          layer5_expertFrontierAndTrap:
+            '**Ethical Trap (`Radical Freedom ≠ Passive Non-Intervention in Suicide Risk`):** An advanced student might mistakenly argue: *“If Sartre says existence precedes essence and freedom is absolute, shouldn’t an existential therapist stay completely neutral even if a client plans suicide tonight?”* False! **Camus (`2013`)** explicitly refutes suicide as a surrender that *destroys* freedom rather than expressing it; **Beauvoir (`2015`)** ties ethics to preserving ongoing human freedom; and **existential clinical ethics** treats acute suicidal narrowing as a crisis of constricted possibility requiring active, caring protective engagement (`without shame or dehumanization`).',
+          primarySource: 'SBC 7 Unit 2 Syllabus; R. D. Laing (1976; 2016); Albert Camus (2013); Simone de Beauvoir (2015); E. van Deurzen (2002); I. Yalom (2002)',
+          recallAnchor: '**Triad (`Therapist–Client–Observer`)** builds embodied presence; **Laing (`1976`)**: **ontological insecurity**; **Camus (`2013`)**: **revolt ≠ suicide**; **Ethics**: never impose personal meaning, yet **intervene protectively** in imminent self-harm.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u2_a1',
+          title: 'van Deurzen’s Phenomenological Argument: Psychopathology as Paradoxical “Stuckness” Across the Four Worlds',
+          proponent: 'Emmy van Deurzen (2002)',
+          sourceWork: 'Existential Counselling and Psychotherapy in Practice (2nd ed., 2002, pp. 45–91)',
+          premises: [
+            'P1 (Four-Dimensional Structure): Human existence unfolds simultaneously across four irreducible domains—**`Umwelt`** (physical), **`Mitwelt`** (social), **`Eigenwelt`** (personal), and **`Überwelt`** (ideal/worldview).',
+            'P2 (Structural Paradox): Each dimension contains an inherent polarity (`e.g., vitality vs. mortality; belonging vs. solitude; integrity vs. vulnerability; meaning vs. futility`) that cannot be permanently eliminated without falsifying life.',
+            'P3 (Stuckness via Denial): Psychological “stuckness” arises whenever a person collapses one pole of a paradox (`e.g., pursuing total relational control to avoid rejection, or embracing nihilism to avoid disappointment`) and treats distress merely as a broken symptom.',
+          ],
+          bridgeRule:
+            'If human suffering expresses a distorted stance toward inescapable existential paradoxes across the Four Worlds, durable relief requires illuminating and rebalancing those tensions rather than suppressing symptoms alone.',
+          conclusion:
+            'Therefore, existential assessment maps client **stuckness across the Four Worlds** phenomenologically, enabling clients to face paradoxes with greater clarity, courage, and practical wisdom.',
+          classicObjection:
+            'Evidence-based manualized clinicians argue that standardized symptom scales (`PHQ-9, GAD-7`) provide objective, rapid triage that exploratory Four-Worlds mapping lacks.',
+          counterReply:
+            'van Deurzen (`2002`) replies that symptom checklists measure *how intensely* someone suffers without explaining *what dilemma in their lived world* generates that suffering—Four-Worlds mapping provides the existential context missing from mere scores.',
+        },
+        {
+          id: 'u2_a2',
+          title: 'Yalom’s Relational Argument: Why “Fellow Travelers” and Here-and-Now Immediacy Outperform Detached Technique',
+          proponent: 'Irvin D. Yalom (2002)',
+          sourceWork: 'The Gift of Therapy (2002, pp. 1–50)',
+          premises: [
+            'P1 (Relational Etiology of Distress): Many clients suffer from distorted interpersonal expectations (`fear of engulfment, dread of abandonment, compulsive pleasing`) that inevitably replay inside the therapy room itself.',
+            'P2 (Limitations of Detached Expertise): When a therapist hides behind rigid diagnostic labels and cold neutrality, the client receives intellectual commentary about *past* relationships rather than a corrective *present* encounter.',
+            'P3 (Therapeutic Microcosm): Meeting as **“fellow travelers”** using **here-and-now immediacy** (`attending to process over content`) and disciplined, client-serving **self-disclosure** gives the client immediate, safe feedback on how they affect and experience another human being.',
+          ],
+          bridgeRule:
+            'Real-time relational experience within a transparent, non-exploitative encounter transforms interpersonal patterns more directly than abstract third-person interpretation alone.',
+          conclusion:
+            'Therefore, authentic presence, here-and-now process work, and judicious therapist transparency constitute the primary healing engine of existential practice.',
+          classicObjection:
+            'Classical psychoanalytic and behavioral critics object that therapist self-disclosure risks shifting focus onto the therapist’s own personality and weakening clinical boundaries.',
+          counterReply:
+            'Yalom (`2002`) restricts self-disclosure strictly to **client-serving transparency** (`sharing immediate in-room reactions or universal human struggles only when it advances the client’s awareness`), preserving firm ethical boundaries while rejecting authoritarian distance.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Four Worlds (Umwelt, Mitwelt, Eigenwelt, Überwelt)',
+          transliteration: 'German: Umwelt / Mitwelt / Eigenwelt / Überwelt',
+          tradition: 'Existential Phenomenological Practice (Emmy van Deurzen 2002)',
+          literalMeaning: 'Around-world (physical), With-world (social), Own-world (personal), Over-world (ideal/spiritual)',
+          technicalMeaning: 'Four interconnected dimensions used to map a client’s lived world, value conflicts, and paradoxical “stuckness”—spanning physical limits (`Umwelt`), social relations (`Mitwelt`), self-identity (`Eigenwelt`), and overarching worldview/values (`Überwelt`).',
+          contrastTerm: 'Reductionist DSM Symptom Checklist',
+          sourceAnchor: 'Emmy van Deurzen (2002), Existential Counselling and Psychotherapy in Practice, pp. 45–91',
+        },
+        {
+          term: 'Paradoxical Intention & Dereflection',
+          tradition: 'Logotherapy (Viktor Frankl 2006)',
+          literalMeaning: 'Intending the feared symptom / turning attention outward',
+          technicalMeaning: '**Paradoxical intention** invites a client collaboratively and humorously to wish for the very anxiety symptom they fight (`breaking anticipatory hyper-intention`); **dereflection** redirects compulsive self-observation toward meaningful tasks or others.',
+          contrastTerm: 'Hyper-intention / Hyper-reflection',
+          sourceAnchor: 'Viktor E. Frankl (2006), Man’s Search for Meaning, pp. 65–96',
+        },
+        {
+          term: 'Here-and-Now Immediacy',
+          tradition: 'Existential-Relational Psychotherapy (Irvin Yalom 2002)',
+          literalMeaning: 'Immediate present-moment relational inquiry',
+          technicalMeaning: 'Focusing therapeutic attention on the **live interpersonal process unfolding right now between therapist and client**—treating the room as a social microcosm rather than merely dissecting outside anecdotes.',
+          contrastTerm: 'There-and-then abstract historical narration',
+          sourceAnchor: 'Irvin D. Yalom (2002), The Gift of Therapy, pp. 1–50',
+        },
+        {
+          term: 'Ontological Insecurity',
+          tradition: 'Existential Psychiatry (R. D. Laing 1976)',
+          literalMeaning: 'Insecurity regarding one’s very existence and identity',
+          technicalMeaning: 'A fragile experiential state in which a person lacks a stable sense of realness, autonomy, and temporal continuity—experiencing everyday contact as threats of **engulfment, implosion, or petrification**.',
+          contrastTerm: 'Primary Ontological Security',
+          sourceAnchor: 'R. D. Laing (1976), The Divided Self; Laing & Esterson (2016)',
+        },
+      ],
+    },
+  ],
+
+  assessments: {
+    mcqs: [
+      // =======================================================================
+      // UNIT 1 MCQs (8 ITEMS)
+      // =======================================================================
+      {
+        id: 'u1_q1',
+        unitNumber: 1,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Sartre (2007, pp. 17–55): Existence Precedes Essence & Bad Faith',
+        sourceAnchor: 'Jean-Paul Sartre (2007), Existentialism is a Humanism, pp. 17–55',
+        stem: 'When **Jean-Paul Sartre** declares in *Existentialism is a Humanism* (`2007, pp. 17–55`) that **“existence precedes essence”**, what foundational claim is he making about human beings?',
+        options: [
+          'Humans have no pre-written blueprint or fixed innate nature determining who they must become; they first exist in the world and subsequently define themselves through free choices and projects.',
+          'Human biological survival must chronologically come before any interest in philosophy or moral reflection.',
+          'Every individual possesses an eternal, unchangeable soul planted at birth that dictates their true vocation.',
+          'Social roles and childhood conditioning completely determine adult choices so moral responsibility is an illusion.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Sartre contrasts human reality with a manufactured **paper-knife** whose design (`essence`) exists in an artisan’s mind prior to production. Because no cosmic designer scripts human nature beforehand, humans first show up (`existence`), encounter their situation, and create their definition (`essence`) through action—making excuses of fixed determinism **bad faith (`mauvaise foi`)**.',
+        teachingTakeaway:
+          '**Sartre’s Core Inversion:** Unlike manufactured tools, humans have **no pre-written essence**—we define ourselves through lived projects.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Chronological Trivium',
+            whyTempting:
+              'Reads “precedes” purely as biological survival timeline.',
+            refutation:
+              'Sartre is making an **ontological claim** about the absence of a pre-given human nature, not merely saying babies eat before they read!',
+          },
+          2: {
+            trapName: 'Essentialist Reversal',
+            whyTempting:
+              'Restates classical theological/Platonic essentialism.',
+            refutation:
+              'Fixed pre-planted essence is the **exact doctrine Sartre refutes** (`essence precedes existence`).',
+          },
+          3: {
+            trapName: 'Hard Determinism (`Bad Faith`)',
+            whyTempting:
+              'Echoes deterministic psychology.',
+            refutation:
+              'Pretending conditioning destroys choice is **mauvaise foi (bad faith)**—precisely what Sartre and Betty Cannon reject!',
+          },
+        },
+      },
+      {
+        id: 'u1_q2',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Sartre (2007, pp. 17–55): Technical Meaning of “Despair” & “Anguish”',
+        sourceAnchor: 'Jean-Paul Sartre (2007), Existentialism is a Humanism, pp. 17–55',
+        stem: 'In *Existentialism is a Humanism* (`2007, pp. 17–55`), how does **Sartre** define the technical term **“despair” (`désespoir`)** as distinct from ordinary clinical hopelessness?',
+        options: [
+          'Total passive resignation resulting from believing human life is biologically doomed to chronic depression.',
+          'Confining ourselves to reckoning solely with what depends on our own will and realistic probabilities, without relying on wishful cosmic guarantees.',
+          'The panicked terror experienced specifically when confronting physical death in a hospital.',
+          'A neurotic defense mechanism invented by Freud to explain repressed childhood wishes.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'In his famous lecture (`2007, pp. 17–55`), Sartre explicitly defines **despair** (`désespoir`) in an active, unsentimental sense: we must act **without hope of external rescue** (`no God, no inevitable historical progress guaranteeing victory`), limiting our reckoning strictly to what lies within our power and realistic probabilities.',
+        teachingTakeaway:
+          '**Sartre’s “Despair”:** Not clinical depression—it means **acting decisively without cosmic guarantees**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Everyday Vocabulary Trap',
+            whyTempting:
+              'Reads “despair” with its ordinary emotional dictionary meaning.',
+            refutation:
+              'Sartre insists his existentialism is an **optimistic doctrine of action**, never quietist resignation!',
+          },
+          2: {
+            trapName: 'Fear vs. Anguish Confusion',
+            whyTempting:
+              'Links existential vocabulary vaguely to fear of death.',
+            refutation:
+              'That describes mortal fear (`or Heideggerian confrontation with mortality`), not Sartre’s definition of **despair**.',
+          },
+          3: {
+            trapName: 'Freudian Attribution Error',
+            whyTempting:
+              'Blends psychoanalysis into Sartre.',
+            refutation:
+              'Freud’s drive-defense framework is precisely what Sartre (`and Betty Cannon 1991`) challenges.',
+          },
+        },
+      },
+      {
+        id: 'u1_q3',
+        unitNumber: 1,
+        tier: 'Advanced',
+        questionType: 'Assertion-Reason',
+        topic: 'Rollo May (1983, pp. 23–52): Ontological vs. Neurotic Anxiety',
+        sourceAnchor: 'Rollo May (1983), The Discovery of Being, pp. 23–52',
+        stem: 'Consider the following two statements from **Rollo May’s** *The Discovery of Being* (`1983, pp. 23–52`):\n**Assertion [A]:** Existential psychotherapy does not aim to eliminate all anxiety from human life.\n**Reason [R]:** According to Rollo May, **ontological (normal) anxiety** is a proportionate, unrepressed response to threats to existence and freedom that accompanies creative growth—unlike **neurotic anxiety**, which relies on repression and shrinks one’s world.\nChoose the right evaluation:',
+        options: [
+          'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
+          '[A] is true, but [R] is false.',
+          'Both [A] and [R] are true, and [R] IS the exact explanation of [A].',
+          '[A] is false, but [R] is true.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Both **[A]** and **[R]** accurately capture **Rollo May (`1983, pp. 23–52`)** (`aligned with Kierkegaard and Tillich 1952`). Because **normal/ontological anxiety** alerts a person that freedom and cherished values are at stake, erasing all anxiety via sedatives or avoidance would numb authentic living; therapy targets **neurotic repression**, transforming unavoidable ontological anxiety into constructive courage.',
+        teachingTakeaway:
+          '**Rollo May’s Distinction:** Therapy dissolves **neurotic constriction**, not healthy **ontological anxiety**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Explanation Disconnect',
+            whyTempting:
+              'Recognizes both claims yet misses the causal “why”.',
+            refutation:
+              '[R] directly explains *why* existentialists refuse to eradicate all anxiety: healthy ontological anxiety signals freedom!',
+          },
+          1: {
+            trapName: 'Neurotic-Only Misreading',
+            whyTempting:
+              'Assumes May views all anxiety as neurotic.',
+            refutation:
+              'May’s landmark contribution (`pp. 23–52`) is precisely separating **normal/ontological** from **neurotic** anxiety.',
+          },
+          3: {
+            trapName: 'Medical-Model Bias',
+            whyTempting:
+              'Assumes all psychotherapy aims at zero anxiety.',
+            refutation:
+              'Existential therapy explicitly rejects tranquilizing normal existential tension (`May 1983; Frankl 2006`).',
+          },
+        },
+      },
+      {
+        id: 'u1_q4',
+        unitNumber: 1,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Irvin Yalom (1980, pp. 3–42): The Four Ultimate Givens of Existence',
+        sourceAnchor: 'Irvin D. Yalom (1980), Existential Psychotherapy, pp. 3–42',
+        stem: 'Which exact quartet constitutes **Irvin Yalom’s Four Ultimate Concerns (Givens of Existence)** in *Existential Psychotherapy* (`1980, pp. 3–42`)?',
+        options: [
+          'Id, Ego, Superego, and Libido',
+          'Biological survival, Social status, Wealth, and Pleasure',
+          'Physical, Social, Personal, and Spiritual Worlds',
+          'Death, Freedom, Isolation, and Meaninglessness',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'In *Existential Psychotherapy* (`1980, pp. 3–42`), **Yalom** organizes existential dynamic conflict around **four inescapable givens**: **Death** (`mortality vs. wish to continue`), **Freedom** (`groundless authorship vs. wish for structure`), **Isolation** (`fundamental existential aloneness vs. wish for fusion`), and **Meaninglessness** (`creating purpose in an indifferent universe`).',
+        teachingTakeaway:
+          '**Yalom’s Quartet:** **Death, Freedom, Isolation, Meaninglessness** (`Unit 1`)—never confuse with **van Deurzen’s Four Worlds** (`Unit 2`)!',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Freudian Structural Swap',
+            whyTempting:
+              'Famous psychodynamic quartet.',
+            refutation:
+              'Those are **Freud’s** tripartite structural/drive terms, which Yalom contrasts against his existential model.',
+          },
+          1: {
+            trapName: 'Everyday Drives Distractor',
+            whyTempting:
+              'Common sociological goals.',
+            refutation:
+              'Not Yalom’s clinical-existential ultimate concerns.',
+          },
+          2: {
+            trapName: 'Cross-Author Swap (`van Deurzen`)',
+            whyTempting:
+              'Also a famous four-part existential framework on the syllabus!',
+            refutation:
+              'The **Four Worlds** (`Umwelt, Mitwelt, Eigenwelt, Überwelt`) belong to **Emmy van Deurzen (2002)** in Unit 2, not Yalom’s Four Givens.',
+          },
+        },
+      },
+      {
+        id: 'u1_q5',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Viktor Frankl (2006, pp. 65–96): Will to Meaning, Existential Vacuum & Noö-dynamics',
+        sourceAnchor: 'Viktor E. Frankl (2006), Man’s Search for Meaning, pp. 65–96',
+        stem: 'According to **Viktor Frankl** in *Man’s Search for Meaning* (`2006, pp. 65–96`), why is the psychiatric pursuit of **“homeostasis”** (`a completely tensionless, conflict-free inner state`) misguided for mental health?',
+        options: [
+          'Because only biological instincts (`Freud’s pleasure principle`) determine human survival.',
+          'Because suffering should be actively sought for its own sake even when avoidable.',
+          'Because healthy human existence requires **noö-dynamics**—the creative tension between who we currently are and a concrete meaning or task yet to be fulfilled—whose absence creates the **existential vacuum**.',
+          'Because totalitarianism is the only effective cure for “Sunday neurosis”.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Frankl (`2006, pp. 65–96`) directly challenges classical **homeostasis theory**: stripping away meaningful tension leaves people trapped in an **existential vacuum** (`manifested as boredom and “Sunday neurosis”`). What humans actually need is **noö-dynamics**—the polar tension between **actual being** and **meaningful potential (`something worth living or striving for`)**.',
+        teachingTakeaway:
+          '**Frankl (`pp. 65–96`):** Mental health thrives on **noö-dynamic meaning-tension**, NOT tensionless homeostasis; avoidable suffering should be eased, while unavoidable suffering invites **tragic optimism**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Freudian Drive Reduction',
+            whyTempting:
+              'Appears in Frankl’s contrast against psychoanalysis.',
+            refutation:
+              'Frankl explicitly subordinates Freud’s **will to pleasure** and Adler’s **will to power** to the primary **will to meaning**.',
+          },
+          1: {
+            trapName: 'Masochism Distortion',
+            whyTempting:
+              'Misreads Frankl’s remarks on suffering.',
+            refutation:
+              'Frankl explicitly stresses that **unnecessary suffering is masochistic, never heroic**—attitudinal values apply specifically to *unavoidable* suffering!',
+          },
+          3: {
+            trapName: 'Symptom-as-Cure Flip',
+            whyTempting:
+              'Quotes a real term from Frankl (`totalitarianism`).',
+            refutation:
+              'Frankl diagnoses **conformism and totalitarianism** as **pathological symptoms** of the existential vacuum, never its cure!',
+          },
+        },
+      },
+      {
+        id: 'u1_q6',
+        unitNumber: 1,
+        tier: 'Advanced',
+        questionType: 'Formal-Logic',
+        topic: 'Formal Structure of Yalom’s Dynamic Model & Sartrean Freedom-Responsibility Entailment',
+        sourceAnchor: 'Yalom (1980), pp. 3–42; Sartre (2007), pp. 17–55',
+        stem: 'Reconstruct the logical inference contrasting **Freudian** and **Yalomian** dynamic conflict alongside **Sartrean responsibility**:\n`P1`: If a person confronts **Freedom** (`groundlessness`) or **Death** directly, existential anxiety arises (`A → E`).\n`P2`: When existential anxiety feels unbearable, rigid defensive symptoms emerge (`E → D`).\n`P3`: Clinically, a client displays defensive symptoms `D` while denying that `A` (`awareness of freedom/mortality`) plays any role (`claiming “I am purely a helpless victim of past wiring”`).\nUnder **Sartre (`2007`)**, **Cannon (`1991`)**, and **Yalom (`1980`)**, which logical diagnosis follows rigorously?',
+        options: [
+          'Denying authorship (`claiming pure helplessness`) functions as a **secondary defense (`bad faith`)** shielding against the anxiety `E` triggered by confronting `A`—so therapy must restore awareness of `A` rather than confirming victimhood.',
+          'Because `D` is present, `A → E` is deductively falsified by *Modus Tollens*.',
+          'If symptoms `D` exist, then `A` cannot logically exist in consciousness (`¬A` is proven true).',
+          'Relieving `D` requires permanently eliminating human freedom `A` through deterministic reconditioning.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Using Yalom’s causal-dynamic chain (**`Awareness of Ultimate Given (A) → Existential Anxiety (E) → Defense (D)`**), rigid victimhood (`“I have zero choice”`) exemplifies **Sartrean bad faith** functioning precisely as **`D`**—a shield built to mute **`E`** (`the anguish of groundless freedom`). Confirming pure helplessness (`D`) deepens bad faith; therapy gently uncovers **`A`** (`agency and finitude`) so the client faces **`E`** courageously without compulsive defenses.',
+        teachingTakeaway:
+          '**Dynamic Logic (`Yalom + Sartre/Cannon`):** Deterministic excuses aren’t proof against freedom—they are **defensive flight (`D`)** away from freedom’s anxiety (`E`)!',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Invalid Modus Tollens',
+            whyTempting:
+              'Drops a crisp Latin logic label (`Modus Tollens`).',
+            refutation:
+              'Modus Tollens requires `¬E` (`or ¬D`) to negate `A`; here `D` is *present*, supporting the chain rather than falsifying `A → E`!',
+          },
+          2: {
+            trapName: 'Denial Mistaken for Proof',
+            whyTempting:
+              'Takes the client’s surface self-report at face value.',
+            refutation:
+              'In both Yalom and Cannon (`prereflective consciousness`), defensive denial hides awareness of `A` rather than disproving its existential presence.',
+          },
+          3: {
+            trapName: 'Antithetical Deterministic Fix',
+            whyTempting:
+              'Proposes erasing anxiety by erasing freedom.',
+            refutation:
+              'Human freedom (`A`) is an ontological given that cannot be abolished (`except in bad faith`); therapy expands agency rather than eliminating it.',
+          },
+        },
+      },
+      {
+        id: 'u1_q7',
+        unitNumber: 1,
+        tier: 'Expert',
+        questionType: 'Multi-Statement',
+        topic: 'Heidegger, Betty Cannon (1991), Rollo May (1983) & Yalom’s Three Isolations',
+        sourceAnchor: 'Heidegger (1962); Betty Cannon (1991); Yalom (1980); May (1983)',
+        stem: 'Evaluate the following three advanced statements across **Unit 1**:\n(I) **Betty Cannon (`1991`)** argues that **Sartre’s existential psychoanalysis** replaces Freud’s mechanistic unconscious drives with a person’s freely chosen **fundamental project** and **prereflective consciousness**.\n(II) In **Yalom (`1980`)**, **existential isolation** is completely cured once a client develops strong social skills and enters a warm marriage (`eliminating interpersonal loneliness`).\n(III) **Heidegger’s** `Being-toward-death` (`Sein-zum-Tode`) pulls `Dasein` out of anonymous everyday conformity (`das Man` / “the They”) into owning its finite, non-transferable possibilities (`authenticity`).\nWhich statements are accurate?',
+        options: [
+          '(I) only',
+          '(I) and (III) only',
+          '(II) and (III) only',
+          '(I), (II), and (III)',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Statements **(I)** and **(III)** are exact: **Betty Cannon (`1991`)** reconstructs clinical metatheory around Sartrean **prereflective choice and fundamental projects** rather than mechanical drives, and **Heidegger (`1962`)** shows how owning mortality (`Sein-zum-Tode`) breaks the tranquillized herd grip of `das Man`. Statement **(II)** commits Yalom’s classic trap: **existential isolation** is an unbridgeable ontological gulf that persists even inside loving intimacy—marriage cures *interpersonal loneliness*, never *existential isolation*!',
+        teachingTakeaway:
+          '**Expert Guard:** **Interpersonal loneliness ≠ Existential isolation** (`Yalom 1980`); **Cannon (`1991`)**: **fundamental project** replaces Freudian drive mechanics.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Missed Heideggerian Core',
+            whyTempting:
+              'Confirmed Cannon safely, hesitated on Heidegger.',
+            refutation:
+              '(III) states Heidegger’s central link between **`Sein-zum-Tode`**, **`das Man`**, and **authenticity** (`Being and Time`).',
+          },
+          2: {
+            trapName: 'Conflated Isolation Types in (II)',
+            whyTempting:
+              'Sounds warm and therapeutic (`“loving marriage heals isolation!”`).',
+            refutation:
+              'Yalom (`1980`) insists even the deepest love leaves **existential isolation** intact—love lets two solitary beings *touch across the abyss*, not erase it!',
+          },
+          3: {
+            trapName: 'Uncritical “All True” Pick',
+            whyTempting:
+              'All three drop genuine syllabus terms.',
+            refutation:
+              'Statement (II) directly contradicts Yalom’s separation of **interpersonal** vs. **existential** isolation.',
+          },
+        },
+      },
+      {
+        id: 'u1_q8',
+        unitNumber: 1,
+        tier: 'Expert',
+        questionType: 'Multi-Statement',
+        topic: 'Philosophy vs. Psychotherapy, Beauvoir (2015) & Therapeutic Presence',
+        sourceAnchor: 'May (1983); Sartre (2007); Beauvoir (2015); van Deurzen (2002)',
+        stem: 'Examine three nuanced claims linking **existential philosophy** with **the therapeutic encounter**:\n(I) **Philosophical existentialism** and **psychotherapeutic existentialism** are strictly identical: the therapist’s main clinical job is delivering lectures on Kierkegaard and Heidegger.\n(II) In **Simone de Beauvoir’s** *The Ethics of Ambiguity* (`2015`), genuine moral freedom cannot stay narcissistic—willing one’s own authentic freedom logically requires willing the **freedom of others**.\n(III) **Authentic therapeutic presence** (`May 1983; Yalom 1980`) means treating the client as a unique living subject (`I-Thou`) rather than a diagnostic object, while holding disciplined ethical responsibility rather than venting unfiltered therapist impulses.\nWhich statements are valid?',
+        options: [
+          '(I) and (II) only',
+          '(I) and (III) only',
+          '(II) only',
+          '(II) and (III) only',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Statements **(II)** and **(III)** are rock-solid: **Beauvoir (`2015`)** anchors relational ethics in mutual freedom (`never reducing others to mere instruments`), and **May/Yalom** define therapeutic presence as disciplined, responsive human encounter rather than cold objectification or impulsive self-indulgence. Statement **(I)** collapses the syllabus’s explicit **distinction between philosophical and psychotherapeutic existentialism**—lecturing a distressed client on ontology substitutes intellectualization for healing presence!',
+        teachingTakeaway:
+          '**Therapy ≠ Philosophy Lecture:** Existential philosophy clarifies ontology; **psychotherapy** translates it into **disciplined I-Thou presence** honoring mutual freedom (`Beauvoir`).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Academic Intellectualization Trap',
+            whyTempting:
+              'Confuses studying existentialism with doing existential therapy.',
+            refutation:
+              'Unit 1 explicitly distinguishes **philosophical** from **psychotherapeutic** existentialism; lecturing clients is anti-therapeutic avoidance.',
+          },
+          1: {
+            trapName: 'Included False (I)',
+            whyTempting:
+              'Saw Kierkegaard and Heidegger named positively.',
+            refutation:
+              'Re-read (I): it claims both enterprises are “strictly identical” and advocates lecturing clients—explicitly rejected by May and Yalom!',
+          },
+          2: {
+            trapName: 'Missed Disciplined Presence',
+            whyTempting:
+              'Caught (I)’s error and (II)’s truth, doubted (III).',
+            refutation:
+              '(III) accurately reflects May’s (`1983`) warning that presence requires **disciplined client-focused authenticity**, not venting moods.',
+          },
+        },
+      },
+
+      // =======================================================================
+      // UNIT 2 MCQs (8 ITEMS)
+      // =======================================================================
+      {
+        id: 'u2_q1',
+        unitNumber: 2,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'van Deurzen (2002, pp. 45–91): Mapping “Stuckness” Across the Four Worlds',
+        sourceAnchor: 'Emmy van Deurzen (2002), Existential Counselling and Psychotherapy in Practice, pp. 45–91',
+        stem: 'A client arrives exhausted from ignoring sleep and chronic pain while simultaneously terrified that if her secular political ideals collapse, life holds zero meaning. Using **Emmy van Deurzen’s Four Worlds (`2002, pp. 45–91`)**, which two dimensions of existence are most directly highlighted by **(a) bodily limits/fatigue** and **(b) secular ideological worldview/ultimate values**?',
+        options: [
+          '(a) **`Eigenwelt`** and (b) **`Mitwelt`**',
+          '(a) **`Mitwelt`** and (b) **`Eigenwelt`**',
+          '(a) **`Umwelt`** (physical/biological world) and (b) **`Überwelt`** (spiritual/ideal worldview dimension)',
+          '(a) **`Überwelt`** and (b) **`Umwelt`**',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'In **van Deurzen (`2002, pp. 45–91`)**, **`Umwelt`** encompasses our relationship with the **physical environment, body, health, aging, and mortality**, whereas **`Überwelt`** covers our **overarching worldview, guiding values, and sense of ultimate meaning**—explicitly including secular philosophies, ethics, or political ideals (`not solely organized religion!`).',
+        teachingTakeaway:
+          '**Four Worlds Quick Map:** **`Umwelt`** = body/material; **`Mitwelt`** = social/public; **`Eigenwelt`** = personal/self; **`Überwelt`** = values/worldview (`religious OR secular`).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Personal/Social Misplacement',
+            whyTempting:
+              'Links personal habits to Eigenwelt.',
+            refutation:
+              'Sleep, somatic exhaustion, and physical limits sit squarely in **`Umwelt`** (`physical world`), while ultimate ideals sit in **`Überwelt`**.',
+          },
+          1: {
+            trapName: 'Double Swap',
+            whyTempting:
+              'Mixes German terms.',
+            refutation:
+              '`Mitwelt` is the **social world with others**; `Eigenwelt` is the **private self-world**.',
+          },
+          3: {
+            trapName: 'Inverted Poles',
+            whyTempting:
+              'Right two terms, swapped order.',
+            refutation:
+              '`Umwelt` = “around-world” (physical); `Überwelt` = “over-world” (ideal/meaning).',
+          },
+        },
+      },
+      {
+        id: 'u2_q2',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Yalom (2002, pp. 1–50): “Fellow Travelers” & Here-and-Now Immediacy',
+        sourceAnchor: 'Irvin D. Yalom (2002), The Gift of Therapy, pp. 1–50',
+        stem: 'In *The Gift of Therapy* (`2002, pp. 1–50`), what clinical posture does **Irvin Yalom** capture with the phrase **“fellow travelers”** alongside his emphasis on the **here-and-now**?',
+        options: [
+          'Therapists should become close personal friends who socialize with clients outside sessions to abolish all boundaries.',
+          'Therapists and clients share the same human vulnerability to existential givens—rejecting detached diagnostic superiority while using live in-session **here-and-now** interactions (`process over content`) to illuminate relational patterns.',
+          'Therapists must rigidly enforce a Freudian “blank screen” and never share any immediate emotional reaction.',
+          'Therapists should administer identical standardized worksheets to every client regardless of unique history.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Opening *The Gift of Therapy* (`2002, pp. 1–50`), **Yalom** urges clinicians to view themselves and patients as **“fellow travelers”** (`borrowed from Rilke`) facing mortality, choice, and uncertainty together—avoiding DSM stereotyping (`“create a new therapy for each patient”`) and working in the **here-and-now** rather than remaining purely in abstract past storytelling.',
+        teachingTakeaway:
+          '**Yalom (`2002`):** **“Fellow travelers”** dissolves clinical arrogance (`without erasing professional boundaries`) and activates **here-and-now relational immediacy**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Boundary-Collapse Error',
+            whyTempting:
+              'Misreads egalitarian warmth as dual-relationship friendship.',
+            refutation:
+              'Yalom maintains strict **client-centered professional boundaries**—fellow travelers still honor the asymmetrical therapeutic frame.',
+          },
+          2: {
+            trapName: 'Orthodox Blank-Screen Dogma',
+            whyTempting:
+              'Standard classical psychoanalytic rule.',
+            refutation:
+              'Yalom (`pp. 1–50`) explicitly critiques rigid blank-screen opacity in favor of **disciplined transparency**.',
+          },
+          3: {
+            trapName: 'Manualized Cookbook Trap',
+            whyTempting:
+              'Sounds “evidence-based”.',
+            refutation:
+              'Yalom literally instructs therapists to **“create a new therapy for each patient”** and avoid rigid diagnosis.',
+          },
+        },
+      },
+      {
+        id: 'u2_q3',
+        unitNumber: 2,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Applied Techniques: Silence, Metaphor & Confrontation',
+        sourceAnchor: 'van Deurzen (2002), pp. 45–91; Yalom (2002), pp. 1–50',
+        stem: 'During an existential counselling session, a client repeatedly claims *“I desperately want deeper friendships,”* yet smoothly changes the topic with a joke every time the therapist gently invites him to linger on present loneliness. Which Unit 2 micro-skill is the therapist using when saying warmly: **“I notice that whenever we touch your loneliness, humor steps in to steer us away—what happens inside if we pause with that feeling for a moment?”**',
+        options: [
+          '**Caring existential confrontation** paired with **here-and-now immediacy** (`gently mirroring avoidance without hostility`).',
+          'Punitive silent treatment designed to shame the client into obedience.',
+          'Premature DSM diagnostic labeling.',
+          'Dereflection toward external hobby tasks.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Existential **confrontation** is never aggressive lecturing; it is a **caring, observational mirror** calling attention to an immediate discrepancy between a client’s **stated value** (`deep connection`) and **live avoidance** (`deflecting via humor`), inviting the client back into honest choice in the **here-and-now**.',
+        teachingTakeaway:
+          '**Existential Confrontation:** Warm, non-judgmental mirroring of **lived contradictions** in the present moment.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Hostile Caricature',
+            whyTempting:
+              'Misreads “confrontation” via everyday aggressive usage.',
+            refutation:
+              'Clinical confrontation is respectful and inviting (`“what happens if we pause?”`), never punitive shaming.',
+          },
+          2: {
+            trapName: 'Diagnostic Reduction',
+            whyTempting:
+              'Psychiatric buzzword.',
+            refutation:
+              'No diagnostic label is assigned; the therapist describes **observable process**!',
+          },
+          3: {
+            trapName: 'Frankl Technique Swap',
+            whyTempting:
+              'Syllabus term from logotherapy.',
+            refutation:
+              '**Dereflection** shifts focus *away* from hyper-reflective anxiety toward external tasks, whereas this move invites staying *with* the avoided emotion.',
+          },
+        },
+      },
+      {
+        id: 'u2_q4',
+        unitNumber: 2,
+        tier: 'Advanced',
+        questionType: 'Assertion-Reason',
+        topic: 'Frankl’s Paradoxical Intention & van Deurzen’s Dialectical Paradox',
+        sourceAnchor: 'Frankl (2006), pp. 65–96; van Deurzen (2002), pp. 45–91',
+        stem: 'Analyze the following Assertion and Reason regarding **paradox** in Unit 2:\n**Assertion [A]:** In **paradoxical intention**, a client suffering from anticipatory panic over blushing or insomnia may be invited collaboratively to try *intentionally* to blush as brightly as possible or stay awake as long as possible.\n**Reason [R]:** Because **hyper-intention** (`trying desperately to force sleep or stop blushing`) fuels anticipatory anxiety, playfully wishing for the feared symptom activates human **self-detachment and humor**, collapsing the self-reinforcing anxiety loop.\nSelect the correct option:',
+        options: [
+          '[A] is true, but [R] is false.',
+          '[A] is false, but [R] is true.',
+          'Both [A] and [R] are true, but [R] is NOT the explanation of [A].',
+          'Both [A] and [R] are true, and [R] IS the exact explanation of [A].',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Both **[A]** and **[R]** precisely state **Viktor Frankl’s (2006)** classic logotherapeutic mechanism of **paradoxical intention**. Anticipatory anxiety (`fear brings about what one fears`) worsens via forced control (**hyper-intention**); inviting humorous exaggeration creates **self-detachment**, breaking the feedback spiral (`though clinicians must exclude acute self-harm/suicidal risk where ironic exaggeration would be unsafe`).',
+        teachingTakeaway:
+          '**Paradoxical Intention:** Humor + **self-detachment** break **hyper-intention’s** vicious cycle.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Anti-Humor Skepticism',
+            whyTempting:
+              'Assumes clinical therapy never uses humor.',
+            refutation:
+              'Frankl explicitly highlights **humor** as an essential human capacity for **self-detachment**!',
+          },
+          1: {
+            trapName: 'Mechanism-Without-Practice',
+            whyTempting:
+              'Agrees with theory, rejects concrete insomnia/blushing examples.',
+            refutation:
+              'Insomnia and sweating/blushing are literally Frankl’s textbook examples of paradoxical intention (`2006`).',
+          },
+          2: {
+            trapName: 'Causal Blindspot',
+            whyTempting:
+              'Fails to connect hyper-intention directly to why paradoxical intention works.',
+            refutation:
+              '[R] explains the exact psychological engine behind [A].',
+          },
+        },
+      },
+      {
+        id: 'u2_q5',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        questionType: 'Conceptual',
+        topic: 'Integrating Existential Therapy with Other Modalities (`Cooper 2016; Schneider & Krug 2010`)',
+        sourceAnchor: 'Mick Cooper (2016), Existential Therapies; Schneider & Krug (2010)',
+        stem: 'How do **Mick Cooper (`2016`)** and **Schneider & Krug (`2010`)** best characterize the integration of **existential therapy with other modalities** (`such as CBT or psychodynamic work`)?',
+        options: [
+          'Existential therapy forbids using any structured behavioral or mindfulness tools because freedom rejects all practical exercises.',
+          'Existential therapy is simply a sub-branch of Cognitive Behavioral Therapy focused solely on disputing irrational thoughts.',
+          'Existential therapy functions primarily as an overarching **philosophical and relational posture** (`honoring freedom, meaning, and lived experience`) that can thoughtfully integrate behavioral, mindfulness, or psychodynamic tools without reducing the client to mere mechanics.',
+          'Integrating modalities means randomly switching techniques every ten minutes without telling the client or maintaining conceptual coherence.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          '**Cooper (`2016`)** and **Schneider & Krug (`2010`)** emphasize that existential therapy is defined less by a rigid inventory of proprietary techniques than by an **overarching phenomenological-existential stance**. Within a pluralistic, coherent frame, cognitive or grounding exercises can ease acute panic *in service of* broader existential exploration—provided the therapist remains transparent and never reduces existential questions to mere symptom repair.',
+        teachingTakeaway:
+          '**Pluralistic Coherence (`Cooper 2016`):** Existentialism is an **integrative philosophical posture**, not an anti-technique dogma nor haphazard eclecticism.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Purist Caricature',
+            whyTempting:
+              'Exaggerates existential suspicion of “technique”.',
+            refutation:
+              'Unit 2 explicitly teaches **Integrating Existential Therapy with Other Modalities** rather than purist isolation.',
+          },
+          1: {
+            trapName: 'CBT Absorption Error',
+            whyTempting:
+              'Notices both talk about beliefs and anxiety.',
+            refutation:
+              'Existential therapy treats ontological anxiety as meaningful rather than merely a “cognitive distortion”.',
+          },
+          3: {
+            trapName: 'Blind Eclecticism Trap',
+            whyTempting:
+              'Confuses disciplined integration with random grab-bag mixing.',
+            refutation:
+              'Cooper (`2016`) insists integration must stay **philosophically coherent and collaboratively transparent**.',
+          },
+        },
+      },
+      {
+        id: 'u2_q6',
+        unitNumber: 2,
+        tier: 'Advanced',
+        questionType: 'Formal-Logic',
+        topic: 'Deontic & Clinical Boundary Logic of Yalom’s Self-Disclosure (`2002, pp. 1–50`)',
+        sourceAnchor: 'Irvin D. Yalom (2002), The Gift of Therapy, pp. 1–50',
+        stem: 'Formalize **Yalom’s ethical filter for therapist self-disclosure** (`2002, pp. 1–50`):\nLet `P(d)` = “Disclosure `d` is permitted/therapeutically indicated”; `S(d)` = “`d` genuinely serves the client’s awareness or healing”; `R(d)` = “`d` primarily relieves the therapist’s own anxiety or vanity.”\nUnder Yalom’s strict clinical norm: `∀d (P(d) → (S(d) ∧ ¬R(d)))`.\nSuppose during a triad practicum, a student-therapist blurts out a 10-minute personal breakup story mainly to soothe their own discomfort with silence (`R(d)` holds, `¬S(d)` holds). What follows validly?',
+        options: [
+          'Because `S(d)` holds partially, the disclosure is justified as “fellow-traveler authenticity.”',
+          'By contraposition (`¬S(d) ∨ R(d) ⊢ ¬P(d)`), the disclosure is **not therapeutically permitted (`¬P(d)`)**—violating Yalom’s client-centered boundary even though Yalom supports selective here-and-now transparency.',
+          'Because Yalom rejects the blank screen, `∀d P(d)` (`all personal disclosures are permitted`) holds automatically.',
+          'The Observer in the triad should praise the therapist for eliminating silence regardless of `R(d)`.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Applying **Modus Tollens / Contraposition** to `P(d) → (S(d) ∧ ¬R(d))`: since `¬S(d)` and `R(d)` are true, the consequent `(S(d) ∧ ¬R(d))` is false, rigorously yielding **`¬P(d)`**. **Yalom (`2002, pp. 1–50`)** champions transparent **here-and-now reactions** (`e.g., “I feel pushed away right now”`) and normalizing vulnerability *only* when **`S(d) ∧ ¬R(d)`** holds—never reckless self-indulgent confession!',
+        teachingTakeaway:
+          '**Yalom’s Disclosure Rule:** **Permitted iff client-serving (`S(d)`) AND non-self-indulgent (`¬R(d)`)**—rejecting both rigid opacity and therapist exhibitionism.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Pseudo-Authenticity Excuse',
+            whyTempting:
+              'Hijacks “fellow travelers” to excuse weak boundaries.',
+            refutation:
+              'Given `¬S(d)` and `R(d)`, claiming partial benefit contradicts the stated clinical premise.',
+          },
+          2: {
+            trapName: 'All-or-Nothing Quantifier Fallacy',
+            whyTempting:
+              'Jumps from “not blank-screen” (`¬□¬P`) to “anything goes” (`∀d P(d)`).',
+            refutation:
+              'Rejecting total prohibition never implies universal permission!',
+          },
+          3: {
+            trapName: 'Silence-Phobia Error',
+            whyTempting:
+              'Novice therapists often fear silence in triads.',
+            refutation:
+              'Rushing to fill **silence** with personal chatter destroys one of Unit 2’s core therapeutic tools.',
+          },
+        },
+      },
+      {
+        id: 'u2_q7',
+        unitNumber: 2,
+        tier: 'Advanced',
+        questionType: 'Conceptual',
+        topic: 'Triad Practicum (`Therapist–Client–Observer`) & Guided Peer Feedback',
+        sourceAnchor: 'SBC 7 Unit 2 Syllabus: Practical Activities & Supervision',
+        stem: 'In SBC 7’s **Triad Practicum** (`Therapist, Client, Observer`), what is the distinct pedagogical responsibility of the **Observer** during guided feedback and group supervision?',
+        options: [
+          'To interrupt the session repeatedly whenever the Therapist pauses in silence, taking over the counselling.',
+          'To assign an official psychiatric diagnosis to the Client at the end of the 15-minute exercise.',
+          'To compete with the Therapist by offering better advice after the Client finishes speaking.',
+          'To track **process dynamics unobtrusively**—noting moments of genuine presence, rushed “fixing,” missed client metaphors, shifts in body language, and ethical boundaries—and offer **descriptive, non-judgmental feedback** afterward.',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Triad practicum trains existential self-awareness experientially: while **Therapist** and **Client** stay immersed in live **I-Thou encounter**, the **Observer** acts as a phenomenological witness tracking **micro-processes** (`rushing to rescue, breaking silence prematurely, ignoring here-and-now cues, imposing values`) to feed structured **peer feedback logs** and group supervision.',
+        teachingTakeaway:
+          '**Observer Role:** Silent witness to **process, presence, metaphor, and rescuing impulses**—delivering grounded, non-shaming descriptive feedback.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Frame-Breaking Intrusion',
+            whyTempting:
+              'Feels eager to help.',
+            refutation:
+              'Interrupting destroys the dyadic **here-and-now container** needed for authentic exploration.',
+          },
+          1: {
+            trapName: 'Diagnostic-Overreach Error',
+            whyTempting:
+              'Mimics medical rounds.',
+            refutation:
+              'Practicum triads focus on existential dialogue and micro-skills, never diagnosing peers.',
+          },
+          2: {
+            trapName: 'Advice-Contest Trap',
+            whyTempting:
+              'Confuses supervision with giving clever tips.',
+            refutation:
+              'Existential supervision examines **how the therapist was present**, not who invents slicker advice.',
+          },
+        },
+      },
+      {
+        id: 'u2_q8',
+        unitNumber: 2,
+        tier: 'Expert',
+        questionType: 'Multi-Statement',
+        topic: 'Existential Crises, R. D. Laing (`1976`), Camus (`2013`) & Clinical Ethics',
+        sourceAnchor: 'R. D. Laing (1976); Albert Camus (2013); Simone de Beauvoir (2015); van Deurzen (2002)',
+        stem: 'Evaluate three critical propositions concerning **existential crises and clinical ethics**:\n(I) **R. D. Laing (`1976`, *The Divided Self*)** introduces **ontological insecurity** (`fears of engulfment, implosion, and petrification`) to make severe psychic distress phenomenologically intelligible rather than dismissing the person as incomprehensible noise.\n(II) **Albert Camus (`2013`, *The Myth of Sisyphus*)** argues that since life lacks cosmic guarantees, suicide is the most authentic philosophical resolution to the absurd.\n(III) When a client presents with **imminent suicidal intent**, ethical existential practice **balances respect for autonomy (`Beauvoir 2015`) with active protective intervention** (`safety planning and collaboration`) rather than claiming “existential freedom requires doing nothing.”\nWhich statements are accurate?',
+        options: [
+          '(I) and (III) only',
+          '(I) and (II) only',
+          '(II) and (III) only',
+          '(I), (II), and (III)',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Statements **(I)** and **(III)** are exact: **Laing (`1976`)** illuminates **ontological insecurity** (`engulfment, implosion, petrification`) so therapists meet deeply distressed clients as human subjects; and clinical existential ethics refuses passive abandonment during imminent suicide risk (`preserving future possibility of freedom`). Statement **(II)** flips **Camus (`2013`)** upside down: *The Myth of Sisyphus* explicitly **rejects suicide** as false surrender, advocating **lucid revolt** against the absurd!',
+        teachingTakeaway:
+          '**Crisis & Ethics Precision:** **Laing (`1976`)** = ontological insecurity; **Camus (`2013`)** = **revolt, NEVER suicide**; **Ethics** = protective care preserves future freedom.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Camus-Suicide Inversion in (II)',
+            whyTempting:
+              'Remembered Camus opens *Sisyphus* calling suicide the one serious philosophical problem.',
+            refutation:
+              'Camus raises the question specifically to **argue AGAINST suicide** in favor of conscious revolt!',
+          },
+          2: {
+            trapName: 'Missed Laing + Accepted False (II)',
+            whyTempting:
+              'Doubted Laing’s anti-psychiatry nuance while misreading Camus.',
+            refutation:
+              '(I) is Laing’s core contribution in *The Divided Self*, whereas (II) reverses Camus’s explicit thesis.',
+          },
+          3: {
+            trapName: 'Missed Absurd-Revolt Distinction',
+            whyTempting:
+              'Assumes “the absurd” endorses ending life.',
+            refutation:
+              'Camus’s Sisyphus **persists in lucid defiance**, rejecting both religious leap and physical suicide.',
+          },
+        },
+      },
+    ],
+
+    // =======================================================================
+    // MATCHING COLUMNS (2 SETS: 5 PAIRS EACH)
+    // =======================================================================
+    matchingColumns: [
+      {
+        id: 'u1_m1',
+        unitNumber: 1,
+        tier: 'Basic',
+        title: 'Unit 1: Philosophical Roots & Major Existential Therapists',
+        instruction: 'Match each Unit 1 thinker precisely with their signature concept or clinical contribution.',
+        columnAHeader: 'Thinker / Primary Work',
+        columnBHeader: 'Signature Existential Concept',
+        pairs: [
+          {
+            id: 'p1',
+            left: 'Jean-Paul Sartre (2007, pp. 17–55)',
+            right: 'Existence precedes essence, abandonment, anguish, and flight into bad faith (mauvaise foi)',
+            rationale: 'Founds radical human self-definition without cosmic blueprints; extended clinically by Betty Cannon (1991).',
+          },
+          {
+            id: 'p2',
+            left: 'Irvin D. Yalom (1980, pp. 3–42)',
+            right: 'Four Ultimate Givens (Death, Freedom, Isolation, Meaninglessness) driving dynamic existential defenses',
+            rationale: 'Replaces Freudian drive conflict with Awareness of Ultimate Concern -> Anxiety -> Defense.',
+          },
+          {
+            id: 'p3',
+            left: 'Viktor E. Frankl (2006, pp. 65–96)',
+            right: 'Will to meaning, existential vacuum, noö-dynamics, and tragic optimism',
+            rationale: 'Logotherapy treats modern emptiness via creative, experiential, and attitudinal values.',
+          },
+          {
+            id: 'p4',
+            left: 'Rollo May (1983, pp. 23–52)',
+            right: 'Daseinanalysis, the I-Am experience, and normal ontological anxiety vs. neurotic anxiety',
+            rationale: 'Distinguishes growth-oriented existential courage from repressive clinical constriction.',
+          },
+          {
+            id: 'p5',
+            left: 'Martin Heidegger (1962)',
+            right: 'Dasein, anonymous conformity of das Man (“the They”), and Being-toward-death (Sein-zum-Tode)',
+            rationale: 'Provides the ontological foundation showing how owning finitude awakens authenticity.',
+          },
+        ],
+      },
+      {
+        id: 'u2_m1',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        title: 'Unit 2: Applied Assessment, Relational Micro-Skills & Crisis Ethics',
+        instruction: 'Match each Unit 2 concept, dimension, or clinician accurately to its applied therapeutic role.',
+        columnAHeader: 'Concept / Dimension / Thinker',
+        columnBHeader: 'Applied Clinical Function',
+        pairs: [
+          {
+            id: 'p1',
+            left: 'Umwelt / Mitwelt / Eigenwelt / Überwelt (van Deurzen 2002)',
+            right: 'Phenomenological Four-Worlds map locating paradoxical “stuckness” across physical, social, personal, and worldview realms',
+            rationale: 'Replaces reductionist symptom checklists with relational assessment of lived dilemmas.',
+          },
+          {
+            id: 'p2',
+            left: 'Here-and-Now Immediacy & “Fellow Travelers” (Yalom 2002)',
+            right: 'Treating live therapist–client process as a relational microcosm with client-serving transparency',
+            rationale: 'Transforms interpersonal patterns directly in the room rather than hiding behind a cold blank screen.',
+          },
+          {
+            id: 'p3',
+            left: 'Paradoxical Intention & Dereflection (Frankl)',
+            right: 'Breaking anticipatory hyper-intention through humorous self-detachment or outward re-focusing',
+            rationale: 'Dissolves self-defeating symptom struggles like performance panic or forced sleep effort.',
+          },
+          {
+            id: 'p4',
+            left: 'Triad Practicum (Therapist–Client–Observer)',
+            right: 'Experiential training uniting live presence with descriptive peer observation of process and rescuing impulses',
+            rationale: 'Bridges abstract existential philosophy and embodied counselling competence.',
+          },
+          {
+            id: 'p5',
+            left: 'Ontological Insecurity (R. D. Laing 1976)',
+            right: 'Fragile self-experience marked by dread of engulfment, implosion, or petrification in severe crisis',
+            rationale: 'Renders acute distress phenomenologically intelligible while guiding ethical protective care.',
+          },
+        ],
+      },
+    ],
+
+    // =======================================================================
+    // WRITTEN Q&As (4 ITEMS: 2 SHORT, 1 MEDIUM, 1 LONG)
+    // =======================================================================
+    writtenQAs: [
+      {
+        id: 'u1_w1',
+        unitNumber: 1,
+        tier: 'Basic',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Distinguish **normal (ontological) anxiety** from **neurotic anxiety** in **Rollo May (`1983, pp. 23–52`)** and explain why existential therapists treat anxiety and despair as **existential signals** rather than defects to sedate.',
+        keyTermsToInclude: [
+          'Ontological (normal) anxiety',
+          'Neurotic anxiety',
+          'Proportionate vs. disproportionate threat',
+          'Repression and constriction',
+          'Courage to Be / Existential signal',
+        ],
+        answerOutline: [
+          'Define **normal/ontological anxiety** (`May 1983, pp. 23–52`): proportionate to an objective threat to existence or values, involves **no repression**, and calls for creative **courage** (`Tillich 1952`).',
+          'Define **neurotic anxiety**: disproportionate to present danger, involves **intra-psychic repression**, and produces defensive **constriction/paralysis** to flee freedom.',
+          'Explain why anxiety and Kierkegaardian despair serve as **existential signals** pointing toward unlived possibility rather than targets for blind sedation.',
+        ],
+        modelAnswer:
+          'In *The Discovery of Being* (`1983, pp. 23–52`), **Rollo May** transforms clinical understanding of distress by separating **normal (ontological) anxiety** from **neurotic anxiety**. **Ontological anxiety** arises directly from human finitude and freedom: it is **proportionate** to a genuine threat to one’s existence, relationships, or core values, involves **no intra-psychic repression**, and can be faced constructively at the level of awareness—inviting what **Paul Tillich (`1952`)** calls *the courage to be*.\n\nBy contrast, **neurotic anxiety** is **disproportionate** to the actual objective situation, operates through **repression and inner blockage**, and manifests in rigid symptoms that shrink the person’s world in order to evade responsibility and choice. Echoing **Kierkegaard’s** insight that anxiety is the “dizziness of freedom” and despair signals a misrelation within the self, existential therapists refuse to treat every tremor of dread as a mechanical malfunction to be tranquilized away. Instead, anxiety and despair serve as **existential signals** alerting client and therapist alike that vital possibilities, unacknowledged freedom, or threatened meaning demand courageous engagement.',
+        examinerNote:
+          'Must explicitly hit May’s three structural criteria: **proportionate/disproportionate**, **presence/absence of repression**, and **constructive confrontation vs. defensive constriction**.',
+        sourceAnchor: 'Rollo May (1983), The Discovery of Being, pp. 23–52; Kierkegaard (1980); Tillich (1952)',
+      },
+      {
+        id: 'u1_w2',
+        unitNumber: 1,
+        tier: 'Advanced',
+        length: 'Medium',
+        marksLabel: '10 Marks · 400–600w',
+        question:
+          'Compare **Sartre’s (`2007, pp. 17–55`)** philosophical account of **bad faith (`mauvaise foi`)** and **Betty Cannon’s (`1991`)** existential psychoanalysis with **Irvin Yalom’s (`1980, pp. 3–42`) Four Ultimate Givens** and **Viktor Frankl’s (`2006, pp. 65–96`) Will to Meaning**, clarifying what separates **philosophical** from **psychotherapeutic** existentialism.',
+        keyTermsToInclude: [
+          'Existence precedes essence & Mauvaise foi (Sartre 2007)',
+          'Fundamental project & prereflective consciousness (Cannon 1991)',
+          'Four Ultimate Givens (Yalom 1980)',
+          'Will to meaning & Existential vacuum (Frankl 2006)',
+          'Philosophical ontology vs. Clinical encounter',
+        ],
+        answerOutline: [
+          'Distinguish **philosophical existentialism** (`clarifying universal ontological structures through conceptual/phenomenological analysis`) from **psychotherapeutic existentialism** (`applying insights inside a healing I-Thou relationship`).',
+          'Explicate **Sartre (`2007`)** (`existence precedes essence, anguish, abandonment, bad faith`) and **Betty Cannon’s (`1991`)** clinical bridge replacing Freudian mechanical drives with **fundamental projects**.',
+          'Show how **Yalom (`1980`)** systematizes clinical defenses around **Death, Freedom, Isolation, and Meaninglessness**, while **Frankl (`2006`)** targets the **existential vacuum** through **creative, experiential, and attitudinal values**.',
+          'Synthesize how philosophical rigor prevents therapy from becoming shallow cheerleading, while clinical craft prevents philosophy from turning into cold lecturing.',
+        ],
+        modelAnswer:
+          'Unit 1 of SBC 7 bridges two distinct yet interdependent domains: **existential philosophy** and **existential psychotherapy**. While **philosophical existentialism** (`Kierkegaard, Nietzsche, Heidegger, Sartre`) investigates universal ontological conditions—finitude, thrownness, radical freedom, and intersubjectivity—through conceptual and phenomenological analysis, **psychotherapeutic existentialism** (`Frankl, May, Yalom, van Deurzen`) meets suffering individuals within a live **therapeutic encounter** characterized by presence, warmth, and relational exploration.\n\n**1. Sartre (`2007, pp. 17–55`) and Betty Cannon (`1991`):** In *Existentialism is a Humanism*, **Sartre** argues that **existence precedes essence**: lacking a fixed blueprint (**abandonment**), humans forge identity through free choices, bearing universal responsibility (**anguish**) and acting without cosmic guarantees (**despair**). Fleeing agency by pretending to be an inert thing (`“my temperament or past forces me”`) is **bad faith (`mauvaise foi`)**. **Betty Cannon (`1991`)** translates this ontology into clinical metatheory: rather than attributing neuroses to mechanical unconscious drives, existential psychoanalysis reads symptoms as expressions of a client’s **prereflective fundamental project**—intelligible stances that can be owned and re-chosen.\n\n**2. Yalom (`1980, pp. 3–42`) and Frankl (`2006, pp. 65–96`):** **Irvin Yalom** gives bad faith a precise psychodynamic structure: *Awareness of an Ultimate Given (**Death, Freedom, Existential Isolation, Meaninglessness**) → Existential Anxiety → Maladaptive Defense* (`such as believing in personal specialness, seeking an ultimate rescuer, or compulsive merging`). Complementing Yalom’s focus on groundless freedom, **Viktor Frankl** diagnoses modern boredom and **noögenic neurosis** as frustration of the primary **will to meaning**—the **existential vacuum**. Rather than seeking tensionless **homeostasis**, Frankl emphasizes **noö-dynamics** and three avenues of meaning (**creative, experiential, and attitudinal values**—grounding **tragic optimism**).\n\n**3. Synthesis:** Philosophical existentialism guards clinicians against deterministic excuses and medical-model reductionism, while clinical practice ensures ontological truths never devolve into abstract academic lectures—translating **freedom, mortality, and meaning** into courageous human transformation.',
+        examinerNote:
+          'Reward sharp integration across all four names (**Sartre/Cannon, Yalom, Frankl**) anchored directly to the syllabus’s **philosophy vs. psychotherapy** distinction.',
+        sourceAnchor: 'Sartre (2007), pp. 17–55; Cannon (1991); Yalom (1980), pp. 3–42; Frankl (2006), pp. 65–96',
+      },
+      {
+        id: 'u2_w1',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Explain **Emmy van Deurzen’s (`2002, pp. 45–91`) Four-Worlds assessment model** and illustrate how **“stuckness”** appears when a client denies one pole of an existential paradox.',
+        keyTermsToInclude: [
+          'Umwelt (physical world)',
+          'Mitwelt (social world)',
+          'Eigenwelt (personal world)',
+          'Überwelt (ideal/worldview dimension)',
+          'Paradoxical tensions & Stuckness',
+        ],
+        answerOutline: [
+          'Define **phenomenological existential assessment** as mapping lived experience rather than assigning reductive diagnostic labels.',
+          'Outline all four worlds concisely (`Umwelt, Mitwelt, Eigenwelt, Überwelt`) with their core polarity.',
+          'Give one concrete clinical example of **stuckness** (`collapsing one pole of a paradox, e.g., seeking absolute social approval in Mitwelt or retreating into nihilistic detachment in Überwelt`).',
+        ],
+        modelAnswer:
+          'In *Existential Counselling and Psychotherapy in Practice* (`2002, pp. 45–91`), **Emmy van Deurzen** replaces static psychiatric labeling with a **phenomenological compass** mapping human existence across **Four Interlocking Worlds**:\n1. **`Umwelt` (Physical World):** Relation to body, environment, health, aging, and mortality (`vitality vs. limitation/death`).\n2. **`Mitwelt` (Social World):** Relation to others, culture, authority, and belonging (`connection/love vs. isolation/rejection`).\n3. **`Eigenwelt` (Personal World):** Relation to self, intimacy, memory, and personal integrity (`authenticity vs. self-doubt`).\n4. **`Überwelt` (Spiritual/Ideal Worldview):** Relation to ultimate meaning, ethics, and overarching beliefs—including secular philosophies (`meaning/hope vs. absurdity/nihilism`).\n\nEach dimension is structured by inescapable **paradoxical tensions**. Client **“stuckness”** occurs when someone denies one pole of a paradox to feel safe—for instance, in **`Mitwelt`**, compulsively pleasing everyone to eradicate conflict (`losing Eigenwelt self-integrity`), or in **`Überwelt`**, adopting rigid cynicism to avoid ever risking disappointment. Therapy restores fluid engagement with both poles of lived paradox.',
+        examinerNote:
+          'Verify accurate spelling of all four German terms (`Umwelt, Mitwelt, Eigenwelt, Überwelt`), inclusion of secular worldviews under **`Überwelt`**, and clear definition of **stuckness**.',
+        sourceAnchor: 'Emmy van Deurzen (2002), Existential Counselling and Psychotherapy in Practice, pp. 45–91',
+      },
+      {
+        id: 'u2_w2',
+        unitNumber: 2,
+        tier: 'Expert',
+        length: 'Long',
+        marksLabel: '20 Marks · 900–1200w',
+        question:
+          'Synthesize **Unit 1** and **Unit 2** of **SBC 7 (*Existential Philosophy and Therapeutic Practice*)** to show how a practitioner moves from **philosophical foundations** (`Sartre, Heidegger, May, Yalom, Frankl`) into **applied clinical methodology** (`van Deurzen’s Four Worlds`, `Yalom’s “fellow-traveler” immediacy`, `silence, metaphor, confrontation, paradox`, `modality integration`, `triad supervision`, and `crisis ethics`).',
+        keyTermsToInclude: [
+          'Existence precedes essence & Bad Faith (Sartre / Cannon)',
+          'Four Ultimate Givens (Yalom 1980) & Will to Meaning (Frankl 2006)',
+          'Ontological vs. Neurotic Anxiety (May 1983)',
+          'Four Worlds & Stuckness (van Deurzen 2002)',
+          'Fellow Travelers, Here-and-Now Immediacy & Disciplined Self-Disclosure (Yalom 2002)',
+          'Silence, Metaphor, Confrontation, Paradox & Pluralistic Integration (Cooper 2016)',
+          'Triad Practicum, Ontological Insecurity (Laing) & Crisis Ethics (Camus / Beauvoir)',
+        ],
+        answerOutline: [
+          '**Introduction:** Frame SBC 7’s core bridge—existential therapy translates ontological insights about freedom, finitude, isolation, and meaning into disciplined relational practice rather than dry lectures or mechanical checklists.',
+          '**Part 1 — Philosophical & Psychodynamic Foundations (Unit 1):** Connect **Kierkegaard/Heidegger/Sartre** (`existence precedes essence, Being-toward-death, bad faith`) and **Betty Cannon (`1991`)** with **Rollo May (`1983`)** (`ontological vs. neurotic anxiety`), **Yalom (`1980`)** (`Four Ultimate Givens`), and **Frankl (`2006`)** (`will to meaning, existential vacuum, tragic optimism`).',
+          '**Part 2 — Assessment & Relational Craft (Unit 2):** Demonstrate how **van Deurzen (`2002, pp. 45–91`)** maps paradoxical **“stuckness” across `Umwelt, Mitwelt, Eigenwelt, Überwelt`**, while **Yalom (`2002, pp. 1–50`)** operationalizes presence via **“fellow travelers,” here-and-now immediacy, and client-serving self-disclosure**.',
+          '**Part 3 — Core Micro-Skills, Modality Integration & Supervision:** Analyze **silence, metaphor, confrontation, and paradox** (`paradoxical intention/dereflection`), **Mick Cooper’s (`2016`)** coherent integration with CBT/psychodynamic tools, and how **Therapist–Client–Observer triad practicums** cultivate embodied presence.',
+          '**Part 4 — Existential Crises & Clinical Ethics:** Integrate **R. D. Laing (`1976`)** (`ontological insecurity`), **Camus (`2013`)** (`lucid revolt against suicide`), and **Beauvoir (`2015`)** (`willing mutual freedom`) to articulate non-imposition of therapist values alongside decisive protective care in acute suicidal crises.',
+        ],
+        modelAnswer:
+          '**1. Introduction: From Ontology to Lived Clinical Craft:** **SBC 7 (*Existential Philosophy and Therapeutic Practice*)** rests on a clear conviction: profound human suffering frequently springs not from broken brain chemistry alone, but from an embodied agent’s struggle with **finitude, freedom, isolation, and meaninglessness**. Yet knowing existential philosophy academically does not automatically make someone an effective counsellor—lecturing a grieving client on Heidegger turns philosophy into intellectual defense. Therefore, SBC 7 moves deliberately from **Unit 1’s philosophical and psychodynamic foundations** into **Unit 2’s phenomenological assessment, relational micro-skills, triad supervision, and crisis ethics**.\n\n**2. Unit 1 Foundations: Freedom, Givens, Meaning & Anxiety:** Existential therapy draws its view of human agency from **Kierkegaard** (`anxiety as freedom’s dizziness`), **Nietzsche**, **Heidegger** (`Dasein` escaping the herd of `das Man` through **Being-toward-death**), and **Jean-Paul Sartre (`2007, pp. 17–55`)**. Because **existence precedes essence**, humans bear responsibility without cosmic alibis (`abandonment, anguish, despair`), yet continually flee freedom into **bad faith (`mauvaise foi`)**. Clinically, **Betty Cannon (`1991`)** replaces Freudian drive mechanics with Sartrean **fundamental projects**; **Rollo May (`1983, pp. 23–52`)** separates healthy **ontological anxiety** (`requiring Tillich’s courage to be`) from repressive **neurotic anxiety**; **Irvin Yalom (`1980, pp. 3–42`)** traces defensive symptoms back to **Death, Freedom, Existential Isolation, and Meaninglessness**; and **Viktor Frankl (`2006, pp. 65–96`)** shows how frustrating the **will to meaning** breeds the **existential vacuum**, healed via **noö-dynamics** and **creative, experiential, and attitudinal values** (**tragic optimism**).\n\n**3. Unit 2 Assessment & Relational Presence:** Translating Unit 1 into live sessions begins with **Emmy van Deurzen’s (`2002, pp. 45–91`) Four-Worlds assessment**. Rather than reducing a client to a diagnostic category, the therapist maps paradoxical **“stuckness”** across **`Umwelt`** (`body/mortality`), **`Mitwelt`** (`social belonging/conflict`), **`Eigenwelt`** (`self-integrity/vulnerability`), and **`Überwelt`** (`worldview/ultimate meaning`, religious or secular). Inside that map, **Irvin Yalom (`2002, pp. 1–50`)** defines the relational stance: therapists and clients are **“fellow travelers”** in the human predicament. By prioritizing **here-and-now immediacy** (`attending to live in-room process over abstract past content`) and **disciplined, client-serving self-disclosure**, the therapeutic relationship becomes a real-time laboratory for authentic relating.\n\n**4. Applied Techniques, Modality Integration & Triad Supervision:** Existential practitioners deploy four signature moves without turning sessions into mechanical scripts: *(a)* **Silence** (`spacious phenomenological listening that lets evasive chatter subside`); *(b)* **Metaphor** (`entering the client’s own lived imagery rather than overwriting it with jargon`); *(c)* **Confrontation** (`warm, honest mirroring of contradictions between stated values and avoidance`); and *(d)* **Paradox** (`Frankl’s paradoxical intention and dereflection breaking hyper-intention loops, alongside van Deurzen’s refusal of false either/or binaries`). As **Mick Cooper (`2016`)** and **Schneider & Krug (`2010`)** show, existentialism operates as an overarching **philosophical posture** capable of integrating CBT stabilization or psychodynamic insight—provided techniques remain transparent servants of human freedom. In SBC 7, students embody these competencies inside **Triad Practicums (`Therapist, Client, Observer`)**, where observers track rescuing impulses, nonverbal shifts, and boundary discipline for guided peer feedback.\n\n**5. Existential Crises & Ethical Boundaries:** Finally, mature practice confronts severe existential crises—where **R. D. Laing (`1976`)** illuminates **ontological insecurity** (`engulfment, implosion, petrification`) with deep phenomenological respect, while **Albert Camus (`2013`)** reminds us that **lucid revolt rejects suicide** rather than endorsing it. Guided by **Simone de Beauvoir’s (`2015`) ethics of ambiguity**—that authentic freedom wills the ongoing freedom of others—the existential therapist strictly avoids imposing personal meanings or abusing self-disclosure, yet intervenes actively and protectively whenever imminent self-harm threatens to extinguish the client’s future capacity to choose.',
+        examinerNote:
+          'Top-band 20-mark essays weave **every Unit 1 anchor** (`Sartre/Cannon, May, Yalom 1980, Frankl`) seamlessly into **every Unit 2 operational domain** (`van Deurzen Four Worlds, Yalom 2002, 4 techniques, Cooper integration, Triad Practicum, Laing/Camus/Beauvoir crisis ethics`) as one unified clinical-philosophical arc.',
+        sourceAnchor: 'Full SBC 7 Synthesis: Sartre (2007), Cannon (1991), Frankl (2006), Yalom (1980; 2002), May (1983), van Deurzen (2002), Cooper (2016), Laing (1976), Camus (2013), Beauvoir (2015)',
+      },
+    ],
+  },
+};
+
+export default suite;
