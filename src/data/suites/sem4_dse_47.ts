@@ -1,0 +1,1767 @@
+import type { CourseStudySuite } from '../../types/duSuite';
+
+const suite: CourseStudySuite = {
+  courseId: 'sem4_dse_47',
+  code: 'DSE 47',
+  semester: 4,
+  title: 'Śaṃkara’s Advaita Vedānta',
+  guideWords: 'ADHYĀSA — SĀKṢĪ — CATUḤSŪTRĪ',
+  orientation: {
+    whatIsIt:
+      '**Śaṃkara’s Advaita Vedānta (`DU DSE 47 / CBCS PHIL 411`, 4 Credits)** investigates **absolute non-dualism (`Advaita`) as articulated in Śaṃkara’s *Brahmasūtra-bhāṣya* (*Śārīraka-bhāṣya*) and foundational *prakaraṇa* texts**. Its core claim is radical yet precise: ultimate reality is singular, partless, non-dual Consciousness (`Brahman`), identical with the innermost Self (`Ātman`); the familiar world of finite agents (`jīva`), cosmic lordship (`Īśvara`), and spatio-temporal plurality (`jagat`) arises neither from an independent second substance nor from real transformation (`pariṇāma`), but through beginningless mutual superimposition (`adhyāsa`) powered by indeterminable *māyā*/*avidyā* (`vivarta`). Liberation (`mokṣa`) is therefore not an action-produced future reward (`karma-phala`) but the immediate cognitive removal of ignorance through liberating knowledge (`jñāna`).',
+    whyItMatters:
+      'DSE 47 tackles four enduring metaphysical, epistemological, and hermeneutic problems: *(1)* **The Paradox of Appearance (`Unit 1`):** If non-dual *Brahman* alone is unconditionally real (`pāramārthika`), how do finite *jīva*, cosmic *Īśvara*, and empirical *jagat* appear without compromising *Brahman*’s immutability (`Ramamurti 1996`, `Radhakrishnan 1930 Ch. VIII`)? *(2)* **The Phenomenology of Witnessing (`Unit 2`):** How do we distinguish the unobjectifiable Seer (`dṛk` / `sākṣī`) from every physical, sensory, and mental object (`dṛśya`) in *Dṛg-Dṛśya Viveka* (`vv. 1–15`) and dismantle egoic misidentifications in *Nirvāṇa Śaṭakam*? *(3)* **Epistemological Foundations (`Unit 3`):** Why does Śaṃkara open his *Brahmasūtra-bhāṣya* with the *Adhyāsa-bhāṣya* before *Athāto brahmajijñāsā* (`1.1.1`) and *Janmādyasya yataḥ* (`1.1.2`), showing that all ordinary *pramāṇas* operate inside superimposition while *Brahman* is defined extrinsically (`taṭastha-lakṣaṇa`) against *Sāṃkhya* *Pradhāna*? *(4)* **Scriptural Hermeneutics & Commentarial Reception (`Unit 4`):** How do *Śāstra-yonitvāt* (`1.1.3`) and *Tat tu samanvayāt* (`1.1.4`) defeat *Pūrva-Mīmāṃsā*’s action-primacy, and how do *Vācaspati Miśra’s Bhāmatī* and *Ganeśwar Miśra (1990)* re-interpret Śaṃkara’s text?',
+    unitArc:
+      '**Unit 1 (*Introduction to Advaita Vedānta*)** builds the conceptual architecture—`Brahman`, `Ātman`, `jīva`, `adhyāsa`, `māyā`, `Īśvara`, `jagat`, `jñāna`, and `mokṣa`—through **A. Ramamurti (1996)** and **S. Radhakrishnan (1930, Vol. II, Ch. VIII)**. **Unit 2 (*Theory of Reality and Liberation*)** turns inward to contemplative and phenomenological discrimination via **Swami Nikhilananda’s (1931)** *Dṛg-Dṛśya Viveka* (`first 15 verses`) and **Swami Tejomayananda’s** *Nirvāṇa Śaṭakam* (`all 6 verses`). **Unit 3 (*Brahmasūtra Śrī Śaṃkara-bhāṣya Catuḥsūtrī — Prathama & Dvitīya*)** enters the *Adhyāsa-bhāṣya* and Sūtras `1.1.1` (*Athāto brahmajijñāsā*) and `1.1.2` (*Janmādyasya yataḥ*) via **V. H. Date (1954, pp. 6–13)** and **H. D. Sharma (1940, pp. 36–85)**. **Unit 4 (*Catuḥsūtrī — Tṛtīya & Caturtha*)** completes the foundational quartet with Sūtras `1.1.3` (*Śāstra-yonitvāt*) and `1.1.4` (*Tat tu samanvayāt*) through **Date (1954, pp. 13–32)**, **Sharma (1940, pp. 85–145)**, and **Swami Gambhirananda (1993)**, integrating classical *Bhāmatī* and modern analytic (*Ganeśwar Miśra*) perspectives.',
+    progressionLadder: [
+      {
+        tier: 'Basic',
+        focus: 'Core Non-Dualist Vocabulary, Seer–Seen Split & Catuḥsūtrī Map',
+        competency:
+          'Define `Brahman`, `Ātman`, `jīva`, `adhyāsa`, `māyā`, `Īśvara`, `jagat`, `jñāna`, and `mokṣa`; trace the `dṛk–dṛśya` hierarchy (`form → eye → mind → sākṣī`); state the subject matter of the four *Catuḥsūtrī* aphorisms (`1.1.1–1.1.4`).',
+        diagnosticCheck:
+          'Why is `Brahman` called non-dual (`advaita`) rather than merely a supreme creator deity separate from finite souls and material nature?',
+      },
+      {
+        tier: 'Intermediate',
+        focus: 'Adhyāsa Mechanism, Vivarta vs. Pariṇāma & Sādhana-catuṣṭaya',
+        competency:
+          'Explain *yuṣmad–asmat* mutual superimposition, the two powers of *māyā* (`āvaraṇa` and `vikṣepa`), `anirvacanīya-khyāti`, the four qualifications (`sādhana-catuṣṭaya`) required by *atha* in `1.1.1`, and `taṭastha-lakṣaṇa` in `1.1.2`.',
+        diagnosticCheck:
+          'How does *vivarta-vāda* (`rope–snake` / `clay–pot` non-modification) preserve `Brahman`’s immutability where `Sāṃkhya` *pariṇāma-vāda* fails?',
+      },
+      {
+        tier: 'Advanced',
+        focus: 'Pūrvapakṣa–Siddhānta Polemics Across Mīmāṃsā, Sāṃkhya & Nyāya',
+        competency:
+          'Reconstruct Śaṃkara’s refutation of *Mīmāṃsā* *karma-jijñāsā* priority (`1.1.1`) and *kriyārthatva* (`1.1.4`), his critique of insentient *Pradhāna* (`1.1.2`), his dual reading of *śāstra-yonitvāt* (`1.1.3`), and his proof that `mokṣa` is neither *utpādya*, *āpya*, *vikārya*, nor *saṃskārya*.',
+        diagnosticCheck:
+          'Why does Śaṃkara insist in `1.1.4` (*Tat tu samanvayāt*) that *Upaniṣadic* statements reveal an already-existent entity (`bhūta-vastu`) without needing a Vedic injunction (`vidhi`)?',
+      },
+      {
+        tier: 'Expert',
+        focus: 'Commentarial Nuances: Bhāmatī, Vivaraṇa & Ganeśwar Miśra’s Analytic Reading',
+        competency:
+          'Distinguish *Vācaspati Miśra’s* *Bhāmatī* stance (`jīva` as locus of `avidyā`, `avacchedavāda`, meditative *prasaṃkhyāna*/*nididhyāsana* nuance) from *Vivaraṇa* (`Brahman` as locus, *pratibimbavāda*) and evaluate **Ganeśwar Miśra’s (1990)** linguistic-analytic reading of *adhyāsa* as a conceptual category-mistake.',
+        diagnosticCheck:
+          'How does *Vācaspati Miśra’s Bhāmatī* resolve the charge of circularity (`anyonya-āśraya`) when locating `avidyā` in the `jīva` rather than directly in `Brahman`?',
+      },
+    ],
+  },
+
+  unitsContent: [
+    // =========================================================================
+    // UNIT 1: INTRODUCTION TO ADVAITA VEDĀNTA
+    // =========================================================================
+    {
+      unitNumber: 1,
+      unitTitle: 'Introduction to Advaita Vedānta',
+      whatThisUnitCovers:
+        'Establishes the foundational ontology, epistemology, and soteriology of Advaita Vedānta—`Brahman`, `Ātman`, `jīva`, `adhyāsa`, `māyā`, `Īśvara`, `jagat`, `jñāna`, and `mokṣa`—grounded in **A. Ramamurti (1996)** (*Advaita: A Conceptual Analysis*) and **S. Radhakrishnan (1930)** (*Indian Philosophy*, Vol. II, Ch. VIII).',
+      concepts: [
+        {
+          id: 'u1_c1',
+          name: 'Brahman, Ātman, and Jīva: Non-Duality and Upādhi-Conditioned Plurality',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In Advaita Vedānta (`Ramamurti 1996`; `Radhakrishnan 1930, Ch. VIII`), **Brahman** is the sole, infinite, non-dual, unchanging ground of all existence—essentially Truth (`sat`), Consciousness (`cit`), and Bliss (`ānanda`). **Ātman** is not a separate miniature soul inside the body, nor an attribute belonging to *Brahman*, but *Brahman* itself as the innermost self-luminous witness (`Tat tvam asi`, `Ahaṃ brahmāsmi`). The **jīva** (empirical individual) is *Ātman* appearing as limited, active, and suffering solely due to misidentification with limiting adjuncts (`upādhis`) such as the internal organ (`antaḥkaraṇa`), senses, and physical body.',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine boundless **space (`mahākāśa`)** filling a valley, and someone places a clay jar in the middle. The air inside the jar looks like a small, fragile, movable pocket called **“jar-space” (`ghaṭākāśa`)**. Yet the jar wall never actually slices space into two substances! When the jar shatters, “jar-space” does not travel to heaven—it was always undivided boundless space. Similarly, *Ātman* does not become a finite *jīva* by splitting off from *Brahman*; the *antaḥkaraṇa* (mind–intellect complex) acts like the clay jar wall creating the appearance of individuality, agency (`kartṛtva`), and enjoyership (`bhoktṛtva`).',
+          layer3_deepMechanism:
+            'Trace how **Ramamurti (1996)** and **Radhakrishnan (1930, Ch. VIII)** structure the *Brahman–Ātman–Jīva* triad:\n**1. *Svarūpa-lakṣaṇa* (`Sat-Cit-Ānanda`):** Not three distinct qualities adhering in a substance (which would introduce internal *svagata-bheda*), but three negative-cum-essential pointers excluding non-existence (`asat`), insentience (`jaḍa`), and limitation/suffering (`duḥkha`).\n**2. Threefold Exclusion of Difference (`Bheda-traya-śūnya`):** *Brahman* is devoid of *sajātīya-bheda* (no second *Brahman*), *vijātīya-bheda* (no independent non-*Brahman* world like *Prakṛti*), and *svagata-bheda* (no internal parts).\n**3. *Nirguṇa* vs. *Saguṇa* *Brahman*:** In itself, *Brahman* is *nirguṇa* (transcending empirical predicates and relational categories); viewed through cosmic *māyā*, it appears as *saguṇa* *Brahman* (*Īśvara*).\n**4. Two Classical Models of *Jīva* (`Bhāmatī` vs. `Vivaraṇa`):** *Avaccheda-vāda* (Vācaspati Miśra’s *Bhāmatī*: *Brahman* delimited by *avidyā*/*antaḥkaraṇa* like space in a pot) and *Pratibimba-vāda* (*Vivaraṇa*: pure consciousness reflected in the *antaḥkaraṇa* like the sun in water).',
+          layer4_dialecticalObjections:
+            '**Rāmānuja (`Viśiṣṭādvaita`) & Madhva (`Dvaita`)** object sharply: if *Brahman* is *nirguṇa* and strictly identical with *Ātman*, then either *Brahman* itself must suffer ignorance and bondage (an impious absurdity!) or scripture’s distinction between ruler (*Īśvara*) and ruled (*jīva*) collapses. **Advaita Reply:** Suffering and bondage belong strictly to the *upādhi*-conditioned empirical locus (*jīva* / *antaḥkaraṇa* complex), never to unconditioned *Ātman*. Just as tremors in disturbed water make the reflected moon appear to quiver while the real moon stays undisturbed, *jīva*’s agency and grief are *vyāvahārika* appearances superimposed onto witnessing Consciousness.',
+          layer5_expertFrontierAndTrap:
+            '**Exam Trap Shield (`Sat-Cit-Ānanda` & `Jīva` Identity):** Never describe *Sat, Cit, Ānanda* as *properties* (`guṇas`) possessed by *Brahman*; that collapses Advaita into *Nyāya-Vaiśeṣika* substance–attribute dualism or *Viśiṣṭādvaita*! Likewise, *jīva*’s identity with *Brahman* holds strictly after stripping away (`bādha` / *bhāga-tyāga-lakṣaṇā*) the limiting *upādhis*, NOT as an equation between the ego-body (`kartā-bhoktā`) and the Absolute.',
+          primarySource: 'A. Ramamurti (1996), Advaita: A Conceptual Analysis; S. Radhakrishnan (1930), Indian Philosophy, Vol. II, Ch. VIII',
+          recallAnchor: '**Brahman = Ātman (`Sat-Cit-Ānanda`, `bheda-traya-śūnya`); Jīva = Ātman + upādhi (`antaḥkaraṇa`)**, like undivided space appearing enclosed in a pot.',
+        },
+        {
+          id: 'u1_c2',
+          name: 'Adhyāsa and Māyā: Superimposition, Anirvacanīya-Khyāti, and Vivarta',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            '**Adhyāsa** (superimposition) is the cognitive error of mistaking one reality for another by projecting the attributes or nature of a remembered/perceived object onto an unrelated present substrate—classically, mistaking a rope in twilight for a snake, or mother-of-pearl (`śukti`) for silver (`rajata`). **Māyā** (also discussed alongside cosmic/individual *avidyā*) is the beginningless (`anādi`), positive (`bhāvarūpa`) yet logically indeterminable (`sadasadvilakṣaṇa` / `anirvacanīya`) cosmic power through which the one non-dual *Brahman* appears as a manifold world without actually transforming (`vivarta-vāda`).',
+          layer2_whyItMattersAndAnalogy:
+            'In dim evening light, a harmless coil of **rope** looks terrifyingly like a **coiled snake**. Notice three astonishing features of this error: *(1)* You genuinely react with fear and sweat—so the snake is not pure nothingness like a “square circle” (`asat`). *(2)* Yet the moment a flashlight shines, the snake vanishes completely without leaving a carcass—so it was never an independently real creature (`sat`). *(3)* And the rope never actually turned into flesh and scales (`pariṇāma`)—it merely *appeared* as a snake (`vivarta`)! That is **māyā** and **adhyāsa** in miniature: empirical life runs convincingly inside twilight, yet collapses cleanly under the lamp of right knowledge (`jñāna`).',
+          layer3_deepMechanism:
+            'Unpack the inner machinery of **Adhyāsa & Māyā (`Radhakrishnan 1930, Ch. VIII`; `Ramamurti 1996`)**:\n**1. Epistemological & Metaphysical Faces:** *Adhyāsa* emphasizes the subjective/epistemic act of misidentification (mutual mixing of *Ātman* and *anātman*), while *māyā* emphasizes the objective cosmic principle explaining *nāma-rūpa* plurality.\n**2. Two Powers of *Māyā*/*Avidyā*:** *(a)* **Āvaraṇa-śakti** (veiling power—conceals the true non-dual nature of *Brahman*/*Ātman*), and *(b)* **Vikṣepa-śakti** (projecting power—constructs the appearance of manifold bodies, minds, and objects).\n**3. *Anirvacanīya-khyāti* (Advaita Theory of Error):** The rope-snake cannot be *sat* (cannot be sublated), cannot be *asat* (cannot be perceived or cause fear), and cannot be *sad-asat* (contradiction). It is therefore *sadasadvilakṣaṇa* / *anirvacanīya*—indescribable in strict *sat/asat* categories—sublated (`bādhita`) upon knowledge of the *adhiṣṭhāna* (substrate).\n**4. *Vivarta-vāda* vs. *Pariṇāma-vāda*:** Unlike *Sāṃkhya* *pariṇāma* (milk genuinely transforms into curds), *vivarta* means apparent manifestation where the effect (`jagat`) has a lower ontological status (`vyāvahārika`) than the substrate (`pāramārthika` *Brahman*).',
+          layer4_dialecticalObjections:
+            '**Nyāya (`Anyathākhyāti`)** objects that illusory silver is real silver located elsewhere (`in the market`) mis-perceived in the shell—so no mysterious “indescribable” *anirvacanīya* entity is needed! **Rāmānuja** raises his famous *sapta-vidha-anupapatti* (sevenfold untenability of *avidyā*): where does *avidyā* reside (`āśraya`)? Neither in pure luminous *Brahman* nor in the *jīva* (which presupposes *avidyā*)! **Advaita Reply:** Market-silver cannot explain immediate perceptual immediacy (`pratyakṣa`) right here on the shell without inventing bizarre extraordinary contact (`jñānalakṣaṇā`); and *avidyā* is *bhāvarūpa* yet non-ultimate—asking for a strictly rational, permanent metaphysical locus for ignorance itself demands treating darkness as a self-subsistent entity.',
+          layer5_expertFrontierAndTrap:
+            '**Nuance on *Māyā* ≠ Pure Nothingness (`Śūnya`):** Never equate *māyā* with “non-existence” (`asat` / `tuccha` like a hare’s horn). A hare’s horn never appears in experience; *māyā* and *jagat* *do* appear and sustain practical efficacy (`arthakriyākāritva`) at the *vyāvahārika* level until sublated by *Brahmajñāna*. Also note Śaṃkara himself often uses *avidyā*, *māyā*, *nāma-rūpa*, and *avyakta* interchangeably, whereas later Advaitins systematize *māyā* (cosmic, *sattva*-predominant) vs. *avidyā* (individual, *rajas/tamas*-mixed).',
+          primarySource: 'S. Radhakrishnan (1930), Indian Philosophy, Vol. II, Ch. VIII; A. Ramamurti (1996), Advaita: A Conceptual Analysis',
+          recallAnchor: '**Adhyāsa** = subjective superimposition; **Māyā** = *anirvacanīya* (`sadasadvilakṣaṇa`) power with **āvaraṇa** (veiling) + **vikṣepa** (projecting), yielding **vivarta** (`not pariṇāma`).',
+        },
+        {
+          id: 'u1_c3',
+          name: 'Īśvara, Jagat, Jñāna, and Mokṣa: Three Tiers of Reality and Liberation-While-Living',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'Advaita reconciles everyday religious devotion, empirical science, and absolute non-duality through the **threefold hierarchy of reality (`sattā-traividhya`)**: **Pāramārthika** (absolute unsublatable reality: *nirguṇa Brahman*), **Vyāvahārika** (empirical/transactional reality: **Īśvara**, **jīva**, and **jagat**), and **Prātibhāsika** (illusory/dream reality: rope-snake, dreams). **Īśvara** is *Brahman* reflected in or associated with *māyā*, serving as both material (*upādāna*) and efficient (*nimitta*) cause of **jagat**. **Mokṣa** (liberation) is neither reaching a distant heaven nor becoming a new entity; it is the immediate awakening via **jñāna** (direct non-dual knowledge) that *Ātman* is eternally free, realized even while embodied (**jīvanmukti**).',
+          layer2_whyItMattersAndAnalogy:
+            'Consider three states of gold or water, or better, **waking, dreaming, and realizing the dreamer**: Inside a vivid dream, a tiger chases you (`prātibhāsika`)—while dreaming, the tiger feels deadly real! When you wake up into your bedroom (`vyāvahārika`), the dream-tiger vanishes (`bādhita`), though your bedroom alarm clock and duties remain practically real until surpassed by ultimate non-dual realization (`pāramārthika`). Crucially, **mokṣa** is like discovering the **“missing tenth man”** in the classic Advaita parable: ten travelers cross a river, count only nine because the counter forgets himself, weep in grief—until a bystander points, *“You are the tenth!”* No new man is manufactured; sorrow ends strictly through **knowledge (`jñāna`)**, not by running around performing rituals (`karma`).',
+          layer3_deepMechanism:
+            'Master the systematic connections linking **Īśvara, Jagat, Jñāna, and Mokṣa (`Ramamurti 1996`; `Radhakrishnan 1930, Ch. VIII`)**:\n**1. *Īśvara* as *Abhinna-nimittopādāna-kāraṇa*:** Unlike *Nyāya*’s *Īśvara* (merely efficient potter shaping pre-existing eternal atoms), Advaita’s *Īśvara* (*Brahman* qualified by *māyā*) is simultaneously **efficient (`nimitta`)** and **material (`upādāna`)** cause of *jagat*—illustrated by the **spider weaving a web out of itself** (`Muṇḍaka Upaniṣad`). Yet *Īśvara* controls *māyā* (*māyādhīśa*), whereas *jīva* is deluded by *avidyā* (*avidyāvaśa*).\n**2. Sublation (`Bādha`) Criterion of Reality:** Reality is defined rigorously as *trikālābādhita* (unsublated across past, present, and future). Dream objects are sublated by waking experience; waking *jagat* and *Īśvara*-*jīva* duality are sublated only by *Brahmajñāna*; *Brahman* alone is unsublatable.\n**3. *Jñāna* vs. *Karma* & *Upāsanā*:** *Karma* and *upāsanā* purify the mind (*citta-śuddhi*) and cultivate concentration, preparing the seeker, but only *jñāna* removes *avidyā*, because darkness can be dispelled solely by light, never by sweeping.\n**4. *Jīvanmukti* & *Prārabdha-karma*:** *Saṃcita* (accumulated) and *āgāmi* (future) *karmas* are burned by *jñāna*, while *prārabdha-karma* (already-launched momentum, like a **potter’s wheel still spinning** after the potter lifts his hands) sustains the body briefly until *videhamukti*.',
+          layer4_dialecticalObjections:
+            '**Pūrva-Mīmāṃsā & Viśiṣṭādvaita** challenge *jīvanmukti* and pure *jñāna*: how can an embodied sage eat, walk, and teach if *avidyā* has been completely destroyed by *jñāna*? If any trace of *avidyā* remains (*avidyā-leśa*) to sustain the body, then *jñāna* did not fully destroy ignorance! **Advaita Reply:** Just as a burnt rope retains its coiled ash-shape without retaining binding strength, or as a witness continues to see two moons due to residual ocular defect while *knowing* intellectually there is only one moon, *prārabdha* leaves a harmless residual appearance (`bādhitānuvṛtti`—continued appearance of what is already sublated in truth) without binding the *jīvanmukta* in egoic attachment.',
+          layer5_expertFrontierAndTrap:
+            '**Critical Distinction (`Saguṇa Brahman / Īśvara` vs. `Prātibhāsika` Illusion):** Do NOT classify *Īśvara* or the empirical *jagat* as *prātibhāsika* (private dream/hallucination)! Śaṃkara fiercely refutes Buddhist *Vijñānavāda* (`BSB 2.2.28`) to defend the public, rule-governed *vyāvahārika* objectivity of external objects prior to *Brahmajñāna*. *Īśvara* belongs to the *vyāvahārika* realm—real for all empirical and devotional purposes, though transcended in *pāramārthika* non-duality.',
+          primarySource: 'A. Ramamurti (1996), Advaita: A Conceptual Analysis; S. Radhakrishnan (1930), Indian Philosophy, Vol. II, Ch. VIII',
+          recallAnchor: '**Three Sattās:** *Pāramārthika* (`Brahman`) > *Vyāvahārika* (`Īśvara–Jīva–Jagat`) > *Prātibhāsika* (`rope–snake/dream`). **Jñāna** alone brings **Mokṣa** (`tenth man` / `jīvanmukti` with spinning potter’s wheel).',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u1_a1',
+          title: 'Why Mokṣa Arises Strictly from Jñāna, Never from Karma or Jñāna-Karma-Samuccaya',
+          proponent: 'Śaṃkara (synthesized in Radhakrishnan 1930, Ch. VIII & Ramamurti 1996)',
+          sourceWork: 'S. Radhakrishnan (1930), Vol. II, Ch. VIII; A. Ramamurti (1996)',
+          premises: [
+            'P1 (Nature of Action-Products): Every result produced by ritual or physical action (`karma-phala`) is necessarily non-eternal (`anitya`), composite, and admits of four modes—origination, attainment, modification, or purification.',
+            'P2 (Nature of Bondage): Bondage (`saṃsāra`) is not a real physical chain binding `Ātman`, but cognitive misidentification (`adhyāsa`) born of ignorance (`avidyā`).',
+            'P3 (Oppositional Principle): Ignorance (`avidyā`) can be removed exclusively by its direct epistemic opposite—true knowledge (`jñāna`) of the already-existent (`nitya-siddha`) `Ātman`—never by action (`karma`), which itself presupposes agency (`kartṛtva`) grounded in `avidyā`.',
+          ],
+          bridgeRule:
+            'What is eternal and already accomplished (`nitya-siddha`) cannot be generated by finite temporal action, and what is rooted in cognitive error is eliminated solely by knowledge.',
+          conclusion:
+            'Therefore, `mokṣa` is achieved strictly through `jñāna` alone (`kevala-jñāna`), rejecting both pure ritualism (`karmakāṇḍa`) and `jñāna-karma-samuccaya` (combination of knowledge and action as co-equal direct causes).',
+          classicObjection:
+            '**Pūrva-Mīmāṃsā & Bhedābheda (`Bhartṛprapañca`):** Scriptural injunctions (*“perform lifelong agnihotra”*, *“know the Self”*) imply liberation requires combining ritual duty (`karma`) with meditation/knowledge (`jñāna-karma-samuccaya`); abandoning action violates Vedic command.',
+          counterReply:
+            'Śaṃkara replies that `karma` and `jñāna` are as opposed as darkness and light (`tamaḥ-prakāśavat`): `karma` requires consciousness of agency (`“I am the doer”`), whereas `Brahmajñāna` cancels agency entirely. `Karma` serves only indirectly as an antecedent purifier of the mind (`citta-śuddhi`), stepping aside once `jñāna` dawns.',
+        },
+        {
+          id: 'u1_a2',
+          title: 'The Anirvacanīya-Khyāti Proof for Māyā’s Indeterminable Ontological Status',
+          proponent: 'Advaita Vedānta (expounded in Radhakrishnan 1930, Ch. VIII & Ramamurti 1996)',
+          sourceWork: 'S. Radhakrishnan (1930), Vol. II, Ch. VIII; A. Ramamurti (1996)',
+          premises: [
+            'P1 (Criterion of Sat / Real): Whatever is unconditionally real (`sat`) is unsublated across all three times (`trikālābādhita`); illusory appearances (`rope-snake`, `shell-silver`) and cosmic multiplicity (`jagat`) are sublated upon substrate-knowledge (`bādhita`).',
+            'P2 (Criterion of Asat / Unreal): Whatever is utterly unreal (`asat`, e.g., a barren woman’s son or hare’s horn) can never become an object of direct perceptual presentation or provoke practical fear/action.',
+            'P3 (Empirical Presentation): Both illusory objects (`prātibhāsika`) and the empirical manifold (`vyāvahārika`) appear directly in experience and produce causal effects prior to knowledge.',
+          ],
+          bridgeRule:
+            'By excluding `sat` (via sublation), excluding `asat` (via direct presentation), and excluding `sad-asat` (by the law of non-contradiction), any presented yet sublatable appearance must belong to a distinct category.',
+          conclusion:
+            'Therefore, the world-appearance and its ground `māyā`/`avidyā` are `anirvacanīya` (`sadasadvilakṣaṇa`—indeterminable as either real or unreal).',
+          classicObjection:
+            '**Mādhva & Nyāya Critique:** *Sat* and *asat* are mutually exhaustive contradictories (`excluded middle`): what is not *sat* must simply be *asat*! Calling *māyā* “indescribable” merely masks logical incoherence.',
+          counterReply:
+            'Advaita responds that `anirvacanīya` does not violate non-contradiction (`it explicitly denies being BOTH sat and asat simultaneously`); rather, *epistemic appearance-that-gets-sublated* exhibits an intermediate phenomenological status (`mithyā` = neither absolutely real like `Brahman` nor sheerly non-appearing like a square circle).',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Brahman (`Sat-Cit-Ānanda`)',
+          transliteration: 'Brahman (ब्रह्मन्)',
+          tradition: 'Advaita Vedānta (Ramamurti 1996; Radhakrishnan 1930)',
+          literalMeaning: 'From √bṛh (“to grow, expand, be vast”); the Infinite Absolute.',
+          technicalMeaning: 'The sole non-dual, partless (`akhaṇḍa`), unsublatable reality (`pāramārthika-sat`) whose essential nature (`svarūpa-lakṣaṇa`) is Existence-Consciousness-Bliss, identical with `Ātman`.',
+          contrastTerm: 'Jagat (empirical manifold) / Pradhāna (Sāṃkhya insentient matter)',
+          sourceAnchor: 'Ramamurti (1996); Radhakrishnan (1930), Vol. II, Ch. VIII',
+        },
+        {
+          term: 'Adhyāsa',
+          transliteration: 'Adhyāsa (अध्यास)',
+          tradition: 'Śaṃkara’s Advaita Vedānta',
+          literalMeaning: 'Placing upon / superimposition.',
+          technicalMeaning: 'Mistaking one thing for another (`atasmin tad-buddhiḥ`), specifically the mutual superimposition of `Ātman` (Subject) and `anātman` (body-mind-object), generating empirical bondage.',
+          contrastTerm: 'Viveka (discrimination) / Brahmajñāna (sublating knowledge)',
+          sourceAnchor: 'Radhakrishnan (1930), Ch. VIII; Ramamurti (1996)',
+        },
+        {
+          term: 'Māyā / Avidyā',
+          transliteration: 'Māyā / Avidyā (माया / अविद्या)',
+          tradition: 'Advaita Vedānta',
+          literalMeaning: 'Cosmic creative illusion / non-knowledge or nescience.',
+          technicalMeaning: 'The beginningless (`anādi`), `bhāvarūpa`, `triguṇātmikā`, and `anirvacanīya` power of `Brahman` possessing `āvaraṇa` (veiling) and `vikṣepa` (projecting) capacities, destroyed by `jñāna`.',
+          contrastTerm: 'Vidyā / Jñāna (illuminating non-dual knowledge)',
+          sourceAnchor: 'Radhakrishnan (1930), Ch. VIII; Ramamurti (1996)',
+        },
+        {
+          term: 'Vivarta-vāda',
+          transliteration: 'Vivartavāda (विवर्तवाद)',
+          tradition: 'Advaita Vedānta Causality',
+          literalMeaning: 'Theory of apparent turning / transfiguration.',
+          technicalMeaning: 'Doctrine that an effect (`jagat`) is an apparent manifestation of an unchanged cause (`Brahman`) at a lower ontological order (`vyāvahārika`), like a rope appearing as a snake.',
+          contrastTerm: 'Pariṇāma-vāda (real transformation, e.g. Sāṃkhya Prakṛti or milk→curd)',
+          sourceAnchor: 'Radhakrishnan (1930), Ch. VIII; Ramamurti (1996)',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 2: THEORY OF REALITY AND LIBERATION
+    // =========================================================================
+    {
+      unitNumber: 2,
+      unitTitle: 'Theory of Reality and Liberation',
+      whatThisUnitCovers:
+        'Investigates the inner discrimination between the unobjectifiable Seer (`dṛk` / `sākṣī`) and the changing Seen (`dṛśya`) in **Swami Nikhilananda’s (1931)** translation of *Dṛg-Dṛśya Viveka* (`first 15 verses`) alongside apophatic self-affirmation in **Swami Tejomayananda’s** *Nirvāṇa Śaṭakam* (`all 6 verses`).',
+      concepts: [
+        {
+          id: 'u2_c1',
+          name: 'The Seer–Seen Dialectic (Dṛg-Dṛśya Viveka, vv. 1–5): The Regress to the Unobjectifiable Witness',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'The opening five verses of *Dṛg-Dṛśya Viveka* (`Nikhilananda 1931, vv. 1–5`) execute a crisp phenomenological inquiry separating **Dṛk** (the Seer / knowing subject) from **Dṛśya** (the Seen / known object). Stepping inward layer by layer—from external physical forms (`rūpa`), to the sensory eye (`dṛk`), to the restless mind (`manas`), and finally to the unchanging Witness-Consciousness (`sākṣī`)—the text establishes one foundational rule: **the Seer is always one, invariant, and non-objectifiable, whereas the Seen is always manifold, variable, and objectified.**',
+          layer2_whyItMattersAndAnalogy:
+            'Picture a **movie screen** in a dark cinema (`sākṣī`), a **projector lens** (`buddhi`/`eye`), and **shifting film scenes** (`rūpa`/`thoughts`). In Verse 1, external objects (*blue, yellow, round, square*) are the Seen, while the **eye** is their Seer; yet in Verse 1 itself, when your eyesight grows dim, sharp, or blind, **the mind (`manas`) observes the changing states of the eye**—making the eye itself a *Seen* object! Then in Verse 1–2, your **mind’s changing moods** (calm, anxious, distracted, sleepy) are clearly observed by a silent awareness behind them (`sākṣī`). Can anything stand behind that silent Witness to watch it rise and set? No! Just as the **cinema screen** illuminates fiery explosions and floods without ever getting burned or soaked, `sākṣī` witnesses mental storms without ever becoming a fluctuating object.',
+          layer3_deepMechanism:
+            'Follow the exact verse-by-verse argument in **Nikhilananda (1931, vv. 1–5)**:\n**1. Verse 1 (Threefold Hierarchy):** *Rūpaṃ dṛśyaṃ locanaṃ dṛk*—external form is seen, the eye is seer; the eye’s states (`dṛśya`) are witnessed by the mind (`manas`); the mind’s modifications (`citta-vṛtti`s) are always witnessed by the single Witness (`sākṣī`), which is never itself *dṛśya*.\n**2. Verse 2 (Unity vs. Multiplicity):** External forms vary endlessly (`blue, yellow, gross, subtle, short, long`), yet the single eye perceives them all.\n**3. Verse 3 (Inner Sensory Audit):** The eye’s conditions (`blindness, dullness, sharpness`) are known uniformly by the single mind (`manas`), proving the *manas* stands higher than the senses (likewise for ears, skin, etc.).\n**4. Verse 4 (Mental Fluctuations Known):** Desire, resolve, doubt, faith, lack of faith, steadiness, unsteadiness, shame, intelligence, and fear (`Bṛhadāraṇyaka` list) are all illuminated simultaneously by one indivisible Consciousness (`sākṣī`).\n**5. Verse 5 (Invariance of *Sākṣī*):** That Consciousness neither rises nor sets, neither increases nor decays (`nodeti nāstametyekā saṃvid eṣā svayaṃprabhā`)—it shines self-luminously without needing any second light.',
+          layer4_dialecticalObjections:
+            '**Buddhist Momentariness (`Kṣaṇikavāda`) & Humean Skepticism:** When you look inward, you only catch passing perceptions—desire, anger, blue, pain—never a permanent silent Witness (`sākṣī`)! Thus “Witness” might just be a rapid succession of self-aware momentary mental states (`svasaṃvedana`). **Advaita Reply (`vv. 4–5`):** If mental states were strictly momentary and disconnected, who registers the *change*, *gap* (e.g., deep sleep `suṣupti`), and *continuity* uniting past doubt with present fear? A sequence of discrete snapshots cannot witness its own succession without a single non-momentary, unchanging background awareness (`sākṣī`).',
+          layer5_expertFrontierAndTrap:
+            '**Precision Check (`Relative Seer` vs. `Absolute Seer`):** In Verse 1, the *eye* and *manas* are called *dṛk* only **relatively** (`āpekṣika-dṛk`) with respect to grosser outer objects (`rūpa`), yet both turn out to be *dṛśya* from a deeper vantage! Only **Sākṣī** (`saṃvid svayaṃprabhā`, v. 5) is *absolute, non-objectifiable Seer* because it possesses zero *dṛśya* substrate above it. Never confuse *manas* (which is *jaḍa* / inert matter in Vedānta) with the Witness!',
+          primarySource: 'Swami Nikhilananda (1931), Dṛg-Dṛśya Viveka, vv. 1–5',
+          recallAnchor: '**Dṛg-Dṛśya vv. 1–5:** `Rūpa` (seen) → `Eye` (seen by `Manas`) → `Manas-vṛttis` (seen by invariant self-luminous `Sākṣī`, which never rises or sets).',
+        },
+        {
+          id: 'u2_c2',
+          name: 'Cidābhāsa, Mutual Superimposition & Māyā’s Two Powers (Dṛg-Dṛśya Viveka, vv. 6–15)',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'Verses 6–15 of *Dṛg-Dṛśya Viveka* (`Nikhilananda 1931`) answer the urgent psychological riddle left by Verses 1–5: **if *sākṣī* is forever detached and unobjectifiable, why do I feel like a confused, finite ego saying “I am angry,” “I am aging,” or “I am ignorant”?** The text introduces **Cidābhāsa** (the reflection of pure Consciousness in the subtle intellect/`buddhi`), showing how mutual superimposition (`itaretara-adhyāsa`) fuses `sākṣī` with `ahaṃkāra` (ego) and body, and traces this entire cosmic-psychological mirage to the **two powers of Māyā (`vikṣepa` and `āvaraṇa`, vv. 13–15)**.',
+          layer2_whyItMattersAndAnalogy:
+            'Look at a **red-hot iron ball** pulled from a blacksmith’s forge (`analogous to buddhi pervaded by cidābhāsa`): iron has no natural heat or glow, and fire has no spherical shape—yet while fused together, we carelessly say *“the iron burns”* and *“the fire is round!”* Just so (`vv. 6–11`), the inert intellect (`buddhi`) catches the reflection of pure Consciousness (**cidābhāsa**), acting like a glowing mirror that animates the ego (`ahaṃkāra`) and body (`deha`). Because we fail to separate the borrowed light (`sākṣī`) from the dark mirror (`buddhi`), we project mortality onto the Self (*“I am dying”*) and sentience onto matter (*“my mind knows”*).',
+          layer3_deepMechanism:
+            'Unpack the conceptual bridge across **Nikhilananda (1931, vv. 6–15)**:\n**1. *Cidābhāsa* & *Buddhi* (`vv. 6–7`):** Pure Consciousness (`cit`) pervades the *buddhi* by reflection (`ābhāsa` / `pratibimba`), turning the insentient *buddhi* into an active knowing subject (`pramātā`) and generating the twofold ego-sense (`ahaṃkāra`).\n**2. Two Aspects of *Ahaṃkāra* (`vv. 8–10`):** The shadow of *cit* (`cidābhāsa`) and the inert *buddhi* merge inseparably (`like fire and iron`); *ahaṃkāra* becomes identified with the **sākṣī** (`innermost witness`), the **buddhi**, and the **gross body** (`deha`), producing ordinary statements like *“I walk”* or *“I suffer.”*\n**3. Threefold Identification (`vv. 11–12`):** *Cidābhāsa*’s identification with *sākṣī* is natural-seeming (`sahaja`), with *buddhi* is acquired (`karmaja`), and with the physical body is purely delusory (`bhrāntija`)—eliminated when true discernment breaks the knot (`granthi`).\n**4. *Māyā*’s Two Powers & Fivefold Ontology (`vv. 13–15`):** Verse 13 identifies *Māyā*’s **vikṣepa** (projecting the cosmos) and **āvaraṇa** (veiling the distinction between inner Seer and outer seen). Verse 15 distills every empirical object into five factors: **Asti (`Existence`), Bhāti (`Consciousness`), Priya (`Bliss`)**—which belong to *Brahman*—and **Nāma (`Name`), Rūpa (`Form`)**, which belong solely to the changing *jagat*!',
+          layer4_dialecticalObjections:
+            '**Dualist Objection (`Nyāya / Viśiṣṭādvaita`):** How can an immaterial, formless Consciousness (`cit`) cast a “reflection” (`ābhāsa`) in an unconscious material intellect (`buddhi`) when optics requires two physical bodies (a face and a mirror)? **Advaita Reply (`Vivaraṇa` / *Dṛg-Dṛśya*):** Reflection here is a pedagogical metaphor (*dṛṣṭānta*) for **luminous manifestation conditioned by a transparent medium (`sattva`-predominant *buddhi*)**, just as colourless space or sound echoes without physical collision. Even *Bhāmatī*’s *avaccheda* reading treats *cidābhāsa* not as a second real soul but as the functional appearance of *cit* constrained by *antaḥkaraṇa*.',
+          layer5_expertFrontierAndTrap:
+            '**Crucial Formula (`vv. 15`):** Memorize the exact division in **Verse 15** of *Dṛg-Dṛśya Viveka*: **Asti–Bhāti–Priya** (`Sat–Cit–Ānanda`) are the eternal *Brahman*-substratum present in every experience, whereas **Nāma–Rūpa** (`name and form`) are the transient *māyā*-superimposition! Do not swap *vikṣepa* and *āvaraṇa*: *āvaraṇa* **veils** the *dṛk–dṛśya* difference internally and externally, while *vikṣepa* **projects** everything from the subtle body up to the physical universe.',
+          primarySource: 'Swami Nikhilananda (1931), Dṛg-Dṛśya Viveka, vv. 6–15',
+          recallAnchor: '**Dṛg-Dṛśya vv. 6–15:** `Cidābhāsa` (`fire+iron` fusion in `buddhi`) drives egoic confusion; **Māyā** (`āvaraṇa` + `vikṣepa`) overlays **Nāma–Rūpa** onto **Asti–Bhāti–Priya** (`Brahman`).',
+        },
+        {
+          id: 'u2_c3',
+          name: 'Apophatic Contemplation and Non-Dual Self-Affirmation (Nirvāṇa Śaṭakam)',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'The six-verse hymn *Nirvāṇa Śaṭakam* (also known as *Ātma Śaṭakam*, studied via **Swami Tejomayananda**) translates the metaphysical reasoning of *Dṛg-Dṛśya Viveka* into direct meditative self-inquiry (*nididhyāsana*). Each verse systematically negates false self-identifications (`neti, neti`—“not this, not this”) across the mind, senses, vital airs (`prāṇas`), elements, emotions, caste/ritual roles, and even scriptural virtues, concluding every stanza with the triumphant non-dual affirmation: **“Cidānandarūpaḥ Śivo’ham Śivo’ham”** (*“I am of the nature of pure Consciousness and Bliss; I am the auspicious Non-Dual Absolute”*).',
+          layer2_whyItMattersAndAnalogy:
+            'Think of how a **sculptor carves a statue out of raw marble**: she does not glue a figure onto the stone; she **chisels away everything that is NOT the statue**! *Nirvāṇa Śaṭakam* hands the seeker a six-stroke conceptual chisel: first chip away psychological identity (`manas, buddhi, ahaṃkāra, citta`—v. 1), then vital-biological functions (`prāṇas, dhātus, kośas, karmendriyas`—v. 2), then emotional dualities (`rāga-dveṣa, lobha-moha, mada-mātsarya`—v. 3), then moral-social markers (`puṇya-pāpa, sukha-duḥkha, tīrtha-veda-yajña`—v. 4), then mortality and kinship (`mṛtyu, śaṅkā, jāti-bheda, pitā-mātā`—v. 5), and finally even the duality of “liberation vs. bondage” (`vikalpa`—v. 6). What remains unchiseled is not a void (`śūnya`), but **Cidānandarūpaḥ Śivo’ham**!',
+          layer3_deepMechanism:
+            'Map the structured progression across all six verses (**Tejomayananda, *Nirvāṇa Śaṭakam***):\n**1. Verse 1 (Subtle Mind & *Jñānendriyas*):** Negates the fourfold *antaḥkaraṇa* (`manas`, `buddhi`, `ahaṃkāra`, `citta`), the five organs of perception (`śrotra`, `jihvā`, `ghrāṇa`, `netra`), and the five great elements (`ākāśa`, `bhūmi`, `tejas`, `vāyu`).\n**2. Verse 2 (Vital Force, *Kośas*, & *Karmendriyas*):** Negates `prāṇa`, the five vital airs (`pañca-vāyu`), the seven bodily constituents (`sapta-dhātu`), the five sheaths (`pañca-kośa`), and the five organs of action (`vāk, pāṇi, pāda, pāyu, upastha`).\n**3. Verse 3 (Psychological & Soteriological Polarities):** Negates craving and aversion (`dveṣa-rāga`), greed and delusion (`lobha-moha`), pride and envy (`mada-mātsarya`), and even the four *puruṣārthas* as goals separate from the Self (`dharma, artha, kāma, mokṣa`).\n**4. Verse 4 (Moral & Ritual Identity):** Negates merit/demerit (`puṇya-pāpa`), pleasure/pain (`saukhya-duḥkha`), and external ritual identity (`mantra, tīrtha, veda, yajña`)—because `Ātman` is neither *bhoktā* (enjoyer) nor *bhojya* (enjoyed).\n**5. Verse 5 (Mortality, Caste, & Kinship):** Negates death, fear (`śaṅkā`), caste-distinctions (`jāti-bheda`), parents, birth, friend/guru/disciple relations—dissolving relational *jīva*-hood.\n**6. Verse 6 (Transcending Conceptual Formlessness & Pervasion):** Negates even conceptual imaginings (`nirvikalpa, nirākāra`), declaring oneself all-pervading (`vibhu`), untouched by bondage (`bandha`) or liberation (`mukti`)—pure `Cidānandarūpaḥ Śivo’ham`!',
+          layer4_dialecticalObjections:
+            '**Nihilist / Madhyamaka Charge & Ritualist Shock:** Critics ask two opposite questions: *(a)* Does stripping away mind, ethics (`puṇya-pāpa`), Vedas, and even “mokṣa” turn Advaita into **moral antinomianism** (license to ignore ethics)? *(b)* Does negating every determinate attribute leave **empty nothingness (`śūnya`)**? **Advaita Reply:** First, moral purity (`sādhana-catuṣṭaya`, *citta-śuddhi*) is a strict prerequisite before realizing one transcends *kartṛtva*; an awakened *jīvanmukta* lacks the very selfishness (`rāga-dveṣa`, v. 3) that motivates wrongdoing. Second, apophatic negation (`neti neti`) cancels only *superimposed objects (`dṛśya`)* so that self-luminous `Cidānanda` (`Sat-Cit-Ānanda`) stands unveiled—not a blank vacuum.',
+          layer5_expertFrontierAndTrap:
+            '**Textual Precision Trap (`v. 3 & v. 6`):** Students often assume *Nirvāṇa Śaṭakam* praises `mokṣa` as an external prize; in fact, **Verse 3** explicitly negates *mokṣa* alongside *dharma, artha, kāma* (`na me mokṣākāṅkṣā` / `na mokṣaḥ`), and **Verse 6** clarifies *“I have neither bondage nor liberation”* (`na bandho na muktiḥ`)—because bondage itself was an illusion (`adhyāsa`), and the true Self is eternally free (`nitya-mukta`)!',
+          primarySource: 'Swami Tejomayananda (n.d.), Nirvāṇa Śaṭakam: Meditation Verses (all 6 verses)',
+          recallAnchor: '**Nirvāṇa Śaṭakam (6 vv.):** Six-stage *neti-neti* (`antaḥkaraṇa/bhūtas → prāṇa/kośas → rāga-dveṣa → puṇya-pāpa/yajña → mṛtyu/jāti → bandha/mukti`) culminating in **Cidānandarūpaḥ Śivo’ham**.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u2_a1',
+          title: 'The Dṛg-Dṛśya Regress Termination Argument Establishing Sākṣī',
+          proponent: 'Author of Dṛg-Dṛśya Viveka (Nikhilananda 1931, vv. 1–5)',
+          sourceWork: 'Swami Nikhilananda (1931), Dṛg-Dṛśya Viveka, vv. 1–5',
+          premises: [
+            'P1 (Object–Subject Asymmetry): Whatever is perceived as changing, variable, or plural (`dṛśya`) cannot be identical with the single, invariant principle that perceives it (`dṛk`).',
+            'P2 (Ascending Subsumption): Physical forms (`rūpa`) are seen by the eye; the eye’s states (`blindness, sharpness`) are known by the mind (`manas`); and the mind’s fluctuating states (`desire, doubt, fear`) are known by Consciousness (`sākṣī`).',
+            'P3 (Prohibition of Infinite Regress): Another external seer cannot stand behind `sākṣī` without generating an infinite regress (`anavasthā`) of seers and leaving knowledge ungrounded.',
+          ],
+          bridgeRule:
+            'By `P1` and `P2`, senses and mind are relegated to the realm of `dṛśya` (known objects); by `P3`, the chain must terminate in a self-luminous (`svayaṃprabhā`) principle that knows all without becoming an object.',
+          conclusion:
+            'Therefore, `Sākṣī` alone is the one, unchanging, self-luminous Seer (`dṛk`), neither rising nor setting (`v. 5`).',
+          classicObjection:
+            '**Nyāya & Sāṃkhya Challenge:** *Nyāya* holds consciousness is an adventitious quality (`guṇa`) arising in an unconscious *Ātman* via mind-contact, known by a second-order cognition (`anuvyavasāya`), not a self-luminous (`svaprakāśa`) witness.',
+          counterReply:
+            'If every cognition required a second cognition (`anuvyavasāya`) to be known, either that second cognition remains unknown or triggers infinite regress (`anavasthā`); hence `sākṣī` (`svayaṃprabhā`, v. 5) must illuminate itself and mental *vṛttis* simultaneously like a lamp.',
+        },
+        {
+          id: 'u2_a2',
+          title: 'The Apophatic Discrimination Argument for Non-Dual Self-Identity (Nirvāṇa Śaṭakam)',
+          proponent: 'Śaṃkara (traditionally attributed; Tejomayananda, Nirvāṇa Śaṭakam)',
+          sourceWork: 'Swami Tejomayananda (n.d.), Nirvāṇa Śaṭakam, vv. 1–6',
+          premises: [
+            'P1 (Witness-Object Principle): Everything experienced as transient, composite, or dual—mental faculties (`manas, buddhi, ahaṃkāra, citta`), elements, vital airs (`prāṇas`), sheaths (`kośas`), emotions (`rāga-dveṣa`), ritual merits (`puṇya-pāpa`), and social identities (`jāti`)—belongs to the non-Self (`anātman`).',
+            'P2 (Self-Invariance): The true Self (`Ātman`) is that single, unchanging consciousness in whose presence all these changing factors appear and dissolve.',
+            'P3 (Positive Residue): Once every superimposed `anātman` predicate is negated (`na... na...`), what remains as the undeniable ground of awareness cannot be sheer non-existence (`asat`), because negation itself presupposes a conscious negator.',
+          ],
+          bridgeRule:
+            'Subtracting every contingent objectifiable adjunct (`upādhi`) leaves only unconditioned, self-luminous Consciousness-Bliss (`Cidānanda`).',
+          conclusion:
+            'Therefore, the true Self is identical with the auspicious, unconditioned Absolute (`Cidānandarūpaḥ Śivo’ham`), forever untouched by bondage or becoming.',
+          classicObjection:
+            '**Cārvāka / Materialist Critique:** Subtracting body, senses, vital breath, and mind leaves nothing at all—mental awareness is simply an emergent property (`madya-śakti` analogy) of the physical elements!',
+          counterReply:
+            'Physical elements (`bhūtas`) and bodily constituents (`dhātus`) are themselves *objects* of awareness (`dṛśya`) known by consciousness; an emergent physical property cannot step outside physical change to witness the presence, absence, and transformation of the body across waking, dream, and deep sleep.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Dṛk (`Dṛg`) vs. Dṛśya',
+          transliteration: 'Dṛk / Dṛśya (दृक् / दृश्य)',
+          tradition: 'Advaita Phenomenology (*Dṛg-Dṛśya Viveka*)',
+          literalMeaning: 'The Seer (perceiver/subject) vs. the Seen (perceived/object).',
+          technicalMeaning: 'Fundamental epistemic-ontological divide where every changing, composite factor (forms, senses, mind) belongs to `dṛśya`, while pure invariant Consciousness alone is absolute `dṛk`.',
+          contrastTerm: 'Mutual conflation (`adhyāsa`) of subject and object',
+          sourceAnchor: 'Nikhilananda (1931), Dṛg-Dṛśya Viveka, vv. 1–5',
+        },
+        {
+          term: 'Sākṣī',
+          transliteration: 'Sākṣin (साक्षिन्)',
+          tradition: 'Advaita Vedānta',
+          literalMeaning: 'One who sees directly with own eyes; impartial witness.',
+          technicalMeaning: 'Self-luminous (`svayaṃprabhā`), unchanging pure Consciousness witnessing mental modifications (`citta-vṛttis`) and the waking-dream-deep-sleep cycle without acting or changing.',
+          contrastTerm: 'Pramātā (active empirical knower conditioned by `buddhi`)',
+          sourceAnchor: 'Nikhilananda (1931), Dṛg-Dṛśya Viveka, vv. 1, 4–5',
+        },
+        {
+          term: 'Cidābhāsa',
+          transliteration: 'Cidābhāsa (चिदाभास)',
+          tradition: 'Advaita Psychology (*Dṛg-Dṛśya Viveka*)',
+          literalMeaning: 'Reflection or semblance of Consciousness (`cit + ābhāsa`).',
+          technicalMeaning: 'The reflected luminosity of pure Consciousness inside the subtle intellect (`buddhi`), animating the ego (`ahaṃkāra`) and generating the sense of finite personal agency.',
+          contrastTerm: 'Kūṭastha-cit / Sākṣī (unmodified original Consciousness)',
+          sourceAnchor: 'Nikhilananda (1931), Dṛg-Dṛśya Viveka, vv. 6–12',
+        },
+        {
+          term: 'Cidānandarūpaḥ Śivo’ham',
+          transliteration: 'Cidānandarūpaḥ Śivo’ham (चिदानन्दरूपः शिवोऽहम्)',
+          tradition: 'Advaita Contemplation (*Nirvāṇa Śaṭakam*)',
+          literalMeaning: '“Of the nature of Consciousness and Bliss, I am Śiva (the Auspicious Non-Dual Absolute).”',
+          technicalMeaning: 'Refrain of *Nirvāṇa Śaṭakam* affirming non-dual `Ātman–Brahman` identity after apophatic negation (`neti neti`) of mind, body, emotions, rituals, and conceptual bondage.',
+          contrastTerm: 'Dehātmābhimāna / Jīva-bhāva (egoic identification with body-mind)',
+          sourceAnchor: 'Tejomayananda (n.d.), Nirvāṇa Śaṭakam, vv. 1–6',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 3: BRAHMASŪTRA ŚRĪ ŚAṂKARA-BHĀṢYA (CATUḤSŪTRĪ) - PRATHAMA & DVITĪYA
+    // =========================================================================
+    {
+      unitNumber: 3,
+      unitTitle: 'Brahmasūtra Śrī Śaṃkara-bhāṣya (catuḥsūtrī)- Pratham & Dwitiya.',
+      whatThisUnitCovers:
+        'Examines Śaṃkara’s celebrated *Adhyāsa-bhāṣya* preface alongside his commentaries on the first two aphorisms of the *Brahmasūtra*—`1.1.1` (*Athāto brahmajijñāsā*) and `1.1.2` (*Janmādyasya yataḥ*)—based on **V. H. Date (1954, pp. 6–13)** and **H. D. Sharma (1940, pp. 36–85)**.',
+      concepts: [
+        {
+          id: 'u3_c1',
+          name: 'The Adhyāsa-bhāṣya Preamble: Yuṣmad–Asmat Opposition and the Ground of All Pramāṇas',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'Before commenting on even a single word of *Brahmasūtra* `1.1.1`, Śaṃkara writes a brief, explosive introduction called the **Adhyāsa-bhāṣya** (`Sharma 1940, pp. 36–85`; `Date 1954, pp. 6–13`). He defines **adhyāsa** concisely as **“the apparent presentation, in the form of memory, of something previously seen elsewhere, onto another substrate”** (`smṛtirūpaḥ paratra pūrvadṛṣṭāvabhāsaḥ`). Although the Subject (**Asmat** / *I*-consciousness) and the Object (**Yuṣmat** / *thou*-body-world) are as radically opposed as **light and darkness** (`tamaḥ-prakāśavat`), human beings beginninglessly confuse the two—giving rise to *all* everyday life, moral agency, perception, inference, and even Vedic ritual injunctions.',
+          layer2_whyItMattersAndAnalogy:
+            'Why does a commentary on *Brahmasūtra* begin with a treatise on cognitive error? Imagine trying to teach astronomy to someone wearing **tinted yellow sunglasses** who insists the white moon is naturally yellow! Before pointing to the real moon, you must first show them they are wearing tinted glasses. Śaṃkara’s *Adhyāsa-bhāṣya* proves that every empirical statement (*“I am fat,” “I am blind,” “I am a Brahmin performing sacrifice”*) mixes pure *Asmat*-Consciousness with *Yuṣmat*-matter (`dehātmābhimāna`). Even scriptural commands (*“perform sacrifice to reach heaven”*) address an agent who already presupposes *“I am this body”* (`adhyāsa-mūla`). Thus, philosophical inquiry into *Brahman* is needed precisely to break this universal superimposition!',
+          layer3_deepMechanism:
+            'Break down Śaṃkara’s exact logical steps in the **Adhyāsa-bhāṣya (`Sharma 1940, pp. 36–85`)**:\n**1. The *Yuṣmad–Asmat* Antithesis:** *Asmat* (pure witnessing subject) and *Yuṣmat* (insentient object-sphere) can never genuinely belong to one another (`itaretarabhāvānupapatti`), yet human language and thought constantly fuse them (*“That am I,” “This is mine”*—`satyānṛte mithunīkṛtya`).\n**2. Anticipated Objection (`Ākṣepa`) — How Can Superimposition Occur on the Non-Object *Ātman*?** Superimposition normally requires a *perceived* substrate in front of us (a visible rope for the snake). How can *anātman* be superimposed onto *Ātman*, which is never an object (*aviṣaya*) of perception?\n**3. Śaṃkara’s Twofold Reply:** First, *Ātman* is not utterly unknown (*na tāvad ekāntenāviṣayaḥ*); it is directly self-evident (`aparokṣatvāt`) as the referent of *“I”* (`asmat-pratyaya-viṣaya`). Second, rules of superimposition do not strictly require the substrate to be an external *visual* object—just as ordinary people superimpose dirt or blue colour onto invisible sky (*ākāśa*).\n**4. All *Pramāṇas* Presuppose *Adhyāsa*:** Perception, inference, and Vedic *karmakāṇḍa* function only when a conscious agent claims *“my eyes see,” “I act”*—hence *pramāṇa–prameya–vyavahāra* operates strictly *prior* to *Brahmajñāna* (`avidyāvad-viṣayāṇi pratyakṣādīni pramāṇāni`).',
+          layer4_dialecticalObjections:
+            '**Skeptical Epistemology Trap (`Prāmāṇya` Self-Defeat?):** Critics argue: if Śaṃkara declares *all* *pramāṇas*—including *śāstra* (scripture)!—grounded in *adhyāsa*, doesn’t he saw off the very scriptural branch (*śruti*) on which his Advaita philosophy sits? **Śaṃkara’s Reply (`Ganeśwar Miśra 1990` & classical *Bhāmatī*):** *Avidyā*-based *pramāṇas* possess full transactional validity (*vyāvahārika prāmāṇya*) until sublated by truth—just as letters etched in dust convey a real message, or a **dream snakebite wakes the sleeper into real waking insight**! Once non-dual *Brahmajñāna* dawns, scripture itself gracefully ceases to operate (*yatra tv asya sarvam ātmaivābhūt...*), having completed its diagnostic task.',
+          layer5_expertFrontierAndTrap:
+            '**Classical Commentarial Nuance (`Vācaspati Miśra` vs. `Padmapāda`):** Watch how *Adhyāsa-bhāṣya*’s phrase *smṛtirūpaḥ* (“like memory”) is parsed: Śaṃkara avoids saying “actual memory” (*smṛti*) because superimposition is an immediate false *perception* (`avabhāsa`), not recollection; he adds *smṛti-rūpaḥ* to cover competing *khyāti* schools broadly while subtly pointing to Advaita’s *anirvacanīya-khyāti* (as elaborated by *Vācaspati Miśra* in *Bhāmatī*). Also remember **Ganeśwar Miśra (1990)** reads *adhyāsa* not as an occult cosmic event, but as a fundamental **logical category-mistake** fusing subject-expressions (*asmat*) with object-predicates (*yuṣmat*).',
+          primarySource: 'H. D. Sharma (1940), Brahmasūtra Catuḥsūtrī, pp. 36–85; V. H. Date (1954), Vedānta Explained, pp. 6–13',
+          recallAnchor: '**Adhyāsa-bhāṣya:** `Yuṣmad` (object) & `Asmat` (subject) opposed like **light & darkness**, yet fused by `smṛtirūpaḥ paratra pūrvadṛṣṭāvabhāsaḥ`, making all empirical `pramāṇas` possible before `Brahmajñāna`.',
+        },
+        {
+          id: 'u3_c2',
+          name: 'Sūtra 1.1.1 (Athāto brahmajijñāsā): Atha, Ataḥ, and Sādhana-catuṣṭaya',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'The opening aphorism of the *Brahmasūtra*—**Athāto brahmajijñāsā** (*“Now, therefore, the inquiry into Brahman”*)—establishes the exact eligibility (`adhikāra`), motivation, and starting point of Vedānta (`Date 1954, pp. 6–13`; `Sharma 1940, pp. 36–85`). Śaṃkara analyzes every word: **atha** (“then/after”) denotes immediate sequence (*ānantarya*) following the acquisition of the **fourfold spiritual qualification (`sādhana-catuṣṭaya`)**—NOT after completing Vedic rituals (`karma-mīmāṃsā`); **ataḥ** (“therefore”) gives the philosophical reason—since Vedic ritual fruits are fleeting and perishable, whereas *Brahmajñāna* yields eternal liberation; and **brahmajijñāsā** means the desire to *know* (`jñātum icchā`) *Brahman*, culminating in direct experiential realization (`avagati`).',
+          layer2_whyItMattersAndAnalogy:
+            'Suppose two professors debate what prerequisite you need before enrolling in an advanced medical seminar: Professor Mīmāṃsā insists, *“You MUST first spend years memorizing ancient farming manuals (`karma-kāṇḍa`) before opening a medical textbook!”* Śaṃkara responds: *“No! What qualifies you for medical study (`brahmajijñāsā`) is not farming—it is diagnosing illness, craving genuine health, and possessing steady scientific focus (`sādhana-catuṣṭaya`)!”* One can possess all four inner qualifications *without* having studied *Pūrva-Mīmāṃsā* rituals first, and conversely, a lifelong ritualist lacking dispassion (`vairāgya`) remains unready for *Brahman*-inquiry.',
+          layer3_deepMechanism:
+            'Examine Śaṃkara’s rigorous exegetical breakdown of **Sūtra 1.1.1 (`Sharma 1940, pp. 36–85`; `Date 1954, pp. 6–13`)**:\n**1. Meaning of *Atha* (`Ānantarya`):** Rejecting *maṅgala* (auspiciousness) or *adhikāra* (commencement of a new topic) as primary senses, Śaṃkara takes *atha* as *ānantarya* (immediate sequence)—specifically, *sādhana-catuṣṭaya-sampatti-ānantaryam*:\n   - **Nityānitya-vastu-viveka:** Discrimination between the eternal (*Brahman*) and the transient (*phenomenal world*).\n   - **Ihāmutrārtha-phala-bhoga-virāga:** Dispassion toward enjoyment of fruits here (`iha`) or in heaven (`amutra`).\n   - **Śamādi-ṣaṭka-sampatti:** Mastery of the six ethical-mental disciplines—*śama* (mind-control), *dama* (sense-control), *uparati* (withdrawal), *titikṣā* (forbearance), *samādhāna* (concentration), *śraddhā* (trusting receptivity).\n   - **Mumukṣutva:** Intense longing for liberation.\n**2. Meaning of *Ataḥ* (`Hetu`):** Grounded in *Chāndogya Upaniṣad* (*“Just as action-won goods perish here, so merit-won worlds perish hereafter”*), showing why a rational seeker turns from *karma* to *Brahman*.\n**3. *Brahman* as Neither Totally Unknown Nor Exhaustively Known:** Anticipating an objection (*“If Brahman is well known, inquiry is pointless; if totally unknown, inquiry is impossible!”*), Śaṃkara proves *Brahman* is already universally experienced as our own Self (`aham-pratyaya`), yet wrongly disputed across rival schools (`materialists say body, Buddhists say moment/void, Nyāya says agent-soul`)—making inquiry necessary and possible!',
+          layer4_dialecticalObjections:
+            '**Pūrva-Mīmāṃsā (`Vṛttikāra / Prabhākara / Kumārila`) Pūrvapakṣa:** Both *Pūrva-Mīmāṃsā* (*Athāto dharmajijñāsā*) and *Uttara-Mīmāṃsā* (*Athāto brahmajijñāsā*) form one unified textual tradition (`eka-śāstra`); therefore *atha* MUST mean *“after studying the Karma-kāṇḍa / Dharma-jijñāsā”*! **Śaṃkara’s Siddhānta:** *Dharma* and *Brahman* differ fundamentally in **source, nature, and fruit**: *Dharma* deals with something *yet to be accomplished* (`bhavya`, dependent on human action) yielding graded, transient heaven; *Brahman* is an *already-accomplished reality* (`bhūta-vastu`, independent of human action) yielding non-graded, eternal `mokṣa`. Hence *Brahma-jijñāsā* requires *sādhana-catuṣṭaya*, not prior ritual mastery.',
+          layer5_expertFrontierAndTrap:
+            '**Exam Precision (`Jijñāsā` & `Śāstra-ekatva`):** Notice that `jijñāsā` (`jñā + san`) strictly means *desire to know* culminating in *direct realization* (`avagati-paryantam jñānam`), NOT mere intellectual speculation! Also, in *1.1.1* Śaṃkara leaves open a subtle grammatical point later resolved in *Bhāmatī*: `brahmaṇaḥ jijñāsā` uses the objective genitive (*karmaṇi ṣaṣṭhī*—“inquiry *into* Brahman”), NOT subjective genitive (“Brahman’s inquiry”), because `Brahman` is the object-referent of inquiry, even though strictly `Brahman` is never an object of sensory perception.',
+          primarySource: 'H. D. Sharma (1940), Brahmasūtra Catuḥsūtrī, pp. 36–85; V. H. Date (1954), Vedānta Explained, pp. 6–13',
+          recallAnchor: '**BSB 1.1.1 (*Athāto brahmajijñāsā*):** `Atha` = immediately after **Sādhana-catuṣṭaya** (not *karma-mīmāṃsā*); `Ataḥ` = because `karma-phala` perishes while `Brahmajñāna` yields eternal `mokṣa`.',
+        },
+        {
+          id: 'u3_c3',
+          name: 'Sūtra 1.1.2 (Janmādyasya yataḥ): Taṭastha-lakṣaṇa and Critique of Sāṃkhya & Pure Inference',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'After *1.1.1* announces the inquiry into *Brahman*, **Sūtra 1.1.2 — *Janmādyasya yataḥ*** (*“That from which the origination, sustenance, and dissolution of this [universe proceed]”*)—supplies a provisional definition of *Brahman* (`Date 1954, pp. 6–13`; `Sharma 1940, pp. 36–85`). Because *Brahman* in itself transcends empirical predicates, the Sūtra characterizes *Brahman* via **Taṭastha-lakṣaṇa** (extrinsic/accidental qualification): pointing to *Brahman* as the omniscient, omnipotent cause of this richly ordered world (`nāma-rūpa`), thereby ruling out insentient *Pradhāna* (*Sāṃkhya*), unconscious atoms (*Vaiśeṣika*), blind chance (*svabhāva*), or sheer non-being (*asat*).',
+          layer2_whyItMattersAndAnalogy:
+            'How do you point out a specific, unmarked house to a newcomer from across town? You might say, *“See that house where a **crow is perched on the roof** (`kāka-upalakṣita-gṛha`)?”* The crow is not part of the bricks and mortar (`svarūpa-lakṣaṇa` = *Satyam Jñānam Anantam Brahma*); it may fly away later without harming the house—yet right now, the crow directs your eyes straight to the exact house! Similarly, creating, sustaining, and dissolving this universe (`janmādi`) is *Brahman*’s **taṭastha-lakṣaṇa**: an extrinsic cosmic signpost pointing the seeker’s mind to *Brahman*, before *svarūpa-lakṣaṇa* reveals *Brahman*’s intrinsic non-dual essence.',
+          layer3_deepMechanism:
+            'Trace the four precision moves in **Śaṃkara’s commentary on *1.1.2* (`Sharma 1940, pp. 36–85`)**:\n**1. *Janmādi* (`Threefold Cosmic Process`):** *Janma* (origination), *sthiti* (sustenance), and *bhaṅga/laya* (dissolution) (`following Taittirīya Upaniṣad 3.1: “Yato vā imāni bhūtāni jāyante...”`)—not six biological modifications (*jāyate, asti, vipariṇamate...*), because *śruti* specifies three.\n**2. *Asya* (“Of This”):** Indicates the directly perceived universe differentiated by name and form (`nāma-rūpa`), governed by strict spatial, temporal, and causal laws (*niyata-deśa-kāla-nimitta*).\n**3. *Yataḥ* (“From Whom”):** Points to a single **omniscient (`sarvajña`) and omnipotent (`sarvaśakti`)** cause—simultaneously material (`upādāna`) and efficient (`nimitta`)—refuting insentient *Sāṃkhya Pradhāna*, *Vaiśeṣika* atoms, and *Śūnyavāda*.\n**4. Crucial Epistemological Qualification (Against *Nyāya* Cosmological Proof):** Does `1.1.2` present an independent *Nyāya*-style rationalist inference (*anumāna*) proving God from cosmic design? **Śaṃkara explicitly rejects this!** *1.1.2* is *not* an independent rationalist syllogism (`anumāna`); rather, it helps synthesize *Vedānta* texts (`vedānta-vākya-kusuma-grathanārthatvāt`), while *anubhava* (direct experience) joins *śruti* as the culminating validity criterion (`śrutyādayo ’nubhavādayaś ca`).',
+          layer4_dialecticalObjections:
+            '**Nyāya–Vaiśeṣika & Sāṃkhya Counter-Push:** *Naiyāyikas* protest: if causal inference (*kāryatvāt ghaṭavat*—“because the world is an effect like a pot, it must have an intelligent maker”) can establish *Īśvara* directly via `1.1.2`, why rely on *śruti* in `1.1.3`? Meanwhile, *Sāṃkhya* claims insentient *Pradhāna* evolves teleologically for *Puruṣa*’s sake, like milk flowing automatically to nourish a calf! **Śaṃkara’s Reply:** Pure *anumāna* can at most infer a finite, embodied designer (like a potter), never the non-dual *upādāna-cum-nimitta* *Brahman* of the *Upaniṣads*, and remains vulnerable to counter-inferences (`apratikṣaṇa`—`BSB 2.1.11` *tarkāpratiṣṭhānāt*). As for milk flowing, even that presupposes a living conscious mother cow—insentient *Pradhāna* cannot spontaneously plan cosmic teleology.',
+          layer5_expertFrontierAndTrap:
+            '**Classic Exam Trap (`1.1.2` as Pure Inference):** The #1 mistake in answering *1.1.2* is treating *Janmādyasya yataḥ* as Śaṃkara’s endorsement of a standalone Western/Nyāya Cosmological Teleological Argument! Śaṃkara explicitly warns in `1.1.2` that the *Sūtras* do **not** establish *Brahman* merely by inference (*nānumāna-gamyaḥ*), because *Brahman* lacks sensory marks (`liṅga`); *1.1.2* simply strings together *śruti* passages (*Taittirīya* 3.1) as a *taṭastha-lakṣaṇa*, preparing directly for `1.1.3` (*Śāstra-yonitvāt*).',
+          primarySource: 'H. D. Sharma (1940), Brahmasūtra Catuḥsūtrī, pp. 36–85; V. H. Date (1954), Vedānta Explained, pp. 6–13',
+          recallAnchor: '**BSB 1.1.2 (*Janmādyasya yataḥ*):** `Taṭastha-lakṣaṇa` (`crow-on-house` signpost) of omniscient/omnipotent `Brahman` (`origination, sustenance, dissolution`); rules out `Pradhāna` and is **NOT** a standalone `Nyāya` `anumāna`!',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u3_a1',
+          title: 'Śaṃkara’s Refutation of Karma-Jijñāsā as Prerequisite for Brahma-Jijñāsā (BSB 1.1.1)',
+          proponent: 'Śaṃkara (against Pūrva-Mīmāṃsā Vṛttikāra)',
+          sourceWork: 'H. D. Sharma (1940), pp. 36–85; V. H. Date (1954), pp. 6–13',
+          premises: [
+            'P1 (Divergence of Subject Matter): `Dharma-jijñāsā` (`Pūrva-Mīmāṃsā`) investigates ritual actions (`kriyā`) yet to be produced (`bhavya`), whereas `Brahma-jijñāsā` investigates an eternally accomplished reality (`bhūta-vastu`).',
+            'P2 (Divergence of Fruits): `Dharma` produces finite, graded, perishable results (`abhyudaya`), whereas `Brahmajñāna` reveals eternal, non-graded liberation (`niḥśreyasa` / `mokṣa`).',
+            'P3 (Logical Independence of Qualification): A seeker endowed with `sādhana-catuṣṭaya` (`viveka, vairāgya, śamādi, mumukṣutva`) is fully competent to inquire into `Brahman` even prior to studying ritual codes, whereas a scholar of rituals lacking dispassion remains unqualified.',
+          ],
+          bridgeRule:
+            'Where two inquiries differ radically in subject matter, epistemic method (`vidhi` vs. `avagati`), fruit, and direct eligibility conditions, the former cannot be a mandatory chronological prerequisite for the latter.',
+          conclusion:
+            'Therefore, `atha` in `Athāto brahmajijñāsā` signifies immediate sequence after `sādhana-catuṣṭaya`, NOT after `dharma-jijñāsā`.',
+          classicObjection:
+            '**Mīmāṃsaka Counter:** *Bṛhadāraṇyaka Upaniṣad* (`4.4.22`) declares seekers desire to know the Self *“through Vedic study, sacrifice (`yajña`), charity, and austerity”*—proving ritual precedes inquiry!',
+          counterReply:
+            'Śaṃkara grants `yajña` and austerity serve as *indirect remote aids* producing mental purity (`citta-śuddhi` / `vividiṣā`—desire to know), NOT as direct preconditions inside `brahmajijñāsā` itself; once dispassion and discrimination arise, inquiry begins immediately.',
+        },
+        {
+          id: 'u3_a2',
+          title: 'Why Insentient Pradhāna and Bare Anumāna Cannot Account for Janmādyasya Yataḥ (BSB 1.1.2)',
+          proponent: 'Śaṃkara (commenting on Brahmasūtra 1.1.2)',
+          sourceWork: 'H. D. Sharma (1940), pp. 36–85; V. H. Date (1954), pp. 6–13',
+          premises: [
+            'P1 (Orderly Cosmic Complexity): This manifest world (`jagat`) exhibits intricate, lawful differentiation of names, forms, space, time, and moral causality (`niyata-deśa-kāla-nimitta`) inconceivable even by finite human minds.',
+            'P2 (Incapacity of Insentient Causes): An unconscious material principle (`Sāṃkhya Pradhāna`), inert atoms (`Vaiśeṣika`), or blind non-existence (`asat`) lacks intelligence and volition to organize such teleological order.',
+            'P3 (Limit of Unaided Inference): Purely empirical `anumāna` lacks any direct perceptual concomitance (`vyāpti`) linking a cosmic effect to a single, non-dual, infinite `upādāna-cum-nimitta` cause.',
+          ],
+          bridgeRule:
+            'Only an omniscient, omnipotent conscious ground revealed by `śruti` (`Taittirīya 3.1`) satisfies the causal requirement of `janmādi` without falling into `Pradhāna`-blindness or `anumāna`-uncertainty.',
+          conclusion:
+            'Therefore, `Janmādyasya yataḥ` extrinsically defines (`taṭastha-lakṣaṇa`) omniscient `Brahman` as world-ground while relying on `śruti` rather than independent `Nyāya` syllogism.',
+          classicObjection:
+            '**Sāṃkhya Objection:** Just as unconscious milk flows from a cow for the calf’s nourishment, insentient `Pradhāna` naturally evolves into the cosmos for `Puruṣa`’s liberation!',
+          counterReply:
+            'Milk flows only inside a living, conscious cow driven by maternal vitality and cosmic order (`Īśvara-niyama`); purely dead `Pradhāna` devoid of guiding intelligence can never initiate purposeful cosmic design.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Yuṣmad–Asmat',
+          transliteration: 'Yuṣmad–Asmat (युष्मद्–अस्मत्)',
+          tradition: 'Śaṃkara’s *Adhyāsa-bhāṣya*',
+          literalMeaning: '“Thou/Object” (`yuṣmad`) vs. “I/Subject” (`asmat`).',
+          technicalMeaning: 'The foundational polarity between the entire objective sphere (body, senses, mind, world) and pure witnessing Subject-Consciousness, opposed like darkness and light yet fused by `adhyāsa`.',
+          contrastTerm: 'Itaretara-adhyāsa (mutual conflation of subject and object)',
+          sourceAnchor: 'Sharma (1940), pp. 36–85; Date (1954), pp. 6–13',
+        },
+        {
+          term: 'Sādhana-catuṣṭaya',
+          transliteration: 'Sādhana-catuṣṭaya (साधनचतुष्टय)',
+          tradition: 'Śaṃkara’s *BSB* 1.1.1',
+          literalMeaning: 'Fourfold means or qualification.',
+          technicalMeaning: 'The four prerequisites signified by `atha` for `brahmajijñāsā`: (1) `nityānitya-vastu-viveka`, (2) `ihāmutrārtha-phala-bhoga-virāga`, (3) `śamādi-ṣaṭka-sampatti`, and (4) `mumukṣutva`.',
+          contrastTerm: 'Pūrva-Mīmāṃsā ritual prerequisite (`dharma-jijñāsā` mastery)',
+          sourceAnchor: 'Sharma (1940), pp. 36–85; Date (1954), pp. 6–13',
+        },
+        {
+          term: 'Taṭastha-lakṣaṇa (vs. Svarūpa-lakṣaṇa)',
+          transliteration: 'Taṭastha-lakṣaṇa (तटस्थलक्षण)',
+          tradition: 'Advaita Logic & Exegesis (*BSB* 1.1.2)',
+          literalMeaning: 'Definition by an accidental/extrinsic mark standing on the “bank” (`taṭa`).',
+          technicalMeaning: 'Identifying `Brahman` indirectly via cosmic creation-sustenance-dissolution (`janmādi`, like a crow on a house), as contrasted with `svarūpa-lakṣaṇa` (`Satyam Jñānam Anantam`).',
+          contrastTerm: 'Svarūpa-lakṣaṇa (essential definition)',
+          sourceAnchor: 'Sharma (1940), pp. 36–85; Date (1954), pp. 6–13',
+        },
+        {
+          term: 'Bhāmatī (Vācaspati Miśra)',
+          transliteration: 'Bhāmatī (भामती)',
+          tradition: 'Post-Śaṃkara Advaita Commentary',
+          literalMeaning: 'Sub-commentary named after Vācaspati Miśra’s devoted wife.',
+          technicalMeaning: 'Major Advaita school (`Bhāmatī-prasthāna`) on Śaṃkara’s *Catuḥsūtrī* holding `jīva` as the locus of `avidyā` (`avacchedavāda`), `manas` as instrument of immediate realization (`sākṣātkāra`), and emphasizing `nididhyāsana`.',
+          contrastTerm: 'Vivaraṇa-prasthāna (Padmapāda/Prakāśātman: `Brahman` as locus, `pratibimbavāda`)',
+          sourceAnchor: 'Course Objectives & Keywords; Sharma (1940)',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 4: BRAHMASŪTRA ŚRĪ ŚAṂKARA-BHĀṢYA (CATUḤSŪTRĪ) - TṚTĪYA & CATURTHA
+    // =========================================================================
+    {
+      unitNumber: 4,
+      unitTitle: 'Brahmasūtra Śrī Śaṃkara-bhāṣya (catuḥsūtrī)- Triteeya & Chaturth.',
+      whatThisUnitCovers:
+        'Completes the *Catuḥsūtrī* with Sūtras `1.1.3` (*Śāstra-yonitvāt*) and `1.1.4` (*Tat tu samanvayāt*), examining scriptural epistemology, the hermeneutic refutation of *Pūrva-Mīmāṃsā* action-primacy, the fourfold impossibility of *mokṣa* as a *kriyā-phala*, and classical/modern receptions (`Vācaspati Miśra’s Bhāmatī`, `Ganeśwar Miśra 1990`) via **Date (1954, pp. 13–32)**, **Sharma (1940, pp. 85–145)**, and **Gambhirananda (1993)**.',
+      concepts: [
+        {
+          id: 'u4_c1',
+          name: 'Sūtra 1.1.3 (Śāstra-yonitvāt): Dual Compound Analysis and Scriptural Epistemology',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'Having defined *Brahman* extrinsically in `1.1.2` (*Janmādyasya yataḥ*), **Sūtra 1.1.3 — *Śāstra-yonitvāt*** (*“Because of being the source of scripture / because scripture is its source of knowledge”*)—justifies *Brahman*’s omniscience and establishes *śāstra* (`Upaniṣads`) as the sole valid means of knowing (`pramāṇa`) *Brahman* (`Date 1954, pp. 13–32`; `Sharma 1940, pp. 85–145`; `Gambhirananda 1993`). Śaṃkara intentionally presents **two grammatical resolutions (`samāsa`)** of *śāstra-yonitvāt*, proving *both* *Brahman*’s supreme omniscience as the author/source of the Vedas and scripture’s unique epistemic authority over sensory perception and bare inference.',
+          layer2_whyItMattersAndAnalogy:
+            'Suppose someone asks: *(a)* How do we know the author of an encyclopedic medical treatise possesses superhuman expertise? Because only an omniscient master could compose such flawless knowledge (`Tatpuruṣa`: *Brahman* is the **yoni/source** of *śāstra*)! *(b)* Conversely, how can a student wearing blindfolds verify the colour of an invisible magnetic field (`Brahman`, which has no colour, smell, or shape)? Eyes (`pratyakṣa`) fail, and guessing from pot-makers (`anumāna`) fails—only an authentic **instruction manual (`śāstra`)** reveals it (`Bahuvrīhi`: *śāstra* is the **yoni/pramāṇa** of *Brahman*)! Notice how both readings lock together: *śruti* reveals *Brahman*, and *śruti*’s profound coherence confirms *Brahman*’s omniscience.',
+          layer3_deepMechanism:
+            'Analyze the twin grammatical and epistemological pillars of **1.1.3 (`Sharma 1940, pp. 85–145`; `Gambhirananda 1993`)**:\n**1. First Interpretation (*Ṣaṣṭhī-tatpuruṣa* — *Śāstrasya yoniḥ*):** *Brahman* is the **source (`yoni`) of the *śāstras*** (*Ṛg, Yajur, Sāma*, etc., breathed forth effortlessly like *mahato bhūtasya niḥśvasitam*, *Bṛhadāraṇyaka* 2.4.10). Just as a brilliant treatise like Pāṇini’s grammar proves its author’s mastery, the vast, faultless Veda proves its origin, *Brahman*, is **omniscient (`sarvajña`)**—strengthening `1.1.2`.\n**2. Second Interpretation (*Bahuvrīhi* — *Śāstraṃ yoniḥ kāraṇaṃ pramāṇaṃ yasya*):** *Śāstra* itself is the **source/means of knowing (`pramāṇa`) *Brahman***! Why can’t *pratyakṣa* (perception) or *anumāna* (inference) establish *Brahman*? Because *Brahman* is devoid of form, sound, touch, and empirical *liṅga* (inferential mark)—as `1.1.2` already hinted, sense-bound inference cannot reach the trans-empirical non-dual ground.\n**3. Role of *Tarka* (Reason):** Reason is NOT banished in Advaita; rather, autonomous reason (`śuṣka-tarka`) wanders endlessly (`tarkāpratiṣṭhānāt`), whereas reason **subordinate to *śruti* (`śruty-anugṛhīta-tarka`)** clarifies meanings, removes apparent contradictions, and leads to direct realization (`anubhava`).',
+          layer4_dialecticalObjections:
+            '**Rationalist / Nyāya Objection:** Relying on *śāstra* alone in `1.1.3` seems to commit **circularity (`anyonyāśraya`)**: you say *Brahman* is omniscient because it authored the infallible *śāstra* (1st reading), AND you know *Brahman* exists and is omniscient solely because *śāstra* says so (2nd reading)! **Advaita Reply:** No vicious circle arises because the Veda’s validity is **intrinsic (`svataḥ-prāmāṇya`)** and authorless (`apauruṣeya` in the sense of eternal truth revealed through *Brahman* without arbitrary human whim), not inferred merely from an arbitrary prior belief in a personal creator. Furthermore, the **ultimate proof (`pramāṇa-phala`)** of *Upaniṣadic* teaching is not blind dogma, but self-certifying immediate experience (**anubhava** / *aparokṣānubhūti*).',
+          layer5_expertFrontierAndTrap:
+            '**Dual-Compound Checklist (`1.1.3`):** Never mention only *one* meaning of *Śāstra-yonitvāt*! Examiners look specifically for both grammatical decompositions—**1. *Ṣaṣṭhī-tatpuruṣa*** (`Brahman` = *yoni* of `śāstra`, proving `sarvajñatva` in continuation of `1.1.2`) and **2. *Bahuvrīhi*** (`śāstra` = *yoni/pramāṇa* of `Brahman`, answering the *Nyāya* claim that `1.1.2` was a standalone *anumāna*)—alongside the distinction between *śuṣka-tarka* and *śruty-anugṛhīta-tarka*.',
+          primarySource: 'H. D. Sharma (1940), Brahmasūtra Catuḥsūtrī, pp. 85–145; V. H. Date (1954), pp. 13–32; Swami Gambhirananda (1993)',
+          recallAnchor: '**BSB 1.1.3 (*Śāstra-yonitvāt*):** (1) *Tatpuruṣa* → `Brahman` is source of `śāstra` (`sarvajñatva`); (2) *Bahuvrīhi* → `śāstra` is sole `pramāṇa` for `Brahman` (`pratyakṣa/anumāna` fail).',
+        },
+        {
+          id: 'u4_c2',
+          name: 'Sūtra 1.1.4 (Tat tu samanvayāt): Samanvaya Hermeneutics Against Mīmāṃsā Kriyārthatva',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            '**Sūtra 1.1.4 — *Tat tu samanvayāt*** (*“But that [Brahman has scripture as its valid source] because of harmonious purport / full syntactic-semantic agreement”*)—is the philosophical climax of the *Catuḥsūtrī* (`Date 1954, pp. 13–32`; `Sharma 1940, pp. 85–145`; `Gambhirananda 1993`). Here Śaṃkara confronts **Pūrva-Mīmāṃsā’s** fiercest hermeneutic attack: Mīmāṃsakas claim *every* meaningful Vedic sentence must enjoin or prohibit an **action (`kriyārthatva`)**, reducing *Upaniṣadic* statements about *Brahman* to mere praise (`arthavāda`) motivating meditative or ritual acts! Śaṃkara demolishes this via **Samanvaya**: *Upaniṣadic* *mahāvākyas* (`Satyam Jñānam Anantam Brahma`, `Tat tvam asi`) possess direct, independent purport in an **already-existent reality (`bhūta-vastu`)** without requiring any command (`vidhi`).',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine a friend shouting in a dark room: *“Watch out, there’s a snake by your foot!”* You freeze in terror. Then your friend shines a torch and says calmly: **“It’s just a rope, not a snake!”** Notice two massive facts about that sentence (*“It’s just a rope”*): *(1)* It contains **zero command (`vidhi`)**—it does not order you to “jump,” “pray,” or “meditate on the rope” for 30 years! *(2)* Yet merely **stating an existing fact (`bhūta-vastu`)** instantly ends your fear and accomplishes the entire human goal! That is how **Samanvaya** (`1.1.4`) works: *Pūrva-Mīmāṃsā* insists language only matters if it commands action (*“Do X!”*), whereas Śaṃkara proves factual existential statements (*“Thou art That”*) directly dissolve ignorance (`avidyā`) and deliver immediate liberation!',
+          layer3_deepMechanism:
+            'Reconstruct the **Mīmāṃsā *Pūrvapakṣa* vs. Śaṃkara’s *Siddhānta* in *1.1.4* (`Sharma 1940, pp. 85–145`; `Gambhirananda 1993`)**:\n**1. Mīmāṃsā *Pūrvapakṣa* (`Jaimini Sūtra 1.2.1`):** *Āmnāyasya kriyārthatvāt ānarthakyam atadarthānām*—since the Veda exists strictly to prompt action (`kriyā`), non-injunctive sentences describing existing things (`siddha-vastu`) are meaningless unless subordinated as *arthavāda* (eulogy of the ritual agent *kartā* or deity *devatā*) or tied to injunctions of meditation (*upāsanā-vidhi*, e.g., *“The Self should be seen/meditated upon”*).\n**2. Śaṃkara’s *Tu* (“But”) & *Samanvaya*:** Examining the six traditional marks of textual purport (**ṣaḍvidha-tātparya-liṅga**: *upakrama–upasaṃhāra*, *abhyāsa*, *apūrvatā*, *phala*, *arthavāda*, *upapatti*), every *Upaniṣad* clearly culminates in **non-dual *Brahman*** as its primary meaning (`samanvaya`), NOT in ritual action.\n**3. Refuting *Arthavāda* & *Upāsanā-vidhi*:** *Brahman* is already declared *apuruṣa-tantra* (independent of human will, unlike *kriyā*, which is *puruṣa-tantra*) and *vastu-tantra* (determined solely by reality). Just as *“This is a rope”* or *“A son is born to you”* conveys immediate joy/relief without an action-verb, *Tat tvam asi* removes sorrow directly upon comprehension (`śabdād eva pramā`).\n**4. Grammatical Subordination Refuted:** *Upaniṣads* never subordinate *Brahman* to *upāsanā*—rather, *Brahman* is the very *object* sought (`jijñāsya`), and once known (`Brahmāvagati`), all duality of worshipper and worshipped vanishes.',
+          layer4_dialecticalObjections:
+            '**Bhāṭṭa / Prābhākara Mīmāṃsā Rejoinder:** Even ordinary words acquire meaning in children’s language learning only through observing elders obey commands (*“Bring the cow!”*—*kāryānvitābhidhāna* / *vṛddha-vyavahāra*); hence language inherently links to action, and bare assertions of already-existing things merely repeat what perception already knows! **Śaṃkara’s Reply:** Even if children first learn words amid commands, mature language effortlessly conveys purely factual, non-injunctive truths (*“The earth has seven continents,” “This is a rope”*) whose utility lies in removing error or fear! Moreover, because *Brahman* is inaccessible to perception (`1.1.3`), *Upaniṣadic* statements do **not** merely repeat perceptual facts (`anuvāda`); they reveal an unperceived truth (`apūrva-artha`) with transformative soteriological power.',
+          layer5_expertFrontierAndTrap:
+            '**Critical Distinction (`Vastu-tantra` vs. `Puruṣa-tantra`):** In `1.1.4`, Śaṃkara draws a razor-sharp epistemological boundary: **action (`kriyā`) and meditation (`upāsanā`) are `puruṣa-tantra`** (subject to human choice—you can do it, skip it, or do it differently, e.g., imagining a deity inside a symbol), whereas **knowledge (`jñāna`) is `vastu-tantra`** (determined strictly by the object as it is—you cannot choose to see a pillar as a man once light hits it!). Therefore, *Brahmajñāna* cannot be “enjoined” as a mandatory ritual act (`vidhi`).',
+          primarySource: 'H. D. Sharma (1940), Brahmasūtra Catuḥsūtrī, pp. 85–145; V. H. Date (1954), pp. 13–32; Swami Gambhirananda (1993)',
+          recallAnchor: '**BSB 1.1.4 (*Tat tu samanvayāt*):** Refutes Mīmāṃsā *kriyārthatva* (`upāsanā/arthavāda`); `Upaniṣads` harmonize (`ṣaḍvidha-liṅga`) in **`bhūta-vastu` Brahman**, because **jñāna is `vastu-tantra`**, not `puruṣa-tantra`.',
+        },
+        {
+          id: 'u4_c3',
+          name: 'Mokṣa as Nitya-siddha & Commentarial Receptions (Vācaspati Miśra’s Bhāmatī vs. Ganeśwar Miśra)',
+          tier: 'Expert',
+          layer1_whatIsIt:
+            'Within the conclusion of `1.1.4` (`Sharma 1940, pp. 85–145`; `Gambhirananda 1993`), Śaṃkara seals his argument by proving **mokṣa** cannot be any of the four possible products of action (**kriyā-phala**: *utpādya, āpya, vikārya, saṃskārya*), establishing liberation as **nitya-siddha** (eternally accomplished). Across later history (`Course Objectives`), this text generated rich internal and modern debates—notably **Vācaspati Miśra’s *Bhāmatī*** (explaining how *śravaṇa–manana–nididhyāsana* remove *jīva*-located *avidyā*) and **Ganeśwar Miśra’s (1990)** contemporary analytic reconstruction of Śaṃkara’s philosophy as **logico-linguistic conceptual clarification**.',
+          layer2_whyItMattersAndAnalogy:
+            'Consider an unbreakable **gold necklace already hanging around your own neck** (`kaṇṭha-cāmīkara`—the classic Vedānta analogy), which you frantically search the house for because you forgot it was there! Can any action *manufacture* (`utpādya`) that necklace? No, it already exists! Can walking to another town *attain* (`āpya`) it? No, it is already right on you! Can melting or polishing *modify* (`vikārya`) or *purify* (`saṃskārya`) it to make it real? No, its nature is spotless! Only **removing the forgetfulness** reveals what was always present (`nitya-siddha`). Modern analytic philosopher **Ganeśwar Miśra (1990)** offers a brilliant parallel lens: Śaṃkara is not spinning mystical stories about supernatural realms, nor doing speculative physics—he is performing **logical grammar (`śāstra-vicāra`)** to expose *category mistakes* (`adhyāsa`) in how we talk about consciousness and objects!',
+          layer3_deepMechanism:
+            'Master **three advanced pillars closing DSE 47 (`1.1.4` + Classical & Modern Commentators)**:\n**1. Rejection of the Four *Kriyā-phalas* (`BSB 1.1.4`):** *Mokṣa* cannot be *(i)* **Utpādya** (originated, like a pot—whatever has a beginning must end, violating eternal *mokṣa*); *(ii)* **Āpya** (attained by spatial movement—*Brahman* is all-pervading); *(iii)* **Vikārya** (modified, like milk into curds—which implies impermanence); or *(iv)* **Saṃskārya** (purified by adding merit or removing defect—*Brahman* is eternally pure and partless).\n**2. Vācaspati Miśra’s *Bhāmatī* Tradition (`Classical Internal Debate`):** Commenting on *Catuḥsūtrī*, Vācaspati Miśra locates beginningless *avidyā* in the **jīva** (`jīvāśraya`), adopts *avacchedavāda*, and stresses the essential role of **manas** (mind purified by *śravaṇa, manana, nididhyāsana*) in generating immediate intuitive realization (`sākṣātkāra`) alongside *śabda*—whereas the rival *Vivaraṇa* school holds *śabda* (`mahāvākya`) itself directly generates *aparokṣa-jñāna* and locates *avidyā* in *Brahman*.\n**3. Ganeśwar Miśra’s Analytic Interpretation (`Mishra 1990`):** Re-interprets Śaṃkara’s *adhyāsa* as a **logical/semantic confusion** (treating non-propositional self-luminous awareness as an empirical object-referent) and reads *śāstra-yoni* / *samanvaya* as conceptual analysis showing that *“Brahman”* is not a descriptive name of a super-object among objects, but the logical ground presupposed by all meaningful predication.',
+          layer4_dialecticalObjections:
+            '**Debate Between Classical Mystical/Soteriological Advaita and Ganeśwar Miśra’s Analytic Reading:** Traditional scholars (`Date 1954`; `Gambhirananda 1993`; `Deutsch 1969`) object that reducing Śaṃkara solely to “linguistic analysis” risks stripping away *sādhana-catuṣṭaya*, ethical renunciation, meditative *nididhyāsana*, and transcendent *ānanda* (`experience of liberation`). **Balanced Synthesis:** While Śaṃkara undeniably insists on moral-spiritual transformation (`1.1.1`) culminating in *anubhava* (`1.1.2`), **Ganeśwar Miśra (1990)** powerfully rescues Śaṃkara from lazy accusations of “dogmatic scriptural fundamentalism” by exposing the razor-sharp **logico-linguistic rigor** operating inside *Adhyāsa-bhāṣya* and *1.1.3–1.1.4*.',
+          layer5_expertFrontierAndTrap:
+            '**Two Traps to Avoid:** *(1)* Never say Śaṃkara rejects *śravaṇa, manana, nididhyāsana* or *karma* altogether—he rejects *karma* as a *direct cause of mokṣa* (`1.1.4`), while **Vācaspati Miśra (*Bhāmatī*)** specifically elevates disciplined reflection/meditation (*prasaṃkhyāna* / *nididhyāsana*) as indispensable for turning verbal *śruti* knowledge into direct *aparokṣa* clarity. *(2)* Memorize the exact four rejected *kriyā-phala* terms (**utpādya, āpya, vikārya, saṃskārya**) in Sanskrit with their exact reasons!',
+          primarySource: 'H. D. Sharma (1940), pp. 85–145; V. H. Date (1954), pp. 13–32; Swami Gambhirananda (1993); G. Mishra (1990)',
+          recallAnchor: '**Mokṣa ≠ 4 Kriyā-phalas** (`utpādya, āpya, vikārya, saṃskārya`) = `nitya-siddha`; **Bhāmatī** (`Vācaspati Miśra`: `jīva`-locus `avidyā` + `manas`/`nididhyāsana`) vs. **Ganeśwar Miśra** (`adhyāsa` as category mistake & logical analysis).',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u4_a1',
+          title: 'The Samanvaya Refutation of Pūrva-Mīmāṃsā Kriyārthatva (BSB 1.1.4)',
+          proponent: 'Śaṃkara (commenting on Brahmasūtra 1.1.4)',
+          sourceWork: 'H. D. Sharma (1940), pp. 85–145; Swami Gambhirananda (1993)',
+          premises: [
+            'P1 (Mīmāṃsā Claim): If all Vedic sentences were authoritative solely by enjoining action (`kriyārthatva`), then assertive *Upaniṣadic* texts (`Tat tvam asi`, `Satyam Jñānam Anantam Brahma`) would lack independent purport.',
+            'P2 (Vastu-tantra Nature of Knowledge): True knowledge (`jñāna`) is determined strictly by the existing reality (`vastu-tantra`), never by human choice or command (`puruṣa-tantra` like ritual action or *upāsanā*).',
+            'P3 (Harmonious Upaniṣadic Purport): Applying the six classical criteria of meaning (`upakrama–upasaṃhāra`, etc.) proves *Upaniṣadic* texts converge harmoniously (`samanvaya`) in revealing non-dual `Brahman` (`bhūta-vastu`), directly destroying ignorance (`avidyā`) upon comprehension—just as *“This is a rope”* ends snake-fear.',
+          ],
+          bridgeRule:
+            'A declarative sentence that reveals a trans-perceptual truth (`apūrva-artha`) and accomplishes the highest human end (`puruṣārtha`) by eliminating suffering-causing ignorance requires no auxiliary injunction (`vidhi`).',
+          conclusion:
+            'Therefore, `Upaniṣadic` `samanvaya` establishes `śāstra` as the autonomous, direct `pramāṇa` for `bhūta-vastu Brahman` (`Tat tu samanvayāt`).',
+          classicObjection:
+            '**Pūrva-Mīmāṃsā Objection:** *Bṛhadāraṇyaka* (`2.4.5`) commands *“Ātmā vā are draṣṭavyaḥ śrotavyo mantavyo nididhyāsitavyaḥ”* (“The Self is to be seen, heard, reflected upon, and meditated upon”)—so *Brahmajñāna* is clearly subordinated to an action-injunction (`vidhi`)!',
+          counterReply:
+            'Śaṃkara replies those grammatical imperatives (`tavya` suffixes) do not command *knowledge* like cooking rice; rather, they simply turn the mind’s gaze away from distracting external objects (`vyāvṛtti`) toward the truth—once the eye looks at a visible tree, seeing happens naturally (`vastu-tantra`), not by willpower.',
+        },
+        {
+          id: 'u4_a2',
+          title: 'The Fourfold Proof That Mokṣa Is Nitya-siddha and Not a Kriyā-phala (BSB 1.1.4)',
+          proponent: 'Śaṃkara (commenting on Brahmasūtra 1.1.4)',
+          sourceWork: 'V. H. Date (1954), pp. 13–32; Swami Gambhirananda (1993)',
+          premises: [
+            'P1 (Exhaustive Taxonomy of Action-Results): Every effect produced by physical, mental, or ritual action (`kriyā-phala`) must fall into one of four categories: `utpādya` (originated), `āpya` (reached by movement), `vikārya` (transformed), or `saṃskārya` (purified/improved).',
+            'P2 (Incompatibility with Impermanence & Spatiality): Whatever is `utpādya` or `vikārya` is necessarily impermanent (`anitya`); whatever is `āpya` presupposes spatial separation (contradicting `Brahman`’s omnipresence); and whatever is `saṃskārya` presupposes prior defect or composite parts (contradicting `Brahman`’s eternal purity).',
+            'P3 (Scriptural & Logical Identity): `Mokṣa` is identical with eternal, all-pervading, partless `Brahman` (`Brahmaiva hi mukty-avasthā`).',
+          ],
+          bridgeRule:
+            'Because `mokṣa` (`Brahman`) violates the necessary conditions of all four modes of `kriyā-phala`, no action—whether ritual or contemplative—can bring liberation into existence.',
+          conclusion:
+            'Therefore, `mokṣa` is eternally accomplished (`nitya-siddha`) and revealed solely through the cognitive removal of `avidyā` by `jñāna`.',
+          classicObjection:
+            '**Upāsanā-Advocate Objection:** Even if physical rituals fail, sustained mental meditation (`upāsanā` / `prasaṃkhyāna`) must *produce* or *purify* the state of liberation over time!',
+          counterReply:
+            'Meditation (`upāsanā`) is still a mental action (`mānasī kriyā`—`puruṣa-tantra`) that can refine the intellect (`citta-śuddhi`), but cannot manufacture an eternal reality; `Vācaspati Miśra` (`Bhāmatī`) carefully preserves this boundary by treating *nididhyāsana* as clearing perceptual obstructions so `śruti`-born `jñāna` shines unobstructed.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Śāstra-yonitvāt',
+          transliteration: 'Śāstra-yonitvāt (शास्त्रयोनित्वात्)',
+          tradition: '*Brahmasūtra-bhāṣya* 1.1.3',
+          literalMeaning: '“Because of having `śāstra` as source / being the source of `śāstra`.”',
+          technicalMeaning: 'Aphorism analyzed via both *Tatpuruṣa* (`Brahman` is the omniscient origin of Vedas) and *Bahuvrīhi* (`śāstra` alone is the valid `pramāṇa` revealing trans-empirical `Brahman`).',
+          contrastTerm: 'Kevala-anumāna (unaided rational inference as sole proof of God)',
+          sourceAnchor: 'Sharma (1940), pp. 85–145; Date (1954), pp. 13–32',
+        },
+        {
+          term: 'Samanvaya',
+          transliteration: 'Samanvaya (समन्वय)',
+          tradition: 'Advaita Hermeneutics (*BSB* 1.1.4)',
+          literalMeaning: 'Proper, harmonious syntactic and semantic coordination/purport.',
+          technicalMeaning: 'Method showing via the six marks of purport (`ṣaḍvidha-liṅga`) that all *Upaniṣadic* texts converge directly on non-dual `Brahman` as their primary meaning, independent of ritual commands.',
+          contrastTerm: 'Arthavāda-śeṣatva (subordinating statements as mere eulogies to action)',
+          sourceAnchor: 'Sharma (1940), pp. 85–145; Gambhirananda (1993)',
+        },
+        {
+          term: 'Bhūta-vastu (vs. Bhavya-vastu)',
+          transliteration: 'Bhūta-vastu (भूतवस्तु)',
+          tradition: '*Brahmasūtra-bhāṣya* 1.1.1 & 1.1.4',
+          literalMeaning: 'An already-existent, accomplished reality.',
+          technicalMeaning: 'Characterization of `Brahman` as eternally present and `vastu-tantra` (object-determined), contrasted with `dharma`/`kriyā`, which is `bhavya` (yet-to-be-produced) and `puruṣa-tantra`.',
+          contrastTerm: 'Bhavya-vastu / Kriyā (action-dependent future result)',
+          sourceAnchor: 'Date (1954), pp. 13–32; Gambhirananda (1993)',
+        },
+        {
+          term: 'Kriyā-phala (Fourfold)',
+          transliteration: 'Kriyā-phala (क्रियाफल)',
+          tradition: 'Śaṃkara’s *BSB* 1.1.4',
+          literalMeaning: 'Fourfold fruit of action.',
+          technicalMeaning: 'Exhaustive set of action-products—`utpādya` (originated), `āpya` (attained), `vikārya` (modified), `saṃskārya` (purified)—all refuted as inapplicable to eternal `nitya-siddha` `mokṣa`.',
+          contrastTerm: 'Nitya-siddha / Nitya-mukta (eternally accomplished liberation)',
+          sourceAnchor: 'Sharma (1940), pp. 85–145; Gambhirananda (1993)',
+        },
+      ],
+    },
+  ],
+
+  assessments: {
+    mcqs: [
+      // =======================================================================
+      // UNIT 1 MCQs (5 items — correctIndex: 0, 1, 2, 3, 0)
+      // =======================================================================
+      {
+        id: 'u1_m1',
+        unitNumber: 1,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Brahman, Ātman & Jīva (`Sat-Cit-Ānanda` & `Upādhis`)',
+        sourceAnchor: 'A. Ramamurti (1996); S. Radhakrishnan (1930), Vol. II, Ch. VIII',
+        stem: 'In Śaṃkara’s Advaita Vedānta, how are **Sat**, **Cit**, and **Ānanda** properly understood in relation to *nirguṇa Brahman*?',
+        options: [
+          'They constitute the *svarūpa-lakṣaṇa* of *Brahman*—not three separate attributes (`guṇas`) inhering in a substance, but pointers to *Brahman*’s single non-composite essence excluding non-being, insentience, and limitation.',
+          'They are three distinct eternal qualities (`guṇas`) owned by *Brahman* in the same way redness and sweetness inhere in a rose-apple under *Nyāya-Vaiśeṣika* ontology.',
+          'They are three successive evolutionary stages (`pariṇāma`) through which unconscious *Prakṛti* transforms into cosmic intellect.',
+          'They apply strictly to the empirical *jīva* during deep sleep, whereas *nirguṇa Brahman* is sheer non-conscious emptiness (`śūnya`).',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          '**Option A is exact:** *Sat, Cit, Ānanda* express the undivided essence (`svarūpa-lakṣaṇa`) of *nirguṇa Brahman* without introducing internal differentiation (`svagata-bheda`).',
+        teachingTakeaway:
+          '*Sat-Cit-Ānanda* are NOT three qualities possessed by *Brahman*; *Brahman* *is* existence-consciousness-bliss without parts (`akhaṇḍa`).',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Nyāya Substance–Attribute Conflation',
+            whyTempting: 'English translations often call *Sat-Cit-Ānanda* “attributes” of *Brahman*.',
+            refutation: 'Having distinct inhering *guṇas* would introduce *svagata-bheda* (internal difference), contradicting *Brahman*’s partless non-duality.',
+          },
+          2: {
+            trapName: 'Sāṃkhya Pariṇāma Confusion',
+            whyTempting: 'Confuses the three *guṇas* of *Sāṃkhya* (`sattva, rajas, tamas`) with *Sat-Cit-Ānanda*.',
+            refutation: '*Sat-Cit-Ānanda* are neither material *guṇas* nor temporal evolutionary modifications.',
+          },
+          3: {
+            trapName: 'Śūnyavāda Nihilist Misreading',
+            whyTempting: 'Students mistake *nirguṇa* (“without empirical qualities”) for “void / unconscious.”',
+            refutation: 'Advaita insists *nirguṇa Brahman* is self-luminous Consciousness (`cit`), explicitly opposing sheer emptiness.',
+          },
+        },
+      },
+      {
+        id: 'u1_m2',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Māyā, Anirvacanīya-Khyāti & Vivarta',
+        sourceAnchor: 'S. Radhakrishnan (1930), Vol. II, Ch. VIII; A. Ramamurti (1996)',
+        stem: 'Why does Advaita Vedānta characterize *māyā* and empirical world-appearances as **anirvacanīya** (`sadasadvilakṣaṇa`) rather than either *sat* or *asat*?',
+        options: [
+          'Because *māyā* is a real physical substance (`Prakṛti`) existing alongside *Brahman* whose mathematical laws surpass human measurement.',
+          'Because *māyā* and appearances cannot be unconditionally real (*sat*) since they are sublated by *Brahmajñāna*, nor utterly non-existent (*asat*) like a hare’s horn since they appear in experience and produce practical effects.',
+          'Because Śaṃkara holds a radical skeptical view (`ajñānavāda`) denying any valid distinction between truth and error.',
+          'Because *māyā* is simultaneously both unconditionally real (*sat*) and utterly non-existent (*asat*) at the same moment in the same respect.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          '**Option B is exact:** *Anirvacanīya* means indeterminable as either *sat* (unsublated across all three times) or *asat* (never appearing at all).',
+        teachingTakeaway:
+          '*Māyā* is *sadasadvilakṣaṇa*: sublatable (hence ≠ *sat*) yet experienced (hence ≠ *asat*).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Sāṃkhya Dualist Projection',
+            whyTempting: 'Early *Śvetāśvatara* and *Radhakrishnan* compare *māyā* with *Prakṛti*.',
+            refutation: 'Unlike independent *Sāṃkhya Prakṛti*, Advaita *māyā* has no autonomous ontological status apart from *Brahman* and is sublated by *jñāna*.',
+          },
+          2: {
+            trapName: 'Agnostic Skepticism Trap',
+            whyTempting: '“Indescribable” sounds like “we cannot know anything.”',
+            refutation: '*Anirvacanīya* is a precise ontological diagnosis of sublatable appearance, paired with clear epistemic *pramāṇas*.',
+          },
+          3: {
+            trapName: 'Self-Contradiction Misreading',
+            whyTempting: 'Confuses *sadasadvilakṣaṇa* (“distinct from both *sat* and *asat*”) with *sadasadrūpa* (“both *sat* and *asat*”).',
+            refutation: 'Advaita explicitly rejects *sad-asat* simultaneous conjunction because it violates non-contradiction.',
+          },
+        },
+      },
+      {
+        id: 'u1_m3',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        questionType: 'Assertion-Reason',
+        topic: 'Īśvara, Jagat & Three Tiers of Reality (`Sattā-traividhya`)',
+        sourceAnchor: 'A. Ramamurti (1996); S. Radhakrishnan (1930), Vol. II, Ch. VIII',
+        stem: 'Evaluate the following Assertion–Reason pair:\n**Assertion [A]:** In Śaṃkara’s Advaita, *Īśvara* is both the material (*upādāna*) and efficient (*nimitta*) cause of the empirical *jagat*, rather than merely an external potter shaping pre-existing atoms.\n**Reason [R]:** Because Advaita recognizes no eternal, independent non-*Brahman* material substance alongside *Brahman*, and views *jagat* as *vivarta* of *Brahman* associated with *māyā*.',
+        options: [
+          'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
+          '[A] is true, but [R] is false.',
+          'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
+          '[A] is false, but [R] is true.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          '**Option C is exact:** Unlike *Nyāya-Vaiśeṣika* (where *Īśvara* is only *nimitta-kāraṇa* over eternal atoms), Advaita holds *Brahman*/*Īśvara* is *abhinna-nimittopādāna-kāraṇa* precisely because there is no second independent matter and creation is *vivarta* via *māyā*.',
+        teachingTakeaway:
+          '*Abhinna-nimittopādāna-kāraṇatva* (non-different efficient and material causality) distinguishes Advaita from *Nyāya* theism and *Sāṃkhya* dualism.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Severed Causal Link',
+            whyTempting: 'Students recognize both statements as true Advaita claims without checking whether [R] explains [A].',
+            refutation: '[R] directly supplies the exact non-dualist reason why *Īśvara* cannot be merely an external efficient maker.',
+          },
+          1: {
+            trapName: 'Pariṇāma Misattribution',
+            whyTempting: 'Thinking *vivarta* denies *upādāna* causality altogether.',
+            refutation: 'In Advaita, *vivarta* is a specific mode of *upādāna* causality (`vivartopādāna`) where the substrate appears as effect without modifying.',
+          },
+          3: {
+            trapName: 'Nyāya Potter-God Projection',
+            whyTempting: 'Assumes God can only be *nimitta* cause like a human carpenter.',
+            refutation: 'Śaṃkara explicitly defends *upādāna* + *nimitta* unity (`spider–web` analogy) in *Brahmasūtra-bhāṣya* and *Radhakrishnan Ch. VIII*.',
+          },
+        },
+      },
+      {
+        id: 'u1_m4',
+        unitNumber: 1,
+        tier: 'Advanced',
+        questionType: 'Multi-Statement',
+        topic: 'Jñāna, Karma & Jīvanmukti',
+        sourceAnchor: 'A. Ramamurti (1996); S. Radhakrishnan (1930), Vol. II, Ch. VIII',
+        stem: 'Consider the following statements regarding *jñāna* and *mokṣa* in Advaita Vedānta:\n**I.** Ritual action (`karma`) and devotion (`upāsanā`) purify the mind (`citta-śuddhi`), yet *jñāna* alone is the direct antidote to *avidyā*.\n**II.** Upon the dawn of *Brahmajñāna*, *saṃcita* and *āgāmi* karmas are destroyed, while *prārabdha-karma* sustains the *jīvanmukta*’s body like a spinning potter’s wheel.\n**III.** *Mokṣa* is a newly produced post-mortem state attained only after the physical body dissolves (`videhamukti`).\nWhich of the above statements are **correct**?',
+        options: [
+          'I and III only',
+          'II and III only',
+          'I, II, and III',
+          'I and II only',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          '**Option D is exact:** Statements I and II accurately state Advaita soteriology; Statement III is false because Advaita affirms *mokṣa* is *nitya-siddha* (not newly produced) and realized even while embodied (*jīvanmukti*).',
+        teachingTakeaway:
+          '*Jīvanmukti* proves *mokṣa* is destruction of *avidyā* here and now, not merely a posthumous heavenly event.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Post-Mortem Exclusivism',
+            whyTempting: '*Viśiṣṭādvaita* (`Rāmānuja`) restricts full *mokṣa* to *videhamukti* after bodily death.',
+            refutation: 'Śaṃkara’s Advaita explicitly defends *jīvanmukti*—liberation in this very life while *prārabdha* runs out.',
+          },
+          1: {
+            trapName: 'Anti-Ritual Purification Error',
+            whyTempting: 'Thinking Śaṃkara denies even indirect preparatory value to *karma* (`citta-śuddhi`).',
+            refutation: 'Śaṃkara affirms *karma*’s indirect purificatory value (`I` is true), while rejecting *III*.',
+          },
+          2: {
+            trapName: 'All-True Inclusion Trap',
+            whyTempting: 'Forgetting that “newly produced post-mortem state” contradicts *nitya-siddha* and *jīvanmukti*.',
+            refutation: 'Statement III violates both core Advaita doctrines (*nitya-siddha* & *jīvanmukti*).',
+          },
+        },
+      },
+      {
+        id: 'u1_m5',
+        unitNumber: 1,
+        tier: 'Expert',
+        questionType: 'Formal-Logic',
+        topic: 'Formal Structure of Anirvacanīya-Khyāti & Sublation (`Bādha`)',
+        sourceAnchor: 'S. Radhakrishnan (1930), Vol. II, Ch. VIII; A. Ramamurti (1996)',
+        stem: 'Let `P(x)` mean “`x` is presented in direct experience,” `B(x)` mean “`x` is sublated (`bādhita`) by true substrate-knowledge,” `Sat(x) ↔ ¬B(x)`, and `Asat(x) ↔ ¬P(x)`. Given an empirical or illusory appearance `a` where **`P(a) ∧ B(a)`** holds, what formally follows in Advaita’s *anirvacanīya* framework?',
+        options: [
+          '¬Sat(a) ∧ ¬Asat(a) ∧ ¬(Sat(a) ∧ Asat(a)) — `a` is neither *sat* nor *asat* (`sadasadvilakṣaṇa` / `anirvacanīya`).',
+          'Sat(a) ∧ Asat(a) — `a` violates non-contradiction by being simultaneously real and unreal.',
+          '¬P(a) ∧ B(a) — `a` is both completely unperceived and sublated.',
+          'Sat(a) ∧ ¬B(a) — `a` must be unconditionally real like *Brahman*.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          '**Option A is exact:** From `B(a)` and `Sat(x) ↔ ¬B(x)` follows `¬Sat(a)`; from `P(a)` and `Asat(x) ↔ ¬P(x)` follows `¬Asat(a)`; hence `¬Sat(a) ∧ ¬Asat(a)` (and obviously `¬(Sat(a) ∧ Asat(a))`), defining *anirvacanīya*.',
+        teachingTakeaway:
+          'Advaita’s *anirvacanīya* is logically consistent: `¬Sat ∧ ¬Asat` does NOT assert `Sat ∧ Asat`!',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Paraconsistent Misreading',
+            whyTempting: 'Critics accuse Advaita of affirming `Sat ∧ Asat` simultaneously.',
+            refutation: 'From `P(a) ∧ B(a)`, Modus Tollens yields the *negation* of both `Sat(a)` and `Asat(a)`, never their conjunction.',
+          },
+          2: {
+            trapName: 'Contradictory Premise Flip',
+            whyTempting: 'Confusing `P(a)` (presented) with `¬P(a)`.',
+            refutation: 'The given premise explicitly states `P(a)` holds (the snake/world *is* experienced).',
+          },
+          3: {
+            trapName: 'Brahman–Jagat Collapse',
+            whyTempting: 'Confuses the substrate `Brahman` (which satisfies `¬B`) with the appearance `a` (which satisfies `B(a)`).',
+            refutation: 'Given `B(a)`, `Sat(a)` is strictly falsified.',
+          },
+        },
+      },
+
+      // =======================================================================
+      // UNIT 2 MCQs (5 items — correctIndex: 1, 2, 3, 0, 1)
+      // =======================================================================
+      {
+        id: 'u2_m1',
+        unitNumber: 2,
+        tier: 'Basic',
+        questionType: 'Primary-Text',
+        topic: 'Dṛg-Dṛśya Viveka (vv. 1–5): Hierarchy of Seer and Seen',
+        sourceAnchor: 'Swami Nikhilananda (1931), Dṛg-Dṛśya Viveka, vv. 1–5',
+        stem: 'According to the opening verse of *Dṛg-Dṛśya Viveka* (`Nikhilananda 1931`), which sequence correctly traces the inward ascent from **Seen (`dṛśya`)** to ultimate **Seer (`dṛk`)**?',
+        options: [
+          'Mind (`manas`) → Eye (`dṛk`) → Form (`rūpa`) → Physical body (`deha`)',
+          'Form (`rūpa`) is seen by the Eye → Eye’s states are seen by the Mind (`manas`) → Mind’s modifications (`vṛttis`) are seen by the single Witness (`sākṣī`), which is never seen',
+          'Sākṣī is seen by the Mind (`manas`) → Mind is seen by the Eye → Eye is seen by Form (`rūpa`)',
+          'Form (`rūpa`) is directly seen by `sākṣī` without any sensory or mental instrument (`indriya` / `manas`)',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          '**Option B is exact:** Verse 1 (*rūpaṃ dṛśyaṃ locanaṃ dṛk...*) moves from `rūpa` → `locana` (eye) → `manas` (mind) → `sākṣī` (never *dṛśya*).',
+        teachingTakeaway:
+          'Every intermediate “seer” (eye, mind) turns into a “seen” object from the next deeper level—except `sākṣī`.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Inverted Hierarchy Trap',
+            whyTempting: 'Reverses the progression from gross to subtle.',
+            refutation: 'Verse 1 explicitly begins with external `rūpa` as *dṛśya* and terminates in `sākṣī` as unobjectifiable *dṛk*.',
+          },
+          2: {
+            trapName: 'Objectified Sākṣī Fallacy',
+            whyTempting: 'Assumes the mind can introspectively objectify `sākṣī` as an inner thing.',
+            refutation: 'Verse 1 explicitly states `sākṣī` is *drasṭā eva na tu dṛśyate* (always Seer, never seen).',
+          },
+          3: {
+            trapName: 'Omitted Intermediate Levels',
+            whyTempting: 'Since `sākṣī` ultimately illuminates all, students skip eye and mind.',
+            refutation: 'Verses 1–4 carefully establish the graded epistemic mediation (`form → eye → mind → sākṣī`).',
+          },
+        },
+      },
+      {
+        id: 'u2_m2',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        questionType: 'Conceptual',
+        topic: 'Sākṣī vs. Mental Modifications (`Dṛg-Dṛśya Viveka`, vv. 4–5)',
+        sourceAnchor: 'Swami Nikhilananda (1931), Dṛg-Dṛśya Viveka, vv. 4–5',
+        stem: 'In *Dṛg-Dṛśya Viveka* (`vv. 4–5`), why are mental states like desire (`kāma`), doubt (`saṃśaya`), faith (`śraddhā`), shame (`hrī`), and fear (`bhī`) classified as **dṛśya** rather than part of the Witness (`sākṣī`)?',
+        options: [
+          'Because emotions exist strictly inside the physical brain cortex and never enter conscious awareness.',
+          'Because only virtuous states like faith belong to `sākṣī`, while negative states like fear belong to *māyā*.',
+          'Because they are fluctuating, mutually contrasting modifications of the mind illuminated equally by one unchanging, self-luminous Consciousness (`svayaṃprabhā`) that neither rises nor sets.',
+          'Because *Dṛg-Dṛśya Viveka* adopts Buddhist *kṣaṇikavāda*, treating the Witness itself as a momentary emotion.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          '**Option C is exact:** Verses 4–5 show that *all* changing mental states (both positive like faith/intelligence and negative like doubt/fear) are known equally as *dṛśya* by the single invariant, self-luminous `sākṣī` (*nodeti nāstametyekā saṃvid eṣā svayaṃprabhā*).',
+        teachingTakeaway:
+          'What changes and is known (`kāma, saṃśaya, śraddhā, bhī`) is `dṛśya`; what illuminates them without rising or setting is `sākṣī`.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Materialist Reduction',
+            whyTempting: 'Modern neuroscience talk of brain states.',
+            refutation: 'Vedānta classifies mental *vṛttis* as subtle *antaḥkaraṇa* modifications directly witnessed in awareness, not unconscious neural impulses.',
+          },
+          1: {
+            trapName: 'Moralistic Split of Witness',
+            whyTempting: 'Students often identify `sākṣī` with “good thoughts” like faith or wisdom (`dhī`).',
+            refutation: 'Verse 4 explicitly lists *dhī* (intelligence) and *śraddhā* (faith) alongside *bhī* (fear) as *dṛśya* objects known by `sākṣī`.',
+          },
+          3: {
+            trapName: 'Buddhist Momentariness Conflation',
+            whyTempting: 'Both traditions examine passing mental states.',
+            refutation: 'Verse 5 explicitly denies rising and setting (`nodeti nāstameti`) of Consciousness, refuting momentariness.',
+          },
+        },
+      },
+      {
+        id: 'u2_m3',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        questionType: 'Multi-Statement',
+        topic: 'Cidābhāsa, Māyā’s Two Powers & Five Factors (`vv. 6–15`)',
+        sourceAnchor: 'Swami Nikhilananda (1931), Dṛg-Dṛśya Viveka, vv. 6–15',
+        stem: 'Examine the following claims from Verses 6–15 of *Dṛg-Dṛśya Viveka*:\n**I.** *Cidābhāsa* (reflected consciousness in the *buddhi*) fuses with *buddhi* and *ahaṃkāra* like fire fusing with an iron ball.\n**II.** *Māyā* operates through two powers: **vikṣepa** (projecting the cosmos) and **āvaraṇa** (veiling the distinction between inner Seer and outer seen).\n**III.** Every empirical entity consists of five factors: **Asti, Bhāti, Priya** (belonging to *Brahman*) and **Nāma, Rūpa** (belonging to the world/*māyā*).\nWhich of these statements are **correct**?',
+        options: [
+          'I and II only',
+          'II and III only',
+          'I and III only',
+          'I, II, and III',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          '**Option D is exact:** All three statements faithfully summarize *Dṛg-Dṛśya Viveka* vv. 6–15 (`fire–iron` fusion for *cidābhāsa*/*ahaṃkāra*, *vikṣepa/āvaraṇa* in vv. 13–14, and *Asti-Bhāti-Priya / Nāma-Rūpa* in v. 15).',
+        teachingTakeaway:
+          'Verse 15 distills Advaita ontology into one formula: `Asti–Bhāti–Priya` = `Brahman`; `Nāma–Rūpa` = `Jagat`.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Omitted Verse 15 Formula',
+            whyTempting: 'Students recall `vikṣepa/āvaraṇa` but overlook the fivefold ontological breakdown in v. 15.',
+            refutation: 'Verse 15 explicitly defines every object via *Asti, Bhāti, Priya, Nāma, Rūpa*.',
+          },
+          1: {
+            trapName: 'Omitted Cidābhāsa Mechanism',
+            whyTempting: 'Ignoring the psychological link (`vv. 6–10`) between `sākṣī` and `ahaṃkāra`.',
+            refutation: '*Cidābhāsa* in `buddhi` is the exact centerpiece of vv. 6–12.',
+          },
+          2: {
+            trapName: 'Omitted Māyā Powers',
+            whyTempting: 'Thinking `vikṣepa` and `āvaraṇa` appear only in *Pañcadaśī*, not *Dṛg-Dṛśya Viveka*.',
+            refutation: 'Verses 13–14 of *Dṛg-Dṛśya Viveka* explicitly name *vikṣepa* and *āvaraṇa* of *māyā*.',
+          },
+        },
+      },
+      {
+        id: 'u2_m4',
+        unitNumber: 2,
+        tier: 'Advanced',
+        questionType: 'Assertion-Reason',
+        topic: 'Nirvāṇa Śaṭakam (`Neti-Neti` & Rejection of External Bondage/Mokṣa)',
+        sourceAnchor: 'Swami Tejomayananda (n.d.), Nirvāṇa Śaṭakam, vv. 1–6',
+        stem: 'Consider the following Assertion–Reason pair regarding *Nirvāṇa Śaṭakam* (`Tejomayananda`):\n**Assertion [A]:** In *Nirvāṇa Śaṭakam*, the contemplative speaker negates not only sensory organs and emotional desires (`rāga-dveṣa`), but even Vedic rituals (`yajña`), merit/demerit (`puṇya-pāpa`), and the craving for liberation (`mokṣa`) / bondage (`na bandho na muktiḥ`).\n**Reason [R]:** Because for non-dual `Ātman`, both bondage (`bandha`) and liberation (`mukti`) conceived as temporal events or external acquisitions belong to the level of superimposed duality (`vikalpa`), whereas `Ātman` is eternally free (`Cidānandarūpaḥ Śivo’ham`).',
+        options: [
+          'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
+          'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
+          '[A] is true, but [R] is false.',
+          '[A] is false, but [R] is true.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          '**Option A is exact:** Verses 3, 4, and 6 explicitly negate *dharma-artha-kāma-mokṣa*, *puṇya-pāpa-yajña*, and *bandha-mukti* precisely because non-dual `Cidānanda` is eternally free beyond conceptual *vikalpa*.',
+        teachingTakeaway:
+          'In *Nirvāṇa Śaṭakam*, negating *bandha* and *mokṣa* is not antinomianism; it affirms eternal non-dual freedom beyond *adhyāsa*.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Disconnected Reasoning Trap',
+            whyTempting: 'Thinking [R] is a general Advaita point unrelated to [A].',
+            refutation: '[R] directly explains why v. 3 negates *mokṣa* as an object of desire and v. 6 declares *na bandho na muktiḥ*.',
+          },
+          2: {
+            trapName: 'Moral-Ritual Orthodoxy Misreading',
+            whyTempting: 'Assuming Advaita treats *mokṣa* as a future event produced by *yajña*.',
+            refutation: 'Advaita uniformly teaches *Ātman* is *nitya-mukta* (`not produced by yajña`).',
+          },
+          3: {
+            trapName: 'Sanitized Hymn Error',
+            whyTempting: 'Doubting that an Advaita hymn would negate *Veda*, *tīrtha*, and *mokṣa*.',
+            refutation: 'Verses 3, 4, and 6 explicitly contain these exact negations (`na mantro na tīrthaṃ na vedā na yajñāḥ... na bandho na muktiḥ`).',
+          },
+        },
+      },
+      {
+        id: 'u2_m5',
+        unitNumber: 2,
+        tier: 'Expert',
+        questionType: 'Primary-Text',
+        topic: 'Threefold Identification of Cidābhāsa (`Dṛg-Dṛśya Viveka`, vv. 11–12)',
+        sourceAnchor: 'Swami Nikhilananda (1931), Dṛg-Dṛśya Viveka, vv. 11–12',
+        stem: 'In Verses 11–12 of *Dṛg-Dṛśya Viveka* (`Nikhilananda 1931`), how is the ego-reflection’s (`ahaṃkāra` / `cidābhāsa`) identification with **(1) Sākṣī**, **(2) Buddhi**, and **(3) the Gross Physical Body** respectively classified?',
+        options: [
+          'All three identifications are equally natural (`sahaja`) and permanent even after liberation.',
+          'Identification with *sākṣī* is natural-seeming (`sahaja`), with *buddhi* is acquired (`karmaja`), and with the gross body is purely delusory (`bhrāntija`).',
+          'Identification with the gross body is natural (`sahaja`), while identification with *sākṣī* is delusory (`bhrāntija`).',
+          'Identification with *buddhi* is eternal (`nitya`), while identification with *sākṣī* ceases completely in waking life.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          '**Option B is exact:** Verses 11–12 distinguish *sahaja* (innate/natural-seeming link of *cidābhāsa* with its source *sākṣī*), *karmaja* (born of past *karma* linking with *buddhi*), and *bhrāntija* (pure delusion identifying “I” with the physical body).',
+        teachingTakeaway:
+          '*Dṛg-Dṛśya Viveka* vv. 11–12 grade egoic attachment: `sahaja` (*sākṣī*), `karmaja` (*buddhi*), and `bhrāntija` (*deha*).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Permanent Bondage Trap',
+            whyTempting: 'Ignoring the graded hierarchy of subtle vs. gross superimposition.',
+            refutation: 'Bodily identification (`bhrāntija`) and *buddhi*-bondage (`karmaja`) are dissolved by discernment (`viveka`).',
+          },
+          2: {
+            trapName: 'Cārvāka Inversion',
+            whyTempting: 'Common sense feels the body is our “natural” self.',
+            refutation: 'Verses 11–12 explicitly brand bodily self-identification as *bhrāntija* (born of sheer delusion).',
+          },
+          3: {
+            trapName: 'Materialized Intellect Trap',
+            whyTempting: 'Confuses *buddhi*’s persistence across reincarnations (`liṅga-śarīra`) with eternity (`nitya`).',
+            refutation: '*Buddhi* is *karmaja* and dissolves upon liberation (`videhamukti`), whereas *sākṣī* is eternal.',
+          },
+        },
+      },
+
+      // =======================================================================
+      // UNIT 3 MCQs (5 items — correctIndex: 2, 3, 0, 1, 2)
+      // =======================================================================
+      {
+        id: 'u3_m1',
+        unitNumber: 3,
+        tier: 'Basic',
+        questionType: 'Primary-Text',
+        topic: 'Adhyāsa-bhāṣya Definition of Superimposition',
+        sourceAnchor: 'H. D. Sharma (1940), pp. 36–85; V. H. Date (1954), pp. 6–13',
+        stem: 'How does Śaṃkara formally define **adhyāsa** in the opening *Adhyāsa-bhāṣya* of the *Brahmasūtra*?',
+        options: [
+          'The deliberate poetic metaphor (`lakṣaṇā`) used by *Upaniṣads* to praise Vedic deities.',
+          'The real physical transformation (`pariṇāma`) of pure Consciousness into material atoms.',
+          '“The apparent presentation, in the form of memory (`smṛtirūpaḥ`), of something previously seen elsewhere (`pūrvadṛṣṭa`), onto another substrate (`paratra avabhāsaḥ`).”',
+          'A purely inferential mistake (`anumānābhāsa`) occurring only when someone misapplies *Nyāya* syllogisms.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          '**Option C is exact:** Śaṃkara’s canonical definition is *smṛtirūpaḥ paratra pūrvadṛṣṭāvabhāsaḥ*—immediate illusory presentation resembling memory (`e.g., silver on shell`), not mere poetic metaphor or logical syllogism.',
+        teachingTakeaway:
+          'Memorize Śaṃkara’s exact definition: *smṛtirūpaḥ paratra pūrvadṛṣṭāvabhāsaḥ* (“apparent presentation, like memory, of something previously perceived, onto another”).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Rhetorical Reduction',
+            whyTempting: 'Confuses *adhyāsa* with deliberate figurative speech (`gauṇī-vṛtti`).',
+            refutation: '*Adhyāsa* is involuntary cognitive error (`atasmin tad-buddhiḥ`), not intentional poetic metaphor.',
+          },
+          1: {
+            trapName: 'Pariṇāma Confusion',
+            whyTempting: 'Assumes mixing *Asmat* and *Yuṣmat* actually transforms *Brahman*.',
+            refutation: 'Śaṃkara insists *Ātman* remains strictly unstained and untransformed (`asaṅga`); superimposition is merely apparent (`avabhāsa`).',
+          },
+          3: {
+            trapName: 'Inferential Fallacy Trap',
+            whyTempting: 'Because *adhyāsa* is a cognitive error, students equate it with *hetvābhāsa*.',
+            refutation: '*Adhyāsa* is immediate perceptual-like appearance (`avabhāsa`) underlying even *pratyakṣa* and *anumāna*, prior to syllogistic reasoning.',
+          },
+        },
+      },
+      {
+        id: 'u3_m2',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        questionType: 'Assertion-Reason',
+        topic: 'BSB 1.1.1 (Athāto brahmajijñāsā): Meaning of Atha',
+        sourceAnchor: 'H. D. Sharma (1940), pp. 36–85; V. H. Date (1954), pp. 6–13',
+        stem: 'Assess the Assertion–Reason pair regarding *Brahmasūtra* `1.1.1` (*Athāto brahmajijñāsā*):\n**Assertion [A]:** Śaṃkara denies that the word *atha* (“now/then”) requires prior mastery of *Pūrva-Mīmāṃsā* (`dharma-jijñāsā`) as a prerequisite for inquiring into *Brahman*.\n**Reason [R]:** Because a seeker who has already cultivated *sādhana-catuṣṭaya* (`viveka, vairāgya, śamādi, mumukṣutva`) can inquire into *Brahman* immediately, whereas *dharma* and *Brahman* differ fundamentally in subject matter (`bhavya` vs. `bhūta-vastu`) and fruit (`perishable` vs. `eternal`).',
+        options: [
+          'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
+          '[A] is true, but [R] is false.',
+          '[A] is false, but [R] is true.',
+          'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          '**Option D is exact:** Śaṃkara explicitly rejects *dharma-jijñāsā* as an indispensable prerequisite for *brahmajijñāsā*, defining *atha* as immediate sequence after *sādhana-catuṣṭaya* precisely because *dharma* (`bhavya`, transient fruit) and *Brahman* (`bhūta-vastu`, eternal liberation) belong to distinct orders.',
+        teachingTakeaway:
+          '*Atha* in `1.1.1` = *sādhana-catuṣṭaya-sampatti-ānantaryam*, NOT *dharma-jijñāsā-ānantaryam*.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Disconnected Justification Trap',
+            whyTempting: 'Seeing [A] and [R] both as valid Advaita claims without linking them.',
+            refutation: '[R] is Śaṃkara’s explicit text-grounded reason in *BSB 1.1.1* refuting the *Mīmāṃsā* single-treatise prerequisite.',
+          },
+          1: {
+            trapName: 'Vṛttikāra Concession',
+            whyTempting: 'Thinking *karma* and *Brahman* share the same *bhavya* structure.',
+            refutation: 'Śaṃkara proves *Brahman* is *bhūta-vastu*, radically distinct from action-produced *dharma*.',
+          },
+          2: {
+            trapName: 'Mīmāṃsā–Vedānta Conflation',
+            whyTempting: '*Rāmānuja* later treats *Pūrva* and *Uttara Mīmāṃsā* as a single continuous curriculum (`eka-śāstra`).',
+            refutation: 'Unlike Rāmānuja, Śaṃkara firmly rejects mandatory prior *dharma-jijñāsā* before *brahmajijñāsā*.',
+          },
+        },
+      },
+      {
+        id: 'u3_m3',
+        unitNumber: 3,
+        tier: 'Advanced',
+        questionType: 'Conceptual',
+        topic: 'BSB 1.1.2 (Janmādyasya yataḥ): Taṭastha-lakṣaṇa & Epistemic Scope',
+        sourceAnchor: 'H. D. Sharma (1940), pp. 36–85; V. H. Date (1954), pp. 6–13',
+        stem: 'Why does Śaṃkara warn in his commentary on *Brahmasūtra* `1.1.2` (*Janmādyasya yataḥ*) that this aphorism is **NOT** an independent rationalist syllogism (`anumāna`) proving God’s existence from world-design?',
+        options: [
+          'Because `1.1.2` functions as a *taṭastha-lakṣaṇa* summarizing *śruti* passages (*Taittirīya Upaniṣad* 3.1) to characterize *Brahman*, whereas unaided *anumāna* cannot reach trans-sensory non-dual *Brahman* and must terminate in *śruti* and direct *anubhava*.',
+          'Because Śaṃkara rejects all causal language whatsoever, holding that the empirical world has zero origin or order even at the *vyāvahārika* level.',
+          'Because *1.1.2* actually proves *Sāṃkhya Pradhāna* is the sole material cause while *Brahman* is only a passive spectator.',
+          'Because *janmādi* refers exclusively to the six biological transformations of human bodies (`jāyate, asti, vardhate...`), not cosmic creation.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          '**Option A is exact:** Śaṃkara explicitly clarifies in *1.1.2* that *Janmādyasya yataḥ* is meant to string together *Vedānta* texts (`vedānta-vākya-kusuma-grathanārtha`), functioning as a *taṭastha-lakṣaṇa* supported by *śruti* and *anubhava*, NOT a standalone *Nyāya* cosmological inference.',
+        teachingTakeaway:
+          '`1.1.2` (`Janmādyasya yataḥ`) is a scripturally anchored *taṭastha-lakṣaṇa*, preparing for `1.1.3` (*Śāstra-yonitvāt*), NOT a standalone *Nyāya* *anumāna*.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Ajātivāda Over-Extension',
+            whyTempting: 'Confuses Gauḍapāda’s strict *ajātivāda* with Śaṃkara’s *vyāvahārika* defense of *Brahman* as cause.',
+            refutation: 'In *BSB 1.1.2*, Śaṃkara explicitly defends *niyata-deśa-kāla-nimitta* cosmic order at the *vyāvahārika* level.',
+          },
+          2: {
+            trapName: 'Sāṃkhya Pūrvapakṣa Trap',
+            whyTempting: '*Sāṃkhya* is discussed heavily in the *Brahmasūtra*.',
+            refutation: 'Śaṃkara uses *1.1.2* specifically to *exclude* insentient *Pradhāna* by requiring an omniscient, omnipotent cause.',
+          },
+          3: {
+            trapName: 'Yāska Sixfold Modification Trap',
+            whyTempting: 'Yāska’s *ṣaḍ-bhāva-vikāras* begin with *jāyate*.',
+            refutation: 'Śaṃkara explicitly specifies *janma, sthiti, bhaṅga* (origination, sustenance, dissolution) following *Taittirīya* 3.1, not Yāska’s six modifications.',
+          },
+        },
+      },
+      {
+        id: 'u3_m4',
+        unitNumber: 3,
+        tier: 'Advanced',
+        questionType: 'Multi-Statement',
+        topic: 'Adhyāsa-bhāṣya Epistemology & Vācaspati Miśra’s Bhāmatī',
+        sourceAnchor: 'H. D. Sharma (1940), pp. 36–85; Course Objectives & Keywords',
+        stem: 'Consider the following statements on the *Adhyāsa-bhāṣya* and its commentarial reception:\n**I.** Śaṃkara argues that all empirical *pramāṇas* (`pratyakṣa, anumāna`, and Vedic ritual `śāstra`) operate strictly within the domain of *adhyāsa* (`avidyāvad-viṣayāṇi`).\n**II.** *Ātman* can serve as substrate of superimposition because, though never an external sensory object, it is immediately self-evident (`aparokṣatvāt`) as the referent of *asmat*-awareness.\n**III.** *Vācaspati Miśra’s Bhāmatī* locates beginningless *avidyā* in *Brahman* directly (`Brahmāśraya`) and rejects *avacchedavāda* entirely.\nWhich of the above statements are **correct**?',
+        options: [
+          'I and III only',
+          'I and II only',
+          'II and III only',
+          'I, II, and III',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          '**Option B is exact:** Statements I and II are explicit doctrines of Śaṃkara’s *Adhyāsa-bhāṣya*; Statement III reverses *Bhāmatī* and *Vivaraṇa*—it is *Bhāmatī* (Vācaspati Miśra) that locates *avidyā* in the **jīva** (`jīvāśraya`) and teaches *avacchedavāda*, whereas *Vivaraṇa* locates *avidyā* in *Brahman*!',
+        teachingTakeaway:
+          '*Bhāmatī* (`Vācaspati Miśra`) = *jīva* as locus of *avidyā* + *avacchedavāda*; *Vivaraṇa* = *Brahman* as locus + *pratibimbavāda*.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Bhāmatī–Vivaraṇa Swap',
+            whyTempting: 'Both schools are major Advaita sub-traditions on the *Catuḥsūtrī*.',
+            refutation: 'Vācaspati Miśra’s *Bhāmatī* famously defends *jīvāśraya-avidyā* and *avacchedavāda*, opposite to statement III.',
+          },
+          2: {
+            trapName: 'Missed Pramāṇa-Avidyā Thesis',
+            whyTempting: 'Students hesitate to admit *śāstra* itself operates within *avidyā* prior to realization.',
+            refutation: 'Śaṃkara explicitly declares *pratyakṣādīni pramāṇāni śāstrāṇi ca avidyāvad-viṣayāṇi*.',
+          },
+          3: {
+            trapName: 'Unfiltered Inclusion Error',
+            whyTempting: 'Assuming all three sound scholarly and Advaitic.',
+            refutation: 'Statement III directly contradicts Vācaspati Miśra’s signature *Bhāmatī* position.',
+          },
+        },
+      },
+      {
+        id: 'u3_m5',
+        unitNumber: 3,
+        tier: 'Expert',
+        questionType: 'Formal-Logic',
+        topic: 'Logical Conditions of Adhyāsa Substrate (`Adhyāsa-bhāṣya` Objection)',
+        sourceAnchor: 'H. D. Sharma (1940), pp. 36–85; V. H. Date (1954), pp. 6–13',
+        stem: 'An opponent objects in the *Adhyāsa-bhāṣya*: `∀x [SubstratumForAdhyāsa(x) → ObjectOfSense(x)]`, and `¬ObjectOfSense(Ātman)`, inferring `¬SubstratumForAdhyāsa(Ātman)`. How does Śaṃkara formally dismantle this *Modus Tollens* objection?',
+        options: [
+          'By granting `ObjectOfSense(Ātman)` and claiming `Ātman` is directly visible to the physical eye.',
+          'By rejecting `SubstratumForAdhyāsa(Ātman)` and concluding that superimposition on `Ātman` never occurs.',
+          'By replacing the opponent’s universal premise with the weaker condition `∀x [SubstratumForAdhyāsa(x) → ManifestInAwareness(x)]`, since `Ātman` is immediately self-manifest (`aparokṣa` / `asmat-pratyaya-viṣaya`), AND citing empirical counterexamples (`ākāśa`) where people superimpose qualities onto non-sensory substrates.',
+          'By claiming `adhyāsa` requires zero substrate (`niradhiṣṭhāna-bhrama`) like Buddhist *Asatkhyāti*.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          '**Option C is exact:** Śaṃkara rejects the overly narrow premise (`ObjectOfSense`), showing that immediate non-sensory awareness (`aparokṣatvāt`) suffices as a substrate—reinforced by people superimposing blue/dirt onto invisible space (`ākāśa`).',
+        teachingTakeaway:
+          '`Adhyāsa` requires a *manifest* substrate (`aparokṣa`), NOT an external *sensory object* (`indriya-viṣaya`), and never lacks a substrate (`niradhiṣṭhāna` rejected).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Sensory Objectification of Ātman',
+            whyTempting: 'Saves the opponent’s first premise instead of refining it.',
+            refutation: 'Śaṃkara firmly maintains `Ātman` is never an object of sensory perception.',
+          },
+          1: {
+            trapName: 'Conceding the Pūrvapakṣa',
+            whyTempting: 'Fails to spot that Śaṃkara refutes the objection.',
+            refutation: 'Conceding `¬SubstratumForAdhyāsa(Ātman)` would destroy the entire *Adhyāsa-bhāṣya*.',
+          },
+          3: {
+            trapName: 'Mādhyamika Asatkhyāti Trap',
+            whyTempting: 'Eliminates the substrate requirement altogether.',
+            refutation: 'Advaita insists every illusion demands a real *adhiṣṭhāna* (`sādhiṣṭhāna-bhrama`), rejecting *niradhiṣṭhāna* error.',
+          },
+        },
+      },
+
+      // =======================================================================
+      // UNIT 4 MCQs (5 items — correctIndex: 3, 0, 1, 2, 3)
+      // =======================================================================
+      {
+        id: 'u4_m1',
+        unitNumber: 4,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'BSB 1.1.3 (Śāstra-yonitvāt): Dual Grammatical Reading',
+        sourceAnchor: 'H. D. Sharma (1940), pp. 85–145; V. H. Date (1954), pp. 13–32; Swami Gambhirananda (1993)',
+        stem: 'Which pair accurately captures Śaṃkara’s **two grammatical interpretations** of the compound **Śāstra-yonitvāt** in *Brahmasūtra* `1.1.3`?',
+        options: [
+          '(1) Rituals (`karma`) are the source of *Brahman*; (2) *Brahman* is the source of *Sāṃkhya* philosophy.',
+          '(1) Sensory perception (`pratyakṣa`) is the source of *śāstra*; (2) inference (`anumāna`) is the source of *Brahman*.',
+          '(1) *Śāstra* creates the material universe; (2) *Brahman* is an auxiliary eulogy (`arthavāda`) of *śāstra*.',
+          '(1) *Tatpuruṣa*: *Brahman* is the omniscient source (`yoni`) of *śāstra*; (2) *Bahuvrīhi*: *śāstra* is the sole valid means of knowledge (`pramāṇa`) revealing *Brahman*.',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          '**Option D is exact:** Śaṃkara interprets *śāstra-yoni* both as *Ṣaṣṭhī-tatpuruṣa* (*Brahman* = origin of *śāstra*, proving omniscience) and as *Bahuvrīhi* (*śāstra* = *pramāṇa* of *Brahman*, surpassing sense/inference).',
+        teachingTakeaway:
+          'Always cite BOTH *Tatpuruṣa* (`Brahman → Śāstra`) and *Bahuvrīhi* (`Śāstra → Knowledge of Brahman`) in *BSB 1.1.3*.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Mīmāṃsā–Sāṃkhya Hybrid Error',
+            whyTempting: 'Mentions both rival schools discussed in *Catuḥsūtrī*.',
+            refutation: 'Neither *karma* nor *Sāṃkhya* is called the *yoni* of *Brahman* in `1.1.3`.',
+          },
+          1: {
+            trapName: 'Empiricist Pramāṇa Swap',
+            whyTempting: 'Lists standard Indian *pramāṇas*.',
+            refutation: '`1.1.3` specifically subordinates *pratyakṣa* and *anumāna* because *Brahman* is trans-empirical.',
+          },
+          2: {
+            trapName: 'Arthavāda Reversal',
+            whyTempting: 'Borrowing the *Mīmāṃsā* term *arthavāda* from `1.1.4`.',
+            refutation: 'Śaṃkara rejects treating *Brahman*-texts as mere *arthavāda*.',
+          },
+        },
+      },
+      {
+        id: 'u4_m2',
+        unitNumber: 4,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'BSB 1.1.4 (Tat tu samanvayāt): Vastu-tantra vs. Puruṣa-tantra',
+        sourceAnchor: 'H. D. Sharma (1940), pp. 85–145; Swami Gambhirananda (1993)',
+        stem: 'In *Brahmasūtra-bhāṣya* `1.1.4` (*Tat tu samanvayāt*), why does Śaṃkara insist that *Brahmajñāna* cannot be the object of a Vedic injunction (`vidhi`) like ritual action or meditation (*upāsanā*)?',
+        options: [
+          'Because action (`kriyā`) and meditation (`upāsanā`) are *puruṣa-tantra* (dependent on human will to do, omit, or alter), whereas knowledge (`jñāna`) is *vastu-tantra* (determined solely by the existing object as it is).',
+          'Because *jñāna* is strictly *puruṣa-tantra*, meaning each individual invents whatever meaning of *Brahman* suits their temperament.',
+          'Because *Upaniṣadic* *mahāvākyas* contain zero factual content and function purely as musical chants (`sāman`).',
+          'Because *śruti* forbids thinking about *Brahman* once ritual duties are completed.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          '**Option A is exact:** Śaṃkara distinguishes *puruṣa-tantra* (human-dependent actions like cooking or *upāsanā*) from *vastu-tantra* (reality-determined knowledge like seeing a tree or knowing *Brahman*).',
+        teachingTakeaway:
+          '*Kriyā/Upāsanā = puruṣa-tantra*; *Jñāna = vastu-tantra*—the cornerstone of `1.1.4` against *Mīmāṃsā* *vidhi*-exclusivism.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Subjectivist Inversion',
+            whyTempting: 'Swaps the Sanskrit pair *vastu-tantra* and *puruṣa-tantra*.',
+            refutation: 'If *jñāna* were *puruṣa-tantra*, truth would reduce to arbitrary imagination (*kalpanā*) like meditative visualization.',
+          },
+          2: {
+            trapName: 'Purely Performative Reduction',
+            whyTempting: 'Echoes *Pūrva-Mīmāṃsā*’s view of *mantras* during sacrifice.',
+            refutation: 'Śaṃkara defends *Upaniṣads* precisely as *apūrva* factual disclosures of *bhūta-vastu Brahman*.',
+          },
+          3: {
+            trapName: 'Anti-Inquiry Distortion',
+            whyTempting: 'Confuses the *Mīmāṃsā pūrvapakṣa* with Śaṃkara’s *siddhānta*.',
+            refutation: '*Samanvaya* establishes *Brahmajñāna* as the supreme culmination of *śruti*.',
+          },
+        },
+      },
+      {
+        id: 'u4_m3',
+        unitNumber: 4,
+        tier: 'Advanced',
+        questionType: 'Assertion-Reason',
+        topic: 'Mokṣa as Nitya-siddha & Rejection of the Four Kriyā-phalas',
+        sourceAnchor: 'V. H. Date (1954), pp. 13–32; Swami Gambhirananda (1993)',
+        stem: 'Evaluate the following Assertion–Reason pair from *BSB* `1.1.4`:\n**Assertion [A]:** Śaṃkara argues that *mokṣa* cannot be classified as *utpādya* (originated), *āpya* (attained by movement), *vikārya* (modified), or *saṃskārya* (purified).\n**Reason [R]:** Because *utpādya* and *vikārya* imply impermanence, *āpya* contradicts *Brahman*’s all-pervasiveness, and *saṃskārya* implies prior imperfection or composite parts—whereas *mokṣa* is identical with eternally accomplished, spotless, omnipresent *Brahman* (`nitya-siddha`).',
+        options: [
+          'Both [A] and [R] are true, and [R] is NOT the correct explanation of [A].',
+          'Both [A] and [R] are true, and [R] IS the correct explanation of [A].',
+          '[A] is true, but [R] is false.',
+          '[A] is false, but [R] is true.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          '**Option B is exact:** [R] provides Śaṃkara’s exact fourfold logical refutation from *BSB 1.1.4* explaining why *mokṣa* (`Brahmaiva hi mukty-avasthā`) escapes all four modes of *kriyā-phala*.',
+        teachingTakeaway:
+          'Four excluded *kriyā-phalas* = *utpādya* (impermanent), *āpya* (spatial), *vikārya* (mutable), *saṃskārya* (imperfect/composite).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Disconnected Reasoning Error',
+            whyTempting: 'Failing to see how [R] maps one-to-one onto the four terms in [A].',
+            refutation: '[R] explicitly refutes every single term in [A] (`utpādya/vikārya`, `āpya`, `saṃskārya`).',
+          },
+          2: {
+            trapName: 'Spatial Heaven Trap',
+            whyTempting: 'Popular religion treats *mokṣa* as travelling to *Brahmaloka* (`āpya`).',
+            refutation: 'Śaṃkara distinguishes *krama-mukti* (`Brahmaloka`) from ultimate non-dual *mokṣa*, which is *anāpya* because *Brahman* is omnipresent.',
+          },
+          3: {
+            trapName: 'Ritualist Counter-Claim',
+            whyTempting: 'Assuming purification (`saṃskāra`) creates liberation.',
+            refutation: 'Purification refines the *antaḥkaraṇa* (`instrument`), never *Brahman* itself.',
+          },
+        },
+      },
+      {
+        id: 'u4_m4',
+        unitNumber: 4,
+        tier: 'Advanced',
+        questionType: 'Multi-Statement',
+        topic: 'Classical & Modern Interpretations (`Bhāmatī` & `Ganeśwar Miśra 1990`)',
+        sourceAnchor: 'Course Objectives & Keywords; G. Mishra (1990); H. D. Sharma (1940)',
+        stem: 'Consider the following claims regarding classical and modern interpretations of Śaṃkara’s *Catuḥsūtrī*:\n**I.** *Vācaspati Miśra’s Bhāmatī* emphasizes *śravaṇa, manana*, and especially sustained *nididhyāsana* (`via the purified manas`) to convert verbal *śruti* cognition into direct realization (`sākṣātkāra`).\n**II.** *Ganeśwar Miśra (1990)* interprets Śaṃkara’s *adhyāsa* as a logico-linguistic category mistake (`conflating subject-expressions and object-predicates`) rather than an occult cosmological myth.\n**III.** *Ganeśwar Miśra (1990)* argues that Śaṃkara rejects all rational linguistic analysis in favour of anti-intellectual mysticism.\nWhich of the above statements are **correct**?',
+        options: [
+          'I and III only',
+          'II and III only',
+          'I and II only',
+          'I, II, and III',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          '**Option C is exact:** Statements I (*Vācaspati Miśra’s Bhāmatī*) and II (*Ganeśwar Miśra’s analytic reconstruction*) are accurate; Statement III is the exact opposite of *Ganeśwar Miśra (1990)*, who champions Śaṃkara as a master of logical and linguistic analysis.',
+        teachingTakeaway:
+          '*Vācaspati Miśra (`Bhāmatī`)* highlights *jīva*-locus `avidyā` and *manas*/*nididhyāsana*; *Ganeśwar Miśra (`1990`)* highlights *adhyāsa* as logico-linguistic category error.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Mystical Anti-Analytic Stereotype',
+            whyTempting: 'Popular accounts sometimes stereotype Advaita as anti-rational mysticism.',
+            refutation: '*Ganeśwar Miśra (1990)* specifically critiques that stereotype, interpreting Śaṃkara through analytic philosophy of language.',
+          },
+          1: {
+            trapName: 'Internal Contradiction Error',
+            whyTempting: 'Forgetting that II and III are mutually incompatible.',
+            refutation: 'One cannot simultaneously treat Śaṃkara as a logico-linguistic analyst (II) and an anti-intellectual mystic (III).',
+          },
+          3: {
+            trapName: 'Unexamined All-True Trap',
+            whyTempting: 'Assuming all scholarly-sounding statements are true.',
+            refutation: 'Statement III directly falsifies *Ganeśwar Miśra’s* central thesis in *Language, Reality and Analysis*.',
+          },
+        },
+      },
+      {
+        id: 'u4_m5',
+        unitNumber: 4,
+        tier: 'Expert',
+        questionType: 'Primary-Text',
+        topic: 'BSB 1.1.4 Handling of *Ātmā vā are draṣṭavyaḥ* (`Bṛhadāraṇyaka` 2.4.5)',
+        sourceAnchor: 'H. D. Sharma (1940), pp. 85–145; V. H. Date (1954), pp. 13–32; Swami Gambhirananda (1993)',
+        stem: 'When the *Mīmāṃsaka* opponent cites *Bṛhadāraṇyaka Upaniṣad* 2.4.5 (*“Ātmā vā are draṣṭavyaḥ śrotavyo mantavyo nididhyāsitavyaḥ”*—using imperative `-tavya` suffixes) in *BSB* `1.1.4` to prove *Brahmajñāna* is subordinated to an action-injunction (*vidhi*), how does Śaṃkara reply?',
+        options: [
+          'He concedes the verse is a strict *apūrva-vidhi* commanding *jñāna* as a ritual act identical to *agnihotra*.',
+          'He rejects the *Bṛhadāraṇyaka* passage as an interpolated *arthavāda* lacking scriptural authority.',
+          'He claims grammatical imperatives in the *Upaniṣads* apply only to gods (`devatās`), never to human seekers.',
+          'He explains that such imperatives do not enjoin *knowledge itself* as a human-willed act (`kriyā`); rather, they redirect attention away from distracting external objects (`vyāvṛtti`) toward the Self so that reality-determined knowledge (`vastu-tantra`) can arise naturally.',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          '**Option D is exact:** Śaṃkara resolves the *draṣṭavyaḥ* objection in *1.1.4* by showing that imperative forms here only turn the mind away from outward distractions (`svabhāvataḥ pravṛtta-viṣaya-vyāvṛtti`), without turning *Brahmajñāna* into a *puruṣa-tantra* ritual command.',
+        teachingTakeaway:
+          'In *1.1.4*, `draṣṭavyaḥ / śrotavyaḥ` redirect attention (`vyāvṛtti`)—they do NOT make *jñāna* a *puruṣa-tantra* act!',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Conceding Mīmāṃsā Injunctionism',
+            whyTempting: 'Accepting the *tavya* suffix at face value as a *vidhi*.',
+            refutation: 'Conceding *vidhi* over *jñāna* would collapse Śaṃkara’s entire *vastu-tantra* defense.',
+          },
+          1: {
+            trapName: 'Canon Rejection Fallacy',
+            whyTempting: 'Thinking Śaṃkara dismisses inconvenient *śruti* passages.',
+            refutation: 'Śaṃkara never dismisses *Bṛhadāraṇyaka* 2.4.5; he harmonizes it via *samanvaya*.',
+          },
+          2: {
+            trapName: 'Divinization Escape',
+            whyTempting: 'Arbitrary restriction of *adhikāra*.',
+            refutation: 'The passage is explicitly Yājñavalkya’s instruction to Maitreyī (`a human seeker`), not to *devatās*.',
+          },
+        },
+      },
+    ],
+
+    // =========================================================================
+    // MATCHING COLUMNS (4 sets — 1 per unit, 5 pairs each)
+    // =========================================================================
+    matchingColumns: [
+      {
+        id: 'u1_match',
+        unitNumber: 1,
+        tier: 'Basic',
+        title: 'Unit 1: Core Advaita Concepts & Ontological Distinctions',
+        instruction: 'Match each foundational Advaita concept (`Column A`) with its precise philosophical characterization (`Column B`).',
+        columnAHeader: 'Advaita Concept',
+        columnBHeader: 'Philosophical Characterization',
+        pairs: [
+          {
+            id: 'u1_p1',
+            left: 'Nirguṇa Brahman',
+            right: 'Partless (`akhaṇḍa`) absolute Reality (`Sat-Cit-Ānanda`) free from *sajātīya*, *vijātīya*, and *svagata* differences',
+            rationale: '*Nirguṇa Brahman* is *pāramārthika-sat* (`svarūpa-lakṣaṇa`), devoid of empirical qualifiers and internal parts.',
+          },
+          {
+            id: 'u1_p2',
+            left: 'Jīva',
+            right: 'Pure Consciousness appearing as finite agent and enjoyer due to *antaḥkaraṇa* *upādhi*',
+            rationale: 'Like space enclosed in a clay jar, *jīva* is *Ātman* delimited or reflected in the mind–intellect complex.',
+          },
+          {
+            id: 'u1_p3',
+            left: 'Māyā / Avidyā',
+            right: 'Beginningless, *anirvacanīya* power operating via *āvaraṇa* (veiling) and *vikṣepa* (projecting)',
+            rationale: 'Explains empirical plurality (`sadasadvilakṣaṇa`) without introducing a second absolute substance.',
+          },
+          {
+            id: 'u1_p4',
+            left: 'Vivarta-vāda',
+            right: 'Apparent manifestation of a lower-order effect without real modification of the substrate',
+            rationale: 'Contrasts sharply with *Sāṃkhya pariṇāma-vāda* (`milk → curd`) via the *rope–snake* paradigm.',
+          },
+          {
+            id: 'u1_p5',
+            left: 'Jīvanmukti',
+            right: 'Liberation realized while embodied as *prārabdha-karma* finishes like a spinning potter’s wheel',
+            rationale: '*Brahmajñāna* burns *saṃcita* and *āgāmi* karmas immediately without awaiting bodily death.',
+          },
+        ],
+      },
+      {
+        id: 'u2_match',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        title: 'Unit 2: Dṛg-Dṛśya Viveka (vv. 1–15) & Nirvāṇa Śaṭakam',
+        instruction: 'Match each textual term or verse motif (`Column A`) with its exact role in Unit 2 (`Column B`).',
+        columnAHeader: 'Textual Term / Motif',
+        columnBHeader: 'Role in Dṛg-Dṛśya Viveka & Nirvāṇa Śaṭakam',
+        pairs: [
+          {
+            id: 'u2_p1',
+            left: 'Locana (Eye) & Manas (Mind)',
+            right: 'Relative seers (`dṛk`) of grosser objects that themselves become `dṛśya` before deeper awareness',
+            rationale: 'Verses 1–3 show the eye sees `rūpa`, yet `manas` witnesses the eye’s blindness or clarity.',
+          },
+          {
+            id: 'u2_p2',
+            left: 'Sākṣī (`Svayaṃprabhā`)',
+            right: 'Unchanging self-luminous Witness that neither rises nor sets while illuminating mental *vṛttis*',
+            rationale: 'Verses 4–5 establish `sākṣī` as the ultimate, non-objectifiable Seer behind desire, doubt, and fear.',
+          },
+          {
+            id: 'u2_p3',
+            left: 'Cidābhāsa',
+            right: 'Reflected Consciousness pervading *buddhi* and fusing with *ahaṃkāra* like fire in an iron ball',
+            rationale: 'Verses 6–10 explain egoic confusion (`“I am angry/walking”`) through this reflection-adjunct fusion.',
+          },
+          {
+            id: 'u2_p4',
+            left: 'Asti–Bhāti–Priya vs. Nāma–Rūpa',
+            right: 'Fivefold analysis separating *Brahman*’s eternal essence from *māyā*’s transient superimposition',
+            rationale: 'Verse 15 of *Dṛg-Dṛśya Viveka* identifies existence-consciousness-bliss as *Brahman* and name-form as *jagat*.',
+          },
+          {
+            id: 'u2_p5',
+            left: 'Neti-Neti Refrain (`Nirvāṇa Śaṭakam`)',
+            right: 'Six-verse negation of *antaḥkaraṇa*, *prāṇas*, *rāga-dveṣa*, *yajña*, and *bandha-mukti* into *Cidānandarūpaḥ Śivo’ham*',
+            rationale: 'Translates theoretical discrimination into direct meditative self-affirmation across all six verses.',
+          },
+        ],
+      },
+      {
+        id: 'u3_match',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        title: 'Unit 3: Adhyāsa-bhāṣya & Catuḥsūtrī 1.1.1–1.1.2',
+        instruction: 'Match each key Sanskrit phrase or concept (`Column A`) with its textual function in Unit 3 (`Column B`).',
+        columnAHeader: 'Sanskrit Term / Sūtra Element',
+        columnBHeader: 'Textual Function in BSB 1.1.1–1.1.2',
+        pairs: [
+          {
+            id: 'u3_p1',
+            left: 'Yuṣmad–Asmat (`Tamaḥ-prakāśavat`)',
+            right: 'Radical opposition between Object and Subject whose false mixing generates empirical life',
+            rationale: 'Opens the *Adhyāsa-bhāṣya* (`Sharma 1940, pp. 36–85`), proving mutual attribution is erroneous.',
+          },
+          {
+            id: 'u3_p2',
+            left: 'Smṛtirūpaḥ paratra pūrvadṛṣṭāvabhāsaḥ',
+            right: 'Śaṃkara’s formal definition of *adhyāsa* as memory-like false appearance onto another substrate',
+            rationale: 'Covers immediate perceptual error while remaining distinct from mere literal recollection.',
+          },
+          {
+            id: 'u3_p3',
+            left: 'Atha (`Sādhana-catuṣṭaya`)',
+            right: 'Immediate sequence after fourfold spiritual qualification, NOT prior *dharma-jijñāsā*',
+            rationale: 'Establishes the independence of *Vedānta* inquiry from *Pūrva-Mīmāṃsā* ritualism in `1.1.1`.',
+          },
+          {
+            id: 'u3_p4',
+            left: 'Janmādyasya yataḥ (`Taṭastha-lakṣaṇa`)',
+            right: 'Extrinsic definition of omniscient *Brahman* via cosmic origination, sustenance, and dissolution',
+            rationale: 'Rules out insentient *Sāṃkhya Pradhāna* in `1.1.2` without relying on standalone *Nyāya* *anumāna*.',
+          },
+          {
+            id: 'u3_p5',
+            left: 'Bhāmatī (`Vācaspati Miśra`)',
+            right: 'Classical commentary locating *avidyā* in the *jīva* (`avacchedavāda`) on the *Catuḥsūtrī*',
+            rationale: 'Key commentarial tradition highlighted in the syllabus Objectives for internal Advaita debates.',
+          },
+        ],
+      },
+      {
+        id: 'u4_match',
+        unitNumber: 4,
+        tier: 'Advanced',
+        title: 'Unit 4: Catuḥsūtrī 1.1.3–1.1.4 & Commentarial Receptions',
+        instruction: 'Match each hermeneutic or philosophical concept (`Column A`) with its precise role in Unit 4 (`Column B`).',
+        columnAHeader: 'Concept / Thinker',
+        columnBHeader: 'Role in BSB 1.1.3–1.1.4 & Reception',
+        pairs: [
+          {
+            id: 'u4_p1',
+            left: 'Śāstra-yonitvāt (`Tatpuruṣa` & `Bahuvrīhi`)',
+            right: 'Proves *Brahman* as omniscient source of Vedas AND *śāstra* as sole *pramāṇa* of *Brahman*',
+            rationale: 'Twin compound resolution in `1.1.3` answering both *Sāṃkhya* and *Nyāya* rationalism.',
+          },
+          {
+            id: 'u4_p2',
+            left: 'Samanvaya (`Ṣaḍvidha-tātparya-liṅga`)',
+            right: 'Demonstrates all *Upaniṣads* converge directly in non-dual *Brahman* rather than ritual injunctions',
+            rationale: 'Central thesis of `1.1.4` refuting *Mīmāṃsā*’s *kriyārthatva* claim.',
+          },
+          {
+            id: 'u4_p3',
+            left: 'Vastu-tantra vs. Puruṣa-tantra',
+            right: 'Separates reality-determined *jñāna* from human-willed action (`kriyā`) and meditation (`upāsanā`)',
+            rationale: 'Proves why *Brahmajñāna* cannot be commanded by a Vedic *vidhi*.',
+          },
+          {
+            id: 'u4_p4',
+            left: 'Utpādya, Āpya, Vikārya, Saṃskārya',
+            right: 'Four modes of *kriyā-phala* refuted as inapplicable to eternal *nitya-siddha* *mokṣa*',
+            rationale: 'Seals the proof in `1.1.4` that liberation is unveiled by *jñāna*, not produced by action.',
+          },
+          {
+            id: 'u4_p5',
+            left: 'Ganeśwar Miśra (`1990`)',
+            right: 'Modern analytic reading of *adhyāsa* as logico-linguistic category mistake and *śāstra* as conceptual analysis',
+            rationale: 'Explicitly cited in Course Objectives & Suggested Readings bridging classical Advaita and analytic philosophy.',
+          },
+        ],
+      },
+    ],
+
+    // =========================================================================
+    // WRITTEN Q&As (8 items: 2 per unit -> 4 Short, 2 Medium, 2 Long)
+    // =========================================================================
+    writtenQAs: [
+      {
+        id: 'u1_w1',
+        unitNumber: 1,
+        tier: 'Basic',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Explain the distinction between **vivarta-vāda** and **pariṇāma-vāda**, showing how *māyā*’s two powers (`āvaraṇa` and `vikṣepa`) account for empirical plurality without compromising *Brahman*’s immutability.',
+        keyTermsToInclude: [
+          'Vivarta-vāda (apparent manifestation)',
+          'Pariṇāma-vāda (real transformation)',
+          'Anirvacanīya / Sadasadvilakṣaṇa',
+          'Āvaraṇa-śakti & Vikṣepa-śakti',
+        ],
+        answerOutline: [
+          'Define **pariṇāma-vāda** (`Sāṃkhya`: real modification of cause into effect, e.g., milk into curd) versus **vivarta-vāda** (`Advaita`: apparent manifestation without real change in substrate, e.g., rope appearing as snake).',
+          'Explain why *Brahman* (`nirguṇa, kūṭastha`) cannot undergo *pariṇāma* without becoming mutable and destructible.',
+          'Show how **māyā** (`anirvacanīya`: neither unconditionally *sat* nor utterly *asat*) operates via **āvaraṇa** (veiling *Brahman*’s non-duality) and **vikṣepa** (projecting the *nāma-rūpa* cosmos).',
+        ],
+        modelAnswer:
+          'In Advaita Vedānta (`Ramamurti 1996`; `Radhakrishnan 1930, Vol. II, Ch. VIII`), **pariṇāma-vāda** (held by *Sāṃkhya*) maintains that a material cause undergoes a real, irreversible transformation into its effect—just as milk turns into curds—where cause and effect share the same ontological level. Were *Brahman* to undergo *pariṇāma* into the world (`jagat`), partless eternal *Brahman* would become mutable, composite, and perishable.\n\nŚaṃkara therefore champions **vivarta-vāda**: the world is an apparent manifestation of *Brahman* at a lower ontological order (`vyāvahārika`) while *Brahman* (`pāramārthika`) remains utterly unchanged—just as a coiled rope appears as a terrifying snake in twilight without turning into scales or venom. This cosmic appearance is mediated by **māyā**, which is **anirvacanīya** (`sadasadvilakṣaṇa`): neither unconditionally real (*sat*, since sublated by *Brahmajñāna*) nor sheer nothingness (*asat*, since experienced practically). *Māyā* functions through two complementary powers: **āvaraṇa-śakti** (veiling the true non-dual nature of *Brahman*/*Ātman*) and **vikṣepa-śakti** (projecting the manifold universe of *nāma-rūpa* and *jīva-jagat* duality). Thus, plurality belongs strictly to *māyā*-conditioned appearance, leaving *Brahman*’s immutability untouched.',
+        examinerNote:
+          'Award full credit for crisp *milk–curd vs. rope–snake* contrast, clear definition of *anirvacanīya*, and accurate distinction between *āvaraṇa* and *vikṣepa*.',
+        sourceAnchor: 'A. Ramamurti (1996); S. Radhakrishnan (1930), Vol. II, Ch. VIII',
+      },
+      {
+        id: 'u1_w2',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        length: 'Medium',
+        marksLabel: '10 Marks · 400–600w',
+        question:
+          'Critically analyze the relationship among **Brahman, Ātman, Jīva, Īśvara, and Jagat** in Śaṃkara’s Advaita Vedānta using the **threefold hierarchy of reality (`sattā-traividhya`)** (`Ramamurti 1996`; `Radhakrishnan 1930, Ch. VIII`).',
+        keyTermsToInclude: [
+          'Sattā-traividhya (Pāramārthika, Vyāvahārika, Prātibhāsika)',
+          'Brahman = Ātman (Svarūpa-lakṣaṇa: Sat-Cit-Ānanda)',
+          'Upādhi / Antaḥkaraṇa (Avaccheda vs. Pratibimba)',
+          'Īśvara as Abhinna-nimittopādāna-kāraṇa (Māyādhīśa)',
+          'Trikālābādhita (Sublation Criterion)',
+        ],
+        answerOutline: [
+          'Introduce the core Advaita paradox: how non-dual *Brahman* relates to finite *jīvas*, cosmic creator *Īśvara*, and empirical *jagat*.',
+          'Explicate **sattā-traividhya** grounded in the criterion of **sublation (`bādha`)**: *Pāramārthika* (*trikālābādhita* *Brahman*), *Vyāvahārika* (empirical transactional world), and *Prātibhāsika* (private dreams/illusions).',
+          'Analyze *Brahman = Ātman* (`Sat-Cit-Ānanda`, *bheda-traya-śūnya*) vs. *jīva* (`upādhi`-conditioned via *antaḥkaraṇa*: *avacchedavāda* / *pratibimbavāda*).',
+          'Clarify *Īśvara* (`Brahman` + *māyā*, *māyādhīśa*, simultaneous *nimitta* and *upādāna* cause of *jagat*), addressing *Viśiṣṭādvaita* objections on *jīva* suffering.',
+        ],
+        modelAnswer:
+          'A central challenge in Śaṃkara’s Advaita Vedānta (`Ramamurti 1996`; `Radhakrishnan 1930, Vol. II, Ch. VIII`) is explaining how a single, non-dual Absolute (**Brahman**) accounts for individual bound souls (**jīva**), a supreme cosmic Lord (**Īśvara**), and a lawful physical universe (**jagat**) without sliding into dualism or pantheistic mutability. Advaita resolves this through the **threefold hierarchy of reality (`sattā-traividhya`)**, calibrated by **sublation (`bādha`)**.\n\n**1. Three Tiers of Reality:** True reality is defined as *trikālābādhita* (unsublated across past, present, and future). At the lowest tier stands **prātibhāsika-sattā** (private illusions like dreams or the rope-snake), sublated by waking sensory experience. Above it stands **vyāvahārika-sattā** (the shared empirical realm of *jīva*, *Īśvara*, moral duty, and physical *jagat*), which remains practically valid and objective against *Vijñānavāda* subjectivism until transcended by **Brahmajñāna**. At the apex stands **pāramārthika-sattā**—*nirguṇa Brahman* alone, whose essential nature (`svarūpa-lakṣaṇa`) is indivisible Existence-Consciousness-Bliss (`Sat-Cit-Ānanda`), devoid of homogeneous, heterogeneous, and internal differences (`bheda-traya-śūnya`).\n\n**2. Brahman, Ātman, and Jīva:** **Ātman** is not a part or spark of *Brahman*—it *is* undivided *Brahman* as innermost self-luminous Consciousness. The finite **jīva** arises when *Ātman* appears limited by adjuncts (**upādhis**)—principally the internal organ (`antaḥkaraṇa`) and subtle/gross bodies—generating agency (`kartṛtva`) and enjoyership (`bhoktṛtva`). Later commentators model this either via **avacchedavāda** (*Vācaspati Miśra*: space delimited by a clay jar) or **pratibimbavāda** (*Vivaraṇa*: the sun reflected in disturbed water). Answering Rāmānuja’s objection that *Brahman* itself would suffer if identical with *jīva*, Advaita replies that tremor and limitation belong strictly to the *upādhi* (the rippling water or jar), never to the unconditioned Witness.\n\n**3. Īśvara and Jagat:** At the *vyāvahārika* level, *Brahman* associated with cosmic *māyā* is **Īśvara**, serving simultaneously as both efficient (`nimitta`) and material (`upādāna`) cause (`abhinna-nimittopādāna-kāraṇa`) of the **jagat**—illustrated by the spider spinning its web from itself. Crucially, while the *jīva* is overpowered by *avidyā* (`avidyāvaśa`), *Īśvara* is the sovereign wielder of *māyā* (`māyādhīśa`). Once *jñāna* dissolves *adhyāsa*, the *jīva* recognizes its non-difference from *Brahman*, and *vyāvahārika* creator–creature duality gracefully dissolves into non-dual realization.',
+        examinerNote:
+          'Top scripts cleanly separate *pāramārthika* from *vyāvahārika* (never reducing *jagat/Īśvara* to *prātibhāsika*), contrast *māyādhīśa* vs. *avidyāvaśa*, and cite *avaccheda/pratibimba* analogies accurately.',
+        sourceAnchor: 'A. Ramamurti (1996); S. Radhakrishnan (1930), Vol. II, Ch. VIII',
+      },
+      {
+        id: 'u2_w1',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Summarize the **Dṛg-Dṛśya** dialectic in the first five verses of *Dṛg-Dṛśya Viveka* (`Nikhilananda 1931`), explaining why **Sākṣī** can never become an object (`dṛśya`).',
+        keyTermsToInclude: [
+          'Rūpa → Locana (Eye) → Manas (Mind) → Sākṣī',
+          'Relative Dṛk vs. Absolute Dṛk',
+          'Citta-vṛttis (desire, doubt, faith, fear)',
+          'Svayaṃprabhā (self-luminous, neither rises nor sets)',
+        ],
+        answerOutline: [
+          'Trace the four-level progression in Verses 1–3: physical forms (`rūpa`) seen by the eye (`locana`); eye’s states (`sharpness, blindness`) witnessed by `manas`.',
+          'Explain Verse 4: fluctuating mental states (`desire, resolve, doubt, faith, shame, intelligence, fear`) are all equally known as `dṛśya` by one indivisible Consciousness (`sākṣī`).',
+          'State Verse 5: `sākṣī` is self-luminous (`svayaṃprabhā`), invariant (`neither rises nor sets`), and unobjectifiable because positing a second seer behind it would trigger infinite regress (`anavasthā`).',
+        ],
+        modelAnswer:
+          'In the opening five verses of *Dṛg-Dṛśya Viveka* (`Nikhilananda 1931`), Advaita executes a rigorous phenomenological reduction distinguishing the invariant **Seer (`dṛk`)** from the changing **Seen (`dṛśya`)**.\n\n**1. Graded Ascent (`vv. 1–3`):** External objects possessing diverse forms and colours (`rūpa`) are *dṛśya*, while the physical eye (`locana`) is their *dṛk*. Yet the eye itself is only a *relative* seer: because its varying states—keenness, dullness, or blindness—are directly noticed by the single **mind (`manas`)**, the eye falls back into the class of *dṛśya* relative to the mind (as do all other sense organs).\n\n**2. Mental Modifications as *Dṛśya* (`v. 4`):** Going one step deeper, the mind’s own shifting modifications (`citta-vṛttis`)—desire, resolve, doubt, faith, lack of faith, steadiness, unsteadiness, shame, intelligence, and fear—are all clearly illuminated simultaneously by one unchanging Consciousness (**sākṣī**). Hence `manas` too is inert (`jaḍa`) and belongs to *dṛśya*.\n\n**3. Unobjectifiability of *Sākṣī* (`v. 5`):** This ultimate Witness (`sākṣī`) can never become *dṛśya* (`draṣṭā eva na tu dṛśyate`), because no deeper seer exists behind it (`avoiding infinite regress / anavasthā`) and because it is **svayaṃprabhā** (self-luminous): unlike transient thoughts or lights, it neither rises nor sets, neither increases nor decays.',
+        examinerNote:
+          'Ensure accurate citation of the three transitions (`rūpa → eye → manas → sākṣī`) and the exact invariance criterion (`nodeti nāstameti` / `svayaṃprabhā`).',
+        sourceAnchor: 'Swami Nikhilananda (1931), Dṛg-Dṛśya Viveka, vv. 1–5',
+      },
+      {
+        id: 'u2_w2',
+        unitNumber: 2,
+        tier: 'Advanced',
+        length: 'Long',
+        marksLabel: '20 Marks · 900–1200w',
+        question:
+          'Examine how **Dṛg-Dṛśya Viveka (`vv. 1–15`, Nikhilananda 1931)** and **Nirvāṇa Śaṭakam (`Tejomayananda`)** complement each other in establishing Advaita’s **Theory of Reality and Liberation**, tracing the journey from the **Seer–Seen analysis** and **Cidābhāsa** to apophatic self-affirmation (`Cidānandarūpaḥ Śivo’ham`).',
+        keyTermsToInclude: [
+          'Dṛk–Dṛśya hierarchy (Rūpa → Eye → Manas → Sākṣī)',
+          'Svayaṃprabhā (Witness invariance)',
+          'Cidābhāsa & Ahaṃkāra (fire–iron ball analogy)',
+          'Threefold identification (Sahaja, Karmaja, Bhrāntija)',
+          'Māyā (Vikṣepa & Āvaraṇa) & Asti–Bhāti–Priya vs. Nāma–Rūpa',
+          'Nirvāṇa Śaṭakam (Neti-Neti across 6 verses & Na bandho na muktiḥ)',
+        ],
+        answerOutline: [
+          '**Introduction**: Frame Unit 2’s dual method—analytical discrimination (*viveka* in *Dṛg-Dṛśya Viveka*, vv. 1–15) paired with contemplative negation-cum-affirmation (*nididhyāsana* in *Nirvāṇa Śaṭakam*, vv. 1–6).',
+          '**Part 1 — Analytical Disentanglement (`Dṛg-Dṛśya Viveka`, vv. 1–5)**: Reconstruct the step-by-step separation of `rūpa`, `indriyas`, and `manas-vṛttis` (`dṛśya`) from the single, invariant, self-luminous `sākṣī` (`svayaṃprabhā`), refuting Buddhist momentariness and *Nyāya anuvyavasāya* regress.',
+          '**Part 2 — Diagnosis of Bondage & Cosmic Ontology (`Dṛg-Dṛśya Viveka`, vv. 6–15)**: Analyze *cidābhāsa* inside *buddhi*, the *fire–iron* mutual superimposition in *ahaṃkāra*, the threefold identification (`sahaja, karmaja, bhrāntija`), *māyā*’s twin powers (`vikṣepa, āvaraṇa`), and Verse 15’s ontological distillation (`Asti–Bhāti–Priya` vs. `Nāma–Rūpa`).',
+          '**Part 3 — Meditative Dissolution (`Nirvāṇa Śaṭakam`, vv. 1–6)**: Trace the systematic *neti-neti* stripping of *antaḥkaraṇa*/elements (v. 1), *prāṇas/kośas/karmendriyas* (v. 2), *rāga-dveṣa* & *puruṣārthas* (v. 3), *puṇya-pāpa/yajña* (v. 4), *mṛtyu/jāti* (v. 5), and *bandha-mukti* (v. 6) into *Cidānandarūpaḥ Śivo’ham*.',
+          '**Part 4 — Critical Evaluation & Synthesis**: Address *śūnya* (nihilism) and moral antinomianism objections, showing how *viveka* and apophatic contemplation converge on *nitya-mukta* realization.',
+        ],
+        modelAnswer:
+          '**1. Complementary Pedagogy of Unit 2:** While *Brahmasūtra-bhāṣya* builds Advaita through exegetical polemics, Unit 2’s two *prakaraṇa* works—**Dṛg-Dṛśya Viveka** (`Nikhilananda 1931, vv. 1–15`) and **Nirvāṇa Śaṭakam** (`Tejomayananda, all 6 verses`)—guide the seeker directly from first-person epistemological analysis to liberating non-dual contemplation. *Dṛg-Dṛśya Viveka* provides the **phenomenological scalpel** separating the invariant Witness from every objectified layer; *Nirvāṇa Śaṭakam* provides the **meditative fire** burning away residual egoic identifications.\n\n**2. Phenomenology of the Witness (`Dṛg-Dṛśya Viveka`, vv. 1–5):** Verse 1 establishes a strict epistemic asymmetry: external forms (`rūpa`) are *dṛśya* (known objects), and the eye (`locana`) is *dṛk* (seer). Yet the eye’s varying conditions—clarity, dimness, or blindness—are themselves observed by the mind (`manas`), demoting the senses to *dṛśya* (`vv. 1–3`). Verse 4 turns the same lens inward: desire, resolve, doubt, faith, lack of faith, steadiness, shame, intelligence, and fear are all changing mental states (`citta-vṛttis`) illuminated equally by one indivisible Witness (**sākṣī**). Unlike transient mental episodes—and against Buddhist *kṣaṇikavāda* (momentariness) or *Nyāya*’s second-order cognition (`anuvyavasāya`), which risks infinite regress—Verse 5 declares `sākṣī` to be **svayaṃprabhā** (self-luminous), neither rising nor setting, neither growing nor decaying.\n\n**3. Anatomy of Egoic Confusion (`vv. 6–15`):** Why, then, does an ordinary person mistake this detached Witness for a suffering ego? Verses 6–10 introduce **cidābhāsa**—the reflection of pure Consciousness within the subtle intellect (`buddhi`). Just as fire and an iron ball fuse into an apparently “spherical glowing iron,” *cidābhāsa* and *buddhi* coalesce inside *ahaṃkāra*, causing people to attribute bodily motion (*“I walk”*) and mental pain (*“I suffer”*) to the Self. Verses 11–12 grade this confusion carefully: *ahaṃkāra*’s link with *sākṣī* is natural-seeming (`sahaja`), with *buddhi* is *karmaja* (karma-generated), and with the gross body is purely delusory (`bhrāntija`). Verses 13–15 elevate this psychological diagnosis onto the cosmic plane: **māyā** obscures the *dṛk–dṛśya* boundary through **āvaraṇa** (veiling) and projects subtle and gross worlds through **vikṣepa** (projecting), yet every empirical object remains structurally divisible into **Asti, Bhāti, Priya** (Existence, Consciousness, Bliss—belonging to *Brahman*) and **Nāma, Rūpa** (Name and Form—belonging to *jagat*).\n\n**4. Apophatic Contemplation (`Nirvāṇa Śaṭakam`, vv. 1–6):** Once *viveka* exposes *nāma-rūpa* and *cidābhāsa*-attachments as *dṛśya*, **Nirvāṇa Śaṭakam** turns insight into direct inward negation (*neti, neti*), systematically dismantling every layer of false *ahaṃkāra*:\n- **Verse 1 (Cognitive-Sensory & Elemental):** Negates the fourfold *antaḥkaraṇa* (`manas, buddhi, ahaṃkāra, citta`), five perception organs, and five elements (`ākāśa, bhūmi, tejas, vāyu`).\n- **Verse 2 (Vital & Bodily):** Negates `prāṇa`, five vital airs, seven bodily constituents (`sapta-dhātu`), five sheaths (`pañca-kośa`), and five organs of action.\n- **Verse 3 (Emotional & Teleological):** Negates *dveṣa-rāga*, *lobha-moha*, *mada-mātsarya*, and even desire for *dharma, artha, kāma, mokṣa* as external possessions.\n- **Verse 4 (Moral & Ritual):** Negates *puṇya-pāpa*, *saukhya-duḥkha*, and external religious identity (`mantra, tīrtha, veda, yajña`), freeing the Self from *bhoktā–bhojya* duality.\n- **Verse 5 (Social & Mortal):** Negates death, fear (`śaṅkā`), caste divisions (`jāti-bheda`), parents, birth, and guru–disciple distinctions.\n- **Verse 6 (Transcending Duality):** Negates even conceptual formlessness (`nirvikalpa`) as a mental construct, concluding *na bandho na muktiḥ*—neither bondage nor liberation exists for the all-pervading Self.\n\n**5. Critical Synthesis:** Critics frequently worry that *Nirvāṇa Śaṭakam*’s negation of *puṇya-pāpa* and *Vedas* invites moral indifference, or that negating every determinate attribute leaves sheer nothingness (`śūnya`). Read alongside *Dṛg-Dṛśya Viveka*, both charges dissolve: first, ethical purification (`rāga-dveṣa` eradication) is built directly into Verse 3—one who transcends selfish craving cannot act immorally; second, *Dṛg-Dṛśya* v. 15 proves negation removes only *nāma-rūpa* (`dṛśya`) so that positive **Asti–Bhāti–Priya** shines unveiled as **Cidānandarūpaḥ Śivo’ham**.',
+        examinerNote:
+          'Distinction-level essays integrate specific verse details from *Dṛg-Dṛśya Viveka* (vv. 1–15, including `cidābhāsa`, `sahaja/karmaja/bhrāntija`, `vikṣepa/āvaraṇa`, and `Asti-Bhāti-Priya / Nāma-Rūpa`) seamlessly with all six verses of *Nirvāṇa Śaṭakam*.',
+        sourceAnchor: 'Swami Nikhilananda (1931), vv. 1–15; Swami Tejomayananda (n.d.), all 6 verses',
+      },
+      {
+        id: 'u3_w1',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Explain why Śaṃkara begins his *Brahmasūtra-bhāṣya* with the **Adhyāsa-bhāṣya** and how his analysis of **atha** in *Athāto brahmajijñāsā* (`1.1.1`) refutes *Pūrva-Mīmāṃsā*.',
+        keyTermsToInclude: [
+          'Yuṣmad–Asmat (tamaḥ-prakāśavat)',
+          'Smṛtirūpaḥ paratra pūrvadṛṣṭāvabhāsaḥ',
+          'All pramāṇas presuppose adhyāsa',
+          'Atha = Sādhana-catuṣṭaya-ānantaryam (not dharma-jijñāsā)',
+        ],
+        answerOutline: [
+          'Explain the *Adhyāsa-bhāṣya* premise: although *Asmat* (Subject) and *Yuṣmat* (Object) are opposed like light and darkness, all ordinary perception, inference, and Vedic ritualism presuppose their mutual superimposition (`smṛtirūpaḥ paratra pūrvadṛṣṭāvabhāsaḥ`).',
+          'Show why *Brahmajijñāsā* is urgently needed to destroy this root *anartha-hetu* (`adhyāsa`).',
+          'State Śaṃkara’s refutation of *Mīmāṃsā* on **atha** in `1.1.1`: *atha* signifies immediate sequence after **sādhana-catuṣṭaya**, NOT after *karma-mīmāṃsā*, because *dharma* (`bhavya`, transient) and *Brahman* (`bhūta-vastu`, eternal) differ in nature and fruit.',
+        ],
+        modelAnswer:
+          'Śaṃkara prefaces *Brahmasūtra* `1.1.1` with the **Adhyāsa-bhāṣya** (`Sharma 1940, pp. 36–85`; `Date 1954, pp. 6–13`) to expose the universal cognitive error that makes *Vedānta* inquiry both possible and urgent. Although pure Subject (**Asmat**) and Object (**Yuṣmat**) are as opposed as light and darkness (`tamaḥ-prakāśavat`), human beings beginninglessly confuse them via **adhyāsa** (*smṛtirūpaḥ paratra pūrvadṛṣṭāvabhāsaḥ*—identifying the Self with body, senses, and ego). Crucially, *all* empirical *pramāṇas*—perception, inference, and even Vedic ritual injunctions—function only on this prior assumption of bodily agency (`avidyāvad-viṣayāṇi`). *Brahma-vidyā* is therefore introduced to uproot this fundamental superimposition.\n\nTurning to **Sūtra 1.1.1 (*Athāto brahmajijñāsā*)**, the *Pūrva-Mīmāṃsā* opponent argues that **atha** (“after”) requires mastering *dharma-jijñāsā* (ritual duty) beforehand. Śaṃkara refutes this cleanly: *dharma* concerns actions yet to be accomplished (`bhavya`) yielding perishable results (`abhyudaya`), whereas *Brahman* is an already-existent reality (`bhūta-vastu`) yielding eternal liberation (`niḥśreyasa`). Therefore, **atha** signifies immediate sequence after acquiring **sādhana-catuṣṭaya** (*viveka, vairāgya, śamādi-ṣaṭka, mumukṣutva*), independently of prior ritual mastery.',
+        examinerNote:
+          'Verify accurate Sanskrit phrasing (*smṛtirūpaḥ...*, *tamaḥ-prakāśavat*, *sādhana-catuṣṭaya*) and the sharp *bhavya vs. bhūta-vastu* distinction.',
+        sourceAnchor: 'H. D. Sharma (1940), pp. 36–85; V. H. Date (1954), pp. 6–13',
+      },
+      {
+        id: 'u3_w2',
+        unitNumber: 3,
+        tier: 'Advanced',
+        length: 'Medium',
+        marksLabel: '10 Marks · 400–600w',
+        question:
+          'Analyze Śaṃkara’s commentary on **Brahmasūtra 1.1.2 (*Janmādyasya yataḥ*)**, explaining the logic of **taṭastha-lakṣaṇa**, the refutation of **Sāṃkhya Pradhāna**, and why Śaṃkara denies that `1.1.2` is an independent *Nyāya* cosmological inference (*anumāna*).',
+        keyTermsToInclude: [
+          'Janma, Sthiti, Bhaṅga (Taittirīya 3.1)',
+          'Taṭastha-lakṣaṇa vs. Svarūpa-lakṣaṇa',
+          'Abhinna-nimittopādāna-kāraṇa (Sarvajña & Sarvaśakti)',
+          'Critique of insentient Pradhāna & Atoms',
+          'Śruti + Anubhava over Kevala-anumāna (Vedānta-vākya-kusuma-grathana)',
+        ],
+        answerOutline: [
+          'Unpack each word of *Janmādyasya yataḥ*: *janmādi* (origination, sustenance, dissolution per *Taittirīya* 3.1), *asya* (the differentiated *nāma-rūpa* cosmos), and *yataḥ* (omniscient, omnipotent cause).',
+          'Explain **taṭastha-lakṣaṇa** (extrinsic defining mark, like a crow on a house) in contrast to *svarūpa-lakṣaṇa* (*Satyam Jñānam Anantam*).',
+          'Show how `1.1.2` rules out unconscious *Sāṃkhya Pradhāna*, *Vaiśeṣika* atoms, blind chance (`svabhāva`), and sheer non-existence (`asat`).',
+          'Highlight Śaṃkara’s vital epistemological warning against *Nyāya*: `1.1.2` is *not* an independent causal inference (`anumāna`), but strings together *śruti* passages culminating in *anubhava*.',
+        ],
+        modelAnswer:
+          'Having established eligibility and necessity for inquiry in `1.1.1`, **Brahmasūtra 1.1.2 — *Janmādyasya yataḥ*** (`Date 1954, pp. 6–13`; `Sharma 1940, pp. 36–85`) offers a provisional definition of *Brahman*: *“That from which the origination, sustenance, and dissolution of this [universe proceed].”*\n\n**1. Word-by-Word Analysis & *Taṭastha-lakṣaṇa*:** Following *Taittirīya Upaniṣad* 3.1 (*Yato vā imāni bhūtāni jāyante...*), **janmādi** denotes the three cosmic phases—origination (`janma`), maintenance (`sthiti`), and dissolution (`bhaṅga/laya`)—rather than six biological bodily changes. **Asya** points to the directly experienced cosmos richly ordered by space, time, causality, and *nāma-rūpa* (`niyata-deśa-kāla-nimitta`). **Yataḥ** indicates that cause—*Brahman*—which must be **omniscient (`sarvajña`) and omnipotent (`sarvaśakti`)**, serving simultaneously as material and efficient cause. Because creating/dissolving a world is an extrinsic relational marker (like pointing out a house by a **crow perched on its roof**), `1.1.2` provides *Brahman*’s **taṭastha-lakṣaṇa** (accidental definition), complementing its intrinsic **svarūpa-lakṣaṇa** (*Satyam Jñānam Anantam*).\n\n**2. Refutation of *Sāṃkhya Pradhāna* and Rival Causes:** The intricate, lawful design of the cosmos—inconceivable even to brilliant finite minds—cannot proceed from an insentient material principle (`Sāṃkhya Pradhāna`), lifeless *Vaiśeṣika* atoms, blind natural necessity (`svabhāva`), or sheer non-being (`asat`). Only conscious *Brahman* accounts for ordered *janmādi*.\n\n**3. Why `1.1.2` Is NOT a Standalone *Nyāya* Inference (*Anumāna*):** Crucially, Śaṃkara rejects the rationalist assumption that `1.1.2` establishes God via an independent causal syllogism (*“the world is an effect like a pot, therefore it has a maker”*). Unaided *anumāna* lacks any sensory mark (`liṅga`) reaching trans-empirical *Brahman* and can at best infer a finite artisan. Instead, Śaṃkara insists the *Sūtra*’s purpose is **stringing together *Upaniṣadic* texts like flowers into a garland** (`vedānta-vākya-kusuma-grathanārthatvāt`), where **śruti** (`scripture`) and **anubhava** (`direct realization`) remain the decisive *pramāṇas*—leading directly into `1.1.3` (*Śāstra-yonitvāt*).',
+        examinerNote:
+          'Credit explicitly explaining why `1.1.2` is NOT a standalone *Nyāya* cosmological *anumāna*, alongside accurate *taṭastha-lakṣaṇa* and *Pradhāna* refutation.',
+        sourceAnchor: 'H. D. Sharma (1940), pp. 36–85; V. H. Date (1954), pp. 6–13',
+      },
+      {
+        id: 'u4_w1',
+        unitNumber: 4,
+        tier: 'Advanced',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Analyze Śaṃkara’s **twofold grammatical interpretation** of **Śāstra-yonitvāt (`1.1.3`)** and clarify the legitimate subordinate role of **tarka** (reason) in Advaita epistemology.',
+        keyTermsToInclude: [
+          'Ṣaṣṭhī-tatpuruṣa (Brahman = source of śāstra / sarvajñatva)',
+          'Bahuvrīhi (Śāstra = sole pramāṇa for Brahman)',
+          'Inadequacy of Pratyakṣa & Kevala-anumāna',
+          'Śuṣka-tarka vs. Śruty-anugṛhīta-tarka',
+        ],
+        answerOutline: [
+          'Present the **Ṣaṣṭhī-tatpuruṣa** reading (`śāstrasya yoniḥ`): *Brahman* is the origin of the vast, flawless Vedas, proving *Brahman*’s supreme omniscience (`sarvajñatva`).',
+          'Present the **Bahuvrīhi** reading (`śāstraṃ yoniḥ pramāṇaṃ yasya`): *śāstra* alone is the valid *pramāṇa* revealing trans-sensory *Brahman*, answering *Nyāya*’s over-reliance on *anumāna*.',
+          'Distinguish unguided speculative reason (**śuṣka-tarka**, rejected as inconclusive) from scripturally aided reason (**śruty-anugṛhīta-tarka**, endorsed as an indispensable clarificatory aid culminating in *anubhava*).',
+        ],
+        modelAnswer:
+          'In *Brahmasūtra* `1.1.3` (*Śāstra-yonitvāt*, `Sharma 1940, pp. 85–145`; `Date 1954, pp. 13–32`; `Gambhirananda 1993`), Śaṃkara intentionally unfolds **two complementary grammatical resolutions** of the compound *śāstra-yoni*:\n\n**1. *Ṣaṣṭhī-tatpuruṣa* (*Śāstrasya yoniḥ*):** *Brahman* is the **source (`yoni`) of the *śāstras*** (the Vedas, *Upaniṣads*, etc., breathed forth effortlessly as *mahato bhūtasya niḥśvasitam*). Because a vast, faultless body of knowledge illuminating all human ends can originate only from an all-knowing source, this reading reinforces `1.1.2` by establishing *Brahman*’s **omniscience (`sarvajñatva`)**.\n\n**2. *Bahuvrīhi* (*Śāstraṃ yoniḥ pramāṇaṃ yasya*):** *Śāstra* itself is the **sole valid means (`pramāṇa`) of knowing *Brahman***. Because *Brahman* lacks colour, shape, sound, and empirical inferential marks (`liṅga`), neither perception (`pratyakṣa`) nor unaided inference (`kevala-anumāna`) can grasp it.\n\n**Role of *Tarka*:** This does not make Advaita irrational. Śaṃkara rejects only rootless speculative reasoning (**śuṣka-tarka**), which breeds endless inconclusive debates (`tarkāpratiṣṭhānāt`), while warmly endorsing **śruty-anugṛhīta-tarka**—reason anchored in scriptural inquiry to resolve paradoxes and lead directly to self-certifying **anubhava**.',
+        examinerNote:
+          'Ensure both *Tatpuruṣa* and *Bahuvrīhi* decompositions are named accurately along with the distinction between *śuṣka-tarka* and *śruty-anugṛhīta-tarka*.',
+        sourceAnchor: 'H. D. Sharma (1940), pp. 85–145; V. H. Date (1954), pp. 13–32; Swami Gambhirananda (1993)',
+      },
+      {
+        id: 'u4_w2',
+        unitNumber: 4,
+        tier: 'Expert',
+        length: 'Long',
+        marksLabel: '20 Marks · 900–1200w',
+        question:
+          'Critically reconstruct Śaṃkara’s commentary on **Brahmasūtra 1.1.4 (*Tat tu samanvayāt*)**, evaluating his refutation of **Pūrva-Mīmāṃsā *kriyārthatva***, his fourfold proof that **mokṣa is *nitya-siddha***, and how classical (**Vācaspati Miśra’s *Bhāmatī***) and modern (**Ganeśwar Miśra 1990**) interpreters illuminate Śaṃkara’s achievement.',
+        keyTermsToInclude: [
+          'Mīmāṃsā Kriyārthatva & Arthavāda / Upāsanā-vidhi',
+          'Samanvaya & Ṣaḍvidha-tātparya-liṅga',
+          'Bhūta-vastu vs. Bhavya; Vastu-tantra vs. Puruṣa-tantra',
+          'Four Kriyā-phalas (Utpādya, Āpya, Vikārya, Saṃskārya)',
+          'Ātmā vā are draṣṭavyaḥ (Vyāvṛtti reply)',
+          'Vācaspati Miśra (Bhāmatī) & Ganeśwar Miśra (1990)',
+        ],
+        answerOutline: [
+          '**Introduction**: Situate `1.1.4` (*Tat tu samanvayāt*) as the philosophical capstone of the *Catuḥsūtrī*, securing *Upaniṣads* as an autonomous *pramāṇa* for *bhūta-vastu Brahman*.',
+          '**Part 1 — The Pūrva-Mīmāṃsā Pūrvapakṣa (`Kriyārthatva`)**: Present the Mīmāṃsaka claim (*āmnāyasya kriyārthatvāt*) reducing *Upaniṣads* to *arthavāda* eulogies of *kartā*/*devatā* or auxiliary *upāsanā-vidhis*, and citing *draṣṭavyaḥ* (`Bṛhadāraṇyaka` 2.4.5).',
+          '**Part 2 — Śaṃkara’s Samanvaya Siddhānta**: Demonstrate harmonious *Upaniṣadic* purport (`ṣaḍvidha-tātparya-liṅga`), establish the fundamental asymmetry between **puruṣa-tantra** (`kriyā/upāsanā`) and **vastu-tantra** (`jñāna`), resolve *draṣṭavyaḥ* via *vyāvṛtti*, and show factual statements (`“This is a rope”`) remove error directly without injunctions.',
+          '**Part 3 — Mokṣa as Nitya-siddha (`Four Kriyā-phalas` Refuted)**: Reconstruct Śaṃkara’s rigorous exclusion of *utpādya*, *āpya*, *vikārya*, and *saṃskārya* for liberation, proving `mokṣa = Brahman`.',
+          '**Part 4 — Classical & Modern Receptions (`Vācaspati Miśra` vs. `Ganeśwar Miśra`)**: Contrast *Vācaspati Miśra’s Bhāmatī* (`jīva`-locus `avidyā`, `manas`/`nididhyāsana` generating `sākṣātkāra`) with *Ganeśwar Miśra’s (1990)* logico-linguistic reading (`adhyāsa` as category mistake, `samanvaya` as logical clarification).',
+        ],
+        modelAnswer:
+          '**1. Significance of *Tat tu samanvayāt* (`BSB 1.1.4`):** Having defined *Brahman* extrinsically (`1.1.2`) and invoked *śāstra* (`1.1.3`), Śaṃkara faces his fiercest hermeneutic challenger in **Sūtra 1.1.4** (`Date 1954, pp. 13–32`; `Sharma 1940, pp. 85–145`; `Gambhirananda 1993`). Even if *Upaniṣads* speak of *Brahman*, do they possess independent authority to reveal an already-existent reality? The word **tu (“but”)** marks Śaṃkara’s decisive break from ritualistic *Mīmāṃsā*.\n\n**2. The Pūrva-Mīmāṃsā *Pūrvapakṣa* (`Kriyārthatva`):** Grounded in *Jaimini Sūtra* 1.2.1 (*āmnāyasya kriyārthatvāt ānarthakyam atadarthānām*), the Mīmāṃsaka contends that Vedic language exists solely to prompt or prohibit **action (`kriyā`)**. Mere statements describing existing things (*siddha/bhūta-vastu*) are redundant unless subordinated as **arthavāda** (praise of the ritual agent *kartā* or deity *devatā*) or attached to an injunction of meditation (**upāsanā-vidhi**). As proof, the opponent cites *Bṛhadāraṇyaka Upaniṣad* 2.4.5 (*Ātmā vā are draṣṭavyaḥ śrotavyo mantavyo nididhyāsitavyaḥ*), arguing imperative `-tavya` suffixes subordinate Self-knowledge to ritualized contemplation.\n\n**3. Śaṃkara’s *Samanvaya* & *Vastu-tantra* Reply:** Śaṃkara dismantles this challenge across four steps:\n- **Harmonious Purport (`Samanvaya`):** Applying the six classical criteria of textual meaning (`ṣaḍvidha-tātparya-liṅga`: *upakrama–upasaṃhāra*, *abhyāsa*, *apūrvatā*, *phala*, *arthavāda*, *upapatti*), *Upaniṣadic* *mahāvākyas* (*Satyam Jñānam Anantam Brahma*, *Tat tvam asi*) clearly converge on non-dual *Brahman* as their primary end, never on ritual action.\n- **Factual Efficacy (`Bhūta-vastu`):** Statements of existing fact (*“This is a rope, not a snake”* or *“A son is born to you”*) accomplish a decisive human goal—removing fear or bringing joy—without any command (`vidhi`). Because *Brahman* is trans-sensory (`1.1.3`), *śruti* does not repeat perception (`anuvāda`); it conveys unperceived truth (*apūrva-artha*) that destroys *avidyā* directly upon comprehension.\n- ***Vastu-tantra* vs. *Puruṣa-tantra*:** Action (`kriyā`) and meditation (`upāsanā`) are **puruṣa-tantra** (subject to human willpower—one may perform, omit, or alter mental visualizations). By contrast, **jñāna** is strictly **vastu-tantra** (governed exclusively by the object itself: once light illuminates a post, one cannot “will” it to look like a thief). Hence *Brahmajñāna* cannot be commanded as a duty.\n- **Resolving *Draṣṭavyaḥ*:** Imperative suffixes in *Bṛhadāraṇyaka* 2.4.5 do not command *knowledge* like cooking rice; they merely redirect the outward-running mind away from distracting sense-objects (**vyāvṛtti**) so reality-determined awareness dawns naturally.\n\n**4. Why *Mokṣa* Is *Nitya-siddha* (`Four Kriyā-phalas` Refuted):** To silence any lingering claim that meditation or merit *produces* liberation, Śaṃkara exhaustively examines all four possible fruits of action (**kriyā-phala**): *mokṣa* cannot be **(a) Utpādya** (originated, since whatever begins must end), **(b) Āpya** (attained by spatial travel, since *Brahman* is omnipresent), **(c) Vikārya** (modified, which implies impermanence), or **(d) Saṃskārya** (purified by adding merit or removing blemish, since *Brahman* is eternally pure and partless). Therefore, *mokṣa* is eternally accomplished (**nitya-siddha**)—identical with *Brahman* itself (`Brahmaiva hi mukty-avasthā`).\n\n**5. Commentarial & Modern Receptions:** Later Advaita commentators unpack subtle tensions left open in `1.1.4`. **Vācaspati Miśra’s *Bhāmatī*** locates beginningless *avidyā* in the *jīva* (`jīvāśraya`, *avacchedavāda*) and defends *śravaṇa–manana–nididhyāsana* (`via purified manas`) as indispensable for converting verbal *śruti* knowledge into immediate realization (`sākṣātkāra`) without violating *nitya-siddha* non-causality. In the modern era, **Ganeśwar Miśra (`1990`)** offers a brilliant analytic re-reading: *adhyāsa* is a **logico-linguistic category mistake** conflating subjective consciousness with objective predicates, while *śāstra-yoni* and *samanvaya* represent conceptual-linguistic clarification showing that *Brahman* is not an empirical super-object but the logical ground of all discourse. Together, classical *Bhāmatī* rigor and analytic clarity reveal why Śaṃkara’s *Catuḥsūtrī* remains one of world philosophy’s sharpest triumphs of metaphysics, epistemology, and hermeneutics.',
+        examinerNote:
+          'First-class 20-mark essays cover all four pillars thoroughly: *Mīmāṃsā kriyārthatva* + *draṣṭavyaḥ*, *vastu-tantra vs. puruṣa-tantra* + *vyāvṛtti*, all four *kriyā-phalas* (*utpādya, āpya, vikārya, saṃskārya*), and both *Vācaspati Miśra (Bhāmatī)* and *Ganeśwar Miśra (1990)*.',
+        sourceAnchor: 'Date (1954), pp. 13–32; Sharma (1940), pp. 85–145; Gambhirananda (1993); Mishra (1990)',
+      },
+    ],
+  },
+};
+
+export default suite;
