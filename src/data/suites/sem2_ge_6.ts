@@ -1,0 +1,1750 @@
+import type { CourseStudySuite } from '../../types/duSuite';
+
+const suite: CourseStudySuite = {
+  courseId: 'sem2_ge_6',
+  code: 'GE 6',
+  semester: 2,
+  title: 'Explanation and Representation in Cognitive Science',
+  guideWords: 'EXPLANATION — REPRESENTATION — INTERNAL MODELS — COGNITIVE MAPS',
+  orientation: {
+    whatIsIt:
+      '**Explanation and Representation in Cognitive Science (`DU GE 6`, CBCS Crosswalk `PHIL 316`, 4 Credits)** investigates the twin foundational pillars of the mind and brain sciences: **what counts as a genuine scientific explanation of cognitive and biological phenomena, and what does it mean for a mind or neural circuit to represent the world?** Moving from classical philosophy of science (**Bridgman 1927**, **Hempel & Oppenheim 1948**, **Kitcher 1985**, **Woodward 1979/2003**, **Gould 1996**) and early cognitive psychology (**Craik 1943**, **Tolman 1948**, **Hebb 1958**, **Miller 1962, 1969**) through classical Representational Theory of Mind (**Fodor 1978, 1990**, **Field 1978**, **Sober 1976**, **Stich 1992**, **Coltheart 2001**), the course culminates in cutting-edge 2021–2025 debates on **neural representation, internal models, deflationism, and hippocampal state machines** (**Poldrack 2021**, **Baker, Lansdell & Kording 2022**, **Cao & Warren 2023**, **Favela & Machery 2023/2025**, **Levy 2025**, **Ross 2025**, **Richmond 2025**, **Bárdos & Tuboly 2025**, **Egan 2025**, **Sun et al. 2025**).',
+    whyItMatters:
+      'Trace four defining philosophical puzzles driving **GE 6**: *(1)* Why did **Hempel’s Deductive-Nomological (`DN`) covering-law model** fail asymmetries like the flagpole shadow, and how do **Woodward’s Interventionism (`2003`)**, **Ross’s biological pathways (`2025`)**, **Levy’s understanding (`2025`)**, and **Richmond’s pragmatic computational explanation (`2025`)** reshape scientific explanation while guarding against **reification (`Gould 1996`)** and **pseudoscientific demarcation traps (`Bárdos & Tuboly 2025`)**? *(2)* Why do psychological explanations invoke **propositional attitudes (`Fodor 1978`, `Field 1978`)** and **cognitive neuropsychological double dissociations (`Coltheart 2001`)**, and how can information-theoretic semantics solve the **Disjunction Problem (`Fodor 1990`)** without collapsing into **Stich’s (`1992`) naturalistic skepticism**? *(3)* When neuroscientists claim a cortical population “represents” velocity or value, are they tracking **Correlation + Causal Role + Teleology (`Baker et al. 2022`)**, **standing-in-for internal models (`Cao & Warren 2023`)**, an incoherent folk concept overdue for reform (**Favela & Machery 2023/2025**), or a pragmatic modeling projection (**Richmond 2025**)? *(4)* Finally, how do **Vehicle, Format, and Content** (**Cummins 1996**) separate **Tolman’s (`1948`) cognitive maps** and **Sun et al.’s (`2025` *Nature*) hippocampal orthogonalized state machines** from **Frances Egan’s (`2025`) deflationary “intentional gloss”**?',
+    unitArc:
+      '**Unit 1 (*Explanation and Understanding*)** lays the philosophy-of-science and psychological baseline: **Bridgman’s operationalism**, **Craik’s internal models**, **Hempel & Oppenheim’s DN model**, **Kitcher’s unification vs. causalism**, **Woodward’s interventionism**, **Gould’s anti-reification critique**, **Keil/Lombrozo on psychological explanation**, **Bárdos & Tuboly (`2025`) on demarcation**, and **Levy (`2025`), Ross (`2025`), and Richmond (`2025`)** on biological and computational explanation. **Unit 2 (*Representation*)** turns inward to psychological architecture via **Hebb (`1958`)**, **Miller (`1969`)**, **Fodor (`1978, 1990`)**, **Field (`1978`)**, **Sober (`1976`)**, **Stich (`1992`)**, and **Coltheart (`2001`)**. **Unit 3 (*Representational Retakes*)** subjects “representation” to contemporary neuroscientific stress-testing: **Poldrack (`2021`)**, **Baker, Lansdell & Kording (`2022`)**, **Cao & Warren (`2023`)**, **Favela & Machery (`2023/2025`)**, and **Richmond (`2025`)**. **Unit 4 (*Vehicle, Format, and Content*)** synthesizes classical **Tolmanian (`1948`) cognitive maps**, **Cummins’s (`1996`) representational targets**, **Egan’s (`2025`) deflationism**, and **Sun et al.’s (`2025`) hippocampal orthogonalized state machine**.',
+    progressionLadder: [
+      {
+        tier: 'Basic',
+        focus: 'Core Models of Explanation, Mental Representation & Cognitive Maps',
+        competency:
+          'Define **Operationalism (`Bridgman 1927`)**, the **DN Model (`Hempel & Oppenheim 1948`)**, **Internal Small-Scale Models (`Craik 1943`)**, **Propositional Attitudes (`Fodor 1978`)**, **Baker et al.’s (`2022`) three pillars (`Correlation, Causal Role, Teleology`)**, and **Tolman’s (`1948`) Cognitive Maps**.',
+        diagnosticCheck:
+          'Why does a thermometer’s correlation with room temperature fail to make it a full **internal model** in **Craik (`1943`)** or **Baker et al. (`2022`)**?',
+      },
+      {
+        tier: 'Intermediate',
+        focus: 'Causal Interventionism, Neuropsychology & Target–Content Distinctions',
+        competency:
+          'Contrast **Kitcher (`1985`)** vs. **Woodward (`2003`)**, reconstruct **Gould’s (`1996`) reification critique** and **Coltheart’s (`2001`) double-dissociation logic**, explain **Fodor (`1990`) vs. Stich (`1992`)**, and distinguish **Vehicle, Format, Content, and Target (`Cummins 1996`)**.',
+        diagnosticCheck:
+          'How does **Cummins (`1996`)** separate a map’s **content** (`what it says about spatial relations`) from its **target** (`the actual territory being navigated`) to explain misrepresentation?',
+      },
+      {
+        tier: 'Advanced',
+        focus: 'Biological Pluralism, Standing-in-For & Conceptual Reform in Neuroscience',
+        competency:
+          'Analyze **Ross (`2025`)** on biological causal vs. topological/pathway explanations, **Levy (`2025`)** on explanation vs. understanding, **Cao & Warren (`2023`)** on the **job description challenge (`standing-in-for`)**, and **Favela & Machery’s (`2023/2025`)** empirical elicitation critique.',
+        diagnosticCheck:
+          'Why do **Favela & Machery (`2023/2025`)** argue that neuroscientists themselves oscillate between representational and purely causal “responding-to” descriptions?',
+      },
+      {
+        tier: 'Expert',
+        focus: 'Pragmatic Computationalism, Deflationism & Hippocampal State Machines',
+        competency:
+          'Evaluate **Andrew Richmond’s (`2025`)** twin pragmatic papers on computation and neural representation alongside **Frances Egan’s (`2025`)** distinction between **mathematical-computational core** and **intentional gloss**, and interpret **Sun et al.’s (`2025` *Nature*)** hippocampal **orthogonalized state machine** through those rival philosophical lenses.',
+        diagnosticCheck:
+          'When CA1 neurons decorrelate similar spatial trajectories into an **orthogonalized state machine (`Sun et al. 2025`)**, does that vindicate **Realist Cognitive Maps (`Tolman 1948`)** or **Egan’s (`2025`) Deflationary Intentional Gloss**?',
+      },
+    ],
+  },
+
+  unitsContent: [
+    // =========================================================================
+    // UNIT 1: EXPLANATION AND UNDERSTANDING
+    // =========================================================================
+    {
+      unitNumber: 1,
+      unitTitle: 'Explanation and Understanding',
+      whatThisUnitCovers:
+        'Traces scientific explanation and understanding from **Bridgman (1927)**, **Craik (1943)**, and **Hempel & Oppenheim (1948)** through **Miller (1962)**, **Kitcher (1985)**, **Gould (1996)**, **Woodward (1979/2003)**, **Keil (2006)**, and **Lombrozo (2006)** to **Levy (2025)**, **Ross (2025)**, **Richmond (2025)**, and **Bárdos & Tuboly (2025)**.',
+      concepts: [
+        {
+          id: 'u1_c1',
+          name: 'From Operationalism & DN Covering Laws to Unification and Causal Interventionism',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In philosophy of science, explaining a phenomenon means showing *why* it occurred rather than merely describing *that* it occurred: **Bridgman (`1927`)** anchors scientific terms in measurement operations (**Operationalism**); **Hempel & Oppenheim (`1948`)** formalize explanation as deductive derivation from general laws (**DN Model**); **Kitcher (`1985`)** reframes explanation as **theoretical unification**; and **Woodward (`1979, 2003`)** grounds explanation in **invariant causal interventions** (`“what-if-things-had-been-different”`).',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine a flagpole casting a 12-meter shadow at 4 PM. Using geometry and light-travel laws, you can **deduce** the shadow’s length from the flagpole’s height—AND equally **deduce** the flagpole’s height from the shadow’s length! Yet only the flagpole height *explains* the shadow, never vice versa. **Hempel & Oppenheim’s (`1948`) Deductive-Nomological (`DN`) model** cannot tell those two deductions apart because logical entailment is symmetric while causation is asymmetric! **James Woodward’s (`2003`, Ch. 1) Interventionism** resolves the puzzle cleanly: wiggling the flagpole’s height changes the shadow (`intervention succeeds`), whereas painting or blocking the shadow on the ground leaves the flagpole’s height untouched.',
+          layer3_deepMechanism:
+            'Trace how **Unit 1’s core explanatory frameworks** evolve:\n**(1) Operationalism (`Bridgman 1927, Chs. 1–2`):** Meaning equals the exact set of physical measurement operations (`“length” is defined by ruler-laying procedures, not metaphysical essence`). Eliminates unobservable pseudo-concepts, yet threatens to fragment one concept (`e.g., optical vs. meter-stick length`) into unrelated notions.\n**(2) Deductive-Nomological (`DN`) Model (`Hempel & Oppenheim 1948`):** An explanation is a sound deductive argument whose *Explanans* (`covering laws L₁…Lₙ + initial conditions C₁…Cₖ`) logically entails the *Explanandum* (`phenomenon E`), where laws carry genuine empirical content and essential explanatory relevance.\n**(3) Two Approaches (`Kitcher 1985`):** Separates **“top-down” Unificationism** (`explaining by deriving maximum phenomena from minimal argument patterns—like Newtonian mechanics`) from **“bottom-up” Causal-Mechanicalism** (`tracing local physical interactions and causal processes`).\n**(4) Causal Interventionism (`Woodward 1979; 2003, Ch. 1`):** `X` explains `Y` iff there exists an **ideal intervention** on `X` that systematically alters `Y` under stable background invariance, locating explanation in **manipulable counterfactual dependencies (`w-questions`)** rather than bare nomic deduction.',
+          layer4_dialecticalObjections:
+            '**Unificationists (`Kitcher 1985`)** object that bare local causal stories miss deep structural understanding unless subsumed under unifying laws; **Woodward (`2003`)** replies that unificatory derivations lacking manipulable causal asymmetry (`like deriving flagpole height from shadow length`) yield prediction without genuine explanation, while **Levy (`2025`)** and **Ross (`2025`)** add that non-causal mathematical and topological constraints in biology still explain without local mechanical interventions.',
+          layer5_expertFrontierAndTrap:
+            '**#1 DN-Model Exam Trap:** Never claim Hempel & Oppenheim (`1948`) require *statistical* probability inside the classic **DN** schema! **DN** (`Deductive-Nomological`) requires strict **deductive entailment** from universal laws (`Inductive-Statistical / IS` is Hempel’s separate probabilistic sibling)—and both fail **explanatory asymmetry** (`flagpole/shadow`) and **explanatory irrelevance** (`birth-control pills preventing pregnancy in biological males`).',
+          primarySource: 'Bridgman (1927), Chs. 1–2; Hempel & Oppenheim (1948); Kitcher (1985); Woodward (1979; 2003 Ch. 1)',
+          recallAnchor: '**Bridgman (`1927`)** (`measurement ops`) → **Hempel (`1948`)** (`DN laws`) → **Kitcher (`1985`)** (`unification vs. causal`) → **Woodward (`2003`)** (`counterfactual interventions`).',
+        },
+        {
+          id: 'u1_c2',
+          name: 'Craik’s Internal Models, Cognitive Psychology of Understanding, Mismeasure & Demarcation',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'Cognitive science studies explanation from *both* ends: **Craik (`1943`)** pioneers the thesis that minds explain and predict reality by running **small-scale internal models**; **Miller (`1962`)**, **Keil (`2006`)**, and **Lombrozo (`2006`)** examine how human minds actually build, simplify, and evaluate explanations (**Understanding**); while **Gould (`1996`)** and **Bárdos & Tuboly (`2025`)** expose how statistical **reification (`Mismeasure`)** and failed **demarcation** distort scientific explanation into ideology or pseudoscience.',
+          layer2_whyItMattersAndAnalogy:
+            'Think of an engineer testing a bridge design using a scaled wind-tunnel prototype before committing concrete. **Kenneth Craik (`1943`, *The Nature of Explanation*)** proposed that biological nervous systems do the exact same thing: instead of suffering fatal trial-and-error in the world, brains translate external processes into **neural symbol-equivalents (`small-scale models`)**, run faster internal simulations, and re-translate the predicted outcome back into adaptive action. Yet our craving for tidy explanations also carries deep traps: **Frank Keil (`2006`)** shows laypeople suffer the **Illusion of Explanatory Depth** (`believing they understand zippers or toilets until forced to explain the mechanism`), while **Stephen Jay Gould (`1996`, Intro)** exposes how factor analysts mistook an abstract statistical correlation (`general intelligence g`) for a physical lump inside the skull (**reification**)!',
+          layer3_deepMechanism:
+            'Connect **four complementary cognitive and critical lenses**:\n**(1) Internal Small-Scale Models (`Craik 1943`):** Thought consists of three neural steps—*(a)* **translation** of external events into internal symbols/relations, *(b)* **derivation** of consequences by causal neural processes paralleling external laws, and *(c)* **re-translation** of symbol outcomes into motor action.\n**(2) Psychology of Explanation & Understanding (`Miller 1962`; `Keil 2006`; `Lombrozo 2006`):** **George Miller (`1962`)** bridges mental life from psychophysics and memory limits to cognitive computation; **Lombrozo (`2006`)** shows explanations are not idle afterthoughts—they constrain **categorization, causal learning, and generalization** via preferences for **simplicity and broad scope**; **Keil (`2006`)** reveals explanatory understanding relies on coarse skeletal causal frameworks supplemented by **epistemic deference (`division of cognitive labor`)**.\n**(3) Statistics & Mismeasure (`Gould 1996, Intro`):** Exposes two pervasive fallacies in quantitative psychology: **Reification** (`converting an abstract mathematical factor score like Spearman’s g into a concrete biological “thing”`) and **Ranking** (`ordering complex multi-dimensional variation onto a single linear scale of innate worth`).\n**(4) Demarcation Beyond Single Rules (`Bárdos & Tuboly 2025, Intro & Ch. 6`):** Rejecting simplistic single-criterion demarcation (`like naive Popperian falsificationism`), **Bárdos & Tuboly** analyze **multi-criteria cluster approaches**, epistemic norms, and social/value dimensions distinguishing authentic science from pseudoscientific mimicry.',
+          layer4_dialecticalObjections:
+            'Defenders of psychometric `g` argue factor invariance reflects real neurobiological efficiency rather than mere mathematical artifact; **Gould (`1996`)** counters that orthogonal mathematical rotations (`e.g., Thurstone’s primary mental abilities`) fit the exact same correlation matrix equally well, proving factor axes are **conventionally chosen summaries**, not direct neural entities! Similarly, post-Laudan skeptics doubt any universal demarcation line exists, to which **Bárdos & Tuboly (`2025`)** respond that pragmatic **multi-criterion diagnostic profiles** still reliably expose epistemic pathologies (`immunity to counterevidence, lack of self-correction`).',
+          layer5_expertFrontierAndTrap:
+            '**#1 Psychological vs. Normative Trap:** Keep **Lombrozo (`2006`) / Keil (`2006`)** cleanly distinct from **Hempel (`1948`) / Woodward (`2003`)**: Lombrozo and Keil examine the **descriptive cognitive psychology** of *what humans find explanatory* (`simplicity, breadth, illusions of depth`), whereas Hempel and Woodward analyze **normative philosophy of science** (*what makes an explanation objectively valid*).',
+          primarySource: 'Craik (1943); Miller (1962); Gould (1996, Intro); Keil (2006); Lombrozo (2006); Bárdos & Tuboly (2025, Intro & Ch. 6)',
+          recallAnchor: '**Craik (`1943`)** (`3-step internal model`) + **Keil/Lombrozo (`2006`)** (`cognitive heuristics & illusions`) + **Gould (`1996`)** (`anti-reification`) + **Bárdos & Tuboly (`2025`)** (`cluster demarcation`).',
+        },
+        {
+          id: 'u1_c3',
+          name: 'Explanation in Biology, Understanding & Pragmatic Computational Explanation (Levy, Ross, Richmond 2025)',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'Contemporary 2025 philosophy of science expands explanation beyond physics-centered covering laws: **Lauren N. Ross (`2025, Chs. 1–3`)** maps plural explanatory forms in biology (`causal mechanisms, pathways, cascades, and topological/constraint models`); **Arnon Levy (`2025, Chs. 3, 7, 9`)** clarifies how scientific **understanding** connects to **idealization and modeling**; and **Andrew Richmond (`2025`)** argues **computational explanations** succeed not through deep metaphysics of “what physical computation is,” but as **pragmatic modeling tools** rendering neural causal structure intelligible.',
+          layer2_whyItMattersAndAnalogy:
+            'Suppose a neuroscientist explains how a cortical network recognizes faces by modeling it as a sequence of linear filters and normalization layers (`computational explanation`), or a developmental biologist explains congenital limb patterns through a signaling **pathway** rather than atomic billiard-ball collisions. Traditional philosophers insisted you first need an airtight metaphysical proof that brain tissue *literally implements* Turing states! **Andrew Richmond (`2025`, *Mind & Language*)** flips the script: treating a brain circuit computationally works like mapping terrain onto a subway diagram—its explanatory power comes from **perspicuously compressing and organizing causal dependencies** for human researchers, **without** needing an antecedent metaphysical essence of computation.',
+          layer3_deepMechanism:
+            'Synthesize the **2025 triad in Unit 1**:\n**(1) Biological Explanatory Pluralism (`Lauren N. Ross 2025, Chs. 1–3`):** Biology cannot be crammed solely into physics laws or micro-mechanisms. Ross distinguishes **Causal Mechanical Explanations** (`parts and interactions`), **Pathways & Cascades** (`ordered sequences of causal steps tracking flow or signal propagation across fixed architecture`), and **Non-Causal / Constraint / Minimal Models** (`where mathematical, network-topological, or equilibrium constraints explain why outcomes hold across diverse micro-realizations`).\n**(2) Explanation and Understanding (`Arnon Levy 2025, Chs. 3, 7, 9`):** While traditional accounts treat **understanding** as a mere subjective psychological “aha!” feeling, Levy connects understanding tightly to **grasping counterfactual and structural dependencies** in models—even when models rely heavily on **deliberate idealizations and simplifications** (`stripping away biological detail to expose core explanatory patterns`).\n**(3) Pragmatic Computational Explanation (`Andrew Richmond 2025, “How Computation Explains”`):** Rejects the *Metaphysics-First Dogma* (`that computational explanation presupposes an objective boundary between computing and non-computing physical systems`). Instead, computation explains by **imposing abstract formal/algorithmic structure onto causal dynamics**, making high-dimensional neural systems tractable, predictive, and manipulable.',
+          layer4_dialecticalObjections:
+            '**Ontic / Mechanistic Realists (`Piccinini`, `Kaplan & Craver`)** object to **Richmond (`2025`)** and **idealization-friendly views (`Levy 2025`)**: if computation is merely a researcher’s modeling projection, doesn’t *any* physical rock or stomach “explain computationally” (`pancomputationalism`)? **Richmond (`2025`)** replies that explanatory utility is tightly disciplined by **empirical causal adequacy, predictive power, and interventionist fit**—only select computational mappings actually capture the brain’s real causal counterfactuals!',
+          layer5_expertFrontierAndTrap:
+            '**#1 Mechanism vs. Pathway Trap (`Ross 2025`):** Do NOT collapse **causal pathways** into **mechanisms**! In **Ross (`2025`)**, a **mechanism** emphasizes organized component parts and physical forces (`mechanical gears`), whereas a **pathway** emphasizes **sequential causal flow / connectivity** across an existing biological network (`like traffic routes along roads`) without detailing every micro-physical interaction.',
+          primarySource: 'Arnon Levy (2025), Chs. 3, 7, 9; Lauren N. Ross (2025), Chs. 1–3; Andrew Richmond (2025), Mind & Language 40(1): 2–20',
+          recallAnchor: '**Ross (`2025`)** (`mechanisms vs. pathways vs. constraint models`) + **Levy (`2025`)** (`understanding via idealized models`) + **Richmond (`2025`)** (`computational explanation without metaphysics-first`).',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u1_a1',
+          title: 'The Interventionist Refutation of DN Explanatory Symmetry (`Flagpole & Shadow`)',
+          proponent: 'James Woodward (1979; 2003, Ch. 1)',
+          sourceWork: 'Making Things Happen: A Theory of Causal Explanation (2003, Ch. 1) & "Scientific Explanation" (1979)',
+          premises: [
+            '**P1 (`DN Symmetry`):** Under **Hempel & Oppenheim’s (`1948`) DN model**, a sound deduction using universal laws (`rectilinear light propagation + trigonometry`) entails shadow length `S` from flagpole height `H`, and equally entails `H` from `S` and solar elevation `θ`.',
+            '**P2 (`Explanatory Asymmetry`):** Intuitively and scientifically, `H` explains `S`, whereas `S` does **not** explain `H` (`deducibility ≠ explanation`).',
+            '**P3 (`Interventionist Criterion`):** `X` explains `Y` iff an **ideal surgical intervention** changing `X` (`holding θ fixed`) systematically changes `Y` (`w-question counterfactuals`).',
+          ],
+          bridgeRule:
+            'Because intervening on flagpole height `H` changes shadow `S`, whereas intervening locally on the ground shadow `S` does not alter `H`, only causal manipulation tracks genuine explanatory direction.',
+          conclusion:
+            'Explanation is fundamentally **asymmetric causal-counterfactual dependence (`Interventionism`)**, refuting Hempel’s purely logical-deductive DN sufficiency.',
+          classicObjection:
+            '**Kitcher’s (`1985`) Unificationism** and **Ross’s (`2025`) Biological Non-Causal Explanations** object that mathematical, equilibrium, or topological explanations (`e.g., Königsberg bridges or genetic Hardy-Weinberg ratios`) explain without manipulative interventions.',
+          counterReply:
+            '**Woodward (`2003`)** grants non-causal mathematical dependencies may form a distinct explanatory family, yet maintains **causal explanations** in psychology and neuroscience strictly require **interventionist invariance** to resolve asymmetries and screen off spurious correlations.',
+        },
+        {
+          id: 'u1_a2',
+          title: 'Anti-Reification in Mental Measurement & Multi-Criteria Demarcation',
+          proponent: 'Stephen Jay Gould (1996) & Dániel Bárdos & Ádám Tamás Tuboly (2025)',
+          sourceWork: 'The Mismeasure of Man (1996, Intro); Science, Pseudoscience, and the Demarcation Problem (2025, Intro & Ch. 6)',
+          premises: [
+            '**P1 (`Mathematical Artifact Fallacy — Gould 1996`):** Factor analysis can summarize correlated test scores using a single principal axis (`Spearman’s g`) or equally well via rotated uncorrelated axes (`Thurstone`), proving `g` is mathematically underdetermined.',
+            '**P2 (`Reification & Ranking Error`):** Treating an abstract statistical summary as an innate physical brain entity (`reification`) and ordering human worth linearly (`ranking`) commits an illegitimate ontological leap from descriptive statistics to biological determinism.',
+            '**P3 (`Cluster Demarcation — Bárdos & Tuboly 2025`):** Single necessary-and-sufficient rules (`e.g., Popperian falsificationism`) fail to separate legitimate science cleanly from pseudoscientific misuse of statistics; reliable demarcation requires **multi-criteria profiles** checking **methodological rigor, responsiveness to counterevidence, and epistemic values**.',
+          ],
+          bridgeRule:
+            'Combining **statistical underdetermination (`Gould`)** with **multi-criteria epistemic diagnostics (`Bárdos & Tuboly`)** exposes ideological reification as scientifically defective.',
+          conclusion:
+            'Quantitative cognitive science avoids **mismeasure** only by rejecting naive **reification** and evaluating explanatory claims through **multi-criteria scientific demarcation**.',
+          classicObjection:
+            '**Psychometric Realists** argue robust predictive correlations of `g` across academic and occupational outcomes justify treating general intelligence as a unitary biological cause rather than a statistical fiction.',
+          counterReply:
+            '**Gould (`1996`)** replies that predictive correlation across socially structured tasks reflects overlapping environmental, educational, and cognitive variables—not a single physical cranial substance—while **Bárdos & Tuboly (`2025`)** stress that shielding a theoretical construct from social/causal confounds violates scientific self-correction.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Deductive-Nomological (DN) Model',
+          tradition: 'Logical Empiricism (Hempel & Oppenheim 1948)',
+          literalMeaning: 'Law-governed deductive argument',
+          technicalMeaning:
+            'Explanatory model where an *Explanandum* statement is logically deduced from an *Explanans* containing at least one essential **universal law** plus empirical initial conditions.',
+          contrastTerm: 'Causal Interventionism (Woodward 2003)',
+          sourceAnchor: 'Hempel & Oppenheim (1948), Philosophy of Science 15(2): 135–175',
+        },
+        {
+          term: 'Internal Small-Scale Model',
+          tradition: 'Early Cognitive Science (Kenneth Craik 1943)',
+          literalMeaning: 'Brain-hosted miniature simulation of external reality',
+          technicalMeaning:
+            'A neural system that **translates** external events into internal symbol-relations, runs **parallel causal derivations**, and **re-translates** results into adaptive action before physical trial-and-error.',
+          contrastTerm: 'Behaviorist S–R Reflex Chain',
+          sourceAnchor: 'Craik (1943), The Nature of Explanation',
+        },
+        {
+          term: 'Reification (in Mental Measurement)',
+          tradition: 'Critical Philosophy of Biology & Psychology (Gould 1996)',
+          literalMeaning: 'Turning an abstraction into a concrete “thing” (res)',
+          technicalMeaning:
+            'The fallacy of mistaking an abstract statistical construct (`e.g., a principal component or IQ score`) for an underlying, unitary physical entity inside the brain.',
+          contrastTerm: 'Statistical Factor Summary / Operational Index',
+          sourceAnchor: 'Gould (1996), The Mismeasure of Man, Introduction',
+        },
+        {
+          term: 'Pathway vs. Mechanism (Biological Explanation)',
+          tradition: 'Philosophy of Biology (Lauren N. Ross 2025)',
+          literalMeaning: 'Sequential causal route vs. organized mechanical part-system',
+          technicalMeaning:
+            'A **pathway** explains by tracing ordered causal flow or signal transmission along existing biological architecture, distinct from a **mechanism** (`detailed micro-parts and physical forces`) or **constraint/topological explanation**.',
+          contrastTerm: 'Deductive Covering-Law Derivation',
+          sourceAnchor: 'Ross (2025), Explanation in Biology, Chs. 1–3',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 2: REPRESENTATION
+    // =========================================================================
+    {
+      unitNumber: 2,
+      unitTitle: 'Representation',
+      whatThisUnitCovers:
+        'Examines psychological explanation and mental representation through **Hebb (1958, Chs. 1–2)**, **Miller (1969, Ch. 1)**, **Fodor (1978, 1990)**, **Field (1978)**, **Sober (1976)**, **Stich (1992)**, and **Coltheart (2001)**.',
+      concepts: [
+        {
+          id: 'u2_c1',
+          name: 'Psychological Explanation, Neuropsychology & Cognitive Architecture (Hebb 1958; Miller 1969; Coltheart 2001)',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'Psychology cannot explain complex behavior merely by cataloging surface stimulus-response habits: **Hebb (`1958, Chs. 1–2`)** defines psychology as the study of **mediating central processes (`mind`)** inferred from behavior and physiology; **Miller (`1969, Ch. 1`)** highlights **information-processing and communicative coding** (`chunking, symbol transmission`); and **Coltheart (`2001`)** codifies **Cognitive Neuropsychology’s** method for mapping mental modules via **brain-lesion dissociations**.',
+          layer2_whyItMattersAndAnalogy:
+            'Suppose two stroke patients enter a clinic: Patient A can read regular words (`MINT`) and pronounce non-words (`BLINT`) aloud flawlessly, yet misreads irregular words (`YACHT` → “yatched”). Patient B reads `YACHT` perfectly yet fails completely on `BLINT`! That mirror-image **Double Dissociation** proves reading is not a single holistic capacity—the mind houses **functionally distinct representational modules** (`lexical look-up vs. grapheme-to-phoneme conversion`). **Max Coltheart (`2001`)** shows how lesion patterns license rigorous inferences from damaged brains back to normal cognitive architecture!',
+          layer3_deepMechanism:
+            'Trace **three methodological pillars of Unit 2**:\n**(1) Hebb’s (`1958, Chs. 1–2`) Mediating Processes:** Distinguishes *sense-dominated* reflexes from **higher-order mediating processes (`thought, set, imagery`)** operating inside cortical cell assemblies—treating “mind” neither as ghostly dualism nor empty behaviorist black box, but as **organizational neural activity**.\n**(2) Miller’s (`1969, Ch. 1`) Information & Communication:** Views human cognition as an active **symbol-coding communication system** constrained by channel capacity (`working-memory chunking`), shifting psychology from muscular twitches to **informational transformations**.\n**(3) Coltheart’s (`2001`) Four Core Assumptions of Cognitive Neuropsychology:**\n  - *Functional Modularity:* Cognition comprises semi-independent domain-specific processing components.\n  - *Anatomical Modularity:* Functional modules map onto separable neural substrates (`allowing selective lesion damage`).\n  - *Uniformity:* All normal human minds share roughly the same baseline functional architecture.\n  - *Subtractivity (`Transparency`):* Brain damage subtracts or impairs existing modules **without** inventing brand-new alien architectures (`so patient behavior reveals intact sub-components cleanly`).',
+          layer4_dialecticalObjections:
+            '**Connectionists & Anti-Modularists** challenge Coltheart’s **Subtractivity** and **Functional Modularity**: artificial neural networks with distributed weights (`lacking discrete box-and-arrow modules`) can accidentally mimic double dissociations after lesions, while **plasticity** rewires damaged brains dynamically (`threatening Subtractivity`)! **Coltheart (`2001`)** responds that principled **dissociation criteria (`classical vs. strong`)** paired with converging single-case evidence tightly constrain functional boxologies.',
+          layer5_expertFrontierAndTrap:
+            '**#1 Single vs. Double Dissociation Trap (`Coltheart 2001`):** A **Single Dissociation** (`Patient A fails Task 1 but passes Task 2`) NEVER proves two separate modules—Task 1 might simply be *harder* (`resource artifact`)! Only a **Double Dissociation** (`Patient A fails Task 1 / passes Task 2; Patient B passes Task 1 / fails Task 2`) rules out task-difficulty artifacts.',
+          primarySource: 'Hebb (1958), Chs. 1–2; Miller (1969), Ch. 1; Coltheart (2001), pp. 3–21',
+          recallAnchor: '**Hebb (`1958`)** (`mediating processes`) + **Miller (`1969`)** (`information coding`) + **Coltheart (`2001`)** (`Modularity + Subtractivity + Double Dissociation`).',
+        },
+        {
+          id: 'u2_c2',
+          name: 'Propositional Attitudes & Functionalist RTM (Fodor 1978; Field 1978)',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'In their landmark 1978 papers, **Jerry Fodor (*“Propositional Attitudes”*)** and **Hartry Field (*“Mental Representation”*)** argue that everyday mental states like *believing that snow is white* or *desiring that coffee be hot* are **three-place functional/computational relations (`RTM`)** between an organism, a functional attitude (`belief vs. desire`), and an **internal symbolic Mental Representation (`Mentalese sentence`)** carrying semantic truth-conditions.',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine two identical sentences typed into two distinct software boxes in a computer: `“THE DOOR IS LOCKED”` in the **Belief Box** makes the robot search for a key, whereas the *exact same sentence* in the **Desire Box** makes the robot turn the deadbolt! Notice why ordinary behaviorism and pure unanalyzed “monadic belief states” fail: they cannot explain how **beliefs and desires share identical content** (`snow is white`) while driving opposite behaviors, OR how finite minds entertain infinitely many novel propositions (`“believing that 7-foot purple giraffes juggle melons”`). **Fodor (`1978`)** and **Field (`1978`)** solve both problems at one stroke by splitting attitudes into **Functional Role (`belief-box vs. desire-box`) + Internal Syntactic Sentence (`Mentalese`)**!',
+          layer3_deepMechanism:
+            'Reconstruct **Fodor’s (`1978`) & Field’s (`1978`) Two-Component RTM**:\n**(1) Rejecting Pure Relation-to-Abstract-Propositions:** You cannot stand in a bare causal relation to an abstract Platonic proposition (`which lacks spatiotemporal causal efficacy`). You interact causally only with **physical internal symbol tokens** inside your head.\n**(2) Rejecting Unstructured Monadic States:** Treating `believing-that-P` as an unanalyzed primitive fails to explain **rational inference** (`believing P ∧ Q → believing P`), **opacity** (`believing Cicero was Roman without believing Tully was Roman`), and **productivity**.\n**(3) Field’s (`1978`) Two-Step Factorization:** Reduce `"X believes that P"` into:\n  - *Step A (`Psychology / Functionalism`):* `X` stands in the `BELIEF*` causal-computational relation to an internal representation `S` (`a Mentalese sentence token`).\n  - *Step B (`Semantics`):* `S` means `that P` (`carrying Tarskian truth-conditions via natural causal/referential relations`).\n**(4) Fodor’s (`1978`) Opacity & Mental Processes:** Distinct Mentalese symbols (`CICERO` vs. `TULLY`) explain Fregean cognitive significance cleanly through **formal syntactic differences** without abandoning realistic propositional psychology.',
+          layer4_dialecticalObjections:
+            '**Churchland’s Eliminativism** and **Dennett’s Instrumentalism** object that brains show continuous neural activations, not discrete sentence-boxes; meanwhile **Stich (`1983/1992`)** questions whether **Step B (`naturalistic semantics`)** can ever assign determinate truth-conditions to `S` cleanly enough for scientific psychology (`pointing toward purely syntactic cognitive science`). **Fodor (`1978`)** replies that intentional laws (`predicting behavior via content`) remain indispensable across cognitive psychology.',
+          layer5_expertFrontierAndTrap:
+            '**#1 Field vs. Fodor Nuance (`1978`):** While **Fodor (`1978`)** concentrates on defending **RTM’s syntactic productivity and intentional realism** against behaviorists and instrumentalists, **Hartry Field (`1978`)** explicitly insists on **physicalism’s semantic debt**: internal symbols `S` require a **naturalistic theory of truth-conditions / reference (`Step B`)** so semantics doesn’t remain an unreduced mystery!',
+          primarySource: 'Fodor (1978), The Monist 61(4): 501–524; Field (1978), Erkenntnis 13(1): 9–61',
+          recallAnchor: '**Fodor (`1978`) + Field (`1978`)**: `X believes P` = `X bears causal-functional BELIEF* relation to Mentalese token S` + `S semantically means P`.',
+        },
+        {
+          id: 'u2_c3',
+          name: 'Information, Causal Semantics, Misrepresentation & Naturalistic Skepticism (Fodor 1990; Sober 1976; Stich 1992)',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'If thoughts are internal physical symbols (`Field 1978`), *what connects a neuron firing inside the skull to a cow standing in a field?* **Fodor (`1990`)** turns to **Causal/Informational Semantics** (`Dretske-style nomic covariance`) and invents **Asymmetric Causal Dependence** to solve **Misrepresentation (`The Disjunction Problem`)**; **Sober (`1976`)** analyzes **structural/abstract mental representations**; and **Stich (`1992`)** questions whether **any** naturalistic theory of mental representation can deliver determinate, scientifically useful content!',
+          layer2_whyItMattersAndAnalogy:
+            'Suppose a cow standing in clear daylight reliably triggers your neural symbol `COW`. So far, `COW` carries natural information about cows (`smoke means fire`). Now suppose on a foggy night a dark **horse** tricks your visual system and ALSO triggers your `COW` symbol! If `COW` merely means *“whatever reliably causes `COW`”*, then `COW` actually means **`COW ∨ HORSE-ON-A-FOGGY-NIGHT`**—making **false belief (`misrepresentation`) logically impossible**! **Fodor (`1990`, “Information and Representation”)** calls this the **Disjunction Problem**: how can a purely causal theory distinguish *truthfully representing a cow* from *falsely mistaking a horse for a cow*?',
+          layer3_deepMechanism:
+            'Examine the **three key Unit 2 semantic positions**:\n**(1) Fodor’s (`1990`) Asymmetric Causal Dependence (`ACD`):**\n  - Pure information (`nomic covariation`: `cow → COW`) is **too cheap and symmetrical** (`smoke tracks fire, yet smoke doesn’t misrepresent`).\n  - To rescue misrepresentation **without** appealing to evolutionary teleology, Fodor proposes **Asymmetric Dependence**: `COW` means `COW` (`not COW ∨ HORSE`) iff *(i)* horses causing `COW` depends asymmetrically on cows causing `COW` (`if cows ceased triggering COW, foggy horses would stop triggering COW too`), whereas *(ii)* cows causing `COW` does **NOT** depend on horses causing `COW` (`breaking the horse→COW link leaves cow→COW intact`)!\n**(2) Sober (`1976, “Mental Representations”`):** Distinguishes **propositional vs. pictorial/non-sentential representations** (`via inferential capacity and structural informativeness`), showing mental representations must be evaluated by **how they enter psychological generalizations** rather than naive resemblance.\n**(3) Stich (`1992, “What Is a Theory of Mental Representation?”`):** Critically audits **Causal, Teleological, and Functional-Role** theories of content, arguing that folk-semantic intuitions (`Twin-Earth, Swampman, indeterminacy`) clash irreconcilably—so cognitive science may either adopt **pluralistic pragmatic content-ascriptions** or bypass strict intentional semantics altogether.',
+          layer4_dialecticalObjections:
+            'Critics (**Cummins, Stich 1992, Neander**) demolish **Fodor’s (`1990`) Asymmetric Dependence**: *What if a genetically rewired “faux-cow” detector would keep firing on horses even if cows stopped triggering it, OR what about uninstantiated kinds like `UNICORN` where no actual cow-link exists?* Meanwhile, **Teleosemanticists (`Unit 3`)** argue Fodor refused evolutionary **proper functions** only out of anti-teleological prejudice, leaving **ACD** brittle.',
+          layer5_expertFrontierAndTrap:
+            '**#1 Information vs. Representation Trap (`Fodor 1990`):** NEVER confuse **natural information (`nomic covariation: tree rings carry information about age`)** with **mental representation**! Natural information is **factive (`cannot be false`)**—only **representation** (`via asymmetric dependence, teleology, or functional role`) allows **misrepresentation (`error`)**!',
+          primarySource: 'Fodor (1990), "Information and Representation"; Sober (1976), Synthese 33(1): 101–148; Stich (1992), Mind 101(402): 243–261',
+          recallAnchor: '**Fodor (`1990`)**: `Information is factive → Disjunction Problem → Asymmetric Causal Dependence`. **Sober (`1976`)**: `Propositional vs. Pictorial`. **Stich (`1992`)**: `Skeptical Audit of Content Theories`.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u2_a1',
+          title: 'The Two-Step RTM Argument (`Functional Attitudes + Naturalized Semantics`)',
+          proponent: 'Jerry Fodor (1978) & Hartry Field (1978)',
+          sourceWork: '"Propositional Attitudes" (Fodor 1978) & "Mental Representation" (Field 1978)',
+          premises: [
+            '**P1 (`Causal Efficacy & Opacity`):** Propositional attitudes (`believing that Hesperus is bright ≠ believing that Phosphorus is bright`) cause distinct behaviors (`even though both refer to Venus`), ruling out bare relations to coarse-grained propositions.',
+            '**P2 (`Shared Content Across Attitudes`):** A mind can `believe that P`, `desire that P`, and `fear that P` (`same content P, different behavioral roles`).',
+            '**P3 (`Physicalist Decomposition — Field 1978`):** Factorizing `X believes that P` into *(i)* a functional computational relation `BELIEF*(X, S)` to an internal physical symbol `S` plus *(ii)* a naturalistic semantic relation `MEAN(S, P)` explains opacity (`via distinct vehicles S₁ ≠ S₂`), productivity (`via syntactic combination`), and physicalism simultaneously.',
+          ],
+          bridgeRule:
+            'Only a **tripartite architecture (`functional attitude + internal syntactic vehicle + naturalistic semantics`)** satisfies psychological explanation, opacity, and physicalism without unreduced dualism.',
+          conclusion:
+            '**Propositional attitudes** are real functional relations to internal **Mental Representations** (`Mentalese`).',
+          classicObjection:
+            '**Stephen Stich (`1992`)** objects that **Step (ii)** (`naturalistic semantics fixing determinate truth-conditions for S`) remains hopelessly indeterminate (`failing causal, teleological, and inferential tests`).',
+          counterReply:
+            '**Fodor (`1990`)** attempts to pay Field’s semantic debt via **Asymmetric Causal Dependence**, while later **Unit 3 theorists (`Baker et al. 2022`; `Richmond 2025`)** shift from pure metaphysical truth-conditions toward teleo-causal neural roles and pragmatic modeling.',
+        },
+        {
+          id: 'u2_a2',
+          title: 'Coltheart’s Modularity & Double-Dissociation Inference in Cognitive Neuropsychology',
+          proponent: 'Max Coltheart (2001)',
+          sourceWork: '"Assumptions and Methods in Cognitive Neuropsychology," in Rapp (Ed.) (2001)',
+          premises: [
+            '**P1 (`Modular & Uniform Baseline`):** Normal human cognition comprises functionally and anatomically separable **processing modules** (`Functional & Anatomical Modularity`) shared uniformly across healthy individuals (`Uniformity`).',
+            '**P2 (`Subtractive Transparency`):** Focal brain damage impairs or deletes existing modules without creating fundamentally novel cognitive architectures (`Subtractivity`).',
+            '**P3 (`Double Dissociation Evidence`):** Patient `A` performs normally on cognitive task `T₁` while failing `T₂`, whereas Patient `B` performs normally on `T₂` while failing `T₁` (`ruling out pure task-difficulty or general-intelligence artifacts`).',
+          ],
+          bridgeRule:
+            'Given **Modularity, Uniformity, and Subtractivity**, a **double dissociation** between `T₁` and `T₂` warrants inferring at least two independently damageable cognitive subsystems (`modules`).',
+          conclusion:
+            'Selective neurological deficits provide valid empirical evidence for **componential representational architectures** in normal cognition.',
+          classicObjection:
+            '**Distributed Connectionists** argue that lesioning a *non-modular*, homogeneous neural network can occasionally produce apparent double dissociations purely by stochastic lesion location or non-linear dynamics.',
+          counterReply:
+            '**Coltheart (`2001`)** replies that isolated computational accidents cannot mimic **systematic, converging double dissociations across multiple patients and single-case linguistic/perceptual profiles**, validating modular box-and-arrow cognitive modeling as a principled empirical constraint.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Propositional Attitude',
+          tradition: 'Philosophy of Mind / Cognitive Science (Fodor 1978)',
+          literalMeaning: 'Mental stance directed toward a truth-evaluable proposition',
+          technicalMeaning:
+            'A relational mental state (`believing, desiring, intending that P`) analyzed under **RTM** as a **functional computational relation** (`belief-box / desire-box`) to an internal **Mental Representation**.',
+          contrastTerm: 'Unstructured S–R Disposition / Eliminativism',
+          sourceAnchor: 'Fodor (1978), The Monist 61(4): 501–524',
+        },
+        {
+          term: 'Subtractivity (Transparency) Assumption',
+          tradition: 'Cognitive Neuropsychology (Max Coltheart 2001)',
+          literalMeaning: 'Brain lesion subtracts capacity without adding new architecture',
+          technicalMeaning:
+            'Methodological premise that brain damage removes or degrades pre-existing cognitive modules **without** generating qualitatively alien cognitive systems, allowing deficits to reveal normal functional structure.',
+          contrastTerm: 'Radical Neural Reorganization / Holistic Plasticity',
+          sourceAnchor: 'Coltheart (2001), Assumptions and Methods in Cognitive Neuropsychology',
+        },
+        {
+          term: 'Double Dissociation',
+          tradition: 'Cognitive Neuropsychology (Coltheart 2001)',
+          literalMeaning: 'Cross-over deficit pattern across two patients and two tasks',
+          technicalMeaning:
+            'Patient `A` succeeds on Task `1` and fails Task `2`, while Patient `B` succeeds on Task `2` and fails Task `1`—excluding single-resource difficulty artifacts and evidencing separable **cognitive modules**.',
+          contrastTerm: 'Single Dissociation (`ambiguous task-difficulty confound`)',
+          sourceAnchor: 'Coltheart (2001), pp. 3–21',
+        },
+        {
+          term: 'Disjunction Problem',
+          tradition: 'Naturalized Semantics (Fodor 1990)',
+          literalMeaning: 'Collapse of representation onto disjunctive causes',
+          technicalMeaning:
+            'The fatal puzzle for pure causal-informational theories: if symbol `R` is triggered both by `X` (`veridically`) and mistakenly by `Y` (`e.g., foggy horse`), pure causation assigns `R` the disjunctive meaning `X ∨ Y`, erasing **misrepresentation**.',
+          contrastTerm: 'Asymmetric Causal Dependence / Teleosemantics',
+          sourceAnchor: 'Fodor (1990), "Information and Representation"',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 3: REPRESENTATIONAL RETAKES
+    // =========================================================================
+    {
+      unitNumber: 3,
+      unitTitle: 'Representational Retakes',
+      whatThisUnitCovers:
+        'Re-evaluates representation in contemporary neuroscience via **Poldrack (2021)**, **Baker, Lansdell & Kording (2022)**, **Cao & Warren (2023)**, **Favela & Machery (2023/2025)**, and **Richmond (2025)**.',
+      concepts: [
+        {
+          id: 'u3_c1',
+          name: 'The Physics of Representation & Three Aspects in Neuroscience (Poldrack 2021; Baker, Lansdell & Kording 2022)',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'Neuroscientists routinely claim neurons or fMRI patterns “represent” faces, rewards, or edges—yet often conflate bare statistical correlation with true mental representation. **Russell Poldrack (`2021`)** examines how neuroimaging decoding connects physical brain states to cognitive models (**“The Physics of Representation”**), while **Baker, Lansdell & Kording (`2022`)** dissect neuroscientific claims into three essential criteria: **Correlation, Causal Role, and Teleology**.',
+          layer2_whyItMattersAndAnalogy:
+            'Suppose a machine-learning classifier decodes which photo you are viewing from your visual cortex (`fMRI decoding`). Does that automatically prove those voxels *are* a mental representation? Not necessarily! Your blood-oxygen response could merely be a downstream echo (`epiphenomenal correlation`), just as a shadow correlates with a runner without steering their legs. **Baker, Lansdell & Kording (`2022`, *TiCS*)** show why genuine neural representation requires checking **all three pillars**: *(1)* **Correlation** (`mutual information with world/task`), *(2)* **Causal Role** (`downstream neurons actually read and act on the signal`), and *(3)* **Teleology** (`the goal/function the circuit serves`).',
+          layer3_deepMechanism:
+            'Unpack **Poldrack (`2021`)** and **Baker, Lansdell & Kording (`2022`)**:\n**(1) Poldrack (`2021, “The Physics of Representation”`):** Bridges philosophy of representation with physical measurement in cognitive neuroscience (`encoding vs. decoding models`, representational similarity analysis `RSA`). Warns that decoding accuracy alone (`“a classifier predicts X from brain region B”`) proves only **shared statistical information**, NOT that `B` causally implements a representation used by the brain!\n**(2) Baker, Lansdell & Kording’s (`2022`) Three Aspects:**\n  - *Aspect 1 — Correlation:* Neural activity `N` systematically covaries with stimulus or latent variable `S` (`encoding/decoding`). Insufficient alone (`even knee-jerk artifacts correlate`).\n  - *Aspect 2 — Causal Role:* Downstream neural populations or behaviors depend causally on `N`’s representational structure (`tested via interventions like optogenetics/lesions`, echoing **Woodward**!).\n  - *Aspect 3 — Teleology:* The representation is calibrated to serve a **biological goal or learned objective (`loss function / evolutionary fitness`)**—explaining *why* `N` correlates and *what* counts as representational error.',
+          layer4_dialecticalObjections:
+            '**Radical Eliminativists** argue that once neuroscience specifies **Correlation (`statistics`), Causal Role (`circuits`), and Teleology (`learning objectives`)** explicitly, the umbrella word *“representation”* adds zero extra explanatory content! **Baker et al. (`2022`)** reply that keeping the concept—explicitly decomposed into those three measurable criteria—guides experimental design by reminding neuroscientists to test causal readout rather than stopping at decoding.',
+          layer5_expertFrontierAndTrap:
+            '**#1 Decoding-Equals-Representation Trap (`Poldrack 2021`; `Baker et al. 2022`):** High **MVPA / classifier decoding accuracy** in fMRI or electrophysiology NEVER proves a neural pattern is *read out* by the brain (`Aspect 2: Causal Role`)—a clever linear decoder can exploit non-functional nuisance correlations (`e.g., vascular drainage or breathing rhythms`) that no downstream neuron uses!',
+          primarySource: 'Poldrack (2021), Synthese 199: 1307–1325; Baker, Lansdell & Kording (2022), TiCS 26(11): 942–958',
+          recallAnchor: '**Poldrack (`2021`)**: `Decoding ≠ Causal Use`. **Baker, Lansdell & Kording (`2022`)**: `Genuine Neural Representation = Correlation + Causal Role + Teleology`.',
+        },
+        {
+          id: 'u3_c2',
+          name: 'Standing-in-For, the Job Description Challenge & Internal Models (Cao & Warren 2023)',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'In *"Mental Representation, ‘Standing-in-for’, and Internal Models"* (`2023`), **Rosa Cao & Jared Warren** revisit **William Ramsey’s “Job Description Challenge”**: for a neural state to count as genuinely **representational** rather than a mere causal relay (`like a firing-pin triggering a bullet`), it must play an authentic **“standing-in-for” (`surrogate`) role** inside an **internal model** used to guide behavior—even when the external target is absent or counterfactual.',
+          layer2_whyItMattersAndAnalogy:
+            'Consider a simple thermostat bimetallic strip vs. an autonomous drone running an internal 3D terrain simulation. The bimetallic strip merely **reacts causally** to heat—it never simulates tomorrow’s weather or plans detours around an unseen mountain (`it does not “stand in for” temperature as an internal surrogate`). By contrast, a brain running an **internal model (`Craik 1943` updated for computational neuroscience)** uses internal neural variables to **stand in for** external objects, rewards, or physics so downstream decision circuits can manipulate the surrogate *offline* before acting!',
+          layer3_deepMechanism:
+            'Trace **Cao & Warren’s (`2023`) defense of Internal Models**:\n**(1) The Job Description Challenge (`Ramsey 2007` → `Cao & Warren 2023`):** Anti-realists charge that simple receptor correlations (`“V1 edge detectors”`) are redundant labels for ordinary causal transducers (`no real “standing-in-for” job`).\n**(2) The Internal-Model Criterion:** Genuine representational status earns its keep when a system deploys **decouplable internal models** (`forward/inverse motor models, predictive state spaces`) where neural states **stand in for** external variables—maintaining structural/functional isomorphism (`second-order correspondence`) used across **multiple tasks, planning, and offline simulation**.\n**(3) Causal-Explanatory Payoff:** Unlike bare receptor relays, internal models let neuroscientists explain **error correction, counterfactual prediction, and model-based vs. model-free reinforcement learning** seamlessly.',
+          layer4_dialecticalObjections:
+            '**Radical Enactivists (`Hutto & Myin`)** and **Eliminativists** object that even “internal models” merely cloak dynamical brain-body-world coupling in unnecessary computational metaphors (`“nothing literally stands in for anything inside wet neural tissue”`). **Cao & Warren (`2023`)** counter that denying surrogate internal modeling leaves neuroscientists unable to explain **decoupled planning, replay, and sensory prediction error** cleanly.',
+          layer5_expertFrontierAndTrap:
+            '**#1 Receptor vs. Internal Model Trap (`Cao & Warren 2023`):** Never treat every causal **receptor / transducer** (`retinal photoreceptor firing to light`) as an **internal model**! The diagnostic hallmark of **“standing-in-for”** is **functional decoupling and structural exploitation** (`serving downstream planning/inference even in the absence of immediate sensory input`).',
+          primarySource: 'Cao & Warren (2023), Philosophical Psychology 38(2): 379–396',
+          recallAnchor: '**Cao & Warren (`2023`)**: `Causal Receptor ≠ Representation`; genuine **“standing-in-for”** is earned inside **decouplable Internal Models** (`planning, prediction error, counterfactual replay`).',
+        },
+        {
+          id: 'u3_c3',
+          name: 'Empirical Elicitation, Eliminativist Reform & Pragmatic Deflationism (Favela & Machery 2023/2025; Richmond 2025)',
+          tier: 'Expert',
+          layer1_whatIsIt:
+            'Unit 3 climaxes in a sharp collision over the very survival of “representation” in brain science: **Favela & Machery (`2023, 2025`)** run experimental philosophy surveys on working neuroscientists and psychologists, concluding the concept of representation is **hopelessly vague and expendable** (**Eliminativism / Conceptual Reform**); **Andrew Richmond (`2025`)** counters with **Pragmatic Deflationism** (*“What is a theory of neural representation for?”*): stop hunting for a metaphysical essence of representation and evaluate representational talk by **what modeling work it allows scientists to do**.',
+          layer2_whyItMattersAndAnalogy:
+            'Ask 100 working neuroscientists whether a frog’s optic tectum firing to a moving dot “represents a fly,” “represents a dark spot,” or “merely responds causally to light.” **Luis Favela & Edouard Machery (`2023, Front. Psychol.`; `2025, Mind & Language`)** actually ran these empirical vignette studies! Astonishingly, neuroscientists and psychologists showed **massive uncertainty and inconsistency**, often abandoning “representation” in favor of simple causal phrasing (`“responds to”`) whenever pressed! Does that mean neuroscience should *ban* the word “representation” (`Eliminativism`)? **Andrew Richmond (`2025`, *Synthese*)** says *No*: Favela & Machery’s mistake—shared with traditional realist philosophers!—is assuming representation must be a crisp **metaphysical kind**, rather than a **pragmatic modeling tool** projecting mathematical structure (`e.g., spatial coordinates onto grid cells`) to make neural causation intelligible!',
+          layer3_deepMechanism:
+            'Compare the **two radical 2023–2025 “Retakes”** side by side:\n**(1) Favela & Machery’s (`2023; 2025`) Empirical Critique:**\n  - *Method:* Experimental elicitation vignettes (`simple causal systems, sensory circuits, dynamical trajectories`) presented to neuroscientists, psychologists, and philosophers.\n  - *Finding:* Respondents fail to agree on clear necessary/sufficient conditions (`scale invariance, causal role, non-representational dynamical baselines`) and frequently prefer **non-representational causal descriptions (`“tracks / responds to”`)**.\n  - *Verdict:* “Representation” lacks scientific precision—neuroscience should either **eliminate** it in favor of dynamical/causal vocabulary or subject it to strict **conceptual engineering/reform**.\n**(2) Richmond’s (`2025`) Pragmatic Deflationism (`“What is a Theory of Neural Representation For?”`):**\n  - *Diagnosis:* Traditional philosophy asks *“What metaphysical relation makes neural state N represent X?”*—producing endless counterexamples (`Swampman, Disjunction, Twin-Earth`).\n  - *Pragmatic Turn:* Ask instead *“What explanatory job does calling N a representation do?”* Neural representation is **imposing the structure of an external/abstract domain (`space, value, syntax`) onto neural circuits as a causal model**.\n  - *Payoff:* Vague intuition boundaries in surveys (`Favela & Machery`) vanish as harmless **pragmatic modeling choices** (`whether treating N as a map helps predict and intervene on neural behavior`), NOT fatal conceptual incoherence!',
+          layer4_dialecticalObjections:
+            '**Favela & Machery (`2025`)** (`and realists like Ramsey 2021`) counter-attack from opposite flanks: *Eliminativists* warn Richmond’s pragmatic “imposing structure” risks **fictionalism** (`treating useful fictions as explanatory`), while *Realists* insist if neural representations were merely convenient projections rather than real biological structures, evolution could never select for accuracy vs. error! **Richmond (`2025`)** replies that a pragmatic model isn’t a fiction—its projected domain structure succeeds **only when constrained tightly by real causal geometry inside the brain**.',
+          layer5_expertFrontierAndTrap:
+            '**#1 Eliminativism vs. Deflationism Trap:** NEVER lump **Favela & Machery (`2023/2025`)** and **Richmond (`2025`)** together as identical anti-realists! **Favela & Machery** lean toward **Eliminativism / Radical Conceptual Reform** (`the term “representation” is broken/dispensable`), whereas **Richmond (`2025`)** defends **Pragmatic Retention / Deflationism** (`keep representational talk as an indispensable modeling tool while dropping heavy metaphysical definitions`)!',
+          primarySource: 'Favela & Machery (2023), Front. Psychol. 14; Favela & Machery (2025), Mind & Language; Richmond (2025), Synthese 205: 14',
+          recallAnchor: '**Favela & Machery (`2023/2025`)**: `Empirical Elicitation → Vagueness → Reform/Elimination`. **Richmond (`2025`)**: `Drop Metaphysics-First → Representation as Domain-Projection Causal Modeling`.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u3_a1',
+          title: 'Favela & Machery’s Empirical Case for Eliminating or Reforming “Neural Representation”',
+          proponent: 'Luis H. Favela & Edouard Machery (2023; 2025)',
+          sourceWork: '"Investigating the Concept of Representation..." (2023) & "The Concept of Representation in the Brain Sciences" (2025)',
+          premises: [
+            '**P1 (`Methodological Assumption`):** If “representation” is an indispensable, theoretically precise scientific concept in neuroscience and psychology, trained practitioners should apply it consistently across diagnostic cases.',
+            '**P2 (`Empirical Elicitation Finding`):** Across experimental vignettes probing brain-world coupling, neuroscientists and psychologists display high uncertainty, fail to separate representational from bare causal systems cleanly, and frequently endorse **non-representational descriptions (`“responds to”`)** instead.',
+            '**P3 (`Conceptual Indeterminacy`):** Unlike mature technical terms (`e.g., action potential`), “representation” inherits conflicting philosophical, computational, and folk baggage.',
+          ],
+          bridgeRule:
+            'A scientific term exhibiting rampant diagnostic instability among domain experts while being readily replaceable by causal/dynamical vocabulary fails basic scientific clarity standards.',
+          conclusion:
+            'Cognitive and brain sciences must either **reform (`explicitly stipulatively re-engineer`)** or **eliminate** the current concept of representation.',
+          classicObjection:
+            '**Andrew Richmond (`2023 Commentary; 2025 Synthese`)** and **William Ramsey (`2021`)** object that surveys of *untrained philosophical intuitions* on artificial vignettes do not capture how neuroscientists actually use mathematical representational models inside real labs.',
+          counterReply:
+            '**Favela & Machery (`2025`)** respond that even inside actual lab papers, inconsistent definitions (`mere correlation vs. teleological decoding`) breed cross-talk and pseudo-debates—making explicit conceptual reform (`or replacement by dynamical/mechanistic terms`) unavoidable.',
+        },
+        {
+          id: 'u3_a2',
+          title: 'Richmond’s Pragmatic Turn (`From Metaphysics of Representation to Model-Based Utility`)',
+          proponent: 'Andrew Richmond (2025)',
+          sourceWork: '"What is a Theory of Neural Representation For?" Synthese 205 (2025)',
+          premises: [
+            '**P1 (`Impasse of Metaphysics-First Semantics`):** Decades of searching for necessary-and-sufficient naturalistic conditions (`causal covariation, asymmetric dependence, strict historical etiology`) fail to capture diverse neuroscientific uses cleanly.',
+            '**P2 (`Actual Scientific Practice`):** Neuroscientists ascribe representation (`e.g., grid cells representing 2D coordinates`) to **impose the structure of an intelligible domain (`geometry, value, syntax`) onto complex neural activity as a model of its causal structure**.',
+            '**P3 (`Explanatory Sufficiency Without Essence`):** Whether a representational model succeeds depends on its **predictive, unifying, and interventionist grasp** of neural causal dynamics—not on an underlying metaphysical “content-glue.”',
+          ],
+          bridgeRule:
+            'If representational notions perform their core scientific job through **domain-mapping causal modeling**, philosophical theories should evaluate **explanatory utility (`what representation is FOR`)** rather than intrinsic semantic essences.',
+          conclusion:
+            '**Pragmatic, model-based deflationism** vindicates representational neuroscience while dissolving traditional eliminativist and metaphysical stalemates.',
+          classicObjection:
+            '**Representation Realists (`Shea 2018`, `Ramsey 2021`)** worry that reducing representation to a scientist’s “domain-projection tool” collapses into **observer-relative instrumentalism** (`denying that brains genuinely possess internal representations independently of neuroscientists`).',
+          counterReply:
+            '**Richmond (`2025`)** rejoins that models succeed *only* because the brain’s real physical causal structure supports the projected mapping—anchoring pragmatic explanation in objective neural organization without needing speculative metaphysics.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Correlation–Causal Role–Teleology Triad',
+          tradition: 'Computational & Systems Neuroscience (Baker, Lansdell & Kording 2022)',
+          literalMeaning: 'Three joint conditions validating neural representation claims',
+          technicalMeaning:
+            'A neural state genuinely represents `S` only when it *(1)* **correlates** with `S`, *(2)* exerts downstream **causal efficacy** on behavior/circuits, and *(3)* serves a **teleological goal / objective function**.',
+          contrastTerm: 'Bare Decoding / Epiphenomenal Correlation',
+          sourceAnchor: 'Baker, Lansdell & Kording (2022), TiCS 26(11): 942–958',
+        },
+        {
+          term: 'Standing-in-For (Internal Model Surrogate)',
+          tradition: 'Philosophy of Neuroscience (Cao & Warren 2023)',
+          literalMeaning: 'Acting as an internal substitute for an absent/distal target',
+          technicalMeaning:
+            'The functional **job description** separating true representations from causal relays: neural states serve inside **decouplable internal models** as manipulable surrogates guiding counterfactual planning and error correction.',
+          contrastTerm: 'Pure Causal Transducer / Receptor Relay',
+          sourceAnchor: 'Cao & Warren (2023), Philosophical Psychology 38(2): 379–396',
+        },
+        {
+          term: 'Representational Eliminativism vs. Reform',
+          tradition: 'Experimental Philosophy of Science (Favela & Machery 2023/2025)',
+          literalMeaning: 'Dropping or strictly re-engineering a vague scientific term',
+          technicalMeaning:
+            'Position holding that empirical conceptual-elicitation studies expose “representation” as scientifically indeterminate—warranting either **elimination** (`using pure causal/dynamical terms`) or **explicit conceptual engineering**.',
+          contrastTerm: 'Pragmatic Deflationism / Representation Realism',
+          sourceAnchor: 'Favela & Machery (2023), Front. Psychol.; (2025), Mind & Language',
+        },
+        {
+          term: 'Domain-Projection Modeling (Pragmatic Neural Representation)',
+          tradition: 'Philosophy of Cognitive Science (Andrew Richmond 2025)',
+          literalMeaning: 'Mapping one domain’s structure onto neural dynamics as a model',
+          technicalMeaning:
+            'Deflationary pragmatic view treating representational attribution as projecting an external domain’s mathematical/relational structure (`e.g., Euclidean space`) onto neural activity to make its causal structure scientifically intelligible.',
+          contrastTerm: 'Metaphysics-First Naturalized Semantics',
+          sourceAnchor: 'Richmond (2025), Synthese 205: 14',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 4: VEHICLE, FORMAT, AND CONTENT
+    // =========================================================================
+    {
+      unitNumber: 4,
+      unitTitle: 'Vehicle, Format, and Content',
+      whatThisUnitCovers:
+        'Integrates **Tolman’s (1948) cognitive maps**, **Cummins’s (1996, Chs. 1–2) target-content theory**, **Egan’s (2025, Chs. 1 & 3) deflationary mental representation**, and **Sun et al.’s (2025 *Nature*) hippocampal orthogonalized state machine**.',
+      concepts: [
+        {
+          id: 'u4_c1',
+          name: 'Cognitive Maps, Latent Learning & Purposive Shortcuts (Tolman 1948)',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In *"Cognitive Maps in Rats and Men"* (`1948`), **Edward C. Tolman** overturned strict stimulus-response (`S–R`) behaviorism by proving animals construct **internal spatial representations (`Cognitive Maps`)** encoding environmental geometry and routes independently of immediate reward reinforcement.',
+          layer2_whyItMattersAndAnalogy:
+            'Suppose rats wander freely through a complex maze for 10 days with **zero food reward** (`seemingly learning nothing!`). On Day 11, food is placed in the goal box—and within two trials those “unreinforced” rats sprint straight to the goal just as fast as rats rewarded every single day! Even more dramatically, when a familiar straight tunnel is blocked in Tolman’s famous **Sunburst Maze**, rats skip neighboring alleys and immediately choose the novel angled path pointing directly toward the goal’s **compass location**! No rigid `“turn left at junction 2”` muscle habit can explain a never-before-taken geometric shortcut: the rat navigated via an internal **Cognitive Map**.',
+          layer3_deepMechanism:
+            'Reconstruct **Tolman’s (`1948`) three empirical pillars against Hullian `S–R` theory**:\n**(1) Latent Learning:** Animals encode environmental layout continuously during unrewarded exploration (`learning ≠ reinforcement`), manifesting that stored map instantaneously once motivation (`hunger + food discovery`) activates.\n**(2) Vicarious Trial and Error (`VTE`):** At maze choice-points, rats visibly hesitate and glance back and forth across options—behavioral evidence of consulting internal **expectancies / map alternatives** rather than firing automatic reflexes.\n**(3) Spatial Orientation & Sunburst Shortcuts:** Blocking a practiced path triggers immediate selection of a **novel geometric vector** pointing toward the goal (`spatial field map` rather than chained motor turns).\n**(4) Narrow vs. Comprehensive Strip-Maps:** Tolman warns that excessive stress, narrow drive, or over-training narrows cognition into rigid **strip-maps** (`tunnel-vision S–R`), whereas open exploration builds **comprehensive cognitive maps** permitting flexible transfer (`“in rats and men”`).',
+          layer4_dialecticalObjections:
+            '**Strict Hullian `S–R` Behaviorists** tried to rescue reinforcement by claiming exploratory curiosity itself acted as a subtle “drive reduction” reward (`secondary reinforcement`), while modern associative skeptics ask whether sequence-prediction models (`Rajkumar et al. 2024`) can mimic shortcuts without true 2D Euclidean geometry. **Tolman (`1948`)** showed even *if* curiosity motivates exploration, the **content** learned (`spatial vectors enabling unpracticed shortcuts`) cannot be reduced to conditioned motor turns!',
+          layer5_expertFrontierAndTrap:
+            '**#1 Purposive Behaviorism Trap (`Tolman 1948`):** Tolman called himself a **“Purposive Behaviorist”**—do NOT mistake that label for anti-representational Skinnerian behaviorism! Tolman introduced **“Cognitive Maps”** precisely as **intervening cognitive variables** (`expectancies and spatial relations`) inside the organism, paving the road directly to the 1950s Cognitive Revolution (`Unit 2`) and modern hippocampal neuroscience (`Sun et al. 2025`).',
+          primarySource: 'Tolman (1948), Psychological Review 55(4): 189–208',
+          recallAnchor: '**Tolman (`1948`)**: **Latent Learning** + **Vicarious Trial & Error** + **Sunburst Maze Shortcuts** → **Comprehensive Cognitive Maps** defeat `S–R` strip-maps.',
+        },
+        {
+          id: 'u4_c2',
+          name: 'Vehicle, Format, Content & Cummins’s Representations, Targets, and Attitudes (Cummins 1996)',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'Rigorous cognitive science distinguishes **Vehicle** (*what physical medium carries the state — ink marks, neural spike trains*), **Format** (*how information is structured — iconic map vs. discrete sentence*), **Content** (*what abstract truth-condition or structure the representation encodes*), and **Target** (*the specific worldly object/event the system aims at*). In *Representations, Targets, and Attitudes* (`1996, Chs. 1–2`), **Robert Cummins** separates **Content** from **Target** (`The Picture-Theory Distinction`) to solve misrepresentation cleanly!',
+          layer2_whyItMattersAndAnalogy:
+            'Think of a printed tourist map of **Paris** mistakenly handed to a traveler landing in **Delhi**. Does the map’s ink suddenly change its **content** to depict Delhi’s streets? Obviously NOT! The map’s **Representational Content** remains *Paris’s street layout* (`fixed by its internal structural isomorphism to Paris`), while its **Target** (`what the traveler is currently trying to navigate`) is *Delhi*! **Misrepresentation (`error`)** happens precisely when **Content (`Paris`) ≠ Target (`Delhi`)**! **Robert Cummins (`1996, Chs. 1–2`)** shows why Fodor’s (`1990`) Disjunction Problem collapses once you stop conflating **intrinsic structural Content** with **contextual worldly Target**.',
+          layer3_deepMechanism:
+            'Master the **four-way taxonomy (`Vehicle / Format / Content / Target`)** via **Cummins (`1996, Chs. 1–2`)** and **Coelho Mollo & Vernazzani (`2024`)**:\n**(1) Vehicle vs. Content (`Medium vs. Message`):** Same content (`“7”`) can sit in distinct physical **vehicles** (`neuron firing rate` vs. `silicon voltage`); conversely, an identical vehicle (`“bank”`) can shift content.\n**(2) Format (`Iconic/Analog vs. Discursive/Symbolic`):** Format concerns **structural rules of composition and readout** (`Coelho Mollo & Vernazzani 2024`): e.g., **maps** preserve spatial adjacency continuously (`parts of map represent parts of space`), whereas **Mentalese sentences** use arbitrary discrete predicate-argument syntax.\n**(3) Cummins’s (`1996`) Content vs. Target Split (`Chs. 1–2`):**\n  - *Representational Content (`Intrinsic / Structural`):* What a representation portrays independently of current use (`e.g., an accurate structural isomorphism to a square, or a map of Paris`).\n  - *Target (`Contextual / Intentional`):* The particular external object or situation to which a cognitive **attitude** applies that representation at a given moment.\n  - *Error Formula:* Representation `R` **misrepresents** target `T` iff `R`’s **Content** fails to match `T` (`e.g., applying a “fly-shaped” representation to a moving black BB-pellet target`)!',
+          layer4_dialecticalObjections:
+            '**Teleosemanticists (`Millikan, Neander`)** object that separating Content (`structural isomorphism`) from Target still faces the **Too-Many-Isomorphisms Problem**: any complex neural pattern is structurally isomorphic to infinitely many mathematical worlds unless **biological selection (`teleology`)** picks out *which* domain fixes genuine Content! **Cummins (`1996`)** responds that **intending/applying a Target** belongs to the cognitive system’s functional **Attitudes**, while **S-representation (`isomorphic mapping`)** anchors Content inside computational explanation.',
+          layer5_expertFrontierAndTrap:
+            '**#1 Vehicle–Content Confusion Trap (`Cummins 1996`):** Never confuse a **Format/Vehicle** property (`“neurons fire continuously at 40 Hz”`) with a **Content** property (`“the thought represents discrete integer 40”`)—nor assume an **analog neural vehicle** automatically guarantees an **analog format** without checking how downstream computational consumers read it (`Coelho Mollo & Vernazzani 2024`)!',
+          primarySource: 'Cummins (1996), Representations, Targets, and Attitudes, Chs. 1–2; Coelho Mollo & Vernazzani (2024)',
+          recallAnchor: '**Vehicle (`physical carrier`) + Format (`map vs. sentence rules`) + Content (`what R portrays`) ≠ Target (`what R is aimed at — Cummins 1996`)** → `Misrepresentation = Content ≠ Target`.',
+        },
+        {
+          id: 'u4_c3',
+          name: 'Deflating Mental Representation (Egan 2025) & Hippocampal Orthogonalized State Machines (Sun et al. 2025)',
+          tier: 'Expert',
+          layer1_whatIsIt:
+            'Unit 4 culminates in a riveting dialogue between cutting-edge philosophy and 2025 *Nature* neuroscience: **Frances Egan (`2025, Chs. 1 & 3`)** defends **Deflationary Mental Representation**—arguing computational cognitive science explains via **purely mathematical/functional content** (`what neural circuits compute`), while everyday world-involving meaning (`“edges, faces, goals”`) is a pragmatic **“Intentional Gloss”** rather than a naturalized metaphysical property; meanwhile **Sun, Winnubst, Natrajan et al. (`2025, Nature`)** reveal that learning in mouse hippocampus CA1 builds an **Orthogonalized State Machine** encoding hidden task states beyond bare physical geometry.',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine a silicon chip computing Fast Fourier Transforms (`FFT`) inside a submarine sonar system. Strictly speaking, the chip’s objective computational function is **purely mathematical (`transforming voltage waveforms via FFT equations`)**—whether those waves come from enemy propellers, whale songs, or lab simulations makes zero difference to the algorithm! **Frances Egan (`2025`, *Deflating Mental Representation*, Chs. 1 & 3)** argues neural circuits work the exact same way: neuroscience’s explanatory core is **Mathematical/Computational (`structure-preserving functions`)**, while attributing external world content (`“hippocampal cells represent corridor corners”`) is a scientist’s **Intentional Gloss** making the math humanly intelligible! Now look at **Weinan Sun et al. (`2025, Nature`)**: imaging thousands of CA1 hippocampal neurons across learning, they discover mice don’t just store a literal photo-map of identical maze walls—CA1 **decorrelates (`orthogonalizes`)** visually identical corridors belonging to distinct task phases into separate neural states forming a **State Machine (`like a Hidden Markov Model`)**!',
+          layer3_deepMechanism:
+            'Synthesize **Egan (`2025`)** with **Sun et al. (`2025`)**:\n**(1) Egan’s (`2025, Chs. 1 & 3`) Two-Level Deflationism:**\n  - *Rejection of Naturalized Realism:* Rejects Fodor/Millikan/Neander’s attempt to reduce distal intentional content (`“cow”, “edge”`) to objective causal/teleological brain properties (`she calls robust content-realism a dead-end`).\n  - *Rejection of Eliminativism/Fictionalism:* Unlike eliminativists, Egan keeps representational talk intact inside cognitive science.\n  - *Core Architectural Split:* *(a)* **Mathematical/Computational Content** (`domain-neutral formal functions computed by neural vehicles—objective and explanatory`), paired with *(b)* **Pragmatic Intentional Gloss** (`context-sensitive distal labels—“represents a left turn / predator”—supplied for heuristic intelligibility without requiring metaphysical naturalization`).\n**(2) Sun, Winnubst, Natrajan et al. (`2025, Nature`):**\n  - *Experimental Paradigm:* Longitudinal two-photon calcium imaging in hippocampal **CA1** while mice learn virtual-reality navigation tasks containing **perceptually identical corridors** leading to distinct reward rules (`hidden states`).\n  - *Core Discovery:* Initially, identical sensory cues evoke overlapping CA1 activity (`sensory/place similarity`). Through learning, CA1 undergoes progressive **decorrelation (`orthogonalization`)**, splitting visually identical positions into distinct **orthogonal neural trajectories** that track **latent task states**.\n  - *Computational Model:* Behavior and CA1 state transitions mirror an **Orthogonalized State Machine (`Hidden Markov / Latent State Machine`)** rather than static Euclidean snapshots or standard sequence transformers—bridging **Tolman’s (`1948`) Cognitive Maps** (`abstracted beyond raw S–R cues`) directly into modern neural circuit mechanics!',
+          layer4_dialecticalObjections:
+            '**Representational Realists (`Shea 2018`, `Ramsey 2021`)** press **Egan (`2025`)** hard: in **Sun et al. (`2025`)**, CA1 *literally learns* to orthogonalize states specifically to guide reward-seeking behavior in the world—if external target-tracking (`“corridor A vs. corridor B before reward”`) weren’t a real causal-teleological property of the circuit, why would evolution and learning sculpt orthogonalization at all? **Egan (`2025`)** replies cleanly: the causal work is done entirely by **intrinsic mathematical state-transition geometry (`orthogonal vectors`)**, while naming State 1 `“pre-reward left corridor”` remains a pragmatic **Intentional Gloss**!',
+          layer5_expertFrontierAndTrap:
+            '**#1 Place Cells vs. Orthogonalized State Machine Trap (`Sun et al. 2025`):** Do NOT reduce hippocampal CA1 in **Sun et al. (`2025`)** to simple **one-to-one spatial GPS place cells**! Their landmark *Nature* finding is that **learning decorrelates identical physical locations** into **latent hidden-state representations (`state machine`)**, proving hippocampal “cognitive maps” encode **abstract task-state topology** rather than passive sensory geometry.',
+          primarySource: 'Frances Egan (2025), Deflating Mental Representation, Chs. 1 & 3; Sun, Winnubst, Natrajan et al. (2025), Nature',
+          recallAnchor: '**Egan (`2025`)**: `Objective Mathematical Core + Pragmatic Intentional Gloss` (`between Realism & Eliminativism`). **Sun et al. (`2025`)**: `CA1 learning decorrelates identical cues into an Orthogonalized State Machine`.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u4_a1',
+          title: 'Tolman’s Latent Learning & Sunburst Shortcut Refutation of S–R Behaviorism',
+          proponent: 'Edward C. Tolman (1948)',
+          sourceWork: '"Cognitive Maps in Rats and Men," Psychological Review 55(4): 189–208 (1948)',
+          premises: [
+            '**P1 (`Latent Learning Without Reinforcement`):** Rats exploring an unrewarded maze acquire spatial knowledge (`manifested immediately upon subsequent food placement`) matching rats reinforced daily.',
+            '**P2 (`Zero-Trial Geometric Shortcuts — Sunburst Maze`):** When an accustomed direct route is blocked, rats immediately select a novel, previously unreinforced path oriented directly toward the goal’s spatial location.',
+            '**P3 (`Insufficiency of S–R Motor Chaining`):** Strict `Stimulus → Response` reinforcement predicts animals can execute only previously reinforced stimulus-muscle sequences (`strip-maps`), predicting failure on unpracticed detours.',
+          ],
+          bridgeRule:
+            'Immediate acquisition upon reward introduction (`P1`) and successful novel geometric detours (`P2`) require an internal **relational spatial representation** independent of prior motor-reinforcement chains.',
+          conclusion:
+            'Organisms navigate via internal **Cognitive Maps** (`intervening representational variables`), refuting strict `S–R` reinforcement behaviorism.',
+          classicObjection:
+            '**Hullian Reinforcement Theorists** objected that mild exploratory drive-reduction (`novelty relief`) silently reinforced latent turns during pre-training (`preserving S–R theory`).',
+          counterReply:
+            '**Tolman (`1948`)** showed even granting exploratory motivation, random wandering never reinforces the **specific unvisited Sunburst shortcut angle**, proving the stored knowledge is **allocentric spatial geometry**, not chained muscle turns.',
+        },
+        {
+          id: 'u4_a2',
+          title: 'Egan’s Deflationary Case (`Mathematical Content vs. Intentional Gloss`)',
+          proponent: 'Frances Egan (2025)',
+          sourceWork: 'Deflating Mental Representation (2025, MIT Press), Chs. 1 & 3',
+          premises: [
+            '**P1 (`Domain-General Mathematical Core`):** Computational cognitive neuroscience specifies neural mechanisms as **mathematical/computational functions** (`e.g., differentiation, vector orthogonalization, Bayesian updating`) whose causal operation is invariant across external environments.',
+            '**P2 (`Failure of Naturalized Distal Content`):** All attempts (`causal, teleological, asymmetric-dependence`) to locate fixed, environment-involving truth-conditions (`“represents wolf vs. wolf-or-dog”`) inside intrinsic neural physics encounter pervasive indeterminacy (`Swampman, disjunctions, Twin-Earth`).',
+            '**P3 (`Pragmatic Intentional Gloss`):** Assigning distal worldly content (`“represents predator”`) functions as an explanatory **gloss** bridging formal mathematical models with everyday ecological task descriptions.',
+          ],
+          bridgeRule:
+            'Because objective computational explanation runs cleanly on **mathematical structure (`P1`)** while distal semantic content performs a pragmatic communicative role (`P3`) without surviving metaphysical reduction (`P2`), **Deflationism** preserves cognitive science without Realism’s debts.',
+          conclusion:
+            'Mental representation should be **deflated** (`Objective Mathematical Content + Pragmatic Intentional Gloss`), steering cleanly between **Robust Realism** and **Eliminativism**.',
+          classicObjection:
+            '**Robust Naturalists (`Neander 2017`, `Shea 2018`)** object that treating distal content as a mere pragmatic gloss undermines genuine **misrepresentation (`biological error`)**, since pure mathematics never makes “mistakes” about the world.',
+          counterReply:
+            '**Egan (`2025`)** replies that behavioral/task failure is fully explained by mismatch between the neural circuit’s **computed mathematical function** and **ecological task demands (`pragmatically glossed as error`)**, without needing metaphysical intentionality inside synapses.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Cognitive Map (Comprehensive vs. Strip-Map)',
+          tradition: 'Purposive Behaviorism / Cognitive Science (Tolman 1948)',
+          literalMeaning: 'Internal field-like spatial representation of the environment',
+          technicalMeaning:
+            'A flexible, allocentric mental representation encoding **spatial relations and expectancies** (`supporting latent learning and novel shortcuts`), contrasted with narrow, rigid `S–R` **strip-maps**.',
+          contrastTerm: 'Stimulus–Response Motor Habit Chain',
+          sourceAnchor: 'Tolman (1948), Psychological Review 55(4): 189–208',
+        },
+        {
+          term: 'Content vs. Target (S-Representation)',
+          tradition: 'Philosophy of Cognitive Science (Robert Cummins 1996)',
+          literalMeaning: 'What a symbol structurally portrays vs. what it is applied to',
+          technicalMeaning:
+            '**Content** is fixed by a representation’s internal structure/isomorphism (`e.g., Paris layout`), while **Target** is the external situation an attitude applies it to (`e.g., Delhi`); **error** occurs whenever `Content ≠ Target`.',
+          contrastTerm: 'Causal-Covariational Collapse (Disjunction Problem)',
+          sourceAnchor: 'Cummins (1996), Representations, Targets, and Attitudes, Chs. 1–2',
+        },
+        {
+          term: 'Intentional Gloss (Deflationary Mental Representation)',
+          tradition: 'Deflationary Philosophy of Mind (Frances Egan 2025)',
+          literalMeaning: 'Pragmatic interpretive label over formal computational math',
+          technicalMeaning:
+            'Egan’s thesis that distal, world-involving semantic labels (`“represents a face / edge”`) are **pragmatically motivated explanatory glosses** attached for intelligibility atop an objective **mathematical-computational core**.',
+          contrastTerm: 'Robust Representational Realism / Teleosemantics',
+          sourceAnchor: 'Egan (2025), Deflating Mental Representation, Chs. 1 & 3',
+        },
+        {
+          term: 'Orthogonalized State Machine',
+          tradition: 'Hippocampal Systems Neuroscience (Sun et al. 2025)',
+          literalMeaning: 'Decorrelated neural state space tracking hidden task transitions',
+          technicalMeaning:
+            'Computational organization in hippocampal **CA1** where learning progressively **orthogonalizes** neural activity for perceptually similar locations across distinct task contexts, implementing a latent **state machine (`HMM-like`)**.',
+          contrastTerm: 'Purely Sensory Place-Cell / Static Metric Map',
+          sourceAnchor: 'Sun, Winnubst, Natrajan et al. (2025), Nature',
+        },
+      ],
+    },
+  ],
+  assessments: {
+    mcqs: [
+      // UNIT 1 MCQs (correctIndex: 0, 1, 2, 3, 0)
+      {
+        id: 'u1_m1',
+        unitNumber: 1,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Hempel & Oppenheim (1948) DN Model vs. Woodward (2003) Interventionism',
+        sourceAnchor: 'Hempel & Oppenheim (1948); Woodward (2003, Ch. 1)',
+        stem: 'Why does the classic **flagpole and shadow** scenario refute **Hempel & Oppenheim’s (`1948`) Deductive-Nomological (`DN`) model** as a *sufficient* account of scientific explanation?',
+        options: [
+          'Because sound deductive entailment from laws is symmetric—permitting derivation of flagpole height from shadow length—whereas genuine causal explanation is asymmetric and tracks ideal interventions.',
+          'Because Hempel & Oppenheim’s DN model allows only inductive probabilistic premises rather than universal deductive laws.',
+          'Because light propagation cannot be expressed mathematically in geometric optics without statistical factor analysis.',
+          'Because DN explanations explicitly prohibit invoking initial boundary conditions alongside general laws.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Option A accurately states **Woodward’s (`2003`)** asymmetry diagnosis: logical deduction under covering laws runs equally from flagpole height → shadow and shadow → flagpole height, whereas intervening on flagpole height alters the shadow (never vice versa).',
+        teachingTakeaway:
+          'Logical deducibility is **symmetric**; causal explanation under **Interventionism** is **asymmetric** (`manipulable counterfactual dependence`).',
+        distractorAnalysis: {
+          1: {
+            trapName: 'DN vs. IS Model Inversion',
+            whyTempting: 'Hempel also formulated the Inductive-Statistical (`IS`) model in later papers.',
+            refutation: 'The `1948` **DN** model explicitly requires **universal covering laws** and strict deductive entailment (`IS` came separately for statistical laws).',
+          },
+          2: {
+            trapName: 'Gould Factor-Analysis Import',
+            whyTempting: 'Pulls statistical vocabulary from Gould’s (`1996`) critique into classical physics.',
+            refutation: 'Geometric optics in the flagpole example uses deterministic trigonometric laws, not psychometric factor analysis.',
+          },
+          3: {
+            trapName: 'Explanans Structure Error',
+            whyTempting: 'Confuses empirical laws with boundary/initial conditions.',
+            refutation: 'Hempel & Oppenheim (`1948`) explicitly define the *Explanans* as **both** general laws (`L₁…Lₙ`) **and** antecedent initial conditions (`C₁…Cₖ`).',
+          },
+        },
+      },
+      {
+        id: 'u1_m2',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Craik’s Internal Models & Gould’s Reification Critique',
+        sourceAnchor: 'Craik (1943); Gould (1996, Intro)',
+        stem: 'In *The Nature of Explanation* (`1943`), **Kenneth Craik** proposes that organismic thought predicts external reality via a **three-stage small-scale internal model**. Which sequence accurately captures Craik’s three stages?',
+        options: [
+          'Operational ruler measurement → Statistical factor extraction → Linear ranking of mental traits.',
+          'Translation of external processes into internal neural symbols → Derivation of consequences by parallel causal neural processes → Re-translation of symbol outcomes into external action.',
+          'Stimulus reflex activation → Eliminative reduction of intentionality → Subtractive lesion localization.',
+          'Hippocampal CA1 orthogonalization → Pragmatic intentional gloss → Purely behavioral reinforcement.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Option B reproduces **Craik’s (`1943`)** classic three-step cognitive modeling cycle: *(1)* translation into neural symbol-equivalents, *(2)* causal derivation/simulation inside the brain, and *(3)* re-translation back into adaptive action.',
+        teachingTakeaway:
+          '**Craik (`1943`)** anticipated cognitive science’s internal-model paradigm (`bridging Unit 1 explanation directly to Unit 3 internal models`).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Bridgman–Gould Hybrid Trap',
+            whyTempting: 'Combines two genuine Unit 1 themes (`operationalism` and `reification/ranking`).',
+            refutation: 'Those belong to **Bridgman (`1927`)** and **Gould (`1996`)**, not Craik’s (`1943`) small-scale model architecture.',
+          },
+          2: {
+            trapName: 'Cross-Unit Terminology Mix',
+            whyTempting: 'Sounds neuroscientifically technical by blending Unit 2 (`Coltheart`) and Unit 3 (`eliminativism`).',
+            refutation: 'Craik pioneered constructive internal simulation *against* bare stimulus-reflex theories, predating Coltheart (`2001`).',
+          },
+          3: {
+            trapName: 'Unit 4 Anachronism',
+            whyTempting: 'Uses genuine contemporary course vocabulary (`Sun et al. 2025`, `Egan 2025`).',
+            refutation: 'Those 2025 constructs belong to Unit 4 (`hippocampal state machines` and `deflationism`), not Craik (`1943`).',
+          },
+        },
+      },
+      {
+        id: 'u1_m3',
+        unitNumber: 1,
+        tier: 'Advanced',
+        questionType: 'Multi-Statement',
+        topic: 'Biological Explanation, Understanding & Demarcation (2025 Readings)',
+        sourceAnchor: 'Ross (2025); Levy (2025); Bárdos & Tuboly (2025); Gould (1996)',
+        stem: 'Consider the following statements regarding **contemporary (`2025`) debates on explanation, understanding, and demarcation** in Unit 1:\n**I.** **Lauren N. Ross (`2025`)** defends explanatory pluralism in biology, distinguishing **causal mechanisms**, **pathways/cascades**, and **non-causal/constraint models**.\n**II.** **Arnon Levy (`2025`)** demonstrates that scientific **understanding** often benefits from **deliberate model idealizations** that strip away micro-detail to highlight core structural dependencies.\n**III.** **Bárdos & Tuboly (`2025`)** prove that a single strict criterion (`Popperian falsification`) cleanly resolves the science/pseudoscience **demarcation problem** without cluster diagnostics.\n**IV.** **Gould (`1996`)** warns that treating statistical factor scores (`Spearman’s g`) as physical brain entities commits the fallacy of **reification**.\n\nWhich combination is **correct**?',
+        options: [
+          'I and III only',
+          'II, III, and IV only',
+          'I, II, and IV only',
+          'I, II, III, and IV',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Statements **I**, **II**, and **IV** accurately represent **Ross (`2025`)**, **Levy (`2025`)**, and **Gould (`1996`)**. Statement **III** is false because **Bárdos & Tuboly (`2025`)** reject single-criterion demarcation (`noting Laudan’s critique of naive falsificationism`) in favor of **multi-criteria cluster approaches**.',
+        teachingTakeaway:
+          'Modern philosophy of science (`Ross`, `Levy`, `Bárdos & Tuboly`) replaces single-rule dogmas (`covering-law only`, `mechanism only`, `falsification only`) with **principled pluralism**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Naive Popperian Demarcation Trap',
+            whyTempting: 'Falsificationism is the most famous textbook demarcation slogan.',
+            refutation: '**Bárdos & Tuboly (`2025`, Intro & Ch. 6)** explicitly critique single necessary-and-sufficient rules like naive Popperian falsificationism.',
+          },
+          1: {
+            trapName: 'Partial Recognition Error',
+            whyTempting: 'Accepts Levy and Gould while misreading Ross or Bárdos & Tuboly.',
+            refutation: 'Fails to exclude III (`single-criterion demarcation`) and wrongly drops I (`Ross’s biological pluralism`).',
+          },
+          3: {
+            trapName: 'All-True Default Bias',
+            whyTempting: 'Each author name is genuinely on the Unit 1 syllabus.',
+            refutation: 'Statement III reverses **Bárdos & Tuboly’s (`2025`)** core thesis against simplistic single-rule demarcation.',
+          },
+        },
+      },
+      {
+        id: 'u1_m4',
+        unitNumber: 1,
+        tier: 'Expert',
+        questionType: 'Assertion-Reason',
+        topic: 'Pragmatic Computational Explanation (Richmond 2025)',
+        sourceAnchor: 'Andrew Richmond (2025), Mind & Language 40(1): 2–20',
+        stem: '**Assertion `[A]`:** According to **Andrew Richmond (`2025`, *“How Computation Explains”*)**, neuroscientists do **not** need an antecedent metaphysical theory of what makes a physical system “really compute” before giving valid computational explanations of the brain.\n**Reason `[R]`:** Computational explanations succeed practically because formal algorithmic models provide **perspicuous, tractable frameworks** that organize and illuminate real causal structures inside complex neural systems.',
+        options: [
+          '`[A]` is true, but `[R]` is false.',
+          '`[A]` is false, but `[R]` is true.',
+          'Both `[A]` and `[R]` are true, and `[R]` is NOT the correct explanation of `[A]`.',
+          'Both `[A]` and `[R]` are true, and `[R]` IS the correct explanation of `[A]`.',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Both `[A]` and `[R]` are true and `[R]` directly explains `[A]`: **Richmond (`2025`)** rejects the *Metaphysics-First* prerequisite precisely because computation explains through the **pragmatic modeling work** formal algorithms do in capturing tractable neural causal dependencies.',
+        teachingTakeaway:
+          '**Richmond (`2025`)** pivots computational philosophy of mind from **“What is physical computation metaphysically?”** to **“How do computational models practically generate scientific intelligibility?”**',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Anti-Pragmatic Denial',
+            whyTempting: 'Traditional Piccinini/Chalmers accounts treat implementation metaphysics as essential.',
+            refutation: 'That reflects the rival view Richmond explicitly critiques; `[R]` states Richmond’s own positive thesis accurately.',
+          },
+          1: {
+            trapName: 'Metaphysics-First Assumption',
+            whyTempting: 'Assumes you must define computation ontologically before explaining anything.',
+            refutation: 'Rejecting that metaphysics-first assumption is the central thesis of *“How Computation Explains”* (`2025`).',
+          },
+          2: {
+            trapName: 'Explanatory Link Blindness',
+            whyTempting: 'Recognizes both claims separately without seeing their logical dependency.',
+            refutation: '`[R]` states the exact functional/pragmatic mechanism explaining *why* `[A]` dispenses with foundational computational metaphysics.',
+          },
+        },
+      },
+      {
+        id: 'u1_m5',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        questionType: 'Formal-Logic',
+        topic: 'Deductive-Nomological Structure vs. Irrelevance Counterexamples',
+        sourceAnchor: 'Hempel & Oppenheim (1948); Kitcher (1985); Woodward (2003)',
+        stem: 'Examine the formal derivation below:\n1. `(∀x)((Male(x) ∧ TakesBirthControlPills(x)) → ¬Pregnant(x))` *(universal true regularity)*\n2. `Male(John) ∧ TakesBirthControlPills(John)` *(initial condition)*\n⊢ `¬Pregnant(John)` *(explanandum)*\n\nWhat classic philosophical defect of the **DN Covering-Law model** does this valid derivation expose?',
+        options: [
+          'The Problem of Explanatory Irrelevance (`valid lawlike deduction fails to identify the causally relevant factor — biological sex rather than pills`).',
+          'The Failure of Operational Measurement (`Bridgman 1927`), because pregnancy cannot be measured operationally.',
+          'The Illusion of Explanatory Depth (`Keil 2006`), because laypeople overestimate how well they understand mechanics.',
+          'The Problem of Mathematical Idealization (`Levy 2025`), because universal quantifiers distort biological exceptions.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Option A identifies Wesley Salmon’s famous **“John Jones taking birth control pills”** counterexample against **Hempel & Oppenheim’s (`1948`) DN model**: the argument is sound and lawlike, yet taking pills is **causally irrelevant** (`intervening to stop the pills leaves John non-pregnant`).',
+        teachingTakeaway:
+          'Soundness + universal lawfulness cannot filter out **causally irrelevant premises**—motivating **Woodward’s (`2003`) counterfactual intervention test**.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Operationalist Red Herring',
+            whyTempting: 'Bridgman (`1927`) appears in Unit 1 alongside Hempel.',
+            refutation: 'Pregnancy and pill-taking are entirely observable; the defect is **explanatory irrelevance**, not unobservability.',
+          },
+          2: {
+            trapName: 'Psychological Illusion Confusion',
+            whyTempting: 'Keil (`2006`) studies explanatory errors in cognitive psychology.',
+            refutation: 'Keil’s Illusion of Explanatory Depth concerns overconfidence about mechanical knowledge, not logical validity failing causal relevance.',
+          },
+          3: {
+            trapName: 'Idealization Misdiagnosis',
+            whyTempting: 'Formal `∀x` statements look idealized.',
+            refutation: 'The counterexample does not fail through deliberate simplification; it fails because the cited cause (`pills`) fails **interventionist counterfactual sensitivity**.',
+          },
+        },
+      },
+
+      // UNIT 2 MCQs (correctIndex: 1, 2, 3, 0, 1)
+      {
+        id: 'u2_m1',
+        unitNumber: 2,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Coltheart’s Assumptions & Methods in Cognitive Neuropsychology',
+        sourceAnchor: 'Coltheart (2001), pp. 3–21',
+        stem: 'In **Max Coltheart’s (`2001`)** methodology of cognitive neuropsychology, why is a **Double Dissociation** vastly stronger evidence for separable cognitive modules than a **Single Dissociation**?',
+        options: [
+          'Because a single dissociation automatically violates the Uniformity assumption across healthy controls.',
+          'Because a single dissociation (`failing Task 1, passing Task 2`) could merely reflect Task 1 being harder (`a single-resource artifact`), whereas a double dissociation rules out pure task-difficulty scaling.',
+          'Because double dissociations prove the damaged brain creates brand-new compensatory modules (`violating Subtractivity`).',
+          'Because double dissociations eliminate the need to assume Anatomical Modularity in neurology.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Option B states **Coltheart’s (`2001`)** classic diagnostic logic: if Patient A fails Task 1 / passes Task 2, Task 1 might just demand more general attention; when Patient B displays the **reverse pattern** (`passes Task 1 / fails Task 2`), neither task is uniformly “harder,” evidencing distinct underlying subsystems.',
+        teachingTakeaway:
+          '**Single dissociation = ambiguous difficulty confound**; **Double dissociation = structural modularity signature** (`assuming Subtractivity`).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Uniformity Misapplication',
+            whyTempting: 'Uniformity is genuinely one of Coltheart’s four named assumptions.',
+            refutation: 'Uniformity means normal individuals share similar baseline architecture—single dissociations do not violate Uniformity.',
+          },
+          2: {
+            trapName: 'Subtractivity Reversal',
+            whyTempting: 'Mentions Coltheart’s Subtractivity assumption explicitly.',
+            refutation: 'Cognitive neuropsychology *relies on* **Subtractivity** (`lesions subtract, not invent, modules`); inventing brand-new modules would undermine lesion inference.',
+          },
+          3: {
+            trapName: 'Modularity Erasure',
+            whyTempting: 'Distinguishes functional from anatomical modularity.',
+            refutation: 'Double dissociations from focal brain damage specifically presuppose **functional modularity** (`and typically anatomical separability to be selectively lesionable`).',
+          },
+        },
+      },
+      {
+        id: 'u2_m2',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Fodor (1978) & Field (1978) on Propositional Attitudes and RTM',
+        sourceAnchor: 'Fodor (1978), The Monist; Field (1978), Erkenntnis',
+        stem: 'How do **Jerry Fodor (`1978`)** and **Hartry Field (`1978`)** jointly solve **intentional opacity** (`e.g., Oedipus believing “Jocasta is eligible” without believing “his mother is eligible”`) inside physicalist psychology?',
+        options: [
+          'By denying propositional attitudes exist and replacing them with Hebbian reflex arcs (`eliminativism`).',
+          'By asserting minds stand in direct unmediated causal contact with abstract Platonic propositions.',
+          'By analyzing belief as a functional relation to distinct internal symbolic vehicles (`Mentalese sentences S₁ ≠ S₂`) that co-refer in the world while playing different syntactic roles in thought.',
+          'By defining belief content purely as a statistical factor summary across verbal behavior.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Option C captures **Fodor & Field’s (`1978`)** tripartite **RTM** solution: two distinct internal Mentalese tokens (`JOCASTA` vs. `MY-MOTHER`) can refer to the identical external person while occupying distinct causal-computational roles inside the agent’s belief box.',
+        teachingTakeaway:
+          'Splitting **functional attitude** + **syntactic vehicle** + **referential semantics** handles **Fregean opacity** cleanly inside physical brains.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Eliminativist Confusion',
+            whyTempting: 'Hebb (`1958`) appears in Unit 2 alongside Fodor.',
+            refutation: 'Both **Fodor (`1978`)** and **Field (`1978`)** are staunch **Intentional Realists**, and even Hebb posits mediating central processes against bare reflex arcs.',
+          },
+          1: {
+            trapName: 'Platonist Attitude Trap',
+            whyTempting: 'Propositions are literally abstract truth-bearers in logic.',
+            refutation: 'Fodor (`1978`) explicitly rejects unmediated relations to abstract propositions because abstracta cannot enter causal-psychological laws or explain opacity.',
+          },
+          3: {
+            trapName: 'Behaviorist / Psychometric Hybrid',
+            whyTempting: 'Echoes Unit 1 operationalism and factor analysis.',
+            refutation: 'Fodor (`1978`) rejects behavioral reductionism precisely because identical dispositions fail to capture internal computational structure.',
+          },
+        },
+      },
+      {
+        id: 'u2_m3',
+        unitNumber: 2,
+        tier: 'Advanced',
+        questionType: 'Formal-Logic',
+        topic: 'Fodor (1990) Asymmetric Causal Dependence & the Disjunction Problem',
+        sourceAnchor: 'Fodor (1990), "Information and Representation"',
+        stem: 'Let `C` = cows, `H` = horses-on-foggy-nights, and `R` = mental symbol `COW`. Under **Fodor’s (`1990`) Asymmetric Causal Dependence** solution to the **Disjunction Problem**, which counterfactual pair ensures `R` means **`C`** (`and NOT C ∨ H`), making `H → R` a genuine **misrepresentation**?',
+        options: [
+          '`(C → R)` depends asymmetrically on `(H → R)`, AND breaking `(H → R)` destroys `(C → R)`.',
+          'Neither `(C → R)` nor `(H → R)` holds reliably unless evolutionary selection conferred a consumer proper function.',
+          '`R` carries symmetrical mutual information with both `C` and `H` (`so R means C ∨ H determinately`).',
+          'Breaking `(C → R)` breaks `(H → R)`, **whereas** breaking `(H → R)` leaves `(C → R)` intact.',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Option D states **Fodor’s (`1990`) Asymmetric Causal Dependence (`ACD`)** rule precisely: `H → R` (`foggy horses triggering COW`) is parasitic on `C → R` (`cows triggering COW`), so severing the primary cow link breaks the horse link, whereas severing the foggy-horse link leaves cows triggering `COW` intact.',
+        teachingTakeaway:
+          '**Asymmetric Dependence (`Fodor 1990`)**: error links (`H → R`) depend counterfactually on veridical links (`C → R`), **not** vice versa.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Dependency Direction Reversal',
+            whyTempting: 'Uses exact Fodorian counterfactual notation with inverted direction.',
+            refutation: 'If `COW` depended on foggy horses rather than cows, then `COW` would mean `HORSE`, not `COW`!',
+          },
+          1: {
+            trapName: 'Teleosemantic Import',
+            whyTempting: 'Teleosemantics (`Millikan/Neander`) really does solve the Disjunction Problem via biological proper functions.',
+            refutation: '**Fodor (`1990`)** explicitly avoids biological teleology, trying to solve the Disjunction Problem purely with synchronic nomic counterfactuals.',
+          },
+          2: {
+            trapName: 'Disjunctive Surrender',
+            whyTempting: 'Accurately describes what happens *before* Fodor’s fix.',
+            refutation: 'If `R` meant `C ∨ H` symmetrically, mistaking a horse for a cow would be *true*, failing to solve the Disjunction Problem.',
+          },
+        },
+      },
+      {
+        id: 'u2_m4',
+        unitNumber: 2,
+        tier: 'Expert',
+        questionType: 'Assertion-Reason',
+        topic: 'Stephen Stich (1992) Critique of Naturalized Representation',
+        sourceAnchor: 'Stich (1992), Mind 101(402): 243–261',
+        stem: '**Assertion `[A]`:** In *“What Is a Theory of Mental Representation?”* (`1992`), **Stephen Stich** expresses deep skepticism that existing naturalistic theories (`causal-covariational, teleological, or functional-role`) deliver a unified, scientifically determinate concept of mental content.\n**Reason `[R]`:** Competing semantic intuitions (`e.g., Twin-Earth externalism vs. Swampman vs. causal indeterminacy`) pull naturalistic criteria in incompatible directions without establishing an objective fact of the matter for psychological laws.',
+        options: [
+          'Both `[A]` and `[R]` are true, and `[R]` IS the correct explanation of `[A]`.',
+          'Both `[A]` and `[R]` are true, but `[R]` is NOT the correct explanation of `[A]`.',
+          '`[A]` is true, but `[R]` is false.',
+          '`[A]` is false, but `[R]` is true.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Option A is right: **Stich (`1992`)** audits naturalistic theories of content (`Fodor, Millikan, Dretske`) and concludes that conflicting intuition pumps (`Twin-Earth, Swampman, indeterminacy`) reveal there is no unique pre-theoretic semantic essence waiting to be naturalized.',
+        teachingTakeaway:
+          '**Stich (`1992`)** prepares the ground directly for Unit 3’s **Representational Retakes** (`Favela & Machery`, `Richmond`) by questioning naive semantic naturalization.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Disconnected Reasoning Trap',
+            whyTempting: 'Accepts both claims while overlooking their argumentative link.',
+            refutation: 'In Stich (`1992`), the clash among naturalistic intuition-pumps (`[R]`) is precisely his evidentiary basis for `[A]`.',
+          },
+          2: {
+            trapName: 'Intuition-Denial Error',
+            whyTempting: 'Assumes Stich ignores Twin-Earth or Swampman debates.',
+            refutation: 'Stich explicitly analyzes Twin-Earth and Swampman thought experiments to diagnose naturalistic indeterminacy.',
+          },
+          3: {
+            trapName: 'Optimistic Naturalist Projection',
+            whyTempting: 'Conflates Stich (`1992`) with Fodor (`1990`).',
+            refutation: 'Unlike Fodor (`1990`), Stich (`1992`) is skeptical of finding a clean, determinate naturalized theory of mental content.',
+          },
+        },
+      },
+      {
+        id: 'u2_m5',
+        unitNumber: 2,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Hebb (1958) & Miller (1969) on Mediating Processes and Communication',
+        sourceAnchor: 'Hebb (1958, Chs. 1–2); Miller (1969, Ch. 1)',
+        stem: 'How do **Donald Hebb (`1958`, *Textbook of Psychology*)** and **George Miller (`1969`, *The Psychology of Communication*)** jointly reshape psychological explanation away from classical `S–R` behaviorism?',
+        options: [
+          'By proving mental states are ghostly Cartesian substances completely independent of neural activity or communication channels.',
+          'By explaining behavior through **autonomous mediating neural processes (`Hebb`)** and **active information-coding / symbol-transmission capacities (`Miller`)** intervening between sensory input and motor output.',
+          'By banning all references to attention, expectancy, and memory capacity in scientific psychology.',
+          'By reducing human linguistic communication entirely to Pavlovian salivary conditioning.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Option B captures their foundational convergence: **Hebb (`1958`)** defines mind via **mediating central cortical processes** (`thought, expectancy, set`), while **Miller (`1969`)** frames cognition through **information processing, coding, and communication**.',
+        teachingTakeaway:
+          'Unit 2 begins by replacing flat `Stimulus → Response` mechanics with **mediating neural processes (`Hebb`)** and **information coding (`Miller`)**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Cartesian Dualism Trap',
+            whyTempting: 'Both theorists restore talk of “mind” and “mental life.”',
+            refutation: 'Hebb (`1958`) explicitly rejects immaterial dualism, identifying mind with organized neural activity (`cell assemblies`).',
+          },
+          2: {
+            trapName: 'Skinnerian Inversion',
+            whyTempting: 'Describes radical behaviorism accurately—for the wrong authors.',
+            refutation: 'Hebb and Miller were key architects of the **Cognitive Revolution** overturning behaviorist prohibitions.',
+          },
+          3: {
+            trapName: 'Pavlovian Reduction Trap',
+            whyTempting: 'Pavlovian conditioning was historically prominent in early 20th-century psychology.',
+            refutation: 'Miller (`1969`) explicitly argues human communication requires structured symbol-coding beyond simple conditioning.',
+          },
+        },
+      },
+
+      // UNIT 3 MCQs (correctIndex: 2, 3, 0, 1, 2)
+      {
+        id: 'u3_m1',
+        unitNumber: 3,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Three Aspects of Representation in Neuroscience (Baker, Lansdell & Kording 2022)',
+        sourceAnchor: 'Baker, Lansdell & Kording (2022), TiCS 26(11): 942–958',
+        stem: 'According to **Baker, Lansdell & Kording (`2022`)**, what **three aspects** must jointly hold for a neuroscientific claim about “neural representation” to avoid empty correlational ambiguity?',
+        options: [
+          'Operationalism, Subtractivity, and Uniformity.',
+          'Syntactic Constituency, Asymmetric Dependence, and Twin-Earth Externalism.',
+          '**Correlation** (`mutual information`), **Causal Role** (`downstream readout driving behavior`), and **Teleology** (`goal/objective function served`).',
+          'Latent Learning, Vicarious Trial & Error, and Factor Reification.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Option C lists the exact triad from **Baker, Lansdell & Kording (`2022`)**: **Correlation** (`encoding/decoding`), **Causal Role** (`downstream circuits use it`), and **Teleology** (`serving a biological or learned objective`).',
+        teachingTakeaway:
+          'Decoding correlation alone is **not** enough: true neural representation needs **Correlation + Causal Role + Teleology** (`echoing Poldrack 2021`).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Unit 1/2 Methodological Mix',
+            whyTempting: 'Combines Bridgman (`1927`) and Coltheart (`2001`).',
+            refutation: 'Those are operationalism and neuropsychological lesion assumptions, not Baker et al.’s (`2022`) three aspects.',
+          },
+          1: {
+            trapName: 'Classical Semantic Blend',
+            whyTempting: 'All three are genuine philosophical terms from Fodorian semantics.',
+            refutation: 'Baker et al. (`2022`) write from systems/computational neuroscience, focusing on Correlation, Causal Role, and Teleology.',
+          },
+          3: {
+            trapName: 'Unit 4 & Unit 1 Cross-Mix',
+            whyTempting: 'Includes Tolmanian (`1948`) and Gouldian (`1996`) vocabulary.',
+            refutation: 'Latent learning and VTE belong to Tolman (`1948`), not Baker, Lansdell & Kording (`2022`).',
+          },
+        },
+      },
+      {
+        id: 'u3_m2',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Poldrack (2021) & Cao & Warren (2023) on Internal Models and Decoding',
+        sourceAnchor: 'Poldrack (2021); Cao & Warren (2023)',
+        stem: 'Why do **Russell Poldrack (`2021`)** and **Cao & Warren (`2023`)** caution against calling *every* stimulus-correlated brain pattern (`e.g., high MVPA fMRI classifier accuracy` or `simple sensory receptor firing`) a genuine **mental representation**?',
+        options: [
+          'Because neuroimaging scanners cannot record physical blood-oxygen or spike signals reliably.',
+          'Because mental representations can exist only inside conscious introspective reports, never inside sub-personal neural circuits.',
+          'Because hippocampal place cells never fire during spatial navigation.',
+          'Because statistical correlation or bare causal transduction fails to show **downstream causal readout (`Poldrack`)** or a **“standing-in-for” surrogate role inside an internal model (`Cao & Warren`)**.',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Option D captures their shared critical insight: linear decoders exploit epiphenomenal correlations (`Poldrack 2021`), and simple transducers merely relay causal inputs (`Cao & Warren 2023`), whereas genuine representation requires **causal utilization / standing-in-for inside an internal model**.',
+        teachingTakeaway:
+          '**Classifier decodability ≠ neural use**; **bare receptor relay ≠ standing-in-for surrogate model**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Measurement Cynicism',
+            whyTempting: 'Poldrack discusses fMRI limits.',
+            refutation: 'Poldrack (`2021`) specifically analyzes *valid* decoding signals (`even clean ones`) to show why statistical decodability doesn’t prove functional neural representation.',
+          },
+          1: {
+            trapName: 'Cartesian Consciousness Trap',
+            whyTempting: 'Confuses sub-personal neural models with folk consciousness.',
+            refutation: 'Both Poldrack (`2021`) and Cao & Warren (`2023`) fully accept sub-personal neural representations when causal/surrogate criteria are met.',
+          },
+          2: {
+            trapName: 'Empirical Falsehood',
+            whyTempting: 'Hippocampus appears in Unit 4.',
+            refutation: 'Place cells famously fire during navigation; the debate is *how* to interpret their representational status.',
+          },
+        },
+      },
+      {
+        id: 'u3_m3',
+        unitNumber: 3,
+        tier: 'Advanced',
+        questionType: 'Multi-Statement',
+        topic: 'Favela & Machery (2023/2025) vs. Richmond (2025)',
+        sourceAnchor: 'Favela & Machery (2023, 2025); Richmond (2025)',
+        stem: 'Evaluate the following statements about **contemporary skepticism and deflationism in Unit 3**:\n**I.** **Favela & Machery (`2023, 2025`)** found via empirical elicitation studies that neuroscientists and psychologists exhibit significant uncertainty about “representation” and frequently prefer non-representational causal descriptions (`“responds to”`).\n**II.** Based on those surveys, **Favela & Machery** advocate **eliminating or radically reforming** the scientific concept of representation.\n**III.** **Andrew Richmond (`2025`, *Synthese*)** agrees completely with Favela & Machery that neuroscience must ban the word “representation” from all computational modeling.\n**IV.** **Richmond (`2025`)** instead proposes that neural representation talk works pragmatically by **imposing the structure of one domain onto neural dynamics as a causal model**.\n\nWhich option is **correct**?',
+        options: [
+          'I, II, and IV only',
+          'I and III only',
+          'II, III, and IV only',
+          'I, II, III, and IV',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Statements **I**, **II**, and **IV** are accurate. Statement **III** is false because **Richmond (`2025`)** defends *retaining* representational concepts via **pragmatic model-based deflationism**, arguing against both traditional heavy metaphysics and eliminativist bans!',
+        teachingTakeaway:
+          '**Favela & Machery (`2023/2025`)** push **Eliminativism / Reform**; **Richmond (`2025`)** defends **Pragmatic Retention (`Domain-Projection Modeling`)**.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Richmond-as-Eliminativist Misreading',
+            whyTempting: 'Both Richmond and Favela & Machery reject traditional metaphysical definitions of representation.',
+            refutation: 'Rejecting heavy metaphysics is **deflationism**, NOT **eliminativism**: Richmond (`2025`) actively defends why representational talk is explanatorily valuable.',
+          },
+          2: {
+            trapName: 'Self-Contradictory Pairing',
+            whyTempting: 'Includes IV while forgetting III contradicts IV.',
+            refutation: 'If Richmond (`2025`) defends representation as domain-projection modeling (`IV`), he cannot simultaneously advocate banning it (`III`).',
+          },
+          3: {
+            trapName: 'Over-Inclusive Agreement',
+            whyTempting: 'Assumes all 2023–2025 Unit 3 authors agree on eliminativism.',
+            refutation: 'Unit 3 stages a live debate *between* Favela & Machery’s eliminativist reform and Richmond’s pragmatic defense.',
+          },
+        },
+      },
+      {
+        id: 'u3_m4',
+        unitNumber: 3,
+        tier: 'Expert',
+        questionType: 'Assertion-Reason',
+        topic: 'Cao & Warren (2023) vs. Radical Enactivism on Standing-in-For',
+        sourceAnchor: 'Cao & Warren (2023), Philosophical Psychology 38(2)',
+        stem: '**Assertion `[A]`:** **Cao & Warren (`2023`)** argue that invoking **internal models** satisfactorily answers the **Job Description Challenge** for genuine mental/neural representation.\n**Reason `[R]`:** Unlike mere sensory transducers locked to present stimuli, internal models deploy neural states that **stand in for** external variables to support **offline prediction, error correction, and counterfactual planning**.',
+        options: [
+          'Both `[A]` and `[R]` are true, but `[R]` is NOT the correct explanation of `[A]`.',
+          'Both `[A]` and `[R]` are true, and `[R]` IS the correct explanation of `[A]`.',
+          '`[A]` is true, but `[R]` is false.',
+          '`[A]` is false, but `[R]` is true.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Option B is exact: `[R]` specifies the **decouplable surrogate role (`offline prediction and counterfactual simulation`)** that satisfies **Ramsey’s Job Description Challenge** (`[A]`), separating internal models from bare causal relays.',
+        teachingTakeaway:
+          'Genuine representation earns its explanatory keep whenever neural states function **decouplably as internal surrogates (`standing-in-for`)**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Linkage Oversight',
+            whyTempting: 'Accepts internal models while missing *why* they answer the Job Description Challenge.',
+            refutation: 'Ramsey’s Job Description Challenge explicitly demands showing *what representational job* goes beyond causal relaying—which `[R]` directly provides.',
+          },
+          2: {
+            trapName: 'Transducer Conflation',
+            whyTempting: 'Confuses simple sensory detectors with internal models.',
+            refutation: 'Cao & Warren (`2023`) explicitly distinguish decouplable internal models (`[R]`) from non-surrogate sensory triggers.',
+          },
+          3: {
+            trapName: 'Enactivist Projection',
+            whyTempting: 'Reflects Hutto & Myin’s rival anti-representational view.',
+            refutation: 'Cao & Warren (`2023`) defend internal-model representation rather than rejecting it.',
+          },
+        },
+      },
+      {
+        id: 'u3_m5',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        questionType: 'Conceptual',
+        topic: 'Neural Representation Without Metaphysics-First (Richmond 2025)',
+        sourceAnchor: 'Andrew Richmond (2025), Synthese 205: 14',
+        stem: 'When neuroscientists say **entorhinal grid cells “represent” 2D spatial coordinates**, how does **Andrew Richmond (`2025`)** interpret that claim?',
+        options: [
+          'As evidence that grid cells possess an irreducible Cartesian soul-link to Euclidean geometry.',
+          'As a fatal linguistic blunder proving neuroscience must abolish all spatial terminology immediately.',
+          'As a **pragmatic modeling strategy** that projects the mathematical structure of 2D space onto neural firing dynamics to make the brain’s causal organization intelligible.',
+          'As proof of Fodor’s (`1990`) Asymmetric Causal Dependence without any need for computational models.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Option C states **Richmond’s (`2025`)** signature formulation: neural representation functions as **imposing one domain’s structure (`spatial coordinates`) onto another (`neural firing`) as a causal model**, sidestepping metaphysical essence-hunting.',
+        teachingTakeaway:
+          '**Richmond (`2025`)**: `Representation = Domain-Structure Projection for Causal Modeling` (`answering “What is a theory of neural representation FOR?”`).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Substance Dualism Caricature',
+            whyTempting: 'Philosophers sometimes worry intentionality looks spooky.',
+            refutation: 'Richmond is a thoroughgoing naturalistic philosopher of neuroscience—not a Cartesian dualist.',
+          },
+          1: {
+            trapName: 'Favela–Machery Swap',
+            whyTempting: 'Eliminativism is discussed immediately alongside Richmond in Unit 3.',
+            refutation: 'Banning representational vocabulary reflects Favela & Machery’s extreme reformist pole, whereas Richmond defends pragmatic retention.',
+          },
+          3: {
+            trapName: 'Classical Fodorian Projection',
+            whyTempting: 'Fodor (`1990`) is covered in Unit 2.',
+            refutation: 'Richmond explicitly critiques metaphysics-first naturalized semantics (`like Asymmetric Causal Dependence`) as asking the wrong philosophical question.',
+          },
+        },
+      },
+
+      // UNIT 4 MCQs (correctIndex: 3, 0, 1, 2, 3)
+      {
+        id: 'u4_m1',
+        unitNumber: 4,
+        tier: 'Basic',
+        questionType: 'Primary-Text',
+        topic: 'Tolman (1948) Cognitive Maps in Rats and Men',
+        sourceAnchor: 'Tolman (1948), Psychological Review 55(4): 189–208',
+        stem: 'Which empirical phenomenon from **Edward C. Tolman’s (`1948`)** maze experiments *most decisively* falsified strict `S–R` reinforcement behaviorism by showing animals acquire spatial knowledge **without** immediate reward?',
+        options: [
+          'Classical Pavlovian eyelid conditioning under massed electrical shocks.',
+          'Random trial-and-error muscular twitching restricted to narrow strip-maps.',
+          'Permanent cortical lesioning eliminating all spatial locomotion.',
+          '**Latent learning** (`rapid error-free navigation once reward is later introduced`) paired with **novel Sunburst Maze shortcuts**.',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Option D identifies **Tolman’s (`1948`)** twin masterstrokes: unrewarded **latent learning** proves learning does not require reinforcement, and **Sunburst shortcuts** prove the stored knowledge is an **allocentric Cognitive Map** rather than chained motor turns.',
+        teachingTakeaway:
+          '**Latent learning + Sunburst shortcuts + VTE** = **Tolman’s (`1948`)** empirical proof of internal **Cognitive Maps**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Classical Conditioning Swap',
+            whyTempting: 'Pavlovian conditioning is real behavioral science.',
+            refutation: 'Pavlovian conditioning is an associative `S–S / S–R` paradigm, the exact rival framework Tolman challenged.',
+          },
+          1: {
+            trapName: 'Strip-Map Confusion',
+            whyTempting: '“Strip-maps” is genuine Tolman (`1948`) terminology!',
+            refutation: 'Tolman contrasted narrow, rigid **strip-maps** (`produced by extreme stress/overtraining`) *against* flexible **comprehensive cognitive maps**.',
+          },
+          2: {
+            trapName: 'Coltheart Lesion Import',
+            whyTempting: 'Lesion studies feature heavily in Unit 2 (`Coltheart`) and Lashley.',
+            refutation: 'Tolman’s (`1948`) landmark paper relies on behavioral maze designs (`latent learning, VTE, sunburst shortcuts`), not permanent lesion erasure.',
+          },
+        },
+      },
+      {
+        id: 'u4_m2',
+        unitNumber: 4,
+        tier: 'Intermediate',
+        questionType: 'Conceptual',
+        topic: 'Vehicle, Format, Content, and Cummins (1996) Target–Content Split',
+        sourceAnchor: 'Cummins (1996, Chs. 1–2); Coelho Mollo & Vernazzani (2024)',
+        stem: 'According to **Robert Cummins (`1996`, *Representations, Targets, and Attitudes*, Chs. 1–2)**, how should cognitive science analyze **misrepresentation** (`e.g., mistaking a plastic decoy for a real duck`) using the distinction between **Content** and **Target**?',
+        options: [
+          'The representation’s **Content** (`what its structure depicts — duck`) remains intact, while the organism’s cognitive attitude applies it to a mismatched external **Target** (`plastic decoy`): **error occurs whenever `Content ≠ Target`**.',
+          'The representation’s Content instantly changes into the disjunctive concept `DUCK ∨ DECOY`, making genuine error impossible.',
+          'Both Content and Target collapse identically into the physical neural Vehicle (`action potential frequency`).',
+          'Misrepresentation occurs only when the mental Vehicle itself dissolves physically.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Option A states **Cummins’s (`1996`)** crisp resolution of error: just as a map of Paris doesn’t alter its **Content** when misapplied to Delhi, misrepresentation arises when a representation’s fixed **Content** fails to match its intended external **Target**.',
+        teachingTakeaway:
+          '**Cummins (`1996`)**: `Content` (`intrinsic structural portrayal`) ≠ `Target` (`contextual object aimed at`); **Error = `Content ≠ Target`**.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Fodor Disjunction Collapse',
+            whyTempting: 'Accurately describes the *problem* facing pure causal semantics (`Fodor 1990`).',
+            refutation: 'Cummins (`1996`) explicitly invents the Content–Target split to *avoid* disjunctive collapse.',
+          },
+          2: {
+            trapName: 'Vehicle–Content Fallacy',
+            whyTempting: 'Vehicles carry content physically inside brains.',
+            refutation: 'Conflating physical **Vehicle** (`neurons/ink`) with semantic **Content** or worldly **Target** is the exact category error Unit 4 warns against.',
+          },
+          3: {
+            trapName: 'Physical Damage Confusion',
+            whyTempting: 'Links error to hardware breakdown.',
+            refutation: 'Healthy organisms routinely misrepresent targets (`illusions, decoys`) with completely intact neural vehicles.',
+          },
+        },
+      },
+      {
+        id: 'u4_m3',
+        unitNumber: 4,
+        tier: 'Expert',
+        questionType: 'Multi-Statement',
+        topic: 'Frances Egan (2025) Deflating Mental Representation',
+        sourceAnchor: 'Frances Egan (2025), Deflating Mental Representation, Chs. 1 & 3',
+        stem: 'Which statements accurately characterize **Frances Egan’s (`2025`) Deflationary Account of Mental Representation**?\n**I.** Cognitive neuroscience’s objective explanatory core specifies **mathematical/computational functions** computed over neural vehicles.\n**II.** Distal, world-involving semantic attributions (`“represents an edge / predator”`) serve as a **pragmatic “Intentional Gloss”** making formal models intelligible rather than naturalized metaphysical properties.\n**III.** **Egan (`2025`)** defends **Eliminative Materialism**, urging psychologists to purge all representational language from textbooks.\n**IV.** Deflationism stakes out a **middle ground** between **Robust Representational Realism** and **Anti-Realist Eliminativism/Fictionalism**.\n\nChoose the correct option:',
+        options: [
+          'I and III only',
+          'I, II, and IV only',
+          'II, III, and IV only',
+          'I, II, III, and IV',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Statements **I**, **II**, and **IV** capture **Egan (`2025`, Chs. 1 & 3)** accurately: she anchors computational explanation in objective **mathematical content**, treats distal meaning as a **pragmatic intentional gloss**, and charts a middle path between robust realism and eliminativism (`making III false`).',
+        teachingTakeaway:
+          '**Egan (`2025`)** = `Objective Mathematical-Computational Core` + `Pragmatic Intentional Gloss` (**neither Robust Realism nor Eliminativism**).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Eliminativist Mislabeling',
+            whyTempting: '“Deflating” sounds superficially like “eliminating.”',
+            refutation: '**Deflationism** preserves representational discourse as a useful explanatory gloss while dropping robust semantic reduction; **Eliminativism** abolishes it.',
+          },
+          2: {
+            trapName: 'Self-Contradictory Hybrid',
+            whyTempting: 'Retains II and IV while accidentally keeping III.',
+            refutation: 'Statement IV explicitly denies eliminativism, directly contradicting Statement III.',
+          },
+          3: {
+            trapName: 'Blanket Inclusion Bias',
+            whyTempting: 'All four statements use accurate course vocabulary.',
+            refutation: 'Statement III attributes Eliminative Materialism to Egan (`2025`), which she explicitly rejects.',
+          },
+        },
+      },
+      {
+        id: 'u4_m4',
+        unitNumber: 4,
+        tier: 'Advanced',
+        questionType: 'Primary-Text',
+        topic: 'Sun et al. (2025 Nature) Hippocampal Orthogonalized State Machine',
+        sourceAnchor: 'Sun, Winnubst, Natrajan et al. (2025), Nature',
+        stem: 'In **Sun, Winnubst, Natrajan et al.’s (`2025`, *Nature*)** longitudinal two-photon imaging study of mouse hippocampus **CA1**, what happens to neural representations when mice learn a VR navigation task containing **perceptually identical corridors** belonging to distinct task stages?',
+        options: [
+          'CA1 neurons permanently fuse identical-looking corridors into one undifferentiated sensory firing pattern (`preventing hidden-state separation`).',
+          'CA1 stops representing spatial trajectories altogether and switches exclusively to auditory tone frequencies.',
+          'Learning drives progressive **decorrelation (`orthogonalization`)** of initially similar activity, splitting visually identical locations into distinct states implementing an **Orthogonalized State Machine**.',
+          'CA1 encodes pure Euclidean pixel coordinates identical to a standard autoregressive image transformer without latent state transitions.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Option C states the central empirical breakthrough of **Sun et al. (`2025`)**: as mice learn task structure, CA1 progressively **orthogonalizes (`decorrelates`)** identical sensory segments across distinct hidden task contexts, functioning like an **Orthogonalized State Machine (`HMM-like`)**.',
+        teachingTakeaway:
+          '**Sun et al. (`2025`)** show hippocampal cognitive maps encode **orthogonalized latent task states**, transcending passive sensory geometry.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Pre-Learning Confusion',
+            whyTempting: 'Describes what happens *before* learning (`when sensory overlap dominates`).',
+            refutation: 'Sun et al. (`2025`) show learning *undoes* that overlap through progressive **decorrelation / orthogonalization**.',
+          },
+          1: {
+            trapName: 'Modality Fabrication',
+            whyTempting: 'Tests careful reading of the VR spatial task.',
+            refutation: 'The study tracks spatial VR navigation and hidden task-state sequences in CA1, not auditory switching.',
+          },
+          3: {
+            trapName: 'Deep Transformer Conflation',
+            whyTempting: 'Transformers are widely contrasted in 2024–2025 neuroscience papers.',
+            refutation: 'Sun et al. (`2025`) specifically contrast hippocampal **state-machine (`HMM-like`) orthogonalization** against standard deep sequence transformers and raw sensory maps.',
+          },
+        },
+      },
+      {
+        id: 'u4_m5',
+        unitNumber: 4,
+        tier: 'Expert',
+        questionType: 'Formal-Logic',
+        topic: 'Format–Vehicle–Content Independence (Cummins 1996; Coelho Mollo & Vernazzani 2024)',
+        sourceAnchor: 'Cummins (1996); Coelho Mollo & Vernazzani (2024)',
+        stem: 'Evaluate the following inference concerning **Vehicle, Format, and Content**:\n- *Premise 1:* Neural population `P` exhibits continuous, analog spike-rate firing (`Vehicle property`).\n- *Premise 2:* Therefore, `P` necessarily implements an iconic/analog **Format** (`rather than discrete symbolic states`) and cannot represent discrete numbers (`Content`).\n\nWhy is this inference **invalid**?',
+        options: [
+          'Because analog neural firing rates automatically prove **Frances Egan’s (`2025`)** claim that mathematical content cannot exist inside biological tissue.',
+          'Because **Tolman (`1948`)** proved all continuous neural firing rates encode only `S–R` strip-maps.',
+          'Because **Cummins (`1996`)** proved physical vehicles possess no causal role in cognitive explanation.',
+          'Because it commits the **Vehicle–Format–Content Fallacy**: continuous physical vehicles (`like voltages inside digital computers`) can realize **discrete computational formats** (`via thresholding/readout rules`) and encode **discrete or abstract contents**.',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Option D nails the classic **Vehicle–Format–Content** distinction: every digital computer runs on continuous physical voltages (`analog vehicle`) while implementing discrete binary **format** and abstract **content**—format depends on **computational readout/composition rules**, not bare physical continuity!',
+        teachingTakeaway:
+          '**Vehicle (`physical medium`) ≠ Format (`computational syntax/readout rules`) ≠ Content (`semantic value`)**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Egan Inversion',
+            whyTempting: 'Egan (`2025`) argues robustly about mathematical content.',
+            refutation: 'Egan (`2025`) holds physical brains *do* compute objective **mathematical functions** (`only distal intentionality is a gloss`).',
+          },
+          1: {
+            trapName: 'Tolman Anachronism',
+            whyTempting: 'Tolman (`1948`) invented the strip-map vs. cognitive-map distinction.',
+            refutation: 'Tolman (`1948`) conducted behavioral rat maze studies, not single-unit spike-rate vs. format metaphysics.',
+          },
+          2: {
+            trapName: 'Vehicle Erasure Trap',
+            whyTempting: 'Distinguishes vehicle from target/content.',
+            refutation: 'Cummins (`1996`) fully affirms physical vehicles mediate computation causally; his distinction separates *content* from *target*, not causal power from vehicles.',
+          },
+        },
+      },
+    ],
+
+    matchingColumns: [
+      {
+        id: 'u1_mc1',
+        unitNumber: 1,
+        tier: 'Basic',
+        title: 'Unit 1: Theories of Explanation, Understanding & Demarcation',
+        instruction: 'Match each **Unit 1 thinker or work** (`Column A`) to its **core philosophical or psychological contribution** (`Column B`).',
+        columnAHeader: 'Unit 1 Thinker / Work',
+        columnBHeader: 'Core Explanatory Thesis',
+        pairs: [
+          {
+            id: 'u1_mc1_p1',
+            left: 'Hempel & Oppenheim (1948)',
+            right: 'Deductive-Nomological (`DN`) model deriving an Explanandum from universal laws and initial conditions',
+            rationale: 'Classic logical-empiricist covering-law model later challenged by causal asymmetries (`flagpole/shadow`).',
+          },
+          {
+            id: 'u1_mc1_p2',
+            left: 'James Woodward (1979 / 2003)',
+            right: 'Interventionist causal explanation grounded in manipulable counterfactual dependencies (`w-questions`)',
+            rationale: 'Resolves DN asymmetries and causal irrelevance via ideal surgical interventions.',
+          },
+          {
+            id: 'u1_mc1_p3',
+            left: 'Kenneth Craik (1943)',
+            right: 'Organisms explain and predict by running small-scale neural models (`translate → derive → re-translate`)',
+            rationale: 'Foundational precursor to internal-model cognitive science (`Units 3 & 4`).',
+          },
+          {
+            id: 'u1_mc1_p4',
+            left: 'Stephen Jay Gould (1996)',
+            right: 'Critique of reification and linear ranking in psychometric measurement (`The Mismeasure of Man`)',
+            rationale: 'Exposes mistaking abstract rotated statistical factors (`g`) for physical cranial substances.',
+          },
+          {
+            id: 'u1_mc1_p5',
+            left: 'Andrew Richmond (2025) & Lauren Ross (2025)',
+            right: 'Pragmatic computational explanation without metaphysics-first (`Richmond`) & biological pathway/constraint pluralism (`Ross`)',
+            rationale: '2025 readings expanding explanation beyond physics-centered covering laws.',
+          },
+        ],
+      },
+      {
+        id: 'u2_mc1',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        title: 'Unit 2: Representation, Neuropsychology & Content Theories',
+        instruction: 'Match each **Unit 2 concept or theorist** (`Column A`) to its **exact explanatory role** (`Column B`).',
+        columnAHeader: 'Unit 2 Concept / Thinker',
+        columnBHeader: 'Exact Theoretical Role',
+        pairs: [
+          {
+            id: 'u2_mc1_p1',
+            left: 'Donald Hebb (1958) & George Miller (1969)',
+            right: 'Mediating central neural processes and information-coding communication systems replacing S–R reflexes',
+            rationale: 'Establishes cognitive psychology’s internal mediating and representational baseline.',
+          },
+          {
+            id: 'u2_mc1_p2',
+            left: 'Fodor (1978) & Hartry Field (1978)',
+            right: 'Propositional attitudes factorized into functional relations to internal symbols plus naturalized truth-conditions',
+            rationale: 'Solves intentional opacity and physicalism via Mentalese (`RTM`).',
+          },
+          {
+            id: 'u2_mc1_p3',
+            left: 'Jerry Fodor (1990)',
+            right: 'Solving the Disjunction Problem via Asymmetric Causal Dependence (`without teleology`)',
+            rationale: 'Attempts to secure misrepresentation inside purely nomic informational semantics.',
+          },
+          {
+            id: 'u2_mc1_p4',
+            left: 'Stephen Stich (1992)',
+            right: 'Skeptical audit questioning whether naturalistic theories yield a determinate concept of mental content',
+            rationale: 'Highlights clashes across Twin-Earth, Swampman, and causal indeterminacy.',
+          },
+          {
+            id: 'u2_mc1_p5',
+            left: 'Max Coltheart (2001)',
+            right: 'Inferring modular cognitive architecture from lesion double dissociations via Subtractivity and Uniformity',
+            rationale: 'Codifies the canonical methodology of cognitive neuropsychology.',
+          },
+        ],
+      },
+      {
+        id: 'u3_mc1',
+        unitNumber: 3,
+        tier: 'Advanced',
+        title: 'Unit 3: Neural Representation Retakes & Skepticism',
+        instruction: 'Match each **Unit 3 paper or framework** (`Column A`) to its **signature diagnostic claim** (`Column B`).',
+        columnAHeader: 'Unit 3 Framework / Paper',
+        columnBHeader: 'Signature Claim',
+        pairs: [
+          {
+            id: 'u3_mc1_p1',
+            left: 'Russell Poldrack (2021)',
+            right: 'Showing fMRI/neuroimaging decoding proves statistical correlation rather than functional neural readout',
+            rationale: 'Warns against conflating classifier decodability with causally active neural representation.',
+          },
+          {
+            id: 'u3_mc1_p2',
+            left: 'Baker, Lansdell & Kording (2022)',
+            right: 'Decomposing neuroscientific representation into Correlation, Causal Role, and Teleology',
+            rationale: 'Three necessary pillars disciplining representational claims across systems neuroscience.',
+          },
+          {
+            id: 'u3_mc1_p3',
+            left: 'Cao & Warren (2023)',
+            right: 'Answering the Job Description Challenge (`standing-in-for`) through decouplable internal models',
+            rationale: 'Separates offline surrogate modeling from bare stimulus-bound sensory relays.',
+          },
+          {
+            id: 'u3_mc1_p4',
+            left: 'Favela & Machery (2023 / 2025)',
+            right: 'Empirical elicitation surveys exposing conceptual vagueness and motivating eliminativism or reform',
+            rationale: 'Demonstrates experts frequently revert to non-representational causal descriptions (`“responds to”`).',
+          },
+          {
+            id: 'u3_mc1_p5',
+            left: 'Andrew Richmond (2025, Synthese)',
+            right: 'Pragmatic deflationism treating neural representation as projecting domain structure onto causal dynamics',
+            rationale: 'Replaces metaphysics-first essence hunting with model-based explanatory utility.',
+          },
+        ],
+      },
+      {
+        id: 'u4_mc1',
+        unitNumber: 4,
+        tier: 'Expert',
+        title: 'Unit 4: Maps, Vehicles, Deflationism & Hippocampal State Machines',
+        instruction: 'Match each **Unit 4 work or construct** (`Column A`) to its **precise architectural thesis** (`Column B`).',
+        columnAHeader: 'Unit 4 Work / Construct',
+        columnBHeader: 'Architectural / Empirical Thesis',
+        pairs: [
+          {
+            id: 'u4_mc1_p1',
+            left: 'Edward C. Tolman (1948)',
+            right: 'Latent learning, VTE, and Sunburst shortcuts proving organisms navigate via Cognitive Maps (`not strip-maps`)',
+            rationale: 'Classic behavioral refutation of strict Hullian `S–R` reinforcement.',
+          },
+          {
+            id: 'u4_mc1_p2',
+            left: 'Robert Cummins (1996, Chs. 1–2)',
+            right: 'Separating intrinsic structural Content from external Target (`misrepresentation = Content ≠ Target`)',
+            rationale: 'Dissolves causal disjunction collapse via the picture-theory target distinction.',
+          },
+          {
+            id: 'u4_mc1_p3',
+            left: 'Vehicle vs. Format vs. Content',
+            right: 'Physical medium (`spikes/ink`) vs. representational structure/readout rules (`map vs. sentence`) vs. semantic value',
+            rationale: 'Prevents inferring discrete/analog format blindly from physical continuity (`Coelho Mollo & Vernazzani 2024`).',
+          },
+          {
+            id: 'u4_mc1_p4',
+            left: 'Frances Egan (2025, Chs. 1 & 3)',
+            right: 'Deflationary split between objective mathematical-computational core and pragmatic Intentional Gloss',
+            rationale: 'Steers between Robust Representational Realism and Eliminative Materialism.',
+          },
+          {
+            id: 'u4_mc1_p5',
+            left: 'Sun, Winnubst, Natrajan et al. (2025)',
+            right: 'Learning progressively orthogonalizes mouse CA1 activity across identical cues into a latent State Machine',
+            rationale: 'Bridges Tolmanian cognitive maps into modern *Nature* hippocampal systems neuroscience.',
+          },
+        ],
+      },
+    ],
+
+    writtenQAs: [
+      {
+        id: 'u1_w1',
+        unitNumber: 1,
+        tier: 'Basic',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Explain **Stephen Jay Gould’s (`1996`, *The Mismeasure of Man*, Introduction)** critique of **reification** in psychological explanation, and connect it briefly to **Bárdos & Tuboly’s (`2025`)** approach to scientific demarcation.',
+        keyTermsToInclude: [
+          'Reification (Statistical Abstraction Mistaken for Physical Entity)',
+          'Ranking & Biological Determinism',
+          'Factor Analysis Underdetermination (Spearman’s g vs. Rotation)',
+          'Multi-Criteria Cluster Demarcation (Bárdos & Tuboly 2025)',
+        ],
+        answerOutline: [
+          'Define **reification** and **ranking** in **Gould (`1996`, Intro)**: converting an abstract mathematical summary (`Spearman’s general intelligence g`) into a concrete physical substance inside the cranium.',
+          'Cite the **mathematical underdetermination** of factor axes (`alternative orthogonal rotations fit identical correlation matrices`).',
+          'Link to **Bárdos & Tuboly (`2025`, Intro & Ch. 6)**: show how **multi-criteria demarcation** (`checking responsiveness to confounds, epistemic integrity, and value transparency`) catches pseudoscientific misuse of statistics where single rules like naive falsification fail.',
+        ],
+        modelAnswer:
+          'In the Introduction to *The Mismeasure of Man* (`1996`), **Stephen Jay Gould** exposes two foundational errors that corrupt quantitative cognitive and biological explanation into **biological determinism**: **reification** and **ranking**. **Reification** is the fallacy of converting an abstract, mathematically derived statistical entity (`such as Spearman’s general intelligence factor g extracted from IQ test correlations`) into a literal, unitary physical “thing” residing inside the brain. **Ranking** compounds this error by ordering complex, multi-dimensional human variation along a single linear hierarchy of innate worth.\n\nGould demonstrates the mathematical fragility of reification: the identical correlation matrix of test scores can be summarized equally accurately either as one dominant principal axis (`g`) or via rotated independent axes (`e.g., Thurstone’s primary mental abilities`), proving `g` is a conventionally chosen mathematical projection rather than a direct physical measurement.\n\n**Dániel Bárdos and Ádám Tamás Tuboly (`2025`, *Science, Pseudoscience, and the Demarcation Problem*, Intro & Ch. 6)** reinforce this critical vigilance. Showing why single-rule demarcation (`such as naive Popperian falsificationism`) fails to separate genuine science cleanly from ideological mimicry, they defend **multi-criteria cluster profiles** assessing methodological rigor, openness to counterevidence, and epistemic values—providing tools to diagnose reified statistical claims as scientifically defective.',
+        examinerNote:
+          'Reward precise definition of **reification (`statistical factor → physical entity`)**, mathematical rotation invariance, and accurate integration of **Bárdos & Tuboly (`2025`)**.',
+        sourceAnchor: 'Gould (1996), Introduction; Bárdos & Tuboly (2025), Intro & Ch. 6',
+      },
+      {
+        id: 'u1_w2',
+        unitNumber: 1,
+        tier: 'Advanced',
+        length: 'Medium',
+        marksLabel: '10 Marks · 400–600w',
+        question:
+          'Trace the evolution of **models of scientific explanation** across **Unit 1**: from **Hempel & Oppenheim’s (`1948`) DN Model** and **Kitcher’s (`1985`) Two Approaches** to **Woodward’s (`2003`) Interventionism**, **Ross’s (`2025`) biological pluralism**, and **Richmond’s (`2025`) computational explanation**.',
+        keyTermsToInclude: [
+          'Deductive-Nomological (DN) Model & Symmetry/Irrelevance Failures',
+          'Top-Down Unificationism vs. Bottom-Up Causal-Mechanicalism (Kitcher 1985)',
+          'Ideal Interventions & Invariant Counterfactuals (Woodward 2003)',
+          'Mechanisms, Pathways & Constraint Models (Ross 2025)',
+          'Pragmatic Computational Modeling Without Metaphysics-First (Richmond 2025)',
+        ],
+        answerOutline: [
+          '**DN Model (`Hempel & Oppenheim 1948`)**: State the covering-law schema (`Laws + Initial Conditions ⊢ Explanandum`) and its two fatal defects (**flagpole asymmetry** and **birth-control pill irrelevance**).',
+          '**Unification vs. Causation (`Kitcher 1985` → `Woodward 2003`)**: Contrast Kitcher’s **unificationist (`top-down`)** and **causal-mechanical (`bottom-up`)** divide with **Woodward’s Interventionism** (`w-questions: ideal manipulation tracking asymmetric causal dependence`).',
+          '**2025 Biological & Computational Pluralism (`Ross 2025`; `Levy 2025`; `Richmond 2025`)**: Show how **Ross (`2025`)** adds **pathways and non-causal constraint models** in biology (`with Levy 2025 linking understanding to idealization`), while **Richmond (`2025`)** explains computation **pragmatically** (`making neural causal structure tractable without foundational computational metaphysics`).',
+        ],
+        modelAnswer:
+          '**1. The Covering-Law Baseline & Its Breakdown (`Hempel & Oppenheim 1948`):** Classical 20th-century philosophy of science launched with **Carl Hempel and Paul Oppenheim’s (`1948`) Deductive-Nomological (`DN`) model**, defining scientific explanation as a sound deductive argument deriving an *Explanandum* statement from an *Explanans* comprising at least one essential universal law and empirical initial conditions. Yet two decisive counterexamples shattered DN sufficiency: *(i) Explanatory Asymmetry*—from solar angle and rectilinear optics, one can deduce shadow length from flagpole height **and equally deduce flagpole height from shadow length**, even though only height explains shadow; and *(ii) Explanatory Irrelevance*—deducing that a biological male (`John`) who takes birth-control pills will not become pregnant satisfies universal regularity without identifying the causally relevant factor.\n\n**2. Unification vs. Causal Interventionism (`Kitcher 1985`; `Woodward 1979/2003`):** Surveying responses to Hempel’s collapse, **Philip Kitcher (`1985`, *“Two Approaches to Explanation”*)** divided the field into **“top-down” Unificationism** (`explaining maximal phenomena using minimal shared argument patterns`) and **“bottom-up” Causal-Mechanicalism** (`tracing local causal processes`). **James Woodward (`1979`; `2003, Ch. 1`)** overcame DN asymmetries cleanly by grounding causal explanation in **Interventionism**: `X` explains `Y` iff an **ideal surgical intervention** altering `X` systematically alters `Y` (`answering “what-if-things-had-been-different” w-questions`) under invariant background conditions. Moving the flagpole changes the shadow (`explanatory`), whereas altering the shadow leaves the flagpole untouched (`non-explanatory`).\n\n**3. 2025 Biological Pluralism, Understanding & Computation (`Ross`, `Levy`, `Richmond`):** Contemporary **2025** scholarship shows even local interventionist mechanics cannot exhaust life and cognitive sciences. **Lauren N. Ross (`2025`, *Explanation in Biology*, Chs. 1–3)** defends biological **explanatory pluralism**, distinguishing micro-**mechanisms** (`organized parts and physical forces`), **pathways and cascades** (`sequential causal flow along network routes`), and **non-causal / topological constraint models** (`explaining why outcomes hold regardless of micro-details`). Complementing this, **Arnon Levy (`2025`, Chs. 3, 7, 9)** argues scientific **understanding** depends on grasping counterfactual/structural dependencies even via **deliberate idealizations**, echoing **Keil (`2006`)** and **Lombrozo (`2006`)** on how explanatory simplicity guides cognition.\n\nFinally, **Andrew Richmond (`2025`, *“How Computation Explains”*)** applies this pragmatic turn directly to cognitive neuroscience: rejecting the dogma that scientists must first solve the *metaphysics of physical computation*, Richmond shows computational models explain by **imposing tractable algorithmic frameworks onto complex neural causal structures**, uniting Woodward’s counterfactual discipline with Craik’s (`1943`) enduring insight into explanatory modeling.',
+        examinerNote:
+          'Strong answers move cleanly across **Hempel (`asymmetry/irrelevance`) → Kitcher (`2 approaches`) → Woodward (`interventionism`) → Ross/Levy/Richmond (`2025 pluralism & pragmatism`)**.',
+        sourceAnchor: 'Hempel & Oppenheim (1948); Kitcher (1985); Woodward (2003, Ch. 1); Ross (2025); Levy (2025); Richmond (2025)',
+      },
+      {
+        id: 'u2_w1',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'State **Fodor’s (`1990`) Disjunction Problem** for causal-informational theories of representation, and evaluate his **Asymmetric Causal Dependence** solution alongside **Stich’s (`1992`)** skeptical challenge.',
+        keyTermsToInclude: [
+          'Nomic Information vs. Representation',
+          'Disjunction Problem (Veridical vs. Error Causes)',
+          'Asymmetric Causal Dependence (Fodor 1990)',
+          'Naturalistic Indeterminacy (Stich 1992)',
+        ],
+        answerOutline: [
+          'Define **The Disjunction Problem (`Fodor 1990`)**: if both cows (`C`) and foggy-night horses (`H`) reliably trigger symbol `COW`, bare causal covariation assigns `COW` the disjunctive meaning `C ∨ H`, erasing false belief.',
+          'Explain **Asymmetric Causal Dependence (`ACD`)**: `H → COW` depends asymmetrically on `C → COW` (`breaking C → COW breaks H → COW, not vice versa`).',
+          'Evaluate via **Stich (`1992`)**: note **ACD** struggles with counterexamples (`innate faux-detectors, uninstantiated kinds`) and exemplifies why Stich doubts purely naturalistic content criteria yield determinate psychological kinds.',
+        ],
+        modelAnswer:
+          'In *"Information and Representation"* (`1990`), **Jerry Fodor** highlights a fatal flaw in pure causal-informational semantics: natural information (`nomic covariation`) is **factive** and cannot account for **misrepresentation (`error`)**. If cows (`C`) normally trigger mental symbol `COW`, yet on foggy nights horses (`H`) also reliably trigger `COW`, then bare causal covariance assigns `COW` the disjunctive content **`C ∨ H`**—making mistaken identification of a foggy horse as a cow **truthful rather than false** (**The Disjunction Problem**).\n\nTo rescue error *without* invoking evolutionary teleology, **Fodor (`1990`)** proposes **Asymmetric Causal Dependence (`ACD`)**: `COW` means `C` (`and misrepresents H`) iff the `H → COW` causal link depends **asymmetrically** on the `C → COW` link. That is, in nearby counterfactual worlds where cows stopped triggering `COW`, foggy horses would also stop triggering `COW`—whereas blocking foggy horses from triggering `COW` leaves the `C → COW` law completely intact.\n\nHowever, **Stephen Stich (`1992`, *“What Is a Theory of Mental Representation?”*)** exposes deep vulnerabilities in such naturalistic fixes: counterfactual dependence breaks on hypothetical hardwired error-detectors or empty theoretical concepts, and competing semantic intuition-pumps (`Twin-Earth, Swampman`) clash without yielding one unified natural content relation—motivating Unit 3’s neuroscientific retakes.',
+        examinerNote:
+          'Verify exact reversal-asymmetry direction (`H→R depends on C→R, not vice versa`) and clean link to **Stich (`1992`)**.',
+        sourceAnchor: 'Fodor (1990), "Information and Representation"; Stich (1992), Mind 101(402)',
+      },
+      {
+        id: 'u2_w2',
+        unitNumber: 2,
+        tier: 'Expert',
+        length: 'Long',
+        marksLabel: '20 Marks · 900–1200w',
+        question:
+          'Reconstruct how **Unit 2** builds the classical **Representational Theory of Mind (`RTM`)** and **cognitive neuropsychological method**—integrating **Hebb (`1958`)**, **Miller (`1969`)**, **Fodor (`1978, 1990`)**, **Field (`1978`)**, **Sober (`1976`)**, **Stich (`1992`)**, and **Coltheart (`2001`)**—and critically assess whether **naturalized semantics** succeeds.',
+        keyTermsToInclude: [
+          'Mediating Central Processes (Hebb 1958) & Information Coding (Miller 1969)',
+          'Propositional Attitudes as Functional Relations to Mentalese (Fodor 1978; Field 1978)',
+          'Intentional Opacity & Physicalist Factorization',
+          'Propositional vs. Pictorial Formats (Sober 1976)',
+          'Disjunction Problem & Asymmetric Dependence (Fodor 1990) vs. Stich (1992)',
+          'Modularity, Uniformity, Subtractivity & Double Dissociation (Coltheart 2001)',
+        ],
+        answerOutline: [
+          '**Introduction**: Frame Unit 2’s shift from bare `S–R` psychology to **internal mental representations** capable of explaining both normal reasoning and focal neurological deficits.',
+          '**Part 1 — Psychological Foundations (`Hebb 1958`; `Miller 1969`; `Sober 1976`)**: Show how Hebb’s **mediating neural processes**, Miller’s **information-communication coding**, and Sober’s **structural analysis of propositional vs. pictorial representations** establish internal states as indispensable explanatory posits.',
+          '**Part 2 — Propositional Attitudes & Physicalism (`Fodor 1978`; `Field 1978`)**: Reconstruct the **two-step factorization** (`functional relation BELIEF* to Mentalese vehicle S + naturalistic semantics MEAN(S, P)`), showing how it resolves **intentional opacity**, **productivity**, and **shared content across attitudes**.',
+          '**Part 3 — Neuropsychological Method (`Coltheart 2001`)**: Detail **Functional/Anatomical Modularity, Uniformity, and Subtractivity**, explaining why **Double Dissociations** license modular representational boxologies (`while auditing connectionist challenges`).',
+          '**Part 4 — The Semantic Debt & Skeptical Reckoning (`Fodor 1990` vs. `Stich 1992`)**: Analyze **Fodor’s Asymmetric Causal Dependence** solution to the **Disjunction Problem**, then evaluate **Stich’s (`1992`)** indictment of naturalistic indeterminacy (`setting up Unit 3’s neuroscientific retakes`).',
+        ],
+        modelAnswer:
+          '**1. From Anti-Behaviorist Psychology to Structured Representation:** **Unit 2** constructs the classical **Representational Theory of Mind (`RTM`)** alongside the empirical methods used to map mental architecture in psychology and neurology. **Donald Hebb (`1958`, *Textbook of Psychology*, Chs. 1–2)** opens this project by rejecting crude stimulus-response reductionism: identical physical stimuli elicit sharply different actions depending on attention, expectancy, and behavioral set, proving psychology studies **mediating central neural processes (`mind`)** rather than peripheral muscle reflexes. **George Miller (`1969`, *The Psychology of Communication*, Ch. 1)** complements Hebb’s neuropsychology by modeling human cognition as an active **symbol-coding and communication channel** governed by chunking and representational recoding, while **Elliott Sober (`1976`, *“Mental Representations”*)** clarifies how both **propositional** and **pictorial/non-sentential** internal states earn explanatory legitimacy through their systematic roles inside psychological generalizations rather than naive mental-picture resemblance.\n\n**2. Propositional Attitudes & Field’s Physicalist Factorization (`Fodor 1978`; `Field 1978`):** If psychology explains human action through **Propositional Attitudes** (`believing that P`, `desiring that Q`), what kind of physical states are beliefs and desires? In *“Propositional Attitudes”* (`1978`), **Jerry Fodor** rejects both **monadic unanalyzed states** (`which fail to capture logical inference and shared content across believing P vs. desiring P`) and **bare relations to abstract Platonic propositions** (`which lack causal efficacy and fail Fregean opacity`). **Hartry Field (`1978`, *“Mental Representation”*)** crystallizes the physicalist solution into a sharp **two-step factorization**:\n- *Step 1 (`Functional Computational Psychology`):* `X believes that P` consists in `X` standing in the causal-functional `BELIEF*` relation (`computationally distinct from DESIRE*`) to a concrete internal physical symbol `S` (`a Mentalese sentence token`).\n- *Step 2 (`Naturalized Semantics`):* Symbol `S` carries truth-conditions (`meaning that P`) via natural causal-referential relations to the external environment.\n\nLook at how cleanly this architecture solves **intentional opacity**: Oedipus can stand in `BELIEF*` to `JOCASTA-IS-ELIGIBLE` while refusing `MY-MOTHER-IS-ELIGIBLE` because `JOCASTA` and `MY-MOTHER` are **distinct physical syntactic vehicles** driving distinct inferences even though they share the same external referent!\n\n**3. Mapping Modules Empirically (`Coltheart 2001`):** While Fodor and Field theorize mental architecture abstractly, **Max Coltheart (`2001`, *“Assumptions and Methods in Cognitive Neuropsychology”*)** codifies how clinical brain lesions reveal that representational architecture empirically. Cognitive neuropsychology rests on four core assumptions: **Functional Modularity** (`semi-independent subsystems`), **Anatomical Modularity** (`separable neural localization`), **Uniformity** (`shared baseline human functional design`), and **Subtractivity (`Transparency`)** (`brain damage subtracts modules without inventing alien new architectures`). Armed with these premises, a **Double Dissociation**—where Patient A succeeds on Task 1 (`e.g., regular/non-word reading`) while failing Task 2 (`irregular words`), and Patient B exhibits the exact mirror reversal—eliminates single-resource task-difficulty artifacts (`which plague mere Single Dissociations`) and validates separate representational processing routes. Although distributed connectionists challenge Subtractivity via neural plasticity and network accidents, converging single-case profiles anchor modular cognitive modeling empirically.\n\n**4. The Semantic Debt: Fodor (`1990`) vs. Stich (`1992`):** Yet Field’s **Step 2 (`naturalized semantics`)** remains RTM’s hardest unfinished debt. In *“Information and Representation”* (`1990`), **Fodor** notes that bare **nomic covariation (`natural information`)** is factive and cannot explain **misrepresentation**: if both cows (`C`) and foggy-night horses (`H`) trigger neural symbol `COW`, pure causation yields the disjunctive meaning `C ∨ H` (**The Disjunction Problem**). Fodor proposes **Asymmetric Causal Dependence (`ACD`)**: `H → COW` counts as misrepresentation iff `H → COW` depends asymmetrically on `C → COW` (`cows disappearing breaks horse-firing, whereas horses disappearing leaves cow-firing intact`).\n\nHowever, **Stephen Stich (`1992`, *“What Is a Theory of Mental Representation?”*)** delivers a formidable critique: **ACD** falters on uninstantiated kinds and hypothetical innate error-detectors, while competing naturalistic theories (`causal, teleological, inferential-role`) clash irreconcilably across **Twin-Earth** and **Swampman** intuition pumps. Stich concludes that pre-theoretic mental content is too indeterminate to anchor a single unified natural kind—forcing cognitive science toward **Unit 3’s Representational Retakes** (`Baker et al.’s neuroscientific triad, Cao & Warren’s internal models, Favela & Machery’s eliminativism, and Richmond’s pragmatic deflationism`).',
+        examinerNote:
+          'Top 20-mark scripts unify all **six Unit 2 pillars** (`Hebb/Miller → Fodor/Field RTM → Sober → Coltheart Double Dissociation → Fodor 1990 ACD → Stich 1992 critique`) without treating them as isolated reading summaries.',
+        sourceAnchor: 'Hebb (1958); Miller (1969); Fodor (1978, 1990); Field (1978); Sober (1976); Stich (1992); Coltheart (2001)',
+      },
+      {
+        id: 'u3_w1',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Explain **Baker, Lansdell & Kording’s (`2022`) three aspects of neural representation** and show how they complement **Russell Poldrack’s (`2021`)** critique of neuroimaging decoding.',
+        keyTermsToInclude: [
+          'Correlation (Mutual Information / Decoding)',
+          'Causal Role (Downstream Readout & Behavioral Efficacy)',
+          'Teleology (Goal / Objective Function)',
+          'Decoding ≠ Functional Representation (Poldrack 2021)',
+        ],
+        answerOutline: [
+          'State **Poldrack’s (`2021`) warning**: high classifier decoding accuracy (`MVPA/RSA`) in fMRI or spikes shows **statistical information**, NOT that the brain actually reads out or uses that pattern.',
+          'Define **Baker, Lansdell & Kording’s (`2022`) three pillars**: **Correlation** (`covaries with stimulus/task`), **Causal Role** (`downstream circuits act on it, verified by intervention`), and **Teleology** (`calibrated for a biological/learned objective`).',
+          'Synthesize: moving from decoding (`Aspect 1`) to interventionist readout (`Aspect 2`) and goal-directed function (`Aspect 3`) turns loose representational buzzwords into testable neuroscience.',
+        ],
+        modelAnswer:
+          'In *"The Physics of Representation"* (`2021`), **Russell Poldrack** cautions cognitive neuroscientists against equating statistical **decoding accuracy** with genuine **neural representation**. When a machine-learning classifier decodes a visual category from fMRI patterns, that proves only shared mutual information (`which could reflect non-functional vascular echoes or epiphenomenal correlates`)—it never proves downstream neural circuits actually *read out* or use that signal.\n\n**Ben Baker, Benjamin Lansdell, and Konrad Kording (`2022`, *Trends in Cognitive Sciences*)** formalize this critique into **three essential aspects** required for rigorous neuroscientific representation claims: **(1) Correlation** (`systematic covariation or encoding/decoding mutual information between neural activity and external/latent variables`); **(2) Causal Role** (`downstream neural populations and behavior depend causally on the signal, tested via targeted perturbations/interventions`); and **(3) Teleology** (`the signal serves an adaptive biological goal or learned objective function explaining why accuracy vs. error matters`). Together, **Poldrack (`2021`)** and **Baker et al. (`2022`)** raise the evidential bar from mere correlational decoding (`Aspect 1`) to **causally read-out, goal-directed neural computation**.',
+        examinerNote:
+          'Ensure crisp enumeration of all **three aspects** (`Correlation + Causal Role + Teleology`) tied explicitly to **Poldrack’s decoding caveat**.',
+        sourceAnchor: 'Poldrack (2021), Synthese 199; Baker, Lansdell & Kording (2022), TiCS 26(11)',
+      },
+      {
+        id: 'u3_w2',
+        unitNumber: 3,
+        tier: 'Expert',
+        length: 'Medium',
+        marksLabel: '10 Marks · 400–600w',
+        question:
+          'Compare three contemporary responses to the crisis of **neural representation** in **Unit 3**: **Cao & Warren’s (`2023`) Internal-Model Realism**, **Favela & Machery’s (`2023/2025`) Empirical Eliminativism/Reform**, and **Andrew Richmond’s (`2025`) Pragmatic Deflationism**.',
+        keyTermsToInclude: [
+          'Standing-in-For & Job Description Challenge (Cao & Warren 2023)',
+          'Decouplable Internal Models vs. Causal Transducers',
+          'Empirical Elicitation & Conceptual Vagueness (Favela & Machery 2023/2025)',
+          'Pragmatic Domain-Projection Modeling (Richmond 2025)',
+        ],
+        answerOutline: [
+          '**Cao & Warren (`2023`)**: Defend **Internal-Model Realism** against Ramsey’s Job Description Challenge (`neural states earn genuine “standing-in-for” status when exploited as decouplable surrogates for offline planning and prediction`).',
+          '**Favela & Machery (`2023/2025`)**: Present **Empirical Eliminativism / Reform** (`surveys show neuroscientists apply “representation” inconsistently and prefer non-representational causal descriptions like “responds to,” urging elimination or strict conceptual engineering`).',
+          '**Andrew Richmond (`2025`)**: Articulate **Pragmatic Deflationism** (`rejecting both heavy metaphysics and eliminativism; representation projects an intelligible domain’s structure onto neural circuits as a causal model`).',
+          '**Critical Synthesis**: Contrast what each view preserves vs. discards in systems neuroscience.',
+        ],
+        modelAnswer:
+          '**Unit 3** stages a three-way showdown over whether contemporary neuroscience still needs the concept of **neural representation**.\n\n**1. Internal-Model Realism (`Cao & Warren 2023`):** Confronting William Ramsey’s **Job Description Challenge** (`that simple feature detectors are just causal relays dressed in semantic metaphors`), **Rosa Cao and Jared Warren (`2023`)** argue genuine representation earns its keep inside **decouplable internal models**. Unlike a simple retinal photoreceptor locked to immediate light, neural states in forward motor models or spatial planners **stand in for** external variables—allowing downstream circuits to compute counterfactual outcomes, prediction errors, and offline simulations even when targets are absent. Here, **“standing-in-for”** marks an objective functional division inside brain architecture.\n\n**2. Empirical Eliminativism & Conceptual Reform (`Favela & Machery 2023, 2025`):** **Luis Favela and Edouard Machery** challenge representational realism from experimental philosophy of science. Surveying neuroscientists, psychologists, and philosophers on diagnostic neural vignettes, they document pervasive disagreement and uncertainty: when pressed, scientists routinely abandon representational language in favor of simpler non-representational causal phrasing (`“responds to”` or `“tracks”`). Concluding that “representation” suffers incurable **conceptual vagueness** inherited from folk and philosophical baggage, Favela & Machery urge brain sciences either to **eliminate** representational talk in favor of dynamical/causal vocabulary or subject it to radical **conceptual reform**.\n\n**3. Pragmatic Model-Based Deflationism (`Andrew Richmond 2025`):** In *“What is a Theory of Neural Representation For?”* (`Synthese 2025`), **Richmond** rejects both traditional metaphysics-first realism and Favela & Machery’s eliminativist conclusion. Favela & Machery assume a scientific concept is legitimate only if practitioners apply a crisp metaphysical definition across edge cases. Richmond flips the question: representational talk is a **pragmatic modeling tool** enabling scientists to **impose the structure of an intelligible domain (`e.g., 2D space, syntactic trees`) onto complex neural activity as a model of its causal structure**. While Cao & Warren defend real internal surrogates and Favela & Machery push eliminative reform, Richmond preserves representational neuroscience by relocating its value from **metaphysical essence** to **explanatory utility**.',
+        examinerNote:
+          'Top scripts separate **Internal-Model Realism (`Cao & Warren`)**, **Eliminative Reform (`Favela & Machery`)**, and **Pragmatic Deflationism (`Richmond`)** without collapsing deflationism into eliminativism.',
+        sourceAnchor: 'Cao & Warren (2023); Favela & Machery (2023, 2025); Richmond (2025)',
+      },
+      {
+        id: 'u4_w1',
+        unitNumber: 4,
+        tier: 'Basic',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Distinguish **Vehicle, Format, Content, and Target** in cognitive science, illustrating how **Robert Cummins (`1996`, Chs. 1–2)** uses **Content vs. Target** to explain misrepresentation.',
+        keyTermsToInclude: [
+          'Vehicle (Physical Carrier Medium)',
+          'Format (Representational Structure & Readout Rules)',
+          'Content (Intrinsic Structural Portrayal)',
+          'Target (External Applied Object — Cummins 1996)',
+        ],
+        answerOutline: [
+          'Define **Vehicle** (`physical neural/ink medium`), **Format** (`how symbols combine and are read — analog map vs. discrete Mentalese sentence`), **Content** (`what is depicted`), and **Target** (`the actual worldly object aimed at`).',
+          'Explain **Cummins’s (`1996`) Paris/Delhi map analogy**: a map of Paris mistakenly used in Delhi retains **Paris Content** while targeting **Delhi**.',
+          'Conclude: **misrepresentation** occurs when an organism’s attitude applies a representation whose **Content** fails to match its **Target** (`solving Fodor’s Disjunction Problem cleanly`).',
+        ],
+        modelAnswer:
+          'Cognitive science separates four distinct dimensions of representation to prevent category errors: **(1) Vehicle** is the concrete physical medium (`ink on paper, voltage levels, neural spike trains`); **(2) Format** specifies the structural organization and computational rules governing composition and readout (`continuous spatial map vs. discrete predicate-argument sentence`); **(3) Content** is the abstract condition or structure portrayed by the representation; and **(4) Target** is the specific external object or situation to which a cognitive system applies it.\n\nIn *Representations, Targets, and Attitudes* (`1996, Chs. 1–2`), **Robert Cummins** deploys the **Content–Target split** to solve **misrepresentation** without falling into Fodor’s Disjunction Problem. Suppose a traveler lands in **Delhi** holding a map of **Paris**. The map’s **Content** (`fixed by its internal structural isomorphism`) remains *Paris’s streets*—it does not mutate into *Paris ∨ Delhi*! Meanwhile, the traveler’s cognitive **attitude** assigns *Delhi* as the map’s practical **Target**. **Misrepresentation (`error`)** occurs precisely when **Content (`Paris`) ≠ Target (`Delhi`)**—cleanly separating intrinsic representational structure from contextual worldly application.',
+        examinerNote:
+          'Look for sharp four-way separation (`Vehicle / Format / Content / Target`) and accurate statement of **Cummins’s `Content ≠ Target` formula**.',
+        sourceAnchor: 'Cummins (1996), Representations, Targets, and Attitudes, Chs. 1–2',
+      },
+      {
+        id: 'u4_w2',
+        unitNumber: 4,
+        tier: 'Expert',
+        length: 'Long',
+        marksLabel: '20 Marks · 900–1200w',
+        question:
+          'From **Tolman’s (`1948`) Cognitive Maps** to **Sun, Winnubst, Natrajan et al.’s (`2025`, *Nature*) Hippocampal Orthogonalized State Machine**: trace how empirical cognitive science evolved from behavioral spatial maps to neural state machines, and evaluate whether **Frances Egan’s (`2025`, Chs. 1 & 3) Deflationary Mental Representation** or **Robust Realism (`Cummins 1996`; `Unit 3`)** gives the better philosophical account of these hippocampal representations.',
+        keyTermsToInclude: [
+          'Tolman (1948) Latent Learning, VTE & Sunburst Shortcuts',
+          'Comprehensive Cognitive Map vs. Narrow S–R Strip-Map',
+          'Hippocampal CA1 Decorrelation / Orthogonalized State Machine (Sun et al. 2025)',
+          'Content vs. Target (Cummins 1996)',
+          'Mathematical-Computational Core vs. Pragmatic Intentional Gloss (Egan 2025)',
+          'Realism vs. Deflationism Debate',
+        ],
+        answerOutline: [
+          '**Introduction**: Frame Unit 4’s synthesis uniting classic 1948 behavioral **Cognitive Maps**, foundational **Vehicle/Format/Content/Target** metaphysics, 2025 *Nature* **hippocampal circuit imaging**, and **Egan’s (`2025`) Deflationism**.',
+          '**Part 1 — Tolman’s (`1948`) Behavioral Breakthrough**: Reconstruct **Latent Learning**, **Vicarious Trial and Error (`VTE`)**, and **Sunburst Shortcuts**, showing how Tolman defeated `S–R` strip-maps with internal spatial representations.',
+          '**Part 2 — Sun et al. (`2025`, *Nature*): Orthogonalized State Machine in CA1**: Detail longitudinal two-photon calcium imaging in mouse VR tasks showing how learning **decorrelates (`orthogonalizes`)** perceptually identical corridors into distinct latent states (`HMM-like State Machine`), advancing Tolmanian maps beyond static 2D geometry.',
+          '**Part 3 — Philosophical Battle: Realism (`Cummins 1996`; `Cao & Warren 2023`) vs. Egan’s (`2025`) Deflationism**: Contrast Cummins’s structural `Content vs. Target` realism (`CA1 trajectories structurally mirror latent task transitions`) against **Egan (`2025`, Chs. 1 & 3)** (`CA1 literally computes orthogonalized state-machine math; calling states “corridor 1 before reward” is a pragmatic Intentional Gloss`).',
+          '**Part 4 — Critical Evaluation**: Weigh Realism’s strength (`explaining why learning specifically sculpts task-relevant orthogonalization for adaptive survival`) against Egan’s insight (`escaping hopeless metaphysical naturalization of semantic truth-conditions while keeping mathematical neuroscience intact`).',
+        ],
+        modelAnswer:
+          '**1. Bridging 1948 Mazes to 2025 Two-Photon Neuroscience:** Few arcs in cognitive science illustrate conceptual continuity across 77 years more vividly than the journey from **Edward C. Tolman’s (`1948`)** *“Cognitive Maps in Rats and Men”* to **Weinan Sun, Johan Winnubst, M. Natrajan et al.’s (`2025`, *Nature*)** *“Learning Produces an Orthogonalized State Machine in the Hippocampus.”* Yet alongside this empirical triumph, **Robert Cummins (`1996`)** and **Frances Egan (`2025`)** force a deep philosophical reckoning: when hippocampal circuits guide adaptive navigation, do neural states carry **robust, world-involving semantic content**, or is representational talk best **deflated** into **mathematical computation plus a pragmatic “intentional gloss”**?\n\n**2. Tolman’s (`1948`) Cognitive Map Revolution:** Writing against dominant Hullian `S–R` reinforcement behaviorism, **Tolman (`1948`)** proved animal brains build rich **comprehensive cognitive maps** rather than rigid motor-habit **strip-maps** through three empirical signatures: *(i) Latent Learning*—rats wandering an unrewarded maze silently encode its layout, matching daily-rewarded rats almost immediately once food is introduced; *(ii) Vicarious Trial and Error (`VTE`)*—hesitating and glancing back and forth at choice junctions as if querying internal expectancies; and *(iii) The Sunburst Maze Shortcut*—when a familiar direct corridor is blocked, rats immediately select an unpracticed angled alley pointing geometrically toward the goal’s allocentric compass bearing. No chained muscle habit can generate a zero-trial geometric shortcut; behavior must consult an internal relational map.\n\n**3. From Metric Maps to Orthogonalized State Machines (`Sun et al. 2025`):** Classical hippocampal research linked Tolman’s map primarily to **place cells** firing at physical spatial locations. **Sun et al. (`2025`, *Nature*)** push far deeper by imaging thousands of **CA1** neurons longitudinally via two-photon calcium imaging while mice learned virtual-reality tasks containing **perceptually identical corridors** belonging to distinct latent reward contingencies. Early in training, identical visual cues produced overlapping CA1 population patterns (`mirroring raw sensory geometry`). As mice learned the hidden task rules, however, CA1 activity underwent progressive **decorrelation (`orthogonalization`)**: visually identical corridor segments bifurcated into separate **orthogonal neural trajectories** corresponding to distinct **latent task states**. Computational analysis revealed CA1 organizes learned experience not as a flat pixel photograph or standard sequence transformer, but as an **Orthogonalized State Machine (`resembling a Hidden Markov Model`)** encoding abstract task transitions—fulfilling Tolman’s vision of flexible, non-`S–R` cognitive mapping at the level of population neural geometry.\n\n**4. Rival Philosophical Interpretations: Realism (`Cummins / Cao & Warren`) vs. Deflationism (`Egan 2025`):** How should philosophy of cognitive science interpret CA1’s orthogonalized state machine using **Vehicle, Format, and Content**?\n- **The Realist Interpretation (`Cummins 1996`; `Baker et al. 2022`; `Cao & Warren 2023`):** Here, the CA1 population spike vector is the physical **Vehicle**, orthogonalized state-transition geometry is the computational **Format**, and the **Content** is a genuine structural **S-representation (`Cummins 1996, Chs. 1–2`)** standing in for hidden environmental task states (`“pre-reward Phase A vs. Phase B”`). Because learning deliberately decorrelates corridors to drive reward-seeking actions (`Causal Role + Teleology`), misrepresentation occurs cleanly whenever **Content ≠ Target** (`e.g., if an artificial VR perturbation tricks CA1 into activating the State-A trajectory during State-B`).\n- **Frances Egan’s (`2025`, *Deflating Mental Representation*, Chs. 1 & 3) Deflationary Challenge:** Egan argues Realism still chases an impossible metaphysical dream (`naturalizing distal world-involving truth-conditions inside wet neural tissue`). Steering carefully between **Robust Realism** and **Eliminativism**, Egan splits cognitive science into two levels: *(a)* **Objective Mathematical/Computational Content**—CA1 literally implements **orthogonalization and state-machine transition functions** over internal vectors (`strictly domain-neutral math, completely real and causally explanatory`); and *(b)* **Pragmatic Intentional Gloss**—labeling orthogonal vector `V₁` as *“representing the left corridor before reward”* is a **context-sensitive, observer-relative explanatory gloss** helping neuroscientists link formal state-machine math to the mouse’s ecological maze task.\n\n**5. Critical Verdict:** Both accounts capture essential truths, yet **Egan (`2025`)** exposes a sharp boundary. Realists (**Cummins 1996**; **Cao & Warren 2023**) rightly insist that **CA1 orthogonalization is biologically non-arbitrary**: evolution and reinforcement sculpt state separation *because* tracking task contingencies pays off in the world. Yet **Egan (`2025`)** (`alongside Richmond 2025`) persuasively demonstrates that neuroscientific *explanation* runs directly on **mathematical state-transition geometry (`orthogonal vectors and HMM dynamics`)**—without needing a mysterious metaphysical semantic glue inside synapses once the formal **vehicle, format, and mathematical dynamics** of **Sun et al.’s (`2025`)** state machine are fully specified.',
+        examinerNote:
+          'Distinguished 20-mark essays weave **Tolman (`1948`)**, **Sun et al. (`2025`) CA1 orthogonalization**, **Cummins (`1996`) Content/Target realism**, and **Egan (`2025`) mathematical core vs. intentional gloss** into one rigorous argument.',
+        sourceAnchor: 'Tolman (1948); Cummins (1996, Chs. 1–2); Egan (2025, Chs. 1 & 3); Sun et al. (2025, Nature)',
+      },
+    ],
+  },
+};
+
+export default suite;

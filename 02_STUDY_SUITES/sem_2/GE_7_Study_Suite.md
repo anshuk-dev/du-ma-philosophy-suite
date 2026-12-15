@@ -1,0 +1,957 @@
+# GE 7: Exploring Philosophy Through Films
+**DU M.A. Philosophy · Semester 2** · *Guide Words: CINEMA AS THOUGHT EXPERIMENT — SKEPTICISM & TRUTH — FREE WILL & EVIL — IDENTITY, ETHICS & EXISTENCE*
+
+---
+
+## 1. Orientation: What Is This Philosophy?
+
+**Exploring Philosophy Through Films (`DU GE 7 / CBCS PHIL 216`)** investigates whether and how cinema can *practice* philosophy rather than merely supply glossy illustrations for textbook lectures. Beginning with the metaphilosophical foundations laid by **Thomas McClelland (2011)** and **Diana Neiva (2019)**, the course separates traditional aesthetics *of* cinema from doing rigorous philosophy *through* cinema—asking whether moving images, editing, sound, and narrative perspective can construct genuine thought experiments and Socratic provocations. Guided across Units 2–4 by **Mary Litch and Amy Karofsky’s *Philosophy through Film* (2015)** alongside landmark Indian and global cinema, the paper explores six enduring philosophical problems on screen: **external-world skepticism** (*The Matrix*, *Inception*, *Aankhon Dekhi*), **truth and relativism** (*Hilary and Jackie*, *Rashomon*), **free will, determinism, and moral responsibility** (*Memento*, *Minority Report*, *Kya Kehna*), **the problem of evil** (*The Seventh Seal*, *The Rapture*, *God on Trial*, *Earth 1947*), **personal identity** (*Moon*, *Memento*, *Vikram Vedha*, *Ship of Theseus*), and **normative ethics and existentialism** (*Crimes and Misdemeanors*, *Gone Baby Gone*, *Leaving Las Vegas*, *Anand*, *Gharaunda*).
+
+### Why It Matters
+Philosophical concepts often feel bloodless when trapped in abstract prose—until a screen places you inside the exact epistemic or moral trap. Instead of merely hearing Descartes ask whether an Evil Demon deceives your senses, *The Matrix*, *Inception*, and *Aankhon Dekhi* make sensory indistinguishability viscerally compelling; instead of merely reciting Mackie’s logical problem of evil, *God on Trial* forces viewers inside an Auschwitz barracks where prisoners indict God under Jewish law; instead of merely reading Locke and Parfit on fission, *Moon* lets two genetically identical clones carrying the same childhood memories confront each other face to face. Crucially, GE 7 pairs canonical analytic readings with Indian cinema (*Aankhon Dekhi*, *Kya Kehna*, *Earth 1947*, *Vikram Vedha*, *Ship of Theseus*, *Anand*, *Gharaunda*), revealing how South Asian narratives enrich universal debates over testimony (*śabda*), social determinism, communal catastrophe, organ ethics, and mortal dignity.
+
+### How the 4 Units Connect
+**Unit 1 (*Introduction*)** sets the methodological rules: **McClelland (2011)** marks the frontier between **Philosophy *of* Film** (ontology, depiction, emotional engagement) and **Film *as* Philosophy** (cinema doing epistemological, metaphysical, or ethical work), while **Neiva (2019)** tests and dismantles “definite” skeptical objections—such as **Livingston’s dilemma of paraphrase**, **Russell’s explicitness demand**, and **medium essentialism**. **Unit 2 (*Skepticism, Truth and Relativism*)** deploys **Litch & Karofsky (2015, pp. 9–64)** to move from radical doubt (*The Matrix*, *Inception*, *Aankhon Dekhi*) through Cartesian, Lockean, Berkeleian, and Humean responses to the nature of objective truth versus perspectival disagreement (*Hilary and Jackie*, *Rashomon*). **Unit 3 (*Problem of Evil, Free Will, Determinism and Moral Responsibility*)** uses **Litch & Karofsky (pp. 120–144, 198–222)** to confront deterministic foreknowledge, memory manipulation, and patriarchal social conditioning (*Minority Report*, *Memento*, *Kya Kehna*) alongside the logical and evidential problem of evil, free-will defenses, soul-making, and Auschwitz/Partition protest (*The Seventh Seal*, *The Rapture*, *God on Trial*, *Earth 1947*). **Unit 4 (*Personal Identity, Ethical Dilemmas and Existentialism*)** synthesizes **Litch & Karofsky (pp. 65–91, 145–176, 223–240)** across identity crises (*Moon*, *Memento*, *Vikram Vedha*, *Ship of Theseus*), tragic moral choices and unpunished egoism (*Crimes and Misdemeanors*, *Gone Baby Gone*, *Ship of Theseus*), and existential authenticity facing absurdity and mortality (*The Seventh Seal*, *Leaving Las Vegas*, *Anand*, *Gharaunda*).
+
+### Basic-to-Expert Progression Ladder
+
+| Tier | Core Focus | Competency Target | Diagnostic Check |
+|---|---|---|---|
+| **Basic** | Foundational Distinctions & Film-to-Concept Mapping | Separate **Philosophy *of* Film** from **Philosophy *through* Film** (`McClelland 2011`), identify dream/simulation skepticism (*The Matrix*, *Inception*, *Aankhon Dekhi*), define **hard determinism, libertarianism, and compatibilism** (*Minority Report*, *Kya Kehna*), and distinguish **bodily vs. psychological continuity** (*Moon*, *Ship of Theseus*). | Can you explain why studying how jump cuts create suspense belongs to **Philosophy of Film**, whereas analyzing Neo’s red-pill choice against Cartesian skepticism belongs to **Philosophy through Film**? |
+| **Intermediate** | Textual Arguments, Cinematic Thought Experiments & Rival Theories | Reconstruct **Livingston’s dilemma of paraphrase** (`Neiva 2019`), contrast **correspondence vs. coherence** theories of truth (*Hilary and Jackie*, *Rashomon*), trace **Frankfurt-style vs. manipulation** tests of moral responsibility (*Memento*, *Minority Report*), and compare **Kantian vs. utilitarian** dilemmas (*Gone Baby Gone*, *Ship of Theseus*). | Why does **Rashomon** illustrate **epistemic perspectivism** (conflicting testimony due to self-interest and memory bias) without necessarily proving **alethic relativism** (that contradictions are simultaneously true)? |
+| **Advanced** | Metaphilosophical Critiques, Theodicies & Identity Fission | Evaluate **Neiva’s (2019)** rejection of medium essentialism via Carroll’s and Wartenberg’s **thought-experiment / maieutic** models, test **Plantinga’s Free Will Defense** and **Hick’s Soul-Making Theodicy** against *God on Trial*, *The Rapture*, and *Earth 1947*, and apply **Parfit’s Relation R** to *Moon*’s cloning fission. | How does **Parfit’s** fission analysis explain why Sam-1 and Sam-2 in *Moon* cannot both be numerically identical to the original Sam Bell, even though both share full psychological continuity with him? |
+| **Expert** | Cross-Tradition Synthesis, Subtle Edge Cases & Exam Trap Shields | Diagnose why *Inception*’s spinning top **begs the question** against Cartesian skepticism, distinguish **epistemic** from **alethic relativism** (`Litch & Karofsky`), separate **Pereboom’s hard incompatibilism** from **Sartrean radical freedom**, and contrast **Camusian revolt** (*The Seventh Seal*) with Indian existential humanism (*Anand*, *Gharaunda*). | Why is *Aankhon Dekhi*’s Bauji trapped by self-refuting perceptual empiricism—and why does **Diana Neiva** insist that a film’s dependence on viewer inference strengthens rather than disqualifies **Film as Philosophy**? |
+
+---
+
+## 2. Unit-Wise 5-Layer Concepts, Arguments & Lexicon
+
+### Unit 1: Introduction
+
+Establishes the metaphilosophical foundations of cinematic inquiry through **Thomas McClelland (2011)** (*“The Philosophy of Film and Film as Philosophy,” Cinema: Journal of Philosophy and the Moving Image 2, pp. 11–35*) and **Diana Neiva (2019)** (*“Are There Definite Objections to Film as Philosophy?: Metaphilosophical Considerations,” in Philosophy and Film, pp. 116–134*). Covers the distinction between philosophy *of* cinema and philosophy *through* cinema, moderate vs. bold theses of **Film as Philosophy (FAP)**, **Livingston’s dilemma of paraphrase**, **explicitness/propositional objections**, **medium essentialism**, and **thought-experiment / Socratic models** of cinematic philosophizing.
+
+#### Philosophy of Film vs. Philosophy through Film (McClelland 2011) `[Basic]`
+*Primary Source:* Thomas McClelland (2011), “The Philosophy of Film and Film as Philosophy,” Cinema 2: 11–35
+
+- **Layer 1 — What Is It?** In *“The Philosophy of Film and Film as Philosophy”* (`Cinema 2, 2011, pp. 11–35`), **Thomas McClelland** separates two fundamentally different academic enterprises: **Philosophy *of* Film** is a branch of aesthetics and art theory that takes cinema as its *object* of study (asking what a film is, how photographic realism works, or why we fear fictional monsters), whereas **Philosophy *through* Film** (or **Film as Philosophy, FAP**) treats cinema as a *medium or vehicle* for doing general philosophy—exploring skepticism, free will, personal identity, or ethics via filmic narrative.
+- **Layer 2 — Why It Matters & Intuitive Analogy:** Think of a microscope versus an architectural blueprint. Studying how glass lenses bend light is like **Philosophy *of* Film** (analyzing the medium itself); peering through the microscope to discover living cells is like **Philosophy *through* Film** (using the medium to investigate independent realities like truth, free will, or justice). Without McClelland’s division, students confuse film theory (“How does montage manipulate time?”) with philosophical inquiry conducted *by* a film (“Can we know the external world is real?”).
+- **Layer 3 — Deep Operational Mechanism:** McClelland (`2011, pp. 11–35`) maps the boundary and possible bridges between the two projects in four steps:
+**(1) Philosophy of Film (Cinema as Object):** Investigates ontology of the moving image (Cavell, Carroll), cinematic perception and illusion, authorship, emotional engagement with fiction (the paradox of fiction), and formal aesthetics (editing, sound, framing).
+**(2) Philosophy through Film (Cinema as Subject/Agent):** Uses films to pose, illustrate, test, or advance philosophical arguments across epistemology, metaphysics, religion, and ethics—as practiced in Units 2–4 of this course.
+**(3) Spectrum of FAP Claims:** On a *weak/pedagogical* reading, films merely *illustrate* pre-existing written theories (useful teaching aids, not original philosophy). On the *bold/generative* FAP thesis (defended by Mulhall, Wartenberg, and explored critically by McClelland), films can **genuinely do philosophy**—generating counterexamples, thought experiments, and conceptual discoveries through audiovisual form.
+**(4) The Sub-Personal / Perceptual Bridge:** McClelland also examines how **Philosophy *of* Film** informs **Philosophy *through* Film**: understanding *how* cinema engages spectators’ perceptual, imaginative, and affective capacities explains *how* a movie can make a philosophical thesis live and rationally compelling rather than merely didactic.
+- **Layer 4 — Dialectical Objections & Replies:** Conservatives about philosophical method object that only *illustrative* teaching uses of cinema are legitimate, because real philosophy requires explicit deductive premises, clear definitions, and dialectical defense—none of which appear in a screenplay. Defenders counter that written philosophy itself deploys dialogues (Plato), parables (Kierkegaard), aphorisms (Nietzsche), and thought experiments (Descartes, Putnam), so excluding cinema’s audiovisual imagination relies on an arbitrarily narrow stereotype of prose treatises.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** **Exam Precision Trap (`McClelland 2011`):** Do **NOT** treat “Philosophy *of* Film” and “Philosophy *through* Film” as unrelated silos that never interact! While their *core questions* differ (aesthetics of cinema vs. general philosophical problems via cinema), McClelland emphasizes that how film communicates **cinematically** (its *philosophy-of-film* mechanisms of framing, point-of-view, and emotional identification) determines *whether* and *how* it succeeds as **philosophy *through* film**.
+- **Recall Anchor:** **Philosophy OF Film** = Cinema as **Object** (ontology/aesthetics). **Philosophy THROUGH Film** = Cinema as **Vehicle** (thought experiments/ethics/metaphysics).
+
+#### Metaphilosophical Objections to Film as Philosophy (Neiva 2019) `[Intermediate]`
+*Primary Source:* Diana Neiva (2019), “Are There Definite Objections to Film as Philosophy?: Metaphilosophical Considerations,” pp. 116–134
+
+- **Layer 1 — What Is It?** In *“Are There Definite Objections to Film as Philosophy?: Metaphilosophical Considerations”* (`2019, pp. 116–134`), **Diana Neiva** examines the strongest skeptical arguments claiming that cinema *cannot* genuinely do philosophy. Rather than rushing to applaud movies, she isolates the exact **metaphilosophical assumptions**—criteria about what counts as “real philosophy”—on which classic objections by **Paisley Livingston**, **Bruce Russell**, and **Murray Smith** secretly depend.
+- **Layer 2 — Why It Matters & Intuitive Analogy:** Suppose someone claims “Poetry can never be physics because equations require algebra, not rhyme.” That verdict rests entirely on how strictly you define “doing physics.” Similarly, skeptics of **Film as Philosophy (FAP)** often smuggle in a rigid definition—equating all philosophy exclusively with analytic journal articles—and then announce triumphantly that films fail their test. Neiva turns the spotlight back onto those hidden metaphilosophical rules.
+- **Layer 3 — Deep Operational Mechanism:** Neiva (`2019, pp. 116–134`) categorizes and diagnoses three major skeptical challenges to FAP:
+**(1) Livingston’s “Problem of Paraphrase” (The Epistemic/Exclusivity Dilemma):** Paisley Livingston frames an apparently fatal fork: *(Horn A)* If a film’s alleged philosophical insight can be cleanly paraphrased into standard verbal arguments, then the cinema itself is philosophically redundant or merely illustrative (**banality/triviality**); *(Horn B)* If the insight is supposedly *unparaphrasable* and tied strictly to pure visuals/montage, then we cannot articulate or evaluate its truth-claims rationally (**obscurity/non-philosophy**).
+**(2) Bruce Russell’s Explicitness & Argumentation Objection:** Philosophy requires explicit, unambiguous propositional theses backed by logically structured premises and defense against counterarguments; films tell ambiguous, emotionally manipulative fictional stories rather than advancing valid deductive proofs.
+**(3) Murray Smith’s Ambiguity & Artistic Priority Objection:** Narrative cinema prizes dramatic ambiguity, polyvalence, and aesthetic resonance over disambiguated conceptual rigor—so treating art films as philosophical arguments misreads both art and philosophy.
+**(4) Neiva’s Metaphilosophical Diagnosis:** Neiva shows that **none** of these objections is “definite” (decisive/conclusive) unless one presupposes an implausibly narrow **essentialist** definition of philosophy (requiring strictly *explicit propositional treatises* AND *exclusive medium-specific novelty*).
+- **Layer 4 — Dialectical Objections & Replies:** Hard-line analytic skeptics reply that relaxing the demand for explicit premises opens the floodgates so *everything*—a pop song, a painting, a culinary dish—counts as “doing philosophy,” eroding intellectual rigor. Neiva grants that **some boundary criteria must remain** (not every movie is philosophy!), which is why she evaluates disciplined moderate models—like **screened thought experiments** and **Socratic/maieutic prompting**—rather than endorsing “anything goes” relativism.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** **Exam Distinction Trap (`Neiva 2019`):** Do **NOT** confuse **Livingston’s Dilemma of Paraphrase** with a flat denial that films have *themes*. Livingston admits films contain philosophical *themes* and can *illustrate* philosophy; what his dilemma denies is **“bold” FAP**—the claim that films make *independent, distinctively cinematic* philosophical contributions.
+- **Recall Anchor:** **3 Skeptical Objections:** Livingston’s **Dilemma of Paraphrase** (banal vs. obscure) · Russell’s **Explicit Argument** demand · Smith’s **Artistic Ambiguity**.
+
+#### Cinematic Thought Experiments, Anti-Essentialism, and the Maieutic Model (Neiva 2019) `[Advanced]`
+*Primary Source:* Diana Neiva (2019), pp. 116–134; engaging Carroll, Wartenberg, Smuts, Cox & Levine
+
+- **Layer 1 — What Is It?** How does **Diana Neiva (2019)** rehabilitate **Film as Philosophy (FAP)** against Livingston, Russell, and Smith? She argues that once we reject **medium essentialism** and overly narrow prose-only metaphilosophy, films genuinely philosophize through two interconnected capacities: **(1) performing vivid audiovisual thought experiments** (`Carroll`, `Wartenberg`, `Smuts`) and **(2) functioning Socratically (maieutically)** by prompting spectators to actively reason, question assumptions, and generate philosophical realizations.
+- **Layer 2 — Why It Matters & Intuitive Analogy:** Plato’s *Meno* does not hand the reader a dry textbook summary; Socrates traps Meno in perplexity (*aporia*) so the reader must reconstruct the truth independently. Likewise, *Memento*’s backwards editing or *Rashomon*’s contradictory viewpoints do not print “Thesis 1: Memory underdetermines identity” on screen—instead, the editing puts the viewer inside **epistemic disorientation**, forcing genuine philosophical inference.
+- **Layer 3 — Deep Operational Mechanism:** Neiva (`2019, pp. 116–134`) constructs her positive defense across four interlocking moves:
+**(1) Rejecting Strict Medium Essentialism:** Skeptics often demand that for cinema to do philosophy, it must do something *no written text could ever do*. Drawing on **Noël Carroll** and **Aaron Smuts**, Neiva replies that *exclusivity* is a false standard: written dialogues and science-fiction novels also present thought experiments, yet cinema can perform certain thought experiments **more vividly, perceptually, and persuasively** via framing, sound design, and temporal montage.
+**(2) Refuting Livingston’s Dilemma of Paraphrase:** Paraphrasability does **not** render a film philosophically worthless! Just as **Descartes’s Evil Demon** or **Judith Jarvis Thomson’s Violinist** can be paraphrased in secondary articles without stripping the *original* thought experiment of its philosophical force, paraphrasing *The Matrix* or *Moon* simply translates its **screened thought experiment** into academic prose.
+**(3) Answering the Explicitness Objection via Thought Experiments & Counterexamples:** Following **Thomas Wartenberg**, films establish philosophical claims non-explicitly by serving as **counterexamples** to universal theories (e.g., *Moon* or *Memento* challenging naïve bodily/memory criteria of personal identity) or **existential explorations**.
+**(4) The Maieutic / Socratic Dimension:** Films operate *maieutically*—eliciting philosophical reflection in the audience through deliberate narrative gaps, unreliable narrators (*Rashomon*), and tragic dilemmas (*Gone Baby Gone*), proving that philosophy resides in **rational inquiry prompted by the work**, not solely in printed syllogisms.
+- **Layer 4 — Dialectical Objections & Replies:** A lingering worry (pressed by **Cox & Levine** and **Livingston**) asks: if the *viewer* supplies the explicit argument after leaving the theater, isn’t it the *philosopher-viewer* doing philosophy rather than the *film itself*? Defenders respond that **all** philosophical texts—including Plato’s aporetic dialogues or Wittgenstein’s *Investigations*—co-produce understanding only through an active reader’s reasoning; authorship of a structured philosophical provocation suffices for genuine philosophical agency.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** **Expert Synthesis Trap (`Neiva 2019`):** Notice Neiva’s balanced conclusion: she does **NOT** prove that *every* superhero blockbuster is a philosophical treatise, nor that all debates are settled forever. Her precise thesis is **negative-metaphilosophical**: the canonical objections leveled against FAP are **NOT “definite” (insurmountable)** once philosophy itself is recognized as pluralistic—encompassing thought experiments, counterexamples, and Socratic midwifery alongside formal deduction.
+- **Recall Anchor:** **Drop Medium Essentialism** (distinctively good ≠ exclusively unique) + **Paraphrase ≠ Redundancy** + **Screened Thought Experiments & Maieutic Provocation**.
+
+#### Argument Reconstructions (Unit 1)
+
+##### McClelland’s Demarcation Between Philosophy of Film and Philosophy through Film (*Thomas McClelland*, “The Philosophy of Film and Film as Philosophy,” Cinema 2 (2011), pp. 11–35)
+1. P1 (Divergence of Inquiry Targets): Philosophy of film investigates the ontological, perceptual, emotional, and aesthetic nature of the cinematic medium itself (cinema as philosophical object).
+2. P2 (Agency of Philosophical Vehicle): Philosophy through film investigates perennial philosophical problems—such as external-world skepticism, personal identity, free will, and moral responsibility—by deploying cinematic narratives and techniques as vehicles of inquiry.
+3. P3 (Functional Asymmetry): Clarifying how cinema represents, engages emotion, and structures viewer attention (philosophy of film) explains the mechanism through which films can serve as persuasive thought experiments (philosophy through film), yet the two domains ask non-identical core questions.
+- **Bridge Inference:** Two philosophical subfields whose foundational questions and targets of explanation differ—one examining the nature of a medium, the other deploying that medium to probe independent philosophical problems—must be conceptually distinguished even when mutually illuminating.
+- **Conclusion (⊢):** Therefore, **Philosophy *of* Film** and **Philosophy *through* Film** are distinct philosophical enterprises, and evaluating **Film as Philosophy (FAP)** requires showing how cinematic form functions as an epistemic vehicle rather than merely an aesthetic object.
+- **Classic Objection:** Formalist film theorists argue that cinema is purely an expressive audiovisual art form whose meaning cannot be separated into “aesthetic medium” versus “philosophical content” without distorting the artwork.
+- **Counter-Reply:** McClelland maintains that distinguishing analytical questions does not ignore cinematic form; on the contrary, *how* framing, editing, and sound operate is essential to understanding how cinema delivers philosophical insight in a distinctively filmic manner.
+
+##### Neiva’s Refutation of Livingston’s Dilemma of Paraphrase (*Diana Neiva*, “Are There Definite Objections to Film as Philosophy?: Metaphilosophical Considerations” (2019), pp. 116–134)
+1. P1 (Livingston’s Fork): Skeptics claim that either (a) a film’s philosophical content can be paraphrased into prose—making the film philosophically redundant—or (b) it cannot be paraphrased, making it rationally unintelligible as philosophy.
+2. P2 (Parallels in Written Philosophy): Classic verbal thought experiments (e.g., Descartes’s Evil Demon, Nozick’s Experience Machine) and literary dialogues (Plato) can be summarized in prose without rendering the original imaginative scenario philosophically worthless.
+3. P3 (Rejection of Medium Essentialism): Doing philosophy well through a medium does not require exclusive access to an unparaphrasable technique; a film can articulate thought experiments and counterexamples more vividly and persuasively through audiovisual immersion.
+- **Bridge Inference:** If a criterion condemning cinema (paraphrasability = redundancy, or non-exclusivity = non-philosophy) would equally condemn canonical written philosophical thought experiments, that criterion is metaphilosophically flawed.
+- **Conclusion (⊢):** Therefore, **Livingston’s dilemma of paraphrase is NOT a definite refutation of Film as Philosophy**: films can genuinely philosophize via paraphrasable yet uniquely compelling audiovisual thought experiments and Socratic provocation.
+- **Classic Objection:** Skeptics respond that verbal thought experiments still sit inside explicit written essays specifying the exact thesis being tested, whereas films leave viewers guessing without thesis statements.
+- **Counter-Reply:** Neiva notes that Socratic dialogues and aporetic thought experiments deliberately withhold explicit thesis statements to stimulate autonomous reasoning—making cinematic ambiguity a **maieutic philosophical strength**, not an automatic disqualifier.
+
+#### Technical Lexicon (Unit 1)
+
+| Term | Tradition | Literal Sense | Technical Meaning | Source |
+|---|---|---|---|---|
+| **Philosophy of Film** | Aesthetics / Analytic Film Theory (McClelland 2011) | Philosophical inquiry taking cinema as its object. | Branch of aesthetics examining what film is (ontology), photographic representation, cinematic narration, authorship, and spectators’ cognitive/emotional engagement with moving images. | Thomas McClelland (2011), Cinema 2: 11–35 |
+| **Film as Philosophy (FAP)** | Metaphilosophy of Cinema (McClelland 2011; Neiva 2019) | Cinema functioning directly as a philosophical practice. | The thesis that films—via narrative, montage, framing, and audiovisual perspective—can do genuine philosophical work (conducting thought experiments, formulating counterexamples, prompting Socratic insight) rather than merely illustrating textbooks. | McClelland (2011), pp. 11–35; Neiva (2019), pp. 116–134 |
+| **Dilemma of Paraphrase** | FAP Skepticism (Paisley Livingston; analyzed by Neiva 2019) | Two-horned trap over translating film content into prose. | The skeptical objection holding that if a film’s philosophical point is paraphrasable in words it is non-cinematic/banal, whereas if it is strictly tied to unparaphrasable film techniques it cannot count as articulable philosophy. | Diana Neiva (2019), pp. 116–134 |
+| **Medium Essentialism & Maieutic Method** | Metaphilosophy (Neiva 2019; Socratic Tradition) | Medium uniqueness dogma vs. intellectual “midwifery” (*maieutikē*). | Medium essentialism assumes an art form must possess strictly exclusive properties to achieve philosophical value; the maieutic (Socratic) model instead treats films as provoking viewers into actively reasoning toward philosophical insight. | Diana Neiva (2019), pp. 116–134 |
+
+### Unit 2: Skepticism, Truth and Relativism
+
+Explores radical epistemic doubt, appearance versus reality, and theories of truth and relativism through **Mary Litch & Amy Karofsky (2015)** (*Philosophy through Film*, “Truth: *Hilary and Jackie*,” pp. 9–33; “Skepticism: *The Matrix*, *Inception*,” pp. 34–64), complemented by Indian and Japanese cinema (**Aankhon Dekhi** and **Rashomon**) alongside **David Hume (*Treatise* I.4.7)**, **Richard Popkin (1979)**, and **Meiland & Krausz (1982)**.
+
+#### Cartesian Skepticism, Reality vs. Appearance, and Dream Hypotheses `[Basic]`
+*Primary Source:* Mary Litch & Amy Karofsky (2015), Philosophy through Film, pp. 34–64; Descartes Meditations I–II; Hume Treatise I.4.7
+
+- **Layer 1 — What Is It?** In *“Skepticism: The Matrix, Inception”* (`2015, pp. 34–64`), **Litch and Karofsky** define **external-world skepticism** as the philosophical challenge questioning whether any of our beliefs about physical reality can ever be known with certainty. Because every sensory experience of an external tree or table could in principle be duplicated internally—by a vivid **dream** (*Inception*), a simulated neural computer (**The Matrix**), or an **Evil Demon / Brain-in-a-Vat (BIV)**—our senses alone cannot prove that appearance matches reality. *Aankhon Dekhi* pushes the everyday mirror image: Bauji insists he will believe *only* what he sees with his own eyes, exposing how hyper-skeptical rejection of testimony (*śabda*) collides with lived knowledge.
+- **Layer 2 — Why It Matters & Intuitive Analogy:** Suppose you wake up from a dream so realistic that you briefly check your phone for messages that never happened. If a dream can feel 100% real *while you are inside it*, how do you certify with absolute certainty that right now is not another layer of simulation or dream? *The Matrix* updates Descartes’s 17th-century Evil Demon into a neuro-interactive computer prison; *Inception* raises the stakes by nesting dreams inside dreams until Mal loses the anchor distinguishing real death from waking up.
+- **Layer 3 — Deep Operational Mechanism:** Litch & Karofsky (`pp. 34–64`) trace the exact logical anatomy of Cartesian skepticism across the three syllabus films:
+**(1) The Indistinguishability Premise (*The Matrix* & *Inception*):** No internal qualitative feature reliably separates veridical waking perception from flawless simulation or lucid dreaming (*Morpheus: “What is real? How do you define ‘real’?”*). If everything you see, taste, and touch inside the Matrix feels identical to baseline reality, sensory evidence cannot rule out the BIV hypothesis.
+**(2) The Epistemic Closure Step:** If I *know* that `I have two hands`, and knowing `I have two hands` entails knowing `I am not a handless Brain-in-a-Vat in a pod`, then failing to rule out the BIV destroys everyday empirical knowledge (`¬K(¬Skeptical Scenario) → ¬K(Everyday World)`).
+**(3) The Totem Trap (*Inception*):** Cobb uses a spinning top to test whether he is dreaming—yet **Litch & Karofsky** highlight the fatal flaw: if Cobb is already inside a dream, the *dream itself* could simulate the top falling over! Any sensory test conducted inside the system begs the question.
+**(4) Radical First-Person Empiricism (*Aankhon Dekhi*):** Rajat Kapoor’s *Aankhon Dekhi* shifts skepticism from cosmic simulation to ordinary social epistemology: Bauji vows to trust *only* immediate personal perception (*pratyakṣa*) and reject all second-hand testimony (*śabda* / authority). Though liberating him from mindless rumor and superstition, his dogmatic refusal of others’ experience exposes the impossibility of living without epistemic trust—culminating in his ecstatic yet fatal leap of direct experience.
+- **Layer 4 — Dialectical Objections & Replies:** Pragmatists and **David Hume (*Treatise* I.4.7)** object that radical Cartesian doubt is psychologically unlivable: once we step out of the study into backgammon and dining with friends, natural **custom and habit** sweep skepticism away. Even Morpheus tells Neo that if “real” means merely electrical signals interpreted by the brain, simulated steak tastes indistinguishable—yet Neo still refuses comfortable illusion over harsh truth, showing human flourishing values **authentic contact with reality** over mere phenomenological pleasure.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** **Exam Trap Shield (`Inception` & `Aankhon Dekhi`):** First, **never claim Cobb’s totem solves Cartesian skepticism**: inside *Inception*, a totem is merely an internal coherence check against *someone else’s* dream architecture—it **cannot** defeat global dreaming or BIV skepticism because the demon/dreamer could forge the totem’s behavior too! Second, distinguish **Cartesian methodic doubt** (doubting *all* beliefs temporarily to find an indubitable foundation) from **Pyrrhonian skepticism** (suspending judgment perpetually for tranquility, *ataraxia*).
+- **Recall Anchor:** **Indistinguishability + Closure = Skepticism.** *The Matrix* = BIV/Evil Demon · *Inception* = Totem begs the question · *Aankhon Dekhi* = Hyper-empiricism rejecting testimony.
+
+#### Epistemological Responses to Skepticism: Rationalism, Empiricism & Externalism `[Intermediate]`
+*Primary Source:* Litch & Karofsky (2015), pp. 34–64; Hume (1978), Treatise I.4.7; Popkin (1979)
+
+- **Layer 1 — What Is It?** After *The Matrix* and *Inception* spring the skeptical trap, **Litch and Karofsky (2015, pp. 34–64)** survey the classical and contemporary philosophical escape routes: **Descartes’s Rationalist *Cogito***, **Locke’s Representative Realism**, **Berkeley’s Subjective Idealism**, **Hume’s Naturalistic Skepticism**, **Moore’s Common-Sense Realism**, and **Putnam’s Semantic Externalism**.
+- **Layer 2 — Why It Matters & Intuitive Analogy:** If skepticism is an escaped tiger, philosophers have tried four very different cages: Descartes builds a fortress from pure reason (“I think, therefore I am”); Locke bets that sensory copies resemble hidden physical causes; Berkeley simply turns off the physical world altogether (“everything real *is* ideas in minds!”); and Putnam claims the very words “brain in a vat” inside a Matrix cannot even refer to real brains and vats!
+- **Layer 3 — Deep Operational Mechanism:** Litch & Karofsky (`pp. 34–64`) compare how each epistemology fares against *The Matrix*:
+**(1) Rationalism (Descartes):** *Cogito, ergo sum* (“I think, therefore I am”) survives even the Evil Demon because doubting proves a doubter exists; Descartes then tries to guarantee external reality via a non-deceiving God—vulnerable to the **Cartesian Circle** (using clear and distinct reason to prove God, who guarantees clear and distinct reason).
+**(2) Representative Empiricism (Locke):** We perceive *ideas* (representations) caused by mind-independent matter. Yet *The Matrix* exposes Locke’s fatal gap (**veil of perception**): if we never step outside our mental screen to compare copy with original, how do we know the cause is rocks and trees rather than code?
+**(3) Idealism (Berkeley):** Eliminate mind-independent matter (*esse est percipi*—to be is to be perceived). In a Berkeleian universe, consistent sensory ideas *are* reality—though *The Matrix* breaks this because human pods and machines *do* exist physically outside the software.
+**(4) Humean Naturalism & Semantic Externalism (Putnam):** **Hume** concedes reason cannot refute skepticism, relying on psychological habit. **Hilary Putnam** argues via **causal theories of reference** that a lifelong Brain-in-a-Vat using the word “vat” refers to *simulated image-vats*, not real glass vats—making the utterance *“I am a BIV”* necessarily false when uttered by an envatted mind (though critics note a *recently* envatted person like Neo still retains original reference!).
+- **Layer 4 — Dialectical Objections & Replies:** **G. E. Moore** famously raised two hands and argued: *“Here is one hand; therefore an external world exists—which is far more certain than any skeptic’s abstract premise!”* Skeptics retort that Moore begs the question: a BIV or dreamer inside *Inception* would equally experience raising two apparent hands without refuting the simulation.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** **Exam Precision Trap (`Putnam vs. Neo`):** Putnam’s Semantic Externalism only blocks the **always-envatted BIV** whose words never touched real physical objects. Neo in *The Matrix*—or a **recently envatted** brain kidnapped yesterday—*does* possess causal ties to real vats and physical brains, so Putnam’s linguistic trick **cannot** protect recently envatted agents!
+- **Recall Anchor:** **Descartes** (*Cogito*/Circle) · **Locke** (Veil of Perception) · **Berkeley** (*Esse est percipi*) · **Hume** (Habit) · **Putnam** (Reference fails for lifelong BIV).
+
+#### Truth, Perspectivism, and Relativism (Hilary and Jackie & Rashomon) `[Advanced]`
+*Primary Source:* Litch & Karofsky (2015), pp. 9–33; Meiland & Krausz (1982), Relativism: Cognitive and Moral
+
+- **Layer 1 — What Is It?** In *“Truth: Hilary and Jackie”* (`2015, pp. 9–33`), **Litch and Karofsky** distinguish between **theories of truth** (what makes a belief true: Correspondence, Coherence, Pragmatism) and **Relativism** (the claim that truth or justification is never absolute, but holds only relative to an individual, culture, or conceptual framework). Both *Hilary and Jackie* and Akira Kurosawa’s *Rashomon* narrate the *same* past events through sharply contradictory eyewitness accounts—challenging viewers to decide whether **objective truth exists behind biased perspectives** or **truth itself fractures into multiple realities**.
+- **Layer 2 — Why It Matters & Intuitive Analogy:** Imagine two sisters recounting childhood: one remembers basking in the shadow of a prodigy; the prodigy remembers crushing loneliness and begging for her sister’s love (*Hilary and Jackie*). Or imagine four witnesses at a murder trial telling four self-serving versions of the same forest encounter (*Rashomon*). Does conflicting testimony prove there is **no single fact of the matter** (alethic relativism), or simply that **human bias clouds access** to an objective truth we may never fully recover (epistemic fallibilism)?
+- **Layer 3 — Deep Operational Mechanism:** Litch & Karofsky (`pp. 9–33`) and **Meiland & Krausz (1982)** provide four essential analytical distinctions:
+**(1) Three Classical Theories of Truth:**
+  - *Correspondence Theory:* A proposition `p` is true iff it corresponds to an objective mind-independent fact/state of affairs (intuitive in *Rashomon*—either the samurai died by dagger or by sword, regardless of anyone’s story).
+  - *Coherence Theory:* `p` is true iff it coheres consistently within a comprehensive system of beliefs (fragile when *both* Tajomaru’s and the wife’s accounts seem internally coherent).
+  - *Pragmatic Theory:* `p` is true iff it works successfully in practice/inquiry.
+**(2) Epistemic Relativism vs. Alethic (Truth) Relativism:**
+  - **Epistemic / Perspectival Relativism (Weak):** Different observers hold different *justified beliefs or interpretations* given their limited evidence, emotions, and vantage points (*Hilary and Jackie* shows each sister’s emotional truth shapes how she experienced shared events).
+  - **Alethic / Cognitive Relativism (Strong):** There is *no* objective truth—the *very same proposition* `p` can literally be **true-for-A** and **false-for-B**.
+**(3) The *Rashomon* Effect & Self-Refutation:** *Rashomon* exposes ego-driven distortion (each speaker—bandit, wife, samurai ghost, even the woodcutter—rewrites the crime to protect vanity or hide theft). Yet Kurosawa’s ending (rescuing the abandoned infant) hints that genuine moral reality endures beneath dishonest narratives, avoiding total nihilism.
+**(4) The Classical Self-Refutation Argument (Plato’s *Theaetetus*):** If *“All truth is relative”* (`T_rel`) is itself only “true-for-the-relativist,” then its denial is “true-for-the-absolutist,” leaving the relativist unable to assert relativism universally without self-contradiction.
+- **Layer 4 — Dialectical Objections & Replies:** Sophisticated relativists (**Meiland & Krausz 1982**) attempt to evade self-refutation by distinguishing **first-order empirical claims** (which are framework-relative) from **second-order meta-claims**, or by softening alethic relativism into **conceptual-scheme relativism** (truth depends on how a language carves up facts). Realists reply that even if categories are human-chosen, once a sentence’s meaning is fixed (`“The dagger pierced the chest”`), reality—not preference—determines its truth value.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** **Exam Distinction Trap (`Hilary and Jackie` & `Rashomon`):** Never lazily summarize *Rashomon* or *Hilary and Jackie* as “proving that everyone has their own truth, so objective truth doesn’t exist!” Distinguish **(a) psychological/emotional perspective** (how an identical event *felt* to Hilary vs. Jackie), **(b) epistemic underdetermination** (we lack reliable evidence to know which witness lied), and **(c) alethic relativism** (contradictory physical events both literally happened). Conflicting testimony demonstrates **(a) and (b)**, NOT **(c)**!
+- **Recall Anchor:** **Correspondence** (fact) ≠ **Coherence** (web) · **Epistemic Relativism** (perspectives/justification differ) ≠ **Alethic Relativism** (truth itself is relative; faces self-refutation).
+
+#### Argument Reconstructions (Unit 2)
+
+##### The Skeptical Argument from Sensory Indistinguishability (*The Matrix* & *Inception*) (*René Descartes / Litch & Karofsky*, Philosophy through Film (2015), pp. 34–64)
+1. P1 (Epistemic Closure Principle): If an agent S knows that p (e.g., “I am sitting in a real café in Paris”), and S knows that p entails ¬q (e.g., “I am not dreaming or envatted in the Matrix”), then S must know that ¬q.
+2. P2 (Sensory Indistinguishability): Any internal perceptual evidence—including *Inception*-style totems or sensory checks—available while awake could be identically duplicated inside a flawless dream or neural simulation (q).
+3. P3 (Failure to Rule Out Skeptical Hypothesis): Because no internal test non-circularly rules out q, S does not know that ¬q.
+- **Bridge Inference:** By Modus Tollens applied to Epistemic Closure (`(K(p) → K(¬q)) ∧ ¬K(¬q) ⊢ ¬K(p)`), failure to know the negation of a skeptical alternative destroys knowledge of everyday external-world claims.
+- **Conclusion (⊢):** Therefore, **S does not know that the external physical world exists as it appears** (external-world skepticism holds unless Closure or Indistinguishability is broken).
+- **Classic Objection:** G. E. Moore (Common-Sense Realism) reverses the Modus Tollens into Modus Ponens: “I know with far greater certainty that here are two hands than I accept any abstract skeptical premise—therefore, I know I am not a Brain-in-a-Vat!”
+- **Counter-Reply:** Litch & Karofsky observe that Moore’s reversal merely asserts what the skeptic challenges; inside *The Matrix* or *Inception*, a simulated Neo or dreaming Mal would utter Moore’s exact words with identical subjective certainty.
+
+##### The Anti-Relativist Distinction & Self-Refutation Argument (*Hilary and Jackie* & *Rashomon*) (*Litch & Karofsky / Plato (*Theaetetus* Tradition)*, Philosophy through Film (2015), pp. 9–33; Meiland & Krausz (1982))
+1. P1 (Conflicting Testimony vs. Metaphysical Contradiction): In *Rashomon* and *Hilary and Jackie*, witnesses offer incompatible accounts due to emotional bias, self-preservation, and limited memory—establishing *epistemic* disagreement, not that contradictory physical facts simultaneously occurred.
+2. P2 (Universal Formulation of Global Alethic Relativism): Global alethic relativism asserts thesis R: “Every proposition is true only relative to a perspective/framework, and never objectively true simpliciter.”
+3. P3 (Self-Referential Dilemma): Either R itself is objectively true (refuting R’s universal claim that *nothing* is objectively true) or R is merely true relative to the relativist’s perspective (in which case the objectivist’s denial ¬R is equally true-for-the-objectivist).
+- **Bridge Inference:** Any universal epistemological thesis that undermines its own conditions of objective assertion—or allows its direct negation equal validity—is dialectically self-defeating.
+- **Conclusion (⊢):** Therefore, **global alethic relativism is untenable**, and cinematic clashes of perspective (*Hilary and Jackie*, *Rashomon*) instead reveal **epistemic perspectivism and fallibilism** within a shared reality.
+- **Classic Objection:** Relativists reply that R applies only to first-order empirical/moral claims and excludes meta-level logical principles—or that *Rashomon* genuinely leaves no single factual truth accessible to spectators.
+- **Counter-Reply:** Restricting R makes an ad hoc exception sparing one’s own pet dogma; moreover, Kurosawa’s *Rashomon* shows the woodcutter confessing shame over stealing the dagger—implying an **actual concealed event** against which every lie is measured.
+
+#### Technical Lexicon (Unit 2)
+
+| Term | Tradition | Literal Sense | Technical Meaning | Source |
+|---|---|---|---|---|
+| **Methodological (Cartesian) Skepticism** | Early Modern Epistemology (Descartes; Litch & Karofsky 2015) | Strategic universal doubt seeking unshakeable certainty. | Using extreme hypotheses (Dreaming, Evil Demon, Brain-in-a-Vat as in *The Matrix* and *Inception*) to test whether any belief survives doubt and can anchor secure knowledge. | Litch & Karofsky (2015), pp. 34–64 |
+| **Correspondence vs. Coherence Theory of Truth** | Alethic Philosophy (Litch & Karofsky 2015) | Matching external reality vs. fitting an internal belief network. | Correspondence defines truth as agreement between a statement and mind-independent facts; Coherence defines truth as mutual logical consistency and support across a wider system of beliefs. | Litch & Karofsky (2015), pp. 9–33 |
+| **Epistemic vs. Alethic Relativism** | Epistemology & Metaphysics (Meiland & Krausz 1982; Litch & Karofsky 2015) | Relativity of *justification/perspective* vs. relativity of *truth itself*. | Epistemic relativism holds that standards of justification or vantage points vary across observers (*Hilary and Jackie*); alethic relativism claims the truth-value of a proposition itself depends on the perceiver or culture (*true-for-X*). | Litch & Karofsky (2015), pp. 9–33; Meiland & Krausz (1982) |
+| **Pratyakṣa vs. Śabda (Aankhon Dekhi)** | Indian Epistemology (*Pramāṇa* Theory applied to Film) | “Seen with one’s own eyes” (direct perception) vs. verbal testimony. | In *Aankhon Dekhi*, Bauji adopts extreme *pratyakṣa*-only empiricism, rejecting *śabda* (reliable testimony) and inherited authority—dramatizing the classical tension over whether human knowledge can survive without testimonial trust. | Unit 2 Syllabus Film: Aankhon Dekhi; Litch & Karofsky (2015) |
+
+### Unit 3: Problem of Evil, Free Will, Determinism and Moral Responsibility
+
+Examines causal determinism, human freedom, manipulation, and moral accountability alongside the problem of evil and protest theodicy through **Mary Litch & Amy Karofsky (2015)** (*Philosophy through Film*, “Free Will, Determinism, and Moral Responsibility: *Memento*, *Minority Report*,” pp. 120–144; “The Problem of Evil: *The Seventh Seal*, *God on Trial*,” pp. 198–222), **Dirk Pereboom (2001)** (*Living Without Free Will*), **John Perry (1999)**, and the syllabus films **Kya Kehna**, **The Rapture** (listed with clerical typo *“The Rupture”* in the DU PDF), and **Earth 1947**.
+
+#### Hard Determinism, Libertarianism, and Compatibilism (Minority Report & Memento) `[Basic]`
+*Primary Source:* Litch & Karofsky (2015), pp. 120–144; Dirk Pereboom (2001), Living Without Free Will
+
+- **Layer 1 — What Is It?** In *“Free Will, Determinism, and Moral Responsibility”* (`2015, pp. 120–144`), **Litch and Karofsky** define **determinism** as the thesis that every event—including every human choice—is completely necessitated by antecedent physical causes and natural laws. This generates three rival views on **free will and moral responsibility**: **(1) Hard Determinism** (determinism is true, so free will and ultimate moral blame are illusions); **(2) Libertarianism** (we possess genuine free will—ability to do otherwise—so determinism must be false); and **(3) Compatibilism / Soft Determinism** (free will means acting from our own uncoerced desires and reasons, which remains compatible with causal determinism).
+- **Layer 2 — Why It Matters & Intuitive Analogy:** In *Minority Report*, “PreCrime” police arrest citizens *before* they commit murder based on precognitive visions. If the future murder is already guaranteed by causal forces, punishing John Anderton *before* he acts feels like punishing a falling rock—yet if John can deliberately choose *not* to pull the trigger once forewarned, then foreknowledge did not strictly determine his act! Meanwhile, *Memento*’s Leonard Shelby suffers anterograde amnesia: every 15 minutes his memory resets, leaving his future self helplessly steered by Polaroids and tattoos left by his past self.
+- **Layer 3 — Deep Operational Mechanism:** Litch & Karofsky (`pp. 120–144`) dissect how *Minority Report* and *Memento* test the core axioms of free will:
+**(1) The Principle of Alternative Possibilities (PAP) & *Minority Report*:** Classic libertarianism demands *“I could have done otherwise”* (PAP). PreCrime assumes future killings are causally fixed. Yet Agatha’s pivotal line—*“You have a choice”*—when Anderton confronts Leo Crow exposes a paradox: either PreCrime’s deterministic picture was false (Anderton genuinely possessed an open fork to spare Crow), or even foreknowledge acts as a new causal input changing his choice.
+**(2) Compatibilism & Second-Order Volitions (*Harry Frankfurt*):** Compatibilists argue freedom does **not** require breaking physical causation; it requires **acting without external coercion in harmony with your own endorsed desires** (first-order desire aligned with second-order reflection).
+**(3) Manipulation & Loss of Agency (*Memento* & *Pereboom 2001*):** *Memento* dramatically stages **manipulation and broken rational agency**. Leonard cannot form new memories, and—worse—deliberately writes misleading clues (`“Don’t believe his lies”`) to weaponize his future amnesiac self into killing Teddy. **Dirk Pereboom (2001)** uses progressive manipulation scenarios (*Four-Case Argument*) to argue that if an agent controlled by neuroscientists/memories lacks moral responsibility, then an agent wholly shaped by genetic/environmental causes outside their control lacks ultimate moral desert too (**Hard Incompatibilism**).
+- **Layer 4 — Dialectical Objections & Replies:** Compatibilists counter **Pereboom** by distinguishing **ordinary rational responsiveness** from **covert external hijacking** (*Memento*’s manipulated Polaroids or *Minority Report*’s framed setup): an agent whose desires reflect her own long-term character and values—rather than amnesia manipulation or neural brainwashing—remains legitimately praise- and blameworthy even in a deterministic cosmos.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** **Exam Distinction Trap (`Fatalism vs. Determinism`):** Never confuse **Causal Determinism** (every event follows necessarily from prior causes + laws of nature, `P + L ⊢ E`) with **Logical Fatalism** (the claim that *regardless* of what choices or causes occur, an outcome will happen anyway, as in an inescapable prophecy). Notice that in *Minority Report*, **foreknowledge of a conditional future** changes the causal chain once Anderton sees his own future!
+- **Recall Anchor:** **Hard Determinism** (`Det ∧ ¬FW`) · **Libertarianism** (`¬Det ∧ FW`) · **Compatibilism** (`Det ∧ FW`) · *Minority Report* = PreCrime vs. Choice · *Memento* = Manipulation/Agency.
+
+#### Social Conditioning, Frankfurt Cases, and Moral Responsibility (Kya Kehna) `[Intermediate]`
+*Primary Source:* Litch & Karofsky (2015), pp. 120–144; Pereboom (2001); Syllabus Film: Kya Kehna
+
+- **Layer 1 — What Is It?** While sci-fi cinema tests determinism through precognition (*Minority Report*) or amnesia (*Memento*), the Indian film **Kya Kehna** explores **social determinism and moral responsibility** within everyday patriarchal conditioning. When Priya becomes pregnant outside marriage and is abandoned by Rahul while pressured by family and community to abort or hide in shame, her refusal to surrender—choosing instead to bear and raise her child on her own moral terms—dramatizes the clash between **causal social pressures** and **responsible autonomous agency**.
+- **Layer 2 — Why It Matters & Intuitive Analogy:** Imagine two people blaming their upbringing: Rahul treats patriarchal privilege and peer expectations as an excuse to desert Priya (“what else could I do?”), whereas Priya faces the *far heavier* weight of ostracism and still claims authorship of her choice. *Kya Kehna* asks a sharp compatibilist question: do social conditioning and cultural scripts rob us of moral blameworthiness, or do we retain **reasons-responsiveness** and **character integrity** even under intense social constraint?
+- **Layer 3 — Deep Operational Mechanism:** Connecting **Litch & Karofsky (`pp. 120–144`)**, **Pereboom (2001)**, and **Kya Kehna** clarifies three subtleties of **Moral Responsibility**:
+**(1) Frankfurt-Style Counterexamples (Responsibility without PAP):** Harry Frankfurt argued that an agent can be **morally responsible even if she could not have done otherwise**. Suppose a controller (or PreCrime system) monitors your brain ready to force you to kill if you hesitate—but you choose to kill entirely on your own, so the controller never intervenes. You lacked alternative possibilities, yet acted wholly from your own will!
+**(2) Sourcehood vs. Leeway Freedom:** *Memento* and *Kya Kehna* highlight **sourcehood** (am *I* the authentic author of this action?): Leonard’s past self plants false evidence so his future self is *not* the transparent rational source of his killing, whereas Priya deliberates through anguish and owns her maternal choice (*source compatibilism*).
+**(3) Pereboom’s Hard Incompatibilism (`2001`) & Restorative Justice:** Even if ultimate desert-based blame (retributive punishment) fades under hard determinism, Pereboom shows we can still practice **quarantine/incapacitation, moral protest, and reform**—just as *Kya Kehna* replaces punitive social shaming with compassionate family transformation.
+- **Layer 4 — Dialectical Objections & Replies:** Hard determinists object that **even Priya’s courageous resilience** was ultimately produced by temperament, love, and family values she did not create from scratch (*“you cannot pull yourself up by your own moral bootstraps”*—Galen Strawson’s Basic Argument). Compatibilists reply that responsibility requires **rational ownership** and **responsiveness to moral reasons** here and now, not godlike self-creation *causa sui*.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** **Exam Precision Trap (`Memento`’s Moral Paradox):** In *Memento*, is **Leonard** morally responsible for killing Teddy? Separate **Leonard-at-the-moment-of-shooting** (epistemically deceived by an engineered Polaroid and false license plate—arguably *non-culpable* locally due to amnesia) from **earlier-Leonard** who *deliberately manipulated his own future ignorance* (“I’m not a killer, I’m someone looking for a killer”)—a classic case of **tracing moral responsibility** back to a prior free self-deception!
+- **Recall Anchor:** **Frankfurt Cases** = Sourcehood without PAP · **Tracing Responsibility** (*Memento*) · **Social Conditioning vs. Moral Courage** (*Kya Kehna*).
+
+#### The Problem of Evil and Protest Theodicy (The Seventh Seal, God on Trial, The Rapture, Earth 1947) `[Advanced]`
+*Primary Source:* Litch & Karofsky (2015), pp. 198–222; John Perry (1999), Dialogue on Good, Evil and the Existence of God
+
+- **Layer 1 — What Is It?** In *“The Problem of Evil: The Seventh Seal, God on Trial”* (`2015, pp. 198–222`), **Litch and Karofsky** examine the sharpest challenge to classical theism: if God is **omnipotent** (all-powerful), **omniscient** (all-knowing), and **omnibenevolent** (all-good), how can horrendous natural and moral **evil** exist? The syllabus deepens this clash across four stark films: *The Seventh Seal* (the Black Plague and divine silence), *God on Trial* (Auschwitz inmates placing God on formal legal trial), *The Rapture* (note official PDF typo *“The Rupture”*—protesting a God who allows tragic suffering and rejects defiant human integrity), and *Earth 1947* (Partition’s brutal sectarian slaughter shattering childhood innocence).
+- **Layer 2 — Why It Matters & Intuitive Analogy:** In *God on Trial*, Jewish prisoners in Auschwitz-Birkenau do not merely ask politely why bad things happen; they convene a rabbinic court (*din Torah*) and reach a chilling verdict: **God is guilty of breaching the Covenant**. Why? Because even if humans caused the Holocaust through evil choices, an all-powerful protector who watches millions of innocents burn in silence seems either powerless or complicit—a horror echoed in *Earth 1947* as neighbors turn into murderous mobs during Partition.
+- **Layer 3 — Deep Operational Mechanism:** Litch & Karofsky (`pp. 198–222`) and **John Perry (1999)** distinguish two versions of the Problem of Evil and four theological replies:
+**(1) Logical Problem of Evil (J. L. Mackie):** Claims the triad *(God is omnipotent ∧ God is omnibenevolent ∧ Evil exists)* is **strictly logically contradictory**, because a wholly good, all-powerful creator would eliminate all evil.
+**(2) Evidential Problem of Evil (William Rowe):** Grants logical possibility in principle, yet argues the **sheer scale, intensity, and gratuitousness** of suffering (e.g., Auschwitz in *God on Trial*, Plague agony in *The Seventh Seal*, Partition massacres in *Earth 1947*) makes theism overwhelmingly improbable.
+**(3) Alvin Plantinga’s Free Will Defense:** Rebuts the *logical* problem by arguing it is logically impossible even for omnipotence to create creatures with **genuine libertarian freedom** who are *forced* always to choose good; **moral evil** stems from human abuse of free will, a precondition for authentic love.
+**(4) John Hick’s Soul-Making Theodicy:** Views the world as a “vale of soul-making” requiring real hardship, risk, and epistemic distance from God so humans can mature in courage and compassion.
+**(5) Protest Theodicy & Moral Rejection (*The Rapture* & *God on Trial*):** Even if Hick or Plantinga explains *some* hardship, **horrendous gratuitous evil** fractures tidy justifications. In *The Rapture*, Sharon refuses to pretend God’s plan is loving after tragedy, preferring exclusion from heaven over worshiping an unjust deity; in *God on Trial*, the prisoners still pray *after* convicting God—embodying **protest faith** rather than smug rationalization.
+- **Layer 4 — Dialectical Objections & Replies:** Critics press two devastating rejoinders against standard theodicies: **(i) Natural Evil (*The Seventh Seal*’s Black Plague, childhood disease)** cannot easily be blamed on *human* free will (unless attributed implausibly to fallen angels), and **(ii) Disproportionate Gratuitous Evil (*God on Trial*, *Earth 1947*)**: even if free will and soul-making explain minor struggles, burning children in Auschwitz or massacring Partition refugees destroys rather than “makes” souls, mocking tidy teleology.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** **Exam Distinction Trap (`Defense vs. Theodicy` & `PDF Typo`):** Never conflate a **Defense** (Plantinga: showing mere *logical consistency*—that evil *might* have a morally sufficient reason so the logical problem fails) with a **Theodicy** (Hick/Leibniz: attempting to specify God’s *actual* morally sufficient reason for permitting evil). Also remember when citing the syllabus: the official DU PDF prints *“The Rupture”*, referring to Michael Tolkin’s **The Rapture (1991)** on faith, loss, and defiance.
+- **Recall Anchor:** **Logical** (Mackie: contradiction) vs. **Evidential** (Rowe: improbable gratuitous evil) · **Defense** (Plantinga) vs. **Theodicy** (Hick) · **Protest** (*God on Trial*, *The Rapture*, *Earth 1947*).
+
+#### Argument Reconstructions (Unit 3)
+
+##### The Incompatibilist Consequence Argument vs. Compatibilism (*Minority Report* & *Memento*) (*Peter van Inwagen / Dirk Pereboom (*Living Without Free Will*)*, Litch & Karofsky (2015), pp. 120–144; Pereboom (2001))
+1. P1 (Fixity of Past & Laws): No human agent has any power to alter the distant past (before her birth) or the fundamental laws of nature.
+2. P2 (Deterministic Entailment): Under determinism, every human choice—such as John Anderton’s apparent impulse to shoot Leo Crow in *Minority Report*—is a logically necessary consequence of the distant past plus the laws of nature.
+3. P3 (Transfer of Powerlessness): If an agent has no control over X, and X necessarily entails Y, then the agent has no ultimate control over Y (echoed in *Memento*’s manipulated memory loops and *Pereboom*’s Four-Case Manipulation Argument).
+- **Bridge Inference:** Lack of control is closed under deterministic implication (`NoControl(Past ∧ Laws) ∧ □((Past ∧ Laws) → Action) ⊢ NoControl(Action)`).
+- **Conclusion (⊢):** Therefore, **if determinism is true, no human agent possesses leeway freedom to do otherwise**, undermining retributive moral responsibility (*Incompatibilism*).
+- **Classic Objection:** Compatibilists (Harry Frankfurt, Daniel Dennett) reject P3 or deny that “freedom” requires breaking physical causation: acting from one’s own endorsed, uncoerced values (*like Priya’s principled decision in Kya Kehna*) suffices for moral responsibility.
+- **Counter-Reply:** Pereboom responds that even “uncoerced” internal desires were ultimately produced by genetic and environmental causes outside the agent’s control, differing only superficially from *Memento*-style covert manipulation.
+
+##### Mackie’s Logical Problem of Evil vs. Plantinga’s Free Will Defense (*God on Trial* & *Earth 1947*) (*J. L. Mackie / Alvin Plantinga (analyzed by Litch & Karofsky)*, Litch & Karofsky (2015), pp. 198–222; Perry (1999))
+1. P1 (Classical Theistic Triad): God exists and is omnipotent (able to do anything logically possible), omniscient, and wholly omnibenevolent (opposed to every evil).
+2. P2 (Mackie’s Bridge Premise): A wholly good being always eliminates every evil it can, and an omnipotent being has no limits—so if God existed, zero evil would occur.
+3. P3 (Reality of Horrendous Evil): Horrendous moral and natural evils—such as the Black Plague (*The Seventh Seal*), Auschwitz (*God on Trial*), and Partition slaughter (*Earth 1947*)—unquestionably exist.
+- **Bridge Inference:** An inconsistent triad (`God is All-Powerful ∧ God is All-Good ∧ Evil Exists`) cannot all be true simultaneously; observing Evil forces rejecting at least one divine attribute.
+- **Conclusion (⊢):** Therefore, **the classical omnipotent, omnibenevolent God does not exist** (unless a hidden logically possible justification breaks P2).
+- **Classic Objection:** Alvin Plantinga’s **Free Will Defense** refutes P2: even omnipotence cannot logically create genuinely *free* creatures while guaranteeing they never choose evil, and a world with morally significant freedom outweighs an automaton world.
+- **Counter-Reply:** Evidential critics (**William Rowe**) and protest narratives (*God on Trial*, *The Rapture*, *Earth 1947*) reply that even granting free will in general, **excessive, soul-crushing atrocities** (torturing infants, mass genocide) far exceed anything needed for free agency or soul-making.
+
+#### Technical Lexicon (Unit 3)
+
+| Term | Tradition | Literal Sense | Technical Meaning | Source |
+|---|---|---|---|---|
+| **Hard Determinism & Hard Incompatibilism** | Metaphysics of Agency (Pereboom 2001; Litch & Karofsky 2015) | Strict causal necessity excluding moral free will. | Hard Determinism asserts determinism is true and incompatible with free will/moral desert; Pereboom’s Hard Incompatibilism adds that even quantum indeterminism fails to give us ultimate self-originating control. | Litch & Karofsky (2015), pp. 120–144; Pereboom (2001) |
+| **Compatibilism (Soft Determinism)** | Action Theory (Frankfurt; Litch & Karofsky 2015) | Freedom and determinism peacefully co-existing. | The view that free will and moral responsibility are compatible with causal determinism because freedom consists in acting smoothly from one’s own uncoerced, reasons-responsive desires rather than violating physical laws. | Litch & Karofsky (2015), pp. 120–144 |
+| **Logical vs. Evidential Problem of Evil** | Philosophy of Religion (Mackie; Rowe; Litch & Karofsky 2015) | Strict contradiction vs. probabilistic disconfirmation. | The Logical problem argues God’s omnipotence/goodness and evil’s existence are *logically inconsistent*; the Evidential problem grants bare logical possibility yet argues horrific, apparently pointless suffering (*God on Trial*, *Earth 1947*) makes God’s existence improbable. | Litch & Karofsky (2015), pp. 198–222; John Perry (1999) |
+| **Defense vs. Theodicy (Free Will & Soul-Making)** | Philosophy of Religion (Plantinga; Hick; Litch & Karofsky 2015) | Demonstrating *possibility* vs. explaining God’s *actual* justification. | A Defense (Plantinga) offers a *possible* world where God and evil coexist to defeat logical contradiction; a Theodicy (Hick’s Soul-Making) tries to articulate God’s *actual* moral purpose for permitting suffering. | Litch & Karofsky (2015), pp. 198–222 |
+
+### Unit 4: Exploring the issue of Personal Identity, Ethical dilemmas and Existentialism
+
+Unites metaphysics of the self, normative ethics, and existential meaning through **Mary Litch & Amy Karofsky (2015)** (*Philosophy through Film*, “Personal Identity: *Memento*, *Moon*,” pp. 65–91; “Ethics: *Crimes and Misdemeanors*, *Gone Baby Gone*,” pp. 145–176; “Existentialism: *The Seventh Seal*, *Crimes and Misdemeanors*, *Leaving Las Vegas*,” pp. 223–240), **Walter Kaufmann (1975)**, **Andrew Kowalski (2012)**, and the Indian films **Vikram Vedha**, **Ship of Theseus**, **Anand**, and **Gharaunda**.
+
+#### Personal Identity: Body, Memory, and Parfitian Fission (Moon, Memento, Vikram Vedha, Ship of Theseus) `[Basic]`
+*Primary Source:* Litch & Karofsky (2015), pp. 65–91; Syllabus Films: Moon, Memento, Vikram Vedha, Ship of Theseus
+
+- **Layer 1 — What Is It?** In *“Personal Identity: Memento, Moon”* (`2015, pp. 65–91`), **Litch and Karofsky** ask what makes you **numerically the same person** across time despite constant physical and mental change. Four main theories compete: the **Soul Theory** (same immaterial substance), the **Bodily/Brain Theory** (continuous biological organism or functioning brain), **Locke’s Psychological/Memory Criterion** (continuous conscious memory links), and **Derek Parfit’s Reductionism** (strict numerical identity does not matter; what matters is **Relation R**—psychological connectedness and continuity, which can branch in cases of cloning or fission).
+- **Layer 2 — Why It Matters & Intuitive Analogy:** The classical **Ship of Theseus** puzzle (reimagined in Anand Gandhi’s film *Ship of Theseus* through organ transplantation—cornea, liver, kidney) asks: if every plank or organ is gradually replaced, is the resulting ship or body still the *same* entity? *Moon* turns this into an existential shock: Sam-1 and Sam-2 wake up on a lunar base with *identical childhood memories of Tess and Eve*, yet occupy *two distinct cloned bodies*. Both cannot be the original Earth Sam! Meanwhile, *Memento* asks whether Leonard—whose conscious memory resets every 15 minutes—remains the same accountable person as pre-accident Leonard.
+- **Layer 3 — Deep Operational Mechanism:** Litch & Karofsky (`pp. 65–91`) test each identity criterion across the four syllabus films:
+**(1) Bodily Continuity & *Ship of Theseus*:** If identity tracks the living organism (*Animalism / Bodily Criterion*), gradual replacement (*Ship of Theseus*) preserves identity only via unbroken biological life—yet *Moon*’s clones share zero bodily continuity with original Sam on Earth despite feeling 100% “him” from the inside.
+**(2) Locke’s Memory Criterion & *Memento*:** Locke identifies personhood with consciousness reaching backward via memory (`P2 at t2 = P1 at t1 iff P2 remembers P1’s experiences`). *Memento* challenges Locke: Leonard remembers his life *before* the incident but retains zero episodic memory of actions taken twenty minutes ago—forcing him to rely on *external prosthetic tattoos and Polaroids*, raising Thomas Reid’s famous **Transitivity Objection** (if General C remembers Officer B, and B remembers Boy A, yet C forgets A, Locke violates `A=B ∧ B=C → A=C`).
+**(3) Parfit’s Fission & *Moon*:** Because **identity is strictly one-to-one** (`X = Y`), cloning Sam Bell produces **one-to-many branching (fission)**: Sam-1 and Sam-2 are *qualitatively* identical psychologically to original Sam, yet *numerically distinct* from each other and from Earth-Sam. Parfit concludes **identity is NOT what matters in survival**; what matters is psychological connectedness (**Relation R**).
+**(4) Narrative & Moral Identity (*Vikram Vedha*):** Beyond metaphysics of re-identification, *Vikram Vedha* probes *narrative self-constitution*—Vikram’s rigid binary identity as an infallible “good cop” dissolves as Vedha’s moral riddles force him to confront complicity and reconstruct who he truly is.
+- **Layer 4 — Dialectical Objections & Replies:** Defenders of **Animalism** (Eric Olson) object that Locke and Parfit confuse *personhood* (a temporary psychological phase) with *what we essentially are* (human animals): just as a fetus or Alzheimer’s patient lacks episodic memory yet remains the same living organism, Leonard in *Memento* remains one continuous human body even when his memory fails.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** **Exam Precision Trap (`Numerical vs. Qualitative Identity`):** In *Moon*, Sam-1 and Sam-2 are **qualitatively very similar** (sharing identical DNA and implanted memories of Earth) while being **numerically two distinct individuals**! Never write “Sam-1 and Sam-2 are the exact same person”; write that *Moon* vividly stages **Parfitian fission**, proving psychological continuity alone cannot preserve one-to-one numerical identity.
+- **Recall Anchor:** **Numerical ≠ Qualitative** · *Ship of Theseus* = Gradual Replacement · *Memento* = Memory Gaps/Transitivity · *Moon* = **Parfitian Fission (Relation R)**.
+
+#### Ethical Dilemmas: Gyges, Moral Luck, and Tragic Choices (Crimes and Misdemeanors, Gone Baby Gone, Ship of Theseus) `[Intermediate]`
+*Primary Source:* Litch & Karofsky (2015), pp. 145–176; Kowalski (2012); Syllabus Films: Crimes and Misdemeanors, Gone Baby Gone, Ship of Theseus
+
+- **Layer 1 — What Is It?** In *“Ethics: Crimes and Misdemeanors, Gone Baby Gone”* (`2015, pp. 145–176`), **Litch and Karofsky** test the foundations of morality when doing wrong goes unpunished and doing right causes devastation. *Crimes and Misdemeanors* stages Plato’s **Ring of Gyges** challenge: after ophthalmologist Judah Rosenthal arranges his mistress Dolores’s murder, he suffers brief guilt—then prospers peacefully without remorse or cosmic punishment, asking **“Why be moral if you can get away with crime?”** Conversely, *Gone Baby Gone* and *Ship of Theseus* confront agonizing **tragic choices** between Deontology (rights/integrity) and Utilitarianism (overall welfare).
+- **Layer 2 — Why It Matters & Intuitive Analogy:** Think of the clash in *Gone Baby Gone*: detective Patrick Kenzie discovers that four-year-old Amanda—kidnapped from a neglectful, drug-addicted mother—is now thriving safely in a loving police captain’s home. Returning Amanda obeys **the law and parental rights (Deontology)** while risking ruining her childhood; leaving her in the loving kidnapper’s home maximizes **Amanda’s happiness (Utilitarianism)** while validating kidnapping and lying to her mother. Both choices break something sacred.
+- **Layer 3 — Deep Operational Mechanism:** Litch & Karofsky (`pp. 145–176`) and **Andrew Kowalski (2012)** analyze three core moral frameworks across these films:
+**(1) Psychological/Ethical Egoism & Ring of Gyges (*Crimes and Misdemeanors*):** Glaucon challenges Socrates: people act justly *only* out of fear of getting caught. Judah expects *“the eyes of God”* to strike him down; when no lightning falls and his life flourishes, Judah concludes morality is a human invention—confirming Bernard Williams’s concept of **moral luck** (where external outcome alters our life trajectory beyond pure will) unless virtue itself constitutes inner flourishing (*eudaimonia*).
+**(2) Utilitarianism vs. Kantian Deontology (*Gone Baby Gone*):** Patrick’s partner Angie argues purely on **act-utilitarian consequences** (*Amanda will be safer and happier with Captain Doyle*). Patrick rejects her via **Kantian duty and promise-keeping**: a person cannot be used merely as a means to engineering a “better” household, and breaking truth/justice destroys moral trust.
+**(3) Integrity vs. Survival Complicity (*Ship of Theseus*):** *Ship of Theseus* presents two vivid ethical dilemmas: *(i)* Lawyer **Maitreya** refuses life-saving cirrhosis drugs tested on animals out of strict non-violence (*ahiṃsā* / deontological integrity) until confronting his own mortality; *(ii)* Stockbroker **Navin** discovers his transplanted kidney came from an impoverished laborer (Shankar) deceived into illegal organ trafficking—forcing Navin to grapple with **moral complicity** and restitution rather than comfortable consumer ignorance.
+- **Layer 4 — Dialectical Objections & Replies:** Utilitarians accuse Patrick in *Gone Baby Gone* (and strict *ahiṃsā* purists in *Ship of Theseus*) of **rule-worship or moral narcissism**—putting abstract clean hands ahead of an innocent child’s safety or a living human’s survival. Kantians reply that abandoning universal rights whenever an outcome looks “better” turns human lives into replaceable welfare receptacles and invites paternalistic kidnapping by anyone feeling morally superior.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** **Exam Distinction Trap (`Moral Luck` & `Gyges`):** In *Crimes and Misdemeanors*, Judah’s unpunished success does **NOT** prove ethical relativism or prove his murder was *morally right*! Rather, it tests Plato’s foundational question—**is justice intrinsically worthwhile for the soul even when injustice receives all worldly rewards?**—exposing the gap between **worldly prudence** and **moral integrity**.
+- **Recall Anchor:** *Crimes and Misdemeanors* = **Ring of Gyges** (why be moral unpunished?) · *Gone Baby Gone* = **Kantian Rights vs. Utilitarian Welfare** · *Ship of Theseus* = **Integrity vs. Complicity**.
+
+#### Existentialism: Absurdity, Bad Faith, and Authentic Meaning (The Seventh Seal, Crimes and Misdemeanors, Leaving Las Vegas, Anand, Gharaunda) `[Advanced]`
+*Primary Source:* Litch & Karofsky (2015), pp. 223–240; Walter Kaufmann (1975); Syllabus Films: Anand, Gharaunda
+
+- **Layer 1 — What Is It?** In *“Existentialism: The Seventh Seal, Crimes and Misdemeanors, Leaving Las Vegas”* (`2015, pp. 223–240`), **Litch and Karofsky** (paired with **Walter Kaufmann 1975**) define **existentialism** around Jean-Paul Sartre’s maxim **“existence precedes essence”**: human beings possess no pre-written cosmic script or fixed divine purpose; thrown into an indifferent or silent universe (**the Absurd**), we experience **anguish** over radical freedom and must create authentic meaning in the face of certain death rather than fleeing into **bad faith (*mauvaise foi*)**.
+- **Layer 2 — Why It Matters & Intuitive Analogy:** If God stays silent—like the empty sky above Antonius Block in *The Seventh Seal* or the cold universe of *Crimes and Misdemeanors*—does human life turn into worthless dust? Compare two contrasting responses: Ben in *Leaving Las Vegas* embraces self-annihilation inside an absurd world, whereas Anand in Hrishikesh Mukherjee’s *Anand*—facing terminal cancer within months—fills every remaining hour with infectious warmth, wit, and solidarity (*“Babu Moshai, zindagi badi honi chahiye, lambi nahi”*), creating intense existential value precisely because time is short!
+- **Layer 3 — Deep Operational Mechanism:** Litch & Karofsky (`pp. 223–240`) and **Kaufmann (1975)** trace four existential themes across European, American, and Indian cinema:
+**(1) Anguish, Silence of God, and “One Meaningful Deed” (*The Seventh Seal*):** Block plays chess with Death to buy time for certainty about God—yet finds only silence. His authentic victory arrives not in metaphysical proof, but in a **freely chosen moral act**: distracting Death so the humble jugglers Jof and Mia escape to live joyfully in earthly presence.
+**(2) Cosmic Indifference & Self-Creation (*Crimes and Misdemeanors*):** Professor Levy’s voiceover captures existential responsibility: the universe may be cold and silent, yet *human beings* invest it with love and moral value—contrasting **bad faith** (Judah convincing himself he had “no choice” and forgetting guilt) with Cliff’s imperfect refusal to sell out integrity.
+**(3) The Absurd & Authentic Revolt (*Camus* & *Leaving Las Vegas*):** **Albert Camus** defines the **Absurd** as the clash between our craving for ultimate meaning and an uncaring cosmos. Camus rejects both *physical suicide* and *philosophical suicide* (blind leaps into comforting dogma), urging **revolt, freedom, and passion**. *Leaving Las Vegas* tests the dark edge where Ben chooses rapid self-destruction yet experiences brief, non-judgmental acceptance with Sera.
+**(4) Indian Existential Cinema (*Anand* & *Gharaunda*):** *Anand* embodies **Nietzschean *amor fati* and Camusian affirmation**—transforming terminal illness from gloomy despair into relational joy without religious escapism. Conversely, Bhimsain’s *Gharaunda* captures **urban existential alienation and anguish**: Sudip and Chhaya’s dream of a modest home collides with ruthless capitalist scarcity, forcing agonizing choices between **authentic love** and **instrumental self-betrayal (bad faith)** for survival.
+- **Layer 4 — Dialectical Objections & Replies:** Religious existentialists (**Søren Kierkegaard**) critique secular existentialism like Sartre’s and Camus’s for assuming self-created finite projects can satisfy infinite human longing without a **leap of faith** into the transcendent. Conversely, Marxists critique pure Sartrean individualism for underestimating how material class structures—vividly portrayed in *Gharaunda*’s housing crisis—severely constrain concrete human freedom.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** **Exam Precision Trap (`Existentialism ≠ Nihilism`):** Never confuse **Existentialism** with **Nihilism**! Nihilism claims life *has no meaning and none can exist*; Existentialism claims there is no *pre-given objective essence*, which shifts the **burden and dignity of creating meaning** onto our own free choices—exemplified by Block saving Jof and Mia in *The Seventh Seal* and Anand’s life-affirming courage in *Anand*.
+- **Recall Anchor:** **Existence Precedes Essence** → **Anguish / Bad Faith** ≠ **Authentic Meaning** (*The Seventh Seal* = One Meaningful Deed · *Anand* = Affirmation facing Death · *Gharaunda* = Alienation).
+
+#### Argument Reconstructions (Unit 4)
+
+##### Parfit’s Fission Argument Against Strict Numerical Identity as “What Matters” (*Moon*) (*Derek Parfit (applied by Litch & Karofsky)*, Litch & Karofsky (2015), Philosophy through Film, pp. 65–91)
+1. P1 (Lockean Criterion Assumption): Personal identity across time consists in psychological connectedness and continuity (shared memories, character traits, intentions—Relation R).
+2. P2 (The Fission / Cloning Case in *Moon*): On the lunar base, Sam-1 and Sam-2 both possess full psychological continuity (Relation R) with the original Earth Sam Bell—carrying the same childhood memories, love for Tess, and personality.
+3. P3 (Logic of Numerical Identity): Numerical identity is strictly transitive and one-to-one (`(X = Z ∧ Y = Z) → X = Y`). Yet Sam-1 and Sam-2 talk, bleed, and argue as two physically distinct persons (`Sam-1 ≠ Sam-2`).
+- **Bridge Inference:** One original person cannot be numerically identical to two mutually distinct contemporaneous persons; hence either Relation R is not identical with numerical identity, or neither clone is strictly Earth-Sam.
+- **Conclusion (⊢):** Therefore, **strict one-to-one numerical identity breaks down in duplication/fission**, showing that **what practically matters in survival is Relation R (psychological continuity)** rather than an indivisible metaphysical ego (*Moon*).
+- **Classic Objection:** Bodily/Animalist theorists (**Eric Olson**) object that neither clone carries biological continuity with Earth-Sam’s organism—so Sam-1 and Sam-2 are simply new human animals loaded with counterfeit memories, leaving numerical identity wholly intact via biology.
+- **Counter-Reply:** Parfitians reply that even if you split a single *brain’s* two hemispheres into two bodies (preserving partial biological continuity for *both*), the identical one-to-many contradiction recurs—confirming that Relation R, not rigid numerical identity, grounds personal concern.
+
+##### Sartre’s Existentialist Argument from Radical Freedom Against Bad Faith (*The Seventh Seal* & *Crimes and Misdemeanors*) (*Jean-Paul Sartre (analyzed by Litch & Karofsky / Kaufmann)*, Litch & Karofsky (2015), pp. 223–240; Kaufmann (1975))
+1. P1 (Existence Precedes Essence): Humans lack a pre-ordained divine essence or built-in script dictating their values or moral destiny (*no guaranteed cosmic referee in Crimes and Misdemeanors* or *The Seventh Seal*).
+2. P2 (Condemned to Freedom): Even refusing to choose, obeying custom, or blaming circumstances (*Judah claiming “I had no choice”* or *Gharaunda’s compromises*) is itself a free choice.
+3. P3 (Bad Faith vs. Authenticity): Denying one’s own freedom by pretending to be a helpless puppet of fate, society, or biology constitutes **bad faith (*mauvaise foi*)**.
+- **Bridge Inference:** Where no external essence determines human action, full moral authorship rests irreducibly upon the agent’s lived choices.
+- **Conclusion (⊢):** Therefore, **humans are radically responsible for generating authentic meaning and moral value** through committed action facing mortality (*Block’s saving Jof and Mia; Anand’s solidarity in the face of death*).
+- **Classic Objection:** Determinists and Marxist critics argue that intense trauma, poverty (*Gharaunda*), or brain chemistry sharply restrict real options, making “radical absolute freedom” an exaggeration.
+- **Counter-Reply:** Sartre distinguishes **facticity** (unselected brute constraints—illness in *Anand*, housing scarcity in *Gharaunda*) from **transcendence** (how one responds to and interprets that situation); freedom always operates *within* a concrete situation, yet never vanishes into passive thinghood.
+
+#### Technical Lexicon (Unit 4)
+
+| Term | Tradition | Literal Sense | Technical Meaning | Source |
+|---|---|---|---|---|
+| **Numerical vs. Qualitative Identity** | Metaphysics of Persons (Litch & Karofsky 2015) | Being *one and the same entity* vs. sharing *identical features*. | Two clones in *Moon* are qualitatively near-identical (same DNA, memories, habits) yet numerically two distinct beings; conversely, an aged adult and infant are qualitatively dissimilar yet numerically the same single person. | Litch & Karofsky (2015), pp. 65–91 |
+| **Relation R & Fission (Parfit)** | Reductionist Personal Identity (Derek Parfit; Litch & Karofsky 2015) | Psychological connectedness/continuity even under branching. | Parfit’s thesis that survival value lies in Relation R (overlapping memories, intentions, and character links) rather than strict one-to-one numerical identity—illustrated by *Moon*’s cloning and *Ship of Theseus*’s replacement puzzles. | Litch & Karofsky (2015), pp. 65–91 |
+| **Ring of Gyges & Moral Luck** | Ethical Theory (Plato Republic II; Bernard Williams; Litch & Karofsky 2015) | Invisibility from punishment vs. luck shaping moral standing. | Plato’s Ring of Gyges tests whether morality is valued for its own sake when crimes escape detection (*Crimes and Misdemeanors*); moral luck captures how factors outside an agent’s control affect moral outcomes and assessment. | Litch & Karofsky (2015), pp. 145–176 |
+| **Bad Faith (Mauvaise Foi) & The Absurd** | Existentialism (Sartre; Camus; Kaufmann 1975; Litch & Karofsky 2015) | Self-deceptive flight from freedom; mismatch between longing and cosmic silence. | Bad faith is lying to oneself by treating free choices as forced necessities; the Absurd (Camus) arises when human desire for clear meaning confronts a silent universe—answered authentically by revolt and solidarity (*The Seventh Seal*, *Anand*) rather than evasion. | Litch & Karofsky (2015), pp. 223–240; Kaufmann (1975) |
+
+---
+
+## 3. Multiple-Choice Question Bank (20 Items)
+
+### Q1. [Unit 1 · Basic · Conceptual] Philosophy of Film vs. Philosophy through Film (McClelland 2011)
+*Source: Thomas McClelland (2011), Cinema 2: 11–35*
+
+According to **Thomas McClelland (2011)**, which inquiry belongs properly to **Philosophy *of* Film** rather than **Philosophy *through* Film**?
+
+- **(A)** Investigating the ontology of photographic moving images and why viewers experience genuine fear toward fictional screen monsters.
+- **(B)** Using *The Matrix* as a thought experiment to evaluate whether external-world skepticism refutes empirical knowledge.
+- **(C)** Analyzing *Gone Baby Gone* to weigh Kantian parental rights against utilitarian welfare in tragic moral choices.
+- **(D)** Examining *Moon* to test whether psychological continuity suffices for numerical personal identity under cloning.
+
+**Correct Answer:** **(A)** — McClelland (2011) distinguishes **Philosophy *of* Film**—a branch of aesthetics examining the cinematic medium itself (its ontology, perception, authorship, and paradox of fiction)—from **Philosophy *through* Film** (using cinema as a vehicle to investigate general philosophical problems such as skepticism, ethics, or personal identity).
+**Key Takeaway:** **McClelland (2011):** Philosophy *of* Film studies **cinema as an aesthetic object**; Philosophy *through* Film deploys **cinema as a philosophical medium**.
+
+- *Distractor (B) — Subject–Medium Inversion:* Mentions *The Matrix*, which is famous in film-philosophy courses. **Refutation:** Evaluating external-world skepticism via *The Matrix* uses film to do epistemology (**Philosophy *through* Film**), not aesthetics of cinema.
+- *Distractor (C) — Ethical Vehicle Conflation:* Examines a film closely, which sounds like film criticism. **Refutation:** Weighing Kantianism vs. utilitarianism via *Gone Baby Gone* practices normative ethics *through* film, not ontology or aesthetics *of* film.
+- *Distractor (D) — Metaphysical Vehicle Conflation:* Focuses on a sci-fi film scenario. **Refutation:** Testing Locke and Parfit via *Moon* uses cinema as a metaphysical thought experiment (**Philosophy *through* Film**).
+
+### Q2. [Unit 1 · Intermediate · Assertion-Reason] Livingston’s Dilemma of Paraphrase (Neiva 2019)
+*Source: Diana Neiva (2019), pp. 116–134*
+
+**Assertion [A]:** According to Paisley Livingston’s “problem of paraphrase,” bold claims that cinema independently produces philosophy face a fatal two-horned dilemma.
+**Reason [R]:** If a film’s insight can be translated into prose arguments it is philosophically redundant/banal, whereas if it resides exclusively in unparaphrasable visuals it cannot be articulated or rationally evaluated as philosophy.
+
+- **(A)** [A] is true, [R] is true, and [R] is NOT the correct explanation of [A].
+- **(B)** [A] is true, [R] is true, and [R] IS the exact explanation of [A].
+- **(C)** [A] is true, but [R] is false because Livingston endorses unparaphrasable visual truths as superior philosophy.
+- **(D)** [A] is false, because Livingston argues every Hollywood narrative film creates original propositional arguments.
+
+**Correct Answer:** **(B)** — Diana Neiva (2019) reconstructs **Livingston’s dilemma of paraphrase** precisely along these two horns: *(1)* paraphrasability supposedly makes cinema redundant/illustrative rather than distinctively philosophical; *(2)* strict unparaphrasability blocks rational articulation. [R] explains [A] accurately (even though Neiva herself subsequently critiques the dilemma!).
+**Key Takeaway:** **Livingston’s Fork:** Paraphrasable = banal/non-cinematic; Unparaphrasable = non-philosophical. Neiva refutes this fork via thought experiments!
+
+- *Distractor (A) — Causal Disconnect Trap:* Correctly recognizes both [A] and [R] are true, yet hesitates on their logical link. **Refutation:** [R] literally spells out the two horns defining Livingston’s problem of paraphrase, directly explaining [A].
+- *Distractor (C) — Mystical Visualism Trap:* Confuses Livingston’s skepticism with romantic art theory praising ineffable images. **Refutation:** Livingston treats unparaphrasable visual effects as failing the rational articulability required by philosophy.
+- *Distractor (D) — Pro-FAP Reversal:* Mistakes Livingston for a radical defender of bold Film as Philosophy. **Refutation:** Livingston is one of the foremost **skeptics** of bold Film as Philosophy, restricting cinema mostly to illustrative or modest roles.
+
+### Q3. [Unit 1 · Advanced · Multi-Statement] Neiva’s (2019) Defense Against Skeptical Objections
+*Source: Diana Neiva (2019), pp. 116–134*
+
+Consider the following statements regarding **Diana Neiva’s (2019)** metaphilosophical defense of **Film as Philosophy (FAP)**:
+**I.** Neiva rejects strict **medium essentialism**, arguing a film need not possess an *exclusively* unique philosophical device to perform thought experiments distinctively well.
+**II.** Paraphrasing a film’s philosophical thought experiment no more invalidates the film than summarizing Descartes’s Evil Demon in a lecture invalidates *Meditations I*.
+**III.** Films operate **maieutically (Socratically)** by provoking viewers to generate inferences, rather than printing deductive syllogisms on screen.
+
+Which of the statements above are **CORRECT**?
+
+- **(A)** I and II only
+- **(B)** II and III only
+- **(C)** I, II, and III
+- **(D)** I only
+
+**Correct Answer:** **(C)** — All three propositions capture **Neiva’s (2019)** core rebuttal to Livingston, Russell, and Smith: she drops medium essentialism (drawing on Carroll and Smuts), defends paraphrasable **screened thought experiments** (Wartenberg/Carroll), and emphasizes the **maieutic/Socratic** prompting of audience reasoning.
+**Key Takeaway:** **Neiva’s Triad:** Anti-Essentialism + Thought-Experiment Parity + Maieutic Prompting = No *definite* objections defeat FAP.
+
+- *Distractor (A) — Propositional-Only Bias:* Suspicious of Statement III because Socratic dialogues lack formal syllogisms. **Refutation:** Neiva explicitly highlights the **maieutic/Socratic model** against Bruce Russell’s narrow explicitness demand.
+- *Distractor (B) — Uniqueness Dogma Retention:* Assumes FAP *must* defend strict medium essentialism to be interesting. **Refutation:** Neiva shows medium essentialism is a trap created by skeptics; dropping it strengthens FAP.
+- *Distractor (D) — Incomplete Synthesis:* Recognizes anti-essentialism yet misses how Neiva handles paraphrase and Socratic method. **Refutation:** Both thought-experiment paraphrase parity (II) and Socratic provocation (III) are central pillars of Neiva (2019).
+
+### Q4. [Unit 1 · Expert · Formal-Logic] Deconstructing the Anti-FAP Syllogism (Neiva 2019)
+*Source: Diana Neiva (2019), pp. 116–134*
+
+Let `P(x)` = “work *x* states explicit deductive arguments in prose,” `T(x)` = “work *x* conducts a philosophical thought experiment or Socratic provocation,” and `Φ(x)` = “work *x* does genuine philosophy.”
+Which formal critique **BEST** represents **Diana Neiva’s (2019)** diagnosis of Bruce Russell’s explicitness objection (`∀x (Φ(x) → P(x))`)?
+
+- **(A)** Neiva accepts `∀x (Φ(x) → P(x))` and concludes that *neither* films nor Plato’s dialogues count as philosophy.
+- **(B)** Neiva argues `∀x (T(x) → P(x))`, claiming films actually contain hidden prose essays inside their subtitles.
+- **(C)** Neiva replaces logic with pure emotion, asserting `∀x (Φ(x) → ¬P(x))` so written treatises cannot do philosophy.
+- **(D)** Neiva rejects the narrow metaphilosophical premise `∀x (Φ(x) → P(x))` and defends a pluralistic sufficiency criterion `T(x) → Φ(x)` encompassing screened thought experiments and maieutic cinema.
+
+**Correct Answer:** **(D)** — Neiva shows that skeptical objections like Bruce Russell’s rely on an overly restrictive **necessary condition** (`∀x (Φ(x) → P(x))`). By pointing to accepted non-treatise philosophical forms (thought experiments, counterexamples, aporetic Socratic dialogues), she defends `T(x) → Φ(x)` without denying prose philosophy.
+**Key Takeaway:** **Metaphilosophical Pivot:** Skeptics smuggle in `Philosophy ⇒ Prose Explicitness`; Neiva shows `Screened Thought Experiment / Maieutic Inquiry ⇒ Philosophy`.
+
+- *Distractor (A) — Scorched-Earth Concession:* Notices Plato’s dialogues aren’t prose treatises and draws the absurd conclusion that Plato isn’t philosophy. **Refutation:** Plato is a **counterexample** refuting `∀x (Φ(x) → P(x))`, not a casualty of it!
+- *Distractor (B) — Literal Prose Reduction:* Tries to save films by pretending movies secretly are essays. **Refutation:** Thought experiments work imaginatively and audiovisually without literally being prose treatises.
+- *Distractor (C) — Anti-Analytic Overcorrection:* Assumes defending cinema requires attacking written analytical philosophy. **Refutation:** Neiva advocates **metaphilosophical pluralism**, never excluding written treatises (`P(x)`).
+
+### Q5. [Unit 1 · Intermediate · Primary-Text] Interaction Between Philosophy of Film and Film as Philosophy (McClelland 2011)
+*Source: Thomas McClelland (2011), Cinema 2: 11–35*
+
+How does **Thomas McClelland (2011)** characterize the relationship between **Philosophy of Film** and **Film as Philosophy**?
+
+- **(A)** Although distinct inquiries—one investigating the nature of cinema, the other using cinema to explore general philosophy—understanding *how* film engages spectator perception and emotion (*Philosophy of Film*) illuminates *how* films succeed as philosophical vehicles (*Film as Philosophy*).
+- **(B)** Philosophy of Film is an outdated 20th-century mistake that has been completely replaced by watching Hollywood thrillers.
+- **(C)** Film as Philosophy applies strictly to silent documentaries, whereas Philosophy of Film studies only color cinematography.
+- **(D)** The two domains are mutually incompatible: engaging with a movie’s cinematography or sound design immediately destroys its philosophical value.
+
+**Correct Answer:** **(A)** — McClelland (2011) clarifies both the **conceptual distinction** between the two projects and their **productive bridge**: insights from philosophy *of* film (how cinematic framing, identification, and audiovisual immersion work on spectators) explain the distinctive power of doing philosophy *through* film.
+**Key Takeaway:** **McClelland’s Bridge:** Distinction ≠ Divorce—cinematic aesthetics enables cinematic philosophizing.
+
+- *Distractor (B) — Disciplinary Erasure Trap:* Overstates enthusiasm for Film as Philosophy. **Refutation:** Philosophy of Film remains a vibrant subfield of aesthetics alongside FAP.
+- *Distractor (C) — Arbitrary Genre Restriction:* Sounds like a technical taxonomy. **Refutation:** Neither subfield is restricted by sound era or documentary/fiction genre.
+- *Distractor (D) — Form–Content Dichotomy Fallacy:* Echoes Murray Smith’s worry about aesthetic absorption distracting from argument. **Refutation:** McClelland shows cinematic form is the very *vehicle* through which film conducts thought experiments.
+
+### Q6. [Unit 2 · Basic · Conceptual] Totem Epistemology & Dream Skepticism (*Inception* & *The Matrix*)
+*Source: Litch & Karofsky (2015), pp. 34–64*
+
+Why do **Mary Litch and Amy Karofsky (2015)** argue that Dom Cobb’s spinning top **totem** in *Inception* **cannot** definitively refute Cartesian dream skepticism?
+
+- **(A)** Because totems only work inside *The Matrix* where machines obey physical gravity laws.
+- **(B)** Because any sensory test conducted *inside* an experience—including watching a top spin or topple—could itself be flawlessly simulated by the dream or Evil Demon, begging the question.
+- **(C)** Because Cobb secretly uses Mal’s totem, proving Descartes’s *Cogito* is logically contradictory.
+- **(D)** Because *Inception* endorses Berkeley’s idealism, under which spinning tops have no physical reality anyway.
+
+**Correct Answer:** **(B)** — Litch & Karofsky (2015, pp. 34–64) point out that Cobb’s totem only detects whether *another* architect designed the dream (since only Cobb knows its exact weight); against **global Cartesian dream skepticism**, a sleeper’s own mind—or an Evil Demon—could simulate the top falling over cleanly, leaving external verification circular.
+**Key Takeaway:** **Internal Test Fallacy:** No sensory perception inside an experience can non-circularly prove the experience isn’t a dream/simulation.
+
+- *Distractor (A) — Cross-Film Mashup Trap:* Pairs the two Unit 2 skepticism films casually. **Refutation:** Totems belong strictly to *Inception*’s dream-sharing rules, and simulated gravity applies equally in *The Matrix*.
+- *Distractor (C) — Cogito Distortion Trap:* Uses plot trivia (Mal’s top) to jump to an unrelated philosophical falsehood. **Refutation:** Using Mal’s totem weakens Cobb’s *interpersonal* security, not Descartes’s *Cogito*, which remains indubitable even while dreaming.
+- *Distractor (D) — Berkeleian Misattribution:* Connects mind-dependent dreams to Berkeley. **Refutation:** *Inception* presupposes an objective physical waking world (planes, sedatives, limbo vs. reality), unlike pure Berkeleian idealism.
+
+### Q7. [Unit 2 · Intermediate · Assertion-Reason] Epistemic vs. Alethic Relativism (*Rashomon* & *Hilary and Jackie*)
+*Source: Litch & Karofsky (2015), pp. 9–33; Meiland & Krausz (1982)*
+
+**Assertion [A]:** The contradictory testimonies of the bandit, wife, samurai ghost, and woodcutter in Akira Kurosawa’s *Rashomon* demonstrate **epistemic perspectivism/fallibilism**, NOT necessarily **alethic relativism**.
+**Reason [R]:** Disagreement driven by vanity, self-interest, and limited vantage points shows we lack reliable *access* to what happened, without proving that mutually incompatible physical events both objectively occurred.
+
+- **(A)** [A] is true, [R] is true, and [R] is NOT the correct explanation of [A].
+- **(B)** [A] is false, because *Rashomon* proves the correspondence theory of truth is logically impossible.
+- **(C)** [A] is true, [R] is true, and [R] IS the exact explanation of [A].
+- **(D)** [A] is false, because Kurosawa literally depicts four parallel universes where all four accounts occurred.
+
+**Correct Answer:** **(C)** — Litch & Karofsky (pp. 9–33) emphasize separating **epistemic limits** (*who knows or remembers reliably?*) from **alethic relativism** (*truth itself varies per speaker*). In *Rashomon* and *Hilary and Jackie*, divergent accounts expose **emotional perspective and dishonest self-preservation** against a real event—not four contradictory physical realities.
+**Key Takeaway:** **Epistemic ≠ Alethic:** Conflicting witness testimony proves human bias/fallibility, NOT that contradictory claims are simultaneously true.
+
+- *Distractor (A) — Explanatory Separation Trap:* Recognizes both claims yet misses the direct logical link. **Refutation:** [R] directly explains *why* *Rashomon* establishes epistemic limitation rather than alethic relativism.
+- *Distractor (B) — Correspondence Collapse Fallacy:* Assumes uncertainty about the past invalidates correspondence truth. **Refutation:** Not knowing *which* witness corresponds to the facts presupposes there *is* an objective fact to correspond (or fail to correspond) to!
+- *Distractor (D) — Sci-Fi Multiverse Misreading:* Treats narrative flashbacks as literal branching timelines. **Refutation:** *Rashomon* depicts **liars and biased witnesses** protecting honor (even the woodcutter stole the pearl-inlaid dagger), not parallel universes.
+
+### Q8. [Unit 2 · Advanced · Multi-Statement] Classical Epistemological Responses & *Aankhon Dekhi*
+*Source: Litch & Karofsky (2015), pp. 34–64; Hume Treatise I.4.7; Aankhon Dekhi*
+
+Evaluate the following claims connecting **Unit 2 epistemologies** and syllabus films:
+**I.** In **John Locke’s** representative realism, *The Matrix* exposes the **veil of perception**: if we know only inner sensory ideas, we cannot verify that physical matter—rather than computer code—causes them.
+**II.** In **David Hume’s** *Treatise* (Book I, Part 4, Section VII), philosophical reason alone completely refutes external-world skepticism through deductive proof.
+**III.** In **Aankhon Dekhi**, Bauji’s vow to believe *only* what he sees with his own eyes illustrates radical personal empiricism (*pratyakṣa*-only) rejecting all testimonial knowledge (*śabda*).
+
+Which statements are **CORRECT**?
+
+- **(A)** I and II only
+- **(B)** II and III only
+- **(C)** I, II, and III
+- **(D)** I and III only
+
+**Correct Answer:** **(D)** — Statements **I** and **III** are accurate: Locke’s representative realism leaves the veil-of-perception gap exploited by *The Matrix*, and *Aankhon Dekhi*’s Bauji rejects testimony (*śabda*) for strict personal sight. Statement **II** is **FALSE**: in *Treatise* I.4.7, Hume admits **reason cannot defeat skepticism**—instead, **natural custom, habit, and active life** rescue us from skeptical paralysis.
+**Key Takeaway:** **Hume (*Treatise* I.4.7):** Reason yields skeptical crisis; **Nature / Habit / Backgammon** restores everyday belief.
+
+- *Distractor (A) — Rationalist Hume Inversion:* Remembers Hume answered skepticism and assumes he used deductive proof. **Refutation:** Hume is famous for arguing reason *deepens* skepticism (`Treatise` I.4.7); only non-rational **habit/custom** sustains belief.
+- *Distractor (B) — Hume Error + Locke Omission:* Recognizes *Aankhon Dekhi* accurately while misreading Hume. **Refutation:** Statement I is completely true of Locke’s veil of perception, while II reverses Hume’s position.
+- *Distractor (C) — Uncritical All-True Trap:* All three sentences sound academic and plausible. **Refutation:** Hume never claims deductive reason refutes external-world skepticism.
+
+### Q9. [Unit 2 · Expert · Formal-Logic] Putnam’s Semantic Externalism & Self-Refutation of Alethic Relativism
+*Source: Litch & Karofsky (2015), pp. 9–64*
+
+Consider two formal arguments from Unit 2:
+*(1)* **The Self-Refutation of Global Alethic Relativism** (`R`: “All propositions are true *only* relative to a perspective”): if `R` is asserted as objectively true, `¬R`; if `R` is only true relative to the relativist, then `¬R` is equally valid relative to the objectivist.
+*(2)* **Putnam’s BIV Proof**: A lifelong Brain-in-a-Vat’s word “vat” refers to *simulated image-vats*, making “I am a BIV” false.
+
+Why does **Neo in *The Matrix*** escape Putnam’s linguistic refutation while **global alethic relativism** still fails argument *(1)*?
+
+- **(A)** Neo is **recently unplugged / causally connected to real physical bodies and vats** (or could be recently envatted), preserving literal reference for “brain” and “vat,” whereas global alethic relativism `R` undermines its own universal truth-claim regardless of causal history.
+- **(B)** Because *The Matrix* proves all truth is purely coherentist, whereas Putnam is a Cartesian dualist.
+- **(C)** Because Putnam’s argument proves Neo *cannot* exist outside the Matrix, whereas alethic relativism refutes Descartes’s *Cogito*.
+- **(D)** Because Neo speaks Sanskrit, escaping English semantic externalism altogether.
+
+**Correct Answer:** **(A)** — Putnam’s causal-reference reply only prevents a **lifelong, always-envatted** brain from meaningfully saying “I am a BIV” (since its words never touched real vats). Someone **recently envatted**—or Neo knowing physical pods—retains real reference, leaving skeptical possibility open! Meanwhile, global alethic relativism collapses logically whenever stated universally.
+**Key Takeaway:** **Putnam Caveat:** Semantic externalism blocks the *always-envatted* BIV, NOT the *recently envatted* sleeper/Neo!
+
+- *Distractor (B) — Framework Mismatch Trap:* Drops recognizable Unit 2 vocabulary (“coherentist”, “dualist”). **Refutation:** *The Matrix* presupposes correspondence reality (pods vs. code), and Putnam relies on causal semantics, not Cartesian dualism.
+- *Distractor (C) — Modal Reversal Trap:* Sounds technical while scrambling both arguments. **Refutation:** Putnam never denies physical reality exists, and alethic relativism does not refute the *Cogito*.
+- *Distractor (D) — Irrelevant Linguistic Escape:* Distracts with language differences. **Refutation:** Semantic externalism applies to causal reference across *all* natural languages equally.
+
+### Q10. [Unit 2 · Intermediate · Primary-Text] Theories of Truth in *Hilary and Jackie* (Litch & Karofsky 2015)
+*Source: Litch & Karofsky (2015), pp. 9–33*
+
+In **Litch and Karofsky’s (2015)** chapter on *Hilary and Jackie*, why does the **Coherence Theory of Truth** struggle to resolve the clash between Hilary’s and Jackie’s competing narratives of their sisterhood?
+
+- **(A)** Because Coherence Theory requires every sentence to be verified only by direct laboratory measurements.
+- **(B)** Because **both** Hilary’s narrative and Jackie’s narrative can be **internally consistent** webs of memory and interpretation—meaning coherence alone cannot select which account accurately matches mind-independent reality (*correspondence*).
+- **(C)** Because *Hilary and Jackie* is a science-fiction film in which both sisters are simulated inside a computer.
+- **(D)** Because Coherence Theory is strictly identical to global alethic relativism and rejects logic.
+
+**Correct Answer:** **(B)** — Litch & Karofsky (pp. 9–33) illustrate the classic objection to **Coherence Theory**: two incompatible stories (Hilary’s perspective vs. Jackie’s perspective, or the bandit’s vs. the wife’s in *Rashomon*) can each be **internally coherent**! Without **Correspondence** to objective facts, coherence cannot arbitrate between rival consistent narratives.
+**Key Takeaway:** **Coherence Limit:** Multiple incompatible stories can each be internally coherent; **Correspondence** anchors truth to shared reality.
+
+- *Distractor (A) — Verificationist Confusion:* Sounds like an empirical critique of truth. **Refutation:** Laboratory verification is empirical/correspondence testing, the *opposite* of pure Coherence Theory.
+- *Distractor (C) — Film Identity Error:* Confuses *Hilary and Jackie* with *The Matrix*. **Refutation:** *Hilary and Jackie* is a biographical drama about cellist Jacqueline du Pré and her sister Hilary.
+- *Distractor (D) — Logic-Rejection Caricature:* Conflates coherence with radical relativism. **Refutation:** Coherence Theory explicitly prizes *logical consistency*, even though consistency alone underdetermines unique truth.
+
+### Q11. [Unit 3 · Basic · Conceptual] Determinism, Compatibilism, and Libertarianism (*Minority Report*)
+*Source: Litch & Karofsky (2015), pp. 120–144*
+
+When **Agatha** insists to John Anderton in *Minority Report*, **“You have a choice”**, even after PreCrime’s precogs predicted he would shoot Leo Crow, which philosophical position does her claim **MOST directly** challenge?
+
+- **(A)** Compatibilism (acting from uncoerced internal desires is consistent with determinism).
+- **(B)** Logical Positivism (only empirically verifiable statements have cognitive meaning).
+- **(C)** Hard Determinism / Fatalism (the future murder is strictly fixed and unavoidable, leaving Anderton zero genuine capacity to choose otherwise).
+- **(D)** Act Utilitarianism (actions are right iff they maximize net happiness).
+
+**Correct Answer:** **(C)** — PreCrime’s entire legal legitimacy rests on **determinism/inevitability**: if precogs foresee a murder, the suspect supposedly *cannot* refrain from committing it. By choosing *not* to kill Crow after seeing his own “predetermined” report, Anderton dramatizes **leeway freedom / open alternatives** against rigid hard determinism and fatalism.
+**Key Takeaway:** **Agatha’s Challenge:** Foreknowledge ≠ Inevitable Fatalism if conscious deliberation alters the causal fork.
+
+- *Distractor (A) — Compatibilist Target Mistake:* Compatibilism accepts determinism, so students confuse it with denying choice. **Refutation:** Compatibilists explicitly affirm we *do* have meaningful choices; PreCrime’s *fatalistic/hard-deterministic* arrest premise is what Agatha challenges.
+- *Distractor (B) — Unit-Cross Irrelevance:* Drops a standard philosophy term. **Refutation:** Logical positivism concerns linguistic meaning, not precognitive determinism.
+- *Distractor (D) — Normative Theory Intrusion:* PreCrime tries to prevent net harm (utilitarian motive). **Refutation:** Agatha’s line *“You have a choice”* targets **metaphysical agency**, not utilitarian harm-calculation.
+
+### Q12. [Unit 3 · Intermediate · Assertion-Reason] Tracing Moral Responsibility & Manipulation (*Memento* & *Pereboom 2001*)
+*Source: Litch & Karofsky (2015), pp. 120–144; Dirk Pereboom (2001)*
+
+**Assertion [A]:** In *Memento*, Leonard Shelby illustrates why memory manipulation and broken agency threaten straightforward retributive blame.
+**Reason [R]:** Earlier-Leonard deliberately doctors his own Polaroids and tattoos knowing his future amnesiac self will blindly execute Teddy—echoing **Dirk Pereboom’s (2001)** manipulation concerns while complicating local vs. “tracing” moral responsibility.
+
+- **(A)** [A] is true, [R] is false because Leonard’s amnesia actually restores pure libertarian freedom at every 15-minute reset.
+- **(B)** [A] is false, because Leonard retains flawless continuous episodic memory throughout the film.
+- **(C)** [A] is true, [R] is true, and [R] is NOT a relevant explanation of [A].
+- **(D)** [A] is true, [R] is true, and [R] IS the accurate explanation of [A].
+
+**Correct Answer:** **(D)** — Litch & Karofsky (pp. 120–144) and Pereboom (2001) highlight how **covert manipulation**—even self-inflicted across amnesiac segments in *Memento*—severs the future actor from rational reasons-responsiveness, while **tracing** tracks blame back to the prior deliberate decision to deceive himself.
+**Key Takeaway:** **Memento & Manipulation:** Local shooting = deceived amnesia; **Tracing Responsibility** = earlier Leonard’s deliberate self-framing.
+
+- *Distractor (A) — Reset-Freedom Fallacy:* Imagines forgetting past constraints makes each 15-minute window radically free. **Refutation:** Amnesia makes Leonard *helplessly dependent* on planted Polaroids and unreliable cues—reducing, not expanding, rational autonomy.
+- *Distractor (B) — Factual Plot Inversion:* Misremembers *Memento*’s core premise. **Refutation:** Leonard has anterograde amnesia and cannot form new long-term episodic memories.
+- *Distractor (C) — Causal Link Denial:* Hesitates on connecting *Memento* to Pereboom’s manipulation argument. **Refutation:** [R] directly explains *why* Leonard’s self-engineered deception problematizes simple blame.
+
+### Q13. [Unit 3 · Advanced · Multi-Statement] Logical vs. Evidential Problem of Evil & Theodicies (*God on Trial*, *Seventh Seal*, *Rapture*, *Earth 1947*)
+*Source: Litch & Karofsky (2015), pp. 198–222; Perry (1999)*
+
+Examine the following claims regarding **Unit 3: The Problem of Evil**:
+**I.** **Alvin Plantinga’s Free Will Defense** seeks only to prove that God and evil are *logically compatible*, countering J. L. Mackie’s **logical problem of evil**.
+**II.** **John Hick’s Soul-Making Theodicy** faces intense pressure from **horrendous gratuitous evil** (*God on Trial*’s Auschwitz barracks, *Earth 1947*’s Partition massacres), which appears to crush souls rather than mature them.
+**III.** In *The Rapture* (official PDF typo *“The Rupture”*) and *God on Trial*, characters showcase **protest / defiance**, refusing easy reconciliation with a God who permits innocent slaughter.
+
+Which statements are **CORRECT**?
+
+- **(A)** I, II, and III
+- **(B)** I and II only
+- **(C)** II and III only
+- **(D)** I only
+
+**Correct Answer:** **(A)** — All three statements are strictly accurate: Plantinga’s **Defense** defeats strict logical contradiction (`Mackie`); Hick’s **Soul-Making Theodicy** struggles against dysteleological, soul-destroying horrors (*God on Trial*, *Earth 1947*); and *The Rapture* / *God on Trial* powerfully enact **protest responses** against facile theodicies.
+**Key Takeaway:** **Defense (Plantinga)** ≠ **Theodicy (Hick)**; **Auschwitz & Partition** sharpen the **Evidential Problem** and **Protest Theodicy**.
+
+- *Distractor (B) — Protest-Theodicy Omission:* Focuses exclusively on analytic textbooks and overlooks *The Rapture* / *God on Trial*. **Refutation:** Both syllabus films explicitly stage moral indictment and protest against God.
+- *Distractor (C) — Defense vs. Theodicy Confusion:* Thinks Plantinga offers an *actual* explanation rather than mere logical possibility. **Refutation:** Plantinga’s **Free Will Defense** explicitly claims only to show *possible* coexistence, refuting Mackie’s logical impossibility claim.
+- *Distractor (D) — Oversimplified Harmony Trap:* Assumes Plantinga ends the whole Problem of Evil. **Refutation:** Defeating the *logical* problem leaves the **evidential problem** of horrendous evil wide open.
+
+### Q14. [Unit 3 · Expert · Formal-Logic] Frankfurt Cases vs. Principle of Alternative Possibilities (PAP)
+*Source: Litch & Karofsky (2015), pp. 120–144; Pereboom (2001)*
+
+Let `MR(S, A)` = “Agent *S* is morally responsible for action *A*,” `PAP(S, A)` = “*S* could have done other than *A*,” and `OwnWill(S, A)` = “*A* flows from *S*’s own uncoerced deliberation without an external controller intervening.”
+Which thesis captures **Harry Frankfurt’s** famous counterexample against hard determinism’s reliance on `PAP`?
+
+- **(A)** `∀S ∀A (MR(S, A) ↔ PAP(S, A))` — alternative possibilities are strictly necessary and sufficient for responsibility.
+- **(B)** `∃S ∃A (¬PAP(S, A) ∧ OwnWill(S, A) ∧ MR(S, A))` — an agent can be morally responsible even when unable to do otherwise, provided she acts from her own unforced will.
+- **(C)** `∀S ∀A (¬PAP(S, A) → ¬OwnWill(S, A))` — lacking alternatives makes acting from one’s own will impossible.
+- **(D)** `∀S ∀A (MR(S, A) → ¬OwnWill(S, A))` — responsibility requires external coercion.
+
+**Correct Answer:** **(B)** — Frankfurt’s counterexamples prove `PAP` is **NOT necessary** for moral responsibility: even if a silent neuro-controller guarantees `¬PAP(S, A)`, so long as `S` decides on her own (`OwnWill(S, A)`) without the controller ever firing, `MR(S, A)` holds—supporting **source compatibilism** (as reflected in Priya’s deliberate moral authorship in *Kya Kehna*).
+**Key Takeaway:** **Frankfurt Breakthrough:** `¬PAP` does NOT automatically yield `¬Moral Responsibility` when **sourcehood (`OwnWill`)** remains intact.
+
+- *Distractor (A) — Pre-Frankfurt Orthodoxy:* States the classic **Principle of Alternative Possibilities** itself. **Refutation:** Frankfurt’s counterexamples are specifically designed to *refute* `MR → PAP`.
+- *Distractor (C) — Leeway–Sourcehood Conflation:* Assumes if you only have one exit door, you must have been pushed through it. **Refutation:** A locked alternative exit you never tried to open does not cause you to walk through the open door on your own.
+- *Distractor (D) — Responsibility Inversion:* Misreads the logical negation sign. **Refutation:** Coercion undermines rather than grounds moral responsibility.
+
+### Q15. [Unit 3 · Intermediate · Primary-Text] Social Determinism vs. Moral Agency in *Kya Kehna*
+*Source: Unit 3 Syllabus Film: Kya Kehna; Litch & Karofsky (2015), pp. 120–144*
+
+In the syllabus pairing of **Kya Kehna** with **Free Will, Determinism, and Moral Responsibility**, how does Priya’s decision-making illuminate the debate between **social determinism** and **compatibilist moral agency**?
+
+- **(A)** Priya proves humans possess no agency because patriarchal society forces her to obey Rahul unconditionally.
+- **(B)** Priya discovers she is a pre-programmed clone whose choices were determined in a laboratory.
+- **(C)** Despite intense causal pressure from patriarchal norms, family honor, and Rahul’s betrayal, Priya exercises reflective **reasons-responsiveness and moral courage**—choosing single motherhood rather than hiding behind social fatalism.
+- **(D)** The film argues Rahul is completely blameless because hard determinism absolves every human of keeping promises.
+
+**Correct Answer:** **(C)** — *Kya Kehna* brings the abstract metaphysics of free will into Indian social reality: intense patriarchal conditioning and stigma exert real causal force, yet Priya’s deliberate refusal to conform—contrasted with Rahul’s cowardly evasion—demonstrates **autonomous moral agency and accountability** under heavy social pressure.
+**Key Takeaway:** **Kya Kehna:** Social conditioning is strong causal pressure, NOT irresistible fatalism—moral authorship remains possible.
+
+- *Distractor (A) — Plot Reversal Trap:* Assumes melodrama depicts passive victimhood. **Refutation:** Priya famously *defies* both Rahul and community ostracism to assert her own moral choice.
+- *Distractor (B) — Wrong-Film Sci-Fi Swap:* Confuses *Kya Kehna* with *Moon* (Unit 4). **Refutation:** Clones appear in Duncan Jones’s *Moon*, not *Kya Kehna*.
+- *Distractor (D) — Exculpation Fallacy:* Applies hard-determinist amnesty crudely to moral cowardice. **Refutation:** The film critically holds Rahul morally accountable for deceit and abandonment while affirming Priya’s integrity.
+
+### Q16. [Unit 4 · Basic · Conceptual] Personal Identity & Fission (*Moon* & *Ship of Theseus*)
+*Source: Litch & Karofsky (2015), pp. 65–91*
+
+In Duncan Jones’s **Moon**, Sam-1 and Sam-2 both awaken with identical childhood memories of Tess and Eve, yet meet face to face inside the lunar station. Why does this create a crisis for **Locke’s Psychological Continuity Criterion** as a theory of *strict numerical identity*?
+
+- **(A)** Because Sam-1 and Sam-2 have different biological DNA, proving Locke neglected genetics.
+- **(B)** Because *Moon* proves immaterial souls divide cleanly whenever astronauts visit the dark side of the Moon.
+- **(C)** Because neither clone remembers anything before arriving on the Moon, violating bodily continuity.
+- **(D)** Because **numerical identity is strictly one-to-one and transitive**: since Sam-1 and Sam-2 are two distinct contemporaneous people (`Sam-1 ≠ Sam-2`), both cannot be numerically identical to the single original Earth Sam—leading **Derek Parfit** to argue **Relation R (survival)** matters more than strict numerical identity.
+
+**Correct Answer:** **(D)** — Litch & Karofsky (pp. 65–91) use *Moon* to stage **Parfit’s branching/fission problem**: psychological continuity (Relation R) can split **one-to-many**, whereas strict numerical identity is **one-to-one**. Thus Sam-1 and Sam-2 are *qualitatively* identical psychologically to Earth-Sam while being *numerically* distinct individuals.
+**Key Takeaway:** **Moon & Fission:** Psychological continuity branches **one-to-many**; strict numerical identity is **one-to-one** (`Parfit: Relation R matters`).
+
+- *Distractor (A) — Biological Fact Error:* Sounds scientific. **Refutation:** Clones share **identical** DNA, not different DNA—the problem is *numerical duplication*, not genetic mismatch.
+- *Distractor (B) — Cartesian Fantasy Trap:* Invokes souls in a personal identity question. **Refutation:** *Moon* is a materialist/reductionist clone narrative that never appeals to divisible immaterial souls.
+- *Distractor (C) — Plot Memory Error:* Confuses *Moon* with *Memento*. **Refutation:** Sam-1 and Sam-2 *do* remember life on Earth before the Moon—those memories are implanted copies!
+
+### Q17. [Unit 4 · Intermediate · Assertion-Reason] Ring of Gyges & Unpunished Wrongdoing (*Crimes and Misdemeanors*)
+*Source: Litch & Karofsky (2015), pp. 145–176*
+
+**Assertion [A]:** Woody Allen’s *Crimes and Misdemeanors* dramatizes Glaucon’s **Ring of Gyges** challenge from Plato’s *Republic*.
+**Reason [R]:** After orchestrating Dolores’s murder and escaping legal punishment, divine retribution, and lingering guilt, Judah Rosenthal prospers comfortably—forcing viewers to ask whether **morality has intrinsic worth** when injustice pays worldly dividends.
+
+- **(A)** [A] is true, [R] is true, and [R] IS the exact explanation of [A].
+- **(B)** [A] is true, [R] is true, and [R] is NOT the correct explanation of [A].
+- **(C)** [A] is false, because Judah is immediately arrested and confesses out of Kantian remorse.
+- **(D)** [A] is false, because Plato’s Ring of Gyges defends extreme ethical egoism as the highest virtue.
+
+**Correct Answer:** **(A)** — Litch & Karofsky (pp. 145–176) pair *Crimes and Misdemeanors* directly with Plato’s **Ring of Gyges**: if an agent gains complete impunity (*no police, no cosmic lightning bolt*), why remain moral? Judah’s prosperity sharpens the conflict between **ethical egoism / moral luck** and **intrinsic moral integrity**.
+**Key Takeaway:** **Gyges Test:** When external penalties vanish (*Judah Rosenthal*), only intrinsic reasons for justice can answer “Why be moral?”.
+
+- *Distractor (B) — Linkage Hesitation Trap:* Both statements look true, yet ignores how cleanly [R] explains [A]. **Refutation:** Judah’s unpunished prosperity is *precisely* the cinematic equivalent of wearing the Ring of Gyges.
+- *Distractor (C) — Hollywood Ending Bias:* Expects conventional poetic justice where murderers always get caught. **Refutation:** The shock of *Crimes and Misdemeanors* is precisely that Judah *never* gets caught and suppresses his guilt completely.
+- *Distractor (D) — Plato Misattribution:* Confuses Glaucon’s *challenge* with Plato’s own endorsement. **Refutation:** Glaucon poses the Ring of Gyges as a **skeptical challenge** for Socrates to *refute* by proving justice benefits the soul intrinsically.
+
+### Q18. [Unit 4 · Advanced · Multi-Statement] Tragic Ethical Dilemmas (*Gone Baby Gone* & *Ship of Theseus*)
+*Source: Litch & Karofsky (2015), pp. 145–176; Kowalski (2012); Ship of Theseus*
+
+Consider the following statements regarding **Unit 4 Ethical Dilemmas**:
+**I.** In *Gone Baby Gone*, Patrick Kenzie’s decision to return Amanda to her negligent biological mother reflects **Kantian duty/rights and truth-telling**, overriding Angie’s **utilitarian** focus on Amanda’s likely happier future with Captain Doyle.
+**II.** In Anand Gandhi’s *Ship of Theseus*, lawyer **Maitreya** confronts a dilemma between **strict non-violent integrity** (boycotting animal-tested pharmaceuticals) and **personal biological survival** when diagnosed with fatal cirrhosis.
+**III.** Stockbroker **Navin** in *Ship of Theseus* illustrates **moral complicity**: discovering his transplanted kidney was illegally harvested from a poor laborer forces him beyond passive consumer innocence.
+
+Which statements are **CORRECT**?
+
+- **(A)** I and II only
+- **(B)** I, II, and III
+- **(C)** II and III only
+- **(D)** I and III only
+
+**Correct Answer:** **(B)** — All three accurately capture the normative dilemmas across *Gone Baby Gone* and *Ship of Theseus*: Kantian rights vs. utilitarian consequences (`Patrick vs. Angie`), deontological *ahiṃsā* integrity vs. survival (`Maitreya`), and structural complicity in organ transplantation (`Navin`).
+**Key Takeaway:** **Gone Baby Gone** = Rights vs. Consequences; **Ship of Theseus** = Integrity (*Maitreya*) & Complicity (*Navin*) alongside Identity.
+
+- *Distractor (A) — Partial Indian-Film Omission:* Remembers Maitreya’s animal-testing subplot and forgets Navin’s kidney subplot. **Refutation:** Navin’s search for Shankar is one of *Ship of Theseus*’s three central ethical arcs.
+- *Distractor (C) — Gone Baby Gone Reversal:* Switches Patrick’s and Angie’s moral frameworks. **Refutation:** Patrick stands firmly for legal truth and parental rights (deontology); Angie defends consequentialist welfare.
+- *Distractor (D) — Maitreya Omission:* Underestimates the animal-testing dilemma. **Refutation:** Maitreya’s refusal of animal-tested cirrhosis treatment is a centerpiece of the film’s ethical inquiry.
+
+### Q19. [Unit 4 · Expert · Formal-Logic] Existentialism: “Existence Precedes Essence” & Bad Faith (Sartre / Camus)
+*Source: Litch & Karofsky (2015), pp. 223–240; Kaufmann (1975)*
+
+Let `Ess(x)` = “*x* has a pre-ordained divine or natural purpose determining *x*’s value prior to choice,” `Free(x)` = “*x* chooses values authentically through action,” and `BF(x)` = “*x* lives in Sartrean **bad faith (*mauvaise foi*)**.”
+Which formulation **MOST accurately** expresses **Jean-Paul Sartre’s** existentialist diagnosis of human agency?
+
+- **(A)** `Ess(x) ∧ ¬Free(x)` — human essence fixes our destiny before birth, making freedom illusory.
+- **(B)** `¬Ess(x) → ¬Meaning` — without a pre-given cosmic essence, creating meaning is logically impossible (strict nihilism).
+- **(C)** `¬Ess(x) ∧ Free(x)`, whereas pretending `Ess(x)` forces my conduct (`claiming “I had no choice”`) exemplifies `BF(x)` — countered by authentic deeds facing mortality (*The Seventh Seal*, *Anand*).
+- **(D)** `BF(x) ↔ Free(x)` — bad faith and radical freedom are identical terms.
+
+**Correct Answer:** **(C)** — Sartre’s foundational dictum **“existence precedes essence”** (`¬Ess(x)`) entails we are *condemned to be free* (`Free(x)`). Fleeing that responsibility by pretending external necessity left us “no choice” (like Judah in *Crimes and Misdemeanors* or status-driven conformity in *Gharaunda*) is **bad faith (`BF(x)`)**, whereas saving Jof and Mia (*The Seventh Seal*) or living generously facing cancer (*Anand*) exemplifies authentic meaning-creation.
+**Key Takeaway:** **Sartre:** `¬Pre-given Essence ∧ Radical Freedom`; denying authorship = **Bad Faith**; `¬Essence` ≠ Nihilism.
+
+- *Distractor (A) — Essentialist Inversion:* Reverses Sartre’s slogan into “essence precedes existence.” **Refutation:** Sartre explicitly defines human reality by **existence preceding essence**—only artifacts like paper-knives have pre-given essences.
+- *Distractor (B) — Existentialism–Nihilism Conflation:* Assumes without cosmic rules nothing can ever be meaningful. **Refutation:** Existentialism insists **human commitment** creates authentic meaning in an absurd or silent universe.
+- *Distractor (D) — Concept Identity Trap:* Links two major Sartrean terms with a biconditional. **Refutation:** Bad faith is the *denial* or flight from radical freedom, never identical to authentic freedom.
+
+### Q20. [Unit 4 · Intermediate · Primary-Text] Existentialism Across Western & Indian Cinema (*The Seventh Seal*, *Anand*, *Gharaunda*)
+*Source: Litch & Karofsky (2015), pp. 223–240; Syllabus Films: Anand, Gharaunda*
+
+How do **Anand** and **Gharaunda** enrich **Unit 4’s** existentialist inquiry alongside **The Seventh Seal** and **Leaving Las Vegas**?
+
+- **(A)** They argue that existential anxiety vanishes automatically once a person buys an apartment or takes Ayurvedic medicine.
+- **(B)** They reject mortality entirely by depicting immortal characters who never face death or material scarcity.
+- **(C)** They mirror *Leaving Las Vegas* by recommending alcohol-induced self-destruction as the sole authentic response to life.
+- **(D)** **Anand** exemplifies **life-affirming existential solidarity facing terminal illness** (*quality/intensity of lived meaning over length of days*), while **Gharaunda** reveals how **urban economic alienation** tests authentic love against bad-faith material compromise—paralleling Antonius Block’s quest for **one meaningful deed** before Death in *The Seventh Seal*.
+
+**Correct Answer:** **(D)** — Integrating Indian existential cinema reveals two distinct poles of authenticity under **facticity**: *Anand* confronts terminal lymphosarcoma with radiant presence and human warmth rather than despair, while *Gharaunda* probes Sartrean anguish and compromise under metropolitan housing scarcity—mirroring Block’s deliberate sacrifice for Jof and Mia in *The Seventh Seal*.
+**Key Takeaway:** **Anand** = Joyful Affirmation & Solidarity facing Death; **Gharaunda** = Urban Alienation & Authentic Choice vs. Compromise.
+
+- *Distractor (A) — Trivializing Consumer Trap:* Mentions *Gharaunda*’s apartment motif and *Anand*’s illness. **Refutation:** *Gharaunda* exposes how the desperate chase for an apartment threatens authentic integrity, and *Anand* dies peacefully without medical cure.
+- *Distractor (B) — Mortality Denial Error:* Misremembers *Anand*’s cheerful demeanor. **Refutation:** Anand’s entire philosophy (*“zindagi badi honi chahiye, lambi nahi”*) confronts imminent, inescapable death head-on.
+- *Distractor (C) — Leaving Las Vegas Projection:* Transfers Ben Sanderson’s arc onto Indian cinema. **Refutation:** *Anand* affirms community, laughter, and care until his final breath—the polar opposite of Ben’s deliberate self-destruction.
+
+---
+
+## 4. Match-the-Following Columns (4 Sets)
+
+### Unit 1: Metaphilosophy of Cinema (McClelland 2011; Neiva 2019) [Unit 1 · Basic]
+Match each metaphilosophical concept or theorist to its exact role in Unit 1.
+
+| # | Thinker / Concept (List I) | Philosophical Characterization (List II) | Rationale |
+|---:|---|---|---|
+| 1 | Philosophy of Film (McClelland 2011) | Studies cinema as an aesthetic object—ontology, depiction, authorship, and spectator emotion | Contrasts with deploying cinema as a vehicle for general philosophy. |
+| 2 | Film as Philosophy / FAP (McClelland 2011) | Uses cinematic narratives and form to conduct epistemological, metaphysical, or ethical inquiry | Underpins Units 2–4 where films function as philosophical inquiries. |
+| 3 | Dilemma of Paraphrase (Livingston / Neiva 2019) | Fork claiming paraphrasable film insights are banal while unparaphrasable visuals aren’t philosophy | Refuted by Neiva via comparison with verbal thought experiments. |
+| 4 | Explicitness Objection (Bruce Russell / Neiva 2019) | Requires explicit propositional arguments, treating narrative ambiguity as non-philosophical | Neiva diagnoses this as an overly narrow prose-treatise metaphilosophy. |
+| 5 | Maieutic & Thought-Experiment Model (Neiva 2019) | Defends cinema as prompting Socratic viewer reasoning and vivid audiovisual counterexamples | Bypasses medium essentialism without abandoning philosophical rigor. |
+
+### Unit 2: Skepticism, Truth & Relativism Across Films (Litch & Karofsky 2015) [Unit 2 · Intermediate]
+Match each film or philosophical concept to its precise epistemological thesis in Unit 2.
+
+| # | Film / Epistemic Concept (List I) | Core Philosophical Problem / Position (List II) | Rationale |
+|---:|---|---|---|
+| 1 | The Matrix | Updates Descartes’s Evil Demon / Brain-in-a-Vat hypothesis via sensory indistinguishability | Demonstrates Locke’s veil-of-perception gap and Putnam’s BIV limit. |
+| 2 | Inception | Layered dream skepticism showing why internal sensory “totems” beg the question globally | Cobb’s top cannot rule out an all-encompassing dream simulating the top falling. |
+| 3 | Aankhon Dekhi | Hyper-empiricism insisting solely on personal sight (*pratyakṣa*) while rejecting testimony (*śabda*) | Exposes both liberation from dogma and the limits of distrusting all others’ experience. |
+| 4 | Hilary and Jackie & Rashomon | Conflicting emotional/self-serving accounts illustrating **epistemic perspectivism** over objective reality | Tests Correspondence vs. Coherence without proving contradictory facts occurred. |
+| 5 | Alethic Relativism Self-Refutation | Claiming “no truth is objective” either contradicts itself or grants equal truth to absolutism | Classical *Theaetetus* critique highlighted by Litch & Karofsky and Meiland & Krausz. |
+
+### Unit 3: Free Will, Determinism & The Problem of Evil (Litch & Karofsky 2015) [Unit 3 · Intermediate]
+Match each Unit 3 film or concept with its exact metaphysical or religious dilemma.
+
+| # | Film / Concept (List I) | Exact Philosophical Focus (List II) | Rationale |
+|---:|---|---|---|
+| 1 | Minority Report | Precognitive determinism vs. leeway choice (*“You have a choice”* confronting Leo Crow) | Tests whether foreknowledge proves fatalism or leaves causal forks open. |
+| 2 | Memento (Unit 3 Agency) | Anterograde amnesia and self-planted Polaroid manipulation troubling tracing responsibility | Parallels Pereboom’s manipulation arguments against straightforward retributive blame. |
+| 3 | Kya Kehna | Autonomous moral courage overcoming patriarchal social conditioning and abandonment | Contrasts Priya’s reasons-responsive responsibility with Rahul’s evasion. |
+| 4 | God on Trial & The Rapture | Auschwitz *din Torah* and post-tragedy defiance embodying **protest against divine silence** | Presses the evidential problem of horrendous evil against easy theodicies. |
+| 5 | Plantinga vs. Hick | Free Will **Defense** (logical compatibility) vs. Soul-Making **Theodicy** (actual moral purpose) | Challenged by Plague (*The Seventh Seal*) and Partition horrors (*Earth 1947*). |
+
+### Unit 4: Personal Identity, Ethics & Existentialism (Litch & Karofsky 2015) [Unit 4 · Advanced]
+Match each Unit 4 film or concept to its exact philosophical insight.
+
+| # | Film / Concept (List I) | Exact Philosophical Contribution (List II) | Rationale |
+|---:|---|---|---|
+| 1 | Moon (Parfitian Fission) | Clones Sam-1 & Sam-2 share **Relation R** yet break one-to-one **numerical identity** | Supports Parfit’s view that psychological continuity—not indivisible ego—matters. |
+| 2 | Ship of Theseus | Gradual organ/plank replacement alongside **integrity (*Maitreya*) and organ complicity (*Navin*)** | Unites classical metaphysics of persistence with applied bioethics. |
+| 3 | Crimes and Misdemeanors | Unpunished murder reviving Plato’s **Ring of Gyges**, **moral luck**, and bad faith | Judah flourishes materially while erasing guilt, testing intrinsic worth of justice. |
+| 4 | Gone Baby Gone | Tragic collision between **Kantian parental rights/truth** and **utilitarian child welfare** | Patrick’s choice honors moral duty while sacrificing Amanda’s comfortable upbringing. |
+| 5 | The Seventh Seal & Anand / Gharaunda | Creating **authentic meaning, solidarity, and integrity** against cosmic silence, death, or alienation | Block’s meaningful deed and Anand’s warmth answer Camus’s Absurd without nihilism. |
+
+---
+
+## 5. Short, Medium & Long Essay Q&As (8 Items)
+
+### [5 Marks · 150–250w · Unit 1 · Basic] Explain **Thomas McClelland’s (2011)** distinction between **Philosophy *of* Film** and **Philosophy *through* Film**, clarifying how the two inquiries still inform one another.
+*Source: Thomas McClelland (2011), Cinema 2: 11–35 · Key Terms: Philosophy of Film (cinema as object / aesthetics / ontology), Philosophy through Film / Film as Philosophy (cinema as vehicle), Weak/illustrative vs. Bold/generative FAP, Perceptual & emotional engagement bridge*
+
+**Answer Outline:**
+1. Define **Philosophy *of* Film** (`branch of aesthetics examining ontology, depiction, and spectator emotion`).
+2. Define **Philosophy *through* Film / FAP** (`using cinema to conduct thought experiments and examine ethics, epistemology, or metaphysics`).
+3. Explain McClelland’s **bridge**: understanding *how* film works aesthetically explains *how* it can deliver persuasive philosophical insights.
+
+**Model Answer:**
+
+In *“The Philosophy of Film and Film as Philosophy”* (`Cinema 2, 2011, pp. 11–35`), **Thomas McClelland** separates two distinct philosophical engagements with cinema:
+
+1. **Philosophy *of* Film:** Takes cinema itself as the *object* of philosophical scrutiny within aesthetics and art theory—investigating the ontology of moving images, photographic realism, authorship, and how fictional films provoke genuine spectator emotions.
+2. **Philosophy *through* Film (Film as Philosophy, FAP):** Treats cinema as an active *vehicle or medium* for exploring independent philosophical problems—such as Cartesian skepticism (*The Matrix*), moral responsibility (*Minority Report*), or personal identity (*Moon*). On a *weak* view, films merely illustrate written theories pedagogically; on a *bold* view, films actively generate thought experiments and conceptual discoveries.
+
+Crucially, McClelland argues that distinguishing the two projects does not isolate them: understanding the **perceptual, narrative, and affective mechanisms** studied by *Philosophy of Film* clarifies precisely *how* cinema makes philosophical thought experiments live and rationally persuasive in *Philosophy through Film*.
+
+> **Examiner's Note:** Do not treat the two fields as hostile rivals; highlight both their **conceptual difference** (object vs. vehicle) and McClelland’s **interaction bridge**.
+
+### [10 Marks · 400–600w · Unit 1 · Advanced] Critically evaluate **Diana Neiva’s (2019)** response to skeptical objections against **Film as Philosophy (FAP)**, focusing on **Livingston’s dilemma of paraphrase**, **Russell’s explicitness demand**, and **medium essentialism**.
+*Source: Diana Neiva (2019), Philosophy and Film, pp. 116–134 · Key Terms: Metaphilosophical criteria, Livingston’s dilemma of paraphrase (banality vs. obscurity), Bruce Russell (explicit propositional arguments), Medium essentialism (Carroll / Smuts), Thought-experiment & Maieutic (Socratic) models*
+
+**Answer Outline:**
+1. Frame **Neiva’s (2019) metaphilosophical lens**: whether a film “does philosophy” depends on what counts as legitimate philosophical practice.
+2. Reconstruct **Livingston’s dilemma of paraphrase** and **Russell’s explicitness objection** (`prose syllogisms vs. ambiguous cinematic fiction`).
+3. Present Neiva’s rebuttal: dropping **medium essentialism**, comparing films to accepted **written thought experiments**, and defending the **maieutic/Socratic model**.
+
+**Model Answer:**
+
+In *“Are There Definite Objections to Film as Philosophy?: Metaphilosophical Considerations”* (`2019, pp. 116–134`), **Diana Neiva** investigates whether any anti-FAP objection conclusively disqualifies cinema from doing genuine philosophy.
+
+**1. The Skeptical Objections:**
+- **Paisley Livingston’s Dilemma of Paraphrase:** If a film’s alleged philosophy can be cleanly paraphrased into verbal arguments, the cinema itself appears philosophically redundant (*banality horn*); conversely, if it is strictly unparaphrasable and locked inside pure montage/imagery, it cannot be rationally articulated or debated (*obscurity horn*).
+- **Bruce Russell & Murray Smith:** Philosophy requires explicit, unambiguous propositional theses backed by deductive/inductive defense, whereas narrative films rely on dramatic ambiguity and emotional manipulation.
+
+**2. Neiva’s Metaphilosophical Rebuttal:**
+Neiva demonstrates that these objections look “definite” *only* if one assumes an arbitrarily narrow **metaphilosophy** restricting philosophy exclusively to prose treatises:
+- **Rejecting Medium Essentialism:** Drawing on **Noël Carroll** and **Aaron Smuts**, Neiva shows cinema need not invent an *exclusive* technique impossible in prose; it suffices that films execute certain philosophical tasks—especially immersive **thought experiments** (*The Matrix*, *Moon*)—with distinctive perceptual force.
+- **Disarming Paraphrase:** Paraphrasing *The Matrix* in an essay no more makes the film redundant than lecturing on **Descartes’s Evil Demon** makes *Meditations I* redundant—the original imaginative scenario still generates the philosophical intuition.
+- **The Maieutic / Socratic Model:** Just as **Plato’s dialogues** provoke perplexity (*aporia*) without handing out tidy thesis bullets, films philosophize *maieutically* by guiding spectators to infer counterexamples and moral insights themselves.
+
+**3. Balanced Verdict:** Neiva’s negative-metaphilosophical victory is compelling: while not every movie is philosophy, **no definite metaphilosophical barrier** prevents cinema from functioning as authentic, thought-experimental and Socratic philosophy.
+
+> **Examiner's Note:** Rewarded answers clearly name **Livingston, Russell, Carroll/Smuts/Wartenberg**, explain the **two horns of paraphrase**, and emphasize Neiva’s **maieutic/anti-essentialist** turn.
+
+### [5 Marks · 150–250w · Unit 2 · Intermediate] How do **Hilary and Jackie** and **Rashomon** distinguish **epistemic perspectivism** from **alethic relativism**, and why does **global alethic relativism** face self-refutation (`Litch & Karofsky 2015`)?
+*Source: Litch & Karofsky (2015), pp. 9–33; Meiland & Krausz (1982) · Key Terms: Correspondence vs. Coherence theory, Epistemic perspectivism / fallibilism, Alethic (truth) relativism, Plato’s Theaetetus self-refutation*
+
+**Answer Outline:**
+1. Explain how both films contrast incompatible eyewitness/memory narratives (*Rashomon*’s forest crime; *Hilary and Jackie*’s sisterly memories).
+2. Distinguish **epistemic relativism/perspectivism** (different evidence, vanity, or emotional vantage points) from **alethic relativism** (truth itself is relative: `p` is both true-for-A and false-for-B).
+3. State the **self-refutation objection** against asserting “All truth is relative” as an objective universal claim.
+
+**Model Answer:**
+
+In *“Truth: Hilary and Jackie”* (`2015, pp. 9–33`), **Mary Litch and Amy Karofsky** use conflicting first-person narratives to clarify what perspectival disagreement proves—and what it does *not* prove.
+
+Both *Hilary and Jackie* (contrasting Hilary’s and Jacqueline du Pré’s incompatible recollections of childhood and betrayal) and Akira Kurosawa’s *Rashomon* (offering four mutually contradictory testimonies of a samurai’s death) demonstrate **epistemic perspectivism**: human emotion, vanity, self-interest, and limited memory distort how observers perceive and report shared events, showing that **internal coherence** alone cannot identify the true story.
+
+Crucially, however, epistemic disagreement does **NOT** establish **alethic relativism**—the claim that there is no objective truth (`correspondence`) and that contradictory assertions are simultaneously “true-for-different-speakers.” As Plato’s *Theaetetus* argues, **global alethic relativism is self-refuting**: if the statement *“All truth is relative”* is claimed to be objectively true, it refutes itself; if it is merely “true-for-the-relativist,” then objectivism is equally “true-for-the-objectivist,” robbing relativism of universal force.
+
+> **Examiner's Note:** Make the **Epistemic vs. Alethic** boundary razor-sharp and explicitly cite the **self-refutation dilemma**.
+
+### [20 Marks · 900–1200w · Unit 2 · Expert] Critically examine **external-world skepticism** across **The Matrix**, **Inception**, and **Aankhon Dekhi** (`Litch & Karofsky 2015, pp. 34–64`), evaluating how **Descartes, Locke, Berkeley, Hume, Moore, and Putnam** attempt to answer the skeptic.
+*Source: Litch & Karofsky (2015), pp. 34–64; Hume Treatise I.4.7; Popkin (1979) · Key Terms: Cartesian Evil Demon / Brain-in-a-Vat (BIV), Sensory indistinguishability & Epistemic Closure, Circularity of Inception’s totem, Aankhon Dekhi (pratyakṣa vs. śabda / testimony), Descartes’s Cogito, Locke’s veil of perception, Berkeley’s idealism, Hume’s Treatise I.4.7, Moore’s hands, Putnam’s Semantic Externalism*
+
+**Answer Outline:**
+1. **Introduction**: Frame the Reality vs. Appearance crisis—how sensory indistinguishability threatens everyday empirical knowledge.
+2. **Section 1 — Cinematic Skepticism**: Reconstruct *The Matrix* (BIV/simulation), *Inception* (dream nesting, Mal’s tragedy, why Cobb’s totem begs the question), and *Aankhon Dekhi* (Bauji’s *pratyakṣa*-only rejection of testimonial *śabda*).
+3. **Section 2 — Classical Epistemological Replies (`Descartes, Locke, Berkeley, Hume`)**: Assess *Cogito*/Cartesian Circle, Locke’s representative realism and the veil of perception, Berkeley’s *esse est percipi* idealism, and Hume’s naturalistic reliance on custom/habit (*Treatise* I.4.7).
+4. **Section 3 — Twentieth-Century Replies (`Moore & Putnam`)**: Evaluate Moore’s common-sense proof (“Here is one hand”) and Putnam’s causal-reference rebuttal to BIV—noting why Neo/recently envatted agents still escape Putnam.
+5. **Conclusion**: Synthesize fallibilist realism—recognizing why infallible Cartesian certainty fails while testimonial trust and coherence-tested experience sustain rational life.
+
+**Model Answer:**
+
+**1. Introduction: Appearance, Reality, and the Skeptical Trap**
+External-world skepticism challenges one of our deepest everyday assumptions: that our senses connect us reliably to mind-independent physical objects. In *“Skepticism: The Matrix, Inception”* (`Philosophy through Film, 2015, pp. 34–64`), **Mary Litch and Amy Karofsky** show how cinema renders **René Descartes’s** First Meditation startlingly concrete—while the Indian film **Aankhon Dekhi** extends the puzzle into social epistemology and the limits of rejecting testimony.
+
+**2. Three Cinematic Faces of Skepticism**
+- **The Matrix (Brain-in-a-Vat / Evil Demon):** Before taking the red pill, Neo lives an apparently ordinary life while his biological body floats inside a power-plant pod fed electrical stimuli. Because every sensory impression inside the simulation matches waking life (*sensory indistinguishability*), Neo cannot distinguish appearance from reality from within. Paired with **Epistemic Closure** (*if knowing I am eating steak requires knowing I am not a simulated brain in a pod, and I cannot rule out the pod, I know nothing of the external world*), ordinary knowledge collapses.
+- **Inception (Dream Nesting and the Question-Begging Totem):** Nolan deepens Cartesian dreaming into nested subconscious architecture, where Mal fatally confuses physical death with “waking up.” Crucially, Litch and Karofsky expose why Dom Cobb’s spinning top **fails** as an anti-skeptical proof: while a weighted totem detects *another architect’s* dream, inside one’s own global dream—or an Evil Demon’s illusion—the dream itself could effortlessly simulate the top toppling over. Any internal sensory check **begs the question**.
+- **Aankhon Dekhi (Radical First-Person Empiricism):** Rajat Kapoor’s *Aankhon Dekhi* transposes skepticism into an Old Delhi courtyard: disillusioned by social deceit, Bauji vows to believe *only* what he sees with his own eyes (*pratyakṣa*), rejecting second-hand authority and testimony (*śabda*). Initially liberating him from superstition, his hyper-skeptical isolation exposes that civilized knowledge depends irreducibly on epistemic trust—culminating in his ecstatic yet tragic leap toward “direct” unmediated experience.
+
+**3. Classical Philosophical Responses: Rationalism, Empiricism, and Idealism**
+- **Descartes’s Rationalist *Cogito*:** Even an omnipotent deceiver cannot fake a non-existent doubter (*“I think, therefore I am”*). Yet Descartes’s bridge back to the physical world—arguing a non-deceiving God guarantees clear and distinct perceptions—falls into the **Cartesian Circle**, using rational faculties to prove the God needed to validate rational faculties.
+- **Locke’s Representative Realism:** Locke distinguishes primary and secondary qualities, holding that inner sensory ideas represent external matter. Yet *The Matrix* turns Locke’s **veil of perception** fatal: trapped behind our mental screen, we can never step outside to confirm whether rocks or computer code cause our impressions.
+- **Berkeley’s Idealism (*Esse est percipi*):** Eliminating hidden matter altogether, Berkeley argues physical things simply *are* orderly collections of ideas sustained by God. While immune to a hidden material veil, *The Matrix* diverges sharply from Berkeley because physical pods and machines genuinely exist behind the software.
+- **David Hume’s Naturalistic Skepticism (*Treatise* I.4.7):** Hume candidly concedes reason cannot defeat radical skepticism; instead, psychological **custom, habit, and active social life** (*playing backgammon and dining with friends*) naturally dispel skeptical paralysis.
+
+**4. Contemporary Replies: Moore and Putnam**
+- **G. E. Moore’s Common-Sense Reversal:** Holding up two hands, Moore argues our knowledge of everyday objects is more certain than any abstract skeptical premise. Skeptics reply that a dreaming Cobb or simulated Neo feels identical Moorean certainty.
+- **Hilary Putnam’s Semantic Externalism:** Putnam argues that a lifelong Brain-in-a-Vat’s words lack causal contact with real brains and real vats, referring only to *digital image-vats*—making *“I am a BIV”* necessarily false! Yet Litch and Karofsky note a vital loophole: a **recently envatted** person—or Neo interacting with physical reality—retains literal reference, leaving skeptical doubt alive.
+
+**5. Critical Synthesis**
+Neither Cobb’s totem nor Bauji’s rigid *pratyakṣa*-dogmatism secures infallible certainty. Rather, cinema teaches **epistemic humility and fallibilism**: acknowledging that while deductive proof cannot silence every Cartesian nightmare, critical testing combined with communal testimony (*śabda*) and pragmatic engagement anchors responsible inquiry.
+
+> **Examiner's Note:** Ensure balanced depth across **all three films** (*The Matrix*, *Inception*, *Aankhon Dekhi*) and **all six thinkers** (`Descartes, Locke, Berkeley, Hume, Moore, Putnam`).
+
+### [5 Marks · 150–250w · Unit 3 · Basic] Contrast **Hard Determinism**, **Libertarianism**, and **Compatibilism** using **Minority Report** and **Kya Kehna** (`Litch & Karofsky 2015, pp. 120–144`).
+*Source: Litch & Karofsky (2015), pp. 120–144; Pereboom (2001) · Key Terms: Causal Determinism, Hard Determinism (no free will / no moral desert), Libertarianism (alternative possibilities / open future), Compatibilism (uncoerced reasons-responsive agency)*
+
+**Answer Outline:**
+1. Define **causal determinism** and map the three positions (`Hard Determinism: Det ∧ ¬FW`; `Libertarianism: ¬Det ∧ FW`; `Compatibilism: Det ∧ FW`).
+2. Show how *Minority Report* tests PreCrime’s deterministic inevitability against Agatha’s *“You have a choice”*.
+3. Show how *Kya Kehna* contrasts social determinism with Priya’s compatibilist/autonomous moral courage.
+
+**Model Answer:**
+
+In *“Free Will, Determinism, and Moral Responsibility”* (`2015, pp. 120–144`), **Litch and Karofsky** distinguish three rival responses to **causal determinism** (the thesis that prior physical causes and laws fix every human action):
+
+1. **Hard Determinism:** Holds determinism is true and **incompatible** with free will, eliminating ultimate moral blame (echoed by PreCrime’s premise in *Minority Report* that precognitive visions lock future murders in place, or excuses blaming upbringing in *Kya Kehna*).
+2. **Libertarianism:** Holds we possess genuine **free will**—the open capacity to choose otherwise (**Principle of Alternative Possibilities**)—meaning determinism must be false. When Agatha tells John Anderton *“You have a choice”* and he spares Leo Crow despite the PreCrime prediction, *Minority Report* dramatizes an open future defeating fatalistic inevitability.
+3. **Compatibilism (Soft Determinism):** Maintains free will and determinism can **coexist** because freedom means acting from one’s own endorsed, uncoerced values rather than breaking causal laws. In *Kya Kehna*, Priya acts under powerful social pressures yet deliberates authentically to raise her child—exemplifying **reasons-responsive moral agency** in contrast to Rahul’s evasion.
+
+> **Examiner's Note:** Verify all three definitions are logically crisp and tied accurately to *Minority Report* and *Kya Kehna*.
+
+### [10 Marks · 400–600w · Unit 3 · Advanced] Evaluate the **Logical and Evidential Problems of Evil** alongside **Plantinga’s Free Will Defense** and **Hick’s Soul-Making Theodicy**, examining how **God on Trial**, **The Seventh Seal**, **The Rapture**, and **Earth 1947** challenge classical theodicies.
+*Source: Litch & Karofsky (2015), pp. 198–222; John Perry (1999) · Key Terms: Logical Problem (Mackie) vs. Evidential Problem (Rowe), Free Will Defense (Plantinga) vs. Soul-Making Theodicy (Hick), Natural evil vs. Moral evil, Protest / Anti-theodicy (Auschwitz & Partition)*
+
+**Answer Outline:**
+1. Distinguish **Mackie’s Logical Problem** (inconsistent triad) from **Rowe’s Evidential Problem** (gratuitous horrendous evil).
+2. Contrast **Plantinga’s Defense** (logical possibility of free creatures choosing evil) with **Hick’s Soul-Making Theodicy** (suffering as spiritual growth).
+3. Test both against **The Seventh Seal** (Plague/silence), **God on Trial** (Auschwitz *din Torah*), **The Rapture** (defiant integrity), and **Earth 1947** (Partition atrocities).
+
+**Model Answer:**
+
+In *“The Problem of Evil: The Seventh Seal, God on Trial”* (`2015, pp. 198–222`), **Litch and Karofsky** confront the sharpest challenge to classical theism: why an **omnipotent, omniscient, and omnibenevolent God** permits catastrophic suffering.
+
+**1. Logical vs. Evidential Formulations:**
+- **Logical Problem (J. L. Mackie):** Argues the triad *(All-powerful God ∧ All-good God ∧ Evil exists)* is strictly self-contradictory.
+- **Evidential Problem (William Rowe):** Grants logical possibility in principle, yet argues the **sheer scale and apparent pointlessness** of horrendous suffering renders classical theism overwhelmingly improbable.
+
+**2. Defense vs. Theodicy:**
+- **Alvin Plantinga’s Free Will Defense** defeats the *logical* problem by showing even omnipotence cannot logically force genuinely free agents always to choose good; moral evil reflects abused human freedom.
+- **John Hick’s Soul-Making Theodicy** proposes God’s *actual* purpose in permitting hardship and epistemic distance is enabling finite humans to cultivate genuine courage, empathy, and faith.
+
+**3. Cinematic Indictments & Protest Theodicy:**
+The four Unit 3 films expose acute cracks in these justifications:
+- *The Seventh Seal* foregrounds **natural evil** (the Black Plague) and chilling divine silence, which human free will cannot easily explain.
+- *Earth 1947* depicts **Partition’s communal slaughter**, where innocent children and neighbors suffer disproportionate barbarity far beyond any plausible “soul-making” lesson.
+- *God on Trial* places Yahweh inside an Auschwitz *din Torah*, finding God guilty of breaching the Covenant—yet ending in **protest prayer** rather than shallow denial.
+- *The Rapture* (printed *“The Rupture”* in the PDF) portrays Sharon rejecting eternal bliss out of moral protest against a deity who permitted/commanded unbearable loss.
+
+Together, these films show that while Plantinga blocks strict logical contradiction, **horrendous gratuitous evil** leaves the evidential and moral protest against comfortable theodicy unresolved.
+
+> **Examiner's Note:** Make sure all **four syllabus films** (*The Seventh Seal*, *God on Trial*, *The Rapture*, *Earth 1947*) appear clearly with accurate philosophical roles.
+
+### [5 Marks · 150–250w · Unit 4 · Intermediate] How do **Moon**, **Memento**, and **Ship of Theseus** challenge traditional **bodily** and **memory** theories of **personal identity**, and why does **Derek Parfit** argue that **Relation R** matters more than numerical identity?
+*Source: Litch & Karofsky (2015), pp. 65–91 · Key Terms: Numerical vs. Qualitative identity, Locke’s Memory Criterion & Transitivity, Parfitian Fission / Relation R, Gradual replacement (Ship of Theseus)*
+
+**Answer Outline:**
+1. Contrast the **Bodily/Brain Criterion** (*Ship of Theseus*’s organ transplants) with **Locke’s Memory Criterion** (*Memento*’s 15-minute amnesia).
+2. Show how *Moon*’s simultaneous clones Sam-1 and Sam-2 trigger **Parfitian fission**, breaking one-to-one numerical identity.
+3. Explain Parfit’s **Reductionist verdict**: psychological connectedness and continuity (**Relation R**) ground survival concern even without an indivisible ego.
+
+**Model Answer:**
+
+In *“Personal Identity: Memento, Moon”* (`2015, pp. 65–91`), **Litch and Karofsky** test two leading theories of persistence across time:
+
+- **Bodily Continuity & *Ship of Theseus*:** If personhood tracks biological body continuity, gradual replacement of organs (cornea, liver, kidney in *Ship of Theseus*) preserves identity—yet *Moon*’s clones share zero bodily continuity with Earth-Sam despite possessing his memories.
+- **Locke’s Memory Criterion & *Memento*:** Locke anchors identity in conscious memory reaching past experiences. *Memento* exposes Locke’s fragility: Leonard’s anterograde amnesia severs recent episodic continuity, forcing prosthetic Polaroids and exposing **Reid’s transitivity problem**.
+- **Parfit’s Fission & *Moon*:** Because Sam-1 and Sam-2 coexist simultaneously with identical memories of Earth-Sam, **one-to-one numerical identity breaks down** (`Sam-1 ≠ Sam-2`, so both cannot equal Earth-Sam). **Derek Parfit** concludes that strict numerical identity is *not* what practically matters in survival; rather, **Relation R**—overlapping psychological connectedness and continuity—gives life coherent personal value even when branching occurs.
+
+> **Examiner's Note:** Keep **numerical identity** (`1-to-1`) distinct from **qualitative similarity** and accurately state Parfit’s **Relation R**.
+
+### [20 Marks · 900–1200w · Unit 4 · Expert] Synthesize **Unit 4’s** investigation of **Normative Ethics** and **Existentialism** across **Crimes and Misdemeanors**, **Gone Baby Gone**, **Ship of Theseus**, **The Seventh Seal**, **Leaving Las Vegas**, **Anand**, and **Gharaunda** (`Litch & Karofsky 2015, pp. 145–176, 223–240`).
+*Source: Litch & Karofsky (2015), pp. 145–176, 223–240; Kaufmann (1975); Kowalski (2012) · Key Terms: Ring of Gyges & Moral Luck (Crimes and Misdemeanors), Kantian Deontology vs. Utilitarianism (Gone Baby Gone), Integrity vs. Complicity (Ship of Theseus), Existence precedes essence / Bad Faith (Sartre), The Absurd & Revolt (Camus; The Seventh Seal; Leaving Las Vegas), Indian Existential Cinema (Anand & Gharaunda)*
+
+**Answer Outline:**
+1. **Introduction**: Connect Unit 4’s ethical crisis (*Why be moral when crime pays or every choice hurts?*) to existentialism (*How create authentic meaning in an uncaring, mortal universe?*).
+2. **Section 1 — Ethical Foundations & Moral Luck (*Crimes and Misdemeanors*)**: Reconstruct Plato’s Ring of Gyges challenge via Judah Rosenthal’s unpunished murder and erased guilt.
+3. **Section 2 — Tragic Normative Dilemmas (*Gone Baby Gone* & *Ship of Theseus*)**: Analyze Kantian rights/truth vs. utilitarian welfare (`Patrick vs. Angie`), Maitreya’s animal-testing boycott vs. survival, and Navin’s organ-trafficking complicity.
+4. **Section 3 — Existentialism, Absurdity & Authenticity (*The Seventh Seal*, *Leaving Las Vegas*)**: Present Sartre’s radical freedom vs. bad faith, Camus’s Absurd, Block’s meaningful act saving Jof and Mia, and Ben’s tragic self-destruction.
+5. **Section 4 — Indian Existential Humanism (*Anand* & *Gharaunda*)**: Contrast Anand’s joyful solidarity facing terminal cancer with *Gharaunda*’s urban economic alienation and struggle against bad-faith compromise.
+
+**Model Answer:**
+
+**1. Introduction: From Moral Failure to Existential Responsibility**
+Unit 4 brings together two urgent questions explored by **Mary Litch and Amy Karofsky (2015, pp. 145–176, 223–240)**: first, **why should we honor moral duties** when wrongdoing prospers (*Crimes and Misdemeanors*) or when every moral rule collides with tragic harm (*Gone Baby Gone*, *Ship of Theseus*)? Second, **how can finite mortals forge authentic meaning** in a silent, indifferent cosmos (*The Seventh Seal*, *Leaving Las Vegas*, *Anand*, *Gharaunda*)?
+
+**2. Ethical Dilemmas: Gyges, Moral Luck, and Tragic Choices**
+- **Plato’s Ring of Gyges (*Crimes and Misdemeanors*):** Glaucon challenges Socrates to prove justice is intrinsically good even for someone invisible to punishment. Ophthalmologist Judah Rosenthal arranges Dolores’s murder, waits terrified for *“the eyes of God”* to strike him down, and discovers only silence—eventually thriving socially without remorse. Judah’s escape exposes the tension between **moral luck** and **virtue**: if no cosmic referee enforces morality, only genuine inner integrity—not fear of detection—can answer *“Why be moral?”*.
+- **Kantian Rights vs. Utilitarian Outcomes (*Gone Baby Gone*):** Detective Patrick Kenzie must choose between returning four-year-old Amanda to a neglectful mother (**Kantian respect for parental rights, truth, and anti-kidnapping duty**) or leaving her secretly with Captain Doyle, where she will likely thrive (**act-utilitarian welfare maximization**). Patrick’s agonizing adherence to justice against Angie’s consequentialism proves that real ethical dilemmas leave painful **moral remainder**.
+- **Integrity and Complicity (*Ship of Theseus*):** Anand Gandhi deepens applied ethics through two Indian moral tests: **Maitreya** confronts whether strict *ahiṃsā*-based refusal of animal-tested drugs remains coherent when confronting lethal cirrhosis, while **Navin** discovers his transplanted kidney came from an exploited laborer—confronting passive **complicity** in structural injustice.
+
+**3. Existentialism: Freedom, Bad Faith, and the Absurd**
+When traditional theological guarantees fall silent, existentialists (**Kierkegaard, Nietzsche, Sartre, Camus; Kaufmann 1975**) relocate value inside human freedom. Under **Jean-Paul Sartre’s** dictum **“existence precedes essence,”** humans possess no pre-written script; pretending we have “no choice” (like Judah rationalizing murder) is **bad faith (*mauvaise foi*)**.
+- **The Seventh Seal:** Antonius Block plays chess with Death seeking proof of God, yet receives only silence. His salvation lies not in abstract certainty, but in **one freely chosen moral act**: knocking over the chess pieces to distract Death so Jof, Mia, and their child escape into ordinary life.
+- **Crimes and Misdemeanors & Leaving Las Vegas:** Professor Levy reminds us that *we* invest an indifferent universe with love and accountability—contrasting with Ben Sanderson’s despairing surrender to self-destruction in *Leaving Las Vegas*, where only brief mutual acceptance softens the Absurd.
+
+**4. Indian Existential Cinema: *Anand* and *Gharaunda***
+Hindi cinema enriches existentialism beyond bleak isolation:
+- **Anand (1971):** Dying of lymphosarcoma, Anand refuses self-pity or metaphysical despair, living out **Camusian revolt and Nietzschean *amor fati*** through humor, generosity, and human warmth (*“zindagi badi honi chahiye, lambi nahi”*)—proving meaning flows from intensity of care rather than length of survival.
+- **Gharaunda (1977):** Conversely, *Gharaunda* situates **Sartrean anguish** inside Mumbai’s brutal housing scarcity: Sudip and Chhaya’s authentic love collides with material insecurity, exposing how socioeconomic pressures tempt individuals into **bad-faith instrumental compromise** while underscoring the fragile dignity of choosing one’s own values.
+
+**5. Conclusion**
+Across Unit 4, cinema refuses easy comfort: justice is unguaranteed by cosmic lightning, moral duties collide tragically, and death awaits every player. Yet *Gone Baby Gone*, *Ship of Theseus*, *The Seventh Seal*, and *Anand* demonstrate that **existential freedom** and **ethical integrity** meet in one act: taking lucid, compassionate authorship over how we treat others before the final checkmate.
+
+> **Examiner's Note:** High-scoring essays integrate **all seven films** cleanly under clear analytical headings (`Gyges/Moral Luck`, `Kantian vs. Utilitarian`, `Integrity/Complicity`, `Sartre/Camus`, `Anand/Gharaunda`), avoiding plot summaries.
