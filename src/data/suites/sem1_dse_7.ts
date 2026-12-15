@@ -1,0 +1,1871 @@
+import type { CourseStudySuite } from '../../types/duSuite';
+
+const suite: CourseStudySuite = {
+  courseId: 'sem1_dse_7',
+  code: 'DSE 7',
+  semester: 1,
+  title: 'Environment and Animal Ethics',
+  guideWords: 'ANTHROPOCENTRISM — BIOCENTRISM — SENTIENCE & DHARMA',
+  orientation: {
+    whatIsIt:
+      '**Environment and Animal Ethics (`DU DSE 7 / CBCS PHIL 215`)** maps the widening circle of moral consideration from exclusive human self-interest (*anthropocentrism*) outward to individual living organisms (*biocentrism*), whole ecological communities (*ecocentric holism*), sentient non-human animals (*utilitarian equality & deontological rights*), and classical-to-contemporary **Indian environmental and animal traditions**. Moving sharply between hard-nosed policy economics (*William Baxter*), normative nature philosophy (*Paul Taylor, Aldo Leopold*), contemporary animal liberation debates (*Peter Singer, Tom Regan*), and South Asian ecological & epic ethics (*George A. James, Veena R. Howard*), DSE 7 trains students to arbitrate high-stakes clashes uniting ecology, interspecies justice, and civilizational philosophy.',
+    whyItMatters:
+      'Every major planetary crisis forces brutal philosophical trade-offs: *(1)* Should a clean river or endangered species be saved solely when doing so yields measurable human welfare (`Baxter’s "optimal pollution"`), or does living nature carry non-negotiable **intrinsic value** (`Nelson 2004`)? *(2)* When preserving an ecosystem requires shooting overpopulated deer (`Leopold’s holistic "Land Ethic"`), how does ecological **holism** clash with **biocentric individualism (`Taylor`)** and **animal rights (`Regan`)**? *(3)* Why does **Singer’s utilitarian anti-speciesism** still accept humane slaughter or utilitarian replacement in theory, whereas **Regan’s "subjects-of-a-life"** demands total **abolition**? *(4)* Why do polluted sacred rivers in India co-exist with ancient cosmic reverence (*Ṛta*, *Ahiṃsā*), and how does King Śibi’s ordeal (*"The Hawk and the Dove"*) illuminate interspecies *dharma-saṅkaṭa*?',
+    unitArc:
+      '**Unit 1 (*Introduction*)** frames the moral expansion debate via **Michael P. Nelson’s (2004)** taxonomy (*anthropocentrism vs. intrinsic value*) paired against **William F. Baxter’s (1994)** brazenly unapologetic human-welfare defense (*"People or Penguins: The Case for Optimal Pollution"*). **Unit 2 (*Ethical*)** compares two rival non-anthropocentric foundations: **Paul W. Taylor’s (1981)** *Biocentric Individualism* (*"teleological centers of life" & Respect for Nature*) versus **Aldo Leopold’s (1966)** *Ecocentric Land Ethic* (*holistic biotic community integrity*). **Unit 3 (*Animal Ethics*)** pits **Peter Singer’s (2002)** utilitarian *Equal Consideration of Sentient Interests* (*against speciesism*) directly against **Tom Regan’s (1985)** abolitionist deontological *Case for Animal Rights* (*subjects-of-a-life possessing inherent value*). **Unit 4 (*Environment and Animal Ethics in India*)** grounds these global theories in **George A. James’s (2014)** survey of *Indian Environmental Philosophy* (*Vedic Bhūmi, Jain/Buddhist ahiṃsā, Gandhian ecology & the sacred-vs.-polluted paradox*) and **Veena R. Howard’s (2018)** reading of the *Mahābhārata’s* **"Hawk and Dove"** animal parable.',
+    progressionLadder: [
+      {
+        tier: 'Basic',
+        focus: 'Core Moral Frameworks & Key Distinctions',
+        competency:
+          'Define anthropocentrism vs. non-anthropocentrism (`Nelson 2004`), Baxter’s optimal pollution, Taylor’s teleological center of life, Leopold’s Land Ethic maxim, Singer’s speciesism/sentience test, Regan’s subject-of-a-life, and India’s ecological pluralism (`James 2014`).',
+        diagnosticCheck:
+          'Can you state **Aldo Leopold’s** famous Land Ethic criterion (`"A thing is right when..."`) and distinguish **sentientism (`Singer`)** from **biocentrism (`Taylor`)**?',
+      },
+      {
+        tier: 'Intermediate',
+        focus: 'Internal Logic & Argumentative Frameworks',
+        competency:
+          'Reconstruct Baxter’s marginal cost–benefit defense of `"zero-is-irrational"` pollution, Taylor’s four tenets of the **Biocentric Outlook** + four rules of duty, Singer’s anti-speciesism analogy to racism/sexism, and King Śibi’s *dharma-saṅkaṭa* between *śaraṇāgata-rakṣā* and the hawk’s *svadharma* (`Howard 2018`).',
+        diagnosticCheck:
+          'Why does **William Baxter** insist achieving `"zero pollution"` would actually be unethical (`even for ordinary people`), not merely expensive?',
+      },
+      {
+        tier: 'Advanced',
+        focus: 'Normative Clashes (*Holism vs. Individualism*, *Utilitarian vs. Rights*)',
+        competency:
+          'Arbitrate sharp internal conflicts: **Leopold’s holism** (`culling invasive/overabundant animals to protect ecosystems`) vs. **Regan’s "environmental fascism" accusation**; **Singer’s aggregative utility** (`vulnerable to painless replacement`) vs. **Regan’s inviolable inherent value**; and why **ritual Hindu purity ≠ ecological cleanliness** (`James / Lance Nelson critique`).',
+        diagnosticCheck:
+          'Can you explain **specifically** why **Tom Regan** famously criticizes holistic land ethics as risking `"environmental fascism"`?',
+      },
+      {
+        tier: 'Expert',
+        focus: 'Fine-Grained Nuances & Primary-Text Exam Traps',
+        competency:
+          'Avoid exact conceptual traps: **Equal consideration of interests (`Singer`) ≠ identical treatment** (`pigs cannot vote; humans don’t root in mud!`); **Taylor’s biocentrism rejects intrinsic hierarchy (`even plants/microbes are teleological centers`), NOT denying conflict-resolution priority rules**; **Śibi’s self-sacrifice (`Howard 2018`) reveals non-calculative *karuṇā/ahiṃsā* transcending species superiority**.',
+        diagnosticCheck:
+          'Can you spot why claiming **"Peter Singer demands giving dogs the right to vote"** is an instant textbook misunderstanding of *equal consideration of interests*?',
+      },
+    ],
+  },
+
+  unitsContent: [
+    // =========================================================================
+    // UNIT 1: INTRODUCTION
+    // =========================================================================
+    {
+      unitNumber: 1,
+      unitTitle: 'Introduction',
+      whatThisUnitCovers:
+        'Frames the central moral dilemma between **human-centered instrumentalism** and **non-anthropocentric intrinsic value** via **Michael P. Nelson (2004)** (*"Environmental Ethics"*, *Encyclopedia of World Environmental History*, pp. 445–449) and **William F. Baxter (1994)** (*"People or Penguins: The Case for Optimal Pollution"*).',
+      concepts: [
+        {
+          id: 'u1_c1',
+          name: 'Scope of Environmental Ethics & Intrinsic vs. Instrumental Value (Nelson 2004)',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In his authoritative survey *"Environmental Ethics"* (*Encyclopedia of World Environmental History*, 2004), philosopher **Michael P. Nelson** defines environmental ethics as the systematic study of **moral relationships between humans and the non-human natural world**, revolving around one foundational dispute: does nature hold **merely instrumental value** (`useful tools for human comfort, profit, or beauty`) or genuine **intrinsic / non-anthropocentric value** (`moral worth in its own right, regardless of human utility`)?',
+          layer2_whyItMattersAndAnalogy:
+            'Ask yourself: if humanity discovered a painless asteroid-shield button where **every living whale, redwood forest, and songbird vanished harmlessly the exact second the last human died peacefully**, would wiping out that biosphere still feel *morally wrong*? If yes (`like Richard Sylvan’s famous "Last Man" thought experiment`), then nature possesses **intrinsic value** beyond human eyeballs! Standard Western ethics historically drew its moral circle around rational humans alone (**anthropocentrism**), leaving rivers and forests legally defenseless whenever destruction profited people.',
+          layer3_deepMechanism:
+            'Trace the **three foundational splits (`Nelson 2004, pp. 445–449`)** organizing the discipline:\n**(1) Anthropocentrism (`Strong vs. Weak/Enlightened`):** *Strong Anthropocentrism* reduces rocks, forests, and penguins strictly to consumable raw material (`Baxter`). *Enlightened / Prudential Anthropocentrism* (`Bryan Norton`) urges fierce conservation—yet strictly to safeguard future human health, aesthetics, and survival!\n**(2) Non-Anthropocentrism (`Moral Extensionism`):** Argues at least some non-human entities (`sentient animals, living organisms, species, whole ecosystems`) command **direct moral standing**.\n**(3) Historical Catalysts Noted by Nelson:** Environmental ethics ignited as an academic field in the 1960s–70s following **Rachel Carson’s *Silent Spring* (1962)** (`exposing synthetic pesticide catastrophe`), **Lynn White Jr.’s (1967)** controversial thesis blaming Judeo-Christian dominionism, **Garrett Hardin’s (1968)** *"Tragedy of the Commons,"* and **Aldo Leopold’s** posthumous impact.',
+          layer4_dialecticalObjections:
+            'Pragmatists like **Bryan Norton (Convergence Hypothesis)** argue the fierce battle between *anthropocentrists* and *non-anthropocentrists* is practically overblown: in almost all real environmental policies (`banning toxic dumping, saving biodiversity`), **long-term enlightened human self-interest converges on the exact same policies** as deep non-anthropocentrism! Non-anthropocentrists (`Callicott, Rolston, Nelson`) strike back: **what happens when profit-maximizing technology replaces pollination with robot drones (`making wild bees obsolete for humans`)?** Only genuine **intrinsic value** protects species when synthetic substitutes become cheaper!',
+          layer5_expertFrontierAndTrap:
+            '**Exam Distinction Trap (`Instrumental vs. Anthropocentric`):** Don’t treat **"intrinsic value"** as implying humans can never eat fruit or cut a single tree! Intrinsic moral standing simply means nature **deserves direct ethical weight (`cannot be crushed whimsically as zero-value dust`)**, analogous to how human coworkers hold intrinsic dignity even while performing instrumental jobs.',
+          primarySource: 'Michael P. Nelson (2004), "Environmental Ethics," Encyclopedia of World Environmental History 1: 445–449',
+          recallAnchor: '**Nelson (2004):** Environmental ethics hinges on **Anthropocentrism (`nature = human tool`)** vs. **Intrinsic Value (`nature holds non-instrumental moral standing`)**.',
+        },
+        {
+          id: 'u1_c2',
+          name: 'William Baxter’s Human-Centered Utilitarianism: "People or Penguins" (1994)',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'In *"People or Penguins: The Case for Optimal Pollution"* (1974/1994), Stanford legal economist **William F. Baxter** champions one of environmental philosophy’s sharpest **unapologetic strong anthropocentrist manifestos**: he declares bluntly, *"My criteria are oriented to people, not penguins,"* insisting non-human creatures and ecosystems carry **zero independent moral rights** except insofar as their survival satisfies concrete **human preferences** (`ecological stability, food, or scenic enjoyment`).',
+          layer2_whyItMattersAndAnalogy:
+            'Why read Baxter carefully? Because he speaks the quiet assumptions behind modern cost–benefit regulatory agencies (`GDP, cost-per-life, market efficiency`)! Suppose banishing trace industrial runoff to save a colony of 200 Antarctic penguins costs $500 million—money that could build hospitals or heat homes for struggling families. Baxter rejects romantic talk of `"sacred penguin rights"`: unless **human beings** value watching or preserving those penguins enough to outbid alternative human needs, sacrificing human welfare for non-human creatures is **morally incoherent**!',
+          layer3_deepMechanism:
+            'Unpack Baxter’s **four explicit normative premises (`People or Penguins 1994`)**:\n**(1) Rejection of Absolutist Nature Norms:** Assertions that *"pine trees or DDT-threatened penguins have inherent moral standing"* lack rational justification for Baxter—only rational conscious human beings formulate ends and preferences.\n**(2) Instrumental Preservation Only:** Why shouldn’t Baxter endorse clear-cutting every forest? Because ecosystems provide **vital instrumental goods to humans** (`oxygen, food webs, flood control, recreation, future scientific cures`). Saving penguins makes sense **if and only if** doing so advances net human satisfaction (`"human benefit broadly construed"`).\n**(3) Scarcity & Opportunity Cost (`No Free Lunch`):** Every rupee or labor hour spent purging the last 1% of industrial pollution steals resources from healthcare, education, housing, or consumer production.\n**(4) Optimal Pollution (`Marginal Balance Principle`):** Pure **"zero pollution"** isn’t utopia—it’s **economic suicide**! Just as society accepts modest traffic risk rather than banning all ambulances and trucks, clean environmental policy targets the **optimal level of pollution**, precisely where **marginal social benefit of another unit of abatement equals marginal cost** (`MC = MB`).',
+          layer4_dialecticalObjections:
+            'Look at three devastating philosophical flaws in Baxter (`targeted sharply across Units 2–3`): **(i) *Arbitrary Species-Boundary* (`Singer`):** If capacity to suffer pain matters ethically, **human infants and penguins both suffer pain**, while Baxter’s "human-only" circle looks like raw tribal bias (**speciesism**)! **(ii) *Non-Priced Irreversible Collapse*:** Cost–benefit pricing presupposes ecosystems degrade smoothly at predictable rates—yet ecological tipping points collapse abruptly, invalidating narrow economic trade-offs! **(iii) *Moral Poverty of Preferences*:** Should torture of sentient creatures really turn solely on whether humans happen to *prefer* watching them suffer?!',
+          layer5_expertFrontierAndTrap:
+            '**Critical Reading Precision (`Baxter 1994`):** NEVER caricature Baxter as *"pro-pollution capitalist wanting dirty air"*! Baxter actively favors **strict pollution taxes and regulation** *wherever pollution hurts net human well-being* (`asthma, destroyed fisheries, lost recreation`). His distinct thesis is strictly **meta-ethical anthropocentrism + marginal efficiency**: **zero non-human intrinsic value**, yielding **nonzero *optimal* pollution** (`MB = MC`).',
+          primarySource: 'William F. Baxter (1994), "People or Penguins: The Case for Optimal Pollution"',
+          recallAnchor: '**Baxter (`People or Penguins`):** Only humans hold direct moral standing; nature = human utility; **"zero pollution" is irrational** $\\rightarrow$ target **Optimal Pollution (`MB = MC`)**.',
+        },
+        {
+          id: 'u1_c3',
+          name: 'Strong vs. Weak Anthropocentrism & The Last-Man Thought Experiment (Unit 1 Synthesis)',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'Between Baxter’s blunt consumption calculus (*Strong Anthropocentrism*) and deep non-anthropocentrism lies **Weak / Prudential Anthropocentrism** (`Bryan Norton, John Passmore`): acknowledging humans *care deeply about nature* not purely as cash timber (`strong preference`), yet grounding ecological duty in **elevated human cultural ideals, aesthetic wonder, and stewardship for unborn human generations**—still inside a human-anchored value frame.',
+          layer2_whyItMattersAndAnalogy:
+            'Compare two people protecting the **Grand Canyon**: Developer A preserves it purely because tourism tickets generate $100M (`Strong Economic Anthropocentrism`). Poet B preserves it because contemplating billion-year rock strata humbles human arrogance and ennobles human character (`Weak/Enlightened Anthropocentrism`). Now pause: Philosopher C preserves it **even if every last human vanished peacefully tomorrow** (`Non-Anthropocentric Intrinsic Value`). Unit 1 teaches you never to blur those three distinct tiers!',
+          layer3_deepMechanism:
+            'Contrast **unit-foundational logic** cleanly:\n- **Strong Anthropocentrism (`Baxter`):** Non-human world has **zero moral standing**; only *felt human market/welfare preferences* register.\n- **Weak/Intergenerational Anthropocentrism (`Passmore / Norton`):** Rejects shallow consumerism, defending wilderness via *human spiritual flourishing + duties to future generations (`Parfit’s Non-Identity Puzzle aside`)*.\n- **Non-Anthropocentrism (`Nelson, Sylvan’s Last Man Argument`):** If the **Last Human Survivor** maliciously pushes a nuclear button obliterating every ancient redwood, whale, and coral reef *moments before his own peaceful natural death* (`harming zero humans, present or future!`), intuitive moral outrage proves **destroying the biosphere wrongs nature itself**, dismantling human-exclusive ethics!',
+          layer4_dialecticalObjections:
+            'Anthropocentrists counter the **Last-Man Argument** cleverly: perhaps we recoil against the Last Man merely because his act displays a **vicious destructive human character trait** (`virtue ethics anthropocentrism`), not because trees hold independent rights! Non-anthropocentrists (`Rolston, Taylor`) reply: calling wanton destruction of living nature **"vicious"** already presupposes nature possesses genuine worth worth respecting (`why isn’t smashing an empty cardboard box equally vicious?!`).',
+          layer5_expertFrontierAndTrap:
+            '**Exam Trap (`Prudential Stewardship`):** Don’t misclassify **"saving nature for future human grandchildren"** as **non-anthropocentric**! Intergenerational sustainability remains fundamentally **anthropocentric** (`centering future humans`) unless non-human beings also count for their *own* sake.',
+          primarySource: 'Michael P. Nelson (2004), Encyclopedia of World Environmental History; Baxter (1994); Richard Sylvan (1973 context)',
+          recallAnchor: '**Three Tiers:** `Strong Anthropocentrism` (`market preferences`) vs. `Weak/Future-Human` (`stewardship`) vs. `Non-Anthropocentrism` (`Last-Man intuition: nature counts even with 0 humans left`).',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u1_a1',
+          title: 'William Baxter’s Cost–Benefit Argument for "Optimal Pollution"',
+          proponent: 'William F. Baxter (1994)',
+          sourceWork: '"People or Penguins: The Case for Optimal Pollution" (1994)',
+          premises: [
+            'P1 (Anthropocentric Value Monism): Moral value and rights apply exclusively to conscious human beings; non-human animals (penguins) and landscapes hold zero independent moral standing outside human preferences.',
+            'P2 (Scarcity & Opportunity Cost): Environmental cleanup is resource-intensive; eliminating pollution entirely drains massive capital and labor away from human healthcare, housing, food, and technology.',
+            'P3 (Diminishing Marginal Abatement Benefit): Removing the earliest, ugliest pollutants yields huge gains in human welfare, whereas purging the final 0.1% costs astronomically more than the tiny human benefit gained.',
+          ],
+          bridgeRule:
+            'Rational public policy maximizes net human welfare by matching marginal cost of cleanup precisely to marginal human benefit (`MC = MB`).',
+          conclusion:
+            'Therefore, targeting "zero pollution" is socially irrational; morality requires an "optimal level of pollution" calibrated solely to human welfare.',
+          classicObjection:
+            'Both animal ethicists (`Singer/Regan`) and deep/biocentric ecologists (`Taylor/Leopold`) charge P1 with unjustified arbitrary bias (**speciesism / human chauvinism**), while ecological economists note ecological tipping points defy smooth marginal pricing.',
+          counterReply:
+            'Baxter bites the anthropocentric bullet explicitly (`"my criteria are oriented to people, not penguins"`), arguing only human beings participate in moral/legal reciprocity and bear practical economic responsibility.',
+        },
+        {
+          id: 'u1_a2',
+          title: 'The "Last Man" Argument Against Exclusive Anthropocentrism (via Nelson 2004)',
+          proponent: 'Non-Anthropocentric Environmental Ethicists (Nelson 2004 context)',
+          sourceWork: 'Michael P. Nelson (2004), "Environmental Ethics" (discussing intrinsic value challenges)',
+          premises: [
+            'P1 (Thought Experiment): Imagine the sole surviving human on Earth peacefully approaches death, with zero future humans ever to exist.',
+            'P2 (Anthropocentric Prediction): If nature held purely instrumental value for humans (`as Baxter holds`), this Last Man could ethically incinerate all redwoods, oceans, and whales on his deathbed because zero human utility is lost.',
+            'P3 (Moral Intuition): Virtually all reflective moral agents judge this gratuitous biosphere destruction to be profoundly wrong.',
+          ],
+          bridgeRule:
+            'Whenever an action is clearly morally wrong even though zero human interests (present or future) are harmed, non-human entities must hold non-instrumental moral considerability.',
+          conclusion:
+            'Therefore, anthropocentrism is false; nature (or living organisms/ecosystems) possesses intrinsic value independent of human consumption.',
+          classicObjection:
+            'Virtue-anthropocentrists reply that the Last Man’s act proves only an ugly character defect in *him*, not rights held by trees.',
+          counterReply:
+            'Non-anthropocentrists answer that wanton destruction reveals character vice *precisely because* complex living ecosystems possess intrinsic worth meriting restraint rather than empty indifference.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Anthropocentrism (Strong vs. Weak)',
+          tradition: 'Environmental Philosophy (Nelson 2004; Baxter 1994)',
+          literalMeaning: 'Human-centeredness in moral valuation.',
+          technicalMeaning: 'The ethical view granting intrinsic moral standing *solely* to human beings (`Strong`: consumer utility — Baxter; `Weak`: intergenerational/aesthetic stewardship — Norton), leaving nature instrumentally valuable.',
+          contrastTerm: 'Non-Anthropocentrism / Ecocentrism',
+          sourceAnchor: 'Nelson (2004), Encyclopedia of World Environmental History 1: 445–449',
+        },
+        {
+          term: 'Intrinsic Value vs. Instrumental Value',
+          tradition: 'Environmental Axiology (Nelson 2004)',
+          literalMeaning: 'Worth as an end in itself vs. worth as a useful tool.',
+          technicalMeaning: 'Intrinsic value attaches to a being or system for its own sake regardless of usefulness; instrumental value measures usefulness strictly toward another agent’s goals (`e.g. timber revenue`).',
+          contrastTerm: 'Pure Commodity / Resource Value',
+          sourceAnchor: 'Nelson (2004), pp. 446–448',
+        },
+        {
+          term: 'Optimal Pollution',
+          tradition: 'Welfare Economics & Environmental Law (Baxter 1994)',
+          literalMeaning: 'Economically efficient positive level of pollutant emissions.',
+          technicalMeaning: 'The threshold of environmental contamination where the marginal human welfare gain from eliminating one more unit equals the marginal economic opportunity cost (`never zero!`).',
+          contrastTerm: 'Absolute Zero-Discharge Mandate',
+          sourceAnchor: 'William F. Baxter (1994), People or Penguins',
+        },
+        {
+          term: 'Prudential / Enlightened Anthropocentrism',
+          tradition: 'Pragmatic Environmentalism (Nelson 2004 context)',
+          literalMeaning: 'Farsighted human self-interest favoring conservation.',
+          technicalMeaning: 'Argues aggressive environmental preservation for biodiversity, climate stability, and unborn human posterity strictly on long-term human-welfare grounds without non-human intrinsic rights.',
+          contrastTerm: 'Biocentric Individualism / Deep Ecology',
+          sourceAnchor: 'Nelson (2004), Environmental Ethics overview',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 2: ETHICAL (ETHICAL APPROACHES TO THE ENVIRONMENT)
+    // =========================================================================
+    {
+      unitNumber: 2,
+      unitTitle: 'Ethical',
+      whatThisUnitCovers:
+        'Examines the two towering rivals inside non-anthropocentric environmental ethics: **Biocentric Individualism** via **Paul W. Taylor (1981)** (*"The ethics of respect for nature"*, *Environmental Ethics* 3: 197–218) versus **Ecocentric Holism** via **Aldo Leopold (1966)** (*"The Land Ethic"*, *A Sand County Almanac*, pp. 217–241).',
+      concepts: [
+        {
+          id: 'u2_c1',
+          name: 'Paul Taylor’s Biocentric Individualism & "Teleological Centers of Life" (1981)',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In *"The ethics of respect for nature"* (*Environmental Ethics*, 1981), **Paul W. Taylor** widens the moral circle cleanly beyond sentient animals (`cats, whales`) to **every single living biological organism—including trees, wildflowers, insects, and microbes**—arguing each living thing is a **"teleological center of life"** pursuing its own good in its own way, meriting **biocentric respect for nature** (`egalitarian non-superiority`).',
+          layer2_whyItMattersAndAnalogy:
+            'Wait—a sunflower doesn’t feel pain like a puppy (`no central nervous system`), so why does it have a "good of its own"? Notice what happens if you put a potted bean sprout in a dark closet with a pinhole of sunlight: **it bends actively toward the light, pulls water upward through roots, repairs torn stems, and reproduces!** Unlike a lifeless marble or toaster (`whose "good" exists only for human cooks`), a tree has **biological functions aimed at preserving its own survival and flourishing**. For Taylor, human arrogance mistakenly treats speech or reason as supreme—whereas biologically we share one equal Earth-community!',
+          layer3_deepMechanism:
+            'Master **Taylor’s exact philosophical architecture (`Environmental Ethics 3: 197–218`)**:\n**(1) Teleological Center of Life:** Every individual organism is a coherent goal-directed biological system whose activities strive toward preserving existence and species reproduction (`independent of whether it consciously feels pleasure/pain!`).\n**(2) Four Core Tenets of the *Biocentric Outlook*:**\n  - *(a)* Humans are **members of Earth’s community of life** in exact same fundamental terms as other living things;\n  - *(b)* All ecosystems form an **interdependent network** where organism survival intertwines mutually;\n  - *(c)* Every individual organism is a **unique teleological center of life** pursuing its own good;\n  - *(d)* **Rejection of Human Superiority:** Claims that reason or speech make humans "inherently superior" commit species-bias (*species-arrogance*)—traits like running speed (`cheetahs`) or photosynthesis (`oaks`) are equally superior within *their* ecological niches!\n**(3) Attitude of *Respect for Nature* (`Four Primary Duties`):** Holding every organism as possessing **inherent worth** commits moral agents to four duties: **Non-maleficence** (`do no harm`), **Non-interference** (`leave wild ecosystems alone`), **Fidelity** (`never deceive/betray wild animals via traps`), and **Restitutive Justice** (`compensate ecosystems harmed by human acts`).',
+          layer4_dialecticalObjections:
+            '**Wait:** If humans, oak trees, and mosquitoes hold *equal inherent worth*, wouldn’t swallowing antibiotics for deadly strep throat—or pulling weeds in a vegetable garden—become impossible moral murder?! **Taylor (later 1986 *Respect for Nature*)** anticipates this brilliantly by distinguishing **equal inherent worth (`fundamental parity`)** from **priority rules for inescapable conflict** (`Self-Defense` permits stopping lethal pathogens/attacks; `Basic Needs vs. Non-Basic Luxury` lets humans farm food to survive while forbidding killing animals/forests for trivial vanity/fashion)!',
+          layer5_expertFrontierAndTrap:
+            '**Critical Classification Trap (`Taylor ≠ Holism`):** NEVER confuse **Paul Taylor** with **Aldo Leopold**! **Taylor is a strict Biocentric *Individualist***: moral worth lives inside **individual living organisms** (`this specific pine tree, this rabbit`), **NOT** abstract non-living rocks/rivers (`which have no biological teleology!`) and **NOT** subordinating individuals blindly to whole collective species/ecosystems!',
+          primarySource: 'Paul W. Taylor (1981), "The ethics of respect for nature," Environmental Ethics 3: 197–218',
+          recallAnchor: '**Taylor (1981):** **Biocentric Individualism** (`every living organism = teleological center of life`) $\\rightarrow$ **4 Biocentric Outlook tenets** (humans NOT superior) + **Respect for Nature**.',
+        },
+        {
+          id: 'u2_c2',
+          name: 'Aldo Leopold’s "The Land Ethic" & Ecocentric Holism (1966)',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'In his landmark closing essay *"The Land Ethic"* (*A Sand County Almanac*, 1949/1966), forester-philosopher **Aldo Leopold** proposes an evolutionary leap in ethical evolution: just as human morality expanded from individual tribes to all humanity, the **Land Ethic** enlarges the moral community cleanly to include **"soils, waters, plants, and animals, or collectively: the land,"** changing *Homo sapiens* from **"conqueror of the land-community to plain member and citizen of it."**',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine you remove a top predator like **wolves** from a mountain valley because hunters think killing wolves is "good for deer." Suddenly the deer population explodes, strips every young aspen sapling clean down to mud, triggers hillside erosion destroying trout rivers, and then thousands of starving deer collapse! Thinking purely about **isolated individual animals (`Singer/Regan/Taylor`)** misses how healthy ecosystems run as **interlocking energy circuits ("the Land Pyramid")**: soil $\\rightarrow$ plants $\\rightarrow$ insects $\\rightarrow$ birds $\\rightarrow$ carnivores $\\rightarrow$ decay back to soil!',
+          layer3_deepMechanism:
+            'Master **Leopold’s famous threefold argument (`pp. 217–241`)**:\n**(1) Ethical Sequence:** An ethic ecologically is a *limitation on freedom of action in the struggle for existence* rooted in communal interdependence.\n**(2) Overcoming the "Abrahamic" Conquest View & "Ecological Conscience":** Treating land strictly as economic property (`"Abrahamic commodity"` yielding dead cash crops) destroys ecosystems. Mere economic incentives fail when 95% of wild species (`bog wildflowers, predators, songbirds`) hold zero market value—requiring an **internal ecological conscience** and respect for the **"biotic pyramid."**\n**(3) The Famous Holistic Criterion (`p. 240 / 262`):** *"A thing is right when it tends to preserve the **integrity, stability, and beauty of the biotic community**. It is wrong when it tends otherwise."* Notice who holds primary moral weight here: **the holistic *biotic community* itself** (including non-living abiotic soils & waters, unlike Taylor!)—elevating whole species and systemic resilience above isolated individual lives!',
+          layer4_dialecticalObjections:
+            'Look at **Tom Regan’s explosive charge (`1983/1985`)**: *"If the individual deer or tree only holds value insofar as it contributes to ecosystem stability/beauty, doesn’t **Leopold’s holistic criterion sanction "environmental fascism"**—sacrificing individual sentient creatures (or even overpopulated humans!) ruthlessly for the collective ‘biotic community’?"* Later Leopoldians (**J. Baird Callicott**) clarify carefully that the Land Ethic acts as an **accretion** (`adding ecological community duties atop human and animal duties rather than erasing individual human/animal rights ruthlessly`)!',
+          layer5_expertFrontierAndTrap:
+            '**Primary-Text Contrast (`Leopold vs. Taylor`):** Notice **two sharp contrasts**: *(1)* **Abiotic Nature (`soils & waters`)**: **Leopold** includes soils and rivers directly inside `"The Land"`; **Taylor** excludes non-living rocks/water because they lack biological *teleology*! *(2)* **Unit of Moral Priority**: **Leopold** prioritizes the **whole ecosystem (`biotic community`)** (`even justifying culling invasive/excess deer`), whereas **Taylor** prioritizes **individual living organisms**!',
+          primarySource: 'Aldo Leopold (1966), "The Land Ethic," A Sand County Almanac, pp. 217–241',
+          recallAnchor: '**Leopold (`Land Ethic`):** **Ecocentric Holism** (`includes soils & waters!`). Humans = *plain members/citizens*; Right = preserves **integrity, stability, & beauty of the biotic community**.',
+        },
+        {
+          id: 'u2_c3',
+          name: 'Biocentric Individualism vs. Ecocentric Holism: Arbitrating Wildlife Culling & Conservation (Unit 2 Frontier)',
+          tier: 'Expert',
+          layer1_whatIsIt:
+            'Where **Paul Taylor (1981)** and **Aldo Leopold (1966)** agree fiercely in rejecting human-centered dominance (*anthropocentrism*), they collide dramatically over practical conservation dilemmas—above all **culling invasive species or overabundant native herbivores (`like deer/wild boars`) to rescue fragile ecosystems and rare wildflowers**!',
+          layer2_whyItMattersAndAnalogy:
+            'Suppose introduced **feral goats** on an island are grazing a one-of-a-kind native orchid into permanent extinction while turning lush hills into desert landslides. Under **Leopold’s Land Ethic**, shooting the invasive goats immediately preserves the **integrity, stability, and beauty of the island biotic community** (`Right!`). Under **Taylor’s Biocentric Individualism** (`and Regan’s rights view`), each individual feral goat possesses the **exact same inherent worth** as any native orchid (`making deliberate lethal culling agonizingly conflicted or forbidden under Non-Maleficence`!).',
+          layer3_deepMechanism:
+            'Compare both frameworks systematically across **four philosophical axes**:\n- **Moral Criterion:** **Taylor** = *Being alive / Teleological center of life* (excludes rocks/rivers). **Leopold** = *Membership/contribution within integrated Biotic Community* (includes soils, waters, whole ecosystems).\n- **Primary Locus of Worth:** **Taylor** = *Individual organism*. **Leopold** = *Holistic system & species (`land-pyramid flow`)*. \n- **Why Rare Endangered Species Count Extra:** **Taylor** struggles conceptually because **one common dandelion holds the same individual teleological worth as one rare orchid** (`only statistical aggregate loss tips scales`). **Leopold** grounds endangered-species priority effortlessly: **losing a rare keystone link impoverishes systemic community stability and diversity**!\n- **Danger / Vulnerability:** **Taylor** risks **paralysis in predation/invasive-management conflicts**; **Leopold** risks **ecofascism (`Regan’s objection`)** whenever whole collectives override innocent individual sentient lives.',
+          layer4_dialecticalObjections:
+            'Can an environmental ethicist fuse both safely? **Pluralist/Contextual Ethicists (`Mary Anne Warren, Baird Callicott`)** propose **nested moral circles**: grant baseline respect to *individual sentient/living beings* (`avoiding gratuitous cruelty`) **plus** macro-duties toward *ecosystem integrity* (`restricting invasive overpopulation strictly via non-lethal fertility control first, lethal culling only when ecological collapse threatens widespread extinction!`).',
+          layer5_expertFrontierAndTrap:
+            '**Exam Precision Rule (`Biocentrism ≠ Ecocentrism`):** In university grading rubrics, writing *"Leopold’s biocentrism"* or *"Taylor’s holistic land ethic"* triggers instant marks deduction! Lock in verbatim: **Taylor = *Biocentric Individualism*** (*individual living organisms*); **Leopold = *Ecocentric Holism*** (*biotic community including abiotic soils & waters*).',
+          primarySource: 'Paul W. Taylor (1981), Environmental Ethics 3; Aldo Leopold (1966), A Sand County Almanac',
+          recallAnchor: '**Taylor** = *Biocentric Individualist* (excludes abiotic water/soil; every organism equal). **Leopold** = *Ecocentric Holist* (includes abiotic land; systemic stability beats single organisms).',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u2_a1',
+          title: 'Paul Taylor’s Biocentric Egalitarianism Argument Against Human Superiority',
+          proponent: 'Paul W. Taylor (1981)',
+          sourceWork: '"The ethics of respect for nature," Environmental Ethics 3: 197–218',
+          premises: [
+            'P1 (Teleological Life): Every living organism—plant, animal, or microbe—is a teleological center of life possessing its own biological good independently of human desires.',
+            'P2 (Biocentric Outlook): Human beings share evolutionary interdependence inside Earth’s community on the exact same ecological footing as non-human organisms.',
+            'P3 (Rejection of Circular Species Bias): Claiming humans are "inherently superior" because of rationality or language judges all species strictly by *human-selected* standards (`circularity`), whereas other organisms surpass humans in flight, vision, or photosynthesis.',
+          ],
+          bridgeRule:
+            'In the absence of any non-circular ground for ranking one species inherently above another, equal inherent worth attaches to all teleological centers of life.',
+          conclusion:
+            'Therefore, rational agents owe an ethical attitude of **Respect for Nature**, bound by prima facie duties of non-maleficence, non-interference, fidelity, and restitutive justice.',
+          classicObjection:
+            'Critics argue equal inherent worth between humans, mosquitos, and bacteria paralyzes everyday medicine, sanitation, and survival.',
+          counterReply:
+            'Taylor replies that *equal inherent worth* (`fundamental attitude`) allows **justified conflict-resolution principles (`self-defense, basic human survival vs. luxury trivialities`)** without inflating humans into cosmic superiors.',
+        },
+        {
+          id: 'u2_a2',
+          title: 'Aldo Leopold’s Holistic Land Ethic Argument',
+          proponent: 'Aldo Leopold (1966)',
+          sourceWork: '"The Land Ethic," A Sand County Almanac, pp. 217–241',
+          premises: [
+            'P1 (Evolution of Ethics): Morality historically develops by expanding communal interdependence (`first family/tribe, later humanity`).',
+            'P2 (Ecological Community Fact): Ecology proves human survival and health depend intimately on an interconnected energy circuit ("the biotic pyramid") linking soils, waters, plants, and animals.',
+            'P3 (Failure of Pure Economics): Most wild species and biotic processes hold zero commercial market price, proving purely economic self-interest cannot preserve whole ecosystems.',
+          ],
+          bridgeRule:
+            'Ethics must expand outward to protect the collective community (`soil, water, flora, fauna`) whose health sustains every member.',
+          conclusion:
+            'Therefore, humans must transition from land-conquerors to plain citizens, judging actions right when preserving **integrity, stability, and beauty of the biotic community**, and wrong otherwise.',
+          classicObjection:
+            'Animal rights theorists (`Tom Regan`) charge Leopold’s holistic maxim with "environmental fascism" for subordinating individual sentient lives whenever aggregate ecosystem stability demands culling.',
+          counterReply:
+            'Contemporary Leopoldians (`Callicott`) defend the Land Ethic as *additive* (`supplementing rather than canceling individual human/animal protections`) while guiding urgent collective conservation.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Teleological Center of Life',
+          tradition: 'Biocentric Individualism (Paul Taylor 1981)',
+          literalMeaning: 'A living entity directed naturally toward its own survival and flourishing.',
+          technicalMeaning: 'Any unified biological organism whose physiological growth and behavior aim consistently at maintaining its existence and species reproduction (`even without consciousness/sentience`), grounding inherent worth.',
+          contrastTerm: 'Inanimate Artifact / Ecosystem Whole',
+          sourceAnchor: 'Taylor (1981), Environmental Ethics 3: 206–210',
+        },
+        {
+          term: 'Biocentric Outlook vs. Respect for Nature',
+          tradition: 'Biocentric Ethics (Paul Taylor 1981)',
+          literalMeaning: 'Factual ecological worldview grounding a fundamental moral attitude.',
+          technicalMeaning: 'The Biocentric Outlook (`4 descriptive beliefs rejecting human superiority`) rationally justifies the normative attitude of Respect for Nature (`generating duties of non-maleficence, non-interference, fidelity, restitution`).',
+          contrastTerm: 'Anthropocentric Dominionism',
+          sourceAnchor: 'Taylor (1981), Environmental Ethics 3: 197–218',
+        },
+        {
+          term: 'The Land Pyramid / Biotic Community',
+          tradition: 'Ecocentric Holism (Aldo Leopold 1966)',
+          literalMeaning: 'Interlocking ecological circuit of energy across soils, waters, flora, and fauna.',
+          technicalMeaning: 'Leopold’s structural model of nature as an interconnected fountain of energy rising from soil through plants, herbivores, and predators back to soil—expanded into the primary moral community.',
+          contrastTerm: 'Atomistic Property / Isolated Individual',
+          sourceAnchor: 'Aldo Leopold (1966), A Sand County Almanac, pp. 217–241',
+        },
+        {
+          term: 'Environmental Fascism (Regan’s Critique)',
+          tradition: 'Critique of Ecocentric Holism (Regan vs. Leopold)',
+          literalMeaning: 'Sacrificing individual rights exclusively for collective ecosystem stability.',
+          technicalMeaning: 'Tom Regan’s sharp charge against strict holistic Land Ethics whose maxim threatens to override innocent individual animals’ (or humans’) inherent right to life purely for aggregate biotic beauty/balance.',
+          contrastTerm: 'Deontological Individual Rights',
+          sourceAnchor: 'Regan (1985) / Leopold (1966) debate',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 3: ANIMAL ETHICS
+    // =========================================================================
+    {
+      unitNumber: 3,
+      unitTitle: 'Animal Ethics',
+      whatThisUnitCovers:
+        'Unpacks the decisive philosophical showdown inside animal ethics between **Utilitarian Anti-Speciesism** via **Peter Singer (2002)** (*"All animals are equal"*) and **Deontological Animal Rights Abolitionism** via **Tom Regan (1985)** (*"The case for animal rights"*).',
+      concepts: [
+        {
+          id: 'u3_c1',
+          name: 'Peter Singer’s Anti-Speciesism & Equal Consideration of Interests (2002)',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In his revolutionary essay *"All animals are equal"* (1974/2002), Australian utilitarian philosopher **Peter Singer** argues that **equality** is a moral principle of **Equal Consideration of Interests**, not factual biological uniformity: adopting **Jeremy Bentham’s sentience test** (*"Can they suffer?"*), Singer proves that giving lesser moral weight to identical pain purely because the sufferer belongs to another species commits **Speciesism**—a moral prejudice formally identical to **racism** or **sexism**!',
+          layer2_whyItMattersAndAnalogy:
+            'Pause on a classic confusion: **"If all animals are equal, do pigs get the right to vote?!"** Singer brushes that joke aside in two seconds! Men and women have different medical needs (`men don’t need pregnancy care`), yet equal consideration means equal pain/suffering gets **identical moral weight** regardless of gender! A pig has no interest in casting a ballot (`so no vote is owed`), **yet a pig has an intense interest in NOT being tortured or crammed into a dark factory crate (`and a pig’s pain matters just as much as comparable human pain!`)**.',
+          layer3_deepMechanism:
+            'Trace the **four logical steps** driving Singer’s utilitarian liberation argument:\n**(1) Moral Basis of Equality (`Prescriptive Principle`):** Equality never rests on shared IQ, moral agency, or DNA (`factual traits vary across humans—infants or severely cognitively impaired humans lack rational speech too!`).\n**(2) Sentience as the Only Non-Arbitrary Boundary (`Bentham 1789`):** Capacity for **suffering and enjoyment** is the indispensable precondition for having *any interests at all*! A stone cannot feel kicks (`zero interests`); a mouse or calf suffers acutely (`clear interest against pain`).\n**(3) Argument from Marginal Cases (`Species Overlap`):** Any cognitive standard (`"must speak English, do algebra, grasp contracts"`) high enough to exclude apes, pigs, and cows automatically excludes **human infants and severely brain-injured humans**! Refusing equal care to animals while protecting those humans solely via genetic membership (`Homo sapiens`) exposes naked **speciesism** (`coined by Richard Ryder`).\n**(4) Practical Utilitarian Consequence:** Factory farming, cosmetics toxicity testing, and needless slaughter inflict astronomical suffering for trivial culinary habit (`failing cost–benefit aggregation miserably`), obligating vegetarian/vegan reform.',
+          layer4_dialecticalObjections:
+            'Wait: because Singer is a **consequentialist / preference utilitarian**, what happens if a farmer raises a pig in a sunny meadow, keeps it blissfully happy, **kills it painlessly in its sleep**, and promptly breeds another happy pig to replace the lost pleasure (`The "Replaceability Argument"`)?! **Critic Tom Regan** exposes this shocking vulnerability: **strict utilitarianism holds nothing inherently wrong against painless killing if total pleasure stays constant or rises—or even against painless experimentation on stray animals if huge human medical gains accrue!**',
+          layer5_expertFrontierAndTrap:
+            '**Exam Distinction Trap (`Equal Consideration ≠ Equal Rights / Treatment`):** Never write that **Peter Singer** argues animals possess *"inviolable natural rights"*! Singer explicitly rejects natural-rights metaphysics (`preferring Bentham’s utilitarian anti-rights framework!`), arguing strictly for **equal consideration of sentient interests**, which *can* theoretically permit painless trade-offs!',
+          primarySource: 'Peter Singer (2002), "All animals are equal," Animal Liberation / Animal Rights debate',
+          recallAnchor: '**Singer (Utilitarian):** `Can they suffer?` $\\rightarrow$ **Equal Consideration of Interests** (`NOT identical treatment!`); **Speciesism** parallels racism/sexism; exposes **Marginal Cases**.',
+        },
+        {
+          id: 'u3_c2',
+          name: 'Tom Regan’s Case for Animal Rights & "Subjects-of-a-Life" (1985)',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'In *"The case for animal rights"* (*In Defense of Animals*, 1985; *Case for Animal Rights* 1983), American deontologist **Tom Regan** breaks sharply with Singer’s utilitarianism—arguing that animals don’t merely want "bigger cages" or softer pain calculations; mentally complex animals (`certainly mammals over one year old`) are **"subjects-of-a-life"** holding **equal *inherent value*** (`not mere disposable "receptacles" of pleasure/pain!`), entitling them to **inviolable moral rights** demanding **total abolition** of animal agriculture, hunting, and experimentation!',
+          layer2_whyItMattersAndAnalogy:
+            'Think of the **Utilitarian Receptacle Metaphor**: for a pure utilitarian, individuals are merely **cups** holding drops of pleasure or pain (`spill out one cup gently and fill a bigger replacement cup, and the total liquid even increases!`). Regan protests fiercely: **conscious animals—just like humans—are NOT empty cups!** You can’t murder a peaceful lonely human painlessly just to redistribute his organs to five joyful patients (`or raise happy pigs strictly for painless slaughter`). Why? Because each conscious individual possesses **inherent dignity** that **cannot be sacrificed simply to boost someone else’s aggregate pleasure!**',
+          layer3_deepMechanism:
+            'Master **Regan’s three core pillars (`1985, pp. 13–26`)**:\n**(1) Critique of Contractarianism (`Indirect Duties`) & Utilitarianism (`Aggregation`):**\n  - *Contractarianism (`Rawls/Kant`):* Leaves non-rational beings protected *only indirectly* (`"don’t kick dogs because it makes humans cruel"`—missing the dog’s direct wound!).\n  - *Utilitarianism (`Singer`):* Fails to respect individuals because **no egalitarian moral principle bars harmful exploitation whenever aggregate group utility outweighs individual loss**!\n**(2) The "Subject-of-a-Life" Criterion:** An entity counts as a **subject-of-a-life** (holding direct **inherent value**—the same inherent value whether **moral agent** like an adult human or **moral patient** like a cow, dog, or human infant!) when it possesses **beliefs, desires, perception, memory, a sense of the future (`including its own future`), emotional life of pleasure/pain, preference/welfare interests, psychophysical identity over time, and an individual welfare independent of usefulness to others**!\n**(3) Abolitionist Reform Rejection:** Consequently, Regan demands **empty cages, NOT larger cages**—total **abolition** of commercial animal farming, commercial trapping, and the use of animals in science (`since violating inherent rights for aggregate human benefit treats moral patients as mere resources!`).',
+          layer4_dialecticalObjections:
+            'Wait: **which beings count as "subjects-of-a-life"** (`mammals age > 1` cleanly pass—but what about frogs, fish, insects, or human embryos?), and what happens in an extreme **Lifeboat Case (`4 humans + 1 dog in a sinking boat where someone must be thrown overboard to save the rest`)**?! Regan concedes carefully that **death harms a human far more severely than a dog (`humans possess vastly richer future opportunities`)**, so **in forced rare lifeboats** saving humans over the dog is permitted (**NOT** because humans hold greater inherent worth, **but because comparable harm of death differs**—whereas routine lab testing or meat-eating fails because humans suffer no comparable life-or-death crisis!).',
+          layer5_expertFrontierAndTrap:
+            '**Critical Nuance Trap (`Equal Inherent Value + Lifeboat Case`):** Never say *"Tom Regan lets humans sacrifice dogs in labs because human life is richer!"* Regan restricts overriding the dog **strictly to rare extreme life-vs.-life emergencies (`all-or-nothing survival`)**—where non-comparable trivialities (`flavor, cosmetics, non-mandatory medical curiosity`) **NEVER** justify violating a subject-of-a-life’s rights!',
+          primarySource: 'Tom Regan (1985), "The case for animal rights," In Defense of Animals, pp. 13–26',
+          recallAnchor: '**Regan (Deontologist):** Rejects *"bigger cages"* + utilitarian aggregation $\\rightarrow$ **Subjects-of-a-Life** (`beliefs, desires, memory, identity`) hold **equal inherent value** $\\rightarrow$ **Total Abolition**!',
+        },
+        {
+          id: 'u3_c3',
+          name: 'Utilitarian Welfare Reform vs. Deontological Rights Abolition: Singer vs. Regan Head-to-Head (Unit 3 Synthesis)',
+          tier: 'Expert',
+          layer1_whatIsIt:
+            'Though united publicly against cruel factory farming, **Peter Singer** and **Tom Regan** embody the deepest methodological clash in modern normative ethics: **Preference Utilitarianism (`consequentialist welfare balancing`)** versus **Kantian-Inspired Animal Rights (`deontological inviolability`)**—producing wildly divergent answers on painless killing, humane welfare reforms, and animal research!',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine a lab scientist says: *"Testing this single painless drug on 10 chimpanzees will save 500,000 human children from agonizing death—and we can’t model it otherwise!"* **Peter Singer (`Utilitarian`)** must honestly examine the math: if 500,000 lives hugely outweigh 10 chimps (`assuming no speciesism: he must say the same about 10 orphaned infants with matching neurology!`), consequentialism permits the experiment! **Tom Regan (`Rights Theorist`)** says **NO categorically**: sacrificing innocent individual subjects-of-a-life as involuntary medical instruments violates their **inherent moral right against harm**, even for giant collective benefits!',
+          layer3_deepMechanism:
+            'Audit **five razor-sharp points of divergence (`Singer 2002` vs. `Regan 1985`)**:\n- **Moral Criterion:** **Singer** = *Sentience (`capacity to feel pleasure/pain`)* (includes fish, mice, arguably chickens cleanly). **Regan** = *Subject-of-a-life (`richer cognitive temporal awareness: beliefs, memory, future-sense`)* (cleanly defends mammals >1 yr & birds, harder boundary for lower vertebrates).\n- **Ethical Status of Individuals:** **Singer** views individuals functionally as *sites where preferences/pain accrue*; **Regan** views individuals as *sacred ends-in-themselves holding equal inherent value*.\n- **Humane Meat / Replaceability:** **Singer** struggles to condemn *genuinely happy free-range pasture animals killed totally painlessly and replaced*; **Regan** condemns *all* meat-slaughter outright (`even totally painless killing destroys a subject-of-a-life’s inherent right to life!`).\n- **Animal Liberation Politics:** **Singer** supports *"welfarist" stepping-stones* (`larger cages, banning battery crates`) alongside reducing harm; **Regan** calls solely **abolition** ethically consistent (`"empty cages, not larger cages"`).\n- **Philosophical Threat:** **Singer** risks **utility sacrifice**; **Regan** faces **threshold/lifeboat edge-cases** (`where does subject-of-a-life stop?`).',
+          layer4_dialecticalObjections:
+            'A synthesis theorist (`Martha Nussbaum’s Capabilities Approach` or `Christine Korsgaard’s Kantianism`, *Suggested Readings*) might argue that both miss **species-specific flourishing**: Singer flattens life solely to raw pleasure/pain, while Regan forces a high cognitive *"subject-of-a-life"* hurdle leaving non-mammals vulnerable!',
+          layer5_expertFrontierAndTrap:
+            '**M.A. Exam Essay Essential:** Whenever comparing **Singer (2002)** and **Regan (1985)**, explicitly highlight **three exact splits**: *(1)* **Sentience vs. Subject-of-a-life**, *(2)* **Equal Consideration vs. Inherent Value Rights**, and *(3)* **Painless-Slaughter / Welfarism vs. Categoric Abolitionism (`"Empty cages, not bigger cages"`)**.',
+          primarySource: 'Peter Singer (2002); Tom Regan (1985), In Defense of Animals',
+          recallAnchor: '**Singer vs. Regan:** Sentience/Consequences (`permits extreme trade-offs + struggles vs. painless replacement`) vs. Subjects-of-a-Life/Rights (`categoric abolition: empty cages, not larger ones`).',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u3_a1',
+          title: 'Peter Singer’s Anti-Speciesism & Equal Consideration Argument',
+          proponent: 'Peter Singer (2002)',
+          sourceWork: '"All animals are equal" (2002 / Animal Liberation)',
+          premises: [
+            'P1 (Principle of Equality): True moral equality does not require identical biological abilities or identical treatment, but **Equal Consideration of Interests** (equal weight for comparable suffering).',
+            'P2 (Sentience Boundary — Bentham): The capacity for suffering and enjoyment is the sole coherent prerequisite for possessing any moral interests at all.',
+            'P3 (Marginal-Cases Parity): No cognitive criterion (reason, language, moral agency) excludes pigs or apes without equally excluding human infants and severely cognitively disabled humans.',
+          ],
+          bridgeRule:
+            'Discounting identical pain solely because a sufferer lacks Homo sapiens DNA violates equal consideration without morally relevant justification (**speciesism**).',
+          conclusion:
+            'Therefore, speciesism is as morally indefensible as racism or sexism, demanding radical elimination of animal exploitation (`factory farming, invasive testing`).',
+          classicObjection:
+            'Rights theorists (`Tom Regan`) argue utilitarian equal consideration still treats animals (and humans) as replaceable vessels whenever aggregate pleasure or medical payoffs outweigh individual harm.',
+          counterReply:
+            'Singer responds by retaining preference-utilitarian flexibility—accepting rare extreme life-saving trade-offs while noting that in practice 99.9% of human–animal exploitation causes colossal suffering for trivial culinary preference.',
+        },
+        {
+          id: 'u3_a2',
+          title: 'Tom Regan’s Subject-of-a-Life Argument for Total Abolition',
+          proponent: 'Tom Regan (1985)',
+          sourceWork: '"The case for animal rights," In Defense of Animals, pp. 13–26',
+          premises: [
+            'P1 (Equal Inherent Value): Both moral agents (rational adults) and moral patients (human infants, cognitively disabled humans, mentally complex animals) possess **inherent value** completely distinct from their usefulness to others.',
+            'P2 (Subject-of-a-Life Criterion): Mammals (and similar conscious creatures) possessing beliefs, desires, memory, perception, emotional life, and future sense are **subjects-of-a-life** carrying equal inherent value.',
+            'P3 (Respect Principle): Treating any holder of inherent value merely as a replaceable container or resource (`even for painless slaughter or aggregate utilitarian gain`) violates their basic moral right to respectful treatment.',
+          ],
+          bridgeRule:
+            'An institution that routinely violates fundamental inherent rights of innocent subjects-of-a-life cannot be purified merely through "kinder" welfare reforms.',
+          conclusion:
+            'Therefore, morality demands the complete abolition—not gentler reform—of commercial animal agriculture, trapping, and animal experimentation.',
+          classicObjection:
+            'Utilitarians object that granting absolute inviolable rights paralyzes urgent life-saving tradeoffs (`and struggles to specify where "subject-of-a-life" cuts off along evolutionary spectra`).',
+          counterReply:
+            'Regan clarifies via his **Worst-Off / Miniride and Lifeboat principles** that extreme rare life-vs.-life emergencies differ cleanly from routine commercial exploitation (`where trivial taste never justifies lethal harm`).',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Speciesism',
+          tradition: 'Utilitarian Animal Ethics (Richard Ryder / Peter Singer 2002)',
+          literalMeaning: 'Arbitrary moral discrimination based strictly on species membership.',
+          technicalMeaning: 'A prejudice or bias of attitude in favor of the interests of members of one’s own species and against those of members of other species (`formally parallel to racism and sexism`).',
+          contrastTerm: 'Equal Consideration of Sentient Interests',
+          sourceAnchor: 'Peter Singer (2002), "All animals are equal"',
+        },
+        {
+          term: 'Equal Consideration of Interests',
+          tradition: 'Consequentialist Egalitarianism (Singer 2002)',
+          literalMeaning: 'Weighing comparable pain/welfare equally regardless of who feels it.',
+          technicalMeaning: 'Moral requirement that an X amount of suffering counts equally inside deliberation regardless of gender, race, or species—permitting *different* practical treatments (`pigs need comfort, not ballots`).',
+          contrastTerm: 'Identical Factual/Legal Treatment',
+          sourceAnchor: 'Peter Singer (2002), "All animals are equal"',
+        },
+        {
+          term: 'Subject-of-a-Life',
+          tradition: 'Deontological Animal Rights (Tom Regan 1985)',
+          literalMeaning: 'Conscious individual whose life goes well or badly for itself.',
+          technicalMeaning: 'Regan’s criterion identifying beings possessing beliefs, desires, memory, perception, emotion, intentionality, and temporal identity—grounding **equal inherent value** (`for both moral agents and moral patients`).',
+          contrastTerm: 'Utilitarian Receptacle / Instrumental Resource',
+          sourceAnchor: 'Tom Regan (1985), In Defense of Animals, pp. 22–26',
+        },
+        {
+          term: 'Moral Agent vs. Moral Patient',
+          tradition: 'Deontological Ethics (Tom Regan 1985)',
+          literalMeaning: 'Accountable actor vs. vulnerable recipient of moral duty.',
+          technicalMeaning: 'Moral agents possess rational reflection making them accountable for duty (`normal adults`); Moral patients (`human infants, adult mammals`) lack moral accountability yet possess equal **inherent value** and direct moral rights.',
+          contrastTerm: 'Kantian Indirect Duty Recipient',
+          sourceAnchor: 'Tom Regan (1985), In Defense of Animals, pp. 18–25',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 4: ENVIRONMENT AND ANIMAL ETHICS IN INDIA
+    // =========================================================================
+    {
+      unitNumber: 4,
+      unitTitle: 'Environment and Animal Ethics in India',
+      whatThisUnitCovers:
+        'Explores South Asian philosophical resources, sacred–ecological tensions, and non-human ethical predicaments through **George A. James (2014)** (*"Environment and Environmental Philosophy in India"*, in *Environmental Philosophy in Asian Traditions of Thought*, pp. 3–24) and **Veena R. Howard (2018)** (*"Lessons from ‘The Hawk and the Dove’: Reflections on the Mahābhārata’s Animal Parables and Ethical Predicaments"*, *Sophia* 57(1): 119–131).',
+      concepts: [
+        {
+          id: 'u4_c1',
+          name: 'Indian Environmental Philosophy & The Sacred-vs.-Polluted Paradox (George A. James 2014)',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In *"Environment and Environmental Philosophy in India"* (Ch. 1 of *Environmental Philosophy in Asian Traditions of Thought*, 2014), scholar **George A. James** surveys India’s rich conceptual resources for ecological ethics—from the **Vedic *Bhūmi-Sūkta* (`Atharvaveda XII.1`: Earth as living mother, cosmic order *Ṛta*)**, **Upaniṣadic/Advaita non-duality**, and **Jain/Buddhist *Ahiṃsā* & *Pratītyasamutpāda*** up to **Mahatma Gandhi** and **Chipko grassroots forestry**—while wrestling honestly with an acute contemporary puzzle: **why do cities housing sacred rivers (`Yamunā, Gaṅgā`) suffer catastrophic physical pollution despite centuries of religious nature reverence?!**',
+          layer2_whyItMattersAndAnalogy:
+            'Stand on a bridge overlooking the **Yamunā River** in Delhi: garlands of flowers and sacred lamps honor **Yamunā Devī** as a purifying goddess—five feet below sewage foam boils across black anoxic water! Calling that solely "religious hypocrisy" misses deeper philosophical nuance **James** uncovers (`engaging scholar Lance Nelson, David Haberman, and Vasudha Narayanan`): **when "sacredness" splits cleanly into spiritual *ritual purity* (`capable of washing sins invisibly`) while world-renouncing *Advaita* dismisses empirical mud as passing *māyā*, worshipping the Mother Goddess doesn’t automatically trigger ecological activism unless spiritual care reconnects to material earth!**',
+          layer3_deepMechanism:
+            'Map the **four intellectual pillars (`George A. James 2014, pp. 3–24`)**:\n**(1) Vedic Cosmic Ecology (`Ṛta` & *Bhūmi-Sūkta*):** *Atharvaveda* XII.1 addresses Mother Earth (*Pṛthivī*) lovingly (`"Whatever I dig out of thee, O Earth, may that quickly grow back; let me never pierce thy vital spots!"`)—grounding sustainable harvest within cosmic rhythm (*Ṛta*).\n**(2) Heterodox *Ahiṃsā* & Interdependence (`Jainism & Buddhism`):** **Jainism** (`anantakāya` microscopic life across earth, water, air, fire, plants!) enforces radical **ahiṃsā** even toward single-sense organisms; **Buddhism** grounds ecological solidarity inside **dependent co-arising (*Pratītyasamutpāda*)** (`dissolving isolated ego-mastery`).\n**(3) The *Lance Nelson* Critique vs. Embodied Devotion (`Bhakti` / `Śāktism`):** **Lance Nelson** warned starkly that classical *Advaita Vedānta* devalues empirical nature as illusory *māyā* (`or mere temporary cosmic stage`), weakening hands-on ecology; **James, Narayanan, and Haberman** counter-highlight **Viśiṣṭādvaita (`cosmos as Śarīra/Body of the Divine`)**, sacred groves (*Devavana*), and *Yamunā Bhakti* showing non-dualism *need not* hate matter!\n**(4) Gandhian Restraint & Grassroots Resistance:** **Mahatma Gandhi** (*"Earth provides enough to satisfy every man’s needs, but not every man’s greed"*), **Chipko** (`hug-the-tree peasant resistance led by Sundarlal Bahuguna & Gaura Devi`), and **J. C. Kumarappa’s Economy of Permanence** prove India’s strongest environmental ethics blends spiritual simplicity with anti-colonial ecological struggle!',
+          layer4_dialecticalObjections:
+            'Skeptics (`like Emma Tomalin’s bio-divinity critique`) warn against **romanticizing ancient Indian texts as ready-made "green environmentalism"** (`ancient poets celebrated sacred trees when global CO2 and plastic oceans didn’t exist—projecting 21st-century climate science straight into Sanskrit hymns risks anachronism!`). **James (2014)** accepts this historical caution while affirming that **living traditions legitimately re-interpret classical ethical idioms (*ahiṃsā, aparigraha, Bhūmi-reverence*) to confront modern industrial devastation**.',
+          layer5_expertFrontierAndTrap:
+            '**Exam Precision Trap (`Spiritual Purity ≠ Material Ecology`):** Always capture **George A. James’s** balanced nuance (`pp. 10–19`): do NOT claim *"ancient India was automatically perfectly green"* NOR claim *"Hinduism causes river pollution because Advaita calls matter māyā"*! Show **how spiritual ritual-purity beliefs (`"Ganga Maa cleanses all filth"`) paradoxically dulled material sewage awareness—AND how *Bhakti*, Jain *ahiṃsā*, Vedic *Ṛta*, and *Gandhian aparigraha* offer authentic indigenous cures!**',
+          primarySource: 'George A. James (2014), "Environment and Environmental Philosophy in India," Environmental Philosophy in Asian Traditions of Thought, pp. 3–24',
+          recallAnchor: '**George A. James (2014):** Indian resources (**Ṛta/Bhūmi, Jain Ahiṃsā, Pratītyasamutpāda, Gandhi/Chipko**) vs. **Sacred–Polluted Paradox** (`ritual purity / māyā vs. Viśiṣṭādvaita & Bhakti earth-embodiment`).',
+        },
+        {
+          id: 'u4_c2',
+          name: 'Veena R. Howard (2018): "The Hawk and the Dove" & Interspecies Dharma-Saṅkaṭa',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'In *"Lessons from ‘The Hawk and the Dove’: Reflections on the Mahābhārata’s Animal Parables and Ethical Predicaments"* (*Sophia*, 2018), **Veena R. Howard** illuminates the famous epic story of **King Śibi (Uśīnara), the Hawk (*Śyena*), and the Dove (*Kapota*)** (`Mahābhārata Āraṇyaka/Vanaparva & Anuśāsana Parva`), revealing how the Indian epic treats animals **not as mindless scenery (`nor mere moral patients`), but as articulate ethical interlocutors voicing deep interspecies *dharma-saṅkaṭa* (`moral dilemma`)**!',
+          layer2_whyItMattersAndAnalogy:
+            'Look at the breathtaking courtroom drama staged in the *Mahābhārata*: a trembling **dove** flies straight into **King Śibi’s** lap begging asylum from a fierce pursuing **hawk**. Instantly **both animals turn into sharp philosophers**! The dove cites a king’s sacred duty to shield terrified refugees (**śaraṇāgata-rakṣā**). The hawk snaps back with equal moral force: **"O King, every creature stays alive by obeying its cosmic nature (*svadharma*)—this dove is my divinely allotted food! By rescuing one dove while starving me and my baby chicks inside our nest, aren’t you violating *ahiṃsā* toward ME?!"** Neither side holds simple villainy—producing an impossible **moral stalemate** resolved only when Śibi steps onto the weighing scale and **cuts off his own flesh** to match the dove’s exact weight!',
+          layer3_deepMechanism:
+            'Analyze the **four profound ethical lessons (`Veena Howard 2018, Sophia 57(1): 119–131`)** inside the parable:\n**(1) Animals as Articulated Ethical Subjects:** Unlike Kantian indirect duty (`where animals sit mute`), the *Mahābhārata* portrays the Hawk and Dove conversing fluently over **rights, subsistence justice, and cosmic duty (`dharma`)**.\n**(2) Multi-Sided *Dharma-Saṅkaṭa* (`Collision of Genuine Duties`):** Notice how **Baxter (`Unit 1`) or cold calculus** would weigh bird calories or legal human supremacy—whereas **King Śibi refuses both easy hierarchies**! Protecting the terrified refugee (`dove`) collides head-on with honoring ecological predation/starvation (`hawk + fledglings`).\n**(3) Radical Self-Sacrifice Beyond Specieist Trade-Offs:** King Śibi declines to kill *either* bird or calculate *"which bird has higher intelligence"*! By **offering his own royal flesh** (`matching the dove’s weight—though miraculously the tiny dove keeps outweighing chunks until Śibi offers his entire body!`), the epic dramatizes **non-reductive radical compassion (*karuṇā* / *ahiṃsā*)**: refusing to resolve interspecies conflict by spilling innocent third-party blood!\n**(4) Transcending Dualistic Self-Interest (`Beyond Utilitarian Math`):** The dove’s mysterious growing weight reveals that **moral worth of a tiny threatened life cannot be measured cheaply on commercial scales** (`challenging cold quantitative sacrifice!`).',
+          layer4_dialecticalObjections:
+            'An analytic animal ethicist (`Peter Singer` or `William Baxter`) might pause pragmatically: *"King Śibi’s extreme self-sacrifice works beautifully as mythic moral aspiration—yet no ordinary human king or farmer can survive cutting off their own thigh every time a hawk hunts a pigeon (`isn’t predation simply natural ecological fact, outside human moral guilt`?)"* **Veena Howard (2018)** explains clearly: **the epic parable is NOT asking citizens to interfere against wild hawks in forests** (`"policing predation"` is impossible); rather, by **putting articulate philosophical speech in both birds’ mouths**, the *Mahābhārata* dramatizes **non-human moral dignity, the tragic non-calculability of taking any life, and human responsibility when non-human beings cross directly into human refuge (`hospitality/stewardship`)**!',
+          layer5_expertFrontierAndTrap:
+            '**Primary-Text Detail (`Veena Howard 2018`):** Remember why the **scale keeps tipping** in King Śibi’s trial! The tiny dove repeatedly outweighs massive strips of King Śibi’s flesh until Śibi steps completely onto the pan himself—teaching **not mere bodily arithmetic, but total unconditional compassion (*śaraṇāgata-rakṣā + ahiṃsā*) where no "lesser creature’s" life becomes cheap bargaining fodder!**',
+          primarySource: 'Veena R. Howard (2018), "Lessons from ‘The Hawk and the Dove’: Reflections on the Mahābhārata’s Animal Parables and Ethical Predicaments," Sophia 57(1): 119–131',
+          recallAnchor: '**Howard (2018) — King Śibi:** **Refugee duty (`dove`) vs. Predator’s survival *svadharma* (`hawk`)** $\\rightarrow$ resolved not by cold cost-benefit culling, but by **Śibi offering his own body (`incomparable worth of a small life`)**.',
+        },
+        {
+          id: 'u4_c3',
+          name: 'Cross-Tradition Synthesis: Putting Indian Philosophy (`James / Howard`) into Dialogue with Western Environmental & Animal Ethics (`Units 1–3`)',
+          tier: 'Expert',
+          layer1_whatIsIt:
+            'Synthesizing **Unit 4 (`James 2014; Howard 2018`)** across **Units 1–3 (`Baxter, Taylor, Leopold, Singer, Regan`)** reveals both startling structural parallels (*Buddhist interdependence ↔ Leopold’s biotic community; Jain life-reverence ↔ Taylor’s teleological center*) and sharp civilizational contrasts (*cold utilitarian weight vs. Śibi’s non-calculable self-gift; rights-individualism vs. relational dharma*).',
+          layer2_whyItMattersAndAnalogy:
+            'Compare how three thinkers answer one crisp crisis—**a starving wolf/hawk threatening a helpless lamb/dove**: **William Baxter** asks purely *"do humans pay more for wool/lamb chops than watching wild hawks?"* **Peter Singer** calculates total pain–pleasure balances. **Tom Regan** stops short (`protecting inherent rights against human cruelty while leaving non-moral-agent wild predators exempt`). Meanwhile **King Śibi (`Mahābhārata / Howard`)** accepts **moral entanglement (`dharma-saṅkaṭa`)** without pretending clean easy hands—inviting humility, non-violence (*ahiṃsā*), and voluntary self-limitation (*Gandhian aparigraha*) rather than human mastery!',
+          layer3_deepMechanism:
+            'Construct **four rigorous cross-tradition bridges (`DSE 7 M.A. capstone framework`)**:\n**(1) *Taylor’s Biocentrism* $\\leftrightarrow$ *Jain Ahiṃsā & Vedic Bhūmi*:** Both ground respect across **non-sentient flora/soil-microbes too** (`Jain ekendriya single-sense beings inside water/plants`; `Taylor’s teleological centers of life`)—though **Taylor** insists on secular evolutionary egalitarianism whereas **Jainism** links non-violence deeply to *karma* and spiritual liberation (*mokṣa*).\n**(2) *Leopold’s Land Ethic* $\\leftrightarrow$ *Pratītyasamutpāda & Vedic Ṛta*:** Both dismantle isolated atomistic individualism, seeing humans embedded inside an interdependent web (`biotic pyramid` ↔ *dependent co-arising / organic cosmos*), demanding humility (`plain citizen`, not conqueror).\n**(3) *Singer/Regan* $\\leftrightarrow$ *Mahābhārata Animal Dialogues (`Howard 2018`)*:** Whereas **Singer/Regan** struggle to win basic personhood/sentience recognition inside Cartesian Western law, **Indian narrative *itihāsa* already takes non-human communicative wisdom and legitimate survival claims (`svadharma`) as self-evident**, framing conflict strictly inside **shared *dharma* obligations** rather than rights contracts!\n**(4) *Critique Gap (`James 2014`)*:** Western rights-litigation can miss spiritual simplicity (`Gandhian aparigraha`), whereas **Hindu sacred reverence without civic waste-management (`Lance Nelson’s dualism / Yamunā pollution paradox`)** proves **textual cosmic reverence alone fails ecosystems unless paired with institutional environmental justice**!',
+          layer4_dialecticalObjections:
+            'Wait—does **Indian *ahiṃsā* + *karma* hierarchy** (`ranking human birth above animals/plants as karmic ladders`) covertly smuggle **anthropocentrism** right back in (`like Western Dominionism`)?! **George A. James** and **Veena Howard** face this candidly: yes, doctrinal *karma* often places humans as uniquely capable of *mokṣa*—**yet paradoxically uses human moral capability (`to understand dharma and show self-restraint!`) NOT as Baxter’s license to exploit "inferior" creatures, but as an *extra duty* of cosmic protection (*karuṇā*, *dayā*, *Śibi’s self-sacrifice*)!**',
+          layer5_expertFrontierAndTrap:
+            '**Capstone Essay Precision (`Higher Responsibility vs. Dominion`):** Never confuse *"human birth is privileged for mokṣa/dharma in Indian texts"* with **Baxter’s Western "license to dominate penguins"**! In the *Mahābhārata*, **higher rational capacity imposes *stricter duty of self-sacrifice and mercy* (`King Śibi`)**, completely flipping anthropocentric exploitation upside-down!',
+          primarySource: 'Full DSE 7 Cross-Dialogue: Nelson, Baxter, Taylor, Leopold, Singer, Regan, James (2014), Howard (2018)',
+          recallAnchor: '**DSE 7 Synthesis:** Jain/Vedic ecology $\\leftrightarrow$ Taylor/Leopold; Śibi’s *dharma-saṅkaṭa* flips `"human superiority"` from *license to exploit* into *stricter duty of compassion & restraint*.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u4_a1',
+          title: 'George A. James’s Analysis of the Sacred-vs.-Polluted Paradox in India',
+          proponent: 'George A. James (2014)',
+          sourceWork: '"Environment and Environmental Philosophy in India," pp. 3–24',
+          premises: [
+            'P1 (Indigenous Ecological Depth): Indian traditions abound with ecological wisdom—Vedic *Bhūmi-Sūkta* (*Ṛta*), Jain universal *ahiṃsā*, Buddhist *pratītyasamutpāda*, and Gandhian anti-greed restraint (*aparigraha* / Chipko).',
+            'P2 (Empirical Pollution Crisis): Simultaneously, venerated sacred landscapes like the Gaṅgā and Yamunā suffer severe modern industrial and sewage degradation despite intense devotional worship.',
+            'P3 (Dualistic Misreading & Material Disconnect): When popular religion treats river goddesses purely through transcendent **ritual purity** ("divine grace remains untouched by physical sewage") or extreme world-negating *māyā* (*Lance Nelson’s critique*), reverence detaches from material conservation.',
+          ],
+          bridgeRule:
+            'Spiritual reverence translates into ecological rescue only when coupled with world-affirming stewardship (`Viśiṣṭādvaita`, embodied *Bhakti*, Gandhian activism) rather than escapist ritualism.',
+          conclusion:
+            'Therefore, Indian environmental philosophy must neither reject indigenous traditions nor romanticize texts uncritically, but activate embodied immanent concepts (`Bhūmi`, *ahiṃsā*, *aparigraha*) alongside material ecological justice.',
+          classicObjection:
+            'Skeptics argue ancient pre-industrial sacred groves and Vedic verses cannot answer modern industrial toxic pollution and global carbon crises.',
+          counterReply:
+            'James answers via Chipko and contemporary Yamunā movements that living indigenous moral metaphors (*"tree as living kin," "Earth’s limit against greed"*) mobilize communities far more powerfully than imported technocratic abstractions alone.',
+        },
+        {
+          id: 'u4_a2',
+          title: 'Veena Howard’s Moral Analysis of the Hawk and Dove Predicament',
+          proponent: 'Veena R. Howard (2018)',
+          sourceWork: '"Lessons from ‘The Hawk and the Dove’," Sophia 57(1): 119–131',
+          premises: [
+            'P1 (Competing Valid Dharmas): The refugee Dove invokes King Śibi’s non-negotiable ethical duty to protect terrified dependents (*śaraṇāgata-rakṣā*), while the Hawk invokes equally valid ecological survival necessity (*svadharma* feeding hungry chicks).',
+            'P2 (Moral Impasse / Dharma-Saṅkaṭa): Either choosing to surrender the Dove or letting the Hawk’s chicks starve violates innocent life; quantitative utilitarian ranking ("which bird counts slightly more?") fails to respect each creature’s sacred claim.',
+            'P3 (Self-Sacrifice Alternative): Śibi resolves the deadlock without violating either bird by placing his own flesh—and finally his whole body—onto the scale.',
+          ],
+          bridgeRule:
+            'Where genuine interspecies moral claims collide irreducibly, authentic *dharma* demands voluntary human self-limitation and radical compassion rather than sacrificing the vulnerable.',
+          conclusion:
+            'Therefore, the *Mahābhārata* establishes non-human animals as worthy ethical subjects (`never mere background objects`) and locates highest human nobility in compassionate self-restraint.',
+          classicObjection:
+            'Pragmatic ethicists object that self-dismemberment is impossible as a general rule (`predators must hunt prey continuously in wild ecosystems`).',
+          counterReply:
+            'Howard clarifies that epic hyperbole functions **not as literal ecological policing of wild birds**, but as a moral mirror shaming human arrogance by proving small non-human lives outweigh casual human privilege.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Ṛta & Bhūmi-Sūkta',
+          transliteration: 'Ṛta / Pṛthivī-Sūkta',
+          tradition: 'Vedic Indian Philosophy (James 2014)',
+          literalMeaning: 'Cosmic moral-natural order and Earth-hymn (*Atharvaveda XII.1*).',
+          technicalMeaning: '*Ṛta* binds natural seasons, sacrifice, and human ethics into one harmonic cosmos; *Bhūmi-Sūkta* reveres Earth as sacred nurturing Mother requiring sustainable non-injurious digging/harvest.',
+          contrastTerm: 'Cartesian Inert Exploitable Matter',
+          sourceAnchor: 'George A. James (2014), pp. 4–8',
+        },
+        {
+          term: 'Pratītyasamutpāda (Dependent Co-Arising)',
+          transliteration: 'Pratītyasamutpāda',
+          tradition: 'Buddhist Philosophy (James 2014)',
+          literalMeaning: 'Interdependent arising of all phenomena.',
+          technicalMeaning: 'Doctrine denying isolated self-existent essences (*svabhāva*); every human, tree, river, and insect exists solely within mutually sustaining ecological and causal relationships.',
+          contrastTerm: 'Atomistic Anthropocentric Individualism',
+          sourceAnchor: 'George A. James (2014), pp. 8–12',
+        },
+        {
+          term: 'Dharma-Saṅkaṭa & Śaraṇāgata-Rakṣā',
+          transliteration: 'Dharma-Saṅkaṭa / Śaraṇāgata-Rakṣā',
+          tradition: 'Mahābhārata Narrative Ethics (Howard 2018)',
+          literalMeaning: 'Crisis of conflicting moral duties; duty to protect refugees.',
+          technicalMeaning: 'The tragic ethical impasse (`King Śibi`) where protecting a fleeing dove (*śaraṇāgata-rakṣā*) directly conflicts with the pursuing hawk’s survival *svadharma*, resolved through self-sacrifice.',
+          contrastTerm: 'Single-Rule Utilitarian Trade-Off',
+          sourceAnchor: 'Veena R. Howard (2018), Sophia 57(1): 119–131',
+        },
+        {
+          term: 'Aparigraha (Gandhian Ecological Restraint)',
+          transliteration: 'Aparigraha',
+          tradition: 'Jain & Gandhian Environmentalism (James 2014)',
+          literalMeaning: 'Non-possessiveness / non-hoarding.',
+          technicalMeaning: 'Voluntary self-limitation of material consumption (`"need, not greed"`) serving as an ethical antidote to modern consumer-driven planetary exhaustion.',
+          contrastTerm: 'Unlimited Consumer Preference Satisfaction',
+          sourceAnchor: 'George A. James (2014), pp. 18–22',
+        },
+      ],
+    },
+  ],
+
+  assessments: {
+    mcqs: [
+      // --- UNIT 1 (Targets: 0, 1, 2, 3, 0) ---
+      {
+        id: 'u1_q1',
+        unitNumber: 1,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Nelson (2004): Intrinsic Value vs. Instrumental Value',
+        sourceAnchor: 'Michael P. Nelson (2004), Encyclopedia of World Environmental History 1: 445–449',
+        stem: 'According to **Michael P. Nelson (2004)**, what separates **non-anthropocentric environmental ethics** from even an enlightened **anthropocentrist** conservationist?',
+        options: [
+          'Non-anthropocentrists ascribe direct **intrinsic value** to non-human entities (`value independent of human utility`), whereas anthropocentrists value nature exclusively for direct or indirect human welfare.',
+          'Non-anthropocentrists forbid humans from drinking clean river water under any circumstances.',
+          'Anthropocentrists insist industrial factories must deliberately wipe out all national parks immediately.',
+          'There is zero theoretical difference—every environmentalist believes plants and stones feel human emotions identically.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Nelson (`pp. 445–448`) centers environmental ethics squarely on **axiological standing**: **Anthropocentrism** (`even farsighted prudential conservation`) assigns value strictly via *human interests*; **Non-anthropocentrism** grants direct **intrinsic moral worth** to non-human organisms or ecosystems themselves.',
+        teachingTakeaway:
+          '**Anthropocentrism vs. Non-Anthropocentrism:** Dividing line = whether nature holds **intrinsic worth** beyond human benefit!',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Survival Caricature',
+            whyTempting:
+              'Mistakes intrinsic respect for anti-human asceticism.',
+            refutation:
+              'Non-anthropocentrists recognize vital human survival needs while demanding justified ethical restraint.',
+          },
+          2: {
+            trapName: 'Cartoon Villain Trap',
+            whyTempting:
+              'Assumes anthropocentrists hate parks.',
+            refutation:
+              'Weak/prudential anthropocentrists actively conserve national parks for **human aesthetics, health, and future children**!',
+          },
+          3: {
+            trapName: 'Conflation Error',
+            whyTempting:
+              'Ignores foundational value-theory split.',
+            refutation:
+              'Non-anthropocentrists rarely claim rocks feel human pain (`e.g., Leopold values systemic ecosystems; Taylor values biological teleology`).',
+          },
+        },
+      },
+      {
+        id: 'u1_q2',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'William F. Baxter (1994): "Optimal Pollution"',
+        sourceAnchor: 'William F. Baxter (1994), "People or Penguins: The Case for Optimal Pollution"',
+        stem: 'Why does **William F. Baxter (1994)** reject the goal of **"zero pollution"** in *People or Penguins*?',
+        options: [
+          'Because Baxter believes penguins actually enjoy swimming inside toxic oil spills.',
+          'Because moral value belongs solely to humans (`"people, not penguins"`), and driving pollution literally to zero imposes extreme economic opportunity costs outstripping marginal human welfare gains.',
+          'Because Baxter rejects economics altogether in favor of Jain non-violence (*ahiṃsā*).',
+          'Because physical technology cannot filter any industrial waste whatsoever.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Baxter pairs **unapologetic strong anthropocentrism** (*"my criteria are oriented to people, not penguins"*) with **marginal cost–benefit economics**: once marginal abatement cost (`healthcare, housing, living standards sacrificed`) exceeds marginal human benefit from cleaner water/air, society reaches an **optimal nonzero level of pollution**.',
+        teachingTakeaway:
+          '**Baxter’s Formula:** `Human-Only Value + Scarcity / Marginal Cost–Benefit` $\\implies$ **Optimal Pollution (`MB = MC`)**, NOT zero!',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Absurd Invention',
+            whyTempting:
+              'Mocking exaggeration.',
+            refutation:
+              'Baxter recognizes pollution harms penguins; he simply denies penguin welfare holds independent moral status!',
+          },
+          2: {
+            trapName: 'Tradition Inversion',
+            whyTempting:
+              'Reverses Baxter into an Indian ascetic.',
+            refutation:
+              'Baxter is a rigorous welfare economist rejecting non-human intrinsic rights completely.',
+          },
+          3: {
+            trapName: 'Technical Confusion',
+            whyTempting:
+              'Confuses cost trade-off with physical impossibility.',
+            refutation:
+              'Zero emission *often exists technologically* at extreme expense—Baxter calls it **economically irrational**, not physically impossible.',
+          },
+        },
+      },
+      {
+        id: 'u1_q3',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        questionType: 'Conceptual',
+        topic: 'Strong vs. Weak Anthropocentrism & The Last-Man Test',
+        sourceAnchor: 'Nelson (2004); Baxter (1994)',
+        stem: 'How does the **"Last Man" thought experiment** (`where the sole dying human willfully incinerates all remaining redwoods, oceans, and whales moments before dying peacefully`) challenge **William Baxter’s** anthropocentrism?',
+        options: [
+          'It proves trees will physically grow rockets and colonize Mars after humans vanish.',
+          'It demonstrates that industrial corporations always overestimate economic profits.',
+          'Since zero present or future humans can ever be harmed by this destruction, our strong intuitive condemnation suggests **nature holds non-instrumental intrinsic worth** independent of human observers.',
+          'It shows only that Baxter opposes taxation on factory waste.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'By stipulating **zero human injury** (`last person dies immediately afterwards, leaving zero future people or lost revenue`), any genuine moral outrage against wanton destruction breaks clean outside **both strong and weak anthropocentric boundaries**—pointing directly toward **intrinsic natural worth**.',
+        teachingTakeaway:
+          '**Last-Man Test:** `Zero human harm yet morally atrocious` $\\implies$ **Anthropocentrism misses real non-human worth!**',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Sci-Fi Distractor',
+            whyTempting:
+              'Random fantasy.',
+            refutation:
+              'Zero textual relation to axiological ethics.',
+          },
+          1: {
+            trapName: 'Corporate Economics Drift',
+            whyTempting:
+              'Talks about profit errors instead of intrinsic value.',
+            refutation:
+              'Even *if* zero profits exist (`nobody remains to buy lumber!`), the Last Man’s act still strikes morality as wrong.',
+          },
+          3: {
+            trapName: 'Factual Baxter Error',
+            whyTempting:
+              'Misstates Baxter’s policy stance.',
+            refutation:
+              'Baxter *actually favors* pollution charges/taxes when pollution hurts humans!',
+          },
+        },
+      },
+      {
+        id: 'u1_q4',
+        unitNumber: 1,
+        tier: 'Advanced',
+        questionType: 'Multi-Statement',
+        topic: 'Unit 1 Foundations: Nelson (2004) & Baxter (1994)',
+        sourceAnchor: 'Nelson (2004); Baxter (1994)',
+        stem: 'Consider three claims regarding **Unit 1 (*Introduction to Environmental Ethics*)**:\n(I) **Rachel Carson’s *Silent Spring* (1962)** and **Lynn White Jr.’s (1967)** essay critiquing anthropocentric dominionism helped ignite modern academic environmental ethics (`Nelson 2004`).\n(II) **William Baxter (1994)** endorses polluting rivers freely even when pollution causes severe human asthma and collapses drinking-water supplies.\n(III) **Weak / Prudential Anthropocentrism** defends ecological preservation primarily on long-term human aesthetic, scientific, and intergenerational welfare grounds.\nWhich statements are accurate?',
+        options: [
+          '(I) only',
+          '(II) only',
+          '(I), (II), and (III)',
+          '(I) and (III) only',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          '(I) and (III) are cleanly verified in **Nelson (2004)** and basic Unit 1 distinctions. (II) is false: **Baxter** vigorously demands stopping pollution **whenever human health/welfare costs exceed cleanup costs**—he objects strictly to safeguarding non-human organisms *beyond* human welfare (`people > penguins`).',
+        teachingTakeaway:
+          '**Baxter Guard:** Baxter *opposes* pollution harming humans (`asthma, dirty water`), yet grounds *all* restraint strictly in human costs/benefits.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Incomplete Selection',
+            whyTempting:
+              'Recognized Carson/White, missed (III).',
+            refutation:
+              '(III) accurately defines Weak/Prudential Anthropocentrism (`Bryan Norton / John Passmore`).',
+          },
+          1: {
+            trapName: 'Baxter Strawman Trap',
+            whyTempting:
+              'Assumes every critic of animal rights endorses toxic water.',
+            refutation:
+              'Baxter insists on halting pollution *up to optimal point `MC=MB`* precisely to maximize human health and welfare!',
+          },
+          2: {
+            trapName: 'Missed Caricature in (II)',
+            whyTempting:
+              'Overgeneralizes Baxter’s "Optimal Pollution."',
+            refutation:
+              '(II) gets Baxter’s economic criterion backwards regarding severe human asthma/drinking-water harms.',
+          },
+        },
+      },
+      {
+        id: 'u1_q5',
+        unitNumber: 1,
+        tier: 'Expert',
+        questionType: 'Assertion-Reason',
+        topic: 'Baxter vs. Pragmatic Convergence Critique',
+        sourceAnchor: 'Nelson (2004); Baxter (1994)',
+        stem: '**Assertion (A):** Non-anthropocentrists (`such as Nelson 2004`) warn that relying purely on **anthropocentric cost–benefit reasoning (`Baxter`)** leaves biodiversity permanently vulnerable whenever artificial human substitutes replace natural ecosystem functions.\n**Reason (R):** Under strict anthropocentric instrumentalism, if laboratory pollinators or synthetic recreation completely replicate the human utility once provided by wild bees or rainforests at lower cost, saving the remaining living habitats loses its economic justification.',
+        options: [
+          'Both (A) and (R) are true, and (R) exposes the exact normative vulnerability of purely instrumental valuation.',
+          'Both (A) and (R) are true, but (R) is unrelated to (A).',
+          '(A) is true, but (R) is false because Baxter attributes eternal sacred intrinsic value to bees.',
+          'Both (A) and (R) are false.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Both claims hold cleanly and illustrate the deepest philosophical flaw inside **instrumental convergence**: instrumental reasons (`"we need trees for oxygen/bees for almonds"`) vanish automatically if synthetic engineering ever supplies cheaper substitutes—leaving **intrinsic value** as nature’s only durable principled shield!',
+        teachingTakeaway:
+          '**Substitute Vulnerability:** Pure **instrumental conservation** collapses the moment artificial tech mimics wild utility more cheaply!',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Causal Disconnect Error',
+            whyTempting:
+              'Failed to read entailment.',
+            refutation:
+              '(R) directly explains *why* artificial substitutes threaten purely instrumental preservation in (A)!',
+          },
+          2: {
+            trapName: 'Total Factual Inversion',
+            whyTempting:
+              'Inverts Baxter completely.',
+            refutation:
+              'Baxter explicitly *denies* inherent rights to non-human species.',
+          },
+          3: {
+            trapName: 'Blanket Rejection',
+            whyTempting:
+              'Disregards core Unit 1 dialectic.',
+            refutation:
+              'Standard analytical critique of strong/prudential anthropocentrism.',
+          },
+        },
+      },
+
+      // --- UNIT 2 (Targets: 1, 2, 3, 0, 1) ---
+      {
+        id: 'u2_q1',
+        unitNumber: 2,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Paul Taylor (1981): "Teleological Center of Life"',
+        sourceAnchor: 'Paul W. Taylor (1981), Environmental Ethics 3: 197–218',
+        stem: 'What does **Paul W. Taylor (1981)** mean by calling a non-sentient plant or insect a **"teleological center of life"**?',
+        options: [
+          'That trees consciously debate moral philosophy and sign legal petitions.',
+          'That every individual living organism is a unified biological system directed naturally toward preserving its own survival, flourishing, and reproduction—possessing a "good of its own" even without conscious feelings.',
+          'That rivers, glaciers, and empty quartz rocks reproduce biologically just like mammals.',
+          'That human beings sit strictly above plants and animals at the apex of biological creation.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Taylor (`1981, pp. 206–210`) decouples moral worth cleanly from conscious pain/language (`unlike Singer/Regan`): biological goal-directed activity (`roots seeking water, healing tissue, resisting drought`) shows every living organism possesses **its own objective good (`teleological center of life`)**, grounding **biocentric respect for nature**!',
+        teachingTakeaway:
+          '**Taylor’s Criterion:** Not `"can it feel pain?"` or `"can it think?"`, but **`is it a living biological teleological center of life?`** (`includes trees, omits rocks!`).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Anthropomorphic Strawman',
+            whyTempting:
+              'Reads "teleological" as human deliberate rational debate.',
+            refutation:
+              'Taylor explicitly distinguishes **biological goal-directedness** from conscious human intention!',
+          },
+          2: {
+            trapName: 'Abiotic Conflation (Leopold Leak)',
+            whyTempting:
+              'Sneaks Leopold’s rocks/rivers into Taylor.',
+            refutation:
+              'Taylor restricts *teleological centers* strictly to **living biological organisms**, excluding inert rocks or water!',
+          },
+          3: {
+            trapName: 'Human Superiority Inversion',
+            whyTempting:
+              'Reasserts human dominance.',
+            refutation:
+              'Taylor’s 4th tenet of the Biocentric Outlook explicitly **rejects human superiority**!',
+          },
+        },
+      },
+      {
+        id: 'u2_q2',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Aldo Leopold (1966): Criterion of the Land Ethic',
+        sourceAnchor: 'Aldo Leopold (1966), A Sand County Almanac, p. 240',
+        stem: 'Which famous holistic maxim serves as **Aldo Leopold’s** central normative rule in *"The Land Ethic"* (*A Sand County Almanac*)?',
+        options: [
+          '"Act only to maximize net pain-free consumer enjoyment across human economies."',
+          '"Every isolated individual mosquito holds an inviolable moral right over whole watersheds."',
+          '"A thing is right when it tends to preserve the **integrity, stability, and beauty of the biotic community**. It is wrong when it tends otherwise."',
+          '"Leave every living animal strictly unculled regardless of habitat collapse."',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Leopold’s canonical sentence (`A Sand County Almanac`, pp. 224–225 / 1966 p. 240) defines **Ecocentric Holism**: moral rightness shifts away from isolated individuals or monetary property toward systemic preservation of the **integrity, stability, and beauty of the entire biotic community** (`soils, waters, plants, animals`).',
+        teachingTakeaway:
+          '**Leopold’s Golden Rule:** Right = preserves **integrity, stability, & beauty of the biotic community** (`whole system > individual parts`).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Baxter Confusion',
+            whyTempting:
+              'Echoes economic utility.',
+            refutation:
+              'That describes **William Baxter’s** economic anthropocentrism—the exact *"Abrahamic commodity"* view Leopold destroys!',
+          },
+          1: {
+            trapName: 'Extreme Individualist Flip',
+            whyTempting:
+              'Inverts holism into absolute individualism.',
+            refutation:
+              'Leopold prioritizes the **biotic community/pyramid**, NOT absolute individual sovereignty.',
+          },
+          3: {
+            trapName: 'Anti-Conservation Misreading',
+            whyTempting:
+              'Confuses forester Leopold with strict abolitionists.',
+            refutation:
+              'Leopold actively supported **regulated deer/predator ecological management** whenever overpopulation destroys soils and flora!',
+          },
+        },
+      },
+      {
+        id: 'u2_q3',
+        unitNumber: 2,
+        tier: 'Advanced',
+        questionType: 'Conceptual',
+        topic: 'Taylor vs. Leopold: Abiotic Nature & Moral Unit',
+        sourceAnchor: 'Paul Taylor (1981); Aldo Leopold (1966)',
+        stem: 'Which comparison draws the **exact philosophical boundary** dividing **Paul Taylor (1981)** from **Aldo Leopold (1966)**?',
+        options: [
+          'Taylor endorses human superiority (`"people over penguins"`), whereas Leopold endorses market economics.',
+          'Taylor focuses purely on whole geological landscapes (`soils/rivers`), whereas Leopold considers only mammals.',
+          'Both thinkers embrace identical holistic criteria prioritizing whole ecosystems over every individual organism.',
+          'Taylor defends **Biocentric Individualism** (`each living organism as teleological center, excluding abiotic rocks/rivers`), whereas Leopold defends **Ecocentric Holism** (`moral priority on integrated biotic communities including soils and waters`).',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'This crisp split sits at the heart of Unit 2: **Taylor** = **Biocentric Individualist** (`morality centers on *individual living organisms*, excluding inanimate soils/water and resisting sacrificing individuals merely for abstract wholes`); **Leopold** = **Ecocentric Holist** (`morality centers on the *integrated land community*, explicitly including abiotic soils/waters alongside flora and fauna`).',
+        teachingTakeaway:
+          '**Clean Split:** **Taylor** = *Individual Living Organisms* (no abiotic soils); **Leopold** = *Holistic Land Community* (includes soils & waters!).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Total Misattribution',
+            whyTempting:
+              'Puts Baxter inside Taylor/Leopold.',
+            refutation:
+              'Both Taylor and Leopold fiercely reject human dominance and narrow economics!',
+          },
+          1: {
+            trapName: 'Exact Reversal',
+            whyTempting:
+              'Swapped names cleanly.',
+            refutation:
+              '**Leopold** explicitly adds **soils and waters** (*The Land*), whereas **Taylor** centers **individual living organisms**!',
+          },
+          2: {
+            trapName: 'Blurring Biocentrism & Holism',
+            whyTempting:
+              'Treats all green thinkers identically.',
+            refutation:
+              'Misses the sharp normative clash over *wildlife culling* and *abiotic nature*!',
+          },
+        },
+      },
+      {
+        id: 'u2_q4',
+        unitNumber: 2,
+        tier: 'Advanced',
+        questionType: 'Conceptual',
+        topic: 'Regan’s "Environmental Fascism" Objection to Leopold',
+        sourceAnchor: 'Leopold (1966) vs. Regan (1985)',
+        stem: 'Why does animal-rights philosopher **Tom Regan** charge **Aldo Leopold’s holistic Land Ethic** with risking **"environmental fascism"**?',
+        options: [
+          'Because placing ultimate moral priority on **collective ecosystem integrity/stability** threatens to strip innocent individual sentient animals (or even human populations) of inviolable rights whenever culling individuals benefits the "biotic whole."',
+          'Because Aldo Leopold opposed banning national parks in North America.',
+          'Because Leopold favored industrial coal mining over wilderness preservation.',
+          'Because Regan argues all fascist regimes loved protecting wolf populations.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'In *The Case for Animal Rights* (`echoed across Unit 2–3 debates`), Regan calls radical holistic subordination of individuals to the **"biotic community"** *environmental fascism*: if an individual holds moral status strictly *because* they sustain community balance (`just like individual citizens subordinated to a totalitarian state`), shooting healthy deer—or culling excess human communities—could look holistically "right"!',
+        teachingTakeaway:
+          '**Holism vs. Individual Rights:** If `System Integrity > Individual Life`, **innocent individuals become disposable** (`Regan’s "environmental fascism" charge`).',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Factual Inversion',
+            whyTempting:
+              'Invented historical claim.',
+            refutation:
+              'Leopold championed federal wilderness preservation across America.',
+          },
+          2: {
+            trapName: 'Economic Distortion',
+            whyTempting:
+              'Unrelated to Leopold.',
+            refutation:
+              'Leopold opposed industrial mining/plunder of wild biotic communities.',
+          },
+          3: {
+            trapName: 'Literal Historical Nonsense',
+            whyTempting:
+              'Takes "fascism" purely as historical party trivia.',
+            refutation:
+              'Regan uses **"environmental fascism"** strictly as an analytical structural critique: **subordinating individual rights totally to a collective whole**.',
+          },
+        },
+      },
+      {
+        id: 'u2_q5',
+        unitNumber: 2,
+        tier: 'Expert',
+        questionType: 'Multi-Statement',
+        topic: 'Paul Taylor (1981): Four Tenets & Priority Rules Nuance',
+        sourceAnchor: 'Paul W. Taylor (1981), Environmental Ethics 3: 197–218',
+        stem: 'Inspect three precise claims about **Paul Taylor’s *Ethics of Respect for Nature***:\n(I) Taylor’s **Biocentric Outlook** asserts that humans are members of Earth’s life-community on equal terms with non-human organisms and rejects claims of **inherent human superiority**.\n(II) Respect for nature generates four moral duties: **Non-maleficence, Non-interference, Fidelity (`no deception/trapping`), and Restitutive Justice**.\n(III) Because every mosquito and human holds equal inherent worth, Taylor strictly forbids swatting a malaria-carrying mosquito or harvesting wheat for basic survival (`zero conflict resolution allowed`).\nWhich claims hold accurately?',
+        options: [
+          '(I) only',
+          '(I) and (II) only',
+          '(II) and (III) only',
+          '(I), (II), and (III)',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          '(I) and (II) state Taylor’s core **Biocentric Outlook** and **four duties of Respect for Nature** (`1981`) accurately! (III) is the most common exam trap: Taylor explicitly balances **equal inherent worth** with **priority principles** (`Self-Defense` against lethal harms; `Basic Survival Interests` over non-basic luxury!)—humans don’t have to starve passively!',
+        teachingTakeaway:
+          '**Taylor Trap Guard:** `Equal inherent worth ≠ Suicide!` Taylor’s **Self-Defense & Basic Needs rules** allow eating/defense while outlawing vanity/luxury destruction!',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Partial Selection',
+            whyTempting:
+              'Captured equality claim, missed the four duties.',
+            refutation:
+              '(II) lists Taylor’s exact **four normative rules** verbatim (`non-maleficence, non-interference, fidelity, restitutive justice`).',
+          },
+          2: {
+            trapName: 'Suicidal Pacifism Trap',
+            whyTempting:
+              'Assumes biocentric egalitarianism forbids self-defense or eating crops.',
+            refutation:
+              'Taylor’s conflict-resolution ethics (`Self-Defense`, `Minimum Wrong`, `Proportionality`) specifically refutes this caricature!',
+          },
+          3: {
+            trapName: 'Missed (III) Exaggeration',
+            whyTempting:
+              'Overstates absolute biocentric duties.',
+            refutation:
+              'Duties in Taylor are *prima facie* (`weighed via priority principles`), never absurd suicide mandates!',
+          },
+        },
+      },
+
+      // --- UNIT 3 (Targets: 2, 3, 0, 1, 2) ---
+      {
+        id: 'u3_q1',
+        unitNumber: 3,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Peter Singer (2002): "Equal Consideration" vs. Identical Treatment',
+        sourceAnchor: 'Peter Singer (2002), "All animals are equal"',
+        stem: 'When **Peter Singer** titles his famous essay *"All animals are equal,"* what exact moral thesis is he defending?',
+        options: [
+          'Every animal species possesses identical intelligence, language skills, and political desires.',
+          'Dogs and pigs deserve equal legal right to drive cars and vote in parliamentary elections.',
+          'All **sentient beings** deserve **equal consideration of their comparable interests** (`e.g., an equal intensity of pain receives equal moral weight`), even though differing biological capacities dictate differing practical treatment.',
+          'Only domesticated house pets hold moral importance while wild animals hold zero standing.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Singer distinguishes **Equal Consideration of Interests** (`prescriptive equality: like pain weighs identically regardless of DNA`) sharply from **Identical Treatment** (`pigs don’t vote; humans aren’t given nests!`). Treating sentience (`"Can they suffer?"`) as the boundary renders **speciesism** indefensible just like racism/sexism.',
+        teachingTakeaway:
+          '**Singer’s Clarity:** `Equal Consideration of Interests ≠ Identical Treatment` (`pigs suffer pain like us, so don’t torture them—no voting required!`).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Factual Uniformity Myth',
+            whyTempting:
+              'Confuses moral equality with empirical sameness.',
+            refutation:
+              'Even *humans* differ sharply in height, strength, and IQ—moral equality never depended on factual equality!',
+          },
+          1: {
+            trapName: 'Classic Ridicule Strawman',
+            whyTempting:
+              'Quotes critics’ favorite joke literally.',
+            refutation:
+              'Singer himself introduces the *"can pigs vote?"* joke only to dismantle it in paragraph two!',
+          },
+          3: {
+            trapName: 'Companion-Animal Chauvinism',
+            whyTempting:
+              'Arbitrarily limits care to pets.',
+            refutation:
+              'Singer prioritizes *farmed and lab animals* suffering massive unseen cruelty far beyond pets!',
+          },
+        },
+      },
+      {
+        id: 'u3_q2',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        questionType: 'Conceptual',
+        topic: 'Tom Regan (1985): Rejection of Utilitarianism & Reformism',
+        sourceAnchor: 'Tom Regan (1985), In Defense of Animals, pp. 13–26',
+        stem: 'Why does **Tom Regan (1985)** reject **Peter Singer’s utilitarianism** as an adequate defense of animals, demanding **"empty cages, not larger cages"**?',
+        options: [
+          'Because Regan defends factory farming whenever bacon tastes especially pleasant.',
+          'Because Regan denies non-human animals feel physical pain at all (`Cartesianism`).',
+          'Because Regan argues only adult human **moral agents** hold rights.',
+          'Because utilitarianism treats individuals merely as **"receptacles" of pleasure/pain** (`allowing painful exploitation or painless slaughter whenever aggregate utility tips positive`), whereas **subjects-of-a-life** hold inviolable **equal inherent value** barring resource exploitation outright.',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Regan’s deontological critique hits utilitarianism’s soft underbelly (`pp. 18–25`): **aggregating consequences** cannot secure *individual justice* (`allowing happy animals to be killed painlessly and replaced, or harmed if net collective gains look huge`)! Only **inherent rights** for **subjects-of-a-life** require **total abolition**.',
+        teachingTakeaway:
+          '**Regan vs. Singer:** Utilitarian **"cups of pleasure"** leave individuals open to trade-off/replacement $\\rightarrow$ **Inherent Value Rights** demand **abolition**!',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Absurd Reversal',
+            whyTempting:
+              'Misreads Regan’s anti-utilitarianism.',
+            refutation:
+              'Regan is *stricter* than Singer (`forbidding all commercial slaughter even if painless/happy!`).',
+          },
+          1: {
+            trapName: 'Cartesian Drift',
+            whyTempting:
+              'Confuses Regan with Descartes.',
+            refutation:
+              'Regan affirms rich emotional, perceptual, and painful inner life in mammals/birds!',
+          },
+          2: {
+            trapName: 'Contractarian Confusion',
+            whyTempting:
+              'Restates Kant/Rawls.',
+            refutation:
+              'Regan specifically attacks limiting rights to *moral agents*, proving **moral patients (`animals, infants`)** hold equal inherent value!',
+          },
+        },
+      },
+      {
+        id: 'u3_q3',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        questionType: 'Conceptual',
+        topic: 'Argument from Marginal Cases (`Singer & Regan`)',
+        sourceAnchor: 'Singer (2002); Regan (1985)',
+        stem: 'How does the **"Argument from Marginal Cases"** (`comparing non-human mammals with human infants or severely cognitively impaired adults`) function in **Singer** and **Regan**?',
+        options: [
+          'It proves that any rationalist criterion (`language, algebra, social-contract reasoning`) advanced to justify denying moral equality to pigs/chimps equally strips standing from human infants and profoundly disabled humans—exposing biological **speciesism**.',
+          'It argues society ought to exploit severely cognitively disabled humans in medical labs alongside dogs.',
+          'It claims animals know how to draft legal constitutions cleanly.',
+          'It denies human babies possess any moral protections before age eighteen.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Both Singer and Regan deploy **species-overlap consistency**: **no cognitive standard** sits cleanly above *all* animals without accidentally casting out vulnerable humans (*moral patients*)! Since we rightly refuse to experiment on orphaned human babies despite lower IQ than an adult chimpanzee, excluding the chimp purely for DNA proves blatant **speciesism**.',
+        teachingTakeaway:
+          '**Marginal Cases Logic:** Lift **animals up** to consistent dignity alongside **human moral patients (`infants/disabled`)**, dismantling arbitrary IQ barriers!',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Leveling-Down Distortion',
+            whyTempting:
+              'Misreads conditional logic backwards.',
+            refutation:
+              'Neither Singer nor Regan proposes harming disabled humans—they prove *because* we honor moral patients, **we must honor cognitively comparable animals too**!',
+          },
+          2: {
+            trapName: 'Hyperbolic Attribution',
+            whyTempting:
+              'Overstates animal legal skills.',
+            refutation:
+              'Neither credits animals with writing laws (`Regan calls them *moral patients*, not moral agents`).',
+          },
+          3: {
+            trapName: 'Inversion of Moral Patients',
+            whyTempting:
+              'Drops protective intent.',
+            refutation:
+              'The argument relies squarely on our firm consensus protecting babies and disabled adults!',
+          },
+        },
+      },
+      {
+        id: 'u3_q4',
+        unitNumber: 3,
+        tier: 'Advanced',
+        questionType: 'Assertion-Reason',
+        topic: 'Regan’s "Subject-of-a-Life" vs. Painless Humane Farming',
+        sourceAnchor: 'Tom Regan (1985), In Defense of Animals',
+        stem: '**Assertion (A):** Even a small pastoral farm raising happy free-range cows outdoors and slaughtering them instantaneously without a flicker of physical pain remains **categorically immoral** under **Tom Regan’s (1985)** animal rights framework.\n**Reason (R):** For Regan, painless slaughter still commits a fundamental violation by cutting short a **subject-of-a-life’s** future welfare and treating an inherently valuable being solely as a replaceable commercial resource.',
+        options: [
+          'Both (A) and (R) are true, yet (R) rejects animal rights.',
+          'Both (A) and (R) are true, and (R) explains why **abolition** (`not merely humane slaughter`) follows from inherent value.',
+          '(A) is false because Regan enthusiastically encourages humane "happy meat."',
+          'Both (A) and (R) are false.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Assertion (A) and Reason (R) pinpoint the precise radical edge of **Tom Regan (1985)**: reducing pain (`humane slaughter / welfarism`) **never makes using an inherently valuable subject-of-a-life as human food morally acceptable**—death itself constitutes a profound deprivation (`harm of death`) destroying a conscious individual’s future!',
+        teachingTakeaway:
+          '**Why Regan Rejects "Happy Meat":** **Painless killing ≠ Harmless!** Prematurely killing a **subject-of-a-life** violates their inherent right even with zero pain!',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Logical Non-Sequitur',
+            whyTempting:
+              'Misreads conclusion of (R).',
+            refutation:
+              '(R) directly grounds the abolitionist conclusion in (A)!',
+          },
+          2: {
+            trapName: 'Welfarist Conflation',
+            whyTempting:
+              'Mistakes soft utilitarianism for Regan.',
+            refutation:
+              'Regan rejects *"happy meat"* (`empty cages, NOT happier cages!`) outright.',
+          },
+          3: {
+            trapName: 'Wholesale Rejection',
+            whyTempting:
+              'Ignores Regan’s abolitionist core.',
+            refutation:
+              'Verified directly in *"The case for animal rights"* (`1985`).',
+          },
+        },
+      },
+      {
+        id: 'u3_q5',
+        unitNumber: 3,
+        tier: 'Expert',
+        questionType: 'Conceptual',
+        topic: 'Regan’s Lifeboat Exception vs. Equal Inherent Value',
+        sourceAnchor: 'Tom Regan (1983/1985), Animal Rights edge cases',
+        stem: 'If four humans and one dog occupy a sinking lifeboat that can hold only four survivors (`and one must go overboard`), how does **Tom Regan** justify saving the four humans **without contradicting his doctrine of equal inherent value**?',
+        options: [
+          'By admitting humans actually possess double the inherent worth of dogs whenever storms happen.',
+          'By abandoning rights theory altogether and becoming a strict Benthamite utilitarian.',
+          'By distinguishing **equal inherent value** (`both humans and dogs hold equal dignity`) from **degree of harm from death**: since human lives generally encompass vastly richer cognitive possibilities and lifelong projects (`greater loss from death`), throwing the dog overboard inflicts the **comparatively lesser harm** in that tragic forced emergency—never justifying routine labs or steaks!',
+          'By asserting dogs cannot swim and have zero survival instincts.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Classic advanced M.A. nuance (`Regan’s famous Lifeboat Reply`)! Notice how carefully Regan preserves **equal inherent value**: saving 4 humans over 1 dog stems **NOT** from claiming humans sit above dogs in intrinsic superiority (`which would reopen lab testing!`), **but** from comparing the **magnitude of harm death inflicts (`loss of rich human opportunities > loss of canine life`)**—and notice even throwing one human over to save five humans follows identical logic cleanly!',
+        teachingTakeaway:
+          '**Lifeboat Guard (`Regan`):** **Equal Inherent Value** stays intact! Saving humans in extreme *life-for-life* boats tracks **comparative *harm of death***—offering ZERO cover for steaks or lab toxicity!',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Superiority Collapse',
+            whyTempting:
+              'Easier intuition, disastrous flaw.',
+            refutation:
+              'Granting higher human inherent worth immediately unravels Regan’s entire equality thesis!',
+          },
+          1: {
+            trapName: 'Theory Abandonment Error',
+            whyTempting:
+              'Mistakes death-harm comparison for pure Benthamite aggregation.',
+            refutation:
+              'Regan maintains strict **deontological side-constraints** (`non-comparable trivialities NEVER justify harming animals`).',
+          },
+          3: {
+            trapName: 'Absurd Distractor',
+            whyTempting:
+              'Irrelevant remark.',
+            refutation:
+              'Lifeboat cases stipulate **guaranteed fatal drowning** for whoever leaves the boat.',
+          },
+        },
+      },
+
+      // --- UNIT 4 (Targets: 3, 0, 1, 2, 3) ---
+      {
+        id: 'u4_q1',
+        unitNumber: 4,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'George A. James (2014): Sacred Texts vs. Ecological Crisis in India',
+        sourceAnchor: 'George A. James (2014), Environmental Philosophy in Asian Traditions, pp. 3–24',
+        stem: 'What central tension in contemporary India does **George A. James (2014)** examine in *"Environment and Environmental Philosophy in India"*?',
+        options: [
+          'That classical Sanskrit poetry contains zero verses mentioning earth, water, trees, or non-violence.',
+          'That modern environmental pollution vanishes automatically wherever rivers carry religious names.',
+          'That Jain and Buddhist thinkers strictly rejected non-violence (`ahiṃsā`) toward plants and animals.',
+          'The stark paradox between India’s deep **sacred/philosophical ecological heritage (`Vedic Bhūmi, Jain ahiṃsā, Buddhist interdependence, Gandhian aparigraha`)** and severe real-world contamination (`e.g. polluted sacred rivers like Yamunā/Gaṅgā`), shaped by divorcing **ritual purity (`or world-denying māyā`)** from material ecology.',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'James (`pp. 3–24`) refuses both flat romanticism (`"India was always eco-utopia"`) and crude dismissal (`"religion ruined the rivers"`): engaging **Lance Nelson, Vasudha Narayanan, and David Haberman**, he shows how **transcendent ritual purity (`"Ganga Maa cannot truly be defiled"`)** masked industrial/sewage devastation—calling for activating **embodied ecological traditions (`Viśiṣṭādvaita`, *Bhūmi*, *Chipko*, *Gandhian restraint*)**.',
+        teachingTakeaway:
+          '**James (2014) Paradox:** Rich **Vedic/Jain/Buddhist/Gandhian** wisdom exists alongside polluted sacred rivers because **ritual purity** often disconnects from **material hygiene**!',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Historical Erasure',
+            whyTempting:
+              'Assumes silence in Sanskrit.',
+            refutation:
+              '*Atharvaveda XII.1 (Bhūmi-Sūkta)* celebrates Earth passionately (`pp. 4–6`)!',
+          },
+          1: {
+            trapName: 'Naive Romanticism',
+            whyTempting:
+              'Confuses reverence with actual physical cleanliness.',
+            refutation:
+              'Yamunā and Gaṅgā crisis directly proves sacred devotion alone hasn’t stopped sewage/industrial toxicity!',
+          },
+          2: {
+            trapName: 'Factual Inversion',
+            whyTempting:
+              'Flips Jain/Buddhist foundations upside-down.',
+            refutation:
+              'Jainism (`ekendriya` care) and Buddhism (`pratītyasamutpāda`) stand among the most thorough **ahiṃsā** philosophies globally!',
+          },
+        },
+      },
+      {
+        id: 'u4_q2',
+        unitNumber: 4,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Veena R. Howard (2018): The Hawk and the Dove (`King Śibi`)',
+        sourceAnchor: 'Veena R. Howard (2018), Sophia 57(1): 119–131',
+        stem: 'In **Veena R. Howard’s (2018)** reading of the *Mahābhārata’s* **"Hawk and Dove"** parable (`King Śibi`), what makes the conflict a profound ***dharma-saṅkaṭa*** (`ethical predicament`) rather than a simple battle between "good" and "evil"?',
+        options: [
+          'Because **both the Dove and the Hawk defend compelling *dharma* obligations**: the King must shelter terrified refugees (**śaraṇāgata-rakṣā**), yet the Hawk legitimately appeals to cosmic **svadharma** (`feeding itself and hungry fledglings with natural prey`)—forcing Śibi to transcend easy bird trade-offs via **self-sacrifice**.',
+          'Because King Śibi believes neither bird holds any soul and executes them both immediately.',
+          'Because the Dove secretly admits hunting and eating smaller hawks.',
+          'Because the Hawk volunteers happily to become a pure herbivore overnight.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Howard (`pp. 122–129`) spotlights how the epic avoids cartoonish villains! The **Hawk speaks impeccable *dharma*** (`starving an innocent predator’s chicks violates ahiṃsā too!`); the **Dove invokes non-negotiable refugee protection**. King Śibi refuses to measure bird weights coldly or play God over innocent lives—cutting **his own flesh** (`until his whole body rests on the scale`) to satisfy *both* claims non-violently!',
+        teachingTakeaway:
+          '**King Śibi’s Dilemma:** **Refugee-protection (*śaraṇāgata*) vs. Predator *svadharma*** $\\rightarrow$ **Radical Self-Sacrifice** (`not trading one small life against another`).',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Heartless Cynicism',
+            whyTempting:
+              'Totally misreads *Mahābhārata* story.',
+            refutation:
+              'Śibi risks his own life deeply precisely because **both** creatures hold profound moral dignity!',
+          },
+          2: {
+            trapName: 'Comedic Reversal',
+            whyTempting:
+              'Invented detail.',
+            refutation:
+              'The Dove represents vulnerable peaceful asylum-seeking (*śaraṇāgata*).',
+          },
+          3: {
+            trapName: 'Ecological Fantasy',
+            whyTempting:
+              'Wishes away natural predation.',
+            refutation:
+              'The Hawk powerfully defends **carnivorous survival *svadharma***—refusing false vegetarian guilt!',
+          },
+        },
+      },
+      {
+        id: 'u4_q3',
+        unitNumber: 4,
+        tier: 'Intermediate',
+        questionType: 'Conceptual',
+        topic: 'George A. James (2014): Lance Nelson’s Critique vs. Immanent Ecological Traditions',
+        sourceAnchor: 'George A. James (2014), pp. 10–17',
+        stem: 'Why does scholar **Lance Nelson** (`discussed critically by George A. James 2014`) worry about relying on **classical Śaṅkara *Advaita Vedānta*** as an environmental philosophy?',
+        options: [
+          'Because *Advaita Vedānta* commands followers to dump factory mercury directly into sacred ponds.',
+          'Because strict **world-negating illusionism (`calling empirical rivers/forests secondary *māyā* to be transcended toward disembodied liberation`)** can inadvertently devalue everyday material conservation unless balanced by immanent **Viśiṣṭādvaita, Śākta, or Bhakti** sensibilities.',
+          'Because Advaita affirms rigid Western Cartesian dualism separating immortal humans from automated meat-machines.',
+          'Because Mahatma Gandhi completely rejected the Upaniṣads during the independence struggle.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'James engages **Lance Nelson’s** razor-sharp caution (`pp. 12–15`): *non-duality (`all is Brahman`)* sounds green—**unless "all is Brahman" reduces empirical muddy nature into disposable *māyā* (`like a snake mistaken for a rope`)!** Yet James counters cleanly via **Viśiṣṭādvaita (`cosmos as divine body`)**, **Bhakti river reverence (`Yamunā Devī`)**, and **Gandhi’s embodied karma-yoga**!',
+        teachingTakeaway:
+          '**Advaita Ambiguity (`Nelson via James`):** *World-affirming non-duality* helps ecology, whereas *world-denying *māyā* escapism* breeds neglect!',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Hostile Fabrication',
+            whyTempting:
+              'Exaggerates neglect into positive command.',
+            refutation:
+              'Nelson critiques *soteriological detachment/indifference*, never commands polluting!',
+          },
+          2: {
+            trapName: 'Cartesian Misattribution',
+            whyTempting:
+              'Confuses European dualism with Indian monism.',
+            refutation:
+              'Advaita is non-dualist (`not Cartesian mind–matter dualism`), though its *vyāvahārika* devaluation creates a distinct hazard.',
+          },
+          3: {
+            trapName: 'Gandhi Factual Error',
+            whyTempting:
+              'Gets Gandhi utterly wrong.',
+            refutation:
+              'Gandhi drew ecological simplicity famously straight from **Īśopaniṣad verse 1** (`"enjoy through renunciation"`)!',
+          },
+        },
+      },
+      {
+        id: 'u4_q4',
+        unitNumber: 4,
+        tier: 'Advanced',
+        questionType: 'Primary-Text',
+        topic: 'Veena R. Howard (2018): Why the Dove Outweighs Śibi’s Flesh',
+        sourceAnchor: 'Veena R. Howard (2018), Sophia 57(1): 123–130',
+        stem: 'What philosophical significance does **Veena R. Howard (2018)** draw from the dramatic detail where the tiny **Dove mysteriously outweighs strip after strip of King Śibi’s own flesh** on the balance scale?',
+        options: [
+          'It proves medieval Indian scales had defective metal weights.',
+          'It teaches that human rulers should permanently eliminate all birds of prey across forests.',
+          'It symbolizes the **non-calculable, incomparable moral worth of even the tiniest threatened life**, subverting arrogant anthropocentric arithmetic (`"a bird isn’t worth a king’s thumb"`) until Śibi offers his entire moral self in radical solidarity.',
+          'It demonstrates that Baxter’s market cost–benefit equation effortlessly solves every tragic epic conflict.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'What a memorable narrative insight (`Howard 2018`)! If flesh equaled flesh by mere ounces, a 200-gram cut of royal thigh would settle the Hawk cleanly (`reducing moral duty into cheap butcher-weight!`). Because **the tiny Dove keeps tipping the pan downward against endless flesh**, the parable shatters **quantitative biological ranking**—revealing **total sacrificial compassion (*ahiṃsā / karuṇā*)**!',
+        teachingTakeaway:
+          '**Tipping Scale Symbol (`Howard`):** Tiny **Dove outweighs King’s flesh** $\\implies$ living worth resists **cold quantitative butcher-math**!',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Literal Mechanical Distractor',
+            whyTempting:
+              'Misses symbolic epic narrative.',
+            refutation:
+              'Obviously a deliberate philosophical-mythic motif testing unconditional moral commitment.',
+          },
+          1: {
+            trapName: 'Predator Eradication Misreading',
+            whyTempting:
+              'Thinks Śibi hates hawks.',
+            refutation:
+              'Śibi *honors* the hawk’s valid survival plea rather than condemning hawks!',
+          },
+          3: {
+            trapName: 'Baxter Inversion',
+            whyTempting:
+              'Confuses incompatible frameworks.',
+            refutation:
+              'The scale scene **literally destroys** quantitative cost–benefit substitution!',
+          },
+        },
+      },
+      {
+        id: 'u4_q5',
+        unitNumber: 4,
+        tier: 'Expert',
+        questionType: 'Multi-Statement',
+        topic: 'Full DSE 7 Synthesis: Indian Ethics vs. Western Frameworks',
+        sourceAnchor: 'James (2014); Howard (2018); Taylor; Leopold; Singer; Regan',
+        stem: 'Verify three nuanced claims comparing **Unit 4 (`Indian Traditions`)** against **Units 1–3 (`Western Environmental & Animal Ethics`)**:\n(I) **Jain philosophy** aligns closely with **Paul Taylor’s biocentrism** by extending ethical non-injury (*ahiṃsā*) across non-sentient plant, water, and earth-bodies (`ekendriya`), whereas **Buddhist *Pratītyasamutpāda*** parallels **Aldo Leopold’s** relational interconnectedness.\n(II) While Western animal ethicists (`Singer, Regan`) begin inside battles proving animals even *enter* the moral circle against Cartesian mechanism, the *Mahābhārata’s* **"Hawk and Dove"** parable presents animals directly as **articulate *dharma*-speakers** contesting ethical duties.\n(III) Indian tradition solves all contemporary ecological pollution automatically simply through reciting *Bhūmi-Sūkta* without needing policy changes or material stewardship.\nWhich statements hold accurately?',
+        options: [
+          '(I) only',
+          '(II) only',
+          '(I), (II), and (III)',
+          '(I) and (II) only',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          '(I) and (II) present razor-sharp verified comparisons anchoring **Unit 4** in **DSE 7’s cross-cultural arc**! (III) fails flatly against **George A. James’s (2014)** core diagnosis of India’s **sacred–polluted paradox** (`reciting hymns while rivers fill with industrial sewage changes nothing without material stewardship and Gandhian restraint`)!',
+        teachingTakeaway:
+          '**DSE 7 Synthesis:** **Jain ↔ Taylor** (`non-sentient life matters`); **Buddhism ↔ Leopold** (`interdependence`); **Śibi** (`animals speak *dharma*`) — yet **texts alone fail without concrete action (`James 2014`)**!',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Missed Epic Contrast',
+            whyTempting:
+              'Focused solely on Jain/Buddhist conceptual echoes.',
+            refutation:
+              '(II) captures Veena Howard’s distinctive 2018 thesis distinguishing Indian epic animal voice from Cartesian silence!',
+          },
+          1: {
+            trapName: 'Missed Systematic Parallels',
+            whyTempting:
+              'Caught Howard, forgot James’s Jain/Buddhist ecology.',
+            refutation:
+              '(I) maps two classic DSE 7 comparative bridges accurately.',
+          },
+          2: {
+            trapName: 'Romantic Naive Claim in (III)',
+            whyTempting:
+              'Idealizes ancient hymns.',
+            refutation:
+              '(III) directly contradicts George A. James’s analysis of contemporary river contamination!',
+          },
+        },
+      },
+    ],
+
+    matchingColumns: [
+      {
+        id: 'u1_m1',
+        unitNumber: 1,
+        tier: 'Basic',
+        title: 'Unit 1: Axiology of Nature — Nelson (2004) & Baxter (1994)',
+        instruction: 'Match each environmental ethics term with its precise philosophical characterization.',
+        columnAHeader: 'Concept / Thinker',
+        columnBHeader: 'Philosophical Characterization',
+        pairs: [
+          {
+            id: 'p1',
+            left: 'Strong Anthropocentrism (Baxter 1994)',
+            right: 'Only human beings count directly; non-human animals and habitats hold purely instrumental preference value',
+            rationale: 'Anchors Baxter’s manifesto: people, not penguins, determine environmental policy.',
+          },
+          {
+            id: 'p2',
+            left: 'Optimal Pollution (MC = MB)',
+            right: 'Positive nonzero pollution threshold balancing marginal human cleanup costs against marginal human welfare gains',
+            rationale: 'Explains why Baxter calls literally zero pollution economically and socially irrational.',
+          },
+          {
+            id: 'p3',
+            left: 'Intrinsic Value (Nelson 2004)',
+            right: 'Non-instrumental moral standing held by natural entities for their own sake apart from human utility',
+            rationale: 'Central dividing line separating non-anthropocentric ecology from resource economics.',
+          },
+          {
+            id: 'p4',
+            left: 'Weak / Prudential Anthropocentrism',
+            right: 'Defends wilderness conservation via elevated human aesthetics, science, and duties to future human generations',
+            rationale: 'Rejects greedy market destruction while still locating ultimate moral standing within humans.',
+          },
+          {
+            id: 'p5',
+            left: 'Last-Man Thought Experiment',
+            right: 'Tests moral wrongness of destroying the biosphere when zero present or future humans remain to be harmed',
+            rationale: 'Exposes intuitive moral standing inside living nature beyond human utility.',
+          },
+        ],
+      },
+      {
+        id: 'u2_m1',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        title: 'Unit 2: Biocentrism (`Taylor 1981`) vs. Ecocentric Holism (`Leopold 1966`)',
+        instruction: 'Match each normative principle or critique cleanly to its exact theorist.',
+        columnAHeader: 'Principle / Concept',
+        columnBHeader: 'Exact Philosophical Role',
+        pairs: [
+          {
+            id: 'p1',
+            left: 'Teleological Center of Life (Taylor)',
+            right: 'Individual living organism pursuing survival and biological flourishing even without conscious pain',
+            rationale: 'Extends inherent moral worth cleanly across plants, insects, and microbes while excluding rocks.',
+          },
+          {
+            id: 'p2',
+            left: 'Biocentric Egalitarianism',
+            right: 'Rejects circular species-bias claiming rational human language confers inherent cosmic superiority',
+            rationale: 'Fourth core tenet of Taylor’s Biocentric Outlook uniting Earth’s living community.',
+          },
+          {
+            id: 'p3',
+            left: 'The Land Ethic Maxim (Leopold)',
+            right: 'Judges actions right when preserving integrity, stability, and beauty of the biotic community',
+            rationale: 'Shifts primary moral priority onto whole ecological systems including abiotic soils and water.',
+          },
+          {
+            id: 'p4',
+            left: 'The Land Pyramid',
+            right: 'Collective energy circuit flowing through soil, flora, herbivores, carnivores, and decomposition',
+            rationale: 'Ecological model demanding Homo sapiens act as plain citizen rather than conqueror.',
+          },
+          {
+            id: 'p5',
+            left: 'Environmental Fascism Charge (Regan)',
+            right: 'Warns holism risks sacrificing innocent individual animals solely for collective community balance',
+            rationale: 'Exposes deepest normative friction between individual rights/biocentrism and Leopoldian holism.',
+          },
+        ],
+      },
+      {
+        id: 'u3_m1',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        title: 'Unit 3: Sentientism (`Singer 2002`) vs. Animal Rights (`Regan 1985`)',
+        instruction: 'Match each animal ethics distinction cleanly with its accurate conceptual position.',
+        columnAHeader: 'Concept / Debate Point',
+        columnBHeader: 'Exact Theoretical Meaning',
+        pairs: [
+          {
+            id: 'p1',
+            left: 'Speciesism (Singer)',
+            right: 'Discriminating against comparable suffering strictly due to species DNA, paralleling racism and sexism',
+            rationale: 'Violates the Principle of Equal Consideration of Sentient Interests.',
+          },
+          {
+            id: 'p2',
+            left: 'Benthamite Sentience Test',
+            right: 'Anchors moral interests in capacity to experience suffering and enjoyment rather than speech or reason',
+            rationale: 'Rejects rationalist exclusion without implying animals require voting ballots.',
+          },
+          {
+            id: 'p3',
+            left: 'Subject-of-a-Life (Regan)',
+            right: 'Conscious animal possessing beliefs, desires, memory, and future-sense holding equal inherent value',
+            rationale: 'Protects moral patients against being treated as disposable utilitarian pleasure receptacles.',
+          },
+          {
+            id: 'p4',
+            left: 'Empty Cages Mandate (Regan)',
+            right: 'Demands total abolition of commercial animal agriculture and lab use rather than humane welfare tweaks',
+            rationale: 'Even totally painless killing strips an inherently valuable subject-of-a-life of its future.',
+          },
+          {
+            id: 'p5',
+            left: 'Lifeboat Harm Distinction',
+            right: 'Permits saving humans over a dog strictly in forced emergencies via greater death-harm, never labs/food',
+            rationale: 'Demonstrates how Regan protects equal inherent value against routine exploitation.',
+          },
+        ],
+      },
+      {
+        id: 'u4_m1',
+        unitNumber: 4,
+        tier: 'Advanced',
+        title: 'Unit 4: Indian Environmental Philosophy (`James 2014`) & Parables (`Howard 2018`)',
+        instruction: 'Match each Indian philosophical concept or episode to its exact environmental/ethical teaching.',
+        columnAHeader: 'Text / Concept',
+        columnBHeader: 'Ethical & Ecological Meaning',
+        pairs: [
+          {
+            id: 'p1',
+            left: 'Bhūmi-Sūkta (Atharvaveda XII.1)',
+            right: 'Vedic hymn revering Earth as living Mother whose vital spots must heal rapidly after sustainable digging',
+            rationale: 'Grounds cosmic harmony (Ṛta) and ecological restraint inside early Indian philosophy.',
+          },
+          {
+            id: 'p2',
+            left: 'Sacred-vs.-Polluted Paradox (James 2014)',
+            right: 'Explains how disembodied ritual purity or māyā detachment leaves sacred rivers polluted with sewage',
+            rationale: 'Calls for embodied Viśiṣṭādvaita, Bhakti stewardship, and Gandhian material reform.',
+          },
+          {
+            id: 'p3',
+            left: 'King Śibi’s Dharma-Saṅkaṭa (Howard 2018)',
+            right: 'Collision between king’s refugee duty to a dove and a pursuing hawk’s legitimate survival svadharma',
+            rationale: 'Dramatizes non-human animals as articulate moral agents beyond human utility math.',
+          },
+          {
+            id: 'p4',
+            left: 'Tipping Scale / Self-Sacrifice Motif',
+            right: 'Proves a tiny vulnerable creature’s life carries non-calculable worth defeating cheap physical bargaining',
+            rationale: 'Transcends speciesist calculation via radical karuṇā and ahiṃsā.',
+          },
+          {
+            id: 'p5',
+            left: 'Gandhian Aparigraha & Chipko',
+            right: 'Unites voluntary consumption restraint against human greed with grassroots peasant tree-protection',
+            rationale: 'Shows indigenous Indian philosophy powering active ecological justice.',
+          },
+        ],
+      },
+    ],
+
+    writtenQAs: [
+      // --- UNIT 1 ---
+      {
+        id: 'u1_w1',
+        unitNumber: 1,
+        tier: 'Basic',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Explain **William F. Baxter’s (1994)** case for **"Optimal Pollution"** in *People or Penguins*, and summarize the strongest **non-anthropocentric objection** raised against him (`Nelson 2004`).',
+        keyTermsToInclude: [
+          'Human-centered anthropocentrism ("people, not penguins")',
+          'Instrumental value of nature',
+          'Opportunity cost & Marginal Balance (MC = MB)',
+          'Zero pollution vs. Optimal pollution',
+          'Intrinsic value / Last-Man / Substitute critique',
+        ],
+        answerOutline: [
+          'State Baxter’s core premise: **exclusive human moral standing** (`nature matters solely via human health, food, or scenic enjoyment`).',
+          'Explain why **"zero pollution" fails economically**: removing final trace wastes drains scarce capital needed for hospitals, housing, and livelihoods, fixing **Optimal Pollution** where `Marginal Cost = Marginal Human Benefit`.',
+          'Present **non-anthropocentric critique (`Nelson 2004`)**: exposes arbitrary human chauvinism (*Last Man* intuition proving worth without human users) and vulnerability to artificial tech substitutes.',
+        ],
+        modelAnswer:
+          'In *"People or Penguins: The Case for Optimal Pollution"* (1994), **William F. Baxter** offers an unapologetic **strong anthropocentrist** defense of market-oriented environmental policy. Declaring explicitly *"my criteria are oriented to people, not penguins,"* Baxter denies any independent moral rights to non-human creatures or landscapes. Wild animals and forests merit preservation **strictly as instrumental goods** whenever they sustain human health, economic production, or aesthetic enjoyment.\n\nCrucially, Baxter does **not** endorse unchecked toxic dumping—he supports pollution charges wherever emissions damage net human welfare (`e.g., respiratory disease or ruined fisheries`). Rather, rejecting **zero pollution** as utopian economic folly, Baxter applies **marginal opportunity-cost analysis**: scrubbing the final 1% of emissions costs astronomically more (`diverting funds from schools, food, and healthcare`) than the small extra human welfare gained. Society should therefore settle at an **optimal positive level of pollution**, where marginal cleanup cost equals marginal human benefit (`MC = MB`).\n\n**Non-Anthropocentric Critique (`Nelson 2004`):** Critics expose two severe ethical cracks in Baxter’s position. First, the **Last Man thought experiment** shows that needlessly torching redwoods and penguins when zero humans remain still feels deeply wrong—proving **nature holds intrinsic moral worth**. Second, tying nature purely to instrumental utility leaves wildlife helpless if synthetic engineering ever replicates ecosystems more cheaply.',
+        examinerNote:
+          'Make sure to avoid caricaturing Baxter as "pro-poison"—highlight his exact marginal cost–benefit **MC = MB** logic clearly before criticizing his exclusive anthropocentrism.',
+        sourceAnchor: 'William F. Baxter (1994), People or Penguins; Michael P. Nelson (2004), Environmental Ethics',
+      },
+      {
+        id: 'u1_w2',
+        unitNumber: 1,
+        tier: 'Advanced',
+        length: 'Medium',
+        marksLabel: '10 Marks · 400–600w',
+        question:
+          'Contrast **Strong Anthropocentrism (`Baxter`)**, **Weak/Prudential Anthropocentrism (`Nelson 2004 survey`)**, and **Non-Anthropocentric Intrinsic Value**—evaluating whether enlightened long-term human self-interest suffices for environmental protection (`Convergence Thesis`).',
+        keyTermsToInclude: [
+          'Strong vs. Weak Anthropocentrism',
+          'Intrinsic vs. Instrumental Value',
+          'Prudential Stewardship / Future Generations',
+          'Convergence Hypothesis (Bryan Norton)',
+          'Last-Man & Artificial Substitute counterexamples',
+        ],
+        answerOutline: [
+          'Define **all three axiological stances** precisely (`Baxter’s preference economics`, `Weak/aesthetic/future-human stewardship`, and `Non-anthropocentrism`).',
+          'Explain the **Convergence Hypothesis**: why pragmatic defenders argue farsighted anthropocentrism yields virtually identical clean-water/biodiversity laws.',
+          'Refute sufficiency via **three deep philosophical tests**: *(1)* **Artificial substitute / pollinator drone test** (`instrumental protection collapses once technology replaces wild species`), *(2)* **Useless/unseen species** (`ugly cave beetles yielding zero human pleasure/profit`), and *(3)* **Last-Man intuition** (`non-human intrinsic dignity`).',
+        ],
+        modelAnswer:
+          'Modern environmental ethics begins by mapping **who counts inside the moral circle (`Michael P. Nelson 2004`)**. Three distinct frameworks divide philosophers:\n\n**1. Strong Anthropocentrism (`William Baxter 1994`):** Views non-human nature purely as raw commodity or scenic utility calibrated by current market/preference welfare. When saving species yields no net measurable human surplus (`MC > MB`), exploitation prevails.\n\n**2. Weak / Prudential Anthropocentrism:** Rejects short-sighted greed (`recognizing wild ecosystems nurture spiritual awe, future scientific cures, and unborn human posterity`). **Bryan Norton’s Convergence Hypothesis** even argues that smart, farsighted anthropocentrists endorse nearly identical conservation treaties as deep ecologists—making metaphysical debates over "intrinsic value" practically redundant!\n\n**3. Non-Anthropocentric Intrinsic Value:** Insists sentient animals, living organisms (`Paul Taylor`), or whole biotic communities (`Aldo Leopold`) command direct moral consideration **for their own sake**, independent of human consumption.\n\n**Why Enlightened Anthropocentrism Falls Short:** Despite practical policy overlap today, philosophical prudence fails three decisive stress-tests:\n- **The Technological Substitute Trap:** If synthetic pollination drones and climate-controlled domes ever outperform bees and rainforests cheaply, **enlightened human self-interest gives wild biodiversity zero remaining moral shield**!\n- **Invisible / Uncharismatic Species:** Rare blind cave beetles or deep-ocean microbes offering zero medicine, beauty, or measurable tourist cash drop clean off weak anthropocentrism’s radar (`yet extinction feels morally impoverished`).\n- **The Last-Man Argument:** Destroying the entire living biosphere moments before the final human dies peacefully harms *zero* humans (`present or future`), yet remains self-evidently vicious—confirming **intrinsic non-human worth** anchors durable environmental ethics.',
+        examinerNote:
+          'Including **all three counter-tests** (`tech substitutes, non-charismatic beetles, Last-Man scenario`) shows strong M.A. philosophical command over the Convergence debate.',
+        sourceAnchor: 'Nelson (2004), Encyclopedia of World Environmental History; Baxter (1994)',
+      },
+
+      // --- UNIT 2 ---
+      {
+        id: 'u2_w1',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Compare **Paul Taylor’s (1981) Biocentric Individualism** with **Aldo Leopold’s (1966) Ecocentric Land Ethic**, highlighting **two concrete areas** where their prescriptions clash.',
+        keyTermsToInclude: [
+          'Teleological center of life (Taylor)',
+          'Biocentric Outlook / 4 rules of respect',
+          'Biotic community / Integrity, stability, beauty (Leopold)',
+          'Abiotic nature (soils/waters)',
+          'Wildlife culling vs. non-maleficence',
+        ],
+        answerOutline: [
+          'Define **Taylor (`Biocentric Individualism`)**: centers **individual living organisms** (`teleological centers of life`), omitting abiotic rocks/water, banning harm via 4 duties (`non-maleficence, non-interference, fidelity, restitution`).',
+          'Define **Leopold (`Ecocentric Holism`)**: centers the holistic **biotic community** (`including soils & waters`) via *"integrity, stability, and beauty."* ',
+          'Contrast **two concrete clashes**: *(1)* **Moral standing of abiotic rivers/soils** (`included by Leopold, excluded by Taylor`); *(2)* **Killing overpopulated or invasive animals (`e.g. deer/feral goats`)** (`endorsed by Leopold to rescue ecosystems, resisted by Taylor’s equal individual non-maleficence`).',
+        ],
+        modelAnswer:
+          'Although **Paul W. Taylor (1981)** and **Aldo Leopold (1966)** fiercely unite against human-centered anthropocentrism, they divide sharply over **the basic unit of moral concern**:\n\n- **Paul Taylor’s Biocentric Individualism:** Assigns equal **inherent worth** strictly to **individual living organisms** (`plants, animals, microbes`), since every organism acts as a **teleological center of life** pursuing its own biological survival. Rooted in his four-part **Biocentric Outlook** (`which rejects human superiority as circular`), respect demands *non-maleficence, non-interference, fidelity, and restitutive justice*.\n- **Aldo Leopold’s Ecocentric Holism:** Expands moral citizenship to **"soils, waters, plants, and animals, or collectively: the land,"** defining rightness strictly by preserving the **"integrity, stability, and beauty of the biotic community."**\n\n**Two Decisive Practical Clashes:**\n**(1) Abiotic Entities:** Because soils, glaciers, and rivers lack biological *teleology*, **Taylor excludes abiotic water/rocks** from direct inherent worth, whereas **Leopold** honors soils and waters directly as structural limbs of the **Land Pyramid**.\n**(2) Wildlife Culling vs. Rare Orchids:** When non-native goats or overpopulated deer threaten ecosystem erosion, **Leopoldian holism authorizes shooting excess individuals** to restore biotic balance—whereas **Taylor’s egalitarian individualism** protects each individual goat equally, resisting lethal culling (drawing Regan’s famous warning against holistic `"environmental fascism"`).',
+        examinerNote:
+          'Keep strict precision: **Taylor = individual living beings (no abiotic soils)**; **Leopold = whole community (includes abiotic soils/waters)**.',
+        sourceAnchor: 'Paul W. Taylor (1981), Environmental Ethics 3; Aldo Leopold (1966), A Sand County Almanac',
+      },
+      {
+        id: 'u2_w2',
+        unitNumber: 2,
+        tier: 'Expert',
+        length: 'Long',
+        marksLabel: '20 Marks · 900–1200w',
+        question:
+          'Critically assess **Paul Taylor’s (1981) *Respect for Nature*** and **Aldo Leopold’s (1966) *Land Ethic*** alongside **Tom Regan’s (1985)** charge of **"environmental fascism,"** proposing how an adequate environmental philosophy reconciles **individual living/sentient rights** with **holistic ecosystem integrity**.',
+        keyTermsToInclude: [
+          'Teleological centers of life & 4 Biocentric Outlook tenets',
+          'Conflict-resolution rules (Self-Defense vs. Basic Needs)',
+          'Land Ethic criterion (integrity, stability, beauty)',
+          'Abiotic community inclusion (soils & waters)',
+          'Regan’s "environmental fascism" objection',
+          'Multi-scale pluralist reconciliation (Callicott accretion)',
+        ],
+        answerOutline: [
+          '**Introduction**: Moving beyond anthropocentrism poses a crucial internal dilemma—does non-human value belong to **individual organisms** (`Taylor/Regan`) or **collective ecological wholes** (`Leopold`)?',
+          '**Section 1 — Paul Taylor’s Biocentric Individualism (`1981`)**: Present the *Biocentric Outlook* (`4 claims rejecting human superiority`), *teleological center of life*, the *4 rules of duty*, plus Taylor’s pragmatic *priority rules* solving the "mosquito/wheat harvest" objection.',
+          '**Section 2 — Aldo Leopold’s Ecocentric Holism (`1966`)**: Unpack the evolutionary moral community expansion (`plain citizen`), critique of Abrahamic commodity farming, the *Land Pyramid*, and the famous *"integrity, stability, beauty"* criterion.',
+          '**Section 3 — The Normative Collision (`Regan’s Environmental Fascism Objection`)**: Test real cases (`deer overgrazing`, `endangered orchids vs. feral pigs`, `human overpopulation fears`) where pure holism overrides innocent individuals.',
+          '**Section 4 — Constructive Synthesis (`Accretion & Nested Ethics`)**: Evaluate **J. Baird Callicott’s "accretion"** defense + pluralist priority guidelines (*preferring non-lethal ecological restoration first while reserving holistic intervention strictly against irreversible systemic collapse*).',
+        ],
+        modelAnswer:
+          '**1. From Human Exclusion to the Holism–Individualism Dilemma:** Once environmental ethics rejects **Baxter’s** narrow anthropocentrism, philosophy confronts an urgent structural fracture: **who exactly is the non-human bearer of intrinsic moral value?** Does ethical standing reside inside **individual biological organisms (`Paul Taylor 1981`)**, inside **sentient individual minds (`Tom Regan 1985`)**, or inside **holistic ecological systems (`Aldo Leopold 1966`)**? Examining both foundations alongside Regan’s explosive charge of **"environmental fascism"** illuminates how modern ecology must balance both.\n\n**2. Paul Taylor’s Biocentric Individualism (`Environmental Ethics 1981`):** Taylor grounds inherent worth universally inside **every living organism**, demonstrating that plants, fungi, and insects act as **teleological centers of life** striving to maintain biological homeostasis and reproduce—even lacking conscious awareness. This reality anchors his **Biocentric Outlook** across four claims: *(1)* humans belong equally within Earth’s life-community; *(2)* all species interdepend dynamically; *(3)* every organism holds a unique biological good; and *(4)* claiming human intellect makes us cosmically "superior" commits **circular anthropocentric bias** (`cheetahs run faster; oaks photosynthesize`). Consequently, holding **Respect for Nature** binds humans to *non-maleficence, non-interference, fidelity, and restitutive justice*. Crucially—defending Taylor against caricature—later priority principles (`Self-Defense`, `Basic Survival vs. Luxury Vanity`, `Minimum Wrong`) let humans clear parasites or farm basic food **without** reducing other species to worthless commodities.\n\n**3. Aldo Leopold’s Ecocentric Land Ethic (`A Sand County Almanac 1966`):** Trained as an ecological forester watching deer irruptions chew down mountainsides after wolf eradication, **Aldo Leopold** diagnoses a fatal gap inside *all* pure individualisms (`whether human, animal-rights, or biocentric`): an atomistic ethic protecting isolated beings fails to grasp **living systems**! Expanding ethics outward like a deepening social conscience, Leopold includes **"soils, waters, plants, and animals"**—picturing nature as an energy **Land Pyramid** rather than inert property. Humans become **"plain member and citizen,"** bound by Leopold’s celebrated maxim: *rightness preserves the **integrity, stability, and beauty of the biotic community**; wrongness damages it*.\n\n**4. The Collision & Tom Regan’s "Environmental Fascism" Indictment:** Yet look sharply at what happens when **Taylor/Regan’s individualism** collides head-on with **Leopold’s holism**:\n- **Species vs. Individual Parity:** For **Taylor**, one single common invasive weed holds identical individual inherent worth as one last surviving native orchid (`failing to explain intuitive urgency saving rare endangered species!`); for **Leopold**, losing an endangered keystone species harms **community stability**, justifying decisive removal of destructive invasives.\n- **Sentient Lives vs. Collective Wholes (`Regan 1985`):** Because Leopold’s bare formula honors wholes over parts, **Tom Regan** famously indicts pure holism as **"environmental fascism"**! If individual organisms matter strictly insofar as they maintain systemic ecological beauty/stability, wouldn’t shooting thousands of healthy sentient deer—or hypothetically forcing population-culling on over-consuming humans!—become morally permissible whenever ecosystems stabilize?\n\n**5. Toward a Non-Fascistic Pluralist Synthesis:** Neither extreme solves ecological reality cleanly alone: unyielding individual pacifism watches feral goats turn islands into barren rock, while unchecked holism erodes hard-won sentient protections. **J. Baird Callicott’s "accretion" synthesis** alongside multi-scale environmental ethics resolves the clash responsibly: **ethical layers accumulate (`rather than erasing inner circles`)**. Individual human dignity and **Regan/Taylor protections against gratuitous killing** remain strict baseline presumptions (`never casually trumped by scenery`), requiring conservationists to exhaust **non-lethal habitat protection, predator reintroduction, and fertility management first**—invoking holistic intervention **only** under verified existential ecosystem collapse where protecting biotic survival safeguards the living home all future individuals depend upon.',
+        examinerNote:
+          'Rewarded M.A. structure explicitly addresses: *(1)* Taylor’s *priority escape* from anti-food paralysis, *(2)* Leopold’s *abiotic soil/water* inclusion, *(3)* Regan’s exact *environmental fascism* critique, and *(4)* *pluralist accretion* (`Callicott`).',
+        sourceAnchor: 'Taylor (1981); Leopold (1966); Regan (1985)',
+      },
+
+      // --- UNIT 3 ---
+      {
+        id: 'u3_w1',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Contrast **Peter Singer’s (2002)** utilitarian criterion of **Sentience / Equal Consideration** with **Tom Regan’s (1985)** deontological **"Subject-of-a-Life"** argument for **Animal Rights**.',
+        keyTermsToInclude: [
+          'Jeremy Bentham ("Can they suffer?")',
+          'Speciesism & Equal Consideration of Interests',
+          'Utilitarian receptacle vs. Equal Inherent Value',
+          'Subject-of-a-life (beliefs, memory, future)',
+          'Welfare reform/replacement vs. Total Abolition ("empty cages")',
+        ],
+        answerOutline: [
+          'State **Singer’s basis**: **Benthamite sentience** (`capacity for suffering/joy`) $\\rightarrow$ **Equal Consideration of Interests** banning **speciesism** (`though permitting theoretical utilitarian trade-offs or painless replacement`).',
+          'State **Regan’s basis**: **Subjects-of-a-life** (`conscious cognitive continuity: beliefs, desires, memory, emotional identity`) hold **equal inherent value** (`as moral patients just like human infants`).',
+          'Pinpoint **decisive split**: Singer opposes pain yet faces replaceability/consequentialism; Regan demands **"empty cages, not larger cages"** (`categoric abolition of commercial animal agriculture & lab testing even if painless!`).',
+        ],
+        modelAnswer:
+          'Though **Peter Singer (2002)** and **Tom Regan (1985)** both condemn factory farming and **speciesism** (`deploying the Argument from Marginal Cases to expose arbitrary rationalist exclusions`), their normative foundations clash sharply:\n\n**1. Peter Singer’s Utilitarian Sentientism:** Following Jeremy Bentham (*"Can they suffer?"*), Singer rests moral considerability cleanly on **sentience**—arguing identical suffering deserves **equal consideration of interests** across species (`NOT identical treatment like letting pigs vote!`). However, as a **consequentialist**, Singer treats individuals functionally as sites where pleasure and pain aggregate—rendering utilitarian theory historically vulnerable to permitting painless animal killing (`"replaceability"`) or rare extreme medical experiments if collective pleasure outweighs harm.\n\n**2. Tom Regan’s Deontological Rights Abolitionism:** Rejecting Singer’s `"receptacle"` model, Regan argues mentally complex animals (`mammals >1 year, birds`) with beliefs, desires, memory, emotional life, and future sense are **subjects-of-a-life** holding **equal inherent value** (`on par with human moral patients like infants`). Treating inherently valuable individuals as mere human food or research resources violates basic moral rights **even if performed painlessly**—leading Regan to reject soft welfarist `"happy meat"` tweaks and demand **total abolition: "empty cages, not larger cages."**',
+        examinerNote:
+          'Clearly isolate **Sentience (`Singer`) vs. Subject-of-a-life (`Regan`)** and explain why **painless slaughter** divides them cleanly.',
+        sourceAnchor: 'Peter Singer (2002); Tom Regan (1985), In Defense of Animals',
+      },
+      {
+        id: 'u3_w2',
+        unitNumber: 3,
+        tier: 'Advanced',
+        length: 'Medium',
+        marksLabel: '10 Marks · 400–600w',
+        question:
+          'Analyze how the **Argument from Marginal Cases** supports both **Singer** and **Regan**, and evaluate **Regan’s Lifeboat Case** as an internal defense against the charge that equal inherent value leads to absurd paralysis.',
+        keyTermsToInclude: [
+          'Moral agents vs. Moral patients',
+          'Species overlap / Marginal cases consistency',
+          'Non-arbitrary sentience/subjecthood vs. DNA speciesism',
+          'Equal Inherent Value',
+          'Lifeboat Exception (comparative harm of death vs. routine exploitation)',
+        ],
+        answerOutline: [
+          'Present the **Argument from Marginal Cases**: why cognitive tests (`language, social contract, higher reason`) disqualify non-human animals *only* at the cost of disqualifying human infants and profoundly disabled adults.',
+          'Show why clinging purely to `"Homo sapiens DNA"` after cognitive tests fail exposes naked **speciesism**—proving both human **moral patients** and comparable animals merit direct consideration.',
+          'Explain the **Lifeboat Challenge**: critics ask whether equal inherent value bars throwing 1 dog overboard to rescue 4 humans in a sinking boat.',
+          'Analyze **Regan’s Reply**: **equal inherent value stays untouched**, yet **death harms humans comparatively more (`fewer vs. vastly richer unrealized life-projects`)**—justifying emergency rescue **strictly in rare life-vs.-life forcing cases**, while keeping commercial exploitation **categorically barred**.',
+        ],
+        modelAnswer:
+          'One of animal ethics’ most formidable dialectical weapons against traditional anthropocentrism is the **Argument from Marginal Cases**, deployed jointly by **Peter Singer (2002)** and **Tom Regan (1985)**.\n\n**1. Breaking Rationalist Species Barriers:** Classical contractarians (`Kant, Hobbes, Rawls`) restrict primary rights strictly to **moral agents** capable of abstract rationality, linguistic contracts, or moral accountability. Yet Singer and Regan demonstrate **species overlap**: adult chimpanzees, dolphins, and pigs unmistakably outstrip newborn human infants or severely cognitively impaired elders in problem-solving and autonomous communication! Either we strip moral standing from vulnerable human **moral patients** (`unthinkable!`), or we concede rationality is **not** a prerequisite for direct moral dignity. Once intellectual thresholds drop away, excluding a chimpanzee purely for lacking *Homo sapiens* chromosomes stands exposed as arbitrary **speciesism**.\n\n**2. Testing the Extreme Edge: Regan’s Lifeboat Case:** If humans and mammals share **equal inherent value**, critics confront Regan with an extreme forced triage: *four humans and one dog occupy a leaky lifeboat holding only four—must we draw random straws (`treating dog and human survival chances 50/50`)?!* Regan refuses that trap *without* abandoning animal equality! He distinguishes **inherent moral worth (`equal across agents and patients`)** from the **magnitude of harm caused by premature death**: because a typical human life holds far richer, complex future opportunities than a canine life, **death inflicts an objectively greater deprivation on any human than on the dog**.\n\n**3. Guarding the Moral Fence:** Crucially, Regan’s Lifeboat concession grants **zero license** for factory farming, fur coats, or routine toxicity experiments! In a sinking boat, all five face inescapable mortal crisis; in a grocery aisle or cosmetics lab, human convenience never remotely equates to mortal loss—leaving **abolition** rock-solid.',
+        examinerNote:
+          'Explain *precisely* how Regan saves humans in the lifeboat **via comparative death-harm**, NEVER by downgrading the dog’s inherent value.',
+        sourceAnchor: 'Peter Singer (2002); Tom Regan (1985)',
+      },
+
+      // --- UNIT 4 ---
+      {
+        id: 'u4_w1',
+        unitNumber: 4,
+        tier: 'Intermediate',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Analyze **Veena R. Howard’s (2018)** ethical interpretation of **"The Hawk and the Dove"** (*Mahābhārata* story of **King Śibi**), explaining what it teaches regarding **interspecies *dharma-saṅkaṭa*** and **animal moral standing**.',
+        keyTermsToInclude: [
+          'Śaraṇāgata-rakṣā (refugee protection duty)',
+          'Hawk’s Svadharma & survival right',
+          'Dharma-saṅkaṭa (moral impasse)',
+          'Animals as articulate ethical speakers',
+          'Tipping scale & self-sacrifice (karuṇā / ahiṃsā)',
+        ],
+        answerOutline: [
+          'Summarize the **epic ethical deadlock**: trembling **Dove** claims royal asylum (**śaraṇāgata-rakṣā**); pursuing **Hawk** defends cosmic survival **svadharma** (`starving its chicks violates ahiṃsā toward predators`).',
+          'Identify **two distinctive philosophical themes (`Howard 2018`)**: *(1)* **animals appear as articulate philosophical voices** arguing *dharma*, not passive Cartesian objects; *(2)* King Śibi’s **cutting his own flesh (`where the tiny dove outweighs strips until Śibi gives his whole body`)** reveals **non-calculable worth of vulnerable life** over utilitarian substitution.',
+          'Conclude why the parable teaches **self-restraint and compassion** rather than human ecological policing.',
+        ],
+        modelAnswer:
+          'In *"Lessons from ‘The Hawk and the Dove’"* (*Sophia* 57(1), 2018), **Veena R. Howard** turns to **King Śibi’s** famed *Mahābhārata* trial (`Śyena–Kapota`) as an extraordinary classical meditation on interspecies **dharma-saṅkaṭa** (`agonizing collision of legitimate moral duties`).\n\nWhen a panicked dove lands in Śibi’s lap claiming royal sanctuary (**śaraṇāgata-rakṣā**), the pursuing hawk refuses to back down passively: both animals converse directly as **articulate philosophical interlocutors**, not mute Cartesian machines! The hawk argues compellingly from **svadharma**—by robbing predators of divinely ordained prey, Śibi starves the hawk and its innocent nestlings. Neither bird represents evil; protecting one harms the other.\n\n**Ethical Significance:** Rather than calculating coldly *"is a dove or a hawk worth more?"* (`Baxter/utilitarian trade-off`), Śibi accepts personal cost—slicing his own royal flesh onto the scale to equal the dove’s weight. When the tiny fragile dove mysteriously **outweighs massive strips of royal flesh** until Śibi offers his entire body, the epic subverts **anthropocentric biological hierarchy**: a tiny threatened non-human life carries **incomparable moral gravity**, calling human moral agents not to play tyrant over wild ecosystems, but to practice fearless compassion (**karuṇā**) and self-sacrifice (**ahiṃsā**).',
+        examinerNote:
+          'Check that both **Hawk’s valid *svadharma* argument** and the **symbolic weight-scale insight** are clearly stated.',
+        sourceAnchor: 'Veena R. Howard (2018), Sophia 57(1): 119–131',
+      },
+      {
+        id: 'u4_w2',
+        unitNumber: 4,
+        tier: 'Expert',
+        length: 'Long',
+        marksLabel: '20 Marks · 900–1200w',
+        question:
+          'Evaluate the resources, internal paradoxes, and contemporary global relevance of **Indian Environmental & Animal Philosophy** (`George A. James 2014` & `Veena R. Howard 2018`), placing South Asian concepts (**Ṛta, Bhūmi-Sūkta, Ahiṃsā, Pratītyasamutpāda, King Śibi, Gandhian Aparigraha**) into systematic dialogue with **Western frameworks (`Baxter, Taylor, Leopold, Singer, Regan`)**.',
+        keyTermsToInclude: [
+          'Vedic Ṛta & Bhūmi-Sūkta (Atharvaveda XII.1)',
+          'Jain ekendriya ahiṃsā & Buddhist pratītyasamutpāda',
+          'Sacred-vs.-Polluted Paradox (Lance Nelson Advaita critique vs. Bhakti/Viśiṣṭādvaita)',
+          'Mahābhārata Dharma-Saṅkaṭa (King Śibi / Howard 2018)',
+          'Gandhian Aparigraha & Chipko resistance',
+          'Cross-dialogue: Taylor/Leopold/Singer/Regan/Baxter',
+        ],
+        answerOutline: [
+          '**Introduction**: Moving beyond Western parochialism—examining why Indian traditions offer *both* deep conceptual allies *and* candid warnings against mistaking sacred rhetoric for material conservation.',
+          '**Part 1 — Classical Indian Ecological Resources (`James 2014`)**: Trace *(i)* Vedic cosmic order (`Ṛta` + *Bhūmi-Sūkta* sustainable care), *(ii)* Jain universal *ahiṃsā* (`ekendriya` living water/plants echoing **Taylor’s biocentrism**), *(iii)* Buddhist *pratītyasamutpāda* (`relational interdependence echoing **Leopold’s biotic web**`), and *(iv)* **Gandhi’s *aparigraha* (`"need vs. greed"`)** & **Chipko**.',
+          '**Part 2 — The Sacred-vs.-Polluted Paradox**: Engage **Lance Nelson’s** critique (`world-denying māyā detachment`) + ritual-purity illusions leaving **Yamunā/Gaṅgā** contaminated (`requiring Viśiṣṭādvaita cosmos-as-divine-body & Bhakti material accountability`).',
+          '**Part 3 — Animal Dharma Beyond Utilitarianism & Rights (`Howard 2018`)**: Contrast **Baxter** (`market utility`), **Singer** (`pleasure–pain calculation`), and **Regan** (`individual rights vs. lifeboat limits`) directly with **King Śibi’s *Hawk & Dove*** (`articulate animal interlocutors, svadharma conflict, self-sacrifice flipping human "superiority" into heightened duty of protection`).',
+          '**Conclusion**: A resilient cross-cultural synthesis uniting **ecological interdependence (`Leopold + Pratītyasamutpāda`), individual non-cruelty (`Regan/Taylor + Jain Ahiṃsā`), civic accountability (`beyond passive ritual purity`), and Gandhian restraint**.',
+        ],
+        modelAnswer:
+          '**1. Re-Framing Planetary Ethics Cross-Culturally:** Western environmental and animal ethics historically marched outward along an evolutionary staircase—struggling first to defeat **William Baxter’s** economic anthropocentrism, then debating whether individual life (**Paul Taylor, Tom Regan**), sentient suffering (**Peter Singer**), or holistic ecosystems (**Aldo Leopold**) hold supreme worth. Pairing **George A. James (2014)** and **Veena R. Howard (2018)** puts South Asia’s millennia-old treatises and epic narratives into rigorous, unsentimental conversation with those exact Western debates.\n\n**2. Classical Indian Foundations & Western Structural Kinship (`James 2014`):**\n- **Vedic Cosmic Harmony (`Ṛta` & *Bhūmi-Sūkta*):** *Atharvaveda* XII.1 addresses Mother Earth (*Pṛthivī*) directly as fragile living home rather than dead Newtonian matter, praying: *"Whatever I dig from thee, O Earth, may that quickly grow back; let me not strike thy vital spots"*—anticipating sustainable ecological limits centuries before Leopold.\n- **Jain *Ahiṃsā* & Taylor’s Biocentrism:** Long before **Paul Taylor’s (1981)** *teleological centers of life*, Jain ontology identified **single-sense (`ekendriya`) life forms** permeating earth, water, fire, air, and vegetation—commanding uncompromising **ahiṃsā** even toward silent non-sentient organisms!\n- **Buddhist *Pratītyasamutpāda* & Leopold’s Land Pyramid:** Dependent co-arising dissolves the mythical sovereign ego conquering nature from outside—echoing **Leopold’s (1966)** shift transforming *Homo sapiens* into **"plain member and citizen"** inside an interconnected web.\n- **Gandhi & *Chipko* Against Market Appetite (`Baxter` Counter):** Where **William Baxter (1994)** treats unlimited human consumption preference as an unchallengeable starting baseline (`optimizing pollution around market growth`), **Gandhian *aparigraha*** (*"Earth provides enough for everyone’s need, never everyone’s greed"*) and peasant women hugging trees during **Chipko** challenge consumption appetite itself at the root!\n\n**3. Resisting Romanticism: The Sacred-vs.-Polluted Paradox:** Crucially, **George A. James (2014)** refuses nostalgic myths pretending ancient hymns cured modern India. Confronting **deadly sewage choking venerated rivers (`Yamunā, Gaṅgā`)** alongside **Lance Nelson’s** sharp warning about **world-negating *Advaita māyā***, James pinpoints an acute hazard: **when sacredness means purely invisible *ritual purity* ("Ganga Maa transcends physical grime"), devotion insulates polluters against ecological urgency!** Activating Indian ethics today demands **world-affirming *Viśiṣṭādvaita* (`universe as sacred body of God`), *Bhakti* bodily care (`Haberman, Narayanan`), and concrete civic sanitation**, never passive chanting.\n\n**4. Animal Ethics Beyond Cold Utility & Contracts: King Śibi (`Veena Howard 2018`):** In **Unit 3**, **Singer** battles utilitarian replaceability while **Regan** defends individual rights inside extreme *Lifeboat* edge cases. **Veena R. Howard (2018)** shows how the *Mahābhārata’s* **"Hawk and Dove"** parable reframes non-human ethics altogether:\n- Unlike Cartesian mute objects needing humans to champion them through *Marginal Cases*, **both Dove and Hawk argue sophisticated *dharma* directly**.\n- Unlike **Baxter’s pricing** or **utilitarian calculation**, **King Śibi refuses to trade off one innocent bird against another**; when refugee protection (**śaraṇāgata-rakṣā**) collides against the Hawk’s natural predation (**svadharma**), Śibi steps onto the scale himself—watching the tiny Dove miraculously outweigh strips of royal thigh until he offers **his whole self**!\n- Notice the revolutionary inversion: where Western dominionism used human uniqueness as **license to dominate ("people > penguins")**, epic *dharma* turns higher human moral reflection into a **heavier duty of self-sacrifice, protection, and non-violent mercy (`karuṇā`)**.\n\n**5. Global Verdict:** Synthesizing DSE 7 yields a uniquely mature planetary ethic—combining **Leopold’s/Buddhist systemic holism**, **Taylor’s/Jain respect for individual life**, **Regan’s inviolable shield against commercial animal cruelty (`"empty cages"`)**, **King Śibi’s compassionate humility**, and **Gandhian *aparigraha* allied cleanly with grounded civic material activism**.',
+        examinerNote:
+          'A truly distinction-level 20-mark conclusion balances **deep appreciation (`Ṛta, Jain ekendriya, Pratītyasamutpāda, Śibi, Chipko`)** cleanly alongside **critical realism (`Lance Nelson’s māyā critique, Yamunā ritual-purity paradox`)** and tight comparisons to **all four Units**.',
+        sourceAnchor: 'Full DSE 7 Synthesis: Nelson (2004), Baxter (1994), Taylor (1981), Leopold (1966), Singer (2002), Regan (1985), James (2014), Howard (2018)',
+      },
+    ],
+  },
+};
+
+export default suite;
