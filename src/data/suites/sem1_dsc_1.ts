@@ -1,0 +1,2292 @@
+import type { CourseStudySuite } from '../../types/duSuite';
+
+const suite: CourseStudySuite = {
+  courseId: 'sem1_dsc_1',
+  code: 'DSC 1',
+  semester: 1,
+  title: 'Classical Indian Philosophy: Tattva Mīmāṃsā',
+  guideWords: 'SVABHĀVA — ŚŪNYATĀ',
+  orientation: {
+    whatIsIt:
+      '*Tattva Mīmāṃsā* means the disciplined inquiry (*mīmāṃsā*) into the ultimate nature, status, and structure of reality (*tattva*). Rather than asking casually what things exist in the world, classical Indian thinkers ask a sharper metaphysical question: *Do things possess an independent, intrinsic, self-sustaining essence (svabhāva), or are all apparent things empty (śūnya / niḥsvabhāva) of intrinsic essence precisely because they arise through dependence?* This paper stages the foundational clash between India’s great essentialist traditions—the Vedic hymns, Upaniṣadic non-dualism, Jaina perspectival realism, and Mīmāṃsā realist hermeneutics—and the radical anti-essentialism of Nāgārjuna and Candrakīrti.',
+    whyItMatters:
+      'Every epistemic, ethical, and linguistic problem in Indian philosophy depends on how you settle *tattva*. If *Sat* (Pure Being) alone is real and differences are merely verbal (*vācārambhaṇa*), liberation requires piercing illusion through self-knowledge (*Tat Tvam Asi*). If reality is infinitely multifaceted (*anekānta*), dogmatism collapses and language must become conditional (*syādvāda*). If nothing possesses *svabhāva*, every metaphysical foundation—God, eternal substance, atoms, or self-caused essence—dissolves under *catuṣkoṭi* analysis, freeing the mind from conceptual proliferation (*prapañca*). And if Vedic injunctions (*codanā*) are to command objective moral duty (*dharma*), Mīmāṃsā must prove that external objects, words, and intrinsic cognitive validity (*svataḥ-prāmāṇya*) stand firm against Buddhist deconstruction.',
+    unitArc:
+      '**Unit 1** opens in cosmic wonder with the *Nāsadīya-sūkta* (Ṛgveda 10.129), moving beyond being and non-being into *Tad Ekam*, before anchoring Vedic speculation in the *Chāndogya Upaniṣad* (Ch. 6 *Sad-vidyā*) and Śaṃkara’s non-dual reading of *Tat Tvam Asi*. **Unit 2** rejects both Advaita’s one-sided permanence and Buddhist flux: Malliṣeṇa’s *Syādvādamañjarī* (Ch. 21–30) defends *Anekāntavāda*, *Saptabhaṅgī*, *Nayavāda*, and an inherently conscious, body-coextensive *Jīva*. **Unit 3** unleashes the anti-essentialist storm: Nāgārjuna’s *Mūlamadhyamakakārikā* (Ch. 1 *Pratyaya-parīkṣā*) and Candrakīrti’s *Prasannapadā* dismantle all four causal options and the four Ābhidharmika *pratyayas*, equating *pratītyasamutpāda* with *niḥsvabhāvatā*. **Unit 4** mounts the realist counter-offensive from Jaimini’s *Mīmāṃsā-sūtra* (Ch. 1), Śabara’s *Bhāṣya*, and Kumārila Bhaṭṭa’s *Ślokavārttika* (Sūtras I–IV), culminating in the Bhāṭṭa–Prābhākara debate on *arthatantra*, *svataḥ-prāmāṇya*, and *autpattika* authority.',
+    progressionLadder: [
+      {
+        tier: 'Basic',
+        focus: 'Foundational Ontology & Primary Vocabulary',
+        competency:
+          'Grasp core terms (*sat/asat*, *Tad Ekam*, *syāt*, *śūnyatā*, *codanā*) and understand why *Tattva Mīmāṃsā* turns on *svabhāva* vs. *niḥsvabhāvatā*.',
+        diagnosticCheck:
+          'Can you distinguish Vedic non-categorial origin, Jaina conditionalism, Madhyamaka emptiness, and Mīmāṃsā Vedic injunction without confusing śūnyatā with nihilism?',
+      },
+      {
+        tier: 'Intermediate',
+        focus: 'Canonical Arguments & School-by-School Mechanics',
+        competency:
+          'Trace exact textual moves: Uddālaka’s clay/gold analogies (*vācārambhaṇa*), the seven *bhaṅgas* of *Saptabhaṅgī*, the *catuṣkoṭi* of MMK 1.1, and Kumārila’s *svataḥ-prāmāṇya*.',
+        diagnosticCheck:
+          'Can you explain how syād asti and syān nāsti avoid contradiction, and why perception cannot cognize Dharma (MS 1.1.4)?',
+      },
+      {
+        tier: 'Advanced',
+        focus: 'Cross-School Polemics (Pūrvapakṣa–Siddhānta)',
+        competency:
+          'Reconstruct inter-school debates: Śaṃkara vs. *Asadvāda*/*Pariṇāma*, Malliṣeṇa vs. *Ekāntavāda*, Nāgārjuna vs. the four *pratyayas*, and Kumārila vs. Prabhākara on *arthatantra* and *śābdabodha*.',
+        diagnosticCheck:
+          'Can you reconstruct Nāgārjuna’s interdependence of svabhāva and parabhāva (MMK 1.3) and contrast Abhihitānvaya with Anvitābhidhāna?',
+      },
+      {
+        tier: 'Expert',
+        focus: 'Textual Nuances, Commentarial Rifts & Exam Traps',
+        competency:
+          'Master internal commentarial controversies: *kramārpaṇa* vs. *sahārpaṇa* in *Saptabhaṅgī*, Candrakīrti’s *prasaṅga* defense against Bhāviveka’s *svatantra* in *Prasannapadā* Ch. 1, Śaṃkara’s *sāmānādhikaraṇya* on *Tat Tvam Asi*, and *bhāvanā* vs. *niyoga*.',
+        diagnosticCheck:
+          'Can you identify why Śaṃkara rejects literal pariṇāma in Chāndogya 6.1.4, and why Candrakīrti forbids a Mādhyamika from advancing a svatantra syllogism?',
+      },
+    ],
+  },
+
+  unitsContent: [
+    // =========================================================================
+    // UNIT 1: VEDIC AND UPANIṢADIC PHILOSOPHY
+    // =========================================================================
+    {
+      unitNumber: 1,
+      unitTitle: 'Vedic and Upaniṣadic Philosophy',
+      whatThisUnitCovers:
+        'This unit examines the earliest Indian cosmological and metaphysical inquiries into the source and ground of existence. Part A studies the *Nāsadīya-sūkta* (Ṛgveda 10.129) through Raimundo Panikkar and Marta Bręgiel-Pant, tracing how the hymn transcends *sat* and *asat*, posits *Tad Ekam* breathing windlessly by *svadhā*, introduces *tapas* and *kāma*, and culminates in epistemic puzzlement. Part B turns to *Chāndogya Upaniṣad* Chapter 6 (*Sad-vidyā*) with Śaṃkara’s *Bhāṣya* (Som Raj Gupta and S. Radhakrishnan), examining Uddālaka Āruṇi’s refutation of *Asadvāda*, the clay/gold/iron analogies (*vācārambhaṇa*), *trivṛtkaraṇa*, the nine *dṛṣṭāntas*, and the non-dual identity *Tat Tvam Asi*.',
+      concepts: [
+        {
+          id: 'u1_c1',
+          name: 'Nāsadīya-sūkta (Ṛgveda 10.129): Tad Ekam, Svadhā, and Epistemic Puzzlement',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'The *Nāsadīya-sūkta* ("Hymn of Not-Non-Being," Ṛgveda 10.129) is a seven-verse Vedic inquiry into cosmic origins that refuses to begin with either an absolute Being (*sat*) or an absolute Void (*asat*). Instead, it gestures toward a gender-neutral, pre-cosmic unity called *Tad Ekam* ("That One"), which breathes without air by its own intrinsic power (*svadhā*), before Desire (*kāma*) sparks differentiation—and ends by questioning whether even the supreme cosmic overseer (*adhyakṣa*) knows how creation occurred.',
+          layer2_whyItMattersAndAnalogy:
+            'Most creation myths simply push the mystery back one step by naming a cosmic architect. *Nāsadīya-sūkta* stops before the first conceptual binary: it asks how categories like "exists" or "does not exist" could apply before space, time, death, or night existed. Think of asking what color an unlit, unshaped canvas was *before* light and eyes existed; any color-word already borrows from the finished world. By calling the primordial source *Tad Ekam* and closing with "or perhaps He does not know," the hymn establishes philosophical wonder (*jijñāsā*) and intellectual humility at the root of Indian metaphysics.',
+          layer3_deepMechanism:
+            'The hymn unfolds across four progressive moves in Ṛgveda 10.129.1–7: **(1) Double negation of categories (vv. 1–2):** Neither *asat* nor *sat*, neither airy realm (*rajas*) nor sky (*vyoman*), neither death (*mṛtyu*) nor immortality (*amṛta*), nor day/night markers (*praketa*) existed; only *Tad Ekam* breathed without wind (*ānīd avātaṃ*) through its inherent potency (*svadhā*), with nothing beyond it. **(2) Emergence via *tapas* (v. 3):** Darkness was concealed by darkness as an undifferentiated ocean (*apraketaṃ salilam*); the latent potential (*ābhu*), veiled by emptiness (*tucchya*), was born as the One through the greatness of generative heat/ardor (*tapasas tan mahinā*). **(3) Psychological and ontological bridge (v. 4):** Primal Desire (*kāma*) arose upon That as the first seed of mind (*manaso retaḥ prathamam*); sages searching within their hearts with wisdom (*hṛdi pratīṣyā kavayo manīṣā*) discovered the bond of being in non-being (*sato bandhum asati*). **(4) Aporetic culmination (vv. 5–7):** After picturing a measuring cord (*raśmi*) dividing *svadhā* below and *prayati* (offering/energy) above, the poet turns skeptical: since even the gods (*devāḥ*) appeared *after* creation (*arvāg asya visarjanena*), who truly knows whence this *visṛṣṭi* arose? Even the highest overseer (*adhyakṣa parame vyoman*) knows—or perhaps does not know (*yadi vā na veda*).',
+          layer4_dialecticalObjections:
+            'A *pūrvapakṣin* (theistic or dogmatic literalist) objects that concluding with "perhaps even the overseer does not know" undermines scriptural authority and plunges cosmology into agnosticism. Panikkar (*The Vedic Experience*, pp. 54–59) and Bręgiel-Pant (*Why Is There I Rather Than It?*, pp. 17–36) counter that the aporia is deliberate and philosophical: the origin of the cosmos cannot be converted into an empirical object among objects. If the *adhyakṣa* stood *outside* creation looking down as a separate subject viewing an "it," the non-dual unity of *Tad Ekam* would already be fractured. Later Vedānta reads this aporia as signaling that the ground of Being precedes the subject–object split, while Nāgārjuna’s tradition later radicalizes the refusal of *sat* and *asat* into anti-essentialism.',
+          layer5_expertFrontierAndTrap:
+            'Watch the exact wording of 10.129.1–2 and 10.129.7: **(a)** The hymn does NOT teach *creation ex nihilo* (being coming out of *asat*); verse 1 explicitly denies *asat* just as it denies *sat*, anticipating Chāndogya 6.2’s rejection of *asadvāda*. **(b)** *Tad Ekam* is neuter, not a personal anthropomorphic creator like Prajāpati or a late sectarian deity, and the *devāḥ* are explicitly subordinate and posterior (*arvāg*). **(c)** Exam trap: confusing *svadhā* (intrinsic self-sustaining power of *Tad Ekam*, repeated below in v. 5) with *kāma* (the primal seed of mind arising in v. 4) or claiming that the *Nāsadīya-sūkta* asserts dogmatic atheism rather than reflective, non-objectifying inquiry.',
+          primarySource: 'Ṛgveda 10.129.1–7; Panikkar (1977, pp. 54–59); Bręgiel-Pant (2021, pp. 17–36)',
+          recallAnchor: 'Neither sat nor asat → Tad Ekam breathes by svadhā → tapas & kāma → devāḥ come later → adhyakṣa: "or maybe not".',
+        },
+        {
+          id: 'u1_c2',
+          name: 'Sad-vidyā (Chāndogya Upaniṣad 6.2): Ekam Evādvitīyam and the Refutation of Asadvāda',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            '*Sad-vidyā* ("Knowledge of Being") in *Chāndogya Upaniṣad* 6.2 is Uddālaka Āruṇi’s foundational metaphysical thesis taught to his son Śvetaketu: in the beginning, this universe was pure Being (*Sat*) alone, One only without a second (*ekam evādvitīyam*). It explicitly rejects the rival view (*Asadvāda*) that non-being (*asat*) came first and generated being.',
+          layer2_whyItMattersAndAnalogy:
+            'If something could pop out of sheer nothingness, anything could come from anything at any time—stone could sprout mangoes and chaos would reign, destroying both causal order and rational inquiry. Suppose a goldsmith claimed he forged a necklace out of absolute zero without gold or tools: no sane person believes "nothing" produces "gold." Establishing *Sat* as the sole, secondless root grounds every later Hindu realist and Vedāntic ontology against nihilism.',
+          layer3_deepMechanism:
+            'Uddālaka’s argument proceeds in three steps in *Chāndogya* 6.2.1–4: **(1) Ontological thesis (6.2.1):** *Sad eva somyedam agra āsīd ekam evādvitīyam* ("In the beginning, dear one, this was Being alone, one only without a second"). **(2) Refutation of *Asadvāda* (6.2.1–2):** Noting that "some say in the beginning this was non-being (*asat*) alone, one without a second, and from that non-being, being was born," Uddālaka challenges it with a decisive rhetorical principle: *kathaṃ tv evaṃ syād iti hovāca, katham asataḥ saj jāyeta?* ("How could it be so? How could Being be born from Non-being?"). Because *asat* lacks any causal potency or nature, it cannot generate *sat*. **(3) Self-willed emanation (6.2.3–4):** That Being reflected/willed (*tad aikṣata*): *bahu syāṃ prajāyeya* ("May I be many, may I grow forth"). From *Sat* came Fire/Heat (*tejas*); *tejas* willed and produced Water (*āpaḥ*); *āpaḥ* willed and produced Food/Earth (*annam*). Because *Sat* is conscious enough to "see/will" (*īkṣaṇa*), *Sat* is not dead insentient matter (refuting Sāṃkhya’s *pradhāna* in Śaṃkara’s reading).',
+          layer4_dialecticalObjections:
+            'A *pūrvapakṣin* (such as an *Asatkāryavādin* Nyāya-Vaiśeṣika thinker or a Buddhist citing *Chāndogya* 3.19.1 or *Taittirīya* 2.7 where *asat* appears prior to *sat*) argues that Vedic texts themselves sometimes say "non-being was in the beginning," or else that a pot did not exist before production, proving *sat* arises from prior non-existence (*prāgabhāva*). In his *Bhāṣya* on *Chāndogya* 6.2.1–2, Śaṃkara replies: **(a)** Whenever other Upaniṣads speak of *asat*, they mean *unmanifested* (*avyākṛta-nāmarūpa*) Being, never sheer void (*tuccha-asat*); **(b)** an effect before manifestation is already present in its material cause (*satkārya*), so non-manifestation is not absolute non-being; **(c)** *ekam* rules out any other material cause or internal parts, while *advitīyam* rules out any separate efficient cause (like a potter distinct from clay), establishing *Sat* as *abhinna-nimittopādāna-kāraṇa* (non-different efficient and material cause).',
+          layer5_expertFrontierAndTrap:
+            'Classic exam distinction on **ekam eva advitīyam**: in Śaṃkara’s *Chāndogya-bhāṣya* (6.2.1), *ekam* negates internal differentiation or rival causes of the same type, *eva* stresses strict exclusion, and *advitīyam* negates any external helper or second entity (*nimitta-kāraṇāntara-pratiṣedha*). Later Advaita textbooks formalize this via the triad of negated differences: *svagata-bheda* (internal parts), *sajātīya-bheda* (another of the same kind), and *vijātīya-bheda* (another of a different kind). Trap: do NOT assume *Sat* in *Chāndogya* 6.2 turns into clay/pots through real self-modification (*pariṇāma*); for Śaṃkara, *Sat* remains immutable while names and forms are *vācārambhaṇa* appearances.',
+          primarySource: 'Chāndogya Upaniṣad 6.2.1–4; Śaṃkara-bhāṣya (Gupta 2001, Vol. 4; Radhakrishnan 1974, pp. 446–450)',
+          recallAnchor: 'Sat alone (ekam evādvitīyam) → "katham asataḥ saj jāyeta?" → Sat wills (tad aikṣata) → Tejas → Āpaḥ → Annam.',
+        },
+        {
+          id: 'u1_c3',
+          name: 'Vācārambhaṇa and Trivṛtkaraṇa (Chāndogya 6.1, 6.3–6.5): Śaṃkara’s Non-Dual Cause–Effect Analysis',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            '*Vācārambhaṇa* ("grounded in/originating in speech") is Uddālaka’s key formula (Chāndogya 6.1.4–6) declaring that all modifications (*vikāra*) like pots, dishes, or ornaments are merely names arising from speech (*vācārambhaṇaṃ vikāro nāmadheyam*), while the underlying substance (clay, gold, iron) alone is real (*satyam*). *Trivṛtkaraṇa* (6.3–6.5) is the cosmological rule that every empirical object is a threefold mixture of Fire (*tejas*), Water (*āpaḥ*), and Food/Earth (*annam*).',
+          layer2_whyItMattersAndAnalogy:
+            'Uddālaka opens Chapter 6 by asking the proud scholar Śvetaketu whether he learned that single instruction (*ādeśa*) by which the unheard becomes heard and the unknown becomes known. How can knowing *one* thing make *everything* known? Because if you understand clay, you already know every cup, jar, and plate ever molded from clay—their shapes and labels ("cup," "jar") are convenient linguistic handles, not independent substances. *Trivṛtkaraṇa* extends this reductive insight to the entire sensory universe: even fire, sun, moon, and lightning have no autonomous essence beyond the three elements, which themselves reduce back to *Sat*.',
+          layer3_deepMechanism:
+            'In **Chāndogya 6.1.4–6**, Uddālaka gives three *dṛṣṭāntas*: **(1) Clay (*mṛtpiṇḍa*):** by knowing one lump of clay, all clay-modifications are known; *vācārambhaṇaṃ vikāro nāmadheyaṃ mṛttikety eva satyam*. **(2) Gold (*lohamani* / *suvarṇa*):** by one nugget of gold, all gold items are known. **(3) Iron (*kṛṣṇāyas*):** by one pair of nail-scissors (*nakha-nikṛntana*), all iron tools are known. Then in **6.3.2–4**, *Sat* resolves to enter the three deities (*tejas, āpaḥ, annam*) as the living self (*jīvena ātmanā*) and differentiate names and forms (*nāmarūpe vyākaravāṇi*), making each of the three threefold (*trivṛtam ekaikāṃ karavāṇi*). Thus in **6.4**, what appears red in fire, sun, moon, or lightning belongs to *tejas*; what is white belongs to *āpaḥ*; what is black belongs to *annam*. Once you strip away these three colors/elements, even "fireness" (*agnitva*), "sunness" (*ādityatva*), etc. vanish as *vācārambhaṇa*! In **6.5–6.6**, food, water, and fire each divide into gross, medium, and subtle parts: the subtlest part of food becomes *manas* (mind), of water becomes *prāṇa* (breath), and of fire becomes *vāk* (speech).',
+          layer4_dialecticalObjections:
+            'A *Bhedābheda* or *Pariṇāmavādin* (and Nyāya-Vaiśeṣika *Ārambhavādin*) objects: pots carry water while raw clay lumps do not, so effects must possess either real new existence (*asatkārya* / Nyāya) or real transformed reality (*pariṇāma* / Bhāskara, Rāmānuja). Why dismiss *vikāra* as "mere name"? In his *Bhāṣya* on 6.1.4, Śaṃkara counters that an effect (*kārya*) has no separate substantial essence (*vastvantaratva*) apart from its material cause (*kāraṇa*): when examined independently of clay, "pot" is nothing but a linguistic convention (*vāg-ālambana-mātra*). Crucially, Śaṃkara invokes *vācārambhaṇa* to advance **Vivartavāda** (apparent superimposition without real mutation of *Sat*) over *Pariṇāmavāda*: if *Sat* actually mutated into finite worlds, *Sat* would become composite, mutable, and destructible. Instead, *nāmarūpa* is empirically functional (*vyāvahārika*) yet ontologically non-other than *Sat*.',
+          layer5_expertFrontierAndTrap:
+            'Subtle textual point on *Chāndogya* 6.3–6.5 vs. later Vedāntic *Pañcīkaraṇa*: *Chāndogya* 6 teaches **Trivṛtkaraṇa** (tripartition of ONLY three gross elements: *tejas*, *āpaḥ*, *annam*), NOT the later fivefold *Pañcīkaraṇa* (which adds *ākāśa* and *vāyu* as in *Pañcadaśī* or *Vedāntasāra*, drawing on *Taittirīya*’s five elements). Exam trap: claiming *Chāndogya* Ch. 6 teaches *Pañcīkaraṇa* or claiming *vācārambhaṇa* means "nothing empirically exists at all" (Śaṃkara preserves empirical utility while denying independent substantiality to *vikāra*). Also remember the physiological thesis of 6.5.4: *annamayaṃ hi somya manaḥ* ("mind consists of food")—for *Chāndogya*, even *manas*, *prāṇa*, and *vāk* belong to subtle material *nāmarūpa*, NOT to the unconditioned *Ātman*!',
+          primarySource: 'Chāndogya Upaniṣad 6.1.4–6, 6.3–6.6; Śaṃkara-bhāṣya (Gupta 2001; Radhakrishnan 1974, pp. 446–454)',
+          recallAnchor: 'Clay/Gold/Iron → vācārambhaṇaṃ vikāro nāmadheyam → Trivṛtkaraṇa (Red=Tejas, White=Āpaḥ, Black=Annam) → subtle food = manas.',
+        },
+        {
+          id: 'u1_c4',
+          name: 'Tat Tvam Asi and the Nine Dṛṣṭāntas (Chāndogya 6.8–6.16): Sāmānādhikaraṇya and Sublation',
+          tier: 'Expert',
+          layer1_whatIsIt:
+            '*Tat Tvam Asi* ("That Thou Art"), repeated nine times across *Chāndogya Upaniṣad* 6.8.7–6.16.3, is the great Upaniṣadic *mahāvākya* declaring the ultimate non-difference between the cosmic ground of all existence (*Tat* = *Sat*) and the innermost self of the seeker (*Tvam* = Śvetaketu’s *Pratyagātman*). Uddālaka pairs this refrain with vivid empirical illustrations (*dṛṣṭāntas*) and methods of inward concentration to awaken direct self-realization.',
+          layer2_whyItMattersAndAnalogy:
+            'Even after hearing that *Sat* created everything, a student instinctively thinks: "That infinite *Sat* is up there, while I am down here—a finite, anxious individual." Uddālaka destroys this alienation using concrete metaphors: a tiny banyan seed seems empty when split, yet contains the invisible *aṇiman* (subtle essence) sustaining a massive tree (6.12); salt dissolved in water disappears from sight yet flavors every drop (6.13); and a blindfolded prisoner abandoned far from Gandhāra needs a compassionate teacher to untie the cloth and point homeward (6.14). Knowledge of *Tat Tvam Asi* is that unbinding.',
+          layer3_deepMechanism:
+            'Across **6.8–6.16**, Uddālaka builds a rigorous pedagogical ladder: **(1) Sleep & root-analysis (6.8):** In deep sleep (*svapiti*), the mind merges into its own source (*svam apīto bhavati*); every creature has *Sat* as root, abode, and resting place (*sanmūlāḥ... sadāyatanāḥ satpratiṣṭhāḥ*). **(2) Unity vs. unawakened return (6.9–6.10):** Like nectars blended into honey (*madhu*) or rivers flowing into the sea (*samudra*), beings merge into *Sat* in sleep/death without self-knowledge, hence return to their roles until awakened. **(3) Life, hidden essence, and pervasion (6.11–6.13):** The *jīva* sustains the tree (6.11); the invisible *aṇiman* sustains the banyan tree (6.12); dissolved salt pervades every sip of water (6.13). **(4) Guru, dying merger, and truth-ordeal (6.14–6.16):** Removing the Gandhāra traveler’s blindfold models *ācāryavān puruṣo veda* ("one who has a teacher knows," 6.14.2); death sequentially resolves speech→mind→breath→heat→Supreme Deity (6.15); the heated axe ordeal (*paraśuṃ taptam*, 6.16) proves truth protects while falsehood burns. **(5) Śaṃkara’s semantic method (Bhāṣya on 6.8.7):** In *Tat Tvam Asi*, *Tat* denotes *Sat* (cause of the cosmos) and *Tvam* denotes Śvetaketu. Because omniscient cosmic creator and sorrowful finite boy have incompatible attributes, Śaṃkara applies **sāmānādhikaraṇya** (co-referential predication, like "this is that Devadatta"): cancelling the limiting adjuncts (*upādhis*) of cosmic creatorhood and *saṃsāritva* (suffering agency) reveals their identical pure essence—non-dual *Sat/Ātman*.',
+          layer4_dialecticalObjections:
+            'The *Pūrvapakṣin* (a Mīmāṃsaka or dualist realist like Nyāya/later Viśiṣṭādvaita) raises two major objections: **(1) Grammatical impossibility:** If *Tat* means infinite omniscient Brahman and *Tvam* means ignorant suffering Śvetaketu, saying "That is Thou" is as absurd as saying "Fire is cold." **(2) Inaction (*karma*) vs. mere praise (*upāsanā*):** Mīmāṃsā contends *Tat Tvam Asi* cannot convey a bare factual identity; it must be either a metaphorical injunction to meditate on oneself *as* *Sat* (*sampad/adhyāsa-upāsanā*) or mere eulogy (*arthavāda*). In his *Chāndogya-bhāṣya* (6.8.7ff.), Śaṃkara replies: **(a)** Co-referentiality (*sāmānādhikaraṇya*) does not equate contradictory *upādhis*—it sublates (*apavāda*) the illusory *saṃsāritva* superimposed on the inner witness (*pratyagātman*), just as "This Devadatta is that Devadatta" discards past/present spatial-temporal qualifiers to identify the single person (a move later Advaita codifies as *bhāga-tyāga-lakṣaṇā* / *jahad-ajahal-lakṣaṇā*). **(b)** *Tat Tvam Asi* cannot be mere meditative make-believe (*upāsanā*), because ninefold solemn repetition culminating in "Śvetaketu knew it" (*tadd hāsya vijajñau*, 6.16.3) removes real grief, whereas imagined equivalence leaves bondage intact.',
+          layer5_expertFrontierAndTrap:
+            'Crucial scholarly precision for DU M.A. exams: **(1)** In the nine illustrations (6.9–6.16), distinguish the epistemic obstacle of 6.9–6.10 (bees/rivers merge into *Sat* *unconsciously* and thus still undergo rebirth) from 6.14 (the blindfolded Gandhāra traveler needs a *human teacher* + scriptural pointer to escape delusion, highlighting *śravaṇa-manana-nididhyāsana* / method of attaining Brahman). **(2)** Note the exact division of *lakṣaṇā*: while later manuals (*Vedāntasāra*) explicitly name *bhāga-tyāga-lakṣaṇā* (*jahad-ajahal-lakṣaṇā*) for *Tat Tvam Asi*, Śaṃkara’s own *Chāndogya-bhāṣya* emphasizes *sāmānādhikaraṇya* and the *negation of saṃsāritva* (*apavāda*), treating *bheda* itself as *vācārambhaṇa*. Exam trap: confusing *Tat Tvam Asi* as an *injunction to perform an act* (which Mīmāṃsā wants) or claiming *Chāndogya* 6.9 (honey) teaches *permanent personal immortality of distinct individual souls* (it teaches absorption without separate self-consciousness until right knowledge liberates).',
+          primarySource: 'Chāndogya Upaniṣad 6.8–6.16; Śaṃkara-bhāṣya (Gupta 2001, Vol. 4; Radhakrishnan 1974, pp. 455–467)',
+          recallAnchor: '9 Dṛṣṭāntas (Sleep, Honey, Rivers, Tree, Nyagrodha, Salt, Gandhāra, Death, Heated Axe) → Sāmānādhikaraṇya strips upādhis → Tat = Tvam.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u1_arg1',
+          title: 'Uddālaka’s Refutation of Asadvāda (Priority of Sat)',
+          proponent: 'Uddālaka Āruṇi (with Śaṃkara-bhāṣya)',
+          sourceWork: 'Chāndogya Upaniṣad 6.2.1–2 & Śaṃkara-bhāṣya',
+          premises: [
+            'P1 (Existent Effects): The empirical cosmos currently exists as a structured realm of *Sat* (*idam sat*).',
+            'P2 (Ex Nihilo Impossibility): Absolute non-being (*asat*) is devoid of all attributes, power, or causal efficacy, so Being cannot originate from Non-being (*katham asataḥ saj jāyeta?*).',
+            'P3 (Exhaustive Disjunction): Prior to manifestation, the cosmos must be grounded either in *Asat* alone or in *Sat* alone.',
+          ],
+          bridgeRule:
+            'By disjunctive elimination (Modus Tollendo Ponens) backed by the causal impossibility of *asat* generating *sat*, *Asadvāda* collapses.',
+          conclusion:
+            'Therefore, in the beginning this universe was *Sat* (Pure Being) alone, One only without a second (*sad eva somyedam agra āsīd ekam evādvitīyam*).',
+          classicObjection:
+            'The *Asatkāryavādin* (Nyāya-Vaiśeṣika) objects that a pot does not exist before the potter’s work (*prāgabhāva*), and even *Taittirīya Upaniṣad* 2.7 says *asad vā idam agra āsīt*; hence effects must arise from prior non-being.',
+          counterReply:
+            'Śaṃkara replies that prior to production, the pot already exists *as clay* (only its differentiated *nāmarūpa* is unmanifest); similarly, Vedic occurrences of *asat* denote unmanifested name-and-form (*avyākṛta-nāmarūpa*), never absolute void (*tuccha-asat*), because absolute non-existence cannot serve as a causal substrate.',
+        },
+        {
+          id: 'u1_arg2',
+          title: 'Śaṃkara’s Vācārambhaṇa Argument Against Real Plurality (Vikāra)',
+          proponent: 'Uddālaka Āruṇi & Ādi Śaṃkara',
+          sourceWork: 'Chāndogya Upaniṣad 6.1.4–6 & Śaṃkara-bhāṣya',
+          premises: [
+            'P1 (Comprehensive Knowledge Claim): By knowing one lump of clay (*ekena mṛtpiṇḍena*), all clay modifications (*vikāras*) become known.',
+            'P2 (Identity-Preserving Condition): One substance cannot make a *wholly distinct substance* known unless the modifications have no independent substantial reality apart from the material cause.',
+            'P3 (Scriptural Formula): All modifications are merely verbal handles/names (*vācārambhaṇaṃ vikāro nāmadheyam*), whereas the underlying cause (clay, and ultimately *Sat*) alone is real (*satyam*).',
+          ],
+          bridgeRule:
+            'If an effect possessed independent reality (*vastvantaratva*), knowing the cause would fail to yield complete knowledge of effects; since knowing the cause *does* yield it, effects are ontologically dependent appearances.',
+          conclusion:
+            'Therefore, finite plural entities (*vikāra* / *nāmarūpa*) possess no independent *svabhāva* apart from *Sat*, establishing non-dualism (*ekam evādvitīyam*) without real mutation (*pariṇāma*) of *Sat*.',
+          classicObjection:
+            'A real *pariṇāmavādin* (or Mīmāṃsaka) objects that pots perform functions (carrying water) that raw clay lumps cannot, proving *vikāras* have real causal efficacy and cannot be "mere words."',
+          counterReply:
+            'Śaṃkara replies that *vācārambhaṇa* does not deny empirical utility (*vyāvahārika* function) of pot-shapes, any more than a dream lion fails to frighten a dreamer; it denies *independent substantial reality* (*pāramārthika sattā*) apart from clay/*Sat*, because "potness" cannot be exhibited independently of clay.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Tad Ekam',
+          transliteration: 'तद् एकम्',
+          tradition: 'Ṛgveda (Nāsadīya-sūkta)',
+          literalMeaning: 'That One (neuter singular)',
+          technicalMeaning:
+            'The pre-cosmic, non-dual, genderless ultimate principle in *Nāsadīya-sūkta* (10.129.2–3) that breathes without air (*ānīd avātam*) prior to *sat*, *asat*, and even the gods (*devāḥ*).',
+          contrastTerm: 'Devāḥ (posterior gods) / Viśṛṣṭi (differentiated creation)',
+          sourceAnchor: 'Ṛgveda 10.129.2–3; Panikkar (1977, pp. 54–59)',
+        },
+        {
+          term: 'Svadhā',
+          transliteration: 'स्वधा',
+          tradition: 'Vedic Cosmology',
+          literalMeaning: 'Self-positing / intrinsic power or law',
+          technicalMeaning:
+            'The autonomous, self-inherent sustaining potency by which *Tad Ekam* breathes prior to any external air or cause (10.129.2), and the immanent power below contrasted with *prayati* (energy/offering) above (10.129.5).',
+          contrastTerm: 'Prayati (energy above) / Paratantra (other-dependence)',
+          sourceAnchor: 'Ṛgveda 10.129.2, 10.129.5; Bręgiel-Pant (2021)',
+        },
+        {
+          term: 'Sad-vidyā',
+          transliteration: 'सद्विद्या',
+          tradition: 'Upaniṣadic / Advaita Vedānta',
+          literalMeaning: 'Lore or knowledge of Being (Sat)',
+          technicalMeaning:
+            'Uddālaka Āruṇi’s meditation-and-knowledge teaching in *Chāndogya Upaniṣad* Ch. 6 demonstrating that Pure Being (*Sat*), one without a second, is the sole material and efficient source of all things (*sanmūlāḥ*).',
+          contrastTerm: 'Asadvāda (origination from non-being)',
+          sourceAnchor: 'Chāndogya Upaniṣad 6.2.1–2; Śaṃkara-bhāṣya',
+        },
+        {
+          term: 'Vācārambhaṇa',
+          transliteration: 'वाचारम्भण',
+          tradition: 'Chāndogya / Advaita Vedānta',
+          literalMeaning: 'Originating in speech / a verbal handle',
+          technicalMeaning:
+            'Key ontological formula (Chāndogya 6.1.4) asserting that modifications (*vikāra*) like pots or ornaments are mere nominal distinctions grounded in speech (*nāmadheya*), lacking substantial reality independent of their cause (*Sat*).',
+          contrastTerm: 'Satyam (the enduring substantial substrate)',
+          sourceAnchor: 'Chāndogya Upaniṣad 6.1.4–6; Śaṃkara-bhāṣya',
+        },
+        {
+          term: 'Trivṛtkaraṇa',
+          transliteration: 'त्रिवृत्करण',
+          tradition: 'Chāndogya Upaniṣad',
+          literalMeaning: 'Making threefold / tripartition',
+          technicalMeaning:
+            'Cosmological process (Chāndogya 6.3–6.5) wherein *Sat* enters *tejas* (fire), *āpaḥ* (water), and *annam* (food/earth) as *jīva* and mixes all three in every empirical entity, leaving only the three root forms (*rūpas*) as distinct from sheer verbal objects.',
+          contrastTerm: 'Pañcīkaraṇa (later five-element mixing in post-Śaṃkara Advaita)',
+          sourceAnchor: 'Chāndogya Upaniṣad 6.3.3–6.4.7',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 2: PHILOSOPHY OF JAINISM
+    // =========================================================================
+    {
+      unitNumber: 2,
+      unitTitle: 'Philosophy of Jainism',
+      whatThisUnitCovers:
+        'This unit explores Jaina non-absolutist realism (*Anekāntavāda*) as systematized in Malliṣeṇa’s *Syādvādamañjarī* (Chapters 21–30; A. B. Dhruva ed. & F. W. Thomas trans., pp. 129–165), the commentary on Hemacandra’s *Anyayogavyavacchedadvātriṃśikā*. It covers Jaina ontology of reality (*utpāda-vyaya-dhrauvya* across *dravya* and *paryāya*), the sevenfold conditional predication (*Syādvāda / Saptabhaṅgī*) with Malliṣeṇa’s defense against contradiction (*virodha*), *Nayavāda* vs. *Pramāṇa* (exposing rival *darśanas* as *ekāntavāda* / *nayābhāsa*), and the Jaina doctrine of the soul (*Jīva*) as *upayoga*, *pariṇāmi-nitya*, and coextensive with its body (*svadehaparimāṇa*).',
+      concepts: [
+        {
+          id: 'u2_c1',
+          name: 'Anekāntavāda: Reality as Utpāda–Vyaya–Dhrauvya (Dravya and Paryāya)',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            '*Anekāntavāda* ("doctrine of non-one-sidedness / many-facetedness") is the Jaina ontological thesis that every real thing (*sat* / *vastu*) simultaneously possesses infinite attributes (*anantadharmātmaka*) uniting persistence (*dhrauvya*), origination (*utpāda*), and cessation (*vyaya*). Reality is neither frozen permanence alone (like Advaita’s *Sat*) nor pure perishing flux alone (like Buddhist *kṣaṇikatva*), but an enduring substance (*dravya*) constantly expressing itself through changing modes (*paryāya*).',
+          layer2_whyItMattersAndAnalogy:
+            'Consider a gold ring melted down and recast into a necklace. Is the gold permanent or impermanent? From the standpoint of the gold substance (*dravya*), it persists untouched (*dhrauvya*); from the standpoint of the ring-form, something ceased (*vyaya*); and from the standpoint of the necklace-form, something new originated (*utpāda*). Any philosophy that calls reality *only* permanent cannot explain why anything ever changes or acts; any philosophy that calls reality *only* momentary flux cannot explain recognition, memory, or moral karma. *Anekāntavāda* prevents both extremes by showing permanence and change are complementary faces of every concrete entity.',
+          layer3_deepMechanism:
+            'In *Syādvādamañjarī* (Ch. 21–30; citing Umāsvāti’s *Tattvārthasūtra* *utpāda-vyaya-dhrauvya-yuktaṃ sat*), Malliṣeṇa builds Jaina realism on three interlocking structures: **(1) Substance–Mode integration (*Dravya–Guṇa–Paryāya*):** A substance (*dravya*) is the substrate possessing qualities (*guṇas*, co-present attributes like consciousness in *jīva*) and sequential modifications (*paryāyas*, changing states like joy/pain or pot/sherd). Neither *dravya* without *paryāya* nor *paryāya* without *dravya* can exist independently (*ayutasiddha*-like inseparability in reality). **(2) Co-presence of opposites in distinct respects:** A single entity embodies existence (*astitva*) and non-existence (*nāstitva*), identity (*abheda*) and difference (*bheda*), universality (*sāmānya*) and particularity (*viśeṣa*). **(3) Fourfold specification (*Catuṣṭaya*):** Every concrete thing *is* with reference to its own substance (*svadravya*), own place (*svakṣetra*), own time (*svakāla*), and own intrinsic nature (*svabhāva* = *svacatuṣṭaya*), while it *is not* with reference to another thing’s substance (*paradravya*), place (*parakṣetra*), time (*parakāla*), and nature (*parabhāva* = *paracatuṣṭaya*).',
+          layer4_dialecticalObjections:
+            'Both essentialist monists (Advaita Vedānta) and flux theorists (Buddhism) attack *Anekāntavāda* as internally inconsistent: how can one and the same thing be both permanent (*nitya*) and impermanent (*anitya*), or existent and non-existent, without violating the Law of Non-Contradiction? Malliṣeṇa responds (*Syādvādamañjarī*, Ch. 21–30; Thomas pp. 129–165) by turning the charge back on his opponents: **pure one-sidedness (*ekāntavāda*) makes experience impossible.** If reality were purely unchanging *Sat* (Advaita), no bondage, liberation, speech, or teaching could ever occur; if reality were purely momentary *kṣaṇas* without abiding substrate (Buddhism), neither causal continuity nor karmic retribution could belong to any agent. Contradiction arises *only* if *nitya* and *anitya* are predicated in the exact same respect (*ekasmin aṃśe*), whereas Jainism predicates persistence of *dravya* and origination/cessation of *paryāya*.',
+          layer5_expertFrontierAndTrap:
+            'Avoid three common exam misconceptions: **(1)** *Anekāntavāda* is **NOT** philosophical relativism saying "truth is whatever you feel"; it is a **hard metaphysical realism** claiming that external objects *genuinely possess* manifold real properties (*vastudharma*), which partial statements imperfectly track. **(2)** Distinguish *Anekāntavāda* (the ontological theory of the manifold nature of *reality*) from *Syādvāda* (the linguistic/logical method of sevenfold conditional *predication*) and *Nayavāda* (the epistemological doctrine of partial *standpoints*). **(3)** Also remember why Jainism rejects pure *svalakṣaṇa* atomism AND pure *advaita*: both collapse *sāmānya-viśeṣa-ātmaka* reality into one extreme.',
+          primarySource: 'Syādvādamañjarī of Malliṣeṇa, Ch. 21–30 (Dhruva 1933; Thomas 1960, pp. 129–165)',
+          recallAnchor: 'Sat = utpāda + vyaya + dhrauvya | Gold ring→necklace | Svacatuṣṭaya (is) vs. Paracatuṣṭaya (is not) | Not relativism, pluralistic realism.',
+        },
+        {
+          id: 'u2_c2',
+          name: 'Syādvāda and Saptabhaṅgī: Sevenfold Conditional Predication (Kathaṃcit)',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            '*Syādvāda* ("doctrine of conditional predication") is the Jaina logical-linguistic method of qualifying every factual judgment with the particle *syāt* ("in a certain respect / somehow / *kathaṃcit*," translated by F. W. Thomas as *quodammodo*). Its systematic formulation is **Saptabhaṅgī**—a complete matrix of seven logically non-redundant ways to predicate existence, non-existence, and inexpressibility of any *anekānta* object.',
+          layer2_whyItMattersAndAnalogy:
+            'Suppose someone asks flatly, "Does a clay pot exist?" If you shout "Yes, unconditionally!" you imply the pot exists even as cloth or water everywhere and always—which is false. If you shout "No, unconditionally!" you deny the pot right in front of you—which is also false. Ordinary language forces blunt binary answers onto nuanced reality. Qualifying claims with *syāt* functions like adding precise coordinates ("In respect of clay, here, now, as a pot: yes; in respect of gold or elsewhere: no"), transforming clumsy dogmas into exact truth.',
+          layer3_deepMechanism:
+            'In *Syādvādamañjarī* (Ch. 21–30), Malliṣeṇa derives the **seven bhaṅgas** from three primary predicates—**asti** (is), **nāsti** (is not), and **avaktavya** (inexpressible)—taken singly and in combination ($2^3 - 1 = 7$): **(1) Syād asti:** In some respect (*svacatuṣṭaya*), the entity *is*. **(2) Syān nāsti:** In some respect (*paracatuṣṭaya*), it *is not*. **(3) Syād asti ca nāsti ca:** In some respect, it *is* and *is not* **successively (*kramārpaṇa*)**—affirming its own-nature first and negating other-nature next. **(4) Syād avaktavyaḥ:** In some respect, it is **inexpressible**—arising when one attempts to affirm existence and non-existence **simultaneously (*sahārpaṇa*)** in a single verbal utterance, because speech is linear and lacks a single word expressing both at once. **(5) Syād asti cāvaktavyaḥ:** In some respect, it *is* (own-nature) and is *inexpressible* (when own-nature and other-nature are jointly intended simultaneously). **(6) Syān nāsti cāvaktavyaḥ:** In some respect, it *is not* and is *inexpressible*. **(7) Syād asti ca nāsti cāvaktavyaḥ:** In some respect, it *is* and *is not* (successively) and is *inexpressible* (simultaneously).',
+          layer4_dialecticalObjections:
+            'Nyāya, Advaita, and Buddhist logicians press classical defects (*doṣas*) against *Saptabhaṅgī* (extensively answered by Malliṣeṇa in *Syādvādamañjarī*): **(a) Contradiction (*virodha*):** Affirming both *asti* and *nāsti* violates non-contradiction. *Reply:* Contradiction holds only if both are affirmed unconditionally in the *same* respect (*abhinna-rūpeṇa*); here *asti* rests on *svacatuṣṭaya* and *nāsti* on *paracatuṣṭaya*. **(b) Doubt/Indeterminacy (*saṃśaya*):** *Syāt* means "perhaps," destroying certainty. *Reply:* In Jaina grammar, *syāt* is an indeclinable (*nipāta/avyaya*) meaning *kathaṃcit* ("in a specific respect"), NOT the optative verb "might be"; each *bhaṅga* expresses **definite, certain truth** under its stated condition! **(c) Redundancy of Bhaṅga 4 (*avaktavya*) vs. Bhaṅga 3:** If *asti ca nāsti ca* already covers both, why add *avaktavya*? *Reply:* Bhaṅga 3 uses *kramārpaṇa* (successive focus), whereas Bhaṅga 4 reflects *sahārpaṇa* (simultaneous intention) where language fails (*avaktavya*), proving that reality exceeds single-stroke linguistic tags without becoming totally ineffable (*sarvathā avaktavya* would contradict *Saptabhaṅgī* itself!).',
+          layer5_expertFrontierAndTrap:
+            'Two lethal exam traps in *Saptabhaṅgī*: **(1)** Never translate *syāt* in Jaina philosophy as "maybe / perhaps / possibly" (*saṃśaya*)—this is the single worst misreading refuted explicitly by Malliṣeṇa; it means *anekāntadyotaka kathaṃcit* ("in a certain respect / conditionally"). **(2)** Never confuse **Bhaṅga 3** (*syād asti ca nāsti ca*) with **Bhaṅga 4** (*syād avaktavyaḥ*): both involve existence and non-existence, yet Bhaṅga 3 rests on **kramārpaṇa** (sequential presentation) while Bhaṅga 4 rests on **sahārpaṇa** (simultaneous presentation), and *avaktavya* does NOT mean "mystically unknowable"—it means *not expressible by a single simultaneous verbal predicate*, though fully knowable by *pramāṇa*!',
+          primarySource: 'Syādvādamañjarī of Malliṣeṇa, Ch. 21–30 (Thomas 1960, pp. 129–165)',
+          recallAnchor: 'Syāt = kathaṃcit (NOT "maybe") | 3 primitives (asti, nāsti, avaktavya) → 7 bhaṅgas | Bhaṅga 3 = kramārpaṇa, Bhaṅga 4 = sahārpaṇa.',
+        },
+        {
+          id: 'u2_c3',
+          name: 'Nayavāda vs. Pramāṇa and the Critique of Ekāntavāda (Nayābhāsa)',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            '*Nayavāda* is the Jaina epistemology of partial standpoints (*nayas*). Whereas **pramāṇa** (valid comprehensive cognition) grasps the whole multifaceted reality (*sakalādeśa*), a **naya** grasps one genuine aspect of that reality without denying its other aspects (*vikalādeśa*). When a partial standpoint falsely claims to be the *whole* truth and denies all rival facets, it degenerates into a pseudo-standpoint (**nayābhāsa** or *ekāntavāda*).',
+          layer2_whyItMattersAndAnalogy:
+            'Remember the classic parable of the blindfolded people touching an elephant: one feels the leg and insists "It is a pillar," another feels the ear and shouts "It is a winnowing fan." Their mistake is NOT that they lied about the leg or the ear—those observations were real! Their error was adding the silent word **"only"** ("It is *only* a pillar"). *Nayavāda* provides a diagnostic map showing how rival Indian schools (*Advaita*, *Nyāya*, *Buddhism*) each grasped a genuine thread of reality yet turned it into *ekānta* (*nayābhāsa*) by excluding the rest.',
+          layer3_deepMechanism:
+            'Malliṣeṇa structures *Nayavāda* in *Syādvādamañjarī* (Ch. 21–30) along two foundational axes and seven canonical *nayas*: **(1) Master Binary:** *Dravyārthika-naya* (substantival standpoint emphasizing permanence, unity, and universality) vs. *Paryāyārthika-naya* (modal standpoint emphasizing change, plurality, and particularity). **(2) Seven Nayas (descending from broadest to narrowest):** *(i) Naigama* (non-distinguished/teleological, considering general and particular loosely, e.g., carrying water by saying "I am cooking rice"); *(ii) Saṃgraha* (synthetic/collective, grouping things under universal Being); *(iii) Vyavahāra* (empirical/practical, subdividing genera into concrete usable species); *(iv) Ṛjusūtra* (straight-line, narrowing focus to the strictly present moment); *(v) Śabda* (verbal, tying tense/gender differences to slight semantic shifts); *(vi) Samabhirūḍha* (etymological, distinguishing synonyms by root derivation); *(vii) Evaṃbhūta* (strictly actualized, applying a word like *pācaka* "cook" only while the person is actively cooking). **(3) Criterion of validity:** Each *naya* is valid (*sunaya*) ONLY when harmonized with *Syādvāda*; each turns into *nayābhāsa* (*durnaya*) when absolutized (e.g., *Saṃgraha-nayābhāsa* yields Advaita pure-Being monism; *Ṛjusūtra-nayābhāsa* yields Buddhist *kṣaṇabhanga*).',
+          layer4_dialecticalObjections:
+            'A rival essentialist (or Mādhyamika) challenges *Nayavāda*: if every *naya* is merely partial, is the assertion "*Nayas* are partial" itself just another partial *naya* (making Jaina philosophy self-undermining), or is it an absolute *ekānta*? Malliṣeṇa’s solution is subtle (*Syādvādamañjarī*): **Anekāntavāda itself is multi-faceted (*anekāntātmaka*)!** Just as *pramāṇa* integrates all *nayas* (*sakalādeśa*) while *syādvāda* expresses them conditionally, *Anekāntavāda* is grasped via *pramāṇa* (which is *anekānta* when applied to reality in its completeness) and *ekāntas* are themselves valid *in their proper partial domain* (*kathaṃcit ekānta* = *naya*) while wrong only when claiming *sarvathā* exclusivity!',
+          layer5_expertFrontierAndTrap:
+            'Expert-level precision: **(1)** Distinguish *Artha-nayas* (the first four—*naigama, saṃgraha, vyavahāra, ṛjusūtra*—dealing with objects/things) from *Śabda-nayas* (the last three—*śabda, samabhirūḍha, evaṃbhūta*—dealing with words/usage). **(2)** Note the classic school mappings in Jaina doxography: Nyāya-Vaiśeṣika slips into *Naigama-nayābhāsa* (absolutizing separate universals/particulars), Advaita Vedānta into *Saṃgraha-nayābhāsa* (absolutizing bare *Sat*), Cārvāka into *Vyavahāra-nayābhāsa*, and Sautrāntika/Buddhist momentariness into *Ṛjusūtra-nayābhāsa*. **(3)** Exam trap: treating *naya* and *pramāṇa* as identical or claiming *nayābhāsa* means the *naya* has zero truth—actually it is a *genuine partial truth inflated into an exclusive dogma*.',
+          primarySource: 'Syādvādamañjarī of Malliṣeṇa, Ch. 21–30 (Dhruva 1933; Thomas 1960, pp. 129–165)',
+          recallAnchor: 'Pramāṇa = sakalādeśa (whole) | Naya = vikalādeśa (part) | 4 Artha-nayas + 3 Śabda-nayas | Adding "ONLY" turns sunaya into nayābhāsa.',
+        },
+        {
+          id: 'u2_c4',
+          name: 'The Jaina Theory of Jīva: Upayoga, Pariṇāmi-Nitya, and Svadehaparimāṇa',
+          tier: 'Expert',
+          layer1_whatIsIt:
+            'In Jaina metaphysics, reality divides fundamentally into **Jīva** (conscious living souls) and **Ajīva** (non-conscious substances: *pudgala* matter, *dharma* medium of motion, *adharma* medium of rest, *ākāśa* space, and *kāla* time). *Jīva* is a real, plural, eternal-yet-modifiable (*pariṇāmi-nitya*) substance whose defining mark is **upayoga** (active conscious attention: knowledge *jñāna* and perception/intuition *darśana*), which acts as genuine agent (*kartā*) and experiencer (*bhoktā*) and expands or contracts to fit the body it occupies (*svadehaparimāṇa*).',
+          layer2_whyItMattersAndAnalogy:
+            'Look at the classic dilemma among Indian theories of self: Nyāya-Vaiśeṣika makes *ātman* all-pervading (*vibhu*) and intrinsically unconscious (consciousness happens only when *manas* touches it); Sāṃkhya makes *puruṣa* a passive witness who never really acts; Advaita makes *Ātman* one unchanging ocean; Buddhism dissolves the self into fleeting moments. Jainism asks: *If the soul is everywhere, how does it experience pain specifically in this body? If it never changes, how can it be bound by karma and later become liberated?* Think of a **lamp inside a small room versus a palace**: its light effortlessly fills whichever space encloses it without splitting or losing its essence (*pradīpa-vat*). That is how Jaina *jīva* adapts to any body while remaining an enduring conscious substance.',
+          layer3_deepMechanism:
+            'Malliṣeṇa’s account of *Jīva* (*Syādvādamañjarī*, Ch. 21–30) rests on four interlocking claims: **(1) Essential consciousness (*Upayoga-lakṣaṇa*):** Consciousness (*cetanā* / *upayoga*) is not an accidental quality acquired upon body-contact (contra Nyāya-Vaiśeṣika and Cārvāka); even a bound soul retains obscured *upayoga*, while liberation (*mokṣa*) frees infinite knowledge (*ananta-jñāna*), infinite perception (*ananta-darśana*), infinite bliss (*ananta-sukha*), and infinite energy (*ananta-vīrya*). **(2) Moral agency (*Kartṛtva–Bhoktṛtva*):** *Jīva* really performs intentions/acts, attracts subtle material *pudgala* particles (*āsrava* → *bandha*), halts influx (*saṃvara*), sheds karma (*nirjarā*), and attains *mokṣa*. **(3) Dynamic permanence (*Pariṇāmi-nitya*):** By *Anekāntavāda*, *Jīva* is permanent as *dravya* yet genuinely undergoes changing *paryāyas* (e.g., ignorance → omniscience, embodiment → liberation). **(4) Bodily coextension (*Svadehaparimāṇa*):** Having non-physical spatial points (*asaṃkhyeya-pradeśas*), the soul expands or contracts (*saṃkoca-vikāsa*) to pervade the body from an ant to an elephant, just as cloth stretches/folds or lamplight fills small/large chambers.',
+          layer4_dialecticalObjections:
+            'Rival schools—especially Advaita Vedānta, Nyāya, and Śaṃkara in *Brahmasūtra-bhāṣya* (also echoed in *Syādvādamañjarī* debates)—launch a sharp attack on **svadehaparimāṇa** (body-sized soul): **Anything having parts (*sāvayava*) and changing size (*vikārin*) must be composite and therefore impermanent/perishable (*anitya*) like a jar!** How can an ant-soul expand into an elephant-soul without gaining or losing substantial parts? Malliṣeṇa replies using *Anekāntavāda* and *pariṇāmi-nityatva*: **(a)** Expansion and contraction of *pradeśas* are **modal (*paryāya*) changes**, NOT addition or destruction of the soul’s *dravya* (just as a lump of wet clay flattens into a broad plate or rolls into a tight ball without altering its quantity of clay, or lamplight fills a small box or huge hall). **(b)** Rejecting Nyāya’s all-pervading (*vibhu*) soul, Malliṣeṇa notes that if every soul were infinite and everywhere, every soul would be entangled in every body and every object simultaneously, making individual bondage and localized sensation absurd.',
+          layer5_expertFrontierAndTrap:
+            'Crucial distinction in Jaina ontology of *Jīva*: **(1)** In the **final liberated state (*siddha*)**, the soul ceases physical *saṃsāra* and stays permanently in the size of its *last body* (or slightly contracted ~two-thirds, per Jaina *āgama*, without further change of *pudgala* body). **(2)** Unlike Cārvāka (*dehātmavāda*, where consciousness is a perishable byproduct of four physical elements), Jainism holds *jīva* is an **immaterial (*amūrta*) substance distinct from matter (*pudgala*)** even though it is coextensive with the body! Exam trap: confusing *svadehaparimāṇa* (Jaina immaterial soul coextensive with the body) with Cārvāka *bhūtacaitanyavāda* (identifying soul *with* the physical body), or calling Jaina *jīva* unchangingly static (*kūṭastha-nitya*) like Sāṃkhya *puruṣa* (it is *pariṇāmi-nitya*).',
+          primarySource: 'Syādvādamañjarī of Malliṣeṇa, Ch. 21–30 (Dhruva 1933; Thomas 1960, pp. 129–165)',
+          recallAnchor: 'Jīva = upayoga + kartā/bhoktā + pariṇāmi-nitya + svadehaparimāṇa (lamp analogy) ≠ Cārvāka materialism, ≠ Nyāya vibhu, ≠ Advaita static.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u2_arg1',
+          title: 'Malliṣeṇa’s Defense of Syādvāda Against the Charge of Contradiction (Virodha-Nirāsa)',
+          proponent: 'Malliṣeṇa Sūri',
+          sourceWork: 'Syādvādamañjarī, Ch. 21–30 (Thomas 1960, pp. 129–165)',
+          premises: [
+            'P1 (Rule of Contradiction): Logical contradiction (*virodha*) occurs only when affirmation (*asti*) and negation (*nāsti*) are asserted of the *same entity, at the same time, in the exact same respect* (*ekasmin aṃśe*).',
+            'P2 (Respect-Differentiation via Catuṣṭaya): In *Saptabhaṅgī*, *syād asti* predicates existence strictly in respect of an entity’s own substance, place, time, and nature (*svacatuṣṭaya*), while *syān nāsti* predicates non-existence strictly in respect of alien substance, place, time, and nature (*paracatuṣṭaya*).',
+            'P3 (Simultaneous vs. Successive Modes): Where both respects are asserted successively (*kramārpaṇa*), we get Bhaṅga 3; where both are intended simultaneously (*sahārpaṇa*), language hits its linear limit, yielding Bhaṅga 4 (*avaktavya*) rather than contradiction.',
+          ],
+          bridgeRule:
+            'Because *svacatuṣṭaya* and *paracatuṣṭaya* represent distinct logical respects (*prakāra-bheda*), the conditions required for genuine *virodha* are never met.',
+          conclusion:
+            'Therefore, *Syādvāda* and *Saptabhaṅgī* are completely free of self-contradiction (*avirodha*) and doubt (*asaṃśaya*), accurately mirroring an *anekānta* world.',
+          classicObjection:
+            'A Vedāntin or Naiyāyika objects that if *syād asti* and *syān nāsti* refer to different respects, they don’t say opposite things about the same subject at all; and if *syāt* means "perhaps," then Jaina philosophy reduces to universal doubt (*saṃśaya*).',
+          counterReply:
+            'Malliṣeṇa replies that *syāt* means *kathaṃcit* ("in a certain respect"), never "perhaps" (*saṃśaya*): a pot is *certainly* existent as clay-pot and *certainly* non-existent as cloth. Both predicates truly qualify the *one concrete entity* (not two disconnected worlds), because a concrete thing’s determinate identity *requires* both its own being and its exclusion of others.',
+        },
+        {
+          id: 'u2_arg2',
+          title: 'Jaina Argument for Pariṇāmi-Nitya Jīva and Svadehaparimāṇa',
+          proponent: 'Malliṣeṇa Sūri',
+          sourceWork: 'Syādvādamañjarī, Ch. 21–30 (Thomas 1960, pp. 129–165)',
+          premises: [
+            'P1 (Conditions of Moral & Cognitive Life): Memory, karmic agency (*kartṛtva*), and experiential bondage/liberation require both an enduring subject (*dravya*) and genuine change of states (*paryāya*).',
+            'P2 (Refutation of Extremes): An unchanging static soul (*kūṭastha-nitya* like Advaita/Sāṃkhya) cannot really become bound or freed, while a momentary stream (*kṣaṇika* like Buddhism) destroys identical moral responsibility; similarly, an all-pervading (*vibhu*) unconscious soul (Nyāya) cannot explain localized bodily experience.',
+            'P3 (Modal Elasticity): Spatial contraction and expansion (*saṃkoca-vikāsa*) of the soul’s immaterial *pradeśas* represent changing modes (*paryāyas*) of an unchanging quantity of soul-substance (*dravya*), like lamplight filling different rooms.',
+          ],
+          bridgeRule:
+            'Only a substance that is enduring in essence yet modifiable in states (*pariṇāmi-nitya*) and coextensive with its lived organism (*svadehaparimāṇa*) satisfies both epistemic experience and ethical accountability.',
+          conclusion:
+            'Therefore, the *Jīva* is an inherently conscious (*upayoga*), plural, *pariṇāmi-nitya*, and body-coextensive substance distinct from *Ajīva*.',
+          classicObjection:
+            'Advaita and Nyāya object that whatever increases or decreases in size (*sāvayava* and *vikārin*) must be composite and perishable (*anitya*), destroying immortality.',
+          counterReply:
+            'Jainism distinguishes *substantial division/destruction* from *modal rearrangement of pradeśas*: just as folded cloth covers a small area and unfolded cloth covers a wide table without losing a single thread of cloth, *jīva* adapts its *pradeśas* to different bodies without dividing or destroying its *dravya*.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Anekāntavāda',
+          transliteration: 'अनेकान्तवाद',
+          tradition: 'Jainism',
+          literalMeaning: 'Doctrine of non-one-sidedness / many-facetedness',
+          technicalMeaning:
+            'The Jaina ontological doctrine that every real entity (*vastu*) possesses infinite facets (*anantadharmātmaka*), integrating persisting substance (*dravya*) with origination and cessation (*utpāda-vyaya-dhrauvya*).',
+          contrastTerm: 'Ekāntavāda (one-sided absolutism)',
+          sourceAnchor: 'Syādvādamañjarī, Ch. 21–30 (Thomas 1960, pp. 129–165)',
+        },
+        {
+          term: 'Syādvāda',
+          transliteration: 'स्याद्वाद',
+          tradition: 'Jainism',
+          literalMeaning: 'Doctrine of "in a certain respect" (quodammodo)',
+          technicalMeaning:
+            'The Jaina method of conditional predication qualifying every statement with *syāt* (*kathaṃcit*, "under a specific respect/condition"), avoiding false universalization without lapsing into skepticism.',
+          contrastTerm: 'Sarvathā-vāda (unconditional predication) / Saṃśayavāda (skepticism)',
+          sourceAnchor: 'Syādvādamañjarī, Ch. 21–30',
+        },
+        {
+          term: 'Saptabhaṅgī',
+          transliteration: 'सप्तभङ्गी',
+          tradition: 'Jainism',
+          literalMeaning: 'Sevenfold division / predication',
+          technicalMeaning:
+            'The exhaustive logical matrix of seven valid conditional statements combining *asti*, *nāsti*, and *avaktavya* via successive (*kramārpaṇa*) and simultaneous (*sahārpaṇa*) perspectives.',
+          contrastTerm: 'Catuṣkoṭi (Madhyamaka fourfold negation)',
+          sourceAnchor: 'Syādvādamañjarī, Ch. 21–30',
+        },
+        {
+          term: 'Nayavāda',
+          transliteration: 'नयवाद',
+          tradition: 'Jainism',
+          literalMeaning: 'Doctrine of partial standpoints',
+          technicalMeaning:
+            'The epistemic analysis of truth-claims into valid partial perspectives (*nayas*—broadly *dravyārthika* and *paryāyārthika*, seven in total) which become fallacious (*nayābhāsa*) only when claiming exclusive validity.',
+          contrastTerm: 'Pramāṇa (integral comprehension, sakalādeśa) / Nayābhāsa',
+          sourceAnchor: 'Syādvādamañjarī, Ch. 21–30',
+        },
+        {
+          term: 'Jīva (Upayoga)',
+          transliteration: 'जीव (उपयोग)',
+          tradition: 'Jainism',
+          literalMeaning: 'Living conscious self (cognitive attentiveness)',
+          technicalMeaning:
+            'One of the two ultimate categories alongside *Ajīva*; a plural, *pariṇāmi-nitya*, body-coextensive (*svadehaparimāṇa*) immaterial substance whose intrinsic nature is *upayoga* (*jñāna* and *darśana*).',
+          contrastTerm: 'Ajīva (pudgala, dharma, adharma, ākāśa, kāla)',
+          sourceAnchor: 'Syādvādamañjarī, Ch. 21–30',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 3: BUDDHIST PHILOSOPHY
+    // =========================================================================
+    {
+      unitNumber: 3,
+      unitTitle: 'Buddhist Philosophy',
+      whatThisUnitCovers:
+        'This unit presents the anti-essentialist (*niḥsvabhāvavādin*) pinnacle of *Tattva Mīmāṃsā* through Nāgārjuna’s *Mūlamadhyamakakārikā* (*Madhyamakaśāstra*) Chapter 1 (*Pratyaya-parīkṣā*) and Candrakīrti’s monumental commentary *Prasannapadā* (P. L. Vaidya ed., 1960; Mervyn Sprung trans., *Lucid Exposition of the Middle Way*, pp. 32–75). Topics include *pratītyasamutpāda* characterized by the Eight Negations (*aṣṭa-niṣedha*), the *catuṣkoṭi* dismantling intrinsic causation (MMK 1.1), the critique of the four Ābhidharmika *pratyayas* (*hetu, ālambana, samanantara, adhipati*, MMK 1.2–1.14), the Two Truths (*saṃvṛti* and *paramārtha*), and Candrakīrti’s methodological defense of *prasaṅga* against Bhāviveka’s *svatantra* logic.',
+      concepts: [
+        {
+          id: 'u3_c1',
+          name: 'Pratītyasamutpāda and the Eight Negations (Aṣṭa-niṣedha): Emptiness as Niḥsvabhāvavāda',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In Madhyamaka philosophy, **pratītyasamutpāda** (dependent origination) does NOT mean a chain of essence-bearing entities pushing each other like billiard balls; it means that *whatever arises in dependence on conditions lacks intrinsic, independent self-nature (niḥsvabhāva / śūnya)*. At the opening of the *Mūlamadhyamakakārikā* (*Prasannapadā* Ch. 1), Nāgārjuna salutes the Buddha for teaching dependent origination as the pacification of conceptual proliferation (*prapañcopaśama*) marked by **Eight Negations (*aṣṭa-niṣedha*)**: no cessation (*anirodha*), no arising (*anutpāda*), no annihilation (*anuccheda*), no permanence (*aśāśvata*), no unity (*anekārtha*), no plurality (*anānārtha*), no coming (*anāgama*), and no going (*anirgama*).',
+          layer2_whyItMattersAndAnalogy:
+            'Suppose you ask whether the "echo" inside a canyon has its own hidden substance independent of your shout, the canyon walls, and the air. If you stripped away the shout, air, and rock, no standalone "echo-thing" remains—yet you genuinely hear an echo! People think "empty" (*śūnya*) means "dead nothingness" (like an empty cup with zero water). Nāgārjuna uses "empty" in the exact opposite sense: **empty of standalone essence (*svabhāva*)**, which is the *only reason* anything can change, speak, or respond conditionally! If things were solid, self-caused essences (*svabhāva*), nothing could ever move or grow.',
+          layer3_deepMechanism:
+            'In the opening pages of *Prasannapadā* Ch. 1 (Sprung pp. 32–44), Candrakīrti unpacks why the Eight Negations follow strictly from *pratītyasamutpāda* as the **Middle Way (*madhyamā pratipad*)**: **(1) Refuting eternalism (*śāśvatavāda*) and annihilationism (*ucchedavāda*):** If a thing possessed *svabhāva* (defined later in MMK 15.2 and explicitly used here as uncreated, independent self-existence: *akṛtrimaḥ nirapekṣaḥ*), it could never arise (*anutpāda*) or cease (*anirodha*); conversely, because dependent things arise only conventionally, they are neither eternal (*aśāśvata*) nor destroyed from an eternal essence (*anuccheda*). **(2) Refuting monism and pluralism:** Neither pure singular identity (*anekārtha*—contra Upaniṣadic/Advaita monism) nor sheer discrete multiplicity (*anānārtha*—contra Ābhidharmika/Vaiśeṣika atomism) survives mutual dependence. **(3) Refuting movement of essences:** Nothing comes from elsewhere (*anāgama*) or departs intact (*anirgama*). **(4) Purpose (*prayojana*):** Realizing *niḥsvabhāvatā* stills *prapañca* (conceptual reification and linguistic clinging), yielding peace (*śivam*).',
+          layer4_dialecticalObjections:
+            'Essentialist opponents (*svabhāvavādins*—both Hindu realists like Nyāya and Buddhist Ābhidharmikas) protest: **"If everything is empty of *svabhāva*, you destroy the Four Noble Truths, karma, bondage, and everyday causality—Madhyamaka is just disguised nihilism (*nāstikatva / ucchedavāda*)!"** Nāgārjuna and Candrakīrti reverse the charge completely (*Prasannapadā* Ch. 1; cf. MMK 24): **It is *svabhāva* that destroys causality!** If things had fixed, independent, uncreated *svabhāva*, they could neither arise from conditions nor cease, freezing the cosmos into permanent paralysis. Precisely because phenomena lack *svabhāva* (*śūnya*), dependent origination (*pratītyasamutpāda*) works cleanly at the conventional level (*saṃvṛti*).',
+          layer5_expertFrontierAndTrap:
+            'Three razor-sharp distinctions for DSC 1 exams: **(1)** Distinguish **earlier Buddhist dependent origination (*pratītyasamutpāda*)** (Ābhidharmikas accepted *dharmas* as *dravyasat* possessing *svalakṣaṇa/svabhāva*, while conditioning their *compounds*) from **Nāgārjuna’s radicalization** (even the ultimate elementary *dharmas* are *niḥsvabhāva*—*dharma-nairātmya* alongside *pudgala-nairātmya*!). **(2)** Never mistake *anutpāda* ("non-origination") in the Eight Negations for "nothing ever appears conventionally"—it means **no origination of things endowed with intrinsic essence (*svabhāvataḥ anutpāda*)**. **(3)** Never treat *śūnyatā* as an alternative cosmic Absolute standing behind appearances like Brahman; Candrakīrti warns that reifying emptiness into a substantial entity is an incurable disease.',
+          primarySource: 'Mūlamadhyamakakārikā Maṅgalācaraṇa & Prasannapadā Ch. 1 (Vaidya 1960; Sprung 1979, pp. 32–44)',
+          recallAnchor: 'Pratītyasamutpāda = Niḥsvabhāvatā = Śūnyatā | 8 Negations block eternalism, nihilism, monism, pluralism | Svabhāva freezes change.',
+        },
+        {
+          id: 'u3_c2',
+          name: 'The Catuṣkoṭi of Causation (MMK 1.1): Na Svato Nāpi Parataḥ',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            '*Mūlamadhyamakakārikā* 1.1 states Nāgārjuna’s famous four-cornered negation (**catuṣkoṭi**) of essentialist origination: *"Not from self (*na svataḥ*), not from other (*nāpi parataḥ*), not from both (*na dvābhyām*), nor without a cause (*nāpy ahetutaḥ*)—do any entities (*bhāvāḥ*) ever arise anywhere."* Every logically conceivable model of *svabhāva*-bearing production collapses under scrutiny.',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine claiming a wooden table "produced itself." Either the table was *already* there before carpentry (in which case hammering nails did nothing!), or it wasn’t there yet (in which case it wasn’t a "self" capable of producing anything!). Now imagine claiming the table came from something "wholly other." If raw unrelatedness is enough to produce a table, why doesn’t a table sprout out of snow, water, or a pebble—since all of them are equally "other" from the table? By knocking out all four corners of production (*self, other, both, uncaused*), Nāgārjuna exposes that "real intrinsic origination" (*utpāda*) is an incoherent conceptual myth.',
+          layer3_deepMechanism:
+            'In *Prasannapadā* on MMK 1.1 (Sprung pp. 44–58), Candrakīrti systematically refutes four historical schools mapped to the four *koṭis*: **(1) *Na svataḥ* (Refuting Sāṃkhya *satkāryavāda*):** If the effect already exists in its cause (*svātman*), re-arising is pointless (*vyartha*); moreover, if existent things arise again, there is infinite regress (*anavasthā*), and cause and effect become indistinguishable. **(2) *Nāpi parataḥ* (Refuting Ābhidharmika, Nyāya-Vaiśeṣika *asatkāryavāda*):** If cause and effect are intrinsically distinct entities (*parabhāva* / *anya*), then "otherness" holds equally between a seed and darkness as between a seed and a sprout—so *everything could arise from anything* (*sarvaṃ sarvataḥ sambhavet*)! **(3) *Na dvābhyām* (Refuting Jaina / dualist hybrid models):** Combining two flawed theses (pot arising partly from clay-identity and partly from potter-otherness) merely doubles the absurdities of *svataḥ* and *parataḥ* without curing either. **(4) *Nāpy ahetutaḥ* (Refuting Cārvāka / natural-chance *svabhāvavāda*):** If things arose without causes, everything would arise everywhere at all times, crows could produce peacocks, and purposeful effort (*ārambha*) would be meaningless.',
+          layer4_dialecticalObjections:
+            'A Naiyāyika or Sarvāstivādin objects: **"Wait—everyone observes sprouts coming from seeds, not from pebbles! Your refutation of *parataḥ* ignores empirical regularity (*pratiniyama*)!"** Candrakīrti replies: *Empirical regularity holds perfectly well at the level of dependent conventionality (saṃvṛti), where neither seed nor sprout has fixed svabhāva!* It is ONLY the *essentialist* claim that seed and sprout are two **intrinsically independent essences (*svabhāva–parabhāva*)** linked by an essential production-relation that collapses: two truly unrelated essences cannot cross the chasm between them, whereas *empty* (interdependent) seeds and sprouts smoothly co-arise conventionally.',
+          layer5_expertFrontierAndTrap:
+            'Notice carefully how the **Buddhapālita vs. Bhāviveka vs. Candrakīrti controversy** erupts *specifically on MMK 1.1* inside *Prasannapadā* Ch. 1 (Sprung pp. 44–56)! Buddhapālita glossed *na svataḥ* by simply showing the absurd consequences (*prasaṅga*) of Sāṃkhya’s own premise ("pointless + infinite regress"). Bhāviveka (*Prajñāpradīpa*) criticized Buddhapālita, demanding formal autonomous syllogisms (*svatantra-anumāna*) with an explicit reason (*hetu*) and example (*dṛṣṭānta*), arguing that otherwise negating "from self" implies affirming "from other" by bare negation (*paryudāsa*). Candrakīrti fiercely defends Buddhapālita, invoking **prasajya-pratiṣedha** (pure non-implicative negation): negating "not from self" does NOT affirm "from other"—it simply dissolves the opponent’s view without committing the Mādhyamika to any *svabhāva*-laden thesis (*pratijñā*)!',
+          primarySource: 'MMK 1.1 & Prasannapadā Ch. 1 (Vaidya 1960; Sprung 1979, pp. 44–58)',
+          recallAnchor: 'MMK 1.1 Catuṣkoṭi: Svataḥ (Sāṃkhya) / Parataḥ (Nyāya/Abhidharma) / Dvābhyām (Hybrid) / Ahetutaḥ (Acausalism) — plus Buddhapālita vs. Bhāviveka on prasajya-pratiṣedha.',
+        },
+        {
+          id: 'u3_c3',
+          name: 'Critique of the Four Pratyayas (MMK 1.2–1.14): Hetu, Ālambana, Samanantara, Adhipati',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'After dismissing general models of origination in MMK 1.1, Nāgārjuna turns in **MMK 1.2–1.14** to the technical causal taxonomy of Buddhist Abhidharma: the **Four Conditions (*catvāraḥ pratyayāḥ*)**—root/primary cause (*hetu*), objective support (*ālambana*), immediately preceding condition (*samanantara*), and dominant/governing condition (*adhipati*). Nāgārjuna demonstrates that not a single one of these four can generate an essence-bearing effect (*phala*).',
+          layer2_whyItMattersAndAnalogy:
+            'After losing the broad metaphysical fight, an Ābhidharmika retreats: "Forget big Hindu substances like Brahman or Prakṛti! Let us explain causation rigorously with four micro-conditions (*pratyayas*)." Nāgārjuna inspects that toolbox piece by piece like an auditor examining four locked safes: *Where is the effect before those conditions operate?* If it is already in the conditions, the conditions have no work to do; if it is not in the conditions, then conditions hold no more of the effect than *non-conditions* (a pebble holds no sprout just as a seed holds no sprout inside its intrinsic essence)!',
+          layer3_deepMechanism:
+            'Follow the exact progression of **MMK 1.2–1.14** in *Prasannapadā* (Sprung pp. 58–75): **(1) Enumeration (1.2):** The four *pratyayas* are *hetu, ālambana, samanantara, adhipati*; there is no fifth. **(2) Interdependence of *svabhāva* and *parabhāva* (1.3):** *Na hi svabhāvo bhāvānāṃ pratyayādiṣu vidyate | avidyamāne svabhāve parabhāvo na vidyate*—no entity has *svabhāva* in conditions, and without *svabhāva*, *parabhāva* (other-essence) is impossible too! **(3) Critique of *kriyā* and timing (1.4–1.6):** Causal activity (*kriyā*) cannot have conditions (infinite regress) or lack them (acausal); conditions aren’t even "conditions" until the effect arises (1.5); and neither an existent (*sat*—already present!) nor a non-existent (*asat*—nothing to receive help!) entity can take a condition (1.6). **(4) Dismantling each *pratyaya* (1.7–1.10):** *Hetu* (1.7) cannot produce an existent, non-existent, or both; *ālambana* (1.8) cannot support an already-existent consciousness or a non-existent one; *samanantara* (1.9) fails because cessation (*nirodha*) does not obtain if nothing genuinely arose—and a ceased state cannot act; *adhipati* (1.10) ("this existing, that arises") cannot bind things devoid of *svabhāva*. **(5) Summary on the effect (1.11–1.14):** The effect (*phala*) exists neither in conditions individually nor collectively, so conditions are indistinguishable from non-conditions (*apratyayāḥ*).',
+          layer4_dialecticalObjections:
+            'An Ābhidharmika defends *hetu-pratyaya* and *adhipati-pratyaya* by appealing to the Buddha’s own canonical formula of *pratītyasamutpāda*: *"This existing, that arises" (asmin satīdaṃ bhavati)*—didn’t the Buddha himself teach the four *pratyayas* and *kriyā* (causal action)? In *Prasannapadā* on MMK 1.3 and 1.10, Candrakīrti replies: **The Buddha taught *asmin satīdaṃ bhavati* solely to indicate conventional interdependence (*idampratyayatā*), NOT to affirm intrinsic essence (*svabhāva*) in conditions or effects!** If the four *pratyayas* really possessed *svabhāva*, then MMK 1.3 proves *parabhāva* ("other-nature") could not mediate between them: an independent *svabhāva* is inherently self-contained (*nirapekṣa*), so calling it a "condition for another" is a contradiction in terms.',
+          layer5_expertFrontierAndTrap:
+            'Look closely at **MMK 1.3** (*avidyamāne svabhāve parabhāvo na vidyate*) and **MMK 1.6** (*naivāsato naiva sataḥ pratyayo ’rthasya yujyate*): **(1)** In Buddhist scholasticism, *hetu-pratyaya* specifically means an *intrinsic generating cause* (distinct from *svabhāva* when viewed as *parabhāva*), whereas *adhipati-pratyaya* is the overarching formula "this being present, that occurs." **(2)** Crucial exam trap: students confuse **MMK 1.3** as saying "things have no *svabhāva*, therefore they have *parabhāva* (dependent nature)." Wrong! MMK 1.3 explicitly **denies *parabhāva* too**: *parabhāva* simply means "another thing’s *svabhāva*." Since *no* entity has *svabhāva*, *parabhāva* collapses right along with *svabhāva*!',
+          primarySource: 'MMK 1.2–1.14 & Prasannapadā Ch. 1 (Vaidya 1960; Sprung 1979, pp. 58–75)',
+          recallAnchor: '4 Pratyayas (Hetu, Ālambana, Samanantara, Adhipati) → No svabhāva → No parabhāva (1.3) → Neither sat nor asat takes condition (1.6) → Phala not in conditions (1.11–14).',
+        },
+        {
+          id: 'u3_c4',
+          name: 'Prasannapadā Methodological Debate & Satya-dvaya: Prasaṅga vs. Svatantra',
+          tier: 'Expert',
+          layer1_whatIsIt:
+            'In *Prasannapadā* Ch. 1, Candrakīrti develops two pillars of **Prāsaṅgika Madhyamaka**: **(1) Methodologically**, Madhyamaka proceeds via **prasaṅga** (reductio ad absurdum using *prasajya-pratiṣedha*, non-implicative negation) rather than **svatantra-anumāna** (Bhāviveka’s autonomous syllogisms grounded in a mutually shared essence-bearing *hetu*); **(2) Ontologically**, it reconciles everyday discourse with ultimate emptiness via the **Two Truths (*Satya-dvaya*)**—conventional truth (*saṃvṛti-satya*) and ultimate truth (*paramārtha-satya*).',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine two debaters arguing whether "unicorns exist." If you try to prove "unicorns do not exist" by appealing to "unicorn-DNA" (*svatantra hetu*), you already fell into your opponent’s trap of assuming unicorns have measurable DNA! Instead, you take the opponent’s own claim ("A unicorn has one magical horn on a real biological horse") and expose how their own definitions contradict each other (*prasaṅga*). That is why Candrakīrti insists a Mādhyamika never puts forward an autonomous *svabhāva*-premise—and why conventional talk of "trees" and "causes" remains intact like everyday traffic laws (*saṃvṛti*) even after ultimate analysis finds zero *svabhāva* (*paramārtha*).',
+          layer3_deepMechanism:
+            'Candrakīrti’s methodology in *Prasannapadā* Ch. 1 (Sprung pp. 44–56) turns on three technical doctrines: **(1) Failure of *Svatantra* Inference:** For Bhāviveka’s autonomous syllogism to work, both debaters must agree on an identically characterized *pakṣa* (subject) and *hetu* (reason) established by *pramāṇa* (e.g., "inner sense-bases do not arise from themselves, *because they exist*"). Candrakīrti objects that an essentialist takes the subject and reason as *svabhāva*-possessing, while a Mādhyamika sees them as empty; hence *no neutral shared essence exists* to anchor an autonomous syllogism! **(2) Power of *Prasaṅga* and *Prasajya-pratiṣedha*:** A *prasaṅga* adopts ONLY what the opponent *already accepts* (*paraprasiddha*) to trigger internal contradiction. Using non-implicative negation (*prasajya-pratiṣedha*—"there is no self-origination," leaving zero positive counter-entity) instead of implicative negation (*paryudāsa-pratiṣedha*—"not-A implies B"), Madhyamaka avoids asserting a counter-thesis (*pratijñā*). **(3) Two Truths (*Satya-dvaya*):** Conventional truth (*saṃvṛti*, meaning both "concealing" ignorance and mutual worldly convention *lokavyavahāra*) validates ordinary cause, speech, and ethics without ultimate *svabhāva*; ultimate truth (*paramārtha*) is the direct realization of *niḥsvabhāvatā* / silence (*prapañcopaśama*) accessible by realizing *saṃvṛti* is empty.',
+          layer4_dialecticalObjections:
+            'Bhāviveka (*Svātantrika* objection reported in *Prasannapadā* Ch. 1) argues: **"If a Mādhyamika makes NO independent inference and holds NO *pratijñā*, he loses the debate by default under Indian *nyāya* rules—or else he merely offers negative quibbles (*vitaṇḍā*)!"** Candrakīrti counters decisively: **(a)** A debate *prasanga* is NOT idle *vitaṇḍā* when it serves therapeutic liberation—showing the opponent that *their own* axioms refute their claims brings them to relinquish *svabhāva* clinging. **(b)** Even everyday worldly consensus (*lokaprasiddhi*) is accepted *without ontological commitment* as *saṃvṛti*; what Madhyamaka rejects is only the philosopher’s super-added claim of *svabhāva* (intrinsic essence). **(c)** As Nāgārjuna famously declares (and Candrakīrti insists), if one had any *svabhāva*-thesis, one would be in error; having no essentialist thesis, Madhyamaka is faultless.',
+          layer5_expertFrontierAndTrap:
+            'Subtle expert nuance in *Prasannapadā* Ch. 1: **(1)** Distinguish **paryudāsa-pratiṣedha** (relative negation that implies the opposite term: "not-from-self → therefore from-other") from **prasajya-pratiṣedha** (bare denial: "simply no origination-from-self," implying nothing). Bhāviveka worried *na svataḥ* risked *paryudāsa*; Candrakīrti proved *na svataḥ* is strictly *prasajya*! **(2)** Note the difference between Bhāviveka’s *Svatantra* compromise (accepting *svalakṣaṇa* conventionally via *pramāṇa* while denying *svabhāva* ultimately) and Candrakīrti’s strict *Prāsaṅgika* stance (refusing *svabhāva* even *conventionally*!). Exam trap: claiming Candrakīrti accepts Bhāviveka’s conventional *svabhāva*, or confusing *saṃvṛti-satya* with "false hallucination" (a mirage is *mithyā-saṃvṛti*, whereas ordinary water is *tathya-saṃvṛti* / *loka-saṃvṛti*, functionally reliable though empty of *svabhāva*).',
+          primarySource: 'Prasannapadā Ch. 1 on MMK 1.1 (Vaidya 1960; Sprung 1979, pp. 44–56)',
+          recallAnchor: 'Prāsaṅgika (Candrakīrti/Buddhapālita) vs. Svātantrika (Bhāviveka) | Prasajya-pratiṣedha ≠ Paryudāsa | Two Truths: Saṃvṛti (no svabhāva even here!) vs. Paramārtha.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u3_arg1',
+          title: 'Nāgārjuna’s Tetralemma (Catuṣkoṭi) Against Essentialist Causation',
+          proponent: 'Nāgārjuna & Candrakīrti',
+          sourceWork: 'Mūlamadhyamakakārikā 1.1 & Prasannapadā Ch. 1 (Sprung pp. 44–58)',
+          premises: [
+            'P1 (Exhaustive Typology): If any entity (*bhāva*) arose with intrinsic nature (*svabhāva*), it would have to arise (a) from itself (*svataḥ*), (b) from another (*parataḥ*), (c) from both (*dvābhyām*), or (d) without any cause (*ahetutaḥ*).',
+            'P2 (Failure of Self & Other): Self-origination makes production redundant and infinite (an already existent entity needs no arising); other-origination makes non-causes equally productive (pure intrinsic "otherness" links everything to anything); both merely combine these defects.',
+            'P3 (Failure of Acausalism): Uncaused origination destroys all causal order and human action (*ārambha*).',
+          ],
+          bridgeRule:
+            'Because every member of an exhaustive fourfold disjunction (*catuṣkoṭi*) entails absurdity via *prasajya-pratiṣedha*, intrinsic origination (*svabhāva-utpāda*) is impossible.',
+          conclusion:
+            'Therefore, no entities ever arise with intrinsic nature anywhere (*na svato nāpi parato... utpannā jātu vidyante bhāvāḥ*).',
+          classicObjection:
+            'Sāṃkhya and Nyāya complain that empirical observation clearly shows oil comes from sesame seeds and pots from clay, proving real causal production exists.',
+          counterReply:
+            'Candrakīrti responds that seed-to-sprout regularity is fully affirmed as conventional dependent origination (*saṃvṛti / pratītyasamutpāda*), which requires no *svabhāva*; what the *catuṣkoṭi* refutes is only the *metaphysical reification* of seed and sprout as intrinsic, independent essences.',
+        },
+        {
+          id: 'u3_arg2',
+          title: 'The Svabhāva–Pratyaya Refutation: Why Intrinsic Nature Destroys Conditionality',
+          proponent: 'Nāgārjuna & Candrakīrti',
+          sourceWork: 'Mūlamadhyamakakārikā 1.3–1.6 & Prasannapadā Ch. 1 (Sprung pp. 58–66)',
+          premises: [
+            'P1 (Definition of Svabhāva): *Svabhāva* is intrinsic, uncreated, and independent of anything else (*nirapekṣa*).',
+            'P2 (No Svabhāva in Conditions, MMK 1.3): No entity’s *svabhāva* is found inside its conditions (*pratyayas*), and where *svabhāva* is absent, *parabhāva* (the *svabhāva* of an "other") cannot exist either.',
+            'P3 (Dilemma of Taking a Condition, MMK 1.6): Prior to conditioning, an effect is either existent (*sat*—hence already complete and needing no condition) or non-existent (*asat*—hence lacking any subject to be helped by a condition).',
+          ],
+          bridgeRule:
+            'Conditional production requires both an active relation across conditions and an effect capable of receiving conditioning; neither holds under *svabhāva*/*asat* binaries.',
+          conclusion:
+            'Therefore, the four *pratyayas* (*hetu, ālambana, samanantara, adhipati*) cannot produce *svabhāva*-possessing effects; conditions themselves are conventionally empty (*niḥsvabhāva*).',
+          classicObjection:
+            'Ābhidharmikas counter that the Buddha himself listed the four *pratyayas* and taught *asmin satīdaṃ bhavati* ("this existing, that arises"), proving *pratyayas* are real.',
+          counterReply:
+            'Candrakīrti replies (MMK 1.10) that the Buddha’s formula teaches pure *interdependence* (*idampratyayatā*) without *svabhāva*; treating *pratyayas* as possessing independent essence turns conditions into non-conditions (*apratyayāḥ*), defeating the Buddha’s own *Middle Way*.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Svabhāva',
+          transliteration: 'स्वभाव',
+          tradition: 'Madhyamaka Critique of Essentialism',
+          literalMeaning: 'Own-being / intrinsic self-nature',
+          technicalMeaning:
+            'Independent, uncreated, immutable essence (*akṛtrima, nirapekṣa*) attributed to realities by essentialists (Vedic/Upaniṣadic *Sat*, Ābhidharmika *dharmas*, Jaina *dravyas*) and thoroughly refuted by Nāgārjuna.',
+          contrastTerm: 'Niḥsvabhāvatā (emptiness of intrinsic essence) / Parabhāva',
+          sourceAnchor: 'MMK 1.3 & Prasannapadā Ch. 1 (Sprung 1979, pp. 32–75)',
+        },
+        {
+          term: 'Śūnyatā',
+          transliteration: 'शून्यता',
+          tradition: 'Madhyamaka Buddhism',
+          literalMeaning: 'Emptiness / voidness (of own-nature)',
+          technicalMeaning:
+            'Not non-existence or nihilism, but the universal absence of intrinsic essence (*niḥsvabhāvatā*) in all phenomena (*dharmas*) precisely because all things are dependently originated (*pratītyasamutpanna*).',
+          contrastTerm: 'Svabhāvavāda (essentialism) / Ucchedavāda (nihilism)',
+          sourceAnchor: 'MMK Ch. 1 & Prasannapadā (Sprung 1979)',
+        },
+        {
+          term: 'Pratītyasamutpāda',
+          transliteration: 'प्रतीत्यसमुत्पाद',
+          tradition: 'Madhyamaka Buddhism',
+          literalMeaning: 'Dependent co-arising / conditioned origination',
+          technicalMeaning:
+            'In MMK’s opening verses, the non-dual Middle Way freed from the Eight Negations (*anirodham anutpādam...*) and conceptual proliferation (*prapañcopaśama*), synonymous with *śūnyatā* rather than mechanical causation among essences.',
+          contrastTerm: 'Ahetutva (acausalism) / Śāśvatavāda (eternalism)',
+          sourceAnchor: 'MMK Maṅgalācaraṇa & Prasannapadā Ch. 1',
+        },
+        {
+          term: 'Catuṣkoṭi',
+          transliteration: 'चतुष्कोटि',
+          tradition: 'Madhyamaka Logic',
+          literalMeaning: 'Four-cornered / tetralemma',
+          technicalMeaning:
+            'Exhaustive logical grid of four alternatives (*is, is not, both, neither*; or in MMK 1.1: *svataḥ, parataḥ, dvābhyām, ahetutaḥ*) systematically negated via *prasajya-pratiṣedha* to dissolve essentialist positions.',
+          contrastTerm: 'Saptabhaṅgī (Jaina sevenfold conditional affirmation)',
+          sourceAnchor: 'MMK 1.1 & Prasannapadā Ch. 1',
+        },
+        {
+          term: 'Catvāraḥ Pratyayāḥ',
+          transliteration: 'चत्वारः प्रत्ययाः',
+          tradition: 'Abhidharma / Madhyamaka Critique',
+          literalMeaning: 'Four conditions',
+          technicalMeaning:
+            'The four Ābhidharmika causal conditions analyzed and deconstructed in MMK 1.2–1.14: *hetu* (primary cause), *ālambana* (objective support), *samanantara* (immediately preceding condition), and *adhipati* (governing condition).',
+          contrastTerm: 'Apratyayāḥ (non-conditions, indistinguishable once phala lacks locus)',
+          sourceAnchor: 'MMK 1.2–1.14 & Prasannapadā Ch. 1 (Sprung pp. 58–75)',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 4: MĪMĀṂSĀ PHILOSOPHY
+    // =========================================================================
+    {
+      unitNumber: 4,
+      unitTitle: 'Mīmāṃsā Philosophy',
+      whatThisUnitCovers:
+        'This unit moves into Pūrva Mīmāṃsā’s realist and linguistic defense of Vedic *tattva* and *dharma*, grounded in Jaimini’s *Mīmāṃsā-sūtra* Chapter 1 (*Tarkapāda*), *Śabara-bhāṣya* (Ganganatha Jha 1933, pp. 1–48), and Kumārila Bhaṭṭa’s *Ślokavārttika*, Sūtras I–IV (Ganganatha Jha 1909, pp. 1–112). Topics include the inquiry into Dharma (*athāto dharmajijñāsā*), *codanā* as the sole *pramāṇa* of Dharma, exclusion of sense-perception (*vidyamānopalambhanatvāt*), *svataḥ-prāmāṇya* (intrinsic validity), *autpattika* (eternal) word–meaning relation, *apūrva*, and the landmark debate between **Kumārila Bhaṭṭa** and **Prabhākara Miśra** on *arthatantra*, *śābdabodha*, *khyāti*, and *codanā*.',
+      concepts: [
+        {
+          id: 'u4_c1',
+          name: 'Jaimini’s Dharmajijñāsā and Exclusion of Pratyakṣa (MS 1.1.1–1.1.4; Ślokavārttika I–IV)',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'Jaimini opens the *Mīmāṃsā-sūtra* with four foundational aphorisms: **1.1.1** (*athāto dharmajijñāsā*—"Now, therefore, the inquiry into Dharma"), **1.1.2** (*codanālakṣaṇo ’rtho dharmaḥ*—"Dharma is that desirable good whose sole indicator is Vedic injunction *codanā*"), **1.1.3** (*tasya nimitta-parīkṣā*—"Examining the means of knowing Dharma"), and **1.1.4** (*sat-saṃprayoge... vidyamānopalambhanatvāt*—"Perception arises from sense-contact with an existent object, and is NOT the means of knowing Dharma because it grasps only what is currently present").',
+          layer2_whyItMattersAndAnalogy:
+            'Why can’t a scientist test whether a Vedic ritual leads to *svarga* (heaven) or unseen moral merit (*dharma*) using eyes, microscopes, or syllogisms? Suppose a doctor measures your blood pressure today; that instrument only reads what is *already physically present right now* (*vidyamāna*). Moral/ritual *oughts* ("one ought to perform this duty") and unseen future fruits (*bhaviṣyat*) cannot be seen with eyeballs! To defend objective *dharma* against Buddhist skepticism and pure empiricism, Mīmāṃsā draws a strict epistemic boundary: perception and inference handle present empirical facts, while authorless Vedic *codanā* alone reveals *dharma*.',
+          layer3_deepMechanism:
+            'In *Śabara-bhāṣya* and Kumārila’s *Ślokavārttika* Sūtras I–IV (Jha 1909, pp. 1–112): **(1) *Pratijñā-sūtra* (MS 1.1.1):** *Atha* means *immediately after studying the Veda* (*vedādhyayanānantaram*), and *ataḥ* means because Vedic texts require rational exegesis (*nyāya*) to distinguish duties (*dharma*) from non-duties (*adharma*). **(2) *Codanā-sūtra* (MS 1.1.2):** *Codanā* (injunctive verb/statement impelling action, like *yajeta*) defines *dharma* as *artha* (genuine human good/felicity, not harmful acts like *śyena* black magic, which is *anartha* despite using Vedic syntax!). **(3) *Nimitta-parīkṣā* & *Pratyakṣa-sūtra* (MS 1.1.3–4):** *Pratyakṣa* requires *sat-saṃprayoga* (real sense-contact with an existing external object—affirming hard realism against Buddhist *śūnyavāda*/*vijñānavāda*!). Yet precisely *because* perception operates only on *vidyamāna* (presently existing) objects, it cannot reveal *bhaviṣyat* (what *ought to be brought about*), and inference (*anumāna*)—being rooted in perception (*pratyakṣa-pūrvaka*)—cannot independently access *dharma* either.',
+          layer4_dialecticalObjections:
+            'A Buddhist or Cārvāka *pūrvapakṣin* raises two sharp challenges: **(1) Against *sat-saṃprayoga*:** Buddhist idealists claim perceptual appearances lack external objects (*nirālambana*) or that concepts (*savikalpaka*) falsify pure momentary *svalakṣaṇas*. **(2) Against *codanā*:** If Dharma cannot be perceived or inferred, why isn’t Vedic *codanā* hallucination or priestly fiction? Kumārila (*Ślokavārttika* Sūtra IV *Pratyakṣa-sūtra*) answers **(1)** by analyzing both **nirvikalpaka** (indeterminate, pre-verbal direct contact with the real object and its latent generic/specific features) and **savikalpaka** (determinate, conceptual perception faithfully unfolding real universals *jāti* and qualities already present in the object—hence perception is valid *pramāṇa* about the external world!). And he answers **(2)** via **svataḥ-prāmāṇya** (Sūtra II): *codanā* is self-validating, uncontradicted by perception (*bādhaka*) because perception cannot access the domain of unseen *dharma*!',
+          layer5_expertFrontierAndTrap:
+            'Precision checkpoints for MS 1.1.1–4 and *Ślokavārttika* Sūtras I–IV: **(1)** Never confuse Mīmāṃsā’s *atha* (MS 1.1.1 = immediately after *vedādhyayana*, Vedic recitation) with Śaṃkara’s *atha* in *Brahmasūtra* 1.1.1 (*sādhanacatuṣṭaya*, fourfold spiritual prerequisite)! In fact, Mīmāṃsā insists you do NOT leave household life to study *dharma*. **(2)** In MS 1.1.2, notice **artha** distinguishes beneficial *dharma* (e.g., *agnihotra*, *jyotiṣṭoma*) from harmful rituals (*śyena-yāga*, destroying enemies), which are *anartha* / *adharma* even though found in Vedic sentences! **(3)** In MS 1.1.4, notice the double-edged sword: *sat-saṃprayoga* affirms external objects (anti-Madhyamaka/Yogācāra realism), while *vidyamānopalambhanatvāt* bars sense-perception from encroaching on Vedic *dharma*.',
+          primarySource: 'Mīmāṃsā-sūtra 1.1.1–4; Śabara-bhāṣya (Jha 1933); Ślokavārttika Sūtras I–IV (Jha 1909, pp. 1–112)',
+          recallAnchor: '1.1.1 Atha (after vedādhyayana) → 1.1.2 Codanālakṣaṇo ’rtho dharmaḥ (excludes śyena) → 1.1.4 Pratyakṣa = sat-saṃprayoga, blocked from dharma by vidyamānopalambhanatvāt.',
+        },
+        {
+          id: 'u4_c2',
+          name: 'Svataḥ-prāmāṇya and Parataḥ-aprāmāṇya (Ślokavārttika, Sūtra II: Codanā-sūtra)',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            '**Svataḥ-prāmāṇya** ("intrinsic validity of cognition") is Kumārila Bhaṭṭa’s flagship epistemological doctrine in *Ślokavārttika* Sūtra II (*Codanā-sūtra*, Jha pp. 27–88). It states that every cognition’s **truth/validity (*prāmāṇya*)** both *arises* intrinsically from the very causal factors that produce the cognition (*utpattau svataḥ*) and is *known/ascertained* automatically without needing an external test (*jñaptau svataḥ*). Conversely, **invalidity (*aprāmāṇya*) is extrinsic (*parataḥ*)**, arising only from defects (*doṣas*) in the cognitive apparatus or revealed by a sublating cognition (*bādhaka-jñāna*).',
+          layer2_whyItMattersAndAnalogy:
+            'How do you know your vision right now isn’t tricking you? Suppose a skeptic (like Nyāya’s *parataḥ-prāmāṇya* theory) demands: "Every cognition needs a *second* test cognition (like checking practical efficacy *pravṛtti-sāmarthya*) to verify it is true!" Wait: how do you know that *second* verification-cognition is itself true? You would need a third test, and a fourth, forever (**anavasthā**—infinite regress), so you could never trust *anything*! Think of an **innocent-until-proven-guilty court**: cognitions carry self-evident credit the moment they arise, and you doubt one *only* if concrete counter-evidence (*bādhaka*, like reaching for "silver" and picking up a shell) or a known defect (jaundice, dim dusk) disqualifies it. Plus, this rescues the authorless Veda (*apauruṣeya*): since the Veda has no human speaker whose reliability (*āptatva*) could be checked externally, *svataḥ-prāmāṇya* guarantees its unshakeable truth!',
+          layer3_deepMechanism:
+            'In *Ślokavārttika* Sūtra II (*Codanā-sūtra*), Kumārila establishes the famous **symmetry-breaking thesis** (*prāmāṇyaṁ svataḥ, aprāmāṇyaṁ parataḥ*) against Nyāya (which holds *both* validity and invalidity extrinsic, *parataḥ*) and Buddhism (often schematized as validity extrinsic, *parataḥ*, and invalidity intrinsic, *svataḥ*): **(1) *Utpattau svataḥ* (Intrinsic origination of validity):** The causal conditions of cognition itself (healthy sense-organ + object contact, or grammatical understanding of words) generate true cognition directly; no extra positive quality (*guṇa*) is needed for truth—absence of defects (*doṣābhāva*) suffices! **(2) *Jñaptau svataḥ* (Intrinsic ascertainment of validity):** The moment a cognition arises, it reveals its object with prima facie certainty (*niścaya*), immediately prompting action without waiting for corroboration (*saṃvāda*). **(3) *Parataḥ aprāmāṇya* (Extrinsic falsity):** Falsity is a positive distortion caused *solely* by extrinsic causal defects (*kāraṇa-doṣa*, e.g., bilious eye or human author’s greed/delusion) and discovered by an explicit sublating cognition (*bādhaka-pratyaya*, e.g., "This is shell, not silver") or awareness of the defect. **(4) Application to Vedic *codanā*:** Since the Veda is *apauruṣeya* (authorless), it is *permanently free of human speaker defects* (*vaktṛ-doṣābhāva*); and since perception cannot contradict unseen *dharma*, no *bādhaka* can ever overturn Vedic *codanā*.',
+          layer4_dialecticalObjections:
+            'A Naiyāyika (*parataḥ-prāmāṇyavādin*) objects forcefully: **(a)** If every cognition is intrinsically valid, how can false cognitions (like seeing a rope as a snake) ever arise? **(b)** When we doubt whether distant water is real or a mirage, we check it by walking over and drinking (*pravṛtti-sāmarthya* / *abhyāsadaśāpanna*)—showing validity depends on external confirmation (*parataḥ*)! Kumārila replies: **(a)** In a snake-illusion, the *intrinsic cognitive machinery* did not break internally—an extrinsic *doṣa* (twilight darkness + fear) distorted it, and a later *bādhaka* ("Oh, it’s just a rope") refutes the error *without* requiring a regress of positive truth-tests for the rope cognition! **(b)** Checking distant water merely removes *an occasional subjective doubt* (*saṃśaya-nirāsa*) by confirming *absence of defects*, NOT by manufacturing validity from scratch; once the verifying cognition occurs, *its* validity must still be accepted intrinsically (*svataḥ*) on pain of *anavasthā*!',
+          layer5_expertFrontierAndTrap:
+            'Notice the subtle internal contrast between **Kumārila** and **Prabhākara** on *svataḥ-prāmāṇya* (essential for Unit 4!): **(1)** Both are Mīmāṃsakas defending *svataḥ-prāmāṇya* against Nyāya, **yet** Kumārila allows genuine cognitive *error* (*aprāmāṇya* = *viparītakhyāti*, positive misapprehension caused extrinsically by *kāraṇa-doṣa*), whereas Prabhākara goes so far as to claim *sarvaṃ jñānam yathārtham / pramāṇam* ("every experience *qua* awareness is valid"; there is NO positive cognitive *aprāmāṇya*—what we call illusion is *akhyāti*, non-discrimination between a valid perception and an unflagged memory)! **(2)** Also distinguish Mīmāṃsā’s view of *svataḥ-prāmāṇya* from Sāṃkhya’s *both svataḥ* (where both validity and invalidity are somehow intrinsic to *prakṛti*/*buddhi*) and Nyāya’s *both parataḥ*.',
+          primarySource: 'Ślokavārttika of Kumārila Bhaṭṭa, Sūtra II Codanā-sūtra (Jha 1909, pp. 27–88)',
+          recallAnchor: 'Prāmāṇya = svataḥ (utpattau & jñaptau, blocks anavasthā & protects apauruṣeya Veda) | Aprāmāṇya = parataḥ (via kāraṇa-doṣa & bādhaka).',
+        },
+        {
+          id: 'u4_c3',
+          name: 'Autpattika Word–Meaning Relation (MS 1.1.5), Apauruṣeyatva, and Apūrva',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'In *Mīmāṃsā-sūtra* 1.1.5, Jaimini declares: *"The relation between word (śabda) and its meaning (artha) is innate/uncreated (**autpattika**); therefore, Vedic instruction (**upadeśa**) is an unfailing, independent means of knowledge (pramāṇa), as Bādarāyaṇa too holds."* Combined with the authorlessness of the Veda (**apauruṣeyatva**) and **apūrva** (the unprecedented subtle potency linking present ritual action to future fruit), this secures objective reality and authority for Vedic speech.',
+          layer2_whyItMattersAndAnalogy:
+            'If words meant things purely by a king’s decree or random human pact (*saṃketa*, as Nyāya argues for God’s or speakers’ convention), someone could suspect the Veda was invented by clever ancient poets—and every time a word changed meaning, *dharma* would wobble! Imagine treating the relation between fire and heat as a "parliamentary convention": heat belongs to fire naturally, not by vote. Mīmāṃsā claims the bond connecting eternal *varṇas* (phonemes) and eternal universals (*jāti / ākṛti*) is *autpattika* (beginingless and natural), while *apūrva* solves the time-gap problem: how does a five-day ritual performed today yield heaven (*svarga*) after death?',
+          layer3_deepMechanism:
+            'Three interlocking Mīmāṃsā pillars from MS 1.1.5, *Śabara-bhāṣya* (Jha 1933, pp. 1–48), and *Ślokavārttika*: **(1) *Autpattika* (*Nitya-saṃbandha*):** Śabara glosses *autpattika* as *nitya* ("eternal, uncreated, inseparable from origin"). Words (*śabda*, constituted by eternal *varṇas* manifested—not created—by vocal effort) signify eternal universals (*ākṛti*/*jāti*), and the relation between *śabda* and *artha* has no temporal author (*kartṛ*). Human speakers merely *learn* and *use* this preexisting linguistic power (*śakti*), just as eyes reveal preexisting colors. **(2) *Apauruṣeyatva*:** Neither human sages nor a personal Creator God (*Īśvara*) authored the Veda; an unbroken teacher–student transmission (*sampradāya*) rules out any founding author whose flaws could corrupt Vedic *codanā*. **(3) *Apūrva* (unseen potency):** Since an action like a sacrifice perishes the moment it finishes (*kṣaṇabhaṅgi* / transient act), it cannot directly exist years later at death to produce heaven (*svarga*). *Codanā*’s meaningfulness (*arthavattva*) therefore requires postulating **apūrva** (literally "never seen before" via sense/inference)—a latent spiritual efficacy generated by the ritual in the agent’s self (Kumārila) or embedded in the *kārya/niyoga* itself (Prabhākara) until the fruit matures.',
+          layer4_dialecticalObjections:
+            'Nyāya-Vaiśeṣika and Buddhists press two devastating objections: **(1) Against *autpattika*:** Different languages call the same animal "cow," "*gauḥ*," or "*āvu*," and a child clearly learns meanings by convention (*saṃketa*); furthermore, hearing the word "razor" doesn’t cut the tongue or hearing "honey" doesn’t sweeten the mouth! **(2) Against *apauruṣeyatva*:** Why wouldn’t an omniscient *Īśvara* make the Veda even more trustworthy (*āptoktatva*)? Mīmāṃsā replies: **(a)** Vocal utterances vary and learners discover *which* eternal word fits *which* object through *vṛddha-vyavahāra* (observing elders), just as learning how to light a lamp reveals an existing room—no human creates the underlying expressive power (*śakti*), and words refer via *denotation*, not physical contact (*saṃsarga*), so "razor" needn’t cut! **(b)** Introducing a personal *Īśvara* destroys *svataḥ-prāmāṇya* and lands in circularity (proving God via the Veda while proving the Veda via God) alongside the problem of cosmic partiality and cruelty.',
+          layer5_expertFrontierAndTrap:
+            'Sharpest exam distinctions on *Śabda, Autpattika,* and *Apūrva*: **(1)** Mīmāṃsā holds **Varṇavāda** (individual phonemes like *g-au-ḥ* are eternal and manifest meaning together via mental impressions *saṃskāra*), fiercely rejecting Bhartṛhari’s indivisible **Sphoṭavāda**! **(2)** What is the primary referent of a common noun like "cow" (*śabdārtha*)? Kumārila holds it denotes the **universal (*jāti / ākṛti*)** directly and individual particulars (*vyakti*) via secondary implication (*ākṣepa*), whereas Nyāya holds *vyakti-ākṛti-jāti-viśiṣṭa*. **(3)** Distinguish Kumārila vs. Prabhākara on *Apūrva*: for **Kumārila**, *apūrva* is a residual potency (*śakti*) lodged in the **agent’s soul (*ātma-niṣṭha*)** connecting act to *phala*; for **Prabhākara**, the Vedic **niyoga** (unconditional moral imperative itself) is the *apūrva* / *kārya* directly signified by the optative verb!',
+          primarySource: 'Mīmāṃsā-sūtra 1.1.5; Śabara-bhāṣya (Jha 1933, pp. 1–48); Ślokavārttika (Jha 1909)',
+          recallAnchor: 'MS 1.1.5 Autpattika = nitya śabdārtha-saṃbandha (NOT conventional saṃketa) → Apauruṣeya Veda (no Īśvara) → Apūrva bridges perishable rite to future fruit.',
+        },
+        {
+          id: 'u4_c4',
+          name: 'Kumārila Bhaṭṭa vs. Prabhākara on Arthatantra, Śābdabodha, and Khyāti',
+          tier: 'Expert',
+          layer1_whatIsIt:
+            'While both Kumārila Bhaṭṭa (*Bhāṭṭa* school) and Prabhākara Miśra (*Prābhākara / Guru* school) defend Mīmāṃsā realism against Buddhist anti-essentialism, they clash systematically in *Mīmāṃsā-sūtra* Chapter 1 over **Arthatantra** (what determines reality, cognition, and Vedic meaning—objective real facts/ends *artha* vs. imperative action *kārya*). Their conflict splits across four tightly linked battlegrounds: **śābdabodha** (sentence meaning), **prāmāṇya of non-injunctive statements** (*siddhārtha*), **theories of error** (*khyātivāda*), and **self-luminosity of cognition** (*triputī* vs. *jñātatā*).',
+          layer2_whyItMattersAndAnalogy:
+            'Think of reading an instruction manual vs. a map. **Kumārila** treats language and reality as anchored in *real existing things and desirable goals* (**arthatantra** in broad objective realism): words already name independent things ("water," "pot," "heaven"), and you combine those independent pieces to understand both descriptive facts ("There is water in the well") and goal-driven actions (**bhāvanā**, "Desiring heaven, one ought to sacrifice"). **Prabhākara** treats language strictly as a **command-driven practical tool** (*kārya-tantra* / *niyoga*): you never even learn what a word means outside a command ("Bring the cow!" "Tie the cow!"), so pure descriptive statements without a duty to perform carry no independent Vedic authority, and *duty itself (niyoga)* binds you even apart from craving fruit!',
+          layer3_deepMechanism:
+            'Trace all four axes of the **Kumārila vs. Prabhākara** debate in MS Ch. 1: **(1) *Arthatantra* & *Siddhārtha* vs. *Kārya*:** For Kumārila, **artha** (real object/beneficial end) governs meaning and cognition; even indicative sentences describing existent entities (*siddhārtha*) convey genuine knowledge independently, while Vedic *codanā* operates through **bhāvanā** (goal-oriented productive impetus aiming at *phala*). For Prabhākara, Vedic *śabda* is strictly **kārya-para** (action/imperative-governed): factual descriptions (*arthavāda* or *siddha-vastu*) gain validity ONLY by subordinating themselves as auxiliaries to an injunction (*vidhi/kārya*), and the primary force of *codanā* is **niyoga** (categorical duty). **(2) *Śābdabodha*:** Kumārila teaches **Abhihitānvayavāda**—words first express their isolated meanings (*padārtha*), which then combine into sentence-meaning (*vākyārtha*) via *ākāṅkṣā, yogyatā, sannidhi*. Prabhākara teaches **Anvitābhidhānavāda**—words signify their meanings *only as already syntactically connected* to an action (*kārya*), learned via elders’ commands (*vṛddha-vyavahāra*). **(3) *Khyātivāda* (Error):** Kumārila holds **Viparītakhyāti** (shell is positively misperceived *as* silver due to *kāraṇa-doṣa*). Prabhākara holds **Akhyāti** (zero positive error occurs inside cognition: one truly perceives "thisness" and truly remembers "silver," merely failing to notice their non-identity—*bhedāgraha*—due to memory-obscuration *smṛti-pramoṣa*). **(4) Self-awareness of cognition:** Kumārila denies direct self-awareness of cognition—cognition is inferred via **jñātatā** (the newly produced "knownness" quality on the external object); Prabhākara asserts **Triputī-pratyakṣavāda**—every cognition simultaneously self-illuminates (*svaprakāśa*) the knower (*pramātā*), known (*prameya*), and cognition (*pramā*).',
+          layer4_dialecticalObjections:
+            'Kumārila’s school mounts a sharp counter-attack against Prabhākara’s *kārya*-exclusivism and *akhyāti*: **(a)** If words only carry meaning when bound to an imperative (*anvitābhidhāna*), how do two friends converse about purely factual news ("A son has been born to you") or learn poetry where no command occurs? **(b)** Under *akhyāti*, if someone reaching for shell-silver merely *omits* noticing a difference rather than positively holding a false judgment, why would *negative absence of awareness* actively propel a person to run, bend down, and pick up the shell? Prabhākara retorts: **(a)** Even "A son is born" derives its communicative point from an implicit practical context (*artha/kārya* learned earlier through commands), and in Vedic exegesis, *siddhārtha* assertions would make the Veda redundant with perception/inference unless subordinated to *kārya*! **(b)** Active pursuit comes from the positive *similarity* between remembered silver and perceived luster combined with non-apprehension of difference (*bhedāgraha*), preserving the absolute *arthatantra* purity of every *anubhūti* without letting falsehood infect awareness itself.',
+          layer5_expertFrontierAndTrap:
+            'High-yield DU M.A. exam traps on Kumārila vs. Prabhākara: **(1)** Both schools accept *svataḥ-prāmāṇya*, *apauruṣeyatva*, external realism, and rejection of *Īśvara*—do NOT mistake Prabhākara for a Vedāntin or Nyāya *parataḥ-prāmāṇyavādin*! **(2)** Note the irony on *prāmāṇya*: Prabhākara’s *Akhyāti* means *no cognition as awareness is ever erroneous* (*sarvaṃ jñānaṃ pramāṇam*—recognizing *anubhūti* as infallibly object-bound), whereas Kumārila explicitly defines *aprāmāṇya* as extrinsic positive error (*viparītakhyāti*). **(3)** Compare how both schools impact *Vedānta*: Advaita later adopts Kumārila’s *Abhihitānvaya* (and *bhāṭṭa* *vyavahāra* epistemology) precisely because Kumārila grants *independent validity to siddhārtha (non-injunctive) statements* like *Tat Tvam Asi*, whereas Prabhākara’s strict *kārya-para* rule forces Upaniṣadic statements about *Sat/Brahman* to subordinate themselves to meditation injunctions (*upāsanā-vidhi*)!',
+          primarySource: 'Mīmāṃsā-sūtra Ch. 1; Śabara-bhāṣya (Jha 1933); Ślokavārttika Sūtras I–IV (Jha 1909); Ramulu (1990)',
+          recallAnchor: 'Kumārila = Artha/Siddhārtha + Bhāvanā + Abhihitānvaya + Viparītakhyāti + Jñātatā | Prabhākara = Kārya/Niyoga + Anvitābhidhāna + Akhyāti + Triputī.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u4_arg1',
+          title: 'Kumārila’s Regress Argument for Svataḥ-prāmāṇya',
+          proponent: 'Kumārila Bhaṭṭa',
+          sourceWork: 'Ślokavārttika, Sūtra II Codanā-sūtra (Jha 1909, pp. 27–88)',
+          premises: [
+            'P1 (Exhaustive Alternative): Either the validity (*prāmāṇya*) of a cognition is inherent and known intrinsically through the cognition’s own causal apparatus (*svataḥ*), or every cognition requires an external corroborating test (*parataḥ*, such as verifying a speaker’s reliability or practical success).',
+            'P2 (Infinite Regress of Extrinsicism): If cognition $C_1$ requires an external validating cognition $C_2$ to be known as true, then $C_2$ itself cannot be accepted as true without a further validating cognition $C_3$, and so on ad infinitum (*anavasthā*), preventing any knowledge from ever starting.',
+            'P3 (Authorless Veda Protection): Because the Veda is *apauruṣeya* (authorless), it lacks any human speaker whose character (*āptatva*) could be verified externally; thus if *parataḥ-prāmāṇya* held, Vedic *codanā* could never be authoritative.',
+          ],
+          bridgeRule:
+            'Since the extrinsic alternative generates an impossible epistemic regress (*anavasthā*), intrinsic validity must hold at the base.',
+          conclusion:
+            'Therefore, validity (*prāmāṇya*) arises and is apprehended intrinsically (*svataḥ*), while invalidity (*aprāmāṇya*) arises extrinsically (*parataḥ*) via causal defects (*kāraṇa-doṣa*) or sublating cognitions (*bādhaka*).',
+          classicObjection:
+            'Nyāya objects that people actually verify doubtful cognitions (e.g., testing water to see if it quenches thirst, *pravṛtti-sāmarthya*), proving validity is known extrinsically (*parataḥ*), and argues that *svataḥ-prāmāṇya* would make illusions impossible.',
+          counterReply:
+            'Kumārila replies that testing distant water merely *removes an occasional doubt* by confirming no defect interfered, and once we taste water, that taste-cognition itself is accepted *svataḥ* (stopping regress); illusions occur not because validity fails to be intrinsic, but because extrinsic *doṣas* distort cognition until exposed by a *bādhaka*.',
+        },
+        {
+          id: 'u4_arg2',
+          title: 'Exclusion of Perception and Defense of Autpattika Śabda for Dharma',
+          proponent: 'Jaimini, Śabara & Kumārila Bhaṭṭa',
+          sourceWork: 'Mīmāṃsā-sūtra 1.1.2, 1.1.4–5; Ślokavārttika Sūtras II–IV (Jha 1909, pp. 27–112)',
+          premises: [
+            'P1 (Nature of Perception, MS 1.1.4): Perception (*pratyakṣa*) arises from sense-organ contact with an already present, existent entity (*sat-saṃprayoga*) and therefore apprehends only what is currently present (*vidyamānopalambhanatvāt*).',
+            'P2 (Nature of Dharma, MS 1.1.2): Dharma is *bhaviṣyat* (an unseen moral *ought* / future beneficial fruit achieved through ritual) rather than a presently visible physical object; inference too depends on prior perception (*pratyakṣa-pūrvaka*).',
+            'P3 (Autpattika Relation, MS 1.1.5): The bond between eternal *śabda* and its meaning (*artha*) is innate/uncreated (*autpattika*) and free from human authorial defects (*apauruṣeya*).',
+          ],
+          bridgeRule:
+            'Because perception and perception-rooted inference are structurally confined to *vidyamāna* empirical entities, only an independent, authorless verbal injunction (*codanā*) can serve as *pramāṇa* for Dharma.',
+          conclusion:
+            'Therefore, perception is not the means of knowing Dharma (*apramāṇa* regarding Dharma, though fully valid for external objects), and Vedic *codanā* alone reveals Dharma infallibly.',
+          classicObjection:
+            'Buddhists and Vaiśeṣikas argue that word–meaning relations are purely human or divine conventions (*saṃketa*), and if *śabda* refers to unseen Dharma, why doesn’t a blind person trust random hearsay about unseen things?',
+          counterReply:
+            'Mīmāṃsā replies that convention (*saṃketa*) fails because an original convention-maker could never be witnessed without infinite regress of prior language; speakers only *discover* an eternal *autpattika* potency (*śakti*). Random human speech can err because of speaker defects (*vaktṛ-doṣa*), whereas *apauruṣeya* Vedic *codanā* has zero speaker defects and cannot be falsified by perception.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Codanā',
+          transliteration: 'चोदना',
+          tradition: 'Pūrva Mīmāṃsā',
+          literalMeaning: 'Impelling command / injunctive utterance',
+          technicalMeaning:
+            'The Vedic injunctive sentence (typically using optative/potential verbal endings like *yajeta*) that serves as the *sole pramāṇa* revealing Dharma and impelling an agent toward unseen moral/ritual ends (*MS 1.1.2*).',
+          contrastTerm: 'Pratyakṣa (restricted to present vidyamāna entities)',
+          sourceAnchor: 'Mīmāṃsā-sūtra 1.1.2; Ślokavārttika Sūtra II (Jha 1909, pp. 27–88)',
+        },
+        {
+          term: 'Svataḥ-prāmāṇya',
+          transliteration: 'स्वतःप्रामाण्य',
+          tradition: 'Pūrva Mīmāṃsā (Kumārila & Prabhākara)',
+          literalMeaning: 'Intrinsic validity',
+          technicalMeaning:
+            'Epistemological principle that cognitive truth both arises (*utpattau*) and is ascertained (*jñaptau*) from the cognition’s own causal conditions without needing external corroboration, while invalidity (*aprāmāṇya*) is extrinsic (*parataḥ*).',
+          contrastTerm: 'Parataḥ-prāmāṇya (Nyāya extrinsic validity)',
+          sourceAnchor: 'Ślokavārttika, Sūtra II Codanā-sūtra (Jha 1909, pp. 27–88)',
+        },
+        {
+          term: 'Arthatantra',
+          transliteration: 'अर्थतन्त्र',
+          tradition: 'Pūrva Mīmāṃsā',
+          literalMeaning: 'Governed by the real object / purpose / matter',
+          technicalMeaning:
+            'Principle that valid cognition and meaning are determined by real objective *artha* (objects, ends, facts) rather than arbitrary human whim (*puruṣa-tantra*); central to Kumārila’s defense of *siddhārtha* realism & *bhāvanā* against Prabhākara’s strict *kārya-tantra* (*niyoga*).',
+          contrastTerm: 'Puruṣatantra (wish-dependent) / Kāryatantra (imperative-only)',
+          sourceAnchor: 'Mīmāṃsā-sūtra Ch. 1; Ślokavārttika; Ramulu (1990)',
+        },
+        {
+          term: 'Autpattika',
+          transliteration: 'औत्पत्तिक',
+          tradition: 'Pūrva Mīmāṃsā',
+          literalMeaning: 'Co-original / innate / natural (glossed as nitya)',
+          technicalMeaning:
+            'Term in *Mīmāṃsā-sūtra* 1.1.5 characterizing the eternal, uncreated, non-conventional relation between Vedic words (*śabda*) and their meanings (*artha*), securing independence (*anapekṣatva*) of Vedic testimony.',
+          contrastTerm: 'Saṃketita / Kṛtaka (man-made or God-ordained convention in Nyāya)',
+          sourceAnchor: 'Mīmāṃsā-sūtra 1.1.5; Śabara-bhāṣya (Jha 1933, pp. 1–48)',
+        },
+        {
+          term: 'Apūrva',
+          transliteration: 'अपूर्व',
+          tradition: 'Pūrva Mīmāṃsā',
+          literalMeaning: 'Unprecedented / never before known by sense or inference',
+          technicalMeaning:
+            'The subtle, imperceptible moral-ritual potency generated by performing a Vedic injunction (*codanā*), bridging the temporal gap between a transient ritual act and its future remote fruit (e.g., *svarga*); lodged in *ātman* (Kumārila) or identical with *niyoga* (Prabhākara).',
+          contrastTerm: 'Dṛṣṭa-phala (immediately visible empirical effect)',
+          sourceAnchor: 'Mīmāṃsā-sūtra Ch. 1–2; Śabara-bhāṣya; Ślokavārttika',
+        },
+      ],
+    },
+  ],
+
+  assessments: {
+    // =========================================================================
+    // 24 DEEP MCQS (6 PER UNIT · BALANCED KEYS: 6 EACH OF 0, 1, 2, 3)
+    // =========================================================================
+    mcqs: [
+      // --- UNIT 1 (Keys: 0, 1, 2, 3, 0, 2) ---
+      {
+        id: 'u1_q1',
+        unitNumber: 1,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Nāsadīya-sūkta: Tad Ekam and Svadhā',
+        sourceAnchor: 'Ṛgveda 10.129.1–3; Panikkar (1977, pp. 54–59)',
+        stem: 'In the opening verses of the *Nāsadīya-sūkta* (Ṛgveda 10.129.1–2), how is the primordial reality *Tad Ekam* ("That One") characterized prior to the emergence of cosmic distinctions?',
+        options: [
+          'As breathing without air by its own intrinsic power (*svadhā*), transcending both *sat* (being) and *asat* (non-being)',
+          'As a personal anthropomorphic creator sitting outside an already existing primeval ocean (*salilam*)',
+          'As sheer absolute nothingness (*tucchya*) out of which existence later erupted by pure chance',
+          'As one of the Vedic *devāḥ* (gods) who later divided day and night by breathing air',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Ṛgveda 10.129.1–2 explicitly denies both *asat* and *sat*, death and immortality, and air/sky (*rajas*/*vyoman*), declaring that *Tad Ekam* breathed without wind (*ānīd avātam*) by its own inherent potency (*svadhayā*), with nothing else beyond it.',
+        teachingTakeaway:
+          'The *Nāsadīya-sūkta* transcends the *sat/asat* binary and locates cosmic origin in the gender-neutral, autonomous *Tad Ekam* operating via *svadhā*.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Theistic Anthropomorphism',
+            whyTempting:
+              'Verse 7 mentions an overseer (*adhyakṣa*) in the highest heaven, tempting readers to treat *Tad Ekam* in v. 2 as a personal craftsman standing beside pre-existing ocean water.',
+            refutation:
+              'In v. 2 *Tad Ekam* is strictly neuter and nothing exists beyond it (*tasmād dhānyan na paraḥ kiṃ canāsa*), and *salilam* in v. 3 is itself described as indistinguishable potential (*apraketa*), not an independent substance.',
+          },
+          2: {
+            trapName: 'Ex Nihilo / Void Reduction',
+            whyTempting:
+              'Verse 3 uses the word *tucchyena* ("by void/emptiness"), which can mislead students into thinking the hymn teaches creation out of absolute *asat*.',
+            refutation:
+              'Verse 1 explicitly opens with *nāsad āsīt* ("there was NOT non-being"), blocking *asadvāda*; *tucchya* merely veils latent becoming (*ābhu*), which is born through *tapas*.',
+          },
+          3: {
+            trapName: 'Deva Priority Confusion',
+            whyTempting:
+              'Later Vedic hymns celebrate gods like Indra or Viśvakarman as creators of heaven and earth.',
+            refutation:
+              'Verse 6 of the *Nāsadīya-sūkta* explicitly states that the gods (*devāḥ*) came *after* this creation (*arvāg asya visarjanena*), so no *deva* could pre-exist *Tad Ekam*.',
+          },
+        },
+      },
+      {
+        id: 'u1_q2',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Nāsadīya-sūkta: Kāma, Sages, and Closing Aporia',
+        sourceAnchor: 'Ṛgveda 10.129.4–7; Bręgiel-Pant (2021, pp. 17–36)',
+        stem: 'Which sequence accurately reflects the philosophical movement from verse 4 to verse 7 of the *Nāsadīya-sūkta* (Ṛgveda 10.129)?',
+        options: [
+          'Gods create *tapas* → *Kāma* creates *Tad Ekam* → Sages refute *svadhā* → Overseer issues certain dogma',
+          '*Kāma* (primal seed of mind) arises upon That → Sages discover the bond of *sat* in *asat* in their heart → Gods arrive after creation → Even the highest *adhyakṣa* may not know',
+          'Sages measure space from outside → *Asat* swallows *sat* → *Devāḥ* reveal the hymn to the overseer → *Tad Ekam* ceases to breathe',
+          '*Kāma* is rejected as illusion → *Vācārambhaṇa* replaces *svadhā* → Overseer confirms creation *ex nihilo*',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'In 10.129.4, Desire (*kāma*, *manaso retaḥ prathamam*) arises upon That, and sages searching in their heart find the bond of being in non-being (*sato bandhum asati*); vv. 6–7 point out that the gods are subsequent (*arvāg*) and conclude with the famous epistemic question: the overseer in highest heaven knows—"or perhaps even he does not know" (*yadi vā na veda*).',
+        teachingTakeaway:
+          'The hymn pivots from contemplative discovery (*hṛdi pratīṣyā*) to reflective humility about the limits of objectifying cosmogonic knowledge.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Causal Inversion',
+            whyTempting:
+              'Students recall *tapas*, *kāma*, *svadhā*, and *adhyakṣa* from the hymn and scramble their chronological order.',
+            refutation:
+              '*Tapas* appears in v. 3 before *kāma* (v. 4), *devāḥ* appear *after* creation (v. 6), and v. 7 ends in deliberate questioning (*yadi vā na veda*), not dogma.',
+          },
+          2: {
+            trapName: 'Dualistic Reification',
+            whyTempting:
+              'Verse 5 mentions a measuring cord (*raśmi*) stretched across above and below, sounding like external surveying.',
+            refutation:
+              'The hymn never claims *asat* destroys *sat* or that the gods taught the overseer; rather, *devāḥ* have no epistemic priority over origin.',
+          },
+          3: {
+            trapName: 'Upaniṣadic Anachronism',
+            whyTempting:
+              '*Vācārambhaṇa* and illusion belong to Unit 1’s next text (*Chāndogya Upaniṣad* 6 with Śaṃkara).',
+            refutation:
+              '*Vācārambhaṇa* is Uddālaka’s formula in *Chāndogya* 6.1.4, NOT in Ṛgveda 10.129, and the hymn affirms *kāma* as cosmic seed rather than dismissing it as illusion.',
+          },
+        },
+      },
+      {
+        id: 'u1_q3',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        questionType: 'Multi-Statement',
+        topic: 'Sad-vidyā and Refutation of Asadvāda',
+        sourceAnchor: 'Chāndogya Upaniṣad 6.2.1–4 & Śaṃkara-bhāṣya',
+        stem: 'Consider the following statements regarding *Sad-vidyā* in *Chāndogya Upaniṣad* 6.2 and Śaṃkara’s commentary:\nI. Uddālaka rejects the view that Being emerged from absolute Non-being by asking *"katham asataḥ saj jāyeta?"* (How could Being arise from Non-being?).\nII. The phrase *ekam evādvitīyam* implies that *Sat* required an independent inert *pradhāna* alongside itself as a co-material cause.\nIII. *Sat* reflects/wills (*tad aikṣata*) *"May I be many,"* sequentially manifesting *tejas* (fire), *āpaḥ* (water), and *annam* (food/earth).\nWhich of the above statements are correct?',
+        options: ['I and II only', 'II and III only', 'I and III only', 'I, II, and III'],
+        correctIndex: 2,
+        correctExplanation:
+          'Statements I and III accurately reproduce *Chāndogya* 6.2.1–4: Uddālaka rejects *asadvāda* ("How could Being be born from Non-being?") and teaches *tad aikṣata* emanating *tejas → āpaḥ → annam*. Statement II is false: *ekam evādvitīyam* explicitly rules out any second material or efficient cause (and Śaṃkara uses *īkṣaṇa* to refute Sāṃkhya’s insentient *pradhāna*).',
+        teachingTakeaway:
+          '*Sad-vidyā* defends intelligent, non-dual Being (*Sat*) as both material and efficient ground while dismissing *asadvāda*.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Sāṃkhya Co-Cause Conflation',
+            whyTempting:
+              'Sāṃkhya-influenced students sometimes insert *pradhāna*/*prakṛti* as the material partner of conscious *puruṣa* when reading Upaniṣadic creation.',
+            refutation:
+              'Śaṃkara’s *Bhāṣya* on *Chāndogya* 6.2.1–3 specifically uses *ekam evādvitīyam* and *īkṣaṇa* (willing) to *refute* Sāṃkhya’s dualism and insentient *pradhāna*.',
+          },
+          1: {
+            trapName: 'Omission of Anti-Asadvāda Core',
+            whyTempting:
+              'If a student accepts II mistakenly and recognizes III, they might pick II and III.',
+            refutation:
+              'Statement I directly quotes *Chāndogya* 6.2.2 (*katham asataḥ saj jāyeta*), whereas II directly contradicts *advitīyam* ("without a second").',
+          },
+          3: {
+            trapName: 'Uncritical Inclusion',
+            whyTempting:
+              'All three statements invoke genuine Sanskrit terms from the unit (*asataḥ saj jāyeta*, *ekam evādvitīyam*, *tad aikṣata*).',
+            refutation:
+              'Statement II reverses the meaning of *advitīyam*, which negates any co-material or auxiliary cause.',
+          },
+        },
+      },
+      {
+        id: 'u1_q4',
+        unitNumber: 1,
+        tier: 'Advanced',
+        questionType: 'Assertion-Reason',
+        topic: 'Vācārambhaṇa and Śaṃkara’s Critique of Pariṇāma',
+        sourceAnchor: 'Chāndogya Upaniṣad 6.1.4–6 & Śaṃkara-bhāṣya',
+        stem: '**Assertion [A]:** In Śaṃkara’s *Chāndogya-bhāṣya* on 6.1.4, the formula *vācārambhaṇaṃ vikāro nāmadheyam* establishes that finite modifications (*vikāra*) possess no independent substantial reality apart from *Sat*.\n**Reason [R]:** According to Śaṃkara, *Sat* undergoes a real intrinsic self-transformation (*pariṇāma*) in which clay ceases to exist whenever a pot is formed.',
+        options: [
+          'Both [A] and [R] are true, and [R] is the correct explanation of [A]',
+          'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A]',
+          '[A] is false, but [R] is true',
+          '[A] is true, but [R] is false',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          '[A] is true: Śaṃkara reads *vācārambhaṇa* (6.1.4) as proving that *vikāras* have no substantial reality (*vastvantaratva*) separate from their substrate *Sat*. [R] is false: Śaṃkara rejects real *pariṇāma* of *Sat* (and clay obviously does *not* cease to exist when molded into a pot—rather *mṛttikety eva satyam*, clay alone remains the truth!).',
+        teachingTakeaway:
+          'For Śaṃkara, *vācārambhaṇa* grounds *vivarta* (dependent name-and-form appearance on unchanged *Sat*), never real mutation (*pariṇāma*) that destroys the cause.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Pariṇāmavāda Confusion',
+            whyTempting:
+              'Because milk turning into curd is a common *Satkāryavāda* example in Sāṃkhya, students conflate Advaita’s *vācārambhaṇa* with *pariṇāma*.',
+            refutation:
+              'In *Chāndogya* 6.1.4 clay persists as clay (*mṛttikety eva satyam*) rather than turning into a completely transformed substance like curd, and Śaṃkara explicitly rejects real *pariṇāma* of immutable *Sat*.',
+          },
+          1: {
+            trapName: 'Partial Realist Compromise',
+            whyTempting:
+              'Students recognizing [A] as clearly true sometimes hesitate to mark [R] false when [R] uses familiar causal language (*pariṇāma*).',
+            refutation:
+              '[R] makes two factual errors: Śaṃkara denies *pariṇāma* of *Sat*, and Uddālaka’s clay analogy explicitly shows clay *remains* real rather than ceasing when a pot appears.',
+          },
+          2: {
+            trapName: 'Asatkāryavāda Inversion',
+            whyTempting:
+              'A Nyāya *Asatkāryavādin* believes a pot is a brand-new substance (*ārambhavāda*) distinct from clay.',
+            refutation:
+              '[A] accurately states Śaṃkara’s reading of *Chāndogya* 6.1.4, whereas Nyāya’s view is the exact *pūrvapakṣa* Uddālaka and Śaṃkara reject.',
+          },
+        },
+      },
+      {
+        id: 'u1_q5',
+        unitNumber: 1,
+        tier: 'Advanced',
+        questionType: 'Primary-Text',
+        topic: 'Trivṛtkaraṇa and the Chāndogya Illustrations (Dṛṣṭāntas)',
+        sourceAnchor: 'Chāndogya Upaniṣad 6.3–6.14 (Radhakrishnan pp. 450–465)',
+        stem: 'Which pairing accurately links a teaching in *Chāndogya Upaniṣad* Chapter 6 with its exact doctrinal point?',
+        options: [
+          '*Salt dissolved in water* (6.13) — illustrates that *Sat* is imperceptible to gross senses yet uniformly pervades every empirical aspect',
+          '*Trivṛtkaraṇa* (6.3–6.5) — teaches the fivefold combination (*pañcīkaraṇa*) of *ākāśa, vāyu, tejas, āpaḥ,* and *pṛthivī*',
+          '*Rivers flowing into the ocean* (6.10) — proves that unenlightened souls permanently attain *mokṣa* upon death',
+          '*Blindfolded traveler from Gandhāra* (6.14) — illustrates that self-study without any *ācārya* suffices to reach Brahman',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'In *Chāndogya* 6.13, salt dissolved in water can neither be seen nor touched by hand, yet tasting from any surface or depth proves it pervades the whole—modeling how subtle *Sat* (*aṇiman*) pervades all reality despite escaping gross sense-perception.',
+        teachingTakeaway:
+          'Each *Chāndogya* 6 *dṛṣṭānta* carries a precise philosophical function: salt = invisible universal pervasion; banyan seed = subtle root; honey/rivers = unconscious merger; Gandhāra = necessity of an *ācārya*.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Pañcīkaraṇa Retrojection',
+            whyTempting:
+              'Later Advaita primers (*Vedāntasāra*, *Pañcadaśī*) focus heavily on fivefold *pañcīkaraṇa*.',
+            refutation:
+              '*Chāndogya* 6.3–6.5 explicitly teaches **trivṛtkaraṇa** (tripartition of *tejas*, *āpaḥ*, and *annam* alone—red, white, and black), NOT fivefold *pañcīkaraṇa*.',
+          },
+          2: {
+            trapName: 'Unawakened-Merger Misreading',
+            whyTempting:
+              'Rivers losing individual names in the ocean sounds like final Advaitic liberation.',
+            refutation:
+              'Uddālaka explicitly contrasts 6.9–6.10: just as creatures merge into *Sat* in sleep or death *without knowing "I am Sat,"* they return again to become tiger, lion, or worm until awakened by *Tat Tvam Asi*.',
+          },
+          3: {
+            trapName: 'Guru-Erasure Trap',
+            whyTempting:
+              'Students sometimes over-emphasize immediate intuition and overlook the Upaniṣad’s pedagogical conditions.',
+            refutation:
+              'Chāndogya 6.14.2 explicitly draws the moral: *ācāryavān puruṣo veda* ("only one who has a teacher knows")—just as the blindfolded traveler needed a knowledgeable guide to remove the bandage.',
+          },
+        },
+      },
+      {
+        id: 'u1_q6',
+        unitNumber: 1,
+        tier: 'Expert',
+        questionType: 'Conceptual',
+        topic: 'Śaṃkara on Tat Tvam Asi and Sāmānādhikaraṇya',
+        sourceAnchor: 'Chāndogya Upaniṣad 6.8.7 & Śaṃkara-bhāṣya',
+        stem: 'How does Śaṃkara’s *Chāndogya-bhāṣya* interpret the predication *Tat Tvam Asi* ("That Thou Art") so that it avoids attributing finite suffering to Brahman while preserving non-duality?',
+        options: [
+          'As a figurative ritual injunction (*upāsanā-vidhi*) telling Śvetaketu to pretend he is *Sat* during meditation',
+          'As a *bhedābheda* union where Śvetaketu remains an eternally distinct dependent part inside a composite *Sat*',
+          'Via co-referentiality (*sāmānādhikaraṇya*) that sublates the contradictory limiting adjuncts (*upādhis* such as *saṃsāritva*) to reveal the pure witness (*pratyagātman*) as non-different from *Sat*',
+          'As establishing that physical food (*annam*) and mind (*manas*) are identical to ultimate *Tad Ekam*',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'In his *Chāndogya-bhāṣya* on 6.8.7ff., Śaṃkara explains *Tat Tvam Asi* via *sāmānādhikaraṇya* (co-referentiality canceling opposing qualifiers): negating Śvetaketu’s superimposed *saṃsāritva* (sorrowful finite agency) and Brahman’s external creator-adjunct reveals their identical non-dual essence—the inner witness (*pratyagātman*) = *Sat*.',
+        teachingTakeaway:
+          '*Tat Tvam Asi* asserts real ontological identity by stripping incompatible *upādhis* (*apavāda*), NOT metaphorical meditation or part–whole composition.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Mīmāṃsā Upāsanā Reduction',
+            whyTempting:
+              'Pūrva Mīmāṃsā routinely tries to convert Upaniṣadic *mahāvākyas* into injunctions to meditate (*upāsanā-vidhi*) because it thinks *siddhārtha* statements lack independent force.',
+            refutation:
+              'Śaṃkara fiercely rejects *upāsanā* here: pretending "I am Brahman" cannot cure real ignorance or remove sorrow, whereas direct factual knowledge (*vastutantra jñāna*) of identity destroys *avidyā*.',
+          },
+          1: {
+            trapName: 'Viśiṣṭādvaita / Bhedābheda Shift',
+            whyTempting:
+              'Later schools like Rāmānuja’s *Viśiṣṭādvaita* interpret *Tat Tvam Asi* as soul-as-body/mode of Brahman rather than strict identity.',
+            refutation:
+              'Śaṃkara explicitly excludes *bheda* and part–whole composition in *ekam evādvitīyam* and *vācārambhaṇa*, defending pure *advaita* identity.',
+          },
+          3: {
+            trapName: 'Subtle-Material Confabulation',
+            whyTempting:
+              'Chāndogya 6.5.4 states *annamayaṃ hi somya manaḥ* ("mind is made of food"), which is part of the same chapter.',
+            refutation:
+              'In *Chāndogya* 6.5–6.15, *manas*, *prāṇa*, and *vāk* belong to perishable *trivṛtkṛta* elements that merge back into *Sat* at death; *Tvam* ultimately points beyond *manas* to *Sat/Ātman*.',
+          },
+        },
+      },
+
+      // --- UNIT 2 (Keys: 1, 3, 0, 2, 1, 3) ---
+      {
+        id: 'u2_q1',
+        unitNumber: 2,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Meaning of Syāt in Syādvāda',
+        sourceAnchor: 'Syādvādamañjarī, Ch. 21–30 (Thomas 1960, pp. 129–165)',
+        stem: 'In Malliṣeṇa’s *Syādvādamañjarī*, what is the exact grammatical and philosophical force of the particle *syāt* in propositions like *syād asti*?',
+        options: [
+          'It expresses tentative probability ("perhaps it exists"), warning that human reason can never attain certainty',
+          'It is an indeclinable (*nipāta*) meaning *kathaṃcit* ("in a certain respect / conditionally"), indicating definite truth relative to a specified standpoint',
+          'It expresses total illusion (*mithyātva*), showing all worldly statements are ultimately false',
+          'It functions as an optative wish ("would that it existed!"), transforming metaphysics into ethical prayer',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Malliṣeṇa explicitly clarifies that in *Syādvāda*, *syāt* is an indeclinable (*avyaya/nipāta*) synonymous with *kathaṃcit* ("in some respect," *quodammodo* in F. W. Thomas’s title), conveying **definite, certain truth** bounded by specific parameters (*svacatuṣṭaya* vs. *paracatuṣṭaya*), NOT doubt (*saṃśaya*).',
+        teachingTakeaway:
+          '*Syādvāda* is conditional epistemic precision, never skeptical agnosticism.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Saṃśayavāda (Skepticism) Trap',
+            whyTempting:
+              'In ordinary Sanskrit grammar, *syāt* is the third-person singular optative of *as* ("it may be / perhaps"), making English "maybe-ism" a notorious misreading.',
+            refutation:
+              'Malliṣeṇa directly refutes *saṃśaya* (doubt): *syāt* here is an indeclinable expressing *anekānta* qualification (*kathaṃcit*), so "the pot *syād asti*" is completely certain regarding its clay-nature.',
+          },
+          2: {
+            trapName: 'Māyāvāda Projection',
+            whyTempting:
+              'Students equate multi-perspectival limits with Advaita’s dismissal of empirical claims as *mithyā*.',
+            refutation:
+              'Jainism is staunchly realist: external objects genuinely possess real attributes (*vastudharma*), and each qualified predicate truthfully reflects an objective facet.',
+          },
+          3: {
+            trapName: 'Optative Mood Literalism',
+            whyTempting:
+              'Optative forms in Sanskrit express wish (*vidhi/liṅ*), tempting a purely grammatical guess.',
+            refutation:
+              'Jaina logicians explicitly reclassify *syāt* inside *Syādvāda* as a semantic particle (*avyaya*) marking respect (*prakāra*), not an optative wish.',
+          },
+        },
+      },
+      {
+        id: 'u2_q2',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Anekāntavāda: Utpāda–Vyaya–Dhrauvya and Dravya–Paryāya',
+        sourceAnchor: 'Syādvādamañjarī, Ch. 21–30 (Thomas 1960, pp. 129–165)',
+        stem: 'According to *Anekāntavāda* as defended in *Syādvādamañjarī* (Ch. 21–30), how does a single real entity (*vastu*) combine permanence and change without contradiction?',
+        options: [
+          'Permanence belongs strictly to conventional illusion (*saṃvṛti*), while change belongs to ultimate reality (*paramārtha*)',
+          'Half of the entity’s atoms remain frozen forever while the other half continually vanish',
+          'Substance (*dravya*) changes into nothingness at every moment while modes (*paryāyas*) persist eternally',
+          'As substance (*dravya*) it persists (*dhrauvya*), while through its sequential modes (*paryāya*) it undergoes origination (*utpāda*) and cessation (*vyaya*)',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Following *Tattvārthasūtra* (*utpāda-vyaya-dhrauvya-yuktaṃ sat*), Malliṣeṇa demonstrates that every real entity integrates persisting substance (*dravya* = *dhrauvya*) with arising and perishing modes (*paryāya* = *utpāda* and *vyaya*), reconciling permanence and flux as inseparable aspects of one reality.',
+        teachingTakeaway:
+          '*Sat* in Jainism is triadic: origination (*utpāda*), cessation (*vyaya*), and persistence (*dhrauvya*) unified in *dravya–paryāya*.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Madhyamaka Two-Truths Borrowing',
+            whyTempting:
+              '*Saṃvṛti* and *paramārtha* are studied in Unit 3 right next to Unit 2.',
+            refutation:
+              'Jainism rejects the Buddhist reduction of permanence to *saṃvṛti*; both *dravya* and *paryāya* are mind-independent ontological realities.',
+          },
+          1: {
+            trapName: 'Spatial Partition Fallacy',
+            whyTempting:
+              'Students imagine avoiding contradiction by splitting an object spatially into "permanent halves" and "changing halves."',
+            refutation:
+              'The gold in a melted ring is *wholly* permanent as gold-*dravya* and *wholly* modified in ring/necklace-*paryāya*; *dravya* and *paryāya* are aspectually inseparable, not spatially halved.',
+          },
+          2: {
+            trapName: 'Dravya–Paryāya Reversal',
+            whyTempting:
+              'Contains the exact right Sanskrit terms (*dravya* and *paryāya*) with their predicates swapped.',
+            refutation:
+              'In Jaina metaphysics, *dravya* is the abiding substrate (*dhrauvya*), whereas *paryāya* denotes the arising and passing modal modifications (*utpāda-vyaya*).',
+          },
+        },
+      },
+      {
+        id: 'u2_q3',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        questionType: 'Multi-Statement',
+        topic: 'Saptabhaṅgī: Kramārpaṇa vs. Sahārpaṇa',
+        sourceAnchor: 'Syādvādamañjarī, Ch. 21–30 (Thomas 1960, pp. 129–165)',
+        stem: 'Examine the following statements regarding the sevenfold predication (*Saptabhaṅgī*) in Malliṣeṇa’s *Syādvādamañjarī*:\nI. The third predicate (*syād asti ca nāsti ca*) asserts existence and non-existence **successively** (*kramārpaṇa*).\nII. The fourth predicate (*syād avaktavyaḥ*) declares the object **inexpressible** because **simultaneous** presentation (*sahārpaṇa*) of affirmation and negation exceeds a single linguistic term.\nIII. *Avaktavya* means the object is completely unknowable by *pramāṇa* and falls outside all human cognition.\nWhich statements are correct?',
+        options: ['I and II only', 'II and III only', 'I and III only', 'I, II, and III'],
+        correctIndex: 0,
+        correctExplanation:
+          'Statements I and II accurately explain the key structural distinction preventing Bhaṅga 3 and Bhaṅga 4 from being redundant: *kramārpaṇa* (successive focus → *asti ca nāsti ca*) vs. *sahārpaṇa* (simultaneous intent → *avaktavya*). Statement III is false: Malliṣeṇa explicitly insists *avaktavya* means *not expressible in a single simultaneous word*, NOT unknowable (*aprameya*)—every facet remains fully cognizable by *pramāṇa*!',
+        teachingTakeaway:
+          'Bhaṅga 3 = *kramārpaṇa*; Bhaṅga 4 = *sahārpaṇa*; and *avaktavya* is a limit of linear speech, never agnosticism.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Ineffability Mysticism Trap',
+            whyTempting:
+              '"Inexpressible" (*avaktavya*) often sounds like Advaita’s *anirvacanīya* or mystical unknowability.',
+            refutation:
+              'Malliṣeṇa rejects absolute ineffability (*sarvathā avaktavya*): if it were literally unknowable/unspeakable, you couldn’t even state the fourth *bhaṅga*! It is specifically *simultaneous* expression that fails.',
+          },
+          2: {
+            trapName: 'Missing Sahārpaṇa Mechanism',
+            whyTempting:
+              'Accepting I while misreading *avaktavya* as absolute unknowability leads to selecting I and III.',
+            refutation:
+              'Statement II supplies the exact canonical mechanism (*sahārpaṇa*) generating *avaktavya*, whereas III contradicts Jaina realism.',
+          },
+          3: {
+            trapName: 'All-True Default Bias',
+            whyTempting:
+              'Both I and II look clearly scholarly, tempting students to assume III follows from *avaktavya*.',
+            refutation:
+              'In Jaina epistemology, *pramāṇa* grasps reality *directly*; speech alone falters when forced to fuse affirmative and negative intentions into one simultaneous word.',
+          },
+        },
+      },
+      {
+        id: 'u2_q4',
+        unitNumber: 2,
+        tier: 'Advanced',
+        questionType: 'Assertion-Reason',
+        topic: 'Refutation of Virodha via Svacatuṣṭaya and Paracatuṣṭaya',
+        sourceAnchor: 'Syādvādamañjarī, Ch. 21–30 (Thomas 1960, pp. 129–165)',
+        stem: '**Assertion [A]:** Malliṣeṇa maintains that affirming both *syād asti* and *syān nāsti* of the same pot does not violate the Law of Non-Contradiction (*avirodha*).\n**Reason [R]:** Existence (*asti*) is predicated strictly with reference to the pot’s *svacatuṣṭaya* (own substance, place, time, and nature), whereas non-existence (*nāsti*) is predicated strictly with reference to *paracatuṣṭaya* (other substance, place, time, and nature).',
+        options: [
+          'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A]',
+          '[A] is true, but [R] is false',
+          'Both [A] and [R] are true, and [R] is the correct explanation of [A]',
+          '[A] is false, but [R] is true',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Both [A] and [R] are true, and [R] gives the exact logical reason why *Syādvāda* avoids *virodha*: contradiction requires affirming and denying the same predicate in the *identical respect*, whereas *syād asti* holds under *svacatuṣṭaya* (e.g., clay-substance, present locus/time, pot-form) and *syān nāsti* holds under *paracatuṣṭaya* (e.g., gold, elsewhere, cloth-form).',
+        teachingTakeaway:
+          'Distinct respects (*svacatuṣṭaya* vs. *paracatuṣṭaya*) dissolve the *virodha* objection against *Saptabhaṅgī*.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Explanatory Disconnect Error',
+            whyTempting:
+              'Students sometimes assume *avirodha* depends purely on chronological change rather than the fourfold respect-matrix.',
+            refutation:
+              'Even at a *single instant*, a pot *is* via *svacatuṣṭaya* and *is not* via *paracatuṣṭaya*—so [R] directly explains [A].',
+          },
+          1: {
+            trapName: 'Catuṣṭaya Denial',
+            whyTempting:
+              'Students may confuse *svacatuṣṭaya* with Madhyamaka *catuṣkoṭi* and doubt whether Jainism uses it.',
+            refutation:
+              'The fourfold determinant (*dravya, kṣetra, kāla, bhāva*) divided into *sva-* and *para-catuṣṭaya* is the classic Jaina explanation of *bhaṅgas* 1 and 2.',
+          },
+          3: {
+            trapName: 'Dialetheist Misreading',
+            whyTempting:
+              'Modern paraconsistent interpreters sometimes treat *Saptabhaṅgī* as accepting true contradictions.',
+            refutation:
+              'Malliṣeṇa explicitly insists *Syādvāda* is *free of contradiction* (*avirodha*) precisely by disambiguating respects via *svacatuṣṭaya* and *paracatuṣṭaya*.',
+          },
+        },
+      },
+      {
+        id: 'u2_q5',
+        unitNumber: 2,
+        tier: 'Advanced',
+        questionType: 'Conceptual',
+        topic: 'Nayavāda, Pramāṇa, and Diagnosis of Ekāntavāda',
+        sourceAnchor: 'Syādvādamañjarī, Ch. 21–30 (Thomas 1960, pp. 129–165)',
+        stem: 'In Jaina *Nayavāda* as discussed by Malliṣeṇa, how do Advaita Vedānta’s pure-Being monism and Buddhist momentariness (*kṣaṇikatva*) arise as philosophical errors?',
+        options: [
+          'They rely entirely on sensory hallucinations that capture zero real features of the universe',
+          'They absolutize valid partial standpoints—*Saṃgraha / Dravyārthika-naya* (Advaita) and *Ṛjusūtra / Paryāyārthika-naya* (Buddhism)—into exclusive dogmas (*ekāntavāda / nayābhāsa*)',
+          'They mistake *pramāṇa* (complete knowledge) for *saptabhaṅgī* by adding too many conditions',
+          'They confuse *jīva* with *pudgala* while completely rejecting all epistemic standpoints',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Jainism diagnoses rival systems sympathetically yet firmly: each captures a partial truth (*naya*). Advaita inflates *Dravyārthika / Saṃgraha-naya* (focusing exclusively on pure universal Being) into *Saṃgraha-nayābhāsa*, while Buddhism inflates *Paryāyārthika / Ṛjusūtra-naya* (focusing solely on the fleeting present mode) into *Ṛjusūtra-nayābhāsa*.',
+        teachingTakeaway:
+          'A valid *naya* becomes a *nayābhāsa* the moment it excludes all complementary standpoints (*ekāntavāda*).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Total Dismissal Fallacy',
+            whyTempting:
+              'Polemical debates often dismiss rivals as 100% blind.',
+            refutation:
+              'Jaina *Nayavāda* is famous precisely for acknowledging that rival *darśanas* reflect real partial aspects (*ekadeśa*), erring only through exclusivity ("only this").',
+          },
+          2: {
+            trapName: 'Excess-Condition Reversal',
+            whyTempting:
+              'Uses the authentic contrast between *pramāṇa* and *saptabhaṅgī*.',
+            refutation:
+              'Advaita and Buddhism err by dropping *syāt* (unconditional *ekāntavāda*), NOT by adding too many conditions.',
+          },
+          3: {
+            trapName: 'Materialism Conflation',
+            whyTempting:
+              'Confusing *jīva* with *pudgala* describes Cārvāka materialism (*dehātmavāda*).',
+            refutation:
+              'Neither Advaita nor Madhyamaka/Buddhism identifies *jīva* with *pudgala* matter; their error in Jaina diagnosis is absolutizing *dravyārthika* vs. *paryāyārthika* standpoints.',
+          },
+        },
+      },
+      {
+        id: 'u2_q6',
+        unitNumber: 2,
+        tier: 'Expert',
+        questionType: 'Primary-Text',
+        topic: 'Jaina Theory of Jīva: Upayoga and Svadehaparimāṇa',
+        sourceAnchor: 'Syādvādamañjarī, Ch. 21–30 (Thomas 1960, pp. 129–165)',
+        stem: 'How does the Jaina concept of *Jīva* defend *svadehaparimāṇa* (coextensiveness with the physical body) against the Vedāntic/Nyāya objection that anything varying in size must be perishable (*anitya*)?',
+        options: [
+          'By asserting that the *Jīva* is actually a subtle physical lump of *pudgala* (matter) destroyed and recreated at each rebirth',
+          'By retreating to Nyāya’s view that the soul is all-pervading (*vibhu*) and only seems body-sized due to *manas*',
+          'By denying that *Jīva* ever experiences karma or occupies space in any mode whatsoever',
+          'By distinguishing *dravya* from *paryāya*: contraction and expansion (*saṃkoca-vikāsa*) of immaterial *pradeśas* (like lamplight filling different rooms) are modal changes preserving an indestructible, inherently conscious (*upayoga*) substance (*pariṇāmi-nitya*)',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Malliṣeṇa answers the *anitya* objection via *pariṇāmi-nityatva* and the lamp analogy (*pradīpavat*): the *jīva* is immaterial (*amūrta*) and inherently conscious (*upayoga*), possessing *asaṃkhyeya-pradeśas* whose contraction and expansion across bodies (ant to elephant) alter only its modal arrangement (*paryāya*), without adding, splitting, or destroying its soul-substance (*dravya*).',
+        teachingTakeaway:
+          'Jaina *Jīva* is *amūrta*, *upayoga*-defined, *pariṇāmi-nitya*, and *svadehaparimāṇa*—neither Cārvāka body-matter nor Nyāya *vibhu*.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Cārvāka Materialism Confusion',
+            whyTempting:
+              'Being "body-sized" makes students assume *jīva* is made of bodily matter (*pudgala*).',
+            refutation:
+              'Jainism categorizes *jīva* sharply against *ajīva* (*pudgala*); *jīva* is an eternal *amūrta* conscious substance that merely *co-extends* with its karmic body without turning into matter.',
+          },
+          1: {
+            trapName: 'Nyāya-Vaiśeṣika Capitulation',
+            whyTempting:
+              'Nyāya explains localized experience via *manas* inside an all-pervading (*vibhu*) soul.',
+            refutation:
+              'Jainism explicitly rejects *vibhu* souls because an omnipresent soul would be entangled everywhere at once and could not explain genuine bodily action and movement.',
+          },
+          2: {
+            trapName: 'Sāṃkhya Puruṣa Assimilation',
+            whyTempting:
+              'Sāṃkhya’s *puruṣa* is non-spatial and untouched by karma/activity.',
+            refutation:
+              'Unlike Sāṃkhya’s inactive witness, the Jaina *jīva* is genuinely *kartā* (agent) and *bhoktā* (experiencer) attracting and shedding real karmic *pudgala*.',
+          },
+        },
+      },
+
+      // --- UNIT 3 (Keys: 2, 0, 1, 3, 0, 1) ---
+      {
+        id: 'u3_q1',
+        unitNumber: 3,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Madhyamaka Meaning of Śūnyatā and Niḥsvabhāvatā',
+        sourceAnchor: 'MMK Ch. 1 & Prasannapadā (Sprung 1979, pp. 32–44)',
+        stem: 'In Nāgārjuna’s *Mūlamadhyamakakārikā* and Candrakīrti’s *Prasannapadā* (Ch. 1), what does *śūnyatā* ("emptiness") fundamentally signify?',
+        options: [
+          'Absolute nihilism (*ucchedavāda*): nothing exists at all, and moral karma or empirical causes are illusions',
+          'A hidden transcendent cosmic substrate underlying appearances, equivalent to Upaniṣadic *Sat*',
+          'Universal *niḥsvabhāvatā*—the complete absence of intrinsic, independent essence (*svabhāva*) in all entities precisely because they arise dependently (*pratītyasamutpāda*)',
+          'Pure subjective idealism holding that external tables exist solely inside an eternal creator mind',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'For Nāgārjuna and Candrakīrti, *śūnyatā* means **niḥsvabhāvatā** (lack of intrinsic, uncreated, independent essence *svabhāva*), which is *identical in import* to *pratītyasamutpāda*. Far from destroying everyday reality (nihilism), emptiness of *svabhāva* is the *necessary condition* for conventional causality, change, and liberation.',
+        teachingTakeaway:
+          '*Śūnyatā* = *Niḥsvabhāvatā* = *Pratītyasamutpāda* (never nihilism and never a secret cosmic Absolute).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Nihilist (*Ucchedavāda*) Misreading',
+            whyTempting:
+              'Essentialist *pūrvapakṣins* inside *Prasannapadā* routinely accuse Nāgārjuna of denying existence altogether.',
+            refutation:
+              'Candrakīrti refutes this repeatedly: *śūnyatā* denies *svabhāva* (intrinsic essence), NOT conventional existence (*saṃvṛti-satya*), causal efficacy, or moral practice.',
+          },
+          1: {
+            trapName: 'Vedāntic Absolutization Trap',
+            whyTempting:
+              'Because *Nāsadīya-sūkta* and *Chāndogya* are in Unit 1, students sometimes read *śūnyatā* as just another name for *Brahman/Tad Ekam*.',
+            refutation:
+              'Candrakīrti explicitly guards against reifying emptiness into a hidden essence or Absolute substratum; emptiness itself is empty of *svabhāva*.',
+          },
+          3: {
+            trapName: 'Yogācāra Conflation',
+            whyTempting:
+              'Yogācāra Buddhism (*Vijñānavāda*) critiques external realism by centering *citta/vijñāna*.',
+            refutation:
+              'Madhyamaka denies *svabhāva* equally to external objects *and* internal mind/consciousness (*vijñāna*), refusing mind-only essentialism.',
+          },
+        },
+      },
+      {
+        id: 'u3_q2',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Maṅgalācaraṇa: Eight Negations and Prapañcopaśama',
+        sourceAnchor: 'MMK Dedicatory Verses & Prasannapadā Ch. 1 (Sprung pp. 32–44)',
+        stem: 'Which pair accurately characterizes the **Eight Negations (*aṣṭa-niṣedha*)** qualifying *pratītyasamutpāda* at the opening of the *Mūlamadhyamakakārikā* as explained in *Prasannapadā* Ch. 1?',
+        options: [
+          '*Anirodham anutpādam* (no cessation, no arising), *anucchedam aśāśvatam* (no annihilation, no permanence), *anekārtham anānārtham* (no unity, no plurality), *anāgamam anirgamam* (no coming, no going)',
+          'No perception, no inference, no comparison, no testimony, no postulation, no non-apprehension, no memory, no doubt',
+          'No *jīva*, no *ajīva*, no *āsrava*, no *bandha*, no *saṃvara*, no *nirjarā*, no *mokṣa*, no *pudgala*',
+          'No *sat*, no *asat*, no *tejas*, no *āpaḥ*, no *annam*, no *manas*, no *prāṇa*, no *vāk*',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'The two opening *Maṅgalācaraṇa* verses of MMK explicitly define *pratītyasamutpāda*—revered as the stilling of conceptual proliferation (*prapañcopaśama*)—through four paired negations: *anirodham anutpādam, anucchedam aśāśvatam, anekārtham anānārtham, anāgamam anirgamam*.',
+        teachingTakeaway:
+          'The Eight Negations dismantle every essentialist extreme (change/stasis, annihilation/eternity, monism/pluralism, motion of essences) in one stroke.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Mīmāṃsā Pramāṇa Substitution',
+            whyTempting:
+              'Bhāṭṭa Mīmāṃsā accepts six *pramāṇas*, making an epistemic list look classical.',
+            refutation:
+              'Those are epistemological means of knowledge from Bhāṭṭa Mīmāṃsā/Advaita, not Nāgārjuna’s Eight Negations of *pratītyasamutpāda*.',
+          },
+          2: {
+            trapName: 'Jaina Tattva List Swap',
+            whyTempting:
+              'Lists authentic Sanskrit categories (*jīva, ajīva, āsrava, bandha...*) studied in Unit 2.',
+            refutation:
+              'Those are Jaina ontological/soteriological categories (*tattvas*), completely unrelated to the opening verses of MMK.',
+          },
+          3: {
+            trapName: 'Chāndogya Cosmology Mix-Up',
+            whyTempting:
+              'Borrows authentic elements (*tejas, āpaḥ, annam, manas...*) from Unit 1.',
+            refutation:
+              'Those belong to *Chāndogya Upaniṣad* 6.2–6.5, not Nāgārjuna’s *Maṅgalācaraṇa*.',
+          },
+        },
+      },
+      {
+        id: 'u3_q3',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        questionType: 'Multi-Statement',
+        topic: 'Catuṣkoṭi of Causation in MMK 1.1',
+        sourceAnchor: 'MMK 1.1 & Prasannapadā Ch. 1 (Sprung pp. 44–58)',
+        stem: 'Consider the following statements on Nāgārjuna’s refutation of causal origination in **MMK 1.1** (*na svato nāpi parato na dvābhyāṃ nāpy ahetutaḥ*):\nI. Self-origination (*svataḥ*) is rejected against Sāṃkhya because an already existing effect would have no need to arise again and would invite infinite regress.\nII. Other-origination (*parataḥ*) is rejected because if intrinsic "otherness" (*parabhāva*) sufficed for causation, anything (even darkness from a lamp) could arise from anything.\nIII. Acausal origination (*ahetutaḥ*) is praised by Candrakīrti as the true ultimate meaning of *śūnyatā*.\nWhich statements are correct?',
+        options: ['I only', 'I and II only', 'II and III only', 'I, II, and III'],
+        correctIndex: 1,
+        correctExplanation:
+          'Statements I and II faithfully reconstruct *Prasannapadā*’s arguments against *svataḥ* (Sāṃkhya *satkāryavāda*) and *parataḥ* (Nyāya/Abhidharma *parabhāva*). Statement III is false: MMK 1.1 explicitly **refutes** *ahetutaḥ* ("nor without a cause") because acausalism destroys empirical order and effort; *śūnyatā* is *dependent origination* (*pratītyasamutpāda*), the opposite of acausalism!',
+        teachingTakeaway:
+          'Refuting essentialist causes (*svataḥ/parataḥ*) never endorses acausalism (*ahetutaḥ*)—all four corners of *catuṣkoṭi* are negated.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Under-Selection of Parataḥ Critique',
+            whyTempting:
+              'Students may worry that rejecting *parataḥ* violates everyday observation of seeds producing sprouts.',
+            refutation:
+              'Candrakīrti explicitly shows *parataḥ* fails *precisely under essentialism* (where seed and sprout are intrinsically alien *parabhāvas*), leaving conventional dependence untouched.',
+          },
+          2: {
+            trapName: 'Acausalism = Emptiness Confusion',
+            whyTempting:
+              'Hearing that Nāgārjuna denies causal essences can tempt students to think things happen "without causes" (*ahetutaḥ*).',
+            refutation:
+              'The fourth horn of MMK 1.1 (*nāpy ahetutaḥ*) explicitly rejects uncaused arising; Madhyamaka champions conventional conditionality (*idampratyayatā*).',
+          },
+          3: {
+            trapName: 'Missing the Fourth Koṭi',
+            whyTempting:
+              'Students see "ahetutaḥ" and assume any anti-essentialist accepts no-cause.',
+            refutation:
+              'All four positions (*svataḥ, parataḥ, dvābhyām, ahetutaḥ*) are equally negated in MMK 1.1.',
+          },
+        },
+      },
+      {
+        id: 'u3_q4',
+        unitNumber: 3,
+        tier: 'Advanced',
+        questionType: 'Primary-Text',
+        topic: 'MMK 1.3 and 1.6: Svabhāva, Parabhāva, and Conditionality',
+        sourceAnchor: 'MMK 1.3, 1.6 & Prasannapadā Ch. 1 (Sprung pp. 58–66)',
+        stem: 'In **MMK 1.3** and **MMK 1.6**, how does Nāgārjuna dismantle the Ābhidharmika claim that entities arise dependent on external conditions (*pratyayas*)?',
+        options: [
+          'He concedes that entities lack *svabhāva* only so he can prove they possess *parabhāva* (intrinsic other-nature)',
+          'He argues that *pratyayas* produce effects only through an eternal invisible potency called *apūrva*',
+          'He maintains that only non-existent (*asat*) effects can receive causal assistance, whereas existent (*sat*) ones cannot',
+          'He demonstrates (1.3) that because no *svabhāva* exists in conditions, *parabhāva* cannot exist either, and (1.6) that neither an existent nor a non-existent entity can coherently take a condition',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'MMK 1.3 states: *na hi svabhāvo bhāvānāṃ pratyayādiṣu vidyate | avidyamāne svabhāve parabhāvo na vidyate* (without *svabhāva*, *parabhāva* itself vanishes, since *parabhāva* is simply the *svabhāva* of an "other"). MMK 1.6 adds: *naivāsato naiva sataḥ pratyayo ’rthasya yujyate*—an existent entity needs no condition, while a non-existent entity has nothing for a condition to belong to.',
+        teachingTakeaway:
+          'Denying *svabhāva* automatically collapses *parabhāva* (MMK 1.3), and neither *sat* nor *asat* can enter an essence-bearing causal relation (MMK 1.6).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Parabhāva Survival Trap',
+            whyTempting:
+              'Students misread "not *svabhāva*" as leaving "dependent *parabhāva*" intact as a positive category.',
+            refutation:
+              'MMK 1.3’s second half literally refutes this: *avidyamāne svabhāve parabhāvo na vidyate*—when own-essence is absent, other-essence does not exist either!',
+          },
+          1: {
+            trapName: 'Cross-Unit Term Intrusion',
+            whyTempting:
+              '*Apūrva* solves causal time-gaps in Unit 4 (Mīmāṃsā).',
+            refutation:
+              '*Apūrva* is a Mīmāṃsā category bridging Vedic ritual to future fruit, never a Madhyamaka explanation of *pratyayas*.',
+          },
+          2: {
+            trapName: 'Asatkāryavāda Half-Concession',
+            whyTempting:
+              'Nyāya *Asatkāryavāda* argues conditions act precisely to bring a non-existent effect into being.',
+            refutation:
+              'MMK 1.6 explicitly rejects *both* alternatives (*naivāsato naiva sataḥ*): if the effect is *asat*, "whose condition is it?" (*kasya pratyayaḥ*)—a non-entity cannot be helped!',
+          },
+        },
+      },
+      {
+        id: 'u3_q5',
+        unitNumber: 3,
+        tier: 'Advanced',
+        questionType: 'Assertion-Reason',
+        topic: 'Critique of the Four Pratyayas (MMK 1.2, 1.7–1.14)',
+        sourceAnchor: 'MMK 1.2, 1.7–1.14 & Prasannapadā Ch. 1 (Sprung pp. 58–75)',
+        stem: '**Assertion [A]:** In MMK 1.7–1.14, Nāgārjuna concludes that conditions (*hetu, ālambana, samanantara, adhipati*) are ultimately indistinguishable from non-conditions (*apratyayāḥ*) as far as producing essence-bearing effects (*phala*) goes.\n**Reason [R]:** Because the effect exists neither inside any single condition nor inside all conditions combined, and neither an un-ceased nor a ceased state can exercise essence-bearing causal power (*kriyā*).',
+        options: [
+          'Both [A] and [R] are true, and [R] is the correct explanation of [A]',
+          'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A]',
+          '[A] is true, but [R] is false',
+          '[A] is false, but [R] is true',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Both [A] and [R] are true, and [R] accurately tracks MMK 1.4 and 1.7–1.14: Nāgārjuna rules out *kriyā* (1.4), examines *hetu, ālambana, samanantara* (e.g. a ceased dharma cannot act as immediate antecedent, 1.9), and shows in 1.11–14 that *phala* lies neither in individual nor collective conditions, leaving essence-bearing conditions indistinguishable from *apratyayāḥ*.',
+        teachingTakeaway:
+          'If *phala* resides neither inside conditions singly nor jointly, essentialist *pratyayas* collapse into non-conditions (*apratyayāḥ*).',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Causal Reasoning Disconnect',
+            whyTempting:
+              'Students may recognize MMK 1.14’s conclusion in [A] without realizing [R] summarizes 1.4 and 1.9–1.13.',
+            refutation:
+              'The non-residence of *phala* in conditions singly/collectively (MMK 1.11–12) and the failure of ceased/un-arisen *samanantara* (1.9) and *kriyā* (1.4) are the exact premises supporting [A].',
+          },
+          2: {
+            trapName: 'Collective-Emergence Rescue Trap',
+            whyTempting:
+              'A realist might protest that while no single condition holds the effect, the *collection* (*sāmagrī*) produces it.',
+            refutation:
+              'MMK 1.11 explicitly blocks this: if the effect is in none of the conditions individually (*vyasteṣu*), how can it suddenly emerge from them collectively (*samasteṣu*)—just as zero oil per sand-grain yields zero oil from a pile of sand?',
+          },
+          3: {
+            trapName: 'Abhidharma Essentialist Reading',
+            whyTempting:
+              'Since Buddhism affirms the four *pratyayas* in Abhidharma, students hesitate to accept [A].',
+            refutation:
+              'MMK 1.14 explicitly concludes *phalābhāvād apratyayāḥ pratyayāḥ kutaḥ*—refuting essentialist *pratyayas*, while sparing conventional interdependence.',
+          },
+        },
+      },
+      {
+        id: 'u3_q6',
+        unitNumber: 3,
+        tier: 'Expert',
+        questionType: 'Conceptual',
+        topic: 'Candrakīrti vs. Bhāviveka: Prasaṅga, Prasajya-pratiṣedha, and Two Truths',
+        sourceAnchor: 'Prasannapadā Ch. 1 on MMK 1.1 (Sprung pp. 44–56)',
+        stem: 'Why does Candrakīrti defend Buddhapālita’s *prasaṅga* method against Bhāviveka’s demand for an autonomous syllogism (*svatantra-anumāna*) in *Prasannapadā* Ch. 1?',
+        options: [
+          'Because Candrakīrti accepts *svabhāva* at the conventional level (*saṃvṛti*) and thinks inference works only conventionally',
+          'Because a *svatantra* syllogism presupposes a shared *svabhāva*-characterized subject and reason (*hetu*) accepted by both debaters, whereas a Mādhyamika uses *prasaṅga* and non-implicative negation (*prasajya-pratiṣedha*) to expose contradictions in the opponent’s own commitments without asserting a *svabhāva*-thesis',
+          'Because Candrakīrti adopts *paryudāsa-pratiṣedha* so that negating *svataḥ* automatically proves *parataḥ*',
+          'Because Candrakīrti rejects the Two Truths (*saṃvṛti* and *paramārtha*) and relies solely on Vedic *codanā*',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'In *Prasannapadā* Ch. 1, Candrakīrti rejects Bhāviveka’s *svatantra* requirement because an essentialist opponent and a Mādhyamika do not share a common *svabhāva*-established *pakṣa* or *hetu*. Instead, Buddhapālita’s *prasaṅga* operates strictly through *prasajya-pratiṣedha* (non-implicative negation)—dissolving *na svataḥ* without endorsing *parataḥ* or any autonomous thesis.',
+        teachingTakeaway:
+          '*Prāsaṅgika* = *prasaṅga* + *prasajya-pratiṣedha* + zero *svabhāva* even conventionally.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Svātantrika Attribution Error',
+            whyTempting:
+              'Students confuse Bhāviveka’s view with Candrakīrti’s because both belong to Indian Madhyamaka.',
+            refutation:
+              'Accepting *svabhāva*/*svalakṣaṇa* conventionally is **Bhāviveka’s** (*Svātantrika*) move, which Candrakīrti explicitly dismantles.',
+          },
+          2: {
+            trapName: 'Paryudāsa vs. Prasajya Reversal',
+            whyTempting:
+              'Both Sanskrit negation terms appear directly in this exact section of *Prasannapadā* Ch. 1.',
+            refutation:
+              'Bhāviveka accused Buddhapālita of slipping into *paryudāsa* (implicative negation); Candrakīrti replies that *na svataḥ* is strictly **prasajya-pratiṣedha** (bare cancellation leaving zero counter-position).',
+          },
+          3: {
+            trapName: 'Total Category Mismatch',
+            whyTempting:
+              'Uses canonical syllabus terms (*Two Truths*, *codanā*) in a clean negative claim.',
+            refutation:
+              'Candrakīrti staunchly upholds the Two Truths (*saṃvṛti* and *paramārtha*) and rejects Vedic *codanā* as an essentialist authority.',
+          },
+        },
+      },
+
+      // --- UNIT 4 (Keys: 3, 2, 0, 1, 3, 2) ---
+      {
+        id: 'u4_q1',
+        unitNumber: 4,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Jaimini’s Dharmajijñāsā and Codanā (MS 1.1.1–2)',
+        sourceAnchor: 'Mīmāṃsā-sūtra 1.1.1–2; Ślokavārttika Sūtras I–II (Jha 1909)',
+        stem: 'In *Mīmāṃsā-sūtra* 1.1.2 (*codanālakṣaṇo ’rtho dharmaḥ*), why does Jaimini characterize Dharma as an *artha* whose sole *lakṣaṇa* (means/indicator) is *codanā*?',
+        options: [
+          'Because Dharma is a perceptible physical substance observed directly by yogic eyes',
+          'Because Dharma includes harmful black-magic rites like *śyena* so long as a priest commands them',
+          'Because *codanā* means rational inference (*anumāna*) independent of all Vedic sentences',
+          'Because Dharma is a beneficial, non-injurious end (*artha*) pertaining to future/unseen duty (*bhaviṣyat*) that can only be known through authorless Vedic injunction (*codanā*)',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'MS 1.1.2 defines Dharma via two crucial terms: *codanā* (Vedic injunctive statement, the *only* epistemic indicator of unseen duty) and *artha* (genuine human good/beneficial end, distinguishing true Dharma like *jyotiṣṭoma* from harmful *abhicāra* rites like *śyena*, which produce harm/*anartha*).',
+        teachingTakeaway:
+          '*Codanā* supplies epistemic access; *artha* restricts Dharma to beneficial, non-destructive injunctions.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Yogic Perception Trap',
+            whyTempting:
+              'Nyāya and Yoga grant yogic intuition access to subtle moral realities.',
+            refutation:
+              'Kumārila explicitly rejects *yogipratyakṣa* as a source of Dharma in *Ślokavārttika* Sūtra IV (*Pratyakṣa-sūtra*), insisting only Vedic *codanā* reveals Dharma.',
+          },
+          1: {
+            trapName: 'Śyena Inclusion Trap',
+            whyTempting:
+              'The *śyena* sacrifice actually appears in Vedic injunctions ("One wishing to kill an enemy should offer *śyena*").',
+            refutation:
+              'Śabara and Kumārila explicitly point out that Jaimini added the word **artha** in 1.1.2 precisely to *exclude* harmful rites like *śyena*, which constitute *anartha*/*adharma* despite injunctive form.',
+          },
+          2: {
+            trapName: 'Rationalist Reversal',
+            whyTempting:
+              'Students equate "means of knowledge" with reason/inference.',
+            refutation:
+              'MS 1.1.3–4 show inference depends on perception and therefore fails to reveal Dharma; *codanā* strictly denotes Vedic injunctive *śabda*.',
+          },
+        },
+      },
+      {
+        id: 'u4_q2',
+        unitNumber: 4,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Exclusion of Perception from Dharma (MS 1.1.4 & Ślokavārttika IV)',
+        sourceAnchor: 'Mīmāṃsā-sūtra 1.1.4; Ślokavārttika Sūtra IV (Jha 1909, pp. 77–112)',
+        stem: 'What dual philosophical work does *Mīmāṃsā-sūtra* 1.1.4 (*sat-saṃprayoge puruṣasyendriyāṇāṃ buddhi-janma tat pratyakṣam animittaṃ vidyamānopalambhanatvāt*) perform in Kumārila’s *Ślokavārttika* Sūtra IV?',
+        options: [
+          'It denies external objects altogether, agreeing with Buddhist *śūnyavāda* that perception is illusory',
+          'It declares that perception is the highest *pramāṇa* for Dharma while Vedic *codanā* is secondary',
+          'It affirms realist external existence via sense-contact with an existent object (*sat-saṃprayoga*), yet disqualifies perception from revealing Dharma because perception grasps only presently existing entities (*vidyamānopalambhanatvāt*)',
+          'It argues that only *nirvikalpaka* perception is valid while *savikalpaka* perception falsifies reality',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'MS 1.1.4 performs a brilliant two-sided move: **(1)** by defining *pratyakṣa* as born of contact with an *existent object* (*sat-saṃprayoga*), it locks in anti-idealist realism; **(2)** by adding *vidyamānopalambhanatvāt* ("because it apprehends only what is currently present"), it bars perception from judging or contradicting unseen, future *dharma* revealed by *codanā*.',
+        teachingTakeaway:
+          'MS 1.1.4 affirms empirical realism (*sat-saṃprayoga*) while fencing perception out of Dharma (*vidyamānopalambhanatvāt*).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Anti-Realist Confusion',
+            whyTempting:
+              'Seeing *animittam* ("not a means") can fool students into thinking Mīmāṃsā distrusts sense-perception generally.',
+            refutation:
+              '*Pratyakṣa* is *animittam* ONLY regarding *Dharma*; for empirical objects, *sat-saṃprayoga* makes perception completely reliable.',
+          },
+          1: {
+            trapName: 'Empiricist Inversion',
+            whyTempting:
+              'Cārvāka treats *pratyakṣa* as supreme.',
+            refutation:
+              'MS 1.1.4 directly says *tat pratyakṣam animittam* ("that perception is NOT the means [for Dharma]").',
+          },
+          3: {
+            trapName: 'Dignāga / Buddhist Epistemology Intrusion',
+            whyTempting:
+              'Dignāga and Dharmakīrti treat *nirvikalpaka* (non-conceptual grasp of *svalakṣaṇa*) as alone valid and *savikalpaka* as conceptual error.',
+            refutation:
+              'Kumārila’s *Ślokavārttika* Sūtra IV explicitly *defends* **both** *nirvikalpaka* and *savikalpaka* perception as fully valid cognitions of real universals and particulars!',
+          },
+        },
+      },
+      {
+        id: 'u4_q3',
+        unitNumber: 4,
+        tier: 'Intermediate',
+        questionType: 'Multi-Statement',
+        topic: 'Svataḥ-prāmāṇya vs. Parataḥ-aprāmāṇya in Ślokavārttika II',
+        sourceAnchor: 'Ślokavārttika, Sūtra II Codanā-sūtra (Jha 1909, pp. 27–88)',
+        stem: 'Consider the following statements regarding Kumārila Bhaṭṭa’s *Svataḥ-prāmāṇya* theory in *Ślokavārttika* Sūtra II:\nI. Both the origination (*utpatti*) and ascertainment (*jñapti*) of cognitive validity (*prāmāṇya*) are intrinsic (*svataḥ*) to the cognition itself.\nII. Making validity extrinsic (*parataḥ*) generates an infinite regress (*anavasthā*) of validating cognitions.\nIII. Invalidity (*aprāmāṇya*) is also intrinsic (*svataḥ*) whenever a cognition occurs without defects.\nWhich statements are correct?',
+        options: ['I and II only', 'II and III only', 'I and III only', 'I, II, and III'],
+        correctIndex: 0,
+        correctExplanation:
+          'Statements I and II state Kumārila’s exact thesis and his anti-Nyāya regress proof: validity arises and is known *svataḥ*, stopping *anavasthā* and shielding the *apauruṣeya* Veda. Statement III is false: Kumārila explicitly holds that **aprāmāṇya (invalidity) is extrinsic (*parataḥ*)**, caused by *kāraṇa-doṣa* (causal defects) and discovered via a *bādhaka-pratyaya* (sublating cognition).',
+        teachingTakeaway:
+          'Kumārila’s symmetry-breaker: *prāmāṇya* = *svataḥ* (utpatti & jñapti); *aprāmāṇya* = *parataḥ* (doṣa & bādhaka).',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Buddhist Asymmetry Swap',
+            whyTempting:
+              'Classical Indian epistemology contrasts Mīmāṃsā (*prāmāṇya svataḥ, aprāmāṇya parataḥ*) with Buddhism (*aprāmāṇya svataḥ, prāmāṇya parataḥ*).',
+            refutation:
+              'Holding invalidity intrinsic (*svataḥ*) is the rival *Buddhist* position in standard doxographies—the exact opposite of Kumārila!',
+          },
+          2: {
+            trapName: 'Sāṃkhya Both-Svataḥ Confusion',
+            whyTempting:
+              'Sāṃkhya is sometimes classified as accepting both *svataḥ*.',
+            refutation:
+              'Kumārila insists error requires positive extrinsic defects (*kāraṇa-doṣa*), so *aprāmāṇya* is strictly *parataḥ*.',
+          },
+          3: {
+            trapName: 'Over-Generalization of Svataḥ',
+            whyTempting:
+              'Seeing "svataḥ" twice makes students assume everything about cognition is *svataḥ*.',
+            refutation:
+              'Statement III explicitly contradicts Kumārila’s foundational *parataḥ-aprāmāṇya* doctrine.',
+          },
+        },
+      },
+      {
+        id: 'u4_q4',
+        unitNumber: 4,
+        tier: 'Advanced',
+        questionType: 'Assertion-Reason',
+        topic: 'Autpattika Word–Meaning Relation and Apauruṣeyatva (MS 1.1.5)',
+        sourceAnchor: 'Mīmāṃsā-sūtra 1.1.5; Śabara-bhāṣya (Jha 1933, pp. 1–48)',
+        stem: '**Assertion [A]:** According to Jaimini (*MS* 1.1.5) and Śabara, the relation between word (*śabda*) and meaning (*artha*) is eternal and uncreated (*autpattika / nitya*), not established by human or divine convention (*saṃketa*).\n**Reason [R]:** If linguistic meaning depended on an original convention-maker (human or *Īśvara*), establishing that convention would already presuppose an earlier language, triggering infinite regress (*anavasthā*) and making Vedic authority *pauruṣeya* (speaker-dependent).',
+        options: [
+          'Both [A] and [R] are true, but [R] is NOT the correct explanation of [A]',
+          'Both [A] and [R] are true, and [R] is the correct explanation of [A]',
+          '[A] is true, but [R] is false',
+          '[A] is false, but [R] is true',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Both [A] and [R] are true, and [R] gives Mīmāṃsā’s exact argument against Nyāya’s *saṃketavāda* (conventionalism): an original convention cannot be made without already using intelligible speech (regress), and admitting a personal *Īśvara* as author reduces the Veda to *pauruṣeya* testimony subject to verification and circularity.',
+        teachingTakeaway:
+          '*Autpattika* (*nitya* relation) + *Apauruṣeyatva* + *Svataḥ-prāmāṇya* form a single airtight triad protecting Vedic *codanā*.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Missing the Regress Link',
+            whyTempting:
+              'Students may view *autpattika* merely as scriptural dogma without seeing its philosophical regress defense.',
+            refutation:
+              'Śabara and Kumārila explicitly use the impossibility of witnessing an original convention-maker (*anavasthā*) and freedom from *pauruṣeya* fallibility to justify [A].',
+          },
+          2: {
+            trapName: 'Nyāya Īśvara-Saṃketa Projection',
+            whyTempting:
+              'Nyāya holds that God (*Īśvara*) creates *saṃketa* (word–meaning conventions) at cosmic dawn without human regress.',
+            refutation:
+              'Mīmāṃsā explicitly *rejects* *Īśvara*’s authorship and divine *saṃketa* in MS Ch. 1, proving [R] accurately reflects Mīmāṃsā’s own reason.',
+          },
+          3: {
+            trapName: 'Conventionalist Misreading of MS 1.1.5',
+            whyTempting:
+              'Modern linguistics assumes words are arbitrary conventions.',
+            refutation:
+              'MS 1.1.5 literally says *autpattikas tu śabdasyārthena saṃbandhaḥ*, which Śabara defines as *nitya* (innate/eternal), directly confirming [A].',
+          },
+        },
+      },
+      {
+        id: 'u4_q5',
+        unitNumber: 4,
+        tier: 'Advanced',
+        questionType: 'Conceptual',
+        topic: 'Kumārila vs. Prabhākara: Arthatantra, Śābdabodha, and Khyāti',
+        sourceAnchor: 'Mīmāṃsā-sūtra Ch. 1; Ślokavārttika; Ramulu (1990)',
+        stem: 'Which option accurately pairs **Kumārila Bhaṭṭa’s (Bhāṭṭa)** positions against **Prabhākara Miśra’s (Prābhākara)** positions in their Mīmāṃsā Ch. 1 debate?',
+        options: [
+          'Kumārila: *Anvitābhidhānavāda*, *Akhyāti*, *Triputī-pratyakṣa* | Prabhākara: *Abhihitānvayavāda*, *Viparītakhyāti*, *Jñātatā*',
+          'Kumārila: *Parataḥ-prāmāṇya*, *Sphoṭavāda*, *Īśvara-saṃketa* | Prabhākara: *Svataḥ-prāmāṇya*, *Varṇavāda*, *Autpattika*',
+          'Kumārila: *Prasaṅga*, *Śūnyatā*, *Saṃvṛti* | Prabhākara: *Svatantra*, *Parabhāva*, *Paramārtha*',
+          'Kumārila: *Abhihitānvayavāda*, *Viparītakhyāti*, *Jñātatā* (inferred cognition), and *Bhāvanā* / *Siddhārtha* realism | Prabhākara: *Anvitābhidhānavāda*, *Akhyāti*, *Triputī* (self-luminous cognition), and strict *Kārya / Niyoga* priority',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Option D captures the exact canonical division between the two Mīmāṃsā masters: Kumārila defends *Abhihitānvaya*, *Viparītakhyāti*, inferred *jñātatā*, and independent objective *artha/bhāvanā* (*siddhārtha* validity); Prabhākara defends *Anvitābhidhāna*, *Akhyāti* (non-apprehension of difference *bhedāgraha*), *Triputī-saṃvit*, and *kārya/niyoga*-exclusivity.',
+        teachingTakeaway:
+          'Memorize the fourfold Bhāṭṭa vs. Prābhākara axis: *Abhihitānvaya / Viparītakhyāti / Jñātatā / Bhāvanā* vs. *Anvitābhidhāna / Akhyāti / Triputī / Niyoga*.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'School Inversion Trap',
+            whyTempting:
+              'Every technical term in Option A is 100% genuine Mīmāṃsā, simply flipped between the two founders.',
+            refutation:
+              '*Abhihitānvaya*, *Viparītakhyāti*, and *Jñātatā* belong to **Kumārila**; *Anvitābhidhāna*, *Akhyāti*, and *Triputī* belong to **Prabhākara**.',
+          },
+          1: {
+            trapName: 'Nyāya / Grammarian Attribution',
+            whyTempting:
+              'Pairs real Indian philosophical doctrines while falsely saddling Kumārila with rival schools.',
+            refutation:
+              'Kumārila fiercely *refutes* *parataḥ-prāmāṇya* (Nyāya), *sphoṭavāda* (Bhartṛhari), and *Īśvara-saṃketa* (Nyāya).',
+          },
+          2: {
+            trapName: 'Unit 3 Madhyamaka Intrusion',
+            whyTempting:
+              'Uses exact Madhyamaka debate terms (*Prasaṅga* vs. *Svatantra*).',
+            refutation:
+              'That contrast belongs to Candrakīrti vs. Bhāviveka in Unit 3, not Kumārila vs. Prabhākara.',
+          },
+        },
+      },
+      {
+        id: 'u4_q6',
+        unitNumber: 4,
+        tier: 'Expert',
+        questionType: 'Multi-Statement',
+        topic: 'Bhāṭṭa vs. Prābhākara on Arthatantra, Siddhārtha, and Cognitive Error',
+        sourceAnchor: 'Mīmāṃsā-sūtra Ch. 1; Ślokavārttika Sūtras II–IV; Ramulu (1990)',
+        stem: 'Analyze the deeper philosophical clash between Kumārila and Prabhākara over **Arthatantra** and cognitive infallibility:\nI. Because Prabhākara insists every experience (*anubhūti*) is strictly determined by a real object (*arthatantra*), he adopts *Akhyāti*, holding that error is merely a failure to distinguish two real cognitions (*bhedāgraha*) rather than a false positive judgment.\nII. Prabhākara maintains that declarative Vedic sentences expressing pre-existing facts (*siddhārtha*) possess independent *prāmāṇya* completely unrelated to any imperative action (*kārya*).\nIII. Kumārila allows genuine positive misapprehension (*viparītakhyāti* caused by extrinsic *kāraṇa-doṣa*) while still affirming that objective *artha* and goal-oriented *bhāvanā* govern meaningful discourse (including *siddhārtha* assertions).\nWhich statements are correct?',
+        options: ['I and II only', 'II and III only', 'I and III only', 'I, II, and III'],
+        correctIndex: 2,
+        correctExplanation:
+          'Statements I and III accurately capture the deepest symmetry and divergence in Bhāṭṭa–Prābhākara epistemology: Prabhākara’s *Akhyāti* protects *every* awareness as true to its real *artha* (*sarvaṃ jñānaṃ pramāṇam* via *bhedāgraha*), while Kumārila accepts positive error (*viparītakhyāti*) yet champions *siddhārtha* validity and *bhāvanā*. Statement II reverses Prabhākara’s famous *kārya-para* dogma: it is **Kumārila** (and later Advaita!) who defends *siddhārtha* sentences, whereas **Prabhākara** insists *only* imperatives (*kārya/niyoga*) carry independent Vedic meaning!',
+        teachingTakeaway:
+          'Prabhākara makes *cognition* infallible (*Akhyāti*) while restricting *Vedic meaning* to *kārya*; Kumārila allows *error* (*Viparītakhyāti*) while broadening *meaning* to *siddhārtha* & *bhāvanā*.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Siddhārtha School Swap',
+            whyTempting:
+              'Students knowing Prabhākara is hyper-realist assume he also validates purely factual *siddhārtha* sentences independently.',
+            refutation:
+              'Prabhākara’s *Anvitābhidhāna* theory explicitly denies independent Vedic validity to *siddhārtha* statements unless connected to an imperative *kārya/niyoga*!',
+          },
+          1: {
+            trapName: 'Missing Akhyāti–Arthatantra Link',
+            whyTempting:
+              'Mistakenly pairing II and III attributes Kumārila’s *siddhārtha* thesis to Prabhākara.',
+            refutation:
+              'Statement I is one of Prabhākara’s signature doctrines, whereas Statement II contradicts *Anvitābhidhānavāda*.',
+          },
+          3: {
+            trapName: 'Syncretic Conflation',
+            whyTempting:
+              'All three statements sound sophisticated and sympathetic to Mīmāṃsā realism.',
+            refutation:
+              'Statement II directly assigns Kumārila’s (*and Advaita’s*) *siddhārtha* defense to Prabhākara, erasing the single sharpest hermeneutic rift between the two schools.',
+          },
+        },
+      },
+    ],
+
+    // =========================================================================
+    // 4 MATCHING COLUMN SETS (1 PER UNIT · 5 PAIRS EACH)
+    // =========================================================================
+    matchingColumns: [
+      {
+        id: 'u1_m1',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        title: 'Unit 1 Match: Vedic Cosmogenesis & Chāndogya Non-Dualism',
+        instruction:
+          'Match each Vedic/Upaniṣadic concept or illustration in List I with its exact canonical role in List II.',
+        columnAHeader: 'Vedic / Upaniṣadic Term',
+        columnBHeader: 'Canonical Philosophical Function',
+        pairs: [
+          {
+            id: 'u1_m1_p1',
+            left: '*Tad Ekam* (Ṛgveda 10.129.2)',
+            right: 'Breathing windlessly by svadhā prior to sat and asat',
+            rationale:
+              'In *Nāsadīya-sūkta* 10.129.2, *Tad Ekam* breathes without air (*ānīd avātam*) through its own autonomous potency (*svadhā*) before cosmic categories emerge.',
+          },
+          {
+            id: 'u1_m1_p2',
+            left: '*Kāma* (Ṛgveda 10.129.4)',
+            right: 'Primal seed of mind linking being and non-being',
+            rationale:
+              'Verse 4 identifies Desire (*kāma*) as *manaso retaḥ prathamam* (first seed of mind), where sages found the bond of *sat* in *asat*.',
+          },
+          {
+            id: 'u1_m1_p3',
+            left: '*Vācārambhaṇa* (Chāndogya 6.1.4)',
+            right: 'Modifications as mere verbal designations on real Sat',
+            rationale:
+              'Uddālaka’s clay, gold, and iron examples establish that *vikāras* (pots, ornaments) are *vācārambhaṇaṃ nāmadheyam*, while the substrate alone is true (*satyam*).',
+          },
+          {
+            id: 'u1_m1_p4',
+            left: '*Trivṛtkaraṇa* (Chāndogya 6.3–6.5)',
+            right: 'Tripartition of fire, water, and earth in every compound',
+            rationale:
+              '*Sat* enters *tejas, āpaḥ,* and *annam* as *jīva* and makes each threefold, leaving red (*tejas*), white (*āpaḥ*), and black (*annam*) as all that constitutes empirical objects.',
+          },
+          {
+            id: 'u1_m1_p5',
+            left: '*Nyagrodha-phala* (Chāndogya 6.12)',
+            right: 'Giant banyan tree arising from an invisible subtle essence',
+            rationale:
+              'Splitting the tiny banyan seed reveals "nothing" to gross sight, demonstrating how the imperceptible *aṇiman* (*Sat*) sustains the vast visible cosmos (*Tat Tvam Asi*).',
+          },
+        ],
+      },
+      {
+        id: 'u2_m1',
+        unitNumber: 2,
+        tier: 'Advanced',
+        title: 'Unit 2 Match: Syādvādamañjarī — Saptabhaṅgī, Nayavāda & Jīva',
+        instruction:
+          'Match each Jaina logical or ontological category in List I with its precise technical definition in List II.',
+        columnAHeader: 'Jaina Technical Term',
+        columnBHeader: 'Precise Philosophical Definition',
+        pairs: [
+          {
+            id: 'u2_m1_p1',
+            left: '*Syād asti* (First *bhaṅga*)',
+            right: 'Affirmation conditioned by svacatuṣṭaya (own substance, locus, time, nature)',
+            rationale:
+              'Bhaṅga 1 affirms definite existence strictly under the entity’s own fourfold determinants (*svadravya, svakṣetra, svakāla, svabhāva*), avoiding false absolutism.',
+          },
+          {
+            id: 'u2_m1_p2',
+            left: '*Syād avaktavyaḥ* (Fourth *bhaṅga*)',
+            right: 'Inexpressibility under simultaneous assertion of existence and non-existence (sahārpaṇa)',
+            rationale:
+              'Distinct from Bhaṅga 3 (*kramārpaṇa*), Bhaṅga 4 reflects *sahārpaṇa*: linear speech cannot jointly articulate both *asti* and *nāsti* in a single simultaneous term.',
+          },
+          {
+            id: 'u2_m1_p3',
+            left: '*Dravyārthika-naya*',
+            right: 'Standpoint privileging persisting substance over changing modes',
+            rationale:
+              'The substantival standpoint grasps enduring unity (*dhrauvya*); absolutized into *nayābhāsa*, it produces Advaita’s pure-Being *ekānta*.',
+          },
+          {
+            id: 'u2_m1_p4',
+            left: '*Paryāyārthika-naya*',
+            right: 'Standpoint privileging fleeting modes and origination-cessation',
+            rationale:
+              'The modal standpoint grasps dynamic change (*utpāda-vyaya*); absolutized into *nayābhāsa*, it yields Buddhist momentariness (*kṣaṇabhanga*).',
+          },
+          {
+            id: 'u2_m1_p5',
+            left: '*Upayoga* & *Svadehaparimāṇa*',
+            right: 'Essential cognitive awareness of a soul coextensive with its body',
+            rationale:
+              'Jaina *Jīva* is defined intrinsically by *upayoga* (*jñāna/darśana*) and modally expands/contracts its *pradeśas* like lamplight to fill whichever body it occupies.',
+          },
+        ],
+      },
+      {
+        id: 'u3_m1',
+        unitNumber: 3,
+        tier: 'Advanced',
+        title: 'Unit 3 Match: Madhyamaka Critique of Causation & Pratyayas (MMK Ch. 1)',
+        instruction:
+          'Match each Madhyamaka category or refuted thesis from *MMK* Ch. 1 and *Prasannapadā* in List I with its exact analysis in List II.',
+        columnAHeader: 'Madhyamaka Term / Thesis',
+        columnBHeader: 'Prasannapadā Analysis',
+        pairs: [
+          {
+            id: 'u3_m1_p1',
+            left: '*Svataḥ utpāda* (MMK 1.1)',
+            right: 'Self-production thesis (Sāṃkhya) refuted as pointless duplication and regress',
+            rationale:
+              'If the effect already exists in its cause, arising again accomplishes nothing (*vyartha*) and entails *anavasthā*.',
+          },
+          {
+            id: 'u3_m1_p2',
+            left: '*Parataḥ utpāda* (MMK 1.1)',
+            right: 'Other-production thesis refuted because everything could arise from anything',
+            rationale:
+              'If cause and effect are intrinsically separate (*parabhāva*), bare otherness holds between darkness and light just as between seed and sprout.',
+          },
+          {
+            id: 'u3_m1_p3',
+            left: '*Ālambana-pratyaya* (MMK 1.2, 1.8)',
+            right: 'Objective support condition refuted for lacking locus prior to cognition',
+            rationale:
+              'An existent mental state needs no external object-support, while an un-arisen mental state offers nothing to be supported (*MMK 1.8*).',
+          },
+          {
+            id: 'u3_m1_p4',
+            left: '*Samanantara-pratyaya* (MMK 1.2, 1.9)',
+            right: 'Immediately preceding condition refuted once prior dharmas have ceased',
+            rationale:
+              'Before entities arise, cessation (*nirodha*) makes no sense; once ceased, a destroyed condition lacks present causal capacity (*MMK 1.9*).',
+          },
+          {
+            id: 'u3_m1_p5',
+            left: '*Prasaṅga* & *Prasajya-pratiṣedha*',
+            right: 'Reductio method exposing self-contradiction without endorsing a svatantra thesis',
+            rationale:
+              'Candrakīrti defends Buddhapālita against Bhāviveka by using bare non-implicative negation on the opponent’s own essentialist commitments.',
+          },
+        ],
+      },
+      {
+        id: 'u4_m1',
+        unitNumber: 4,
+        tier: 'Expert',
+        title: 'Unit 4 Match: Mīmāṃsā Hermeneutics & Kumārila–Prabhākara Contrasts',
+        instruction:
+          'Match each Mīmāṃsā principle from *Mīmāṃsā-sūtra* Ch. 1 and *Ślokavārttika* Sūtras I–IV in List I with its exact doctrinal position in List II.',
+        columnAHeader: 'Mīmāṃsā Principle / School Stance',
+        columnBHeader: 'Doctrinal Specification',
+        pairs: [
+          {
+            id: 'u4_m1_p1',
+            left: '*Codanālakṣaṇo ’rthaḥ* (MS 1.1.2)',
+            right: 'Dharma defined as a desirable good known exclusively via Vedic injunction',
+            rationale:
+              'Links *codanā* as sole epistemic indicator with *artha* (beneficial end) to exclude destructive black-magic acts like *śyena*.',
+          },
+          {
+            id: 'u4_m1_p2',
+            left: '*Vidyamānopalambhanatvāt* (MS 1.1.4)',
+            right: 'Reason perception cannot reveal Dharma: it grasps only present existents',
+            rationale:
+              'While *sat-saṃprayoga* affirms external realism, perception’s limitation to presently existing things (*vidyamāna*) leaves unseen future Dharma to *codanā*.',
+          },
+          {
+            id: 'u4_m1_p3',
+            left: '*Svataḥ-prāmāṇya* (*Ślokavārttika* II)',
+            right: 'Validity is intrinsic in origination and ascertainment; error is extrinsic',
+            rationale:
+              'Breaks *anavasthā* (infinite regress of truth-tests) and secures the uncreated, authorless (*apauruṣeya*) Veda.',
+          },
+          {
+            id: 'u4_m1_p4',
+            left: '*Abhihitānvaya* & *Bhāvanā* (Kumārila)',
+            right: 'Words first signify separate meanings, then unite in goal-directed productive impetus',
+            rationale:
+              'Kumārila preserves independent validity for factual *siddhārtha* assertions and grounds Vedic action in agent-directed *bhāvanā* aiming at *phala*.',
+          },
+          {
+            id: 'u4_m1_p5',
+            left: '*Anvitābhidhāna* & *Niyoga* (Prabhākara)',
+            right: 'Words convey meaning solely as syntactically linked to an imperative duty',
+            rationale:
+              'Prabhākara derives all meaning from command-learning (*vṛddhavyavahāra*), subordinating factual Vedic prose to *kārya / niyoga*.',
+          },
+        ],
+      },
+    ],
+
+    // =========================================================================
+    // 12 WRITTEN Q&As (3 PER UNIT: 1 SHORT, 1 MEDIUM, 1 LONG)
+    // =========================================================================
+    writtenQAs: [
+      // --- UNIT 1 WRITTEN Q&As ---
+      {
+        id: 'u1_w1',
+        unitNumber: 1,
+        tier: 'Basic',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Explain the philosophical significance of *Tad Ekam* ("That One") and the closing epistemic puzzlement in the *Nāsadīya-sūkta* (Ṛgveda 10.129).',
+        keyTermsToInclude: ['Tad Ekam', 'Svadhā', 'Sat / Asat', 'Kāma', 'Adhyakṣa'],
+        answerOutline: [
+          'Double negation in 10.129.1–2 transcending the *sat* / *asat* binary.',
+          'Autonomy of *Tad Ekam* breathing windlessly (*ānīd avātam*) by *svadhā*, followed by *tapas* and *kāma* (*manaso retaḥ*).',
+          'Epistemic humility in 10.129.6–7: posteriority of the *devāḥ* and the aporetic question on the *adhyakṣa* (*yadi vā na veda*).',
+        ],
+        modelAnswer:
+          'The *Nāsadīya-sūkta* (Ṛgveda 10.129) marks the dawn of critical *Tattva Mīmāṃsā* by refusing simplistic creation myths. In verses 1–2, the seer deploys a rigorous apophatic negation: before cosmic differentiation, there was neither non-being (*asat*) nor being (*sat*), neither death nor immortality, nor day and night. Into this pre-categorical ground, the hymn introduces **Tad Ekam** ("That One")—strictly neuter, ungendered, and self-sufficient, breathing without air (*ānīd avātam*) solely by its intrinsic potency (**svadhā**). Nothing stood external to it (*tasmād dhānyan na paraḥ kiṃ canāsa*). Only subsequently do generative ardor (**tapas**, v. 3) and primal desire (**kāma**, v. 4—the "first seed of mind") bridge latent potential (*ābhu*) into manifested plurality.\n\nCrucially, verses 6–7 convert cosmology into epistemic self-reflection. Because the Vedic gods (**devāḥ**) emerged *after* cosmic origination (*arvāg asya visarjanena*), divine revelation cannot stand outside creation as an eyewitness report. Even the supreme cosmic overseer (**adhyakṣa**) in highest heaven "knows—or perhaps even he does not know (*yadi vā na veda*)." Far from shallow skepticism, Panikkar and Bręgiel-Pant highlight this "edifying puzzlement" as profound anti-objectivism: ultimate reality precedes the subject–object split, so no finite observer—not even a personalized overseer—can objectify *Tad Ekam* from outside.',
+        examinerNote:
+          'Reward exact citation of *nāsad āsīn no sad āsīt*, *ānīd avātaṃ svadhayā tad ekam*, and *yadi vā na veda*; penalize conflating *Tad Ekam* with a personal creator god.',
+        sourceAnchor: 'Ṛgveda 10.129.1–7; Panikkar (1977, pp. 54–59); Bręgiel-Pant (2021, pp. 17–36)',
+      },
+      {
+        id: 'u1_w2',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        length: 'Medium',
+        marksLabel: '10 Marks · 400–600w',
+        question:
+          'Analyze Uddālaka Āruṇi’s *Sad-vidyā* in *Chāndogya Upaniṣad* 6.1–6.5, focusing on his refutation of *Asadvāda* and Śaṃkara’s reading of the *vācārambhaṇa* analogies.',
+        keyTermsToInclude: [
+          'Sad-vidyā',
+          'Ekam evādvitīyam',
+          'Katham asataḥ saj jāyeta',
+          'Vācārambhaṇa',
+          'Trivṛtkaraṇa',
+        ],
+        answerOutline: [
+          'Context: Uddālaka’s challenge to proud Śvetaketu (*ekavijñānena sarvavijñāna*—knowing everything by knowing one).',
+          'The clay, gold, and iron *dṛṣṭāntas* (6.1.4–6) and the *vācārambhaṇa* formula.',
+          'Statement of *Sad-vidyā* and logical refutation of *Asadvāda* (6.2.1–2).',
+          '*Tad aikṣata*, emanation of *tejas–āpaḥ–annam*, and *trivṛtkaraṇa* (6.2.3–6.5).',
+          'Śaṃkara’s Advaita interpretation (*vivarta* vs. *pariṇāma*).',
+        ],
+        modelAnswer:
+          '**1. Pedagogical Context (*Ekavijñānena Sarvavijñāna*):** In *Chāndogya Upaniṣad* 6.1, Śvetaketu returns home after twelve years of Vedic study conceited and proud (*mahāmanā anūcānamānī stabdhaḥ*). His father, Uddālaka Āruṇi, tests him with a radical philosophical question: did he ask for that supreme instruction (*ādeśa*) by which the unheard becomes heard, the unthought becomes thought, and the unknown becomes known? When Śvetaketu admits ignorance of how knowing *one* reality yields knowledge of *everything*, Uddālaka introduces three material-cause analogies—a lump of clay (*mṛtpiṇḍa*), a nugget of gold (*lohamani*), and a pair of iron nail-scissors (*nakha-nikṛntana*). Knowing clay reveals every clay pot and jar, because every modification (*vikāra*) is **"merely a verbal handle, a name originating in speech (*vācārambhaṇaṃ vikāro nāmadheyam*), while clay alone is the truth (*mṛttikety eva satyam*)."**\n\n**2. *Sad-vidyā* and Refutation of *Asadvāda* (6.2.1–2):** Uddālaka grounds this insight in *Sad-vidyā*: *"In the beginning, my dear, this was Being (Sat) alone, one only without a second (ekam evādvitīyam)."* Directly confronting *Asadvādins* who claim that *Asat* (non-being) existed first and generated *Sat*, Uddālaka challenges their very coherence: **katham asataḥ saj jāyeta?** ("How could Being be born from Non-being?"). Because absolute non-being lacks essence, power, or causal eligibility, *ex nihilo* origination would permit anything to arise from anything, destroying rational explanation. In his *Bhāṣya*, Śaṃkara explains that *ekam* negates internal parts or rival entities of the same class, while *advitīyam* negates any external efficient helper (such as a potter distinct from clay), establishing *Sat* as *abhinna-nimittopādāna-kāraṇa* (non-different efficient and material cause). Where other Upaniṣads mention *asat* before creation, Śaṃkara notes, the word signifies *unmanifested name-and-form* (*avyākṛta-nāmarūpa*), never sheer void.\n\n**3. Intelligent Emanation and *Trivṛtkaraṇa* (6.2.3–6.5):** Because *Sat* "reflected/willed" (*tad aikṣata*)—"May I be many, may I grow forth"—*Sat* is conscious reality, refuting Sāṃkhya’s insentient *pradhāna* as the primary cosmic root. From *Sat* emanates *tejas* (fire/heat); *tejas* wills and emanates *āpaḥ* (water); *āpaḥ* wills and emanates *annam* (food/earth). Entering these three as the living self (*jīvena ātmanā*), *Sat* differentiates names and forms through **trivṛtkaraṇa** (tripartition of only these three root elements, distinct from later fivefold *pañcīkaraṇa*). Every empirical phenomenon—fire, sun, moon, lightning—resolves into red *tejas*, white *āpaḥ*, and black *annam*; once these three real components are recognized, "fireness" or "sunness" vanishes as nominal *vācārambhaṇa*. In 6.5–6.6, food, water, and fire divide into gross, medium, and subtle tiers, yielding mind (*manas* from subtle food—*annamayaṃ hi somya manaḥ*), breath (*prāṇa* from subtle water), and speech (*vāk* from subtle fire).\n\n**4. Śaṃkara’s *Vivarta* Synthesis:** Crucially, Śaṃkara leverages *vācārambhaṇa* against *Pariṇāmavāda* (real transformation). Unlike milk turning irreversibly into curd, clay never ceases to be clay when molded into a pot. Finite effects possess empirical practicality (*vyāvahārika* utility), yet hold zero independent *svabhāva* apart from immutable *Sat*.',
+        examinerNote:
+          'Ensure *trivṛtkaraṇa* (3 elements) is NOT confused with later *pañcīkaraṇa* (5 elements), and explicitly contrast Śaṃkara’s reading of *vācārambhaṇa* with real *pariṇāma*.',
+        sourceAnchor: 'Chāndogya Upaniṣad 6.1–6.5 & Śaṃkara-bhāṣya (Gupta 2001; Radhakrishnan 1974, pp. 446–454)',
+      },
+      {
+        id: 'u1_w3',
+        unitNumber: 1,
+        tier: 'Expert',
+        length: 'Long',
+        marksLabel: '20 Marks · 900–1200w',
+        question:
+          'Critically evaluate Śaṃkara’s non-dual interpretation of *Tat Tvam Asi* (*Chāndogya Upaniṣad* 6.8–6.16) together with its ninefold illustrations (*dṛṣṭāntas*), examining how *sāmānādhikaraṇya* resolves the tension between infinite *Sat* and the finite *jīva*.',
+        keyTermsToInclude: [
+          'Tat Tvam Asi',
+          'Sāmānādhikaraṇya',
+          'Upādhi / Saṃsāritva',
+          'Aṇiman',
+          'Ācāryavān puruṣo veda',
+          'Apavāda',
+        ],
+        answerOutline: [
+          'Introduction: Transition from macro-cosmology (6.1–6.5) to micro-soteriology (*Tat Tvam Asi*, 6.8–6.16).',
+          'Systematic exposition of the nine *dṛṣṭāntas* and methods to attain Brahman (6.8–6.16).',
+          'The grammatical and metaphysical paradox of *Tat Tvam Asi* (omniscient *Sat* vs. finite Śvetaketu).',
+          'Śaṃkara’s solution via *sāmānādhikaraṇya* and sublation (*apavāda*) of *upādhis* (contrasted with *bhāga-tyāga-lakṣaṇā* in later Advaita).',
+          'Critique from Mīmāṃsā (*upāsanā-vidhi*) and qualified non-dualism (*bhedābheda* / *viśiṣṭādvaita*), followed by Advaita’s rebuttal.',
+        ],
+        modelAnswer:
+          '**1. The Philosophical Problem of *Tat Tvam Asi*:** Having declared *Sat* to be the sole secondless source of the cosmos (*ekam evādvitīyam*, 6.2) and all finite modifications to be verbal handles (*vācārambhaṇa*, 6.1.4), Uddālaka Āruṇi confronts the deepest existential barrier in *Chāndogya Upaniṣad* 6.8–6.16: **alienation**. An intellectual student may grant that an infinite *Sat* underlies nature, yet still experience himself as a finite, anxious individual separated from *Sat*. Uddālaka bridges this chasm through the ninefold refrain repeated across sections 6.8 to 6.16: *"That which is the subtle essence (aṇiman)—all this has That as its Self. That is the Real. That is the Self. **Tat Tvam Asi** (That Thou Art), Śvetaketu."* Across these sections, Śaṃkara’s *Bhāṣya* (Som Raj Gupta, Vol. 4) shows why *Tat Tvam Asi* states strict non-dual ontological identity rather than mere similarity, ritual meditation, or part–whole relation.\n\n**2. The Pedagogical Ladder of the Nine *Dṛṣṭāntas* and Methods to Attain Brahman (6.8–6.16):** Each illustration systematically dismantles a distinct epistemic obstacle and articulates the method of self-realization: **(a) Sleep (*svapiti*, 6.8):** When a person enters deep dreamless sleep, mind and senses dissolve into their own source (*svam apīto bhavati*), proving that all creatures have *Sat* as root, abode, and resting place (*sanmūlāḥ... sadāyatanāḥ satpratiṣṭhāḥ*). Hunger and thirst are traced up the chain of water, heat, and *Sat* so Śvetaketu can grasp his immediate dependence on Being. **(b) Bees/Honey and Rivers/Ocean (6.9–6.10):** Just as nectars gathered from diverse trees blend into one honey (*madhu*) without preserving "I am the juice of this tree," and eastern and western rivers lose their separate names upon merging into the ocean (*samudra*), beings merge into *Sat* daily in sleep and at death. Yet Uddālaka adds a critical warning: because unenlightened creatures merge *without awakening to "I am Sat,"* they resume individual rebirth as tiger, lion, or worm. Unconscious absorption is therefore not *mokṣa*; only awakened *vidyā* liberates. **(c) Living Tree (6.11):** Pervaded by the living self (*jīva*), a great tree exudes sap when struck; if *jīva* withdraws, the whole tree withers. This refutes materialism by showing life-sentience does not reduce to dead matter, while clarifying that *jīva* itself never dies when the body drops. **(d) Banyan Seed (*Nyagrodha-phala*, 6.12):** When Śvetaketu splits a tiny banyan fruit and then splits an atomic seed within it, he sees "nothing whatsoever (*na kiñcana*)." Uddālaka immediately turns this empiricist failure into revelation: from that very invisible subtle essence (*aṇiman*) stands the giant banyan tree! Sense-empiricism mistakes invisibility for non-being; reasoned trust (*śraddhatsva*) opens the eye to *Sat*. **(e) Salt in Water (6.13):** Salt dissolved in a bowl disappears from sight and touch, yet sipping from top, middle, or bottom yields the exact same saltiness—modeling how subtle *Sat* permeates every corner of embodied existence uniformly without becoming a localized object. **(f) Blindfolded Traveler from Gandhāra (6.14):** A man bound, blindfolded, and abandoned in a wild forest cries out in confusion until a compassionate guide removes the bandage (*abhinahanam*) and points toward Gandhāra; following village by village, he reaches home. This establishes the indispensable Upaniṣadic method: *ācāryavān puruṣo veda* ("only one who has a qualified teacher knows," 6.14.2). Solitary ego-effort remains trapped in blindness; liberation requires *śravaṇa* from a teacher rooted in *śruti*, followed by *manana* (reflective questioning like Śvetaketu’s repeated *"bhagavān mā bhūya eva vijñāpayatu"*) and *nididhyāsana*. **(g) Dying Merger & Heated Axe Ordeal (6.15–6.16):** At death, speech merges into mind, mind into breath, breath into heat, and heat into *parā devatā* (*Sat*), yet only the knower escapes return; finally, the heated axe (*paraśuṃ taptam*, 6.16) illustrates that truth (*satya*) shields while attachment to untruth burns, culminating in Śvetaketu’s awakening (*tadd hāsya vijajñau*, 6.16.3).\n\n**3. Śaṃkara’s Exegetical Mechanism: *Sāmānādhikaraṇya* and *Apavāda*:** A formidable logical paradox threatens *Tat Tvam Asi*: *Tat* ("That") denotes *Sat*, the omniscient, sorrowless cause of the cosmos, whereas *Tvam* ("Thou") denotes Śvetaketu, an ignorant, finite, suffering boy. Equating them directly seems as absurd as saying "Fire is cold" or "Mount Meru is a mustard seed." In his *Chāndogya-bhāṣya* (6.8.7ff.), Śaṃkara resolves this through **sāmānādhikaraṇya** (grammatical co-referentiality pointing to a single identical substrate) operating via **apavāda** (sublation of false limiting adjuncts, **upādhis**). In the everyday recognition sentence *"This is that Devadatta" (so ’yaṃ devadattaḥ)*, "this" qualifies Devadatta as seen *here and now*, while "that" qualifies him as seen *there and then*. Since one person cannot simultaneously possess contradictory spatial-temporal qualifiers, the mind drops the incompatible determinations to grasp the single identical Devadatta. Likewise, in *Tat Tvam Asi*, *sāmānādhikaraṇya* cancels Śvetaketu’s superimposed agency and suffering (*saṃsāritva*) alongside *Sat*’s extrinsic creator-adjunct, revealing their identical pure essence: non-dual Witness-Consciousness (*pratyagātman = Sat*). Later Advaita primers such as *Vedāntasāra* codify this semantic operation as *bhāga-tyāga-lakṣaṇā* (*jahad-ajahal-lakṣaṇā*), discarding contradictory modifiers while preserving the shared conscious ground.\n\n**4. Rival Critiques (*Pūrvapakṣa*) and Advaita’s Rebuttal:** Two classic objections challenge Śaṃkara’s non-dual reading. First, **Pūrva Mīmāṃsā** (exemplified by Prabhākara’s *kārya-tantra* hermeneutics) contends that sentences stating pre-existing facts (*siddhārtha*) lack independent scriptural authority; hence *Tat Tvam Asi* must be construed as an *upāsanā-vidhi* (an injunction telling Śvetaketu to *meditate* on himself as *Sat*) or mere eulogy (*arthavāda*). Śaṃkara counters decisively: imaginary superimposition (*sampad* / *āropa*—like meditating on a king’s minister as the king) cannot annihilate existential ignorance or real sorrow (*śoka*), whereas *Chāndogya* 6.16.3 explicitly records that Uddālaka’s ninefold teaching produced direct liberating knowledge (*vijajñau*). Liberation follows *vastutantra jñāna* (knowledge governed by reality itself), never *puruṣatantra* mental rituals. Second, **Bhedābheda and Viśiṣṭādvaita critics** argue that canceling *jīva*’s distinctness destroys moral individuality and makes the river/honey metaphors futile. Śaṃkara replies via *vācārambhaṇa* (6.1.4): just as an ornament’s separate identity vanishes into gold without destroying anything substantial, sublating *saṃsāritva* removes *only* illusory *avidyā*. Thus Unit 1 achieves a seamless philosophical arc: the transcendent *Tad Ekam* of the *Nāsadīya-sūkta* is disclosed not as an alien cosmic object, but as the luminous non-dual Self within.',
+        examinerNote:
+          'Top marks require systematically integrating *both* the 9 *dṛṣṭāntas* (methods to attain Brahman) *and* Śaṃkara’s *sāmānādhikaraṇya / apavāda* mechanics alongside the Mīmāṃsā *upāsanā* objection.',
+        sourceAnchor: 'Chāndogya Upaniṣad 6.8–6.16 & Śaṃkara-bhāṣya (Gupta 2001, Vol. 4; Radhakrishnan 1974, pp. 455–467)',
+      },
+
+      // --- UNIT 2 WRITTEN Q&As ---
+      {
+        id: 'u2_w1',
+        unitNumber: 2,
+        tier: 'Basic',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Why is *Syādvāda* in Malliṣeṇa’s *Syādvādamañjarī* (Ch. 21–30) NOT skepticism or agnostic relativism? Clarify the exact role of the particle *syāt*.',
+        keyTermsToInclude: ['Syāt', 'Kathaṃcit', 'Saṃśaya', 'Svacatuṣṭaya', 'Anekāntavāda'],
+        answerOutline: [
+          'Distinguish the optative verb *syāt* ("perhaps") from the Jaina indeclinable (*nipāta*) meaning *kathaṃcit* ("in a certain respect").',
+          'Show how *syāt* expresses definite, objective truth grounded in *svacatuṣṭaya* vs. *paracatuṣṭaya*.',
+          'Contrast Jaina conditional realism with skepticism (*saṃśayavāda*) and subjective relativism.',
+        ],
+        modelAnswer:
+          'Critics frequently mistranslate *Syādvāda* as "the doctrine of maybe," accusing Jainism of paralyzing skepticism (*saṃśayavāda*) or subjective relativism ("anything is true from someone’s viewpoint"). In *Syādvādamañjarī* (Ch. 21–30; F. W. Thomas trans., pp. 129–165), Malliṣeṇa refutes this misreading at its grammatical and logical root. Although *syāt* in ordinary Sanskrit looks like the optative verb "might be / perhaps," inside Jaina logic it functions as a fixed indeclinable particle (**avyaya / nipāta**) synonymous with **kathaṃcit** (Latin *quodammodo*: "in a specific respect" or "under determinate conditions").\n\nFar from expressing doubt (*saṃśaya*), qualifying a statement with *syāt* replaces vague absolutism with **strict precision**. Saying "A clay pot *syād asti* (exists in a certain respect)" affirms with complete certainty that the pot exists with respect to its **svacatuṣṭaya**—its own clay substance (*svadravya*), spatial location (*svakṣetra*), present time (*svakāla*), and pot-mode (*svabhāva*). Saying it *syān nāsti* affirms with equal certainty that it does not exist as gold, elsewhere, or as cloth (**paracatuṣṭaya**). Thus *Syādvāda* is not skeptical hesitation; it is the exact linguistic instrument required to articulate an objective, multifaceted (**anekānta**) reality without falling into false unconditional dogmas.',
+        examinerNote:
+          'Insist on the distinction between *optative verb ("perhaps")* and *nipāta/avyaya ("kathaṃcit")*, anchored directly in *svacatuṣṭaya / paracatuṣṭaya*.',
+        sourceAnchor: 'Syādvādamañjarī of Malliṣeṇa, Ch. 21–30 (Thomas 1960, pp. 129–165)',
+      },
+      {
+        id: 'u2_w2',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        length: 'Medium',
+        marksLabel: '10 Marks · 400–600w',
+        question:
+          'Expound the Jaina doctrines of *Anekāntavāda* and *Nayavāda*, showing how Jainism diagnoses Advaita Vedānta and Buddhism as rival forms of *Ekāntavāda* (*Nayābhāsa*).',
+        keyTermsToInclude: [
+          'Anekāntavāda',
+          'Utpāda-vyaya-dhrauvya',
+          'Dravyārthika-naya',
+          'Paryāyārthika-naya',
+          'Nayābhāsa / Ekāntavāda',
+        ],
+        answerOutline: [
+          'Define *Anekāntavāda*: reality (*sat*) as *utpāda-vyaya-dhrauvya* combining *dravya* and *paryāya*.',
+          'Distinguish *pramāṇa* (*sakalādeśa*) from *naya* (*vikalādeśa*), outlining *dravyārthika* vs. *paryāyārthika* and the seven *nayas*.',
+          'Explain how *ekāntavāda* (*nayābhāsa*) arises when a partial *naya* claims exclusive validity.',
+          'Diagnose Advaita (*Saṃgraha / Dravyārthika-nayābhāsa*) and Buddhism (*Ṛjusūtra / Paryāyārthika-nayābhāsa*).',
+        ],
+        modelAnswer:
+          '**1. Ontology of *Anekāntavāda*:** In Malliṣeṇa’s *Syādvādamañjarī* (Ch. 21–30; F. W. Thomas trans., pp. 129–165), **Anekāntavāda** (doctrine of non-one-sidedness) advances a robust pluralistic realism: every real entity (*sat / vastu*) is infinitely multifaceted (*anantadharmātmaka*). Invoking Umāsvāti’s canonical formula (*utpāda-vyaya-dhrauvya-yuktaṃ sat*), Jainism refuses to sever permanence from change or identity from difference. Just as gold persists across the melting of a ring and the casting of a necklace, every concrete entity integrates an enduring substance (**dravya**, exhibiting persistence/*dhrauvya* and intrinsic qualities/*guṇas*) with sequential modal states (**paryāya**, exhibiting origination/*utpāda* and cessation/*vyaya*). Neither bare unchanging Being without modes nor bare perishing flux without an abiding substrate can explain recognition, causation, language, or karmic responsibility.\n\n**2. Epistemology of *Nayavāda* vs. *Pramāṇa*:** To track a multifaceted reality without falling into dogmatic oversimplification, Jaina epistemology distinguishes **pramāṇa** (integral valid cognition comprehending an object in its full manifoldness, *sakalādeśa*) from a **naya** (a legitimate partial standpoint apprehending one genuine facet without excluding the rest, *vikalādeśa*). *Nayas* bifurcate along two master axes: the **dravyārthika-naya** (substantival standpoint emphasizing permanence, unity, and universality) and the **paryāyārthika-naya** (modal standpoint emphasizing change, plurality, and particularity). Classical *Syādvādamañjarī* exposition further differentiates seven canonical *nayas*: four **artha-nayas** dealing with objective reality (*naigama* non-distinguished/teleological, *saṃgraha* synthetic/universal, *vyavahāra* practical/empirical, and *ṛjusūtra* strictly present-instant) and three **śabda-nayas** dealing with linguistic nuance (*śabda*, *samabhirūḍha*, and *evaṃbhūta*).\n\n**3. From *Sunaya* to *Nayābhāsa* (*Ekāntavāda*):** Every *naya* yields genuine partial truth (*sunaya*) so long as it remains aware of its own limits under *Syādvāda*. The moment a school takes its partial aspect and inserts the exclusive quantifier *"alone"* (*ekānta*), denying all complementary standpoints, that valid perspective degenerates into a pseudo-standpoint (**nayābhāsa** or *durnaya*), much like the blindfolded observers who mistook one leg or ear for the whole elephant.\n\n**4. Diagnostic Critique of Advaita and Buddhism:** Through *Nayavāda*, Malliṣeṇa diagnoses why India’s great *darśanas* remain locked in fruitless contradiction. **Advaita Vedānta** grasps a genuine *dravyārthika / saṃgraha-naya* insight—that universal Being (*Sat*) persists as unified substrate across diverse appearances—yet turns that insight into *Saṃgraha-nayābhāsa* by declaring permanence *alone* real and dismissing all modal origination and change (*vikāra*) as illusory. Conversely, **Buddhism** (*kṣaṇabhanga*) grasps the genuine *paryāyārthika / ṛjusūtra-naya* insight—that empirical states continually arise and vanish at each present moment—yet turns it into *Ṛjusūtra-nayābhāsa* by absolutizing momentariness and dissolving every abiding substance and continuous *jīva*. Nyāya-Vaiśeṣika likewise slips into *Naigama-nayābhāsa* by reifying substance, quality, and universal as totally separate bricks. Only *Anekāntavāda* preserves all valid insights simultaneously as partial facets of an *anekānta* whole.',
+        examinerNote:
+          'Good essays explicitly connect the ontological binary (*dravya / paryāya*) with the epistemic binary (*dravyārthika / paryāyārthika*) and map *Saṃgraha* → Advaita and *Ṛjusūtra* → Buddhism.',
+        sourceAnchor: 'Syādvādamañjarī of Malliṣeṇa, Ch. 21–30 (Dhruva 1933; Thomas 1960, pp. 129–165)',
+      },
+      {
+        id: 'u2_w3',
+        unitNumber: 2,
+        tier: 'Expert',
+        length: 'Long',
+        marksLabel: '20 Marks · 900–1200w',
+        question:
+          'Reconstruct Malliṣeṇa’s sevenfold predication (*Saptabhaṅgī*) in *Syādvādamañjarī* (Ch. 21–30) and his defense against the charge of contradiction (*virodha*), integrating the Jaina conception of *Jīva* as *upayoga*, *pariṇāmi-nitya*, and *svadehaparimāṇa*.',
+        keyTermsToInclude: [
+          'Saptabhaṅgī',
+          'Kramārpaṇa / Sahārpaṇa',
+          'Avaktavya',
+          'Virodha',
+          'Upayoga',
+          'Pariṇāmi-nitya',
+          'Svadehaparimāṇa',
+        ],
+        answerOutline: [
+          'Introduction: Why *Anekāntavāda* demands *Saptabhaṅgī* as its logical-linguistic expression.',
+          'Complete derivation and exposition of all seven *bhaṅgas* from *asti*, *nāsti*, and *avaktavya* (*kramārpaṇa* vs. *sahārpaṇa*).',
+          'Malliṣeṇa’s systematic refutation of *virodha* (contradiction), *saṃśaya* (doubt), and redundancy objections via *svacatuṣṭaya* vs. *paracatuṣṭaya*.',
+          'Application to the Jaina *Theory of Soul (Jīva)*: *upayoga*, genuine karmic agency (*kartṛtva/bhoktṛtva*), *pariṇāmi-nitya*, and *svadehaparimāṇa* (lamp analogy).',
+          'Critical synthesis: Jaina middle path between Advaita staticism, Nyāya unconscious *vibhu* soul, and Buddhist *anātman*.',
+        ],
+        modelAnswer:
+          '**1. From *Anekānta* Ontology to Conditional Predication:** If every real entity (*vastu*) in the universe genuinely combines persistence and flux, unity and plurality, existence and non-existence, then ordinary unconditional predication ("X exists *absolutely*" or "X does not exist *absolutely*") systematically falsifies concrete reality. In *Syādvādamañjarī* (Ch. 21–30; A. B. Dhruva ed. / F. W. Thomas trans., pp. 129–165), Malliṣeṇa defends **Syādvāda** and its formal matrix **Saptabhaṅgī** (the sevenfold conditional predication) as the sole logical-linguistic method adequate to reality, before anchoring this dynamic realism in the Jaina ontology of the conscious soul (**Jīva**).\n\n**2. Exhaustive Structure of the Seven *Bhaṅgas*:** Every Jaina proposition is qualified by the indeclinable **syāt** (*nipāta/avyaya*), meaning **kathaṃcit** (*quodammodo*—"in a specific respect," never skeptical "perhaps"). Taking three basic predicates—**asti** (is), **nāsti** (is not), and **avaktavya** (inexpressible)—across all non-empty logical combinations yields exactly seven non-redundant modes ($2^3 - 1 = 7$): **(1) Syād asti:** In a certain respect, an entity *is*—specifically with reference to its **svacatuṣṭaya**, namely its own substance (*svadravya*, e.g., clay), own place (*svakṣetra*), own time (*svakāla*), and own mode (*svabhāva*). **(2) Syān nāsti:** In a certain respect, it *is not*—specifically with reference to **paracatuṣṭaya**, namely another substance (*paradravya*, e.g., gold), other place, other time, and other mode (cloth). **(3) Syād asti ca nāsti ca:** In a certain respect, it both *is* and *is not* **successively (*kramārpaṇa*)**—affirming *svacatuṣṭaya* in one verbal moment and negating *paracatuṣṭaya* in the next. **(4) Syād avaktavyaḥ:** In a certain respect, it is **inexpressible**, arising when speaker and mind intend existence and non-existence **simultaneously (*sahārpaṇa*)** in one indivisible presentation, since linear speech possesses no single unitary word capable of articulating both determinations at once. **(5) Syād asti cāvaktavyaḥ:** Affirming *svacatuṣṭaya* together with the simultaneous inexpressibility of both facets. **(6) Syān nāsti cāvaktavyaḥ:** Negating *paracatuṣṭaya* together with simultaneous inexpressibility. **(7) Syād asti ca nāsti cāvaktavyaḥ:** Combining successive affirmation-and-negation (*kramārpaṇa*) with simultaneous inexpressibility (*sahārpaṇa*).\n\n**3. Malliṣeṇa’s Refutation of *Virodha* and Logical Objections:** Rival schools (*Nyāya, Advaita, Buddhism*) accuse *Saptabhaṅgī* of severe logical defects (*doṣas*), each dismantled in *Syādvādamañjarī* Ch. 21–30: **(a) Contradiction (*virodha*):** Opponents argue that predicating both *asti* and *nāsti* of one subject violates the Law of Non-Contradiction. Malliṣeṇa replies that genuine contradiction occurs *only* when existence and non-existence are affirmed of the same thing *at the same time and in the identical respect* (*ekasmin aṃśe*). Because *syād asti* operates strictly via *svacatuṣṭaya* and *syān nāsti* via *paracatuṣṭaya*, their respects never collide; indeed, determinate identity *requires* both what a thing is and what it excludes. **(b) Skepticism / Doubt (*saṃśaya*):** Opponents interpret *syāt* as the optative "maybe." Malliṣeṇa clarifies that *syāt* here is an indeclinable expressing conditional precision (*kathaṃcit*), so every *bhaṅga* yields **definite, certain knowledge**, not indecisive hesitation. **(c) Redundancy of Bhaṅga 4 (*avaktavya*) and Charge of Agnosticism:** Critics demand why *avaktavya* adds anything beyond *asti ca nāsti ca*. Malliṣeṇa draws the razor-sharp boundary between **kramārpaṇa** (sequential predication, Bhaṅga 3) and **sahārpaṇa** (simultaneous focus, Bhaṅga 4). Furthermore, *avaktavya* does *not* signify mystical unknowability (*sarvathā avaktavya* would contradict *Saptabhaṅgī* itself!): every facet remains fully cognizable by *pramāṇa*, even where linear utterance reaches its expressive limit.\n\n**4. The *Anekānta* Theory of Soul (*Jīva* vs. *Ajīva*):** *Anekāntavāda* directly governs the Jaina dualism of **Jīva** (conscious living souls) and **Ajīva** (five non-conscious substances: *pudgala* matter, *dharma* medium of motion, *adharma* medium of rest, *ākāśa* space, and *kāla* time). First, against Nyāya-Vaiśeṣika (which treats *ātman* as intrinsically unconscious until contacted by *manas*) and Cārvāka (which reduces consciousness to perishable physical elements), Jainism defines *Jīva* as **svabhāva-cetana**, inherently characterized by **upayoga** (active conscious awareness manifesting as *jñāna* knowledge and *darśana* intuition). In bondage, karmic matter obscures *upayoga*; in liberation (*mokṣa*), the pure *siddha* soul shines with infinite knowledge, perception, bliss, and energy (*ananta-catuṣṭaya*). Second, against Sāṃkhya’s inactive *puruṣa* and Advaita’s non-agent *Ātman*, the Jaina *jīva* is a real moral **kartā** (agent) and **bhoktā** (enjoyer/experiencer) who incurs subtle material karma (*āsrava* → *bandha*), arrests influx (*saṃvara*), and purges karmic residue (*nirjarā*).\n\n**5. *Pariṇāmi-Nitya* and *Svadehaparimāṇa* (Refuting Eternalism and Flux):** How can an immortal soul undergo bondage, moral growth, and rebirth across bodies as tiny as an ant or as massive as an elephant? By *Anekāntavāda*, *Jīva* is **pariṇāmi-nitya**—eternal and unchanging in its substantial quantity (*dravya*), yet genuinely modifiable in its experiential and spatial states (*paryāya*). Thus the soul is **svadehaparimāṇa** (coextensive with whatever body it occupies) through contraction and expansion (*saṃkoca-vikāsa*) of its non-material spatial points (*asaṃkhyeya-pradeśas*). When Advaita and Nyāya object that anything changing size must have physical parts (*sāvayava*), be mutable (*vikārin*), and therefore perish (*anitya*) like a jar, Malliṣeṇa answers with the classic **lamp analogy (*pradīpavat*)** and folded-cloth analogy: a single lamp’s light contracts to fill a small pot or expands to illuminate an entire hall without dividing or altering its substantial essence. Crucially, *svadehaparimāṇa* never collapses into Cārvāka materialism (*dehātmavāda*): the soul remains an immaterial (*amūrta*), plural substance wholly distinct from *pudgala*, steering a coherent middle path between Nyāya’s all-pervading (*vibhu*) unconscious soul, Advaita’s static monism, and Buddhism’s agentless stream.',
+        examinerNote:
+          'Must clearly state all 7 *bhaṅgas*, explicitly distinguish *kramārpaṇa* vs. *sahārpaṇa*, refute *virodha* via *svacatuṣṭaya/paracatuṣṭaya*, and defend *svadehaparimāṇa* via *pariṇāmi-nityatva* without sliding into Cārvāka materialism.',
+        sourceAnchor: 'Syādvādamañjarī of Malliṣeṇa, Ch. 21–30 (Dhruva 1933; Thomas 1960, pp. 129–165)',
+      },
+
+      // --- UNIT 3 WRITTEN Q&As ---
+      {
+        id: 'u3_w1',
+        unitNumber: 3,
+        tier: 'Basic',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Distinguish Nāgārjuna’s *śūnyatā* (*niḥsvabhāvatā*) from nihilism (*ucchedavāda*) using the opening of *Prasannapadā* Ch. 1 and the Two Truths (*saṃvṛti* and *paramārtha*).',
+        keyTermsToInclude: [
+          'Śūnyatā',
+          'Niḥsvabhāvatā',
+          'Pratītyasamutpāda',
+          'Ucchedavāda',
+          'Saṃvṛti / Paramārtha',
+        ],
+        answerOutline: [
+          'Define *śūnyatā* precisely as *niḥsvabhāvatā* (emptiness of intrinsic essence *svabhāva*), not non-existence.',
+          'Show why *svabhāva* itself—not *śūnyatā*—would destroy change, causality, and *pratītyasamutpāda*.',
+          'Explain how the Two Truths (*saṃvṛti-satya* and *paramārtha-satya*) preserve everyday phenomena and ethics.',
+        ],
+        modelAnswer:
+          'Essentialist opponents (*svabhāvavādins*) frequently mistake Nāgārjuna’s *śūnyatā* for **ucchedavāda** (nihilism)—the destructive claim that nothing exists and that karma, causality, the Four Noble Truths, and liberation are void illusions. In *Prasannapadā* Ch. 1 (Vaidya ed.; Mervyn Sprung trans., pp. 32–44), Candrakīrti dismantles this charge at its foundation by defining **śūnyatā** strictly as **niḥsvabhāvatā**: phenomena are empty *specifically of svabhāva* (an uncreated, self-sufficient, immutable essence—*akṛtrimaḥ nirapekṣaḥ*), NOT empty of dependent existence or empirical efficacy. Indeed, Nāgārjuna’s opening *Maṅgalācaraṇa* salutes **pratītyasamutpāda** (dependent origination) itself as the Middle Way marked by the Eight Negations (*anirodham anutpādam...*) and the pacification of conceptual proliferation (*prapañcopaśama*).\n\nFar from entailing nihilism, emptiness is the indispensable condition for all change and causality: if things possessed rigid, independent *svabhāva*, nothing could ever arise, interact, or transform. Under the **Two Truths (*Satya-dvaya*)**, **saṃvṛti-satya** (conventional truth) preserves everyday cause-and-effect, linguistic meaning, and ethical discipline as dependently co-arisen appearances (*tathya-saṃvṛti*), while **paramārtha-satya** (ultimate truth) reveals that none of these dependent phenomena harbor intrinsic *svabhāva*—nor is *śūnyatā* itself a second hidden Absolute standing behind appearances. Thus Madhyamaka navigates cleanly between eternalism (*śāśvatavāda*) and nihilism (*ucchedavāda*).',
+        examinerNote:
+          'Must make explicit that *śūnyatā* denies *svabhāva*, NOT conventional phenomena, and show that *śūnyatā* = *pratītyasamutpāda*.',
+        sourceAnchor: 'MMK Maṅgalācaraṇa & Prasannapadā Ch. 1 (Vaidya 1960; Sprung 1979, pp. 32–44)',
+      },
+      {
+        id: 'u3_w2',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        length: 'Medium',
+        marksLabel: '10 Marks · 400–600w',
+        question:
+          'Reconstruct Nāgārjuna’s *catuṣkoṭi* critique of causation in *Mūlamadhyamakakārikā* 1.1 (*na svato nāpi parato na dvābhyāṃ nāpy ahetutaḥ*) and Candrakīrti’s *Prasannapadā* commentary against Sāṃkhya and Ābhidharmika causation.',
+        keyTermsToInclude: [
+          'Catuṣkoṭi',
+          'Svataḥ (Sāṃkhya)',
+          'Parataḥ (Parabhāva)',
+          'Dvābhyām',
+          'Ahetutaḥ',
+          'Prasajya-pratiṣedha',
+        ],
+        answerOutline: [
+          'Textual statement of MMK 1.1 and scope of the refutation (*svabhāva*-bearing origination).',
+          'Corner 1 (*Na svataḥ*): critique of Sāṃkhya *satkāryavāda* (redundancy & *anavasthā*).',
+          'Corner 2 (*Nāpi parataḥ*): critique of Abhidharma/Nyāya *parabhāva* (*sarvaṃ sarvataḥ* absurdity).',
+          'Corners 3 & 4 (*Na dvābhyām* and *Nāpy ahetutaḥ*): compound failure and acausal chaos.',
+          'Candrakīrti’s methodological reminder: negation via *prasajya-pratiṣedha* preserves *saṃvṛti*.',
+        ],
+        modelAnswer:
+          '**1. The Tetralemma of MMK 1.1:** Opening *Pratyaya-parīkṣā* ("Examination of Conditions"), Nāgārjuna delivers his celebrated four-cornered negation (**catuṣkoṭi**) against essentialist production: *"Not from self (na svataḥ), not from other (nāpi parataḥ), not from both (na dvābhyām), nor without a cause (nāpy ahetutaḥ)—do any entities (bhāvāḥ) ever arise anywhere."* In *Prasannapadā* Ch. 1 (Vaidya 1960; Mervyn Sprung trans., pp. 44–58), Candrakīrti demonstrates that these four alternatives exhaust every logically conceivable account of *svabhāva*-bearing origination, so refuting all four leaves zero room for intrinsic essence (*svabhāva*) in causal production.\n\n**2. Corner 1 — *Na Svataḥ* (Refuting Sāṃkhya *Satkāryavāda*):** Sāṃkhya maintains that an effect already pre-exists identically inside its material cause (oil inside sesame seeds, curds inside milk) and merely becomes manifest. Defending Buddhapālita’s *prasaṅga* critique, Candrakīrti exposes a two-pronged absurdity: first, if the effect already exists in its own nature (*svātman*), producing it again is completely **pointless (*vyartha*)**; second, if an already-existent entity could "arise," it would have to keep re-arising infinitely (**anavasthā**), obliterating any real distinction between producer and product. Nor can Sāṃkhya plead that only the "manifest form" arises, for if that form is distinct and newly arisen, *svataḥ* fails; if pre-existent, the same redundancy repeats.\n\n**3. Corner 2 — *Nāpi Parataḥ* (Refuting Ābhidharmika & Nyāya *Parabhāva*):** Ābhidharmikas and Naiyāyikas contend that causes produce *intrinsically distinct* effects (*parataḥ*). Candrakīrti reveals the lethal consequence of treating cause and effect as two **intrinsically independent essences (*parabhāva*)**: if sheer intrinsic "otherness" (*paratva*) were the causal relation linking cause and effect, then since darkness is just as "other" from a lamp as light is, and a pebble is just as "other" from a sprout as a seed is, **anything could arise from anything (*sarvaṃ sarvataḥ sambhavet*)**! Intrinsic essential separation between cause and effect severs causal specificity (*pratiniyama*).\n\n**4. Corners 3 & 4 — *Na Dvābhyām* and *Nāpy Ahetutaḥ*:** A hybrid position claiming effects arise partly from self and partly from other (*dvābhyām*, as proposed by dualist or Jaina syntheses) merely inherits *both* defects—the pointlessness of *svataḥ* and the chaos of *parataḥ*. Finally, abandoning causes altogether (*ahetutaḥ*, Cārvāka acausalism) destroys empirical regularity and renders all purposeful effort (*ārambha*) futile: if effects occurred without conditions, everything would arise everywhere at once, and oil could be pressed from sand.\n\n**5. Preserving Conventionality via *Prasajya-pratiṣedha*:** Candrakīrti emphasizes that Nāgārjuna negates each horn via non-implicative negation (*prasajya-pratiṣedha*), refusing to infer *parataḥ* from *na svataḥ* or endorse any counter-thesis. While intrinsic origination collapses under ultimate analysis, ordinary dependent arising of sprouts from seeds stands untouched as conventional truth (*saṃvṛti*).',
+        examinerNote:
+          'Must accurately match Sāṃkhya to *svataḥ* and Abhidharma/Nyāya to *parataḥ*, explaining *vyartha/anavasthā* and *sarvaṃ sarvataḥ* precisely.',
+        sourceAnchor: 'MMK 1.1 & Prasannapadā Ch. 1 (Vaidya 1960; Sprung 1979, pp. 44–58)',
+      },
+      {
+        id: 'u3_w3',
+        unitNumber: 3,
+        tier: 'Expert',
+        length: 'Long',
+        marksLabel: '20 Marks · 900–1200w',
+        question:
+          'Critically analyze Nāgārjuna’s examination of the four *pratyayas* (*MMK* 1.2–1.14) and Candrakīrti’s methodological defense of *prasaṅga* against Bhāviveka’s *svatantra* inference in *Prasannapadā* Ch. 1, assessing the broader clash between *svabhāvavādins* and *niḥsvabhāvavādins*.',
+        keyTermsToInclude: [
+          'Catvāraḥ Pratyayāḥ',
+          'Svabhāva / Parabhāva (MMK 1.3)',
+          'Kriyā',
+          'Prasaṅga vs. Svatantra',
+          'Prasajya-pratiṣedha',
+          'Niḥsvabhāvavāda',
+        ],
+        answerOutline: [
+          'Introduction: Turning from general origination (1.1) to Buddhist Abhidharma’s four *pratyayas* (1.2–1.14).',
+          'Textual critique of *svabhāva/parabhāva* (1.3), *kriyā* (1.4–1.5), *sat/asat* recipients (1.6), and each *pratyaya* individually (1.7–1.10) plus *phala* location (1.11–1.14).',
+          'Candrakīrti vs. Bhāviveka in *Prasannapadā* Ch. 1: why *svatantra* logic compromises *niḥsvabhāvavāda* and why *prasaṅga* + *prasajya-pratiṣedha* succeeds.',
+          'Comparative assessment across DSC 1: *niḥsvabhāvavāda* vs. Vedic/Upaniṣadic *Sat*, Jaina *svacatuṣṭaya*, and realist *pramāṇa*.',
+        ],
+        modelAnswer:
+          '**1. From General Causation to Abhidharma’s Technical Conditions:** Having dismantled the four general theories of origination in *Mūlamadhyamakakārikā* (MMK) 1.1, Nāgārjuna confronts the sophisticated Buddhist essentialist (*Svabhāvavādin* Abhidharma). The Ābhidharmika concedes that no permanent *ātman* or Vedic *Sat* creates things, yet insists that real momentary *dharmas* possessing intrinsic nature (*svabhāva*) genuinely arise through **four causal conditions (*catvāraḥ pratyayāḥ*, MMK 1.2)**: (1) *hetu-pratyaya* (root generating cause), (2) *ālambana-pratyaya* (objective cognitive support), (3) *samanantara-pratyaya* (immediately preceding condition), and (4) *adhipati-pratyaya* (dominant/governing condition), declaring there is no fifth. Across **MMK 1.3–1.14** (*Prasannapadā* Ch. 1; Vaidya ed., Sprung trans., pp. 58–75), Nāgārjuna proves that essentialism collapses even inside Buddhist technical taxonomy.\n\n**2. Ontological Collapse of *Svabhāva* and *Parabhāva* (MMK 1.3–1.6):** Nāgārjuna strikes first at the root in **MMK 1.3**: *"No intrinsic nature (svabhāva) of entities exists in the conditions etc.; when svabhāva does not exist, parabhāva (intrinsic other-nature) does not exist either."* Essentialists imagine that if a sprout lacks its own *svabhāva*, it can still depend on the *parabhāva* of seed, soil, and water. Nāgārjuna exposes the hidden dependency: *parabhāva* simply means *another entity’s own svabhāva*. Once *svabhāva* is absent everywhere, *parabhāva* vanishes with it! Next, **MMK 1.4** dismantles causal activity (*kriyā*): activity cannot possess conditions (otherwise infinite regress of further conditions), nor lack conditions (or activity would not be conditioned)—and without activity, conditions cannot act. **MMK 1.5** highlights circularity: conditions are called "conditions" only *insofar as* an effect arises dependent on them; before the effect arises, how are they non-conditions (*apratyayāḥ*)? Above all, **MMK 1.6** springs an inescapable dilemma: *"Neither for a non-existent (asat) nor for an existent (sat) entity is a condition coherent."* An already existent (*sat*) entity needs no condition to bring it into being; a non-existent (*asat*) entity is nothing at all, so whose condition could it possibly be (*kasya pratyayaḥ*)?\n\n**3. Dismantling Each of the Four *Pratyayas* and the Locus of *Phala* (MMK 1.7–1.14):** Armed with this logic, Nāgārjuna examines each condition in sequence: **(a) *Hetu-pratyaya* (1.7):** If a *dharma* arises neither as existent, non-existent, nor both, how can there be a "producing root cause" (*nirvartako hetuḥ*)? **(b) *Ālambana-pratyaya* (1.8):** If a mental event already exists prior to its object-support, *ālambana* is redundant; if it does not yet exist, what mental state is the object supporting? **(c) *Samanantara-pratyaya* (1.9):** Before *dharmas* have arisen, cessation (*nirodha*) cannot occur; once the preceding moment has actually ceased, a vanished non-entity lacks causal potency to serve as an immediate condition! **(d) *Adhipati-pratyaya* (1.10):** Essentialists invoke the Buddha’s famous formula *"this existing, that arises" (asmin satīdaṃ bhavati)* as *adhipati*, yet since entities lack *svabhāva*, that formula states mere conventional interdependence (*idampratyayatā*), never essential production. Finally, **MMK 1.11–1.14** ask where the effect (*phala*) resides prior to arising: it exists neither inside the conditions individually (like oil lacking in a single sand-grain), nor in their aggregate (*sāmagrī*, since summing zeros never produces oil), nor anywhere outside them. If *phala* has no essential residence in conditions, conditions become indistinguishable from non-conditions (*apratyayāḥ pratyayāḥ kutaḥ*, 1.14).\n\n**4. Candrakīrti vs. Bhāviveka in *Prasannapadā* Ch. 1 (*Prasaṅga* vs. *Svatantra*):** Directly within his commentary on MMK 1.1 (Sprung pp. 44–56), Candrakīrti adjudicates a profound methodological schism between **Buddhapālita** (whom Candrakīrti champions, inaugurating **Prāsaṅgika**) and **Bhāviveka** (founder of **Svātantrika**). Bhāviveka rebuked Buddhapālita for merely exposing absurd consequences (*prasaṅga*) of Sāṃkhya’s *svataḥ* thesis without formulating an autonomous Nyāya-style syllogism (*svatantra-anumāna*) equipped with a mutually established subject (*pakṣa*), probative reason (*hetu*), and example (*dṛṣṭānta*). Bhāviveka further feared that negating *svataḥ* without an independent proof slips into implicative negation (**paryudāsa-pratiṣedha**), inadvertently committing the Mādhyamika to *parataḥ*!\n\nCandrakīrti’s reply establishes the hallmark of Prāsaṅgika dialectic: **(i)** An autonomous *svatantra* inference requires both debaters to agree on a commonly verified *pakṣa* and *hetu* grounded in *pramāṇa*. Yet an essentialist conceives every subject and reason as bearing *svabhāva* (even conventionally, as Bhāviveka conceded for *svalakṣaṇas*), whereas a Mādhyamika sees them as empty; hence *no neutral essentialist datum exists* to anchor a *svatantra* syllogism! **(ii)** Buddhapālita’s negation is not *paryudāsa* (which affirms an opposite residue) but **prasajya-pratiṣedha** (bare, non-implicative denial that cancels *svataḥ* without affirming *parataḥ* or any counter-thesis *pratijñā*). **(iii)** By using *prasaṅga* exclusively on the opponent’s own accepted premises (*paraprasiddha*), Candrakīrti avoids falling into *vitaṇḍā* (aimless cavil) while still refusing to reify *svabhāva* even under conventional truth (*saṃvṛti-satya*).\n\n**5. Broader Assessment in *Tattva Mīmāṃsā* (*Svabhāvavāda* vs. *Niḥsvabhāvavāda*):** Across Units 1–4, Nāgārjuna and Candrakīrti mount the decisive anti-essentialist challenge. Whether ultimate essence is cast as non-dual Upaniṣadic *Sat* (Unit 1), *svacatuṣṭaya* Jaina *dravyas* (Unit 2), Ābhidharmika *dharmas*, or Mīmāṃsā’s *autpattika* universals (Unit 4), any self-contained *svabhāva* renders relational change incoherent. Realists like Kumārila protest that total *niḥsvabhāvavāda* erodes objective truth and Vedic duty (*codanā*). Yet Candrakīrti’s Two Truths (*saṃvṛti* and *paramārtha*) demonstrate that abandoning *svabhāva* leaves everyday causality, speech, and compassion intact—stripping away only the metaphysical obsession with autonomous self-existence.',
+        examinerNote:
+          'This flagship essay must cover both the text-accurate walkthrough of MMK 1.2–1.14 (including 1.3, 1.6, 1.7–10, 1.11–14) AND the *Prasannapadā* Buddhapālita–Bhāviveka–Candrakīrti controversy (*svatantra* vs. *prasaṅga*, *paryudāsa* vs. *prasajya-pratiṣedha*).',
+        sourceAnchor: 'MMK 1.1–1.14 & Prasannapadā Ch. 1 (Vaidya 1960; Sprung 1979, pp. 44–75)',
+      },
+
+      // --- UNIT 4 WRITTEN Q&As ---
+      {
+        id: 'u4_w1',
+        unitNumber: 4,
+        tier: 'Basic',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Explain why Jaimini (*Mīmāṃsā-sūtra* 1.1.2, 1.1.4) and Kumārila (*Ślokavārttika* Sūtra IV) exclude perception (*pratyakṣa*) as a means of knowing Dharma while still affirming external realism.',
+        keyTermsToInclude: [
+          'Codanālakṣaṇo ’rtho dharmaḥ',
+          'Sat-saṃprayoga',
+          'Vidyamānopalambhanatvāt',
+          'Bhaviṣyat',
+          'Ślokavārttika Sūtra IV',
+        ],
+        answerOutline: [
+          'Define Dharma via *codanā* (MS 1.1.2) as future/unseen beneficial duty (*bhaviṣyat artha*).',
+          'Analyze MS 1.1.4: *sat-saṃprayoga* affirms external objects (anti-idealist realism), yet *vidyamānopalambhanatvāt* restricts perception to presently existing things.',
+          'Note how *Ślokavārttika* Sūtra IV validates both *nirvikalpaka* and *savikalpaka* perception empirically while fencing them off from Dharma.',
+        ],
+        modelAnswer:
+          'In *Mīmāṃsā-sūtra* 1.1.2, Jaimini defines Dharma as *"that desirable good (artha) whose sole indicator is Vedic injunction (codanā)."* Dharma is not a pre-existing physical entity; it is **bhaviṣyat**—an unseen moral *ought* and future ritual efficacy (*apūrva*) to be brought into being by action. Consequently, in *MS* 1.1.3–4, Jaimini investigates whether empirical perception can ground Dharma and rules: *"Perception is the birth of cognition when a person’s senses come into contact with an existent object (**sat-saṃprayoga**); it is NOT a means of knowing Dharma because it apprehends only what is currently present (**vidyamānopalambhanatvāt**)."*\n\nIn *Ślokavārttika* Sūtra IV (*Pratyakṣa-sūtra*, Jha pp. 77–112), Kumārila Bhaṭṭa highlights the genius of this two-part definition. First, **sat-saṃprayoga** anchors uncompromising realism against Buddhist *śūnyavāda* and *vijñānavāda*: both *nirvikalpaka* and *savikalpaka* perception grasp real external objects and universals (*jāti*). Second, **vidyamānopalambhanatvāt** sets a strict domain boundary: senses register only present material facts, and inference (*anumāna*) depends on prior perception. Therefore, perception neither reveals Dharma nor can it contradict Vedic *codanā*.',
+        examinerNote:
+          'Emphasize the *dual* force of MS 1.1.4: defending external objects (*sat-saṃprayoga*) while excluding Dharma (*vidyamānopalambhanatvāt*).',
+        sourceAnchor: 'Mīmāṃsā-sūtra 1.1.2–4; Ślokavārttika Sūtra IV (Jha 1909, pp. 77–112)',
+      },
+      {
+        id: 'u4_w2',
+        unitNumber: 4,
+        tier: 'Intermediate',
+        length: 'Medium',
+        marksLabel: '10 Marks · 400–600w',
+        question:
+          'Expound Kumārila Bhaṭṭa’s doctrine of *Svataḥ-prāmāṇya* in *Ślokavārttika* Sūtra II (*Codanā-sūtra*), showing why intrinsic validity is essential to defend *apauruṣeya* Vedic authority and refute Nyāya’s infinite regress.',
+        keyTermsToInclude: [
+          'Svataḥ-prāmāṇya',
+          'Utpattau svataḥ / Jñaptau svataḥ',
+          'Parataḥ-aprāmāṇya',
+          'Anavasthā',
+          'Kāraṇa-doṣa / Bādhaka',
+          'Apauruṣeyatva',
+        ],
+        answerOutline: [
+          'State Kumārila’s core asymmetry: *prāmāṇya* is *svataḥ* (both *utpatti* and *jñapti*), while *aprāmāṇya* is *parataḥ*.',
+          'Reconstruct the anti-Nyāya regress (*anavasthā*) argument against *parataḥ-prāmāṇya*.',
+          'Explain how *kāraṇa-doṣa* and *bādhaka* account for illusions without undermining intrinsic validity.',
+          'Show the direct theological/epistemic payoff: defending the authorless (*apauruṣeya*) Veda.',
+        ],
+        modelAnswer:
+          '**1. The Thesis (*Prāmāṇyaṃ Svataḥ, Aprāmāṇyaṃ Parataḥ*):** In *Ślokavārttika* Sūtra II (*Codanā-sūtra*, Ganganatha Jha trans. 1909, pp. 27–88), Kumārila Bhaṭṭa constructs one of Indian epistemology’s landmark theories: **Svataḥ-prāmāṇya** (intrinsic validity of cognition). Classical Indian schools divide cleanly over how truth and falsity arise (*utpatti*) and become known (*jñapti*). Nyāya treats *both* validity and invalidity as extrinsic (*parataḥ*); Buddhism often treats invalidity as intrinsic and validity as extrinsic (*parataḥ* via practical success); Sāṃkhya is schematized as taking both as intrinsic. Kumārila champions an exact asymmetry: a cognition’s **validity arises intrinsically (*utpattau svataḥ*)** from the normal generative conditions of cognition itself (needing no extra positive virtue *guṇa*, simply absence of defects) and is **ascertained intrinsically (*jñaptau svataḥ*)** the very moment cognition manifests its object, inspiring immediate confidence (*niścaya*) and action.\n\n**2. The Infinite Regress Proof Against Nyāya (*Anavasthā*):** Suppose, with Nyāya, that cognition $C_1$ ("Here is water") is neither generated valid nor known to be true until an external test cognition $C_2$ confirms practical fulfillment (*pravṛtti-sāmarthya*—drinking and quenching thirst), or until verbal testimony is verified by checking the speaker’s reliability (*āptatva*). How do we know $C_2$ is itself true? Under *parataḥ-prāmāṇya*, $C_2$ would require a third validating test $C_3$, and $C_3$ a fourth, precipitating an unstoppable **infinite regress (*anavasthā*)** where no cognition could ever achieve justification! Kumārila clarifies that when we double-check distant shimmering water, that test merely *removes an occasional subjective doubt* (*saṃśaya-nirāsa*) by checking that no defect interfered; once we taste water, that taste-cognition’s own validity must still be accepted *svataḥ*.\n\n**3. Explaining Error Extrinsically (*Parataḥ-aprāmāṇya*):** Critics ask how illusions (mistaking mother-of-pearl for silver, or a rope for a snake) arise if cognitions are inherently self-validating. Kumārila assigns **invalidity (*aprāmāṇya*) strictly to extrinsic causes (*parataḥ*)**: positive causal defects (**kāraṇa-doṣa**, such as dim dusk light, jaundiced bile, distance, or a human speaker’s delusion/deceit) distort cognition. Falsity is subsequently discovered not through lack of an extra truth-certificate, but via a positive **bādhaka-pratyaya** (sublating cognition: *"This is shell, not silver"*) or explicit discovery of the defect.\n\n**4. Securing *Apauruṣeya* Vedic *Codanā*:** The decisive strategic goal of *Codanā-sūtra* is protecting Vedic *dharma*. Because the Veda is **apauruṣeya** (authorless, resting on the *autpattika* word–meaning relation of MS 1.1.5), there is *no* human or divine speaker whose moral reliability (*āptatva*) could ever be tested externally under Nyāya’s *parataḥ-prāmāṇya*. By establishing *svataḥ-prāmāṇya*, Kumārila demonstrates that the Veda enjoys **total absence of speaker-defects (*vaktṛ-doṣābhāva*)**; and since perception grasps only present facts (*vidyamānopalambhanatvāt*, MS 1.1.4), no empirical *bādhaka* can contradict unseen *dharma*. Thus Vedic *codanā* stands infallibly self-validated.',
+        examinerNote:
+          'Must explicitly distinguish *utpattau svataḥ* from *jñaptau svataḥ*, state the *anavasthā* regress against Nyāya, and tie *vaktṛ-doṣābhāva* directly to the *apauruṣeya* Veda.',
+        sourceAnchor: 'Ślokavārttika of Kumārila Bhaṭṭa, Sūtra II Codanā-sūtra (Jha 1909, pp. 27–88)',
+      },
+      {
+        id: 'u4_w3',
+        unitNumber: 4,
+        tier: 'Expert',
+        length: 'Long',
+        marksLabel: '20 Marks · 900–1200w',
+        question:
+          'Compare and critically evaluate the debate between Kumārila Bhaṭṭa and Prabhākara Miśra on *Arthatantra*, *śābdabodha* (*abhihitānvaya* vs. *anvitābhidhāna*), *khyāti*, and the nature of Vedic *codanā*, showing how Mīmāṃsā completes *Tattva Mīmāṃsā* against anti-essentialism.',
+        keyTermsToInclude: [
+          'Arthatantra',
+          'Bhāvanā vs. Niyoga / Kārya',
+          'Abhihitānvaya vs. Anvitābhidhāna',
+          'Viparītakhyāti vs. Akhyāti',
+          'Jñātatā vs. Triputī',
+          'Autpattika / Apūrva',
+        ],
+        answerOutline: [
+          'Introduction: Shared Mīmāṃsā realism (*svataḥ-prāmāṇya*, *autpattika*, external world) vs. internal split over *Arthatantra* in *Mīmāṃsā-sūtra* Ch. 1.',
+          'Axis 1: *Arthatantra*, *Siddhārtha* meaningfulness, and *Bhāvanā* (Kumārila) vs. *Kārya / Niyoga* (Prabhākara).',
+          'Axis 2: *Śābdabodha* (*Abhihitānvayavāda* vs. *Anvitābhidhānavāda*) and *Apūrva* location.',
+          'Axis 3: Epistemology & Error (*Viparītakhyāti* + inferred *Jñātatā* vs. *Akhyāti* + *Triputī-saṃvit*).',
+          'Synthesis: How Mīmāṃsā closes the *svabhāva* vs. *niḥsvabhāva* dialectic of Units 1–4.',
+        ],
+        modelAnswer:
+          '**1. Shared Realist Front vs. Internal Mīmāṃsā Rift:** After Nāgārjuna and Candrakīrti’s devastating *niḥsvabhāvavāda* critique (Unit 3), Pūrva Mīmāṃsā mounts classical Indian philosophy’s most rigorous linguistic and realist counter-defense. Grounded in Jaimini’s *Mīmāṃsā-sūtra* Chapter 1, *Śabara-bhāṣya* (Ganganatha Jha 1933, pp. 1–48), and Kumārila Bhaṭṭa’s *Ślokavārttika*, Sūtras I–IV (Jha 1909, pp. 1–112), both **Kumārila Bhaṭṭa** (*Bhāṭṭa* school) and **Prabhākara Miśra** (*Prābhākara / Guru* school, authoring *Bṛhatī* on Śabara) unite against Buddhist idealism and *śūnyavāda*. Together they uphold external reality via *sat-saṃprayoga* (MS 1.1.4), intrinsic cognitive validity (*svataḥ-prāmāṇya*), the eternal uncreated bond between word and meaning (*autpattika*, MS 1.1.5—defending eternal *varṇas* and real universals *jāti* against Buddhist *apoha* and grammatical *sphoṭa*), unseen ritual potency (*apūrva*), and authorless Vedic authority (*apauruṣeyatva*, rejecting a creator *Īśvara*). Yet within *Mīmāṃsā-sūtra* Chapter 1, Kumārila and Prabhākara fracture sharply over **Arthatantra**—whether meaning, reality, and Vedic *codanā* are governed primarily by objective things and beneficial ends (*artha / siddhārtha / bhāvanā*) or exclusively by imperative action (*kārya / niyoga*).\n\n**2. *Arthatantra* and *Siddhārtha* vs. *Kārya / Niyoga*:** For **Kumārila**, language and cognition are *arthatantra* in a broad objective-realist sense: words independently denote real objective entities (*jāti/artha*, *MS* 1.1.5), and cognition tracks external facts (*vastu*). Consequently, purely declarative sentences describing existent states of affairs (**siddhārtha**, e.g., *"A son is born to you"* or Upaniṣadic affirmations of Brahman) possess independent meaningfulness and *prāmāṇya* without needing to be reduced to commands. Inside Vedic ritual injunctions (*codanā*), what actually drives the human agent is **bhāvanā** (literally "bringing into being"—the productive impetus connecting an enjoined rite to a desired beneficial fruit **phala**, such as *svargakāmo yajeta*). **Prabhākara**, by contrast, enforces a strict **kārya-tantra** hermeneutic: observing how children first acquire language solely by watching elders utter commands and execute actions (*vṛddha-vyavahāra*—"Bring the cow!" "Tie the cow!"), he insists that sentences primarily convey **kārya** (what ought to be done). Non-injunctive Vedic passages (*siddhārtha* or *arthavāda*) enjoy *no* independent authority; they remain valid *only* as subordinate auxiliaries (*śeṣa*) praising or specifying an injunction (*vidhi*). Above all, Prabhākara grounds Vedic duty not in self-interested desire for *phala*, but in unconditional **niyoga**—a categorical moral imperative directly signified by the injunctive suffix that generates its own binding force (identical with *apūrva*), whereas Kumārila treats *apūrva* as an unseen potency deposited inside the agent’s soul (*ātma-niṣṭha*) bridging transient ritual performance to future *svarga*.\n\n**3. *Śābdabodha*: *Abhihitānvayavāda* vs. *Anvitābhidhānavāda*:** This clash over *artha* versus *kārya* generates two rival theories of sentence comprehension (*śābdabodha*). Kumārila champions **Abhihitānvayavāda** ("relation of the already-expressed"): individual words first express their own isolated, context-free meanings (*padārtha*) via their innate *autpattika* potency, and those expressed meanings *subsequently* synthesize into sentence-meaning (*vākyārtha*) through syntactic expectancy (*ākāṅkṣā*), semantic compatibility (*yogyatā*), and spatial-temporal proximity (*sannidhi*). Prabhākara champions **Anvitābhidhānavāda** ("expression of the already-related"): words *never* convey isolated bare meanings in abstraction; every word expresses its meaning *only as already syntactically bound* to an action (*kāryānvita*). Kumārila’s *Bhāṭṭa* critics press Prabhākara sharply: if every word already conveyed the entire related sentence, subsequent words would be redundant; moreover, how can humans immediately understand purely factual news or poetry containing zero command? Prabhākara retorts that words signify only *anvita* (their *capacity* to link with a *kārya* without dragging the full meanings of other words inside them), preserving practical learning via *vṛddha-vyavahāra*—a dispute whose echoes reach straight into Advaita Vedānta’s defense of *Tat Tvam Asi* (which adopts Kumārila’s *Abhihitānvaya* to safeguard *siddhārtha* sentences against Prabhākara’s *vidhi*-reductionism!).\n\n**4. Epistemology of Error (*Khyāti*) and Self-Awareness (*Jñātatā* vs. *Triputī*):** Ironically, Prabhākara pushes object-dependence (*arthatantra* in awareness) even further inside perception itself. Affirming literally that *every direct awareness (*anubhūti*) is faithful to real *artha* (*sarvaṃ jñānaṃ pramāṇam*)*, Prabhākara defends **Akhyātivāda** (theory of non-apprehension): in a shell–silver illusion, there is *zero* positive error! One genuinely perceives *"thisness"* (real shell-brightness) and genuinely remembers *"silver"*, merely failing to apprehend the distinction between them (*bhedāgraha*) because memory loses its "pastness-tag" (*smṛti-pramoṣa*). Furthermore, through **Triputī-pratyakṣavāda**, every cognition simultaneously self-illuminates (*svaprakāśa*) three components in one flash: knower (*pramātā*), object (*prameya*), and cognition (*pramā*). **Kumārila** rejects both claims: under **Viparītakhyāti**, extrinsic causal defects (*kāraṇa-doṣa* like dim light) produce a genuine positive misjudgment (apprehending shell *as* silver—necessary, Kumārila argues, to explain why someone actively runs to pick up the shell rather than standing paralyzed by mere omission!). And against *Triputī*, Kumārila insists cognition itself is *never* directly perceived—it is inferred (*anumeya*) solely from **jñātatā** (*prākaṭya*, "knownness"), a real relational property produced inside the external object, reinforcing Mīmāṃsā’s uncompromising external realism.\n\n**5. Concluding Evaluation in *Tattva Mīmāṃsā*:** Seen across the full arc of DSC 1, the Bhāṭṭa–Prābhākara dialogue completes the monumental confrontation between *svabhāvavādins* and *niḥsvabhāvavādins*. Where Nāgārjuna and Candrakīrti dissolve every intrinsic essence, permanent universal, and uncreated word–meaning nexus under *catuṣkoṭi* and *prasaṅga*, Mīmāṃsā stands as the staunch defender of realist order—anchoring sense-perception in *sat-saṃprayoga*, cognition in *svataḥ-prāmāṇya*, language in *autpattika* universals, and moral causality in *codanā* and *apūrva*. Their internal clash over *artha/bhāvanā* versus *kārya/niyoga* sharpens the core question of *Tattva Mīmāṃsā*: whether ultimate reality is discovered through objective contemplation of *what is* (Upaniṣadic *Sat* and Kumārila’s *siddhārtha*) or enacted through unconditional moral *praxis* (Prabhākara’s *kārya*).</p>',
+        examinerNote:
+          'Reward essays that seamlessly map the fourfold contrast (*Abhihitānvaya/Anvitābhidhāna*, *Viparītakhyāti/Akhyāti*, *Jñātatā/Triputī*, *Bhāvanā/Niyoga*) back to *Arthatantra*, *Autpattika*, *Apūrva*, and Mīmāṃsā’s anti-Madhyamaka realism.',
+        sourceAnchor: 'Mīmāṃsā-sūtra Ch. 1; Śabara-bhāṣya (Jha 1933); Ślokavārttika Sūtras I–IV (Jha 1909); Ramulu (1990)',
+      },
+    ],
+  },
+};
+
+export default suite;

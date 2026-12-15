@@ -2,7 +2,11 @@ import type { CourseStudySuite } from '../types/duSuite';
 
 type SuiteLoader = () => Promise<{ default: CourseStudySuite }>;
 
-const SUITE_LOADERS: Record<string, SuiteLoader> = {};
+const SUITE_LOADERS: Record<string, SuiteLoader> = {
+  sem1_dsc_1: () => import('./suites/sem1_dsc_1'),
+  sem1_dsc_2: () => import('./suites/sem1_dsc_2'),
+  sem1_dsc_3: () => import('./suites/sem1_dsc_3'),
+};
 
 export const AUTHORED_COURSE_IDS: Set<string> = new Set(Object.keys(SUITE_LOADERS));
 
