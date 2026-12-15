@@ -9,6 +9,8 @@ const SUITE_LOADERS: Record<string, SuiteLoader> = {
   sem2_dsc_4: () => import('./suites/sem2_dsc_4'),
   sem2_dsc_5: () => import('./suites/sem2_dsc_5'),
   sem2_dsc_6: () => import('./suites/sem2_dsc_6'),
+  sem3_dsc_7: () => import('./suites/sem3_dsc_7'),
+  sem3_dsc_8: () => import('./suites/sem3_dsc_8'),
   sem4_dsc_10: () => import('./suites/sem4_dsc_10'),
 };
 
