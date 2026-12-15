@@ -6,6 +6,10 @@ const SUITE_LOADERS: Record<string, SuiteLoader> = {
   sem1_dsc_1: () => import('./suites/sem1_dsc_1'),
   sem1_dsc_2: () => import('./suites/sem1_dsc_2'),
   sem1_dsc_3: () => import('./suites/sem1_dsc_3'),
+  sem2_dsc_4: () => import('./suites/sem2_dsc_4'),
+  sem2_dsc_5: () => import('./suites/sem2_dsc_5'),
+  sem2_dsc_6: () => import('./suites/sem2_dsc_6'),
+  sem4_dsc_10: () => import('./suites/sem4_dsc_10'),
 };
 
 export const AUTHORED_COURSE_IDS: Set<string> = new Set(Object.keys(SUITE_LOADERS));
