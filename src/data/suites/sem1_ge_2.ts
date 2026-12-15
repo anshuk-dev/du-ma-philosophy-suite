@@ -1,0 +1,1864 @@
+import type { CourseStudySuite } from '../../types/duSuite';
+
+const suite: CourseStudySuite = {
+  courseId: 'sem1_ge_2',
+  code: 'GE 2',
+  semester: 1,
+  title: 'Environmental Ethics: Global and Indian Perspectives',
+  guideWords: 'POLLUTION — FOOD & COMMONS — ECO-JUSTICE',
+  orientation: {
+    whatIsIt:
+      '**Environmental Ethics: Global and Indian Perspectives (`DU GE 2 / CBCS PHIL 311`)** bridges foundational green moral theory straight into urgent applied policy crises—**air and water pollution (`Boylan 2009; Elliott 2015`), global food biotechnology & consumer responsibility (`Korthals 2015`), land/water property commons (`Paul Thompson 2000`), Indian sacred water rights (`Bilimoria & Sridhar 2024`), and Ramachandra Guha’s postcolonial "Environmentalism of the Poor" (`1997`)**. Unlike purely abstract surveys, GE 2 forces philosophical principles to face slums, pesticide drift, privatized aquifers, and Global North–South justice.',
+    whyItMatters:
+      'Think through four sharp applied dilemmas: *(1)* Science easily measures rising particulate PM2.5 (`facts`), yet why can science alone **never** decide what counts as an acceptable risk (`DesJardins 2012; Attfield 2014`)? *(2)* When factories poison poor neighborhoods under economic cost–benefit math (`Elliott 2015; Boylan 2009`), why do **rights/environmental-justice frameworks** clash bitterly with aggregate market calculations? *(3)* Can buying organic salad alone fix global hunger (`"vote with your fork"` — critiqued by **Michiel Korthals 2015**), and does **John Locke’s water proviso (`Paul Thompson 2000`)** break down under industrial groundwater pumping? *(4)* Does American Deep Ecology `"save tigers by evicting indigenous peasants"` collide directly with **Ramachandra Guha’s (1997)** Third World livelihood realism and **Bilimoria & Sridhar’s (2024)** *Apas* water-justice traditions?',
+    unitArc:
+      '**Unit 1 (*Foundations of Environmental Ethics*)** maps normative paradigms (`anthropocentrism, sentientism, biocentrism, ecocentrism`) and planetary crises via **Robin Attfield (2014)** alongside **Joseph R. DesJardins’s (2012)** crucial audit of **Science, Facts vs. Values (`Hume’s Guillotine`)**. **Unit 2 (*Pollution*)** tackles dirty air and rivers through **Michael Boylan’s (2009)** *Worldview & Property Rights* framework and **Kevin Elliott’s (2015)** *Oxford Handbook* triad (*Cost–Benefit vs. Precaution vs. Environmental Justice + Epistemic Uncertainty*). **Unit 3 (*Food, Land and Water Ethics*)** unpacks **Michiel Korthals (2015)** on *agricultural politics beyond consumer shopping* and **Paul B. Thompson (2000)** on *Lockean labor-mixing, agrarianism, and water commons*. **Unit 4 (*Indian Environmental Ethics*)** culminates with **Bilimoria & Sridhar (2024)** on *Vedic Water Rites, Tīrthas, Legal River Rights, & Justice* paired alongside **Ramachandra Guha’s (1997)** sharp critique of Western *Radical Wilderness Deep Ecology* from Southern livelihoods.',
+    progressionLadder: [
+      {
+        tier: 'Basic',
+        focus: 'Core Applied Frameworks & Conceptual Splits',
+        competency:
+          'Explain why ecological science needs ethical frameworks (`DesJardins 2012`), define **Attfield’s (2014)** basic value positions (`anthropocentrism → biocentrism/stewardship`), contrast **Lockean property vs. water commons (`Thompson 2000`)**, and summarize **Guha’s (1997)** North–South critique.',
+        diagnosticCheck:
+          'Can you explain cleanly why **"pollution is physically toxic"** (scientific fact) doesn’t settle **"who pays for cleanup or what risk is fair"** without ethics (`DesJardins`)?',
+      },
+      {
+        tier: 'Intermediate',
+        focus: 'Applied Trade-Offs: Pollution, Precaution & Food Politics',
+        competency:
+          'Compare **Kevin Elliott’s (2015)** three pollution frameworks (*Economic Cost–Benefit, Precautionary Principle, Rights/Environmental Justice*), **Boylan’s (2009)** shared watershed community vs. libertarian property externalities, and **Korthals’s (2015)** critique of *"green consumerism"* (`food democracy`).',
+        diagnosticCheck:
+          'Why does **Kevin Elliott** warn against treating `"scientific uncertainty"` as a free excuse to delay regulating suspected toxic chemicals?',
+      },
+      {
+        tier: 'Advanced',
+        focus: 'Locke’s Proviso, Sacred Water & Environmentalism of the Poor',
+        competency:
+          'Analyze why **Locke’s `"enough and as good left for others"` proviso** collapses under commercial aquifer mining (`Thompson 2000`), how **Bilimoria & Sridhar (2024)** critique both colonial water laws and modern sacred-river pollution (*linking ritual rites to legal river rights*), and why **Guha (1997)** charges Western Deep Ecology with neglecting **social equity and militarized conservation (`Tiger Reserves`)**.',
+        diagnosticCheck:
+          'Why did **Ramachandra Guha (1997)** view Western Deep Ecology’s obsession with **"untouched pristine wilderness"** as potentially oppressive when exported straight to rural India?',
+      },
+      {
+        tier: 'Expert',
+        focus: 'Primary-Text Nuances & Policy Synthesis Traps',
+        competency:
+          'Preserve vital subtleties: **Guha (1997) does NOT hate wildlife conservation (`he seeks social-ecological balance supporting agrarian forests without blaming poor villagers for elites’ overconsumption!`)**; **Korthals (2015) promotes co-responsibility across *all* food actors (`governments, biotech labs, farmers, citizens`)**; **DesJardins rejects both pure technocratic scientism (`ignoring values`) AND romantic anti-science**.',
+        diagnosticCheck:
+          'Can you refute the false simplification claiming **"Ramachandra Guha endorses unchecked Third World industrial pollution against all forest conservation"**?',
+      },
+    ],
+  },
+
+  unitsContent: [
+    // =========================================================================
+    // UNIT 1: FOUNDATIONS OF ENVIRONMENTAL ETHICS
+    // =========================================================================
+    {
+      unitNumber: 1,
+      unitTitle: 'Foundations of Environmental Ethics',
+      whatThisUnitCovers:
+        'Examines core ethical frameworks alongside the relationship between ecological empirical science and normative philosophy via **Robin Attfield (2014)** (*Environmental Ethics*, 2nd ed., pp. 1–29) and **Joseph R. DesJardins (2012)** (*"Science, Ethics, and the Environment"*, 5th ed., pp. 2–13).',
+      concepts: [
+        {
+          id: 'u1_c1',
+          name: 'Robin Attfield (2014): Global Ecological Crisis, Stewardship & Biocentric Consequentialism',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In *"Environmental problems and humanity"* (*Environmental Ethics*, 2014, pp. 1–29), British philosopher **Robin Attfield** opens environmental philosophy by pairing urgent empirical crises (`extinction rates, deforestation, greenhouse gases, oceanic plastic`) against moral accountability—defending **Biocentric Consequentialism** combined with a non-despotic ethic of **Planetary Stewardship** (`holding humans accountable as trustees for both future generations AND intrinsic value across all living organisms!`).',
+          layer2_whyItMattersAndAnalogy:
+            'Notice how easy it feels to blame **"Technology"** or **"Science"** vaguely whenever air thickens with smog! **Attfield (2014)** exposes why technology is just an amplifier: *what turns bulldozers into rainforest-killers instead of solar micro-grids is our **underlying moral worldview** (`seeing nature strictly as masterless cash raw-material vs. shared living community entrusted to fragile care`)!* Like trustees managing an ancient irreplaceable orchard for both living birds and unborn children, humans hold unique power—and therefore **heightened fiduciary responsibility**, not license to plunder.',
+          layer3_deepMechanism:
+            'Trace **Attfield’s core foundational moves (`2014, pp. 1–29`)**:\n**(1) Disentangling Causes of Crisis:** Rejects simplistic single-bullet explanations (`Lynn White Jr. blaming Genesis alone` OR blaming population purely while ignoring affluent Northern overconsumption!): ecological collapse stems from *joint* interactions of exploitative anthropocentrism, fossil capitalism, short-termism (`hyperbolic discounting of future generations`), and missing global governance (**Tragedy of the Commons**).\n**(2) Axiological Taxonomy (`Expanding Moral Standing`):** Maps *Anthropocentrism* (`human-only`), *Sentientism* (`pain-feeling creatures`), *Biocentrism* (`all living things holding objective biological goods of their own — Attfield’s core stance!`), and *Ecocentrism* (`holistic ecosystems`).\n**(3) Stewardship Against Despotism:** Answering anti-religious critics who treat *stewardship* as arrogant "management," Attfield defends **humble Earth-trusteeship**: humans possess superior causal agency (`climate/atomic capacity`), imposing **stricter global duty to protect non-human flourishing and unborn posterity alike**!',
+          layer4_dialecticalObjections:
+            'Deep ecologists (`Arne Naess`) and eco-feminists (`Clare Palmer 1998`, *Suggested Reading!*) criticize Attfield’s **"Stewardship"** metaphor sharply: *"Doesn’t calling humanity Earth’s ‘appointed steward/manager’ silently restore an arrogant hierarchy—as if oceans and wild rainforests sit cluelessly waiting for human supervisors to manage them?!"* **Attfield** replies cleanly: in an Anthropocene already re-shaped by carbon emissions, refusing conscious human restraint ("stepping back passively") ignores real causal harm—true stewardship restrains *human greed*, never pretending ecosystems aren’t self-organizing!',
+          layer5_expertFrontierAndTrap:
+            '**Reading Nuance (`Attfield 2014`):** Don’t paint **Robin Attfield** simply as an anthropocentrist just because he uses the word **"Stewardship"**! Unlike human-only stewards, Attfield affirms **direct non-anthropocentric intrinsic value across *all* living creatures (`Biocentric Consequentialism`)**—humans act as stewards *because* we hold heavy causal power, not because non-humans lack worth!',
+          primarySource: 'Robin Attfield (2014), Environmental Ethics: An Overview for the Twenty-First Century, 2nd ed., pp. 1–29',
+          recallAnchor: '**Attfield (2014):** Combines **Biocentric intrinsic value** (`all living organisms`) with non-despotic **Human Stewardship** (`accountable to non-humans + future generations`, rejecting simple single-cause blame).',
+        },
+        {
+          id: 'u1_c2',
+          name: 'Joseph R. DesJardins (2012): Science, Values & Why Ecology Needs Ethics',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'In *"Science, Ethics, and the Environment"* (2012, pp. 2–13), **Joseph R. DesJardins** tackles an urgent misconception (`"Just let atmospheric scientists solve climate change cleanly without philosophical talk!"`): while **natural science** supplies vital empirical facts (`carbon parts-per-million, toxin levels, species extinction rates`), **science itself cannot decide how humans *ought* to value those facts (`Hume’s Is–Ought gap`)**—every environmental policy debate hides silent normative **value judgments**!',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine hiring three brilliant marine biologists to study an oil-drilling bay: Science confirms **exactly** that offshore drilling yields 2 billion barrels of fuel *and* cuts local shrimp harvests by 35%. Now pause: **should the government grant the drilling permit?** Wait—check your microscope or chemistry pipette! Zero data points inside physics or biology measure *whether cheap winter heating oil outweighs shrimp fishermen’s livelihoods OR wild sea-turtle survival*! Science tells us **what *is* happening and *what happens if* we act**; only **ethical philosophy** evaluates **what matters morally and who bears fair risk!**',
+          layer3_deepMechanism:
+            'Unpack **DesJardins’s three vital scientific–ethical cautions (`2012, pp. 2–13`)**:\n**(1) Limits of Technological Optimism ("Fix-It" Scientism):** Treating environmental breakdown solely as an engineering puzzle (`"invent synthetic scrubs, don’t curb lifestyle/values!"`) ignores how new fixes repeatedly birth deeper unintended cascades (`CFCs once replaced toxic ammonia, then shredded stratospheric ozone!`).\n**(2) The Fact–Value Interplay (`No Neutral Policy`):** Even deciding *"what counts as safe chemical exposure (`5 ppm vs. 0.5 ppm`)"* or choosing economic **GDP growth vs. species survival** covertly smuggles in value priorities! Making values explicit beats disguising policy bias inside cold statistics.\n**(3) Three Fundamental Questions of Environmental Ethics (`DesJardins`):** *(a)* **What things hold moral value** (`humans, sentient animals, plants, rivers`)? *(b)* **Who bears distributive justice** (`poor vs. rich, present vs. unborn`)? *(c)* **What kind of human relationship with nature constitutes a flourishing life**?',
+          layer4_dialecticalObjections:
+            'Radical postmodern skeptics sometimes twist **"science hides implicit values"** into claiming *"scientific climate findings are just arbitrary opinions equal to corporate denial!"* **DesJardins (2012)** fiercely blocks that anti-science cliff: **normative humility never makes empirical chemistry subjective!** Good environmental ethics demands **strict empirical scientific literacy (`respecting tested ecological evidence`)** alongside clear-eyed normative judgment.',
+          layer5_expertFrontierAndTrap:
+            '**Exam Distinction Trap (`Scientism vs. Anti-Science`):** Make sure essays on **DesJardins (2012)** strike *both* edges cleanly: **(1) Critique Scientism** (`pure factual data alone cannot deduce "ought" moral duties without an ethical premise`), AND **(2) Uphold Scientific Evidence** (`ethical debates divorced from ecology fly blind; ethics requires *science + value reasoning together*`).',
+          primarySource: 'Joseph R. DesJardins (2012), Environmental Ethics: An Introduction to Environmental Philosophy, 5th ed., pp. 2–13',
+          recallAnchor: '**DesJardins (2012):** Science describes **`IS`** (`ppm, toxicity, tradeoffs`); Ethics evaluates **`OUGHT`** (`justice, intrinsic value, precaution`); technology alone without moral change hits unintended cascades.',
+        },
+        {
+          id: 'u1_c3',
+          name: 'From Abstract Value Theory to Global Equity: Bridging Northern Theory & Commons Governance (Unit 1 Horizon)',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'Synthesizing **Attfield (2014)** and **DesJardins (2012)** with the course’s overarching trajectory illuminates why **GE 2** shifts fast from theoretical meta-ethics into **pollution justice (`Unit 2`), food/commons (`Unit 3`), and Global South–Indian perspectives (`Unit 4`)**: environmental crises are simultaneously **axiological (`what nature is worth`)**, **epistemic (`how scientific uncertainty gets policed`)**, and **distributional (`who profits vs. who breathes soot!`)**.',
+          layer2_whyItMattersAndAnalogy:
+            'Look at Garrett Hardin’s famous **"Tragedy of the Commons"** (`discussed via Attfield 2014`): six herders sharing an open grazing pasture keep adding extra cows rationally (`getting +100% profit of each cow while splitting overgrazed mud -16% six ways!`) until the meadow collapses for everyone. Wait—Hardin concluded purely private fences or heavy coercion were the *only* fixes! Real-world Indian commons research (`Unit 3–4`) proves **neither blind open-access greed NOR greedy private enclosures solve ecology**—**community democratic rules + moral norms (`Ostrom; Guha`)** protect commons sustainably when poverty and justice are built in!',
+          layer3_deepMechanism:
+            'Master **three interlocking lenses linking Unit 1 cleanly into Units 2–4**:\n- **Moral Extension (`Axiology`):** Shifting value beyond present rich consumers (`Attfield’s Biocentric Stewardship` honoring non-humans and unborn posterity).\n- **Epistemic Accountability (`DesJardins`):** Stripping away corporate `"we demand 100% scientific proof before cutting emissions"` stalls by exposing how uncertainty itself demands ethical judgment (`Unit 2’s Precaution`).\n- **Structural Equity:** Recognizing *which humans* suffer ecological collapse earliest (`Global South farmers, artisanal fishers, poor neighborhoods`, launching **Units 2–4**!).',
+          layer4_dialecticalObjections:
+            'Economic realists ask: can poor developing nations realistically prioritize **long-term biocentric stewardship (`Attfield`)** ahead of rapid fossil electrification lifting citizens out of poverty today?! Unit 4 (`Ramachandra Guha 1997`) will confront that exact **North–South equity puzzle** head-on (`differentiating luxury Northern emissions from essential Southern survival needs!`).',
+          layer5_expertFrontierAndTrap:
+            '**Commons Nuance (`Hardin vs. Ostrom / Traditional Commons`):** Whenever mentioning **"Tragedy of the Commons"** in DU exams, explicitly specify that **open-access unregulated scramble (`free-for-all`)** differs radically from **governed community commons (`village sacred groves, traditional irrigation tanks *ahars/kulhs*`)**—never assume local commons automatically collapse without private corporate fences!',
+          primarySource: 'Attfield (2014), pp. 1–29; DesJardins (2012), pp. 2–13',
+          recallAnchor: '**Unit 1 Bridge:** `Axiology` (`Attfield`) + `Fact–Value Analysis` (`DesJardins`) + `Governed Commons vs. Unregulated Open-Access` $\\rightarrow$ leads straight to Pollution & Eco-Justice!',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u1_a1',
+          title: 'Joseph DesJardins’s Argument Against Technocratic Environmental Scientism',
+          proponent: 'Joseph R. DesJardins (2012)',
+          sourceWork: 'Environmental Ethics: An Introduction, 5th ed., pp. 2–13',
+          premises: [
+            'P1 (Empirical vs. Normative Split): Natural ecology and chemistry establish factual measurements (`species loss, toxin dispersion, warming rates`) and conditional predictions (`"if X emissions continue, sea levels rise Y"`).',
+            'P2 (Is–Ought Gap): No factual measurement by itself determines whether economic profit, poor fishers’ jobs, future human health, or non-human biodiversity ought to carry greater moral priority.',
+            'P3 (Technological Ambiguity): Deploying novel engineering solutions (`synthetics, geoengineering`) without questioning consumption ethics frequently triggers unforeseeable secondary harms.',
+          ],
+          bridgeRule:
+            'Whenever public policy selects acceptable risk thresholds and weighs competing harms across humans and ecosystems, substantive ethical premises operate implicitly alongside science.',
+          conclusion:
+            'Therefore, environmental problems cannot be solved by empirical science and technology alone; rigorous normative environmental ethics is indispensable alongside ecology.',
+          classicObjection:
+            'Technocrats object that raising contentious moral debates stalls urgent practical action (`claiming consensus engineering metrics get clean dams and scrubbers built faster`).',
+          counterReply:
+            'DesJardins replies that "purely technical" metrics like GDP or acceptable-risk averages already smuggle in deeply controversial ethical assumptions (`favoring market wealth over marginalized communities`), leaving policy unexamined rather than neutral.',
+        },
+        {
+          id: 'u1_a2',
+          title: 'Robin Attfield’s Biocentric Stewardship Argument',
+          proponent: 'Robin Attfield (2014)',
+          sourceWork: 'Environmental Ethics: An Overview for the Twenty-First Century, 2nd ed., pp. 1–29',
+          premises: [
+            'P1 (Biocentric Intrinsic Value): All living organisms pursue their own biological flourishing independently of human market tastes, conferring non-instrumental intrinsic moral standing across Earth’s biosphere.',
+            'P2 (Asymmetric Causal Power): Unlike non-human species, contemporary humanity holds immense planetary technological power capable of stabilizing or wrecking global climate and biodiversity.',
+            'P3 (Intergenerational Scope): Current human economic choices bind both living ecosystems and countless unborn future human and non-human generations.',
+          ],
+          bridgeRule:
+            'Possessing disproportionate causal mastery over vulnerable beings who hold genuine intrinsic value generates strict fiduciary responsibility rather than property dominion.',
+          conclusion:
+            'Therefore, humans stand obligated to act as humble planetary stewards—balancing human survival justice with protection of intrinsic biological flourishing across present and future generations.',
+          classicObjection:
+            'Ecofeminists and radical deep ecologists (`Palmer 1998; Naess`) argue the term "stewardship" perpetuates managerial anthropocentric hierarchy overlooking nature’s autonomous wildness.',
+          counterReply:
+            'Attfield defends stewardship explicitly as **non-despotic restraint of human harm (`trusteeship without ownership`)**—necessary whenever human impact permeates every terrestrial ecosystem.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Fact–Value Distinction in Ecology',
+          tradition: 'Environmental Philosophy of Science (DesJardins 2012)',
+          literalMeaning: 'Empirical ecological descriptions do not automatically deduce moral duties.',
+          technicalMeaning: 'Distinguishes scientific claims (`toxin concentration, warming rate`) from normative policy judgments (`acceptable harm thresholds, fair burden-sharing`), proving ethics is structurally inseparable from environmental policy.',
+          contrastTerm: 'Value-Free Technocratic Scientism',
+          sourceAnchor: 'Joseph R. DesJardins (2012), pp. 2–13',
+        },
+        {
+          term: 'Biocentric Consequentialism & Stewardship',
+          tradition: 'Non-Anthropocentric Ethics (Robin Attfield 2014)',
+          literalMeaning: 'Fiduciary trusteeship maximizing flourishing across all living things.',
+          technicalMeaning: 'Attfield’s synthesis grounding direct intrinsic value in every living organism (`present and future`) while assigning uniquely powerful humans strict trustee responsibility to prevent ecological ruin.',
+          contrastTerm: 'Despotic Human Dominionism',
+          sourceAnchor: 'Robin Attfield (2014), pp. 1–29',
+        },
+        {
+          term: 'Technocratic "Fix-It" Fallacy',
+          tradition: 'Critique of Technology (DesJardins 2012)',
+          literalMeaning: 'Belief engineering gadgets eliminate need for ethical lifestyle restraint.',
+          technicalMeaning: 'Overconfidence assuming technical fixes effortlessly offset ecological destruction—often sparking cascading secondary crises (`CFC ozone crisis, herbicide resistance`) when unchecked values stay intact.',
+          contrastTerm: 'Precautionary Value Transformation',
+          sourceAnchor: 'DesJardins (2012), pp. 6–12',
+        },
+        {
+          term: 'Tragedy of Open-Access Commons vs. Community Governance',
+          tradition: 'Environmental Resource Ethics (Attfield 2014 context)',
+          literalMeaning: 'Unregulated self-interest depleting shared pastures vs. cooperative rules.',
+          technicalMeaning: 'Distinguishes chaotic unregulated `open-access` exploitation (`Hardin`) from rule-governed *shared traditional commons* sustainably managed by local communities without full corporate privatization.',
+          contrastTerm: 'Pure Private Property Atomism',
+          sourceAnchor: 'Attfield (2014); Thompson (2000)',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 2: POLLUTION
+    // =========================================================================
+    {
+      unitNumber: 2,
+      unitTitle: 'Pollution',
+      whatThisUnitCovers:
+        'Analyzes the moral, economic, evidentiary, and distributive justice dimensions of air, water, and land contamination via **Michael Boylan (2009)** (*"Air and Water Pollution"*, pp. 203–215) and **Kevin Elliott (2015)** (*"The Ethics of Environmental Pollution"*, *Oxford Handbook*, pp. 369–379).',
+      concepts: [
+        {
+          id: 'u2_c1',
+          name: 'Michael Boylan (2009): Externalities, Property Rights & Worldview Ethics in Air/Water Pollution',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In *"Air and Water Pollution"* (2009, pp. 203–215), philosopher **Michael Boylan** shows why air and water contamination tears apart naive libertarian **"strict property rights"**: unlike fence-lines on land, smoke plumes and chemical runoff **migrate invisibly across borders (`externalities`)**, violating neighbors’ bodily health (`primary basic goods`) unless governed by an integrated **Shared-Community Worldview** prioritizing human basic needs and non-human watershed health over pure profit.',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine a factory owner telling town residents: *"This is MY private riverside land and MY private smokestack—stop interfering with free property rights!"* Yet the instant toxic mercury leaks downstream into fifty villages’ drinking wells (`turning kids’ nerves toxic`) and acid sulfur clouds drift across neighboring farms, **"private property" literally uses distant citizens’ lungs and bodies as an unpaid public trash dump (`externalizing private production costs onto defenseless neighbors`)!** Boylan exposes how failing to curb pollution commits direct **bodily harm and theft** even on conservative rights principles!',
+          layer3_deepMechanism:
+            'Trace **Boylan’s three philosophical layers (`2009, pp. 203–215`)**:\n**(1) Basic Goods & Harm Threshold (`Table of Embeddedness`):** Clean breathable air and potable safe water constitute **Tier-1 Basic Biological Goods** (`more fundamental than secondary consumer luxuries or profit margins`!).\n**(2) Market Externalities & The "Polluter Pays" Failure:** Unregulated markets keep factories profitable *precisely* by **hiding social/health damage off corporate ledgers** (`forcing poor families down-wind to pay with asthma inhalers and lost crops`).\n**(3) Extended Cosmopolitan / Worldview Imperative:** Because watersheds and winds recognize zero municipal borders (`acid rain, ocean plastics, climate gases`), ethical governance requires extending shared worldview accountability globally across nations and ecosystems (`beyond selfish local zoning!`).',
+          layer4_dialecticalObjections:
+            'Hardline Coasean market economists (`similar to Baxter`) reply: *"Why use rigid government bans at all? Couldn’t victims simply sue factories under tort property law or bargain cash compensation cleanly?"* **Boylan** exposes two fatal traps in tort-only solutions: **(i)** diffuse cumulative pollution (`1,000 tiny tailpipes or mixed factories causing slow pediatric cancer 15 years later`) makes proving single-source court causation nearly impossible for poor families; **(ii)** trading basic physical bodily safety cheaply for small payouts coerces impoverished workers under survival duress!',
+          layer5_expertFrontierAndTrap:
+            '**Analytical Precision (`Boylan 2009`):** Always distinguish **Libertarian/Coasean Tort Remedies** (`which fail badly under diffuse multi-source pollution + unequal power`) from **Boylan’s Basic-Goods Regulation (`clean air/water as non-negotiable Tier-1 Embedded Goods`)**!',
+          primarySource: 'Michael Boylan (2009), "Air and Water Pollution," Environmental Ethics, pp. 203–215',
+          recallAnchor: '**Boylan (2009):** Unchecked pollution commits **forced cost-externalization** stealing **Tier-1 Basic Goods (`breathable air / clean water`)** across invisible watershed borders.',
+        },
+        {
+          id: 'u2_c2',
+          name: 'Kevin Elliott (2015): Cost–Benefit, Precaution & Environmental Justice Under Uncertainty',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'In *"The Ethics of Environmental Pollution"* (*Oxford Handbook of Environmental Ethics*, 2015, pp. 369–379), philosopher of science **Kevin Elliott** provides a crystal-clear diagnostic triad evaluating how societies regulate chemicals and industrial wastes—contrasting **(1) Economic Cost–Benefit Analysis (`CBA`)**, **(2) The Precautionary Principle**, and **(3) Rights & Environmental Justice (`EJ`)**—while exposing how powerful industries weaponize **scientific uncertainty (`"manufacture doubt!"`)** to delay life-saving protections!',
+          layer2_whyItMattersAndAnalogy:
+            'Suppose a promising new plastic chemical boosts packaging durability while early studies raise *suspicions* of hormone disruption in rural rivers (`though zero 20-year human cancer proof exists yet!`). Look at how differently the **three frameworks** act:\n- **CBA (`Welfare Economics`)** converts risks into rupees/dollars and waits until projected monetary harms outstrip corporate revenue.\n- **Precautionary Principle** refuses letting uncertainty turn rural towns into unconsenting guinea pigs (`shifting burden of proof cleanly onto manufacturers to demonstrate reasonable safety first!`).\n- **Environmental Justice (`EJ`)** asks immediately: *why do chemical incinerators, pesticide drift, and toxic landfills overwhelmingly land next to low-income, Dalit, Black, or indigenous towns instead of wealthy suburbs?!*',
+          layer3_deepMechanism:
+            'Master **Elliott’s (`2015, pp. 369–379`) four razor insights**:\n**(1) Cracks Inside *Cost–Benefit Analysis (`CBA`)*:** Putting flat dollar prices on human sickness, extinct amphibians, or traumatized landscapes masks massive distributional cruelty (`willingness-to-pay metrics value rich billionaires’ views wildly above poor villagers’ health!`)\n**(2) The *Precautionary Principle* (`Strong vs. Proportional`):** Counters `"no 100% proof yet = keep dumping!"`, while avoiding paralysis (`focusing strict restraint on **plausible severe/irreversible threats**`!).\n**(3) Epistemic *Burden of Proof & Inductive Risk*:** When deciding *"how much statistical certainty (95% p<0.05) before calling a pesticide hazardous?"*, **protecting public health against false-negatives (`Type II error: declaring poison safe!`) vs. avoiding false-positives (`Type I error: over-regulating safe chemicals`) IS an explicit ethical value choice (`Douglas/Rudner/Elliott`), NEVER pure math!**\n**(4) *Environmental Justice (`EJ`)* — Distributive + Participatory + Recognition:** Toxic burdens never scatter randomly—justice requires *both* fair distribution of waste sites **and** authentic informed democratic consent from vulnerable communities!',
+          layer4_dialecticalObjections:
+            'Critics (`Cass Sunstein`) charge the **Precautionary Principle** is paralyzing or incoherent: *"Banning a suspected pesticide carries risks too (`higher crop losses, mosquito disease`)—so doesn’t strict precaution forbid *both* banning and using it?!"* **Elliott (2015)** answers cleanly via **refined Comparative Precaution + Democratic Justice**: smart precaution never bans blindly without comparing alternative hazards (`like agro-ecology`), **it simply breaks the pro-corporate default bias (`"innocent until proven toxic over 30 years"`), shifting burden onto novel chemical risks while honoring vulnerable communities’ consent!**',
+          layer5_expertFrontierAndTrap:
+            '**Philosophy-of-Science Gem (`Kevin Elliott 2015`):** Highlight **Inductive Risk** (`choosing whether to err on caution vs. industrial certainty`)! Understanding that **`Type I vs. Type II statistical error thresholds`** in toxicology encode moral priorities ties **Elliott (2015)** directly back to **DesJardins (Unit 1)**!',
+          primarySource: 'Kevin Elliott (2015), "The Ethics of Environmental Pollution," Oxford Handbook of Environmental Ethics, pp. 369–379',
+          recallAnchor: '**Elliott (2015):** Weighs **CBA** (`prices harm blindly`) vs. **Precaution** (`shifts burden against severe irreversible risk`) vs. **Environmental Justice** (`distributive + consent`); exposes **Inductive Risk**!',
+        },
+        {
+          id: 'u2_c3',
+          name: 'Environmental Racism, Caste-Class Geography & Free-Market Paradoxes in Pollution Policy',
+          tier: 'Expert',
+          layer1_whatIsIt:
+            'Putting **Boylan (2009)** and **Elliott (2015)** directly into global–Indian conversation unmasks how **"economically optimal" pollution policies systematically sacrifice marginalized bodies (`Global South waste dumping, urban informal settlements along toxic drains, Bhopal/Flint tragedies`)** through a vicious cycle uniting unequal bargaining power (`distressed consent`), asymmetric epistemic proof, and geographic invisibility.',
+          layer2_whyItMattersAndAnalogy:
+            'Remember the infamous leaked 1991 World Bank memo suggesting exporting dirty industries to poor countries *precisely because* **"lost earnings from early sickness/death cost vastly less where wages are tiny!"** Under cold aggregate **Cost–Benefit math (`CBA`)**, poisoning impoverished villages literally scores *"more economically efficient"* than cleaning wealthy suburbs! **Boylan** and **Elliott** expose that exact scandal: market willingness-to-pay simply converts **prior systemic poverty** into a **moral license to poison the poor**!',
+          layer3_deepMechanism:
+            'Examine **three structural traps in global pollution governance (`Boylan + Elliott`)**:\n**(1) Pricing Disparities (`"Poor Lives Look Cheap"`):** Because `CBA` prices morbidity via foregone earnings, identical asthma rates appear dramatically "cheaper" inside slums or developing states.\n**(2) Toxic Colonialism & "Not In My Backyard" (`NIMBY`):** Wealthy neighborhoods mobilize lawyers to push hazardous plants outward toward marginalized racial, caste, or poor neighborhoods lacking municipal clout (**Environmental Injustice**).\n**(3) Recognition & Epistemic Justice (`Dotson link / Citizen Science`):** Even when downwind communities report poisoned groundwater first (`e.g., farmworkers or artisanal fishers`), regulators dismiss local testimonies unless funded corporate toxicology lab trials concur—making **participatory community science** indispensable (`Elliott 2015`)!',
+          layer4_dialecticalObjections:
+            'Some defenders of developing-nation industrialization protest: *"Wait—don’t poor regions desperately *need* factories and chemical jobs right now (`better risky chemical wages than acute starvation`!)?"* Both **Boylan** and **Elliott** reject this cruel false binary (*"poison OR starve"*): accepting clean living jobs must **never** excuse bypassing basic occupational/environmental safety (`forcing vulnerable communities into coerced survival trade-offs violates dignity`), calling instead for **clean technology transfer + strict Polluter-Pays global accountability**!',
+          layer5_expertFrontierAndTrap:
+            '**Precision Check (`Three Dimensions of EJ`):** Remember **Environmental Justice (`EJ`)** isn’t purely *where* landfills sit (**Distributive Justice**); Elliott emphasizes **Procedural / Participatory Justice** (`affected residents get authentic voice & consent`) AND **Recognition Justice** (`respecting marginalized local livelihoods & health claims rather than dismissing them`)!',
+          primarySource: 'Boylan (2009); Kevin Elliott (2015), pp. 369–379',
+          recallAnchor: '**Pollution Injustice:** Cold `CBA` makes poor lungs look "cheap" $\\rightarrow$ **EJ** demands **Distributive** (`fair burdens`) + **Procedural** (`consent`) + **Recognition** (`respecting community health claims`).',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u2_a1',
+          title: 'Kevin Elliott’s Inductive-Risk & Environmental-Justice Critique of Pure Cost–Benefit Pollution Policy',
+          proponent: 'Kevin Elliott (2015)',
+          sourceWork: '"The Ethics of Environmental Pollution," Oxford Handbook of Environmental Ethics, pp. 369–379',
+          premises: [
+            'P1 (Normative Blindness of Willingness-to-Pay): Economic Cost–Benefit Analysis (`CBA`) prices clean air and life expectancy using market wages and ability to pay, systematically undervaluing impoverished communities’ health (`treating poor harm as cheap`).',
+            'P2 (Inductive Risk Under Uncertainty): Deciding how much scientific evidence is required before restricting a suspected pollutant always balances **Type I errors** (`costly false alarm for industry`) against **Type II errors** (`unregulated sickness/death for public`)—an inherently ethical judgment.',
+            'P3 (Asymmetric Burden & Missing Consent): Toxic emissions disproportionately burden low-income, racialized, and marginalized groups lacking fair political participation (`EJ injustice`).',
+          ],
+          bridgeRule:
+            'Any regulatory framework that hides ethical risk trade-offs inside neutral-looking economic formulas while shifting unproven hazards onto unconsenting vulnerable populations is unjust.',
+          conclusion:
+            'Therefore, pollution ethics must subordinate raw `CBA` to **Comparative Precaution** and three-part **Environmental Justice (`Distributive, Procedural, Recognition`)**.',
+          classicObjection:
+            'Critics (`Sunstein`) argue strict Precaution creates regulatory paralysis (`blocking beneficial new medicines/crops whenever remote worst-case anxieties arise`).',
+          counterReply:
+            'Elliott clarifies **proportional comparative precaution** targets *plausible serious/irreversible threats* while empowering participatory risk decisions—shifting burden away from unconsenting communities without paralyzing prudent innovation.',
+        },
+        {
+          id: 'u2_a2',
+          title: 'Michael Boylan’s Basic-Goods Refutation of Libertarian Property Pollution Defenses',
+          proponent: 'Michael Boylan (2009)',
+          sourceWork: '"Air and Water Pollution," Environmental Ethics, pp. 203–215',
+          premises: [
+            'P1 (Tier-1 Basic Biological Goods): Breathable unpoisoned air and safe water rank among humanity’s highest foundational preconditions for survival and agency (`surpassing secondary profit preferences`).',
+            'P2 (Migratory Externalities): Unlike static land plots, industrial airborne chemicals and river effluents ignore property fences—inflicting unconsented biological injury on distant neighbors and shared ecosystems.',
+            'P3 (Tort Inadequacy): Post-harm individual lawsuits fail against multi-source cumulative toxins and unequal corporate legal power.',
+          ],
+          bridgeRule:
+            'No absolute private property claim authorizes externalizing lethal or disabling risks onto innocent citizens’ fundamental basic goods.',
+          conclusion:
+            'Therefore, air and water protection require proactive communal regulation grounded in a cosmopolitan **Shared Worldview** placing basic ecological health above unregulated private accumulation.',
+          classicObjection:
+            'Free-market property theorists object that strong emission standards restrict owner liberty and raise consumer prices.',
+          counterReply:
+            'Boylan counters that **unchecked pollution ALREADY strips neighbors’ bodily property (`lungs, bloodstreams, aquifers`)**; regulation prevents involuntary theft rather than starting coercion.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Externalities (`Forced Cost-Shifting`)',
+          tradition: 'Environmental Economics & Pollution Ethics (Boylan 2009)',
+          literalMeaning: 'Hidden production costs forced unpaid onto bystanders outside a market transaction.',
+          technicalMeaning: 'Occurs when factories keep prices artificially low by discharging smoke or chemical wastes free into public air and rivers, pushing health and cleanup bills onto downwind/downstream communities.',
+          contrastTerm: 'Internalized Polluter-Pays Costing',
+          sourceAnchor: 'Michael Boylan (2009), pp. 203–215',
+        },
+        {
+          term: 'Inductive Risk',
+          tradition: 'Philosophy of Environmental Science (Kevin Elliott 2015)',
+          literalMeaning: 'Ethical stakes behind accepting or rejecting an uncertain scientific claim.',
+          technicalMeaning: 'Because environmental risk evidence is often incomplete, setting high evidentiary hurdles shifts risk onto public health (`Type II false negatives`), exposing that scientific safety thresholds require value choices.',
+          contrastTerm: 'Value-Free Neutral Calculation',
+          sourceAnchor: 'Kevin Elliott (2015), pp. 369–379',
+        },
+        {
+          term: 'The Precautionary Principle',
+          tradition: 'Environmental Policy Ethics (Elliott 2015)',
+          literalMeaning: 'Avoiding serious irreversible harm despite incomplete scientific certainty.',
+          technicalMeaning: 'Maintains lack of 100% causal proof must never prevent timely action against plausible severe/irreversible environmental hazards—reversing burden of proof onto proponents of potentially toxic activities.',
+          contrastTerm: 'Reactionary Wait-for-Body-Count Proof',
+          sourceAnchor: 'Kevin Elliott (2015), pp. 372–375',
+        },
+        {
+          term: 'Environmental Justice (`Distributive, Procedural, Recognition`)',
+          tradition: 'Eco-Justice Theory (Elliott 2015)',
+          literalMeaning: 'Fairness in ecological burdens, voice, and respect across social hierarchy.',
+          technicalMeaning: 'Three-pronged ethic demanding equitable exposure to hazards (**Distributive**), inclusive decision consent (**Procedural**), and respect for marginalized communities’ local knowledge and dignity (**Recognition**).',
+          contrastTerm: 'Aggregate Cost–Benefit Indifference',
+          sourceAnchor: 'Kevin Elliott (2015), pp. 375–379',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 3: FOOD, LAND AND WATER ETHICS
+    // =========================================================================
+    {
+      unitNumber: 3,
+      unitTitle: 'Food, Land and Water Ethics',
+      whatThisUnitCovers:
+        'Examines agricultural ethics, consumer politics, Lockean property commons, and watershed stewardship via **Michiel Korthals (2015)** (*"Ethics of Food Production and Consumption"*, *Oxford Handbook of Food, Politics, and Society*, pp. 231–252) and **Paul B. Thompson (2000)** (*"Land and Water"*, *A Companion to Environmental Philosophy*, pp. 460–472).',
+      concepts: [
+        {
+          id: 'u3_c1',
+          name: 'Michiel Korthals (2015): Food Ethics Beyond Individual "Shopping-Cart Politics"',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In *"Ethics of Food Production and Consumption"* (*Oxford Handbook*, 2015, pp. 231–252), Dutch philosopher **Michiel Korthals** transforms how we analyze **food ethics**: rather than reducing complex global food crises (`hunger, corporate seed patents, factory animal cruelty, climate emissions`) solely to **individual guilt at the supermarket checkout (`"Buy organic/vegan and everything’s fixed!"`)**, Korthals urges **Co-Responsibility and Food Democracy** linking producers, regulators, biotechnology labs, supermarkets, and citizen-consumers across public institutions!',
+          layer2_whyItMattersAndAnalogy:
+            'Pause and check how often modern apps ask consumers to solve climate change purely alone: *"Download our barcode scanner to boycott unethical palm oil!"* First, **most busy working-class parents lack spare money or hours to audit opaque 12-step global supply chains**; second, even ethical labels vanish inside structural state subsidies (`governments heavily subsidizing industrial corn/factory meat while starving sustainable small farms!`). **Korthals (2015)** reveals why food is **thoroughly political and cultural** (`building identity, celebration, religious traditions`), demanding democratic public standards (**Thick Food Ethics**) alongside conscious eating!',
+          layer3_deepMechanism:
+            'Map **Korthals’s four structural themes (`2015, pp. 231–252`)**:\n**(1) Production AND Consumption Loop:** Food ethics spans **four domains**: *(a)* agricultural **production** (`soil degradation, GMO patents, farm-worker wages`), *(b)* industrial **processing/labeling**, *(c)* equitable **global distribution** (`fighting Sen’s entitlement/access failures causing hunger despite giant food surpluses!`), and *(d)* culturally meaningful **consumption**.\n**(2) Limits of Pure Market Consumerism ("Vote With Your Fork"):** Privatizing moral reform into individual shopping carts blames cash-strapped households while shielding monopolistic agribusiness corporations from regulatory reform.\n**(3) Technology & Precaution (`GMOs / Agro-Biotech`):** Rejecting both blind corporate genetic-patenting AND dogmatic panic, Korthals emphasizes transparent **risk governance (`participatory consumer–farmer dialogue`)** asking *who owns seeds and feeds whom*!\n**(4) Cultural Pluralism & Animal/Ecological Accountability:** Food carries vital cultural identity (`avoiding moralizing Western ethnocentrism over global cuisines`) while challenging industrial factory slaughter and water overuse structurally.',
+          layer4_dialecticalObjections:
+            'Libertarian consumer-sovereignty advocates defend *"shopping-cart freedom"*: *"Once transparent truth-in-labeling exists, shouldn’t adults vote with wallets rather than letting state committees dictate national diets (`paternalism`)?"* **Korthals** counters deftly: **labels never disclose hidden land grabs, depressed farmer suicides, or taxpayer agribusiness subsidies!** True **food democracy** empowers citizens publicly *before* corporate concentration locks choices onto supermarket shelves.',
+          layer5_expertFrontierAndTrap:
+            '**Primary-Text Precision (`Korthals 2015`):** Never reduce Korthals to *anti-biotech isolationism* OR *purely personal veganism*! Korthals highlights **systemic co-responsibility (`Food Democracy`)** linking **hunger justice (`access`), fair farm-laborers, ecological health, and plural food cultures** beyond privatized consumer guilt.',
+          primarySource: 'Michiel Korthals (2015), "Ethics of Food Production and Consumption," Oxford Handbook of Food, Politics, and Society, pp. 231–252',
+          recallAnchor: '**Korthals (2015):** Food ethics spans **production → distribution → culture**; *"vote-with-your-fork"* alone fails without **Food Democracy & Systemic Co-Responsibility**.',
+        },
+        {
+          id: 'u3_c2',
+          name: 'Paul B. Thompson (2000): Land Ownership, Lockean Proviso & Water Commons',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'In *"Land and Water"* (*A Companion to Environmental Philosophy*, 2000, pp. 460–472), philosopher **Paul B. Thompson** probes the deepest property-rights foundation beneath agriculture and watersheds—dissecting **John Locke’s labor-mixing theory of land** (`"mixing human sweat with unowned soil makes it private property, provided ‘enough and as good’ remains for others"`) and proving why **modern industrial extraction, fertilizers, and private groundwater pumping shattered Lockean individualist boundaries across land AND water**!',
+          layer2_whyItMattersAndAnalogy:
+            'Think of how **flowing water refuses to sit politely inside barbed-wire fences!** Under old **English Common Law Riparian Rights** (`whoever owns the riverbank uses gentle passing stream flow`), small wooden waterwheels didn’t empty the river downstream. Now imagine giant corporate agribusiness sinking deep electric wells into an ancient **underground aquifer** (`pumping dry fifty poor farmers’ nearby handpumps!`) or dumping synthetic nitrogen fertilizer onto private cornfields (`creating massive ocean dead-zones 800 miles downriver!`). **Paul Thompson (2000)** proves flowing aquifers and ecological soil webs collapse isolated **individual property sovereignty**, forcing revival of **shared commons stewardship and agrarian responsibility**!',
+          layer3_deepMechanism:
+            'Unpack **Thompson’s (`2000, pp. 460–472`)** three architectural contrasts:\n**(1) Lockean Labor-Mixing & The Broken Proviso:** Locke’s justification of private farmland relied heavily on two huge assumptions: *(i)* boundless open empty land (`ignoring indigenous inhabitants!`), and *(ii)* the **Lockean Proviso** (*"leaving enough and as good in common for others"*). Scarcity, urban sprawl, and depleted aquifers void that proviso!\n**(2) Agrarian Stewardship vs. Industrial Extraction:** Traditional agrarian philosophy (`Jefferson / Berry`) treated soil as **living intergenerational heritage (`stewardship`)**, whereas industrial agribusiness reduces topsoil strictly into **dead chemical substrate (`convertible commodity capital` replaceable by synthetic inputs)**.\n**(3) Riparians, Prior Appropriation & Water Commons:** Traces the clash between **Riparian rights** (`Eastern flowing water tied to bank adjacency`), **Prior Appropriation** (*Western US `"first in time, first in right"` `"use it or lose it"` — encouraging wasteful irrigation!*), and **Water as Shared Public Commons (`Human Right / Community Trust`)**, resisting corporate privatization (`echoed fiercely in Unit 4 India!`).',
+          layer4_dialecticalObjections:
+            'Economic privatization advocates (`Anderson & Leal — Free Market Environmentalism`) contend that assigning **tradable private water-market rights (`commodifying cubic meters cleanly`)** actually *saves* water—raising prices until wasteful farmers swap flood irrigation for crisp drip-sprinklers! **Thompson** (and **Vandana Shiva / Unit 4**) warn sharply: **pure water markets hand life-sustaining flow straight to wealthy golf courses, bottling giants, and data centers while pricing dryland subsistence villages out of existence (`making equitable community governance essential!`)**.',
+          layer5_expertFrontierAndTrap:
+            '**Legal-Philosophical Detail (`Thompson 2000`):** Keep **three water regimes** crystal-clear in answers: *(1)* **Riparian** (`use tied to adjacent land without diminishing downstream quality/quantity`), *(2)* **Prior Appropriation** (`"first come, first claim" encouraging full diversion`), and *(3)* **Public Trust / Commons Stewardship** (`protecting equitable drinking/ecosystem baseflows against commodification`)!',
+          primarySource: 'Paul B. Thompson (2000), "Land and Water," A Companion to Environmental Philosophy, pp. 460–472',
+          recallAnchor: '**Thompson (2000):** Scarcity & runoff shatter **Locke’s *"enough and as good"* proviso**; contrasts **Riparian vs. Prior Appropriation** against **Public Commons Stewardship**.',
+        },
+        {
+          id: 'u3_c3',
+          name: 'Agrarian Sustainability, Corporate Patents & Food–Water Sovereignty (Unit 3 Synthesis)',
+          tier: 'Expert',
+          layer1_whatIsIt:
+            'Connecting **Michiel Korthals (2015)** directly with **Paul B. Thompson (2000)** exposes the intimate material spine linking global dining tables directly to rural aquifers and seed monopolies: **corporate seed-chemical integration (`GMO monopolies`) + water privatization turn biological basics (`bread and water`) into exclusionary profit commodities**, sparking global movements for **Food Sovereignty** (`farmers’ & communities’ democratic control over local seeds, soils, and water`).',
+          layer2_whyItMattersAndAnalogy:
+            'Look at **Green Revolution wheat/rice zones (`like Punjab`)**: free electricity subsidies + industrial hybrid high-yield seeds + global grain demand encouraged smallholders to pump groundwater continuously year after year. Result? Water tables drop dangerously toward salinity (`Thompson’s broken Lockean commons`) even as debt traps squeeze farmers under corporate input costs (`Korthals’s distorted food system`)! Solving either soil or hunger **separately** fails—food ethics, land tenure, and watershed governance operate as **one single metabolic circuit**.',
+          layer3_deepMechanism:
+            'Synthesize **three critical concepts** bridging Unit 3 into Unit 4:\n- **From Food *Security* to Food *Sovereignty* (`Korthals`):** Food *security* asks strictly *"did enough calories reach warehouses?"* (`allowing corporate monopoly aid`); **Food *Sovereignty*** insists communities hold **democratic power** over culturally healthy agroecology, seed heritage, and local farmland.\n- **Multi-Functional Land (`Thompson`):** Farmland isn’t solely a factory spitting commodity bushels—it sustains rural communities, aquifers, pollinators, and cultural memory (`Agrarian Virtue vs. Extractive Cash-Mining`).\n- **Water Commodification vs. Human/Ecological Right:** Foreshadows directly **Bilimoria & Sridhar (2024)** and **Vandana Shiva (*Water Wars*, Suggested Reading!)** on Indian rivers and groundwater!',
+          layer4_dialecticalObjections:
+            'Agricultural realists warn that romanticizing tiny traditional farms cannot reliably nourish 8+ billion urban mouths without high-yield plant genetics and efficient logistics! Both **Korthals** and **Thompson** steer clear of Luddite nostalgia: **scientific breeding and smart logistics belong inside *publicly accountable agroecology* (`open-source resilient seeds, equitable irrigation commons`), never blind corporate monopolies depleting soil and water!**',
+          layer5_expertFrontierAndTrap:
+            '**Policy Contrast Trap (`Security vs. Sovereignty` & `Ownership vs. Commons`):** Distinguish carefully between increasing *raw global calories* (`often coexisting with huge rural hunger, as Amartya Sen showed!`) and guaranteeing **Food Sovereignty + Commons Stewardship (`Korthals + Thompson`)**.',
+          primarySource: 'Korthals (2015); Thompson (2000); Suggested: Shiva (2002), Mepham (1996)',
+          recallAnchor: '**Unit 3 Bridge:** **Food Sovereignty (`Korthals`)** + **Watershed Commons (`Thompson`)** unify seeds, soils, farmers, and urban plates against monoculture privatization.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u3_a1',
+          title: 'Michiel Korthals’s Critique of Consumer-Only Food Ethics ("Food Democracy")',
+          proponent: 'Michiel Korthals (2015)',
+          sourceWork: '"Ethics of Food Production and Consumption," Oxford Handbook of Food, Politics, and Society, pp. 231–252',
+          premises: [
+            'P1 (Systemic Opacity & Structural Subsidies): Modern food supply chains stretch globally with state subsidies, patented seeds, and hidden labor/pollution costs invisible on retail packaging.',
+            'P2 (Inequality of Consumer Choice): Expecting individual low-income shoppers to fix global hunger, animal welfare, and climate collapse solely through higher-priced "ethical groceries" burdens vulnerable households unfairly while exonerating agribusiness.',
+            'P3 (Thick Cultural–Political Reality): Food embodies deeply plural cultural, religious, and social relationships (`not merely neutral calorie fuel`).',
+          ],
+          bridgeRule:
+            'Moral responsibility across complex socio-technical systems requires democratic co-responsibility across producers, states, researchers, and citizens rather than isolated market choices.',
+          conclusion:
+            'Therefore, food ethics must advance **Food Democracy** (`participatory regulation, equitable distribution, transparent biotech governance`) alongside respectful consumer awareness.',
+          classicObjection:
+            'Market liberals argue individual consumer boycotts ("voting with forks") preserve liberty cleanly without imposing state paternalism on family meals.',
+          counterReply:
+            'Korthals shows that **"free" supermarkets already operate under intense state subsidies and corporate oligopolies**; democratic governance expands genuine public choice rather than imposing authoritarian menus.',
+        },
+        {
+          id: 'u3_a2',
+          title: 'Paul Thompson’s Commons-Failure Critique of Lockean Land & Water Property',
+          proponent: 'Paul B. Thompson (2000)',
+          sourceWork: '"Land and Water," A Companion to Environmental Philosophy, pp. 460–472',
+          premises: [
+            'P1 (Lockean Justification Condition): John Locke’s labor-mixing justification of private resource ownership strictly holds only so long as **"enough and as good"** remains cleanly available in common for others (`Lockean Proviso`).',
+            'P2 (Hydrological & Ecological Fluidity): Flowing rivers, interconnected underground aquifers, nutrient runoff, and soil biodiversity cross fixed property boundary lines continuously.',
+            'P3 (Scarcity & Extraction Breakdown): Industrial groundwater pumping and synthetic chemical farming strip adjacent smallholders and downstream habitats of clean shared water (`and Prior Appropriation’s "use it or lose it" incentivizes massive waste`).',
+          ],
+          bridgeRule:
+            'Whenever scarce interconnected resources fail the Lockean Proviso and inflict non-consensual hydrological depletion on neighbors, exclusive private dominion loses moral legitimacy.',
+          conclusion:
+            'Therefore, land and water ethics require balancing individual tenure with **Agrarian Stewardship** and **Public Commons Trust (`protecting ecological baseflows and community access`)**.',
+          classicObjection:
+            'Free-market environmentalists maintain privatized water markets maximize price efficiency and penalize wasteful flood irrigation.',
+          counterReply:
+            'Thompson points out pure price rationing shifts essential drinking and subsistence farm water straight toward billionaire golf courses and factories unless grounded firmly in **prior public commons rights**.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Food Democracy & Co-Responsibility',
+          tradition: 'Agricultural & Food Ethics (Michiel Korthals 2015)',
+          literalMeaning: 'Shared democratic accountability across entire food systems.',
+          technicalMeaning: 'Rejects pinning global hunger and factory cruelty strictly on individual shoppers (`"vote with your fork"`), mobilizing farmers, states, scientists, and citizens to govern food justice publicly.',
+          contrastTerm: 'Privatized Supermarket Consumerism',
+          sourceAnchor: 'Michiel Korthals (2015), pp. 231–252',
+        },
+        {
+          term: 'The Lockean Proviso ("Enough and as Good")',
+          tradition: 'Philosophy of Property & Land Ethics (Thompson 2000)',
+          literalMeaning: 'Moral limit forbidding greedy private hoarding that impoverishes others.',
+          technicalMeaning: 'John Locke’s strict boundary on labor-mixing appropriation—invalidated in modern scarce aquifers and polluted watersheds (`requiring shared commons/stewardship safeguards`).',
+          contrastTerm: 'Unconstrained Corporate Water Mining',
+          sourceAnchor: 'Paul B. Thompson (2000), pp. 460–472',
+        },
+        {
+          term: 'Riparian Rights vs. Prior Appropriation',
+          tradition: 'Water Law & Environmental Ethics (Thompson 2000)',
+          literalMeaning: 'Riverbank-sharing rights versus "first-to-divert" water claims.',
+          technicalMeaning: 'Riparian tradition grants reasonable shared passing use tied to adjacent land; Prior Appropriation (`"first in time, first in right"`) grants absolute diversion quotas fostering `"use it or lose it"` waste.',
+          contrastTerm: 'Public Commons Water Stewardship',
+          sourceAnchor: 'Paul B. Thompson (2000), pp. 465–470',
+        },
+        {
+          term: 'Agrarian Stewardship vs. Extractive Industrialism',
+          tradition: 'Philosophy of Agriculture (Thompson 2000)',
+          literalMeaning: 'Tending living multi-generational soil versus mining soil like cash ore.',
+          technicalMeaning: 'Contrasts holistic care preserving rural ecology, watershed filtration, and future fertility (`Agrarianism`) against treating land/water purely as replaceable industrial factory inputs.',
+          contrastTerm: 'Pure Commodity Soil-Mining',
+          sourceAnchor: 'Thompson (2000), pp. 460–465',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 4: INDIAN ENVIRONMENTAL ETHICS
+    // =========================================================================
+    {
+      unitNumber: 4,
+      unitTitle: 'Indian Environmental Ethics',
+      whatThisUnitCovers:
+        'Unpacks India’s distinctive sacred–ecological water ethics, postcolonial movements, and North–South critique through **Purushottama Bilimoria & M. K. Sridhar (2024)** (*"Water Rites, Rights and Ecological Justice in India"*, *Routledge Companion to Indian Ethics*, pp. 197–210) and **Ramachandra Guha (1997)** (*"Towards a Cross-Cultural Environmental Ethic"*, *Varieties of Environmentalism*, pp. 77–90).',
+      concepts: [
+        {
+          id: 'u4_c1',
+          name: 'Bilimoria & Sridhar (2024): Water Rites, Legal River Rights & Ecological Justice in India',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In *"Water Rites, Rights and Ecological Justice in India"* (*Routledge Companion to Indian Ethics*, 2024, pp. 197–210), **Purushottama Bilimoria and M. K. Sridhar** trace a compelling conceptual bridge connecting classical **Indic sacred water traditions (`Vedic *Āpas*, *Nadi-Stuti*, purifying *Tīrtha* river goddesses, village water-tank *Kalyāṇīs*/stepwells`)** directly with **modern legal struggles (`Uttarakhand High Court’s 2017 declaration of Gaṅgā & Yamunā as living juristic persons`)** and caste–gender **water justice** (`Ambedkar’s Mahad Satyāgraha` & Dalit/women water access)!',
+          layer2_whyItMattersAndAnalogy:
+            'Think carefully about **India’s double water crisis**: on one hand, Vedic hymns (*Rgveda X.75*, *Āpo hi ṣṭhā*) greet rivers as maternal cosmic physicians cleansing life itself (**Water *Rites***); yet on the exact same riverbanks today, industrial tannery effluent chokes rivers into dead sludge **while Dalits and rural women trek miles fighting caste exclusion at village wells** (**Water *Rights & Justice***)! **Bilimoria & Sridhar (2024)** prove that celebrating ancient *Tīrtha* reverence *without* confronting structural **caste pollution taboos, corporate privatization, and enforceable legal ecological personhood** turns ritual sanctity into hollow lip-service!',
+          layer3_deepMechanism:
+            'Master **Bilimoria & Sridhar’s (`2024, pp. 197–210`) four structural dimensions**:\n**(1) Vedic–Purāṇic *Water Rites*:** In classical *Āpas* cosmology, water isn’t passive H₂O—it is sacred creative substance (`Bhūta`), revered across living *Tīrthas* (`crossing-points`) and community temple tanks (**Kalyāṇīs / Stepwells** acting as brilliant traditional rainwater-harvesting commons!).\n**(2) Caste, Purity & Historical Exclusion (*Water Justice*):** Crucially, ritualized "purity vs. impurity" also enforced brutal **untouchability barring Dalits from village tanks**—making **Dr. B. R. Ambedkar’s 1927 Mahad *Chavdar* Tank Satyāgraha** a foundational **water-justice watershed** uniting civic equality with commons access!\n**(3) Juristic Personhood of Rivers (`Gaṅgā & Yamunā 2017`):** Drawing parallel to New Zealand’s *Whanganui River*, Uttarakhand courts recognized sacred Indian rivers as **"living legal persons"** (`holding rights against sewage/dam injury through human guardians *parens patriae*`—though paused later by India’s Supreme Court over liability jurisdiction hurdles!).\n**(4) Synthesis (*Rites + Rights*):** Lasting Indian water ethics demands transforming devotional *Rites* into **participatory commons guardianship + caste-gender equity + enforceable legal watershed rights**!',
+          layer4_dialecticalObjections:
+            'Legal realists question **granting legal personhood to rivers** (`Supreme Court stay on 2017 Uttarakhand ruling`): *"If Gaṅgā is a literal ‘person’, when seasonal monsoon floods destroy a village bridge, can victims sue Gaṅgā’s court-appointed custodians for flood damages—and doesn’t naming Hindu goddesses risk excluding secular/minority downstream citizens?!"* **Bilimoria & Sridhar** show **legal guardianship works constructively ONLY when framed around democratic secular ecological trusteeship (`representing all watershed life + inclusive local commons`)**, never symbolic token decrees!',
+          layer5_expertFrontierAndTrap:
+            '**Critical Reading Nuance (`Bilimoria & Sridhar 2024`):** Notice the exact interplay in their title—***Water Rites*** (`sacred ritual reverence & stepwell commons`), ***Rights*** (`constitutional human access + juristic river rights`), and ***Ecological Justice*** (`Ambedkar’s Mahad water equity + defeating corporate/caste exclusion`)**! Never miss the caste/Dalit justice dimension when analyzing Indian water ethics!',
+          primarySource: 'Purushottama Bilimoria & M. K. Sridhar (2024), "Water Rites, Rights and Ecological Justice in India," pp. 197–210',
+          recallAnchor: '**Bilimoria & Sridhar (2024):** Bridges **Sacred Water *Rites*** (`Āpas, Tīrtha, Kalyāṇīs`), **Legal *Rights*** (`Gaṅgā/Yamunā personhood`), and **Water *Justice*** (`Ambedkar’s Mahad tank equality`).',
+        },
+        {
+          id: 'u4_c2',
+          name: 'Ramachandra Guha (1997): Deep Ecology Critique & Environmentalism of the Poor',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'In *"Towards a Cross-Cultural Environmental Ethic"* (*Varieties of Environmentalism*, 1997, pp. 77–90; extending his landmark *1989* critique), Indian environmental historian **Ramachandra Guha** launches one of the most influential Southern challenges to Western environmental philosophy: exposing how **Northern/American "Radical Deep Ecology" (`obsessing over human-free untouched "Pristine Wilderness"`) turns elitist and socially cruel when exported onto densely populated agrarian landscapes across India and the Global South**—proposing instead a grounded **Environmentalism of the Poor** integrating ecology with social equity and peasant survival!',
+          layer2_whyItMattersAndAnalogy:
+            'Look at two totally contrasting protests: In California, wealthy Sierra Club hikers lobby Congress to fence off million-acre **"pure untouched Wilderness"** strictly for seasonal weekend backpacking (`keeping roads, loggers, and residents out!`). Now export that exact same US Wilderness National Park model blindly into rural India (**Project Tiger reserves**): overnight, colonial-style forest bureaucrats **evict forest Adivasis and pastoralists who sustained tigers for centuries**, while ignoring how wealthy global cities burn vast fossil coal and timber! **Guha** blows the whistle: **Western Deep Ecology mistakes elite North American leisure-wilderness preservation for *universal planetary salvation*, blaming Third World peasant birthrates while overlooking Northern overconsumption (`over-militarization & industrial excess`)!**',
+          layer3_deepMechanism:
+            'Master **Guha’s (`1997, pp. 77–90`) three devastating critiques and constructive alternative**:\n**(1) False Universalism of *Anthropocentrism vs. Biocentrism*:** American Deep Ecologists pretend **anthropocentrism** is humanity’s #1 ecological root sin (`overlooking that **Northern overconsumption + extreme military–industrial inequality**, NOT "human presence near trees", drives biosphere ruin!`).\n**(2) Imperial "Wilderness Preservation" Hazard (`Evicting the Poor`):** Defining "nature" strictly as *places where zero humans work or farm* turns conservation into authoritarian paramilitary **eviction of indigenous forest dwellers**, saving pretty tiger-reserves strictly for wealthy eco-tourists (`ecological imperialism`!).\n**(3) Selective Romanticization of "Eastern Mysticism":** Guha skewers Deep Ecologists who cherry-pick vague Sanskrit/Daoist slogans without engaging real agrarian Indian movements!\n**(4) Guha’s Constructive Model — *Environmentalism of the Poor* (`Chipko / Narmada / Appiko`):** Rooted in **Mahatma Gandhi’s village sustainability**, India’s environmental movements fight *precisely* to preserve forests and free rivers **because poor peasants, fishers, and tribal communities depend directly upon living ecosystems for water, fuelwood, and fodder**—uniting **social justice + decentralized democracy + ecological survival**!',
+          layer4_dialecticalObjections:
+            'Western Deep Ecologists (`Arne Naess, George Sessions`) respond defensively: *"Wait—does **Guha (1997)** think endangered Bengal tigers or non-human ecosystems hold zero value except feeding farmers (`lapsing back into anthropocentrism`)?!"* **Guha** clarifies crisply (`1997, pp. 84–90`): **No!** Caring about endangered tigers and rainforests is deeply vital—**yet sustainable biodiversity conservation *must* partner democratically with local forest communities (`sacred groves, community forestry`) while attacking First-World industrial overconsumption**, rather than policing peasants with guns to build tourist zoos!',
+          layer5_expertFrontierAndTrap:
+            '**Classic DU Exam Trap (`Guha ≠ Anti-Conservation`):** Never frame **Ramachandra Guha (1997)** as saying *"Third World countries don’t need to care about species extinction or wilderness at all!"* Guha’s exact distinction contrasts **Authoritarian Elite Wilderness Preservation** (`evicting forest dwellers while keeping SUVs/consumption intact`) against **Democratic Agrarian Conservation (`Environmentalism of the Poor` uniting ecological limits with equity)**!',
+          primarySource: 'Ramachandra Guha (1997), "Towards a Cross-Cultural Environmental Ethic," Varieties of Environmentalism, pp. 77–90',
+          recallAnchor: '**Guha (1997):** Critiques American Deep Ecology (`"untouched wilderness" evicts poor Adivasis & ignores Northern overconsumption`) $\\rightarrow$ Champions **Environmentalism of the Poor (`Chipko / Social Justice + Ecology`)**.',
+        },
+        {
+          id: 'u4_c3',
+          name: 'Full GE 2 Global–Indian Synthesis: Cross-Cultural Environmental Justice',
+          tier: 'Expert',
+          layer1_whatIsIt:
+            'Synthesizing **GE 2** across **Global North foundations (`Attfield, DesJardins, Boylan, Elliott, Korthals, Thompson`)** and **Indian eco-philosophy (`Bilimoria & Sridhar, Guha`)** reveals an urgent global consensus: **true planetary sustainability cannot be purely *scientific* (`DesJardins`), purely *consumer-driven* (`Korthals`), purely *wilderness-exclusive* (`Guha`), or purely *ritual-textual* (`Bilimoria & Sridhar`)**—it must fuse **scientific accountability (`Precaution`), Commons governance (`Food/Water Democracy`), and Southern Social–Ecological Equity**!',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine building a three-legged global climate table: Leg 1 comes from **Unit 1–2 (`DesJardins, Elliott`)**—using ecology + **Precautionary Environmental Justice** to stop corporate pollution externalities cleanly; Leg 2 comes from **Unit 3 (`Korthals, Thompson`)**—reclaiming food systems and aquifers out of Lockean privatization into **Food & Water Commons**; Leg 3 comes from **Unit 4 (`Bilimoria & Sridhar, Guha`)**—grounding ecological law inside **cultural river/sacred care + Dalit/indigenous livelihood equity**! Saw off *any single leg*, and global green policy collapses into either green imperialism or domestic injustice!',
+          layer3_deepMechanism:
+            'Integrate **three transformative cross-unit parallels**:\n- **Water Commons (`Thompson 2000` ↔ `Bilimoria & Sridhar 2024`):** Why Western **Lockean ownership & Prior Appropriation** fail aquifers mirrors India’s dual challenge balancing ancient **Kalyāṇī/Tīrtha commons** against **privatization + caste well-barriers (`Mahad`)**!\n- **Pollution & Consumer Justice (`Elliott 2015 / Korthals 2015` ↔ `Guha 1997`):** Rejecting rich-nation blind spots (`CBA undervaluing poor lungs; green shopping ignoring monopolies; Deep Ecology blaming peasant wood-gatherers ahead of global carbon billionaires`) unites Northern EJ squarely with Southern Environmentalism of the Poor!\n- **Values + Facts (`Attfield/DesJardins` ↔ `Indian Rites + Rights`):** Ecological science (`DesJardins`) finds ethical motivation across both **Attfield’s Biocentric Stewardship** and **Bilimoria’s non-casteist sacred river personhood**!',
+          layer4_dialecticalObjections:
+            'Wait: when **Guha’s Southern livelihood focus (`human agrarian survival`)** meets **Attfield’s Biocentric Stewardship (`every wild species counts`)**, who wins if impoverished farmers need one last fragment of endangered primate forest to plant rice?! Cross-cultural ethics answers **fair burden-sharing**: *never force destitute villagers to carry global conservation costs alone!* Wealthy over-consuming elites bear **Polluter-Pays & Global Climate-Debt funding** (`transitioning agrarian livelihoods sustainably so BOTH poor families AND wild primates survive cleanly`)!',
+          layer5_expertFrontierAndTrap:
+            '**M.A./GE Distinction Move:** On synthesis essays, explicitly connect **Kevin Elliott’s `Environmental Justice`** (`Unit 2`), **Paul Thompson’s `Water Commons`** (`Unit 3`), and **Bilimoria/Guha’s `Mahad Water Justice + Environmentalism of the Poor`** (`Unit 4`)—showing how GE 2 weaves Northern analytical ethics seamlessly into postcolonial Southern activism!',
+          primarySource: 'Full GE 2 Synthesis: Attfield, DesJardins, Boylan, Elliott, Korthals, Thompson, Bilimoria & Sridhar (2024), Guha (1997)',
+          recallAnchor: '**GE 2 Synthesis:** `Precaution + EJ (Elliott)` + `Food/Water Commons (Korthals/Thompson)` + `Water Rites/Rights + Environmentalism of the Poor (Bilimoria/Guha)` = Complete Cross-Cultural Eco-Justice.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u4_a1',
+          title: 'Ramachandra Guha’s Postcolonial Critique of Deep Ecology Wilderness Export',
+          proponent: 'Ramachandra Guha (1997)',
+          sourceWork: '"Towards a Cross-Cultural Environmental Ethic," Varieties of Environmentalism, pp. 77–90',
+          premises: [
+            'P1 (Distinct Southern Causes): Global ecological destruction is driven predominantly by affluent Northern overconsumption and industrial–military excess—far more than Third World rural population density.',
+            'P2 (Wilderness Exclusion Hazard): American Deep Ecology defines authentic nature rigidly as unpopulated "pristine wilderness" divorced from human labor (`anthropocentrism-vs.-biocentrism` abstraction).',
+            'P3 (Social Injustice in Practice): Exporting strict human-exclusion parks into agrarian India (`e.g., militarized tiger reserves`) violently evicts indigenous and pastoral peasants off forests they sustainably inhabited, leaving global consumer excess untouched.',
+          ],
+          bridgeRule:
+            'An environmental philosophy that abstracts away global economic inequality and treats poor rural subsistence presence as conservation’s chief enemy harms both human equity and long-term ecology.',
+          conclusion:
+            'Therefore, cross-cultural environmental ethics must embrace the **Environmentalism of the Poor** (`Chipko / Gandhian equity`), uniting biodiversity care democratically with agrarian livelihoods and confronting elite overconsumption.',
+          classicObjection:
+            'Deep ecologists worry that centering agrarian livelihoods lapses back into human-only anthropocentrism (`sacrificing wild tigers/flora whenever human farming expands`).',
+          counterReply:
+            'Guha emphasizes **equitable habitat co-existence (`community-led sustainable forestry + cutting First-World ecological footprints`)** rather than wiping out wild animals—fighting *militarized elitism*, never conservation itself.',
+        },
+        {
+          id: 'u4_a2',
+          title: 'Bilimoria & Sridhar’s Synthesis of Water Rites, Rights & Dalit–Ecological Justice',
+          proponent: 'Purushottama Bilimoria & M. K. Sridhar (2024)',
+          sourceWork: '"Water Rites, Rights and Ecological Justice in India," Routledge Companion to Indian Ethics, pp. 197–210',
+          premises: [
+            'P1 (Traditional Sacred-Commons Heritage): Vedic *Āpas* hymns, sacred river *Tīrthas*, and community rainwater *Kalyāṇīs* foster deep ecological reverence beyond modern consumer privatization.',
+            'P2 (Twofold Failure Without Justice): Sacred water traditions nevertheless fail empirically whenever *(a)* invisible ritual purity ignores toxic industrial/sewage filth (`Gaṅgā/Yamunā crisis`), OR *(b)* caste-purity hierarchies bar Dalits from community water commons (`challenged by Ambedkar’s Mahad Satyāgraha`).',
+            'P3 (Legal Personhood Potential): Recognizing rivers as living **juristic persons** (`2017 Uttarakhand model`) offers promising custodianship tools only if anchored cleanly in inclusive public accountability.',
+          ],
+          bridgeRule:
+            'Sustainable and ethical water governance in India requires unifying cultural ecological reverence with egalitarian civil access and enforceable watershed duties.',
+          conclusion:
+            'Therefore, authentic Indian water ethics must join **Water Rites** (`ecological care`) tightly with **Human & Legal Water Rights** (`anti-caste equity, anti-privatization, democratic river guardianship`).',
+          classicObjection:
+            'Legal positivists caution that declaring sacred rivers "legal persons" invites tangled tort lawsuits (`who pays damages during floods?`) and mixes religious symbolism into secular public administration.',
+          counterReply:
+            'Bilimoria & Sridhar clarify river personhood functions practically as **enforceable fiduciary ecological trusteeship** protecting clean baseflows (`analogous to corporate legal personhood`), distinct from sectarian ritual control.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Environmentalism of the Poor',
+          tradition: 'Indian Postcolonial Ecology (Ramachandra Guha 1997)',
+          literalMeaning: 'Grassroots conservation led by communities directly reliant on living nature.',
+          technicalMeaning: 'Movements (`Chipko, Narmada`) where peasants, forest Adivasis, and artisanal fishers defend rivers and trees as inseparable from cultural dignity, democratic survival, and equity—contrasting Northern leisure-wilderness preservation.',
+          contrastTerm: 'Elite Wilderness Militarization / Deep Ecology',
+          sourceAnchor: 'Ramachandra Guha (1997), Varieties of Environmentalism, pp. 77–90',
+        },
+        {
+          term: 'Water Rites vs. Water Rights',
+          tradition: 'Indian Eco-Ethics (Bilimoria & Sridhar 2024)',
+          literalMeaning: 'Sacred spiritual reverence for rivers versus enforceable civil and ecological entitlements.',
+          technicalMeaning: 'Pairs Indic liturgical gratitude (`Vedic Āpas, Tīrthas, Kalyāṇī tanks`) with modern human water rights (`Ambedkar’s Mahad anti-caste victory`) and juristic legal personhood for rivers (`Gaṅgā/Yamunā`).',
+          contrastTerm: 'Water Privatization & Untouchability Exclusion',
+          sourceAnchor: 'Bilimoria & Sridhar (2024), Routledge Companion, pp. 197–210',
+        },
+        {
+          term: 'Juristic River Personhood',
+          tradition: 'Comparative Ecological Law (Bilimoria & Sridhar 2024)',
+          literalMeaning: 'Granting rivers enforceable legal standing through appointed human trustees.',
+          technicalMeaning: 'Applied in India (`2017 Uttarakhand HC ruling for Gaṅgā/Yamunā`) and New Zealand (*Whanganui*) to let watersheds sue polluters via *parens patriae* guardians (`debated in Supreme Court for jurisdictional clarity`).',
+          contrastTerm: 'River as Unprotected Industrial Sewer',
+          sourceAnchor: 'Bilimoria & Sridhar (2024), pp. 204–209',
+        },
+        {
+          term: 'Tīrthas & Kalyāṇīs (`Indic Water Commons`)',
+          tradition: 'Classical & Vernacular Indian Ecology (Bilimoria & Sridhar 2024)',
+          literalMeaning: 'Sacred river crossing-sites and stepped community rainwater-harvesting tanks.',
+          technicalMeaning: 'Traditional architectural and spiritual water infrastructure balancing seasonal monsoon conservation and community care—yet historically requiring social democratization (`against caste exclusion`).',
+          contrastTerm: 'Extractive Corporate Borewell Mining',
+          sourceAnchor: 'Bilimoria & Sridhar (2024), pp. 197–204',
+        },
+      ],
+    },
+  ],
+
+  assessments: {
+    mcqs: [
+      // --- UNIT 1 (Targets: 0, 1, 2, 3, 0) ---
+      {
+        id: 'u1_q1',
+        unitNumber: 1,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'DesJardins (2012): Limits of Science Alone in Environmental Decisions',
+        sourceAnchor: 'Joseph R. DesJardins (2012), pp. 2–13',
+        stem: 'Why does **Joseph R. DesJardins (2012)** argue that **natural ecology and science alone** can never resolve environmental crises without **ethical philosophy**?',
+        options: [
+          'Because science establishes empirical facts and predictions (`what IS or happens if`), whereas settling safe risk thresholds, priorities, and duties toward nature (`what OUGHT to be`) always requires normative **value judgments**.',
+          'Because DesJardins argues laboratory data about greenhouse gases and river toxins are purely fictional illusions.',
+          'Because environmental philosophers refuse to read biological or atmospheric reports altogether.',
+          'Because engineering inventions automatically repair every ecosystem without human choices.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'DesJardins (`pp. 2–13`) anchors applied eco-ethics squarely across the **Is–Ought divide**: chemical gauges tell us toxin concentration (`IS`), never whether corporate profit outweighs downstream human sickness or species extinction (`OUGHT`). Meanwhile, rejecting technological complacency ensures ethics guides science responsibly!',
+        teachingTakeaway:
+          '**DesJardins (2012):** `Scientific facts` (**IS**) + `Value principles` (**OUGHT**) = Explicit Policy; hiding values inside numbers is scientism!',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Anti-Science Inversion',
+            whyTempting:
+              'Confuses critique of scientism with climate denial.',
+            refutation:
+              'DesJardins emphasizes environmental ethics **depends intimately upon sound empirical ecology**!',
+          },
+          2: {
+            trapName: 'Armchair Isolation Caricature',
+            whyTempting:
+              'Stereotypes philosophy.',
+            refutation:
+              'He insists eco-ethicists must stay scientifically literate.',
+          },
+          3: {
+            trapName: 'Fix-It Scientism',
+            whyTempting:
+              'Exact opposite thesis.',
+            refutation:
+              'DesJardins explicitly critiques *"technology-fixes-everything"* optimism (`CFC ozone cascade!`).',
+          },
+        },
+      },
+      {
+        id: 'u1_q2',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Robin Attfield (2014): Stewardship & Biocentric Value',
+        sourceAnchor: 'Robin Attfield (2014), pp. 1–29',
+        stem: 'How does **Robin Attfield’s (2014)** concept of **"Stewardship"** integrate with his **non-anthropocentric biocentric ethics**?',
+        options: [
+          'Attfield argues only Christian kings own Earth as private despotic rulers (`zero rights for non-humans`).',
+          'Attfield argues all living organisms carry **intrinsic value**, while humanity’s immense technological power places humans under **humble fiduciary trustee duty** (`not ownership!`) to guard ecosystems and future generations.',
+          'Attfield asserts human beings should abandon every medical clinic and agriculture immediately.',
+          'Attfield reduces entire ecosystems purely to short-term corporate coal profits.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Crucial **Attfield (2014)** clarity (`pp. 1–29`): opposing critics who equate stewardship with arrogant mastery (`Palmer 1998`), Attfield champions **Biocentric Consequentialism** (`every living being holds intrinsic worth`), framing stewardship strictly as **fiduciary trustee restraint** imposed by humans’ extraordinary causal capacity!',
+        teachingTakeaway:
+          '**Attfield’s Formula:** `Biocentric Intrinsic Value` + `Unique Human Causal Capacity` $\\implies$ **Humble Fiduciary Stewardship** (`not despotic property!`).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Despotism Conflation',
+            whyTempting:
+              'Confuses stewardship with Lynn White’s dominion target.',
+            refutation:
+              'Attfield distinguishes **despotism** (`exploitation`) fiercely from **trustee stewardship** (`responsible care for non-human good`)!',
+          },
+          2: {
+            trapName: 'Absurd Primitivism',
+            whyTempting:
+              'Extreme anti-civilization trap.',
+            refutation:
+              'Attfield seeks *sustainable equitable civilization*, never destroying basic medicine/farming.',
+          },
+          3: {
+            trapName: 'Anthropocentric Flip',
+            whyTempting:
+              'Ignores non-human intrinsic value.',
+            refutation:
+              'Attfield is one of philosophy’s premier defenders of **biocentrism**!',
+          },
+        },
+      },
+      {
+        id: 'u1_q3',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        questionType: 'Conceptual',
+        topic: 'Attfield & DesJardins: Why Single-Cause Crisis Narratives Fail',
+        sourceAnchor: 'Attfield (2014), pp. 1–29; DesJardins (2012)',
+        stem: 'Why does **Robin Attfield (2014)** warn against pinning the entire global ecological crisis solely on **one simple single cause** (`whether population alone, Genesis theology alone, or machines alone`)?',
+        options: [
+          'Because human pollution produces virtually zero real change inside oceans or atmospheres.',
+          'Because fossil technology exists exclusively in Antarctica.',
+          'Because ecological degradation results from **interlocking socio-economic, ethical, and technological drivers** (`affluent Northern overconsumption, poverty constraints, short-termism, open-access commons failures, and exploitative values`), requiring multifaceted reform.',
+          'Because moral philosophy plays zero role in human resource use.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Attfield (`pp. 8–25`) carefully unpacks the structural roots behind planetary stress—showing that blaming solely `"overpopulation"` ignores affluent Northern per-capita footprints, while blaming solely `"engines"` ignores exploitative corporate incentives and weak commons governance!',
+        teachingTakeaway:
+          '**Multifactorial Diagnosis (`Attfield`):** `Affluent consumption` + `Institutional short-termism` + `Exploitative values` > simplistic single-bullet scapegoating!',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Ecological Denial',
+            whyTempting:
+              'Absurd dismissal.',
+            refutation:
+              'Attfield begins documenting acute biodiversity, ozone, and warming crises.',
+          },
+          1: {
+            trapName: 'Geographical Nonsense',
+            whyTempting:
+              'Distractor.',
+            refutation:
+              'Obviously industrial emissions span the globe.',
+          },
+          3: {
+            trapName: 'Ethical Eliminativism',
+            whyTempting:
+              'Undercuts course premise.',
+            refutation:
+              'Underlying moral assumptions sit at the core of Attfield’s whole book.',
+          },
+        },
+      },
+      {
+        id: 'u1_q4',
+        unitNumber: 1,
+        tier: 'Advanced',
+        questionType: 'Multi-Statement',
+        topic: 'Unit 1 Foundations: Commons, Science & Stewardship',
+        sourceAnchor: 'Attfield (2014); DesJardins (2012)',
+        stem: 'Consider three claims synthesizing **Unit 1 (*Foundations of Environmental Ethics*)**:\n(I) **DesJardins (2012)** notes that setting `"safe chemical tolerance levels"` involves implicit moral judgments over acceptable risks, never pure neutral lab math.\n(II) **Garrett Hardin’s "Tragedy of the Commons"** applies strictly to **unregulated open-access scrambles**, whereas historically communities across India and Europe governed shared forests and pastures cleanly for centuries via communal norms.\n(III) **Attfield (2014)** argues non-human plants and wild ecosystems have zero value unless converted into cash tourism.\nWhich statements are valid?',
+        options: [
+          '(I) only',
+          '(II) only',
+          '(I), (II), and (III)',
+          '(I) and (II) only',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          '(I) and (II) capture DesJardins’s core epistemic argument (`value-laden risk standards`) and modern commons nuance (`distinguishing lawless open-access from governed village commons`). (III) completely reverses **Attfield (2014)**, who grounds **biocentric intrinsic worth** independent of human profit!',
+        teachingTakeaway:
+          '**Commons & Fact-Value:** Open-access $\\neq$ Community-governed commons; Risk thresholds encode values; **Attfield** = Non-instrumental biocentric value!',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Partial Selection',
+            whyTempting:
+              'Caught DesJardins, skipped commons nuance.',
+            refutation:
+              '(II) captures the exact Ostrom/South Asian corrective preventing fatalistic privatization traps.',
+          },
+          1: {
+            trapName: 'Omitted Fact-Value Rule',
+            whyTempting:
+              'Focused solely on commons.',
+            refutation:
+              '(I) is DesJardins’s signature insight in *Science, Ethics, and the Environment*.',
+          },
+          2: {
+            trapName: 'Attfield Inversion in (III)',
+            whyTempting:
+              'Misremembered Attfield as Baxter.',
+            refutation:
+              '(III) describes commercial instrumentalism (`opposed fiercely by Attfield`)!',
+          },
+        },
+      },
+      {
+        id: 'u1_q5',
+        unitNumber: 1,
+        tier: 'Expert',
+        questionType: 'Assertion-Reason',
+        topic: 'CFCs & Unintended Consequences (`DesJardins 2012`)',
+        sourceAnchor: 'Joseph R. DesJardins (2012), pp. 4–11',
+        stem: '**Assertion (A):** **DesJardins (2012)** warns that treating environmental breakdown exclusively as a technological engineering glitch (`"technocratic optimism"`) frequently multiplies new global ecological crises.\n**Reason (R):** Because technological fixes (`such as replacing toxic refrigeration gases with seemingly inert CFCs`) intervene inside complex interconnected ecosystems without curbing underlying consumption drives, secondary unforeseen hazards (`like stratospheric ozone depletion`) routinely cascade later.',
+        options: [
+          'Both (A) and (R) are true, and (R) illustrates DesJardins’s warning with precision.',
+          'Both (A) and (R) are true, yet (R) advocates increasing unregulated CFC manufacture.',
+          '(A) is false because DesJardins argues machines never produce unintended side effects.',
+          'Both (A) and (R) are false.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Assertion (A) and Reason (R) present DesJardins’s textbook case (`pp. 4–11`): technological breakthroughs serve crucial roles *only* when guided by precautionary ethics (`preventing blind technological substitution cascades like CFCs / fossil geoengineering`).',
+        teachingTakeaway:
+          '**CFC Precaution (`DesJardins`):** Engineering solves nothing permanently unless guided by **ethical restraint and systemic foresight**!',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Opposite Conclusion',
+            whyTempting:
+              'Misreads (R).',
+            refutation:
+              '(R) explicitly cites ozone depletion to *prove* caution against blind tech optimism.',
+          },
+          2: {
+            trapName: 'Techno-Utopian Flip',
+            whyTempting:
+              'Contradicts text directly.',
+            refutation:
+              'Unintended ecological ripple effects are a central theme in `DesJardins (2012)`.',
+          },
+          3: {
+            trapName: 'Wholesale Rejection',
+            whyTempting:
+              'Ignores primary reading.',
+            refutation:
+              'Directly verified in *Science, Ethics, and the Environment* (`Ch. 1`).',
+          },
+        },
+      },
+
+      // --- UNIT 2 (Targets: 1, 2, 3, 0, 1) ---
+      {
+        id: 'u2_q1',
+        unitNumber: 2,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Michael Boylan (2009): Externalities & Property Limits',
+        sourceAnchor: 'Michael Boylan (2009), pp. 203–215',
+        stem: 'According to **Michael Boylan (2009)**, why do **strict private-property libertarian arguments** fail completely when applied to industrial **air and water pollution**?',
+        options: [
+          'Because Boylan asserts factory owners should hold no legal ownership over brick buildings whatsoever.',
+          'Because airborne soot and river toxins cross property lines **uninvited (`negative externalities`)**, violating innocent neighbors’ **Tier-1 Basic Biological Goods** (`clean air and safe water`) where post-hoc individual tort lawsuits fail.',
+          'Because clean river water counts strictly as a trivial luxury good behind sports cars.',
+          'Because factory smoke automatically vanishes within ten inches of corporate smokestacks.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Boylan (`pp. 203–215`) beats strict property absolutists right on their own logic: allowing my smokestack to flood your lungs and community aquifer with toxic metals steals *your* bodily and watershed integrity (`Tier-1 Basic Goods`) via forced **externalities**!',
+        teachingTakeaway:
+          '**Boylan’s Reversal:** Unregulated smoke violates **neighbors’ basic bodily rights** via hidden cost-externalization (`tort law alone fails cumulative multi-source harm`).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Absurd Abolition Myth',
+            whyTempting:
+              'Overstates anti-externality limits.',
+            refutation:
+              'Boylan restricts **harmful pollution offloading**, not peaceful industrial equipment ownership.',
+          },
+          2: {
+            trapName: 'Inverted Embeddedness',
+            whyTempting:
+              'Flips Boylan’s Table of Embeddedness upside-down.',
+            refutation:
+              'Breathable air and potable water occupy the *highest Tier-1 survival base*, overriding corporate profit!',
+          },
+          3: {
+            trapName: 'Physical Absurdity',
+            whyTempting:
+              'Ignores acid rain and aquifers.',
+            refutation:
+              'Transboundary drift is literally the reason local property boundaries fail!',
+          },
+        },
+      },
+      {
+        id: 'u2_q2',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Kevin Elliott (2015): The Three Frameworks of Pollution Ethics',
+        sourceAnchor: 'Kevin Elliott (2015), Oxford Handbook, pp. 369–379',
+        stem: 'Which exact **three normative approaches** does **Kevin Elliott (2015)** organize pollution policy ethics around (`while exposing hidden ethical choices inside scientific uncertainty`)?',
+        options: [
+          'Astrological Prediction, Royal Decree, and Free-Market Torture.',
+          'Deep Vegetarianism, Urban Architecture, and Space Mining.',
+          'Economic **Cost–Benefit Analysis (`CBA`)**, the **Precautionary Principle**, and **Rights / Environmental Justice (`EJ`)**.',
+          'Pure Mechanical Physics, Pure Astrology, and Zero Regulation.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Directly in the *Oxford Handbook* (`pp. 369–379`), **Kevin Elliott** dissects pollution governance across **CBA** (`weighing dollarized harms/benefits`), **Precautionary Principle** (`proactive restraint under uncertain severe risk`), and **Rights & Environmental Justice (`EJ`)** (`protecting vulnerable/marginalized people from asymmetric dumping and securing fair consent`).',
+        teachingTakeaway:
+          '**Elliott’s Pollution Triad:** `Economic CBA` vs. `Precautionary Principle` vs. `Rights & Environmental Justice`.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Satirical Distractor',
+            whyTempting:
+              'Non-academic.',
+            refutation:
+              'Obviously unrelated to Oxford Handbook environmental policy.',
+          },
+          1: {
+            trapName: 'Wrong Course Subfields',
+            whyTempting:
+              'Pulls random ecology phrases.',
+            refutation:
+              'Misses Elliott’s exact policy triad (`CBA, Precaution, EJ`).',
+          },
+          3: {
+            trapName: 'Non-Normative Distractor',
+            whyTempting:
+              'Ignores ethical framework.',
+            refutation:
+              'Elliott focuses precisely on **ethical trade-offs inside environmental regulation**.',
+          },
+        },
+      },
+      {
+        id: 'u2_q3',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        questionType: 'Conceptual',
+        topic: 'Kevin Elliott (2015): Inductive Risk (`Type I vs. Type II Errors`)',
+        sourceAnchor: 'Kevin Elliott (2015), pp. 371–375',
+        stem: 'In **Kevin Elliott’s (2015)** discussion of toxic chemical regulation, why does managing **scientific uncertainty (`Inductive Risk`)** inherently involve an **ethical decision**?',
+        options: [
+          'Because statistical software picks random numbers blindly using dice.',
+          'Because chemical molecules stop bonding whenever politicians debate ethics.',
+          'Because scientists always prefer banning safe vitamins immediately.',
+          'Because requiring ultra-strict 99% statistical certainty before banning a suspected toxin lowers **Type I false-positive risk** (`avoiding costly premature bans for corporations`) purely by raising **Type II false-negative risk** (`exposing unconsenting communities to slow cancer or toxic water!`).',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'What an illuminating insight (`Elliott 2015`)! Standard 95%/99% p-value bars aren’t handed down neutrally from nature: setting ultra-high evidentiary thresholds shields corporations against false alarms (**Type I**) **at the direct cost of shifting real illness hazards onto downwind/downstream human bodies (**Type II**)**—making statistical standards profoundly **ethical choices**!',
+        teachingTakeaway:
+          '**Inductive Risk (`Elliott 2015`):** Raising proof bars reduces **Type I error (`industry cost`)** strictly by increasing **Type II error (`sick communities`)**!',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Relativist Caricature',
+            whyTempting:
+              'Assumes stats aren’t rigorous.',
+            refutation:
+              'Statistical math stays objective—the **moral choice** lies in fixing acceptable **error-type trade-offs**!',
+          },
+          1: {
+            trapName: 'Physical Absurdity',
+            whyTempting:
+              'Nonsensical premise.',
+            refutation:
+              'Molecular bonds stay fixed; policy thresholds shift.',
+          },
+          2: {
+            trapName: 'Anti-Regulator Bias',
+            whyTempting:
+              'Assumes paranoia.',
+            refutation:
+              'Toxicologists routinely face genuine symmetrical errors (`false alarm vs. unmitigated poisoning`).',
+          },
+        },
+      },
+      {
+        id: 'u2_q4',
+        unitNumber: 2,
+        tier: 'Advanced',
+        questionType: 'Conceptual',
+        topic: 'Critique of Cost–Benefit Analysis (`Willingness-to-Pay Bias`)',
+        sourceAnchor: 'Elliott (2015); Boylan (2009)',
+        stem: 'Why does **Environmental Justice (`EJ`)** warn fiercely against relying exclusively on market **Cost–Benefit Analysis (`CBA` using "willingness to pay" / foregone earnings)** to decide where hazardous chemical waste incinerators go?',
+        options: [
+          'Because `CBA` systematically values illnesses and clean scenery far *higher* in rich suburbs than in poor neighborhoods (`making poisoning low-income, Black, Dalit, or Global South areas look artificially "economically efficient"`).',
+          'Because `CBA` automatically prioritizes sacred rivers ahead of all corporate profits.',
+          'Because rich people never breathe air or buy real estate.',
+          'Because `CBA` grants poor farmworkers veto rights over every factory.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Spot-on (`Elliott 2015; Boylan 2009`): **market willingness-to-pay (`WTP`)** and lost-wage metrics encode pre-existing **wealth inequality** straight into ethical equations (`"poor lungs = cheap harm; wealthy zip codes = expensive harm!"`), disguising structural racism/poverty discrimination inside neutral math spreadsheets!',
+        teachingTakeaway:
+          '**The WTP Scandal:** Pure `CBA` converts **low income** into **"cheap human life,"** systematically routing toxic plants onto vulnerable communities!',
+        distractorAnalysis: {
+          1: {
+            trapName: 'CBA Reversal',
+            whyTempting:
+              'Confuses CBA with rights-based EJ.',
+            refutation:
+              'Market CBA treats rivers as unpriced externalities unless forced inside prices.',
+          },
+          2: {
+            trapName: 'Irrelevant Flip',
+            whyTempting:
+              'Nonsensical claim.',
+            refutation:
+              'Rich residents pay fiercely for clean estates—which is *precisely why* WTP bids poor neighborhoods down!',
+          },
+          3: {
+            trapName: 'Power Inversion',
+            whyTempting:
+              'Confuses procedural EJ with CBA.',
+            refutation:
+              '**Participatory EJ** demands community consent (`CBA explicitly skips consent!`).',
+          },
+        },
+      },
+      {
+        id: 'u2_q5',
+        unitNumber: 2,
+        tier: 'Expert',
+        questionType: 'Multi-Statement',
+        topic: 'Three Dimensions of Environmental Justice (`Elliott 2015`)',
+        sourceAnchor: 'Kevin Elliott (2015), pp. 375–379',
+        stem: 'Evaluate three propositions regarding **Environmental Justice (`EJ`)** in **Kevin Elliott (2015)**:\n(I) **Distributive Justice** addresses *how equitably* toxic wastes, air smog, and cleanup funding are shared across wealthy vs. marginalized populations.\n(II) **Procedural Justice** requires affected vulnerable residents hold genuine informed **participatory voice and consent** before hazardous sites open—never secret corporate backroom permits.\n(III) **Recognition Justice** means regulators dismiss unwritten rural community illness observations completely unless multinational corporations verify harm first.\nWhich statements hold true?',
+        options: [
+          '(I) only',
+          '(I) and (II) only',
+          '(II) and (III) only',
+          '(I), (II), and (III)',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          '(I) and (II) capture **Distributive** and **Procedural** Environmental Justice verbatim (`Elliott 2015`). Statement (III) turns **Recognition Justice** completely upside-down: **Recognition Justice** demands **respecting local marginalized communities’ dignity, cultural attachments, and empirical illness observations (`citizen science`)**, NEVER silencing them behind corporate gatekeeping!',
+        teachingTakeaway:
+          '**Three Pillars of EJ:** **Distributive** (`fair burdens`), **Procedural** (`informed voice/consent`), **Recognition** (`respecting community dignity & local knowledge`)!',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Omitted Procedural Pillar',
+            whyTempting:
+              'Thought EJ only counts landfill geography.',
+            refutation:
+              'Consent and fair participation (`Procedural EJ`) are core in Elliott (2015)!',
+          },
+          2: {
+            trapName: 'Missed (III) Inversion',
+            whyTempting:
+              'Thought corporate peer review = Recognition.',
+            refutation:
+              '(III) directly violates Recognition Justice by disrespecting marginalized local testimony!',
+          },
+          3: {
+            trapName: 'Included Inverted Claim (III)',
+            whyTempting:
+              'Assumed all three definitions sound scholarly.',
+            refutation:
+              'Check wording carefully: dismissing unwritten rural community complaints **violates** Recognition Justice!',
+          },
+        },
+      },
+
+      // --- UNIT 3 (Targets: 2, 3, 0, 1, 2) ---
+      {
+        id: 'u3_q1',
+        unitNumber: 3,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Michiel Korthals (2015): Critique of Shopping-Cart Consumerism',
+        sourceAnchor: 'Michiel Korthals (2015), pp. 231–252',
+        stem: 'Why does **Michiel Korthals (2015)** argue that reducing food ethics purely to individual **"voting with your fork"** at the grocery store is structurally inadequate?',
+        options: [
+          'Because individual humans do not actually eat daily food across modern societies.',
+          'Because grocery stores exclusively sell identical free organic vegetables.',
+          'Because state agricultural subsidies, patented corporate seed chains, farm-worker exploitation, and low-income constraints remain untouched unless **consumers, producers, governments, and biotech scientists** exercise shared **Food Democracy & Co-Responsibility**.',
+          'Because Korthals promotes banning public labeling on processed food packages.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Korthals (`pp. 231–252`) transforms thin **"guilt-driven consumerism"** into thick **Food Democracy**: individual shoppers cannot diagnose complex seed patents, subsidized factory meat, or migrant exploitation purely by scanning price tags—structural justice requires institutional co-responsibility spanning farm to policy!',
+        teachingTakeaway:
+          '**Korthals (2015):** Supermarket checkouts cannot cure corporate agribusiness monopolies alone $\\rightarrow$ build **Food Democracy** across all system actors!',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Absurd Distractor',
+            whyTempting:
+              'Nonsensical.',
+            refutation:
+              'Obviously false.',
+          },
+          1: {
+            trapName: 'Utopian Supermarket Illusion',
+            whyTempting:
+              'Denies price gaps and monopolies.',
+            refutation:
+              'Subsidized ultra-processed and factory foods hugely skew supermarket affordability!',
+          },
+          3: {
+            trapName: 'Transparency Opposite',
+            whyTempting:
+              'Thinks criticizing label-only fixes means hating labels.',
+            refutation:
+              'Korthals *supports* honest transparency alongside deeper political governance.',
+          },
+        },
+      },
+      {
+        id: 'u3_q2',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Paul B. Thompson (2000): Collapse of the Lockean Proviso',
+        sourceAnchor: 'Paul B. Thompson (2000), pp. 460–472',
+        stem: 'In **Paul B. Thompson’s (2000)** analysis of **"Land and Water,"** why does **John Locke’s** classical labor-mixing justification for unlimited private resource extraction fail under modern industrial aquifers and chemical agriculture?',
+        options: [
+          'Because John Locke held that humans should never grow wheat or cultivate gardens at all.',
+          'Because modern groundwater wells evaporate rain before rivers ever form.',
+          'Because Locke refused to recognize human labor altogether.',
+          'Because deep electric wells and agricultural runoff directly violate Locke’s crucial **"enough and as good left for others" proviso**, turning private pumping/farming into non-consensual depletion of neighbors’ shared commons.',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Thompson (`pp. 460–472`) pulls the exact philosophical linchpin from **Lockean property**: Locke’s defense works *solely* when open abundance leaves **"enough and as good"** behind for neighbors! Pumping ancient shared underground aquifers dry or poisoning downriver wells destroys neighbors’ equal access, invalidating private extraction absolutism!',
+        teachingTakeaway:
+          '**Broken Proviso (`Thompson 2000`):** Industrial aquifers + chemical runoff violate **`"enough and as good left for others"`** $\\implies$ Water must return to **Commons Stewardship**!',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Locke Reversal',
+            whyTempting:
+              'Flips Locke’s farming ethic upside-down.',
+            refutation:
+              'Locke *championed* diligent soil cultivation (`precisely why mixing labor originally justified small enclosures!`).',
+          },
+          1: {
+            trapName: 'Hydrological Nonsense',
+            whyTempting:
+              'Invents weather impossibility.',
+            refutation:
+              'The problem is **groundwater aquifer drawdown** outpacing natural recharge!',
+          },
+          2: {
+            trapName: 'Concept Erasure',
+            whyTempting:
+              'Forgets Locke’s core thesis.',
+            refutation:
+              'Locke’s theory is literally called the **Labor-Mixing Theory**!',
+          },
+        },
+      },
+      {
+        id: 'u3_q3',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        questionType: 'Conceptual',
+        topic: 'Riparian Rights vs. Prior Appropriation (`Thompson 2000`)',
+        sourceAnchor: 'Paul B. Thompson (2000), pp. 465–471',
+        stem: 'How does the **Prior Appropriation** doctrine of water law (*"first in time, first in right"*) differ morally and ecologically from classical **Riparian Rights**, according to **Paul Thompson (2000)**?',
+        options: [
+          '**Prior Appropriation** separates water claims from riverbank adjacency and operates under *"use it or lose it"* quotas that incentivize maximum wasteful diversion, whereas **Riparian Rights** restrict adjacent landowners to reasonable flow preservation for downstream users.',
+          'Prior Appropriation guarantees zero private diversions across every arid desert river.',
+          'Riparian Rights grant the fastest oil drilling company exclusive ownership to evaporate entire oceans.',
+          'Both systems abolish all legal water rules globally.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Thompson (`pp. 465–471`) clarifies this crucial applied distinction: **Riparian law** ties reasonable non-depleting stream access to riverbank residency (`protecting downstream commons`), whereas **Prior Appropriation** (`arid Western expansion`) incentivized speculative claims and **`"use it or lose it"` wasteful flooding** to lock in senior quota seniority!',
+        teachingTakeaway:
+          '**Water Law Split (`Thompson`):** **Riparian** (`reasonable adjacent sharing`) vs. **Prior Appropriation** (`"first in time" + wasteful "use it or lose it"`).',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Inversion of Quota Incentives',
+            whyTempting:
+              'Confuses Prior Appropriation with strict conservation.',
+            refutation:
+              'Because failing to pump forfeits future legal priority, Prior Appropriation notoriously *punishes conservation* unless reformed!',
+          },
+          2: {
+            trapName: 'Absurd Corporate Swap',
+            whyTempting:
+              'Misplaces market absolutism.',
+            refutation:
+              'Classic **Riparian doctrine** strictly *bars* substantially diminishing river quantity/quality downstream.',
+          },
+          3: {
+            trapName: 'Legal Nihilism',
+            whyTempting:
+              'False generalization.',
+            refutation:
+              'Both are centuries-old foundational legal doctrines governing watersheds.',
+          },
+        },
+      },
+      {
+        id: 'u3_q4',
+        unitNumber: 3,
+        tier: 'Advanced',
+        questionType: 'Assertion-Reason',
+        topic: 'Korthals (2015): Hunger Entitlement vs. Pure Production',
+        sourceAnchor: 'Michiel Korthals (2015), pp. 235–249',
+        stem: '**Assertion (A):** In **Michiel Korthals’s (2015)** ethical framework, boosting global factory grain tonnage alone fails to eliminate chronic hunger unless equitable distribution, farmer rights, and **Food Democracy** transform socio-political access.\n**Reason (R):** As food-justice analysis (`echoing Amartya Sen`) shows, global famines and malnutrition regularly persist alongside brimming grain warehouses whenever impoverished communities lack economic entitlement, fair land tenure, and democratic control over food systems.',
+        options: [
+          'Both (A) and (R) are true, yet (R) rejects democratic food governance.',
+          'Both (A) and (R) are true, and (R) directly validates why raw calorie engineering fails without distributional **Food Democracy**.',
+          '(A) is false because shipping undifferentiated corporate monoculture eliminates malnutrition everywhere immediately.',
+          'Both (A) and (R) are false.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Both Assertion (A) and Reason (R) anchor Korthals’s critique of narrow technological *"productivism"* (`"just engineer higher GMO yields and hunger disappears"`): hunger is **distributional and political (`entitlement & Food Sovereignty`), never merely technical calorie shortage**!',
+        teachingTakeaway:
+          '**Beyond Productivism (`Korthals 2015`):** `Full grain warehouses` + `Starving neighbors` proves **Hunger = Structural Access & Power**, not mere calorie scarcity!',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Conclusion Polarity Flip',
+            whyTempting:
+              'Missed alignment.',
+            refutation:
+              '(R) supplies the exact structural mechanism driving **Food Democracy** in (A)!',
+          },
+          2: {
+            trapName: 'Techno-Productivist Myth',
+            whyTempting:
+              'Repeats agribusiness slogan.',
+            refutation:
+              'Global food output already exceeds universal nutritional calories while hundreds of millions go hungry—disproving pure supply optimism!',
+          },
+          3: {
+            trapName: 'Wholesale Rejection',
+            whyTempting:
+              'Ignores empirical famine scholarship.',
+            refutation:
+              'Sen’s entitlement lesson sits firmly at the center of Korthals (`2015`).',
+          },
+        },
+      },
+      {
+        id: 'u3_q5',
+        unitNumber: 3,
+        tier: 'Expert',
+        questionType: 'Conceptual',
+        topic: 'Thompson (2000): Market Privatization vs. Public Commons Trust',
+        sourceAnchor: 'Paul B. Thompson (2000), pp. 466–472',
+        stem: 'When market advocates propose curing water scarcity by converting watersheds into **fully tradable corporate private property rights**, what decisive ethical warning do **Thompson (2000)** and commons defenders (`Unit 3–4`) raise?',
+        options: [
+          'Tradable markets automatically supply cleaner water completely free to every remote village infant.',
+          'Water shares cannot evaporate inside summer heat if owned privately.',
+          'Pure market pricing prioritizes **highest purchasing power (`luxury golf courses, data centers, corporate bottling`)** ahead of non-monetized **subsistence farming, poor human drinking access, and wild aquatic ecosystems**, demanding prior **Public Commons Trust** protection.',
+          'Private owners voluntarily leave 100% of aquifers completely untouched forever.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'This pinpoints the central philosophical tension in Unit 3–4 water debates (`Thompson 2000; Shiva 2002`): **economic efficiency (`dollars per liter`) treats bottled soft drinks and golf lawns identically to peasant millet and river ecology—unless legal **Public Trust / Commons rights** shield basic human access and aquatic ecosystems first!**',
+        teachingTakeaway:
+          '**Market Water Hazard:** Price rationing flows water upward toward **wealth (`lawns/factories`)**, leaving poor households & ecosystems dry without **Public Trust Commons**!',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Free-Water Illusion',
+            whyTempting:
+              'Absurd market fantasy.',
+            refutation:
+              'Privatization raises user tariffs, frequently cutting low-income access!',
+          },
+          1: {
+            trapName: 'Physical Irrelevance',
+            whyTempting:
+              'Random.',
+            refutation:
+              'Hydrology obeys physics regardless of deeds.',
+          },
+          3: {
+            trapName: 'Corporate Altruism Myth',
+            whyTempting:
+              'Ignores extraction incentives.',
+            refutation:
+              'Short-term market profit heavily incentivizes rapid extraction rather than conservation.',
+          },
+        },
+      },
+
+      // --- UNIT 4 (Targets: 3, 0, 1, 2, 3) ---
+      {
+        id: 'u4_q1',
+        unitNumber: 4,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Ramachandra Guha (1997): Critique of American Deep Ecology',
+        sourceAnchor: 'Ramachandra Guha (1997), Varieties of Environmentalism, pp. 77–90',
+        stem: 'Why does **Ramachandra Guha (1997)** criticize exporting American **"Radical Deep Ecology"** (`centered on untouched, human-free "Wilderness"`) blindly into India and the Global South?',
+        options: [
+          'Because Guha believes wild forests and elephants possess zero value outside furniture factories.',
+          'Because Guha argues Northern nations burn virtually zero fossil fuels globally.',
+          'Because India contains zero forest communities, rivers, or wildlife species.',
+          'Because equating true nature solely with **unpopulated wilderness** justifies **evicting indigenous/forest peasants off traditional ecosystems**, distracting from affluent **Northern overconsumption and global inequality** (`advocating instead an **Environmentalism of the Poor**`).',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Guha’s classic essay (`pp. 77–90`) unmasks **green imperialism**: US-style wilderness parks assume wealthy leisure tourists visiting empty mountains—when forced onto densely settled agrarian India, **"saving pure wilderness"** translates into **militarized displacement of Adivasi forest guardians** while ignoring US/European overconsumption!',
+        teachingTakeaway:
+          '**Guha (1997):** Exporting **"human-free Wilderness" $\\rightarrow$ Displacing Southern forest peasants**! Cure = **Environmentalism of the Poor** (`Chipko / social equity + forests`).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Anti-Nature Strawman',
+            whyTempting:
+              'Charges Guha with hating elephants/forests.',
+            refutation:
+              'Guha fights *precisely* to safeguard forests democratically *alongside* resident communities (`Chipko`), opposing only militarized evictions!',
+          },
+          1: {
+            trapName: 'Emissions Inversion',
+            whyTempting:
+              'Flips global footprint facts backwards.',
+            refutation:
+              'Guha highlights **Northern overconsumption** as humanity’s #1 ecological crisis driver!',
+          },
+          2: {
+            trapName: 'Geographic Nonsense',
+            whyTempting:
+              'Absurd denial.',
+            refutation:
+              'Dense peasant/forest co-existence is literally Guha’s central Indian fact.',
+          },
+        },
+      },
+      {
+        id: 'u4_q2',
+        unitNumber: 4,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Bilimoria & Sridhar (2024): Water Rites, Mahad & Juristic Rivers',
+        sourceAnchor: 'Bilimoria & Sridhar (2024), Routledge Companion, pp. 197–210',
+        stem: 'In *"Water Rites, Rights and Ecological Justice in India"* (2024), how do **Purushottama Bilimoria and M. K. Sridhar** connect **traditional *Tīrtha/Āpas* water reverence** with **B. R. Ambedkar’s 1927 Mahad Satyāgraha** and modern **legal river personhood**?',
+        options: [
+          'They argue authentic Indian water ethics must join **sacred cultural/watershed care (`Water Rites & Juristic Personhood`)** together with **social anti-caste equity (`Water Rights — ending Dalit exclusion at Mahad/wells & halting industrial river sewage`)**.',
+          'They assert untouchability restrictions at village wells actually protect clean aquatic ecology.',
+          'They praise corporate water-bottling privatization above all ancient stepwells (*Kalyāṇīs*) and rivers.',
+          'They reject sacred river personhood completely as useless fantasy while endorsing dumping tannery waste.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Bilimoria & Sridhar (`pp. 197–210`) reject romantic whitewashing of caste purity **AND** secular corporate commodification alike: uniting **Indic reverence (`Āpas`, *Kalyāṇīs*)**, **2017 Uttarakhand river-personhood guardianship**, and **Ambedkar’s egalitarian Mahad water-commons victory** creates genuine holistic **Ecological Justice**!',
+        teachingTakeaway:
+          '**Bilimoria & Sridhar (2024):** **Water Rites** (`sacred reverence`) + **Water Rights** (`anti-caste Mahad equity + river legal guardianship`) = True **Eco-Justice**!',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Caste-Apologia Distortion',
+            whyTempting:
+              'Conflates ritual pollution taboos with clean sanitation.',
+            refutation:
+              'Bilimoria & Sridhar explicitly celebrate **Ambedkar’s Mahad Satyāgraha** breaking brutal caste well-exclusion!',
+          },
+          2: {
+            trapName: 'Privatization Reversal',
+            whyTempting:
+              'Swapped commons for corporate monopoly.',
+            refutation:
+              'They honor decentralized **Kalyāṇī commons** against water commodification (`Thompson / Shiva link`)!',
+          },
+          3: {
+            trapName: 'Cynical Dismissal',
+            whyTempting:
+              'Ignores constructive synthesis.',
+            refutation:
+              'They treat **juristic river personhood** constructively when anchored in non-sectarian democratic guardianship.',
+          },
+        },
+      },
+      {
+        id: 'u4_q3',
+        unitNumber: 4,
+        tier: 'Intermediate',
+        questionType: 'Conceptual',
+        topic: 'Guha (1997): Root Drivers of Environmental Degradation',
+        sourceAnchor: 'Ramachandra Guha (1997), pp. 78–86',
+        stem: 'What does **Ramachandra Guha (1997)** identify as the **two primary overlooked drivers** of planetary destruction that get hidden behind Deep Ecology’s narrow `"Anthropocentrism vs. Biocentrism"` binary?',
+        options: [
+          'Excessive reading of ancient village farming manuals and small irrigation tanks.',
+          '**Overconsumption (`especially affluent First-World resource footprints`)** and **growing militarization / unequal global political-economic power**.',
+          'Rural peasants collecting fallen dead forest twigs for cooking meals.',
+          'Traditional decentralized agroecology and community sacred groves (*Devavana*).',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Guha (`pp. 78–86`) points sharply straight at **what US wilderness writers dodge**: attributing ecological collapse vaguely to *"human species arrogance (*anthropocentrism*)"* lets **affluent Northern overconsumption** and **military–industrial waste** hide smoothly alongside impoverished villagers collecting fallen twigs (`calling for structural North–South fairness!`).',
+        teachingTakeaway:
+          '**Guha’s Structural Flip:** Real planetary culprit isn’t `"humans generally"`—it is **First-World Overconsumption + Militarization**!',
+        distractorAnalysis: {
+          0: {
+            trapName: 'False Target',
+            whyTempting:
+              'Distractor.',
+            refutation:
+              'Traditional tanks (*Kalyāṇīs*) are praised as sustainable commons.',
+          },
+          2: {
+            trapName: 'Blaming-the-Victim Trap',
+            whyTempting:
+              'Exact colonial forestry lie Guha exposes!',
+            refutation:
+              'Dead-twig gathering does *not* drive global climate collapse like First-World industrial extraction does!',
+          },
+          3: {
+            trapName: 'Tradition Inversion',
+            whyTempting:
+              'Reverses Chipko/Devavana value.',
+            refutation:
+              'Community groves protect regional biodiversity actively.',
+          },
+        },
+      },
+      {
+        id: 'u4_q4',
+        unitNumber: 4,
+        tier: 'Advanced',
+        questionType: 'Primary-Text',
+        topic: 'Juristic Personhood Hurdles (`Uttarakhand HC 2017 vs. Supreme Court`)',
+        sourceAnchor: 'Bilimoria & Sridhar (2024), pp. 204–210',
+        stem: 'Why did India’s **Supreme Court later stay (`pause`) the 2017 Uttarakhand High Court ruling** declaring the **Gaṅgā and Yamunā living legal persons**, as examined by **Bilimoria & Sridhar (2024)**?',
+        options: [
+          'Because the Supreme Court ruled river pollution is healthy for drinking water.',
+          'Because Uttarakhand’s rivers cross strictly inside one single municipal town.',
+          'Due to thorny **cross-state jurisdictional and liability puzzles** (`who acts legally as sole guardian across multiple states and Bangladesh, and could state guardians be sued financially for natural monsoon flood damage?!`), proving symbolic decrees need clear statutory governance.',
+          'Because Indian constitutional law forbids protecting wildlife or rivers anywhere.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Sharp legal–philosophical nuance (`Bilimoria & Sridhar 2024`): elevating rivers into **"juristic persons"** (`in loco parentis`) inspired global eco-law, yet collapsed procedurally when pushed onto states without inter-state river statutes—raising urgent questions over **tort liability for monsoon floods** and **transboundary river jurisdiction**, requiring carefully designed institutional **commons guardianship**!',
+        teachingTakeaway:
+          '**Legal Personhood Realism (`Bilimoria 2024`):** Good symbolic guardian principles need crisp **transboundary liability & flood-tort boundaries** (`why SC stayed 2017 HC order`).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Absurd Reversal',
+            whyTempting:
+              'Misinterprets stay order.',
+            refutation:
+              'India’s Supreme Court enforces *Art. 21 clean water rights* actively; its stay targeted administrative/tort ambiguities!',
+          },
+          1: {
+            trapName: 'Geographic Error',
+            whyTempting:
+              'Literally opposite fact.',
+            refutation:
+              'The Gaṅgā flows across **five Indian states and into Bangladesh**—*precisely* creating jurisdictional clashes for one state court!',
+          },
+          3: {
+            trapName: 'Constitutional Error',
+            whyTempting:
+              'Ignores *Art. 48A / 51A(g)*.',
+            refutation:
+              'Indian courts pioneer *Public Trust Doctrine* (`M. C. Mehta v. Kamal Nath`) even amidst river-personhood refinements!',
+          },
+        },
+      },
+      {
+        id: 'u4_q5',
+        unitNumber: 4,
+        tier: 'Expert',
+        questionType: 'Multi-Statement',
+        topic: 'Full GE 2 Global–Indian Cross-Synthesis',
+        sourceAnchor: 'Full GE 2 (Attfield, DesJardins, Boylan, Elliott, Korthals, Thompson, Bilimoria & Sridhar, Guha)',
+        stem: 'Inspect three cross-unit principles spanning **all four Units of GE 2**:\n(I) **Kevin Elliott’s (2015)** tripartite **Environmental Justice (`Distributive, Procedural, Recognition`)** converges closely with **Ramachandra Guha’s (1997)** **Environmentalism of the Poor** by demanding both equitable hazard/resource distribution AND active community voice against elite eco-policies.\n(II) **Paul Thompson’s (2000)** critique of the broken **Lockean water proviso** harmonizes with **Bilimoria & Sridhar’s (2024)** emphasis on non-commodified community watershed trust (`Kalyāṇīs` & egalitarian water rights).\n(III) **DesJardins (2012)** and **Korthals (2015)** agree that pure unregulated markets and technical engineering fixes make political ethics completely unnecessary.\nWhich statements are valid?',
+        options: [
+          '(I) only',
+          '(II) only',
+          '(I), (II), and (III)',
+          '(I) and (II) only',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          '(I) and (II) trace GE 2’s stunning theoretical bridges uniting **Northern EJ (`Elliott/Thompson`)** directly into **Southern Indian eco-justice (`Guha/Bilimoria & Sridhar`)**! Statement (III) reverses both **DesJardins (`fact–value gap needs ethics`)** and **Korthals (`market shopping needs Food Democracy`)** 180 degrees!',
+        teachingTakeaway:
+          '**GE 2 Complete Arc:** `Ethics + Science` (`DesJardins/Attfield`) $\\rightarrow$ `EJ + Precaution` (`Elliott/Boylan`) $\\rightarrow$ `Food/Water Commons` (`Korthals/Thompson`) $\\rightarrow$ `Indian Eco-Justice` (`Bilimoria/Guha`).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Missed Water Commons Link',
+            whyTempting:
+              'Caught EJ link, omitted Thompson–Bilimoria parallel.',
+            refutation:
+              '(II) directly aligns Unit 3 water commons (`Thompson`) with Unit 4 Indian water commons (`Bilimoria & Sridhar`).',
+          },
+          1: {
+            trapName: 'Missed Justice Link',
+            whyTempting:
+              'Focused solely on water.',
+            refutation:
+              '(I) establishes the flagship Global–Southern justice partnership.',
+          },
+          2: {
+            trapName: 'Included (III) Inversion',
+            whyTempting:
+              'Forgot market/scientism critiques.',
+            refutation:
+              'Both DesJardins and Korthals argue explicitly *against* pure engineering/market self-sufficiency!',
+          },
+        },
+      },
+    ],
+
+    matchingColumns: [
+      {
+        id: 'u1_m1',
+        unitNumber: 1,
+        tier: 'Basic',
+        title: 'Unit 1: Axiology, Stewardship & Science–Ethics Foundations',
+        instruction: 'Match each Unit 1 thinker or concept with its exact analytical position.',
+        columnAHeader: 'Thinker / Term',
+        columnBHeader: 'Analytical Position',
+        pairs: [
+          {
+            id: 'p1',
+            left: 'Robin Attfield (2014) — Stewardship',
+            right: 'Assigns humans fiduciary trustee responsibility grounded in biocentric intrinsic value of living organisms',
+            rationale: 'Distinguishes humble global trusteeship carefully from despotic resource dominion.',
+          },
+          {
+            id: 'p2',
+            left: 'Joseph DesJardins (2012) — Fact–Value Gap',
+            right: 'Ecology describes empirical harms and predictions while ethics alone evaluates acceptable risks and duties',
+            rationale: 'Exposes hidden normativity behind apparently value-free cost metrics.',
+          },
+          {
+            id: 'p3',
+            left: 'Technocratic Fix-It Fallacy',
+            right: 'Assumes engineering gadgets cure ecological decline without curbing consumptive habits, triggering CFC cascades',
+            rationale: 'Shows technology without ethical transformation yields secondary ecological disasters.',
+          },
+          {
+            id: 'p4',
+            left: 'Open-Access vs. Governed Commons',
+            right: 'Separates chaotic unregulated scrambles from rule-sustained village pastures and traditional tanks',
+            rationale: 'Prevents fatalistically privatizing communal resources based on Hardin misreadings.',
+          },
+          {
+            id: 'p5',
+            left: 'Multifactorial Crisis Diagnosis',
+            right: 'Links affluent Northern overconsumption, poverty, institutional short-termism, and anthropocentric values',
+            rationale: 'Attfield rejects pinning ecological decline cleanly on single scapegoats.',
+          },
+        ],
+      },
+      {
+        id: 'u2_m1',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        title: 'Unit 2: Pollution Policy, Precaution & Environmental Justice',
+        instruction: 'Match each Unit 2 regulatory or philosophical concept accurately to Boylan (2009) or Elliott (2015).',
+        columnAHeader: 'Concept / Principle',
+        columnBHeader: 'Philosophical Characterization',
+        pairs: [
+          {
+            id: 'p1',
+            left: 'Tier-1 Basic Biological Goods (Boylan 2009)',
+            right: 'Breathable air and safe water ranking above corporate profit against forced cost-externalization',
+            rationale: 'Underpins Boylan’s critique of strict private-property pollution exemptions.',
+          },
+          {
+            id: 'p2',
+            left: 'Willingness-to-Pay Bias in CBA',
+            right: 'Market cost pricing makes illness and death in low-income communities appear economically cheap',
+            rationale: 'Core Environmental Justice critique exposing hidden cruelty inside neutral cost formulas.',
+          },
+          {
+            id: 'p3',
+            left: 'Inductive Risk (`Type I vs. Type II`, Elliott)',
+            right: 'Choosing high proof bars lowers industry false-alarms purely by shifting unverified illness risk onto public',
+            rationale: 'Demonstrates statistical toxicology thresholds enforce ethical value trade-offs.',
+          },
+          {
+            id: 'p4',
+            left: 'Comparative Precautionary Principle',
+            right: 'Prohibits delaying protective action against plausible severe irreversible hazards behind missing total proof',
+            rationale: 'Reverses evidentiary default onto producers of suspected hazardous compounds.',
+          },
+          {
+            id: 'p5',
+            left: 'Three Pillars of EJ (Elliott 2015)',
+            right: 'Integrates Distributive burden parity, Procedural community consent, and Recognition of local knowledge',
+            rationale: 'Prevents affluent NIMBY shifting onto powerless minority settlements.',
+          },
+        ],
+      },
+      {
+        id: 'u3_m1',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        title: 'Unit 3: Food Democracy, Property Proviso & Water Law',
+        instruction: 'Match each Unit 3 food, land, or water concept precisely with its explanation.',
+        columnAHeader: 'Concept / Doctrine',
+        columnBHeader: 'Exact Philosophical Meaning',
+        pairs: [
+          {
+            id: 'p1',
+            left: 'Food Democracy (Korthals 2015)',
+            right: 'Unites producers, regulators, scientists, and citizens in co-responsibility beyond shopping-cart guilt',
+            rationale: 'Addresses subsidies, seed patents, farm labor, and hunger access structurally.',
+          },
+          {
+            id: 'p2',
+            left: 'Entitlement Failure in Hunger',
+            right: 'Famine and undernutrition occurring alongside full food warehouses due to unequal economic/political access',
+            rationale: 'Refutes productivist claims that growing more calories solves hunger by itself.',
+          },
+          {
+            id: 'p3',
+            left: 'Collapsed Lockean Proviso (Thompson 2000)',
+            right: 'Deep electric aquifer mining violates enough and as good left in common for neighboring users',
+            rationale: 'Erodes classical property justification under ecological hydrological scarcity.',
+          },
+          {
+            id: 'p4',
+            left: 'Riparian vs. Prior Appropriation Water Law',
+            right: 'Reasonable riverbank sharing contrasted against first-in-time quotas encouraging use-it-or-lose-it waste',
+            rationale: 'Two rival legal water systems critiqued by Thompson in favor of public stewardship.',
+          },
+          {
+            id: 'p5',
+            left: 'Agrarian Stewardship vs. Extractive Industrialism',
+            right: 'Conserving multi-generational soil fertility and rural community over synthetic cash-mining exhaustion',
+            rationale: 'Anchors multi-functional ecological care across land and watershed ethics.',
+          },
+        ],
+      },
+      {
+        id: 'u4_m1',
+        unitNumber: 4,
+        tier: 'Advanced',
+        title: 'Unit 4: Indian Eco-Ethics — Water Rites, Mahad & Environmentalism of the Poor',
+        instruction: 'Match each Unit 4 concept or critique cleanly to Bilimoria & Sridhar (2024) or Guha (1997).',
+        columnAHeader: 'Thinker / Event / Term',
+        columnBHeader: 'Philosophical & Practical Significance',
+        pairs: [
+          {
+            id: 'p1',
+            left: 'Mahad Satyāgraha in Water Justice (Bilimoria 2024)',
+            right: 'Dr. Ambedkar’s 1927 egalitarian struggle linking anti-caste dignity with democratic access to water commons',
+            rationale: 'Guards sacred Indian water discourse against romanticizing caste-purity exclusion.',
+          },
+          {
+            id: 'p2',
+            left: 'Juristic River Personhood (Uttarakhand 2017)',
+            right: 'Recognized Gaṅgā and Yamunā as living rights-bearers needing statutory guardians despite SC stay',
+            rationale: 'Reveals both creative potential and inter-state flood liability hurdles in green law.',
+          },
+          {
+            id: 'p3',
+            left: 'Wilderness Export Critique (Guha 1997)',
+            right: 'Exposes how US-style human-free parks displace poor forest Adivasis while sparing affluent overconsumption',
+            rationale: 'Central indictment of uncritical Deep Ecology export onto agrarian South Asia.',
+          },
+          {
+            id: 'p4',
+            left: 'Environmentalism of the Poor (`Chipko`)',
+            right: 'Unites rural forest/river livelihood defense democratically with decentralized ecological preservation',
+            rationale: 'Guha’s flagship Third World ecological model rejecting false peasant-vs.-nature dichotomies.',
+          },
+          {
+            id: 'p5',
+            left: 'Tīrthas & Kalyāṇīs Water Heritage',
+            right: 'Indic sacred river crossings and rainwater stepwells combining liturgical care with commons harvesting',
+            rationale: 'Traditional institutional stewardship requiring social democratization and waste accountability.',
+          },
+        ],
+      },
+    ],
+
+    writtenQAs: [
+      // --- UNIT 1 ---
+      {
+        id: 'u1_w1',
+        unitNumber: 1,
+        tier: 'Basic',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Explain **Joseph R. DesJardins’s (2012)** argument that empirical **environmental science alone** cannot settle ecological policy (`without ethics`), illustrating with his warning against **"technocratic optimism."**',
+        keyTermsToInclude: [
+          'Fact–Value gap (Is vs. Ought)',
+          'Implicit normativity in safety thresholds',
+          'Technocratic fix-it fallacy',
+          'Unintended secondary cascades (CFC ozone example)',
+          'Science + Ethical deliberation together',
+        ],
+        answerOutline: [
+          'Distinguish **scientific description/prediction** (`measuring toxins, predicting warming`) from **normative moral valuation** (`deciding acceptable human/ecological risk or economic fairness`).',
+          'Show why seemingly "neutral" safety standards (`e.g. pollution parts-per-million`) silently embed **ethical risk choices**.',
+          'Illustrate **technocratic optimism failure**: treating crises solely as engineering glitches ignores consumption values and spawns **unintended disasters** (`CFCs shredding ozone after replacing toxic refrigerants`), proving policy needs *informed science + rigorous ethics*.',
+        ],
+        modelAnswer:
+          'In *"Science, Ethics, and the Environment"* (2012, pp. 2–13), **Joseph R. DesJardins** dismantles the tempting belief that empirical ecology and engineering can resolve planetary crises alone without philosophical ethics.\n\n**1. The Fact–Value Divide (`Is` vs. `Ought`):** Natural sciences provide indispensable factual measurements (`ppm carbon, toxicity thresholds, extinction rates`) and conditional causal predictions (`"if emissions rise X, sea levels rise Y"`). However, across **Hume’s Is–Ought gap**, zero microscope or satellite reading independently determines whether cheap energy profits outweigh respiratory asthma among poor communities, non-human species survival, or burdens on unborn posterity! Whenever policy officials fix `"acceptable risk levels"` or discount future damages, unexamined **ethical value judgments** operate quietly inside apparently technical numbers.\n\n**2. Refuting Technocratic "Fix-It" Optimism:** Equally, viewing environmental breakdown merely as a hardware glitch requiring clever synthetic gadgets—without transforming exploitative consumer norms—repeatedly breeds catastrophic **unintended cascades** (`just as engineers replaced toxic ammonia refrigerants with "safe" CFCs, inadvertently tearing open Earth’s stratospheric ozone layer!`). Rejecting both anti-science cynicism and pure scientism, DesJardins calls for **ethically transparent decision-making strictly anchored in rigorous empirical ecology**.',
+        examinerNote:
+          'Strike *both* halves cleanly: `(1)` why pure facts cannot generate `"ought"` policies, AND `(2)` why ethics stays strictly grounded in good empirical science rather than dismissing data.',
+        sourceAnchor: 'Joseph R. DesJardins (2012), Environmental Ethics, 5th ed., pp. 2–13',
+      },
+      {
+        id: 'u1_w2',
+        unitNumber: 1,
+        tier: 'Advanced',
+        length: 'Medium',
+        marksLabel: '10 Marks · 400–600w',
+        question:
+          'Evaluate **Robin Attfield’s (2014)** synthesis of **Biocentric Consequentialism** and **Planetary Stewardship**, examining how he answers *both* single-cause reductionism and ecofeminist worries about despotic "management" (`Palmer 1998`).',
+        keyTermsToInclude: [
+          'Biocentric intrinsic value',
+          'Fiduciary Stewardship vs. Despotism',
+          'Multifactorial crisis roots (Northern consumption + short-termism)',
+          'Intergenerational posterity duty',
+          'Response to Clare Palmer stewardship critique',
+        ],
+        answerOutline: [
+          'Present **Attfield’s multifactorial crisis account**: dismantling naive single-cause scapegoats (`"solely population"` vs. `"solely Genesis"`) by pairing Northern corporate–consumptive appetite with institutional short-termism.',
+          'Define **Biocentric Consequentialism + Non-Despotic Stewardship**: every living organism carries objective **intrinsic value**, while humanity’s immense technological power burdens us with strict **fiduciary trusteeship** (`never absolute ownership`) across present ecosystems and unborn generations.',
+          'Assess **Ecofeminist / Deep Ecology criticism (`Clare Palmer`)**: why skeptics worry "steward" preserves vertical mastery—and how Attfield rehabilitates **trusteeship strictly as moral self-restraint of human greed**.',
+        ],
+        modelAnswer:
+          'In *"Environmental problems and humanity"* (*Environmental Ethics*, 2014, pp. 1–29), **Robin Attfield** crafts an influential bridge uniting **non-anthropocentric biocentric theory** directly with practical global policy ethics.\n\n**1. Beyond Single-Bullet Scapegoating:** Attfield begins by rejecting simplistic monolithic diagnoses of ecological ruin—neither blaming population growth across poorer continents while absolving affluent high-consumption Northern economies, nor pinning industrial destruction lazily on isolated religious phrases (`Lynn White Jr.`) or technology in the abstract. Instead, planetary crisis converges out of intertwined **value priorities (`treating nature purely instrumentally`), fossil capitalism, institutional short-termism (`Tragedy of Open-Access Commons`), and wealth disparity**.\n\n**2. Biocentric Intrinsic Worth & Fiduciary Stewardship:** Crucially, Attfield advances **Biocentric Consequentialism**: all living organisms—not merely humans or sentient pets—possess objective biological flourishing deserving non-instrumental moral weight (**intrinsic value**). Because humanity alone commands planetary nuclear, chemical, and climate-altering power, we stand bound as **Fiduciary Stewards** rather than despotic masters—accountable strictly to preserve the biosphere for current non-human life *and* countless unborn generations.\n\n**3. Answering Ecofeminist Critiques (`Palmer 1998`):** Deep ecologists and process–ecofeminist critics (`Clare Palmer`, *Suggested Reading*) warn that **"stewardship"** still smacks of paternalistic corporate or biblical `"human-in-charge"` hierarchy overlooking ecosystems’ autonomous self-organization. Attfield answers incisively: in an Anthropocene already reshaped by human carbon and microplastics, stepping back to `"let pristine nature manage itself"` ignores ongoing causal injury! Valid **trustee stewardship** claims zero superior metaphysical title—it limits **unchecked human interference** with urgent moral humility.',
+        examinerNote:
+          'Distinguish **Despotic Ownership (`criticized by Attfield`)** from **Fiduciary Trustee Care (`defended by Attfield`)** and credit mention of `Clare Palmer (1998)`.',
+        sourceAnchor: 'Robin Attfield (2014), pp. 1–29; Clare Palmer (1998, Suggested)',
+      },
+
+      // --- UNIT 2 ---
+      {
+        id: 'u2_w1',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Compare how **Economic Cost–Benefit Analysis (`CBA`)**, the **Precautionary Principle**, and **Environmental Justice (`EJ`)** resolve toxic pollution disputes in **Kevin Elliott (2015)**, noting the role of **Inductive Risk**.',
+        keyTermsToInclude: [
+          'Cost–Benefit willingness-to-pay bias',
+          'Inductive Risk (Type I vs. Type II errors)',
+          'Comparative Precautionary Principle',
+          'Distributive, Procedural & Recognition EJ',
+          'Shifting burden of proof',
+        ],
+        answerOutline: [
+          'Compare all three approaches: **CBA** (`monetizes harms/benefits, biasing against poor earnings`); **Precaution** (`blocks irreversible hazards before 100% proof, shifting evidentiary burden onto industry`); **EJ** (`checks *Distributive* fairness, *Procedural* consent, and *Recognition* of local harm testimony`).',
+          'Explain **Inductive Risk**: choosing `Type I` (`industry cost false-alarm`) vs. `Type II` (`unregulated public poisoning`) thresholds inside incomplete toxicology evidence constitutes a decisive ethical value stance.',
+        ],
+        modelAnswer:
+          'In *"The Ethics of Environmental Pollution"* (*Oxford Handbook of Environmental Ethics*, 2015, pp. 369–379), **Kevin Elliott** frames pollution regulation around **three competing normative paradigms**:\n\n1. **Economic Cost–Benefit Analysis (`CBA`):** Monetizes human illness and ecological damage against industrial profits (`matching marginal optimization`). **Flaw:** Using market `"willingness to pay"` or lost wages systematically undervalues poor communities, making polluting slums look falsely "efficient."\n2. **The Precautionary Principle:** Insists uncertainty never justifies continuing plausible, severe, irreversible harm—shifting evidentiary proof onto chemical producers rather than using downwind towns as involuntary lab animals.\n3. **Rights & Environmental Justice (`EJ`):** Targets structural racism and poverty concentration across **three exact fronts**—**Distributive** (`fair hazard dispersion`), **Procedural** (`informed consent`), and **Recognition** (`honoring local communities’ lived illness observations`).\n\nUnderlying all three sits **Inductive Risk**: when data stays inconclusive, setting strict corporate-friendly `99%` evidentiary hurdles lowers industry false-alarms (**Type I error**) solely by raising **Type II error (`falsely declaring a toxic carcinogen safe`)**, proving pollution science operates inseparably from ethics.',
+        examinerNote:
+          'Check accurate linking of **Type I / Type II statistical thresholds** cleanly into **Inductive Risk** alongside **all 3 EJ pillars**.',
+        sourceAnchor: 'Kevin Elliott (2015), Oxford Handbook of Environmental Ethics, pp. 369–379',
+      },
+      {
+        id: 'u2_w2',
+        unitNumber: 2,
+        tier: 'Expert',
+        length: 'Long',
+        marksLabel: '20 Marks · 900–1200w',
+        question:
+          'Integrate **Units 2 and 3 (`Boylan 2009`, `Elliott 2015`, `Korthals 2015`, `Thompson 2000`)** to dismantle **market-property absolutism** across air/water pollution, food production, and scarce aquifers—sketching an institutional ethic of **Commons Stewardship and Participatory Justice**.',
+        keyTermsToInclude: [
+          'Tier-1 Basic Biological Goods & Externalities (Boylan)',
+          'Inductive Risk & Tripartite Environmental Justice (Elliott)',
+          'Limits of Shopping-Cart Consumerism & Food Democracy (Korthals)',
+          'Broken Lockean Proviso & Riparian vs. Prior Appropriation (Thompson)',
+          'Public Commons Trust',
+        ],
+        answerOutline: [
+          '**Introduction**: Why classical market individualism fails systematically whenever essential ecological systems (`air, watersheds, topsoil, global food chains`) interconnect.',
+          '**Part 1 — Breaking Property Boundaries (`Boylan 2009` & `Thompson 2000`)**: Show how migratory airborne plumes (`externalities threatening Tier-1 basic goods`) and deep industrial aquifer mining shatter **Locke’s *"enough and as good"* proviso** (`revealing Prior Appropriation’s wasteful "use it or lose it" trap against Riparian & Public Commons models`).',
+          '**Part 2 — Breaking Neutral Cost–Benefit & Consumerist Myths (`Elliott 2015` & `Korthals 2015`)**: Expose how pure **CBA (`willingness-to-pay`)** poisons low-income families (`requiring Precautionary Inductive-Risk reform + Distributive/Procedural/Recognition EJ`), matching how **privatized supermarket consumerism (`"vote with your fork"`)** absolves subsidized agribusiness without **Food Democracy**.',
+          '**Part 3 — Responding to Free-Market Defenders**: Critically address Coasean bargaining, market water pricing, and Sunstein’s anti-precaution paralysis (`demonstrating equitable baseline commons + smart regulation beat unregulated profit allocation`).',
+          '**Constructive Synthesis**: Blueprint uniting **Polluter-Pays regulation, Food Democracy, Agrarian Soil Stewardship, and Public Commons Water Trusts**.',
+        ],
+        modelAnswer:
+          '**1. The Systemic Failure of Market–Property Atomism:** Classical economic liberalism treats air, agricultural soil, rivers, and supermarket aisles as collections of discrete private transactions (`where sovereign property owners pursue profit while consumers pick green labels freely`). Across **Units 2 and 3**, **Michael Boylan (2009), Kevin Elliott (2015), Michiel Korthals (2015), and Paul B. Thompson (2000)** systematically expose why **living ecological systems blow straight through individualistic market borders**—demanding democratic **Environmental Justice, Food Democracy, and Commons Stewardship**.\n\n**2. Why Migratory Toxins & Aquifers Shatter Lockean Property (`Boylan` & `Thompson`):**\nOn peaceful enclosed farmland, strict private property sounds intuitive. The instant contamination or flowing water enters the picture, fences collapse:\n- **Pollution Externalities (`Boylan 2009`):** Because wind plumes and river effluents migrate relentlessly beyond factory gates, unrestricted private emission treats **innocent neighbors’ lungs and community groundwater (`Tier-1 Basic Biological Goods`)** as an unpaid corporate sewer. Post-hoc private tort lawsuits fail poor households against cumulative multi-source carcinogens and corporate lawyers.\n- **Collapse of the Lockean Proviso (`Thompson 2000`):** John Locke justified private land enclosure explicitly on condition that **"enough and as good"** remain open for neighbors. Modern electric groundwater mining dries surrounding handpumps overnight, while synthetic nitrogen fertilizer runoff creates distant oceanic dead-zones—voiding Locke’s proviso! Similarly, arid **Prior Appropriation (`"first in time, use it or lose it"`)** rewards wasteful over-diversion compared to communal **Riparian sharing**, demonstrating why water demands **Public Commons Trust** governance rather than full market privatization (`which routes scarce liters straight to golf courses and soda bottlers over poor wells`).\n\n**3. Why Pure Cost–Benefit Math & "Shopping-Cart Politics" Fail Equity (`Elliott` & `Korthals`):**\nEven when markets attempt "self-correction," two parallel ethical failures recur:\n- **CBA & Inductive Risk (`Elliott 2015`):** Cost–Benefit spreadsheets price clean air via **willingness-to-pay (`foregone income`)**—systematically marking lungs inside slums or Global South hubs as *"economically cheaper"* to poison than affluent suburbs (`toxic injustice`). Simultaneously, hiding behind *"95% scientific certainty before regulating"* shifts **Type II false-negative sickness risks** quietly onto powerless residents. Replacing raw CBA with **Comparative Precaution** and **Distributive, Procedural, and Recognition Environmental Justice** restores basic consent and citizen-science voice.\n- **Beyond "Vote With Your Fork" (`Korthals 2015`):** Asking cash-strapped shoppers to cure factory cruelty, corporate seed patents, and global entitlement famines purely via premium organic aisles fails identically! Food is structured upstream by taxpayer agribusiness subsidies and corporate monopolies (`leaving malnutrition rampant beside bulging warehouses`)—calling for **Food Democracy** engaging governments, agro-researchers, farm-workers, and citizens together.\n\n**4. Answering Market Optimist Counter-Objections:** Free-market environmentalists argue tradable water/pollution quotas beat clumsy bureaucracy (`and Sunstein fears precaution stalls tech`). Yet **precaution targets plausible severe irreversible harm while leaving safe agro-ecology open**, and tradable pricing works justly **only** *after* non-negotiable baseline rights (`Tier-1 breathable air, clean subsistence water, healthy food democracy, ecological baseflows`) stand legally locked outside market auctions.\n\n**5. Institutional Blueprint:** Uniting **Units 2 and 3** reveals one integrated global standard: subordinate commercial property cleanly under **non-negotiable Tier-1 basic biological commons (`Boylan/Thompson`)**, shift evidentiary burdens via **precautionary participatory EJ (`Elliott`)**, and democratize supply chains through **co-responsible Food & Agrarian Stewardship (`Korthals/Thompson`)**.',
+        examinerNote:
+          'Full 20-mark excellence links **Boylan’s externalities/Tier-1 goods**, **Elliott’s CBA/Inductive Risk/3-part EJ**, **Thompson’s Lockean Proviso/water laws**, and **Korthals’s critique of market consumerism** into one tightly argued critique of property absolutism.',
+        sourceAnchor: 'Boylan (2009); Elliott (2015); Korthals (2015); Thompson (2000)',
+      },
+
+      // --- UNIT 3 ---
+      {
+        id: 'u3_w1',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Examine **Paul B. Thompson’s (2000)** ethical critique of agricultural land commodification and contrast **Riparian Rights**, **Prior Appropriation**, and **Public Commons Stewardship** over water.',
+        keyTermsToInclude: [
+          'Agrarian stewardship vs. extractive commodity',
+          'Lockean Proviso failure under scarcity',
+          'Riparian reasonable sharing',
+          'Prior Appropriation ("use it or lose it")',
+          'Commons / Public Trust governance',
+        ],
+        answerOutline: [
+          'Contrast **Agrarian Stewardship** (`living multi-generational soil heritage`) vs. **Industrial Extraction** (`treating soils purely as replaceable commodity inputs`).',
+          'Note how scarce aquifers & chemical runoff break **Locke’s *"enough and as good"* proviso**.',
+          'Contrast **Riparian rights** (`adjacent reasonable flow`), **Prior Appropriation** (`"first in time"` quotas incentivizing diversion waste), and **Public Trust Commons Stewardship** (`protecting equitable human & aquatic baseflows above market bidding`).',
+        ],
+        modelAnswer:
+          'In *"Land and Water"* (*Companion to Environmental Philosophy*, 2000, pp. 460–472), **Paul B. Thompson** challenges treating farmland and aquifers as simple commercial commodities.\n\n**1. Land Ethics — Agrarianism vs. Extraction:** Whereas **Agrarian Stewardship** respects topsoil as a multi-generational living ecological community (`maintaining biodiversity and rural fabric`), industrial agribusiness reduces farmland to inert chemical factories (`depleting fertility while externalizing synthetic runoff downstream`), breaking **John Locke’s labor-mixing *"enough and as good"* proviso**.\n\n**2. Water Ethics — Competing Legal–Moral Regimes:** Because water flows continuously across private property lines, Thompson audits three distinct governance models:\n- **Riparian Rights:** Grants adjacent bank owners shared *"reasonable use"* prohibiting severe upstream depletion/contamination—preserving downstream solidarity.\n- **Prior Appropriation:** Assigns rigid historical senior quotas (*"first in time, first in right"*) independent of riverbank adjacency; under strict *"use it or lose it"* forfeiture clauses, farmers face perverse incentives to waste excess water rather than conserve!\n- **Public Commons Trust:** Rejecting corporate water-market privatization (`which rations scarce liters toward wealthy luxury buyers`), Thompson highlights cooperative stewardship prioritizing basic drinking equity and ecological baseflows first.',
+        examinerNote:
+          'Ensure crystal-clear separation of **Riparian (`reasonable flow`)** vs. **Prior Appropriation (`"use it or lose it"`)** alongside Locke’s proviso failure.',
+        sourceAnchor: 'Paul B. Thompson (2000), A Companion to Environmental Philosophy, pp. 460–472',
+      },
+      {
+        id: 'u3_w2',
+        unitNumber: 3,
+        tier: 'Advanced',
+        length: 'Medium',
+        marksLabel: '10 Marks · 400–600w',
+        question:
+          'Analyze **Michiel Korthals’s (2015)** case for **Food Democracy and Co-Responsibility**, explaining how his framework integrates agricultural biotechnology, hunger justice, cultural pluralism, and limits on supermarket activism.',
+        keyTermsToInclude: [
+          'Beyond "vote with your fork"',
+          'Four domains (Production, Processing, Distribution, Culture)',
+          'Entitlement failure / hunger justice',
+          'Participatory biotech / GMO risk transparency',
+          'Co-responsibility across food-chain actors',
+        ],
+        answerOutline: [
+          'Diagnose why **privatized green shopping** falls short (`high organic prices excluding working-class families, opaque corporate chains, distorted state farm subsidies`).',
+          'Map **Korthals’s four integrated stages**: equitable **production** (`soil health, fair wages`), **processing/labeling**, **entitlement distribution**, and **culturally respectful eating**.',
+          'Show how **Food Democracy** handles agricultural biotech/GMOs via transparent democratic ownership (`resisting seed monopolies without anti-science panic`) and aligns consumers, producers, and policymakers.',
+        ],
+        modelAnswer:
+          'In *"Ethics of Food Production and Consumption"* (*Oxford Handbook*, 2015, pp. 231–252), **Michiel Korthals** elevates food ethics from narrow nutritional dieting or guilty supermarket habits into a comprehensive theory of **Food Democracy**.\n\n**1. Breaking Out of "Shopping-Cart Isolation":** Relying solely on affluent shoppers to buy fair-trade coffee (*"voting with your fork"*) traps lower-income households—who struggle under high nutritious food prices while corporate subsidies keep factory meat and ultra-processed sugars cheap! Even conscientious labels conceal invisible farm-worker abuse, seed-monopoly patents, and hidden groundwater depletion.\n\n**2. Systemic Integration & Thick Cultural Meaning:** Korthals links ethical accountability across **production** (`agroecology, animal welfare, farmer autonomy`), **processing/transparency**, **distribution** (`confronting Amartya Sen’s entitlement famines despite surplus stockpiles`), and **cultural consumption** (`honoring festive, religious, and diverse culinary traditions against Western moral elitism`).\n\n**3. Governing Agro-Biotech Via Co-Responsibility:** Regarding contested GMOs and modern agri-tech, Korthals charts a democratic middle path: refusing both uncritical corporate seed monopolies *and* dogmatic technophobia, **Food Democracy** empowers citizens, smallholders, and scientists jointly to demand ecological transparency, open-access seed equity, and co-responsible public regulation.',
+        examinerNote:
+          'Highlight both **anti-monopoly critique (`subverting purely individual grocery choices`)** and **cultural pluralism (`avoiding narrow culinary ethnocentrism`)**.',
+        sourceAnchor: 'Michiel Korthals (2015), Oxford Handbook of Food, Politics, and Society, pp. 231–252',
+      },
+
+      // --- UNIT 4 ---
+      {
+        id: 'u4_w1',
+        unitNumber: 4,
+        tier: 'Basic',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Explain **Ramachandra Guha’s (1997)** postcolonial critique of Western **"Radical Deep Ecology"** and summarize what distinguishes **Environmentalism of the Poor** in South Asia.',
+        keyTermsToInclude: [
+          'Deep Ecology wilderness obsession',
+          'Northern overconsumption & militarization',
+          'Militarized peasant displacement (Project Tiger tension)',
+          'Environmentalism of the Poor (Chipko / Gandhi)',
+          'Democracy + Equity + Ecology',
+        ],
+        answerOutline: [
+          'State Guha’s critique of **Deep Ecology**: obsessing over human-free `"Pristine Wilderness"` misdiagnoses **Northern overconsumption and militarization** as mere `"anthropocentrism"`, while romanticizing superficial "Eastern" mysticism.',
+          'Expose social injustice in policy: exporting elite leisure-wilderness parks into agrarian India **displaces forest peasants and Adivasis** (`ecological imperialism`).',
+          'Define **Environmentalism of the Poor (`Chipko, Narmada`)**: conservation driven directly by rural livelihoods dependent on healthy forests and free rivers—uniting ecological restraint, social justice, and democracy.',
+        ],
+        modelAnswer:
+          'In *"Towards a Cross-Cultural Environmental Ethic"* (*Varieties of Environmentalism*, 1997, pp. 77–90), **Ramachandra Guha** launches an incisive Third World critique against exporting American **"Radical Deep Ecology"** universally across the Global South.\n\n**1. Cracks Inside Radical Wilderness Ideology:** Deep Ecology blames ecological collapse abstractly on `"anthropocentrism"` while championing human-free **pristine wilderness preserves**. Guha exposes two dangerous blind spots: *(a)* ignoring that **affluent First-World overconsumption and hyper-militarization**—far more than Third World subsistence huts—drive planetary ruin; and *(b)* exporting US National Park exclusion models into densely inhabited Indian forests triggers authoritarian **eviction of Adivasis and pastoralists** (`Project Tiger militarization`), protecting tiger resorts strictly for wealthy elites!\n\n**2. The Environmentalism of the Poor:** Against top-down green imperialism (`yet WITHOUT dismissing wildlife conservation!`), Guha champions India’s grassroots **Environmentalism of the Poor**—exemplified by **Chipko** peasant tree-huggers and Gandhian resistance. Here villagers protect living forests and clean watersheds passionately **precisely because daily food, water, fodder, and dignity rely directly upon thriving local ecosystems**—uniting equity, livelihood survival, and biodiversity cleanly.',
+        examinerNote:
+          'Keep Guha’s exact nuance clear: he critiques **militarized wilderness eviction & Northern overconsumption blindness**, NOT conservation itself.',
+        sourceAnchor: 'Ramachandra Guha (1997), Varieties of Environmentalism, pp. 77–90',
+      },
+      {
+        id: 'u4_w2',
+        unitNumber: 4,
+        tier: 'Expert',
+        length: 'Long',
+        marksLabel: '20 Marks · 900–1200w',
+        question:
+          'Synthesize **GE 2 (`Environmental Ethics: Global and Indian Perspectives`)**: analyze **Bilimoria & Sridhar’s (2024)** *Water Rites, Rights & Ecological Justice* and **Ramachandra Guha’s (1997)** *Environmentalism of the Poor* alongside Northern ethics (`Attfield, DesJardins, Boylan, Elliott, Korthals, Thompson`) to articulate a cohesive **Cross-Cultural Environmental Ethic**.',
+        keyTermsToInclude: [
+          'Water Rites (Āpas, Tīrthas, Kalyāṇīs)',
+          'Ambedkar Mahad Satyāgraha & Water Justice',
+          'Juristic River Personhood (2017 Uttarakhand HC)',
+          'Environmentalism of the Poor vs. Elite Wilderness',
+          'EJ + Precaution + Food/Water Commons (Elliott/Thompson/Korthals)',
+          'Fiduciary Stewardship & Overconsumption Equity',
+        ],
+        answerOutline: [
+          '**Introduction**: Constructing a genuinely **cross-cultural environmental ethic** bridging Global North theory with South Asian historical reality.',
+          '**Part 1 — Indian Water Ethics: *Rites*, *Rights* & Anti-Caste Justice (`Bilimoria & Sridhar 2024`)**: Trace Vedic *Āpas*/stepwell *Kalyāṇīs* alongside structural caste exclusion shattered by **Ambedkar’s 1927 Mahad Satyāgraha**, and audit **2017 Gaṅgā–Yamunā juristic personhood** (`potential & Supreme Court flood/jurisdiction warnings`), linking cleanly with **Paul Thompson’s (2000)** critique of private water markets.',
+          '**Part 2 — Decolonizing Eco-Philosophy (`Guha 1997` + `Elliott 2015` + `Korthals 2015`)**: Connect **Guha’s assault on Deep Ecology’s elite wilderness/overconsumption blind spot** seamlessly with **Elliott’s tripartite Environmental Justice** and **Korthals’s Food Democracy** (`rejecting First-World consumerist or colonial imposition upon peasants/Adivasis`).',
+          '**Part 3 — Resolving Northern–Southern Tension (`Attfield/DesJardins` Dialogue)**: Synthesize scientific realism (**DesJardins**), non-despotic **Biocentric Stewardship (`Attfield`)**, and **Environmentalism of the Poor (`Chipko`)** (`ensuring Northern polluter-debt finances just ecological transitions without starving poor communities or displacing wildlife!`).',
+          '**Conclusion**: Five bedrock principles for twenty-first-century planetary justice.',
+        ],
+        modelAnswer:
+          '**1. Why Planetary Ethics Must Cross Hemispheres:** Standard environmental textbooks frequently cast Northern philosophers (`deep ecologists, market economists, biocentrists`) as universal legislators while treating the Global South as passive ecological victims. **DU GE 2** dismantles that hierarchy across **Units 1–4**—putting Northern foundational, pollution, and commons theory (**Attfield, DesJardins, Boylan, Elliott, Korthals, Thompson**) into transformative partnership with Indian **ecological water justice (`Bilimoria & Sridhar 2024`)** and postcolonial **Environmentalism of the Poor (`Guha 1997`)**.\n\n**2. Uniting Sacred Reverence with Civil & Legal Rights (`Bilimoria & Sridhar` ↔ `Thompson`):** In **Unit 3**, **Paul Thompson (2000)** proves industrial aquifers and pollution runoff burst **John Locke’s private-property proviso**, while unregulated water markets route scarce flow toward corporate profit over rural survival. Turning to **India (`Unit 4`)**, **Bilimoria and Sridhar (2024)** enrich that commons blueprint while refusing nostalgic fantasy:\n- Classical *Āpas* reverence, sacred *Tīrtha* confluences, and village rainwater **Kalyāṇīs** nurture vital ecological kinship.\n- Yet **ritual purity** historically barred Dalits from village tanks (`confronted courageously by **Dr. B. R. Ambedkar’s 1927 Mahad Satyāgraha**`) while tolerating massive industrial river contamination (`Gaṅgā/Yamunā sludge`).\n- **The Legal Frontier (`2017 Uttarakhand High Court`):** Declaring sacred rivers living **juristic persons** signals bold ecological guardianship, though India’s Supreme Court rightly highlighted complex multi-state river boundaries and flood-damage liability (`proving cultural Rites must mature into secular, egalitarian, well-legislated **Water Commons Rights**`)!\n\n**3. Confronting Overconsumption & Eco-Imperialism (`Guha` ↔ `Elliott` & `Korthals`):** Simultaneously, **Ramachandra Guha (1997)** delivers a crucial reality check connecting seamlessly to **Unit 2 (`Boylan, Elliott`)** and **Unit 3 (`Korthals`)**. Just as **Kevin Elliott (2015)** reveals how **CBA willingness-to-pay** sacrifices poor minority neighborhoods while **Michiel Korthals (2015)** unmasks wealthy supermarket greenwashing, **Guha** exposes **American Deep Ecology’s "pristine Wilderness" obsession**: blaming Third World peasant populations while silently ignoring **affluent Northern hyper-consumption and militarized waste** leads directly to **evicting indigenous Adivasis from forest parks**. India’s living counter-model—**Environmentalism of the Poor (`Chipko, Appiko, Narmada`)**—defends biodiversity *precisely through democratic agrarian equity*, embodying **Distributive, Procedural, and Recognition Environmental Justice** on the ground!\n\n**4. Harmonizing Biocentrism With Human Equity (`Attfield` & `DesJardins` Dialogue):** Does Southern livelihood justice abandon non-human wild tigers or pure science (`DesJardins 2012`)? On the contrary! Pairing **Attfield’s (2014) Biocentric Stewardship** (`non-humans carry intrinsic value requiring non-despotic human trusteeship`) with **DesJardins’s strict fact–value transparency** resolves Northern–Southern friction through **differentiated global responsibility**: *(1)* scientifically track irreversible ecological tipping points (**Precaution & Inductive Risk**); *(2)* place basic breathable air, safe water, and culturally healthy food (**Boylan, Korthals, Thompson**) squarely above market luxuries; and *(3)* mandate that affluent historically over-consuming economies fund global clean-energy transitions and community forest stewardship (`protecting BOTH wild tiger biodiversity AND Adivasi dignity together`)!\n\n**5. Concluding Blueprint:** A mature twenty-first-century Cross-Cultural Environmental Ethic refuses **both careless Southern developmentalism AND elitist Northern green colonialism**—anchoring sustainable futures inside **scientifically literate Precaution (`DesJardins, Elliott`), non-monetized Water & Food Commons (`Thompson, Korthals`), egalitarian Sacred Stewardship (`Bilimoria & Sridhar, Attfield`), and Democratic Equity (`Guha`)**.',
+        examinerNote:
+          'This comprehensive 20-mark architecture shines when **Unit 4’s Mahad Satyāgraha, 2017 river-personhood stay, & Guha’s overconsumption-vs.-wilderness thesis** interweave directly with **Units 1–3 (`Attfield, DesJardins, Boylan, Elliott, Korthals, Thompson`)**.',
+        sourceAnchor: 'Full GE 2 Synthesis: Attfield (2014), DesJardins (2012), Boylan (2009), Elliott (2015), Korthals (2015), Thompson (2000), Bilimoria & Sridhar (2024), Guha (1997)',
+      },
+    ],
+  },
+};
+
+export default suite;
