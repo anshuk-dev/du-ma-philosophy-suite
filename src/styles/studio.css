@@ -305,7 +305,7 @@ a:focus-visible {
   color: var(--ink-primary);
   cursor: pointer;
   font-size: 0.78rem;
-  max-width: 270px;
+  max-width: 225px;
   box-shadow: var(--shadow-pill);
 }
 
@@ -337,6 +337,8 @@ a:focus-visible {
   padding: 3px;
   background: var(--bg-subtle);
   border-radius: 999px;
+  flex-shrink: 1;
+  min-width: 0;
   overflow-x: auto;
   scrollbar-width: none;
 }
@@ -1950,7 +1952,7 @@ a:focus-visible {
 }
 
 /* Responsive Breakpoints */
-@media (max-width: 1180px) {
+@media (max-width: 1280px) {
   .topbar-tab-full {
     display: none;
   }
@@ -1969,7 +1971,10 @@ a:focus-visible {
   .topbar-tabs {
     order: 3;
     width: 100%;
-    justify-content: flex-start;
+    flex-wrap: wrap;
+    justify-content: center;
+    border-radius: 14px;
+    padding: 4px;
   }
   .ladder-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));

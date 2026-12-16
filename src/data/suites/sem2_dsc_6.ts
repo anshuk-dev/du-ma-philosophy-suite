@@ -242,7 +242,7 @@ const suite: CourseStudySuite = {
           layer2_whyItMattersAndAnalogy:
             'Bentham’s famous remark that "push-pin is as good as poetry" if both yield equal units of pleasure invited critics since Epicurus’s day to sneer that utilitarianism is a "doctrine worthy only of swine." Mill rescues utilitarianism from animal reductionism by showing that pleasure is not a single uniform currency like pennies in a jar. Compare an intense five-minute sugar rush with absorbing a symphony or solving a scientific mystery: even if the physical sensation is less frantic, nobody who genuinely possesses taste for both trades away human consciousness for an oyster’s blissful contentment.',
           layer3_deepMechanism:
-            'Mill builds his qualitative defense across four tightly linked moves in Chapter 2: **(1) Clarifying "Utility":** Against the anti-literary slur that "utility" opposes beauty or pleasure, Mill notes that Epicureans and Benthamites mean pleasure itself together with exemption from pain, never dry commercial usefulness. **(2) Intrinsic Quality vs. Quantity:** *"It is quite compatible with the principle of utility to recognise the fact, that some kinds of pleasure are more desirable and more valuable than others."* Quantity alone does not exhaust value—just as quality weighs heavily alongside quantity in every other estimate. **(3) The Competent Judges Standard:** How do we know Pleasure $P_1$ is higher than Pleasure $P_2$? By the verdict of **all, or almost all, who have experience of both** (*irrespective of any feeling of moral obligation* to prefer it). Moreover, if qualified judges place one pleasure so decisively above another that they prefer it even knowing it brings greater discontent—and would not resign it for any quantity of the other—then that pleasure enjoys **superiority in quality** so far outweighing quantity as to render quantity comparatively small. **(4) Socrates vs. Fool & Character Infirmity:** This yields Mill’s celebrated formula: *"It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied."* If the pig or fool disagrees, they know only *their own* side, whereas Socrates knows both. Why do some who once appreciated higher pleasures sink back to sensual indulgence? Mill answers via **infirmity of character** (choosing a nearer lesser good out of weak will while knowing the higher is better) and **loss of capacity** (higher sensibilities are a tender plant easily killed by lack of leisure or uncongenial occupations).',
+            'Mill builds his qualitative defense across four tightly linked moves in Chapter 2: **(1) Clarifying "Utility":** Against the anti-literary slur that "utility" opposes beauty or pleasure, Mill notes that Epicureans and Benthamites mean pleasure itself together with exemption from pain, never dry commercial usefulness. **(2) Intrinsic Quality vs. Quantity:** *"It is quite compatible with the principle of utility to recognise the fact, that some kinds of pleasure are more desirable and more valuable than others."* Quantity alone does not exhaust value—just as quality weighs heavily alongside quantity in every other estimate. **(3) The Competent Judges Standard:** How do we know Pleasure P₁ is higher than Pleasure P₂? By the verdict of **all, or almost all, who have experience of both** (*irrespective of any feeling of moral obligation* to prefer it). Moreover, if qualified judges place one pleasure so decisively above another that they prefer it even knowing it brings greater discontent—and would not resign it for any quantity of the other—then that pleasure enjoys **superiority in quality** so far outweighing quantity as to render quantity comparatively small. **(4) Socrates vs. Fool & Character Infirmity:** This yields Mill’s celebrated formula: *"It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied."* If the pig or fool disagrees, they know only *their own* side, whereas Socrates knows both. Why do some who once appreciated higher pleasures sink back to sensual indulgence? Mill answers via **infirmity of character** (choosing a nearer lesser good out of weak will while knowing the higher is better) and **loss of capacity** (higher sensibilities are a tender plant easily killed by lack of leisure or uncongenial occupations).',
           layer4_dialecticalObjections:
             'Two sharp objections target Mill’s qualitative shift (pressed later by G. E. Moore, Bradley, and Bernard Williams in *Morality* Ch. 11): **(a) Hedonistic Inconsistency:** If one pleasure can be *more valuable* than another *even when containing less pleasure/greater discontent*, then Mill has quietly smuggled in a **non-hedonistic standard of value** (dignity, intellectual nobility, self-development) beyond mere pleasure itself! **(b) Arbitrariness of Competent Judges:** Who certifies who counts as a "competent judge," and what if two equally experienced critics disagree—say, a classical scholar and a passionate gourmet? Mill would reply that the sense of **dignity** is itself experienced *as part of* the happiness of beings with higher faculties (so it remains inside human happiness), and that *near-unanimous* empirical consensus across humanity—not individual whim—decides major quality rankings.',
           layer5_expertFrontierAndTrap:
@@ -310,15 +310,15 @@ const suite: CourseStudySuite = {
           sourceWork: 'Utilitarianism, Ch. 2 ("What Utilitarianism Is")',
           premises: [
             'P1 (Value Standard Inside Experience): Questions of ultimate ends (what is desirable) cannot be proven by *a priori* deduction, but rest on what people actually desire when fully informed.',
-            'P2 (Competent Judges Condition): Between two pleasures $P_H$ (higher, intellectual/moral) and $P_L$ (lower, merely bodily), the only competent judges are those **equally acquainted with and capable of appreciating both**.',
-            'P3 (Empirical Verdict Independent of Duty): All or almost all competent judges give a marked, decided preference to $P_H$ over $P_L$ **irrespective of any feeling of moral obligation**, even knowing $P_H$ is accompanied by greater discontent, and would not resign their higher faculties for the fullest measure of $P_L$.',
+            'P2 (Competent Judges Condition): Between two pleasures P_H (higher, intellectual/moral) and P_L (lower, merely bodily), the only competent judges are those **equally acquainted with and capable of appreciating both**.',
+            'P3 (Empirical Verdict Independent of Duty): All or almost all competent judges give a marked, decided preference to P_H over P_L **irrespective of any feeling of moral obligation**, even knowing P_H is accompanied by greater discontent, and would not resign their higher faculties for the fullest measure of P_L.',
           ],
           bridgeRule:
-            'If experienced judges capable of both pleasures overwhelmingly prefer $P_H$ even at quantitative cost and free of moral compulsion, that preference proves $P_H$ possesses superior intrinsic *quality*.',
+            'If experienced judges capable of both pleasures overwhelmingly prefer P_H even at quantitative cost and free of moral compulsion, that preference proves P_H possesses superior intrinsic *quality*.',
           conclusion:
             'Therefore, pleasures differ in **quality** as well as quantity, refuting the "doctrine worthy only of swine" charge ("better to be Socrates dissatisfied than a fool satisfied").',
           classicObjection:
-            'Critics (like G. E. Moore and Bernard Williams) object that preferring $P_H$ *even when accompanied by greater discontent* proves competent judges are valuing something *other than pleasure* (dignity, self-realization), destroying pure hedonism.',
+            'Critics (like G. E. Moore and Bernard Williams) object that preferring P_H *even when accompanied by greater discontent* proves competent judges are valuing something *other than pleasure* (dignity, self-realization), destroying pure hedonism.',
           counterReply:
             'Mill replies in Ch. 2 that human **dignity** is experienced *as an integral constituent of happiness* by creatures with higher faculties—not as an alien non-hedonic good—and that when people choose lower pleasures, it reflects *infirmity of character* or *atrophied higher capacity*, not equal competence.',
         },
@@ -416,7 +416,7 @@ const suite: CourseStudySuite = {
           layer3_deepMechanism:
             'Part 5 unfolds in five incisive aphoristic strikes (`§§186–203`): **(1) Typology before Justification (`§186`):** Philosophers naively took their own inherited morality as unproblematic data and hunted for a *Begründung der Moral*; what is needed first is a comparative *natural history* and **typology of morals (*Typenlehre der Moral*)**. **(2) Sign-Language of the Affects (`§187`):** Every morality is a covert symptom of the philosopher’s drives—Kant’s Categorical Imperative speaks the proud affect of obedience: *"What is estimable in me is that I can obey—and with you it shall not be otherwise!"* **(3) Long Compulsion Creates Freedom (`§188`):** Contrary to romantic *laissez-aller*, every morality is a piece of tyranny against "nature" and "reason"; yet precisely **long compulsion (*lange Unfreiheit*)**, narrowing of perspective, and disciplined obedience over millennia produced every subtlety, art, and spiritual elevation in Europe. **(4) Fear & Herd-Animal Morality (`§§199–202`):** Long centuries of herd-obedience bred an innate *commanding-and-obeying* division; once external threats recede (`§201`), fear turns inward against strong, independent, dangerous drives within individuals—branding them "evil" (*böse*) while canonizing harmlessness, pity (*Mitleid*), utility, and equality (`§202`: modern democrats, utilitarians, and socialists all inherit this Christian *Heerdenthier-Moral*). **(5) Call for New Philosophers (`§203`):** Against the modern "degeneration and diminution of man into the perfect herd animal," Nietzsche summons **"new philosophers"** strong enough to initiate a revaluation of values (*Umwertung der Werte*) and deliberately legislate humanity’s future rank-order (*Rangordnung*).',
           layer4_dialecticalObjections:
-            'A Kantian or egalitarian defender responds: even if our moral sense *evolved* historically out of fear or social cooperation (genetic genealogy), exposing psychological origins does **not** refute rational validity (the **genetic fallacy**)—arithmetic evolved from counting sheep, yet $2+2=4$ remains objectively valid! Nietzsche counters (`§§186–187`) that moral principles are *not* neutral mathematical truths independent of human valuing; they *are* expressions of life-forms and power-drives (*Wille zur Macht*). When a morality pretends to be unconditional "Truth" while actively fostering mediocrity and resentment against human greatness, exposing its life-denying physiological function is a decisive philosophical refutation, not a fallacy.',
+            'A Kantian or egalitarian defender responds: even if our moral sense *evolved* historically out of fear or social cooperation (genetic genealogy), exposing psychological origins does **not** refute rational validity (the **genetic fallacy**)—arithmetic evolved from counting sheep, yet 2+2=4 remains objectively valid! Nietzsche counters (`§§186–187`) that moral principles are *not* neutral mathematical truths independent of human valuing; they *are* expressions of life-forms and power-drives (*Wille zur Macht*). When a morality pretends to be unconditional "Truth" while actively fostering mediocrity and resentment against human greatness, exposing its life-denying physiological function is a decisive philosophical refutation, not a fallacy.',
           layer5_expertFrontierAndTrap:
             'Guard against two widespread Part 5 misreadings: **(1) Nietzsche is NOT an advocate of impulse-driven lawlessness!** In `§188`, he explicitly praises **long tyranny and self-discipline** ("thou shalt obey someone and for a long time: *else* thou shalt perish") as the indispensable condition of spiritual greatness—his target is *unthinking herd leveling*, not discipline itself! **(2) Watch the exact target of `§202`:** Nietzsche explicitly equates Christian altruism, democratic rights-equality, utilitarianism, and anarchism/socialism as parallel varieties of modern **herd-animal morality**, NOT opposing alternatives!',
           primarySource: 'Friedrich Nietzsche, Beyond Good and Evil (Modern Library 1954), Part 5 (§§186–203)',
@@ -921,25 +921,25 @@ const suite: CourseStudySuite = {
         questionType: 'Formal-Logic',
         topic: 'Modal Architecture of Kant’s Dialectic and the Postulates',
         sourceAnchor: 'Kant, Critique of Practical Reason, Dialectic Ch. 2 §§I–VI (Ak. 5:110–134)',
-        stem: 'Let $HG$ denote the **Highest Good** (*consummatum*: Virtue $\\land$ Proportionate Happiness), $M$ the **Moral Law**, $I$ **Immortality of the Soul**, and $G$ **Existence of God**. Which logical schema faithfully models Kant’s argument in Dialectic Chapter 2 §§I–VI (`Ak. 5:110–134`) without sliding into theological heteronomy?',
+        stem: 'Let HG denote the **Highest Good** (*consummatum*: Virtue ∧ Proportionate Happiness), M the **Moral Law**, I **Immortality of the Soul**, and G **Existence of God**. Which logical schema faithfully models Kant’s argument in Dialectic Chapter 2 §§I–VI (`Ak. 5:110–134`) without sliding into theological heteronomy?',
         options: [
-          '$M \\vdash \\text{Ought}(\\text{Promote } HG)$; $\\text{Ought}(HG) \\rightarrow \\Diamond HG$; $\\Diamond HG \\rightarrow (I \\land G)$ [practical presuppositions] $\\dashv$ $M$ (yet $\\neg [G \\text{ or Reward} \\vdash \\text{Basis of } M]$)',
-          '$(G \\land \\text{Fear of Punishment}) \\vdash M$; and $\\text{Virtue} \\equiv_{\\text{analytic}} \\text{Happiness}$',
-          '$\\Diamond_{\\text{theoretical}} (I \\land G) \\vdash \\text{Speculative Knowledge of God’s Nature}$; and $\\text{Virtue} = \\text{Consummatum}$ without Happiness',
-          'Thesis 1 (Desire for Happiness $\\rightarrow$ Virtue) is conditionally false in phenomena, while Thesis 2 (Virtue $\\rightarrow$ Happiness) is absolutely false in all worlds',
+          'M ⊢ Ought(Promote HG); Ought(HG) → ◇ HG; ◇ HG → (I ∧ G) [practical presuppositions] ⊣ M (yet ¬ [G or Reward ⊢ Basis of M])',
+          '(G ∧ Fear of Punishment) ⊢ M; and Virtue ≡ₐnalytic Happiness',
+          '◇ₜheoretical (I ∧ G) ⊢ Speculative Knowledge of God’s Nature; and Virtue = Consummatum without Happiness',
+          'Thesis 1 (Desire for Happiness → Virtue) is conditionally false in phenomena, while Thesis 2 (Virtue → Happiness) is absolutely false in all worlds',
         ],
         correctIndex: 0,
         correctExplanation:
-          'Option A captures Kant’s exact practical derivation: the Moral Law ($M$) commands promoting $HG$ ($\\text{Ought}(HG)$), which practically implies its possibility ($\\Diamond HG$), requiring the postulates $I$ (endless progress toward holiness, §IV) and $G$ (moral cause harmonizing nature with morality, §V)—**without** ever grounding moral duty ($M$) on God’s reward or punishment (`Ak. 5:125–129`).',
+          'Option A captures Kant’s exact practical derivation: the Moral Law (M) commands promoting HG (Ought(HG)), which practically implies its possibility (◇ HG), requiring the postulates I (endless progress toward holiness, §IV) and G (moral cause harmonizing nature with morality, §V)—**without** ever grounding moral duty (M) on God’s reward or punishment (`Ak. 5:125–129`).',
         teachingTakeaway:
-          'Moral obligation precedes and requires the postulates ($I, G$) practically; God never precedes duty as a heteronomous enforcer.',
+          'Moral obligation precedes and requires the postulates (I, G) practically; God never precedes duty as a heteronomous enforcer.',
         distractorAnalysis: {
           1: {
             trapName: 'Theological Heteronomy & Stoic/Epicurean Reduction',
             whyTempting:
               'Looks like conventional religious ethics ("God commands duty") combined with Greek schools.',
             refutation:
-              'Kant explicitly rejects grounding $M$ on God’s will/punishment (`Ak. 5:125–129`) and rejects analytic identity between virtue and happiness (`Ak. 5:111–113`, criticizing Stoics and Epicureans).',
+              'Kant explicitly rejects grounding M on God’s will/punishment (`Ak. 5:125–129`) and rejects analytic identity between virtue and happiness (`Ak. 5:111–113`, criticizing Stoics and Epicureans).',
           },
           2: {
             trapName: 'Speculative Dogma & Supremum Conflation',
@@ -1171,32 +1171,32 @@ const suite: CourseStudySuite = {
         questionType: 'Formal-Logic',
         topic: 'Negative Responsibility vs. Personal Integrity',
         sourceAnchor: 'Bernard Williams, Morality (1972), Ch. 11 ("Utilitarianism")',
-        stem: 'Consider two competing structural principles regarding an agent $A$ and an outcome $O$ directly brought about by another agent $B$ unless $A$ violates a core commitment $C$ to prevent $O$:\n- **Principle $\\Phi$:** $\\forall O\\,[\\text{PreventableBy}(A, O) \\rightarrow \\text{MorallyResponsible}(A, O) \\equiv \\text{DirectlyCausedBy}(A, O)]$\n- **Principle $\\Psi$:** $A$’s own deep commitments $C$ possess agent-relative authority constitutive of $A$’s practical identity, blocking treating $A$ merely as a passive causal conduit for $B$’s threats.\nHow does Bernard Williams situate $\\Phi$ and $\\Psi$ in *Morality* Chapter 11?',
+        stem: 'Consider two competing structural principles regarding an agent A and an outcome O directly brought about by another agent B unless A violates a core commitment C to prevent O:\n- **Principle Φ:** ∀ O\ [PreventableBy(A, O) → MorallyResponsible(A, O) ≡ DirectlyCausedBy(A, O)]\n- **Principle Ψ:** A’s own deep commitments C possess agent-relative authority constitutive of A’s practical identity, blocking treating A merely as a passive causal conduit for B’s threats.\nHow does Bernard Williams situate Φ and Ψ in *Morality* Chapter 11?',
         options: [
-          'Utilitarianism endorses $\\Psi$, whereas Williams defends $\\Phi$ to keep agents strictly impartial',
-          'Impersonal consequentialism entails $\\Phi$ (**negative responsibility**), which Williams critiques because it undermines $\\Psi$ (**personal integrity**) and alienates the agent from their own actions and ground projects',
-          'Williams proves $\\Phi$ and $\\Psi$ are logically equivalent once secondary principles are adopted',
-          'Williams rejects both $\\Phi$ and $\\Psi$ in favor of theological voluntarism',
+          'Utilitarianism endorses Ψ, whereas Williams defends Φ to keep agents strictly impartial',
+          'Impersonal consequentialism entails Φ (**negative responsibility**), which Williams critiques because it undermines Ψ (**personal integrity**) and alienates the agent from their own actions and ground projects',
+          'Williams proves Φ and Ψ are logically equivalent once secondary principles are adopted',
+          'Williams rejects both Φ and Ψ in favor of theological voluntarism',
         ],
         correctIndex: 1,
         correctExplanation:
-          'Principle $\\Phi$ formalizes **negative responsibility**—impersonal consequentialism’s obliteration of the boundary between what *I do* and what *someone else does* if I could prevent it. Williams (*Morality* Ch. 11) argues that $\\Phi$ attacks $\\Psi$ (**personal integrity**), forcing an agent to abandon identity-defining projects and become an alienated clearinghouse for external outcomes.',
+          'Principle Φ formalizes **negative responsibility**—impersonal consequentialism’s obliteration of the boundary between what *I do* and what *someone else does* if I could prevent it. Williams (*Morality* Ch. 11) argues that Φ attacks Ψ (**personal integrity**), forcing an agent to abandon identity-defining projects and become an alienated clearinghouse for external outcomes.',
         teachingTakeaway:
-          'Negative responsibility ($\\Phi$) collapses doing/allowing distinctions and erodes integrity ($\\Psi$) rooted in an agent’s own projects.',
+          'Negative responsibility (Φ) collapses doing/allowing distinctions and erodes integrity (Ψ) rooted in an agent’s own projects.',
         distractorAnalysis: {
           0: {
             trapName: 'Proponent Polarity Swap',
             whyTempting:
               'Reverses who endorses negative responsibility vs. personal integrity.',
             refutation:
-              'Consequentialism entails negative responsibility ($\\Phi$), whereas Williams champions personal integrity ($\\Psi$) against impersonal consequentialism.',
+              'Consequentialism entails negative responsibility (Φ), whereas Williams champions personal integrity (Ψ) against impersonal consequentialism.',
           },
           2: {
             trapName: 'Rule-Utilitarian Collapse Illusion',
             whyTempting:
               'Two-level utilitarians sometimes claim secondary dispositions reconcile consequentialism with integrity.',
             refutation:
-              'Williams explicitly rejects that $\\Phi$ and $\\Psi$ harmonize cleanly: treating one’s own deep moral commitments merely as utilitarian instruments produces psychological alienation, not reconciled integrity.',
+              'Williams explicitly rejects that Φ and Ψ harmonize cleanly: treating one’s own deep moral commitments merely as utilitarian instruments produces psychological alienation, not reconciled integrity.',
           },
           3: {
             trapName: 'Religious-Reaction Misattribution',
@@ -1464,39 +1464,39 @@ const suite: CourseStudySuite = {
         questionType: 'Formal-Logic',
         topic: 'Structural Mapping: Kant vs. Nietzsche vs. Baier',
         sourceAnchor: 'Kant KpV; Nietzsche BGE Parts 5 & 7; Baier "Need for More than Justice"',
-        stem: 'Consider three normative architectures:\n- **Model $T_1$:** Moral normativity requires universalizable rational laws authored by autonomous, mutually independent wills, abstracting from empirical feelings and particular attachments.\n- **Model $T_2$:** Universalizable equality and anti-suffering norms are symptoms of herd-fear diminishing human rank; higher values demand creative inequality (*Rangordnung*) and the discipline of suffering.\n- **Model $T_3$:** Impartial rights and equality are necessary moral minimums, yet human vulnerability and relational "second-person" agency require augmenting justice with responsive care and non-exploitative trust.\nWhich attribution is strictly correct?',
+        stem: 'Consider three normative architectures:\n- **Model T₁:** Moral normativity requires universalizable rational laws authored by autonomous, mutually independent wills, abstracting from empirical feelings and particular attachments.\n- **Model T₂:** Universalizable equality and anti-suffering norms are symptoms of herd-fear diminishing human rank; higher values demand creative inequality (*Rangordnung*) and the discipline of suffering.\n- **Model T₃:** Impartial rights and equality are necessary moral minimums, yet human vulnerability and relational "second-person" agency require augmenting justice with responsive care and non-exploitative trust.\nWhich attribution is strictly correct?',
         options: [
-          '$T_1$ = Kantian Deontology; $T_2$ = Nietzsche (*Beyond Good and Evil* Parts 5 & 7); $T_3$ = Annette Baier (*The Need for More than Justice*)',
-          '$T_1$ = Nietzsche; $T_2$ = Annette Baier; $T_3$ = Kantian Deontology',
-          '$T_1$ = Annette Baier; $T_2$ = Kantian Deontology; $T_3$ = J. S. Mill',
-          '$T_1$ = J. S. Mill; $T_2$ = Nietzsche; $T_3$ = Strict Kohlbergian Justice',
+          'T₁ = Kantian Deontology; T₂ = Nietzsche (*Beyond Good and Evil* Parts 5 & 7); T₃ = Annette Baier (*The Need for More than Justice*)',
+          'T₁ = Nietzsche; T₂ = Annette Baier; T₃ = Kantian Deontology',
+          'T₁ = Annette Baier; T₂ = Kantian Deontology; T₃ = J. S. Mill',
+          'T₁ = J. S. Mill; T₂ = Nietzsche; T₃ = Strict Kohlbergian Justice',
         ],
         correctIndex: 0,
         correctExplanation:
-          '$T_1$ captures Kant’s formal autonomous law; $T_2$ captures Nietzsche’s critique in *BGE* Parts 5 & 7 (`§§199–203, 221, 225`); and $T_3$ captures Baier’s relational synthesis of justice, care, and appropriate trust.',
+          'T₁ captures Kant’s formal autonomous law; T₂ captures Nietzsche’s critique in *BGE* Parts 5 & 7 (`§§199–203, 221, 225`); and T₃ captures Baier’s relational synthesis of justice, care, and appropriate trust.',
         teachingTakeaway:
-          'Nietzsche and Baier both dismantle $T_1$’s detached universalism, yet diverge sharply—rank and hardness ($T_2$) vs. shared vulnerability and trust ($T_3$).',
+          'Nietzsche and Baier both dismantle T₁’s detached universalism, yet diverge sharply—rank and hardness (T₂) vs. shared vulnerability and trust (T₃).',
         distractorAnalysis: {
           1: {
             trapName: 'Three-Way Attribution Scramble',
             whyTempting:
               'Quickly confuses who attacks vs. defends universalizable autonomy.',
             refutation:
-              'Nietzsche attacks universalizable autonomy ($T_1$) from the angle of rank ($T_2$), whereas Baier augments it with care and trust ($T_3$).',
+              'Nietzsche attacks universalizable autonomy (T₁) from the angle of rank (T₂), whereas Baier augments it with care and trust (T₃).',
           },
           2: {
             trapName: 'Baier–Kant Conflation',
             whyTempting:
-              'Both Baier and Mill discuss feelings/sympathy, blurring $T_3$.',
+              'Both Baier and Mill discuss feelings/sympathy, blurring T₃.',
             refutation:
-              'Baier rejects *only*-autonomous detachment ($T_1$) while synthesizing justice and care ($T_3$), NOT championing detached Kantian rationalism.',
+              'Baier rejects *only*-autonomous detachment (T₁) while synthesizing justice and care (T₃), NOT championing detached Kantian rationalism.',
           },
           3: {
             trapName: 'Kohlberg vs. Baier Mix-up',
             whyTempting:
               'Baier opens her essay by discussing Kohlberg and Gilligan.',
             refutation:
-              'Strict Kohlbergian justice embodies $T_1$’s justice-only ceiling, which Baier critiques via Gilligan in $T_3$.',
+              'Strict Kohlbergian justice embodies T₁’s justice-only ceiling, which Baier critiques via Gilligan in T₃.',
           },
         },
       },
@@ -1794,7 +1794,7 @@ const suite: CourseStudySuite = {
           },
           {
             id: 'u1_m1_p4',
-            left: '*Typik* of Practical Judgment (*Ak. 5:67–71`)',
+            left: '*Typik* of Practical Judgment (*Ak.* 5:67–71)',
             right: 'Law of nature serving as formal Typus for testing concrete maxims',
             rationale:
               'Because no sensible imagination-schema exists for a supersensible moral law, understanding supplies universal natural lawfulness as the *Typus*, avoiding empiricism and mysticism.',

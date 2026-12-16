@@ -83,6 +83,17 @@ export function App() {
   }, [activeCourseId]);
 
   useEffect(() => {
+    const onHashChange = () => {
+      const nextId = loadActiveCourseId(validIds);
+      if (nextId !== activeCourseId) {
+        setActiveCourseId(nextId);
+      }
+    };
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, [activeCourseId, validIds]);
+
+  useEffect(() => {
     if (!hasStudySuite) {
       setActiveTab('overview');
     }

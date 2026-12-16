@@ -43,7 +43,7 @@ This unit examines the two rival foundations of modern state sovereignty: **Thom
 - **Layer 5 — Expert Frontier & Exam Trap Shield:** Two Classic Hobbes Exam Traps:
 1. **Sovereign Is NOT a Party to the Covenant (`Ch. 18`):** Never write *"The King signed a contract with citizens to protect them"*! In Commonwealth by Institution, **citizens contract strictly with EACH OTHER** to empower the Sovereign—which is *precisely why* the Sovereign cannot formally commit a breach of covenant!
 2. **Acquisition Counts as Valid Contract (`Ch. 20` note / Ch. 17):** Even submission out of fear (*conquest*) creates valid sovereignty for Hobbes because **fear and liberty are wholly compatible**!
-- **Recall Anchor:** Hobbes Ch. 17–18: *"Covenants without the sword are but words"* $\rightarrow$ mutual **Authorization** (`Sovereign ≠ contracting party`, `indivisible rights`).
+- **Recall Anchor:** Hobbes Ch. 17–18: *"Covenants without the sword are but words"* → mutual **Authorization** (`Sovereign ≠ contracting party`, `indivisible rights`).
 
 #### Hobbes on the Liberty of Subjects (Chapter 21): Silence of the Law & Self-Defense `[Intermediate]`
 *Primary Source:* Thomas Hobbes, Leviathan, Ch. 21 (Macpherson Ed., 1985); cf. Skinner (1998)
@@ -119,7 +119,7 @@ This unit centers on **John Locke’s *Second Treatise of Civil Government*** (C
   - *(c) Labor Limit (Pre-Wage Qualification):* You rightly acquire only what *your own* labor mixes with—Wait: observe Locke’s famous early twist in **§28**: *"the grass my horse has bit; **the turfs my servant has cut**; and the ore I have digged"* already assumes **transferable wage labor** (*servant’s labor counts as mine*!) even before formal currency!
 - **Layer 4 — Dialectical Objections & Replies:** **Robert Nozick** (*Anarchy, State, and Utopia*) pokes sharp fun at literal "mixing" metaphors: *"If I own a can of tomato juice and pour it into the Atlantic Ocean so its molecules mingle thoroughly, do I thereby come to **own the ocean**, or have I simply foolishly **lost my tomato juice**?!"* Modern Lockean defenders reply that "mixing labor" is shorthand for **value-creation and productive desert** (*expanding available sustenance*), NOT mystical fluid contagion—yet **Marxists and Macpherson** press harder, pointing straight to **"the turfs my servant has cut"** as proof Locke quietly imports wage-exploitation into natural law!
 - **Layer 5 — Expert Frontier & Exam Trap Shield:** Classic Locke Exam Precision: **NEVER say Locke claims private land requires the explicit unanimous contract of humanity!** Solving Filmer’s dilemma *without requiring universal consent* is literally the **whole point** of Ch. 5 (§28–29): **labor-mixing creates an individual natural right BEFORE any government or social contract forms**, which is why protecting pre-political **Property** (`Life, Liberty, Estate`) becomes the supreme purpose constraining government!
-- **Recall Anchor:** Problem: Original Common without global consent? $\rightarrow$ **Self-ownership** + **Labor-mixing** bounded initially by **Enough-and-as-good**, **No Spoilage**, and labor (`watch "turfs my servant has cut"` in §28!).
+- **Recall Anchor:** Problem: Original Common without global consent? → **Self-ownership** + **Labor-mixing** bounded initially by **Enough-and-as-good**, **No Spoilage**, and labor (`watch "turfs my servant has cut"` in §28!).
 
 #### The Invention of Money and Locke’s Legitimation of Capitalism `[Intermediate]`
 *Primary Source:* John Locke, Second Treatise of Civil Government, Ch. 5 (§§36–51, Sherman Ed.)
@@ -132,7 +132,7 @@ This unit centers on **John Locke’s *Second Treatise of Civil Government*** (C
 **(3) Tacit Consent to Inequality (§50):** Crucially, *"it is plain, that men have agreed to a **disproportionate and unequal possession of the earth**, they having, by a tacit and voluntary consent, found out a way how a man may fairly possess more land than he himself can use the product of, by receiving in exchange for the overplus **gold and silver**"*—*before* forming civil government (**pre-political capitalism**)!
 - **Layer 4 — Dialectical Objections & Replies:** **C. B. Macpherson (*The Political Theory of Possessive Individualism*)** delivers the landmark critical reading of Ch. 5: Locke’s genius—and hidden class bias—lies in silently turning **labor itself into alienable property** (*"turfs my servant has cut"*), naturalizing unequal **class society** inside the pre-political State of Nature so civil government must permanently protect uneven property! Meanwhile, **Friedrich Engels** (*Suggested Reading: Origin of the Family, Private Property and the State*) and postcolonial critics (**James Tully, Bhikhu Parekh**) condemn §37–41’s portrayal of indigenous North American commons as *"unimproved waste"* ripe for **European colonial dispossession**!
 - **Layer 5 — Expert Frontier & Exam Trap Shield:** Major Ch. 5 Contrast Trap: **Wait—does Locke say inequality begins *after* Parliament passes laws?** **NO!** In **§50**, Locke expressly proves that **disproportionate unequal accumulation arises *inside the State of Nature* via *tacit consent to money***—**independent of and prior to political society**, forcing government afterward merely to regulate and secure already-unequal property rights!
-- **Recall Anchor:** Invention of **non-spoilable Money** + **higher commercial yield (`day-labourer vs. King`)** + **tacit consent to inequality (§50)** $\rightarrow$ justifies **pre-political capitalist accumulation**.
+- **Recall Anchor:** Invention of **non-spoilable Money** + **higher commercial yield (`day-labourer vs. King`)** + **tacit consent to inequality (§50)** → justifies **pre-political capitalist accumulation**.
 
 #### Possessive Individualism, Colonial Enclosure & Natural Rights Debates `[Advanced]`
 *Primary Source:* Locke (Ch. 5); Engels (Suggested Reading Ch. V); Macpherson & Tully critiques of capitalist enclosure
@@ -209,7 +209,7 @@ This unit examines the profound debate over **labor, distributive justice, the m
   Only *then* can society replace uniform contribution-metrics with: **"From each according to his ability, to each according to his needs!"**
 - **Layer 4 — Dialectical Objections & Replies:** Analytic political theorists (**G. A. Cohen**, **Allen Wood**) highlight a gripping internal paradox inside Marx’s view of **Justice**: if *"equal right"* is inevitably an instrument of inequality (`bourgeois horizon`), is Higher Communism *"beyond justice altogether"* (Hume’s *circumstances of justice* cured by super-abundance!) OR is *"to each according to need"* a **higher principle of socialist justice** that Marx misdescribed only because he equated `"right"` narrowly with bourgeois legal rules? Meanwhile, liberal economists warn scarcity never vanishes completely enough to retire allocation rules peacefully.
 - **Layer 5 — Expert Frontier & Exam Trap Shield:** Precision Quote & Concept Guard: **Notice TWO subtle *Gotha* facts students constantly get backwards:** **(1)** In the **First Phase** of communism, individuals do **NOT** receive whatever they need—they are still paid **strictly proportionally to labor contributed** (*after* collective deductions); **(2)** Marx explicitly proves why **every abstract "equal right" (`treating unequals identically`) structurally generates real inequality**—precisely why pure formal equality must eventually be transcended!
-- **Recall Anchor:** **Phase 1**: Labor-equivalent vouchers = still **Bourgeois Equal Right** (`unequal people $\rightarrow$ unequal outcomes`). **Phase 2**: Ends mental/manual split, labor = **prime want** $\rightarrow$ **Ability to Needs**.
+- **Recall Anchor:** **Phase 1**: Labor-equivalent vouchers = still **Bourgeois Equal Right** (`unequal people → unequal outcomes`). **Phase 2**: Ends mental/manual split, labor = **prime want** → **Ability to Needs**.
 
 #### Michael Sandel: Communitarian Critique of Rawls’s "Unencumbered Self" (Ch. 1) `[Advanced]`
 *Primary Source:* Michael Sandel, Liberalism and the Limits of Justice (1998, Ch. 1: "Justice and the Moral Subject")
@@ -349,7 +349,7 @@ According to Chapter 18 of Thomas Hobbes’s *Leviathan*, why can subjects **NEV
 - **(D)** Because humans naturally coordinate without covenants just as instinctively as bees and ants (*Ch. 17*).
 
 **Correct Answer:** **(A)** — Chapter 18 makes this legal asymmetry crystal clear: because every citizen covenants **with every other citizen** (*"I authorize this sovereign provided you do"*), the Sovereign never makes a reciprocal conditional promise *to* subjects—meaning **"there can happen no breach of covenant on the part of the Sovereign,"** and accusing the Sovereign of injustice accuses *oneself* as author!
-**Key Takeaway:** Hobbes Ch. 18: **Citizens contract with EACH OTHER** $\rightarrow$ **Sovereign stands outside the covenant**!
+**Key Takeaway:** Hobbes Ch. 18: **Citizens contract with EACH OTHER** → **Sovereign stands outside the covenant**!
 
 - *Distractor (B) — Divine-Right Confusion:* Hobbes defends strong monarchy like royalists. **Refutation:** Hobbes’s argument is strictly **secular-geometric & contractual**, explicitly rejecting Robert Filmer’s mystical Divine Right!
 - *Distractor (C) — Lockean Confusion:* Sounds like Lockean fiduciary trust and revolution. **Refutation:** Rebels dissolving authority cleanly upon displeasure belongs to **Locke**, NEVER Hobbes Ch. 18!
@@ -439,7 +439,7 @@ How does **John Locke** prove in Chapter 5 (*"Of Property"*) that an individual 
 - **(D)** By appealing to Marx’s higher communist principle (*"to each according to his needs"*).
 
 **Correct Answer:** **(B)** — Locke’s §§25–30 directly defeat **Sir Robert Filmer’s** royalist trap ("Wait—if Adam didn’t leave property to kings, wouldn’t common-gift require everyone’s signed permission before eating an acorn, starving humanity?"). Mixing one’s owned **labor** breaks the deadlock pre-politically!
-**Key Takeaway:** **Original Common** + **No Global Consent Needed** = **Self-Ownership $\rightarrow$ Labor-Mixing** (**pre-political right**)!
+**Key Takeaway:** **Original Common** + **No Global Consent Needed** = **Self-Ownership → Labor-Mixing** (**pre-political right**)!
 
 - *Distractor (A) — Filmerian Opponent Trap:* Sir Robert Filmer *was* the adversary motivating Locke’s whole Two Treatises! **Refutation:** Locke’s *First* and *Second* Treatises completely demolish Filmer’s Adamic patriarchalism.
 - *Distractor (C) — Hobbesian Legal-Positivism Error:* Hobbes held property depends entirely on civil sovereign laws! **Refutation:** Contrary to Hobbes, Locke insists **property rights exist naturally BEFORE civil government**—so civil government exists specifically *to preserve* prior property!
@@ -456,7 +456,7 @@ What philosophical revolution does **the invention of Money (gold and silver)** 
 - **(D)** It forces people to obtain unanimous Parliament votes before trading wheat for silver coins.
 
 **Correct Answer:** **(C)** — Locke’s §46–50 hinge directly transforms Ch. 5 from small egalitarian foraging into commercial capitalism: non-perishable **gold/silver** lets one justly amass vast estates (*selling surplus grain for permanent coin without wasting food!*), establishing **tacit consent to disproportionate and unequal possession** (`§50`).
-**Key Takeaway:** Money = **spoils-free store of value** $\rightarrow$ legitimates **disproportionate unequal accumulation (§50)** prior to State legislation!
+**Key Takeaway:** Money = **spoils-free store of value** → legitimates **disproportionate unequal accumulation (§50)** prior to State legislation!
 
 - *Distractor (A) — Egalitarian Inversion:* Confuses Stage 1 (pre-money) limits with Stage 2 (post-money)! **Refutation:** Paragraph 50 literally declares money grounds **"a disproportionate and unequal possession of the earth."**
 - *Distractor (B) — Physiocratic Inversion:* Nature gives raw gifts initially. **Refutation:** Locke argues in §40–43 that **human labor/improvement accounts for 90%–99% of economic value**, making wild forests look near zero by comparison!
@@ -491,7 +491,7 @@ Why do Marxist and critical readers (such as **C. B. Macpherson**) spotlight Loc
 - **(D)** Both (A) and (R) are false.
 
 **Correct Answer:** **(A)** — Locke’s §§37–43 contrasts *"waste lands of America"* (*where "a king of a large and fruitful territory feeds, lodges, and is clad worse than a day-labourer in England"*) against enclosed Devonshire farms. Postcolonial scholars (`James Tully, Bhikhu Parekh`) demonstrate how this productivity criterion anchored *terra nullius* colonial dispossession.
-**Key Takeaway:** Locke’s §37–41: **Commercial cultivation = Improvement**; **Indigenous hunting commons = "Waste"** $\rightarrow$ ideological backbone of settler enclosure!
+**Key Takeaway:** Locke’s §37–41: **Commercial cultivation = Improvement**; **Indigenous hunting commons = "Waste"** → ideological backbone of settler enclosure!
 
 - *Distractor (B) — Multicultural Anachronism:* Wishes Locke held pluralistic respect for hunter-gatherer stewardship. **Refutation:** Chapter 5 repeatedly invokes America solely as the backward baseline of unenclosed *"waste."* 
 - *Distractor (C) — Numeric Inversion:* Memorized ratio (`100:1` or `1000:1`) backwards! **Refutation:** Locke asserts the exact opposite in §37 & §43: cultivated **Devonshire** outproduces wild **America** by 10x–1000x!
@@ -632,7 +632,7 @@ In *"Ideal Theory as Ideology,"* why does **Charles W. Mills** reject treating R
 - **(D)** Because constructing **idealized descriptive models** (`frictionless social ontology, idealized capacities, silence on actual oppression, strict compliance`) abstracts *away* from real systemic hierarchies—functioning functionally as **privileged ideology** delaying **non-ideal rectificatory justice**.
 
 **Correct Answer:** **(D)** — Mills cleanly separates **ideal-as-normative-value** (*indispensable!*) from **ideal-as-idealized-model** (*toxic ideology*!): pretending society starts nearly fair and strictly compliant leaves *zero* room in core political theory for race, gender subordination, care-dependency, and reparations!
-**Key Takeaway:** Keep **Normative Ideals** (`YES`); reject **Idealized-Model Abstraction erasing Oppression** (`NO`) $\rightarrow$ **Non-Ideal Theory**!
+**Key Takeaway:** Keep **Normative Ideals** (`YES`); reject **Idealized-Model Abstraction erasing Oppression** (`NO`) → **Non-Ideal Theory**!
 
 - *Distractor (A) — Norm-vs.-Model Conflation:* Misses Mills’s explicit opening distinction on pp. 166–168! **Refutation:** Mills expressly affirms **ideal-as-norm** (anti-racist/anti-sexist moral values); he attacks **ideal-as-idealized-descriptive-model**!
 - *Distractor (B) — Intentionalist Misreading:* Confuses structural ideological *silence* with personal bigotry. **Refutation:** Mills stresses the problem isn’t personal hatred in Rawls—it is **structural *silence* on race and gender** inside the theory’s model!
@@ -897,7 +897,7 @@ What enforces that internal state restraint? Political economy converted the **M
 
 **Answer Outline:**
 1. Introduction: The post-Rawlsian shift in political philosophy from neutral ideal abstraction toward real-world non-ideal structural accountability.
-2. **Charles Mills (2005)**: Separating legitimate *ideal-as-norm* from ideological *idealized descriptive models* (`six distortions: social ontology, capacities, silence on oppression, institutions, cognitive sphere, strict compliance`) $\rightarrow$ urgent need for **Non-Ideal Theory**.
+2. **Charles Mills (2005)**: Separating legitimate *ideal-as-norm* from ideological *idealized descriptive models* (`six distortions: social ontology, capacities, silence on oppression, institutions, cognitive sphere, strict compliance`) → urgent need for **Non-Ideal Theory**.
 3. **Iris Marion Young (2009)**: Anatomy of **structural injustice** (*cumulative systemic positioning without overt malice*) and **politics of positional difference** (`race, gender care-labor, disability`) challenging **difference-blind assimilation** (`Brian Barry`).
 4. Engagement with Rival Debates: **Rawlsian ideal-compass defenders** (*Swift/Robeyns*), **Nancy Fraser’s *Recognition vs. Redistribution*** tension, and **Charles Taylor’s cultural multiculturalism**.
 5. Conclusion: How Mills + Young transform justice theory into an emancipatory tool grounded in embodied lived inequality.

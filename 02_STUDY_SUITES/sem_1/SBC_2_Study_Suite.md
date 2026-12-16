@@ -11,15 +11,15 @@
 Listen closely to any heated social controversy or news broadcast: *(1)* Someone asks *"I’m merely asking a yes-or-no question: Are you glad you quit taking bribes?"*—how do you dismantle **Complex Questions** cleanly? *(2)* Why do two politicians argue endlessly using identical factual numbers (`same belief`), yet stay deadlocked (**disagreement in attitude** — **Copi & Cohen Ch. 2**)? *(3)* Why does `"Every citizen is eligible, so all citizens together can win the jackpot simultaneously"` fool voters (**Fallacy of Composition** vs. **Division**)? *(4)* When deciding whether buying extended laptop warranty or lottery tickets makes sense, how does **Expected Value (`Ch. 14`)** protect your wallet against illusion?
 
 ### How the 4 Units Connect
-**Unit 1 (*The Different Functions of Language and Informal Fallacies*)** anchors **Copi & Cohen Chapters 2 & 3**: distinguishing **Informative, Expressive, and Directive** functions (`& ceremonial mixtures`) from misleading **Forms of Discourse** (*declarative/interrogative/imperative*); calibrating **Emotive Language** (*emotive neutrality vs. loaded persuasion*); separating **Disagreements in Belief vs. Attitude**; and mastering **Fallacies of Relevance** (*Ad Ignorantiam, Complex Question, Ad Hominem, False Cause, Begging the Question, Appeal to Force, Irrelevant Conclusion*) alongside **Fallacies of Ambiguity** (*Equivocation, Amphiboly, Accent, Composition, Division*). **Unit 2 (*Probability*)** completes **Copi & Cohen Chapter 14**: comparing **Classical A Priori, Relative Frequency, and Subjective** probability, calculating **Conjunction ($P(A\land B)$), Disjunction ($P(A\lor B)$), and Negation ($1-P$)**, and evaluating real-world gambles via **Expected Value**.
+**Unit 1 (*The Different Functions of Language and Informal Fallacies*)** anchors **Copi & Cohen Chapters 2 & 3**: distinguishing **Informative, Expressive, and Directive** functions (`& ceremonial mixtures`) from misleading **Forms of Discourse** (*declarative/interrogative/imperative*); calibrating **Emotive Language** (*emotive neutrality vs. loaded persuasion*); separating **Disagreements in Belief vs. Attitude**; and mastering **Fallacies of Relevance** (*Ad Ignorantiam, Complex Question, Ad Hominem, False Cause, Begging the Question, Appeal to Force, Irrelevant Conclusion*) alongside **Fallacies of Ambiguity** (*Equivocation, Amphiboly, Accent, Composition, Division*). **Unit 2 (*Probability*)** completes **Copi & Cohen Chapter 14**: comparing **Classical A Priori, Relative Frequency, and Subjective** probability, calculating **Conjunction (P(A∧ B)), Disjunction (P(A∨ B)), and Negation (1-P)**, and evaluating real-world gambles via **Expected Value**.
 
 ### Basic-to-Expert Progression Ladder
 
 | Tier | Core Focus | Competency Target | Diagnostic Check |
 |---|---|---|---|
 | **Basic** | Language Functions, Agreement Matrix & Probability Basics | Distinguish **Informative, Expressive, Directive** discourse regardless of surface punctuation, separate **Disagreement in Belief vs. Attitude**, name all **Fallacies of Relevance & Ambiguity**, and state the three probability theories (`Copi Ch. 14`). | Can a grammatically polite **question (`"Could you close the door?"`)** actually serve a **Directive** function rather than seeking literal information? |
-| **Intermediate** | Precision Diagnostics: Fallacies & Calculus Rules | Spot **Circumstantial vs. Abusive *Ad Hominem***, **Equivocation (`word sense shift`) vs. Amphiboly (`grammatical structure ambiguity`)**, **Composition (`parts → whole`) vs. Division (`whole → parts`)**, and apply the **General Disjunction Rule ($P(A) + P(B) - P(A\land B)$)** accurately. | If a fair die is rolled once AND a fair coin is flipped once, why is $P(\text{Six} \lor \text{Heads})$ **NOT** simply $\frac{1}{6} + \frac{1}{2}$? |
-| **Advanced** | Resolving Mixed Disputes & Conditional Probability / Expected Value | Diagnose all **four Belief–Attitude dispute states** (`knowing why facts settle Belief disputes yet persuasion shifts Attitude`), evaluate **Dependent vs. Independent Conjunction ($P(A \land B) = P(A) \times P(B\mid A)$)**, and solve multi-outcome **Expected Value ($\sum P_i V_i$)** problems cleanly. | Why is **"I draw an Ace WITHOUT replacement and then draw a second Ace"** mathematically distinct from **"drawing WITH replacement"**? |
+| **Intermediate** | Precision Diagnostics: Fallacies & Calculus Rules | Spot **Circumstantial vs. Abusive *Ad Hominem***, **Equivocation (`word sense shift`) vs. Amphiboly (`grammatical structure ambiguity`)**, **Composition (`parts → whole`) vs. Division (`whole → parts`)**, and apply the **General Disjunction Rule (P(A) + P(B) - P(A∧ B))** accurately. | If a fair die is rolled once AND a fair coin is flipped once, why is P(Six ∨ Heads) **NOT** simply 1/6 + 1/2? |
+| **Advanced** | Resolving Mixed Disputes & Conditional Probability / Expected Value | Diagnose all **four Belief–Attitude dispute states** (`knowing why facts settle Belief disputes yet persuasion shifts Attitude`), evaluate **Dependent vs. Independent Conjunction (P(A ∧ B) = P(A) × P(B| A))**, and solve multi-outcome **Expected Value (Σ Pᵢ Vᵢ)** problems cleanly. | Why is **"I draw an Ace WITHOUT replacement and then draw a second Ace"** mathematically distinct from **"drawing WITH replacement"**? |
 | **Expert** | Subtle Fallacy & Probability Exam Traps | Avoid lethal textbook confusions: **Equivocation vs. Composition** (`distributive vs. collective sense of "all/every"` often triggers Composition/Division!); **Ad Ignorantiam exceptions** (`in criminal courts, presumption of innocence makes unproven guilt legitimately acquit—NOT fallacious Ad Ignorantiam!` and **security background vettings**); **Negative Expected Value (`lotteries/roulette`) vs. rational risk insurance (`diminishing marginal utility of wealth`)**. | Can you spot why saying **"No evidence proves the defendant guilty, therefore she must be acquitted"** inside a criminal courtroom is valid legal burden-of-proof, NOT the *Ad Ignorantiam* fallacy?! |
 
 ---
@@ -52,8 +52,8 @@ Covers **Irving M. Copi & Carl Cohen (*Introduction to Logic*, 14th ed., Chapter
 - **Layer 3 — Deep Operational Mechanism:** Map **all four quadrants (`Copi & Cohen Ch. 2`)** and how to resolve each:
   1. **Agreement in Belief + Agreement in Attitude:** Harmony (`"Smoking harms lungs"` + `"Let’s ban indoor smoking"`).
   2. **Disagreement in Belief + Disagreement in Attitude:** Classic total debate (`resolved carefully by settling facts FIRST, then addressing attitudes`).
-  3. **Disagreement in Belief + Agreement in Attitude:** Both share the exact goal (`e.g. wanting clean green power`), yet disagree factually (`"Is nuclear safer than solar?"`) $\rightarrow$ **Solved cleanly by gathering empirical/statistical evidence!**
-  4. **Agreement in Belief + Disagreement in Attitude:** Crucial insight! Both share identical facts (`"AI replaces 30% clerical jobs"`), yet one celebrates (`"Great efficiency!"`) while one resists (`"Unacceptable displacement!"`) $\rightarrow$ **Extra factual spreadsheets fail; resolution requires *persuasion, ethical appeal, and reordering values*!**
+  3. **Disagreement in Belief + Agreement in Attitude:** Both share the exact goal (`e.g. wanting clean green power`), yet disagree factually (`"Is nuclear safer than solar?"`) → **Solved cleanly by gathering empirical/statistical evidence!**
+  4. **Agreement in Belief + Disagreement in Attitude:** Crucial insight! Both share identical facts (`"AI replaces 30% clerical jobs"`), yet one celebrates (`"Great efficiency!"`) while one resists (`"Unacceptable displacement!"`) → **Extra factual spreadsheets fail; resolution requires *persuasion, ethical appeal, and reordering values*!**
 **Crucial Ambiguity Trap:** Notice how vague ambiguous words (`e.g. "Is this sound?" / "Did a tree falling in an empty forest make a **sound**?"`) spawn **merely verbal disputes** disguised as factual clashes (`resolved instantly simply by distinguishing the two senses cleanly: physical air-waves vs. auditory sensation!`).
 - **Layer 4 — Dialectical Objections & Replies:** Pragmatists (`following Hilary Putnam’s Fact–Value entanglement`) caution that in messy social life, beliefs and attitudes rarely sit in spotless sealed boxes (`our hostile attitudes skew which facts we even notice, and learning grim factual details naturally reshapes moral attitudes!`). **Copi & Cohen** welcome that interaction while insisting keeping both axes analytically sorted stops speakers from yelling past each other!
 - **Layer 5 — Expert Frontier & Exam Trap Shield:** **Diagnosis Trap (`4-Part Matrix` & `Merely Verbal Disputes`):** Always diagnose *both* axes before debating! Notice especially **Threefold Dispute Typology** in Copi Ch. 2: *(a)* **Genuine Factual Dispute** (`Belief`), *(b)* **Evaluative Clash** (`Attitude`), and *(c)* **Merely Verbal Dispute** (`masked purely by ambiguous word definitions—solved cleanly by defining terms clearly!`).
@@ -65,7 +65,7 @@ Covers **Irving M. Copi & Carl Cohen (*Introduction to Logic*, 14th ed., Chapter
 - **Layer 1 — What Is It?** In Chapter 3 of *Introduction to Logic* (**Copi & Cohen**), a **Fallacy** isn’t simply a false empirical premise (`like "Paris sits in Italy"`), nor a random lie: it is a **psychologically tempting mistake in reasoning**! **Fallacies of Relevance** occur whenever premises **fail to connect logically (`are logically irrelevant`) to the conclusion**, yet trick listeners emotionally (`fear, pity, ignorance, personal mud, loaded assumptions`) into nodding yes!
 - **Layer 2 — Why It Matters & Intuitive Analogy:** Imagine defending your innocence against theft in court by yelling: *"Judge, how dare Prosecutor Verma accuse me of stealing—when ten years ago Verma cheated on a physics exam!"* Wait—even if Prosecutor Verma truly cheated in college, **does Verma’s hypocrisy alter whether *you* took the watch yesterday?!** Zero logical link (`Argumentum Ad Hominem Tu Quoque` = irrelevance)! What about *"Nobody has ever disproven flying saucers (`aliens`), therefore aliens definitely built the pyramids!"* (**Ad Ignorantiam** — lack of disproof never turns blank ignorance into proof!)?
 - **Layer 3 — Deep Operational Mechanism:** Master **the 7 core Syllabus Fallacies of Relevance (`Copi Ch. 3, SBC 2 Exercises`)**:
-  1. **Argument from Ignorance (*Ad Ignorantiam*):** Concluding $P$ is true solely because nobody disproved $P$ (`or false because unproven`)—*vital legal exception: Criminal Court "not proven guilty $\implies$ legally innocent" reflects protective Burden of Proof (`avoiding jailing innocent`), NOT illogical certainty of innocence!*
+  1. **Argument from Ignorance (*Ad Ignorantiam*):** Concluding P is true solely because nobody disproved P (`or false because unproven`)—*vital legal exception: Criminal Court "not proven guilty ⇒ legally innocent" reflects protective Burden of Proof (`avoiding jailing innocent`), NOT illogical certainty of innocence!*
   2. **Complex Question (*Loaded Question*):** Packing an unproven presupposition cleanly inside a yes/no trap (*"Have you stopped beating your spouse?"* — answer either Yes or No and you confess beating!).
   3. **Argument *Ad Hominem* (`Abusive` vs. `Circumstantial / Tu Quoque`):** Attacking the speaker’s character (`Abusive: "Her tax argument fails because she’s messy"`) or hypocrisy/interest (`Circumstantial / "You also smoke!"`) instead of evaluating her premise’s truth!
   4. **False Cause (*Post Hoc Ergo Propter Hoc / Non Causa Pro Causa*):** Inferring X caused Y solely from chronological succession (`broken mirror → flat tire`) or misidentifying a hidden common cause.
@@ -86,11 +86,11 @@ Covers **Irving M. Copi & Carl Cohen (*Introduction to Logic*, 14th ed., Chapter
 - **Layer 3 — Deep Operational Mechanism:** Master **all five exact Ambiguity Traps (`Copi & Cohen Ch. 3`)**:
   1. **Equivocation:** Exploiting **two distinct meanings of a single word/phrase** (`"End"` = *goal* vs. *termination*: *"Death is life’s end; life’s end is perfection; therefore death is perfection"*!). Also catch relative terms (`"A tiny elephant is still vastly larger than a huge mouse"` — shifting `"large"` context!).
   2. **Amphiboly:** Ambiguity born not from one word’s multiple dictionary definitions, **but from sloppy syntactic/grammatical phrasing** (*"Save soap and waste paper"* / Croesus oracle: *"If Croesus goes to war against Persia, he will destroy a mighty empire"* — whose empire?!).
-  3. **Accent:** Shifting premise meaning strictly via **vocal stress/emphasis or selective out-of-context quoting** (*"We shouldn’t speak ill of our FRIENDS"* $\implies$ implying strangers are fair game! Or quoting `"This film is... terrific!"` cutting `"hardly"`!).
+  3. **Accent:** Shifting premise meaning strictly via **vocal stress/emphasis or selective out-of-context quoting** (*"We shouldn’t speak ill of our FRIENDS"* ⇒ implying strangers are fair game! Or quoting `"This film is... terrific!"` cutting `"hardly"`!).
   4. **Composition (`Part → Whole` & `Distributive → Collective`):** Falsely attributing properties of *individual parts* onto the *combined structured whole* (`bricks are light → brick cathedral is light!`), OR confusing `"every student (`distributively`) can win the race"` with `"all students (`collectively`) can win simultaneously"`!
   5. **Division (`Whole → Part` & `Collective → Distributive`):** Falsely transferring a property belonging *solely* to a structured whole or collection down onto isolated members (`"The machine weighs 2 tons → this screw weighs 2 tons"`, or `"The class voted unanimously →wait: Amartya’s class eats 500 pizzas daily → Amartya eats 500 pizzas daily!"`).
 - **Layer 4 — Dialectical Objections & Replies:** Wait—when **IS** inferring from parts to whole (`or whole to parts`) completely valid rather than fallacious? Compare: *"Every brick in this wall is red (`parts`); therefore this wall is red (`whole`)!"* That holds genuinely **validly**! Why? Because properties like `"made of gold"` or `"red"` are **homogenous (`additive/inheritable`) across arrangement**, whereas weight, beauty, cheapness, humor, or team chemistry are **non-additive (`structural / relational`)**—so Composition/Division fails *specifically when structure/scale transforms the property*!
-- **Layer 5 — Expert Frontier & Exam Trap Shield:** **Razor Distinction Trap (`Equivocation vs. Amphiboly` & `Division vs. Fallacy of Accident`):** Remember **Equivocation** shifts **vocabulary sense** (`"pen"` = writing vs. cage; `"end"` = goal vs. death), whereas **Amphiboly** relies on **grammatical double-syntax** (`"I saw the robber with binoculars"` — *who held the binoculars?*). And watch **`every` / `all` collective shift**: *"Buses pollute less than private cars... wait: buses consume more petrol than cars"` (confusing *single collective bus* vs. *all buses individually* = **Composition/Division**, NOT mere word equivocation!).
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** **Razor Distinction Trap (`Equivocation vs. Amphiboly` & `Division vs. Fallacy of Accident`):** Remember **Equivocation** shifts **vocabulary sense** (`"pen"` = writing vs. cage; `"end"` = goal vs. death), whereas **Amphiboly** relies on **grammatical double-syntax** (`"I saw the robber with binoculars"` — *who held the binoculars?*). And watch **`every` / `all` collective shift**: *"Buses pollute less than private cars... wait: buses consume more petrol than cars” (confusing *single collective bus* vs. *all buses individually* = **Composition/Division**, NOT mere word equivocation!).
 - **Recall Anchor:** **Ambiguity 5:** **Equivocation** (`word meaning shifts`) | **Amphiboly** (`grammar syntax ambiguity`) | **Accent** (`vocal stress/selective quote`) | **Composition** (`Parts → Whole`) | **Division** (`Whole → Parts`).
 
 #### Argument Reconstructions (Unit 1)
@@ -130,11 +130,11 @@ Unpacks quantitative inductive reasoning from **Copi & Cohen (*Introduction to L
 *Primary Source:* Irving M. Copi & Carl Cohen, Introduction to Logic (Ch. 14: Probability)
 
 - **Layer 1 — What Is It?** In **Chapter 14 of *Introduction to Logic***, **Copi & Cohen** answer *"What do numbers like `0.5` or `1/6` actually mean?"* across **three rival yet complementary interpretations**: **(1) A Priori (`Classical`) Theory** (*favorable equally-likely outcomes ÷ total possible outcomes*, no physical throwing needed — ideal for fair coins/dice!); **(2) Relative Frequency (`Empirical`) Theory** (*long-run observed proportion of actual hits across trials*, ideal for actuarial life-insurance & crooked loaded dice!); and **(3) Subjectivist (`Epistemic/Personal`) Theory** (*rational degree of personal belief calibrated to betting odds*, ideal for unique one-time events like `"Team X wins tomorrow’s final"`!).
-- **Layer 2 — Why It Matters & Intuitive Analogy:** Ask three real-world specialists *"What’s the probability of X?"*: A casino dice designer (`A Priori`) counts **6 equal symmetric wooden faces** and computes `$P(6) = \frac{1}{6}$` straight on the drawing board before rolling once. A health actuary pricing 50-year-old smoker insurance (`Relative Frequency`) throws symmetry out the window—you can’t count "2 symmetric outcomes (`live` vs. `die`) = 50%!" Instead, actuaries inspect **observed hospital data on 100,000 real 50-year-olds (`0.94` survival frequency)**. Meanwhile a cricket analyst assessing tomorrow’s unique rain-hit match (`no infinite identical re-runs possible!`) expresses calibrated **Subjective credence (`65%`)** constrained consistently by **Dutch Book coherence rules**!
+- **Layer 2 — Why It Matters & Intuitive Analogy:** Ask three real-world specialists *"What’s the probability of X?"*: A casino dice designer (`A Priori`) counts **6 equal symmetric wooden faces** and computes `P(6) = 1/6` straight on the drawing board before rolling once. A health actuary pricing 50-year-old smoker insurance (`Relative Frequency`) throws symmetry out the window—you can’t count "2 symmetric outcomes (`live` vs. `die`) = 50%!" Instead, actuaries inspect **observed hospital data on 100,000 real 50-year-olds (`0.94` survival frequency)**. Meanwhile a cricket analyst assessing tomorrow’s unique rain-hit match (`no infinite identical re-runs possible!`) expresses calibrated **Subjective credence (`65%`)** constrained consistently by **Dutch Book coherence rules**!
 - **Layer 3 — Deep Operational Mechanism:** Compare the **exact scope, formula, and flaw** of each theory (`Copi Ch. 14`):
-**(1) Classical *A Priori* Theory (`Laplace`):** $P(E) = \frac{\text{favorable equipossible outcomes}}{\text{total equipossible outcomes}}$. *Weakness:* **Principle of Indifference circularity** (`requires outcomes be "equally likely"—yet isn’t "equally likely" already probability?!`, plus fails completely on weighted crooked dice and car crashes!).
-**(2) Relative Frequency Theory (`Reichenbach / Venn`):** $P(E) = \lim_{n\to\infty} \frac{f}{n}$ observed across actual trials (`empirical, handles asymmetric deaths/weights easily`). *Weakness:* **Single-Case Problem** (`what does "probability this *unique* bridge collapses tomorrow" mean if bridges aren’t tossed infinitely?`).
-**(3) Subjective / Personalist Theory (`Ramsey / de Finetti`):** Rational numerical degree of partial belief (`willingness to bet fairly at odds $p : (1-p)$ without letting bookies make a guaranteed loss (**Dutch Book**)`) — effortlessly models unique one-off events while updated cleanly by evidence (**Bayes link to SBC 1!**).
+**(1) Classical *A Priori* Theory (`Laplace`):** P(E) = favorable equipossible outcomes/total equipossible outcomes. *Weakness:* **Principle of Indifference circularity** (`requires outcomes be "equally likely"—yet isn’t "equally likely" already probability?!`, plus fails completely on weighted crooked dice and car crashes!).
+**(2) Relative Frequency Theory (`Reichenbach / Venn`):** P(E) = limₙ→∞ f/n observed across actual trials (`empirical, handles asymmetric deaths/weights easily`). *Weakness:* **Single-Case Problem** (`what does "probability this *unique* bridge collapses tomorrow" mean if bridges aren’t tossed infinitely?`).
+**(3) Subjective / Personalist Theory (`Ramsey / de Finetti`):** Rational numerical degree of partial belief (`willingness to bet fairly at odds p : (1-p) without letting bookies make a guaranteed loss (**Dutch Book**)`) — effortlessly models unique one-off events while updated cleanly by evidence (**Bayes link to SBC 1!**).
 - **Layer 4 — Dialectical Objections & Replies:** Philosophers debate whether one interpretation swallows the others cleanly (`Bayesians claim personal coherence subsumes frequency data via priors, while objective frequentists reject personal guesses inside natural physics!`). **Copi & Cohen (Ch. 14)** treat them **pragmatically as complementary contexts**: symmetry games suit *A Priori*, actuarial science uses *Frequency*, and single uncertain decisions use *Subjective credence*—all obeying the exact **same Probability Calculus axioms**!
 - **Layer 5 — Expert Frontier & Exam Trap Shield:** **Classic A Priori Trap (`Principle of Indifference Abuse`):** NEVER apply Classical "1 out of 2 possibilities = 50%" blindly onto real life (`"Either it rains diamonds tomorrow or it doesn’t = 50%"` or `"Either a loaded die lands 6 or doesn’t = 50%"`)! **Classical A Priori requires symmetric *physical equipossibility***, never ignorant symmetry!
 - **Recall Anchor:** **Three Interpretations (`Copi Ch. 14`):** **A Priori** (`symmetric faces`, fails loaded dice) | **Relative Frequency** (`long-run data`, struggles single-case) | **Subjective** (`coherent betting credence`).
@@ -142,45 +142,45 @@ Unpacks quantitative inductive reasoning from **Copi & Cohen (*Introduction to L
 #### The Probability Calculus: Conjunction Rules (Independent vs. Dependent Events) `[Intermediate]`
 *Primary Source:* Irving M. Copi & Carl Cohen, Introduction to Logic (Ch. 14: The Probability Calculus)
 
-- **Layer 1 — What Is It?** How do we compute the chance that **TWO events BOTH occur (`$P(A \land B)$`)**—like tossing **two Heads in a row** OR drawing **two Aces straight off a 52-card deck**? **Copi & Cohen (`Ch. 14`)** establish two exact product rules (`bounded strictly on $[0, 1]$`): **(1) Independent Conjunction (`$P(A \land B) = P(A) \times P(B)$`)** when A’s outcome has zero effect on B’s odds (`coin flips, drawing WITH replacement`), versus **(2) General/Dependent Conjunction (`$P(A \land B) = P(A) \times P(B \mid A)$`)** when A directly alters B’s remaining deck (`drawing WITHOUT replacement`)!
+- **Layer 1 — What Is It?** How do we compute the chance that **TWO events BOTH occur (`P(A ∧ B)`)**—like tossing **two Heads in a row** OR drawing **two Aces straight off a 52-card deck**? **Copi & Cohen (`Ch. 14`)** establish two exact product rules (`bounded strictly on [0, 1]`): **(1) Independent Conjunction (`P(A ∧ B) = P(A) × P(B)`)** when A’s outcome has zero effect on B’s odds (`coin flips, drawing WITH replacement`), versus **(2) General/Dependent Conjunction (`P(A ∧ B) = P(A) × P(B | A)`)** when A directly alters B’s remaining deck (`drawing WITHOUT replacement`)!
 - **Layer 2 — Why It Matters & Intuitive Analogy:** Compare pulling **two red marbles** out of a bag containing **3 Red + 3 Blue** (`6 total`):
-- If you pull a Red marble ($3/6 = \frac{1}{2}$), **drop it right back in (`WITH replacement`)**, shake, and pull again, your second draw still holds the exact fresh odds **$3/6 = \frac{1}{2}$** (`Independent` $\implies$ $\frac{1}{2} \times \frac{1}{2} = \frac{1}{4}$).
-- If you **keep that first Red marble in your pocket (`WITHOUT replacement`)**, the bag shrinks physically to **2 Red + 3 Blue (`5 total`)**! Now $P(\text{2nd Red} \mid \text{1st Red}) = \mathbf{\frac{2}{5}}$! Joint odds drop strictly to $\frac{1}{2} \times \frac{2}{5} = \mathbf{\frac{1}{5}}$!
+- If you pull a Red marble (3/6 = 1/2), **drop it right back in (`WITH replacement`)**, shake, and pull again, your second draw still holds the exact fresh odds **3/6 = 1/2** (`Independent` ⇒ 1/2 × 1/2 = 1/4).
+- If you **keep that first Red marble in your pocket (`WITHOUT replacement`)**, the bag shrinks physically to **2 Red + 3 Blue (`5 total`)**! Now P(2nd Red | 1st Red) = 2/5! Joint odds drop strictly to 1/2 × 2/5 = 1/5!
 Watch out too for **Gambler’s Fallacy (`Monte Carlo Fallacy`)**: after a genuinely *fair* coin lands Heads **5 times straight**, the 6th flip remains strictly **independent (`50% Heads, NOT "due for Tails"!`)**!
 - **Layer 3 — Deep Operational Mechanism:** Lock in **exact Conjunction & Negation computation steps (`Copi Ch. 14`)**:
-**(1) Probability Bounds:** Always $0 \le P(E) \le 1$ (`impossible = 0`, `certain = 1`), and **Negation Rule**: $P(\neg E) = 1 - P(E)$.
-**(2) Independent Product (`$P(A \land B) = P(A) \times P(B)$`):** Coin flips, separate dice rolls, independent replacement draws. (`Two Heads` $= \frac{1}{2} \times \frac{1}{2} = \frac{1}{4}$; `Three 6s` $= (1/6)^3 = 1/216$).
-**(3) Dependent Product (`$P(A \land B) = P(A) \times P(B\mid A)$`):** Two Aces off 52-card deck *without replacement*: $\frac{4}{52} \times \frac{3}{51} = \frac{1}{13} \times \frac{1}{17} = \mathbf{\frac{1}{221}}$!
-**(4) Complement Trick ("At Least One..."):** How do you compute $P(\text{at least one Six in 3 die rolls})$ without tangled unions? Flip straight via negation! $P(\text{at least one } 6) = 1 - P(\text{ZERO } 6\text{s in all 3}) = 1 - (5/6)^3 = 1 - \frac{125}{216} = \mathbf{\frac{91}{216}}$!
+**(1) Probability Bounds:** Always 0 ≤ P(E) ≤ 1 (`impossible = 0`, `certain = 1`), and **Negation Rule**: P(¬ E) = 1 - P(E).
+**(2) Independent Product (`P(A ∧ B) = P(A) × P(B)`):** Coin flips, separate dice rolls, independent replacement draws. (`Two Heads` = 1/2 × 1/2 = 1/4; `Three 6s` = (1/6)³ = 1/216).
+**(3) Dependent Product (`P(A ∧ B) = P(A) × P(B| A)`):** Two Aces off 52-card deck *without replacement*: 4/52 × 3/51 = 1/13 × 1/17 = 1/221!
+**(4) Complement Trick ("At Least One..."):** How do you compute P(at least one Six in 3 die rolls) without tangled unions? Flip straight via negation! P(at least one 6) = 1 - P(ZERO 6s in all 3) = 1 - (5/6)³ = 1 - 125/216 = 91/216!
 - **Layer 4 — Dialectical Objections & Replies:** Notice how **Gambler’s Fallacy** tricks even smart card-players into conflating **independent coins (`memoryless!`)** with **without-replacement decks (`depleting pool!`)**: in finite card-counting (`Blackjack`), remaining tens really DO shift future conditional odds (**Dependent!**); in roulette wheels and fair coins, metal has zero memory (**Independent!**).
-- **Layer 5 — Expert Frontier & Exam Trap Shield:** **Calculus Trap (`Replacement vs. Independent`):** Before multiplying $P(A) \times P(B)$, ALWAYS scan card/urn wording for **"with replacement"** vs. **"without replacement"** (`AND beware the Gambler’s Fallacy claiming coins "owe Tails" after 5 Heads!`).
-- **Recall Anchor:** **Conjunction (`Ch. 14`):** `Independent` (`coins / replacement`) $\rightarrow P(A)\cdot P(B)$; `Dependent` (`without replacement`) $\rightarrow P(A)\cdot P(B\mid A)$; **"At least one"** = **$1 - P(\text{None})$**!
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** **Calculus Trap (`Replacement vs. Independent`):** Before multiplying P(A) × P(B), ALWAYS scan card/urn wording for **"with replacement"** vs. **"without replacement"** (`AND beware the Gambler’s Fallacy claiming coins "owe Tails" after 5 Heads!`).
+- **Recall Anchor:** **Conjunction (`Ch. 14`):** `Independent` (`coins / replacement`) → P(A)· P(B); `Dependent` (`without replacement`) → P(A)· P(B| A); **"At least one"** = **1 - P(None)**!
 
 #### The Probability Calculus: Disjunction Rules (Mutually Exclusive vs. Non-Exclusive) `[Intermediate]`
 *Primary Source:* Irving M. Copi & Carl Cohen, Introduction to Logic (Ch. 14: Alternative Probabilities)
 
-- **Layer 1 — What Is It?** How do we compute the chance that **AT LEAST ONE of two events occurs (`$P(A \lor B)$`)**—like rolling a **1 OR a 2** on a single die, vs. drawing a **King OR a Spade** from a deck? **Copi & Cohen (`Ch. 14`)** enforce a critical two-rule split: **(1) Mutually Exclusive Disjunction (`$P(A \lor B) = P(A) + P(B)$`)** only when A and B **cannot happen simultaneously**; **(2) General Disjunction (`$P(A \lor B) = P(A) + P(B) - P(A \land B)$`)** whenever A and B **can overlap simultaneously (`or across two separate flips!`)**, subtracting the overlap once so you never double-count!
-- **Layer 2 — Why It Matters & Intuitive Analogy:** Try this classic slip right away: *"Probability of drawing a **King** is $4/52$; probability of drawing a **Spade** is $13/52$; so probability of drawing a King OR a Spade is $4/52 + 13/52 = 17/52$!"* **WRONG!** Check the **King of Spades**: it got counted **twice** (`once among the 4 Kings, and again among the 13 Spades`)! Subtracting the single joint overlap **$P(\text{King} \land \text{Spade}) = 1/52$** fixes it cleanly: $\frac{4}{52} + \frac{13}{52} - \frac{1}{52} = \mathbf{\frac{16}{52} = \frac{4}{13}}$! Even more wildly, suppose someone adds two coin flips: *"$P(\text{Head on Toss 1} \lor \text{Head on Toss 2}) = 0.5 + 0.5 = 100\%$ certain!"* Ridiculous (`since Tails–Tails happens 25% of the time`)—remember **General Inclusion–Exclusion** (`$0.5 + 0.5 - 0.25 = \mathbf{0.75}$`)!
+- **Layer 1 — What Is It?** How do we compute the chance that **AT LEAST ONE of two events occurs (`P(A ∨ B)`)**—like rolling a **1 OR a 2** on a single die, vs. drawing a **King OR a Spade** from a deck? **Copi & Cohen (`Ch. 14`)** enforce a critical two-rule split: **(1) Mutually Exclusive Disjunction (`P(A ∨ B) = P(A) + P(B)`)** only when A and B **cannot happen simultaneously**; **(2) General Disjunction (`P(A ∨ B) = P(A) + P(B) - P(A ∧ B)`)** whenever A and B **can overlap simultaneously (`or across two separate flips!`)**, subtracting the overlap once so you never double-count!
+- **Layer 2 — Why It Matters & Intuitive Analogy:** Try this classic slip right away: *"Probability of drawing a **King** is 4/52; probability of drawing a **Spade** is 13/52; so probability of drawing a King OR a Spade is 4/52 + 13/52 = 17/52!"* **WRONG!** Check the **King of Spades**: it got counted **twice** (`once among the 4 Kings, and again among the 13 Spades`)! Subtracting the single joint overlap **P(King ∧ Spade) = 1/52** fixes it cleanly: 4/52 + 13/52 - 1/52 = 16/52 = 4/13! Even more wildly, suppose someone adds two coin flips: *"P(Head on Toss 1 ∨ Head on Toss 2) = 0.5 + 0.5 = 100% certain!"* Ridiculous (`since Tails–Tails happens 25% of the time`)—remember **General Inclusion–Exclusion** (`0.5 + 0.5 - 0.25 = 0.75`)!
 - **Layer 3 — Deep Operational Mechanism:** Master **both Disjunction routes (`Copi Ch. 14`)**:
-**(1) Mutually Exclusive Test:** Can $A$ and $B$ co-occur on the identical trial? (`Rolling 1 vs. Rolling 6 on one die roll = YES mutually exclusive; Drawing King vs. Spade on one card = NO they overlap at King of Spades; Coin 1 Heads vs. Coin 2 Heads = NO both can be Heads!`).
-**(2) Special Addition Rule (`Exclusive`):** If $P(A \land B) = 0$, simply add **$P(A \lor B) = P(A) + P(B)$**.
-**(3) General Addition Rule (`Non-Exclusive / Overlapping`):** Always subtract joint overlap **$P(A \lor B) = P(A) + P(B) - P(A \land B)$**—OR equivalently use the **Complement–Conjunction Shortcut (`$1 - P(\neg A \land \neg B)$`)** for independent trials (`$1 - (0.5 \times 0.5) = 0.75$`!).
-- **Layer 4 — Dialectical Objections & Replies:** Notice how students often mix up **Independence (`A doesn’t alter B’s odds`)** with **Mutual Exclusivity (`A and B literally cannot co-occur`)**! In fact, **two non-zero probability events that are *Mutually Exclusive* are maximally *DEPENDENT*!** (`If Die Roll = 1 happened, then Die Roll = 6 immediately drops from 1/6 down to ZERO!`). Never confuse `"Independent"` (`$P(A\land B) = P(A)P(B)$`) with `"Mutually Exclusive"` (`$P(A\land B) = 0$`)!
-- **Layer 5 — Expert Frontier & Exam Trap Shield:** **#1 Calculus Confusion (`Independent ≠ Mutually Exclusive`):** Check this every single problem: **Mutually Exclusive** means $P(A \land B) = \mathbf{0}$ (`can add $P(A)+P(B)$ straight!`); **Independent (`e.g. Flip 1 Heads, Flip 2 Heads`)** means $P(A \land B) = \mathbf{P(A)P(B) > 0}$ (`MUST subtract $P(A)P(B)$ or use $1 - P(\neg A)P(\neg B)$!`).
-- **Recall Anchor:** **Disjunction (`Ch. 14`):** `Exclusive` ($P(A\land B)=0$) $\rightarrow P(A)+P(B)$; `Overlapping / Independent` $\rightarrow \mathbf{P(A)+P(B)-P(A\land B)}$ (`never double-count King of Spades or coin pairs!`).
+**(1) Mutually Exclusive Test:** Can A and B co-occur on the identical trial? (`Rolling 1 vs. Rolling 6 on one die roll = YES mutually exclusive; Drawing King vs. Spade on one card = NO they overlap at King of Spades; Coin 1 Heads vs. Coin 2 Heads = NO both can be Heads!`).
+**(2) Special Addition Rule (`Exclusive`):** If P(A ∧ B) = 0, simply add **P(A ∨ B) = P(A) + P(B)**.
+**(3) General Addition Rule (`Non-Exclusive / Overlapping`):** Always subtract joint overlap **P(A ∨ B) = P(A) + P(B) - P(A ∧ B)**—OR equivalently use the **Complement–Conjunction Shortcut (`1 - P(¬ A ∧ ¬ B)`)** for independent trials (`1 - (0.5 × 0.5) = 0.75`!).
+- **Layer 4 — Dialectical Objections & Replies:** Notice how students often mix up **Independence (`A doesn’t alter B’s odds`)** with **Mutual Exclusivity (`A and B literally cannot co-occur`)**! In fact, **two non-zero probability events that are *Mutually Exclusive* are maximally *DEPENDENT*!** (`If Die Roll = 1 happened, then Die Roll = 6 immediately drops from 1/6 down to ZERO!`). Never confuse `"Independent"` (`P(A∧ B) = P(A)P(B)`) with `"Mutually Exclusive"` (`P(A∧ B) = 0`)!
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** **#1 Calculus Confusion (`Independent ≠ Mutually Exclusive`):** Check this every single problem: **Mutually Exclusive** means P(A ∧ B) = 0 (`can add P(A)+P(B) straight!`); **Independent (`e.g. Flip 1 Heads, Flip 2 Heads`)** means P(A ∧ B) = P(A)P(B) > 0 (`MUST subtract P(A)P(B) or use 1 - P(¬ A)P(¬ B)!`).
+- **Recall Anchor:** **Disjunction (`Ch. 14`):** `Exclusive` (P(A∧ B)=0) → P(A)+P(B); `Overlapping / Independent` → P(A)+P(B)-P(A∧ B) (`never double-count King of Spades or coin pairs!`).
 
 #### Expected Value & Rational Risk Decision-Making (Copi & Cohen Ch. 14) `[Expert]`
 *Primary Source:* Irving M. Copi & Carl Cohen, Introduction to Logic (Ch. 14: Expectation Value)
 
-- **Layer 1 — What Is It?** Closing **Chapter 14**, **Copi & Cohen** connect Probability Calculus directly to everyday practical choices—from casino bets and raffle tickets to home warranties and career gambles—via **Expected Value (`EV`)**: the probability-weighted average net payoff across all mutually exclusive outcomes: **$\text{EV} = \sum P(\text{Outcome}_i) \times \text{Payoff}_i$** (`minus cost/stake`), revealing mathematically when a tempting gamble runs strictly in the house’s favor!
-- **Layer 2 — Why It Matters & Intuitive Analogy:** Check a seductive neighborhood raffle: **1,000 tickets sold at ₹100 each** for one dazzling **₹50,000 smartphone prize**. Every neighbor whispers `"Hey, ₹100 for a shot at ₹50,000 feels totally worth it!"` Do **Expected Value** math (`Copi Ch. 14`): your win probability is **$\frac{1}{1000}$** (`net gain ₹49,900`, or gross prize value $0.001 \times ₹50,000 = ₹50$!), while $\frac{999}{1000}$ chance loses ₹100 (`net EV` $= \frac{1}{1000}(49900) + \frac{999}{1000}(-100) = ₹49.90 - ₹99.90 = \mathbf{-₹50}$!). On average across repeated raffles, **every ₹100 ticket instantly evaporates ₹50!**
+- **Layer 1 — What Is It?** Closing **Chapter 14**, **Copi & Cohen** connect Probability Calculus directly to everyday practical choices—from casino bets and raffle tickets to home warranties and career gambles—via **Expected Value (`EV`)**: the probability-weighted average net payoff across all mutually exclusive outcomes: **EV = Σ P(Outcomeᵢ) × Payoffᵢ** (`minus cost/stake`), revealing mathematically when a tempting gamble runs strictly in the house’s favor!
+- **Layer 2 — Why It Matters & Intuitive Analogy:** Check a seductive neighborhood raffle: **1,000 tickets sold at ₹100 each** for one dazzling **₹50,000 smartphone prize**. Every neighbor whispers `"Hey, ₹100 for a shot at ₹50,000 feels totally worth it!"` Do **Expected Value** math (`Copi Ch. 14`): your win probability is **1/1000** (`net gain ₹49,900`, or gross prize value 0.001 × ₹50,000 = ₹50!), while 999/1000 chance loses ₹100 (`net EV` = 1/1000(49900) + 999/1000(-100) = ₹49.90 - ₹99.90 = -₹50!). On average across repeated raffles, **every ₹100 ticket instantly evaporates ₹50!**
 - **Layer 3 — Deep Operational Mechanism:** Master **Expected Value (`EV`) calculations and nuances (`Copi Ch. 14`)**:
-**(1) Exact Formula (`Net vs. Gross Check`):** Always distinguish **Gross Expected Return (`$\sum P_i \times \text{Gross Prize}_i$`) − Ticket Cost** OR use **Net Profit/Loss directly (`$\text{Prize} - \text{Cost}$` vs. `$-\text{Cost}$`)**—either yields the exact identical **Net Expected Value**!
+**(1) Exact Formula (`Net vs. Gross Check`):** Always distinguish **Gross Expected Return (`Σ Pᵢ × Gross Prizeᵢ`) − Ticket Cost** OR use **Net Profit/Loss directly (`Prize - Cost` vs. `-Cost`)**—either yields the exact identical **Net Expected Value**!
 **(2) Positive vs. Zero (`Fair`) vs. Negative (`House Edge`) Games:** All commercial state lotteries and casinos enforce **Negative Net `EV`** (`paying out less than total ticket pools collected`).
 **(3) Why Smart Humans Still Buy Fire Insurance (`Negative EV Paradox!`):** Insurance policies ALSO carry slight negative mathematical `EV` (`premiums cover house damages PLUS company salaries and profit!`). Why isn’t buying house-fire insurance irrational like habitual lottery gambling?! **Marginal Utility of Wealth (`Bernoulli` / `Copi Ch. 14`)**: losing a trivial ₹3,000 yearly premium changes lifestyle negligibly, whereas losing an uninsured ₹80 lakh family home causes total **catastrophic financial ruin** (`non-linear utility beats bare rupee average!`)!
 - **Layer 4 — Dialectical Objections & Replies:** Notice **two sophisticated caveats** uniting **Copi Ch. 14** cleanly back with **L. A. Paul (`SBC 1`)**: **(i)** **Pure Monetary `EV`** breaks when catastrophic asymmetric stakes (`home fire, surgical death`) or **infinite/transformative stakes (`Pascal’s Wager`)** arise; **(ii)** In **repeated small-stakes market pricing (`stock insurance, extended phone warranties on affordable items`)**, conversely, sticking faithfully to positive/negative mathematical **`EV`** saves households huge cumulative money (`skip overpriced warranties on cheap headphones you can easily afford replacing out-of-pocket!`)!
 - **Layer 5 — Expert Frontier & Exam Trap Shield:** **Calculation Trap (`Net vs. Gross Payoff`):** Check carefully when solving EV exam questions whether options quote **Gross Prize** (`subtract cost once!`) or **Net Profit** (`already has cost subtracted — don’t subtract ticket price twice!`), and memorize **why Insurance (`avoiding catastrophic ruin`) differs rationally from Gambling (`small negative-EV thrill`)**!
-- **Recall Anchor:** **Expected Value (`Ch. 14`):** $\text{EV} = \sum P_i V_i$ (`Net = Gross Return − Cost`); commercial lotteries carry **Negative EV**; **Insurance** beats raw EV logic solely by shielding against **catastrophic wealth ruin** (`diminishing marginal utility`).
+- **Recall Anchor:** **Expected Value (`Ch. 14`):** EV = Σ Pᵢ Vᵢ (`Net = Gross Return − Cost`); commercial lotteries carry **Negative EV**; **Insurance** beats raw EV logic solely by shielding against **catastrophic wealth ruin** (`diminishing marginal utility`).
 
 #### Argument Reconstructions (Unit 2)
 
@@ -194,7 +194,7 @@ Watch out too for **Gambler’s Fallacy (`Monte Carlo Fallacy`)**: after a genui
 - **Counter-Reply:** Copi & Cohen show pedagogical clarity still benefits from checking *physical symmetry* (`A Priori`) and *empirical frequencies* (`actuarial evidence`) directly rather than treating arbitrary personal whims as equal to observed hospital rates.
 
 ##### The Rationality of Hedging Catastrophic Risk (`Insurance`) Despite Negative Expected Value (*Inductive Decision Theory (Copi & Cohen Ch. 14)*, Introduction to Logic, Chapter 14 ("Expectation Value"))
-1. P1 (Mathematical House Edge): Both commercial lotteries and commercial fire-insurance policies carry strictly negative monetary **Expected Value** ($	ext{EV} < 0$) because administrative overhead and profit exceed expected aggregate payouts.
+1. P1 (Mathematical House Edge): Both commercial lotteries and commercial fire-insurance policies carry strictly negative monetary **Expected Value** (EV < 0) because administrative overhead and profit exceed expected aggregate payouts.
 2. P2 (Diminishing Marginal Utility of Money): An extra ₹2,000 adds tiny subjective comfort to an ordinary budget, whereas losing ₹80 lakh in an uninsured house fire destroys lifelong security (**catastrophic ruin asymmetry**).
 3. P3 (Small Affordable Risks Contrast): Buying negative-EV extended warranties on cheap ₹1,500 gadgets (`which cause zero catastrophic ruin if broken`) forfeits guaranteed expected wealth over time.
 - **Bridge Inference:** Everyday financial rationality maximizes expected **real human utility (`avoiding ruin`)**, departing from bare linear rupee `EV` *only* where catastrophic un-absorbable losses threaten.
@@ -206,10 +206,10 @@ Watch out too for **Gambler’s Fallacy (`Monte Carlo Fallacy`)**: after a genui
 
 | Term | Tradition | Literal Sense | Technical Meaning | Source |
 |---|---|---|---|---|
-| **A Priori vs. Relative Frequency Probability** | Inductive Logic & Probability (Copi & Cohen Ch. 14) | Pre-trial symmetric outcome ratios vs. empirical long-run proportions. | A Priori assigns $k/n$ via equipossible symmetry (`fair coins/dice`); Relative Frequency observes actual empirical hit ratio $\lim (f/n)$ over trials (`loaded dice, mortality tables, weather`). | Copi & Cohen, Introduction to Logic (Ch. 14) |
+| **A Priori vs. Relative Frequency Probability** | Inductive Logic & Probability (Copi & Cohen Ch. 14) | Pre-trial symmetric outcome ratios vs. empirical long-run proportions. | A Priori assigns k/n via equipossible symmetry (`fair coins/dice`); Relative Frequency observes actual empirical hit ratio lim (f/n) over trials (`loaded dice, mortality tables, weather`). | Copi & Cohen, Introduction to Logic (Ch. 14) |
 | **Gambler’s Fallacy (`Monte Carlo Error`)** | Probability Reasoning (Copi Ch. 14) | False belief memoryless independent trials "balance out" shortly. | Assuming that after 6 consecutive Heads on a fair coin, Tails becomes "overdue" (`>50%`), confusing independent trials with without-replacement pool depletion. | Copi & Cohen, Introduction to Logic (Ch. 14) |
-| **Mutually Exclusive vs. Independent Events** | Probability Calculus (Copi Ch. 14) | Cannot co-occur simultaneously vs. occurrence does not shift odds. | Mutually Exclusive means $P(A \land B) = 0$ (`using pure addition $P(A)+P(B)$`); Independent means $P(A \land B) = P(A)P(B)$ (`actually maximal dependence marks exclusive events when probabilities > 0!`). | Copi & Cohen, Introduction to Logic (Ch. 14) |
-| **Expected Value ($\text{EV}$)** | Inductive Decision Calculus (Copi Ch. 14) | Probability-weighted average monetary return per trial. | Computed via $\sum P(\text{Outcome}_i) \times \text{Payoff}_i$ (`minus cost`); isolates negative house edges (`lotteries/trivial warranties`) vs. rare utility defense against catastrophic insurance losses. | Copi & Cohen, Introduction to Logic (Ch. 14) |
+| **Mutually Exclusive vs. Independent Events** | Probability Calculus (Copi Ch. 14) | Cannot co-occur simultaneously vs. occurrence does not shift odds. | Mutually Exclusive means P(A ∧ B) = 0 (`using pure addition P(A)+P(B)`); Independent means P(A ∧ B) = P(A)P(B) (`actually maximal dependence marks exclusive events when probabilities > 0!`). | Copi & Cohen, Introduction to Logic (Ch. 14) |
+| **Expected Value (EV)** | Inductive Decision Calculus (Copi Ch. 14) | Probability-weighted average monetary return per trial. | Computed via Σ P(Outcomeᵢ) × Payoffᵢ (`minus cost`); isolates negative house edges (`lotteries/trivial warranties`) vs. rare utility defense against catastrophic insurance losses. | Copi & Cohen, Introduction to Logic (Ch. 14) |
 
 ---
 
@@ -225,7 +225,7 @@ On a chilly evening in a crowded classroom, a professor looks directly at a stud
 - **(C)** Because questions never exist inside everyday human language.
 - **(D)** Because only Imperative verbs (`"Shut!"`) can ever serve a Directive function in English.
 
-**Correct Answer:** **(A)** — Classic **Copi Ch. 2** rule: **Grammatical Form (`Declarative, Interrogative, Imperative, Exclamatory`) $\neq$ Functional Intent (`Informative, Expressive, Directive`)**! Polite questions (`"Could you pass the salt?"`) and crisp declaratives (`"You will leave now"`) perform **Directive** functions cleanly underneath non-imperative grammar.
+**Correct Answer:** **(A)** — Classic **Copi Ch. 2** rule: **Grammatical Form (`Declarative, Interrogative, Imperative, Exclamatory`) ≠ Functional Intent (`Informative, Expressive, Directive`)**! Polite questions (`"Could you pass the salt?"`) and crisp declaratives (`"You will leave now"`) perform **Directive** functions cleanly underneath non-imperative grammar.
 **Key Takeaway:** **Copi Ch. 2 Golden Rule:** Judge sentences by **what real pragmatic work they do** (`Inform, Express, Direct`), NEVER purely by question marks or periods!
 
 - *Distractor (B) — Surface-Punctuation Trap:* Assumes `?` automatically means information-seeking. **Refutation:** Literal meteorological quizzes don’t sit behind freezing classroom hints!
@@ -243,7 +243,7 @@ Suppose Ananya and Kabir **both agree completely** that high-speed bullet trains
 - **(D)** Total Agreement in both Belief and Attitude.
 
 **Correct Answer:** **(B)** — Diagnosing the **four Belief–Attitude combinations (`Copi Ch. 2`)** cleanly clarifies why factual graphs stall attitude clashes: Ananya and Kabir share the exact factual **Belief** (`-65% carbon`), yet diverge in **Attitude** (`carbon cuts vs. village land priority`), demanding value dialogue rather than repeating identical numbers!
-**Key Takeaway:** **Same Facts, Opposite Verdict:** `Agreement in Belief + Disagreement in Attitude` $\rightarrow$ Shift from raw spreadsheets to **value dialogue / persuasion**!
+**Key Takeaway:** **Same Facts, Opposite Verdict:** `Agreement in Belief + Disagreement in Attitude` → Shift from raw spreadsheets to **value dialogue / persuasion**!
 
 - *Distractor (A) — Exact Axis Swap:* Flipped Belief and Attitude backwards. **Refutation:** Here they *share* the factual emission statistic (**Agreement in Belief**), colliding strictly on preference (**Disagreement in Attitude**)!
 - *Distractor (C) — Merely Verbal Confusion:* Guesses ambiguity. **Refutation:** Neither misunderstands English definitions; their real policy values conflict.
@@ -296,7 +296,7 @@ Identify this widespread macroeconomic fallacy: *"Because **each individual citi
 - **(D)** Fallacy of Ignorance (*Ad Ignorantiam*).
 
 **Correct Answer:** **(A)** — Classic **Composition (`Distributive → Collective`)** in **Copi Ch. 3** (`also famous via "buses pollute less than cars individually, vs. all cars collectively"`!): what holds true of *one isolated citizen* (`distributively`) reverses dramatically when millions are **summed together collectively**!
-**Key Takeaway:** **Direction Rule:** **Individual/Part $\rightarrow$ Collective/Whole** = `Composition`; **Collective/Whole $\rightarrow$ Individual/Part** = `Division`!
+**Key Takeaway:** **Direction Rule:** **Individual/Part → Collective/Whole** = `Composition`; **Collective/Whole → Individual/Part** = `Division`!
 
 - *Distractor (B) — Direction Reversal:* Parts and wholes appear cleanly—just flipped direction! **Refutation:** Here the speaker inferred **FROM each citizen (`part`) TO all citizens combined (`whole`)**—strictly **Composition** (`Whole → Part` is Division)!
 - *Distractor (C) — Relevance Confusion:* Wrong family. **Refutation:** No threat or coercion is invoked.
@@ -350,7 +350,7 @@ Which claims are accurate?
 - **(C)** (I), (II), and (III)
 - **(D)** (I) and (III) only
 
-**Correct Answer:** **(D)** — (I) and (III) accurately express **Copi Ch. 2** (`neutralizing emotive coloring`) and **Ch. 3** (`Fallacy of Accent` including distorted out-of-context selective quotation!). Statement (II) stumbles on Copi’s classic boundary: **"Every brick is red $\rightarrow$ wall is red"** (`homogenous physical inheritance`) is completely **valid**, whereas **weight, low cost, or artistic excellence** fail Composition!
+**Correct Answer:** **(D)** — (I) and (III) accurately express **Copi Ch. 2** (`neutralizing emotive coloring`) and **Ch. 3** (`Fallacy of Accent` including distorted out-of-context selective quotation!). Statement (II) stumbles on Copi’s classic boundary: **"Every brick is red → wall is red"** (`homogenous physical inheritance`) is completely **valid**, whereas **weight, low cost, or artistic excellence** fail Composition!
 **Key Takeaway:** **Homogeneous Inheritance Check:** `All atoms gold → Ring gold` (`VALID`) vs. `All parts cheap/light → Machine cheap/light` (**COMPOSITION ERROR**); **Accent** covers cropped selective quotes too!
 
 - *Distractor (A) — Missed Selective-Quote Accent:* Thought Accent solely meant spoken pitch. **Refutation:** Copi Ch. 3 explicitly expands **Accent** to cover deceptive **out-of-context advertising/quote-cropping**!
@@ -363,32 +363,32 @@ Which claims are accurate?
 Why does **Relative Frequency Theory** serve life-insurance actuaries better than the **Classical *A Priori* Theory**, whereas **Subjective Theory** bridges unique one-time historical bets (`Copi Ch. 14`)?
 
 - **(A)** Because Classical *A Priori* theory forbids counting anything above 6.
-- **(B)** Because human mortality (`or weighted crooked dice`) lacks equal *a priori* symmetry (`demanding **Relative Frequency** tallies over large real samples`), whereas unique non-repeatable forecasts (`"Will Team A win Tuesday’s rain-shortened match?"`) lack infinite trial repetitions (`requiring **Subjective** coherent odds`).
+- **(B)** Because human mortality (or weighted crooked dice) lacks equal *a priori* symmetry (demanding **Relative Frequency** tallies over large real samples), whereas unique non-repeatable forecasts (“Will Team A win Tuesday’s rain-shortened match?”) lack infinite trial repetitions (requiring **Subjective** coherent odds).
 - **(C)** Because Relative Frequency proves single unique events happen infinitely many times in reality.
-- **(D)** Because Subjective probability lets gamblers invent random math where $P(E) = 4.5 > 1$.
+- **(D)** Because Subjective probability lets gamblers invent random math where P(E) = 4.5 > 1.
 
-**Correct Answer:** **(B)** — Cleanest summary of **Copi Ch. 14**: *A Priori* fails asymmetric real hazards (`loaded dice, age health`); *Relative Frequency* shines on actuarial statistics yet struggles with unique **single-case events**; *Subjective* measures coherent personal betting degrees constrained strictly to $[0,1]$ (`avoiding Dutch Book self-contradiction`).
+**Correct Answer:** **(B)** — Cleanest summary of **Copi Ch. 14**: *A Priori* fails asymmetric real hazards (`loaded dice, age health`); *Relative Frequency* shines on actuarial statistics yet struggles with unique **single-case events**; *Subjective* measures coherent personal betting degrees constrained strictly to [0,1] (`avoiding Dutch Book self-contradiction`).
 **Key Takeaway:** **Three Contexts (`Copi Ch. 14`):** `Symmetric games` = A Priori | `Actuarial/Loaded data` = Relative Frequency | `Unique one-time choices` = Subjective credence.
 
 - *Distractor (A) — Absurd Arithmetic Claim:* Silly invention. **Refutation:** A Priori easily counts 52 cards or 1,000 raffle tickets cleanly whenever outcomes remain symmetric!
 - *Distractor (C) — Single-Case Confusion:* Hides Relative Frequency’s exact limitation. **Refutation:** Unique one-off historical bets (`Tuesday’s match`) are **literally Frequency’s hardest puzzle**!
-- *Distractor (D) — Subjective Violation:* Thinks "subjective" means lawless. **Refutation:** Subjective credence MUST obey all calculus axioms (`$0 \le P \le 1$`, `negation`, `addition`) or lose guaranteed Dutch Book bets!
+- *Distractor (D) — Subjective Violation:* Thinks "subjective" means lawless. **Refutation:** Subjective credence MUST obey all calculus axioms (`0 ≤ P ≤ 1`, `negation`, `addition`) or lose guaranteed Dutch Book bets!
 
 ### Q10. [Unit 2 · Intermediate · Formal-Logic] Dependent Conjunction (`Without Replacement`, Copi Ch. 14)
 *Source: Copi & Cohen, Introduction to Logic (Ch. 14)*
 
 A clean urn holds **4 White marbles and 6 Black marbles (`10 total`)**. If two marbles are drawn sequentially **WITHOUT replacement**, what is the exact probability that **BOTH drawn marbles are White**?
 
-- **(A)** $\frac{4}{10} \times \frac{4}{10} = \frac{16}{100}$ (`treating draws as independent`).
-- **(B)** $\frac{4}{10} + \frac{3}{9} = \frac{66}{90}$ (`adding instead of multiplying`).
-- **(C)** $\frac{4}{10} \times \frac{3}{9} = \frac{12}{90} = \mathbf{\frac{2}{15}}$ (`applying the Dependent Conjunction Rule $P(A) \times P(B \mid A)$`).
-- **(D)** $1 - \frac{6}{10} = \frac{4}{10}$.
+- **(A)** 4/10 × 4/10 = 16/100 (`treating draws as independent`).
+- **(B)** 4/10 + 3/9 = 66/90 (`adding instead of multiplying`).
+- **(C)** 4/10 × 3/9 = 12/90 = 2/15 (`applying the Dependent Conjunction Rule P(A) × P(B | A)`).
+- **(D)** 1 - 6/10 = 4/10.
 
-**Correct Answer:** **(C)** — Check every step cleanly (`Copi Ch. 14`): Draw 1 White probability = **$4/10$**. Because Draw 1 is **NOT replaced**, Draw 2 faces only **3 remaining Whites out of 9 remaining marbles**: $P(W_2 \mid W_1) = \mathbf{\frac{3}{9}}$. Dependent Conjunction multiplies $\frac{4}{10} \times \frac{3}{9} = \frac{12}{90} = \mathbf{\frac{2}{15}}$ (`~13.3%`, NOT `16%`!).
+**Correct Answer:** **(C)** — Check every step cleanly (`Copi Ch. 14`): Draw 1 White probability = **4/10**. Because Draw 1 is **NOT replaced**, Draw 2 faces only **3 remaining Whites out of 9 remaining marbles**: P(W₂ | W₁) = 3/9. Dependent Conjunction multiplies 4/10 × 3/9 = 12/90 = 2/15 (`~13.3%`, NOT `16%`!).
 **Key Takeaway:** **Without Replacement Check:** Shrink BOTH numerator (`if same target color`) AND denominator (`10 → 9`) on the second fraction before multiplying!
 
 - *Distractor (A) — Missed "Without Replacement":* Calculated *with replacement* (`16/100`)! **Refutation:** Always adjust conditional pool (`4/10 → 3/9`) unless returned cleanly!
-- *Distractor (B) — Addition-for-AND Slip:* Added instead of multiplying joint conjunction! **Refutation:** **"Both White"** ($\text{AND}$) demands multiplication (`giving smaller joint odds`), never addition!
+- *Distractor (B) — Addition-for-AND Slip:* Added instead of multiplying joint conjunction! **Refutation:** **"Both White"** (AND) demands multiplication (`giving smaller joint odds`), never addition!
 - *Distractor (D) — Single-Draw Confuse:* Calculated purely Draw 1. **Refutation:** Ignored second draw completely.
 
 ### Q11. [Unit 2 · Intermediate · Formal-Logic] General Disjunction Rule (`Overlapping Events`, Copi Ch. 14)
@@ -396,34 +396,34 @@ A clean urn holds **4 White marbles and 6 Black marbles (`10 total`)**. If two m
 
 Suppose from a standard **52-card deck** (`4 Queens, 13 Hearts`), you draw a single card cleanly. What is the probability of drawing a **Queen OR a Heart**?
 
-- **(A)** $\frac{4}{52} + \frac{13}{52} = \frac{17}{52}$ (`forgetting overlap`).
-- **(B)** $\frac{4}{52} \times \frac{13}{52} = \frac{1}{52}$ (`probability of Queen of Hearts only`).
-- **(C)** $\frac{17}{52} + \frac{1}{52} = \frac{18}{52}$.
-- **(D)** $\frac{4}{52} + \frac{13}{52} - \frac{1}{52} = \frac{16}{52} = \mathbf{\frac{4}{13}}$ (`subtracting Queen of Hearts once via General Disjunction`).
+- **(A)** 4/52 + 13/52 = 17/52 (`forgetting overlap`).
+- **(B)** 4/52 × 13/52 = 1/52 (`probability of Queen of Hearts only`).
+- **(C)** 17/52 + 1/52 = 18/52.
+- **(D)** 4/52 + 13/52 - 1/52 = 16/52 = 4/13 (`subtracting Queen of Hearts once via General Disjunction`).
 
-**Correct Answer:** **(D)** — Classic **General Disjunction Rule (`Copi Ch. 14`)**: Are `"Queen"` and `"Heart"` mutually exclusive? **NO!** Because the **Queen of Hearts (`1/52`)** belongs to *both*, simply adding $4/52 + 13/52$ double-counts that single card! Subtracting the intersection once gives $\frac{4}{52} + \frac{13}{52} - \frac{1}{52} = \frac{16}{52} = \mathbf{\frac{4}{13}}$.
-**Key Takeaway:** **No Double-Counting:** `$P(A \lor B) = P(A) + P(B) - P(A \land B)$` whenever two sets can share an overlapping card or outcome!
+**Correct Answer:** **(D)** — Classic **General Disjunction Rule (`Copi Ch. 14`)**: Are `"Queen"` and `"Heart"` mutually exclusive? **NO!** Because the **Queen of Hearts (`1/52`)** belongs to *both*, simply adding 4/52 + 13/52 double-counts that single card! Subtracting the intersection once gives 4/52 + 13/52 - 1/52 = 16/52 = 4/13.
+**Key Takeaway:** **No Double-Counting:** `P(A ∨ B) = P(A) + P(B) - P(A ∧ B)` whenever two sets can share an overlapping card or outcome!
 
 - *Distractor (A) — Double-Count Error:* Most frequent disjunction error! **Refutation:** Counted the **Queen of Hearts** twice (`leaving 17 cards instead of actual 16`).
-- *Distractor (B) — AND vs. OR Swap:* Multiplied instead of applying disjunction. **Refutation:** $1/52$ computes **"Queen AND Heart"** (`solely Queen of Hearts`), NOT **"OR"**!
-- *Distractor (C) — Sign-Flip Error:* *Added* overlap instead of subtracting! **Refutation:** Adding `$1/52$` triple-counts the Queen of Hearts!
+- *Distractor (B) — AND vs. OR Swap:* Multiplied instead of applying disjunction. **Refutation:** 1/52 computes **"Queen AND Heart"** (`solely Queen of Hearts`), NOT **"OR"**!
+- *Distractor (C) — Sign-Flip Error:* *Added* overlap instead of subtracting! **Refutation:** Adding `1/52` triple-counts the Queen of Hearts!
 
 ### Q12. [Unit 2 · Intermediate · Formal-Logic] Negation & "At Least One" Shortcut (`Copi Ch. 14`)
 *Source: Copi & Cohen, Introduction to Logic (Ch. 14)*
 
 If you roll a fair six-sided die **twice independently**, what is the exact probability of getting **AT LEAST ONE `6`**?
 
-- **(A)** $1 - \left(\frac{5}{6} \times \frac{5}{6}\right) = 1 - \frac{25}{36} = \mathbf{\frac{11}{36}}$ (`also equal to $\frac{1}{6} + \frac{1}{6} - \frac{1}{36}$`).
-- **(B)** $\frac{1}{6} + \frac{1}{6} = \frac{12}{36} = \frac{1}{3}$ (`ignoring double-six overlap`).
-- **(C)** $\frac{1}{6} \times \frac{1}{6} = \frac{1}{36}$ (`both sixes`).
-- **(D)** $\frac{25}{36}$.
+- **(A)** 1 - (5/6 × 5/6) = 1 - 25/36 = 11/36 (`also equal to 1/6 + 1/6 - 1/36`).
+- **(B)** 1/6 + 1/6 = 12/36 = 1/3 (`ignoring double-six overlap`).
+- **(C)** 1/6 × 1/6 = 1/36 (`both sixes`).
+- **(D)** 25/36.
 
-**Correct Answer:** **(A)** — Check BOTH matching ways cleanly (`Copi Ch. 14`)! *(1) Complement Rule:* **"At least one 6"** = NOT **"Zero 6s both times"** $\implies 1 - (\frac{5}{6} \times \frac{5}{6}) = 1 - \frac{25}{36} = \mathbf{\frac{11}{36}}$! *(2) General Disjunction check:* $\frac{1}{6} + \frac{1}{6} - (\frac{1}{6} \times \frac{1}{6}) = \frac{12}{36} - \frac{1}{36} = \mathbf{\frac{11}{36}}$! Notice $\frac{1}{3}$ (`12/36`) double-counts rolling snake-eyes `(6, 6)`!
-**Key Takeaway:** **At-Least-One Shortcut:** Compute `$1 - P(\text{Zero hits every round})$`—never forget `(6,6)` overlap makes two rolls **`11/36`**, NOT `12/36`!
+**Correct Answer:** **(A)** — Check BOTH matching ways cleanly (`Copi Ch. 14`)! *(1) Complement Rule:* **"At least one 6"** = NOT **"Zero 6s both times"** ⇒ 1 - (5/6 × 5/6) = 1 - 25/36 = 11/36! *(2) General Disjunction check:* 1/6 + 1/6 - (1/6 × 1/6) = 12/36 - 1/36 = 11/36! Notice 1/3 (`12/36`) double-counts rolling snake-eyes `(6, 6)`!
+**Key Takeaway:** **At-Least-One Shortcut:** Compute `1 - P(Zero hits every round)`—never forget `(6,6)` overlap makes two rolls **`11/36`**, NOT `12/36`!
 
-- *Distractor (B) — Missed (6,6) Overlap:* Adds `1/6 + 1/6 = 1/3` carelessly! **Refutation:** Would predict *100% guarantee* of a 6 in 6 rolls (`$6 \times 1/6 = 1$` — clearly false since $(5/6)^6 \approx 33.5\%$ misses every roll!).
-- *Distractor (C) — Both-Sixes Conjunction:* Computed $P(\text{BOTH } 6)$ instead of $P(\text{AT LEAST ONE } 6)$. **Refutation:** `1/36` requires *both* dice showing 6.
-- *Distractor (D) — Complement Forgetfulness:* Computed $P(\text{ZERO } 6\text{s})$ and stopped before subtracting from 1! **Refutation:** `25/36` is probability of getting **no 6 at all**.
+- *Distractor (B) — Missed (6,6) Overlap:* Adds `1/6 + 1/6 = 1/3` carelessly! **Refutation:** Would predict *100% guarantee* of a 6 in 6 rolls (`6 × 1/6 = 1` — clearly false since (5/6)⁶ ≈ 33.5% misses every roll!).
+- *Distractor (C) — Both-Sixes Conjunction:* Computed P(BOTH 6) instead of P(AT LEAST ONE 6). **Refutation:** `1/36` requires *both* dice showing 6.
+- *Distractor (D) — Complement Forgetfulness:* Computed P(ZERO 6s) and stopped before subtracting from 1! **Refutation:** `25/36` is probability of getting **no 6 at all**.
 
 ### Q13. [Unit 2 · Basic · Conceptual] Gambler’s Fallacy on Independent Coins (`Copi Ch. 14`)
 *Source: Copi & Cohen, Introduction to Logic (Ch. 14)*
@@ -432,11 +432,11 @@ After a verified **fair coin** lands **Heads 7 times straight**, a bettor rushes
 
 - **(A)** Because coins secretly wear out on the Heads face after 5 flips.
 - **(B)** Because Flip #8 genuinely becomes **99% Tails** automatically to balance history.
-- **(C)** Because each toss of a fair coin is strictly **independent** (`metal coins possess zero memory of past outcomes`): **Flip #8 stays exact $P(\text{Tails}) = 0.5$** (`large-number equilibrium dilutes early streaks over millions of flips rather than magically tilting the next coin!`).
+- **(C)** Because each toss of a fair coin is strictly **independent** (`metal coins possess zero memory of past outcomes`): **Flip #8 stays exact P(Tails) = 0.5** (`large-number equilibrium dilutes early streaks over millions of flips rather than magically tilting the next coin!`).
 - **(D)** Because Tails becomes **0%** likely once 7 Heads occur.
 
-**Correct Answer:** **(C)** — Beautiful **Ch. 14 clarification**: the *Law of Large Numbers* says **relative proportion** (`Heads ÷ Total`) approaches 0.5 as $N \to \infty$ via *dilution* (`adding millions of 50/50 tosses swamps an initial +7 gap`!), **NEVER** by forcing Flip #8 above 0.50! Independence means $P(T_8 \mid H_1...H_7) = P(T_8) = 0.5$.
-**Key Takeaway:** **Coins Have Zero Memory:** Law of Large Numbers works by **long-run dilution**, NEVER magical cosmic balancing on Flip #8 ($P = 0.50$)!
+**Correct Answer:** **(C)** — Beautiful **Ch. 14 clarification**: the *Law of Large Numbers* says **relative proportion** (`Heads ÷ Total`) approaches 0.5 as N → ∞ via *dilution* (`adding millions of 50/50 tosses swamps an initial +7 gap`!), **NEVER** by forcing Flip #8 above 0.50! Independence means P(T₈ | H₁...H₇) = P(T₈) = 0.5.
+**Key Takeaway:** **Coins Have Zero Memory:** Law of Large Numbers works by **long-run dilution**, NEVER magical cosmic balancing on Flip #8 (P = 0.50)!
 
 - *Distractor (A) — Physical Myth:* Random. **Refutation:** Problem specifies verified fair coin.
 - *Distractor (B) — Committed Gambler’s Fallacy:* Verbatim mistake of the bettor! **Refutation:** Independent trials maintain constant 0.50 odds always.
@@ -447,17 +447,17 @@ After a verified **fair coin** lands **Heads 7 times straight**, a bettor rushes
 
 A carnival spinner has **4 equally likely sections**: landing on **Gold (`1/4`) pays ₹200 gross (`ticket cost was ₹60`)**; landing on **Silver (`1/4`) pays ₹40 gross (`refunding part of ticket`)**; landing on either **Gray section (`2/4`) pays ₹0**. What is the **Net Expected Value (`EV`)** of playing one spin?
 
-- **(A)** $+₹20$ per spin (`favorable profit for player`).
-- **(B)** $+₹60$ per spin (`break-even`).
-- **(C)** $+₹240$ per spin.
-- **(D)** **$0$ (`exactly break-even / "fair game"`)**: Gross return $= \frac{1}{4}(200) + \frac{1}{4}(40) + \frac{2}{4}(0) = 50 + 10 = ₹60$; subtracting the ₹60 ticket cost yields **Net `EV` = $₹0$**!
+- **(A)** +₹20 per spin (`favorable profit for player`).
+- **(B)** +₹60 per spin (`break-even`).
+- **(C)** +₹240 per spin.
+- **(D)** **0 (`exactly break-even / "fair game"`)**: Gross return = 1/4(200) + 1/4(40) + 2/4(0) = 50 + 10 = ₹60; subtracting the ₹60 ticket cost yields **Net `EV` = ₹0**!
 
-**Correct Answer:** **(D)** — Verify cleanly via **both methods (`Copi Ch. 14`)**: *(1) Gross minus Cost:* $(0.25 \times 200) + (0.25 \times 40) + (0.50 \times 0) = 50 + 10 = ₹60$, minus ₹60 ticket = **₹0**. *(2) Net Cash Directly:* $(0.25 \times +140) + (0.25 \times -20) + (0.50 \times -60) = +35 - 5 - 30 = \mathbf{₹0}$! Thus mathematically it is an exact **fair break-even game**!
-**Key Takeaway:** **EV Consistency Check:** `Gross Expected Prize − Ticket Cost` ALWAYS equals `Direct Weighted Net Profit/Loss` ($50+10-60 = +35-5-30 = ₹0$)!
+**Correct Answer:** **(D)** — Verify cleanly via **both methods (`Copi Ch. 14`)**: *(1) Gross minus Cost:* (0.25 × 200) + (0.25 × 40) + (0.50 × 0) = 50 + 10 = ₹60, minus ₹60 ticket = **₹0**. *(2) Net Cash Directly:* (0.25 × +140) + (0.25 × -20) + (0.50 × -60) = +35 - 5 - 30 = ₹0! Thus mathematically it is an exact **fair break-even game**!
+**Key Takeaway:** **EV Consistency Check:** `Gross Expected Prize − Ticket Cost` ALWAYS equals `Direct Weighted Net Profit/Loss` (50+10-60 = +35-5-30 = ₹0)!
 
-- *Distractor (A) — Arithmetic Slip:* Estimated Silver or ticket cost wrong. **Refutation:** $\frac{1}{4}(200)+\frac{1}{4}(40) = 60$, equal exactly to the ₹60 entry fee!
+- *Distractor (A) — Arithmetic Slip:* Estimated Silver or ticket cost wrong. **Refutation:** 1/4(200)+1/4(40) = 60, equal exactly to the ₹60 entry fee!
 - *Distractor (B) — Forgot to Subtract Entry Cost!:* Classic EV pitfall (`stopping at ₹60 gross prize`)! **Refutation:** ₹60 is **Gross Return**—subtracting the **₹60 ticket cost** leaves **₹0 Net Expected Value**!
-- *Distractor (C) — Summed Unweighted Prizes:* Forgot probabilities altogether ($200+40=240$). **Refutation:** Each outcome must be multiplied by its probability (`1/4` and `1/4`)!
+- *Distractor (C) — Summed Unweighted Prizes:* Forgot probabilities altogether (200+40=240). **Refutation:** Each outcome must be multiplied by its probability (`1/4` and `1/4`)!
 
 ### Q15. [Unit 2 · Advanced · Conceptual] Negative EV: Why House Fire Insurance Differs From Lotteries (`Copi Ch. 14`)
 *Source: Copi & Cohen, Introduction to Logic (Ch. 14)*
@@ -480,8 +480,8 @@ Both state lotteries and private home-fire insurance carry **negative mathematic
 *Source: Copi & Cohen, Introduction to Logic (Ch. 14)*
 
 Assess three rigorous probability truths from **Copi & Cohen Chapter 14**:
-(I) Two possible outcomes ($P(A) > 0, P(B) > 0$) that are **Mutually Exclusive** (`cannot occur together`, so $P(A \land B) = 0$) are **strongly DEPENDENT**—never independent (`since knowing A occurred instantaneously forces B’s odds down to 0`!).
-(II) If two independent events hold $P(A) = 0.5$ and $P(B) = 0.5$, then $P(A \lor B) = 1.0$.
+(I) Two possible outcomes (P(A) > 0, P(B) > 0) that are **Mutually Exclusive** (`cannot occur together`, so P(A ∧ B) = 0) are **strongly DEPENDENT**—never independent (`since knowing A occurred instantaneously forces B’s odds down to 0`!).
+(II) If two independent events hold P(A) = 0.5 and P(B) = 0.5, then P(A ∨ B) = 1.0.
 (III) Using the **Principle of Indifference** indiscriminately on crooked asymmetric probabilities (`"either aliens exist or they don’t = 50%"`) abuses Classical *A Priori* probability.
 Which statements are valid?
 
@@ -490,12 +490,12 @@ Which statements are valid?
 - **(C)** (II) and (III) only
 - **(D)** (I), (II), and (III)
 
-**Correct Answer:** **(B)** — (I) and (III) state crystal-clear **Ch. 14 mastery** (`Mutually Exclusive >0 events are mathematically maximally dependent, NEVER independent; naive 50/50 guessing abuses Classical Indifference`). Statement (II) fails cleanly on the **General Disjunction overlap**: $P(A \lor B) = 0.5 + 0.5 - (0.5 \times 0.5) = \mathbf{0.75}$, NOT `1.0` (`double-counting coin-toss pairs`!).
-**Key Takeaway:** **Ch. 14 Acid Test:** `Mutually Exclusive` ($P(A\land B)=0$) $\neq$ `Independent` ($P(A\land B)=P(A)P(B)$); `0.5 OR 0.5` independent = **0.75**!
+**Correct Answer:** **(B)** — (I) and (III) state crystal-clear **Ch. 14 mastery** (`Mutually Exclusive >0 events are mathematically maximally dependent, NEVER independent; naive 50/50 guessing abuses Classical Indifference`). Statement (II) fails cleanly on the **General Disjunction overlap**: P(A ∨ B) = 0.5 + 0.5 - (0.5 × 0.5) = 0.75, NOT `1.0` (`double-counting coin-toss pairs`!).
+**Key Takeaway:** **Ch. 14 Acid Test:** `Mutually Exclusive` (P(A∧ B)=0) ≠ `Independent` (P(A∧ B)=P(A)P(B)); `0.5 OR 0.5` independent = **0.75**!
 
 - *Distractor (A) — Omitted Indifference Check:* Verified Exclusive/Dependent nuance nicely. **Refutation:** (III) accurately catches classic abuse of Laplace’s Principle of Indifference.
-- *Distractor (C) — Added Independent Odds Blindly in (II):* Saw `0.5 + 0.5 = 1.0` immediately! **Refutation:** Classic **Disjunction Trap**: **Two fair coins (`Heads 1 OR Heads 2`)** yield $0.75$ (`Tails–Tails happens 25% of the time`), NOT `1.0`!
-- *Distractor (D) — Included False Addition in (II):* Confused independent coin flips with one single coin (`Heads OR Tails = 1.0`). **Refutation:** Only **mutually exclusive** outcomes skip subtracting $P(A \land B)$!
+- *Distractor (C) — Added Independent Odds Blindly in (II):* Saw `0.5 + 0.5 = 1.0` immediately! **Refutation:** Classic **Disjunction Trap**: **Two fair coins (`Heads 1 OR Heads 2`)** yield 0.75 (`Tails–Tails happens 25% of the time`), NOT `1.0`!
+- *Distractor (D) — Included False Addition in (II):* Confused independent coin flips with one single coin (`Heads OR Tails = 1.0`). **Refutation:** Only **mutually exclusive** outcomes skip subtracting P(A ∧ B)!
 
 ---
 
@@ -561,27 +561,27 @@ Chapter 3 of **Copi & Cohen** exposes how **Fallacies of Ambiguity** hide invali
 
 **2. Composition & Division (`Distributive` ↔ `Collective` Shifts):** **Composition** slides illegitimately from **isolated parts (or distributive members)** onto the **structured whole (or collective total)**—e.g. claiming because *each star striker plays brilliantly*, their uncoordinated roster automatically plays winning team football; or claiming because *each individual runner can break the tape first* (`distributively true`), *every runner can simultaneously win first place (`collectively impossible!`)*! **Division** commits the opposite fallacy (`claiming wealthy DU university means every freshman personally owns millions`).
 
-**3. When Part–Whole Moves Hold Validly:** Crucially, Copi & Cohen guard against mechanical over-flagging: **homogeneous additive traits** like color or chemical purity (*"Every brick in this wall is red $\rightarrow$ the wall is red"*) transfer cleanly *without* fallacy; invalidity enters strictly where **organization, emergence, or collective scale transformations** intervene.
+**3. When Part–Whole Moves Hold Validly:** Crucially, Copi & Cohen guard against mechanical over-flagging: **homogeneous additive traits** like color or chemical purity (*"Every brick in this wall is red → the wall is red"*) transfer cleanly *without* fallacy; invalidity enters strictly where **organization, emergence, or collective scale transformations** intervene.
 
 > **Examiner's Note:** Make sure both the **Distributive vs. Collective shift** and the **valid homogeneous-trait contrast (`red wall`)** appear crisply.
 
-### [5 Marks · 150–250w · Unit 2 · Intermediate] Distinguish the **Three Conceptions of Probability** in **Copi & Cohen (`Ch. 14`)**, explaining the major weakness of each AND why **Mutually Exclusive events** (`$P > 0$`) are **never Independent**.
+### [5 Marks · 150–250w · Unit 2 · Intermediate] Distinguish the **Three Conceptions of Probability** in **Copi & Cohen (`Ch. 14`)**, explaining the major weakness of each AND why **Mutually Exclusive events** (`P > 0`) are **never Independent**.
 *Source: Irving M. Copi & Carl Cohen, Introduction to Logic (Ch. 14) · Key Terms: Classical A Priori (Equipossibility & Indifference circularity), Relative Frequency (Empirical long-run vs. Single-Case problem), Subjective / Personalist Credence (Dutch Book coherence), Mutually Exclusive [P(A and B) = 0] vs. Independent [P(A and B) = P(A)P(B)]*
 
 **Answer Outline:**
-1. Define **A Priori** (`symmetric counts $k/n$`, limited by circular Indifference on asymmetric hazards), **Relative Frequency** (`observed long-run $\lim f/n$`, weak on unique one-shot historical events), and **Subjective Credence** (`fair betting odds bound by coherence`).
-2. Prove mathematically why **Mutually Exclusive non-zero events (`$P(A)>0, P(B)>0, P(A\land B)=0$`) cannot be Independent**: knowing $A$ occurred instantly forces $P(B \mid A) = 0 \neq P(B)$!
+1. Define **A Priori** (`symmetric counts k/n`, limited by circular Indifference on asymmetric hazards), **Relative Frequency** (`observed long-run lim f/n`, weak on unique one-shot historical events), and **Subjective Credence** (`fair betting odds bound by coherence`).
+2. Prove mathematically why **Mutually Exclusive non-zero events (`P(A)>0, P(B)>0, P(A∧ B)=0`) cannot be Independent**: knowing A occurred instantly forces P(B | A) = 0 ≠ P(B)!
 
 **Model Answer:**
 
 In **Chapter 14**, **Copi & Cohen** examine **three complementary concepts of probability**:
-1. **Classical *A Priori* Theory:** Computes $\frac{\text{favorable outcomes}}{\text{equipossible outcomes}}$ from symmetry (`fair dice/cards`). **Flaw:** Relies circularly on `"equipossibility"` (*Principle of Indifference*), failing hopelessly on weighted dice or health risks.
+1. **Classical *A Priori* Theory:** Computes favorable outcomes/equipossible outcomes from symmetry (`fair dice/cards`). **Flaw:** Relies circularly on `"equipossibility"` (*Principle of Indifference*), failing hopelessly on weighted dice or health risks.
 2. **Relative Frequency Theory:** Anchors probability empirically as long-run proportion observed over trials (`insurance tables`). **Flaw:** Struggles assigning clear sense to unique non-repeatable single trials (`tomorrow’s match`).
 3. **Subjective Theory:** Defines probability as calibrated rational degree of belief constrained against guaranteed betting loss (**Dutch Book coherence**), fitting unique forecasts seamlessly while still adhering to formal calculus rules.
 
-**Exclusive ≠ Independent Proof:** Many beginners confuse `"Mutually Exclusive"` (`$P(A \land B) = 0$`) with `"Independent"` (`$P(A \land B) = P(A) \cdot P(B)$`). In fact, **any two possible ($P>0$) mutually exclusive events are maximally *DEPENDENT***: because $A$ and $B$ cannot co-occur, knowing $A$ happened (`rolling 1 on a die`) immediately crashes $P(B \mid A)$ down to **0**, whereas $P(A)P(B) > 0$!
+**Exclusive ≠ Independent Proof:** Many beginners confuse `"Mutually Exclusive"` (`P(A ∧ B) = 0`) with `"Independent"` (`P(A ∧ B) = P(A) · P(B)`). In fact, **any two possible (P>0) mutually exclusive events are maximally *DEPENDENT***: because A and B cannot co-occur, knowing A happened (`rolling 1 on a die`) immediately crashes P(B | A) down to **0**, whereas P(A)P(B) > 0!
 
-> **Examiner's Note:** Reward clean contrast across **all 3 theories + exact algebra proving Exclusive ($=0$) $\neq$ Independent ($>0$)**.
+> **Examiner's Note:** Reward clean contrast across **all 3 theories + exact algebra proving Exclusive (=0) ≠ Independent (>0)**.
 
 ### [20 Marks · 900–1200w · Unit 2 · Expert] Demonstrate how **Copi & Cohen’s informal logic (`Unit 1`, Chs. 2–3)** and **quantitative Probability Calculus + Expected Value (`Unit 2`, Ch. 14)** together form an integrated toolkit for **Everyday Reasoning**—walking cleanly through solved real-world examples of **dispute analysis, fallacy neutralization, conditional conjunction/disjunction, Gambler’s Fallacy correction, and Expected Value vs. insurance utility**.
 *Source: Irving M. Copi & Carl Cohen, Introduction to Logic (Chs. 2, 3, 14) · Key Terms: Grammatical Form vs. Pragmatic Function & Emotive Neutrality, Belief vs. Attitude vs. Merely Verbal Resolution, Relevance & Ambiguity Fallacies (incl. Criminal Burden exception), Dependent Conjunction & Overlapping Disjunction, Complement Shortcut [1 - P(none)] & Gambler’s Fallacy, Expected Value vs. Marginal Utility of Ruin (Insurance vs. Lottery)*
@@ -599,8 +599,8 @@ In **Chapter 14**, **Copi & Cohen** examine **three complementary concepts of pr
 
 **2. Step I — Disarming Linguistic & Dispute Traps (`Ch. 2`):**
 Effective analysis starts before calculating anything by asking *what work utterances actually do*: *"Isn’t your street tax wasteful?!"* wears Interrogative grammar while acting **Expressively + Directively**. Stripping **Emotive Load** (`translating "pig-headed squandering" into neutral "proposed ₹2 Cr outlay"`) exposes **what kind of clash exists**:
-- **Disagreement in Belief:** Empirical dispute (`"Will traffic fall?"`) $\rightarrow$ handed straight to **Unit 2 relative-frequency data**!
-- **Disagreement in Attitude:** Evaluative dispute despite identical shared facts (`"Cut commute time vs. save heritage banyans"`) $\rightarrow$ addressed via transparent moral negotiation.
+- **Disagreement in Belief:** Empirical dispute (`"Will traffic fall?"`) → handed straight to **Unit 2 relative-frequency data**!
+- **Disagreement in Attitude:** Evaluative dispute despite identical shared facts (`"Cut commute time vs. save heritage banyans"`) → addressed via transparent moral negotiation.
 - **Merely Verbal Clash:** Unpacked simply by separating equivocal word definitions.
 
 **3. Step II — Auditing Relevance & Ambiguity Without Over-Shooting (`Ch. 3`):**
@@ -610,10 +610,10 @@ Next, disciplined reasoners check premises for **Relevance** and **Ambiguity** w
 
 **4. Step III — Quantitative Risk Discipline (`Probability Calculus & Expected Value`, Ch. 14):**
 Once claims survive linguistic scrutiny, **Chapter 14** prevents statistical traps across four concrete calculations:
-- **Dependent Draws (`Without Replacement`):** Drawing **two Aces sequentially** without returning Card 1 multiplies dependent odds: $\frac{4}{52} \times \frac{3}{51} = \mathbf{\frac{1}{221}}$ (`forgetting pool shrinkage yields false 1/169`).
-- **General Disjunction (`Never Double-Count`):** Drawing **Queen OR Heart** adds $4/52 + 13/52$ and subtracts the shared Queen of Hearts once: $\frac{16}{52} = \mathbf{\frac{4}{13}}$; similarly, rolling **at least one 6 in two dice rolls** uses $1 - (5/6)^2 = \mathbf{\frac{11}{36}}$ (`catching the (6,6) overlap missed by 12/36!`).
+- **Dependent Draws (`Without Replacement`):** Drawing **two Aces sequentially** without returning Card 1 multiplies dependent odds: 4/52 × 3/51 = 1/221 (`forgetting pool shrinkage yields false 1/169`).
+- **General Disjunction (`Never Double-Count`):** Drawing **Queen OR Heart** adds 4/52 + 13/52 and subtracts the shared Queen of Hearts once: 16/52 = 4/13; similarly, rolling **at least one 6 in two dice rolls** uses 1 - (5/6)² = 11/36 (`catching the (6,6) overlap missed by 12/36!`).
 - **Curing the Gambler’s Fallacy:** On independent fair coins, **Flip #8 after 7 Heads remains 50/50**—probability tracks memoryless independence rather than mythical balancing.
-- **Expected Value & Rational Ruin Hedging:** Suppose 1,000 raffle tickets sell at ₹100 for a single ₹50,000 phone: Net $\text{EV} = \frac{1}{1000}(49900) + \frac{999}{1000}(-100) = \mathbf{-₹50}$ per ticket! Understanding negative `EV` stops foolish gambling and overpriced small-gadget extended warranties—yet crucially **Copi Ch. 14** explains why **negative-EV fire/health insurance remains wholly rational**: because an un-absorbable ₹80 lakh catastrophic ruin dwarfs minor predictable premiums (**marginal utility of wealth**).
+- **Expected Value & Rational Ruin Hedging:** Suppose 1,000 raffle tickets sell at ₹100 for a single ₹50,000 phone: Net EV = 1/1000(49900) + 999/1000(-100) = -₹50 per ticket! Understanding negative `EV` stops foolish gambling and overpriced small-gadget extended warranties—yet crucially **Copi Ch. 14** explains why **negative-EV fire/health insurance remains wholly rational**: because an un-absorbable ₹80 lakh catastrophic ruin dwarfs minor predictable premiums (**marginal utility of wealth**).
 
 **5. Unified Verdict:** Putting **Chs. 2, 3, and 14** together trains complete everyday autonomy: decode pragmatic grammar and emotive spin, filter relevance and ambiguity traps charitably, compute true joint/disjoint odds, and reserve asymmetric caution strictly against catastrophic life risks rather than commercial illusions.
 

@@ -66,7 +66,7 @@ Maps the foundational philosophical role inside interdisciplinary cognitive scie
 - **Layer 1 — What Is It?** In *"Minds, Brains, and Programs"* (*Behavioral and Brain Sciences*, 1980), **John R. Searle** targets **Strong AI** (`the claim that an appropriately programmed computer literally *is* a mind holding real cognitive understanding, distinct from **Weak AI** = merely a handy simulation tool`), unveiling his explosive **Chinese Room thought experiment**: an English monolingual locked inside a room matching unknown Chinese squiggles solely via flawless English rule-books passes a native Turing Test outside—**yet understands ZERO Chinese!**
 - **Layer 2 — Why It Matters & Intuitive Analogy:** Imagine memorizing an exact recipe book mapping shapes: *"When you receive squiggle-X under the door, look up Table 4 and push out squiggle-Y."* Native speakers outside cheer *"Brilliant Mandarin speaker!"*—just like users marveling at modern **LLMs (`ChatGPT`)**! Yet inside that room, **you don’t know whether `squiggle-X` means `"hamburger"` or `"nuclear launch"`!** Why? Because formal computer programs run purely on **syntax (`uninterpreted symbol manipulation`)**, whereas real human minds possess **semantics (`intentional aboutness` grasping what symbols *mean*)**—and **syntax alone is never sufficient for semantics!**
 - **Layer 3 — Deep Operational Mechanism:** Master **Searle’s formal deduction and his battles against 3 classic replies (`BBS 1980, pp. 417–424`)**:
-**(1) Core Deduction:** *(i)* Programs are purely formal/syntactic; *(ii)* Human minds hold genuine semantic content (*intentionality*); *(iii)* **Syntax by itself is neither constitutive of nor sufficient for semantics** (`proven by the Chinese Room inmate holding identical syntax with zero semantics`); $\therefore$ Running any program (`AI`) never produces real understanding by computation alone!
+**(1) Core Deduction:** *(i)* Programs are purely formal/syntactic; *(ii)* Human minds hold genuine semantic content (*intentionality*); *(iii)* **Syntax by itself is neither constitutive of nor sufficient for semantics** (`proven by the Chinese Room inmate holding identical syntax with zero semantics`); ∴ Running any program (`AI`) never produces real understanding by computation alone!
 **(2) Searle’s Replies to Crucial Rebuttals:**
   - *Systems Reply (`"Wait—not the man, the WHOLE ROOM + RULEBOOK understands Chinese!"`):* **Searle:** Let the man **memorize the entire rulebook inside his head** and walk outside in an open field! Now the man *is* the entire formal system—yet still understands zero Mandarin!
   - *Robot Reply (`"Hook the room to cameras & robotic arms walking outside!"`):* Causal wires feeding shapes (`binary inputs`) into the identical room still hand the inmate purely uninterpreted symbol codes without genuine internal semantics.
@@ -74,7 +74,7 @@ Maps the foundational philosophical role inside interdisciplinary cognitive scie
 **(3) Searle’s Positive Thesis (`Biological Naturalism`):** Minds aren’t mystical immaterial ghosts (`rejects Cartesian dualism!`), yet understanding stems from the **specific causal neurobiological properties of living brains** (`just like biological kidneys filter blood or stomachs digest food`), not abstract software running equally on beer cans!
 - **Layer 4 — Dialectical Objections & Replies:** Computationalists (`Dennett, Hofstadter, Patricia Churchland`) hammer **Searle’s Systems Intuition**: asking *"Does the *neuron* in your cortex understand English?"* proves equally absurd—**single neurons speak zero English either, yet the *overall biological system* understands!** Calling the memorized room-operator’s conscious sub-person ignorant overlooks an emergent sub-system understanding running inside the whole virtual architecture—AND why treat *carbon* neurochemistry uniquely over functional causal roles?!
 - **Layer 5 — Expert Frontier & Exam Trap Shield:** **Critical Classification Trap (`Strong vs. Weak AI` & `Dualism`):** Never accuse John Searle of being a **Cartesian Substance Dualist** OR claiming computers are useless! Searle **enthusiastically accepts Weak AI** (`computational simulations are awesome scientific tools`) and accepts **physical brains cause consciousness (`Biological Naturalism`)**—his razor target is strictly **Computational Functionalism / Strong AI** (*"mind is software; syntax suffices for semantics"*).
-- **Recall Anchor:** **Searle (1980):** **Syntax $\not\Rightarrow$ Semantics**! Refutes **Systems** (`memorize ledger`), **Robot** (`causal wires`), & **Simulator** (`water-pipes`) $\rightarrow$ **Weak AI (`yes`) vs. Strong AI (`no`)**.
+- **Recall Anchor:** **Searle (1980):** **Syntax ⇏ Semantics**! Refutes **Systems** (`memorize ledger`), **Robot** (`causal wires`), & **Simulator** (`water-pipes`) → **Weak AI (`yes`) vs. Strong AI (`no`)**.
 
 #### Argument Reconstructions (Unit 1)
 
@@ -123,7 +123,7 @@ Explores three towering debates linking language, thought, and conceptual archit
   - *Two Domain-General Human Capacities Replace UG:* Humans don’t inherit syntactic switches—we inherit **(1) Intention-Reading (`shared joint attention` helping babies decode what speakers *mean* socially)** and **(2) Statistical Pattern-Finding (`distributional analogy creating flexible "construction grammar" templates over time`)**!
 - **Layer 4 — Dialectical Objections & Replies:** Neo-Chomskyans fight back sharply (`2017`): *didn’t Chomsky’s later **Minimalist Program** already strip `UG` down cleanly to basic **Merge (`recursive combination`)**, meaning broad grammatical diversity on the surface (`E-language`) never actually refuted a slender innate core recursion capacity?!* Usage-based theorists reply even simple innate domain-specific `"Merge"` remains redundant when general hierarchical motor/social planning accounts for tool-making and syntax together.
 - **Layer 5 — Expert Frontier & Exam Trap Shield:** **Primary-Text Precision (`Ibbotson & Tomasello 2016`):** Don’t say Tomasello treats infants as passive Skinnerian pigeons! Unlike B.F. Skinner’s mindless stimulus–response behaviorism, **Tomasello’s usage-based theory (`cognitive construction grammar`) emphasizes *rich human social intention-reading + pattern abstraction***—far richer than brute reinforcement yet squarely rejecting innate **Universal Grammar (`UG`)**!
-- **Recall Anchor:** **Chomsky (1993):** `Poverty of Stimulus` + `I-Language` $\rightarrow$ **Innate UG**. **Ibbotson & Tomasello (2016):** `Cross-linguistic diversity` + `Intention-Reading & Pattern-Finding` refute **UG**.
+- **Recall Anchor:** **Chomsky (1993):** `Poverty of Stimulus` + `I-Language` → **Innate UG**. **Ibbotson & Tomasello (2016):** `Cross-linguistic diversity` + `Intention-Reading & Pattern-Finding` refute **UG**.
 
 #### Kay & Kempton (1984): Testing the Sapir–Whorf Linguistic Relativity Hypothesis `[Intermediate]`
 *Primary Source:* Paul Kay & Willett Kempton (1984), "What is the Sapir-Whorf Hypothesis?," American Anthropologist 86(1): 65–79
@@ -151,7 +151,7 @@ Explores three towering debates linking language, thought, and conceptual archit
   - *Amodal Symbols:* Neuroimaging confirms modal sensory-motor areas fire automatically during abstract conceptual comprehension—refuting pure amodal isolation!
 - **Layer 4 — Dialectical Objections & Replies:** Fodorian amodalists (`Edouard Machery, Jerry Fodor`) fire back incisively: *surely motor-sensory brain activation during `"kick"` or `"dog"` could merely be **secondary associative daydreaming (`accompanying downstream imagery`)** triggered *after* an amodal `#DOG#` concept already computed meaning—plus how does a blind–deaf or sensory-modal representation cleanly represent logical quantifiers like **`"if... then"`** or **`"not"`** (`Machery’s challenge`)?!* Prinz counters carefully via *embodied procedural simulations of negation/conflict* and direct causal brain-stimulation (`TMS`) showing disabling motor cortex actually **slows down literal action-verb comprehension**!
 - **Layer 5 — Expert Frontier & Exam Trap Shield:** **Critical Classification Nuance (`Prinz 2002`):** NEVER equate **Jesse Prinz’s Concept Empiricism** cleanly with old 17th-century **John Locke’s "flat mental photographs"**! Prinz’s **`Proxytypes`** are **multi-modal, context-variable, dynamic perceptual/bodily/affective simulations** (`linking Unit 2 Linguistics cleanly forward to Unit 4 Embodied Cognition!`).
-- **Recall Anchor:** **Prinz (2002):** Rejects purely amodal Fodorian `#SYMBOLS#` $\rightarrow$ **Proxytypes** (`dynamic multi-modal sensory/somatic/affective simulations`) ground even abstract concepts!
+- **Recall Anchor:** **Prinz (2002):** Rejects purely amodal Fodorian `#SYMBOLS#` → **Proxytypes** (`dynamic multi-modal sensory/somatic/affective simulations`) ground even abstract concepts!
 
 #### Argument Reconstructions (Unit 2)
 
@@ -281,7 +281,7 @@ Unpacks the internal architecture and metaphors of embodied cognitive science vi
 - **Layer 2 — Why It Matters & Intuitive Analogy:** Look closely at how humans speak right inside pure formal philosophy and ethics! When an attorney shouts *"Your argument holds zero **weight**!"*, *"Let’s examine **both sides** equally on the **scale** of justice!"*, or *"She pushed **in**side the problem yet ran into a **block** on the **path** toward a solution!"*—those aren’t sloppy decorative poetry tricks! Our brain’s abstract logic of **"Justice = Physical Balance"**, **"Categories = Physical Containers (`in / out`: Modus Ponens inside syllogism circles!)"**, and **"Rational Proof = Source–Path–Goal Journey"** runs literally using **bodily equilibrium, upright gravity, and pushing muscles evolved since crawling infancy!**
 - **Layer 3 — Deep Operational Mechanism:** Master **Johnson’s three evolutionary building blocks (`1999, pp. 81–102`)**:
 **(1) Rejection of Kantian–Cartesian Pure Reason (`Objectivism`):** Classical rationalism separates pure disembodied universal Logic strictly apart from contingent biological sensation.
-**(2) *Image Schemas* (`Pre-Verbal Sensorimotor Skeletons`):** Dynamic, recurring patterns emerging naturally from mammalian movement inside gravity: **CONTAINER (`Inside–Outside` $\rightarrow$ Venn logic & set-membership `p ∈ A`!)**, **SOURCE–PATH–GOAL** (`purposeful problem-solving`), **BALANCE** (`moral equality, mathematical equation symmetry`), **COMPULSION/BLOCKAGE (`causal necessity`)**.
+**(2) *Image Schemas* (`Pre-Verbal Sensorimotor Skeletons`):** Dynamic, recurring patterns emerging naturally from mammalian movement inside gravity: **CONTAINER (`Inside–Outside` → Venn logic & set-membership `p ∈ A`!)**, **SOURCE–PATH–GOAL** (`purposeful problem-solving`), **BALANCE** (`moral equality, mathematical equation symmetry`), **COMPULSION/BLOCKAGE (`causal necessity`)**.
 **(3) Conceptual Metaphor (`Cross-Domain Neural Mapping`):** Far from arbitrary wordplay, conceptual metaphors preserve the exact **spatial inferential topology** of bodily schemas onto abstract moral, political, and scientific reasoning—meaning **even abstract reason IS thoroughly embodied (`"no Reason without flesh!"`)**!
 - **Layer 4 — Dialectical Objections & Replies:** Classic rationalists (`Jerry Fodor, Steven Pinker`) fire back sharply: *"Wait—just because human languages talk metaphorically about justice using ‘weights’ or truth using ‘paths’ doesn’t prove formal logical truth (`"if all A are B, and x is A, x is B"`) reduces to stomach muscles! A silicon calculator obeys `A → B` cleanly without ever balancing upright on two knees!"* **Mark Johnson (1999)** answers cleanly: **abstract formal symbols *mean* nothing (`remember Searle & Hooijmans!`) unless anchored to lived organismic concerns**—bodily schemas supply both the **inferential structure** *and* the **existential biological stakes** giving human truth its value!
 - **Layer 5 — Expert Frontier & Exam Trap Shield:** **Critical Classification Precision (`Johnson 1999`):** NEVER treat Mark Johnson’s **"Image Schemas"** as **flat static visual snapshots (`mere mental photographs`)**! Explicitly note (`p. 86–92`) that **image schemas are *dynamic, cross-modal sensorimotor action patterns*** (`kinesthetic movement across gravity, force, containment`), tying cleanly back to **Prinz’s Unit 2 proxytypes** and **Dreyfus’s bodily coping**!
@@ -298,7 +298,7 @@ Unpacks the internal architecture and metaphors of embodied cognitive science vi
 **(3) Radical Phenomenological / Enactive Embodiment (`Dreyfus 1999`, `Hooijmans & Keijzer 2007`, `Kiverstein Radical`, `Johnson 1999`):** Dissolves sharp inner-vs.-outer divide: **cognition emerges dynamically across living biological loops (`metabolic survival + image schemas + absorbed world-coping`)**, making detached logic a rare derivative milestone built on bodily skill!
 - **Layer 4 — Dialectical Objections & Replies:** A balanced pluralist (`like Andy Clark’s later synthesis`) refuses blind dogmatism on *either* extreme: radical enactivism nails fast real-world sensorimotor action (`catching balls, opening doors`) yet struggles cleanly on **off-line abstract deduction (`doing calculus in a dark room`)**; classical representationalism nails pure formal logic yet breaks on **common-sense situated grounding**—calling for **grounded, multi-tiered cognitive architectures** uniting bodily coping with disciplined symbolic abstraction!
 - **Layer 5 — Expert Frontier & Exam Trap Shield:** **M.A./GE Exam Capstone Rule:** Always anchor debates across GE 1 using **four clear bridge terms**: *(1)* **Syntax vs. Semantics (`Turing/Searle`)**, *(2)* **Innate `UG` vs. Usage/Proxytype Grounding (`Chomsky/Tomasello/Prinz`)**, *(3)* **Know-That vs. Know-How / Biological Grounding (`Dreyfus/Hooijmans–Keijzer`)**, and *(4)* **Causal vs. Constitutive Embodiment (`Kiverstein/Johnson`)**!
-- **Recall Anchor:** **GE 1 Arc:** `Classical Amodal Computation` (`Turing, Chomsky, GOFAI`) $\rightarrow$ `Searle/Dreyfus Grounding Crises` $\rightarrow$ `Proxytype Empiricism & 4E Enactive Embodiment` (`Prinz, Johnson, Kiverstein`).
+- **Recall Anchor:** **GE 1 Arc:** `Classical Amodal Computation` (`Turing, Chomsky, GOFAI`) → `Searle/Dreyfus Grounding Crises` → `Proxytype Empiricism & 4E Enactive Embodiment` (`Prinz, Johnson, Kiverstein`).
 
 #### Argument Reconstructions (Unit 4)
 
@@ -361,7 +361,7 @@ How does **Alan Turing (1950)** answer the **"Consciousness Objection"** (*"No m
 - **(D)** He declares only human chess grandmasters deserve moral standing.
 
 **Correct Answer:** **(B)** — Classic **Mind (1950)** precision! Against **Jefferson’s Consciousness Objection**, Turing warns pushing *"must feel emotions from inside to verify thought"* traps us inside **solipsism** (`we never verify other people’s inner feelings except via rich dialogue/behavior!`). Against **Lady Lovelace**, Turing invents adaptive **Child-Machine education** where evolving learning programs shock programmers with unexpected behavior!
-**Key Takeaway:** **Turing’s Rebuttals:** `Consciousness objection` $\rightarrow$ Avoids **solipsism**; `Lady Lovelace` $\rightarrow$ **Child-Machine learning** surprises designers!
+**Key Takeaway:** **Turing’s Rebuttals:** `Consciousness objection` → Avoids **solipsism**; `Lady Lovelace` → **Child-Machine learning** surprises designers!
 
 - *Distractor (A) — Defeatist Inversion:* Assumes Turing accepts Lovelace’s limit. **Refutation:** Turing explicitly predicts machines surprise creators regularly (`setting up modern ML!`).
 - *Distractor (C) — Biological Absurdity:* Invents computer chemistry. **Refutation:** Turing focuses purely on **discrete digital symbolic computation**, never wet hormones.
@@ -378,7 +378,7 @@ When critics pose the **"Systems Reply"** to the Chinese Room (*"Sure, you the i
 - **(D)** By insisting human brains run strictly using non-physical ghostly ectoplasm.
 
 **Correct Answer:** **(C)** — Searle’s ingenious counter-move collapses the entire room directly inside one person’s skull: let the person memorize every lookup rule and squiggle table inside an open field. Now *person = whole formal system*, yet **purely syntactic symbol manipulation still yields zero semantic comprehension of Mandarin**!
-**Key Takeaway:** **Searle’s Systems Counter:** Memorize the whole rulebook (`become the whole system!`) $\rightarrow$ still zero semantics (**syntax $\not\Rightarrow$ semantics**)!
+**Key Takeaway:** **Searle’s Systems Counter:** Memorize the whole rulebook (`become the whole system!`) → still zero semantics (**syntax ⇏ semantics**)!
 
 - *Distractor (A) — Comedic Non-Sequitur:* Arbitrary joke. **Refutation:** Zero philosophical connection.
 - *Distractor (B) — Debate Inversion:* Thinks Systems Reply won Searle over. **Refutation:** Searle fiercely refuted the Systems Reply via his *open-field memorization* twist!
@@ -417,7 +417,7 @@ Which claims are accurate?
 - **(D)** Both (A) and (R) are false.
 
 **Correct Answer:** **(A)** — Assertion (A) and Reason (R) state Searle’s devastating distinction between **formal simulation (`weather/digestion software`)** and **real physical causal duplication**: simulating brain synapses formally via water-pipes or silicon toggles fails identically for the exact reason a simulated milk-stomach never digests real milk!
-**Key Takeaway:** **Simulation ≠ Duplication (`Searle`):** Hurricane software doesn’t soak keyboards $\rightarrow$ Brain-firing software doesn’t literally *understand* without neurobiological causation!
+**Key Takeaway:** **Simulation ≠ Duplication (`Searle`):** Hurricane software doesn’t soak keyboards → Brain-firing software doesn’t literally *understand* without neurobiological causation!
 
 - *Distractor (B) — Internal Misreading:* Forgot what (R) implies. **Refutation:** (R) is literally the core pillar supporting **Biological Naturalism**!
 - *Distractor (C) — Strong-AI Attribution:* Confuses Searle with functionalists. **Refutation:** Searle attacks Brain Simulator precisely via his water-pipe analogy!
@@ -434,7 +434,7 @@ What central empirical mystery does **Noam Chomsky’s (1993) "Poverty of the St
 - **(D)** Human brains contain zero specialized biological organization for syntax whatsoever.
 
 **Correct Answer:** **(B)** — Chomsky’s **Poverty of the Stimulus** points out a striking input–output asymmetry: children never hear negative evidence for subtle syntactic constraints (`yet never guess naive linear word-moving rules!`), leading Chomsky to posit an innate genetic **Language Faculty (`Universal Grammar` / `I-language`)**.
-**Key Takeaway:** **Poverty of the Stimulus (`Chomsky`):** `Meager/noisy childhood input` $\ll$ `Rich effortless syntactic competence` $\implies$ **Innate Universal Grammar (`UG`)**.
+**Key Takeaway:** **Poverty of the Stimulus (`Chomsky`):** `Meager/noisy childhood input` ≪ `Rich effortless syntactic competence` ⇒ **Innate Universal Grammar (`UG`)**.
 
 - *Distractor (A) — Factual Inversion:* Imagines heavy formal schooling creates grammar. **Refutation:** Parents rarely lecture toddlers on hierarchical parse trees—yet toddlers master syntax effortlessly!
 - *Distractor (C) — Vocabulary Nativism Caricature:* Confuses innate grammar constraints with innate dictionary words. **Refutation:** Babies obviously learn specific words (`"dog"`, `"kutta"`) from environment while innate **UG** constrains structural principles!
@@ -485,7 +485,7 @@ How does **Jesse Prinz’s (2002)** theory of **Proxytypes (`Concept Empiricism`
 - **(D)** Prinz affirms humans share identical fixed mental pictures frozen identically across every task.
 
 **Correct Answer:** **(A)** — Prinz’s `2002` rehabilitation (`pp. 207–231`) rescues empiricism gracefully by avoiding 17th-century blurry snapshot traps (`proxytypes tailor dynamically to context`) while citing brain-imaging and behavioral evidence against pure **amodal Fodorian Mentalese** (`showing visual, auditory, somatic, and affective simulation active even during abstract reasoning!`).
-**Key Takeaway:** **Prinz (2002):** `Dynamic Multimodal Simulations (Proxytypes)` $\neq$ static Lockean snapshots $\neq$ disembodied amodal Fodorian `#SYMBOLS#`.
+**Key Takeaway:** **Prinz (2002):** `Dynamic Multimodal Simulations (Proxytypes)` ≠ static Lockean snapshots ≠ disembodied amodal Fodorian `#SYMBOLS#`.
 
 - *Distractor (B) — Amodal Fodor Swap:* Restates the exact theory Prinz attacks! **Refutation:** Fodor’s disembodied Mentalese is **Prinz’s chief target**!
 - *Distractor (C) — Abstract Nihilism Myth:* Assumes empiricists give up on abstract thought. **Refutation:** Prinz specifically explains abstract concepts via **somatic–affective and relational sensory grounding**!
@@ -592,7 +592,7 @@ How does **Hooijmans & Keijzer’s (2007) biological grounding** go significantl
 - **(D)** Both (A) and (R) are false.
 
 **Correct Answer:** **(C)** — Assertion (A) and Reason (R) state Dreyfus’s devastating computational-phenomenological diagnosis (`pp. 10–19`): adding *more* ungrounded context-free propositions only expands the haystack through which a blind syntactic checker must hunt (`exponentially magnifying relevance failure`), proving human intelligence relies on **non-propositional embodied holism**!
-**Key Takeaway:** **Frame Problem Law (`Dreyfus`):** More un-situated `Know-That` rules $\implies$ *Bigger haystack*! Only lived **bodily holism** bypasses combinatorial explosion.
+**Key Takeaway:** **Frame Problem Law (`Dreyfus`):** More un-situated `Know-That` rules ⇒ *Bigger haystack*! Only lived **bodily holism** bypasses combinatorial explosion.
 
 - *Distractor (A) — Argument Polarity Error:* Misread support as refutation. **Refutation:** (R) *directly supports* (A) cleanly!
 - *Distractor (B) — Big-Data Myth in GOFAI:* Assumes giant factual lists fix relevance automatically. **Refutation:** In explicit logical GOFAI (`like Cyc`), adding axioms multiplied contradiction and search costs dramatically!
@@ -642,8 +642,8 @@ What philosophical trap does **Adams & Aizawa / Rupert’s "Coupling–Constitut
 - **(C)** Forgetting to add battery power to autonomous robots inside labs.
 - **(D)** Claiming English and Tarahumara share identical basic color vocabularies.
 
-**Correct Answer:** **(B)** — This crisp analytic objection (`discussed carefully across Kiverstein 2012`) sharpens the border between Conservative and Radical embodiment: **causal dependence (`A helps B think`) $\neq$ constitutive identity (`A is literally inside mind`)**! Radical enactivists respond that continuous **bidirectional nonlinear coupling** forms one irreducible system rather than discrete passive props.
-**Key Takeaway:** **Coupling–Constitution Trap:** `Causally assists thought` (`pencil/cane`) $\stackrel{?}{=}$ `Literally constitutes thought`! Core divide in 4E science.
+**Correct Answer:** **(B)** — This crisp analytic objection (`discussed carefully across Kiverstein 2012`) sharpens the border between Conservative and Radical embodiment: **causal dependence (`A helps B think`) ≠ constitutive identity (`A is literally inside mind`)**! Radical enactivists respond that continuous **bidirectional nonlinear coupling** forms one irreducible system rather than discrete passive props.
+**Key Takeaway:** **Coupling–Constitution Trap:** `Causally assists thought` (`pencil/cane`) ≟ `Literally constitutes thought`! Core divide in 4E science.
 
 - *Distractor (A) — Hardware Error:* Distractor. **Refutation:** Unrelated to extended-mind boundary logic.
 - *Distractor (C) — Literal Toy Trap:* Irrelevant. **Refutation:** Philosophical boundary dispute, not battery failure.
@@ -681,7 +681,7 @@ Which statements are accurate?
 - **(D)** (I) and (III) only
 
 **Correct Answer:** **(D)** — (I) and (III) trace GE 1’s exact philosophical arc cleanly from computational formalism (`Turing/Chomsky`) to embodied–enactive critiques (`Searle, Dreyfus, Hooijmans & Keijzer, Kiverstein, Johnson`)! Statement (II) inverts **both Prinz and Johnson** upside-down (`they champion sensory/motor/bodily grounding specifically AGAINST disembodied amodal Mentalese!`).
-**Key Takeaway:** **GE 1 Unified Blueprint:** `Formal Rule Mind (Turing/Chomsky)` $\longrightarrow$ `Semantic/Frame/Grounding Critiques (Searle/Dreyfus/Keijzer)` $\longrightarrow$ `Modal & Enactive Embodiment (Prinz/Johnson/Kiverstein)`.
+**Key Takeaway:** **GE 1 Unified Blueprint:** `Formal Rule Mind (Turing/Chomsky)` → `Semantic/Frame/Grounding Critiques (Searle/Dreyfus/Keijzer)` → `Modal & Enactive Embodiment (Prinz/Johnson/Kiverstein)`.
 
 - *Distractor (A) — Missed Phenomenology–Enactive Bridge:* Caught arc cleanly, omitted Dreyfus–Kiverstein link. **Refutation:** (III) states the vital historical lineage directly connecting Heideggerian coping (`Dreyfus`) to Radical Enactivism (`Kiverstein/Noë`)!
 - *Distractor (B) — Narrow Focus:* Skipped overall Unit 1–4 trajectory. **Refutation:** (I) maps the entire conceptual transition accurately.

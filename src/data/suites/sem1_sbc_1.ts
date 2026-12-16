@@ -10,15 +10,15 @@ const suite: CourseStudySuite = {
     whatIsIt:
       '**Rationality and Statistical Understanding (`DU SBC 1`, NEP 2025–26, 2 Credits)** bridges normative **philosophical rationality** (`Steven Pinker 2021`, `Nigel Warburton 2000`, `L. A. Paul 2014`) with **practical statistical literacy and cognitive bias debugging** (`Paul Bloom 2023`, `Lydia Page 2024`, `Danielle Navarro 2015`, `Andy Field et al. 2012`). Instead of treating logic, probability, and experimental design as dry algebra divorced from human choices, SBC 1 teaches students how evidence, base rates, causal control groups, Type I/II hypothesis errors, and transformative personal decisions shape daily reason.',
     whyItMatters:
-      'Every headline screams frightening statistics, viral AI chatbot claims, and miracle health cures. How do disciplined minds resist self-deception? *(1)* Why does **bounded rationality** fail on textbook brainteasers (`Monty Hall, Wason Card, Base-Rate Neglect`) yet succeed in structured real-world formats (`Pinker 2021; Bloom 2023`)? *(2)* Why do unblinded trials mislead us without **Control Groups and Replication**, and how does **Nigel Warburton (2000)** immunize prose against slippery slopes and equivocations? *(3)* Why does **ChatGPT’s statistical prediction** miss genuine human pragmatic grounding (`Page 2024`), and why do **Transformative Experiences** (`L. A. Paul 2014`) break standard expected-value formulas? *(4)* Inside R and empirical studies (`Navarro 2015; Field 2012`), how do **Null Hypotheses ($H_0$), $p$-values, and Type I vs. Type II errors** guard truth against chance noise?',
+      'Every headline screams frightening statistics, viral AI chatbot claims, and miracle health cures. How do disciplined minds resist self-deception? *(1)* Why does **bounded rationality** fail on textbook brainteasers (`Monty Hall, Wason Card, Base-Rate Neglect`) yet succeed in structured real-world formats (`Pinker 2021; Bloom 2023`)? *(2)* Why do unblinded trials mislead us without **Control Groups and Replication**, and how does **Nigel Warburton (2000)** immunize prose against slippery slopes and equivocations? *(3)* Why does **ChatGPT’s statistical prediction** miss genuine human pragmatic grounding (`Page 2024`), and why do **Transformative Experiences** (`L. A. Paul 2014`) break standard expected-value formulas? *(4)* Inside R and empirical studies (`Navarro 2015; Field 2012`), how do **Null Hypotheses (H₀), p-values, and Type I vs. Type II errors** guard truth against chance noise?',
     unitArc:
-      '**Unit 1 (*Reasons and Rationality*)** integrates **Steven Pinker’s (2021)** *Rationality* (Chs. 1–4, 10–11: normative vs. bounded rationality, formal logic, Bayesian probability updating, game-theoretic Tragedy of the Commons, and why "irrationality" often mirrors ecological or collective traps) with **Nigel Warburton’s (2000)** *Thinking from A to Z* alongside experimental rigor (**Replication and Control Groups**). **Unit 2 (*Statistical Thinking and Biases*)** pairs **Paul Bloom’s (2023)** nuanced *Psych* defense of `"the rational animal"` and **Lydia Page’s (2024)** critique of LLM statistical interaction with **L. A. Paul’s (2014)** *Transformative Experience* (`pp. 159–193` on Hierarchical Bayesian Models & epistemic breaks) and applied statistical testing (**Navarro 2015; Field et al. 2012**: distributions, $H_0/H_1$, $p$-values, sampling, Type I/II errors).',
+      '**Unit 1 (*Reasons and Rationality*)** integrates **Steven Pinker’s (2021)** *Rationality* (Chs. 1–4, 10–11: normative vs. bounded rationality, formal logic, Bayesian probability updating, game-theoretic Tragedy of the Commons, and why "irrationality" often mirrors ecological or collective traps) with **Nigel Warburton’s (2000)** *Thinking from A to Z* alongside experimental rigor (**Replication and Control Groups**). **Unit 2 (*Statistical Thinking and Biases*)** pairs **Paul Bloom’s (2023)** nuanced *Psych* defense of `"the rational animal"` and **Lydia Page’s (2024)** critique of LLM statistical interaction with **L. A. Paul’s (2014)** *Transformative Experience* (`pp. 159–193` on Hierarchical Bayesian Models & epistemic breaks) and applied statistical testing (**Navarro 2015; Field et al. 2012**: distributions, H₀/H₁, p-values, sampling, Type I/II errors).',
     progressionLadder: [
       {
         tier: 'Basic',
         focus: 'Rational Tools, Base Rates & Empirical Controls',
         competency:
-          'Define rationality (`Pinker Ch. 1–2`), explain why **Control Groups and Replication** prevent false causal claims, spot core fallacies (`Warburton 2000`), and distinguish **Null ($H_0$) vs. Alternative ($H_1$) Hypotheses**.',
+          'Define rationality (`Pinker Ch. 1–2`), explain why **Control Groups and Replication** prevent false causal claims, spot core fallacies (`Warburton 2000`), and distinguish **Null (H₀) vs. Alternative (H₁) Hypotheses**.',
         diagnosticCheck:
           'Why can observing 80% recovery in 50 patients given herbal tea **never prove efficacy** without a comparable **random control group**?',
       },
@@ -26,7 +26,7 @@ const suite: CourseStudySuite = {
         tier: 'Intermediate',
         focus: 'Bayesian Updating, Statistical Errors & AI Pragmatics',
         competency:
-          'Apply **Bayes’s Rule** cleanly (`prior × likelihood vs. base-rate neglect`), contrast **Type I ($\alpha$ false positive)** vs. **Type II ($\beta$ false negative)** statistical errors (`Navarro 2015`), and explain why **ChatGPT fails human conversational grounding (`Lydia Page 2024`)**.',
+          'Apply **Bayes’s Rule** cleanly (`prior × likelihood vs. base-rate neglect`), contrast **Type I (α false positive)** vs. **Type II (β false negative)** statistical errors (`Navarro 2015`), and explain why **ChatGPT fails human conversational grounding (`Lydia Page 2024`)**.',
         diagnosticCheck:
           'If a disease hits 1 in 1,000 people and a diagnostic test has 95% sensitivity and 5% false-positive rate, why isn’t a positive test result anywhere close to 95% certain?!',
       },
@@ -42,9 +42,9 @@ const suite: CourseStudySuite = {
         tier: 'Expert',
         focus: 'Subtle Nuances & Statistical–Epistemic Traps',
         competency:
-          'Guard ruthlessly against lethal misreadings: **A $p$-value ($p = 0.03$) is NOT the probability that the Null Hypothesis $H_0$ is true (`it is $P(\\text{data} \\mid H_0)$ — Inverse Conditional Error!`)**; **Pinker rejects both utopian omniscience AND nihilistic irrationalism**; **L. A. Paul explores *both* strict decision failure AND how Hierarchical Bayesian Models attempt modeling second-order change**.',
+          'Guard ruthlessly against lethal misreadings: **A p-value (p = 0.03) is NOT the probability that the Null Hypothesis H₀ is true (`it is P(data | H₀) — Inverse Conditional Error!`)**; **Pinker rejects both utopian omniscience AND nihilistic irrationalism**; **L. A. Paul explores *both* strict decision failure AND how Hierarchical Bayesian Models attempt modeling second-order change**.',
         diagnosticCheck:
-          'Can you spot instantly why claiming **`"$p < 0.05$ proves $95\%$ probability that my scientific hypothesis $H_1$ is true"`** commits the textbook inverse-probability fallacy?',
+          'Can you spot instantly why claiming **`"p < 0.05 proves 95% probability that my scientific hypothesis H₁ is true"`** commits the textbook inverse-probability fallacy?',
       },
     ],
   },
@@ -72,26 +72,26 @@ const suite: CourseStudySuite = {
           layer4_dialecticalObjections:
             'Pessimistic behavioral economists (`like vulgar readings of Kahneman`) counter that cognitive biases are overwhelmingly stubborn even after statistical schooling (`experts still fall for framing tricks under stress!`). **Pinker** responds cleanly (`citing Ch. 11 & Ch. 4`): while unaided individual intuition slips easily, **collective scientific institutions—blind peer review, statistical software, pre-registration, open argument—dramatically overcome individual bias**!',
           layer5_expertFrontierAndTrap:
-            '**Reading Precision (`Conjunction Fallacy`):** Remember the exact logical structure of **Linda the Bank Teller** (`Tversky & Kahneman`, discussed across Pinker): for *any* two events $A$ and $B$, mathematically **$P(A \\land B) \\le P(A)$ always**! Rating `"feminist bank teller"` (`intersection`) higher than `"bank teller"` (`superset`) is guaranteed logical impossibility regardless of how "representative" Linda’s bio sounds!',
+            '**Reading Precision (`Conjunction Fallacy`):** Remember the exact logical structure of **Linda the Bank Teller** (`Tversky & Kahneman`, discussed across Pinker): for *any* two events A and B, mathematically **P(A ∧ B) ≤ P(A) always**! Rating `"feminist bank teller"` (`intersection`) higher than `"bank teller"` (`superset`) is guaranteed logical impossibility regardless of how "representative" Linda’s bio sounds!',
           primarySource: 'Steven Pinker (2021), Rationality: What It Is, Why It Seems Scarce, Why It Matters, Chs. 1–2',
-          recallAnchor: '**Pinker Chs. 1–2:** Epistemic vs. Instrumental Rationality; humans err via **abstract probability framing & Conjunction Fallacy** ($P(A\\land B) \\le P(A)$), cured by concrete frequencies & formal standards.',
+          recallAnchor: '**Pinker Chs. 1–2:** Epistemic vs. Instrumental Rationality; humans err via **abstract probability framing & Conjunction Fallacy** (P(A∧ B) ≤ P(A)), cured by concrete frequencies & formal standards.',
         },
         {
           id: 'u1_c2',
           name: 'Pinker (2021, Chs. 3–4): Logic, Critical Thinking & Bayesian Base-Rate Reasoning',
           tier: 'Intermediate',
           layer1_whatIsIt:
-            'Across Chapters 3–4 of *Rationality* (2021), **Pinker** equips learners with the twin pillars of exact evidence evaluation: **Formal Propositional Logic (`avoiding Wason’s confirmation trap by checking counterexamples ¬q`)** in Chapter 3, and **Bayesian Epistemology (`Bayes’s Theorem`: updating degree of belief proportional to Base-Rate Priors $\\times$ Diagnostic Likelihood)** in Chapter 4!',
+            'Across Chapters 3–4 of *Rationality* (2021), **Pinker** equips learners with the twin pillars of exact evidence evaluation: **Formal Propositional Logic (`avoiding Wason’s confirmation trap by checking counterexamples ¬q`)** in Chapter 3, and **Bayesian Epistemology (`Bayes’s Theorem`: updating degree of belief proportional to Base-Rate Priors × Diagnostic Likelihood)** in Chapter 4!',
           layer2_whyItMattersAndAnalogy:
-            'Try **Pinker’s classic mammogram test (`Ch. 4`)**: suppose breast cancer prevalence in a screening pool is **1% (`prior base rate`)**, test sensitivity (`true positive`) is **90%**, and false-alarm rate (`healthy woman testing positive`) is **9%**. When a woman receives a scary **positive result**, even doctors often panic saying `"90% chance of cancer!"` Look what **natural frequencies** reveal out of **1,000 women**: **10** genuinely have cancer (`9` test positive); **990** are healthy (`~89` STILL trigger false positive alarms!). Out of $9 + 89 = 98$ positive screens, **only $9 / 98 \\approx 9\%$ truly have cancer!** Skipping the **1% Prior Base Rate** (**Base-Rate Neglect**) turns calm reasoning upside-down!',
+            'Try **Pinker’s classic mammogram test (`Ch. 4`)**: suppose breast cancer prevalence in a screening pool is **1% (`prior base rate`)**, test sensitivity (`true positive`) is **90%**, and false-alarm rate (`healthy woman testing positive`) is **9%**. When a woman receives a scary **positive result**, even doctors often panic saying `"90% chance of cancer!"` Look what **natural frequencies** reveal out of **1,000 women**: **10** genuinely have cancer (`9` test positive); **990** are healthy (`~89` STILL trigger false positive alarms!). Out of 9 + 89 = 98 positive screens, **only 9 / 98 ≈ 9% truly have cancer!** Skipping the **1% Prior Base Rate** (**Base-Rate Neglect**) turns calm reasoning upside-down!',
           layer3_deepMechanism:
-            'Master **both normative engines (`Pinker Chs. 3–4`)**:\n**(1) Logic & Falsification (`Ch. 3`):** Explaining why the **Wason 4-Card Selection Task** (`"If vowel E on front, even number on back"` — showing `E, K, 4, 7`) tricks ~90% into checking `4` (`confirming *p → q* vacuously`) while missing **`7` (`¬q`: *modus tollens* falsifier)**! Switch the identical logical rule into social policing (`"If drinking beer, age must be ≥ 19"` — check `drinking beer` & `age 16`!), and humans solve it instantaneously.\n**(2) Bayes’s Rule (`Ch. 4`):** **Posterior Odds = Prior Odds $\\times$ Likelihood Ratio** ($P(H\\mid E) = \\frac{P(E\\mid H)P(H)}{P(E)}$). Crucial lesson: **extraordinary claims (`"ESP", rare false alarms`) demand extraordinary diagnostic likelihoods to overcome tiny base rates (`priors`)**!',
+            'Master **both normative engines (`Pinker Chs. 3–4`)**:\n**(1) Logic & Falsification (`Ch. 3`):** Explaining why the **Wason 4-Card Selection Task** (`"If vowel E on front, even number on back"` — showing `E, K, 4, 7`) tricks ~90% into checking `4` (`confirming *p → q* vacuously`) while missing **`7` (`¬q`: *modus tollens* falsifier)**! Switch the identical logical rule into social policing (`"If drinking beer, age must be ≥ 19"` — check `drinking beer` & `age 16`!), and humans solve it instantaneously.\n**(2) Bayes’s Rule (`Ch. 4`):** **Posterior Odds = Prior Odds × Likelihood Ratio** (P(H| E) = P(E| H)P(H)/P(E)). Crucial lesson: **extraordinary claims (`"ESP", rare false alarms`) demand extraordinary diagnostic likelihoods to overcome tiny base rates (`priors`)**!',
           layer4_dialecticalObjections:
-            'Frequentist statisticians (`connecting straight into Unit 2 Navarro!`) challenge **subjective Bayesianism**: *"Where do you get numerical **Prior Odds** `$P(H)$` when testing a completely brand-new medical drug—doesn’t arbitrary subjective prior guessing pollute objective empirical testing?"* Bayesians answer that **explicit prior transparency beats pretending data speaks with zero background context (`all inference carries assumptions, better audited openly!`)**.',
+            'Frequentist statisticians (`connecting straight into Unit 2 Navarro!`) challenge **subjective Bayesianism**: *"Where do you get numerical **Prior Odds** `P(H)` when testing a completely brand-new medical drug—doesn’t arbitrary subjective prior guessing pollute objective empirical testing?"* Bayesians answer that **explicit prior transparency beats pretending data speaks with zero background context (`all inference carries assumptions, better audited openly!`)**.',
           layer5_expertFrontierAndTrap:
-            '**Logic–Bayes Trap (`Chs. 3–4`):** On **Wason Selection Task** problems (*"If vowel, then even"* across `E, K, 4, 7`), NEVER select **`4` (`q`)**! Choosing `4` commits the **Converse Fallacy (`Affirming the Consequent`)**—even if `4` has a consonant on back, `"If E then even"` isn’t violated! You MUST turn **`E` ($p$) and `7` ($\\neg q$)**.',
+            '**Logic–Bayes Trap (`Chs. 3–4`):** On **Wason Selection Task** problems (*"If vowel, then even"* across `E, K, 4, 7`), NEVER select **`4` (`q`)**! Choosing `4` commits the **Converse Fallacy (`Affirming the Consequent`)**—even if `4` has a consonant on back, `"If E then even"` isn’t violated! You MUST turn **`E` (p) and `7` (¬ q)**.',
           primarySource: 'Steven Pinker (2021), Rationality, Chs. 3 & 4',
-          recallAnchor: '**Pinker Chs. 3–4:** **Wason Task**: always flip **$p$ & $\\neg q$** (`never q!`); **Bayes’s Rule**: `Posterior = Prior × Likelihood` defeats **Base-Rate Neglect** (`9/98`, not 90%!).',
+          recallAnchor: '**Pinker Chs. 3–4:** **Wason Task**: always flip **p & ¬ q** (`never q!`); **Bayes’s Rule**: `Posterior = Prior × Likelihood` defeats **Base-Rate Neglect** (`9/98`, not 90%!).',
         },
         {
           id: 'u1_c3',
@@ -108,7 +108,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             '**Experimental Design Precision (`Regression to the Mean`):** Whenever patients receive fake snake oil **precisely when symptoms peak**, feeling better three days later fools observers into crediting the pill—ALWAYS rule out **placebo + natural regression to the mean** using a randomized untreated/placebo **Control Group**!',
           primarySource: 'Steven Pinker (2021), Rationality, Chs. 10–11; SBC 1 Unit 1 Syllabus',
-          recallAnchor: '**Pinker Chs. 10–11:** **Expressive identity bias** + **Prisoner’s Dilemma** (`individual rationality $\\rightarrow$ collective ruin`); **Control Groups** defeat *placebo/regression-to-mean*, **Replication** defeats *flukes*.',
+          recallAnchor: '**Pinker Chs. 10–11:** **Expressive identity bias** + **Prisoner’s Dilemma** (`individual rationality → collective ruin`); **Control Groups** defeat *placebo/regression-to-mean*, **Replication** defeats *flukes*.',
         },
         {
           id: 'u1_c4',
@@ -181,8 +181,8 @@ const suite: CourseStudySuite = {
           term: 'Conjunction Fallacy',
           tradition: 'Formal Probability & Heuristics (Pinker Ch. 2)',
           literalMeaning: 'Judging two co-occurring events more probable than one alone.',
-          technicalMeaning: 'Rating $P(A \\land B) > P(A)$ (`e.g. Linda = feminist bank teller > bank teller`) because narrative representativeness hijacks subset probability bounds.',
-          contrastTerm: 'Monotonicity / Subset Rule $P(A \\land B) \\le P(A)$',
+          technicalMeaning: 'Rating P(A ∧ B) > P(A) (`e.g. Linda = feminist bank teller > bank teller`) because narrative representativeness hijacks subset probability bounds.',
+          contrastTerm: 'Monotonicity / Subset Rule P(A ∧ B) ≤ P(A)',
           sourceAnchor: 'Steven Pinker (2021), Rationality, Ch. 2',
         },
         {
@@ -211,7 +211,7 @@ const suite: CourseStudySuite = {
       unitNumber: 2,
       unitTitle: 'Statistical Thinking and Biases',
       whatThisUnitCovers:
-        'Unites cognitive psychology & AI boundaries (**Paul Bloom 2023** Ch. 8; **Lydia Page 2024** on ChatGPT pragmatics), **L. A. Paul’s (2014)** *Transformative Experience* & Hierarchical Bayesian Models (`pp. 159–193`), and hands-on **statistical inference (`Danielle Navarro 2015`, Chs. 1–2, 5–7, 9–11; `Field et al. 2012`, Chs. 1–2)**: distributions, $H_0/H_1$, $p$-values, sampling, Type I/II errors.',
+        'Unites cognitive psychology & AI boundaries (**Paul Bloom 2023** Ch. 8; **Lydia Page 2024** on ChatGPT pragmatics), **L. A. Paul’s (2014)** *Transformative Experience* & Hierarchical Bayesian Models (`pp. 159–193`), and hands-on **statistical inference (`Danielle Navarro 2015`, Chs. 1–2, 5–7, 9–11; `Field et al. 2012`, Chs. 1–2)**: distributions, H₀/H₁, p-values, sampling, Type I/II errors.',
       concepts: [
         {
           id: 'u2_c1',
@@ -237,9 +237,9 @@ const suite: CourseStudySuite = {
           layer1_whatIsIt:
             'In *Transformative Experience* (Oxford UP, 2014, pp. 159–193), philosopher **L. A. Paul** uncovers an astonishing philosophical crack inside orthodox **Expected Utility Theory**: some major life choices (**having your first child, fighting a war, regaining sight after lifelong blindness, or becoming a "vampire"**) are *both* **Epistemically Transformative** (`you literally cannot know what *it is like* inside that new experience until living it!`) AND **Personally Transformative** (`the new experience radically rewires your own future core preferences/values!`)—making standard subjective utility maximization impossible unless viewed through **Hierarchical Bayesian Models** or non-alienating curiosity!',
           layer2_whyItMattersAndAnalogy:
-            'Suppose all your friends grin wildly saying: *"Becoming a **vampire** (`Paul’s famous parable`) is awesome—bite this neck today!"* Classic rational decision theory orders: *(1)* assign numerical pleasure utility $U(\\text{Vampire})$ vs. $U(\\text{Human})$ from inside your human perspective; *(2)* multiply by probabilities; *(3)* pick higher expected value! **Stop right there (`L. A. Paul 2014`):** How on earth can human-you imagine *what raw blood cravings feel like as an immortal nocturnal predator* (`Epistemic ignorance`), AND wait—once turned vampire, **your future preferences completely reverse current human values anyway (`Personal Transformation` — whose utility function even breaks ties?!)**! On **pp. 159–193**, Paul examines **Hierarchical Bayesian Models (`HBM`)**: abstracting over high-level demographic/statistical averages (`"85% of new parents report fulfillment"`) tells you statistical odds, **yet still fails to grant first-person subjective phenomenological access (`"knowing what it will feel like for ME"`)**!',
+            'Suppose all your friends grin wildly saying: *"Becoming a **vampire** (`Paul’s famous parable`) is awesome—bite this neck today!"* Classic rational decision theory orders: *(1)* assign numerical pleasure utility U(Vampire) vs. U(Human) from inside your human perspective; *(2)* multiply by probabilities; *(3)* pick higher expected value! **Stop right there (`L. A. Paul 2014`):** How on earth can human-you imagine *what raw blood cravings feel like as an immortal nocturnal predator* (`Epistemic ignorance`), AND wait—once turned vampire, **your future preferences completely reverse current human values anyway (`Personal Transformation` — whose utility function even breaks ties?!)**! On **pp. 159–193**, Paul examines **Hierarchical Bayesian Models (`HBM`)**: abstracting over high-level demographic/statistical averages (`"85% of new parents report fulfillment"`) tells you statistical odds, **yet still fails to grant first-person subjective phenomenological access (`"knowing what it will feel like for ME"`)**!',
           layer3_deepMechanism:
-            'Master **L. A. Paul’s (`2014, pp. 159–193`) exact decision-theoretic steps**:\n**(1) Twin Definitions:**\n  - *Epistemically Transformative:* An experience granting completely new phenomenal data (*qualia*: Frank Jackson’s Mary seeing red / eating durian / parenting) impossible to simulate imaginatively before undergoing it.\n  - *Personally Transformative:* Reshapes one’s foundational identity, core desires, and preference rankings.\n**(2) Why Standard Decision Theory (`Expected Subjective Value`) Breaks:** Computing $\\sum P(S_i) \\cdot V(\\text{outcome}_i)$ demands **assigning real subjective values $V$ BEFORE choosing**—which is **impossible cleanly** across first-time epistemic barriers and shifting future selves!\n**(3) Hierarchical Bayesian Models (`HBMs`, pp. 159–193):** Even when individuals draw upon **third-person empirical statistics (`HBM` hierarchical priors pooled across groups/subpopulations)** (`Navarro/Gelman stats!`), Paul notes a deep dilemma: trading authentic first-person projection purely for cold **actuarial population stats (`"statistics say parents are 72% happy, so ignore your blank imagination and jump!"`)** threatens **rational alienation**—resolved only when agents reframe choices cleanly around **valuing new discovery/revelation itself (`epistemic curiosity`)**!',
+            'Master **L. A. Paul’s (`2014, pp. 159–193`) exact decision-theoretic steps**:\n**(1) Twin Definitions:**\n  - *Epistemically Transformative:* An experience granting completely new phenomenal data (*qualia*: Frank Jackson’s Mary seeing red / eating durian / parenting) impossible to simulate imaginatively before undergoing it.\n  - *Personally Transformative:* Reshapes one’s foundational identity, core desires, and preference rankings.\n**(2) Why Standard Decision Theory (`Expected Subjective Value`) Breaks:** Computing Σ P(Sᵢ) · V(outcomeᵢ) demands **assigning real subjective values V BEFORE choosing**—which is **impossible cleanly** across first-time epistemic barriers and shifting future selves!\n**(3) Hierarchical Bayesian Models (`HBMs`, pp. 159–193):** Even when individuals draw upon **third-person empirical statistics (`HBM` hierarchical priors pooled across groups/subpopulations)** (`Navarro/Gelman stats!`), Paul notes a deep dilemma: trading authentic first-person projection purely for cold **actuarial population stats (`"statistics say parents are 72% happy, so ignore your blank imagination and jump!"`)** threatens **rational alienation**—resolved only when agents reframe choices cleanly around **valuing new discovery/revelation itself (`epistemic curiosity`)**!',
           layer4_dialecticalObjections:
             'Bayesian empiricists (`Richard Pettigrew, Ruth Chang`) counter gently: even without imagining `"what parenting tastes like qualitatively,"` you can still hold rational **higher-order curiosity preferences (`preferring life trajectories with deeper challenge/love vs. predictability`)** and combine **HBM empirical group risks (`marital stress rates, financial costs`)** rationally without acting blindly! **Paul (`p. 170+`)** welcomes **higher-order values (`discovering who you become`)** precisely as her constructive replacement for naive outcome-simulation math!',
           layer5_expertFrontierAndTrap:
@@ -249,20 +249,20 @@ const suite: CourseStudySuite = {
         },
         {
           id: 'u2_c3',
-          name: 'Hypothesis Testing Logic: Null ($H_0$) vs. Alternative ($H_1$), p-Values & Type I / II Errors (Navarro 2015)',
+          name: 'Hypothesis Testing Logic: Null (H₀) vs. Alternative (H₁), p-Values & Type I / II Errors (Navarro 2015)',
           tier: 'Intermediate',
           layer1_whatIsIt:
-            'Synthesizing **Danielle Navarro (2015)** (*Learning Statistics with R*, Chs. 9–11) and **Andy Field et al. (2012)** (*Discovering Statistics Using R*, Chs. 1–2), **Null Hypothesis Significance Testing (`NHST`)** provides the formal courtroom procedure guarding empirical science against random coincidence: analysts presume the conservative **Null Hypothesis ($H_0$: *"no real difference / effect = 0"*)** unless sample data falls sufficiently extreme (`small $p$-value < $\\alpha = 0.05$`) to reject $H_0$ in favor of the **Alternative Hypothesis ($H_1$)**—constantly balancing **Type I ($\alpha$ false positive)** against **Type II ($\beta$ false negative)** risks!',
+            'Synthesizing **Danielle Navarro (2015)** (*Learning Statistics with R*, Chs. 9–11) and **Andy Field et al. (2012)** (*Discovering Statistics Using R*, Chs. 1–2), **Null Hypothesis Significance Testing (`NHST`)** provides the formal courtroom procedure guarding empirical science against random coincidence: analysts presume the conservative **Null Hypothesis (H₀: *"no real difference / effect = 0"*)** unless sample data falls sufficiently extreme (`small p-value < α = 0.05`) to reject H₀ in favor of the **Alternative Hypothesis (H₁)**—constantly balancing **Type I (α false positive)** against **Type II (β false negative)** risks!',
           layer2_whyItMattersAndAnalogy:
-            'Imagine testing whether a flashy coin is weighted (`Alternative $H_1$: rigged`) or completely ordinary (**Null $H_0$: 50/50 fair coin**). You toss it 10 times and get **6 Heads**: does `6/10` prove magic rigging? **Nope (`$p \\approx 0.75$`: happens easily under fair coins!)**. Now suppose you toss 100 times and get **92 Heads**: under a fair $H_0$ world, getting 92/100 by pure dumb luck happens less than **1 in a trillion times (`$p < 0.001$`)**! We reject the **Null ($H_0$)**—remembering carefully the courtroom rule: **"Declaring ‘Not Guilty’ ($failing to reject H_0$) never proves cosmic innocence (`maybe your sample size was just too tiny!`); equally, a small $p$-value tells us ONLY how surprising data is *if $H_0$ were true*!"**',
+            'Imagine testing whether a flashy coin is weighted (`Alternative H₁: rigged`) or completely ordinary (**Null H₀: 50/50 fair coin**). You toss it 10 times and get **6 Heads**: does `6/10` prove magic rigging? **Nope (`p ≈ 0.75`: happens easily under fair coins!)**. Now suppose you toss 100 times and get **92 Heads**: under a fair H₀ world, getting 92/100 by pure dumb luck happens less than **1 in a trillion times (`p < 0.001`)**! We reject the **Null (H₀)**—remembering carefully the courtroom rule: **"Declaring ‘Not Guilty’ (failing to reject H₀) never proves cosmic innocence (`maybe your sample size was just too tiny!`); equally, a small p-value tells us ONLY how surprising data is *if H₀ were true*!"**',
           layer3_deepMechanism:
-            'Master **all four core technical rules (`Navarro 2015, Chs. 9–11`)**:\n**(1) Exact Meaning of the $p$-Value:** $p = P(\\text{Observing data this extreme or more extreme} \\mid H_0 \\text{ is true})$. It is **NOT** $P(H_0 \\mid \\text{data})$!\n**(2) Confusion Matrix (`2 × 2 Truth Table`):**\n  - **Type I Error (`False Positive`, probability = $\\alpha$):** Rejecting a **TRUE $H_0$** (`"convicting an innocent defendant"` — proclaiming a fake tea cure actually works!).\n  - **Type II Error (`False Negative`, probability = $\\beta$):** Failing to reject a **FALSE $H_0$** (`"acquitting a guilty criminal"` — missing a genuinely deadly toxin or life-saving vaccine!).\n  - **Statistical Power ($1 - \\beta$):** Probability of detecting a real genuine effect when $H_1$ actually holds (`boosted cleanly by **larger sample sizes $N$** and cleaner measurement!`)\n**(3) Statistical vs. Practical Significance (`Effect Size`):** With huge sample $N = 1,000,000$, even an utterly meaningless $0.001$-point height shift yields tiny $p < 0.0001$! Real science checks **Effect Size** alongside $p$-values.',
+            'Master **all four core technical rules (`Navarro 2015, Chs. 9–11`)**:\n**(1) Exact Meaning of the p-Value:** p = P(Observing data this extreme or more extreme | H₀ is true). It is **NOT** P(H₀ | data)!\n**(2) Confusion Matrix (`2 × 2 Truth Table`):**\n  - **Type I Error (`False Positive`, probability = α):** Rejecting a **TRUE H₀** (`"convicting an innocent defendant"` — proclaiming a fake tea cure actually works!).\n  - **Type II Error (`False Negative`, probability = β):** Failing to reject a **FALSE H₀** (`"acquitting a guilty criminal"` — missing a genuinely deadly toxin or life-saving vaccine!).\n  - **Statistical Power (1 - β):** Probability of detecting a real genuine effect when H₁ actually holds (`boosted cleanly by **larger sample sizes N** and cleaner measurement!`)\n**(3) Statistical vs. Practical Significance (`Effect Size`):** With huge sample N = 1,000,000, even an utterly meaningless 0.001-point height shift yields tiny p < 0.0001! Real science checks **Effect Size** alongside p-values.',
           layer4_dialecticalObjections:
-            'Bayesian statisticians (`citing Pinker Ch. 4` & `L. A. Paul`!) fiercely attack standard frequentist **$p$-value fixations**: *(i)* $p$-value fishing (`p-hacking` / testing 20 subgroups until 1 scores $p = 0.04$ by pure luck!); *(ii)* **Statistical significance alone says zero about prior plausibility** (`claiming ESP at p=0.04 vs. known physics`!). **Navarro (2015 Ch. 17)** openly balances both schools, urging transparency (`Confidence Intervals + Effect Sizes + Bayesian priors + pre-registration`).',
+            'Bayesian statisticians (`citing Pinker Ch. 4` & `L. A. Paul`!) fiercely attack standard frequentist **p-value fixations**: *(i)* p-value fishing (`p-hacking` / testing 20 subgroups until 1 scores p = 0.04 by pure luck!); *(ii)* **Statistical significance alone says zero about prior plausibility** (`claiming ESP at p=0.04 vs. known physics`!). **Navarro (2015 Ch. 17)** openly balances both schools, urging transparency (`Confidence Intervals + Effect Sizes + Bayesian priors + pre-registration`).',
           layer5_expertFrontierAndTrap:
-            '**#1 Statistical Exam Trap (`Inverse Conditional Fallacy`):** On DU SBC 1 exams, NEVER accept statements claiming **`"$p = 0.02$ proves there is only a 2% chance the Null Hypothesis $H_0$ is true (or 98% chance $H_1$ is true)"`**! $p$ measures $P(\\text{Data}\\mid H_0)$, **NEVER** $P(H_0 \\mid \\text{Data})$ (`for $P(H \\mid \\text{Data})$, you MUST multiply by Prior Odds via Bayes’s Rule!`).',
+            '**#1 Statistical Exam Trap (`Inverse Conditional Fallacy`):** On DU SBC 1 exams, NEVER accept statements claiming **`"p = 0.02 proves there is only a 2% chance the Null Hypothesis H₀ is true (or 98% chance H₁ is true)"`**! p measures P(Data| H₀), **NEVER** P(H₀ | Data) (`for P(H | Data), you MUST multiply by Prior Odds via Bayes’s Rule!`).',
           primarySource: 'Danielle Navarro (2015), Learning Statistics with R, Chs. 1–2, 5–7, 9–11; Field et al. (2012), Chs. 1–2',
-          recallAnchor: '**NHST (`Navarro 2015`):** **$p = P(\\text{Data}\\mid H_0)$** (*never $P(H_0\\mid \\text{Data})$!*); **Type I ($\alpha$)** = False Alarm rejecting true $H_0$; **Type II ($\beta$)** = Missed Detection failing to reject false $H_0$; check **Effect Size + Power ($1-\\beta$)**!',
+          recallAnchor: '**NHST (`Navarro 2015`):** **p = P(Data| H₀)** (*never P(H₀| Data)!*); **Type I (α)** = False Alarm rejecting true H₀; **Type II (β)** = Missed Detection failing to reject false H₀; check **Effect Size + Power (1-β)**!',
         },
         {
           id: 'u2_c4',
@@ -271,15 +271,15 @@ const suite: CourseStudySuite = {
           layer1_whatIsIt:
             'Across **Navarro (2015, Chs. 1–2, 5–7, 10)** and **Field et al. (2012, Chs. 1–2)**, statistical literacy hinges on distinguishing **(1) Descriptive Statistics** (`summarizing observed numbers via mean, median, mode, variance, standard deviation, normal skew`) cleanly from **(2) Inferential Statistics** (`generalizing honestly from a finite **Sample** onto an unobserved **Population** via probability distributions and random sampling`)—where biased sampling (`convenience, survivorship, volunteer skew`) poisons every downstream test regardless of fancy software!',
           layer2_whyItMattersAndAnalogy:
-            'Think of famous **1936 Literary Digest poll**: mailing 10 million postcard ballots (`giant huge $N$!`) predicted Alf Landon would crush FDR in a landslide—and suffered history’s worst election humiliation! Why? Their mailing list came strictly from **telephone books and luxury automobile registrations during the Great Depression**, systematically silencing poorer working voters! **Garbage in (`Non-Random Biased Sample`) $\\implies$ Confident Garbage Out**, no matter how tiny your $p$-value looks! Even **Mean vs. Median** misleads recklessly on skewed wealth (`if 9 college dropouts earning ₹2L sit beside 1 billionaire earning ₹1,000 Cr, the "Average/Mean Income" suddenly looks ₹100 Cr while the Median stays strictly ₹2L!`)!',
+            'Think of famous **1936 Literary Digest poll**: mailing 10 million postcard ballots (`giant huge N!`) predicted Alf Landon would crush FDR in a landslide—and suffered history’s worst election humiliation! Why? Their mailing list came strictly from **telephone books and luxury automobile registrations during the Great Depression**, systematically silencing poorer working voters! **Garbage in (`Non-Random Biased Sample`) ⇒ Confident Garbage Out**, no matter how tiny your p-value looks! Even **Mean vs. Median** misleads recklessly on skewed wealth (`if 9 college dropouts earning ₹2L sit beside 1 billionaire earning ₹1,000 Cr, the "Average/Mean Income" suddenly looks ₹100 Cr while the Median stays strictly ₹2L!`)!',
           layer3_deepMechanism:
-            'Lock in **four foundational statistical guardrails (`Navarro Chs. 5–7, 10`)**:\n**(1) Central Tendency & Spread (`Mean vs. Median / Variance & SD`):** *Mean* pulls strongly toward extreme outliers (`billionaire income skew`); **Median & Interquartile Range (`IQR`)** stay **robust** on skewed distributions (`whereas Symmetric Normal Bell Curves match Mean ≈ Median ≈ Mode!`).\n**(2) Random vs. Convenience / Survivorship Sampling:** Generalizing safely to a target population demands **Simple Random / Stratified Probability Sampling** (`avoiding convenience/online self-selection` and **Survivorship Bias** — like *Abraham Wald famously checking bullet holes only on planes that returned safely, realizing fatal shots hit unexamined engines on planes that crashed!*).\n**(3) Sampling Distribution & Standard Error (`Central Limit Theorem`):** Sample means dance randomly around the true population mean; **larger random samples shrink Standard Error** ($SE = \\frac{\\sigma}{\\sqrt{N}}$), sharpening confidence intervals **without** ever eliminating selection bias if sampling was non-random!\n**(4) Data Ethics & Research Integrity (`Field Chs. 1–2`):** Formulate falsifiable hypotheses *before* peeking at charts (`blocking HARKing` — *Hypothesizing After Results are Known*).',
+            'Lock in **four foundational statistical guardrails (`Navarro Chs. 5–7, 10`)**:\n**(1) Central Tendency & Spread (`Mean vs. Median / Variance & SD`):** *Mean* pulls strongly toward extreme outliers (`billionaire income skew`); **Median & Interquartile Range (`IQR`)** stay **robust** on skewed distributions (`whereas Symmetric Normal Bell Curves match Mean ≈ Median ≈ Mode!`).\n**(2) Random vs. Convenience / Survivorship Sampling:** Generalizing safely to a target population demands **Simple Random / Stratified Probability Sampling** (`avoiding convenience/online self-selection` and **Survivorship Bias** — like *Abraham Wald famously checking bullet holes only on planes that returned safely, realizing fatal shots hit unexamined engines on planes that crashed!*).\n**(3) Sampling Distribution & Standard Error (`Central Limit Theorem`):** Sample means dance randomly around the true population mean; **larger random samples shrink Standard Error** (SE = \frac{σ}{√(N)}), sharpening confidence intervals **without** ever eliminating selection bias if sampling was non-random!\n**(4) Data Ethics & Research Integrity (`Field Chs. 1–2`):** Formulate falsifiable hypotheses *before* peeking at charts (`blocking HARKing` — *Hypothesizing After Results are Known*).',
           layer4_dialecticalObjections:
-            'Big-Data marketers boast: *"Who even needs careful random sampling or $p$-values anymore once tech platforms scrape $N = 500$ million clicked posts (`essentially ALL data`)?!"* Statisticians expose this myth swiftly: **billion-row convenience social-media logs still suffer massive self-selection & bot skew** (`loud users scream while silent majorities sit invisible`), proving huge biased $N$ simply yields **ultra-precise wrong conclusions**!',
+            'Big-Data marketers boast: *"Who even needs careful random sampling or p-values anymore once tech platforms scrape N = 500 million clicked posts (`essentially ALL data`)?!"* Statisticians expose this myth swiftly: **billion-row convenience social-media logs still suffer massive self-selection & bot skew** (`loud users scream while silent majorities sit invisible`), proving huge biased N simply yields **ultra-precise wrong conclusions**!',
           layer5_expertFrontierAndTrap:
             '**Stats Precision Trap (`SD vs. SE` & `Huge Biased N`):** NEVER forget: *(1)* **Standard Deviation (`SD`)** measures scatter among *raw individuals* inside one group, whereas **Standard Error (`SE`)** measures jitter of the *estimated sample mean* across hypothetical re-samples; *(2)* Making an unrepresentative sample **100 times bigger (`1936 Literary Digest poll`) NEVER fixes Selection Bias!**',
           primarySource: 'Danielle Navarro (2015), Learning Statistics with R, Chs. 1, 2, 5, 6, 7, 10; Field et al. (2012), Chs. 1–2',
-          recallAnchor: '**Data Integrity (`Navarro/Field`):** Skewed data favors **Median/IQR** over outlier-sensitive Mean; **Big biased $N$ (`1936 poll / Survivorship Bias`) still fails**; never **HARK** (*Hypothesize After Results Known*).',
+          recallAnchor: '**Data Integrity (`Navarro/Field`):** Skewed data favors **Median/IQR** over outlier-sensitive Mean; **Big biased N (`1936 poll / Survivorship Bias`) still fails**; never **HARK** (*Hypothesize After Results Known*).',
         },
       ],
       argumentReconstructions: [
@@ -289,7 +289,7 @@ const suite: CourseStudySuite = {
           proponent: 'L. A. Paul (2014)',
           sourceWork: 'Transformative Experience, Oxford University Press, pp. 159–193',
           premises: [
-            'P1 (Orthodox Decision Theory Rule): Standard rational choice computes subjective expected utility by imaginatively projecting first-person outcomes ($V$) across alternative futures weighted by probability ($P$).',
+            'P1 (Orthodox Decision Theory Rule): Standard rational choice computes subjective expected utility by imaginatively projecting first-person outcomes (V) across alternative futures weighted by probability (P).',
             'P2 (Epistemically & Personally Transformative Choices): Major life decisions (`having one’s first child, regaining sight, the "vampire" choice`) remain **epistemically inaccessible** (`you cannot know *what it feels like* from inside until transforming`) AND **personally transformative** (`rewiring your fundamental future preference rankings`).',
             'P3 (Limits of Hierarchical Bayesian Models — pp. 159–193): Even consulting empirical third-person population statistics (`Hierarchical Bayesian Models` showing 80% parents feel happy) supplies statistical priors without bridging first-person qualitative ignorance or resolving conflict between *pre-choice* vs. *transformed* values.',
           ],
@@ -308,16 +308,16 @@ const suite: CourseStudySuite = {
           proponent: 'Danielle Navarro (2015) / Andy Field et al. (2012)',
           sourceWork: 'Learning Statistics with R, Chs. 9–11; Discovering Statistics Using R, Chs. 1–2',
           premises: [
-            'P1 (Sampling Noise Reality): Random natural fluctuation inside small or noisy finite samples routinely produces deceptive temporary streaks even when no true effect exists ($H_0$).',
-            'P2 (Symmetry of Error Hazards): Guarding strictly against **Type I false positives** ($\alpha$) increases risks of **Type II false negatives** ($\beta$) unless empirical **sample size ($N$) / statistical Power ($1 - \\beta$)** are deliberately scaled.',
-            'P3 (Hypothesis Integrity Rule): Searching datasets endlessly to fit retroactive hypotheses (`HARKing` / `p-hacking`) collapses nominal $p$-value guarantees (`turning 5% Type I risk into near-guaranteed false discovery`).',
+            'P1 (Sampling Noise Reality): Random natural fluctuation inside small or noisy finite samples routinely produces deceptive temporary streaks even when no true effect exists (H₀).',
+            'P2 (Symmetry of Error Hazards): Guarding strictly against **Type I false positives** (α) increases risks of **Type II false negatives** (β) unless empirical **sample size (N) / statistical Power (1 - β)** are deliberately scaled.',
+            'P3 (Hypothesis Integrity Rule): Searching datasets endlessly to fit retroactive hypotheses (`HARKing` / `p-hacking`) collapses nominal p-value guarantees (`turning 5% Type I risk into near-guaranteed false discovery`).',
           ],
           bridgeRule:
-            'Inferential reliability depends strictly upon pre-registered hypothesis tests (`H_0 vs. H_1`), honest probability calibration (`p` ≠ `$P(H_0\\mid\\text{Data})$`), and reporting **Effect Size alongside Power**.',
+            'Inferential reliability depends strictly upon pre-registered hypothesis tests (`H_0 vs. H_1`), honest probability calibration (`p` ≠ `P(H₀|Data)`), and reporting **Effect Size alongside Power**.',
           conclusion:
-            'Therefore, rigorous empirical inference demands explicit sample design, Type I/II error balancing, and transparent replication rather than isolated lucky $p$-values.',
+            'Therefore, rigorous empirical inference demands explicit sample design, Type I/II error balancing, and transparent replication rather than isolated lucky p-values.',
           classicObjection:
-            'Pure Bayesians argue NHST $p$-values answer the backward question `$P(\\text{Data} \\mid H_0)$` rather than what scientists actually seek (`$P(H_1 \\mid \\text{Data})$`).',
+            'Pure Bayesians argue NHST p-values answer the backward question `P(Data | H₀)` rather than what scientists actually seek (`P(H₁ | Data)`).',
           counterReply:
             'Modern statistical pedagogy (`Navarro 2015 Ch. 17; Pinker Ch. 4`) treats **NHST error bounds + Effect Sizes + Bayesian prior updates** as mutually reinforcing checks!',
         },
@@ -332,19 +332,19 @@ const suite: CourseStudySuite = {
           sourceAnchor: 'L. A. Paul (2014), Transformative Experience, pp. 159–193',
         },
         {
-          term: 'Type I ($\alpha$) vs. Type II ($\beta$) Error',
+          term: 'Type I (α) vs. Type II (β) Error',
           tradition: 'Inferential Statistics (Navarro 2015, Ch. 11; Field 2012)',
           literalMeaning: 'False positive rejection vs. false negative miss.',
-          technicalMeaning: 'Type I rejects a **true Null Hypothesis ($H_0$)** (`false alarm / convicting innocent`); Type II fails to reject a **false $H_0$** (`missing genuine disease/effect`). Power = $1 - \\beta$.',
+          technicalMeaning: 'Type I rejects a **true Null Hypothesis (H₀)** (`false alarm / convicting innocent`); Type II fails to reject a **false H₀** (`missing genuine disease/effect`). Power = 1 - β.',
           contrastTerm: 'Sampling Selection Bias',
           sourceAnchor: 'Danielle Navarro (2015), Learning Statistics with R, Ch. 11',
         },
         {
           term: 'p-Value & The Inverse Probability Fallacy',
           tradition: 'Statistical Inference (Navarro 2015, Ch. 11)',
-          literalMeaning: 'Likelihood of extreme sample data assuming Null $H_0$ holds.',
-          technicalMeaning: '$p = P(\\text{extreme data} \\mid H_0)$, **NOT** the probability that $H_0$ is true (`$P(H_0 \\mid \\text{data})$` requires Bayesian Prior Odds!). Rejecting via small $p$ also demands checking practical **Effect Size**.',
-          contrastTerm: 'Bayesian Posterior Probability $P(H \\mid E)$',
+          literalMeaning: 'Likelihood of extreme sample data assuming Null H₀ holds.',
+          technicalMeaning: 'p = P(extreme data | H₀), **NOT** the probability that H₀ is true (`P(H₀ | data)` requires Bayesian Prior Odds!). Rejecting via small p also demands checking practical **Effect Size**.',
+          contrastTerm: 'Bayesian Posterior Probability P(H | E)',
           sourceAnchor: 'Navarro (2015), Ch. 11; Pinker (2021), Ch. 4',
         },
         {
@@ -371,23 +371,23 @@ const suite: CourseStudySuite = {
         sourceAnchor: 'Steven Pinker (2021), Rationality, Ch. 2',
         stem: 'Why does ranking `"Linda is a feminist bank teller"` as **more probable** than `"Linda is a bank teller"` commit the **Conjunction Fallacy** (`Pinker Ch. 2`)?',
         options: [
-          'Because mathematically the conjunction of two conditions ($A \\land B$) can NEVER exceed the probability of either condition standing alone ($P(A \\land B) \\le P(A)$)—since every feminist bank teller is already included inside the broader set of all bank tellers.',
+          'Because mathematically the conjunction of two conditions (A ∧ B) can NEVER exceed the probability of either condition standing alone (P(A ∧ B) ≤ P(A))—since every feminist bank teller is already included inside the broader set of all bank tellers.',
           'Because bank tellers mathematically cannot participate in feminist civic advocacy.',
           'Because Steven Pinker rejects formal probability axioms in everyday reasoning.',
           'Because Bayesian priors must always equal exactly 50% regardless of data.',
         ],
         correctIndex: 0,
         correctExplanation:
-          'Even if Linda’s vivid college activist story triggers **representativeness heuristics** matching `"feminist"`, elementary probability set containment enforces **$P(A \\land B) \\le P(A)$ unconditionally**! Every feminist bank teller *is* a bank teller (`strict subset`), so ranking the narrow subset higher violates deductive probability.',
+          'Even if Linda’s vivid college activist story triggers **representativeness heuristics** matching `"feminist"`, elementary probability set containment enforces **P(A ∧ B) ≤ P(A) unconditionally**! Every feminist bank teller *is* a bank teller (`strict subset`), so ranking the narrow subset higher violates deductive probability.',
         teachingTakeaway:
-          '**Conjunction Rule:** `Subset (A & B)` can **NEVER** outrank `Superset (A)` (`$P(A \\land B) \\le P(A)$`), regardless of vivid story stereotypes!',
+          '**Conjunction Rule:** `Subset (A & B)` can **NEVER** outrank `Superset (A)` (`P(A ∧ B) ≤ P(A)`), regardless of vivid story stereotypes!',
         distractorAnalysis: {
           1: {
             trapName: 'Empirical Stereotype Mistake',
             whyTempting:
               'Assumes the categories conflict.',
             refutation:
-              'They overlap cleanly (`which is precisely why $A\\land B$ is a subset of $A$!`).',
+              'They overlap cleanly (`which is precisely why A∧ B is a subset of A!`).',
           },
           2: {
             trapName: 'Pinker Reversal',
@@ -415,15 +415,15 @@ const suite: CourseStudySuite = {
         stem: 'Four cards display **`E`**, **`K`**, **`4`**, and **`7`** on their visible faces (`each card has one letter on one side and one number on the other`). Which **exact two cards** must you turn over to test the conditional rule: *"If a card shows a vowel (`p`) on one side, it MUST show an even number (`q`) on the other side"*?',
         options: [
           'Turn `E` and `4` (`confirming every even match`).',
-          'Turn **`E` ($p$) and `7` ($\\neg q$)**—because only an **odd number** behind `E` OR a **vowel** behind `7` can falsify *"If $p$ then $q$"* (`Modus Tollens`).',
+          'Turn **`E` (p) and `7` (¬ q)**—because only an **odd number** behind `E` OR a **vowel** behind `7` can falsify *"If p then q"* (`Modus Tollens`).',
           'Turn `K` and `4` (`to check consonants carefully`).',
           'Turn `K` and `7` exclusively.',
         ],
         correctIndex: 1,
         correctExplanation:
-          'Classic **Wason Selection Task (`Pinker Ch. 3`)**! A conditional **`p → q`** turns FALSE *exclusively* when **`p` is true AND `q` is false**! Flipping `4` (`q`) tests nothing (`having consonant K behind 4 breaks nothing, since the rule doesn’t promise "only vowels have evens" — Affirming the Consequent fallacy!`). Flipping **`E` ($p$)** checks for sneaky odds, and flipping **`7` ($\\neg q$)** checks for hidden vowels!',
+          'Classic **Wason Selection Task (`Pinker Ch. 3`)**! A conditional **`p → q`** turns FALSE *exclusively* when **`p` is true AND `q` is false**! Flipping `4` (`q`) tests nothing (`having consonant K behind 4 breaks nothing, since the rule doesn’t promise "only vowels have evens" — Affirming the Consequent fallacy!`). Flipping **`E` (p)** checks for sneaky odds, and flipping **`7` (¬ q)** checks for hidden vowels!',
         teachingTakeaway:
-          '**Wason Golden Rule:** For **`p → q`**, ALWAYS flip **$p$ (`E`)** and **$\\neg q$ (`7`)**—NEVER touch `q` (`4`) or `\\neg p` (`K`)!',
+          '**Wason Golden Rule:** For **`p → q`**, ALWAYS flip **p (`E`)** and **¬ q (`7`)**—NEVER touch `q` (`4`) or `¬ p` (`K`)!',
         distractorAnalysis: {
           0: {
             trapName: 'Confirmation Bias (`Affirming the Consequent`)',
@@ -464,7 +464,7 @@ const suite: CourseStudySuite = {
         ],
         correctIndex: 2,
         correctExplanation:
-          'Converting abstract percentages straight into **natural frequencies (`Pinker Ch. 2/4`)** solves Bayes effortlessly: out of 1,000 tested people, $10$ have Disease X ($9$ test positive); $990$ are healthy ($0.05 \\times 990 \\approx 50$ test false-positive!). Out of $9 + 50 = 59$ positive test alerts, **only $9/59 \\approx 15.3\\%$ actually have the disease!** Ignoring that $1\\%$ Base Rate (`10 vs. 990`) triggers catastrophic Base-Rate Neglect!',
+          'Converting abstract percentages straight into **natural frequencies (`Pinker Ch. 2/4`)** solves Bayes effortlessly: out of 1,000 tested people, 10 have Disease X (9 test positive); 990 are healthy (0.05 × 990 ≈ 50 test false-positive!). Out of 9 + 50 = 59 positive test alerts, **only 9/59 ≈ 15.3\% actually have the disease!** Ignoring that 1\% Base Rate (`10 vs. 990`) triggers catastrophic Base-Rate Neglect!',
         teachingTakeaway:
           '**Bayesian Frequency Cure:** Count **True Positives ÷ (`True Positives + False Positives`)** (`9 / [9+50] ≈ 15%`), never stop at test sensitivity `90%`!',
         distractorAnalysis: {
@@ -473,7 +473,7 @@ const suite: CourseStudySuite = {
             whyTempting:
               'Most widespread medical/legal reasoning error!',
             refutation:
-              '`90%` measures $P(\\text{Pos}\\mid \\text{Sick})$, NOT $P(\\text{Sick}\\mid \\text{Pos})$!',
+              '`90%` measures P(Pos| Sick), NOT P(Sick| Pos)!',
           },
           1: {
             trapName: 'Specificity Confusion',
@@ -595,7 +595,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Pinker (`Ch. 10`) clears away naive accusations of pure human stupidity: inside **Prisoner’s Dilemmas** or **open-access commons**, **even hyper-rational calculators** land trapped in mutual ruin (`arms races, polluted rivers, overfished oceans`) unless trustworthy **enforceable rules & reciprocal norms** restructure collective incentives!',
         teachingTakeaway:
-          '**Ch. 10 Insight:** **Individual Rationality $\\not\\Rightarrow$ Collective Optimum!** Game traps demand institutional cooperation.',
+          '**Ch. 10 Insight:** **Individual Rationality ⇏ Collective Optimum!** Game traps demand institutional cooperation.',
         distractorAnalysis: {
           0: {
             trapName: 'Motivation Denial',
@@ -670,7 +670,7 @@ const suite: CourseStudySuite = {
         questionType: 'Multi-Statement',
         topic: 'Unit 1 Nuances: Warburton (2000) & Pinker (2021)',
         sourceAnchor: 'Warburton (2000); Pinker (2021, Chs. 1–4, 10–11)',
-        stem: 'Evaluate three subtle statements from **Unit 1 (*Reasons and Rationality*)**:\n(I) According to **Warburton (2000)**, questioning an expert witness’s integrity by documenting a secret $5 million corporate bribe directly compromises bias credibility—and does **NOT** automatically constitute a fallacious personal *Ad Hominem* abuse.\n(II) Observing `B` consistently following `A` (`"Rooster crowed $\\rightarrow$ Sun rose"`) proves `A` causes `B` (*valid causal inference, never Post Hoc fallacy*).\n(III) Independent **Replication** helps weed out random lucky statistical accidents and confirmation noise across laboratories (`Pinker Ch. 11`).\nWhich claims hold accurately?',
+        stem: 'Evaluate three subtle statements from **Unit 1 (*Reasons and Rationality*)**:\n(I) According to **Warburton (2000)**, questioning an expert witness’s integrity by documenting a secret $5 million corporate bribe directly compromises bias credibility—and does **NOT** automatically constitute a fallacious personal *Ad Hominem* abuse.\n(II) Observing `B` consistently following `A` (`"Rooster crowed → Sun rose"`) proves `A` causes `B` (*valid causal inference, never Post Hoc fallacy*).\n(III) Independent **Replication** helps weed out random lucky statistical accidents and confirmation noise across laboratories (`Pinker Ch. 11`).\nWhich claims hold accurately?',
         options: [
           '(I) only',
           '(III) only',
@@ -681,7 +681,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           '(I) and (III) reflect exact analytical nuance in **Warburton (2000)** (`relevant conflict-of-interest testimony check ≠ empty personal insult!`) and **Pinker (Ch. 11)** (`institutional replication filtering random noise`). Statement (II) literally defines the classic **Post Hoc Ergo Propter Hoc (`False Cause`) fallacy**!',
         teachingTakeaway:
-          '**Warburton Guard:** Valid **bias check on expert authority** $\\neq$ fallacious *Ad Hominem* abuse; **Sequence ($A$ before $B$)** alone $\\neq$ **Causation** (*Post Hoc*!).',
+          '**Warburton Guard:** Valid **bias check on expert authority** ≠ fallacious *Ad Hominem* abuse; **Sequence (A before B)** alone ≠ **Causation** (*Post Hoc*!).',
         distractorAnalysis: {
           0: {
             trapName: 'Omitted Replication Pillar',
@@ -715,39 +715,39 @@ const suite: CourseStudySuite = {
         questionType: 'Conceptual',
         topic: 'Danielle Navarro (2015, Ch. 11): True Meaning of the p-Value',
         sourceAnchor: 'Danielle Navarro (2015), Learning Statistics with R, Ch. 11',
-        stem: 'When a statistical hypothesis test reports **$p = 0.03$** (with significance threshold $\\alpha = 0.05$), what does **$p = 0.03$** accurately signify?',
+        stem: 'When a statistical hypothesis test reports **p = 0.03** (with significance threshold α = 0.05), what does **p = 0.03** accurately signify?',
         options: [
-          'There is a 97% mathematical probability that the scientist’s Alternative Hypothesis ($H_1$) is true.',
-          'Assuming the **Null Hypothesis ($H_0$) were actually true**, there would be only a **3% chance of observing sample results this extreme or more extreme purely by random chance**—giving statistical grounds to reject $H_0$ relative to $\\alpha = 0.05$.',
-          'There is strictly a 3% chance that the Null Hypothesis ($H_0$) is true in the real universe.',
+          'There is a 97% mathematical probability that the scientist’s Alternative Hypothesis (H₁) is true.',
+          'Assuming the **Null Hypothesis (H₀) were actually true**, there would be only a **3% chance of observing sample results this extreme or more extreme purely by random chance**—giving statistical grounds to reject H₀ relative to α = 0.05.',
+          'There is strictly a 3% chance that the Null Hypothesis (H₀) is true in the real universe.',
           'The scientific discovery guarantees giant practical real-world importance (`large effect size`) automatically.',
         ],
         correctIndex: 1,
         correctExplanation:
-          'Never slip on this textbook cornerstone (`Navarro Ch. 11`)! **$p = P(\\text{data this extreme or worse} \\mid H_0 \\text{ is true})$**! Options (0) and (2) commit the **Inverse Conditional Probability Fallacy** (`treating $P(D\\mid H_0)$ identically as $P(H_0\\mid D)$` without Bayesian priors!), while Option (3) confuses **statistical $p$** with **practical Effect Size**!',
+          'Never slip on this textbook cornerstone (`Navarro Ch. 11`)! **p = P(data this extreme or worse | H₀ is true)**! Options (0) and (2) commit the **Inverse Conditional Probability Fallacy** (`treating P(D| H₀) identically as P(H₀| D)` without Bayesian priors!), while Option (3) confuses **statistical p** with **practical Effect Size**!',
         teachingTakeaway:
-          '**$p$-Value Accuracy:** `$p = P(\\text{Data} \\mid H_0)$`, **NEVER** `$P(H_0 \\mid \\text{Data})$` and **NEVER** guarantees practical magnitude (`Effect Size`)!',
+          '**p-Value Accuracy:** `p = P(Data | H₀)`, **NEVER** `P(H₀ | Data)` and **NEVER** guarantees practical magnitude (`Effect Size`)!',
         distractorAnalysis: {
           0: {
             trapName: 'Inverse Probability (`P(H₁|D)`) Fallacy',
             whyTempting:
               'Misquoted by almost half of published non-stats papers!',
             refutation:
-              'Frequentist $p$-values never yield posterior probabilities of hypotheses without **Bayes’s Prior Odds**!',
+              'Frequentist p-values never yield posterior probabilities of hypotheses without **Bayes’s Prior Odds**!',
           },
           2: {
             trapName: 'Inverse Null Error (`P(H₀|D)`)',
             whyTempting:
-              'Thinks $p = 0.03$ gives probability $H_0$ holds.',
+              'Thinks p = 0.03 gives probability H₀ holds.',
             refutation:
-              '$p$ *presupposes* $H_0 = \\text{true}$ in its denominator condition!',
+              'p *presupposes* H₀ = true in its denominator condition!',
           },
           3: {
             trapName: 'Effect-Size Conflation',
             whyTempting:
-              'Equates tiny $p$ with huge benefit.',
+              'Equates tiny p with huge benefit.',
             refutation:
-              'With $N = 1,000,000$, a completely trivial $0.0001$-point shift hits $p < 0.001$ easily!',
+              'With N = 1,000,000, a completely trivial 0.0001-point shift hits p < 0.001 easily!',
           },
         },
       },
@@ -756,27 +756,27 @@ const suite: CourseStudySuite = {
         unitNumber: 2,
         tier: 'Intermediate',
         questionType: 'Formal-Logic',
-        topic: 'Type I ($\alpha$) vs. Type II ($\beta$) Statistical Errors (`Navarro 2015 / Field 2012`)',
+        topic: 'Type I (α) vs. Type II (β) Statistical Errors (`Navarro 2015 / Field 2012`)',
         sourceAnchor: 'Danielle Navarro (2015), Ch. 11; Andy Field et al. (2012), Ch. 2',
         stem: 'In hypothesis testing, if a regulatory lab wrongly **fails to detect** a genuinely lethal industrial carcinogen (`concluding falsely that factory waste has zero toxic effect when it actually causes cancer!`), which exact error occurred?',
         options: [
-          'Type I Error (`False Positive`, rejecting a true $H_0$).',
+          'Type I Error (`False Positive`, rejecting a true H₀).',
           'Exact 100% Bayesian Posterior Validation.',
-          '**Type II Error (`False Negative` — probability $\\beta$)**, wrongly retaining a **FALSE Null Hypothesis ($H_0$)**.',
+          '**Type II Error (`False Negative` — probability β)**, wrongly retaining a **FALSE Null Hypothesis (H₀)**.',
           'Perfect 100% Statistical Power.',
         ],
         correctIndex: 2,
         correctExplanation:
-          'Check the $2 \\times 2$ courtroom analogy (`Navarro Ch. 11`): **$H_0$ = "No Effect / Safe Chemical."** Wrongly declaring an unsafe poison harmless (`failing to reject false $H_0$`) commits a **Type II Error (`False Negative`, probability $\\beta$)**! (`Conversely, banning a genuinely harmless vitamin by mistake commits Type I $\\alpha$ false positive`).',
+          'Check the 2 × 2 courtroom analogy (`Navarro Ch. 11`): **H₀ = "No Effect / Safe Chemical."** Wrongly declaring an unsafe poison harmless (`failing to reject false H₀`) commits a **Type II Error (`False Negative`, probability β)**! (`Conversely, banning a genuinely harmless vitamin by mistake commits Type I α false positive`).',
         teachingTakeaway:
-          '**Error Table:** **Type I ($\alpha$)** = *False Alarm* (reject true $H_0$); **Type II ($\beta$)** = *Missed Danger* (fail to reject false $H_0$).',
+          '**Error Table:** **Type I (α)** = *False Alarm* (reject true H₀); **Type II (β)** = *Missed Danger* (fail to reject false H₀).',
         distractorAnalysis: {
           0: {
             trapName: 'Type I / Type II Reversal',
             whyTempting:
-              'Easy mental flip unless $H_0$ is anchored cleanly!',
+              'Easy mental flip unless H₀ is anchored cleanly!',
             refutation:
-              'Remember **$H_0$ always says "No difference / Safe"**—missing real cancer means *failing to reject* false $H_0$ = **Type II**!',
+              'Remember **H₀ always says "No difference / Safe"**—missing real cancer means *failing to reject* false H₀ = **Type II**!',
           },
           1: {
             trapName: 'Concept Confusion',
@@ -788,9 +788,9 @@ const suite: CourseStudySuite = {
           3: {
             trapName: 'Power Inversion',
             whyTempting:
-              'Mistakes $\\beta$ for $1 - \\beta$.',
+              'Mistakes β for 1 - β.',
             refutation:
-              '**Power ($1 - \\beta$)** is the *success probability of catching* a real carcinogen—here Power failed!',
+              '**Power (1 - β)** is the *success probability of catching* a real carcinogen—here Power failed!',
           },
         },
       },
@@ -810,9 +810,9 @@ const suite: CourseStudySuite = {
         ],
         correctIndex: 3,
         correctExplanation:
-          'Verbatim mastery of **L. A. Paul (`pp. 159–193`)**! Standard utility math needs you to rate $V(\\text{Outcome})$ *before* choosing—impossible when qualitative phenomenology lies behind an **epistemic wall** and your **values shift mid-choice**! Consulting third-person **Hierarchical Bayesian Models (`"most people report 75% satisfaction"`)** delivers macro-evidence *yet creates alienating detachment* unless integrated into **valuing experiential revelation itself (`"do I choose new personal discovery?"`)**!',
+          'Verbatim mastery of **L. A. Paul (`pp. 159–193`)**! Standard utility math needs you to rate V(Outcome) *before* choosing—impossible when qualitative phenomenology lies behind an **epistemic wall** and your **values shift mid-choice**! Consulting third-person **Hierarchical Bayesian Models (`"most people report 75% satisfaction"`)** delivers macro-evidence *yet creates alienating detachment* unless integrated into **valuing experiential revelation itself (`"do I choose new personal discovery?"`)**!',
         teachingTakeaway:
-          '**L. A. Paul (`pp. 159–193`):** `Epistemic Wall + Shifting Values` $\\implies$ **Third-person HBM stats ≠ first-person qualitative knowledge**; choose via **revelatory discovery**!',
+          '**L. A. Paul (`pp. 159–193`):** `Epistemic Wall + Shifting Values` ⇒ **Third-person HBM stats ≠ first-person qualitative knowledge**; choose via **revelatory discovery**!',
         distractorAnalysis: {
           0: {
             trapName: 'Emotion Denial',
@@ -826,7 +826,7 @@ const suite: CourseStudySuite = {
             whyTempting:
               'Random error.',
             refutation:
-              'Standard decision math handles fractions fine—it stumbles on undefined subjective **values $V$**!',
+              'Standard decision math handles fractions fine—it stumbles on undefined subjective **values V**!',
           },
           2: {
             trapName: 'HBM Overstatement',
@@ -855,7 +855,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Page (`2024`) pairs directly with **Bloom’s (2023)** *"rational animal"* and **Searle (`GE 1`)**: human dialogue isn’t blind next-word autocomplete! Rational humans monitor **what the listener intends, when ambiguous premises need clarification, and what they don’t know (`epistemic humility`)**—whereas statistical next-token completion prioritizes fluent plausibility over grounded common-sense dialogue!',
         teachingTakeaway:
-          '**Page (2024):** Smooth **next-word probability $\\neq$ Gricean Cooperative Dialogue** (`lacks common-ground truth-calibration and honest "I don’t know"`).',
+          '**Page (2024):** Smooth **next-word probability ≠ Gricean Cooperative Dialogue** (`lacks common-ground truth-calibration and honest "I don’t know"`).',
         distractorAnalysis: {
           1: {
             trapName: 'Outdated Tech Claim',
@@ -973,18 +973,18 @@ const suite: CourseStudySuite = {
         questionType: 'Conceptual',
         topic: 'Sampling Bias vs. Sample Size (`Survivorship & Selection Bias`, Navarro Ch. 7–10)',
         sourceAnchor: 'Navarro (2015), Chs. 7 & 10; Field et al. (2012)',
-        stem: 'If an online opinion poll gathers **2,000,000 replies** solely from unpaid angry visitors clicking a partisan cable news banner (`non-random self-selection`), why does having **2 million replies** (`huge $N$`) STILL fail to warrant generalizing claims onto the entire national population?',
+        stem: 'If an online opinion poll gathers **2,000,000 replies** solely from unpaid angry visitors clicking a partisan cable news banner (`non-random self-selection`), why does having **2 million replies** (`huge N`) STILL fail to warrant generalizing claims onto the entire national population?',
         options: [
           'Because scaling up a **biased non-random sampling frame** simply shrinks random jitter around a **systematically wrong biased target** (`recall the famous 1936 Literary Digest disaster!`)—more data never fixes selection bias.',
-          'Because probability distributions break cleanly above $N = 100,000$ entries.',
+          'Because probability distributions break cleanly above N = 100,000 entries.',
           'Because non-random sampling always yields infinite Type II errors automatically.',
           'Because large sample sizes shrink the true population parameter physically.',
         ],
         correctIndex: 0,
         correctExplanation:
-          'Never fall for the `"Big Data $N=2$ Million = Zero Bias"` illusion (`Navarro Chs. 7 & 10; Xiao-Li Meng’s Law of Large Populations`)! Giant non-random samples collapse **Standard Error (`creating razor-thin illusionary confidence intervals!`)**, centering falsely right onto **biased partisan respondents**—exactly how *Literary Digest’s* massive 1936 phone/car poll failed historically!',
+          'Never fall for the `"Big Data N=2 Million = Zero Bias"` illusion (`Navarro Chs. 7 & 10; Xiao-Li Meng’s Law of Large Populations`)! Giant non-random samples collapse **Standard Error (`creating razor-thin illusionary confidence intervals!`)**, centering falsely right onto **biased partisan respondents**—exactly how *Literary Digest’s* massive 1936 phone/car poll failed historically!',
         teachingTakeaway:
-          '**Big Biased $N$ Trap:** Large sample size fixes *random noise (`SE`)*, **NEVER *Selection / Survivorship Bias*** (`precision around the wrong spot`!).',
+          '**Big Biased N Trap:** Large sample size fixes *random noise (`SE`)*, **NEVER *Selection / Survivorship Bias*** (`precision around the wrong spot`!).',
         distractorAnalysis: {
           1: {
             trapName: 'Software Cap Myth',
@@ -1016,7 +1016,7 @@ const suite: CourseStudySuite = {
         questionType: 'Multi-Statement',
         topic: 'Unit 2 Complete Integration: Stats Ethics, HBM & Sampling',
         sourceAnchor: 'Navarro (2015); Field et al. (2012); L. A. Paul (2014)',
-        stem: 'Inspect three technical principles from **Unit 2 (*Statistical Thinking and Biases*)**:\n(I) **HARKing** (*Hypothesizing After Results are Known* — inspecting random correlations first and pretending you predicted them beforehand) invalidates nominal Type I $\\alpha = 0.05$ error safeguards (`Field/Navarro`).\n(II) Raising sample size **$N$** (while keeping sampling genuinely random and unbiased) **increases Statistical Power ($1 - \\beta$)** and shrinks **Standard Error (`SE`)**.\n(III) Abraham Wald’s World War II aircraft armor recommendation (`putting armor where *returning* planes showed ZERO bullet holes!`) illustrates ignoring **Survivorship Bias** is the right statistical strategy.\nWhich statements are valid?',
+        stem: 'Inspect three technical principles from **Unit 2 (*Statistical Thinking and Biases*)**:\n(I) **HARKing** (*Hypothesizing After Results are Known* — inspecting random correlations first and pretending you predicted them beforehand) invalidates nominal Type I α = 0.05 error safeguards (`Field/Navarro`).\n(II) Raising sample size **N** (while keeping sampling genuinely random and unbiased) **increases Statistical Power (1 - β)** and shrinks **Standard Error (`SE`)**.\n(III) Abraham Wald’s World War II aircraft armor recommendation (`putting armor where *returning* planes showed ZERO bullet holes!`) illustrates ignoring **Survivorship Bias** is the right statistical strategy.\nWhich statements are valid?',
         options: [
           '(I) only',
           '(I) and (II) only',
@@ -1025,16 +1025,16 @@ const suite: CourseStudySuite = {
         ],
         correctIndex: 1,
         correctExplanation:
-          '(I) and (II) state gold-standard empirical methodology (`blocking HARKing protects Type I rigor; larger unbiased $N$ boosts Power $1-\\beta$ and shrinks SE`). Notice Statement (III)’s clever trap: Wald **explicitly CORRECTED for Survivorship Bias** (*recognizing planes hit in engines/cockpit never returned at all!*)—calling his brilliance `"ignoring survivorship bias"` reverses it 180 degrees!',
+          '(I) and (II) state gold-standard empirical methodology (`blocking HARKing protects Type I rigor; larger unbiased N boosts Power 1-β and shrinks SE`). Notice Statement (III)’s clever trap: Wald **explicitly CORRECTED for Survivorship Bias** (*recognizing planes hit in engines/cockpit never returned at all!*)—calling his brilliance `"ignoring survivorship bias"` reverses it 180 degrees!',
         teachingTakeaway:
-          '**Stats Guard:** Never **HARK**; boost unbiased $N$ for **Power ($1-\\beta$)**; Wald’s WWII armor triumph literally **cured Survivorship Bias**!',
+          '**Stats Guard:** Never **HARK**; boost unbiased N for **Power (1-β)**; Wald’s WWII armor triumph literally **cured Survivorship Bias**!',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Power Law',
             whyTempting:
               'Caught HARKing, missed Power/SE.',
             refutation:
-              '(II) captures the fundamental relationship linking $N$, `SE`, and Power ($1-\\beta$).',
+              '(II) captures the fundamental relationship linking N, `SE`, and Power (1-β).',
           },
           2: {
             trapName: 'Missed Survivorship Twist in (III)',
@@ -1156,12 +1156,12 @@ const suite: CourseStudySuite = {
           'Posterior probability calculation',
         ],
         answerOutline: [
-          'Define **Base-Rate Neglect**: conflating test sensitivity $P(\\text{Pos} \\mid \\text{Disease})$ with posterior risk $P(\\text{Disease} \\mid \\text{Pos})$ while ignoring rarity (`Prior Odds`).',
-          'Work a crisp numerical **natural frequency example (`1,000 patients`, 1% disease, 90% true-positive, 5% false-positive)** showing why true positives ($9$) remain hugely outnumbered by false alarms ($50$), yielding **$\\approx 15\\%$ posterior risk** rather than 90%!',
+          'Define **Base-Rate Neglect**: conflating test sensitivity P(Pos | Disease) with posterior risk P(Disease | Pos) while ignoring rarity (`Prior Odds`).',
+          'Work a crisp numerical **natural frequency example (`1,000 patients`, 1% disease, 90% true-positive, 5% false-positive)** showing why true positives (9) remain hugely outnumbered by false alarms (50), yielding **≈ 15\% posterior risk** rather than 90%!',
           'Explain why concrete counts cure intuitive miscalculation.',
         ],
         modelAnswer:
-          'In Chapter 4 of *Rationality* (2021), **Steven Pinker** traces one of humanity’s deadliest everyday statistical blunders to **Base-Rate Neglect**: ignoring the underlying baseline prevalence (**Prior**) of an event while fixating solely on diagnostic accuracy.\n\nConsider screening **1,000 random patients** for a condition affecting **1%** (`base rate`). Suppose a lab test carries **90% sensitivity** (`detecting 9 of the 10 genuinely sick patients`) and a **5% false-positive rate** (`flagging healthy individuals mistakenly`). When an asymptomatic person receives a shocking **Positive** result, naive intuition leaps to `"90% or 95% chance of sickness!"`—confusing **$P(\\text{Positive} \\mid \\text{Sick})$** with **$P(\\text{Sick} \\mid \\text{Positive})$**.\n\nTranslating percentages into **natural frequencies** instantly cures that cognitive illusion: among **990 healthy individuals**, a 5% false-alarm rate flags roughly **50 healthy people**, versus only **9 true positives** from the 10 sick patients! Out of **59 total positive flags (`9 + 50`)**, barely **$9/59 \\approx 15.3\\%$ actually have the disease!** Thus Bayesian updating balances diagnostic likelihood against prior rarity cleanly.',
+          'In Chapter 4 of *Rationality* (2021), **Steven Pinker** traces one of humanity’s deadliest everyday statistical blunders to **Base-Rate Neglect**: ignoring the underlying baseline prevalence (**Prior**) of an event while fixating solely on diagnostic accuracy.\n\nConsider screening **1,000 random patients** for a condition affecting **1%** (`base rate`). Suppose a lab test carries **90% sensitivity** (`detecting 9 of the 10 genuinely sick patients`) and a **5% false-positive rate** (`flagging healthy individuals mistakenly`). When an asymptomatic person receives a shocking **Positive** result, naive intuition leaps to `"90% or 95% chance of sickness!"`—confusing **P(Positive | Sick)** with **P(Sick | Positive)**.\n\nTranslating percentages into **natural frequencies** instantly cures that cognitive illusion: among **990 healthy individuals**, a 5% false-alarm rate flags roughly **50 healthy people**, versus only **9 true positives** from the 10 sick patients! Out of **59 total positive flags (`9 + 50`)**, barely **9/59 ≈ 15.3\% actually have the disease!** Thus Bayesian updating balances diagnostic likelihood against prior rarity cleanly.',
         examinerNote:
           'Step cleanly through `1,000 → sick/healthy → TP/FP → fraction TP/(TP+FP)`—explicit arithmetic earns instant full marks.',
         sourceAnchor: 'Steven Pinker (2021), Rationality, Chs. 2 & 4',
@@ -1187,7 +1187,7 @@ const suite: CourseStudySuite = {
           'Conclude why collective scientific norms turn fallible individual reasoners into genuinely self-correcting knowledge communities (`Pinker Ch. 11`).',
         ],
         modelAnswer:
-          'Unit 1 of SBC 1 demonstrates why sharpening private logical acumen (**Warburton 2000; Pinker Ch. 3**) is essential—yet *insufficient*—without empirical controls and social–institutional safeguards (**Pinker Chs. 10–11**).\n\n**1. Individual Logical Hygiene (`Warburton` & `Pinker Ch. 3`):** Critical analysis begins with clear epistemic hygiene (`calibrating beliefs to truth`): reconstructing rivals charitably rather than attacking **Straw Men (`Warburton 2000`)**, avoiding lazy personal insults while still inspecting real conflicts of interest, separating sequential correlation from causation (**Post Hoc**), and practicing deductive falsification (**flipping $p$ and $\\neg q$ in the Wason Task** rather than chasing easy confirming instances).\n\n**2. Empirical Traps Beating Pure Intuition (`Controls & Replication`):** Even conscientious thinkers get fooled cleanly by unaided perception! Because illnesses fluctuate cyclically (**Regression Toward the Mean**) and human hope alters pain (**Placebo**), inferring efficacy from uncontrolled anecdotes collapses completely without **Randomized Control Groups** subtracting baseline recovery (`Treatment − Control`). Equally, single lucky small-sample flukes (`Ch. 11`) demand **Independent Replication** before claiming causal reality.\n\n**3. Collective Game & Identity Traps (`Pinker Ch. 10`):** Most surprisingly, **Prisoner’s Dilemmas** prove hyper-rational private agents still crash together into degraded commons or arms races unless treaties restructure incentives; while **Expressive Rationality (`MySide Bias`)** turns false political slogans into lucrative social loyalty badges. Consequently, enduring human rationality flourishes not inside isolated geniuses, but inside **open institutions combining critical debate, randomized controls, replication, and norms rewarding truth over tribal posturing**.',
+          'Unit 1 of SBC 1 demonstrates why sharpening private logical acumen (**Warburton 2000; Pinker Ch. 3**) is essential—yet *insufficient*—without empirical controls and social–institutional safeguards (**Pinker Chs. 10–11**).\n\n**1. Individual Logical Hygiene (`Warburton` & `Pinker Ch. 3`):** Critical analysis begins with clear epistemic hygiene (`calibrating beliefs to truth`): reconstructing rivals charitably rather than attacking **Straw Men (`Warburton 2000`)**, avoiding lazy personal insults while still inspecting real conflicts of interest, separating sequential correlation from causation (**Post Hoc**), and practicing deductive falsification (**flipping p and ¬ q in the Wason Task** rather than chasing easy confirming instances).\n\n**2. Empirical Traps Beating Pure Intuition (`Controls & Replication`):** Even conscientious thinkers get fooled cleanly by unaided perception! Because illnesses fluctuate cyclically (**Regression Toward the Mean**) and human hope alters pain (**Placebo**), inferring efficacy from uncontrolled anecdotes collapses completely without **Randomized Control Groups** subtracting baseline recovery (`Treatment − Control`). Equally, single lucky small-sample flukes (`Ch. 11`) demand **Independent Replication** before claiming causal reality.\n\n**3. Collective Game & Identity Traps (`Pinker Ch. 10`):** Most surprisingly, **Prisoner’s Dilemmas** prove hyper-rational private agents still crash together into degraded commons or arms races unless treaties restructure incentives; while **Expressive Rationality (`MySide Bias`)** turns false political slogans into lucrative social loyalty badges. Consequently, enduring human rationality flourishes not inside isolated geniuses, but inside **open institutions combining critical debate, randomized controls, replication, and norms rewarding truth over tribal posturing**.',
         examinerNote:
           'Unite **Warburton’s fallacy hygiene**, **Control/Replication methodology**, AND **Ch. 10 Expressive/Prisoner’s Dilemma rationality** cohesively.',
         sourceAnchor: 'Steven Pinker (2021), Chs. 1, 3, 10–11; Nigel Warburton (2000)',
@@ -1199,7 +1199,7 @@ const suite: CourseStudySuite = {
         length: 'Short',
         marksLabel: '5 Marks · 150–250w',
         question:
-          'Clarify the exact relationship uniting **Null ($H_0$) vs. Alternative ($H_1$) Hypotheses**, **$p$-values**, **Effect Size**, and **Type I ($\alpha$) vs. Type II ($\beta$) errors** (`Navarro 2015`; `Field et al. 2012`).',
+          'Clarify the exact relationship uniting **Null (H₀) vs. Alternative (H₁) Hypotheses**, **p-values**, **Effect Size**, and **Type I (α) vs. Type II (β) errors** (`Navarro 2015`; `Field et al. 2012`).',
         keyTermsToInclude: [
           'Null Hypothesis (H0) vs. Alternative (H1)',
           'Exact meaning of p = P(Data | H0)',
@@ -1208,14 +1208,14 @@ const suite: CourseStudySuite = {
           'Statistical Power (1 - beta) & Effect Size',
         ],
         answerOutline: [
-          'Define **$H_0$ (`no effect/baseline`)** vs. **$H_1$ (`real difference`)**.',
-          'Give the strict definition **$p = P(\\text{extreme data} \\mid H_0)$**, explicitly warning against flipping it into $P(H_0 \\mid \\text{Data})$.',
-          'Contrast **Type I ($\alpha$: falsely rejecting true $H_0$)** vs. **Type II ($\beta$: missing false $H_0$)**, explaining how **large unbiased $N$ raises Power ($1-\\beta$)** while **Effect Size** measures real-world magnitude independently of tiny $p$.',
+          'Define **H₀ (`no effect/baseline`)** vs. **H₁ (`real difference`)**.',
+          'Give the strict definition **p = P(extreme data | H₀)**, explicitly warning against flipping it into P(H₀ | Data).',
+          'Contrast **Type I (α: falsely rejecting true H₀)** vs. **Type II (β: missing false H₀)**, explaining how **large unbiased N raises Power (1-β)** while **Effect Size** measures real-world magnitude independently of tiny p.',
         ],
         modelAnswer:
-          'In **Danielle Navarro (2015, Chs. 9–11)** and **Field et al. (2012, Chs. 1–2)**, **Null Hypothesis Significance Testing (`NHST`)** disciplines empirical decision-making under uncertainty. Researchers contrast the conservative baseline **Null Hypothesis ($H_0$: zero true effect)** against an experimental **Alternative Hypothesis ($H_1$)**.\n\n**1. What $p$ Means (`and Doesn’t Mean`):** The **$p$-value** computes $P(\\text{Observing sample results this extreme or worse} \\mid H_0 \\text{ is actually true})$. Whenever $p < \\alpha$ (`conventionally 0.05`), evidence looks sufficiently unlikely under pure coincidence to reject $H_0$. Crucially, **$p = 0.03$ NEVER means "$H_0$ has only a 3% chance of being true!"** (`which commits the Inverse Conditional Fallacy requiring Bayesian Priors`).\n\n**2. Balancing Errors & Practical Magnitude:** Every decision risks **Type I Error ($\alpha$)** (`False Positive: rejecting true $H_0$, like shouting a useless tea works`) or **Type II Error ($\beta$)** (`False Negative: failing to reject false $H_0$, like missing a lethal toxin`). Increasing unbiased sample size $N$ sharpens **Statistical Power ($1 - \\beta$)**—yet because huge samples render even microscopic useless differences statistically significant ($p < 0.001$), responsible inference always reports substantive **Effect Size** alongside $p$-values.',
+          'In **Danielle Navarro (2015, Chs. 9–11)** and **Field et al. (2012, Chs. 1–2)**, **Null Hypothesis Significance Testing (`NHST`)** disciplines empirical decision-making under uncertainty. Researchers contrast the conservative baseline **Null Hypothesis (H₀: zero true effect)** against an experimental **Alternative Hypothesis (H₁)**.\n\n**1. What p Means (`and Doesn’t Mean`):** The **p-value** computes P(Observing sample results this extreme or worse | H₀ is actually true). Whenever p < α (`conventionally 0.05`), evidence looks sufficiently unlikely under pure coincidence to reject H₀. Crucially, **p = 0.03 NEVER means "H₀ has only a 3% chance of being true!"** (`which commits the Inverse Conditional Fallacy requiring Bayesian Priors`).\n\n**2. Balancing Errors & Practical Magnitude:** Every decision risks **Type I Error (α)** (`False Positive: rejecting true H₀, like shouting a useless tea works`) or **Type II Error (β)** (`False Negative: failing to reject false H₀, like missing a lethal toxin`). Increasing unbiased sample size N sharpens **Statistical Power (1 - β)**—yet because huge samples render even microscopic useless differences statistically significant (p < 0.001), responsible inference always reports substantive **Effect Size** alongside p-values.',
         examinerNote:
-          'Verify strict avoidance of the $P(H_0 \\mid \\text{Data})$ myth and clear distinction between **$p$** and **Effect Size**.',
+          'Verify strict avoidance of the P(H₀ | Data) myth and clear distinction between **p** and **Effect Size**.',
         sourceAnchor: 'Danielle Navarro (2015), Chs. 9–11; Field et al. (2012), Chs. 1–2',
       },
       {
@@ -1237,12 +1237,12 @@ const suite: CourseStudySuite = {
         answerOutline: [
           '**Introduction**: SBC 1’s integrated vision—why modern reasoning blends philosophical epistemology, cognitive psychology, and hands-on R/statistical inference.',
           '**Part 1 — Disciplining Intuitions (`Pinker`, `Bloom`, `Warburton`)**: Contrast **Pinker’s** frequency cure for Base-Rate Neglect/Conjunction Fallacy and **Bloom’s (2023)** defense of calibrated `"rational animals"` (`against sweeping anti-human bias cynicism`) alongside **Warburton’s** rhetorical checks and **Randomized Control / Replication** rigor.',
-          '**Part 2 — Frequentist Guardrails (`Navarro 2015`, `Field 2012`)**: Explain distributions (`Mean vs. Median` on skewed wealth), random vs. biased huge samples (`1936 Literary Digest / Wald’s Survivorship Bias`), $p$-value truth (`$P(D\\mid H_0)$`), Power ($1-\\beta$) vs. Effect Size, and blocking HARKing.',
+          '**Part 2 — Frequentist Guardrails (`Navarro 2015`, `Field 2012`)**: Explain distributions (`Mean vs. Median` on skewed wealth), random vs. biased huge samples (`1936 Literary Digest / Wald’s Survivorship Bias`), p-value truth (`P(D| H₀)`), Power (1-β) vs. Effect Size, and blocking HARKing.',
           '**Part 3 — Frontier Limits (`Lydia Page 2024` & `L. A. Paul 2014`)**: Expose two profound limits where **statistical calculation alone breaks down**: *(i)* **ChatGPT’s statistical prose (`Page 2024`)** mimicking frequencies without Gricean goals or calibrated honesty; and *(ii)* **L. A. Paul’s Transformative Experiences (`pp. 159–193`)** where third-person **Hierarchical Bayesian Models (`HBM`)** still hit a wall against first-person phenomenal ignorance and shifting values!',
           '**Conclusion**: A unified model uniting **Bayesian updating, controlled statistical humility, and courageous human epistemic agency**.',
         ],
         modelAnswer:
-          '**1. Bridging Philosophy, Psychology & Statistical Literacy:** Everyday decisions—from evaluating vaccine studies or AI outputs to navigating life-changing commitments—crash whenever abstract philosophy ignores statistics OR whenever blind number-crunching ignores human epistemology. **DU SBC 1** unites **normative reasoning (`Steven Pinker 2021`, `Nigel Warburton 2000`)**, **cognitive psychology & AI boundaries (`Paul Bloom 2023`, `Lydia Page 2024`)**, **formal statistical inference (`Navarro 2015`, `Field et al. 2012`)**, and **decision-theoretic frontiers (`L. A. Paul 2014`)** into one coherent toolkit.\n\n**2. Upgrading Bounded Intuitions Without Cynicism (`Pinker`, `Bloom`, `Warburton`):** Both **Steven Pinker (2021)** and **Paul Bloom (2023, Ch. 8)** rescue humanity from caricatures portraying minds as broken superstition-machines. Untrained minds do stumble across **Base-Rate Neglect (`Ch. 4`)**, **Linda’s Conjunction Fallacy**, and **Wason confirmation errors (`Ch. 3`)**—yet express impressive ecological accuracy the instant abstract percentages become concrete **natural frequencies (`"9 out of 59 positives"`)**. Pairing **Warburton’s** rhetorical clarity (`Charity, guarding against Straw Men and Post Hoc mistakes`) with **Randomized Control Groups** (`eliminating Placebo & Regression Toward the Mean`) and **Replication (`Ch. 11`)** transforms individual heuristics into resilient cumulative knowledge.\n\n**3. Statistical Discipline & Bias Prevention (`Navarro 2015`, `Field 2012`):** Inside empirical investigation, **Navarro** and **Field** prevent four recurring statistical illusions: *(a)* preferring **Median/IQR** over **Mean** on billionaire-skewed curves (`Ch. 5`); *(b)* guarding **probability sampling** against **Survivorship Bias (`Wald’s WWII aircraft`)** and the `"giant biased N"` hubris (`1936 Literary Digest poll`); *(c)* policing exact **$p = P(\\text{Extreme Data} \\mid H_0)$** definitions against the **Inverse Probability Fallacy**; and *(d)* pre-registering hypotheses to block **HARKing** while balancing **Type I ($\alpha$ false alarms)**, **Type II ($\beta$ missed dangers)**, **Statistical Power ($1-\\beta$)**, and practical **Effect Size**.\n\n**4. Two Fundamental Limits of Pure Statistical Intelligence (`Page 2024` & `L. A. Paul 2014`):** Crucially, **Unit 2** closes by checking statistical triumphalism against *two opposite limits*:\n- **Why Statistical Prediction Alone Isn’t Rational Agency (`Lydia Page 2024`):** Modern Large Language Models like **ChatGPT** ingest astronomical textual distributions—yet **fail human pragmatic rationality** (`Bloom Ch. 8`)! Lacking embodied shared **Gricean common ground**, communicative stakes, and calibrated epistemic humility (`"I don’t know"`), LLMs fabricate fluent statistically plausible nonsense whenever real truth diverges from pattern-matching!\n- **Why Population Priors Don’t Solve Transformative Choice (`L. A. Paul 2014, pp. 159–193`):** Even with rich empirical **Hierarchical Bayesian Models (`HBM`)** pooling population averages (`e.g., "78% of first-time parents feel deeply fulfilled"`), **epistemically and personally transformative choices** (`having a child, choosing a major, "becoming a vampire"`) block pre-choice imaginative simulation (`what it feels like inside`) and rewire the very preferences judging success afterwards! Trying to surrender authentic choice purely onto actuarial population spreadsheets produces rational alienation—requiring courageous **revelatory curiosity (`valuing experiential discovery itself`)**.\n\n**5. Final Verdict:** Mastering SBC 1 forms a uniquely grounded thinker: **statistically fearless against noise, base-rate illusions, and HARKing (`Pinker/Navarro/Field`)**, **rhetorically charitable (`Warburton`)**, **immune to AI autocomplete flattery (`Page`)**, and **humble enough (`Bloom/L. A. Paul`) to recognize where mathematical probabilities guide—yet never replace—conscious, value-aware human life**.',
+          '**1. Bridging Philosophy, Psychology & Statistical Literacy:** Everyday decisions—from evaluating vaccine studies or AI outputs to navigating life-changing commitments—crash whenever abstract philosophy ignores statistics OR whenever blind number-crunching ignores human epistemology. **DU SBC 1** unites **normative reasoning (`Steven Pinker 2021`, `Nigel Warburton 2000`)**, **cognitive psychology & AI boundaries (`Paul Bloom 2023`, `Lydia Page 2024`)**, **formal statistical inference (`Navarro 2015`, `Field et al. 2012`)**, and **decision-theoretic frontiers (`L. A. Paul 2014`)** into one coherent toolkit.\n\n**2. Upgrading Bounded Intuitions Without Cynicism (`Pinker`, `Bloom`, `Warburton`):** Both **Steven Pinker (2021)** and **Paul Bloom (2023, Ch. 8)** rescue humanity from caricatures portraying minds as broken superstition-machines. Untrained minds do stumble across **Base-Rate Neglect (`Ch. 4`)**, **Linda’s Conjunction Fallacy**, and **Wason confirmation errors (`Ch. 3`)**—yet express impressive ecological accuracy the instant abstract percentages become concrete **natural frequencies (`"9 out of 59 positives"`)**. Pairing **Warburton’s** rhetorical clarity (`Charity, guarding against Straw Men and Post Hoc mistakes`) with **Randomized Control Groups** (`eliminating Placebo & Regression Toward the Mean`) and **Replication (`Ch. 11`)** transforms individual heuristics into resilient cumulative knowledge.\n\n**3. Statistical Discipline & Bias Prevention (`Navarro 2015`, `Field 2012`):** Inside empirical investigation, **Navarro** and **Field** prevent four recurring statistical illusions: *(a)* preferring **Median/IQR** over **Mean** on billionaire-skewed curves (`Ch. 5`); *(b)* guarding **probability sampling** against **Survivorship Bias (`Wald’s WWII aircraft`)** and the `"giant biased N"` hubris (`1936 Literary Digest poll`); *(c)* policing exact **p = P(Extreme Data | H₀)** definitions against the **Inverse Probability Fallacy**; and *(d)* pre-registering hypotheses to block **HARKing** while balancing **Type I (α false alarms)**, **Type II (β missed dangers)**, **Statistical Power (1-β)**, and practical **Effect Size**.\n\n**4. Two Fundamental Limits of Pure Statistical Intelligence (`Page 2024` & `L. A. Paul 2014`):** Crucially, **Unit 2** closes by checking statistical triumphalism against *two opposite limits*:\n- **Why Statistical Prediction Alone Isn’t Rational Agency (`Lydia Page 2024`):** Modern Large Language Models like **ChatGPT** ingest astronomical textual distributions—yet **fail human pragmatic rationality** (`Bloom Ch. 8`)! Lacking embodied shared **Gricean common ground**, communicative stakes, and calibrated epistemic humility (`"I don’t know"`), LLMs fabricate fluent statistically plausible nonsense whenever real truth diverges from pattern-matching!\n- **Why Population Priors Don’t Solve Transformative Choice (`L. A. Paul 2014, pp. 159–193`):** Even with rich empirical **Hierarchical Bayesian Models (`HBM`)** pooling population averages (`e.g., "78% of first-time parents feel deeply fulfilled"`), **epistemically and personally transformative choices** (`having a child, choosing a major, "becoming a vampire"`) block pre-choice imaginative simulation (`what it feels like inside`) and rewire the very preferences judging success afterwards! Trying to surrender authentic choice purely onto actuarial population spreadsheets produces rational alienation—requiring courageous **revelatory curiosity (`valuing experiential discovery itself`)**.\n\n**5. Final Verdict:** Mastering SBC 1 forms a uniquely grounded thinker: **statistically fearless against noise, base-rate illusions, and HARKing (`Pinker/Navarro/Field`)**, **rhetorically charitable (`Warburton`)**, **immune to AI autocomplete flattery (`Page`)**, and **humble enough (`Bloom/L. A. Paul`) to recognize where mathematical probabilities guide—yet never replace—conscious, value-aware human life**.',
         examinerNote:
           'Top-tier answers integrate **both quantitative exactness (`p = P(D|H0)`, Type I/II, natural frequencies, Median/IQR, Selection/Survivorship Bias)** AND **philosophical limits (`Page 2024` AI pragmatics + `L. A. Paul pp. 159–193` HBM/Transformative choice)** seamlessly.',
         sourceAnchor: 'Full SBC 1 Synthesis: Pinker (2021), Warburton (2000), Bloom (2023), Page (2024), Paul (2014), Navarro (2015), Field et al. (2012)',

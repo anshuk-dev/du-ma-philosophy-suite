@@ -668,7 +668,7 @@ Why does **Abhinavagupta** (**Raniero Gnoli 1968; K. C. Pandey 1950**) precisely
 
 - **(A)** Because Abhinavagupta claimed theater spectators remain trapped in greedy everyday selfish desires (*Rajas/Tamas*).
 - **(B)** Because Abhinavagupta valued artistic pleasure strictly below reading dry Sanskrit dictionaries.
-- **(C)** Because while Art removes ego-obstacles to awaken self-luminous **`Camatkāra` (`consciousness resting blissfully in itself — *Viśrānti*)**, subtle universalized emotional seeds (**Vāsanās**) remain tenderly luminous inside temporal theater—unlike permanent non-dual yogic *Brahmāsvāda* where *Vāsanās* cease altogether!
+- **(C)** Because while Art removes ego-obstacles to awaken self-luminous **`Camatkāra` (consciousness resting blissfully in itself — *Viśrānti*)**, subtle universalized emotional seeds (**Vāsanās**) remain tenderly luminous inside temporal theater—unlike permanent non-dual yogic *Brahmāsvāda* where *Vāsanās* cease altogether!
 - **(D)** Because **K. C. Pandey (`1950`)** argued Indian aesthetics lacks any relationship whatsoever with spiritual philosophy.
 
 **Correct Answer:** **(C)** — **Gnoli (`1968, pp. 1–78`)** & **Pandey (`1950, Ch. X`)** highlight this exact surgical line: Art (*Rasāsvāda*) breaks selfish *Rajas/Tamas* like *Brahmāsvāda*, yet preserves purified **Vāsanās** inside temporal contemplation—making it *Sahodara* (**twin sibling**, NOT literal eternal *Mokṣa*)!
@@ -762,7 +762,7 @@ Match each **Unit 4 comparative concept or text** (`Column A`) to its exact **me
 
 **Model Answer:**
 
-At the core of Bharata’s *Nāṭyaśāstra* (`VI.31`, *Ghosh 1950*; *Pushpendra Kumar 2006*) lies the *Rasa-sūtra*: ***`Vibhāvānubhāva-vyabhicāri-saṃyogād rasa-niṣpattiḥ`***—meaning **Rasa (`aesthetic essence`) arises when Triggers (`Vibhāvas`: hero, heroine, moonlight), Bodily Expressions (`Anubhāvas`: glances, tremor), and 33 Fleetings (`Vyabhicāribhāvas`: anxiety, shyness)** coalesce to awaken a cultivated spectator’s (**Sahṛdaya’s**) latent **Sthāyibhāva** (`love, courage, sorrow...`).
+At the core of Bharata’s *Nāṭyaśāstra* (`VI.31`, *Ghosh 1950*; *Pushpendra Kumar 2006*) lies the *Rasa-sūtra*: **`Vibhāvānubhāva-vyabhicāri-saṃyogād rasa-niṣpattiḥ`**—meaning **Rasa** (`aesthetic essence`) arises when **Triggers** (`Vibhāvas`: hero, heroine, moonlight), **Bodily Expressions** (`Anubhāvas`: glances, tremor), and **33 Fleetings** (`Vyabhicāribhāvas`: anxiety, shyness) coalesce to awaken a cultivated spectator’s (**Sahṛdaya’s**) latent **Sthāyibhāva** (`love, courage, sorrow...`).
 
 Crucially, raw personal **`Bhāva` (`e.g. Laukika *Śoka*/grief hurting one’s heart`) is NOT `Rasa`**! How then does watching Sītā’s banishment (**Karuṇa-Rasa**) delight rather than torture theater audiences? Pioneered by **Bhaṭṭanāyaka (`Bhāvakatva`)** and refined by **Abhinavagupta (`Vyañjanā / Abhivyakti`)**, **The Theory of Generalisation (`Sādhāraṇīkaraṇa`)** explains that verse, music, and dramatic stylization detach depicted events from private spatio-temporal ego bonds (*"neither threatening strictly ME nor alienating an enemy"*). Freed from greedy *Rajas/Tamas* self-concern, latent universal traces (*Vāsanās*) blossom effortlessly inside luminous empathetic awareness (**Alaukika Ānanda**).
 
@@ -799,7 +799,7 @@ Bharata’s cryptic *Saṃyogād* ("union") and *Niṣpattiḥ* ("arising") spar
 
 **Model Answer:**
 
-Classical *Alaṃkāra-śāstra* (`Seturaman 1992 Sec. II; Choudhary 2020`) analyzes poetic expression across **three semantic powers (*Śabda-Śaktis*)**: **Abhidhā** (`conventional literal denotation`), **Lakṣaṇā** (`secondary metaphor activated strictly when literal truth breaks down — *Mukhyārtha-bādha*, e.g. `"village ON the Ganges"` meaning `"riverbank"`), and **Vyañjanā (`Dhvani`)** (`irresistible suggestive resonance operating **even while literal sense stands intact**`!). Telling a cautious monk `"That fierce guarding dog got killed today by a proud river-thicket lion!"` holds 100% literal truth yet unmistakably warns via *Dhvani*: *"Stay out of that forest!"*
+Classical *Alaṃkāra-śāstra* (`Seturaman 1992 Sec. II; Choudhary 2020`) analyzes poetic expression across **three semantic powers (*Śabda-Śaktis*)**: **Abhidhā** (`conventional literal denotation`), **Lakṣaṇā** (secondary metaphor activated strictly when literal truth breaks down — *Mukhyārtha-bādha*, e.g. “village ON the Ganges” meaning “riverbank”), and **Vyañjanā (`Dhvani`)** (irresistible suggestive resonance operating **even while literal sense stands intact**!). Telling a cautious monk `"That fierce guarding dog got killed today by a proud river-thicket lion!"` holds 100% literal truth yet unmistakably warns via *Dhvani*: *"Stay out of that forest!"*
 
 Borrowing term and paradigm directly from grammarian **Bhartṛhari’s *Sphoṭa*** (`where one holistic timeless meaning bursts cleanly beyond transient phonetic sounds`), **Ānandavardhana** crowns **Rasa-dhvani** (`evoking emotion indirectly`) as `"the Soul of Poetry"`. When Nyāya-aligned critic **Mahimabhaṭṭa** claims *"Dhvani reduces merely to rapid logical **Inference (`Anumāna`)**"*, Dhvani defenders reply decisively: syllogistic inference delivers cool intellectual propositions (`"danger exists"`), whereas **Vyañjanā** unfolds immediate luminous empathy inseparable from aesthetic consciousness.
 

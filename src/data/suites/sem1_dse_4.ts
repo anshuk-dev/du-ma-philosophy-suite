@@ -83,7 +83,7 @@ const suite: CourseStudySuite = {
           layer1_whatIsIt:
             'In **Vākyapadīya Volume I (*Brahmakāṇḍa*)** (K. A. S. Iyer trans. 1965), fifth-century philosopher-grammarian **Bhartṛhari** advances one of linguistics’ boldest cognitive hypotheses (**Sphoṭa-vāda**): **thought and language are completely inseparable** (*"no cognition occurs in the world without being intertwined with word-meaning"* — *na so ’sti pratyayo loke yaḥ śabdānugamād ṛte*), and meaning flashes instantaneously as an **indivisible holistic unit (*Sphoṭa*)** rather than a loose chain of dead separate letter-sounds!',
           layer2_whyItMattersAndAnalogy:
-            'Pause and test an everyday perceptual paradox: when someone speaks the word **`"COW"`** (`/k/` $\\rightarrow$ `/aʊ/`), `/k/` completely vanishes in acoustic air before `/aʊ/` is even pronounced! At zero single physical millisecond are `/k/` and `/aʊ/` physically together in your ear! **So how on earth can dead fleeting sounds combine to flash the unified meaning `"cow"` inside your mind?!** Bhartṛhari solves this puzzle cleanly: fleeting physical breaths/syllables (`dhvani` / *nāda*) merely **manifest/awaken** a single, indivisible, latent **Sphoṭa** (`"bursting-forth"` of holistic verbal meaning) sitting timelessly inside consciousness—just as glancing successively at hazy brushstrokes suddenly bursts a coherent **painted portrait** into one clear holistic flash (`Vākyapadīya 1.82–89`)!',
+            'Pause and test an everyday perceptual paradox: when someone speaks the word **`"COW"`** (`/k/` → `/aʊ/`), `/k/` completely vanishes in acoustic air before `/aʊ/` is even pronounced! At zero single physical millisecond are `/k/` and `/aʊ/` physically together in your ear! **So how on earth can dead fleeting sounds combine to flash the unified meaning `"cow"` inside your mind?!** Bhartṛhari solves this puzzle cleanly: fleeting physical breaths/syllables (`dhvani` / *nāda*) merely **manifest/awaken** a single, indivisible, latent **Sphoṭa** (`"bursting-forth"` of holistic verbal meaning) sitting timelessly inside consciousness—just as glancing successively at hazy brushstrokes suddenly bursts a coherent **painted portrait** into one clear holistic flash (`Vākyapadīya 1.82–89`)!',
           layer3_deepMechanism:
             'Unpack Bhartṛhari’s **fourfold cognitive architecture of Language (*Vākyapadīya* Vol. I)**:\n**(1) *Śabda-Brahman / Śabda-Tattva* (`1.1–2`):** Word-Principle itself is ultimate conscious reality, out of which cosmos and cognition differentiate.\n**(2) Three Tiers of Speech Manifestation (*1.142–144*):** Language descends smoothly from silent un-differentiated **Paśyantī** (*intuitive holistic flash*), through inner conceptual **Madhyamā** (*silent mental syntax devoid of audible air*), down into audible physical syllables **Vaikharī** (*spoken out loud sequentially in time*).\n**(3) Sequential Sounds (*Prākṛta-Dhvani*) vs. Timeless Meaning-Unit (*Sphoṭa*):** Individual phonemes don’t contain isolated drops of meaning (`like building bricks`)! Instead, **every successive phoneme deposits a cumulative mental trace (*saṃskāra*)**, gradually clarifying the mind until the indivisible **Sentence-Sphoṭa (`Akhaṇḍa-pakṣa`)** flashes whole in one intuitive **Pratibhā** (*holistic grasp of meaning*)!\n**(4) Pre-Conceptual Innate Linguistic Cognition (*Chomsky Connection*):** Babies and birds display innate purposeful intuition (*pratibhā*) intertwined with deep pre-verbal linguistic potency—bridging cleanly to **Chomsky’s tacit/unconscious universal linguistic knowledge** (*Suggested Readings #22–23*)!',
           layer4_dialecticalObjections:
@@ -108,7 +108,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             'Surgical Reading Trap (`Brough 1953`): **NEVER claim Brough equates *Sphoṭa* purely with Patañjali’s physical sound-loudness OR with "mystical silence"**! Brough painstakingly proves **(a)** Patañjali’s *sphoṭa* is the **invariant phonological type** vs. variable duration (*dhvani*), **(b)** Bhartṛhari expands it into **indivisible *Sentence-Sphoṭa* (`Vākya-sphoṭa`)**, and **(c)** *Vaikṛta-dhvani* covers purely speaker-specific speed/pitch after *Prākṛta-dhvani* conveys the core form!',
           primarySource: 'John Brough, "Some Indian Theories of Meaning" (TPS 52, 1953, pp. 161–176)',
-          recallAnchor: '**Brough (1953)** rescues *Sphoṭa* from "mysticism": **Patañjali** (`phonological type`) $\\rightarrow$ **Bhartṛhari** (`indivisible Sentence-Sphoṭa`), splitting *Prākṛta-dhvani* (`core pattern`) from *Vaikṛta-dhvani* (`speaker speed/accent`).',
+          recallAnchor: '**Brough (1953)** rescues *Sphoṭa* from "mysticism": **Patañjali** (`phonological type`) → **Bhartṛhari** (`indivisible Sentence-Sphoṭa`), splitting *Prākṛta-dhvani* (`core pattern`) from *Vaikṛta-dhvani* (`speaker speed/accent`).',
         },
       ],
       argumentReconstructions: [
@@ -197,13 +197,13 @@ const suite: CourseStudySuite = {
           layer2_whyItMattersAndAnalogy:
             'Look closely at **one flaming drop of sunset orange lighting your teacup right now**: your direct visual sense (*pratyakṣa*) captures that unrepeatable flash instantaneously without saying `"cup"` or `"orange"`. The millisecond you open your mouth and say **"This is orange,"** notice what happened! Your voice just lumped that utterly unique one-off shimmer into a **generic mental bucket (`"orange"`)** shared with a million plastic cones and ripe tangerines across centuries! Dignāga proves **language CANNOT directly name unique reality (`Svalakṣaṇa`)**—every word operates like an abstract map classification inside **conceptual inference (`Sāmānya-lakṣaṇa`)**!',
           layer3_deepMechanism:
-            'Contrast Dignāga’s **Radical Epistemic Bifurcation (*Pramāṇa-vyavasthā*)**:\n- **Perceptual Pole (*Pratyakṣa* $\\rightarrow$ *Svalakṣaṇa*):** Grasps momentary, spatially/temporally unique efficient particulars (*arthakriyā-samartha* — e.g., real fire burning skin!). Zero concepts, zero names, zero universals (*kalpanāpoḍha*).\n- **Conceptual/Linguistic Pole (*Anumāna* $\\rightarrow$ *Sāmānya-lakṣaṇa*):** Concepts and words (`"cow"`, `"blue"`) operate completely inside **thought-constructions (*vikalpa*)**. Why does Dignāga place **Śabda (*Verbal Testimony*) inside *Anumāna* (`Ch. V, verse 1`)**? Because hearing `"cow"` functions identically to seeing smoke: the word-mark **infers** the speaker’s communicative exclusion (`"excluding non-cows"`) via established linguistic convention (*saṃketa*), rather than perceiving any positive Platonic Universal (`gotva`) sitting in grass!',
+            'Contrast Dignāga’s **Radical Epistemic Bifurcation (*Pramāṇa-vyavasthā*)**:\n- **Perceptual Pole (*Pratyakṣa* → *Svalakṣaṇa*):** Grasps momentary, spatially/temporally unique efficient particulars (*arthakriyā-samartha* — e.g., real fire burning skin!). Zero concepts, zero names, zero universals (*kalpanāpoḍha*).\n- **Conceptual/Linguistic Pole (*Anumāna* → *Sāmānya-lakṣaṇa*):** Concepts and words (`"cow"`, `"blue"`) operate completely inside **thought-constructions (*vikalpa*)**. Why does Dignāga place **Śabda (*Verbal Testimony*) inside *Anumāna* (`Ch. V, verse 1`)**? Because hearing `"cow"` functions identically to seeing smoke: the word-mark **infers** the speaker’s communicative exclusion (`"excluding non-cows"`) via established linguistic convention (*saṃketa*), rather than perceiving any positive Platonic Universal (`gotva`) sitting in grass!',
           layer4_dialecticalObjections:
             '**Nyāya Realists (`Uddyotakara`)** and **Mīmāṃsakas (`Kumārila`)** attack this stark split fiercely: **(1)** *"Look outside!* Saying `Bring the cow!` isn’t inferring invisible abstractions—we perceive real **cow-ness (`gotva`) directly in the animal** (**Savikalpaka Pratyakṣa**)!"* **(2)** If words never touch real particulars (`svalakṣaṇas`), **how does listening to `"Don’t step in that fire!"` successfully save real flesh-and-blood walkers from getting burned?!** Dignāga (and later Dharmakīrti) replies via **indirect causal pragmatic efficiency**: although `"fire"` directly triggers an abstract mental rule (`excluding non-fire`), that conceptual sign guides practical bodily action cleanly toward real `svalakṣaṇa` embers (**pramāṇa-phala via indirect pragmatic coordination**)!',
           layer5_expertFrontierAndTrap:
             'Crucial Unit 2 Framing Guard: **Observe *Pramāṇa-vyavasthā* vs. *Pramāṇa-samplava* (`from DSC 4`!)**: Nyāya holds *perception, inference, and word* can all grasp the *very same pot* (**pramāṇa-samplava**); **Dignāga insists *Pratyakṣa* (`only svalakṣaṇa`) and *Anumāna/Language* (`only sāmānya-lakṣaṇa`) occupy mutually exclusive domains (`pramāṇa-vyavasthā`)**—AND Dignāga reduces **Words (*Śabda*) completely into Inference (*Anumāna*)** inside Ch. V (`Anyāpoha`)!',
           primarySource: 'Dignāga, Pramāṇasamuccaya Ch. V (Hayes 1988, pp. 252–308; Ole Holten Pind 2015)',
-          recallAnchor: '**Pratyakṣa** $\\rightarrow$ ineffable **Svalakṣaṇa** (`real efficient particular`); **Language/Inference** $\\rightarrow$ conceptual **Sāmānya-lakṣaṇa** (`Pratyakṣa ≠ Language` = **Pramāṇa-vyavasthā**).',
+          recallAnchor: '**Pratyakṣa** → ineffable **Svalakṣaṇa** (`real efficient particular`); **Language/Inference** → conceptual **Sāmānya-lakṣaṇa** (`Pratyakṣa ≠ Language` = **Pramāṇa-vyavasthā**).',
         },
         {
           id: 'u2_c2',
@@ -212,7 +212,7 @@ const suite: CourseStudySuite = {
           layer1_whatIsIt:
             'In **Chapter V (*Anyāpoha-pariccheda*)** of *Pramāṇasamuccaya* (Hayes 1988; Pind 2015), Dignāga faces a tough puzzle: *"Since you Buddhists fiercely deny real Platonic Universals (`sāmānya / jāti` like `cowness`), how does the word `"cow"` refer coherently to millions of brown, black, and spotted cows without collapsing into endless ambiguity?"* Dignāga’s genius answer is **Anyāpoha** (**"Exclusion of the Other / Non-X"**): the word `"cow"` never denotes a positive metaphysical universal `Cow-ness`; it functions purely by **differentiating/excluding everything that is NOT a cow (*apoha* of *a-go* / non-cow)**!',
           layer2_whyItMattersAndAnalogy:
-            'Think of how **modern digital search filters or border customs work**: imagine you need to pull up only ripe mangoes out of an infinite messy cosmic orchard without ever creating an eternal spooky ghost called `"Mango-hood."` Every word draws a **negative fence (`excluding non-X`)**: calling something `"tree"` doesn’t reveal some mysterious inner Platonic Tree-Spirit; it simply **walls off rocks, dogs, clouds, and houses (`"non-trees"`)**—just like **Saussure’s negative differential value (`Unit 1 DSC 9`)** centuries before structuralism! Even better, it explains **why calling an individual *"blue lotus"* smoothly adds two compatible exclusions** (`not-non-blue` $\\cap$ `not-non-lotus` $\\rightarrow$ **sāmānādhikaraṇya / coreference**)!',
+            'Think of how **modern digital search filters or border customs work**: imagine you need to pull up only ripe mangoes out of an infinite messy cosmic orchard without ever creating an eternal spooky ghost called `"Mango-hood."` Every word draws a **negative fence (`excluding non-X`)**: calling something `"tree"` doesn’t reveal some mysterious inner Platonic Tree-Spirit; it simply **walls off rocks, dogs, clouds, and houses (`"non-trees"`)**—just like **Saussure’s negative differential value (`Unit 1 DSC 9`)** centuries before structuralism! Even better, it explains **why calling an individual *"blue lotus"* smoothly adds two compatible exclusions** (`not-non-blue` ∩ `not-non-lotus` → **sāmānādhikaraṇya / coreference**)!',
           layer3_deepMechanism:
             'Master **Dignāga’s three-part *Anyāpoha* semantics** (`Pind 2015` / `Hayes 1988` Ch. VII):\n**(1) Positive Refutation of Realist *Jāti* (`Universals`):** If real `cowness` were a single whole sitting inside Cow-1 and Cow-2 simultaneously, cutting Cow-1’s horn or Cow-1 dying would shatter `cowness` everywhere—and `"being present inside infinite distinct bodies without moving"` produces absurd spatial paradoxes (`Pind 2015`!). Nor can a speaker learn all infinite individual cows (`ānantya`) or avoid erratic drift (`vyabhicāra`).\n**(2) Negative Signification (*Anyāpoha* as Inferential Fence):** Therefore, just as a **smoke-mark** establishes fire purely by excluding **non-fire places (`lake`)** without seeing *everything* about fire, the word **`"cow"` expresses its own meaning *solely via exclusion of other things* (*svārtha-anyāpoha*, PS V.1)**!\n**(3) Solving Tree-Nesting Hierarchy (`Śiṃśapā / Tree` Inclusion via Negative Rules):** Notice how `"Śiṃśapā"` (a specific tree species) entails `"Tree"`, yet `"Tree"` does not entail `"Śiṃśapā"`: Dignāga proves **excluding *non-tree* includes excluding *non-śiṃśapā*** (`negative subset logic`—operating purely via semantic exclusion without touching real Platonic tree-essences!).',
           layer4_dialecticalObjections:
@@ -328,11 +328,11 @@ const suite: CourseStudySuite = {
           layer3_deepMechanism:
             'Trace **Ānandavardhana’s systematic triad of verbal powers** (*Dhvanyāloka*, Uddyota I–II):\n**(1) *Abhidhā* (*Vācyārtha* — Literal Meaning):** Direct conventional dictionary bond uniting word and object (`requires *saṃketa* convention`).\n**(2) *Lakṣaṇā* (*Lakṣyārtha* — Secondary / Figurative Indication):** Kicks in **strictly when literal sense crashes into impossibility (*mukhyārtha-bādha*)**! Example: *"A village on the Ganges (`Gaṅgāyāṃ ghoṣaḥ`)"*—you cannot build mud huts *inside flowing water*, so *lakṣaṇā* transfers `"Ganges"` to **`"bank of the Ganges"`**.\n**(3) *Vyañjanā / Dhvani* (*Vyaṅgyārtha* — Poetic Suggestion):** Starts *after* *Abhidhā* or *Lakṣaṇā* completes! Even in *"Village on the Ganges,"* **why** say `"on the Ganges"` instead of literally saying `"on the riverbank"`?! To **suggest (*vyañjanā*)** overflowing **sacred purity and cool breeze (`śaitya–pāvanatva`)**—something *Abhidhā* leaves lifeless and *Lakṣaṇā* cannot carry (`since *lakṣaṇā* already exhausted itself swapping water for bank`!). **Criterion for Supreme *Dhvani* Poetry (`1.13`):** Where *literal words subordinate their own primary beauty* like a modest servant solely to **manifest suggested resonance (`vyaṅgya`)**, true **Dhvani** shines!',
           layer4_dialecticalObjections:
-            '**Logicians & Mīmāṃsakas (`Mahimabhaṭṭa` in *Vyaktiviveka*, plus Nyāya/Prābhākaras)** launch two aggressive reductions against *Vyañjanā*: **(1)** **Reduction to *Anumāna* (Inference):** When `"Village on the Ganges"` makes us notice *sacred coolness*, isn’t that simply a rapid **logical inference** (*"Close to cold sacred river $\\rightarrow$ therefore cool and pure!"*)—needing zero mysterious extra semantic power?! **(2)** **Reduction to *Lakṣaṇā* (`Dīrgha-vyāpāra`):** Why not widen secondary metaphor itself to grab coolness too? Ānandavardhana & Abhinavagupta (*Locana*) refute both crisply: *Inference requires invariant universal concomitance (**vyāpti**)*, yet poetic suggestion works beautifully *even over unique probabilities, ambiguous ironies, and fleeting moods where zero strict logical invariances exist* (``"My mother-in-law lives on poison ivy; walk carefully guest!"` suggests romantic invitation vs. danger purely contextually—never by syllogism!`)!',
+            '**Logicians & Mīmāṃsakas (`Mahimabhaṭṭa` in *Vyaktiviveka*, plus Nyāya/Prābhākaras)** launch two aggressive reductions against *Vyañjanā*: **(1)** **Reduction to *Anumāna* (Inference):** When `"Village on the Ganges"` makes us notice *sacred coolness*, isn’t that simply a rapid **logical inference** (*"Close to cold sacred river → therefore cool and pure!"*)—needing zero mysterious extra semantic power?! **(2)** **Reduction to *Lakṣaṇā* (`Dīrgha-vyāpāra`):** Why not widen secondary metaphor itself to grab coolness too? Ānandavardhana & Abhinavagupta (*Locana*) refute both crisply: *Inference requires invariant universal concomitance (**vyāpti**)*, yet poetic suggestion works beautifully *even over unique probabilities, ambiguous ironies, and fleeting moods where zero strict logical invariances exist* (``"My mother-in-law lives on poison ivy; walk carefully guest!"` suggests romantic invitation vs. danger purely contextually—never by syllogism!`)!',
           layer5_expertFrontierAndTrap:
             'Double Exam Trap in *Dhvanyāloka*: **(1) *Dhvani* Meaning-Shift (`Unit 1 Bhartṛhari` vs. `Unit 3 Ānandavardhana`):** Remember Bhartṛhari used *dhvani* for **raw physical noise revealing *sphoṭa***; Ānandavardhana turns the metaphor proudly upside down—**poetry’s printed words act like *dhvani* sounding *suggested resonance (`Vyaṅgya`)*, crowning the entire poem `Dhvani` (`Suggested Meaning`)**! **(2) Do NOT collapse *Dhvani* into *Lakṣaṇā*!** *Lakṣaṇā* activates *only* when literal grammar fails (`"on the water"`), whereas *Dhvani* operates flawlessly even when literal meaning stays **100% intact** (`"The Sun has set"`)!',
           primarySource: 'Ānandavardhana, Dhvanyāloka (Uddyota I; Ingalls, Masson & Patwardhan trans. 1990 / Krishnamoorthy 1974)',
-          recallAnchor: '**Abhidhā** (`dictionary literal`) $\\rightarrow$ **Lakṣaṇā** (`shift when literal fails: *village on Ganges*`) $\\rightarrow$ **Vyañjanā / Dhvani** (`coolness/sanctity resonance even when literal holds!`).',
+          recallAnchor: '**Abhidhā** (`dictionary literal`) → **Lakṣaṇā** (`shift when literal fails: *village on Ganges*`) → **Vyañjanā / Dhvani** (`coolness/sanctity resonance even when literal holds!`).',
         },
         {
           id: 'u3_c2',
@@ -376,13 +376,13 @@ const suite: CourseStudySuite = {
           proponent: 'Ānandavardhana (assisted by Abhinavagupta’s Locana)',
           sourceWork: 'Dhvanyāloka (Uddyota I; Ingalls 1990)',
           premises: [
-            'P1: **Literal Denotation (*Abhidhā*)** conveys strictly socially fixed conventional dictionary meanings (`"The Sun has set"` $\\rightarrow$ evening solar horizon), utterly indifferent to opposing contextual intents of thief, devotee, or lover.',
+            'P1: **Literal Denotation (*Abhidhā*)** conveys strictly socially fixed conventional dictionary meanings (`"The Sun has set"` → evening solar horizon), utterly indifferent to opposing contextual intents of thief, devotee, or lover.',
             'P2: **Secondary Metaphor (*Lakṣaṇā*)** operates *exclusively* when literal primary sense faces concrete blockage (*mukhyārtha-bādha*, e.g. `"village on the water"` shifting cleanly to `"bank"`), and terminates the instant the concrete referent (`bank`) stabilizes.',
             'P3: Yet sentences with **unblocked literal sense** (`"The Sun has set"`) and metaphorical sentences (`"village on the Ganges"`) convey rich additional resonance (*romantic secrecy, sacred coolness & purity*) impossible for literal dictionaries or referent-transfers to supply alone.',
           ],
           bridgeRule: 'Functional Differentiation Criterion: Where an undeniable experiential meaning-effect (`rasa, vastu, alaṅkāra resonance`) survives untouched even after *Abhidhā* and *Lakṣaṇā* have fully spent their semantic conditions, an irreducible **third linguistic potency (*Vyañjanā*)** must operate.',
           conclusion: 'C: **Dhvani / Vyañjanā** is an autonomous, supreme semantic–cognitive faculty foundational to poetry and non-literal human thought.',
-          classicObjection: 'Mahimabhaṭṭa (`Vyaktiviveka`) asserts that *"coolness on the riverbank"* is simply rapid causal **inference (*anumāna*)** (*"Everything beside the Ganges is cold/sacred; the village is beside the Ganges $\\therefore$ cool"*), needing no *Vyañjanā*!',
+          classicObjection: 'Mahimabhaṭṭa (`Vyaktiviveka`) asserts that *"coolness on the riverbank"* is simply rapid causal **inference (*anumāna*)** (*"Everything beside the Ganges is cold/sacred; the village is beside the Ganges ∴ cool"*), needing no *Vyañjanā*!',
           counterReply: 'Abhinavagupta replies that **inference fails without fixed universal concomitance (`vyāpti`)**, whereas `"The Sun has set"` suggests opposite contextual truths across speaker–hearer moods, and **aesthetic *Rasa*** must be *savored directly* rather than reasoned third-personally.',
         },
         {
@@ -406,7 +406,7 @@ const suite: CourseStudySuite = {
           term: 'Abhidhā, Lakṣaṇā & Vyañjanā (*Dhvani*)',
           tradition: 'Indian Poetics & Semantics (Dhvanyāloka)',
           literalMeaning: 'Literal denotation, secondary metaphor, & suggestive resonance',
-          technicalMeaning: 'Tripartite verbal powers: *Abhidhā* gives fixed literal meaning; *Lakṣaṇā* repairs literal blocks (`"village on Ganges"` $\\rightarrow$ bank); **Vyañjanā / Dhvani** suggests *unstated facts, figures, or aesthetic Rasa*.',
+          technicalMeaning: 'Tripartite verbal powers: *Abhidhā* gives fixed literal meaning; *Lakṣaṇā* repairs literal blocks (`"village on Ganges"` → bank); **Vyañjanā / Dhvani** suggests *unstated facts, figures, or aesthetic Rasa*.',
           contrastTerm: 'Mahimabhaṭṭa’s *Anumiti* (Reduction of Dhvani to Inference)',
           sourceAnchor: 'Ānandavardhana, Dhvanyāloka, Uddyota I',
         },
@@ -583,7 +583,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Read together as prescribed in Unit 1, *Aṣṭādhyāyī* `5.2.93` + *Śatapatha* `6.1.1.2` provide one of Sanskrit’s richest mind-science links: senses are *indriyas* precisely because they function as **`indraliṅgam`** (`epistemic signs inferring inner Indra = radiant Prāṇa/Ātman`), **`indradṛṣṭam`**, **`indrasṛṣṭam`**, **`indrajuṣṭam`**, and **`indradattam`**!',
         teachingTakeaway:
-          '*Indriya* (`5.2.93` + *Śatapatha `6.1.1.2`*) $\\rightarrow$ senses serve as epistemic marks (`liṅga`) of **Indra = inner *Prāṇa / Self***!',
+          '*Indriya* (`5.2.93` + *Śatapatha `6.1.1.2`*) → senses serve as epistemic marks (`liṅga`) of **Indra = inner *Prāṇa / Self***!',
         distractorAnalysis: {
           1: {
             trapName: 'Superficial Mythologizing',
@@ -669,7 +669,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Bhartṛhari’s classic anti-atomist argument (*Vākyapadīya* I.75–92): sequential syllables never physically overlap in time—yet meaning flashes cleanly as one unified whole (**Sphoṭa / Pratibhā**) across **Vaikharī → Madhyamā → Paśyantī**, manifested step-by-step like a clear portrait emerging from quick glances!',
         teachingTakeaway:
-          '**Vanishing sounds cannot pile like physical bricks** $\\rightarrow$ they merely **manifest indivisible *Sphoṭa*** inside holistic awareness!',
+          '**Vanishing sounds cannot pile like physical bricks** → they merely **manifest indivisible *Sphoṭa*** inside holistic awareness!',
         distractorAnalysis: {
           0: {
             trapName: 'Phonetic Fabrication',
@@ -843,7 +843,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Chapter V (`PS V.1–36`) shows Dignāga escaping realist `jāti` via **negation of complements (*anyāpoha*)**—handling nested inclusion (`Śiṃśapā ⊂ Tree`) and coreference (`"blue lotus"`) cleanly, while inviting Kumārila’s sharp **circularity objection** (`you need positive "cow" to define "non-cow"!`) that later Buddhists (`Śāntarakṣita / Ratnakīrti`) answer by distinguishing positive *mental appearance (`pratibhāsa`)* from negative *ontological reference*!',
         teachingTakeaway:
-          '**Anyāpoha** (`excluding non-X`) $\\leftrightarrow$ **Kumārila’s Circularity (`a-go` requires `go`!)** $\\rightarrow$ Later Buddhist **Pratibhāsa + Apoha** resolution.',
+          '**Anyāpoha** (`excluding non-X`) ↔ **Kumārila’s Circularity (`a-go` requires `go`!)** → Later Buddhist **Pratibhāsa + Apoha** resolution.',
         distractorAnalysis: {
           0: {
             trapName: 'School Flip',
@@ -886,7 +886,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Amir & Firestone (2025) surgically challenge the famous `Henrich (2010) / Segall (1966)` claim that non-WEIRD populations escape the Müller-Lyer illusion due to lacking rectangular `"carpentered"` architecture: once methodological errors and noisy small-N biases are fixed, **universal visual susceptibility** stands firm—reinforcing **Fodorian perceptual encapsulation (`knowledge doesn’t dissolve the illusion`)**!',
         teachingTakeaway:
-          '**Amir & Firestone (2025)**: Fix historic measurement flaws $\\rightarrow$ **Müller-Lyer is NOT purely WEIRD**; evolved modular vision resists explicit knowledge!',
+          '**Amir & Firestone (2025)**: Fix historic measurement flaws → **Müller-Lyer is NOT purely WEIRD**; evolved modular vision resists explicit knowledge!',
         distractorAnalysis: {
           1: {
             trapName: 'Crude Field-Stereotype',
@@ -961,7 +961,7 @@ const suite: CourseStudySuite = {
         questionType: 'Assertion-Reason',
         topic: 'Dignāga: Exclusion Tree Hierarchy (Śiṃśapā vs. Tree)',
         sourceAnchor: 'Dignāga, Pramāṇasamuccaya V (Hayes 1988; Pind 2015)',
-        stem: '**Assertion (A):** Under Dignāga’s *Anyāpoha* semantics, saying `"This is a Śiṃśapā (rosewood tree)"` automatically justifies saying `"This is a Tree"` without invoking Platonic overlapping Real Universals (`Śiṃśapātva` inside `Vṛkṣatva`).\n**Reason (R):** Because the semantic exclusion of **non-Śiṃśapās** strictly contains everything excluded by **non-Trees** (`Wait`: check direction! The complement **Non-Tree $\\subseteq$ Non-Śiṃśapā**!), **excluding non-Śiṃśapās automatically succeeds in excluding all non-Trees (`whereas "Tree" fails to entail "Śiṃśapā"`!)**.',
+        stem: '**Assertion (A):** Under Dignāga’s *Anyāpoha* semantics, saying `"This is a Śiṃśapā (rosewood tree)"` automatically justifies saying `"This is a Tree"` without invoking Platonic overlapping Real Universals (`Śiṃśapātva` inside `Vṛkṣatva`).\n**Reason (R):** Because the semantic exclusion of **non-Śiṃśapās** strictly contains everything excluded by **non-Trees** (`Wait`: check direction! The complement **Non-Tree ⊆ Non-Śiṃśapā**!), **excluding non-Śiṃśapās automatically succeeds in excluding all non-Trees (`whereas "Tree" fails to entail "Śiṃśapā"`!)**.',
         options: [
           'Both (A) and (R) are true, and (R) captures Dignāga’s exact negative set-inclusion logic.',
           '(A) is false, because Dignāga denies rosewood (`Śiṃśapā`) has any semantic connection to `"Tree."`',
@@ -972,7 +972,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Check the crisp Boolean beauty of Dignāga’s `PS V` complement logic! Since `Śiṃśapā ⊂ Tree`, flipping complements reverses inclusion: **`Non-Tree ⊂ Non-Śiṃśapā`**! Thus anything excluding every *non-Śiṃśapā* automatically rules out every *non-tree* too (*accounting cleanly for asymmetric class inclusion purely by exclusion without Platonic universals!*).',
         teachingTakeaway:
-          '`Śiṃśapā ⊂ Tree` $\\iff$ `Non-Tree ⊂ Non-Śiṃśapā` $\\rightarrow$ Excluding `Non-Śiṃśapā` automatically excludes `Non-Tree` (*without Platonic `Jāti`!*).',
+          '`Śiṃśapā ⊂ Tree` ↔ `Non-Tree ⊂ Non-Śiṃśapā` → Excluding `Non-Śiṃśapā` automatically excludes `Non-Tree` (*without Platonic `Jāti`!*).',
         distractorAnalysis: {
           1: {
             trapName: 'Semantic Nihilism Myth',
@@ -1010,7 +1010,7 @@ const suite: CourseStudySuite = {
         options: [
           'Lakṣaṇā works strictly inside music concerts, whereas Dhvani operates exclusively inside legal contracts.',
           'Both Dhvani and Lakṣaṇā reduce completely to literal dictionary **Abhidhā** without poetic nuance.',
-          '**Lakṣaṇā** activates solely when literal primary sense fails (`"on Ganges water"` $\\rightarrow$ `"riverbank"`), exhausting itself once the bank is indicated; **Vyañjanā / Dhvani** begins *after* literal or figurative senses settle—awakening **unspoken purity/coolness** (or contextual intent in *"The Sun has set"* where zero literal error occurred!).',
+          '**Lakṣaṇā** activates solely when literal primary sense fails (`"on Ganges water"` → `"riverbank"`), exhausting itself once the bank is indicated; **Vyañjanā / Dhvani** begins *after* literal or figurative senses settle—awakening **unspoken purity/coolness** (or contextual intent in *"The Sun has set"* where zero literal error occurred!).',
           'Dhvani operates strictly when poets misspell Sanskrit words intentionally.',
         ],
         correctIndex: 2,
@@ -1223,7 +1223,7 @@ const suite: CourseStudySuite = {
         questionType: 'Primary-Text',
         topic: 'Sablé-Meyer et al. (2022): Geometric Language of Thought & MDL',
         sourceAnchor: 'Sablé-Meyer, Ellis, Tenenbaum & Dehaene (2022), Cognitive Psychology 139',
-        stem: 'In **Sablé-Meyer, Ellis, Tenenbaum & Dehaene (2022)**, what **central empirical finding** emerges when testing geometric oddball detection across 11 quadrilateral types (*square $\\rightarrow$ irregular quadrilateral*)?',
+        stem: 'In **Sablé-Meyer, Ellis, Tenenbaum & Dehaene (2022)**, what **central empirical finding** emerges when testing geometric oddball detection across 11 quadrilateral types (*square → irregular quadrilateral*)?',
         options: [
           'Humans and deep Convolutional Neural Networks (`CNNs`) struggle hardest on regular squares while acing random jagged quadrilaterals effortlessly.',
           'Baboons show vastly stronger symbolic geometric complexity sensitivity than human preschoolers and French adults.',
@@ -1759,7 +1759,7 @@ const suite: CourseStudySuite = {
           'Svaśabda-vācyatva failure / Rasa',
         ],
         answerOutline: [
-          'Define **Abhidhā** (`fixed dictionary literal sense`) and **Lakṣaṇā** (`shift triggered strictly by literal impossibility: "village on the Ganges"` $\\rightarrow$ riverbank).',
+          'Define **Abhidhā** (`fixed dictionary literal sense`) and **Lakṣaṇā** (`shift triggered strictly by literal impossibility: "village on the Ganges"` → riverbank).',
           'Define **Vyañjanā / Dhvani** (`suggestion radiating even without literal blockage`, e.g., *"The Sun has set"* or coolness/sanctity over the riverbank).',
           'Explain why naming `"grief"` directly (*svaśabda-vācyatva*) leaves readers unmoved—whereas **Rasa-dhvani** transforms situations (`Krauñca śoka → śloka`) into universalized aesthetic bliss.',
         ],

@@ -74,7 +74,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             'Two Classic Hobbes Exam Traps:\n1. **Sovereign Is NOT a Party to the Covenant (`Ch. 18`):** Never write *"The King signed a contract with citizens to protect them"*! In Commonwealth by Institution, **citizens contract strictly with EACH OTHER** to empower the Sovereign—which is *precisely why* the Sovereign cannot formally commit a breach of covenant!\n2. **Acquisition Counts as Valid Contract (`Ch. 20` note / Ch. 17):** Even submission out of fear (*conquest*) creates valid sovereignty for Hobbes because **fear and liberty are wholly compatible**!',
           primarySource: 'Thomas Hobbes, Leviathan (Part II, Ch. 17–18, C. B. Macpherson Ed., 1985)',
-          recallAnchor: 'Hobbes Ch. 17–18: *"Covenants without the sword are but words"* $\\rightarrow$ mutual **Authorization** (`Sovereign ≠ contracting party`, `indivisible rights`).',
+          recallAnchor: 'Hobbes Ch. 17–18: *"Covenants without the sword are but words"* → mutual **Authorization** (`Sovereign ≠ contracting party`, `indivisible rights`).',
         },
         {
           id: 'u1_c2',
@@ -203,7 +203,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             'Classic Locke Exam Precision: **NEVER say Locke claims private land requires the explicit unanimous contract of humanity!** Solving Filmer’s dilemma *without requiring universal consent* is literally the **whole point** of Ch. 5 (§28–29): **labor-mixing creates an individual natural right BEFORE any government or social contract forms**, which is why protecting pre-political **Property** (`Life, Liberty, Estate`) becomes the supreme purpose constraining government!',
           primarySource: 'John Locke, Second Treatise of Civil Government, Ch. 5 ("Of Property", §§25–35, Sherman Ed.)',
-          recallAnchor: 'Problem: Original Common without global consent? $\\rightarrow$ **Self-ownership** + **Labor-mixing** bounded initially by **Enough-and-as-good**, **No Spoilage**, and labor (`watch "turfs my servant has cut"` in §28!).',
+          recallAnchor: 'Problem: Original Common without global consent? → **Self-ownership** + **Labor-mixing** bounded initially by **Enough-and-as-good**, **No Spoilage**, and labor (`watch "turfs my servant has cut"` in §28!).',
         },
         {
           id: 'u2_c2',
@@ -220,7 +220,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             'Major Ch. 5 Contrast Trap: **Wait—does Locke say inequality begins *after* Parliament passes laws?** **NO!** In **§50**, Locke expressly proves that **disproportionate unequal accumulation arises *inside the State of Nature* via *tacit consent to money***—**independent of and prior to political society**, forcing government afterward merely to regulate and secure already-unequal property rights!',
           primarySource: 'John Locke, Second Treatise of Civil Government, Ch. 5 (§§36–51, Sherman Ed.)',
-          recallAnchor: 'Invention of **non-spoilable Money** + **higher commercial yield (`day-labourer vs. King`)** + **tacit consent to inequality (§50)** $\\rightarrow$ justifies **pre-political capitalist accumulation**.',
+          recallAnchor: 'Invention of **non-spoilable Money** + **higher commercial yield (`day-labourer vs. King`)** + **tacit consent to inequality (§50)** → justifies **pre-political capitalist accumulation**.',
         },
         {
           id: 'u2_c3',
@@ -349,7 +349,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             'Precision Quote & Concept Guard: **Notice TWO subtle *Gotha* facts students constantly get backwards:** **(1)** In the **First Phase** of communism, individuals do **NOT** receive whatever they need—they are still paid **strictly proportionally to labor contributed** (*after* collective deductions); **(2)** Marx explicitly proves why **every abstract "equal right" (`treating unequals identically`) structurally generates real inequality**—precisely why pure formal equality must eventually be transcended!',
           primarySource: 'Karl Marx, "Critique of the Gotha Programme" (1996, pp. 214–216)',
-          recallAnchor: '**Phase 1**: Labor-equivalent vouchers = still **Bourgeois Equal Right** (`unequal people $\\rightarrow$ unequal outcomes`). **Phase 2**: Ends mental/manual split, labor = **prime want** $\\rightarrow$ **Ability to Needs**.',
+          recallAnchor: '**Phase 1**: Labor-equivalent vouchers = still **Bourgeois Equal Right** (`unequal people → unequal outcomes`). **Phase 2**: Ends mental/manual split, labor = **prime want** → **Ability to Needs**.',
         },
         {
           id: 'u3_c3',
@@ -591,7 +591,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Chapter 18 makes this legal asymmetry crystal clear: because every citizen covenants **with every other citizen** (*"I authorize this sovereign provided you do"*), the Sovereign never makes a reciprocal conditional promise *to* subjects—meaning **"there can happen no breach of covenant on the part of the Sovereign,"** and accusing the Sovereign of injustice accuses *oneself* as author!',
         teachingTakeaway:
-          'Hobbes Ch. 18: **Citizens contract with EACH OTHER** $\\rightarrow$ **Sovereign stands outside the covenant**!',
+          'Hobbes Ch. 18: **Citizens contract with EACH OTHER** → **Sovereign stands outside the covenant**!',
         distractorAnalysis: {
           1: {
             trapName: 'Divine-Right Confusion',
@@ -808,7 +808,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Locke’s §§25–30 directly defeat **Sir Robert Filmer’s** royalist trap ("Wait—if Adam didn’t leave property to kings, wouldn’t common-gift require everyone’s signed permission before eating an acorn, starving humanity?"). Mixing one’s owned **labor** breaks the deadlock pre-politically!',
         teachingTakeaway:
-          '**Original Common** + **No Global Consent Needed** = **Self-Ownership $\\rightarrow$ Labor-Mixing** (**pre-political right**)!',
+          '**Original Common** + **No Global Consent Needed** = **Self-Ownership → Labor-Mixing** (**pre-political right**)!',
         distractorAnalysis: {
           0: {
             trapName: 'Filmerian Opponent Trap',
@@ -851,7 +851,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Locke’s §46–50 hinge directly transforms Ch. 5 from small egalitarian foraging into commercial capitalism: non-perishable **gold/silver** lets one justly amass vast estates (*selling surplus grain for permanent coin without wasting food!*), establishing **tacit consent to disproportionate and unequal possession** (`§50`).',
         teachingTakeaway:
-          'Money = **spoils-free store of value** $\\rightarrow$ legitimates **disproportionate unequal accumulation (§50)** prior to State legislation!',
+          'Money = **spoils-free store of value** → legitimates **disproportionate unequal accumulation (§50)** prior to State legislation!',
         distractorAnalysis: {
           0: {
             trapName: 'Egalitarian Inversion',
@@ -937,7 +937,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Locke’s §§37–43 contrasts *"waste lands of America"* (*where "a king of a large and fruitful territory feeds, lodges, and is clad worse than a day-labourer in England"*) against enclosed Devonshire farms. Postcolonial scholars (`James Tully, Bhikhu Parekh`) demonstrate how this productivity criterion anchored *terra nullius* colonial dispossession.',
         teachingTakeaway:
-          'Locke’s §37–41: **Commercial cultivation = Improvement**; **Indigenous hunting commons = "Waste"** $\\rightarrow$ ideological backbone of settler enclosure!',
+          'Locke’s §37–41: **Commercial cultivation = Improvement**; **Indigenous hunting commons = "Waste"** → ideological backbone of settler enclosure!',
         distractorAnalysis: {
           1: {
             trapName: 'Multicultural Anachronism',
@@ -1285,7 +1285,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Mills cleanly separates **ideal-as-normative-value** (*indispensable!*) from **ideal-as-idealized-model** (*toxic ideology*!): pretending society starts nearly fair and strictly compliant leaves *zero* room in core political theory for race, gender subordination, care-dependency, and reparations!',
         teachingTakeaway:
-          'Keep **Normative Ideals** (`YES`); reject **Idealized-Model Abstraction erasing Oppression** (`NO`) $\\rightarrow$ **Non-Ideal Theory**!',
+          'Keep **Normative Ideals** (`YES`); reject **Idealized-Model Abstraction erasing Oppression** (`NO`) → **Non-Ideal Theory**!',
         distractorAnalysis: {
           0: {
             trapName: 'Norm-vs.-Model Conflation',
@@ -1850,7 +1850,7 @@ const suite: CourseStudySuite = {
         ],
         answerOutline: [
           'Introduction: The post-Rawlsian shift in political philosophy from neutral ideal abstraction toward real-world non-ideal structural accountability.',
-          '**Charles Mills (2005)**: Separating legitimate *ideal-as-norm* from ideological *idealized descriptive models* (`six distortions: social ontology, capacities, silence on oppression, institutions, cognitive sphere, strict compliance`) $\\rightarrow$ urgent need for **Non-Ideal Theory**.',
+          '**Charles Mills (2005)**: Separating legitimate *ideal-as-norm* from ideological *idealized descriptive models* (`six distortions: social ontology, capacities, silence on oppression, institutions, cognitive sphere, strict compliance`) → urgent need for **Non-Ideal Theory**.',
           '**Iris Marion Young (2009)**: Anatomy of **structural injustice** (*cumulative systemic positioning without overt malice*) and **politics of positional difference** (`race, gender care-labor, disability`) challenging **difference-blind assimilation** (`Brian Barry`).',
           'Engagement with Rival Debates: **Rawlsian ideal-compass defenders** (*Swift/Robeyns*), **Nancy Fraser’s *Recognition vs. Redistribution*** tension, and **Charles Taylor’s cultural multiculturalism**.',
           'Conclusion: How Mills + Young transform justice theory into an emancipatory tool grounded in embodied lived inequality.',

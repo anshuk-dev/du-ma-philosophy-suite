@@ -74,7 +74,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             '**Exam Precision Trap (`Reliable vs. Pernicious Ignorance`):** NEVER claim Dotson treats *all* reliable ignorance as epistemic violence! On `pp. 238–239`, Dotson insists **reliable ignorance becomes pernicious ignorance *only* when it actually harms another person in a specific socio-epistemic context** (`non-harmful gaps stay merely benign reliable ignorance`). Always verify that **two-condition link** (`reliable ignorance + harm = pernicious ignorance`).',
           primarySource: 'Kristie Dotson (2011), "Tracking epistemic violence, tracking practices of silencing," Hypatia 26(2): 236–257',
-          recallAnchor: '**Dotson’s Formula:** Linguistic Dependence + **Pernicious Ignorance** (`Reliable Ignorance + Harm`) $\\rightarrow$ Refusal of **Reciprocity** = **Epistemic Violence**.',
+          recallAnchor: '**Dotson’s Formula:** Linguistic Dependence + **Pernicious Ignorance** (`Reliable Ignorance + Harm`) → Refusal of **Reciprocity** = **Epistemic Violence**.',
         },
         {
           id: 'u1_c2',
@@ -222,7 +222,7 @@ const suite: CourseStudySuite = {
           layer2_whyItMattersAndAnalogy:
             'Think of the famous everyday case Nussbaum gives: **using your sleeping partner’s stomach gently as a pillow while reading**! Technically, you are treating part of a person *instrumentally* as an object (`soft cushion`)—yet nobody reasonable calls that degrading oppression because the surrounding relationship honors **mutual equality, non-fungibility, and affectionate subjectivity**. What turns objectification toxic (`"pernicious"`) is **asymmetrical dominance, structural degradation, denial of interiority, and treating a unique person as interchangeable meat (`Playboy`, *The Story of O*)**.',
           layer3_deepMechanism:
-            'Trace how Nussbaum (`pp. 252–290`) evaluates the **literary spectrum** to separate benign from vicious objectification:\n**(1) Alan Hollinghurst (*The Swimming-Pool Library*):** Pure **fungible** aesthetic appraisal of male bodies as interchangeable race-fetishized specimens (`denial of subjectivity + fungibility`) $\\rightarrow$ ethically corrupting despite beauty.\n**(2) *Playboy* & MacKinnon’s Critique:** Depicting women purely as inviting physical toys detached from inner autonomy or voice (`denial of subjectivity & autonomy + fungibility`) reinforces social hierarchy $\\rightarrow$ **pernicious**.\n**(3) *Story of O* (Pauline Réage):** Institutionalized ritual *violability, ownership, and total annihilation of autonomy* (`"pure flesh-thing"`) $\\rightarrow$ devastating degradation.\n**(4) Henry James (*The Golden Bowl*):** Charlotte Stant treated by Maggie’s father Adam Verver as an exquisite *rare collector’s art piece* (`non-fungible aesthetic treasure, yet still owned, silenced, stripped of autonomous agency!`)—proving **non-fungibility alone doesn’t save objectification from tyranny!**\n**(5) D.H. Lawrence (*Lady Chatterley’s Lover*) & James Joyce (*Ulysses — Molly Bloom’s soliloquy*):** Passionate surrendering of rigid ego-autonomy (`treating lover’s phallus/body with intense wonder`) **within non-hierarchical equality, deep attention to subjective experience, and tender mutuality** $\\rightarrow$ **Benign, even wondrous objectification!**',
+            'Trace how Nussbaum (`pp. 252–290`) evaluates the **literary spectrum** to separate benign from vicious objectification:\n**(1) Alan Hollinghurst (*The Swimming-Pool Library*):** Pure **fungible** aesthetic appraisal of male bodies as interchangeable race-fetishized specimens (`denial of subjectivity + fungibility`) → ethically corrupting despite beauty.\n**(2) *Playboy* & MacKinnon’s Critique:** Depicting women purely as inviting physical toys detached from inner autonomy or voice (`denial of subjectivity & autonomy + fungibility`) reinforces social hierarchy → **pernicious**.\n**(3) *Story of O* (Pauline Réage):** Institutionalized ritual *violability, ownership, and total annihilation of autonomy* (`"pure flesh-thing"`) → devastating degradation.\n**(4) Henry James (*The Golden Bowl*):** Charlotte Stant treated by Maggie’s father Adam Verver as an exquisite *rare collector’s art piece* (`non-fungible aesthetic treasure, yet still owned, silenced, stripped of autonomous agency!`)—proving **non-fungibility alone doesn’t save objectification from tyranny!**\n**(5) D.H. Lawrence (*Lady Chatterley’s Lover*) & James Joyce (*Ulysses — Molly Bloom’s soliloquy*):** Passionate surrendering of rigid ego-autonomy (`treating lover’s phallus/body with intense wonder`) **within non-hierarchical equality, deep attention to subjective experience, and tender mutuality** → **Benign, even wondrous objectification!**',
           layer4_dialecticalObjections:
             '**MacKinnon-inspired radical feminists** object powerfully: *can any heterosexual surrender in a patriarchal society really operate on an innocent level playing field without reproducing male dominance?* **Nussbaum** concedes real structural inequality taints sexual politics (*making equality hard*), yet insists **philosophical clarity requires distinguishing *what is possible inside egalitarian relationships* from blanket demonization of sensual abandonment itself (`which ironically collapses back into Kantian bodily disgust!`)**.',
           layer5_expertFrontierAndTrap:
@@ -500,7 +500,7 @@ const suite: CourseStudySuite = {
           layer4_dialecticalObjections:
             'Wait: didn’t **non-Western traditions (`Daoism, indigenous Indian sacred groves, Chipko traditions`)** destroy forests or subordinate women even *without* Western Cartesian Mind/Body dualism? Feminist critics (`including Indian feminists reacting to Shiva`) caution against blaming all environmental and gender domination *exclusively* on European Enlightenment dualism—noting material economics, caste/feudal extraction, and local patriarchies also drive ecological harm independently of Western texts!',
           layer5_expertFrontierAndTrap:
-            '**Precision Check (`Warren’s Bridge Rule via Tong`):** Exam questions love testing *what* actually causes oppression inside Karen Warren’s framework (`cited heavily by Tong`): **differences or dualisms alone do NOT entail domination—it is strictly the *"Logic of Domination"* (`"X is superior to Y $\\implies$ X has the right to rule Y"`)** that turns conceptual contrast into ecological and gendered violence!',
+            '**Precision Check (`Warren’s Bridge Rule via Tong`):** Exam questions love testing *what* actually causes oppression inside Karen Warren’s framework (`cited heavily by Tong`): **differences or dualisms alone do NOT entail domination—it is strictly the *"Logic of Domination"* (`"X is superior to Y ⇒ X has the right to rule Y"`)** that turns conceptual contrast into ecological and gendered violence!',
           primarySource: 'Rosemarie Tong (1997), "Eco-feminism," Feminist Thought (referencing Karen Warren & Val Plumwood)',
           recallAnchor: '**Warren/Tong Logic:** Value Dualism + Hierarchy alone ≠ oppression until the **Logic of Domination** adds *"Superiority justifies subordination!"*',
         },
@@ -749,7 +749,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           '(I) and (III) match Dotson (2011) verbatim (`Harvin = coerced self-truncation / smothering`; `Collins’s controlling images = quieting`). Statement (II) flips hooks (1989) completely upside-down: hooks explicitly urges **choosing the margin as a site of radical openness and counter-hegemonic resistance**, refusing assimilation that erases marginal struggle!',
         teachingTakeaway:
-          '**Dotson Anchors:** **Collins (`controlling images`)** $\\rightarrow$ Quieting; **Harvin / Crenshaw** $\\rightarrow$ Smothering. **hooks (`1989`)** = *Choose* radical margin!',
+          '**Dotson Anchors:** **Collins (`controlling images`)** → Quieting; **Harvin / Crenshaw** → Smothering. **hooks (`1989`)** = *Choose* radical margin!',
         distractorAnalysis: {
           0: {
             trapName: 'Half-Truth Selection',
@@ -837,7 +837,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Nussbaum (`p. 257`) defines **fungibility** precisely as treating an objectifier’s target as **interchangeable** (`with other objects of the same sort—e.g. swapping identical pens—or different sorts`). By contrast, option (0) mixes *instrumentality/inertness*, option (2) defines *ownership*, and option (3) flips *violability* backwards!',
         teachingTakeaway:
-          '**Fungibility** (`interchangeable replacement`) $\\neq$ **Ownership** (`can be bought/sold`) $\\neq$ **Violability** (`permissible to smash/break`).',
+          '**Fungibility** (`interchangeable replacement`) ≠ **Ownership** (`can be bought/sold`) ≠ **Violability** (`permissible to smash/break`).',
         distractorAnalysis: {
           0: {
             trapName: 'Instrumentality Mix-Up',
@@ -880,7 +880,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Brilliant nuance in Nussbaum (`pp. 266–270`)! Verver avoids *fungibility* (`he values Charlotte as rare, irreplaceable museum perfection`), yet still inflicts **deep moral violation** by turning a living woman into an **owned, silenced, non-autonomous art-treasure**—proving context/autonomy matters infinitely more than rarity!',
         teachingTakeaway:
-          '**The Golden Bowl Insight:** Rarity (`non-fungibility`) $\\neq$ moral respect! You can adore someone like a priceless Ming vase while still stripping their autonomy (*pernicious ownership*).',
+          '**The Golden Bowl Insight:** Rarity (`non-fungibility`) ≠ moral respect! You can adore someone like a priceless Ming vase while still stripping their autonomy (*pernicious ownership*).',
         distractorAnalysis: {
           0: {
             trapName: 'Exact Opposite Feature',
@@ -1357,7 +1357,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Tong highlights Warren’s razor-sharp analytical point: acknowledging differences (`or even ranking differences`) doesn’t justify abuse on its own! **Oppression enters strictly via the *Logic of Domination*** (`"Whatever is superior has the moral right to rule/exploit whatever sits lower"`), which binds patriarchy and ecological plunder inside one framework.',
         teachingTakeaway:
-          '**Logic of Domination:** `Difference + Hierarchy` $\\times$ **`"Superiority entitles subordination"`** = **Twin oppression (`Women + Nature`)**!',
+          '**Logic of Domination:** `Difference + Hierarchy` × **`"Superiority entitles subordination"`** = **Twin oppression (`Women + Nature`)**!',
         distractorAnalysis: {
           0: {
             trapName: 'Empirical Fact Distractor',

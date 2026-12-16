@@ -83,7 +83,7 @@ const suite: CourseStudySuite = {
           layer1_whatIsIt:
             'Drawing on B. Kuppuswami’s comprehensive survey (*Elements of Ancient Indian Psychology*, 1990), Indian psychology treats mind *not* as a sterile abstract calculator, but as a dynamic **triadic psychological apparatus integrating Cognition (*Jñāna*), Emotion/Feeling (*Bhāva / Sukha-Duḥkha*), and Volitional Action (*Icchā–Prayatna–Kriyā*)**, organizing five **jñānendriyas** (sense-gateways), five **karmendriyas** (action-faculties), and the fourfold **antaḥkaraṇa** (*inner organ*).',
           layer2_whyItMattersAndAnalogy:
-            'Watch how a real person responds to smelling hot street-side samosas: first **cognition** notices golden shape and spicy fragrance (**jñāna**); instantly **affect/valuation** sparks delight (`rāga`) or dietary dread (`dveṣa`); and **desire–effort** moves hand and mouth (**karmendriyas / pravṛtti**) to eat—or turn away! Notice Western Enlightenment models often isolate cold logic from messy "passions"; Indian treatises like *Nyāyabhāṣya* and Sāṃkhya–Yoga unify **knowing (`jñāna`) $\\rightarrow$ feeling/desiring (`icchā/dveṣa`) $\\rightarrow$ striving (`prayatna`)** into one continuous **cognitive–affective–conative loop** (`also applied directly in emotional regulation / yoga-therapies`!).',
+            'Watch how a real person responds to smelling hot street-side samosas: first **cognition** notices golden shape and spicy fragrance (**jñāna**); instantly **affect/valuation** sparks delight (`rāga`) or dietary dread (`dveṣa`); and **desire–effort** moves hand and mouth (**karmendriyas / pravṛtti**) to eat—or turn away! Notice Western Enlightenment models often isolate cold logic from messy "passions"; Indian treatises like *Nyāyabhāṣya* and Sāṃkhya–Yoga unify **knowing (`jñāna`) → feeling/desiring (`icchā/dveṣa`) → striving (`prayatna`)** into one continuous **cognitive–affective–conative loop** (`also applied directly in emotional regulation / yoga-therapies`!).',
           layer3_deepMechanism:
             'Break down Kuppuswami’s systematic taxonomy of Indian mental functions:\n**(1) Ten Outer Instruments + Fourfold Inner *Antaḥkaraṇa* (`Sāṃkhya–Vedānta` framework):** Five *Jñānendriyas* (*sight, sound, smell, taste, touch*) + Five *Karmendriyas* (*speech, grasping, locomotion, excretion, generation*) supervised centrally by the **Antaḥkaraṇa** (differentiated functionally into **(i) *Manas*** [*oscillating selection, saṅkalpa–vikalpa*], **(ii) *Buddhi*** [*ascertainment/decision, adhyavasāya*], **(iii) *Ahaṅkāra*** [*egoic I-appropriation*], and **(iv) *Citta*** [*memory-storehouse & attentional focus*]).\n**(2) Classical Cognitive Cycle (`Jñāna → Icchā → Yatna` in Nyāya–Vaiśeṣika):** Every purposeful action follows an exact causal chain inside *Ātman*: knowing something beneficial (**jñāna**) triggers desire (**icchā**) or aversion (**dveṣa**), generating internal effort (**prayatna**), driving bodily speech and limbs.\n**(3) Emotion (*Bhāva / Kleśa*) & Practical Application:** Unchecked reactive identification breeds emotional turbulence (*kāma, krodha, lobha, moha* and Patañjali’s five **kleśas**). Indian psychology applies self-observation (**viveka**, **pratipakṣa-bhāvana**, **abhyāsa–vairāgya**) not just for transcendent *mokṣa*, but as holistic mental hygiene harmonizing cognition, emotion, and ethical conduct.',
           layer4_dialecticalObjections:
@@ -91,7 +91,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             'Crucial School Contrast (`Kuppuswami vs. Chakrabarti`!): **Sāṃkhya–Vedānta** calls *Buddhi* (`intellect`), *Ahaṅkāra*, and *Manas* distinct sub-functions of *antaḥkaraṇa* evolved from *Prakṛti*; **Nyāya–Vaiśeṣika** **flatly rejects Sāṃkhya’s *Buddhi/Ahaṅkāra* split**, treating **`buddhi = jñāna`** (`simply another word for transient cognition`, *NS* 1.1.15!) and insisting on **strictly ONE eternal atomic inner sense (`manas`)** per self!',
           primarySource: 'B. Kuppuswami, Elements of Ancient Indian Psychology (1990)',
-          recallAnchor: 'Unified loop: **Jñāna (`knowing`) $\\rightarrow$ Icchā/Dveṣa (`affect/desire`) $\\rightarrow$ Prayatna (`conation`)**. Watch **Sāṃkhya 4-part *Antaḥkaraṇa*** vs. **Nyāya single atomic *Manas***!',
+          recallAnchor: 'Unified loop: **Jñāna (`knowing`) → Icchā/Dveṣa (`affect/desire`) → Prayatna (`conation`)**. Watch **Sāṃkhya 4-part *Antaḥkaraṇa*** vs. **Nyāya single atomic *Manas***!',
         },
         {
           id: 'u1_c3',
@@ -203,7 +203,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             'Precision Distinction in *Yoga-Vāsiṣṭha*: **Wait—is Vasiṣṭha preaching apathetic sloth ("Do nothing, everything’s a dream!")?** **EXACT OPPOSITE!** Remember **Prakaraṇa II (*Mumukṣu-vyavahāra*)**: Vasiṣṭha famously elevates **Pauruṣa (*self-effort / free human initiative*) fiercely ABOVE passive fatalism (*Daiva / fate*)**! Because *manas* actively sculpts reality through *saṅkalpa*, **vigorous disciplined present self-effort** can overwrite *all* past *vāsanās* and awaken Prince Rāma into fearless civic action (`Jīvanmukti`)!',
           primarySource: 'The Yoga-Vāsiṣṭha-Mahārāmāyaṇa; B. L. Atreya, The Philosophy of the Yoga-Vasishtha (1936)',
-          recallAnchor: '***Manomātram idaṃ jagat*** (`world = mental saṅkalpa condensation of Pure Cit`). **Pauruṣa (free self-effort)** conquers passive **Daiva** $\\rightarrow$ **Amanastā** & active **Jīvanmukti**.',
+          recallAnchor: '***Manomātram idaṃ jagat*** (`world = mental saṅkalpa condensation of Pure Cit`). **Pauruṣa (free self-effort)** conquers passive **Daiva** → **Amanastā** & active **Jīvanmukti**.',
         },
         {
           id: 'u2_c2',
@@ -461,7 +461,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             'Exact Prescribed Verse Trap (`Unit 4 Essential Readings`): **Check *Muṇḍakopaniṣad* `I.2.12` (*"Parīkṣya lokān..."*) vs `II.1.1–4` carefully!** `I.2.12` articulates **detachment from finite ritual rewards** and seeking a realized **guru** (`fuel-in-hand`, **parā-vidyā** transition); `II.1.1–4` presents the celebrated **fire–sparks analogy (`yathā sudīptāt pāvakāt...`)** deriving **`Prāṇa`, `Manas`, and all senses** straight out of **Imperishable *Akṣara Puruṣa***!',
           primarySource: 'Muṇḍakopaniṣad (Krishnananda 2008: I.2.12, II.1.1–4); Pañcadaśī of Vidyāraṇya (Ch. 1, pp. 1–8)',
-          recallAnchor: '***Muṇḍaka I.2.12*** (`karma cannot win uncreated Akṣara $\\rightarrow$ seek realized Guru`); ***II.1.1–4*** (`fire–sparks $\\rightarrow$ Prāṇa/Manas/Universe`); ***Pañcadaśī Ch. 1*** (`witness Saṃvit unbroken across waking, dream, deep sleep`).',
+          recallAnchor: '***Muṇḍaka I.2.12*** (`karma cannot win uncreated Akṣara → seek realized Guru`); ***II.1.1–4*** (`fire–sparks → Prāṇa/Manas/Universe`); ***Pañcadaśī Ch. 1*** (`witness Saṃvit unbroken across waking, dream, deep sleep`).',
         },
         {
           id: 'u4_c2',
@@ -472,7 +472,7 @@ const suite: CourseStudySuite = {
           layer2_whyItMattersAndAnalogy:
             'Think about modern Western clinics that treat stomach ulcers in one hospital building (`Gastroenterology`) and crippling anxiety in an unrelated building across town (`Psychiatry`) as if food and stress lived on separate planets! Ayurveda treats human life like **two tightly coupled mirrors**: physical toxins (`Vāta–Pitta–Kapha` imbalance from bad sleep, food, trauma) cloud mental clarity (`agitating Rajas or dulling Tamas`), while chronic grief, anger, and obsessive fear poison bodily digestion (`Agni`) and channels (**Manovaha-srotas**)! Real healing harmonizes **diet/herbs + ethical self-control (`Sadvṛtta`) + joyful wisdom (`Sattvāvajaya`)** together.',
           layer3_deepMechanism:
-            'Master **Ayurvedic Philosophy of Mind** (`Caraka / Suśruta / Ch. 10 & 13`):\n**(1) *Sattva* as Pure Clarity vs. *Rajas & Tamas* as *Mānasa Doṣas* (`Mental Pathogens`):** While physical pathology centers on **Vāta–Pitta–Kapha** (*śārīra-doṣas*), **Caraka Saṃhitā** sharply designates **Rajas (*turbulent passion, anger, craving*) and Tamas (*dull delusion, lethargy, despair*)** strictly as **the two *mānasa-doṣas*** (mental impurities clouding intrinsic mental luminosity—**Sattva**)! Notice the therapeutic goal is **cultivated *Sattva*** (mental clarity, equanimity, compassion).\n**(2) Two Functions of Mind & Three Dimensions of Mental Competence:** Mind regulates **(i) *Indriyābhigraha*** (restraint/coordination of sensory impulses) and **(ii) *Svasya nigraha*** (self-control, reasoning, resolve)—operating cleanly when **Dhī** (`discriminative intelligence`), **Dhṛti** (`restraining patience/willpower`), and **Smṛti** (`clear memory`) harmonize (`their breakdown — **Prajñāparādha** / "intellect-crime" — is the root cause of human disease!`)\n**(3) *Trividha Cikitsā* (Threefold Therapy — Ch. 13):** Rather than drugging patients mechanically alone, Ayurveda combines **(i) *Daiva-vyapāśraya*** (*faith/mantra/ritual confidence*), **(ii) *Yukti-vyapāśraya*** (*rational dietary, herbal, sleep hygiene targeting *srotas**), and **(iii) *Sattvāvajaya*** (**conquest of mind**: deliberate withdrawal of *manas* from harmful emotional habits via **Jñāna, Vijñāna, Dhairya, Smṛti, and Samādhi**!).',
+            'Master **Ayurvedic Philosophy of Mind** (`Caraka / Suśruta / Ch. 10 & 13`):\n**(1) *Sattva* as Pure Clarity vs. *Rajas & Tamas* as *Mānasa Doṣas* (`Mental Pathogens`):** While physical pathology centers on **Vāta–Pitta–Kapha** (*śārīra-doṣas*), **Caraka Saṃhitā** sharply designates **Rajas (*turbulent passion, anger, craving*) and Tamas (*dull delusion, lethargy, despair*)** strictly as **the two *mānasa-doṣas*** (mental impurities clouding intrinsic mental luminosity—**Sattva**)! Notice the therapeutic goal is **cultivated *Sattva*** (mental clarity, equanimity, compassion).\n**(2) Two Functions of Mind & Three Dimensions of Mental Competence:** Mind regulates **(i) *Indriyābhigraha*** (restraint/coordination of sensory impulses) and **(ii) *Svasya nigraha*** (self-control, reasoning, resolve)—operating cleanly when **Dhī** (`discriminative intelligence`), **Dhṛti** (`restraining patience/willpower`), and **Smṛti** (`clear memory`) harmonize (`their breakdown — **Prajñāparādha** / "intellect-crime" — is the root cause of human disease!`)\n**(3) *Trividha Cikitsā* (Threefold Therapy — Ch. 13):** Rather than drugging patients mechanically alone, Ayurveda combines **(i) *Daiva-vyapāśraya*** (*faith/mantra/ritual confidence*), **(ii) *Yukti-vyapāśraya*** *(rational dietary, herbal, and sleep hygiene targeting srotas)*, and **(iii) *Sattvāvajaya*** (**conquest of mind**: deliberate withdrawal of *manas* from harmful emotional habits via **Jñāna, Vijñāna, Dhairya, Smṛti, and Samādhi**!).',
           layer4_dialecticalObjections:
             'Strict physicalist psychiatrists ask whether reducing depression and psychosis partly to *"moral/mental *Rajas–Tamas* imbalance or *Prajñāparādha*"* unfairly blames sufferers for biological brain chemistry anomalies—or relies on pre-modern humoral metaphors (`Vāta/Pitta`)! Ayurvedic philosophers respond cleanly: **Caraka explicitly treats brain/mind disorders (`Unmāda`) BOTH biologically (`panchakarma`, medicinal herbs, rest) AND psychologically (`Sattvāvajaya`)**—recognizing organic heredity/biology without erasing the patient’s existential agency, emotional hygiene, and meaningful social environment!',
           layer5_expertFrontierAndTrap:
@@ -535,7 +535,7 @@ const suite: CourseStudySuite = {
           term: 'Muṇḍaka Parā vs. Aparā Vidyā (`I.2.12` & `II.1.1–4`)',
           tradition: 'Upaniṣadic Brahman-Vidyā',
           literalMeaning: 'Higher non-dual wisdom vs. lower ritual/textual lore',
-          technicalMeaning: 'Notice `I.2.12` criticizes finite *karma* worlds (*cannot win uncreated *Akṣara* $\\rightarrow$ seek realized Guru*), while `II.1.1–4` shows **Prāṇa, Manas, and Senses** radiating like sparks from **Akṣara Puruṣa**.',
+          technicalMeaning: 'Notice `I.2.12` criticizes finite *karma* worlds (*cannot win uncreated *Akṣara* → seek realized Guru*), while `II.1.1–4` shows **Prāṇa, Manas, and Senses** radiating like sparks from **Akṣara Puruṣa**.',
           contrastTerm: 'Purely Ritualistic Karma-Mīmāṃsā',
           sourceAnchor: 'Muṇḍakopaniṣad (Krishnananda 2008: I.2.12, II.1.1–4)',
         },
@@ -634,7 +634,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Chakrabarti Ch. 5 reconstructs *NS* 1.1.16 cleanly: **if *manas* were all-pervading (*vibhu*)**, five simultaneous sense inputs would always flood consciousness at once (`eliminating attention bottleneck`); **if medium-sized**, it would be made of divisible parts and perish at death. Hence **atomic (*aṇu*) eternal *manas*** racing rapidly like a spun firebrand (*alātacakra*) or piercing 100 lotus petals (*śatapatra-vedha*)!',
         teachingTakeaway:
-          '**Non-simultaneity (`attention limit`)** $\\rightarrow$ Not *vibhu*; **Immortality/simplicity** $\\rightarrow$ Not medium-sized $\\rightarrow$ **Atomic (`aṇu`) Manas**!',
+          '**Non-simultaneity (`attention limit`)** → Not *vibhu*; **Immortality/simplicity** → Not medium-sized → **Atomic (`aṇu`) Manas**!',
         distractorAnalysis: {
           0: {
             trapName: 'Crude Physicalist Myth',
@@ -808,7 +808,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Never confuse *Yoga-Vāsiṣṭha’s* non-dual idealism with gloomy fatalism! **Prakaraṇa II** fiercely elevates **Pauruṣa** (`self-effort reshaping mind`) over cowardly appeals to **Daiva** (*"only fools worship blind fate as destiny!"*)—showing because *manas* forged our mental shackles through *vāsanās*, awakened effort frees us right inside active life (**Jīvanmukti**)!',
         teachingTakeaway:
-          '*Yoga-Vāsiṣṭha*: **Mind makes bondage (`saṅkalpa`), so *Pauruṣa* (present free effort) triumphs over *Daiva* (fate) $\\rightarrow$ active *Jīvanmukti*!**',
+          '*Yoga-Vāsiṣṭha*: **Mind makes bondage (`saṅkalpa`), so *Pauruṣa* (present free effort) triumphs over *Daiva* (fate) → active *Jīvanmukti*!**',
         distractorAnalysis: {
           0: {
             trapName: 'Quietist Fatalism Caricature',
@@ -1068,7 +1068,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Just as a **knife cuts bread without needing to slice its own steel blade**, Cognition-1 reveals the pot cleanly on its own (**parataḥ-prakāśa**). Only *when* introspection turns inward via *manas* does **anuvyavasāya (`Cognition-2`)** occur—requiring no obligatory Cognition-3 unless chosen—neatly breaking **anavasthā**!',
         teachingTakeaway:
-          '**Knife cuts other things without cutting itself** $\\rightarrow$ `Anuvyavasāya` is **optional** (`stops infinite regress cleanly`), whereas Buddhists reply with *un-introspected memory*!',
+          '**Knife cuts other things without cutting itself** → `Anuvyavasāya` is **optional** (`stops infinite regress cleanly`), whereas Buddhists reply with *un-introspected memory*!',
         distractorAnalysis: {
           0: {
             trapName: 'School Surrender Myth',
@@ -1242,7 +1242,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Prescribed mantra **I.2.12** marks the Upaniṣads’ classic critique of ritualism: *karma* produces only limited transient worlds (*kṛta*), incapable of achieving the uncreated Infinite (*akṛta*), necessitating transformative **parā-vidyā** transmission under a *śrotriya brahmaniṣṭha* mentor; **II.1.1–4** then hymns *Prāṇa, Manas*, and senses springing like sparks from blazing **Akṣara Puruṣa**!',
         teachingTakeaway:
-          '**Muṇḍaka I.2.12**: Created ritual (`karma`) cannot win uncreated **Brahman** $\\rightarrow$ Guru-guided **Parā-Vidyā** (`fuel in hand`).',
+          '**Muṇḍaka I.2.12**: Created ritual (`karma`) cannot win uncreated **Brahman** → Guru-guided **Parā-Vidyā** (`fuel in hand`).',
         distractorAnalysis: {
           0: {
             trapName: 'Karma-Mīmāṃsā Inversion',

@@ -91,7 +91,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             '**Critical Reading Precision (`Baxter 1994`):** NEVER caricature Baxter as *"pro-pollution capitalist wanting dirty air"*! Baxter actively favors **strict pollution taxes and regulation** *wherever pollution hurts net human well-being* (`asthma, destroyed fisheries, lost recreation`). His distinct thesis is strictly **meta-ethical anthropocentrism + marginal efficiency**: **zero non-human intrinsic value**, yielding **nonzero *optimal* pollution** (`MB = MC`).',
           primarySource: 'William F. Baxter (1994), "People or Penguins: The Case for Optimal Pollution"',
-          recallAnchor: '**Baxter (`People or Penguins`):** Only humans hold direct moral standing; nature = human utility; **"zero pollution" is irrational** $\\rightarrow$ target **Optimal Pollution (`MB = MC`)**.',
+          recallAnchor: '**Baxter (`People or Penguins`):** Only humans hold direct moral standing; nature = human utility; **"zero pollution" is irrational** → target **Optimal Pollution (`MB = MC`)**.',
         },
         {
           id: 'u1_c3',
@@ -211,7 +211,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             '**Critical Classification Trap (`Taylor ≠ Holism`):** NEVER confuse **Paul Taylor** with **Aldo Leopold**! **Taylor is a strict Biocentric *Individualist***: moral worth lives inside **individual living organisms** (`this specific pine tree, this rabbit`), **NOT** abstract non-living rocks/rivers (`which have no biological teleology!`) and **NOT** subordinating individuals blindly to whole collective species/ecosystems!',
           primarySource: 'Paul W. Taylor (1981), "The ethics of respect for nature," Environmental Ethics 3: 197–218',
-          recallAnchor: '**Taylor (1981):** **Biocentric Individualism** (`every living organism = teleological center of life`) $\\rightarrow$ **4 Biocentric Outlook tenets** (humans NOT superior) + **Respect for Nature**.',
+          recallAnchor: '**Taylor (1981):** **Biocentric Individualism** (`every living organism = teleological center of life`) → **4 Biocentric Outlook tenets** (humans NOT superior) + **Respect for Nature**.',
         },
         {
           id: 'u2_c2',
@@ -220,7 +220,7 @@ const suite: CourseStudySuite = {
           layer1_whatIsIt:
             'In his landmark closing essay *"The Land Ethic"* (*A Sand County Almanac*, 1949/1966), forester-philosopher **Aldo Leopold** proposes an evolutionary leap in ethical evolution: just as human morality expanded from individual tribes to all humanity, the **Land Ethic** enlarges the moral community cleanly to include **"soils, waters, plants, and animals, or collectively: the land,"** changing *Homo sapiens* from **"conqueror of the land-community to plain member and citizen of it."**',
           layer2_whyItMattersAndAnalogy:
-            'Imagine you remove a top predator like **wolves** from a mountain valley because hunters think killing wolves is "good for deer." Suddenly the deer population explodes, strips every young aspen sapling clean down to mud, triggers hillside erosion destroying trout rivers, and then thousands of starving deer collapse! Thinking purely about **isolated individual animals (`Singer/Regan/Taylor`)** misses how healthy ecosystems run as **interlocking energy circuits ("the Land Pyramid")**: soil $\\rightarrow$ plants $\\rightarrow$ insects $\\rightarrow$ birds $\\rightarrow$ carnivores $\\rightarrow$ decay back to soil!',
+            'Imagine you remove a top predator like **wolves** from a mountain valley because hunters think killing wolves is "good for deer." Suddenly the deer population explodes, strips every young aspen sapling clean down to mud, triggers hillside erosion destroying trout rivers, and then thousands of starving deer collapse! Thinking purely about **isolated individual animals (`Singer/Regan/Taylor`)** misses how healthy ecosystems run as **interlocking energy circuits ("the Land Pyramid")**: soil → plants → insects → birds → carnivores → decay back to soil!',
           layer3_deepMechanism:
             'Master **Leopold’s famous threefold argument (`pp. 217–241`)**:\n**(1) Ethical Sequence:** An ethic ecologically is a *limitation on freedom of action in the struggle for existence* rooted in communal interdependence.\n**(2) Overcoming the "Abrahamic" Conquest View & "Ecological Conscience":** Treating land strictly as economic property (`"Abrahamic commodity"` yielding dead cash crops) destroys ecosystems. Mere economic incentives fail when 95% of wild species (`bog wildflowers, predators, songbirds`) hold zero market value—requiring an **internal ecological conscience** and respect for the **"biotic pyramid."**\n**(3) The Famous Holistic Criterion (`p. 240 / 262`):** *"A thing is right when it tends to preserve the **integrity, stability, and beauty of the biotic community**. It is wrong when it tends otherwise."* Notice who holds primary moral weight here: **the holistic *biotic community* itself** (including non-living abiotic soils & waters, unlike Taylor!)—elevating whole species and systemic resilience above isolated individual lives!',
           layer4_dialecticalObjections:
@@ -348,7 +348,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             '**Exam Distinction Trap (`Equal Consideration ≠ Equal Rights / Treatment`):** Never write that **Peter Singer** argues animals possess *"inviolable natural rights"*! Singer explicitly rejects natural-rights metaphysics (`preferring Bentham’s utilitarian anti-rights framework!`), arguing strictly for **equal consideration of sentient interests**, which *can* theoretically permit painless trade-offs!',
           primarySource: 'Peter Singer (2002), "All animals are equal," Animal Liberation / Animal Rights debate',
-          recallAnchor: '**Singer (Utilitarian):** `Can they suffer?` $\\rightarrow$ **Equal Consideration of Interests** (`NOT identical treatment!`); **Speciesism** parallels racism/sexism; exposes **Marginal Cases**.',
+          recallAnchor: '**Singer (Utilitarian):** `Can they suffer?` → **Equal Consideration of Interests** (`NOT identical treatment!`); **Speciesism** parallels racism/sexism; exposes **Marginal Cases**.',
         },
         {
           id: 'u3_c2',
@@ -365,7 +365,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             '**Critical Nuance Trap (`Equal Inherent Value + Lifeboat Case`):** Never say *"Tom Regan lets humans sacrifice dogs in labs because human life is richer!"* Regan restricts overriding the dog **strictly to rare extreme life-vs.-life emergencies (`all-or-nothing survival`)**—where non-comparable trivialities (`flavor, cosmetics, non-mandatory medical curiosity`) **NEVER** justify violating a subject-of-a-life’s rights!',
           primarySource: 'Tom Regan (1985), "The case for animal rights," In Defense of Animals, pp. 13–26',
-          recallAnchor: '**Regan (Deontologist):** Rejects *"bigger cages"* + utilitarian aggregation $\\rightarrow$ **Subjects-of-a-Life** (`beliefs, desires, memory, identity`) hold **equal inherent value** $\\rightarrow$ **Total Abolition**!',
+          recallAnchor: '**Regan (Deontologist):** Rejects *"bigger cages"* + utilitarian aggregation → **Subjects-of-a-Life** (`beliefs, desires, memory, identity`) hold **equal inherent value** → **Total Abolition**!',
         },
         {
           id: 'u3_c3',
@@ -502,7 +502,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             '**Primary-Text Detail (`Veena Howard 2018`):** Remember why the **scale keeps tipping** in King Śibi’s trial! The tiny dove repeatedly outweighs massive strips of King Śibi’s flesh until Śibi steps completely onto the pan himself—teaching **not mere bodily arithmetic, but total unconditional compassion (*śaraṇāgata-rakṣā + ahiṃsā*) where no "lesser creature’s" life becomes cheap bargaining fodder!**',
           primarySource: 'Veena R. Howard (2018), "Lessons from ‘The Hawk and the Dove’: Reflections on the Mahābhārata’s Animal Parables and Ethical Predicaments," Sophia 57(1): 119–131',
-          recallAnchor: '**Howard (2018) — King Śibi:** **Refugee duty (`dove`) vs. Predator’s survival *svadharma* (`hawk`)** $\\rightarrow$ resolved not by cold cost-benefit culling, but by **Śibi offering his own body (`incomparable worth of a small life`)**.',
+          recallAnchor: '**Howard (2018) — King Śibi:** **Refugee duty (`dove`) vs. Predator’s survival *svadharma* (`hawk`)** → resolved not by cold cost-benefit culling, but by **Śibi offering his own body (`incomparable worth of a small life`)**.',
         },
         {
           id: 'u4_c3',
@@ -513,13 +513,13 @@ const suite: CourseStudySuite = {
           layer2_whyItMattersAndAnalogy:
             'Compare how three thinkers answer one crisp crisis—**a starving wolf/hawk threatening a helpless lamb/dove**: **William Baxter** asks purely *"do humans pay more for wool/lamb chops than watching wild hawks?"* **Peter Singer** calculates total pain–pleasure balances. **Tom Regan** stops short (`protecting inherent rights against human cruelty while leaving non-moral-agent wild predators exempt`). Meanwhile **King Śibi (`Mahābhārata / Howard`)** accepts **moral entanglement (`dharma-saṅkaṭa`)** without pretending clean easy hands—inviting humility, non-violence (*ahiṃsā*), and voluntary self-limitation (*Gandhian aparigraha*) rather than human mastery!',
           layer3_deepMechanism:
-            'Construct **four rigorous cross-tradition bridges (`DSE 7 M.A. capstone framework`)**:\n**(1) *Taylor’s Biocentrism* $\\leftrightarrow$ *Jain Ahiṃsā & Vedic Bhūmi*:** Both ground respect across **non-sentient flora/soil-microbes too** (`Jain ekendriya single-sense beings inside water/plants`; `Taylor’s teleological centers of life`)—though **Taylor** insists on secular evolutionary egalitarianism whereas **Jainism** links non-violence deeply to *karma* and spiritual liberation (*mokṣa*).\n**(2) *Leopold’s Land Ethic* $\\leftrightarrow$ *Pratītyasamutpāda & Vedic Ṛta*:** Both dismantle isolated atomistic individualism, seeing humans embedded inside an interdependent web (`biotic pyramid` ↔ *dependent co-arising / organic cosmos*), demanding humility (`plain citizen`, not conqueror).\n**(3) *Singer/Regan* $\\leftrightarrow$ *Mahābhārata Animal Dialogues (`Howard 2018`)*:** Whereas **Singer/Regan** struggle to win basic personhood/sentience recognition inside Cartesian Western law, **Indian narrative *itihāsa* already takes non-human communicative wisdom and legitimate survival claims (`svadharma`) as self-evident**, framing conflict strictly inside **shared *dharma* obligations** rather than rights contracts!\n**(4) *Critique Gap (`James 2014`)*:** Western rights-litigation can miss spiritual simplicity (`Gandhian aparigraha`), whereas **Hindu sacred reverence without civic waste-management (`Lance Nelson’s dualism / Yamunā pollution paradox`)** proves **textual cosmic reverence alone fails ecosystems unless paired with institutional environmental justice**!',
+            'Construct **four rigorous cross-tradition bridges (`DSE 7 M.A. capstone framework`)**:\n**(1) *Taylor’s Biocentrism* ↔ *Jain Ahiṃsā & Vedic Bhūmi*:** Both ground respect across **non-sentient flora/soil-microbes too** (`Jain ekendriya single-sense beings inside water/plants`; `Taylor’s teleological centers of life`)—though **Taylor** insists on secular evolutionary egalitarianism whereas **Jainism** links non-violence deeply to *karma* and spiritual liberation (*mokṣa*).\n**(2) *Leopold’s Land Ethic* ↔ *Pratītyasamutpāda & Vedic Ṛta*:** Both dismantle isolated atomistic individualism, seeing humans embedded inside an interdependent web (`biotic pyramid` ↔ *dependent co-arising / organic cosmos*), demanding humility (`plain citizen`, not conqueror).\n**(3) *Singer/Regan* ↔ *Mahābhārata Animal Dialogues (`Howard 2018`)*:** Whereas **Singer/Regan** struggle to win basic personhood/sentience recognition inside Cartesian Western law, **Indian narrative *itihāsa* already takes non-human communicative wisdom and legitimate survival claims (`svadharma`) as self-evident**, framing conflict strictly inside **shared *dharma* obligations** rather than rights contracts!\n**(4) *Critique Gap (`James 2014`)*:** Western rights-litigation can miss spiritual simplicity (`Gandhian aparigraha`), whereas **Hindu sacred reverence without civic waste-management (`Lance Nelson’s dualism / Yamunā pollution paradox`)** proves **textual cosmic reverence alone fails ecosystems unless paired with institutional environmental justice**!',
           layer4_dialecticalObjections:
             'Wait—does **Indian *ahiṃsā* + *karma* hierarchy** (`ranking human birth above animals/plants as karmic ladders`) covertly smuggle **anthropocentrism** right back in (`like Western Dominionism`)?! **George A. James** and **Veena Howard** face this candidly: yes, doctrinal *karma* often places humans as uniquely capable of *mokṣa*—**yet paradoxically uses human moral capability (`to understand dharma and show self-restraint!`) NOT as Baxter’s license to exploit "inferior" creatures, but as an *extra duty* of cosmic protection (*karuṇā*, *dayā*, *Śibi’s self-sacrifice*)!**',
           layer5_expertFrontierAndTrap:
             '**Capstone Essay Precision (`Higher Responsibility vs. Dominion`):** Never confuse *"human birth is privileged for mokṣa/dharma in Indian texts"* with **Baxter’s Western "license to dominate penguins"**! In the *Mahābhārata*, **higher rational capacity imposes *stricter duty of self-sacrifice and mercy* (`King Śibi`)**, completely flipping anthropocentric exploitation upside-down!',
           primarySource: 'Full DSE 7 Cross-Dialogue: Nelson, Baxter, Taylor, Leopold, Singer, Regan, James (2014), Howard (2018)',
-          recallAnchor: '**DSE 7 Synthesis:** Jain/Vedic ecology $\\leftrightarrow$ Taylor/Leopold; Śibi’s *dharma-saṅkaṭa* flips `"human superiority"` from *license to exploit* into *stricter duty of compassion & restraint*.',
+          recallAnchor: '**DSE 7 Synthesis:** Jain/Vedic ecology ↔ Taylor/Leopold; Śibi’s *dharma-saṅkaṭa* flips `"human superiority"` from *license to exploit* into *stricter duty of compassion & restraint*.',
         },
       ],
       argumentReconstructions: [
@@ -667,7 +667,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Baxter pairs **unapologetic strong anthropocentrism** (*"my criteria are oriented to people, not penguins"*) with **marginal cost–benefit economics**: once marginal abatement cost (`healthcare, housing, living standards sacrificed`) exceeds marginal human benefit from cleaner water/air, society reaches an **optimal nonzero level of pollution**.',
         teachingTakeaway:
-          '**Baxter’s Formula:** `Human-Only Value + Scarcity / Marginal Cost–Benefit` $\\implies$ **Optimal Pollution (`MB = MC`)**, NOT zero!',
+          '**Baxter’s Formula:** `Human-Only Value + Scarcity / Marginal Cost–Benefit` ⇒ **Optimal Pollution (`MB = MC`)**, NOT zero!',
         distractorAnalysis: {
           0: {
             trapName: 'Absurd Invention',
@@ -710,7 +710,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'By stipulating **zero human injury** (`last person dies immediately afterwards, leaving zero future people or lost revenue`), any genuine moral outrage against wanton destruction breaks clean outside **both strong and weak anthropocentric boundaries**—pointing directly toward **intrinsic natural worth**.',
         teachingTakeaway:
-          '**Last-Man Test:** `Zero human harm yet morally atrocious` $\\implies$ **Anthropocentrism misses real non-human worth!**',
+          '**Last-Man Test:** `Zero human harm yet morally atrocious` ⇒ **Anthropocentrism misses real non-human worth!**',
         distractorAnalysis: {
           0: {
             trapName: 'Sci-Fi Distractor',
@@ -1101,7 +1101,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Regan’s deontological critique hits utilitarianism’s soft underbelly (`pp. 18–25`): **aggregating consequences** cannot secure *individual justice* (`allowing happy animals to be killed painlessly and replaced, or harmed if net collective gains look huge`)! Only **inherent rights** for **subjects-of-a-life** require **total abolition**.',
         teachingTakeaway:
-          '**Regan vs. Singer:** Utilitarian **"cups of pleasure"** leave individuals open to trade-off/replacement $\\rightarrow$ **Inherent Value Rights** demand **abolition**!',
+          '**Regan vs. Singer:** Utilitarian **"cups of pleasure"** leave individuals open to trade-off/replacement → **Inherent Value Rights** demand **abolition**!',
         distractorAnalysis: {
           0: {
             trapName: 'Absurd Reversal',
@@ -1318,7 +1318,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Howard (`pp. 122–129`) spotlights how the epic avoids cartoonish villains! The **Hawk speaks impeccable *dharma*** (`starving an innocent predator’s chicks violates ahiṃsā too!`); the **Dove invokes non-negotiable refugee protection**. King Śibi refuses to measure bird weights coldly or play God over innocent lives—cutting **his own flesh** (`until his whole body rests on the scale`) to satisfy *both* claims non-violently!',
         teachingTakeaway:
-          '**King Śibi’s Dilemma:** **Refugee-protection (*śaraṇāgata*) vs. Predator *svadharma*** $\\rightarrow$ **Radical Self-Sacrifice** (`not trading one small life against another`).',
+          '**King Śibi’s Dilemma:** **Refugee-protection (*śaraṇāgata*) vs. Predator *svadharma*** → **Radical Self-Sacrifice** (`not trading one small life against another`).',
         distractorAnalysis: {
           1: {
             trapName: 'Heartless Cynicism',
@@ -1404,7 +1404,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'What a memorable narrative insight (`Howard 2018`)! If flesh equaled flesh by mere ounces, a 200-gram cut of royal thigh would settle the Hawk cleanly (`reducing moral duty into cheap butcher-weight!`). Because **the tiny Dove keeps tipping the pan downward against endless flesh**, the parable shatters **quantitative biological ranking**—revealing **total sacrificial compassion (*ahiṃsā / karuṇā*)**!',
         teachingTakeaway:
-          '**Tipping Scale Symbol (`Howard`):** Tiny **Dove outweighs King’s flesh** $\\implies$ living worth resists **cold quantitative butcher-math**!',
+          '**Tipping Scale Symbol (`Howard`):** Tiny **Dove outweighs King’s flesh** ⇒ living worth resists **cold quantitative butcher-math**!',
         distractorAnalysis: {
           0: {
             trapName: 'Literal Mechanical Distractor',
@@ -1770,7 +1770,7 @@ const suite: CourseStudySuite = {
           'Welfare reform/replacement vs. Total Abolition ("empty cages")',
         ],
         answerOutline: [
-          'State **Singer’s basis**: **Benthamite sentience** (`capacity for suffering/joy`) $\\rightarrow$ **Equal Consideration of Interests** banning **speciesism** (`though permitting theoretical utilitarian trade-offs or painless replacement`).',
+          'State **Singer’s basis**: **Benthamite sentience** (`capacity for suffering/joy`) → **Equal Consideration of Interests** banning **speciesism** (`though permitting theoretical utilitarian trade-offs or painless replacement`).',
           'State **Regan’s basis**: **Subjects-of-a-life** (`conscious cognitive continuity: beliefs, desires, memory, emotional identity`) hold **equal inherent value** (`as moral patients just like human infants`).',
           'Pinpoint **decisive split**: Singer opposes pain yet faces replaceability/consequentialism; Regan demands **"empty cages, not larger cages"** (`categoric abolition of commercial animal agriculture & lab testing even if painless!`).',
         ],

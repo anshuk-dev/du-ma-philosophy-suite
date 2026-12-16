@@ -108,7 +108,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             '**Commons Nuance (`Hardin vs. Ostrom / Traditional Commons`):** Whenever mentioning **"Tragedy of the Commons"** in DU exams, explicitly specify that **open-access unregulated scramble (`free-for-all`)** differs radically from **governed community commons (`village sacred groves, traditional irrigation tanks *ahars/kulhs*`)**—never assume local commons automatically collapse without private corporate fences!',
           primarySource: 'Attfield (2014), pp. 1–29; DesJardins (2012), pp. 2–13',
-          recallAnchor: '**Unit 1 Bridge:** `Axiology` (`Attfield`) + `Fact–Value Analysis` (`DesJardins`) + `Governed Commons vs. Unregulated Open-Access` $\\rightarrow$ leads straight to Pollution & Eco-Justice!',
+          recallAnchor: '**Unit 1 Bridge:** `Axiology` (`Attfield`) + `Fact–Value Analysis` (`DesJardins`) + `Governed Commons vs. Unregulated Open-Access` → leads straight to Pollution & Eco-Justice!',
         },
       ],
       argumentReconstructions: [
@@ -245,7 +245,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             '**Precision Check (`Three Dimensions of EJ`):** Remember **Environmental Justice (`EJ`)** isn’t purely *where* landfills sit (**Distributive Justice**); Elliott emphasizes **Procedural / Participatory Justice** (`affected residents get authentic voice & consent`) AND **Recognition Justice** (`respecting marginalized local livelihoods & health claims rather than dismissing them`)!',
           primarySource: 'Boylan (2009); Kevin Elliott (2015), pp. 369–379',
-          recallAnchor: '**Pollution Injustice:** Cold `CBA` makes poor lungs look "cheap" $\\rightarrow$ **EJ** demands **Distributive** (`fair burdens`) + **Procedural** (`consent`) + **Recognition** (`respecting community health claims`).',
+          recallAnchor: '**Pollution Injustice:** Cold `CBA` makes poor lungs look "cheap" → **EJ** demands **Distributive** (`fair burdens`) + **Procedural** (`consent`) + **Recognition** (`respecting community health claims`).',
         },
       ],
       argumentReconstructions: [
@@ -483,7 +483,7 @@ const suite: CourseStudySuite = {
           layer4_dialecticalObjections:
             'Legal realists question **granting legal personhood to rivers** (`Supreme Court stay on 2017 Uttarakhand ruling`): *"If Gaṅgā is a literal ‘person’, when seasonal monsoon floods destroy a village bridge, can victims sue Gaṅgā’s court-appointed custodians for flood damages—and doesn’t naming Hindu goddesses risk excluding secular/minority downstream citizens?!"* **Bilimoria & Sridhar** show **legal guardianship works constructively ONLY when framed around democratic secular ecological trusteeship (`representing all watershed life + inclusive local commons`)**, never symbolic token decrees!',
           layer5_expertFrontierAndTrap:
-            '**Critical Reading Nuance (`Bilimoria & Sridhar 2024`):** Notice the exact interplay in their title—***Water Rites*** (`sacred ritual reverence & stepwell commons`), ***Rights*** (`constitutional human access + juristic river rights`), and ***Ecological Justice*** (`Ambedkar’s Mahad water equity + defeating corporate/caste exclusion`)**! Never miss the caste/Dalit justice dimension when analyzing Indian water ethics!',
+            '**Critical Reading Nuance (`Bilimoria & Sridhar 2024`):** Notice the exact interplay in their title—***Water Rites*** (`sacred ritual reverence & stepwell commons`), ***Rights*** (`constitutional human access + juristic river rights`), and ***Ecological Justice*** (`Ambedkar’s Mahad water equity + defeating corporate/caste exclusion`)! Never miss the caste/Dalit justice dimension when analyzing Indian water ethics!',
           primarySource: 'Purushottama Bilimoria & M. K. Sridhar (2024), "Water Rites, Rights and Ecological Justice in India," pp. 197–210',
           recallAnchor: '**Bilimoria & Sridhar (2024):** Bridges **Sacred Water *Rites*** (`Āpas, Tīrtha, Kalyāṇīs`), **Legal *Rights*** (`Gaṅgā/Yamunā personhood`), and **Water *Justice*** (`Ambedkar’s Mahad tank equality`).',
         },
@@ -502,7 +502,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             '**Classic DU Exam Trap (`Guha ≠ Anti-Conservation`):** Never frame **Ramachandra Guha (1997)** as saying *"Third World countries don’t need to care about species extinction or wilderness at all!"* Guha’s exact distinction contrasts **Authoritarian Elite Wilderness Preservation** (`evicting forest dwellers while keeping SUVs/consumption intact`) against **Democratic Agrarian Conservation (`Environmentalism of the Poor` uniting ecological limits with equity)**!',
           primarySource: 'Ramachandra Guha (1997), "Towards a Cross-Cultural Environmental Ethic," Varieties of Environmentalism, pp. 77–90',
-          recallAnchor: '**Guha (1997):** Critiques American Deep Ecology (`"untouched wilderness" evicts poor Adivasis & ignores Northern overconsumption`) $\\rightarrow$ Champions **Environmentalism of the Poor (`Chipko / Social Justice + Ecology`)**.',
+          recallAnchor: '**Guha (1997):** Critiques American Deep Ecology (`"untouched wilderness" evicts poor Adivasis & ignores Northern overconsumption`) → Champions **Environmentalism of the Poor (`Chipko / Social Justice + Ecology`)**.',
         },
         {
           id: 'u4_c3',
@@ -663,7 +663,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Crucial **Attfield (2014)** clarity (`pp. 1–29`): opposing critics who equate stewardship with arrogant mastery (`Palmer 1998`), Attfield champions **Biocentric Consequentialism** (`every living being holds intrinsic worth`), framing stewardship strictly as **fiduciary trustee restraint** imposed by humans’ extraordinary causal capacity!',
         teachingTakeaway:
-          '**Attfield’s Formula:** `Biocentric Intrinsic Value` + `Unique Human Causal Capacity` $\\implies$ **Humble Fiduciary Stewardship** (`not despotic property!`).',
+          '**Attfield’s Formula:** `Biocentric Intrinsic Value` + `Unique Human Causal Capacity` ⇒ **Humble Fiduciary Stewardship** (`not despotic property!`).',
         distractorAnalysis: {
           0: {
             trapName: 'Despotism Conflation',
@@ -749,7 +749,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           '(I) and (II) capture DesJardins’s core epistemic argument (`value-laden risk standards`) and modern commons nuance (`distinguishing lawless open-access from governed village commons`). (III) completely reverses **Attfield (2014)**, who grounds **biocentric intrinsic worth** independent of human profit!',
         teachingTakeaway:
-          '**Commons & Fact-Value:** Open-access $\\neq$ Community-governed commons; Risk thresholds encode values; **Attfield** = Non-instrumental biocentric value!',
+          '**Commons & Fact-Value:** Open-access ≠ Community-governed commons; Risk thresholds encode values; **Attfield** = Non-instrumental biocentric value!',
         distractorAnalysis: {
           0: {
             trapName: 'Partial Selection',
@@ -1054,7 +1054,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Korthals (`pp. 231–252`) transforms thin **"guilt-driven consumerism"** into thick **Food Democracy**: individual shoppers cannot diagnose complex seed patents, subsidized factory meat, or migrant exploitation purely by scanning price tags—structural justice requires institutional co-responsibility spanning farm to policy!',
         teachingTakeaway:
-          '**Korthals (2015):** Supermarket checkouts cannot cure corporate agribusiness monopolies alone $\\rightarrow$ build **Food Democracy** across all system actors!',
+          '**Korthals (2015):** Supermarket checkouts cannot cure corporate agribusiness monopolies alone → build **Food Democracy** across all system actors!',
         distractorAnalysis: {
           0: {
             trapName: 'Absurd Distractor',
@@ -1097,7 +1097,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Thompson (`pp. 460–472`) pulls the exact philosophical linchpin from **Lockean property**: Locke’s defense works *solely* when open abundance leaves **"enough and as good"** behind for neighbors! Pumping ancient shared underground aquifers dry or poisoning downriver wells destroys neighbors’ equal access, invalidating private extraction absolutism!',
         teachingTakeaway:
-          '**Broken Proviso (`Thompson 2000`):** Industrial aquifers + chemical runoff violate **`"enough and as good left for others"`** $\\implies$ Water must return to **Commons Stewardship**!',
+          '**Broken Proviso (`Thompson 2000`):** Industrial aquifers + chemical runoff violate **`"enough and as good left for others"`** ⇒ Water must return to **Commons Stewardship**!',
         distractorAnalysis: {
           0: {
             trapName: 'Locke Reversal',
@@ -1271,7 +1271,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Guha’s classic essay (`pp. 77–90`) unmasks **green imperialism**: US-style wilderness parks assume wealthy leisure tourists visiting empty mountains—when forced onto densely settled agrarian India, **"saving pure wilderness"** translates into **militarized displacement of Adivasi forest guardians** while ignoring US/European overconsumption!',
         teachingTakeaway:
-          '**Guha (1997):** Exporting **"human-free Wilderness" $\\rightarrow$ Displacing Southern forest peasants**! Cure = **Environmentalism of the Poor** (`Chipko / social equity + forests`).',
+          '**Guha (1997):** Exporting **"human-free Wilderness" → Displacing Southern forest peasants**! Cure = **Environmentalism of the Poor** (`Chipko / social equity + forests`).',
         distractorAnalysis: {
           0: {
             trapName: 'Anti-Nature Strawman',
@@ -1443,7 +1443,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           '(I) and (II) trace GE 2’s stunning theoretical bridges uniting **Northern EJ (`Elliott/Thompson`)** directly into **Southern Indian eco-justice (`Guha/Bilimoria & Sridhar`)**! Statement (III) reverses both **DesJardins (`fact–value gap needs ethics`)** and **Korthals (`market shopping needs Food Democracy`)** 180 degrees!',
         teachingTakeaway:
-          '**GE 2 Complete Arc:** `Ethics + Science` (`DesJardins/Attfield`) $\\rightarrow$ `EJ + Precaution` (`Elliott/Boylan`) $\\rightarrow$ `Food/Water Commons` (`Korthals/Thompson`) $\\rightarrow$ `Indian Eco-Justice` (`Bilimoria/Guha`).',
+          '**GE 2 Complete Arc:** `Ethics + Science` (`DesJardins/Attfield`) → `EJ + Precaution` (`Elliott/Boylan`) → `Food/Water Commons` (`Korthals/Thompson`) → `Indian Eco-Justice` (`Bilimoria/Guha`).',
         distractorAnalysis: {
           0: {
             trapName: 'Missed Water Commons Link',

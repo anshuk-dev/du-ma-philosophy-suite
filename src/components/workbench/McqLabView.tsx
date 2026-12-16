@@ -163,7 +163,9 @@ export function McqLabView({
           <span className="concept-source">{currentQ.sourceAnchor}</span>
         </div>
 
-        <div className="question-topic">{currentQ.topic}</div>
+        <div className="question-topic">
+          <RichText text={currentQ.topic} />
+        </div>
         <p className="question-stem">
           <RichText text={currentQ.stem} />
         </p>
@@ -221,7 +223,9 @@ export function McqLabView({
                   >
                     <div className="distractor-head">
                       <span className="option-letter tabular">{String.fromCharCode(65 + idx)}</span>
-                      <strong>{d.trapName}</strong>
+                      <strong>
+                        <RichText text={d.trapName} />
+                      </strong>
                     </div>
                     <p className="distractor-why">
                       <em>Why tempting:</em> <RichText text={d.whyTempting} />

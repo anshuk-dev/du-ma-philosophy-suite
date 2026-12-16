@@ -108,7 +108,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             'Precision Exam Distinction: **Deconstruction is NOT simple destruction (`"burn the books"`) or nihilistic anything-goes relativism!** Derrida explains specifically on pp. 280–281 why you *cannot* destruct metaphysical history without falling right back inside metaphysics (just as Heidegger still spoke of Being). Instead, one keeps using the **only language available (*bricolage*)** under **critical vigilance**, conserving old concepts as **tools (*outils*)** stripped of their false claim to timeless metaphysical truth!',
           primarySource: 'Jacques Derrida, "Structure, Sign, and Play in the Discourse of the Human Sciences" (Writing and Difference, 1978, pp. 278–294)',
-          recallAnchor: 'Center sits **inside & outside** structure (*"center is not the center"*); **Logocentrism** privileges voice/presence; **No transcendental signified** $\\rightarrow$ **infinite play** via critical **bricolage**.',
+          recallAnchor: 'Center sits **inside & outside** structure (*"center is not the center"*); **Logocentrism** privileges voice/presence; **No transcendental signified** → **infinite play** via critical **bricolage**.',
         },
         {
           id: 'u1_c4',
@@ -125,7 +125,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             'Closing-Page Exam Precision: Remember two shocking reversals in Derrida’s concluding pages (pp. 292–294): **(1)** Derrida argues we **CANNOT simply choose** smoothly between Interpretation 1 and Interpretation 2 like picking tea vs. coffee (*"I do not believe that today there is any question of choosing"*—first because both share the same historical field of tension, and second because choosing already assumes a centered subject!); **(2)** He calls the coming post-humanist era **"monstrosity"** (*not* as horror-movie evil, but because every radically new birth looks *unclassifiable / non-canonical* to the existing human eye!).',
           primarySource: 'Jacques Derrida, "Structure, Sign, and Play" (1978, pp. 292–294)',
-          recallAnchor: '**Interp 1 (Rousseau/Lévi-Strauss)**: saddened longing to decipher lost origin/presence. **Interp 2 (Nietzsche)**: joyous affirmation of signs without origin/truth. **Cannot simply choose yet** $\\rightarrow$ unnamable **monstrosity**.',
+          recallAnchor: '**Interp 1 (Rousseau/Lévi-Strauss)**: saddened longing to decipher lost origin/presence. **Interp 2 (Nietzsche)**: joyous affirmation of signs without origin/truth. **Cannot simply choose yet** → unnamable **monstrosity**.',
         },
       ],
       argumentReconstructions: [
@@ -382,7 +382,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             'Key Rorty Exam Trap: **NEVER describe Rorty’s Hermeneutics as a "new non-scientific *method* for acquiring objective knowledge"!** Rorty stresses explicitly on pp. 315 & 357–360 that Hermeneutics is **NOT a "successor discipline" to Epistemology**—it is the **expression of hope** that once we drop the quest for an overarching mirror-foundation (**epistemological commensuration**), diverse disciplines and cultures can still converse fruitfully (**Bildung**)!',
           primarySource: 'Richard Rorty, "Philosophy Without Mirrors" in Philosophy and the Mirror of Nature (2008, pp. 357–394)',
-          recallAnchor: 'Reject **Mirror of Nature (*Glassy Essence*)** + **Commensurable Epistemology** $\\rightarrow$ **Hermeneutics** (conversing without fixed rules) + **Edifying Philosophy (*Bildung*)** keeping **Conversation** alive.',
+          recallAnchor: 'Reject **Mirror of Nature (*Glassy Essence*)** + **Commensurable Epistemology** → **Hermeneutics** (conversing without fixed rules) + **Edifying Philosophy (*Bildung*)** keeping **Conversation** alive.',
         },
         {
           id: 'u3_c2',
@@ -416,7 +416,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             'Double Exam Trap in Levinas: **(1) Face ≠ Physical Photography:** Never write that Levinas studies *"the visual perception of faces"*—in *Totality and Infinity*, looking closely at someone’s eye-color is already *failing* to encounter the **Face** (`le Visage`), which transcends plastic visual form! **(2) Asymmetric, Non-Reciprocal Ethics:** Unlike Buber’s cozy symmetrical *I–Thou* equality, Levinas insists **my responsibility comes FIRST asymmetrically**: whether the Other sacrifices for me is *their* business; *I* am infinitely responsible for the Stranger!',
           primarySource: 'Emmanuel Levinas, Totality and Infinity (1979 excerpts, pp. 43–52)',
-          recallAnchor: '**The Face (*le Visage*)** = non-visual ethical epiphany (`unarmed vulnerability + commanding height`) shaming naive freedom $\\rightarrow$ **Ethics as First Philosophy** prior to Ontology & Politics (`the Third` grounds Justice).',
+          recallAnchor: '**The Face (*le Visage*)** = non-visual ethical epiphany (`unarmed vulnerability + commanding height`) shaming naive freedom → **Ethics as First Philosophy** prior to Ontology & Politics (`the Third` grounds Justice).',
         },
         {
           id: 'u3_c4',
@@ -570,7 +570,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             'Precision Exam Distinction (*Lecture 1 + 2*): **NEVER equate "Subjugated Knowledges" purely with folk/untrained voices!** Lecture One explicitly defines *subjugated knowledges* as **TWO united strands**: **(1)** rigorous **buried scholarly archives** (*erudite historical knowledge*) AND **(2)** **disqualified low-ranking practical voices** (*patient, nurse, delinquent*)—combined together into **Genealogy**!',
           primarySource: 'Michel Foucault, "Two Lectures" in Power/Knowledge (C. Gordon Ed., 1980, pp. 77–108)',
-          recallAnchor: '**Subjugated Knowledges** = buried archives + disqualified local voices (**Genealogy**). Reject **Commodity/Repressive Sovereignty** $\\rightarrow$ **Ascending Capillary Analysis** of productive **Power/Knowledge**.',
+          recallAnchor: '**Subjugated Knowledges** = buried archives + disqualified local voices (**Genealogy**). Reject **Commodity/Repressive Sovereignty** → **Ascending Capillary Analysis** of productive **Power/Knowledge**.',
         },
         {
           id: 'u4_c4',
@@ -734,7 +734,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'At the opening of *"Structure, Sign, and Play"* (p. 279), Derrida dissects the contradictions of **centered structure**: to anchor play from doubt, the Center (*God, Presence, Consciousness*) stands inside the system as origin/telos yet exempts *itself* from substitution/play—hence **both inside and outside**! Once this rupture exposes the absence of a **transcendental signified**, signification enters infinite **play (*jeu*)**.',
         teachingTakeaway:
-          'Derrida’s Center paradox: governs the system **yet exempts itself from structurality** $\\rightarrow$ `"the center is not the center"`!',
+          'Derrida’s Center paradox: governs the system **yet exempts itself from structurality** → `"the center is not the center"`!',
         distractorAnalysis: {
           0: {
             trapName: 'Literal Geometry Reduction',
@@ -1037,7 +1037,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Said explicitly credits **Foucault** (*Discipline and Punish*, *Archaeology of Knowledge*) on p. 3 for enabling him to analyze **Orientalism as a massive self-validating discourse** (not mere false stereotypes), and explicitly credits **Gramsci** on pp. 6–7 for explaining its durable **hegemonic** legitimacy across European high culture—dismantling the *"pure vs. political knowledge"* shield on pp. 9–15.',
         teachingTakeaway:
-          'Said (1978) = **Foucault (`Discourse/Archive`)** + **Gramsci (`Cultural Hegemony`)** $\\rightarrow$ exposing the myth of *"apolitical scholarship."* ',
+          'Said (1978) = **Foucault (`Discourse/Archive`)** + **Gramsci (`Cultural Hegemony`)** → exposing the myth of *"apolitical scholarship."* ',
         distractorAnalysis: {
           1: {
             trapName: 'Caricature / Anti-Gramsci Flip',
@@ -1383,7 +1383,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Adapting Thomas Kuhn’s normal/revolutionary science split, Rorty characterizes **Epistemology** as operating smoothly inside **normal discourse** (agreed metrics deciding disputes) while **Hermeneutics** steps in whenever **abnormal discourse** breaks consensus rules (`no neutral meter exists!`), generating either nonsense or genuine conceptual transformation (**edification**).',
         teachingTakeaway:
-          'Agreed shared rubric $\\rightarrow$ **Normal Discourse (Epistemology)**; Disrupted rubric $\\rightarrow$ **Abnormal Discourse (Hermeneutics)**.',
+          'Agreed shared rubric → **Normal Discourse (Epistemology)**; Disrupted rubric → **Abnormal Discourse (Hermeneutics)**.',
         distractorAnalysis: {
           0: {
             trapName: 'Exact Flip Error',
@@ -2186,7 +2186,7 @@ const suite: CourseStudySuite = {
           'Illustrate **multi-component endoconsistency** using **Descartes’s `Cogito`** (`Doubting, Thinking, Being`), showing every concept is **signed** and bound to a **problem**.',
         ],
         modelAnswer:
-          'In *"What Is a Concept?"* (*What Is Philosophy?*, 1994, pp. 1–34), **Gilles Deleuze and Félix Guattari** dismantle three standard clichés: philosophy is neither **contemplation** of eternal Forms, nor **reflection** lecturing other fields, nor polite **communication/consensus** (*mocking modern corporate marketing’s theft of `"concept"`*). Rather, **"philosophy is the art of forming, inventing, and fabricating concepts."**\n\nCrucially, philosophy claims no royal throne above other domains—three equally creative disciplines operate across distinct planes: **Philosophy** creates **Concepts** (on a *plane of immanence*), **Science** constructs **Functives/Propositions** (*plane of reference* describing factual states of affairs), and **Art** creates monuments of sensation (**Percepts and Affects**).\n\nEvery genuine **philosophical concept** exhibits three surgical traits:\n1. **No Simple Concepts:** Every concept is a **heterogeneous multiplicity**—Descartes’s **`Cogito`** binds **Doubting, Thinking, and Being** across shared internal bridges (**endoconsistency**), while reaching outward to *God* (**exoconsistency**).\n2. **Problem-Relative:** Concepts carry meaning solely relative to a **real crisis/problem** (*`"certainty amid radical doubt"`*).\n3. **Signed Constructivism:** Far from anonymous eternal stones, concepts bear their inventor’s signature (*Plato’s Idea, Leibniz’s Monad*), continuously reworked across changing problems.',
+          'In *"What Is a Concept?"* (*What Is Philosophy?*, 1994, pp. 1–34), **Gilles Deleuze and Félix Guattari** dismantle three standard clichés: philosophy is neither **contemplation** of eternal Forms, nor **reflection** lecturing other fields, nor polite **communication/consensus** (*mocking modern corporate marketing’s theft of `"concept"`*). Rather, **"philosophy is the art of forming, inventing, and fabricating concepts."**\n\nCrucially, philosophy claims no royal throne above other domains—three equally creative disciplines operate across distinct planes: **Philosophy** creates **Concepts** (on a *plane of immanence*), **Science** constructs **Functives/Propositions** (*plane of reference* describing factual states of affairs), and **Art** creates monuments of sensation (**Percepts and Affects**).\n\nEvery genuine **philosophical concept** exhibits three surgical traits:\n1. **No Simple Concepts:** Every concept is a **heterogeneous multiplicity**—Descartes’s **`Cogito`** binds **Doubting, Thinking, and Being** across shared internal bridges (**endoconsistency**), while reaching outward to *God* (**exoconsistency**).\n2. **Problem-Relative:** Concepts carry meaning solely relative to a **real crisis/problem** (*“certainty amid radical doubt”*).\n3. **Signed Constructivism:** Far from anonymous eternal stones, concepts bear their inventor’s signature (*Plato’s Idea, Leibniz’s Monad*), continuously reworked across changing problems.',
         examinerNote:
           'Make sure to contrast `Concept` (non-propositional multiplicity) sharply against `Scientific Functive/Proposition` and note all three rejected clichés (`Contemplation, Reflection, Communication`).',
         sourceAnchor: 'Gilles Deleuze & Félix Guattari, "What Is a Concept?" in What Is Philosophy? (1994, pp. 1–34)',

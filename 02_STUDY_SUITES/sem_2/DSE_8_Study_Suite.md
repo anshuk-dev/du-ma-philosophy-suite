@@ -185,7 +185,7 @@ Analyzes modern disciplinary power and structural oppression via **Michel Foucau
 **(3) The *"Speaker’s Benefit"* Illusion:** Why do modern pundits love bragging *"We’re bravely breaking Victorian taboos!"*? Because claiming rebel status flatters modern critics into believing simply confessing openly equals total liberation—hiding how **power channels *what* and *how* we confess**!
 - **Layer 4 — Dialectical Objections & Replies:** Feminist critics (`Nancy Fraser, Linda Alcoff`) press Foucault acutely: *Wait—if modern discourse **produces** every desire and "sexual liberation" itself stays tangled inside power games, how can women distinguish empowering bodily autonomy from oppressive violence (`rape, forced silencing`) without normative criteria?!* Foucault replies: proving **"nothing sits wholly outside power"** doesn’t equate every hierarchy identically—rather, **identifying shifting power/knowledge webs exposes vulnerable *points of tactical resistance*** (`never pure innocent utopia!`).
 - **Layer 5 — Expert Frontier & Exam Trap Shield:** **Primary-Text Precision (`Foucault 1978`):** NEVER write *"Foucault claims Victorian laws allowed people complete carefree freedom"*! Foucault **never denies brutal prohibitions (`censorship, criminalization, hypocrisy`) occurred**—his precise thesis (`pp. 11–12, 36–49`) is that those prohibitions sit inside a far larger **productive apparatus multiplying, categorizing, and regulating sexualities**, dismantling the naive **"Zero Silence → Modern Liberation"** story!
-- **Recall Anchor:** **Foucault (1978):** Rejects **Repressive Hypothesis** (`power solely silences`) $\rightarrow$ Modern Bio-Power works **productively** (`incitement to discourse`, *Scientia Sexualis* classifying "identities" out of acts).
+- **Recall Anchor:** **Foucault (1978):** Rejects **Repressive Hypothesis** (`power solely silences`) → Modern Bio-Power works **productively** (`incitement to discourse`, *Scientia Sexualis* classifying "identities" out of acts).
 
 #### Marilyn Frye (1983): The Birdcage Analogy, Double Binds & Defining Oppression `[Intermediate]`
 *Primary Source:* Marilyn Frye (1983), "Oppression," in The Politics of Reality
@@ -196,7 +196,7 @@ Analyzes modern disciplinary power and structural oppression via **Michel Foucau
 **(1) Root Etymology (*Press / Mold*):** *Oppression* traces to **"pressing/molding"** (`being flattened between inescapable interlocking forces`), never random universal bad luck (`hurricanes harm all humans equally without systemic subordination`).
 **(2) The **Double Bind** (`Hallmark Proof of Oppression`):** Situations forcing marginalized people into **no-win contradictions**:
   - *Sexuality:* If a young woman engages consensually, she’s shamed *"easy/slut"*; if she refrains, she’s mocked *"frigid/prude"* (`impossible to win cleanly!`).
-  - *Assertiveness:* Speak gently $\rightarrow$ *"weak, un-promotable"* ; speak decisively $\rightarrow$ *"pushy bitch"* (`versus privileged men praised symmetrically for both confidence OR quiet humility!`).
+  - *Assertiveness:* Speak gently → *"weak, un-promotable"* ; speak decisively → *"pushy bitch"* (`versus privileged men praised symmetrically for both confidence OR quiet humility!`).
 **(3) Macroscopic vs. Microscopic Gaze (*Birdcage*):** Focusing purely atomistically on isolated anecdotes (`"One woman got promoted! Holding one door isn’t slavery!"`) erases the interlocking cage architecture.
 **(4) Asymmetric Constraint Test:** Notice privileged actors encounter real hardships (`economic anxiety, rigid breadwinner expectations`) **WITHOUT systemic one-way subordination** unless those barriers genuinely interlock to elevate another dominant group above them!
 - **Layer 4 — Dialectical Objections & Replies:** Individualist meritocrats protest loudly: *"Wait—plenty of individuals break through barriers (`CEO women, millionaire athletes`), proving cage wires aren’t sealed completely!"* **Marilyn Frye** answers cleanly: **showing a bird squeezed bruised and bleeding past one bent wire doesn’t mean the cage didn’t exist—and systemic structural oppression describes group-level probabilistic restriction (`how hard/costly mobility becomes`), not metaphysical impossibility for lucky exceptions!** Meanwhile, **intersectional feminists (`Crenshaw, Collins`)** enrich Frye by showing how **race and caste add thicker extra layers of steel wires across the identical cage**!
@@ -207,7 +207,7 @@ Analyzes modern disciplinary power and structural oppression via **Michel Foucau
 *Primary Source:* Michel Foucault (1978), pp. 15–50; Marilyn Frye (1983); Amy Allen (2008, Suggested)
 
 - **Layer 1 — What Is It?** Bringing **Michel Foucault (1978)** directly alongside **Marilyn Frye (1983)** exposes a vital synthesis (`echoed later by Judith Butler and Amy Allen`, *Suggested Reading!*): **oppression isn’t built purely out of external iron bars (`Frye’s macro-barriers`); it simultaneously molds our *internal desires, confessional identities, and self-policing scripts* (`Foucault’s productive bio-power`)**—making us participate daily inside the cage while imagining we act purely spontaneously!
-- **Layer 2 — Why It Matters & Intuitive Analogy:** Watch both theories illuminate one modern scenario—**corporate beauty & wellness influencers**: **Frye’s Birdcage** maps the external **Double Bind** (`skip cosmetics $\rightarrow$ penalized as "unpolished/unprofessional"; wear heavy makeup $\rightarrow$ mocked as "shallow/fake"`!). Meanwhile **Foucault’s Productive Power** explains *why* nobody had to hold a gun to anyone’s head: wellness psychology, glossy tutorials, and confessional body-improvement blogs **positively incite women to analyze pores eagerly (`"investing in self-care confidence!"`)**, forging internal identity right inside disciplinary norms!
+- **Layer 2 — Why It Matters & Intuitive Analogy:** Watch both theories illuminate one modern scenario—**corporate beauty & wellness influencers**: **Frye’s Birdcage** maps the external **Double Bind** (`skip cosmetics → penalized as "unpolished/unprofessional"; wear heavy makeup → mocked as "shallow/fake"`!). Meanwhile **Foucault’s Productive Power** explains *why* nobody had to hold a gun to anyone’s head: wellness psychology, glossy tutorials, and confessional body-improvement blogs **positively incite women to analyze pores eagerly (`"investing in self-care confidence!"`)**, forging internal identity right inside disciplinary norms!
 - **Layer 3 — Deep Operational Mechanism:** Compare **three philosophical contrasts** sharpening Unit 3 essays:
 - **Frye (`Structural Analytic Feminism`):** Maps **asymmetric group subordination** (`dominator class vs. subordinated class`) via verifiable external double-binds (`clear macro normative blueprint telling who holds unfair advantage`).
 - **Foucault (`Genealogical Poststructuralism`):** Maps **capillary micro-practices of truth-production (`Scientia Sexualis`)** dissolving simple "top-down sovereign oppressor" models (`showing power flows bottom-up too through doctors, educators, self-surveillance`).
@@ -332,7 +332,7 @@ According to **Sandra Harding (1991)**, why does conventional "value-free" scien
 - **(D)** Because Weak Objectivism checks biases inside the Context of Discovery strictly too fiercely.
 
 **Correct Answer:** **(A)** — Text-book mastery of **Harding (1991, pp. 138–163)**: traditional objectivism wears blinders across the **Context of Discovery** (`ignoring how homogeneous white-male priorities select narrow cardiac tests or sexist metaphors!`). **Strong Objectivity** increases empirical precision by pairing justification checks with **Strong Reflexivity** starting critically from marginalized experiences (`without abandoning reality into judgmental relativism!`).
-**Key Takeaway:** **Harding’s Pivot:** Audit **Discovery + Justification** (`Strong Reflexivity` starting from periphery) $\implies$ **More Objectivity**, NEVER Relativism!
+**Key Takeaway:** **Harding’s Pivot:** Audit **Discovery + Justification** (`Strong Reflexivity` starting from periphery) ⇒ **More Objectivity**, NEVER Relativism!
 
 - *Distractor (B) — Anti-Science Caricature:* Common attack on feminist epistemology. **Refutation:** Harding passionately seeks *more reliable* empirical truth, refuting judgmental relativism explicitly!
 - *Distractor (C) — Biological Essentialism Myth:* Confuses Standpoint *achievement* with female chromosomes. **Refutation:** Harding insists a standpoint is a **critical theoretical–political achievement**, accessible to "traitorous" allies too!
@@ -562,7 +562,7 @@ In **Foucault’s (1978)** celebrated analysis (`p. 43`), what deep transformati
 - **(D)** Victorian psychiatrists banned all books, confessionals, and clinical notebooks forever.
 
 **Correct Answer:** **(B)** — Famous canonical quote from **Foucault (`1978, p. 43`)**: *"The sodomite had been a temporary aberration; the homosexual was now a species."* Power evolved away from external courtroom prohibitions toward **diagnostic identity production (`knowing/policing the inner "truth" of our nature!`)**.
-**Key Takeaway:** **Foucault p. 43 Landmark:** **Temporary Forbidden Act** $\longrightarrow$ **Classified Permanent "Species Identity"** (`Scientia Sexualis` productive bio-power)!
+**Key Takeaway:** **Foucault p. 43 Landmark:** **Temporary Forbidden Act** → **Classified Permanent "Species Identity"** (`Scientia Sexualis` productive bio-power)!
 
 - *Distractor (A) — Abolition Fantasy:* Inverts history. **Refutation:** 19th-century medicine *proliferated* diagnostic labels massively.
 - *Distractor (C) — Anachronistic Nonsense:* Wrong century and tech. **Refutation:** Totally absurd anachronism.
@@ -732,7 +732,7 @@ Match each Unit 4 ethical or political distinction accurately with its defense.
 
 **Answer Outline:**
 1. Contrast **Weak Objectivism** (`audits Context of Justification cleanly while leaving biased elite assumptions unchecked inside Discovery`) vs. **Strong Objectivity** (`turns empirical **Strong Reflexivity** directly onto researchers’ social standpoints, starting from marginalized lives`).
-2. Explain why **Standpoint ≠ Relativism**: Standpoint is an **achieved critical stance** striving for *more accurate, less distorted* empirical knowledge (`NOT `"every tribe’s truth is equal"`).
+2. Explain why **Standpoint ≠ Relativism**: Standpoint is an **achieved critical stance** striving for *more accurate, less distorted* empirical knowledge (NOT `“every tribe’s truth is equal”`).
 3. Integrate **Uma Narayan (2013)**: affirm non-Western **"double vision"** while warning oppressed experience grants critical tension, NOT effortless automatic infallibility (`nor excuse to ditch logical rigor!`).
 
 **Model Answer:**

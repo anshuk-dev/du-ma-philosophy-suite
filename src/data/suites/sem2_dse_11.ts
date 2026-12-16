@@ -232,7 +232,7 @@ const suite: CourseStudySuite = {
           layer4_dialecticalObjections:
             '**Saul Kripke’s famous "Humphrey Objection" (`Naming and Necessity`)** charges: *"When Hubert Humphrey loses the 1968 election and sighs `I could have won`, Humphrey couldn’t care less whether **some distinct stranger named Humphrey₂ inside another universe** won—he cares about **himself**!"* **Lewis** answers sharply: caring about your counterfactual fate just *is* caring *via your counterpart representation* (`Humphrey wins vicariously through Humphrey₂`, just as wearing a raincoat protects your *future temporal stage* even though future-you isn’t numerically identical to *this exact temporal stage* under four-dimensionalism!).',
           layer5_expertFrontierAndTrap:
-            '**#1 Lewis Trap (`Actual Identity `P = B` vs. Modal Inconstancy`):** In **Lewis (1971)**, `"Person = Body"` (`or `"Lump of Clay = Statue"`) is **actually true** while modal truth diverges **NOT because `=` fails**, but because different **sortal descriptions (`"Person"` vs. `"Body"`)** trigger different **context-relative counterpart rules** (`Modal Inconstancy`)!',
+            '**#1 Lewis Trap (Actual Identity `P = B` vs. Modal Inconstancy):** In **Lewis (1971)**, `Person = Body` (or `Lump of Clay = Statue`) is **actually true** while modal truth diverges **NOT because `=` fails**, but because different **sortal descriptions (`"Person"` vs. `"Body"`)** trigger different **context-relative counterpart rules** (`Modal Inconstancy`)!',
           primarySource: 'David Lewis (1971), Counterparts of Persons and their Bodies, JP 68: 203–211',
           recallAnchor: '**David Lewis (1971):** No trans-world `=` (`each individual stays world-bound`); **Counterparts** aren’t transitive—enabling **Person = Body** actually while letting **personal vs. bodily counterparts diverge across worlds**!',
         },
@@ -1257,7 +1257,7 @@ const suite: CourseStudySuite = {
         ],
         correctIndex: 1,
         correctExplanation:
-          'In **Vetter (2011, pp. 746–753)**, standard *`"if stimulus S, then manifestation M"`* analyses fail against **masks** (`styrofoam prevents fragile glass shattering even when dropped`) and **stimulus-less decay** (`radium`!). Grounding **`◇`** in **one-place Potentiality (`"to break"`)** bypasses stimulus traps completely!',
+          'In **Vetter (2011, pp. 746–753)**, standard `if stimulus S, then manifestation M` analyses fail against **masks** (`styrofoam prevents fragile glass shattering even when dropped`) and **stimulus-less decay** (`radium`!). Grounding **`◇`** in **one-place Potentiality (`"to break"`)** bypasses stimulus traps completely!',
         teachingTakeaway: '**Potentiality (`"capacity to M"`)** beats fragile `If S → M` against **Masks & Spontaneous Decay**!',
         distractorAnalysis: {
           0: {

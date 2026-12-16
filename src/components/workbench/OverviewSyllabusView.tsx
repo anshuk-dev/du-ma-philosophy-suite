@@ -99,13 +99,17 @@ export function OverviewSyllabusView({
                   <div className="ladder-top">
                     <span className={`ledger-pill ${TIER_CLASS[stage.tier]}`}>{stage.tier}</span>
                   </div>
-                  <h3 className="ladder-focus">{stage.focus}</h3>
+                  <h3 className="ladder-focus">
+                    <RichText text={stage.focus} />
+                  </h3>
                   <p className="ladder-competency">
                     <RichText text={stage.competency} />
                   </p>
                   <div className="ladder-check">
                     <span className="field-label">Check</span>
-                    <p>{stage.diagnosticCheck}</p>
+                    <p>
+                      <RichText text={stage.diagnosticCheck} />
+                    </p>
                   </div>
                 </article>
               );
@@ -301,8 +305,8 @@ export function OverviewSyllabusView({
           <div>
             <h2 className="section-title">All 4 Semesters · 103 Official DU Papers</h2>
             <p className="section-sub">
-              Select any Core (`DSC`), Core Elective (`DSE`), General Elective (`GE`), or Skill-Based
-              Course (`SBC`) across Semesters I–IV.
+              Select any Core (<code>DSC</code>), Core Elective (<code>DSE</code>), General Elective (
+              <code>GE</code>), or Skill-Based Course (<code>SBC</code>) across Semesters I–IV.
             </p>
           </div>
           <div className="filter-group">

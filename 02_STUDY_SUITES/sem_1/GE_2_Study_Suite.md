@@ -67,7 +67,7 @@ Examines core ethical frameworks alongside the relationship between ecological e
 - **Structural Equity:** Recognizing *which humans* suffer ecological collapse earliest (`Global South farmers, artisanal fishers, poor neighborhoods`, launching **Units 2–4**!).
 - **Layer 4 — Dialectical Objections & Replies:** Economic realists ask: can poor developing nations realistically prioritize **long-term biocentric stewardship (`Attfield`)** ahead of rapid fossil electrification lifting citizens out of poverty today?! Unit 4 (`Ramachandra Guha 1997`) will confront that exact **North–South equity puzzle** head-on (`differentiating luxury Northern emissions from essential Southern survival needs!`).
 - **Layer 5 — Expert Frontier & Exam Trap Shield:** **Commons Nuance (`Hardin vs. Ostrom / Traditional Commons`):** Whenever mentioning **"Tragedy of the Commons"** in DU exams, explicitly specify that **open-access unregulated scramble (`free-for-all`)** differs radically from **governed community commons (`village sacred groves, traditional irrigation tanks *ahars/kulhs*`)**—never assume local commons automatically collapse without private corporate fences!
-- **Recall Anchor:** **Unit 1 Bridge:** `Axiology` (`Attfield`) + `Fact–Value Analysis` (`DesJardins`) + `Governed Commons vs. Unregulated Open-Access` $\rightarrow$ leads straight to Pollution & Eco-Justice!
+- **Recall Anchor:** **Unit 1 Bridge:** `Axiology` (`Attfield`) + `Fact–Value Analysis` (`DesJardins`) + `Governed Commons vs. Unregulated Open-Access` → leads straight to Pollution & Eco-Justice!
 
 #### Argument Reconstructions (Unit 1)
 
@@ -143,7 +143,7 @@ Analyzes the moral, economic, evidentiary, and distributive justice dimensions o
 **(3) Recognition & Epistemic Justice (`Dotson link / Citizen Science`):** Even when downwind communities report poisoned groundwater first (`e.g., farmworkers or artisanal fishers`), regulators dismiss local testimonies unless funded corporate toxicology lab trials concur—making **participatory community science** indispensable (`Elliott 2015`)!
 - **Layer 4 — Dialectical Objections & Replies:** Some defenders of developing-nation industrialization protest: *"Wait—don’t poor regions desperately *need* factories and chemical jobs right now (`better risky chemical wages than acute starvation`!)?"* Both **Boylan** and **Elliott** reject this cruel false binary (*"poison OR starve"*): accepting clean living jobs must **never** excuse bypassing basic occupational/environmental safety (`forcing vulnerable communities into coerced survival trade-offs violates dignity`), calling instead for **clean technology transfer + strict Polluter-Pays global accountability**!
 - **Layer 5 — Expert Frontier & Exam Trap Shield:** **Precision Check (`Three Dimensions of EJ`):** Remember **Environmental Justice (`EJ`)** isn’t purely *where* landfills sit (**Distributive Justice**); Elliott emphasizes **Procedural / Participatory Justice** (`affected residents get authentic voice & consent`) AND **Recognition Justice** (`respecting marginalized local livelihoods & health claims rather than dismissing them`)!
-- **Recall Anchor:** **Pollution Injustice:** Cold `CBA` makes poor lungs look "cheap" $\rightarrow$ **EJ** demands **Distributive** (`fair burdens`) + **Procedural** (`consent`) + **Recognition** (`respecting community health claims`).
+- **Recall Anchor:** **Pollution Injustice:** Cold `CBA` makes poor lungs look "cheap" → **EJ** demands **Distributive** (`fair burdens`) + **Procedural** (`consent`) + **Recognition** (`respecting community health claims`).
 
 #### Argument Reconstructions (Unit 2)
 
@@ -262,7 +262,7 @@ Unpacks India’s distinctive sacred–ecological water ethics, postcolonial mov
 **(3) Juristic Personhood of Rivers (`Gaṅgā & Yamunā 2017`):** Drawing parallel to New Zealand’s *Whanganui River*, Uttarakhand courts recognized sacred Indian rivers as **"living legal persons"** (`holding rights against sewage/dam injury through human guardians *parens patriae*`—though paused later by India’s Supreme Court over liability jurisdiction hurdles!).
 **(4) Synthesis (*Rites + Rights*):** Lasting Indian water ethics demands transforming devotional *Rites* into **participatory commons guardianship + caste-gender equity + enforceable legal watershed rights**!
 - **Layer 4 — Dialectical Objections & Replies:** Legal realists question **granting legal personhood to rivers** (`Supreme Court stay on 2017 Uttarakhand ruling`): *"If Gaṅgā is a literal ‘person’, when seasonal monsoon floods destroy a village bridge, can victims sue Gaṅgā’s court-appointed custodians for flood damages—and doesn’t naming Hindu goddesses risk excluding secular/minority downstream citizens?!"* **Bilimoria & Sridhar** show **legal guardianship works constructively ONLY when framed around democratic secular ecological trusteeship (`representing all watershed life + inclusive local commons`)**, never symbolic token decrees!
-- **Layer 5 — Expert Frontier & Exam Trap Shield:** **Critical Reading Nuance (`Bilimoria & Sridhar 2024`):** Notice the exact interplay in their title—***Water Rites*** (`sacred ritual reverence & stepwell commons`), ***Rights*** (`constitutional human access + juristic river rights`), and ***Ecological Justice*** (`Ambedkar’s Mahad water equity + defeating corporate/caste exclusion`)**! Never miss the caste/Dalit justice dimension when analyzing Indian water ethics!
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** **Critical Reading Nuance (`Bilimoria & Sridhar 2024`):** Notice the exact interplay in their title—***Water Rites*** (`sacred ritual reverence & stepwell commons`), ***Rights*** (`constitutional human access + juristic river rights`), and ***Ecological Justice*** (`Ambedkar’s Mahad water equity + defeating corporate/caste exclusion`)! Never miss the caste/Dalit justice dimension when analyzing Indian water ethics!
 - **Recall Anchor:** **Bilimoria & Sridhar (2024):** Bridges **Sacred Water *Rites*** (`Āpas, Tīrtha, Kalyāṇīs`), **Legal *Rights*** (`Gaṅgā/Yamunā personhood`), and **Water *Justice*** (`Ambedkar’s Mahad tank equality`).
 
 #### Ramachandra Guha (1997): Deep Ecology Critique & Environmentalism of the Poor `[Intermediate]`
@@ -277,7 +277,7 @@ Unpacks India’s distinctive sacred–ecological water ethics, postcolonial mov
 **(4) Guha’s Constructive Model — *Environmentalism of the Poor* (`Chipko / Narmada / Appiko`):** Rooted in **Mahatma Gandhi’s village sustainability**, India’s environmental movements fight *precisely* to preserve forests and free rivers **because poor peasants, fishers, and tribal communities depend directly upon living ecosystems for water, fuelwood, and fodder**—uniting **social justice + decentralized democracy + ecological survival**!
 - **Layer 4 — Dialectical Objections & Replies:** Western Deep Ecologists (`Arne Naess, George Sessions`) respond defensively: *"Wait—does **Guha (1997)** think endangered Bengal tigers or non-human ecosystems hold zero value except feeding farmers (`lapsing back into anthropocentrism`)?!"* **Guha** clarifies crisply (`1997, pp. 84–90`): **No!** Caring about endangered tigers and rainforests is deeply vital—**yet sustainable biodiversity conservation *must* partner democratically with local forest communities (`sacred groves, community forestry`) while attacking First-World industrial overconsumption**, rather than policing peasants with guns to build tourist zoos!
 - **Layer 5 — Expert Frontier & Exam Trap Shield:** **Classic DU Exam Trap (`Guha ≠ Anti-Conservation`):** Never frame **Ramachandra Guha (1997)** as saying *"Third World countries don’t need to care about species extinction or wilderness at all!"* Guha’s exact distinction contrasts **Authoritarian Elite Wilderness Preservation** (`evicting forest dwellers while keeping SUVs/consumption intact`) against **Democratic Agrarian Conservation (`Environmentalism of the Poor` uniting ecological limits with equity)**!
-- **Recall Anchor:** **Guha (1997):** Critiques American Deep Ecology (`"untouched wilderness" evicts poor Adivasis & ignores Northern overconsumption`) $\rightarrow$ Champions **Environmentalism of the Poor (`Chipko / Social Justice + Ecology`)**.
+- **Recall Anchor:** **Guha (1997):** Critiques American Deep Ecology (`"untouched wilderness" evicts poor Adivasis & ignores Northern overconsumption`) → Champions **Environmentalism of the Poor (`Chipko / Social Justice + Ecology`)**.
 
 #### Full GE 2 Global–Indian Synthesis: Cross-Cultural Environmental Justice `[Expert]`
 *Primary Source:* Full GE 2 Synthesis: Attfield, DesJardins, Boylan, Elliott, Korthals, Thompson, Bilimoria & Sridhar (2024), Guha (1997)
@@ -353,7 +353,7 @@ How does **Robin Attfield’s (2014)** concept of **"Stewardship"** integrate wi
 - **(D)** Attfield reduces entire ecosystems purely to short-term corporate coal profits.
 
 **Correct Answer:** **(B)** — Crucial **Attfield (2014)** clarity (`pp. 1–29`): opposing critics who equate stewardship with arrogant mastery (`Palmer 1998`), Attfield champions **Biocentric Consequentialism** (`every living being holds intrinsic worth`), framing stewardship strictly as **fiduciary trustee restraint** imposed by humans’ extraordinary causal capacity!
-**Key Takeaway:** **Attfield’s Formula:** `Biocentric Intrinsic Value` + `Unique Human Causal Capacity` $\implies$ **Humble Fiduciary Stewardship** (`not despotic property!`).
+**Key Takeaway:** **Attfield’s Formula:** `Biocentric Intrinsic Value` + `Unique Human Causal Capacity` ⇒ **Humble Fiduciary Stewardship** (`not despotic property!`).
 
 - *Distractor (A) — Despotism Conflation:* Confuses stewardship with Lynn White’s dominion target. **Refutation:** Attfield distinguishes **despotism** (`exploitation`) fiercely from **trustee stewardship** (`responsible care for non-human good`)!
 - *Distractor (C) — Absurd Primitivism:* Extreme anti-civilization trap. **Refutation:** Attfield seeks *sustainable equitable civilization*, never destroying basic medicine/farming.
@@ -391,7 +391,7 @@ Which statements are valid?
 - **(D)** (I) and (II) only
 
 **Correct Answer:** **(D)** — (I) and (II) capture DesJardins’s core epistemic argument (`value-laden risk standards`) and modern commons nuance (`distinguishing lawless open-access from governed village commons`). (III) completely reverses **Attfield (2014)**, who grounds **biocentric intrinsic worth** independent of human profit!
-**Key Takeaway:** **Commons & Fact-Value:** Open-access $\neq$ Community-governed commons; Risk thresholds encode values; **Attfield** = Non-instrumental biocentric value!
+**Key Takeaway:** **Commons & Fact-Value:** Open-access ≠ Community-governed commons; Risk thresholds encode values; **Attfield** = Non-instrumental biocentric value!
 
 - *Distractor (A) — Partial Selection:* Caught DesJardins, skipped commons nuance. **Refutation:** (II) captures the exact Ostrom/South Asian corrective preventing fatalistic privatization traps.
 - *Distractor (B) — Omitted Fact-Value Rule:* Focused solely on commons. **Refutation:** (I) is DesJardins’s signature insight in *Science, Ethics, and the Environment*.
@@ -515,7 +515,7 @@ Why does **Michiel Korthals (2015)** argue that reducing food ethics purely to i
 - **(D)** Because Korthals promotes banning public labeling on processed food packages.
 
 **Correct Answer:** **(C)** — Korthals (`pp. 231–252`) transforms thin **"guilt-driven consumerism"** into thick **Food Democracy**: individual shoppers cannot diagnose complex seed patents, subsidized factory meat, or migrant exploitation purely by scanning price tags—structural justice requires institutional co-responsibility spanning farm to policy!
-**Key Takeaway:** **Korthals (2015):** Supermarket checkouts cannot cure corporate agribusiness monopolies alone $\rightarrow$ build **Food Democracy** across all system actors!
+**Key Takeaway:** **Korthals (2015):** Supermarket checkouts cannot cure corporate agribusiness monopolies alone → build **Food Democracy** across all system actors!
 
 - *Distractor (A) — Absurd Distractor:* Nonsensical. **Refutation:** Obviously false.
 - *Distractor (B) — Utopian Supermarket Illusion:* Denies price gaps and monopolies. **Refutation:** Subsidized ultra-processed and factory foods hugely skew supermarket affordability!
@@ -532,7 +532,7 @@ In **Paul B. Thompson’s (2000)** analysis of **"Land and Water,"** why does **
 - **(D)** Because deep electric wells and agricultural runoff directly violate Locke’s crucial **"enough and as good left for others" proviso**, turning private pumping/farming into non-consensual depletion of neighbors’ shared commons.
 
 **Correct Answer:** **(D)** — Thompson (`pp. 460–472`) pulls the exact philosophical linchpin from **Lockean property**: Locke’s defense works *solely* when open abundance leaves **"enough and as good"** behind for neighbors! Pumping ancient shared underground aquifers dry or poisoning downriver wells destroys neighbors’ equal access, invalidating private extraction absolutism!
-**Key Takeaway:** **Broken Proviso (`Thompson 2000`):** Industrial aquifers + chemical runoff violate **`"enough and as good left for others"`** $\implies$ Water must return to **Commons Stewardship**!
+**Key Takeaway:** **Broken Proviso (`Thompson 2000`):** Industrial aquifers + chemical runoff violate **`"enough and as good left for others"`** ⇒ Water must return to **Commons Stewardship**!
 
 - *Distractor (A) — Locke Reversal:* Flips Locke’s farming ethic upside-down. **Refutation:** Locke *championed* diligent soil cultivation (`precisely why mixing labor originally justified small enclosures!`).
 - *Distractor (B) — Hydrological Nonsense:* Invents weather impossibility. **Refutation:** The problem is **groundwater aquifer drawdown** outpacing natural recharge!
@@ -601,7 +601,7 @@ Why does **Ramachandra Guha (1997)** criticize exporting American **"Radical Dee
 - **(D)** Because equating true nature solely with **unpopulated wilderness** justifies **evicting indigenous/forest peasants off traditional ecosystems**, distracting from affluent **Northern overconsumption and global inequality** (`advocating instead an **Environmentalism of the Poor**`).
 
 **Correct Answer:** **(D)** — Guha’s classic essay (`pp. 77–90`) unmasks **green imperialism**: US-style wilderness parks assume wealthy leisure tourists visiting empty mountains—when forced onto densely settled agrarian India, **"saving pure wilderness"** translates into **militarized displacement of Adivasi forest guardians** while ignoring US/European overconsumption!
-**Key Takeaway:** **Guha (1997):** Exporting **"human-free Wilderness" $\rightarrow$ Displacing Southern forest peasants**! Cure = **Environmentalism of the Poor** (`Chipko / social equity + forests`).
+**Key Takeaway:** **Guha (1997):** Exporting **"human-free Wilderness" → Displacing Southern forest peasants**! Cure = **Environmentalism of the Poor** (`Chipko / social equity + forests`).
 
 - *Distractor (A) — Anti-Nature Strawman:* Charges Guha with hating elephants/forests. **Refutation:** Guha fights *precisely* to safeguard forests democratically *alongside* resident communities (`Chipko`), opposing only militarized evictions!
 - *Distractor (B) — Emissions Inversion:* Flips global footprint facts backwards. **Refutation:** Guha highlights **Northern overconsumption** as humanity’s #1 ecological crisis driver!
@@ -673,7 +673,7 @@ Which statements are valid?
 - **(D)** (I) and (II) only
 
 **Correct Answer:** **(D)** — (I) and (II) trace GE 2’s stunning theoretical bridges uniting **Northern EJ (`Elliott/Thompson`)** directly into **Southern Indian eco-justice (`Guha/Bilimoria & Sridhar`)**! Statement (III) reverses both **DesJardins (`fact–value gap needs ethics`)** and **Korthals (`market shopping needs Food Democracy`)** 180 degrees!
-**Key Takeaway:** **GE 2 Complete Arc:** `Ethics + Science` (`DesJardins/Attfield`) $\rightarrow$ `EJ + Precaution` (`Elliott/Boylan`) $\rightarrow$ `Food/Water Commons` (`Korthals/Thompson`) $\rightarrow$ `Indian Eco-Justice` (`Bilimoria/Guha`).
+**Key Takeaway:** **GE 2 Complete Arc:** `Ethics + Science` (`DesJardins/Attfield`) → `EJ + Precaution` (`Elliott/Boylan`) → `Food/Water Commons` (`Korthals/Thompson`) → `Indian Eco-Justice` (`Bilimoria/Guha`).
 
 - *Distractor (A) — Missed Water Commons Link:* Caught EJ link, omitted Thompson–Bilimoria parallel. **Refutation:** (II) directly aligns Unit 3 water commons (`Thompson`) with Unit 4 Indian water commons (`Bilimoria & Sridhar`).
 - *Distractor (B) — Missed Justice Link:* Focused solely on water. **Refutation:** (I) establishes the flagship Global–Southern justice partnership.

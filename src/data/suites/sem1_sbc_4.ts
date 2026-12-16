@@ -100,9 +100,9 @@ const suite: CourseStudySuite = {
           layer1_whatIsIt:
             'Building cleanly out of his Perfect Moral Storm (`2004` & `2006` *Suggested Reading*), **Stephen Gardiner** isolates two lethal traps inside policy economics and psychology: **(1) High Economic Discounting**, which mathematically shrinks future deaths a century away into pocket change today (`justifying stalling climate cuts`), and **(2) The Problem of Moral Corruption**, where living generations **cover up intergenerational selfishness behind fake noble-sounding moral excuses (`"cutting emissions today would actually hurt poor grandparents!"` / `"scientific certainty isn’t 100% yet!"`)**—corrupting moral discourse itself!',
           layer2_whyItMattersAndAnalogy:
-            'Suppose an economist uses a **5% annual Social Discount Rate** (`Nordhaus style`): under compound exponential math, **saving 1,000,000 human lives 200 years from now calculates on spreadsheets as worth *less* than saving 60 lives today (`$1,000,000 \\times 1.05^{-200} \\approx 58$`!)**—justifying ignoring terrifying sea-level disaster! Notice how **Moral Corruption** then enters subtly: almost no leader shouts openly *"Haha, let future grandchildren drown so I enjoy extra winter SUV trips!"* Instead, leaders disguise evasion behind selective skepticism, empty non-binding pledges (`COP summits`), or fake sudden concern strictly for the poor used selectively *only* to block climate action without ever funding actual poverty relief!',
+            'Suppose an economist uses a **5% annual Social Discount Rate** (`Nordhaus style`): under compound exponential math, **saving 1,000,000 human lives 200 years from now calculates on spreadsheets as worth *less* than saving 60 lives today (`1,000,000 × 1.05⁻²⁰⁰ ≈ 58`!)**—justifying ignoring terrifying sea-level disaster! Notice how **Moral Corruption** then enters subtly: almost no leader shouts openly *"Haha, let future grandchildren drown so I enjoy extra winter SUV trips!"* Instead, leaders disguise evasion behind selective skepticism, empty non-binding pledges (`COP summits`), or fake sudden concern strictly for the poor used selectively *only* to block climate action without ever funding actual poverty relief!',
           layer3_deepMechanism:
-            'Unpack **both analytical critiques (`Gardiner 2004, pp. 570–596`)**:\n**(1) Why Pure Time Discounting (`$\\rho > 0$`) Fails Future Rights:** Economists rightly discount **money/wealth** assuming future citizens grow richer (`if richer, extra $1 matters less`), **yet mistakenly apply positive pure time-preference (`treating later humans as less morally real simply because they are born later!`)**—and notice runaway climate ruin actively **impoverishes** future economies (`invalidating optimistic growth assumptions!`).\n**(2) Anatomy of *Moral Corruption*:** Because the Three Storms create acute cognitive tension (`feeling guilt without wanting immediate sacrifice`), societies drift unconsciously into **selective attention, distraction, complacency, unreasonable doubt-mongering, and distorted moral framing (`"we don’t owe strangers anything"`)**—subverting even the language of ethics itself!',
+            'Unpack **both analytical critiques (`Gardiner 2004, pp. 570–596`)**:\n**(1) Why Pure Time Discounting (`ρ > 0`) Fails Future Rights:** Economists rightly discount **money/wealth** assuming future citizens grow richer (`if richer, extra $1 matters less`), **yet mistakenly apply positive pure time-preference (`treating later humans as less morally real simply because they are born later!`)**—and notice runaway climate ruin actively **impoverishes** future economies (`invalidating optimistic growth assumptions!`).\n**(2) Anatomy of *Moral Corruption*:** Because the Three Storms create acute cognitive tension (`feeling guilt without wanting immediate sacrifice`), societies drift unconsciously into **selective attention, distraction, complacency, unreasonable doubt-mongering, and distorted moral framing (`"we don’t owe strangers anything"`)**—subverting even the language of ethics itself!',
           layer4_dialecticalObjections:
             'Some economists (`William Nordhaus`) counter fiercely that choosing *zero* discount rate (`like Nicholas Stern’s near-zero pure time preference`) absurdly forces the *current* poorer generation to live at bare starvation saving virtually 100% of wages for infinitely many trillion wealthier unborn future generations! **Gardiner** and climate ethicists reply crisply: **you avoid absurd endless current pauperization NOT by treating future lives as mathematically worthless, but by capping current sacrifice democratically *outside* infinite utility summing while protecting non-negotiable basic ecological thresholds (`human rights floor`)**!',
           layer5_expertFrontierAndTrap:
@@ -125,7 +125,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             '**Exam Precision Trap (`Non-Identity`):** NEVER describe the Non-Identity Problem simply as `"we don’t know future people’s names"` (`epistemic anonymity`)! It is specifically a **metaphysical identity contingency**: major planetary policies **causally determine *WHICH unique people* are even conceived**, breaking crude counterfactual *"worse off than if we hadn’t polluted"* comparisons!',
           primarySource: 'Stephen M. Gardiner (2004), Ethics 114(3): 580–595; Hayward (2012)',
-          recallAnchor: '**Non-Identity Puzzle:** Policy alters timing of births (`who gets conceived!`), defeating naive individual counterfactual harm tests $\\rightarrow$ Solved via **Future Human Rights / Thresholds** & Impersonal Welfare.',
+          recallAnchor: '**Non-Identity Puzzle:** Policy alters timing of births (`who gets conceived!`), defeating naive individual counterfactual harm tests → Solved via **Future Human Rights / Thresholds** & Impersonal Welfare.',
         },
       ],
       argumentReconstructions: [
@@ -228,7 +228,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             '**Primary-Text Trap (`"Two Cheers"` Meaning):** NEVER summarize **Dale Jamieson (2015)** as rejecting Climate Justice or ignoring North–South unfairness! **"Two Cheers"** explicitly affirms **substantive equity (`protecting vulnerable Global South communities`)**, reserving critique *strictly* for over-relying on **backward-looking individual blame/criminal-retribution framing (`Jack vs. Jill`)** when forward-looking collective innovation/virtues work faster!',
           primarySource: 'Dale Jamieson (2015), "Two Cheers for Climate Justice," Social Research 82(3): 791–809',
-          recallAnchor: '**Jamieson (2015):** **Two Cheers ✅** (`highlights Global South fairness & power disparity`); **No 3rd Cheer** (`climate breaks "Jack-steals-Jill’s-bike" intentional harm $\\rightarrow$ blend equity with forward-looking pragmatism & green virtues!`).',
+          recallAnchor: '**Jamieson (2015):** **Two Cheers ✅** (`highlights Global South fairness & power disparity`); **No 3rd Cheer** (`climate breaks "Jack-steals-Jill’s-bike" intentional harm → blend equity with forward-looking pragmatism & green virtues!`).',
         },
         {
           id: 'u2_c2',
@@ -423,7 +423,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Verbatim mastery of **Gardiner (2004)**! Notice why calling climate a `"Perfect Moral Storm"` hits so forcefully: *each* storm alone (`spatial collective action`, *or* `unborn intergenerational asymmetry`, *or* `theoretical paradoxes`) hampers policy; **colliding simultaneously**, they amplify temptation into **Moral Corruption**!',
         teachingTakeaway:
-          '**Perfect Moral Storm:** `Global (Spatial)` + `Intergenerational (Temporal)` + `Theoretical (Conceptual)` $\\implies$ **Moral Corruption** risk!',
+          '**Perfect Moral Storm:** `Global (Spatial)` + `Intergenerational (Temporal)` + `Theoretical (Conceptual)` ⇒ **Moral Corruption** risk!',
         distractorAnalysis: {
           0: {
             trapName: 'Meteorological Literalism',
@@ -550,7 +550,7 @@ const suite: CourseStudySuite = {
         ],
         correctIndex: 0,
         correctExplanation:
-          'Exponential discounting (`$1 / (1+r)^t$`) fits short-term capital allocation nicely, **yet crashes ethically across centuries**: valuing a child born in 2180 at tiny fractions (`<0.01%`) of a living commuter’s life simply via temporal distance (`pure time-bias`) violates basic human-rights impartiality (`especially when climate shocks shrink rather than expand future GDP!`).',
+          'Exponential discounting (`1 / (1+r)^t`) fits short-term capital allocation nicely, **yet crashes ethically across centuries**: valuing a child born in 2180 at tiny fractions (`<0.01%`) of a living commuter’s life simply via temporal distance (`pure time-bias`) violates basic human-rights impartiality (`especially when climate shocks shrink rather than expand future GDP!`).',
         teachingTakeaway:
           '**Discounting Trap:** Exponential `5%` discounting wipes out **22nd-century survival** mechanically—ignoring non-substitutable **Future Rights**!',
         distractorAnalysis: {
@@ -941,7 +941,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Cleanest cross-unit integration uniting **Unit 1 (`Hayward 2012`)** directly onto **Unit 2 (`Marquardt & Schreurs 2024`)**: decarbonizing humanity cannot succeed via cruel **"green austerity"** hitting poor energy access! Only financed **Just Transitions** marrying Northern technology/finance with Southern human-rights uplift harmonize SDG 13 with SDG 1 and SDG 7!',
         teachingTakeaway:
-          '**Just Transition Equation (`SDG 13 + Hayward`):** Cut **Luxury Carbon** rapidly + Fund **Clean Subsistence Access** $\\implies$ Fair durable global decarbonization!',
+          '**Just Transition Equation (`SDG 13 + Hayward`):** Cut **Luxury Carbon** rapidly + Fund **Clean Subsistence Access** ⇒ Fair durable global decarbonization!',
         distractorAnalysis: {
           0: {
             trapName: 'Conclusion Polarity Flip',

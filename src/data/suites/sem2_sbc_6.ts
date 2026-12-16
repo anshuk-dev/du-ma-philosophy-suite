@@ -508,7 +508,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Broussard (`2018, pp. 87–121`) coins **technochauvinism** for the belief that technological computation always beats human or social reform (`[A]`). Why is that belief false (`[R]`)? Precisely because ML merely fits mathematical curves to flawed historical datasets without understanding social causes or human justice!',
         teachingTakeaway:
-          '**Broussard’s Core Link:** `ML = statistical curve-fitting on imperfect past data` $\\Rightarrow$ treating it as a superior social panacea is **technochauvinism**.',
+          '**Broussard’s Core Link:** `ML = statistical curve-fitting on imperfect past data` ⇒ treating it as a superior social panacea is **technochauvinism**.',
         distractorAnalysis: {
           0: {
             trapName: 'Tech-Neutrality Illusion',
@@ -727,7 +727,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'O’Neil (`2016`) defines **WMDs** cleanly via **Opacity, Scale, and Damage**: unlike transparent small-scale models (`say, a baseball statistician’s batting table`), criminal-justice risk scores and predictive policing models hide behind proprietary secrecy, govern millions of lives, and trap marginalized neighborhoods inside **pernicious feedback loops**!',
         teachingTakeaway:
-          '**WMD Triad (`O’Neil 2016`):** **Opacity + Scale + Damage** $\\implies$ self-fulfilling algorithmic injustice.',
+          '**WMD Triad (`O’Neil 2016`):** **Opacity + Scale + Damage** ⇒ self-fulfilling algorithmic injustice.',
         distractorAnalysis: {
           1: {
             trapName: 'Anti-WMD Features',

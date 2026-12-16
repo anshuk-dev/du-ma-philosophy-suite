@@ -37,12 +37,12 @@ export function TopBar({
   onSelectTheme,
 }: TopBarProps) {
   const tabs: { id: WorkspaceTab; label: string; short: string; icon: typeof BookOpen; disabled?: boolean }[] = [
-    { id: 'overview', label: 'Overview & Syllabus', short: 'Syllabus', icon: BookOpen },
-    { id: 'concepts', label: 'Layered Concepts', short: 'Concepts', icon: Layers, disabled: !hasStudySuite },
+    { id: 'overview', label: 'Overview', short: 'Syllabus', icon: BookOpen },
+    { id: 'concepts', label: 'Concepts', short: 'Concepts', icon: Layers, disabled: !hasStudySuite },
     { id: 'arguments', label: 'Args & Lexicon', short: 'Args', icon: Scale, disabled: !hasStudySuite },
     {
       id: 'mcq',
-      label: hasStudySuite ? `MCQ Lab ${mcqAnswered}/${mcqCount}` : 'MCQ Lab',
+      label: hasStudySuite ? `MCQs ${mcqAnswered}/${mcqCount}` : 'MCQs',
       short: 'MCQ',
       icon: ListChecks,
       disabled: !hasStudySuite,
@@ -56,7 +56,7 @@ export function TopBar({
     },
     {
       id: 'written',
-      label: hasStudySuite ? `Short→Long Q&A (${writtenCount})` : 'Q&A',
+      label: hasStudySuite ? `Q&A (${writtenCount})` : 'Q&A',
       short: 'Q&A',
       icon: FileText,
       disabled: !hasStudySuite,

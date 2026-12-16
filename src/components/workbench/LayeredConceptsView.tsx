@@ -149,7 +149,9 @@ export function LayeredConceptsView({ suite }: LayeredConceptsViewProps) {
                   <article key={c.id} className="surface-panel concept-card">
                     <div className="concept-card-head">
                       <div>
-                        <h3 className="concept-title">{c.name}</h3>
+                        <h3 className="concept-title">
+                          <RichText text={c.name} />
+                        </h3>
                         <span className="concept-source">{c.primarySource}</span>
                       </div>
                       <span className={`ledger-pill ${TIER_CLASS[c.tier]}`}>{c.tier}</span>

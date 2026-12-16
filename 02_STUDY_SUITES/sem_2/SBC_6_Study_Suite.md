@@ -272,7 +272,7 @@ Evaluate the Assertion and Reason regarding **Meredith Broussard (2018)**:
 - **(D)** Both [A] and [R] are true, and [R] is the correct philosophical and technical explanation of [A].
 
 **Correct Answer:** **(D)** — Broussard (`2018, pp. 87–121`) coins **technochauvinism** for the belief that technological computation always beats human or social reform (`[A]`). Why is that belief false (`[R]`)? Precisely because ML merely fits mathematical curves to flawed historical datasets without understanding social causes or human justice!
-**Key Takeaway:** **Broussard’s Core Link:** `ML = statistical curve-fitting on imperfect past data` $\Rightarrow$ treating it as a superior social panacea is **technochauvinism**.
+**Key Takeaway:** **Broussard’s Core Link:** `ML = statistical curve-fitting on imperfect past data` ⇒ treating it as a superior social panacea is **technochauvinism**.
 
 - *Distractor (A) — Tech-Neutrality Illusion:* Assumes math models are completely unbiased even when misused. **Refutation:** [R] accurately captures Broussard’s technical explanation of historical training data and correlation limits.
 - *Distractor (B) — Technochauvinism Denial:* Agrees ML has limits yet endorses deploying it everywhere anyway. **Refutation:** If [R] holds, elevating narrow math above social reform literally defines technochauvinism!
@@ -366,7 +366,7 @@ According to **Cathy O’Neil (2016, Ch. 5 “Civilian Casualties: Justice in th
 - **(D)** Manual handwriting, poetic ambiguity, and zero numerical inputs
 
 **Correct Answer:** **(A)** — O’Neil (`2016`) defines **WMDs** cleanly via **Opacity, Scale, and Damage**: unlike transparent small-scale models (`say, a baseball statistician’s batting table`), criminal-justice risk scores and predictive policing models hide behind proprietary secrecy, govern millions of lives, and trap marginalized neighborhoods inside **pernicious feedback loops**!
-**Key Takeaway:** **WMD Triad (`O’Neil 2016`):** **Opacity + Scale + Damage** $\implies$ self-fulfilling algorithmic injustice.
+**Key Takeaway:** **WMD Triad (`O’Neil 2016`):** **Opacity + Scale + Damage** ⇒ self-fulfilling algorithmic injustice.
 
 - *Distractor (B) — Anti-WMD Features:* Lists benign model traits. **Refutation:** Transparency and small non-damaging scope are the *opposite* of a WMD!
 - *Distractor (C) — Literal Metaphor Error:* Takes “Weapon of Math Destruction” literally as military ordnance. **Refutation:** O’Neil’s pun names *civilian statistical models* causing social and democratic harm.

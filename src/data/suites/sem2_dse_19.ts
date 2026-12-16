@@ -74,7 +74,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             '**Primary-Text Precision (`Cassirer 1944, pp. 63–71`):** Never confuse **signals/signs** (`fixed physical operators anchored to immediate stimuli, shared with animals`) with **symbols** (`universal, variable designators possessing meaning`). Equally crucial: Cassirer’s *“unity of man”* is **functional, not substantial**—a harmony emerging *through* the very conflict and diversity of myth, art, language, and science, not by flattening them into one doctrine.',
           primarySource: 'Ernst Cassirer (1944), “The Definition of Man in Terms of Human Culture,” An Essay on Man, pp. 63–71',
-          recallAnchor: '**Cassirer (1944):** *Animal rationale* $\\rightarrow$ ***Animal symbolicum***; culture = **functional unity** of **myth, language, art, religion, science** mediating stimulus & response.',
+          recallAnchor: '**Cassirer (1944):** *Animal rationale* → ***Animal symbolicum***; culture = **functional unity** of **myth, language, art, religion, science** mediating stimulus & response.',
         },
         {
           id: 'u1_c2',
@@ -348,7 +348,7 @@ const suite: CourseStudySuite = {
           layer5_expertFrontierAndTrap:
             '**Key Conceptual Guardrails (`Habermas` & `Foucault`):** In Habermas, **“Refeudalization”** does NOT mean bringing back medieval knights—it means modern mass-media public spheres revert to **staged publicity (`PR display before passive spectators`)** just like feudal monarchs displayed majesty *before* subjects rather than debating *with* them! In Foucault, **Power is NOT purely negative repression (`“power says No”`)**: disciplinary power *produces* knowledge, clinical subjects, and everyday reality!',
           primarySource: 'Jürgen Habermas (1991), Structural Transformation of the Public Sphere, pp. 1–56; Michel Foucault (1991), Discipline and Punish, pp. 195–228',
-          recallAnchor: '**Habermas (`1991`):** Bourgeois **Public Sphere** (`rational debate bracketing status`) $\\rightarrow$ media **Refeudalization**. **Foucault (`1991`):** **Panopticism** (`internalized gaze, normalizing judgment, productive power/knowledge`).',
+          recallAnchor: '**Habermas (`1991`):** Bourgeois **Public Sphere** (`rational debate bracketing status`) → media **Refeudalization**. **Foucault (`1991`):** **Panopticism** (`internalized gaze, normalizing judgment, productive power/knowledge`).',
         },
         {
           id: 'u3_c2',
@@ -374,7 +374,7 @@ const suite: CourseStudySuite = {
           layer1_whatIsIt:
             'Closing Unit 3 are two titans mapping postmodern culture at global scale. In *Postmodernism, or, the Cultural Logic of Late Capitalism* (1991, pp. 1–54), Marxist critic **Fredric Jameson** argues postmodernism is NOT merely an artistic style, **but the “cultural dominant” of multinational Late Capitalism**—marked by **depthlessness**, **waning of affect**, **pastiche** (`blank imitation without parody’s satirical bite`), **schizophrenic temporal breakdown**, and dizzying **hyperspace** (`Hotel Bonaventure`) demanding a new pedagogical aesthetic of **Cognitive Mapping**. Countering Western-centric Marxism, postcolonial theorist **Homi K. Bhabha** in *The Location of Culture* (2004, pp. 1–27, 121–131, 245–282, 338–367) uncovers revolutionary agency at colonial margins: **Hybridity**, **Mimicry**, and the **Third Space of Enunciation**.',
           layer2_whyItMattersAndAnalogy:
-            'Look at **Van Gogh’s** weathered peasant boots (`expressing deep alienation, labor, and existential truth—Modernist **depth**`) alongside **Andy Warhol’s** *Diamond Dust Shoes* (`glossy, flat photographic negative—Postmodern **depthlessness** and **waning of affect**`, **Jameson 1991, pp. 1–54`). When history becomes a boutique of retro outfits (`*nostalgia films* like *Body Heat*`), **Parody** (`mocking a norm with a moral compass`) collapses into **Pastiche** (*“blank parody, a statue with blind eyeballs”*)—just as wandering disoriented inside Los Angeles’s reflective **Westin Bonaventure Hotel** mirrors how global citizens lose track of their real place inside multinational capitalism (`calling for **Cognitive Mapping**`). Now shift the lens to colonized India under British rule (**Bhabha 2004**): colonial rulers demand subjects become *“a class of persons Indian in blood and colour, but English in taste”* (**Mimicry**: *“almost the same, but not quite / not white”*). Far from meek obedience, that **ambivalent slippage** cracks colonial authority’s illusion of pure originality inside an unpoliceable **Third Space**!',
+            'Look at **Van Gogh’s** weathered peasant boots (expressing deep alienation, labor, and existential truth—Modernist **depth**) alongside **Andy Warhol’s** *Diamond Dust Shoes* (glossy, flat photographic negative—Postmodern **depthlessness** and **waning of affect**, **Jameson 1991, pp. 1–54**). When history becomes a boutique of retro outfits (*nostalgia films* like *Body Heat*), **Parody** (`mocking a norm with a moral compass`) collapses into **Pastiche** (*“blank parody, a statue with blind eyeballs”*)—just as wandering disoriented inside Los Angeles’s reflective **Westin Bonaventure Hotel** mirrors how global citizens lose track of their real place inside multinational capitalism (`calling for **Cognitive Mapping**`). Now shift the lens to colonized India under British rule (**Bhabha 2004**): colonial rulers demand subjects become *“a class of persons Indian in blood and colour, but English in taste”* (**Mimicry**: *“almost the same, but not quite / not white”*). Far from meek obedience, that **ambivalent slippage** cracks colonial authority’s illusion of pure originality inside an unpoliceable **Third Space**!',
           layer3_deepMechanism:
             'Synthesize **Jameson (`1991, pp. 1–54`)** and **Bhabha (`2004`)**:\n**(1) Jameson’s Four Postmodern Symptoms (`Late Capitalism`):** Building on Ernest Mandel’s three stages of capitalism (*market → monopoly/imperialism → multinational late capitalism*), Jameson diagnoses: *(a)* **New Depthlessness & Waning of Affect** (`euphoric “intensities” replacing deep modernist angst`); *(b)* **Death of the Subject & Pastiche** (`cannibalizing dead historical styles into nostalgia cinema without critical distance`); *(c)* **Schizophrenic Breakdown of Temporality** (`isolated perpetual present`); *(d)* **Postmodern Hyperspace & Cognitive Mapping** (`extending Kevin Lynch’s urban mental maps + Althusserian ideology so subjects locate themselves inside vast global capital networks`).\n**(2) Bhabha’s Postcolonial Turn (`pp. 1–27, 121–131, 245–282, 338–367`):** Rejecting binary oppositions (`Colonizer vs. Colonized, authentic origin vs. corrupt copy`), Bhabha deploys **Ambivalence** and **Mimicry** (`resemblance + menace: mocking the master simply by mirroring his rules imperfectly`). All cultural meaning is negotiated inside an interstitial **Third Space of Enunciation**—proving cultures are never pure, self-contained islands, **but inherently *Hybrid*** (`subverting essentialism from within`).',
           layer4_dialecticalObjections:
@@ -1053,7 +1053,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Exact **Habermas (`1991, pp. 1–56`)**! After emerging out of literary salons and coffeehouses where private citizens bracketed social status to debate state authority rationally, the bourgeois public sphere underwent structural **refeudalization**: corporate mass media and public-relations experts replaced critical dialogue with **staged publicity** performed *before* passive spectators—mirroring pre-modern feudal monarchs displaying grandeur rather than answering to rational argument.',
         teachingTakeaway:
-          '**Habermas (`1991`):** **Bourgeois Public Sphere** (`rational debate bracketing status`) $\\rightarrow$ **Refeudalization** (`staged PR spectacle before passive consumers`).',
+          '**Habermas (`1991`):** **Bourgeois Public Sphere** (`rational debate bracketing status`) → **Refeudalization** (`staged PR spectacle before passive consumers`).',
         distractorAnalysis: {
           0: {
             trapName: 'Literal Feudalism Error',
@@ -1139,7 +1139,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           '**[A] is completely true, whereas [R] is false!** While **Lyotard (`1984`)** diagnoses both the collapse of grand **metanarratives** and the rise of technocratic **performativity**, he explicitly **rejects Habermas’s call for universal consensus** as outmoded terror suppressing heterogeneous **language games**! Instead, Lyotard champions **Paralogy**—rule-breaking dissensus that multiplies novel moves.',
         teachingTakeaway:
-          '**Lyotard (`1984`):** **Incredulity toward metanarratives** + critique of **Performativity** $\\rightarrow$ champions **Paralogy (`dissensus`)**, explicitly rejecting **Habermasian Consensus**!',
+          '**Lyotard (`1984`):** **Incredulity toward metanarratives** + critique of **Performativity** → champions **Paralogy (`dissensus`)**, explicitly rejecting **Habermasian Consensus**!',
         distractorAnalysis: {
           0: {
             trapName: 'False Habermas–Lyotard Alliance',
@@ -1399,7 +1399,7 @@ const suite: CourseStudySuite = {
         correctExplanation:
           'Precise **Sasaki & Baba (`2024, pp. 1–29`)** synthesis! Integrating critical cultural theory with institutional analysis, they expose how the standard “culture-as-toolkit” metaphor overlooks asymmetrical power. Mapping **four shades**—**cultural extermination, cultural isolation, cultural exiting, and cultural distancing**—they highlight how marginalized actors nonetheless exercise strategic agency to safeguard heritage (**cultural survival**) and reclaim self-direction (**cultural autonomy**).',
         teachingTakeaway:
-          '**Sasaki & Baba (`2024`):** Power-constrained toolkits across **4 Shades (`Extermination, Isolation, Exiting, Distancing`)** $\\rightarrow$ active **Cultural Survival & Autonomy**.',
+          '**Sasaki & Baba (`2024`):** Power-constrained toolkits across **4 Shades (`Extermination, Isolation, Exiting, Distancing`)** → active **Cultural Survival & Autonomy**.',
         distractorAnalysis: {
           1: {
             trapName: 'Uncritical Toolkit Assumption',
