@@ -1,0 +1,1768 @@
+import type { CourseStudySuite } from '../../types/duSuite';
+
+const suite: CourseStudySuite = {
+  courseId: 'sem4_dse_68',
+  code: 'DSE 68',
+  semester: 4,
+  title: 'Problem of Identity and Disability',
+  guideWords: 'PERSONHOOD — EMBODIMENT — DISMODERNISM — RECOGNITION',
+  orientation: {
+    whatIsIt:
+      '**Problem of Identity and Disability (`DU DSE 68 / CBCS PHIL 420`, 4 Credits)** investigates one of philosophy’s most urgent intersections: **what makes someone a “person” who persists across time, and how do lived experiences of bodily and cognitive disability expose hidden ableist assumptions inside classical metaphysics, bioethics, political philosophy, and epistemology?** Moving from canonical accounts of personal identity (*John Locke, Derek Parfit, Christine Korsgaard*) to foundational disability philosophy (*Eva Feder Kittay, Christine Wieseler, Anita Silvers, Shaun Gallagher, Lennard J. Davis, Susan Wendell, Hilde Lindemann*) and contemporary theories of recognition and epistemic justice (*Charles Taylor, Miranda Fricker*), the course unites metaphysics, phenomenology, ethics, and political theory.',
+    whyItMatters:
+      'Consider four high-stakes philosophical problems that animate DSE 68: *(1)* If **Locke** defines a **person** by reflective self-consciousness and memory across time, does that criterion—or **Parfit’s** focus on psychological connectedness—inadvertently strip moral standing from individuals with profound cognitive disabilities (`Kittay 2005`)? *(2)* Why does **Anita Silvers (1998/2022)** argue that treating disability as a mere deviation from “species-typical normal function” mistakes socially engineered barriers for biological defect, while **Shaun Gallagher (2019)** shows how prosthetics, tools, and care networks form part of an **extended disabled mind** rather than external crutches? *(3)* Should disability politics organize around fixed minority identity categories, or embrace **Lennard Davis’s (2002) “Dismodernism”**—recognizing universal human interdependence—while communities construct **counterstories (`Lindemann 2001`)** to repair identities damaged by stigma? *(4)* How do **misrecognition (`Taylor 1992`)** and **prejudicial credibility deficits (`Fricker 2007`)** silence disabled knowers even before their arguments are heard?',
+    unitArc:
+      '**Unit 1 (*Metaphysics of Personal Identity*)** builds the classical conceptual toolkit through **John Locke (`Essay` II.27)** on forensic personhood, **Derek Parfit (`Reasons and Persons`, Chs. 10–12)** on psychological reductionism and Relation R, and **Christine Korsgaard (`Self-Constitution`, Ch. 1)** on agential unity. **Unit 2 (*Personhood and Disability Identity*)** puts those models under ethical and phenomenological stress via **Eva Feder Kittay (`2005`)** on relational personhood at the margins, **Christine Wieseler (`2015`)** on disabled selfhood, **Anita Silvers (`1998/2022`)** against normalizing species-typical function, and **Shaun Gallagher (`2019`)** on extended mind and agency. **Unit 3 (*Disability Politics & Identity*)** widens to social embodiment and group politics through **Susan Wendell (`1996`, Chs. 3 & 7)** on the rejected body, **Lennard J. Davis (`2002`)** on dismodernism, **Anita Silvers** on “Who are we?”, and **Hilde Lindemann (`2001`, Ch. 2)** on narrative repair of damaged identities. **Unit 4 (*Recognition and Epistemic Injustice*)** closes the arc with **Charles Taylor (`1992`)** on dialogical recognition and **Miranda Fricker (`2007`, Chs. 1–2)** on identity power and testimonial injustice.',
+    progressionLadder: [
+      {
+        tier: 'Basic',
+        focus: 'Core Vocabulary: Forensic Personhood, Relational Care, Social Barriers & Recognition',
+        competency:
+          'Define **Locke’s** distinction between *substance*, *man*, and *person*, explain **Kittay’s** objection to cognitive-capacity thresholds, contrast medical-normalizing vs. social-relational views of disability (**Wendell, Silvers**), and state **Taylor’s** notion of dialogical recognition and **Fricker’s** concept of testimonial injustice.',
+        diagnosticCheck:
+          'Why does **Locke (`Essay` II.27)** call *person* a **forensic term**, and why does **Kittay (`2005`)** warn that turning Lockean self-reflection into the sole gatekeeper of moral status harms people with profound cognitive impairments?',
+      },
+      {
+        tier: 'Intermediate',
+        focus: 'Textual Arguments: Parfit’s Reductionism, Extended Agency & Dismodernism',
+        competency:
+          'Distinguish **Parfit’s** psychological connectedness from continuity and explain **Relation R**, trace **Wieseler’s** and **Gallagher’s** challenges to skull-bound, normatively intact agency, compare **Davis’s Dismodernism** with essentialist identity politics, and outline **Lindemann’s** mechanism of counterstories.',
+        diagnosticCheck:
+          'How does **Shaun Gallagher (`2019`)** argue that assistive technologies and caregiving practices are constitutive of **disabled agency** rather than mere compensations for a broken interior mind?',
+      },
+      {
+        tier: 'Advanced',
+        focus: 'Cross-Unit Polemics: Korsgaard vs. Parfit, Silvers on Classification & Epistemic Power',
+        competency:
+          'Analyze how **Korsgaard (`2009`)** counters **Parfit’s** fragmented Reductionism with the practical necessity of action, evaluate **Silvers’s** dilemma in *“People with disabilities: Who are we? Who are we not?”*, and diagnose how **Wendell’s** “rejected body” interacts with **Fricker’s** structural identity power.',
+        diagnosticCheck:
+          'Why does **Anita Silvers** reject both naive biological normalization *and* rigid essentialist group boundaries when defining who counts as disabled?',
+      },
+      {
+        tier: 'Expert',
+        focus: 'Subtle Distinctions, Boundary Cases & Integrated Critique',
+        competency:
+          'Hold sharp textual precision across units: **Parfit** does not deny persons exist—he is a *Reductionist* who denies a non-physical *Further Fact*; **Kittay (`2005`)** argues relationality grounds moral equality *without* collapsing human dignity into sentimentalism; **Davis (`2002`)** does not abolish disability solidarity when declaring the “end of identity politics,” but re-anchors politics in universal vulnerability; **Fricker (`2007`, Chs. 1–2)** carefully separates *credibility excess* from *testimonial injustice* as identity-prejudicial credibility deficit.',
+        diagnosticCheck:
+          'Integrate Units 1–4: How would **Lindemann’s (`2001`)** account of *infiltrated consciousness* and **Fricker’s (`2007`)** *testimonial injustice* revise **Korsgaard’s (`2009`)** claim that unified self-constitution is purely up to an agent’s rational endorsement?',
+      },
+    ],
+  },
+
+  unitsContent: [
+    // =========================================================================
+    // UNIT 1: METAPHYSICS OF PERSONAL IDENTITY
+    // =========================================================================
+    {
+      unitNumber: 1,
+      unitTitle: 'Metaphysics of Personal Identity',
+      whatThisUnitCovers:
+        'Examines classical and contemporary accounts of personhood and persistence across time through **John Locke (1694)** (*An Essay Concerning Human Understanding*, Book II, Ch. 27: *“Identity and Diversity”*), **Derek Parfit (1984)** (*Reasons and Persons*, Part III, Chs. 10–12), and **Christine Korsgaard (2009)** (*Self-Constitution*, Ch. 1: *“The Problem of Personal Identity”*).',
+      concepts: [
+        {
+          id: 'u1_c1',
+          name: 'John Locke (1694): Forensic Personhood & The Psychological Consciousness Criterion',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In *An Essay Concerning Human Understanding* (`1694`, Book II, Ch. 27), **John Locke** revolutionizes the metaphysics of identity by separating three things philosophers routinely lumped together: **(1) Substance** (`an immaterial soul or material atoms`), **(2) Man / Human Animal** (`a continuing biological organism participating in one shared life`), and **(3) Person** (`“a thinking intelligent being, that has reason and reflection, and can consider itself as itself, the same thinking thing in different times and places”`). Personal identity across time depends not on keeping the same soul or same flesh, but on **continuity of consciousness** reaching backward through memory and self-appropriation.',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine two unforgettable scenarios from Locke’s own text: suppose the consciousness of a **Prince** (`memories, plans, moral awareness`) enters the body of a **Cobbler**, while the Cobbler’s consciousness vanishes. To onlookers, the person walking out of the workshop looks biologically identical to the Cobbler (`same “man”`). Yet who would be morally responsible for the Prince’s earlier decrees, and who would rightly recognize himself as the Prince? Locke answers: **the Prince!** Why? Because **“person” is a forensic term**—used by law, morality, and conscience to assign praise, blame, reward, and punishment. You cannot fairly punish a body for deeds completely severed from its conscious self-appropriation.',
+          layer3_deepMechanism:
+            'Trace Locke’s step-by-step architecture in *Essay* II.27:\n**(1) Sortal Relativity of Identity:** Identity criteria depend on the *kind* of thing (`principium individuationis` varies across masses of matter, oaks/animals, and persons). Changing a single atom alters a *mass of matter*, whereas a living *oak* or *man* persists through constant metabolic turnover because its parts share one continuing biological life.\n**(2) Consciousness as Self-Constitution:** Consciousness always accompanies thinking; by reflecting on past thoughts and actions as *one’s own*, consciousness extends personal identity backward into the past (`“as far as this consciousness can be extended backwards to any past action or thought, so far reaches the identity of that person”`).\n**(3) Independence from Substance:** Because we have no direct certainty whether thinking happens in one immaterial soul or shifting material brains, personal identity can jump across different substances (`Prince → Cobbler`) or even split inside one body (`Day-man vs. Night-man`), tying accountability strictly to shared conscious ownership.',
+          layer4_dialecticalObjections:
+            'Locke faces two classic critiques—one metaphysical and one disability-ethical (anticipating Unit 2!): First, **Thomas Reid** poses the *Brave Officer Paradox*: an old General remembers being a young Officer, the Officer remembers being flogged as a Boy, yet the General has forgotten the Boy—breaking the **transitivity of identity** (`A = B` and `B = C` must entail `A = C`) if identity equals direct memory! Second, **Joseph Butler** charges circularity: memory *presupposes* personal identity (`I only genuinely remember MY past experience`), so memory cannot *constitute* identity. Third, **Unit 2 thinkers (`Kittay 2005`)** warn that equating personhood with high-level reflective consciousness risks excluding individuals with severe dementia, amnesia, or profound cognitive disabilities from full moral standing.',
+          layer5_expertFrontierAndTrap:
+            '**Primary-Text Precision (`Locke 1694, II.27`):** Never reduce Locke’s view crudely to “memorizing facts like trivia.” Locke emphasizes **conscious appropriation** (*owning* past actions as *mine* in moral conscience, linked to pleasure, pain, and happiness) and carefully distinguishes **forensic personhood** from **biological humanity (`“man”`)**—which explains why Locke explicitly allows in thought experiments that a rational parrot might be a *person* without being a *man*, whereas a human-shaped creature lacking reason would be a *man* without being a *person* (`the exact distinction later weaponized in bioethics against cognitively disabled humans!`).',
+          primarySource: 'John Locke (1694), An Essay Concerning Human Understanding, Book II, Ch. 27',
+          recallAnchor:
+            '**Locke (`Essay` II.27):** **Substance ≠ Man ≠ Person**. Personhood is **forensic** (`moral/legal accountability`) grounded in **extended consciousness**, illustrated by the **Prince and the Cobbler**.',
+        },
+        {
+          id: 'u1_c2',
+          name: 'Derek Parfit (1984): Psychological Reductionism, Relation R & Why Identity Is Not What Matters',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'In Part III (`Chs. 10–12`) of *Reasons and Persons* (`1984`), **Derek Parfit** radicalizes Locke by defending **Reductionism** about personal identity: a person’s existence across time consists in nothing over and above physical and psychological facts (`brain continuity, memories, intentions, character traits`), with **no extra “Further Fact”** such as a Cartesian Ego. Even more shockingly, Parfit argues through science-fiction **Teletransportation** and **Fission** cases that **numerical personal identity is NOT what matters in survival**—what genuinely matters is **Relation R** (`psychological connectedness and/or continuity, with the right kind of cause—or even any reliable cause`).',
+          layer2_whyItMattersAndAnalogy:
+            'Suppose a **Teletransporter** scans every cell of your brain and body on Earth, destroys your original body, and beams the blueprint to Mars, assembling an exact replica who wakes up remembering your breakfast and finishing your sentence. Did *you* survive? Now imagine the scanner malfunctions (**Branch-Line Case**): your Earth body survives with a damaged heart for a few days while your Replica walks around Mars! You cannot be *numerically identical* to both (`1 ≠ 2`), yet each branch inherits your full memories, loves, and projects. Parfit’s punchline: **losing strict 1-to-1 numerical identity in a split is not like dying—it is like having double survival!** Asking “Will that Martian person *strictly be me*?” can sometimes be an **empty question**, like asking whether a club whose members reorganize under a slightly new charter is “strictly the exact same club.”',
+          layer3_deepMechanism:
+            'Master the core technical machinery of *Reasons and Persons*, Chs. 10–12:\n**(1) Reductionism vs. Non-Reductionism:** Non-Reductionists posit an indivisible **Further Fact** (`a Cartesian Soul or deep unanalyzable self`) that must hold all-or-nothing (`either 100% me or 0% me`). Reductionists show personal persistence reduces without remainder to impersonally describable chains of brain and mental states—meaning identity can admit **indeterminate borderline cases**.\n**(2) Connectedness vs. Continuity:** **Psychological connectedness** is the holding of *direct* psychological links (`memory of yesterday, persistent intention, stable traits`) and **admits of degrees** (`strong over one day, weaker over forty years`). **Psychological continuity** is the holding of *overlapping chains of strong connectedness* (`A → B → C`), making it transitive (`solving Reid’s Brave Officer paradox!`).\n**(3) Fission (`Ch. 12`) & Relation R:** Suppose your two brain hemispheres are identical and transplanted into two separate bodies (`Lefty` and `Righty`). Since identity is one-one and transitive, you cannot be identical to both (`Lefty ≠ Righty`), nor arbitrarily to just one. Yet if only *one* hemisphere succeeded (`and the other were destroyed`), you would survive! How could *having an extra surviving half* (`double success`) be *death*? Therefore, survival value resides in **Relation R** (`psychological connectedness + continuity`), not strict numerical identity!',
+          layer4_dialecticalObjections:
+            'Two sharp rivals push back immediately: **(1) Eric Olson’s Animalism (`1997`, Suggested Reading)** argues Parfit conflates *what we essentially are* (`biological human animals`, whose identity tracks brainstem/organic life without needing any psychology!) with *our psychological traits*—pointing out that you were once a pre-conscious fetus and could survive in a persistent vegetative state without Relation R. **(2) Christine Korsgaard (`2009`, Unit 1)** objects that Parfit views persons purely *passively* from the outside (`third-person spectator tracking mental bundles`), ignoring that from the **first-person practical standpoint**, you must decide *what to do right now*, which forces unity onto your agency!',
+          layer5_expertFrontierAndTrap:
+            '**Exam Trap Shield (`Parfit Chs. 10–12`):** Do NOT confuse **Reductionism** with **Eliminativism**! Parfit does *not* claim persons are illusions or don’t exist (`just as nations exist even though they reduce to citizens and territories`); he denies only that persons are *separately existing entities* (`Further Facts`). Also distinguish **Connectedness (`non-transitive, admits degrees`)** from **Continuity (`transitive via overlapping chains`)**, and note Parfit’s broader **Wide Psychological Criterion** allows *any* reliable cause (`not just the normal brain`), though he holds Relation R matters even when branching blocks strict identity.',
+          primarySource: 'Derek Parfit (1984), Reasons and Persons, Part III (Chs. 10–12)',
+          recallAnchor:
+            '**Parfit (`1984, Chs. 10–12`):** **Reductionism** (`no Further Fact`) + **Connectedness (`degrees`) vs. Continuity (`overlapping chains`)** + **Fission** proves **Identity ≠ What Matters**; **Relation R** is what matters.',
+        },
+        {
+          id: 'u1_c3',
+          name: 'Christine Korsgaard (2009): Practical Identity & Agential Self-Constitution',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'In Chapter 1 (*“The Problem of Personal Identity”*) of *Self-Constitution* (`2009`), **Christine Korsgaard** flips the entire metaphysical debate on its head: personal identity is **not** a pre-packaged metaphysical fact (`like a soul or brain-trace bundle`) waiting passively to be discovered by observation. Rather, **you constitute yourself as a single, unified person through action**. Because you inhabit one body and can execute only one action at a time, choosing, deliberating, and committing to future projects actively *creates* the unity of the self across time.',
+          layer2_whyItMattersAndAnalogy:
+            'Think of a city-state or an orchestra rather than a heap of marbles. Parfit looks at a person like a historian inspecting a museum archive (`“Are yesterday’s memories connected to today’s impulses?”`). Korsgaard steps inside the conductor’s podium: **when you have to act, you cannot send three competing impulses onto the stage at once!** Even if yesterday’s desires feel distant, **deliberating about what to do today forces you to speak with one voice** (`constituting a single author of your deeds`). Just as a constitutional republic only exists insofar as citizens govern themselves under shared laws, a *person* exists as a unified agent insofar as she governs her competing inclinations under normative principles.',
+          layer3_deepMechanism:
+            'Trace Korsgaard’s (`2009, Ch. 1`) argument directly against Parfit’s spectator model:\n**(1) The Practical Standpoint (`Necessity of Action`):** Human beings are condemned to act; even refusing to choose is a choice. Action requires **agency**—attributing a movement to the *whole person* rather than a stray sub-personal urge.\n**(2) The Unity of Agency (`One Body, One Life`):** Because you have **only one body** with which to act, conflicting impulses at a single time must be resolved (`synchronic unity`), and making long-term plans (`signing a lease, keeping a promise, pursuing a degree`) requires projecting a shared practical standpoint into the future (`diachronic unity`).\n**(3) Practical Identity as Normative Self-Constitution:** You govern yourself through **practical identities** (`identities under which you value yourself—e.g., friend, scholar, parent, caregiver`). Personal identity is thus **authored**, not merely inherited: Parfit’s “distant future self” isn’t a stranger *provided* my present rational commitments reach forward to govern and care for that future agent.',
+          layer4_dialecticalObjections:
+            'How does Korsgaard fare when confronted with **Unit 2 disability philosophy (`Kittay 2005; Wieseler 2015; Gallagher 2019`)**? Critics applaud Korsgaard for moving beyond passive memory-catalogs, yet raise a piercing challenge: **if full personhood requires autonomous, unified, rational self-constitution under Kantian reflective endorsement, what happens to individuals with severe dementia, episodic psychosis, profound cognitive disabilities, or fluctuating bodily capacities?** Worse, as **Wieseler (`2015`)** and **Lindemann (`2001`)** argue in Units 2–3, social stigma and disabling environments often fracture one’s capacity to live seamlessly as a solo sovereign author—requiring **relational scaffolding** (`Kittay, Gallagher`) rather than solitary willpower!',
+          layer5_expertFrontierAndTrap:
+            '**Primary-Text Precision (`Korsgaard 2009, Ch. 1`):** Do NOT misread Korsgaard as dismissing biological or psychological continuity altogether; she accepts Parfit’s metaphysical picture *as far as theoretical observation goes*, then argues **practical reason** (`the first-person standpoint of deliberation`) provides the real unifying glue Parfit missed. Keep clear the contrast: **Locke** (`forensic consciousness looking backward`) vs. **Parfit** (`impersonal Relation R`) vs. **Korsgaard** (`active normative self-constitution looking forward in action`).',
+          primarySource: 'Christine Korsgaard (2009), Self-Constitution, Ch. 1 ("The Problem of Personal Identity")',
+          recallAnchor:
+            '**Korsgaard (`2009, Ch. 1`):** **Agency constitutes identity**. From the **practical standpoint** (`one body, necessity of action`), unifying desires across time makes you a person—a **normative achievement**, not just a passive mental bundle.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u1_a1',
+          title: 'Locke’s Consciousness Criterion & The Prince–Cobbler Separation of Person from Man',
+          proponent: 'John Locke',
+          sourceWork: 'An Essay Concerning Human Understanding (1694), Book II, Ch. 27',
+          premises: [
+            'P1 (`Forensic Definition`): A “person” is a thinking, intelligent being capable of reason and reflection that can consider itself as itself across different times and places, grounding moral and legal accountability.',
+            'P2 (`Sortal Distinction`): Identity conditions follow the concept applied: the identity of a “man” consists in one continuing biological life (`same organized body`), whereas the identity of a “person” consists in the extension of consciousness.',
+            'P3 (`Prince–Cobbler Intuition`): If the consciousness of a Prince (`with all his memories and reflections`) were transferred into the body of a Cobbler, everyone (`including the Prince-in-Cobbler-body`) would hold him accountable for the Prince’s past deeds, not the Cobbler’s.',
+          ],
+          bridgeRule:
+            'Identity of Moral Accountability (`Forensic Identity`) tracks Personal Identity across substance/body shifts.',
+          conclusion:
+            '⊢ Personal identity across time consists in continuity of consciousness, not identity of biological human organism (“man”) or underlying immaterial/material substance.',
+          classicObjection:
+            'Thomas Reid’s **Brave Officer Paradox** proves direct memory cannot equal identity because memory fails transitivity (`Old General remembers Officer, Officer remembers Boy, General forgets Boy → by direct memory, General = Officer and Officer = Boy, yet General ≠ Boy!`); meanwhile Joseph Butler charges **circularity** (`memory presupposes already being the person`).',
+          counterReply:
+            'Neo-Lockeans (`later formalized by Parfit 1984`) replace direct memory with **overlapping chains of psychological continuity** (`restoring transitivity`) and introduce **quasi-memory** (`non-circular experiential traces`) to rescue Locke’s core insight without assuming pre-existing identity.',
+        },
+        {
+          id: 'u1_a2',
+          title: 'Parfit’s Fission Argument That Numerical Identity Is Not What Matters in Survival',
+          proponent: 'Derek Parfit',
+          sourceWork: 'Reasons and Persons (1984), Part III, Chs. 11–12',
+          premises: [
+            'P1 (`Single-Hemisphere Survival`): If half of a person’s brain is destroyed and the surviving hemisphere (`carrying full Relation R: psychological connectedness and continuity`) is transplanted into a matching body, that person survives (`and survival holds everything valuable about living on`).',
+            'P2 (`Double-Hemisphere Fission`): Suppose both hemispheres are separated and transplanted successfully into two distinct bodies (`Lefty` and `Righty`), each bearing full Relation R to the original person.',
+            'P3 (`Logic of Numerical Identity`): Numerical identity is strictly **one-to-one** and **transitive**: the original person cannot be identical to both `Lefty` and `Righty` (`since Lefty ≠ Righty`), nor non-arbitrarily identical to only one (`both branches are symmetrical`).',
+            'P4 (`No-Diminution Principle`): Double success (`two surviving Relation-R branches`) cannot be worse than single success (`one surviving branch, with the other destroyed`).',
+          ],
+          bridgeRule:
+            'If what fundamentally matters in survival is fully present in Fission while strict 1:1 numerical identity fails, then strict numerical identity cannot be what matters.',
+          conclusion:
+            '⊢ Numerical personal identity is NOT what matters in survival; **Relation R** (`psychological connectedness and/or continuity with the right—or any reliable—cause`) is what matters.',
+          classicObjection:
+            'Animalists (`Eric Olson 1997`) deny P1 and P2, insisting biological organisms (`human animals`) do not follow transplanted cerebrums—the original animal dies or remains brainless—while Korsgaard (`2009`) objects that an agent cannot practically deliberate *as two separate bodies at once*.',
+          counterReply:
+            'Parfit replies that even if biological terminology tracks the organism, our **prudential and moral concern** (`Relation R`) manifestly follows the psychological branches—demonstrating that biological identity is no deeper than a verbal convention once psychological continuity diverges.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Forensic Person',
+          tradition: 'Early Modern Empiricism (John Locke)',
+          literalMeaning: 'From Latin *forensis* (“pertaining to the forum / law court”).',
+          technicalMeaning:
+            'Locke’s designation of “person” as an accountable moral and legal subject—one to whom actions, merit, happiness, misery, and legal responsibility belong solely insofar as consciousness appropriates them.',
+          contrastTerm: 'Man (Biological Animal) / Substance',
+          sourceAnchor: 'Locke (1694), Essay II.27',
+        },
+        {
+          term: 'Relation R',
+          tradition: 'Contemporary Analytic Metaphysics (Derek Parfit)',
+          literalMeaning: 'Abbreviation introduced by Parfit for the relation of psychological connectedness and/or continuity.',
+          technicalMeaning:
+            'The composite psychological relation (`direct connections like memories/intentions plus overlapping chains of such connections`) that Parfit argues constitutes what genuinely matters in survival—even when branching destroys 1:1 numerical identity.',
+          contrastTerm: 'Numerical Identity / Cartesian Further Fact',
+          sourceAnchor: 'Parfit (1984), Reasons and Persons, Chs. 10–12',
+        },
+        {
+          term: 'Reductionism (vs. Further Fact)',
+          tradition: 'Contemporary Analytic Metaphysics (Derek Parfit)',
+          literalMeaning: 'Analyzing a higher-level entity without remainder into lower-level impersonal facts.',
+          technicalMeaning:
+            'The thesis that a person’s existence over time consists wholly in physical and psychological continuities, without any separate, indivisible metaphysical “Further Fact” (`such as an immaterial ego`)—allowing personal identity to be indeterminate in borderline cases.',
+          contrastTerm: 'Non-Reductionism / Cartesian Ego View',
+          sourceAnchor: 'Parfit (1984), Reasons and Persons, Ch. 10',
+        },
+        {
+          term: 'Agential Self-Constitution',
+          tradition: 'Kantian Constructivism (Christine Korsgaard)',
+          literalMeaning: 'Making oneself into a unified whole through self-legislated action.',
+          technicalMeaning:
+            'Korsgaard’s view that personal unity is not a pre-existing metaphysical substrate but an ongoing practical achievement: acting in one body forces an agent to unify impulses under normative principles and practical identities across time.',
+          contrastTerm: 'Passive Spectator / Bundle View of Self',
+          sourceAnchor: 'Korsgaard (2009), Self-Constitution, Ch. 1',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 2: PERSONHOOD AND DISABILITY IDENTITY
+    // =========================================================================
+    {
+      unitNumber: 2,
+      unitTitle: 'Personhood and Disability Identity',
+      whatThisUnitCovers:
+        'Tests classical personhood and agency theories against bodily and cognitive disability through **Eva Feder Kittay (2005)** (*“At the Margins of Moral Personhood”*), **Christine Wieseler (2015)** (*“Personal Identity and the Disabled Self”*), **Anita Silvers (1998/2022)** (*“A Fatal Attraction to Normalizing”*), and **Shaun Gallagher (2019)** (*“The Extended Mind and Disability”*).',
+      concepts: [
+        {
+          id: 'u2_c1',
+          name: 'Eva Feder Kittay (2005): Relational Moral Personhood vs. Cognitive-Capacity Thresholds',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In *“At the Margins of Moral Personhood”* (`Ethics`, 2005), **Eva Feder Kittay** delivers a landmark moral and metaphysical critique of bioethicists (`notably Peter Singer and Jeff McMahan`) who inherit **Lockean cognitive criteria** (`abstract rationality, autonomous self-direction, complex psychological continuity`) and conclude that humans with profound intellectual disabilities lack full **moral personhood**—allegedly ranking below cognitively sophisticated nonhuman animals. Kittay argues instead that **moral personhood is grounded in human relationality, vulnerability, and care** (`being embedded in human relationships, “some mother’s child”`), not an arbitrary IQ-style checklist of solo cognitive capacities.',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine defining “citizenship in the human moral family” like an exclusive university entrance exam: score high enough on abstract reasoning, language, and long-term planning, and you receive full moral protection; fail the test due to profound brain injury or congenital cognitive disability (like Kittay’s own daughter, **Sesha**), and philosophers start debating whether your life counts less than a chimpanzee’s or pig’s! Kittay asks: **who gave hyper-intellectual philosophers the authority to treat solo cognitive performance as the sole badge of moral worth?** Just as a newborn infant or sleeping philosopher has profound moral standing through human kinship, dependency, and love—not solo autonomous bargaining—so profoundly cognitively disabled humans possess full moral personhood through **embodied human relationality and mutual vulnerability**.',
+          layer3_deepMechanism:
+            'Trace Kittay’s (`2005`) three-pronged argument carefully:\n**(1) Exposing the Ableist Bias of Capacity Criteria:** Philosophers like Singer and McMahan detach *biological humanity* (`“mere species membership”`) from *moral personhood* (`cognitive capacities`), accusing defenders of disabled humans of “speciesism.” Kittay replies that **treating human relationships as morally arbitrary** misses how humans actually flourish—never as atomistic hyper-rational islands, but always as vulnerable, dependent beings sustained by **dependency workers** (`caregivers`).\n**(2) Sesha and the Reality of Non-Linguistic Flourishing:** Drawing on lived experience with her daughter Sesha, Kittay demonstrates that individuals without propositional speech or abstract future planning still experience joy, affection, music, bodily recognition, and reciprocal love—proving capacity theorists conflate *lack of articulate philosophical speech* with *absence of rich subjective and relational life*.\n**(3) Relational Grounding Without Relativism:** Kittay’s phrase **“some mother’s child”** does not mean only loved people matter; it signals that **every human being enters the world embedded in relations of care and moral obligation**, establishing a universal floor of human dignity that cognitive tests cannot revoke.',
+          layer4_dialecticalObjections:
+            'Analytic bioethicists (`McMahan 2002; Singer 2011`) press back with the **Speciesism / Extraterrestrial Objection**: *“Wait—if a Martian had advanced rationality and moral sensitivity, wouldn’t it deserve personhood despite lacking human parents? And if moral status rests purely on someone caring for you, what about an isolated, unloved human?”* Kittay responds cleanly: she does *not* deny moral respect to nonhuman animals or hypothetical rational beings, nor reduce dignity to subjective parental fondness; rather, she rejects **hierarchical comparative degradation** (`measuring human worth by cognitive metrics`) and argues **species-specific relational capacities and our shared moral practice of caring for vulnerable human kin** carry genuine, non-arbitrary normative weight.',
+          layer5_expertFrontierAndTrap:
+            '**Primary-Text Precision (`Kittay 2005`):** Avoid two common exam distortions: *(a)* Kittay is **NOT** arguing animals deserve cruelty (`she explicitly refuses the “if Sesha equals animals, hurt animals” trap; she opposes downgrading humans with cognitive disabilities to sub-personal status`); *(b)* she is **NOT** defending naive biological essentialism (“DNA alone grants value”); she defends a **relational, care-ethical reconception of moral personhood** challenging liberal individualism from the ground up.',
+          primarySource: 'Eva Feder Kittay (2005), "At the margins of moral personhood", Ethics, 116(1), 100–131',
+          recallAnchor:
+            '**Kittay (`2005`):** Rejects **Lockean/Singer/McMahan cognitive checklists** that marginalize profoundly disabled humans; grounds full **moral personhood** in **embodied relationality, vulnerability, and care** (*“some mother’s child”*).',
+        },
+        {
+          id: 'u2_c2',
+          name: 'Anita Silvers (1998/2022) & Christine Wieseler (2015): Anti-Normalizing Critique & Disabled Selfhood',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'Together, **Anita Silvers (`1998/2022`)** and **Christine Wieseler (`2015`)** dismantle the assumption that a “normal” able body is the neutral baseline of human identity. In *“A Fatal Attraction to Normalizing”*, **Silvers** exposes the philosophical error of defining disability strictly as an inferior biological deviation from **“species-typical normal functioning”**—showing instead how hostile physical and social environments turn atypical bodies into disadvantages. Complementing this politically and phenomenologically, **Wieseler’s** *“Personal Identity and the Disabled Self”* (`2015`) examines how acquired or congenital disability reshapes lived bodily experience, narrative self-understanding, and social recognition—refuting theories that treat disability either as trivial or as sheer erasure of the “true self.”',
+          layer2_whyItMattersAndAnalogy:
+            'Consider two pairs of legs entering a museum: one visitor walks up twenty steep marble steps; another uses a wheelchair and finds no ramp. Who has a “deficit in functioning”? If you call the wheelchair user’s inability to enter the building a **purely biological defect** (`failing “species-typical bipedal walking”`), you treat twenty concrete steps as a law of nature (`Silvers’s normalizing trap`)! Build a ramp or elevator, and the “mobility deficit” vanishes while the wheelchair user moves effortlessly—using an *alternative mode* of functioning (`rolling rather than walking`). Meanwhile, **Wieseler (`2015`)** adds what happens *inside* personal identity when society insists only the walking body is “normal”: someone who becomes disabled or lives with chronic impairment is pressured to view their disabled body as an alien prison rather than an authentic dimension of their evolving self.',
+          layer3_deepMechanism:
+            'Synthesize both arguments systematically:\n**(1) Silvers’s (`1998/2022`) Anti-Normalizing Diagnosis:** Bioethical and medical models (`influenced by Norman Daniels and Christopher Boorse`) treat “species-typical functioning” as an objective scientific benchmark of health and justice (`justice = restoring people toward normal species functioning`). Silvers shows this **conflates statistical typicality with normative superiority** (`ignoring diverse, equally valid modes of performing tasks—e.g., signing vs. hearing, rolling vs. walking`), misdiagnoses **environmental design bias** as individual pathology, and forces disabled people into endless, often harmful **“normalizing” medical fixes** instead of building an inclusive environment.\n**(2) Wieseler’s (`2015`) Disabled Selfhood & Identity Critique:** Turning to personal identity debates (`Schechtman, Locke, phenomenology`), Wieseler analyzes how disability alters **bodily habits, temporal rhythms, and social intersubjectivity**. Ableist culture routinely splits a disabled person in two (`“you aren’t your disability; the ‘real’ you is trapped inside”` OR `reducing the person entirely to tragic impairment`). Wieseler argues for an **embodied, socially situated account of personal identity**: disability is neither an irrelevant external wrapper nor an identity-destroying catastrophe, but part of an ongoing **corporeal and relational self** shaped through both bodily difference and social stigma.',
+          layer4_dialecticalObjections:
+            'A serious medical-realist objection (`cf. Tom Shakespeare 2013; Elizabeth Barnes 2016`) challenges strong anti-normalizing views: *“Wait—even in an ideally ramp-filled, prejudice-free utopia, wouldn’t severe chronic pain, progressive neurodegeneration, or total paralysis still impose intrinsic physical limits that aren’t purely caused by architecture?”* Silvers and Wieseler concede bodily impairments can carry real discomfort or functional limits, **yet insist two crucial points**: first, statistical atypicality does *not* entail inferior human worth (`mere-difference vs. bad-difference`); second, the vast majority of social exclusion stems from **ableist design norms** (`treating majority biology as mandatory`), not from impairment alone.',
+          layer5_expertFrontierAndTrap:
+            '**Exam Precision (`Silvers 1998/2022` & `Wieseler 2015`):** Do NOT misstate **Silvers** as claiming *“impairments don’t physically exist”*; her precise target is the **normative leap from statistical atypicality (`species-typical function`) to defective status and compulsory normalization**. Similarly, remember **Wieseler (`2015`)** critiques *both* disembodied psychological views (`which ignore how bodily impairment transforms lived agency`) *and* ableist medical reductionism (`which equates disabled embodiment with lost personhood`).',
+          primarySource: 'Anita Silvers (1998/2022), "A fatal attraction to normalizing"; Christine Wieseler (2015), "Personal identity and the disabled self", Philosophical Topics, 43, 177–199',
+          recallAnchor:
+            '**Silvers (`1998/2022`):** Statistical **species-typical function ≠ normative ideal**; normalization mistakes hostile environments for biological defect. **Wieseler (`2015`):** Personal identity is **embodied and socially situated**, resisting both disembodied Lockeanism and medical stigma.',
+        },
+        {
+          id: 'u2_c3',
+          name: 'Shaun Gallagher (2019): The Extended Mind, Enactivism & Distributed Disability Agency',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'In *“The Extended Mind and Disability”* (`The Routledge Handbook of Philosophy of Disability`, 2019, pp. 81–92), **Shaun Gallagher** applies **4E cognition** (`embodied, embedded, enacted, extended`)—building on **Clark & Chalmers’s (`1998`) Extended Mind Thesis**—to show that minds and agency do not stop at the boundary of skull and skin. For disabled and non-disabled people alike, cognitive tools, wheelchairs, hearing implants, communication boards, legal structures, and caregiving partners can function as **constitutive parts of an extended cognitive and agential system**, directly challenging ableist ideals of solo, unassisted, skull-bound autonomy.',
+          layer2_whyItMattersAndAnalogy:
+            'Recall Clark & Chalmers’s famous **Otto and Inga** thought experiment: Inga recalls the Museum of Modern Art’s address from biological memory; **Otto**, who has Alzheimer’s, checks his ever-present notebook (`reliable, immediately accessible, automatically endorsed`). To say Otto lacks belief until he peeks inside the notebook ignores that the notebook performs the *exact same functional role* as Inga’s neurons! **Gallagher (`2019`)** pushes this deeper into lived disability: a blind person’s **white cane**, a wheelchair user’s chair navigating a curb, or a person with aphasia communicating with a skilled partner are **not humiliating “crutches” proving inferior agency**—they are seamless **mind-and-body extensions** (`and socially extended institutions`) through which human agency operates!',
+          layer3_deepMechanism:
+            'Follow Gallagher’s (`2019, pp. 81–92`) philosophical progression from *brain-bound* to *socially extended* agency:\n**(1) Parity Principle & Enactive Coupling:** Under Clark & Chalmers’s Parity Principle, if an external process performs a role we would unhesitatingly call cognitive inside the head, it counts as part of cognition. Gallagher deepens this via **enactivism**: perception and action form dynamic feedback loops (`body + tool + world`), so a prosthetic or cane becomes transparently integrated into the **body schema**.\n**(2) Beyond Individual Tools to “Socially Extended Mind”:** Even more radically, Gallagher extends cognition into **social institutions and interpersonal care** (`“mind-making practices,” cf. McGeer`). Supported decision-making, sign-language interpretation, and collaborative caregiving are **shared cognitive scaffolding**—meaning cognitive disability need not erase agency when supportive social environments co-constitute deliberation.\n**(3) Ethical Payoff for Personhood:** If agency is already distributed across tools, culture, and other people (`even able-bodied academics rely on laptops, glasses, calendars, and colleagues!`), then condemning disabled people as “dependent” or “non-autonomous” rests on a **false myth of pure, unassisted internal independence**.',
+          layer4_dialecticalObjections:
+            'Internalist critics (`Adams & Aizawa’s “coupling-constitution fallacy”`) object that merely **causally interacting** with a cane, notebook, or caregiver does not make that object *literally part of the mind* (`otherwise my digestive enzyme or the ATM machine would become my mind!`). Gallagher replies via **enactive integration and non-derived responsiveness**: genuine cognitive coupling exhibits bidirectional, habitual, body-schematic incorporation (`the cane feels the pavement directly at its tip`) and normative responsiveness—while politically reminding critics that **withholding assistive access (`inaccessible cities, denied tools`) is literally an assault on a disabled person’s extended mind and agency**!',
+          layer5_expertFrontierAndTrap:
+            '**Exam Distinction Trap (`Gallagher 2019`):** Distinguish **simple causal scaffolding (`“embedded”`: environment merely helps an inner brain)** from **constitutive extension (`“extended”`: tool or social practice literally forms part of the cognitive/agential process)**. Also note Gallagher’s enactive move *beyond* rigid functionalism (`Clark & Chalmers`): he stresses **phenomenological body-schema integration and social institutions**, making disability a paradigm window into how *all* human minds actually work!',
+          primarySource: 'Shaun Gallagher (2019), "The extended mind and disability", in The Routledge Handbook of Philosophy of Disability, pp. 81–92',
+          recallAnchor:
+            '**Gallagher (`2019`):** **Cognition and agency extend beyond skull/skin** into tools, prosthetics, and social care networks—exposing “solo unassisted autonomy” as an ableist myth.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u2_a1',
+          title: 'Kittay’s Relational Critique of Cognitive-Capacity Personhood',
+          proponent: 'Eva Feder Kittay',
+          sourceWork: '“At the margins of moral personhood” (2005), Ethics, 116(1), 100–131',
+          premises: [
+            'P1 (`Capacity-Threshold View`): Neo-Lockean and utilitarian bioethicists (`e.g., Singer, McMahan`) ground full moral personhood exclusively in individual intrinsic cognitive capacities (`rationality, self-consciousness, psychological unity`).',
+            'P2 (`Exclusionary Consequence`): Under that criterion, humans with profound cognitive disabilities (`such as Kittay’s daughter Sesha`) fail the threshold and are assigned lower moral status than some nonhuman animals.',
+            'P3 (`Relational Fact & Dependency`): No human being exists or achieves moral agency without sustained dependency care; human life is fundamentally constituted through embodied relationality, affective responsiveness, and mutual vulnerability (`every person is “some mother’s child”`).',
+            'P4 (`Moral Adequacy Constraint`): Any theory of moral personhood that strips core moral equality from profoundly disabled human beings merely for lacking abstract intellectual performance mistakes an ableist ideal of solo autonomy for the foundation of morality.',
+          ],
+          bridgeRule:
+            'Moral personhood must track the actual relational and embodied conditions of human existence rather than idealized solo cognitive metrics.',
+          conclusion:
+            '⊢ Individualistic cognitive-capacity thresholds must be rejected in favor of a **relational account of moral personhood** securing full equality for people with profound cognitive disabilities.',
+          classicObjection:
+            'McMahan and Singer argue that prioritizing human kin over cognitively equal animals commits arbitrary **speciesism**, and ask why relational ties should grant high moral status to someone who cannot reciprocate contracts.',
+          counterReply:
+            'Kittay responds that moral obligations do not require symmetrical contract bargaining (`otherwise infants would lack standing`), and honoring species-grounded human relational practices does not justify mistreating animals—it opposes degrading vulnerable humans below full moral membership.',
+        },
+        {
+          id: 'u2_a2',
+          title: 'Gallagher’s Extended-Mind Argument for Disabled Agency',
+          proponent: 'Shaun Gallagher',
+          sourceWork: '“The extended mind and disability” (2019), Routledge Handbook of Philosophy of Disability, pp. 81–92',
+          premises: [
+            'P1 (`Extended & Enactive Cognition`): Cognitive processes and agential capacities are not confined inside the skull; external artifacts (`notebooks, prosthetics, canes, communication devices`) and social practices (`caregivers, accessible institutions`) can become constitutively coupled into a single cognitive-agential system.',
+            'P2 (`Universal Dependence`): Even non-disabled agents rely continuously on external technological, linguistic, and institutional scaffolding to remember, navigate, and deliberate.',
+            'P3 (`Double Standard Diagnosis`): Calling non-disabled people “autonomous” while labeling disabled people who use wheelchairs, AAC devices, or supported decision-making “lacking genuine agency” treats familiar scaffolding as invisible and unfamiliar scaffolding as deficit.',
+          ],
+          bridgeRule:
+            'Where assistive artifacts and supportive social partners are reliably integrated into an agent’s practical loop, they constitute genuine agency rather than substituting for it.',
+          conclusion:
+            '⊢ Disability does not negate agency; rather, **extended and socially distributed agency** reveals that restricting assistive tools or accessible environments directly impairs a disabled person’s cognitive and practical autonomy.',
+          classicObjection:
+            'Internalists (`“coupling-constitution fallacy”`) argue external tools or caregivers only *cause* mental states inside a brain, so an individual who cannot execute tasks without constant external aid still lacks *internal* autonomy.',
+          counterReply:
+            'Gallagher replies that once body-schematic coupling and institutional practices satisfy functional and enactive integration, insisting that “real” agency must occur solo inside skin boundaries is an arbitrary neuro-centric prejudice (`no human reasons purely inside a vacuum`).',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Relational Moral Personhood',
+          tradition: 'Feminist Care Ethics & Disability Philosophy (Eva Feder Kittay)',
+          literalMeaning: 'Personhood constituted by interpersonal bonds rather than solitary traits.',
+          technicalMeaning:
+            'Kittay’s view that full moral status belongs to humans—including those with profound cognitive impairments—by virtue of embeddedness in human relationships of care, dependency, and shared embodiment (*“some mother’s child”*), rather than solo IQ-like capacities.',
+          contrastTerm: 'Cognitive-Capacity Criterion (Singer / McMahan)',
+          sourceAnchor: 'Kittay (2005), Ethics, 116(1), 100–131',
+        },
+        {
+          term: 'Species-Typical Normal Functioning',
+          tradition: 'Bioethics & Disability Critique (Anita Silvers)',
+          literalMeaning: 'Statistically average biological performance for members of a species.',
+          technicalMeaning:
+            'The biomedical benchmark (`critiqued by Silvers 1998/2022`) that treats deviation from majority physical/cognitive norms as inherent defect requiring medical “normalization,” obscuring how social architecture creates disadvantage.',
+          contrastTerm: 'Alternative Modes of Functioning / Inclusive Design',
+          sourceAnchor: 'Silvers (1998/2022), "A fatal attraction to normalizing"',
+        },
+        {
+          term: 'Disabled Selfhood',
+          tradition: 'Phenomenology & Personal Identity (Christine Wieseler)',
+          literalMeaning: 'Self-identity as lived through an impaired or non-normative body.',
+          technicalMeaning:
+            'Wieseler’s embodied and relational conception of identity showing how physical or cognitive impairment reshapes bodily continuity and social interaction without annihilating personhood or forcing split-self alienation.',
+          contrastTerm: 'Disembodied Psychological Continuity / Medical Reductionism',
+          sourceAnchor: 'Wieseler (2015), Philosophical Topics, 43, 177–199',
+        },
+        {
+          term: 'Socially Extended Mind',
+          tradition: '4E Cognitive Science & Philosophy of Disability (Shaun Gallagher)',
+          literalMeaning: 'Mind extending beyond brain and body into social tools and institutions.',
+          technicalMeaning:
+            'Gallagher’s thesis that artifacts (`canes, wheelchairs, AAC`) and interpersonal/institutional practices (`caregivers, supported decision-making`) constitutively realize cognition and agency rather than merely assisting a solo brain.',
+          contrastTerm: 'Methodological Individualism / Skull-Bound Internalism',
+          sourceAnchor: 'Gallagher (2019), pp. 81–92',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 3: DISABILITY POLITICS & IDENTITY
+    // =========================================================================
+    {
+      unitNumber: 3,
+      unitTitle: 'Disability Politics & Identity',
+      whatThisUnitCovers:
+        'Explores the politics of embodiment, group classification, and damaged moral identities through **Susan Wendell (1996)** (*The Rejected Body*, Chs. 3 & 7), **Lennard J. Davis (2002)** (*“The End of Identity Politics and the Beginning of Dismodernism”*), **Anita Silvers** (*“People with Disabilities: Who Are We? Who Are We Not?”*), and **Hilde Lindemann (2001)** (*Damaged Identities, Narrative Repair*, Ch. 2).',
+      concepts: [
+        {
+          id: 'u3_c1',
+          name: 'Susan Wendell (1996): The Social Construction of Disability & The Rejected Body (Chs. 3 & 7)',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In *The Rejected Body* (`1996`, Chs. 3 & 7), feminist philosopher **Susan Wendell** distinguishes bodily **impairment** from socially constructed **disability**, showing how able-bodied society builds its cities, workplaces, schedules, and cultural fantasies around an idealized, endlessly controllable body. Anything falling outside that fantasy—**pain, fatigue, chronic illness, aging, frailty, and physical limitation**—becomes **“the rejected body,”** stigmatized as personal failure and pushed out of public view, while medical experts claim monopoly authority over disabled people’s own bodily knowledge (`Ch. 7`).',
+          layer2_whyItMattersAndAnalogy:
+            'Think of how a typical university or corporate office defines a “normal workday”: nine hours upright at a desk, zero daytime rest, harsh fluorescent lighting, stairs, and fast spoken lectures. For someone living with myalgic encephalomyelitis (`chronic fatigue`), severe migraines, or mobility impairment, **it is not merely their physiology that disables them—it is the pace-of-life assumption** that every citizen has an inexhaustible, standardized machine-body! Meanwhile, billboards and fitness ads preach the **myth of bodily control** (`“if you eat right and think positively, you won’t get sick!”`), silently shaming sick or disabled bodies as moral failures (`the rejected body`) while dismissing patients’ firsthand reports of pain when lab tests don’t show neat biomedical markers.',
+          layer3_deepMechanism:
+            'Unpack the two focal chapters of *The Rejected Body* (`1996`):\n**(1) Social Construction of Disability (`Ch. 3`):** Wendell shows disability is co-produced by **physical structures** (`architecture, transportation`), **social expectations** (`pace of work, communication norms`), and **cultural myths of independence and bodily perfection**. Crucially, Wendell refuses extreme social-constructionism that ignores physical pain: **she insists both social transformation AND phenomenological honesty about bodily suffering** (`impairment cannot simply be wished away by ramps alone`).\n**(2) Epistemic Authority & The Rejected Body (`Ch. 7`):** Modern medicine holds **cognitive and social authority** to declare whose illness is “real” (`objective tests`) versus “all in your head.” When medicine fails to diagnose or cure chronic illness, disabled people experience **double marginalization**: denied accommodations socially *and* doubted epistemically—creating a cultural imperative to hide frailty (`“the rejected body”`) rather than integrating human vulnerability into shared life.',
+          layer4_dialecticalObjections:
+            'Strict **Social Model** theorists (`in early UK disability activism`) sometimes worry that Wendell’s insistence on **pain, chronic fatigue, and bodily limitation** hands ammunition back to medical tragedy narratives (*“See? Disability really IS bodily misery!”*). Wendell counters decisively: **silencing discussions of pain and physical vulnerability ironically forces disabled people back into the able-bodied myth of effortless perfection**, excluding people with chronic illnesses (`invisible disabilities`) whose needs cannot be met purely by curb cuts (`requiring flexible work hours, healthcare, and rest without stigma`).',
+          layer5_expertFrontierAndTrap:
+            '**Primary-Text Precision (`Wendell 1996, Chs. 3 & 7`):** Remember **Wendell does NOT reduce disability 100% to social attitudes**! She champions a **nuanced interactive view** where social structures construct *disability* out of *impairment*, while simultaneously defending **first-person bodily knowledge** of pain and chronic illness against medical imperialism—providing a direct bridge to **Fricker’s epistemic injustice** in Unit 4!',
+          primarySource: 'Susan Wendell (1996), The Rejected Body, Chs. 3 & 7',
+          recallAnchor:
+            '**Wendell (`1996, Chs. 3 & 7`):** Society builds **disability** through pace/architecture + the **myth of bodily control**, turning frail, pained bodies into **the rejected body** while medicine overrides lived epistemic authority.',
+        },
+        {
+          id: 'u3_c2',
+          name: 'Lennard J. Davis (2002) & Anita Silvers: Dismodernism vs. Identity Politics & Boundary Puzzles',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'In *“The End of Identity Politics and the Beginning of Dismodernism”* (`2002`, pp. 231–242), **Lennard J. Davis** argues that **disability** blows apart traditional **identity politics** (`which treats groups like race, gender, or sexuality as stable, bounded biological or cultural essences demanding rights as autonomous liberal subjects`). Because disability is **fluid, non-universal in form yet universal in likelihood** (`nearly everyone becomes disabled if they live long enough`), Davis proposes **Dismodernism**: a new political and ethical paradigm centered not on the myth of the independent whole subject, but on **universal partiality, interdependence, and prosthetic support**. Alongside Davis, **Anita Silvers** (*“People with Disabilities: Who Are We? Who Are We Not?”*, pp. 300–318) asks the sharp analytical question of **classification**: how can we define disabled people as a political group without falling into medical essentialism or arbitrary exclusion?',
+          layer2_whyItMattersAndAnalogy:
+            'Traditional identity politics works like drawing sharp borders around separate countries: “Here are the insiders with fixed trait X; there are the outsiders.” Now try drawing that crisp border around **disability**! Does a nearsighted reader with glasses count? Someone with depression? A wheelchair user? An aging grandparent? Unlike fixed categories, **disability has a porous, shifting membership**—and even within the category, blind people, Deaf signers, autistic advocates, and chronically ill patients have wildly different bodies and needs! Davis says: **instead of squeezing disability into a rigid minority box pretending everyone else is “able-bodied forever,” recognize that the mythical independent non-disabled citizen never existed!** Meanwhile, Silvers cautions: if the category dissolves completely into “everyone is a little disabled,” urgent civil-rights protections (`like the ADA`) lose legal teeth against targeted discrimination!',
+          layer3_deepMechanism:
+            'Compare **Davis (`2002`)** and **Silvers (`Oxford Handbook`)** closely:\n**(1) Davis’s Dismodernism (`2002`):** Postmodernism deconstructed the unitary subject yet often left identity groups competing inside liberal pluralism. **Dismodernism** takes **disability** as the paradigm identity because *impairment and dependence are the rule of human embodiment*: we are all incomplete, interdependent beings relying on technologies, care, and social networks (`“we are all non-standard”`). Thus, ethics should stop idolizing “able-bodied autonomy” and prioritize **universal care, accessibility, and bodily diversity**.\n**(2) Silvers’s Boundary Inquiry (`“Who Are We? Who Are We Not?”`):** Silvers maps why classifying people with disabilities resists simple definitions: *(a)* **Biomedical definitions** pathologize people by defective anatomy; *(b)* **Purely subjective self-identification** risks diluting anti-discrimination remedies; *(c)* **Historically situated functional/social minority definitions** identify people disadvantaged by **unaccommodating social practices** built around dominant physical/mental norms—creating political solidarity *without* pretending all disabled people share one biological essence.',
+          layer4_dialecticalObjections:
+            'Disabled activists (`cf. Tobin Siebers / Tom Shakespeare`) raise a razor-sharp political critique of **Davis’s Dismodernism**: *“If you proclaim ‘everyone is disabled’ and announce ‘the end of identity politics,’ don’t you erase the very real difference between someone facing architectural/legal exclusion right now and an able-bodied professor who merely wears reading glasses?”* Davis answers that Dismodernism does *not* flatten power inequalities; rather, it undermines the able-bodied majority’s illusion of invulnerable normalcy so **accessibility becomes a universal human baseline**—complemented by Silvers’s precise legal-ethical distinction between *universal human frailty* and *targeted social discrimination*.',
+          layer5_expertFrontierAndTrap:
+            '**Exam Precision (`Davis 2002` vs. `Silvers`):** Do NOT read Davis’s title (*“The End of Identity Politics”*) as an anti-disability conservative dismissal of civil rights! Davis critiques **essentialist, exclusionary, autonomous-subject identity politics** in order to inaugurate **Dismodernism** (`interdependence + universal partiality`). And remember **Silvers (`Who are we? Who are we not?`)** shows why disability struggles uniquely with **heterogeneity** (`different impairments don’t share one single culture or physiology, yet share vulnerability to normalizing social barriers`).',
+          primarySource: 'Lennard J. Davis (2002), "The end of identity politics and the beginning of dismodernism", pp. 231–242; Anita Silvers, "People with disabilities: Who are we? Who are we not?", pp. 300–318',
+          recallAnchor:
+            '**Davis (`2002`):** **Dismodernism** replaces essentialist identity politics (`autonomous subject`) with **universal interdependence/partiality**. **Silvers:** Rejects both medical essentialism and vague universalism; defines disability politically via **social exclusion from dominant norms**.',
+        },
+        {
+          id: 'u3_c3',
+          name: 'Hilde Lindemann [Nelson] (2001): Damaged Identities, Infiltrated Consciousness & Narrative Repair (Ch. 2)',
+          tier: 'Advanced',
+          layer1_whatIsIt:
+            'In Chapter 2 of *Damaged Identities, Narrative Repair* (`2001`), **Hilde Lindemann** (`published as Hilde Lindemann Nelson`) shows how personal identity is **socially and narratively constructed**—meaning oppressive **master narratives** (`cultural stock stories defining certain groups as incompetent, tragic, or less than full agents`) can actively **damage a person’s identity and moral agency**. Against this harm, marginalized communities create **counterstories**: deliberate narratives that dislodge demeaning cultural scripts and **repair** the damaged person’s capacity to act and be recognized as a full moral agent.',
+          layer2_whyItMattersAndAnalogy:
+            'Suppose society saturates every movie, medical textbook, and joke with the story that disabled people are passive, childlike burdens incapable of romance, work, or sound judgment. Two devastating things happen (`Lindemann 2001, Ch. 2`): *(1)* **Deprivation of Opportunity:** Employers, doctors, and judges believe the stereotype and refuse to let disabled people make real choices. *(2)* **Infiltrated Consciousness:** Over time, the disabled individual may *internalize* that demeaning script, doubting her own competence from the inside! A **counterstory**—say, a disability pride collective or peer-mentoring memoir recounting disabled lives of passion, interdependence, and political agency—acts like **narrative medicine**: it rewrites the identity template *both* for the wider world and for the person’s own self-respect.',
+          layer3_deepMechanism:
+            'Master Lindemann’s (`2001, Ch. 2`) exact conceptual framework:\n**(1) Narrative Identity & Moral Agency:** Personal identity isn’t locked in an isolated Cartesian skull (`linking back to Unit 1 critique`); it is tissue woven from **first-person self-stories** *and* **third-person stories others tell about us**, which determine what we are socially permitted to do.\n**(2) Two Harms of Oppressive Master Narratives:**\n- **Deprivation of Opportunity:** Others’ prejudiced stories withhold social trust, roles, and moral authority.\n- **Infiltrated Consciousness:** The oppressed person absorbs the master narrative into their own self-understanding (`damaging agency from within`).\n**(3) Criteria for Effective Counterstories:** Not every upbeat story repairs identity! A genuine **counterstory** must identify the oppressive master narrative’s hidden distortions, **resist** them with credible lived alternatives, and operate through a **supportive community** (`not mere solitary fantasy`) to restore **moral agency** (`both self-respect and external recognition`).',
+          layer4_dialecticalObjections:
+            'Critics ask two sharp questions: **(1) Epistemic Realism:** *“Wait—if a counterstory is politically crafted to boost self-esteem, doesn’t it risk substituting flattering propaganda for truth?”* Lindemann responds that credible counterstories must be **anchored in genuine lived experience and empirical accuracy**—they expose the *untruth* of the ableist master narrative rather than fabricating myths. **(2) Structural Materialism (`Erevelles 2011`, Suggested Reading):** Can telling better *stories* undo poverty, institutionalization, and lack of healthcare? Lindemann concedes **narrative repair is necessary for moral agency, not sufficient alone without material and institutional justice**—directly setting up **Unit 4’s** synthesis of recognition (`Taylor`) and epistemic power (`Fricker`)!',
+          layer5_expertFrontierAndTrap:
+            '**Exam Distinction Trap (`Lindemann 2001, Ch. 2`):** Never reduce **Lindemann’s Narrative Repair** to “positive self-affirmation” or solo therapy! Notice its **three essential structural links**: *(1)* **External/Interpersonal** (`identity sits at the intersection of self-stories and others’ master narratives`); *(2)* **Dual Damage** (`Deprivation of Opportunity + Infiltrated Consciousness`); and *(3)* **Collective Counterstory** (`repairing moral agency requires community validation, bridging seamlessly into Taylor’s dialogical recognition in Unit 4`).',
+          primarySource: 'Hilde Lindemann (2001), Damaged Identities, Narrative Repair, Ch. 2',
+          recallAnchor:
+            '**Lindemann (`2001, Ch. 2`):** **Master narratives** inflict **deprivation of opportunity** + **infiltrated consciousness**; credible, community-grounded **counterstories** perform **narrative repair** to restore **moral agency**.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u3_a1',
+          title: 'Davis’s Dismodernist Critique of Traditional Identity Politics',
+          proponent: 'Lennard J. Davis',
+          sourceWork: '“The end of identity politics and the beginning of dismodernism” (2002), pp. 231–242',
+          premises: [
+            'P1 (`Assumption of Traditional Identity Politics`): Classical identity politics presupposes fixed, stable group boundaries and models justice on the autonomous, physically whole, independent liberal subject.',
+            'P2 (`Instability of Disability`): Disability resists rigid biological or cultural boundaries—membership shifts across lifespan, contexts, and impairments, and virtually all human beings experience bodily vulnerability or dependence.',
+            'P3 (`Normative Inversion`): Treating able-bodied independence as the universal default misrepresents human embodiment, turning interdependence and technological/social support into stigmatized exceptions.',
+          ],
+          bridgeRule:
+            'Political and ethical categories should reflect the universal reality of bodily partiality and interdependence rather than an illusory autonomous norm.',
+          conclusion:
+            '⊢ Disability politics marks the exhaustion of essentialist identity politics and calls for **Dismodernism**—an ethics and politics grounded in universal partiality, interdependence, and collective care.',
+          classicObjection:
+            'Disability-rights critics warn that declaring “everyone is partial/disabled” risks erasing specific legal protections and concrete historical discrimination targeted at people with significant impairments.',
+          counterReply:
+            'Davis maintains Dismodernism does not deny unequal architectural or social barriers; rather, dethroning the myth of the “normal independent body” shifts accessibility from special charity to universal democratic infrastructure (`complemented by Silvers’s anti-discrimination boundary criteria`).',
+        },
+        {
+          id: 'u3_a2',
+          title: 'Lindemann’s Counterstory Argument for Narrative Repair of Damaged Identities',
+          proponent: 'Hilde Lindemann [Nelson]',
+          sourceWork: 'Damaged Identities, Narrative Repair (2001), Ch. 2',
+          premises: [
+            'P1 (`Relational-Narrative Constitution`): A person’s identity—and hence her scope for moral agency—is co-constituted by first-person self-understandings and culturally circulating third-person narratives.',
+            'P2 (`Mechanism of Identity Damage`): Oppressive **master narratives** (`e.g., ableist scripts portraying disabled persons as helpless, tragic, or incompetent`) damage moral agency in two ways: externally via **deprivation of opportunity** and internally via **infiltrated consciousness**.',
+            'P3 (`Power of Counterstories`): Credible **counterstories**—narratives crafted within counter-communities that expose stereotyping distortions and portray marginalized people as capable moral actors—dislodge master narratives both socially and psychologically.',
+          ],
+          bridgeRule:
+            'Repairing socially damaged moral agency requires altering the narrative frameworks through which both society and the agent herself interpret her capacities.',
+          conclusion:
+            '⊢ Community-anchored **counterstories** are an indispensable tool of **narrative repair**, restoring both external recognition and internal moral agency for people with damaged identities.',
+          classicObjection:
+            'Critics object that storytelling alone cannot dismantle material exclusion (`inaccessible transit, poverty, institutionalization`) and risks slipping into wishful self-deception.',
+          counterReply:
+            'Lindemann specifies counterstories must meet epistemic standards of **credibility and lived fidelity** (`not wishful fantasy`) and operate *alongside*—not instead of—structural legal and material reform by unlocking the moral standing needed to demand rights.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Dismodernism',
+          tradition: 'Disability Studies & Cultural Theory (Lennard J. Davis)',
+          literalMeaning: 'Post-postmodern framework centering disability (`dis-`) rather than the whole modern subject.',
+          technicalMeaning:
+            'Davis’s (`2002`) political-ethical paradigm replacing essentialist identity politics and the myth of the autonomous, complete body with universal human partiality, bodily variation, and mutual interdependence.',
+          contrastTerm: 'Essentialist Identity Politics / Autonomous Modern Subject',
+          sourceAnchor: 'Davis (2002), pp. 231–242',
+        },
+        {
+          term: 'The Rejected Body',
+          tradition: 'Feminist Disability Philosophy (Susan Wendell)',
+          literalMeaning: 'Bodily states of pain, frailty, and imperfection expelled from cultural ideals.',
+          technicalMeaning:
+            'Wendell’s (`1996`) term for the culturally disowned realities of illness, pain, fatigue, aging, and disability—excluded by myths of bodily control and medicalized norms of effortless perfection.',
+          contrastTerm: 'Myth of Bodily Control / Idealized Able Body',
+          sourceAnchor: 'Wendell (1996), The Rejected Body, Chs. 3 & 7',
+        },
+        {
+          term: 'Infiltrated Consciousness',
+          tradition: 'Feminist & Narrative Ethics (Hilde Lindemann)',
+          literalMeaning: 'Internal consciousness colonized by hostile external stereotypes.',
+          technicalMeaning:
+            'The internal form of identity damage (`Lindemann 2001, Ch. 2`) occurring when an oppressed individual absorbs demeaning cultural **master narratives** into her own self-conception, crippling her confidence and moral agency from within.',
+          contrastTerm: 'Liberatory Self-Narrative / Counterstory',
+          sourceAnchor: 'Lindemann (2001), Damaged Identities, Narrative Repair, Ch. 2',
+        },
+        {
+          term: 'Counterstory (Narrative Repair)',
+          tradition: 'Feminist & Narrative Ethics (Hilde Lindemann)',
+          literalMeaning: 'A resistant narrative told against a dominant cultural script.',
+          technicalMeaning:
+            'A morally and epistemically grounded story developed within supportive communities to contest oppressive **master narratives**, refute stereotypes, and restore a marginalized group’s moral agency (`narrative repair`).',
+          contrastTerm: 'Oppressive Master Narrative',
+          sourceAnchor: 'Lindemann (2001), Ch. 2',
+        },
+      ],
+    },
+
+    // =========================================================================
+    // UNIT 4: RECOGNITION AND EPISTEMIC INJUSTICE
+    // =========================================================================
+    {
+      unitNumber: 4,
+      unitTitle: 'Recognition and Epistemic Injustice',
+      whatThisUnitCovers:
+        'Examines how identity, dignity, and knowledge intersect in social and political life through **Charles Taylor (1992)** (*The Politics of Recognition*) and **Miranda Fricker (2007)** (*Epistemic Injustice*, Chs. 1–2: social power, identity power, and testimonial injustice).',
+      concepts: [
+        {
+          id: 'u4_c1',
+          name: 'Charles Taylor (1992): Dialogical Identity, Misrecognition & The Politics of Difference',
+          tier: 'Basic',
+          layer1_whatIsIt:
+            'In *The Politics of Recognition* (`1992`), **Charles Taylor** argues that human identity is fundamentally **dialogical, not monological**: we never forge a stable sense of who we are in isolation (`inside a silent ego`), but through ongoing exchange, language, and **recognition** from significant others and society. Consequently, **non-recognition or misrecognition**—forcing a minority or disabled person to see themselves mirrored through a demeaning, inferior, or patronizing lens—is not a mere lack of politeness; it inflicts a **real, enduring moral wound** (`comparable to Lindemann’s damaged identity`).',
+          layer2_whyItMattersAndAnalogy:
+            'Why isn’t “treating everyone identically with blindfolds on” (`purely difference-blind equality`) always enough? Imagine a university proudly boasting: *“We treat every student 100% identically—everybody takes the exact same timed printed exam in a third-floor walk-up room!”* Under that supposedly neutral rule, a blind student or wheelchair user is systematically excluded—and pressured either to pass as non-disabled or accept second-class citizenship. **Taylor (`1992`)** exposes the clash between two modern ideals: the **Politics of Equal Dignity** (`focusing on universal identical rights`) and the **Politics of Difference** (`insisting that genuine respect requires recognizing—not erasing—distinct lived identities, languages, and forms of embodiment`).',
+          layer3_deepMechanism:
+            'Trace Taylor’s (`1992`) historical-philosophical narrative step by step:\n**(1) From Honor to Universal Dignity:** Pre-modern *honor* was inherently hierarchical (`only nobles had honor because others lacked it`). Modern democracy replaced honor with **equal human dignity** belonging to every citizen.\n**(2) The Ideal of Authenticity & Dialogical Formation:** Drawing on Herder and Hegel, Taylor explains that modern *authenticity* demands being true to one’s own original way of being human—yet **because mind and identity are formed dialogically**, authentic self-respect depends deeply on social **recognition**.\n**(3) Politics of Equal Dignity vs. Politics of Difference:** Equal dignity champions **difference-blind universalism** (`Kantian/procedural liberalism`), whereas the politics of difference asserts that **particularity matters morally**: ignoring distinct identities (`or forcing assimilation into dominant able-bodied, cultural, or linguistic norms`) is itself a subtle form of discrimination (`“homogenizing neutrality”`).',
+          layer4_dialecticalObjections:
+            'Liberal universalists (`and certain disability critics echoing Davis 2002`) raise two tough worries: **(1) Essentialist Freezing:** Doesn’t demanding public recognition of a group’s “authentic identity” pressure diverse individuals (`e.g., diverse disabled people, Silvers’s Unit 3 worry`) to conform to a rigid group script (`“you aren’t Deaf/disabled enough unless you act like X”`)? **(2) Redistribution vs. Recognition (`Nancy Fraser`):** Could symbolic cultural recognition distract from concrete economic redistribution and accessible infrastructure? Taylor replies that authentic recognition must remain open to internal pluralism and must inform institutional justice rather than replacing material rights.',
+          layer5_expertFrontierAndTrap:
+            '**Primary-Text Precision (`Taylor 1992`):** Notice the exact tension Taylor refuses to oversimplify: **the Politics of Equal Dignity and the Politics of Difference grow out of the SAME root value (`universal human respect`), yet clash directly in policy** (`identical rules vs. differentiated accommodation`). Keep sharp also: **dialogical formation** does *not* mean society creates you mechanically like a robot; it means your *vocabulary of self-interpretation* is always forged in dialogue with significant others.',
+          primarySource: 'Charles Taylor (1992), The Politics of Recognition',
+          recallAnchor:
+            '**Taylor (`1992`):** Identity is **dialogical**; **misrecognition** inflicts genuine harm. **Politics of Equal Dignity** (`difference-blind rights`) stands in tension with **Politics of Difference** (`recognizing distinct identities`).',
+        },
+        {
+          id: 'u4_c2',
+          name: 'Miranda Fricker (2007): Identity Power & Testimonial Injustice (Chs. 1–2)',
+          tier: 'Intermediate',
+          layer1_whatIsIt:
+            'In Chapters 1–2 of *Epistemic Injustice: Power and the Ethics of Knowing* (`2007`), **Miranda Fricker** uncovers a distinctive moral-epistemic wrong: **testimonial injustice**, which occurs when **prejudice causes a listener to give a deflated level of credibility to a speaker’s word**—wronging the speaker specifically *in her capacity as a knower*. Crucially, this operates via **identity power** (`Ch. 1`): social-imaginative stereotypes about a speaker’s social identity (`gender, race, or disability`) silently lower credibility **even when the listener holds no conscious malice** (`Ch. 2`).',
+          layer2_whyItMattersAndAnalogy:
+            'Consider an everyday medical or legal scene straight across DSE 68: a woman with chronic pain (`Wendell 1996`) or a person with a speech impairment / cognitive disability reports accurately to a doctor or police officer what happened to them. Because a cultural stereotype labels chronically ill women “over-emotional” or disabled speakers “confused/unreliable,” the listener discounts their clear testimony—trusting an able-bodied bystander instead! **Fricker (`2007`)** diagnoses why this cuts deeper than an innocent factual mistake: **to be dismissed as a credible knower strikes at the core of human rationality (`echoing Locke/Korsgaard`) and undermines one’s epistemic confidence (`echoing Lindemann’s infiltrated consciousness`)!**',
+          layer3_deepMechanism:
+            'Master the exact distinctions in **Fricker (`2007`, Chs. 1–2)**:\n**(1) Agential vs. Purely Structural Social Power (`Ch. 1`):** Power does not always require an individual villain pulling levers (**agential power**); it often operates **structurally** through shared social norms and practices. **Identity power** is the specific form of social power that depends directly on shared imaginative conceptions of social identity (`what “a disabled person” or “a rational witness” looks like`).\n**(2) Why Credibility Excess Is Ordinarily NOT Testimonial Injustice (`Ch. 1`):** Giving an elite insider *too much* credibility (`credibility excess`) may warp inquiry, yet ordinarily does not wrong that privileged speaker in their capacity as a knower (`though cumulative excess can indirectly create bad epistemic habits`). The paradigm wrong of testimonial injustice is **identity-prejudicial credibility deficit**.\n**(3) Systematic vs. Incidental Testimonial Injustice (`Ch. 2`):** An **incidental** prejudice (`say, a quirk against people with green eyes`) harms once; **systematic** testimonial injustice is driven by a **tracker prejudice** that follows a person across multiple domains of life (`employment, medicine, law, politics`—precisely how ableism tracks disabled people!).\n**(4) Primary & Secondary Harms (`Ch. 2`):** The **primary harm** is intrinsic: being degraded as a knower (`objectified from informant to mere source of data, or silenced`). **Secondary harms** are practical (`losing court cases, medical misdiagnosis`) and epistemic (`losing intellectual self-trust`).',
+          layer4_dialecticalObjections:
+            'Two important critiques sharpen Fricker’s account: **(1) Epistemic Luck vs. Prejudice (`Ch. 2` check):** What if a doctor honestly lacks time and mishears a patient without prejudice? Fricker clarifies that *innocent, non-prejudicial error* is epistemically unfortunate (`bad epistemic luck`), **not** testimonial *injustice*—only **identity prejudice** (`pre-judgment resistant to counter-evidence`) triggers the distinctive injustice. **(2) Disability & Pre-emptive Testimonial Injustice (`Fricker’s later extension / Kittay-Wendell link`):** Critics note disabled people often suffer **pre-emptive testimonial injustice**: they aren’t even *asked* to testify because ableist assumptions silence them in advance (`e.g., speaking only to a wheelchair user’s companion rather than directly to the wheelchair user!`).',
+          layer5_expertFrontierAndTrap:
+            '**Primary-Text Precision (`Fricker 2007, Chs. 1–2`):** Check two classic MCQ traps: *(a)* Notice the syllabus prescribes **Chs. 1–2 (`Power & Testimonial Injustice`)** specifically—keep clear that **testimonial injustice** is *speaker-prejudice credibility deficit*, whereas **hermeneutical injustice** (`structural gap in collective interpretive concepts`) appears later in Fricker’s book; *(b)* remember **identity power works in the collective social imagination *even without deliberate conscious bias*** (`so sincere well-meaning listeners can still commit testimonial injustice!`).',
+          primarySource: 'Miranda Fricker (2007), Epistemic Injustice, Chs. 1–2',
+          recallAnchor:
+            '**Fricker (`2007, Chs. 1–2`):** **Identity power** operates via shared social-imaginative stereotypes; **testimonial injustice** = **identity-prejudicial credibility deficit** (`not mere honest error, nor ordinarily credibility excess`), tracking marginalized knowers across domains.',
+        },
+        {
+          id: 'u4_c3',
+          name: 'Integrating Recognition, Narrative Repair & Epistemic Justice Across Disability Philosophy',
+          tier: 'Expert',
+          layer1_whatIsIt:
+            'Synthesizing Units 1–4 reveals a profound structural unity: **metaphysical theories of personhood (`Unit 1`), embodied and extended disabled agency (`Unit 2`), narrative politics (`Unit 3`), and recognition/epistemic justice (`Unit 4`) cannot be sealed in separate boxes**. **Taylor’s (`1992`)** dialogical recognition and **Fricker’s (`2007`, Chs. 1–2)** critique of testimonial injustice explain *why* ableist models of personhood (`Locke’s solo reflection, normalizing function`) persist politically and how virtuous listening, accessible institutions, and counterstories dismantle them.',
+          layer2_whyItMattersAndAnalogy:
+            'Imagine trying to solve a three-legged puzzle by looking at only one leg: *(1)* Suppose **Locke/Korsgaard** say personhood depends on rational self-interpretation; *(2)* **Wendell & Lindemann** show society feeds disabled people demeaning scripts (`“rejected body,” “master narratives”`) that undermine self-respect; *(3)* **Fricker & Taylor** reveal *why* when disabled people speak back (`offering counterstories or first-person bodily knowledge`), ableist listeners assign them a **credibility deficit** (`testimonial injustice`) and **misrecognize** their difference as mere deficiency (`failing the politics of difference`)! Fixing only private attitudes without changing institutional credibility and recognition practices leaves the cycle intact.',
+          layer3_deepMechanism:
+            'Map the exact cross-unit feedback loop uniting all four units of DSE 68:\n**(1) Metaphysics Meets Politics (`Unit 1 ↔ Unit 2/3`):** Classical theories that anchor personhood exclusively in solo memory (`Locke`), purely individual psychological continuity (`Parfit`), or unaided rational self-legislation (`Korsgaard`) implicitly model the subject as able-bodied and cognitively standardized. **Kittay (`2005`)**, **Wieseler (`2015`)**, and **Gallagher (`2019`)** relocate personhood inside **embodied, relational, and tool/care-extended systems**.\n**(2) Politics Meets Epistemology (`Unit 3 ↔ Unit 4`):** **Lindemann’s (`2001`)** *counterstories* succeed **only if** listeners overcome **Fricker’s (`2007`)** *identity-prejudicial credibility deficit*! If a dominant medical or legal audience dismisses disabled counterstories via tracker prejudices (`Wendell 1996, Ch. 7`), narrative repair stalls at the gate—requiring **virtuous testimonial justice** (`critically correcting one’s own prejudicial credibility judgments`) paired with **Taylor’s (`1992`) politics of difference** (`recognizing disabled embodiment without forcing assimilation to able-bodied norms`).',
+          layer4_dialecticalObjections:
+            'A tough methodological challenge arises between **Davis (`2002`)** and **Taylor (`1992`)**: *“Does Taylor’s call to recognize distinct cultural/group identities clash with Davis’s Dismodernist declaration of ‘the end of identity politics’?”* Resolved cleanly: Taylor warns against **difference-blind uniformity** (`erasing concrete bodily/cultural needs under fake neutrality`), whereas Davis warns against **rigid essentialism** (`treating disability as one fixed club`). Read together with **Silvers**, they yield **non-essentialist recognition**: honor real embodied differences and distributed dependencies *without* locking anyone into a monolithic stereotype.',
+          layer5_expertFrontierAndTrap:
+            '**Expert Essay Integration (`Units 1–4`):** When answering 20-mark synthesis questions in DSE 68, trace the **causal chain explicitly**: *Normalizing metaphysics (`Locke/Boorse-style norms`) → Social exclusion & rejected body (`Silvers/Wendell`) → Damaged narrative agency (`Lindemann`) → Dialogical misrecognition & testimonial credibility deficit (`Taylor/Fricker`)*—and show how **relational personhood (`Kittay`), extended agency (`Gallagher`), dismodernism (`Davis`), counterstories (`Lindemann`), and epistemic justice (`Fricker`)** form one coherent counter-architecture!',
+          primarySource: 'Charles Taylor (1992); Miranda Fricker (2007), Chs. 1–2; cross-reading Kittay (2005), Wendell (1996), Lindemann (2001), Davis (2002)',
+          recallAnchor:
+            '**DSE 68 Grand Synthesis:** **Metaphysics (`Locke/Parfit/Korsgaard`)** meets **Relational/Extended Disability (`Kittay/Wieseler/Silvers/Gallagher`)**, **Narrative & Dismodernist Politics (`Wendell/Davis/Lindemann`)**, and **Recognition/Epistemic Justice (`Taylor/Fricker`)**.',
+        },
+      ],
+      argumentReconstructions: [
+        {
+          id: 'u4_a1',
+          title: 'Taylor’s Dialogical Harm Argument for the Politics of Difference',
+          proponent: 'Charles Taylor',
+          sourceWork: 'The Politics of Recognition (1992)',
+          premises: [
+            'P1 (`Dialogical Selfhood`): Human identity is not forged monologically inside an isolated mind; it is developed dialogically through language, gesture, and recognition by significant others and wider society.',
+            'P2 (`Harm of Misrecognition`): When social institutions or dominant groups mirror back a demeaning, inferior, or homogenizing image of a marginalized group (`non-recognition or misrecognition`), that distortion inflicts genuine psychological and moral harm—imprisoning subjects in degraded self-conceptions.',
+            'P3 (`Limits of Difference-Blind Neutrality`): A purely “difference-blind” Politics of Equal Dignity, by imposing one allegedly neutral standard (`which covertly reflects the dominant group’s culture or able-bodied norms`), forces minorities and disabled persons to assimilate at the cost of authentic identity.',
+          ],
+          bridgeRule:
+            'If equal respect requires avoiding institutional misrecognition of dialogically formed identities, then public justice must supplement identical universal rights with active acknowledgment of distinct needs and identities.',
+          conclusion:
+            '⊢ Genuine equal respect demands a **Politics of Difference** alongside Equal Dignity—recognizing and accommodating distinct lived identities rather than enforcing homogenizing uniformity.',
+          classicObjection:
+            'Critics argue the Politics of Difference risks locking individuals into rigid group stereotypes (`essentialism`) and undermining universal civic solidarity.',
+          counterReply:
+            'Taylor stresses recognition of difference must remain open to internal diversity and equal human dignity (`never licensing cultural oppression of sub-members`), acting as a corrective against fake “neutrality” rather than abandoning universal human rights.',
+        },
+        {
+          id: 'u4_a2',
+          title: 'Fricker’s Identity-Prejudicial Credibility Deficit Argument',
+          proponent: 'Miranda Fricker',
+          sourceWork: 'Epistemic Injustice (2007), Chs. 1–2',
+          premises: [
+            'P1 (`Social & Identity Power`): Human testimony operates within networks of **identity power**, wherein shared cultural stereotypes (`held in the social imagination even without conscious malice`) shape whose words sound credible.',
+            'P2 (`Prejudicial Credibility Deficit`): When a listener’s negative identity prejudice against a speaker’s social group (`e.g., disabled, female, racialized speakers`) causes the listener to assign less credibility than the speaker’s evidence deserves, the speaker suffers an **identity-prejudicial credibility deficit**.',
+            'P3 (`Epistemic Capacity as Core to Personhood`): Being able to give knowledge to others and be believed on rational evidence is fundamental to human rationality and social agency; degrading someone in their capacity as a knower treats them as less than a full epistemic subject.',
+          ],
+          bridgeRule:
+            'A credibility deficit caused by identity prejudice—unlike innocent epistemic error or non-prejudicial luck—wrongs the speaker intrinsically as a knower and produces cascading practical harms (`systematic tracker prejudice`).',
+          conclusion:
+            '⊢ **Testimonial injustice** (`an identity-prejudicial credibility deficit`) is a distinct moral and epistemic wrong that demands cultivating the virtue of **testimonial justice** (`critical self-awareness neutralizing prejudice`).',
+          classicObjection:
+            'Could “credibility excess” (`believing a privileged speaker too readily`) equally count as testimonial injustice, or aren’t credibility judgments simply private cognitive errors rather than injustices?',
+          counterReply:
+            'Fricker (`Chs. 1–2`) argues credibility excess does not ordinarily wrong the recipient as a knower (`though it distorts inquiry`), whereas prejudicial deficit systematically excludes marginalized speakers—and because it stems from culpable or structurally entrenched **identity prejudice**, it is a genuine *injustice*, not innocent cognitive luck.',
+        },
+      ],
+      technicalLexicon: [
+        {
+          term: 'Dialogical Identity & Misrecognition',
+          tradition: 'Communitarian Political Philosophy (Charles Taylor)',
+          literalMeaning: 'Selfhood formed through dialogue (*dia-logos*), vulnerable to distorted reflection.',
+          technicalMeaning:
+            'Taylor’s (`1992`) thesis that human identity is shaped interactively with others; **misrecognition** occurs when dominant society reflects a demeaning or invisible image back onto a group, inflicting real moral and psychological oppression.',
+          contrastTerm: 'Monological Atomistic Selfhood',
+          sourceAnchor: 'Taylor (1992), The Politics of Recognition',
+        },
+        {
+          term: 'Politics of Equal Dignity vs. Politics of Difference',
+          tradition: 'Political Philosophy (Charles Taylor)',
+          literalMeaning: 'Universal identical rights versus differentiated recognition of particularity.',
+          technicalMeaning:
+            'Two competing yet linked extensions of modern dignity: **Equal Dignity** treats citizens through difference-blind universal rules; **Politics of Difference** insists genuine equality requires recognizing and accommodating distinct identities and needs.',
+          contrastTerm: 'Pre-Modern Hierarchical Honor',
+          sourceAnchor: 'Taylor (1992), The Politics of Recognition',
+        },
+        {
+          term: 'Identity Power',
+          tradition: 'Social Epistemology (Miranda Fricker)',
+          literalMeaning: 'Social power operating specifically through shared conceptions of social identity.',
+          technicalMeaning:
+            'A form of agential or structural power (`Fricker 2007, Ch. 1`) that relies on shared imaginative stereotypes of social groups (`gender, race, disability`) to silence speakers or deflate their credibility without requiring explicit coercion or conscious hatred.',
+          contrastTerm: 'Purely Material / Physical Coercion',
+          sourceAnchor: 'Fricker (2007), Epistemic Injustice, Ch. 1',
+        },
+        {
+          term: 'Testimonial Injustice',
+          tradition: 'Social Epistemology (Miranda Fricker)',
+          literalMeaning: 'Unfairness suffered specifically in one’s capacity to give testimony.',
+          technicalMeaning:
+            'An **identity-prejudicial credibility deficit** (`Fricker 2007, Ch. 2`) in which prejudice causes a hearer to give deflated credibility to a speaker’s word, wronging her intrinsically as a knower and often tracking her systematically across social domains.',
+          contrastTerm: 'Innocent Epistemic Error / Credibility Excess',
+          sourceAnchor: 'Fricker (2007), Epistemic Injustice, Ch. 2',
+        },
+      ],
+    },
+  ],
+  assessments: {
+    mcqs: [
+      // --- UNIT 1 (Targets: 0, 1, 2, 3, 0) ---
+      {
+        id: 'u1_q1',
+        unitNumber: 1,
+        tier: 'Basic',
+        questionType: 'Primary-Text',
+        topic: 'Locke (1694): Forensic Personhood vs. Man and Substance',
+        sourceAnchor: 'John Locke (1694), Essay Concerning Human Understanding, Book II, Ch. 27',
+        stem: 'In **Book II, Chapter 27** of *An Essay Concerning Human Understanding* (`1694`), why does **John Locke** call *person* a **“forensic term”** rather than reducing personal identity to biological humanity (*“man”*) or immaterial soul-substance?',
+        options: [
+          'Because personal identity tracks **conscious self-appropriation of past actions**, which directly grounds moral and legal accountability (`praise, blame, reward, and punishment`) even if body or underlying substance changes (`Prince and Cobbler`).',
+          'Because only trained Roman lawyers and court magistrates qualify as persons under Lockean empiricism.',
+          'Because Locke proved empirically that an immaterial Cartesian soul can never inhabit a physical human body.',
+          'Because biological organisms (“men”) lack any unified principle of life across metabolic change.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'Locke explicitly distinguishes **substance**, **man** (`same organized living body`), and **person** (`thinking intelligent being with reason and reflection`). Calling *person* a **forensic term** ties personal identity to conscious ownership of past deeds (`Prince in Cobbler’s body`), making moral/legal accountability coherent.',
+        teachingTakeaway:
+          '**Locke (`Essay` II.27):** **Forensic personhood** follows **extended consciousness**, not bare DNA/flesh (`“man”`) or unknowable soul-substance.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Literal Etymology Trap',
+            whyTempting: '“Forensic” derives from the Latin *forum* (law court), tempting a narrow occupational reading.',
+            refutation: 'Locke uses “forensic” philosophically to explain how moral/legal responsibility attaches to *all* reflective conscious agents, not solely lawyers.',
+          },
+          2: {
+            trapName: 'Anti-Dualist Overstatement',
+            whyTempting: 'Locke denies knowing whether thinking is immaterial or material, which sounds like anti-dualism.',
+            refutation: 'Locke remains agnostic about underlying substance; his point is that *even if* an immaterial soul existed, identity of soul without shared consciousness would not make the same *person*.',
+          },
+          3: {
+            trapName: 'Confusing Mass of Matter with Organism',
+            whyTempting: 'Locke says a *mass of matter* changes identity when one atom changes.',
+            refutation: 'Locke explicitly holds that living oaks and human animals (*“men”*) DO maintain identity across metabolic turnover through one continuing organization of life.',
+          },
+        },
+      },
+      {
+        id: 'u1_q2',
+        unitNumber: 1,
+        tier: 'Intermediate',
+        questionType: 'Conceptual',
+        topic: 'Derek Parfit (1984): Reductionism & Psychological Continuity vs. Connectedness',
+        sourceAnchor: 'Derek Parfit (1984), Reasons and Persons, Part III, Chs. 10–11',
+        stem: 'Which statement accurately captures **Derek Parfit’s (`1984`) Reductionist** distinction between **psychological connectedness** and **psychological continuity** in *Reasons and Persons* (`Chs. 10–11`)?',
+        options: [
+          'Psychological connectedness is strictly all-or-nothing and transitive, whereas psychological continuity admits of degrees.',
+          'Psychological connectedness consists of direct psychological links (`admitting of degrees and failing transitivity`), whereas psychological continuity is the holding of overlapping chains of strong connectedness (`making it transitive`).',
+          'Both connectedness and continuity require an indivisible non-physical **Further Fact** (`Cartesian Ego`) to stay determinate.',
+          'Parfitian Reductionism is identical to Eliminativism: it asserts that persons do not exist at all.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Verbatim **Parfit (`1984`, Ch. 10)**: direct memories, intentions, and character links (**connectedness**) hold to greater or lesser degrees and fail transitivity; **continuity** bridges gaps via overlapping chains of strong connectedness (`A → B → C`), restoring transitivity without needing a Cartesian **Further Fact**.',
+        teachingTakeaway:
+          '**Parfit’s Toolkit:** **Connectedness** = direct (`degrees, non-transitive`); **Continuity** = overlapping chains (`transitive`); **Reductionism** = no **Further Fact**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Reversed Relation Trap',
+            whyTempting: 'Both terms begin with “psychological” and appear side by side in Ch. 10.',
+            refutation: 'It is *connectedness* that admits degrees (`strong over a day, weak over decades`) and fails transitivity, whereas *continuity* runs along overlapping chains.',
+          },
+          2: {
+            trapName: 'Non-Reductionist Confusion',
+            whyTempting: 'Students associate “Further Fact” with Parfit because he discusses it extensively.',
+            refutation: 'Parfit *rejects* the Non-Reductionist “Further Fact” (`Cartesian Ego`); Reductionism explains persons solely via impersonal physical and psychological facts.',
+          },
+          3: {
+            trapName: 'Reductionism vs. Eliminativism Conflation',
+            whyTempting: '“Persons are nothing over and above brain and mental events” sounds like saying persons aren’t real.',
+            refutation: 'Parfit explicitly compares persons to nations or clubs: reducing to citizens/institutions does *not* make them illusory or non-existent.',
+          },
+        },
+      },
+      {
+        id: 'u1_q3',
+        unitNumber: 1,
+        tier: 'Advanced',
+        questionType: 'Formal-Logic',
+        topic: 'Parfit’s Fission Logic & Identity vs. Relation R',
+        sourceAnchor: 'Derek Parfit (1984), Reasons and Persons, Ch. 12',
+        stem: 'Consider the formal structure of **Parfit’s Fission Case (`Ch. 12`)**: Original person `P` has both brain hemispheres transplanted into two separate bodies `L` and `R`, such that `L` and `R` each stand in full **Relation R** to `P`, yet `L ≠ R`. Assuming numerical identity (`=`) is **transitive and symmetric**, which inference follows rigorously?',
+        options: [
+          '`P = L` AND `P = R`, proving numerical identity is a one-to-many relation.',
+          'Since `P` cannot be identical to both `L` and `R`, splitting into two Relation-R branches is literally equivalent to `P`’s death.',
+          '`¬(P = L ∧ P = R)` holds by transitivity of `=`; yet because single-hemisphere survival (`P` having Relation R to one branch) preserves everything valuable, **strict numerical identity (`=`) is NOT what matters in survival**—**Relation R** is.',
+          'Neither `L` nor `R` possesses any psychological connectedness to `P`.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'By symmetry and transitivity of numerical identity (`=`), if `P = L` and `P = R`, then `L = R`—contradicting `L ≠ R`! Since both branches are symmetrical, `P` is identical to neither (`or indeterminate`), yet double success cannot be worse than single-hemisphere survival—proving **Relation R**, not 1:1 identity, is what matters.',
+        teachingTakeaway:
+          '**Fission Logic (`Parfit Ch. 12`):** `(P=L ∧ P=R) → (L=R)` contradicts `L≠R`; **Double Success ≠ Death** ⇒ **Identity ≠ What Matters**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Logic Violation',
+            whyTempting: 'Both `L` and `R` feel equally like `P` from the inside.',
+            refutation: 'Strict numerical identity (`=`) is logically one-to-one (`transitive and symmetric`); two numerically distinct bodies cannot both equal `P`.',
+          },
+          1: {
+            trapName: 'Double-Success Paradox Trap',
+            whyTempting: 'If `P` isn’t strictly identical to `L` or `R`, it sounds like `P` ceased to exist.',
+            refutation: 'Parfit’s central move is denying that non-identity here equals death: how could preserving *two* psychological continuers be death when preserving *one* (`destroying the other`) counts as survival?',
+          },
+          3: {
+            trapName: 'Factual Misreading of Fission',
+            whyTempting: 'Assumes splitting halves destroys memory.',
+            refutation: 'The Fission case presupposes equipotent hemispheres so *both* `L` and `R` retain full **Relation R** to `P`.',
+          },
+        },
+      },
+      {
+        id: 'u1_q4',
+        unitNumber: 1,
+        tier: 'Advanced',
+        questionType: 'Assertion-Reason',
+        topic: 'Christine Korsgaard (2009): Practical Identity & Self-Constitution',
+        sourceAnchor: 'Christine Korsgaard (2009), Self-Constitution, Ch. 1',
+        stem: 'Evaluate the following **Assertion `[A]`** and **Reason `[R]`** regarding **Christine Korsgaard (`2009, Ch. 1`)**:\n**`[A]`:** Korsgaard argues that personal identity across time is fundamentally an ongoing practical achievement (`agential self-constitution`) rather than merely a passive metaphysical bundle observed from a third-person standpoint.\n**`[R]`:** Because you inhabit one body and must deliberate about what to do right now, the necessity of acting forces you to unify conflicting desires and cross-temporal commitments under normative practical identities.',
+        options: [
+          '`[A]` is true, but `[R]` is false because Korsgaard denies the body plays any role in agency.',
+          '`[A]` is false, because Korsgaard defends a Cartesian immaterial substance view against Parfit.',
+          '`[A]` and `[R]` are both true, yet `[R]` does NOT explain `[A]` because practical identities are strictly biological.',
+          'Both `[A]` and `[R]` are true, and `[R]` provides Korsgaard’s exact Kantian explanation of `[A]`.',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'In *Self-Constitution* (`2009, Ch. 1`), **Korsgaard** critiques **Parfit’s** spectator perspective by grounding personal unity in the **first-person practical standpoint**: having **one body** and facing the inescapable **necessity of action** compels you to constitute yourself as a unified agent via **practical identities**.',
+        teachingTakeaway:
+          '**Korsgaard (`2009, Ch. 1`):** **Necessity of action (`one body`)** ⇒ **Self-Constitution** under **Practical Identities**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Disembodied Kantian Stereotype',
+            whyTempting: 'Kantians are often misread as ignoring physical embodiment.',
+            refutation: 'Korsgaard explicitly emphasizes in Ch. 1 that *because you have only one body* through which to act, you must unify impulses into one agent.',
+          },
+          1: {
+            trapName: 'Substance Misattribution',
+            whyTempting: 'Opposing Parfit might make someone think Korsgaard reverts to a Cartesian ego.',
+            refutation: 'Korsgaard accepts Parfit’s rejection of a pre-existing Cartesian soul; she anchors unity in *normative agency*, not metaphysical substance.',
+          },
+          2: {
+            trapName: 'Category Mistake on Practical Identity',
+            whyTempting: 'Links body to purely biological identity.',
+            refutation: 'Practical identities (`friend, scholar, citizen, caregiver`) are *normative descriptions under which you value yourself*, not brute biological traits.',
+          },
+        },
+      },
+      {
+        id: 'u1_q5',
+        unitNumber: 1,
+        tier: 'Expert',
+        questionType: 'Multi-Statement',
+        topic: 'Cross-Thinker Synthesis: Locke, Parfit & Korsgaard',
+        sourceAnchor: 'Locke (1694) II.27; Parfit (1984) Chs. 10–12; Korsgaard (2009) Ch. 1',
+        stem: 'Consider the following statements comparing **Unit 1** thinkers:\n**I.** Thomas Reid’s *Brave Officer Paradox* threatens **Locke** when identity is equated with *direct* memory, whereas **Parfit** restores transitivity via overlapping chains of **psychological continuity**.\n**II.** **Locke** maintains that the same human animal (*“man”*) could fail to qualify as a *person* if it lacked reason and reflective self-consciousness.\n**III.** **Korsgaard (`2009`)** agrees with **Parfit (`1984`)** that asking about future survival is purely a descriptive empirical observation of brain traces, independent of practical deliberation.\nWhich statement(s) is/are **correct**?',
+        options: [
+          'Only I and II',
+          'Only II and III',
+          'Only I and III',
+          'I, II, and III',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          '**I** accurately states Reid’s transitivity critique of simple memory and Parfit’s overlapping-chain solution (`Ch. 10`). **II** accurately reflects Locke’s *man vs. person* distinction (`Essay` II.27). **III** is false: Korsgaard’s entire critique of Parfit is that personal unity arises from **first-person practical deliberation**, not passive empirical observation!',
+        teachingTakeaway:
+          '**Unit 1 Precision:** **Reid** breaks *direct* memory; **Parfit** chains continuity; **Locke** separates *man* from *person*; **Korsgaard** opposes Parfit’s spectator stance.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Missing Korsgaard’s Critique of Parfit',
+            whyTempting: 'Korsgaard does accept Parfit’s rejection of Cartesian souls, tempting agreement on III.',
+            refutation: 'Korsgaard sharply rejects Parfit’s third-person spectator view, arguing practical deliberation is what unifies the self.',
+          },
+          2: {
+            trapName: 'Overlooking Locke’s Man/Person Split',
+            whyTempting: 'Today “human” and “person” are used interchangeably in everyday speech.',
+            refutation: 'Locke explicitly separates *man* (`biological human organization`) from *person* (`rational reflective consciousness`).',
+          },
+          3: {
+            trapName: 'Blanket Endorsement Trap',
+            whyTempting: 'I and II look clearly true, tempting selection of all three.',
+            refutation: 'Statement III reverses Korsgaard’s core thesis in *Self-Constitution* Ch. 1.',
+          },
+        },
+      },
+
+      // --- UNIT 2 (Targets: 1, 2, 3, 0, 1) ---
+      {
+        id: 'u2_q1',
+        unitNumber: 2,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Eva Feder Kittay (2005): Relational Moral Personhood',
+        sourceAnchor: 'Eva Feder Kittay (2005), "At the margins of moral personhood", Ethics, 116(1), 100–131',
+        stem: 'In *“At the Margins of Moral Personhood”* (`2005`), what fundamental flaw does **Eva Feder Kittay** expose in Neo-Lockean and utilitarian bioethical criteria (`such as Peter Singer’s and Jeff McMahan’s`) that base moral status solely on advanced cognitive capacities?',
+        options: [
+          'They wrongly grant moral standing to nonhuman animals and should deny animals any protection.',
+          'By treating solitary abstract rationality and self-consciousness as the sole gatekeepers of moral personhood, they strip full moral equality from humans with profound cognitive disabilities (`such as Kittay’s daughter Sesha`), overlooking how **embodied human relationality and care** ground moral standing.',
+          'They argue that DNA sequencing alone proves who counts as a moral person.',
+          'They fail to realize that people with profound cognitive disabilities always possess hidden propositional speech.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Kittay (`2005`) critiques the hyper-individualist cognitive checklist (`rationality, linguistic reflection`) used to marginalize profoundly intellectually disabled humans. Grounding moral personhood in **relationality, dependency, and human kinship** (*“some mother’s child”*) secures full moral equality without denying care toward animals.',
+        teachingTakeaway:
+          '**Kittay (`2005`):** Moral personhood rests on **embodied relationality and care**, not solo cognitive IQ thresholds.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'False Dichotomy (`Humans vs. Animals`)',
+            whyTempting: 'Singer and McMahan compare cognitively disabled humans with chimpanzees/pigs.',
+            refutation: 'Kittay explicitly rejects harming animals; she opposes *downgrading* cognitively disabled humans below full human moral equality.',
+          },
+          2: {
+            trapName: 'Crude Biological Essentialism Trap',
+            whyTempting: 'Confuses Kittay’s defense of human moral status with Singer’s accusation of “speciesism.”',
+            refutation: 'Kittay grounds personhood in **relational practices of care and human interdependence**, not mere DNA molecules.',
+          },
+          3: {
+            trapName: 'Overclaiming Propositional Speech',
+            whyTempting: 'Tries to rescue disabled status by forcing them into cognitive norms.',
+            refutation: 'Kittay openly recognizes Sesha lacks propositional speech and abstract reasoning—her whole point is that **joy, love, and relational embodiment suffice without solo linguistic reason**!',
+          },
+        },
+      },
+      {
+        id: 'u2_q2',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        questionType: 'Assertion-Reason',
+        topic: 'Anita Silvers (1998/2022): Critique of Normalizing Function',
+        sourceAnchor: 'Anita Silvers (1998/2022), "A fatal attraction to normalizing"',
+        stem: 'Assess **Assertion `[A]`** and **Reason `[R]`** on **Anita Silvers (`1998/2022`)**:\n**`[A]`:** Silvers warns against treating disability strictly as an individual biological deviation from **“species-typical normal functioning.”**\n**`[R]`:** Benchmarking justice against statistical species norms conflates typicality with normative superiority, disguises accessible vs. hostile architectural design as natural necessity, and pressures disabled people toward compulsory “normalizing” fixes rather than accommodating diverse modes of functioning.',
+        options: [
+          '`[A]` is true, but `[R]` is false because Silvers supports prioritizing surgical normalization over environmental access.',
+          '`[A]` is false, because Silvers defends Christopher Boorse’s and Norman Daniels’s species-typical functioning model.',
+          'Both `[A]` and `[R]` are true, and `[R]` accurately articulates Silvers’s critique of the “fatal attraction to normalizing.”',
+          '`[A]` and `[R]` are both false because statistical averages never influence healthcare or architecture.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Silvers (`1998/2022`) targets the bioethical lure of **species-typical functioning** (`Daniels/Boorse`): treating majority modes (`walking, hearing`) as mandatory norms misattributes exclusion caused by unaccommodating environments (`stairs, uncaptioned media`) to individual defect.',
+        teachingTakeaway:
+          '**Silvers (`1998/2022`):** **Statistical typicality ≠ normative superiority**; alternative modes of functioning (`rolling, signing`) expose normalizing bias.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Medical Model Inversion',
+            whyTempting: 'Many bioethicists do prioritize medical normalization.',
+            refutation: 'Silvers’s entire thesis criticizes compulsory “normalizing” in favor of environmental redesign and functional plurality.',
+          },
+          1: {
+            trapName: 'Misattributed Ally Trap',
+            whyTempting: 'Boorse and Daniels are key names in the species-typical function debate.',
+            refutation: 'Silvers is *critiquing*—not defending—the species-typical normal functioning paradigm.',
+          },
+          3: {
+            trapName: 'Implausible Denial',
+            whyTempting: 'Dismisses the entire premise of bioethics.',
+            refutation: 'Species-typical norms deeply shape medical resource allocation, legal definitions, and built environments.',
+          },
+        },
+      },
+      {
+        id: 'u2_q3',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Christine Wieseler (2015): Personal Identity & The Disabled Self',
+        sourceAnchor: 'Christine Wieseler (2015), "Personal identity and the disabled self", Philosophical Topics, 43, 177–199',
+        stem: 'In *“Personal Identity and the Disabled Self”* (`2015`), what central corrective does **Christine Wieseler** bring to mainstream philosophical theories of personal identity?',
+        options: [
+          'She argues that acquired physical disability automatically breaks psychological continuity and creates a numerically distinct second person.',
+          'She defends Lockean disembodied memory as fully adequate for explaining disabled lived experience.',
+          'She claims disability is strictly a superficial linguistic label with zero impact on bodily habits or self-understanding.',
+          'She demonstrates that personal identity is fundamentally **embodied and socially situated**, criticizing both disembodied psychological views (`which ignore bodily transformation`) and ableist medical/cultural splits (`that alienate the “real self” from the disabled body`).',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Wieseler (`2015`) bridges phenomenology and analytic identity theory: bodily and cognitive impairments reshape lived habits, temporal orientation, and social intersubjectivity—refuting both disembodied mentalism and ableist narratives that treat disability as an alien prison or identity destruction.',
+        teachingTakeaway:
+          '**Wieseler (`2015`):** Disabled selfhood is **embodied and socially situated**, refusing both disembodied Lockeanism and medical alienation.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Tragic Rupture Myth',
+            whyTempting: 'Ableist culture often says an accident “killed the old person.”',
+            refutation: 'Wieseler explicitly critiques cultural tropes that treat disability onset as annihilation of the authentic self.',
+          },
+          1: {
+            trapName: 'Disembodied Mentalism Trap',
+            whyTempting: 'Locke is a foundational reading in Unit 1.',
+            refutation: 'Wieseler shows pure psychological continuity misses how lived embodiment and ableist social reception constitute self-identity.',
+          },
+          2: {
+            trapName: 'Hyper-Nominalist Erasure',
+            whyTempting: 'Tries to avoid stigma by pretending bodily difference doesn’t affect identity.',
+            refutation: 'Wieseler affirms bodily impairment genuinely matters to lived agency and identity without constituting sheer tragedy.',
+          },
+        },
+      },
+      {
+        id: 'u2_q4',
+        unitNumber: 2,
+        tier: 'Advanced',
+        questionType: 'Multi-Statement',
+        topic: 'Shaun Gallagher (2019): Extended Mind, Enactivism & Disability',
+        sourceAnchor: 'Shaun Gallagher (2019), "The extended mind and disability", pp. 81–92',
+        stem: 'Examine these claims about **Shaun Gallagher’s (`2019`)** *“The Extended Mind and Disability”*:\n**I.** Building on **Clark & Chalmers (`1998`)** and **enactivism**, Gallagher argues tools like canes, prosthetics, and communication devices can become **constitutively coupled** into a disabled person’s cognitive and agential system.\n**II.** Gallagher extends cognition beyond artifacts to **socially extended institutions and interpersonal caregiving**, showing supported decision-making can realize genuine agency.\n**III.** Consequently, withholding accessible environments or assistive tools harms not merely physical comfort, but the disabled agent’s **extended mind and autonomy**.\nWhich claim(s) hold accurately?',
+        options: [
+          'I, II, and III',
+          'Only I and II',
+          'Only II and III',
+          'Only I',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'All three statements capture Gallagher (`2019, pp. 81–92`): enactive tool incorporation (`I`), the **socially extended mind** across care networks and institutions (`II`), and the political-ethical consequence that disabling environments restrict extended cognition and agency itself (`III`).',
+        teachingTakeaway:
+          '**Gallagher (`2019`):** **Tool incorporation + Social institutions** = **Extended Disability Agency**; accessibility is cognitive/agential justice.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Apolitical Cognitive Science Trap',
+            whyTempting: 'Classic Clark & Chalmers (1998) was mostly metaphysical/cognitive.',
+            refutation: 'Gallagher (2019) explicitly draws out the *ethical and disability-justice implications* of inaccessible design for extended agency (III).',
+          },
+          2: {
+            trapName: 'Artifact Exclusion Error',
+            whyTempting: 'Separates social mind from physical tools.',
+            refutation: 'Gallagher integrates *both* sensory-motor artifacts (`canes, wheelchairs, AAC`) and social institutions.',
+          },
+          3: {
+            trapName: 'Narrow Clark–Chalmers Reading',
+            whyTempting: 'Remembering only Otto’s notebook from Clark & Chalmers.',
+            refutation: 'Gallagher’s signature advance in *The Routledge Handbook* is widening extended mind to *socially extended caregiving and institutions* (II & III).',
+          },
+        },
+      },
+      {
+        id: 'u2_q5',
+        unitNumber: 2,
+        tier: 'Expert',
+        questionType: 'Formal-Logic',
+        topic: 'Testing Capacity-Threshold Arguments (`Kittay vs. Singer/McMahan`)',
+        sourceAnchor: 'Kittay (2005), Ethics, 116(1), 100–131',
+        stem: 'Consider the bioethical argument Kittay (`2005`) challenges:\n`P1`: Full moral personhood belongs exclusively to beings possessing intrinsic cognitive threshold `C` (`rational self-awareness, propositional future-planning`).\n`P2`: Profoundly cognitively disabled humans (`D`) lack `C`, whereas certain nonhuman animals (`A`) possess higher cognitive capacities than `D`.\n`Conclusion`: `A` holds equal or higher moral standing than `D` (`denying D full personhood`).\nHow does **Eva Feder Kittay (`2005`)** logically dismantle this inference without endorsing cruelty to animals?',
+        options: [
+          'She accepts `P1` (`exclusive threshold C`) and tries to prove `D` secretly passes IQ tests.',
+          'She **rejects `P1`** via a *reductio* and positive alternative: moral personhood is **not** exhausted by solo cognitive threshold `C`, because relational human vulnerability and care (`R`) ground full moral standing for `D`, blocking the comparative demotion of `D` while leaving independent moral duties toward `A` intact.',
+          'She accepts the Conclusion and argues parents simply override morality through emotional bias.',
+          'She denies `P2` by claiming animals possess zero cognitive capacities.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'Logically, Kittay attacks **`P1`** (the claim that solo cognitive threshold `C` is the *necessary* and *sole* ground of moral personhood). Replacing `P1` with relational moral membership (`R`) secures `D`’s full personhood without needing either to inflate `D`’s test scores or to demean animals (`A`).',
+        teachingTakeaway:
+          '**Logical Precision (`Kittay 2005`):** Reject **`P1` (monopoly of solo cognitive threshold `C`)**, not by pretending `D` has `C` nor by attacking animals `A`, but by grounding dignity in **relationality (`R`)**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Playing on Opponent’s Terms',
+            whyTempting: 'Defenders often try to prove disabled people *do* meet standard IQ/cognitive tests.',
+            refutation: 'Kittay’s radical strength is confronting cases like Sesha where `C` is genuinely absent—showing *`P1` itself* is ableist.',
+          },
+          2: {
+            trapName: 'Sentimentalism Reduction Trap',
+            whyTempting: 'Critics accuse care ethics of replacing reason with maternal emotion.',
+            refutation: 'Kittay explicitly argues relationality and care generate *objective universal moral obligations*, not mere personal bias.',
+          },
+          3: {
+            trapName: 'Anti-Animal Denial',
+            whyTempting: 'Assumes defending humans requires denying animal cognition.',
+            refutation: 'Kittay grants animal capacities and animal welfare; she rejects *only* the capacity-threshold monopoly `P1`.',
+          },
+        },
+      },
+
+      // --- UNIT 3 (Targets: 2, 3, 0, 1, 2) ---
+      {
+        id: 'u3_q1',
+        unitNumber: 3,
+        tier: 'Basic',
+        questionType: 'Primary-Text',
+        topic: 'Susan Wendell (1996): The Rejected Body & Social Construction',
+        sourceAnchor: 'Susan Wendell (1996), The Rejected Body, Chs. 3 & 7',
+        stem: 'In *The Rejected Body* (`1996`, Chs. 3 & 7), what does **Susan Wendell** mean by **“the rejected body”**, and how does she balance social construction with lived pain?',
+        options: [
+          '“The rejected body” refers solely to artificial prosthetics discarded after surgical failure, and she claims bodily pain is 100% socially invented.',
+          'She argues that architectural ramps completely eliminate every form of suffering caused by chronic illness.',
+          '“The rejected body” denotes bodily realities of **pain, fatigue, frailty, and imperfection** pushed out of public consciousness by cultural **myths of bodily control**; while society constructs **disability** via hostile pace and norms (`Ch. 3`), Wendell insists lived **impairment and bodily suffering remain real** and warrant epistemic respect against medical dismissal (`Ch. 7`).',
+          'She holds that medical doctors always possess infallible epistemic authority over patients’ firsthand bodily sensations.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Wendell (`1996, Chs. 3 & 7`) refuses both medical biological reductionism *and* extreme social constructionism that erases pain: society constructs disability through inaccessible spaces and unrealistic pace-of-life standards, yet real physical pain and fatigue—stigmatized as “the rejected body”—must be acknowledged alongside patients’ firsthand bodily knowledge.',
+        teachingTakeaway:
+          '**Wendell (`1996`):** **Social barriers construct disability (`Ch. 3`)**, yet **pain/fatigue (`the rejected body`) are real** and deserve epistemic authority over medical monopoly (`Ch. 7`).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Hyper-Constructionist Distortion',
+            whyTempting: 'Social-model rhetoric sometimes sounds like “nothing physical is limiting.”',
+            refutation: 'Wendell famously criticizes ignoring chronic pain and fatigue; she affirms bodily limits are real even after ramps are built.',
+          },
+          1: {
+            trapName: 'Purely Architectural Cure Myth',
+            whyTempting: 'Ramps are the classic symbol of the social model.',
+            refutation: 'Wendell highlights chronic illness (`ME/fatigue, pain`) specifically to show ramps alone don’t erase fatigue or eliminate need for flexible rest and care.',
+          },
+          3: {
+            trapName: 'Medical Authority Reversal',
+            whyTempting: 'Society typically treats physicians as infallible.',
+            refutation: 'Ch. 7 explicitly critiques medicine’s **cognitive and social authority** when it dismisses patient testimony lacking tidy diagnostic tests.',
+          },
+        },
+      },
+      {
+        id: 'u3_q2',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        questionType: 'Conceptual',
+        topic: 'Lennard J. Davis (2002): Dismodernism vs. Identity Politics',
+        sourceAnchor: 'Lennard J. Davis (2002), "The end of identity politics and the beginning of dismodernism", pp. 231–242',
+        stem: 'Why does **Lennard J. Davis (`2002`)** propose **Dismodernism** as marking “the end of identity politics”?',
+        options: [
+          'Because he thinks disabled citizens no longer face discrimination and should abandon all political advocacy.',
+          'Because he believes biological race and gender never existed socially, whereas physical normalcy is permanent and universal.',
+          'Because Dismodernism returns to pre-modern Cartesian dualism to separate mind from impaired body.',
+          'Because disability exposes the instability of rigid, essentialist group boundaries and the myth of the independent, whole liberal subject—inaugurating an ethics centered on **universal human partiality, bodily variation, and interdependence**.',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'In Davis (`2002`), disability is the unstable, porous category that undermines essentialist identity politics (`which treats groups as fixed essences modeled on autonomous whole subjects`). **Dismodernism** takes interdependence, prosthetic mediation, and non-standard embodiment as the universal baseline.',
+        teachingTakeaway:
+          '**Davis (`2002`):** **Dismodernism** = not abandoning disability justice, but replacing **autonomous-subject essentialism** with **universal partiality and interdependence**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Conservative Title Misreading',
+            whyTempting: '“The end of identity politics” sounds like right-wing anti-civil-rights rhetoric.',
+            refutation: 'Davis writes from inside disability studies to *deepen* accessibility by making interdependence—not ableist autonomy—the universal political norm.',
+          },
+          1: {
+            trapName: 'Inverted Premise Trap',
+            whyTempting: 'Mentions race, gender, and normalcy.',
+            refutation: 'Davis specifically argues that **able-bodied normalcy**—not disability—is the fragile historical fiction.',
+          },
+          2: {
+            trapName: 'Cartesian Regression Trap',
+            whyTempting: 'Links “dis-” with disembodied dualism.',
+            refutation: 'Dismodernism centers *embodied partiality and prosthetic materiality*, the opposite of disembodied Cartesianism.',
+          },
+        },
+      },
+      {
+        id: 'u3_q3',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        questionType: 'Multi-Statement',
+        topic: 'Anita Silvers: Who Are We? Who Are We Not?',
+        sourceAnchor: 'Anita Silvers, "People with disabilities: Who are we? Who are we not?", Oxford Handbook of Practical Ethics, pp. 300–318',
+        stem: 'Evaluate the following statements about **Anita Silvers’s** essay *“People with Disabilities: Who Are We? Who Are We Not?”*:\n**I.** Silvers highlights how difficult it is to draw group boundaries around “people with disabilities” because impairments are enormously heterogeneous and historically shifting.\n**II.** Silvers warns that defining disabled identity strictly by biological deficits reduces people to medical objects, while dissolving the category completely weakens targeted anti-discrimination protections.\n**III.** Silvers concludes that every disabled person shares a single uniform cultural language (`like Deaf culture`) that separates them biologically from all non-disabled people.\nWhich statement(s) is/are **accurate**?',
+        options: [
+          'Only I and II',
+          'Only II and III',
+          'Only I and III',
+          'I, II, and III',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          '**I** and **II** capture Silvers’s central boundary dilemma (`pp. 300–318`): avoiding both medical-deficit pathologizing and total dissolution of civil-rights categories, despite wide bodily heterogeneity. **III** is false—Silvers emphasizes that unlike many ethnic/linguistic groups, most disabled people do *not* share one uniform biology or culture.',
+        teachingTakeaway:
+          '**Silvers (`Who are we?`):** Disability is **heterogeneous (`no single biological/cultural essence`)**, yet needs **socially grounded anti-discrimination boundaries**.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Uniform Disability Culture Myth',
+            whyTempting: 'Deaf culture *is* a distinct linguistic community, tempting generalization to all disabilities.',
+            refutation: 'Silvers explicitly contrasts Deaf linguistic solidarity with the vast heterogeneity across mobility, sensory, chronic, and cognitive impairments.',
+          },
+          2: {
+            trapName: 'Missing Legal-Boundary Caution',
+            whyTempting: 'Overlooks II.',
+            refutation: 'Silvers analyzes civil-rights classification (`like the ADA`) precisely because medical vs. social definitions carry high legal stakes.',
+          },
+          3: {
+            trapName: 'All-True Temptation',
+            whyTempting: 'I and II are accurate, hiding III’s biological-essence error.',
+            refutation: 'Statement III contradicts Silvers’s core point against essentialist homogeneity.',
+          },
+        },
+      },
+      {
+        id: 'u3_q4',
+        unitNumber: 3,
+        tier: 'Advanced',
+        questionType: 'Assertion-Reason',
+        topic: 'Hilde Lindemann (2001): Infiltrated Consciousness & Counterstories',
+        sourceAnchor: 'Hilde Lindemann (2001), Damaged Identities, Narrative Repair, Ch. 2',
+        stem: 'Analyze **Assertion `[A]`** and **Reason `[R]`** in **Hilde Lindemann’s (`2001`, Ch. 2)** account of **Narrative Repair**:\n**`[A]`:** Oppressive cultural **master narratives** damage marginalized persons’ moral agency both externally and internally, requiring community-anchored **counterstories** to repair identity.\n**`[R]`:** Beyond **deprivation of opportunity** (`external exclusion`), demeaning master narratives produce **infiltrated consciousness**, wherein the oppressed person internalizes the hostile narrative into her own self-understanding and doubts her moral competence.',
+        options: [
+          '`[A]` is true, yet `[R]` is false because Lindemann argues master narratives affect only external laws, never internal self-conception.',
+          'Both `[A]` and `[R]` are true, and `[R]` accurately explains the dual mechanism of identity damage requiring narrative repair.',
+          '`[A]` is false, because Lindemann defines moral identity purely through Parfitian brain-trace continuity without social stories.',
+          '`[A]` and `[R]` are both true, yet `[R]` contradicts `[A]` by proving narrative repair is impossible.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'In *Damaged Identities, Narrative Repair* (`2001, Ch. 2`), Lindemann identifies **two interlocking harms** of oppressive master narratives: external **deprivation of opportunity** and internal **infiltrated consciousness**. Credible, community-grounded **counterstories** repair both dimensions to restore moral agency.',
+        teachingTakeaway:
+          '**Lindemann (`2001, Ch. 2`):** **Deprivation of opportunity (external)** + **Infiltrated consciousness (internal)** ← repaired via **Counterstories**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'External-Only Harm Trap',
+            whyTempting: 'Political analyses often focus strictly on legal/economic barriers.',
+            refutation: 'Lindemann’s signature contribution is showing how external narratives *infiltrate* first-person consciousness.',
+          },
+          2: {
+            trapName: 'Unit 1 Misattribution',
+            whyTempting: 'Mixes Parfit’s psychological continuity with Lindemann’s narrative identity.',
+            refutation: 'Lindemann rejects atomistic brain-trace individualism in favor of *socially and narratively constituted identity*.',
+          },
+          3: {
+            trapName: 'Fatalism Trap',
+            whyTempting: '“Infiltrated consciousness” sounds permanent.',
+            refutation: 'Infiltrated consciousness explains *why* **counterstories** (`crafted in counter-communities`) are needed and effective, not impossible.',
+          },
+        },
+      },
+      {
+        id: 'u3_q5',
+        unitNumber: 3,
+        tier: 'Expert',
+        questionType: 'Formal-Logic',
+        topic: 'Structural Limits of Purely Solo Narrative Repair (`Unit 3 Integration`)',
+        sourceAnchor: 'Lindemann (2001), Ch. 2; Wendell (1996), Chs. 3 & 7; Davis (2002)',
+        stem: 'Let `M` = oppressive ableist master narratives, `I` = infiltrated consciousness, `C` = community-based counterstory, and `S` = material/architectural accessibility. Based on **Unit 3 (`Lindemann 2001; Wendell 1996; Davis 2002`)**, which structural conditional best reflects the **necessary vs. sufficient** conditions for full disability justice and repaired agency?',
+        options: [
+          '`C → (¬M ∧ full material equality)` cleanly holds: telling a positive individual story alone suffices to abolish architectural exclusion `¬S`.',
+          '`S → ¬I` automatically: building physical curb cuts alone always eliminates internalized ableist narratives without narrative repair.',
+          'Both `(C ∧ S)` are jointly required: **counterstories (`C`)** are necessary to dislodge `M` and `I` (`Lindemann`) yet **insufficient without dismantling material/bodily exclusions (`S`, `Wendell/Davis`)**, just as `S` without `C` leaves cultural stigma and epistemic marginalization intact.',
+          'Neither `C` nor `S` affects moral agency because agency is strictly an unchangeable Kantian noumenon.',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'Integrating **Lindemann (`2001`)**, **Wendell (`1996`)**, and **Davis (`2002`)** shows **counterstories (`C`)** and **structural/material accessibility (`S`)** are mutually indispensable: solo storytelling cannot fix inaccessible transit (`Wendell`), yet purely physical ramps (`S`) cannot repair **infiltrated consciousness (`I`)** or stigma (`Lindemann`).',
+        teachingTakeaway:
+          '**Unit 3 Synthesis:** **Counterstories (`Lindemann`)** + **Material/Social Redesign (`Wendell/Davis`)** are jointly necessary; neither alone suffices.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Idealistic Storytelling Fallacy',
+            whyTempting: 'Overstates narrative repair as a magic wand.',
+            refutation: 'Lindemann and Wendell explicitly reject reducing systemic oppression solely to uplifting stories.',
+          },
+          1: {
+            trapName: 'Purely Architectural Reductionism',
+            whyTempting: 'Assumes fixing buildings automatically heals cultural stigma.',
+            refutation: 'Ramps alone leave *master narratives* and *the rejected body* stigma (`Wendell Ch. 7`) culturally undefeated.',
+          },
+          3: {
+            trapName: 'Noumenal Detachment Error',
+            whyTempting: 'Evokes abstract Kantianism.',
+            refutation: 'All Unit 3 authors demonstrate moral agency is socially, narratively, and materially conditioned.',
+          },
+        },
+      },
+
+      // --- UNIT 4 (Targets: 3, 0, 1, 2, 3) ---
+      {
+        id: 'u4_q1',
+        unitNumber: 4,
+        tier: 'Basic',
+        questionType: 'Conceptual',
+        topic: 'Charles Taylor (1992): Dialogical Identity & Misrecognition',
+        sourceAnchor: 'Charles Taylor (1992), The Politics of Recognition',
+        stem: 'According to **Charles Taylor (`1992`)** in *The Politics of Recognition*, why is **non-recognition or misrecognition** a serious moral and political harm rather than a trivial breach of etiquette?',
+        options: [
+          'Because pre-modern aristocratic *honor* must be restored for select citizens at the expense of universal dignity.',
+          'Because human identities are created purely **monologically** inside private consciousness and simply demand polite applause afterward.',
+          'Because misrecognition happens only when a state commits explicit physical violence, never through cultural stereotypes.',
+          'Because human identity is formed **dialogically** in relation to significant others and public life; mirroring a demeaning or inferior image back to marginalized groups can imprison them in a distorted, self-depreciating mode of being.',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Taylor (`1992`) stresses the **dialogical character** of human life: we define ourselves through exchanges with others. Hence, **misrecognition** (`cultural or institutional mirroring of inferiority`) inflicts real, internal oppression—directly linking to disabled people’s struggle for dignified public recognition.',
+        teachingTakeaway:
+          '**Taylor (`1992`):** **Dialogical selfhood** ⇒ **Misrecognition is genuine moral harm** (`not mere hurt feelings`).',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Honor vs. Dignity Inversion',
+            whyTempting: 'Taylor devotes the opening pages to contrasting *honor* with *dignity*.',
+            refutation: 'Taylor traces the democratic *collapse* of hierarchical honor in favor of universal **dignity**, not honor’s restoration.',
+          },
+          1: {
+            trapName: 'Monological Trap',
+            whyTempting: 'Uses Taylor’s exact contrast term (“monologically”).',
+            refutation: 'Taylor explicitly *rejects* the monological ideal (`Herder/Hegel critique`) in favor of **dialogical** identity formation.',
+          },
+          2: {
+            trapName: 'Physical-Harm-Only Reduction',
+            whyTempting: 'Narrows justice strictly to bodily assault.',
+            refutation: 'Taylor’s thesis is precisely that symbolic and institutional **misrecognition** itself constitutes real oppression.',
+          },
+        },
+      },
+      {
+        id: 'u4_q2',
+        unitNumber: 4,
+        tier: 'Intermediate',
+        questionType: 'Primary-Text',
+        topic: 'Miranda Fricker (2007): Identity Power & Credibility Excess (Ch. 1)',
+        sourceAnchor: 'Miranda Fricker (2007), Epistemic Injustice, Ch. 1',
+        stem: 'In **Chapter 1** of *Epistemic Injustice* (`2007`), how does **Miranda Fricker** characterize **identity power**, and why does she hold that **credibility excess** does *not* ordinarily constitute testimonial injustice?',
+        options: [
+          '**Identity power** operates through shared imaginative conceptions of social identity (`even structurally without conscious malice`); **credibility excess** (`giving a speaker too much credibility`) may distort inquiry yet ordinarily does not wrong the speaker *in her capacity as a knower*, whereas **prejudicial credibility deficit** does.',
+          'Identity power requires a conscious, hateful tyrant issuing explicit commands, and credibility excess is always worse than credibility deficit.',
+          'Identity power exists only in courtroom trials, never in everyday medical or informal conversation.',
+          'Fricker defines testimonial injustice equally as any innocent mathematical error made by a listener.',
+        ],
+        correctIndex: 0,
+        correctExplanation:
+          'In **Ch. 1**, **Fricker (`2007`)** distinguishes **agential** from **purely structural** power, defines **identity power** via shared social-imaginative stereotypes (`functioning without requiring conscious ill will`), and explains why **credibility excess** ordinarily benefits—rather than wrongs—its recipient as a knower (`unlike credibility deficit`).',
+        teachingTakeaway:
+          '**Fricker (`Ch. 1`):** **Identity power** works through **shared social imagination**; **credibility deficit**—not ordinarily excess—wrongs the knower.',
+        distractorAnalysis: {
+          1: {
+            trapName: 'Conscious-Malice & Excess Reversal',
+            whyTempting: 'Commonly assumed bias requires active hatred.',
+            refutation: 'Fricker stresses *structural identity power* works automatically via shared stereotypes without explicit malice, and excess does not ordinarily wrong the speaker.',
+          },
+          2: {
+            trapName: 'Institutional Over-Restriction',
+            whyTempting: '“Testimonial” sounds exclusively legal.',
+            refutation: 'Fricker uses “testimony” broadly for *any* everyday telling (`medical visits, workplaces, classrooms, streets`).',
+          },
+          3: {
+            trapName: 'Conflating Honest Error with Injustice',
+            whyTempting: 'Both produce false epistemic outcomes.',
+            refutation: 'Chs. 1–2 carefully separate innocent **epistemic luck/error** from **prejudicial** testimonial injustice.',
+          },
+        },
+      },
+      {
+        id: 'u4_q3',
+        unitNumber: 4,
+        tier: 'Advanced',
+        questionType: 'Assertion-Reason',
+        topic: 'Systematic Testimonial Injustice & Tracker Prejudice (Fricker Ch. 2)',
+        sourceAnchor: 'Miranda Fricker (2007), Epistemic Injustice, Ch. 2',
+        stem: 'Evaluate **Assertion `[A]`** and **Reason `[R]`** regarding **Fricker (`2007`, Ch. 2)**:\n**`[A]`:** When a disabled speaker’s testimony about pain, workplace capability, or consent is repeatedly discounted across medical, legal, and educational settings, she suffers **systematic testimonial injustice**.\n**`[R]`:** **Systematic** testimonial injustice is powered by a **tracker prejudice**—an identity prejudice that tracks the subject across multiple dimensions of social life (`not an isolated, incidental bias`), inflicting both an intrinsic harm (`degradation as a knower`) and cascading practical harms.',
+        options: [
+          '`[A]` is true, but `[R]` is false because “tracker prejudice” refers strictly to digital surveillance technology.',
+          'Both `[A]` and `[R]` are true, and `[R]` provides Fricker’s exact structural distinction between *systematic* (`tracker`) and *incidental* testimonial injustice.',
+          '`[A]` is false, because Fricker denies medical settings can ever exhibit epistemic injustice.',
+          '`[A]` and `[R]` are both false because testimonial injustice inflicts only financial loss, never intrinsic epistemic harm.',
+        ],
+        correctIndex: 1,
+        correctExplanation:
+          'In **Ch. 2**, **Fricker (`2007`)** distinguishes **incidental** testimonial injustice (`localized, non-tracking bias`) from **systematic** testimonial injustice, driven by **tracker prejudices** that follow marginalized identities across social domains—inflicting the **primary intrinsic harm** (`wronged as a knower`) plus **secondary practical/epistemic harms**.',
+        teachingTakeaway:
+          '**Fricker (`Ch. 2`):** **Tracker prejudice** ⇒ **Systematic testimonial injustice** + **Primary harm (degraded as knower)** + **Secondary harms**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Literal Tech Wordplay',
+            whyTempting: '“Tracker” sounds modern/technological.',
+            refutation: 'In Fricker (`Ch. 2`), a *tracker prejudice* is one that “tracks” a subject across employment, law, healthcare, and daily life.',
+          },
+          2: {
+            trapName: 'Medical Immunity Illusion',
+            whyTempting: 'Science/medicine aims at objectivity.',
+            refutation: 'Clinical encounters (`cf. Wendell Ch. 7`) are prime sites of systematic testimonial injustice against disabled patients.',
+          },
+          3: {
+            trapName: 'Secondary-Harm-Only Reduction',
+            whyTempting: 'Practical losses (`lost cases, wrong treatment`) are easier to see.',
+            refutation: 'Fricker stresses the **primary harm** is intrinsic—objectifying or degrading the speaker in her distinctly human capacity as a knower.',
+          },
+        },
+      },
+      {
+        id: 'u4_q4',
+        unitNumber: 4,
+        tier: 'Intermediate',
+        questionType: 'Multi-Statement',
+        topic: 'Taylor (1992): Politics of Equal Dignity vs. Politics of Difference',
+        sourceAnchor: 'Charles Taylor (1992), The Politics of Recognition',
+        stem: 'Consider **Charles Taylor’s (`1992`)** contrast between the **Politics of Equal Dignity** and the **Politics of Difference**:\n**I.** Both ideals grow out of the modern collapse of hierarchical honor and affirm equal universal respect for human beings.\n**II.** The **Politics of Equal Dignity** emphasizes universal, difference-blind rights and identical treatment across citizens.\n**III.** The **Politics of Difference** counters that allegedly “difference-blind” rules often covertly enforce the dominant group’s norms (`e.g., able-bodied or majority-cultural standards`), requiring public recognition and accommodation of distinct identities.\nWhich statement(s) is/are **correct**?',
+        options: [
+          'Only I and II',
+          'Only II and III',
+          'I, II, and III',
+          'Only III',
+        ],
+        correctIndex: 2,
+        correctExplanation:
+          'All three statements accurately trace **Taylor (`1992`)**: both strands share the modern ideal of equal human respect (`I`), yet diverge sharply because difference-blind universalism (`II`) often masks dominant norms as neutral, prompting the Politics of Difference (`III`) to demand recognition of particularity.',
+        teachingTakeaway:
+          '**Taylor (`1992`):** **Same root (`equal respect`), rival policies**: **Equal Dignity (`difference-blind`)** vs. **Politics of Difference (`accommodating particularity`)**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Stopping at Procedural Liberalism',
+            whyTempting: 'I and II describe familiar liberal rights.',
+            refutation: 'Taylor’s core argument in *Politics of Recognition* is explaining *why* III arises against the blind spots of II.',
+          },
+          1: {
+            trapName: 'Splitting the Common Root',
+            whyTempting: 'Equal Dignity and Politics of Difference look like total opposites.',
+            refutation: 'Taylor famously insists *both* spring from the modern principle of universal equal respect (`I`).',
+          },
+          3: {
+            trapName: 'Partial Recall Trap',
+            whyTempting: 'III is the most famous slogan.',
+            refutation: 'Ignoring I and II misses *how* Taylor frames the historical dialogue between the two politics.',
+          },
+        },
+      },
+      {
+        id: 'u4_q5',
+        unitNumber: 4,
+        tier: 'Expert',
+        questionType: 'Formal-Logic',
+        topic: 'Integrated Course Synthesis (`Units 1–4`)',
+        sourceAnchor: 'Cross-Unit Synthesis: Kittay (2005); Wendell (1996); Lindemann (2001); Taylor (1992); Fricker (2007)',
+        stem: 'Evaluate the integrated **DSE 68** argument linking **Metaphysics (`Units 1–2`)**, **Narrative Politics (`Unit 3`)**, and **Epistemic/Recognition Justice (`Unit 4`)**:\n`1.` Classical criteria restricting full personhood to solo reflective cognition (`Locke/Capacity models`) implicitly treat the standardized non-disabled mind as normative (`Silvers, Kittay`).\n`2.` Cultural **master narratives** (`Lindemann`) and **the rejected body** ideal (`Wendell`) project that norm into public imagination (`identity power`), breeding **misrecognition** (`Taylor`) and **testimonial credibility deficits** (`Fricker`).\n`3.` Which conclusion follows *most coherently* from `1` and `2` across the entire syllabus?',
+        options: [
+          'Disabled persons can achieve full justice solely by trying harder to pass Lockean memory tests inside private therapy.',
+          'Epistemic justice (`Fricker`) replaces the need for physical accessibility (`Gallagher, Silvers`), because credibility alone alters staircases.',
+          'Metaphysics and political epistemology have no logical connection; Locke’s *Essay* II.27 and Fricker’s *Epistemic Injustice* address completely unrelated topics.',
+          'Achieving full justice for disabled persons requires simultaneous reform across all three domains: **relational/extended personhood (`Kittay, Gallagher`)**, **structural accessibility & counterstories (`Silvers, Wendell, Lindemann, Davis`)**, and **dialogical recognition & virtuous testimonial justice (`Taylor, Fricker`)**.',
+        ],
+        correctIndex: 3,
+        correctExplanation:
+          'Option D captures the exact architectural arc of **DU DSE 68**: **normative personhood metaphysics (`Units 1–2`)**, **social/narrative embodiment (`Unit 3`)**, and **recognition/epistemic justice (`Unit 4`)** reinforce one another—so dismantling ableism demands relational personhood, accessible design, counterstories, recognition of difference, and testimonial justice together.',
+        teachingTakeaway:
+          '**DSE 68 Synthesis:** **Relational/Extended Personhood (`Kittay/Gallagher`) + Dismodernist/Narrative Repair (`Davis/Wendell/Lindemann`) + Recognition & Testimonial Justice (`Taylor/Fricker`)**.',
+        distractorAnalysis: {
+          0: {
+            trapName: 'Individualist Assimilation Trap',
+            whyTempting: 'Mirrors normalizing pressure.',
+            refutation: 'Violates Silvers, Kittay, Lindemann, and Taylor—justice changes oppressive norms, rather than forcing assimilation.',
+          },
+          1: {
+            trapName: 'Epistemic-Only Reduction',
+            whyTempting: 'Emphasizes Fricker in Unit 4.',
+            refutation: 'Gallagher (`2019`) and Wendell (`1996`) prove material/architectural access is constitutive of agency alongside epistemic credibility.',
+          },
+          2: {
+            trapName: 'Siloed-Unit Fallacy',
+            whyTempting: 'Locke (1694) and Fricker (2007) come from different centuries.',
+            refutation: 'DSE 68’s Course Learning Outcome 5 explicitly integrates metaphysical, ethical, and political perspectives across all 4 units.',
+          },
+        },
+      },
+    ],
+
+    matchingColumns: [
+      {
+        id: 'u1_m1',
+        unitNumber: 1,
+        tier: 'Basic',
+        title: 'Unit 1: Metaphysics of Personal Identity (Locke, Parfit, Korsgaard)',
+        instruction: 'Match each Unit 1 philosopher or concept with its exact philosophical characterization.',
+        columnAHeader: 'Thinker / Concept',
+        columnBHeader: 'Philosophical Characterization',
+        pairs: [
+          {
+            id: 'p1',
+            left: 'Locke’s “Forensic Person” (Essay II.27)',
+            right: 'Thinking intelligent self-reflective being accountable for actions via extended consciousness',
+            rationale: 'Separates moral/legal personhood from biological “man” and unknowable substance (Prince–Cobbler).',
+          },
+          {
+            id: 'p2',
+            left: 'Thomas Reid’s Brave Officer Paradox',
+            right: 'Shows direct memory fails transitivity (General = Officer, Officer = Boy, yet General ≠ Boy)',
+            rationale: 'Forces Neo-Lockeans to replace direct memory with overlapping chains of continuity.',
+          },
+          {
+            id: 'p3',
+            left: 'Parfit’s Reductionism (Ch. 10)',
+            right: 'Persons consist wholly in physical and psychological facts with no Cartesian Further Fact',
+            rationale: 'Allows indeterminate borderline identity without implying persons are illusions.',
+          },
+          {
+            id: 'p4',
+            left: 'Parfit’s Relation R & Fission (Ch. 12)',
+            right: 'Psychological connectedness/continuity matters in survival even when branching breaks 1:1 identity',
+            rationale: 'Proves numerical personal identity is NOT what fundamentally matters in survival.',
+          },
+          {
+            id: 'p5',
+            left: 'Korsgaard’s Self-Constitution (Ch. 1)',
+            right: 'One-body necessity of action compels an agent to unify desires under practical identities',
+            rationale: 'Counters Parfit’s passive spectator standpoint with first-person normative agency.',
+          },
+        ],
+      },
+      {
+        id: 'u2_m1',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        title: 'Unit 2: Personhood, Normalization & Extended Disability Agency',
+        instruction: 'Match each Unit 2 theorist with their signature intervention in disability philosophy.',
+        columnAHeader: 'Theorist / Source',
+        columnBHeader: 'Core Thesis',
+        pairs: [
+          {
+            id: 'p1',
+            left: 'Eva Feder Kittay (2005)',
+            right: 'Grounds full moral personhood in human relationality and care (“some mother’s child”), not solo cognitive thresholds',
+            rationale: 'Refutes Singer/McMahan capacity checklists that demote profoundly cognitively disabled humans.',
+          },
+          {
+            id: 'p2',
+            left: 'Anita Silvers (1998/2022)',
+            right: 'Critiques equating disability with inferior deviation from “species-typical normal functioning”',
+            rationale: 'Shows statistical typicality masks ableist design bias and alternative modes of functioning.',
+          },
+          {
+            id: 'p3',
+            left: 'Christine Wieseler (2015)',
+            right: 'Develops an embodied, socially situated account of the disabled self against disembodied mentalism and stigma',
+            rationale: 'Refuses both trivializing bodily impairment and splitting the “real self” from disabled embodiment.',
+          },
+          {
+            id: 'p4',
+            left: 'Shaun Gallagher (2019)',
+            right: 'Argues assistive tools, body schemas, and social care networks constitutively extend disabled cognition and agency',
+            rationale: 'Applies 4E cognition and the socially extended mind to dismantle solo-autonomy myths.',
+          },
+          {
+            id: 'p5',
+            left: 'Singer / McMahan Capacity Criterion (Critiqued)',
+            right: 'Ties moral status strictly to individual rationality, linguistic self-awareness, and psychological unity',
+            rationale: 'Represents the Neo-Lockean bioethical target dismantled by Kittay (2005).',
+          },
+        ],
+      },
+      {
+        id: 'u3_m1',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        title: 'Unit 3: Disability Politics, The Rejected Body & Narrative Repair',
+        instruction: 'Match each Unit 3 concept with its exact author and theoretical function.',
+        columnAHeader: 'Concept / Author',
+        columnBHeader: 'Political & Narrative Role',
+        pairs: [
+          {
+            id: 'p1',
+            left: 'The Rejected Body (Wendell 1996, Chs. 3 & 7)',
+            right: 'Pain, fatigue, and frailty expelled by myths of bodily control while medicine overrides lived bodily knowledge',
+            rationale: 'Combines social-construction critique of pace/architecture with realism about bodily suffering.',
+          },
+          {
+            id: 'p2',
+            left: 'Dismodernism (Davis 2002)',
+            right: 'Replaces essentialist identity politics with universal bodily partiality, vulnerability, and interdependence',
+            rationale: 'Exposes the autonomous, physically “complete” liberal subject as a historical fiction.',
+          },
+          {
+            id: 'p3',
+            left: 'Silvers (“Who Are We? Who Are We Not?”)',
+            right: 'Analyzes disability group boundaries to secure civil rights without medical essentialism or arbitrary exclusion',
+            rationale: 'Navigates immense heterogeneity across impairments without dissolving anti-discrimination protections.',
+          },
+          {
+            id: 'p4',
+            left: 'Infiltrated Consciousness (Lindemann 2001, Ch. 2)',
+            right: 'Internalized absorption of demeaning cultural master narratives that weakens agency from within',
+            rationale: 'Pairs with external “deprivation of opportunity” as the dual damage of oppressive stereotypes.',
+          },
+          {
+            id: 'p5',
+            left: 'Counterstories (Lindemann 2001, Ch. 2)',
+            right: 'Community-grounded, credible alternative narratives that dislodge master scripts and repair moral agency',
+            rationale: 'Must respect lived accuracy (`not mere propaganda`) to restore self-respect and social trust.',
+          },
+        ],
+      },
+      {
+        id: 'u4_m1',
+        unitNumber: 4,
+        tier: 'Advanced',
+        title: 'Unit 4: Politics of Recognition & Epistemic Injustice',
+        instruction: 'Match each Unit 4 concept with its precise philosophical characterization.',
+        columnAHeader: 'Term / Distinction',
+        columnBHeader: 'Philosophical Characterization',
+        pairs: [
+          {
+            id: 'p1',
+            left: 'Dialogical Selfhood (Taylor 1992)',
+            right: 'Identity formed interactively through language and recognition from significant others',
+            rationale: 'Explains why misrecognition inflicts real moral and psychological distortion.',
+          },
+          {
+            id: 'p2',
+            left: 'Politics of Equal Dignity vs. Difference (Taylor 1992)',
+            right: 'Difference-blind universal rights versus public recognition of distinct lived identities and needs',
+            rationale: 'Both stem from equal respect yet clash when neutral rules covertly favor dominant norms.',
+          },
+          {
+            id: 'p3',
+            left: 'Identity Power (Fricker 2007, Ch. 1)',
+            right: 'Social power operating via shared imaginative stereotypes of identity without needing conscious malice',
+            rationale: 'Explains how well-meaning clinicians or judges still silence disabled speakers.',
+          },
+          {
+            id: 'p4',
+            left: 'Testimonial Injustice (Fricker 2007, Ch. 2)',
+            right: 'Identity-prejudicial credibility deficit wronging a speaker intrinsically in her capacity as a knower',
+            rationale: 'Distinguished cleanly from innocent epistemic luck and ordinarily from credibility excess.',
+          },
+          {
+            id: 'p5',
+            left: 'Tracker Prejudice (Fricker 2007, Ch. 2)',
+            right: 'Systemic stereotype following a group across law, medicine, work, and everyday life',
+            rationale: 'Converts isolated credibility slights into **systematic** testimonial injustice.',
+          },
+        ],
+      },
+    ],
+
+    writtenQAs: [
+      {
+        id: 'u1_w1',
+        unitNumber: 1,
+        tier: 'Basic',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Explain **John Locke’s (`1694`)** distinction between **substance**, **man**, and **person** in *An Essay Concerning Human Understanding* (`Book II, Ch. 27`), and state why he calls *person* a **forensic term**.',
+        keyTermsToInclude: [
+          'Substance vs. Man vs. Person',
+          'Sortal Relativity of Identity',
+          'Extended Consciousness / Appropriation',
+          'Prince and Cobbler Thought Experiment',
+          'Forensic Term (Moral/Legal Accountability)',
+        ],
+        answerOutline: [
+          'State Locke’s three-way sortal distinction: *substance* (`immaterial/material stuff`), *man* (`one continuing biological life/organization`), and *person* (`thinking, intelligent being with reason and reflection`).',
+          'Explain the **Prince and the Cobbler** case showing personal identity follows **consciousness**, not flesh or unknown soul-substance.',
+          'Define **forensic term** (`moral and legal accountability tied to conscious self-appropriation`) and note Reid’s *Brave Officer* transitivity challenge.',
+        ],
+        modelAnswer:
+          'In Book II, Chapter 27 of *An Essay Concerning Human Understanding* (`1694`), **John Locke** rejects a single universal criterion of identity across time, arguing instead that identity conditions depend on the kind of thing in question. He sharply separates three categories: **(1) Substance** (`underlying material atoms or an immaterial soul`), **(2) Man** (`a biological human organism united by one continuing organic life across metabolic change`), and **(3) Person** (`“a thinking intelligent being, that has reason and reflection, and can consider itself as itself, the same thinking thing in different times and places”`).\n\nThrough his famous **Prince and the Cobbler** thought experiment, Locke asks us to imagine the Prince’s consciousness—carrying his memories, plans, and moral awareness—entering the Cobbler’s body. Although observers see the same biological *man* (`Cobbler’s body`), Locke insists the *person* is the Prince, because personal identity reaches exactly as far backward as **consciousness** can appropriate past thoughts and deeds as its own. Hence Locke calls *person* a **“forensic term”** (`pertaining to the law court and moral judgment`): praise, blame, punishment, and reward can justly attach only to actions a conscious self can recognize and own (`linking happiness and misery to moral accountability`).',
+        examinerNote:
+          'Award full marks for clearly separating *man* (biological organization) from *person* (reflective consciousness) and linking *forensic* specifically to moral/legal accountability rather than mere trivia memory.',
+        sourceAnchor: 'John Locke (1694), An Essay Concerning Human Understanding, Book II, Ch. 27',
+      },
+      {
+        id: 'u1_w2',
+        unitNumber: 1,
+        tier: 'Expert',
+        length: 'Long',
+        marksLabel: '20 Marks · 900–1200w',
+        question:
+          'Critically compare **Derek Parfit’s (`1984`) Reductionist** account of personal identity (`Reasons and Persons`, Chs. 10–12) with **Christine Korsgaard’s (`2009`) Agential Self-Constitution** (`Self-Constitution`, Ch. 1), and evaluate how their disagreement anticipates disability critiques of personhood in Unit 2.',
+        keyTermsToInclude: [
+          'Reductionism vs. Non-Reductionism (Further Fact)',
+          'Psychological Connectedness vs. Continuity',
+          'Fission & Relation R',
+          'Practical Standpoint & One-Body Necessity of Action',
+          'Practical Identity vs. Cognitive/Agential Exclusion (Kittay / Gallagher)',
+        ],
+        answerOutline: [
+          '**Introduction**: Frame Unit 1’s shift from Lockean consciousness to 20th/21st-century debates between metaphysical **Reductionism (`Parfit 1984`)** and Kantian **Self-Constitution (`Korsgaard 2009`)**.',
+          '**Part 1 — Parfit’s Reductionism & Why Identity Is Not What Matters**: Analyze Reductionism (`no Cartesian Further Fact`), distinguish **connectedness** (`direct, admits degrees`) from **continuity** (`overlapping chains`), and reconstruct **Teletransportation / Fission** showing **Relation R** matters even when 1:1 identity breaks.',
+          '**Part 2 — Korsgaard’s Practical Turn (`Ch. 1`)**: Explain Korsgaard’s critique of Parfit’s passive “spectator” perspective; reconstruct the **necessity of action**, **one body**, and **practical identities** as unifying the agent synchronously and diachronically.',
+          '**Part 3 — Critical Evaluation & Bridge to Disability Philosophy (`Unit 2`)**: Assess both models against **Kittay (`2005`)**, **Wieseler (`2015`)**, and **Gallagher (`2019`)**—noting how both solo **Relation R** and solo **rational self-constitution** risk marginalizing profound cognitive disability unless reinterpreted relationally and through extended agency.',
+          '**Conclusion**: Synthesize Parfit’s impersonal continuity and Korsgaard’s agential unity while recognizing their need for embodied, relational grounding.',
+        ],
+        modelAnswer:
+          '**1. Introduction: From Metaphysical Substrate to Practical Unity**\nAfter **John Locke (`1694`)** tied personal identity to reflective consciousness rather than an immaterial soul, contemporary philosophy fractured over two fundamental questions: *What do persons reduce to?* and *Why should we care about our future selves?* In Part III (`Chs. 10–12`) of *Reasons and Persons* (`1984`), **Derek Parfit** answers by dissolving strict numerical identity into impersonal **Relation R**, famously declaring that **identity is not what matters**. In Chapter 1 of *Self-Constitution* (`2009`), **Christine Korsgaard** challenges Parfit from the inside, arguing that Parfit misses what binds a person together—not passive observation of mental states, but **the practical necessity of authoring action**. Evaluating both positions not only settles a core metaphysical clash in Unit 1, but also uncovers ableist presuppositions that Unit 2 disability philosophers (`Kittay, Wieseler, Gallagher`) directly confront.\n\n**2. Derek Parfit (`1984`): Reductionism, Fission, and Relation R**\nParfit begins by contrasting **Non-Reductionism**—the belief that personal identity involves a separately existing, indivisible **Further Fact** such as a Cartesian Ego (`making survival strictly all-or-nothing`)—with **Reductionism**. According to Parfit’s Reductionism, a person’s persistence over time consists wholly in physical and psychological facts (`brain continuity, memories, intentions, character traits`), without any deeper metaphysical entity hovering above them (`just as a nation reduces without remainder to its citizens and institutions, without being an illusion`).\n\nTo rescue Locke’s psychological criterion from Thomas Reid’s *Brave Officer* transitivity objection, Parfit separates **psychological connectedness** (`direct links such as yesterday’s memory or an enduring intention, which admit of degrees and fail transitivity`) from **psychological continuity** (`overlapping chains of strong connectedness, which restores transitivity`). Yet through **Teletransportation** (`Branch-Line`) and **Double-Hemisphere Fission (`Ch. 12`)**, Parfit drives his most radical wedge: suppose both halves of your brain are transplanted into two distinct bodies, `Lefty` and `Righty`. Because numerical identity is logically one-to-one (`Lefty ≠ Righty`), you cannot be strictly identical to both, nor non-arbitrarily to just one. Yet single-hemisphere survival (`if the other half failed`) clearly preserves everything we value in living on! Since “double success” cannot rationally equal “death,” Parfit concludes **strict numerical identity is NOT what matters in survival**; what matters is **Relation R** (`psychological connectedness and/or continuity with the right—or any reliable—cause`). Practically, Parfit even infers that as connectedness weakens over decades, our future selves resemble strangers (`inviting diminished rational self-concern`).\n\n**3. Christine Korsgaard (`2009`): The Practical Standpoint and Self-Constitution**\nIn *Self-Constitution* (`2009`, Ch. 1), **Korsgaard** agrees with Parfit’s rejection of a Cartesian soul, yet diagnoses a profound methodological blind spot in his Reductionism: **Parfit treats a person like a third-person spectator observing a parade of mental events**. From the **first-person practical standpoint**, however, you cannot sit back and wonder whether “yesterday’s impulse” connects adequately to “tomorrow’s brain trace.” Humans face the **inescapable necessity of action**: right now, you must choose what to do.\n\nCrucially, Korsgaard anchors agential unity in embodiment: **you have only one body** with which to act. Competing desires cannot execute mutually incompatible actions simultaneously (`demanding synchronic unity`), and any meaningful project—keeping a promise, finishing a degree, caring for a friend—commits your future self (`demanding diachronic unity`). Rather than inheriting identity passively like a fossil, you actively **constitute yourself as a single person** by governing your inclinations under normative **practical identities** (`descriptions under which you value your life—such as scholar, parent, citizen, or friend`). Where Parfit sees a fading chain of mental bundles across decades, Korsgaard replies that **my present rational commitment reaches forward to make that future agent one with me**.\n\n**4. Critical Assessment and Bridge to Disability Philosophy (`Unit 2`)**\nWhile Korsgaard powerfully corrects Parfit’s spectator bias (`showing why agency cannot dissolve into sub-personal bundles while deliberating`), both thinkers remain vulnerable when tested against **Unit 2’s disability critiques**:\n- **Against Parfit’s Psychological Threshold (`Kittay 2005`):** When bioethicists translate Parfitian **Relation R** (`strong connectedness, reflective continuity`) into moral status thresholds (`McMahan 2002; Singer 2011`), individuals with severe dementia or profound congenital cognitive disabilities—who lack complex future-directed continuity—risk being demoted below full moral personhood. **Eva Feder Kittay (`2005`)** exposes how ignoring **embodied relationality and dependency care** mistakes high-level psychological cohesion for the floor of human dignity.\n- **Against Korsgaard’s Solo Sovereign Agency (`Wieseler 2015; Gallagher 2019`):** Korsgaard’s model assumes a self-legislating agent seamlessly commanding “one body” to execute rational plans. **Christine Wieseler (`2015`)** shows that chronic pain, unpredictable bodily fatigue, or social stigma fracture smooth solo control, while **Shaun Gallagher (`2019`)** demonstrates through the **socially extended mind** that agency frequently operates *across* assistive technologies and caregiving partners rather than inside one solitary rational will. If self-constitution is broadened from solo Kantian autonomy to **scaffolded, relational agency**, Korsgaard’s practical turn can honor disabled selfhood without excluding cognitive variation.\n\n**5. Conclusion**\nParfit (`1984`) teaches that personal identity carries no spooky Cartesian essence (`Further Fact`) and that psychological continuity (`Relation R`) decouples value from rigid 1:1 metaphysics. Korsgaard (`2009`) rightly answers that *living* a human life from the inside requires practical, normative unity rather than passive observation. Yet only when bridged into **Unit 2’s relational and extended models (`Kittay, Wieseler, Gallagher`)** do we see that both **Relation R** and **self-constitution** depend deeply on embodied vulnerability, tools, and communities of care.',
+        examinerNote:
+          'Look for crisp analytical structure: Reductionism (`not Eliminativism`), Connectedness vs. Continuity, Fission logic (`double success ≠ death`), Korsgaard’s one-body/necessity-of-action argument, and an explicit forward bridge to Kittay/Wieseler/Gallagher.',
+        sourceAnchor: 'Derek Parfit (1984), Chs. 10–12; Christine Korsgaard (2009), Ch. 1; Kittay (2005); Gallagher (2019)',
+      },
+      {
+        id: 'u2_w1',
+        unitNumber: 2,
+        tier: 'Intermediate',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Why does **Anita Silvers (`1998/2022`)** warn against treating disabilities as deviations from **“species-typical normal functioning”**?',
+        keyTermsToInclude: [
+          'Species-Typical Normal Functioning',
+          'Statistical Typicality vs. Normative Ideal',
+          'Alternative Modes of Functioning',
+          'Environmental / Architectural Bias',
+          'Compulsory Normalization',
+        ],
+        answerOutline: [
+          'Define the biomedical/bioethical target (`evaluating disability as inferior deviation from statistical species norms`).',
+          'Identify Silvers’s central error diagnosis (`conflating statistical typicality with normative superiority`).',
+          'Show how alternative modes of functioning (`rolling vs. walking`) expose hostile built environments (`stairs vs. ramps`) as the source of exclusion rather than sheer biological defect.',
+        ],
+        modelAnswer:
+          'In *“A Fatal Attraction to Normalizing”* (`1998/2022`), **Anita Silvers** critiques bioethical and medical models (`such as Norman Daniels’s and Christopher Boorse’s`) that define health and justice around restoring **“species-typical normal functioning.”** Silvers exposes a deep philosophical error at the root of this model: it **conflates statistical typicality with normative superiority**, treating whatever physical or cognitive traits happen to be common in a species as the mandatory standard of human flourishing.\n\nThis “fatal attraction to normalizing” produces two grave injustices. First, it misdiagnoses socially engineered barriers as individual biological defects: when a building has stairs without a ramp, a wheelchair user’s exclusion stems from **environmental design bias** favoring bipedal walking, not an inherent inability to be mobile (`rolling is an equally valid alternative mode of functioning`). Second, normalizing models pressure disabled people toward invasive medical fixes designed to imitate majority bodies rather than redesigning workplaces, laws, and spaces to accommodate diverse human functioning equitably.',
+        examinerNote:
+          'Reward clear contrast between *statistical typicality* and *normative value*, plus concrete illustration of *alternative modes of functioning* vs. hostile design.',
+        sourceAnchor: 'Anita Silvers (1998/2022), "A fatal attraction to normalizing: Treating disabilities as deviations from species-typical function"',
+      },
+      {
+        id: 'u2_w2',
+        unitNumber: 2,
+        tier: 'Advanced',
+        length: 'Medium',
+        marksLabel: '10 Marks · 400–600w',
+        question:
+          'Analyze how **Eva Feder Kittay (`2005`)** and **Shaun Gallagher (`2019`)** challenge individualistic accounts of **personhood** and **agency** in disability philosophy.',
+        keyTermsToInclude: [
+          'Cognitive-Capacity Thresholds (Singer / McMahan)',
+          'Relational Moral Personhood (“Some Mother’s Child”)',
+          'Dependency Care & Vulnerability (Sesha)',
+          'Extended & Enactive Mind (4E Cognition)',
+          'Socially Extended Agency & Assistive Tools',
+        ],
+        answerOutline: [
+          '**Framing**: State the shared target of Unit 2—atomistic, hyper-cognitive, skull-bound models of personhood and agency inherited from Locke and liberal bioethics.',
+          '**Part 1 — Kittay (`2005`) on Relational Personhood**: Reconstruct Kittay’s critique of Singer/McMahan (`Sesha`) and her relational alternative (`dependency, human kinship, affective flourishing`).',
+          '**Part 2 — Gallagher (`2019`) on Extended Disability Agency**: Explain enactive tool coupling (`canes, wheelchairs, AAC`) and the **socially extended mind** (`caregivers, supported decision-making`).',
+          '**Synthesis**: Show how Kittay’s moral relationality and Gallagher’s cognitive extension reinforce each other to ground inclusive personhood and agency.',
+        ],
+        modelAnswer:
+          '**1. Contextual Framing: The Myth of the Solo Cognitive Self**\nClassical personhood theories often picture the paradigm human subject as an autonomous, solitary intellect operating inside an intact skull (`Locke’s reflective consciousness`)—a model that pushes bodily and cognitive disability to the margins. In Unit 2, **Eva Feder Kittay (`2005`)** and **Shaun Gallagher (`2019`)** dismantle this individualism from two complementary angles: Kittay reshapes **moral personhood** around human relationality, while Gallagher reshapes **agency** around extended and socially distributed cognition.\n\n**2. Kittay (`2005`): Relational Personhood at the Margins**\nIn *“At the Margins of Moral Personhood”*, **Kittay** confronts bioethicists (`Peter Singer, Jeff McMahan`) who restrict full moral personhood to beings meeting high thresholds of abstract rationality, self-consciousness, and long-term psychological unity—concluding that humans with profound intellectual disabilities rank below cognitively sophisticated animals. Drawing thoughtfully on life with her daughter **Sesha** (`who lacks propositional speech yet experiences joy, music, recognition, and deep love`), Kittay rejects the monopoly of solo intellectual thresholds. Every human enters the world through vulnerability and sustained care (`“some mother’s child”`). Moral personhood is therefore grounded in **embodied human relationality and mutual dependency**, securing universal human dignity without denying ethical duties toward nonhuman animals.\n\n**3. Gallagher (`2019`): Extended Mind and Distributed Agency**\nWhile Kittay tackles moral status, **Shaun Gallagher** (*“The Extended Mind and Disability”*, `2019`) attacks the internalist picture of **agency**. Extending **Clark & Chalmers (`1998`)** through **enactivism**, Gallagher argues that cognitive and agential processes are not trapped inside brain tissue: a blind person’s cane, a wheelchair integrated into one’s **body schema**, or an augmentative communication board (`AAC`) is **constitutively part of the disabled person’s cognitive-agential system**, not a humiliating external crutch. Going further, Gallagher defends the **socially extended mind**: supported decision-making, interpreters, and caregiving relationships (`cf. Kittay’s dependency workers`) co-constitute deliberation and action. Since non-disabled people likewise depend constantly on laptops, signage, and social institutions, condemning assisted disabled agency rests on an arbitrary double standard.\n\n**4. Synthesis**\nRead together, **Kittay (`2005`)** and **Gallagher (`2019`)** expose “unassisted solo autonomy” as a philosophical mirage. Kittay establishes that **interdependence does not diminish moral personhood**, while Gallagher shows that **technological and social scaffolding actually constitutes agency**—turning accessibility and care into fundamental conditions of justice.',
+        examinerNote:
+          'Ensure balanced treatment of *both* Kittay (moral personhood / Sesha / Singer-McMahan critique) and Gallagher (4E / enactive tool extension / socially extended mind), ending with explicit synthesis.',
+        sourceAnchor: 'Eva Feder Kittay (2005), Ethics, 116(1), 100–131; Shaun Gallagher (2019), pp. 81–92',
+      },
+      {
+        id: 'u3_w1',
+        unitNumber: 3,
+        tier: 'Intermediate',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Explain **Hilde Lindemann’s (`2001`, Ch. 2)** distinction between **master narratives**, **infiltrated consciousness**, and **counterstories** in the repair of damaged identities.',
+        keyTermsToInclude: [
+          'Master Narratives',
+          'Deprivation of Opportunity',
+          'Infiltrated Consciousness',
+          'Counterstories',
+          'Narrative Repair & Moral Agency',
+        ],
+        answerOutline: [
+          'Define **master narratives** (`culturally entrenched stock stories that stereotype marginalized groups as less competent moral agents`).',
+          'Contrast the two forms of identity damage: external **deprivation of opportunity** and internal **infiltrated consciousness**.',
+          'Explain how community-grounded, credible **counterstories** perform **narrative repair** to restore moral agency.',
+        ],
+        modelAnswer:
+          'In Chapter 2 of *Damaged Identities, Narrative Repair* (`2001`), **Hilde Lindemann** argues that personal identity—and with it **moral agency**—is co-authored by self-conceptions and shared social stories. Oppressive **master narratives** (`cultural stock scripts portraying disabled or marginalized people as passive, tragic, or incompetent`) inflict a double wound. Externally, they produce **deprivation of opportunity**: others deny the stereotyped person trust, roles, and authority. Internally, they generate **infiltrated consciousness**: the marginalized individual absorbs those demeaning scripts into her own self-understanding, eroding self-respect and agency from the inside.\n\nTo heal this damage, Lindemann proposes **counterstories**: deliberate, community-supported narratives that expose the distortions of master narratives and re-describe marginalized people as capable moral actors. Crucially, effective counterstories are not wishful propaganda—they must remain empirically credible and rooted in shared counter-communities (`performing genuine narrative repair that restores both self-confidence and public recognition`).',
+        examinerNote:
+          'Full credit requires distinguishing *both* harms (`deprivation of opportunity` + `infiltrated consciousness`) and noting counterstories must be credible and community-anchored.',
+        sourceAnchor: 'Hilde Lindemann (2001), Damaged Identities, Narrative Repair, Ch. 2',
+      },
+      {
+        id: 'u3_w2',
+        unitNumber: 3,
+        tier: 'Advanced',
+        length: 'Medium',
+        marksLabel: '10 Marks · 400–600w',
+        question:
+          'Compare **Lennard J. Davis’s (`2002`) Dismodernism** with **Susan Wendell’s (`1996`)** account of **The Rejected Body** and **Anita Silvers’s** group-boundary inquiry (*“Who Are We? Who Are We Not?”*).',
+        keyTermsToInclude: [
+          'Dismodernism vs. Identity Politics (Davis)',
+          'Universal Partiality & Interdependence',
+          'The Rejected Body & Pain/Fatigue (Wendell)',
+          'Medical vs. Minority Classification Dilemma (Silvers)',
+          'Heterogeneity of Disability',
+        ],
+        answerOutline: [
+          '**Part 1 — Davis (`2002`)**: Explain why disability dissolves essentialist identity politics and inaugurates **Dismodernism** (`universal partiality and interdependence`).',
+          '**Part 2 — Silvers (`Who are we?`)**: Show Silvers’s caution against losing legal/political specificity (`medical essentialism vs. overly broad dissolution`).',
+          '**Part 3 — Wendell (`1996`, Chs. 3 & 7)**: Ground political debate in embodied reality (`the rejected body`: pain, fatigue, and medical cognitive authority).',
+          '**Synthesis**: Demonstrate how all three critique the myth of the invulnerable “normal” body while balancing universal interdependence with concrete disability rights.',
+        ],
+        modelAnswer:
+          '**1. Introduction: Contesting the “Whole, Independent” Subject**\nUnit 3 asks how disability should be politicized without repeating essentialist or ableist traps. Reading **Lennard J. Davis (`2002`)**, **Susan Wendell (`1996`, Chs. 3 & 7)**, and **Anita Silvers** together reveals a productive creative tension between **universalizing human vulnerability** and **protecting concrete disabled people from targeted exclusion**.\n\n**2. Lennard J. Davis (`2002`): The End of Identity Politics and Dismodernism**\nIn *“The End of Identity Politics and the Beginning of Dismodernism”*, **Davis** argues that disability exposes the exhaustion of traditional identity politics, which relies on stable group essences and models citizenship on the autonomous, whole liberal subject. Unlike relatively fixed categories, disability is fluid, heterogeneous, and nearly universal across a human lifespan. Davis therefore proposes **Dismodernism**: an ethics and politics that accepts **partiality, dependence, and prosthetic/social support** as the universal human condition (`“we are all non-standard”`), shifting accessibility from special accommodation to democratic baseline.\n\n**3. Anita Silvers: The Boundary Dilemma (*“Who Are We? Who Are We Not?”*)**\nWhile sympathetic to dethroning normalcy, **Silvers** presses an urgent analytical and legal question: *If everyone is “somewhat limited,” who counts as disabled for anti-discrimination protection?* Silvers rejects **biomedical definitions** (`which pathologize bodies`) as well as purely essentialist minority-culture models (`since impairments share no single uniform culture`). Instead, she grounds political solidarity in **identifying groups disadvantaged by social practices tailored exclusively to dominant physical/cognitive norms**, preserving legal teeth without medical reductionism.\n\n**4. Susan Wendell (`1996`, Chs. 3 & 7): Reclaiming the Rejected Body**\n**Wendell** supplies the phenomenological reality check both political theories need. While showing in Ch. 3 how architecture and relentless work paces socially construct disability, Wendell warns in Ch. 7 against overlooking **“the rejected body”**—pain, chronic illness, fatigue, and frailty expelled by cultural myths of bodily control and doubted by medical authority. Accessibility therefore requires not just ramps, but flexible temporal norms and epistemic respect for lived bodily suffering.\n\n**5. Synthesis**\nTogether, Davis, Silvers, and Wendell dismantle the fantasy of the invulnerable able body: **Davis** universalizes interdependence, **Silvers** guards against erasing specific structural discrimination, and **Wendell** anchors politics in honest bodily vulnerability.',
+        examinerNote:
+          'Reward explicit articulation of the constructive tension between Davis’s universalizing Dismodernism and Silvers’s civil-rights boundary question, grounded by Wendell’s realism about pain/fatigue.',
+        sourceAnchor: 'Davis (2002), pp. 231–242; Wendell (1996), Chs. 3 & 7; Silvers, pp. 300–318',
+      },
+      {
+        id: 'u4_w1',
+        unitNumber: 4,
+        tier: 'Basic',
+        length: 'Short',
+        marksLabel: '5 Marks · 150–250w',
+        question:
+          'Distinguish **Charles Taylor’s (`1992`)** **Politics of Equal Dignity** from the **Politics of Difference**, and explain how **misrecognition** harms identity.',
+        keyTermsToInclude: [
+          'Dialogical Identity',
+          'Misrecognition / Non-Recognition',
+          'Politics of Equal Dignity (Difference-Blind)',
+          'Politics of Difference',
+          'Homogenizing Neutrality',
+        ],
+        answerOutline: [
+          'State Taylor’s premise of **dialogical selfhood** and why **misrecognition** inflicts real moral/psychological harm.',
+          'Define **Politics of Equal Dignity** (`universal identical rights / difference-blind liberalism`).',
+          'Define **Politics of Difference** (`recognizing distinct lived identities against fake homogenizing neutrality`).',
+        ],
+        modelAnswer:
+          'In *The Politics of Recognition* (`1992`), **Charles Taylor** argues that human identity is fundamentally **dialogical, not monological**: we forge self-understanding through ongoing interaction and recognition from others. Consequently, **non-recognition or misrecognition**—when society mirrors back a demeaning, inferior, or patronizing image—inflicts a genuine moral and psychological wound, locking marginalized groups into distorted self-conceptions.\n\nOut of the modern collapse of hierarchical *honor* into universal human respect arise two competing political ideals: **(1) The Politics of Equal Dignity** champions **difference-blind universalism**, insisting every citizen receive identical rights and uniform treatment (`procedural neutrality`); **(2) The Politics of Difference** argues that supposedly “neutral” identical rules actually encode the dominant group’s culture or able-bodied norms (`homogenizing neutrality`), forcing minorities and disabled people to assimilate. Genuine equality therefore requires publicly recognizing and accommodating **distinct identities and embodied needs** rather than erasing difference.',
+        examinerNote:
+          'Credit clear linkage between *dialogical identity* → *harm of misrecognition* and sharp contrast between *difference-blind Equal Dignity* and *Politics of Difference*.',
+        sourceAnchor: 'Charles Taylor (1992), The Politics of Recognition',
+      },
+      {
+        id: 'u4_w2',
+        unitNumber: 4,
+        tier: 'Expert',
+        length: 'Long',
+        marksLabel: '20 Marks · 900–1200w',
+        question:
+          'Examine **Miranda Fricker’s (`2007`, Chs. 1–2)** theory of **Identity Power** and **Testimonial Injustice** alongside **Charles Taylor’s (`1992`) Politics of Recognition**, and demonstrate how these concepts illuminate **disabled selfhood, bodily authority, and narrative repair** across Units 1–4.',
+        keyTermsToInclude: [
+          'Agential vs. Structural Identity Power (Fricker Ch. 1)',
+          'Identity-Prejudicial Credibility Deficit vs. Excess',
+          'Systematic vs. Incidental / Tracker Prejudice (Ch. 2)',
+          'Dialogical Misrecognition & Politics of Difference (Taylor)',
+          'Cross-Unit Links: Kittay, Wendell Ch. 7, Lindemann, Gallagher',
+        ],
+        answerOutline: [
+          '**Introduction**: Frame Unit 4’s core question—why dignity (`Taylor`) and epistemic credibility (`Fricker`) are vital to disability identity.',
+          '**Part 1 — Fricker (`2007`, Chs. 1–2)**: Detail **identity power**, **testimonial injustice (`identity-prejudicial credibility deficit`)**, why **credibility excess** differs, **tracker prejudices**, and primary/secondary harms.',
+          '**Part 2 — Taylor (`1992`)**: Reconstruct **dialogical identity**, **misrecognition**, and **Equal Dignity vs. Politics of Difference**.',
+          '**Part 3 — Cross-Course Synthesis (`Units 1–4`)**: Apply Fricker and Taylor to **Wendell (`Ch. 7`: medical dismissal of chronic pain)**, **Kittay (`2005`: cognitive bias)**, **Gallagher (`2019`: assistive communication)**, and **Lindemann (`2001`: why counterstories fail unless testimonial justice corrects listener prejudice)**.',
+          '**Conclusion**: Show how metaphysics (`Units 1–2`), narrative politics (`Unit 3`), and recognition/epistemic justice (`Unit 4`) form one integrated philosophical defense of disabled personhood.',
+        ],
+        modelAnswer:
+          '**1. Introduction: From Metaphysical Personhood to Knowing and Being Recognized**\nA recurring lesson of **DSE 68** is that abstract definitions of “personhood” (`Unit 1`) never remain neutral inside ivory-tower metaphysics; they shape whose bodies count (`Unit 2`), whose stories circulate (`Unit 3`), and—in **Unit 4**—whose voices are believed and respected. By uniting **Charles Taylor’s (`1992`)** *The Politics of Recognition* with **Miranda Fricker’s (`2007`, Chs. 1–2)** *Epistemic Injustice*, we gain the exact normative and epistemological machinery needed to diagnose how ableism silences disabled subjects and how justice must respond.\n\n**2. Miranda Fricker (`2007`, Chs. 1–2): Identity Power and Testimonial Injustice**\nIn Chapter 1, **Fricker** shows that epistemic exchanges are never pure exchanges of weightless propositions; they operate inside networks of social power. Distinguishing **agential power** (`an actor intentionally exercising control`) from **purely structural power** (`norms operating without a deliberate villain`), Fricker introduces **identity power**—power relying directly on shared imaginative conceptions of social identity (`what “competent,” “rational,” or “disabled” looks like`). Crucially, identity power operates through the collective social imagination *even when a listener harbors zero conscious malice*.\n\nIn Chapter 2, Fricker defines **testimonial injustice** as an **identity-prejudicial credibility deficit**: a listener’s prejudice against a speaker’s social identity causes her to assign *less* credibility to the speaker’s word than the evidence merits. Fricker isolates three sharp boundaries:\n- **Credibility Deficit vs. Excess (`Ch. 1`):** Giving a privileged speaker *too much* credibility (`credibility excess`) may warp inquiry, yet ordinarily does not wrong that speaker as a knower (`unlike prejudicial credibility deficit`).\n- **Prejudice vs. Honest Error (`Ch. 2`):** An innocent factual misunderstanding without prejudice is unfortunate **epistemic bad luck**, not testimonial injustice.\n- **Systematic vs. Incidental (`Ch. 2`):** When an identity bias is a **tracker prejudice**—following the speaker across law, medicine, employment, and education—it inflicts **systematic testimonial injustice**. Its **primary harm** is intrinsic (`degrading the speaker specifically in her capacity as a knower, core to human rationality`), reinforced by **secondary harms** (`wrongful medical/legal outcomes and shattered intellectual self-trust`).\n\n**3. Charles Taylor (`1992`): Dialogical Identity and the Politics of Difference**\n**Taylor** complements Fricker’s epistemology with a political ontology of recognition. Rejecting the **monological** myth of an isolated self inventing identity in silence, Taylor shows human identity is **dialogical**, forged through language and mirroring from significant others. **Misrecognition** or **non-recognition**—reflecting a demeaning or invisible image back onto a group—inflicts genuine moral oppression. Taylor traces how modern equal dignity split into two competing politics: the **Politics of Equal Dignity** (`difference-blind identical rules`) and the **Politics of Difference** (`publicly recognizing distinct identities`). Treating everyone under one allegedly “neutral” standard (`modeled covertly on able-bodied norms`) forces disabled citizens to assimilate or fail—making differentiated accommodation mandatory for equal respect.\n\n**4. Cross-Course Integration Across Units 1–4**\nPairing **Fricker** and **Taylor** illuminates every earlier unit of DSE 68:\n- **Medical Epistemic Authority (`Wendell 1996, Ch. 7`):** When doctors dismiss chronically ill or disabled patients’ firsthand reports of pain and fatigue because lab tests look “normal,” patients endure **systematic testimonial injustice** powered by ableist/gendered tracker prejudices—reinforcing **the rejected body**.\n- **Cognitive & Extended Agency (`Kittay 2005; Gallagher 2019`):** Lockean/capacity prejudices (`Unit 1–2`) routinely trigger **pre-emptive testimonial injustice**, where clinicians speak over disabled adults or ignore AAC communication devices—refusing both **Kittay’s** relational dignity and **Gallagher’s** extended agency.\n- **Narrative Repair Meets Virtuous Listening (`Lindemann 2001`):** **Lindemann’s** *counterstories* (`Unit 3`) repair **infiltrated consciousness** internally, yet they can transform public institutions *only* when listeners cultivate Fricker’s virtue of **testimonial justice** (`reflexively correcting their own identity prejudices`) alongside **Taylor’s politics of difference** (`recognizing disabled embodiment without demanding able-bodied assimilation or Davis’s rigid essentialist traps`).\n\n**5. Conclusion**\nUltimately, **Taylor (`1992`)** and **Fricker (`2007`, Chs. 1–2`)** close DSE 68’s dialectical arc by demonstrating that personal identity and disability justice are simultaneously **metaphysical, narrative, political, and epistemic**: full moral personhood requires not only inclusive care (`Kittay`) and accessible extended environments (`Silvers, Gallagher`), but social recognition (`Taylor`) and fair epistemic credibility (`Fricker`) as a knower.',
+        examinerNote:
+          'Top-band essays must accurately cite Fricker Chs. 1–2 (`structural identity power, credibility deficit vs. excess, tracker prejudice, primary/secondary harm`), Taylor’s dialogical recognition vs. difference-blind neutrality, and draw concrete cross-unit synthesis (`Locke/Kittay/Silvers/Gallagher/Wendell/Lindemann`).',
+        sourceAnchor: 'Miranda Fricker (2007), Chs. 1–2; Charles Taylor (1992); cross-unit synthesis (Kittay, Wendell, Lindemann, Gallagher)',
+      },
+    ],
+  },
+};
+
+export default suite;
