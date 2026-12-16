@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Philosophy of Love',
   guideWords: 'ART & POSSIBILITY — PLATONIC ERŌS & VISIBILITY — AUTONOMY & METTĀ — “WE”, FEMINISM & CARE',
   orientation: {
+    simpleOverview:
+      'We hear songs and movies about love every day, yet rarely stop to ask what love truly is—and when it frees us versus when it traps us. This course takes love seriously as a philosophical, psychological, and political question. We start with Erich Fromm and Kathleen O’Dwyer, who argue that love isn’t lucky magic you passively "fall into," but a hard-won art requiring care, honesty, and respect for another person’s independence. Next, we explore romantic passion through Plato’s idea of longing and Nathaniel Branden’s insights on feeling truly "seen." We then examine marriage and consent through contemporary analytic philosophy and Buddhist partnership ethics, before closing with Simone de Beauvoir and feminist thinkers on equality, power, and alternatives to self-erasing romance.',
     whatIsIt:
       '**Philosophy of Love (`DU Sem III GE 10 / CBCS PHIL 328`)** investigates love as an existential, psychological, ethical, and political problem rather than mere sentimental folklore. Starting with **Unit 1 (*Love – Art & Possibilities*)**, **Erich Fromm (`2013, Ch. 1`)** and **Kevin O’Dwyer (`2009, Chs. 1–2`)** ask whether love is a passive stroke of luck or a fragile, disciplined human capacity that overcomes existential isolation while honoring the beloved as an autonomous subject (`illuminated by Martin Buber’s I–Thou encounter`). **Unit 2 (*Romantic Love*)** examines classical **Platonic *erōs*** (`Alfred Geier 2002, Ch. 1`) alongside **Nathaniel Branden’s** psychology of **self-esteem and mutual visibility** (`2008, Chs. 2–3`), deepened by **Martha Nussbaum (`2001`)** on emotional intelligence and **Harry Frankfurt (`2004`)** on volitional caring. **Unit 3 (*Marriage*)** tests intimate desire, consent, personhood, and agency in **Raja Halwani (`2010, Ch. 3, pp. 60–88`)** against **Ven. K. Sri Dhammananda’s (`2013`)** Buddhist ethics of non-sacramental, *mettā*-grounded marriage. Finally, **Unit 4 (*“We” Thinking, Feminism*)** interrogates gender hierarchy, identity fusion, and relational politics through **Simone de Beauvoir (`1949`)**, **Noël Merino (`2004`)**, and **Adriana García-Andrade (`2018, Ch. 7`)**, framed by **Eva Illouz’s (`1997`)** critique of commodified romance.',
     whyItMatters:
@@ -58,6 +60,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Love – Art & Possibilities',
       whatThisUnitCovers:
         'Explores whether love is fleeting spontaneous sentimentality or a disciplined, fragile human possibility through **Erich Fromm (`2013`, *The Art of Loving*, Ch. 1)** and **Kevin O’Dwyer (`2009`, *The Possibility of Love: An Interdisciplinary Analysis*, Chs. 1–2)**, reinforced by Suggested Readings **Martin Buber (`1923/1970`, *I and Thou*)** and **Eva Illouz (`1997`)**. Covers existential isolation, symbiotic pseudo-love, disciplined care, and encountering the beloved as an autonomous subject.',
+      simpleIntro:
+        'Most people treat love as a lucky stroke—hoping to bump into "the right person" like shopping in a crowded marketplace. What if loving well is actually a skill, much like playing an instrument or practicing carpentry? This unit begins with Erich Fromm, who says mature love takes patience, discipline, and giving without wanting to own the other person. Alongside him, Kathleen O’Dwyer explores why real love feels both uplifting and scary: opening your heart heals human loneliness, yet always leaves you vulnerable to loss—demanding courage to meet another person as an equal, free individual.',
+      readingGuides: [
+        {
+          citation: 'Fromm (2013) & O’Dwyer (2009) — The Art and Possibility of Love',
+          simpleTakeaway:
+            'Fromm flips our usual worry upside down: instead of obsessing over how to be loved, ask how to learn to love—with care, responsibility, respect, and real understanding, not shopping-list bargaining. O’Dwyer adds that love is our bravest bridge across human loneliness: because we never control the other person, real affection always stays fragile and free.',
+          deepInsight:
+            'Both authors critique consumer-market models of romance. Fromm redefines love from passive affect into an active, disciplined capacity grounded in non-possessive respect and objective knowledge of the beloved. O’Dwyer situates love as a fragile existential possibility overcoming isolation—resonating with Buber’s I–Thou encounter, where the Other remains an autonomous subject rather than an object of egoistic projection.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -200,6 +213,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Romantic Love',
       whatThisUnitCovers:
         'Examines the philosophical mystery and psychological mechanics of **romantic love** via **Alfred Geier (`2002`, *Plato’s Erotic Thought: The Tree of the Unknown*, Ch. 1)** and **Nathaniel Branden (`2008`, *The Psychology of Romantic Love*, Chs. 2–3)**, deepened by Suggested Readings **Martha C. Nussbaum (`2001`, *Upheavals of Thought*)** and **Harry G. Frankfurt (`2004`, *The Reasons of Love*)**. Traces Platonic *erōs*, mystery, psychological visibility, self-esteem, and the rational-volitional structure of love.',
+      simpleIntro:
+        'Why does falling in love feel like discovering a missing piece of yourself—and why can desire feel both thrilling and mysterious? This unit looks at romantic passion through ancient Greece and modern psychology. Plato pictures erōs (passionate love) not as a tidy feeling, but as a restless longing sparked by what we lack and crave to understand—the beauty and mystery we cannot fully grasp. Nathaniel Branden adds a warm psychological insight: deep romance happens when someone truly notices, values, and understands who you are—giving you a living mirror of psychological visibility.',
+      readingGuides: [
+        {
+          citation: 'Geier (2002) & Branden (2008) — Platonic Erōs and Romantic Visibility',
+          simpleTakeaway:
+            'Geier unpacks Plato’s insight that we desire what we don’t fully possess: real love thrives on wonder and mystery, not boredom or total control. Branden captures why romantic connection feels electric: when a partner genuinely sees your quirks, dreams, and values—without faking—you experience "psychological visibility," feeling unmistakably real and affirmed alongside healthy self-respect.',
+          deepInsight:
+            'Geier reads Platonic erōs as a "daemonic" mediating force born of poverty and resourcefulness, orienting finite minds toward the transcendent "Tree of the Unknown." Branden grounds romantic attraction in reciprocal self-esteem and "psychological visibility"—where being perceived accurately validates personal agency—providing rich dialogue with Nussbaum’s cognitive emotions and Frankfurt’s reasons of caring.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -344,6 +368,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Marriage',
       whatThisUnitCovers:
         'Analyzes the moral architecture of intimate commitment and marriage via **Raja Halwani (`2010`, *Philosophy of Love, Sex, and Marriage*, Ch. 3, pp. 60–88)**—examining desire, consent, commitment, autonomy, personhood, and agency—paired with **Ven. K. Sri Dhammananda (`2013`, *“A Happy Married Life: A Buddhist Perspective”*)** on non-sacramental ethical partnership, *mettā*, and the ***Sigālovāda Sutta***.',
+      simpleIntro:
+        'Romance makes a dramatic movie, yet marriage asks a quieter, tougher question: how do two independent people share a life without losing fairness, consent, or personal freedom? This unit approaches marriage from two very different angles. Raja Halwani examines love, desire, and marriage through clear modern philosophy, stressing honest consent, mutual respect, and personal autonomy inside long-term commitment. Then Venerable K. Sri Dhammananda offers a warm Buddhist perspective: marriage isn’t a rigid command from heaven, but a practical friendship built on mettā (loving-kindness), shared duties, patience, and mutual support between equals.',
+      readingGuides: [
+        {
+          citation: 'Halwani (2010) & Dhammananda (2013) — Autonomy and Buddhist Partnership in Marriage',
+          simpleTakeaway:
+            'Halwani reminds us that a wedding ring never cancels personal boundaries: healthy marriage depends on ongoing consent, fairness, and respect for each partner as a full person. Dhammananda shows that Buddhism treats marriage as a down-to-earth social partnership—thriving not on magic, but on daily kindness, fidelity, gentle speech, and sharing household responsibilities fairly.',
+          deepInsight:
+            'Halwani defends an autonomy-centered ethics of intimate commitment, testing traditional marital exclusivity against consent, personhood, and non-instrumental desire. Dhammananda shifts marriage from sacramental ontology to ethical praxis rooted in the Sigālovāda Sutta’s reciprocal household duties and mettā (universal loving-kindness)—converging around volitional fidelity and non-possessive care rather than patriarchal ownership.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -486,6 +521,17 @@ const suite: CourseStudySuite = {
       unitTitle: '“We” Thinking, Feminism',
       whatThisUnitCovers:
         'Interrogates feminist critiques of romantic love, joint identity, and alternative relational structures through **Simone de Beauvoir (`1949`, *The Second Sex*, Pt. VI Ch. 2: *“The Woman in Love”*)**, **Noël Merino (`2004`, *“The Problem with ‘We’: Rethinking Joint Identity in Romantic Love”*)**, and **Adriana García-Andrade (`2018`, Ch. 7: *“Towards Socio-Political Meanings of Love and Non-Monogamous Bonding in Europe”*)**, contextualized by **Eva Illouz (`1997`, *Consuming the Romantic Utopia*)**.',
+      simpleIntro:
+        'People often say that when two partners marry, "two become one." Sounds sweet—until you ask whose career, name, voice, or freedom gets quietly swallowed inside that "one"! This closing unit brings sharp feminist questions to love. Simone de Beauvoir warns how unequal societies train women to make a man their entire meaning, turning love into self-erasure rather than free friendship. Noël Merino challenges the popular idea that couples must fuse into a single "we," defending distinct personal identities. Finally, Adriana García-Andrade examines how modern relationships—including non-monogamous bonds—expose hidden rules about romance, money, and power.',
+      readingGuides: [
+        {
+          citation: 'de Beauvoir (1949), Merino (2004), & García-Andrade (2018) — Feminist Critiques of Romance and the “We”',
+          simpleTakeaway:
+            'Beauvoir points out a real trap: when women are told love is their whole life while men chase bigger projects, "devotion" can mask unfair dependence. Merino adds that healthy partners stay two distinct people cheering each other on, rather than erasing boundaries into one merged "we." García-Andrade explores how alternative and non-monogamous bonds challenge society’s packaged scripts about romance.',
+          deepInsight:
+            'Beauvoir analyzes "the woman in love" as patriarchal immanence and bad faith, contrasting idolatrous self-surrender with authentic reciprocity between free equals. Merino critiques analytic "union" theories of love for dissolving moral autonomy and enabling asymmetric self-sacrifice. García-Andrade situates romantic norms and non-monogamous bonding within socio-political power and commodified capitalism, questioning monogamy’s institutionalized exclusivity.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

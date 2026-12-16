@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Applying Ethics to Climate Change',
   guideWords: 'MORAL STORM — CLIMATE JUSTICE — GEOENGINEERING',
   orientation: {
+    simpleOverview:
+      'Climate change is often presented through melting glaciers and carbon graphs, yet the hardest questions are moral: Who owes whom for past emissions? Why is it so tempting for today’s voters to push costs onto unborn children who cannot vote back? And what counts as fair climate action across rich and developing nations? This course applies clear philosophical tools directly to the climate crisis and the UN’s Sustainable Development Goal 13. In Unit 1, we explore why global warming creates a uniquely tricky moral trap—stretching across borders, across generations, and across gaps in our moral theories—and why human rights help clarify our duties. In Unit 2, we test competing ideas of climate justice, look at real governance obstacles facing global agreements, weigh risky geoengineering fixes like dimming sunlight, and ask what Hindu and Jain traditions of restraint add to modern climate ethics.',
     whatIsIt:
       '**Applying Ethics to Climate Change (`DU SBC 4`, NEP 2025–26, 2 Credits)** brings cutting-edge analytical, political, and cross-cultural ethics straight into humanity’s greatest existential challenge. Moving deliberately beyond purely scientific charts (`climate PPMs`) or cost-efficiency models, Unit 1 dissects why climate crisis triggers **Stephen M. Gardiner’s (2004/2006)** paralyzing **"Perfect Moral Storm"** alongside **Tim Hayward’s (2012)** climate–human-rights framework; Unit 2 tackles applied governance through **Dale Jamieson’s (2015)** nuanced *"Two Cheers for Climate Justice"*, **Marquardt & Schreurs’s (2024)** *Three Challenges for UN SDG 13*, and the explosive **Geoengineering Debate (`Jamieson 1996`; `Pankaj Jain 2019` from Hindu–Jain Perspectives)**.',
     whyItMatters:
@@ -58,6 +60,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Introduction to Theory',
       whatThisUnitCovers:
         'Explores why climate disruption constitutes a unique global and intergenerational ethical crisis through **Tim Hayward (2012)** (*"Climate Change and Ethics"*, *Nature Climate Change* 2: 843–848) and **Stephen M. Gardiner (2004)** (*"Ethics and Global Climate Change"*, *Ethics* 114(3): 555–600).',
+      simpleIntro:
+        'If you borrow a friend’s bicycle and break it, fixing it feels obviously fair. Now imagine billions of drivers and factories slowly altering the atmosphere over two centuries, hurting coastal villagers and great-grandchildren who had nothing to do with it. Suddenly our usual sense of blame and fairness feels stretched to the limit. This unit examines why climate change acts like a perfect moral storm: it tempts every country to pass the buck globally, tempts the present generation to pass costs onto the future, and strains our everyday moral ideas—making it crucial to frame a stable climate around basic human rights.',
+      readingGuides: [
+        {
+          citation: 'Hayward, T. (2012). Climate Change and Ethics.',
+          simpleTakeaway:
+            'Hayward cuts straight to the moral heart of climate change: burning fossil fuels is not just an engineering headache—it threatens basic human rights to food, water, health, and a livable home. Treating a safe climate as a shared human right helps decide fairly who must cut emissions first and who deserves help adapting.',
+          deepInsight:
+            'Hayward frames climate mitigation and adaptation around basic subsistence rights and equitable carbon-budget allocation. He argues that historical cumulative emissions, disproportionate per-capita footprints, and differentiated economic capabilities ground asymmetric duties between wealthy industrialized emitters and climate-vulnerable developing populations.',
+        },
+        {
+          citation: 'Gardiner, S. M. (2004). Ethics and Global Climate Change.',
+          simpleTakeaway:
+            'Gardiner calls climate change a perfect moral storm because three traps hit at once: rich countries pollute while poor ones suffer most, today’s adults enjoy cheap energy while future kids pay the bill, and our moral theories struggle with huge, scattered harms. Worse, this storm tempts us into clever excuses to delay action.',
+          deepInsight:
+            'Gardiner diagnoses the convergence of global spatial dispersion, intergenerational buck-passing, and theoretical gaps—compounded by Parfit’s Non-Identity Problem and contested social discount rates. Together these storms foster moral corruption: using sophisticated yet distorted ethical rationalizations to disguise self-interested procrastination and inaction.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -212,6 +232,143 @@ const suite: CourseStudySuite = {
       unitTitle: 'Climate Justice and SDG 13',
       whatThisUnitCovers:
         'Tests applied political action, governance bottlenecks, and planetary geoengineering ethics through **Dale Jamieson (2015)** (*"Two Cheers for Climate Justice"*), **Jens Marquardt & Miranda Schreurs (2024)** (*"Governing the Climate Crisis: Three Challenges for SDG 13"*), **Dale Jamieson (1996)** (*"Ethics and Intentional Climate Change"*), and **Pankaj Jain (2019)** (*"Climate Engineering From Hindu–Jain Perspectives"*).',
+      simpleIntro:
+        'Everyone agrees we need climate justice, yet nations sharply disagree on what justice actually requires—cutting emissions equally, paying climate reparations, or building cleaner tech fast? Even more controversial: what if warming gets so severe that scientists propose cooling Earth artificially by spraying reflective particles into the upper sky? This unit moves from theory into action under UN Sustainable Development Goal 13. We examine why global climate promises often stall, weigh the risks of intentionally engineering the planet’s climate, and bring Hindu and Jain insights on non-harm and restraint into the conversation.',
+      readingGuides: [
+        {
+          citation: 'Jamieson, D. (2015). Two Cheers for Climate Justice.',
+          simpleTakeaway:
+            'Jamieson cheers for putting fairness at the center of climate policy, yet adds a realistic warning: classic courtroom ideas of justice—finding one clear villain and one victim—struggle when billions of ordinary people contribute tiny amounts of carbon. Alongside justice, we need greener political institutions and everyday virtues like humility and care.',
+          deepInsight:
+            'Jamieson exposes how paradigm models of retributive and corrective justice—designed for localized, intentional harms between identifiable agents—falter on diffuse, cumulative climate harms. He argues for a pragmatic synthesis pairing global distributive norms and structural governance reform with cultivated green virtues.',
+        },
+        {
+          citation: 'Marquardt, J., & Schreurs, M. (2024). Governing the Climate Crisis: Three Challenges for SDG 13.',
+          simpleTakeaway:
+            'Passing a global goal like UN SDG 13 sounds inspiring on paper, yet turning promises into clean power grids hits three stubborn roadblocks: short-term national politics, clash of priorities with rapid economic growth, and uneven resources between countries. Understanding these traps helps design realistic climate action.',
+          deepInsight:
+            'Marquardt and Schreurs analyze institutional implementation gaps in SDG 13 across multilevel climate governance. They highlight polycentric coordination failures, entrenched fossil-fuel infrastructure lock-in, and persistent tensions between North–South equity demands and fragmented, non-binding national pledges.',
+        },
+        {
+          citation: 'Jamieson, D. (1996). Ethics and Intentional Climate Change.',
+          simpleTakeaway:
+            'Suppose engineers could cool the planet quickly by mimicking a volcanic eruption with sky-dimming aerosols. Sounds tempting—until you ask who controls the global thermostat! Jamieson warns that intentional climate engineering could trigger droughts elsewhere, create moral laziness about cutting emissions, and leave us worse off if stopped abruptly.',
+          deepInsight:
+            'In a foundational critique of solar radiation management, Jamieson argues that intentional climate engineering fails ethical scrutiny due to deep systemic uncertainty, undemocratic unilateral governance risks, and moral hazard—weakening mitigation resolve while turning Earth’s atmospheric commons into an irreversible experiment.',
+        },
+        {
+          citation: 'Jain, P. (2019). Climate Engineering From Hindu–Jain Perspectives & Unit 1 Exercises Header.',
+          simpleTakeaway:
+            'Jain asks how Hindu and Jain traditions—which revere nature as alive and practice ahimsa (non-harm) and aparigraha (non-greed)—view schemes to engineer Earth’s sky. Rather than rushing into risky technological fixes, these traditions urge humility, simpler living, and stopping harm at the source. Classroom workshops then put Unit 1’s ideas into group projects.',
+          deepInsight:
+            'Jain brings Dharmic ethics—karma, cosmic interdependence, ahimsa, and Jain anekāntavāda (epistemic humility)—into dialogue with modern geoengineering. He contends that manipulative planetary interventions risk deepening ecological violence compared with demand-side restraint, simpler living, and conscientious dharmic stewardship.',
+        },
+        {
+          citation: 'Unit 1 Activity 1: Group Project on Sustainability, Biodiversity or Greenhouse Effect.',
+          simpleTakeaway:
+            'Working in teams with digital tools, you investigate real local issues like biodiversity loss or urban heat islands, turning abstract climate numbers into concrete stories you can explain clearly.',
+          deepInsight:
+            'Collaborative inquiry grounds ethical reflection in empirical ecological systems, counteracting abstract moral paralysis with place-based analysis.',
+        },
+        {
+          citation: 'Unit 1 Activity 2: Group Presentations.',
+          simpleTakeaway:
+            'Each team shares its findings with the class, practicing how to communicate complex climate facts and moral trade-offs plainly without losing accuracy.',
+          deepInsight:
+            'Peer presentation cultivates civic deliberation and tests whether ethical claims survive public scrutiny and diverse perspectives.',
+        },
+        {
+          citation: 'Unit 1 Activity 3: Expert Lecture.',
+          simpleTakeaway:
+            'Hearing from a practitioner or scientist connects classroom ethics directly to fieldwork, policy hurdles, and real-world climate research.',
+          deepInsight:
+            'Interdisciplinary dialogue bridges normative philosophical theory with active atmospheric, ecological, or policy expertise.',
+        },
+        {
+          citation: 'Unit 1 Activity 4: Film on Climate Change.',
+          simpleTakeaway:
+            'Watching a documentary brings real human faces, flooded homes, and disappearing forests into the room—reminding us that climate ethics is about lived lives, not abstract puzzles.',
+          deepInsight:
+            'Narrative cinema bypasses psychological distancing, counteracting what Gardiner calls theoretical insulation from tangible ecological suffering.',
+        },
+        {
+          citation: 'Unit 1 Activity 5: Group Discussion on Lecture and Film.',
+          simpleTakeaway:
+            'Right after the talk and film, you unpack what hit hardest, spot where scientific facts meet moral choices, and hear classmates’ varied reactions.',
+          deepInsight:
+            'Guided discussion converts emotional resonance into reasoned ethical inquiry, testing individual intuitions against collective argument.',
+        },
+        {
+          citation: 'Unit 1 Activity 6: Debating Misinformation, Avoidance & Emotional Toll.',
+          simpleTakeaway:
+            'Why do people deny obvious warming or shut down from climate anxiety? Debating misinformation and emotional burnout helps you recognize denial tactics while staying hopeful and resilient.',
+          deepInsight:
+            'Examining epistemic denial and eco-anxiety directly operationalizes Gardiner’s concept of moral corruption and Jamieson’s call for psychological resilience.',
+        },
+        {
+          citation: 'Unit 2 Activity 1: Expert Lecture.',
+          simpleTakeaway:
+            'A specialist session on climate justice and SDG 13 shows how international treaties, city plans, and grassroots campaigns actually negotiate fairness.',
+          deepInsight:
+            'Grounded policy analysis connects abstract distributive principles to concrete governance bottlenecks in SDG 13 implementation.',
+        },
+        {
+          citation: 'Unit 2 Activity 2: Short Film and Written Review.',
+          simpleTakeaway:
+            'After watching a focused short film on climate impacts, writing a brief review sharpens your ability to judge arguments, evidence, and ethical framing cleanly.',
+          deepInsight:
+            'Critical film reviewing trains evaluative synthesis—dissecting implicit justice frameworks in public climate media.',
+        },
+        {
+          citation: 'Unit 2 Activity 3: Group Presentation on Social Impact.',
+          simpleTakeaway:
+            'Teams trace how heatwaves, crop failures, and floods hit farmworkers, women, and low-income neighborhoods hardest—making climate inequality visible close to home.',
+          deepInsight:
+            'Mapping intersectional vulnerability links climate impacts to structural socio-economic inequality rather than treating harm as uniform.',
+        },
+        {
+          citation: 'Unit 2 Activity 4: Project on Environmental Justice / SDG 13.',
+          simpleTakeaway:
+            'You design a focused mini-project tackling one concrete justice challenge under SDG 13, weighing fair solutions for all stakeholders involved.',
+          deepInsight:
+            'Applied policy design integrates Hayward’s rights baseline with Marquardt and Schreurs’s institutional realism.',
+        },
+        {
+          citation: 'Unit 2 Activity 5: Telling Stories About the Climate Crisis.',
+          simpleTakeaway:
+            'Sharing personal or community stories shows how changing seasons and weather touch ordinary lives, building empathy where dry statistics often fail.',
+          deepInsight:
+            'Storytelling activates moral imagination across temporal and spatial distance, countering abstract collective-action apathy.',
+        },
+        {
+          citation: 'Unit 2 Activity 6: Reading Popular Climate Literature.',
+          simpleTakeaway:
+            'Reading short essays or fiction about climate change reveals how writers help everyday readers picture future worlds and moral dilemmas vividly.',
+          deepInsight:
+            'Literary engagement bridges conceptual ethics and cultural imagination, illuminating lived human–ecological entanglements.',
+        },
+        {
+          citation: 'Unit 2 Activity 7: Debate on Climate Education & Awareness.',
+          simpleTakeaway:
+            'You debate why simple fact-sheets rarely change behavior and brainstorm honest, creative ways to spark real climate awareness on campus and beyond.',
+          deepInsight:
+            'Evaluating pedagogical and communication strategies probes the gap between cognitive awareness and collective behavioral transformation.',
+        },
+        {
+          citation: 'Unit 2 Activity 8: Awareness Drive / Field Trip.',
+          simpleTakeaway:
+            'Stepping outside the classroom—whether visiting a local watershed, waste plant, or running a campus drive—grounds big theories in tangible neighborhood action.',
+          deepInsight:
+            'Experiential fieldwork translates abstract civic responsibility into situated ecological praxis.',
+        },
+        {
+          citation: 'Unit 2 Activity 9: Student-Organized Solutions & Activism Workshop.',
+          simpleTakeaway:
+            'In the capstone workshop, students take the lead—designing practical, fair campus or community initiatives that turn ethical understanding into real momentum.',
+          deepInsight:
+            'Student-led deliberative action synthesizes normative ethics, governance literacy, and civic agency into constructive climate engagement.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',

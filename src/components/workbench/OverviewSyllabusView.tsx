@@ -1,6 +1,21 @@
-import { useState } from 'react';
-import { ArrowRight, CheckCircle2, ChevronDown, ChevronRight, FileText, Sparkles, XCircle } from 'lucide-react';
-import type { CatalogCourse, CourseStudySuite, DifficultyTier, SemesterNumber } from '../../types/duSuite';
+import { useMemo, useState } from 'react';
+import {
+  ArrowRight,
+  BookOpenCheck,
+  CheckCircle2,
+  ChevronDown,
+  ChevronRight,
+  Lightbulb,
+  Sparkles,
+  XCircle,
+} from 'lucide-react';
+import type {
+  CatalogCourse,
+  CourseStudySuite,
+  DifficultyTier,
+  ReadingGuideItem,
+  SemesterNumber,
+} from '../../types/duSuite';
 import type { WorkspaceTab } from '../../utils/storage';
 import { isSuiteAuthored } from '../../data/suiteRegistry';
 import { RichText } from '../RichText';
@@ -13,12 +28,72 @@ interface OverviewSyllabusViewProps {
   onNavigateTab: (tab: WorkspaceTab) => void;
 }
 
+type SyllabusReadingMode = 'complete' | 'basics' | 'outline';
+
 const TIER_CLASS: Record<DifficultyTier, string> = {
   Basic: 'is-valid',
   Intermediate: 'is-accent',
   Advanced: 'is-warn',
   Expert: 'is-danger',
 };
+
+const TIER_ORDER: Record<DifficultyTier, number> = {
+  Basic: 0,
+  Intermediate: 1,
+  Advanced: 2,
+  Expert: 3,
+};
+
+/**
+ * Normalizes minor PDF extraction line-wrap fractures (e.g. single words like
+ * "of", "this", "course", or split numbered headings across adjacent lines)
+ * purely for cleaner human reading in the syllabus view.
+ */
+function cleanSyllabusLines(rawItems: string[]): string[] {
+  const out: string[] = [];
+  for (const item of rawItems) {
+    const trimmed = item.trim().replace(/^[●•◦▪]\s*/, '');
+    if (!trimmed) continue;
+    if (
+      /^(?:\(?\d*\s*(?:\+\s*\d+)?\s*(?:Hrs?|Hours?)\)?|\d+\.\s*MAIN COURSE STRUCTURE|of this course are as follows:?)$/i.test(
+        trimmed,
+      )
+    ) {
+      continue;
+    }
+    const prev = out[out.length - 1];
+    const isContinuation =
+      prev &&
+      !/[.:?!]$/.test(prev) &&
+      (/^[a-z]/.test(trimmed) || /^(?:and|or|of|the|in|to|for|with|on|at|from|as|follows:?)\b/i.test(trimmed));
+    if (isContinuation) {
+      out[out.length - 1] = `${prev} ${trimmed}`.replace(/\s+/g, ' ').replace(/(?:\s*\.)+$/, '.');
+    } else {
+      out.push(trimmed.replace(/(?:\s*\.)+$/, '.'));
+    }
+  }
+  return out;
+}
+
+function cleanUnitTitle(title: string): string {
+  return title.replace(/\s*\(\d+\s*weeks?,?\s*\d*\s*$/i, '').trim();
+}
+
+function matchReadingGuide(
+  readingText: string,
+  idx: number,
+  guides?: ReadingGuideItem[],
+): ReadingGuideItem | null {
+  if (!guides || guides.length === 0) return null;
+  if (guides[idx]) return guides[idx];
+  const lower = readingText.toLowerCase();
+  return (
+    guides.find((g) => {
+      const surname = g.citation.split(/[,(\s]/)[0]?.toLowerCase() ?? '';
+      return surname.length >= 3 && lower.includes(surname);
+    }) ?? null
+  );
+}
 
 export function OverviewSyllabusView({
   course,
@@ -28,17 +103,55 @@ export function OverviewSyllabusView({
   onNavigateTab,
 }: OverviewSyllabusViewProps) {
   const [specimenPick, setSpecimenPick] = useState<number | null>(null);
-  const [openUnit, setOpenUnit] = useState<number | null>(1);
+  const [openUnits, setOpenUnits] = useState<Set<number>>(() => new Set([1]));
+  const [readingMode, setReadingMode] = useState<SyllabusReadingMode>('complete');
   const [activeSemGrid, setActiveSemGrid] = useState<SemesterNumber>(course.semester);
 
   const specimen = suite?.assessments.mcqs[0] ?? null;
   const semCourses = allCourses.filter((c) => c.semester === activeSemGrid);
+
+  const cleanedObjectives = useMemo(() => cleanSyllabusLines(course.objectives), [course.objectives]);
+  const cleanedOutcomes = useMemo(
+    () => cleanSyllabusLines(course.learningOutcomes),
+    [course.learningOutcomes],
+  );
+
+  const toggleUnit = (unitNum: number) => {
+    setOpenUnits((prev) => {
+      const next = new Set(prev);
+      if (next.has(unitNum)) next.delete(unitNum);
+      else next.add(unitNum);
+      return next;
+    });
+  };
+
+  const allUnitsOpen = course.units.length > 0 && course.units.every((u) => openUnits.has(u.unitNumber));
+
+  const toggleExpandAllUnits = () => {
+    if (allUnitsOpen) {
+      setOpenUnits(new Set([1]));
+    } else {
+      setOpenUnits(new Set(course.units.map((u) => u.unitNumber)));
+    }
+  };
 
   return (
     <div className="workbench-stack">
       {suite ? (
         <>
           <section className="surface-panel orientation-panel">
+            {suite.orientation.simpleOverview && (
+              <div className="simple-primer-box">
+                <div className="simple-primer-head">
+                  <Lightbulb size={15} />
+                  <span>In Simple English · Big Picture Before Any Jargon</span>
+                </div>
+                <p className="prose-body">
+                  <RichText text={suite.orientation.simpleOverview} />
+                </p>
+              </div>
+            )}
+
             <div className="orientation-grid">
               <div>
                 <h2 className="section-title">What Is This Philosophy?</h2>
@@ -182,47 +295,77 @@ export function OverviewSyllabusView({
               <p className="prose-body">
                 This paper&apos;s complete University of Delhi syllabus, unit topics, essential readings,
                 suggested readings, and tutorial specifications have been extracted directly from{' '}
-                <code>{course.sourcePdf}</code> (pp. {course.pageRange}). Full 5-layer study notes,
-                MCQs, matching columns, and model essays are scheduled in our phased build roadmap.
+                <code>{course.sourcePdf}</code> (pp. {course.pageRange}).
               </p>
             </div>
             <span className="ledger-pill is-accent">
-              <Sparkles size={12} /> Queued in Roadmap
+              <Sparkles size={12} /> Syllabus Archive
             </span>
           </div>
         </section>
       )}
 
-      <section className="surface-panel" aria-label="Official DU Syllabus Units and Readings">
+      <section className="surface-panel" aria-label="Official DU Syllabus Units and Complete Study Reader">
         <div className="section-head-row">
           <div>
-            <h2 className="section-title">Official DU Syllabus — Unit by Unit</h2>
+            <h2 className="section-title">Complete Syllabus Reader — Unit by Unit (Basics → Deep)</h2>
             <p className="section-sub tabular">
-              Source: {course.sourcePdf} (pp. {course.pageRange}) · {course.units.length} Official Units
+              Source: {course.sourcePdf} (pp. {course.pageRange}) · {course.units.length} Official Units ·
+              Plain-English Explanations Paired with Readings
             </p>
           </div>
           <span className="ledger-pill is-accent">
-            <FileText size={12} /> Converted MD Ground Truth
+            <BookOpenCheck size={12} /> Full Guided Reader
           </span>
         </div>
 
-        {(course.objectives.length > 0 || course.learningOutcomes.length > 0) && (
+        <div className="syllabus-toolbar">
+          <div className="filter-group" role="group" aria-label="Syllabus reading depth">
+            <button
+              type="button"
+              className={`filter-pill${readingMode === 'complete' ? ' is-active' : ''}`}
+              onClick={() => setReadingMode('complete')}
+            >
+              Complete Guide (Basics → Deep)
+            </button>
+            <button
+              type="button"
+              className={`filter-pill${readingMode === 'basics' ? ' is-active' : ''}`}
+              onClick={() => setReadingMode('basics')}
+            >
+              Simple English &amp; Basics Only
+            </button>
+            <button
+              type="button"
+              className={`filter-pill${readingMode === 'outline' ? ' is-active' : ''}`}
+              onClick={() => setReadingMode('outline')}
+            >
+              DU PDF Outline Only
+            </button>
+          </div>
+
+          <button type="button" className="btn btn-ghost-surface btn-sm" onClick={toggleExpandAllUnits}>
+            {allUnitsOpen ? 'Collapse to Unit 1' : `Expand All ${course.units.length} Units`}
+          </button>
+        </div>
+
+        {(cleanedObjectives.length > 0 || cleanedOutcomes.length > 0) && (
           <div className="syllabus-meta-grid">
-            {course.objectives.length > 0 && (
+            {cleanedObjectives.length > 0 && (
               <div className="concept-slot">
                 <div className="field-label">Course Objectives</div>
                 <ul className="syllabus-list">
-                  {course.objectives.slice(0, 6).map((obj, i) => (
+                  {cleanedObjectives.slice(0, 6).map((obj, i) => (
                     <li key={i}>{obj}</li>
                   ))}
                 </ul>
               </div>
             )}
-            {course.learningOutcomes.length > 0 && (
+            {cleanedOutcomes.length > 0 && (
               <div className="concept-slot">
                 <div className="field-label">Learning Outcomes</div>
                 <ul className="syllabus-list">
-                  {course.learningOutcomes.slice(0, 6).map((lo, i) => (
+                  {cleanedOutcomes.slice(0, 6).map((lo, i) => (
                     <li key={i}>{lo}</li>
                   ))}
                 </ul>
@@ -233,42 +376,263 @@ export function OverviewSyllabusView({
 
         <div className="units-accordion">
           {course.units.map((u) => {
-            const expanded = openUnit === u.unitNumber;
+            const expanded = openUnits.has(u.unitNumber);
+            const unitStudy = suite?.unitsContent.find((m) => m.unitNumber === u.unitNumber) ?? null;
+            const orderedConcepts = unitStudy
+              ? [...unitStudy.concepts].sort((a, b) => TIER_ORDER[a.tier] - TIER_ORDER[b.tier])
+              : [];
+            const cleanedTopics = cleanSyllabusLines(u.topics);
+            const cleanedReadings = cleanSyllabusLines(u.essentialReadings);
+
             return (
               <div key={u.unitNumber} className="unit-card">
                 <button
                   type="button"
                   className="unit-card-toggle"
-                  onClick={() => setOpenUnit(expanded ? null : u.unitNumber)}
+                  onClick={() => toggleUnit(u.unitNumber)}
                   aria-expanded={expanded}
                 >
                   <div className="unit-card-head">
                     <span className="unit-badge tabular">Unit {u.unitNumber}</span>
-                    <span className="unit-title">{u.title}</span>
+                    <span className="unit-title">{cleanUnitTitle(u.title)}</span>
                     {u.duration && <span className="unit-dur tabular">{u.duration}</span>}
                   </div>
                   {expanded ? <ChevronDown size={17} /> : <ChevronRight size={17} />}
                 </button>
+
                 {expanded && (
                   <div className="unit-card-body">
-                    {u.topics.length > 0 && (
-                      <div className="unit-block">
-                        <div className="field-label">Prescribed Topics</div>
-                        <ul className="syllabus-list">
-                          {u.topics.map((t, i) => (
-                            <li key={i}>{t}</li>
-                          ))}
-                        </ul>
+                    {unitStudy && readingMode !== 'outline' && (
+                      <div className="simple-primer-box">
+                        <div className="simple-primer-head">
+                          <Lightbulb size={14} />
+                          <span>Step 1 · Understand Unit {u.unitNumber} in Simple English (Basics)</span>
+                        </div>
+                        {unitStudy.simpleIntro && (
+                          <p className="prose-body">
+                            <RichText text={unitStudy.simpleIntro} />
+                          </p>
+                        )}
+                        <p className={`prose-body${unitStudy.simpleIntro ? ' prose-sub' : ''}`}>
+                          <RichText text={unitStudy.whatThisUnitCovers} />
+                        </p>
+
+                        {unitStudy.technicalLexicon.length > 0 && (
+                          <div className="mini-glossary-wrap">
+                            <div className="field-label">Key Words Made Simple (Read First)</div>
+                            <div className="mini-glossary-grid">
+                              {unitStudy.technicalLexicon.map((lex, i) => (
+                                <div key={i} className="mini-glossary-card">
+                                  <div className="mini-glossary-top">
+                                    <strong>{lex.term}</strong>
+                                    {lex.literalMeaning && (
+                                      <span className="mini-glossary-lit">{lex.literalMeaning}</span>
+                                    )}
+                                  </div>
+                                  <p className="mini-glossary-desc">
+                                    <RichText text={lex.technicalMeaning} />
+                                  </p>
+                                </div>
+                              ))}
+                            </div>
+                          </div>
+                        )}
                       </div>
                     )}
-                    {u.essentialReadings.length > 0 && (
-                      <div className="unit-block">
-                        <div className="field-label">Essential Readings</div>
-                        <ul className="syllabus-list">
-                          {u.essentialReadings.map((r, i) => (
-                            <li key={i}>{r}</li>
+
+                    <div className="syllabus-unit-official-grid">
+                      {cleanedTopics.length > 0 && (
+                        <div className="unit-block">
+                          <div className="field-label">Official Syllabus Topics</div>
+                          <ul className="syllabus-list">
+                            {cleanedTopics.map((t, i) => (
+                              <li key={i}>{t}</li>
+                            ))}
+                          </ul>
+                        </div>
+                      )}
+
+                      {cleanedReadings.length > 0 && (
+                        <div className="unit-block">
+                          <div className="field-label">
+                            {readingMode === 'outline'
+                              ? 'Essential Readings'
+                              : 'Step 2 · What Each Essential Reading Actually Teaches'}
+                          </div>
+                          {readingMode !== 'outline' && unitStudy?.readingGuides && unitStudy.readingGuides.length > 0 ? (
+                            <div className="reading-guide-stack">
+                              {cleanedReadings.map((r, i) => {
+                                const guide = matchReadingGuide(r, i, unitStudy.readingGuides);
+                                return (
+                                  <div key={i} className="reading-guide-card">
+                                    <div className="reading-guide-citation">{r}</div>
+                                    {guide && (
+                                      <div className="reading-guide-notes">
+                                        <p className="prose-body">
+                                          <strong>In Simple English: </strong>
+                                          <RichText text={guide.simpleTakeaway} />
+                                        </p>
+                                        {readingMode === 'complete' && (
+                                          <p className="prose-body prose-sub">
+                                            <strong>Deeper Philosophical Point: </strong>
+                                            <RichText text={guide.deepInsight} />
+                                          </p>
+                                        )}
+                                      </div>
+                                    )}
+                                  </div>
+                                );
+                              })}
+                            </div>
+                          ) : (
+                            <ul className="syllabus-list">
+                              {cleanedReadings.map((r, i) => (
+                                <li key={i}>{r}</li>
+                              ))}
+                            </ul>
+                          )}
+                        </div>
+                      )}
+                    </div>
+
+                    {unitStudy && readingMode !== 'outline' && orderedConcepts.length > 0 && (
+                      <div className="syllabus-reader-block">
+                        <div className="field-label">
+                          {readingMode === 'basics'
+                            ? 'Step 3 · Core Ideas & Everyday Examples (Basics)'
+                            : 'Step 3 · Complete Concept Walkthrough (From Simple Basics to Deep Mastery)'}
+                        </div>
+                        <div className="syllabus-concept-stack">
+                          {orderedConcepts.map((c, idx) => (
+                            <article key={c.id} className="syllabus-concept-card">
+                              <div className="syllabus-concept-head">
+                                <span className={`ledger-pill ${TIER_CLASS[c.tier]}`}>{c.tier}</span>
+                                <h3 className="syllabus-concept-title">
+                                  {idx + 1}. <RichText text={c.name} />
+                                </h3>
+                              </div>
+
+                              <div className="syllabus-concept-layers">
+                                <div className="concept-slot">
+                                  <div className="field-label">Start Here · The Idea in Simple Words</div>
+                                  <p className="prose-body">
+                                    <RichText text={c.layer1_whatIsIt} />
+                                  </p>
+                                </div>
+
+                                <div className="concept-slot is-analogy">
+                                  <div className="field-label">Why It Matters &amp; Everyday Example</div>
+                                  <p className="prose-body">
+                                    <RichText text={c.layer2_whyItMattersAndAnalogy} />
+                                  </p>
+                                </div>
+
+                                {readingMode === 'complete' && (
+                                  <>
+                                    <div className="concept-slot is-mechanism">
+                                      <div className="field-label">Deep Dive · How It Works Step by Step</div>
+                                      <p className="prose-body">
+                                        <RichText text={c.layer3_deepMechanism} />
+                                      </p>
+                                    </div>
+
+                                    <div className="concept-slot is-nuance">
+                                      <div className="field-label">Critics &amp; Debate · Objections and Replies</div>
+                                      <p className="prose-body">
+                                        <RichText text={c.layer4_dialecticalObjections} />
+                                      </p>
+                                    </div>
+
+                                    <div className="concept-slot is-trap">
+                                      <div className="field-label">Scholarly Mastery &amp; Common Confusions</div>
+                                      <p className="prose-body">
+                                        <RichText text={c.layer5_expertFrontierAndTrap} />
+                                      </p>
+                                    </div>
+                                  </>
+                                )}
+                              </div>
+
+                              <div className="recall-anchor-bar">
+                                <strong>Quick Memory Summary:</strong>{' '}
+                                <RichText text={c.recallAnchor} />
+                              </div>
+                            </article>
                           ))}
-                        </ul>
+                        </div>
+                      </div>
+                    )}
+
+                    {unitStudy &&
+                      readingMode === 'complete' &&
+                      unitStudy.argumentReconstructions.length > 0 && (
+                        <div className="syllabus-reader-block">
+                          <div className="field-label">
+                            Step 4 · Core Philosophical Arguments in Step-by-Step Form
+                          </div>
+                          <div className="syllabus-arg-grid">
+                            {unitStudy.argumentReconstructions.map((arg) => (
+                              <article key={arg.id} className="syllabus-concept-card">
+                                <div className="syllabus-concept-head">
+                                  <span className="ledger-pill is-accent">{arg.proponent}</span>
+                                  <h4 className="syllabus-concept-title">
+                                    <RichText text={arg.title} />
+                                  </h4>
+                                </div>
+                                <ol className="syllabus-list">
+                                  {arg.premises.map((p, pi) => (
+                                    <li key={pi}>
+                                      <RichText text={p} />
+                                    </li>
+                                  ))}
+                                </ol>
+                                <div className="concept-slot is-mechanism">
+                                  <div className="field-label">Reasoning Link &amp; Conclusion</div>
+                                  <p className="prose-body">
+                                    <RichText text={arg.bridgeRule} /> →{' '}
+                                    <strong>
+                                      <RichText text={arg.conclusion} />
+                                    </strong>
+                                  </p>
+                                </div>
+                                <div className="concept-slot is-nuance">
+                                  <div className="field-label">Objection &amp; Reply</div>
+                                  <p className="prose-body">
+                                    <strong>Objection:</strong> <RichText text={arg.classicObjection} />
+                                  </p>
+                                  <p className="prose-body prose-sub">
+                                    <strong>Reply:</strong> <RichText text={arg.counterReply} />
+                                  </p>
+                                </div>
+                              </article>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+
+                    {unitStudy && (
+                      <div className="action-row" style={{ paddingTop: 4 }}>
+                        <button
+                          type="button"
+                          className="btn btn-primary btn-sm"
+                          onClick={() => onNavigateTab('mcq')}
+                        >
+                          Practice MCQs <ArrowRight size={13} />
+                        </button>
+                        <button
+                          type="button"
+                          className="btn btn-ghost-surface btn-sm"
+                          onClick={() => onNavigateTab('matching')}
+                        >
+                          Match Columns
+                        </button>
+                        <button
+                          type="button"
+                          className="btn btn-ghost-surface btn-sm"
+                          onClick={() => onNavigateTab('written')}
+                        >
+                          Model Written Q&amp;As
+                        </button>
                       </div>
                     )}
                   </div>
@@ -282,9 +646,11 @@ export function OverviewSyllabusView({
           <div className="concept-slot" style={{ marginTop: 14 }}>
             <div className="field-label">Suggested / Further Readings</div>
             <ul className="syllabus-list">
-              {course.suggestedReadings.slice(0, 14).map((r, i) => (
-                <li key={i}>{r}</li>
-              ))}
+              {cleanSyllabusLines(course.suggestedReadings)
+                .slice(0, 14)
+                .map((r, i) => (
+                  <li key={i}>{r}</li>
+                ))}
             </ul>
           </div>
         )}

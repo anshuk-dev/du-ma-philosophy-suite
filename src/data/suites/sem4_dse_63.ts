@@ -8,6 +8,8 @@ const suite: CourseStudySuite = {
   guideWords:
     'Denotation vs. Connotation • Sinn & Bedeutung • Theory of Descriptions • Ordinary Referring & Presupposition • Referential vs. Attributive • Rigid Designation & Causal Theory • Essential Indexical',
   orientation: {
+    simpleOverview:
+      'Words feel effortless until you ask how a simple name connects to a real thing in the world. Say "the Morning Star is the Evening Star"—both names point to the planet Venus, yet discovering they match felt like genuine scientific news, whereas "Venus is Venus" tells you nothing! Why? This course unravels the puzzle of how proper names, everyday descriptions ("the tallest mountain"), and words like "I" or "water" latch onto reality. You start with John Stuart Mill and Gottlob Frege on whether names carry hidden meanings or only point. Next, Bertrand Russell, P. F. Strawson, and Keith Donnellan debate what happens when descriptions point to nothing or get used loosely in conversation. Finally, Saul Kripke, Hilary Putnam, and John Perry show why reality outside our heads—science, history, and where we stand—anchors what our words mean.',
     whatIsIt:
       'DSE 63 investigates the most fundamental bridge between language and reality: how singular terms—proper names (“Aristotle”, “Hesperus”), definite descriptions (“the present King of France”, “the morning star”), natural-kind nouns (“water”), and indexicals (“I”, “now”, “here”)—hook onto objects in the world, carry cognitive significance in thought, and govern the truth-conditions of our statements. At its core lies a century-long philosophical drama: does a name point directly to its bearer like a bare tag (Mill, Kripke), or does it reach its object only via a mediating descriptive sense (Frege, Russell)? And when we use a phrase like “the man drinking a martini,” are we making an existential quantificational claim (Russell), presupposing an object in context (Strawson), or exploiting a pragmatic tool to pick out someone in the room (Donnellan)?',
     whyItMatters:
@@ -55,6 +57,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Unit 1: Names: Sense and Reference',
       whatThisUnitCovers:
         'Examines the foundational debate over what proper names mean: John Stuart Mill’s (1872) distinction between denotation and connotation classifying proper names as non-connotative marks, Gottlob Frege’s (1892/1970) semantic triad of sign, sense (Sinn), and reference (Bedeutung) crafted to solve the puzzle of identity and indirect contexts, and U. Pardey & K. F. Wehmeier’s (2025) revisionist evaluation of cognitive value.',
+      simpleIntro:
+        'Suppose your friend introduces you to "Clark Kent" and later warns you about "Superman." Even though both names belong to the exact same person, believing "Superman can fly" feels totally different from believing "Clark Kent can fly." If a name’s whole job is just pointing to someone like a luggage tag, how can swapping two tags for the same person change what a sentence tells us? This unit introduces the classic showdown between Mill, who says proper names are pure labels with no dictionary definition, and Frege, who argues every name carries a "sense"—a particular way of presenting the object.',
+      readingGuides: [
+        {
+          citation: 'Mill, J. S. (1872). Of Names (A System of Logic, Book I, Ch. II).',
+          simpleTakeaway:
+            'John Stuart Mill compares a proper name to a chalk mark on a door in the Arabian Nights: it picks out one specific house without describing its color or size. Words like "white" or "mother" convey attributes (connotation), whereas proper names like "Dartmouth" simply point to an object (denotation) even if the river dries up.',
+          deepInsight:
+            'Mill’s distinction between denotation (referent) and connotation (identifying attributes) grounds direct-reference theory: non-connotative singular terms contribute only their bearer to truth-conditions. However, Mill leaves unsolved how two co-referential non-connotative names can differ in informative value inside identity statements or belief attributions.',
+        },
+        {
+          citation: 'Frege, G. (1892/1970). On Sense and Reference (Über Sinn und Bedeutung).',
+          simpleTakeaway:
+            'Why does "Hesperus is Phosphorus" teach astronomers something exciting, while "Hesperus is Hesperus" is obvious? Gottlob Frege splits meaning in two: reference (Bedeutung) is the actual object you talk about, while sense (Sinn) is the mental spotlight or clue guiding you to it. Two clues can illuminate the same planet differently.',
+          deepInsight:
+            'Frege resolves the cognitive-significance puzzle by making Sinn an objective, public "mode of presentation" that determines reference (except in opaque indirect-discourse contexts, where words shift to refer to their customary senses). Truth-value serves as the Bedeutung of a whole declarative sentence, preserved under substitution of expressions with identical sense.',
+        },
+        {
+          citation: 'Pardey, U., & Wehmeier, K. F. (2025). Cognitive Value (Frege: Identity Challenges Reflection).',
+          simpleTakeaway:
+            'Teachers often summarize Frege in one neat slogan: same object, different mental descriptions, hence new knowledge. Pardey and Wehmeier slow down and show that Frege’s own idea of "cognitive value" is trickier than standard textbooks claim, pushing us to rethink how identity sentences actually create new insight for thinkers.',
+          deepInsight:
+            'This revisionist study interrogates standard Neo-Fregean readings of Erkenntniswert (cognitive value), showing how Frege’s shifts between Begriffsschrift (linguistic signs) and "Über Sinn und Bedeutung" (modes of presentation) leave unresolved tensions between epistemic informativeness, logical triviality, and formal identity relations.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -197,6 +224,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Unit 2: Semantics of Descriptions',
       whatThisUnitCovers:
         'Tracks the classic mid-century clash between formal-logical analysis and ordinary-language philosophy over definite descriptions (“the F”): Bertrand Russell’s (1905) quantificational elimination of denoting phrases as incomplete symbols, P. F. Strawson’s (1950) pragmatic critique distinguishing expressions from uses and truth-value entailment from presupposition, and Russell’s (1957) pointed defense.',
+      simpleIntro:
+        'What happens if someone announces, "The present King of France is bald"? There is no King of France right now—so is that sentence false, or does it somehow misfire without being either true or false? This unit stages one of the fiercest debates in twentieth-century philosophy. Bertrand Russell argues that phrases like "the so-and-so" are secretly bundles of logical claims ("There exists a unique person..."), making the sentence plainly false. P. F. Strawson fires back that real speakers don’t use sentences like logic textbooks—when the King doesn’t exist, the question of truth simply never gets off the ground.',
+      readingGuides: [
+        {
+          citation: 'Russell, B. (1905). On Denoting.',
+          simpleTakeaway:
+            'If "the present King of France" has to stand for something in order to mean anything, we’d have to invent ghostly non-existent kings! Bertrand Russell avoids that trap by translating the phrase away: saying "The King of France is bald" really says three plain things—there is a king, only one, and he’s bald. Since nobody is king, it’s simply false.',
+          deepInsight:
+            'Russell treats definite descriptions as "incomplete symbols" lacking isolated meaning; in logical form, "The F is G" unpacks into an existential quantifier, a uniqueness clause, and a predication: ∃x (Fx ∧ ∀y (Fy → y = x) ∧ Gx). This scope-sensitive machinery cleanly resolves empty descriptions, excluded-middle puzzles, and opaque belief contexts without Meinongian objects.',
+        },
+        {
+          citation: 'Strawson, P. F. (1950). On Referring.',
+          simpleTakeaway:
+            'P. F. Strawson accuses Russell of confusing a sentence printed on a page with a real person speaking in a room. "The table is covered with books" isn’t about the only table in the universe—you use it in context to point to this table. If no king exists, the speaker fails to refer, so the statement is neither true nor false.',
+          deepInsight:
+            'Strawson separates meaning (a property of expressions/sentences) from referring and truth-value (acts/properties of situated uses). Existence of a unique referent is not asserted as part of truth-conditions, as Russell claimed, but is a pragmatic presupposition required for a statement to have a truth-value at all.',
+        },
+        {
+          citation: 'Russell, B. (1957). Mr. Strawson on Referring.',
+          simpleTakeaway:
+            'Seven years later, Bertrand Russell snaps back at Strawson in a short, sharp reply. He argues that Strawson confuses ordinary conversational habits (like saying "the table" when we mean "this table near me") with the core logic of definite descriptions, and insists that saying "The King of France is wise" truly feels false, not meaningless.',
+          deepInsight:
+            'Russell defends formal semantic analysis against ordinary-language pragmatics by isolating indexicals ("egocentric particulars") from genuine definite descriptions. He maintains that truth-value gaps conflict with classical logic and everyday intuition whenever empty descriptions appear in plain assertions rather than conversational presupposition failures.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -334,6 +386,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Unit 3: Uses of Descriptions and Presupposition',
       whatThisUnitCovers:
         'Explores the pragmatics and deeper ontology of referring and presupposition: Keith Donnellan’s (1966) celebrated distinction between attributive and referential uses of definite descriptions—showing where both Russell and Strawson misfire—and P. F. Strawson’s (1959/2025) metaphysical grounding of the subject–predicate distinction and fact-presupposition in Chapter 6 of Individuals.',
+      simpleIntro:
+        'Imagine you are at a party, point toward a smiling guest holding a martini glass, and whisper, "The man drinking a martini looks very happy." Later you learn his glass actually held plain water! Did you still manage to talk about that specific guest? Keith Donnellan noticed that people use "the so-and-so" in two totally different ways—sometimes to pick out whoever fits the description, and sometimes just as a handy pointer to someone right in front of them. Alongside Strawson’s deeper look at how subjects and predicates anchor our speech in shared physical reality, this unit reveals how speaker intention reshapes reference.',
+      readingGuides: [
+        {
+          citation: 'Donnellan, K. S. (1966). Reference and Definite Descriptions.',
+          simpleTakeaway:
+            'Keith Donnellan draws a famous line between two uses of "the murderer of Smith." Used attributively (by a detective at a crime scene), it means "whoever did this awful deed." Used referentially (pointing at an odd defendant in court), you successfully mean that person right there even if he turns out to be innocent.',
+          deepInsight:
+            'Donnellan argues neither Russell nor Strawson accommodates referential uses, where a speaker picks out an intended object despite a misdescription—suggesting a pragmatic/semantic split between speaker’s reference and semantic reference (later pressed by Kripke to defend Russell’s semantics).',
+        },
+        {
+          citation: 'Strawson, P. F. (1959/2025). Individuals, Ch. 6: Logical Subjects and Particular Objects.',
+          simpleTakeaway:
+            'Why can we say "Socrates is wise" without trouble, yet feel odd saying "Wisdom is Socratized"? P. F. Strawson explains that concrete things in space and time—people, trees, tables—naturally serve as logical subjects we point to first, because identifying shared physical objects lets us attach descriptions afterward.',
+          deepInsight:
+            'Strawson grounds the grammatical subject–predicate asymmetry in descriptive metaphysics: identifying particulars presupposes an empirical spatio-temporal framework shared by speaker and hearer (completeness of introduction), explaining why presupposition failure blocks truth-evaluation when a subject-term fails to locate a particular.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -472,6 +542,45 @@ const suite: CourseStudySuite = {
       unitTitle: 'Unit 4: Rigid and Non-rigid Designators',
       whatThisUnitCovers:
         'Presents the late-twentieth- and twenty-first-century transformation of reference theory: Saul Kripke’s (1980) rigid designation, causal-historical chains, and necessary a posteriori truths; Gareth Evans’s (1973) information-source correction; Hilary Putnam’s (1973) Twin Earth semantic externalism for natural kinds; John Perry’s (1979) problem of the essential indexical; and Graham Stevens’s (2026) synthesis of names, indexicals, and descriptive characters.',
+      simpleIntro:
+        'Could "water" have turned out to be something other than H2O, or could "Aristotle" have been someone else if we discovered he never taught Alexander the Great? Earlier thinkers believed names were secret checklists of descriptions—so whoever taught Alexander was Aristotle. In this thrilling finale, Saul Kripke shatters that picture: names are "rigid designators" handed down through a chain of speakers like a baton, sticking to the very same person across all imagined worlds. Hilary Putnam then uses "Twin Earth" to prove "meanings just ain’t in the head," while John Perry shows why saying "I" cannot be replaced by any third-person description.',
+      readingGuides: [
+        {
+          citation: 'Kripke, S. (1980). Naming and Necessity (Lectures I & II).',
+          simpleTakeaway:
+            'Suppose we learn tomorrow that Gödel didn’t prove his famous theorem—someone named Schmidt did, and Gödel stole it. When you say "Gödel," you still mean the man Gödel, not the unknown Schmidt! Saul Kripke argues names don’t work like descriptions; they latch onto someone at a naming ceremony and stay locked onto that same person in every "what-if" scenario.',
+          deepInsight:
+            'Kripke’s modal, epistemic, and semantic arguments dismantle descriptivism: proper names are rigid designators picking out the same individual across all possible worlds where it exists, grounded in causal-historical chains of communication rather than Fregean descriptive senses—yielding necessary a posteriori truths like "Hesperus is Phosphorus."',
+        },
+        {
+          citation: 'Evans, G. (1973). The Causal Theory of Names.',
+          simpleTakeaway:
+            'Pure causal chains have a funny flaw: "Madagascar" originally named part of mainland Africa until Marco Polo accidentally misheard sailors and applied it to the island! Gareth Evans fixes Kripke’s model by showing that a name’s current reference depends not just on an ancient baptism, but on the ongoing dominant cluster of information speakers gather from the object.',
+          deepInsight:
+            'Evans exposes the problem of reference-shift in pure historical-chain theories and proposes a hybrid causal-information model: a name refers to the dominant source of the community’s body of beliefs (the dossier), preserving anti-descriptivist externalism while accommodating real-world semantic drift.',
+        },
+        {
+          citation: 'Putnam, H. (1973). Meaning and Reference.',
+          simpleTakeaway:
+            'Imagine a Twin Earth identical to ours in every way, except the clear liquid in their lakes isn’t H2O—it’s a completely different chemical, XYZ. Even if someone in 1750 knows zero chemistry and thinks identical thoughts inside her skull, Earth’s "water" means H2O while Twin Earth’s means XYZ. As Hilary Putnam famously concludes: "meanings just ain’t in the head!"',
+          deepInsight:
+            'Extending rigidity to natural-kind terms, Putnam demonstrates semantic externalism via Twin Earth and the "division of linguistic labor": indexicality to real-world samples plus expert scientific knowledge fixes extension, proving that identical narrow psychological states do not determine identical meanings.',
+        },
+        {
+          citation: 'Perry, J. (1979). The Problem of the Essential Indexical.',
+          simpleTakeaway:
+            'You follow a trail of spilled sugar down a supermarket aisle, looking for the messy shopper—until you glance in a mirror and realize, "I am making a mess!" Knowing every third-person fact about "John Perry" won’t make you tilt your cart unless you grasp the tiny word "I." Indexicals like "I," "here," and "now" are irreplaceable for action.',
+          deepInsight:
+            'Perry distinguishes the proposition believed (truth-conditions) from the belief state (cognitive character or role) under which it is held. No impersonal descriptive or Millian proposition can explain rational action without an irreducibly indexical mode of self-location.',
+        },
+        {
+          citation: 'Stevens, G. (2026). Names, Indexicals, and Descriptive Characters.',
+          simpleTakeaway:
+            'Are proper names pure tags, or do they work a bit like "I" and "here" by carrying a built-in rule for how to use them in context? Graham Stevens investigates whether names possess "descriptive characters"—quiet rules guiding speakers—without falling back into the old description theories Kripke defeated.',
+          deepInsight:
+            'Stevens engages contemporary debates over indexicalist and neo-descriptivist semantics for proper names, testing whether Kaplanian character—linguistic rules mapping contexts of utterance to referents—can capture Fregean cognitive significance, bare metalinguistic naming practices, and empty-name discourse while preserving Kripkean modal rigidity across counterfactual worlds.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Classical Indian Philosophy: Pramāṇa Śāstra',
   guideWords: 'PRAMĀṆA — VYĀPTI — ŚABDA',
   orientation: {
+    simpleOverview:
+      'Suppose you mistake a coiled rope in dim twilight for a snake, or trust a friend who warns you a bridge is closed. How do we tell genuine knowledge apart from lucky guesses, illusions, and rumors? Classical Indian philosophy built a rigorous science of knowledge called Pramāṇa Śāstra—the study of reliable means of knowing. This course guides you through three towering Indian schools. First, we study Nyāya, India’s realist school of logic, starting from Gautama’s opening aphorisms on why clear knowing frees us from avoidable suffering, and continuing through Annaṃbhaṭṭa’s handbook on perception, inference, and testimony. Next, we turn to Buddhist thinker Dignāga, who argues pure perception grasps only raw, wordless flashes of reality before language steps in. Finally, we read Advaita Vedānta to see how words convey subtle non-dual truth.',
     whatIsIt:
       '*Pramāṇa Śāstra* is classical Indian epistemology—the disciplined inquiry into what distinguishes genuine knowledge (*pramā*) from mere belief, doubt (*saṃśaya*), or error (*viparyaya*), and into the reliable cognitive instruments (*pramāṇas*) that produce valid awareness. Unlike traditions that treat knowing as an isolated mental representation disconnected from action or ontology, classical Indian thinkers test knowledge through *pravṛtti-sāmarthya* (successful practical engagement) and ask a razor-sharp question: *What kinds of objects can perception, inference, and language actually reach, and where do the limits of one instrument give way to another?*',
     whyItMatters:
@@ -58,6 +60,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Nyāya: Setting the Foundation',
       whatThisUnitCovers:
         'This unit studies the birth of systematic Indian epistemology in Gautama’s *Nyāyasūtra* (1.1.1–1.1.4) read through Vātsyāyana’s foundational *Nyāyabhāṣya* (trans. Ganganatha Jha 1939; Chattopadhyay & Gangopadhyaya 1967). It establishes why *pramāṇa* inquiry arises from practical efficacy (*pravṛtti-sāmarthya*), connects the 16 *padārthas* and the fourfold cognitive structure (*pramātṛ, pramāṇa, prameya, pramiti*) to liberation (*apavarga*, NS 1.1.2), defends the four *pramāṇas* and *pramāṇa-samplava* (NS 1.1.3), and dissects Gautama’s four-part realist definition of *pratyakṣa* (NS 1.1.4).',
+      simpleIntro:
+        'Why would a philosophy book about logic and evidence begin by promising ultimate freedom from suffering? For Gautama, founder of the Nyāya school, clear thinking is not dry wordplay—confusion about what is real traps us in mistakes, greed, and misery, whereas accurate knowledge guides wise action and peace. In this opening unit, we read the first four founding aphorisms of the Nyāyasūtra alongside Vātsyāyana’s classic commentary: mapping the sixteen tools of rational inquiry, tracing how ignorance leads to suffering, listing the four trusted ways of knowing, and defining direct sensory perception.',
+      readingGuides: [
+        {
+          citation: 'Jha, G. (tr.) (1939). Nyāyasūtra with Bhāṣya of Vātsyāyana (Sūtras 1–4).',
+          simpleTakeaway:
+            'Jha’s translation walks us through Nyāya’s grand opening plan: truth matters because knowing things accurately helps our actions succeed—just as recognizing real water quenches thirst while chasing a mirage leaves you dry. Sūtras 1 to 4 link clear debate tools to freedom from suffering and introduce perception, inference, comparison, and reliable testimony.',
+          deepInsight:
+            'Vātsyāyana’s Bhāṣya establishes Nyāya’s foundational pramāṇa-realist epistemology: truth is verified pragmatically via successful volitional action (pravṛtti-sāmarthya), while Sūtra 1.1.2 links cognitive error (mithyā-jñāna) causally to defect, rebirth, and suffering—grounding logical method soteriologically in apavarga (liberation).',
+        },
+        {
+          citation: 'Chattopadhyay, D., & Gangopadhyaya, M. K. (1967). Nyāya Philosophy (Vol. 1, Sūtras 1–4).',
+          simpleTakeaway:
+            'This literal translation and commentary unpacks every word of those same four opening aphorisms with crystal precision—explaining why Nyāya uses a weighing scale as its image for a pramāṇa (a tool that measures truth) and how sense organs connect with objects to produce reliable perception.',
+          deepInsight:
+            'Chattopadhyay and Gangopadhyaya highlight the materialist-realist pulse of early Nyāya: examining the doctrine of pramāṇa-samplava (multiple means converging on one object) and Vātsyāyana’s causal analysis of indriyārtha-sannikarṣa (sense–object contact) alongside soul–mind conjunction in Sūtra 1.1.4.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -231,6 +251,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Nyāya: Discussion on Pramāṇa-s',
       whatThisUnitCovers:
         'This unit examines the mature, systematic Nyāya-Vaiśeṣika account of knowledge in Annaṃbhaṭa’s *Tarkasaṃgraha* and auto-commentary *Tarkasaṃgraha-dīpikā* (trans. Athalye & Bodas 1974; Gopinath Bhattacharya 1994). It traces *buddhi* (*smṛti* vs. *anubhava*, *pramā* vs. *apramā*), the causal theory (*karaṇa*, three *kāraṇas*), *pratyakṣa* (*nirvikalpaka* vs. *savikalpaka* and the sixfold *laukika sannikarṣa*), *anumāna* (*vyāpti*, *upādhi*, *parāmarśa*, *pañcāvayava*, three *liṅgas*, and five *hetvābhāsas*), and *śabda* (*āptavākya*, *śakti*, *ākāṅkṣā*, *yogyatā*, *sannidhi*, and *tātparya*).',
+      simpleIntro:
+        'Once Nyāya has set out its big vision, how do you actually use its toolkit day to day? Annaṃbhaṭṭa’s Tarkasaṃgraha became India’s favorite handbook for training sharp minds. In this unit, we trace how ordinary awareness turns into true knowledge, explore the six subtle ways your senses can meet an object—whether seeing a jar directly or noticing the color inside it—and study Indian logic’s crown jewel: inference (anumāna), like deducing hidden fire on a distant hill from rising smoke, along with classic mistakes in reasoning and how sentences communicate meaning.',
+      readingGuides: [
+        {
+          citation: 'Athalye, Y. V., & Bodas, M. R. (1974). Tarkasaṃgraha (pp. 211–292, 327–359, 364–368).',
+          simpleTakeaway:
+            'Athalye and Bodas guide us through Annaṃbhaṭṭa’s clear manual of Indian logic. You learn why seeing a rope as a snake is error while seeing a jar as a jar is valid knowing, how inference spots universal connections like smoke-wherever-there-is-fire, how to catch five classic flaws in bad reasons, and what four rules make a spoken sentence make sense.',
+          deepInsight:
+            'The selected sections systematize Navya-Nyāya’s mature pramāṇa theory: the sixfold sensory contact (ṣaḍ-vidha-sannikarṣa) grounding determinate perception (savikalpaka); the invariable concomitance (vyāpti) and cognitive synthesis (parāmarśa) structuring the five-membered syllogism; five hetvābhāsas; and the four conditions of verbal comprehension (śābdabodha).',
+        },
+        {
+          citation: 'Bhattacharya, G. (1994). Tarkasaṃgraha-dīpikā (pp. 168–243, 269–354, 374–403).',
+          simpleTakeaway:
+            'Annaṃbhaṭṭa wrote his own deeper follow-up commentary—the Dīpikā—to answer sharp objections, and Bhattacharya translates it with rich philosophical notes. Here we see why a mere stray remark cannot prove an argument, how subtle definitions of invariable connection guard against exceptions, and why Speaker’s Intention matters alongside grammar when interpreting words.',
+          deepInsight:
+            'The Dīpikā sharpens Annaṃbhaṭṭa’s primer to Navya-Nyāya rigor—defining pramā as tat-prakāraka-anubhava, defending the causal definition of karaṇa as vyāpāravat-asādhāraṇa-kāraṇa, refining vyāpti via absence of upādhi (vitiating conditions), and debating Nyāya’s inclusion of tātparya (speaker’s intention) in śabda-pramāṇa.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -403,6 +441,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Buddhism: On Perception',
       whatThisUnitCovers:
         'This unit studies Dignāga’s revolutionary Buddhist epistemology in Chapter 1 (*Pratyakṣa-pariccheda*) of the *Pramāṇasamuccaya* with his *Svavṛtti* (trans. & annotated by Masaaki Hattori 1969, pp. 25–41). It traces the radical reduction of *pramāṇas* to perception and inference matching the dualism of *svalakṣaṇa* and *sāmānyalakṣaṇa* (*pramāṇa-vyavasthā*), Dignāga’s definition *pratyakṣaṃ kalpanāpoḍham*, the fivefold *kalpanā*, the four types of perception including *svasaṃvedana* and *pramāṇa = pramāṇa-phala*, and his incisive refutation of Nyāya’s *indriyārtha-sannikarṣa* and real universals.',
+      simpleIntro:
+        'Imagine hearing a sharp click before your mind even names it as a door latch, or feeling a flash of warmth before thinking, ah, sunlight. The Buddhist philosopher Dignāga insists that only that raw, wordless first instant counts as pure perception! The moment you attach names, categories, or memories—calling it a brown wooden door—you have already left direct reality and entered mental construction. In this unit, we watch Dignāga overturn Nyāya realism: cutting the reliable ways of knowing down to just two (pure perception and inference) and launching a dazzling critique of words, universals, and sense-contact.',
+      readingGuides: [
+        {
+          citation: 'Hattori, M. (1969). Dignāga on Perception (pp. 25–41).',
+          simpleTakeaway:
+            'Hattori translates Dignāga’s revolutionary opening chapter, which defines perception simply as knowing completely free of mental labeling (kalpanāpoḍha). You directly sense unique, momentary particulars—this exact warm flash here and now—whereas naming things like cow or fire belongs to inference and concepts. Dignāga even argues that awareness directly knows itself as it happens.',
+          deepInsight:
+            'Dignāga’s Pramāṇasamuccaya (Ch. 1) establishes pramāṇa-vyavasthā (strict epistemic division of labor): perception grasps unique momentary particulars (svalakṣaṇa), while inference grasps constructed universals (sāmānyalakṣaṇa). Rejecting Nyāya’s external real universals and sixfold sannikarṣa, Dignāga posits non-dual self-cognition (svasaṃvedana) and the identity of cognitive instrument (pramāṇa) with its result (phala).',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -575,6 +624,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Advaita Vedānta: On Verbal Testimony',
       whatThisUnitCovers:
         'This unit studies Chapter 4 (*Āgama-pariccheda*, "On Verbal Testimony") of Dharmarāja Adhvarīndra’s *Vedānta Paribhāṣā* (trans. Swāmi Mādhavānanda 1942, pp. 89–120). It examines how Advaita Vedānta defines *śabda-pramāṇa* without relying on a personal *āpta* speaker, analyzes the four conditions of *śābdabodha* (*ākāṅkṣā, yogyatā, āsatti, tātparya*), reconstructs *śakti* and *lakṣaṇā* (*tātparyānupapatti* trigger; *jahat, ajahat,* and *jahad-ajahal-lakṣaṇā* in *Tat Tvam Asi*), and defends Vedic *apauruṣeyatva* against both Nyāya and Pūrva Mīmāṃsā.',
+      simpleIntro:
+        'Words can tell us everyday things like pass the salt, yet can language also point toward something beyond ordinary objects—such as the ultimate unity of self and reality? In this final unit, we enter Advaita Vedānta through Dharmarāja Adhvarīndra’s Vedānta Paribhāṣā. We examine how sentences generate understanding when words meet four conditions—expectancy, compatibility, closeness, and intended meaning—and discover a clever linguistic bridge called lakṣaṇā (indirect implication). Just as saying the village on the Ganga actually means the village on the riverbank, Advaita uses partial implication to decode profound statements like That Thou Art.',
+      readingGuides: [
+        {
+          citation: 'Mādhavānanda, Swāmi (1942). Vedānta Paribhāṣā (pp. 89–120).',
+          simpleTakeaway:
+            'Dharmarāja explains how words actually build meaning in our minds—requiring grammatical expectation, sensible fit (fire wets does not fit!), close timing, and context. Most famously, when literal meanings clash—as in the phrase That Thou Art, linking infinite reality with an ordinary person—indirect implication drops what conflicts and keeps the shared core of pure consciousness.',
+          deepInsight:
+            'Adhvarīndra adapts Navya-Nyāya epistemic tools for Advaita Vedānta: grounding śābdabodha in four conditions while redefining tātparya objectively as fitness to yield a specific meaning rather than speaker intent. This secures apauruṣeyatva (authorlessness of the Vedas) against Nyāya, while jahad-ajahal-lakṣaṇā resolves apparent contradiction in mahāvākyas like Tat Tvam Asi.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

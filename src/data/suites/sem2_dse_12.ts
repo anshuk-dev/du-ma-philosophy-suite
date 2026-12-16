@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Philosophy of Perception',
   guideWords: 'OPENNESS — CONTENT — MULTIMODALITY',
   orientation: {
+    simpleOverview:
+      'Look at a shiny red apple on your desk: it feels as if your eyes open straight onto the apple itself, sitting out there in the room. Yet optical illusions, tilted coins looking oval, and vivid dreams force a dizzying question: if fake experiences can feel completely indistinguishable from real seeing, do we ever actually make direct contact with the world—or are we locked inside a mental theater of private impressions? Philosophy of Perception explores the central battleground between four competing answers. Unit 1 frames the core dilemma between openness to reality and the threat of illusion. Unit 2 weighs classical sense-datum theories against modern views that treat perception as carrying representational content like a sentence or map. Unit 3 champions naïve realism—the bold claim that real seeing literally includes external objects—alongside adverbialism and qualia. Finally, Unit 4 examines where raw perception ends, thinking begins, and how sight, hearing, and touch weave one unified world.',
     whatIsIt:
       '**Philosophy of Perception (`DU DSE 12`, New in NEP 2025–26, 4 Credits)** investigates the central puzzle of conscious sensory contact with reality: **how can perceptual experience deliver immediate direct access to mind-independent tables and apples (`Openness / Transparency`) when vivid illusions and hallucinations appear phenomenologically identical from the inside?** Guiding learners cleanly from **Tim Crane & Craig French (2021)** and **William Fish (2021)** on the Problem of Perception, through **Sense-Data (`Paul Snowdon 2015`)**, **Intentionalist Content (`Susanna Siegel 2010`, `Alex Byrne 2009`)**, **Naïve Realism & Relationalism (`John Campbell 2002`, `Harold Langsam 2017`)**, and **Adverbialism (`William Fish 2021`)**, the course concludes at the cognitive-neuroscience frontier with **Nes, Sundberg & Watzl (2021)** on the **Perception/Cognition border** and **Casey O’Callaghan (2017)** on **Multimodal Integration**.',
     whyItMatters:
@@ -58,6 +60,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Introduction to the Philosophy of Perception',
       whatThisUnitCovers:
         'Sets up the foundational triadic puzzle confronting perceptual realism via **Tim Crane & Craig French (2021)** (*"The Problem of Perception"*, *SEP*) and **William Fish (2021)** (*Philosophy of Perception: A Contemporary Introduction*, Intro & Ch. 1).',
+      simpleIntro:
+        'Whenever you look out a window, your experience seems transparent—you notice trees and sky, not weird floating patches inside your skull. Yet if you press gently on one eyeball, you suddenly see two lamps instead of one, even though only one lamp sits on the table! That simple mismatch launches the Problem of Perception. Tim Crane and Craig French explain how cases of illusion and hallucination collide with our natural assumption that perception opens directly onto physical objects. William Fish then gives us a clear roadmap for comparing every major theory of perception across three lenses: what experience feels like, how it justifies beliefs, and what exists inside it.',
+      readingGuides: [
+        {
+          citation: 'Tim Crane and Craig French, The Problem of Perception (SEP 2021)',
+          simpleTakeaway:
+            'Why is perception a philosophical puzzle? In everyday life, seeing feels like direct openness to tables and trees. Yet illusions (a straight stick looking bent in water) and hallucinations (seeing a pink elephant that is not there) feel just as vivid. If fake experiences do not contain real objects, maybe ordinary seeing never directly reaches them either.',
+          deepInsight:
+            'Crane and French formulate the Problem of Perception as an inconsistent triad between our intuitive openness to mind-independent objects and the Arguments from Illusion and Hallucination. Assuming the Common Kind Principle—that indistinguishable veridical and hallucinatory experiences share the same fundamental mental nature—forces philosophers either to abandon direct perceptual contact or to adopt disjunctivism.',
+        },
+        {
+          citation: 'William Fish, Philosophy of Perception: A Contemporary Introduction (Introduction & Ch. 1, 2021)',
+          simpleTakeaway:
+            'Fish gives newcomers a tidy compass before diving into competing theories of perception. Every theory must answer three practical tests: does it match what seeing actually feels like from the inside, explain how seeing gives us knowledge about the world, and clarify what ingredients make up an experience?',
+          deepInsight:
+            'Fish structures the contemporary debate around three evaluative frameworks—phenomenological adequacy (transparency and sensory presence), epistemological power (non-inferential warrant against skepticism), and metaphysical coherence (how mind-independent particulars enter or fail to enter conscious states). This taxonomy lets students test Sense-Datum, Intentional, and Naïve Realist accounts consistently.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -199,6 +219,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Theories of Perception I',
       whatThisUnitCovers:
         'Dissects **Sense-Data Theory** via **Paul Snowdon (2015)** (*"Sense-Data"*, *Oxford Handbook of Philosophy of Perception*, pp. 118–135) alongside **Representational / Intentionalist Content Theories** via **Susanna Siegel (2010)** (*The Contents of Visual Experience*, Ch. 2) and **Alex Byrne (2009)** (*"Experience and Content"*, *Philosophical Quarterly* 59(236): 429–451).',
+      simpleIntro:
+        'If a round coin viewed from the side looks elliptical, what exactly is elliptical? Since the metal coin itself stays round, early twentieth-century philosophers concluded your mind must be directly inspecting a flat, elliptical mental patch—a sense-datum. Paul Snowdon traces the rise and painful cracks of this classical view, which struggles to explain how private mental screens ever connect back to physical reality. A major modern rival—the Content View—replaces inner pictures with representation: just as a sentence or weather map can represent rain accurately or falsely, your visual experience represents a round coin as facing you, whether it is truly there or not.',
+      readingGuides: [
+        {
+          citation: 'Paul Snowdon, Sense-Data (2015)',
+          simpleTakeaway:
+            'Snowdon reviews the once-popular Sense-Datum Theory, which claims we never directly see physical tomatoes—we directly sense private red, round mental patches caused by light bouncing off tomatoes. Though this neatly explains illusions and double vision, it traps us behind a mental curtain, leaving us unsure where sense-data live or whether physical objects exist.',
+          deepInsight:
+            'Snowdon reconstructs the phenomenal principle behind classical sense-datum theories (Broad, Price, Russell, Ayer): whenever something appears F to a subject, there exists an F-bearing inner object of direct acquaintance. He exposes fatal metaphysical and epistemic cracks—including indeterminacy (the speckled hen problem) and the veil-of-perception invitation to external-world skepticism.',
+        },
+        {
+          citation: 'Susanna Siegel, The Content View (2010)',
+          simpleTakeaway:
+            'Siegel defends the intuitive idea that visual experiences say something about the world—they carry accuracy conditions, much like a photograph or claim that can turn out right or wrong. Using her method of phenomenal contrast, she compares seeing meaningless squiggles before and after learning to read a language to show how rich our visual content is.',
+          deepInsight:
+            'Siegel defines the Content View via experiences possessing accuracy conditions and develops the method of phenomenal contrast to isolate high-level representational contents (such as natural kinds or causation). By contrasting two experiences that differ in overall phenomenology while holding low-level color and shape fixed, she argues perception represents richer properties than classical views allow.',
+        },
+        {
+          citation: 'Alex Byrne, Experience and Content (2009)',
+          simpleTakeaway:
+            'Does visual experience literally assert facts like a sentence, or does it just present silent objects to us like an open window? Against critics like Charles Travis who insist bare sight never makes claims—only our judgments do—Byrne defends representationalism, arguing that even simple optical illusions prove our eyes themselves deliver right or wrong verdicts.',
+          deepInsight:
+            'Byrne defends intentionalism (representationalism) against Charles Travis’s austere naïve realism, which denies perceptual content altogether because a look underdetermines truth. Distinguishing the epistemic and semantic content of experience, Byrne uses perceptual illusions and sub-doxastic accuracy conditions to show that sensory states inherently possess representational content prior to judgment.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -340,6 +385,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Theories of Perception II',
       whatThisUnitCovers:
         'Examines anti-representationalist **Naïve Realism / Relationalism** via **John Campbell (2002)** (*"The Relational View of Experience"*, *Reference and Consciousness*) and **Harold Langsam (2017)** (*"The Intuitive Case for Naïve Realism"*, *Philosophical Explorations* 20(1): 106–122), alongside **Adverbial Theory** via **William Fish (2021)** (*Philosophy of Perception*, Ch. 4: *"Adverbialism and Qualia Theories"*).',
+      simpleIntro:
+        'Imagine looking at a bright yellow lemon and being told that the yellowness is merely coded words inside your brain or an inner painted screen. Many philosophers protest that this misses the obvious: the lemon’s own bright skin is literally part of your conscious visual experience! Unit 3 turns to Relational Views (Naïve Realism) and their quirky rivals. John Campbell argues that direct acquaintance with real objects around us makes it possible even to think and talk about them (that cup!). Harold Langsam builds a three-part defense of naïve realism, while William Fish examines two non-relational shortcuts—adverbialism (sensing redly) and qualia—and why they struggle with complex scenes.',
+      readingGuides: [
+        {
+          citation: 'John Campbell, The Relational View of Experience (2002)',
+          simpleTakeaway:
+            'Campbell champions a radical return to common sense: when you look at a coffee mug, the mug itself—not an inner copy or description—is literally a building block of your conscious experience. Without that direct, open connection to real objects, we could never even point mentally at things to think about them.',
+          deepInsight:
+            'Campbell advances the Relational View (Naïve Realism) through an explanatory link between conscious experience and demonstrative reference (knowing which object is meant by that F). Unlike representationalism, which treats conscious experience as sharing a common core with hallucination, Campbell argues only genuine object-involving acquaintance grounds our grasp of truth-evaluable reference.',
+        },
+        {
+          citation: 'Harold Langsam, The Intuitive Case for Naïve Realism (2017)',
+          simpleTakeaway:
+            'Langsam spells out why naïve realism feels so true to everyday life. When you notice the blue of the ocean, you find the color out in the water—not inside your head—and seeing directly justifies your beliefs without guessing. Accepting that hallucinations are totally different states lets us keep this direct bond during real seeing.',
+          deepInsight:
+            'Langsam systematizes the positive case for naïve realism across three pillars: phenomenal transparency (introspection reveals external qualities, not inner vehicles), immediate epistemological warrant, and metaphysical disjunctivism. Rejecting the Common Kind assumption allows veridical perception to be constitutively world-involving while leaving hallucinations as mere subjective counterfeits.',
+        },
+        {
+          citation: 'William Fish, Adverbialism and Qualia Theories (Ch. 4, 2021)',
+          simpleTakeaway:
+            'To dodge inventing spooky inner objects like sense-data, adverbialism treats seeing a red circle not as staring at a red mental dot, but as sensing redly and circularly—like dancing gracefully. Yet Fish shows how this clever grammar trick breaks down fast when you try to describe seeing a red square beside a green circle simultaneously.',
+          deepInsight:
+            'Fish evaluates adverbialism and non-intentional qualia theories as internalist alternatives to sense-data. While adverbial modification dissolves reified mental particulars, it collapses on Frank Jackson’s Many-Property Problem: sensing redly-and-squarely-and-greenly-and-circularly cannot distinguish a red square plus green circle from a green square plus red circle without smuggling structural relations back in.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -481,6 +551,45 @@ const suite: CourseStudySuite = {
       unitTitle: 'Perception, Cognition and More',
       whatThisUnitCovers:
         'Explores contemporary empirical–philosophical frontiers via **Anders Nes, Kristoffer Sundberg & Sebastian Watzl (2021)** (*"The Perception/Cognition Distinction"*, *Inquiry* 66(2): 165–195) and **Casey O’Callaghan (2017)** (*"Enhancement Through Coordination"*, *Current Controversies in Philosophy of Perception*, pp. 109–120).',
+      simpleIntro:
+        'Walk past a bakery, smell warm bread, hear a kettle whistle, and see golden loaves through the glass—everything fuses seamlessly into one rich moment, and you immediately think, fresh sourdough! This closing unit asks two cutting-edge questions at the edge of philosophy and cognitive science. First, where does automatic sensory perception stop and conscious thinking (cognition) begin—for instance, why do two lines in an optical illusion still look unequal even after a ruler proves they match? Second, Casey O’Callaghan challenges textbooks that treat sight, hearing, and touch as five separate tunnels, showing how our senses constantly team up to reveal things—like flavor or speech—that no single sense could grasp alone.',
+      readingGuides: [
+        {
+          citation: 'Anders Nes and Kristoffer Sundberg (Part 1: Nes, Sundberg & Watzl 2021)',
+          simpleTakeaway:
+            'Every day we switch effortlessly from seeing shapes to judging what they mean, yet scientists still argue fiercely over whether there is a sharp border between perception and thought. This opening author line introduces the core challenge: how do we separate raw sensory intake from beliefs and reasoning without drawing an arbitrary line?',
+          deepInsight:
+            'Opening the collaborative inquiry by Nes, Sundberg, and Watzl (2021), this part sets up the architectural problem in philosophy of mind and cognitive science: whether perception and cognition constitute distinct natural kinds with sharp functional boundaries or lie along a continuous predictive spectrum.',
+        },
+        {
+          citation: 'Kristoffer Sundberg and Sebastian Watzl (Part 2: Encapsulation & Cognitive Penetration)',
+          simpleTakeaway:
+            'Even when you measure two lines in an illusion and know with 100% certainty they are equal, your eyes stubbornly keep seeing one as longer. That stubbornness suggests perception runs largely on autopilot—encapsulated away from what you consciously believe or wish.',
+          deepInsight:
+            'Continuing Nes, Sundberg, and Watzl’s framework, this strand examines informational encapsulation and cognitive penetration (Fodorian modularity): testing whether beliefs, expectations, or desires can directly reshape early sensory processing, or whether top-down influences operate only via pre-perceptual attention and post-perceptual judgment.',
+        },
+        {
+          citation: 'Sebastian Watzl (Part 3: Iconic Format & Stimulus Dependence)',
+          simpleTakeaway:
+            'Another big clue separating seeing from thinking is how they store information. Thought works like a sentence—combining separate words like cat and mat—whereas perception works more like a continuous photograph tied closely to whatever object is right in front of you right now.',
+          deepInsight:
+            'This component of Nes, Sundberg, and Watzl’s taxonomy contrasts representational format (analog, iconic, non-conceptual perceptual maps versus discrete, propositional conceptual structure) alongside stimulus-dependence, showing why sensory experiences normally track ongoing environmental stimulation while thoughts roam freely across memories, hypotheses, and abstract possibilities.',
+        },
+        {
+          citation: 'Nes, Sundberg & Watzl, The Perception/Cognition Distinction (Inquiry 66(2), 2021)',
+          simpleTakeaway:
+            'Pulling all those clues together, Nes, Sundberg, and Watzl argue that no single magic test cleanly divides seeing from thinking. Instead, perception and cognition differ across a cluster of features—stubborn autopilot habits, picture-like formats, and direct ties to sensory organs—that usually travel together.',
+          deepInsight:
+            'In their full 2021 synthesis, Nes, Sundberg, and Watzl reject both simplistic single-criterion dividers and radical skepticism about the border. They defend a multi-dimensional cluster account uniting encapsulation, iconic format, phenomenology, and stimulus-control, reframing cognitive-penetration disputes as empirical inquiries into how these dimensions dissociate.',
+        },
+        {
+          citation: 'Casey O’Callaghan, Enhancement Through Coordination (2017)',
+          simpleTakeaway:
+            'Traditional philosophy studied vision almost exclusively, treating hearing, touch, smell, and taste as isolated islands. O’Callaghan shows this misses how our senses actually work: watching a speaker’s lips sharpens what you hear in a noisy café, and tasting chocolate combines smell, texture, and temperature into richer awareness.',
+          deepInsight:
+            'O’Callaghan champions multimodalism against unimodal atomism, demonstrating how cross-modal interactions (such as the McGurk effect, ventriloquism, and flavor perception) yield genuine epistemic and phenomenological enhancement through coordination. By binding shared spatial-temporal features across modalities, integrated perception unlocks properties and reliability inaccessible to any solitary sense.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

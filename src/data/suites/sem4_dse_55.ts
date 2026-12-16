@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Posthumanism',
   guideWords: 'CYBORG — TRANSHUMANISM — INTRA-ACTION',
   orientation: {
+    simpleOverview:
+      'For centuries, much of philosophy assumed that one special figure stood at the center of the universe: "Man"—rational, independent, disembodied, and naturally superior to animals, machines, and the earth. Posthumanism asks: what happens when that picture cracks? This course guides you through four major shifts. First, Stefan Herbrechter and Cary Wolfe separate serious "posthumanism" from sci-fi hype, showing how human life has always leaned on language, tools, and animals. Next, N. Katherine Hayles and Donna Haraway explore digital bodies and the "cyborg"—showing how technology blurs old borders between human, machine, and nature. You then compare critical posthumanism with "transhumanism," which wants to upgrade humans into super-beings. Finally, Karen Barad, Jane Bennett, and Rosi Braidotti invite you to see matter itself as active, relational, and alive.',
     whatIsIt:
       '**Posthumanism (`DU DSE 55`, 4 Credits, New in NEP 2025–26)** investigates what happens to philosophy, subjectivity, ethics, and reality once the classical figure of **“Man”**—the autonomous, disembodied, Eurocentric rational sovereign standing above nature, animals, and machines—loses its foundational monopoly. Across four tightly linked units, the course charts how cybernetics, feminist science studies, transhumanist enhancement debates, quantum philosophy, vital materialism, and nomadic critical theory rethink **what counts as human, who possesses agency, and how matter and meaning co-constitute our planetary future**.',
     whyItMatters:
@@ -58,6 +60,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Introduction to Posthumanism',
       whatThisUnitCovers:
         'Maps the emergence, conceptual boundaries, and foundational debates of posthumanist thought through **Stefan Herbrechter (2013)** (*Posthumanism: A Critical Analysis*, pp. 5–37) and **Cary Wolfe (2010)** (*What is Posthumanism?*, pp. 235–241), clarifying how posthumanism diverges from classical humanism, 20th-century anti-humanism, and techno-utopian transhumanism.',
+      simpleIntro:
+        'Hearing the word "posthuman" often makes people picture shiny robots replacing humans or uploading brains into the cloud. Unit 1 clears up that confusion right away. Stefan Herbrechter and Cary Wolfe show that "posthumanism" does not mean humans are disappearing tomorrow; it means questioning the arrogant old philosophy of "humanism" that placed one narrow ideal of rational Man above animals, ecology, and technology. You learn why human intelligence has always been shaped by tools, bodies, and non-human companions from the very beginning.',
+      readingGuides: [
+        {
+          citation: 'Herbrechter, S. (2013) — Posthumanism: A Critical Introduction (pp. 5–37)',
+          simpleTakeaway:
+            'Herbrechter maps out all the different meanings floating around the word "posthuman"—from Hollywood cyborg movies to anxiety about AI—and separates sensational sci-fi from careful philosophy. Critical posthumanism does not hate humans; it gently takes humanity off its lonely pedestal, reminding us that we share the world with animals, ecosystems, and technologies we did not invent all by ourselves.',
+          deepInsight:
+            'Herbrechter situates posthumanism within the deconstructive wake of poststructuralist anti-humanism (Foucault, Derrida, Lyotard), distinguishing uncritical techno-utopian posthumanization from "critical posthumanism." Rather than celebrating the obsolescence of the biological body, critical posthumanism interrogates the anthropocentric exclusions—species, gender, race, and technical prostheses—through which "Man" historically constituted his sovereign self-identity.',
+        },
+        {
+          citation: 'Wolfe, C. (2010) — What Is Posthumanism? (pp. 235–241)',
+          simpleTakeaway:
+            'Wolfe makes a witty, sharp point: posthumanism comes both "before" and "after" humanism. "Before" because humans have always depended on non-human tools like language and sticks, and share bodies with other animals. "After" because it is time to outgrow the fantasy that human minds stand above nature. Trying to "transcend" our animal bodies actually traps us right back inside old humanism!',
+          deepInsight:
+            'Drawing on Luhmannian systems theory and Derridean deconstruction, Wolfe contrasts transhumanist "intensification of humanism" with posthumanism proper. For Wolfe, genuine posthumanism requires transforming not just what we study (adding animals or machines), but how we think—abandoning the representational transparency of the autonomous rational subject to acknowledge our constitutive biological vulnerability and technical prostheticity.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -197,6 +217,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Digital Subjectivity, Cyborg Ontology and Philosophy of Transhumanism',
       whatThisUnitCovers:
         'Examines how cybernetics, information theory, and socialist-feminist technoscience transform subjectivity and ontology through **N. Katherine Hayles (2000)** (*How We Became Posthuman*, pp. 1–24, 283–293) and **Donna Haraway (2013)** (*A Cyborg Manifesto*, pp. 103–118), probing the tension between embodied digital subjectivity, cyborg hybridity, and disembodied transhumanist fantasies.',
+      simpleIntro:
+        'From smartphones glued to our palms to algorithms predicting our moods, digital life raises a fresh question: if my thoughts flow through screens and networks, where does "me" stop and "the machine" start? Unit 2 explores how cybernetics and feminism rewrote the body. N. Katherine Hayles tells the gripping story of how early computer theorists mistakenly treated information as disembodied data you could pour into any vessel—and why bodies still matter deeply. Donna Haraway then introduces her famous "cyborg," arguing that messy boundary-crossings between organism and machine can actually liberate us from rigid boxes.',
+      readingGuides: [
+        {
+          citation: 'Hayles, N. K. (2000) — How We Became Posthuman (pp. 1–24, 283–293)',
+          simpleTakeaway:
+            'Imagine someone claiming you could scan your brain onto a thumb drive and stay completely the same person without a body. Hayles traces how early cybernetics sold us that exact dream—treating "information" as separate from physical flesh. She warns that forgetting our embodied, messy, breathing lives repeats an old mistake; a healthy posthumanism keeps mind, technology, and physical body woven together.',
+          deepInsight:
+            'Hayles performs a genealogy of three waves of cybernetics (homeostasis, reflexivity, virtuality) to critique the liberal humanist subject’s reinvention as disembodied information pattern—exemplified by Moravec’s mind-uploading fantasy. By recovering "embodiment" over abstract "the body," she proposes a posthumanism rooted in materiality, complexity, and ecological finitude rather than fantasies of omnipotent control.',
+        },
+        {
+          citation: 'Haraway, D. (2013) — A Cyborg Manifesto (pp. 103–118)',
+          simpleTakeaway:
+            'A "cyborg" isn’t just a sci-fi killer robot; for Haraway, anyone wearing glasses, taking vaccines, or typing on a laptop is already part organism, part machine. Instead of longing for a mythical "pure, natural" Garden of Eden before technology, Haraway celebrates the cyborg as a playful rule-breaker that blurs rigid borders between human and animal, nature and machine, male and female.',
+          deepInsight:
+            'Haraway deploys the cyborg as an ironic socialist-feminist myth to dismantle three foundational Western dualisms: human/animal, organism/machine, and physical/non-physical. Rejecting both technophobic ecofeminist essentialism and militarized corporate informatics, she advocates "situated" affinity politics—coalitions forged across fractured identities rather than innocent claims to natural origin or totality.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -336,6 +374,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Philosophy of Posthumanism',
       whatThisUnitCovers:
         'Directly stages the philosophical confrontation between the **Crisis of Humanism / Critical Posthumanism** in **Stefan Herbrechter (2013)** (*Towards a Critical Posthumanism*, pp. 1–30) and the **Philosophy of Transhumanism / Human Enhancement** in **Max More (2013)** (*The Philosophy of Transhumanism*, pp. 3–17).',
+      simpleIntro:
+        'Not everyone who talks about the "posthuman future" agrees on what we should want. Unit 3 stages a head-on clash between two very different visions. On one side, Critical Posthumanists like Stefan Herbrechter warn against arrogance, consumerism, and ecological blindness. On the other side, Transhumanists like Max More cheer for radical biological upgrades—using gene editing, implants, and anti-aging tech to make humans smarter, stronger, and near-immortal. Is transhumanism a bold step forward, or just old-fashioned humanism on steroids?',
+      readingGuides: [
+        {
+          citation: 'Herbrechter, S. (2013) — Towards a Critical Posthumanism (pp. 1–30)',
+          simpleTakeaway:
+            'Herbrechter asks us to pause whenever tech billionaires promise to "fix" death or upgrade our brains. Critical posthumanism looks closely at who profits from those dreams and who gets left behind. Rather than chasing endless self-perfection, it invites us to rethink our ethics—learning humility toward our vulnerable bodies, other species, and a fragile planet.',
+          deepInsight:
+            'Herbrechter sharpens the methodological divide between techno-evolutionary posthumanization and critical posthumanism as a philosophical-cultural critique. Analyzing how Enlightenment humanism regenerates itself under neoliberal techno-capitalism, he argues that critical posthumanism must practice a careful deconstructive "working through" of humanism’s remains rather than prematurely declaring humanity surpassed.',
+        },
+        {
+          citation: 'More, M. (2013) — The Philosophy of Transhumanism (pp. 3–17)',
+          simpleTakeaway:
+            'Why accept aging, disease, or limited memory as "natural" when humans have always used medicine and tools to improve life? Max More defines transhumanism (and his "Extropian" philosophy) as an active refusal to treat our current biology as the finish line. Using science and reason responsibly, he argues we can overcome physical and mental limits to become smarter, healthier, longer-lived "posthumans."',
+          deepInsight:
+            'More articulates transhumanism as a self-conscious continuation of Renaissance and Enlightenment humanism—replacing passive fatalism and religious teleology with "extropy" (perpetual progress, self-transformation, intelligent technology, and morphological freedom). From a critical posthumanist lens, however, More’s framework exhibits what critics term "hyper-humanism": intensifying anthropocentric mastery and rational autonomy rather than decentering the human.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -475,6 +531,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'New Materialism and Critical Posthumanism',
       whatThisUnitCovers:
         'Explores the ontological, ethical, and political turn toward active matter, entanglement, and planetary posthumanism through **Karen Barad (2007)** (*Meeting the Universe Halfway*, pp. 3–38, 71–96), **Jane Bennett (2010)** (*The Agency of Assemblages*, pp. 20–38), and **Rosi Braidotti (2016)** (*Posthuman Critical Theory*, pp. 13–32).',
+      simpleIntro:
+        'We tend to think of the physical world as dead, silent stuff—rocks, chairs, molecules—waiting passively for active human minds to study or shape it. Unit 4 introduces "New Materialism" and planetary posthumanism, which turn that old picture upside down. Physicist-philosopher Karen Barad argues that observers and particles do not exist separately before they interact. Jane Bennett shows how everyday things—from power grids to plastic trash—have a kind of restless agency. Finally, Rosi Braidotti weaves these insights into a joyful, planet-centered vision of shared earthly life.',
+      readingGuides: [
+        {
+          citation: 'Barad, K. (2007) — Meeting the Universe Halfway (pp. 3–38, 71–96)',
+          simpleTakeaway:
+            'In school science, we imagine a scientist peeking through a microscope at a tiny atom that was already sitting there unchanged. Drawing on quantum physics, Karen Barad argues it doesn’t work like that: the measuring tool and the atom only take shape through meeting each other—what she calls "intra-action." Knowing and being happen together, which means our scientific choices carry real ethical weight.',
+          deepInsight:
+            'Barad develops "agential realism" from Niels Bohr’s quantum philosophy-physics, replacing "interaction" between pre-existing entities with "intra-action," wherein boundaries and properties emerge dynamically within phenomena. Through "onto-epistem-ology" and "diffractive methodology" (reading insights through one another rather than mirroring), Barad shows how matter and meaning are mutually entangled, making measurement an ethico-ontological cut.',
+        },
+        {
+          citation: 'Bennett, J. (2010) — The Agency of Assemblages (Vibrant Matter, pp. 20–38)',
+          simpleTakeaway:
+            'When a massive city blackout happens, who is to blame? Usually not just one careless engineer—it is a tangled mix of aging wires, heat waves, market rules, and electricity flowing in unexpected ways. Jane Bennett calls this "vibrant matter" and "distributive agency": non-human things aren’t dead props; when they link up in networks (assemblages), they actively co-author events alongside humans.',
+          deepInsight:
+            'Drawing on Spinoza, Deleuze and Guattari, and Bruno Latour, Bennett challenges anthropocentric models of intentional agency by theorizing "confederate" or distributive agency across human–nonhuman assemblages. Using the 2003 North American blackout as a case study, she argues that recognizing matter’s "thing-power" fosters ecological humility and reshapes democratic politics to include non-human actants.',
+        },
+        {
+          citation: 'Braidotti, R. (2016) — Posthuman Critical Theory (pp. 13–32)',
+          simpleTakeaway:
+            'Braidotti asks how we can live well together in an age of climate crisis, AI, and global inequality without slipping into gloom or techno-arrogance. She proposes a "nomadic" way of belonging—seeing ourselves not as isolated masters of nature, but as creative partners in "zoe," the fierce, shared vitality pulsing through all living and planetary systems.',
+          deepInsight:
+            'Braidotti synthesizes Spinozist monism, feminist politics of location, and Deleuzian vitalism to formulate an affirmative posthuman critical theory. Moving beyond both Eurocentric humanism and negative posthuman panic, she centers zoe (non-human, generative life) as an egalitarian force connecting human and non-human collectives, calling for nomadic ethical accountability toward planetary futures in the Anthropocene.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

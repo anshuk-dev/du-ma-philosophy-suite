@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+Religion inspires deep kindness, art, and community—yet it also sparks sharp debates about suffering, fairness, and truth. This course examines religion thoughtfully across both Indian and Western traditions without taking any single creed for granted. We begin by asking what words like religion and dharma (ethical and cosmic order) actually mean, why evil challenges belief in an all-good God, and how B. R. Ambedkar tests religious traditions against human equality. Next, we explore karma, free choice, and feminist critiques of religion. We then examine mystical experience, from Sufi poetry to skeptical philosophy, and conclude by asking how diverse faiths and secular morality can coexist peacefully.
+
 **Philosophy of Religion (`DU DSE 42`, 4 Credits, CBCS PHIL 404)** undertakes a rigorous cross-cultural interrogation of religious truth-claims, moral agency, mystical knowledge, and pluralistic coexistence. Rather than confining inquiry to Western natural theology, the course places classical Indic and Islamic philosophical traditions in direct conversation with analytic and feminist philosophy of religion. Across four units, students examine **Patrick Olivelle’s** historical semantics of *dharma*, **H. J. McCloskey’s** logical problem of evil (paired with **Alvin Plantinga’s** Free Will Defense), **B. R. Ambedkar’s** normative audit of Hinduism, the Buddhist *Cūḷakammavibhaṅga Sutta* (*MN* 135) on volitional *kamma*, **A. Ramamurthy’s** Vedic–Āgamic duality, **Elizabeth D. Burns’s** assessment of feminist philosophy of religion, **Annemarie Schimmel’s** study of Sufi mysticism, **C. B. Martin’s** epistemic critique of religious experience, **John Hick’s** Kantian pluralism, **Swami Vivekananda’s** *Universal Religion*, and **Patrick Nowell-Smith’s** defense of autonomous secular morality.
 
 ### Why It Matters
@@ -28,7 +32,16 @@ Contemporary religious life faces four enduring philosophical crises: *(1)* **Ob
 
 ### Unit 1: Religion, Dharma, Truth, and Objectivity
 
+#### Start Here — In Simple English (Basics)
+Before arguing about whether religion is true or false, we have to ask a basic question: what are we even talking about? Have you noticed that "dharma" in India means duty, fairness, and cosmic order—not quite the same as Western "religion"? This unit unpacks that difference with Patrick Olivelle. Next, H. J. McCloskey raises one of philosophy’s toughest puzzles: if God is all-powerful and all-good, why does terrible suffering exist? Finally, B. R. Ambedkar insists we judge any religion not by blind tradition, but by whether it treats every human being with dignity and reason.
+
 Examines how religious truth-claims and social norms are defined and evaluated across Indic and analytic traditions through **Patrick Olivelle** (*“Introduction”*, *A Dharma Reader*, `2017`), **H. J. McCloskey** (*“God and Evil”*, `1974`, paired with Suggested Reading **Alvin Plantinga** `1974`), and **B. R. Ambedkar** (*Philosophy of Hinduism*, `2016`).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Olivelle (2017), McCloskey (1974), & Ambedkar (2016) — Dharma, Evil, and Moral Critique**
+  - *In Simple English:* Olivelle shows that dharma originally meant royal duty and moral order, not private churchgoing. McCloskey asks the plain question every skeptic raises: why wouldn’t a loving, all-powerful God prevent needless pain? Ambedkar then draws a sharp line between rigid rules that protect privilege and universal moral principles—arguing that real religion must stand up to justice and reason.
+  - *Deeper Philosophical Point:* Together, these readings interrogate religious truth and normativity from philological, analytic, and emancipatory angles. Olivelle traces dharma’s semantic shift from Vedic ritual order to contested Brahmanical and Buddhist ethics. McCloskey presses the logical problem of evil against free-will and character-building theodicies, while Ambedkar’s distinction between rules and principles grounds an objective moral audit of caste-encoded scripture.
 
 #### Patrick Olivelle (2017): Etymological & Historical Semantics of Dharma `[Basic]`
 *Primary Source:* Patrick Olivelle (2017), “Introduction,” in A Dharma Reader, Permanent Black Publishers
@@ -101,7 +114,16 @@ Examines how religious truth-claims and social norms are defined and evaluated a
 
 ### Unit 2: Free Will, Karma, and Gender
 
+#### Start Here — In Simple English (Basics)
+When something good or painful happens to you, is it destiny, free choice, or social conditioning? This unit explores agency and justice across three traditions. First, a famous Buddhist dialogue shows the Buddha redefining kamma (karma) not as rigid fate, but as deliberate intention—what you choose to think, say, and do. Second, A. Ramamurthy explains how Hinduism weaves together Vedic ritual traditions and Tantric/Āgamic paths centered on devotion and inner discipline. Third, Elizabeth Burns asks a timely question: when almost all classic religious philosophy was written by men, what changes when women’s voices and experiences take center stage?
+
 Explores cosmic origins (“Genesis”), moral agency, karmic causation, and gender critique across **Cūḷakammavibhaṅga Sutta** (*MN* 135, Ñāṇamoli & Bodhi `1995`; cf. **Rajendra Prasad** `1989`), **A. Ramamurthy** (*“Two Traditions”*, `2019`), and **Elizabeth D. Burns** (*“Is There a Distinctively Feminist Philosophy of Religion?”*, `2012`; cf. **Pamela Sue Anderson** `2011`).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Ñāṇamoli & Bodhi (MN 135), Ramamurthy (2019), & Burns (2012) — Kamma, Two Traditions, and Feminist Critique**
+  - *In Simple English:* In the Buddha’s teaching, karma isn’t a cosmic trap locking your future—it is your everyday intention (cetanā), like choosing kindness over anger right now. Ramamurthy shows how Hindu thought grew out of two distinct streams—ancient Vedic rituals and inclusive devotional practices—while Burns explains how feminist philosophers challenge male-centered images of God, authority, and moral virtue.
+  - *Deeper Philosophical Point:* This unit connects moral psychology, sectarian history, and feminist epistemology. In Majjhima Nikāya 135, ethical responsibility hinges on volitional action (cetanā) rather than fatalistic determinism. Ramamurthy contrasts Vedic orthopraxy with Āgamic/Tantric inclusivity on liberation and social hierarchy, while Burns evaluates whether feminist philosophy of religion offers merely corrective inclusion or a structural reconceptualization of divine attributes and rational authority.
 
 #### Buddhist Kamma, Volition (Cetanā), and Moral Responsibility (MN 135) `[Basic]`
 *Primary Source:* Cūḷakammavibhaṅga Sutta (MN 135), in Ñāṇamoli & Bhikkhu Bodhi (Eds., 1995), The Middle Length Discourses of the Buddha; cf. Rajendra Prasad (1989), Karma, Causation and Retributive Morality
@@ -173,7 +195,16 @@ Explores cosmic origins (“Genesis”), moral agency, karmic causation, and gen
 
 ### Unit 3: Religious Experience, Mysticism, and Interpretation
 
+#### Start Here — In Simple English (Basics)
+Across centuries, mystics have described moments of overwhelming peace or closeness to the divine—experiences that feel far more vivid than ordinary sight or hearing. Can an inner spiritual feeling count as real knowledge, or could it just be wishful thinking? In this unit, Annemarie Schimmel guides us through Islamic mysticism (Sufism), showing how seekers travel a disciplined inner path of spiritual stations and fleeting states of grace toward ego-surrender. Then, analytic philosopher C. B. Martin pushes back sharply, asking whether private mystical experiences can ever prove anything beyond the believer’s own mind.
+
 Investigates mystical phenomenology, symbolic interpretation, and the epistemic credibility of religious experience through **Annemarie Schimmel** (*Mystical Dimensions of Islam*, Ch. 3, first three sections; spelled “Schemmel” in the DU syllabus PDF) and **C. B. Martin** (*“A Religious Way of Knowing”*, `1974`), alongside Suggested Readings **W. T. Stace (`1974`)**, **John Hick (`1974`)**, and **D. Fasching (`2008`)**.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Schimmel (n.d.) & Martin (1974) — Sufi Mysticism and Epistemic Critique**
+  - *In Simple English:* Think of Sufi mysticism like learning music: first comes steady daily practice—stations (maqāmāt) like patience and honesty—and then unexpected moments of inspiration—states (aḥwāl) that feel like gifts. Schimmel explains how Sufis even speak of losing the small ego in God. Martin replies skeptically: feeling certain inside doesn’t prove God exists outside, any more than feeling scared proves a ghost is real.
+  - *Deeper Philosophical Point:* The tension between Schimmel and Martin turns on whether mystical awareness is self-authenticating. Schimmel maps the Sufi path (ṭarīqa) through effortful stations, graced states, fanāʾ (annihilation of egoic selfhood), and baqāʾ (abiding in God), within a rich symbolic hermeneutic. Martin counters that religious experience lacks independent, public verification criteria, reducing claims of direct divine encounter to non-inferential psychological states.
 
 #### Annemarie Schimmel: The Sufi Path (Ṭarīqa), Stations (Maqāmāt), and States (Aḥwāl) `[Basic]`
 *Primary Source:* Annemarie Schimmel [syllabus PDF: “Schemmel, A.”], Mystical Dimensions of Islam, Ch. 3 (first three sections), University of North Carolina Press
@@ -245,7 +276,16 @@ Investigates mystical phenomenology, symbolic interpretation, and the epistemic 
 
 ### Unit 4: Religious Pluralism and Religious–Secular Morality
 
+#### Start Here — In Simple English (Basics)
+If sincere people in Varanasi, Rome, Mecca, and Kyoto hold very different religious beliefs—and millions of good people hold none at all—who is right? And do we even need religion to be moral? This concluding unit examines three bold answers. John Hick argues that the major world religions are different cultural responses to one ultimate reality. Swami Vivekananda envisions a universal spirit uniting diverse paths, like photographs taken of the same sun from different angles. Meanwhile, Patrick Nowell-Smith defends secular morality, arguing that adults should choose goodness because it is right—not out of fear of divine punishment.
+
 Examines models of interfaith coexistence and the autonomy of ethics through **John Hick** (*“Religious Pluralism”*, `1997`; cf. **Coward** `1997`, **Smart** `1997`, **Langerak** `2003`, **Grelle** `2008`), **Swami Vivekananda** (*“Universal Religion”*, `1986`), and **Patrick Nowell-Smith** (*“Morality: Religious and Secular”*, `1974`).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Hick (1997), Nowell-Smith (1974), & Vivekananda (1986) — Pluralism and Secular Morality**
+  - *In Simple English:* Imagine several travelers describing the same mountain from different sides: Hick and Vivekananda suggest world religions see different faces of one shared truth, all capable of making people kinder and less selfish. Nowell-Smith disagrees that ethics needs religion at all—just as a grown-up helps a neighbor out of care, not to earn a gold star from a parent.
+  - *Deeper Philosophical Point:* Here, pluralistic theology meets metaethical autonomy. Adapting Kant’s noumenon–phenomenon distinction, Hick argues that diverse traditions achieve soteriological parity by shifting adherents from self-centeredness to Reality-centeredness. Vivekananda articulates a radial Universal Religion honoring concrete diversity. Against religious ethics, Nowell-Smith invokes Kantian autonomy: obedience to divine commands as such reflects moral heteronomy—what he terms religious infantility—rather than mature moral agency.
 
 #### John Hick (1997): The Pluralistic Hypothesis, Kant, and Soteriological Parity `[Basic]`
 *Primary Source:* John Hick (1997), “Religious Pluralism,” in P. Quinn & C. Taliaferro (Eds.), A Companion to Philosophy of Religion, Blackwell

@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Ethics',
   guideWords: 'ARETĒ — DUTY — NIṢKĀMA',
   orientation: {
+    simpleOverview:
+      'Suppose you find a wallet stuffed with cash on an empty street. Should you return it because an honest person naturally does so, because lying or stealing breaks a universal duty, or because returning it prevents someone else’s misery? Philosophical ethics steps back from social customs to ask what truly makes an action right or a human life admirable. This course begins with two classic Western frameworks: Aristotle’s focus on building good character for human flourishing and Kant’s focus on moral duty and self-chosen reason. Next, it tests utilitarianism, the idea that rightness means maximizing overall happiness, along with sharp objections about personal integrity. In Unit 3, Nietzsche and feminist care ethicist Annette Baier challenge cold, abstract moral rules altogether. Finally, Unit 4 brings Indian traditions into the conversation—Buddhist loving-kindness, Jain non-harm, and the Bhagavad Gītā’s call to act wholeheartedly without selfish attachment.',
     whatIsIt:
       'Philosophical Ethics is the rigorous inquiry into the rational foundations, criteria, and lived practice of moral value—asking not merely what societies happen to praise or forbid, but *what actually makes an action right or wrong, a character admirable or corrupt, and a human life genuinely worth living*. Across classical and modern traditions, philosophers locate moral authority in dramatically different anchors: **cultivated excellence of character (*aretē*)** aiming at human flourishing (*eudaimonia*) in Aristotle; **pure practical reason’s self-legislated moral law** (*Autonomie*) in Kant; **impartial maximization of qualitative happiness** in J. S. Mill; and **non-attached duty, harmlessness, and boundless goodwill** (*niṣkāma karma*, *ahiṃsā*, *mettā*) in Indian ethics. Yet ethics also turns fiercely self-critical: Bernard Williams challenges whether impersonal consequentialism destroys personal integrity, Friedrich Nietzsche unmasks universalist morality as a symptom of herd-fear, and Annette Baier exposes how justice-only theories overlook human vulnerability, care, and trust.',
     whyItMatters:
@@ -58,6 +60,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Virtue Ethics and Deontology',
       whatThisUnitCovers:
         'Unit 1 pairs the two towering paradigms of Western normative theory through primary texts. Part A examines Aristotle’s *Nicomachean Ethics* (W. D. Ross trans., revised Ackrill & Urmson: `1094a–1096a10`, `1097a15–1100a10`, `1102a–1109b28`), tracing the hierarchy of ends, political science as architectonic, the Function (*ergon*) Argument for *eudaimonia*, the soul’s division, moral habituation (*ethos*), the craft–virtue distinction, and virtue as a *hexis* lying in a mean relative to us (*meson pros hēmas*). Part B turns to Immanuel Kant’s *Critique of Practical Reason* (Mary J. Gregor ed.: Preface, Introduction, Analytic Ch. 2, Dialectic Ch. 2 §§I–VI), covering freedom as *Schlussstein*, the *ratio essendi* / *ratio cognoscendi* thesis, the *Methodenparadox*, the Categories of Freedom, the *Typik* of judgment, the Antinomy of Practical Reason, and the Postulates of Immortality and God securing the Highest Good.',
+      simpleIntro:
+        'When we admire someone, do we praise their steady character or their strict obedience to moral rules? This unit pairs two giants who answer differently. Aristotle starts from a simple question: what is a good human life? Just as a good knife cuts well, a good human lives by exercising reason and building balanced habits until courage and generosity feel second nature—achieving eudaimonia, or deep flourishing. Immanuel Kant turns the spotlight inward to moral duty. For him, true morality cannot depend on luck, rewards, or passing moods; it rests on autonomy, our rational power to give ourselves a moral law valid for everyone, even when doing the right thing feels hard.',
+      readingGuides: [
+        {
+          citation: 'Aristotle, Nicomachean Ethics (Books I & II selections, trans. W. D. Ross)',
+          simpleTakeaway:
+            'Aristotle argues that every human activity aims at some good, and the ultimate goal is eudaimonia—a deeply fulfilled, flourishing life, not just a fleeting good mood. Just as you learn to play guitar by practicing daily, you become brave or fair by repeatedly choosing the balanced middle path between cowardice and recklessness until good character becomes a settled habit.',
+          deepInsight:
+            'Aristotle’s ergon (function) argument grounds flourishing in rational activity of the soul in accordance with virtue (aretē). Moral virtue is a hexis (stable disposition) formed through ethos (habituation) and guided by practical wisdom to hit the mesotēs—the mean relative to our situation, not an arithmetical midpoint—bridging natural temperament and reasoned choice.',
+        },
+        {
+          citation: 'Immanuel Kant, Critique of Practical Reason (Preface, Analytic Ch. 2, Dialectic Ch. 2 §§I–VI, trans. Mary J. Gregor)',
+          simpleTakeaway:
+            'Kant insists that morality is about doing your duty out of pure respect for reason, never just chasing happiness. Imagine returning borrowed money not to avoid a lawsuit, but simply because breaking promises could never work as a universal rule. Yet Kant also shows that moral striving still needs hope that virtue and happiness can eventually align.',
+          deepInsight:
+            'Kant’s Methodenparadox reverses standard ethics: the concept of the good is derived from the moral law, not vice versa. Through the Typik of pure practical judgment, the law of nature acts as a model for testing maxims. In the Dialectic, the Antinomy of Practical Reason—how virtue produces the Highest Good—prompts the postulates of freedom, immortality, and God.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -232,6 +252,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Utilitarianism',
       whatThisUnitCovers:
         'Unit 2 examines the classical architecture of utilitarianism and its deepest twentieth-century existential critique. Part A focuses on John Stuart Mill’s *Utilitarianism* (Mary Warnock ed., Chapters 2 & 3), analyzing his defense of the Greatest Happiness Principle through **qualitative hedonism** and the **Competent Judges test**, the distinction between rule of action and motive, **secondary principles** (the Nautical Almanac analogy), and **external vs. internal sanctions** anchored in humanity’s natural social feelings. Part B turns to Bernard Williams’s *Morality: An Introduction to Ethics* (Chapter 11, "Utilitarianism"), investigating his critique of value commensurability, Mill’s unstable deviation from strict hedonism, the erasure of tragic moral remainder, **negative responsibility**, and the threat impersonal consequentialism poses to **personal integrity** and authentic moral agency.',
+      simpleIntro:
+        'Almost everyone agrees that reducing suffering and increasing happiness matters. Utilitarianism turns that everyday instinct into a complete moral rule: the right act is always the one that produces the greatest net happiness for everyone affected. First, John Stuart Mill refines this idea by arguing that intellectual and moral joys outweigh cheap thrills, and that deeply ingrained feelings of conscience keep us fair. Then, Bernard Williams asks a troubling counter-question: if a system demands that we ignore our own deepest commitments and special loyalties just to optimize a global happiness score, does it ask us to give up our very integrity as human beings?',
+      readingGuides: [
+        {
+          citation: 'John Stuart Mill, Utilitarianism (Chapters 2 & 3)',
+          simpleTakeaway:
+            'Mill defends utilitarianism against the charge that it reduces humans to pleasure-seeking pigs. He argues that some pleasures are higher in quality—anyone who has experienced both reading rich poetry and mindlessly scrolling prefers the deeper satisfaction. We follow everyday rules like honesty as reliable shortcuts to general welfare, backed by both social expectations and our own conscience.',
+          deepInsight:
+            'Mill’s qualitative hedonism introduces the competent judges test to rank pleasures without abandoning utility, while Chapter 2 treats common moral rules as secondary principles distilled from collective human experience. Chapter 3 distinguishes external sanctions (social praise, law, divine fear) from the internal sanction—a cultivated feeling of unity with others—explaining how utilitarian obligation gains motivational grip.',
+        },
+        {
+          citation: 'Bernard Williams, Morality: An Introduction to Ethics (Chapter 11, Utilitarianism)',
+          simpleTakeaway:
+            'Williams argues that utilitarianism makes morality weirdly impersonal. Suppose someone forces you to shoot one innocent person or else they will shoot twenty. Utilitarianism treats the outcome as purely your responsibility either way, ignoring that you have your own moral projects and clean hands to protect. By turning every value into a single happiness currency, it flattens real moral loss.',
+          deepInsight:
+            'Williams targets consequentialism’s doctrine of negative responsibility—holding agents equally accountable for what they allow others to do—and its requirement of universal commensurability. In famous dilemma cases, even when an agent chooses the lesser evil, genuine moral remainder persists; demanding pure impartial optimization alienates an agent from the ground projects that constitute personal integrity.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -404,6 +442,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Critiques of Standard Normative Theories',
       whatThisUnitCovers:
         'Unit 3 confronts standard Western normative theories—Kantian universalism, Rawlsian contractarian justice, and utilitarianism—through two diametrically opposed radical critiques. Part A explores Friedrich Nietzsche’s *Beyond Good and Evil* (Modern Library 1954 reprint, Parts 5 & 7: "The Natural History of Morals" `§§186–203` and "Our Virtues" `§§214–239`), tracing his demand for a *typology of morals*, his unmasking of European ethics as **herd-animal morality** (*Heerdenthier-Moral*) born of fear, his assault on utilitarianism’s worship of comfort and abolition of suffering (`§225`), and his call for **new philosophers**, rank-order (*Rangordnung*), and **honesty (*Redlichkeit*)** (connecting cleanly to master/slave valuation in `§260` and life-affirming fate). Part B examines Annette Baier’s *"The Need for More than Justice"* (*Contemporary Moral Problems*, pp. 89–96), analyzing her feminist care-ethics critique of Kantian and Rawlsian justice-only models and showing how asymmetric dependency, emotional responsiveness, and **appropriate trust** must complement rights and fairness.',
+      simpleIntro:
+        'What if standard moral theories—virtue, duty, and utility alike—all share hidden blind spots? This unit turns to two sharp critics from very different angles. Friedrich Nietzsche looks at European morality like an anthropologist studying a tribe: he suspects that praising meekness and equality began as a clever survival strategy by the weak to tame the bold, dulling human excellence. A century later, feminist philosopher Annette Baier examines modern justice-centered ethics and finds it shaped by an incomplete male model of independent strangers signing contracts—forgetting that every human begins life helpless, sustained by care, vulnerability, and well-placed trust.',
+      readingGuides: [
+        {
+          citation: 'Friedrich Nietzsche, Beyond Good and Evil (Parts 5 & 7)',
+          simpleTakeaway:
+            'Nietzsche asks us to stop treating modern values like pity and conformity as timeless truths and instead inspect their psychological roots. Often, what people call good is just herd-animal safety that fears anyone bold or original. In place of comfortable moralizing, Nietzsche champions Redlichkeit—unflinching intellectual honesty—and the courage to create higher, life-affirming standards.',
+          deepInsight:
+            'In Parts 5 and 7, Nietzsche conducts a natural history of morals, diagnosing herd morality and egalitarianism as anti-natural tools that level excellence into mediocrity. Against hedonistic comfort, he prizes spiritualized cruelty toward one’s own illusions and Redlichkeit (probity) as the last surviving virtue needed to propel a revaluation of values beyond conventional good and evil.',
+        },
+        {
+          citation: 'Annette Baier, The Need for More Than Justice (2000)',
+          simpleTakeaway:
+            'Baier points out that theories built around equal rights and fair contracts work poorly inside families and friendships, where people are unequal and deeply dependent—like a parent caring for a newborn. Justice protects us from strangers, yet human society would collapse without care, affection, and knowing whom we can safely trust.',
+          deepInsight:
+            'Engaging Carol Gilligan’s care perspective against Rawlsian and Kantian justice frameworks, Baier critiques the fiction of autonomous, mutually disinterested contractors. Moral theory must account for asymmetric power, dependency, and relational moral agency, replacing pure rule-compliance with an ethics of appropriate trust and sustained care that grounds justice itself.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -576,6 +632,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Indian Ethics',
       whatThisUnitCovers:
         'Unit 4 explores three towering Indian ethical frameworks where moral action is inseparable from mental purification and liberation (*nibbāna* / *mokṣa*). First, the Pāli Buddhist **Karaṇīya Mettā Sutta** (Khp 9 / Sn 1.8, Piya Tan 1987) sets out preparatory moral virtues and boundless loving-kindness (*mettā*)—radiating like a mother protecting her only child toward all beings, framing the fourfold **Brahmavihāra** (*mettā, karuṇā, muditā, upekkhā*). Second, Umāsvāti’s Jaina **Tattvārtha Sūtra** (Chapter 6, Nathmal Tatia trans. 2007) analyzes **āsrava** (karmic influx) through activity (*yoga*) and passions (*kaṣāya*), grounding strict non-violence (*ahiṃsā*), compassion (*anukampā*), and the vows (*mahāvrata* and *aṇuvrata*) in precise psychological causality. Third, the **Bhagavad Gītā** with Śaṅkarācārya’s *Bhāṣya* (A. Mahadeva Sastri trans. 1901: `2.20`, `2.47–50`, `5.7–12`) weaves the metaphysics of the immortal *Ātman*, **niṣkāma karma** (*samatvaṃ yoga ucyate*, *yogaḥ karmasu kauśalam*), and selfless dedication (*brahmaṇy ādhāya karmāṇi*) into an integrated soteriology of **sattva-śuddhi** (mental purification) leading to steadfast liberation.',
+      simpleIntro:
+        'Ethics in Indian philosophy is never merely a puzzle about abstract principles; it is a disciplined training of attention, emotion, and action. This unit explores three distinct Indian visions of ethical life. In the Buddhist Karaṇīya Mettā Sutta, ethics grows outward from steady kindness toward every breathing creature, like a mother guarding her only child. In Jain philosopher Umāsvāti’s Tattvārtha Sūtra, careless passions literally stain and weigh down the soul, making ahiṃsā (non-harm) an exact science of mental and bodily restraint. Finally, the Bhagavad Gītā asks how to act boldly in a messy world without letting selfish craving hijack your peace.',
+      readingGuides: [
+        {
+          citation: 'Karaṇīya Mettā Sutta (trans. Piya Tan, Khp 9 / Sn 1.8)',
+          simpleTakeaway:
+            'This short Buddhist discourse teaches that genuine goodwill begins with simple daily integrity—being gentle, honest, and easy to satisfy. From that calm foundation, you intentionally radiate mettā (loving-kindness) to all beings, near and far, visible and unseen, wishing them safety and happiness as naturally as a mother protects her single child.',
+          deepInsight:
+            'The sutta outlines a progression from preparatory moral conduct (sīla—humility, contentment, non-deception) to cultivating the first brahmavihāra (sublime attitude) of boundless mettā. Practicing unconditional friendliness dismantles ego-boundaries and anger, serving both as ethical safeguard and contemplative preparation for insight beyond rebirth.',
+        },
+        {
+          citation: 'Umāsvāti, Tattvārtha Sūtra (Chapter 6, trans. Nathmal Tatia)',
+          simpleTakeaway:
+            'Umāsvāti treats ethical behavior like keeping a clean room free of sticky dust. Whenever we act out of anger, pride, deceit, or greed, our thoughts and actions pull subtle karma particles onto the soul. Practicing restraint, truthfulness, and ahiṃsā—careful non-harm toward all life—stops that spiritual buildup at the door.',
+          deepInsight:
+            'Chapter 6 systematizes the Jain mechanics of āsrava (karmic influx) triggered by yoga (vibrations of mind, speech, and body). The decisive determinant of karmic bondage is intention driven by the four kaṣāyas (passions: anger, pride, deceit, greed), making subtle vigilance in non-violence (ahiṃsā) both an ethical norm and an ontological purification.',
+        },
+        {
+          citation: 'Bhagavad Gītā (2.20, 2.47–50, 5.7–12) with Śaṅkara’s Commentary (trans. A. Mahadeva Sastri)',
+          simpleTakeaway:
+            'Facing a painful moral crisis, Arjuna is told by Krishna not to run away from responsibility, nor to obsess over winning or losing. Instead, do your rightful duty with steady focus while letting go of anxious attachment to the payoff. When your ego steps back, work itself becomes peaceful rather than exhausting.',
+          deepInsight:
+            'Across 2.20, 2.47–50, and 5.7–12, the Gītā grounds niṣkāma karma (desireless action) in the metaphysical immutability of the Ātman (self) that neither slays nor is slain. In Śaṅkara’s Advaita commentary, acting without ego-agency (5.7–12) purifies the mind (citta-śuddhi), harmonizing active engagement with ultimate liberation through non-dual knowledge.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

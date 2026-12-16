@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Concepts and Language of Thought',
   guideWords: 'REPRESENTATION — SYNTAX — TELEOSEMANTICS — MENTALESE',
   orientation: {
+    simpleOverview:
+      'Right now, silent squiggles on a screen make you think about apples, fairness, or future plans—yet your skull holds only wet neurons firing electrical pulses. How do physical brains build flexible mental building blocks called concepts, connect those inner symbols to real things in the outside world, and combine them into endless brand-new thoughts? Concepts and Language of Thought bridges classic philosophy of mind with cutting-edge cognitive neuroscience. Unit 1 lays out the basic puzzles: what concepts are, how they differ from loose stereotypes, and how babies grow brand-new concepts from scratch. Unit 2 tests competing blueprints for how concepts are formatted, from networks to visual syntax. Unit 3 dives into evolutionary theories of meaning and asks whether science even needs traditional concepts. Unit 4 explores the dramatic return of Jerry Fodor’s Language of Thought across logic, geometry, and brain imaging.',
     whatIsIt:
       '**Concepts and Language of Thought (`DU DSE 15`, CBCS Crosswalk `PHIL 429`, 4 Credits)** investigates the internal architecture of thinking minds: **what are concepts, how do neural states acquire semantic content about external things, and why does systematic thought require structured symbolic syntax (`a Language of Thought / Mentalese`)?** Uniting classic philosophical foundations (**Jerry Fodor 1985, 1989**; **Fodor & Pylyshyn 2015**; **Laurence & Margolis 1999, 2024**; **Georges Rey 1999**; **Ruth Millikan 2017**; **Karen Neander 2017**; **Nicholas Shea 2018, 2024**) with contemporary cognitive neuroscience (**Donald Hebb 1949**; **Susan Carey 2009, 2011**; **Yousif & Brannon 2025**; **Revencu, Pajot & Dehaene 2025**; **Sablé-Meyer et al. 2022, 2025**; **Quilty-Dunn, Porot & Mandelbaum 2023**; **Kean et al. 2025**), the course also opens an illuminating comparative bridge to Indian linguistic-cognitive theory (**Pāṇini’s `Aṣṭādhyāyī`** and **Bhartṛhari’s `Vākyapadīya`**).',
     whyItMatters:
@@ -58,6 +60,59 @@ const suite: CourseStudySuite = {
       unitTitle: 'Concepts: Preliminaries',
       whatThisUnitCovers:
         'Lays the neuro-evolutionary and philosophical foundations of cognitive science via **Hebb (1949)**, **Huxley (1953)**, **Fodor (1985)**, **Laurence & Margolis (1999, Ch. 1 §§1–5)**, **Rey (1999)**, **Carey (2009 Ch. 1 / 2011 BBS)**, and **Shea (2024, Preface & Ch. 1)**.',
+      simpleIntro:
+        'Notice how a thermostat reacts reliably to heat without having a clue what temperature means, whereas a toddler learns dog and soon grasps every dog is an animal. What makes a mental state a genuine concept—a reusable building block of thought? Unit 1 starts with pioneers like Donald Hebb and Julian Huxley exploring how brains organize behavior, then turns to Jerry Fodor’s witty guide explaining why psychology takes thoughts and beliefs seriously. Laurence and Margolis map the core debates alongside Georges Rey’s sharp warning not to confuse real concepts with handy stereotypes (like thinking all birds fly). Finally, Susan Carey and Nicholas Shea show how infants bootstrap new concepts and how concepts anchor real minds.',
+      readingGuides: [
+        {
+          citation: 'D. O. Hebb, The Organization of Behavior (Introduction & Chapter 1, 1949)',
+          simpleTakeaway:
+            'Long before modern brain scanners, psychologist Donald Hebb asked a foundational question: how can physical nerve cells firing inside a skull support thinking, memory, and attention instead of simple knee-jerk reflexes? He proposed that repeated experiences wire neurons into cooperative cell assemblies that stay active even after an object leaves view.',
+          deepInsight:
+            'Hebb’s neuropsychological manifesto breaks away from rigid stimulus-response behaviorism, arguing that intelligent behavior requires autonomous central processes mediating between input and output. His cell-assembly hypothesis—neurons that fire together wire together—anticipates distributed connectionist representations and bridges neurophysiology with representational cognitive architecture.',
+        },
+        {
+          citation: 'Julian Huxley, The Development of Mental Activity in Evolution in Action (Ch. 4, 1953)',
+          simpleTakeaway:
+            'Huxley steps back along the evolutionary timeline to trace how awareness grew from simple reactions in early creatures into full-blown human thinking. Unlike animals bound tightly to immediate survival triggers, humans use language and shared symbols to pass accumulated ideas across generations—turning biological evolution into cultural growth.',
+          deepInsight:
+            'Huxley situates conceptual thought within evolutionary continuity, marking the transition from perceptual-affective responsiveness in non-human animals to cumulative symbolic abstraction in humans. Mind emerges not as a Cartesian anomaly, but as an adaptive central organ of coordination enabling detached planning and transgenerational knowledge transmission.',
+        },
+        {
+          citation: 'Jerry A. Fodor, Fodor’s Guide to Mental Representation (1985)',
+          simpleTakeaway:
+            'In a playful, brisk tour, Fodor defends everyday commonsense psychology—explaining actions through what someone believes and desires. If you carry an umbrella because you believe it will rain, your brain must literally store symbols that stand for rain and interact sensibly, just like lines of code running inside a smart computer.',
+          deepInsight:
+            'Fodor maps the Representational Theory of Mind (RTM) against eliminativism, behaviorism, and bare functionalism. Propositional attitudes (believing that P, desiring that P) are analyzed as computational relations to internal mental representations carrying semantic content—laying down the conceptual vocabulary for contemporary cognitive science.',
+        },
+        {
+          citation: 'Stephen Laurence and Eric Margolis, Concepts and Cognitive Science (1999)',
+          simpleTakeaway:
+            'Think of this as a clear field guide to everything philosophers and psychologists argue about concepts. Do concepts work like strict dictionary checklists, fuzzy family averages, or tiny mini-theories about the world? Laurence and Margolis lay out each leading view and test where each model shines or stumbles.',
+          deepInsight:
+            'Laurence and Margolis systematically categorize architectural models of concepts—Classical definitional theories, Prototype/Exemplar statistical models, Theory-Theory, Neoclassical containment views, and Conceptual Atomism—evaluating each framework against five core desiderata: scope of categorization, compositionality, publicity across thinkers, acquisition plausibility, and epistemic stability.',
+        },
+        {
+          citation: 'Georges Rey, Concepts and Stereotypes (1999)',
+          simpleTakeaway:
+            'Tell someone to picture a bird, and they immediately imagine a robin—even though penguins and ostriches are birds too! Rey warns cognitive scientists not to mix up useful everyday stereotypes with actual concepts. Stereotypes help us guess fast, yet true concepts determine what things really belong in the category.',
+          deepInsight:
+            'Rey draws a sharp boundary between epistemic heuristics (stereotypes or prototypes used for rapid identification) and metaphysical/semantic competence (concepts). Challenging prototype theories that reduce concepts to similarity clusters, Rey shows why prototype averages fail compositionality (pet fish) and collapse when superficial appearances diverge from real underlying kinds.',
+        },
+        {
+          citation: 'Susan Carey, The Origin of Concepts (Ch. 1, 2009) / BBS Précis (2011)',
+          simpleTakeaway:
+            'How can a baby born without math or language grow into a child who understands fractions and atoms? Carey shows babies start life with a compact toolkit of built-in core cognition—spotting objects, small numbers, and helpful agents—and then perform Quinian bootstrapping, weaving words and metaphors together to leap into brand-new conceptual powers.',
+          deepInsight:
+            'Carey bridges empiricist learning and Fodorian radical nativism via developmental discontinuity. Starting from domain-specific core cognition (innate, encapsulated perceptual-conceptual analyzers for objects, number, and agency), children construct genuinely more expressive conceptual systems—like positive integers from parallel individuation and counting lists—through Quinian bootstrapping across symbols and analogies.',
+        },
+        {
+          citation: 'Nicholas Shea, Concepts at the Interface (Preface & Chapter 1, 2024)',
+          simpleTakeaway:
+            'Shea offers a fresh, grounded view of concepts right at the crossroads of philosophy and neuroscience. Instead of treating concepts as mysterious Platonic meanings floating outside our heads, he sees them as practical mental files linking automatic sensory habits with conscious reasoning, language, and flexible problem-solving.',
+          deepInsight:
+            'Shea frames concepts as representations operating at the interface between sub-personal perceptual/action systems and personal-level domain-general reasoning. By contrasting containment models against inferential and informational accounts, Shea develops a pluralistic, empirically tractable taxonomy tying neural coding formats to cognitive flexibility.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -199,6 +254,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Theories and Formats of Concepts',
       whatThisUnitCovers:
         'Evaluates competing theories and formats of concepts—Image, Classical, Prototype, Inferential Role, Associative Neural Networks—and examines **Fodor & Pylyshyn (2015, Chs. 1–3)** alongside **Yousif & Brannon (2025)** and **Revencu, Pajot & Dehaene (2025)**.',
+      simpleIntro:
+        'Once we agree that minds use concepts, what do those concepts actually look like inside the brain’s workshop? Do they work like tidy dictionary definitions, fuzzy prototype snapshots, web-like inferential links, or purely meaningless tags wired directly to objects in the world? Jerry Fodor and Zenon Pylyshyn throw down a bold gauntlet in Minds Without Meanings: concepts have no inner dictionary definitions at all—dog simply locks onto dogs in the world through mental pointing! Then two brand-new studies from 2025 reveal that even visual perception uses surprisingly structured, grammar-like primitives—detecting holes, boundaries, and symmetrical shapes as naturally as words join into sentences.',
+      readingGuides: [
+        {
+          citation: 'Jerry A. Fodor and Zenon Pylyshyn, Minds Without Meanings (Chs. 1–3, 2015)',
+          simpleTakeaway:
+            'Fodor and Pylyshyn launch a witty attack on the popular idea that knowing a concept means knowing lots of connected facts or definitions. Instead, they defend pure referentialism: what gives the concept water its meaning is simply its real-world link to water, not private mental associations—even tackling puzzles about unicorns and Morning Star vs. Evening Star.',
+          deepInsight:
+            'Targeting inferential-role semantics and semantic pragmatism, Fodor and Pylyshyn advocate pure informational atomism (mental symbols lack intrinsic meaning-constituting inferences and mean solely what they refer to). They confront classic challenges—Frege puzzles, empty concepts (unicorn), triangulation, and Plato’s problem of acquisition—via causal-informational mind-world locking.',
+        },
+        {
+          citation: 'Sami R. Yousif and Elizabeth M. Brannon, Perceiving Topological Relations (2025)',
+          simpleTakeaway:
+            'Long before geometry class, human eyes notice something deeper than exact lengths or angles: whether a dot sits inside or outside a closed ring, or whether two shapes are connected. Yousif and Brannon show that our visual system treats these basic topological links as rapid, core building blocks of seeing.',
+          deepInsight:
+            'Yousif and Brannon provide empirical evidence that human vision natively encodes topological invariants—containment, connectedness, and holes—independently of metric Euclidean properties. Supporting geometric-primitive accounts of early representation, their findings reveal structured relational primitives operating spontaneously prior to explicit linguistic or mathematical training.',
+        },
+        {
+          citation: 'Barbu Revencu, Mathias Pajot & Stanislas Dehaene, Representations of Geometric Shapes Have Syntactic Structure (2025)',
+          simpleTakeaway:
+            'When you glance at a complex shape—say, a tilted square sitting inside a circle—your brain does not snap one messy raw photo. Revencu, Pajot, and Dehaene show that vision parses shapes almost like miniature visual sentences, combining basic strokes, symmetries, and repetitions according to hidden structural rules.',
+          deepInsight:
+            'Testing visual memory and discrimination for geometric patterns, Revencu, Pajot, and Dehaene uncover syntactic compositionality within visual mental representations. Performance tracks minimum description length in a formal geometric language—indicating discrete primitives combined recursively via structural rules rather than unstructured pixel templates or continuous neural vectors.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -340,6 +420,38 @@ const suite: CourseStudySuite = {
       unitTitle: 'Beyond Concepts?',
       whatThisUnitCovers:
         'Explores naturalistic **Teleosemantics**, **Historical Etiology**, **Normativity**, and proposals moving beyond classical concepts via **Millikan (2017, Chs. 3 & 13)**, **Neander (2017, Chs. 4 & 8)**, **Shea (2024, Ch. 5 & Varitel 2018)**, and **Laurence & Margolis (2024, Ch. 1)**.',
+      simpleIntro:
+        'Every thought can be wrong—you can mistake a shadow in the bushes for a bear. Yet plain rocks and puddles never make mistakes! How can physical firing neurons inside your brain possibly get things right or wrong? Unit 3 enters teleosemantics, the evolutionary attempt to ground meaning in biological purpose: just as a heart’s job is pumping blood, a brain state’s job is signaling real features of the environment. Ruth Millikan even proposes retiring the messy word concept in favor of sharper tools—unicepts and unitrackers—while Karen Neander and Nicholas Shea test this against a famous brain-teaser: if lightning accidentally assembled an atom-for-atom replica of you in a swamp with zero evolutionary history, would Swampman have real thoughts?',
+      readingGuides: [
+        {
+          citation: 'Ruth Garrett Millikan, Beyond Concepts (Chapters 3 & 13, 2017)',
+          simpleTakeaway:
+            'Millikan argues that philosophers have tangled themselves up by squeezing wildly different mental tools under the single label concept. Instead, she introduces unitrackers (skills that recognize the same person or food across glimpses, sounds, and smells) and unicepts (personal mental folders gathering facts about them)—linking language signs directly to living reality.',
+          deepInsight:
+            'Millikan replaces traditional concepts with a teleosemantic functional architecture distinguishing unitrackers (perceptual-cognitive mechanisms tuned to re-identify real-world individuals, kinds, or properties across diverse cues) from unicepts (stored information hubs). Public linguistic terms act as conventionalized perceptual symptoms piggybacking on these biologically grounded tracking systems.',
+        },
+        {
+          citation: 'Karen Neander, A Mark of the Mental (Chapters 4 & 8, 2017)',
+          simpleTakeaway:
+            'Neander sharpens how evolution explains mental meaning—what she calls informational teleosemantics. Imagine a frog’s brain firing whenever a small dark dot zips past; because that signal evolved to help catch nutritious flies, it means fly-food even when fooled by a black pebble. She also bravely tackles Swampman, asking whether history is required for genuine thought.',
+          deepInsight:
+            'Neander articulates a rigorous naturalistic theory of sensory-perceptual content grounded in selected causal-informational functions, separating biological mapping functions from consumer-based alternatives. Confronting Davidson’s Swampman objection, she distinguishes historical etiology for teleological normativity from real-time causal structure, clarifying why evolutionary history remains pivotal for explaining misrepresentation.',
+        },
+        {
+          citation: 'Nicholas Shea, Concepts at the Interface (Chapter 5, 2024)',
+          simpleTakeaway:
+            'Can one single evolutionary story explain both how a honeybee’s dance indicates flowers and how a human physicist thinks about quarks? Shea zooms in on simple tracking tags—interface pointers—that sit between automatic perception and flexible conscious reasoning, showing how modern brains gain new meanings during a single lifetime without waiting eons for evolution.',
+          deepInsight:
+            'Shea develops a refined mapping-function teleosemantics (correlative information plus varitel semantics) that accommodates both phylogenetic selection and ontogenetic learning. By analyzing interface pointers connecting sub-personal representations to explicit propositional thought, Chapter 5 explains how new conceptual content stabilizes dynamically within individual cognitive development.',
+        },
+        {
+          citation: 'Stephen Laurence and Eric Margolis, The Building Blocks of Thought (Ch. 1, 2024)',
+          simpleTakeaway:
+            'Where do our core mental building blocks come from—are they built out of sensory experience like bricks, or do humans inherit an innate starter kit of abstract ideas? Laurence and Margolis launch a fresh defense of rationalist nativism, arguing that rich built-in concepts help explain how children master complex ideas so quickly.',
+          deepInsight:
+            'Laurence and Margolis revitalize rationalist concept nativism for contemporary cognitive science, challenging neo-empiricist models that reduce thought entirely to sensory-motor reactivation. Examining empirical poverty-of-the-stimulus arguments and innate conceptual structures, Chapter 1 shows how biological endowment scaffolds rapid abstract acquisition without collapsing into simplistic Fodorian extreme nativism.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -481,6 +593,52 @@ const suite: CourseStudySuite = {
       unitTitle: 'Mental Representation and Language of Thought',
       whatThisUnitCovers:
         'Examines the **Language of Thought (`LOT / Mentalese`)**, **Productivity & Systematicity**, **Many LoTs**, **Geometric LoT & Parietal Neurobiology**, and **Formal Logic vs. Natural Language** via **Fodor (1989)**, **Mandelbaum et al. (2022)**, **Sablé-Meyer et al. (2022, 2025)**, **Quilty-Dunn, Porot & Mandelbaum (2023)**, and **Kean et al. (2025)**—plus comparative Sanskrit links (**Pāṇini**, **Bhartṛhari**).',
+      simpleIntro:
+        'Think of a simple sentence: The dog chased the cat. Flip the words—The cat chased the dog—and the meaning flips instantly, because English builds thoughts out of reusable parts arranged by grammar. Half a century ago, Jerry Fodor proposed Mentalese, an internal Language of Thought inside the brain explaining why human thinking is infinitely productive and systematic—a pattern echoing ancient Indian grammarians like Pāṇini and Bhartṛhari! After years when many scientists thought neural networks made Mentalese obsolete, this final unit tracks a stunning comeback: Quilty-Dunn, Porot, and Mandelbaum show that logic, perception, and even animal cognition follow six signature rules of a Language of Thought—and 2025 brain studies prove formal reasoning works independently of spoken language.',
+      readingGuides: [
+        {
+          citation: 'Jerry A. Fodor, Why There Still Has to Be a Language of Thought (1989)',
+          simpleTakeaway:
+            'Anyone who can understand John loves Mary automatically understands Mary loves John—your thoughts are systematically linked like Lego bricks, never messy standalone blobs. Fodor argues that plain neural networks lacking grammar-like structure fail to explain this systematicity, insisting real minds must compute over sentence-like mental symbols.',
+          deepInsight:
+            'Fodor targets classical connectionism with the systematicity and productivity argument: cognitive capacities come in structurally related clusters because thought consists of combinatorial syntactic representations processed by structure-sensitive formal operations. Unless neural networks merely implement a classical symbolic Language of Thought (LOT), they cannot explain why syntactic structure tracks semantic composition.',
+        },
+        {
+          citation: 'Eric Mandelbaum et al., Problems and Mysteries of the Many Languages of Thought (2022)',
+          simpleTakeaway:
+            'Suppose the brain does use an internal Language of Thought—does it run just one universal Mentalese, or several distinct dialects for sight, movement, memory, and reasoning? This collaborative manifesto lays out open puzzles about how different mental languages translate across each other inside one busy mind.',
+          deepInsight:
+            'Mandelbaum and coauthors transition from defending a monolithic LOT to investigating plural architectural formats—many Languages of Thought across perceptual, motor, and conceptual domains. They catalog key theoretical mysteries: how distinct format-specific codes interface, what minimal syntax counts as language-like, and how probabilistic inference interacts with discrete symbolic structure.',
+        },
+        {
+          citation: 'Mathias Sablé-Meyer, Kevin Ellis, Joshua Tenenbaum & Stanislas Dehaene (2022)',
+          simpleTakeaway:
+            'Give a person or a baboon simple geometric shapes—squares, triangles, irregular scribbles—and see how fast they spot the odd one out. Humans excel effortlessly at regular shapes like squares and parallel lines, because our brains naturally compress regular shapes into tiny, structured mental recipes—a visual Language of Thought.',
+          deepInsight:
+            'Sablé-Meyer et al. model human geometric perception via program synthesis in a compact formal Language of Thought containing geometric primitives, repetition, and symmetry operations. While pure convolutional neural networks match baboon sensitivity to low-level visual features, only a symbolic LOT program model accurately predicts human sensitivity to geometric regularity.',
+        },
+        {
+          citation: 'Jake Quilty-Dunn, Nicolas Porot & Eric Mandelbaum, The Best Game in Town (2023)',
+          simpleTakeaway:
+            'Years after critics wrote off Fodor’s Language of Thought as old-fashioned AI, this landmark paper declares it is roaring back across cognitive science. Whether looking at babies tracking hidden toys, adults splitting visual scenes into objects, or rats navigating mazes, six clear traits keep pointing straight toward structured mental sentences.',
+          deepInsight:
+            'Quilty-Dunn, Porot, and Mandelbaum synthesize empirical evidence across vision, infant cognition, social reasoning, and animal navigation around six diagnostic signatures of LOT: discrete constituents, predicate-argument structure, role-filler independence, abstract conceptual content, logical operators, and inferential promiscuity—demonstrating that modern cognitive neuroscience implicitly relies on LOT-like architectures.',
+        },
+        {
+          citation: 'Mathias Sablé-Meyer et al., A Geometric Shape Regularity Effect in the Human Brain (2025)',
+          simpleTakeaway:
+            'Building directly on their earlier puzzle about squares versus messy scribbles, this brain-imaging study peeks inside the human cortex while people look at shapes. Specific visual regions respond strongly to how simply a shape can be described in mental code—confirming structured geometric rules live inside neural circuits.',
+          deepInsight:
+            'Using fMRI and MEG, Sablé-Meyer et al. localize neural correlates of formal symbolic complexity during passive shape perception. Ventral visual and parietal networks track minimum description length under a geometric Language of Thought rather than mere pixel or CNN variance, grounding abstract syntactic primitives in concrete neurobiology.',
+        },
+        {
+          citation: 'Hope Kean et al., The Language of Thought Is Not Language (2025)',
+          simpleTakeaway:
+            'If we have an internal Language of Thought, is it simply silent English or Hindi running in our heads? Kean and colleagues test people solving pure logical puzzles (like if-then arguments) inside MRI scanners and show that the brain’s spoken-language areas stay quiet while a separate reasoning network lights up.',
+          deepInsight:
+            'Kean et al. dissociate natural-language syntax from non-linguistic formal logical computation using neuroimaging of deductive reasoning. Finding robust activation in the domain-general multiple-demand network alongside minimal engagement of core left-hemisphere language areas, their work demonstrates that a compositional Language of Thought operates independently of natural language.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

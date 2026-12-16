@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Philosophy of Music',
   guideWords: 'From Nāda & Sound-Structures to Musical Expression and Value',
   orientation: {
+    simpleOverview:
+      'Why do we call Beethoven’s Fifth Symphony "music," while a car alarm or the roar of traffic is just noise? And where exactly does a symphony "live"—is it the paper score, one concert performance, or an timeless blueprint waiting in Platonic heaven to be discovered? Even stranger: instrumental music has no words and no feelings of its own, yet a solo cello can sound deeply sad and bring listeners to tears! This course guides you through four central mysteries of music philosophy, blending Western aesthetics with classical Indian thinking on nada (sacred resonant sound), raga, and rasa (savored emotional essence): what counts as music, what kind of thing a musical work is, how pure sound carries emotion, and why music matters deeply to a good human life.',
     whatIsIt:
       'Philosophy of Music investigates what makes organized sound into music, what kind of entity a musical work is, how pure instrumental sound can embody or move us to emotion, and why musical engagement occupies such a central place in human flourishing. Bridging analytic aesthetics and classical Indian musicology (saṅgīta-śāstra), this course moves from foundational definitions and the Sanskrit rasa–nāda tradition to metaphysical debates over Platonist sound-structures, the enigma of musical expressiveness, and pluralist versus praxial accounts of musical value.',
     whyItMatters:
@@ -54,6 +56,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Introduction',
       whatThisUnitCovers:
         'Surveys the core conceptual agenda of analytic philosophy of music—defining music, distinguishing sound from tone, and mapping ontology, expression, understanding, and value (Andrew Kania 2013)—alongside early Indian musical aesthetics in Bharata’s Nāṭyaśāstra and Śārṅgadeva’s Saṅgītaratnākara, covering saṅgīta, nāda, śruti, rāga, tāla, and rasa (Jonathan Katz 1996).',
+      simpleIntro:
+        'Close your eyes and listen to rain drumming on a tin roof, birds singing at dawn, and John Cage sitting silently at a piano for four minutes and thirty-three seconds. Which of those count as music, and why? Defining music turns out to be surprisingly hard—if it’s just "organized sound," speech and ticking clocks qualify; if it requires melody and rhythm, avant-garde sound art gets left out! This unit introduces the core puzzles of Western music philosophy alongside early Indian traditions, where sangita unites song, instruments, and dance, and thinkers trace music from primal cosmic vibration (nada) down to fine microtonal intervals (sruti) and emotional flavor (rasa).',
+      readingGuides: [
+        {
+          citation: 'Kania, A. (2013). Music (The Routledge Companion to Aesthetics).',
+          simpleTakeaway:
+            'Andrew Kania maps the big questions every philosophy of music asks, starting with the hardest one: what separates music from ordinary noise? Comparing definitions based on sound, human intention, and listening for beauty, he shows why music sits at the crossroads of craft, performance, emotion, and cultural tradition.',
+          deepInsight:
+            'Kania critically examines two-tier definitions of music (e.g., intentionally organized sounds/silences intended to be heard aesthetically or having musical features like pitch/rhythm) and previews key ontological, expressive, and value debates, exposing edge cases like John Cage’s 4′33″ and soundscapes.',
+        },
+        {
+          citation: 'Katz, J. (1996). Music and Aesthetics: An Early Indian Perspective.',
+          simpleTakeaway:
+            'Long before modern Western musicology, Indian treatises treated music (sangita) as an art uniting melody, rhythm, and movement—and even spiritual liberation. Jonathan Katz traces how early thinkers connected tiny musical pitch steps (srutis) and melodic frameworks (ragas) to Bharata’s famous rasa theory of refined emotional tasting.',
+          deepInsight:
+            'Katz analyzes early Sanskrit sangita-sastra (Bharata’s Natyasastra, Matanga, Sarngadeva), showing how cosmological concepts of nada-brahman (the Absolute as primordial sound) and technical classifications of sruti, svara, raga, and tala intersect with rasa aesthetics originally forged for Sanskrit drama.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -187,6 +207,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Ontology of Music',
       whatThisUnitCovers:
         'Examines what kind of entity a musical work is and how it exists across scores and performances, focusing on the debate between abstract and concrete categories: Peter Kivy’s (1987) defense of Musical Platonism (works as eternal sound-structures discovered by composers) and Stefano Predelli’s (1995) critique of Musical Platonism from creativity, historicity, and contextual individuation.',
+      simpleIntro:
+        'Suppose a tornado destroys every printed sheet music and recording of Mozart’s Jupiter Symphony, yet the musicians who memorized it perform it again next year. The symphony clearly wasn’t destroyed! Wait—then what IS Mozart’s symphony, if it isn’t any single concert (token) or piece of paper? Some philosophers, called Musical Platonists, make a bold claim: just like the number 7, musical works are eternal abstract patterns that composers "discover" rather than invent! In this unit, Peter Kivy passionately defends musical Platonism, while Stefano Predelli hits back: if Mozart only "found" an eternal pattern, why do the instruments, date, and culture of 1788 matter to what the work actually is?',
+      readingGuides: [
+        {
+          citation: 'Kivy, P. (1987). Platonism in Music: Another Kind of Defense.',
+          simpleTakeaway:
+            'When a composer writes a melody, does she invent something out of thin air like building a chair, or discover an eternal sound-pattern already waiting like a mathematician finding a prime number? Peter Kivy defends Platonism: treating symphonies as timeless abstract types explains cleanly how two different concerts can be performances of the exact same work.',
+          deepInsight:
+            'Kivy defends Type-Token Musical Platonism by showing that musical works behave like abstract, non-physical sound structures independent of any particular score or performance. He addresses the intuitive "creation objection" by arguing that "discovery" of eternal sound-patterns still honors composers’ creative genius in selecting and framing structures.',
+        },
+        {
+          citation: 'Predelli, S. (1995). Against Musical Platonism.',
+          simpleTakeaway:
+            'Stefano Predelli thinks timeless Platonism misses what makes music human and historical. If two composers centuries apart happened to write the exact same notes—one for baroque harpsichord, one as a modern parody—would they be the exact same musical work? Predelli says no! Instruments, history, and context belong inside the work itself.',
+          deepInsight:
+            'Predelli attacks pure sonic Platonism (such as Kivy’s view) through Levinson-style contextualist counterexamples: identical note-sequences composed in different musico-historical contexts yield distinct works with different aesthetic properties, proving musical works are historically indexed, humanly initiated types rather than eternal Platonic universals.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -316,6 +354,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Emotions in Music',
       whatThisUnitCovers:
         'Investigates the paradox of emotionality in pure (“absolute”) music by asking two core questions: what is the affective/experiential effect of music on listeners (Paul Boghossian 2007), and where is emotional expressiveness located—in the composer, the listener, or as a genuine property of the music itself (Saam Trivedi 2001)?',
+      simpleIntro:
+        'A violin cannot feel lonely, and a piano has no heart to break. Yet we effortlessly call a slow minor adagio "grief-stricken" or a brass fanfare "triumphant." Where is the sadness located? Maybe the composer poured her tears into the notes (Expressionism)—no, cheerful composers write sad pieces all the time! Maybe it’s just that the music makes listeners cry (Arousalism)—no, you can recognize a joyful march even when you’re in a foul mood! This unit explores two rich answers: Saam Trivedi explains how we hear music as resembling human posture and gesture through imaginative perception, while Paul Boghossian shows how musical motion and tension grab our feelings directly.',
+      readingGuides: [
+        {
+          citation: 'Boghossian, P. (2007). Explaining Musical Experience.',
+          simpleTakeaway:
+            'Why does pure wordless music feel like it is "rising," "yearning," or "coming home" when sound waves don’t actually travel up staircases? Paul Boghossian explores how our brains hear musical tension, thwarted expectations, and resolution as living motion, giving us vivid emotional journeys even without lyrics or plot.',
+          deepInsight:
+            'Boghossian probes the phenomenology of musical understanding—specifically how non-representational pitch-and-rhythm patterns elicit deep affective and spatial metaphors (height, motion, tension, and release)—contrasting strict formalist accounts with cognitive-expectation and imaginative-hearing models that explain why purely instrumental sound feels emotionally intelligible.',
+        },
+        {
+          citation: 'Trivedi, S. (2001). Expressiveness as a Property of the Music Itself.',
+          simpleTakeaway:
+            'Notice we call a willow tree "sad" even though a tree has no feelings! Saam Trivedi argues sadness in music is a real feature we hear in the music itself—not just in the composer or our tears—because slow, drooping melodies resemble how sad people move and speak, and our imagination animates the sound.',
+          deepInsight:
+            'Trivedi critiques strict Expressionism and Arousalism, defending an appearance/imagination account of musical expressiveness: listeners perceptually and imaginatively animate sonic contours (via resemblance to human vocal/bodily expression), locating expressiveness as a response-dependent property of the music itself.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -445,6 +501,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Value of Music',
       whatThisUnitCovers:
         'Examines why music matters and how to distinguish absolute/intrinsic from instrumental value: Jerrold Levinson’s (2015) pluralist experiential taxonomy of the artistic and extra-artistic values of music, and Thomas A. Regelski’s (2002) praxial critique of narrow aestheticism and utilitarianism in the philosophy of music education.',
+      simpleIntro:
+        'Humans spend billions of hours listening to, singing, and studying music—even sad music that makes us ache! Why is music worth so much to us? If you only praise music for calming stress or boosting math scores, you treat a symphony like vitamin pills (purely instrumental value). Yet calling music "art for art’s sake" can ignore how deeply it shapes human communities and ethical life. In this closing unit, Jerrold Levinson sorts out what makes music valuable both on its own terms and for enriching human empathy—including why we willingly enjoy heartbreaking tragedies in song—while Thomas Regelski urges music education to focus on active "praxial" music-making in everyday life.',
+      readingGuides: [
+        {
+          citation: 'Levinson, J. (2015). Values of Music (Musical Concerns).',
+          simpleTakeaway:
+            'Jerrold Levinson separates the direct joy of listening closely to music from side-benefits like relaxing after work. Even when music evokes sorrow, it gives us safe empathy, emotional clarity, and a feeling of deep human connection—turning painful feelings into something strangely rewarding and life-affirming.',
+          deepInsight:
+            'Levinson distinguishes intrinsic artistic/aesthetic values (rewarding attentive engagement with musical structure and expression) from extrinsic/instrumental uses, offering a nuanced resolution to the Paradox of Negative Emotion: music allows safe, non-practical savoring of grief alongside expressive communion and self-understanding.',
+        },
+        {
+          citation: 'Regelski, T. A. (2002). Musical Values and the Value of Music Education.',
+          simpleTakeaway:
+            'Why teach music in schools? Not just to train future concert soloists or boost test scores! Thomas Regelski argues music is something real people DO together (praxialism)—at weddings, protests, worship, and family gatherings—so education should empower everyone to make and live through music rather than worshiping museum-piece masterworks.',
+          deepInsight:
+            'Regelski opposes both elite "aestheticism" (reducing music to passive contemplation of autonomous works) and narrow utilitarianism, championing a praxial philosophy of music education grounded in Aristotle’s praxis: musical value lies in situated, socially meaningful musical action that enhances everyday human flourishing.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

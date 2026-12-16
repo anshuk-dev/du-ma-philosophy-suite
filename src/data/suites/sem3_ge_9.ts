@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Applied Ethics',
   guideWords: 'METHODOLOGY — CORPORATE VALUES — CLIMATE JUSTICE — INDIC TOLERATION',
   orientation: {
+    simpleOverview:
+      'How do big moral ideas like justice, duty, and rights help when we face messy real-world emergencies? This course takes ethical reasoning out of the ivory tower and puts it to work on four urgent fronts. First, we ask how applied ethics actually works: do we apply strict rules from the top down, or learn case by case from real situations? Second, we test whether "business ethics" is a contradiction in terms, or essential to trustworthy organizations. Third, we examine climate change—why global warming breaks ordinary ideas of blame, and what Indian ecological wisdom adds. Finally, we explore how diverse democracies can build genuine toleration and equality—drawing on Indian pluralism alongside modern human rights.',
     whatIsIt:
       '**Applied Ethics (`DU GE 9 / CBCS PHIL 225`)** investigates how moral philosophy confronts concrete crises across four interlocking domains: the **epistemic methodology of applied ethics itself** (`Beauchamp`, `Gert`), **corporate purpose and organizational integrity** (`Duska`, `Bishop`), **climate disruption and ecological consciousness** (`Jamieson`, `Lal`), and **pluralistic human rights, equality, and political toleration** (`Peetush`, `Boxill & Boxill`, `Majumdar`). Rather than treating applied ethics as a passive checklist or an abstract appendage to pure theory, GE 9 asks how moral judgment actually operates when principles collide, markets distort values, global emissions scatter causation across generations, and culturally diverse democracies seek deeper foundations for mutual respect than fragile political truces.',
     whyItMatters:
@@ -58,6 +60,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Nature of Applied Ethics',
       whatThisUnitCovers:
         'Examines what makes ethics genuinely “applied” and how theoretical principles interact with concrete practical judgment through **Tom L. Beauchamp (2003)** (*“The Nature of Applied Ethics”*, in *A Companion to Applied Ethics*, pp. 1–16) and **Bernard Gert (1984)** (*“Moral Theory and Applied Ethics”*, *The Monist* 67(4): 532–548), enriched by **James Rachels (2012)**, **Rajendra Prasad (2010)**, and **Shashi Motilal (2015a)**. Covers top-down deductivism, bottom-up casuistry, specification and balancing, reflective equilibrium, and common morality as a public system of rules and ideals.',
+      simpleIntro:
+        'When a doctor, judge, or policy advisor faces a brand-new dilemma—say, how to allocate scarce ICU beds—how do they reason ethically? Do they start with one giant rulebook and apply it mechanically, or study real cases and adjust their principles along the way? This unit examines the toolkit of applied ethics itself. Tom Beauchamp shows how practical judgment balances big moral principles with real-life facts through specification and careful weighing. Alongside him, Bernard Gert argues that morality isn’t an elitist puzzle—it is a shared public system of clear rules and optional ideals that every reasonable person already understands.',
+      readingGuides: [
+        {
+          citation: 'Beauchamp (2003) — The Nature of Applied Ethics',
+          simpleTakeaway:
+            'Beauchamp shows that neither pure theory nor gut reaction works alone. Like a judge weighing past court cases alongside written laws, ethicists use "specification" (tailoring broad principles like "do no harm" to specific medical or business situations) and "balancing" (deciding which duty carries more weight when two good values collide).',
+          deepInsight:
+            'Beauchamp mediates between top-down deductivism and bottom-up casuistry via Rawlsian reflective equilibrium. Recognizing that general norms underdetermine complex cases, he advances "specification" to narrow abstract principles into action-guiding rules, paired with structured "balancing" to resolve norm-conflicts coherently—demonstrating that applied ethics enriches theoretical ethics rather than merely applying pre-packaged axioms.',
+        },
+        {
+          citation: 'Gert (1984) — Moral Theory and Applied Ethics',
+          simpleTakeaway:
+            'Gert argues that everyday people don’t need a philosophy PhD to tell right from wrong—real morality works like traffic rules everyone knows and agrees on, such as "don’t lie, steal, or cause pain." He carefully separates strict rules you must obey from noble ideals like charity, which deserve praise without being mandatory.',
+          deepInsight:
+            'Gert conceptualizes "common morality" as an informal public system rational agents endorse to minimize harm. By sharply distinguishing moral rules (strictly enforceable prohibitions whose violation requires public justification) from moral ideals (supererogatory encouragement to prevent or relieve evil), he prevents applied ethics from collapsing into either rigid absolutism or exhausting utilitarian maximization.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -199,6 +219,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Business Ethics',
       whatThisUnitCovers:
         'Explores the philosophical relationship between commerce, corporate purpose, and moral values through **Ronald F. Duska (2000)** (*“Business Ethics: Oxymoron or Good Business?”*, *Business Ethics Quarterly* 10(1): 111–129) and **William H. Bishop (2013)** (*“The Role of Ethics in 21st Century Organizations”*, *Journal of Business Ethics* 118(3): 635–637), integrated with **Rajendra Prasad (2010)** on moral commitment and course themes of **whistleblowing, CSR, governance ethics, and ethical leadership**.',
+      simpleIntro:
+        'You have probably heard the old joke that "business ethics" is a contradiction in terms—like "jumbo shrimp." After all, if a company’s main job is making profit, doesn’t caring about morality just get in the way? This unit tackles that cynicism head-on. Ronald Duska exposes two mistakes: thinking business is an amoral jungle, and thinking companies should be honest only because "good ethics brings higher sales." Then William Bishop looks inside twenty-first-century organizations, showing how clear leadership, fair governance, and genuine social responsibility build lasting trust that benefits employees, customers, and society alike.',
+      readingGuides: [
+        {
+          citation: 'Duska (2000) — Business Ethics: Oxymoron or Good Business?',
+          simpleTakeaway:
+            'Duska dismantles two common myths. First, business isn’t a lawless war zone—no company could survive a day without basic trust, honesty, and kept promises. Second, saying "be ethical because it pays" gets morality backwards: if you only play fair when it boosts profits, you’ll cheat the moment cheating becomes cheaper.',
+          deepInsight:
+            'Duska refutes the amoral "business ethics is an oxymoron" skepticism by showing markets presuppose background moral norms like promise-keeping and non-deception. Equally, he critiques instrumental "ethics pays" reductionism: subordinating moral duty to profit maximization destroys genuine moral motivation and fails whenever misconduct proves lucrative, demanding instead intrinsic corporate purpose aligned with human flourishing.',
+        },
+        {
+          citation: 'Bishop (2013) — The Role of Ethics in 21st Century Organizations',
+          simpleTakeaway:
+            'Bishop shifts the spotlight from lone "bad apples" to workplace culture. When leaders reward shortcuts and silence doubts, decent employees drift into misconduct. By contrast, when organizations weave clear values into hiring, transparent governance, and community responsibility, ethical behavior becomes everyday habit rather than an awkward afterthought.',
+          deepInsight:
+            'Bishop frames organizational ethics as a structural property of corporate governance rather than individual compliance alone. Integrating executive tone, transparent accountability mechanisms, stakeholder trust, and Corporate Social Responsibility (CSR), he argues that sustainable twenty-first-century institutions require embedding normative integrity directly into strategic decision-making and everyday organizational culture.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -340,6 +378,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Environment and Climate Ethics',
       whatThisUnitCovers:
         'Investigates why global climate change confronts humanity with an unprecedented moral crisis rather than a purely scientific or economic puzzle, pairing **Dale Jamieson (1993)** (*“Ethics, Public Policy, and Global Warming”*, in *Applied Ethics: A Reader*, pp. 313–328) with **Vinay Lal (2015)** (*“Climate Change: Insights from Hinduism”*, *Journal of the American Academy of Religion* 83(2): 388–406), contextualized by **Vandana Shiva (2009)** on environmental justice and **Shashi Motilal (2015b)** on sustainable development obligations.',
+      simpleIntro:
+        'If someone dumps toxic waste into a neighbor’s well, the harm is obvious and we know who is responsible. Climate change is trickier: turning on your air conditioner or driving to class feels tiny, yet billions of tiny choices together disrupt monsoons, raise seas, and endanger poor communities first. In this unit, Dale Jamieson shows why global warming breaks our usual habit of blaming one clear wrongdoer—and why cold economic cost-benefit math cannot solve a moral crisis. Then Vinay Lal draws on Hindu ecological traditions to critique both reckless Western consumerism and complacent climate denial at home.',
+      readingGuides: [
+        {
+          citation: 'Jamieson (1993) — Ethics, Public Policy, and Global Warming',
+          simpleTakeaway:
+            'Jamieson uses a vivid puzzle: nobody sets out to melt glaciers when they buy groceries or drive to work, yet collective emissions hurt millions of strangers in the future. Standard economics tries to price human suffering in dollars, which hides deep questions of fairness—so tackling climate change demands shared moral values and bold policy.',
+          deepInsight:
+            'Jamieson demonstrates that anthropogenic climate change exceeds classical moral paradigms built around proximate, intentional harms between identifiable individuals. Critiquing neoclassical cost-benefit analysis for monetizing irreplaceable ecological and intergenerational losses, he argues for global climate justice, structural institutional change, and a deliberate shift in public values toward restraint and solidarity.',
+        },
+        {
+          citation: 'Lal (2015) — Climate Change: Insights from Hinduism',
+          simpleTakeaway:
+            'Lal points out a paradox: Hindu texts revere sacred rivers, trees, and animals, yet modern cities in India often pollute rivers and chase endless consumption just like the West. Instead of boasting about ancient verses or trusting only high-tech fixes, he urges reviving genuine humility, simplicity, and reverence for nature in daily life.',
+          deepInsight:
+            'Lal evaluates Hindu ecological resources—such as non-dual interconnectedness, sacred geography, and dharmic restraint—while sharply critiquing both technocratic climate optimism and romantic nationalist complacency that cites scripture while ignoring real-world pollution. True Indic ecological ethics, he contends, requires translating metaphysical non-violence and cosmic kinship into concrete critiques of consumerist growth.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -481,6 +537,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Creating Equality, Building Toleration',
       whatThisUnitCovers:
         'Examines pluralistic foundations for human rights, equality, and political toleration beyond Eurocentric assumptions through **Ashwani Peetush (2015)** (*“Human Rights and Political Toleration in India: Multiplicity, Self and Interconnectedness”*, in *Human Rights: India and the West*, pp. 205–228), paired with **Bernard Boxill & Jan Boxill (2003)** (*“Affirmative Action”*, *Companion to Applied Ethics*, pp. 118–127) and **M. Majumdar (2010)** (*“‘Moral Obligation’ to Fight for the Prevention of Greater Calamity: A Debate between Sādharana Dharma and Sva Dharma”*, pp. 293–314).',
+      simpleIntro:
+        'How can millions of people with wildly different languages, castes, religions, and beliefs live together not just without fighting, but with genuine mutual respect? In many Western theories, "toleration" sounds like gritting your teeth and putting up with neighbors you dislike. This final unit explores a richer vision grounded in Indian philosophy. Ashwani Peetush draws on Jain many-sidedness (anekāntavāda), Advaita Vedānta’s shared self, and the Sikh balance of spiritual and worldly justice (mirī-pīrī) to argue for a welcoming, dialogical pluralism—connecting this to real debates over equality, human rights, and affirmative action.',
+      readingGuides: [
+        {
+          citation: 'Peetush (2015) — Human Rights and Political Toleration in India',
+          simpleTakeaway:
+            'Peetush contrasts "cold" toleration—leaving people alone because you’re too tired to fight—with warm curiosity rooted in Indian thought. Because Jain philosophy says truth has many angles, Advaita sees one spirit in everyone, and Sikh teaching links faith with defending justice, diversity isn’t a threat to fear; it’s a shared conversation that strengthens equality.',
+          deepInsight:
+            'Peetush moves beyond minimalist Western modus vivendi toleration toward a dialogical, thick pluralism rooted in Indic ontologies. Drawing on Jain anekāntavāda (epistemic humility before multifaceted truth), Advaita’s relational interconnectedness, and Sikh mirī-pīrī (uniting spiritual wisdom with temporal justice), he grounds universal human rights, caste equality, and affirmative action in non-Western philosophical foundations.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Modern Western Philosophy',
   guideWords: 'COGITO — MONAD — A PRIORI',
   orientation: {
+    simpleOverview:
+      'Imagine deciding not to believe anything merely because a textbook or tradition told you so—starting only from what your own mind can verify. That bold reset launched Modern Western Philosophy across the seventeenth and eighteenth centuries. This course follows four giants who remade how we understand knowledge and reality. First, René Descartes doubts dreams, senses, and even math until he hits one unshakable truth: I think, therefore I am. Next, empiricists John Locke and David Hume insist all ideas come from experience, and Hume famously asks what guarantees the sun will rise tomorrow. Third, Gottfried Wilhelm Leibniz pictures a cosmos of tiny, windowless conscious mirrors harmonized by God. Finally, Immanuel Kant fuses reason and experience, arguing our minds actively supply space, time, and cause to every experience.',
     whatIsIt:
       'What is Modern Western Philosophy? Between the seventeenth and eighteenth centuries, European philosophy broke decisively with medieval appeal to institutional authority and Scholastic dogma, relocating the foundation of truth inside the knowing human subject. Rather than asking passively what the cosmos is like, modern philosophers asked a prior, sharper question: *By what right do our minds claim to know reality at all—and how much comes from pure reason versus sensory experience?* This paper stages that epoch-making drama across four movements: René Descartes’s hyperbolic doubt and discovery of the thinking self (*Meditationes*); John Locke’s empiricist demolition of innate principles alongside David Hume’s relentless exposure of induction, belief, and causality (*Essay* & *Enquiry*); G. W. Leibniz’s rationalist metaphysics of windowless, perceiving monads and pre-established harmony (*Monadology*); and Immanuel Kant’s Copernican synthesis demonstrating how empirical intuition and *a priori* concepts combine to make objective science possible while closing off transcendent speculation (*Critique of Pure Reason*).',
     whyItMatters:
@@ -57,6 +59,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'The Philosophy of René Descartes – the Father of Modern Philosophy',
       whatThisUnitCovers:
         'Grounded in René Descartes’s *Meditations on First Philosophy* (Meditations 1 and 2, translated by John Cottingham) alongside Bernard Williams’s *Introduction*, this unit charts the birth of modern epistemology: the strategy of methodical doubt (*Meditation 1*), the three escalating sceptical arguments (Sense-Deception, Dream, and Evil Demon), the discovery of *"I am, I exist"* and the nature of *res cogitans* (*Meditation 2*), the Wax Argument’s proof of pure mental scrutiny (*solius mentis inspectio*), and the distinction between sensory appearance and intellectual judgment.',
+      simpleIntro:
+        'Have you ever woken up from a vivid dream and needed a few seconds to check whether you are really awake? René Descartes pushed that everyday moment all the way to its limit: if dreams can fool my senses completely, what if nothing I see—not even my own hands—is trustworthy right now? In this unit, we follow Descartes’ dramatic experiment in Meditations 1 and 2. By tearing down shaky beliefs like a builder checking a house’s foundation, he discovers one certainty no trickster demon can shake—that while he doubts, a thinking self undeniably exists—and tests a melting piece of wax to prove the mind understands things deeper than the eyes alone.',
+      readingGuides: [
+        {
+          citation: 'Descartes, R. (1996). Meditations 1 and 2 (Cottingham tr.).',
+          simpleTakeaway:
+            'Descartes uses three escalating doubts—optical illusions, lifelike dreams, and an imaginary evil demon—to sweep away every uncertain belief. Yet one truth bounces back every time: to be tricked, I must exist and be thinking! Then, watching solid scented wax melt into liquid, he shows it is our mind’s judgment, not mere eyesight, that grasps it as the same wax.',
+          deepInsight:
+            'Descartes deploys methodological skepticism asymmetrically to topple Aristotelian sense-empiricism from its foundations. In Meditation 2, the cogito functions not as a syllogism but as an immediate performative certainty establishing the mind as res cogitans—better known than body—while the Wax Argument separates sensory perception from intellectual inspection (inspectio mentis).',
+        },
+        {
+          citation: 'Williams, B. — Introduction to Descartes’ Meditations.',
+          simpleTakeaway:
+            'Bernard Williams helps first-time readers see why Descartes is not playing silly parlor games with doubt. Doubting is Descartes’ careful lab filter—separating shaky opinions from rock-solid foundations for new science—while also pointing out quiet snags, such as whether Descartes assumes too quickly that thinking proves a separate I.',
+          deepInsight:
+            'Williams clarifies Descartes’ method of doubt as a search for foundational epistemic certainty compatible with mathematical physics, while probing classic vulnerabilities: the tension between psychological indubitability and objective truth, and Lichtenberg’s objection that I think illicitly smuggles in a substantial ego.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -230,6 +250,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Philosophy of John Locke and David Hume',
       whatThisUnitCovers:
         'Grounded in John Locke’s *An Essay Concerning Human Understanding* (Book I, Ch. I, §§1–20 in the DU syllabus numbering, corresponding to "No Innate Principles in the Mind") and David Hume’s *An Enquiry Concerning Human Understanding* (Sections I–V, VII, XII, plus L. A. Selby-Bigge’s *Introduction*), this unit traces classical British Empiricism from Locke’s anti-nativist demolition of innate speculative maxims to Hume’s science of human nature: impressions versus ideas, the Copy Principle, association of ideas, Hume’s Fork, the problem of induction, custom and belief, necessary connection and two definitions of cause, and mitigated Academical scepticism.',
+      simpleIntro:
+        'Descartes believed humans are born with built-in ideas stamped into the mind before experience begins. John Locke and David Hume strongly disagreed, comparing the newborn mind to blank paper waiting for life’s sights, sounds, and feelings to write on it. In this unit, we watch empiricism unfold from Locke’s commonsense challenge against innate truths to Hume’s dazzling skepticism. Hume traces every complex thought back to vivid sensory impressions, splits all knowledge into abstract relations versus matters of fact, and asks a question that still haunts science: simply because bread nourished you yesterday, what logical guarantee proves it will nourish you tomorrow?',
+      readingGuides: [
+        {
+          citation: 'Locke, J. (1997). An Essay Concerning Human Understanding (Book I, Ch. I, §§1–20).',
+          simpleTakeaway:
+            'Locke attacks the claim that everyone is born knowing basic logical rules like whatever is, is. Look at young children or people in varied cultures, he says—they neither think of nor agree on abstract axioms from birth! Instead of secret pre-installed truths, our minds gather ideas naturally through sense experience and reflection.',
+          deepInsight:
+            'Locke dismantles dispositional rationalist innatism by arguing that an unperceived mental imprint is incoherent (nothing is in the mind of which it is unconscious), while demonstrating that universal assent—even if it existed—could be explained empirically without positing innate principles.',
+        },
+        {
+          citation: 'Hume, D. (1975). An Enquiry Concerning Human Understanding (§§ I–V, VII, XII).',
+          simpleTakeaway:
+            'Hume turns the spotlight on cause and effect. Watch one billiard ball strike another: you see ball A move, touch, and then ball B roll—you never actually see an invisible force called causation pushing them! Hume concludes that expecting tomorrow to resemble yesterday rests on habit and custom, not airtight logic, leaving us with modest, practical skepticism.',
+          deepInsight:
+            'Deploying the Copy Principle and Hume’s Fork (relations of ideas vs. matters of fact), Hume exposes the circularity of inductive justification and locates necessity in habitual mental expectation rather than observed objects. Offering two definitions of cause and defending mitigated skepticism, he shifts philosophy toward naturalistic epistemology.',
+        },
+        {
+          citation: 'Selby-Bigge, L. A. — Introduction to Hume’s Enquiry.',
+          simpleTakeaway:
+            'Selby-Bigge serves as an experienced tour guide through Hume’s Enquiry, showing how this tighter later book streamlines the sprawling arguments of Hume’s youthful Treatise and pointing out where Hume shifts between playful skepticism and serious analysis of cause, habit, and belief.',
+          deepInsight:
+            'Selby-Bigge’s classic introduction maps the structural and rhetorical shifts between Hume’s youthful Treatise of Human Nature and the mature Enquiry. It illuminates both Hume’s sharpened exposition of causation and induction and the enduring interpretive tension between his radical skepticism and constructive psychological naturalism.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -399,6 +444,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Philosophy of Leibniz',
       whatThisUnitCovers:
         'Grounded strictly in G. W. Leibniz’s *Monadology* (§§1–83, G. H. R. Parkinson edition), this unit develops Leibniz’s rationalist metaphysics of simple substances: why composites require unextended, windowless monads; internal principles of perception and appetition; the Mill Argument against mechanism; bare monads, animal souls, and rational spirits; the Principle of Contradiction and Principle of Sufficient Reason; Truths of Reason versus Truths of Fact; the Identity of Indiscernibles; ideal action/passion and Pre-established Harmony between final and efficient causes; divine natural machines; and Leibniz’s relational view of space.',
+      simpleIntro:
+        'Think of two perfectly tuned clocks set to the exact same time—every hour they chime together, even though neither clock touches or pushes the other. Gottfried Wilhelm Leibniz used that striking image to explain the whole universe! Convinced that truly fundamental building blocks of reality cannot be sliced into parts, he proposed windowless, mind-like simple substances called monads. In this unit, we explore Leibniz’s shimmering vision: how every monad reflects the entire cosmos from its own unique angle, why everything that happens must have a sufficient reason, and how God harmonized all monads from the very start.',
+      readingGuides: [
+        {
+          citation: 'Leibniz, G. W. (1973). Monadology (§§1–83, Parkinson ed.).',
+          simpleTakeaway:
+            'Leibniz argues that ordinary bodies can always be split into smaller bits, so the true atoms of nature must be indivisible, non-physical sparks of perception called monads. Nothing enters or leaves a monad from outside—each unfolds its own movie from within—yet God synced every single one in pre-established harmony so minds and bodies match seamlessly.',
+          deepInsight:
+            'In Monadology §§1–83, Leibniz grounds metaphysics in two master principles—Contradiction (truths of reasoning) and Sufficient Reason (contingent truths of fact)—leading to the Best of All Possible Worlds. Rejecting Newtonian absolute space and physical influx, he explains apparent interaction through ideal action/passion inside a pre-established harmony of perceiving monads.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -572,6 +628,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Philosophy of Immanuel Kant',
       whatThisUnitCovers:
         'Grounded in Immanuel Kant’s *Critique of Pure Reason* (2nd / B-edition, translated by Norman Kemp Smith): Introduction §§I, IV–VI (pp. 41–43, 49–62), Transcendental Aesthetic §§1–6 (pp. 65–78), Transcendental Deduction of the Pure Concepts of Understanding §§15–22 (pp. 151–162), and On the Schematism of Pure Concepts of Understanding (pp. 180–187). This unit examines Kant’s Critical synthesis of rationalism and empiricism: synthetic *a priori* judgments, Space and Time as pure *a priori* intuitions combining empirical reality with transcendental ideality, the *"I think"* (original synthetic unity of apperception) grounding Categories and objective judgment, and temporal Schemata bridging pure concepts to sensible appearances while restricting knowledge to possible experience.',
+      simpleIntro:
+        'For two centuries, rationalists like Descartes and Leibniz trusted pure reason while empiricists like Hume insisted only experience counts—until Hume’s doubts about cause and effect nearly wrecked science itself. Immanuel Kant woke up from what he called his dogmatic slumber and proposed a revolutionary compromise, comparing it to Copernicus switching how we picture the sun and earth. Instead of our minds passively copying an outside world, Kant argues our minds actively supply the basic framing—space, time, and organizing rules like cause and effect—that makes any experience possible at all! This unit guides you through the opening architecture of Kant’s masterpiece, the Critique of Pure Reason.',
+      readingGuides: [
+        {
+          citation: 'Kant, I. (1992). Critique of Pure Reason (N. K. Smith tr.).',
+          simpleTakeaway:
+            'Imagine wearing tinted glasses you can never take off: everything you see looks blue not because objects are blue, but because your lenses color your sight. Kant suggests human minds work similarly—we cannot experience anything outside space, time, and cause-and-effect, which explains why math and physics work reliably on every possible experience.',
+          deepInsight:
+            'Norman Kemp Smith’s classic translation frames Kant’s Copernican Revolution as a synthesis overcoming both dogmatic rationalism and Humean skepticism: distinguishing empirical reality from transcendental ideality, Kant shows how objects of experience must conform to the a priori conditions of human sensibility and understanding.',
+        },
+        {
+          citation: 'Kant, I. — B-Introduction (§§ I, IV, V, VI, pp. 41–43, 49–62).',
+          simpleTakeaway:
+            'Kant opens with one crisp question: how are synthetic a priori judgments possible? Put simply, how can statements like every event has a cause give us real new knowledge about the world (synthetic) while still holding strictly everywhere before we test every case (a priori)? Answering that puzzle unlocks the whole Critique.',
+          deepInsight:
+            'In the B-Introduction, Kant distinguishes analytic from synthetic judgments and empirical (a posteriori) from universal-necessary (a priori) cognition. Demonstrating that mathematics, pure natural science, and contested metaphysics all depend on synthetic a priori propositions, he defines the Critique’s overarching transcendental project.',
+        },
+        {
+          citation: 'Kant, I. — Transcendental Aesthetic (§§1–6), B-Deduction (§§15–22) & Schematism (pp. 180–187).',
+          simpleTakeaway:
+            'Kant lays out three mental workshops that build ordinary experience. First, space and time are not containers sitting outside you—they are your mind’s built-in screen for receiving sensations. Second, a unified self pulls scattered sights together using core rules like cause and substance. Third, imagination bridges pure rules with flowing time so concepts fit real moments.',
+          deepInsight:
+            'This core arc executes Kant’s two-stem epistemology: the Transcendental Aesthetic proves space and time are pure a priori forms of intuition; the B-Deduction grounds the objective validity of pure categories in the Transcendental Unity of Apperception; and the Schematism uses transcendental time-determinations to mediate pure concepts with sensible intuitions.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Yoga Sūtra of Patañjali',
   guideWords: 'NIRODHA — AṢṬĀṄGA — KAIVALYA',
   orientation: {
+    simpleOverview:
+      'Why does your mind bounce endlessly between yesterday’s regrets and tomorrow’s worries, even when you just want five minutes of peace? Over two thousand years ago, Patañjali’s Yoga Sūtra gave one of the sharpest psychological and philosophical answers ever written. Yoga here is not merely stretching on a mat; it is learning to quiet the spinning waves of thought (citta-vṛtti-nirodha) so your deeper, calm witness-self (Puruṣa) shines clearly, untangled from restless nature (Prakṛti). Through Swami Hariharānanda Āraṇya’s classic edition pairing Patañjali’s terse aphorisms with Vyāsa’s authoritative commentary, you travel through all four chapters—from mental stillness and ethical discipline to extraordinary focus and ultimate freedom (kaivalya).',
     whatIsIt:
       '**Yoga Sūtra of Patañjali (`DU DSE 49`, 4 Credits)** is a systematic philosophical, psychological, and soteriological study of classical **Pātañjala Yoga** through the complete four-*pāda* text (*Samādhi, Sādhana, Vibhūti, Kaivalya*) read primarily alongside **Vyāsa’s *Yoga Bhāṣya*** in **Swami Hariharānanda Āraṇya’s (1983)** landmark *Yoga Philosophy of Patañjali* (`pp. xv–xxi, 113–410`), supplemented by classical commentaries (**Vācaspatimiśra’s *Tattva-vaiśāradī***, **Bhoja’s *Rājamārtaṇḍa***) and modern scholarship (**Woods 1914, Taimni 1961, Bryant 2009, Eliade 1958, Feuerstein 2001, Maas 2006/2013, Larson & Bhattacharya 1987**). Far more than physical posture, Yoga here stands as a rigorous **epistemology of meditative transformation** and a dualist metaphysics of liberation (`kaivalya`).',
     whyItMatters:
@@ -58,6 +60,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Introduction and Samādhi Pāda',
       whatThisUnitCovers:
         'Establishes Yoga’s position within classical Indian philosophy—its alliance with Sāṅkhya (`Seśvara Sāṅkhya`), textual history (`Pātañjalayogaśāstra`), major commentaries (`Vyāsa, Vācaspatimiśra, Bhoja, Hariharānanda Āraṇya 1983, pp. xv–xxi`), and foundational categories (`puruṣa, prakṛti, citta, kleśa, karma, saṃskāra`)—before examining the `Samādhi Pāda`: `citta-vṛtti-nirodha` (`YS 1.2`), the five `vṛttis`, `abhyāsa` and `vairāgya`, `sabīja` vs. `nirbīja samādhi`, and `Īśvara`.',
+      simpleIntro:
+        'Imagine looking into a windy pond: the ripples break your reflection into jagged fragments, even though the water itself is clear. Patañjali’s opening chapter (Samādhi Pāda) says your mind (citta) works the same way. Its opening definition—’Yoga is the stilling of the mind’s fluctuating waves’ (citta-vṛtti-nirodha)—sets the stage for the whole system. Working alongside Sāṃkhya philosophy’s map of pure awareness (Puruṣa) versus dynamic nature (Prakṛti), you classify five mental habits (from valid knowing to daydreaming and sleep), learn how steady practice (abhyāsa) and non-clinging (vairāgya) calm the water, and see why devotion to Īśvara (a supreme, untouched exemplar) speeds up clarity.',
+      readingGuides: [
+        {
+          citation: 'Hariharānanda Āraṇya, S. (1983) — Yoga Philosophy of Patañjali (pp. xv–xxi)',
+          simpleTakeaway:
+            'Before diving into the aphorisms, Hariharānanda Āraṇya lays out Yoga’s basic map: you are not your anxious thoughts. Pure silent awareness (Puruṣa) watches nature’s changing show (Prakṛti). Calming the mind’s five daily ripples through patient practice and letting go reveals that stillness—with Īśvara standing as an ever-free guiding ideal.',
+          deepInsight:
+            'Āraṇya’s introduction and Samādhi Pāda framework align Patañjali and Vyāsa’s Bhāṣya with Sāṃkhya dualism (satkāryavāda, three guṇas, and puruṣa-bahutva). He distinguishes cognitive (samprajñāta) from objectless (asamprajñāta) absorption while clarifying why Yoga adds Īśvara as an unblemished puruṣa-viśeṣa without making Him a creator deity.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -203,6 +216,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Sādhana Pāda: Discipline, Ethics, and Practice',
       whatThisUnitCovers:
         'Examines Patañjali’s diagnostic and therapeutic path for minds not yet ready for immediate `Samādhi Pāda` absorption (`Hariharānanda Āraṇya 1983, pp. 113–248`): **Kriyā Yoga** (`tapas, svādhyāya, Īśvara-praṇidhāna`), the five **Kleśas** (`avidyā, asmitā, rāga, dveṣa, abhiniveśa`) and the fourfold soteriological schema (`heya, heyahetu, hāna, hānopāya`), and all eight limbs of **Aṣṭāṅga Yoga** (`yama, niyama, āsana, prāṇāyāma, pratyāhāra, dhāraṇā, dhyāna, samādhi`).',
+      simpleIntro:
+        'You cannot jump straight into effortless stillness if your daily life is full of conflict, dishonesty, and inner tension. Chapter Two (Sādhana Pāda) gets practical—diagnosing why we suffer in the first place! Patañjali traces our pain to five hidden mental knots (kleśas): mistaking the temporary for permanent (avidyā), inflating an ego (’I-ness’), clinging to pleasure, recoiling from pain, and fearing extinction. To untangle them, he introduces Action Yoga (Kriyā Yoga) and the famous Eight Limbs—beginning with outer ethical commitments (yama), personal habits (niyama), steady posture (āsana), breath regulation (prāṇāyāma), and turning the senses inward (pratyāhāra) like a turtle tucking in its limbs.',
+      readingGuides: [
+        {
+          citation: 'Hariharānanda Āraṇya, S. (1983) — Yoga Philosophy of Patañjali (pp. 113–248)',
+          simpleTakeaway:
+            'Why do we keep hurting ourselves even when we want happiness? Patañjali identifies five root habits—starting with forgetting our true nature—and offers a step-by-step training plan: honest, non-violent living (yama and niyama), steady posture, calm breathing, and unplugging senses from constant distraction so inward focus can begin.',
+          deepInsight:
+            'Reading Sādhana Pāda with Vyāsa’s commentary, Āraṇya analyzes the causal anatomy of suffering (duḥkha-vāda and the five kleśas), karmic deposit mechanics (karmāśaya), and the progressive eightfold structure (aṣṭāṅga-yoga), treating pratyāhāra as the crucial pivot from external ethical-somatic preparation (bahiraṅga) to internal contemplative discipline.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -348,6 +372,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Vibhūti Pāda: Yogic Powers & Phenomenology',
       whatThisUnitCovers:
         'Explores the inner contemplative triad (`dhāraṇā, dhyāna, samādhi`) unified as **saṃyama**, the subtle transformations of `citta` (*pariṇāma-traya*: `nirodha, samādhi, ekāgratā` alongside `dharma–lakṣaṇa–avasthā pariṇāma`), the **siddhis** (`vibhūtis`), competing **hermeneutic approaches** (literal, symbolic, psychological), and **epistemological concerns** regarding extraordinary knowledge (`Hariharānanda Āraṇya 1983, pp. 249–345`).',
+      simpleIntro:
+        'What happens when a distracted mind finally learns to stay with one object without drifting? Chapter Three (Vibhūti Pāda) traces the three inner stages of deep meditation: holding attention (dhāraṇā), letting attention flow like pouring oil (dhyāna), and merging completely with the object (samādhi). Together, these three form saṃyama—laser-like focus. Patañjali and Vyāsa describe astonishing insights and powers (siddhis) said to arise from saṃyama—reading whether literally, symbolically, or psychologically—yet warn clearly that getting dazzled by superpowers is a trap. True wisdom (vivekaja-jñāna) simply distinguishes pure awareness from even the brightest mental mirror.',
+      readingGuides: [
+        {
+          citation: 'Hariharānanda Āraṇya, S. (1983) — Yoga Philosophy of Patañjali (pp. 249–345)',
+          simpleTakeaway:
+            'Moving from effortful concentration to seamless absorption (samādhi) reshapes how the mind processes time and change. Patañjali lists extraordinary perceptual powers (siddhis) that deep focus can unlock, yet insists they are mere side-effects—the real goal is razor-sharp discernment seeing awareness clearly apart from mental energy.',
+          deepInsight:
+            'Āraṇya unpacks the three internal transformations of citta (nirodha, samādhi, and ekāgratā pariṇāmas in YS 3.9–15) alongside Vyāsa’s realist theory of dharmi-dharma change. He situates extraordinary cognitions (prātibha and vivekaja-jñāna) epistemically while demonstrating why attachment to vibhūtis obstructs ultimate discrimination (sattva-puruṣa-anyatā-khyāti).',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -493,6 +528,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Kaivalya Pāda: Liberation & Ontology',
       whatThisUnitCovers:
         'Synthesizes Yoga’s mature metaphysics and soteriology (`Hariharānanda Āraṇya 1983, pp. 346–410`): **karma**, subliminal **vāsanās**, and **citta-pariṇāma** (`nirmāṇa-citta`, fourfold `karma`); **guṇa** theory, **dharma-megha-samādhi**, and dis-identification (`pratiprasava`); the nature of **kaivalya** (`YS 4.34`); Yoga’s dualist commitments; and inter-school polemics against **Buddhist** (`Vijñānavāda` / `anātman`) and **Advaita Vedānta** critiques of dualism.',
+      simpleIntro:
+        'In the final chapter (Kaivalya Pāda), Patañjali steps back to defend Yoga’s whole picture of mind and reality against rival philosophies—especially Buddhist thinkers who denied both enduring physical objects and an unchanging self! If thoughts flicker past like frames in a movie, asks Patañjali, who remembers them and why do two people look at the exact same tree? Tracing how hidden habit-seeds (vāsanās) drive karma, why one shared material world exists independently of our moods, and how the mind itself cannot illuminate itself without the light of Puruṣa, the book closes with ’aloneness’ (kaivalya): awareness resting cleanly in its own native freedom.',
+      readingGuides: [
+        {
+          citation: 'Hariharānanda Āraṇya, S. (1983) — Yoga Philosophy of Patañjali (pp. 346–410)',
+          simpleTakeaway:
+            'Can everything just be a private dream inside my head? Patañjali answers no: a real world sits outside us, even though our likes and dislikes color how we react to it. As habit-imprints dissolve, even the desire for spiritual fame falls away (’Dharma-cloud’ samādhi), leaving pure awareness permanently free and untouched.',
+          deepInsight:
+            'Āraṇya’s commentary on Kaivalya Pāda illuminates Yoga’s polemic against Yogācāra idealism (YS 4.14–17)—defending mind-independent object realism and non-self-luminosity of citta (YS 4.19)—and traces the final withdrawal of the guṇas (guṇa-pratiprasava) from dharma-megha-samādhi into kaivalya, while inviting comparison with Buddhist and Advaita critiques.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

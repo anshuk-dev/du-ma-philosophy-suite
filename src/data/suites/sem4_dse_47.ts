@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Śaṃkara’s Advaita Vedānta',
   guideWords: 'ADHYĀSA — SĀKṢĪ — CATUḤSŪTRĪ',
   orientation: {
+    simpleOverview:
+      'Have you ever woken from a vivid dream—where you were chased across an entire city—and realized in a flash that both the city and the runner existed only in your sleeping mind? Śaṃkara, the great eighth-century master of Advaita Vedānta (’non-duality’), offers an equally startling claim about waking life: beneath the crowded world of separate objects, worried egos, and changing bodies, there is truly only one boundless, unchanging reality—pure awareness itself, called Brahman. Through crisp philosophical manuals and Śaṃkara’s monumental commentary on the first four verses of the Brahmasūtra, this course guides you step by step from everyday illusion and mistaken identity to the rigorous logic of non-dual liberation.',
     whatIsIt:
       '**Śaṃkara’s Advaita Vedānta (`DU DSE 47 / CBCS PHIL 411`, 4 Credits)** investigates **absolute non-dualism (`Advaita`) as articulated in Śaṃkara’s *Brahmasūtra-bhāṣya* (*Śārīraka-bhāṣya*) and foundational *prakaraṇa* texts**. Its core claim is radical yet precise: ultimate reality is singular, partless, non-dual Consciousness (`Brahman`), identical with the innermost Self (`Ātman`); the familiar world of finite agents (`jīva`), cosmic lordship (`Īśvara`), and spatio-temporal plurality (`jagat`) arises neither from an independent second substance nor from real transformation (`pariṇāma`), but through beginningless mutual superimposition (`adhyāsa`) powered by indeterminable *māyā*/*avidyā* (`vivarta`). Liberation (`mokṣa`) is therefore not an action-produced future reward (`karma-phala`) but the immediate cognitive removal of ignorance through liberating knowledge (`jñāna`).',
     whyItMatters:
@@ -58,6 +60,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Introduction to Advaita Vedānta',
       whatThisUnitCovers:
         'Establishes the foundational ontology, epistemology, and soteriology of Advaita Vedānta—`Brahman`, `Ātman`, `jīva`, `adhyāsa`, `māyā`, `Īśvara`, `jagat`, `jñāna`, and `mokṣa`—grounded in **A. Ramamurti (1996)** (*Advaita: A Conceptual Analysis*) and **S. Radhakrishnan (1930)** (*Indian Philosophy*, Vol. II, Ch. VIII).',
+      simpleIntro:
+        'Why do we feel separate, anxious, and incomplete if ultimate reality is truly one whole? Advaita Vedānta uses a simple everyday mistake to explain: mistaking a coiled rope in dim evening light for a venomous snake. Your heart races at a snake that was never there—the rope never stopped being a rope. Similarly, we superimpose limits (upādhis) like body and mind onto our true aware nature (Ātman), turning boundless Brahman into a stressed individual (jīva). In this opening unit, you map Advaita’s core toolkit: non-duality (advaita), superimposition (adhyāsa), cosmic appearance (māyā), three tiers of reality, and liberation right here in this life (jīvanmukti).',
+      readingGuides: [
+        {
+          citation: 'Ramamurti, A. (1996) — Advaita: A Conceptual Analysis',
+          simpleTakeaway:
+            'What does ’non-dual’ actually mean? Ramamurti breaks down Advaita’s key building blocks in plain conceptual order: Brahman (ultimate reality), Ātman (the true inner awareness), jīva (the everyday person who identifies with a body), and adhyāsa (our habit of projecting body-limits onto pure awareness, like seeing a ghost in a tree stump).',
+          deepInsight:
+            'Ramamurti systematically clarifies Advaita’s ontological grammar—distinguishing paramārtha (absolute reality), vyāvahāra (empirical transaction), and prātibhāsika (illusory appearance). He unpacks how conditioning adjuncts (upādhis) generate apparent plurality via vivarta (apparent transformation without real change in Brahman) rather than Sāṃkhya-style pariṇāma (real causal modification).',
+        },
+        {
+          citation: 'Radhakrishnan, S. (1930) — Indian Philosophy, Vol. II (Chapter VIII)',
+          simpleTakeaway:
+            'If the world is appearance (māyā), does Śaṃkara mean life is pure nonsense? Radhakrishnan explains that Advaita gives our everyday world real practical weight—until awakening reveals something deeper, just as dream money buys dream bread while you sleep. He also shows why mokṣa (liberation) is realizing what you already are, not earning a distant heaven.',
+          deepInsight:
+            'Radhakrishnan situates Śaṃkara’s Advaita within the broader Upaniṣadic and polemical landscape, defending māyā as anirvacanīya (neither absolutely real nor utterly non-existent) rather than crude subjective illusionism. He analyzes the roles of Īśvara (cosmic ruler), empirical science, and direct non-dual knowledge (jñāna) in attaining jīvanmukti.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -199,6 +219,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Theory of Reality and Liberation',
       whatThisUnitCovers:
         'Investigates the inner discrimination between the unobjectifiable Seer (`dṛk` / `sākṣī`) and the changing Seen (`dṛśya`) in **Swami Nikhilananda’s (1931)** translation of *Dṛg-Dṛśya Viveka* (`first 15 verses`) alongside apophatic self-affirmation in **Swami Tejomayananda’s** *Nirvāṇa Śaṭakam* (`all 6 verses`).',
+      simpleIntro:
+        'Stop and try a quick experiment right now: notice your phone or book—you see it. Notice your eyes—you feel them straining. Notice your thoughts—you watch them pass. Now ask: who is watching those thoughts? Every time you try to point at the watcher, whatever you point to turns into one more seen object, while the true ’Seer’ stays quietly behind the camera! This unit reads two beloved Advaita contemplation texts: Dṛg-Dṛśya Viveka (’Distinguishing the Seer from the Seen’), which traces awareness all the way back to the unobjectifiable witness, and Śaṃkara’s rhythmic six-verse hymn Nirvāṇa Śaṭakam, stripping away false labels until only pure, joyful awareness remains.',
+      readingGuides: [
+        {
+          citation: 'Nikhilananda, S. (1931) — Dṛg-Dṛśya Viveka (vv. 1–15)',
+          simpleTakeaway:
+            'Your eyes see shapes, your mind watches your eyes, and silent awareness watches your mind—meaning pure awareness can never become an object you observe. These fifteen crisp verses also explain how māyā works with two tricks: first hiding our true wholeness, then projecting a world of separate worries onto it.',
+          deepInsight:
+            'Through the Seer–Seen dialectic (dṛg-dṛśya-viveka), the text establishes the Witness-consciousness (sākṣī) as self-luminous and non-objectifiable, avoiding an infinite regress of observers. Verses 6–15 refine Advaita psychology via cidābhāsa (reflected consciousness) and māyā’s dual powers of concealment (āvaraṇa) and projection (vikṣepa).',
+        },
+        {
+          citation: 'Tejomayananda, S. (n.d.) — Nirvāṇa Śaṭakam',
+          simpleTakeaway:
+            '’I am not the mind, nor intellect, nor ego, nor breath, nor senses—I am pure awareness and bliss!’ In six unforgettable verses, this chant invites you to peel off every cramped identity—caste, body, fear, merit, and death—like taking off heavy costumes until only open, peaceful presence shines.',
+          deepInsight:
+            'Serving as contemplative soteriology rather than dry scholasticism, Nirvāṇa Śaṭakam enacts apophatic negation (neti, neti—’not this, not this’) over the five sheaths and karmic markers, culminating in positive non-dual self-recognition (cidānandarūpaḥ śivo’ham). It illustrates how Advaitic nididhyāsana (deep contemplation) converts conceptual non-duality into lived realization.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -340,6 +378,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Brahmasūtra Śrī Śaṃkara-bhāṣya (catuḥsūtrī)- Pratham & Dwitiya.',
       whatThisUnitCovers:
         'Examines Śaṃkara’s celebrated *Adhyāsa-bhāṣya* preface alongside his commentaries on the first two aphorisms of the *Brahmasūtra*—`1.1.1` (*Athāto brahmajijñāsā*) and `1.1.2` (*Janmādyasya yataḥ*)—based on **V. H. Date (1954, pp. 6–13)** and **H. D. Sharma (1940, pp. 36–85)**.',
+      simpleIntro:
+        'Now you step directly into Śaṃkara’s intellectual masterpiece: his commentary on the opening of the Brahmasūtra, specifically the famous ’first four aphorisms’ (catuḥsūtrī). Before explaining even one verse, Śaṃkara drops a bombshell preface on superimposition (adhyāsa): every time you say ’I am tired’ or ’I am six feet tall,’ you have already tangled pure consciousness (’I’) with body-matter (’that’), like mixing light and darkness—yet paradoxically, all everyday reasoning rests on that mistake! Then you tackle Sūtra 1.1.1 (’Now, therefore, the inquiry into Brahman’) and Sūtra 1.1.2, asking how we define the source of the entire cosmos.',
+      readingGuides: [
+        {
+          citation: 'Date, V. H. (1954) — Vedānta Explained (pp. 6–13)',
+          simpleTakeaway:
+            'Date offers a clear walkthrough of Śaṃkara’s famous opening puzzle: consciousness (’I’) and physical things (’not-I’) are opposites like light and shadow, yet we constantly mix them up whenever we say ’I am hurt’ or ’my body.’ He also clarifies what readiness a student needs before inquiring into Brahman.',
+          deepInsight:
+            'Date unpacks the Adhyāsa-bhāṣya’s epistemological paradox—that all empirical means of valid knowledge (pramāṇas) presuppose erroneous mutual identification of subject (asmat) and object (yuṣmad)—alongside Sūtra 1.1.1’s prerequisite fourfold discipline (sādhana-catuṣṭaya) and Sūtra 1.1.2’s provisional definition of Brahman (taṭastha-lakṣaṇa).',
+        },
+        {
+          citation: 'Sharma, H. D. (1940) — Brahmasūtra Catuḥsūtrī (pp. 36–85)',
+          simpleTakeaway:
+            'Reading Śaṃkara’s actual Sanskrit wording alongside close commentary reveals how sharply he argues against rival Indian schools. Here he shows why Sūtra 1.1.2 (’from which comes the birth, upkeep, and dissolution of this universe’) points to an intelligent cosmic ground—not blind unconscious nature (Sāṃkhya’s prakṛti) or bare guesswork.',
+          deepInsight:
+            'Sharma’s annotated edition illuminates the technical debates in Sūtras 1.1.1–2: analyzing ’atha’ (immediacy after sādhana-catuṣṭaya, rejecting prior Vedic ritual eligibility) and ’ataḥ,’ and dismantling Sāṃkhya’s insentient pradhāna and Nyāya’s purely inferential God by showing how scriptural clues anchor causal cosmology.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -481,6 +537,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Brahmasūtra Śrī Śaṃkara-bhāṣya (catuḥsūtrī)- Triteeya & Chaturth.',
       whatThisUnitCovers:
         'Completes the *Catuḥsūtrī* with Sūtras `1.1.3` (*Śāstra-yonitvāt*) and `1.1.4` (*Tat tu samanvayāt*), examining scriptural epistemology, the hermeneutic refutation of *Pūrva-Mīmāṃsā* action-primacy, the fourfold impossibility of *mokṣa* as a *kriyā-phala*, and classical/modern receptions (`Vācaspati Miśra’s Bhāmatī`, `Ganeśwar Miśra 1990`) via **Date (1954, pp. 13–32)**, **Sharma (1940, pp. 85–145)**, and **Gambhirananda (1993)**.',
+      simpleIntro:
+        'Suppose someone tells you that sacred texts matter only because they command rituals—like ’do this sacrifice to reach heaven’—and that words describing what already exists are useless poetry unless linked to an action. That was the powerhouse Mīmāṃsā school’s challenge to Vedānta! In Sūtras 1.1.3 and 1.1.4, Śaṃkara fights back brilliantly. First, he shows why sacred wisdom (śāstra) uniquely reveals Brahman (1.1.3). Second, he proves that the Upaniṣads harmonize around one truth—not ritual action, but awakening to what you already are (1.1.4). Think of finding a lost necklace right around your own neck: you do not manufacture it by acting; you simply see it!',
+      readingGuides: [
+        {
+          citation: 'Date, V. H. (1954) — Vedānta Explained (pp. 13–32)',
+          simpleTakeaway:
+            'Date clarifies Śaṃkara’s decisive reply to ritualists: you cannot build liberation by performing good deeds, because anything manufactured by action eventually wears out and ends. Liberation (mokṣa) is eternal because it is recognizing your true nature right now—and scriptural harmony (samanvaya) points straight to that awakening.',
+          deepInsight:
+            'Date traces Sūtra 1.1.3’s dual grammatical analysis of ’śāstra-yonitvāt’ (Brahman as source of scripture, and scripture as the sole pramāṇa for Brahman) and Sūtra 1.1.4’s ’tat tu samanvayāt,’ demonstrating how Śaṃkara refutes Mīmāṃsā’s action-centered hermeneutics (kriyārthatva) by grounding mokṣa as eternally accomplished (nitya-siddha).',
+        },
+        {
+          citation: 'Sharma, H. D. (1940) — Brahmasūtra Catuḥsūtrī (pp. 85–145)',
+          simpleTakeaway:
+            'In these dense pages, you watch Śaṃkara debate Mīmāṃsā scholars blow by blow over whether ’That Thou Art’ (Tat Tvam Asi) is mere praise or real knowledge. Sharma’s notes lay out every objection and reply so you see how Indian philosophers argue from grammar, logic, and experience.',
+          deepInsight:
+            'Sharma details the classical polemic in Sūtras 1.1.3–4—examining why perception and inference cannot reach Brahman without śruti, how Upaniṣadic mahāvākyas convey already-existent reality (bhūta-vastu) without subordinating to injunctions (vidhi), and how later interpreters like Vācaspati Miśra and modern analysts read this epistemological turn.',
+        },
+        {
+          citation: 'Gambhirananda, S. (1993) — Brahma Sūtra Bhāṣya of Śaṃkarācārya',
+          simpleTakeaway:
+            'Swami Gambhirananda’s faithful, clear English translation lets you read Śaṃkara’s complete voice directly from start to finish of the Catuḥsūtrī. Instead of relying only on summaries, you experience how Śaṃkara weaves quotes, everyday analogies, and sharp logical rebuttals into one seamless vision.',
+          deepInsight:
+            'Gambhirananda preserves Śaṃkara’s exact scholastic architecture—marking pūrvapakṣa (opponent’s position) and siddhānta (established conclusion)—enabling advanced readers to track how Vedic exegesis, epistemological pramāṇa theory, and non-dual soteriology interlock across the foundational four sūtras and later commentarial debates.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+When forests burn or rivers dry up, we usually treat the crisis as a scientific or political problem. Yet our deepest habits toward the Earth also come from what we take to be sacred, valuable, and alive. This course asks a simple human question: do ancient religious traditions help us care for nature, or do some of their ideas get in the way? Moving across Buddhism, Christianity, and Hinduism, you will explore how each faith pictures the bond between people, ultimate reality, and the natural world. First, you test whether Buddhist non-violence and interconnectedness truly support ecology. Next, you examine whether Christian teachings preach domination or loving stewardship. Finally, you discover how Hindu ideas of cosmic duty, sacred rivers, and daily self-restraint speak directly to modern consumerism and sustainability.
+
 **Religion and Ecology (`DU DSE 62 / CBCS PHIL 433`, 4 Credits)** investigates how three major world religious traditions—**Buddhism**, **Christianity**, and **Hinduism**—conceptualize the relationship between human beings, the divine or ultimate reality, and the natural world. Rather than treating religious texts as automatically “green” or automatically anti-ecological, the course follows leading philosophers and historians of religion (**Ian Harris**, **Simon P. James**, **John F. Haught**, **Susan Power Bratton**, **O. P. Dwivedi**, **Vasudha Narayanan**, and **Santosh Kumar**) as they **defend, critique, and reconstruct** doctrinal foundations, virtues, rituals, and practical sustainability ethics.
 
 ### Why It Matters
@@ -28,7 +32,19 @@ Modern ecological crises—climate change, biodiversity collapse, deforestation,
 
 ### Unit 1: Buddhism and Ecology
 
+#### Start Here — In Simple English (Basics)
+At first glance, Buddhism seems like the greenest religion on Earth: it teaches kindness to every breathing creature and says that nothing exists all by itself. Yet pause and look closer. Classic Buddhist texts often treat nature as wild, unstable, and full of suffering—something to escape rather than preserve. This unit asks a sharp question: can a tradition aimed at personal awakening truly ground modern environmental ethics? You will see how scholars debate Buddhist non-violence (ahimsa) and dependent origination (paticcasamuppada, the idea that all things arise together through causes), and whether Buddhism cares more about individual virtue than saving whole ecosystems.
+
 Examines foundational Buddhist concepts—*ahiṃsā* (non-harming), *paṭiccasamuppāda* (dependent origination), *anattā* (non-self), *mettā*, and *karuṇā*—alongside critical philosophical challenges to modern “eco-Buddhism” and metaphysical holism through **Ian Harris (`2000`)** and **Simon P. James (`2007`)**.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Harris, I. (2000). Buddhism and Ecology.**
+  - *In Simple English:* People often assume Buddhism is automatically eco-friendly because monks avoid stepping on insects. Ian Harris shows the picture is trickier: early texts often treat wild nature as chaotic and focus on escaping rebirth rather than saving habitats. Caring for trees or rivers usually mattered only as an expression of inner gentleness, not modern conservation.
+  - *Deeper Philosophical Point:* Harris exposes a category gap between descriptive causality and ecological normativity: paticcasamuppada (dependent origination) originally explains how craving and suffering arise, not that ecosystems possess intrinsic moral rights. Treating traditional Buddhist compassion toward sentient beings as equivalent to modern deep ecology risks anachronistic projection unless re-grounded philosophically.
+- **James, S. P. (2007). Against Holism: Rethinking Buddhist Environmental Ethics.**
+  - *In Simple English:* Many writers say Buddhism saves the planet because everything is one giant connected web, so hurting a forest hurts yourself. Simon James replies that this cosmic oneness can actually weaken real responsibility: if everything blurs together, we lose sight of distinct injured animals and trees. A better Buddhist ethic rests on humble virtue and mindful care.
+  - *Deeper Philosophical Point:* James critiques holistic interpretations of sunyata (emptiness) and interconnectedness for collapsing moral distinctions and inviting quietism—if every change is equally part of the interdependent whole, environmental harm loses clear normative urgency. Instead, he reconstructs Buddhist environmentalism through virtue ethics, where cultivation of non-greed and compassion generates concrete ecological restraint.
 
 #### Ahiṃsā, Sentient Ethics, and the Buddhist Ambiguity Toward Nature (Harris 2000) `[Basic]`
 *Primary Source:* Ian Harris (2000), “Buddhism and Ecology,” in D. Keown (ed.), Contemporary Buddhist Ethics (pp. 113–135); cf. Walshe (1987), Dīgha Nikāya
@@ -101,7 +117,19 @@ Examines foundational Buddhist concepts—*ahiṃsā* (non-harming), *paṭiccas
 
 ### Unit 2: Christian Beliefs and Environment
 
+#### Start Here — In Simple English (Basics)
+Imagine hearing a famous line from Genesis telling humans to "subdue" the earth and "have dominion" over every creature. Critics once blamed that single verse for modern ecological ruin, arguing that Christianity treats nature as mere raw material for human use. This unit steps back to test whether that accusation is fair. You will compare three Christian attitudes—indifference toward a passing earth, faithful stewardship of God’s garden, and deep cosmic solidarity—and rediscover forgotten Old Testament poetry where mountains, wild goats, and oceans praise God independently of human utility.
+
 Examines the Western ecological critique of Christianity (`Lynn White Jr.`) alongside constructive Christian responses centered on **Stewardship**, **Sacramentalism**, **Eschatology (`John F. Haught 2004`)**, and **Old Testament eco-theology & virtues (`Susan Power Bratton 1986`)**.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Haught, J. F. (2004). Christianity and Ecology.**
+  - *In Simple English:* If heaven is our real home, why bother cleaning up a temporary planet? John Haught sorts Christian responses into three paths: an apologetic view defending stewardship, a sacramental view seeing God’s beauty shining inside nature, and an eschatological view trusting that God’s future promise includes renewing the whole earth, not abandoning it.
+  - *Deeper Philosophical Point:* Haught counters Lynn White Jr.’s dominion critique by moving beyond anthropocentric stewardship alone. By synthesizing sacramental theology (creation as divine self-expression) with an evolutionary eschatology of cosmic promise, he avoids both dualistic otherworldliness and pantheistic collapse, grounding ecological care in hope for creation’s ongoing transformation.
+- **Bratton, S. P. (1986). Christian Eco-Theology and the Old Testament.**
+  - *In Simple English:* People fixate on Genesis 1:28, as if the whole Bible just hands humans a blank check to exploit the earth. Susan Power Bratton reads the wider Old Testament—Psalms, Job, and Sabbath laws—and finds God caring directly for wild animals, storms, and land rest, reminding humans they are guests, not absolute owners.
+  - *Deeper Philosophical Point:* Bratton demonstrates that Genesis’s "dominion" (radah) sits inside a covenantal framework where nature retains independent theocentric value. Passages like Job 38–41 decenter human mastery by depicting God’s direct delight in untamed creatures useless to agriculture, establishing non-utilitarian norms of land sabbath and ecological restraint.
 
 #### The Stewardship Debate & John F. Haught’s (2004) Three Eco-Theological Approaches `[Basic]`
 *Primary Source:* John F. Haught (2004), “Christianity and Ecology,” in R. S. Gottlieb (ed.), This Sacred Earth (pp. 208–221); cf. Lynn White Jr. (2005)
@@ -176,7 +204,19 @@ Examines the Western ecological critique of Christianity (`Lynn White Jr.`) alon
 
 ### Unit 3: Hinduism and Ecology
 
+#### Start Here — In Simple English (Basics)
+Walk beside a sacred river in India and you immediately feel a paradox: millions of devotees revere the water as a living goddess, yet industrial waste and plastic still choke its banks. How can deep reverence sit beside everyday pollution? This unit looks at Hinduism’s rich ecological heritage—seeing the Earth as sacred mother, trees as blessings, and all beings as bound by dharma (moral and cosmic order). You will learn both why traditional Hindu texts celebrate ecological balance and why religious devotion alone fails unless paired with civic action against modern consumerism.
+
 Investigates Hindu ecological principles of cosmic interconnectedness, *dharma*, *yajña*, *pañcamahābhūta*, and welfare of all beings (*vasudhaiva kuṭumbakam*, *lokasaṅgraha*) via **O. P. Dwivedi (`2001`)**, alongside **Vasudha Narayanan’s (`1997`)** analysis of tree-merit (*“One Tree Is Equal to Ten Sons”*), population, consumption, and the theory–practice gap.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Dwivedi, O. P. (2001). Dharmic Ecology.**
+  - *In Simple English:* Think of dharma as the quiet rulebook that keeps family, society, and nature from falling apart. O. P. Dwivedi explains that in Hindu thought, forests, rivers, and animals are not dead scenery—they share the same divine spark. True duty means living simply so that all living beings can flourish together.
+  - *Deeper Philosophical Point:* Dwivedi frames dharmic ecology around vasudhaiva kutumbakam (the world as one family) and sarva-bhuta-hita (welfare of all beings), linking Vedic cosmic order (rta) to ecological limits. Crucially, he highlights how colonial and industrial models displaced sacred restraint, requiring a retrieval of dharmic trusteeship over private extraction.
+- **Narayanan, V. (1997). One Tree Is Equal to Ten Sons: Hindu Responses to Ecology, Population, and Consumption.**
+  - *In Simple English:* Why would an ancient text say planting one tree equals raising ten sons? Vasudha Narayanan uses this striking proverb to show how Hindu traditions praised restraint and tree-planting—yet she also warns against romanticizing the past. Ritual purity (keeping a shrine clean) does not automatically solve civic pollution unless communities turn devotion into public care.
+  - *Deeper Philosophical Point:* Narayanan sharply diagnoses the purity–cleanliness paradox: ritual suddhi (sacred purity) and civic safai (physical cleanliness) operate under different logics, explaining why revered rivers suffer severe degradation. Her work bridges textual dharma, temple-sponsored reforestation, and feminist critiques of son-preference, showing how lived ritual practices must adapt to address population and consumerism.
 
 #### O. P. Dwivedi (2001): Dharmic Ecology, Cosmic Interconnectedness & Welfare of All `[Basic]`
 *Primary Source:* O. P. Dwivedi (2001), “Dharmic Ecology,” in C. K. Chapple & M. E. Tucker (eds.), Hinduism and Ecology (pp. 3–32); cf. Rao (2001) & Bhūmi Sūkta (Atharva Veda XII.1)
@@ -250,7 +290,16 @@ Investigates Hindu ecological principles of cosmic interconnectedness, *dharma*,
 
 ### Unit 4: Hindu ecology and practical implications
 
+#### Start Here — In Simple English (Basics)
+Reading ancient hymns about Mother Earth feels inspiring, yet an obvious question remains: how do those beliefs change the way we farm, shop, vote, and organize a neighborhood today? This final unit brings Hindu ecology down to earth through a clear three-part lens: soil, soul, and society. You will explore how Vedic praise of the five natural elements connects to inner self-discipline and Gandhi’s ideal of sarvodaya (the uplift of all), testing what sustainable living looks like when personal character and fair social institutions work hand in hand.
+
 Examines the integrated understanding and real-world practical dimensions of Hindu ecology through **Santosh Kumar (`2012`)** (*“Three dimensions of Hindu ecology: soil, soul and society”*), connecting Vedic *Bhūmi Sūkta* (*Atharva Veda* XII.1) and *pañcamahābhūta* cosmology to inner spiritual transformation and sustainable social action.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Kumar, S. (2012). Three Dimensions of Hindu Ecology: Soil, Soul and Society.**
+  - *In Simple English:* Santosh Kumar offers a memorable three-word map for green living: soil, soul, and society. Soil means respecting earth, water, and air as sacred life-support; soul means taming our own endless greed; society means sharing fairly so no one starves while others waste. Ecology fails if we fix only one of the three.
+  - *Deeper Philosophical Point:* Kumar synthesizes the Atharvaveda’s Bhumi Sukta and the pancamahabhuta (five great elements) framework with Advaitic self-discipline and Gandhian sarvodaya. His triadic model prevents ecological ethics from collapsing into either technocratic resource management (soil without soul) or private asceticism indifferent to structural poverty and environmental justice (soul without society).
 
 #### Santosh Kumar (2012): Understanding Hindu Ecology Through Soil, Soul, and Society `[Basic]`
 *Primary Source:* Santosh Kumar (2012), “Three dimensions of Hindu ecology: soil, soul and society,” Religions 2012(1), 16; cf. Bhūmi Sūkta (Atharva Veda XII.1)

@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+Have you ever noticed how a textbook or syllabus can make certain ideas look like the only natural, timeless truth, while quietly leaving out other voices? This course asks how the standard story of Western philosophy was put together—and how twentieth-century thinkers took it apart to see what was hidden underneath. Beginning with language as a network of differences rather than fixed labels, you explore how texts hide contradictions, how power shapes what counts as common sense or exotic ’otherness,’ and how thinkers like Levinas, Rorty, and the Frankfurt School look for freer, fairer ways to think. By the end, you see philosophy not as a museum of eternal truths, but as a living, contested craft.
+
 Critical Readings of Western Philosophy—DU M.A. Core DSC 9—interrogates how the supposedly neutral, universal "Western philosophical canon" was historically assembled, and mobilizes **structuralism, deconstruction, post-Marxist praxis, postcolonial critique, neopragmatism, Levinasian ethics, Frankfurt School Critical Theory, and postmodern genealogy** to expose its concealed hierarchies of language, Eurocentrism, egoism, and disciplinary power.
 
 ### Why It Matters
@@ -28,7 +32,19 @@ Studying philosophy without examining *who* writes the syllabus, *which* linguis
 
 ### Unit 1: Canons and Construction of Modern Western Philosophy
 
+#### Start Here — In Simple English (Basics)
+Why do we treat a shelf of mostly European male thinkers as ’universal’ philosophy? Think of a playlist called ’The Greatest Songs Ever’—someone chose those tracks, and someone left others out. This unit examines how the Western philosophical canon was built and how language shapes our sense of fixed truth. Starting with Ferdinand de Saussure, who showed that words get their meaning by differing from other words rather than pointing to ready-made essences, you move to Jacques Derrida’s deconstruction—his way of showing how every system that claims one solid center actually relies on shaky assumptions it tries to hide.
+
 This unit interrogates how the **modern Western philosophical canon** was historically constructed and challenged—combining historiographical canon-critique (Rorty 1984, Skinner 1969, Witt & Shapiro 2017) with the structuralist and post-structuralist linguistic revolution in **Ferdinand de Saussure**’s *Course in General Linguistics* ("Introduction Ch. 3" & "Part One Ch. 1") and **Jacques Derrida**’s *"Structure, Sign, and Play in the Discourse of the Human Sciences"* (1978).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **de Saussure, F. (1959) — Course in General Linguistics**
+  - *In Simple English:* Words do not work like name-tags stuck onto pre-existing things. Instead, language is a shared rulebook (langue) where signs mean what they do because of how they differ from other signs—just as ’cat’ means something only because it is not ’bat’ or ’hat,’ and the link between sound and idea is conventional rather than natural.
+  - *Deeper Philosophical Point:* By separating the abstract linguistic system (langue) from everyday speech (parole) and treating the sign as a differential, arbitrary pairing of signifier and signified, Saussure shifts philosophy away from substance metaphysics toward relational structure—laying the indispensable groundwork for structuralism and post-structuralist critique.
+- **Derrida, J. (1978) — Structure, Sign, and Play in the Discourse of the Human Sciences**
+  - *In Simple English:* Think of a wheel: we assume the hub stays still while the spokes turn around it. Derrida shows that Western thought has always hunted for such a fixed ’center’—God, Reason, or Being—to anchor meaning. Yet because the center both governs the system and stands outside it, meaning never stops shifting into endless play.
+  - *Deeper Philosophical Point:* Derrida diagnoses ’logocentrism’ and the metaphysics of presence as an anxious attempt to halt freeplay through a transcendental signified. Contrasting nostalgic mourning for lost origins with Nietzschean joyful affirmation of play, he inaugurates deconstruction by turning structuralism’s own differential logic against stable centers.
 
 #### Construction of the Western Canon and Its Feminist/Contextual Critiques `[Basic]`
 *Primary Source:* DU DSC 9 Unit 1 Topics & Suggested Readings (Rorty 1984; Skinner 1969; Witt & Shapiro 2017)
@@ -119,7 +135,25 @@ This unit interrogates how the **modern Western philosophical canon** was histor
 
 ### Unit 2: Philosophy of the Praxis/Post-Marxist Philosophy and Post-Colonial Approach
 
+#### Start Here — In Simple English (Basics)
+Ideas never float in a vacuum—they grow inside struggles over money, empires, classrooms, and languages. Think about how colonial schools once taught children that their own mother tongue was backward while European literature was ’civilized.’ This unit connects post-Marxist politics with postcolonial critique. You study Antonio Gramsci on how ruling groups win consent through everyday culture, Alain Badiou on freeing philosophy from political or scientific captivity, Edward Said on how Europe invented a distorted ’Orient’ to justify rule, and Ngũgĩ wa Thiong’o on reclaiming native languages to decolonize thought.
+
 This unit shifts critical focus from linguistic signs to **class hegemony, autonomous philosophical truth, imperial representation, and colonial language domination** via **Antonio Gramsci** (*"Intellectuals and Hegemony"* & *Philosophy of Praxis*), **Alain Badiou** (*"The (Re)turn of Philosophy Itself"* in *Manifesto for Philosophy*, 1992), **Edward W. Said** (*Introduction* to *Orientalism*, 1978), and **Ngũgĩ wa Thiong’o** (*Decolonising the Mind*, 1986).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Gramsci, A. (1999) — Intellectuals and Hegemony**
+  - *In Simple English:* Power does not survive by police and armies alone; it lasts when ordinary people accept a system as plain common sense. Gramsci explains how teachers, writers, and community organizers—’organic intellectuals’—either reinforce the ruling class’s story or help everyday workers build a fairer worldview from the ground up.
+  - *Deeper Philosophical Point:* Gramsci’s concept of cultural hegemony moves beyond crude economic determinism by analyzing civil society as the decisive terrain of ideological consent. Distinguishing traditional from organic intellectuals, his philosophy of praxis treats consciousness and structural transformation as mutually constitutive historical processes.
+- **Badiou, A. (1992) — The (Re)turn of Philosophy Itself**
+  - *In Simple English:* When philosophy lets one field—say, politics, science, or poetry—do all its thinking for it, it loses its own job. Badiou argues that philosophy does not invent truths on its own; instead, it gathers and thinks together the breakthroughs happening in science, art, politics, and love.
+  - *Deeper Philosophical Point:* Badiou diagnoses modern philosophy’s crisis as ’suture’—subordinating philosophy exclusively to one of its four truth conditions (positivism to science, Marxism to politics, Heideggerianism to poetry). Unsuturing restores philosophy’s distinct task: constructing a conceptual space where disparate generic truths become compossible.
+- **Said, E. W. (1978) — Introduction to Orientalism**
+  - *In Simple English:* Imagine someone writing a travel guide about your neighborhood without ever listening to you, then using that book to run your town. Said shows that ’Orientalism’ was never neutral scholarship about the East; it was a Western way of talking that painted Asia and the Middle East as exotic, passive, and needing European rule.
+  - *Deeper Philosophical Point:* Drawing on Foucault’s power–knowledge nexus and Gramscian hegemony, Said demonstrates that Orientalism is a productive discourse rather than mere misinformation: scholarly, literary, and administrative texts actively constituted the ’Orient’ as Europe’s contrasting image, enabling imperial governance under the guise of objective expertise.
+- **Ngũgĩ wa Thiong’o (1986) — Decolonising the Mind**
+  - *In Simple English:* Language carries memory, dignity, and ways of seeing the world. When colonial schools punished children for speaking Gĩkũyũ and forced them to use English, they taught young minds to look down on their own heritage. Ngũgĩ argues that real freedom requires writing and thinking in African languages again.
+  - *Deeper Philosophical Point:* Ngũgĩ conceptualizes linguistic imperialism as the cultural bomb that alienates colonized subjects from their material history and self-worth. By abandoning English for Gĩkũyũ in creative and theoretical prose, he demonstrates how language choice constitutes an epistemic and political act of anti-colonial resistance.
 
 #### Gramsci: Cultural Hegemony, Organic Intellectuals & Philosophy of Praxis `[Basic]`
 *Primary Source:* Antonio Gramsci, "Intellectuals and Hegemony" (1999) & Selections from the Prison Notebooks
@@ -214,7 +248,22 @@ This unit shifts critical focus from linguistic signs to **class hegemony, auton
 
 ### Unit 3: Alternatives to Conventional Western Philosophical Approaches
 
+#### Start Here — In Simple English (Basics)
+If Western philosophy’s traditional quest for one absolute mirror of reality leaves out difference, justice, and real human suffering, what should replace it? Imagine trading a courtroom interrogation for an honest conversation—or realizing that meeting another person’s eyes makes a moral demand before you even start theorizing. In this unit, Richard Rorty urges philosophy to drop the ’mirror of nature’ fantasy and become a catalyst for open dialogue, Emmanuel Levinas places responsibility to the vulnerable Other ahead of abstract metaphysics, and Max Horkheimer contrasts theories that merely describe society with Critical Theory that aims to free people from oppression.
+
 This unit examines three radical alternatives to Western epistemology’s obsession with neutral representation and totalizing ontology: **(1) Richard Rorty**’s *"Philosophy Without Mirrors"* (*Philosophy and the Mirror of Nature*, Ch. VIII, 2008—edification, hermeneutics, and **philosophy as conversation**); **(2) Emmanuel Levinas**’s excerpts from *Totality and Infinity* (pp. 33–52—Same vs. Other, Infinity, the Face, and **Ethics as First Philosophy**); and **(3) Max Horkheimer**’s *"Traditional and Critical Theory"* (1982, pp. 188–243).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Rorty, R., Williams, M., & Bromwich, D. (2008) — Philosophy Without Mirrors**
+  - *In Simple English:* For centuries, philosophers pictured the mind as a mirror trying to copy the world accurately. Rorty says we should drop that metaphor. Philosophy works better as ’edification’—an ongoing conversation that helps us find fresher, kinder, more useful ways of talking and living together, without claiming one final absolute vocabulary.
+  - *Deeper Philosophical Point:* Rorty opposes ’systematic’ epistemology—rooted in representationalism and privileged foundations—with ’edifying’ hermeneutics inspired by Gadamer, Dewey, and late Wittgenstein. Rejecting commensurable truth-criteria across discourses, he recasts objectivity as intersubjective solidarity and warns against freezing inquiry into a single final vocabulary.
+- **Levinas, E. (1979) — Excerpts from Totality and Infinity**
+  - *In Simple English:* Western philosophy usually tries to fit everything—including other people—into neat mental categories I control, turning the unfamiliar into more of ’the Same.’ Levinas flips this around: when you truly encounter another person’s face (le Visage), their vulnerability commands ’do not kill me’ before any theory begins.
+  - *Deeper Philosophical Point:* Levinas critiques Western ontology as a totalizing philosophy of power that reduces alterity (the Other) to the Same (le Même). Through ’metaphysical desire’ and the ethical epiphany of the Face, which resists conceptual assimilation, he dethrones ontology and establishes ethics as first philosophy.
+- **Horkheimer, M. (1982) — Traditional and Critical Theory**
+  - *In Simple English:* A ’traditional’ scientist studies society like an outsider watching weather patterns, taking the existing world as fixed. Horkheimer argues that ’Critical Theory’ knows the thinker sits inside history too—so its real goal is not just describing society as it is, but exposing hidden unfairness to help transform it.
+  - *Deeper Philosophical Point:* Horkheimer distinguishes bourgeois ’traditional theory,’ modeled on Cartesian deduction and value-neutral natural science that unwittingly reproduces capitalist social relations, from Critical Theory—an immanent, historically self-reflexive critique that unites rigorous social analysis with emancipatory praxis against domination.
 
 #### Rorty: "Philosophy Without Mirrors," Hermeneutics, and Edification `[Basic]`
 *Primary Source:* Richard Rorty, "Philosophy Without Mirrors" in Philosophy and the Mirror of Nature (2008, pp. 357–394)
@@ -306,7 +355,22 @@ This unit examines three radical alternatives to Western epistemology’s obsess
 
 ### Unit 4: Philosophy of Culture and Postmodern Approaches
 
+#### Start Here — In Simple English (Basics)
+Notice how rules about what counts as ’normal,’ ’sane,’ or ’scientific’ quietly shape our bodies, schools, and daily speech—even when no king or dictator is giving orders. This final unit enters contemporary French thought through Gilles Deleuze, Félix Guattari, and Michel Foucault. You discover why Deleuze and Guattari define philosophy not as passive contemplation, but as the active invention of sharp new concepts to tackle urgent problems. Then you follow Foucault as he uncovers how societies police who gets to speak, excavates forgotten ’subjugated knowledges,’ and traces how modern power shifted from royal punishment to quiet normalization.
+
 This unit examines late-twentieth-century French postmodern philosophy of culture, concept-creation, discourse, and power through **Gilles Deleuze & Félix Guattari**’s *"What Is a Concept?"* in *What Is Philosophy?* (1994, pp. 1–34) and **Michel Foucault**’s *"The Discourse on Language"* (1986, pp. 148–162) alongside his **Two Lectures** in *Power/Knowledge* (1980, pp. 77–108)—culminating in **disciplinary normalization** and **biopower**.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Deleuze, G., & Guattari, F. (1994) — What Is a Concept?**
+  - *In Simple English:* Philosophy is not just staring at timeless truths or endlessly debating definitions. For Deleuze and Guattari, philosophers are inventors whose workshop builds ’concepts’—tailor-made thinking tools composed of linked parts that help us slice through real-life problems in new ways, much as scientists build functions or artists compose sensations.
+  - *Deeper Philosophical Point:* Deleuze and Guattari define a concept as an intensive, fragmentary multiplicity—an incorporeal event linking heterogeneous components on a plane of immanence—rather than a discursive proposition or representational universal. This constructivism separates philosophy’s creative rigor from both scientific reference and opinion-driven communication.
+- **Foucault, M. (1986) — The Discourse on Language**
+  - *In Simple English:* Not everyone can walk into a hospital or university and be heard as speaking the truth. Foucault shows that every society polices speech through invisible filters—taboos, dismissing ’mad’ voices, and strict academic gatekeeping—so we mistake historically built rules for pure, timeless truth.
+  - *Deeper Philosophical Point:* Foucault analyzes the internal and external procedures controlling discourse—prohibition, the reason/folly division, and the institutionalized ’will to truth’—arguing that a statement must already satisfy specific disciplinary conditions (’in the true’) before it can even be judged true or false.
+- **Foucault, M. (1980) — Two Lectures**
+  - *In Simple English:* Instead of writing history only from the winners’ viewpoint, Foucault digs up ’subjugated knowledges’—the lived memories of patients, prisoners, and locals dismissed as unscientific. He also shows that modern power works less like a sword from above and more like an everyday network of habits, clinics, and classrooms shaping who we become.
+  - *Deeper Philosophical Point:* Foucault pairs ’genealogy’ (insurrection of disqualified local knowledges against unitary scientific hierarchies) with a relational analytics of power/knowledge. Moving beyond the juridical-sovereign model of law and repression, he shows how disciplinary normalization produces compliant subjects—bridging toward his theory of biopower.
 
 #### Deleuze & Guattari: Philosophy as the Creation of Concepts (What Is Philosophy?) `[Basic]`
 *Primary Source:* Gilles Deleuze & Félix Guattari, "What Is a Concept?" in What Is Philosophy? (1994, pp. 1–34)

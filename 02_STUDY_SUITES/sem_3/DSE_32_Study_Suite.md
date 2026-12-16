@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+Have you ever wondered why the electrical signals zipping through three pounds of brain tissue actually feel like something—why tasting mango feels sweet or stubbing a toe hurts? This course explores how modern philosophers and neuroscientists tackle that mystery. Rather than treating the mind like disembodied software, it asks why consciousness evolved in the first place, whether living cells or brain-wide electromagnetic fields help produce it, and whether only biological ’meat machines’—or future silicon computers too—could ever feel anything. Unit by unit, we move from the biological purpose of awareness, to physical candidates like field theories and cellular sentience, to what makes a sensory experience feel vivid and unified into one seamless inner world.
+
 **Contemporary Western Theories of Consciousness (`DU DSE 32`, Semester 3, 4 Credits, CBCS PHIL 416)** investigates the central frontier where philosophy of mind meets evolutionary biology, neurophysics, and cognitive neuroscience: **how do physical systems—from single cells and cortical electromagnetic fields to complex mammalian brains—generate subjective phenomenal experience (`what it is like`), why did evolution build consciousness, and could silicon AI ever possess it?** Moving past armchair dualism, **DSE 32** maps the contemporary scientific-philosophical landscape across **Seth & Bayne (2022)**, **Fitch, Allen & Roskies (2025)**, **Klein & Barron (2025)**, **McFadden (2023)**, **Reber & Baluška (2021)**, **Ned Block (2025)**, **Nicholas Humphrey (2025)**, **Mostyn Jones (2019)**, **Jonathan J. Winters (2021)**, **Antti Revonsuo (1999)**, and **Jeremy I. Skipper (2022)**.
 
 ### Why It Matters
@@ -28,7 +32,16 @@ Trace four urgent questions animating **DSE 32**: *(1)* If unconscious reflexes 
 
 ### Unit 1: The Role and Function of Consciousness
 
+#### Start Here — In Simple English (Basics)
+Why did nature bother making us conscious instead of leaving us as clever autopilots? Think of driving home on a familiar road without remembering the turns, versus suddenly braking when a child chases a ball. This unit asks what job awareness actually performs for living creatures. We map out the leading scientific theories of consciousness, explore how evolution may have built a simplified ’user interface’ so animals can navigate complex worlds quickly, and look at physical proposals—like shared electrical rhythms—that might tie scattered brain activity together into one helpful guide for action.
+
 Maps contemporary theories of consciousness (**Seth & Bayne 2022**) alongside evolutionary accounts of why consciousness exists (**Fitch, Allen & Roskies 2025**; **Klein & Barron 2025**), while framing **Electromagnetic, Resonance (`Hunt & Schooler 2019`), and Cellular Basis** hypotheses.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Fitch, Allen & Roskies (2025); Seth & Bayne (2022); Klein & Barron (2025)**
+  - *In Simple English:* Seth and Bayne sort today’s main brain theories of consciousness into clear families. Fitch, Allen, and Roskies ask why awareness evolved, like how pain makes an animal learn and avoid danger instead of reacting blindly. Klein and Barron add that simple awareness works like a dashboard, turning messy body and world signals into one quick picture for survival.
+  - *Deeper Philosophical Point:* Seth and Bayne contrast global workspace, higher-order, integrated information, and predictive-processing frameworks by their empirical predictions. Fitch et al. challenge epiphenomenalism by linking phenomenal valence to flexible behavioral control, while Klein and Barron’s phenomenal interface theory locates basal sentience in midbrain action-selection architectures rather than strictly human neocortical circuits.
 
 #### Seth & Bayne (2022): Taxonomy of Contemporary Theories of Consciousness `[Basic]`
 *Primary Source:* Anil K. Seth & Tim Bayne (2022), "Theories of Consciousness," Nature Reviews Neuroscience 23(7): 439–452
@@ -112,7 +125,16 @@ Maps contemporary theories of consciousness (**Seth & Bayne 2022**) alongside ev
 
 ### Unit 2: Contemporary Biologically Informed Theories of Consciousness
 
+#### Start Here — In Simple English (Basics)
+Could a laptop made of silicon ever feel genuine joy, or does real consciousness depend on living, wet biology? When you look at a tiny single-celled organism swimming toward food and away from toxins, it already seems to sense and respond to its world. This unit steps outside standard computer metaphors to examine theories grounded directly in biology and physics. We ask whether consciousness lives in the brain’s shared electromagnetic waves, whether even single cells carry a spark of basic awareness, and why some thinkers argue only living ’meat machines’ can truly feel.
+
 Examines substrate-grounded biological theories of consciousness: **Johnjoe McFadden’s (2023)** *CEMI field theory*, **Reber & Baluška’s (2021)** *Cellular Basis of Consciousness (CBC)* on sentience, and **Ned Block’s (2025)** *“Can only meat machines be conscious?”* (`paired with Anil Seth 2025`).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **McFadden (2023); Reber & Baluška (2021); Block (2025)**
+  - *In Simple English:* McFadden argues that thoughts feel unified because neurons broadcast into one shared electromagnetic field—much like radio stations filling the same air. Reber and Baluška suggest basic awareness begins in single living cells adapting to stress. Block then asks whether conscious feelings require living biological tissues rather than pure silicon computer code.
+  - *Deeper Philosophical Point:* McFadden’s CEMI field theory seeks to solve the neural binding problem via field-level integration influencing motor firing. Reber and Baluška’s Cellular Basis of Consciousness pushes sentience down to prokaryotic homeostasis, while Block weighs biological naturalism against computational functionalism by examining substrate-level metabolic and electrochemical constraints on phenomenal realization.
 
 #### Johnjoe McFadden (2023): Conscious Electromagnetic Information (CEMI) Field Theory `[Intermediate]`
 *Primary Source:* Johnjoe McFadden (2023), "Consciousness: Matter or EMF?" Frontiers in Human Neuroscience 16: 1024934
@@ -192,7 +214,16 @@ Examines substrate-grounded biological theories of consciousness: **Johnjoe McFa
 
 ### Unit 3: The Nature of Phenomenal Experience
 
+#### Start Here — In Simple English (Basics)
+Pause and notice the warmth of a teacup or the sharp ring of an alarm. Psychologists call these raw felt qualities ’qualia’—the private ’what-it-is-like’ side of experience. Why do we have these vivid feelings instead of just silent information processing? This unit zooms in on the texture of experience itself. We trace how ancient sensory loops may have evolved into an inner theater of feelings, examine evidence that sensory qualia come from living electrical activity rather than abstract calculations, and explore how overlapping brain signals across time could create a rich inner landscape.
+
 Probes the qualitative texture of consciousness (**qualia**), why sensory loops feel like something (**Humphrey 2025**), whether qualia are **neuroelectrical rather than computational (`Jones 2019`)**, and how **spatiotemporal causal geometry (`Winters 2021` TICL; `Pang et al. 2023`)** constrains phenomenality.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Humphrey (2025); Jones (2019); Winters (2021)**
+  - *In Simple English:* Humphrey explains that feelings began when early animals turned outward reactions into internal feedback loops—like feeling pain ’in’ a finger rather than just pulling away. Jones argues sensory qualities come from actual electrical fields in brain tissue, not abstract math. Winters maps awareness onto shifting, overlapping waves of brain activity over time.
+  - *Deeper Philosophical Point:* Humphrey develops his ipsundrum model of privatized sensory loops to explain phenomenal subjectivity within evolutionary boundaries. Jones marshals neurophysiological data against pure computationalism in favor of neuroelectrical field realism, while Winters’ Temporally-Integrated Causality Landscape (TICL) bridges IIT-style causal integration with the spatial-temporal geometry of ongoing phenomenology.
 
 #### Nicholas Humphrey (2025): Scope, Limits & the Evolved Sensory Loop (Ipsundrum) `[Basic]`
 *Primary Source:* Nicholas Humphrey (2025), "Phenomenal Consciousness: Its Scope and Limits," Phil. Trans. R. Soc. B 380: 20240306
@@ -269,7 +300,16 @@ Probes the qualitative texture of consciousness (**qualia**), why sensory loops 
 
 ### Unit 4: The Unity of Consciousness and the Binding Problem
 
+#### Start Here — In Simple English (Basics)
+Right now you can see a friend’s face, hear their voice, and smell coffee all as one single moment, even though your eyes, ears, and nose send signals to completely different parts of your brain. How does the brain stitch those separate pieces into one unbroken scene—and how does inner speech fit into that picture? This unit investigates the ’binding problem’ and the unity of consciousness. We look at how the brain builds a seamless world-simulation, why combining tiny conscious parts into one big mind is so puzzling, and how distributed language networks shape our inner voice.
+
 Explores how distributed neural networks produce one **unified conscious scene** (**Revonsuo 1999**), confronts **the Combination & Boundary Problems (`Chalmers 2016`; `Gómez-Emilsson & Percy 2023`; `Fekete et al. 2016`)**, and asks whether consciousness possesses a **language** via **Jeremy I. Skipper (2022)**.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Revonsuo (1999); Skipper (2022)**
+  - *In Simple English:* Revonsuo compares consciousness to a virtual-reality simulator: different brain areas process color, motion, and sound separately, yet bind them into one continuous world we seem to inhabit. Skipper shows that inner speech and language are not locked in one tiny brain spot; they arise across wide networks linking body, prediction, and context.
+  - *Deeper Philosophical Point:* Revonsuo distinguishes neurobiological feature-binding from phenomenal unity, arguing that consciousness operates as an internal world-simulation whose failures appear in dreams and agnosias. Skipper challenges classical Broca-Wernicke localizationism, proposing a distributed, predictive neurobiology of language that illuminates how linguistic inner experience integrates with broader conscious awareness.
 
 #### Antti Revonsuo (1999): Neural Binding vs. Phenomenal Unity & the World-Simulation Metaphor `[Basic]`
 *Primary Source:* Antti Revonsuo (1999), "Binding and the Phenomenal Unity of Consciousness," Consciousness and Cognition 8(2): 173–185

@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Fundamentals of Human Cognition',
   guideWords: 'COMPUTATION — EMBODIMENT — ENACTION',
   orientation: {
+    simpleOverview:
+      'When you catch a ball, recognize a friend’s laugh, or choose the right word in a conversation, is your brain running software like a laptop inside your skull, or is thinking woven into your whole living body and environment? This course takes you through the big scientific and philosophical battles over how the human mind works. First, we test the classic computer model of mind and see why critics argue that pure symbol-shuffling cannot create real meaning. Next, we explore two rival models: embodied and dynamical cognition (thinking as real-time interaction with the world) and neural networks (brain-like webs that learn patterns). Finally, we test these theories on real cases—seeing, sharing emotions, and evolving language together.',
     whatIsIt:
       '**Fundamentals of Human Cognition (`DU DSE 16`, CBCS `PHIL 317`, 4 Credits)** investigates the ultimate architecture of human thought, perception, language, and social understanding: **Is the human mind essentially a disembodied digital computer manipulating abstract internal symbols (`First-Generation Classical Cognitivism`), or is cognition dynamically enacted across living biology, bodily sensorimotor loops, distributed neural networks, and cumulative culture (`Second-Generation Cognitive Science`)?** Beginning with **John Heil (2013 Ch. 7)**, **John Searle (1980)**, and **Stevan Harnad (1990)** on the triumphs and internal crises of symbolic computation, the course turns via **Michael Wheeler & Julian Kiverstein (2008)**, **Charles Taylor (1993)**, and **Evan Thompson (2007)** toward **Heideggerian Engaged Agency** and **Biological Autopoiesis**, before systematically evaluating **Grounded Cognition (`Barsalou 2008`; `Prinz & Barsalou 2000`)**, **Dynamical Systems Theory (`Keijzer 2002`; `Clark 2014 Ch. 7`; `Smith & Thelen 2003`)**, **Connectionism / PDP (`Clark 2014 Ch. 4`; `McClelland & Cleeremans 2009`)**, and concrete empirical testbeds in **Visual Penetration (`Vetter & Newen 2014`)**, **Intersubjectivity (`Ratcliffe 2008`)**, **Mirror-Neuron Language Evolution (`Arbib & Rizzolatti 1997`; `Gallese 2008`)**, and **Social-Cultural Origins (`Seyfarth & Cheney 2018`; `Tomasello 1999`)**.',
     whyItMatters:
@@ -58,6 +60,52 @@ const suite: CourseStudySuite = {
       unitTitle: 'Foundations & Critique of Classical Cognitivism',
       whatThisUnitCovers:
         'Examines first-generation **Classical Cognitivism / Representational Theory of Mind (`Heil 2013 Ch. 7`)**, its internal semantic critiques (**`Searle 1980`**, **`Harnad 1990`**), and the **Heideggerian & Enactive phenomenological turn** (**`Wheeler & Kiverstein 2008 Ch. 1`**, **`Taylor 1993`**, **`Thompson 2007 Chs. 2–3`**).',
+      simpleIntro:
+        'Imagine a software program that translates Chinese using a rulebook without knowing what a single word means. Does that program really understand Chinese? This unit asks whether the human mind is just a symbol-crunching machine inside the head, or something deeply alive and engaged with the world. We start with the classic Representational Theory of Mind—the view that thoughts are inner symbols manipulated by rules—and examine John Searle’s famous Chinese Room critique. Then we ask how symbols ever get tied to real things in the world (the symbol grounding problem), before turning to philosophers who argue that thinking begins in active, bodily coping and living biology.',
+      readingGuides: [
+        {
+          citation: 'Heil, J. (2013) — Philosophy of Mind (Ch. 7: The Representational Theory of Mind)',
+          simpleTakeaway:
+            'This chapter explains the classic computer picture of the mind: thinking works like writing sentences in an inner mental language. Just as a calculator follows rules on numbers without knowing what the numbers buy, the brain processes mental symbols according to their shape and structure to guide intelligent behavior.',
+          deepInsight:
+            'Heil lays out the architectural commitments of the Classical Computational Theory of Mind (RTM)—specifically how syntactic operations over language-of-thought representations preserve semantic coherence, while exposing the core metaphysical tension between purely formal causation and intentional content.',
+        },
+        {
+          citation: 'Searle, J. R. (1980) — Minds, Brains, and Programs',
+          simpleTakeaway:
+            'Imagine sitting in a room with an English rulebook that tells you which Chinese squiggles to pass back whenever someone slips Chinese notes under the door. Outsiders think you speak Chinese, yet you understand nothing. Searle argues computers are in the exact same boat: following rules (syntax) never produces genuine understanding (semantics).',
+          deepInsight:
+            'Searle’s Chinese Room targets Strong AI by separating syntax from intentionality, motivating his distinction between observer-relative computation and intrinsic biological causal powers—sparking decades of Systems, Robot, and Brain Simulator replies.',
+        },
+        {
+          citation: 'Harnad, S. (1990) — The Symbol Grounding Problem',
+          simpleTakeaway:
+            'If you try to learn a foreign language using only a dictionary written in that same language, you go around in endless circles. Harnad points out the same problem for artificial minds: abstract symbols stay meaningless unless they are anchored from the bottom up in direct sensory experiences and physical interaction.',
+          deepInsight:
+            'Harnad diagnoses the ungrounded circularity of purely symbolic AI and proposes a hybrid bottom-up architecture combining iconic and categorical neural-net representations with symbolic compositionality, bridging connectionism and classical cognitivism.',
+        },
+        {
+          citation: 'Wheeler, M., & Kiverstein, J. (2008) — What Is Heideggerian Cognitive Science?',
+          simpleTakeaway:
+            'When a skilled carpenter hammers a nail, she does not stop to calculate angles and forces in her head—she is smoothly absorbed in the task. Drawing on Martin Heidegger, the authors argue that most human intelligence looks like this everyday practical coping rather than detached mental rule-following.',
+          deepInsight:
+            'Wheeler and Kiverstein translate Heidegger’s phenomenology of ready-to-hand (Zuhandenheit) engagement and smooth coping into cognitive science, challenging internalist cognitivism and outlining a non-Cartesian framework of action-oriented representation.',
+        },
+        {
+          citation: 'Thompson, E. (2007) — Mind in Life (Chs. 2–3)',
+          simpleTakeaway:
+            'Even a single-celled bacterium swims toward sugar and away from toxins because staying alive gives things value to it. Thompson argues that mind is not an extra add-on dropped into a mechanical brain; rather, real meaning and awareness grow naturally out of how living organisms actively maintain themselves.',
+          deepInsight:
+            'Thompson grounds enactivism in autopoiesis (self-producing living organization) and sense-making, defending the strong continuity thesis between life and mind against both computational functionalism and disembodied neural reductionism.',
+        },
+        {
+          citation: 'Taylor, C. (1993) — Engaged Agency and Background in Heidegger',
+          simpleTakeaway:
+            'You know how close to stand to a friend versus a stranger without ever reciting a rulebook. Taylor explains that our explicit thoughts only make sense against an unspoken background of shared habits, bodily skills, and social practices that cannot be turned into a neat list of computer instructions.',
+          deepInsight:
+            'Taylor criticizes modern epistemology’s disengagement bias, showing how Heidegger’s notion of the holistic, unarticulated Background undermines atomistic representationalism and establishes embodied social agency as the precondition for explicit thought.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -199,6 +247,52 @@ const suite: CourseStudySuite = {
       unitTitle: 'Architecture & Paradigms of Human Cognition: Embodiment & DST',
       whatThisUnitCovers:
         'Explores second-generation cognitive architectures centered on **Grounded Cognition & Embodied Representation (`Barsalou 2008`; `Prinz & Barsalou 2000`)** and **Dynamical Systems Theory (`Keijzer 2002`; `Clark 2014 Ch. 7`; `Smith & Thelen 2003`)**.',
+      simpleIntro:
+        'Think about how a child learns to walk or how you recall the smell of fresh rain—you do not just read dry text files in your head; you re-live sensations and move in rhythm with gravity and ground. This unit explores two major alternatives to the computer metaphor. Grounded cognition argues that concepts use the brain’s actual sensory and movement systems. Dynamical Systems Theory (DST) models mind, body, and world as continuously coupled loops—like two dancers adjusting to each other in real time—challenging whether we even need internal symbols for every smart action.',
+      readingGuides: [
+        {
+          citation: 'Barsalou, L. W. (2008) — Grounded Cognition (Part 1: Perceptual Simulation)',
+          simpleTakeaway:
+            'When someone mentions a juicy lemon, your mouth may water slightly because your brain partially replays real tasting and seeing experiences rather than looking up an abstract word definition. Barsalou shows that thought is built from modal simulations—mini sensory, motor, and emotional replays.',
+          deepInsight:
+            'Barsalou reviews behavioral and neuroimaging evidence against amodal symbol systems, detailing how Perceptual Symbol Systems (PSS) capture, store, and re-enact multimodal brain states across perception, memory, and conceptual reasoning.',
+        },
+        {
+          citation: 'Barsalou, L. W. (2008) — Grounded Cognition (p. 645 / Social & Abstract Grounding)',
+          simpleTakeaway:
+            'Even abstract ideas like justice or pride are not floating in pure thin air. In the concluding section of his landmark review, Barsalou highlights how bodily postures, social situations, and real-world environments anchor even our most complex concepts and future research in cognitive science.',
+          deepInsight:
+            'Barsalou addresses the standard objection from abstract concepts by showing how situated simulations, introspective states, and social-situational frames ground non-concrete categories without reverting to classical amodal transduction.',
+        },
+        {
+          citation: 'Keijzer, F. (2002) — Representation in Dynamical and Embodied Cognition',
+          simpleTakeaway:
+            'If a thermostat keeps a room warm without picturing temperature in its head, how much of human behavior happens without inner pictures or symbols? Keijzer carefully sorts out when we really need the idea of mental representation and when smooth body-world loops explain behavior better.',
+          deepInsight:
+            'Keijzer critiques the inflation of representation across embodied cognitive science, distinguishing genuine inner stand-ins from mere causal covariation and proposing a scale-sensitive dynamical account of sensorimotor coordination.',
+        },
+        {
+          citation: 'Prinz, J., & Barsalou, L. (2000) — Steering a Course for Embodied Representation',
+          simpleTakeaway:
+            'Some thinkers say we should throw out the idea of mental representation altogether, while traditionalists say representations must be abstract code. Prinz and Barsalou take a middle road: representations do exist, but they are deeply rooted in bodily perception and action rather than cold computer symbols.',
+          deepInsight:
+            'Responding to radical anti-representationalist dynamical models, Prinz and Barsalou defend a middle-way embodied representationalism in which tracking, perceptual simulation, and situated action work together without disembodied symbolic modules.',
+        },
+        {
+          citation: 'Clark, A. (2014) — Mindware (Ch. 7: Dynamics)',
+          simpleTakeaway:
+            'James Watt’s steam-engine governor regulates speed smoothly through spinning weights and steam feedback—no computer chip required. Clark uses this famous machine to show how Dynamical Systems Theory views thinking as continuous, coupled change across brain, body, and environment.',
+          deepInsight:
+            'Clark evaluates van Gelder’s dynamical hypothesis against computationalism, analyzing whether continuous coupled differential systems eliminate representation or merely shift explanatory focus onto representation-hungry tasks.',
+        },
+        {
+          citation: 'Smith, L. B., & Thelen, E. (2003) — Development as a Dynamic System',
+          simpleTakeaway:
+            'Why do babies keep reaching to an old hiding spot for a toy even after watching you move it to a new spot? Smith and Thelen show this is not because babies lack a concept of object permanence, but because reaching habits, posture, memory, and sight dynamically pull their hands together in real time.',
+          deepInsight:
+            'Using the infant A-not-B error as a model system, Smith and Thelen replace innate cognitive modules with multi-causal dynamical field equations where motor history, visual input, and bodily state co-construct developmental change.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -340,6 +434,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Architecture & Paradigms of Human Cognition: PDP (Parallel Distributed Processing)',
       whatThisUnitCovers:
         'Analyzes **Connectionism / Parallel Distributed Processing (`PDP`)** via **Andy Clark (2014 Ch. 4, *Mindware*)** and **James L. McClelland & Axel Cleeremans (2009, *Oxford Companion to Consciousness*)**, contrasting subsymbolic distributed neural networks with Classical GOFAI across learning, graceful degradation, consciousness, and systematicity.',
+      simpleIntro:
+        'How do you recognize your grandmother’s face in half a second, even in dim light or from a new angle, without running through a checklist of facial measurements? This unit introduces Connectionism—also called Parallel Distributed Processing (PDP)—which models the mind after webs of interconnected neurons rather than step-by-step computer rules. Instead of storing facts in separate memory boxes, these networks store knowledge across connection strengths, letting them handle messy, incomplete clues gracefully. Yet we also ask the tough counter-question: can web-like networks explain our ability to combine ideas systematically in language and logic?',
+      readingGuides: [
+        {
+          citation: 'Clark, A. (2014) — Mindware (Ch. 4: Connectionism)',
+          simpleTakeaway:
+            'Instead of one central processor following rigid instructions one line at a time, connectionist networks work like a team of simple units adjusting their links through practice. Clark explains why these webs excel at pattern matching, survive minor damage gracefully, and spark a debate over whether they replace or merely implement classical rules.',
+          deepInsight:
+            'Clark unpacks distributed weight-space representation, backpropagation, graceful degradation, and Fodor and Pylyshyn’s systematicity challenge, framing the crucial debate between eliminative connectionism and mere classical implementation.',
+        },
+        {
+          citation: 'McClelland, J. L., & Cleeremans, A. (2009) — Connectionist Models',
+          simpleTakeaway:
+            'Why does a partial clue—like three notes of a song—instantly bring back the whole melody? McClelland and Cleeremans show how neural-style networks satisfy many soft clues at once, settling into a stable pattern that sheds light on memory, learning, and graded levels of conscious awareness.',
+          deepInsight:
+            'The authors detail parallel constraint satisfaction, attractor dynamics, and emergent subsymbolic representations, explaining how continuous activation settling accounts for graded consciousness and implicit-to-explicit learning transitions.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -481,6 +593,52 @@ const suite: CourseStudySuite = {
       unitTitle: 'Concrete Cases in Human Cognition',
       whatThisUnitCovers:
         'Tests second-generation embodied, dynamical, and social architectures across four empirical-philosophical domains: **Cognitive Penetration in Visual Perception (`Vetter & Newen 2014`)**, **Intersubjectivity (`Ratcliffe 2008`)**, **Mirror Neurons & Language (`Arbib & Rizzolatti 1997`; `Gallese 2008`)**, and **Social-Cultural Origins (`Seyfarth & Cheney 2018`; `Tomasello 1999`)**.',
+      simpleIntro:
+        'Our abstract theories of the mind only matter if they illuminate how real humans perceive, feel, and talk together. In this final unit, we put cognitivism, embodiment, and neural networks to the test across three vivid areas of human life. Can what you believe or expect literally change what your eyes see? How do we understand another person’s feelings directly—through brain mirroring or shared lived experience? And how did human language and culture grow into a cumulative snowball that lets each generation stand on the shoulders of the last?',
+      readingGuides: [
+        {
+          citation: 'Vetter, P., & Newen, A. (2014) — Cognitive Penetration in Visual Perception',
+          simpleTakeaway:
+            'If you are afraid of snakes, a curled garden hose at dusk might briefly look like a snake before you even think about it. Vetter and Newen examine whether beliefs, moods, and expectations genuinely reach down to reshape early visual seeing, or only influence how we interpret what we see afterward.',
+          deepInsight:
+            'Vetter and Newen distinguish genuine cognitive penetration of early perceptual processing from post-perceptual judgment or attentional shifts, integrating top-down predictive feedback loops with neurophysiological evidence.',
+        },
+        {
+          citation: 'Ratcliffe, M. (2008) — Phenomenology, Neuroscience, and Intersubjectivity',
+          simpleTakeaway:
+            'When you see a friend wince in pain, you do not have to run a logical deduction to guess she hurts—you perceive her distress right in her expression and posture. Ratcliffe brings philosophy and brain science together to show how understanding others begins in direct, embodied connection rather than detached mindreading.',
+          deepInsight:
+            'Ratcliffe challenges standard Theory-Theory and Simulation-Theory models of social cognition, drawing on phenomenological empathy and neuroscientific resonance to argue that primary intersubjectivity is perceptual and world-embedded.',
+        },
+        {
+          citation: 'Arbib, M. A., & Rizzolatti, G. (1997) — Language Within Grasp',
+          simpleTakeaway:
+            'Why do people talk with their hands? Arbib and Rizzolatti suggest human speech evolved out of hand-and-grasping brain circuits. Neurons that fire both when you grab an object and when you watch someone else grab it created a shared action code that later scaled up into gestures and spoken language.',
+          deepInsight:
+            'The authors propose the Mirror System Hypothesis: Broca’s area evolved as an exaptation of primate premotor area F5’s hand-grasping mirror system, linking manual action recognition to protosign and compositional speech.',
+        },
+        {
+          citation: 'Gallese, V. (2008) — Mirror Neurons and the Social Nature of Language',
+          simpleTakeaway:
+            'When you hear the word kick, your brain’s foot-movement areas quietly light up as if simulating the kick. Gallese argues that language is not an abstract code detached from the body; shared mirror mechanisms let speakers and listeners physically resonate with the same actions and meanings.',
+          deepInsight:
+            'Gallese advances embodied simulation theory in linguistics, showing how motor-somatosensory mirror circuits ground action semantics, syntax-motor parallels, and intersubjective attunement prior to explicit propositional inference.',
+        },
+        {
+          citation: 'Seyfarth, R. M., & Cheney, D. L. (2018) — The Social Origins of Language',
+          simpleTakeaway:
+            'Wild baboons have rich social lives—tracking friendships, ranks, and alliances—even without words. Seyfarth and Cheney argue that before our ancestors ever spoke a sentence, primate social brains already organized complex mental thoughts about who did what to whom, giving language its evolutionary launchpad.',
+          deepInsight:
+            'Drawing on primate vocal communication and social cognition, Seyfarth and Cheney argue that structured social knowledge—tracking hierarchical triadic relationships—provided the pre-linguistic representational scaffolding for recursive syntax.',
+        },
+        {
+          citation: 'Tomasello, M. (1999) — The Cultural Origins of Human Cognition (Ch. 8)',
+          simpleTakeaway:
+            'No single human could invent a smartphone or even a stone axe from scratch in one lifetime, yet children inherit centuries of accumulated know-how through shared attention and imitation. Tomasello calls this the cultural ratchet effect—the uniquely human superpower that turns small inventions into lasting collective wisdom.',
+          deepInsight:
+            'Tomasello synthesizes biological adaptation for shared intentionality with ontogenetic cultural learning, explaining how cumulative cultural evolution (the ratchet effect) transforms modest primate cognition into uniquely human symbolic thinking.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

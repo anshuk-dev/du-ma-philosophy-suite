@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Practice of Nava Rasa',
   guideWords: 'NĀṬYA — ABHINAYA — NAVARASA',
   orientation: {
+    simpleOverview:
+      'Have you ever watched a moving play or listened to an intense rāga and felt swept out of your everyday worries—experiencing grief, wonder, or peace without actually getting hurt? Over two thousand years ago, Bharata Muni’s Nāṭyaśāstra explained exactly how stagecraft, bodily gesture, costume, and music create that shared emotional magic, called rasa (literally "juice" or "savored essence"). This skill-based course brings classical Indian aesthetics off the page and onto the stage. In Unit 1, you learn why drama was created as an accessible "Fifth Veda" for everyone, how traditional theatres and stages were built, how plots unfold step by step, and how costumes and makeup build character. In Unit 2, you step into the nine core human emotions (Nava Rasa)—plus how music, instruments, and footwork express them—and compare Indian rasa theory with Western aesthetics like Kant.',
     whatIsIt:
       '**Practice of Nava Rasa (`DU SBC 5 / CBCS PHIL 318`, 2 Credits)** bridges classical Indian aesthetic theory with embodied theatrical and musical performance. Rooted directly in **Bharata Muni’s *Nāṭyaśāstra*** (**Manmohan Ghosh 1950**, Chs. 1–4, 7–10, 13, 19, 21–23, 26, 28–34; **Pushpendra Kumar 2006** with **Abhinavagupta’s *Abhinavabhāratī***), the course traces how *Nāṭya* (the Fifth Veda), sacred *prekṣāgṛha* stage architecture, *pūrvaraṅga* consecration rituals, fourfold *abhinaya*, *daśarūpaka* plot architecture, costume/mould craft (*āhārya*), somatic gestures (*mudrā, cārī, maṇḍala*), and fourfold *ātodya* music (*svara–jāti–rāga–tāla*) cooperate to manifest the **Nine Rasas (*Nava Rasa*)**—dialogue-tested against **V. Raghavan (1975)**, **Masson & Patwardhan (1969)**, **Raniero Gnoli (1968)**, **K. C. Pandey (1950)**, **Ananda Coomaraswamy (1994)**, **Kapila Vatsyayan (2006)**, **Immanuel Kant (2008)**, **Gordon Graham (2005)**, and **Rachel Zuckert (2003)**.',
     whyItMatters:
@@ -58,6 +60,80 @@ const suite: CourseStudySuite = {
       unitTitle: 'Introduction to theory and practice of Bharat Muni’s Nāṭyaśāstra: Theatre, Rituals and Deities in Nāṭyaśāstra',
       whatThisUnitCovers:
         'Covers **Nāṭya-utpatti** (Ch. 1), the dual **Purpose of Nāṭya**, fourfold **Abhinaya**, architectural **Types of Theatre** (Ch. 2), **Pūrvaraṅga** pre/post-performance rituals and **Main Deities** (Chs. 3–4), **Divisions of the Stage** (*kakṣyāvibhāga*, Ch. 13), **Construction of the Plot** (Chs. 19–21), and **Costume, Make-up, and Moulds** (*āhārya*, Chs. 21–23, 26), integrated with classical Indian poetics (**Seturaman 1992; Pushpendra Kumar 2006; Choudhary 2020; Raghavan 1975; Rājaśekhara; Viśvanātha/Honeywell 1969; Deshpande 1958**).',
+      simpleIntro:
+        'Before a single actor speaks a line, everything in classical Indian theatre is thoughtfully designed to welcome both eyes and mind. Why did Bharata Muni call drama the "Fifth Veda"? Because high wisdom belonged only to a few until Nāṭya (total performance combining story, dance, and music) opened moral insight and joy to all communities alike. In this unit, you step backstage into the Nāṭyaśāstra: exploring the three shapes of ancient theatres, the opening rituals that calm the space, the four ways an actor expresses meaning (body, voice, dress, and inner feeling), and how plots build tension naturally.',
+      readingGuides: [
+        {
+          citation: 'Seturaman (1992), Indian Aesthetics: An Introduction',
+          simpleTakeaway:
+            'If you have ever wondered why Indian art, poetry, and drama talk so much about "flavor" (rasa) rather than cold imitation, Seturaman gives you the clearest front door. Using helpful selections and introductions, he explains how Sanskrit thinkers asked what makes beauty linger in memory—turning personal emotions like love or sorrow into shared artistic delight.',
+          deepInsight:
+            'Seturaman’s anthology and critical introduction synthesize the core trajectories of Sanskrit poetics and dramaturgy—mapping Bharata’s foundational rasa framework, Abhinavagupta’s psychological-metaphysical commentary, and later alankāra (ornament) and dhvani (suggestion) debates into a cohesive comparative architecture for modern aesthetics.',
+        },
+        {
+          citation: 'Ghosh (tr., 1950), The Nāṭyaśāstra of Bharata Muni (Ch. 1: Origin of Drama)',
+          simpleTakeaway:
+            'Chapter 1 opens with a wonderful myth about why theatre was invented: humanity had grown restless and divided, and ordinary scriptures could not reach everyone. So Brahmā wove speech, music, gesture, and emotion from the four Vedas into a "Fifth Veda" open to every class—showing that theatre began as joyful education and shared healing.',
+          deepInsight:
+            'Ghosh’s translation of Chapter 1 establishes the socio-aesthetic charter of nāṭya as Nāṭyaveda: an inclusive performative synthesis drawing recitation (Ṛg), song (Sāma), abhinaya (Yajur), and rasa (Atharva). It defines drama as anukīrtana (expressive re-telling) of the three worlds’ states (bhāvānukīrtana), uniting ethical instruction with aesthetic pleasure.',
+        },
+        {
+          citation: 'Pushpendra Kumar (ed. & tr., 2006), Nāṭyaśāstra with Abhinavabhāratī',
+          simpleTakeaway:
+            'Reading Bharata alone gives you the stage manual; reading him alongside the brilliant eleventh-century philosopher Abhinavagupta shows you what happens inside the audience’s heart. Kumar’s edition pairs Bharata’s practical rules with Abhinavagupta’s deep commentary, explaining how watching someone else’s heartbreak on stage lifts you above personal anxiety into pure, calm wonder.',
+          deepInsight:
+            'Kumar provides access to Abhinavagupta’s landmark Abhinavabhāratī commentary directly alongside the root Sanskrit text. Abhinavagupta transforms Bharata’s dramaturgical taxonomy into a systematic philosophy of aesthetic consciousness, introducing sādhāraṇīkaraṇa (universalization of emotion) and overcoming ego-bound obstacles to savoring rasa.',
+        },
+        {
+          citation: 'Choudhary (2020), Glimpses of Indian Poetics (pp. 1–87)',
+          simpleTakeaway:
+            'Sanskrit aesthetics uses dozens of specialized terms that can feel intimidating at first glance. Choudhary walks smoothly through the early foundations—what poetry is for, how everyday feelings differ from artistic moods, and how classic critics linked word, rhythm, and meaning—giving beginners a friendly roadmap before diving into dense primary texts.',
+          deepInsight:
+            'Choudhary surveys the historical evolution of early Indian poetics (kāvyaśāstra), clarifying the structural interplay between rasa (aesthetic relish), bhāva (emotive state), rīti (style), and guṇa (literary excellence). Pages 1–87 establish the conceptual vocabulary linking Bharata’s stage dramaturgy to classical literary criticism.',
+        },
+        {
+          citation: 'Ghosh (tr., 1950), The Nāṭyaśāstra (Chs. 2–4, 13, 19, 21–22, 26: Theatre, Plot & Āhārya)',
+          simpleTakeaway:
+            'This reading takes you behind the scenes like an ancient stage director’s notebook. Bharata specifies rectangular, square, and triangular playhouses built for clear acoustics (Ch. 2), opening stage blessings (Chs. 3–4), stage zones (Ch. 13), five-step plot pacing from seed to climax (Chs. 19, 21), and how costumes, crowns, and makeup bring characters alive (Chs. 22, 26).',
+          deepInsight:
+            'These chapters codify the material and structural grammar of Sanskrit theatre: architectural acoustics of prekṣāgṛha spaces, pūrvaraṅga ritual consecration, kakṣyā-vibhāga spatial zoning, the five-phase plot architecture uniting arthaprakṛti (causal elements), avasthā (heroic stages), and sandhi (junctures), and āhārya abhinaya (costume, pusta props, and aṅgaracanā makeup).',
+        },
+        {
+          citation: 'Raghavan (1975), The Number of Rasa-s (Introduction)',
+          simpleTakeaway:
+            'Bharata famously listed eight core stage emotions—love, humor, sorrow, anger, courage, fear, disgust, and wonder—and later thinkers hotly debated whether deep calm (śānta) or parental tenderness counted as a ninth or tenth. Raghavan tells the lively story of how scholars argued over exactly how many distinct artistic flavors exist.',
+          deepInsight:
+            'Raghavan’s introduction maps the centuries-long doctrinal debate over the canonical tally of rasas—analyzing why Bharata originally fixed eight theatrical rasas, how śāntarasa (peace) emerged through Udbhaṭa and Abhinavagupta, and why later theorists defended or rejected additions like vātsalya (parental love) and bhakti (devotion).',
+        },
+        {
+          citation: 'Tripathi (1916), The Kāvyamīmāṃsā of Rājaśekhara (Chs. 1–3)',
+          simpleTakeaway:
+            'Where does poetic inspiration come from, and how does a playwright train their imagination? Rājaśekhara answers in a lively, almost mythical handbook for writers, discussing how memory, wide observation, and practiced craft join together so a poet’s words hit the listener’s heart freshly rather than sounding stale.',
+          deepInsight:
+            'Rājaśekhara’s Kāvyamīmāṃsā (Chs. 1–3) situates poetic creation within a broader taxonomy of traditional learning (vidyāsthāna) and mythic allegory (Kāvyapuruṣa). By analyzing pratibhā (creative genius) alongside vyutpatti (erudition) and abhyāsa (practice), Rājaśekhara expands dramaturgical theory into a sociology and epistemology of artistic authorship.',
+        },
+        {
+          citation: 'Seturaman (1992), Indian Aesthetics: An Introduction (pp. 152–219)',
+          simpleTakeaway:
+            'Once you understand basic emotion on stage, the next puzzle is how ordinary words spark rich unstated feelings—like how one quiet glance in a film says more than a page of dialogue. These pages trace later Indian theorists on suggestion (dhvani) and poetic beauty, showing how great art lets the audience fill in deeper meaning themselves.',
+          deepInsight:
+            'Pages 152–219 of Seturaman’s collection assemble pivotal classical readings on dhvani (suggested meaning, Ānandavardhana), vakrokti (oblique/artful expression), and the reconciliation of poetic figures with rasa realization—illuminating how semantic resonance mediates between literal stage cues and transcendent aesthetic savoring.',
+        },
+        {
+          citation: 'Honeywell (1969), "The Poetic Theory of Viśvanātha"',
+          simpleTakeaway:
+            'A fourteenth-century scholar named Viśvanātha summed up Indian aesthetics in one punchy line: poetry is simply speech whose soul is rasa (emotional flavor). Honeywell explains how Viśvanātha tied earlier debates together, showing why clever rhymes or flashy metaphors feel empty if they fail to move the audience’s heart.',
+          deepInsight:
+            'Honeywell examines Viśvanātha Kavirāja’s Sāhityadarpaṇa, detailing his rigorous defense of "vākyaṃ rasātmakaṃ kāvyam" (poetry is utterance whose essence is rasa) against rival schools prioritizing figures of speech (alankāra) or bare style. Viśvanātha clarifies the cognitive-affective immediacy of rasāsvāda as indivisible, self-luminous bliss.',
+        },
+        {
+          citation: 'Deshpande (1958), Sāhityaśāstra: The Indian Poetics',
+          simpleTakeaway:
+            'Deshpande brings together the big picture of Indian literary and dramatic criticism in clear modern terms, connecting ancient rules about plots, heroes, and emotions to what any reader experiences with a moving play or poem. It helps students see how dozens of old Sanskrit schools fit together into one living conversation.',
+          deepInsight:
+            'Deshpande offers a systematic modern survey of Sāhityaśāstra, synthesizing the classical debates among the rasa, alankāra, rīti, dhvani, vakrokti, and aucitya (propriety) schools. His study clarifies the technical taxonomy of dramatic genres (daśarūpaka) and psychological determinants (vibhāva, anubhāva, vyabhicāribhāva) underpinning stage practice.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -220,6 +296,178 @@ const suite: CourseStudySuite = {
       unitTitle: 'Theory and Practice of Nine Emotions: Indian Music and Instruments',
       whatThisUnitCovers:
         'Explores the **Rasa-sūtra** and embodied realization of all **Nine Emotions (`Nava Rasa`)** including **Śāntarasa** (**Masson & Patwardhan 1969; Gnoli 1968; Pandey 1950**), physical **Practice of Abhinaya, Gestures & Footwork** (*mudrā, dṛṣṭi, cārī, maṇḍala*, Chs. 7–10), **Fourfold Indian Music and Instruments** (*tata, avanaddha, ghana, suṣira*), **Use of Melodies** (*svara, grāma, jāti, dhruvā*), **Qualifications of Vocalist and Instrumentalist**, **Percussion** (*mṛdaṅga/puṣkara*), and **Description of Roles** (Chs. 28–34), alongside comparative aesthetics (**Coomaraswamy 1994; Vatsyayan 2006; Graham 2005; Kant 2008; Zuckert 2003**).',
+      simpleIntro:
+        'Love, laughter, sorrow, anger, courage, fear, disgust, wonder, and deep peace—the nine rasas (Nava Rasa) cover the full rainbow of human feeling. Yet an actor does not simply shout or weep wildly on stage; raw private emotion stays messy, while art shapes feeling into universal beauty through trained eyes, hand gestures (mudrā), steady steps (cārī), and musical rhythm. This unit bridges theory and studio work: studying Bharata’s Chapters 7–10 on movement and 28–34 on strings, flutes, percussion, and vocals, comparing Indian rasa with Kant and Herder on beauty and awe, and practicing abhinaya and melody directly.',
+      readingGuides: [
+        {
+          citation: 'Ghosh (tr., 1950), The Nāṭyaśāstra (Chs. 7–10: Bhāvas & Bodily Abhinaya)',
+          simpleTakeaway:
+            'Notice how a raised eyebrow, tilted chin, or quick step tells a story before any word is spoken. Chapters 7–10 map the building blocks of expressive acting: how inner feelings (bhāvas) ripple outward through precise glances (dṛṣṭi), neck and hand gestures (mudrā), grounded stances, and rhythmic stage walks (cārī and maṇḍala).',
+          deepInsight:
+            'Chapters 7–10 transition from rasa theory to embodied phenomenology via āṅgika abhinaya. Bharata classifies 49 bhāvas—eight permanent (sthāyī), thirty-three transitory (vyabhicārī), and eight involuntary somatic states (sāttvika)—and codifies micro-kinesthetic vocabularies of eyes, limbs, gaits, and martial/choreographic maṇḍala movements.',
+        },
+        {
+          citation: 'Coomaraswamy (1994), The Transformation of Nature in Art (pp. 1–34)',
+          simpleTakeaway:
+            'Why does traditional Indian art aim not at photorealistic snapshots, but at capturing the inner spirit of a dancer, deity, or tree? Coomaraswamy explains that Asian aesthetics sees art as a disciplined meditation: the artist visualizes an ideal form quietly within, then shapes stone, paint, or movement so spectators taste spiritual calm.',
+          deepInsight:
+            'Coomaraswamy contrasts post-Renaissance naturalistic imitation with Indian and medieval symbolic aesthetics, arguing that traditional art transforms sensory nature through contemplative visualization (dhyāna-mantra) and ideal proportion. He positions rasa as a cognitive-spiritual intuition akin to intellectual delight rather than mere nervous stimulation.',
+        },
+        {
+          citation: 'Seturaman (1992), Indian Aesthetics: An Introduction (Appendix)',
+          simpleTakeaway:
+            'The appendix acts like a quick pocket glossary and comparison chart for the toughest terms in rasa theory. Whenever you get tangled up between a "stimulant" in a scene, an "outward bodily cue," and a "passing mood," these summary notes let you see at a glance how the pieces click together on stage.',
+          deepInsight:
+            'Seturaman’s appendix provides concise reference apparatus—technical definitions, textual cross-references, and schematic summaries of the rasa-sūtra components (vibhāva, anubhāva, vyabhicāribhāva, sthāyibhāva)—helping advanced readers track how later commentators (Bhaṭṭa Lollaṭa, Śaṅkuka, Bhaṭṭa Nāyaka, Abhinavagupta) reinterpreted Bharata’s aphorism.',
+        },
+        {
+          citation: 'Pandey (1950), Comparative Aesthetics, Vol. I (Ch. III)',
+          simpleTakeaway:
+            'How does Indian theatre turn personal sadness into something audiences actually pay to experience and cherish? Pandey explores the philosophical engine behind rasa—showing how watching Hamlet or Śakuntalā disconnects fear or grief from your selfish daily worries, letting you taste pure human feeling safely and empathetically.',
+          deepInsight:
+            'Pandey’s third chapter delivers a detailed exposition of Abhinavagupta’s psychological and Kashmir Śaiva metaphysics of aesthetic experience. By analyzing how sādhāraṇīkaraṇa strips away spatio-temporal ego-reference, Pandey explains the paradox of tragic pleasure and positions aesthetic relish as an unobstructed awakening of universal consciousness.',
+        },
+        {
+          citation: 'Vatsyayan (2006), Bharata: The Nāṭyaśāstra (Introduction)',
+          simpleTakeaway:
+            'Kapila Vatsyayan—herself both a scholar and a dancer—reminds us not to read the Nāṭyaśāstra like a dry rulebook written only for philosophers. She shows how Bharata’s treatise works like a giant woven fabric where geometry, temple sculpture, breath, music, and theatre all obey one living vision of balanced human movement.',
+          deepInsight:
+            'Vatsyayan situates the Nāṭyaśāstra within an integrative cultural cosmology uniting bodily kinetics, architectural space (vāstu), and Vedic ritual structure. Rejecting Cartesian splits between mind and body, her introduction reveals how Bharata conceives abstract aesthetic equilibrium through concrete corporeal geometry and breath-regulated rhythm.',
+        },
+        {
+          citation: 'Ghosh (tr., 1950), The Nāṭyaśāstra (Chs. 28–34: Music, Rāga & Instruments)',
+          simpleTakeaway:
+            'Try watching a tense thriller scene on mute—half the emotion vanishes instantly. In Chapters 28–34, Bharata organizes sound into four instrument families (strings, wind, hollow drums, and cymbals), maps early scale patterns (svara and jāti) to specific moods like heroics or longing, and explains what makes a great stage singer and drummer.',
+          deepInsight:
+            'Chapters 28–34 constitute India’s earliest surviving musicological treatise, classifying the fourfold ātodya instruments (tata, suṣira, avanaddha, ghana), twenty-two microtonal śrutis, grāma-mūrcchanā modal systems, and jāti-rāga emotional correspondences—codifying precisely how tonal intervals, tempo (laya), and percussion (tāla) sustain dramatic rasa.',
+        },
+        {
+          citation: 'Graham (2005), The Philosophy of the Arts (pp. 3–73)',
+          simpleTakeaway:
+            'Why does music move us to tears without telling a story, and can art teach us moral truth or only entertain? Gordon Graham walks gently through major Western ideas—art as pleasure, art as beauty, art as expressing emotion, and art as understanding—making it easy to compare Western debates directly with Indian Nava Rasa.',
+          deepInsight:
+            'Graham’s opening chapters critically evaluate hedonistic, expressivist (Collingwood, Tolstoy), and cognitivist theories of art across music, theatre, and visual media. Examining how artworks embody feeling without reducing art to crude emotional arousal or didactic preaching creates a direct analytical bridge to Bharata’s sthāyibhāva-rasa distinction.',
+        },
+        {
+          citation: 'Kant (tr. Meredith, 2008), Critique of Judgment (pp. 14–27)',
+          simpleTakeaway:
+            'When you admire a sunset or a painting purely because it looks breathtaking—not because you want to buy it, eat it, or show it off—Kant calls that "disinterested delight." You step out of your practical, selfish needs for a moment. Notice how close that feels to Indian rasa, where personal anxiety drops away!',
+          deepInsight:
+            'In the Analytic of the Beautiful (First and Second Moments), Kant defines judgments of taste as disinterested, universally communicable yet non-conceptual, grounded in the "free play" of imagination and understanding. Comparing Kantian disinterestedness with Abhinavagupta’s alaukika (extraordinary) aesthetic relish reveals striking convergences alongside key divergences over emotional content.',
+        },
+        {
+          citation: 'Zuckert (2003), "Awe or Envy: Herder contra Kant on the Sublime"',
+          simpleTakeaway:
+            'Staring at a roaring thunderstorm or towering glacier makes us feel tiny and amazed—what philosophers call "the sublime." Kant thought sublime awe shows our rational mind standing superior over wild nature, whereas Herder argued we feel thrilled sympathy and belonging with nature’s vast energy. Zuckert contrasts these two takes on big emotions.',
+          deepInsight:
+            'Zuckert reconstructs Herder’s naturalized critique of Kant’s mathematical and dynamical sublime, arguing that Kant’s dualistic triumph of moral reason over sensory inadequacy misreads sublime experience. Herder’s emphasis on embodied, sympathetic awe (rather than self-congratulatory rational superiority) resonates deeply with Indian adbhuta (wonder) and śānta rasas.',
+        },
+        {
+          citation: 'Pandey (1950), Comparative Aesthetics, Vol. II (Ch. I & Ch. X)',
+          simpleTakeaway:
+            'In Volume II, Pandey puts Eastern and Western thinkers side by side at the same table. Looking at Kant, Hegel, and Schopenhauer next to Bharata and Abhinavagupta, he asks how Western ideas of tragic catharsis and artistic detachment compare with India’s journey through the nine emotions toward quiet inner freedom.',
+          deepInsight:
+            'Pandey’s comparative chapters systematically juxtapose European theories of aesthetic contemplation—particularly Kantian disinterestedness, Hegelian absolute spirit, and Schopenhauerian will-less perception—with the Kashmir Śaiva and Sanskrit rasa traditions, testing where Western formalism overlooks the structured affective dynamics central to Indian dramaturgy.',
+        },
+        {
+          citation: 'Masson & Patwardhan (1969), Śāntarasa and Abhinavagupta’s Philosophy of Aesthetics (Pt. 1: Authorship & Context)',
+          simpleTakeaway:
+            'Can deep inner peace really work on a noisy theatre stage, where audiences usually expect romance, sword fights, or comedy? Masson and Patwardhan dive into India’s most daring aesthetic debate: whether peaceful detachment (śāntarasa) belongs among the theatrical emotions—and in fact acts as the quiet ocean beneath all the others.',
+          deepInsight:
+            'This landmark monograph reconstructs the textual and philosophical controversy surrounding śāntarasa—the ninth rasa—from disputed interpolations in Bharata’s Nāṭyaśāstra to its sophisticated metaphysical defense in Abhinavagupta’s Abhinavabhāratī and Locana, bridging dramaturgy with Buddhist, Sāṃkhya, and Advaita-Śaiva accounts of liberation.',
+        },
+        {
+          citation: 'Masson & Patwardhan (1969), Śāntarasa (Pt. 2: Defining Peace as Aesthetic Emotion)',
+          simpleTakeaway:
+            'Critics protested that peace is simply the absence of feeling—like a blank wall, so how can an actor perform it? Masson and Patwardhan explain Abhinavagupta’s clever answer: śāntarasa is not numb boredom; it is active serenity rooted in clarity (tattvajñāna), felt when frantic worldly cravings finally settle down.',
+          deepInsight:
+            'Examining the sthāyibhāva problem for śāntarasa, Masson and Patwardhan trace Abhinavagupta’s rejection of crude nirveda (disgust/despondency) in favor of śama or ātmasvarūpa (self-knowledge). They show how peace functions both as a distinct ninth rasa and as the foundational substrate (prakṛti) from which the eight worldly rasas rise and subside.',
+        },
+        {
+          citation: 'Masson & Patwardhan (1969), Śāntarasa (Pt. 3: Abhinavagupta’s Theory of Relish)',
+          simpleTakeaway:
+            'Watching a tragic play never gives you real bruises, yet it feels deeply real. How? Abhinavagupta explained that theatrical cues suspend your ordinary selfish ego—suddenly you are not worrying about your bills or personal grudges; you are simply witnessing universal human love, fear, or courage shining clearly before consciousness.',
+          deepInsight:
+            'Continuing their analysis of Abhinavagupta’s aesthetic psychology, Masson and Patwardhan unpack camatkāra (delighted wonder) and vītarāga empathy, demonstrating how artistic form removes seven psychological obstacles (vighnas) to immersive contemplation, allowing even painful worldly experiences like grief (karuṇa) to yield unclouded aesthetic bliss.',
+        },
+        {
+          citation: 'Masson & Patwardhan (1969), Śāntarasa (Pt. 4: Philosophy of Aesthetics & Liberation)',
+          simpleTakeaway:
+            'Does enjoying great theatre actually make you a wiser person, or just give you a pleasant evening out? Abhinavagupta takes a balanced middle path: aesthetic bliss (rasāsvāda) is the "twin brother" of spiritual realization—giving us a temporary taste of ego-free freedom—even though lasting liberation still needs steady real-world insight.',
+          deepInsight:
+            'In exploring Abhinavagupta’s broader philosophy of aesthetics, the authors distinguish fleeting artistic ecstasy (rasāsvāda) from permanent mystical liberation (brahmāsvāda). While sharing the structure of non-dual, obstacle-free awareness, aesthetic experience remains dependent on sensory stimulants (vibhāvas) and ends when the curtain drops.',
+        },
+        {
+          citation: 'Masson & Patwardhan (1969), Śāntarasa (Pt. 5: BORI Textual Synthesis, p. 73)',
+          simpleTakeaway:
+            'Bringing their careful translation and notes together, Masson and Patwardhan show that the Mahābhārata itself—long, tragic, and full of war—was read by Indian critics as a masterpiece of śāntarasa: its battles gradually exhaust ambition until the reader tastes quiet detachment at the end. Philosophy and storytelling belong together.',
+          deepInsight:
+            'Concluding the BORI edition (including p. 73’s pivotal textual analysis), Masson and Patwardhan demonstrate how Ānandavardhana and Abhinavagupta established śāntarasa as the governing aesthetic dominant (aṅgī rasa) of the Mahābhārata—transforming epic narrative closure into an experiential pedagogy of non-attachment and compassion.',
+        },
+        {
+          citation: 'Gnoli (1968), The Aesthetic Experience According to Abhinavagupta (pp. 1–78)',
+          simpleTakeaway:
+            'If you ever wanted a front-row seat to Abhinavagupta’s own famous commentary translated cleanly into English, Gnoli provides it. Across these crisp pages, you watch Abhinavagupta refute older theories—arguing rasa is not passively copied, guessed, or manufactured like a pot, but revealed inside the sensitive spectator’s (sahṛdaya’s) awakened heart.',
+          deepInsight:
+            'Gnoli translates and annotates the celebrated Abhinavabhāratī commentary on Bharata’s Rasa-sūtra, detailing Abhinavagupta’s dialectical critique of Lollaṭa (production), Śaṅkuka (inference), and Bhaṭṭa Nāyaka (bhāvakatva/bhojakatva), culminating in his own Kashmir Śaiva synthesis of abhivyakti (manifestation) within the attuned spectator (sahṛdaya).',
+        },
+        {
+          citation: 'Practical Activity 1: Practice of Abhinaya, Gestures, Vocal, Instruments & Footwork',
+          simpleTakeaway:
+            'Theory clicks the moment your own body tries it. In this studio session, you move from reading about emotion to physically expressing the nine rasas through hand mudrās, eye movements, voice tone, steady beats, and footwork—discovering firsthand how posture and breath immediately shift what an audience feels.',
+          deepInsight:
+            'Operationalizing Bharata’s fourfold abhinaya (āṅgika, vācika, āhārya, sāttvika), this practicum trains kinesthetic awareness of how micro-gestures, vocal pitch modulation, and tāla-governed footwork serve as concrete vibhāva-anubhāva vehicles capable of evoking shared sthāyibhāvas without degenerating into uncontrolled private emotion.',
+        },
+        {
+          citation: 'Practical Activity 2: How to Use Melodies',
+          simpleTakeaway:
+            'Try pairing a cheerful bouncy tune with a sad farewell scene—it feels instantly awkward! Here you experiment directly with how different musical scales (svaras and rāgas) color mood, learning to choose gentle, heroic, suspenseful, or peaceful melodic phrases that lift spoken dialogue and bodily gesture into vivid emotional atmosphere.',
+          deepInsight:
+            'Drawing on Nāṭyaśāstra Chapters 28–33, this workshop investigates sonic-affective correspondence: testing how specific microtonal intervals, melodic contours (jāti/rāga), and tempo shifts reinforce dramatic bhāvas (such as vīra heroism versus karuṇa pathos) and guide audience attention across transitions.',
+        },
+        {
+          citation: 'Practical Activity 3: Practice of Abhinaya',
+          simpleTakeaway:
+            'Great acting is not shouting louder; it is making silent inner feeling visible in a flicker of the eyes or a slight pause. In this focused abhinaya drill, students practice switching cleanly between subtle emotions—like quiet tenderness, sudden surprise, and calm courage—so every movement carries clear meaning.',
+          deepInsight:
+            'Concentrating on sāttvika and āṅgika abhinaya, this practicum isolates involuntary psychophysical markers (stambha, aśru, vaivarṇya) alongside stylized eye-glances (dṛṣṭi) and neck-head alignments, demonstrating how disciplined stylization achieves universalized aesthetic clarity (sādhāraṇīkaraṇa) over raw naturalistic mimicry.',
+        },
+        {
+          citation: 'Practical Activity 4: Discussion on Types of Theatre',
+          simpleTakeaway:
+            'Performing in a cozy intimate square room feels completely different from playing in a wide rectangular hall or an open courtyard. In this discussion session, you compare Bharata’s three classical theatre shapes (vikṛṣṭa, caturasra, tryaśra) and explore how seating, lighting, and closeness reshape the bond between actor and viewer.',
+          deepInsight:
+            'Analyzing Nāṭyaśāstra Chapter 2’s architectural typology—rectangular (vikṛṣṭa), square (caturasra), and triangular (tryaśra) prekṣāgṛhas scaled in cubits—this seminar connects physical acoustics, sightlines, and spatial proximity to audience immersion and the feasibility of subtle facial abhinaya.',
+        },
+        {
+          citation: 'Practical Activity 5: Practice of Rituals of the Nāṭya',
+          simpleTakeaway:
+            'Why did ancient performers sweep, bless, drum, and sing before the story ever began? Practicing the opening rituals (pūrvaraṅga) shows how deliberate warm-up ceremonies quiet nervous distractions, unite musicians and actors in one rhythm, and signal to the audience: "Leave daily noise behind—we are entering sacred story-space."',
+          deepInsight:
+            'Enacting elements of pūrvaraṅga (Nāṭyaśāstra Chs. 3–5), this activity examines preliminary ritual music, stage consecration, and nāndī invocation as liminal threshold practices that align performers’ collective attention and establish psychophysical readiness for non-ordinary aesthetic perception.',
+        },
+        {
+          citation: 'Practical Activity 6: Divisions of Stage and Practice of All Types of Instruments',
+          simpleTakeaway:
+            'On an ancient Indian stage, stepping toward one corner could mean entering a forest while another spot meant a palace—saving heavy scenery! Here you map out those stage zones (kakṣyā) while trying out the four instrument families (strings, wind, drums, and metal chimes) to hear how sound and space collaborate.',
+          deepInsight:
+            'Combining spatial semiotic mapping (kakṣyā-vibhāga, Ch. 13) with hands-on exploration of the fourfold ātodya organology (tata, suṣira, avanaddha, ghana), this session demonstrates how conventionalized stage geography and timbral contrast collaboratively construct imagined worlds without realistic illusionism.',
+        },
+        {
+          citation: 'Practical Activity 7: Discussion on the Construction of the Plot',
+          simpleTakeaway:
+            'Every gripping story—from an ancient Sanskrit drama to a modern movie—needs a seed, rising twists, hurdles, and a satisfying payoff. Analyzing Bharata’s plot blueprints (sandhis and avasthās), you break down favorite stories step by step to see why sloppy pacing bores viewers while balanced structure delivers genuine emotional payoff.',
+          deepInsight:
+            'Applying Nāṭyaśāstra Chapters 19–21, this analytical workshop maps the five causal plot elements (arthaprakṛti), five dramatic stages of action (avasthā), and five structural junctures (sandhi), evaluating how organic narrative causality sustains dominant rasa (aṅgī rasa) without structural clutter.',
+        },
+        {
+          citation: 'Practical Activity 8: Detailed Analysis of Costume, Make-Up & Moulds',
+          simpleTakeaway:
+            'Before an actor says "hello," their clothes, colors, jewelry, and crown already tell the crowd who they are—a gentle sage, a hot-headed warrior, or a comic trickster. Examining āhārya (external visual craft), you analyze how fabrics, face paint, and light stage props (pusta) communicate character instantly from across the room.',
+          deepInsight:
+            'Investigating āhārya abhinaya (Nāṭyaśāstra Chs. 21–23, 26), this practicum examines semiotic color-coding in makeup (aṅgaracanā), symbolic costume conventions, and lightweight prop construction (pusta), illustrating how visual stylization externalizes inner temperament (bhāva) and anchors dramatic genre.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',

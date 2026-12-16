@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Philosophy of Humour',
   guideWords: 'INCONGRUITY — ETHICISM — HĀSYA & THE ABSURD',
   orientation: {
+    simpleOverview:
+      'Why do humans laugh—and why do philosophers care about something as playful as a punchline? Far from being a trivial distraction, humour reveals what we value, fear, notice, and judge as fair. This course invites you into the philosophy of humour from ancient Greece and classical India to modern stand-up and existential crisis. First, we test the three classic explanations of why jokes work: feeling superior, releasing pent-up tension, and spotting surprising mismatches. Next, we tackle ethics—when does laughing punch up versus cross into cruelty? We then explore India’s rich comic traditions (hāsya rasa and satirical farce) alongside Daoist and Buddhist irony, before asking how humour helps us face life’s deepest absurdities.',
     whatIsIt:
       '**Philosophy of Humour (`DU DSE 20`, 4 Credits, New in NEP 2025–26)** treats laughter, wit, comedy, irony, and the absurd not as frivolous distractions from serious thought, **but as privileged windows into human cognition, moral responsibility, aesthetic judgment, social critique, and existential survival**. Spanning Western classical and analytic aesthetics (*Plato, Thomas Hobbes, Immanuel Kant, Arthur Schopenhauer, Sigmund Freud, John Morreall, Noël Carroll, Simon Critchley, Berys Gaut, Ronald de Sousa, Henri Bergson, Linda Hutcheon*) alongside classical Indian dramaturgy and Asian philosophical traditions (*Bharata Muni’s Nāṭyaśāstra, Abhinavagupta, Mahendravarman I’s Mattavilāsa Prahasana, Daoism, Zen, and Madhyamaka Buddhism via Jay L. Garfield*) before closing with existential therapeutics (*Søren Kierkegaard, Albert Camus, Viktor Frankl, Lydia Amir*), DSE 20 asks a deceptively radical question: **why does a creature acutely aware of mortality, error, and injustice burst into laughter?**',
     whyItMatters:
@@ -58,6 +60,52 @@ const suite: CourseStudySuite = {
       unitTitle: 'Theories of Humour',
       whatThisUnitCovers:
         'Examines why humour warrants sustained philosophical scrutiny alongside the four classical and contemporary explanatory paradigms—**Superiority & Inferiority (`Plato, Hobbes, Solomon/Morreall`)**, **Play & Relief (`Morreall 2009, Freud 1960/2003`)**, and **Incongruity (`Kant, Schopenhauer, Carroll 2014, Critchley 2002`)**.',
+      simpleIntro:
+        'Think of the last time you burst out laughing—maybe someone slipped gently without getting hurt, a friend told a dark joke in a tense room, or a pun twisted two unrelated ideas together. Why did your body react with laughter? This unit maps the three major philosophical theories of humour. Superiority Theory (Plato, Hobbes) says we laugh when we feel suddenly above someone else’s slip. Relief Theory (Freud) views laughter as a pressure valve releasing forbidden nervous energy. Incongruity Theory (Kant, Schopenhauer, Carroll, Critchley) explains humour as the playful delight of seeing our expectations delightfully tripped up.',
+      readingGuides: [
+        {
+          citation: 'Morreall, J. (2009) — Comic Relief (Chs. 1 & 2)',
+          simpleTakeaway:
+            'Why did philosophers historically distrust laughter as childish or cruel? John Morreall surveys the classic Superiority, Relief, and Incongruity theories, then argues that humour evolved as a form of playful mental disengagement—letting us enjoy surprises safely instead of panicking or fighting.',
+          deepInsight:
+            'Morreall systematizes the three canonical theories of humour, exposing Superiority and Relief theories’ narrow scope before defending a cognitive-affective Play Theory linking incongruity enjoyment to evolutionary flexibility.',
+        },
+        {
+          citation: 'Plato (1997) — Philebus (in Complete Works)',
+          simpleTakeaway:
+            'Why does watching a pompous friend brag and embarrass himself feel strangely amusing yet slightly guilty? Plato observes that comedy mixes pleasure with subtle malice—we enjoy laughing at ignorant self-conceit in harmless people, which is why Plato warned guardians against losing dignity through excess laughter.',
+          deepInsight:
+            'In Philebus (48a–50b), Plato pioneers the Superiority Theory by analyzing the comic as a mixed pleasure-pain emotion rooted in benign malice (phthonos) directed at powerless self-ignorance.',
+        },
+        {
+          citation: 'Freud, S. (2003) — The Joke and Its Relation to the Unconscious',
+          simpleTakeaway:
+            'Ever wonder why people make edgy jokes about taboo topics like death, authority, or sex? Freud argues that polite society forces us to bottle up aggressive or forbidden impulses, and a clever joke sneaks past our inner censor, letting out saved mental energy in a burst of laughter.',
+          deepInsight:
+            'Freud develops a psychoanalytic Relief Theory comparing joke-work (condensation, displacement, double meaning) to dream-work, explaining tendentious humour as an economy of psychic expenditure in inhibition.',
+        },
+        {
+          citation: 'Freud, S. (1960) — Jokes and Their Relation to the Unconscious (Ch. IV)',
+          simpleTakeaway:
+            'In this key chapter, Freud asks why innocent wordplay feels fun even without naughty themes. Just like children delighting in rhyming nonsense before schoolteachers insist on strict sense, adult wordplay briefly frees our minds from heavy logical rules—giving us a burst of pure mental pleasure.',
+          deepInsight:
+            'Freud’s Chapter IV traces the psychogenesis of jokes from playful infantile experimentation with words and nonsense to adult jest, separating the mechanical pleasure of technique from libidinal or hostile relief.',
+        },
+        {
+          citation: 'Carroll, N. (2014) — Humour: A Very Short Introduction (Chs. 1–2)',
+          simpleTakeaway:
+            'Suppose a solemn judge slips on a banana peel—that clash between dignity and clumsiness is funny, whereas a brutal car crash is horrifying. Noël Carroll sharpens Incongruity Theory by explaining that comic amusement requires spotting a surprising mismatch in a safe, playful, non-threatening frame.',
+          deepInsight:
+            'Carroll refines Incongruity Theory into comic amusement: perceived incongruity (deviation from standard norms or categories) coupled with an absence of intense anxiety, threat, or moral outrage.',
+        },
+        {
+          citation: 'Critchley, S. (2002) — On Humour (Ch. 1)',
+          simpleTakeaway:
+            'Jokes often sound bizarre if you explain them to a visitor from another planet because they depend on shared local habits. Simon Critchley shows how humour briefly turns our ordinary world upside down—revealing what is strange about our own customs and reminding us gently of human limits.',
+          deepInsight:
+            'Critchley develops a phenomenological account of humour as sensus communis disrupted—an experiential disjunction between expectation and reality that defamiliarizes everyday practices and exposes human finitude.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -197,6 +245,45 @@ const suite: CourseStudySuite = {
       unitTitle: 'The Ethics and Limits of Humour',
       whatThisUnitCovers:
         'Analyzes when humour becomes morally culpable, how ethical defects alter comic merit, and how laughter disciplines or subverts power via **Berys Gaut (2003)** (*Ethicism vs. Moralism/Amoralism*), **Ronald de Sousa (1987, Ch. 11)** (*phthonic jokes*), **Henri Bergson (2007)** (*social corrective*), **Linda Hutcheon (1994, Ch. 2)** (*politics of irony*), and **Viktor Frankl (2006, pp. 62–65)**.',
+      simpleIntro:
+        'It’s just a joke!—people often say that right after a remark stings. So when is a joke genuinely harmless, and when does humour cross an ethical line? This unit tackles the morality and social power of comedy. Berys Gaut asks whether a morally ugly punchline makes a joke worse as a joke (ethicism) or whether funny and good live in separate worlds. Ronald de Sousa examines why laughing at cruel stereotypes reveals real character endorsement, Henri Bergson portrays laughter as society’s corrective nudge against rigid habits, and Linda Hutcheon and Viktor Frankl weigh irony’s political edge against humour’s healing resilience.',
+      readingGuides: [
+        {
+          citation: 'Gaut, B. (2003) — Just Joking: The Ethics and Aesthetics of Humour',
+          simpleTakeaway:
+            'Can a racist or cruel joke still be genuinely funny, or does its cruelty spoil the comedy itself? Berys Gaut argues for ethicism: because jokes ask us to share an attitude, a joke that depends on an unfair, nasty attitude fails both morally and aesthetically when a fair-minded listener cannot play along.',
+          deepInsight:
+            'Gaut defends ethicism against amoralism and immoralism in aesthetics of humour, arguing via the merited-response argument that morally defective attitudes prescribed by a joke constitute genuine artistic-comic flaws.',
+        },
+        {
+          citation: 'de Sousa, R. (1987) — The Rationality of Emotion (Ch. 11: When Is It Wrong to Laugh?)',
+          simpleTakeaway:
+            'Why can you chuckle at a dark joke about a fictional villain, yet freeze when someone tells a demeaning joke at a marginalized person’s expense? Ronald de Sousa argues that laughing at certain jokes only works if you actually buy into the demeaning assumption—which exposes real endorsement, not mere pretend play.',
+          deepInsight:
+            'de Sousa distinguishes hypothetical (non-endorsed) suspension of belief from phthonic endorsement: jokes grounded in malicious stereotypes require genuine attitudinal complicity, rendering laughter morally culpable.',
+        },
+        {
+          citation: 'Frankl, V. E. (2006) — Man’s Search for Meaning (pp. 62–65)',
+          simpleTakeaway:
+            'Even inside the horrors of Nazi concentration camps, Viktor Frankl and fellow prisoners deliberately shared grim jokes to stay sane for five more minutes. Frankl calls humour one of the soul’s weapons—a way to step slightly outside unbearable pain and keep human freedom alive.',
+          deepInsight:
+            'Frankl grounds humour therapeutically in self-detachment—the uniquely human capacity to gain existential distance from extreme suffering—establishing comic perspective as a protective factor in logotherapy.',
+        },
+        {
+          citation: 'Bergson, H. (2007) — Laughter: An Essay on the Meaning of the Comic',
+          simpleTakeaway:
+            'Why is it funny when someone keeps walking straight into a lamppost while staring at their phone? Henri Bergson argues we laugh whenever a living, adaptable human acts like a stiff wind-up machine. Society uses laughter as a gentle social whip to nudge rigid people back into flexible living.',
+          deepInsight:
+            'Bergson defines the comic as the mechanical encrusted upon the living (raideur), analyzing laughter as an emotionally detached, collective social corrective enforcing adaptive vitality over automatism.',
+        },
+        {
+          citation: 'Hutcheon, L. (1994) — Irony’s Edge (Ch. 2)',
+          simpleTakeaway:
+            'Saying Great weather! during a downpour is simple irony—but political irony can cut deeply, and audiences do not always read it the same way. Linda Hutcheon shows that irony always carries an edge: it builds cozy insider communities while risking misunderstanding or exclusion for outsiders.',
+          deepInsight:
+            'Hutcheon theorizes irony’s transideological politics and discursive communities, showing how ironic meaning arises between the said and unsaid in ways that can equally subvert hierarchy or reinforce elite exclusion.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -336,6 +423,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Humour in Indian and Asian Philosophical Traditions',
       whatThisUnitCovers:
         'Explores classical Indian aesthetic psychology and political satire alongside East Asian and Buddhist paradox-wit via **Bharata Muni’s *Nāṭyaśāstra* (`Ghosh trans. Vol. 1 pp. 108–112`)** and **Abhinavagupta**, **Mahendravarman I’s *Mattavilāsa Prahasana* (`Lockwood & Bhat 1981`)**, and **Jay L. Garfield’s (2015, Ch. 9 pp. 267–297)** analysis of **Zen, Daoism, and Buddhist irony**.',
+      simpleIntro:
+        'Philosophy of humour did not belong only to Athens or Paris. Across South and East Asia, playwrights, aestheticians, and Zen or Daoist sages used comedy to poke holes in solemnity and point toward deeper wisdom. This unit explores three rich Asian traditions: Bharata Muni’s Nāṭyaśāstra, which treats hāsya rasa (the shared aesthetic flavor of laughter) as a fine art; King Mahendravarman I’s hilarious seventh-century farce Mattavilāsa Prahasana, which skewers pompous monks and corrupt judges; and Jay Garfield’s study of how Daoist, Zen, and Buddhist masters use absurd paradox and gentle irony to shake us awake.',
+      readingGuides: [
+        {
+          citation: 'Bharata Muni (1996) — Nāṭyaśāstra (Vol. 1, pp. 108–112: Hāsya Rasa)',
+          simpleTakeaway:
+            'Classical Indian drama theory treats laughter not as cheap distraction, but as one of the eight great emotional flavors (rasas) of art. Bharata Muni carefully classifies smiles, chuckles, and belly laughs—from refined amusement to silly slapstick—showing how comedy springs from mismatched clothes, speech, or manners.',
+          deepInsight:
+            'Bharata’s rasa aesthetics categorizes hāsya (derived from hāsa sthāyibhāva and anchored in śṛṅgāra parody) into six graded physical expressions across social registers, grounding comic incongruity in theatrical relish (rasāsvāda).',
+        },
+        {
+          citation: 'Mahendravarman I (1981) — Mattavilāsa Prahasana (The Farce of Drunken Sport)',
+          simpleTakeaway:
+            'Imagine a tipsy religious ascetic losing his beloved skull-bowl, accusing a passing Buddhist monk of stealing it, and arguing before a foolish magistrate—only for a stray dog to turn up with it! This brisk seventh-century Sanskrit farce uses slapstick comedy to mock religious hypocrisy and rigid self-importance.',
+          deepInsight:
+            'Mahendravarman’s one-act prahasana deploys carnivalesque satire against sectarian vanity (Kāpālika, Śākya-bhikṣu, and Pāśupata tropes) and judicial venality, showcasing classical Sanskrit comedy’s capacity for institutional critique.',
+        },
+        {
+          citation: 'Garfield, J. L. (2015) — Engaging Buddhism (Ch. 9: Paradox, Humor, and Irony)',
+          simpleTakeaway:
+            'Why do Zen masters answer deadly serious questions with funny nonsense, or Daoist stories laugh at overly clever scholars? Jay Garfield shows that when words trap us in rigid concepts, paradox and cosmic irony gently pop our illusions—using a smile to reveal truths too fluid for stiff lectures.',
+          deepInsight:
+            'Garfield analyzes how Buddhist prasaṅga reductio, Zen kōans, and Daoist irony function as philosophical therapy—disrupting reified conceptual clinging (prapañca) through humorous self-subversion rather than mere logical skepticism.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -477,6 +589,38 @@ const suite: CourseStudySuite = {
       unitTitle: 'Humour, Meaning, and the Absurd',
       whatThisUnitCovers:
         'Culminates DSE 20 by confronting mortality, suffering, and cosmic silence through **Existentialist Humour (`Albert Camus 1955`, `Søren Kierkegaard`)**, **Logotherapeutic Self-Detachment (`Viktor Frankl 2006, pp. 62–65`)**, **Philosophical Practice (`Lydia Amir 2015, pp. 97–128`)**, and **The Existential & Ethical Limits of Humour**.',
+      simpleIntro:
+        'Life can feel deeply absurd: we search desperately for lasting meaning in a vast, silent universe, and we still lose people we love or face unfairness. Should that make us bitter, or can humour help us live bravely anyway? This final unit brings humour face to face with life’s biggest existential questions. We read Albert Camus on keeping lucidity and joy even in an absurd world (like Sisyphus smiling beside his boulder), revisit Viktor Frankl on humour as inner freedom under extreme hardship, and learn from Lydia Amir how philosophical humour helps us accept our flaws without despair.',
+      readingGuides: [
+        {
+          citation: 'Camus, A. (1955) — The Myth of Sisyphus (Absurdity & Lucid Revolt)',
+          simpleTakeaway:
+            'In Greek myth, Sisyphus is cursed to roll a heavy boulder uphill forever only to watch it roll back down. Camus uses this stark image for human life: the universe offers no built-in cosmic script, yet instead of giving up in gloom, we can face the absurdity with clear eyes, humor, and defiant joy.',
+          deepInsight:
+            'Camus defines the Absurd as the confrontation between human longing for unified meaning and the world’s unreasonable silence, advocating lucid revolt and ironic freedom over philosophical suicide.',
+        },
+        {
+          citation: 'Camus, A. (1955) — The Myth of Sisyphus (Conclusion: Imagining Sisyphus Happy)',
+          simpleTakeaway:
+            'Why does Camus famously end by saying we must imagine Sisyphus happy? Once Sisyphus stops begging for fake guarantees and owns his struggle, every step back down the mountain belongs to him. A quiet, ironic courage lets us embrace an imperfect, finite life wholeheartedly.',
+          deepInsight:
+            'The concluding essay transforms absurd consciousness into affirmative tragedy—paralleling comic detachment in rejecting teleological consolation while reclaiming immanent dignity and vitality.',
+        },
+        {
+          citation: 'Frankl, V. E. (2006) — Man’s Search for Meaning (pp. 62–65: Humour & Self-Detachment)',
+          simpleTakeaway:
+            'Revisiting Frankl alongside existentialism highlights how humour works differently from bitter cynicism. By playfully stepping back from our own panicked ego, humour turns crushing pressure into something we can look straight in the eye—proving we still possess an inner space nobody can take away.',
+          deepInsight:
+            'Read against Camus’s absurdism, Frankl’s logotherapeutic self-detachment demonstrates how humour operationalizes existential freedom, converting tragic absurdity into meaningful ethical resilience.',
+        },
+        {
+          citation: 'Amir, L. (2015) — The Tragic Sense of the Good Life (Homo Risibilis)',
+          simpleTakeaway:
+            'Humans are not just thinkers—we are Homo risibilis, the laughing animal capable of seeing our own contradictions. Lydia Amir shows how philosophical humour avoids both naive optimism and bleak despair, teaching us to smile gently at our weaknesses while striving to live wisely and kindly.',
+          deepInsight:
+            'Amir synthesizes Shaftesbury, Kierkegaard, Santayana, and Nietzsche into a philosophical-practice model of Homo risibilis, using self-directed redemptive humour to resolve the tragic conflict between ideal aspiration and human finitude.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

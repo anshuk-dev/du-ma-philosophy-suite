@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'AI Ethics',
   guideWords: 'MORAL STATUS — ALGORITHMIC ETHICS — DESIGN JUSTICE',
   orientation: {
+    simpleOverview:
+      'Every time a map reroutes your commute, an algorithm filters a job application, or an app nudges you to keep scrolling, hidden software is making choices that touch human lives. AI Ethics asks how we should design, judge, and govern these systems so they serve human dignity rather than quietly undermining it. First, you demystify what machine learning actually does—separating hype from reality—and ask whether AI could ever deserve moral standing. Next, you examine why polished corporate AI ethics codes often fail in practice. You then compare two hands-on design philosophies—Value Sensitive Design and Design Justice—before investigating dark patterns, biased datasets, and self-driving car responsibility.',
     whatIsIt:
       '**AI Ethics (`DU GE 11`, 4 Credits, New in NEP 2025–26)** investigates the philosophical, normative, socio-technical, and phenomenological questions emerging at the **Society–Institutions–Human–Environment–Mind–Machine interface**. Rather than treating Artificial Intelligence merely as neutral engineering or science-fiction speculation, this course systematically bridges technical reality (`Big Data, Machine Learning, Deep Learning`) with philosophical inquiry: *What counts as “intelligence” in AI? Can artificial systems hold moral status? Why do abstract ethics codes frequently fail to govern real algorithms? How do Value Sensitive Design and intersectional Design Justice reshape power? And what happens to human autonomy, justice, and lived experience when dark patterns, predictive policing models, autonomous vehicles, and biased facial classifiers mediate everyday life?*',
     whyItMatters:
@@ -59,6 +61,31 @@ const suite: CourseStudySuite = {
         'Artificial Intelligence and Its Moral Status: What AI Does, How It Works, and Why It Matters Ethically',
       whatThisUnitCovers:
         'Introduces the philosophy of Artificial Intelligence (`Müller 2025`), demystifies Big Data, Machine Learning, and Deep Learning against **technochauvinism** (`Broussard 2018, pp. 87–121`), and compares paradigmatic Science and Technology Studies (`STS`) approaches to the **moral status of AI** (`Redaelli 2023`).',
+      simpleIntro:
+        'News headlines swing wildly between calling AI a magic mind and calling it a looming apocalypse. Before we can judge AI ethically, we have to see clearly what it is and what it is not. This unit strips away science-fiction myths. You explore how Vincent Müller maps the philosophical questions behind AI, how Meredith Broussard exposes the limits of machine learning in messy real-world settings, and how Riccardo Redaelli asks when—if ever—a machine might deserve moral consideration of its own.',
+      readingGuides: [
+        {
+          citation: 'Vincent C. Müller (2025), Philosophy of AI: A Structured Overview',
+          simpleTakeaway:
+            'Müller gives you a clear roadmap of the whole field: what counts as intelligence, how modern statistical AI differs from older rule-based programs, and why ethical questions like privacy, fairness, and accountability matter right now—not just in distant sci-fi futures.',
+          deepInsight:
+            'Müller distinguishes symbolic (GOFAI) and sub-symbolic/connectionist paradigms while clarifying the conceptual gap between narrow task optimization and general agency. He situates AI ethics across immediate socio-technical harms, opacity, and long-term questions of machine autonomy and moral patiency.',
+        },
+        {
+          citation: 'Meredith Broussard (2018), Machine Learning: The DL on ML',
+          simpleTakeaway:
+            'Broussard warns against technochauvinism—the mistaken belief that software is always smarter or fairer than humans. Using real examples like crash-test simulations and predictive software, she shows that machine learning is basically pattern-spotting math on past data, which breaks down whenever the world changes or turns messy.',
+          deepInsight:
+            'Demystifying supervised learning and regression mechanics, Broussard argues that computational reductionism confuses mathematical tractability with social understanding. When training data encode historical prejudice or omit context, automated systems scale systemic error under an aura of quantitative objectivity.',
+        },
+        {
+          citation: 'Riccardo Redaelli (2023), Different Approaches to the Moral Status of AI',
+          simpleTakeaway:
+            'Should we treat a smart robot like a toaster, a pet, or a person? Redaelli compares two ways of answering: one checks whether the machine has inner traits like feelings or reason, while the other looks at the real-world relationships people already form with robots and care devices.',
+          deepInsight:
+            'Redaelli contrasts properties-based moral status frameworks (grounded in sentience, agency, or consciousness) with relational Science and Technology Studies (STS) approaches (Gunkel, Coeckelbergh). While properties-based criteria face the problem of other minds, relational accounts highlight social situatedness yet risk anthropocentric projection.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -208,6 +235,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Normative and Meta-Normative Dimensions of AI Ethics',
       whatThisUnitCovers:
         'Examines how abstract moral ideals translate into governance through **Paula Boddington’s (2017)** analysis of AI codes of ethics, **Mike Ananny’s (2016)** socio-technical ethics of algorithms (`convening, observation, probability, timeliness`), and **Thilo Hagendorff’s (2020)** meta-ethical evaluation of AI guidelines.',
+      simpleIntro:
+        'Tech companies love publishing glossy AI ethics pledges promising fairness, transparency, and safety. Yet harmful algorithms keep shipping anyway. Why is there such a gap between nice-sounding rules and real-world behavior? This unit examines the deeper moral logic of AI rules. Paula Boddington explains what a serious AI code requires, Mike Ananny asks how we hold shifting algorithms accountable when nobody sees the whole system at once, and Thilo Hagendorff diagnoses ethics washing—when checklists replace genuine moral courage.',
+      readingGuides: [
+        {
+          citation: 'Paula Boddington (2017), Towards a Code of Ethics for Artificial Intelligence',
+          simpleTakeaway:
+            'Writing an ethics code for AI is much harder than writing one for doctors or lawyers, because AI crosses borders, updates fast, and lacks a single shared profession. Boddington asks who should write these rules, how to handle trade-offs, and how to make principles stick in real engineering teams.',
+          deepInsight:
+            'Boddington analyzes the meta-normative architecture of professional codes—distinguishing aspirational values from enforceable rules. She highlights structural challenges unique to AI: distributed responsibility, rapid capability shifts, and the difficulty of translating vague principles like transparency into operational engineering constraints.',
+        },
+        {
+          citation: 'Mike Ananny (2016), Toward an Ethics of Algorithms',
+          simpleTakeaway:
+            'An algorithm is not a static tool like a hammer; it is a living network of code, data, designers, and users reacting in real time. Ananny argues that judging algorithms fairly means watching how they gather people together, what they measure, how they predict odds, and when they act.',
+          deepInsight:
+            'Drawing on STS and media theory, Ananny shifts algorithmic ethics from isolated code inspection to socio-technical assemblages. Through four analytical dimensions—convening, observation, probability, and timeliness—he shows how accountability requires tracing networked power and temporal dynamics rather than seeking purely technical explainability.',
+        },
+        {
+          citation: 'Thilo Hagendorff (2020), The Ethics of AI Ethics: An Evaluation of Guidelines',
+          simpleTakeaway:
+            'Hagendorff reviews dozens of major AI ethics guidelines and finds a sobering pattern: almost all mention fairness and privacy, yet almost none have teeth to punish violations. Without binding rules or character-driven engineering culture, ethics guidelines easily turn into harmless PR stunts—ethics washing.',
+          deepInsight:
+            'In a meta-ethical critique of deontological and checklist-driven AI governance, Hagendorff documents the enforceability gap across 22 major guidelines. He advocates complementing institutional regulation with virtue ethics, cultivating moral sensitivity and conscientious refusal among practitioners working inside profit-driven development pipelines.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -356,6 +408,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Approaches to Responsible AI',
       whatThisUnitCovers:
         'Contrasts proactive engineering integration of human values via **Value Sensitive Design (`VSD`)** (`Friedman, Kahn & Borning 2002`) with structural power redistribution and intersectional feminism in **Design Justice** (`Costanza-Chock 2018`).',
+      simpleIntro:
+        'If ethics cannot stay trapped in lofty mission statements, it has to enter the blueprint room where software gets built. This unit compares two influential ways to build technology responsibly from day one. Value Sensitive Design asks engineers to identify human values early and weave them thoughtfully into software architecture. Design Justice pushes even further, asking a sharper political question: who gets to sit at the design table in the first place, and who pays the price when a system goes wrong?',
+      readingGuides: [
+        {
+          citation: 'Sasha Costanza-Chock (2018), Design Justice',
+          simpleTakeaway:
+            'Standard design often builds for an imaginary average user, leaving out women, disabled people, or marginalized communities. Costanza-Chock argues that true justice means letting the people most affected by a technology lead its design—not merely inviting them for feedback after decisions are already locked in.',
+          deepInsight:
+            'Rooted in Black feminist intersectionality and participatory action research, Design Justice interrogates how the matrix of domination (Patricia Hill Collins) becomes materialized in technical artifacts. It challenges neutral-user assumptions in human-computer interaction, demanding structural redistribution of design power and accountability.',
+        },
+        {
+          citation: 'Friedman, Kahn & Borning (2002), Value Sensitive Design',
+          simpleTakeaway:
+            'Every app already nudges human behavior—for instance, whether a browser hides or highlights privacy settings. Value Sensitive Design gives engineers a three-part method (studying ethics, interviewing users, and tweaking technical features) so values like privacy, trust, and autonomy are built in deliberately rather than by accident.',
+          deepInsight:
+            'Value Sensitive Design (VSD) proposes an interactional stance between technological determinism and pure social constructivism via a tripartite methodology: conceptual, empirical, and technical investigations. Critics note that without explicit power analysis, VSD can struggle to adjudicate irreconcilable value conflicts between corporate and public stakeholders.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -504,6 +574,38 @@ const suite: CourseStudySuite = {
       unitTitle: 'Human-Machine Interface: Designing Systems for Human Flourishing',
       whatThisUnitCovers:
         'Applies ethical, structural, phenomenological, and intersectional analysis to real human–machine interfaces: **deceptive dark patterns** (`Gray & Mildner 2023`), **big-data justice and feedback loops** (`O’Neil 2016, Ch. 5`), **moral phenomenology of self-driving cars** (`Coeckelbergh 2016`), and **intersectional accuracy disparities** in facial classification (`Buolamwini & Gebru 2018`).',
+      simpleIntro:
+        'Think about the last time an app made the cancel-subscription button tiny and gray while making the keep-paying button bright green, or when a map app gave you an uneasy feeling about who is really in charge. This final unit brings AI ethics down to everyday human experience. You examine deceptive dark patterns, feedback loops that punish already vulnerable neighborhoods, how self-driving cars reshape our sense of moral responsibility, and how facial recognition fails unevenly across race and gender.',
+      readingGuides: [
+        {
+          citation: 'Colin M. Gray & Thomas Mildner (2023), An Ontology of Dark Patterns',
+          simpleTakeaway:
+            'Have you ever tried to delete an account and wound up clicking through five guilt-tripping screens? Gray and Mildner map out these dark patterns—interface tricks built to manipulate your choices, waste your time, or grab data you never meant to share—giving designers and lawmakers clear names to stop them.',
+          deepInsight:
+            'Gray and Mildner construct a transdisciplinary taxonomy distinguishing high-level regulatory strategies from specific UI/UX manipulative patterns. By formalizing how interface architecture subverts informed consent and user autonomy, their ontology bridges human-computer interaction research, behavioral ethics, and consumer-protection law.',
+        },
+        {
+          citation: 'Cathy O’Neil (2016), Weapons of Math Destruction, Ch. 5: Civilian Casualties',
+          simpleTakeaway:
+            'When police algorithms send extra patrols to neighborhoods with more past arrests, officers naturally log more minor stops there—which feeds even higher risk scores back into the software. O’Neil shows how opaque big-data models create vicious cycles that harm poor communities while pretending to be neutral math.',
+          deepInsight:
+            'O’Neil dissects predictive policing and justice-risk scoring as Weapons of Math Destruction characterized by opacity, scale, and systemic damage. She demonstrates how proxy variables (e.g., zip codes, prior stops) generate self-fulfilling feedback loops that launder structural inequality into seemingly objective algorithmic probability.',
+        },
+        {
+          citation: 'Mark Coeckelbergh (2016), Responsibility and the Moral Phenomenology of Self-Driving Cars',
+          simpleTakeaway:
+            'In a regular car, your hands on the wheel make you feel clearly responsible for safety. In a self-driving car, sitting passively changes how agency feels—until a split-second emergency hits. Coeckelbergh studies how automation reshapes our lived experience of control and blurs who is morally on the hook.',
+          deepInsight:
+            'Moving beyond abstract trolley-problem thought experiments, Coeckelbergh applies postphenomenology and moral phenomenology to human–automation interaction. He argues that shared and shifting control creates dangerous responsibility gaps precisely because embodied attunement and moral agency evolve dynamically with technological mediation.',
+        },
+        {
+          citation: 'Joy Buolamwini & Timnit Gebru (2018), Gender Shades',
+          simpleTakeaway:
+            'Commercial face-recognition tools guessed lighter-skinned male faces almost flawlessly, yet failed dramatically on darker-skinned women—sometimes getting nearly one in three wrong. Buolamwini and Gebru proved that testing averages hides serious harm unless you check performance across overlapping groups like race and gender together.',
+          deepInsight:
+            'Operationalizing Kimberlé Crenshaw’s intersectionality in computer vision auditing, Buolamwini and Gebru exposed skewed benchmark datasets and subgroup error-rate disparities across commercial APIs. Their intersectional auditing methodology became foundational for algorithmic accountability, fairness metrics, and regulatory scrutiny of biometric surveillance.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

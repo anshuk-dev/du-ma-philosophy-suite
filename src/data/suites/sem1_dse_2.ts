@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Philosophy of Mind (Western)',
   guideWords: 'PHYSICALISM — CAUSATION — CONSCIOUSNESS',
   orientation: {
+    simpleOverview:
+      'Pinch your arm and you feel a sharp sting; listen to a favorite song and you feel sudden joy. Inside your skull, however, scientists only find electrical impulses and wet gray brain cells. Philosophy of Mind (Western) confronts one of life’s deepest puzzles: how do vivid feelings, beliefs, and conscious experiences fit inside a physical universe? First, we compare dualism (mind and body are distinct) with physicalism (everything is fundamentally physical), including computer-like functionalism. Next, we ask how thoughts can actually move your hand if physics already explains every muscle twitch. Then we meet two bold extremes: eliminativism (common-sense beliefs are flawed myths) and panpsychism (mind-like qualities exist everywhere). Finally, we weigh emergentism and quantum consciousness claims.',
     whatIsIt:
       'Philosophy of Mind (Western)—DU M.A. Elective DSE 2—tackles humanity’s most intimate enigma: **how conscious experience, beliefs, pains, and desires fit inside a physical universe governed by neurobiology and fundamental physics**. Spanning **Cartesian Dualism, Physicalism, Functionalism, Jaegwon Kim’s Mental Causation Exclusion Problem, Churchland’s Eliminativism, Russellian Panpsychism, Strong Emergentism, Searle’s Biological Naturalism, and Quantum-Consciousness debates**, this paper traces the full dialectical map of contemporary mind science.',
     whyItMatters:
@@ -58,6 +60,9 @@ const suite: CourseStudySuite = {
       unitTitle: 'Dualism and Physicalism',
       whatThisUnitCovers:
         'This unit maps the foundational battleground between **Dualism** and **Physicalism** via **Howard Robinson (2023)** (*SEP*: Substance vs. Property Dualism and classical arguments), **Andreas Elpidorou (2018)** (*Topoi*: **Hempel’s Dilemma**, Supervenience, and the definition of Physicalism), and **Jerry Fodor (1981)** (*Scientific American*: historic arc from dualism and behaviorism to functionalist software).',
+      simpleIntro:
+        'When you decide to lift a coffee cup, did an invisible non-physical mind push your physical arm, or is your mind simply your brain at work? This unit introduces the classic clash between dualism—the view championed since Descartes that mind and matter are fundamentally different—and physicalism, the modern view that everything rests on physical stuff. Using Howard Robinson’s map of dualisms, Andreas Elpidorou’s analysis of physicalism (and Hempel’s Dilemma: does ’physical’ mean today’s incomplete physics or some unknown future physics?), and Jerry Fodor’s classic survey, we trace how philosophers moved from behaviorism and brain-identity toward functionalism: treating the mind like software running on brain hardware.',
+      readingGuides: [],
       concepts: [
         {
           id: 'u1_c1',
@@ -187,6 +192,9 @@ const suite: CourseStudySuite = {
       unitTitle: 'The Nature of Mental States and Mental Causation',
       whatThisUnitCovers:
         'This unit dissects **what mental states are** and **whether non-reductive minds can actually cause physical bodily actions** through **Hilary Putnam’s** pathbreaking critiques (*"The Nature of Mental States"* & *"Brains and Behavior"* in Chalmers) and **Jaegwon Kim’s** classic **"The Many Problems of Mental Causation"** (*Mind in a Physical World*, 2000, pp. 28–56).',
+      simpleIntro:
+        'Suppose a Stoic ’Super-Spartan’ feels terrible pain inside yet never winces or cries out—does that prove mental states aren’t just outward behavior? Hilary Putnam thought so! He also pointed out multiple realizability: both humans (made of neurons) and hypothetical octopuses or silicon robots can feel pain or compute beliefs, proving mental states depend on functional roles rather than one specific brain chemical. Yet Jaegwon Kim raises a razor-sharp headache: if every physical movement in your arm already has a complete physical cause in your brain, what causal work is left for a non-reductive mental state without overstuffing reality? This is the famous exclusion problem of mental causation.',
+      readingGuides: [],
       concepts: [
         {
           id: 'u2_c1',
@@ -317,6 +325,9 @@ const suite: CourseStudySuite = {
       unitTitle: 'Eliminativism and Panpsychism',
       whatThisUnitCovers:
         'This unit explores two bold extremes born when both dualism and standard physicalism seem deadlocked: **Paul Churchland’s Eliminative Materialism** (*"The Evolving Fortunes of Eliminative Materialism"*, 2007, pp. 160–181—abandoning **Folk Psychology** like phlogiston for neurocomputational vectors) and **Philip Goff’s Panpsychism** (*"Panpsychism"*, *Blackwell Companion to Consciousness*, 2017, pp. 106–124—placing consciousness inside the intrinsic nature of physical matter while facing the **Combination Problem**).',
+      simpleIntro:
+        'Every day we say things like ’Maya opened the fridge because she believed milk was inside and desired tea.’ What if that entire everyday ’folk psychology’ is as mistaken as blaming fever on evil spirits? Paul Churchland’s eliminative materialism argues that future neuroscience may discard beliefs and desires altogether rather than neatly matching them to brain states. Moving in the exact opposite direction, Philip Goff defends panpsychism: perhaps Galileo left consciousness out when he stripped reality down to math, and basic matter itself carries simple proto-conscious qualities on the inside. Together, these bold extremes force us to rethink what science leaves out.',
+      readingGuides: [],
       concepts: [
         {
           id: 'u3_c1',
@@ -446,6 +457,9 @@ const suite: CourseStudySuite = {
       unitTitle: 'Emergentism and Approaches to the Study of Consciousness',
       whatThisUnitCovers:
         'This unit examines cutting-edge scientific and naturalistic approaches to consciousness: **Gerald Vision’s (2017)** rigorous taxonomy of **Emergentism** (*Weak vs. Strong Emergence* & **downward causation**), **John R. Searle’s (2007)** **Biological Naturalism** (*"Dualism Revisited"*, dismantling Descartes’s false *mental/physical* dichotomy to honor **first-person subjectivity** naturally inside brains), and **Valia Allori’s (2021)** philosophy-of-physics critique of **Quantum Mechanics and Consciousness**.',
+      simpleIntro:
+        'Water is wet and flows, even though no single hydrogen or oxygen atom is ’wet’ on its own. Could consciousness similarly emerge when billions of neurons interact in complex ways? Gerald Vision distinguishes modest ’weak’ emergence (surprising patterns explained by lower parts) from dramatic ’strong’ emergence (brand-new powers exerting downward causation back onto neurons). John Searle proposes biological naturalism: consciousness is simply a real biological feature caused by brain processes, much like digestion—neither mysterious ghost-dualism nor crude reductionism. Finally, Valia Allori tests trendy claims linking consciousness to quantum mechanics, separating genuine physics from speculative leaps.',
+      readingGuides: [],
       concepts: [
         {
           id: 'u4_c1',

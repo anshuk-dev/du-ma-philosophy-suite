@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+When someone claims "there is fire on the mountain because I see smoke," how do we know they are right—and when does an argument go wrong? Classical Indian logic (Nyaya and its Buddhist and Jain rivals) did not treat logic as an abstract puzzle detached from real life. It grew out of high-stakes public debates where thinkers had to explain what counts as reliable knowledge, how we infer hidden causes from visible clues, and how language hooks onto reality. Starting with the foundational Nyaya Sutra, this course examines perception, perceptual illusions, five-step reasoning, and classic fallacies. You then meet Buddhist logicians who ground inference in strict exclusion and momentariness, Jain thinkers who argue reality has many valid sides, and Navya-Nyaya masters who forged an ultra-precise logical vocabulary.
+
 **Indian Logic (`DU DSE 25 / CBCS PHIL 224`, 4 Credits)** investigates classical and neo-classical Indian *pramāṇa-śāstra* and *nyāya-vidyā*—not as isolated formal calculus divorced from knowledge, but as a rigorous, debate-tested science of valid cognition (*pramā*), inference (*anumāna*), perceptual error (*khyātivāda*), semantic exclusion (*apoha*), perspectival relativism (*anekāntavāda–syādvāda*), and relational meta-language (*Navya-Nyāya*). Tracing the arc from Vedic and Upaniṣadic disputations and Gautama’s *Nyāyasūtra* through Dignāga, Dharmakīrti, and Umāsvāti to Gaṅgeśa Upādhyāya’s *Tattvacintāmaṇi* and Raghunātha Śiromaṇi, the course reveals how rival Indian schools built competing architectures of reason, evidence, and public argumentation.
 
 ### Why It Matters
@@ -28,7 +32,19 @@ Classical Indian logic dissolves the artificial Western wall between formal vali
 
 ### Unit 1: Introduction to Indian Logic and Pramāṇa Theory
 
+#### Start Here — In Simple English (Basics)
+Imagine stepping into a classical Indian debate hall where rival schools challenge each other’s beliefs about knowledge and reality. Before anyone can win an argument, they must agree on the ground rules: what counts as valid evidence, and how should an honest debate be run? In this unit, we meet the Nyaya tradition, often called anviksiki—the science of critical inquiry. You learn the sixteen core categories of debate, the four trusted sources of knowledge (from direct perception to reliable testimony), and the crucial difference between seeking truth together versus trying to score cheap debating points.
+
 Traces the emergence and scope of Indian logic (*ānvīkṣikī* / *nyāya-vidyā*) from Vedic and Upaniṣadic dialectical questioning to systematic *pramāṇa* theory in Gautama’s *Nyāya Sūtra* (1.1.1–1.1.25), contextualized through S. C. Chatterjee (1950, pp. 1–113), B. K. Matilal & J. Ganeri (1998, pp. 1–55), and J. N. Mohanty (1998, pp. 113–125). Examines the 16 *padārthas*, the classification of Indian logical traditions by their accepted *pramāṇas*, and the typology of philosophical debates (*vāda*, *jalpa*, *vitaṇḍā*).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Nyāya Sūtra 1.1.1–1.1.25**
+  - *In Simple English:* These opening verses of Gautama’s Nyaya Sutra lay out the entire toolkit of rational inquiry. Gautama lists sixteen topics you need to master—from reliable sources of knowledge (perception, inference, comparison, and testimony) to how to spot tricks and fallacies—and insists that clear reasoning ultimately frees us from suffering caused by false beliefs.
+  - *Deeper Philosophical Point:* Nyāya Sūtra 1.1.1–25 establishes anviksiki as an epistemically grounded soteriology: knowing the sixteen padārthas—covering pramāṇas, prameyas, doubt (saṃśaya), purpose (prayojana), examples (dṛṣṭānta), and five-membered reasoning—eliminates mithyā-jñāna (false cognition) and anchors logical inquiry in realist epistemology rather than formal syntax alone.
+- **Chatterjee (1950), Matilal & Ganeri (1998) & Mohanty (1998)**
+  - *In Simple English:* These modern commentators decode how ancient Indian debates actually worked. Bimal Krishna Matilal highlights three distinct debate styles: honest truth-seeking (vada), competitive victory-seeking (jalpa), and pure spoiler attacks that tear down opponents without offering any view of your own (vitanda). Together, they show Indian logic as a living, reasoned dialogue.
+  - *Deeper Philosophical Point:* Chatterjee maps the systematic architecture of Nyāya pramāṇa theory, while Matilal, Ganeri, and Mohanty situate Indian logic within Upaniṣadic dialectics and eristic traditions—showing how debate typologies (vāda, jalpa, vitaṇḍā) regulated rational accountability, epistemic burden of proof, and inter-school philosophical refutation.
 
 #### Ānvīkṣikī, the 16 Padārthas, and Pramāṇa Epistemology (Nyāya Sūtra 1.1.1–1.1.25) `[Basic]`
 *Primary Source:* Nyāya Sūtra 1.1.1–1.1.25; S. C. Chatterjee (1950, pp. 1–113); Matilal & Ganeri (1998, pp. 1–55)
@@ -91,7 +107,16 @@ Traces the emergence and scope of Indian logic (*ānvīkṣikī* / *nyāya-vidy�
 
 ### Unit 2: Theory of Inference, Perception and Error
 
+#### Start Here — In Simple English (Basics)
+Have you ever mistaken a coiled rope in dim light for a snake? Philosophers in India fought intensely over what happens in that split second of error: do you project a memory onto the rope, or see something unreal? Understanding error helps explain how genuine perception and inference work. From there, we trace how Nyaya turns private noticing ("smoke means fire") into a five-step public argument designed to convince anyone, and how we catch bad arguments—like assuming something is true just because it sounds impressive.
+
 Examines classical Nyāya’s theories of perception (*pratyakṣa*), perceptual illusion (*khyātivāda*), and inference (*anumāna*) through S. C. Chatterjee (1950, pp. 114–214) and B. K. Matilal (1986, pp. 133–168). Maps the sixfold *sannikarṣa* and *nirvikalpaka/savikalpaka* perception, stages the five-school *khyātivāda* debate (*anyathākhyāti* vs. *akhyāti, ātmakhyāti, asatkhyāti, anirvacanīyakhyāti*), unpacks *svārthānumāna* vs. *parārthānumāna*, the five-membered *pañcāvayava* syllogism, and Gautama’s threefold inference (*pūrvavat, śeṣavat, sāmānyatodṛṣṭa*), and classifies all five *hetvābhāsas*.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Chatterjee (1950, pp. 114–214) & Matilal (1986, pp. 133–168)**
+  - *In Simple English:* When you mistake shiny mother-of-pearl for silver, where does the "silver" come from? These readings compare five rival Indian explanations of illusion, alongside Nyaya’s clear five-step proof for explaining an inference to someone else—moving from the claim, through the reason and a familiar real-world example like a kitchen hearth, to a firm conclusion.
+  - *Deeper Philosophical Point:* Chatterjee details Nyāya’s direct realist perception, the fivefold khyātivāda debate (especially Nyāya’s anyathākhyāti vs. Prābhākara akhyāti and Advaita anirvacanīyakhyāti), the svartha/parartha-anumāna distinction, and the pañcāvayava syllogism plus five classic hetvābhāsas (inferential fallacies). Matilal sharpens the epistemic semantics of perceptual error.
 
 #### Nyāya Theory of Perception and the Fivefold Khyātivāda (Illusion Theories) `[Intermediate]`
 *Primary Source:* S. C. Chatterjee (1950, pp. 114–214); B. K. Matilal (1986, Perception, pp. 133–168)
@@ -154,7 +179,16 @@ Examines classical Nyāya’s theories of perception (*pratyakṣa*), perceptual
 
 ### Unit 3: Buddhist and Jain Logic
 
+#### Start Here — In Simple English (Basics)
+Not everyone agreed with Nyaya’s solid world of enduring objects and universals. Buddhist philosophers like Dignaga and Dharmakirti argued that everything changes every single moment, and words or concepts only carve out rough exclusions—like "not a non-cow." Meanwhile, Jain logicians offered a remarkably pluralistic twist: because reality is infinitely complex, any single statement captures only one partial angle, so careful thinkers qualify their claims with "in a certain respect." This unit compares these bold Buddhist and Jain alternatives to Nyaya realism.
+
 Explores the two monumental heterodox logical systems of classical India. On the Buddhist side, studies Dignāga’s *Pramāṇasamuccaya* (trans. Masaaki Hattori): the 9-cell *Hetucakra* (pp. 90–115), *trairūpya* and Dharmakīrti’s inference rules (pp. 116–147), the *Apoha* (exclusion) theory of meaning (pp. 29–56), and momentariness/causal logic (*kṣaṇikatva* and *arthakriyākāritva*, tied to H. S. Prasad 2007, Ch. 10, pp. 397–429). On the Jain side, studies Umāsvāti’s *Tattvārthasūtra* (trans. Nathmal Tatia 1985, Ch. 1 pp. 1–49 & *Nayavāda* pp. 90–112) and Satkari Mookerjee’s (1987, pp. 1–155) rigorous philosophical defense of *Anekāntavāda*, *Nayavāda*, and *Syādvāda* (*saptabhaṅgī*).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Hattori (Trans.), Prasad (2007), Tatia (1985) & Mookerjee (1987)**
+  - *In Simple English:* Dignaga builds a tidy "wheel of nine reasons" (hetucakra) showing exactly when a clue guarantees a conclusion, and argues words mean things by excluding everything else (apoha). Meanwhile, Jain thinkers like Umasvati teach Anekantavada ("many-sidedness"): like people describing different parts of an elephant, partial viewpoints (naya) become false only when claimed as the whole truth.
+  - *Deeper Philosophical Point:* Hattori and Prasad illuminate Dignāga’s hetucakra and Dharmakīrti’s trairūpya (three conditions of a valid mark) alongside apoha nominalism and causal momentariness. Tatia and Mookerjee present the Jain counter-logic of anekāntavāda, nayavāda, and saptabhaṅgī (sevenfold conditional predication, syādvāda), demonstrating how non-absolutism resists rigid bivalent contradictions.
 
 #### Dignāga’s Hetucakra (Wheel of Nine Reasons) and Dharmakīrti’s Trairūpya `[Advanced]`
 *Primary Source:* Dignāga’s Pramāṇasamuccaya (Hattori trans., Hetucakra pp. 90–115; inference rules pp. 116–147)
@@ -217,7 +251,16 @@ Explores the two monumental heterodox logical systems of classical India. On the
 
 ### Unit 4: Navya-Nyāya
 
+#### Start Here — In Simple English (Basics)
+Around the fourteenth century, a thinker named Gangesa transformed Indian logic forever. Earlier logicians often argued back and forth in ordinary prose, leaving tiny loopholes open for clever opponents to twist. Navya-Nyaya ("New Logic") invented a razor-sharp technical vocabulary—built right inside Sanskrit—that could pin down exact relationships, definitions, and exceptions without ambiguity. Whether defining what makes a logical connection ("wherever there is smoke, there is fire") airtight or dissecting how spoken sentences convey meaning, Gangesa’s method became the gold standard across all Indian philosophical schools.
+
 Traces the rise of New Logic (*Navya-Nyāya*) from **Gaṅgeśa Upādhyāya’s** monumental *Tattvacintāmaṇi* (14th century Mithilā) to **Raghunātha Śiromaṇi** (15th–16th century Navadvīpa) and later commentators. Masters Navya-Nyāya’s signature analytical metalanguage (*avacchedaka–avacchedya*, *pratiyogī–anuyogī*, *viśeṣaṇa–viśeṣya*, *saṃsarga*), applies it across all four *khaṇḍas* of *Tattvacintāmaṇi* Vols. 1–3 (*Pratyakṣa* via Gopinath Kaviraj & Umesh Mishra 1982 and M. K. Gangopadhyaya 1999; *Anumāna*, *vyāpti-pañcaka*, *siddhāntalakṣaṇa*, *hetvābhāsa* via Umesh Mishra 1984; *Upamāna* & *Śabdakhaṇḍa* via Kalipada Tarkacharya 1959), and assesses Navya-Nyāya’s transformative influence across Indian intellectual traditions.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Gaṅgeśa, Tattvacintāmaṇi (Kaviraj & Mishra, Gangopadhyaya, Mishra, Tarkacharya)**
+  - *In Simple English:* Gangesa’s masterpiece systematically tests every definition of perception, inference, comparison, and verbal testimony. Famous for examining—and rejecting—five early attempts to define universal connection (vyapti-pancaka) before offering his own, he gives thinkers a precision toolkit—like adding "as limited by" tags—so arguments cannot be twisted by vague wording.
+  - *Deeper Philosophical Point:* Gangeśa’s Tattvacintāmaṇi inaugurates Navya-Nyāya by deploying relational abstractors (avacchedakatā/delimitor, pratiyogitā/counterpositiveness, anuyogitā) to solve paradoxes of universal pervasion (vyāpti-pañcaka vs. siddhāntalakṣaṇa). Spanning Pratyakṣa, Anumāna, Upamāna, and Śabdakhaṇḍa, his formal rigor reshaped legal, grammatical, and philosophical discourse across India.
 
 #### Origin, Development (Gaṅgeśa to Raghunātha), and Navya-Nyāya Technical Vocabulary `[Intermediate]`
 *Primary Source:* Gaṅgeśa’s Tattvacintāmaṇi Vol. 1 (Kaviraj & Mishra 1982, pp. 79–315); Matilal & Ganeri (1998)

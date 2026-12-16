@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Philosophy of Mind (Indian)',
   guideWords: 'MANAS — CITTA — VIDYĀ',
   orientation: {
+    simpleOverview:
+      'When you focus on a book, worry about tomorrow, or drop into deep dreamless sleep, who is doing the noticing—and what is the difference between your busy thinking mind and quiet awareness itself? Philosophy of Mind (Indian) explores how Indian traditions map our inner world. First, we distinguish pure consciousness (Cit) from the restless inner organ (Manas), examining psychological functions and Nyāya proofs of an atomic mind. Next, we compare Yoga-Vāsiṣṭha’s bold claim that mind creates our experienced world with Vedānta and Buddhist models of mental states. Then we tackle fierce debates over whether an enduring self (Ātman) owns your thoughts. Finally, we explore practical methods—from Upaniṣadic meditation and Ayurveda to music and Tantra.',
     whatIsIt:
       'Philosophy of Mind (Indian)—DU M.A. Elective DSE 3—investigates how classical and contemplative Indian traditions understand **consciousness (*Cit / Saṃvit*), the inner mental instrument (*Manas / Antaḥkaraṇa*), subjective agency (*Ātman vs. Anātman*), mental illness, and contemplative transformation**. Unlike modern Western models that routinely conflate *mind* with *pure consciousness*, Indian thinkers draw a surgical line between **incorporeal yet insentient mental instruments (*manas/buddhi*)** and **luminous witnessing Awareness (*Ātman / Cit*)**—ranging from Nyāya atomic realism and Buddhist stream-of-cognitions (*citta*) to Advaita *vṛtti*-knowledge, *Yoga-Vāsiṣṭha* idealism, Ayurveda, music (*Saṅgīta*), and *Vijñāna Bhairava Tantra*.',
     whyItMatters:
@@ -58,6 +60,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Introduction to Indian Approaches to Mind (Manas)',
       whatThisUnitCovers:
         'This unit introduces the foundational landscape of Indian psychology and metaphysics of mind: moving from **Vedic and Upaniṣadic** frameworks of consciousness (*Māṇḍūkya, Taittirīya, Kaṭha*), through **B. Kuppuswami’s (1990)** synthesis of the **functions of *antaḥkaraṇa*, cognition, emotion (*bhāva*), and conation (*pravṛtti*)**, to **Kisor Kumar Chakrabarti’s (2001, Ch. 5)** technical reconstruction of **Nyāya’s dualist conception of *manas*** as an eternal, atomic internal substance-organ.',
+      simpleIntro:
+        'Think of your five senses like five cameras pointed outward, while a central switchboard decides which feed to watch right now—that switchboard is close to what classical Indian thinkers call Manas (the inner mental instrument), distinct from sheer aware presence (Cit). Why can’t you fully listen to two conversations at the exact same instant? Nyāya philosophers argue this proves manas is tiny (atomic) and moves rapidly one sensation at a time! In this unit, we trace early Vedic and Upaniṣadic ideas of mind alongside B. Kuppuswami’s survey of mental powers and Kisor Kumar Chakrabarti’s reconstruction of Nyāya dualism.',
+      readingGuides: [
+        {
+          citation: 'B. Kuppuswami (1990) — Elements of Ancient Indian Psychology (All Chapters)',
+          simpleTakeaway:
+            'Kuppuswami gathers insights scattered across Vedic, Upaniṣadic, Yoga, and Sāṃkhya texts into a clear guide to ancient Indian psychology. He shows Indian thinkers never treated the mind as a vague black box: they carefully analyzed how sensing, feeling, memory, attention, dreams, and willpower work together—and how undisciplined habits cloud judgment.',
+          deepInsight:
+            'Kuppuswami synthesizes the classical antaḥkaraṇa architecture (manas, buddhi, ahaṃkāra) and triguṇa psychology (sattva, rajas, tamas) across orthodox darśanas, highlighting how cognitive, affective, and conative processes are functionally differentiated yet integrated in empirical subjectivity without collapsing pure consciousness (puruṣa / cit) into mental modifications (vṛtti).',
+        },
+        {
+          citation: 'Kisor Kumar Chakrabarti (2001) — Classical Indian Philosophy of Mind: The Nyāya Dualist Tradition (Ch. 5)',
+          simpleTakeaway:
+            'Why do you miss a tap on your shoulder when you are completely absorbed in a movie? Nyāya thinkers point out that even when eyes and ears are wide open, experiences happen in a single-file line, not all in a blur. Chakrabarti walks through their rigorous proof that the mind (manas) must be an indivisible, fast-moving atom connecting soul and senses.',
+          deepInsight:
+            'Chapter 5 reconstructs the Nyāya-Vaiśeṣika anumāna (inference) for the existence and atomic dimension (aṇutva) of manas from the non-simultaneity of cognitions (yugapaj-jñānānutpatti). Chakrabarti situates Nyāya substance-dualism against both Cartesian interactionism and physicalism, showing how an unconscious material manas mediates between an all-pervading ātman and sensory organs.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -187,6 +207,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Concept of Mind (Yoga-Vāsiṣṭha)',
       whatThisUnitCovers:
         'This unit examines three profound Indian theories defining **mind and cognition**: **(1) Vāsiṣṭha’s Absolute Idealism (*Yoga-Vāsiṣṭha-Mahārāmāyaṇa*)**, revealing the empirical world and individual ego as vibrant dream-projections of **saṅkalpa** (*conceptualizing mind: "mano-mātram idaṃ jagat"*); **(2) Dharmarāja Adhvarin’s *Vedāntaparibhāṣā* (Ch. I)**, detailing Advaita’s outgoing **antaḥkaraṇa-vṛtti** that unites subject- and object-consciousness (`and denying *manas* is an indriya!`); and **(3) Thupten Jinpa (2020, Ch. 1)**, framing Indian Buddhist **mind (*citta / vijñāna*)** as **mere clarity and knowing** structured into primary awareness and 51 mental factors (**caittas**).',
+      simpleIntro:
+        'Have you ever noticed how a scary shadow in the dark looks like a snake until someone turns on a flashlight—or how a dream feels completely solid until you wake up? The Yoga-Vāsiṣṭha pushes that insight further: what we call the solid world is shaped through and through by the restless creative power of mind (mano-mātra). Yet different Indian schools disagree sharply on how this inner engine actually works! Here we compare Yoga-Vāsiṣṭha’s world-creating mind with Dharmarāja’s Advaita account of perception (denying manas is an ordinary sense organ) and the Buddhist map of primary mind (citta) and mental factors (caittas).',
+      readingGuides: [
+        {
+          citation: 'The Yoga-Vāsiṣṭha-Mahārāmāyaṇa of Vālmīki (1891, California Press)',
+          simpleTakeaway:
+            'Using lively stories—like kings living whole lifetimes inside a few minutes of illusion—the Yoga-Vāsiṣṭha teaches that mind (manas) builds our experienced world through desire and imagination. Just as calming ripples lets a pond reflect the sky clearly, quieting compulsive thought dissolves suffering and reveals who you really are beyond shifting mental movies.',
+          deepInsight:
+            'The Yoga-Vāsiṣṭha advances a radical idealistic non-dualism (dṛṣṭi-sṛṣṭi / mano-mātra) where bondage and liberation alike are projections of manas driven by latent impressions (vāsanā). Its narratives dismantle rigid ātman–anātman binaries by treating ego-bound mind as an illusory knot (cit-jaḍa-granthi) whose dissolution (manonāśa) leaves pure, non-dual awareness.',
+        },
+        {
+          citation: 'Dharmarāja Adhvarīndra — Vedāntaparibhāṣā (Ch. I, Suryanarayana Sastri Trans.)',
+          simpleTakeaway:
+            'When you spot a pot across the room, how does your mind actually reach it? Dharmarāja explains that the mind’s inner faculty (antaḥkaraṇa) flows out through your eyes like a beam of light, takes the pot’s shape, and lets awareness illuminate it. Interestingly, he argues this inner faculty isn’t a sixth ’sense organ’ like eyes or ears—because awareness knows mental states directly.',
+          deepInsight:
+            'Chapter I (Pratyakṣa-pariccheda) presents Advaita Vedānta’s epistemological mechanism of antaḥkaraṇa-vṛtti (mental modification) attaining object-likeness (tadākāratā) to remove ignorance (āvaraṇābhibhava). Crucially, Dharmarāja refutes the Nyāya classification of manas as an indriya (sense organ), analyzing perception via consciousness-delimited-by-object, -mode, and -knower (viṣaya, vṛtti, and pramātṛ-caitanya).',
+        },
+        {
+          citation: 'Thupten Jinpa (2020) — Science and Philosophy in the Indian Buddhist Classics: The Mind, Vol. II (Ch. 1)',
+          simpleTakeaway:
+            'Rather than picturing the mind as one solid boss sitting inside your head, Indian Buddhist thinkers see it as a flowing stream of moments—each made of basic awareness (citta) paired with specific mental helpers (caittas) like attention, warmth, distraction, or anger. Jinpa introduces this crisp Buddhist map clearly, bridging classical texts and modern cognitive science.',
+          deepInsight:
+            'Jinpa’s Chapter 1 outlines the Abhidharma and Yogācāra taxonomy of mind (citta / vijñāna) and mental factors (caitta / caitasika), distinguishing primary consciousness (apprehending the bare object) from fifty-one mental factors (apprehending specific qualities and affective valences). It also introduces key debates over reflexivity (svasaṃvedana) and how momentary causal streams account for continuity without an enduring ātman.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -316,6 +361,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Criticism of the Concept of Mind in Indian Traditions',
       whatThisUnitCovers:
         'This unit examines India’s deepest cross-school critiques of mind and selfhood: **(1) Udayana’s *Ātmatattvaviveka*** and **Kisor Kumar Chakrabarti’s Appendix (2001, pp. 219–276)** staging the epic **Nyāya vs. Buddhist debate over *Ātman*, Momentariness (*Kṣaṇikavāda*), Memory/Recognition (*Pratyabhijñā*), and Apperception (*Anuvyavasāya*)**, paired with **(2) B. L. Atreya’s (1936)** analysis of **Yoga-Vāsiṣṭha’s self-dissolving critique of *manas* and ego**. *(Strengthened by Suggested Readings on Vasubandhu’s `Abhidharmakośa` critique of Pudgalavāda & `Milindapañha`.)*',
+      simpleIntro:
+        'Think of a river you visited ten years ago: every drop of water has moved on, yet we still call it the same river. Buddhist thinkers say your mind works just like that—a fast stream of connected thoughts with no permanent owner (anātman). Yet Hindu Nyāya philosophers strongly disagree: if there were no lasting self owning yesterday’s memories and today’s hopes, how could you recognize yourself or be responsible for past promises? In this unit, we watch Udayana battle Buddhist momentariness, explore how we know our own thoughts, and hear Yoga-Vāsiṣṭha’s radical claim that the ego-mind itself must be seen through.',
+      readingGuides: [
+        {
+          citation: 'B. L. Atreya (1936) — The Philosophy of the Yoga-Vāsiṣṭha',
+          simpleTakeaway:
+            'Atreya offers a clear, systematic map of the massive Yoga-Vāsiṣṭha, showing why it critiques our ordinary idea of a solid little ’me’ inside the head. What we call ’mind’ is not a permanent thing, but a restless habit of craving and imagining—and once you see how it builds problems out of thin air, its tyranny loses its grip.',
+          deepInsight:
+            'Atreya synthesizes the Yoga-Vāsiṣṭha’s anti-realist critique of manas and ahaṃkāra (ego-sense), contrasting its ajātivāda (doctrine of non-origination) and jīvanmukti ideal with realist Nyāya-Vaiśeṣika and dualistic Sāṃkhya. He elucidates how saṃkalpa (volitional conceptualization) generates spatio-temporal worlds and why deconstructing manas constitutes direct liberation.',
+        },
+        {
+          citation: 'Udayana — Ātmatattvaviveka (Dinanatha Tripathi Ed., 1989, Section on Self)',
+          simpleTakeaway:
+            'Udayana plays defense attorney for the enduring soul (Ātman) against Buddhist critics who say you are only a chain of momentary flashes. Imagine hearing a word: when you hear the last syllable, how do you connect it to the first? Udayana insists memory, recognition (’I am the one who saw that’), and moral accountability make no sense unless one steady self endures through change.',
+          deepInsight:
+            'In Ātmatattvaviveka (’Discourse on the Reality of the Self’), Udayana systematically refutes Buddhist kṣaṇabhaṅgavāda (universal momentariness) and nairātmyavāda (no-self). Analyzing cross-temporal recognition (pratyabhijñā), causal ownership of memory (smṛti), and karmic desert, he argues that a mere causal continuum (santāna) cannot ground unified phenomenal synthesis (ekapratisandhāna).',
+        },
+        {
+          citation: 'Kisor Kumar Chakrabarti (2001) — Classical Indian Philosophy of Mind (Appendix, pp. 219–276)',
+          simpleTakeaway:
+            'How do you know that you are currently happy or seeing blue? Some Indian thinkers say every thought shines its own flashlight on itself (self-luminosity), while Nyāya thinkers say a second quick thought looks back at the first (after-cognition). Chakrabarti unpacks this debate alongside modern ’bundle’ theories of self, showing how Indian arguments sharpen contemporary philosophy of mind.',
+          deepInsight:
+            'Chakrabarti’s Appendix analyzes the epistemological dispute between Nyāya anuvyavasāya (higher-order reflective apperception) and Advaita/Prābhākara/Buddhist svaprakāśa (intrinsic self-luminosity). Bringing Udayana and Nyāya into dialogue with Humean and Parfitian bundle theories, he evaluates whether ownerless mental streams can coherently account for memory attribution and diachronic personal identity.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -445,6 +515,52 @@ const suite: CourseStudySuite = {
       unitTitle: 'Methods of Indian Philosophy of Mind',
       whatThisUnitCovers:
         'This unit explores **practical, contemplative, medical, acoustic, and tantric methods** for investigating and transforming the Indian mind across **six official syllabus axes**: **(1) Vedic *Yajña-Vidyā* (*Atharvaveda*) & Upaniṣadic *Brahman-Vidyā* (*Muṇḍakopaniṣad* I.2.12, II.1.1–4)**; **(2) *Ṣaḍ-Darśana Ātmavidyā* (`Vidyāraṇya’s *Pañcadaśī* Ch. 1` witnessing consciousness across states & `Atreya Ch. V`)**; **(3) Ayurveda (*Caraka, Suśruta, Atreya* on *sattva–rajas–tamas* mental *doṣas* & psychosomatic balance)**; **(4) *Saṅgīta Ratnākara* (Ch. 6: acoustic *Nāda* yoga)**; and **(5) *Vijñāna Bhairava Tantra* (Ch. 1–3: 112 *dhāraṇā* portals into Cit)**.',
+      simpleIntro:
+        'Indian thinkers never treated the mind as something you only study in a sterile lab or armchair—they built practical methods to heal, calm, and awaken it! How do you work directly with awareness in daily life? This final unit surveys six rich methods across Indian civilization. We begin with Vedic symbol-meditation and Upaniṣadic self-inquiry (Ātmavidyā), move into Ayurveda’s whole-body approach linking food, mood, and mental health through the three qualities (guṇas), then explore how classical Indian music (Nāda-Brahman) and Tantric breath-and-awareness practices (Vijñāna Bhairava) transform ordinary experience into deep clarity.',
+      readingGuides: [
+        {
+          citation: 'B. L. Atreya (1936) — The Philosophy of the Yoga-Vāsiṣṭha (Ch. V)',
+          simpleTakeaway:
+            'In Chapter 5, Atreya lays out the practical toolkit the Yoga-Vāsiṣṭha recommends for calming a frantic mind—not through painful repression, but through gentle steady wisdom (jñāna), breath awareness (prāṇa), and dropping compulsive attachment. Think of untangling headphones: pulling harder tightens the knot, whereas patient attention lets it fall loose.',
+          deepInsight:
+            'Chapter V examines the Yoga-Vāsiṣṭha’s integrated sādhanā combining yukti (rational inquiry), prāṇa-nirodha (regulation of vital breath, treated as co-linked with mental agitation), and vāsanā-kṣaya (attenuation of latent tendencies). It details the seven bhūmikās (stages of wisdom) charting the gradual transition from delusional entanglement to stabilized jīvanmukti.',
+        },
+        {
+          citation: 'M. Srinivasa Rau & K. A. Krishnaswamy Aiyar (1912) — Pañcadaśī of Vidyāraṇya (Ch. 1, pp. 1–8)',
+          simpleTakeaway:
+            'Why does awareness feel completely steady across waking, dreaming, and deep sleep even while everything else changes? Vidyāraṇya uses crisp examples to separate your shifting experiences—like clouds drifting past—from the quiet witness (sākṣī) noticing them all. Chapter 1 gives a gentle step-by-step method of noticing what stays constant inside every changing state.',
+          deepInsight:
+            'Opening Tattvaviveka (Chapter 1 of Pañcadaśī), Vidyāraṇya employs avasthā-traya-viveka (analysis of the three states: waking, dream, deep sleep) and pañcakośa-viveka to demonstrate that consciousness (saṃvit) is invariant (anuvṛtta) whereas objects and mental states are variable (vyāvṛtta), laying out the Advaitin contemplative method for ātma-vidyā.',
+        },
+        {
+          citation: 'Swami Krishnananda (2008) — Muṇḍakopaniṣad (Selected Mantras: I.2.12, II.1.1–2, II.1.4)',
+          simpleTakeaway:
+            'These famous verses warn that outward rituals alone give only temporary rewards—like shaky rafts on a rough sea. True peace comes from approaching a wise teacher with humility and turning attention inward to the unchanging source from which all minds, senses, and stars spill forth like sparks from one blazing fire.',
+          deepInsight:
+            'These Muṇḍakopaniṣad passages contrast aparā-vidyā (lower empirical and ritual knowledge) with parā-vidyā (imperishable self-knowledge), using the blazing-fire-and-sparks simile (II.1.1) and cosmic-person imagery (II.1.4) to model contemplative reabsorption of sensory and mental faculties (manas, prāṇa) into non-dual Brahman.',
+        },
+        {
+          citation: 'Swami Sadashiva Tirtha & R. C. Uniyal (1998) — Ayurveda Encyclopedia (Chs. 10 & 13)',
+          simpleTakeaway:
+            'Have you noticed how heavy greasy food makes you sluggish while anxious rushing ruins your digestion? Ayurveda treats mind and body as close partners rather than separate worlds. These chapters explain mental health through three mental qualities—calm clarity (sattva), restless drive (rajas), and dull inertia (tamas)—offering diet, sleep, and lifestyle tools to restore balance.',
+          deepInsight:
+            'Drawing on classical Caraka and Suśruta frameworks, Chapters 10 and 13 detail Ayurveda’s psychosomatic model linking bodily humors (tridoṣa: vāta, pitta, kapha) with mental guṇas (sattva, rajas, tamas). Mental disorders (unmāda, emotional imbalance) are approached therapeutically through sattvāvajaya (mind-cultivation), sensory hygiene, and lifestyle alignment rather than purely biochemical reduction.',
+        },
+        {
+          citation: 'R. K. Shringy (Trans., 1999) — Saṅgīta Ratnākara (Ch. 6)',
+          simpleTakeaway:
+            'Why can a single musical note melt grief or quiet racing thoughts faster than a long lecture? Śārṅgadeva’s classic treatise on Indian music treats sound (nāda) as a bridge between everyday hearing and deep cosmic awareness. Chapter 6 explores how focused listening and rhythmic harmony train emotion, breath, and attention into serene stillness.',
+          deepInsight:
+            'Chapter 6 of Śārṅgadeva’s Saṅgīta Ratnākara grounds Indian musicology in Nāda-Brahman metaphysics—tracing anāhata (unstruck) and āhata (struck) sound through physiological prāṇa pathways. Music functions simultaneously as aesthetic rasa and yogic method (nādopāsanā) for unifying dispersed manas.',
+        },
+        {
+          citation: 'Jaideva Singh (1979) — Vijñāna Bhairava Tantra (Chs. 1–3)',
+          simpleTakeaway:
+            'What if meditation didn’t require locking yourself in a cave, but could happen right in the gap between two breaths, inside a burst of music, or at the edge of sudden surprise? The Vijñāna Bhairava offers short, vivid awareness exercises (dhāraṇās) designed to snap you out of autopilot and taste spacious, clear presence right inside ordinary life.',
+          deepInsight:
+            'Singh’s translation and commentary on this foundational Kashmiri Śaiva (Trika) manual detail 112 dhāraṇā techniques grounded in Pratyabhijñā non-dualism. Rather than suppressing vṛttis via dualistic effort, these methods redirect everyday sensory intensity, breath pauses (madhya), and emotional peaks to trigger sudden recognition of non-dual cit-śakti (dynamic consciousness).',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

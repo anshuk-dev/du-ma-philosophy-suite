@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+Compare two scenes: in the first, you raise your arm to wave hello to a friend. In the second, your arm shoots up because a doctor tapped your knee reflex—or someone grabbed your wrist. Physically, your arm moved the exact same way, yet only the first was genuinely YOUR action! What turns a mere physical event into a human action? This course explores that puzzle from four angles. First, Donald Davidson and his critics ask whether reasons literally cause actions. Next, Ludwig Wittgenstein rejects hidden mental triggers, looking instead at how intentions live in ordinary human practices. Unit 3 asks what an action actually IS—a fleeting event, a repeatable type, or an unfolding process. Finally, Unit 4 inspects how our grammar of action-verbs, adverbs, and everyday excuses reveals what we hold each other responsible for.
+
 DSE 60: Understanding Human Actions (CBCS Crosswalk: PHIL 424) investigates the most intimate yet philosophically elusive boundary in human existence: the difference between something I genuinely DO (raising my hand, flipping a light switch, signing a pact) and something that merely HAPPENS to me (my arm jerking in a reflex spasm, stumbling on loose gravel). The course moves across four foundational debates: (1) whether rational explanations of action are disguised causal explanations (Davidson) or non-causal normative/teleological understandings (Danto, Tanney, Glock); (2) how Wittgenstein dismantles the Cartesian myth of inner “acts of will” and dissolves the free-will vs. determinism impasse by examining the grammar of intention, belief, and cause; (3) what metaphysical category actions actually belong to—unrepeatable event-particulars (Davidson), repeatable act-universals (Landesman), or unfolding processes and Aristotelian activities (Steward, Charles); and (4) whether the logical grammar of action-verbs, adverbs, and excuses (Davidson vs. Austin) holds the decisive key to action ontology and responsibility.
 
 ### Why It Matters
@@ -28,7 +32,25 @@ Unit 1 opens with Donald Davidson’s revolutionary causal theory of primary rea
 
 ### Unit 1: Causal Theory of Actions
 
+#### Start Here — In Simple English (Basics)
+Why did you walk to the kitchen? "Because I wanted water and believed there was a pitcher on the counter." That sounds completely natural—yet what kind of "because" is that? Donald Davidson famously argued that your wanting and believing (your "primary reason") genuinely CAUSED your walk, just like lightning causes thunder! Unit 1 explores Davidson’s Causal Theory of Action alongside Arthur Danto’s "basic actions" (things we just do directly, like moving a finger, to do bigger things). Then Hans-Johann Glock and Julia Tanney push back hard, asking whether reasons justify actions rather than mechanically pushing them around.
+
 Examines the foundational clash between causal and non-causal theories of action explanation. Focuses on Davidson’s defense of primary reasons as causes (Actions, Reasons, and Causes), Danto’s structural distinction between basic and mediated actions (What We Can Do), and anti-causalist challenges centered on normativity, conceptual connections, and deviant causal chains (Glock; Tanney).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Davidson, D. (2001) — Actions, Reasons, and Causes (pp. 3–19)**
+  - *In Simple English:* Imagine you have two good reasons to open the window—it’s stuffy, AND you want to see your neighbor—yet you actually opened it only to check on your neighbor. How do we tell the real reason you acted on from the spare excuse you didn’t use? Davidson argues there’s only one clear way: the real reason is the one that actually caused your action!
+  - *Deeper Philosophical Point:* Davidson overturns mid-century Wittgensteinian anti-causalism by arguing that a "primary reason" (a pro-attitude plus a means-end belief) both rationalizes an action—making it intelligible under a favorable description—and causally produces it. Without causal efficacy, mere rationalization cannot distinguish reasons an agent merely possessed from the actual reason *for which* she acted.
+- **Danto, A. (1963) — What We Can Do (Journal of Philosophy, 60, pp. 435–445)**
+  - *In Simple English:* You turn on a light by flipping a switch, and you flip the switch by moving your finger—yet what do you do in order to move your finger? Nothing! You just move it. Arthur Danto calls moving your finger a "basic action": the simple starting blocks we perform directly without needing another action first, chaining outward into complex deeds.
+  - *Deeper Philosophical Point:* Danto introduces the structural distinction between "basic" and "non-basic" actions to halt an infinite instrumental regress in agency. While non-basic actions occur *by doing* something else along teleological or causal chains, basic actions are performed directly by the agent—raising sharp ontological questions about whether raising an arm and signaling a turn are two actions or one event.
+- **Glock, H.-J. (2014) — Reasons for Action (Nordic Wittgenstein Review, 3[1])**
+  - *In Simple English:* Davidson treated reasons like mental states inside your head ("I believe it’s raining") pushing your muscles. Hans-Johann Glock argues that isn’t how everyday reasons work at all! When someone asks why you grabbed an umbrella, you don’t point to a belief inside your brain; you point to the weather outside—"because it’s raining!" Reasons are facts that justify your choice, not inner billiard balls.
+  - *Deeper Philosophical Point:* Glock mounts a Neo-Wittgensteinian critique of Davidsonian psychologism and causalism, distinguishing motivating reasons as worldly facts (rather than mental states) from causal preconditions. Challenging Davidson’s "causal because" and the problem of "deviant causal chains" (where a reason triggers nervousness that accidentally causes the intended result), Glock insists rational explanation is irreducibly normative and teleological rather than mechanistic.
+- **Tanney, J. (1995) — Why Reasons May Not Be Causes (Mind & Language, 10[1/2], 103–126)**
+  - *In Simple English:* Imagine a nervous climber wants to drop his heavy rope-partner; that awful thought shakes him so badly he accidentally loosens his grip! Notice: his desire and belief caused the drop, yet he didn’t intentionally drop him—it was an accident! Julia Tanney uses tricky cases like this to argue that reason-giving explanations follow logical, rational patterns of sense-making, not inner mechanical causation.
+  - *Deeper Philosophical Point:* Tanney challenges Davidson’s master argument that only causation separates reasons an agent *acted on* from mere ex-post rationalizations. Highlighting "wayward" or deviant causal chains alongside holistic, normative constraints on rationalizing interpretation, she argues that citing a reason locates an action within an intelligible pattern of character, circumstance, and justification rather than isolating an antecedent mental trigger.
 
 #### Primary Reasons and Rationalization (Davidson) `[Basic]`
 *Primary Source:* Davidson, D. (2001). Actions, reasons and causes. In Essays on actions and events (pp. 3–19).
@@ -91,7 +113,34 @@ Examines the foundational clash between causal and non-causal theories of action
 
 ### Unit 2: Wittgenstein’s Non-Causal Approach to Actions
 
+#### Start Here — In Simple English (Basics)
+Take away the physical motion of your arm rising—what magic extra ingredient is left over that makes "I raised my arm" an action? Earlier philosophers said: "A silent inner push called an act of will!" Ludwig Wittgenstein tests that idea and blows it apart: if willing were a separate little action inside your head, wouldn’t you have to "will" your willing too? Unit 2 explores Wittgenstein’s non-causal approach across his later notebooks and essays by Michael Scott and Claudine Verheggen—showing that intention, belief, and will aren’t ghostly inner engines, but ways our actions fit into shared human life.
+
 Explores Ludwig Wittgenstein’s grammatical dissolution of mentalistic causalism across Philosophical Investigations (§§611–628 on Will, §§629–660 on Intending, §§571–594 & Part II on Beliefs), Cause and Effect: An Intuitive Awareness (1976), and On the Freedom of Will (1993), supported by Michael Scott (1996) and Claudine Verheggen (2017, Ch. 1).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Wittgenstein, L. (1991) — Philosophical Investigations (§§571–594, 611–660; II, pp. 193–229)**
+  - *In Simple English:* Wittgenstein asks a famous question: "What is left over if I subtract the fact that my arm goes up from the fact that I raise my arm?" People expect a hidden inner zap called "willing"! Yet try "willing" your paralyzed arm or noticing a separate click inside your mind—there isn’t one. Likewise, saying "I intend to leave" isn’t reporting a secret inner crystal ball; it’s making a real commitment in life.
+  - *Deeper Philosophical Point:* Across PI §§611–660 and §§571–594, Wittgenstein dismantles volitionalism—the myth of inner "acts of will" bridging mental desire and bodily motion—via his "subtraction question." Reconceptualizing intention and belief not as inner causal states or objects of introspection, he highlights non-observational avowals ("I know what I am doing without looking") grounded in mastery of normative linguistic practices.
+- **Wittgenstein, L. (1976) — Cause and Effect: An Intuitive Awareness [Context]**
+  - *In Simple English:* How do you learn what a "cause" is as a child—by staring at billiard balls colliding, or by directly pulling a toy and feeling what happens? Wittgenstein’s late notes on "Cause and Effect" explore our immediate, instinctive reactions to the world—before we ever turn them into abstract scientific theories.
+  - *Deeper Philosophical Point:* In his 1937–38 manuscripts published as "Cause and Effect: Intuitive Awareness," Wittgenstein investigates the primitive, pre-inferential roots of causal language-games—distinguishing immediate behavioral reactivity (like recoiling from a flame) from hypothetical causal reasoning.
+- **Wittgenstein, L. (1976) — Cause and Effect: An Intuitive Awareness (Philosophia, 6, pp. 409–425)**
+  - *In Simple English:* Wittgenstein flips David Hume’s famous claim that we never directly experience causation and just guess from habit. On the contrary, we instinctively react right toward the source of pain or pull a string to ring a bell—yet knowing why we jumped isn’t guessing an inner science experiment! Keeping "reasons" and "causes" separate clears up deep confusions about human action.
+  - *Deeper Philosophical Point:* Wittgenstein argues against Russell and Hume that our concept of cause grows out of primitive "language-games" of bodily intervention and tracking, not detached statistical observation. Crucially, contrasting causal investigation (which remains perpetually revisable by experiment) with immediate reason-avowal (where no inner hypothesis is tested) underscores why reasons and causes obey distinct grammatical rules.
+- **Wittgenstein, L. (1993) — On the Freedom of Will (1912–31) [Edition Intro]**
+  - *In Simple English:* Why do people feel trapped between two scary ideas: either brain chemistry forces every choice like dominoes, or magic free will breaks the laws of nature? In his notes collected in Philosophical Occasions, Wittgenstein suggests that whole dilemma comes from mixing up scientific prediction with personal responsibility.
+  - *Deeper Philosophical Point:* Drawn from lectures and manuscripts edited by Klagge and Nordmann, these remarks bring Wittgenstein’s early-to-middle grammatical therapy to bear on the classical determinism–libertarianism impasse over human agency.
+- **Wittgenstein, L. (1993) — On the Freedom of Will (Philosophical Occasions)**
+  - *In Simple English:* Suppose a scientist predicts what ice cream you’ll pick based on your brain—does that mean someone forced you? Wittgenstein argues "determined" doesn’t mean "pushed against your will"! Calling an action "free" marks everyday responsibility—no one twisted your arm—not some spooky miracle outside physics. When we stop confusing physical laws with human coercion, the panic over free will melts away.
+  - *Deeper Philosophical Point:* Wittgenstein dissolves the free-will dilemma by showing that causal regularity in nature does not entail compulsion or fatalism: "determined" in physics describes lawful predictability, whereas "unfree" in ethics describes external coercion or pathological incapacity. Neither determinism nor indeterminism undermines ordinary practices of blaming, choosing, and giving reasons.
+- **Scott, M. (1996) — Wittgenstein’s Philosophy of Action (Philosophical Quarterly, 46[184])**
+  - *In Simple English:* Many modern philosophers think Wittgenstein had nothing positive to say about action—only grumpy warnings against "acts of will." Michael Scott shows that’s unfair! By pulling together Wittgenstein’s scattered notes on intention, trying, and kinesthetic feeling, Scott reveals a clear, positive picture: acting isn’t pulling invisible internal levers; it’s knowing your way around the world directly.
+  - *Deeper Philosophical Point:* Scott reconstructs a systematic Wittgensteinian philosophy of action from PI §§611–660, refuting causal-volitionalist misreadings. Showing how Wittgenstein separates physical bodily feelings from the grammar of agency, intention, and trying, Scott clarifies why first-person authority over one’s actions rests on expressive non-observational criteria rather than privileged inner scanning of mental causes.
+- **Verheggen, C. (Ed.) (2017) — Wittgenstein and Davidson on Language, Thought, and Action (Ch. 1)**
+  - *In Simple English:* At first glance, Davidson ("reasons are causes!") and Wittgenstein ("reasons are not causes!") look like polar opposites. This opening chapter puts the two giants side by side, showing they actually agree on huge basics—like rejecting ghostly private minds—even while sparring sharply over whether human actions fit inside the same causal web as falling rocks.
+  - *Deeper Philosophical Point:* Examining the dialogue between Wittgenstein and Davidson on agency and meaning, this chapter maps their shared rejection of Cartesian privacy alongside their decisive fracture over causalism: whether Davidson’s anomalous monism successfully reconciles normative rationalization with physical causation, or whether Wittgenstein rightly insists on a fundamental grammatical divide between causal explanation and rational agency.
 
 #### Critique of Volitionalism and the Subtraction Question (PI §§611–628) `[Basic]`
 *Primary Source:* Wittgenstein, L. (1991). Philosophical Investigations, §§611–628.
@@ -154,7 +203,25 @@ Explores Ludwig Wittgenstein’s grammatical dissolution of mentalistic causalis
 
 ### Unit 3: Ontology of Actions
 
+#### Start Here — In Simple English (Basics)
+Suppose you flip a switch, turn on the kitchen light, wake up your sleeping cat, and alert a burglar outside—all with one flick of your thumb! Wait: did you perform FOUR separate actions, or just ONE action described four different ways? And is an action a finished, one-off "thing" like a flash of lightning, a repeatable pattern like "signing a check," or an unfolding movie-in-progress like "walking to school"? Unit 3 enters the metaphysics of action through Donald Davidson, Charles Landesman, Helen Steward, and David Charles.
+
 Investigates the fundamental metaphysical question: what sort of entity IS a human action? Contrasts Donald Davidson’s ontology of actions as concrete, coarse-grained event-particulars (Events as Particulars), Charles Landesman’s thesis that actions are repeatable universals/act-types (Actions as Universals), Helen Steward’s process-ontology challenge via the imperfective paradox (Actions as Processes), and David Charles’s Aristotelian integration of processes, activities, and actions.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Davidson, D. (2001) — The Individuation of Events / Events as Particulars**
+  - *In Simple English:* If one flick of your finger flips the switch, lights the room, and alerts a burglar, Davidson says you didn’t perform three stacked actions—you did ONE physical event that gets three different descriptions! Think of one person who is both "the mayor" and "Maya’s dad": one thing, multiple labels, not multiple people crowded in one suit.
+  - *Deeper Philosophical Point:* Davidson defends a "coarse-grained" ontology of actions as concrete, unrepeatable event particulars—against "fine-grained" property-exemplification theories (like Alvin Goldman’s) that multiply actions whenever descriptions differ. One physical bodily movement can be intentionally described in one way (flipping the switch) and unintentionally in another (alerting the prowler) while remaining numerically one event.
+- **Landesman, C. (1969) — Actions as Universals (APQ, 6[3], pp. 247–252)**
+  - *In Simple English:* Suppose you and your friend both raise your right hands at noon. Obviously, two separate events happened—yet in another sense, you both performed "the same action"! Landesman reminds us that we talk about actions as repeatable general types (universals, like "voting" or "waving"), not just unique one-time physical sparks, raising sharp puzzles for event-only theories.
+  - *Deeper Philosophical Point:* Landesman challenges purely particularist event-ontologies by arguing that actions are fundamentally repeatable universals (act-types) instantiated by concrete performances. Distinguishing token occurrences from generic action-types, he shows how moral rules, skills, and intentions typically target generalizable act-universals rather than one-off spatiotemporal particulars.
+- **Steward, H. (2012) — Actions as Processes (Philosophical Perspectives, 26[1], 373–388)**
+  - *In Simple English:* If you are halfway across the street when a car honks and makes you run back, were you "crossing the street"? Yes—even though you never finished! Davidson treated actions as completed event-packages, yet Helen Steward argues actions are unfolding "processes" happening right now over time, guided moment by moment by an active, living agent.
+  - *Deeper Philosophical Point:* Steward critiques Davidson’s event-ontology by recovering the ontological category of ongoing "processes" (marked by progressive aspect: "is walking") as distinct from completed "events" ("walked"). Because processes endure through change, admit interruption before completion, and remain dynamically steered by an agent, treating actions as processes captures live agential control far better than static event-particulars.
+- **Charles, D. (2018) — Processes, Activities, and Actions (Process, Action, and Experience)**
+  - *In Simple English:* Compare "building a chair" (which has a finish line—once the chair is done, you stop) with "enjoying music" or "living bravely" (which is complete at every single moment you do it!). Reaching back to Aristotle, David Charles distinguishes incomplete processes heading toward a goal from pure "activities," sharpening how human actions unfold in time.
+  - *Deeper Philosophical Point:* Reviving Aristotle’s Metaphysics Theta distinction between kinēsis (goal-directed, incomplete process) and energeia (complete activity), Charles tests contemporary process-theories of action like Steward’s. He argues that fully grasping intentional agency requires distinguishing processes that unfold toward an external end-state from activities whose value and completion reside within the ongoing performance itself.
 
 #### Events as Coarse-Grained Particulars (Davidson) `[Intermediate]`
 *Primary Source:* Davidson, D. (2001). Events as Particulars. In Essays on actions and events.
@@ -217,7 +284,19 @@ Investigates the fundamental metaphysical question: what sort of entity IS a hum
 
 ### Unit 4: Action-Words and Action-Sentences
 
+#### Start Here — In Simple English (Basics)
+Pay close attention to the tiny words we use every day when talking about what people do! Saying "Maya buttered the toast slowly in the bathroom at midnight" looks effortless—yet traditional logic couldn’t figure out why dropping "at midnight" still leaves the sentence true! Meanwhile, saying "I didn’t mean to spill the coffee—it slipped" or "I only threw it because a wasp stung me" uses subtle excuses to draw the line between mistakes, accidents, and blame. Unit 4 explores the language of action through Donald Davidson’s logical grammar and J. L. Austin’s delightful study of everyday excuses.
+
 Connects philosophy of language to action ontology and responsibility: examines Davidson’s logical-form analysis of action-verbs and adverbial modifiers via existential quantification over events (Logical Form of Action-Sentences), explores the extension vs. intension of action-words under intentional descriptions, and studies J. L. Austin’s ordinary-language method of analyzing justifications, excuses, and aberrant contexts (A Plea for Excuses).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Davidson, D. (2001) — The Logical Form of Action Sentences (pp. 105–122)**
+  - *In Simple English:* If "Jones buttered the toast slowly in the bathroom," we immediately know "Jones buttered the toast" must also be true! Yet why does that simple drop-off rule work logically? Davidson had a famous brainwave: the hidden meaning of the sentence says "There exists some event e that was a buttering of toast by Jones, and e was slow, and e happened in the bathroom"—proving everyday grammar quietly assumes events exist!
+  - *Deeper Philosophical Point:* Davidson solves the problem of adverbial modification in formal semantics by proposing existential quantification over events: action-verbs introduce an implicit event variable, while adverbs function as predicates of that event (∃e [Buttered(Jones, toast, e) ∧ Slowly(e) ∧ In(bathroom, e)]). Furthermore, noting that intentionality creates referential opacity—making "intentional under description A" false under description B—he connects logical form to event-particularism.
+- **Austin, J. L. (1970) — A Plea for Excuses (Philosophical Papers, pp. 175–204)**
+  - *In Simple English:* Instead of starting with giant abstract slogans like "Freedom of the Will," J. L. Austin asks us to study the clever everyday excuses people give when things go wrong: "It was an accident," "I did it by mistake," "I wasn’t thinking," "I had no choice." Studying these tiny differences—like shooting your donkey by mistake versus shooting mine by accident—reveals the rich map of real human responsibility!
+  - *Deeper Philosophical Point:* Austin models ordinary-language philosophy as "linguistic phenomenology," distinguishing "justifications" (accepting responsibility while arguing the act was right) from "excuses" (admitting the act was bad while denying full responsibility). By dissecting fine-grained distinctions—mistake vs. accident, inadvertence vs. carelessness, compulsion vs. temptation—Austin exposes how classical determinism overlooks the actual nuances of agential breakdown.
 
 #### Verbs, Adverbs, and Existential Event-Quantification (Davidson) `[Intermediate]`
 *Primary Source:* Davidson, D. (2001). The Logical Form of Action Sentences. In Essays on actions and events.

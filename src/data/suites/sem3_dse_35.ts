@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Metaethics',
   guideWords: 'EXPRESSIVISM — ERROR THEORY — MORAL REALISM',
   orientation: {
+    simpleOverview:
+      'We argue about right and wrong every day: ’Is lying to protect a friend okay?’ or ’Should wealth be taxed more?’ Metaethics steps back one giant floor and asks what we are even doing when we say something is ’wrong’ or ’good.’ Are we stating an objective fact about the universe, like ’water boils at 100°C,’ or are we really just cheering and booing—expressing our feelings like ’Hooray for kindness!’ and ’Boo to cruelty!’? Across four units, we explore theories that treat moral talk as emotional expression, theories claiming all moral beliefs are actually false, theories insisting moral truths are real features of the world, and modern attempts to solve what makes morality genuinely binding.',
     whatIsIt:
       '**Metaethics (`DU DSE 35 / CBCS PHIL 203`, 4 Credits)** steps one level *above* everyday normative debates (`“Is lying wrong?”`, `“Should we maximize utility?”`) to investigate the **semantic, metaphysical, psychological, and epistemological foundations of morality itself**. Does saying *“Cruelty is wrong”* describe an objective moral fact (`Cognitivism & Realism`), vent an emotional attitude (`Emotivism & Quasi-Realism`), utter a systematically false claim about non-existent queer properties (`Error Theory`), or implicitly invoke a local socio-bargaining convention (`Moral Relativism`)? Spanning **Hume, Ayer, Blackburn, Mackie, Harman, Moore, Antony & Garcia (2023), Michael Smith, and Robert Audi (2023)**, DSE 35 trains you to dissect moral language, agency, and reality with analytical precision.',
     whyItMatters:
@@ -58,6 +60,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Moral non-cognitivism and its varieties',
       whatThisUnitCovers:
         'Traces the non-cognitivist tradition from **David Hume’s (2007)** *Treatise* account of passion, motivation, and the *is–ought* gap (`pp. 8–17`), through **A. J. Ayer’s (2007)** logical-positivist **Emotivism** (`pp. 18–24`), to **Simon Blackburn’s (2006)** **Quasi-Realism** confronting the **Frege–Geach Problem** (`pp. 349–360`).',
+      simpleIntro:
+        'Imagine knowing every single physical fact about a crime—who pulled the trigger, how fast the bullet moved, what pain followed—and still feeling that something crucial is missing until you care. Why can’t cold facts alone push us to act? This unit examines ’non-cognitivism,’ the view that moral statements are not true-or-false reports about reality at all. Starting with David Hume’s insight that reason is the slave of our passions, we see how emotivists treat moral claims as bursts of feeling, and how modern ’quasi-realists’ try to explain why our emotional judgments still sound and behave just like everyday truths.',
+      readingGuides: [
+        {
+          citation: 'Hume (2007); Ayer (2007); Blackburn (2006)',
+          simpleTakeaway:
+            'Hume argues that facts alone never motivate us—desire and feeling move us, and you cannot jump from what ’is’ to what ’ought’ to be. Ayer pushes this further: saying ’stealing is wrong’ is just like yelling ’Stealing—ugh!’ Blackburn shows how expressing attitudes can still follow logical rules, though critics test this with tricky ’if-then’ sentences.',
+          deepInsight:
+            'Hume’s motivational internalism and Is–Ought Guillotine ground anti-rationalism, which Ayer radicalizes via logical-positivist emotivism. Blackburn’s quasi-realism builds realist-sounding logical discourse from projective attitudes, directly confronting the Frege–Geach embedding problem: explaining how unasserted moral clauses preserve uniform meaning inside conditionals and valid inferences.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -194,6 +207,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Metaphysics of ethics and logical form of moral relativism',
       whatThisUnitCovers:
         'Examines cognitivist anti-realism and relativistic semantics through **J. L. Mackie’s (2007)** **Moral Error Theory** (*"The Subjectivity of Values"*, pp. 25–35 — Relativity & Queerness arguments) and **Gilbert Harman’s (2007)** **Moral Relativism** (*"Moral Relativism Defended"*, pp. 41–50 — inner judgments & implicit bargaining agreements).',
+      simpleIntro:
+        'What if people who say ’murder is objectively wrong’ really are trying to state a fact—just like people who once talked about witches or unicorns—and yet there are simply no such things as objective moral facts in the universe? That startling position is called ’moral error theory.’ In this unit, we examine why J. L. Mackie believed ordinary moral language commits us to spooky, built-in ’must-do’ rules that science can never find, and how Gilbert Harman argued that morality works more like an unspoken social bargain among groups than one universal law written into the cosmos.',
+      readingGuides: [
+        {
+          citation: 'Mackie (2007); Harman (2007)',
+          simpleTakeaway:
+            'Mackie thinks we genuinely mean ’objectively wrong’ when we condemn cruelty—we are just mistaken, because the universe holds no magic commands floating outside human minds; moral disagreement across cultures and the sheer oddness of objective ’oughts’ give it away. Harman argues moral rules work like traffic agreements: true relative to a group’s shared bargaining.',
+          deepInsight:
+            'Mackie defends cognitivist anti-realism via two arguments: the Argument from Relativity (deep intercultural variation) and the Argument from Queerness (metaphysical/epistemic oddness of objectively prescriptive facts). Harman defends moral relativism through the logical form of ’inner judgments,’ arguing moral reasons only apply to agents party to an implicit motivational agreement.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -331,6 +355,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Moral realism and its varieties',
       whatThisUnitCovers:
         'Examines the two flagship realist responses to anti-realism: **G. E. Moore’s (2007)** **Ethical Non-Naturalism** (*"The Subject Matter of Ethics"*, *Principia Ethica* selections, pp. 58–61 — indefinability of `“good,”` **Naturalistic Fallacy**, **Open Question Argument**) and **Louise Antony & Ernesto V. Garcia’s (2023)** contemporary defense of **Ethical Naturalism** (*"Ethical Naturalism: Problems and Prospects"*, *Oxford Handbook of Moral Realism*, pp. 249–276).',
+      simpleIntro:
+        'Deep down, many of us suspect that torturing an innocent child is genuinely wrong—not merely disliked, not just a cultural rule, and not a collective hallucination. If morality is real, though, what kind of real thing is it? Is ’goodness’ made out of ordinary natural stuff like human happiness and health, or is it a special, unbreakable property of its own? This unit looks at ’moral realism.’ We test G. E. Moore’s famous argument that trying to define ’good’ as ’pleasurable’ or ’natural’ always leaves an open question, and explore recent defenses of ethical naturalism.',
+      readingGuides: [
+        {
+          citation: 'Moore (2007); Antony & Garcia (2023)',
+          simpleTakeaway:
+            'Moore argues ’good’ is simple and indefinable—just like yellow. Even if you know something brings pleasure, it still makes sense to ask ’Okay, but is this pleasure good?’, proving ’good’ cannot just mean ’pleasure.’ Antony and Garcia reply that moral properties can still be real natural facts—just as water turned out to be H2O even though the words once felt different.',
+          deepInsight:
+            'Moore’s Open Question Argument (OQA) targets the ’naturalistic fallacy,’ establishing non-naturalist intuitionism by showing conceptual non-synonymy between moral and natural predicates. Antony and Garcia revitalize ethical naturalism by distinguishing semantic synonymy from synthetic, a posteriori metaphysical identity—explaining how natural facts can constitute moral reality without collapsing conceptual space.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -467,6 +502,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'The status of morality',
       whatThisUnitCovers:
         'Synthesizes the metaethical status of morality around **objectivity** and **naturalistic/explanatory viability** through **Michael Smith’s (2007)** *"Realism"* (`pp. 63–68`, condensing *The Moral Problem* triad & rational-convergence dispositionalism) and **Robert Audi’s (2023)** *"The Explanatory Roles of Moral Facts and the Case for Moral Realism"* (`Oxford Handbook of Moral Realism`, pp. 456–474), alongside key Suggested Readings (**Foot, McDowell, Horwich, Foster & Schroeder, Shafer-Landau**).',
+      simpleIntro:
+        'Even if moral facts exist, one stubborn puzzle remains: how can a real fact about the world also pull at our heartstrings and give us a reason to act? Suppose we meet someone completely indifferent to suffering—does morality still have a grip on them? This final unit brings together the strands of metaethics to ask what authority morality holds. We study Michael Smith’s attempt to capture what fully rational people would agree to desire, and Robert Audi’s case that moral facts genuinely help explain our actions, judgments, and shared social life.',
+      readingGuides: [
+        {
+          citation: 'Smith (2007); Audi (2023)',
+          simpleTakeaway:
+            'Smith solves the tug-of-war between moral facts and personal motivation by defining what is right as what a calmer, fully informed version of you would want you to do—making moral truth something rational people would converge on. Audi argues moral truths aren’t idle ghosts: recognizing unfairness genuinely explains why protests happen and why fair laws endure.',
+          deepInsight:
+            'Smith tackles ’The Moral Problem’—reconciling cognitivism, motivational internalism, and Humean psychology—through dispositional rational-convergence realism. Audi counters Harman-style explanatory-impotence objections by showing how moral properties play non-redundant explanatory roles in character, moral perception, and normative social stability, defending robust moral realism.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

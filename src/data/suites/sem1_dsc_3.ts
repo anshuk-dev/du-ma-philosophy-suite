@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Logic',
   guideWords: 'VALIDITY — DEDUCTION — KRIPKE',
   orientation: {
+    simpleOverview:
+      'Why does a detective know an argument is airtight before checking all the facts, while another argument sounds smooth yet hides a trick? Formal logic teaches us to strip away distracting wording and inspect the pure skeleton of reasoning. In this course, we start with truth-functional logic: turning everyday sentences into symbols for ’and,’ ’or,’ and ’if-then’ and testing arguments with truth tables. Next, we learn natural deduction—step-by-step proofs using clear rules and quantifiers like ’all’ and ’some.’ Then we explore modal logic, adding ’necessarily’ and ’possibly’ through possible worlds. Finally, we compare neat formal symbols with nuanced human conversation.',
     whatIsIt:
       'What is Formal & Philosophical Logic? At its core, logic is the systematic study of valid inference—determining when a conclusion is guaranteed to be true whenever its premises are true, purely in virtue of form rather than empirical guesswork. This paper builds the full logical toolkit in four progressive movements: translating ordinary claims into truth-functional formulas and testing them mechanically with truth tables (Hurley Ch. 6); deriving theorems and conclusions step-by-step inside propositional and predicate natural deduction systems (Hurley Ch. 7–8); expanding classical extensional logic with necessity and possibility across Kripke possible-world frames (Priest Ch. 2–3); and resolving the subtle tensions between austere formal notation and living human conversation, restricted quantifiers, definite descriptions, and proper names (Grice 1989; Borg & Lepore 2001).',
     whyItMatters:
@@ -54,6 +56,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Basic Concepts',
       whatThisUnitCovers:
         'Grounded in Patrick Hurley’s *A Concise Introduction to Logic* (12th ed., Chapter 6), this unit introduces the building blocks of deductive propositional logic: truth-apt statements, validity versus soundness, the five truth-functional connectives (`~`, `·`, `∨`, `⊃`, `≡` / `¬, ∧, ∨, →, ↔`), compound formula parsing, complete truth tables for statement classification and pairwise logical relations, and full as well as indirect (short) truth tables for evaluating argument validity.',
+      simpleIntro:
+        'Suppose someone says, ’Either the train was late or my watch stopped; the train was on time, so my watch stopped.’ Notice you don’t need to know anything about trains or watches to see why that conclusion must follow if the premises are true! That guarantee is deductive validity. In this unit, you learn to separate valid structure from true facts (soundness), translate English words like ’and,’ ’or,’ ’not,’ and ’if...then’ into exact truth-functional symbols, and build truth tables that mechanically test whether any argument is bulletproof or flawed.',
+      readingGuides: [
+        {
+          citation: 'Patrick Hurley (2014) — A Concise Introduction to Logic (12th Ed., Ch. 6)',
+          simpleTakeaway:
+            'Hurley shows step by step how to turn messy English sentences into clean logical formulas using five basic connectors (¬, ∧, ∨, →, ↔). With truth tables, you never have to guess whether an argument works—you simply check every possible true/false combination. If even one row makes all premises true and the conclusion false, the argument fails.',
+          deepInsight:
+            'Chapter 6 establishes classical bivalent propositional semantics, distinguishing deductive validity (truth-preservation across all valuations) from soundness and classifying formulas into tautologies, contradictions, and contingencies. Hurley’s indirect truth-table method anticipates semantic proof search by hunting directly for countermodels (assignments making premises true and conclusion false) rather than enumerating all 2ⁿ rows.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -220,6 +233,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Natural Deduction Systems',
       whatThisUnitCovers:
         'Grounded in Patrick Hurley’s *A Concise Introduction to Logic* (12th ed., Chapters 7 and 8), this unit moves from truth tables to syntactic proof construction: the 18 propositional rules (8 Rules of Implication, 10 Rules of Replacement), Conditional Proof (`CP`), Indirect Proof (`IP`), zero-premise proofs of logical truths, and first-order Predicate Logic (`∀, ∃`) including Change of Quantifier (`CQ`), `UI, UG, EI, EG` restrictions, relational predicates, and identity (`=`).',
+      simpleIntro:
+        'Truth tables work nicely when an argument has two or three simple ideas, but what if it has ten—requiring over a thousand rows—or talks about ’every student’ and ’some book’? That is where natural deduction shines! Think of it like solving a puzzle or playing chess with eighteen trusted moves: starting from given premises, you unlock new lines step by step until you reach the conclusion. In this unit, you also learn conditional and indirect proofs (’suppose the opposite and watch it crash!’), plus quantifier rules for ’for all’ (∀), ’there exists’ (∃), and identity (=).',
+      readingGuides: [
+        {
+          citation: 'Patrick Hurley (2014) — A Concise Introduction to Logic (12th Ed., Chs. 7–8)',
+          simpleTakeaway:
+            'Chapter 7 gives you a toolkit of 18 reliable inference and replacement rules, plus smart strategies like Conditional Proof (assume ’if X’ to prove ’then Y’) and Indirect Proof (assume the opposite and derive a contradiction). Chapter 8 adds quantifiers so you can prove arguments involving ’everyone,’ ’someone,’ relationships like ’loves,’ and identity (’the author of Hamlet is Shakespeare’).',
+          deepInsight:
+            'Hurley Chapters 7–8 present a syntactic natural deduction calculus covering propositional logic and first-order predicate logic with identity (=). Mastering quantifier instantiation and generalization restrictions (UI, UG, EI, EG) exposes the formal machinery behind variable binding, quantifier-scope ambiguities, and relational predicates—bridging syntactic derivability (⊢) with semantic validity (⊨).',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -389,6 +413,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Modal Logic',
       whatThisUnitCovers:
         'Grounded in Graham Priest’s *An Introduction to Non-Classical Logic* (2001, Chapters 2 and 3), this unit extends classical logic with the modal operators `□` (necessity) and `◇` (possibility), builds Kripke possible-world interpretations `⟨W, R, ν⟩`, introduces semantic tableaux for basic normal modal logic `K`, classifies extensions (`D, T, B, S4, S5`) via relational frame conditions (`η, ρ, σ, τ, Euclidean`), and explores philosophical interpretations of possible worlds across alethic, epistemic, deontic, and ontological debates.',
+      simpleIntro:
+        'It happens to be true that there are eight planets in our solar system, yet things could easily have turned out differently. By contrast, 2 + 2 = 4 could never have been false in any imaginable world! Ordinary logic cannot easily capture that difference between possible truth and necessary truth. Modal logic solves this by adding two small operators: a box (□) for ’necessarily’ and a diamond (◇) for ’possibly.’ Using Saul Kripke’s idea of ’possible worlds’ linked by accessibility paths, this unit shows how changing those links creates an entire family of modal logics (K, D, T, B, S4, S5).',
+      readingGuides: [
+        {
+          citation: 'Graham Priest (2001) — An Introduction to Non-Classical Logic (Chs. 2–3)',
+          simpleTakeaway:
+            'Priest introduces Kripke’s brilliant picture: ’necessarily true’ means true in every reachable possible world, while ’possibly true’ means true in at least one. Using clear tree-diagrams (tableaux), he shows how tweaking simple rules about how worlds ’see’ each other—like whether a world sees itself—changes which modal arguments count as valid, and applies this to knowledge or duty.',
+          deepInsight:
+            'Priest Chapters 2–3 develop normal modal logic K via Kripke relational frames (W, R) and semantic tableaux, demonstrating how frame constraints on accessibility R (seriality, reflexivity, symmetry, transitivity) correspond directly to the axiom hierarchy D, T, B, S4, and S5. He also explores non-alethic modalities (epistemic, deontic) and debates between modal realism and ersatzism.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -555,6 +590,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Formal Language and Natural Language',
       whatThisUnitCovers:
         'Grounded in H. P. Grice’s *"Logic and Conversation"* (*Studies in the Way of Words*, 1989, pp. 22–40) and Emma Borg & Ernie Lepore’s *"Symbolic Logic and Natural Language"* (2001), this unit examines the gap between classical formal symbols and living speech: separating truth-conditional implication from conversational implicature under the Cooperative Principle, upgrading unary unrestricted quantifiers to restricted and generalized quantifiers (`most`, domain restriction), and adjudicating between Russell’s Theory of Definite Descriptions and Kripke’s rigid-designation critique of descriptivism.',
+      simpleIntro:
+        'If a friend texts, ’I ate some of the cookies,’ you naturally assume they didn’t eat all of them—even though logically, ’all’ includes ’some’! Why does everyday speech routinely mean more than literal logic says? In this final unit, we examine the rocky bridge between clean symbols and living human language. First, Paul Grice explains how unspoken rules of helpful conversation create ’implicatures.’ Then we tackle tricky phrases like ’the present King of France’ (Bertrand Russell’s famous puzzle) and ask whether ordinary names like ’Aristotle’ act like hidden descriptions or point directly to the person across possible worlds (Saul Kripke).',
+      readingGuides: [
+        {
+          citation: 'H. P. Grice (1989) ’Logic and Conversation’ & E. Borg & E. Lepore (2001) ’Symbolic Logic and Natural Language’',
+          simpleTakeaway:
+            'Grice rescues formal logic from looking broken by separating what words literally say from what speakers politely imply—like writing a glowing recommendation letter that only praises neat handwriting to hint the candidate lacks talent! Borg and Lepore then show how logicians handle tricky English phrases like ’most’ and ’the King of France’ by uncovering their hidden structure.',
+          deepInsight:
+            'Grice’s Cooperative Principle and conversational maxims (Quantity, Quality, Relation, Manner) explain conversational implicatures as pragmatic overlays preserving classical truth-functional semantics. Borg and Lepore complement this by surveying generalized quantifiers, restricted quantification, Russell’s Theory of Descriptions (eliminating non-referring terms via existential quantification and scope), and the descriptivism versus Kripkean rigid-designation debate on proper names.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

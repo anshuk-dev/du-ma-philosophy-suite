@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Virtue Epistemology',
   guideWords: 'ABILITY — RISK — RESPONSIBILITY — AGENCY',
   orientation: {
+    simpleOverview:
+      'Imagine an archer shooting at a target: if a sudden gust of wind blows a sloppy shot straight into the bullseye, that wasn’t real skill—it was pure luck. Traditional theories of knowledge asked mainly about rules and evidence for isolated beliefs. Virtue epistemology flips the spotlight onto the thinker. Just like skilled archery, real knowledge happens when you hit the truth because of your own reliable mental abilities or good intellectual habits—like curiosity, open-mindedness, and careful judgment—rather than lucky guesses. Across four units, we compare skill-based and character-based views of knowledge, test them against luck and trusting other people’s word, and explore how knowing works in social communities.',
     whatIsIt:
       '**Virtue Epistemology (`DU DSE 36 / CBCS PHIL 321`, 4 Credits)** shifts the center of gravity in epistemology away from impersonal propositions and rules (`“when is belief p justified?”`) toward the **epistemic agent**—asking what it means for truth to arise **through cognitive abilities, intellectual character virtues, and responsible epistemic agency**. Spanning both **Virtue Reliabilism** (*John Greco, Ernest Sosa, Duncan Pritchard*) and **Virtue Responsibilism** (*Linda Zagzebski, Berit Brogaard, Jason Baehr, Kurt Sylvan*), alongside cutting-edge critiques from **testimonial epistemology (`Jennifer Lackey`)**, **explanatory salience (`Georgi Gardiner`)**, **internalist intelligibility (`Jonathan L. Kvanvig`)**, and **socialized virtue theory (`D. Jarczewski & W. D. Riggs 2025`)**, DSE 36 stages the richest contemporary debate on what makes knowledge genuinely valuable.',
     whyItMatters:
@@ -58,6 +60,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Ability and Knowledge',
       whatThisUnitCovers:
         'Establishes the **Virtue Reliabilist** framework grounding knowledge in cognitive ability and performance normativity through **John Greco (`2012`)** (*“The Nature of Knowledge”*, pp. 97–115), **Georgi Gardiner (`2018`)** (*“Virtue Epistemology and Explanatory Salience”*, pp. 296–308), and **Ernest Sosa (`2012`)** (*Selections from “A Virtue Epistemology: Apt Belief and Reflective Knowledge”, Vol. 1*, pp. 73–96 & *“Knowing Full Well: The Normativity of Beliefs as Performances”*, pp. 171–184).',
+      simpleIntro:
+        'Suppose you look at a working clock and rightly believe it is 3:00 PM—but what if the clock had actually stopped twelve hours earlier at 3:00 AM? You hold a true belief with good evidence, yet something feels fake about calling it knowledge. This unit introduces the core idea of ’ability-based’ virtue epistemology. Thinkers like Ernest Sosa and John Greco compare beliefs to performances like archery: a belief counts as real knowledge only when its accuracy comes from your own skill—it is accurate because it is well-aimed, not because luck stepped in.',
+      readingGuides: [
+        {
+          citation: 'Greco (2012); Gardiner (2018); Sosa (2012, two selections)',
+          simpleTakeaway:
+            'Greco says you deserve credit for knowing something only when your own mental skill best explains why you got it right. Sosa uses archery’s AAA rule: a belief should be Accurate (true), Adroit (skillful), and Apt (true because of your skill)—distinguishing quick ’animal’ knowing from reflective knowing. Gardiner asks why ’credit’ sometimes feels tricky to pin down.',
+          deepInsight:
+            'Greco’s explanatory-salience credit view grounds knowledge in cognitive ability, facing Gardiner’s challenge over whether causal salience is metaphysical or contextually pragmatic. Sosa articulates his AAA performance-normativity framework, separating aptness (animal knowledge) from meta-aptness—knowing full well through second-order reflection on the reliability of one’s cognitive competence.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -195,6 +208,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Luck, Risk, and Testimony',
       whatThisUnitCovers:
         'Examines the structural limits of pure ability-based epistemology through **Duncan Pritchard (`2016`)** (*“Epistemic Risk”*, *Journal of Philosophy* 113(11): 550–571 — distinguishing epistemic luck from modal epistemic risk, and intervening vs. environmental luck) and **Jennifer Lackey (`2009`)** (*“Knowledge and Credit”*, *Philosophical Studies* 142(1): 27–42 — Chicago Visitor & Creationist Teacher testimonial challenges).',
+      simpleIntro:
+        'Think of two everyday cases. First, you drive past a countryside full of fake painted barns, happening to glance at the one real barn and thinking, ’That’s a barn.’ Second, a stranger in a new city gives you accurate directions to the train station. In the first case, skill got you right—yet you almost got fooled! In the second, you relied on a stranger’s honesty more than your own eyesight. This unit probes how skill theories handle epistemic luck, real-world risk, and testimony—where getting the truth seems to belong more to the speaker than to the listener.',
+      readingGuides: [
+        {
+          citation: 'Pritchard (2016); Lackey (2009)',
+          simpleTakeaway:
+            'Pritchard separates lucky flukes from dangerous risks: even if a belief is true right now, high risk of error—like walking near a cliff edge—can ruin knowledge. Lackey asks about trusting a stranger’s directions: since the speaker did almost all the work, credit-based theories struggle to explain why the listener still genuinely knows the way.',
+          deepInsight:
+            'Pritchard refines anti-luck virtue epistemology by distinguishing modal closeness (luck) from probabilistic epistemic risk, contrasting intervening and environmental Gettier luck. Lackey’s Chicago-visitor testimony puzzle targets Greco-style credit attribution, arguing that testimonial knowledge requires neither primary credit going to the hearer nor strict reduction to personal cognitive ability.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -332,6 +356,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Responsibilist Approach to Virtue Epistemology',
       whatThisUnitCovers:
         'Pivots from sub-personal cognitive faculties (`Reliabilism`) to **character-based intellectual virtues and agent accountability (`Responsibilism`)** through **Linda Zagzebski (`2000`)** (*“From Reliabilism to Virtue Epistemology”*, pp. 141–151 — *Meno*/Swamping Value Problem & Truth-Motivated Character Virtues) and **Berit Brogaard (`2023`)** (*“Virtue Epistemology and Epistemic Responsibility”*, pp. 213–246 — arguing externalist virtue accounts cannot dispense with motivational responsibility).',
+      simpleIntro:
+        'Is being a good knower just like having sharp eyesight or fast memory—an automatic talent—or is it more like being courageous, fair-minded, and patient? Suppose two detectives have equally sharp eyes, yet one cares deeply about truth while the other rushes to blame the easiest suspect. This unit explores ’virtue responsibilism,’ led by Linda Zagzebski. Inspired by Aristotle’s ethics, responsibilists put moral-style intellectual virtues—like curiosity, humility, and perseverance—at the center of knowledge, asking why true knowledge feels so much more valuable than a lucky guess.',
+      readingGuides: [
+        {
+          citation: 'Zagzebski (2000); Brogaard (2023)',
+          simpleTakeaway:
+            'Zagzebski asks an ancient puzzle from Plato’s Meno: why is knowing the road worth more than merely guessing right—just as a great cup of coffee beats the exact same liquid poured by a lucky machine? She answers that knowledge requires genuine love of truth plus reliable skill. Brogaard tests how responsible effort interacts with external reliability.',
+          deepInsight:
+            'Zagzebski formulates the ’swamping problem’ against pure process reliabilism—showing external reliability adds no extra value once truth is already achieved—and constructs character-based virtue responsibilism uniting truth-motivation with reliable success. Brogaard bridges internalist epistemic responsibility with externalist knowledge constraints, evaluating hybrid virtue requirements.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -469,6 +504,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Alternative approaches to virtue epistemology',
       whatThisUnitCovers:
         'Explores cutting-edge alternative frameworks expanding virtue epistemology beyond classical reliabilist-vs.-responsibilist binaries through **Jason Baehr (`2015`)** (*“Character Virtues, Epistemic Agency, and Reflective Knowledge”*, pp. 74–87), **Jonathan L. Kvanvig (`2020`)** (*“Virtue Epistemology, Two Kinds of Internalism, and the Intelligibility Problem”*, pp. 147–165), **D. Jarczewski & W. D. Riggs (`2025`)** (*“Socializing Virtue Epistemology”*, *Episteme* pp. 1–19), and **Kurt Sylvan (`2020`)** (*“Responsibilism Within Reason”*, pp. 225–256).',
+      simpleIntro:
+        'Today we rely on Google Maps, climate scientists, medical tests, and teammates every hour—nobody knows much entirely on their own. Does virtue epistemology still work when knowledge is shared across groups and tools, and how do our inner reasons connect to reliable habits? This final unit examines new directions in virtue epistemology. We look at attempts to blend intellectual character with rational evidence, puzzles about whether our reasons must always be visible inside our minds, and fresh proposals for ’socializing’ virtue epistemology when knowing becomes a team sport.',
+      readingGuides: [
+        {
+          citation: 'Baehr (2015); Kvanvig (2020); Jarczewski & Riggs (2025); Sylvan (2020)',
+          simpleTakeaway:
+            'Baehr and Sylvan ask how character traits like open-mindedness work hand-in-hand with solid reasons and active judgment. Kvanvig examines whether thinkers must be able to grasp why their own beliefs make sense from the inside. Jarczewski and Riggs explore ’team knowledge’—what happens to personal credit when we outsource thinking to experts and tech.',
+          deepInsight:
+            'Baehr and Sylvan refine character-virtue responsibilism around epistemic agency, reflective rationality, and normative reasons. Kvanvig distinguishes access and mentalist internalisms via the ’intelligibility problem’ for pure externalism, while Jarczewski and Riggs critique three forms of epistemic individualism, mapping virtue constraints across distributed cognitive outsourcing.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

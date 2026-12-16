@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Teaching Methodologies in Philosophy',
   guideWords: 'DIALOGUE — INCLUSION — PEDAGOGY',
   orientation: {
+    simpleOverview:
+      'Knowing a philosophical theory yourself and helping a room full of diverse students actually grasp it are two very different crafts. Teaching Methodologies in Philosophy turns you from a passive student into a thoughtful educator who blends clear ideas with practical classroom skill. First, you clarify what makes genuine teaching different from propaganda, indoctrination, or mechanical drill, while exploring holistic goals from India’s NEP 2020 alongside inclusive classroom design. Next, you roll up your sleeves with hands-on teaching tools: Socratic questioning, thought experiments, literature-driven moral imagination, clear lesson plans, fair rubrics, and short practice lessons.',
     whatIsIt:
       '**Teaching Methodologies in Philosophy (`DU SBC 11`, NEP 2025–26, 2 Credits)** bridges **philosophical foundations of education** (`R. S. Peters 2010`, `A. N. Whitehead 1929`, `John Dewey 1904`, `Paulo Freire 1970`, `bell hooks 1994`, `S. K. Miller 2024`) with the **practical craft of university and school philosophy teaching**. Rather than treating pedagogy as mechanical classroom tricks, SBC 11 trains postgraduate learners to distinguish genuine philosophical education from propaganda, indoctrination, and rote training, build inclusive Universal Design for Learning (`UDL`) classrooms, facilitate Socratic and literary-imaginative inquiry, design aligned rubrics and assessments, and curate a reflective teaching portfolio.',
     whyItMatters:
@@ -58,6 +60,9 @@ const suite: CourseStudySuite = {
       unitTitle: 'Foundations of Teaching Philosophy (Theory + Practice)',
       whatThisUnitCovers:
         'Examines what makes philosophy teaching an intellectual, dialogical, and ethical activity (`R. S. Peters 2010`), holistic and Indian Knowledge Systems (`IKS`) aims of education under NEP 2020 (`Whitehead 1929`), student anxieties toward dense abstraction, inclusive pedagogy (`Freire 1970`, `bell hooks 1994`, `UDL`, stereotype threat, disability accommodations), expository vs. dialogical scaffolding (`teaching arguments vs. views`), and ethical integration of digital platforms, OERs, and AI tools.',
+      simpleIntro:
+        'Think back to the best teacher you ever had—and the worst. One probably sparked your curiosity and respected your questions; the other may have forced you to memorize lines without understanding why they mattered. This unit digs into the philosophy behind good teaching. You separate true education—which builds independent judgment—from propaganda or rote training. You also explore how inclusive classrooms welcome every learner regardless of background, how to guide beginners through tricky primary texts, and how to weave Indian Knowledge Systems and digital tools thoughtfully into modern lessons.',
+      readingGuides: [],
       concepts: [
         {
           id: 'u1_c1',
@@ -212,6 +217,52 @@ const suite: CourseStudySuite = {
       unitTitle: 'Pedagogical Approaches, Planning, and Assessment (Theory + Practice)',
       whatThisUnitCovers:
         'Equips aspiring philosophy educators with active inquiry methods (`Socratic Method, pictorial argument representation, concept mapping, case studies & thought experiments including Indian examples, Miller 2024 on literature & moral imagination, role-playing, Think-Pair-Share, peer teaching, gamification`), structured lesson planning and classroom management (`handling dominant/silent voices, conflict, time`), constructive alignment of formative vs. summative assessments and rubrics, micro-teaching, and reflective teaching portfolios anchored in `John Dewey (1904)`.',
+      simpleIntro:
+        'Great philosophy classes do not happen by accident; they are carefully designed before the teacher walks into the room. In this practical unit, you learn how to turn abstract ideas into engaging activities—like thought experiments, concept maps, and stories that stretch students’ moral empathy. Following John Dewey and modern pedagogy, you connect educational theory directly to real lesson plans, fair grading rubrics, and constructive feedback. Finally, you test your own voice through micro-teaching and build a reflective portfolio showing what worked and how to grow.',
+      readingGuides: [
+        {
+          citation: 'R. S. Peters (2010), The Concept of Education (Selected Chapters)',
+          simpleTakeaway:
+            'Peters clarifies that teaching is not just stuffing facts into heads or training tricks like teaching a dog to sit. Real education passes on things of lasting value in a way that respects the student’s growing ability to think for themselves and understand why an idea matters.',
+          deepInsight:
+            'Peters’s conceptual analysis establishes three normative criteria for education: transmission of worthwhile content, cognitive perspective (understanding principles rather than isolated skills), and wittingness/voluntariness—demarcating genuine teaching from indoctrination, conditioning, and instrumental training.',
+        },
+        {
+          citation: 'John Dewey (1904), The Relation of Theory to Practice in Education',
+          simpleTakeaway:
+            'Should new teachers spend all their time copying classroom tricks, or studying how human minds learn? Dewey argues both extremes fail: copying tricks produces narrow habits, while pure theory stays disconnected unless tested in practice. Good teachers learn to watch how students actually think in real classrooms.',
+          deepInsight:
+            'Dewey distinguishes the apprenticeship model (imitation of routine technique) from the laboratory model of teacher preparation. Practical fieldwork should cultivate intellectual habits of diagnostic observation—interpreting student inquiry through educational theory rather than chasing short-term classroom control.',
+        },
+        {
+          citation: 'A. N. Whitehead (1929), The Aims of Education and Other Essays',
+          simpleTakeaway:
+            'Whitehead coins a memorable warning against inert ideas—facts memorized for a test that sit dead in the mind without ever connecting to real life. Teaching a few core ideas deeply and letting students play with them beats rushing through a bloated list of disconnected facts.',
+          deepInsight:
+            'Whitehead’s process philosophy of education frames learning as a rhythmic cycle—romance (wonder), precision (disciplined grammar/analysis), and generalization (creative application)—protesting curricula stuffed with fragmented, utilitarian-deadened propositions.',
+        },
+        {
+          citation: 'S. K. Miller (2024), Using Literature to Improve the Moral Imagination',
+          simpleTakeaway:
+            'Dry ethical rules rarely change how we treat people, because we do not feel what others go through. Miller shows how reading rich stories in philosophy class lets students step inside unfamiliar lives, building the moral imagination needed to think fairly and compassionately about tough dilemmas.',
+          deepInsight:
+            'Miller advances narrative pedagogy in pre-college and undergraduate philosophy, arguing that literary engagement develops empathetic perspective-taking and contextual moral perception—capacities often neglected by purely formal rule-based ethics instruction.',
+        },
+        {
+          citation: 'bell hooks (1994), Teaching to Transgress (Selected Chapters)',
+          simpleTakeaway:
+            'For bell hooks, a lively classroom is never a place where students sit silently while a professor drones from old notes. Treating teaching as an act of freedom means welcoming students’ real voices, emotions, and life experiences—building trust so everyone takes bold intellectual risks together.',
+          deepInsight:
+            'Drawing on Freire and Black feminist thought, hooks advances engaged pedagogy: dismantling the mind–body split and authoritarian classroom hierarchy so vulnerability, cultural plurality, and critical dialogue fuel collective liberation.',
+        },
+        {
+          citation: 'Paulo Freire (1970), Pedagogy of the Oppressed (Selected Chapters)',
+          simpleTakeaway:
+            'Freire asks every teacher a blunt question: are you treating students like empty buckets waiting to be filled, or like curious partners capable of questioning the world? True teaching drops top-down control and invites students to think critically about real problems in their own society.',
+          deepInsight:
+            'Freire’s critique of banking education underpins critical pedagogy in philosophy: knowledge is co-constructed through problem-posing dialogue and praxis, turning classroom inquiry into conscientization rather than passive reproduction of dominant ideology.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',

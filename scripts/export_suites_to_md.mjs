@@ -29,6 +29,9 @@ for (const file of files) {
     '',
     '## 1. Orientation: What Is This Philosophy?',
     '',
+    ...(suite.orientation.simpleOverview
+      ? ['### In Simple English (Before Any Jargon)', '', suite.orientation.simpleOverview, '']
+      : []),
     suite.orientation.whatIsIt,
     '',
     '### Why It Matters',
@@ -54,8 +57,23 @@ for (const file of files) {
   for (const unit of suite.unitsContent) {
     lines.push(`### Unit ${unit.unitNumber}: ${unit.unitTitle}`);
     lines.push('');
+    if (unit.simpleIntro) {
+      lines.push(`#### Start Here — In Simple English (Basics)`);
+      lines.push(unit.simpleIntro);
+      lines.push('');
+    }
     lines.push(unit.whatThisUnitCovers);
     lines.push('');
+    if (unit.readingGuides && unit.readingGuides.length > 0) {
+      lines.push(`#### Essential Readings — Simple-to-Deep Takeaways`);
+      lines.push('');
+      for (const rg of unit.readingGuides) {
+        lines.push(`- **${rg.citation}**`);
+        lines.push(`  - *In Simple English:* ${rg.simpleTakeaway}`);
+        lines.push(`  - *Deeper Philosophical Point:* ${rg.deepInsight}`);
+      }
+      lines.push('');
+    }
 
     for (const c of unit.concepts) {
       lines.push(`#### ${c.name} \`[${c.tier}]\``);

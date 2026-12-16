@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Philosophizing Gender',
   guideWords: 'OBJECTIVITY — MYSTICISM — CAPABILITIES',
   orientation: {
+    simpleOverview:
+      'Traditional philosophy often speaks as if a thinker can float above body, gender, caste, and geography to gaze at pure, universal truth. Philosophizing Gender asks what happens when we take seriously the simple fact that every knower lives in a gendered, embodied, and socially unequal world. Unit 1 examines why science and philosophy actually become more objective—not less—when they learn to see from marginalized standpoints, including non-Western contexts. Unit 2 asks how social roles and even our images of the divine quietly shape who counts as authoritative. Unit 3 unpacks how power operates not just by saying no, but by molding everyday desires and trapping people inside interlocking social cages. Finally, Unit 4 bridges Indian feminist movements and global justice to ask how we can honor cultural differences while still defending universal human dignity.',
     whatIsIt:
       '**Philosophizing Gender (`DU DSE 8 / CBCS PHIL 418`, 4 Credits)** confronts core pillars of traditional Western and Indian philosophy—**scientific objectivity, theology, structural power, and universal human values**—through feminist epistemology (`Sandra Harding`, `Uma Narayan`), South Asian gender–caste history (`V. Geetha`), apophatic mysticism (`Luce Irigaray` via `Ann-Marie Priest`), Foucauldian sexuality and analytic oppression theory (`Michel Foucault`, `Marilyn Frye`), and comparative moral–political philosophy (`Nandita Gandhi & Nandita Shah`, `Martha Nussbaum`).',
     whyItMatters:
@@ -58,6 +60,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Knowledge and Gender',
       whatThisUnitCovers:
         'Challenges disembodied neutralist epistemology via **Sandra Harding (1991)** (*"‘Strong objectivity’ and socially situated knowledge"*, *Whose Science? Whose Knowledge?*, pp. 138–163) and **Uma Narayan (2013)** (*"The project of feminist epistemology: Perspective from a nonwestern feminist"*, pp. 370–378).',
+      simpleIntro:
+        'Have you noticed how a wheelchair user spots stairs and missing ramps in a building that able-bodied architects never even noticed? That everyday gap reveals the core question of feminist epistemology: does who you are affect what you can know? Traditional science claimed to look from nowhere, yet often mistook one privileged group’s assumptions for neutral truth. Sandra Harding flips this around with strong objectivity, arguing that starting research from the lives of marginalized people exposes hidden blind spots. Uma Narayan then adds a crucial caution from the Global South: non-Western feminists navigate two worlds at once, avoiding both Western arrogance and romanticized local traditions.',
+      readingGuides: [
+        {
+          citation: 'Sandra Harding, Strong Objectivity and Socially Situated Knowledge (1991)',
+          simpleTakeaway:
+            'Harding shows that pretending scientists have no gender, class, or cultural biases actually makes science less accurate—what she calls weak objectivity. If researchers systematically examine their own social assumptions and begin asking questions from women’s and marginalized lives, they catch blind spots that privileged insiders overlook, achieving stronger objectivity.',
+          deepInsight:
+            'Harding’s feminist standpoint theory rejects both value-free positivism (weak objectivism) and anything-goes relativism. Because all knowledge is socially situated, maximizing objectivity requires bringing the subject of knowledge into the same critical causal plane as the object of study—turning marginal social location into an epistemic resource rather than bias.',
+        },
+        {
+          citation: 'Uma Narayan, The Project of Feminist Epistemology: Perspective from a Nonwestern Feminist (2013)',
+          simpleTakeaway:
+            'Narayan explains why non-Western women often feel caught in the middle: Western writers sometimes treat them as passive victims needing rescue, while local conservatives dismiss feminism as a Western import. Living across traditions gives non-Western feminists a sharp double vision—an ability to spot contradictions on both sides without turning suffering into an exotic badge.',
+          deepInsight:
+            'Narayan nuances standpoint epistemology by exposing hidden Western-centric assumptions inside feminist theory itself. While non-Western feminists possess epistemic privilege from inhabiting multiple worlds (double vision), Narayan warns against romanticizing oppression or assuming seamless sisterhood, urging careful attention to colonial histories and divergent material contexts.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -195,6 +215,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Gender, Divine and Norms',
       whatThisUnitCovers:
         'Unpacks the historical–caste construction of masculinity/femininity and feminine approaches to the sacred via **V. Geetha (2002)** (*Introduction* in *Gender*, Stree Calcutta) and **Ann-Marie Priest (2003)** (*"Woman as god, god as woman: Mysticism, negative theology, and Luce Irigaray"*, *The Journal of Religion* 83(1): 1–23).',
+      simpleIntro:
+        'Growing up, children quickly absorb unspoken rules about how boys and girls ought to look, speak, and dream—even though biology never wrote those scripts. This unit looks at how gender norms are woven into both earthly society and our highest ideals of the sacred. Historian V. Geetha distinguishes biological sex from socially constructed gender, showing how ideas of masculinity and femininity in India intertwine closely with caste hierarchies and family honor. Then Ann-Marie Priest, drawing on philosopher Luce Irigaray, turns skyward to ask: if God is always pictured as a disembodied Father, what changes when women imagine a divine anchored in living, embodied experience?',
+      readingGuides: [
+        {
+          citation: 'V. Geetha, Introduction in Gender (2002)',
+          simpleTakeaway:
+            'Geetha separates sex—anatomical differences at birth—from gender, the shifting social expectations of how men and women must behave. Using everyday Indian realities, she shows that gender never operates alone; rules about proper womanhood and manhood are deeply tied to caste boundaries, household labor, and control over marriage.',
+          deepInsight:
+            'Geetha provides a materialist-sociological genealogy of gender in the South Asian context, demonstrating how patriarchy does not float above society as an abstract ideology. Instead, norms of masculinity and femininity are continuously reproduced through caste endogamy, kinship property relations, and bodily discipline, turning cultural convention into seemingly natural destiny.',
+        },
+        {
+          citation: 'Ann-Marie Priest, Woman as God, God as Woman (2003)',
+          simpleTakeaway:
+            'Priest explores Luce Irigaray’s provocative claim that women lack a spiritual ideal shaped in their own image. Historically, religious language linked the divine with male rationality and treated female bodies as earthly distractions. By reading medieval women mystics alongside Irigaray, Priest imagines a sacredness that honors bodily existence instead of escaping it.',
+          deepInsight:
+            'Priest bridges Irigaray’s sensible transcendental with medieval apophatic mysticism (negative theology). Rather than reversing patriarchy by installing an anthropomorphic goddess, Irigaray and mystics such as Hadewijch and Angela of Foligno use the breakdown of masculine symbolic language to articulate an immanent, embodied horizon of becoming and transcendence.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -332,6 +370,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Power and Oppression',
       whatThisUnitCovers:
         'Analyzes modern disciplinary power and structural oppression via **Michel Foucault (1978)** (*"The Repressive Hypothesis"* in *The History of Sexuality Vol. 1*, pp. 15–50) and **Marilyn Frye (1983)** (*"Oppression"* in *The Politics of Reality: Essays in Feminist Theory*).',
+      simpleIntro:
+        'We usually picture power as a boss or police officer shouting stop!—something purely negative that blocks our desires. This unit reveals two subtler ways oppression works even when nobody is holding a stick. Michel Foucault challenges the famous story that Victorian society simply silenced talk about sex; instead, schools, doctors, and confessions multiplied labels and anxieties that actively shaped who we think we are. Marilyn Frye then offers a vivid picture of oppression as a birdcage: looking at a single wire, you wonder why the bird does not fly away, until you step back and see how all the wires lock together into double binds where every choice hurts.',
+      readingGuides: [
+        {
+          citation: 'Michel Foucault, The Repressive Hypothesis in The History of Sexuality Vol. 1 (1978)',
+          simpleTakeaway:
+            'Foucault flips our usual story about power upside down. We assume modern society merely hushed up sexuality and that talking openly frees us. Actually, institutions—clinics, schools, census takers—never stopped talking about sex; they classified normal and abnormal people so thoroughly that power operates by creating our labels and desires from the inside.',
+          deepInsight:
+            'Foucault rejects the juridico-discursive model of power (power as mere prohibition or law) in favor of productive power. Through the incitement to discourse across medicine, psychiatry, and pedagogy, modern biopower constructs sexual identities as objects of surveillance and self-policing, making confession itself an instrument of subjection.',
+        },
+        {
+          citation: 'Marilyn Frye, Oppression in The Politics of Reality (1983)',
+          simpleTakeaway:
+            'Frye explains why someone can face genuine oppression even when no single rule looks unbearable on its own. Like a birdcage made of thin wires, one barrier—say, an unfair expectation at work—seems easy to step around. Only when you step back do you see the whole cage of interlocking expectations and no-win choices.',
+          deepInsight:
+            'Frye distinguishes mere human suffering or inconvenience from systematic structural oppression using two analytic criteria: macroscopic interlocking barriers (the birdcage analogy) and double binds—situations where options are sharply restricted and every available choice incurs penalty or censure, systematically immobilizing members of a group as members of that group.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -469,6 +525,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Norms & Values',
       whatThisUnitCovers:
         'Examines feminist political autonomy in India alongside universalist ethical benchmarks against relativism via **Nandita Gandhi & Nandita Shah (2008)** (*"The question of autonomy"*, *Women’s Studies in India*, pp. 68–73) and **Martha C. Nussbaum (2000)** (*"Women and cultural universals"*, pp. 197–227).',
+      simpleIntro:
+        'Once we recognize how deeply power and cultural norms shape our lives, a thorny practical question arises: how should women organize for freedom, and what standards apply across different cultures? Nandita Gandhi and Nandita Shah chronicle how Indian women’s groups fought hard to protect political autonomy—refusing to let women’s issues become a minor footnote inside male-led political parties, while also learning to collaborate broadly. Martha Nussbaum then tackles a global philosophical dilemma: when local traditions deny women basic education or bodily safety, is criticizing them cultural imperialism? She answers with a universal baseline of human capabilities that every person deserves everywhere.',
+      readingGuides: [
+        {
+          citation: 'Nandita Gandhi and Nandita Shah, The Question of Autonomy (2008)',
+          simpleTakeaway:
+            'Gandhi and Shah trace the lively debates inside Indian women’s movements during the 1970s and 1980s over staying independent from political parties. Keeping autonomous groups meant women could set their own priorities—like tackling domestic violence—without being sidelined, though it also sparked tough questions about funding, leadership, and working alongside broader social struggles.',
+          deepInsight:
+            'The authors map autonomy as a contested organizational and ideological principle within contemporary Indian feminism. Distinguishing autonomous collectives from party-affiliated women’s wings, they examine tensions between ideological purity, organizational structurelessness, state engagement, and coalitional solidarity across class, caste, and community movements.',
+        },
+        {
+          citation: 'Martha Nussbaum, Women and Cultural Universals (2000)',
+          simpleTakeaway:
+            'Nussbaum pushes back against the claim that universal human rights ignore local cultures. Real cultures are never unanimous—women inside every tradition debate unfair practices. Her capabilities approach lists essential opportunities every human needs—health, bodily safety, education, political voice—leaving each person free to decide how to use them.',
+          deepInsight:
+            'Nussbaum refutes three standard objections to universalism—arguments from culture, the good of diversity, and paternalism—showing that cultural relativism often silences internal dissenters. Grounded in cross-cultural overlapping consensus, her Capabilities Approach prioritizes real freedoms to function rather than imposed outcomes, uniting feminist cosmopolitanism with respect for plural agency.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

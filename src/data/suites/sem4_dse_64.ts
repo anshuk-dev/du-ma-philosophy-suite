@@ -8,6 +8,8 @@ const suite: CourseStudySuite = {
   guideWords:
     'Frege’s Puzzle, Referential Opacity, Quantifying In, Direct Reference, Exportation, Centred Worlds, De Se Attitudes',
   orientation: {
+    simpleOverview:
+      'When you say "Lois Lane believes Superman can fly," you aren’t just describing Superman—you are peeking inside Lois’s mind. And right away, ordinary logic trips over itself! Lois knows Superman and Clark Kent are in front of her, yet she believes Superman flies and doubts Clark Kent can, even though they are the very same person. This course explores three special ways language reports what people think, fear, or desire: de dicto (focused on the exact words or concept in someone’s head), de re (about a real object out in the world, however you describe it), and de se (first-person thoughts about oneself, like "I am late!"). From Frege and Quine to Kripke, Lewis, and Ofra Magidor, you will trace how mind, language, and reality twist around one another.',
     whatIsIt:
       'When we say “Lois believes that Superman can fly,” “Ralph believes of Ortcutt that he is a spy,” or “The god on the tallest mountain knows he himself throws down manna,” we are doing something semantically extraordinary: we are using language to report the contents of minds. Yet the moment words enter the scope of verbs like “believes,” “knows,” or “desires,” the ordinary rules of reference and logic seem to break down. Two names for the exact same person (*Hesperus* and *Phosphorus*, *Superman* and *Clark Kent*) can no longer be swapped without flipping a true belief report into a false one. Quantifiers outside a belief verb struggle to reach variables inside it. And even someone who knows every objective fact in the universe can still fail to know *who* or *where* they themselves are. This course investigates the three great axes of propositional attitude semantics—**de dicto** (about a dictum or proposition), **de re** (of a thing in the world), and **de se** (about oneself)—to uncover how mind, language, and reality connect.',
     whyItMatters:
@@ -55,6 +57,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Introduction',
       whatThisUnitCovers:
         'Unit 1 establishes the core problem of propositional attitude reports—sentences of the form “S believes/knows/desires that p”—following Michael Nelson’s SEP entry. It introduces **Frege’s Puzzle** about cognitive significance and substitutivity failure, diagnoses **referential opacity** and **hyperintensionality**, and maps the primary theoretical responses: Frege’s semantic shift to indirect sense (*ungerade Bedeutung*), Naive Russellianism with pragmatic guises, and hidden-indexical accounts.',
+      simpleIntro:
+        'Normally, if two phrases name the exact same thing—say, "New Delhi" and "the capital of India"—you can swap them freely in any sentence without changing whether it is true or false. Yet put them inside "Maya believes that..." and the magic breaks! Maya might sincerely believe New Delhi is huge while having no idea it is India’s capital. Why do mental verbs like "believes" or "hopes" turn transparent sentences opaque? This introductory unit maps out the big puzzle of propositional attitude reports and previews the rival ways philosophers try to save logic without distorting how human minds actually think.',
+      readingGuides: [
+        {
+          citation: 'Nelson, M. (2024). Propositional Attitude Reports (Stanford Encyclopedia of Philosophy).',
+          simpleTakeaway:
+            'Michael Nelson gives you the complete field guide to how "believes that" sentences break normal substitution rules. He walks calmly from Frege’s solution (in belief reports, words point to their mental concepts rather than outer objects) to modern Russellian views that pack hidden ways-of-thinking into the background of conversation.',
+          deepInsight:
+            'Nelson systematizes the core dilemma of hyperintensionality in attitude ascriptions: why even necessarily co-referential or logically equivalent expressions resist salva veritate substitution. He evaluates Fregean indirect reference (ungerade Bedeutung), Neo-Russellian structured propositions with pragmatic guises, and hidden-indexical contextualism.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -203,6 +216,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'De Re and De Dicto readings',
       whatThisUnitCovers:
         'Unit 2 examines the structural ambiguity between **de dicto** (notional) and **de re** (relational) attitude reports, focusing on how singular terms (names and definite descriptions) and quantifiers interact with belief verbs. It centres on **W. V. Quine’s (1956)** challenge to “quantifying in” via the famous **Bernard J. Ortcutt** puzzle, and **David Kaplan’s (1968)** classic Fregean reconstruction of *de re* belief through **denotation**, **genetic ‘of’-ness**, and **vividness**.',
+      simpleIntro:
+        'Suppose Ralph spots a shady man in a brown hat near the docks and whispers, "I believe that man is a spy." Later, Ralph chats with a respectable pillar of the community, Bernard J. Ortcutt, and thinks, "What an honest citizen!" Unknown to Ralph, the man in the brown hat IS Ortcutt! Look at the puzzle: does Ralph believe Ortcutt is a spy, or not? This unit introduces the crucial split between de dicto beliefs (about a description inside Ralph’s head, like "whoever wears that hat") and de re beliefs (about the real flesh-and-blood Ortcutt out in the world)—and shows how David Kaplan rescues talk about real things from Quine’s doubts.',
+      readingGuides: [
+        {
+          citation: 'Quine, W. V. (1956). Quantifiers and Propositional Attitudes.',
+          simpleTakeaway:
+            'Wait: if Ralph wants a sloop, does he want one specific wooden boat parked in the harbor (de re), or just relief from sloop-lessness—any boat will do (de dicto)? W. V. Quine uses this famous contrast and the Ortcutt spy puzzle to warn that mixing "there exists someone" outside "believes that" lands us in contradiction: Ralph would both believe and disbelieve the same man is a spy!',
+          deepInsight:
+            'Quine distinguishes notional (de dicto) from relational (de re) attitude readings via quantifier scope, then attacks "quantifying into" opaque modal and attitude contexts. If relational belief requires attributing contradictory properties to Ortcutt under different guises, standard extensional logic breaks down unless belief is relativized to intensional objects or modes.',
+        },
+        {
+          citation: 'Kaplan, D. (1968). Quantifying In.',
+          simpleTakeaway:
+            'David Kaplan saves Quine’s puzzle without giving up on common sense. How can Ralph have a belief directly about Ortcutt without believing he’s both a spy and innocent? Kaplan explains that Ralph holds different "mental photographs" of Ortcutt. Only when a mental picture is vivid and causally snapped from the real person does your belief latch directly onto him (de re).',
+          deepInsight:
+            'Kaplan rehabilitates quantifying in by adapting Fregean names-of-expressions: an agent stands in a de re relation to object x via a "vivid name" that both denotes x and stands in the right causal-genetic relation to x (just as a genuine photograph must be causally produced by its subject, not merely resemble someone).',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -348,6 +379,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Direct Reference',
       whatThisUnitCovers:
         'Unit 3 investigates the clash between **Direct Reference** (the thesis that proper names contribute only their referents, not descriptive senses) and propositional attitude reports. It examines **Saul Kripke’s (1979) “A Puzzle About Belief”**—demonstrating via **Pierre** and **Paderewski** that belief puzzles arise even *without* Millian substitutivity—and **Kripke’s (2011) “Unrestricted Exportation and Some Morals for the Philosophy of Language,”** which challenges Kaplanian acquaintance constraints on *de re* belief reports.',
+      simpleIntro:
+        'Imagine Pierre, a young man growing up in Paris who hears wonderful stories about "Londres" and truthfully thinks in French, "Londres est jolie." Later, Pierre moves to an ugly neighborhood in London, learns English by immersion without realizing "London" translates "Londres," and concludes, "London is not pretty." Notice: Pierre isn’t confused or illogical, yet translating his French thought seems to say he believes London both IS and IS NOT pretty! Using two brilliant puzzles, Saul Kripke forces us to ask whether direct-reference theories break down inside human belief—or whether the breakdown reveals something deep about how we attribute beliefs at all.',
+      readingGuides: [
+        {
+          citation: 'Kripke, S. A. (1979). A Puzzle About Belief.',
+          simpleTakeaway:
+            'Kripke’s Pierre puzzle shows that belief troubles aren’t just caused by substituting different names like Superman and Clark Kent—you can trap a completely rational person using translation (Londres/London) or even the exact same name (thinking "Paderewski" the pianist and "Paderewski" the politician are two people)! No simple "anti-substitution" rule can dodge this puzzle.',
+          deepInsight:
+            'By generating contradictions using only standard disquotation and translation principles—without invoking substitutivity of distinct co-referential names—Kripke demonstrates that anti-Millian critiques targeting Direct Reference miss a deeper fracture in our ordinary belief-attribution practices, leaving philosophers unsure how to formalize rational yet divided belief states.',
+        },
+        {
+          citation: 'Kripke, S. A. (2011). Unrestricted Exportation and Some Morals for the Philosophy of Language.',
+          simpleTakeaway:
+            'If a famous astronomer says, "I believe the tallest spy in Rome is dangerous," can we immediately say, "Look! There is a real person in Rome whom the astronomer believes is dangerous"? Kripke says no! You cannot automatically "export" a description out into real-world de re belief unless the thinker actually knows or has real contact with that person.',
+          deepInsight:
+            'Kripke rejects unrestricted exportation from de dicto to de re reports, reviving Russellian acquaintance-like constraints in causal-historical form: purely attributive descriptions (like "the shortest spy") fail to yield genuine de re attitudes about whoever happens to satisfy them without epistemic/cognitive contact.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -492,6 +541,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'De Se Attitudes',
       whatThisUnitCovers:
         'Unit 4 moves beyond *de dicto* and *de re* to **de se** (“about oneself”) attitudes. It studies **David Lewis’s (1979)** landmark thesis in “Attitudes De Dicto and De Se” that the objects of belief are **properties** (sets of **centred worlds** `⟨w, t, x⟩`) rather than uncentred propositions, alongside his famous **Two Gods**, **Lingens**, and **Heimson–Hume** cases. It then turns to **Ofra Magidor’s (2015) “The Myth of the De Se,”** which dismantles the alleged irreducibility of *de se* attitudes across ignorance, action, sharing, and linguistic arguments.',
+      simpleIntro:
+        'Picture an amnesiac named Rudolf Lingens trapped in the Stanford library. He reads every encyclopedia in the building until he knows every objective fact in the universe—including the biography of "Rudolf Lingens"! Yet one crucial thing still baffles him: "Wait... am I Rudolf Lingens?" Even knowing all impersonal truths leaves out where I stand inside the map. David Lewis famously argued that this proves "de se" (self-locating) attitudes are fundamentally different from ordinary beliefs—not propositions about the world, but self-attributed properties like "being in Stanford." Yet forty years later, Ofra Magidor pushes back: is "the de se" actually a philosophical myth?',
+      readingGuides: [
+        {
+          citation: 'Lewis, D. (1979). Attitudes De Dicto and De Se.',
+          simpleTakeaway:
+            'Imagine two omniscient gods who know every objective fact about the universe, yet neither knows which god he himself is! David Lewis uses this gripping story to argue that believing isn’t just picking which possible world we live in—it’s locating yourself inside that world, like dropping a "You Are Here" pin on a shopping-mall map.',
+          deepInsight:
+            'Lewis replaces traditional propositions (sets of possible worlds) with properties (sets of centered worlds, i.e., world–time–individual triples) as the uniform objects of all attitudes. All de dicto belief reduces to self-ascription of a property (living in a world where P holds), while de se and de re beliefs find unified formal treatment.',
+        },
+        {
+          citation: 'Magidor, O. (2015). The Myth of the De Se.',
+          simpleTakeaway:
+            'Hold on, says Ofra Magidor: maybe "I am making a mess" isn’t uniquely special after all! Think of saying "That man is making a mess" while pointing at someone—if you forget who "that man" is, you face the same puzzle without any "I"! Magidor argues we don’t need Lewis’s centered worlds; ordinary propositions plus special ways of thinking explain everything.',
+          deepInsight:
+            'Magidor challenges de se exceptionalism by showing that every hallmark puzzle—the library amnesiac, the two gods, and motivational force—recurs for non-first-personal demonstratives and rigid designators whenever an agent lacks a certain mode of presentation. Thus, centered-world semantics lacks distinctive explanatory justification over classic Fregean/Russellian propositionalism.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

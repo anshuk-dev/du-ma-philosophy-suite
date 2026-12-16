@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Greek Philosophy',
   guideWords: 'EIDOS — OUSIA — NOUS',
   orientation: {
+    simpleOverview:
+      'What makes an action truly good, how can we learn something we do not already know, and what separates an individual thing—like a horse or a human—from its color or size? Greek Philosophy takes us to classical Athens, where Plato and Aristotle turned everyday conversations into the bedrock of Western thought. First, Socrates questions confident experts in Plato’s Euthyphro and chooses moral integrity over prison escape in Crito. Next, in Meno, Plato asks whether virtue can be taught and explores learning as ’recollection.’ Then Aristotle’s Categories builds a crisp map of being, putting concrete individuals first. Finally, De Anima asks how mind and living body fit together.',
     whatIsIt:
       'Greek Philosophy (DSC 2) traces the decisive birth of systematic Western philosophy in Classical Athens through two foundational architects: Plato and Aristotle. Beginning with Socrates on the steps of the Athenian court and in his prison cell (*Euthyphro*, *Crito*), moving into the aporetic and epistemological turning point of the *Meno*, and progressing into Aristotle\'s rigorous ontology (*Categories*) and philosophy of mind (*De Anima* Books II–III), the paper asks four enduring questions: What makes an action or character genuinely good? How is discovery possible if we do not yet know what we seek? What are the fundamental kinds of things that exist? And what is the mind—neither a ghost in a machine nor inert matter, but the living form and rational capacity of an embodied organism?',
     whyItMatters:
@@ -54,6 +56,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Introduction to Plato',
       whatThisUnitCovers:
         'Grounds Plato\'s early Socratic dialogues—*Euthyphro* and *Crito* (Reeve 2012)—exploring the priority of definition, the mechanics of Socratic questioning (*elenchus*), the *Euthyphro* dilemma on piety and divine love, the moral authority of reason (*logos*) over majority opinion, non-retaliation, and the personified Laws\' argument for civic obligation.',
+      simpleIntro:
+        'Imagine someone bragging they know all about justice or religion—until a single polite question makes their definition collapse. That is Socrates’ famous method (elenchus): testing beliefs by asking ’What is it, really?’ rather than accepting a list of examples. In Plato’s Euthyphro, Socrates asks whether something is pious because the gods love it, or loved by the gods because it is pious—a puzzle still argued in ethics today. Then, sitting in prison in Crito, Socrates refuses to break the law to save his own life, showing why moral principles outrank public opinion or revenge.',
+      readingGuides: [
+        {
+          citation: 'Plato — Euthyphro and Crito (C. D. C. Reeve Ed., 2012, A Plato Reader)',
+          simpleTakeaway:
+            'In Euthyphro, Socrates refuses to settle for mere examples (’piety is prosecuting wrongdoers’) and pushes for one clear standard explaining what makes all pious acts pious. In Crito, facing unfair execution, he refuses his friend’s escape plan, arguing that two wrongs never make a right and that citizens owe reasoned respect to their city’s laws.',
+          deepInsight:
+            'Euthyphro establishes Socratic elenchus and the priority of definition—seeking the single explanatory Form (eidos) as a paradigm—culminating in the Euthyphro Dilemma separating intrinsic essence (ousia) from relational affection (pathos). Crito articulates early social-contract reasoning via the personified Nomoi (Laws), grounding political obligation in voluntary residence and strict non-retaliation.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -223,6 +236,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Plato on Virtue',
       whatThisUnitCovers:
         'Examines Plato\'s transitional dialogue *Meno* (Reeve 2012), tracing the inquiry into whether virtue (*aretē*) can be taught, the demand for a unified definition of virtue over a "swarm," Meno\'s Paradox of Inquiry, the Theory of Recollection (*anamnēsis*) demonstrated via the slave-boy geometry proof, the hypothetical method, and the distinction between knowledge (*epistēmē*) and true belief (*orthē doxa*).',
+      simpleIntro:
+        'Suppose you want to find a stranger in a crowded airport—how can you search if you have zero idea what they look like, and why search if you already know? That puzzle is Meno’s Paradox, and it strikes at the heart of how anyone learns. In Plato’s Meno, Socrates first clears away a ’swarm’ of examples of virtue, leaving Meno puzzled (aporia) so genuine inquiry can begin. Then, guiding an uneducated boy through a geometry puzzle using only questions, Socrates argues that learning awakens truths already within the soul, separating lucky guesses from real knowledge.',
+      readingGuides: [
+        {
+          citation: 'Plato — Meno (C. D. C. Reeve Ed., 2012, A Plato Reader)',
+          simpleTakeaway:
+            'Meno asks whether virtue can be taught, then springs a riddle: how can you search for what you don’t know? Socrates responds by asking a slave boy simple questions until the boy discovers how to double a square’s area himself. This shows learning isn’t pouring facts into an empty bucket—it’s uncovering understanding, and true knowledge needs reasons, not lucky guesses.',
+          deepInsight:
+            'Meno moves from Socratic definition (hen eidos against a ’swarm’ of virtues) through productive aporia to the theory of recollection (anamnēsis) demonstrated via the geometry proof. Introducing the hypothetical method, Plato concludes by distinguishing orthē doxa (true belief, unstable like Daedalus’s statues) from epistēmē (knowledge tethered by aitias logismos, an account of why it is true).',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -392,6 +416,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Introduction to Aristotle',
       whatThisUnitCovers:
         'Presents Aristotle\'s foundational metaphysics and classification in the *Categories* (Barnes 1991, *Complete Works*): linguistic-ontological distinctions (homonymy, synonymy, paronymy), the fourfold ontological division ("said of" vs. "present in" a subject), the ten categories, and the primacy and six distinctive marks of substance (*ousia*).',
+      simpleIntro:
+        'Look around your room: there is a wooden desk, its brown color, its three-foot height, and its place beside the window. Notice a simple difference: ’brown’ or ’three feet’ cannot float in midair on their own—they need a desk or a cat to belong to! While Plato treated abstract Forms like ’Beauty’ as the most real things, his student Aristotle flipped the picture in his Categories. Concrete individual things—this horse, this person—are the bedrock of reality (primary substance), while qualities and sizes depend on them. Here we learn how Aristotle sorts everything into ten neat boxes.',
+      readingGuides: [
+        {
+          citation: 'Aristotle — Categories (J. Barnes Ed., 1991, Complete Works, pp. 2–27)',
+          simpleTakeaway:
+            'Aristotle starts by sorting how words connect to things, then maps out ten basic ways anything can exist—such as what something is (a horse), its quality (white), its size (five feet), or where it is. Above all, he insists individual concrete things (this human, this horse) come first, because without them, colors and sizes would have nowhere to live.',
+          deepInsight:
+            'Categories 1–5 introduces homonymy, synonymy, and paronymy before constructing the fourfold ontological square via two cross-cutting relations: ’said-of’ (essential predication) and ’present-in’ (inherence). Aristotle’s anti-Platonic priority thesis elevates individual particulars as prōtē ousia (primary substance) over universals (deuterai ousiai) and identifies six marks of substance, including tode ti (’this somewhat’) and receiving contraries.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -561,6 +596,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Aristotle on the Nature of the Mind',
       whatThisUnitCovers:
         'Explores Aristotle\'s hylomorphic philosophy of mind in *De Anima* Books II–III (Shields trans., pp. 50–73): soul (*psuchē*) as the first actuality of an organic natural body, the nested hierarchy of life capacities, sense perception (*aisthēsis*) as receiving form without matter, imagination (*phantasia*), receptive vs. productive intellect (*nous*), and Aristotle\'s relevance to modern philosophy of mind.',
+      simpleIntro:
+        'Is your mind a separate ghost trapped inside a flesh-and-blood machine, or is it just electrical sparks in brain tissue? Aristotle offers a refreshing third option in De Anima (’On the Soul’). Think of an eye and its power to see, or an axe and its power to chop: you cannot separate the chopping power from the iron blade as a second physical object, yet the power isn’t just raw metal either. For Aristotle, soul (psuchē) is the living organization and active capacity of a natural body. In this unit, we trace life’s layered powers up to human intellect (nous).',
+      readingGuides: [
+        {
+          citation: 'Aristotle — De Anima (Christopher Shields Trans., 2016, pp. 50–73)',
+          simpleTakeaway:
+            'Aristotle explains that body and soul are like wax and the shape stamped into it—not two separate things glued together, but matter and its living form. Plants have souls that nourish and grow; animals add sensation and desire; humans add reason. Even more striking, while eyes need eyeballs to see, pure thinking (nous) grasps forms without needing one dedicated bodily organ.',
+          deepInsight:
+            'In De Anima II–III, Aristotle develops hylomorphism, defining psuchē as the first actuality (entelecheia) of an organic body potentially having life, structured as nested capacities where perception receives sensible form without matter. Book III.4–5 analyzes receptive intellect (nous) as unmixed and impassive (apathēs)—lacking a bodily organ—and raises the enduring debate over nous poiētikos (productive intellect) versus nous pathētikos.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

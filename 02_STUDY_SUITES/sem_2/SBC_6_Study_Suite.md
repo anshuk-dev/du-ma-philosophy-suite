@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+Artificial intelligence already writes emails, grades resumes, diagnoses scans, and steers cars—yet most of us treat it either like magic or like a glorified calculator. Philosophizing Artificial Intelligence strips away both hype and panic to look closely at what AI systems actually do under the hood, and how we should design them so humans flourish. In Unit 1, you step past sci-fi robots to explore how machine learning really finds patterns in giant datasets, why computers still trip over common sense, and how old debates like the Turing Test and Chinese Room illuminate modern AI. In Unit 2, we confront urgent ethical design questions: Who takes blame when an autonomous car crashes? How do hidden data biases punish vulnerable communities? And how can designers build fair, transparent tools instead of manipulative "dark patterns"?
+
 **Philosophizing Artificial Intelligence (`DU SBC 6`, NEP 2025–26, 2 Credits)** interrogates both the **inner computational reality** of modern AI (`Mark Coeckelbergh 2020`, `Meredith Broussard 2018`, `Matt Carter 2007`, `Z. Song 2021`) and the **ethical–political design of human-machine interfaces** (`Cathy O’Neil 2016`, `Mark Coeckelbergh 2016`, `Sasha Costanza-Chock 2018`, `Joy Buolamwini & Timnit Gebru 2018`, `Friedman et al. 2002`, `Shannon Vallor 2024`, `Gray & Mildner 2023`, `Singh et al. 2023`). Rather than accepting sci-fi myths about conscious killer robots or blind Silicon Valley hype, SBC 6 asks what “intelligence” in machines actually computes—and how algorithmic systems reshape human responsibility, justice, empathy, and flourishing.
 
 ### Why It Matters
@@ -28,7 +32,25 @@ Every smartphone recommendation, policing score, credit approval, medical triage
 
 ### Unit 1: Artificial Intelligence: Understanding What it Does and How
 
+#### Start Here — In Simple English (Basics)
+Everyone calls today’s apps "smart," yet a facial-recognition program that beats humans on a test set can suddenly mistake a turtle for a rifle if a few pixels change. How can a system be brilliant and clueless at once? This unit pulls back the curtain on what AI really is: contrasting old hand-coded rule systems (GOFAI) with modern data-hungry machine learning, testing whether mimicking conversation counts as real thinking (Turing Test and Chinese Room), and noticing where "technochauvinism"—blind faith that math solves every human problem—breaks down.
+
 Examines what “intelligence” means in AI versus human consciousness (`Mark Coeckelbergh 2020`, *AI Ethics*, “The Technology”, pp. 63–82), compares **GOFAI symbolic AI**, **Connectionism**, the **Turing Test**, and **Searle’s Chinese Room** (`Matt Carter 2007`), unpacks **Supervised vs. Unsupervised Machine Learning** and **technochauvinism** (`Meredith Broussard 2018`, pp. 87–121), and investigates philosophical–ML integration in emotion recognition (`Z. Song 2021`).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Coeckelbergh (2020), AI Ethics (Ch. "The Technology", pp. 63–82)**
+  - *In Simple English:* Before debating robot overlords, we need to know what real AI today actually is. Coeckelbergh gently clears the fog: current systems are "narrow AI"—great at spotting patterns in huge piles of data, not conscious beings plotting world domination. Yet because these tools sit inside phones, hospitals, and cars, they reshape human habits and relationships.
+  - *Deeper Philosophical Point:* Coeckelbergh demystifies contemporary machine learning and neural architectures, distinguishing narrow statistical optimization from mythical Artificial General Intelligence (AGI). Emphasizing embodied, socio-technical entanglement, he argues that AI agency is inherently relational—emerging through human-machine practices rather than residing inside isolated silicon minds.
+- **Broussard (2018), Artificial Unintelligence (Ch. "Machine Learning: The DL on ML", pp. 87–121)**
+  - *In Simple English:* Computers are phenomenal rule-followers, not mind-readers. Broussard walks cleanly through how machine learning actually works—feeding algorithms labeled examples so they guess mathematical boundaries—and exposes "technochauvinism," the mistaken belief that computational math is always wiser than human judgment. When training data reflects messy human bias, software simply scales mistakes faster.
+  - *Deeper Philosophical Point:* Broussard demystifies supervised and unsupervised ML pipelines—training-test splits, feature selection, and optimization limits—to critique "technochauvinism." Demonstrating how mathematical formalization strips away social context and naturalizes flawed historical proxies, she distinguishes narrow computational prediction from genuine world-understanding.
+- **Carter (2007), Minds and Computers: An Introduction to the Philosophy of AI**
+  - *In Simple English:* Suppose a person locked inside a room passes back fluent Chinese replies purely by matching symbols in a thick rulebook, without knowing a word of Chinese. Searle’s famous Chinese Room thought experiment asks: is that "understanding," or just clever shuffling? Carter introduces these classic puzzles comparing human minds, rule-based programs, and brain-like neural networks.
+  - *Deeper Philosophical Point:* Carter maps the foundational philosophy of AI across Good Old-Fashioned AI (GOFAI symbolic manipulation) and connectionist neural networks. By unpacking Alan Turing’s imitation game alongside John Searle’s Chinese Room and the frame problem, he clarifies the divide between syntactic computation and semantic intentionality.
+- **Song (2021), "Facial Expression Emotion Recognition Model Integrating Philosophy & ML"**
+  - *In Simple English:* Can a camera tell how you feel just by measuring the curve of your mouth? People smile out of joy, politeness, embarrassment, or stress! Song blends philosophical insights about emotion with machine-learning engineering, showing why software reads faces better when it models human context and meaning rather than blindly matching static snapshots.
+  - *Deeper Philosophical Point:* Song bridges philosophy of emotion and affective computing, arguing that naive facial-expression classifiers flatten rich, context-sensitive intentional states into rigid geometric taxonomies. Integrating philosophical theories of expressive ambiguity into machine-learning architecture improves classification robustness and highlights limits of purely behaviorist emotion decoding.
 
 #### Coeckelbergh (2020, “The Technology”, pp. 63–82): Narrow AI, Embodiment & Relational Agency `[Basic]`
 *Primary Source:* Mark Coeckelbergh (2020), “The Technology” in AI Ethics, pp. 63–82, MIT Press
@@ -115,7 +137,19 @@ Examines what “intelligence” means in AI versus human consciousness (`Mark C
 
 ### Unit 2: Human-Machine Interface: Designing Systems for Human Flourishing
 
+#### Start Here — In Simple English (Basics)
+Software is never neutral—every button, risk score, and recommendation feed quietly nudges human choices and redistributes power. When an automated loan system rejects qualified applicants from certain neighborhoods, or a self-driving car hits a pedestrian in tricky fog, nobody can point to one simple villain. This unit moves from diagnosis to responsible building: examining Cathy O’Neil’s "Weapons of Math Destruction" and Mark Coeckelbergh’s moral phenomenology of shared responsibility, then contrasting design toolkits—from Value Sensitive Design to Design Justice—that fight manipulative dark patterns and center overlooked communities.
+
 Investigates **algorithmic injustice and Big Data feedback loops** (`Cathy O’Neil 2016`, *Weapons of Math Destruction* Ch. 5), **moral phenomenology and responsibility gaps** in autonomous interfaces (`Mark Coeckelbergh 2016`), **intersectional accuracy disparities** (`Buolamwini & Gebru 2018`), **empathic atrophy in AI mirrors** (`Shannon Vallor 2024`, pp. 133–160), **dark patterns** (`Gray & Mildner 2023`), **child-robot ethics in under-resourced settings** (`Singh et al. 2023`), and constructive alternatives via **Value Sensitive Design** (`Friedman et al. 2002`) and **Design Justice** (`Sasha Costanza-Chock 2018`).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **O’Neil (2016), Weapons of Math Destruction (Ch. 5: "Civilian Casualties: Justice in Big Data")**
+  - *In Simple English:* If police use crime-prediction software trained on past arrest records from heavily patrolled neighborhoods, the algorithm sends even more patrols there—making more arrests, which "proves" the software right in a vicious loop! O’Neil shows how secret, unchecked scoring models in policing and courts punish poor citizens while hiding behind math’s objective mask.
+  - *Deeper Philosophical Point:* O’Neil diagnoses "Weapons of Math Destruction" as predictive models characterized by opacity, massive scale, and self-reinforcing feedback loops. Focusing on predictive policing and recidivism scoring (such as COMPAS), she exposes how proxy variables encode historical racial and class disparities, converting systemic inequality into seemingly neutral mathematical verdicts.
+- **Coeckelbergh (2016), "Responsibility and the Moral Phenomenology of Using Self-Driving Cars"**
+  - *In Simple English:* Suppose you are sitting in a partially self-driving car watching the road, and it swerves unexpectedly into a cyclist. Is the crash your fault, the programmer’s fault, or the car company’s? Coeckelbergh focuses on what it actually feels like to share control with an algorithm, showing how fuzzy handoffs create dangerous "responsibility gaps."
+  - *Deeper Philosophical Point:* Coeckelbergh shifts autonomous-vehicle ethics from artificial "trolley problems" to moral phenomenology: how automated mediation reshapes drivers’ lived sense of agency, attention, and answerability. By analyzing distributed human-machine control, he highlights acute responsibility gaps where neither user nor developer feels clearly accountable for harms.
 
 #### Coeckelbergh (2016) & Vallor (2024): Moral Phenomenology, Responsibility Gaps & The AI Mirror `[Intermediate]`
 *Primary Source:* Mark Coeckelbergh (2016), Applied Artificial Intelligence, 30(8), 748–757; Shannon Vallor (2024), The AI Mirror, pp. 133–160

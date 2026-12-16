@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Critical Philosophical Traditions of India',
   guideWords: 'ŚRAMAṆA — MATERIALISM — ANNIHILATION OF CASTE',
   orientation: {
+    simpleOverview:
+      'Many textbooks paint Indian philosophy as a single, timeless quest by monks sitting in caves seeking mokṣa (final spiritual release from rebirth), untouched by society or politics. Is that really the whole story? This course uncovers the vibrant, rebellious traditions that challenged caste hierarchy, priestly authority, and otherworldly dogma across Indian history. We begin by asking how social conditions shape philosophy and exposing popular myths about Indian thought. Next, we meet folk poets, non-caste mystics, and Śramaṇa (ascetic/renouncer) critics who spoke against Brahminical orthodoxy. We then examine materialist thinkers who argued this physical world is all there is, before concluding with modern anti-caste philosophers—from Phule to Ambedkar—who rebuilt Indian philosophy for human dignity and equality.',
     whatIsIt:
       '**Critical Philosophical Traditions of India (`DU DSE 17 / CBCS PHIL 204`, 4 Credits)** challenges the conventional textbook portrait of Indian philosophy as an exclusively otherworldly, *Vedāntic*, and *mokṣa*-obsessed heritage. Drawing on socio-historical philosophy (**Albert William Levy / Levi 1974**), meta-philosophical critique (**Daya Krishna 1991**), **Śramaṇic** and medieval **subaltern Bhakti** dissent (**G. C. Pande 1978; Kabir; Potuluri Veerabrahmendra Swamy; Vemana**), **materialist historiography** (**M. N. Roy; Rahul Sankrityayan; Debiprasad Chattopadhyaya**), and modern anti-caste **social rationality** (**Jotirao Phule; Iyothee Thass; P. Lakshmi Narasu; Sree Narayana Guru; Periyar E. V. Ramasamy; B. R. Ambedkar**), the paper reconstructs Indian philosophy as a living arena of ideological contestation and human emancipation.',
     whyItMatters:
@@ -58,6 +60,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Philosophy as Social Expression and problematizing Indian Philosophy',
       whatThisUnitCovers:
         'Examines philosophy as an expression of social conflict, status, and power through **Albert William Levy (Levi, 1974)** (*Philosophy as Social Expression*, pp. 1–38), while dismantling canonical Brahmanical-idealist constructions (**S. Radhakrishnan, M. Hiriyanna, P. T. Raju**) and orthodox dogmas (**S. N. Dasgupta**) via **Daya Krishna’s (1991)** *“Three Myths about Indian Philosophy”* (pp. 4–15).',
+      simpleIntro:
+        'Why do philosophies change from one era to another, and who decides which thinkers make it into the official textbooks? Before studying specific Indian rebels, this unit teaches us how to read philosophy with socially alert eyes. Albert William Levy shows that philosophical ideas never float in a vacuum—they express the conflicts and hopes of their historical world. Then Daya Krishna famously dismantles three widespread myths about Indian philosophy, proving it was never blindly obedient to scripture, obsessed only with spiritual escape, or frozen in the ancient past.',
+      readingGuides: [
+        {
+          citation: 'Levy, A. W. (1974) — Philosophy as Social Expression (Introduction, pp. 1–38)',
+          simpleTakeaway:
+            'Philosophy books often look like timeless puzzles, yet behind every great thinker is a real society with classes, tensions, and cultural shifts. Levy compares philosophy to art and literature: it translates the deepest social struggles of an age into reasoned arguments and ideals.',
+          deepInsight:
+            'Levy articulates a socio-historical methodology for philosophy, showing how metaphysical and ethical systems mediate lived institutional crises rather than emerging from pure, ahistorical speculative reason.',
+        },
+        {
+          citation: 'Daya Krishna (1991) — Three Myths About Indian Philosophy',
+          simpleTakeaway:
+            'Have you heard that Indian philosophy is purely spiritual, endlessly repeats the Vedas, and stopped growing centuries ago? Daya Krishna takes a sharp broom to all three clichés, showing how classical thinkers fiercely argued over logic, science, politics, and everyday joy across living, evolving schools.',
+          deepInsight:
+            'Daya Krishna deconstructs the colonial-orientalist and neo-Vedāntic consensus on spirituality, Vedic authority, and mokṣa-centrism, reclaiming the internal plurality, conceptual innovation, and secular rigor of classical Indian darśanas.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -195,6 +215,52 @@ const suite: CourseStudySuite = {
       unitTitle: 'Critical Indian Philosophical Traditions',
       whatThisUnitCovers:
         'Traces India’s historical counter-traditions from ancient **Śramaṇic and folk currents** (**G. C. Pande 1978**, pp. 25–73) to medieval **subaltern Bhakti** critiques of caste, priestly mediation, and ritualism through **Kabir** (**David Lorenzen 1987; Vinay Dharwadker 2003; Roland Stahl 1954**), **Potuluri Veerabrahmendra Swamy** (**P. Kesava Kumar 2008**), and **Vemana** (**C. P. Brown 2008**).',
+      simpleIntro:
+        'Long before modern democracy, ordinary artisans, wandering seekers, and village poets asked bold philosophical questions in everyday speech: if the same life breathes in everyone, how can birth make one person pure and another untouchable? This unit explores India’s rich undercurrent of protest traditions. We trace the ancient Śramaṇa movement (non-Vedic seekers like Buddhists and Jainas), the fearless verses of Kabir and the non-caste Kabir Panth, and sharp-tongued South Indian philosopher-poets Vemana and Potuluri Veerabrahmendra Swamy, who ridiculed empty ritual and preached lived equality.',
+      readingGuides: [
+        {
+          citation: 'Pande, G. C. (1978) — Śramaṇa Tradition (pp. 25–73)',
+          simpleTakeaway:
+            'Not all ancient Indian wisdom agreed with Vedic animal sacrifices or rigid birth-based status. Pande traces the Śramaṇa movement—wandering seekers who valued personal moral effort, non-violence, and inner awakening over hereditary privilege and priestly rituals.',
+          deepInsight:
+            'Pande reconstructs the dialectical tension between Vedic Brāhmaṇism and Śramaṇic heterodoxy, demonstrating how ascetic self-cultivation, karma-ethical autonomy, and anti-ritualism reshaped Indian metaphysics and social ethics.',
+        },
+        {
+          citation: 'Kesava Kumar, P. (2008) — Subaltern Philosopher Veerabrahmendra Swamy (Author & Context)',
+          simpleTakeaway:
+            'History remembers kings and high-caste scholars, while village thinkers from working communities are often brushed aside as mere folklore. P. Kesava Kumar recovers Potuluri Veerabrahmendra Swamy, a seventeenth-century Telugu artisan-philosopher, as a serious thinker who spoke from the margins against social oppression.',
+          deepInsight:
+            'Kesava Kumar situates Veerabrahmendra Swamy within subaltern historiography, challenging elite Sanskritic canons by treating vernacular prophetic-artisanal discourse as rigorous socio-philosophical critique.',
+        },
+        {
+          citation: 'Kesava Kumar, P. (2008) — Subaltern Philosopher Veerabrahmendra Swamy (Caste & Kālajñāna)',
+          simpleTakeaway:
+            'Rather than accepting caste inequality as divine fate, Veerabrahmendra Swamy drew followers across castes and taught that character, labor, and wisdom—never birth—define human worth. His Kālajñāna verses imagined a future world where rigid social hierarchies collapse.',
+          deepInsight:
+            'Through the Kālajñāna prophetic idiom and egalitarian fellowship, Veerabrahmendra Swamy subverts varṇāśrama orthodoxy, articulating a localized, plebeian universalism rooted in moral praxis over ritual purity.',
+        },
+        {
+          citation: 'Kesava Kumar, P. (2008) — Subaltern Philosopher Veerabrahmendra Swamy (pp. 47–59)',
+          simpleTakeaway:
+            'In the main analysis of this essay, Kesava Kumar shows how Veerabrahmendra Swamy turned simple daily crafts and village idioms into tools of social justice—questioning idol worship, priestly monopoly, and discrimination while building an inclusive spiritual community.',
+          deepInsight:
+            'Kesava Kumar analyzes the philosophical core of Veerabrahmendra’s egalitarian theology, illustrating how subaltern dissent in early modern Andhra blended advaitic unity with practical anti-caste solidarity.',
+        },
+        {
+          citation: 'Lorenzen, D. N. (1987) — Traditions of Non-Caste Hinduism: The Kabir Panth',
+          simpleTakeaway:
+            'Kabir, a fifteenth-century weaver-poet, famously asked why God would care about temple walls or caste lines when truth lives inside every human heart. Lorenzen studies the Kabir Panth—the movement formed around Kabir’s songs—showing how ordinary working communities kept a non-caste vision of religion alive.',
+          deepInsight:
+            'Lorenzen examines the sociological and doctrinal structure of the Kabir Panth, contrasting Nirguṇa (formless) bhakti’s egalitarian rejection of caste and scripture with institutional pressures toward sectarian accommodation.',
+        },
+        {
+          citation: 'Vemana (2008, trans. C. P. Brown) — Verses of Vemana (pp. 7–99)',
+          simpleTakeaway:
+            'Using short, witty four-line Telugu poems anyone could memorize, Vemana poked fun at hypocrisy: fasting while mistreating neighbors, boasting about high birth while acting cruelly, or worshipping stones while ignoring hungry people. His verses turn sharp everyday observation into fearless moral philosophy.',
+          deepInsight:
+            'Vemana’s epigrammatic poetry deploys vernacular satire and naturalist skepticism to dismantle Brahminical ritualism, caste essentialism, and scholastic pretension in favor of experiential ethics and universal humanism.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -333,6 +399,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Materialistic interpretation of Indian Philosophy',
       whatThisUnitCovers:
         'Reconstructs India’s suppressed naturalist, rationalist, and materialist philosophy through **M. N. Roy** (*A Naturalistic and Humanist’s View of Indian Philosophy*, `2007, pp. 253–256`; *Materialism*, `1982, pp. 124–166`), **Rahul Sankrityayan** (`spelled “Rahu Sankrutyayan” in the syllabus`), and **Debiprasad Chattopadhyaya** (*Materialism in Indian Philosophy*, `1985, pp. 196–227`; *What is Living and What is Dead in Indian Philosophy*, `1976`).',
+      simpleIntro:
+        'What if there is no heaven, no rebirth, and no soul floating away after death—only the living, breathing material world right in front of us? Ancient India had bold materialists called Lokāyata or Cārvāka (literally, those grounded in this world), though most of their books were lost or mocked by opponents. This unit examines modern Indian thinkers—M. N. Roy and Debiprasad Chattopadhyaya—who dug beneath layers of hostile commentary to recover India’s forgotten scientific, naturalist, and materialist heritage, arguing that practical human reason matters as much as mysticism.',
+      readingGuides: [
+        {
+          citation: 'Roy, M. N. (2007) — A Naturalistic and Humanist’s View of Indian Philosophy',
+          simpleTakeaway:
+            'M. N. Roy pushes back against the claim that India’s true genius lies solely in otherworldly mysticism. In this short, punchy piece, he highlights ancient Indian logic, physics, and skepticism to argue that India’s intellectual revival depends on embracing science, reason, and human freedom in this life.',
+          deepInsight:
+            'Roy advances a radical humanist historiography, contesting spiritual exceptionalism by identifying rationalist and materialist seeds inside classical Indian thought as vital resources for modern secular enlightenment.',
+        },
+        {
+          citation: 'Roy, M. N. (1982) — Materialism (pp. 124–166)',
+          simpleTakeaway:
+            'How did ancient Indian thinkers explain mind, nature, and happiness without invoking gods or unseen spirits? Roy surveys Lokāyata materialism alongside Sāṃkhya and Vaiśeṣika naturalism, showing how early Indian philosophy treated nature as self-governed matter rather than divine illusion.',
+          deepInsight:
+            'Roy traces materialist currents from Vedic skepticism and Cārvāka deha-vāda (body-consciousness identity) through early Sāṃkhya and atomism, analyzing how idealism later marginalized Indian scientific naturalism.',
+        },
+        {
+          citation: 'Chattopadhyaya, D. (1985) — Materialism in Indian Philosophy',
+          simpleTakeaway:
+            'Since critics burned or mocked Lokāyata texts, reading ancient Indian materialism is like solving a detective mystery from hostile clues. Chattopadhyaya separates what is still scientifically alive in Indian philosophy—observation, debate, and material reality—from what was used to justify social inequality.',
+          deepInsight:
+            'Chattopadhyaya employs Marxist ideology critique to reconstruct Lokāyata from hostile doxographies, linking anti-materialist idealism to the ideological defense of varṇa hierarchy and priestly privilege.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -473,6 +564,59 @@ const suite: CourseStudySuite = {
       unitTitle: 'Reinterpretation and Reconstruction of Indian Philosophy',
       whatThisUnitCovers:
         'Examines anti-caste **social rationality** and modern emancipatory reconstructions of Indian philosophy across **Jotirao Phule** (*Gulamgiri*, ed. **G. P. Deshpande 2002**), **Iyothee Thass** (**G. Aloysius 2010**), **P. Lakshmi Narasu** (*Religion of Modern Buddhist*, `2003, pp. 34–66`), **Sree Narayana Guru** (*Jāti Mīmāṃsā*), **Periyar E. V. Ramasamy** (*Collected Works*, ed. **K. Veeramani 2005**, pp. 47–120), and **B. R. Ambedkar** (*Annihilation of Caste*, `Vol. 1, pp. 25–96`; *The Buddha and His Dhamma*, `Vol. 11, pp. 272–388`).',
+      simpleIntro:
+        'Philosophy is not only about interpreting the past—it can also remake the future. In the nineteenth and twentieth centuries, anti-caste thinkers across India took classical scriptures and social customs to court, asking a simple moral question: if a tradition denies basic human dignity to millions, what gives it authority? This unit studies towering social reformers—Jotirao Phule, Iyothee Thass, P. Lakshmi Narasu, Periyar, Sree Narayana Guru, and B. R. Ambedkar—who transformed Indian philosophy into a living tool for equality, self-respect, and democratic liberation.',
+      readingGuides: [
+        {
+          citation: 'Phule, J. (2002, ed. Deshpande) — Gulamgiri (Slavery)',
+          simpleTakeaway:
+            'Written in 1873 as a lively dialogue, Jotirao Phule’s Gulamgiri compares the caste system to mental and social slavery. Phule argues that myths were crafted to convince working castes that their oppression was natural and sacred, and calls for education and critical thinking to break those chains.',
+          deepInsight:
+            'Phule pioneers counter-mythological ideology critique in modern India, inverting elite Purāṇic narratives to expose caste as an engineered system of Brahmanical domination rather than divine cosmic order.',
+        },
+        {
+          citation: 'Aloysius, G. (2010) — Dalit-Subaltern Self-Identifications: Iyothee Thass',
+          simpleTakeaway:
+            'Long before Ambedkar’s famous conversion, Tamil thinker Iyothee Thass argued that marginalized communities were not low-ranking Hindus at all, but the original heirs of an egalitarian Buddhist culture. Aloysius shows how Thass used history and print to give oppressed people proud self-respect.',
+          deepInsight:
+            'Aloysius recovers Iyothee Thassar’s counter-hegemonic Tamil modernity, showing how his recovery of indigenous Śramaṇic-Buddhist identity dismantled colonial-Brahminical definitions of religion and caste.',
+        },
+        {
+          citation: 'Lakshmi Narasu, P. (2003, ed. Aloysius) — Religion of Modern Buddhist',
+          simpleTakeaway:
+            'Can a religion welcome science, equality, and modern ethics without demanding blind faith? P. Lakshmi Narasu—a physics professor and early Tamil Buddhist thinker who deeply inspired Ambedkar—presents Buddhism as a rational, compassionate way of life built on human equality rather than caste or superstition.',
+          deepInsight:
+            'Lakshmi Narasu formulates an early anti-caste modernist Buddhism, reconciling scientific naturalism with ethical universalism while offering a sustained philosophical critique of Brahminical hierarchy.',
+        },
+        {
+          citation: 'Veeramani, K. (2005) — Collected Works of Periyar EVR (pp. 47–120)',
+          simpleTakeaway:
+            'Periyar E. V. Ramasamy urged people to test every custom, scripture, and god against one simple test: does it respect your reason and equal dignity? This selection captures his fierce, plain-spoken Self-Respect philosophy challenging caste supremacy, blind belief, and patriarchy.',
+          deepInsight:
+            'Periyar’s Self-Respect (Suyamariyādai) rationalism links anti-caste materialism with feminist critique, arguing that true liberation requires dismantling both religious dogma and naturalized social hierarchy.',
+        },
+        {
+          citation: 'Guru, Sree Narayana — Jāti Mīmāṃsā (Critique of Caste)',
+          simpleTakeaway:
+            'In just a few lyrical verses, Sree Narayana Guru asks a disarmingly simple question: cattle belong to the cattle kind, humans belong to the human kind—so where on earth do different castes come from? He uses everyday biology and spiritual unity to prove that humanity is one single caste.',
+          deepInsight:
+            'Sree Narayana Guru deploys Advaitic ontology and empirical species-unity against śāstric caste distinctions, condensing his universalist ethics into the maxim: one caste, one religion, one God for humankind.',
+        },
+        {
+          citation: 'Ambedkar, B. R. (1979) — Annihilation of Caste',
+          simpleTakeaway:
+            'In this famous 1936 speech he was never allowed to deliver in person, B. R. Ambedkar argues that political freedom means little if society stays divided into graded cages of birth. Real democracy requires more than polite social tweaks—it demands uprooting the sacred texts that sanctify caste.',
+          deepInsight:
+            'Ambedkar diagnoses caste not merely as a division of labor but as a graded division of laborers enforced through endogamy and śāstric sanction, demanding constitutional morality and the critique of religious authority.',
+        },
+        {
+          citation: 'Ambedkar, B. R. (1992) — The Buddha and His Dhamma (Vol. 11, pp. 272–388)',
+          simpleTakeaway:
+            'In his final major work, Ambedkar reinterprets Buddhism as a practical path of justice in this world rather than escape from it. He highlights three pillars—prajñā (clear understanding), karuṇā (active compassion), and maitrī (friendship across all divides)—to build a moral, casteless society.',
+          deepInsight:
+            'Ambedkar’s Navayāna reconstruction shifts the Buddhist project from individual nirvāṇic withdrawal to collective dukkha-eradication grounded in social equality, rational inquiry, and ethical reconstruction (dhamma vs. religion).',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

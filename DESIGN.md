@@ -35,7 +35,7 @@ Typography controls dynamically update CSS custom properties on `document.docume
   - `SyllabusDrawer.tsx`: Project archive map, roadmap overview, and PDF provenance inspector.
 - **Lazy-Loaded Workbench Views (`src/components/workbench/` + `src/data/suiteRegistry.ts`)**:
   - Each of the 103 course suites in `src/data/suites/*.ts` is code-split via dynamic `import()` (`vite.config.ts` `manualChunks`: `suite-<id>`, `syllabus-catalog`, `vendor`).
-  - Views: `OverviewSyllabusView.tsx`, `LayeredConceptsView.tsx`, `ArgumentsLexiconView.tsx`, `McqLabView.tsx`, `MatchingLabView.tsx`, and `WrittenQAsView.tsx`.
+  - Views: `OverviewSyllabusView.tsx` (with integrated **Complete Syllabus Reader — Basics → Deep**: `In Simple English` primer, **Key Words Made Simple**, reading-by-reading explanations, ordered `Basic → Expert` concept cards, step-by-step arguments, `Complete` / `Basics Only` / `PDF Outline` mode selector, and `Expand All Units` reader), `LayeredConceptsView.tsx`, `ArgumentsLexiconView.tsx`, `McqLabView.tsx`, `MatchingLabView.tsx`, and `WrittenQAsView.tsx`.
   - Inline markup: `RichText.tsx` safely renders inline `**bold**`, `***bold italic***`, `*italic*`, and `` `code` `` spans alongside native Unicode logic/Sanskrit symbols without fragile LaTeX dependencies.
 
 ## 4. Responsive Breakpoints (`studio.css`)

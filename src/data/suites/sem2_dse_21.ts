@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Indian Theories of Liberation',
   guideWords: 'BANDHA — KAIVALYA — APAVARGA — MOKṢA',
   orientation: {
+    simpleOverview:
+      'Almost every major school of Indian philosophy asks the same urgent human question: why do we feel trapped in worry, craving, and dissatisfaction (bondage, or bandha), and is genuine lasting freedom (liberation, or mokṣa) really possible? This course compares India’s primary texts side by side to see how rival schools diagnose the problem and prescribe radically different cures. We start with Cārvāka materialists who laugh off afterlife liberation altogether, and Jainism’s disciplined path of purifying the soul from karmic dust. Next, we study Sāṃkhya-Yoga’s separation of pure awareness from restless matter, Nyāya-Vaiśeṣika’s logic-driven freedom from pain, Mīmāṃsā’s path of sacred duty, and finally Advaita and Viśiṣṭādvaita Vedānta’s debate over pure non-dual knowledge versus loving devotion.',
     whatIsIt:
       '**Indian Theories of Liberation (`DU DSE 21`, 4 Credits, New in NEP 2025–26)** is a primary-text comparative inquiry into the twin architectural pillars of classical Indian soteriology: **bondage (`bandha`)** and **liberation (`mokṣa` / `mukti` / `kaivalya` / `apavarga` / `niḥśreyasa`)**. Rather than treating salvation as an unexamined religious faith, classical Indian schools construct rigorous diagnoses linking *what ultimately exists* (metaphysics), *how error arises* (epistemology), *why desire binds* (psychology/karma), and *what contemplative, ethical, or ritual discipline dissolves suffering* (soteriological praxis). Beginning from **Cārvāka’s** materialist rejection of disembodied survival and **Jainism’s** physical-karmic account of omniscience (`Kevala Jñāna`), the course ascends through **Sāṃkhya-Yoga** isolation (`Kaivalya`), **Nyāya-Vaiśeṣika** cessation of pain (`Apavarga`), **Pūrva-Mīmāṃsā’s** ritualized duty (`niṣkāma nitya-karma`), and the monumental Vedāntic clash between **Śaṅkara’s Advaita** (`jñāna-mātra`) and **Rāmānuja’s Viśiṣṭādvaita** (`bhakti-yoga`).',
     whyItMatters:
@@ -58,6 +60,38 @@ const suite: CourseStudySuite = {
       unitTitle: 'Introduction, Cārvāka and Jaina Theories of Liberation',
       whatThisUnitCovers:
         'Frames the universal problem of bondage (*bandha*) and liberation (*mokṣa*) in classical Indian philosophy before pitting two starkly opposed heterodox (*nāstika*) visions against each other: **Cārvāka/Lokāyata materialism** in Mādhava Vidyāraṇya’s *Sarva-Darśana-Saṃgraha* (Ch. 1, pp. 1–8), which reduces consciousness to bodily elements and mocks post-mortem release, and **Jaina soteriology**, which charts the material influx (*āsrava*) and bondage (*bandha*) of karma, the discipline of stoppage (*saṃvara*) and shedding (*nirjarā*) in Umāsvāti’s *Tattvārtha Sūtra* (1.4–1.6, 9.1–9.12), and the inward distinction between conventional (*vyavahāra*) and real (*niścaya*) standpoints leading to *Kevala Jñāna* in Kundakunda’s *Samayasāra* (Chs. 3–4).',
+      simpleIntro:
+        'If someone promises you ultimate freedom after death, should you trust them—or ask for proof right here in this life? This unit sets up the whole Indian debate on liberation with a bold contrast. First, the Cārvāka materialists challenge every spiritual school at the root: there is no soul surviving death, so real freedom means enjoying and living well today. Then we turn to Jainism, which takes spiritual bondage literally and scientifically—explaining how selfish passions draw subtle karmic particles onto the soul (jīva), and how disciplined restraint and non-violence (saṃvara and nirjarā) set the soul completely free.',
+      readingGuides: [
+        {
+          citation: 'Mādhava Vidyāraṇya (1882) — Sarva-Darśana-Saṃgraha (Ch. 1: Lokāyata Darśana)',
+          simpleTakeaway:
+            'While other schools chase freedom beyond death, Cārvāka asks: why give up guaranteed joy today for an invisible promise tomorrow? Summarized here by a medieval critic, Lokāyata argues consciousness disappears when the body dissolves—so pleasure balanced with good sense is the only real liberation.',
+          deepInsight:
+            'Mādhava’s doxographical chapter preserves Cārvāka’s radical empiricism (pratyakṣa-only epistemology) and deha-vāda materialism, subverting Vedic ritualism, karma-rebirth causality, and transcendent soteriology.',
+        },
+        {
+          citation: 'Umāsvāti (1994) — Tattvārtha Sūtra (1.4–1.6 & 9.1–9.12)',
+          simpleTakeaway:
+            'Why does Jainism emphasize non-violence and self-control so intensely? Umāsvāti explains that actions driven by anger or greed act like sticky dust clinging to a bright soul. By stopping new karmic inflow (saṃvara) and burning off old karma through patience and discipline (nirjarā), the soul recovers its natural clarity.',
+          deepInsight:
+            'Umāsvāti codifies the seven (or nine) tattvas of Jaina metaphysics, systematizing āsrava (karmic influx), bandha, saṃvara (stoppage via gupti/samiti), and nirjarā (shedding via tapas) as the causal mechanics of mokṣa.',
+        },
+        {
+          citation: 'Kundakunda — Samayasāra (Chs. 3–4: Path to Self-Purification)',
+          simpleTakeaway:
+            'In these pivotal chapters, Jain philosopher Kundakunda draws a sharp line between everyday labels and deep truth. From an everyday angle we follow vows and rituals, yet at the deepest level the pure soul was never truly stained by karma—recognizing your own untouched awareness brings instant inner freedom.',
+          deepInsight:
+            'Kundakunda deploys the two-standpoint doctrine (vyavahāra naya vs. niścaya naya) to distinguish instrumental ethical observance from transcendental self-realization (śuddha-jīva) culminating in kevala-jñāna.',
+        },
+        {
+          citation: 'Kundakunda (1994, trans. Chakravarti) — Samayasāra (pp. 121–210)',
+          simpleTakeaway:
+            'Continuing through Chakravarti’s classic translation, Kundakunda unpacks how clinging to mine—my body, my wealth, even my good deeds—keeps us restless. Letting go of inner possessiveness leaves pure, luminous knowing intact, free from fear and craving.',
+          deepInsight:
+            'Chakravarti’s translation and commentary illuminate Kundakunda’s subtle ontological psychology of karma-free autonomy, clarifying how bhāva-karma (psychic passions) rather than external matter alone drives bondage.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -203,6 +237,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Sāṃkhya-Yoga Theories of Bondage and Liberation',
       whatThisUnitCovers:
         'Examines classical Indian dualism (*dvaita*) in **Īśvarakṛṣṇa’s *Sāṃkhya Kārikā*** (Kārikās 1–10 and 64–70, trans. Johnston & Jha 1937) and **Patañjali’s *Yoga Sūtras*** (*Vibhūti Pāda* 3.50–3.55 and *Kaivalya Pāda* 4.1–4.34, trans. Satchidananda 1978; Bryant 2009). Both texts define liberation as **Kaivalya**—absolute ontological isolation of pure, witnessing consciousness (**Puruṣa**) from unconscious, three-guṇa-constituted nature (**Prakṛti**)—showing how *Sāṃkhya* achieves release through radical discriminative insight (*viveka-khyāti*, *“nāsmi na me nāham”*) while *Yoga* maps the meditative discipline culminating in *dharmamegha-samādhi*, *kleśa-karma-nivṛtti*, and *guṇānāṃ pratiprasava*.',
+      simpleIntro:
+        'Have you ever noticed how your thoughts, moods, and body race around nonstop while a quiet witness inside you simply watches it all happen? Sāṃkhya and Yoga build their entire path to freedom around that exact experience. According to both schools, suffering happens because we mistake our pure silent awareness (Puruṣa) for our changing mind and body (Prakṛti). Through crystal-clear insight (viveka) in Sāṃkhya, and eight-limbed mental steadiness in Patañjali’s Yoga, awareness disentangles itself from turmoil—reaching kaivalya, calm unshakeable independence.',
+      readingGuides: [
+        {
+          citation: 'Īśvarakṛṣṇa (1937) — Sāṃkhya Kārikā (Kārikās 1–10 & 64–70)',
+          simpleTakeaway:
+            'Everyone tries quick fixes for pain—medicine, wealth, distractions—yet sorrow keeps returning. Īśvarakṛṣṇa explains that lasting freedom comes from seeing clearly that your true witnessing self (Puruṣa) is distinct from restless nature and mind (Prakṛti). Like an audience member realizing she is not the movie character, suffering loses its grip.',
+          deepInsight:
+            'Īśvarakṛṣṇa moves from the three types of duḥkha and satkāryavāda causality (1–10) to viveka-khyāti and cakrabhramivat jīvanmukti (64–70): just as a potter’s wheel spins briefly after turning stops, embodied life continues until prārabdha karma exhausts into final kaivalya.',
+        },
+        {
+          citation: 'Patañjali (1978) — Yoga Sūtras (3.50–3.55 & 4.1–4.34)',
+          simpleTakeaway:
+            'Knowing philosophically that you are not your anxious thoughts is one thing; actually training the mind to stay steady is another. Patañjali maps the final summit of yoga—where even fascination with superhuman powers fades, clouds of wisdom dissolve leftover habits, and awareness rests peacefully in its own nature (kaivalya).',
+          deepInsight:
+            'Vibhūti and Kaivalya Pādas detail vivekaja-jñāna, dharmamegha-samādhi, and pratiprasava (involution of the guṇas back into Prakṛti), resolving mind-body entanglement through disciplined cessation of vṛtti-identification.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -348,6 +400,52 @@ const suite: CourseStudySuite = {
       unitTitle: 'Nyāya-Vaiśeṣika and Mīmāṃsā Theories of Liberation',
       whatThisUnitCovers:
         'Contrasts two realistic, pluralistic orthodox (*āstika*) soteriologies. First, **Nyāya-Vaiśeṣika’s theory of *Apavarga*** in Gautama’s *Nyāyasūtras* with Vātsyāyana’s *Bhāṣya* & Uddyotakara’s *Vārttika* (`1.1.1–1.1.9` & `4.1.21–4.1.24`, trans. Jha) and Kaṇāda’s *Vaiśeṣika Sūtras* (with Śaṅkara Miśra’s *Upaskāra*, trans. Sinha): dismantling the 5-link *duḥkha–janma–pravṛtti–doṣa–mithyājñāna* chain via *tattvajñāna* of the 16 *padārthas* and 12 *prameyas*, defending divine-karmic order against chance (*animittavāda*), and defining release as absolute cessation of all 21 varieties of pain alongside every specific quality (*viśeṣaguṇa*) of *ātman*. Second, **Pūrva-Mīmāṃsā’s view of *karma*, *codanā*, *adhikāra*, and *mokṣa*** in Jaimini’s *Pūrva-Mīmāṃsā-Sūtras* (`1.1.1–1.1.5` & `6.1.1–6.1.5`, trans. Jha) and Kumārila Bhaṭṭa’s *Ślokavārttika* (*Codanā Sūtra*), charting how Mīmāṃsā moves from *svarga* to liberation through abstaining from desire-driven (*kāmya*) and prohibited (*pratiṣiddha*) acts while performing obligatory (*nitya/naimittika*) rites.',
+      simpleIntro:
+        'Not every Indian school agrees that liberation feels like bliss or mystical oneness. What if freedom simply means the permanent end of all suffering—even if it looks remarkably sober and logical? This unit pairs three realist orthodox schools. Nyāya argues that false beliefs trigger desire, action, rebirth, and pain—so accurate logic and true knowledge break that chain at the root (apavarga). Vaiśeṣika traces how unseen moral residue (adṛṣṭa) wears out, leaving the soul quiet and quality-free. Finally, Pūrva-Mīmāṃsā contends that liberation comes not from abandoning life, but from faithfully doing required duties without selfish craving.',
+      readingGuides: [
+        {
+          citation: 'Jha, G. (1911/1939) — Nyāya-Sūtras of Gautama (1.1.1–9 & 4.1.21–24)',
+          simpleTakeaway:
+            'Why does clear thinking matter spiritually? Gautama’s Nyāya traces suffering like a chain of dominoes: mistaken beliefs cause selfish cravings, which drive careless deeds, rebirth, and pain. Master reliable knowledge (pramāṇas), topple the first domino of false belief, and all suffering permanently ceases (apavarga).',
+          deepInsight:
+            'Gautama connects the 16 dialectical padārthas directly to nihśreyasa (supreme good), detailing a five-link reverse-cessation chain (duḥkha → janma → pravṛtti → doṣa → mithyājñāna) where pramāṇa-grounded truth severs bondage.',
+        },
+        {
+          citation: 'Sinha, N. (1911/1923) — Vaiśeṣika Sūtras of Kaṇāda',
+          simpleTakeaway:
+            'Kaṇāda builds a universe out of real atoms and distinct categories, where the self (ātman) only experiences pleasure and pain when joined to a mind and body. Liberation arrives when unseen karmic momentum (adṛṣṭa) stops pulling the soul into new bodies—leaving the self completely untouched by sorrow.',
+          deepInsight:
+            'Vaiśeṣika soteriology treats pain, pleasure, and cognition as adventitious qualities (viśeṣa-guṇas) arising from ātman–manas contact; mokṣa occurs when adṛṣṭa ceases generating embodiment, returning the soul to qualityless stillness.',
+        },
+        {
+          citation: 'Mīmāṃsā Transition — Mokṣa in Pūrva-Mīmāṃsā (Unit Section)',
+          simpleTakeaway:
+            'Shifting from Nyāya-Vaiśeṣika’s focus on logic and knowledge, the second half of this unit turns to Pūrva-Mīmāṃsā—originally the school of Vedic ritual action. Instead of quitting social and sacred duties to sit in a forest, Mīmāṃsā asks how selfless action itself leads to freedom.',
+          deepInsight:
+            'This transition marks the classical Indian debate between jñāna-mārga (intellectual-analytical cessation) and karma-mārga, showing how later Mīmāṃsā integrated mokṣa alongside svarga within dharma-centered ritual philosophy.',
+        },
+        {
+          citation: 'Mīmāṃsā Primary Texts — Liberation Through Vedic Duty (Section Guide)',
+          simpleTakeaway:
+            'The upcoming readings from Jaimini and Kumārila Bhaṭṭa explain Mīmāṃsā’s clever formula for freedom: avoid selfish wish-fulfilling rituals and forbidden acts so you stop piling up new karma, while faithfully performing daily duties so you incur no sin—letting old karma quietly run out.',
+          deepInsight:
+            'Later Mīmāṃsakas formulate a negative-privative soteriology: abstaining from kāmya and niṣiddha karmas prevents fresh saṃsāric fruition while obligatory nitya-naimittika duties avert pratyavāya (demerit), allowing exhaustion of past karma.',
+        },
+        {
+          citation: 'Jha, G. (1942) — Pūrva-Mīmāṃsā-Sūtras of Jaimini (1.1.1–5 & 6.1.1–5)',
+          simpleTakeaway:
+            'Jaimini opens his classic text by defining dharma—right living—through sacred moral injunctions (codanā) rather than guesswork. By clarifying who has the duty and eligibility (adhikāra) to act rightly, Jaimini lays the foundation for treating faithful, unselfish duty as the backbone of human fulfillment.',
+          deepInsight:
+            'Jaimini’s foundational sūtras anchor dharma in eternal Vedic injunction (codanā-lakṣaṇo ’rtho dharmaḥ) and specify adhikāra criteria, establishing the normative-ritual framework later Mīmāṃsakas adapt for apavarga.',
+        },
+        {
+          citation: 'Kumārila Bhaṭṭa (1978) — Ślokavārttika (Codanā Sūtra)',
+          simpleTakeaway:
+            'Can religious rituals alone force open liberation, or does knowing the self also play a part? Kumārila Bhaṭṭa sharpens Mīmāṃsā’s view: mokṣa is not a brand-new prize you manufacture by doing enough ceremonies—rather, faithful duty clears away obstacles so the self simply ceases to suffer.',
+          deepInsight:
+            'Kumārila argues against treating mokṣa as a produced effect (kārya) since anything produced is impermanent; instead, selfless compliance with codanā removes karmic bondage without turning liberation into a transient ritual reward.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -493,6 +591,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Advaita and Viśiṣṭādvaita Concept of Liberation',
       whatThisUnitCovers:
         '*(Official PDF Numbering Note: In the source DU syllabus PDF, pp. 114–117, this final unit was mislabeled “Unit 3”; `syllabusCatalog.json` and this module restore the correct `unitNumber: 4`.)* Stages the crowning Vedāntic debate between **Śaṅkara’s Advaita Vedānta** (*Brahmasūtra Bhāṣya* `1.1.4–1.1.5` & `3.2.26–3.2.29`, trans. Gambhīrānanda 1991) and **Rāmānuja’s Viśiṣṭādvaita** (*Śrībhāṣya* `1.1.1–1.1.4`, trans. Raghavachar 1988). For Śaṅkara, *mokṣa* is eternal, unproduced (*siddha*) non-duality with *nirguṇa Brahman*, realized **solely through knowledge (`jñāna`)** dissolving *avidyā* (allowing *jīvanmukti* and demolishing *karma-samuccaya*, Sāṃkhya *Pradhāna*, and *Bhedābheda* dual-aspect analogies). For Rāmānuja, *Brahman* is *saviśeṣa* (*Śrīman Nārāyaṇa*) holding souls (*cit*) and matter (*acit*) as His body (*śarīra–śarīri*), and liberation demands **bhakti** (continuous loving meditation maturing into vision and grace), preserving individual selfhood in eternal blissful communion while rejecting Śaṅkara’s *avidyā* and *jīvanmukti*.',
+      simpleIntro:
+        'If you ask two great Vedānta philosophers—Śaṅkara and Rāmānuja—what liberation feels like, you get two deeply moving, rival visions. Both look to the Upaniṣads and Brahmasūtras, yet disagree on the ultimate relationship between you and Brahman (infinite reality). For Śaṅkara’s Advaita (non-dualism), you are already Brahman, simply veiled by mistaken identity—so clear knowledge (jñāna) alone lifts the veil, because rituals cannot create what already exists. For Rāmānuja’s Viśiṣṭādvaita (qualified non-dualism), real individuality never vanishes: freedom means loving devotion (bhakti) and surrender to a compassionate, personal God.',
+      readingGuides: [
+        {
+          citation: 'Śaṅkara (1991) — Brahmasūtra Bhāṣya (1.1.4–5 & 3.2.26–29)',
+          simpleTakeaway:
+            'Suppose you hunt frantically for your glasses only to realize they are sitting on your own nose—no extra walking creates them, only noticing does. Śaṅkara argues liberation (mokṣa) is already real (siddha), not manufactured by rituals; clear knowledge (jñāna) alone removes the illusion separating us from Brahman.',
+          deepInsight:
+            'Śaṅkara refutes Mīmāṃsā ritualism and Sāṃkhya pradhāna causality (1.1.4–5), and rejects bhedābheda (difference-and-non-difference) compromises (3.2.26–29), proving mokṣa is non-produced ontological identity revealed strictly by śruti-born jñāna.',
+        },
+        {
+          citation: 'Rāmānuja (1988) — Śrībhāṣya (1.1.1–4)',
+          simpleTakeaway:
+            'Would anyone actually want liberation if it meant dissolving completely like a drop of salt in the ocean, losing the joy of loving God and others? Rāmānuja insists Brahman possesses real, wonderful qualities (saviśeṣa), and true freedom comes through steady, loving meditation (bhakti) rather than erasing our distinct soul.',
+          deepInsight:
+            'Rāmānuja critiques Advaita’s nirguṇa Brahman and avidyā-illusionism, interpreting Brahmasūtra 1.1.1–4 to establish saviśeṣa Brahman, śarīra-śarīri (body-soul) non-dualism, and upāsana/bhakti-yoga sustained by divine grace as the true soteriological path.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

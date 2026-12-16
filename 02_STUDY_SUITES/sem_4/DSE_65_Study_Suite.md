@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+Everyday speech runs on "if" sentences: "If it rains, the match is cancelled," or "If Oswald hadn’t shot Kennedy, someone else would have." They seem totally ordinary until logic tries to pin down when an "if... then" statement is true! Standard logic treats "If A, then B" as true whenever A is false—meaning "If the moon is made of cheese, then 2+2=5" comes out logically true! Clearly something goes badly wrong when formal logic meets natural conversation. Across four units, this course tests four big attempts to make sense of conditionals: Paul Grice’s conversational rules, Frank Jackson’s probability-based assertibility, Robert Stalnaker’s possible-world scenarios, and Dorothy Edgington’s bold claim that conditionals aren’t really true or false at all—they express hypothetical degrees of confidence.
+
 DSE 65 investigates one of the most persistent puzzles in philosophy of language and philosophical logic: what do ordinary conditional sentences of the form “If A, then B” mean, and under what conditions are they true, assertible, or rationally credible? Classical propositional logic identifies “if... then...” with the truth-functional material conditional (A ⊃ B, equivalent to ¬A ∨ B). Yet natural-language reasoning immediately resists this identification: we do not ordinarily accept “If the moon is made of green cheese, then Caesar crossed the Rubicon” simply because its antecedent is false, nor do we treat “If Oswald didn’t kill Kennedy, someone else did” and “If Oswald hadn’t killed Kennedy, someone else would have” as interchangeable. Across post-1950s analytic philosophy, four rival research programmes emerged to resolve this tension—ordinary-language critique and Gricean pragmatics, probabilistic assertibility defenses of the material hook, possible-world semantics for indicative and counterfactual conditionals, and non-truth-conditional suppositional theories.
 
 ### Why It Matters
@@ -28,7 +32,22 @@ The four units trace a continuous post-1950s dialectical progression. Unit 1 ope
 
 ### Unit 1: Conditionals and Natural Language
 
+#### Start Here — In Simple English (Basics)
+In your first logic class, you learn a surprising rule for "If A, then B": it is false ONLY when A is true and B is false, and automatically true whenever A is false! That creates wild paradoxes—it makes "If I am a billionaire, then pigs fly" sound true just because I am not a billionaire. Can we fix this gap between textbook logic and normal English? P. F. Strawson thinks the textbook rule simply misses how real people argue. Paul Grice replies with a clever defense: the textbook rule IS right, and we just sound weird saying "If A, then B" when we already know A is false because it breaks everyday rules of helpful conversation.
+
 Examines the classical truth-functional analysis of “If P, then Q” as material implication (P ⊃ Q), the paradoxes of material implication, P. F. Strawson’s ordinary-language critique (1952, pp. 78–90), M. Clark’s defence of truth-functional factual conditionals in “Ifs and hooks” (1971), and H. P. Grice’s pragmatic defence of the material conditional via conversational implicature (1989, pp. 22–40 & 58–85).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Strawson, P. F. (1952). Truth Functional Constants and Ordinary Words (Introduction to Logical Theory).**
+  - *In Simple English:* P. F. Strawson warns against forcing crisp courtroom logic symbols onto messy everyday English words. When we say "If it rains, the streets get wet," we mean there is a genuine connection or reason linking rain to wetness—not merely that "it isn’t raining" happens to be a fact in the universe.
+  - *Deeper Philosophical Point:* Strawson critiques truth-functional reductionism by arguing that ordinary indicative "if" requires a non-truth-functional ground or inferential link between antecedent and consequent. Treating "if" as the material conditional (A ⊃ B) collapses crucial semantic distinctions and generates the paradoxes of material implication.
+- **Grice, H. P. (1989). Logic and Conversation & Indicative Conditionals (Studies in the Way of Words).**
+  - *In Simple English:* Paul Grice defends textbook logic using conversational etiquette! Suppose I know my keys are in my pocket, yet I tell you, "If my keys aren’t in my pocket, they’re on Mars." Technically true, says Grice—just terribly misleading, because helpful speakers shouldn’t give weaker, confusing hints when they already know the stronger direct truth.
+  - *Deeper Philosophical Point:* Grice separates semantic truth-conditions (identifying "if" with A ⊃ B) from pragmatic conversational implicature governed by the Cooperative Principle and Maxim of Quantity. His "Indirectness Condition" explains why asserting "If A, B" implicates non-truth-functional evidence connecting A and B without changing the underlying truth-table semantics.
+- **Clark, M. (1971). Ifs and Hooks.**
+  - *In Simple English:* Wait—can Grice’s politeness rules really rescue the textbook "hook" symbol (A ⊃ B)? Michael Clark argues no! Even when a speaker follows every rule of honesty and helpfulness, calling "If Germany wins the World Cup, the sun will vanish" true just because Germany lost still clashes deeply with what English speakers actually mean.
+  - *Deeper Philosophical Point:* Clark challenges Grice’s pragmatic rescue of the material conditional by testing embedded contexts, negations, and unasserted beliefs. He shows that speakers reject paradoxical material conditionals as genuinely false—not merely conversationally odd—even in private thought where Cooperative-Principle maxims of assertion do not apply.
 
 #### The Truth-Functional Account (A ⊃ B) and Ordinary Usage `[Basic]`
 *Primary Source:* Strawson, P. F. (1952), Introduction to Logical Theory, pp. 78–90; Clark, M. (1971), “Ifs and hooks”, Analysis 32(2), 33–39.
@@ -92,7 +111,22 @@ Examines the classical truth-functional analysis of “If P, then Q” as materi
 
 ### Unit 2: Asserting Conditionals
 
+#### Start Here — In Simple English (Basics)
+Grice tried saving the simple textbook "if" by blaming conversation rules—yet critics kept finding cases where Grice’s rules didn’t explain why we reject weird conditionals. Frank Jackson stepped in with a fresh upgrade: maybe an "if" sentence keeps the simple textbook truth-table, EXCEPT you are only entitled to assert "If A, then B" when B stays likely even after imagining A is true (what logicians call high conditional probability, P(B given A)). That explains why "If the sun explodes, then grass is green" feels silly to say—even if both parts are true, they aren’t connected! In this unit, Kwame Anthony Appiah challenges Jackson’s fix, while Adam Rieger tries a simpler rescue.
+
 Traces the debate over whether pairing material truth-conditions with a tailored theory of conditional assertion can save the original truth-functional account: Frank Jackson’s conventional-implicature and robustness theory (1979), K. A. Appiah’s critique of Jackson on the material conditional (1984), and Adam Rieger’s “simple theory of conditionals” (2006).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Jackson, F. (1979). On Assertion and Indicative Conditionals.**
+  - *In Simple English:* Why can’t I say "If I win the lottery, I’ll stay broke" even if I’m 99% sure I’ll lose and stay broke? Frank Jackson says asserting "If A, B" signals something extra: even if A surprises you and turns out true, you’d still bet on B. Technically, the conditional must remain robust when you learn A.
+  - *Deeper Philosophical Point:* Jackson keeps material truth-conditions (A ⊃ B) while replacing Grice’s Quantity story with a conventional assertibility condition: P(B | A) must be high (Adams’ Thesis), guaranteeing "robustness" of P(A ⊃ B) with respect to learning A. This explains why low P(B | A) ruins assertibility even when P(A ⊃ B) is near 1.
+- **Appiah, K. (1984). Jackson on the Material Conditional.**
+  - *In Simple English:* Kwame Anthony Appiah spots a snag in Jackson’s clever compromise. If "If A, B" really just meant the textbook truth-table, then believing "If A, B" should match how likely that truth-table is to be true—yet our minds simply don’t judge "if" statements that way! Appiah shows Jackson’s assertibility rule pulls apart from the truth-table he claims to defend.
+  - *Deeper Philosophical Point:* Appiah presses Lewis’s Triviality-style and probabilistic tensions against Jackson: separating truth-conditions (which make P(A ⊃ B) high whenever P(¬A) is high) from assertibility conditions (requiring high P(B | A)) leaves unexplained why internal belief—and not merely public speech—tracks conditional probability rather than material truth.
+- **Rieger, A. (2006). A Simple Theory of Conditionals.**
+  - *In Simple English:* After seeing so many fancy theories trip over themselves, Adam Rieger asks: what if we keep things clean and simple? He argues a few small tweaks to how we think about falsity and relevance can save the classic material account from paradoxes without needing exotic possible worlds or giving up truth altogether.
+  - *Deeper Philosophical Point:* Rieger defends a rehabilitated material/simple conditional theory against both Stalnaker’s possible-worlds semantics and Edgington’s non-factualism, analyzing how relevance expectations, falsity intuitions when antecedents fail, and truth-value judgments interact in ordinary reasoning without sacrificing classical truth-functional elegance or compositionality.
 
 #### Jackson’s Assertibility Theory, Conditional Probability, and Robustness `[Intermediate]`
 *Primary Source:* Jackson, F. (1979), “On assertion and indicative conditionals”, Philosophical Review 88(4), 565–589.
@@ -156,7 +190,19 @@ Traces the debate over whether pairing material truth-conditions with a tailored
 
 ### Unit 3: Possible Worlds
 
+#### Start Here — In Simple English (Basics)
+Instead of stretching a flat truth-table, what if evaluating "If A, then B" works like running a mental simulation? Picture changing as little as possible about our real world just to make A true, and then looking to see whether B happens there! That is Robert Stalnaker’s famous "possible worlds" picture. It works brilliantly for both real-world indicative ifs ("If the butler didn’t do it, the gardener did") and backward-looking "what-might-have-been" counterfactuals ("If the Titanic had carried more lifeboats, fewer people would have died"). This unit unpacks Stalnaker’s selection rule and Kai von Fintel’s guide to how tense and grammar mark imaginary worlds.
+
 Transitions from truth-functional to intensional possible-world semantics for conditionals: Robert Stalnaker’s “Indicative conditionals” (1975)—introducing the selection function f(A, w), the conversational context set, and “reasonable inference”—and Kai von Fintel’s “Subjunctive conditionals” (2012), covering counterfactual semantics, modal horizons, and fake past tense.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Stalnaker, R. (1975). Indicative Conditionals.**
+  - *In Simple English:* How do you test "If I drop this mug, it will break"? Robert Stalnaker says your mind jumps to the closest imagined scenario where you drop the mug—keeping gravity and tiled floors the same—and checks whether it shatters! For indicative ifs, you look first inside the pool of scenarios your conversation still treats as live possibilities.
+  - *Deeper Philosophical Point:* Stalnaker models conditionals via a selection function f(A, w) picking the closest A-world to w (written A > B), governed by a pragmatic constraint: for indicative conditionals, if A is compatible with the shared context set, f(A, w) must stay inside that context set—elegantly explaining the gap between indicative and subjunctive conditionals.
+- **von Fintel, K. (2012). Subjunctive Conditionals.**
+  - *In Simple English:* Look closely at "If you left tomorrow, you would miss the party." Why do we use the past-tense word "left" for tomorrow? Kai von Fintel explains this "fake past tense" signals we are stepping outside facts we take for granted into counterfactual territory, and traces how linguists model those imaginary scenarios cleanly.
+  - *Deeper Philosophical Point:* von Fintel surveys variably strict possible-worlds semantics (Stalnaker/Lewis) alongside premise-semantics and ordering-source analyses for counterfactuals, explaining why counterfactual morphology ("fake past" tense and modal auxiliaries) systematically widens the modal domain beyond the speaker’s live epistemic context set into non-actual possibilities.
 
 #### Stalnaker’s Selection Function Semantics (A > B) `[Basic]`
 *Primary Source:* Stalnaker, R. (1975), “Indicative conditionals”, Philosophia 5(3), 269–286.
@@ -220,7 +266,22 @@ Transitions from truth-functional to intensional possible-world semantics for co
 
 ### Unit 4: Questions about Conditionals
 
+#### Start Here — In Simple English (Basics)
+All three approaches so far tried to say when "If A, then B" is true or false. Now Dorothy Edgington asks a radical question: what if ordinary conditionals don’t have truth-conditions at all? Think about saying, "If it rains tomorrow, I’ll stay home." You aren’t stating an objective fact about the universe; you are making a conditional plan—supposing rain, and measuring your confidence in staying home! That explains why conditional probabilities feel so natural—and yet creates a brain-teasing problem: if "if" sentences aren’t true or false, how can we stick them inside longer sentences like "Either if A then B, or if C then D"? Max Kölbel tests whether Edgington’s bold view survives that challenge.
+
 Examines radical non-truth-conditional alternatives and their structural challenges: Dorothy Edgington’s “Do conditionals have truth-conditions?” (1986) and “What if? Questions about conditionals” (2003), defending the suppositional/probabilistic account; and Max Kölbel’s “Edgington on compounds of conditionals” (2000), pressing the embedding and quantification critique.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Edgington, D. (1986). Do Conditionals Have Truth-Conditions?**
+  - *In Simple English:* Building on David Lewis’s famous mathematical proof that no truth-condition matches conditional probability across every case, Dorothy Edgington bites the bullet: indicative conditionals simply aren’t true-or-false claims! Instead, saying "If A, B" expresses how strongly you expect B once you suppose A—just like conditional bets or plans.
+  - *Deeper Philosophical Point:* Edgington weaponizes Lewis’s Triviality Results to reject all truth-conditional semantics (material and Stalnakerian alike) in favor of the Suppositional Theory (Adams’ Thesis): acceptability equals conditional credence P(B | A), treating "if" as a non-propositional operator governing hypothetical belief revision rather than truth-apt assertion.
+- **Edgington, D. (2003). What If? Questions About Conditionals.**
+  - *In Simple English:* In this crystal-clear overview, Dorothy Edgington shows how suppositional thinking unifies everyday uncertainty, conditional commands ("If he calls, hang up!"), and reasoning about what might have been. Even when you later learn the "if" part was false, your conditional judgment still reveals how you connected reasons to outcomes.
+  - *Deeper Philosophical Point:* Edgington refines non-truth-conditional suppositionalism across both indicative and counterfactual cases, clarifying how epistemic modals, Ramsey-test belief updating, and conditional probability coherence explain valid conditional inference (such as uncertain modus ponens and conditional proof) without invoking hidden propositional truth-values.
+- **Kölbel, M. (2000). Edgington on Compounds of Conditionals.**
+  - *In Simple English:* Here is the catch for Edgington’s view: in English we easily say things like "Every student will pass if they study" or "Either if A then B, or if C then D." If an "if" sentence isn’t true or false, how do "every" and "or" combine them? Max Kölbel tests Edgington’s fixes and shows where her theory faces hard limits.
+  - *Deeper Philosophical Point:* Kölbel presses the Frege–Geach / embedding problem against Edgington’s non-factualism, examining quantified conditionals ("∀x (Fx → Gx)") and Boolean compounds of conditionals. He argues Edgington’s metalinguistic/truth-value-gap workarounds struggle to preserve compositional semantics across arbitrary logical embeddings.
 
 #### Edgington’s Non-Truth-Conditional Suppositional Theory `[Intermediate]`
 *Primary Source:* Edgington, D. (1986), “Do conditionals have truth-conditions?”, Crítica 18(52), 3–30; Edgington (2003), Mind & Language 18(4), 380–401.

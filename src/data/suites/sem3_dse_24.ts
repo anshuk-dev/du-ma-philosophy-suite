@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Research Methodology in Philosophy',
   guideWords: 'INQUIRY — DESIGN — METHOD — ETHICS',
   orientation: {
+    simpleOverview:
+      'Many students enter postgraduate philosophy full of curiosity—about free will, justice, or consciousness—yet freeze when staring at a blank page for a research paper. How do you turn a vague interest into a sharp, original thesis? This course teaches the practical craft of doing philosophical research. First, you learn how to read arguments closely, spot weak links, and narrow a broad topic into a testable research question. Next, you learn how to map existing scholarship systematically without drowning in citations. Then you compare three distinct ways of doing philosophy—classical Vedanta pedagogy, formal logical reconstruction in Indian and Western traditions, and modern conceptual engineering. Finally, you master clear prose, accurate citation across Sanskrit and Western sources, and strict academic ethics.',
     whatIsIt:
       '**Research Methodology in Philosophy (`DU DSE 24`, 4 Credits, New in NEP 2025–26)** equips postgraduate scholars with the full intellectual toolkit needed to **transform vague philosophical curiosity into rigorous, original, and ethically sound scholarship**. Unlike descriptive surveys in empirical social sciences, philosophical research investigates conceptual foundations, argumentative coherence, textual traditions, and normative frameworks. DSE 24 trains students systematically across the entire research lifecycle—from framing sharp thesis-driven questions (`Jim Pryor, Jay F. Rosenberg, Wayne Booth et al., Charles Lipson`), designing literature reviews and aporetic resolutions (`Chris Hart, Diana Ridley, Alessandra Tanesini, Nicholas Rescher`), comparing Indian *prakriyā* and formal methods (`Svāmī Saccidānandendra Sarasvatī, Frits Staal`) with contemporary **Conceptual Engineering (`Manuel Gustavo Isaac`)**, to mastering Turabian/Chicago citation craft, Strunk & White prose discipline, and **DU/UGC 2018 Academic Integrity** standards.',
     whyItMatters:
@@ -58,6 +60,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'IDENTIFYING RESEARCH PROBLEMS AND FORMULATING QUESTIONS',
       whatThisUnitCovers:
         'Trains students to locate genuine philosophical gaps, contradictions, and new interpretive applications, narrow broad topics into thesis-driven inquiries (`Jim Pryor 2019; Booth, Colomb & Williams 2016; Charles Lipson 2018`), dissect and criticize prose arguments (`Jay F. Rosenberg 1984`), and deploy core philosophical methods (`conceptual analysis, textual interpretation, comparative analysis, thought experiments`).',
+      simpleIntro:
+        'Starting a paper by saying "I want to write about justice" is like setting out on a road trip without a destination. Good philosophical writing begins by narrowing a giant topic into a puzzle: what exactly is confusing, contested, or broken in an argument? In this unit, you learn to dissect philosophical prose sentence by sentence, uncover hidden assumptions, and build a crisp thesis of your own. You also explore core tools philosophers use—from testing definitions and interpreting primary texts to inventing vivid thought experiments.',
+      readingGuides: [
+        {
+          citation: 'Pryor (2019), Rosenberg (1984), Booth et al. (2016) & Lipson (2018)',
+          simpleTakeaway:
+            'Jim Pryor and Jay Rosenberg show that philosophy papers are not book reports: your job is to state a clear claim, defend it step by step, and answer the strongest objections fairly. Booth, Colomb, and Williams add a practical trick—move from "I am studying X" to "I want to find out why Y happens, so my readers understand Z."',
+          deepInsight:
+            'This cluster bridges argumentative micro-analysis (distinguishing premises, inference rules, and enthymemes in Rosenberg) with macro-problem framing (Booth et al.’s distinction between practical and conceptual research problems). Together with Pryor’s charitable reconstruction rule, they prevent descriptive drift and ground original conceptual or textual theses.',
+        },
+        {
+          citation: 'Lipson (2018), How to Write a BA Thesis (Ch. 2: "Choosing a Topic and Crafting a Research Question")',
+          simpleTakeaway:
+            'Charles Lipson offers down-to-earth advice for getting unstuck when choosing a research question. Pick a puzzle that genuinely irritates or fascinates you, test whether enough primary texts exist to investigate it, and keep trimming the question until it fits comfortably inside your page limit rather than trying to solve an entire century’s debates.',
+          deepInsight:
+            'Lipson operationalizes scope calibration—matching a philosophical question’s ambition to evidentiary feasibility and word budget. By framing questions around specific textual anomalies or conceptual tensions rather than sweeping themes, scholars avoid over-generalization and establish clear criteria for what would count as a persuasive answer.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -203,6 +223,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'CONDUCTING LITERATURE REVIEW AND RESEARCH DESIGN',
       whatThisUnitCovers:
         'Guides students through systematic database searching (`PhilPapers, JSTOR, Google Scholar`), evaluating primary vs. secondary sources, releasing the **research imagination** (`Chris Hart 2018`), practicing **critical analysis and thematic synthesis** (`Diana Ridley 2012`), understanding philosophical practice (`Alessandra Tanesini 2017`) and **rational systematization of aporetic clusters** (`Nicholas Rescher 2017`), and designing coherent proposals and premise–inference architectures.',
+      simpleIntro:
+        'Before adding your voice to a philosophical conversation, you need to listen carefully to what scholars have already said. A literature review is not a boring laundry list of "Smith said A, Jones said B." Think of it as drawing a map of a busy debate: who agrees with whom, where are the real battle lines, and what crucial question has everyone overlooked? This unit shows you how to search academic databases strategically, critique arguments fairly, and organize competing claims into a clear research design.',
+      readingGuides: [
+        {
+          citation: 'Tanesini (2017), Rescher (2017) & Hart (2018, Ch. 1)',
+          simpleTakeaway:
+            'Alessandra Tanesini and Nicholas Rescher explain what makes philosophy a shared, rational enterprise: when our common-sense beliefs clash, philosophy organizes those puzzles into coherent systems. Chris Hart adds that reviewing past scholarship requires "research imagination"—reading creatively to spot patterns, hidden assumptions, and fresh connections across authors.',
+          deepInsight:
+            'Rescher frames philosophy as the rational systematization of aporetic clusters—sets of individually plausible but jointly inconsistent commitments—requiring principled trade-offs. Combined with Tanesini’s account of philosophical inquiry and Hart’s typology of review goals, a literature review becomes an active methodological tool for locating unresolved aporias.',
+        },
+        {
+          citation: 'Hart (2018, Ch. 2) & Ridley (2012, Ch. 4)',
+          simpleTakeaway:
+            'Reading dozens of dense articles without a system leads straight to confusion. Chris Hart shows how to classify sources by their core questions, methods, and conclusions, while Diana Ridley teaches practical note-taking habits to evaluate whether an author’s evidence actually supports their grand claims.',
+          deepInsight:
+            'Hart’s analytical mapping (extraction matrices, argument trees, and methodological tracking) pairs with Ridley’s critical reading protocol to separate rhetorical persuasion from inferential validity. Scholars learn to audit source authority, detect implicit theoretical commitments, and avoid passive citation-stacking.',
+        },
+        {
+          citation: 'Ridley (2012, Ch. 6: "Synthesizing Your Reading")',
+          simpleTakeaway:
+            'Once you have piles of notes, how do you weave them into smooth paragraphs? Diana Ridley shows how to group scholars by shared themes or disagreements rather than summarizing one article after another. Think of yourself as a thoughtful host introducing guests who are arguing about the same issue.',
+          deepInsight:
+            'Ridley’s thematic synthesis techniques shift the review from author-centric narration to problem-centric architecture. By foregrounding points of convergence, divergence, and evidentiary gaps, the researcher establishes the dialectical necessity of their own thesis as the next logical step in the literature.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -347,6 +392,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'INDIAN AND WESTERN PHILOSOPHICAL METHODOLOGIES',
       whatThisUnitCovers:
         'Examines classical and contemporary philosophical methods across Indian and Western traditions: **Svāmī Saccidānandendra Sarasvatī’s (1997)** recovery of the authentic *śruti*-based method of Advaita Vedānta (*anvaya–vyatireka* and *adhyāropa–apavāda*, pp. 9–27), **Frits Staal’s (1988)** comparative study of formalisation via Pāṇinian metalanguage and Navya-Nyāya vs. Western symbolic logic (pp. 81–87), and **Manuel Gustavo Isaac’s (2020)** metatheoretical investigation of **Conceptual Engineering** (*Inquiry* 63(1): 1–24).',
+      simpleIntro:
+        'Not all philosophy follows one Western blueprint. How do classical Indian thinkers guide a seeker toward truth, or map subtle logical rules without modern algebra? And how do contemporary philosophers deliberately redesign worn-out concepts like "truth" or "gender" instead of merely describing how people already use them? This unit brings three distinct methods side by side: Advaita Vedanta’s teaching pedagogy, comparative formalization in Sanskrit and Western logic, and contemporary conceptual engineering.',
+      readingGuides: [
+        {
+          citation: 'Saccidānandendra Sarasvatī (1997), Methods of Vedānta (pp. 9–27)',
+          simpleTakeaway:
+            'How can words point to an ultimate reality that lies beyond ordinary descriptions? Swami Saccidanandendra explains the classic Vedanta teaching trick: adhyaropa-apavada (first using a helpful provisional idea, then gently withdrawing it once you get the point), like pointing at a distant star using a nearby tree branch.',
+          deepInsight:
+            'Saccidānandendra argues that Advaita Vedānta relies on an unmistakable traditional prakriyā (methodological pedagogy)—especially anvaya-vyatireka (method of agreement and difference) and adhyāropa-apavāda (superimposition and subsequent sublation)—rather than speculative dry logic, warning that neglecting this interpretive key distorts Śaṅkara’s texts.',
+        },
+        {
+          citation: 'Staal (1988), "Means of Formalisation in Indian and Western Logic"',
+          simpleTakeaway:
+            'People sometimes assume only Western thinkers used strict formal rules like algebra. Frits Staal shows that ancient Indian grammarians like Panini and later Navya-Nyaya logicians built extraordinarily precise technical languages using Sanskrit suffixes and compounds—achieving mathematical clarity without inventing separate algebraic symbols.',
+          deepInsight:
+            'Staal compares Western symbolic artificial-language formalization with the Indian use of an abstractly regimented natural metalanguage (rooted in Pāṇinian grammar and Navya-Nyāya abstractor suffixes like -tva and -tā). This challenges Eurocentric definitions of formal logic and illuminates distinct trade-offs between syntactic abstraction and semantic transparency.',
+        },
+        {
+          citation: 'Isaac (2020), "How to Conceptually Engineer Conceptual Engineering"',
+          simpleTakeaway:
+            'Traditional philosophy asks, "What does the word freedom actually mean?" Conceptual engineering asks, "Is our current idea of freedom working well, and how could we improve it?" Manuel Gustavo Isaac outlines a clear blueprint for auditing flawed concepts, designing better replacements, and putting them into real-world use.',
+          deepInsight:
+            'Isaac systematizes conceptual engineering as a normative, ameliorative methodology—moving beyond descriptive conceptual analysis toward evaluating representational deficiencies and designing functionally superior concepts. He clarifies key meta-philosophical hurdles: topic continuity (avoiding mere subject-changing) and implementation mechanics in linguistic and social practice.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -493,6 +563,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'ACADEMIC WRITING, CITATION, AND RESEARCH ETHICS',
       whatThisUnitCovers:
         'Completes philosophical training with professional writing architecture (`abstracts, keywords, paragraph coherence`), prose discipline (`William Strunk Jr. & E. B. White 2020, Ch. II & V`), rigorous citation grammar and Notes–Bibliography vs. Author–Date/APA/MLA mastery including Indian non-English sources (`Kate L. Turabian 2018, Ch. 16–17`), citation-management software (`Zotero/Mendeley`), and research integrity/anti-plagiarism law (`DU / UGC 2018 Regulations`).',
+      simpleIntro:
+        'Even a brilliant idea loses its power if buried in tangled sentences or sloppy footnotes. Good philosophical writing values clarity above showing off: every sentence should carry its weight, and every paragraph should advance your argument. Just as importantly, honest scholarship means giving credit accurately—whether citing a recent journal article or a Sanskrit commentary—and understanding university rules against plagiarism and data fabrication. This unit brings together style, citation craft, and research integrity.',
+      readingGuides: [
+        {
+          citation: 'Strunk & White (2020), Turabian (2018) & DU/UGC Academic Integrity Guidelines (2018)',
+          simpleTakeaway:
+            'Strunk and White’s golden rule is simple: omit needless words so your argument shines clearly. Kate Turabian shows how citations work as a map helping readers trace your evidence—whether using footnotes or author-date styles—while the UGC guidelines explain exact rules against copying text, self-plagiarism, and uncredited paraphrasing.',
+          deepInsight:
+            'This trio integrates prose economy (active voice, parallel structure, and paragraph unity in Strunk & White), bibliographic precision across multilingual and classical corpora (Turabian’s notes–bibliography and author–date grammar), and the institutional taxonomy of academic misconduct under UGC 2018 Regulations (similarity tiers, attribution duties, and ethical accountability).',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

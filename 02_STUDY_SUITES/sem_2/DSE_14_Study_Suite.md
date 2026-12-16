@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+Look at a faded baby photo of yourself: every cell in your body has changed, your opinions and memories are utterly different, yet you unhesitatingly call that infant me. What actually makes you the exact same person from childhood through old age—and makes you a unified self right now rather than a chaotic crowd of passing moods? Western Philosophical Approaches to Self & Problems of Identity guides you through four major philosophical lenses on personal identity. Unit 1 opens with Locke’s memory test, Hume’s startling claim that the self is just a bundle of passing thoughts, and Freud’s divided psyche. Unit 2 asks what counts as a person through Strawson, Frankfurt’s second-order desires, and Ricoeur’s life-story approach. Unit 3 weighs physical brain and body continuity against embodied consciousness. Finally, Unit 4 reaches radical contemporary views—Parfit’s claim that strict identity does not matter, Dainton’s unified consciousness, and Metzinger’s bold no-self theory.
+
 **Western Philosophical Approaches to Self & Problems of Identity (`DU DSE 14`, CBCS `PHIL 420`, 4 Credits)** investigates the foundational puzzle of personal persistence and selfhood: **what makes you the exact same person from childhood through old age—and what, if anything, truly constitutes a “self”—when every physical cell, memory, emotion, and belief transforms across a lifetime?** Tracing the complete trajectory of Western metaphysics, moral psychology, and philosophy of mind, the course unfolds from **Unit 1’s Empiricist crucible (`Locke`, `Hume`, `Freud`)** through **Unit 2’s Personhood & Narrative turn (`P. F. Strawson`, `Harry Frankfurt`, `Paul Ricoeur`)** and **Unit 3’s Brain, Body & Embodied Witnessing (`Sydney Shoemaker`, `Bernard Williams`, `Aaron Henry & Evan Thompson`)** to **Unit 4’s Phenomenal & Minimal/No-Self frontier (`Derek Parfit`, `Barry Dainton`, `Galen Strawson`, `Thomas Metzinger`)**.
 
 ### Why It Matters
@@ -28,7 +32,16 @@ Four urgent philosophical stakes animate **DSE 14**: *(1) Moral & Legal Responsi
 
 ### Unit 1: Empiricist Theories of Personal Identity
 
+#### Start Here — In Simple English (Basics)
+Have you ever wondered whether a completely amnesiac stranger who wakes up with zero memories of your life is still truly you—or if somebody else’s memories uploaded into your brain would move you into a new body? John Locke sparked the modern debate by anchoring personal identity in remembered consciousness rather than an invisible soul or body. David Hume peered inside his own mind looking for that unchanging I and found nothing except a fast-moving parade of sensations and thoughts—calling the self a mere bundle. Then Sigmund Freud complicated the picture even further: far from being a tidy ruler inside our heads, the self is split into warring urges, moral scruples, and unconscious drives.
+
 Examines how early empiricism and psychoanalysis dismantled Cartesian soul-substance—rooting personal identity in **John Locke’s** *consciousness & forensic appropriation*, dissolving substantial selfhood into **David Hume’s** *perceptual bundle* (and *Appendix* crisis), and reconstructing conflicted dynamic self-unity through **Sigmund Freud’s** *Id, Ego, and Superego*.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Locke (Of Identity and Diversity), Hume (Of Personal Identity) & Freud (The Ego and the Id) — Atkins (2005)**
+  - *In Simple English:* These three foundational empiricist classics dismantle the idea of a simple, glassy soul. Locke argues you stay the same person as far backward as your conscious memory reaches—the key link for moral blame and praise. Hume looks inward and finds no fixed self beneath passing feelings, only a changing bundle. Freud shows the ego caught refereeing wild instincts (id) and harsh ideals (superego).
+  - *Deeper Philosophical Point:* Together, these selections map the crisis of substantial selfhood. Locke separates biological human continuity from forensic personhood anchored in same consciousness. Hume exposes the bundle theory’s tension in his famous Appendix confession—unable to explain what binds perceptions together—while Freud’s structural triad (ego, id, superego) splits conscious self-mastery into competing psychodynamic forces.
 
 #### John Locke: Same Consciousness, Sortal Relativity & Forensic Personhood `[Basic]`
 *Primary Source:* John Locke, “Of identity and diversity,” in K. Atkins (Ed.), Self and subjectivity (2005), pp. 24–32
@@ -103,7 +116,22 @@ Examines how early empiricism and psychoanalysis dismantled Cartesian soul-subst
 
 ### Unit 2: Contemporary Reflections on Personal Identity
 
+#### Start Here — In Simple English (Basics)
+Maybe we run into trouble because we picture the self as a hidden ghost tucked inside a meat machine. Unit 2 asks us to step back and ask what it even means to be a person. P. F. Strawson argues that persons are basic building blocks—not a mind glued onto a body, but a single entity that can both weigh 70 kilograms and feel embarrassed. Harry Frankfurt then asks what separates a mature person from a creature driven purely by impulse: humans can reflect on our own urges and care about what kind of desires we want to have. Finally, Paul Ricoeur argues that you build your identity much like reading or writing a coherent life story over time.
+
 Reconstructs personhood beyond classic empiricist puzzles via **P. F. Strawson’s** descriptive metaphysics of *persons as primitive basic particulars*, **Harry Frankfurt’s** *volitional hierarchy* distinguishing persons from *wantons*, and **Paul Ricoeur’s** *narrative identity* mediating *idem* sameness and *ipse* self-constancy.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **P. F. Strawson, Persons (in Atkins 2005)**
+  - *In Simple English:* Strawson breaks a centuries-old deadlock between dualists (mind plus body) and pure physicalists. In everyday language, we talk about one person who both sits on a chair and solves a math puzzle—never two separate ghosts and skeletons. In fact, you could not even recognize your own inner thoughts unless you already knew how to spot other embodied people.
+  - *Deeper Philosophical Point:* Strawson posits the concept of a person as logically primitive—prior to both disembodied consciousness and mere material bodies—bearing both M-predicates (corporeal properties) and P-predicates (states of consciousness). Since P-predicates require shared public criteria for self- and other-ascription, Cartesian solipsism becomes conceptually incoherent.
+- **Harry Frankfurt, Freedom of the Will and the Concept of a Person (in Atkins 2005)**
+  - *In Simple English:* What separates a person from a purely instinct-driven animal? Frankfurt points to a second story inside our desires: an unwilling addict craves a cigarette (first-order desire) yet desperately wishes they did not want it (second-order volition). Wantons simply follow whichever impulse wins; persons take responsibility for which desires steer their lives.
+  - *Deeper Philosophical Point:* Frankfurt grounds personhood and free will in hierarchical volitional structure. Unlike wantons who act on first-order desires without reflective preference, persons form second-order volitions specifying which first-order desire ought to move them to action—redefining agency as reflective endorsement rather than unconstrained metaphysical liberty.
+- **Paul Ricoeur, Personal Identity and Narrative Identity (in Atkins 2005)**
+  - *In Simple English:* If your body cells change and your habits evolve, how can you remain yourself from teen years to retirement? Ricoeur distinguishes staying literally identical like a stone (sameness) from keeping your word across change (selfhood). We bridge both through narrative identity—weaving unpredictable events and choices into one meaningful life story.
+  - *Deeper Philosophical Point:* Ricoeur resolves the Lockean–Humean impasse by separating idem-identity (numerical sameness and static character) from ipse-identity (self-constancy through promise-keeping). Through emplotment—synthesizing discordant life events into a concordant narrative arc—narrative identity mediates permanence in time with ethical accountability, explaining how selfhood endures even across profound personal transformation.
 
 #### P. F. Strawson: Persons as Basic Particulars (M-Predicates & P-Predicates) `[Basic]`
 *Primary Source:* P. F. Strawson, “Persons,” in K. Atkins (Ed.), Self and subjectivity (2005), pp. 132–138
@@ -186,7 +214,16 @@ Reconstructs personhood beyond classic empiricist puzzles via **P. F. Strawson�
 
 ### Unit 3: The Self, Identity and Bodily Continuity
 
+#### Start Here — In Simple English (Basics)
+Suppose doctors perform a wild sci-fi surgery: they transplant your brain into someone else’s healthy body, and when the patient wakes up, they remember your childhood, speak in your voice, and love your family. Did you move into the new body, or did the original person simply vanish? Sydney Shoemaker invents that famous puzzle to argue that psychological continuity follows the brain, not the rest of the body. Bernard Williams counters sharply: what if surgeons split your brain and copy your memories into two bodies—they cannot both be you! Maybe stubborn bodily continuity matters more than we think. Finally, Henry and Thompson contrast treating the body as a biological container with living inside an active, feeling perspective.
+
 Tests the fierce contemporary collision between **brain-realized psychological continuity** (`Sydney Shoemaker’s Brownson transplant & quasi-memory`), **spatiotemporal bodily continuity** (`Bernard Williams’s Charles/Robert reduplication puzzle & practical concerns`), and **enactive embodied phenomenology** (`Aaron Henry & Evan Thompson’s` *“Witnessing from Here”* on pre-reflective bodily self-awareness and mineness).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Shoemaker (Materialist Account), Williams (Bodily Continuity) & Henry and Thompson (Witnessing from Here)**
+  - *In Simple English:* Shoemaker’s Brownson puzzle—transferring a brain into another body—pushes us to think we follow our memories and personality rather than our limbs. Williams fights back with the reduplication puzzle: if identical memories were copied into two people, neither could uniquely be you, proving physical continuity matters. Henry and Thompson explore how self-awareness feels lived from an active body rather than sitting inside a shell.
+  - *Deeper Philosophical Point:* This unit contrasts Shoemaker’s functionalist materialism (linking quasi-memory and brain-carried causal chains) with Williams’s reduplication argument against purely psychological criteria, which exposes non-transitivity problems unless tied to unique bodily continuity. Henry and Thompson deepen the inquiry by contrasting an external bodily container model with pre-reflective embodied perspective drawn from phenomenology and meditation.
 
 #### Sydney Shoemaker: Materialist Functionalism, Brownson & Quasi-Memory `[Basic]`
 *Primary Source:* Sydney Shoemaker, “Personal identity: A materialist’s account,” in K. Atkins (Ed.), Self and subjectivity (2005), pp. 157–162
@@ -260,7 +297,16 @@ Tests the fierce contemporary collision between **brain-realized psychological c
 
 ### Unit 4: Phenomenality and Minimal Self
 
+#### Start Here — In Simple English (Basics)
+Imagine stepping into a Star Trek teleporter that scans every atom of your brain, destroys your body on Earth, and builds an exact duplicate on Mars with all your memories intact. Did you survive, or did you die while a replica took your place? Derek Parfit delivers a breathtaking conclusion: strict yes-or-no identity is the wrong question—what truly matters for survival is simply psychological connectedness, even if two replicas walk out! Barry Dainton shifts focus to the seamless stream of conscious awareness connecting your thoughts moment by moment. Finally, Galen Strawson shrinks the self down to a fleeting string-of-pearls subject, while Thomas Metzinger boldly declares that the self is a brilliant virtual-reality illusion created by the brain.
+
 Traces the contemporary breakdown of unitary ego-metaphysics and the rival rescues of minimal or phenomenal selfhood: **Derek Parfit’s** *Reductionism* (`Relation R`, fission, *identity does not matter*), **Barry Dainton’s** *Phenomenal Self* (`co-consciousness` & *experience-producing capacities*), **Galen Strawson’s** *Minimal Subject* (`thin subject / SESMET`), and **Thomas Metzinger’s** radical *No-Self Alternative* (`transparent Phenomenal Self-Model`).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Parfit (What We Believe Ourselves to Be), Dainton (Phenomenal Self), G. Strawson (Minimal Subject) & Metzinger (No-Self)**
+  - *In Simple English:* Parfit argues that we are not separate soul-gems; like a club or nation, a person is just connected mental and bodily events, so survival comes in degrees—especially in branching fission cases. Dainton locates the self inside overlapping streams of felt awareness. Strawson trims the self to brief conscious pearls, while Metzinger contends no real self exists—only a convincing brain-generated user interface.
+  - *Deeper Philosophical Point:* Unit 4 culminates in four cutting-edge reductionist and phenomenal accounts: Parfit’s Relation R (non-branching psychological continuity showing identity is not what matters); Dainton’s C-theory grounding diachronic selfhood in co-consciousness and experience-producing capacities; Galen Strawson’s SESMET (episodic minimal subject lasting seconds); and Metzinger’s Self-Model Theory of Subjectivity, treating the phenomenal ego as a transparent neural simulation.
 
 #### Derek Parfit: Reductionism, Relation R, Fission & Why Identity Does Not Matter `[Basic]`
 *Primary Source:* Derek Parfit, “What we believe ourselves to be,” in K. Atkins (Ed.), Self and subjectivity (2005), pp. 178–191

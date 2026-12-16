@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Ethics in Practice',
   guideWords: 'DILEMMAS — DIET — HUNGER & DĀNA — DIGNITY AT DEATH',
   orientation: {
+    simpleOverview:
+      'What should you do when two deeply held moral values collide—like honesty versus protecting a friend, or your own comfort versus saving a stranger’s life? Ethics in Practice takes moral philosophy out of abstract lecture halls and places it at your dinner table, in hospital wards, and before global headlines. Starting with how to tell a real moral dilemma apart from a plain mistake or practical inconvenience, the course examines three urgent everyday questions: Is it ethical to eat animals? Do comfortable people have a strict duty to help those starving far away? And when someone faces unbearable terminal illness, can choosing or allowing death ever be humane? Blending Western analytical arguments with Gandhian self-discipline, Indic traditions of charitable giving (dāna), and India’s constitutional debates on dying with dignity, this course trains you to reason clearly when real lives are on the line.',
     whatIsIt:
       '**Ethics in Practice (`DU GE 4 / CBCS PHIL 225`)** confronts applied moral philosophy where abstract ethical theory collides directly with life-and-death human choices across three everyday arenas: **dietary ethics (vegetarianism)**, **humanitarian responsibility (global hunger)**, and **medical ethics (euthanasia)**. Rather than handing out easy slogans, the course explores why sincere moral commitments—compassion for animals, saving starving strangers, relieving intolerable end-of-life agony—regularly lock agents into agonizing **moral dilemmas** where seemingly every course of action carries ethical cost. Uniquely, GE 4 pairs landmark analytic arguments (**Louis Pojman & James Fieser, Øyvind Kvalnes, Jan Deckers, Lars Ursin, Peter Singer, James Rachels, Philippa Foot**) with distinctive South Asian moral traditions (**M. K. Gandhi’s *ahiṃsā* and palate restraint, Hindu/Buddhist/Jain *dāna* as interpreted by Diana L. Eck, and P. Boopathi’s analysis of the Indian euthanasia debate**).',
     whyItMatters:
@@ -58,6 +60,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Introduction to Ethics and Moral Dilemmas',
       whatThisUnitCovers:
         'Establishes the foundations of moral reasoning and practical conflict through **Louis P. Pojman & James Fieser (2012)** (*Ethics: Discovering Right and Wrong*, pp. 1–13) and **Øyvind Kvalnes (2019)** (*“Moral Dilemmas”*, *Moral Reasoning at Work*, pp. 11–19), contextualized by **Hugh LaFollette (2020)** (*Ethics in Practice*, pp. 3–10). Covers the sub-disciplines of ethics, morality’s boundaries against religion, law, etiquette, and prudence, the five formal traits of moral principles, domains of moral assessment, and the anatomy of genuine vs. false moral dilemmas.',
+      simpleIntro:
+        'We throw around words like "right," "wrong," and "dilemma" every day, yet most tough choices are not true moral dilemmas at all. Suppose you promised to meet a friend for coffee, but you witness a road accident on the way. You cannot keep both obligations, so whichever you pick leaves a trace of regret. This unit introduces what ethics actually studies—actions, character, motives, and consequences—and teaches a practical toolkit for separating genuine moral conflicts, where every option breaks a real duty, from false dilemmas caused by fear, poor planning, or lack of courage.',
+      readingGuides: [
+        {
+          citation: 'Pojman & Fieser (2012), Ethics: Discovering Right and Wrong (pp. 1–13)',
+          simpleTakeaway:
+            'Ethics asks how we ought to live and why. Think of the difference between breaking a traffic rule, offending dinner etiquette, and betraying a promise: only the third hits core morality. Pojman and Fieser map ethics into three linked tasks—describing moral beliefs, setting standards for right action, and applying those standards to messy real-life choices—while identifying five key traits of moral principles.',
+          deepInsight:
+            'Pojman and Fieser distinguish descriptive, normative, and meta-ethical inquiry from law, religion, and etiquette, showing that moral norms claim overriding authority and universalizability. By analyzing five formal traits of moral principles alongside spheres of evaluation—acts, consequences, character, and motive—they establish the conceptual grammar needed to evaluate applied controversies without collapsing morality into custom or personal preference.',
+        },
+        {
+          citation: 'Kvalnes (2019), Moral Reasoning at Work: "Moral Dilemmas" (pp. 11–19)',
+          simpleTakeaway:
+            'A true moral dilemma is not simply a hard choice between doing the right thing and taking an easy shortcut. For instance, reporting a friend’s fraud is uncomfortable, yet clear—that is a false dilemma. A real dilemma happens when two genuine moral duties clash so you must fail one, such as breaking confidentiality to prevent serious harm, leaving lingering moral regret.',
+          deepInsight:
+            'Kvalnes sharpens applied ethics by separating genuine moral dilemmas—situations of inescapable normative conflict that generate "moral remainder" or "dirty hands"—from false dilemmas rooted in self-interest, cowardice, or prudential cost. This distinction prevents decision-makers from hiding behind claims of tragic complexity when one option is actually morally decisive, while explaining why warranted action can still leave legitimate guilt.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -199,6 +219,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Vegetarianism',
       whatThisUnitCovers:
         'Examines dietary ethics as an everyday crucible of moral dissonance, logical consistency, and spiritual self-restraint via **Jan Deckers (2009)** (*“Vegetarianism, Sentimental or Ethical?”*, *Journal of Agricultural and Environmental Ethics* 22: 573–597), **Lars Ursin (2016)** (*“The Ethics of the Meat Paradox”*, *Environmental Ethics* 38(2): 131–144), and **M. K. Gandhi (1999)** (*“Diet and Morality”*, in Walters & Portmess eds., pp. 139–144), supplemented by **Russ Shafer-Landau (1994)** and **Peter Singer (1980)** on causation and utilitarianism.',
+      simpleIntro:
+        'Most people feel uneasy watching an animal suffer, yet millions eat meat every day without a second thought. Psychologists call this clash the "meat paradox": we care about animals, yet our meals depend on harming them. This unit asks whether avoiding meat is merely a soft emotional preference or a serious moral duty. You will explore arguments about moral consistency, test the excuse that "one burger makes no difference," and encounter Mahatma Gandhi’s view of diet as daily training in non-violence (ahiṃsā) and self-restraint (asvāda).',
+      readingGuides: [
+        {
+          citation: 'Deckers (2009), "Vegetarianism, Sentimental or Ethical?"',
+          simpleTakeaway:
+            'Critics often dismiss vegetarians as overly emotional, like someone who refuses to step on a beetle out of squeamishness. Deckers flips that charge around: if we already agree that causing needless pain to a dog is wrong, ignoring similar pain in a pig or chicken is the inconsistent stance. Ethical vegetarianism rests on reasoned fairness, not fragile sentiment.',
+          deepInsight:
+            'Deckers examines whether dietary abstention is merely an aesthetic or sentimental preference or a rationally required moral commitment. By pressing the principle of moral consistency across sentient species, he exposes arbitrary speciesist boundaries in ordinary moral intuition and assesses how emotional empathy can align with—rather than undermine—universalizable ethical justification.',
+        },
+        {
+          citation: 'Ursin (2016), "The Ethics of the Meat Paradox"',
+          simpleTakeaway:
+            'Many meat-eaters love pets and hate cruelty, yet still buy factory-farmed meat—a mental split called cognitive dissonance. When challenged, people often say, "The animal is already dead, so my purchase changes nothing." Ursin evaluates that "causal impotence" excuse and shows why individual consumer choices still matter morally through market thresholds and shared complicity.',
+          deepInsight:
+            'Ursin engages both empirical psychology on the meat paradox and the philosophical causal-impotence objection raised by theorists like Shafer-Landau. He analyzes whether individual purchasing is causally inert in industrial supply chains, contrasting threshold-expected-utility models with virtue-based and complicity accounts that ground vegetarian obligation even when marginal causal impact is uncertain.',
+        },
+        {
+          citation: 'Gandhi (1999), "Diet and Morality"',
+          simpleTakeaway:
+            'For Gandhi, food is never just fuel; every bite shapes your character. He argued that true vegetarianism is not about stubbornly following family custom or chasing health fads, but practicing non-violence (ahiṃsā, avoiding harm) and controlling the palate (asvāda, eating for nourishment rather than craving). Choosing gentler food trains the mind for wider moral courage.',
+          deepInsight:
+            'Gandhi reframes dietary ethics from outward utilitarian calculation to inward moral self-rule (swarāj) and spiritual discipline. Linking ahiṃsā (non-harm) with asvāda (conquest of taste), he critiques purely hygienic or sentimental vegetarianism and grounds food choices in relational responsibility toward all living beings and the cultivation of non-possessive restraint.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -341,6 +386,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Hunger and Responsibility',
       whatThisUnitCovers:
         'Confronts moral responsibility toward global extreme poverty through **Peter Singer (1972)** (*“Famine, Affluence, and Morality”*, *Philosophy & Public Affairs* 1(3): 229–243), **James Rachels (1979)** (*“Killing and Starving to Death”*, *Philosophy* 54(208): 159–171), and **Diana L. Eck (2013)** (*“The Religious Gift: Hindu, Buddhist, and Jain Perspectives on Dāna”*, *Social Research* 80(2): 359–379), enriched by **Edward Regis Jr. (1981)**, **Leif Wenar (2003)**, and **Nigel Dower (2012)**.',
+      simpleIntro:
+        'Imagine walking past a shallow pond and spotting a small child drowning. You can save the child in seconds, though it will ruin your expensive new shoes. Nobody doubts you must wade in. Yet right now, millions face fatal hunger and preventable disease that a modest donation could relieve. Why do we treat local rescue as a strict duty and distant aid as optional charity? This unit tests our excuses about distance, asks whether letting someone starve differs morally from killing them, and compares Western aid ethics with Hindu, Buddhist, and Jain traditions of dāna (generous giving).',
+      readingGuides: [
+        {
+          citation: 'Singer (1972), "Famine, Affluence, and Morality"',
+          simpleTakeaway:
+            'Singer’s famous shallow-pond story forces an uncomfortable question: if ruining your shoes means nothing next to a child’s life, why should buying luxury items outrank saving a stranger from famine? Distance and other bystanders do not erase your duty. Under Singer’s principle, giving away surplus wealth to prevent acute suffering is not extra saintliness—it is basic obligation.',
+          deepInsight:
+            'Singer formulates both a strong and a moderate version of a consequentialist rescue principle: if we can prevent something very bad without sacrificing anything of comparable (or even morally significant) importance, we ought to do it. He systematically dismantles the traditional philosophical boundary between mandatory duty and supererogatory charity, provoking decades of debate on demandingness and partiality.',
+        },
+        {
+          citation: 'Rachels (1979), "Killing and Starving to Death"',
+          simpleTakeaway:
+            'Most people think actively poisoning someone is far worse than simply failing to send food to a starving stranger. Rachels challenges that comfort. Suppose a wealthy uncle lets his sick nephew die to inherit money, versus pushing him—both share the same cruel goal and outcome. Rachels argues that letting people starve when we can easily save them can be just as blameworthy as killing.',
+          deepInsight:
+            'Rachels interrogates the moral asymmetry between positive and negative duties—killing versus letting die—arguing that when motive, foresight, and cost of rescue are held equal, passive neglect bears comparable culpability. His analysis sets up direct friction with libertarian rights theorists like Edward Regis, who insist negative property rights constrain enforceable duties to aid.',
+        },
+        {
+          citation: 'Eck (2013), "The Religious Gift: Hindu, Buddhist, and Jain Perspectives on Dāna"',
+          simpleTakeaway:
+            'In South Asian traditions, giving (dāna) is not just dropping coins in a charity box; it is a sacred bond that weaves communities together. Eck shows how Hindus, Buddhists, and Jains treat generosity—especially feeding guests, ascetics, or the needy—as an everyday moral discipline that softens selfishness, honors the recipient, and sustains cosmic and social harmony.',
+          deepInsight:
+            'Eck offers a comparative phenomenology of dāna across Hindu, Buddhist, and Jain frameworks, examining how gift-giving operates simultaneously as ethical duty, spiritual purification, and socio-ritual exchange. Contrasting merit-oriented and non-attached giving with Western rights-and-utility models, she illuminates culturally embedded logics of obligation, reciprocity, and non-possessiveness.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -484,6 +554,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Euthanasia',
       whatThisUnitCovers:
         'Analyzes end-of-life ethics, conceptual boundaries, and constitutional-cultural debates through **Philippa Foot (1977)** (*“Euthanasia”*, *Philosophy & Public Affairs* 6(2): 85–112) and **P. Boopathi (2024)** (*“Dying with Dignity: Religious, Legal and Ethical Implications of the Euthanasia Debate in India”*, in *The Circle of Life*, pp. 191–214), juxtaposed with the Suggested Readings confrontation between **Michael Tooley (2014)** and **Daniel Callahan (2014)**.',
+      simpleIntro:
+        'When someone you love is trapped in painful, incurable illness and begs for release, what does compassion demand—and what does justice forbid? Euthanasia forces law, medicine, and personal conscience into a painful collision. This unit clears up common confusions between letting a patient die by stopping machines, giving a lethal dose, and doing what truly serves the patient rather than impatient relatives. You will follow Philippa Foot’s classic patient-centered distinction between justice and charity, and then trace how India’s courts, constitution, and religious traditions wrestle with dying with dignity.',
+      readingGuides: [
+        {
+          citation: 'Foot (1977), "Euthanasia" (Philosophy & Public Affairs, pp. 85–112)',
+          simpleTakeaway:
+            'People often lump every mercy killing together, yet motive makes all the difference. Foot insists euthanasia means ending or allowing death specifically for the patient’s own good, because continuing life has become a harsh burden to them. Saving hospital money or sparing relatives grief is not euthanasia—the patient’s own welfare is the whole test.',
+          deepInsight:
+            'Foot constructs a rigorous, patient-centered definition of euthanasia, arguing that an act counts as euthanasia only when death is genuinely a benefit to the person who dies, judged against basic human goods rather than bystanders’ convenience. She separates conceptual definition from moral permissibility, setting up a subtle virtue-theoretic framework.',
+        },
+        {
+          citation: 'Foot (1977), "Euthanasia" (JSTOR edition, pp. 85–112 cont.: Active vs. Passive & Rights)',
+          simpleTakeaway:
+            'Even if death would relieve suffering, may a doctor actively end a life, or only withdraw burdensome treatment? Foot separates charity (wanting the patient’s pain to end) from justice (respecting a person’s right not to be killed without consent). Charity can favor easing death, yet justice strictly blocks non-voluntary active killing and explains why passive refusal differs legally.',
+          deepInsight:
+            'In the second arc of her argument, Foot maps active versus passive and voluntary versus non-voluntary cases onto the conflict between the virtues of charity and justice. Unlike strict utilitarians such as Michael Tooley, she defends a rights-based asymmetry between withdrawing extraordinary support and directly administering lethal agency, while acknowledging borderline cases.',
+        },
+        {
+          citation: 'Boopathi (2024), "Dying with Dignity: Religious, Legal and Ethical Implications in India"',
+          simpleTakeaway:
+            'In India, end-of-life choices sit at the crossroads of Supreme Court rulings, joint-family care, and diverse spiritual beliefs. Boopathi traces how Indian law moved from criminalizing suicide toward recognizing a constitutional right to die with dignity—allowing passive withdrawal of life support and living wills—while Hindu, Islamic, Christian, and Jain voices debate suffering, karma, and compassion.',
+          deepInsight:
+            'Boopathi contextualizes Indian bioethics across landmark jurisprudence (Aruna Shanbaug, Common Cause) under Article 21’s guarantee of bodily autonomy and dignity. Balancing constitutional secularism with plural religious ethics—from Jain sallekhana (peaceful fasting) to Christian sanctity-of-life norms—the study reveals practical friction around hospital safeguards, advance directives, and family decision-making.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

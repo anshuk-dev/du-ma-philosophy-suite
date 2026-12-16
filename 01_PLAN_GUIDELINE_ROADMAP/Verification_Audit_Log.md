@@ -42,10 +42,11 @@ Audited against `00_SYLLABUS_PDF_TO_MD/raw/DU_MA_Philosophy_CBCS_2018_19_Full.ra
    - Re-audited all 103 files: **`0` remaining LaTeX `$` artifacts**.
 2. **Inline Markdown Pairing Audit:**
    - Audited every text field across all 103 `.ts` suites for unclosed `**bold**` markers and odd inline `` `code` `` backticks; resolved all 32 edge cases (`0` remaining markdown pairing errors).
-3. **Final CLI Validation & Production Build (`exit 0` after final edits):**
-   - `node scripts/export_suites_to_md.mjs`: Exported all `103` `.md` suites cleanly.
-   - `npm run validate` (`node scripts/validate-suites.mjs`): Passed `103 / 103` courses (`exit 0`).
-   - `npm run build` (`tsc -b && vite build`): Passed with zero TypeScript errors and built code-split chunks in `1.37s`.
+- **Validation, Export, & Simple-English Syllabus Upgrade (`exit 0` after final edits):**
+  - Enriched all `103` courses (`simpleOverview`) and all `391` units (`simpleIntro` + `978` reading-by-reading `readingGuides`) for the **Basics → Deep Syllabus Reader** in `OverviewSyllabusView.tsx`.
+  - `node scripts/export_suites_to_md.mjs`: Exported all `103` `.md` suites cleanly with `In Simple English` & `Essential Readings` sections.
+  - `npm run validate` (`node scripts/validate-suites.mjs`): Passed `103 / 103` courses (`exit 0`).
+  - `npm run build` (`tsc -b && vite build`): Passed with zero TypeScript errors and built code-split chunks.
 
 ---
 

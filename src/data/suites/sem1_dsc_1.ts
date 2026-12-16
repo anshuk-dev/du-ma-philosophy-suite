@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Classical Indian Philosophy: Tattva Mīmāṃsā',
   guideWords: 'SVABHĀVA — ŚŪNYATĀ',
   orientation: {
+    simpleOverview:
+      'Look at a wooden chair, a passing cloud, or even your own thoughts, and ask a simple question: what is really real here, and what is only a temporary shape or name? Tattva Mīmāṃsā—disciplined inquiry into the true nature of reality (tattva)—takes that everyday wonder seriously. Across four units, this course traces how classical Indian thinkers wrestled with existence. First, Vedic hymns and Upaniṣadic teachers ask how one undivided reality appears as our many-sided world. Next, Jaina philosophers argue that reality holds many sides at once, so no single label captures everything. Then Buddhist thinker Nāgārjuna challenges the idea that anything exists on its own without depending on causes. Finally, Mīmāṃsā thinkers ask how timeless sacred words and moral duty (dharma) connect to reality.',
     whatIsIt:
       '*Tattva Mīmāṃsā* means the disciplined inquiry (*mīmāṃsā*) into the ultimate nature, status, and structure of reality (*tattva*). Rather than asking casually what things exist in the world, classical Indian thinkers ask a sharper metaphysical question: *Do things possess an independent, intrinsic, self-sustaining essence (svabhāva), or are all apparent things empty (śūnya / niḥsvabhāva) of intrinsic essence precisely because they arise through dependence?* This paper stages the foundational clash between India’s great essentialist traditions—the Vedic hymns, Upaniṣadic non-dualism, Jaina perspectival realism, and Mīmāṃsā realist hermeneutics—and the radical anti-essentialism of Nāgārjuna and Candrakīrti.',
     whyItMatters:
@@ -58,6 +60,87 @@ const suite: CourseStudySuite = {
       unitTitle: 'Vedic and Upaniṣadic Philosophy',
       whatThisUnitCovers:
         'This unit examines the earliest Indian cosmological and metaphysical inquiries into the source and ground of existence. Part A studies the *Nāsadīya-sūkta* (Ṛgveda 10.129) through Raimundo Panikkar and Marta Bręgiel-Pant, tracing how the hymn transcends *sat* and *asat*, posits *Tad Ekam* breathing windlessly by *svadhā*, introduces *tapas* and *kāma*, and culminates in epistemic puzzlement. Part B turns to *Chāndogya Upaniṣad* Chapter 6 (*Sad-vidyā*) with Śaṃkara’s *Bhāṣya* (Som Raj Gupta and S. Radhakrishnan), examining Uddālaka Āruṇi’s refutation of *Asadvāda*, the clay/gold/iron analogies (*vācārambhaṇa*), *trivṛtkaraṇa*, the nine *dṛṣṭāntas*, and the non-dual identity *Tat Tvam Asi*.',
+      simpleIntro:
+        'Have you ever looked up at the night sky and wondered how anything came to exist at all—and whether human words can even describe the beginning? This unit opens with that exact awe. First, the ancient Nāsadīya-sūkta (Hymn of the Origin) admits that before the universe began, there was neither being nor non-being, daring to leave the mystery open rather than pretending to know everything. Then the Chāndogya Upaniṣad offers a bold answer through everyday images like clay and pots: just as pots are only temporary shapes and names given to one clay, all things belong to one underlying reality (Brahman), identical with your deepest self (Ātman).',
+      readingGuides: [
+        {
+          citation: 'Nāsadīya-sūkta (Ṛgveda 10.129)',
+          simpleTakeaway:
+            'Before our world existed, there was neither existence nor non-existence, neither death nor immortality—only ’That One’ (Tad Ekam) breathing by its own power without air. Like standing before a fog so thick you cannot see its edge, the poet closes with radical humility: perhaps the highest overseer in heaven knows how it began, or perhaps even he does not.',
+          deepInsight:
+            'This hymn pioneers second-order epistemic skepticism in Indian philosophy by rejecting the binary logic of sat (being) and asat (non-being). Its concepts of svadhā (autonomous inner impulse) and kāma (desire) as the primal seed of mind anticipate later debates over whether cosmic order emerges from conscious agency or self-organizing ontological potential.',
+        },
+        {
+          citation: 'Panikkar, Raimundo — The Vedic Experience: Mantramañjarī (pp. 54–59)',
+          simpleTakeaway:
+            'Panikkar translates and introduces the Creation Hymn so modern readers hear it not as a naive myth, but as a profound meditation on mystery. Whenever we ask ’Who made everything?’, our minds hit a wall because every answer assumes something already existed. Panikkar shows why Vedic poets treated honest wonder and silence as disciplined philosophical stances.',
+          deepInsight:
+            'Panikkar situates Ṛgveda 10.129 within a ’cosmotheandric’ hermeneutic where cosmic, divine, and human awareness co-emerge. He highlights how the hymn resists both dogmatic creationism and flat materialism by treating aporia (epistemic puzzlement) as an intellectually rigorous stance rather than a failure to be prematurely resolved.',
+        },
+        {
+          citation: 'Marta Bręgiel-Pant (Trans., 2021) — Why Is There I Rather Than It?; Nāsadīya-sūkta (pp. 17–36)',
+          simpleTakeaway:
+            'Instead of asking the familiar question ’Why is there something rather than nothing?’, this study asks why first-person awareness (’I’) exists rather than mere dead objects (’it’). Reading the Nāsadīya-sūkta alongside modern thought, it highlights how desire and conscious awareness sit right at the origin of how a world becomes meaningful to us.',
+          deepInsight:
+            'Bręgiel-Pant brings Vedic cosmogony into dialogue with phenomenology and philosophy of consciousness, examining the transition from undifferentiated Tad Ekam to subject–object polarity. By tracing kāma (desire) as the ’first seed of manas’ (mind), she analyzes how intentionality and selfhood arise out of pre-reflective unity.',
+        },
+        {
+          citation: 'B: Upaniṣadic Philosophy (Chāndogya Syllabus Sub-unit)',
+          simpleTakeaway:
+            'Moving from early Vedic hymns to the Upaniṣads shifts our focus from outer rituals to inner discovery. Instead of only asking how the cosmos started long ago, teachers ask what you are right now. Like realizing ocean waves are still water, this section explores how everyday changing life connects to one unchanging reality.',
+          deepInsight:
+            'Pedagogically, this syllabus transition marks the shift from karma-kāṇḍa (ritual action) to jñāna-kāṇḍa (knowledge of reality) within Vedāntic exegesis. The curriculum isolates Chapter 6 of the Chāndogya Upaniṣad (Sad-vidyā) as the primary scriptural anchor for debates between Advaita non-dualism and qualified or dualistic readings of Brahman.',
+        },
+        {
+          citation: 'Concept of Tat (Chāndogya Upaniṣad 6.2 & 6.8–6.16)',
+          simpleTakeaway:
+            'In the famous teaching ’Tat Tvam Asi’ (’You are That’), ’Tat’ (’That’) names the single living reality behind the whole cosmos. Just as one lump of clay is the true substance of every jar, bowl, and brick made from it, Tat is the hidden root from which everything arises, lives, and returns—not a distant ruler, but reality itself.',
+          deepInsight:
+            'In Sad-vidyā, Tat denotes Sat (pure Being), characterized as ekam eva advitīyam (’one only, without a second’). Refuting asadvāda (origination from sheer non-being), Uddālaka Āruṇi establishes satkāryavāda—effects pre-exist in their material cause—laying the logical foundation for Śaṃkara’s grammatical analysis of sāmānādhikaraṇya (co-referentiality) between Tat and Tvam.',
+        },
+        {
+          citation: 'Methods to Attain Brahman (Chāndogya Chapter 6)',
+          simpleTakeaway:
+            'How do you recognize something that is already right here? Not by traveling far away, but by careful listening, questioning, and clearing away confusion—like being untied when blindfolded in a forest and shown the road home. Through dialogue between father and son, the text shows inquiry, fasting, and reflection stripping away false ideas.',
+          deepInsight:
+            'The Upaniṣad models a progressive pedagogical methodology combining scriptural listening, reflection, and empirical demonstration—such as Śvetaketu’s fifteen-day fast proving the dependence of mental clarity (manas) on food (anna). Rather than treating liberation (mokṣa) as a newly produced product of action, it frames realization as cognitive sublation (bādha) of misidentification.',
+        },
+        {
+          citation: 'Illustrations / Nine Dṛṣṭāntas (Chāndogya 6.8–6.16)',
+          simpleTakeaway:
+            'To make an abstract truth unforgettable, the teacher uses nine vivid everyday pictures (dṛṣṭāntas): bees mixing nectars into one honey, rivers losing their names in the sea, sap nourishing a whole tree, and salt dissolving invisibly into water. You cannot point to the salt with a finger, yet every drop tastes salty—just like the unseen reality inside everything.',
+          deepInsight:
+            'The nine dṛṣṭāntas function as analogical proofs (udāharaṇa) addressing distinct metaphysical objections: indistinguishability in unity (honey, rivers), immanent vitality (tree), invisible pervasiveness (salt-water, banyan seed), and soteriological guidance (the Gandhāra traveler). Crucially, Advaita and Viśiṣṭādvaita exegetes debate whether these analogies teach absolute identity or organic inseparability.',
+        },
+        {
+          citation: 'Essential Readings: Chāndogya Upaniṣad Primary Texts',
+          simpleTakeaway:
+            'Rather than relying only on secondhand summaries, this syllabus marker directs you to read Chapter 6 of the Chāndogya Upaniṣad directly through trusted translations and classical commentary. Seeing the exact conversation between wise Uddālaka and his proud, newly graduated son Śvetaketu lets you watch real philosophical questioning unfold line by line.',
+          deepInsight:
+            'Reading the primary Sanskrit discourse alongside classical bhāṣya (commentary) exposes the exegetical mechanics by which later darśanas (schools) extract systematic ontology from dialogical Upaniṣadic prose—especially how vācārambhaṇa (’a modification resting merely on speech’) is mobilized to argue for non-dual causation (vivartavāda versus pariṇāmavāda).',
+        },
+        {
+          citation: 'Chāndogya Upaniṣad with Śaṃkara-bhāṣya (Som Raj Gupta Trans., 2001)',
+          simpleTakeaway:
+            'Here we read Chapter 6 together with the great philosopher Śaṃkara’s line-by-line explanation. When a goldsmith turns one gold bar into rings and necklaces, only the shapes and words change; the gold never stops being gold. Śaṃkara uses that simple insight to explain why changing things depend completely on one unchanging reality (Brahman).',
+          deepInsight:
+            'Śaṃkara’s bhāṣya on vācārambhaṇa (6.1.4) and trivṛtkaraṇa (tripartition of fire, water, earth) advances vivartavāda: effects are apparent superimpositions (adhyāsa) lacking independent ontological status (mithyā), whereas Sat alone is ultimately real. His analysis of Tat Tvam Asi employs jahad-ajahal-lakṣaṇā (partial-inclusion secondary implication) to strip away incompatible empirical qualifiers.',
+        },
+        {
+          citation: 'Radhakrishnan, S. — The Principal Upaniṣads (pp. 446–467)',
+          simpleTakeaway:
+            'Radhakrishnan offers a smooth English translation and clear notes on Chapter 6 of the Chāndogya Upaniṣad. He helps first-time readers follow Uddālaka’s lessons—from ’in the beginning there was Being alone’ to the famous refrain ’Tat Tvam Asi’—without getting lost in unfamiliar Sanskrit grammar.',
+          deepInsight:
+            'Radhakrishnan’s commentary bridges traditional Advaita readings with comparative idealism, framing Sat as dynamic spiritual reality rather than static abstraction. His notes clarify textual variants and show how the Chāndogya reconciles empirical plurality (nāma-rūpa) with non-dual ground without dismissing the world’s value prematurely.',
+        },
+        {
+          citation: 'Mitra, R. L. & Cowell, E. B. (Trans.) — The Twelve Principal Upaniṣads, Vol. II',
+          simpleTakeaway:
+            'This classic translation lets you compare how another pair of careful scholars renders the Chāndogya dialogues into English. Reading two translations side by side is like viewing a sculpture from two angles: small differences in how words like ’being,’ ’mind,’ or ’modification’ are translated reveal rich hidden layers in the original text.',
+          deepInsight:
+            'Consulting Mitra and Cowell alongside Gupta and Radhakrishnan trains philological sensitivity to Sanskrit technical compounds—especially vācārambhaṇaṃ vikāro nāmadheyam and sāmānādhikaraṇya. Comparing nineteenth-century Indological renderings with twentieth-century philosophical translations illuminates how translation choices subtly tilt the text toward realism, pantheism, or strict Advaita.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -230,6 +313,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Philosophy of Jainism',
       whatThisUnitCovers:
         'This unit explores Jaina non-absolutist realism (*Anekāntavāda*) as systematized in Malliṣeṇa’s *Syādvādamañjarī* (Chapters 21–30; A. B. Dhruva ed. & F. W. Thomas trans., pp. 129–165), the commentary on Hemacandra’s *Anyayogavyavacchedadvātriṃśikā*. It covers Jaina ontology of reality (*utpāda-vyaya-dhrauvya* across *dravya* and *paryāya*), the sevenfold conditional predication (*Syādvāda / Saptabhaṅgī*) with Malliṣeṇa’s defense against contradiction (*virodha*), *Nayavāda* vs. *Pramāṇa* (exposing rival *darśanas* as *ekāntavāda* / *nayābhāsa*), and the Jaina doctrine of the soul (*Jīva*) as *upayoga*, *pariṇāmi-nitya*, and coextensive with its body (*svadehaparimāṇa*).',
+      simpleIntro:
+        'Imagine six blindfolded people touching different parts of an elephant—one feels a leg like a pillar, another a trunk like a snake, and each insists the others are wrong. Jaina philosophy begins with that everyday insight: reality is far richer than any single viewpoint. Instead of claiming a person either never changes or changes completely, Jaina thinkers teach Anekāntavāda (the many-sidedness of reality). In this unit, we see how things both endure and change at once, how careful qualified statements (Syādvāda, ’in a certain respect’) prevent dogmatism, and how the living soul (Jīva) acts as an aware, dynamic center.',
+      readingGuides: [
+        {
+          citation: 'Malliṣeṇa — Syādvādamañjarī (A. B. Dhruva Ed., 1933, Chs. 21–30)',
+          simpleTakeaway:
+            'Malliṣeṇa defends the Jaina idea that one-sided claims always miss part of the truth. Just as water feels cold next to boiling tea yet warm next to ice, real things hold many traits depending on the angle you take. In these chapters, he shows how seven careful ways of speaking capture that richness without contradiction.',
+          deepInsight:
+            'Composed as a commentary on Hemacandra’s Anyayogavyavacchedadvātriṃśikā, Chapters 21–30 articulate anekāntavāda as utpāda-vyaya-dhrauvya (simultaneous origination, cessation, and persistence of substance dravya and modes paryāya). Malliṣeṇa distinguishes valid partial perspectives (naya) from dogmatic absolutism (ekāntavāda / nayābhāsa) and formalizes sevenfold predication (saptabhaṅgī) via conditional syāt.',
+        },
+        {
+          citation: 'F. W. Thomas (Trans., 1960) — The Flowers’ Spray of the Quodammodo Doctrine (pp. 129–165)',
+          simpleTakeaway:
+            'Thomas translates Malliṣeṇa’s ’Doctrine of In a Certain Way’ (quodammodo = syāt) into clear English. He helps you see that Jaina philosophy is not lazy relativism saying ’anything goes.’ Rather, it insists every claim is true under specific conditions—which is simply honest, disciplined thinking.',
+          deepInsight:
+            'Thomas’s annotated translation clarifies kathaṃcit / syāt as a modal-contextual operator rather than skeptical doubt (saṃśaya). These pages illuminate Jaina critiques of both Advaitin pure permanence (kūṭastha-nityatā) and Buddhist momentariness (kṣaṇikatva), defending the jīva as pariṇāmi-nitya (changing-yet-enduring), characterized by upayoga (consciousness) and co-extensive with its body (svadehaparimāṇa).',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -402,6 +503,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Buddhist Philosophy',
       whatThisUnitCovers:
         'This unit presents the anti-essentialist (*niḥsvabhāvavādin*) pinnacle of *Tattva Mīmāṃsā* through Nāgārjuna’s *Mūlamadhyamakakārikā* (*Madhyamakaśāstra*) Chapter 1 (*Pratyaya-parīkṣā*) and Candrakīrti’s monumental commentary *Prasannapadā* (P. L. Vaidya ed., 1960; Mervyn Sprung trans., *Lucid Exposition of the Middle Way*, pp. 32–75). Topics include *pratītyasamutpāda* characterized by the Eight Negations (*aṣṭa-niṣedha*), the *catuṣkoṭi* dismantling intrinsic causation (MMK 1.1), the critique of the four Ābhidharmika *pratyayas* (*hetu, ālambana, samanantara, adhipati*, MMK 1.2–1.14), the Two Truths (*saṃvṛti* and *paramārtha*), and Candrakīrti’s methodological defense of *prasaṅga* against Bhāviveka’s *svatantra* logic.',
+      simpleIntro:
+        'Think of a candle flame burning all night: is the flame at midnight the exact same flame you lit at dusk, or a totally new one? Neither answer feels quite right—each moment of flame depends on the previous moment, the wax, and the air. Buddhist philosopher Nāgārjuna pushes this insight to its daring limit. Nothing in the universe has a solid, standalone core (svabhāva); everything arises only in dependence on other things (Pratītyasamutpāda). In this unit, we watch Nāgārjuna dismantle four common theories of causation to reveal emptiness (śūnyatā)—not blank nothingness, but complete interdependence.',
+      readingGuides: [
+        {
+          citation: 'Nāgārjuna & Candrakīrti — Madhyamakaśāstra with Prasannapadā (Ch. 1, Vaidya Ed., 1960)',
+          simpleTakeaway:
+            'In his famous opening chapter, Nāgārjuna examines how a cause makes an effect—say, how a seed becomes a sprout. Does the sprout come from itself, from something completely different, from both, or from pure luck? Showing that every option breaks down under questioning, he concludes nothing has a standalone essence; things exist only through mutual dependence.',
+          deepInsight:
+            'Mūlamadhyamakakārikā Chapter 1 deploys the catuṣkoṭi (tetralemma: neither self-caused, other-caused, both, nor uncaused) and eight negations (aṣṭa-niṣedha) to refute intrinsic nature (niḥsvabhāvavāda) across the four Abhidharma conditions (hetu, ālambana, samanantara, adhipati). Candrakīrti’s Prasannapadā defends Prāsaṅgika reductio against Bhāviveka’s Svātantrika syllogisms, grounding the two truths (satya-dvaya).',
+        },
+        {
+          citation: 'Mervyn Sprung (Trans.) — Lucid Exposition of the Middle Way (pp. 32–75)',
+          simpleTakeaway:
+            'Sprung translates Candrakīrti’s ’Clear Words’ (Prasannapadā) so you can follow Nāgārjuna’s rapid-fire arguments step by step. You discover why ’emptiness’ does not mean the world vanishes into thin air; it means nothing stands frozen on its own, which is precisely why change, growth, and everyday speech are possible.',
+          deepInsight:
+            'Sprung’s rendering clarifies the meta-philosophical clash between prasaṅga (deconstructive consequence exposing an opponent’s contradiction without asserting a counter-thesis) and svatantra (autonomous inference). It shows how śūnyatā acts as a therapeutic solvent of conceptual reification (prapañca), establishing that pratītyasamutpāda and śūnyatā are co-extensive within conventional truth (saṃvṛti-satya).',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -574,6 +693,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Mīmāṃsā Philosophy',
       whatThisUnitCovers:
         'This unit moves into Pūrva Mīmāṃsā’s realist and linguistic defense of Vedic *tattva* and *dharma*, grounded in Jaimini’s *Mīmāṃsā-sūtra* Chapter 1 (*Tarkapāda*), *Śabara-bhāṣya* (Ganganatha Jha 1933, pp. 1–48), and Kumārila Bhaṭṭa’s *Ślokavārttika*, Sūtras I–IV (Ganganatha Jha 1909, pp. 1–112). Topics include the inquiry into Dharma (*athāto dharmajijñāsā*), *codanā* as the sole *pramāṇa* of Dharma, exclusion of sense-perception (*vidyamānopalambhanatvāt*), *svataḥ-prāmāṇya* (intrinsic validity), *autpattika* (eternal) word–meaning relation, *apūrva*, and the landmark debate between **Kumārila Bhaṭṭa** and **Prabhākara Miśra** on *arthatantra*, *śābdabodha*, *khyāti*, and *codanā*.',
+      simpleIntro:
+        'Suppose a friend tells you, ’I’ll meet you at five,’ and you naturally take their word at face value unless something looks suspicious. Mīmāṃsā philosophers care deeply about language, moral duty (dharma), and how we know what we ought to do. Since ordinary eyesight cannot show unseen moral obligations, Mīmāṃsā turns to timeless Vedic injunctions (Śabda). In this unit, you explore their bold claim that knowledge is innocent until proven guilty (svataḥ-prāmāṇya), why words naturally link to meanings, and how two great Mīmāṃsā rivals—Kumārila and Prabhākara—argue over how sentences convey meaning.',
+      readingGuides: [
+        {
+          citation: 'Jaimini — Mīmāṃsā-sūtra, Ch. 1 (with Kumārila & Prabhākara on Arthatantra)',
+          simpleTakeaway:
+            'Jaimini opens his treatise with a clear mission: let us inquire into dharma—what ought to be done. Because our eyes only show what is happening right now, not what should be done, he argues duty comes through authoritative Vedic commands. Later thinkers Kumārila and Prabhākara famously clash over whether words point to things first or directly to action.',
+          deepInsight:
+            'Mīmāṃsā-sūtra 1.1.1–1.1.5 establishes dharmajijñāsā, excludes perception (pratyakṣa) as a pramāṇa for dharma (since dharma is future-oriented), and posits an innate (autpattika) word–meaning relation alongside apauruṣeyatva (authorlessness of the Veda) and apūrva (unseen ritual efficacy). The Kumārila–Prabhākara dispute over arthatantra, śābdabodha, and khyāti (theories of error) anchors classical Indian semantics.',
+        },
+        {
+          citation: 'Ganganatha Jha (Trans., 1909) — Ślokavārttika, Sūtra I–IV (pp. 1–112)',
+          simpleTakeaway:
+            'Jha translates Kumārila Bhaṭṭa’s brilliant verse commentary on Jaimini’s first four aphorisms. Kumārila argues that when you see a cup or hear a sentence, your mind naturally trusts it immediately—doubt only enters later if you spot a flaw. Otherwise, if you needed a proof to trust every single proof, knowing anything would trigger an endless chain!',
+          deepInsight:
+            'In Ślokavārttika Sūtra II (Codanā-sūtra), Kumārila formulates svataḥ-prāmāṇya (intrinsic validity of cognition in origination and ascertainment) and parataḥ-aprāmāṇya (extrinsic falsification via defect or sublation), avoiding infinite regress (anavasthā) against Nyāya’s parataḥ-prāmāṇya. Sūtras I–IV also systematically defend eternal śabda against Buddhist momentariness and apoha.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

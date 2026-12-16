@@ -8,6 +8,8 @@ const suite: CourseStudySuite = {
   guideWords:
     'Clinical Philosophy • Socratic Practice • Existential Phenomenology • Eastern Wisdom & Internship',
   orientation: {
+    simpleOverview:
+      'When someone feels overwhelmed by grief, burnout, moral guilt, or a sudden crisis of meaning, we usually assume the answer lies in medicine or clinical psychotherapy. Yet what if much human suffering isn’t a broken brain chemical at all, but a tangled philosophy of life—conflicting values, unexamined assumptions, or feeling lost about what truly matters? Philosophical Counselling explores how open, thoughtful dialogue with a trained philosopher helps people untangle their own worldviews and live more clearly. Across four units, you compare Socratic questioning and rational-emotive dialogue with psychotherapy, step into Viktor Frankl’s search for meaning and existential phenomenology, draw healing wisdom from the Bhagavadgita, Jain humility, and Zen mindfulness, and prepare for ethical, supervised practice.',
     whatIsIt:
       'Philosophical Counselling asks a deceptively radical question: what if much of human distress—grief, moral paralysis, dread, alienation, burnout, or crisis of identity—is not a broken brain mechanism or an unconscious clinical pathology, but a crisis of worldview, meaning, and unexamined assumptions? Instead of diagnosing symptoms against psychiatric manuals, the philosophical counsellor sits with the client as a reflective co-inquirer. Drawing upon Socratic dialogue, rational-emotive philosophy, existential phenomenology, and Asian contemplative wisdom traditions (the Bhagavadgītā, Jainism, Zen Buddhism, Taoism, and Vipassanā), this course trains you both conceptually and clinically—culminating in a supervised one-month internship in a psychiatric clinic, hospital, or mental-health centre.',
     whyItMatters:
@@ -59,6 +61,9 @@ const suite: CourseStudySuite = {
       unitTitle: 'Philosophical Counselling and Related Approaches',
       whatThisUnitCovers:
         'Unit 1 establishes the identity, historical emergence, methods, and professional boundaries of philosophical counselling. Through Shlomit C. Schuster (1991) and Ran Lahav (2013), we learn how philosophical practice approaches human distress as a question of worldview, values, and self-transformation rather than clinical symptom-management. Through Leonard Nelson (1949) and Albert Ellis (2002), we examine two rigorous dialogical engines—Socratic regressive abstraction and Rational Emotive Behavior Therapy (REBT). Finally, Lou Marinoff (1998) and Jon Mills (2001) stage the central disciplinary debate: where does philosophical counselling stop, and how does it relate to psychotherapy?',
+      simpleIntro:
+        'Imagine sitting down with a counsellor—not to get a medical diagnosis, but to unpack a knotted life dilemma like, "Should I quit a safe job that feels meaningless?" Philosophical counselling treats distress not as a symptom to medicate away, but as an invitation to examine how you see the world. In this unit, you learn what sets philosophical dialogue apart from clinical therapy: using Socratic questioning to uncover hidden assumptions (regressive abstraction) alongside Albert Ellis’s technique of challenging rigid "must" and "should" beliefs, while debating thinkers like Lou Marinoff and Jon Mills over where philosophy ends and psychotherapy begins.',
+      readingGuides: [],
       concepts: [
         {
           id: 'u1_c1',
@@ -203,6 +208,9 @@ const suite: CourseStudySuite = {
       unitTitle: 'Phenomenological & Existential Perspectives in Counselling',
       whatThisUnitCovers:
         'Unit 2 shifts from analytical dialogue to lived existence and first-person phenomenology. Beginning with C. D. Miller’s exposition of Viktor Frankl’s logotherapy (2004), we examine the “will to meaning” and noögenic suffering. Kevin A. Aho (2019) draws on Heideggerian phenomenology to show how depression and anxiety distort bodily-world attunement (affectivity) rather than merely altering internal brain chemistry. Dan Zahavi (2007) challenges purely linguistic “narrative” models of therapy by defending a minimal, pre-reflective self. Finally, Emmy van Deurzen (2014) synthesizes phenomenology and existentialism into Structural Existential Analysis (SEA) across four lived dimensions.',
+      simpleIntro:
+        'Why do people sometimes feel hollow and directionless even when nothing seems "medically wrong"? Viktor Frankl called this "noogenic distress"—an ache of the spirit when life feels stripped of purpose! Instead of treating emotions as mere private glitches inside the head, existential and phenomenological thinkers look at our whole lived world: how moods color everything we notice, why stories alone can’t capture raw lived experience, and how Emmy van Deurzen’s four-part map (physical, social, personal, and spiritual worlds) helps clients see where their everyday conflicts actually sit.',
+      readingGuides: [],
       concepts: [
         {
           id: 'u2_c1',
@@ -347,6 +355,9 @@ const suite: CourseStudySuite = {
       unitTitle: 'Eastern Philosophical Resources in Counselling',
       whatThisUnitCovers:
         'Unit 3 brings classical Indian and East Asian philosophical traditions into direct conversation with contemporary counselling. Through Swami Gambhirananda’s translation of Śaṅkarācārya’s Bhagavadgītā commentary (1997) alongside Devarakonda’s research (2021, 2024, 2025), we explore the Gītā as a dialogical counselling space cultivating samatā (equanimity) and the sthitaprajña ideal. Jeffery D. Long (2010) introduces Jain philosophy—anekāntavāda, syādvāda, and ethical self-discipline—as remedies for dogmatism and emotional violence. Finally, Fromm, Suzuki & De Martino (1960) stage a landmark encounter between Zen Buddhism and psychoanalysis, complemented by Krishnamurti’s choiceless awareness, Vipassanā mindfulness, and Taoist non-coercion.',
+      simpleIntro:
+        'Long before modern clinics existed, Indian and East Asian philosophies worked directly as medicine for restless minds. Picture Arjuna freezing in panic on a battlefield—and Krishna using calm dialogue in the Bhagavadgita to teach steady action without obsessive fear of results (niskama karma) and balanced composure (samata). Alongside the Gita, you will explore Jainism’s gift for epistemic humility—recognizing that truth has many sides (anekantavada) so we stop fighting rigidly—and Zen and Vipassana awareness, which quiet anxious chatter by returning attention to the living present moment.',
+      readingGuides: [],
       concepts: [
         {
           id: 'u3_c1',
@@ -493,6 +504,9 @@ const suite: CourseStudySuite = {
       unitTitle: 'Applied Philosophical Counselling: Methods & Practice',
       whatThisUnitCovers:
         'Unit 4 moves from philosophical reflection into live clinical immersion and ethical accountability. Built around a mandatory 1-month internship in a psychiatric clinic, hospital, or mental-health centre, it trains students to keep rigorous field notes, engage in clinical supervision, compose a reflective report, and demonstrate philosophical counselling dialogue skills (Socratic, REBT, existential, and mindfulness-based). To anchor safe real-world practice, we integrate the clinical-demarcation debates of Thomas Szasz (1960), Brendan Kelly et al. (2010), and Devarakonda, Baniwal & Garg (2023).',
+      simpleIntro:
+        'Talking about wisdom in a classroom feels very different from sitting across from a real person in distress! This hands-on unit bridges philosophical reflection with ethical real-world practice through supervised clinical observation, field notes, and dialogue practice. You will learn the structured phases and listening micro-skills of a counselling conversation—asking open questions without lecturing—while mastering a vital ethical boundary: knowing when a philosopher can help untangle meaning, and when Thomas Szasz’s debates aside, genuine clinical risk demands immediate referral to licensed medical or mental-health professionals.',
+      readingGuides: [],
       concepts: [
         {
           id: 'u4_c1',

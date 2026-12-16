@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Analytic Philosophy',
   guideWords: 'ANALYSIS — MEANING — USE',
   orientation: {
+    simpleOverview:
+      'Why do smart philosophers sometimes argue in circles for centuries? Early twentieth-century analytic thinkers suspected the culprit was language itself: messy everyday grammar tricks our minds into inventing fake mysteries. Analytic Philosophy traces this famous "linguistic turn"—a revolution that traded grand, vague system-building for sharp logical and linguistic clarity. In Unit 1, Bertrand Russell and G. E. Moore start from common sense and careful perception to rebuild knowledge from the ground up. In Unit 2, Gilbert Ryle exposes how misleading sentences conjure up imaginary objects out of thin air. In Unit 3, Rudolf Carnap attacks speculative metaphysics as confused poetry, only for W. V. O. Quine to shake up logical empiricism from within. Finally, Unit 4 walks through Ludwig Wittgenstein’s dramatic self-revision—from treating language as a logical picture of facts to seeing it as living everyday "language-games."',
     whatIsIt:
       'Analytic Philosophy—as structured in DU M.A. Core DSC 7—traces the twentieth-century **linguistic turn** that transformed philosophy from speculative system-building into rigorous conceptual, logical, and linguistic clarification. Rather than taking grammatical sentences at face value, **Russell, Moore, Ryle, Carnap, Quine, and early-to-later Wittgenstein** ask how language connects to reality, when apparent metaphysical puzzles are merely syntactic illusions, and how meaning lives within public linguistic practices.',
     whyItMatters:
@@ -58,6 +60,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Early Analytic Philosophy',
       whatThisUnitCovers:
         'This unit covers the foundations of early analytic epistemology and ontology in **Bertrand Russell**’s *The Problems of Philosophy* (Chapters I, V, IX) and **G. E. Moore**’s *"A Defence of Common Sense"* (1925; in Baldwin 1993). It examines the split between fleeting **sense-data** and inferred physical objects, **knowledge by acquaintance vs. knowledge by description**, Russell’s Platonic-realist **world of universals**, and Moore’s separation of **certainty regarding common-sense truisms** from disagreements over their **correct philosophical analysis**.',
+      simpleIntro:
+        'Stare at a wooden table across the room: depending on where you stand and how the light hits it, its color looks brown, glossy white, or dark shadow, and its shape looks trapezoidal rather than rectangular. So what do you actually see right now—the solid table itself, or shifting patches of color and feel called "sense-data"? Bertrand Russell kicks off analytic philosophy by turning simple everyday observation into razor-sharp questions about knowledge, description, and abstract ideas like "redness" or "justice." Alongside him, G. E. Moore defends common-sense truths—like "I have two hands"—against skeptics who try to talk us out of what everyone plainly knows.',
+      readingGuides: [
+        {
+          citation: 'Russell (1971), Problems of Philosophy (Chs. I, V, IX) & Moore (1993), "A Defence of Common Sense"',
+          simpleTakeaway:
+            'Russell separates knowing something directly right in front of you (like seeing a splash of yellow) from knowing something indirectly through facts and descriptions (like knowing who won an ancient battle). He also argues general qualities like "triangularity" are real abstract patterns. Moore anchors everything in plain earth: no clever philosophical paradox is more certain than ordinary truths like "here is my hand."',
+          deepInsight:
+            'Russell’s early analytic epistemology contrasts direct acquaintance with sense-data and universals against knowledge by description (laying groundwork for his Theory of Descriptions) and defends Platonic-realist universals against resemblance-regress objections. Paired with Moore’s distinction between knowing ordinary truisms with certainty and knowing their correct philosophical analysis, these texts launch British analytic methodology.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -213,6 +226,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Ordinary Language Analysis',
       whatThisUnitCovers:
         'This unit examines **Ordinary Language Analysis** through **Gilbert Ryle**’s seminal paper *"On Systematically Misleading Expressions"* (1932) and **Herman Cappelen & Matthew McKeever**’s contemporary defense *"In Defense of Ordinary Language Philosophy"* (2022). It explores **the question of grammatical vs. logical form**, Ryle’s exposure of **bogus predicates** and **descriptive-language illusions** that tempt philosophers into inventing phantom entities, and modern debates over whether ordinary linguistic practice provides legitimate evidence for philosophical inquiry.',
+      simpleIntro:
+        'Suppose a newspaper writes, "Nobody walked down the street today." No one silly enough asks, "Wait—who is this mysterious Mr. Nobody?" Yet in philosophy, grammar tricks us constantly in subtler ways! Saying "unicorns do not exist" or "punctuality is a virtue" makes our minds imagine a shadowy waiting room full of non-existent unicorns or floating things called "punctuality." Gilbert Ryle calls these "systematically misleading expressions": sentences whose surface grammar hides their real logical work. Decades later, Herman Cappelen and Matthew McKeever revisit ordinary-language analysis to defend why paying close attention to everyday speech still matters.',
+      readingGuides: [
+        {
+          citation: 'Ryle (1932), "On Systematically Misleading Expressions" & Cappelen & McKeever (2022)',
+          simpleTakeaway:
+            'Ryle acts like a grammatical detective, showing how ordinary sentences lead smart thinkers into wild illusions. Saying "Mr. Pickwick is a fictional character" sounds like talking about a real man living in a weird "fictional" realm—when really we are just talking about Dickens’s book! Cappelen and McKeever defend this careful everyday-language approach against critics who dismissed it as outdated.',
+          deepInsight:
+            'Ryle distinguishes grammatical form from underlying logical form, exposing "quasi-ontological," "quasi-Platonic," and misleading descriptive expressions (including definite "the"-phrases) that fabricate spurious metaphysical entities; philosophy’s core task becomes restating misleading expressions into non-misleading paraphrases. Cappelen and McKeever (2022) rehabilitate ordinary language philosophy by defending its methodological relevance against contemporary experimental and formalist critiques.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -367,6 +391,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Logical Analysis and Metaphysics',
       whatThisUnitCovers:
         'This unit examines the rise and internal self-critique of **Logical Empiricism** through two monumental classics: **Rudolf Carnap**’s *"The Elimination of Metaphysics Through Logical Analysis of Language"* (1932; Eng. 1959 in Ayer) and **W. V. O. Quine**’s *"Two Dogmas of Empiricism"* (1951; in Talisse & Aikin 2011). It covers Carnap’s **empirical & syntactic criteria of meaning**, his diagnosis of metaphysics as disguised **Lebensgefühl** (*attitude toward life*), and Quine’s epoch-making demolition of **the analytic–synthetic distinction** and **reductionism** in favor of **holism**.',
+      simpleIntro:
+        'Can a sentence sound deep and poetic yet actually say nothing verifiable at all? Logical positivist Rudolf Carnap thought so! Taking a fierce swipe at grand metaphysics—especially Martin Heidegger’s famous line "The Nothing itself nothings"—Carnap argued that genuine claims either follow logic or can be checked by sensory observation; grand metaphysical claims merely express life-feelings (Lebensgefühl) disguised as science. Yet just when logical empiricism seemed invincible, W. V. O. Quine dropped a bombshell in "Two Dogmas of Empiricism," arguing that even neat lines between "purely logical truth" and "empirical fact" fall apart under close scrutiny.',
+      readingGuides: [
+        {
+          citation: 'Carnap (1959), "Elimination of Metaphysics" & Quine (2011), "Two Dogmas of Empiricism"',
+          simpleTakeaway:
+            'Carnap tries to clean house by demanding that meaningful statements either pass logic or link to testable experience—treating dramatic talk about "Nothingness" as confused poetry wearing a lab coat. Then Quine turns that exact sharp test back on Carnap’s own system! Our beliefs face the world like one connected web, not neat separate boxes of "pure definition" and "raw fact."',
+          deepInsight:
+            'Carnap deploys logical syntax and verificationist criteria of vocabulary and sentence-formation to diagnose metaphysical pseudo-statements—notably Heidegger’s reification of "nothing"—as unscientific expressions of attitude (Lebensgefühl). Quine dismantles empiricism’s two foundational dogmas—the analytic-synthetic distinction (via circularity of synonymy/definition) and reductionism—replacing atomistic verification with confirmational holism.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -521,6 +556,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Language and Reality',
       whatThisUnitCovers:
         'This unit examines the two monumental phases of **Ludwig Wittgenstein**’s philosophy of language: **(1) Early Wittgenstein** in *Tractatus Logico-Philosophicus* (Propositions 1–4, illuminated by **J. L. Zalabardo**’s 2024 *Critical Guide*, Intro & Ch. 2–3)—covering logical atomism, the picture theory of propositions, **logical form**, and **saying vs. showing**; and **(2) Later Wittgenstein** in *Philosophical Investigations* (**§§1–43** meaning as use & language-games, **§§185–202** the rule-following paradox, and **§§243–315** the Private Language Argument and "Beetle in the Box").',
+      simpleIntro:
+        'Very few philosophers rewrite an entire field once; Ludwig Wittgenstein managed to do it twice—and his second masterpiece ripped up his first! In the early Tractatus, Wittgenstein pictured language as a crystal-clear logical mirror reflecting atomic facts in the world, leaving ethics and deeper meaning outside what can literally be spoken ("shown," not "said"). Years later, in Philosophical Investigations, he saw how cramped that mirror model was. Language is not just pointing at labels; it is a toolbox full of living "language-games"—joking, praying, giving orders—where meaning grows out of shared public rules, never a strictly private diary inside one lone head.',
+      readingGuides: [
+        {
+          citation: 'Wittgenstein, Tractatus (1–4) & Philosophical Investigations (§§1–43, 185–202, 243–315); Zalabardo (2024)',
+          simpleTakeaway:
+            'Early Wittgenstein treated sentences like miniature blueprints matching facts piece for piece, declaring we must stay silent where clear facts end. Later Wittgenstein realized words work more like tools in a toolbox—a hammer and a tape measure do totally different jobs! Meaning comes from shared everyday practice, and nobody can invent a secret "private language" nobody else could ever check.',
+          deepInsight:
+            'This culminating unit charts Wittgenstein’s radical transition from Tractarian logical atomism, the picture theory of propositions, and the saying/showing boundary (as illuminated in Zalabardo’s 2024 Critical Guide) to the Philosophical Investigations’ critique of Augustinian naming, meaning as use within language-games (§§1–43), the rule-following paradox anchored in communal custom (§§185–202), and the Private Language Argument (§§243–315) dissolving Cartesian inner privacy via the "beetle in the box."',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Human Dignity and Self-Respect',
   guideWords: 'DIGNITY — HUMILIATION — RECOGNITION',
   orientation: {
+    simpleOverview:
+      'What does it mean to hold your head high and know you matter just as much as anyone else—and what happens inside a person or society when someone tries to strip that away? Human dignity and self-respect sound familiar, yet defining them carefully reveals deep moral and political fractures. Why can two people suffer the same insult, yet structural humiliation wounds much deeper? This course brings Western moral philosophy into direct, urgent conversation with feminist thought and anti-caste philosophy. Across four units, we unpack different kinds of dignity, examine shame, servility, and caste humiliation, explore how race, gender, and class shape self-respect, and study Ambedkar and Periyar’s radical struggles for self-respect.',
     whatIsIt:
       '**Human Dignity and Self-Respect (`DU DSE 39`, 4 Credits, New in NEP 2025–26)** is an advanced normative, social-political, and anti-caste philosophy paper examining **what makes human beings worthy of respect**, how **structural oppression violates personhood through humiliation and enforced servility**, and how subordinated communities **reclaim agency and equality**. Bridging analytic moral psychology (`Suzy Killmister 2020; Robin S. Dillon 1995/1997; Thomas E. Hill Jr. 1991; Gabriele Taylor 1995`), race and feminist social philosophy (`Michele M. Moody-Adams 1995; Charles Taylor 1994; Axel Honneth 1996; Nancy Fraser 2003`), and radical Indian anti-caste thought (`Gopal Guru; B. R. Ambedkar BAWS Vol. 5; G. Aloysius 2019 on Periyar`), the course moves decisively beyond abstract legal platitudes to map dignity as a **contested moral, emotional, institutional, and emancipatory category**.',
     whyItMatters:
@@ -58,6 +60,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Philosophy of Human Dignity and Self-Respect',
       whatThisUnitCovers:
         'Maps the foundational architecture of **dignity and self-respect**: **Suzy Killmister’s (`2020, pp. 16–38`)** tripartite theory (**personal, social, and status dignity**) and **Robin S. Dillon’s (`1997, pp. 226–249`)** moral, emotional, and political typology (**recognition, appraisal, and basal self-respect**, distinguished sharply from **self-esteem**).',
+      simpleIntro:
+        'Think of the difference between feeling proud because you won a race, and knowing—even on your worst day—that nobody has the right to treat you like dirt. Philosophers call the first ’self-esteem’ and the second ’self-respect.’ And what about ’human dignity’: is it an inner badge we never lose, or a social standing others can damage? This unit sets up clear tools for thinking about dignity and self-respect. We trace three distinct meanings of dignity—personal, social, and equal human status—and learn why genuine self-respect is both a private feeling and a moral demand on society.',
+      readingGuides: [
+        {
+          citation: 'Killmister (2020); Dillon (1997)',
+          simpleTakeaway:
+            'Killmister splits dignity into three everyday parts: keeping your own standards (personal), receiving fair treatment in public (social), and belonging equally to the human family (status). Dillon separates shaky ’self-esteem’ (liking your grades or looks) from deep ’basal self-respect’—the gut feeling that your existence itself deserves respect, not contempt.',
+          deepInsight:
+            'Killmister’s tripartite taxonomy distinguishes personal, social, and status dignity—illuminating how atrocities violate social/status standing without necessarily erasing moral status. Dillon moves beyond Darwall’s recognition/appraisal dichotomy, theorizing ’basal self-respect’ as a socio-emotionally embedded, pre-reflective moral orientation shaped by oppressive social scripts.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -195,6 +208,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Humiliation, Shame, Atrocity',
       whatThisUnitCovers:
         'Examines the **phenomenology and politics of degraded personhood**: **Gopal Guru’s** theorization of **humiliation** as ontological hurt, **Gabriele Taylor’s (`1995, pp. 157–180`)** moral psychology of **shame, atrocity, and integrity**, and **Thomas E. Hill Jr.’s (`1991, pp. 76–92`)** Kantian critique of **servility** as an ethical failure of self-respect.',
+      simpleIntro:
+        'Why does a passing rude comment sting for five minutes, whereas systemic caste humiliation or racial degradation leaves a lifelong scar? Because humiliation is not merely hurting someone’s feelings—it is an organized message saying ’you stand below the human line.’ This unit explores the dark side of dignity: humiliation, shame, servility, and atrocity. We examine Gopal Guru’s analysis of how humiliation works through power hierarchies, Gabriele Taylor’s study of shame and integrity, and Thomas Hill’s puzzling question about why overly doormat-like servility wrongs even yourself.',
+      readingGuides: [
+        {
+          citation: 'Guru (2009); Taylor (1995); Hill (1991)',
+          simpleTakeaway:
+            'Guru explains that real humiliation requires an unequal ladder of power—it seeks to crush someone’s sense of equal humanity, especially in caste and colonial hierarchies. Taylor explores how shame hits our core identity and integrity. Hill warns against extreme ’servility’: letting others trample your basic rights fails a moral duty you owe yourself.',
+          deepInsight:
+            'Guru theorizes humiliation as an ’ontological hurt’ produced within structurally asymmetric social hierarchies rather than symmetric personal insult. Taylor analyzes shame as global self-assessment tied to personal integrity thresholds, while Hill diagnoses voluntary servility—exemplified by Deferential Wife cases—as a Kantian failure to recognize one’s own equal moral standing.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -332,6 +356,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Human Dignity and Self Respect: Race, Gender, Class and Caste',
       whatThisUnitCovers:
         'Situates self-respect inside **race, class, and gender hierarchies**: **Michele M. Moody-Adams (`1995, pp. 271–289`)** on **how structural racism and class distort Rawlsian social bases of self-respect** while communities forge **autonomous counter-cultures**, and **Robin S. Dillon (`1995, pp. 290–310`)** constructing a **feminist relational conception of self-respect**, tested against **C. Taylor (`1994`), Honneth (`1996`), and Fraser (`2003`)**.',
+      simpleIntro:
+        'Growing up in a world stacked by race, gender, caste, or poverty makes a simple slogan like ’just believe in yourself!’ ring hollow. If billboards, schools, and neighbors quietly signal that people like you belong at the back of the line, self-respect cannot be built inside a lonely bubble. This unit examines how social structures shape—or damage—our sense of worth. We explore how marginalized communities preserve self-respect under oppression through shared solidarity, and how feminist philosophy reimagines self-respect as something grown through mutual, caring relationships rather than cold lone-wolf independence.',
+      readingGuides: [
+        {
+          citation: 'Moody-Adams (1995); Dillon (1995)',
+          simpleTakeaway:
+            'Moody-Adams shows that race and class deeply affect whether society supports or undermines self-respect—yet oppressed communities build strong inner resilience through shared culture and mutual recognition. Dillon challenges the lonely, rugged ideal of self-respect, proposing a feminist view rooted in caring, honest connections and accepting our shared human vulnerability.',
+          deepInsight:
+            'Moody-Adams critiques purely individualistic accounts of self-respect by examining how racialized and classed institutions distort social bases of self-respect while marginalized subcultures sustain counter-hegemonic agency. Dillon’s feminist relational conception replaces hyper-autonomous Kantian detachment with interdependent mutual recognition, prefiguring broader recognition-versus-redistribution debates.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -469,6 +504,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Critical Caste Approach of Human Dignity',
       whatThisUnitCovers:
         'Culminates in **anti-caste philosophical critiques of degraded personhood and radical dignity**: **B. R. Ambedkar’s (*BAWS Vol. 5*)** incisive anatomy of **spatial apartheid (*“The Indian Ghetto—The Centre of Untouchability”*, pp. 19–26)** and **institutionalized impunity (*“Why Lawlessness is Lawful”*, pp. 62–74)**, paired with **G. Aloysius’s (`2019, pp. 13–42`)** philosophical reconstruction of **Periyar’s *suyamariyātai* (Self-Respect) modernity**.',
+      simpleIntro:
+        'In India, dignity cannot be discussed honestly without confronting caste—a system built specifically to rank human beings as high, low, or ’untouchable’ by birth. How does everyday social exclusion work like an unwritten law that shields injustice? This final unit centers two towering anti-caste thinkers: B. R. Ambedkar and Periyar E. V. Ramasamy. Reading Ambedkar’s vivid essays on segregated village ghettos and ’social boycotts,’ alongside G. Aloysius on Periyar’s Self-Respect (Suyamariyātai) movement, we see how dignity is not a polite gift handed down—it is claimed by dismantling graded inequality.',
+      readingGuides: [
+        {
+          citation: 'Ambedkar (BAWS Vol. 5); Aloysius (2019)',
+          simpleTakeaway:
+            'Ambedkar shows how the Indian village ghetto locks Dalits outside shared life, and how powerful groups enforce ’lawless law’ through economic and social boycotts whenever lower castes demand equal rights. Aloysius highlights Periyar’s Suyamariyātai (Self-Respect) movement, which urged people to reject birth-based hierarchy altogether and rebuild modern dignity through rational equality.',
+          deepInsight:
+            'Ambedkar’s ’The Indian Ghetto’ and ’Why Lawlessness is Lawful’ anatomize spatial segregation and customary impunity—where social boycott weaponizes economic dependence to nullify statutory rights. Aloysius situates Periyar’s Suyamariyātai as a radical anti-caste modernity that prioritizes egalitarian self-respect and rational critique over Brahmanical social order.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

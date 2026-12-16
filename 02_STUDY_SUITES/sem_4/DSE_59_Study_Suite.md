@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+Textbook biology often sounds deceptively tidy: random mutations happen, natural selection picks the fittest traits, DNA acts like computer code, and life marches upward toward clever humans. This course takes you inside the lively arguments where biologists and philosophers challenge that neat picture! In Unit 1, Stephen Jay Gould, Richard Lewontin, Ron Amundson, and Elliott Sober ask when adaptation stories go too far, and what role developmental limits and sheer chance (drift) play. Unit 2 replaces myths of evolutionary "progress" with Gould’s statistical trends and Gilbert Gottlieb’s dynamic development. Unit 3 asks whether calling DNA "information" is just a handy metaphor—and whether living things are really ecosystems of microbes rather than lone individuals. Finally, Unit 4 applies evolutionary thinking to human fairness, punishment, and genuine altruism.
+
 **Current Issues in Philosophy of Biology (`DU DSE 59 / CBCS PHIL 417`, 4 Credits)** investigates the sharpest conceptual, methodological, and explanatory controversies confronting contemporary evolutionary and developmental biology. Moving beyond textbook neo-Darwinian slogans, the course interrogates four interlocking questions: *(1)* Can every biological trait be explained as an optimal **direct adaptation**, or must **developmental constraints** and **genetic drift** share explanatory space (`Gould & Lewontin 1979`, `Amundson 1998`, `Sober 2005`)? *(2)* Does macroevolution exhibit genuine **progress**, or merely operational **directionality** driven by boundary asymmetries alongside **probabilistic epigenesis** in development (`Gould 1998`, `Gottlieb 2007`)? *(3)* Is **"biological information"** a literal causal property inside DNA or a useful **fiction** (`Levy 2011`), and do **developmental systems** (`Griffiths 2002`) and **symbiotic holobionts** (`Gilbert, Sapp & Tauber 2012`) dissolve classical genetic determinism and organismal individuality? *(4)* Finally, how do **neural norm-enforcement circuits** (`Buckholtz & Marois 2012`) and the distinction between **evolutionary and psychological altruism** (`Wilson 1998`) illuminate human cooperation and moral agency without collapsing ethics into crude genetic reductionism?
 
 ### Why It Matters
@@ -32,7 +36,22 @@ Modern biology often gets caricatured in popular culture as a monolithic story o
 
 ### Unit 1: Challenges Facing Evolutionary Theory
 
+#### Start Here — In Simple English (Basics)
+Look at a T. rex’s tiny front arms, or ask why your chin sticks out—is every single bump on a body necessarily an ingenious survival tool sculpted by natural selection? Unit 1 challenges hyper-adaptationism, the habit of inventing neat "just-so" survival stories for every trait. Gould and Lewontin’s famous 1979 paper compares quirky biological byproducts to decorative arches in a cathedral. Ron Amundson shows how developmental biology spots physical building constraints that selection cannot ignore, while Elliott Sober asks a crucial statistical question: when does random genetic drift seriously rival natural selection?
+
 Examines three central challenges to naive selectionism in evolutionary theory: whether organic traits are invariably direct adaptations (`Gould & Lewontin 1979`), how developmental constraints differ fundamentally from adaptationist constraints (`Amundson 1998`), and whether pure genetic drift can seriously rival natural selection as an explanation for complex adaptive traits (`Sober 2005`).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Gould, S. J., & Lewontin, R. C. (1979) — The Spandrels of San Marco**
+  - *In Simple English:* In Venice’s San Marco cathedral, four arches meet a dome, leaving triangular spaces called "spandrels" painted with gorgeous art. Nobody built the cathedral just to show off those triangles—they are geometric leftovers! Gould and Lewontin argue biologists fall into a "Panglossian" trap when they assume every body part or behavior evolved directly for survival, ignoring architectural leftovers, chance, and whole-body limits.
+  - *Deeper Philosophical Point:* Gould and Lewontin launch a landmark methodological critique of the "adaptationist programme," accusing neo-Darwinists of atomizing organisms into discrete traits and fabricating unfalsifiable adaptive "just-so stories." Urging pluralistic evolutionary explanation, they elevate developmental constraints, architectural byproducts (spandrels), allometry, and genetic drift alongside natural selection.
+- **Amundson, R. (1998) — Two Concepts of Constraint (Constraint_A vs. Constraint_D)**
+  - *In Simple English:* When adaptationists and developmental biologists talk about "constraints" in evolution, they often talk right past each other! Amundson explains why: an adaptationist asks why evolution failed to build a theoretically optimal wing (Constraint_A), whereas an embryologist asks what shapes an embryo is even physically capable of building from the inside out (Constraint_D)—like why vertebrates never grow six legs like insects.
+  - *Deeper Philosophical Point:* Amundson diagnoses the conceptual impasse between Neo-Darwinian adaptationism and evolutionary developmental biology (evo-devo) by distinguishing Constraint_A (restrictions on optimal adaptation relative to selective environments) from Constraint_D (internal generative restrictions on accessible ontogenetic forms). Recognizing this distinction clarifies why developmentalists view constraints as positive causal explainers of morphology rather than mere friction on selection.
+- **Sober, E. (2005) — Is Drift a Serious Alternative to Natural Selection?**
+  - *In Simple English:* Natural selection works like a loaded coin—heads (better survival) wins more often. Genetic drift is pure luck—like flipping a fair coin ten times and getting seven heads just by chance. Sober tackles a sharp puzzle: could pure luck ever build something complex like an eye? He shows why drift alone cannot assemble intricate adaptations, yet testing selection against drift remains subtle science.
+  - *Deeper Philosophical Point:* Sober rigorously evaluates the explanatory competition between natural selection and random genetic drift for complex adaptive traits. Formalizing likelihood comparisons and probability models, he shows that while drift serves as a legitimate null hypothesis for single-locus molecular traits, the probability of drift independently coordinating multiple interlocking parts into complex adaptation is vanishingly small—preserving selection’s explanatory indispensability for design.
 
 #### Gould & Lewontin (1979): The Spandrels of San Marco & Critique of the Panglossian Paradigm `[Basic]`
 *Primary Source:* Gould, S. J., & Lewontin, R. C. (1979). The spandrels of San Marco and the Panglossian paradigm: A critique of the adaptationist programme. Proceedings of the Royal Society of London B, 205(1161), 581–598.
@@ -105,7 +124,19 @@ Examines three central challenges to naive selectionism in evolutionary theory: 
 
 ### Unit 2: Making Sense of Progress and Direction of Evolution
 
+#### Start Here — In Simple English (Basics)
+We all know the famous cartoon march of evolution: a hunched fish crawls onto land, turns into an ape, and triumphantly stands tall as a smart human! Unit 2 challenges that comforting ladder of "progress." Stephen Jay Gould shows that life’s history isn’t an unstoppable escalator heading toward smarter brains; most life has always stayed tiny bacteria, and apparent "progress" often looks like a drunkard stumbling away from a brick wall! Then, Gilbert Gottlieb shifts focus to individual development, showing how behavior, experience, and environment steer genes just as much as genes steer bodies.
+
 Interrogates whether evolutionary history exhibits genuine value-laden "progress" or merely statistical, boundary-driven directionality (`Gould 1998`), and introduces **probabilistic epigenesis** (`Gottlieb 2007`) as a bidirectional metatheoretical framework for understanding individual development beyond genetic preformationism.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Gould, S. J. (1998) — Replacing “Progress” with Operational Directionality**
+  - *In Simple English:* Picture a drunkard staggering out of a pub: on one side stands a solid wall (he can’t walk through it), while the open street stretches on the other. Even if he stumbles randomly, he’ll eventually drift away from the wall! Gould’s "Left Wall" shows the same thing in evolution: life started as tiny simple cells (the wall), so random branching naturally spills toward more complex forms without any cosmic goal of "progress."
+  - *Deeper Philosophical Point:* Gould replaces teleological and anthropocentric notions of evolutionary "progress" with an operational, statistical account of directional variance across macroevolutionary history. Using the "Left Wall" of minimal bacterial complexity and asymmetrical diffusion models, he demonstrates that expanding right-tail complexity neither implies an inherent upward drive nor alters the persistent modal dominance of prokaryotic life.
+- **Gottlieb, G. (2007) — Probabilistic Epigenesis (Developmental Science, 10[1], 1–11)**
+  - *In Simple English:* Textbook diagrams often show a one-way arrow: DNA → RNA → Protein → Behavior. Gilbert Gottlieb flips that diagram into a two-way street! Yes, genes help build brains and bodies, yet what an animal sees, hears, eats, and feels actually switches genes on and off in return. Development is "probabilistic epigenesis"—a lively back-and-forth across every level, not a rigid pre-recorded tape.
+  - *Deeper Philosophical Point:* Gottlieb formalizes "probabilistic epigenesis" as a metatheoretical alternative to genetic determinism and "predetermined epigenesis." Demonstrating bidirectional causal traffic across four levels—genetic activity, neural activity, behavior, and environment (physical, social, cultural)—he shows how developmental plasticity and behavioral neophenogenesis can initiate evolutionary change prior to underlying genetic divergence.
 
 #### Stephen Jay Gould (1998): Replacing "Progress" with Operational Directionality & The Left Wall `[Basic]`
 *Primary Source:* Gould, S. J. (1998). On replacing the idea of progress with an operational notion of directionality. In D. L. Hull & M. Ruse (Eds.), The philosophy of biology (pp. 650–668). Oxford University Press.
@@ -181,7 +212,22 @@ Interrogates whether evolutionary history exhibits genuine value-laden "progress
 
 ### Unit 3: The Meaning of Information in Evolutionary Theory
 
+#### Start Here — In Simple English (Basics)
+Biologists constantly talk as if DNA were a "blueprint," a "computer program," or a "book of recipes" carrying coded messages. Wait—is that literally true, or is "genetic information" just a helpful story scientists tell? Unit 3 dives into one of the hottest debates in philosophy of biology. Arnon Levy argues that "information" in DNA is actually a useful scientific fiction! Paul Griffiths goes further, defending Developmental Systems Theory: genes are only one player among many causal inputs. Finally, Scott Gilbert, Jan Sapp, and Alfred Tauber drop a bombshell: your body hosts trillions of helpful microbes, meaning "we have never been individuals"!
+
 Examines why biologists talk of DNA "codes" and "information" and whether such language describes literal reality or a useful heuristic fiction (`Levy 2011`), analyzes the **Parity Thesis** and **Developmental Systems Theory (`DST`)** against genetic determinism (`Griffiths 2002`), and explores the **symbiotic holobiont** paradigm dismantling classical organismal individuality (`Gilbert, Sapp & Tauber 2012`).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Levy, A. (2011) — Information in Biology: A Fictionalist Account (Noûs, 45[3], 640–657)**
+  - *In Simple English:* Genes don’t literally read letters or send emails inside your cells! Yet biologists talk about "codes," "messages," and "transcription" constantly. Arnon Levy proposes "fictionalism": genetic information isn’t an extra physical thing hiding inside DNA alongside chemistry; rather, treating molecules as if they carry messages is a smart, helpful storytelling shortcut that helps scientists summarize complex biochemical traffic.
+  - *Deeper Philosophical Point:* Navigating between teleosemantic realism (like Maynard Smith) and strict eliminativism about biological information, Levy defends a pragmatic "fictionalist" account. He argues that informational talk functions as an epistemic prop—a deliberate, non-literal make-believe model that abstracts away messy causal details to track salient developmental regularities, without committing biology to an irreducible semantic ontology.
+- **Griffiths, P. E. (2002) — Molecular and Developmental Biology (pp. 252–271)**
+  - *In Simple English:* If a cake fails, do you blame only the printed recipe and ignore the oven temperature, flour, and baker? Griffiths argues molecular biology makes that mistake when it gives DNA all the starring credit for building an organism. Through Developmental Systems Theory (DST), he defends "causal parity": DNA, cellular machinery, and outside environments are equally essential co-builders of life.
+  - *Deeper Philosophical Point:* Griffiths critiques the privileging of DNA as the sole bearer of developmental "information" or instructional programming, contrasting molecular reductionism with Developmental Systems Theory (DST). Defending the "parity thesis," he demonstrates that non-genetic developmental resources (epigenetic marks, cytoplasmic gradients, ecological niches) satisfy the exact same informational and causal-control criteria often reserved exclusively for genes.
+- **Gilbert, S. F., Sapp, J., & Tauber, A. I. (2012) — We Have Never Been Individuals**
+  - *In Simple English:* You probably think of yourself as one single human organism. Yet half the cells in your body aren’t human—they are trillions of bacteria helping digest your food, train your immune system, and even build organs! Gilbert, Sapp, and Tauber show that by anatomical, genetic, immune, and evolutionary tests alike, living beings are multi-species partnerships ("holobionts"), not isolated solo individuals.
+  - *Deeper Philosophical Point:* Gilbert, Sapp, and Tauber dismantle classical biological individuality across six criteria—anatomical, developmental, physiological, genetic, immune, and evolutionary—by synthesizing symbiosis and microbiome research. Conceiving organisms as "holobionts" (host plus persistent microbial consortia), they argue that immunity acts as ecological mediation rather than pure self/non-self warfare, challenging neo-Darwinian single-genome units of selection.
 
 #### Arnon Levy (2011): Information in Biology — A Fictionalist Account `[Intermediate]`
 *Primary Source:* Levy, A. (2011). Information in biology: A fictionalist account. Noûs, 45(3), 640–657.
@@ -258,7 +304,22 @@ Examines why biologists talk of DNA "codes" and "information" and whether such l
 
 ### Unit 4: Using Biology to Make Sense of Human Behaviour
 
+#### Start Here — In Simple English (Basics)
+Why do complete strangers sometimes punish a line-cutter at a coffee shop—even when nobody hurt them personally? And if someone rescues a drowning child only to look heroic on social media, is that real "altruism"? Unit 4 turns biology toward human ethics and social behavior. Neuroscientists Joshua Buckholtz and René Marois examine the brain circuits behind enforcing social rules and fairness. Then evolutionary biologist David Sloan Wilson clears up a classic confusion: why "evolutionary selfishness" (passing on genes) doesn’t automatically mean humans are "psychologically selfish" inside their own hearts!
+
 Explores how biological, cognitive, and evolutionary frameworks illuminate human sociality and moral behavior without sliding into crude reductionism: charting the neural architecture behind **social norms and third-party punishment** (`Buckholtz & Marois 2012`), and resolving longstanding confusions between **evolutionary and psychological definitions of altruism and selfishness** (`Wilson 1998`).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Buckholtz, J. W., & Marois, R. (2012) — Roots of Modern Justice [Part 1: Norm Enforcement]**
+  - *In Simple English:* Human societies work largely because ordinary bystanders step up to enforce fairness—not just victims seeking personal revenge. Buckholtz and Marois examine "third-party punishment": why we feel moral outrage when someone cheats a stranger, and how brain networks weigh both the harm done and the cheater’s intentions to decide what punishment feels fair.
+  - *Deeper Philosophical Point:* Buckholtz and Marois synthesize evolutionary game theory and cognitive neuroscience to model the proximate neural architecture of third-party norm enforcement. Rather than positing a single dedicated "justice module," they demonstrate how modern legal judgment recruits domain-general systems—combining amygdala/insula salience signals of harm with temporoparietal junction (TPJ) theory-of-mind assessments of culpability.
+- **Buckholtz, J. W., & Marois, R. (2012) — Roots of Modern Justice [Part 2: Brain Integration]**
+  - *In Simple English:* Looking further into the brain, Buckholtz and Marois show that fair judgment isn’t pure cold math, nor pure blind rage. Our prefrontal cortex acts like a courtroom judge—combining gut emotional reactions to unfairness with careful calculation of intent and social rules, helping explain how biology supports modern justice systems.
+  - *Deeper Philosophical Point:* Focusing on dorsolateral prefrontal cortex (DLPFC) integration, Buckholtz and Marois show how evaluative signals of harm and mental-state attribution are converted into calibrated punishment decisions. Crucially, they argue that institutional justice co-opted ancient evolutionary mechanisms for norm compliance and reputation management, uniting ultimate adaptive function with flexible proximate cognitive control.
+- **Wilson, D. S. (1998) — Evolutionary vs. Psychological Altruism (pp. 479–488)**
+  - *In Simple English:* People often hear about "selfish genes" and sigh, "So deep down nobody ever truly cares about anyone else!" David Sloan Wilson shows that’s a huge mix-up. "Evolutionary altruism" measures offspring and fitness; "psychological altruism" is about your genuine feelings and motives. Evolution can actually wire humans to feel real, unselfish empathy—because caring deeply helps cooperative groups survive together!
+  - *Deeper Philosophical Point:* Wilson disentangles two chronically conflated concepts: evolutionary altruism (lowering individual fitness relative to group members while raising group fitness) and psychological altruism (acting with the ultimate desire for another’s welfare). Rejecting both naive cynicism and genetic reductionism, he demonstrates via multilevel selection that genuine psychological altruism can evolve as an efficient proximate mechanism promoting fitness-enhancing social cooperation.
 
 #### Buckholtz & Marois (2012): Cognitive and Neural Foundations of Social Norms and Third-Party Punishment `[Intermediate]`
 *Primary Source:* Buckholtz, J. W., & Marois, R. (2012). The roots of modern justice: Cognitive and neural foundations for social norms and their enforcement. Nature Neuroscience, 15(5), 655–661.

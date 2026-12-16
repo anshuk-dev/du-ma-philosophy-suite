@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Contemporary Indian Philosophy of Religion',
   guideWords: 'DHARMA — CRITIQUE — RATIONALISM — MORALITY',
   orientation: {
+    simpleOverview:
+      'What do we actually mean by "religion" in India? Is it an ancient, all-embracing spiritual path called dharma, a rigid social hierarchy disguised as sacred duty, or an illusion that reason should outgrow? Modern Indian philosophers clash fiercely over this question. First, we hear thinkers like S. Radhakrishnan and A. Ramamurty defend Hinduism as an open, experiential dharma rather than a closed set of dogmas. Then Jyotirao Phule and B. R. Ambedkar turn that sunny view upside down, exposing how religious rules justified caste oppression and proposing a religion of truth, justice, and equality. Next, rationalists and materialists—Debiprasad Chattopadhyaya, Periyar, and P. Lakshmi Narasu—question gods and priestly authority altogether. Finally, J. Krishnamurti and Ramachandra Gandhi ask whether genuine moral life and truth can survive without organized religion.',
     whatIsIt:
       '**Contemporary Indian Philosophy of Religion (`DU DSE 28`, 4 Credits, NEP 2025–26)** investigates a foundational conflict in modern Indian thought: **is “religion” in India best understood as an inclusive spiritual *dharma*, an ideological structure of caste power requiring radical social critique, a field to be dismantled or reconstructed by scientific rationalism, or an unconditioned ethical awakening beyond dogma?** Across four tightly linked units, the course brings into sharp dialogue neo-Vedāntic idealists (**S. Radhakrishnan, A. Ramamurty, Sri Aurobindo**), anti-caste emancipatory reformers (**Jyotirao Phule, B. R. Ambedkar**), materialist and rationalist critics (**Debiprasad Chattopadhyaya, Periyar E. V. Ramasamy via Sundar Kaali, P. Lakshmi Narasu**), and post-dogmatic ethical thinkers (**J. Krishnamurti, Ramachandra Gandhi**).',
     whyItMatters:
@@ -58,6 +60,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Dharma as a Religion',
       whatThisUnitCovers:
         'Examines the philosophical meaning of **dharma** and the idealistic neo-Vedāntic view of Hinduism through **S. Radhakrishnan** (*“The Supreme Spiritual Ideal: Hindu View”*, *Eastern Religions and Western Thought*, pp. 35–57) and **A. Ramamurty** (*“Dharma as a Religion”*, *Philosophical Foundations of Hinduism*, 2000, pp. 103–126), enriched by Suggested Readings on **Sri Aurobindo** (*“Religion as Law of Life”*) and **Robert N. Minor (`1979`)**.',
+      simpleIntro:
+        'If you ask someone what religion they follow, Western dictionaries usually point to a specific creed, scripture, and church. Many modern Indian philosophers argue that label does not fit India’s traditions. Think of the Sanskrit word dharma—meaning what holds life and cosmos together through ethical duty and inner growth. In this unit, S. Radhakrishnan and A. Ramamurty present Indian religion not as blind belief in fixed doctrines, but as a living quest for direct spiritual experience that welcomes diverse paths.',
+      readingGuides: [
+        {
+          citation: 'Radhakrishnan (Eastern Religion and Western Thought) & Ramamurty (2000)',
+          simpleTakeaway:
+            'Radhakrishnan argues that true religion is an inner awakening—direct spiritual experience—rather than fighting over rigid creeds, making tolerance natural rather than forced. A. Ramamurty clarifies why "dharma" differs from Western "religion": dharma weaves ethics, cosmic order, and personal transformation into a way of living rather than belonging to an exclusive club.',
+          deepInsight:
+            'Radhakrishnan constructs a Neo-Vedāntic perennialism grounded in anubhava (integral spiritual experience) to position Hinduism as a universal spiritual ideal, echoing Sri Aurobindo’s "religion as law of life." Ramamurty philosophically differentiates dharma—as holistic, non-creedal value-orientation—from Semitic-Western institutional models of religion.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -198,6 +211,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Philosophy of Religion',
       whatThisUnitCovers:
         'Reverses Unit 1’s idealist defense through foundational anti-caste philosophy of religion: **Jyotirao Phule’s** *Satsar 1 and 2* (*Selected Writings of Jotirao Phule*, pp. 207–222) on **Satyadharma** (*True Faith* centered on an impartial **Nirmik**), and **B. R. Ambedkar’s** *“Philosophy of Hindu Religion”* (*The Essential Ambedkar*, ed. **Bhalchandra Mungekar**, `2022, pp. 69–103`, plus Suggested Reading *The Buddha and His Dhamma*, Vol. 11).',
+      simpleIntro:
+        'Calling religion "pure spiritual harmony" sounds uplifting—until you ask whose voices were silenced in its name. What if sacred books and purity rules actually served to keep whole communities in servitude? Jyotirao Phule and B. R. Ambedkar judge religion not by poetic metaphysics, but by how it treats the lowest, most vulnerable human being. Phule imagines a creator (Nirmik) who values honesty and equality over priestly rituals, while Ambedkar tests Hinduism against the touchstone of justice and utility, contrasting blind rules with living moral principles.',
+      readingGuides: [
+        {
+          citation: 'Phule (Satsar 1 & 2) & Ambedkar ("Philosophy of Hindu Religion", ed. Mungekar 2022)',
+          simpleTakeaway:
+            'In Satsar, Jyotirao Phule uses sharp, everyday dialogue to dismantle priestly myths and defend "Satyadharma"—a true faith built on truthfulness, kindness, and equal rights for all under one benevolent Creator. Ambedkar takes this critique further, asking whether Hinduism treats justice and human dignity as sacred, and arguing that a religion of fixed rules must give way to principled ethics.',
+          deepInsight:
+            'Phule’s Satyadharma subverts brahmanical scripture through an egalitarian moral theology centered on Nirmik and human truth. Ambedkar’s "Philosophy of Hindu Religion" applies comparative philosophical criteria—evaluating religion by social utility vs. moral justice—to expose caste-theology’s structural anti-egalitarianism, laying the philosophical basis for Navayāna Dhamma.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -337,6 +361,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Religion and Rationalism',
       whatThisUnitCovers:
         'Explores three distinct Indian rationalist confrontations with religion: **Debiprasad Chattopadhyaya’s** historical materialism in *“The Vedic Gods and the Vedic Priests”* (*Religion and Society*, `2013`), **Periyar E. V. Ramasamy’s** anti-caste ethical rationalism (*pakutharivu*) analyzed by **Sundar Kaali** (*“Rationale for Reason: Periyar on Religion”*, *Cambridge Companion to Periyar*, `2025, pp. 113–128`), and **P. Lakshmi Narasu’s** scientific Buddhist rationalism in *“Is Buddhism a Religion?”* (*Religion of the Modern Buddhist*, ed. **G. Aloysius**, `2002, pp. 157–164`).',
+      simpleIntro:
+        'Could humans think, act ethically, and understand the world without invoking gods, miracles, or priests at all? This unit brings together three bold Indian rationalist and materialist voices. Debiprasad Chattopadhyaya traces early Vedic rituals back to ancient survival magic that later hardened into priestly privilege. Periyar E. V. Ramasamy champions pakutharivu—fearless critical reason—arguing that unquestioned faith keeps caste hierarchy intact. Meanwhile, P. Lakshmi Narasu asks whether Buddhism, stripped of superstition, stands as a rational, scientific ethic rather than a conventional religion.',
+      readingGuides: [
+        {
+          citation: 'Chattopadhyaya (2013), Sundar Kaali (2025, Periyar) & Lakshmi Narasu (2002)',
+          simpleTakeaway:
+            'Chattopadhyaya argues that early Vedic chants began as practical group magic for rain and food before priests monopolized them into mystic power. Periyar uses sharp everyday logic (pakutharivu) to challenge gods and caste together, while Lakshmi Narasu presents Buddhism as a down-to-earth, rational path focused on ending human suffering rather than pleasing deities.',
+          deepInsight:
+            'Chattopadhyaya applies historical materialism to reconstruct Vedic ritual as pre-class sympathetic magic co-opted by priestly ideology. Sundar Kaali analyzes Periyar’s pakutharivu as an emancipatory atheism targeting epistemic authority and caste subjugation, while Narasu’s "Is Buddhism a Religion?" reconstructs Dhamma as non-theistic, scientifically compatible ethical humanism.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -476,6 +511,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Religion and Morality',
       whatThisUnitCovers:
         'Investigates the intimate relationship between religion, reason, truth, and ethical life beyond dogmatic orthodoxy through **J. Krishnamurti’s** *“Truth Must be Holy”* (*Total Freedom: The Essential Krishnamurti*, `2018, pp. 343–360`) and **Ramachandra Gandhi’s** *“Theism, Non-Theism, and Morality”* (*The Availability of Religious Ideas*, `2019, pp. 82–102`).',
+      simpleIntro:
+        'Once you question both cozy spiritualism and organized dogma, a profound question remains: do we need religion at all to be good human beings? J. Krishnamurti insists that truth cannot be handed to you by gurus, temples, or traditions—each person must look clearly at their own conditioned mind without fear. Ramachandra Gandhi takes a subtler route: whether you believe in God or not, genuine morality points beyond selfish calculation toward an unconditional respect for others. Together, they help us synthesize the whole course.',
+      readingGuides: [
+        {
+          citation: 'Krishnamurti (2018, "Truth Must Be Holy") & Ramachandra Gandhi (2019)',
+          simpleTakeaway:
+            'Krishnamurti challenges both religious believers and proud skeptics: secondhand beliefs copied from books or authorities deaden the mind, whereas unconditioned curiosity—seeing life freshly without fear—is truly sacred. Ramachandra Gandhi explores whether moral duty needs God, showing how deep ethical seriousness often blurs the neat line between theist and non-theist.',
+          deepInsight:
+            'Krishnamurti’s "Truth Must Be Holy" radicalizes inquiry by dismantling psychological conditioning and external epistemic authority—distinguishing authentic religiosity from organized belief. Ramachandra Gandhi’s "Theism, Non-Theism, and Morality" probes the conceptual independence of moral necessity, showing how self-transcending ethical responsiveness resonates across theistic and non-theistic frameworks.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

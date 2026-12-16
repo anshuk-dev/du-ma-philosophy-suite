@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Explanation and Representation in Cognitive Science',
   guideWords: 'EXPLANATION — REPRESENTATION — INTERNAL MODELS — COGNITIVE MAPS',
   orientation: {
+    simpleOverview:
+      'When a neuroscientist points to a glowing brain scan and says, "That pattern represents a face," or a psychologist says, "Your mind explains the joke using an internal model," what do those bold claims actually mean? This course unpacks two bedrock ideas behind psychology, neuroscience, and AI: explanation and representation. First, we ask what turns a mere description into a real scientific explanation—whether by general laws, unifying patterns, or finding causal switches you can poke to change an outcome. Next, we dive into the puzzle of mental representation: how can wet neurons or digital circuits stand for things outside them, like apples, memories, or unicorns—and how can they get things wrong? Moving from classic thinkers like Craik and Fodor to cutting-edge 2025 cognitive science, you will learn how philosophers and brain scientists test whether "mind maps" are real physical mechanisms or useful scientific shorthand.',
     whatIsIt:
       '**Explanation and Representation in Cognitive Science (`DU GE 6`, CBCS Crosswalk `PHIL 316`, 4 Credits)** investigates the twin foundational pillars of the mind and brain sciences: **what counts as a genuine scientific explanation of cognitive and biological phenomena, and what does it mean for a mind or neural circuit to represent the world?** Moving from classical philosophy of science (**Bridgman 1927**, **Hempel & Oppenheim 1948**, **Kitcher 1985**, **Woodward 1979/2003**, **Gould 1996**) and early cognitive psychology (**Craik 1943**, **Tolman 1948**, **Hebb 1958**, **Miller 1962, 1969**) through classical Representational Theory of Mind (**Fodor 1978, 1990**, **Field 1978**, **Sober 1976**, **Stich 1992**, **Coltheart 2001**), the course culminates in cutting-edge 2021–2025 debates on **neural representation, internal models, deflationism, and hippocampal state machines** (**Poldrack 2021**, **Baker, Lansdell & Kording 2022**, **Cao & Warren 2023**, **Favela & Machery 2023/2025**, **Levy 2025**, **Ross 2025**, **Richmond 2025**, **Bárdos & Tuboly 2025**, **Egan 2025**, **Sun et al. 2025**).',
     whyItMatters:
@@ -58,6 +60,45 @@ const suite: CourseStudySuite = {
       unitTitle: 'Explanation and Understanding',
       whatThisUnitCovers:
         'Traces scientific explanation and understanding from **Bridgman (1927)**, **Craik (1943)**, and **Hempel & Oppenheim (1948)** through **Miller (1962)**, **Kitcher (1985)**, **Gould (1996)**, **Woodward (1979/2003)**, **Keil (2006)**, and **Lombrozo (2006)** to **Levy (2025)**, **Ross (2025)**, **Richmond (2025)**, and **Bárdos & Tuboly (2025)**.',
+      simpleIntro:
+        'Saying "the glass broke because it is fragile" sounds like an explanation, yet it mostly repeats the puzzle in fancy words. Science wants more—it wants to tell us why things happen, not just list what happened. In this unit, we trace how philosophers of science answer "why?": from measuring concepts strictly in lab steps, to using general laws, to finding unified patterns, to James Woodward’s hands-on causal idea—explaining something means knowing which switch to flip to change it. We also look at how real minds feel a sense of understanding, how bad science gets separated from good, and how biologists and computer scientists explain complex systems.',
+      readingGuides: [
+        {
+          citation: 'Foundational Theories of Explanation: Bridgman, Craik, Hempel & Oppenheim, Miller, Gould, Kitcher',
+          simpleTakeaway:
+            'How do scientists move from guessing to genuine explanation? Early thinkers tried tying every term to lab measurements (Bridgman) or general laws (Hempel & Oppenheim), while Craik proposed that minds build tiny working models of the world to test actions safely in advance. Later, Kitcher argued good science unifies messy facts under one clean pattern, while Gould warned against fake precision.',
+          deepInsight:
+            'This foundational cluster traces the twentieth-century arc from operationalism and the Deductive-Nomological (DN) covering-law model toward psychological model-building (Craik), cognitive history (Miller), ideological critique of reified metrics (Gould), and Kitcher’s unificationist account—showing why statistical correlations or law-like deductions alone fail to capture causal asymmetry and explanatory depth.',
+        },
+        {
+          citation: 'Kitcher (1985), "Two Approaches to Explanation" (p. 639 continuation)',
+          simpleTakeaway:
+            'Kitcher sharpens a central clash in science: does explaining an event mean pointing to the exact chain of causes that triggered it right beforehand, or fitting it neatly into a sweeping framework that explains hundreds of other events with the same simple toolkit? Showing how these two ideals pull apart helps clarify debates across physics and psychology.',
+          deepInsight:
+            'Completing Kitcher’s 1985 comparison, this argument contrasts the bottom-up causal-mechanical tradition (Wesley Salmon) with the top-down unificationist program. Kitcher demonstrates how explanatory power hinges on minimizing independent argument patterns, setting up a decisive tension over whether causal relevance or global systematization is primary.',
+        },
+        {
+          citation: 'Woodward (2003/1979) & Keil (2006), Causal Interventionism & Psychology of Understanding',
+          simpleTakeaway:
+            'Suppose you notice roosters crow before sunrise. Does crowing cause dawn? Obviously not—because if you muffled the rooster, the sun would still rise. Woodward captures that simple "what-if-things-had-been-different" test: real causal explanation tells you what happens when you actively intervene. Keil then studies how everyday human minds actually sense and sometimes overestimate how well they understand things.',
+          deepInsight:
+            'Woodward’s interventionist theory defines causal explanation via invariant generalizations supporting answers to "what-if-things-had-been-different" (w-questions), resolving classic asymmetries that defeated Hempel’s DN model. Paired with Keil’s empirical review of explanation and the "illusion of explanatory depth," this pairing bridges normative philosophy of science with human cognitive psychology.',
+        },
+        {
+          citation: 'Keil (2006) & Lombrozo (2006), Understanding & Explanation as Cognitive Function',
+          simpleTakeaway:
+            'Why do human beings crave explanations even when simple observation would work? Lombrozo explains that explanations act like mental shortcuts: by highlighting deep patterns and causes, they help us predict new surprises and learn faster from just a few examples. Understanding feels rewarding because it turns scattered clues into durable know-how.',
+          deepInsight:
+            'Rounding out Keil’s psychological synthesis and transitioning into Lombrozo’s cognitive-science framework, this reading examines the structural constraints—such as simplicity and breadth—that shape human explanatory preferences, revealing how explanatory inference guides generalization, categorization, and belief revision.',
+        },
+        {
+          citation: 'Contemporary Horizons (2006–2025): Lombrozo, Levy, Ross, Richmond, Bárdos & Tuboly',
+          simpleTakeaway:
+            'Explanations in biology or AI do not always look like tidy physics equations. Recent work (Levy, Ross, Richmond) shows how scientists explain brains, genes, and neural networks using diagrams, pathways, and computational roles that fit practical goals. Meanwhile, Bárdos and Tuboly revisit a timeless worry: how do we draw a fair line between solid science and clever pseudoscience?',
+          deepInsight:
+            'Bringing the unit into 2025 literature, these readings synthesize functional-pragmatic turns in cognitive and biological explanation (Levy on understanding, Ross on causal pathways in biology, Richmond on pragmatic computational explanation) alongside updated demarcation debates (Bárdos & Tuboly), demonstrating how explanatory standards shift across levels of organization.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -199,6 +240,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Representation',
       whatThisUnitCovers:
         'Examines psychological explanation and mental representation through **Hebb (1958, Chs. 1–2)**, **Miller (1969, Ch. 1)**, **Fodor (1978, 1990)**, **Field (1978)**, **Sober (1976)**, **Stich (1992)**, and **Coltheart (2001)**.',
+      simpleIntro:
+        'If you close your eyes and picture a red apple, there is no real fruit inside your skull—yet your brain is somehow holding onto "apple-ness." Cognitive science calls that trick mental representation: physical brain states or inner symbols standing in for things in the outside world. This unit charts how psychologists moved from studying behavior alone to mapping inner mental machinery (Hebb, Miller, Coltheart), and how philosophers like Jerry Fodor proposed a "Language of Thought" inside the head. Yet tough puzzles quickly appear: if representations are caused by what they stand for, how can a mind ever make a mistake and misrepresent something?',
+      readingGuides: [
+        {
+          citation: 'Classic Foundations of Mental Representation: Hebb, Miller, Fodor, Field, Sober, Stich, Coltheart',
+          simpleTakeaway:
+            'Think of mental representations like words on a grocery list or pins on a map: physical marks inside the brain carry meaning about things outside it. Hebb, Miller, and Coltheart show how brain injuries and memory limits reveal distinct inner modules. Philosophers Fodor and Field explain thoughts as symbols obeying inner rules—yet Sober and Stich warn how hard it is to define "meaning" cleanly.',
+          deepInsight:
+            'This core reading bundle anchors classic Representational Theory of Mind (RTM) and cognitive neuropsychology. It tracks the transition from Hebbian cell assemblies and Miller’s information-processing limits to Fodor’s and Field’s functionalist analyses of propositional attitudes, while confronting Fodor’s disjunction/misrepresentation problem alongside Sober’s and Stich’s skeptical challenges to naturalistic semantics.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -340,6 +392,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Representational Retakes',
       whatThisUnitCovers:
         'Re-evaluates representation in contemporary neuroscience via **Poldrack (2021)**, **Baker, Lansdell & Kording (2022)**, **Cao & Warren (2023)**, **Favela & Machery (2023/2025)**, and **Richmond (2025)**.',
+      simpleIntro:
+        'In older philosophy, "mental representation" was mostly argued from an armchair. Today, neuroscientists record thousands of firing neurons at once and train massive AI networks—forcing philosophers and lab researchers to rethink what "representation" really means inside living brains. Is a neural signal truly representing an edge or a face, or is "representation" just a handy label scientists slap onto patterns that correlate with a stimulus? This unit explores recent "retakes" from 2021 to 2025: looking at how a neural pattern earns the right to be called an internal model, why researchers disagree on the term, and whether neuroscience even needs traditional mental representations.',
+      readingGuides: [
+        {
+          citation: 'Neuroscience & Contemporary Retakes: Poldrack, Baker et al., Cao & Warren, Favela & Machery, Richmond',
+          simpleTakeaway:
+            'Just because a neuron lights up whenever a cat walks by does not automatically mean the neuron "knows" or represents a cat—a thermostat reacts to heat without understanding temperature! Recent thinkers (Poldrack, Cao & Warren, Richmond) test what turns mere correlation into genuine "standing-in-for" models used by the brain, while Favela and Machery show scientists themselves strongly disagree.',
+          deepInsight:
+            'Synthesizing 2021–2025 philosophy of neuroscience, these studies address the "job description challenge": distinguishing mere causal covariance from genuine content-bearing representations that functionally guide downstream behavior. Poldrack, Baker et al., Cao & Warren, Favela & Machery, and Richmond debate realist, eliminativist, and pragmatic-deflationary reconstructions of neural representation.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -481,6 +544,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Vehicle, Format, and Content',
       whatThisUnitCovers:
         'Integrates **Tolman’s (1948) cognitive maps**, **Cummins’s (1996, Chs. 1–2) target-content theory**, **Egan’s (2025, Chs. 1 & 3) deflationary mental representation**, and **Sun et al.’s (2025 *Nature*) hippocampal orthogonalized state machine**.',
+      simpleIntro:
+        'Imagine writing the number "7" on paper versus showing seven fingers versus storing seven in binary code inside a phone. All three carry the same meaning (content), yet they use totally different physical stuff (vehicles) and different ways of arranging information (formats). This final unit separates vehicle, format, and content cleanly. Starting with Edward Tolman’s classic 1948 discovery that rats build flexible "cognitive maps" of mazes rather than blindly memorizing left-right turns, we move through Robert Cummins’s structural theory to Frances Egan’s 2025 deflationary account and a 2025 Nature study showing how the hippocampus actually builds structured state maps during learning.',
+      readingGuides: [
+        {
+          citation: 'Maps, Vehicles & Formats: Tolman (1948), Cummins (1996), Egan (2025), Sun et al. (2025)',
+          simpleTakeaway:
+            'When a familiar hallway is blocked, a rat—like you—smoothly takes a brand-new shortcut because it carries an inner map, not just memorized muscle habits (Tolman). Cummins separates the physical carrier (vehicle), layout (format), and meaning (content) of such maps. While Egan argues strict "content" is just a useful gloss, Sun et al. reveal real geometric state maps in the hippocampus.',
+          deepInsight:
+            'This culminating unit pairs Tolman’s purposive behaviorism and Cummins’s distinction between representational vehicles, structural formats, and semantic targets with contemporary philosophy and systems neuroscience. Egan’s deflationary view—treating intentional content as an explanatory gloss over purely mathematical-causal mechanisms—is tested directly against Sun et al.’s (2025) empirical finding of hippocampal orthogonalized state machines.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

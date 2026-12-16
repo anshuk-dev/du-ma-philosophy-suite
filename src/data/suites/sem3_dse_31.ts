@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Meditation in Indian Philosophy',
   guideWords: 'UPĀSANĀ — SATIPAṬṬHĀNA — SAMATHA–VIPASSANĀ — SAṂYAMA',
   orientation: {
+    simpleOverview:
+      'Today, "meditation" often sounds like a quick phone app for stress relief after work. In classical Indian philosophy, contemplation was something far more radical: a rigorous method for training attention, dismantling illusions about who you are, and attaining complete inner freedom. This course studies meditation directly through primary texts and major modern scholars. First, we read early Upanisads—from the vivid chariot image of mind-control in the Katha Upanisad to six-limbed yoga in the Maitri. Next, we enter early Buddhist mindfulness (Satipatthana), learning how calm awareness observes body, feelings, mind, and mental patterns. Then modern scholars compare two Buddhist styles: deep absorption versus bare insight. Finally, we examine Patanjali’s classic eight-limbed Yoga alongside Mircea Eliade’s reflections on inner autonomy.',
     whatIsIt:
       '**Meditation in Indian Philosophy (`DU DSE 31`, 4 Credits, CBCS `PHIL 427`)** is a primary-text philosophical inquiry into how contemplative disciplines (*upāsanā*, *dhyāna*, *sati/satipaṭṭhāna*, *samatha–vipassanā*, and *aṣṭāṅga-yoga*) operate not as isolated relaxation techniques, but as embodied arguments rooted in each tradition’s deepest metaphysics and epistemology. Across four units, the course tracks how ancient Upaniṣadic inwardness (*Kaṭha*, *Śvetāśvatara*, and *Maitrī* Upaniṣads), early Buddhist mindfulness (*Satipaṭṭhāna Sutta*, Sarah Shaw, Bhikkhu Anālayo, Donald K. Swearer, and Bhikkhu Bodhi), and classical Pātañjala Yoga (*Yoga-sūtra* with *Vyāsa-bhāṣya*, *Tattvavaiśāradī*, and Mircea Eliade) diagnose human bondage and prescribe radically different attentional pathways to freedom.',
     whyItMatters:
@@ -58,6 +60,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Introduction and Early Accounts',
       whatThisUnitCovers:
         'Situates meditation (*upāsanā*, *dhyāna*, *yoga*) within classical Indian soteriology and examines three foundational Upaniṣadic texts in Patrick Olivelle (1998, pp. 387–391 & 417–421) and E. B. Cowell (1870, pp. 267–272): **Kaṭha Upaniṣad** (Vallī 3’s chariot hierarchy and 4.1’s inward-turned gaze), **Śvetāśvatara Upaniṣad** (Adhyāya 3.8–15 on knowing and meditating upon the cosmic yet heart-dwelling *Puruṣa*), and **Maitrī Upaniṣad** (6.17–25’s *ṣaḍaṅga-yoga*, *Oṃkāra* contemplation, and fire-without-fuel mind-dissolution).',
+      simpleIntro:
+        'Long before systematic meditation manuals existed, ancient Indian sages used vivid stories to map the inner life. Picture a horse-drawn chariot: the body is the carriage, the senses are wild horses, the mind holds the reins, and wise discernment is the driver. If the driver falls asleep, the horses bolt off the road! In this unit, we explore three early Upanisads—Katha, Svetasvatara, and Maitri—watching meditation evolve from turning the senses inward to structured six-limbed practices that quiet a restless mind like a fire whose fuel has gently burned out.',
+      readingGuides: [
+        {
+          citation: 'Olivelle (1998, Early Upaniṣads) & Cowell (1870, Maitrī Upaniṣad)',
+          simpleTakeaway:
+            'Patrick Olivelle’s crisp translation lets us hear the Katha Upanisad’s famous chariot parable and the Svetasvatara’s call to turn awareness inward toward the heart. Cowell’s text of the Maitri Upanisad then reveals one of India’s earliest step-by-step yoga lists—six limbs including breath-control, withdrawal, and concentration—to calm thought completely.',
+          deepInsight:
+            'These Upaniṣadic passages chart the shift from cosmic ritual homology (upāsanā) to interiorized contemplative soteriology: Kaṭha (3 & 4.1) pairs sensory restraint with hierarchical psychology; Śvetāśvatara (3.8–15) anchors contemplation in an immanent Puruṣa; and Maitrī (6.17–25) codifies proto-technical ṣaḍaṅga-yoga and nirindhana-citta (fuel-exhausted mind-dissolution).',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -203,6 +216,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Meditation in Buddhism',
       whatThisUnitCovers:
         'Explores early Buddhist meditative praxis centered on **sati** (mindfulness) and the canonical **Satipaṭṭhāna Sutta** (*Majjhima Nikāya* 10, Bhikkhu Ñāṇamoli & Bhikkhu Bodhi 1995, pp. 145–155). Guided by Sarah Shaw (2024, *Introduction to Buddhist Meditation* Ch. 2) and Bhikkhu Anālayo (2006, *Satipaṭṭhāna: The Direct Path to Realization* Chs. 1–6 & 10), this unit clarifies the active, retentive meaning of *sati* and systematically unpacks the *ekāyano maggo*, the four foundations (*kāya, vedanā, citta, dhamma*), the analytical refrain, and the path’s soteriological culmination.',
+      simpleIntro:
+        'What does "mindfulness" (sati in Pali) actually mean in the Buddha’s earliest teachings? It is not spacing out or forcing your mind blank; it is clear, steady remembrance and non-reactive presence—like a watchful gatekeeper noticing everyone who walks in and out. In the famous Satipatthana Sutta, the Buddha maps "the direct path" to freedom through four practical anchors: the body and breath, raw pleasant or unpleasant feelings, shifting moods of the mind, and deeper patterns of craving and awakening.',
+      readingGuides: [
+        {
+          citation: 'Shaw (2024, Ch. 2), Ñāṇamoli & Bodhi (1995, MN 10) & Anālayo (2006, Chs. 1–6)',
+          simpleTakeaway:
+            'Sarah Shaw explains early Buddhist sati as alert, ethical remembering rather than mere relaxation. In the Satipatthana Sutta (MN 10), the Buddha shows how to watch breathing, bodily posture, pleasant or painful feelings, and passing moods like anger or calm—while Analayo walks through each step, showing how steady noticing loosens clinging.',
+          deepInsight:
+            'Shaw and Anālayo unpack sati (smṛti) as lucid, evaluative presence combining recollection with non-distorted observation. Analyzing MN 10’s refrain (internal, external, arising/passing) alongside Anālayo’s chapters on ekāyano maggo (direct path), kāya, vedanā, and citta foundations reveals how somatic and affective observation directly undercuts ego-identification.',
+        },
+        {
+          citation: 'Anālayo (2006, Satipaṭṭhāna, Ch. 10: Culmination & Realization)',
+          simpleTakeaway:
+            'After training awareness on body, feelings, and moods, where does mindfulness finally lead? In Chapter 10, Analayo explains the fourth anchor—observing mental patterns like hindrances and liberating insights—and shows how sustained, balanced practice naturally ripens into deep freedom from suffering rather than becoming another tense performance.',
+          deepInsight:
+            'Anālayo’s closing synthesis links the fourth satipaṭṭhāna (dhammānupassanā—hindrances, aggregates, sense-spheres, awakening factors, and Four Noble Truths) directly to soteriological realization. It demonstrates how contemplative insight integrates ethical restraint, samādhi stability, and paññā (wisdom) into a unified path culminating in nibbāna.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -348,6 +379,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Insights into Buddhist Meditation',
       whatThisUnitCovers:
         'Analyzes the deep structural logic and competing styles of Buddhist contemplative practice through two landmark essays: **Donald K. Swearer (1973)**, *“Control and Freedom: The Structure of Buddhist Meditation in the Pāli Suttas”* (*Philosophy East and West* 23(4), 435–455), which models *samādhi* (control) and *vipassanā* (freedom) as a dialectical hourglass structure; and **Bhikkhu Bodhi (1998)**, *“Two Styles of Insight Meditation”* (BPS Newsletter Essay 45), which contrasts the *samatha-yānika* (serenity-first) and *suddha-vipassanā-yānika* (pure-insight) paths, enriched by B. Alan Wallace (1999) and Johannes Bronkhorst (1993).',
+      simpleIntro:
+        'If you ask two Buddhist teachers how to meditate, you might get slightly different roadmaps. Should you first develop deep, blissful stillness (samatha) before looking closely at impermanence, or jump straight into observing fleeting sensations moment by moment (vipassana)? Modern scholars help us see the underlying logic behind these styles. Donald Swearer sketches an "hourglass" pattern linking tight mental control with ultimate freedom, while Bhikkhu Bodhi clearly compares the calm-first path and the bare-insight path.',
+      readingGuides: [
+        {
+          citation: 'Swearer (1973, "Control and Freedom") & Bhikkhu Bodhi (1998)',
+          simpleTakeaway:
+            'Donald Swearer draws a memorable "hourglass" picture of Pali meditation: you start wide with ethical living, narrow down into intense one-pointed focus (control), and then open wide again into panoramic insight and freedom. Bhikkhu Bodhi complements this by explaining two classic routes: building deep calm first (samatha-yanika) versus diving directly into insight (suddha-vipassana-yanika).',
+          deepInsight:
+            'Swearer models Pāli contemplative structure as a progressive dialectic between ethical-conceptual breadth, concentrative restriction (samādhi), and liberating wisdom (paññā). Bodhi’s distinction between samatha-yānika (jhāna-grounded insight) and suddha-vipassanā-yānika (dry/bare insight relying on momentary concentration) clarifies key doctrinal and pedagogical debates in Theravāda meditation.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -493,6 +535,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Meditation in the Yoga Tradition',
       whatThisUnitCovers:
         'Examines classical **Pātañjala Yoga** through selections from **Sādhana Pāda** and **Vibhūti Pāda** of Patañjali’s *Yoga-sūtra* accompanied by **Vyāsa’s *Yoga-bhāṣya*** and **Vācaspati Miśra’s *Tattvavaiśāradī*** (Ganganath Jha 1907), followed by **Mircea Eliade’s** philosophical reflections (*Yoga: Immortality and Freedom*, 2009, Ch. 2). Maps the five external (*bahiraṅga*) limbs, the three internal (*antaraṅga*) limbs culminating in *saṃyama*, the transition from *samprajñāta* to *nirbīja/asamprajñāta samādhi*, and Eliade’s distinction between Yogic “enstasy” and Western “ecstasy” or Buddhist *anattā*.',
+      simpleIntro:
+        'Most people know "yoga" today as stretching on a mat. In Patanjali’s classical Yoga Sutras, physical posture is just one tiny preparation for mastering attention and separating pure awareness from turbulent thoughts. First come the five "outer" limbs—ethical commitments, posture, and breath regulation—followed by the three "inner" limbs: holding attention steady, flowing meditation, and complete absorption (samadhi). Alongside Vyasa’s classic commentary, scholar Mircea Eliade reflects on what makes Yoga unique: instead of merging outward in ecstasy, it aims at radical inward autonomy.',
+      readingGuides: [
+        {
+          citation: 'Jha (1907, Yoga Darśana) & Eliade (2009, Yoga: Immortality and Freedom, Ch. 2)',
+          simpleTakeaway:
+            'Ganganath Jha’s translation of Patanjali and Vyasa guides us through ethical vows, steady posture, breath regulation, and then the three inner stages—focus, unbroken flow, and absorption (samyama). Mircea Eliade steps back to capture Yoga’s deeper goal: not dramatic emotional thrills (ecstasy), but calm inward self-possession ("enstasy"), freeing pure awareness from restless mental habits.',
+          deepInsight:
+            'Patañjali’s Sādhana and Vibhūti Pādas (with Vyāsa’s Bhāṣya and Vācaspati’s Tattvavaiśāradī) map the transition from bahiraṅga-yoga to the antaraṅga triad (dhāraṇā, dhyāna, samādhi = saṃyama) and subtle transformations of consciousness (nirodha/samādhi-pariṇāma). Eliade frames this philosophically as "enstasy"—radical Sāṃkhya–Yoga autonomy of puruṣa distinct from Buddhist non-self.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

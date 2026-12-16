@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Philosophy of Love',
   guideWords: 'EROS & VISIBILITY — ART & FREEDOM — MARRIAGE & METTĀ — “WE”, FEMINISM & CARE',
   orientation: {
+    simpleOverview:
+      'Everyone talks about love, yet almost nobody agrees on what it actually is—a dizzy rush, a lifelong promise, a hidden power struggle, or an art you have to learn like playing the violin. Philosophy of Love treats love seriously as a puzzle for reason, ethics, and politics rather than leaving it to greeting cards. Beginning with Plato’s vision of love (erōs) as a restless yearning for beauty and goodness, and Nathaniel Branden’s psychology of feeling truly "seen," the course moves to Erich Fromm and J. Krishnamurti, who warn that modern love often hides fear, consumer shopping, and possessiveness. Next, we examine the ethics of sex, virtue, and marriage, contrasting analytic philosophy with Buddhist advice on partnership. Finally, Simone de Beauvoir and contemporary feminist thinkers challenge romantic myths where losing yourself inside a "we" quietly harms equality.',
     whatIsIt:
       '**Philosophy of Love (`DU GE 8 / CBCS PHIL 328`)** treats love not as mere sentimental folklore or private neurochemistry, but as a foundational **metaphysical, psychological, ethical, and socio-political problem**. Beginning with **Plato’s *erōs*** as the finite soul’s restless longing for beauty and the Good (`Geier 2002`) alongside **Nathaniel Branden’s** psychology of **self-esteem and mutual visibility** (`2008`), the course moves through **Erich Fromm’s** discipline of **love as an art** (`2013`) and **J. Krishnamurti’s** radical inquiry into **love freed from fear, pleasure, and possession** (`1969`). It then tests love inside the ethics of **sexuality and marriage** via **Raja Halwani** (`2010`) and **Ven. K. Sri Dhammananda’s** Buddhist ethics (`2013`), before culminating in contemporary feminist and relational philosophy—**Simone de Beauvoir** (`1949`), **Noël Merino** (`2004`), **Osho** (`2014`), and **Adriana García-Andrade** (`2018`)—to ask whether love should dissolve two selves into a “We” or liberate free persons beyond possessive institutions.',
     whyItMatters:
@@ -58,6 +60,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Romantic Love',
       whatThisUnitCovers:
         'Examines the classical metaphysical roots and modern psychological structure of romantic love through **Alfred Geier (2002)** (*Plato’s Erotic Thought: The Tree of the Unknown*, Chapter 1) and **Nathaniel Branden (2008)** (*The Psychology of Romantic Love*, Chapters 2–3), illuminated by Suggested Reading **Lydia Amir (2001)** (*“Plato’s Theory of Love: Rationality as Passion”*). Traces *erōs* from lack, *daimōn*, and the ascent of beauty to self-esteem, passion, and mutual psychological visibility.',
+      simpleIntro:
+        'Why does falling in love feel both wildly uplifting and strangely terrifying—like we are missing half of ourselves? Over two thousand years ago, Plato described love (erōs) not as a calm possession, but as a hungry bridge between lack and beauty: we desire what we do not yet hold, climbing from loving one attractive body toward loving wisdom itself. Two millennia later, psychologist Nathaniel Branden asks why romantic love hits so deeply in modern life—arguing that we fall for someone in whom we feel psychologically visible, reflected back with respect and emotional honesty.',
+      readingGuides: [
+        {
+          citation: 'Geier (2002), Plato’s Erotic Thought: The Tree of the Unknown (Ch. 1)',
+          simpleTakeaway:
+            'Why did Plato compare love (erōs) to a needy spirit rather than a satisfied god? Because you cannot fiercely yearn for something you already fully possess. Geier explains how Platonic erōs starts with feeling incomplete and gradually lifts our attention upward—from being dazzled by one person’s beauty toward caring about noble character, truth, and lasting goodness.',
+          deepInsight:
+            'Geier unpacks Plato’s account of erōs in the Symposium as an intermediate daemonic force—born of Resource (Poros) and Poverty (Penia)—that drives human aspiration beyond finite possession. By tracing the "ladder of beauty," Geier shows how Plato avoids collapsing desire into bare physical appetite while preserving erotic longing’s epistemic link to philosophical wonder.',
+        },
+        {
+          citation: 'Branden (2008), The Psychology of Romantic Love (Chs. 2–3)',
+          simpleTakeaway:
+            'Have you ever noticed how rare it feels when someone truly "gets" you without putting on an act? Branden calls that feeling "psychological visibility"—seeing your real values, humor, and struggles mirrored in another person’s eyes. He argues healthy romantic love grows out of honest self-esteem and mutual understanding, rather than desperate neediness trying to patch an empty inner life.',
+          deepInsight:
+            'Branden grounds romantic love in developmental psychology and self-esteem theory, identifying "psychological visibility"—the mutual recognition of core values and lived sense of life—as central to deep romantic attachment. He contrasts healthy, rational-affective mutuality against neurotic dependency, where partners weaponize romance to compensate for repressed self-alienation.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -202,6 +222,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Love – Art & Possibilities',
       whatThisUnitCovers:
         'Explores love as an active ethical discipline and as an unconditioned existential possibility through **Erich Fromm (2013)** (*The Art of Loving*, Chs. 1, 3, 4) and **J. Krishnamurti (1969)** (*Freedom from the Known*, Chs. 1, 6, 7, 10), complemented by **Kevin O’Dwyer (2009)**. Contrasts market-driven “falling in love” and symbiotic dependence with practiced care, and asks whether love can exist where thought, fear, jealousy, and psychological violence end.',
+      simpleIntro:
+        'In modern cities, people often shop for a partner the way they browse an online store—comparing features and fearing they might settle for a "bad deal"—while expecting love to happen automatically once they find the right person. Erich Fromm challenges that entire mindset: love is not a lucky lightning strike; it is a demanding skill built from active care, responsibility, respect, and patient knowledge. Thinker J. Krishnamurti goes even further, asking whether what we usually call "love" is actually disguised fear, jealousy, and the urge to own someone—and what happens when we let go of possessive control.',
+      readingGuides: [
+        {
+          citation: 'Fromm (2013), The Art of Loving (Chs. 1, 3 & 4)',
+          simpleTakeaway:
+            'People spend years practicing guitar or medicine, yet assume love takes zero training—you just need to "be lovable." Fromm calls that our biggest mistake. Modern capitalism turns romance into a market swap of attractive personalities. Real love is an active art requiring four daily habits: caring for growth, taking responsibility, respecting freedom, and deeply knowing the other person.',
+          deepInsight:
+            'Fromm diagnoses the alienation of love under market society—where exchange-value replaces genuine encounter and partners slip into either dominating or submissive "symbiotic union." Countering biological reductionism and romantic escapism, he reconstructs love as a productive character orientation grounded in discipline, concentration, patience, and rational faith.',
+        },
+        {
+          citation: 'Krishnamurti (1969), Freedom from the Known (Chs. 1, 6, 7 & 10)',
+          simpleTakeaway:
+            'When you say "I love you, so don’t hurt me or look elsewhere," how much of that is love and how much is fear and ownership? Krishnamurti pushes us to look honestly at jealousy, emotional dependence, and mental image-making. For him, real love cannot survive beside psychological violence or clinging; it begins only when constant calculating thought steps aside.',
+          deepInsight:
+            'Krishnamurti deconstructs conventional attachment, jealousy, and security-seeking as disguised forms of fear and self-centered thought rather than love. Arguing that genuine relationship requires ending the psychological division between observer and observed, he challenges institutionalized romantic ideals by insisting love is neither a technique nor a thought-built obligation.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -343,6 +381,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Marriage',
       whatThisUnitCovers:
         'Examines the ethical links among love, sexuality, and marriage through **Raja Halwani (2010)** (*Philosophy of Love, Sex, and Marriage*, Chs. 4 pp. 89–120, Ch. 6 pp. 153–185, Ch. 9 pp. 259–274) and **Ven. K. Sri Dhammananda (2013)** (*“A Happy Married Life: A Buddhist Perspective”*), contextualized by **Michel Foucault (1976)** (*History of Sexuality, Vol. 1, Ch. 1*). Assesses romantic love as human flourishing, sexual permissibility, philosophical critiques of state marriage and monogamy, and Buddhism’s non-sacramental ethics of *mettā* and reciprocal domestic duty.',
+      simpleIntro:
+        'Does loving someone require getting married, and does casual sex without love always cross a moral line? Moving from inner emotion to real-world ethics and institutions, this unit puts romantic ideals under a sharp microscope. Philosopher Raja Halwani examines consent, objectification, and honesty in sex, asks how romantic love fits into living a good, virtuous life, and probes tough arguments for and against traditional marriage and lifelong monogamy. Alongside his skeptical analytic review, Venerable Dhammananda offers a warm Buddhist guide to marriage built on daily patience, shared trust, and mutual kindness rather than blind romance.',
+      readingGuides: [
+        {
+          citation: 'Halwani (2010), Philosophy of Love, Sex, and Marriage (Chs. 4, 6, 9) & Dhammananda (2013)',
+          simpleTakeaway:
+            'Halwani tackles awkward, honest questions: is casual sex wrong if both people consent honestly, does deep love actually make you a wiser person, and why should the state or society privilege one legal marriage model over others? Paired beside him, Buddhist monk Dhammananda offers down-to-earth wisdom for couples: lasting marriage relies on respect, patience, and goodwill, not breathless passion.',
+          deepInsight:
+            'Halwani delivers an analytic synthesis across virtue ethics, sexual morality, and political philosophy—evaluating non-consensual deception versus permissible casual sex, testing whether romantic partiality aligns with Aristotelian flourishing, and critiquing legal-moral justifications for privileged monogamous marriage. Contrasting Dhammananda’s Buddhist domestic ethics highlights how spiritual reciprocity can stabilize partnership without possessive illusion.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -486,6 +535,38 @@ const suite: CourseStudySuite = {
       unitTitle: '“We” Thinking, Feminism',
       whatThisUnitCovers:
         'Interrogates collective relational identity, gendered power, and political alternatives to traditional romance through **Simone de Beauvoir (1949)** (*The Second Sex*, Pt. VI Ch. 2 *“The Woman in Love”*), **Noël Merino (2004)** (*“The Problem with ‘We’: Rethinking Joint Identity in Romantic Love”*), **Osho (2014)** (*The Book of Women*, Chs. 4–6), and **Adriana García-Andrade (2018)** (*“Towards Socio-Political Meanings of Love and Non-Monogamous Bonding in Europe”*), complemented by **Linnell Secomb (2007)**.',
+      simpleIntro:
+        'Romantic movies love the idea of "two hearts beating as one"—losing your separate ego in a dreamy "we." Yet feminist philosophers notice a recurring trap: in unequal societies, when a couple merges into "we," one person—historically the woman—quietly sacrifices her own voice, ambition, and independence while the other keeps his intact. In this closing unit, Simone de Beauvoir exposes how romantic devotion can become an escape from freedom, Noël Merino critiques the philosophical dangers of "joint identity," and Osho and Angela García-Andrade ask how love and bonding might look beyond possessiveness and rigid monogamous norms.',
+      readingGuides: [
+        {
+          citation: 'de Beauvoir (1949), The Second Sex: "The Woman in Love" (Part VI, Ch. II)',
+          simpleTakeaway:
+            'Why do people sometimes turn a romantic partner into a god whose approval decides their entire worth? Beauvoir shows how societies teach women to seek meaning through loving a man instead of building independent lives. Yet turning love into self-erasure traps both partners: real, free love requires two equal people standing on their own feet.',
+          deepInsight:
+            'In existentialist-feminist terms, Beauvoir analyzes "the woman in love" as an asymmetric retreat into immanence and bad faith: denied equal worldly transcendence, a woman idolizes her partner as absolute subject, turning devotion into veiled domination and resentment. Authentic love, by contrast, requires mutual recognition between two free, autonomous existences.',
+        },
+        {
+          citation: 'Merino (2004), "The Problem with ’We’: Rethinking Joint Identity in Romantic Love"',
+          simpleTakeaway:
+            'Couples often say "we think" or "we are one," and philosophers sometimes praise this "union view" of love. Merino spots a dangerous flaw: if two people fuse into a single blended "we," it becomes easy to silence real disagreements, erase personal boundaries, and pressure the weaker partner to cave in. Healthy love respects two distinct individuals walking side by side.',
+          deepInsight:
+            'Merino mounts a rigorous analytic critique of "joint-identity" or merger theories of romantic love (such as Robert Nozick’s "we"). Demonstrating how merged-identity models obscure power asymmetries, impair autonomous agency, and distort moral accountability within relationships, she argues for relational frameworks that preserve genuine separateness alongside deep care.',
+        },
+        {
+          citation: 'Osho (2014), The Book of Women (Chs. 4–6: Sexuality, Marriage & Love)',
+          simpleTakeaway:
+            'When marriage turns into a suspicious contract policed by jealousy and fear of losing face, passion dries up into cold routine. In these chapters, Osho argues that authentic intimacy thrives only when freed from guilt over sexuality and rigid social ownership. Loving someone without cages lets affection stay alive, playful, and genuinely chosen each day.',
+          deepInsight:
+            'Osho challenges patriarchal moralizing around female sexuality and institutionalized marriage, framing conventional wedlock as an anxiety-driven security arrangement that stifles spontaneous intimacy. Advocating radical emotional honesty and non-possessive awareness, his critique intersects with liberationist philosophies of sexuality while raising questions about long-term relational stability.',
+        },
+        {
+          citation: 'García-Andrade (2018), "Towards Socio-Political Meanings of Love and Non-Monogamous Bonding"',
+          simpleTakeaway:
+            'Most societies assume only one script works: find one partner, stay strictly exclusive, and build your whole life around that pair. García-Andrade looks at people practicing open and non-monogamous relationships in Europe—not as mere rebellion, but as deliberate experiments in building honest communities, challenging the idea that real care must mean exclusive possession.',
+          deepInsight:
+            'García-Andrade situates romantic bonding within feminist socio-political theory, analyzing "mononormativity" as a power structure that regulates care, property, and emotional labor. Drawing on qualitative European studies of consensual non-monogamy, she examines how alternative relational ethics negotiate consent, jealousy, equality, and collective care beyond the private nuclear couple.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

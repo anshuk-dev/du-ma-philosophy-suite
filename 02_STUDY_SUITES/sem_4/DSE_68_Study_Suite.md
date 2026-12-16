@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+What makes you the same person today as the child in old family photos? Philosophers long answered: "You remember your past and make rational plans for tomorrow!" Now ask a jarring question: what if someone has profound dementia or severe cognitive disability, uses a wheelchair, or relies on round-the-clock caregivers—does that old textbook rule accidentally deny them full personhood? This course weaves classic metaphysics together with disability philosophy and social justice. In Unit 1, Locke, Parfit, and Korsgaard trace identity through memory, psychological links, and unified action. In Unit 2, Kittay, Wieseler, Silvers, and Gallagher challenge narrow brain-only models, showing how care and tools build disabled agency. Unit 3 explores disability politics and healing stigma through new stories, before Unit 4 exposes how misrecognition and disbelief silence disabled voices.
+
 **Problem of Identity and Disability (`DU DSE 68 / CBCS PHIL 420`, 4 Credits)** investigates one of philosophy’s most urgent intersections: **what makes someone a “person” who persists across time, and how do lived experiences of bodily and cognitive disability expose hidden ableist assumptions inside classical metaphysics, bioethics, political philosophy, and epistemology?** Moving from canonical accounts of personal identity (*John Locke, Derek Parfit, Christine Korsgaard*) to foundational disability philosophy (*Eva Feder Kittay, Christine Wieseler, Anita Silvers, Shaun Gallagher, Lennard J. Davis, Susan Wendell, Hilde Lindemann*) and contemporary theories of recognition and epistemic justice (*Charles Taylor, Miranda Fricker*), the course unites metaphysics, phenomenology, ethics, and political theory.
 
 ### Why It Matters
@@ -28,7 +32,22 @@ Consider four high-stakes philosophical problems that animate DSE 68: *(1)* If *
 
 ### Unit 1: Metaphysics of Personal Identity
 
+#### Start Here — In Simple English (Basics)
+Imagine waking up tomorrow with your mind and memories inside someone else’s body—who would you really be, and who should get blamed for things you did yesterday? This unit introduces three classic answers to what keeps a person unified across time. John Locke says it is shared consciousness and moral accountability. Derek Parfit breaks identity down into overlapping psychological connections, arguing that strict one-to-one identity isn’t even what matters in survival. Christine Korsgaard flips the perspective entirely: you aren’t just passively inspecting old memories—you forge yourself into one unified person every time you decide how to act.
+
 Examines classical and contemporary accounts of personhood and persistence across time through **John Locke (1694)** (*An Essay Concerning Human Understanding*, Book II, Ch. 27: *“Identity and Diversity”*), **Derek Parfit (1984)** (*Reasons and Persons*, Part III, Chs. 10–12), and **Christine Korsgaard (2009)** (*Self-Constitution*, Ch. 1: *“The Problem of Personal Identity”*).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Locke, J. (1694). Identity and Diversity (Essay Concerning Human Understanding, II.27).**
+  - *In Simple English:* John Locke separates your body ("man") from your "person." Imagine a Prince’s memories waking up inside a Cobbler’s body: he looks like the Cobbler, yet morally he IS the Prince! For Locke, "person" is a legal-moral label tied to conscious self-awareness stretching back through time—not soul-stuff or flesh.
+  - *Deeper Philosophical Point:* Locke pioneers sortal relativity of identity (mass of matter vs. living organism vs. forensic person), grounding personal persistence in reflective self-appropriation across time. Yet his equation of personhood with reflective rationality inadvertently supplies the philosophical wedge later used to rank cognitively disabled humans as "men" lacking full "personhood."
+- **Parfit, D. (1984). Reasons and Persons (Part III, Chs. 10–12).**
+  - *In Simple English:* Suppose a Star-Trek teletransporter accidentally duplicates you, leaving two healthy people with all your memories! You can’t strictly be identical to BOTH—yet does having a backup mean you died? Derek Parfit says no: what matters in survival isn’t a mysterious "soul-tag," just overlapping memories, values, and mental links (Relation R).
+  - *Deeper Philosophical Point:* Parfit defends Psychological Reductionism (no non-physical "Further Fact" beyond brain and psychological continuity), resolves Reid’s transitivity objection by distinguishing direct connectedness from overlapping continuity, and uses fission cases to prove numerical identity is separable from what rationally matters in survival.
+- **Korsgaard, C. (2009). Self-Constitution (Ch. 1: The Problem of Personal Identity).**
+  - *In Simple English:* While Parfit looks at a person from the outside like a scrapbook of memories, Christine Korsgaard steps inside the driver’s seat: when you must choose what to do right now, you cannot walk in two directions at once! Making promises, committing to plans, and governing one body actively builds you into a unified person.
+  - *Deeper Philosophical Point:* Korsgaard shifts identity from passive third-person metaphysics to the first-person practical standpoint: synchronic and diachronic unity are normative achievements forced by the necessity of action inside one body. However, her Kantian ideal of autonomous self-constitution faces sharp disability-ethics scrutiny regarding non-reflective or fluctuating agency.
 
 #### John Locke (1694): Forensic Personhood & The Psychological Consciousness Criterion `[Basic]`
 *Primary Source:* John Locke (1694), An Essay Concerning Human Understanding, Book II, Ch. 27
@@ -101,7 +120,25 @@ Examines classical and contemporary accounts of personhood and persistence acros
 
 ### Unit 2: Personhood and Disability Identity
 
+#### Start Here — In Simple English (Basics)
+Once you learn Locke’s and Korsgaard’s standards for personhood—sharp memory, self-reflection, solo decision-making—a deeply troubling question appears: what happens to people with profound cognitive disabilities, or those whose minds and bodies work outside textbook norms? In this unit, disability philosophers push back hard. Eva Feder Kittay argues that moral dignity comes from belonging in human relationships of love and care, not passing an IQ test. Anita Silvers rejects treating disability as a broken deviation from "normal" biology, Christine Wieseler shows how stigma threatens disabled selfhood, and Shaun Gallagher proves wheelchairs, aids, and caregivers literally extend the mind and agency.
+
 Tests classical personhood and agency theories against bodily and cognitive disability through **Eva Feder Kittay (2005)** (*“At the Margins of Moral Personhood”*), **Christine Wieseler (2015)** (*“Personal Identity and the Disabled Self”*), **Anita Silvers (1998/2022)** (*“A Fatal Attraction to Normalizing”*), and **Shaun Gallagher (2019)** (*“The Extended Mind and Disability”*).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Kittay, E. F. (2005). At the Margins of Moral Personhood.**
+  - *In Simple English:* Some bioethicists claim humans with severe cognitive impairments lack the reasoning needed for full moral rights—comparing them uncomfortably to non-human animals. Writing with deep personal insight as a mother, Eva Feder Kittay demolishes that view: our moral worth grows out of care, vulnerability, and human relationships, not solo brainpower.
+  - *Deeper Philosophical Point:* Kittay exposes how Lockean/Kantian capacity thresholds smuggle ableist rationalism into moral status. She defends relational personhood grounded in universal human dependency and ethical care—arguing that profound cognitive disability leaves moral equality fully intact without appealing to speciesism.
+- **Wieseler, C. (2015). Personal Identity and the Disabled Self.**
+  - *In Simple English:* When someone becomes disabled, people often sigh, "She isn’t herself anymore," as if a wheelchair or chronic pain erases who you are. Christine Wieseler challenges classic identity theories that ignore how bodies live in social worlds, showing how disabled people craft authentic, continuous selves through—not despite—their changing embodied experience.
+  - *Deeper Philosophical Point:* Wieseler critiques both narrow psychological-continuity theories and non-disabled phenomenological assumptions of effortless, transparent bodily agency, demonstrating how acquired or congenital impairment and ableist social reception reshape narrative self-understanding without fracturing genuine personal identity or moral selfhood across time.
+- **Silvers, A. (1998/2022). A Fatal Attraction to Normalizing.**
+  - *In Simple English:* Why are stairs "normal" and ramps "special accommodations"? Anita Silvers reveals a quiet trick: society calls healthy-twentysomething biology "species-typical normal function" and treats everything else as a defect needing fixing. Once you spot that bias, you see how much disability is engineered by unfriendly architecture and social rules, not just bodies.
+  - *Deeper Philosophical Point:* Silvers dismantles normalizing models of bioethics and justice (such as Norman Daniels’ reliance on Boorse’s species-typical functioning), showing how statistical averages get silently turned into moral norms that misclassify environmental exclusion as intrinsic biological misfortune.
+- **Gallagher, S. (2019). The Extended Mind and Disability.**
+  - *In Simple English:* Nobody calls eyeglasses "cheating" at thinking, yet people often treat wheelchairs, communication boards, or support workers as signs of helplessness. Shaun Gallagher uses "extended mind" philosophy to show that tools, habits, and supportive environments aren’t crutches outside the self—they are real working parts of human thinking and action.
+  - *Deeper Philosophical Point:* Drawing on 4E cognition (embodied, embedded, enacted, extended), Gallagher refutes skull-bound individualism: assistive devices, physical accessibility, and care networks constitutively scaffold disabled agency and cognitive functioning, making inaccessible environments a literal truncation of the extended self.
 
 #### Eva Feder Kittay (2005): Relational Moral Personhood vs. Cognitive-Capacity Thresholds `[Basic]`
 *Primary Source:* Eva Feder Kittay (2005), "At the margins of moral personhood", Ethics, 116(1), 100–131
@@ -173,7 +210,25 @@ Tests classical personhood and agency theories against bodily and cognitive disa
 
 ### Unit 3: Disability Politics & Identity
 
+#### Start Here — In Simple English (Basics)
+If disability isn’t just a private medical problem, how should disabled people organize politically and claim identity? Wait—there’s a surprising catch! Unlike some cultural groups, "disability" covers wildly different experiences: blindness, chronic fatigue, autism, aging—and anyone can join at any moment! Does grouping under one rigid minority label help win rights, or trap people inside stereotypes? Susan Wendell explores how society fears illness and rejects imperfect bodies. Lennard Davis boldly announces "dismodernism"—treating human vulnerability as universal rather than a minority trait—while Anita Silvers untangles boundary puzzles and Hilde Lindemann shows how "counterstories" repair identities damaged by stigma.
+
 Explores the politics of embodiment, group classification, and damaged moral identities through **Susan Wendell (1996)** (*The Rejected Body*, Chs. 3 & 7), **Lennard J. Davis (2002)** (*“The End of Identity Politics and the Beginning of Dismodernism”*), **Anita Silvers** (*“People with Disabilities: Who Are We? Who Are We Not?”*), and **Hilde Lindemann (2001)** (*Damaged Identities, Narrative Repair*, Ch. 2).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Davis, L. J. (2002). The End of Identity Politics and the Beginning of Dismodernism.**
+  - *In Simple English:* Classic identity politics asks everyone to march under fixed group labels. Lennard Davis argues disability breaks that mold because NO body is permanently independent or flawless! Instead of fighting as one tiny minority, "dismodernism" invites society to design everything around universal human vulnerability and shared interdependence.
+  - *Deeper Philosophical Point:* Davis critiques essentialist identity politics for inheriting Enlightenment myths of autonomous, stable subjects. His "dismodernism" proposes disability not as a bounded minority identity, but as the postmodern paradigm of incomplete, prosthetically aided, interdependent embodiment requiring universal structural access.
+- **Wendell, S. (1996). The Rejected Body (Chs. 3 & 7).**
+  - *In Simple English:* Modern culture worships youth, energy, and total control—treating aging, pain, and weakness as embarrassing failures to hide away. Susan Wendell explains how both physical barriers and cultural fear of "the rejected body" construct disability, while urging us not to pretend chronic pain vanishes even in a perfectly accessible city.
+  - *Deeper Philosophical Point:* Wendell bridges social-constructionist analysis (Ch. 3) with feminist phenomenology of chronic illness (Ch. 7): while inaccessible structures produce social disability, real bodily suffering and limitation resist pure social reduction—demanding an epistemology that honors bodily vulnerability rather than mythologizing total somatic control.
+- **Silvers, A. People with Disabilities: Who Are We? Who Are We Not?**
+  - *In Simple English:* Who counts as "disabled"—someone with mild nearsightedness, depression, or only visible mobility impairments? Anita Silvers walks through the messy boundary puzzles facing courts and movements alike: defining the group too narrowly leaves needy people out, while defining it too vaguely weakens protections against real discrimination.
+  - *Deeper Philosophical Point:* Silvers analyzes the legal and philosophical classification dilemmas of disability solidarity—navigating tension between biological impairment criteria, stigma-based identity, and functional limitation models—warning against both rigid essentialist gatekeeping and overly broad definitions that dilute civil-rights protections against systemic discrimination.
+- **Lindemann, H. (2001). Damaged Identities, Narrative Repair (Ch. 2).**
+  - *In Simple English:* If everyone around you tells stories treating disabled people as tragic, childish, or helpless, you may start doubting yourself too! Hilde Lindemann calls that "infiltrated consciousness." Her cure is "counterstories"—bold new narratives told by communities that push back against degrading stereotypes and restore a person’s confidence as a moral agent.
+  - *Deeper Philosophical Point:* Lindemann develops a narrative theory of relational identity: oppressive "master narratives" inflict identity damage both externally (blocking social opportunity) and internally (infiltrated consciousness, where marginalized people internalize degrading stories), requiring collective counterstories that re-authorize damaged groups as trustworthy, self-respecting moral actors.
 
 #### Susan Wendell (1996): The Social Construction of Disability & The Rejected Body (Chs. 3 & 7) `[Basic]`
 *Primary Source:* Susan Wendell (1996), The Rejected Body, Chs. 3 & 7
@@ -245,7 +300,22 @@ Explores the politics of embodiment, group classification, and damaged moral ide
 
 ### Unit 4: Recognition and Epistemic Injustice
 
+#### Start Here — In Simple English (Basics)
+Imagine telling a doctor you are in severe pain—or explaining to a manager what accommodations you need—and watching them smile politely and ignore every word because they assume disabled people are confused or overly emotional. In this final unit, two powerhouse political philosophers explain why that hurts so deeply. Charles Taylor shows that our sense of who we are grows through dialogue with others: being ignored or demeaned ("misrecognition") actively wounds identity. Miranda Fricker calls the knowledge side of that wound "testimonial injustice"—when prejudice lowers a speaker’s believability before she even finishes her sentence.
+
 Examines how identity, dignity, and knowledge intersect in social and political life through **Charles Taylor (1992)** (*The Politics of Recognition*) and **Miranda Fricker (2007)** (*Epistemic Injustice*, Chs. 1–2: social power, identity power, and testimonial injustice).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Fricker, M. (2007). Epistemic Injustice (Chs. 1–2).**
+  - *In Simple English:* When prejudice makes listeners doubt someone’s word—not because she gave bad evidence, but because of who she is—Miranda Fricker calls it "testimonial injustice." Discounting a disabled person’s testimony about pain or consent doesn’t just cause practical harm; it insults her dignity as a thinker and knower.
+  - *Deeper Philosophical Point:* Fricker defines identity power (operating silently through shared social stereotypes without explicit coercion) and distinguishes credibility excess from systematic testimonial injustice—an identity-prejudicial credibility deficit powered by "tracker prejudices" that follow marginalized knowers across medical, legal, and everyday domains.
+- **Taylor, C. (1992). The Politics of Recognition — Part I: Dialogical Identity & Equal Dignity.**
+  - *In Simple English:* Nobody discovers who they are inside an empty cave—we grow into ourselves through conversation, love, and feedback from people around us. Charles Taylor explains that once old class hierarchies collapsed, modern politics demanded "equal dignity": treating every human being with the exact same basic respect and universal rights.
+  - *Deeper Philosophical Point:* Taylor grounds political recognition in a dialogical ontology of selfhood: because identity is co-authored through intersubjective exchange with significant others, historical shifts from unequal honor to universal dignity set the stage for modern demands for equal public standing.
+- **Taylor, C. (1992). The Politics of Recognition — Part II: Politics of Difference & Misrecognition.**
+  - *In Simple English:* Wait: sometimes "treating everyone identically" secretly favors the majority—like building only stairs and calling them "neutral"! Charles Taylor’s "politics of difference" insists true respect means recognizing and accommodating distinct identities and needs, because persistent misrecognition traps groups inside demeaning, self-limiting mirrors.
+  - *Deeper Philosophical Point:* Taylor contrasts difference-blind liberalism (Politics of Equal Dignity) with the Politics of Difference: seemingly neutral universal norms frequently mask dominant-group standards (such as able-bodied or majority-cultural defaults), making active public recognition and accommodation indispensable against identity harm.
 
 #### Charles Taylor (1992): Dialogical Identity, Misrecognition & The Politics of Difference `[Basic]`
 *Primary Source:* Charles Taylor (1992), The Politics of Recognition

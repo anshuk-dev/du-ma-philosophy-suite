@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Embodied-Enactive Cognition',
   guideWords: 'SCAFFOLDING — ENACTION — SENSORIMOTOR — GROUNDING',
   orientation: {
+    simpleOverview:
+      'When you figure out a tricky jigsaw puzzle, you do not just stare at the pieces and solve it purely inside your head—you pick pieces up, rotate them with your fingers, and try fits on the table. Traditional philosophy treated the mind like an isolated computer locked inside the skull, feeding on symbols. This course introduces a major shift: embodied and enactive cognition. It shows how thinking depends on having a living body moving through a real environment. Across four units, we discover how our brains lean on tools and surroundings, how seeing is really an active skill of exploring, how even abstract math grows out of bodily metaphors, and where critics push back.',
     whatIsIt:
       '**Embodied–Enactive Cognition (`DU DSE 33`, CBCS `PHIL 428`, 4 Credits)** investigates one of the most decisive paradigm shifts in contemporary philosophy of mind and cognitive science: **Is cognition a disembodied, skull-bound computation over abstract internal symbols, or is mind constitutively rooted in living bodily autonomy, environmental scaffolding, sensorimotor exploration, and grounded conceptual simulation?** Moving systematically from **Andy Clark’s (1997, *Being There* Chs. 1–3)** action-oriented, externally scaffolded brain and **Varela, Thompson & Rosch’s (1991, *The Embodied Mind* Chs. 1 & 8)** synthesis of **enactive structural coupling**, phenomenology (**Merleau-Ponty 1962**), and **Buddhist *śūnyatā***, through **Evan Thompson’s (2011)** **Radical Embodiment** (`autopoiesis, precarious living autonomy, and the body–body problem`), the course next turns to **Enactive Perception** (**O’Regan & Noë 2001**; **Noë 2004**; **Clark 2006**), **Embodied Abstraction and Mathematics** (**Barsalou 2003**; **Núñez 2006/2008**), and finally rigorous **Disembodied & Pluralist Critiques** (**Mahon & Caramazza 2008**; **Dove 2011**).',
     whyItMatters:
@@ -58,6 +60,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Foundations of Embodied Cognition',
       whatThisUnitCovers:
         'Examines the foundational break with disembodied classical cognitivism across **Andy Clark’s (`1997`, *Being There* Chs. 1–3)** action-oriented, externally scaffolded mind, **Varela, Thompson & Rosch’s (`1991`, *The Embodied Mind* Chs. 1 & 8)** enactive structural coupling and dialogue with **Husserl / Merleau-Ponty (`1962`)** and **Buddhist *śūnyatā***, and **Evan Thompson’s (`2011`)** **Radical Embodiment** (`autopoiesis, precariousness, and life–mind continuity`).',
+      simpleIntro:
+        'If you write a shopping list on your phone or count on your fingers, where does your thinking happen? Does it stay strictly inside your skull, or does your mind ’leak’ out into your hands, notebooks, and surroundings? This unit lays the groundwork for embodied cognition. We examine how the brain constantly offloads work onto the body and environment, how living organisms bring forth a meaningful world through ongoing interaction rather than passively copying it, and why understanding a living body’s self-maintenance changes the classic mind–body puzzle.',
+      readingGuides: [
+        {
+          citation: 'Clark (1997), Being There, Chs. 1–3',
+          simpleTakeaway:
+            'Clark shows that smart behavior is not just deep inner calculation; it is a messy partnership between brain, body, and world. Just as a cook arranges ingredients on a counter so she doesn’t have to memorize every step, humans use notebooks, tools, and physical space as scaffolding that makes thinking faster and easier.',
+          deepInsight:
+            'Clark challenges classical GOFAI internalism with the principle of ’leaky minds’ and ’epistemic action’—bodily moves performed to simplify cognitive computation rather than execute plans already computed. By foregrounding real-time sensorimotor loops and external environmental scaffolding, he shifts explanation from central representations to dynamic brain-body-world coupling.',
+        },
+        {
+          citation: 'Varela, Thompson & Rosch (1991), The Embodied Mind, Chs. 1 & 8',
+          simpleTakeaway:
+            'Rather than treating the brain like a camera snapping pictures of a pre-made world, these authors argue that creatures and environments shape each other together. Like a trail appearing only because people keep walking on the grass, perception and meaning are ’enacted’ through living activity—an idea they connect to Buddhist non-self insights.',
+          deepInsight:
+            'Varela, Thompson, and Rosch introduce ’enaction’ via biological structural coupling, rejecting both objectivist realism and subjectivist idealism. Drawing on Merleau-Ponty and Madhyamaka Buddhism (sunyata, emptiness of intrinsic essence), they argue cognition lacks an absolute inner or outer ground, emerging relationally from embodied history.',
+        },
+        {
+          citation: 'Thompson (2011), Radical Embodiment',
+          simpleTakeaway:
+            'Thompson argues that mind is not merely housed in a body like a driver in a car; mental life grows out of the very struggle of a living body to keep itself alive. Because organisms must constantly feed, protect, and rebuild themselves, everything they notice automatically matters to them—giving rise to feeling and meaning.',
+          deepInsight:
+            'Thompson distinguishes mild embodiment (bodily formatting of representations) from radical embodiment rooted in autopoiesis—self-producing biological organization under precarious conditions. He reframes the classic mind-body problem into Hanna and Thompson’s ’body-body problem’: how lived, feeling subjectivity relates to the physical, self-organizing living organism.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -200,6 +227,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Enactive Perception',
       whatThisUnitCovers:
         'Develops the **Sensorimotor Contingency (`SMC`) theory of vision and perceptual consciousness** (**O’Regan & Noë 2001**), **Alva Noë’s (`2004`, *Action in Perception*)** enactive treatment of **perceptual presence and constancy**, and **Andy Clark’s (`2006`, *Psyche*)** three empirical-neuroscientific challenges (`ventral/dorsal visual dissociation, fine-grained motor sensitivity, and internal representation`).',
+      simpleIntro:
+        'Open your eyes and look around a room: everything feels crisp and complete, yet your eyes only focus sharply on a tiny spot at a time and blink every few seconds. How can seeing feel so effortless and full? This unit explores the ’enactive’ view of perception. Instead of building a detailed 3D movie inside your head, maybe seeing is more like feeling a bottle in the dark with your fingertips—an active skill of knowing how sights change whenever you turn your head or move your eyes. We also examine sharp objections to this daring idea.',
+      readingGuides: [
+        {
+          citation: 'O’Regan & Noë (2001); Noë (2004); Clark (2006)',
+          simpleTakeaway:
+            'O’Regan and Noë compare vision to tapping a cane: you don’t need a full inner picture because the world itself sits right there as outside memory, ready whenever you glance. Noë adds that we experience whole objects because we tacitly know how they shift as we move. Clark challenges whether sensorimotor skills alone explain every visual feeling.',
+          deepInsight:
+            'O’Regan and Noë ground perceptual awareness in mastery of sensorimotor contingencies (SMCs)—lawful ways sensory input co-varies with bodily movement—explaining change blindness and perceptual presence. Noë generalizes this to perceptual constancy, while Clark’s ’Vision as Dance?’ presses three objections regarding offline imagery, subtle neural bottlenecks, and subpersonal representation.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -341,6 +379,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Embodied Grounding: Concepts & Mathematics',
       whatThisUnitCovers:
         'Tests whether embodied cognition can scale upward from sensorimotor perception (`Unit 2`) to **abstract concepts and formal mathematics** via **Lawrence Barsalou’s (`2003`)** **Abstraction in Perceptual Symbol Systems (`PSS`)** and **Rafael Núñez’s (`2006/2008`)** **Embodied Mathematics** (`image schemas, conceptual metaphors, fictive motion, gesture, and the Basic Metaphor of Infinity`), alongside **Dreyfus (`2002`)** and **Chemero (`2009`)**.',
+      simpleIntro:
+        'Using our hands makes sense when we catch a ball or peel an orange—but what about purely abstract thoughts like ’justice,’ ’democracy,’ or ’infinity’? Surely math and concepts happen far away from muscles and senses? This unit challenges that assumption. We explore how the brain may understand abstract ideas by running quiet, miniature replays of past sights, sounds, and movements, and how mathematicians rely on everyday bodily experiences—like walking along a path or stacking objects—to invent concepts like negative numbers and infinite sets.',
+      readingGuides: [
+        {
+          citation: 'Barsalou (2003); Núñez (2006/2008)',
+          simpleTakeaway:
+            'Barsalou argues that concepts are not dry dictionary definitions stored in the brain; thinking about a ’chair’ lightly reactivates the feel of sitting and seeing wood. Núñez shows that even pure mathematics grows from bodily metaphors and hand gestures—like imagining numbers as steps along a path or stretching a repeating task toward infinity.',
+          deepInsight:
+            'Barsalou’s Perceptual Symbol Systems (PSS) accounts for abstraction, property verification, and conceptual combination via multimodal neural simulators rather than amodal symbol manipulation. Núñez extends Lakoff and Núñez’s conceptual metaphor framework to mathematics, introducing the Basic Metaphor of Infinity (BMI) while testing radical anti-representationalist boundaries.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -482,6 +531,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Critiques of Embodiment',
       whatThisUnitCovers:
         'Critically interrogates the empirical and philosophical limits of strong embodiment via **Bradford Z. Mahon & Alfonso Caramazza’s (`2008`)** neuropsychological critique (`secondary spreading activation vs. constitutive embodiment` and **Grounding by Interaction**) and **Guy Dove’s (`2011`)** **Representational Pluralism** (`combining embodied modal simulation with dis-embodied amodal/linguistic symbols`), integrated with **Kiverstein & Miller (`2015`)**, **Prinz (`2008`)**, **Chemero (`2009`)**, and **Garzón & Keijzer (`2011`)**.',
+      simpleIntro:
+        'Once an exciting idea catches on, good philosophers ask: has it gone too far? Sure, picking up a hammer wakes up motor areas in your brain—but does that prove your concept of a hammer actually consists in muscle movements, or do brain areas simply chatter with one another? This final unit examines tough criticisms of embodied cognition. We look at arguments that abstract symbols still play a vital role alongside bodily feelings, how language itself acts as an external tool we think with, and whether pure bodily interaction can ever explain conscious awareness by itself.',
+      readingGuides: [
+        {
+          citation: 'Mahon & Caramazza (2008); Dove (2011)',
+          simpleTakeaway:
+            'Mahon and Caramazza argue that motor areas lighting up when we read ’kick’ doesn’t prove thinking is bodily—just as smelling baking bread makes your mouth water, an abstract idea may simply trigger nearby movement areas. Dove suggests a middle path: our minds use both bodily experiences and abstract, language-based symbols together.',
+          deepInsight:
+            'Mahon and Caramazza advance the ’spreading activation’ critique, proposing ’grounding by interaction’ where abstract conceptual content remains distinct from downstream sensorimotor resonance. Dove defends representational pluralism, arguing that natural language supplies ’dis-embodied’ symbolic media essential for abstract thought, bridging classical and embodied paradigms.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

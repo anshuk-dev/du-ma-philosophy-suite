@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Existential Philosophy and Therapeutic Practice',
   guideWords: 'AUTHENTICITY — GIVENS — ENCOUNTER',
   orientation: {
+    simpleOverview:
+      'Why do moments of freedom—graduating, changing careers, or facing a major loss—often trigger sudden dread rather than relief? Existential Philosophy and Therapeutic Practice connects big European thinkers like Kierkegaard, Sartre, and Heidegger directly to the real counselling room. Instead of treating anxiety or emptiness purely as a brain glitch to silence, existential therapy treats them as honest signals that you are wrestling with life’s deepest realities: mortality, freedom, loneliness, and the search for meaning. In Unit 1, you explore core pillars from Viktor Frankl, Rollo May, and Irvin Yalom, alongside reflective dialogues and journaling. In Unit 2, you practice concrete therapeutic skills—deep listening, Emmy van Deurzen’s four-world assessment, working gently with silence and paradox, and ethical peer-triad supervision.',
     whatIsIt:
       '**Existential Philosophy and Therapeutic Practice (`DU SBC 7`, CBCS PHIL 441, 2 Credits)** bridges **19th–20th century European existential ontology** (`Kierkegaard, Nietzsche, Heidegger, Sartre`) with **applied clinical psychotherapy and experiential counselling craft** (`Viktor Frankl, Rollo May, Irvin Yalom, Emmy van Deurzen`). Rather than treating despair, anxiety, or alienation solely as biochemical glitches to medicate away, SBC 7 explores how human distress frequently arises when an embodied agent confronts the **ineliminable structures of human existence**—finitude, freedom, isolation, and the burden of creating meaning—and teaches students concrete relational micro-skills, phenomenological assessment, and triad supervision.',
     whyItMatters:
@@ -58,6 +60,73 @@ const suite: CourseStudySuite = {
       unitTitle: 'Philosophical Foundations of Existential Therapy: Core Themes and Therapeutic Processes',
       whatThisUnitCovers:
         'Traces existential psychotherapy’s philosophical lineage (**Kierkegaard, Nietzsche, Heidegger, Sartre** `2007, pp. 17–55`; **Betty Cannon 1991**), distinguishes philosophical ontology from clinical psychotherapy, and examines the core existential frameworks of **Viktor Frankl** (`2006, pp. 65–96`), **Irvin Yalom** (`1980, pp. 3–42`), **Rollo May** (`1983, pp. 23–52`), and **Emmy van Deurzen**, culminating in presence and authenticity in the therapeutic encounter.',
+      simpleIntro:
+        'Most therapy asks how to fix broken childhood habits or quiet anxious thoughts. Existential therapy pauses and asks a deeper question: what if your uneasiness is not a malfunction at all, but an honest wake-up call about being alive? Jean-Paul Sartre reminds us that unlike a paper-cutter designed for one job, humans exist first and define who we are through our choices—which makes freedom feel dizzying. Viktor Frankl shows how purpose sustains survival even in the darkest trauma, while Irvin Yalom and Rollo May trace how facing death, isolation, freedom, and meaninglessness shapes human struggle and healing.',
+      readingGuides: [
+        {
+          citation: 'Sartre (2007), Existentialism Is a Humanism (pp. 17–55)',
+          simpleTakeaway:
+            'Unlike a smartphone built with an instruction manual beforehand, humans arrive on earth first and write our own meaning through what we choose to do—what Sartre calls "existence precedes essence." That freedom brings real anguish because we cannot blame fate or excuse ourselves with "I had no choice" (bad faith). Every choice says what we think humans ought to be.',
+          deepInsight:
+            'Sartre defends existentialism against charges of quietism and relativism by articulating radical human freedom ("existence precedes essence"), responsibility, anguish, and bad faith (mauvaise foi). Bridging philosophy and clinical metatheory (as extended in Betty Cannon’s Sartrean psychoanalysis), Sartre frames neurotic defense as flight from freedom rather than deterministic drive conflict.',
+        },
+        {
+          citation: 'Frankl (2006), Man’s Search for Meaning (pp. 65–96)',
+          simpleTakeaway:
+            'Surviving Nazi concentration camps taught psychiatrist Viktor Frankl a profound truth: when everything else is stripped away, humans can still choose their attitude toward suffering. Instead of chasing endless pleasure or power, we need a genuine "will to meaning"—found through work, love, or quiet courage—otherwise an empty "existential vacuum" creeps in.',
+          deepInsight:
+            'Frankl grounds logotherapy in the "will to meaning" as humanity’s primary motivational force, contrasting it with Freudian pleasure and Adlerian power drives. Diagnosing modern "existential vacuum" and noögenic neurosis, he distinguishes tragic optimism from denial, showing how meaning is discovered through creative, experiential, and attitudinal values even under extreme suffering.',
+        },
+        {
+          citation: 'Yalom (1980), Existential Psychotherapy (pp. 3–42)',
+          simpleTakeaway:
+            'Every human being—whether in therapy or not—quietly collides with four inescapable facts of life: we will die, we are responsible for our choices, we are ultimately alone inside our own skin, and the universe hands us no guaranteed meaning. Yalom shows how deep psychological anxiety often grows out of dodging these four "ultimate concerns."',
+          deepInsight:
+            'Yalom systematizes existential psychotherapy as a dynamic conflict model analogous to psychoanalysis, yet driven by confrontation with four "ultimate givens"—death, freedom, isolation, and meaninglessness—rather than repressed instinctual drives. Pages 3–42 establish how unconscious defenses against existential anxiety generate everyday clinical symptoms.',
+        },
+        {
+          citation: 'May (1983), The Discovery of Being (pp. 23–52)',
+          simpleTakeaway:
+            'When therapists reduce a suffering person to a checklist of symptoms or a broken machine, something vital gets lost. Rollo May insists therapy starts with genuine human presence: sitting beside someone’s fear of losing meaning (ontological anxiety) without rushing to slap a quick label on it, helping them reclaim their own voice and vitality.',
+          deepInsight:
+            'May introduces European existential phenomenology (Kierkegaard, Heidegger, Binswanger) into American clinical psychology, critiquing reductive medicalized and behaviorist models. Distinguishing normal "ontological anxiety"—the tension inherent in growth and confronting non-being—from crippling neurotic anxiety, he anchors healing in authentic presence and personal agency.',
+        },
+        {
+          citation: 'Practical Activity 1: Reflective Dialogue on Authentic Existence',
+          simpleTakeaway:
+            'What does "being yourself" really mean when friends, family, and social media constantly pull you in different directions? In this open group dialogue, students move past abstract slogans to share concrete moments where they felt either genuinely true to themselves or pressured into playing a false script.',
+          deepInsight:
+            'Translating Heideggerian Eigentlichkeit (authenticity) and Sartrean mauvaise foi into experiential inquiry, this guided dialogue trains learners to distinguish conformist social absorption (das Man) from self-authored commitment, sharpening phenomenological self-awareness prior to clinical interviewing.',
+        },
+        {
+          citation: 'Practical Activity 2: Discussion of Case Vignettes & Historical Backgrounds',
+          simpleTakeaway:
+            'Real clients rarely walk into therapy saying, "I have an existential crisis"—they talk about insomnia, breakup panic, or feeling numb at work. Reading realistic case stories alongside historical therapy examples helps you spot the deeper questions of mortality, regret, or freedom hiding underneath everyday complaints.',
+          deepInsight:
+            'Analyzing clinical vignettes alongside the European-American lineage of existential psychotherapy builds diagnostic fluency: learners practice differentiating existential-phenomenological formulation from purely biomedical or behavioral symptom-tracking while respecting cultural and historical context.',
+        },
+        {
+          citation: 'Practical Activity 3: Role-Plays on Responsibility & Decision-Making',
+          simpleTakeaway:
+            'It is easy to nod when reading Sartre, yet far harder when a friend begs you to tell them what career or partner to pick! Through safe role-plays, students practice resisting the urge to rescue or give bossy advice—instead helping someone own their own decision and its tradeoffs.',
+          deepInsight:
+            'These structured role-plays operationalize existential responsibility in clinical interaction, demonstrating how therapists gently challenge determinism and externalizing excuses without becoming judgmental, thereby preserving client autonomy and facilitating courageous choice-making.',
+        },
+        {
+          citation: 'Practical Activity 4: Reflective Journaling — "My Most Significant Life Choice"',
+          simpleTakeaway:
+            'Before sitting beside another person’s tough crossroads, you need to understand your own. Writing privately about a turning-point choice you once made—what you risked, what doors closed forever, and how it shaped you—builds honest self-knowledge and real empathy for clients facing uncertainty.',
+          deepInsight:
+            'Using autobiographical phenomenological reflection, this exercise confronts learners firsthand with the interplay of freedom, limitation, guilt, and irreversibility in lived decision-making—preventing intellectualized detachment when encountering clients’ existential dread.',
+        },
+        {
+          citation: 'Practical Activity 5: Practicing Micro-Skills (Active Listening & Socratic Questioning)',
+          simpleTakeaway:
+            'Good therapists do not interrupt with quick fixes; they listen so carefully that clients finally hear themselves think. In pairs, you practice mirroring feelings accurately and asking gentle, open-ended Socratic questions—like "What makes this matter so deeply to you?"—that open new space instead of shutting conversation down.',
+          deepInsight:
+            'Integrating Carl Rogers’s empathic attunement with Socratic elenchus, this micro-skill drill trains phenomenological bracketing (epoché): suspending premature clinical interpretation so open-ended inquiry draws out the client’s implicit worldview and unexamined assumptions.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -215,6 +284,66 @@ const suite: CourseStudySuite = {
       unitTitle: 'Techniques and Methodologies: Applied Practice and Supervision',
       whatThisUnitCovers:
         'Translates existential philosophy into practical clinical craft: phenomenological assessment of **“stuckness” across Emmy van Deurzen’s Four Worlds** (`2002, pp. 45–91`), relational micro-skills and **“fellow-traveler” immediacy** (`Irvin Yalom 2002, pp. 1–50`), core techniques (**silence, metaphor, confrontation, paradox**), integration with other modalities (`Cooper 2016`), **triad practicum & group supervision**, and ethical navigation of existential crises (`Laing, Camus, Beauvoir`).',
+      simpleIntro:
+        'Understanding existential philosophy in your head is only half the journey; sitting across from a hurting human being takes steady presence, tact, and practical craft. Emmy van Deurzen maps how people get stuck across four overlapping dimensions of life—body and surroundings, relationships, inner self-image, and ultimate beliefs. Irvin Yalom strips away the stiff white-coat doctor pose, urging therapists to meet clients warmly as "fellow travelers" sharing the same fragile human journey. Alongside these two texts, six hands-on practicum activities develop triad counselling, video reflection, deep silence, and ethical supervision.',
+      readingGuides: [
+        {
+          citation: 'van Deurzen (2002), Existential Counselling and Psychotherapy in Practice (pp. 45–91)',
+          simpleTakeaway:
+            'Why does someone feel totally stuck even when life looks fine on paper? Emmy van Deurzen maps human living onto four connected worlds: physical health and surroundings (Umwelt), social relationships (Mitwelt), private inner identity (Eigenwelt), and guiding values or spiritual beliefs (Überwelt). Exploring all four helps therapist and client spot exactly where life feels blocked.',
+          deepInsight:
+            'van Deurzen operationalizes Binswanger’s fourfold dimensional ontology (Umwelt, Mitwelt, Eigenwelt, Überwelt) into a structured existential assessment framework. Rather than pathologizing emotional pain, she teaches practitioners to map paradoxes, polarities, and values-conflicts across all four domains of lived existence.',
+        },
+        {
+          citation: 'Yalom (2002), The Gift of Therapy (pp. 1–50)',
+          simpleTakeaway:
+            'Forget the cold, silent analyst sitting behind a clipboard pretending to have life all figured out. Yalom warmly advises new therapists to treat clients as "fellow travelers" facing the same human uncertainties, pay close attention to what happens right here in the room between them, and use honest self-disclosure carefully only when it helps the client grow.',
+          deepInsight:
+            'Yalom distills decades of clinical wisdom into accessible therapeutic principles: relational equality ("fellow travelers"), working in the "here-and-now" interpersonal immediacy of the session as a social microcosm, and disciplined transparency—subordinating rigid technique to genuine human encounter.',
+        },
+        {
+          citation: 'Practical Activity 1: Case Formulation & Presentation',
+          simpleTakeaway:
+            'How do you organize a client’s tangled story into a clear, compassionate picture without shrinking them to a diagnostic label? Presenting structured case formulations helps students weave together a person’s daily struggles, relationships, and deepest values so therapy stays focused, humane, and respectful.',
+          deepInsight:
+            'Moving beyond symptom-checklist categorization, learners synthesize phenomenological assessment (including van Deurzen’s four worlds) into coherent existential case formulations—identifying core existential givens, protective illusions, and emerging possibilities for authentic action.',
+        },
+        {
+          citation: 'Practical Activity 2: Dyadic Sessions on Presence & Deep Listening',
+          simpleTakeaway:
+            'Try sitting quietly with someone for three full minutes while really listening—no checking your watch, no planning your clever reply, no rushing to comfort them away from sadness. Dyadic practice builds calm emotional stamina so silence feels safe and welcoming rather than awkward.',
+          deepInsight:
+            'Pairwise practicum cultivates therapeutic presence (Dasein-with) and comfort with non-verbal silence, demonstrating how unhurried phenomenological attention allows unspoken grief, ambivalence, and bodily tension to surface without defensive therapist intervention.',
+        },
+        {
+          citation: 'Practical Activity 3: Video Analysis of Existential Therapy Sessions',
+          simpleTakeaway:
+            'Watching master therapists on video lets you hit pause and study every subtle turning point: notice when a gentle metaphor opens a tough conversation, when a well-timed question lands, or when a therapist steps back and lets an important silence breathe.',
+          deepInsight:
+            'Frame-by-frame observation of recorded clinical sessions links abstract theory to micro-interactional timing—evaluating how seasoned existential practitioners deploy confrontation, paradox, metaphor, and immediacy while maintaining relational safety.',
+        },
+        {
+          citation: 'Practical Activity 4: Triad Practice with Instructor Feedback',
+          simpleTakeaway:
+            'Working in groups of three—one speaker, one listener-therapist, and one careful observer—gives you immediate, encouraging feedback from real eyes in the room. With your instructor guiding nearby, you safely test techniques like gentle challenge or clarifying hidden values while building real confidence.',
+          deepInsight:
+            'Supervised triad simulations replicate real clinical complexity under controlled conditions, integrating immediate observer feedback on ethical boundaries, power dynamics, empathic resonance, and modality-specific existential interventions.',
+        },
+        {
+          citation: 'Practical Activity 5: Peer Supervision & Feedback Logs',
+          simpleTakeaway:
+            'No good therapist works alone in a bubble; talking honestly with peers prevents blind spots and burnout. Keeping structured feedback logs after practice sessions teaches you to catch when your own personal biases or anxieties get triggered—turning small mistakes into steady professional growth.',
+          deepInsight:
+            'Structured peer supervision and reflective logging institutionalize ethical self-monitoring and countertransference awareness, reinforcing that collaborative accountability is indispensable when working with crisis, suicidality, or extreme ontological distress.',
+        },
+        {
+          citation: 'Practical Activity 6: Reflective Paper — "My Existential Journey through the Course"',
+          simpleTakeaway:
+            'At the end of the term, you step back and write honestly about how these ideas touched your own life—what old assumptions got shaken, how your view of anxiety or purpose shifted, and how you want to listen to people differently going forward.',
+          deepInsight:
+            'This capstone synthesis integrates theoretical mastery with personal phenomenology, requiring students to evaluate how existential ontology, clinical methodology, and practicum experience reshaped their understanding of suffering, ethics, and therapeutic vocation.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',

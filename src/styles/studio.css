@@ -961,12 +961,174 @@ a:focus-visible {
 }
 
 .unit-card-body {
-  padding: 0 16px 14px;
+  padding: 14px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.simple-primer-box {
+  padding: 14px 16px;
+  border-radius: 11px;
+  background: var(--accent-primary-soft);
+  border: 1px solid var(--accent-primary-border);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.simple-primer-head {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--heading-font);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--accent-primary);
+}
+
+.syllabus-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.mini-glossary-wrap {
+  margin-top: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mini-glossary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.mini-glossary-card {
+  padding: 9px 11px;
+  border-radius: 9px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.mini-glossary-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 0.84rem;
+  color: var(--ink-primary);
+}
+
+.mini-glossary-lit {
+  font-size: 0.74rem;
+  color: var(--accent-primary);
+  font-style: italic;
+}
+
+.mini-glossary-desc {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.48;
+  color: var(--ink-secondary);
+}
+
+.syllabus-unit-official-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr);
+  gap: 12px;
+}
+
+.reading-guide-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.reading-guide-card {
+  padding: 11px 13px;
+  border-radius: 10px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.reading-guide-citation {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+  line-height: 1.4;
+}
+
+.reading-guide-notes {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed var(--border-hairline);
+}
+
+.syllabus-reader-block {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.syllabus-concept-stack {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  border-top: 1px solid var(--border-hairline);
-  padding-top: 12px;
+}
+
+.syllabus-arg-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.syllabus-concept-card {
+  padding: 14px 16px;
+  border-radius: 11px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.syllabus-concept-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.syllabus-concept-title {
+  margin: 0;
+  font-family: var(--heading-font);
+  font-size: 0.96rem;
+  font-weight: 650;
+  color: var(--ink-primary);
+}
+
+.syllabus-concept-layers {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
 }
 
 .keywords-row {
@@ -1981,6 +2143,9 @@ a:focus-visible {
   }
   .orientation-grid,
   .syllabus-meta-grid,
+  .mini-glossary-grid,
+  .syllabus-unit-official-grid,
+  .syllabus-arg-grid,
   .layer-grid-base,
   .surface-grid-2,
   .lexicon-grid,

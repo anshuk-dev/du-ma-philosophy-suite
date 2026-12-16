@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+How can a few vibrations in the air—spoken words like "Bring a white cow"—make a clear, unified picture pop into someone else’s mind? Classical Indian thinkers spent centuries debating this everyday miracle. This course explores India’s deepest philosophies of language. First, we look at how words carry literal, metaphorical, and suggested meanings, what a word actually points to (one individual, a shape, or a shared universal?), and what conditions turn random words into a meaningful sentence. Next, we compare Bhartrhari’s holistic view that meaning flashes all at once against the Buddhist claim that words work purely by exclusion. Finally, we study Dignaga’s radical critique of universals and Kumarila Bhatta’s fierce realist counterattack.
+
 **Indian Philosophy of Language (`DU DSE 26 / CBCS PHIL 315`, 4 Credits)** investigates classical India’s deepest debates over how fleeting audible sounds carry determinate, shareable meaning and hook onto reality—moving from foundational semantics (**V. N. Jha 1991**; **K. Kunjunni Raja 1963**) on ***abhidhā* (*śakti*), *lakṣaṇā*, *vyañjanā*, the *vyakti–ākṛti–jāti* dispute (*Nyāyasūtra* 2.2.58–68), and *śābdabodha* conditions (*ākāṅkṣā, yogyatā, āsatti, tātparya*)**, through **Bhartṛhari’s holistic *Sphoṭavāda*** and **Buddhist nominalist *Apohavāda*** (**Raja 1977**; **B. K. Matilal 1990**), straight into the titanic epistemological clash between **Dignāga’s *Pramāṇasamuccaya* Chapter V (*Anyāpohapariccheda*)** (**R. P. Hayes 1988**; **O. H. Pind**) and **Kumārila Bhaṭṭa’s *Ślokavārttika* Chapter XVII (*Apohavāda*)** (**G. Jha 1909**; **Kataoka & Taber 2021**).
 
 ### Why It Matters
@@ -28,7 +32,16 @@ Think through four enduring puzzles that drive **DSE 26**: *(1)* When a speaker 
 
 ### Unit 1: Language and Meaning
 
+#### Start Here — In Simple English (Basics)
+When someone tells you "Her face is a moon," you do not look for craters—you instantly switch from literal to poetic meaning. How does the mind seamlessly navigate literal speech, metaphor, and subtle suggestion? And when you say "cow," are you pointing to one specific animal, its physical shape, or an invisible shared "cow-ness"? In this unit, we unpack India’s core semantic framework: the three powers of words, the great debate over what words refer to, and the rules that bind separate words into a single sentence thought.
+
 Examines the foundational Indian inquiry into word–object reference, semantic powers (*abhidhā, lakṣaṇā, vyañjanā*), the classical **vyakti–ākṛti–jāti** debate (*Nyāyasūtra* 2.2.58–68), and the four conditions of **śābdabodha** (*ākāṅkṣā, yogyatā, āsatti, tātparya*) through **V. N. Jha (1991)** and **K. Kunjunni Raja (1963, pp. 1–15)**.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Jha (1991) & Kunjunni Raja (1963, pp. 1–15)**
+  - *In Simple English:* These two classics map how Indian thinkers dissect meaning. Words operate at three levels: direct meaning (abhidha), secondary metaphor (laksana, as when "a village on the Ganges" means on its riverbank), and poetic suggestion (vyanjana). For separate words to form one clear thought (sabdabodha), they also need grammatical expectation, logical fit, and closeness in time.
+  - *Deeper Philosophical Point:* Jha and Raja synthesize the Nyāya Sūtra (2.2.58–68) debate over whether a word primarily denotes the individual (vyakti), configuration (ākṛti), or universal (jāti), alongside the four conditions of sentential cognition (ākāṅkṣā, yogyatā, āsatti, and tātparya), laying the groundwork for rival semantic architectures.
 
 #### The Semantic Triad: Abhidhā (Śakti), Lakṣaṇā, and Vyañjanā `[Basic]`
 *Primary Source:* K. Kunjunni Raja (1963), pp. 1–15; V. N. Jha (1991), pp. 589–598
@@ -101,7 +114,16 @@ Examines the foundational Indian inquiry into word–object reference, semantic 
 
 ### Unit 2: Indian Linguistic Theories
 
+#### Start Here — In Simple English (Basics)
+Suppose someone utters a sentence slowly, syllable by syllable. By the time they reach the last sound, the first sound has already vanished into thin air. So how do you grasp the whole meaning? Bhartrhari argues that meaning cannot be glued together from tiny dead syllables; instead, the entire meaning bursts forth as one seamless, timeless flash called sphota—rooted in language as the very fabric of reality. Buddhist philosophers reply with the exact opposite intuition: there are no timeless wholes or shared essences at all, only useful shortcuts created by excluding what a word is not.
+
 Contrasts **Bhartṛhari’s *Sphoṭavāda*** (*prākṛta-dhvani* vs. *vaikṛta-dhvani*, *paśyantī–madhyamā–vaikharī*, *akhaṇḍa-vākya-sphoṭa* vs. *varṇavāda*) with the **Buddhist *Apohavāda*** (meaning through exclusion / double negation) via **K. Kunjunni Raja (1977, pp. 78–94)** and **B. K. Matilal (1990, pp. 77–105)**.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Kunjunni Raja (1977, pp. 78–94) & Matilal (1990, pp. 77–105)**
+  - *In Simple English:* Raja explains Bhartrhari’s sphota theory: just as a single idea exists silently in your mind before you speak, hearing a word triggers a sudden, holistic flash of understanding rather than adding letter-meanings like beads on a string. Matilal then contrasts this with Buddhist apoha: "cow" does not name an eternal essence; it simply flags "not a non-cow."
+  - *Deeper Philosophical Point:* Raja unpacks Bhartṛhari’s critique of varṇavāda (atomistic phoneme-meaning theories) and his three speech levels (paśyantī, madhyamā, vaikharī) grounded in Śabdabrahman. Matilal rigorously reconstructs Buddhist apohavāda as nominalist exclusion (anyāpoha) using double negation to explain shared reference without ontological universals.
 
 #### Bhartṛhari’s Sphoṭavāda: Holistic Meaning vs. Varṇavāda `[Basic]`
 *Primary Source:* K. Kunjunni Raja (1977), pp. 78–94; B. K. Matilal (1990), pp. 77–105
@@ -177,7 +199,16 @@ Contrasts **Bhartṛhari’s *Sphoṭavāda*** (*prākṛta-dhvani* vs. *vaikṛ
 
 ### Unit 3: Pramāṇa-samuccaya — Dignāga
 
+#### Start Here — In Simple English (Basics)
+If you believe, as Buddhists do, that reality consists solely of unique, fleeting moments—and that invisible eternal universals like "cow-ness" are pure myths—then language becomes a serious puzzle. How can a general word apply to thousands of different cows without an underlying shared universal? In Chapter 5 of his masterpiece Pramanasamuccaya, Dignaga makes a daring move: he says understanding a word is actually a kind of inference! Hearing "tree" does not hand you a mysterious universal; it simply excludes everything that is non-tree, allowing concepts to overlap cleanly without real essences.
+
 Analyzes **Dignāga’s *Pramāṇasamuccaya* Chapter V (*Anyāpohapariccheda*)** via **R. P. Hayes (1988, Ch. VII, pp. 252–308)** and **Ole Holten Pind**: the reduction of linguistic testimony (*śabda*) to inference (*anumāna*) via *trairūpya*, word-to-word relations (*sāmānādhikaraṇya* and *viśeṣaṇa–viśeṣya*) without universals, and Dignāga’s systematic demolition of realist *jāti*.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Dignāga, Pramāṇasamuccaya Ch. V (Hayes 1988; Pind n.d.)**
+  - *In Simple English:* Dignaga treats spoken words like smoke signaling fire: words do not magically touch timeless essences, because no such essences exist. Instead, "blue lotus" works by crossing out everything that is not-blue and everything that is not-lotus, narrowing your attention down to the real, unique object right in front of you.
+  - *Deeper Philosophical Point:* In Anyāpohapariccheda, Dignāga subsumes verbal testimony (śabda) under inference (anumāna) governed by trairūpya, systematically dismantling Nyāya–Vaiśeṣika and Mīmāṃsā universals (jāti/sāmānya). He explains coreference (sāmānādhikaraṇya) and qualification (viśeṣaṇa–viśeṣya) strictly via intersecting negative exclusions without positive commonalities.
 
 #### Word as Inferential Sign (Śabda = Anumāna) and Trairūpya in Pramāṇasamuccaya V `[Intermediate]`
 *Primary Source:* Dignāga, Pramāṇasamuccaya V.1–36; R. P. Hayes (1988), pp. 252–308; O. H. Pind
@@ -255,7 +286,16 @@ Analyzes **Dignāga’s *Pramāṇasamuccaya* Chapter V (*Anyāpohapariccheda*)*
 
 ### Unit 4: Ślokavārttika — Kumārila Bhaṭṭa
 
+#### Start Here — In Simple English (Basics)
+Try telling an ordinary person that when they think "cow," their mind is actually performing a double negative: "not a non-cow." That feels completely backward! You see a positive furry creature, not an infinite list of exclusions. Kumarila Bhatta, the formidable Mimamsa philosopher, launches an all-out assault on Dignaga’s exclusion theory in his Slokavarttika. He points out devastating logical traps—like circular definitions—and defends a commonsense realist view where words directly express real, positive shared features in the world.
+
 Studies **Kumārila Bhaṭṭa’s *Ślokavārttika*, Chapter XVII (*Apohavāda*)** via **Ganganatha Jha (1909, pp. 295–328)** and **Kataoka & Taber (2021, pp. 223–249)**: Mīmāṃsā’s positive theory of meaning (*ākṛti / jāti*, *autpattika* relation, *abhihitānvayavāda* vs. *anvitābhidhānavāda*) and Kumārila’s multi-pronged refutation of Dignāga’s *apohavāda*.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Kumārila Bhaṭṭa, Ślokavārttika Ch. XVII (Apohavāda) (Jha 1909)**
+  - *In Simple English:* Kumarila hits Dignaga where it hurts: our immediate experience (anubhava) of hearing "cow" is positive, not negative. Worse, how can you define "non-cow" unless you already know what a "cow" is? He also challenges apoha to explain phrases like "blue lotus" or "all knowable things"—since if nothing falls outside "knowable," there is nothing left to exclude!
+  - *Deeper Philosophical Point:* Kumārila’s Apohavāda mounts a multi-pronged realist refutation of Dignāga: (1) phenomenological fidelity to positive cognition, (2) circularity (anyonyāśraya) in defining cow via non-cow, (3) breakdown of co-referential modification, and (4) failure on universal terms like "knowable" (prameya) and grammatical particles—reasserting real ākṛti/jāti and abhihitānvayavāda semantics.
 
 #### Mīmāṃsā Theory of Positive Meaning: Ākṛti / Jāti and Abhihitānvayavāda `[Intermediate]`
 *Primary Source:* Kumārila Bhaṭṭa, Ślokavārttika XVII (G. Jha 1909, pp. 295–328); Kataoka & Taber (2021); Dwivedi (1994)

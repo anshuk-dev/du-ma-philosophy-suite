@@ -8,6 +8,8 @@ const suite: CourseStudySuite = {
   guideWords:
     'Theory–Practice Unity · Gramscian Hegemony · Anti-Humanism & Subjectivation · Emancipatory Reason · Political Dissensus & Counterpublics · Conscientization, Bare Life & Sensing the Social',
   orientation: {
+    simpleOverview:
+      'Have you ever noticed how people often treat philosophy like sitting on a balcony watching traffic go by, rather than actually stepping into the street to fix a broken intersection? This course asks what happens when philosophy becomes "praxis"—thoughtful, purposeful action aimed at changing the real world. Starting with Antonio Gramsci, you explore how everyday "common sense" hides political habits and how people can turn it into clearer, critical "good sense." Next, you examine sharp critiques from Althusser, Foucault, and Habermas about how power, ideology, and scientific expertise quietly shape what we think is true. You then move into politics with Arendt, Rancière, and Fraser to see how public action and excluded voices remake democracy. Finally, you test praxis in classrooms, emergency laws, and everyday caste-marked experience through Freire, Agamben, and Guru & Sarukkai.',
     whatIsIt:
       'Philosophy of Praxis asks a deceptively radical question: what happens to philosophy when we stop treating it as a spectator sport from an ivory tower and recognize that human knowledge, concepts, and truths are forged inside historical efforts to transform the world? Traditional Western philosophy often separated pure contemplation (theōria) from productive making (poiēsis) and ethical-political action (praxis), or split “facts” from “values” and “subjects” from “objects.” Philosophy of Praxis overturns this division. Drawing from Marx, Lukács, Antonio Gramsci, Critical Theory, Post-Structuralism, Political Philosophy, Critical Pedagogy, Biopolitics, and Indian Social Phenomenology, this course investigates praxis as the dialectical unity of critical reflection and transformative practice across history, ideology, politics, education, and embodied everyday life.',
     whyItMatters:
@@ -55,6 +57,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Philosophy of Praxis',
       whatThisUnitCovers:
         'Traces the transition from traditional contemplative philosophy to the Philosophy of Praxis through Andrew Feenberg (2014, Philosophy of Praxis, pp. 1–20) and Antonio Gramsci (1992, Selections from the Prison Notebooks, pp. 321–351). Covers the overcoming of philosophical antinomies (theory/practice, subject/object, fact/value), spontaneous philosophy and common sense (senso comune) vs. good sense (buon senso), critical self-consciousness, organic intellectuals, hegemony, and Gramsci’s critique of mechanical economism.',
+      simpleIntro:
+        'Every morning we rely on half-spoken rules about what is "normal"—who deserves respect, why inequality exists, or what counts as realistic. Unit 1 introduces the Philosophy of Praxis: the idea that thinking and acting cannot be separated. Instead of treating ideas as floating above society, thinkers here ask how our beliefs grow out of real historical struggles. You trace how Karl Marx’s insight that philosophers should change the world is developed by Antonio Gramsci, who distinguishes inherited, messy "common sense" from reflective "good sense," and explains how cultural leadership—what he calls hegemony—wins people’s consent.',
+      readingGuides: [
+        {
+          citation: 'Feenberg, A. (2014) — Philosophy of Praxis (pp. 1–20)',
+          simpleTakeaway:
+            'Feenberg shows that classical philosophy often gets stuck in false either-or traps, like mind versus matter or freedom versus necessity. Praxis—conscious human activity that reshapes both the world and ourselves—breaks that deadlock. Think of building a neighborhood garden: you do not just think about soil or passively accept a vacant lot; by working together, you change the space and your own community.',
+          deepInsight:
+            'Feenberg reconstructs how early Marx, Lukács, and the Frankfurt School transform Kantian and Hegelian antinomies from abstract conceptual puzzles into historical and social contradictions. Rather than treating objectivity as a fixed given, the philosophy of praxis treats nature-society relations as historically mediated through labor, technology, and class struggle, making ontological reconciliation a practical political task rather than a purely contemplative deduction.',
+        },
+        {
+          citation: 'Gramsci, A. (1992) — Selections from the Prison Notebooks (pp. 321–351)',
+          simpleTakeaway:
+            'Gramsci argues that everyone is already a philosopher, because our daily habits carry hidden views of the world. Much of what we call "common sense" (senso comune) is a patchwork of old superstitions and borrowed slogans. Philosophy’s real job is to help ordinary people sort through that clutter and build "good sense" (buon senso)—a coherent, self-aware outlook that can guide collective change.',
+          deepInsight:
+            'Gramsci develops "absolute historicism" against both idealist speculation and deterministic "mechanical materialism" (such as Bukharin’s sociology), insisting that ideas are material forces only when organized into a historical bloc. Through his critique of spontaneous philosophy and his account of intellectuals, Gramsci ties epistemology directly to hegemony: transforming common sense is the ethical-political crucible of counter-hegemonic consciousness.',
+        },
+      ],
       concepts: [
         {
           id: 'dse53-u1-c1',
@@ -198,6 +218,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Critical Discourse of Praxis',
       whatThisUnitCovers:
         'Examines three powerful critical challenges and reformulations of praxis in twentieth-century philosophy: Louis Althusser’s critique of Marxist humanism and theory of ideology (2005, For Marx, pp. 151–170); Michel Foucault’s genealogical turn, insurrection of subjugated knowledges, and analysis of power and subjectivation (2003, Society Must Be Defended, Lecture 1, pp. 1–22); and Jürgen Habermas’s critique of positivist scientism and decisionism in defense of emancipatory reason (Theory and Practice, pp. 253–282).',
+      simpleIntro:
+        'What if the very ideas we use to fight injustice—like "human nature," "rationality," or "objective science"—sometimes quietly serve power? Unit 2 steps back to question the optimistic faith of earlier activists. Louis Althusser challenges the idea of a pure, untouched human essence; Michel Foucault tracks how institutions like prisons and clinics produce who we think we are; and Jürgen Habermas warns that modern societies let technical experts replace genuine public debate with cold efficiency. Together, these thinkers sharpen our tools for spotting hidden power inside liberation movements themselves.',
+      readingGuides: [
+        {
+          citation: 'Althusser, L. (2005) — Marxism and Humanism (For Marx, pp. 151–170)',
+          simpleTakeaway:
+            'When politicians say "we are all just human," it sounds warm, yet it can hide real class conflicts behind a vague slogan. Althusser argues that the mature Marx broke away from fuzzy talk about "human essence" to study actual social structures—laws, workplaces, and institutions. Ideology is not just a lie someone tells us; it is the everyday air of beliefs we breathe without noticing.',
+          deepInsight:
+            'Althusser posits an "epistemological break" separating Marx’s early Feuerbachian humanism from his mature historical materialism, defending "theoretical anti-humanism." Ideology is reconceived not as false consciousness in a Cartesian subject, but as an unconscious system of lived representations—a structural cement necessary to any society—that constitutes individuals as subjects while obscuring their real conditions of existence.',
+        },
+        {
+          citation: 'Foucault, M. (2003) — Society Must Be Defended, Lecture 1 (pp. 1–22)',
+          simpleTakeaway:
+            'Why do doctors, teachers, or textbooks get to decide what counts as sane, healthy, or normal, while local memories and street-level experiences get dismissed as ignorant? Foucault asks us to dig up these "subjugated knowledges"—the buried insights of patients, prisoners, and rebels. By tracing how grand theories push aside messy lived truths, we see that knowledge and power always grow intertwined.',
+          deepInsight:
+            'Foucault outlines genealogy as an insurrection of subjugated knowledges—both buried erudite scholarship and disqualified local memories—against the centralizing tyranny of global, unitary discourses like Marxism or psychoanalysis. Rather than asking who holds sovereign power at the top, genealogy examines how local mechanisms of power-knowledge produce truth regimes and constitute subjects from the ground up.',
+        },
+        {
+          citation: 'Habermas, J. — Dogmatism, Reason and Decision (Theory and Practice, pp. 253–282)',
+          simpleTakeaway:
+            'Suppose a city wants to build a highway through a park. Engineers can calculate traffic flow, yet numbers alone cannot tell us whether nature and community matter more than saving five minutes on a commute. Habermas warns against "scientism"—the mistake of treating technical calculation as the only valid form of reason, leaving moral values to blind personal whim or authoritarian "decisionism."',
+          deepInsight:
+            'Habermas diagnoses the split in positivist civilization between value-neutral instrumental reason and irrational value-decisionism (associated with Carl Schmitt and Max Weber). Recovering an emancipatory interest in reason, he argues that theory and praxis can reunite only through critical self-reflection and undistorted communicative rationality, resisting both dogmatic metaphysics and technocratic reduction of practical questions to mere engineering problems.',
+        },
+      ],
       concepts: [
         {
           id: 'dse53-u2-c1',
@@ -342,6 +387,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Praxis and Politics',
       whatThisUnitCovers:
         'Examines praxis specifically as political action and democratic contestation across three pivotal texts: Hannah Arendt’s phenomenological recovery of the vita activa—distinguishing labor, work, and action rooted in plurality and natality (1958, The Human Condition, pp. 7–11); Jacques Rancière’s definition of politics as dissensus against the police distribution of the sensible (2001, Ten Theses on Politics); and Nancy Fraser’s critique of the exclusionary bourgeois public sphere in favor of multiple subaltern counterpublics (1990, Rethinking the Public Sphere, pp. 56–80).',
+      simpleIntro:
+        'What makes an activity genuinely political rather than just household chores or polite committee work? Unit 3 moves from critique into the arena of public life. Hannah Arendt distinguishes survival labor and craftwork from free political "action" among equals. Jacques Rancière flips politics on its head, saying true politics happens only when people who were ignored interrupt the orderly social script. Finally, Nancy Fraser asks who actually gets to speak in the "public sphere," showing why excluded groups build their own counter-spaces to be heard.',
+      readingGuides: [
+        {
+          citation: 'Arendt, H. (1958) — Vita Activa and the Human Condition (pp. 7–11)',
+          simpleTakeaway:
+            'Arendt divides active human life (vita activa) into three parts: "labor" keeps our bodies alive (like cooking or cleaning), "work" builds lasting things (like houses or laws), and "action" happens when diverse people speak and act together in public. Politics belongs to action, because it depends on plurality—the simple fact that many distinct people, not just one lone ruler, share the earth.',
+          deepInsight:
+            'Arendt’s tripartite phenomenology of the vita activa challenges the Marxist reduction of all human activity to labor and the utilitarian elevation of fabrication (homo faber). Grounding action in natality and human plurality, she shows why genuine politics resists predictability and instrumentality: it discloses "who" someone is in a web of relationships rather than treating humans as mere means to economic or historical ends.',
+        },
+        {
+          citation: 'Rancière, J. (2001) — Ten Theses on Politics',
+          simpleTakeaway:
+            'We usually think "politics" means elections, ministries, and keeping order. Rancière calls that routine management "the police." Real politics is rare and disruptive: it happens when people who had no official voice—like undocumented workers or marginalized communities—step forward, act as equals, and force everyone to redraw who counts. Politics is not consensus; it is a sharp, creative disagreement (dissensus).',
+          deepInsight:
+            'Rancière radically redefines political ontology by contrasting "the police" (la police)—the sensible distribution of roles, places, and capacities—with "politics" (la politique), which emerges as dissensus when "the part of those who have no part" verifies their equality. Rejecting political philosophy’s traditional quest for an archē (proper title to rule), he locates democracy in the anarchic disruption of hierarchical partitions of the sensible.',
+        },
+        {
+          citation: 'Fraser, N. (1990) — Rethinking the Public Sphere (Social Text, 25/26, pp. 56–80)',
+          simpleTakeaway:
+            'Jürgen Habermas praised eighteenth-century European coffeehouses as an ideal "public sphere" where citizens debated as equals. Nancy Fraser points out a catch: women, workers, and colonized peoples were largely shut out. Instead of one polite club pretending everyone is equal, democracy needs "subaltern counterpublics"—spaces like feminist journals or Dalit collectives—where marginalized groups sharpen their voices before challenging the wider public.',
+          deepInsight:
+            'Fraser’s immanent critique of Habermas’s bourgeois public sphere exposes four false assumptions: that status inequalities can be simply "bracketed," that a single public is always preferable to competing publics, that private issues must stay out of public debate, and that civil society should stay strictly separated from state decision-making. Her model of subaltern counterpublics and weak-versus-strong publics recalibrates deliberative democracy around structural justice.',
+        },
+      ],
       concepts: [
         {
           id: 'dse53-u3-c1',
@@ -484,6 +554,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Praxis and Lived World',
       whatThisUnitCovers:
         'Brings Philosophy of Praxis into the intimate textures of education, biopolitics, and everyday bodily experience: Paulo Freire’s critique of banking education and liberation through problem-posing praxis and conscientization (1970, Pedagogy of the Oppressed, pp. 43–86 / 374–386); Giorgio Agamben’s analysis of sovereign exception, zoē vs. bios, and homo sacer as bare life opening the horizon of form-of-life and post-praxis (Homo Sacer, pp. 71–79); and Gopal Guru & Sundar Sarukkai’s phenomenology of caste and “sensing the social” (2022, Experience, Caste and Everyday Social, pp. 46–85).',
+      simpleIntro:
+        'Ideas about liberation mean very little if they never touch a classroom, a border checkpoint, or a village street. Unit 4 brings praxis down to the lived body and everyday world. Paulo Freire shows how classrooms either drill students like passive piggy banks or wake them up to question injustice. Giorgio Agamben looks darkly at what happens when modern states strip people of legal protection, reducing them to "bare life." Finally, Gopal Guru and Sundar Sarukkai explore how caste is felt right in the skin, smell, touch, and spaces of daily life in India.',
+      readingGuides: [
+        {
+          citation: 'Freire, P. (1970) — Pedagogy of the Oppressed (pp. 43–86 / 374–386)',
+          simpleTakeaway:
+            'In what Freire calls "banking education," teachers act like depositors pouring facts into silent, empty student brains. Real liberation requires "problem-posing" education: teachers and learners investigate the world side by side through dialogue. When students realize that poverty or unfairness is made by human history—not fixed fate—they gain critical awareness (conscientization) and the power to remake their world.',
+          deepInsight:
+            'Freire constructs a dialogical philosophy of praxis rooted in the Hegelian-Marxist dialectic of oppressor and oppressed. Critiquing the necrophilic "banking" model that reproduces fatalism and vertical authority, he proposes conscientização (critical consciousness) through codification and problem-posing dialogue, where reflection without action decays into mere verbalism and action without reflection degenerates into blind activism.',
+        },
+        {
+          citation: 'Agamben, G. (2002) — Homo Sacer (pp. 71–79)',
+          simpleTakeaway:
+            'In ancient Rome, a "homo sacer" was someone banned from law—anyone could kill them without being punished for murder, yet they could not be offered in a religious sacrifice. Agamben uses this grim figure to show how modern states sometimes suspend normal rights in emergencies, leaving refugees or detainees with mere biological survival—"bare life"—stripped of political voice and legal protection.',
+          deepInsight:
+            'Agamben locates the hidden foundation of Western sovereignty not in social contract theory, but in the sovereign exception that captures biological life (zoē) inside political order (bios) by excluding it. The figure of homo sacer reveals how biopolitics and sovereign power converge: modern camps and states of exception make bare life the primary object of power, demanding a "post-praxis" thinking of "form-of-life" beyond sovereignty.',
+        },
+        {
+          citation: 'Guru, G., & Sarukkai, S. (2022) — Sensing the Social (pp. 46–85)',
+          simpleTakeaway:
+            'Most sociology talks about caste as numbers, jobs, or marriage rules, forgetting how it hits the five senses. Guru and Sarukkai show that caste works through what we are taught to touch, smell, eat, or avoid—like the stigma attached to sanitation work or segregated water taps. Understanding caste as a lived, bodily experience helps explain why legal reforms alone have not erased everyday untouchability.',
+          deepInsight:
+            'Guru and Sarukkai bridge Indian social theory and phenomenology by analyzing the "everyday social" through corporeal perception, sensory norms, and spatial segregation. Challenging disembodied accounts of the social that ignore the body’s epistemic role, they demonstrate how caste ideology disciplines touch, smell, and sight to naturalize hierarchy, transforming lived sensory experience into a primary site of both domination and moral critique.',
+        },
+      ],
       concepts: [
         {
           id: 'dse53-u4-c1',

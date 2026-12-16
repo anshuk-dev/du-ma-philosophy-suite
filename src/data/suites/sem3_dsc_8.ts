@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Continental Philosophy',
   guideWords: 'GEIST — EPOCHĒ — NOTHING',
   orientation: {
+    simpleOverview:
+      'When you open your eyes in the morning, it feels obvious that you are a solid, self-aware observer looking out at a fixed world of objects. Continental philosophy asks: is that really how human experience works? This course traces four revolutionary European thinkers who dismantle that tidy picture. First, Hegel shows that truth is not a static slogan on a postcard, but a living journey that unfolds through conflict and growth. Next, Husserl teaches us to pause our everyday assumptions and examine how the mind actively gives meaning to everything it experiences. Then Heidegger turns to moments of deep anxiety, when ordinary things slip away and we confront existence itself and "nothingness." Finally, Freud reveals that we are not even masters in our own minds: hidden desires, bodily instincts, and an inner moral judge shape us from beneath conscious awareness.',
     whatIsIt:
       'Continental Philosophy—as framed in DU M.A. Core DSC 8—investigates how nineteenth- and twentieth-century European thinkers dismantle the comforting picture of a transparent subject standing outside a static world of ready-made objects. Rather than treating truth as a finished proposition, consciousness as a mental box, Being as one more thing among things, or the self as sovereign master in its own house, **Hegel, Husserl, Heidegger, and Freud** uncover the hidden historical, intentional, ontological, and unconscious conditions that make experience, knowledge, and moral agency possible.',
     whyItMatters:
@@ -58,6 +60,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Spirit, Absolute and Dialectics',
       whatThisUnitCovers:
         'This unit examines G. W. F. Hegel’s programmatic *Preface to The Phenomenology of Spirit* (Kaufmann 1966; Yovel 2005). It covers why philosophical truth cannot be compressed into isolated results or dogmas but unfolds as an **organic unity** ("The True is the Whole"); why **Substance must be grasped equally as Subject**; the nature of **Spirit (*Geist*)** and the **Absolute** as self-mediating *result* forged through the labor of the negative; and **dialectics as an immanent method** operating via determinate negation, *Aufhebung*, and the speculative proposition—contrasted sharply with mathematical, historical, and Romantic-intuitive formalisms.',
+      simpleIntro:
+        'Have you ever tried to understand a friend solely by memorizing one label about them, like "stubborn" or "generous"? It fails because people grow through contradictions and lived experience. Hegel argues that philosophy works the same way. Truth cannot be captured in a neat, final summary; "the true is the whole," meaning both the seed and the blossom, the struggle and the outcome. Through what he calls dialectics (learning through contradiction and overcoming), spirit—meaning human consciousness and shared culture—discovers who it is by confronting challenges, absorbing what was partial, and moving to a richer level.',
+      readingGuides: [
+        {
+          citation: 'Hegel (1966 / Yovel 2005), Preface to The Phenomenology of Spirit',
+          simpleTakeaway:
+            'Hegel warns against treating truth like a ready-made answer you can pocket like a coin. Just as an oak tree is not just the acorn or the trunk, truth is the entire living process of growth. Real understanding comes from doing the hard work of thinking through mistakes rather than hiding behind vague, mystical slogans.',
+          deepInsight:
+            'Hegel’s claim that Substance must become Subject redefines reality not as an inert thing, but as self-differentiating Spirit (Geist). Through determinate negation and Aufhebung (canceling yet preserving), each partial standpoint collapses under its own internal standards, turning the speculative proposition into a fluid self-movement rather than a static predication.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -230,6 +243,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'The Nature of Phenomenological Inquiry',
       whatThisUnitCovers:
         'This unit examines Edmund Husserl’s 1910/1911 Göttingen lectures in *The Basic Problems of Phenomenology* (Chapters 1 & 7, Farin & Hart trans., 2006). It traces the radical transition from the **natural attitude** (where everyday life and positive empirical sciences uncritically posit a pre-given spatiotemporal world) to the **phenomenological attitude**; clarifies the **intentionality of consciousness** (*cogito–cogitatum*); details the Husserlian **theory of reductions** (*epochē*, phenomenological reduction, and Ch. 7’s double/intersubjective widening via empathy); and executes Husserl’s foundational **critique of psychologism**, distinguishing transcendental phenomenology from naturalistic psychology.',
+      simpleIntro:
+        'In everyday life, you automatically assume the coffee mug on your desk exists independently out there, and your mind merely takes a mental snapshot of it. Edmund Husserl asks you to hit pause on that habit. What if we bracket—set aside—our assumptions about what causes things, and look directly at how anything appears to consciousness at all? You will notice that your mind is never an empty box: it is always directed toward something, whether remembering a song, fearing a storm, or judging a proof. This unit explores how Husserl builds a rigorous science of pure experience.',
+      readingGuides: [
+        {
+          citation: 'Husserl (2006), The Basic Problems of Phenomenology (Chs. 1 & 7)',
+          simpleTakeaway:
+            'Husserl asks us to step out of the "natural attitude"—our automatic belief that the world is just a collection of physical things bumping into a brain. By suspending that assumption (epoche), we notice that consciousness is always "intentional," meaning always aimed at an object as experienced, like hearing a melody rather than just airwaves.',
+          deepInsight:
+            'Husserl dismantles both psychologism and representationalism by distinguishing natural apperception from transcendental constitution. Through the phenomenological and eidetic reductions, the cogito–cogitatum correlation reveals how objective meaning—and even shared intersubjective reality—is constituted within pure consciousness without collapsing logic into empirical psychology.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -402,6 +426,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Being, Traditional Metaphysics and the Experience of "Nothing"',
       whatThisUnitCovers:
         'This unit centers on Martin Heidegger’s 1929 Freiburg inaugural lecture *"What Is Metaphysics?"* (in David Farrell Krell, ed., *Basic Writings*, 2nd ed., 1993). It diagnoses the **shortcomings of traditional metaphysics** and the specialized positive sciences (which examine "beings and nothing else" while dismissing the Nothing and forgetting Being itself); analyzes *Dasein*’s mood-attuned encounter with **the Nothing (*das Nichts*)** in uncanny **Anxiety (*Angst*)** as radically distinct from determinate fear; demonstrates how **the Nothing itself nihilates (*das Nichts selbst nichtet*)** prior to logical negation; and reveals the existential consequences—**transcendence** (*Hineingehaltenheit in das Nichts*), freedom, selfhood, scientific wonder, and the ultimate metaphysical question: *"Why are there beings at all instead of nothing?"*',
+      simpleIntro:
+        'Science is brilliant at studying things: stars, cells, atoms, and brains. Yet when you ask a scientist about "nothing," they rightly say science only studies what is, and nothing is not a thing. Martin Heidegger notices something startling in that dismissal. Think of a quiet, unsettling moment of deep anxiety—not fear of a specific spider or exam, but an uncanny feeling where everything around you suddenly feels strange and meaningless. In that slipping away of familiar things, we brush against "the Nothing" itself. This unit asks why encountering nothingness is the key to understanding why anything exists at all.',
+      readingGuides: [
+        {
+          citation: 'Heidegger (1993), "What Is Metaphysics?"',
+          simpleTakeaway:
+            'Unlike fear, which always targets a specific danger like a barking dog, deep anxiety (Angst) has no clear object. Everything familiar slips away, leaving a strange emptiness. Heidegger shows that this mood reveals "the Nothing"—not as a word game, but as the backdrop that lets us notice that things exist in the first place.',
+          deepInsight:
+            'Heidegger reverses traditional metaphysics and formal logic: logical negation derives from the ontological "nihilation" (das Nichten des Nichts), not vice versa. Because Dasein (human existence) is "held out into the nothing" (Hineingehaltenheit), it transcends individual beings to grasp Being as such, grounding the fundamental question: why are there beings rather than nothing?',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -574,6 +609,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Nature of the Ego, the Unconscious and the Super Ego',
       whatThisUnitCovers:
         'This unit studies Sigmund Freud’s landmark 1923 metapsychological treatise *The Ego and the Id* (Chapters 1 to 3, *Standard Edition* Vol. XIX, 1975). Chapter 1 traces why clinical evidence of **unconscious resistance** inside the ego forces Freud beyond the simple conscious/unconscious divide by distinguishing the **descriptive/latent preconscious (*Pcs.*)** from the **dynamic repressed unconscious (*Ucs.*)**. Chapter 2 introduces the structural division between **the Id (*das Es*)** and **the Ego (*das Ich*)**, explaining how *word-presentations* mediate consciousness, how the Ego enforces the reality principle like a rider on horseback, and why the Ego is *"first and foremost a bodily ego."* Chapter 3 unveils **the Super-Ego (*Über-Ich*) / Ego Ideal**, tracing how abandoned Oedipal object-cathexes precipitate via identification into the internalized moral agency of conscience, guilt, and ethical ideals.',
+      simpleIntro:
+        'We like to think our decisions come from a calm, rational captain steering the ship of the mind. Sigmund Freud shows the ship has hidden engine rooms and an invisible backseat driver. Think of a slip of the tongue, a recurring dream, or a wave of guilt you cannot explain. Freud divides the mind into three interacting forces: the Id (raw, unconscious drives seeking immediate satisfaction), the Ego (the practical negotiator dealing with reality and bodily sensations), and the Super-Ego (an internalized moral voice born from early family attachments). This unit maps how our conscious self emerges from—and clashes with—forces we barely see.',
+      readingGuides: [
+        {
+          citation: 'Freud (1975), The Ego and the Id (Chs. 1–3)',
+          simpleTakeaway:
+            'Freud argues that your "I" (the Ego) is not pure reason floating above the body. It grows out of physical sensations and tries to balance wild, unconscious impulses (the Id) against the real world. Meanwhile, your conscience (the Super-Ego) forms by absorbing your parents’ rules—explaining why we can feel deep, mysterious guilt without knowing why.',
+          deepInsight:
+            'Freud’s structural model (Id, Ego, Super-Ego) replaces his earlier conscious/unconscious topography because repression itself operates unconsciously. Crucially, the Super-Ego’s origin via identification upon dissolving the Oedipus complex binds moral agency directly to unconscious Id-energies, explaining the paradoxical ferocity of unconscious guilt.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

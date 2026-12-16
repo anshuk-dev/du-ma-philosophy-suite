@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Contemporary Political Philosophy (Indian)',
   guideWords: 'COMMUNITARIANISM — DIFFERENCE — RECOGNITION — BIOPOLITICS',
   orientation: {
+    simpleOverview:
+      'What does "fairness" look like in a diverse, unequal society like India—not just on paper in a constitution, but on the street, in neighborhoods, and across caste and minority communities? This course opens the lively debate sparked after John Rawls tried to define justice through purely neutral rules. You start with communitarian thinkers like Michael Sandel and Michael Walzer, who ask whether we can ever judge fairness without belonging to real communities. Next, Charles Mills and Sharmila Rege expose how "ideal" theories often ignore race, caste, and gender from the start. You then explore how Charles Taylor and Gopal Guru wrestle with cultural recognition and the sting of humiliation. Finally, Michel Foucault and Giorgio Agamben reveal how modern states govern our very bodies and life-and-death rights.',
     whatIsIt:
       '**Contemporary Political Philosophy (Indian) (`DU DSE 54 / CBCS PHIL 304`, 4 Credits)** investigates the central fractures and transformations in political theory after the Rawlsian revival of normative liberalism—staging a direct critical encounter between **Euro-American debates (`Sandel, Walzer, Charles W. Mills, Charles Taylor, Michel Foucault, Giorgio Agamben`)** and **Indian anti-caste, Dalit feminist, and humiliation-centered political philosophy (`Sharmila Rege, Gopal Guru`, alongside `Bhikhu Parekh` in suggested readings)**. Although the official DU NEP 2026 PDF carries the parenthetical title *“Contemporary Political Philosophy (Indian),”* the syllabus deliberately integrates foundational global critiques of liberal universalism with urgent Indian emancipatory struggles around **caste, gender, minority recognition, and self-respect** (*note also minor PDF clerical spellings in the verbatim syllabus: “Maltravers” for Derek Matravers, “Micheal” for Michael Sandel, “Commutarianism” for Communitarianism, “Charles Mill” for Charles W. Mills, and “Rage, Sharmila” for Sharmila Rege*).',
     whyItMatters:
@@ -58,6 +60,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Justice: Communitarian Critique of Liberalism',
       whatThisUnitCovers:
         'Traces the revival of normative political philosophy (`Matravers & Pike 2003, pp. 1–4`), analyzes **Michael Sandel’s** critique of Rawlsian deontological liberalism and the unencumbered self (`Sandel 1984, Intro pp. 1–12`), and evaluates **Michael Walzer’s** diagnosis of the communitarian critique as a recurring, self-correcting moment within liberal modernity (`Walzer 1990, pp. 6–23`). *(Note: DU PDF prints “Maltravers”, “Micheal Sandel”, and “Commutarianism”.)*',
+      simpleIntro:
+        'Imagine trying to design a completely fair society by putting on a blindfold so you forget your family, religion, caste, or hometown. John Rawls thought this "veil of ignorance" would guarantee neutral justice. Unit 1 introduces the Communitarian response: thinkers like Michael Sandel and Michael Walzer argue that nobody is a blank slate floating outside history. Our deepest moral commitments come from the communities, traditions, and shared memories that made us who we are—yet communities can also stifle freedom, sparking a sharp debate over how much liberalism needs correcting.',
+      readingGuides: [
+        {
+          citation: 'Matravers, D., & Pike, J. (2003) — Debates in Contemporary Political Philosophy (pp. 1–4)',
+          simpleTakeaway:
+            'Before John Rawls published A Theory of Justice in 1971, many English-speaking philosophers thought big questions about justice were dead or unanswerable. Matravers and Pike set the stage for how Rawls revived normative political theory—asking not just how politics works, but how it ought to work—and why fierce critics immediately challenged his neutral, rule-based picture of society.',
+          deepInsight:
+            'This framing piece contextualizes the post-1971 renaissance of analytical political philosophy against mid-century positivism, clarifying the methodological core of deontological liberalism: prioritizing the "right" over competing conceptions of the "good" through procedural impartiality, which directly provoked the liberal-communitarian and multiculturalist counter-offensives.',
+        },
+        {
+          citation: 'Sandel, M. (1984) — Liberalism and Its Critics, Introduction (pp. 1–12)',
+          simpleTakeaway:
+            'Sandel challenges the liberal picture of the person as an "unencumbered self"—someone free to choose values like picking groceries off a shelf, detached from any prior ties. In reality, being a daughter, a citizen, or a member of a faith isn’t just an optional hobby; those bonds help make you who you are. A politics of pure neutrality misses the shared moral goods people actually care about.',
+          deepInsight:
+            'Sandel targets the Kantian-Rawlsian premise that the self is prior to its ends, arguing that Rawls’s "original position" presupposes a thin, disembodied subject incapable of genuine moral self-knowledge or solidarity. By defending a "constitutive" conception of community, Sandel contends that deontological liberalism cannot justify thick duties of citizenship or redistribution without smuggling in shared substantive conceptions of the good.',
+        },
+        {
+          citation: 'Walzer, M. (1990) — The Communitarian Critique of Liberalism (Political Theory, 18[1], 6–23)',
+          simpleTakeaway:
+            'Why does the fight between liberals and communitarians keep popping up every few decades? Walzer argues both sides are partly right—and both miss something. Liberalism frees individuals to move, question, and reinvent themselves, yet leaves people lonely and rootless. Communitarianism does not offer a whole new replacement system; instead, it acts as a recurring "periodic self-correction" whenever liberal individualism goes too far.',
+          deepInsight:
+            'Walzer distinguishes two contradictory communitarian claims—that liberal societies actually produce isolated, atomized individuals (sociological critique) versus that humans are inherently socially embedded (philosophical critique)—showing they undermine one another. He reframes communitarianism not as an anti-liberal alternative, but as a recurrent internal corrective within modern liberal societies to restore associative solidarity without sacrificing individual rights.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -191,6 +218,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Structural Injustice and Politics of Difference',
       whatThisUnitCovers:
         'Challenges difference-blind liberal universalism through **Charles W. Mills’s** critique of racialized liberalism and ideal theory as ideology (`Mills 2017, pp. xiii–xxi & 72–90`) alongside **Sharmila Rege’s** **Dalit Feminist Standpoint** on caste, gender, and the politics of emancipation (`Rege 2024, pp. 154–170`), linked to **Iris Marion Young’s** framework of structural injustice (`Suggested 2009`). *(Note: DU PDF prints “Charles Mill” and “Rage, Sharmila”.)*',
+      simpleIntro:
+        'If you ask "what would a perfectly fair society look like?" while ignoring centuries of racism, caste hierarchy, or patriarchy, your ideal blueprint might accidentally hide real injustice. Unit 2 examines the "Politics of Difference" and structural injustice. Charles W. Mills exposes how celebrated Western theories of equal rights quietly treated white European men as the default human being. Turning to India, Sharmila Rege shows why mainstream feminism often overlooked Dalit women’s double burden—and why centering the most marginalized voices transforms how we understand justice itself.',
+      readingGuides: [
+        {
+          citation: 'Mills, C. W. (2017) — Critique of Racial Liberalism & Ideal Theory as Ideology (pp. xiii–xxi, 72–90)',
+          simpleTakeaway:
+            'Suppose two people start a race, one wearing weights from birth and the other in running shoes, and the referee suddenly says "from now on, no special favors—everyone is equal." Mills argues that "ideal theory" in philosophy acts like that referee: by imagining a spotless world without past racism, it makes real historical repair look unfair, turning lofty colorblind ideals into a shield for white privilege.',
+          deepInsight:
+            'Mills distinguishes "ideal theory" from non-ideal theory, arguing that Rawlsian abstraction operates as ideology—systematically silencing racialized domination embedded in "racial liberalism" since Locke and Kant. Rather than abandoning liberalism altogether, Mills advocates a "black radical liberalism" grounded in corrective justice, insisting that normative philosophy must begin from historically entrenched structural subordination rather than counterfactual perfection.',
+        },
+        {
+          citation: 'Rege, S. (2024) — Debating Dalit Difference (Dalit Feminist Theory, pp. 154–170)',
+          simpleTakeaway:
+            'Mainstream Indian women’s movements once spoke as if all women shared the same struggles, while anti-caste movements often centered men. Rege shows why Dalit women’s voices shattered both blind spots. Talking about "Dalit difference" is not about splitting people into tiny identity boxes; it means building a sharper "Dalit feminist standpoint" that sees how caste, class, and gender lock together in everyday life.',
+          deepInsight:
+            'Rege critiques both upper-caste feminist universalism and masculinist anti-caste politics, theorizing a "Dalit feminist standpoint" (DFS) rather than a merely additive "difference" model. Drawing on standpoint epistemology, she insists that Dalit women’s lived experience of graded patriarchy and Brahminical hegemony offers a privileged vantage point for re-educating non-Dalit feminists and forging democratic solidarity across structural hierarchies.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -324,6 +369,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Multiculturalism, Politics of Recognition and Minority Rights',
       whatThisUnitCovers:
         'Examines **Charles Taylor’s** landmark theory of dialogical identity, misrecognition, and *Liberalism 1 vs. Liberalism 2* (`Taylor 1995, pp. 25–73`) alongside **Gopal Guru’s** Indian philosophical critique of **humiliation** and the **“rejection of rejection”** as the authentic grounding of **self-respect** (`Guru 2009, pp. 209–225`), complemented by **Will Kymlicka (2007)** and **Bhikhu Parekh (2003)** in Suggested Readings.',
+      simpleIntro:
+        'People do not just fight over money, land, or votes; they also fight to be respected rather than looked down upon because of their language, religion, or birth. Unit 3 explores Multiculturalism and the Politics of Recognition. Canadian philosopher Charles Taylor explains why our identity depends on how others mirror us back—and when democratic states should protect minority cultures. Then, Indian political theorist Gopal Guru looks directly at humiliation under caste, arguing that dignity requires more than polite tolerance: it requires actively rejecting degradation and claiming self-respect.',
+      readingGuides: [
+        {
+          citation: 'Taylor, C. (1995) — Politics of Recognition (Multiculturalism, pp. 25–73)',
+          simpleTakeaway:
+            'Imagine growing up in a society where your mother tongue or community history is constantly mocked or erased—even if you have the exact same legal vote as everyone else. Taylor calls this "misrecognition," and argues it causes real harm because our sense of self is built through dialogue with others. He asks when a liberal democracy must move beyond identical "colorblind" rules (Liberalism 1) to actively help vulnerable cultures survive (Liberalism 2).',
+          deepInsight:
+            'Taylor traces the historical shift from hierarchical "honor" to democratic universal "dignity," alongside the modern ideal of "authenticity" as dialogically constituted. Contrasting procedural "Liberalism 1" (strict neutrality on the good) with "Liberalism 2" (permitting collective goals like cultural survival, as in Quebec, while safeguarding core rights), Taylor proposes a Gadamerian "fusion of horizons" for cross-cultural judgment.',
+        },
+        {
+          citation: 'Guru, G. (2009) — Rejection of Rejection: Foregrounding Self-Respect (Humiliation, pp. 209–225)',
+          simpleTakeaway:
+            'If someone humiliates you, simply begging them to "be nice" or "recognize" you still leaves them holding the power to approve or reject you. Gopal Guru draws on Ambedkar’s struggle to propose a bolder path: "rejection of rejection." True self-respect happens when oppressed communities stop seeking validation from their oppressors, refuse the degrading script altogether, and build their own moral standing.',
+          deepInsight:
+            'Guru critiques Hegelian-Taylorian models of mutual recognition by revealing how asymmetrical caste humiliation makes elite "recognition" paternalistic and fragile. Through Ambedkarite praxis, "rejection of rejection" turns moral agency inward and outward at once: repudiating the epistemic and normative authority of the humiliator while generating an autonomous vocabulary of self-respect (swabhiman) beyond patronizing inclusion.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -457,6 +520,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Biopolitics and Rights of Man',
       whatThisUnitCovers:
         'Examines **Michel Foucault’s** genealogical transition from classical sovereign power (`right of death`) to modern **biopower** (`anatomo-politics` and `biopolitics of population`, in Campbell & Sitze 2013, pp. 41–60; cf. Suggested *Governmentality*, 1991) and **Giorgio Agamben’s** analysis of **bare life (`zoē`)**, the **Rights of Man**, the **refugee**, and the **camp** as the biopolitical paradigm of modernity (`Agamben in Campbell & Sitze 2013, pp. 152–160`).',
+      simpleIntro:
+        'We usually picture political power as a king or parliament waving a sword and passing laws saying "don’t steal or you’ll go to jail." Unit 4 reveals a quieter, deeper kind of modern power called "biopolitics"—how governments manage human bodies, health, reproduction, populations, and even who gets left to die. Michel Foucault traces how modern states shifted from dramatizing public executions to regulating life itself. Giorgio Agamben then exposes a disturbing paradox: the very universal "Rights of Man" meant to protect everyone often leave stateless refugees completely unprotected.',
+      readingGuides: [
+        {
+          citation: 'Foucault, M. (2013) — Right of Death and Power over Life (Biopolitics, pp. 41–60)',
+          simpleTakeaway:
+            'Old kings ruled by threatening death—"obey me or lose your head." Modern governments work differently: they measure birthrates, manage vaccines, track fitness, and organize cities to optimize life. Foucault calls this "biopower." Yet there is a chilling twist: when a state claims it must protect "the health of the population," it can justify wiping out whole groups labeled as biological threats—making modern wars and genocides deadlier than ever.',
+          deepInsight:
+            'Foucault charts the epochal transition from classical sovereign power ("take life or let live") to modern biopower ("foster life or disallow it to the point of death"), operating along two poles: disciplinary anatomo-politics of the individual body and regulatory biopolitics of the species-body. He explains how normalizing society replaces juridical law with medical-statistical norms, enabling state racism as the mechanism that legitimizes mass killing in life’s name.',
+        },
+        {
+          citation: 'Agamben, G. (2013) — Biopolitics and Rights of Man (Biopolitics, pp. 152–160)',
+          simpleTakeaway:
+            'In theory, "human rights" belong to every baby just for being born. Yet look at refugees stranded at borders without passports: the moment they lose citizenship in a nation-state, their "universal" human rights suddenly evaporate! Agamben explains this crisis through two Greek words for life—raw biological life (zoē) and political life as a citizen (bios)—showing how modern politics dangerously blurs the line between them.',
+          deepInsight:
+            'Extending Hannah Arendt’s critique of the Rights of Man, Agamben argues that the 1789 Declaration inscribes natural biological life (zoē) directly into state sovereignty by tying "man" to "citizen" via birth (nativity). Whenever refugees or denaturalized minorities break this trinity of state-nation-territory, they expose the hidden biopolitical structure of modern democracy, where human rights collapse into humanitarian management of bare life.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

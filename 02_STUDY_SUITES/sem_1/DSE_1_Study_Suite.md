@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+Why should anyone obey a government, why do some people own vast property while others have none, and can society protect both individual freedom and marginalized groups? Social and Political Philosophy (Western) explores how modern thinkers answer these urgent everyday questions. First, Thomas Hobbes and Jean-Jacques Rousseau explain political authority through a ’social contract’—either trading freedom for safety under a strong ruler, or obeying laws we make together. Next, John Locke justifies private property through labor, sparking debates over money and inequality. Then Karl Marx and Michael Sandel challenge liberal ideas of fairness and isolated selves. Finally, Foucault, Charles Mills, and Iris Marion Young expose hidden power, racial ideology, and structural injustice.
+
 Social and Political Philosophy (Western)—DU M.A. Elective DSE 1—traces modern European and contemporary theories explaining **why political authority exists, what makes property and capitalism legitimate or exploitative, how individual freedom collides with community goods, and why abstract "colorblind" justice often conceals structural domination**. Spanning **Hobbes, Rousseau, Locke, Marx, Sandel, Foucault, Mills, and Iris Marion Young**, it asks who counts as a free political subject and how societies ought to be structured.
 
 ### Why It Matters
@@ -28,7 +32,19 @@ Every constitutional debate, welfare policy, climate treaty, and anti-discrimina
 
 ### Unit 1: Social Contract Theory & the Theory of State
 
+#### Start Here — In Simple English (Basics)
+Imagine living in a town with zero laws, zero police, and nobody to settle fights—how safe would you feel, and what would you give up for peace? That thought experiment powers social contract theory. Thomas Hobbes paints life without government as fearful and violent, arguing rational people empower a strong sovereign just to stay alive—while still keeping the right to defend their lives where the law stays silent. Jean-Jacques Rousseau flips the script: true freedom means obeying laws made by the General Will of the community aiming at everyone’s common good.
+
 This unit examines the two rival foundations of modern state sovereignty: **Thomas Hobbes’s *Leviathan*** (Part II, Ch. 17, 18, 21, Macpherson ed.)—deriving an undivided, irresistible **Mortal God** via mutual covenants among fearful equals—and **Jean-Jacques Rousseau’s *The Social Contract*** (Book II, Frankel trans.)—grounding legitimate republic law in the **inalienable, indivisible General Will (*volonté générale*)** where obeying public law means obeying oneself.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Thomas Hobbes — Leviathan (Part II, Chs. 17, 18, 21, Macpherson Ed., 1985)**
+  - *In Simple English:* Hobbes argues that because frightened, self-interested humans cannot trust one another on their own, they agree to empower a single sovereign—the Leviathan—to enforce peace. Yet he doesn’t endorse total tyranny: in Chapter 21, he explains that subjects stay free wherever the law makes no rule, and no one can ever give up the right to defend their own life.
+  - *Deeper Philosophical Point:* In Chapters 17–18, Hobbes constructs political obligation through covenantal authorization, deriving near-absolute sovereign rights (indivisibility, censorship, legislation) as the logical remedy to collective-action insecurity in the state of nature. Chapter 21 sharpens his concept of negative liberty (’absence of external impediments’) and establishes the inalienable right of self-preservation, creating a lasting tension inside absolutism.
+- **Jean-Jacques Rousseau — The Social Contract (Book II, Frankel Trans., 1947)**
+  - *In Simple English:* Instead of handing your freedom to a king, Rousseau asks how we can join a community and remain just as free as before. His answer is the General Will: when citizens vote asking ’What is best for all of us?’ rather than ’What helps just me?’ (the mere Will of All), obeying that shared law is obeying your own higher civic voice.
+  - *Deeper Philosophical Point:* Book II articulates the sovereignty of the volonté générale (General Will) as inalienable, indivisible, and strictly distinct from the volonté de tous (mere aggregate of private preferences). Rousseau confronts the paradox of democratic founding—how unformed citizens can recognize wise laws—by introducing the extraordinary Lawgiver (législateur) who persuades without coercive force.
 
 #### Hobbes: Generation of Leviathan & Sovereign Rights (Ch. 17–18) `[Basic]`
 *Primary Source:* Thomas Hobbes, Leviathan (Part II, Ch. 17–18, C. B. Macpherson Ed., 1985)
@@ -103,7 +119,16 @@ This unit examines the two rival foundations of modern state sovereignty: **Thom
 
 ### Unit 2: Property & Natural Rights
 
+#### Start Here — In Simple English (Basics)
+If the earth originally belonged to everyone in common, how can one person put a fence around an acre of land and say, ’This is mine, keep out’? John Locke offers an answer that feels instantly familiar: if you pick wild apples, clear weeds, and sweat to grow wheat, you have mixed your own labor with the earth, making that harvest rightfully yours! Yet there is a catch: you shouldn’t hoard more than you can use before it spoils. Then Locke shows how inventing gold and silver coins changes everything—allowing huge wealth accumulation without rotting, fueling capitalism and colonial debates.
+
 This unit centers on **John Locke’s *Second Treatise of Civil Government*** (Chapter 5, *"Of Property"*, C. L. Sherman ed.) and its political-economic significance for **natural rights and the emergence of capitalism**—unpacking Locke’s **labor-mixing justification**, his three natural **provisos**, and how **the tacit invention of durable money** overturns spoilage limits and justifies vast unequal accumulation and wage labor (*alongside Macpherson/Engels critical perspectives*).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **John Locke — Second Treatise of Civil Government (Ch. 5, Sherman Ed., 1937)**
+  - *In Simple English:* Locke starts with a puzzle: God gave the world to all humanity, so how does private ownership become fair? Since you own your own body and work, mixing your sweat with unowned nature makes the product yours—provided you leave ’enough and as good’ for others and nothing spoils. Once people agree to use money, which never rots, unequal fortunes become morally acceptable to Locke.
+  - *Deeper Philosophical Point:* Chapter 5 (’Of Property’) transforms natural-law original communism into a foundational defense of capitalist accumulation. By treating tacit consent to non-perishable money as bypassing the spoilage proviso and invoking productivity gains over ’unimproved’ land, Locke enables C. B. Macpherson’s critique of ’possessive individualism’ and postcolonial critiques of terra nullius and colonial enclosure.
 
 #### Locke’s Problem of Original Communism & the Labor-Mixing Theory (Ch. 5) `[Basic]`
 *Primary Source:* John Locke, Second Treatise of Civil Government, Ch. 5 ("Of Property", §§25–35, Sherman Ed.)
@@ -178,7 +203,19 @@ This unit centers on **John Locke’s *Second Treatise of Civil Government*** (C
 
 ### Unit 3: Individual and Common Good
 
+#### Start Here — In Simple English (Basics)
+When we judge whether a society is fair, should we picture an isolated individual choosing rules alone, or recognize that we are born inside families, histories, and shared work? This unit stages two powerful challenges to standard liberal individualism. First, Karl Marx criticizes a popular socialist slogan—’equal right to the full fruits of labor’—showing why measuring unequal people by one identical ruler still creates unfairness, and sketching a higher stage: ’From each according to ability, to each according to need!’ Then Michael Sandel challenges John Rawls’s theory of justice, arguing humans are not free-floating ghosts detached from community ties.
+
 This unit examines the profound debate over **labor, distributive justice, the moral subject, and the priority of Right over Common Good** through **Karl Marx’s *Critique of the Gotha Programme*** (1875; Carver ed., pp. 208–226) and **Michael Sandel’s *Liberalism and the Limits of Justice*** (Ch. 1, *"Justice and the Moral Subject"*, 1998)—confronting *both* naive socialist slogans and John Rawls’s liberal **"unencumbered self."**
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Karl Marx — Critique of the Gotha Programme (Carver Ed., 1996, pp. 208–226)**
+  - *In Simple English:* Marx slams lazy slogans claiming ’workers should get 100% of what they produce,’ pointing out that society must first set aside funds for repairs, schools, healthcare, and people unable to work. He even critiques ’equal pay for equal work,’ because a healthy single worker and a parent with three sick kids still end up unequally off—leading to his famous ideal based on ability and genuine need.
+  - *Deeper Philosophical Point:* Marx dismantles Lassallean distributionism by insisting that nature alongside labor is the source of use-values, detailing necessary social deductions before distribution. Crucially, he distinguishes the first phase of communism (still marked by bourgeois ’equal right,’ applying an abstract measure to unequal individuals) from the higher phase transcending the narrow horizon of bourgeois right altogether.
+- **Michael Sandel — Liberalism and the Limits of Justice (Ch. 1, 1998)**
+  - *In Simple English:* John Rawls famously asked us to imagine designing a fair society behind a ’veil of ignorance,’ where we don’t know our talents, family, or values. Sandel pushes back: can a real person strip away every friendship, heritage, and moral commitment and still be you? He argues that picturing an ’unencumbered self’ misses how deep community attachments shape who we are.
+  - *Deeper Philosophical Point:* Sandel’s communitarian critique targets Rawlsian deontological liberalism’s priority of the right over the good and its underlying Kantian philosophical anthropology. By diagnosing Rawls’s subject as an ’unencumbered self’—antecedently individuated prior to its ends—Sandel argues that moral identity and civic obligations like solidarity depend on constitutive attachments liberalism cannot coherently theorize.
 
 #### Marx: Critique of the Gotha Programme — Nature, Value & Necessary Deductions `[Basic]`
 *Primary Source:* Karl Marx, "Critique of the Gotha Programme" (in Carver Ed., 1996, pp. 208–226)
@@ -255,7 +292,22 @@ This unit examines the profound debate over **labor, distributive justice, the m
 
 ### Unit 4: Politics of Difference & Recognition
 
+#### Start Here — In Simple English (Basics)
+Traditional political theories often imagine fair rules in an ideal world where everyone enters the room as equals. Yet look around real cities and clinics: why do market rules quietly steer how we see ourselves, why do polite ’ideal’ theories gloss over centuries of racial oppression, and why do people with disabilities or unpaid caregiving duties face unfair hurdles even when laws look neutral on paper? Here Michel Foucault shows how modern power manages populations through markets and health, Charles Mills exposes how ’ideal theory’ hides racial injustice, and Iris Marion Young argues for recognizing structural, group-based differences.
+
 This unit interrogates late-modern power, racialized abstraction, and structural marginalization via **three pathbreaking contemporary readings**: **Michel Foucault’s *"The Birth of Biopolitics"*** (1979 summary in Rabinow 1997, pp. 73–79—liberalism/neoliberalism as frugal *governmentality* and market *veridiction*), **Charles W. Mills’s *"Ideal Theory as Ideology"*** (*Hypatia* 2005, pp. 165–184—exposing Rawlsian abstraction over race and gender), and **Iris Marion Young’s *"Structural Injustice and the Politics of Difference"*** (2009, pp. 362–383).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Michel Foucault — The Birth of Biopolitics (in Rabinow Ed., 1997, pp. 73–79)**
+  - *In Simple English:* Rather than asking simply whether liberalism gives us ’more freedom,’ Foucault treats it as a clever style of governing. Instead of a king shouting orders, modern society steers populations by watching birth rates, health, and especially market prices—turning the market into a judge of what counts as ’true’ or sensible policy, so governments manage lives while seeming to step back.
+  - *Deeper Philosophical Point:* In this 1979 Collège de France course summary, Foucault analyzes liberalism and neoliberalism not as timeless doctrines of liberty, but as historical arts of governmentality. He traces how political economy replaces juridical limits with the market as a site of veridiction (truth-production) and links these rationalities to biopolitics—the regulatory administration of population life.
+- **Charles W. Mills — ’Ideal Theory as Ideology’ (Hypatia, 2005, pp. 165–184)**
+  - *In Simple English:* Imagine writing a guidebook for fair driving while pretending potholes, broken traffic lights, and reckless drivers don’t exist! Mills argues mainstream political philosophy does something similar: by focusing almost entirely on ’ideal’ societies, it ignores real histories of racism and patriarchy, quietly functioning as an ideology that protects privileged groups from fixing concrete injustices.
+  - *Deeper Philosophical Point:* Mills distinguishes legitimate abstraction from idealization—counterfactually assuming ideal capacities, absence of historical oppression, and strict compliance. He demonstrates how non-ideal theory is epistemologically and normatively indispensable for diagnosing white supremacy and patriarchy, arguing that Rawlsian ideal theory systematically sidelines rectificatory justice and naturalizes privileged social perspectives.
+- **Iris Marion Young — ’Structural Injustice and the Politics of Difference’ (2009, pp. 362–383)**
+  - *In Simple English:* Sometimes unfairness happens not because one villain broke a rule, but because housing costs, transit routes, and job norms stack up against certain groups—that is structural injustice. Young argues that pretending everyone is identical (’colorblind’ or ’gender-blind’) often worsens these gaps; genuine fairness requires noticing how people sit in different social positions and giving them real voice.
+  - *Deeper Philosophical Point:* Young differentiates two paradigms: the politics of positional difference (focusing on structural inequality tied to disability, gender, and the racialized division of labor) versus the politics of cultural difference (typified by Kymlicka’s liberal multiculturalism). Rejecting assimilationist ’difference-blind’ neutrality, she shows how group-conscious remedies address institutionalized norms that systematically disadvantage non-dominant bodies and roles.
 
 #### Foucault: Liberalism as Governmentality, Market Veridiction & Biopolitics (1979) `[Basic]`
 *Primary Source:* Michel Foucault, "The Birth of Biopolitics" in Ethics, Subjectivity and Truth (Rabinow Ed., 1997, pp. 73–79)

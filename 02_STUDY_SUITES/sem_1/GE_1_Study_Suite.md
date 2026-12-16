@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+Right now, as you read these words, silent electrical sparks in your brain turn black shapes on a screen into meaning, memories, and feelings. How does a physical brain—or a clever computer—actually think? This course explores cognitive science, the interdisciplinary study of the mind, through four big philosophical questions. First, we ask whether thinking is just running software, comparing Alan Turing’s test for machine intelligence with John Searle’s famous warning that manipulating symbols is not understanding. Next, we ask whether language comes pre-wired in newborns, shapes how we see colors, and builds concepts from sensory snapshots. Third, we turn to phenomenology—the study of lived experience—to see why robots stumble when they try to navigate real rooms by textbook rules alone. Finally, we ask whether the mind stops inside your skull or extends through your whole moving body.
+
 **Introduction to Cognitive Science (`DU GE 1 / CBCS PHIL 222`)** traces the evolution of cognitive architecture from classical **computational functionalism (`Turing 1950`, `Searle 1980`, `Andrew Brook 2009`)**, through foundational **battles over innate vs. usage-based language and concepts (`Chomsky 1993`, `Kay & Kempton 1984`, `Ibbotson & Tomasello 2016`, `Prinz 2002`)**, to **phenomenological and embodied revolutions (`Dreyfus 1999`, `Hooijmans & Keijzer 2007`, `Kiverstein 2012`, `Mark Johnson 1999`)**. Combining philosophy of mind, linguistics, AI robotics, and phenomenology, GE 1 asks how minds generate meaning inside biological bodies.
 
 ### Why It Matters
@@ -27,6 +31,9 @@ Modern AI chatbots and humanoid robots sharpen four fundamental mysteries explor
 ## 2. Unit-Wise 5-Layer Concepts, Arguments & Lexicon
 
 ### Unit 1: Philosophy and Cognition
+
+#### Start Here — In Simple English (Basics)
+If you chat online with an AI and cannot tell whether it is a human or a machine, does that prove the machine truly thinks? Or is it only faking understanding very well? This unit introduces the partnership between philosophy and cognitive science. We look at how philosophers both help scientists design theories inside the field and step back to test its foundations. Through Alan Turing’s Imitation Game and John Searle’s Chinese Room thought experiment, we test whether following clever rules on paper can ever equal genuinely understanding what you mean.
 
 Maps the foundational philosophical role inside interdisciplinary cognitive science and stages the classic AI–understanding debate via **Andrew Brook (2009)** (*Topics in Cognitive Science* 1(2): 216–230), **Alan Turing (1950)** (*"Computing Machinery and Intelligence"*, *Mind* 59: 433–460), and **John R. Searle (1980)** (*"Minds, Brains, and Programs"*, *BBS* 3: 417–424).
 
@@ -107,7 +114,16 @@ Maps the foundational philosophical role inside interdisciplinary cognitive scie
 
 ### Unit 2: Language and Mind
 
+#### Start Here — In Simple English (Basics)
+Think about how effortlessly a three-year-old learns to speak, or notice how having two separate words for blue and green might affect how quickly you spot the difference between them. This unit investigates the tug-of-war between language, perception, and concepts. We compare the view that babies are born with a built-in grammar blueprint against newer evidence that children learn language step by step from everyday conversation. We also test whether your native tongue steers what you notice in the world, and whether abstract thoughts are built from real sights, sounds, and feelings.
+
 Explores three towering debates linking language, thought, and conceptual architecture via **Noam Chomsky (1993)** (*innate Universal Grammar*), **Paul Kay & Willett Kempton (1984)** (*experimental Sapir–Whorf linguistic relativity*), **Paul Ibbotson & Michael Tomasello (2016)** (*usage-based rejection of UG*), and **Jesse Prinz (2002)** (*Concept Empiricism & Proxytypes*).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Fodor / Chomsky, Kay & Kempton (1984), Ibbotson & Tomasello (2016), Prinz (2002).**
+  - *In Simple English:* Together these studies ask three everyday questions about words and thoughts: Do kids speak because of built-in mental rules or by copying patterns they hear? Do language labels nudge how we group colors like green and blue? And when you think of a dog, do you use an abstract dictionary entry or replay sights and sounds you have sensed?
+  - *Deeper Philosophical Point:* This cluster tracks the collapse of classical amodal symbol systems: Ibbotson and Tomasello’s usage-based linguistics challenges Chomskyan Universal Grammar; Kay and Kempton empirically vindicate weak Sapir–Whorf effects at category boundaries; and Prinz’s concept empiricism replaces Fodorian innate Mentalese with modal perceptual proxytypes grounded in sensorimotor memory.
 
 #### Chomsky’s Nativism vs. Ibbotson & Tomasello’s Usage-Based Revolution (1993 / 2016) `[Basic]`
 *Primary Source:* Noam Chomsky (1993, pp. 513–534); Paul Ibbotson & Michael Tomasello (2016), Scientific American 315(5): 70–75
@@ -184,6 +200,9 @@ Explores three towering debates linking language, thought, and conceptual archit
 
 ### Unit 3: Phenomenology: Grounding & Representation
 
+#### Start Here — In Simple English (Basics)
+Notice what happens when you walk into your own kitchen in the dark: your hand finds the light switch without listing a hundred geometry rules in your head. Early artificial intelligence tried to give robots giant lists of logical facts, yet those machines froze at simple doors and coffee cups. In this unit, we see why philosophers like Hubert Dreyfus drew on lived bodily experience—phenomenology—to critique rule-bound AI, and how robotics researchers argue that real intelligence must grow from an organism’s biological goals and direct contact with its environment.
+
 Examines why early symbolic AI struggled to capture real-world intelligence, pairing **Hubert Dreyfus (1999)** (*"The Primacy of Phenomenology over Logical Analysis"*, *Philosophical Topics* 27(2): 3–24) with **M. P. L. M. Hooijmans & Fred Keijzer (2007)** (*"Robotics, biological grounding and the Fregean tradition"*, *Pragmatics & Cognition* 15(3): 515–546).
 
 #### Dreyfus (1999): Primacy of Heideggerian Coping Over Husserlian/Logical Analysis `[Basic]`
@@ -255,6 +274,9 @@ Examines why early symbolic AI struggled to capture real-world intelligence, pai
 | **Symbol Grounding Problem** | AI & Philosophy of Mind (Harnad / Searle / Hooijmans & Keijzer) | How arbitrary formal signs attach to real physical objects. | Puzzle facing pure symbolic processors (`comparing dictionaries strictly defining words via circular unknown words`): without embodied causal grounding, inner tokens hold zero real meaning. | Hooijmans & Keijzer (2007) |
 
 ### Unit 4: Embodiment
+
+#### Start Here — In Simple English (Basics)
+Imagine trying to explain the word balance or grasping an idea without ever having stood upright on two feet or reached out with your hands. This closing unit asks what it really means to say the mind is embodied. We compare two views: a cautious view that the body merely shapes symbols still stored inside the brain, and a bold view that thinking happens directly through active, bodily engagement with the world. We also see how everyday bodily patterns—like containers, paths, and pressure—quietly structure even our most abstract reasoning and metaphors.
 
 Unpacks the internal architecture and metaphors of embodied cognitive science via **Julian Kiverstein (2012)** (*"The Meaning of Embodiment"*, *Topics in Cognitive Science* 4(4): 740–758 — *Conservative vs. Radical Embodiment*) and **Mark Johnson (1999)** (*"Embodied reason"*, pp. 81–102 — *image schemas & conceptual metaphor*).
 

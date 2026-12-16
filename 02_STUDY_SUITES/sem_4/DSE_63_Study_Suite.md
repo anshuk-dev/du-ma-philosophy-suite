@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+Words feel effortless until you ask how a simple name connects to a real thing in the world. Say "the Morning Star is the Evening Star"—both names point to the planet Venus, yet discovering they match felt like genuine scientific news, whereas "Venus is Venus" tells you nothing! Why? This course unravels the puzzle of how proper names, everyday descriptions ("the tallest mountain"), and words like "I" or "water" latch onto reality. You start with John Stuart Mill and Gottlob Frege on whether names carry hidden meanings or only point. Next, Bertrand Russell, P. F. Strawson, and Keith Donnellan debate what happens when descriptions point to nothing or get used loosely in conversation. Finally, Saul Kripke, Hilary Putnam, and John Perry show why reality outside our heads—science, history, and where we stand—anchors what our words mean.
+
 DSE 63 investigates the most fundamental bridge between language and reality: how singular terms—proper names (“Aristotle”, “Hesperus”), definite descriptions (“the present King of France”, “the morning star”), natural-kind nouns (“water”), and indexicals (“I”, “now”, “here”)—hook onto objects in the world, carry cognitive significance in thought, and govern the truth-conditions of our statements. At its core lies a century-long philosophical drama: does a name point directly to its bearer like a bare tag (Mill, Kripke), or does it reach its object only via a mediating descriptive sense (Frege, Russell)? And when we use a phrase like “the man drinking a martini,” are we making an existential quantificational claim (Russell), presupposing an object in context (Strawson), or exploiting a pragmatic tool to pick out someone in the room (Donnellan)?
 
 ### Why It Matters
@@ -28,7 +32,22 @@ The four units unfold as a continuous dialectical progression. Unit 1 opens with
 
 ### Unit 1: Unit 1: Names: Sense and Reference
 
+#### Start Here — In Simple English (Basics)
+Suppose your friend introduces you to "Clark Kent" and later warns you about "Superman." Even though both names belong to the exact same person, believing "Superman can fly" feels totally different from believing "Clark Kent can fly." If a name’s whole job is just pointing to someone like a luggage tag, how can swapping two tags for the same person change what a sentence tells us? This unit introduces the classic showdown between Mill, who says proper names are pure labels with no dictionary definition, and Frege, who argues every name carries a "sense"—a particular way of presenting the object.
+
 Examines the foundational debate over what proper names mean: John Stuart Mill’s (1872) distinction between denotation and connotation classifying proper names as non-connotative marks, Gottlob Frege’s (1892/1970) semantic triad of sign, sense (Sinn), and reference (Bedeutung) crafted to solve the puzzle of identity and indirect contexts, and U. Pardey & K. F. Wehmeier’s (2025) revisionist evaluation of cognitive value.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Mill, J. S. (1872). Of Names (A System of Logic, Book I, Ch. II).**
+  - *In Simple English:* John Stuart Mill compares a proper name to a chalk mark on a door in the Arabian Nights: it picks out one specific house without describing its color or size. Words like "white" or "mother" convey attributes (connotation), whereas proper names like "Dartmouth" simply point to an object (denotation) even if the river dries up.
+  - *Deeper Philosophical Point:* Mill’s distinction between denotation (referent) and connotation (identifying attributes) grounds direct-reference theory: non-connotative singular terms contribute only their bearer to truth-conditions. However, Mill leaves unsolved how two co-referential non-connotative names can differ in informative value inside identity statements or belief attributions.
+- **Frege, G. (1892/1970). On Sense and Reference (Über Sinn und Bedeutung).**
+  - *In Simple English:* Why does "Hesperus is Phosphorus" teach astronomers something exciting, while "Hesperus is Hesperus" is obvious? Gottlob Frege splits meaning in two: reference (Bedeutung) is the actual object you talk about, while sense (Sinn) is the mental spotlight or clue guiding you to it. Two clues can illuminate the same planet differently.
+  - *Deeper Philosophical Point:* Frege resolves the cognitive-significance puzzle by making Sinn an objective, public "mode of presentation" that determines reference (except in opaque indirect-discourse contexts, where words shift to refer to their customary senses). Truth-value serves as the Bedeutung of a whole declarative sentence, preserved under substitution of expressions with identical sense.
+- **Pardey, U., & Wehmeier, K. F. (2025). Cognitive Value (Frege: Identity Challenges Reflection).**
+  - *In Simple English:* Teachers often summarize Frege in one neat slogan: same object, different mental descriptions, hence new knowledge. Pardey and Wehmeier slow down and show that Frege’s own idea of "cognitive value" is trickier than standard textbooks claim, pushing us to rethink how identity sentences actually create new insight for thinkers.
+  - *Deeper Philosophical Point:* This revisionist study interrogates standard Neo-Fregean readings of Erkenntniswert (cognitive value), showing how Frege’s shifts between Begriffsschrift (linguistic signs) and "Über Sinn und Bedeutung" (modes of presentation) leave unresolved tensions between epistemic informativeness, logical triviality, and formal identity relations.
 
 #### Mill on Denotation, Connotation, and Non-Connotative Proper Names `[Basic]`
 *Primary Source:* Mill, J. S. (1872). Of names. In A system of logic, ratiocinative and inductive (Book I, Chapter II).
@@ -91,7 +110,22 @@ Examines the foundational debate over what proper names mean: John Stuart Mill�
 
 ### Unit 2: Unit 2: Semantics of Descriptions
 
+#### Start Here — In Simple English (Basics)
+What happens if someone announces, "The present King of France is bald"? There is no King of France right now—so is that sentence false, or does it somehow misfire without being either true or false? This unit stages one of the fiercest debates in twentieth-century philosophy. Bertrand Russell argues that phrases like "the so-and-so" are secretly bundles of logical claims ("There exists a unique person..."), making the sentence plainly false. P. F. Strawson fires back that real speakers don’t use sentences like logic textbooks—when the King doesn’t exist, the question of truth simply never gets off the ground.
+
 Tracks the classic mid-century clash between formal-logical analysis and ordinary-language philosophy over definite descriptions (“the F”): Bertrand Russell’s (1905) quantificational elimination of denoting phrases as incomplete symbols, P. F. Strawson’s (1950) pragmatic critique distinguishing expressions from uses and truth-value entailment from presupposition, and Russell’s (1957) pointed defense.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Russell, B. (1905). On Denoting.**
+  - *In Simple English:* If "the present King of France" has to stand for something in order to mean anything, we’d have to invent ghostly non-existent kings! Bertrand Russell avoids that trap by translating the phrase away: saying "The King of France is bald" really says three plain things—there is a king, only one, and he’s bald. Since nobody is king, it’s simply false.
+  - *Deeper Philosophical Point:* Russell treats definite descriptions as "incomplete symbols" lacking isolated meaning; in logical form, "The F is G" unpacks into an existential quantifier, a uniqueness clause, and a predication: ∃x (Fx ∧ ∀y (Fy → y = x) ∧ Gx). This scope-sensitive machinery cleanly resolves empty descriptions, excluded-middle puzzles, and opaque belief contexts without Meinongian objects.
+- **Strawson, P. F. (1950). On Referring.**
+  - *In Simple English:* P. F. Strawson accuses Russell of confusing a sentence printed on a page with a real person speaking in a room. "The table is covered with books" isn’t about the only table in the universe—you use it in context to point to this table. If no king exists, the speaker fails to refer, so the statement is neither true nor false.
+  - *Deeper Philosophical Point:* Strawson separates meaning (a property of expressions/sentences) from referring and truth-value (acts/properties of situated uses). Existence of a unique referent is not asserted as part of truth-conditions, as Russell claimed, but is a pragmatic presupposition required for a statement to have a truth-value at all.
+- **Russell, B. (1957). Mr. Strawson on Referring.**
+  - *In Simple English:* Seven years later, Bertrand Russell snaps back at Strawson in a short, sharp reply. He argues that Strawson confuses ordinary conversational habits (like saying "the table" when we mean "this table near me") with the core logic of definite descriptions, and insists that saying "The King of France is wise" truly feels false, not meaningless.
+  - *Deeper Philosophical Point:* Russell defends formal semantic analysis against ordinary-language pragmatics by isolating indexicals ("egocentric particulars") from genuine definite descriptions. He maintains that truth-value gaps conflict with classical logic and everyday intuition whenever empty descriptions appear in plain assertions rather than conversational presupposition failures.
 
 #### Russell’s Theory of Descriptions and Incomplete Symbols `[Intermediate]`
 *Primary Source:* Russell, B. (1905). On denoting. Mind, 14(56), 479–493.
@@ -154,7 +188,19 @@ Tracks the classic mid-century clash between formal-logical analysis and ordinar
 
 ### Unit 3: Unit 3: Uses of Descriptions and Presupposition
 
+#### Start Here — In Simple English (Basics)
+Imagine you are at a party, point toward a smiling guest holding a martini glass, and whisper, "The man drinking a martini looks very happy." Later you learn his glass actually held plain water! Did you still manage to talk about that specific guest? Keith Donnellan noticed that people use "the so-and-so" in two totally different ways—sometimes to pick out whoever fits the description, and sometimes just as a handy pointer to someone right in front of them. Alongside Strawson’s deeper look at how subjects and predicates anchor our speech in shared physical reality, this unit reveals how speaker intention reshapes reference.
+
 Explores the pragmatics and deeper ontology of referring and presupposition: Keith Donnellan’s (1966) celebrated distinction between attributive and referential uses of definite descriptions—showing where both Russell and Strawson misfire—and P. F. Strawson’s (1959/2025) metaphysical grounding of the subject–predicate distinction and fact-presupposition in Chapter 6 of Individuals.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Donnellan, K. S. (1966). Reference and Definite Descriptions.**
+  - *In Simple English:* Keith Donnellan draws a famous line between two uses of "the murderer of Smith." Used attributively (by a detective at a crime scene), it means "whoever did this awful deed." Used referentially (pointing at an odd defendant in court), you successfully mean that person right there even if he turns out to be innocent.
+  - *Deeper Philosophical Point:* Donnellan argues neither Russell nor Strawson accommodates referential uses, where a speaker picks out an intended object despite a misdescription—suggesting a pragmatic/semantic split between speaker’s reference and semantic reference (later pressed by Kripke to defend Russell’s semantics).
+- **Strawson, P. F. (1959/2025). Individuals, Ch. 6: Logical Subjects and Particular Objects.**
+  - *In Simple English:* Why can we say "Socrates is wise" without trouble, yet feel odd saying "Wisdom is Socratized"? P. F. Strawson explains that concrete things in space and time—people, trees, tables—naturally serve as logical subjects we point to first, because identifying shared physical objects lets us attach descriptions afterward.
+  - *Deeper Philosophical Point:* Strawson grounds the grammatical subject–predicate asymmetry in descriptive metaphysics: identifying particulars presupposes an empirical spatio-temporal framework shared by speaker and hearer (completeness of introduction), explaining why presupposition failure blocks truth-evaluation when a subject-term fails to locate a particular.
 
 #### Donnellan’s Attributive vs. Referential Uses of Definite Descriptions `[Intermediate]`
 *Primary Source:* Donnellan, K. S. (1966). Reference and definite descriptions. Philosophical Review, 75(3), 281–304.
@@ -217,7 +263,28 @@ Explores the pragmatics and deeper ontology of referring and presupposition: Kei
 
 ### Unit 4: Unit 4: Rigid and Non-rigid Designators
 
+#### Start Here — In Simple English (Basics)
+Could "water" have turned out to be something other than H2O, or could "Aristotle" have been someone else if we discovered he never taught Alexander the Great? Earlier thinkers believed names were secret checklists of descriptions—so whoever taught Alexander was Aristotle. In this thrilling finale, Saul Kripke shatters that picture: names are "rigid designators" handed down through a chain of speakers like a baton, sticking to the very same person across all imagined worlds. Hilary Putnam then uses "Twin Earth" to prove "meanings just ain’t in the head," while John Perry shows why saying "I" cannot be replaced by any third-person description.
+
 Presents the late-twentieth- and twenty-first-century transformation of reference theory: Saul Kripke’s (1980) rigid designation, causal-historical chains, and necessary a posteriori truths; Gareth Evans’s (1973) information-source correction; Hilary Putnam’s (1973) Twin Earth semantic externalism for natural kinds; John Perry’s (1979) problem of the essential indexical; and Graham Stevens’s (2026) synthesis of names, indexicals, and descriptive characters.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Kripke, S. (1980). Naming and Necessity (Lectures I & II).**
+  - *In Simple English:* Suppose we learn tomorrow that Gödel didn’t prove his famous theorem—someone named Schmidt did, and Gödel stole it. When you say "Gödel," you still mean the man Gödel, not the unknown Schmidt! Saul Kripke argues names don’t work like descriptions; they latch onto someone at a naming ceremony and stay locked onto that same person in every "what-if" scenario.
+  - *Deeper Philosophical Point:* Kripke’s modal, epistemic, and semantic arguments dismantle descriptivism: proper names are rigid designators picking out the same individual across all possible worlds where it exists, grounded in causal-historical chains of communication rather than Fregean descriptive senses—yielding necessary a posteriori truths like "Hesperus is Phosphorus."
+- **Evans, G. (1973). The Causal Theory of Names.**
+  - *In Simple English:* Pure causal chains have a funny flaw: "Madagascar" originally named part of mainland Africa until Marco Polo accidentally misheard sailors and applied it to the island! Gareth Evans fixes Kripke’s model by showing that a name’s current reference depends not just on an ancient baptism, but on the ongoing dominant cluster of information speakers gather from the object.
+  - *Deeper Philosophical Point:* Evans exposes the problem of reference-shift in pure historical-chain theories and proposes a hybrid causal-information model: a name refers to the dominant source of the community’s body of beliefs (the dossier), preserving anti-descriptivist externalism while accommodating real-world semantic drift.
+- **Putnam, H. (1973). Meaning and Reference.**
+  - *In Simple English:* Imagine a Twin Earth identical to ours in every way, except the clear liquid in their lakes isn’t H2O—it’s a completely different chemical, XYZ. Even if someone in 1750 knows zero chemistry and thinks identical thoughts inside her skull, Earth’s "water" means H2O while Twin Earth’s means XYZ. As Hilary Putnam famously concludes: "meanings just ain’t in the head!"
+  - *Deeper Philosophical Point:* Extending rigidity to natural-kind terms, Putnam demonstrates semantic externalism via Twin Earth and the "division of linguistic labor": indexicality to real-world samples plus expert scientific knowledge fixes extension, proving that identical narrow psychological states do not determine identical meanings.
+- **Perry, J. (1979). The Problem of the Essential Indexical.**
+  - *In Simple English:* You follow a trail of spilled sugar down a supermarket aisle, looking for the messy shopper—until you glance in a mirror and realize, "I am making a mess!" Knowing every third-person fact about "John Perry" won’t make you tilt your cart unless you grasp the tiny word "I." Indexicals like "I," "here," and "now" are irreplaceable for action.
+  - *Deeper Philosophical Point:* Perry distinguishes the proposition believed (truth-conditions) from the belief state (cognitive character or role) under which it is held. No impersonal descriptive or Millian proposition can explain rational action without an irreducibly indexical mode of self-location.
+- **Stevens, G. (2026). Names, Indexicals, and Descriptive Characters.**
+  - *In Simple English:* Are proper names pure tags, or do they work a bit like "I" and "here" by carrying a built-in rule for how to use them in context? Graham Stevens investigates whether names possess "descriptive characters"—quiet rules guiding speakers—without falling back into the old description theories Kripke defeated.
+  - *Deeper Philosophical Point:* Stevens engages contemporary debates over indexicalist and neo-descriptivist semantics for proper names, testing whether Kaplanian character—linguistic rules mapping contexts of utterance to referents—can capture Fregean cognitive significance, bare metalinguistic naming practices, and empty-name discourse while preserving Kripkean modal rigidity across counterfactual worlds.
 
 #### Kripke’s Rigid Designators, Causal Theory of Reference, and Necessary A Posteriori `[Advanced]`
 *Primary Source:* Kripke, S. (1980). Naming and necessity (Lectures I & II). Harvard University Press.

@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+When someone steps on your foot on a crowded train by accident versus on purpose, why do you react so differently? Early Buddhism builds its entire moral philosophy around that simple insight: morality begins in intention (cetanā). Good and harmful actions leave real moral ripples (kamma), shaping both character and future suffering—yet ethical conduct (sīla) is never a joyless list of rules or harsh self-punishment; it is practical training for a kinder, clearer mind. Across four units, you read early Pāli discourses and monastic law, test whether Buddhist ethics fits modern Western labels like virtue ethics or utilitarianism, enjoy lively Jātaka moral tales, and apply Buddhist principles to modern dilemmas like euthanasia and eating meat.
+
 **Ethics in Buddhism (`DU DSE 50 / CBCS PHIL 312`, 4 Credits)** investigates how early Pāli Buddhism constructs a rigorous moral philosophy anchored in **intention (`cetanā`), moral causation (`kamma`), disciplined conduct (`sīla`), social reciprocity, and transformative compassion (`karuṇā` / `mettā`)**, and how those canonical commitments engage both modern metaethical classification (`virtue ethics, consequentialism, deontology`) and urgent contemporary bioethical and dietary controversies (`euthanasia` and `vegetarianism`).
 
 ### Why It Matters
@@ -28,7 +32,19 @@ Buddhism begins from a practical diagnosis of **suffering (`dukkha`)**, yet it r
 
 ### Unit 1: Pali Texts
 
+#### Start Here — In Simple English (Basics)
+Imagine two extreme mistakes people make about being ’good’: either going through empty outward rituals without changing your heart, or starving and torturing your body thinking pain buys holiness. In the Dīgha Nikāya (’Long Discourses’), the Buddha rejects both extremes—teaching moral training (sīla) as gentle, clear-eyed care for speech, livelihood, and social fairness, including how rulers should fight poverty rather than just punish crime, and how lay householders owe mutual care to parents, teachers, friends, and workers. Paired with the Vinaya Piṭaka’s monastic rules, you see how intention (cetanā) decides guilt—making Buddhist law surprisingly subtle and humane.
+
 Explores early Buddhist moral foundations in the *Dīgha Nikāya* (`Walshe 1987`: Suttas 1, 2, 5, 8, 17, 22, 26, 27, 31) and monastic legal-ethical casuistry in the *Vinaya Piṭaka* (`Horner 1969`, Parts 1 & 2: *Pārājika* III and *Pācittiya* I, II, X, XI, XXIII, XXXIV).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Walshe, M. (trans.) (1987) — The Long Discourses of the Buddha (Dīgha Nikāya)**
+  - *In Simple English:* Across these nine rich dialogues, the Buddha mocks empty animal sacrifices and extreme self-starvation, arguing instead that true nobility comes from clean conduct and kindness—not high birth. He even outlines fair government that prevents poverty and gives lay families a practical mutual-care guide (Sigālovāda Sutta).
+  - *Deeper Philosophical Point:* Reading DN 1, 2, 5, 8, 17, 22, 26, 27, and 31 together reveals how early Buddhism integrates sīla into the soteriological path while constructing a comprehensive social ethic—critiquing Brahmanical ritualism and caste-essentialism (DN 27) and grounding political legitimacy in welfare distribution (DN 26) and reciprocal household duties (DN 31).
+- **Horner, I. B. (trans.) (1969) — The Book of Discipline (Vinaya Piṭaka)**
+  - *In Simple English:* The Buddha’s monastic rulebook reads like real courtroom case law: why does intentionally taking human life (Pārājika III) end monastic membership, whereas accidentally causing harm does not? Exploring rules on lying, gossip, and injury shows how heavily early Buddhist jurisprudence weighs state of mind and premeditation.
+  - *Deeper Philosophical Point:* Examining Pārājika III and selected Pācittiya offenses demonstrates how Vinaya casuistry operationalizes cetanā (volition) as the decisive criterion of moral culpability—distinguishing deliberate intention, negligence, and accident while regulating monastic truthfulness, non-harm, and communal harmony.
 
 #### Sīla, Soteriology & Critique of Ritual and Extreme Asceticism (`DN 1, 2, 5, 8, 22`) `[Basic]`
 *Primary Source:* Walshe (1987), Dīgha Nikāya Suttas 1, 2, 5, 8, and 22
@@ -104,7 +120,22 @@ Explores early Buddhist moral foundations in the *Dīgha Nikāya* (`Walshe 1987`
 
 ### Unit 2: Analysing Some Aspects of Buddhist Ethics
 
+#### Start Here — In Simple English (Basics)
+We throw around the word ’karma’ lightly today—’oh, that’s just bad karma!’—yet early Buddhism meant something remarkably serious and personal: your deliberate choices shape your mind and destiny far more than stars, luck, or inherited caste. Does that mean Buddhism treats karma like an iron trap with zero freedom, or an empowering call to change today’s intentions? In this unit, V. P. Verma examines the historical and social power of early Buddhist moral causation, while Christopher Gowans tests how Buddhist ethics compares with famous Western moral frameworks—asking whether it acts like virtue ethics, consequentialism, or rule-based duty.
+
 Examines the origins, sociology, and philosophical status of early Buddhist *kamma* as moral determinism (`Verma 1963`, *Philosophy East and West* XIII.1, pp. 25–47) alongside the contemporary metaethical classification debate (`Gowans 2015`, *Buddhist Moral Philosophy*, Ch. 6).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Verma, V. P. (1963) — Early Buddhist Philosophy of Moral Determinism**
+  - *In Simple English:* V. P. Verma traces how early Buddhism turned older ideas of ritual sacrifice into a deeply moral law: every intentional deed carries weight, regardless of your social rank. Yet he also asks tough questions—can strict karmic thinking accidentally excuse social inequality, or does it empower ordinary people to rewrite their futures?
+  - *Deeper Philosophical Point:* Verma analyzes the ethicization of kamma from Brāhmaṇa ritualism to volitional psychology, framing it as a non-fatalistic ’moral determinism’ balanced by present agency. Crucially, he highlights sociological tensions—how kamma legitimized egalitarian moral merit against caste while sometimes softening structural critique of worldly hierarchy.
+- **Gowans, C. W. (2015) — Buddhist Moral Philosophy (Ch. 6, Part I)**
+  - *In Simple English:* Western philosophers love sorting moral theories into three boxes: doing your duty (deontology), chasing the best results (consequentialism), or building good character (virtue ethics). Gowans tests Buddhism against all three boxes—showing where it looks strikingly like Aristotle’s virtue ethics and where it also cares deeply about outcomes and precepts.
+  - *Deeper Philosophical Point:* In the first half of Chapter 6, Gowans evaluates contemporary metaethical classifications of Buddhist ethics, comparing Damien Keown’s Aristotelian virtue-ethics reading with consequentialist and deontological interpretations of the Five Precepts and bodhisattva compassion.
+- **Gowans, C. W. (2015) — Buddhist Moral Philosophy (Ch. 6, cont.)**
+  - *In Simple English:* Why does Buddhism resist fitting neatly into any single Western label? Gowans concludes that Buddhist morality is best understood on its own terms—as a therapeutic, medical path aimed directly at uprooting greed, hatred, and delusion so both you and other beings suffer less.
+  - *Deeper Philosophical Point:* Completing Chapter 6, Gowans argues against forcing Buddhist moral philosophy into rigid Western taxonomies, showing how its unified focus on overcoming dukkha (suffering) and cultivating wholesome mental states (kuśala) integrates character formation, compassionate consequence, and non-negotiable moral constraints.
 
 #### Kamma as Ethicized Moral Determinism & Volition (`Verma 1963`) `[Basic]`
 *Primary Source:* V. P. Verma (1963), "The Origins and Sociology of the Early Buddhist Philosophy of Moral Determinism", PEW XIII (1), pp. 25–47
@@ -176,7 +207,19 @@ Examines the origins, sociology, and philosophical status of early Buddhist *kam
 
 ### Unit 3: The Jātakas
 
+#### Start Here — In Simple English (Basics)
+Long before textbooks on ethics existed, people learned right from wrong by listening to unforgettable stories—like a clever monkey saving its troop, or a gentle hare leaping into a fire to feed a hungry traveler. The Jātakas are hundreds of lively tales of the Buddha’s past lives as animals, kings, and merchants. At first glance they look like charming fables, yet Naomi Appleton shows something deeper: they trace how a future Buddha (Bodhisatta) slowly practices extraordinary perfections (pāramīs) like generosity and patience across lifetimes—raising a thorny puzzle about ordinary everyday kindness versus heroic, superhuman self-sacrifice.
+
 Studies narrative ethics and the multi-life moral career of the Bodhisatta across nine canonical *Jātaka* stories (`Cowell 1990`: Stories 18, 50, 62, 75, 91, 196, 278, 316, 342) and **Naomi Appleton’s (2010)** analysis in *Jātaka Stories in Theravāda Buddhism* (Chapter 2).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Cowell, E. B. (ed.) (1990) — The Jātaka Stories (Selected Tales)**
+  - *In Simple English:* Through nine vivid tales—featuring grateful animals, foolish greed, calm courage under torture, and the famous Hare offering itself to feed a beggar—these stories teach practical wisdom far better than dry lectures, showing how steady kindness and honesty outlast cunning and pride.
+  - *Deeper Philosophical Point:* Reading stories 18, 50, 62, 75, 91, 196, 278, 342, and 316 demonstrates how narrative ethics conveys kamma, compassion, non-retaliation (khanti), and sacrificial generosity (dāna-pāramī), blending folktale motifs with Buddhist pedagogical frames (paccuppannavatthu and samodhāna).
+- **Appleton, N. (2010) — Jātaka Stories in Theravāda Buddhism (Ch. 2)**
+  - *In Simple English:* Are the Jātakas just simple moral fables for kids—’be nice or bad luck follows’? Naomi Appleton says no: their real point is showing the long, tough training path of a Bodhisatta perfecting virtues over countless lives, which inspires ordinary readers without expecting everyone to copy extreme sacrifices right away.
+  - *Deeper Philosophical Point:* Appleton distinguishes mundane karmic morality (ordinary kamma ethics) from the supererogatory Bodhisatta trajectory oriented toward pāramī perfection. She shows how Theravāda compilers used Jātaka framing narratives to bridge everyday lay virtue with admiration for the Buddha’s extraordinary cosmic preparation.
 
 #### Narrative Ethics & Moral Pedagogy in the Nine Prescribed Jātakas (`Cowell 1990`) `[Basic]`
 *Primary Source:* E. B. Cowell (ed.) (1990), The Jātaka, Stories 18, 50, 62, 75, 91, 196, 278, 316, 342
@@ -248,7 +291,19 @@ Studies narrative ethics and the multi-life moral career of the Bodhisatta acros
 
 ### Unit 4: Buddhist Ethics and Contemporary Issues
 
+#### Start Here — In Simple English (Basics)
+Ancient texts can feel distant until real modern dilemmas land on the table: if someone is dying in unbearable pain and begs a doctor to end their life, what would early Buddhist ethics say? And if Buddhism teaches kindness to all creatures, why didn’t the Buddha forbid monks from eating meat altogether? In this final unit, contemporary scholars apply Pāli texts to two fierce modern debates. Damien Keown examines euthanasia—separating compassionate motive from deliberate killing—while James J. Stewart untangles the surprising rules on vegetarianism and meat-eating in the early Pāli canon.
+
 Applies canonical Pāli and commentarial Buddhist ethics to modern bioethics and animal ethics via **Damien Keown (1999)** on **euthanasia** (*“Attitudes to Euthanasia in the Vinaya and Commentary”*, *JBE* 6, 260–270) and **James J. Stewart (2010)** on **vegetarianism and diet** (*“The Question of Vegetarianism and Diet in Pāli Buddhism”*, *JBE* 17, 101–140).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Keown, D. (1999) — Attitudes to Euthanasia in the Vinaya**
+  - *In Simple English:* Suppose a monk urges a suffering patient to welcome death out of pity. Damien Keown shows that under Vinaya law (Pārājika III), even a compassionate motive does not excuse intentionally causing or encouraging death—yet Buddhism fully supports stopping useless, painful medical machines and offering gentle care while letting death arrive naturally.
+  - *Deeper Philosophical Point:* Analyzing Vinaya commentaries on Pārājika III, Keown distinguishes compassionate motive from lethal intention (cetanā to kill), arguing that early Buddhist ethics treats life as a basic good incompatible with active euthanasia or assisted suicide, while ethically permitting withdrawal of futile life-support (’letting die’) alongside palliative care.
+- **Stewart, J. J. (2010) — Vegetarianism and Diet in Pāli Buddhism**
+  - *In Simple English:* Many people assume all Buddhists must be vegetarian, yet early Pāli monks could eat meat if it met three rules: they did not see, hear, or suspect the animal was killed specially for them! Stewart traces this puzzle—including why the Buddha turned down his rival Devadatta’s demand for strict monastic vegetarianism.
+  - *Deeper Philosophical Point:* Stewart examines the tikoti-parisuddha (’threefold pure’) meat rule alongside the ’Devadatta paradox,’ showing how early Pāli texts balanced ahiṃsā (non-harm) against mendicant dependence on lay alms and anti-ascetic moderation—while tracing tension between canonical permissions and contemporary Buddhist vegetarian arguments.
 
 #### Keown (1999): Euthanasia, Pārājika III & Compassionate Motive vs. Lethal Intention `[Basic]`
 *Primary Source:* Damien Keown (1999), "Attitudes to Euthanasia in the Vinaya and Commentary", JBE 6, pp. 260–270

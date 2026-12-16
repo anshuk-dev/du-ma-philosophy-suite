@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+Science builds vaccines, rockets, and smartphones—so why do philosophers still argue fiercely about how science actually works? This course unpacks four big questions hiding underneath every lab experiment. In Unit 1, Karl Popper and Thomas Kuhn clash over whether science grows steadily by knocking down bad guesses, or leaps through dramatic "paradigm" revolutions. Unit 2 asks what makes a scientific answer a genuine *explanation*—is citing a general law enough, or must we trace causes? Unit 3 digs into "laws of nature": is gravity just a pattern of things falling, or an active link between natural properties? Finally, Unit 4 stages the realism debate: when a scientific theory predicts brilliantly, should we believe invisible things like electrons are truly real—or just useful tools?
+
 **Philosophy of Science (`DU DSE 61 / CBCS PHIL 405`, 4 Credits)** investigates the rational architecture, metaphysical presuppositions, and epistemic limits of natural science. Moving systematically across four interlocking pillars—**scientific method and historical change**, **scientific explanation**, **laws of nature**, and **scientific realism versus antirealism**—the course asks what separates genuine science from pseudoscience, what turns a collection of facts into an authentic explanation, whether natural laws are mere cosmic patterns or expressions of real causal powers, and whether successful scientific theories reveal unseen reality or merely organize observable experience.
 
 ### Why It Matters
@@ -28,7 +32,19 @@ In contemporary debates over climate modeling, epidemiological forecasting, AI b
 
 ### Unit 1: The Nature of Science
 
+#### Start Here — In Simple English (Basics)
+What separates real science like astronomy from fake science like horoscopes? Karl Popper gave a crisp, famous answer: real science sticks its neck out and makes risky predictions you can *prove wrong* (falsify), while pseudo-science twists every outcome to look right. Then Thomas Kuhn looked at actual history books and shook everything up: scientists don’t spend all day trying to break their theories! Most of the time they do "normal science" inside a shared textbook framework—a "paradigm"—until stubborn weird clues trigger a total scientific revolution. Unit 1 weighs both giants through modern eyes.
+
 Examines competing accounts of scientific rationality, demarcation, and historical change: Karl Popper’s falsificationist methodology and its contemporary assessment in **Peter Godfrey-Smith (2016)** (*“Popper’s philosophy of science: Looking ahead”*), paired with Thomas Kuhn’s paradigm-centered model of normal science and revolutions in **Alexander Bird (2004)** (*“Kuhn and philosophy of science in the twentieth century”*).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Godfrey-Smith, P. (2016) — Popper’s Philosophy of Science: Looking Ahead**
+  - *In Simple English:* Popper said scientists should test bold theories ruthlessly and ditch them the instant one experiment fails. Godfrey-Smith cheers Popper’s passion for honesty and fearless testing, yet points out a catch: in real labs, when a good theory fails once, scientists rarely throw it out right away—they check their telescope, tweak a side assumption, and keep looking!
+  - *Deeper Philosophical Point:* Godfrey-Smith reassesses Popper’s falsificationism and demarcation criterion in light of Quine–Duhem holism and Bayesian confirmation theory. While showing why strict falsificationism fails both descriptively (scientists tolerate anomalies) and normatively (discarding well-supported theories on single counter-instances is irrational), he salvages Popper’s enduring insight into critical openness, severe testing, and anti-dogmatic scientific institutions.
+- **Bird, A. (2004) — Kuhn and Philosophy of Science in the Twentieth Century**
+  - *In Simple English:* Thomas Kuhn changed how everyone talks about science by coining "paradigm shift." Normally, scientists solve puzzles inside one trusted rulebook (like Newton’s physics). Only when weird mysteries pile up into a crisis does a brand-new rulebook (like Einstein’s relativity) take over—so radically that the old and new generations almost speak different languages! Bird evaluates what Kuhn got right and where he pushed too far.
+  - *Deeper Philosophical Point:* Bird surveys Kuhn’s Structure of Scientific Revolutions—normal science, anomalies, crisis, paradigm shifts, and incommensurability—against both logical empiricism and later sociological relativism. Arguing that Kuhn was less an irrationalist relativist than often portrayed, Bird shows how Kuhn’s naturalistic turn toward exemplars and cognitive psychology reshaped epistemology, even while criticizing Kuhn’s extreme semantic skepticism about cross-paradigm progress.
 
 #### Falsification, Demarcation, and Popper’s Legacy `[Basic]`
 *Primary Source:* Godfrey-Smith, P. (2016), “Popper’s philosophy of science: Looking ahead,” pp. 104–124; Popper, K. (1972), Objective Knowledge
@@ -98,7 +114,25 @@ Examines competing accounts of scientific rationality, demarcation, and historic
 
 ### Unit 2: Nature of Scientific Explanation
 
+#### Start Here — In Simple English (Basics)
+Knowing THAT something happens isn’t the same as understanding WHY it happens! Unit 2 asks: what turns a pile of true facts into a real scientific *explanation*? Carl Hempel offered the neat "covering-law" recipe: you explain an event by showing a general law of nature forced it to happen. Yet clever puzzles broke that recipe! A flagpole’s height plus the sun’s angle explains the shadow’s length—yet the shadow’s length plus the sun’s angle can ALSO calculate the flagpole’s height, even though shadows don’t cause flagpoles! Wesley Salmon, Alexander Reutlinger, and Nancy Cartwright hunt for better answers.
+
 Traces the classic rise and multi-front critique of law-based models of explanation: **Carl G. Hempel (1998)** (*Deductive–Nomological model*), **Wesley Salmon** (*critique of D-N and turn to causal explanation*), **Alexander Reutlinger (2017)** (*contemporary causal/interventionist vs. non-causal explanations*), and **Nancy Cartwright (1980)** (*“The truth can’t explain much”*).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Hempel, C. G. (1998) — The Deductive-Nomological Model (pp. 337–346)**
+  - *In Simple English:* Why did your water pipe burst last winter? Hempel says a proper scientific explanation works like a tidy logical deduction: start with particular facts (the pipe was full of water and temperature dropped below zero) plus a general law (water expands when freezing), and "the pipe burst" follows automatically! Under Hempel’s covering-law model, explaining why something happened is just showing it had to happen.
+  - *Deeper Philosophical Point:* Hempel formalizes the Deductive–Nomological (D-N) model of scientific explanation, requiring the explanandum to be logically deduced from an explanans containing at least one true general law and antecedent conditions. Designed to purge unscientific metaphysics like vitalism, the D-N model equates explanation with nomic expectability—setting up the symmetry thesis between explanation and prediction that critics subsequently dismantled.
+- **Salmon, W. — Scientific Explanation (pp. 7–41)**
+  - *In Simple English:* Suppose a man takes birth-control pills every day for a year and doesn’t get pregnant! That fits a true general rule (men on birth-control pills never get pregnant), yet obviously the pills didn’t *explain* why he wasn’t pregnant! Using funny counterexamples like this and the flagpole shadow, Wesley Salmon argues Hempel missed the real heart of explanation: tracing actual physical causes, not just logical patterns.
+  - *Deeper Philosophical Point:* Salmon exposes the decisive failures of Hempel’s D-N and Inductive-Statistical (I-S) models through the flagpole asymmetry problem and the birth-control/hexed-salt irrelevance counterexamples. Demonstrating that logical deduction from laws cannot distinguish genuine causal factors from irrelevant correlations or reverse-effects, Salmon champions causal-mechanical explanation grounded in statistical relevance and physical causal processes.
+- **Reutlinger, A. (2017) — Explanation Beyond Causation? (Philosophy Compass, 12[2])**
+  - *In Simple English:* Wait—must EVERY scientific explanation be about billiard-ball causes? Think of why you cannot cross seven bridges of a city once without repeating a bridge, or why heavy objects fall on curved paths in Einstein’s relativity: those are explained by geometry and math structure, not tiny physical pushes! Reutlinger maps new debates showing how non-causal explanations work in math, physics, and biology.
+  - *Deeper Philosophical Point:* Reutlinger surveys the contemporary shift beyond strictly causal accounts of explanation, examining distinctively mathematical, topological, structural, and equilibrium explanations in science. Assessing "counterfactual" monist theories (extending Woodward’s interventionism to non-causal dependencies) alongside pluralist approaches, he clarifies how non-causal explanations still preserve explanatory asymmetry and answer "what-if-things-had-been-different" questions.
+- **Cartwright, N. (1980) — The Truth Can’t Explain Much (APQ, 17, pp. 159–163)**
+  - *In Simple English:* We like to assume that big fundamental laws of physics are both literally true and explain everything messy in the real world. Nancy Cartwright drops a cheeky twist: the literal facts on the ground are too messy for neat laws, while neat laws—like "gravity pulls without air drag"—only describe imaginary frictionless worlds! Real explanation relies on simplified models, not sweeping "true" super-laws.
+  - *Deeper Philosophical Point:* Cartwright challenges the standard covering-law assumption that explanatory power guarantees truth. Analyzing how physics actually operates, she argues that low-level phenomenological descriptions are true yet lack unifying explanatory power, whereas high-level fundamental laws explain broadly only because they are idealized ceteris paribus fictions—forcing a radical rethinking of truth, idealization, and realism in scientific modeling.
 
 #### Hempel’s Deductive–Nomological (D-N) Covering-Law Model `[Basic]`
 *Primary Source:* Hempel, C. G. (1998), “The deductive–nomological model of scientific explanation,” pp. 337–346
@@ -170,7 +204,19 @@ Traces the classic rise and multi-front critique of law-based models of explanat
 
 ### Unit 3: Laws of Nature
 
+#### Start Here — In Simple English (Basics)
+Every copper wire conducts electricity, and every chunk of pure gold happens to be under a mile wide! Yet only one of those is a "law of nature"—nobody says there’s a cosmic law banning a giant gold boulder, it’s just an accident of mining! How do we tell a real law of nature apart from a lucky cosmic coincidence? Unit 3 investigates that deep metaphysical divide. David Hume’s followers think laws are just regular patterns in what actually happens. Fred Dretske proves that fails, arguing laws are real links between universal properties—while Alexander Bird goes even further, claiming properties themselves have built-in active powers.
+
 Investigates the metaphysical status of natural laws—contrasting Humean **regularity/pattern** accounts against **Fred I. Dretske’s (1977)** (*“Laws of nature”*) higher-order universals model and **Alexander Bird’s (2005)** (*“The dispositionalist conception of laws”*) dispositional essentialism.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Dretske, F. I. (1977) — Laws of Nature (Philosophy of Science, 44[2], 248–268)**
+  - *In Simple English:* Suppose every time anyone in history happened to flip a coin on a Tuesday, it landed heads—would "all Tuesday flips land heads" become a law of nature? Obviously not! Dretske shows why Humean theories ("a law is just a universal pattern") cannot separate real laws from lucky accidents or explain "what would happen if." Instead, laws link properties directly: being copper *necessarily* brings electrical conductivity.
+  - *Deeper Philosophical Point:* Dretske refutes naive Humean regularity accounts of laws by exposing their inability to support counterfactuals, confirm unexamined instances, or distinguish nomic necessity from accidental generalizations. Executing an ontological ascent—parallel to Armstrong and Tooley—Dretske analyzes laws not as universal quantifications over particulars (∀x(Fx → Gx)), but as higher-order extensional/intensional relations of nomic necessitation holding directly among universals (F-ness → G-ness).
+- **Bird, A. (2005) — The Dispositionalist Conception of Laws (Foundations of Science, 10[4])**
+  - *In Simple English:* Dretske imagined natural properties sitting passively like bricks until an outside "law" came along to glue them together. Alexander Bird flips that picture: what IS an electron’s negative charge, except its built-in tendency (disposition) to push away other negative charges? If powers are already baked right into properties themselves, laws of nature flow automatically from what things fundamentally are!
+  - *Deeper Philosophical Point:* Rejecting both Humean contingency and Dretske–Armstrong’s external nomic necessitation relation, Bird defends dispositional essentialism: fundamental natural properties have essentially dispositional identities rather than inert "quiddities." Because a property’s causal profile is intrinsic to its essence, laws of nature supervene upon dispositional essences—explaining why laws hold with metaphysical necessity across all worlds sharing those properties.
 
 #### The Humean Regularity Account and Dretske’s Refutation `[Basic]`
 *Primary Source:* Dretske, F. I. (1977), “Laws of nature,” Philosophy of Science 44(2), pp. 248–268
@@ -244,7 +290,22 @@ Investigates the metaphysical status of natural laws—contrasting Humean **regu
 
 ### Unit 4: Contemporary Debates on Scientific Realism
 
+#### Start Here — In Simple English (Basics)
+Science tells us the world is packed with things nobody has ever seen with bare eyes—electrons, quarks, dark matter, tectonic plates. Should we take those theories literally as true portraits of hidden reality (Scientific Realism), or treat them carefully as smart, reliable prediction tools without claiming to know what’s truly "under the hood" (Anti-Realism)? Unit 4 lands right in the middle of modern science’s biggest philosophical showdown. Bas van Fraassen argues for "Constructive Empiricism"—accepting theories as true about what we can observe while staying agnostic about the invisible. P. Kyle Stanford and K. Brad Wray then duel over whether science’s astonishing practical success proves its invisible stories must be true!
+
 Explores contemporary realism vs. antirealism debates over **unobservable entities, empirical adequacy, and explanatory success**: **Bas van Fraassen (1998)** (*Constructive Empiricism*), **P. Kyle Stanford (2000)** (*antirealist explanation of predictive success via predictive similarity*), and **K. Brad Wray (2013)** (*success and truth in selective/structural realism debates*).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Van Fraassen, B. (1998) — Arguments Concerning Scientific Realism (pp. 1064–1087)**
+  - *In Simple English:* Realists often say: "If electrons weren’t real, lasers and computers working so well would be a miracle!" Bas van Fraassen replies calmly: wait—science doesn’t have to give us absolute truth about invisible things to be awesome! Under his "Constructive Empiricism," the goal of science is simply "empirical adequacy"—getting every observable measurement right, while keeping an open, skeptical mind about unseen entities.
+  - *Deeper Philosophical Point:* Van Fraassen sharpens the realism/anti-realism debate by replacing semantic verificationism with "constructive empiricism": accepting a theory commits us only to believing it is empirically adequate (saving observable phenomena), not literally true regarding unobservables. Attacking Inference to the Best Explanation (IBE) and the "No Miracles Argument," he uses an evolutionary analogy to explain why surviving theories succeed without invoking truth.
+- **Stanford, P. K. (2000) — An Antirealist Explanation of the Success of Science**
+  - *In Simple English:* Newton’s gravity theory sent astronauts close to the moon, even though Einstein later proved Newton’s invisible story about absolute space and force-at-a-distance was strictly wrong! P. Kyle Stanford argues you don’t need a theory to be "true" to succeed: it just needs "predictive similarity"—making predictions close enough to what a true (or better) theory would predict across the tests we’ve run so far.
+  - *Deeper Philosophical Point:* Stanford offers an explicit antirealist alternative to the No Miracles Argument by introducing "predictive similarity"—showing that false theories succeed whenever their empirical consequences align closely with those of a true theory within accessible experimental regimes. Reinforcing historical skepticism about unconceived alternatives, he decouples explanatory and predictive success from approximate truth about unobservables.
+- **Wray, K. B. (2013) — Success and Truth in the Realism/Anti-Realism Debate (Synthese, 190[9])**
+  - *In Simple English:* Realists and anti-realists have traded punches for decades—so who’s winning? K. Brad Wray audits the whole scorecard! Examining both the "No Miracles" cheer for truth and the grim "Pessimistic Induction" (remember how many once-famous theories like phlogiston turned out false!), Wray suggests a cautious middle path: maybe we should trust parts of working theories selectively, rather than going all-in or all-out.
+  - *Deeper Philosophical Point:* Wray audits contemporary selective-realism defenses (such as structural realism and entity/working-posit realism) against Stanford’s antirealism and historical theory-change. Analyzing whether realists can reliably isolate the "truth-bearing" components responsible for novel predictive success only in retrospect—or prospectively—Wray reveals deep methodological limits on how far explanatory success can ground realist metaphysical commitments.
 
 #### Scientific Realism vs. Constructive Empiricism (van Fraassen) `[Basic]`
 *Primary Source:* van Fraassen, B. (1998), “Arguments concerning scientific realism,” pp. 1064–1087

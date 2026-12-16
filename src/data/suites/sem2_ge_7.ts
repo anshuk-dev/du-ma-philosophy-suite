@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Exploring Philosophy Through Films',
   guideWords: 'CINEMA AS THOUGHT EXPERIMENT — SKEPTICISM & TRUTH — FREE WILL & EVIL — IDENTITY, ETHICS & EXISTENCE',
   orientation: {
+    simpleOverview:
+      'Have you ever walked out of a dark cinema theatre feeling unsettled—not just entertained, but genuinely questioning what is real, whether your choices are truly free, or what makes a life worth living? This course asks a bold question: can films actually do philosophy on their own, rather than simply serving as colorful pop-culture examples of old textbooks? Starting with the lively debate over "film as philosophy," you will step straight into classic cinematic thought experiments. Through The Matrix, Inception, and Rashomon, we test whether you can ever prove you are not dreaming. Through Memento, Minority Report, and The Seventh Seal, we confront free will and innocent suffering. Finally, films like Moon, Ship of Theseus, Vikram Vedha, and Anand help explore identity, impossible moral dilemmas, and finding meaning in an absurd world.',
     whatIsIt:
       '**Exploring Philosophy Through Films (`DU GE 7 / CBCS PHIL 216`)** investigates whether and how cinema can *practice* philosophy rather than merely supply glossy illustrations for textbook lectures. Beginning with the metaphilosophical foundations laid by **Thomas McClelland (2011)** and **Diana Neiva (2019)**, the course separates traditional aesthetics *of* cinema from doing rigorous philosophy *through* cinema—asking whether moving images, editing, sound, and narrative perspective can construct genuine thought experiments and Socratic provocations. Guided across Units 2–4 by **Mary Litch and Amy Karofsky’s *Philosophy through Film* (2015)** alongside landmark Indian and global cinema, the paper explores six enduring philosophical problems on screen: **external-world skepticism** (*The Matrix*, *Inception*, *Aankhon Dekhi*), **truth and relativism** (*Hilary and Jackie*, *Rashomon*), **free will, determinism, and moral responsibility** (*Memento*, *Minority Report*, *Kya Kehna*), **the problem of evil** (*The Seventh Seal*, *The Rapture*, *God on Trial*, *Earth 1947*), **personal identity** (*Moon*, *Memento*, *Vikram Vedha*, *Ship of Theseus*), and **normative ethics and existentialism** (*Crimes and Misdemeanors*, *Gone Baby Gone*, *Leaving Las Vegas*, *Anand*, *Gharaunda*).',
     whyItMatters:
@@ -58,6 +60,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Introduction',
       whatThisUnitCovers:
         'Establishes the metaphilosophical foundations of cinematic inquiry through **Thomas McClelland (2011)** (*“The Philosophy of Film and Film as Philosophy,” Cinema: Journal of Philosophy and the Moving Image 2, pp. 11–35*) and **Diana Neiva (2019)** (*“Are There Definite Objections to Film as Philosophy?: Metaphilosophical Considerations,” in Philosophy and Film, pp. 116–134*). Covers the distinction between philosophy *of* cinema and philosophy *through* cinema, moderate vs. bold theses of **Film as Philosophy (FAP)**, **Livingston’s dilemma of paraphrase**, **explicitness/propositional objections**, **medium essentialism**, and **thought-experiment / Socratic models** of cinematic philosophizing.',
+      simpleIntro:
+        'Everyone agrees you can write a philosophy paper about movies (studying what makes a film beautiful or realistic). A far trickier question is whether a movie itself can actually perform philosophy—not by filming two professors talking on a bench, but through images, editing, suspense, and emotional shock. Critics argue movies lack strict logical proofs and clear conclusions. Defenders reply that philosophy is not only dry syllogisms: like Plato’s dialogues, films can act as vivid thought experiments that shake up our lazy assumptions and force us to think for ourselves.',
+      readingGuides: [
+        {
+          citation: 'McClelland (2011), "The Philosophy of Film and Film as Philosophy"',
+          simpleTakeaway:
+            'There is a big difference between analyzing movies as art (philosophy of film) and using movies to wrestle with big human questions (philosophy through film). McClelland maps out this boundary clearly: can a cinematic story genuinely create philosophical insight on screen, or does it always need written commentary afterward to turn images into real arguments?',
+          deepInsight:
+            'McClelland clarifies the metaphilosophical divide between traditional aesthetics of cinema and the "film-as-philosophy" thesis. Surveying moderate versus bold claims, he asks what epistemic work cinematic narratives perform—whether films merely illustrate pre-existing philosophical theses pedagogically or make original, irreducible contributions to philosophical inquiry.',
+        },
+        {
+          citation: 'Neiva (2019), "Are There Definite Objections to Film as Philosophy?"',
+          simpleTakeaway:
+            'Skeptics complain that movies cannot do real philosophy because they never lay out explicit premises and tight logical conclusions, and viewers often walk away with totally different interpretations. Neiva pushes back: philosophy itself is not one rigid textbook recipe. Like Socrates asking unsettling questions, great films work as living thought experiments that provoke readers into sharper self-examination.',
+          deepInsight:
+            'Neiva dismantles standard metaphilosophical objections—the explicitness, generality, and banality charges—by defending an anti-essentialist picture of philosophy alongside a "maieutic" (midwifery) model of cinematic thought experiments. Rather than replacing deductive argument, cinema exercises legitimate philosophical agency by reframing intuitions and prompting dialectical reflection.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -199,6 +219,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Skepticism, Truth and Relativism',
       whatThisUnitCovers:
         'Explores radical epistemic doubt, appearance versus reality, and theories of truth and relativism through **Mary Litch & Amy Karofsky (2015)** (*Philosophy through Film*, “Truth: *Hilary and Jackie*,” pp. 9–33; “Skepticism: *The Matrix*, *Inception*,” pp. 34–64), complemented by Indian and Japanese cinema (**Aankhon Dekhi** and **Rashomon**) alongside **David Hume (*Treatise* I.4.7)**, **Richard Popkin (1979)**, and **Meiland & Krausz (1982)**.',
+      simpleIntro:
+        'Right now, reading these words, how do you know for sure that you are not asleep in a vivid dream—or plugged into a digital simulation? René Descartes raised that dizzying worry centuries ago, and films like The Matrix and Inception make you feel it in your stomach. Once we doubt our senses, an even sharper question follows: if three witnesses describe the exact same crime in three incompatible ways—as in Kurosawa’s Rashomon or the musical biography Hilary and Jackie—does objective truth still exist, or is everyone trapped inside their own private perspective?',
+      readingGuides: [
+        {
+          citation: 'Litch & Karofsky (2015), "Skepticism: The Matrix & Inception"',
+          simpleTakeaway:
+            'Why should you trust your eyes when dreams and virtual realities can mimic everyday life down to the smallest detail? Using The Matrix and Inception, Litch and Karofsky walk straight into Cartesian skepticism, testing three classic escapes—trusting pure reason, trusting sensory patterns, or asking whether our beliefs reliably track reality even if we cannot prove it from inside.',
+          deepInsight:
+            'Litch and Karofsky translate Descartes’s First Meditation dreaming and evil-demon arguments into cinematic epistemology via The Matrix and Inception. They systematically evaluate rationalist foundationalism, empiricist responses, and reliabilist externalism, demonstrating why radical skeptical scenarios remain resistant to purely internalist refutation.',
+        },
+        {
+          citation: 'Litch & Karofsky (2015), "Truth: Hilary and Jackie" (& Rashomon)',
+          simpleTakeaway:
+            'Two sisters remember the same childhood—one recalls warm support, the other remembers bitter rivalry. Does that mean there is no real truth at all, only "your truth" and "my truth"? Through Hilary and Jackie (and Rashomon), this reading separates healthy respect for multiple viewpoints from extreme relativism, showing why calling every claim equally true quickly ties itself in knots.',
+          deepInsight:
+            'Using conflicting narrative perspectives in Hilary and Jackie (paired in the course with Rashomon), Litch and Karofsky examine correspondence, coherence, and pragmatic theories of truth against epistemic relativism and perspectivism. They expose the self-referential instability of radical alethic relativism while honoring how subjective vantage points shape interpretation.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -340,6 +378,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Problem of Evil, Free Will, Determinism and Moral Responsibility',
       whatThisUnitCovers:
         'Examines causal determinism, human freedom, manipulation, and moral accountability alongside the problem of evil and protest theodicy through **Mary Litch & Amy Karofsky (2015)** (*Philosophy through Film*, “Free Will, Determinism, and Moral Responsibility: *Memento*, *Minority Report*,” pp. 120–144; “The Problem of Evil: *The Seventh Seal*, *God on Trial*,” pp. 198–222), **Dirk Pereboom (2001)** (*Living Without Free Will*), **John Perry (1999)**, and the syllabus films **Kya Kehna**, **The Rapture** (listed with clerical typo *“The Rupture”* in the DU PDF), and **Earth 1947**.',
+      simpleIntro:
+        'If your brain chemistry, childhood upbringing, and past events fully locked in every choice you make today, could you honestly be blamed—or praised—for anything? Films like Minority Report and Memento plunge straight into this tug-of-war between causal destiny and genuine free will, while Hindi cinema like Kya Kehna highlights how social conditioning shapes choices. Then we face an equally haunting puzzle: if an all-good, all-powerful God exists, why do innocent people suffer cruel disasters and violence? Through The Seventh Seal, God on Trial, and Earth 1947, cinema gives voice to both honest doubt and fierce moral protest.',
+      readingGuides: [
+        {
+          citation: 'Litch & Karofsky (2015), "Free Will, Determinism and Moral Responsibility: Memento & Minority Report"',
+          simpleTakeaway:
+            'Suppose precogs in Minority Report can predict a murder before it happens, or a man with no short-term memory in Memento sets traps for his future self. Are those characters truly free? Litch and Karofsky use both films to explain three classic views: hard determinism (free will is an illusion), libertarianism (we break causal chains), and compatibilism (freedom means acting on your own desires without coercion).',
+          deepInsight:
+            'Through Memento and Minority Report (alongside social-conditioning cases and Frankfurt-style counterexamples), Litch and Karofsky dissect the Principle of Alternate Possibilities and the incompatibility debate. They evaluate whether moral responsibility requires metaphysical indeterminism or survives within compatibilist accounts of endorsement, rational responsiveness, and uncoerced agency.',
+        },
+        {
+          citation: 'Litch & Karofsky (2015), "The Problem of Evil: The Seventh Seal & God on Trial"',
+          simpleTakeaway:
+            'When a medieval knight faces plague and silence in The Seventh Seal, or prisoners put God on trial inside Auschwitz, they ask an agonizing question: why would an all-loving, all-powerful Creator permit hideous cruelty? This reading tests classic answers—such as human free will—against the sharp, honest protest of people who refuse to sugarcoat innocent suffering.',
+          deepInsight:
+            'Drawing on The Seventh Seal and God on Trial (expanded in class with The Rapture and Earth 1947), Litch and Karofsky formulate the logical and evidential problems of evil. Assessing free-will and soul-making theodicies against protest theodicy, they examine whether moral outrage at horrific evil resists neat metaphysical justification.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -481,6 +537,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Exploring the issue of Personal Identity, Ethical dilemmas and Existentialism',
       whatThisUnitCovers:
         'Unites metaphysics of the self, normative ethics, and existential meaning through **Mary Litch & Amy Karofsky (2015)** (*Philosophy through Film*, “Personal Identity: *Memento*, *Moon*,” pp. 65–91; “Ethics: *Crimes and Misdemeanors*, *Gone Baby Gone*,” pp. 145–176; “Existentialism: *The Seventh Seal*, *Crimes and Misdemeanors*, *Leaving Las Vegas*,” pp. 223–240), **Walter Kaufmann (1975)**, **Andrew Kowalski (2012)**, and the Indian films **Vikram Vedha**, **Ship of Theseus**, **Anand**, and **Gharaunda**.',
+      simpleIntro:
+        'What makes you the same person today as the toddler in your childhood photos? Every cell in your body has changed, and memories fade or get rewritten—as Leonard discovers tragically in Memento or a cloned astronaut discovers in Moon. From there, we ask how luck and hidden motives twist moral choices (Crimes and Misdemeanors, Gone Baby Gone, Ship of Theseus): if nobody catches your crime, why be good? Finally, existentialist films like Anand and Leaving Las Vegas stare straight at death and absurdity, asking how anyone creates authentic meaning without hiding behind comforting excuses.',
+      readingGuides: [
+        {
+          citation: 'Litch & Karofsky (2015), "Personal Identity: Memento & Moon"',
+          simpleTakeaway:
+            'If a clone wakes up carrying all your childhood memories, which one of you is really "you"? What if your memories vanish every five minutes, or you receive someone else’s organs as in Ship of Theseus? Through Memento and Moon, this reading tests whether personal identity rests on having the same body, keeping connected memories, or something deeper—and asks if strict identity even matters.',
+          deepInsight:
+            'Using Memento and Moon (complemented in the syllabus by Vikram Vedha and Ship of Theseus), Litch and Karofsky test Lockean psychological-continuity and bodily criteria of personal identity against Derek Parfit’s fission puzzles. Split memories and cloned consciousness challenge the assumption that personal survival must be an all-or-nothing, one-to-one relation.',
+        },
+        {
+          citation: 'Litch & Karofsky (2015), "Ethics: Crimes and Misdemeanors & Gone Baby Gone"',
+          simpleTakeaway:
+            'If you had a magic ring that made you completely invisible so you could get away with anything, would you still act morally? In Crimes and Misdemeanors, a guilty man walks away happy and unpunished; in Gone Baby Gone, returning a kidnapped child might ruin her life. These films show how moral luck and tragic tradeoffs test whether goodness pays on its own.',
+          deepInsight:
+            'Through Crimes and Misdemeanors and Gone Baby Gone (and Indian cases like Ship of Theseus), Litch and Karofsky revisit Plato’s Ring of Gyges alongside consequentialist versus deontological conflicts and Bernard Williams’s problem of moral luck. The films expose situations where right action neither guarantees happiness nor avoids tragic harm.',
+        },
+        {
+          citation: 'Litch & Karofsky (2015), "Existentialism: The Seventh Seal, Crimes and Misdemeanors & Leaving Las Vegas"',
+          simpleTakeaway:
+            'When life offers no guaranteed cosmic script or neat happy ending, what keeps us from giving up or numbing ourselves? Existentialist cinema refuses easy fairy tales. Comparing characters who flee into denial (bad faith) with those who face mortality honestly—much like Anand choosing joy in the face of cancer—these stories show how meaning is forged by owning your choices.',
+          deepInsight:
+            'Connecting The Seventh Seal, Crimes and Misdemeanors, and Leaving Las Vegas (alongside Anand and Gharaunda), Litch and Karofsky unpack existentialist themes of absurdity, Sartrean bad faith (mauvaise foi), angst, and authenticity. Cinema dramatizes how individuals confront contingency and death without appealing to prefabricated teleologies.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

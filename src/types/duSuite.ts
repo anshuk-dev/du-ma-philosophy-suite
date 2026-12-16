@@ -71,10 +71,18 @@ export interface LexiconEntry {
   sourceAnchor: string;
 }
 
+export interface ReadingGuideItem {
+  citation: string;
+  simpleTakeaway: string;
+  deepInsight: string;
+}
+
 export interface UnitStudyModule {
   unitNumber: number;
   unitTitle: string;
+  simpleIntro?: string;
   whatThisUnitCovers: string;
+  readingGuides?: ReadingGuideItem[];
   concepts: LayeredConcept[];
   argumentReconstructions: ArgumentReconstruction[];
   technicalLexicon: LexiconEntry[];
@@ -149,6 +157,7 @@ export interface CourseStudySuite {
   title: string;
   guideWords: string;
   orientation: {
+    simpleOverview?: string;
     whatIsIt: string;
     whyItMatters: string;
     unitArc: string;

@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Philosophy and Disability',
   guideWords: 'CONSTRUCTED KINDS — APPARATUS & MODELS — EPISTEMIC JUSTICE — CARE & MERE-DIFFERENCE',
   orientation: {
+    simpleOverview:
+      'Step up to a building with only stairs and no ramp: is the difficulty caused by a wheelchair user’s legs, or by the architect who assumed everyone walks? Philosophy has long imagined the ’normal’ thinker as young, able-bodied, and completely independent—treating disability either as a private medical tragedy or ignoring it altogether. This course turns that assumption upside down. Bringing together analytic, feminist, Foucaultian, and Indian perspectives, we ask whether disability is socially constructed, how medical and social models define it, whose voices get dismissed as ’unreliable’ in clinics and courts, and how disability challenges our deepest ideas of equality, care, and a good life.',
     whatIsIt:
       '**Philosophy and Disability (`DU DSE 40`, 4 Credits, New in NEP 2025–26)** interrogates how Western analytic, continental, feminist, and Indian philosophical traditions have historically conceptualized—or erased—bodily, sensory, and cognitive variation. Moving systematically from **social construction and democratic equality (`Hacking 1999; Anderson 1999`)** through **ontological models, Foucaultian biopower, and definitional skepticism (`Wasserman 2018; Tremain 2018; Beaudry 2016`)**, into **linguistic politics and epistemic injustice (`Linton 2010; Scully 2020`)**, and culminating in **the ethics of care, dependency, and value-neutrality (`Kittay 2011; Barnes 2014`)**, DSE 40 demonstrates that disability is neither a peripheral bioethical anomaly nor a purely private medical tragedy—it tests the core foundations of ontology, epistemology, and justice.',
     whyItMatters:
@@ -58,6 +60,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'General Introduction',
       whatThisUnitCovers:
         'Establishes the conceptual and normative groundwork of the course through **Ian Hacking (1999)** (*“Why Ask What?”*, in *The Social Construction of What?*, pp. 1–34) and **Elizabeth S. Anderson (1999)** (*“What Is the Point of Equality?”*, *Ethics* 109(2): 287–337), introducing how disability categories are constructed as interactive human kinds and how egalitarian justice must reject condescending deficit-compensation in favor of democratic social standing.',
+      simpleIntro:
+        'When people say something like ’money’ or ’gender’ or ’disability’ is socially constructed, what do they actually mean? Surely a broken bone or blindness is physically real, not just made up in conversation! This opening unit untangles that puzzle using Ian Hacking’s famous toolkit: a condition can be physically real while the labels, buildings, and expectations around it change how people experience it—and even change people themselves in a feedback loop. We then ask Elizabeth Anderson’s crucial question: should equality treat disabled people with charitable pity, or ensure everyone can stand together as equal democratic citizens?',
+      readingGuides: [
+        {
+          citation: 'Hacking (1999); Anderson (1999)',
+          simpleTakeaway:
+            'Hacking separates brute physical facts from social categories: unlike rocks (’indifferent kinds’), people react to being labeled (’interactive kinds’)—a diagnosis changes how others treat you and how you see yourself. Anderson critiques equality theories that offer insulting pity for ’bad luck,’ arguing true equality ensures everyone participates as equals in public life.',
+          deepInsight:
+            'Hacking introduces the ’matrix’ of institutions and six grades of social-construction commitment alongside the ’looping effect’ of interactive human kinds. Anderson attacks luck egalitarianism’s demeaning compensation logic, advancing ’democratic equality’ centered on dismantling oppressive social hierarchies and securing capabilities for equal civic standing.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -195,6 +208,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Theorizing Disability',
       whatThisUnitCovers:
         'Examines competing ontological models and philosophical strategies for defining disability via **David Wasserman (2018)** (*“Disability: Definitions and Models”*, *Stanford Encyclopedia of Philosophy*), **Shelley Lynn Tremain (2018)** (*“Philosophy and the Apparatus of Disability”*, *Oxford Handbook of Philosophy and Disability*, pp. 82–99), and **Jonas-Sébastien Beaudry (2016)** (*“Theoretical Strategies to Define Disability”*, *Journal of Medicine and Philosophy* 41(2): 210–232), enriched by **Kingma (2007)** on health/normalcy and **Siebers (2008)** on the new realism of the body.',
+      simpleIntro:
+        'If you ask a doctor, a disability rights activist, and a philosopher ’What is disability?’, you may get three totally different answers. Does disability mean an individual body part isn’t working properly (the medical model), an unaccommodating society putting barriers in the way (the social model), or an interaction between both? This unit maps the major theories of disability. We examine David Wasserman’s clear comparison of rival definitions, Shelley Tremain’s Foucaultian argument that even the line between ’natural impairment’ and ’social barrier’ is shaped by power, and Jonas-Sébastien Beaudry’s call to stay flexible rather than hunting one rigid formula.',
+      readingGuides: [
+        {
+          citation: 'Wasserman (2018); Tremain (2018); Beaudry (2016)',
+          simpleTakeaway:
+            'Wasserman maps the classic debate between the medical model (fixing bodies) and the social model (fixing ramps and attitudes), plus middle-ground relational views. Tremain goes deeper, arguing that what doctors label ’normal’ vs. ’impaired’ is already shaped by social power. Beaudry suggests skipping one rigid dictionary definition in favor of flexible justice-focused approaches.',
+          deepInsight:
+            'Wasserman surveys medical, social, welfarist, and interactive/relational models across conceptual and normative adequacy tests. Tremain deploys Foucault’s biopower and ’apparatus’ (dispositif) to denaturalize the impairment/disability distinction itself, while Beaudry critiques both medical essentialism and strict social-model dogmatism via open-ended, pluralistic theoretical strategies.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -332,6 +356,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Towards an Epistemology of Disability',
       whatThisUnitCovers:
         'Turns from ontology to language, meaning-making, and epistemic authority via **Simi Linton (2010)** (*“Reassigning Meaning”*, in L. Davis ed. *The Disability Studies Reader*, 3rd ed., pp. 161–172) and **Jackie Leach Scully (2020)** (*“Epistemic Exclusion, Injustice, and Disability”*, *Oxford Handbook of Philosophy and Disability*, pp. 296–309), illuminating how euphemisms mask power and how disabled testimony suffers systemic epistemic exclusion (`contextualized with Siebers 2008 and Ghai 2015`).',
+      simpleIntro:
+        'Notice how everyday language talks about disability: phrases like ’wheelchair-bound’ or ’suffers from autism,’ or polite euphemisms like ’differently abled’ that tiptoe around reality. And notice how often doctors, teachers, or judges talk over disabled people instead of believing what they say about their own pain or needs. This unit builds an ’epistemology of disability’—how disability affects who gets heard and believed. We follow Simi Linton’s call to reclaim honest language, and Jackie Leach Scully’s account of ’epistemic injustice,’ where prejudice strips disabled speakers of credibility before they finish a sentence.',
+      readingGuides: [
+        {
+          citation: 'Linton (2010); Scully (2020)',
+          simpleTakeaway:
+            'Linton shows how medicalized labels and cute euphemisms alike hide real pride and real barriers, urging communities to reclaim direct, respectful language. Scully reveals ’epistemic injustice’: disabled people are routinely doubted as witnesses to their own bodies (’testimonial injustice’) and lack mainstream concepts for sharing their lived experience (’hermeneutical injustice’).',
+          deepInsight:
+            'Linton critiques both pathologizing clinical terminology and depoliticizing euphemisms in disability representation. Extending Miranda Fricker, Scully analyzes ’global epistemic incapacity’—where bias against a specific impairment bleeds into distrust of a person’s entire testimony—while highlighting the distinct embodied epistemic authority of disabled knowers.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -469,6 +504,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Value and Disability',
       whatThisUnitCovers:
         'Confronts the ethical and axiological climax of the course through **Eva Feder Kittay (2011)** (*“The Ethics of Care, Dependence, and Disability”*, *Ratio Juris* 24(1): 49–58) and **Elizabeth Barnes (2014)** (*“Valuing Disability, Causing Disability”*, *Ethics* 125(1): 88–113), pairing universal care justice (`inevitable dependency` and *doulia*) with Barnes’s **Mere-Difference** defense and resolution of the causing/removing asymmetry (`contextualized via Howard & Aas 2018 and Anita Ghai 2015`).',
+      simpleIntro:
+        'Imagine a philosophy class debating whether caring for someone with a severe cognitive disability is merely a heavy burden, or whether having a disability automatically makes someone’s life worse. Those questions touch raw nerves because they affect real healthcare policies, family support, and dignity. This final unit investigates ethics, care, and the value of disability. Eva Feder Kittay reminds us that every single human begins and often ends life utterly dependent on others—so care work deserves shared societal backing (’doulia’). Elizabeth Barnes then argues disability is often a neutral ’mere difference,’ not inherently a tragedy.',
+      readingGuides: [
+        {
+          citation: 'Kittay (2011); Barnes (2014)',
+          simpleTakeaway:
+            'Kittay argues independence is a myth: we all depend on caregivers at some point, so society owes support to those who care for others (’caring for the caregiver’). Barnes contends disability—like being gay or left-handed—is often a ’mere difference’ rather than an automatic ’bad difference’; much of its hardship comes from prejudice and costly transitions, not the body itself.',
+          deepInsight:
+            'Kittay challenges Rawlsian ideals of fully independent contractors through an ethics of care grounded in inevitable human dependency and ’doulia’ (public reciprocity for dependency workers). Barnes distinguishes ’mere-difference’ from ’bad-difference’ accounts of disability, explaining high transition costs and resolving the seeming asymmetry between valuing disability and refraining from causing it.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

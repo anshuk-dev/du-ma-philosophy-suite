@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+Why does anything exist at all, and what makes a tree, a dog, or a bronze statue a single real thing rather than a loose heap of parts? Aristotle’s Metaphysics is the foundational investigation into reality at its deepest level—what he calls wisdom or first philosophy. Unit 1 traces how humans climb from raw sensory memories to understanding why things happen, surveying Aristotle’s four causes and his critique of earlier Greek thinkers. Unit 2 asks whether chains of causes could stretch backward forever and introduces Aristotle’s method of starting from tough puzzles—untying mental knots before declaring answers. Unit 3 reveals why the study of being itself requires defending basic logical laws like non-contradiction. Finally, Unit 4 dives into Books Zeta and Eta to ask the centerpiece question: what is primary substance (ousia)—matter, form, or their living union?
+
 **Aristotle's Metaphysics (`DU DSE 9 / CBCS PHIL 211`, 4 Credits)** walks step by step through the foundational architectural books of Western first philosophy—**Books Alpha (`A`), Alpha the Little (`α`), Beta (`B`), Gamma (`Γ`), Zeta (`Z`), and Eta (`H`)** (`W. D. Ross 1934` & `David Bostock Clarendon Press`). Beginning from human wonder (`thauma`) and the quest for **Four Causes (`A`)**, solving the **impossibility of infinite causal regresses (`α`)** and untying the **15 foundational *Aporiai* (`B`)**, Aristotle defends a unified **Science of Being *qua* Being** via ***pros hen* focal unity** alongside the elenctic defense of the **Law of Non-Contradiction (`Γ`)**, culminating in his master-inquiry into **Primary Substance (*Ousia* — Form, Matter & Hylomorphic Actuality in `Z` & `H`)**.
 
 ### Why It Matters
@@ -28,7 +32,16 @@ Every foundational mystery in Western ontology springs straight out of these six
 
 ### Unit 1: Beginning Metaphysics
 
+#### Start Here — In Simple English (Basics)
+All human beings by nature desire to know, Aristotle famously begins—pointing out how much we delight just in looking at the world around us. Yet spotting facts is not yet wisdom. A skilled nurse knows that a specific herb often lowers a fever, while a doctor understands why it works inside the body. In Book Alpha, Aristotle traces this ladder from sensory experience up to wisdom, the knowledge of first causes and principles. To explain anything fully, he introduces four basic questions—what it is made of, its shape or structure, what brought it about, and its purpose—and tests how earlier philosophers and Plato tried and partially missed this complete picture.
+
 Traces the cognitive origin of philosophy in **wonder (*thauma*)**, the ladder from sensory experience to **Wisdom (*Sophía*)**, and the historical discovery of the **Four Causes** in **Aristotle’s *Metaphysics* Book Alpha (`A`), Chs. 1, 2, 3, and 10** (`W. D. Ross trans. 1934`).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Aristotle, Metaphysics Book Alpha (Chapters 1, 2, 3, and 10, trans. W. D. Ross)**
+  - *In Simple English:* Aristotle explains how we climb from everyday observation to genuine understanding. Experience tells us that something happens, while wisdom grasps the deeper why. To capture the full story of any object or event, we need four causes—its material stuff, its defining form, what sparked it, and its goal—something earlier thinkers only glimpsed piece by piece.
+  - *Deeper Philosophical Point:* In Book A.1–3 and A.10, Aristotle maps an epistemic ascent from aisthēsis (perception) and empeiria (experience) to technē (craft) and sophía (wisdom of first principles). His fourfold causal framework—material, formal, efficient, and final—serves simultaneously as a systematic taxonomy and a historical critique showing how Presocratic monism and Platonic separation of Forms faltered by neglecting causal integration.
 
 #### Book A.1–2: From Perception & Experience (Empeiria) to Wisdom (Sophía) `[Basic]`
 *Primary Source:* Aristotle, Metaphysics Book Alpha (A), Chs. 1–2 (W. D. Ross 1934)
@@ -99,7 +112,19 @@ Traces the cognitive origin of philosophy in **wonder (*thauma*)**, the ladder f
 
 ### Unit 2: Four Causes
 
+#### Start Here — In Simple English (Basics)
+Imagine trying to push a freight train that stretches backward infinitely with no locomotive up front—if there is no first mover, nothing could ever start moving. In Book Alpha the Little, Aristotle turns to method and causal order: truth is built collectively across generations, and infinite chains of causes without a first principle make real explanation impossible. Then Book Beta gives us Aristotle’s signature intellectual toolkit: before building a philosophical house, you have to inspect all the tricky puzzles blocking the road. Untying these knots—about whether one science studies all principles or whether universals are real—sets the entire agenda for the rest of the Metaphysics.
+
 Examines **Aristotle’s** proof blocking infinite causal regresses (`First Principles`), methodological exactness, and his fifteen structural metaphysical knots (**Aporiai**) via **Book Alpha the Little (`α`), Chs. 1–3** and **Book Beta (`B`), All Chapters** (`W. D. Ross trans. 1934`).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Aristotle, Metaphysics Book Alpha the Little (Chapters 1, 2, and 3, trans. W. D. Ross)**
+  - *In Simple English:* Aristotle reminds us that philosophy is a team effort across time—even thinkers who got things wrong helped sharpen our questions. He also argues that explanations cannot stretch backward into an endless chain with no beginning, and warns us not to demand mathematical precision when studying messy, living subjects.
+  - *Deeper Philosophical Point:* Book α combines a collaborative epistemology of truth with a rigorous proof in α.2 against infinite causal regresses across all four causal lines: without a first originative source, intermediate links lose explanatory power. Chapter 3 sets methodological boundaries around akribeia (exactness), insisting that standards of rigor must match the immateriality or variability of the subject matter.
+- **Aristotle, Metaphysics Book Beta (All chapters, trans. W. D. Ross)**
+  - *In Simple English:* Instead of jumping straight to tidy answers, Aristotle devotes an entire book to listing fifteen tough dilemmas—like whether invisible universals are more real than individual things, or whether perishable and eternal things share the same building blocks. Unless you wrestle with the knots first, you will never know if you are actually free of confusion.
+  - *Deeper Philosophical Point:* Book B deploys the dialectical method of aporiai (perplexities): systematically arguing both sides of foundational metaphysical puzzles before resolving them. These dilemmas expose the core tension running through the treatise—whether first philosophy is a universal ontology of being qua being or a specialized theology of separate, eternal substances—and prefigure the substance inquiries of Books Z and H.
 
 #### Book α.1 & α.3: Collective Truth Discovery & Methodological Exactness (Akribeia) `[Basic]`
 *Primary Source:* Aristotle, Metaphysics Book Alpha the Little (α), Chs. 1 & 3 (W. D. Ross 1934)
@@ -179,7 +204,16 @@ Examines **Aristotle’s** proof blocking infinite causal regresses (`First Prin
 
 ### Unit 3: Metaphysics and Logic
 
+#### Start Here — In Simple English (Basics)
+Biology studies living things and geometry studies shapes, so is there a master inquiry that studies simply what it means to be at all? In Book Gamma, Aristotle answers yes: first philosophy examines being as being. Even though healthy describes food, exercise, and complexion in different ways, all of them point back to one central notion of health; likewise, qualities and relations all depend on primary substances. Because this universal science covers everything that exists, it must also defend the most rock-bottom rule of thought and reality: the Law of Non-Contradiction—that the same thing cannot both belong and not belong to the same subject at once. Even anyone who tries to deny it ends up relying on it just to speak meaningfully.
+
 Unpacks the founding charter of Ontology—**Science of Being *qua* Being** (*pros hen* focal unity) alongside the elenctic defense of the **Law of Non-Contradiction (`LNC`)** and **Excluded Middle (`LEM`)**—across **Aristotle’s *Metaphysics* Book Gamma (`Γ`), All Chapters** (`W. D. Ross trans. 1934`).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Aristotle, Metaphysics Book Gamma (All chapters, trans. W. D. Ross)**
+  - *In Simple English:* Aristotle introduces the study of being itself, showing how different kinds of existence hang together around central, concrete things like people and trees. He then defends logic’s anchor—nothing can both be and not be the same way at the same time—not by proving it from something deeper, but by showing that anyone denying it cannot even mean a single definite word.
+  - *Deeper Philosophical Point:* Book Γ resolves the unity of ontology via pros hen (focal) homonymy: all categories of being refer back to ousia (substance). Because first principles hold across all being, metaphysics investigates logical axioms. Aristotle’s elenctic defense of the Law of Non-Contradiction (LNC) and the Law of Excluded Middle (LEM) corners relativists like Protagoras and Heraclitus through performative self-refutation.
 
 #### Book Γ.1–2: Science of Being qua Being & Pros Hen ("Focal") Unity `[Basic]`
 *Primary Source:* Aristotle, Metaphysics Book Gamma (Γ), Chs. 1–2 (W. D. Ross 1934)
@@ -252,7 +286,16 @@ Unpacks the founding charter of Ontology—**Science of Being *qua* Being** (*pr
 
 ### Unit 4: Substance
 
+#### Start Here — In Simple English (Basics)
+Point to a wooden chair, a living cat, or a golden ring, and ask what makes it fundamentally real—an ousia, or primary substance. Is it the raw stuff (wood, flesh, gold), the organizing structure, or some Platonic blueprint floating in heaven? In Book Zeta, Aristotle strips away raw matter in a famous thought experiment, showing that bare stuff with no shape cannot stand on its own as a definite this. Instead, form—the dynamic structure organizing parts into a unified whole, like how arranging B and A makes the syllable BA—takes center stage. Book Eta then ties everything together: matter is potentiality waiting to be shaped, and form is the living actuality that makes them seamlessly one.
+
 Dissects **Aristotle’s** deep ontological masterpiece on primary reality—**Substance (*Ousia*)**, **Essence**, the **Rejection of Platonic Universals (`Z.13`)**, **Form as Cause of Unity (`Z.17`)**, and **Hylomorphic Actuality (*Dynamis–Energeia* in `Eta`)**—via **Books Zeta (`Z`) and Eta (`H`)** (`David Bostock 1994 trans. & comm., Clarendon Press`).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Aristotle, Metaphysics Books Zeta and Eta (All chapters, trans. David Bostock)**
+  - *In Simple English:* Aristotle tackles the hardest puzzle in metaphysics: what makes an individual thing fundamentally real? If you mentally peel away every property of a bronze statue until only featureless stuff remains, nothing recognizable is left. Nor can general labels floating apart from individuals do the job. Instead, a thing’s living structure (form) unites its raw material into one coherent, active whole.
+  - *Deeper Philosophical Point:* In Books Z and H, Aristotle evaluates four candidates for ousia—essence, universal, genus, and substratum—rejecting bare matter (Z.3) and separated Platonic universals (Z.13). In Z.17, form emerges as the unifying structural cause (exemplified by the syllable BA over letters B and A). Book H resolves the unity of matter and form by equating them with dynamis (potentiality) and energeia (actuality).
 
 #### Book Zeta (Z.1–Z.6): Priority of Ousia, Four Candidates & Stripping Bare Matter (`Z.3`) `[Basic]`
 *Primary Source:* Aristotle, Metaphysics Book Zeta (Z), Chs. 1–6 (David Bostock trans. & comm., Clarendon Press 1994)

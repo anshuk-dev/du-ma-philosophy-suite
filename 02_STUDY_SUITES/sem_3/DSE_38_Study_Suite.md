@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+Why do giraffes have long necks, why do worker bees sacrifice themselves for the hive, and does ’human nature’ even exist as one fixed blueprint? Biology reveals astonishing facts about life, yet behind those facts lie tough philosophical puzzles that microscopes alone cannot settle. This course explores the philosophy of biology—asking what scientists really mean by ’natural selection,’ ’design,’ ’genes,’ and ’altruism.’ Across four units, we trace Darwin’s core logic, ask whether evolution selects whole groups or selfish genes, discover why modern genetics makes a single ’gene for X’ hard to pin down, and test whether human behavior can be reduced purely to biology.
+
 **Philosophy of Biology (`DU DSE 38 / CBCS PHIL 320`, 4 Credits)** investigates the foundational concepts, explanatory strategies, and metaphysical implications of modern evolutionary and molecular biology. Far from merely repeating textbook genetics, the course asks four deep philosophical questions: *(1)* What kind of causal process is **natural selection**, and why does biology require **population thinking** rather than physics-style universal laws? *(2)* At what **levels** (`gene, organism, group`) does selection act, when is a trait a genuine **adaptation** versus an architectural constraint, and can Darwinian biology make sense of **biological design and function** without an intelligent designer? *(3)* After genomics and **Evo-Devo**, **are there still unitary “genes”**, and are population genetics equations (`Hardy–Weinberg`) causal forces or statistical summaries? *(4)* Can classical biology **reduce** to molecular chemistry, does evolutionary lineage thinking dismantle essentialist **“human nature”**, and how can **altruism** evolve in a competitive Darwinian world?
 
 ### Why It Matters
@@ -28,7 +32,16 @@ For decades, twentieth-century philosophy of science treated physics as the gold
 
 ### Unit 1: Nature of Natural Selection
 
+#### Start Here — In Simple English (Basics)
+Everyone knows the slogan ’survival of the fittest,’ yet that simple phrase hides deep traps. If ’the fittest’ just means ’whoever happened to survive,’ then ’survival of the fittest’ only says ’survivors survive’—an empty circle! This unit unpacks how philosophy of biology sharpens Darwin’s great idea. Starting from Darwin’s own clear comparison between farm breeding and wild nature, we examine what turns any collection of organisms into a genuine ’Darwinian population,’ how random chance (’genetic drift’) differs from selection, and whether ’fitness’ is a real tendency or just a bookkeeping score.
+
 Maps the relationship between philosophy and biology (**Peter Godfrey-Smith 2014**, *Philosophy of Biology*, pp. 1–10), reconstructs **Charles Darwin’s (1876)** classical mechanism of natural selection (*The Origin of Species*, Ch. 4), and analyzes **Ernst Mayr (1986)** and **Christopher Stephens** (*“Natural Selection”*, pp. 111–127) on population thinking, the fitness tautology objection, probabilistic propensity, and selection versus genetic drift.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Godfrey-Smith (2014); Darwin (1876); Mayr (1986) / Stephens**
+  - *In Simple English:* Godfrey-Smith shows why biology doesn’t fit neat physics-style universal laws—it studies messy, historically shaped living populations. Darwin explains natural selection by comparing nature’s slow, silent sifting to a pigeon breeder picking prized traits. Mayr and Stephens clarify how fitness works like a weighted coin’s tendency, distinct from lucky flips.
+  - *Deeper Philosophical Point:* Godfrey-Smith differentiates philosophy of biology from general philosophy of science via population thinking and historical contingency. Darwin’s Origin Ch. 4 models variation, heritability, and differential reproduction, while Mayr’s two-step selection account and Stephens’ propensity interpretation of fitness distinguish causal selection from stochastic genetic drift.
 
 #### Peter Godfrey-Smith (2014): Philosophy of Biology vs. General Philosophy of Science `[Basic]`
 *Primary Source:* Peter Godfrey-Smith (2014), Philosophy of Biology, Ch. 1 (“Philosophy and Biology”, pp. 1–10)
@@ -101,7 +114,16 @@ Maps the relationship between philosophy and biology (**Peter Godfrey-Smith 2014
 
 ### Unit 2: Nature of Adaptation and Making Sense of the Concept of Biological Design
 
+#### Start Here — In Simple English (Basics)
+Look at an eagle’s eye or a spider’s web: they seem crafted by a master engineer, yet evolution has no conscious designer. How do we tell when a trait—like a bird’s bright tail or even the human chin—was genuinely shaped for a job, versus simply tagging along as an accidental byproduct? This unit tackles biological ’design’ and the famous question: what does natural selection actually act on—genes, whole organisms, or entire groups? We explore multi-level selection, warn against lazy ’just-so’ evolutionary stories, and ask how natural purpose makes sense without a literal creator.
+
 Examines the hierarchy of evolutionary actors via **Samir Okasha (2008)** (*“The Units and Levels of Selection”*, pp. 138–156), evaluates the scope and limits of adaptationism through **Richard C. Lewontin (1978)** (*“Adaptation”*, *Scientific American* 239(3): 212–230), and clarifies the problem of teleology, artifact analogies, and biological function via **Tim Lewens (2005)** (*“The Problems of Biological Design”*, pp. 177–192).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Okasha (2008); Lewontin (1978); Lewens (2005)**
+  - *In Simple English:* Okasha asks who wins in evolution—individual bees, selfish genes, or the whole hive—showing selection can pull in opposite directions at different levels. Lewontin warns that not every trait is an optimal design; some features just come along for the developmental ride. Lewens shows how we talk of ’design’ without needing a literal designer.
+  - *Deeper Philosophical Point:* Okasha formalizes the units-and-levels debate (replicators vs. vehicles; MLS1 vs. MLS2 group selection). Lewontin critiques naive adaptationism and engineering optimality by highlighting developmental constraints, pleiotropy, and spandrels, while Lewens analyzes etiological and teleosemantic accounts of naturalized biological function and artifact analogies.
 
 #### Samir Okasha (2008): Units and Levels of Selection (Replicators, Vehicles & MLS1 vs. MLS2) `[Intermediate]`
 *Primary Source:* Samir Okasha (2008), “The Units and Levels of Selection” in Sarkar & Plutynski (Eds.), pp. 138–156
@@ -173,7 +195,16 @@ Examines the hierarchy of evolutionary actors via **Samir Okasha (2008)** (*“T
 
 ### Unit 3: Nature of Genes and Population Genetics
 
+#### Start Here — In Simple English (Basics)
+Headlines love announcing ’Scientists find the gene for risk-taking!’ or ’the gene for happiness!’ Yet when molecular biologists peer closely at DNA, strands get cut, spliced, edited, and read differently depending on the cell’s environment. Does a neat, bead-on-a-string ’gene’ even exist? This unit examines genes, development, and population mathematics. We ask why some philosophers doubt there is one single thing called ’the gene,’ how ’evo-devo’ shows body-building rules steer evolution as much as mutations do, and whether population genetics describes real forces or just statistical summaries.
+
 Interrogates the ontology of the gene in post-genomic molecular biology via **John Dupré (2005)** (*“Are There Genes?”*, pp. 193–210), examines whether evolutionary developmental biology constitutes a new evolutionary paradigm via **Michael Ruse (2008)** (*“Evo-devo: A New Evolutionary Paradigm”*, pp. 105–124), and analyzes the mathematical architecture and causal metaphysics of **population genetics** through **Christopher Stephens (2008)** (*“Population Genetics”*, pp. 119–137).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Dupré (2005); Ruse (2008); Stephens (2008)**
+  - *In Simple English:* Dupré shows DNA is so tangled—pieces get cut, swapped, and reused in multiple ways—that there is no single tidy bead called ’a gene.’ Ruse explains ’evo-devo’: evolution works less like swapping random car parts and more like adjusting shared body-building switches. Stephens shows how population math tracks trait shifts across generations.
+  - *Deeper Philosophical Point:* Dupré argues for molecular pluralism over classical Mendelian-molecular reduction due to alternative splicing, overlapping reading frames, and epigenetic regulation. Ruse contrasts Evo-Devo modularity and developmental plasticity with the Modern Synthesis, while Stephens examines Hardy–Weinberg equilibrium and the causalist versus statisticalist debate over evolutionary forces.
 
 #### John Dupré (2005): “Are There Genes?” — Molecular Fragmentation & Pluralism `[Intermediate]`
 *Primary Source:* John Dupré (2005), “Are There Genes?” in A. O’Hear (Ed.), Philosophy, Biology and Life, pp. 193–210
@@ -250,7 +281,16 @@ Interrogates the ontology of the gene in post-genomic molecular biology via **Jo
 
 ### Unit 4: Reductionism in Biology and Making Sense of Human Nature
 
+#### Start Here — In Simple English (Basics)
+Can everything about living cells—and even human kindness or ’human nature’—eventually be boiled down to chemistry and physics? And if evolution favors survivors, why would anyone risk their life to save a stranger? This final unit tackles reductionism, human nature, and altruism. We explore why biology resists being collapsed completely into chemistry, why David Hull argues human beings have no single fixed ’essence’ (variation is normal, not a flaw!), and how evolutionary ’altruism’ about passing on copies differs sharply from genuine psychological caring.
+
 Analyzes the **reductionism vs. antireductionism** debate in molecular and evolutionary biology via **Alexander Rosenberg (1998)** (*“Reductionism (and Antireductionism) in Biology”*, pp. 120–138), critiques essentialist accounts of **human nature** through **David L. Hull (1998)** (*“On Human Nature”*, pp. 383–397), and distinguishes **evolutionary biological altruism** from **psychological altruism** via **Alexander Rosenberg (1998)** (*“Altruism: Theoretical Contexts”*, pp. 448–458).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Rosenberg (1998a); Hull (1998); Rosenberg (1998b)**
+  - *In Simple English:* Rosenberg asks whether biology is just complicated chemistry, noting that the same biological job—like a wing—can be built from very different materials, resisting easy reduction. Hull argues there is no single ’true blueprint’ of human nature; species are historical families full of natural variety. Rosenberg separates helping driven by genes from caring from the heart.
+  - *Deeper Philosophical Point:* Rosenberg evaluates reductionism via supervenience and multiple realizability, weighing physicalist reduction against explanatory autonomy. Hull’s anti-essentialist ’species-as-individuals’ thesis demolishes typological human-nature concepts, while Rosenberg’s second essay distinguishes biological/reproductive altruism (kin and reciprocal selection) from psychological motivational altruism.
 
 #### Alexander Rosenberg (1998): Reductionism, Supervenience & Multiple Realizability in Biology `[Advanced]`
 *Primary Source:* Alexander Rosenberg (1998), “Reductionism (and Antireductionism) in Biology” in Hull & Ruse (Eds.), pp. 120–138

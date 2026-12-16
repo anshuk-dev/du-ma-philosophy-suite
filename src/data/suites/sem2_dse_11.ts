@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Modality',
   guideWords: 'OPACITY — WORLDS — ESSENCE',
   orientation: {
+    simpleOverview:
+      'We constantly talk not only about what actually happens, but about what must be true, what might have happened, and what could never be otherwise. Saying I might miss the bus uses modality—the logic and metaphysics of possibility, necessity, and essence. Unit 1 starts with everyday modal words like must and can, showing how context shifts their meaning, and follows W. V. O. Quine’s famous suspicion that modal logic tangles up how we describe things with what things essentially are. Unit 2 enters the dazzling world of possible worlds, comparing Saul Kripke’s claim that names lock onto individuals across worlds with David Lewis’s bold belief that alternate worlds are physically real. Unit 3 unpacks essential versus accidental properties, and Unit 4 asks whether essence and natural powers can explain necessity without relying on possible worlds at all.',
     whatIsIt:
       '**Modality (`DU DSE 11 / CBCS PHIL 443 / PHIL 220`, 4 Credits)** investigates the logic, natural-language semantics, and metaphysics of **necessity (`□`), possibility (`◇`), counterfactuals, and essence**—moving from **Kai von Fintel (2005)** on linguistic modal bases and **W. V. O. Quine (1953)** on referential opacity and the three grades of modal involvement, through **Saul A. Kripke (1971)** on rigid designation and *a posteriori* necessity and **David Lewis (1971)** on counterpart theory, to **Teresa Robertson & Philip Atkins (2018)** on essential vs. accidental properties, **Takashi Yagisawa (2018)** on actualism vs. possibilism and the Barcan formulas, **Kit Fine (1994)** on putting essence ahead of modality, and **Barbara Vetter (2011)** on dispositional modality without possible worlds.',
     whyItMatters:
@@ -58,6 +60,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Introduction',
       whatThisUnitCovers:
         'Maps natural-language modal expressions and formal modal skepticism via **Kai von Fintel (2005)** (*"Modality and language"*, *Encyclopedia of Philosophy*, pp. 20–27) and **W. V. O. Quine (1953)** (*"Three grades of modal involvement"*, *Proceedings of the 11th International Congress of Philosophy*, 14: 65–81).',
+      simpleIntro:
+        'Notice how the single word must changes flavor in everyday speech: It must be raining outside (judging from wet umbrellas), You must wear a helmet (safety rule), or Two plus two must equal four (logical necessity). Kai von Fintel shows how human language handles all these shades neatly using context—what we already know or what rules apply. Then W. V. O. Quine raises an alarm: logic works smoothly when talking about truths and numbers, yet the moment we plug necessity inside sentences about real objects—like asking whether the number of planets is necessarily greater than seven—we trigger referential opacity, forcing philosophers to ask whether things truly have essential traits apart from how we label them.',
+      readingGuides: [
+        {
+          citation: 'Kai von Fintel, Modality and Language (2005)',
+          simpleTakeaway:
+            'Words like must, might, and can appear in dozens of everyday situations—guessing the weather, stating legal rules, or checking physical limits. Von Fintel shows that beneath these varied flavors lies one tidy system: modals look at a set of relevant possibilities (the modal base) and rank the best or most normal ones (the ordering source).',
+          deepInsight:
+            'Von Fintel synthesizes Angelika Kratzer’s contextualist semantics for natural-language modals. Epistemic, deontic, and circumstantial flavors are not lexical ambiguities; rather, a uniform quantifier over possible worlds is restricted by two context-supplied parameters—a modal base (realistic or epistemic facts) and an ordering source (laws, ideals, or stereotypes)—resolving puzzles of conditional obligation.',
+        },
+        {
+          citation: 'W. V. O. Quine, Three Grades of Modal Involvement (1953)',
+          simpleTakeaway:
+            'Quine is deeply skeptical of mixing necessity with talk about individual things. Suppose 9 is necessarily odd, and 9 happens to be the number of planets—yet the number of planets is obviously not necessarily odd! Switching labels changes truth values, which Quine warns lures us back into discredited Aristotelian claims about hidden essences.',
+          deepInsight:
+            'Quine charts three escalating levels of modal commitment: necessity as a metalinguistic predicate (harmless), as a sentential operator (de dicto), and as quantifying into modal contexts (de re). The third grade breaks substitutivity of identicals due to referential opacity, confronting philosophers with a forced choice between rejecting de re modality or reviving Aristotelian essentialism.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -201,6 +221,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Possible Worlds',
       whatThisUnitCovers:
         'Revolutions in modal metaphysics and possible-worlds semantics via **Saul A. Kripke (1971)** (*"Identity and necessity"*, *Identity and Individuation*, pp. 135–164) and **David Lewis (1971)** (*"Counterparts of persons and their bodies"*, *Journal of Philosophy* 68: 203–211).',
+      simpleIntro:
+        'If modal claims need possible worlds to make sense, what exactly are those worlds, and how do our names reach inside them? Saul Kripke answers Quine by showing that ordinary names like Hesperus and Phosphorus act as rigid designators—tags that stick to the exact same object (Venus) in every possible scenario. Because of this, true identity statements between names turn out to be necessary even when we only discover them through science! David Lewis then takes possible worlds completely literally: other worlds are concrete universes just as real as ours, where your counterparts—not strictly you—live out alternative choices.',
+      readingGuides: [
+        {
+          citation: 'Saul A. Kripke, Identity and Necessity (1971)',
+          simpleTakeaway:
+            'Kripke separates two questions philosophers used to lump together: how we learn a truth (by experience vs. pure thought) and whether it could have been otherwise. Even though astronomers needed telescopes to discover that the Morning Star and Evening Star are the same planet, Venus could never fail to be itself—making that identity necessary.',
+          deepInsight:
+            'Kripke dismantles the traditional conflation of apriority (epistemic) and necessity (metaphysical). Because proper names function as rigid designators—picking out the identical object across every counterfactual situation stipulated as a possible world—any true identity statement flanked by rigid designators (a = b) is metaphysically necessary, establishing the category of the necessary a posteriori.',
+        },
+        {
+          citation: 'David Lewis, Counterparts of Persons and Their Bodies (1971)',
+          simpleTakeaway:
+            'What does it mean to say you might have been a violinist instead of a student? For David Lewis, other possible worlds are real physical universes disconnected from ours. You do not literally exist inside two universes at once; instead, someone remarkably similar to you in another world—your counterpart—plays the violin, making the claim true.',
+          deepInsight:
+            'Lewis combines genuine modal realism with counterpart theory to dissolve transworld identity paradoxes. Because one individual cannot possess incompatible properties across worlds without violating Leibniz’s Law, de re modal truths hold via similarity-based counterpart relations. Moreover, because similarity depends on conversational criteria (personal vs. bodily), one individual can have distinct counterparts under different contexts.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -344,6 +382,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Essential and Accidental Properties',
       whatThisUnitCovers:
         'Analyzes criteria of essence and the ontology of unactualized possibilia via **Teresa Robertson & Philip Atkins (2018)** (*"Essential vs. accidental properties"*, *Stanford Encyclopedia of Philosophy*) and **Takashi Yagisawa (2018)** (*"Possible objects"*, *Stanford Encyclopedia of Philosophy*).',
+      simpleIntro:
+        'You could dye your hair blue or move to another city and still remain you—those are accidental features. Yet could you have been born a teacup or a triangle? Features you cannot lose without ceasing to exist are your essential properties. Robertson and Atkins walk through the main ways philosophers define essence, contrasting the standard test (what holds in every possible world where a thing exists) with deeper non-modal definitions. Takashi Yagisawa then raises a mind-bending puzzle about nonexistent possibilities: when we say Sherlock Holmes or my unbuilt sister could have existed, are there genuinely merely possible objects waiting in the wings (possibilism), or does only what actually exists have being (actualism)?',
+      readingGuides: [
+        {
+          citation: 'Teresa Robertson and Philip Atkins, Essential vs. Accidental Properties (SEP 2018)',
+          simpleTakeaway:
+            'This guide unpacks how philosophers draw the boundary between traits you just happen to have—like wearing a red shirt—and traits that make you what you are. The classic test checks whether you have a trait in every possible scenario where you exist, though newer philosophers question whether mere necessity captures what essence really means.',
+          deepInsight:
+            'Robertson and Atkins survey modal versus non-modal characterizations of essence—tracing the shift from standard existence-entailing modal accounts (Socrates is essentially human iff he is human in every world where he exists) toward Finean definitional approaches—while reviewing debates over origin essentialism, sortal essentialism, and whether essential truths require modal reduction.',
+        },
+        {
+          citation: 'Robertson and Atkins, Essential vs. Accidental Properties (SEP Archive URL Resource)',
+          simpleTakeaway:
+            'This direct encyclopedia reference accompanies the unit’s core study of essential properties, laying out clear examples of how modal logic handles quantified statements about what exists across worlds—including tricky cases where objects exist in one possible world yet never appear in another.',
+          deepInsight:
+            'Within the formal semantics covered in the archived Stanford Encyclopedia text, the Barcan Formula (∀x□Fx → □∀xFx) and Converse Barcan Formula (□∀xFx → ∀x□Fx) hinge on whether possible worlds share a constant domain of objects or permit variable domains, directly shaping the metaphysical debate between necessitism and contingentism.',
+        },
+        {
+          citation: 'Takashi Yagisawa, Possible Objects (SEP 2018)',
+          simpleTakeaway:
+            'Suppose I could have had a twin sister, even though in reality I am an only child. When I talk about that unbuilt sister, am I referring to some shadowy possible person out there, or just describing how our actual world could have gone differently? Yagisawa contrasts thinkers who welcome possible objects with actualists who refuse.',
+          deepInsight:
+            'Yagisawa analyzes the clash between actualism—everything that exists is actual—and possibilism—there are non-actual possible objects. Assessing Meinongian non-existent objects, Williamson’s necessitism, and modal-dimensional realism, he demonstrates how variable-domain quantified modal logic forces actualists to paraphrase away apparent reference to merely possible individuals.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -485,6 +548,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Essence and Modality',
       whatThisUnitCovers:
         'Completes the course’s post-modal turn from **possible-worlds reductionism** to **Neo-Aristotelian Essentialism and Powers** via **Kit Fine (1994)** (*"Essence and modality"*, *Philosophical Perspectives* 8: 1–16) and **Barbara Vetter (2011)** (*"Recent work: Modality without possible worlds"*, *Analysis* 71(4): 742–754).',
+      simpleIntro:
+        'For decades, philosophers treated possible worlds as the ultimate toolbox for explaining essence: something is essential to Socrates just in case he has it in every possible world where he lives. In Unit 4, two influential thinkers flip that picture upside down. First, Kit Fine presents an unforgettable puzzle: Socrates necessarily belongs to the mathematical set containing only Socrates, yet being inside a set clearly has nothing to do with what Socrates essentially is! Essence comes first, and necessity flows from it. Then Barbara Vetter takes the revolution further: instead of relying on mysterious alternate worlds at all, why not explain possibility and necessity directly through the real-world powers and dispositions of everyday things?',
+      readingGuides: [
+        {
+          citation: 'Kit Fine, Essence and Modality (1994)',
+          simpleTakeaway:
+            'Fine offers a clean knock-out against defining essence purely through necessity. Necessarily, whenever Socrates exists, the set containing Socrates also exists—yet belonging to a math set obviously does not define who Socrates is! Instead of reducing essence to possible worlds, Fine treats essence like a thing’s real definition, from which necessity follows.',
+          deepInsight:
+            'Fine’s asymmetry argument using Socrates and the singleton {Socrates} refutes modal reductionism: although □(Socrates exists → Socrates ∈ {Socrates}) holds, being a member of {Socrates} is no part of Socrates’s essence, whereas containing Socrates is essential to {Socrates}. Fine proposes a neo-Aristotelian reversal, grounding metaphysical necessity in constitutive real definitions.',
+        },
+        {
+          citation: 'Barbara Vetter, Recent Work: Modality without Possible Worlds (2011)',
+          simpleTakeaway:
+            'Why invent invisible alternate universes just to explain that a glass vase can break? Vetter reviews a growing movement that explains possibility using real capacities right here in the actual world: the vase can break simply because fragility is already built into its glass structure. Reality’s own powers do the work.',
+          deepInsight:
+            'Vetter surveys new actualist dispositional accounts of modality that eliminate possible-worlds machinery in favor of localized potentialities, powers, and causal dispositions. By anchoring metaphysical possibility in what actual objects have the capacity to do or undergo, powers dispositionalism offers a naturalistic alternative alongside Finean essentialism, though it faces challenges accounting for global or non-causal necessities.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

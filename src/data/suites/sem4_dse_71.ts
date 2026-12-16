@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Philosophy of Psychology',
   guideWords: 'CITTA-VṚTTI — KUṆḌALINĪ — EXTENDED MIND',
   orientation: {
+    simpleOverview:
+      'Have you ever wondered why your mind keeps replaying an old embarrassment, or whether your smartphone has quietly become part of your memory? Philosophy of Psychology brings ancient Indian traditions and modern Western mind-science into one honest conversation about how human minds actually work. First, you look closely at Buddhist and Yoga accounts of why thoughts spiral and how mental habits shape suffering. Next, you ask what makes Indian psychology distinct, looking at layered models of body, mind, and awareness alongside modern Indian scholarship. Then you meet Carl Jung, who bridged Eastern symbolism with depth psychology through the idea of a shared unconscious. Finally, you leap into twenty-first-century debates on embodied cognition, extended minds, and whether artificial intelligence could ever feel conscious.',
     whatIsIt:
       '**Philosophy of Psychology (`DU DSE 71`, 4 Credits, New in NEP 2025–26)** is an ambitious cross-cultural investigation into **what the mind is, how emotions and subconscious habit-energies govern thought and suffering, whether consciousness transcends the individual ego and physical body, and whether mind can extend into notebooks or emerge inside silicon AI**. Rather than treating psychology exclusively as third-person laboratory behaviorism, the syllabus places **classical Yoga and early Buddhist mental therapeutics** (`Kāma Sutta`, `Vitakkasaṇṭhāna Sutta`, Patañjali’s `Yogasūtra`) in direct conversation with **systematic Indian Psychology** (`Jadunath Sinha 1961`, `Rao & Paranjpe 2023`), **C. G. Jung’s depth-psychological bridge between Kundalini Yoga and the Collective Unconscious**, and **21st-century 4E Cognition and AI Consciousness debates** (`Clark & Chalmers 1998`, `David Chalmers 2012`). Note on official syllabus PDF: the Sem IV NEP 2026 table cell contains a clerical typo (`DSE 56`) for this course; the canonical catalog identifier is **DSE 71**.',
     whyItMatters:
@@ -58,6 +60,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Key Indian Psychological Concepts: Yoga and Buddhism',
       whatThisUnitCovers:
         'Investigates mental modifications (`citta-vṛtti`), latent karmic formations (`saṃskāra`), habit-energies (`vāsanā`), the psychological anatomy of suffering (`duḥkha`), and practical contemplative regulation across Patañjali’s *Yogasūtra* (Part 1), the *Kāma Sutta* (*Sutta Nipāta* 4.1), and the *Vitakkasaṇṭhāna Sutta* (*Majjhima Nikāya* 20).',
+      simpleIntro:
+        'When an unwelcome thought or craving grabs your attention, fighting it head-on often makes it louder. This unit explores how early Buddhist texts and Patañjali’s Yoga psychology map out the restless mind and offer practical ways to quiet it. You learn what the Sanskrit terms citta-vṛtti (the swirling fluctuations of awareness) and saṃskāra (deeply grooved mental habits) mean in everyday life. From practical strategies for replacing anxious thoughts with calmer ones to disciplined meditation, these texts treat psychology not just as theory, but as daily mental hygiene.',
+      readingGuides: [
+        {
+          citation: 'Kāma Sutta (Suttanipāta 4.1) — The Discourse on Sensuality',
+          simpleTakeaway:
+            'Chasing every sensory pleasure promises satisfaction, yet often leaves us more restless than before—like scratching an itch that only grows sharper. This short Buddhist poem shows how clinging to pleasant sights, sounds, and comforts sets up avoidable frustration, and how letting go restores inner steadiness.',
+          deepInsight:
+            'The Kāma Sutta links affective craving (kāma-taṇhā) directly to existential vulnerability (duḥkha). Rather than condemning joy itself, it diagnoses the cognitive distortion that equates transient sensory objects with lasting security, grounding early Buddhist therapeutic ethics in attentional discipline.',
+        },
+        {
+          citation: 'Vitakkasaṇṭhāna Sutta (Majjhima Nikāya 20) — The Stilling of Thoughts',
+          simpleTakeaway:
+            'Everyone gets stuck in negative thought loops. Here the Buddha gives five practical mental tools—like swapping a toxic thought for a healthy one, examining its consequences, ignoring it, tracing its cause, or simply firming up your resolve—just like replacing a rotten wooden peg with a sturdy new one.',
+          deepInsight:
+            'MN 20 anticipates modern cognitive-behavioral self-regulation by framing unwholesome cognitions (akusala-vitakka) as modifiable mental events rather than fixed identity traits. Its graduated five-step protocol moves from semantic substitution and attentional redirection to somatic inhibition, illustrating Buddhist metacognitive therapy.',
+        },
+        {
+          citation: 'Patañjali’s Yogasūtra, Part 1 (Samādhi Pāda)',
+          simpleTakeaway:
+            'Patañjali defines yoga right at the start as calming the constant ripples of the mind (citta-vṛtti-nirodha). Imagine a muddy pond: only when the ripples settle can you see clearly to the bottom. Part 1 maps five everyday mental modes—from accurate knowing to daydreaming and sleep—and explains how steady practice and non-attachment bring clarity.',
+          deepInsight:
+            'In Sāṃkhya-Yoga dualism, citta is material subtle-nature (prakṛti) illuminated by pure witnessing consciousness (puruṣa). Restraining the five vṛttis via abhyāsa (sustained practice) and vairāgya (dispassion) prevents the seer from misidentifying with mental fluctuations, culminating in objectless absorption (asaṃprajñāta-samādhi).',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -199,6 +226,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Distinctive Features of Indian Psychology',
       whatThisUnitCovers:
         'Examines the multi-layered Indian model of embodiment and Self (gross, subtle, causal, and spiritual) alongside the distinctive subject matter, consciousness-centered ontology, and first-person experiential methodology articulated by **Jadunath Sinha (1961)** and **K. Ramakrishna Rao & Anand C. Paranjpe (2023)**.',
+      simpleIntro:
+        'Standard psychology textbooks mostly study lab behavior and brain scans, often treating consciousness as a mere byproduct of neurons. This unit asks a refreshing question: what happens if we treat inner lived awareness as primary, rather than secondary? Indian thinkers describe the person like nested layers—from the physical body you feed, to breath, emotion, intellect, and a calm witness within (the kośas, or sheaths). Reading Jadunath Sinha alongside Rao and Paranjpe, you see how Indian psychology combines rigorous inner observation with ethical transformation.',
+      readingGuides: [
+        {
+          citation: 'Jadunath Sinha (1961), Indian Psychology, Vol. 2, Ch. 1',
+          simpleTakeaway:
+            'Jadunath Sinha shows that classical Indian thinkers did not separate psychology from philosophy or spirituality. Using everyday introspection and careful reasoning, they mapped emotions, attention, memory, and will in rich detail—treating the mind as something you can train and purify, not merely dissect in a laboratory.',
+          deepInsight:
+            'Sinha systematically reconstructs classical Indian theories of emotion (bhāva, rasa), volition, and affective pathology across Nyāya, Vedānta, Sāṃkhya, and Buddhism. He highlights how Indian systems bridge descriptive phenomenology with normative soteriology, avoiding the strict fact–value divide of early twentieth-century Western behaviorism.',
+        },
+        {
+          citation: 'Rao & Paranjpe (2023), Scope, Substance, and Methods of Study (Ch. 1)',
+          simpleTakeaway:
+            'Rao and Paranjpe explain why copying Western lab methods alone misses much of human experience. Think of studying music only by measuring sound waves while ignoring how a song moves you. They lay out Indian psychology’s first-person methods—like disciplined introspection and meditation—alongside third-person science.',
+          deepInsight:
+            'The authors articulate an indigenous psychological paradigm centered on consciousness-as-such (cit) rather than brain-reduced cognition. By distinguishing transpersonal witness awareness from egoic mind (manas/ahaṃkāra), they argue for methodological pluralism combining phenomenological discipline, hermeneutics of classical texts, and empirical verification.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -340,6 +385,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Consciousness: Individual and Collective',
       whatThisUnitCovers:
         'Explores the relation between individual ego-consciousness and universal transpersonal psyche through **C. G. Jung’s** seminal essays *The Concept of the Collective Unconscious* (`1959, CW Vol. 9, Part 1, pp. 42–53`) and *The Psychology of Kundalini Yoga* (`1996, Lectures 1 and 2`).',
+      simpleIntro:
+        'Why do people across completely different cultures dream of similar symbols—like wise elders, shadows, or rising serpents? Swiss psychiatrist Carl Jung believed our minds contain more than personal childhood memories. Beneath our private thoughts lies a deeper shared layer he called the collective unconscious, filled with recurring human patterns (archetypes). In this unit, you explore how Jung read Indian Kundalini yoga symbols as maps of psychological growth, while also warning Westerners not to blindly imitate Eastern practices without honoring their own cultural roots.',
+      readingGuides: [
+        {
+          citation: 'C. G. Jung (1996), The Psychology of Kundalini Yoga, Lectures 1–2',
+          simpleTakeaway:
+            'Jung treats the yoga chakras—starting with Mūlādhāra (our grounded everyday survival reality) and moving to Svādhiṣṭhāna (encountering our hidden desires and unconscious waters)—as symbols of personal growth. Rather than reading them as literal anatomy, he shows how they mirror the scary yet rewarding journey of facing your inner depths.',
+          deepInsight:
+            'Jung interprets Tantric cakra symbolism through analytical psychology as a developmental phenomenology of individuation. Mūlādhāra represents ego-consciousness anchored in empirical reality, while the awakening of Kuṇḍalinī and passage into Svādhiṣṭhāna signify the psyche’s perilous yet transformative integration of unconscious contents.',
+        },
+        {
+          citation: 'C. G. Jung (1959), The Concept of the Collective Unconscious (CW 9, Part 1)',
+          simpleTakeaway:
+            'Jung compares the personal unconscious to your private attic of forgotten experiences, and the collective unconscious to the shared blueprint of human nature we are all born with. Just as birds inherit the instinct to build nests, humans inherit deep mental patterns—archetypes—that shape our myths, dreams, and fears.',
+          deepInsight:
+            'Jung challenges Freudian reduction of the unconscious solely to repressed personal biography. Defining archetypes as inherited, contentless structural tendencies (comparable to Kantian a priori forms of psychic experience), he distinguishes the archetype-in-itself from culturally clothed archetypal images observed in comparative mythology and clinical symbolism.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -480,6 +543,59 @@ const suite: CourseStudySuite = {
       unitTitle: 'Contemporary Themes (21st Century Developments)',
       whatThisUnitCovers:
         'Examines two major twenty-first-century revolutions in philosophy of psychology and mind: **4E Cognition (`Embodied, Embedded, Enacted, Extended`)** anchored in **Andy Clark & David Chalmers (1998)** (*“The Extended Mind”*, *Analysis* 58(1): 7–19), and **AI Consciousness & Moral Status Debates** anchored in **David J. Chalmers (2012)** (*“Artificial Intelligence and the Nature of Consciousness”*, pp. 25–39).',
+      simpleIntro:
+        'Where does your mind stop—at the edge of your skull, or out in the world you touch and use? Today’s philosophers of mind argue that thinking happens with our whole body, tools, and surroundings (often called 4E cognition: embodied, embedded, enacted, and extended). Reading Andy Clark and David Chalmers, you test whether a notebook or phone can literally count as part of someone’s memory. Then you tackle one of the boldest questions of our century: if an AI mimics every human conversation, would it actually feel anything inside?',
+      readingGuides: [
+        {
+          citation: 'Andy Clark & David Chalmers (1998), The Extended Mind',
+          simpleTakeaway:
+            'Imagine Otto, who has memory loss and relies reliably on a notebook to find a museum, while Inga recalls the address from her brain. Clark and Chalmers argue that if the notebook plays the exact same guiding role as biological memory, Otto’s mind literally extends beyond his skull into the notebook.',
+          deepInsight:
+            'Clark and Chalmers defend active externalism via the Parity Principle: if an external process would count as cognitive were it inside the head, it deserves cognitive status outside it. Their Otto–Inga thought experiment sparks ongoing debates over the mark of the cognitive, coupling-constitution fallacies, and epistemic credit.',
+        },
+        {
+          citation: 'David J. Chalmers (2012), Artificial Intelligence and the Nature of Consciousness',
+          simpleTakeaway:
+            'If a computer program perfectly reproduces the step-by-step wiring of a human brain, would it feel pain, color, and joy—or remain dark inside? Chalmers argues that conscious experience depends on functional organization rather than biological carbon, meaning advanced AI could one day be genuinely conscious and deserve moral care.',
+          deepInsight:
+            'Chalmers connects the hard problem of consciousness to AI through the Principle of Organizational Invariance: any two systems with identical fine-grained functional organization share identical qualia. Using fading and dancing qualia arguments, he challenges biological chauvinism while weighing moral status under uncertainty about machine sentience.',
+        },
+        {
+          citation: 'Syllabus Assessment 1: Tutorial Activities',
+          simpleTakeaway:
+            'Small-group tutorials give you space to test complex mind theories out loud—whether debating Otto’s notebook or comparing Patañjali’s meditation stages with modern attention research. Talking ideas through with classmates turns abstract philosophy into lived understanding.',
+          deepInsight:
+            'Dialogical tutorial assessment mirrors the pramāṇa-vāda (reasoned debate) tradition of Indian philosophy and contemporary analytic seminar culture, training students to reconstruct arguments, spot hidden premises, and defend cross-cultural syntheses under peer scrutiny.',
+        },
+        {
+          citation: 'Syllabus Assessment 2: Quizzes in Class',
+          simpleTakeaway:
+            'Short in-class quizzes check that you clearly grasp key concepts—like distinguishing saṃskāra from Jungian archetypes, or functionalism from extended cognition—before moving on to deeper arguments.',
+          deepInsight:
+            'Frequent low-stakes recall anchors conceptual precision across Sanskrit, psychoanalytic, and analytic vocabularies, preventing category mistakes when comparing disparate frameworks of consciousness and cognition.',
+        },
+        {
+          citation: 'Syllabus Assessment 3: Writing Short Answers in Class',
+          simpleTakeaway:
+            'Writing crisp short answers trains you to explain big philosophical ideas in your own words without hiding behind buzzwords—a skill that proves you truly understand what you read.',
+          deepInsight:
+            'Timed concise writing develops analytical economy: stating a thesis, specifying textual evidence (from Suttas, Jung, or Chalmers), and addressing an objection cleanly within strict word limits.',
+        },
+        {
+          citation: 'Syllabus Assessment 4: Group Presentations',
+          simpleTakeaway:
+            'Group presentations invite you and your peers to connect classroom texts to real-world questions—such as smartphone dependency, mindfulness apps, or AI chatbots—and teach them clearly to the class.',
+          deepInsight:
+            'Collaborative presentations cultivate synthesis across East–West psychological paradigms and contemporary cognitive science, testing how philosophical theories illuminate socio-technical phenomena.',
+        },
+        {
+          citation: 'Syllabus Key Words: Kundalini, Collective Consciousness, AI Consciousness, Yoga, Chitta',
+          simpleTakeaway:
+            'These five anchor terms trace the whole arc of the course: from Yoga’s quieted awareness (citta) and inner transformation (kundalini) to Jung’s shared psychic depths and today’s debates over whether machines can wake up.',
+          deepInsight:
+            'Together, these keywords index the syllabus’s core comparative tension: whether consciousness is fundamentally a localized computational process, an embodied-extended relation, a transpersonal psychic depth, or non-physical witnessing awareness.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

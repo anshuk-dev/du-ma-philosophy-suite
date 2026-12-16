@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Topics in Indian Philosophy: Contemporary Reflections',
   guideWords: 'SPHOṬA — APOHA — COGNITION',
   orientation: {
+    simpleOverview:
+      'Could a 2,500-year-old Sanskrit grammar rulebook have something urgent to teach modern computer scientists, cognitive psychologists, and AI researchers? Topics in Indian Philosophy: Contemporary Reflections proves it does! This course pairs four giants of classical Indian thought with cutting-edge debates in linguistics, perception, aesthetics, and brain science. First, Pāṇini’s computational grammar and Bhartṛhari’s holistic theory of sentence meaning meet modern linguistics. Next, Buddhist thinker Dignāga’s startling idea—that words define things by ruling out what they are not—illuminates visual illusions. Then Ānandavardhana explores how poetry evokes unspoken emotion (dhvani). Finally, modern research on a geometric ’language of thought’ brings ancient and contemporary minds together.',
     whatIsIt:
       'Topics in Indian Philosophy: Contemporary Reflections—DU M.A. Elective DSE 4 (`CBCS PHIL 324`)—puts **classical Indian philosophy of language, logic, and aesthetics** (*Pāṇini, Bhartṛhari, Dignāga, and Ānandavardhana*) into direct conversation with **modern cognitive science, formal computation, linguistics, visual modularity, and Dehaene’s symbolic "Language of Thought."** Rather than treating ancient Sanskrit treatises as dusty museum relics, DSE 4 shows how Indian theories of **generative rules, sentence-holism (*sphoṭa*), exclusion-semantics (*apoha*), and aesthetic suggestion (*dhvani*)** directly illuminate twenty-first-century puzzles of mental representation.',
     whyItMatters:
@@ -58,6 +60,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Introduction: Topics in Language, Mind, and Cognition',
       whatThisUnitCovers:
         'This unit explores the classical Indian roots of formal linguistics and cognitive architecture via **Pāṇini’s *Aṣṭādhyāyī*** (focusing on `5.2.93` *indriya*, *jñāna*, *saṃjñāna*, contextualized with *Śatapatha Brāhmaṇa 6.1.1.2* & **John Kadvany 2016** on formal computation) and **Bhartṛhari’s *Vākyapadīya* Vol. I** (trans. K. A. S. Iyer; **John Brough 1953**) introducing **Śabda-tattva**, **Sphoṭa**, and **unconscious grammatical cognition**.',
+      simpleIntro:
+        'When you hear a friend say, ’Watch out, there’s a step!’ you don’t pause to add up word one plus word two like beads on a string—the whole meaning hits you in a single flash. Centuries ago, Indian thinkers asked two remarkably modern questions about that everyday miracle: how do grammar rules work like an exact computer program, and how does meaning leap from sounds to your mind? Here we see Pāṇini build an ultra-compact rule system for language and senses, and watch Bhartṛhari argue that a whole sentence carries an indivisible flash of insight (sphoṭa) rather than disconnected word-chunks.',
+      readingGuides: [
+        {
+          citation: 'Pāṇini (Aṣṭādhyāyī 5.2.93), Kadvany (2016), Bhartṛhari (Vākyapadīya I, Iyer 1965) & Brough (1953)',
+          simpleTakeaway:
+            'Pāṇini wrote grammar rules so tight and systematic that John Kadvany compares them to modern computer algorithms—even examining how words for ’sense organs’ (indriya) tie into knowing. Meanwhile, Bhartṛhari (explained clearly by John Brough) argues meaning isn’t built one isolated word at a time: just like a melody makes sense as a whole tune, a sentence triggers one unified flash of understanding (sphoṭa).',
+          deepInsight:
+            'This cluster links Pāṇini’s rule-ordered generative formalism (meta-rules, recursion, and sūtra 5.2.93 on indriya as sign of Indra/mind) via Kadvany with Bhartṛhari’s Vākyapadīya I (Brahmakāṇḍa). Brough’s 1953 rehabilitation translates sphoṭa out of mystified ’sound-substance’ readings into structuralist linguistics, defending sentence-holism (akhaṇḍa-pakṣa) and pre-reflective verbal cognition (śabdabhāvanā) against atomistic word-meaning theories.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -187,6 +200,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Perception and Cognition',
       whatThisUnitCovers:
         'This unit examines the sharp boundary between **non-conceptual perception and conceptualized language/inference** via **Dignāga’s *Pramāṇasamuccaya* Chapter V (*Anyāpoha-pariccheda*, Hayes 1988 & Pind 2015)**—unveiling Buddhism’s radical negative semantics (`apoha`: words refer solely by **excluding the non-X**)—alongside **Dorsa Amir & Chaz Firestone’s (2025)** empirical cognitive-science test of **Visual Modularity & the Müller-Lyer Illusion** (*against simplistic WEIRD cultural claims!*).',
+      simpleIntro:
+        'Point to a cow and say ’cow’—how does one word cover millions of totally different spotted, brown, and white cows? Instead of claiming an invisible ’Cowness’ floats in the sky, Buddhist thinker Dignāga offers a brilliant twist called apoha (’exclusion’): the word ’cow’ simply marks off what is not a non-cow—like drawing a chalk circle by pushing everything else outside! This unit pairs Dignāga’s fierce nominalism (only unique momentary details are real; general labels are mental shortcuts) with Amir and Firestone’s 2025 psychology paper testing whether classic optical illusions are hardwired in our eyes or shaped by culture.',
+      readingGuides: [
+        {
+          citation: 'Dignāga (Pramāṇasamuccaya Ch. V: Hayes 1988 & Pind 2015) & Amir & Firestone (2025)',
+          simpleTakeaway:
+            'Dignāga draws a sharp line between raw, one-of-a-kind reality you directly touch or see and the tidy labels your mind slaps onto it—arguing words work negatively by excluding what things aren’t. Jumping to modern psychology, Amir and Firestone examine the famous Müller-Lyer arrow illusion to ask: does growing up in carpentry-filled cities literally change how our eyes judge line length?',
+          deepInsight:
+            'Dignāga’s Pramāṇasamuccaya V (Anyāpoha-pariccheda, via Hayes and Pind) anchors Buddhist nominalism: only bare particulars (svalakṣaṇa) are causally efficacious reals, while universals (sāmānya-lakṣaṇa) are conceptual constructs (kalpanā) generated via double negation (anyāpoha). Pairing this with Amir & Firestone (2025) probes cognitive impenetrability and modularity—testing whether cultural experience penetrates early perception or operates post-perceptually.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -316,6 +340,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Language, Art, and Thought',
       whatThisUnitCovers:
         'This unit moves into Indian philosophy of **poetic language, non-literal thought, and aesthetic consciousness** through **Ānandavardhana’s *Dhvanyāloka*** (*paired with Suggested Reading Ingalls, Masson & Patwardhan’s *Locana* of Abhinavagupta*): mapping **Dhvani (suggestive power / *vyañjanā*)** over literal *abhidhā* and metaphorical *lakṣaṇā*, culminating in **Rasa-dhvani** and its deep philosophical synthesis with Kaśmīra Śaiva **Pratyabhijñā** (aesthetic *recognition* and ego-free contemplation).',
+      simpleIntro:
+        'Suppose someone says at midnight, ’Your village sits right on the Ganges river.’ Taken literally, their houses would be underwater! Taken figuratively, it means ’right on the riverbank.’ Yet why did the speaker say ’on the river’ instead of ’on the bank’? To make you feel the coolness, purity, and closeness of the water—without ever spelling those words out! That third, atmospheric layer of meaning is dhvani (resonance or suggestion), discovered by Kashmiri aesthetician Ānandavardhana. Here we explore how great poetry wakes up deep shared feelings (rasa) that flat literal language can never name directly.',
+      readingGuides: [
+        {
+          citation: 'Ānandavardhana — Dhvanyāloka',
+          simpleTakeaway:
+            'Ānandavardhana shows language works on three levels: dictionary meaning (abhidhā), stretched metaphor (lakṣaṇā), and subtle suggestion (vyañjanā or dhvani). Just as you cannot make someone laugh by solemnly announcing ’this is funny,’ a poem cannot stir grief, love, or wonder merely by naming those emotions—it lets them resonate quietly between the lines so the reader tastes rasa firsthand.',
+          deepInsight:
+            'The Dhvanyāloka establishes vyañjanā (suggestion) as an irreducible semantic power distinct from abhidhā (denotation) and lakṣaṇā (secondary indication), crowning rasa-dhvani as the ’soul of poetry’ (kāvyasyātmā). Crucially, emotional rasa cannot be vācya (literally stated) without collapsing into flat reportage; later Kashmiri thinkers like Abhinavagupta link this resonant aesthetic recognition to non-dual Pratyabhijñā consciousness.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -437,6 +472,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Cognition, Language of Thought, Neurobiology of Cognition.',
       whatThisUnitCovers:
         'This concluding unit puts classical Indian formal-symbolic insight (**Unit 1 Pāṇini**, **Unit 2 Dignāga**) into vivid empirical dialogue with cutting-edge **cognitive psychology and computational neurobiology** via **Mathias Sablé-Meyer, Kevin Ellis, Joshua Tenenbaum & Stanislas Dehaene (2022)** (*"A Language of Thought for the Mental Representation of Geometric Shapes"*, *Cognitive Psychology* 139:101527)—testing **human symbolic geometric programs** (`Language of Thought`, *Minimum Description Length*) against pure neural-network pattern recognition (`CNNs`) and non-human primates!',
+      simpleIntro:
+        'Look at a square, a star, or a crooked doodle: how does your mind remember shapes and spot patterns across cultures? Could human brains actually run on an inner ’language of thought’ built out of simple building blocks like symmetry, straight lines, and loops—almost like a mental geometry toolkit? In this final unit, we bring our whole journey into modern neuroscience and cognitive psychology! Reading a landmark 2022 study by Sablé-Meyer, Ellis, Tenenbaum, and Dehaene, we compare modern neuro-symbolic models of mental rules with Pāṇini’s formal rules and Dignāga’s mental categories to see how ancient insight and brain science illuminate each other.',
+      readingGuides: [
+        {
+          citation: 'Sablé-Meyer, Ellis, Tenenbaum & Dehaene (2022) — ’A Language of Thought for the Mental Representation of Geometric Shapes’',
+          simpleTakeaway:
+            'Why can young children and remote communities instantly spot when one shape among six breaks a clean rule—like being the only crooked rectangle? These scientists test human minds alongside computer programs and find we don’t just store fuzzy pictures; we mentally build shapes out of basic geometric rules (’repeat,’ ’parallel,’ ’equal sides’), much like combining simple words into new sentences.',
+          deepInsight:
+            'Sablé-Meyer et al. (2022) provide empirical evidence for a compositional, symbolic ’geometric language of thought’ (GLoT) predicting human and non-human primate shape perception better than pure convolutional neural networks. Synthesizing this with Pāṇinian generative recursion, Dignāgian conceptual construction (kalpanā), and Fodorian modularity illuminates cutting-edge neuro-symbolic AI debates over structured representations versus sub-symbolic connectionism.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Epistemology',
   guideWords: 'SKEPTICISM — GETTIER — NATURALISM',
   orientation: {
+    simpleOverview:
+      'How do you actually know you are sitting in a room reading these words right now rather than dreaming or inside a lifelike computer simulation? Epistemology is the philosophical study of knowledge—what separates genuine knowing from lucky guessing, and how far human certainty reaches. Unit 1 stages the classic showdown between radical skepticism and G. E. Moore’s famous common-sense proof holding up his two hands. Unit 2 asks what exact ingredients turn a true belief into knowledge, moving from Gettier’s clever counterexamples to Robert Nozick’s truth-tracking theory and medieval Indian thinker Śrīharṣa’s ruthless critique of definitions. Unit 3 investigates whether knowledge rests on rock-bottom foundations or supports itself like a raft afloat at sea. Finally, Unit 4 explores naturalized epistemology, reliability, and modern experiments testing our philosophical intuitions.',
     whatIsIt:
       '**Epistemology (`DU DSE 10 / CBCS PHIL 219`, 4 Credits)** delivers an intensive analytical and comparative investigation into **what human knowledge is, whether radical skepticism can be answered, how beliefs gain justification, and whether epistemology should surrender armchair intuition to empirical cognitive psychology (`Naturalism`)**. Bridging Anglo-American classics (*G. E. Moore, Michael Huemer, Edmund Gettier, Robert Nozick, Wilfrid Sellars, Laurence BonJour, W. V. O. Quine, Alvin Goldman, Wesley Buckwalter*) directly with **12th-century Indian philosopher Śrīharṣa’s radical anti-definitional epistemology (`Jonardon Ganeri 2017`)**, DSE 10 places Indian *pramāṇa* skepticism centuries ahead of Western Gettier puzzles!',
     whyItMatters:
@@ -58,6 +60,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Introduction',
       whatThisUnitCovers:
         'Examines philosophical skepticism (`Veil of Perception` & Brain-in-a-Vat Closure puzzles) alongside common-sense and direct-realist defenses through **Michael Huemer (2001)** (*"The Lure of Skepticism"*, Ch. II in *Skepticism and the Veil of Perception*) and **G. E. Moore (2008)** (*"Proof of an External World"* pp. 26–28 & *"Certainty"* pp. 31–34).',
+      simpleIntro:
+        'Think of a movie where a character wakes up only to discover their whole life was a hallucination. Skeptics turn that sci-fi chill into a logical puzzle: if all your sensory experiences would feel identical inside a vivid dream, how can you rule out that you are dreaming right now—and if you cannot rule that out, do you really know anything about the world outside your mind? Michael Huemer breaks down how skeptical arguments trap us behind a veil of private mental images. Then G. E. Moore strikes back with an unforgettable move: he holds up his hands and says, here is one hand, here is another—claiming we can be far surer of our hands than of any clever philosophical doubt.',
+      readingGuides: [
+        {
+          citation: 'Michael Huemer, The Lure of Skepticism (2001)',
+          simpleTakeaway:
+            'Huemer explains why philosophical skepticism feels so hard to beat once you accept a tempting picture of perception. If we never directly touch apples and chairs, but only see private mental snapshots inside our heads, a clever deceiver could fake those snapshots easily. Skepticism gets its bite by pairing that veil of perception with a rule saying knowledge transfers to ruling out wild alternatives.',
+          deepInsight:
+            'Huemer formalizes the standard skeptical argument via epistemic closure: if you know you have hands, and knowing that entails knowing you are not a disembodied brain-in-a-vat, yet you cannot know the latter, then ordinary perceptual knowledge collapses. He diagnoses the trap as indirect realism—treating sense-data as an evidentiary barrier—setting up direct realism as the cure.',
+        },
+        {
+          citation: 'G. E. Moore, Proof of an External World (2008)',
+          simpleTakeaway:
+            'Instead of debating abstract theories of reality, Moore steps up to a podium, raises both hands, and offers a crisp two-step proof: here is one hand, here is another, so at least two external objects exist. His point is not to ignore skeptics out of laziness, but to show that everyday facts have stronger evidence than skeptical premises.',
+          deepInsight:
+            'Moore’s proof illustrates the famous Moorean Shift: faced with an argument whose premises entail rejecting everyday knowledge, it is more rational to reject one of the skeptic’s philosophical premises than to abandon the starting certainties of common sense. Yet critics object that the proof begs the question against radical skepticism by presupposing perceptual reliability.',
+        },
+        {
+          citation: 'G. E. Moore, Certainty (2008)',
+          simpleTakeaway:
+            'Moore examines what it takes to say you know something with complete certainty, focusing on simple claims like I am standing up right now. Even if he cannot prove he is not dreaming by pointing to a single guaranteed sign, Moore argues that our certainty about ordinary physical surroundings remains more credible than the skeptic’s sweeping doubt.',
+          deepInsight:
+            'In Certainty, Moore distinguishes grammatical, logical, and epistemic senses of certainty and confronts the dream argument head-on. While acknowledging he lacks a strict deductive proof of not dreaming, Moore insists the skeptic also presupposes external empirical claims in formulating the skeptical scenario, exposing an internal asymmetry in the skeptic’s burden of proof.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -195,6 +222,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'The Definition of Knowledge',
       whatThisUnitCovers:
         'Examines the breakdown of the classical tripartite definition (`JTB`) and rival post-Gettier rescues across traditions via **Edmund Gettier (1963)** (*"Is Justified True Belief Knowledge?"*, *Analysis* 23(6): 121–123), **Robert Nozick (2008)** (*"Knowledge and Skepticism"*, pp. 255–279), and **Jonardon Ganeri (2017)** (*"Śrīharṣa’s Dissident Epistemology: Of Knowledge as Assurance"*, *Oxford Handbook of Indian Philosophy*).',
+      simpleIntro:
+        'Suppose a broken clock happens to stop at 3:15, and you glance at it at exactly 3:15—your belief about the time is both true and backed by a usually reliable clock, yet nobody calls that real knowledge! For centuries, philosophers thought knowledge meant simply Justified True Belief (JTB). In a three-page bombshell, Edmund Gettier wrecked that formula with clever cases of double luck where you end up right for the wrong reasons. Robert Nozick responds by requiring beliefs to track the truth across nearby possibilities, while Jonardon Ganeri introduces 12th-century Indian thinker Śrīharṣa, who uncovered Gettier-like traps centuries earlier while dismantling Nyāya definitions of knowledge.',
+      readingGuides: [
+        {
+          citation: 'Edmund Gettier, Is Justified True Belief Knowledge? (1963)',
+          simpleTakeaway:
+            'Gettier shattered a two-thousand-year-old recipe for knowledge using two simple stories about lucky accidents. Suppose a friend gives you good reason to think Jones owns a Ford, so you infer either Jones owns a Ford or Brown is in Barcelona—and it turns out Jones does not, yet Brown happens by sheer coincidence to be in Barcelona. Your belief is justified and true, yet clearly not knowledge.',
+          deepInsight:
+            'Gettier exploits two assumptions: fallibilism (justification does not guarantee truth) and closure of justification under entailment. Because a justified false belief can entail a truth that holds for completely unrelated reasons, JTB leaves an open gap for epistemic luck, triggering decades of post-Gettier attempts to add an anti-luck or safety condition.',
+        },
+        {
+          citation: 'Robert Nozick, Knowledge and Skepticism (2008)',
+          simpleTakeaway:
+            'Nozick replaces standard justification with truth-tracking: you know something only if your belief acts like a good thermometer—if the truth had been different, you would not have believed it, and if it holds in slightly varied circumstances, you still believe it. Cleverly, this lets you know you have hands without needing to know you are not a brain in a vat.',
+          deepInsight:
+            'Nozick’s tracking account pairs sensitivity (if ¬p were true, S would not believe p) with adherence across close possible worlds. Because the brain-in-a-vat world is too remote to undermine sensitivity for ordinary beliefs, yet our belief in not being envatted fails sensitivity, Nozick rescues everyday knowledge by boldly denying epistemic closure.',
+        },
+        {
+          citation: 'Jonardon Ganeri, Śrīharṣa’s Dissident Epistemology: Of Knowledge as Assurance (2017)',
+          simpleTakeaway:
+            'Long before Gettier, the 12th-century Indian philosopher Śrīharṣa spotted the exact same flaw in classical Indian definitions of knowledge. Imagine mistaking shimmering fog for smoke and correctly guessing there is fire—your guess happens to be true, yet it is sheer luck. Śrīharṣa argued that knowledge cannot be neatly defined by rules; instead, we treat beliefs as knowledge when they give practical assurance.',
+          deepInsight:
+            'Ganeri reconstructs Śrīharṣa’s Khaṇḍanakhaṇḍakhādya as a radical critique of Nyāya causal definitions of pramā (veridical cognition). By generating Gettier-style counterexamples (e.g., mistaking dust for smoke over a hidden fire) and regress puzzles around defining rightness, Śrīharṣa anticipates modern skepticism toward conceptual analysis and proposes an anti-essentialist, pragmatic model of knowledge as assured inquiry.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -332,6 +384,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'The Question of Foundations',
       whatThisUnitCovers:
         'Unpacks the **Regress Problem of Justification** (`Foundationalism vs. Coherentism`) and the decisive assault on naive empiricism via **Wilfrid Sellars (2008)** (*"Does Empirical Knowledge Have a Foundation?"*, pp. 94–98 — **The Myth of the Given**) and **Laurence BonJour (2017)** (*"The dialectic of foundationalism and coherentism"*, *Blackwell Guide to Epistemology*, pp. 117–142).',
+      simpleIntro:
+        'Ask a curious child why? enough times, and every answer sparks another question. Beliefs work the same way: if Belief A is justified by Belief B, and B by C, where does the chain end? Ancient skeptics argued there are only three messy exits—an endless regress, a circular loop, or an arbitrary stop. Foundationalists answer that basic sensory experiences halt the chain safely like concrete footings beneath a house. In this unit, Wilfrid Sellars attacks that idea as the Myth of the Given, arguing a raw sensation cannot justify anything unless you already possess concepts, while Laurence BonJour weighs coherentism—a web of mutually supporting beliefs—against revised forms of foundationalism.',
+      readingGuides: [
+        {
+          citation: 'Wilfrid Sellars, Does Empirical Knowledge Have a Foundation? (2008)',
+          simpleTakeaway:
+            'Sellars challenges the comforting idea that pure sensory flashes—just feeling redness—can automatically anchor all our knowledge without help from language or concepts. A parrot or thermometer reacts to red light without knowing anything. To justify a belief, an experience must enter the logical space of reasons, where we can question, infer, and defend claims.',
+          deepInsight:
+            'Sellars dismantles the Myth of the Given—the claim that non-conceptual episodes can be both causally immediate and epistemically authoritative. Justification requires placing beliefs within the normative space of reasons rather than mere causal impact. Rather than flatly rejecting foundations, Sellars reinterprets observation reports as reliable social-conceptual responses whose authority depends on broader background competence.',
+        },
+        {
+          citation: 'Laurence BonJour, The Dialectic of Foundationalism and Coherentism (2017)',
+          simpleTakeaway:
+            'BonJour maps the classic tug-of-war over how beliefs get justified. If foundations cannot stop the endless why? chain without seeming arbitrary, maybe beliefs support one another like interlocking planks in a raft floating at sea (coherentism). Yet pure coherence seems cut off from the real world—pushing BonJour to explore whether direct conscious awareness can safely anchor us after all.',
+          deepInsight:
+            'BonJour frames the epistemic regress problem (Agrippan trilemma) and systematically evaluates classical foundationalism against coherentism. After exposing coherentism’s vulnerability to the input and alternative-coherent-systems objections, he probes modest foundationalism and direct acquaintance with one’s own conscious states as ways to combine rational non-arbitrariness with world-directed constraint.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -469,6 +539,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Naturalism',
       whatThisUnitCovers:
         'Examines the naturalistic turn away from traditional armchair justification toward cognitive science, reliable processes, and experimental metaphilosophy via **W. V. O. Quine (2008)** (*"Epistemology Naturalized"*, pp. 528–537), **Alvin Goldman (2008)** (*"What is Justified Belief?"*, pp. 333–347), and **Wesley Buckwalter (2024)** (*"A Guide to Thought Experiments in Epistemology"*, 3rd ed.).',
+      simpleIntro:
+        'Instead of sitting in an armchair inventing airtight definitions of knowledge, what if philosophy teamed up with psychology and brain science to study how real humans actually form reliable beliefs? W. V. O. Quine makes that bold proposal in Epistemology Naturalized—suggesting we hand the question of how limited sensory inputs produce rich theories over to empirical psychology, sparking fierce debate over whether science can capture what we ought to believe. Alvin Goldman offers a bridge with process reliabilism: a belief counts as justified when produced by a trustworthy cognitive habit like sharp vision rather than wishful thinking. Finally, Wesley Buckwalter shows how experimental philosophy tests real people’s intuitions about thought experiments.',
+      readingGuides: [
+        {
+          citation: 'W. V. O. Quine, Epistemology Naturalized (2008)',
+          simpleTakeaway:
+            'Quine argues that the traditional quest to prove science from pure logic and sensory certainty has failed completely. Instead of trying to build knowledge from scratch outside science, epistemologists should study how real human brains turn tiny hits of light and sound into whole maps of the physical world—making epistemology a chapter of psychology.',
+          deepInsight:
+            'Following Carnap’s failure to reduce theoretical sentences to sensory observation, Quine urges replacing foundationalist justification with naturalistic description of the causal link between sensory stimulation and scientific theory. Critics like Jaegwon Kim object that stripping away normative evaluation (what counts as good evidence) leaves Quine changing the subject rather than answering epistemology.',
+        },
+        {
+          citation: 'Alvin Goldman, What is Justified Belief? (2008)',
+          simpleTakeaway:
+            'Why is trusting careful memory justified while trusting a horoscope is not? Goldman offers a delightfully simple answer: a belief is justified whenever it comes from a reliable mental process—one that produces mostly true beliefs in the real world. You do not even have to inspect your brain’s wiring to benefit from its reliability.',
+          deepInsight:
+            'Goldman pioneers externalist process reliabilism, defining justification in terms of truth-conducive cognitive mechanisms rather than internal conscious access. While cleanly naturalizing epistemic normativity, the view faces two iconic counterexamples: BonJour’s reliable clairvoyant (reliability without subjective evidence appears insufficient) and the New Evil Demon problem (deceived victims still seem intuitively justified).',
+        },
+        {
+          citation: 'Wesley Buckwalter, A Guide to Thought Experiments in Epistemology (2024)',
+          simpleTakeaway:
+            'Philosophers love wild stories—broken clocks, evil demons, fake barns—to test what counts as knowledge. Buckwalter asks a practical check: do ordinary people actually agree with philosophers’ verdicts about those stories, or do results shift with framing and background? Experimental philosophy treats armchair intuitions as real psychological data worth testing carefully.',
+          deepInsight:
+            'Buckwalter audits the role of intuition pumps and thought experiments across contemporary epistemology through the lens of experimental philosophy (X-Phi). Examining empirical studies on Gettier cases, fake-barn scenarios, and contextualism, he explores when variation across demographics or framing reveals cognitive bias versus genuine conceptual sensitivity, sharpening philosophical methodology.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

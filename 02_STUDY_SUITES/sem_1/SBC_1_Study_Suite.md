@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+Why do smart people fall for obvious scams, share fake news without checking, or panic over tiny risks while ignoring major dangers? This course connects everyday philosophy of rationality with hands-on statistical thinking. In the first half, we ask what it truly means to be rational: not being a cold, emotionless robot, but choosing reliable rules of evidence, spotting faulty shortcuts, and weighing probabilities honestly. We learn how logic, Bayesian updating, and careful scientific experiments protect us from self-deception. In the second half, we step into data and real-world decisions—exploring how human reason differs from AI chatbots, how life-changing choices test standard models of decision-making, and how basic tools like sampling, averages, and hypothesis tests help you separate genuine patterns from lucky noise.
+
 **Rationality and Statistical Understanding (`DU SBC 1`, NEP 2025–26, 2 Credits)** bridges normative **philosophical rationality** (`Steven Pinker 2021`, `Nigel Warburton 2000`, `L. A. Paul 2014`) with **practical statistical literacy and cognitive bias debugging** (`Paul Bloom 2023`, `Lydia Page 2024`, `Danielle Navarro 2015`, `Andy Field et al. 2012`). Instead of treating logic, probability, and experimental design as dry algebra divorced from human choices, SBC 1 teaches students how evidence, base rates, causal control groups, Type I/II hypothesis errors, and transformative personal decisions shape daily reason.
 
 ### Why It Matters
@@ -28,7 +32,16 @@ Every headline screams frightening statistics, viral AI chatbot claims, and mira
 
 ### Unit 1: Reasons and Rationality
 
+#### Start Here — In Simple English (Basics)
+Suppose a medical test is ninety-nine percent accurate, and you test positive for a rare disease that affects one in ten thousand people. Most people—even doctors—guess they almost certainly have the disease, when in reality the odds are still under one percent! Why do our gut instincts stumble so reliably on puzzles like this? This unit introduces normative rationality: the shared standards of logic, probability, and evidence that help us form truer beliefs. Alongside Steven Pinker’s tour of human reason and Nigel Warburton’s pocket guide to everyday fallacies, we learn how to debug our own blind spots.
+
 Explores normative rules of logic, probability, evolutionary/ecological rationality, everyday fallacies, and scientific control logic via **Steven Pinker (2021)** (*Rationality*, Chs. 1, 2, 3, 4, 10, 11), **Nigel Warburton (2000)** (*Thinking from A to Z*), and core experimental principles (**Replication & Control Groups**).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Pinker, S. (2021), Chs. 1–4, 10–11 & Warburton, N. (2000), Thinking from A to Z.**
+  - *In Simple English:* Pinker shows that humans are not hopelessly foolish—our instincts fit small-group survival well, which is why they misfire on modern statistics, rare risks, and social media echo chambers. Learning logic, base-rate math, and fair experimental controls upgrades our toolkit, while Warburton gives quick alphabetized habits to spot sneaky tricks in daily arguments.
+  - *Deeper Philosophical Point:* Pinker synthesizes evolutionary psychology with normative rationality: ecological heuristics diverge from formal deductive logic and Bayesian probability updating, yet collective institutions—peer review, replication, adversarial debate—correct individual cognitive biases. Warburton complements this macro-account with micro-level informal fallacy diagnostics for ordinary discourse.
 
 #### Pinker (2021, Chs. 1–2): Normative Rationality, Ecological Fit & Why Humans Look Irrational `[Basic]`
 *Primary Source:* Steven Pinker (2021), Rationality: What It Is, Why It Seems Scarce, Why It Matters, Chs. 1–2
@@ -114,7 +127,16 @@ Explores normative rules of logic, probability, evolutionary/ecological rational
 
 ### Unit 2: Statistical Thinking and Biases
 
+#### Start Here — In Simple English (Basics)
+Chatbots can write fluent essays, yet still fail simple common-sense checks that a child passes. Meanwhile, real people face big life decisions—like becoming a parent or moving to a new country—where nobody can calculate the emotional payoff beforehand. This unit pairs philosophical puzzles about human vs. machine rationality and transformative choices with practical statistical literacy. You will learn how researchers design experiments, avoid skewed samples, interpret p-values without hype, and test hypotheses honestly against real data.
+
 Unites cognitive psychology & AI boundaries (**Paul Bloom 2023** Ch. 8; **Lydia Page 2024** on ChatGPT pragmatics), **L. A. Paul’s (2014)** *Transformative Experience* & Hierarchical Bayesian Models (`pp. 159–193`), and hands-on **statistical inference (`Danielle Navarro 2015`, Chs. 1–2, 5–7, 9–11; `Field et al. 2012`, Chs. 1–2)**: distributions, H₀/H₁, p-values, sampling, Type I/II errors.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Bloom (2023), Page (2024), Paul (2014, pp. 159–193), Navarro (2015) & Field et al. (2012).**
+  - *In Simple English:* Bloom and Page show why human rationality relies on real-world stakes and common sense that statistical chatbots lack, while L. A. Paul examines choices that transform who you are before you can predict the outcome. The practice guides from Navarro and Field turn those ideas into hands-on skills: collecting fair samples, checking distributions, and running honest hypothesis tests.
+  - *Deeper Philosophical Point:* This unit bridges decision-theoretic philosophy and frequentist inference: Paul’s epistemic challenge of transformative experience tests hierarchical Bayesian expectation models, while Page’s critique of disembodied LLM token-prediction contrasts with Bloom’s adaptive human reasoning. Navarro and Field ground these debates operationally through sampling theory, Type I/II error trade-offs, and experimental design.
 
 #### Paul Bloom (2023) vs. Lydia Page (2024): Human Rational Resilience vs. ChatGPT’s Missing Grounding `[Basic]`
 *Primary Source:* Paul Bloom (2023), Psych Ch. 8 ("The rational animal"); Lydia Page (2024)

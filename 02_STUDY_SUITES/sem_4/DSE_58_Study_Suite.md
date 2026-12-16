@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+Stop for a second and try to think a complex thought—like "Next Tuesday I should call my sister before the train leaves"—without using any words in your head at all. Suddenly, it’s hard to tell where language ends and thought begins! This course tackles one of philosophy and cognitive science’s sharpest puzzles: does language merely translate private thoughts we already had, or does it actively build what we are able to think? Unit 1 examines Benjamin Lee Whorf and Ludwig Wittgenstein through George Lakoff and Diane Proudfoot. Unit 2 asks what kind of thinking happens without words in animals, infants, and pre-verbal experience via Lev Vygotsky and Dieter Lohmar. Unit 3 tests bold claims by Peter Carruthers and Donald Davidson that higher, rational thought literally requires language. Finally, Unit 4 explores Andy Clark and Ruth Millikan’s view of words as mental tools and cognitive partners.
+
 **Language and Thought (`DU DSE 58 / CBCS PHIL 422`, 4 Credits)** investigates one of philosophy and cognitive science’s most foundational disputes: **Does human language merely express pre-existing private thoughts, actively shape conceptual categories, or constitutively enable propositional and cross-domain reasoning itself?** Across four tightly linked units, the course brings together **linguistic relativity (`Benjamin Lee Whorf & George Lakoff 1987`)**, **late-Wittgensteinian anti-mentalism (`Diane Proudfoot 2009`)**, **developmental & phenomenological accounts of non-linguistic cognition (`Lev Vygotsky 1986/1934 & Dieter Lohmar 2012`)**, **analytic arguments for linguistic constitution (`Peter Carruthers 2002 & Donald Davidson 1982, 1994`)**, and **biosemantic & extended-cognition models of cognitive augmentation (`Ruth Millikan 2001 & Andy Clark 1998`)**.
 
 ### Why It Matters
@@ -28,7 +32,19 @@ Think through four live philosophical puzzles driving DSE 58: *(1)* If Hopi or D
 
 ### Unit 1: Language, Meaning & Conceptualization: Wittgenstein and Whorf
 
+#### Start Here — In Simple English (Basics)
+Does speaking a language with twenty words for snow—or no separate words for "blue" and "green"—actually change how you think and see the world? That famous question comes from Benjamin Lee Whorf, often praised or caricatured as "linguistic relativism." Unit 1 clears away cartoonish misunderstandings of Whorf with cognitive linguist George Lakoff, then brings in Diane Proudfoot’s sharp Wittgensteinian twist: maybe asking "does language shape thought?" already falls into a trap by treating "thought" and "language" like two completely separate boxes inside your skull!
+
 Re-examines linguistic relativity and the very framing of the “Does language shape thought?” question through **George Lakoff (1987)** (*“Whorf and Relativism”*, Ch. 18 in *Women, Fire and Dangerous Things*) and **Diane Proudfoot (2009)** (*“Meaning and mind: Wittgenstein’s relevance for the ‘Does Language Shape Thought?’ debate”*, *New Ideas in Psychology*, 27, 163–183).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Proudfoot, D. (2009) — Meaning and Mind: Wittgenstein & “Does Language Shape Thought?”**
+  - *In Simple English:* Asking "does language shape thought?" sounds harmless, like asking "does rain soften clay?" Yet Proudfoot shows Wittgenstein would challenge the question itself! If you picture thoughts as invisible mental movies locked inside your head that words later dress up, you’ve already built a false picture. In real life, expressing ourselves in language is part of what thinking looks like.
+  - *Deeper Philosophical Point:* Proudfoot deploys Wittgenstein’s anti-mentalism and rule-following critique to expose a shared Cartesian presupposition uniting both Whorfian relativists and anti-Whorfian Universalists (like Fodor/Pinker): both treat thought and language as distinct internal/external realms capable of causal influence. For Wittgenstein, thinking is not an inner representational accompaniment to speech, dissolving the standard empirical framing of the "shape" debate.
+- **Lakoff, G. (1987) — Whorf and Relativism (Women, Fire, and Dangerous Things)**
+  - *In Simple English:* Critics mocked Whorf by saying "if a language has no word for X, its speakers can’t even notice X!" Lakoff defends a smarter, fairer reading of Whorf: language doesn’t trap you in an unbreakable prison (linguistic determinism), because people can learn new ideas. Still, everyday grammar and hidden categories gently steer what our minds notice effortlessly—and translating a sentence word-for-word isn’t the same as truly understanding another culture’s conceptual world.
+  - *Deeper Philosophical Point:* Lakoff distinguishes radical linguistic determinism from subtle Whorfian linguistic relativity, emphasizing Whorf’s insight into "covert categories" (cryptotypes) and grammatical habitualization. Critiquing objectivist semantics, Lakoff contrasts mechanical "translation" with deeper "understanding" grounded in "experiential realism," showing how divergent conceptual systems remain mutually intelligible without presupposing a single universal, culture-free Mentalese.
 
 #### Whorfian Linguistic Relativity vs. Determinism & Covert Categories (`Lakoff 1987`) `[Basic]`
 *Primary Source:* George Lakoff (1987), “Whorf and Relativism,” Ch. 18 in Women, Fire and Dangerous Things (see also Whorf 1956)
@@ -101,7 +117,19 @@ Re-examines linguistic relativity and the very framing of the “Does language s
 
 ### Unit 2: Non-Linguistic Thought: Animals, Infants, Phenomenology
 
+#### Start Here — In Simple English (Basics)
+A hungry squirrel remembers where it buried acorns; a pre-verbal toddler points excitedly at a dog; an architect sketches shapes in her head before picking a single word. Clearly, plenty of smart thinking happens without speaking out loud! Unit 2 investigates non-linguistic thought from two rich angles. Russian psychologist Lev Vygotsky tracks how babies’ early problem-solving and early babbling start on separate tracks, then fuse—turning spoken social chatter into silent "inner speech." Phenomenologist Dieter Lohmar then peeks into our wordless daydreaming, showing how visual "scenic phantasy" lets us think in vivid situations.
+
 Examines genuine non-linguistic cognition in animals, infants, and adult consciousness via **Lev Vygotsky (1986/1934)** (*Thought and Language*, Ch. 7: *“Thought and Word”*) and **Dieter Lohmar (2012)** (*“Language and non-linguistic thinking”*, *Oxford Handbook of Contemporary Phenomenology*).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Lohmar, D. (2012) — Language and Non-Linguistic Thinking**
+  - *In Simple English:* Have you ever figured out how to pack a tight car trunk—or remembered an awkward meeting—by running a quick silent movie in your imagination without uttering a single word? Dieter Lohmar studies this kind of wordless thinking through phenomenology. Using "scenic phantasy" and typical everyday patterns, humans and animals can weigh options, expect trouble, and solve problems long before language steps in.
+  - *Deeper Philosophical Point:* Drawing on Husserlian phenomenology, Lohmar provides a structural account of non-linguistic thinking centered on "scenic phantasy" (imagistic situational representation) and pre-predicative "empirical types." Demonstrating how perception, memory, and expectation synthesize meaningful anticipations without linguistic syntax, Lohmar explains the cognitive continuity between non-human animals, pre-verbal infants, and adult wordless reasoning.
+- **Vygotsky, L. (1986/1934) — Thought and Language, Chapter 7**
+  - *In Simple English:* Watch a four-year-old building a block tower: she talks out loud to herself—"now put the red one here, oops!" Adults stop doing this out loud, yet that helpful voice didn’t vanish; it moved inside to become silent "inner speech." Vygotsky shows how thought and language begin separately in infancy, merge around age two, and pack huge personal meaning (smysl) into tiny shorthand mental phrases.
+  - *Deeper Philosophical Point:* In Chapter 7, Vygotsky traces the ontogenetic convergence of pre-intellectual speech and pre-linguistic thought into verbal thought. Tracing how social speech differentiates into "egocentric speech" and internalizes into "inner speech," he identifies its distinctive syntactic condensation (pure "predication") and semantic primacy of contextual "sense" (smysl) over dictionary "meaning" (znachenie)—revealing thought as an unfolding, dynamic movement rather than static inner speech.
 
 #### Vygotsky (1986/1934, Ch. 7): Independent Developmental Roots & Merging Curves of Thought and Speech `[Basic]`
 *Primary Source:* Lev Vygotsky (1986/1934), Thought and Language, Chapter 7 (“Thought and Word”)
@@ -176,7 +204,22 @@ Examines genuine non-linguistic cognition in animals, infants, and adult conscio
 
 ### Unit 3: Linguistic Constitution of Thought
 
+#### Start Here — In Simple English (Basics)
+Could a creature with zero language hold genuine beliefs, feel surprised when proven wrong, or combine ideas across completely different subjects? Unit 3 examines two famous arguments saying "no"—that full-blown rational thought is actually built out of language itself. Cognitive philosopher Peter Carruthers argues that while our minds have separate modules (like space, social smarts, and tools), natural language acts as the universal switchboard linking them together. Philosopher Donald Davidson goes even further, claiming you cannot even have beliefs or rational thought without sharing a language with another speaker—and challenging the very idea of completely untranslatable "conceptual schemes."
+
 Presents the strongest contemporary cognitive-scientific and analytic-philosophical cases claiming language *constitutes* central human thought or rational belief via **Peter Carruthers (2002)** (*“The cognitive functions of language”*, *Behavioral & Brain Sciences*, 25, 657–726), **Donald Davidson (1994/1974)** (*“On the Very Idea of a Conceptual Scheme”*, *PAPA*, 47, 5–20), and **Donald Davidson (1982)** (*“Rational Animals”*, *Dialectica*, 36(4)).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Carruthers, P. (2002) — The Cognitive Functions of Language (BBS, 25, pp. 657–726)**
+  - *In Simple English:* Suppose a human brain has separate specialist zones—one for navigating rooms, another for spotting colors. Rats struggle to combine "near the blue wall" with "turn left" at the same time; young kids struggle too until they master spatial words like "left of the blue wall"! Carruthers argues natural language isn’t just a walkie-talkie for chatting: it is the mental glue letting separate brain systems combine ideas.
+  - *Deeper Philosophical Point:* Rejecting purely communicative accounts of language, Carruthers defends a "weak" yet constitutive cognitive thesis: within a massively modular mind, natural language sentences (via logical form and inner rehearsal) serve as the central medium integrating outputs across encapsulated domain-specific modules—explaining distinctively human cross-modular reasoning, conscious propositional thought, and flexible planning.
+- **Davidson, D. (1994/1974) — On the Very Idea of a Conceptual Scheme**
+  - *In Simple English:* People sometimes say two cultures live in completely different "conceptual worlds" so alien they can never understand each other. Donald Davidson dismantles that dramatic claim. To even recognize someone else as having a "scheme" or speaking a language, we already have to translate most of their words and assume they share true beliefs about the everyday world around us.
+  - *Deeper Philosophical Point:* Davidson attacks the "third dogma of empiricism"—the dualism between an organizing "conceptual scheme" and an unorganized "empirical content." Through his Principle of Charity and radical interpretation, he demonstrates that total untranslatability is incoherent: massive agreement in true beliefs about a shared objective world is a transcendental precondition for attributing any beliefs or language at all.
+- **Davidson, D. (1982) — Rational Animals (Dialectica, 36[4])**
+  - *In Simple English:* My dog runs to the door when he hears keys—doesn’t he "believe" I’m coming home? Davidson gives a surprising answer: not in the strict philosophical sense! To truly hold a belief, you must grasp the difference between thinking something is true and being mistaken—which brings "surprise." That grasp of objective truth, Davidson argues, requires "triangulation"—two speakers communicating about a shared world.
+  - *Deeper Philosophical Point:* Davidson argues that non-linguistic animals lack propositional attitudes (beliefs, desires) and rationality because having a belief entails possessing the concept of belief—the capacity to recognize error and surprise. Through "triangulation" (two subjects mutually interacting with each other and a common object), only linguistic communication fixes the determinate content and objectivity required for genuine thought.
 
 #### Peter Carruthers (2002): Natural Language as the Medium of Cross-Modular Thought `[Intermediate]`
 *Primary Source:* Peter Carruthers (2002), “The cognitive functions of language,” Behavioral & Brain Sciences, 25, 657–726
@@ -249,7 +292,19 @@ Presents the strongest contemporary cognitive-scientific and analytic-philosophi
 
 ### Unit 4: Language as Cognitive Augmentation: Influence & Interface
 
+#### Start Here — In Simple English (Basics)
+Even if animals can think without words, anyone who has ever scribbled a grocery list, whispered steps aloud while assembling furniture, or talked through a tough choice with a friend knows words supercharge our brains! Unit 4 explores language not as an empty prison or mere telephone wire, but as an active "cognitive augmentation." Andy Clark compares words to crutches, maps, and scratchpads—"external scaffolding" that lets limited biological brains tackle huge problems. Ruth Garrett Millikan closes the course by looking at how language and thought evolved together like longtime partners.
+
 Moves beyond simple either/or binaries (“total independence vs. total constitution”) to study how language **interfaces with and computationally augments** cognition through **Andy Clark (1998)** (*“Magic Words: How Language Augments Human Computation”*, in Carruthers & Boucher, *Language and Thought*, CUP, 162–183) and **Ruth Garrett Millikan (2001)** (*“The language-thought partnership: a bird’s eye view”*, *Language & Communication*, 157–166).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Millikan, R. G. (2001) — The Language-Thought Partnership**
+  - *In Simple English:* Philosophers love arguing over which came first—chicken or egg, thought or language? Millikan asks us to zoom out and see them as a biological partnership. Just as our eyes take in light directly from a tree, our ears take in spoken words as a kind of "public perception" of the world—letting us store, track, and verify facts together across whole communities.
+  - *Deeper Philosophical Point:* From a teleosemantic (biosemantic) perspective, Millikan reframes language as a natural biological mechanism for direct perception of distant realities via other minds, rather than mere translation of private Mentalese. By analyzing how "pushmi-pullyu" representations and public linguistic signs co-evolved with conceptual tracking, she dissolves stark dichotomies between linguistic relativism and purely private thought.
+- **Clark, A. (1998) — Magic Words: How Language Augments Human Computation**
+  - *In Simple English:* Why can’t you multiply 478 × 639 purely in your head, yet you nail it easily on paper? Clark shows words work like that scratchpad! In his "supra-communicative" view, language doesn’t just pass messages to friends; words act as mental handles—helping us freeze fuzzy thoughts, focus attention, check our own reasoning, and build complex ideas our bare biological brain couldn’t hold alone.
+  - *Deeper Philosophical Point:* Championing the "supra-communicative" thesis, Clark details six computational roles of public language—including memory augmentation, environmental simplification, path-regularization, and "second-order cognitive dynamics" (making our own thoughts stable objects of reflection and self-criticism). Words become external cognitive scaffolding within an extended mind, upgrading neural networks into hybrid bio-technological thinkers.
 
 #### Andy Clark (1998): “Magic Words” — External Cognitive Scaffolding & Supra-Communicative View `[Basic]`
 *Primary Source:* Andy Clark (1998), “Magic Words: How Language Augments Human Computation,” in Carruthers & Boucher (Eds.), Language and Thought, CUP, 162–183

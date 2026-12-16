@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Introduction to Asian Philosophies: Chinese, Japanese and Korean',
   guideWords: 'REN & DAO — KAMI & SATORI — LI-QI & SEON — ROLE ETHICS',
   orientation: {
+    simpleOverview:
+      'Why do people in Beijing, Tokyo, and Seoul often approach nature, family duties, and personal calm differently from Western textbooks? This course invites you into the living philosophical traditions of China, Japan, and Korea—not as museum relics, but as practical ways of making sense of a good life. Starting in ancient China, you will meet Confucius’s vision of building character through everyday manners and care, alongside Daoism’s quiet art of flowing with nature instead of forcing control. Moving to Japan, you will explore Shintō awe toward the sacred in forests and rivers, Zen’s sudden shock beyond overthinking, and modern Kyoto thinkers on pure experience. In Korea, you will see how scholars blended Buddhist unity of mind with fierce debates over human emotions. Finally, we bring these East Asian ideas into dialogue with modern life and Western individualism.',
     whatIsIt:
       '**Introduction to Asian Philosophies: Chinese, Japanese and Korean (`DU GE 5`, 4 Credits, New in NEP 2025–26)** offers a rigorous comparative gateway into the three major philosophical traditions of East Asia (contextualized alongside **D. E. Osto 2017, pp. 1–6**). Rather than treating East Asian thought as detached mysticism or passive etiquette, this paper investigates how Chinese, Japanese, and Korean thinkers forged systematic philosophies of moral self-cultivation, natural cosmology, non-dual consciousness, aesthetic discipline, and relational politics.',
     whyItMatters:
@@ -58,6 +60,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Chinese Philosophy',
       whatThisUnitCovers:
         'Explores the three foundational pillars of Chinese philosophical thought: **(1) Classical Confucianism** in *The Analects* (**Confucius & Arthur Waley 1938**: Book 3 Ch. 12, Book 4 Chs. 2 & 30, Book 12 Ch. 1, Book 15 Ch. 24) centering on *ren* (humaneness), *li* (ritual propriety), and *shu* (reciprocity); **(2) Classical Daoism** in *Dao De Jing* (**Laozi & Stephen Mitchell 2009**: *wu wei* Chs. 2, 3, 37; naturalism *ziran* Chs. 25, 39); and **(3) Song–Ming Neo-Confucianism** (**Wing-Tsit Chan 1963**: **Zhu Xi** pp. 588–616 on *li–qi* and *gewu* vs. **Wang Yangming** pp. 659–677 on *xin ji li* and *zhi xing he yi*).',
+      simpleIntro:
+        'What holds a society together when laws and punishments are not enough? Ancient Chinese thinkers answered with two strikingly different visions. Confucius looked closely at family love, respectful habits (lǐ, everyday ritual), and sincere empathy (rén, humaneness), arguing that good people are shaped from the inside out. Daoist sages like Laozi stepped back into mountains and rivers, urging us to drop rigid striving and act smoothly in tune with nature’s grain (wúwéi, effortless action). Later Neo-Confucian thinkers Zhu Xi and Wang Yangming argued over whether moral wisdom comes from studying things outside or awakening our own mind.',
+      readingGuides: [
+        {
+          citation: 'Confucius (tr. Waley, 1938), The Analects (Selected Chapters)',
+          simpleTakeaway:
+            'Confucius teaches that becoming a truly decent human being starts in ordinary daily habits, not lofty speeches. Through humaneness (rén, genuine care for others), respectful ritual (lǐ, thoughtful manners and ceremony), and reciprocity (shù, never doing to others what you would hate yourself), self-discipline turns into social harmony.',
+          deepInsight:
+            'These core chapters of the Analects present moral cultivation as an embodied, relational practice rather than rule-following abstraction. Ritual propriety (lǐ) disciplines egoistic impulse so that humaneness (rén) becomes second nature (keji fuli), while reciprocity (shù) anchors an extendable ethics of empathetic role-taking across family and political life.',
+        },
+        {
+          citation: 'Laozi (tr. Mitchell, 2009), Dao De Jing (Selected Chapters on Wu Wei & Naturalism)',
+          simpleTakeaway:
+            'Think of trying to force tangled hair with brute strength versus gently combing it loose, or swimming against a river versus floating with its current. The Dao De Jing calls this effortless, unforced responsiveness wúwéi, rooted in naturalness (zìrán, things unfolding on their own). Letting go of noisy ego-driven control often achieves more than anxious pushing.',
+          deepInsight:
+            'These chapters articulate Daoist cosmology and political quietism around the Dao (the unnameable Way), zìrán (spontaneous self-so-ness), and wúwéi (non-coercive action). By exposing how rigid moral labels and artificial interventions generate rebound effects, Laozi offers a corrective both to Confucian institutionalism and to instrumental domination over nature.',
+        },
+        {
+          citation: 'Chan (1963), A Source Book in Chinese Philosophy (Zhu Xi & Wang Yangming)',
+          simpleTakeaway:
+            'Suppose you want to become genuinely honest: do you first read widely and examine the world outside, or look straight into your own conscience? Zhu Xi argued we must steadily investigate patterns in things (géwù) to clarify moral order, while Wang Yangming insisted your own mind already contains moral pattern—true knowing and acting happen together at once.',
+          deepInsight:
+            'Chan’s selections capture the defining epistemological and metaphysical schism of Neo-Confucianism. Zhu Xi’s dualism of lǐ (organizing principle) and qì (vital matter) demands gradual empirical-textual "investigation of things," whereas Wang Yangming’s School of Mind (xīn jí lǐ) collapses knowing and acting into a single intuitive unity (zhīxíng héyī).',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -203,6 +230,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Japanese Philosophy',
       whatThisUnitCovers:
         'Examines four intertwined currents shaping Japanese philosophical identity: **(1) Zen Buddhism** (*kōans* and *satori* awakening in **D. T. Suzuki 1996**, pp. 85–110); **(2) Shintōism** (*kami*, purity, and internal relational harmony in **Thomas P. Kasulis 2017**, pp. 25–45); **(3) Bushidō Ethics** (*rectitude/justice*, *courage*, and *benevolence* in **Nitobe Inazō 2005**, pp. 17–40); and **(4) The Kyoto School** (**Nishida Kitarō’s** pure experience, *basho*, and absolute nothingness *zettai mu*).',
+      simpleIntro:
+        'Walk beneath a wooden gate into a quiet Japanese shrine, watch a tea master pour hot water with total focus, or ponder a puzzling Zen riddle—Japanese philosophy lives inside concrete experiences as much as books. This unit introduces Shintō reverence for kami (sacred presences felt inside wind, stones, and ancestors), the samurai ethic of Bushidō balancing justice with tenderness, and Zen Buddhism’s push to shatter stiff mental habits through sudden insight (satori). Together, these traditions show how calm presence, loyalty, and respect for the natural world shape Japanese thought.',
+      readingGuides: [
+        {
+          citation: 'Nitobe Inazō (2005), Bushidō: The Soul of Japan (Chs. on Rectitude, Courage & Benevolence)',
+          simpleTakeaway:
+            'Movies often reduce the samurai to sword fights, yet Nitobe portrays Bushidō as a demanding inner moral code. True courage is not reckless anger; it is staying steady when doing right costs you dearly. And strength without tenderness turns brutal, which is why Nitobe pairs strict justice (giri/rectitude) with genuine distress for the suffering of others.',
+          deepInsight:
+            'Nitobe translates Edo-period warrior ethos into comparative modern vocabulary for Western readers, framing rectitude, courage, and benevolence as an integrated Confucian-Zen-Shintō virtue triad. Though historically romanticized for Meiji nation-building, the text reveals how Japanese ethics subordinated physical bravery to moral discernment and compassionate restraint.',
+        },
+        {
+          citation: 'Kasulis (2017), Engaging Japanese Philosophy (Kami & Harmony)',
+          simpleTakeaway:
+            'In Western thought, sacredness often sits far above the world, yet Shintō senses kami—awesomeness or living spiritual vitality—right inside an ancient cedar tree, a mountain waterfall, or a clean hearth. Kasulis explains that harmony in Japan is not sameness; it is internal connectedness, where humans, spirits, and nature belong inside one shared whole.',
+          deepInsight:
+            'Kasulis analyzes Shintō through what he terms "holographic" or internal relationality: kami are not transcendent creators outside nature, but awe-inspiring focal points within an interconnected field. Purity, pollution, and harmony (wa) operate as ontological-aesthetic alignments that restore seamless belonging between community and environment.',
+        },
+        {
+          citation: 'Suzuki (1996), An Introduction to Zen Buddhism (Kōans & Satori)',
+          simpleTakeaway:
+            '"What is the sound of one hand clapping?" A Zen kōan is not a trick trivia question—it is a crowbar built to pry open a mind stuck in endless overthinking. Suzuki explains how wrestling with a kōan wears out purely verbal logic until the mind snaps into satori: a sudden, crystal-clear direct experience of life right as it is.',
+          deepInsight:
+            'Suzuki presents Zen epistemology as a radical break from conceptual dualism and discursive intellect. Through kōan practice, the practitioner exhausts subject-object calculation until satori—an immediate, non-dual awakening—reframes ordinary perception, preparing the conceptual ground later systematized by Nishida Kitarō’s Kyoto School.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -348,6 +400,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Korean Philosophy',
       whatThisUnitCovers:
         'Explores Korea’s distinctive synthesis and critical innovation across three major domains: **(1) Korean Neo-Confucianism**—the famous **Four–Seven Debate (*Sadan Chiljeong-non*)** between **Yi Hwang (Toegye)** and **Yi I (Yulgok)** on *i* (*li*) and *gi* (*qi*) (**Youngmin Kim 2016**, Ch. 5 pp. 210–240); **(2) Korean *Seon* (Zen) Buddhism**—**Wonhyo’s** *One Mind* / *hwajaeng* harmonization and **Jinul’s** *sudden awakening, gradual cultivation* (**Don Baker 2008**, Ch. 3 pp. 65–80); and **(3) Modern Korean Thought**—colonial modernity, Buddhist reform, and contemporary moral-philosophical debates (**Jin Y. Park 2010**, Ch. 2 pp. 45–60; **Baker 2008**, Ch. 6 pp. 125–140; **Kim 2016**, Ch. 7 pp. 310–330).',
+      simpleIntro:
+        'Sandwiched between China and Japan, Korean thinkers did not simply copy their neighbors—they built remarkably original syntheses and fierce philosophical debates of their own. Korean Buddhism asked how competing schools could be harmonized under "One Mind," and whether enlightenment hits like lightning or requires patient daily training afterward. Later, Joseon Dynasty scholars spent generations debating where good compassion and messy selfish impulses come from in the human heart. In the modern era, facing colonization and rapid change, Korean thinkers reinvented Buddhism and ethics for contemporary society.',
+      readingGuides: [
+        {
+          citation: 'Baker (2008), Korean Spirituality (Chs. 3 & 6)',
+          simpleTakeaway:
+            'Korean spirituality has a gift for weaving separate threads together without erasing their differences. Baker shows how Korean thinkers reconciled rival Buddhist teachings into one unified outlook (Wonhyo’s "One Mind") and later wove Confucian moral discipline together with everyday spiritual practice, creating a distinctive balance between inner quiet and social duty.',
+          deepInsight:
+            'Baker traces the syncretic trajectory of Korean religious philosophy, highlighting how Buddhist and Neo-Confucian frameworks addressed personal harmony alongside communal governance. His chapters clarify how indigenous Korean sensibilities shaped imported Chinese texts into coherent soteriological and ethical systems.',
+        },
+        {
+          citation: 'Kim (2016), A History of Korean Philosophy (Yi Hwang, Yi I & Modern Thought)',
+          simpleTakeaway:
+            'Do pure moral feelings like compassion spring from a completely different source than ordinary emotions like joy or anger? In Korea’s famous Four-Seven Debate, Yi Hwang (Toegye) said yes—elevating moral principle above messy energy—while Yi I (Yulgok) insisted both arise together through one unified mind-energy. Kim unpacks this debate and its modern afterlife.',
+          deepInsight:
+            'Kim provides a rigorous account of Joseon Neo-Confucianism’s signature controversy—the Four-Seven Debate between Toegye (lǐ-qì mutual issuance) and Yulgok (qì-only issuance)—demonstrating how subtle metaphysical shifts over principle and vital force carried high stakes for moral psychology, self-cultivation, and later Korean encounters with modernity.',
+        },
+        {
+          citation: 'Park (2010), Makers of Modern Korean Buddhism (Ch. 2)',
+          simpleTakeaway:
+            'When Korea faced Japanese colonial rule and modern science, critics accused mountain monks of hiding from real-world suffering. Park tells the story of bold modern reformers who dragged Buddhism out of remote monasteries into cities, schools, and newspapers, arguing that awakening the mind means actively serving a struggling, modernizing society.',
+          deepInsight:
+            'Park examines how early twentieth-century Korean Buddhist intellectuals reinterpreted Seon doctrine under colonial modernity and Western philosophical pressure. By challenging monastic isolation and reconceptualizing enlightenment as socially engaged praxis, these reformers forged a modern Korean Buddhist identity attentive to nationalism, ethics, and lay participation.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -493,6 +570,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Comparative Themes and Applications',
       whatThisUnitCovers:
         'Synthesizes Chinese, Japanese, and Korean insights into contemporary ethical, psychological, and comparative debates: **(1) Philosophy and Society**—**Roger T. Ames’s (2011)** *Confucian Role Ethics: A Vocabulary* (Chs. 3–4, pp. 85–160) contrasting relational personhood against Western individualist liberalism; **(2) Mindfulness and Well-Being**—**Robert E. Carter’s (2008)** *The Japanese Arts and Self-Cultivation* (Chs. 1 & 6, pp. 1–20 & 105–120) theorizing *dō* (Way) arts as embodied spiritual cultivation; and **(3) East–West Philosophical Dialogues**—**David L. Hall & Roger T. Ames’s (1987)** *Thinking Through Confucius* (Chs. 5–8, pp. 185–340) contrasting *aesthetic/correlative order* with Western *logical/substance metaphysics*.',
+      simpleIntro:
+        'Can ancient East Asian philosophy speak to a rushed twenty-first-century life? In this closing unit, we step back to compare East Asian ideas directly with mainstream Western assumptions. Instead of picturing yourself as a lone, self-made island choosing rules in isolation, Confucian role ethics sees you as a web of living relationships—daughter, friend, teacher, neighbor. Similarly, Japanese arts like archery, tea, or calligraphy turn everyday actions into training for calm presence (mushin, "no-mind"). Together, these readings ask what happens when we value harmony and aesthetic balance alongside strict logic.',
+      readingGuides: [
+        {
+          citation: 'Ames (2011), Confucian Role Ethics: A Vocabulary (Chs. 3 & 4)',
+          simpleTakeaway:
+            'Western ethics often pictures a lone individual picking universal rules from scratch. Ames shows that Confucius starts somewhere warmer and more realistic: none of us is an isolated atom. Who you are grows out of family care (xiào, family reverence) and lived relationships. Being good means flourishing inside your concrete roles as friend, parent, colleague, and citizen.',
+          deepInsight:
+            'Ames develops "Confucian role ethics" as a genuine alternative to Western deontology, utilitarianism, and even Aristotelian virtue ethics. Grounded in relational personhood and family reverence (xiào), he argues that moral agency is constituted dynamically through particular roles rather than possessed by an autonomous, pre-social self.',
+        },
+        {
+          citation: 'Carter (2008), The Japanese Arts and Self-Cultivation (Chs. 1 & 6)',
+          simpleTakeaway:
+            'Why would a Japanese martial artist, flower arranger, or tea host treat a simple movement like a lifelong spiritual path? Carter explains the idea of dō ("way"): repeating a craft carefully quiets anxious chatter until you enter mushin ("no-mind"), flowing effortlessly in the moment. Art becomes everyday therapy for ego and distraction.',
+          deepInsight:
+            'Carter examines how Japanese dō-arts (martial arts, tea, flower arrangement, landscape design) operationalize Zen and Shintō insights as embodied philosophy. Rather than separating abstract theory from bodily technique, sustained disciplined practice dissolves subject-object self-consciousness (mushin), cultivating ethical composure, awareness, and flourishing.',
+        },
+        {
+          citation: 'Hall & Ames (1987), Thinking Through Confucius (Chs. 5–8)',
+          simpleTakeaway:
+            'Western philosophy loves crisp definitions and fixed categories—"this is strictly A, not B." Hall and Ames show that classical Chinese thinkers work more like musicians or painters than rigid geometers: they focus on how things weave together gracefully in context. Seeing this difference between "logical order" and "aesthetic order" keeps us from misreading Asian texts.',
+          deepInsight:
+            'Hall and Ames articulate an influential comparative contrast between Western "logical/causal" order—grounded in transcendent principles and substance ontology—and classical Chinese "aesthetic" correlative thinking. By unpacking Confucius’s concepts of self, communication, and meaning-making, they clarify why Confucianism resists Western dualisms of theory versus practice and fact versus value.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

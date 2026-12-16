@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Wittgenstein on Aspect Perception',
   guideWords: 'SEEING-AS — GESTALT — ASPECT-BLINDNESS',
   orientation: {
+    simpleOverview:
+      'Look at the famous duck-rabbit drawing: the lines on the page stay completely identical, yet one second you see a duck looking left, and the next second it flips into a rabbit looking right! In Part II, section xi of his Philosophical Investigations, Ludwig Wittgenstein uses this simple puzzle to unlock deep mysteries about perception, language, mathematics, and human understanding. In Unit 1, you see why "noticing an aspect" sits oddly halfway between passively seeing an object and actively interpreting a clue. Unit 2 shows how Wittgenstein cuts through classic debates between empiricist psychologists and Gestalt theorists. Unit 3 reveals how sudden "aha!" flips happen even in math proofs and rule-following. Finally, Unit 4 explores "aspect-blindness" and "meaning-blindness"—asking what it feels like to truly experience the living soul of a word.',
     whatIsIt:
       '**Wittgenstein on Aspect Perception (`DU DSE 56 / CBCS PHIL 425`, 4 Credits)** investigates one of the most illuminating and enigmatic sections of twentieth-century philosophy: **Part II, section xi of Ludwig Wittgenstein’s *Philosophical Investigations*** (*PI*, pp. 193–217), alongside its early precursor in ***Tractatus Logico-Philosophicus* (5.541–5.5423)**. Starting from deceptive puzzle-pictures like **Jastrow’s duck-rabbit** and the **Necker cube**, Wittgenstein asks how it is possible to say *“I see that it has not changed; and yet I see it differently”*—exposing why perception cannot be reduced to a bare, pre-semantic sensory datum plus an external reference or mental hypothesis, and extending **aspect-seeing (*seeing-as*)** across psychology, philosophy of mathematics, and the lived experience of linguistic meaning.',
     whyItMatters:
@@ -58,6 +60,45 @@ const suite: CourseStudySuite = {
       unitTitle: 'Introducing the basic theme of Wittgenstein’s aspect-seeing',
       whatThisUnitCovers:
         'Maps the foundational text of aspect-perception in **Wittgenstein’s *Philosophical Investigations* Part II, section xi (pp. 193–202)** and its early logical background in ***Tractatus Logico-Philosophicus* (5.541–5.5423)**, integrating **Sandra Laugier (2012)**, **J. Dinishak (2013)**, and **Stephen Mulhall (2001)** to contrast aspect-seeing against the reference-reference model and pre-semantic data.',
+      simpleIntro:
+        'If someone asks "what do you see?" looking at a fork, you simply say "a fork." Nobody says "right now I’m seeing it as a fork!" Yet with the duck-rabbit picture, suddenly "seeing it as a duck" makes total sense. Unit 1 introduces Wittgenstein’s distinction between ordinary continuous seeing and the flash of "noticing an aspect." Along with commentators like Stephen Mulhall, Sandra Laugier, and Janette Dinishak, you explore how Wittgenstein moved away from his early rigid picture-theory of meaning toward a richer view of how perception, expression, and concepts intertwine.',
+      readingGuides: [
+        {
+          citation: 'Wittgenstein, L. (1999) — Philosophical Investigations, Part II, §xi (pp. 193–202)',
+          simpleTakeaway:
+            'Wittgenstein begins with two uses of "see": simply pointing at a face, versus suddenly noticing a hidden likeness between two faces—"the dawning of an aspect." Look at the duck-rabbit: nothing in your eye’s raw photo changes when it flips from duck to rabbit, yet your whole way of seeing shifts! It feels half like a visual sight and half like a thought.',
+          deepInsight:
+            'Wittgenstein introduces aspect-dawning (Aspektwechsel) to disrupt tidy philosophical boundaries between sensation and thought, or passive receptivity and active interpretation. By contrasting "continuous seeing" with "noticing an aspect"—where an internal relation suddenly lights up between objects—he exposes the poverty of mentalist "inner picture" theories of visual experience.',
+        },
+        {
+          citation: 'Wittgenstein, L. (2016) — Tractatus Logico-Philosophicus, 5.541–5.5423',
+          simpleTakeaway:
+            'Way back in his early book, the Tractatus, young Wittgenstein briefly looked at a drawing of a wire cube that can flip forward or backward (the Necker cube). At that time, he treated seeing two different cubes as a neat logic puzzle about two distinct arrangements of facts—long before he realized how rich and surprising everyday perception really is.',
+          deepInsight:
+            'In Tractatus 5.5423, Wittgenstein uses the Necker cube to illustrate that perceiving a complex fact means seeing its elements stand in specific logical relations—so seeing two different cubes amounts to seeing two distinct facts. Tracing his path from this early logical-atomist model to PI II §xi illuminates how thoroughly he later abandoned rigid object-reference semantics.',
+        },
+        {
+          citation: 'Laugier, S. (2012) — Aspects, Sense and Perception',
+          simpleTakeaway:
+            'Sandra Laugier connects young Wittgenstein’s cube puzzle to his mature notes on aspect-seeing, showing a huge shift in how he thought about language. Earlier, he believed words simply hooked onto neat facts like labels. Later, he saw that recognizing an aspect—like catching the tone of a joke or seeing a duck in ink lines—depends on our shared human sensitivity and forms of life.',
+          deepInsight:
+            'Laugier reads Wittgenstein’s trajectory from Tractatus 5.5423 to PI II §xi as an escape from the "reference-reference" model of meaning and perception. Linking Wittgenstein with Cavell and Austin, she argues that aspect-perception reveals how sense (Sinn) is neither a hidden mental item nor bare physical stimulus, but emerges within ordinary expressive practices and attuned human responsiveness.',
+        },
+        {
+          citation: 'Dinishak, J. (2013) — Wittgenstein on “Noticing an Aspect”',
+          simpleTakeaway:
+            'Why does Wittgenstein care so much about optical illusions when his real topic is language and mind? Dinishak shows that Wittgenstein isn’t trying to compete with eye doctors or psychologists. Instead, he maps the "grammar"—the everyday rules—of how we actually talk about sudden visual realizations, clearing up muddles about what happens inside our heads.',
+          deepInsight:
+            'Dinishak clarifies the conceptual "grammatical place" of noticing an aspect within Wittgenstein’s broader philosophy of psychology. Resisting causal-empirical readings, she shows how Wittgenstein uses aspect-dawning as an object of comparison to diagnose conceptual confusions between perception, belief, and interpretation—demonstrating that aspect shifts manifest in spontaneous expressive reactions rather than inferential hypotheses.',
+        },
+        {
+          citation: 'Mulhall, S. (2001) — Seeing Aspects (in Glock, Wittgenstein: A Critical Reader)',
+          simpleTakeaway:
+            'Usually we don’t walk into a kitchen and say "I’m seeing this as a knife"—we just pick it up and spread butter! Mulhall argues that our everyday familiarity with things—what he calls "continuous aspect perception"—runs deeper than rare puzzle drawings. Even ordinary seeing is already soaked in human understanding and practical know-how.',
+          deepInsight:
+            'Mulhall interprets PI II §xi as revealing that "continuous aspect perception" (regarding-as) characterizes our baseline human relation to the world—paralleling Heidegger’s readiness-to-hand—rather than being a rare optical curiosity. Though critics debate whether continuous seeing blurs Wittgenstein’s subtle boundary between aspect-dawning and ordinary seeing, Mulhall powerfully illuminates how language and perception co-constitute our lived world.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -199,6 +240,45 @@ const suite: CourseStudySuite = {
       unitTitle: 'Wittgenstein’s notion of aspect-seeing as outgrowing the tension between Empiricist and Gestalt approach',
       whatThisUnitCovers:
         'Examines **Wittgenstein’s *Philosophical Investigations* Part II, section xi (pp. 202–213)** alongside **W. H. Stromberg (1980)** and **Gloria Ayob (2009)** to show how Wittgenstein surpasses both **Hermann von Helmholtz’s empiricist unconscious-inference approach** and **Wolfgang Köhler’s Gestalt nativism and isomorphism principle**.',
+      simpleIntro:
+        'When the duck-rabbit flips, what caused it? One old psychological camp (empiricists like Hermann von Helmholtz) said your brain takes raw meaningless patches of light and rapidly "interprets" them, like a detective solving clues. Another camp (Gestalt psychologists like Wolfgang Köhler) said no—your brain automatically locks onto built-in whole patterns mirroring the physical world. Unit 2 watches Wittgenstein gently step outside both camps, showing why calling aspect-seeing an "interpretation" or a "brain-copy" misses what actually happens when we look.',
+      readingGuides: [
+        {
+          citation: 'Wittgenstein, L. (1984) — Philosophical Investigations, Part II, §xi (pp. 202–213)',
+          simpleTakeaway:
+            'When you interpret a blurred photo, you pause, guess, and weigh evidence: "Maybe that shadow is a cat." Yet when the duck-rabbit flips, you don’t guess—you directly see a rabbit! Wittgenstein points out that calling every act of seeing an "interpretation" stretches the word until it breaks, and criticizes psychological theories that invent invisible mental copies to explain the flip.',
+          deepInsight:
+            'In these middle pages of PI II §xi, Wittgenstein targets both Helmholtzian unconscious inference and Köhler’s Gestalt theory of a newly emerging "visual organization." Arguing that interpreting means forming a testable hypothesis whereas seeing is an immediate perceptual state, Wittgenstein dissolves the false dilemma between raw sense-data plus cognitive judgment on one hand, and reified inner Gestalt pictures on the other.',
+        },
+        {
+          citation: 'Stromberg, W. H. (1980) — Nativism–Empiricism Controversy [Part 1: Framing]',
+          simpleTakeaway:
+            'For over a century, psychologists fought over a classic nature-versus-nurture question about eyesight: are we born with built-in pattern detectors (nativism), or do we learn to piece sensations together through experience (empiricism)? Stromberg sets up how Wittgenstein steps into this fierce scientific standoff—not to pick a winning team, but to expose a mistake both sides share.',
+          deepInsight:
+            'Stromberg frames the historical impasse between nativist Gestalt psychology and empiricist associationism/Helmholtzian inference. Both traditions presuppose an inner mental theater where either innate physiological structures or learned interpretive hypotheses mediate between bare sensory impressions and meaningful perceptual awareness—setting the stage for Wittgenstein’s grammatical therapy.',
+        },
+        {
+          citation: 'Stromberg, W. H. (1980) — Nativism–Empiricism Controversy [Part 2: Critique of Dualism]',
+          simpleTakeaway:
+            'Why did both nativists and empiricists keep talking past each other? Stromberg highlights that both camps assumed our eyes start with flat, meaningless blobs of color that somehow need to be "dressed up" into three-dimensional objects inside the mind. Once you reject that two-step picture of seeing, the whole tug-of-war begins to unravel.',
+          deepInsight:
+            'Examining the shared conceptual assumptions of the two camps, Stromberg shows how Wittgenstein diagnoses a flawed foundational premise: the myth of raw, uninterpreted sensory data requiring inner cognitive or physiological organization. By analyzing how we actually teach and use perceptual concepts, Wittgenstein reveals that seeing objects is grammatically primary, not reconstructed from bare sense-impressions.',
+        },
+        {
+          citation: 'Stromberg, W. H. (1980) — Nativism–Empiricism Controversy [Part 3: Outgrowing the Debate]',
+          simpleTakeaway:
+            'In the end, Stromberg explains how Wittgenstein helps us "outgrow" the nativism-versus-empiricism fight altogether. Instead of guessing about hidden mental wiring or unconscious guesses, Wittgenstein asks us to look at how children learn words, recognize faces, and react to pictures in real life—showing perception as a natural skill woven into human culture.',
+          deepInsight:
+            'Stromberg concludes that PI II §xi (pp. 208–213) dissolves rather than solves the nativism–empiricism controversy by relocating perceptual meaning from hidden brain-isomorphisms or unconscious inferences to public criteria, primitive behavioral reactions, and learned mastery of perceptual concepts within a form of life.',
+        },
+        {
+          citation: 'Ayob, G. (2009) — Köhler’s Isomorphism Principle',
+          simpleTakeaway:
+            'Gestalt pioneer Wolfgang Köhler thought that when you see a duck-rabbit flip, a matching physical pattern in your brain literally rearranges itself—mirroring the shape you see, like a rubber stamp. Ayob walks through Wittgenstein’s sharp pushback: a brain state isn’t a little picture inside your skull, and confusing neural processes with visual meaning leads psychology into a logical dead end.',
+          deepInsight:
+            'Ayob provides a close reading of Wittgenstein’s critique of Köhler’s principle of psychophysical isomorphism—the hypothesis that phenomenal visual organization mirrors structural electrical fields in the cerebral cortex. Ayob demonstrates why Wittgenstein rejects "inner organization" as a coherent explanatory category for aspect-perception: visual organization is not an additional inner object alongside lines and colors, nor can neural topology explain conceptual seeing-as.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -340,6 +420,66 @@ const suite: CourseStudySuite = {
       unitTitle: 'Aspect-seeing in Mathematics',
       whatThisUnitCovers:
         'Explores how aspect-perception illuminates **novelty, surprise, and necessity in mathematics** and **rule-following** through **Juliet Floyd (2012)** (*“On being surprised: Wittgenstein on aspect perception, logic, and mathematics”*), **Michael Hymers (2021)** (*“Wittgenstein on aspect-recognition in philosophy and mathematics”*), and **James Connelly (2025)** (*“Aspect perception and rule-following in Wittgenstein’s Philosophical Investigations”*).',
+      simpleIntro:
+        'Think back to the moment a tricky math puzzle suddenly clicked—a scattered pile of numbers or shapes abruptly snapped into a crystal-clear pattern! Unit 3 brings Wittgenstein’s aspect-seeing straight into logic and mathematics. Why can a math proof genuinely surprise us if its conclusion was supposedly locked inside the rules from the start? Through essays by Juliet Floyd, Michael Hymers, and James Connelly, you explore how noticing a new aspect explains mathematical discovery, why proofs feel both inventive and ironclad, and how rule-following itself relies on seeing patterns together.',
+      readingGuides: [
+        {
+          citation: 'Floyd, J. (2012) — On Being Surprised: Aspect Perception, Logic, and Mathematics',
+          simpleTakeaway:
+            'If 2 + 2 = 4 is a fixed rule, how can a math proof ever feel like a shock or a creative breakthrough? Juliet Floyd shows that solving a proof works just like noticing a hidden face in a puzzle drawing: you rearrange familiar lines and symbols until a brand-new connection flashes into view, leaving you genuinely surprised by what was right in front of you.',
+          deepInsight:
+            'Floyd connects PI II §xi directly to Wittgenstein’s Remarks on the Foundations of Mathematics, resolving the paradox of mathematical necessity and novelty. Far from reducing math to arbitrary convention or Platonist discovery of pre-existing truths, she shows that a proof reorganizes our conceptual landscape—bringing a new aspect of a rule or figure into focus and forging a fresh normative standard.',
+        },
+        {
+          citation: 'Connelly, J. (2025) — Aspect Perception and Rule-Following [Author Context]',
+          simpleTakeaway:
+            'When someone writes "2, 4, 6, 8..." how do we all naturally know to say "10" next instead of "100"? James Connelly links Wittgenstein’s famous puzzle about following rules to his later chapters on aspect-seeing, asking what lets human beings catch the same pattern without needing an endless handbook of extra instructions.',
+          deepInsight:
+            'Connelly situates the rule-following considerations of PI §§138–242 alongside the aspect-perception remarks of PI II §xi, framing a unified inquiry into how normative agreement is sustained without Platonist "rails laid to infinity" or skeptical nihilism.',
+        },
+        {
+          citation: 'Connelly, J. (2025) — Aspect Perception and Rule-Following [Publication Framing]',
+          simpleTakeaway:
+            'This recent study re-reads the two halves of Wittgenstein’s Philosophical Investigations side by side. Too often, scholars read the first half (about rules and language) and the back section (about seeing ducks and rabbits) as separate books. Connelly argues they are two windows onto the exact same human capacity.',
+          deepInsight:
+            'Published in Philosophical Investigations, Connelly’s intervention challenges the long-standing bifurcation in Wittgenstein scholarship between the rule-following sections of Part I and the philosophy of psychology in Part II, showing their structural interdependence.',
+        },
+        {
+          citation: 'Connelly, J. (2025) — Aspect Perception: Seeing the Pattern',
+          simpleTakeaway:
+            'Think of learning to continue a musical tune or a number series: you don’t calculate every next step using a giant internal manual; you hear or see "how it goes on." Connelly highlights how noticing an aspect captures that immediate, trained grip on a pattern—an ability that isn’t mechanical guesswork, yet isn’t blind luck either.',
+          deepInsight:
+            'Connelly argues that grasping a rule in the "flash" of understanding resembles dawning-aspect perception: it exhibits the same fusion of immediacy and conceptual articulation, resisting both causal-dispositionalist reduction and mentalistic "super-interpretations."',
+        },
+        {
+          citation: 'Connelly, J. (2025) — Rule-Following Without Endless Rules',
+          simpleTakeaway:
+            'If every rule needed another rule to tell you how to apply it, you would be stuck forever! Connelly shows how Wittgenstein escapes this infinite loop: shared training, natural reactions, and aspect-seeing allow us to recognize "doing the same thing" right on the spot in math and daily life.',
+          deepInsight:
+            'Addressing the Kripkean skeptical paradox, Connelly contends that aspect-perception clarifies Wittgenstein’s appeal to "blind" obedience and agreement in forms of life—not as unthinking conditioning, but as cultivated perceptual-practical attunement to normative regularities.',
+        },
+        {
+          citation: 'Connelly, J. (2025) — Unifying PI Part I and Part II',
+          simpleTakeaway:
+            'Bringing both halves of Wittgenstein’s masterpiece together, Connelly concludes that seeing patterns and using words meaningfully are sister skills. Whether you are reading a street sign, checking a math equation, or spotting a rabbit in a sketch, your mind moves fluidly inside shared human practices.',
+          deepInsight:
+            'By integrating rule-following and aspect-perception within Philosophical Investigations, Connelly demonstrates how Wittgenstein overcomes rigid empiricist/rationalist divides across both semantics and epistemology—grounding mathematical and linguistic normativity in shared human responsiveness.',
+        },
+        {
+          citation: 'Hymers, M. (2021) — Wittgenstein on Aspect-Recognition [Author & Problem]',
+          simpleTakeaway:
+            'Michael Hymers zooms in on a striking phrase Wittgenstein uses: not just "noticing" an aspect, but recognizing it in philosophy and mathematics. Why does a sharp philosophical example—like comparing language to a toolbox—suddenly clear away years of confusion the same way spotting a triangle inside a hexagon solves a geometry problem?',
+          deepInsight:
+            'Hymers investigates "aspect-recognition" across Wittgenstein’s philosophical method and philosophy of mathematics, asking how therapeutic comparisons and mathematical proofs alike achieve rational persuasion without deductive coercion.',
+        },
+        {
+          citation: 'Hymers, M. (2021) — Aspect-Recognition in Philosophy and Mathematics (pp. 71–98)',
+          simpleTakeaway:
+            'Hymers shows that Wittgenstein treats philosophical confusion like staring at a puzzle picture the wrong way. A good philosophical remark doesn’t pile up new hidden facts; it shifts your angle of vision so the knot untangles itself—just as drawing one helpful dotted line across a geometric shape instantly makes a hard theorem obvious.',
+          deepInsight:
+            'Hymers argues that Wittgenstein’s "perspicuous presentation" (übersichtliche Darstellung) in philosophy and his account of mathematical proof share a common grammar of aspect-recognition: both rearrange already-visible elements to produce a non-inferential shift in conceptual orientation, illuminating necessity without metaphysical dogmatism.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -481,6 +621,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Aspect blindness and Meaning blindness',
       whatThisUnitCovers:
         'Examines the closing pages of **Wittgenstein’s *Philosophical Investigations* Part II, section xi (pp. 213–217)** alongside **William Day (2012)** (*“Wanting to say something: Aspect blindness and language”*) and **Edward Minar (2012)** (*“The philosophical significance of meaning-blindness”*)—with supporting insights from **Wenzel (2010)** and **Baz (2012)**—to probe learning to see aspects of words and the deep tension between **aspect/meaning blindness** and **meaning as use (*PI* I §43)**.',
+      simpleIntro:
+        'Could someone speak flawless English—following every dictionary definition and grammar rule—yet feel totally numb to the flavor, warmth, or music of a word? Wittgenstein invents a thought experiment called "aspect-blindness" (and "meaning-blindness") to test what we would lose. Say the word "bank" ten times fast, or compare "March" (the month) with "march!" (a command): for us, words carry living textures and faces. Unit 4, with essays by William Day and Edward Minar, explores whether this felt "atmosphere" of words clashes with Wittgenstein’s famous rule that "meaning is use"—or deepens it.',
+      readingGuides: [
+        {
+          citation: 'Wittgenstein, L. (1984) — Philosophical Investigations, Part II, §xi (pp. 213–217)',
+          simpleTakeaway:
+            'What if someone could use the duck-rabbit diagram correctly in a biology test, yet never feel it "flip" from duck to rabbit? Wittgenstein calls that "aspect-blindness." Even stranger, what if someone were "meaning-blind"—unable to feel a word’s personality, like saying "Tuesday is fat and Wednesday is lean," or hearing the punchline shift in a pun? They could still pass instructions, yet miss what makes speech feel alive.',
+          deepInsight:
+            'Wittgenstein pairs Aspektblindheit with "experiencing the meaning of a word" (Bedeutungserlebnis) in the closing pages of PI II §xi. While insisting that an aspect-blind person would not lack ordinary semantic competence, he reveals how secondary sense (e.g., "fat Wednesday"), poetic resonance, and expressive intonation disclose a deeper aesthetic-existential attachment to language.',
+        },
+        {
+          citation: 'Day, W. (2012) — Wanting to Say Something: Aspect Blindness and Language',
+          simpleTakeaway:
+            'Have you ever struggled to put a feeling into words, rejected three phrases because "no, that’s not quite what I meant," and finally lit up when you found the exact word? William Day shows that an aspect-blind speaker would never feel that longing or relief. Learning to speak deeply means caring about finding the right word—not just swapping interchangeable labels.',
+          deepInsight:
+            'Day bridges Wittgenstein’s remarks on aspect-blindness with Stanley Cavell’s philosophy of voice, examining the phenomenon of "wanting to say something" and the "right word." Day argues that experiencing a word’s physiognomy is not a redundant psychological ornament on top of rule-governed use, but essential to owning one’s words and speaking meaningfully with others.',
+        },
+        {
+          citation: 'Minar, E. (2012) — The Philosophical Significance of Meaning-Blindness',
+          simpleTakeaway:
+            'Earlier in his book, Wittgenstein famously wrote that "the meaning of a word is its use in the language"—not a ghostly feeling in your head. So why does he suddenly seem to praise "experiencing the meaning of a word" at the end? Edward Minar resolves this apparent contradiction: feeling a word’s soul doesn’t create its dictionary meaning, yet it shapes how deeply we inhabit and share our language.',
+          deepInsight:
+            'Minar confronts the apparent tension between PI I §43 ("meaning is use") and PI II §xi’s exploration of meaning-blindness and sekundäre Bedeutung (secondary sense). He argues that meaning-blindness exposes the limits of purely instrumental, mechanical views of linguistic competence: while experiential attachments do not ground semantic rules, they reveal how deeply our affective and expressive lives are woven into ordinary language.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

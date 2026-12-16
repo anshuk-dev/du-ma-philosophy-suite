@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Philosophy of Technology',
   guideWords: 'GESTELL — TECHNOSCIENCE — DEVICE PARADIGM — LIFEWORLD',
   orientation: {
+    simpleOverview:
+      'Pick up your smartphone for a moment: is it just a neutral plastic hammer you control whenever you want, or does it quietly redesign how you sleep, vote, remember, and treat friends? Philosophy of Technology refuses the lazy slogan that ’tools are neutral and only users matter.’ Across four units, you begin with Martin Heidegger’s famous warning that modern technology treats forests, rivers, and even human attention as ’standing-reserve’ fuel—alongside Andrew Feenberg’s hopeful plan to democratize tech design. Next, you ask whether modern science and engineering have fused into ’technoscience’ and whether experts should rule society. Finally, you examine Albert Borgmann’s push for meaningful rituals over instant convenience, Shannon Vallor’s digital virtues, Don Ihde’s bodily mediation, and Bernard Stiegler’s claim that humans have been shaped by tools from day one.',
     whatIsIt:
       '**Philosophy of Technology (`DU DSE 52 / CBCS PHIL 434`, 4 Credits)** investigates what technology *is*, how it reshapes scientific inquiry and democratic politics, and how artifacts mediate human perception, moral character, and historical memory. Far from treating technology as a mere collection of neutral tools, the course traces the shift from classical existential critiques (**Martin Heidegger’s** *Gestell*, **Albert Borgmann’s** *device paradigm*) and critical theory (**Andrew Feenberg’s** *technical code*) to contemporary studies of **technoscience** (**Bernadette Bensaude-Vincent & Sacha Loeve**), **technocracy** (**Val Dusek**), **technomoral virtues** (**Shannon Vallor**), **postphenomenology** (**Don Ihde / Peter-Paul Verbeek**), and **originary technicity** (**Bernard Stiegler**).',
     whyItMatters:
@@ -54,6 +56,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Introduction',
       whatThisUnitCovers:
         'Unit 1 examines the definition, conceptualization, and competing theoretical frameworks of technology. Starting from **Val Dusek’s (2006, pp. 26–36)** analytical taxonomy (technology as hardware, rules, and system) and the triadic debate across instrumentalism, determinism/substantivism, and social constructivism, it moves into **Martin Heidegger’s (1977, pp. 3–35)** ontological inquiry into *The Question Concerning Technology* (*alētheia*, *poiēsis*, *Herausfordern*, *Bestand*, and *Gestell*) and **Andrew Feenberg’s (2002, pp. 67–82, 146–153)** *Critical Theory of Technology* (technical codes, formal bias, primary/secondary instrumentalization, and democratic rationalization).',
+      simpleIntro:
+        'We usually assume technology is just a bag of neutral gadgets: a knife can slice bread or hurt someone, and that’s all there is to it. Yet look how differently you spend evenings now compared to twenty years ago! This opening unit contrasts three big ways of understanding technology—instrumental (neutral tools), substantive (technology has its own runaway logic), and critical (design reflects power, yet can be reshaped). You read Martin Heidegger’s profound essay asking what the ’essence’ of technology truly is, Val Dusek’s clear map of rival theories, and Andrew Feenberg showing how ordinary citizens can push back against unfair ’technical codes.’',
+      readingGuides: [
+        {
+          citation: 'Heidegger, M. (1977) — The Question Concerning Technology',
+          simpleTakeaway:
+            'A wooden windmill lets the wind blow naturally, whereas a hydroelectric dam forces a river to stay on standby as stored kilowatts. Heidegger says modern technology’s true essence is not wires and steel, but a mindset (’Enframing’ / Gestell) that sees the whole world—and even people—only as raw stock waiting to be optimized.',
+          deepInsight:
+            'Heidegger argues the essence of technology is nothing technological, contrasting ancient poiēsis (bringing-forth) with modern ’challenging-forth,’ which reduces nature to Bestand (’standing-reserve’) under the destiny of Gestell (Enframing). Yet recognizing this framing opens a ’saving power’ through poetic openness rather than Luddite rejection.',
+        },
+        {
+          citation: 'Dusek, V. (2006) — Philosophy of Technology: An Introduction (pp. 26–36)',
+          simpleTakeaway:
+            'Do we steer our gadgets, or do our gadgets steer us? Val Dusek maps out the main camps in clear terms: ’instrumentalists’ say tools are neutral helpers; ’determinists’ say machines reshape society on their own; and ’social constructivists’ point out that human politics, profits, and debates influence which designs win out.',
+          deepInsight:
+            'Dusek introduces foundational taxonomies—instrumental, substantive/determinist, and social-constructivist/critical theories—clarifying how debates over technological autonomy versus human agency frame contemporary ethics, policy, and engineering studies.',
+        },
+        {
+          citation: 'Feenberg, A. (2002) — Critical Theory of Technology',
+          simpleTakeaway:
+            'If an apartment door is built too narrow for wheelchairs, it silently discriminates without ever passing an explicit rule. Andrew Feenberg calls these hidden social choices ’technical codes’—and argues that technology is neither neutral nor hopeless fate, because workers, patients, and users can push to redesign fairer systems.',
+          deepInsight:
+            'Bridging Marcuse and science-and-technology studies, Feenberg critiques both neutralist instrumentalism and Heideggerian fatalism. By introducing ’formal bias’ and ’technical code,’ he demonstrates how capitalist power embeds values into efficiency standards—and how ’democratic rationalization’ enables subaltern agency to reshape technical design.',
+        },
+      ],
       concepts: [
         {
           id: 'sem4_dse52_u1_c1',
@@ -195,6 +222,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Science and Technology',
       whatThisUnitCovers:
         'Unit 2 investigates the epistemological, ontological, and political intersections of science and technology. **Bernadette Bensaude-Vincent and Sacha Loeve (2018, pp. 169–186)** challenge the classical hierarchy between pure science and applied technology, developing a rigorous philosophy of **technosciences** grounded in *phenomenotechnique*, object ontologies, and modes of existence. **Val Dusek (2006, pp. 38–52)** analyzes **technocracy**—the historical and philosophical thesis that scientific-technical experts should replace political contestation with neutral administrative optimization.',
+      simpleIntro:
+        'In old textbooks, ’pure science’ wore a white lab coat discovering nature’s secrets first, while ’technology’ came later as simple engineering applying those formulas. Today—look at gene editing, particle accelerators, or AI labs—you cannot do the science without huge machines, and the machines depend directly on cutting-edge theory! This unit explores that fusion, called ’technoscience.’ Bensaude-Vincent and Loeve explain why modern labs invent new hybrid objects (like synthetic plastics or engineered microbes) rather than merely observing untouched nature, while Val Dusek investigates ’technocracy’—asking what happens to democracy when experts claim only technical specialists should make public decisions.',
+      readingGuides: [
+        {
+          citation: 'Bensaude-Vincent, B., & Loeve, S. (2018) — Toward a Philosophy of Technosciences',
+          simpleTakeaway:
+            'Classical physics tried to uncover universal laws in nature, while modern ’technoscience’—think CRISPR or nanomaterials—actively builds new things in order to know them. Knowing and making have fused so tightly that lab objects live double lives as scientific puzzles, commercial patents, and public debates all at once.',
+          deepInsight:
+            'Rejecting the linear ’applied science’ model, Bensaude-Vincent and Loeve theorize technoscience as an irreducible entanglement of knowing and making. Drawing on Simondon and Latour, they examine the distinctive ontology of technoscientific objects—hybrid entities characterized by iterative design, socio-ecological embeddedness, and multiple modes of existence.',
+        },
+        {
+          citation: 'Dusek, V. (2006) — Technocracy (pp. 38–52)',
+          simpleTakeaway:
+            'Should economists, engineers, and algorithms run society instead of messy voters and politicians? Dusek explores ’technocracy’—the dream of rule by technical experts—showing why smart specialists are great at measuring efficiency, yet terrible at deciding deep moral questions about fairness, risk, and what kind of life a community actually wants.',
+          deepInsight:
+            'Dusek traces the intellectual history of technocracy from Saint-Simon and Veblen to modern managerial governance, analyzing the tension between expert authority and democratic accountability. Exposing how ’value-free’ optimization disguises normative choices, he defends participatory oversight over risk and public infrastructure.',
+        },
+      ],
       concepts: [
         {
           id: 'sem4_dse52_u2_c1',
@@ -336,6 +381,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Technology and Society',
       whatThisUnitCovers:
         'Unit 3 examines the ethical and political intersections of technology, democracy, and moral character. **Albert Borgmann (1984, pp. 85–101)** analyzes why liberal democracy’s commitment to procedural neutrality inadvertently surrenders substantive questions of the good life to the **device paradigm**, crowding out **focal things and practices**. **Shannon Vallor (2016, pp. 159–187)** turns to virtue ethics—synthesizing Aristotelian, Confucian, and Buddhist traditions—to diagnose how **new social media** shape moral habits and why human flourishing requires cultivating **technomoral virtues**.',
+      simpleIntro:
+        'Compare heating a wood-burning stove on a winter morning—chopping logs, smelling cedar, gathering the family around the warmth—with tapping an app to bump your hidden thermostat up two degrees. Albert Borgmann notices a quiet trade: modern ’devices’ deliver effortless instant results while stripping away shared skills, focus, and community (’focal practices’). Worse, liberal politics often treats shiny gadgets as harmless private choices, missing how convenience hollowly reorganizes democratic life. Next, Shannon Vallor brings this question right onto your phone screen, asking which everyday digital virtues—like attention, honesty, patience, and empathy—we must rebuild for social media to help us flourish.',
+      readingGuides: [
+        {
+          citation: 'Borgmann, A. (1984) — Technology and Democracy',
+          simpleTakeaway:
+            'Modern gadgets follow what Borgmann calls the ’device paradigm’: they hide all the messy work behind a smooth plastic button so you consume heat, music, or food effortlessly. Yet losing hands-on ’focal things’—like cooking together or hiking trails—leaves citizens lonely and passive, undermining real democracy.',
+          deepInsight:
+            'Borgmann contrasts focal things/practices—which engage bodily skill, patience, and communal bonds—with the ’device paradigm’ that splits hidden machinery from effortless commodity. Exposing the irony of liberal neutrality, he argues that treating consumer gadgets as purely private choices quietly forecloses shared democratic deliberation over the good life.',
+        },
+        {
+          citation: 'Vallor, S. (2016) — New Social Media and Technomoral Virtues',
+          simpleTakeaway:
+            'Scrolling through feeds designed to trigger outrage can quietly train us to become impatient, shallow, and cruel without noticing. Drawing on Aristotle, Confucius, and Buddhism, Shannon Vallor asks not just ’which apps should we ban?’—but ’what kind of human character do our tools cultivate?’—highlighting virtues like genuine empathy and moral attention.',
+          deepInsight:
+            'Expanding virtue ethics into the digital age, Vallor articulates ’technomoral virtues’ (honesty, self-control, humility, empathy, and moral attention) suited to opaque algorithmic environments. She analyzes how attention-economy architectures erode moral habituation and proposes cultivating deliberate digital character alongside ethical platform design.',
+        },
+      ],
       concepts: [
         {
           id: 'sem4_dse52_u3_c1',
@@ -476,6 +539,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Technology and Lifeworld',
       whatThisUnitCovers:
         'Unit 4 turns to phenomenology, empirical mediation, and temporal anthropology to ask how technology shapes lived human experience (*Lebenswelt*). **Peter-Paul Verbeek (2001, pp. 119–146)** presents **Don Ihde’s** **postphenomenological** framework (*the empirical turn*), mapping how concrete artifacts co-constitute human subjectivity and world through four relational schemas, **amplification/reduction**, and **multistability**. **Bernard Stiegler (1998, pp. 1–27)** radically rethinks the human–technics relation in the General Introduction to *Technics and Time, 1: The Fault of Epimetheus*, arguing that humanity has no natural essence prior to tools: through **epiphylogenesis**, technics is the constitutive origin of human memory and temporality.',
+      simpleIntro:
+        'Have you ever worn glasses for so long that you forget they are on your nose—until they smudge? That is technology quietly reshaping how you see the world! In this final unit, you enter the ’empirical turn’ and continental media philosophy to ask how tools weave directly into human perception and memory. Through Peter-Paul Verbeek’s guide to Don Ihde, you map four everyday ways we relate to gadgets—feeling them as body extensions, reading dials, chatting with bots, or ignoring humming air-conditioners in the background. Then Bernard Stiegler goes even further: using the Greek myth of Epimetheus, he argues humans were never ’pure natural creatures’ first—tools invented us just as much as we invented tools.',
+      readingGuides: [
+        {
+          citation: 'Verbeek, P.-P. (2001) — Don Ihde: The Technological Lifeworld',
+          simpleTakeaway:
+            'Instead of writing sweeping doom-speeches about ’Technology’ in capital letters, Don Ihde looks closely at real things like telescopes, stethoscopes, and thermometers. Verbeek shows Ihde’s four human–tool bonds: embodiment (eyeglasses), hermeneutic reading (a fuel gauge), alterity (talking to a voice assistant), and background hum (a fridge).',
+          deepInsight:
+            'Exemplifying the ’empirical turn,’ Verbeek reconstructs Ihde’s postphenomenology: technologies are neither neutral intermediaries nor totalizing Gestell, but active mediators co-constituting both subject and world through embodiment, hermeneutic, alterity, and background relations—amplifying some aspects of perception while reducing others.',
+        },
+        {
+          citation: 'Stiegler, B., Beardsworth, R., & Collins, G. (1998) — The Fault of Epimetheus',
+          simpleTakeaway:
+            'In Greek myth, Epimetheus gave every animal fur, claws, or wings, leaving humans naked and helpless until Prometheus stole fire and tool-craft. Bernard Stiegler reads this myth deeply: unlike animals born with fixed instincts, humans depend on outside tools, writing, and smartphones to carry our memory and make us human.',
+          deepInsight:
+            'Stiegler challenges metaphysics’ dismissal of technics as secondary supplement, advancing ’originary technicity’: human evolution and temporality co-emerge with externalized memory (’epiphylogenesis’)—from flint tools to digital archives—making technical artifacts the very condition of human consciousness, anticipation, and historical transmission.',
+        },
+      ],
       concepts: [
         {
           id: 'sem4_dse52_u4_c1',

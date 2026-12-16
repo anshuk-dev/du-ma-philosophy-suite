@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+Every time you unlock a smartphone, scroll a recommendation feed, or hear about gene editing and AI, you are stepping inside deep ethical choices built right into modern machines. This course asks whether technology is just a neutral tool—like a hammer that can build a house or break a window—or whether designs themselves quietly steer our values, freedom, and power. First, we look at how everyday artifacts carry hidden values and how society plans for risky breakthroughs. Second, critical thinkers reveal how surveillance capitalism and state power shape technology. Third, we examine concrete dilemmas in AI, data ethics, biotechnology, and nanotechnology. Finally, we ask how ordinary citizens—not just engineers and CEOs—can help decide our technological future.
+
 **Technology and Ethics (`DU DSE 44`, CBCS `PHIL 434`, 4 Credits)** investigates the philosophical, political, and moral transformations triggered by contemporary technological systems—specifically **Information Technology & Artificial Intelligence**, **Biotechnology**, and **Nanotechnology**. Rather than treating tools as morally neutral hardware or succumbing to fatalistic **technological determinism**, DSE 44 examines how values get built into technical designs, how state power and **surveillance capitalism** govern innovation, what novel moral frameworks are required for emerging NBIC domains, and how ordinary citizens can **democratize** technological evaluation.
 
 ### Why It Matters
@@ -28,7 +32,16 @@ Every smartphone platform, predictive algorithm, gene-edited crop, and nanoscale
 
 ### Unit 1: Technology, Society and Ethics
 
+#### Start Here — In Simple English (Basics)
+We often hear that "technology isn’t good or bad—it’s all in how you use it." But think about a park bench with metal dividers built so unhoused people cannot lie down, or a social media app engineered to keep you scrolling past midnight. Clearly, design itself carries choices! In this unit, Carl Mitcham and Katinka Waelbers show how built objects quietly nudge human behavior and how engineers share moral responsibility with society. Then Nick Bostrom asks a pressing puzzle: when powerful new inventions arrive fast, should we hit the brakes out of caution, or race ahead to solve urgent problems?
+
 Establishes the conceptual foundation of technology and ethics: the **interface of technology and society** (`Carl Mitcham & Katinka Waelbers 2012`, pp. 367–383, examining internal vs. external ethics, technological determinism, and value-laden artifacts) and **technological revolutions** (`Nick Bostrom 2007`, pp. 129–152, analyzing radical epistemic uncertainty, catastrophic/existential risk, and differential technological development “in the dark”).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Bostrom (2007) & Mitcham & Waelbers (2012) — Value-Laden Artifacts and Policy in the Dark**
+  - *In Simple English:* Mitcham and Waelbers remind us that technologies aren’t blank slates—a seatbelt reminder or a privacy-free app pushes users in certain moral directions. Bostrom adds that when judging radical new tech like advanced biotech or AI, waiting blindly until harm happens is reckless, yet banning everything out of fear blocks cures—so we should deliberately steer innovation toward safety first.
+  - *Deeper Philosophical Point:* These readings dismantle the neutrality thesis of technology. Mitcham and Waelbers differentiate internal engineering ethics (professional competence and safety) from external societal evaluation of value-laden artifacts. Bostrom addresses decision-making under radical uncertainty, replacing rigid precautionary-versus-proactionary binaries with differential technological development: prioritizing protective, risk-reducing technologies over hazardous breakthroughs before irreversible catastrophes occur.
 
 #### Mitcham & Waelbers (2012, pp. 367–383): Value-Laden Artifacts & Internal vs. External Ethics `[Basic]`
 *Primary Source:* Carl Mitcham & Katinka Waelbers (2012), “Technology and Ethics: Overview”, pp. 367–383
@@ -102,7 +115,16 @@ Establishes the conceptual foundation of technology and ethics: the **interface 
 
 ### Unit 2: Critical Perspectives in the Philosophy of Technology
 
+#### Start Here — In Simple English (Basics)
+Have you ever noticed how quickly your phone shows ads for something you barely searched, or how big tech projects are sold as "inevitable progress" that ordinary citizens shouldn’t question? This unit looks behind the shiny surface of innovation to ask who holds power. Andrew Feenberg argues that machines reflect the priorities of whoever funded and designed them—not pure neutral science. Ashis Nandy shows how modern states sometimes use "scientific progress" to silence human suffering and local wisdom. Finally, Shoshana Zuboff explains surveillance capitalism: how tech companies harvest your everyday clicks and habits to predict and nudge your future behavior.
+
 Interrogates technology through three major critical lenses: **Critical Theory of Technology** (`Andrew Feenberg 2005`, pp. 31–46 — instrumental vs. substantive vs. critical theory, technical code, primary/secondary instrumentalization, formal bias); **State and Science** (`Ashis Nandy 1988`, pp. 69–83 — postcolonial critique of modern science as a violent “reason of state”); and **Technology and Surveillance Capitalism** (`Shoshana Zuboff 2015`, pp. 75–89 — behavioral surplus, extraction/prediction imperative, and Big Other vs. Bentham’s Panopticon).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Feenberg (2005), Nandy (1988), & Zuboff (2015) — Critical Theory, State Power, and Surveillance Capitalism**
+  - *In Simple English:* Feenberg shows that technology looks neutral only because winners’ choices get baked into the hardware—like factory machines built to control workers rather than empower them. Nandy warns that governments can hide cruelty behind "expert science." Zuboff explains how "free" apps quietly collect your behavioral data—your clicks, moods, and locations—to sell predictions and subtly steer what you buy or vote.
+  - *Deeper Philosophical Point:* This unit exposes the politics embedded in technical rationality. Feenberg’s critical theory pairs primary and secondary instrumentalization with the "technical code," showing how social hegemony shapes design. Nandy offers a postcolonial critique of science as a modern "reason of state" legitimizing violence, while Zuboff diagnoses surveillance capitalism’s extraction of "behavioral surplus" under an asymmetric regime she calls Big Other.
 
 #### Andrew Feenberg (2005, pp. 31–46): Critical Theory, Technical Code & Instrumentalization `[Intermediate]`
 *Primary Source:* Andrew Feenberg (2005), “Critical Theory of Technology: An Overview”, Tailoring Biotechnologies, 1(1), pp. 31–46
@@ -174,7 +196,16 @@ Interrogates technology through three major critical lenses: **Critical Theory o
 
 ### Unit 3: Technology and Ethics
 
+#### Start Here — In Simple English (Basics)
+Today’s breakthroughs reach inside our minds, our DNA, and even invisible atomic particles. How should we think ethically when the rules were written before these inventions existed? This unit surveys four frontier fields. Luciano Floridi invites us to widen our moral circle to the entire "infosphere"—treating data, digital identities, and environments with respect. Nick Bostrom and Eliezer Yudkowsky tackle AI: from fair, transparent algorithms today to making sure super-smart systems tomorrow share human values. Finally, Paul Thompson and Fritz Allhoff’s team examine gene-edited crops and microscopic nanomaterials—asking how we weigh exciting benefits against unknown long-term risks.
+
 Applies philosophical ethics to three revolutionary frontiers: **Information Ethics & AI** (`Luciano Floridi 2013`, pp. 86–99 on *infosphere*, *inforg*, *ontocentrism*, and *informational entropy*; `Nick Bostrom & Eliezer Yudkowsky 2018`, pp. 57–69 on near-term transparency/responsibility vs. value alignment and superintelligence); **Ethics of Biotechnology** (`Paul B. Thompson 2020`, pp. 340–370 on CRISPR gene editing, synthetic biology, gene drives, and agrifood ethics); and **Ethics of Nanotechnology** (`Allhoff, Lin, Moor & Weckert 2008`, pp. 1–17 on nanoscale properties, NBIC convergence, toxicity, privacy, and human enhancement).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Floridi (2013), Bostrom & Yudkowsky (2018), Thompson (2020), & Allhoff et al. (2008) — Infoethics, AI, Biotech & Nanoethics**
+  - *In Simple English:* Floridi says our digital and physical worlds are now one shared "infosphere," so deleting or corrupting information harms real flourishing. Bostrom and Yudkowsky warn that AI must be fair and explainable today, and aligned with human values if it ever grows vastly smarter. Meanwhile, Thompson and Allhoff ask whether gene-edited food and tiny nanoparticles bring real safety or hidden inequities.
+  - *Deeper Philosophical Point:* These texts map normative ethics across emerging substrates. Floridi’s ontocentric information ethics casts moral evil as informational entropy within the infosphere. Bostrom and Yudkowsky bridge near-term algorithmic accountability (transparency, non-discrimination) with long-term value-alignment and moral status of artificial minds. Thompson’s agrifood bioethics and Allhoff’s nanoethics interrogate risk governance, patent monopolies, and unintended systemic harm.
 
 #### Luciano Floridi (2013, pp. 86–99): Ontocentric Information Ethics, Infosphere & Entropy `[Intermediate]`
 *Primary Source:* Luciano Floridi (2013), The Ethics of Information, Oxford UP, pp. 86–99
@@ -250,7 +281,16 @@ Applies philosophical ethics to three revolutionary frontiers: **Information Eth
 
 ### Unit 4: Democratization and Public Evaluation of Technology
 
+#### Start Here — In Simple English (Basics)
+After seeing how technology can concentrate surveillance and corporate power, it’s tempting to feel helpless—or want to smash our screens altogether. Is there a better path between blindly worshipping experts and rejecting modern tools? This final unit argues yes: we can democratize technology. Andrew Feenberg shows how everyday users—like patients reshaping AIDS research or communities pushing for cleaner designs—can reshape tools from below. Alongside him, Nicanor Ursua outlines practical ways citizens, workers, and ethicists can sit at the table early on to evaluate new science before harmful designs get locked in.
+
 Completes the course’s constructive political turn: **Democratization of Technology** (`Andrew Feenberg 1999`, *Questioning Technology*, pp. 139–158 — **subversive rationalization**, **micropolitics**, and moving beyond **technocracy vs. Luddism**) and **Public Evaluation of Science and Technology** (`Nicanor Ursua`, trans. James J. Lynch, `2005`, pp. 16–35 — **participatory technology assessment**, **democratic legitimacy**, and breaking pure expert gatekeeping).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Feenberg (1999) & Ursua (2005) — Democratizing Technology and Public Evaluation**
+  - *In Simple English:* Feenberg rejects two dead-end extremes: leaving all decisions to tech elites (technocracy) or smashing machines (Luddism). Just as early internet users turned a rigid military network into a tool for conversation, ordinary people can push designs toward fairness. Ursua adds practical citizen panels and public reviews so communities have a real voice before new technologies reshape daily life.
+  - *Deeper Philosophical Point:* Against both technocratic determinism and romantic Luddism, Feenberg theorizes "subversive rationalization" and "technical micropolitics"—where marginalized users contest and redesign technical codes from within sociotechnical networks. Ursua complements this political philosophy with institutional frameworks for participatory technology assessment, democratizing risk evaluation beyond closed expert panels so public values guide scientific innovation upstream.
 
 #### Andrew Feenberg (1999, pp. 139–158): Democratizing Technology Beyond Technocracy & Luddism `[Basic]`
 *Primary Source:* Andrew Feenberg (1999), “Democratizing Technology”, in Questioning Technology, Routledge, pp. 139–158

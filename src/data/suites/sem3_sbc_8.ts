@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Logotherapy',
   guideWords: 'MEANING — SELF-TRANSCENDENCE — RESPONSIBILITY',
   orientation: {
+    simpleOverview:
+      'What keeps a human being going when everything comfortable—home, health, status, or loved ones—is suddenly stripped away? This skill-based course introduces Logotherapy, the meaning-centered approach to therapy founded by Viennese psychiatrist and Holocaust survivor Viktor E. Frankl. Known as the Third Viennese School of Psychotherapy (after Freud’s focus on pleasure and Adler’s focus on power), Logotherapy argues that our deepest human drive is the "will to meaning"—the hunger to matter and serve something beyond ourselves. Across two practical units, you will first explore Frankl’s existential philosophy of freedom, responsibility, and suffering, and then practice concrete counseling techniques like humor-based Paradoxical Intention, Dereflection, and Socratic dialogue.',
     whatIsIt:
       '**Logotherapy (`DU SBC 8`, 2 Credits, New in NEP 2025–26)** introduces **Viktor E. Frankl’s** meaning-centered psychology and existential analysis—widely known as the **Third Viennese School of Psychotherapy** (after Sigmund Freud’s psychoanalysis and Alfred Adler’s individual psychology). Rooted in the Greek *logos* (“meaning”), Logotherapy holds that the primary motivational force in human existence is neither pleasure nor power, but the **will to meaning**: the uniquely human capacity to discover concrete, situational purpose through action, love, and—when confronted with unalterable fate—the **freedom of attitude** chosen toward unavoidable suffering.',
     whyItMatters:
@@ -58,6 +60,9 @@ const suite: CourseStudySuite = {
       unitTitle: 'Foundations of Logotherapy',
       whatThisUnitCovers:
         'Establishes the historical, philosophical, and clinical architecture of **Viktor E. Frankl’s Logotherapy (`2006 [1946]; 1988 [1969]`)**—from his Viennese training and **Holocaust survival** to the **Third Viennese School**, philosophical grounding in **existentialism** (`Sartre, Heidegger, Marcel`), **phenomenology** (`Husserl`), and **philosophical anthropology** (`Scheler`), core concepts (**will-to-meaning, noölogical dimension, existential vacuum, Tragic Triad, three meaning pathways**), and Unit 1 **Practice** (*phenomenological listening, value clarification, identifying meaning voids, responsibility audit, choice-mapping, and meaning journaling*).',
+      simpleIntro:
+        'Have you ever noticed that chasing happiness directly often leaves you feeling oddly empty—what Frankl calls an "existential vacuum"? This unit unpacks the big ideas behind Logotherapy. Drawing on his survival in Nazi concentration camps and European existential thinkers, Frankl argues that while we cannot always control pain, guilt, or loss, we always hold a quiet inner freedom: choosing our attitude toward what happens. You will learn how humans can discover meaning in three everyday ways—creating or contributing work, experiencing love and beauty, and facing unavoidable hardship with dignity—while practicing empathetic listening.',
+      readingGuides: [],
       concepts: [
         {
           id: 'u1_c1',
@@ -216,6 +221,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Logotherapeutic Methods & Applied Practice',
       whatThisUnitCovers:
         'Translates Logotherapy’s foundations into signature clinical and educational interventions: **Paradoxical Intention** (*distancing, humor, freedom of stance against anxiety and compulsions*), **Dereflection** (*shifting intentionality outward against hyper-reflection and performance panic*), **Socratic Dialogue** (`Elisabeth Lukas 1998`, *uncovering latent logo-anchors vs. CBT cognitive-distortion disputation*), and **Meaning in Suffering** (`Paul T. P. Wong 2016, pp. 221–246`, *attitudinal values, tragic optimism, and ethical limits against toxic positivity*), alongside applications to **education, counselling, trauma/grief, and workplaces** (`Yalom 1980; Schulenberg 2021; Batthyány 2017`) and Unit 2 **Practice** (*role-plays, labs, peer practicums, meaning reconstruction, and a 10–15 minute mini-counselling micro-session*).',
+      simpleIntro:
+        'Ideas alone don’t calm a racing mind at two in the morning—you need practical tools. This hands-on unit brings Logotherapy into real counseling and everyday stress. Ever tried forcing yourself to fall asleep, only to become wide awake from trying too hard? Frankl’s "Paradoxical Intention" uses gentle humor to break that anxiety loop by playfully wishing for the very symptom you fear. "Dereflection" shifts obsessive self-watching outward toward people or tasks you care about. Alongside Elisabeth Lukas and Paul Wong, you will also learn Socratic questioning to help people in crisis rediscover their own values safely and ethically.',
+      readingGuides: [
+        {
+          citation: 'Frankl (1946/2006, 1969/1988), Lukas (1998), & Wong (2016) — Foundations & Methods of Logotherapy',
+          simpleTakeaway:
+            'Frankl shows from prison-camp survival and clinical work that people endure tremendous hardship when they hold onto a clear "why." Lukas turns these insights into gentle everyday tools—like laughing at nervous blushing or shifting attention away from constant self-worry—while Wong updates meaning-centered counseling for modern grief, trauma, and cross-cultural care.',
+          deepInsight:
+            'Together, these texts operationalize Frankl’s noölogical dimension—the distinctly human capacity for self-detachment and self-transcendence. Paradoxical Intention breaks anticipatory anxiety feedback loops via humorous exaggeration, while Dereflection counters hyper-reflection by redirecting attention outward. Lukas contrasts open-ended logotherapeutic Socratic dialogue with directive CBT disputation, and Wong integrates existential meaning-making with empirical positive psychology for crisis intervention.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',

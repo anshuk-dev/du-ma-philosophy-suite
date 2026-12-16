@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+Inside your skull sits the most complex object we know—yet how is the mind actually organized? Is it like a Swiss Army knife packed with separate, pre-wired mini-tools—one strictly for faces, one for grammar, one for fear—that fire automatically without talking to each other? Or is your brain more like a flexible orchestra that wires itself into specialized sections only through years of living, learning, and growing inside a body and culture? This course guides you through cognitive science’s biggest architectural debate. You start with Jerry Fodor’s famous "modules" versus Annette Karmiloff-Smith’s developmental view. Next, Jesse Prinz and Developmental Systems thinkers challenge rigid innate blueprints. Then, evolutionary psychologists argue for a "massively modular" mind. Finally, neuroconstructivists and philosophers of genetics show why genes never build a mind alone.
+
 DSE 57 (CBCS crosswalk: PHIL 415) investigates the fundamental architecture of the human mind: Is cognition built out of specialized, semi-independent, evolutionarily pre-wired “mental organs” called modules, or does specialization emerge dynamically over childhood as a plastic brain interacts with its body, genes, and culture? Moving from Jerry Fodor’s classic distinction between encapsulated peripheral input systems and holistic central thought, the course tests whether modularity applies only to perception and language, extends across the entire mind (Massive Modularity), or dissolves under developmentalist and neuroconstructivist scrutiny.
 
 ### Why It Matters
@@ -28,7 +32,19 @@ Unit 1 establishes the foundational polarity between Fodor’s static, innate pe
 
 ### Unit 1: Modularity Vs Modularization of the Mind
 
+#### Start Here — In Simple English (Basics)
+Think about an optical illusion like the Müller-Lyer lines: even after you take a ruler and prove the two lines are the exact same length, your eyes still see one as longer! Philosopher Jerry Fodor used illusions like this to argue that our senses run on "modules"—fast, automatic, pre-wired mental gadgets sealed off from what our higher mind knows. Unit 1 puts Fodor’s classic Swiss-Army-knife architecture head-to-head against Annette Karmiloff-Smith’s developmental challenge: what if mental "modules" aren’t born ready-made at birth, but slowly emerge as a baby’s brain interacts with the world?
+
 This unit sets up the central architectural divide of the course. First, we examine Jerry Fodor’s 1985 BBS Précis of The Modularity of Mind, which divides cognition into non-inferential transducers, domain-specific and informationally encapsulated input modules, and unencapsulated, holistic central systems. Second, we examine Dean D’Souza and Annette Karmiloff-Smith’s 2011 developmental neuropsychology paper, which challenges static innate modularity by proposing that specialization (modularization) is an emergent outcome of ontogenetic development—and shows how developmental failures cascade across interacting brain systems.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Fodor, J. (1985) — Précis of The Modularity of Mind (BBS, 8, pp. 1–42)**
+  - *In Simple English:* Fodor divides the mind into three layers: raw senses (transducers), fast specialized "input systems" (modules) for sight and language, and slow, open-ended "central systems" for general reasoning. Modules are "informationally encapsulated"—meaning they wear blinders and ignore outside beliefs, which explains why optical illusions fool us even when we know better. Meanwhile, big-picture thinking stays too messy and interconnected to model easily!
+  - *Deeper Philosophical Point:* Fodor distinguishes domain-specific, mandatory, fast, and informationally encapsulated input modules from isotropic and Quinean central systems responsible for belief fixation. Crucially, "Fodor’s First Law of the Nonexistence of Cognitive Science" argues that precisely because central cognition is non-modular and globally sensitive, computational cognitive science can rigorously model only peripheral modular processes.
+- **D’Souza, D., & Karmiloff-Smith, A. (2011) — When Modularization Fails to Occur**
+  - *In Simple English:* If a child has a genetic condition like Williams syndrome, they might speak fluently yet struggle badly with simple puzzles or math. Some theorists claimed this proves the brain has neat, separate pre-wired modules—one intact, one broken. D’Souza and Karmiloff-Smith show that’s wrong: even the "good" skill works differently underneath! Specialization is a gradual developmental result—"modularization"—not a pre-installed factory setting.
+  - *Deeper Philosophical Point:* Critiquing the adult neuropsychology assumption of "residual normality" in developmental disorders, D’Souza and Karmiloff-Smith advance a neuroconstructivist model of gradual "modularization." Demonstrating that atypical brains exhibit subtle cross-domain cascades rather than isolated spared modules, they argue that domain-specificity emerges dynamically over ontogeny rather than being genetically prespecified at birth.
 
 #### Fodorian Cognitive Architecture: Transducers, Input Systems, and Central Systems `[Basic]`
 *Primary Source:* Fodor, J. (1985). Précis of The Modularity of Mind. Behavioral and Brain Sciences, 8, 1–42.
@@ -91,7 +107,19 @@ This unit sets up the central architectural divide of the course. First, we exam
 
 ### Unit 2: Developmentalist Perspective on the Mind
 
+#### Start Here — In Simple English (Basics)
+Do your eyes really wear blinders against what you think and feel, or can top-down beliefs and expertise actually reshape how you perceive? And is it even useful anymore to ask whether a trait is "50% innate genes and 50% learned environment"? Unit 2 pushes back hard against static modularity. Jesse Prinz argues that what looks like rigid innate modules often turns out to be flexible, learned habits and top-down influence. Then Paul Griffiths and Karola Stotz introduce Developmental Systems Theory, showing that genes, cells, parents, and culture build the mind together as equal partners.
+
 This unit examines two powerful challenges to innate, encapsulated modularity. First, Jesse Prinz (2006) systematically attacks Fodor’s and evolutionary psychology’s modularity criteria—arguing that perception and cognition are heavily permeated by top-down expectations, context, and learned expertise rather than encapsulated innate mechanisms. Second, Paul Griffiths and Karola Stotz (2000) bring Developmental Systems Theory (DST) from philosophy of biology into cognitive science, dismantling the “genetic blueprint” model and showing how human cognition grows through multi-level interactions across genetic, cellular, organismal, and environmental resources.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Prinz, J. J. (2006) — Is the Mind Really Modular? (pp. 22–36)**
+  - *In Simple English:* Fodor claimed that modules are sealed off, fast, and born ready. Jesse Prinz tests every single item on Fodor’s checklist and finds cracks everywhere. Expert birdwatchers or radiologists train their eyes to see patterns novices miss, and expectations constantly color what we hear or see. Rather than fixed hardware compartments, much of our brain works through flexible, learned specialization.
+  - *Deeper Philosophical Point:* Prinz systematically dismantles Fodor’s nine diagnostic criteria for modularity—especially informational encapsulation, innateness, and domain specificity. Citing evidence of top-down cognitive penetration (how expectations, attention, and concepts modulate early perception) and acquired expertise, Prinz argues that apparent modularity reflects automatized learning and functional specialization rather than hardwired, impenetrable mental organs.
+- **Griffiths, P. E., & Stotz, K. (2000) — How the Mind Grows (Synthese, 122, pp. 29–51)**
+  - *In Simple English:* Trying to split a person’s mind into "what came from DNA" versus "what came from upbringing" is like asking whether the area of a rectangle comes more from its length or its width! Griffiths and Stotz introduce Developmental Systems Theory: genes do not hold a magic blueprint inside a closed box; a mind grows out of a whole web of DNA, cells, physical bodies, and cultural environments working side by side.
+  - *Deeper Philosophical Point:* Applying Developmental Systems Theory (DST) to cognitive science, Griffiths and Stotz defend the "causal parity thesis" against evolutionary psychology’s gene-centric nativism. Dismantling the classical innate/acquired dichotomy, they conceptualize cognitive development as dynamic epigenetic reconstruction across nested biological, ecological, and sociocultural matrices—where environmental scaffolds are just as evolutionarily inherited as DNA sequences.
 
 #### Prinz’s Anti-Modularity Critique: Top-Down Penetration and Learned Expertise `[Basic]`
 *Primary Source:* Prinz, J. J. (2006). Is the Mind Really Modular? In R. J. Stainton (Ed.), Contemporary Debates in Cognitive Science (pp. 22–36). Blackwell.
@@ -154,7 +182,19 @@ This unit examines two powerful challenges to innate, encapsulated modularity. F
 
 ### Unit 3: Making a Case for Massive Modularity
 
+#### Start Here — In Simple English (Basics)
+If a Swiss Army knife only had two blades (vision and language) plus one vague "general thinking" blob, how could early humans ever have survived predators, raised babies, detected cheaters, and navigated tribes quickly enough? Unit 3 presents the bold counter-attack from Evolutionary Psychology: "Massive Modularity." H. Clark Barrett, Robert Kurzban, and Peter Carruthers argue that almost the entire mind—not just the senses, but reasoning, emotions, and social smarts—is made of hundreds of specialized evolutionary adaptations, updated to allow flexible, creative thinking.
+
 Unit 3 presents the evolutionary and computational counteroffensive: the Massive Modularity Thesis (MMT). First, H. Clark Barrett and Robert Kurzban (2006; listed as 2000 in the DU syllabus PDF) reframe the entire debate, arguing that modularity must be defined by evolutionary functional specialization and proprietary input criteria rather than Fodor’s rigid peripheral checklist. Second, Peter Carruthers (2006) constructs the philosophical and computational case for why not just perception, but central cognition itself—reasoning, decision-making, social cognition—must consist of hierarchically organized, frugally encapsulated modules.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Barrett, H. C., & Kurzban, R. (2006/2000) — Modularity in Cognition: Framing the Debate**
+  - *In Simple English:* Many critics dismissed modularity because they thought a "module" had to be completely deaf to everything outside it, like Fodor’s strict input boxes. Barrett and Kurzban refresh the whole debate: think of modules not as bricked-up caves, but as specialized tools in software—built by evolution to process specific types of information efficiently while still passing useful results to one another.
+  - *Deeper Philosophical Point:* Barrett and Kurzban reframe modularity away from Fodorian strict encapsulation toward "functional specialization" shaped by natural selection. Clarifying that domain specificity concerns the formal properties of inputs a system processes rather than rigid isolation, they dissolve apparent contradictions between evolutionary modularity, developmental plasticity, and cross-system communication.
+- **Carruthers, P. (2006) — The Case for Massively Modular Models of Mind (pp. 3–21)**
+  - *In Simple English:* Why couldn’t the mind just be one big general-purpose computer? Carruthers gives the "tractability argument": a single all-purpose brain trying to check every fact it knows before making a quick decision would freeze up from overload, like a laptop crashing with ten thousand tabs open. Only a mind organized into focused, semi-encapsulated modules can act fast—and even combine ideas creatively through hierarchical teamwork.
+  - *Deeper Philosophical Point:* Carruthers defends massive modularity against Fodorian skepticism through computational tractability (combinatorial explosion forces cognitive systems to use frugal, narrow-scope encapsulation) and evolutionary design constraints. Abandoning Fodor’s rigid central/peripheral divide, he models domain-general flexibility as emerging from hierarchical coordination among specialized modules—plus language acting as an inter-modular workspace.
 
 #### Functional Specialization and the Reframing of Modularity `[Basic]`
 *Primary Source:* Barrett, H. C., & Kurzban, R. (2006 [listed as 2000 in DU syllabus]). Modularity in cognition: Framing the debate. Psychological Review, 113, 628–647.
@@ -218,7 +258,19 @@ Unit 3 presents the evolutionary and computational counteroffensive: the Massive
 
 ### Unit 4: The Role of Genetics in Sculpting the Mind
 
+#### Start Here — In Simple English (Basics)
+If you ever heard someone claim "our brains must have hundreds of separate evolutionary modules because we have 20,000 genes," Unit 4 is ready to show why biology is far more subtle—and far more fascinating—than counting DNA beads! Neuroconstructivists like Sylvain Sirois and Mark Johnson trace how neurons talk to each other inside a growing brain, inside a moving body, inside a rich social world. Then, Kathryn Plaisance, Thomas Reydon, and Mehmet Elgin expose why the popular "gene-counting argument" misunderstands what genes actually do.
+
 Unit 4 moves into the biological and genetic core of the modularity controversy. First, Sylvain Sirois and collaborators (2008) synthesize Neuroconstructivism—arguing that cognitive representations are progressively sculpted by experience-dependent neural development constrained by genes, cellular environments, inter-regional brain interactions, embodiment, and social context. Second, Kathryn Plaisance, Thomas Reydon, and Mehmet Elgin (2012) analyze one of the most famous anti-modularity arguments in philosophy of biology—the “gene counting argument”—and show why both sides misunderstand gene concepts and genotype–phenotype mapping.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Sirois, S., et al. (2008) — Précis of Neuroconstructivism (BBS, 31[3], pp. 321–331)**
+  - *In Simple English:* Imagine watching a city grow: neighborhoods specialize into markets, harbors, and quiet streets not because a tiny map dictated every brick in advance, but because rivers, roads, and people interact over time. Neuroconstructivism explains brain development the same way—through "encellment" (cells influencing neighbors), "embrainment" (regions shaping regions), "embodiment" (a growing body moving), and "ensocialment" (learning with others).
+  - *Deeper Philosophical Point:* Sirois and colleagues synthesize developmental cognitive neuroscience into "neuroconstructivism," grounded in probabilistic epigenesis and interactive specialization. Rejecting both static nativism and blank-slate empiricism, they formalize how partial, context-dependent representations emerge across nested constraints—encellment, embrainment, embodiment, and ensocialment—demonstrating how cortical specialization is an emergent outcome of activity-dependent competition and cooperation.
+- **Plaisance, K. S., Reydon, T. A. C., & Elgin, M. (2012) — Why the (Gene) Counting Argument Fails**
+  - *In Simple English:* Some opponents of massive modularity joked: "Humans only have about 20,000 genes—too few to code for hundreds of brain modules!" Others replied: "Oh, genes combine in trillions of ways, so we have plenty!" Plaisance, Reydon, and Elgin show both sides make the same mistake: genes aren’t little blueprints sitting one-to-one with mental traits; mapping DNA to a mind is vastly more interactive and indirect.
+  - *Deeper Philosophical Point:* Evaluating the "gene counting" debate between critics (like Ehrlich) and defenders (like Marcus) of massive modularity, Plaisance, Reydon, and Elgin expose flawed "blueprint" and one-to-one genotype–phenotype assumptions on both sides. Drawing on contemporary philosophy of biology, they show how pleiotropy, polygeny, and context-sensitive gene concepts render raw gene counts irrelevant to architectural debates about cognitive modularity.
 
 #### Neuroconstructivism and Probabilistic Epigenesis `[Basic]`
 *Primary Source:* Sirois, S., Spratling, M., Thomas, M. S. C., Westermann, G., Mareschal, D., & Johnson, M. H. (2008). Précis of Neuroconstructivism: How the brain constructs cognition. Behavioral and Brain Sciences, 31(3), 321–331.

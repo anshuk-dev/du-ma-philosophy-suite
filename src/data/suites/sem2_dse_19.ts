@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Philosophy of Culture',
   guideWords: 'SYMBOLS — HEGEMONY — HYPERCULTURE',
   orientation: {
+    simpleOverview:
+      'We talk about culture all the time—from classical music and street food to TikTok trends and office norms—yet what actually is culture from a philosophical angle? This course treats culture not as a dusty museum shelf, but as the shared web of symbols, habits, power, and media that shapes who we become. We start by defining human beings as symbol-makers and seeing how cultural studies maps power in everyday life. Next, we examine modernity’s tensions: living authentically versus drifting with the crowd, ruling through cultural common sense, and turning art into mass entertainment. Then we explore postmodern fragmentation and hybridity, ending with today’s hyperculture of global screens, simulations, and marginalized communities defending their autonomy.',
     whatIsIt:
       '**Philosophy of Culture (`DU DSE 19 / CBCS PHIL 319`, 4 Credits)** investigates what human culture is at its philosophical root—not merely as a museum of art objects or etiquette, **but as the symbolic, normative, institutional, and power-laden architecture through which human beings make meaning and become subjects**. Tracing a dramatic historical arc from **Symbolic Forms and Cultural Studies** (`Cassirer, Kemling, Miller`), through **Enlightenment, Modernity, and Industrial Mass Culture** (`Kierkegaard, Gramsci, Benjamin, Adorno & Horkheimer`) and **Postmodern Critique** (`Habermas, Deleuze & Guattari, Foucault, Lyotard, Jameson, Bhabha`), the course culminates in **Hypermodernity, Digital Hyperculture, and Global Marginalization** (`Miyoshi & Jameson, Byung-Chul Han, Baudrillard, Sasaki & Baba, Storey`).',
     whyItMatters:
@@ -58,6 +60,31 @@ const suite: CourseStudySuite = {
       unitTitle: 'Introduction to Culture',
       whatThisUnitCovers:
         'Examines the nature, meaning, and philosophical essence of culture, the constitutive relation between human existence and symbolic mediation, and competing approaches to studying culture via **Ernst Cassirer (1944)** (*An Essay on Man*, pp. 63–71), **Jared Kemling (2022)** (*“Toward a ‘Cultural Philosophy’: Five Forms of Philosophy of Culture”*, pp. 17–38), and **Toby Miller (2001)** (*A Companion to Cultural Studies*, pp. 139–215).',
+      simpleIntro:
+        'Bees build hives by instinct, but humans build languages, myths, laws, and art—worlds made of meaning. Why do we rely so deeply on symbols, and how do those symbols turn into institutions with real power? This unit introduces the philosophy of culture from three angles: Ernst Cassirer’s classic idea that humans are uniquely symbol-using animals; Jared Kemling’s map of five ways philosophers study culture today; and Toby Miller’s Cultural Studies approach, which asks whose interests our everyday cultural habits and institutions serve.',
+      readingGuides: [
+        {
+          citation: 'Cassirer, E. (1944) — An Essay on Man (The Definition of Man in Terms of Human Culture)',
+          simpleTakeaway:
+            'Other animals react directly to signals in their environment, whereas humans live inside a rich web of language, myth, art, and science. Cassirer famously redefines us not just as rational animals, but as symbol-making animals—creatures who understand reality through shared cultural forms.',
+          deepInsight:
+            'Cassirer pivots from substance-based metaphysics of human nature to a neo-Kantian functional philosophy of symbolic forms, treating myth, language, art, and science as irreducible modes of world-making.',
+        },
+        {
+          citation: 'Kemling, J. (2022) — Toward a “Cultural Philosophy”: Five Forms of Philosophy of Culture',
+          simpleTakeaway:
+            'Is philosophy of culture about analyzing grand artworks, studying everyday customs, or practicing a way of life? Kemling sorts out five distinct ways philosophers approach culture and argues for an embodied cultural philosophy that stays close to lived human experience.',
+          deepInsight:
+            'Kemling constructs a meta-philosophical typology distinguishing hermeneutic, critical-theoretical, phenomenological, analytic, and pragmatic-experiential models, advocating a situated cultural philosophy over disembodied abstraction.',
+        },
+        {
+          citation: 'Miller, T. (2001) — A Companion to Cultural Studies (pp. 139–215)',
+          simpleTakeaway:
+            'Why does a pop song, a sports broadcast, or a fashion rule feel completely normal to one generation and strange to another? Toby Miller shows how Cultural Studies steps outside traditional art appreciation to ask how everyday media, taste, and policies silently shape power and identity.',
+          deepInsight:
+            'Miller surveys the institutional and theoretical architecture of Cultural Studies, linking Foucauldian governmentality, political economy, and audience reception to trace how cultural practices produce subjects and distribute authority.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -195,6 +222,38 @@ const suite: CourseStudySuite = {
       unitTitle: 'Enlightenment, Modernity, and Culture',
       whatThisUnitCovers:
         'Examines the existential, political, and aesthetic crises of modern Enlightenment culture—contrasting individual ethical self-choice with ideological consent, mechanical art, and capitalist mass deception via **Søren Kierkegaard (1987)** (*Either/Or*, Vol. II, pp. 155–205), **Antonio Gramsci (2003)** (*Selections from the Prison Notebooks*, pp. 5–43), **Walter Benjamin (1936)** (*“The Work of Art in the Age of Mechanical Reproduction”*, pp. 1–26), and **Adorno & Horkheimer (2016)** (*Dialectic of Enlightenment*, pp. 120–167).',
+      simpleIntro:
+        'Modern life promised individual freedom and mass progress—yet why do so many modern people feel distracted, conformist, or passively entertained? This unit explores four classic philosophical critiques of modern culture. Søren Kierkegaard contrasts chasing surface pleasures (the aesthetic life) with choosing committed moral responsibility (the ethical life). Antonio Gramsci shows how ruling groups keep power not just by force, but by shaping everyday common sense (hegemony). Finally, Walter Benjamin and Adorno & Horkheimer debate whether mass-reproduced art empowers ordinary people or turns culture into a standardized factory product.',
+      readingGuides: [
+        {
+          citation: 'Kierkegaard, S. (1987) — Either/Or, Vol. II (pp. 155–205)',
+          simpleTakeaway:
+            'If you spend life chasing novelty, avoiding commitment, and treating every moment as entertainment, sooner or later boredom and emptiness creep in. Kierkegaard contrasts this restless aesthetic lifestyle with the ethical life, where choosing lasting commitments gives your self genuine depth and continuity.',
+          deepInsight:
+            'Through Judge William’s critique of the aesthete, Kierkegaard analyzes existential despair and presents the ethical sphere—grounded in decisive self-choice and temporal continuity—as a dialectical overcoming of modern aesthetic fragmentation.',
+        },
+        {
+          citation: 'Gramsci, A. (2003) — Selections from the Prison Notebooks (pp. 5–43)',
+          simpleTakeaway:
+            'People rarely obey unjust systems solely out of fear; they obey when schools, media, and traditions make those systems look like plain common sense. Gramsci calls this cultural hegemony and explains how organic intellectuals—thinkers rooted in everyday communities—can build a fairer common sense.',
+          deepInsight:
+            'Gramsci conceptualizes civil society as the arena of cultural hegemony, distinguishing traditional intellectuals who claim neutrality from organic intellectuals who articulate counter-hegemonic consciousness in a war of position.',
+        },
+        {
+          citation: 'Benjamin, W. (1936) — The Work of Art in the Age of Mechanical Reproduction',
+          simpleTakeaway:
+            'You used to have to travel to a cathedral or palace to see a great painting, which gave it an almost sacred aura. Photography and film shattered that distance, bringing art into everyone’s hands. Benjamin sees democratic potential here—so long as art resists being hijacked for political propaganda.',
+          deepInsight:
+            'Benjamin traces the decay of aura (the unique cult value of art) under mechanical reproducibility, arguing that film’s exhibition value restructures human perception and opens emancipatory mass politics against fascist aestheticization.',
+        },
+        {
+          citation: 'Adorno, T. W., & Horkheimer, M. (2016) — Dialectic of Enlightenment (pp. 120–167)',
+          simpleTakeaway:
+            'While Benjamin saw hope in cinema, Adorno and Horkheimer saw danger: movies, radio, and pop hits churned out like assembly-line cars lull exhausted workers into passive conformity. They call this the Culture Industry—a system that sells fake variety while keeping real social critique off the screen.',
+          deepInsight:
+            'Adorno and Horkheimer dissect the Culture Industry’s standardization and pseudo-individualization, demonstrating how instrumental reason colonizes leisure and absorbs dissent into marketable amusement.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -332,6 +391,52 @@ const suite: CourseStudySuite = {
       unitTitle: 'Postmodernism',
       whatThisUnitCovers:
         'Analyzes the theoretical transition from Enlightenment modernity to postmodern fragmentation, disciplinary power, and late-capitalist globalization across six canonical texts: **Jürgen Habermas (1991)** (pp. 1–56), **Deleuze & Guattari (2013)** (pp. 1–27), **Michel Foucault (1991)** (pp. 195–228), **Jean-François Lyotard (1984)** (pp. 18–37, 53–60, 71–82), **Fredric Jameson (1991)** (pp. 1–54), and **Homi K. Bhabha (2004)** (pp. 1–27, 121–131, 245–282, 338–367).',
+      simpleIntro:
+        'In the late twentieth century, grand promises of steady human progress began to crack, replaced by irony, collage, global brands, and competing voices. What did thinkers mean by calling this era postmodern? This unit pairs six landmark theorists who debated what happened to reason, power, and identity. We contrast Jürgen Habermas’s faith in open public debate with Michel Foucault’s warning about invisible surveillance, explore Lyotard’s skepticism toward grand master-stories and Deleuze & Guattari’s non-hierarchical rhizome, and compare Fredric Jameson’s critique of consumer capitalism with Homi Bhabha’s celebratory Third Space of cultural mixing.',
+      readingGuides: [
+        {
+          citation: 'Habermas, J. (1991) — The Structural Transformation of the Public Sphere (pp. 1–56)',
+          simpleTakeaway:
+            'Think of eighteenth-century coffeehouses where ordinary citizens gathered to debate newspapers and politics on the strength of their arguments rather than noble rank. Habermas traces how this public sphere was born as a space for open democratic reason—and how commercial media later eroded it.',
+          deepInsight:
+            'Habermas reconstructs the historical rise of the bourgeois public sphere as an institutional locus of communicative rationality, diagnosing its later refeudalization under mass publicity and corporate-state management.',
+        },
+        {
+          citation: 'Deleuze, G., & Guattari, F. (2013) — A Thousand Plateaus (pp. 1–27: Rhizome)',
+          simpleTakeaway:
+            'Traditional knowledge looks like a tree—one thick trunk branching out in fixed hierarchy. Deleuze and Guattari prefer the image of a rhizome, like ginger or grass roots spreading sideways in unexpected directions without a boss or center, modeling how culture, creativity, and resistance actually connect.',
+          deepInsight:
+            'Deleuze and Guattari contrast arborescent (hierarchical, binary) representation with rhizomatic multiplicities—heterogeneous networks characterized by connection, rupture, and cartographic becoming rather than deep-structure origins.',
+        },
+        {
+          citation: 'Foucault, M. (1991) — Discipline and Punish (pp. 195–228: Panopticism)',
+          simpleTakeaway:
+            'Imagine a circular prison where one guard can see every cell without prisoners knowing when they are being watched—so inmates end up policing themselves. Foucault argues modern schools, hospitals, and offices work on this same quiet surveillance principle, training obedient habits from the inside out.',
+          deepInsight:
+            'Foucault analyzes Jeremy Bentham’s Panopticon as the diagram of modern disciplinary power, showing how visibility, normalization, and examination produce self-regulating subjects without overt sovereign violence.',
+        },
+        {
+          citation: 'Lyotard, J.-F. (1984) — The Postmodern Condition',
+          simpleTakeaway:
+            'For centuries, big master-stories—like inevitable scientific progress or total revolution—promised to explain all of human history. Lyotard defines postmodernism simply as losing faith in those all-in-one grand narratives, leaving us with smaller, local conversations that must respect difference instead of forcing one rule on everyone.',
+          deepInsight:
+            'Lyotard diagnoses postmodernity as incredulity toward metanarratives, analyzing the shift of knowledge toward performativity and defending Wittgensteinian paralogy against consensus-driven totalization.',
+        },
+        {
+          citation: 'Jameson, F. (1991) — Postmodernism, or, the Cultural Logic of Late Capitalism (pp. 1–54)',
+          simpleTakeaway:
+            'Why do so many new movies feel like nostalgic remakes and downtown districts look like glossy theme parks? Jameson argues that postmodern style is not just an artistic whim—it reflects global consumer capitalism turning history, art, and even rebellion into shallow, purchasable images.',
+          deepInsight:
+            'Jameson historicizes postmodernism as the cultural dominant of multinational late capitalism, diagnosing the waning of affect, pastiche, spatial disorientation (hyperspace), and the collapse of critical distance.',
+        },
+        {
+          citation: 'Bhabha, H. K. (2004) — The Location of Culture',
+          simpleTakeaway:
+            'When colonized peoples speak the language or adopt the customs of rulers, they rarely copy them unchanged—they remix them in ways that unsettle pure authority. Homi Bhabha calls this in-between zone the Third Space, where cultural mixing (hybridity) creates fresh possibilities for resistance and identity.',
+          deepInsight:
+            'Bhabha theorizes colonial mimicry, ambivalence, and the Third Space of enunciation, dismantling essentialist notions of pure national culture by locating agency in liminal, agonistic hybridity.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -469,6 +574,45 @@ const suite: CourseStudySuite = {
       unitTitle: 'Hypermodernism (Hyperculture)',
       whatThisUnitCovers:
         'Explores globalization, hyperreality, networked subjectivity, cultural marginalization, and popular/folk distinctions in contemporary hypermodernity through **Masao Miyoshi & Fredric Jameson (1998)** (pp. 54–78), **Byung-Chul Han (2022)** (*Hyperculture*, pp. 29–43), **Jean Baudrillard (1994)** (*“The Precession of Simulacra”*, pp. 3–25), **I. Sasaki & S. Baba (2024)** (*“Shades of Cultural Marginalization”*, pp. 1–29), and **John Storey (2009)** (*“Popular Culture as Folk Culture”*, pp. 1–15, 63–77).',
+      simpleIntro:
+        'Today, you can listen to Korean pop in Delhi, order Mexican tacos in Tokyo, and scroll through thousands of filtered photos before breakfast—all without leaving your chair. Welcome to hypermodernism, or hyperculture. This unit asks what happens when globalization and digital screens speed culture into overdrive. Does hyperculture make us shallow window tourists browsing identities like store items (Byung-Chul Han), or trap us in simulations more real to us than reality itself (Baudrillard)? And how do marginalized communities protect their cultural survival and invent living traditions amid global homogenization?',
+      readingGuides: [
+        {
+          citation: 'Miyoshi, M., & Jameson, F. (1998) — Notes on Globalization as a Philosophical Issue',
+          simpleTakeaway:
+            'Globalization gets praised for bringing the world closer, yet often spreads one consumer lifestyle while erasing local livelihoods. Jameson asks how philosophy should grapple with a world where Hollywood, global finance, and local traditions collide—and whether authentic cultural resistance can still flourish.',
+          deepInsight:
+            'Jameson examines globalization as both a communicational network and an asymmetrical economic totality, probing the dialectic between transnational cultural homogenization and local difference.',
+        },
+        {
+          citation: 'Han, B.-C. (2022) — Hyperculture: Culture and Globalisation (pp. 29–43)',
+          simpleTakeaway:
+            'Instead of growing deep roots in one neighborhood tradition, modern city dwellers sample cuisines, meditation apps, and styles from around the globe like window-shopping. Byung-Chul Han calls this hyperculture—a borderless buffet of culture that feels free and colorful, yet can leave us rootless and hurried.',
+          deepInsight:
+            'Han characterizes hyperculture as the de-spatialized, de-ritualized juxtaposition of cultural fragments under global hypercapitalism, contrasting the hurried window tourist with contemplative cultural rootedness.',
+        },
+        {
+          citation: 'Baudrillard, J. (1994) — Simulacra and Simulation (The Precession of Simulacra)',
+          simpleTakeaway:
+            'Have you ever felt a movie version of a city seems more vivid than the actual street, or a social media profile matters more than the messy person behind it? Baudrillard argues we now live in hyperreality—a hall of mirrors where copies and simulations replace original reality altogether.',
+          deepInsight:
+            'Baudrillard charts the four orders of the sign—from faithful reflection to pure simulacrum—arguing that media-saturated societies enter hyperreality where simulation precedes and neutralizes the real.',
+        },
+        {
+          citation: 'Sasaki, I., & Baba, S. (2024) — Shades of Cultural Marginalization',
+          simpleTakeaway:
+            'When small or indigenous craft communities join the global market, do they have to water down their traditions just to sell to tourists? Sasaki and Baba study how marginalized communities navigate this tightrope, finding creative ways to survive economically while safeguarding their own cultural autonomy.',
+          deepInsight:
+            'Sasaki and Baba develop an organizational-theoretical framework distinguishing degrees of cultural marginalization, analyzing how endangered communities deploy strategic adaptation and boundary work to preserve autonomous cultural reproduction.',
+        },
+        {
+          citation: 'Storey, J. (2009) — Inventing Popular Culture (Popular Culture as Folk Culture)',
+          simpleTakeaway:
+            'We often imagine authentic folk culture as something ancient and untouched by money or mass media. John Storey challenges that romantic myth, showing how the very idea of pure folk culture was often invented by modern scholars—and how real popular culture blends commerce, tradition, and everyday creativity.',
+          deepInsight:
+            'Storey excavates the historical invention of the folk category in Romantic nationalism and folklore studies, demonstrating how authentic-folk versus commercial-mass binaries obscure dynamic popular agency.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',

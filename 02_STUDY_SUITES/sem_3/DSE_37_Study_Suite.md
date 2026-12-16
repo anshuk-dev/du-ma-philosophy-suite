@@ -5,6 +5,10 @@
 
 ## 1. Orientation: What Is This Philosophy?
 
+### In Simple English (Before Any Jargon)
+
+For centuries, modern thinkers promised one grand storyline: use science and universal reason, and humanity will steadily march toward single answers about truth, progress, and justice. Yet the twentieth century witnessed world wars, colonial violence, and mass media turning life into endless advertisements and screens. Postmodern philosophy asks what happens when we stop believing in one tidy master narrative. Far from saying ’anything goes,’ thinkers like Lyotard, Derrida, Foucault, Baudrillard, and feminist critics ask how language slips, how power shapes who counts as ’normal,’ and whether we can still fight injustice after letting go of absolute, one-size-fits-all foundations.
+
 **Postmodernism (`DU DSE 37 / CBCS PHIL 402`, 4 Credits)** investigates the radical twentieth-century philosophical interrogation of **Enlightenment universalism, representational truth, sovereign subjectivity, consumer-media culture, and grand historical metanarratives**. Far from being a monolithic manifesto declaring “anything goes,” postmodern philosophy—spanning **Lyotard, Rorty, Derrida, Foucault, Jameson, Deleuze & Guattari, Baudrillard, Fraser & Nicholson, and Antonio & Kellner**—dismantles the picture of a detached, neutral Reason mirroring a pre-given objective world, asking instead how truth-claims, subjects, images, and social criticism are produced inside language, power-relations, and late-capitalist media.
 
 ### Why It Matters
@@ -28,7 +32,19 @@ Every foundational pillar of classical modern philosophy—Descartes’s transpa
 
 ### Unit 1: Introduction to Postmodernism Philosophy
 
+#### Start Here — In Simple English (Basics)
+People throw around the word ’postmodern’ for everything from quirky buildings to viral memes, often accusing it of claiming there is no truth at all. This opening unit clears up that confusion by looking at what postmodern philosophers actually say. Instead of simply coming ’after’ the modern world like a new calendar page, postmodernism questions the Enlightenment dream that one universal rulebook fits every human culture. We examine Jean-François Lyotard’s suspicion of grand master-stories, and Richard Rorty’s proposal that we swap cold ’objective certainty’ for honest human solidarity.
+
 Unit 1 establishes the philosophical terrain of postmodernism—tracing its intellectual lineage from Nietzsche’s critique of truth through post-structuralism (**Paul Sheehan 2006**, *“Postmodernism and Philosophy”*, pp. 20–42), dissecting **Jean-François Lyotard**’s aesthetic and political war on totality (**1993**, *“Answering the Question: What is Postmodernism?”*, pp. 38–46), and examining **Richard Rorty**’s neo-pragmatist displacement of metaphysical *Objectivity* by communal *Solidarity* (**1985**, *“Solidarity or Objectivity?”*, pp. 167–180).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Sheehan (2006); Lyotard (1993); Rorty (1985) [part 1]**
+  - *In Simple English:* Sheehan traces how postmodernism grew out of earlier thinkers who doubted that pure reason could explain everything. Lyotard warns against ’grand narratives’—giant all-explaining stories like total progress—urging respect for small, local voices and what cannot easily be forced into one tidy box.
+  - *Deeper Philosophical Point:* Sheehan situates postmodern philosophy in the post-Kantian critique of Enlightenment foundationalism, while Lyotard redefines the postmodern not chronologically but as the recurrent nascent edge of the modern, invoking Kant’s sublime to mount a ’war on totality’ against unifying metanarratives.
+- **Rorty (1985), Solidarity or Objectivity? (pp. 167–180)**
+  - *In Simple English:* Rorty suggests we stop chasing a god’s-eye view of ’absolute objectivity’ outside human history. Instead, truth-seeking works better when seen as building wider ’solidarity’—listening carefully, comparing notes, and widening our community of conversation rather than claiming one final mirror of reality.
+  - *Deeper Philosophical Point:* Rorty defends anti-foundationalist pragmatism against both metaphysical realism and crude relativism, arguing that ’objectivity’ should be redescribed as unforced intersubjective agreement (’ethnocentrism’ in a self-critical, ever-expanding sense) rather than correspondence to a non-human essence.
 
 #### Paul Sheehan (2006): Philosophical Genealogy of Postmodernism and the Critique of Enlightenment `[Basic]`
 *Primary Source:* Paul Sheehan, “Postmodernism and Philosophy,” in Steven Connor (ed.), Cambridge Companion to Postmodernism (2006), pp. 20–42; cf. Nietzsche (1873)
@@ -103,7 +119,16 @@ Unit 1 establishes the philosophical terrain of postmodernism—tracing its inte
 
 ### Unit 2: Philosophical Enquiry of Postmodernism
 
+#### Start Here — In Simple English (Basics)
+Look up any word in a dictionary: each definition just sends you to more words, which send you to still more words, never reaching one frozen root meaning. And think about how a school, hospital, or social media feed gently trains you how to act without using chains. This unit explores two heavyweight philosophical inquiries of postmodernism. Jacques Derrida shows how meaning always shifts through differences and delays, while Michel Foucault investigates how modern power doesn’t merely say ’no’—it quietly shapes who we think we are.
+
 Unit 2 enters the methodological engine room of postmodern philosophy through two canonical 1982 texts: **Jacques Derrida**’s deconstructive essay **“Différance”** (*Margins of Philosophy*, trans. Alan Bass, Ch. 1), which destabilizes presence, speech, and logocentrism; and **Michel Foucault**’s **“The Subject and Power”** (*Critical Inquiry* 8(4): 777–795), which reframes his entire oeuvre around subjectivation, Christian pastoral power vs. the modern state, and power-relations as agonistic freedom.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Derrida (1982); Foucault (1982)**
+  - *In Simple English:* Derrida’s idea of ’différance’ means words get their sense by differing from other words and endlessly postponing any final anchor—so meaning stays open to fresh reading. Foucault shows power isn’t only a king giving orders; modern power works like a caring shepherd, classifying us into ’healthy,’ ’normal,’ or ’deviant’ so we police ourselves.
+  - *Deeper Philosophical Point:* Derrida’s différance deconstructs the ’metaphysics of presence,’ showing spatial differentiation and temporal deferral undermine self-identical origins. Foucault’s ’The Subject and Power’ analyzes three modes of objectification alongside pastoral power, redefining power as an agonistic field of strategic action upon possible actions rather than mere prohibition.
 
 #### Derrida’s Différance: Spatial Differing, Temporal Deferring, and the Critique of Presence `[Intermediate]`
 *Primary Source:* Jacques Derrida, “Différance,” in Margins of Philosophy (trans. Alan Bass, 1982), Ch. 1
@@ -177,7 +202,16 @@ Unit 2 enters the methodological engine room of postmodern philosophy through tw
 
 ### Unit 3: Postmodernism and Culture
 
+#### Start Here — In Simple English (Basics)
+Think of a theme park town that feels cleaner and more exciting than any real historic village, or an AI-edited photo that people prefer over an unretouched face. In a world saturated by screens, brands, and copies, what happens to ’the real thing’? This unit turns to postmodernism and culture. We explore Jean Baudrillard’s claim that simulations now come before reality itself, Fredric Jameson’s view that dizzying consumer images reflect late global capitalism, and Deleuze and Guattari’s image of the ’rhizome’—a sprawling ginger root growing sideways with no single trunk.
+
 Unit 3 examines how postmodernism reshapes culture, media aesthetics, desire, and late capitalism through three landmark interventions: **Fredric Jameson**’s Marxist-cultural analysis **“Transformations of the Image in Postmodernity”** (*The Cultural Turn*, 1998, pp. 93–135), **Gilles Deleuze & Félix Guattari**’s anti-hierarchical **“Introduction: Rhizome”** (*A Thousand Plateaus*, 1987, pp. 1–25), and **Jean Baudrillard**’s semiotic apocalypse **“Simulacra and Simulations”** (1981, pp. 365–376; cf. 1994).
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Jameson (1998); Deleuze & Guattari (1987); Baudrillard (1981)**
+  - *In Simple English:* Baudrillard warns we live in ’hyperreality,’ where polished copies and media illusions replace actual life—like preferring filtered images to real messiness. Jameson links this shallow dazzle of recycled images to modern consumer capitalism. Deleuze and Guattari propose thinking like a sprawling root web (’rhizome’) rather than a rigid top-down tree.
+  - *Deeper Philosophical Point:* Baudrillard charts four stages of the image culminating in the ’precession of simulacra,’ where signs refer only to other signs. Jameson diagnoses postmodern image-saturation and ’waning of affect’ as the cultural logic of late capitalism, while Deleuze and Guattari counter arborescent hierarchies with rhizomatic multiplicity and deterritorialization.
 
 #### Jean Baudrillard (1981): Precession of Simulacra, Hyperreality, and the Murder of the Real `[Basic]`
 *Primary Source:* Jean Baudrillard, “Simulacra and Simulations,” in Post-Structuralism, Reconstruction, Postmodernism (1981), pp. 365–376; cf. Glaser trans. (1994)
@@ -253,7 +287,16 @@ From this follows Baudrillard’s diagnosis of **“dissimulation vs. simulation
 
 ### Unit 4: Postmodernism and Social Criticism
 
+#### Start Here — In Simple English (Basics)
+Here is the sharpest question facing postmodernism: if we toss out universal truth and grand historical theories, how can feminists, anti-racists, or workers say that oppression is genuinely wrong everywhere—not just one local viewpoint among many? This final unit explores how social critics respond. Nancy Fraser and Linda Nicholson show how feminism can critique deep injustices without needing old-fashioned ’eternal essences,’ while Robert Antonio and Douglas Kellner warn that extreme postmodern skepticism risks paralyzing real political solidarity.
+
 Unit 4 stages the decisive political and ethical reckoning of postmodern philosophy: **Nancy Fraser and Linda J. Nicholson** (*“Social Criticism without Philosophy: An Encounter Between Feminism and Postmodernism,”* 1990, pp. 19–38) negotiate a non-essentialist alliance between feminist social critique and anti-foundationalist postmodernism, while **Robert J. Antonio and Douglas Kellner** (*“Future of Social Theory and the Limits of Postmodern Critique,”* 1995, pp. 127–152) rescue reconstructive democratic social theory from extreme postmodern relativism and political paralysis.
+
+#### Essential Readings — Simple-to-Deep Takeaways
+
+- **Fraser & Nicholson (1990); Antonio & Kellner (1995)**
+  - *In Simple English:* Fraser and Nicholson argue feminism and postmodernism make good partners: you can fight sexism seriously by studying concrete historical institutions without pretending all women share one timeless essence. Antonio and Kellner caution that rejecting every shared standard goes too far—social movements still need solid analysis to challenge real power.
+  - *Deeper Philosophical Point:* Fraser and Nicholson advocate ’postmodern-feminist’ social criticism—large-scale yet historically situated, non-foundationalist theory capable of diagnosing structural patriarchy without essentialism. Antonio and Kellner critique extreme poststructuralist fatalism, proposing a reconstructive critical theory that retains empirical, normative grounding for democratic social transformation.
 
 #### Fraser & Nicholson (1990): Social Criticism Without Philosophy—Historicizing Feminism and Postmodernism `[Intermediate]`
 *Primary Source:* Nancy Fraser & Linda J. Nicholson, “Social Criticism without Philosophy: An Encounter Between Feminism and Postmodernism,” in Feminism/Postmodernism (1990), pp. 19–38

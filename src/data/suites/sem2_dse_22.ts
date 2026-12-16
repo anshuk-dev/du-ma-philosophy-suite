@@ -7,6 +7,8 @@ const suite: CourseStudySuite = {
   title: 'Social Stratification: Caste, Class, Race',
   guideWords: 'ENDOGAMY — CONSCIOUSNESS — HIERARCHY',
   orientation: {
+    simpleOverview:
+      'Why do societies rank human beings into higher and lower rungs from birth or wealth—and why do those rankings feel so natural to people born near the top? This course investigates three powerful systems of inequality: caste, class, and race. We begin by asking what makes these categories social inventions rather than biological facts. Next, we study classic theories of how caste mechanisms, racial double consciousness, and economic class consciousness operate in history. Then we step into a fierce intellectual debate: is Jim Crow racism in America basically a form of caste, or are race and caste fundamentally different systems? Finally, we ask what genuine social justice requires to dismantle these deep-seated hierarchies.',
     whatIsIt:
       '**Social Stratification: Caste, Class, Race (`DU DSE 22`, 4 Credits, New in NEP 2025–26)** investigates the **metaphysics, social ontology, historical mechanisms, and justice implications** of ranked human hierarchies across South Asia and the Euro-American world. Moving past treating **caste, class, and race** as brute biological destinies or isolated demographic statistics, this paper probes how societies **construct invidious distinctions (`Gerald D. Berreman 1972; Naomi Zack 2023`)**, enforce **endogamous boundaries and colonial/political power (`B. R. Ambedkar 1916/2015; Nicholas B. Dirks 1989; M. N. Srinivas 1963`)**, breed **racial ideologies and split phenomenology (`Kwame Anthony Appiah 2024; W. E. B. Du Bois 1903`)**, dispute **functionalist vs. historical class dynamics (`Davis & Moore; E. P. Thompson`)**, clash over **the India–United States caste–race comparison (`Oliver C. Cox 1945; Berreman 1960`)**, and resist entrenched oppression through **structural diagnostics and decolonized representation (`Isabel Wilkerson 2021; bell hooks 2014`)**.',
     whyItMatters:
@@ -58,6 +60,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Introduction to social constructs and categories',
       whatThisUnitCovers:
         'Defines **social stratification** and its socio-economic foundations (`Gerald D. Berreman 1972`; `Oliver Cromwell Cox 1959, pp. 3–19`) while dismantling biological essentialism in favor of **social constructionist ontology (`Naomi Zack 2023`)**.',
+      simpleIntro:
+        'When someone hears the word race or caste, it is easy to assume nature drew those lines in our DNA. Yet look closer across history and borders, and the boundaries keep shifting! This unit introduces the core idea of social construction: caste, class, and race are human-made systems of ranking people—invidious distinctions that hand dignity and opportunity to some while denying them to others. Together, Berreman, Cox, and Zack show us how birth-ascription, economic power, and debunked racial biology combine to create social categories that feel real precisely because institutions enforce them every day.',
+      readingGuides: [
+        {
+          citation: 'Berreman (1972), Cox (1959) & Zack (2023) — Caste, Class, and Race as Social Constructs',
+          simpleTakeaway:
+            'Neither race nor caste is stamped into human biology—laws, marriage rules, and wealth differences build them and make them stick. Berreman highlights how birth-ranked systems use cruel stigma, Cox separates caste, class, and race by their economic roles, and Zack dismantles racial essentialism by showing why mixed-race realities break rigid racial boxes.',
+          deepInsight:
+            'Synthesizing Berreman’s comparative stratification, Cox’s Marxist-sociological differentiation of caste, class, and race, and Zack’s contemporary social-ontological critique of biological racialism reveals how normative institutions construct and police asymmetric human categories.',
+        },
+      ],
       concepts: [
         {
           id: 'u1_c1',
@@ -195,6 +208,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Theoretical Understanding of Social Systems of Stratification',
       whatThisUnitCovers:
         'Explores **mechanisms, genesis, and development of caste (`B. R. Ambedkar 2015/1916`; `Nicholas B. Dirks 1989`; `M. N. Srinivas 1963`)**, the **making of ‘isms’ and racial phenomenology (`Kwame Anthony Appiah 2024`; `W. E. B. Du Bois 1903`)**, and **functionalist vs. historical principles of stratification (`Kingsley Davis & Wilbert E. Moore 2018/1945`; `E. P. Thompson 1966`)**.',
+      simpleIntro:
+        'Once a society builds ladders of caste, race, or class, what keeps people in their assigned places generation after generation? This unit brings together classic South Asian and Euro-American thinkers to open up the machinery of stratification. Ambedkar uncovers how strict marriage rules (endogamy) lock caste in place, while Dirks and Srinivas debate colonial history and upward group mobility (Sanskritization). Meanwhile, Du Bois describes the ache of living behind the racial veil, Appiah dissects how racisms work, and Davis & Moore clash with E. P. Thompson over whether class inequality is functional or forged through real historical struggle.',
+      readingGuides: [
+        {
+          citation: 'Ambedkar, Dirks, Srinivas, Appiah, Du Bois, Davis & Moore & Thompson — Theories of Caste, Race & Class',
+          simpleTakeaway:
+            'How do hierarchies reproduce themselves? Ambedkar shows enforced marriage inside one’s group (endogamy) is caste’s engine; Dirks and Srinivas trace colonialism and status climbing; Du Bois reveals how racism forces Black citizens to see themselves through prejudiced eyes (double consciousness), while Appiah maps varieties of racism and Thompson contrasts living working-class struggle against Davis & Moore’s defense of unequal rewards.',
+          deepInsight:
+            'This foundational cluster juxtaposes Ambedkar’s structural-endogamy thesis, Dirks’s postcolonial historicization, Srinivas’s Sanskritization mobility model, Du Bois’s phenomenology of the veil, Appiah’s analytic taxonomy of racisms, and the functionalist vs. E. P. Thompson’s historical-materialist debate on class formation.',
+        },
+      ],
       concepts: [
         {
           id: 'u2_c1',
@@ -334,6 +358,17 @@ const suite: CourseStudySuite = {
       unitTitle: 'Intersectional Understanding of Social Stratification',
       whatThisUnitCovers:
         'Examines the landmark comparative debate on **Race, Caste, and Social Hierarchies in India and the United States** (`Oliver C. Cox 1945, AJS 50(5): 360–368`; `Gerald D. Berreman 1960, AJS 66(2): 120–127`), deepened through **intersectional race–class–gender analysis (`Angela Davis`; `bell hooks`)**.',
+      simpleIntro:
+        'During the era of Jim Crow segregation in the American South, many scholars noticed eerie parallels between anti-Black racism and Indian caste—separate schools, bans on intermarriage, and daily humiliations. Yet are they really two versions of the same thing? This unit centers on a classic, high-stakes scholarly duel between Oliver C. Cox and Gerald D. Berreman. Cox insists race and caste are completely different—racism grew out of modern capitalist exploitation, whereas caste rests on traditional religious consensus. Berreman fires back: talk to oppressed people on the ground, and the lived experience of birth-based stigma looks unmistakably alike.',
+      readingGuides: [
+        {
+          citation: 'Cox (1945) & Berreman (1960) — The Race–Caste Analogy Debate',
+          simpleTakeaway:
+            'Should we call American racism a caste system? Oliver Cox says no: racism is a modern tool of profit and racial hostility, very different from India’s ancient religious hierarchy. Gerald Berreman counters that Cox idealized caste as peaceful—both systems trap people by birth, enforce humiliation through threats, and spark quiet resistance from below.',
+          deepInsight:
+            'Cox’s structuralist-Marxist anti-analogy thesis—separating conflictual racial capitalism from putatively consensual Hindu caste integration—clashes directly with Berreman’s comparative-phenomenological rebuttal exposing coercive power and shared birth-ascribed oppression in both India and the United States.',
+        },
+      ],
       concepts: [
         {
           id: 'u3_c1',
@@ -471,6 +506,24 @@ const suite: CourseStudySuite = {
       unitTitle: 'Social Systems and Implications to Social Justice',
       whatThisUnitCovers:
         'Analyzes enduring consequences of hierarchical architecture and cultural justice through **Isabel Wilkerson’s (`2021, pp. 89–144`)** comparative *Eight Pillars of Caste* and **bell hooks’s (`2014, pp. 9–20`)** *"Loving Blackness as Political Resistance"* in *Black Looks: Race and Representation*, reinforced by **Gail Omvedt (`2009`)** on anti-caste utopian imagination.',
+      simpleIntro:
+        'If inequality sits inside our laws, neighborhoods, movies, and everyday habits, passing one polite law won’t automatically fix it. This final unit asks what genuine social justice requires when hierarchies run deep. Isabel Wilkerson compares caste to the hidden steel beams of an old house—invisible until you start renovating and see how much weight they carry. Meanwhile, bell hooks examines how movies, ads, and pop culture train people to see themselves through a white supremacist gaze—arguing that loving your own community boldly is a vital act of political resistance.',
+      readingGuides: [
+        {
+          citation: 'Wilkerson, I. (2021) — Caste: The Origins of Our Discontents (pp. 89–144)',
+          simpleTakeaway:
+            'Imagine buying a charming old house and discovering crooked beams in the basement shaping every crooked doorframe upstairs. Isabel Wilkerson uses this metaphor to explain caste as hidden social infrastructure—built on pillars like divine will, heredity, marriage control, and dehumanization—that quietly steers prejudice even when nobody calls themselves biased.',
+          deepInsight:
+            'Wilkerson theorizes caste as an enduring structural grammar underlying race and class hierarchies, detailing its Eight Pillars—especially endogamy, purity-pollution norms, occupational hierarchy, and terror—as interlocking mechanisms requiring systemic renovation.',
+        },
+        {
+          citation: 'hooks, b. (2014) — Black Looks: Race and Representation (pp. 9–20)',
+          simpleTakeaway:
+            'Think about who usually plays the hero, the wise expert, or the scary villain on screen. bell hooks shows how biased media images teach people to look down on Black beauty and dignity—and argues that fiercely loving Blackness is not cozy self-help, but a radical political rebellion against white supremacy.',
+          deepInsight:
+            'hooks analyzes visual representation as a site of ideological colonization under white supremacist capitalist patriarchy, framing the decolonization of the gaze and the practice of loving Blackness as militant counter-hegemonic resistance.',
+        },
+      ],
       concepts: [
         {
           id: 'u4_c1',
