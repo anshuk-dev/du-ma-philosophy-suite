@@ -81,6 +81,10 @@ const SUITE_LOADERS: Record<string, SuiteLoader> = {
   sem4_dse_47: () => import('./suites/sem4_dse_47'),
   sem4_dse_48: () => import('./suites/sem4_dse_48'),
   sem4_dse_49: () => import('./suites/sem4_dse_49'),
+  sem4_dse_50: () => import('./suites/sem4_dse_50'),
+  sem4_dse_51: () => import('./suites/sem4_dse_51'),
+  sem4_dse_52: () => import('./suites/sem4_dse_52'),
+  sem4_dse_53: () => import('./suites/sem4_dse_53'),
 };
 
 export const AUTHORED_COURSE_IDS: Set<string> = new Set(Object.keys(SUITE_LOADERS));
