@@ -17,7 +17,7 @@
 | **Phase 4** | **Semester IV Core Suites (`DSC 9–10`)** | Full 5-layer depth + assessments for `DSC 9` Critical Readings of Western Philosophy, `DSC 10` Contemporary Debates in Indian Philosophy → **Push & Live Deploy** | ✅ Complete |
 | **Phase 5A** | **Sem I & II Optional Suites (`DSE 1–23`, `GE 1–8`, `SBC 1–7`)** | Batch-by-batch authoring & live deployment of all Semester I & II electives *(All 16 Sem I + all 28 Sem II courses + Sem III/IV Core = 48 suites live)* → **Push per batch** | ✅ Complete |
 | **Phase 5B** | **Sem III Optional Suites (`DSE 24–45`, `GE 9–10`, `SBC 8–9`)** | Batch-by-batch authoring & live deployment of all Semester III electives *(All 28 Sem III courses live: `DSE 24–45`, `GE 9–10`, `SBC 8–9` — 74/103 total suites live incl. Sem IV DSC 9–10)* → **Push per batch** | ✅ Complete |
-| **Phase 5C** | **Sem IV Optional Suites (`DSE 46–71`, `GE 11`, `SBC 10–11`)** | Batch-by-batch authoring & live deployment of all Semester IV electives *(Batch 3 live: `DSE 46–57` — 86/103 suites live)* → **Push per batch** | 🔄 In Progress |
+| **Phase 5C** | **Sem IV Optional Suites (`DSE 46–71`, `GE 11`, `SBC 10–11`)** | Batch-by-batch authoring & live deployment of all Semester IV electives *(Batch 4 live: `DSE 46–61` — 90/103 suites live)* → **Push per batch** | 🔄 In Progress |
 | **Phase 6** | **CBCS Crosswalk Audit & Studio Polish** | Verify 100% alignment with CBCS `PHIL 101–446`, run full validation + UI screenshot audit + build checks, finalize `DESIGN.md` & `Verification_Audit_Log.md` → **Final Live Release** | ⏳ Pending |
 
 ---

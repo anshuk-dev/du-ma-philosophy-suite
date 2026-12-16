@@ -1,0 +1,881 @@
+# DSE 60: Understanding Human Actions
+**DU M.A. Philosophy · Semester 4** · *Guide Words: Cause vs. Reason, Primary Reasons, Basic Actions, Wittgenstein on Will & Intention, Determinism vs. Freedom, Particulars vs. Universals vs. Processes, Event Quantification, Extension & Intension, Austin on Excuses*
+
+---
+
+## 1. Orientation: What Is This Philosophy?
+
+DSE 60: Understanding Human Actions (CBCS Crosswalk: PHIL 424) investigates the most intimate yet philosophically elusive boundary in human existence: the difference between something I genuinely DO (raising my hand, flipping a light switch, signing a pact) and something that merely HAPPENS to me (my arm jerking in a reflex spasm, stumbling on loose gravel). The course moves across four foundational debates: (1) whether rational explanations of action are disguised causal explanations (Davidson) or non-causal normative/teleological understandings (Danto, Tanney, Glock); (2) how Wittgenstein dismantles the Cartesian myth of inner “acts of will” and dissolves the free-will vs. determinism impasse by examining the grammar of intention, belief, and cause; (3) what metaphysical category actions actually belong to—unrepeatable event-particulars (Davidson), repeatable act-universals (Landesman), or unfolding processes and Aristotelian activities (Steward, Charles); and (4) whether the logical grammar of action-verbs, adverbs, and excuses (Davidson vs. Austin) holds the decisive key to action ontology and responsibility.
+
+### Why It Matters
+Every domain of human life—criminal law (mens rea vs. automatism), moral blame, political accountability, artificial agency, and personal self-understanding—hinges on knowing what makes a bodily movement an intentional action. Without a rigorous theory of action, we cannot separate acting FOR a reason from merely rationalizing an impulse after the fact; we cannot explain how an action can be intentional under one description (“flipping the switch”) yet unintentional under another (“alerting the prowler”); and we remain trapped between deterministic mechanism and mysterious ghostly volitions. Mastering DSE 60 equips you to dissect causal vs. non-causal language-games, test metaphysical claims against semantic structure, and see how ordinary excuses expose the hidden architecture of human agency.
+
+### How the 4 Units Connect
+Unit 1 opens with Donald Davidson’s revolutionary causal theory of primary reasons, paired with Arthur Danto’s regress argument for basic actions and contemporary non-causal critiques by Julia Tanney and H.-J. Glock. Unit 2 pivots to Ludwig Wittgenstein’s radical therapeutic alternative in the Philosophical Investigations, Cause and Effect, and On the Freedom of Will (illuminated by Michael Scott and Claudine Verheggen), replacing inner causal pushes with embedded customs, non-observational avowals, and grammatical clarity. Unit 3 shifts to the metaphysics of what is done: are actions coarse-grained Davidsonian event-particulars, Charles Landesman’s repeatable universals, or Helen Steward’s and David Charles’s dynamic processes and activities? Unit 4 brings the entire inquiry to the tribunal of language: Davidson’s existential event-quantification over action-verbs and adverbs contrasts with intensional opacity under intentional descriptions and J. L. Austin’s ordinary-language excavation of justifications, excuses, and “no modification without aberration.”
+
+### Basic-to-Expert Progression Ladder
+
+| Tier | Core Focus | Competency Target | Diagnostic Check |
+|---|---|---|---|
+| **Basic** | Core Distinctions & Agency Vocabulary | Distinguish mere bodily happenings from intentional actions; define primary reasons (pro-attitude + belief), basic vs. non-basic actions, justifications vs. excuses, and Wittgenstein’s subtraction question. | Can you explain why flipping a switch and alerting a prowler can be one action intentional under one description and unintentional under another? |
+| **Intermediate** | Textual Arguments & Rival Frameworks | Reconstruct Davidson’s “because” argument and reply to the Logical Connection Argument; trace Wittgenstein’s grammar of willing and intending (PI §§611–660); compare events, universals, and processes. | Can you show how Davidson avoids the Humean “separate existences” objection by distinguishing extensional events from intensional descriptions? |
+| **Advanced** | Cross-Tradition Polemics & Counterexamples | Deploy deviant causal chains (Tanney), normative reason-realism (Glock), the imperfective paradox (Steward), variable polyadicity, and Austinian trouser-words against competing theories. | Can you demonstrate why adverb-dropping fails in standard predicate logic without event quantification, yet why “intentionally” resists simple extensional conjunction? |
+| **Expert** | Doctoral Nuance, Synthesis & Exam Trap Mastery | Evaluate the Wittgenstein–Davidson convergence and divergence (Verheggen, Scott), integrate David Charles’s Aristotelian kinēsis/energeia distinction with process ontology, and dissolve determinism vs. indeterminism grammatically. | Can you articulate why treating “acting freely” as “being uncaused” misconstrues the grammar of both natural laws and human deliberation? |
+
+---
+
+## 2. Unit-Wise 5-Layer Concepts, Arguments & Lexicon
+
+### Unit 1: Causal Theory of Actions
+
+Examines the foundational clash between causal and non-causal theories of action explanation. Focuses on Davidson’s defense of primary reasons as causes (Actions, Reasons, and Causes), Danto’s structural distinction between basic and mediated actions (What We Can Do), and anti-causalist challenges centered on normativity, conceptual connections, and deviant causal chains (Glock; Tanney).
+
+#### Primary Reasons and Rationalization (Davidson) `[Basic]`
+*Primary Source:* Davidson, D. (2001). Actions, reasons and causes. In Essays on actions and events (pp. 3–19).
+
+- **Layer 1 — What Is It?** According to Donald Davidson, an action is rationalized (explained as intentional) by a primary reason, which is a mental pair consisting of (a) a pro-attitude (a desire, want, urge, moral conviction, or preference) toward actions of a certain kind, and (b) a belief that the particular action being performed belongs to that kind.
+- **Layer 2 — Why It Matters & Intuitive Analogy:** Imagine you flip a wall switch, turning on the lamp, illuminating the room, and unwittingly alerting a burglar waiting outside. Only one physical movement occurred, yet you intentionally turned on the light while unintentionally alerting the burglar. Primary reasons act like a spotlight selecting the exact description under which your movement makes sense to you—without requiring mysterious extra physical acts for each effect.
+- **Layer 3 — Deep Operational Mechanism:** In “Actions, Reasons, and Causes” (2001, pp. 3–19), Davidson formulates two necessary conditions for reason-explanation: Condition C1 states that R is a primary reason why an agent performed action A under description d only if R consists of a pro-attitude toward actions with property F and a belief that A under description d has F. Condition C2 adds the crucial causal thesis: a primary reason for an action is its cause. Rationalization is therefore a species of causal explanation. Because one action bears multiple descriptions depending on its consequences, the belief-desire pair rationalizes A only under the description(s) known and favored by the agent.
+- **Layer 4 — Dialectical Objections & Replies:** Neo-Wittgensteinians (such as A. I. Melden) objected via the Logical Connection Argument: Hume showed that causes and effects must be logically distinct (“separate existences”), whereas a desire (wanting to turn on the light) and its action (turning on the light) are conceptually linked—hence reasons cannot be causes. Davidson’s decisive reply separates ontology from semantics: causal relations hold extensionally between concrete events regardless of how we describe them, whereas logical/analytic relations hold between descriptions or propositions. Calling an event “the cause of B” creates a logical link to B in language, yet the event itself genuinely caused B.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** Exam Trap: Students often write that Davidson demands a strict psychological “covering law” linking beliefs/desires directly to bodily movements. In fact, Davidson argues that singular causal statements (“R caused A”) entail only that there exists SOME strict law under SOME (typically physical/neurophysiological) description—anticipating his anomalous monism. Psychological generalizations remain rough and irreducibly normative.
+- **Recall Anchor:** Primary Reason = Pro-Attitude + Belief (C1) + Causal Efficacy (C2); extensional events vs. intensional descriptions.
+
+#### Basic Actions and Teleological Chains (Danto) `[Intermediate]`
+*Primary Source:* Danto, A. (1963). What we can do. Journal of Philosophy, 60, 435–445.
+
+- **Layer 1 — What Is It?** Arthur Danto distinguishes between non-basic (mediated) actions—things we do BY doing something else (such as turning on a light by flipping a switch)—and basic actions—things we do directly without performing any prior action as a means (such as raising our arm or moving a finger).
+- **Layer 2 — Why It Matters & Intuitive Analogy:** Think of a row of dominoes: you knock down the fifth domino by knocking down the fourth, and the fourth by the third, and so on. If you always had to knock down an earlier domino to knock down any domino, no domino could ever fall. Basic actions are the first dominoes of human agency: the direct bodily capacities through which we intervene in the world.
+- **Layer 3 — Deep Operational Mechanism:** In “What We Can Do” (Journal of Philosophy 60, 1963, pp. 435–445), Danto formalizes the structure of mediated action: an agent performs B by performing A (where A ≠ B and A causally contributes to B). If every action required a distinct antecedent action as its means, an infinite regress would make any action impossible to initiate. Therefore, if an agent performs any mediated action at all, there must be a finite set of basic actions—actions performed directly, not by performing any other action. Crucially, Danto rejects the claim that an inner “volition” or “act of willing” is a yet more basic mental action causing bodily movement, because that would merely push the regress inward.
+- **Layer 4 — Dialectical Objections & Replies:** Critics ask whether “moving one’s finger” is genuinely basic if neurophysiology reveals muscle contractions and neural firings, or whether an agent performs a basic action by “trying” (or willing). Danto replies that neural firings and muscle contractions are causal sub-personal happenings inside the body, not actions the agent PERFORMS as means; one does not contract one’s biceps IN ORDER to raise one’s arm in ordinary agency. Conversely, Davidson treats “primitive actions” (mere movements of the body) as the single core event from which all further causal consequences radiate.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** Subtle Trap: Do not equate “basic action” with “effortless” or “simple” in everyday difficulty. Playing a subtle violin vibrato may be difficult, yet for a trained violinist it can function as a basic repertoire act (not done by performing separate deliberate sub-actions). Basicness is structural—defined by the absence of an instrumental “by-relation” to a distinct prior action—not by physical simplicity.
+- **Recall Anchor:** No mediated “doing B by doing A” without unmediated basic actions; volitions cannot be prior mental acts without regress.
+
+#### The Causal “Because”, Deviant Chains, and Anti-Causalist Critiques (Tanney & Glock) `[Advanced]`
+*Primary Source:* Tanney, J. (1995). Why reasons may not be causes. Mind & Language, 10(1/2), 103–126; Glock, H. J. (2014). Reasons for action. Nordic Wittgenstein Review, 3(1).
+
+- **Layer 1 — What Is It?** Davidson’s sharpest weapon is the “because” challenge: you can HAVE a good reason for acting and still perform the act, yet NOT act FOR that reason—so what makes the reason the actual operative reason? Anti-causalists Julia Tanney and H.-J. Glock argue that Davidson’s causal answer fails, both because causalism falls prey to deviant causal chains and because reasons are normative considerations rather than mechanical pushes.
+- **Layer 2 — Why It Matters & Intuitive Analogy:** Suppose a mountain climber wants to lose weight on his rope and knows that letting go of his partner will save him; the sheer horror of realizing this makes him so nervous that his hands tremble and he accidentally drops the rope. He had the exact belief and desire, AND they caused his fingers to open—yet he did NOT intentionally drop his partner! Causal connection alone cannot capture acting FOR a reason.
+- **Layer 3 — Deep Operational Mechanism:** Julia Tanney (“Why Reasons May Not Be Causes”, Mind & Language 10, 1995, pp. 103–126) scrutinizes Davidson’s inference from “not merely having a reason, but acting because of it” to “reasons are efficient causes.” She argues that the “because” of rational explanation situates an action within an intelligible, normative pattern of reasons rather than naming an inner Humean causal mechanism between discrete mental states and bodily movements. H.-J. Glock (“Reasons for Action”, Nordic Wittgenstein Review 3(1), 2014) reinforces this neo-Wittgensteinian stance: reasons (facts or considerations that count in favor of acting, or that the agent cites in justification) belong to a normative space of deliberation and accountability, whereas causes belong to empirical-nomological explanation. Attempting to bridge deviant causal chains by specifying “caused in the right way” smuggles rationality back into the definition.
+- **Layer 4 — Dialectical Objections & Replies:** Causalists respond to Tanney and Glock by asking: if an agent holds two different reasons R1 and R2 that BOTH rationalize her action A equally well (e.g., donating to charity both to help the poor and to win social prestige), what fact about the world makes it true that she acted for R1 rather than R2? Without an ontological difference in causal history or counterfactual causal dependence, anti-causalism risks making “acting for R1” indistinguishable from post-hoc storytelling. Non-causalists counter that counterfactual/teleological and practical-reasoning commitments explain this asymmetry without turning beliefs into billiard-ball causes.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** Expert Distinction: Notice the two different meanings of “reason” in Glock (2014) vs. Davidson (2001). Davidson treats “reasons” psychologistically as mental states (belief-desire pairs inside the agent) so they can serve as event-causes. Glock and Tanney stress objective/normative reasons (facts in the world that justify or motivate) and practices of rationalizing—if a reason is a fact (e.g., “that the bridge is icy”), a fact is not an event in time that physically pushes muscles.
+- **Recall Anchor:** Davidson’s “because” vs. Davidson’s nervous climber (deviant chain); Glock’s normative facts vs. Davidson’s mental-state causes.
+
+#### Argument Reconstructions (Unit 1)
+
+##### Davidson’s “Because” Argument for Reasons as Causes (*Donald Davidson*, Actions, Reasons, and Causes (2001, pp. 9–12))
+1. P1: An agent S can possess a primary reason R (a belief-desire pair) that fully rationalizes action A, perform A, and yet NOT perform A because of R (e.g., S acts out of another reason R* or involuntarily).
+2. P2: Purely non-causal rationalization accounts specify only the logical/normative fit between R and A, which holds equally whether S acted because of R or merely had R while doing A.
+3. P3: The only explanatory relation strong enough to distinguish “having R and doing A” from “doing A because of R” is a causal relation in which R (or its onset/salience) brings about A.
+- **Bridge Inference:** Inference to the Best Explanation + Necessity of Causal Efficacy for Explanatory “Because”
+- **Conclusion (⊢):** ⊢ A primary reason that explains why an agent acted must also be a cause of the action (Condition C2).
+- **Classic Objection:** Tanney (1995) and Glock (2014) object via deviant causal chains: even when R causes A, A is still not an intentional action done for R if the causal path bypasses rational control (as in Davidson’s nervous climber). Moreover, the “because” can mark teleological or normative-commitment relevance rather than efficient causation.
+- **Counter-Reply:** Davidson concedes that deviant causal chains prevent defining “intentional action” purely in non-intentional causal terms (“caused in the right way”), yet maintains that causation remains a NECESSARY condition: even if causation is insufficient by itself, no genuine reason-explanation succeeds where R is causally inert.
+
+##### Danto’s Regress Argument for Basic Actions (*Arthur Danto*, What We Can Do (Journal of Philosophy 60, 1963))
+1. P1: Whenever an agent performs a non-basic (mediated) action B, there is some distinct action A such that the agent performs B by performing A.
+2. P2: An agent cannot perform an infinite sequence of distinct instrumental actions prior to completing B.
+3. P3: If every action performed by an agent were non-basic (mediated by a prior distinct action), every action would require an infinite chain of prior actions and no action could ever occur.
+- **Bridge Inference:** Modus Tollens against Universal Mediation + Finitude of Agential Execution
+- **Conclusion (⊢):** ⊢ If agents perform any actions at all, there must be basic actions—actions performed directly, not by performing any other action.
+- **Classic Objection:** Volitionalists object that even raising an arm is done “by willing” or “by trying,” making an internal mental volition the true basic action.
+- **Counter-Reply:** Danto replies that if “willing” were itself a distinct action, we could ask how one performs the action of willing (by willing to will?), regenerating the very regress basic actions were introduced to halt. Willing or trying cannot be a separate antecedent action.
+
+#### Technical Lexicon (Unit 1)
+
+| Term | Tradition | Literal Sense | Technical Meaning | Source |
+|---|---|---|---|---|
+| **Primary Reason** | Analytic Philosophy of Action (Davidson) | The principal explanatory ground of an intentional deed. | A composite mental state consisting of an agent’s pro-attitude toward actions of a certain type and a belief that the token action performed belongs to that type; it both rationalizes and causes the action. | Davidson (2001), Actions, Reasons, and Causes, pp. 3–5 |
+| **Rationalization** | Analytic Philosophy of Action (Davidson) | Rendering an action intelligible by citing reasons. | Not pejorative self-deception, but the positive explanatory mode that exhibits an action as reasonable from the agent’s own point of view under a specific description; for Davidson, rationalization is a species of causal explanation. | Davidson (2001), Actions, Reasons, and Causes, pp. 3, 9 |
+| **Basic Action** | Analytic Action Theory (Danto) | An unmediated foundational deed. | An action an agent performs directly, not by performing any other distinct action (e.g., raising one’s arm, as opposed to signaling a taxi by raising one’s arm). | Danto (1963), What We Can Do, Journal of Philosophy 60 |
+| **Deviant Causal Chain** | Post-Davidsonian Action Theory (Davidson / Tanney) | A wayward causal route linking reason to bodily movement. | A counterexample in which an agent has a primary reason (belief + desire) that genuinely causes the intended bodily outcome, yet via a freakish or accidental causal pathway (e.g., nervousness) so that the outcome is NOT an intentional action. | Tanney (1995), Why Reasons May Not Be Causes |
+
+### Unit 2: Wittgenstein’s Non-Causal Approach to Actions
+
+Explores Ludwig Wittgenstein’s grammatical dissolution of mentalistic causalism across Philosophical Investigations (§§611–628 on Will, §§629–660 on Intending, §§571–594 & Part II on Beliefs), Cause and Effect: An Intuitive Awareness (1976), and On the Freedom of Will (1993), supported by Michael Scott (1996) and Claudine Verheggen (2017, Ch. 1).
+
+#### Critique of Volitionalism and the Subtraction Question (PI §§611–628) `[Basic]`
+*Primary Source:* Wittgenstein, L. (1991). Philosophical Investigations, §§611–628.
+
+- **Layer 1 — What Is It?** In Philosophical Investigations §§611–628, Wittgenstein attacks the traditional picture that a voluntary action consists of an ordinary bodily movement caused by an inner mental event called an “act of will” or a special kinaesthetic feeling of effort.
+- **Layer 2 — Why It Matters & Intuitive Analogy:** William James thought voluntary arm-raising differed from a reflex jerk by a subtle inner “feeling of innervation” or mental push. Wittgenstein asks you to picture lifting a heavy cup versus watching your arm jerk in a medical test: is there really a ghostly inner button you press inside your skull first? If you had to push a mental button to move your arm, what would push your finger to press the mental button?
+- **Layer 3 — Deep Operational Mechanism:** Wittgenstein unfolds a two-pronged grammatical critique: First (PI §§611–615), if “willing” were an inner experience or an antecedent act that happens to bring about bodily movement, then either willing itself just “comes when it comes” (making it passive, not voluntary!) or else we need a prior willing to bring about the willing (an infinite regress). Hence PI §615: “Willing, if it is not to be a sort of wishing, must be the action itself. It cannot be allowed to stop anywhere short of the action.” Second (PI §621), he poses his famous Subtraction Question: “When ‘I raise my arm’, my arm goes up. And the problem arises: what is left over if I subtract the fact that my arm goes up from the fact that I raise my arm?” The temptation is to hunt for an inner remainder (a sensation, effort, or volition). Wittgenstein’s answer is diagnostic: nothing ghostly is “left over” inside the mind as a hidden trigger; what differentiates voluntary action from mere rising lies in the surrounding circumstances, non-surprise, responsiveness to orders/reasons, and mastery of action-practices (PI §§627–628).
+- **Layer 4 — Dialectical Objections & Replies:** A mentalist or neuro-causalist objects: “Surely there must be a conscious trying or motor intention inside me that distinguishes voluntary raising from electrical stimulation of my motor cortex!” Wittgenstein (and Scott 1996) replies that in genuine cases of paralysis or resistance where one “tries” and fails, trying is indeed manifest—but in normal fluent action (talking, walking, raising an arm), there is no extra inner episode of “trying” sandwiched before every word or step. Furthermore, voluntary action is marked negatively by the ABSENCE of observation and surprise, not positively by a private mental buzz.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** Exam Trap: Never claim Wittgenstein says “I raise my arm” simply means “my arm goes up” (crude behaviorism!). Wittgenstein explicitly rejects equating the two; he denies only that the difference between them is a private, occult mental cause or kinaesthetic sensation. The difference is grammatical and contextual (criteria, surroundings, absence of surprise/observation).
+- **Recall Anchor:** PI §621 Subtraction Question; PI §615 “willing must be the action itself”; non-behaviourist rejection of inner volitions.
+
+#### Intention, Belief, and Non-Observational Avowal (PI §§571–594, 629–660) `[Intermediate]`
+*Primary Source:* Wittgenstein, L. (1991). Philosophical Investigations, §§571–594, §§629–660, Part II pp. 193–229; Scott (1996).
+
+- **Layer 1 — What Is It?** Wittgenstein argues that intending and believing are neither hidden inner pictures nor inner physiological mechanisms that cause behavior. First-person expressions like “I intend to leave” or “I believe it is raining” are immediate avowals rooted in shared human customs and situations, not observational self-reports of inner causes.
+- **Layer 2 — Why It Matters & Intuitive Analogy:** Consider PI §644: if the game of chess did not exist as a social institution with rules and boards, you could not “intend to play chess” right now—no matter what electrical spark or mental image flashed inside your brain. An intention is not a private seed locked in your head; it is a move anchored in a public practice, like a pawn’s role on a chessboard.
+- **Layer 3 — Deep Operational Mechanism:** In PI §§629–660, Wittgenstein examines statements like “For a moment I was going to deceive him” or “I intended to say X.” He shows that no instantaneous inner snapshot or special feeling captures what makes that true; rather, intention is “embedded in its situation, in human customs and institutions” (PI §337/§644) and has natural expressions (PI §647: a cat stalking a bird). Crucially, first-person intention statements are not predictions inferred by watching one’s own body (PI §631–632). Turning to belief in PI §§571–594 and Part II (pp. 193–229), Wittgenstein denies that believing is a continuous inner state or feeling like a toothache. Through Moore’s Paradox (“It is raining, but I do not believe it”), he reveals an asymmetry: saying “I believe p” functions like an assertive commitment to p, whereas “He believes p” reports another person’s attitude/behavior—showing why belief cannot be treated symmetrically as a mere observable inner cause.
+- **Layer 4 — Dialectical Objections & Replies:** Davidsonians (see Verheggen 2017, Ch. 1) grant that Wittgenstein uncovers rich first-person asymmetries, yet insist that an unexpressed intention or standing belief must still exist as a causally efficacious dispositional or neural state if it is to explain why an agent acted at t1 rather than t2. Wittgenstein’s defenders (Scott 1996) counter that treating an intention as a causal antecedent confuses the grammatical criteria by which we ascribe intentions with hidden causal machinery inside the skull.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** Primary-Text Trap: Students often conflate PI §§629–660 with “Wittgenstein says intentions do not exist unless acted out.” In fact, Wittgenstein explicitly discusses unfulfilled or interrupted intentions (“I was going to...”, PI §§633–638). His point is that what constitutes that unfulfilled intention is its contextual embedding (what preceded, what one was ready to say/do, the institutional background), NOT a ghostly momentary inner event.
+- **Recall Anchor:** Intention embedded in customs/institutions; natural expression (cat stalking bird); Moore’s Paradox asymmetry.
+
+#### Cause vs. Reason and Dissolving the Free-Will Dilemma (Cause and Effect; On the Freedom of Will) `[Expert]`
+*Primary Source:* Wittgenstein, L. (1976). Cause and Effect: An Intuitive Awareness; Wittgenstein (1993). On the Freedom of Will; Verheggen (2017), Ch. 1.
+
+- **Layer 1 — What Is It?** Across Cause and Effect: An Intuitive Awareness (1976) and On the Freedom of Will (1993), Wittgenstein distinguishes the grammar of causal investigation from the grammar of giving reasons, and argues that the perennial war between determinism and indeterminism rests on confusing natural regularities with external compulsion.
+- **Layer 2 — Why It Matters & Intuitive Analogy:** Suppose a scientist correctly predicts every move you make in a chess game by studying your brain waves. Does that mean a mysterious force “forced” your hand against your will? Wittgenstein points out that predicting an event is NOT the same as compelling a person—a weather forecast does not force it to rain, and a law of nature is a descriptive regularity, not a policeman twisting your arm.
+- **Layer 3 — Deep Operational Mechanism:** In Cause and Effect (1976, pp. 409–425), Wittgenstein challenges Hume’s and Russell’s purely inductive view of causation by pointing to “primitive” or “intuitive” causal reactions—such as instantly looking toward what struck you or pulling away from a flame without formulating a statistical hypothesis. Yet even where causal tracking operates, it differs fundamentally from giving a REASON (also explored in Verheggen 2017, Ch. 1, and Scott 1996): causal claims are empirical hypotheses open to experimental refutation, whereas an agent’s sincere reason is NOT a hypothesis about her own brain—she has non-inductive authority to state her reason, which justifies or makes her action intelligible. In On the Freedom of Will (1993), Wittgenstein dismantles both hard determinism and libertarian indeterminism: determinism wrongly treats natural laws as coercive chains compelling agents, while indeterminism wrongly assumes that an uncaused, random swerve would count as “free agency” (when in fact pure randomness looks like a spasm, not freedom!).
+- **Layer 4 — Dialectical Objections & Replies:** A hardcore compatibilist or Davidsonian might reply: “Even if natural laws do not ‘compel’ us like chains, causal determinism still shows our reasons ARE causes operating under physical laws—so Wittgenstein has only cleared up a metaphor, not refuted causalism.” Verheggen (2017, Ch. 1) shows the deeper stakes: for Wittgenstein, the entire causal-nomological vocabulary belongs to a distinct language-game from rational/agential normativity, whereas Davidson tries to unify both within a single monistic causal world-order.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** Expert Nuance: Notice that in Cause and Effect, Wittgenstein does NOT reject the concept of cause—he traces our primitive, pre-theoretical “prototype” of causation (reacting to impact, tracking origin). What he rejects is importing the causal language-game into places where the grammar of reasons, decisions, and non-inductive first-person avowal governs.
+- **Recall Anchor:** Reasons ≠ inductive hypotheses; natural laws ≠ compulsion; randomness ≠ freedom; primitive causal reaction.
+
+#### Argument Reconstructions (Unit 2)
+
+##### Wittgenstein’s Anti-Volitional Regress and Subtraction Argument (*Ludwig Wittgenstein*, Philosophical Investigations (1991, §§611–628))
+1. P1: Volitionalists claim that raising my arm voluntarily consists of my arm going up PLUS an inner mental act or experience of willing that causes it.
+2. P2: If willing is a passive experience (like a feeling of innervation), it simply happens to me and cannot explain voluntary agency; if willing is itself an active mental deed, then either I perform it without willing it (contradicting P1) or it requires a prior act of willing (infinite regress).
+3. P3: Subtracting “my arm goes up” from “I raise my arm” reveals no distinct inner trigger or kinaesthetic sensation present in all voluntary actions; instead, voluntariness is anchored in context, non-surprise, and lack of self-observation.
+- **Bridge Inference:** Dilemma (Passivity vs. Regress) + Grammatical Subtraction Test
+- **Conclusion (⊢):** ⊢ Voluntary action is NOT constituted by an inner causal “act of will” preceding bodily movement; “willing must be the action itself” (PI §615).
+- **Classic Objection:** Causalists object that in paralysis or phantom-limb experiments, a patient tries to move her arm, feels effort, and nothing moves—proving there IS a separable inner trying/willing!
+- **Counter-Reply:** Wittgenstein (and Scott 1996) replies that “trying” occurs specifically in contexts of obstacle, effort, or failure, not as an invariable hidden precursor to fluent everyday actions; moreover, even failing to move an arm when trying presupposes the surrounding practice of moving arms and is not a self-standing causal spirit-push.
+
+##### Wittgenstein’s Grammatical Dissolution of Determinism vs. Indeterminism (*Ludwig Wittgenstein*, On the Freedom of Will (1993, in Philosophical Occasions))
+1. P1: Determinists argue that because human actions follow laws of nature (and could in principle be predicted), agents are compelled and lack freedom.
+2. P2: Laws of nature are descriptive regularities, not coercive agents or external constraints; predictability of a choice does not entail that the agent was forced against her reasons.
+3. P3: Conversely, libertarians who equate freedom with causal indeterminacy (uncaused choices) describe mere chance or caprice, which undermines rather than establishes responsible agency.
+- **Bridge Inference:** Grammatical Therapy (Exposing Category Confusion in Both Poles)
+- **Conclusion (⊢):** ⊢ The traditional determinism vs. indeterminism controversy is dissolved as a grammatical confusion between empirical regularity/unpredictability and practical compulsion/freedom.
+- **Classic Objection:** Hard incompatibilists reply that even if laws are not literally “coercive policemen,” if every antecedent physical state strictly entails my choice before I am born, I still lack alternative possibilities in the metaphysically relevant sense.
+- **Counter-Reply:** Wittgenstein questions the intelligibility of applying “could not have done otherwise” (a practical, rule-and-circumstance modal notion) directly from physical regularity without distortion: calling every lawful event “forced” drains the contrast between voluntary choice and genuine coercion (like being tied up or threatened) of its real meaning.
+
+#### Technical Lexicon (Unit 2)
+
+| Term | Tradition | Literal Sense | Technical Meaning | Source |
+|---|---|---|---|---|
+| **Volition (Wollen / Act of Will)** | Wittgensteinian Critique of Mentalism | Willing or internal mental deciding. | The supposed private mental event or feeling of innervation hypothesized by James and classical empiricists to cause voluntary bodily movements; rejected by Wittgenstein in PI §§611–628 as incoherent. | Wittgenstein, PI §§611–621; Scott (1996) |
+| **Grammar / Criteria of Intention** | Later Wittgenstein | Publicly governed rules for the meaningful use of psychological concepts. | The background customs, institutions, and behavioral surroundings (e.g., rules of chess, stalking posture) that give sense to saying someone “intended” something—replacing hidden inner mental objects. | Wittgenstein, PI §§629–647 |
+| **Intuitive Causal Awareness** | Wittgenstein (Cause and Effect) | Immediate, non-inferential reaction to what caused an impact. | A primitive human behavioral response (such as glancing straight at what bumped you) that forms the prototype of our causal language-game, contrasting with both Humean inductive hypotheses and non-causal reason-giving. | Wittgenstein (1976), Cause and Effect, Philosophia 6 |
+| **Moore’s Paradox** | Wittgenstein on Belief | Asserting “p, though I do not believe that p.” | An absurdity that is logically consistent as a third-person description (“p, though he does not believe p”) yet unassertable in the first-person present, revealing that “I believe p” expresses commitment to p rather than an introspective report of an internal state. | Wittgenstein, PI Part II, pp. 190–229; §§571–594 |
+
+### Unit 3: Ontology of Actions
+
+Investigates the fundamental metaphysical question: what sort of entity IS a human action? Contrasts Donald Davidson’s ontology of actions as concrete, coarse-grained event-particulars (Events as Particulars), Charles Landesman’s thesis that actions are repeatable universals/act-types (Actions as Universals), Helen Steward’s process-ontology challenge via the imperfective paradox (Actions as Processes), and David Charles’s Aristotelian integration of processes, activities, and actions.
+
+#### Events as Coarse-Grained Particulars (Davidson) `[Intermediate]`
+*Primary Source:* Davidson, D. (2001). Events as Particulars. In Essays on actions and events.
+
+- **Layer 1 — What Is It?** For Donald Davidson, actions are a subclass of events, and events are concrete, unrepeatable, dated particulars—individual occurrences in space and time (like Brutus’s stabbing of Caesar on the Ides of March) that can be referred to under many different descriptions.
+- **Layer 2 — Why It Matters & Intuitive Analogy:** Think of the Morning Star and the Evening Star: two distinct descriptions picking out one single planet (Venus). Davidson treats actions the exact same way: “Jones flipping the switch,” “Jones turning on the light,” and “Jones alerting the prowler” are NOT three stacked ghostly actions happening on top of each other—they are three descriptions of ONE concrete particular event.
+- **Layer 3 — Deep Operational Mechanism:** In “Events as Particulars” (2001), Davidson defends particularism against Roderick Chisholm’s view that events are abstract propositions/states of affairs that can recur. For Davidson, an event occurs once at a specific time and place and cannot repeat identically; if I walk home today and walk home tomorrow, those are two numerically distinct event-particulars of the same general type. Davidson’s individuation is coarse-grained: one primitive bodily movement (say, moving a finger) IS identical with its causally downstream descriptions (flipping the switch, alerting the prowler) whenever they share the same physical event. Crucially, treating events as particulars allows them to be the direct relata of singular causal statements (e1 caused e2) and the domain of existential quantification in action-sentences.
+- **Layer 4 — Dialectical Objections & Replies:** Fine-grained theorists (like Jaegwon Kim’s property-exemplification account or Alvin Goldman’s act-generation) object that flipping the switch and alerting the prowler CANNOT be identical because they have different properties: flipping the switch was intentional, whereas alerting the prowler was unintentional; moreover, flipping the switch caused the light to go on, which then caused the prowler to be alerted (so flipping caused alerting, and nothing causes itself!). Davidson replies that “intentional” applies to descriptions/intensional contexts, and “flipping the switch caused the alerting” confuses describing an event in terms of its effect with distinct events.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** Exam Trap: Never confuse Davidson’s “coarse-grained event identity” with “actions have no structure.” Saying that flipping the switch = alerting the prowler does NOT mean “flipping the switch” and “alerting the prowler” have the same meaning or the same intentional status! Identity holds extensionally for the particular event, while intentionality remains sensitive to description.
+- **Recall Anchor:** Coarse-grained particularism: one dated concrete event under multiple causal descriptions; anti-Chisholm (not repeatable propositions).
+
+#### Actions as Universals and Act-Types (Landesman) `[Advanced]`
+*Primary Source:* Landesman, C. (1969). Actions as universals: An inquiry into the metaphysics of action. APQ, 6(3), 247–252.
+
+- **Layer 1 — What Is It?** Charles Landesman challenges particularism by proposing that actions are universals (repeatable act-types or properties/relations exemplified by agents at times) rather than unrepeatable concrete event-particulars.
+- **Layer 2 — Why It Matters & Intuitive Analogy:** Suppose two violinists both play the exact same C-major scale, or you open your front door every morning. Ordinary language naturally says they performed “the same action,” and you did “the same action twice.” Just as “redness” is a universal shared by many red apples, Landesman treats “opening the door” as a repeatable universal shared by many individual doings or performances.
+- **Layer 3 — Deep Operational Mechanism:** In “Actions as Universals: An Inquiry into the Metaphysics of Action” (American Philosophical Quarterly 6(3), 1969, pp. 247–252), Landesman distinguishes between an ACTION (what can be repeated, shared by different agents, commanded, or intended—e.g., raising one’s right hand) and an individual PERFORMANCE or EVENT (a concrete instantiation or exemplification of that action-universal at a particular time). By analyzing “S performed action A at time t” as an agent S exemplifying the universal A at t, Landesman avoids populating ontology with mysterious bare event-particulars underneath every verb, while accounting naturally for general action-talk (“we did the exact same thing”).
+- **Layer 4 — Dialectical Objections & Replies:** Davidsonians launch two formidable replies: First, how can an abstract universal (which has no spatial location or temporal date) CAUSE a window to break or be done “quickly in the kitchen at noon”? It is concrete particulars, not repeatable universals, that shatter glass and occur at noon! Second, Landesman’s distinction between “action” (universal) and “performance” (particular instantiation) arguably concedes that concrete event-particulars (performances) are still needed whenever we speak of causal impact and dated happenings.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** Subtle Trap: Do not confuse Landesman’s “Actions as Universals” with Chisholm’s “Events as Propositions.” Chisholm reduces events generally to propositional states of affairs (which can recur or fail to obtain), whereas Landesman focuses specifically on the metaphysics of human ACTIONS as repeatable act-types/properties exemplified by agents, contrasting them with dated performances.
+- **Recall Anchor:** Actions = repeatable act-types/universals; dated doings = instantiations/performances; tension with causal efficacy.
+
+#### Actions as Unfolding Processes and Aristotelian Activities (Steward & Charles) `[Expert]`
+*Primary Source:* Steward, H. (2012). Actions as processes. Philosophical Perspectives, 26(1), 373–388; Charles, D. (2018). Processes, activities, and actions.
+
+- **Layer 1 — What Is It?** Helen Steward argues that actions are NOT completed event-particulars at all, but dynamic, unfolding PROCESSES (entities defined by ongoing progress rather than finished completion); David Charles deepens this by adapting Aristotle’s distinction between goal-directed processes (kinēseis) and atelic activities (energeiai).
+- **Layer 2 — Why It Matters & Intuitive Analogy:** Suppose Mary is walking across the street to buy bread, and halfway across a cyclist knocks her down so she never reaches the bakery. She never completed the “event” of walking to the bakery—yet she undeniably WAS walking to the bakery! An event-ontology struggles to locate what she was doing because the finished package never happened; a process-ontology captures the live, ongoing unfolding right before it was cut short.
+- **Layer 3 — Deep Operational Mechanism:** In “Actions as Processes” (Philosophical Perspectives 26(1), 2012, pp. 373–388), Helen Steward exploits the imperfective paradox (from progressive aspect semantics): “S is V-ing” (e.g., “Mary is building a house”) can be true even if “S V-ed” (“Mary built a house”) never becomes true due to interruption. Events are closed, bounded wholes that exist only if completed (or if they have fixed temporal parts), whereas processes are continuant-like dynamic unfoldings present in full progress at intermediate times—crucially allowing the agent to exercise ongoing agential control, steer, or halt mid-way. David Charles (“Processes, Activities, and Actions,” 2018) refines this neo-Aristotelian picture by distinguishing: (1) Processes (kinēseis)—changes structured toward an external telos/endpoint, which remain incomplete until that limit is reached (building a house); and (2) Activities (energeiai)—doings whose end is internal and complete at every moment of occurrence (thinking, seeing, enjoying), showing how human actions combine processive unfolding toward intended goals with active exercise of agential capacities.
+- **Layer 4 — Dialectical Objections & Replies:** Event-theorists (following Davidson) reply that an interrupted house-building simply means an EARLIER event-particular occurred—say, “laying two rows of bricks”—which falls short of the description “building a house,” so we do not need a new ontological category of processes. Steward counters that “laying two rows of bricks” does not capture the intentional teleological unity of WHAT Mary was doing (building a house), and treating actions as static four-dimensional event-blocks strips away the real-time steering role of the agent.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** Expert Trap: Be careful not to collapse Steward (2012) and Charles (2018) into identical views. Steward argues broadly that actions belong to the ontological category of processes rather than events; Charles insists that we must ALSO separate teleological processes (kinēseis, incomplete while underway) from activities (energeiai, complete at each instant), warning against forcing all actions into a single flat mold.
+- **Recall Anchor:** Imperfective paradox (“was V-ing” without “V-ed”); Steward’s agential steering; Charles’s Aristotelian kinēsis vs. energeia.
+
+#### Argument Reconstructions (Unit 3)
+
+##### Davidson’s Coarse-Grained Individuation of Actions as Event-Particulars (*Donald Davidson*, Events as Particulars (2001) & Agency)
+1. P1: An agent’s primitive bodily movement (e.g., moving a finger) is a concrete, dated, unrepeatable particular event e.
+2. P2: Consequences brought about by e (such as turning on a light or alerting a prowler) license redescribing the agent as having “turned on the light” or “alerted the prowler,” without requiring the agent to perform new physical movements.
+3. P3: Treating each description as a distinct action multiplies entities unnecessarily and obscures how the same event can be intentional under one description and unintentional under another.
+- **Bridge Inference:** Ontological Parsimony + Extensional Identity Across Causal Redescriptions
+- **Conclusion (⊢):** ⊢ One and the same particular event-action can satisfy multiple incompatible intentionality descriptions (“flipping the switch” = “alerting the prowler”).
+- **Classic Objection:** Fine-grained theorists (Kim, Goldman) object via Leibniz’s Law: flipping the switch was intentional and happened before the prowler heard it, whereas alerting the prowler was unintentional and occurred only when the prowler heard it—so they cannot be identical.
+- **Counter-Reply:** Davidson replies that “intentional” is an intensional/opaque predicate sensitive to how the event is described (not a bare extensional property of e), and spatial/temporal mismatches rest on conflating the event with its later causal consequences.
+
+##### Steward’s Imperfective Paradox Argument for Actions as Processes (*Helen Steward*, Actions as Processes (Philosophical Perspectives 26, 2012))
+1. P1: An agent can genuinely be engaged in an intentional action—e.g., “Mary is crossing the street” or “Mary is building a house”—and be interrupted before completion, so that “Mary crossed the street” or “Mary built a house” is never true.
+2. P2: Completed event-particulars (accomplishments) cannot exist partially or occur without reaching their defining boundary; if Mary never crossed the street, no “street-crossing event” occurred.
+3. P3: Yet Mary undeniably exercised real, intentional agency while underway, which requires an ontological bearer capable of unfolding through time and being interrupted without ceasing to be what it was directed toward.
+- **Bridge Inference:** Semantic-to-Ontological Inference from the Imperfective Paradox
+- **Conclusion (⊢):** ⊢ Actions are dynamic unfolding processes (which can be interrupted mid-course) rather than completed event-particulars.
+- **Classic Objection:** Davidsonian event-theorists object that Mary simply performed a shorter completed event (e.g., “walking halfway across the street”) under a partial description.
+- **Counter-Reply:** Steward rejoins that “walking halfway across” was never what Mary intended or was doing; describing it solely via what accidentally happened after the interruption erases the teleological unity and ongoing agential guidance present during the action.
+
+#### Technical Lexicon (Unit 3)
+
+| Term | Tradition | Literal Sense | Technical Meaning | Source |
+|---|---|---|---|---|
+| **Event-Particular** | Davidsonian Metaphysics of Action | A unique, unrepeatable happening in space and time. | A concrete, dated token occurrence (contrast: abstract universal or proposition) that serves as the relatum of causal relations and the referent of multiple action descriptions. | Davidson (2001), Events as Particulars |
+| **Action-Universal (Act-Type)** | Metaphysics of Action (Landesman) | A general kind of doing shareable across agents and times. | A repeatable property or relation (e.g., “raising one’s hand”) instantiated by concrete performances at particular times, accounting for how two people can perform “the same action.” | Landesman (1969), Actions as Universals |
+| **Imperfective Paradox** | Process Philosophy of Action (Steward) | The asymmetry between “is doing X” and “has done X.” | The semantic and metaphysical fact that progressive action-sentences (“S is baking a cake”) can be true at a time even if the action is interrupted and the perfective (“S baked a cake”) never becomes true—motivating actions as processes. | Steward (2012), Actions as Processes |
+| **Kinēsis vs. Energeia (κίνησις vs. ἐνέργεια)** | Neo-Aristotelian Action Theory (David Charles) | Motion/process toward a limit vs. active actuality. | David Charles’s distinction between goal-directed processes (kinēseis, incomplete until their external telos is achieved, like walking to the market) and activities (energeiai, complete at every instant of performance, like thinking or seeing). | Charles (2018), Processes, Activities, and Actions |
+
+### Unit 4: Action-Words and Action-Sentences
+
+Connects philosophy of language to action ontology and responsibility: examines Davidson’s logical-form analysis of action-verbs and adverbial modifiers via existential quantification over events (Logical Form of Action-Sentences), explores the extension vs. intension of action-words under intentional descriptions, and studies J. L. Austin’s ordinary-language method of analyzing justifications, excuses, and aberrant contexts (A Plea for Excuses).
+
+#### Verbs, Adverbs, and Existential Event-Quantification (Davidson) `[Intermediate]`
+*Primary Source:* Davidson, D. (2001). The Logical Form of Action Sentences. In Essays on actions and events.
+
+- **Layer 1 — What Is It?** Davidson analyzes ordinary action-sentences with multiple adverbs (e.g., “Jones buttered the toast slowly in the bathroom with a knife at midnight”) by introducing a hidden existential quantifier over events (∃e), turning every adverbial modifier into a separate conjunct about that event.
+- **Layer 2 — Why It Matters & Intuitive Analogy:** Suppose a witness says “Jones buttered the toast slowly in the kitchen with a knife.” Common sense immediately knows this entails “Jones buttered the toast in the kitchen” and “Jones buttered the toast.” Yet standard textbook predicate logic breaks down here! Davidson’s event-variable trick rescues ordinary entailment by treating an action-sentence like a police file on a single event e, where each adverb adds one more independent clue joined by “AND.”
+- **Layer 3 — Deep Operational Mechanism:** In “The Logical Form of Action Sentences” (2001), Davidson diagnoses why naive first-order logic fails: if “buttered” is a 2-place predicate Buttered(Jones, toast), how do we represent “slowly,” “in the bathroom,” and “with a knife”? If we create a brand-new fused predicate “Buttered-slowly-in-bathroom(j, t),” logic cannot deduce Buttered(j, t) from it. If instead we pack extra argument slots onto the verb—Buttered(j, t, manner, place, instrument, time)—we suffer from variable polyadicity, because there is no finite limit to how many adverbs can be appended, and dropping a slot is not a valid rule of predicate logic! Davidson’s breakthrough translates “Jones buttered the toast slowly in the bathroom” as: ∃e (Buttered(Jones, toast, e) ∧ Slowly(e) ∧ In(bathroom, e)). Now adverb-dropping entailments follow automatically by standard conjunction elimination (A ∧ B ⊢ A).
+- **Layer 4 — Dialectical Objections & Replies:** Adverbialists (like Romane Clark or Terence Parsons in later debates) and Austinian critics object that not all adverbs behave like simple extensional conjuncts about an event! For instance, “slowly” is relative to a comparison class (a snail moving “quickly” is slower than a cheetah moving “slowly”), and mental/evaluative adverbs like “intentionally,” “clumsily,” or “allegedly” cannot simply attach as Slowly(e) without losing meaning or generating false inferences.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** Exam Trap: Remember WHY Davidson performs this logical-form exercise—it is NOT mere grammar! His semantic analysis directly underpins his Unit 3 ontology: if our ordinary valid inferences over adverbs REQUIRE quantifying over events (∃e), then events MUST exist in our ontology as particulars (Quinean ontological commitment: “to be is to be the value of a bound variable”).
+- **Recall Anchor:** Variable polyadicity solved via ∃e (... ∧ Adverb(e)); adverb-dropping = ∧-elimination; semantic key to ontology.
+
+#### Extension and Intension of Action-Words: Opacity Under Intentional Descriptions `[Advanced]`
+*Primary Source:* Davidson, D. (2001). Logical Form of Action Sentences & Agency; DSE 60 Learning Outcome 4 & Rashomon Tutorial.
+
+- **Layer 1 — What Is It?** Action-words and modifiers split sharply into extensional modifiers (whose truth depends only on the concrete event itself, regardless of how it is described) and intensional modifiers (like “intentionally” or “deliberately”), which depend on the specific description or sense under which the agent acted.
+- **Layer 2 — Why It Matters & Intuitive Analogy:** Consider Akira Kurosawa’s film Rashomon (highlighted in DSE 60 Tutorial Activities): the same concrete clash in the forest is recounted through radically different descriptions, motives, and intentional framings by the bandit, the wife, the woodcutter, and the samurai’s ghost. In extensional terms (time, place, physical blades), one event occurred; in intensional terms (“murdered intentionally,” “acted in panic,” “defended honor”), changing the description changes the truth-value!
+- **Layer 3 — Deep Operational Mechanism:** Suppose Davidson’s coarse-grained identity holds: the event e of Jones flipping the switch IS identical with the event e of Jones alerting the prowler. Place an extensional adverb like “in the hallway” on the sentence: if “Jones flipped the switch in the hallway” is true, then substituting the co-referential event description yields “Jones alerted the prowler in the hallway,” which is ALSO true (save that the switch is in the hallway; even better, “at midnight” applies identically to both). Contrast this with the intensional adverb “intentionally”: “Jones flipped the switch intentionally” is TRUE, yet “Jones alerted the prowler intentionally” is FALSE! Therefore, “intentionally” creates a referentially opaque (intensional) context: it does NOT behave like a flat predicate Intentionally(e) attached to the bare event e, because substituting co-referential descriptions of e fails to preserve truth. Rather, intentionality relates an agent to an event UNDER a specific description (or propositional content).
+- **Layer 4 — Dialectical Objections & Replies:** A fine-grained ontologist (like Goldman) uses this intensional failure to argue against Davidson’s extensional event identity: if “flipping the switch” is intentional and “alerting the prowler” is not, they cannot be the same action! Davidson replies by comparing “Oedipus married Jocasta” (true) vs. “Oedipus knew he married his mother” (false): opacity belongs to the psychological/linguistic context of belief and intention, not to a multiplication of concrete brides or concrete events.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** Syllabus Connection Trap: DSE 60’s Learning Outcome 4 explicitly links this semantic puzzle to identity: students must show that “there is no bare quantitative identity of an action externalised from its intention and the adverbial modality”—meaning that while Davidson separates extensional event-identity from intensional descriptions, the practical/moral identity of an action as HUMANLY understood cannot ignore the intentional description and adverbial manner.
+- **Recall Anchor:** Extensional adverbs preserve truth under co-referential event substitution; “intentionally” is referentially opaque (intensional).
+
+#### Austin’s Plea for Excuses: Justifications, Aberrations, and Ordinary-Language Nuance `[Basic]`
+*Primary Source:* Austin, J. L. (1970). A plea for excuses. In Philosophical Papers (pp. 175–204).
+
+- **Layer 1 — What Is It?** In “A Plea for Excuses” (1970), J. L. Austin argues that the best way to understand normal human action and responsibility is to study EXCUSES—the subtle ways actions go wrong—distinguishing excuses from justifications and showing that action-adverbs mark abnormal departures rather than inner mental causes.
+- **Layer 2 — Why It Matters & Intuitive Analogy:** Just as a mechanic learns how a car engine works best by inspecting breakdowns, Austin thinks philosophers learn far more about agency by examining “by mistake,” “by accident,” “clumsily,” and “inadvertently” than by staring blindly at the abstract word “freedom.” When you accidentally shoot your neighbor’s donkey instead of your own, the difference between “by mistake” and “by accident” exposes an entire map of perception, aim, and responsibility.
+- **Layer 3 — Deep Operational Mechanism:** Austin (1970, Philosophical Papers, pp. 175–204) lays out three core pillars: (1) Justification vs. Excuse: In a justification, you admit doing A and accept full responsibility, arguing that doing A was good or permissible in the circumstances (e.g., killing in genuine self-defense). In an excuse, you admit A was bad or wrong, yet deny or mitigate responsibility because you did it unwillingly, unintentionally, by mistake, or under duress. (2) “No modification without aberration”: Ordinary speakers do NOT say “I sat in my chair voluntarily” or “I tied my shoes intentionally” when nothing is amiss. Modifiers like “voluntarily,” “deliberately,” or “intentionally” are only licensed when there is a specific abnormality or suspicion to rule out (e.g., someone thinks you were forced or slipped). Hence, “voluntarily” functions as a “trouser-word”—it is the negative/abnormal contrast (“not by accident,” “not under compulsion”) that wears the trousers and sets the positive meaning! (3) Fine-grained adverbial discrimination: Austin’s famous donkey example separates “by mistake” (you aimed at your neighbor’s donkey thinking it was yours—an error in identification/belief) from “by accident” (you aimed at your own donkey, the gun slipped or the neighbor’s donkey wandered into the line of fire—a mishap in execution).
+- **Layer 4 — Dialectical Objections & Replies:** Traditional theorists and strict Davidsonians object that ordinary English dictionaries are messy and unsystematic: surely whether someone acted “intentionally” reflects a real psychological fact in the agent’s mind, not merely conversational politeness about when to utter an adverb! Austin (and defenders like Grice later) replies that ordinary language encodes centuries of practical human distinctions about agency that clumsy philosophical dichotomies (“free vs. determined,” “voluntary vs. involuntary”) flatten and distort.
+- **Layer 5 — Expert Frontier & Exam Trap Shield:** Exam Trap: Never swap Austin’s “justification” and “excuse” or his “by mistake” and “by accident.” In a justification, the act itself is defended as right/permissible; in an excuse, the act is conceded to be bad/wrong, while the agent’s culpability is reduced. And in the donkey case, mistake = cognitive misidentification of the target; accident = physical mishap during execution.
+- **Recall Anchor:** Justification (act defended) vs. Excuse (act wrong, blame reduced); “no modification without aberration”; mistake vs. accident.
+
+#### Argument Reconstructions (Unit 4)
+
+##### Davidson’s Adverb-Dropping Argument for Event Quantification (*Donald Davidson*, The Logical Form of Action Sentences (2001))
+1. P1: Ordinary action-sentences with adverbial modifiers support valid deductive inferences when adverbs are dropped (e.g., “Jones buttered the toast slowly in the bathroom” ⊢ “Jones buttered the toast”).
+2. P2: Treating each verb-plus-adverb combination as an unanalyzed predicate breaks validity, while adding fixed argument slots for adverbs fails due to variable polyadicity (arbitrarily many modifiers can be added).
+3. P3: Analyzing action-sentences with an existential quantifier over events (∃e) converts each extensional adverbial modifier into an independent conjunct predicate of e: ∃e (Buttered(Jones, toast, e) ∧ Slowly(e) ∧ In(bathroom, e)).
+- **Bridge Inference:** Conjunction Elimination (A ∧ B ⊢ A) + Quinean Ontological Commitment
+- **Conclusion (⊢):** ⊢ Standard first-order logic validates adverb-dropping inferences only if action-sentences quantify over concrete events (establishing events in our ontology).
+- **Classic Objection:** Intensional adverbs like “intentionally” or “allegedly” fail extensional substitution under co-referential descriptions of e, showing they cannot be modeled as simple conjuncts Intentionally(e).
+- **Counter-Reply:** Davidson acknowledges that intentionality and belief-modifiers introduce referential opacity—requiring sensitivity to descriptions or propositional attitudes—while maintaining that extensional spatio-temporal and manner adverbs still require existential event quantification.
+
+##### Austin’s “No Modification Without Aberration” Argument (*J. L. Austin*, A Plea for Excuses (1970, pp. 175–204))
+1. P1: Philosophers often assume that an adverb like “voluntarily” or “intentionally” names a positive inner mental act present in every normal action.
+2. P2: In ordinary linguistic practice, action-modifiers are applied only when there is an unusual feature, suspicion, or aberration in the context (“no modification without aberration”).
+3. P3: Because “voluntarily” and “intentionally” operate primarily to exclude specific abnormal failures (compulsion, mistake, accident, inadvertence), the negative/excuse-conditions determine their sense rather than a single positive mental state.
+- **Bridge Inference:** Ordinary-Language Pragmatics + Trouser-Word Asymmetry
+- **Conclusion (⊢):** ⊢ Action-adverbs do not denote uniform inner mental causes or bare physical properties; understanding human actions requires charting the diverse family of excuses and abnormal cases.
+- **Classic Objection:** Semanticists (following Grice) object that Austin conflates pragmatic conditions for ASSERTING “he did it voluntarily” (conversational relevance) with the semantic TRUTH-CONDITIONS of whether he acted voluntarily.
+- **Counter-Reply:** Austinians reply that even if “he sat voluntarily” is trivially true when uncoerced, the very content of what makes it true is an open-ended absence of diverse specific aberrations (duress, reflex, hypnosis), not a single uniform mental act of “volition.”
+
+#### Technical Lexicon (Unit 4)
+
+| Term | Tradition | Literal Sense | Technical Meaning | Source |
+|---|---|---|---|---|
+| **Variable Polyadicity** | Philosophical Logic & Semantics (Davidson) | Varying number of argument places taken by a predicate. | The logical problem that an action-verb can accept an indefinite number of adverbial modifiers (time, place, instrument, manner), defeating fixed-arity predicate analysis unless events are quantified over. | Davidson (2001), Logical Form of Action Sentences |
+| **Referential Opacity (Intensional Context)** | Philosophy of Language & Action | A context blocking truth-preserving substitution of co-referential expressions. | The semantic behavior of action-modifiers like “intentionally” or “deliberately,” where replacing one description of an event (“flipped the switch”) with a co-referential description (“alerted the prowler”) can change truth from true to false. | Davidson (2001), Agency & Logical Form of Action Sentences |
+| **Justification vs. Excuse** | Ordinary Language Philosophy (J. L. Austin) | Defending an act as right vs. mitigating blame for a wrong act. | Austin’s fundamental distinction in responsibility: a justification accepts responsibility while claiming the deed was permissible/good; an excuse concedes the deed was wrong/bad while reducing or removing responsibility (via mistake, accident, duress). | Austin (1970), A Plea for Excuses, p. 176 |
+| **Trouser-Word / No Modification Without Aberration** | Ordinary Language Philosophy (J. L. Austin) | The negative term “wears the trousers” in defining the positive modifier. | Austin’s principle that action-adverbs like “voluntarily” or “deliberately” are meaningfully used only when an abnormality or suspicion is present, taking their definite content from the specific failures (accident, compulsion, mistake) they rule out. | Austin (1970), A Plea for Excuses, pp. 189–192 |
+
+---
+
+## 3. Multiple-Choice Question Bank (20 Items)
+
+### Q1. [Unit 1 · Basic · Conceptual] Primary Reasons (Davidson)
+*Source: Davidson (2001), Actions, Reasons, and Causes, pp. 3–5*
+
+According to Donald Davidson’s Condition C1 in “Actions, Reasons, and Causes,” what two mental components together constitute a primary reason that rationalizes an action under a given description?
+
+- **(A)** A pro-attitude toward actions of a certain kind and a belief that the action is of that kind
+- **(B)** A conscious inner act of volition and a strict psychophysical covering law
+- **(C)** A bodily reflex impulse and a post-hoc verbal justification to third parties
+- **(D)** An external physical stimulus and a purely non-propositional habit
+
+**Correct Answer:** **(A)** — Davidson defines a primary reason as the pair consisting of (a) a pro-attitude (such as a desire, want, urge, or moral principle) toward actions having a certain property, and (b) a belief of the agent that the action, under a specific description, possesses that property.
+**Key Takeaway:** Neither desire alone nor belief alone rationalizes an action; both a motivational pro-attitude and an instrumental/ascriptive belief are needed.
+
+- *Distractor (B) — Volitionalist / Covering-Law Conflation:* Classical empiricists invoke inner “acts of volition,” and critics mistakenly assume Davidson requires strict psychological laws. **Refutation:** Davidson rejects inner “acts of will” and denies that strict psychological laws exist; singular causal relations require only that SOME physical law holds under some description.
+- *Distractor (C) — Counternormative Cynicism / Post-Hoc Rationalization Trap:* In everyday speech, “rationalization” means making up excuses after an irrational act. **Refutation:** Davidson uses “rationalization” in a technical, non-pejorative sense for genuine reason-explanation, and he explicitly excludes mere reflexes.
+- *Distractor (D) — Behaviorist Stimulus-Response Reduction:* Skinnerian or stimulus-response models reduce behavior to external stimuli and habits without intentional attitudes. **Refutation:** Davidson’s causalism is thoroughly intentionalist: primary reasons are propositional attitudes (beliefs and pro-attitudes), not bare reflexes.
+
+### Q2. [Unit 1 · Intermediate · Primary-Text] Reply to the Logical Connection Argument
+*Source: Davidson (2001), Actions, Reasons, and Causes, pp. 13–15*
+
+How does Davidson refute the neo-Wittgensteinian Logical Connection Argument (which claims reasons cannot be causes because causes and effects must be logically independent, whereas a desire and its action are conceptually linked)?
+
+- **(A)** He denies that any conceptual or logical links exist between descriptions of desires and descriptions of actions.
+- **(B)** He argues that causality is an extensional relation between concrete events regardless of how they are described, whereas logical connections hold only between descriptions.
+- **(C)** He abandons Hume’s view of causation and redefines causes as non-empirical teleological rules.
+- **(D)** He concedes that reasons are not efficient causes and retreats to a purely descriptive account.
+
+**Correct Answer:** **(B)** — Davidson grants that “wanting to turn on the light” and “turning on the light” are conceptually related as descriptions, but shows that causation holds between EVENTS in the world, not between descriptions. Just as “the cause of B caused B” is analytically true without threatening genuine causation between the underlying events, conceptual ties between reason-descriptions and action-descriptions do not bar causal relations between them.
+**Key Takeaway:** Never confuse a relation between linguistic descriptions (analytic/logical) with a relation between concrete events (causal/extensional).
+
+- *Distractor (A) — Over-Denial of Conceptual Ties:* It sounds like the most direct defense against Melden is simply to deny any conceptual link. **Refutation:** Davidson actually concedes that our descriptions of desires often refer to the very actions they aim at; his genius is showing why that linguistic fact is harmless to causalism.
+- *Distractor (C) — Anti-Humean Teleological Retreat:* Glock and Tanney contrast Humean causation with teleological/normative explanation. **Refutation:** Davidson defends standard event-causation (with singular causal statements entailing strict laws under some description), rather than replacing causation with teleological rules.
+- *Distractor (D) — Inversion of Davidson’s Central Thesis:* The mid-century orthodoxy held that reasons only redescribe rather than cause. **Refutation:** Davidson’s entire paper argues AGAINST that non-causal orthodoxy by defending Condition C2: primary reasons ARE causes.
+
+### Q3. [Unit 1 · Intermediate · Assertion-Reason] Basic Actions (Danto)
+*Source: Danto (1963), What We Can Do, Journal of Philosophy 60*
+
+Assertion [A]: According to Arthur Danto, if an agent performs any mediated (non-basic) actions, there must exist basic actions performed directly without performing any prior action. Reason [R]: If every action had to be performed by performing a distinct antecedent action, an agent would face a vicious infinite regress and could never initiate any action.
+
+- **(A)** [A] is true, but [R] is false because Danto relies on neurophysiological muscle-twitching rather than a regress argument.
+- **(B)** [A] is false, because Danto holds that every bodily movement is mediated by a prior mental volition.
+- **(C)** Both [A] and [R] are true, and [R] is the exact philosophical justification for [A].
+- **(D)** [A] is false and [R] is true, since basic actions are impossible if bodily actions are divisible in time.
+
+**Correct Answer:** **(C)** — In “What We Can Do” (1963), Danto establishes basic actions via an explicit regress argument: performing B by performing A cannot iterate infinitely backward for a finite agent, so teleological “by-chains” must terminate in unmediated basic actions.
+**Key Takeaway:** Danto’s basic actions are defined structurally as the regress-stopping base of “doing B by doing A,” not as inner mental volitions.
+
+- *Distractor (A) — Sub-Personal Reduction Trap:* Students recall that muscle contractions precede arm-raising biologically. **Refutation:** Muscle contractions are sub-personal physiological causes, not prior ACTIONS performed by the agent; Danto explicitly uses the regress of actions.
+- *Distractor (B) — Volitionalist Inversion:* Traditional empiricism treats inner volition as the first step of every action. **Refutation:** Danto explicitly rejects antecedent mental volitions because treating “willing” as a prior action simply restarts the regress.
+- *Distractor (D) — Zeno-Style Divisibility Confusion:* Temporal intervals of movement are infinitely divisible geometrically. **Refutation:** Temporal divisibility of a continuous movement does not divide it into distinct intentional means-actions; [A] is Danto’s core positive thesis.
+
+### Q4. [Unit 1 · Advanced · Multi-Statement] Critiques of Causalism (Tanney & Glock)
+*Source: Tanney (1995), Why Reasons May Not Be Causes; Glock (2014), Reasons for Action*
+
+Consider the following claims regarding anti-causalist critiques of Davidson:
+I. Julia Tanney challenges Davidson’s “because” argument by arguing that rationalizing “because” places an action in a normative/intelligible context rather than proving Humean efficient causation.
+II. Deviant causal chains (such as Davidson’s nervous climber) show that having a primary reason that causes the bodily outcome is still insufficient for intentional action.
+III. H.-J. Glock defends a neo-Wittgensteinian view in which reasons for action are normative considerations or facts speaking in favor of acting, rather than internal mental events pushing muscles.
+Which of the statements above are accurate?
+
+- **(A)** I and II only
+- **(B)** II and III only
+- **(C)** I only
+- **(D)** I, II, and III
+
+**Correct Answer:** **(D)** — All three statements accurately capture the core anti-causalist arguments in the Unit 1 readings: Tanney (1995) critiques Davidson’s causal reading of “because,” deviant causal chains expose the insufficiency of primary-reason causation, and Glock (2014) distinguishes normative/fact-based reasons for action from efficient causes.
+**Key Takeaway:** Anti-causalists combine two attacks: deviant causal chains (causalism is insufficient) and normativity/grammar (rational “because” is not mechanical causation).
+
+- *Distractor (A) — Omission of Glock’s Normative Realism:* Students may associate reasons exclusively with mental states even when reading Glock. **Refutation:** Glock (2014) specifically insists on the normative character of reasons as considerations/facts rather than inner causal pushes, making III accurate.
+- *Distractor (B) — Omission of Tanney’s Core Critique:* The climber example is more famous than Tanney’s grammatical critique of “because.” **Refutation:** Tanney (1995) directly targets Davidson’s central “because” argument for C2, making I essential.
+- *Distractor (C) — Partial Recognition Trap:* Focusing solely on Tanney leaves out the other two foundational Unit 1 points. **Refutation:** Deviant causal chains (II) and Glock’s normative analysis (III) are both squarely supported by the prescribed Unit 1 literature.
+
+### Q5. [Unit 1 · Expert · Formal-Logic] Davidson’s “Because” Gap
+*Source: Davidson (2001), Actions, Reasons, and Causes, pp. 9–11*
+
+Let R be a primary reason (Pro-Attitude + Belief) that rationalizes action A under description d for agent S. Which formal contrast captures Davidson’s central objection against purely non-causal rationalization accounts?
+
+- **(A)** Non-causal accounts capture only (Has(S, R) ∧ Rationalizes(R, A, d) ∧ Does(S, A)), which fails to entail (DoesBecause(S, A, R)) unless Caused(R, A) holds.
+- **(B)** Non-causal accounts require (□(Has(S, R) → Does(S, A))), whereas Davidson demands (◇(Does(S, A) ∧ ¬Has(S, R))).
+- **(C)** Davidson proves (Rationalizes(R, A, d) ↔ ∃L (StrictPsychologicalLaw(L) ∧ Subsumes(L, R, A))).
+- **(D)** Davidson reduces (DoesBecause(S, A, R)) entirely to (R ≠ A ∧ FollowsTemporally(A, R)).
+
+**Correct Answer:** **(A)** — Davidson’s “because” argument points out that an agent can simultaneously have a rationalizing reason R and perform action A while NOT doing A because of R. Adding mere conjunction of Has(S, R), Rationalizes(R, A, d), and Does(S, A) leaves the explanatory “because” unaccounted for; Davidson supplies Caused(R, A) to bridge the gap.
+**Key Takeaway:** Having a good reason + doing the matching act ≠ acting FOR that reason; Davidson bridges that logical gap with causation.
+
+- *Distractor (B) — Modal Necessity Misattribution:* Anti-causalists discuss conceptual connections, which students sometimes mistranslate into modal necessity □. **Refutation:** Non-causalists do NOT claim that having a reason necessitates acting (akrasia and refraining exist), nor is mere possibility of unreasoned action Davidson’s “because” argument.
+- *Distractor (C) — Strict Psychological Law Fallacy:* Students think every causalist endorses strict psychophysical laws. **Refutation:** Davidson explicitly rejects strict psychological laws (anomalous monism); laws exist only under physical descriptions.
+- *Distractor (D) — Humean Constant-Conjunction Caricature:* Temporal succession after a reason looks superficially like causation. **Refutation:** Mere temporal sequence (post hoc) does not make R the operative reason—an agent can have R before A yet act because of a totally different reason R*.
+
+### Q6. [Unit 2 · Basic · Primary-Text] The Subtraction Question (PI §621)
+*Source: Wittgenstein (1991), Philosophical Investigations, §621*
+
+In Philosophical Investigations §621, Wittgenstein asks: “What is left over if I subtract the fact that my arm goes up from the fact that I raise my arm?” What is the intended philosophical upshot of this question?
+
+- **(A)** The remainder is a faint kinaesthetic sensation or feeling of innervation that causes the arm to move.
+- **(B)** There is no hidden inner mental event (“act of will”) left over as a causal trigger; the difference lies in the surrounding circumstances, non-surprise, and rule-governed practices.
+- **(C)** Nothing whatsoever differentiates the two facts, proving that voluntary actions reduce to physical reflexes.
+- **(D)** The remainder is a Davidsonian primary reason stored as a brain state causing the movement.
+
+**Correct Answer:** **(B)** — Wittgenstein’s §621 question diagnoses our temptation to invent a ghostly inner remainder (like James’s kinaesthetic feeling or an empiricist act of willing). His non-causal upshot across §§611–628 is that voluntary action is distinguished not by an occult inner ingredient inside the head, but by context, lack of observation/surprise, and agential practices.
+**Key Takeaway:** §621 is a therapeutic question exposing the myth of the inner volitional push—without collapsing into behaviorism.
+
+- *Distractor (A) — William James’s Innervation Trap:* Wittgenstein explicitly discusses kinaesthetic feelings in §§621–625, so students may think he endorses them. **Refutation:** Wittgenstein raises kinaesthetic sensations specifically to REFUTE the idea that feeling a sensation makes an arm-movement voluntary.
+- *Distractor (C) — Crude Behaviorist Misreading:* When Wittgenstein rejects inner mental pushes, careless readers assume he equates “I raise my arm” with “my arm goes up.” **Refutation:** Wittgenstein clearly maintains a grammatical difference between raising one’s arm and one’s arm rising—he denies only that the difference is a private inner causal episode.
+- *Distractor (D) — Anachronistic Davidsonian Projection:* Davidson’s causalism dominates later action theory. **Refutation:** Wittgenstein rejects internal causal-mental triggers altogether; projecting Davidson onto PI §621 misses Unit 2’s non-causal turn.
+
+### Q7. [Unit 2 · Intermediate · Conceptual] Wittgenstein on Intention (PI §§629–660)
+*Source: Wittgenstein (1991), Philosophical Investigations, §§629–660*
+
+Why does Wittgenstein remark in Philosophical Investigations that “if the technique of the game of chess did not exist, I could not intend to play a game of chess” (and compare intention’s natural expression to a cat stalking a bird)?
+
+- **(A)** Because intentions are non-existent unless the agent physically completes the intended action.
+- **(B)** Because only trained chess players possess the biological brain organ required for forming intentions.
+- **(C)** Because an intention is not a self-standing private mental picture or inner process, but is grammatically embedded in human customs, institutions, and concrete situations.
+- **(D)** Because intending is an inductive prediction formed by observing one’s own past habits.
+
+**Correct Answer:** **(C)** — Across PI §§629–660 (and §337), Wittgenstein shows that an intention gets its determinate identity from its public surroundings, shared practices, and institutional techniques—not from a fleeting inner snapshot or hidden causal state inside consciousness.
+**Key Takeaway:** Intention is embedded in situations, customs, and institutions; first-person avowals of intention are non-observational expressions, not inward snapshots.
+
+- *Distractor (A) — Actualist Reduction Trap:* Rejecting inner snapshots might sound like denying unfulfilled intentions. **Refutation:** Wittgenstein explicitly analyzes interrupted intentions (“I was going to say...”, §§633–638), explaining them via contextual readiness and linguistic mastery rather than physical completion.
+- *Distractor (B) — Neuro-Biological Literalism:* Modern cognitive science discusses neural correlates of skill. **Refutation:** Wittgenstein’s point is conceptual/grammatical (about institutional rules giving sense to “intending to play chess”), not a claim about brain anatomy.
+- *Distractor (D) — Observational Self-Knowledge Trap:* Third-person ascription often relies on observing someone’s behavior. **Refutation:** Wittgenstein stresses that in the first-person (“I intend to...”), I do NOT observe my own behavior and predict what I will do.
+
+### Q8. [Unit 2 · Advanced · Assertion-Reason] Beliefs and Moore’s Paradox (PI §§571–594, Part II)
+*Source: Wittgenstein (1991), Philosophical Investigations, §§571–594, Part II pp. 190–229*
+
+Assertion [A]: Wittgenstein argues via Moore’s Paradox (“It is raining, but I do not believe it is”) that believing is not simply a continuous inner feeling or introspectible mental state on a par with a toothache. Reason [R]: First-person present-tense belief avowals (“I believe p”) function assertorically toward p rather than reporting an observation about one’s own inner psychological state, creating an asymmetry with third-person descriptions (“He believes p”).
+
+- **(A)** [A] is true, but [R] is false because Wittgenstein insists first-person and third-person uses of “believe” obey identical observational criteria.
+- **(B)** [A] is false, because Wittgenstein defends Moore’s sentence as a logically sound introspective report.
+- **(C)** [A] is false and [R] is true, since Wittgenstein treats believing as an inner causal mechanism.
+- **(D)** Both [A] and [R] are true, and [R] accurately explains the grammatical asymmetry exposed by [A].
+
+**Correct Answer:** **(D)** — In PI §§571–594 and Part II (pp. 190–229), Wittgenstein examines believing/expecting and Moore’s Paradox to show that “I believe p” works much like asserting p itself (expressive/assertoric commitment), unlike “He believes p” (describing another’s disposition/conduct). This grammatical asymmetry undermines treating belief as a uniform private inner state observed introspectively.
+**Key Takeaway:** Moore’s Paradox is coherent in the third person (“It is raining, though he doesn’t believe it”) yet absurd in the first person, proving “I believe p” is not a mere self-report.
+
+- *Distractor (A) — Symmetry Illusion:* Grammatically, “I believe p” and “He believes p” differ only in pronoun. **Refutation:** Wittgenstein’s central insight is precisely the grammatical ASYMMETRY between first-person avowal and third-person observation.
+- *Distractor (B) — Pure Formal-Consistency Confusion:* Strictly speaking, “p ∧ ¬Bel(S, p)” is not a formal logical contradiction. **Refutation:** Wittgenstein highlights that although it is not a formal truth-functional contradiction, it is pragmatically/assertorically absurd in first-person speech, revealing the grammar of belief.
+- *Distractor (C) — Inner-Mechanism Misreading:* Causalists view beliefs as internal states causing behavior. **Refutation:** Wittgenstein explicitly dismantles the view of belief as an inner state/feeling analogous to physical mechanisms or toothaches.
+
+### Q9. [Unit 2 · Advanced · Multi-Statement] Cause, Intuitive Awareness, and Freedom of Will
+*Source: Wittgenstein (1976), Cause and Effect; Wittgenstein (1993), On the Freedom of Will*
+
+Evaluate the following statements about Wittgenstein’s Cause and Effect (1976) and On the Freedom of Will (1993):
+I. In Cause and Effect, Wittgenstein points to primitive, non-inductive “intuitive” causal reactions (such as immediately looking toward what hit us) as the prototype of our concept of cause.
+II. In On the Freedom of Will, Wittgenstein argues that both determinism (viewing natural laws as forcing agents) and indeterminism (equating freedom with uncaused chance) suffer from grammatical confusion.
+III. Wittgenstein concludes in Cause and Effect that giving a reason for an action is identical to forming an inductive hypothesis about brain mechanisms.
+Which of the above statements are correct?
+
+- **(A)** I and II only
+- **(B)** II and III only
+- **(C)** I and III only
+- **(D)** I, II, and III
+
+**Correct Answer:** **(A)** — Statements I and II accurately summarize Wittgenstein’s two essays: our causal language-game originates in primitive non-inductive reactions rather than pure Humean induction (I), and the free-will/determinism impasse mistakes descriptive physical regularities for compulsion while mistaking randomness for freedom (II). Statement III is false: Wittgenstein sharply contrasts giving a reason (non-inductive, normative) with causal/inductive hypotheses.
+**Key Takeaway:** Wittgenstein recovers primitive causal reactions in Cause and Effect while keeping reasons distinct from causal hypotheses, and dissolves determinism vs. indeterminism as a category error.
+
+- *Distractor (B) — Conflation of Reason and Inductive Hypothesis:* Davidsonians assimilate reasons to causes, making III look plausible. **Refutation:** For Wittgenstein, an agent does NOT discover her own reason by inductive observation or brain-hypotheses; III directly contradicts his position.
+- *Distractor (C) — Overlooking the Free-Will Dissolution + Accepting III:* Partial reading of Cause and Effect without On the Freedom of Will. **Refutation:** II is the central thesis of On the Freedom of Will (1993), whereas III is false.
+- *Distractor (D) — Unfiltered Inclusion Trap:* All three statements contain Wittgensteinian vocabulary. **Refutation:** Statement III flips Wittgenstein’s crucial reason/cause boundary upside down.
+
+### Q10. [Unit 2 · Expert · Conceptual] Wittgenstein vs. Davidson (Scott 1996; Verheggen 2017)
+*Source: Scott (1996), Wittgenstein’s Philosophy of Action; Verheggen (2017), Ch. 1*
+
+According to contemporary interpretations such as Michael Scott (1996) and Claudine Verheggen (2017, Ch. 1), where do Wittgenstein and Davidson genuinely agree, and where do they irreconcilably diverge?
+
+- **(A)** Both endorse Cartesian inner volitions, but diverge on whether physical laws govern muscles.
+- **(B)** Both reject Cartesian inner objects and naive behaviorism, yet diverge on whether rational action-explanation is fundamentally causal-nomological (Davidson) or grammatical-normative and non-causal (Wittgenstein).
+- **(C)** Both treat intentions as unrepeatable physical event-particulars, yet diverge on whether Austin’s excuses apply to animals.
+- **(D)** Both adopt strict Humean skepticism about causation, yet diverge on whether chess rules are innate.
+
+**Correct Answer:** **(B)** — As Verheggen (2017, Ch. 1) and Scott (1996) demonstrate, Wittgenstein and Davidson share a profound anti-Cartesian heritage (rejecting ghostly inner objects, private mental pushes, and reductive behaviorism), yet divide sharply on explanation: Davidson insists rationalizing explanation is causal and integrated into a single physical-monist causal order, while Wittgenstein keeps reasons and causes in distinct, non-reducible grammatical spaces.
+**Key Takeaway:** Anti-Cartesianism unites Wittgenstein and Davidson; causalism vs. non-causal grammatical normativity divides them.
+
+- *Distractor (A) — Cartesian Attribution Trap:* Both philosophers discuss inner attitudes like beliefs and desires. **Refutation:** Both Wittgenstein and Davidson vigorously REJECT Cartesian inner theater objects and occult acts of willing.
+- *Distractor (C) — Ontology-Transfer Trap:* Davidson does treat actions as event-particulars in Unit 3. **Refutation:** Wittgenstein does not construct a systematic Davidsonian event-particular ontology, nor is Austin on animals the fault line between them.
+- *Distractor (D) — Humean Skepticism Distortion:* Hume is discussed in connection with the Logical Connection Argument and Cause and Effect. **Refutation:** Neither Davidson (who affirms real singular causation) nor Wittgenstein (who grounds causation in primitive reactions) is a Humean skeptic.
+
+### Q11. [Unit 3 · Basic · Conceptual] Actions as Coarse-Grained Particulars (Davidson)
+*Source: Davidson (2001), Events as Particulars*
+
+In Davidson’s ontology of “Events as Particulars,” what is the relationship between Jones’s flipping the switch, turning on the light, and alerting the prowler?
+
+- **(A)** They are three distinct abstract universals instantiated sequentially in Jones’s mind.
+- **(B)** They are three numerically separate concrete events ordered by level-generation.
+- **(C)** They are one and the same concrete, dated event-particular referred to under three different descriptions based on its causal consequences.
+- **(D)** Only flipping the switch is an action; turning on the light and alerting the prowler are propositions, not events.
+
+**Correct Answer:** **(C)** — Davidson defends coarse-grained event particularism: a single primitive bodily action (moving one’s finger/flipping the switch) IS numerically identical with “turning on the light” and “alerting the prowler.” The differences among them lie in our descriptions (which trace further causal consequences) and in which descriptions are intentional, not in a multiplication of distinct concrete actions.
+**Key Takeaway:** One event-particular, many descriptions: Davidson avoids multiplying events every time an action has an additional effect.
+
+- *Distractor (A) — Landesman Universalist Confusion:* Landesman (1969) treats actions as universals. **Refutation:** Davidson explicitly holds that events and actions are concrete, unrepeatable PARTICULARS, not universals.
+- *Distractor (B) — Goldman / Kim Fine-Grained Trap:* Alvin Goldman’s level-generation and Jaegwon Kim’s property-exemplification treat each description as a distinct action/event. **Refutation:** That is the exact rival view Davidson opposes; for Davidson, coarse-grained identity yields ONE event.
+- *Distractor (D) — Chisholm Propositionalism Blend:* Chisholm treats events as propositions, and students may split the bodily act from its consequences. **Refutation:** Davidson explicitly rejects Chisholm’s propositionalism and affirms that “alerting the prowler” is still the agent’s concrete action-event under an unintentional description.
+
+### Q12. [Unit 3 · Intermediate · Primary-Text] Actions as Universals (Landesman 1969)
+*Source: Landesman (1969), Actions as Universals, APQ 6(3), pp. 247–252*
+
+Which ontological distinction does Charles Landesman draw in “Actions as Universals” (1969) to explain how two different people—or the same person on two different days—can perform “the same action”?
+
+- **(A)** Actions are identical with completed four-dimensional spatio-temporal processes that lack repeatable features.
+- **(B)** Actions are propositions that exist outside time and never require physical performances.
+- **(C)** Actions are grammatical adverbs rather than real entities of any ontological kind.
+- **(D)** Actions are repeatable universals (act-types/properties) exemplified by agents, whereas dated individual doings at specific times are their concrete performances or instantiations.
+
+**Correct Answer:** **(D)** — Landesman argues that “raising one’s hand” or “signing a check” is an action-universal (a repeatable kind of doing that multiple agents can perform or one agent can repeat), while an individual performance at time t is the concrete instantiation or exemplification of that universal.
+**Key Takeaway:** Landesman separates the repeatable ACTION (universal) from the dated PERFORMANCE (instantiation).
+
+- *Distractor (A) — Process-Particular Misattribution:* Helen Steward defends processes in Unit 3. **Refutation:** Steward’s processes are concrete temporal unfoldings, the opposite of Landesman’s repeatable universals.
+- *Distractor (B) — Chisholm Propositionalism Swap:* Both universals and propositions are abstracta. **Refutation:** Chisholm (1970) treats events as propositions (which may or may not obtain), whereas Landesman treats actions as universals/properties exemplified in performances.
+- *Distractor (C) — Pure Linguistic Deflationism:* Unit 4 analyzes adverbs and action-words. **Refutation:** Landesman explicitly offers an ontological inquiry into the metaphysics of action, positing universals rather than dismissing actions as mere grammar.
+
+### Q13. [Unit 3 · Advanced · Multi-Statement] Actions as Processes (Steward 2012)
+*Source: Steward (2012), Actions as Processes, Philosophical Perspectives 26(1)*
+
+Consider Helen Steward’s arguments in “Actions as Processes” (2012):
+I. The imperfective paradox shows that “Mary is walking to the store” can be true even if Mary is interrupted and “Mary walked to the store” never becomes true.
+II. Unlike static, bounded events, processes are dynamic unfoldings that occur over time and allow ongoing agential control and interruption.
+III. Steward concludes that actions are abstract universals outside space and time.
+Which statements are accurate?
+
+- **(A)** I and II only
+- **(B)** II and III only
+- **(C)** I and III only
+- **(D)** I, II, and III
+
+**Correct Answer:** **(A)** — Steward (2012) uses the imperfective paradox (I) and the phenomenology/metaphysics of ongoing agential steering and interruption (II) to argue that actions are concrete temporal PROCESSES rather than completed events. Statement III describes Landesman’s universalism, which Steward rejects.
+**Key Takeaway:** The imperfective paradox (“was V-ing” without “V-ed”) is Steward’s signature argument that actions are dynamic processes, not finished event-blocks.
+
+- *Distractor (B) — Universal vs. Process Merger:* Processes can instantiate types, tempting students to lump Steward with Landesman. **Refutation:** Steward’s processes unfold concretely in space and time under an agent’s real-time control; they are not timeless abstract universals (III).
+- *Distractor (C) — Missing Agential Steering + Including III:* Students recall the imperfective paradox but misremember Steward’s positive ontology. **Refutation:** Statement II is Steward’s core positive thesis, whereas III belongs to Landesman.
+- *Distractor (D) — Category Collapse Trap:* All three items come from Unit 3 vocabulary. **Refutation:** Unit 3 explicitly contrasts three rival ontologies: Particulars (Davidson), Universals (Landesman), and Processes (Steward).
+
+### Q14. [Unit 3 · Expert · Assertion-Reason] Processes, Activities, and Actions (David Charles 2018)
+*Source: Charles (2018), Processes, Activities, and Actions*
+
+Assertion [A]: David Charles argues that a satisfactory ontology of action must distinguish Aristotelian processes (kinēseis) from activities (energeiai) rather than collapsing all actions into either bare events or a single undifferentiated class of processes. Reason [R]: Processes like building a house are incomplete until they reach an external endpoint (telos), whereas activities like thinking or seeing have an internal end and are complete at every moment of their occurrence.
+
+- **(A)** [A] is true, but [R] is false because Aristotle defines activities (energeiai) as incomplete motions that exist only after completion.
+- **(B)** Both [A] and [R] are true, and [R] provides the exact Aristotelian distinction supporting [A].
+- **(C)** [A] is false, because David Charles defends Davidson’s flat event-particular ontology without Aristotelian categories.
+- **(D)** [A] is false and [R] is true, since human actions never involve goal-directed processes.
+
+**Correct Answer:** **(B)** — In “Processes, Activities, and Actions” (2018), David Charles draws on Aristotle’s distinction between kinēsis (goal-directed process incomplete while underway toward an external limit, e.g., walking to a destination) and energeia (activity whose end is internal and already complete at each instant, e.g., seeing or contemplating), refining contemporary process theories of action.
+**Key Takeaway:** Kinēsis = telic, incomplete while underway; Energeia = atelic, complete at every instant; David Charles brings both to bear on human agency.
+
+- *Distractor (A) — Kinēsis/Energeia Inversion:* Both Greek terms appear together in Aristotle’s Metaphysics Theta and Nicomachean Ethics. **Refutation:** It is kinēsis (process/motion) that is incomplete while underway, whereas energeia (activity) is complete at each moment of its exercise.
+- *Distractor (C) — Davidsonian Assimilation Error:* Davidson’s essay is also in Unit 3. **Refutation:** Charles (2018) specifically contributes to the post-Davidsonian process/activity turn in Stout’s volume, critiquing flat event-particularism.
+- *Distractor (D) — Exclusion of Telic Agency:* Focusing only on mental activities like thinking might make goal-directed action seem secondary. **Refutation:** Human actions paradigmatically include goal-directed processes (building, walking to the store) alongside active capacities, which is why Charles retains BOTH categories.
+
+### Q15. [Unit 3 · Intermediate · Formal-Logic] Event Individuation: Davidson vs. Chisholm / Fine-Grained Views
+*Source: Davidson (2001), Events as Particulars; Suggested: Chisholm (1970)*
+
+Let e1 be “Jones’s flipping of the switch” and e2 be “Jones’s alerting of the prowler” in Davidson’s scenario. Which formal statement best captures Davidson’s coarse-grained identity thesis as opposed to fine-grained property-exemplification or propositional accounts?
+
+- **(A)** (e1 ≠ e2) because Intentional(e1) ∧ ¬Intentional(e2), so Leibniz’s Law forbids identity.
+- **(B)** (e1 ∈ Propositions) ∧ (e2 ∈ Propositions) ∧ (Occurs(e1) ↔ Occurs(e2)).
+- **(C)** (e1 = e2) as concrete event-particulars, while “Intentional(...)” operates sensitively to descriptions d1, d2 rather than bare e.
+- **(D)** (∃x (Universal(x) ∧ Instantiates(Jones, x, e1) ∧ ¬Instantiates(Jones, x, e2))).
+
+**Correct Answer:** **(C)** — Davidson maintains numerical identity (e1 = e2) at the extensional ontological level of concrete event-particulars, blocking Leibniz’s Law counterexamples by showing that “intentional” is a description-sensitive (intensional) predicate rather than a bare extensional property of the event itself.
+**Key Takeaway:** Extensional event identity (e1 = e2) coexists with intensional failure of substitution under distinct descriptions d1 and d2.
+
+- *Distractor (A) — Goldman / Kim Leibniz’s Law Objection:* This is the exact formal objection raised by fine-grained theorists against Davidson. **Refutation:** The stem asks for DAVIDSON’s coarse-grained thesis, not his opponents’ objection.
+- *Distractor (B) — Chisholm’s Propositional Account:* Chisholm (1970) treats events as propositions that occur or recur. **Refutation:** Davidson explicitly rejects Chisholm’s propositional view in “Events as Particulars.”
+- *Distractor (D) — Landesman’s Universalist Formula:* Uses instantiation of universals, a genuine Unit 3 option. **Refutation:** That reflects Landesman’s act-type metaphysics, not Davidson’s coarse-grained event-particular identity.
+
+### Q16. [Unit 4 · Basic · Formal-Logic] Logical Form of Action-Sentences (Davidson)
+*Source: Davidson (2001), The Logical Form of Action Sentences*
+
+Which logical-form representation does Davidson propose for “Jones buttered the toast slowly in the bathroom” so that “Jones buttered the toast” follows validly in standard first-order logic?
+
+- **(A)** ButteredSlowlyInBathroom(Jones, toast)
+- **(B)** Buttered(Jones, toast, slowly, bathroom)
+- **(C)** ∀e (Buttered(Jones, toast, e) → (Slowly(e) ∧ In(bathroom, e)))
+- **(D)** ∃e (Buttered(Jones, toast, e) ∧ Slowly(e) ∧ In(bathroom, e))
+
+**Correct Answer:** **(D)** — Davidson introduces an existential quantifier over events (∃e) and treats the verb plus each extensional adverbial modifier as conjoined predicates of that event e. Dropping “slowly” or “in the bathroom” is then valid simply by standard conjunction elimination (∧-elimination).
+**Key Takeaway:** Existential event-quantification (∃e) turns adverb-dropping entailments into elementary conjunction elimination.
+
+- *Distractor (A) — Fused Predicate Dead-End:* Preserves simple 2-place verb structure by absorbing adverbs into the predicate name. **Refutation:** In first-order logic, ButteredSlowlyInBathroom(j, t) is an atomic symbol from which Buttered(j, t) CANNOT be deduced.
+- *Distractor (B) — Variable Polyadicity Trap:* Adding extra argument slots for manner and place looks natural. **Refutation:** Because arbitrarily many adverbs can be added, the verb would lack fixed arity, and dropping arguments is invalid in standard predicate logic.
+- *Distractor (C) — Universal Quantifier Reversal:* Uses the event variable e correctly but picks the wrong quantifier. **Refutation:** ∀e (... → ...) would assert vacuously that EVERY event of Jones buttering toast was slow and in the bathroom—far too strong and false if no such event occurred.
+
+### Q17. [Unit 4 · Intermediate · Conceptual] The Variable Polyadicity Problem
+*Source: Davidson (2001), The Logical Form of Action Sentences*
+
+What philosophical and logical problem does “variable polyadicity” pose for naive predicate-logic analyses of action-sentences, and what ontological conclusion does Davidson draw from solving it?
+
+- **(A)** Action-verbs can take an indefinite number of adverbial modifiers, breaking fixed-arity predicates; solving this via ∃e semantically commits us to events as real particulars in our ontology.
+- **(B)** Action-verbs can never appear in the past tense unless we adopt tense-free propositional logic.
+- **(C)** Every adverb must be treated as a logical constant identical to negation, proving events do not exist.
+- **(D)** Action-sentences are strictly meaningless unless translated into Wittgensteinian ostensive definitions.
+
+**Correct Answer:** **(A)** — Since we can endlessly append adverbs of time, place, instrument, and manner (“with a knife, at midnight, in the kitchen, quietly...”), fixed-arity predicates fail (variable polyadicity). Davidson’s solution quantifies over events (∃e), which—following Quine’s criterion of ontological commitment—demonstrates that semantic analysis of action-sentences directly supports an ontology of concrete events.
+**Key Takeaway:** Unit 4’s semantic puzzle (variable polyadicity) provides the decisive linguistic argument for Unit 3’s ontology (events as particulars).
+
+- *Distractor (B) — Tense-Logic Distractor:* Action sentences often use past tense (“buttered”). **Refutation:** Variable polyadicity concerns the indefinite number of adverbial modifiers, not grammatical tense alone.
+- *Distractor (C) — Anti-Ontological Inversion:* Some nominalists try to paraphrase events away. **Refutation:** Davidson’s solution commits us TO the existence of events as values of bound variables e, rather than eliminating them.
+- *Distractor (D) — Wittgensteinian Mischmasch:* Blends Unit 2 terminology into Unit 4 semantics. **Refutation:** Wittgenstein himself critiques ostensive definition as foundational in PI; Davidson uses Tarskian/Quinean formal semantics.
+
+### Q18. [Unit 4 · Advanced · Primary-Text] Extension and Intension of Action-Words
+*Source: Davidson (2001), Logical Form of Action Sentences; DSE 60 Unit 4 & Learning Outcome 4*
+
+Why does the adverb “intentionally” (unlike “in the hallway” or “at midnight”) create a problem for treating every adverb as a purely extensional predicate of a bare event e?
+
+- **(A)** Because “intentionally” is always synonymous with “slowly” and merely measures physical speed.
+- **(B)** Because “intentionally” is referentially opaque (intensional): substituting a co-referential description of the very same event (“alerted the prowler” for “flipped the switch”) can turn a true sentence into a false one.
+- **(C)** Because “intentionally” applies only to inanimate natural processes, never to human agents.
+- **(D)** Because Davidson proved that no human action is ever intentional under any description.
+
+**Correct Answer:** **(B)** — Extensional adverbs preserve truth under substitution of co-referential descriptions of the same event e. By contrast, “intentionally” is intensional (referentially opaque): “Jones flipped the switch intentionally” is true while “Jones alerted the prowler intentionally” is false, even though flipping the switch = alerting the prowler. Thus intentionality evaluates the event relative to its description/intension, not merely its bare extension.
+**Key Takeaway:** Extensional modifiers attach transparently to e; intensional modifiers (“intentionally,” “deliberately”) depend on the description under which the agent acted.
+
+- *Distractor (A) — Manner-Adverb Assimilation:* Both “slowly” and “intentionally” are grammatical -ly adverbs. **Refutation:** Grammatical surface similarity conceals a deep semantic gulf between extensional manner adverbs and intensional attitude-linked adverbs.
+- *Distractor (C) — Absurd Scope Restriction:* None—clearly inverted. **Refutation:** “Intentionally” applies paradigmatically to rational agents, not inanimate processes.
+- *Distractor (D) — Skeptical Eliminativism Trap:* Opaque contexts sometimes tempt eliminativists. **Refutation:** Davidson fully affirms intentional actions; his point is simply that they are intentional “under a description,” not bare extensional properties of events.
+
+### Q19. [Unit 4 · Basic · Conceptual] Austin on Justifications vs. Excuses & Mistake vs. Accident
+*Source: Austin (1970), A Plea for Excuses, Philosophical Papers, pp. 175–204*
+
+In J. L. Austin’s “A Plea for Excuses” (1970), how does a JUSTIFICATION differ from an EXCUSE, and how does shooting a neighbor’s donkey “by mistake” differ from shooting it “by accident”?
+
+- **(A)** A justification denies the act occurred; an excuse claims the act was morally admirable; “mistake” and “accident” are exact synonyms.
+- **(B)** A justification admits the act was wrong; an excuse claims the act was heroic; “by accident” means deliberate misidentification.
+- **(C)** In a justification, one accepts responsibility while defending the act as right/permissible; in an excuse, one admits the act was bad while reducing responsibility—and “by mistake” involves misidentifying the target, whereas “by accident” involves a mishap in execution.
+- **(D)** Justifications apply only to animals, whereas excuses apply only to speech-acts.
+
+**Correct Answer:** **(C)** — Austin sharply distinguishes justifications (accepting responsibility, arguing the act was good or warranted, e.g., self-defense) from excuses (admitting the act was undesirable/wrong, while pleading lack of full culpability). In his famous donkey illustration, shooting your neighbor’s donkey thinking it is yours is “by mistake” (cognitive error), while aiming at yours and hitting his because the gun slipped or the animal stepped in front is “by accident” (execution mishap).
+**Key Takeaway:** Justification = “I did it, and it was right”; Excuse = “It was wrong, yet I did not simply do it freely/wittingly.” Mistake = wrong aim/identification; Accident = mishap in execution.
+
+- *Distractor (A) — Alibi / Synonym Collapse:* In casual speech people lump excuses, alibis, and justifications together. **Refutation:** Austin’s entire paper is dedicated to separating justifications from excuses and showing that “mistake” and “accident” track distinct breakdowns.
+- *Distractor (B) — Total Reversal of Terms:* Both terms appear in courtroom defenses. **Refutation:** This reverses Austin’s definitions: an excuse concedes the badness of the act while mitigating blame, whereas a justification defends the act itself.
+- *Distractor (D) — Austin Cross-Paper Confusion:* Students know Austin wrote How to Do Things with Words (speech-acts). **Refutation:** “A Plea for Excuses” analyzes human actions and responsibility broadly, not just speech-acts.
+
+### Q20. [Unit 4 · Expert · Multi-Statement] Austin’s “No Modification Without Aberration” & Trouser-Words
+*Source: Austin (1970), A Plea for Excuses, pp. 189–193*
+
+Consider J. L. Austin’s ordinary-language insights regarding action-modifiers:
+I. “No modification without aberration” states that adverbs like “voluntarily” or “intentionally” are naturally used only when there is something unusual, suspect, or aberrant in the situation.
+II. Words like “voluntarily” behave like “trouser-words,” where the negative/abnormal contrast (not by mistake, not under duress, not accidentally) wears the trousers and sets the modifier’s sense.
+III. Austin therefore argues that Davidson’s ∃e formalization proves every normal action contains an explicit inner mental episode named “voluntariness.”
+Which statements accurately reflect Austin’s view?
+
+- **(A)** I only
+- **(B)** II and III only
+- **(C)** I and III only
+- **(D)** I and II only
+
+**Correct Answer:** **(D)** — Statements I and II capture Austin’s central ordinary-language critique: action-modifiers are triggered by aberrations (“no modification without aberration”) and function as trouser-words ruling out diverse failures rather than naming a positive inner mental act. Statement III is doubly false—Austin opposed inner mental episodes of voluntariness and wrote independently of Davidson’s ∃e formalism.
+**Key Takeaway:** Austin undermines the myth of positive inner “acts of will/volition” from the side of ordinary language: “voluntarily” rules out specific aberrations.
+
+- *Distractor (A) — Incomplete Recognition of Trouser-Word Logic:* “No modification without aberration” is Austin’s most quoted slogan. **Refutation:** The trouser-word principle (II) is Austin’s direct semantic explanation of WHY I holds.
+- *Distractor (B) — Anachronistic Davidson–Austin Conflation:* Both Davidson and Austin belong to Unit 4. **Refutation:** Austin rejects the idea that “voluntarily” names an inner mental episode (and Davidson never posits an inner episode named “voluntariness” either).
+- *Distractor (C) — Inclusion of Anti-Austinian III:* Recognizes I but misreads III. **Refutation:** Austin opposes treating “voluntarily” as naming a uniform positive mental state.
+
+---
+
+## 4. Match-the-Following Columns (4 Sets)
+
+### Unit 1: Causalists, Basic Actions & Non-Causal Challengers [Unit 1 · Intermediate]
+Match each philosopher or technical thesis in Column A with its exact counterpart in Column B.
+
+| # | Thinker / Concept (Unit 1) (List I) | Core Thesis / Distinction (List II) | Rationale |
+|---:|---|---|---|
+| 1 | Donald Davidson — Primary Reason (C1 + C2) | Pro-attitude + belief that rationalizes an action under a description AND causes it | Davidson’s “Actions, Reasons, and Causes” combines rationalizing fit (C1) with causal efficacy (C2). |
+| 2 | Arthur Danto — Basic Action | An unmediated action performed directly, not by performing any other prior action | Danto (1963) proves via regress that mediated “doing B by doing A” presupposes basic actions. |
+| 3 | Davidson’s Reply to Logical Connection Argument | Causation relates concrete events extensionally; logical links hold only between descriptions | Separating ontology (events) from semantics (descriptions) neutralizes Melden’s Humean objection. |
+| 4 | Julia Tanney (1995) | Challenges the causal reading of “because” and presses deviant causal chain problems | Tanney argues rational explanation renders action intelligible contextually rather than proving efficient causation. |
+| 5 | H.-J. Glock (2014) | Defends normative/fact-based reasons for action against psychologistic mental-state causalism | Glock distinguishes normative reasons speaking in favor of an act from empirical causes. |
+
+### Unit 2: Wittgenstein’s Non-Causal Grammar of Action [Unit 2 · Intermediate]
+Match each Wittgensteinian text or topic in Column A with its central philosophical move in Column B.
+
+| # | Text / Topic (Unit 2) (List I) | Non-Causal / Grammatical Move (List II) | Rationale |
+|---:|---|---|---|
+| 1 | PI §§611–628 (Will & §621 Subtraction Question) | Rejects inner “acts of will” or kinaesthetic triggers; “willing must be the action itself” | Voluntary action is not involuntary movement + ghostly mental push, but action in appropriate surroundings. |
+| 2 | PI §§629–660 (Intending) | Grounds intention in customs, institutions, and natural expressions rather than inner pictures | Intending to play chess presupposes the public technique/institution of chess, not a private mental snapshot. |
+| 3 | PI §§571–594 & Part II (Beliefs & Moore’s Paradox) | Exposes first-person assertoric commitment vs. third-person descriptive ascription | “I believe p” is not an observational report of a continuous internal mental state. |
+| 4 | Cause and Effect: An Intuitive Awareness (1976) | Traces causation to primitive non-inductive reactions while separating it from giving reasons | Causal tracking rests on primitive behavioral reactions/hypotheses, unlike non-inductive first-person reasons. |
+| 5 | On the Freedom of Will (1993) & Scott (1996) / Verheggen (2017) | Dissolves determinism vs. indeterminism by distinguishing natural regularity from compulsion | Predictability/laws do not coerce agents, and uncaused randomness would not constitute free action. |
+
+### Unit 3: Rival Ontologies of Action [Unit 3 · Advanced]
+Match each ontologist in Column A with the ontological category and hallmark argument in Column B.
+
+| # | Philosopher (Unit 3) (List I) | Ontological Category & Hallmark Feature (List II) | Rationale |
+|---:|---|---|---|
+| 1 | Donald Davidson (Events as Particulars) | Concrete, unrepeatable dated event-particulars individuated coarse-grainedly across descriptions | One physical movement can be described as flipping a switch, turning on a light, and alerting a prowler. |
+| 2 | Charles Landesman (1969) | Repeatable action-universals (act-types) instantiated by concrete dated performances | Explains how two people or one person at two times can perform literally “the same action.” |
+| 3 | Helen Steward (2012) | Dynamic unfolding processes motivated by the imperfective paradox and agential steering | An interrupted action (“was building a house”) shows processes exist in progress without completed event-boundaries. |
+| 4 | David Charles (2018) | Aristotelian division of telic processes (kinēseis) vs. complete-at-each-instant activities (energeiai) | Distinguishes goal-directed processes incomplete before their limit from active capacities exercised completely at every moment. |
+| 5 | Roderick Chisholm (1970, contrasted by Davidson) | Events conceived as repeatable abstract propositions or states of affairs | Davidson’s “Events as Particulars” explicitly targets and rejects Chisholm’s propositional event-ontology. |
+
+### Unit 4: Semantics of Verbs, Adverbs & Excuses [Unit 4 · Intermediate]
+Match each semantic or ordinary-language concept in Column A with its exact analytical role in Column B.
+
+| # | Concept / Distinction (Unit 4) (List I) | Analytical Role in Action-Language (List II) | Rationale |
+|---:|---|---|---|
+| 1 | Existential Event Quantification (∃e) | Turns adverb-dropping inferences into standard first-order conjunction elimination | Davidson formalizes “buttered slowly in the bathroom” as ∃e (Buttered(..., e) ∧ Slowly(e) ∧ In(bathroom, e)). |
+| 2 | Variable Polyadicity | The failure of fixed-arity verb predicates when indefinitely many adverbs are appended | Because there is no fixed ceiling on modifiers, adding argument slots to verbs breaks predicate logic. |
+| 3 | Referential Opacity of “Intentionally” | Failure of truth-preserving substitution across co-referential descriptions of the same event | “Flipped the switch intentionally” is true while “alerted the prowler intentionally” is false—revealing intensionality. |
+| 4 | Austin’s Justification vs. Excuse | Defending an act as warranted vs. conceding it was wrong while mitigating blame | Self-defense justifies; mistake, accident, or duress excuses. |
+| 5 | Austin’s “No Modification Without Aberration” | Adverbs like “voluntarily” function as trouser-words triggered only by abnormal possibilities | The negative failures excluded (not forced, not accidental) give positive modifiers their working sense. |
+
+---
+
+## 5. Short, Medium & Long Essay Q&As (8 Items)
+
+### [5 Marks · 150–250 words · Unit 1 · Basic] Distinguish between having a primary reason and acting because of that reason in Davidson’s “Actions, Reasons, and Causes.” Why does Davidson introduce Condition C2?
+*Source: Davidson (2001), Actions, Reasons, and Causes, pp. 3–12 · Key Terms: Primary reason, Pro-attitude and belief (Condition C1), Causal requirement (Condition C2), Because argument, Rationalization*
+
+**Answer Outline:**
+1. Define primary reason via Condition C1 (pro-attitude + belief).
+2. Explain why C1 alone cannot distinguish possessing a reason from acting on it.
+3. Show how Condition C2 (“a primary reason for an action is its cause”) supplies the force of “because.”
+4. Note Davidson’s key textual insight: rationalization is a species of causal explanation.
+
+**Model Answer:**
+
+In “Actions, Reasons, and Causes” (2001, pp. 3–19), Donald Davidson argues that an action is intentional under some description only if it is rationalized by a primary reason. Under **Condition C1**, a primary reason R consists of (a) a **pro-attitude** (desire, want, moral conviction, or urge) toward actions of a certain kind, and (b) a **belief** that the action, under that description, belongs to that kind. However, C1 alone only establishes a logical or evaluative fit between R and the action A. A person can possess a perfectly good primary reason R to perform A, actually perform A, and yet *not* perform A *because* of R—for example, she might have two independent reasons for visiting a friend (to return a book and to hear gossip) and act solely out of the second while the first remains causally inert, or perform the movement accidentally. Purely non-causal accounts, which treat rationalization merely as redescribing an action in light of norms or rules, cannot explain this crucial difference between merely *having* a reason and *acting on* it. Therefore, Davidson introduces **Condition C2**: a primary reason for an action is its **cause**. Only by treating rationalization as a species of causal explanation can we account for the explanatory force of the word **“because”** in human action.
+
+> **Examiner's Note:** Award full marks when the candidate clearly pairs C1 (pro-attitude + belief) with the two-reasons / inert-reason illustration to motivate C2 (causation as the meaning of explanatory “because”).
+
+### [20 Marks · 900–1,200 words · Unit 1 · Expert] Critically evaluate Donald Davidson’s Causal Theory of Action. How does he defend causalism against the Logical Connection Argument, how do Danto’s basic actions fit into the structural picture, and how effectively do Julia Tanney (1995) and H.-J. Glock (2014) challenge causalism?
+*Source: Davidson (2001); Danto (1963); Tanney (1995); Glock (2014) · Key Terms: Condition C1 and C2, Logical Connection Argument, Extensional events vs. intensional descriptions, Anomalous monism / strict physical laws, Basic actions (Danto), Deviant causal chains, Normative reasons (Glock / Tanney)*
+
+**Answer Outline:**
+1. Introduction: The mid-century anti-causal consensus vs. Davidson’s causalist turn.
+2. Exposition of Davidson’s C1 + C2 and the “because” argument.
+3. Davidson’s rebuttal of the Logical Connection Argument and the covering-law objection.
+4. Structural anchor: Danto’s regress argument for basic actions and its compatibility/tension with Davidson.
+5. Anti-causalist counteroffensive: Tanney’s critique of the causal “because,” deviant causal chains, and Glock’s normative/fact-based account of reasons.
+6. Critical synthesis: Where causalism survives as a necessary constraint vs. where normativity resists purely mechanical reduction.
+
+**Model Answer:**
+
+### 1. Introduction: The Causal vs. Non-Causal Divide
+Prior to Donald Davidson’s landmark essay “Actions, Reasons, and Causes” (originally 1963; in *Essays on Actions and Events*, 2001, pp. 3–19), neo-Wittgensteinian philosophers largely agreed that explaining an action by citing a reason is fundamentally different from explaining an event by citing a cause. On that orthodoxy, reasons justify, redescribe, or situate conduct within rules and motives, whereas causes are empirical mechanisms linking logically independent events. Davidson inverted this consensus by arguing that **rationalization is a species of causal explanation**.
+
+### 2. Davidson’s Primary-Reason Model and the “Because” Argument
+Davidson builds his theory around two conditions. **Condition C1** states that R is a primary reason why an agent performed action A under description d only if R combines a **pro-attitude** toward actions with property F and a **belief** that A under d has F. One concrete movement (flipping a switch) can fall under several descriptions (turning on the light, illuminating the room, alerting a prowler), being intentional only under the descriptions rationalized by the agent’s belief-desire pair. Yet C1 cannot stand alone. An agent may possess a primary reason R that rationalizes A and still do A for a totally different reason R*, or inadvertently. Non-causalists who stop at rational coherence cannot distinguish merely *having* a reason from *acting because of* it. Hence **Condition C2**: a primary reason for an action must be its **cause**.
+
+### 3. Defending Causalism: The Logical Connection Argument and Covering Laws
+Davidson systematically dismantles the two main anti-causalist objections:
+- **The Logical Connection Argument:** Following Hume, critics (such as Melden) argued that causes and effects must be “separate existences,” whereas a desire (“wanting to flip the switch”) is conceptually tied to its action (“flipping the switch”). Davidson’s decisive reply distinguishes **ontology** from **semantics**: causality is an **extensional** relation holding between concrete events in space-time regardless of how we describe them, whereas logical/analytic connections hold strictly between linguistic descriptions or propositions. Describing an event as “the cause of B” creates a logical link to “B,” yet the underlying event undeniably caused B. Similarly, conceptual ties between desire-descriptions and action-descriptions do not prevent the underlying psychological state/onset from causing the movement.
+- **The Absence of Strict Psychological Laws:** Critics also argued that causation requires strict covering laws, which folk psychology lacks. Davidson replies that a singular causal statement (“R caused A”) entails only that there exists *some* strict law under *some* description—typically a physical or neurophysiological description—even if psychological generalizations remain irreducibly rough and normative (his **anomalous monism**).
+
+### 4. Structural Grounding: Danto’s Basic Actions
+Davidson’s causal picture pairs naturally with Arthur Danto’s analysis in “What We Can Do” (1963, *Journal of Philosophy* 60, 435–445). Whenever we perform a **mediated (non-basic) action** B *by* performing A (turning on the light *by* flipping the switch), the instrumental chain cannot regress infinitely for a finite agent. Danto proves that if we perform any actions at all, there must be **basic actions**—things we do directly without doing any prior action (such as moving a finger or raising an arm). Crucially, Danto rejects treating an internal “act of volition” as an even more basic antecedent mental action, since that would restart the regress. For Davidson, basic bodily movements serve as the core event-particulars whose causal consequences generate downstream action-descriptions.
+
+### 5. The Anti-Causalist Counteroffensive: Tanney (1995) and Glock (2014)
+Contemporary neo-Wittgensteinians mount formidable challenges against Davidson’s synthesis:
+- **Deviant Causal Chains:** Even if a primary reason R genuinely causes movement A, A can fail to be an intentional action if the causal route bypasses agential guidance. In Davidson’s own nervous-climber example, a climber’s desire to drop his partner and belief that letting go will save him unnerve him so severely that his trembling hands involuntarily release the rope. R caused A, yet the climber did *not* let go intentionally. Trying to repair C2 by adding “caused in the right way” risks circularity—smuggling intentional rationality back into the causal condition.
+- **Julia Tanney (“Why Reasons May Not Be Causes,” 1995):** Tanney challenges Davidson’s leap from the explanatory “because” to efficient event-causation. She argues that beliefs and desires are not discrete billiard-ball occurrences pushing muscles; rather, the rational “because” situates an act within an intelligible pattern of commitments, dispositions, and normative accountability. Counterfactual and contextual relevance can distinguish operative reasons from idle ones without collapsing reasons into Humean physical causes.
+- **H.-J. Glock (“Reasons for Action,” 2014):** Glock attacks Davidson’s psychologism about reasons. In ordinary deliberation, my reason for opening an umbrella is the objective fact *that it is raining*, not an introspective belief-state inside my skull. Facts or normative considerations speaking in favor of an action are not dated mental events capable of exerting physical force. Rational explanation appeals to normative grounds recognized by a responsive agent, not mechanical push.
+
+### 6. Critical Synthesis
+Davidson’s reply to the Logical Connection Argument permanently demonstrated that conceptual relations between descriptions do not refute causalism, and his “because” challenge remains pressing whenever an agent acts amidst competing motives. Yet Tanney and Glock expose two genuine vulnerabilities: causalism struggles to specify non-deviant agential control in purely non-normative causal terms, and Davidson’s internalist equation of reasons with mental-state events obscures the normative, fact-involving character of practical deliberation. A complete account of human agency must preserve Davidson’s insight into real-world causal efficacy while acknowledging the irreducibly normative and non-deviant rational structure emphasized by Danto, Tanney, and Glock.
+
+> **Examiner's Note:** A 20-mark script must integrate ALL FOUR Unit 1 readings (Davidson 2001, Danto 1963, Tanney 1995, Glock 2014), accurately reconstruct the Logical Connection reply (extensional events vs. descriptions), and analyze deviant causal chains.
+
+### [5 Marks · 150–250 words · Unit 2 · Intermediate] Explain Wittgenstein’s “subtraction question” in Philosophical Investigations §621 and show how it undermines the volitionalist account of voluntary action.
+*Source: Wittgenstein (1991), Philosophical Investigations, §§611–628 · Key Terms: PI §621 Subtraction Question, Volitionalism / Act of will, Kinaesthetic sensation, PI §615, Surroundings and absence of surprise*
+
+**Answer Outline:**
+1. Quote or accurately paraphrase PI §621.
+2. Identify the volitionalist/Jamesian temptation (inner act of will or kinaesthetic feeling).
+3. State Wittgenstein’s dilemma against inner willing (§§611–615).
+4. Specify what actually distinguishes voluntary action (context, non-surprise, non-observation) without falling into behaviorism.
+
+**Model Answer:**
+
+In *Philosophical Investigations* §621, Ludwig Wittgenstein poses a diagnostic riddle: *“When ‘I raise my arm’, my arm goes up. And the problem arises: what is left over if I subtract the fact that my arm goes up from the fact that I raise my arm?”* Classical empiricists and William James answered that the missing remainder must be an internal mental **act of will** or a distinctive **kinaesthetic sensation** (feeling of innervation) that causes the arm to rise. Wittgenstein dismantles this volitionalist picture across §§611–628. First, if willing were a passive experience that simply occurs, I would be its spectator rather than its agent; conversely, if willing were itself a prior mental action causing the arm to move, we could ask what brings about the willing, generating an infinite regress. Hence his famous dictum in §615: *“Willing, if it is not to be a sort of wishing, must be the action itself.”* Second, no specific muscular sensation or inner effort reliably accompanies everyday voluntary actions like fluent speech or casually lifting one’s hand. Rejecting an inner causal remainder does *not*, however, reduce raising an arm to mere reflex rising. Rather, voluntariness lies in the **surrounding circumstances**, public practices, responsiveness to commands, and the characteristic absence of **observation** and **surprise** (§§627–628).
+
+> **Examiner's Note:** Crucial check: candidates must explicitly deny both the Jamesian inner remainder AND crude behaviorism, grounding voluntariness in surroundings and non-observational non-surprise.
+
+### [10 Marks · 400–600 words · Unit 2 · Advanced] How does Wittgenstein distinguish “cause” from “reason,” and how does this grammatical approach dissolve the traditional controversy between determinism and indeterminism in Cause and Effect (1976) and On the Freedom of Will (1993)?
+*Source: Wittgenstein (1976), Cause and Effect; Wittgenstein (1993), On the Freedom of Will · Key Terms: Intuitive causal awareness, Inductive hypothesis vs. non-inductive reason, Laws of nature vs. compulsion, Predictability vs. coercion, Indeterminism / randomness*
+
+**Answer Outline:**
+1. Contrast Wittgenstein’s primitive causal reaction and empirical hypotheses in Cause and Effect (1976) with first-person reason-giving.
+2. Explain why reasons are non-inductive and normative, whereas causes belong to empirical regularity/tracking.
+3. Diagnose the determinist confusion in On the Freedom of Will (1993): equating natural laws and predictability with external compulsion.
+4. Diagnose the libertarian/indeterminist confusion: mistaking uncaused randomness for freedom.
+5. Conclude how grammatical therapy dissolves the pseudo-dilemma (referencing Scott 1996 / Verheggen 2017).
+
+**Model Answer:**
+
+Across *Cause and Effect: An Intuitive Awareness* (1976, *Philosophia* 6, 409–425) and *On the Freedom of Will* (1993, *Philosophical Occasions*), Ludwig Wittgenstein dissolves both causalism about reasons and the metaphysical stalemate between determinism and indeterminism by examining how our concepts actually work in distinct language-games.
+
+### 1. Cause vs. Reason (*Cause and Effect*, 1976)
+Wittgenstein challenges the purely Humean/Russellian picture of causation as mere inductive generalization over constant conjunctions. He notes that humans exhibit a primitive, non-inductive **“intuitive awareness”** of causes—for instance, immediately turning toward whatever bumped us or pulling back from a burn without testing statistical correlations. Even so, both primitive causal reactions and sophisticated scientific causal claims belong to an empirical, observational language-game: a causal hypothesis about what triggered an event can be verified or falsified by experiment. By sharp contrast, giving a **reason** for an action (as also highlighted by Michael Scott 1996 and Claudine Verheggen 2017, Ch. 1) is neither an inductive conjecture nor an introspective guess about neural causes. An agent possesses non-observational authority to avow her reason, which functions normatively to justify or render her conduct intelligible within shared human practices.
+
+### 2. Dissolving Determinism vs. Indeterminism (*On the Freedom of Will*, 1993)
+This grammatical clarity exposes why the classical free-will debate misfires on both sides:
+- **The Determinist Confusion:** Hard determinists argue that if human actions are governed by laws of nature—and could in principle be predicted by an omniscient scientist—agents are compelled and cannot be free. Wittgenstein points out that this treats **laws of nature** as if they were cosmic policemen or iron chains forcing our hands. In reality, physical laws are descriptive regularities, not coercive forces. Moreover, **predictability does not equal compulsion**: a close friend accurately predicting what dessert I will order does not force me to order it; genuine compulsion involves threats, physical restraint, or irresistible pathology.
+- **The Indeterminist Confusion:** Libertarians who accept the determinist’s faulty equation (“caused = forced”) conclude that free will requires *uncaused*, physically undetermined choices. Wittgenstein counters that an uncaused, arbitrary swerve in decision-making would look like a random spasm or caprice, stripping the agent of intelligible rational ownership rather than conferring freedom.
+
+### 3. Grammatical Dissolution
+By returning words like “free,” “compelled,” “cause,” and “decision” to their everyday contexts, Wittgenstein shows that the determinism–indeterminism dilemma rests on a category confusion between empirical predictability and practical coercion—dissolving the metaphysical paradox rather than picking one flawed pole.
+
+> **Examiner's Note:** Look for precise engagement with BOTH Cause and Effect (primitive causal reaction vs. non-inductive reasons) and On the Freedom of Will (laws ≠ compulsion; randomness ≠ freedom).
+
+### [5 Marks · 150–250 words · Unit 3 · Intermediate] Contrast Donald Davidson’s view of actions as coarse-grained event-particulars with Charles Landesman’s thesis that actions are universals.
+*Source: Davidson (2001), Events as Particulars; Landesman (1969), Actions as Universals · Key Terms: Event-particular, Coarse-grained individuation, Action-universal / Act-type, Instantiation / Performance, Causal efficacy*
+
+**Answer Outline:**
+1. State Davidson’s particularism: actions are concrete, dated, unrepeatable event-particulars falling under many descriptions.
+2. State Landesman’s universalism: actions are repeatable act-types/properties exemplified by concrete performances.
+3. Highlight the central ontological tension: repeating “the same action” vs. serving as dated spatio-temporal causes.
+
+**Model Answer:**
+
+In “Events as Particulars” (2001), Donald Davidson argues that individual actions are **concrete, unrepeatable, dated particulars**—a subclass of physical events occurring at specific times and places. Davidson’s individuation is **coarse-grained**: Jones’s moving his finger, flipping the switch, turning on the light, and alerting the prowler are numerically *one* concrete event-particular picked out by different causal descriptions. Treating actions as particulars allows them to stand directly as relata in singular causal statements (*e1 caused e2*) and as values of bound variables in action-sentences. By contrast, Charles Landesman in “Actions as Universals” (1969, *APQ* 6(3), 247–252) notes that ordinary speech routinely says two different agents—or the same agent on Monday and Tuesday—performed *“the same action”* (e.g., signing a treaty or opening a door). Landesman therefore distinguishes the **action** itself—a repeatable **universal** (act-type or property)—from an individual dated **performance** that exemplifies or instantiates that universal at a time. The core dialectical clash lies in causal and spatio-temporal agency: while Landesman cleanly accounts for shared, repeatable, and commanded act-types, Davidsonians object that abstract universals cannot shatter glass or occur “at noon,” forcing universalists to reintroduce concrete performances for causal explanation.
+
+> **Examiner's Note:** Full credit requires accurately distinguishing Landesman’s “action (universal) vs. performance (instantiation)” from Davidson’s “one coarse-grained event-particular under multiple descriptions.”
+
+### [10 Marks · 400–600 words · Unit 3 · Expert] Examine Helen Steward’s argument that actions are processes rather than events, and explain how David Charles’s distinction between processes (kinēseis) and activities (energeiai) refines the ontology of agency.
+*Source: Steward (2012), Actions as Processes; Charles (2018), Processes, Activities, and Actions · Key Terms: Processes vs. Events, Imperfective paradox, Agential steering / interruption, Kinēsis (telic process), Energeia (atelic activity)*
+
+**Answer Outline:**
+1. Present Steward’s critique of Davidsonian event-particularism.
+2. Reconstruct the imperfective paradox (“was V-ing” without “V-ed”) and ongoing agential control.
+3. Present the event-theorist’s reply (partial completed events) and Steward’s rejoinder.
+4. Introduce David Charles’s (2018) Aristotelian refinement separating processes (kinēseis) from activities (energeiai).
+5. Synthesize how process + activity captures temporal unfolding and teleology.
+
+**Model Answer:**
+
+In “Actions as Processes” (*Philosophical Perspectives* 26(1), 2012, 373–388), Helen Steward challenges the Davidsonian orthodoxy that actions are **events**. For Steward, events (especially accomplishments) are closed, completed wholes that exist only with fixed temporal boundaries. By contrast, human actions are fundamentally **processes**—dynamic, ongoing unfoldings that occur over intervals and can be guided, altered, or interrupted in real time.
+
+### 1. Steward’s Imperfective Paradox Argument
+Steward anchors her ontology in the **imperfective paradox** of progressive aspect: the sentence *“Mary is building a house”* or *“Mary is crossing the street”* can be genuinely true at noon even if Mary is hit by a cyclist at 12:01 and *never* builds the house or crosses the street. Since no completed “house-building event” or “street-crossing event” ever occurred, an event-only ontology struggles to identify what Mary was doing. An event-theorist might reply that Mary completed a shorter event, such as “laying three bricks” or “stepping three paces.” Steward rejoins that reducing her action to those truncated accidental outcomes erases the **teleological unity** and **ongoing agential steering** of what she was actually doing. Only a **process**—which is wholly in progress while underway and vulnerable to interruption before its completion—captures live agency.
+
+### 2. David Charles’s Aristotelian Refinement (2018)
+In “Processes, Activities, and Actions” (2018), David Charles deepens this anti-Davidsonian turn by recovering Aristotle’s crucial tripartite distinctions among **processes (*kinēseis*)**, **activities (*energeiai*)**, and **actions**:
+- **Processes (*kinēseis*):** Goal-directed changes oriented toward an external *telos* or endpoint (such as walking to the market or building a house). A process is essentially *incomplete* while it is going on; once its endpoint is reached, the process ceases.
+- **Activities (*energeiai*):** Atelic doings whose end is internal to their exercise (such as seeing, thinking, enjoying, or living). At every moment that one is thinking or seeing, one has already achieved the activity—it does not await a future finish line to be complete.
+
+### 3. Significance for Action Ontology
+Charles warns against flattening all actions into either instantaneous Davidsonian events or a single uniform mold of incomplete *kinēseis*. Human agency spans both: bodily production and locomotion exhibit processive teleology susceptible to Steward’s interruption cases, whereas contemplative, perceptual, and expressive exercises of rational capacities exhibit the immediate actuality of *energeia*. Together, Steward and Charles shift action ontology from static four-dimensional event-blocks to dynamic, teleologically structured agency.
+
+> **Examiner's Note:** Ensure both Steward’s imperfective paradox and Charles’s exact Aristotle-derived distinction (telic kinēsis vs. complete-at-every-instant energeia) are sharply articulated.
+
+### [5 Marks · 150–250 words · Unit 4 · Basic] Distinguish between a “justification” and an “excuse” in J. L. Austin’s “A Plea for Excuses,” and explain the meaning of his principle “no modification without aberration.”
+*Source: Austin (1970), A Plea for Excuses, Philosophical Papers, pp. 175–204 · Key Terms: Justification, Excuse, No modification without aberration, Trouser-word, Mistake vs. accident*
+
+**Answer Outline:**
+1. Contrast justification (accepting responsibility, defending the act as right/permissible) with excuse (admitting the act was bad, mitigating/denying responsibility).
+2. Illustrate briefly (e.g., self-defense vs. mistake/accident).
+3. Explain “no modification without aberration” and the trouser-word function of adverbs like “voluntarily.”
+
+**Model Answer:**
+
+In “A Plea for Excuses” (1970, *Philosophical Papers*, pp. 175–204), J. L. Austin argues that studying breakdowns of action reveals more about human agency than abstract speculation about “freedom.” He begins by separating **justifications** from **excuses**. In a **justification**, an agent accepts full responsibility for doing A and argues that, under the circumstances, doing A was right, good, or permissible (for example, killing an attacker in genuine self-defense). In an **excuse**, by contrast, the agent concedes that doing A was bad, wrong, or undesirable, yet denies or mitigates responsibility by pleading that she acted unwillingly, *by mistake* (misidentifying the target), *by accident* (a mishap in execution), *inadvertently*, or under duress. Closely tied to this is Austin’s principle **“no modification without aberration”**: in ordinary English, we do not add modifiers like *“voluntarily”* or *“intentionally”* to normal everyday acts (“I sat down at my desk voluntarily”) unless some abnormality, suspicion, or possible excuse is in view. Consequently, terms like “voluntarily” behave as **trouser-words**—their working meaning is governed negatively by the specific aberrations (force, reflex, mistake, accident) they exclude, rather than by naming a hidden inner mental act of volition.
+
+> **Examiner's Note:** Reward clear preservation of the justification/excuse polarity and accurate explanation of trouser-words under “no modification without aberration.”
+
+### [20 Marks · 900–1,200 words · Unit 4 · Advanced] “Does the semantic analysis of action-verbs and adverbs hold the key to ontology?” Critically examine Davidson’s existential event-quantification in “Logical Form of Action-Sentences,” the extension/intension asymmetry of intentional modifiers, and J. L. Austin’s ordinary-language challenge in “A Plea for Excuses.”
+*Source: Davidson (2001), Logical Form of Action Sentences; Austin (1970), A Plea for Excuses · Key Terms: Variable polyadicity, Existential event quantification (∃e), Adverb-dropping / Conjunction elimination, Extension vs. Intension, Referential opacity, No modification without aberration, Trouser-words*
+
+**Answer Outline:**
+1. Introduction: The linguistic turn in action theory—using verb/adverb semantics to adjudicate action ontology.
+2. Davidson’s logical puzzle: adverb-dropping entailments and the failure of fused predicates or variable polyadicity.
+3. Davidson’s event-quantification solution (∃e) and Quinean ontological commitment to event-particulars.
+4. The Extension vs. Intension boundary: why extensional adverbs attach transparently to e whereas “intentionally” creates referential opacity.
+5. Austin’s ordinary-language counter-perspective: “A Plea for Excuses,” justification vs. excuse, mistake vs. accident, and “no modification without aberration.”
+6. Evaluation: What semantics succeeds in proving about event-ontology vs. why bare extensional events cannot exhaust human action-identity.
+
+**Model Answer:**
+
+### 1. Introduction: From Grammar to Ontology
+A central question of DSE 60 (Unit 4 and Learning Outcomes 3–4) is whether dissecting the logical and ordinary grammar of action-verbs and adverbs unlocks the metaphysical nature of human actions. Donald Davidson answers emphatically yes through formal truth-conditional semantics, whereas J. L. Austin cautions that real-world action-modifiers obey nuanced pragmatic and normative asymmetries that resist flat formal reduction.
+
+### 2. Davidson’s Semantic Puzzle: Adverb-Dropping and Variable Polyadicity
+Consider the inference from *(1) “Jones buttered the toast slowly, in the bathroom, with a knife, at midnight”* to *(2) “Jones buttered the toast slowly”* and *(3) “Jones buttered the toast.”* Clearly (1) logically entails (2) and (3). Yet naive first-order predicate logic cannot validate this simple inference:
+- If we fuse the adverbs into the verb as a brand-new primitive predicate—`ButteredSlowlyInBathroom(Jones, toast)`—it bears no formal logical link to `Buttered(Jones, toast)`, blocking valid deduction.
+- If instead we expand the verb’s argument places to accommodate modifiers—`Buttered(Jones, toast, manner, place, instrument, time)`—we confront **variable polyadicity**. Because English permits an indefinitely large number of adverbial modifiers, the verb has no fixed arity, and dropping argument slots is not a valid rule in classical predicate logic.
+
+### 3. Davidson’s Solution: Existential Event Quantification (∃e)
+In “The Logical Form of Action Sentences” (2001), Davidson solves variable polyadicity by treating action-verbs as containing an implicit existential quantifier over **events**:
+`∃e (Buttered(Jones, toast, e) ∧ Slowly(e) ∧ In(bathroom, e) ∧ With(knife, e) ∧ At(midnight, e))`.
+Every extensional adverbial modifier becomes a separate conjunct predicated of the single concrete event *e*. Immediately, **adverb-dropping** reduces to standard **conjunction elimination (`A ∧ B ⊢ A`)**. Crucially, this semantic exercise carries direct ontological weight: following Quine’s maxim (“to be is to be the value of a bound variable”), validating everyday adverbial inferences *commits* us to an ontology of concrete, unrepeatable **event-particulars**—forging the direct bridge between Unit 4 semantics and Unit 3 ontology.
+
+### 4. Extension and Intension of Action-Words: The Limits of Transparency
+Yet not all adverbs behave like “in the bathroom” or “at midnight.” Suppose Jones’s flipping the switch is numerically identical with Jones’s alerting the prowler (one event *e*). Replacing “flipped the switch” with “alerted the prowler” in *“Jones flipped the switch at midnight”* preserves truth: **extensional** modifiers apply transparently to the concrete event *e* regardless of description. By contrast, consider **“intentionally”** or **“deliberately”**: *“Jones flipped the switch intentionally”* is TRUE, whereas *“Jones alerted the prowler intentionally”* is FALSE! Thus, intentionality modifiers create **intensional (referentially opaque)** contexts. They cannot be modeled as simple predicates `Intentionally(e)` of a bare event; they evaluate the event *under a description* linked to the agent’s beliefs and pro-attitudes. (This also illuminates DSE 60’s *Rashomon* exercise: one physical encounter yields competing action-identities depending on the intentional descriptions and sense-framings invoked.) Consequently, as Learning Outcome 4 underscores, humanly meaningful action-identity cannot be divorced entirely from intentional description and adverbial modality.
+
+### 5. J. L. Austin’s Ordinary-Language Challenge (*A Plea for Excuses*, 1970)
+While Davidson uses formal logic to uncover event-variables, J. L. Austin’s “A Plea for Excuses” (1970, *Philosophical Papers*, pp. 175–204) mines ordinary speech to show that action-adverbs are far richer—and less uniform—than truth-functional conjuncts:
+- **Justifications vs. Excuses:** Justifications accept responsibility while defending the act as warranted; excuses admit the act was bad while mitigating culpability.
+- **Fine-Grained Adverbial Breakdowns:** Austin’s donkey example separates *“by mistake”* (aiming at your neighbor’s donkey thinking it is yours—an error in identification) from *“by accident”* (aiming at yours and hitting his when the gun slips or the donkey moves—a mishap in execution). Likewise, acting *intentionally*, *deliberately*, and *on purpose* diagnose distinct facets of attention, planning, and care.
+- **“No Modification Without Aberration” & Trouser-Words:** In everyday life, we do not say “I walked voluntarily” unless something suspect or aberrant prompts the qualification. Modifiers like “voluntarily” act as **trouser-words**: their content comes negatively from the abnormal failures (duress, reflex, mistake, accident) they rule out, undermining philosophical myths that every normal action contains a uniform inner state or property called “voluntariness.”
+
+### 6. Critical Synthesis
+Does the semantic analysis of verbs and adverbs hold the key to ontology? Davidson proves that formal semantics powerfully motivates an ontology of concrete events for *extensional* modification and causal reporting. However, both the intensional opacity of “intentionally” and Austin’s excavation of excuses show that semantics does *not* reveal bare, description-free actions that capture everything meant by human agency. Formal event-quantification maps the extensional skeleton of happenings, while intensional descriptions and Austinian adverbial distinctions chart the normative, epistemic, and responsible flesh of human action.
+
+> **Examiner's Note:** Top-tier essays must move seamlessly through all three stages: (1) Davidson’s variable polyadicity and ∃e conjunction elimination, (2) extensional transparency vs. intensional opacity under co-referential descriptions, and (3) Austin’s justification/excuse, mistake/accident, and “no modification without aberration” critique.
