@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Why do people in Beijing, Tokyo, and Seoul often approach nature, family duties, and personal calm differently from Western textbooks? This course invites you into the living philosophical traditions of China, Japan, and Korea—not as museum relics, but as practical ways of making sense of a good life. Starting in ancient China, you will meet Confucius’s vision of building character through everyday manners and care, alongside Daoism’s quiet art of flowing with nature instead of forcing control. Moving to Japan, you will explore Shintō awe toward the sacred in forests and rivers, Zen’s sudden shock beyond overthinking, and modern Kyoto thinkers on pure experience. In Korea, you will see how scholars blended Buddhist unity of mind with fierce debates over human emotions. Finally, we bring these East Asian ideas into dialogue with modern life and Western individualism.',
+    simpleOverviewHi:
+      'बीजिंग, टोक्यो और सियोल के लोग प्रकृति, पारिवारिक कर्तव्यों और मन की शांति को अक्सर पश्चिमी किताबों से अलग ढंग से क्यों देखते हैं? यह कोर्स आपको चीन, जापान और कोरिया की जीवित दार्शनिक परंपराओं में ले जाता है—संग्रहालय की पुरानी चीज़ों की तरह नहीं, बल्कि अच्छा जीवन जीने के व्यावहारिक तरीकों के रूप में। प्राचीन चीन से शुरुआत करके आप Confucius के रोज़मर्रा के संस्कार (Lǐ) और दया (Rén) से चरित्र निर्माण और Daoism की सहजता (Wúwéi) से मिलते हैं। फिर जापान में Shintō की प्रकृति में पवित्रता (Kami), Zen की अचानक जागृति (Satori) और Kyoto School का शुद्ध अनुभव आता है। कोरिया में आप बौद्ध एकता (Ilsim) और मानवीय भावनाओं पर चली बड़ी बहसों को समझते हैं, और अंत में पूर्वी एशियाई सोच की तुलना आधुनिक पश्चिमी व्यक्तिवाद से करते हैं।',
     whatIsIt:
       '**Introduction to Asian Philosophies: Chinese, Japanese and Korean (`DU GE 5`, 4 Credits, New in NEP 2025–26)** offers a rigorous comparative gateway into the three major philosophical traditions of East Asia (contextualized alongside **D. E. Osto 2017, pp. 1–6**). Rather than treating East Asian thought as detached mysticism or passive etiquette, this paper investigates how Chinese, Japanese, and Korean thinkers forged systematic philosophies of moral self-cultivation, natural cosmology, non-dual consciousness, aesthetic discipline, and relational politics.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Explores the three foundational pillars of Chinese philosophical thought: **(1) Classical Confucianism** in *The Analects* (**Confucius & Arthur Waley 1938**: Book 3 Ch. 12, Book 4 Chs. 2 & 30, Book 12 Ch. 1, Book 15 Ch. 24) centering on *ren* (humaneness), *li* (ritual propriety), and *shu* (reciprocity); **(2) Classical Daoism** in *Dao De Jing* (**Laozi & Stephen Mitchell 2009**: *wu wei* Chs. 2, 3, 37; naturalism *ziran* Chs. 25, 39); and **(3) Song–Ming Neo-Confucianism** (**Wing-Tsit Chan 1963**: **Zhu Xi** pp. 588–616 on *li–qi* and *gewu* vs. **Wang Yangming** pp. 659–677 on *xin ji li* and *zhi xing he yi*).',
       simpleIntro:
         'What holds a society together when laws and punishments are not enough? Ancient Chinese thinkers answered with two strikingly different visions. Confucius looked closely at family love, respectful habits (lǐ, everyday ritual), and sincere empathy (rén, humaneness), arguing that good people are shaped from the inside out. Daoist sages like Laozi stepped back into mountains and rivers, urging us to drop rigid striving and act smoothly in tune with nature’s grain (wúwéi, effortless action). Later Neo-Confucian thinkers Zhu Xi and Wang Yangming argued over whether moral wisdom comes from studying things outside or awakening our own mind.',
+      simpleIntroHi:
+        'जब केवल कानून और सज़ा समाज को बांधने के लिए काफी न हों, तो लोगों को अंदर से अच्छा कैसे बनाया जाए? प्राचीन चीनी विचारकों ने इसके दो बेहद अलग जवाब दिए। Confucius ने पारिवारिक प्रेम, सम्मानजनक आदतों (Lǐ) और सच्ची सहानुभूति (Rén) पर ज़ोर दिया, जबकि Laozi जैसे Daoist संतों ने पहाड़ों और नदियों से सीखकर ज़बरदस्ती नियंत्रण छोड़ने और प्रकृति की लय के साथ बहने (Wúwéi) की सलाह दी। बाद में Neo-Confucian विचारक Zhu Xi और Wang Yangming इस बात पर भिड़े कि नैतिक ज्ञान बाहर की चीज़ें पढ़ने से आता है या अपने ही मन को जगाने से।',
       readingGuides: [
         {
           citation: 'Confucius (tr. Waley, 1938), The Analects (Selected Chapters)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Confucius teaches that becoming a truly decent human being starts in ordinary daily habits, not lofty speeches. Through humaneness (rén, genuine care for others), respectful ritual (lǐ, thoughtful manners and ceremony), and reciprocity (shù, never doing to others what you would hate yourself), self-discipline turns into social harmony.',
           deepInsight:
             'These core chapters of the Analects present moral cultivation as an embodied, relational practice rather than rule-following abstraction. Ritual propriety (lǐ) disciplines egoistic impulse so that humaneness (rén) becomes second nature (keji fuli), while reciprocity (shù) anchors an extendable ethics of empathetic role-taking across family and political life.',
+          simpleTakeawayHi:
+            'Confucius सिखाते हैं कि एक सच्चा और सज्जन इंसान बनना बड़े-बड़े भाषणों से नहीं, बल्कि रोज़मर्रा की छोटी आदतों से शुरू होता है। दूसरों के प्रति सच्ची करुणा (Rén), सोच-समझकर निभाया गया शिष्टाचार व संस्कार (Lǐ), और सहानुभूति (Shù—जो खुद के लिए बुरा लगे वह दूसरों के साथ न करना) मिलकर अंदरूनी अनुशासन को सामाजिक शांति में बदल देते हैं।',
+          deepInsightHi:
+            'Analects के ये मुख्य अध्याय नैतिक साधना को किसी अमूर्त नियम-पालन के बजाय एक Embodied, Relational Practice के रूप में पेश करते हैं। Lǐ स्वार्थी आवेगों को अनुशासित करता है ताकि Rén स्वभाव बन जाए (Keji fuli), और Shù परिवार व राजनीति तक फैली सहानुभूति की नींव रखता है।',
         },
         {
           citation: 'Laozi (tr. Mitchell, 2009), Dao De Jing (Selected Chapters on Wu Wei & Naturalism)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Think of trying to force tangled hair with brute strength versus gently combing it loose, or swimming against a river versus floating with its current. The Dao De Jing calls this effortless, unforced responsiveness wúwéi, rooted in naturalness (zìrán, things unfolding on their own). Letting go of noisy ego-driven control often achieves more than anxious pushing.',
           deepInsight:
             'These chapters articulate Daoist cosmology and political quietism around the Dao (the unnameable Way), zìrán (spontaneous self-so-ness), and wúwéi (non-coercive action). By exposing how rigid moral labels and artificial interventions generate rebound effects, Laozi offers a corrective both to Confucian institutionalism and to instrumental domination over nature.',
+          simpleTakeawayHi:
+            'उलझे हुए बालों को ताकत से खींचने के बजाय धीरे से सुलझाने या नदी की धार से लड़ने के बजाय उसके साथ बहने की सोचिए। Dao De Jing इसी बिना ज़ोर-ज़बरदस्ती की सहज कार्यशैली को Wúwéi कहता है, जिसकी जड़ें Zìrán (चीज़ों का अपने आप स्वाभाविक रूप से खिलना) में हैं। शोर मचाने वाले अहंकारी नियंत्रण को छोड़ने से अक्सर ज़्यादा काम सधता है।',
+          deepInsightHi:
+            'ये अध्याय Dao (अनाम मार्ग), Zìrán (Spontaneous self-so-ness) और Wúwéi (Non-coercive action) के इर्द-गिर्द Daoist विश्वदृष्टि और राजनीतिक सहजता को गढ़ते हैं। Laozi दिखाते हैं कि कठोर नैतिक लेबल और कृत्रिम हस्तक्षेप कैसे उल्टे नतीजे पैदा करते हैं।',
         },
         {
           citation: 'Chan (1963), A Source Book in Chinese Philosophy (Zhu Xi & Wang Yangming)',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'Suppose you want to become genuinely honest: do you first read widely and examine the world outside, or look straight into your own conscience? Zhu Xi argued we must steadily investigate patterns in things (géwù) to clarify moral order, while Wang Yangming insisted your own mind already contains moral pattern—true knowing and acting happen together at once.',
           deepInsight:
             'Chan’s selections capture the defining epistemological and metaphysical schism of Neo-Confucianism. Zhu Xi’s dualism of lǐ (organizing principle) and qì (vital matter) demands gradual empirical-textual "investigation of things," whereas Wang Yangming’s School of Mind (xīn jí lǐ) collapses knowing and acting into a single intuitive unity (zhīxíng héyī).',
+          simpleTakeawayHi:
+            'मान लीजिए आप सच में ईमानदार बनना चाहते हैं: क्या इसके लिए पहले बाहर की दुनिया और किताबों का गहरा अध्ययन करना होगा, या सीधे अपने ही अंतर्मन में झांकना होगा? Zhu Xi ने कहा कि नैतिक व्यवस्था को समझने के लिए बाहर की चीज़ों की लगातार जांच (Géwù) ज़रूरी है, जबकि Wang Yangming ने ज़ोर दिया कि आपका मन खुद ही सिद्धांत है—सच्चा जानना और करना एक ही पल में साथ होता है।',
+          deepInsightHi:
+            'Chan के चयन Neo-Confucianism की सबसे बड़ी ज्ञानमीमांसीय और तत्वमीमांसीय दरार को सामने लाते हैं। Zhu Xi का Lǐ (सिद्धांत) और Qì (ऊर्जा/पदार्थ) का द्वैत क्रमिक अध्ययन (Investigation of Things) मांगता है, जबकि Wang Yangming का School of Mind (Xīn jí lǐ) ज्ञान और कर्म को एक सहज एकता (Zhīxíng héyī) में समेट देता है।',
         },
       ],
       concepts: [
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Confucian Moral Cultivation: Ren (Humaneness), Li (Ritual Propriety) & Shu (Reciprocity)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'किसी बेहतरीन जैज़ बैंड या शास्त्रीय नृत्य की तरह, अगर तय कदम (Lǐ / Ritual Propriety) न हों तो कलाकार टकरा जाएंगे, और अगर दिल की गर्माहट (Rén / Humaneness) न हो तो नृत्य सिर्फ दिखावा रह जाएगा। Confucius (Analects 12.1, 3.12, 4.2, 15.24) इन्हीं दोनों को और Shù (सहानुभूतिपूर्ण पारस्परिकता—Silver Rule) को जोड़कर समाज की अराजकता दूर करने का रास्ता बताते हैं।',
+          simpleDeepHi:
+            'Waley (1938) के अनुवाद में यह कड़ी साफ दिखती है: 12.1 में खुद पर काबू करके Lǐ पर लौटना Rén बनता है; 3.12 में पुरखों को ऐसे अर्पण करना मानो वे सच में मौजूद हों (Sincere Presence); और 15.24 का Shù दूसरों की जगह खुद को रखकर व्यवहार करने का सार्वभौमिक नैतिक सूत्र है।',
           layer1_whatIsIt:
             'In *The Analects* (**Confucius & Waley 1938**), moral excellence is not obedience to abstract legal commands issued from on high; it is lifelong self-cultivation grounded in **ren** (humaneness, benevolence, or “Goodness” in Waley’s rendering), **li** (ritual propriety, sacred and social choreography), and **shu** (sympathetic reciprocity). Together, these virtues turn raw impulse into a harmonized, humane person (*junzi*) capable of sustaining families and states without coercion.',
           layer2_whyItMattersAndAnalogy:
@@ -107,6 +127,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Daoist Naturalism (Ziran) & Effortless Action (Wu Wei) in the Dao De Jing',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'नदी के तेज़ बहाव के खिलाफ तैरने की बजाय उसकी धार को पढ़कर साथ बहना, या लकड़ी को उसके रेशों की दिशा में काटना—यही Dao De Jing का Wúwéi है। Laozi कहते हैं कि जब समाज बहुत ज़्यादा ज़ोर-ज़बरदस्ती (You wei) और कड़े नियम थोपता है, तो उलटे लालच और बगावत पैदा होते हैं। इसके बजाय Zìrán (प्रकृति की स्वाभाविक गति) के साथ चलना ही सच्चा कौशल है।',
+          simpleDeepHi:
+            'Mitchell (2009) के चुने हुए अध्यायों में: Ch. 2 दिखाता है कि सुंदरता तय करते ही कुरूपता पैदा होती है, इसलिए ऋषि बिना दखल के काम करता है; Ch. 3 और 37 शासन में Wúwéi से शांति लाते हैं; और Ch. 25 व 39 स्पष्ट करते हैं कि Dao किसी बाहरी आदेश के बजाय खुद Zìrán का ही अनुसरण करता है।',
           layer1_whatIsIt:
             'In the **Dao De Jing** (**Laozi & Mitchell 2009**), **Dao** (“the Way”) is the unnameable, spontaneous source and rhythm of all existence. Against moralizing social engineering, Daoism champions **ziran** (“self-so” / naturalness, Chs. 25 & 39) and **wu wei** (“non-coercive, effortless action,” Chs. 2, 3 & 37)—acting in seamless alignment with natural processes rather than forcing reality through egoistic ambition or rigid control.',
           layer2_whyItMattersAndAnalogy:
@@ -124,6 +148,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Neo-Confucian Synthesis & Schism: Zhu Xi (Li–Qi & Gewu) vs. Wang Yangming (Xin Ji Li & Zhi Xing He Yi)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'कल्पना कीजिए एक अच्छा सर्जन बनना हो: Zhu Xi कहेंगे पहले शरीर रचना की किताबें पढ़ें और कई केस देखें (Gewu), तब धीरे-धीरे दिमाग में पूरा सिद्धांत (Li) साफ होगा। लेकिन Wang Yangming कहेंगे कि अच्छाई किताबों में नहीं, आपके अपने दिल-दिमाग (Xin ji li) में पहले से मौजूद है—जैसे किसी बदबू को सूंघते ही आप नाक सिकोड़ते हैं, वैसे ही सच्चा ज्ञान और कर्म एक साथ (Zhi xing he yi) होते हैं।',
+          simpleDeepHi:
+            'Wing-Tsit Chan (1963) इन दोनों Song–Ming महानायकों का सिस्टम दिखाते हैं: Zhu Xi (Lixue) के लिए हर चीज़ Li (निराकार पैटर्न) और Qi (भौतिक जीवन-शक्ति) से बनती है; जबकि Wang Yangming बाहरी बौद्धिक खोज को अधूरा मानकर भीतर के जन्मजात नैतिक ज्ञान (Liangzhi) को जगाने पर बल देते हैं।',
           layer1_whatIsIt:
             'During the Song and Ming dynasties, Neo-Confucians met the metaphysical challenge of Buddhism and Daoism by giving Confucian ethics a rigorous cosmological foundation (**Wing-Tsit Chan 1963**). Yet two rival titans emerged: **Zhu Xi (1130–1200, *Lixue* / School of Principle, Chan pp. 588–616)** argued that objective **li** (Principle) structures **qi** (vital material force) and must be studied externally through **gewu** (*investigation of things*); **Wang Yangming (1472–1529, *Xinxue* / School of Mind, Chan pp. 659–677)** countered that **mind itself is Principle (*xin ji li*)** and **knowledge and action are inherently unified (*zhi xing he yi*)**.',
           layer2_whyItMattersAndAnalogy:
@@ -232,6 +260,8 @@ const suite: CourseStudySuite = {
         'Examines four intertwined currents shaping Japanese philosophical identity: **(1) Zen Buddhism** (*kōans* and *satori* awakening in **D. T. Suzuki 1996**, pp. 85–110); **(2) Shintōism** (*kami*, purity, and internal relational harmony in **Thomas P. Kasulis 2017**, pp. 25–45); **(3) Bushidō Ethics** (*rectitude/justice*, *courage*, and *benevolence* in **Nitobe Inazō 2005**, pp. 17–40); and **(4) The Kyoto School** (**Nishida Kitarō’s** pure experience, *basho*, and absolute nothingness *zettai mu*).',
       simpleIntro:
         'Walk beneath a wooden gate into a quiet Japanese shrine, watch a tea master pour hot water with total focus, or ponder a puzzling Zen riddle—Japanese philosophy lives inside concrete experiences as much as books. This unit introduces Shintō reverence for kami (sacred presences felt inside wind, stones, and ancestors), the samurai ethic of Bushidō balancing justice with tenderness, and Zen Buddhism’s push to shatter stiff mental habits through sudden insight (satori). Together, these traditions show how calm presence, loyalty, and respect for the natural world shape Japanese thought.',
+      simpleIntroHi:
+        'लकड़ी के एक शांत जापानी मंदिर (Shrine) के द्वार से अंदर कदम रखिए, किसी चाय के उस्ताद को पूरे ध्यान से गर्म पानी डालते देखिए, या एक पहेली जैसी Zen पहेली (Kōan) पर सिर खुजाइए—जापानी दर्शन किताबों के साथ-साथ सीधे जीवन के अनुभव में बसता है। यह यूनिट Shintō की उस दृष्टि से जोड़ती है जो हवा, पत्थरों और पूर्वजों में पवित्र ऊर्जा (Kami) देखती है; फिर समुराई नैतिकता Bushidō जो न्याय और करुणा को मिलाती है; और आखिर में Zen Buddhism जो अचानक जागृति (Satori) से जमे हुए विचारों को तोड़ती है।',
       readingGuides: [
         {
           citation: 'Nitobe Inazō (2005), Bushidō: The Soul of Japan (Chs. on Rectitude, Courage & Benevolence)',
@@ -239,6 +269,10 @@ const suite: CourseStudySuite = {
             'Movies often reduce the samurai to sword fights, yet Nitobe portrays Bushidō as a demanding inner moral code. True courage is not reckless anger; it is staying steady when doing right costs you dearly. And strength without tenderness turns brutal, which is why Nitobe pairs strict justice (giri/rectitude) with genuine distress for the suffering of others.',
           deepInsight:
             'Nitobe translates Edo-period warrior ethos into comparative modern vocabulary for Western readers, framing rectitude, courage, and benevolence as an integrated Confucian-Zen-Shintō virtue triad. Though historically romanticized for Meiji nation-building, the text reveals how Japanese ethics subordinated physical bravery to moral discernment and compassionate restraint.',
+          simpleTakeawayHi:
+            'फिल्में अक्सर समुराई योद्धाओं को सिर्फ तलवारबाज़ी तक सीमित कर देती हैं, लेकिन Nitobe Inazō Bushidō को एक सख्त भीतरी नैतिक संहिता के रूप में दिखाते हैं। असली साहस (Yū) बेवकूफी भरा गुस्सा नहीं है, बल्कि सही काम की कीमत चुकाते हुए भी शांत रहना है। और दया के बिना ताकत क्रूर हो जाती है, इसलिए Nitobe कड़े न्याय (Gi/Rectitude) को दूसरों के दुख के लिए सच्ची करुणा (Jin) से जोड़ते हैं।',
+          deepInsightHi:
+            'Nitobe आधुनिक पाठकों के लिए Edo-कालीन योद्धा नैतिकता को तुलनात्मक शब्दावली में ढालते हैं, जहां Rectitude, Courage और Benevolence एक समन्वित Confucian-Zen-Shintō सद्गुण त्रयी बनाते हैं। वे दिखाते हैं कि शारीरिक वीरता कैसे नैतिक विवेक और करुणामय संयम के अधीन थी।',
         },
         {
           citation: 'Kasulis (2017), Engaging Japanese Philosophy (Kami & Harmony)',
@@ -246,6 +280,10 @@ const suite: CourseStudySuite = {
             'In Western thought, sacredness often sits far above the world, yet Shintō senses kami—awesomeness or living spiritual vitality—right inside an ancient cedar tree, a mountain waterfall, or a clean hearth. Kasulis explains that harmony in Japan is not sameness; it is internal connectedness, where humans, spirits, and nature belong inside one shared whole.',
           deepInsight:
             'Kasulis analyzes Shintō through what he terms "holographic" or internal relationality: kami are not transcendent creators outside nature, but awe-inspiring focal points within an interconnected field. Purity, pollution, and harmony (wa) operate as ontological-aesthetic alignments that restore seamless belonging between community and environment.',
+          simpleTakeawayHi:
+            'पश्चिमी सोच में ईश्वर अक्सर दुनिया से कहीं ऊपर आसमान में रहता है, लेकिन Shintō किसी पुराने देवदार के पेड़, पहाड़ी झरने या साफ-सुथरे आंगन के भीतर ही Kami—यानी विस्मय और जीवंत आध्यात्मिक ऊर्जा—को महसूस करता है। Kasulis समझाते हैं कि जापान में Harmony का मतलब एक जैसा बन जाना नहीं, बल्कि गहरा भीतरी जुड़ाव (Internal Connectedness) है।',
+          deepInsightHi:
+            'Kasulis Shintō का विश्लेषण "Holographic" या Internal Relationality के जरिए करते हैं: Kami प्रकृति से बाहर कोई सृष्टिकर्ता नहीं, बल्कि आपस में जुड़े क्षेत्र के अद्भुत केंद्र बिंदु हैं। शुद्धि (Kiyome), अशुद्धि (Kegare) और Harmony (Wa) समुदाय व पर्यावरण के बीच सहज संतुलन बहाल करते हैं।',
         },
         {
           citation: 'Suzuki (1996), An Introduction to Zen Buddhism (Kōans & Satori)',
@@ -253,6 +291,10 @@ const suite: CourseStudySuite = {
             '"What is the sound of one hand clapping?" A Zen kōan is not a trick trivia question—it is a crowbar built to pry open a mind stuck in endless overthinking. Suzuki explains how wrestling with a kōan wears out purely verbal logic until the mind snaps into satori: a sudden, crystal-clear direct experience of life right as it is.',
           deepInsight:
             'Suzuki presents Zen epistemology as a radical break from conceptual dualism and discursive intellect. Through kōan practice, the practitioner exhausts subject-object calculation until satori—an immediate, non-dual awakening—reframes ordinary perception, preparing the conceptual ground later systematized by Nishida Kitarō’s Kyoto School.',
+          simpleTakeawayHi:
+            '"एक हाथ की ताली की आवाज़ कैसी होती है?" एक Zen Kōan कोई मज़ाक या पहेली प्रतियोगिता नहीं है—यह ज़रूरत से ज़्यादा सोचने में फंसे दिमाग को तोड़ने का औज़ार है। D. T. Suzuki समझाते हैं कि किसी Kōan से जूझते हुए जब केवल शब्दों वाला तर्क थक जाता है, तब मन अचानक Satori में खुल जाता है—यानी जीवन को ठीक वैसे ही देखने का सीधा अनुभव जैसा वह अभी है।',
+          deepInsightHi:
+            'Suzuki Zen ज्ञानमीमांसा को वैचारिक द्वैत (Conceptual Dualism) से एक कट्टर अलगाव के रूप में पेश करते हैं। Kōan अभ्यास के ज़रिए साधक Subject–Object के हिसाब-किताब को थका देता है, जिससे Satori (सीधी अद्वैत जागृति) संभव होती है—और यही जमीन बाद में Nishida Kitarō के Kyoto School की बुनियाद बनी।',
         },
       ],
       concepts: [
@@ -260,6 +302,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Shintō Cosmology: Kami, Purity, and Holographic Harmony (Kasulis 2017)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Thomas P. Kasulis (2017) इस पश्चिमी गलतफहमी को दूर करते हैं कि Shintō के Kami कोई आसमान में बैठे बहुदेववादी देवता हैं। Kami वह विस्मयकारी जीवन-ऊर्जा है जो पहाड़ों, नदियों, पेड़ों और पूर्वजों में झलकती है। बाहर से जंगल को सिर्फ लकड़ी समझने के बजाय, Shintō मानता है कि हम खुद एक ऐसे "Holographic Field" के अंदर हैं जहां हमारा मन (Kokoro) और प्रकृति एक साथ जुड़े हैं।',
+          simpleDeepHi:
+            'Motoori Norinaga का हवाला देते हुए Kasulis दिखाते हैं कि Shintō में बाहरी रिश्ते (External Relation) नहीं बल्कि भीतरी जुड़ाव (Internal/Holographic Relation) काम करता है। इसलिए गंदगी या अशुद्धि (Kegare) को हटाकर पवित्रता (Kiyome) लाना पूरे पर्यावरण और समाज की Harmony (Wa) को ठीक करने की प्रक्रिया है।',
           layer1_whatIsIt:
             'In **Engaging Japanese Philosophy (2017, pp. 25–45)**, **Thomas P. Kasulis** dismantles the Western misconception that Shintō **kami** are merely polytheistic “gods” living up in the sky. Rather, *kami* denotes a numinous, awe-evoking vitality encountered *within* sacred phenomena—ancient trees, mountains, waterfalls, ancestors, and remarkable human moments—where reality is bound together by **internal relationality** and **harmony** (*wa*).',
           layer2_whyItMattersAndAnalogy:
@@ -277,6 +323,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Zen Epistemology (Kōans & Satori, Suzuki 1996) and Bushidō Moral Triad (Nitobe 2005)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'जब Zen गुरु पूछते हैं "एक हाथ की ताली की आवाज़ क्या है?", तो वे दिमाग के उस कंप्यूटर को रीसेट कर रहे होते हैं जो हर चीज़ को "मैं बनाम तुम" या "सही बनाम गलत" में बांटता रहता है—ताकि अचानक Satori (सीधा आत्म-बोध) चमक सके। वहीं Nitobe Inazō (2005) के Bushidō में एक सच्चा योद्धा तीन गुणों पर चलता है: Gi (सटीक न्याय/ईमानदारी), Yū (शांत साहस और धैर्य), और Jin (दूसरों के दर्द के प्रति कोमल करुणा)।',
+          simpleDeepHi:
+            'Suzuki (1996) में Kōan कोई तार्किक पहेली नहीं बल्कि एक "Public Case" है जो द्विआधारी बुद्धि को तोड़कर Kenshō/Satori तक ले जाता है। Nitobe (2005) में यह भीतरी अनुशासन नैतिक बनता है, जहां Jin (मेहरबानी/करुणा) बिना किसी कमज़ोरी के Yoद्धा की ताकत को मानवीय बनाती है।',
           layer1_whatIsIt:
             'Unit 2 pairs two classic pillars of Japanese spiritual and ethical culture: **(1) Zen Buddhism** in **D. T. Suzuki (1996, pp. 85–110)**, where baffling **kōans** (*public Zen cases*) break the grip of dualistic conceptual thought to trigger **satori** (*sudden intuitive enlightenment*); and **(2) Bushidō** in **Nitobe Inazō (2005, pp. 17–40)**, the samurai moral code centered on **Rectitude/Justice (*gi*)**, **Courage (*yū*)**, and **Benevolence (*jin*)**—which Zen discipline historically fortified with fearless composure before death.',
           layer2_whyItMattersAndAnalogy:
@@ -294,6 +344,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'The Kyoto School: Nishida Kitarō’s Pure Experience, Basho, and Absolute Nothingness (Zettai Mu)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Descartes से Kant तक पश्चिमी दर्शन अक्सर इस समस्या में फंसता रहा कि दिमाग के अंदर बैठा "Subject" बाहर की "Object" दुनिया से कैसे जुड़े। Kyoto School के संस्थापक Nishida Kitarō (1870–1945) इसे उलटकर Pure Experience (Junsui keiken) से शुरू करते हैं—यानी किसी रंग को देखने या घंटी सुनने का वह पहला पल जब दिमाग ने अभी "मैं लाल रंग देख रहा हूं" जैसा बंटवारा किया ही नहीं है।',
+          simpleDeepHi:
+            'Nishida ने Mahāyāna/Zen को पश्चिमी Phenomenology से जोड़कर तीन चरण रचे: पहले Junsui keiken (द्वैत से पहले का शुद्ध अनुभव), फिर Basho (स्थान/Field का तर्क जो विषयी-विषय दोनों को धारण करता है), और अंत में Zettai Mu (Absolute Nothingness—जो खाली शून्य नहीं बल्कि हर अस्तित्व को जगह देने वाली परम पृष्ठभूमि है)।',
           layer1_whatIsIt:
             'Founded by **Nishida Kitarō (1870–1945)**—alongside **Tanabe Hajime** and **Nishitani Keiji**—the **Kyoto School** is Japan’s premier 20th-century philosophical movement, synthesizing Mahāyāna/Zen Buddhism with Western phenomenology, Kantianism, and Hegel. Nishida anchors experience in **pure experience (*junsui keiken*)** prior to the split between “knower” and “known,” culminating in his groundbreaking **logic of *basho* (place/topos)** grounded in **absolute nothingness (*zettai mu*)**.',
           layer2_whyItMattersAndAnalogy:
@@ -402,6 +456,8 @@ const suite: CourseStudySuite = {
         'Explores Korea’s distinctive synthesis and critical innovation across three major domains: **(1) Korean Neo-Confucianism**—the famous **Four–Seven Debate (*Sadan Chiljeong-non*)** between **Yi Hwang (Toegye)** and **Yi I (Yulgok)** on *i* (*li*) and *gi* (*qi*) (**Youngmin Kim 2016**, Ch. 5 pp. 210–240); **(2) Korean *Seon* (Zen) Buddhism**—**Wonhyo’s** *One Mind* / *hwajaeng* harmonization and **Jinul’s** *sudden awakening, gradual cultivation* (**Don Baker 2008**, Ch. 3 pp. 65–80); and **(3) Modern Korean Thought**—colonial modernity, Buddhist reform, and contemporary moral-philosophical debates (**Jin Y. Park 2010**, Ch. 2 pp. 45–60; **Baker 2008**, Ch. 6 pp. 125–140; **Kim 2016**, Ch. 7 pp. 310–330).',
       simpleIntro:
         'Sandwiched between China and Japan, Korean thinkers did not simply copy their neighbors—they built remarkably original syntheses and fierce philosophical debates of their own. Korean Buddhism asked how competing schools could be harmonized under "One Mind," and whether enlightenment hits like lightning or requires patient daily training afterward. Later, Joseon Dynasty scholars spent generations debating where good compassion and messy selfish impulses come from in the human heart. In the modern era, facing colonization and rapid change, Korean thinkers reinvented Buddhism and ethics for contemporary society.',
+      simpleIntroHi:
+        'चीन और जापान के बीच बसे कोरियाई विचारकों ने अपने पड़ोसियों की केवल नकल नहीं की—उन्होंने बेहद मौलिक समन्वय और तीखी दार्शनिक बहसें खड़ी कीं। कोरियाई बौद्ध धर्म ने पूछा कि आपस में लड़ते संप्रदायों को "One Mind" के तहत कैसे जोड़ा जाए, और ज्ञान बिजली की तरह अचानक मिलता है या उसके बाद रोज़ के धैर्यपूर्ण अभ्यास की ज़रूरत होती है। बाद में Joseon काल के विद्वानों ने पीढ़ियों तक बहस की कि हमारे दिल में करुणा और स्वार्थी आवेग कहां से आते हैं, और आधुनिक दौर में उपनिवेशवाद के बीच कोरियाई दर्शन ने समाज के लिए नया रूप लिया।',
       readingGuides: [
         {
           citation: 'Baker (2008), Korean Spirituality (Chs. 3 & 6)',
@@ -409,6 +465,10 @@ const suite: CourseStudySuite = {
             'Korean spirituality has a gift for weaving separate threads together without erasing their differences. Baker shows how Korean thinkers reconciled rival Buddhist teachings into one unified outlook (Wonhyo’s "One Mind") and later wove Confucian moral discipline together with everyday spiritual practice, creating a distinctive balance between inner quiet and social duty.',
           deepInsight:
             'Baker traces the syncretic trajectory of Korean religious philosophy, highlighting how Buddhist and Neo-Confucian frameworks addressed personal harmony alongside communal governance. His chapters clarify how indigenous Korean sensibilities shaped imported Chinese texts into coherent soteriological and ethical systems.',
+          simpleTakeawayHi:
+            'कोरियाई आध्यात्मिकता की खासियत है कि वह अलग-अलग धाराओं को उनके गुण मिटाए बिना एक साथ पिरो देती है। Don Baker दिखाते हैं कि कैसे Wonhyo ने "One Mind" के जरिए विरोधी बौद्ध मतों में मेल बिठाया और बाद में विद्वानों ने बौद्ध मन की शांति को Confucian सामाजिक कर्तव्यों के साथ जोड़कर एक संतुलित जीवनशैली बनाई।',
+          deepInsightHi:
+            'Baker कोरियाई धार्मिक दर्शन की समन्वयकारी (Syncretic) यात्रा को रेखांकित करते हैं, जहां बौद्ध और Neo-Confucian ढांचों ने व्यक्तिगत शांति के साथ-साथ सामुदायिक शासन के सवालों को भी संभाला और आयातित चीनी ग्रंथों को कोरियाई संवेदना में ढाला।',
         },
         {
           citation: 'Kim (2016), A History of Korean Philosophy (Yi Hwang, Yi I & Modern Thought)',
@@ -416,6 +476,10 @@ const suite: CourseStudySuite = {
             'Do pure moral feelings like compassion spring from a completely different source than ordinary emotions like joy or anger? In Korea’s famous Four-Seven Debate, Yi Hwang (Toegye) said yes—elevating moral principle above messy energy—while Yi I (Yulgok) insisted both arise together through one unified mind-energy. Kim unpacks this debate and its modern afterlife.',
           deepInsight:
             'Kim provides a rigorous account of Joseon Neo-Confucianism’s signature controversy—the Four-Seven Debate between Toegye (lǐ-qì mutual issuance) and Yulgok (qì-only issuance)—demonstrating how subtle metaphysical shifts over principle and vital force carried high stakes for moral psychology, self-cultivation, and later Korean encounters with modernity.',
+          simpleTakeawayHi:
+            'क्या करुणा जैसी शुद्ध नैतिक भावनाएं किसी अलग स्रोत से आती हैं और गुस्से या खुशी जैसे आम जज़्बात किसी और जगह से? कोरिया की मशहूर Four–Seven Debate में Yi Hwang (Toegye) ने "हां" कहा—नैतिक सिद्धांत को ऊर्जा से ऊपर रखते हुए—जबकि Yi I (Yulgok) ने कहा कि दोनों एक ही मन-ऊर्जा से निकलते हैं। Kim इस बहस और आधुनिक कोरिया में इसके असर को खोलते हैं।',
+          deepInsightHi:
+            'Youngmin Kim Joseon Neo-Confucianism की सबसे बड़ी बहस—Toegye (Lǐ-qì mutual issuance) और Yulgok (Qì-only issuance) के बीच Four–Seven विवाद—का सटीक विश्लेषण करते हैं, दिखाते हुए कि सूक्ष्म तत्वमीमांसीय बदलावों का Moral Psychology और आत्म-संस्कार पर कितना गहरा असर पड़ा।',
         },
         {
           citation: 'Park (2010), Makers of Modern Korean Buddhism (Ch. 2)',
@@ -423,6 +487,10 @@ const suite: CourseStudySuite = {
             'When Korea faced Japanese colonial rule and modern science, critics accused mountain monks of hiding from real-world suffering. Park tells the story of bold modern reformers who dragged Buddhism out of remote monasteries into cities, schools, and newspapers, arguing that awakening the mind means actively serving a struggling, modernizing society.',
           deepInsight:
             'Park examines how early twentieth-century Korean Buddhist intellectuals reinterpreted Seon doctrine under colonial modernity and Western philosophical pressure. By challenging monastic isolation and reconceptualizing enlightenment as socially engaged praxis, these reformers forged a modern Korean Buddhist identity attentive to nationalism, ethics, and lay participation.',
+          simpleTakeawayHi:
+            'जब कोरिया पर जापानी औपनिवेशिक शासन और आधुनिक विज्ञान का दबाव आया, तो आलोचकों ने पहाड़ों में बैठे भिक्षुओं पर दुनिया के दुख से भागने का आरोप लगाया। Jin Y. Park उन निडर आधुनिक सुधारकों की कहानी सुनाती हैं जिन्होंने बौद्ध धर्म को दूरस्थ मठों से निकालकर शहरों, स्कूलों और अखबारों में पहुंचाया, और सिखाया कि मन को जगाने का मतलब एक जूझते समाज की सक्रिय सेवा करना है।',
+          deepInsightHi:
+            'Park जांचती हैं कि 20वीं सदी के शुरुआती कोरियाई बौद्ध विचारकों ने औपनिवेशिक आधुनिकता और पश्चिमी दर्शन के दबाव में Seon सिद्धांतों की नई व्याख्या कैसे की। मठों के एकांत को चुनौती देकर उन्होंने ज्ञान को सामाजिक रूप से सक्रिय Praxis और नैतिक सहभागिता के रूप में गढ़ा।',
         },
       ],
       concepts: [
@@ -430,6 +498,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Korean Seon (Zen) Synthesis: Wonhyo’s Hwajaeng (One Mind) & Jinul’s Sudden Awakening / Gradual Cultivation',
           tier: 'Basic',
+          simpleBasicsHi:
+            'कोरियाई बौद्ध धर्म को Tongbulgyo (समग्र और जुड़ा हुआ बौद्ध धर्म) कहा जाता है, जिसके दो बड़े स्तंभ हैं: Wonhyo और Jinul। Wonhyo ने किताबों और संप्रदायों के झगड़ों को "One Mind" (Ilsim) और विवाद-समाधान (Hwajaeng) से शांत किया; वहीं Jinul ने "किताबी ज्ञान" और "ध्यान" के झगड़े को सुलझाने के लिए एक शाही बच्चे की मिसाल दी—जिसे अचानक पता तो चल जाता है कि वह राजकुमार है (Sudden Awakening), पर राजा की तरह व्यवहार सीखने में उम्र लगती है (Gradual Cultivation)।',
+          simpleDeepHi:
+            'Don Baker (2008) दिखाते हैं कि Wonhyo ने Yogācāra और Madhyamaka जैसे विरोधों को Ilsim में मिलाया। दूसरी ओर Jinul ने Don-o Jeomsu (अचानक जागृति + क्रमिक साधना) और Jeonghye Ssangsu (एकाग्रता और प्रज्ञा का दोहरा अभ्यास) के ज़रिए कोरियाई Seon (Zen) को एक संतुलित व्यावहारिक दिशा दी।',
           layer1_whatIsIt:
             'As **Don Baker (2008, Ch. 3 pp. 65–80)** shows, Korean Buddhism earned its reputation as **Tongbulgyo** (“holistic/interpenetrated Buddhism”) through two towering masters: **Wonhyo (617–686)**, who harmonized warring doctrinal schools under **One Mind (*Ilsim*)** and **harmonization of disputes (*Hwajaeng*)**, and **Jinul (Bojo Guksa, 1158–1210)**, founder of the Korean **Seon** (Zen) synthesis integrating **sudden awakening with gradual cultivation (*don-o jeomsu*)** and **joint meditative-wisdom practice (*jeonghye ssangsu*)**.',
           layer2_whyItMattersAndAnalogy:
@@ -447,6 +519,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Joseon Neo-Confucianism & The Four–Seven Debate: Yi Hwang (Toegye) vs. Yi I (Yulgok)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'एक शुद्ध संगीत की धुन (i / Principle) और एक बांसुरी (gi / Vital Force) की कल्पना कीजिए—क्या मधुर धुन खुद हवा से निकलती है और बेसुरी आवाज़ बांसुरी से, या हर आवाज़ बांसुरी के बजने पर ही निकलती है? Joseon काल की Four–Seven Debate में Yi Hwang (Toegye) कहते हैं कि चार नैतिक भावनाएं (Four Beginnings) सीधे शुद्ध Principle से आती हैं, जबकि Yi I (Yulgok) कहते हैं कि हर भावना पहले भौतिक ऊर्जा (gi) की हलचल से ही निकलती है।',
+          simpleDeepHi:
+            'Youngmin Kim (2016) दोनों मतों का सूक्ष्म भेद स्पष्ट करते हैं: Toegye का Igi Hobalseol (Four = i-bal gi-su, Seven = gi-bal i-seung) अच्छाई को बुराइयों से बिल्कुल अलग शुद्ध स्रोत देता है; जबकि Yulgok का मत (केवल gi-bal i-seung) मानता है कि Four Beginnings दरअसल Seven Emotions का ही वह शुद्ध हिस्सा हैं जो बिना किसी रुकावट के सही दिशा में बहता है।',
           layer1_whatIsIt:
             'In **A History of Korean Philosophy (2016, Ch. 5 pp. 210–240)**, **Youngmin Kim** examines how Joseon Korean philosophers turned Zhu Xi’s *li* (*i*) and *qi* (*gi*) metaphysics into the most sophisticated moral-psychology debate in East Asia: the **Four–Seven Debate (*Sadan Chiljeong-non*)** between **Yi Hwang (Toegye, pp. 210–225)** and **Yi I (Yulgok, pp. 226–240)**. Both sought to explain how Mencius’s pure **Four Beginnings** (compassion, shame, deference, moral discernment) relate to the **Seven Emotions** (joy, anger, sorrow, fear, love, hate, desire) in *i* and *gi*.',
           layer2_whyItMattersAndAnalogy:
@@ -464,6 +540,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Modern Korean Thought: Colonial Modernity, Buddhist Reform & Contemporary Debates',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'जब पश्चिमी विज्ञान, पूंजीवाद, ईसाई धर्म और जापानी उपनिवेशवाद की आंधी कोरिया के पारंपरिक दर्शन से टकराई, तो कोरियाई विचारकों के सामने बड़ी चुनौती थी: क्या वे पुरानी परंपरा को अंधविश्वास मानकर फेंक दें या दुनिया से कट जाएं? उन्होंने तीसरा रास्ता चुना—पुराने Seon और Neo-Confucian विचारों को आधुनिक स्कूलों, सार्वजनिक नैतिकता और सामाजिक सुधार के लायक बनाया।',
+          simpleDeepHi:
+            'Park (2010), Baker (2008) और Kim (2016) मिलकर 19वीं–20वीं सदी का पूरा नक्शा खींचते हैं: Late-Joseon के बदलाव (Kim Ch. 7), बौद्ध धर्म का मठों से निकलकर सार्वजनिक समाज और समानता से जुड़ना (Park Ch. 2), और बहुलतावादी आधुनिक कोरियाई नागरिक आध्यात्मिकता (Baker Ch. 6)।',
           layer1_whatIsIt:
             'Moving from Joseon Neo-Confucian orthodoxy into the 19th–20th centuries, **Jin Y. Park (2010, Ch. 2 pp. 45–60)**, **Don Baker (2008, Ch. 6 pp. 125–140)**, and **Youngmin Kim (2016, Ch. 7 pp. 310–330)** examine how Korean thinkers wrestled with the collapse of traditional East Asian order, Western scientism and liberalism, and Japanese colonial modernity—giving rise to **modern Korean Buddhist reform (*Seon* revival, public/socially engaged Buddhism)** and **pluralistic civic spirituality**.',
           layer2_whyItMattersAndAnalogy:
@@ -572,6 +652,8 @@ const suite: CourseStudySuite = {
         'Synthesizes Chinese, Japanese, and Korean insights into contemporary ethical, psychological, and comparative debates: **(1) Philosophy and Society**—**Roger T. Ames’s (2011)** *Confucian Role Ethics: A Vocabulary* (Chs. 3–4, pp. 85–160) contrasting relational personhood against Western individualist liberalism; **(2) Mindfulness and Well-Being**—**Robert E. Carter’s (2008)** *The Japanese Arts and Self-Cultivation* (Chs. 1 & 6, pp. 1–20 & 105–120) theorizing *dō* (Way) arts as embodied spiritual cultivation; and **(3) East–West Philosophical Dialogues**—**David L. Hall & Roger T. Ames’s (1987)** *Thinking Through Confucius* (Chs. 5–8, pp. 185–340) contrasting *aesthetic/correlative order* with Western *logical/substance metaphysics*.',
       simpleIntro:
         'Can ancient East Asian philosophy speak to a rushed twenty-first-century life? In this closing unit, we step back to compare East Asian ideas directly with mainstream Western assumptions. Instead of picturing yourself as a lone, self-made island choosing rules in isolation, Confucian role ethics sees you as a web of living relationships—daughter, friend, teacher, neighbor. Similarly, Japanese arts like archery, tea, or calligraphy turn everyday actions into training for calm presence (mushin, "no-mind"). Together, these readings ask what happens when we value harmony and aesthetic balance alongside strict logic.',
+      simpleIntroHi:
+        'क्या प्राचीन पूर्वी एशियाई दर्शन तेज़ रफ्तार इक्कीसवीं सदी की ज़िंदगी से बात कर सकता है? इस अंतिम यूनिट में हम पूर्वी एशियाई विचारों की सीधी तुलना मुख्यधारा की पश्चिमी मान्यताओं से करते हैं। खुद को अकेले, सब कुछ अलग से तय करने वाले द्वीप की तरह देखने के बजाय, Confucian Role Ethics आपको रिश्तों के एक जीवित जाल—बेटी, दोस्त, शिक्षक, पड़ोसी—के रूप में देखती है। इसी तरह तीरंदाज़ी, चाय या कैलीग्राफी जैसी जापानी कलाएं रोज़मर्रा के कामों को शांत मौजूदगी (Mushin / No-mind) की साधना बनाती हैं, और सख्त तर्क के साथ सौंदर्यपूर्ण तालमेल को महत्व देती हैं।',
       readingGuides: [
         {
           citation: 'Ames (2011), Confucian Role Ethics: A Vocabulary (Chs. 3 & 4)',
@@ -579,6 +661,10 @@ const suite: CourseStudySuite = {
             'Western ethics often pictures a lone individual picking universal rules from scratch. Ames shows that Confucius starts somewhere warmer and more realistic: none of us is an isolated atom. Who you are grows out of family care (xiào, family reverence) and lived relationships. Being good means flourishing inside your concrete roles as friend, parent, colleague, and citizen.',
           deepInsight:
             'Ames develops "Confucian role ethics" as a genuine alternative to Western deontology, utilitarianism, and even Aristotelian virtue ethics. Grounded in relational personhood and family reverence (xiào), he argues that moral agency is constituted dynamically through particular roles rather than possessed by an autonomous, pre-social self.',
+          simpleTakeawayHi:
+            'पश्चिमी नैतिकता अक्सर एक अकेले व्यक्ति की कल्पना करती है जो शून्य से बैठकर सार्वभौमिक नियम चुन रहा है। Roger Ames दिखाते हैं कि Confucius ज़्यादा गर्मजोशी और हकीकत से शुरुआत करते हैं: हममें से कोई भी अलग-थलग कण नहीं है। आप कौन हैं, यह पारिवारिक स्नेह और सम्मान (Xiào) तथा जीते-जागते रिश्तों से बनता है—अच्छा होने का मतलब दोस्त, माता-पिता या नागरिक के रूप में अपनी भूमिकाओं को सुंदर ढंग से निभाना है।',
+          deepInsightHi:
+            'Ames "Confucian Role Ethics" को पश्चिमी Deontology, Utilitarianism और यहां तक कि Aristotelian Virtue Ethics के एक वास्तविक विकल्प के रूप में विकसित करते हैं। Relational Personhood और Xiào के आधार पर वे तर्क देते हैं कि नैतिक कर्तृत्व किसी समाज-पूर्व स्वायत्त व्यक्ति में नहीं, बल्कि विशिष्ट भूमिकाओं के भीतर गतिशील रूप से निर्मित होता है।',
         },
         {
           citation: 'Carter (2008), The Japanese Arts and Self-Cultivation (Chs. 1 & 6)',
@@ -586,6 +672,10 @@ const suite: CourseStudySuite = {
             'Why would a Japanese martial artist, flower arranger, or tea host treat a simple movement like a lifelong spiritual path? Carter explains the idea of dō ("way"): repeating a craft carefully quiets anxious chatter until you enter mushin ("no-mind"), flowing effortlessly in the moment. Art becomes everyday therapy for ego and distraction.',
           deepInsight:
             'Carter examines how Japanese dō-arts (martial arts, tea, flower arrangement, landscape design) operationalize Zen and Shintō insights as embodied philosophy. Rather than separating abstract theory from bodily technique, sustained disciplined practice dissolves subject-object self-consciousness (mushin), cultivating ethical composure, awareness, and flourishing.',
+          simpleTakeawayHi:
+            'कोई जापानी मार्शल आर्टिस्ट, फूल सजाने वाला या चाय परोसने वाला एक साधारण हरकत को जीवन भर की आध्यात्मिक साधना क्यों मानता है? Robert Carter "Dō" (मार्ग) का विचार समझाते हैं: किसी कला को पूरे ध्यान से दोहराने से मन की बेचैन बकबक शांत होती है और आप Mushin ("No-mind") में पहुंचकर बिना अहंकार के पल के साथ बहने लगते हैं।',
+          deepInsightHi:
+            'Carter जांचते हैं कि जापानी Dō-arts (मार्शल आर्ट, चाय, पुष्प सज्जा) Zen और Shintō के सिद्धांतों को Embodied Philosophy के रूप में कैसे उतारते हैं। अमूर्त सिद्धांत को शारीरिक तकनीक से अलग करने के बजाय, अनुशासित अभ्यास Subject–Object के भेद (Mushin) को मिटाकर नैतिक संतुलन और जागरूकता पैदा करता है।',
         },
         {
           citation: 'Hall & Ames (1987), Thinking Through Confucius (Chs. 5–8)',
@@ -593,6 +683,10 @@ const suite: CourseStudySuite = {
             'Western philosophy loves crisp definitions and fixed categories—"this is strictly A, not B." Hall and Ames show that classical Chinese thinkers work more like musicians or painters than rigid geometers: they focus on how things weave together gracefully in context. Seeing this difference between "logical order" and "aesthetic order" keeps us from misreading Asian texts.',
           deepInsight:
             'Hall and Ames articulate an influential comparative contrast between Western "logical/causal" order—grounded in transcendent principles and substance ontology—and classical Chinese "aesthetic" correlative thinking. By unpacking Confucius’s concepts of self, communication, and meaning-making, they clarify why Confucianism resists Western dualisms of theory versus practice and fact versus value.',
+          simpleTakeawayHi:
+            'पश्चिमी दर्शन को सटीक परिभाषाएं और पक्के खाने पसंद हैं—"यह ठीक A है, B नहीं"। Hall और Ames दिखाते हैं कि प्राचीन चीनी विचारक सख्त ज्यामिति के बजाय संगीतकारों या चित्रकारों की तरह सोचते हैं: उनका ध्यान इस पर होता है कि संदर्भ के हिसाब से चीज़ें कैसे खूबसूरती से जुड़ती हैं। "Logical Order" और "Aesthetic Order" का यह फर्क समझने से हम एशियाई ग्रंथों को गलत पढ़ने से बचते हैं।',
+          deepInsightHi:
+            'Hall और Ames पश्चिमी "Logical/Causal" व्यवस्था—जो पारलौकिक सिद्धांतों और Substance Ontology पर टिकी है—और शास्त्रीय चीनी "Aesthetic" Correlative Thinking के बीच प्रभावशाली तुलना करते हैं। इससे स्पष्ट होता है कि Confucianism सिद्धांत बनाम व्यवहार और तथ्य बनाम मूल्य जैसे पश्चिमी द्वैतों से क्यों बचता है।',
         },
       ],
       concepts: [
@@ -600,6 +694,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Confucian Role Ethics vs. Western Individualism: Relational Personhood & Family Reverence (Ames 2011)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'एक बिलियर्ड बॉल की पहचान उसके सख्त खोल के अंदर ही बंद होती है, लेकिन एक पेड़ की डाली या एक मां, बेटी या दोस्त की पहचान केवल जीवित रिश्तों के जाल में ही बनती है। Roger T. Ames (2011) समझाते हैं कि Confucian Role Ethics पश्चिमी व्यक्तिवाद से बिल्कुल अलग है—यहां पारिवारिक आदर (Xiao) और शिष्टाचार (Li) हमें उन ठोस भूमिकाओं में अच्छा इंसान बनाते हैं जिनमें हम जीते हैं।',
+          simpleDeepHi:
+            'Ames स्पष्ट करते हैं कि Confucianism न तो Locke–Kant–Mill के Discrete Individual पर आधारित है और न ही Aristotle के स्वतंत्र व्यक्ति के गुणों (Trait-virtue) पर। इसमें व्यक्ति एक Focus–field संबंध है, जहां आपकी अपनी पहचान और नैतिक क्षमता दूसरों के साथ संबंध निभाते हुए ही विकसित होती है।',
           layer1_whatIsIt:
             'In **Confucian Role Ethics: A Vocabulary (2011, Chs. 3–4, pp. 85–160)**, **Roger T. Ames** argues that Confucianism is not merely an “Asian cousin” of Western Kantian duty, utilitarianism, or even Aristotelian virtue ethics. Instead, it is a distinct **role ethics** built on **irreducibly relational personhood**: we do not start as isolated, rights-bearing atoms who later sign social contracts—we *become human* (*ren*) strictly through living well inside constitutive family and communal roles (*xiaoti* / family reverence, friendship, mentorship, citizenship).',
           layer2_whyItMattersAndAnalogy:
@@ -617,6 +715,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Japanese Arts as Embodied Self-Cultivation (Dō), Mushin & Contemporary Well-Being (Carter 2008)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'आजकल के कई "Mindfulness Apps" ध्यान को दस मिनट के तनाव घटाने वाले नुस्खे में बदल देते हैं जिसके बाद इंसान फिर स्क्रीन में खो जाता है। Robert E. Carter (2008) दिखाते हैं कि चाय परोसना (Chadō), तीरंदाज़ी (Budō) या सुलेख (Shodō) जैसी जापानी कलाएं (Dō / Michi) हर आम शारीरिक काम को मन-शरीर की एकाग्रता और अहंकार-रहित सहजता (Mushin) की ट्रेनिंग बना देती हैं।',
+          simpleDeepHi:
+            'Yuasa Yasuo के Shugyō (Mind–body cultivation) सिद्धांत का उपयोग करते हुए Carter दिखाते हैं कि इन कलाओं में तय रूपों (Kata) का बार-बार अभ्यास दिमाग की अति-चेतना को गलाकर Mushin पैदा करता है—जो न केवल बेहतर कला, बल्कि रोज़मर्रा के जीवन में नैतिक संवेदनशीलता और मानसिक शांति लाता है।',
           layer1_whatIsIt:
             'In **The Japanese Arts and Self-Cultivation (2008, Ch. 1 pp. 1–20 & Ch. 6 pp. 105–120)**, **Robert E. Carter** bridges traditional Japanese aesthetics with contemporary debates on mindfulness and human flourishing. Traditional arts—tea (*chadō*), martial arts (*budō*), flower arrangement (*kadō*), calligraphy (*shodō*), pottery—are **Ways (*dō / michi*)**: not hobbies for ego-expression or entertainment, but somatic **mind–body disciplines (*shugyō*)** cultivating **no-mind (*mushin*)**, ego-transcendence, ethical presence, and existential well-being.',
           layer2_whyItMattersAndAnalogy:
@@ -634,6 +736,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'East–West Philosophical Dialogues: Aesthetic vs. Logical Order & Correlative Thinking (Hall & Ames 1987)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'एक बिल्डिंग के ब्लूप्रिंट और एक जीवंत लैंडस्केप पेंटिंग के बीच फर्क सोचिए। ब्लूप्रिंट बाहर से एक जैसे नियम एक जैसी ईंटों पर लागू करता है—यही पश्चिमी Logical Order है। इसके विपरीत, चीनी Aesthetic Order पेंटिंग के हर अनोखे पत्थर और पेड़ के आपसी तालमेल (Correlative Thinking / Ars contextualis) से सुंदरता और अर्थ पैदा करता है—जहां कोई एक तय ईंट बदली नहीं जा सकती।',
+          simpleDeepHi:
+            'David Hall और Roger Ames (1987) इस तुलना से कई गलतफहमियां दूर करते हैं: पश्चिमी पारंपरिक व्यवस्था Platonic Forms या Logos को खोजती है, जबकि Confucius के यहां ज्ञान (Zhi) का मतलब है संदर्भ के अनुरूप तालमेल (Harmony) रचना और Yi का मतलब है हर खास स्थिति में जो सबसे उचित हो उसे साधना।',
           layer1_whatIsIt:
             'In **Thinking Through Confucius (1987, Chs. 5–8, pp. 185–340)**, **David L. Hall and Roger T. Ames** diagnose why Western philosophers so often misread East Asian thought: they project **Western transcendent substance metaphysics** and **logical/rational order** onto an immanent, processive world shaped by **aesthetic order** and **correlative thinking** (*ars contextualis*). Reading Confucius on *yi* (signification/appropriateness), *li* (ritual action), *zhi* (realizing), and *xin* (trustworthiness) in their own register unlocks genuine East–West dialogue.',
           layer2_whyItMattersAndAnalogy:

@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'What should you do when two deeply held moral values collide—like honesty versus protecting a friend, or your own comfort versus saving a stranger’s life? Ethics in Practice takes moral philosophy out of abstract lecture halls and places it at your dinner table, in hospital wards, and before global headlines. Starting with how to tell a real moral dilemma apart from a plain mistake or practical inconvenience, the course examines three urgent everyday questions: Is it ethical to eat animals? Do comfortable people have a strict duty to help those starving far away? And when someone faces unbearable terminal illness, can choosing or allowing death ever be humane? Blending Western analytical arguments with Gandhian self-discipline, Indic traditions of charitable giving (dāna), and India’s constitutional debates on dying with dignity, this course trains you to reason clearly when real lives are on the line.',
+    simpleOverviewHi:
+      'जब आपके दो गहरे नैतिक मूल्य आपस में टकरा जाएं—जैसे सच बोलना बनाम किसी दोस्त की जान बचाना, या अपनी सुख-सुविधा बनाम किसी अनजान इंसान की भूख से जान बचाना—तो क्या करना चाहिए? Ethics in Practice नैतिक दर्शन को किताबों से निकालकर आपकी डाइनिंग टेबल, अस्पताल के वार्ड और दुनिया की बड़ी खबरों के बीच ले आती है। शुरुआत में हम यह सीखते हैं कि एक असली Moral Dilemma और साधारण गलती या स्वार्थ के बीच फर्क कैसे करें। इसके बाद कोर्स तीन बड़े सवालों से टकराता है: क्या मांस खाना नैतिक है? क्या अमीर लोगों का दूर बैठे भूखों की मदद करना फर्ज़ है? और जब बीमारी असहनीय हो जाए, तो क्या शांति से मृत्यु (Euthanasia) की अनुमति होनी चाहिए? इसमें पश्चिमी तर्कों के साथ गांधीजी के नियम, भारतीय Dāna परंपरा और भारत के संवैधानिक कानून भी शामिल हैं।',
     whatIsIt:
       '**Ethics in Practice (`DU GE 4 / CBCS PHIL 225`)** confronts applied moral philosophy where abstract ethical theory collides directly with life-and-death human choices across three everyday arenas: **dietary ethics (vegetarianism)**, **humanitarian responsibility (global hunger)**, and **medical ethics (euthanasia)**. Rather than handing out easy slogans, the course explores why sincere moral commitments—compassion for animals, saving starving strangers, relieving intolerable end-of-life agony—regularly lock agents into agonizing **moral dilemmas** where seemingly every course of action carries ethical cost. Uniquely, GE 4 pairs landmark analytic arguments (**Louis Pojman & James Fieser, Øyvind Kvalnes, Jan Deckers, Lars Ursin, Peter Singer, James Rachels, Philippa Foot**) with distinctive South Asian moral traditions (**M. K. Gandhi’s *ahiṃsā* and palate restraint, Hindu/Buddhist/Jain *dāna* as interpreted by Diana L. Eck, and P. Boopathi’s analysis of the Indian euthanasia debate**).',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Establishes the foundations of moral reasoning and practical conflict through **Louis P. Pojman & James Fieser (2012)** (*Ethics: Discovering Right and Wrong*, pp. 1–13) and **Øyvind Kvalnes (2019)** (*“Moral Dilemmas”*, *Moral Reasoning at Work*, pp. 11–19), contextualized by **Hugh LaFollette (2020)** (*Ethics in Practice*, pp. 3–10). Covers the sub-disciplines of ethics, morality’s boundaries against religion, law, etiquette, and prudence, the five formal traits of moral principles, domains of moral assessment, and the anatomy of genuine vs. false moral dilemmas.',
       simpleIntro:
         'We throw around words like "right," "wrong," and "dilemma" every day, yet most tough choices are not true moral dilemmas at all. Suppose you promised to meet a friend for coffee, but you witness a road accident on the way. You cannot keep both obligations, so whichever you pick leaves a trace of regret. This unit introduces what ethics actually studies—actions, character, motives, and consequences—and teaches a practical toolkit for separating genuine moral conflicts, where every option breaks a real duty, from false dilemmas caused by fear, poor planning, or lack of courage.',
+      simpleIntroHi:
+        'हम रोज़मर्रा में बात-बात पर कह देते हैं कि मैं "Moral Dilemma" में फंस गया हूं, लेकिन ज़्यादातर मुश्किल फैसले असली नैतिक दुविधा होते ही नहीं। मान लीजिए आपने दोस्त से कॉफी पर मिलने का वादा किया और रास्ते में सड़क दुर्घटना दिख गई—यहां दो सच्चे फर्ज़ टकरा रहे हैं, और कोई भी एक चुनने पर थोड़ा मलाल (Moral Remainder) बचेगा। यह यूनिट बताती है कि Ethics असल में काम, चरित्र, नीयत और नतीजों को कैसे परखती है, और सच्चे Moral Conflicts को डर या आलस्य से पैदा हुए False Dilemmas से अलग कैसे किया जाए।',
       readingGuides: [
         {
           citation: 'Pojman & Fieser (2012), Ethics: Discovering Right and Wrong (pp. 1–13)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Ethics asks how we ought to live and why. Think of the difference between breaking a traffic rule, offending dinner etiquette, and betraying a promise: only the third hits core morality. Pojman and Fieser map ethics into three linked tasks—describing moral beliefs, setting standards for right action, and applying those standards to messy real-life choices—while identifying five key traits of moral principles.',
           deepInsight:
             'Pojman and Fieser distinguish descriptive, normative, and meta-ethical inquiry from law, religion, and etiquette, showing that moral norms claim overriding authority and universalizability. By analyzing five formal traits of moral principles alongside spheres of evaluation—acts, consequences, character, and motive—they establish the conceptual grammar needed to evaluate applied controversies without collapsing morality into custom or personal preference.',
+          simpleTakeawayHi:
+            'Ethics पूछती है कि हमें कैसे जीना चाहिए और क्यों। सोचिए ट्रैफिक नियम तोड़ने, डाइनिंग टेबल के शिष्टाचार से चूकने और किसी से किया वादा तोड़ने में क्या फर्क है—सिर्फ तीसरा मामला असली नैतिकता से टकराता है। Pojman और Fieser नैतिकता को तीन कामों में बांटते हैं: समाज के रीति-रिवाज समझना, सही-गलत के पैमाने तय करना, और उन्हें असल जिंदगी में लागू करना।',
+          deepInsightHi:
+            'Pojman और Fieser Descriptive, Normative और Meta-ethical जांच को कानून, धर्म और शिष्टाचार (Etiquette) से अलग करते हैं, और दिखाते हैं कि नैतिक नियम Overriding Authority और Universalizability का दावा करते हैं। नैतिक सिद्धांतों के पांच लक्षण और कर्म, परिणाम, चरित्र व नीयत के दायरे तय करके वे Applied Ethics का बुनियादी व्याकरण बनाते हैं।',
         },
         {
           citation: 'Kvalnes (2019), Moral Reasoning at Work: "Moral Dilemmas" (pp. 11–19)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'A true moral dilemma is not simply a hard choice between doing the right thing and taking an easy shortcut. For instance, reporting a friend’s fraud is uncomfortable, yet clear—that is a false dilemma. A real dilemma happens when two genuine moral duties clash so you must fail one, such as breaking confidentiality to prevent serious harm, leaving lingering moral regret.',
           deepInsight:
             'Kvalnes sharpens applied ethics by separating genuine moral dilemmas—situations of inescapable normative conflict that generate "moral remainder" or "dirty hands"—from false dilemmas rooted in self-interest, cowardice, or prudential cost. This distinction prevents decision-makers from hiding behind claims of tragic complexity when one option is actually morally decisive, while explaining why warranted action can still leave legitimate guilt.',
+          simpleTakeawayHi:
+            'एक सच्चा Moral Dilemma किसी आसान रास्ते और सही काम के बीच का चुनाव नहीं है—जैसे किसी दोस्त की धोखाधड़ी की रिपोर्ट करना असहज तो है, पर साफ है, इसलिए वह False Dilemma है। असली दुविधा तब होती है जब दो सच्चे नैतिक फर्ज़ टकराएं (जैसे किसी बड़े खतरे को रोकने के लिए किसी का राज़ खोलना पड़े), और चुनाव के बाद भी मन में नैतिक कचोट रह जाए।',
+          deepInsightHi:
+            'Kvalnes वास्तविक Moral Dilemmas—जो inescapable conflict के कारण "Moral Remainder" या "Dirty Hands" पैदा करते हैं—को स्वार्थ, कायरता या निजी नुकसान से उपजे False Dilemmas से अलग करके Applied Ethics को पैना बनाते हैं। इससे निर्णय लेने वाले जटिलता का बहाना बनाकर अपने स्पष्ट कर्तव्य से बच नहीं पाते।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'The Nature of Ethics: Sub-Fields, Allied Norms, and Five Moral Traits',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Pojman और Fieser (2012) समझाते हैं कि Ethics को कानून, धर्म या शिष्टाचार के बराबर नहीं मान लेना चाहिए—गुलामी और रंगभेद भी कभी कानूनी थे, फिर भी अनैतिक थे! Ethics के चार हिस्से हैं (Descriptive, Normative, Metaethics, Applied Ethics) और नैतिक नियमों की पांच खासियतें हैं: वे हमें करने का निर्देश देते हैं (Prescriptive), सब पर लागू होते हैं (Universalizable), बाकी नियमों से ऊपर होते हैं (Overriding), खुले होते हैं (Public), और व्यावहारिक (Practical) होते हैं।',
+          simpleDeepHi:
+            'प्लेटो के Euthyphro प्रश्न की तरह, धर्म भी नैतिकता की एकमात्र कसौटी नहीं है क्योंकि हम पूछते हैं कि क्या कोई काम ईश्वर के कहने से अच्छा है या अच्छा होने से ईश्वर उसे कहते हैं। साथ ही, कर्मों के मूल्यांकन में केवल सही, गलत या वैकल्पिक के अलावा Supererogation (फर्ज़ से बढ़कर भलाई करना, जैसे किसी की जान बचाने के लिए खुद को खतरे में डालना) की श्रेणी भी शामिल है।',
           layer1_whatIsIt:
             'In Chapter 1 of *Ethics: Discovering Right and Wrong* (pp. 1–13), **Louis P. Pojman and James Fieser** define ethics (from Greek *ēthos*, custom/character; akin to Latin *mores*) as the philosophical inquiry into **morality, moral problems, and moral judgments**. It splits into **descriptive ethics** (empirical study of what societies actually do), **normative ethics** (constructing valid moral standards of right/wrong), **metaethics** (analyzing moral concepts, truth, and objectivity), and **applied ethics** (resolving concrete controversies such as vegetarianism, hunger relief, and euthanasia).',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Genuine vs. False Moral Dilemmas (Kvalnes 2019)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Øyvind Kvalnes (2019) के अनुसार असली Moral Dilemma हमेशा "Right बनाम Right" की लड़ाई होती है, न कि "Right बनाम लालच/स्वार्थ" की। मान लीजिए किसी डॉक्टर को घटिया दवा लिखने के लिए घूस की पेशकश होती है—यहां मरीज़ का भरोसा रखना बनाम पैसा कमाना कोई Dilemma नहीं है, यह बस लालच (False Dilemma) है। असली दुविधा में आप दोनों सही काम एक साथ नहीं कर पाते।',
+          simpleDeepHi:
+            'Kvalnes की जांच में तीन शर्तें जरूरी हैं: दो अलग नैतिक कर्तव्य लागू हों, कर्ता दोनों में से कोई एक चुन सके, पर दोनों साथ न कर सके। जब कोई "Right vs. Self-interest" को दुविधा बताता है, तो वह असल में अपनी जिम्मेदारी से बचने के लिए Excuse-making कर रहा होता है।',
           layer1_whatIsIt:
             'In *Moral Reasoning at Work* (“Moral Dilemmas,” pp. 11–19), **Øyvind Kvalnes** defines a **genuine (true) moral dilemma** as a choice situation in which an agent faces **at least two conflicting moral duties, values, or principles**, can choose *either* option, yet **cannot fulfill both simultaneously**—meaning any available decision inevitably leaves a moral obligation unfulfilled or inflicts moral harm (“wrong if you do, wrong if you don’t”).',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Applied Ethics Methodology, Moral Remainder, and “Dirty Hands” Across GE 4',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Applied Ethics कोई वेंडिंग मशीन नहीं है जिसमें आपने Kant या Mill का नियम डाला और बिना दर्द का जवाब बाहर आ गया। खाने-पीने, अकाल और Euthanasia जैसे असल मुद्दों पर जब आप एक सही रास्ता चुनते हैं, तब भी दूसरे अधूरे कर्तव्य का दुख बना रहता है—जिसे Moral Remainder कहते हैं, और कभी-कभी सार्वजनिक पद पर रहते हुए लोगों को "Dirty Hands" वाले कठिन फैसले भी करने पड़ते हैं।',
+          simpleDeepHi:
+            'Pojman & Fieser, Kvalnes और LaFollette (2020) को मिलाकर एक चार-चरणीय Applied Reasoning Protocol बनता है: पहले शब्दों और तथ्यों को साफ करें, फिर स्वार्थ को असली दुविधा से अलग छांटें, इसके बाद Utility, Rights और Virtue से परखें, और अंत में बचे हुए Moral Remainder का ईमानदारी से सम्मान करें।',
           layer1_whatIsIt:
             '**Applied ethics** (*Pojman & Fieser*; *LaFollette 2020*) does not operate as a mechanical vending machine that feeds facts into Kant or Mill to spit out painless answers. Instead, real-world dilemmas across **diet, famine, and euthanasia** routinely produce **moral remainder** (unresolved ethical regret after breaking a valid duty) and **dirty-hands scenarios**, requiring reflective equilibrium across principles, empirical facts, and cross-cultural moral insights.',
           layer2_whyItMattersAndAnalogy:
@@ -221,6 +245,8 @@ const suite: CourseStudySuite = {
         'Examines dietary ethics as an everyday crucible of moral dissonance, logical consistency, and spiritual self-restraint via **Jan Deckers (2009)** (*“Vegetarianism, Sentimental or Ethical?”*, *Journal of Agricultural and Environmental Ethics* 22: 573–597), **Lars Ursin (2016)** (*“The Ethics of the Meat Paradox”*, *Environmental Ethics* 38(2): 131–144), and **M. K. Gandhi (1999)** (*“Diet and Morality”*, in Walters & Portmess eds., pp. 139–144), supplemented by **Russ Shafer-Landau (1994)** and **Peter Singer (1980)** on causation and utilitarianism.',
       simpleIntro:
         'Most people feel uneasy watching an animal suffer, yet millions eat meat every day without a second thought. Psychologists call this clash the "meat paradox": we care about animals, yet our meals depend on harming them. This unit asks whether avoiding meat is merely a soft emotional preference or a serious moral duty. You will explore arguments about moral consistency, test the excuse that "one burger makes no difference," and encounter Mahatma Gandhi’s view of diet as daily training in non-violence (ahiṃsā) and self-restraint (asvāda).',
+      simpleIntroHi:
+        'ज़्यादातर लोगों को किसी जानवर को तड़पते देखकर बुरा लगता है, फिर भी करोड़ों लोग रोज़ बिना सोचे-समझे मांस खाते हैं। मनोवैज्ञानिक इस अजीब टकराव को "Meat Paradox" कहते हैं: हम जानवरों की परवाह करते हैं, फिर भी हमारा खाना उन्हें नुकसान पहुंचाने पर टिका है। यह यूनिट पूछती है कि मांस से दूरी बनाना सिर्फ एक भावुक पसंद है या गंभीर नैतिक जिम्मेदारी। इसमें आप तर्क की एकरूपता (Consistency), "मेरे एक बर्गर न खाने से क्या फर्क पड़ता है" वाले बहाने, और महात्मा गांधी के Ahiṃsā व Asvāda (स्वाद पर काबू) वाले आहार दर्शन को पढ़ेंगे।',
       readingGuides: [
         {
           citation: 'Deckers (2009), "Vegetarianism, Sentimental or Ethical?"',
@@ -228,6 +254,10 @@ const suite: CourseStudySuite = {
             'Critics often dismiss vegetarians as overly emotional, like someone who refuses to step on a beetle out of squeamishness. Deckers flips that charge around: if we already agree that causing needless pain to a dog is wrong, ignoring similar pain in a pig or chicken is the inconsistent stance. Ethical vegetarianism rests on reasoned fairness, not fragile sentiment.',
           deepInsight:
             'Deckers examines whether dietary abstention is merely an aesthetic or sentimental preference or a rationally required moral commitment. By pressing the principle of moral consistency across sentient species, he exposes arbitrary speciesist boundaries in ordinary moral intuition and assesses how emotional empathy can align with—rather than undermine—universalizable ethical justification.',
+          simpleTakeawayHi:
+            'आलोचक अक्सर शाकाहारियों को ज़रूरत से ज़्यादा भावुक कहकर टाल देते हैं, जैसे कोई इंसान घबराहट में कीड़े पर पैर न रखे। Jan Deckers इस बात को उलट देते हैं: अगर हम मानते हैं कि किसी कुत्ते को बेवजह दर्द देना गलत है, तो सूअर या मुर्गी के वैसे ही दर्द को अनदेखा करना तर्कहीन और दोगला रवैया है। नैतिक शाकाहार कमज़ोर भावना नहीं, बल्कि तर्कसंगत बराबरी पर टिका है।',
+          deepInsightHi:
+            'Deckers जांचते हैं कि मांसाहार से दूरी केवल एक सौंदर्यबोध या भावुक पसंद है या एक तर्कसंगत रूप से अनिवार्य नैतिक प्रतिबद्धता। संवेदनशील प्रजातियों में Moral Consistency लागू करके वे सामान्य नैतिक सोच में छुपे Speciesism को उजागर करते हैं और दिखाते हैं कि सहानुभूति कैसे Universalizable तर्क के साथ चल सकती है।',
         },
         {
           citation: 'Ursin (2016), "The Ethics of the Meat Paradox"',
@@ -235,6 +265,10 @@ const suite: CourseStudySuite = {
             'Many meat-eaters love pets and hate cruelty, yet still buy factory-farmed meat—a mental split called cognitive dissonance. When challenged, people often say, "The animal is already dead, so my purchase changes nothing." Ursin evaluates that "causal impotence" excuse and shows why individual consumer choices still matter morally through market thresholds and shared complicity.',
           deepInsight:
             'Ursin engages both empirical psychology on the meat paradox and the philosophical causal-impotence objection raised by theorists like Shafer-Landau. He analyzes whether individual purchasing is causally inert in industrial supply chains, contrasting threshold-expected-utility models with virtue-based and complicity accounts that ground vegetarian obligation even when marginal causal impact is uncertain.',
+          simpleTakeawayHi:
+            'कई मांसाहारी पालतू जानवरों से प्यार करते हैं और क्रूरता से नफरत करते हैं, फिर भी फैक्ट्री-फार्म का मांस खरीदते हैं—मन के इसी टकराव को Cognitive Dissonance कहते हैं। सवाल करने पर लोग अक्सर कहते हैं, "जानवर तो पहले ही मर चुका है, मेरे खरीदने से क्या फर्क पड़ेगा?" Ursin इस "Causal Impotence" के बहाने को परखते हैं और दिखाते हैं कि बाज़ार की Threshold और नैतिक साझेदारी (Complicity) की वजह से एक ग्राहक का चुनाव भी मायने रखता है।',
+          deepInsightHi:
+            'Ursin Meat Paradox पर मनोवैज्ञानिक शोध को Shafer-Landau जैसे दार्शनिकों की Causal-impotence आपत्ति से जोड़ते हैं। वे जांचते हैं कि क्या औद्योगिक सप्लाई चेन में व्यक्तिगत खरीद सचमुच निष्प्रभावी है, और Threshold-expected-utility तथा Virtue/Complicity मॉडलों से शाकाहार की नैतिक जिम्मेदारी साबित करते हैं।',
         },
         {
           citation: 'Gandhi (1999), "Diet and Morality"',
@@ -242,6 +276,10 @@ const suite: CourseStudySuite = {
             'For Gandhi, food is never just fuel; every bite shapes your character. He argued that true vegetarianism is not about stubbornly following family custom or chasing health fads, but practicing non-violence (ahiṃsā, avoiding harm) and controlling the palate (asvāda, eating for nourishment rather than craving). Choosing gentler food trains the mind for wider moral courage.',
           deepInsight:
             'Gandhi reframes dietary ethics from outward utilitarian calculation to inward moral self-rule (swarāj) and spiritual discipline. Linking ahiṃsā (non-harm) with asvāda (conquest of taste), he critiques purely hygienic or sentimental vegetarianism and grounds food choices in relational responsibility toward all living beings and the cultivation of non-possessive restraint.',
+          simpleTakeawayHi:
+            'गांधीजी के लिए भोजन सिर्फ पेट भरने का ईंधन नहीं था; हर निवाला आपका चरित्र गढ़ता है। उन्होंने कहा कि सच्चा शाकाहार जाति की आदत या सेहत का शौक नहीं है, बल्कि Ahiṃsā (किसी प्राणी को नुकसान न पहुंचाना) और Asvāda (चटखारे के बजाय ज़रूरत के लिए खाना) का अभ्यास है। सादा और अहिंसक भोजन मन को बड़े नैतिक साहस के लिए तैयार करता है।',
+          deepInsightHi:
+            'गांधीजी आहार की नैतिकता को बाहरी उपयोगितावादी हिसाब से हटाकर भीतरी स्वराज (Swarāj) और आत्म-अनुशासन से जोड़ते हैं। Ahiṃsā और Asvāda को जोड़कर वे मात्र स्वास्थ्य-आधारित या भावुक शाकाहार की आलोचना करते हैं और भोजन के चुनाव को सभी जीवों के प्रति जिम्मेदारी से बांधते हैं।',
         },
       ],
       concepts: [
@@ -249,6 +287,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Sentimental vs. Ethical Vegetarianism and the Consistency Critique (Deckers 2009)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Jan Deckers (2009) "Sentimental Vegetarianism" (सिर्फ खून देखकर घिन आना या प्यारे जानवरों पर तरस आना) और "Ethical Vegetarianism" में बड़ा फर्क करते हैं। अगर कोई व्यक्ति कुत्ते के लिए रोता है और मांस नहीं खाता, लेकिन डेयरी उद्योग में बछड़ों व मुर्गियों की हत्या को अनदेखा करके रोज़ पनीर और अंडे खाता है, तो उसका तर्क अधूरा है। सच्ची नैतिकता तर्क और एकरूपता मांगती है।',
+          simpleDeepHi:
+            'Pojman की Universalizability की कसौटी लगाते हुए Deckers दिखाते हैं कि भावनात्मक दया तब तक मजबूत नैतिक नियम नहीं बनती जब तक वह पारिस्थितिकी, वैश्विक खाद्य न्याय और सभी संवेदनशील जीवों के नुकसान को कम न करे—इसीलिए उनकी Consistency की मांग परंपरागत शाकाहार को Qualified Veganism की तरफ ले जाती है।',
           layer1_whatIsIt:
             'In *“Vegetarianism, Sentimental or Ethical?”* (2009), **Jan Deckers** asks whether refraining from meat is merely an idiosyncratic **emotional sentiment** (like squeamishness at blood or pet affection) or a rationally binding **ethical imperative**—and probes whether traditional ovo-lacto vegetarianism can resist collapsing into **inconsistent sentimentality** unless extended toward **qualified veganism**.',
           layer2_whyItMattersAndAnalogy:
@@ -266,6 +308,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'The Meat Paradox, Cognitive Dissonance, and Causal Impotence (Ursin 2016; Shafer-Landau 1994)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Lars Ursin (2016) "Meat Paradox" की पड़ताल करते हैं: हम जानवरों को दर्द होने से दुखी होते हैं, फिर भी फैक्ट्री में पला मांस खरीदते हैं—और मन को शांत रखने के लिए या तो जानवर के दिमाग को कमतर समझते हैं या विज्ञापन की पैकिंग में सच को भुला देते हैं। जब लोग कहें कि "मेरे एक पैकेट न खरीदने से कत्लखाना बंद नहीं होगा" (Causal Impotence), तो यह याद रखना चाहिए कि बाज़ार थोक सीमाओं (Thresholds) पर काम करता है।',
+          simpleDeepHi:
+            'Shafer-Landau (1994) के संशय का जवाब देते हुए यह बहस दिखाती है कि भले ही एक खरीद तुरंत किसी एक जानवर को न बचाए, Threshold Expected Utility (जब पर्याप्त लोग छोड़ते हैं तो उत्पादन घटता है), Complicity (हिंसक उद्योग में हिस्सेदारी से इनकार) और Moral Integrity किसी व्यक्ति को जिम्मेदार बनाती है।',
           layer1_whatIsIt:
             'In *“The Ethics of the Meat Paradox”* (*Environmental Ethics*, 2016, pp. 131–144), **Lars Ursin** investigates a pervasive modern contradiction: most people sincerely **care about animals and oppose unnecessary animal cruelty**, yet routinely **purchase and eat meat** produced through intensive confinement and slaughter. Ursin moves this puzzle from empirical psychology into normative ethics—examining **cognitive dissonance**, **institutional normalization**, and **individual moral complicity**.',
           layer2_whyItMattersAndAnalogy:
@@ -283,6 +329,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Gandhian Approach to Diet: Ahiṃsā, Asvāda, and Moral Self-Mastery (Gandhi 1999)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'मान लीजिए दो लोग शाकाहारी हैं: पहला सिर्फ इसलिए कि डॉक्टर ने कोलेस्ट्रॉल की वजह से मांस मना किया, और दूसरा गांधीजी की तरह जीवों के प्रति दया से। जैसे ही डॉक्टर पहले व्यक्ति को बीमारी में चिकन सूप पीने की सलाह देगा, उसका शाकाहार टूट जाएगा! गांधीजी (1999) लंदन के अपने अनुभव से समझाते हैं कि असली शाकाहार सेहत के डर पर नहीं, बल्कि Ahiṃsā और Asvāda (जीभ के स्वाद पर जीत) के नैतिक व्रत पर टिकता है।',
+          simpleDeepHi:
+            'गांधीजी की आहार-नीति चार स्तंभों पर खड़ी है: स्वास्थ्य-आधारित सनक से आगे Moral Principle तक पहुंचना, मां से किए वचन और विवेक से Ahiṃsā अपनाना, Asvāda के ज़रिए Brahmacarya और आत्म-संयम को साधना, तथा दूध निकालने के क्रूर Phooka तरीकों पर गंभीर नैतिक चिंता जताना।',
           layer1_whatIsIt:
             'In *“Diet and Morality”* (collected in Walters & Portmess eds., *Ethical Vegetarianism*, 1999, pp. 139–144), **Mohandas K. Gandhi** transforms vegetarianism from inherited caste custom or physical health hygiene into an uncompromising **moral and spiritual discipline** grounded in ***ahiṃsā* (non-violence)**, ***satya* (truthfulness)**, and ***asvāda* (control of the palate)**.',
           layer2_whyItMattersAndAnalogy:
@@ -388,6 +438,8 @@ const suite: CourseStudySuite = {
         'Confronts moral responsibility toward global extreme poverty through **Peter Singer (1972)** (*“Famine, Affluence, and Morality”*, *Philosophy & Public Affairs* 1(3): 229–243), **James Rachels (1979)** (*“Killing and Starving to Death”*, *Philosophy* 54(208): 159–171), and **Diana L. Eck (2013)** (*“The Religious Gift: Hindu, Buddhist, and Jain Perspectives on Dāna”*, *Social Research* 80(2): 359–379), enriched by **Edward Regis Jr. (1981)**, **Leif Wenar (2003)**, and **Nigel Dower (2012)**.',
       simpleIntro:
         'Imagine walking past a shallow pond and spotting a small child drowning. You can save the child in seconds, though it will ruin your expensive new shoes. Nobody doubts you must wade in. Yet right now, millions face fatal hunger and preventable disease that a modest donation could relieve. Why do we treat local rescue as a strict duty and distant aid as optional charity? This unit tests our excuses about distance, asks whether letting someone starve differs morally from killing them, and compares Western aid ethics with Hindu, Buddhist, and Jain traditions of dāna (generous giving).',
+      simpleIntroHi:
+        'कल्पना कीजिए आप एक उथले तालाब (Shallow Pond) के पास से गुजर रहे हैं और एक छोटा बच्चा डूब रहा है। आप सेकंडों में उसे बचा सकते हैं, बस आपके महंगे नए जूते खराब हो जाएंगे—कोई शक नहीं कि आपको पानी में उतरना चाहिए। लेकिन इसी वक्त करोड़ों लोग भूख और रोकी जा सकने वाली बीमारियों से मर रहे हैं जिन्हें थोड़ी सी मदद बचा सकती है। हम पास के बच्चे को बचाना फर्ज़ मानते हैं और दूर की मदद को सिर्फ वैकल्पिक दान क्यों? यह यूनिट दूरी के बहानों को परखती है, पूछती है कि भूख से मरने देना मारने से कितना अलग है, और पश्चिमी मदद की नैतिकता की तुलना हिंदू, बौद्ध व जैन परंपरा के Dāna से करती है।',
       readingGuides: [
         {
           citation: 'Singer (1972), "Famine, Affluence, and Morality"',
@@ -395,6 +447,10 @@ const suite: CourseStudySuite = {
             'Singer’s famous shallow-pond story forces an uncomfortable question: if ruining your shoes means nothing next to a child’s life, why should buying luxury items outrank saving a stranger from famine? Distance and other bystanders do not erase your duty. Under Singer’s principle, giving away surplus wealth to prevent acute suffering is not extra saintliness—it is basic obligation.',
           deepInsight:
             'Singer formulates both a strong and a moderate version of a consequentialist rescue principle: if we can prevent something very bad without sacrificing anything of comparable (or even morally significant) importance, we ought to do it. He systematically dismantles the traditional philosophical boundary between mandatory duty and supererogatory charity, provoking decades of debate on demandingness and partiality.',
+          simpleTakeawayHi:
+            'Peter Singer की प्रसिद्ध Shallow-pond कहानी एक असहज सवाल पूछती है: अगर एक बच्चे की जान के सामने आपके महंगे जूतों की कोई कीमत नहीं है, तो लग्ज़री चीज़ों पर पैसा खर्च करना अकाल से किसी अनजान की जान बचाने से बड़ा कैसे हो गया? दूरी या बाकी लोगों का चुप खड़े रहना आपका फर्ज़ नहीं मिटाता। Singer के अनुसार अपनी अतिरिक्त दौलत से जान बचाना कोई संतई नहीं, बल्कि बुनियादी नैतिक कर्तव्य है।',
+          deepInsightHi:
+            'Singer अपने बचाव सिद्धांत के Strong और Moderate दोनों रूप रखते हैं: यदि हम बिना किसी तुलनात्मक (या नैतिक रूप से महत्वपूर्ण) चीज़ की कुर्बानी दिए किसी बहुत बड़ी बुराई को रोक सकते हैं, तो हमें ऐसा करना चाहिए। वे अनिवार्य Duty और वैकल्पिक Supererogatory Charity के बीच की पारंपरिक दीवार को गिरा देते हैं।',
         },
         {
           citation: 'Rachels (1979), "Killing and Starving to Death"',
@@ -402,6 +458,10 @@ const suite: CourseStudySuite = {
             'Most people think actively poisoning someone is far worse than simply failing to send food to a starving stranger. Rachels challenges that comfort. Suppose a wealthy uncle lets his sick nephew die to inherit money, versus pushing him—both share the same cruel goal and outcome. Rachels argues that letting people starve when we can easily save them can be just as blameworthy as killing.',
           deepInsight:
             'Rachels interrogates the moral asymmetry between positive and negative duties—killing versus letting die—arguing that when motive, foresight, and cost of rescue are held equal, passive neglect bears comparable culpability. His analysis sets up direct friction with libertarian rights theorists like Edward Regis, who insist negative property rights constrain enforceable duties to aid.',
+          simpleTakeawayHi:
+            'ज़्यादातर लोग मानते हैं कि किसी को ज़हर देकर मारना, किसी भूखे अजनबी को खाना न भेजने से कहीं ज़्यादा बड़ा पाप है। James Rachels इस आरामदायक सोच को चुनौती देते हैं। जैसे एक लालची चाचा जायदाद के लिए बीमार भतीजे को मरने दे या खुद धक्का दे दे—दोनों में क्रूर नीयत और नतीजा एक ही है। Rachels कहते हैं कि जब हम आसानी से किसी की जान बचा सकते हों, तो उसे भूख से मरने देना भी हत्या जितना ही दोषपूर्ण हो सकता है।',
+          deepInsightHi:
+            'Rachels Positive और Negative Duties (Killing vs. Letting Die) के बीच की कथित नैतिक खाई पर प्रहार करते हैं। जब नीयत, पूर्वानुमान और बचाव की लागत बराबर हो, तो निष्क्रिय उपेक्षा भी उतनी ही दोषी है—जिसका विरोध Edward Regis जैसे Libertarian अधिकार-सिद्धांतकार Negative Property Rights के आधार पर करते हैं।',
         },
         {
           citation: 'Eck (2013), "The Religious Gift: Hindu, Buddhist, and Jain Perspectives on Dāna"',
@@ -409,6 +469,10 @@ const suite: CourseStudySuite = {
             'In South Asian traditions, giving (dāna) is not just dropping coins in a charity box; it is a sacred bond that weaves communities together. Eck shows how Hindus, Buddhists, and Jains treat generosity—especially feeding guests, ascetics, or the needy—as an everyday moral discipline that softens selfishness, honors the recipient, and sustains cosmic and social harmony.',
           deepInsight:
             'Eck offers a comparative phenomenology of dāna across Hindu, Buddhist, and Jain frameworks, examining how gift-giving operates simultaneously as ethical duty, spiritual purification, and socio-ritual exchange. Contrasting merit-oriented and non-attached giving with Western rights-and-utility models, she illuminates culturally embedded logics of obligation, reciprocity, and non-possessiveness.',
+          simpleTakeawayHi:
+            'दक्षिण एशियाई परंपराओं में Dāna सिर्फ दान पेटी में सिक्के डालना नहीं है; यह एक पवित्र रिश्ता है जो समाज को जोड़ता है। Diana Eck दिखाती हैं कि हिंदू, बौद्ध और जैन धर्म में अतिथि, संन्यासी या ज़रूरतमंद को भोजन कराना एक रोज़मर्रा की नैतिक साधना है जो स्वार्थ को कम करती है, लेने वाले का सम्मान करती है और सामाजिक तालमेल बनाए रखती है।',
+          deepInsightHi:
+            'Eck हिंदू, बौद्ध और जैन परंपराओं में Dāna का तुलनात्मक अध्ययन प्रस्तुत करती हैं, जहां दान एक साथ नैतिक कर्तव्य, आत्मिक शुद्धि और सामाजिक-धार्मिक आदान-प्रदान है। वे इसे पश्चिमी Rights-and-utility मॉडल से अलग करके गैर-आसक्ति और कर्तव्य की सांस्कृतिक समझ को उभारती हैं।',
         },
       ],
       concepts: [
@@ -416,6 +480,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Singer’s Shallow Pond, Strong vs. Moderate Principles, and Duty vs. Charity (1972)',
           tier: 'Basic',
+          simpleBasicsHi:
+            '1971 के पूर्वी बंगाल शरणार्थी संकट से प्रेरित होकर Peter Singer (1972) ने तर्क दिया कि अमीर लोगों के लिए भूखों की मदद करना वैकल्पिक "Charity" नहीं बल्कि अनिवार्य "Duty" है। तालाब में डूबते बच्चे की मिसाल से वे दो सिद्धांत देते हैं: Strong Principle (अगर बिना उतने ही बड़े नुकसान के बुराई रोक सकते हो, तो रोको) और Moderate Principle (अगर बिना किसी नैतिक रूप से महत्वपूर्ण चीज़ को खोए रोक सकते हो, तो रोको)।',
+          simpleDeepHi:
+            'Singer दिखाते हैं कि न भौगोलिक दूरी (Distance) कोई नैतिक फर्क डालती है, न ही यह बहाना कि "तालाब के पास तो और भी लोग खड़े हैं" (Bystander Effect)। इस तरह वे आम नैतिकता में मौजूद Duty और Supererogation (अतिरिक्त पुण्य) के बीच की सीमा को हटाकर ग्लोबल पॉवर्टी के खिलाफ सख्त नैतिक मांग रखते हैं।',
           layer1_whatIsIt:
             'In *“Famine, Affluence, and Morality”* (1972, prompted by the 1971 East Bengal refugee emergency), **Peter Singer** argues that affluent individuals are **morally obligated**—not merely generously encouraged—to donate substantial wealth to prevent starvation and poverty-related deaths wherever doing so sacrifices nothing of comparable (or even significant) moral importance.',
           layer2_whyItMattersAndAnalogy:
@@ -433,6 +501,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Rachels on Killing vs. Starving to Death & Regis’s Rights-Based Critique (1979 / 1981)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'कोई कह सकता है कि "ठीक है, मैंने भूख राहत में पैसे देने के बजाय 50,000 का नया गैजेट खरीद लिया, पर कम से कम मैंने किसी को गोली तो नहीं मारी!" James Rachels (1979) पूछते हैं कि जब दोनों मामलों में लागत, जानकारी और नतीजा (मौत) एक जैसा है, तो केवल खुद हाथ चलाने बनाम हाथ न हिलाने से नैतिक अपराध कैसे गायब हो जाता है? उनके मुताबिक केवल Killing बनाम Letting Die का यांत्रिक अंतर कोई नैतिक छूट नहीं देता।',
+          simpleDeepHi:
+            'वहीं Libertarian दार्शनिक Edward Regis (1981) Rachels का विरोध करते हुए Negative Rights (किसी को नुकसान न पहुंचाने का अधिकार) और Positive Claims (मदद पाने का अधिकार) का अंतर बचाते हैं। Regis के अनुसार किसी पर जानलेवा कारण शुरू करना और किसी की स्वाभाविक स्थिति में दखल न देना कानूनी व नैतिक रूप से एक नहीं हैं।',
           layer1_whatIsIt:
             'In *“Killing and Starving to Death”* (*Philosophy*, 1979, pp. 159–171), **James Rachels** attacks commonsense morality’s comforting assumption that **letting people starve** is vastly less evil than **actively killing them**. Using controlled thought experiments, Rachels argues that the **bare causal difference between active killing and passive letting-die carries zero intrinsic moral weight** when intention, cost, and foreknowledge are held constant—a provocative claim sharply contested by **Edward Regis Jr. (1981)**.',
           layer2_whyItMattersAndAnalogy:
@@ -450,6 +522,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Indic Approaches to Gifting: Hindu, Buddhist, and Jain Perspectives on Dāna (Eck 2013)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'पश्चिमी बहसें अक्सर मदद को या तो ठंडी हिसाब-किताब वाली ड्यूटी बना देती हैं या अमीर दाता का अहसान। Diana Eck (2013) दक्षिण एशिया के Dāna (बिना बदले की उम्मीद के निस्वार्थ दान) से एक तीसरा रास्ता दिखाती हैं—जो Dakṣiṇā (काम या कर्मकांड की फीस) से बिल्कुल अलग है। हिंदू परंपरा में Annadāna और Sāttvika दान, बौद्ध धर्म में पहली Pāramitā और Alobha (लोभ-त्याग), तथा जैन धर्म में चार प्रकार का दान (आहार, औषधि, ज्ञान, अभय) इसका आधार हैं।',
+          simpleDeepHi:
+            'Eck के विश्लेषण में Dāna सिर्फ पेट भरने की लेन-देन नहीं, बल्कि दाता के अहंकार को गलाने और ग्रहण करने वाले की गरिमा (जैसे पात्र को सम्मान देने) का आध्यात्मिक अनुशासन है, जो भूख के विरुद्ध न्याय को सामाजिक-ब्रह्मांडीय कर्तव्य से जोड़ता है।',
           layer1_whatIsIt:
             'In *“The Religious Gift: Hindu, Buddhist, and Jain Perspectives on Dāna”* (*Social Research*, 2013, pp. 359–379), **Diana L. Eck** analyzes South Asia’s rich ethical philosophy of ***dāna*** (selfless giving without expectation of material return) across Hindu, Buddhist, and Jain sources—revealing how Indic traditions frame generosity against hunger not merely as external utilitarian redistribution (*Singer*), but as a cosmic, relational, and ego-dissolving spiritual virtue.',
           layer2_whyItMattersAndAnalogy:
@@ -556,6 +632,8 @@ const suite: CourseStudySuite = {
         'Analyzes end-of-life ethics, conceptual boundaries, and constitutional-cultural debates through **Philippa Foot (1977)** (*“Euthanasia”*, *Philosophy & Public Affairs* 6(2): 85–112) and **P. Boopathi (2024)** (*“Dying with Dignity: Religious, Legal and Ethical Implications of the Euthanasia Debate in India”*, in *The Circle of Life*, pp. 191–214), juxtaposed with the Suggested Readings confrontation between **Michael Tooley (2014)** and **Daniel Callahan (2014)**.',
       simpleIntro:
         'When someone you love is trapped in painful, incurable illness and begs for release, what does compassion demand—and what does justice forbid? Euthanasia forces law, medicine, and personal conscience into a painful collision. This unit clears up common confusions between letting a patient die by stopping machines, giving a lethal dose, and doing what truly serves the patient rather than impatient relatives. You will follow Philippa Foot’s classic patient-centered distinction between justice and charity, and then trace how India’s courts, constitution, and religious traditions wrestle with dying with dignity.',
+      simpleIntroHi:
+        'जब आपका कोई अपना दर्दनाक, लाइलाज बीमारी में फंसा हो और मुक्ति की भीख मांगे, तो करुणा (Compassion) क्या मांगती है—और न्याय (Justice) क्या रोकता है? Euthanasia कानून, चिकित्सा और निजी अंतरात्मा के बीच एक दर्दनाक टकराव पैदा करती है। यह यूनिट मशीनें हटाकर मरने देने (Passive) और जानलेवा दवा देने (Active) के बीच की उलझनों को साफ करती है। आप Philippa Foot के Justice और Charity वाले प्रसिद्ध भेद को समझेंगे, और फिर देखेंगे कि भारत की अदालतें, संविधान (Article 21) और विविध धर्म सम्मान के साथ मरने (Dying with Dignity) पर कैसे बहस करते हैं।',
       readingGuides: [
         {
           citation: 'Foot (1977), "Euthanasia" (Philosophy & Public Affairs, pp. 85–112)',
@@ -563,6 +641,10 @@ const suite: CourseStudySuite = {
             'People often lump every mercy killing together, yet motive makes all the difference. Foot insists euthanasia means ending or allowing death specifically for the patient’s own good, because continuing life has become a harsh burden to them. Saving hospital money or sparing relatives grief is not euthanasia—the patient’s own welfare is the whole test.',
           deepInsight:
             'Foot constructs a rigorous, patient-centered definition of euthanasia, arguing that an act counts as euthanasia only when death is genuinely a benefit to the person who dies, judged against basic human goods rather than bystanders’ convenience. She separates conceptual definition from moral permissibility, setting up a subtle virtue-theoretic framework.',
+          simpleTakeawayHi:
+            'लोग अक्सर हर दया-मृत्यु को एक ही मान लेते हैं, लेकिन असली फर्क नीयत और फायदे का है। Philippa Foot ज़ोर देकर कहती हैं कि Euthanasia का मतलब तभी है जब मौत खुद उस मरीज़ की भलाई के लिए हो, क्योंकि जीना उसके लिए असहनीय बोझ बन गया है। अस्पताल के पैसे बचाने या रिश्तेदारों की परेशानी कम करने के लिए किसी की जान लेना Euthanasia नहीं है—एकमात्र कसौटी खुद मरीज़ का हित है।',
+          deepInsightHi:
+            'Foot Euthanasia की एक सख्त, मरीज़-केंद्रित (Patient-centered) परिभाषा गढ़ती हैं: कोई कार्य तभी Euthanasia कहलाएगा जब मृत्यु वास्तव में मरने वाले व्यक्ति के लिए लाभकारी हो, न कि आसपास के लोगों की सुविधा के लिए। वे इसकी वैचारिक परिभाषा को नैतिक अनुमति से अलग रखकर Virtue Ethics की नींव रखती हैं।',
         },
         {
           citation: 'Foot (1977), "Euthanasia" (JSTOR edition, pp. 85–112 cont.: Active vs. Passive & Rights)',
@@ -570,6 +652,10 @@ const suite: CourseStudySuite = {
             'Even if death would relieve suffering, may a doctor actively end a life, or only withdraw burdensome treatment? Foot separates charity (wanting the patient’s pain to end) from justice (respecting a person’s right not to be killed without consent). Charity can favor easing death, yet justice strictly blocks non-voluntary active killing and explains why passive refusal differs legally.',
           deepInsight:
             'In the second arc of her argument, Foot maps active versus passive and voluntary versus non-voluntary cases onto the conflict between the virtues of charity and justice. Unlike strict utilitarians such as Michael Tooley, she defends a rights-based asymmetry between withdrawing extraordinary support and directly administering lethal agency, while acknowledging borderline cases.',
+          simpleTakeawayHi:
+            'मान भी लें कि मौत से दर्द खत्म होगा, फिर भी क्या डॉक्टर को सक्रिय रूप से जान लेनी चाहिए या केवल भारी इलाज बंद करना चाहिए? Foot Charity (मरीज़ का दुख खत्म करने की इच्छा) को Justice (बिना सहमति किसी की जान न लेने के अधिकार) से अलग करती हैं। करुणा भले ही राहत की ओर झुके, लेकिन न्याय बिना सहमति के Active Killing को सख्ती से रोकता है।',
+          deepInsightHi:
+            'अपने तर्क के दूसरे हिस्से में Foot Active बनाम Passive और Voluntary बनाम Non-voluntary मामलों को Charity और Justice के गुणों के टकराव पर रखती हैं। Michael Tooley जैसे Utilitarians से अलग, वे असाधारण जीवन-रक्षक सहायता हटाने और सीधी जानलेवा कार्रवाई के बीच अधिकार-आधारित अंतर का बचाव करती हैं।',
         },
         {
           citation: 'Boopathi (2024), "Dying with Dignity: Religious, Legal and Ethical Implications in India"',
@@ -577,6 +663,10 @@ const suite: CourseStudySuite = {
             'In India, end-of-life choices sit at the crossroads of Supreme Court rulings, joint-family care, and diverse spiritual beliefs. Boopathi traces how Indian law moved from criminalizing suicide toward recognizing a constitutional right to die with dignity—allowing passive withdrawal of life support and living wills—while Hindu, Islamic, Christian, and Jain voices debate suffering, karma, and compassion.',
           deepInsight:
             'Boopathi contextualizes Indian bioethics across landmark jurisprudence (Aruna Shanbaug, Common Cause) under Article 21’s guarantee of bodily autonomy and dignity. Balancing constitutional secularism with plural religious ethics—from Jain sallekhana (peaceful fasting) to Christian sanctity-of-life norms—the study reveals practical friction around hospital safeguards, advance directives, and family decision-making.',
+          simpleTakeawayHi:
+            'भारत में जीवन के अंत के फैसले सुप्रीम कोर्ट के निर्णयों, संयुक्त परिवार की देखभाल और विविध धार्मिक विश्वासों के चौराहे पर खड़े हैं। Boopathi बताते हैं कि कैसे भारतीय कानून आत्महत्या को अपराध मानने से आगे बढ़कर "गरिमा के साथ मरने" (Right to Die with Dignity) तक पहुंचा—जिसमें Passive Euthanasia और Living Wills की इजाज़त दी गई—जबकि हिंदू, इस्लाम, ईसाई और जैन विचारक कर्म, करुणा और पीड़ा पर बहस करते हैं।',
+          deepInsightHi:
+            'Boopathi भारतीय Bioethics को Article 21 के तहत Aruna Shanbaug और Common Cause जैसे ऐतिहासिक फैसलों के संदर्भ में देखते हैं। वे संवैधानिक धर्मनिरपेक्षता और जैन Sallekhanā से लेकर ईसाई Sanctity-of-life तक की विविध धार्मिक नैतिकता के बीच अस्पताल के सुरक्षा उपायों और पारिवारिक फैसलों की व्यावहारिक अड़चनों को उजागर करते हैं।',
         },
       ],
       concepts: [
@@ -584,6 +674,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Taxonomy of Euthanasia and Philippa Foot’s Patient-Centered Definition (Foot 1977)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'इतिहास में तानाशाही हुकूमतों ने दिव्यांग नागरिकों के सामूहिक कत्ल को भी "Euthanasia" का झूठा नाम दिया था। Philippa Foot (1977) इस शब्द की गरिमा बचाते हुए साफ कहती हैं कि Euthanasia (अच्छी/आसान मौत) केवल तभी है जब मौत खुद मरने वाले मरीज़ के अपने हित में हो। इसे सहमति के आधार पर (Voluntary, Non-Voluntary, Involuntary) और तरीके के आधार पर (Active बनाम Passive) बांटा जाता है।',
+          simpleDeepHi:
+            'Foot के मुताबिक अगर कोई कदम मरीज़ के दर्द के लिए नहीं बल्कि अस्पताल की जगह खाली करने या परिवार के बोझ के लिए उठाया जाए, तो वह परिभाषा से ही Euthanasia नहीं है। Involuntary Euthanasia (सक्षम मरीज़ की मर्ज़ी के खिलाफ) को तो वे साफ हत्या मानती हैं, और Non-Voluntary (जैसे कोमा के मरीज़) में भी बहुत कड़ी शर्तें रखती हैं।',
           layer1_whatIsIt:
             'In *“Euthanasia”* (1977, pp. 85–112), **Philippa Foot** sharpens the meaning of *euthanasia* (Greek *eu* + *thanatos*, “good/easy death”) against dangerous misuse: an act or omission counts as euthanasia **strictly when bringing about or allowing death is intended and actually functions *for the sake of the person who dies***—never merely to save hospital costs, spare exhausted relatives, or eliminate “socially useless” lives.',
           layer2_whyItMattersAndAnalogy:
@@ -601,6 +695,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Justice, Charity, and the Active–Passive Debate (Foot 1977; Tooley 2014; Callahan 2014)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अगर एक लाइलाज कैंसर मरीज़ वेंटिलेटर हटवाकर 10 दिन घुटने के बजाय तुरंत दर्द-रहित इंजेक्शन मांगता है, तो Michael Tooley पूछते हैं कि जब दोनों का मकसद राहत है तो इंजेक्शन पर रोक क्यों? इसके जवाब में Philippa Foot Charity (दया) और Justice (अधिकार) को अलग रखती हैं, जबकि Daniel Callahan चेतावनी देते हैं कि डॉक्टरों को जान लेने का हक देना चिकित्सा पेशे के मूल विश्वास और Slippery Slope को खतरे में डाल देगा।',
+          simpleDeepHi:
+            'यहां तीन पक्ष साफ टकराते हैं: Foot मानती हैं कि Voluntary Passive स्पष्ट रूप से न्यायसंगत है पर Active में सामाजिक दबाव का जोखिम है; Tooley (2014) Autonomy और Active/Passive Parity से Active Euthanasia का समर्थन करते हैं; और Callahan (2014) Medical Ethos की रक्षा के लिए Active Euthanasia का विरोध करते हैं।',
           layer1_whatIsIt:
             'Why not legalize **voluntary active euthanasia** immediately whenever **Charity (compassion)** favors ending suffering? **Philippa Foot (1977)** answers by balancing **two distinct virtues—Charity and Justice (rights)**—preserving a guarded moral distinction between **active killing** and **passive letting-die**, directly sparking the fierce modern debate between **Michael Tooley (2014)** (defending active euthanasia) and **Daniel Callahan (2014)** (opposing euthanasia legalization).',
           layer2_whyItMattersAndAnalogy:
@@ -618,6 +716,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'The Indian Euthanasia Debate: Constitutional Dignity, Passive Legalization, and Religious Contexts (Boopathi 2024)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'पश्चिमी Bioethics अक्सर मान लेती है कि हर व्यक्ति के पास अच्छा बीमा है और वह अकेला फैसला लेता है। लेकिन भारत में करोड़ों लोग जेब से अस्पताल का खर्च भरते हैं और बड़े परिवारों पर निर्भर हैं। P. Boopathi (2024) दिखाते हैं कि इसी वजह से भारत ने Gian Kaur (1996) से Aruna Shanbaug (2011) और फिर Common Cause (2018) तक पहुंचकर Article 21 के तहत Passive Euthanasia और Living Wills को तो माना, पर Active Euthanasia को अभी भी रोके रखा है।',
+          simpleDeepHi:
+            'Boopathi कानूनी सफर के साथ भारतीय धार्मिक दृष्टिकोणों की भी जांच करते हैं: जैसे साधारण आत्महत्या (Ātmahatyā) और जैन Sallekhanā या हिंदू Prāyopaveśa (शांतिपूर्ण उपवास) के बीच का गहरा नैतिक अंतर। गरीब अस्पतालों और आर्थिक दबावों के कारण भारत में Active Euthanasia के दुरुपयोग का खतरा अभी गंभीर बना हुआ है।',
           layer1_whatIsIt:
             'In *“Dying with Dignity: Religious, Legal and Ethical Implications of the Euthanasia Debate in India”* (*The Circle of Life*, 2024, pp. 191–214), **P. Boopathi** traces how India navigated fierce tensions among **constitutional fundamental rights (Article 21)**, **clinical realities** (*Aruna Shanbaug*, *Common Cause*), and **plural Indic religious traditions** (*prāyopaveśa*, *sallekhanā*, *ahiṃsā*) to legalize **passive euthanasia and Living Wills** while keeping **active euthanasia prohibited**.',
           layer2_whyItMattersAndAnalogy:

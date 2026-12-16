@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Every civilization builds its own deep toolkit for asking ’Who are we, how do we know, and how should we live together?’ Indian Knowledge System (IKS) invites you to explore classical India’s intellectual architecture on its own terms—not squeezed awkwardly into borrowed labels. First, we map the eighteen traditional fields of knowledge (vidyāsthānas) and read the Kaṭha Upaniṣad on choosing lasting wisdom over flashy pleasure. Next, K. C. Bhattacharyya and Rajiv Malhotra examine why blindly copying foreign frameworks distorts Indian ideas, calling for ’Swaraj in ideas.’ Then we explore Buddhist, Jaina, and Advaita insights into dreams, emotions, and mind. Finally, the Mahābhārata and Emperor Aśoka show ethics inside political power.',
+    simpleOverviewHi:
+      'हर सभ्यता यह पूछने के लिए अपने गहरे औज़ार बनाती है कि ’हम कौन हैं, हम कैसे जानते हैं, और हमें साथ कैसे रहना चाहिए?’ Indian Knowledge System (IKS) आपको प्राचीन भारत की ज्ञान-परंपरा को उसकी अपनी शर्तों पर समझने का न्योता देता है — न कि उधार लिए हुए विदेशी खांचों में जबरन फिट करके। पहले हम ज्ञान की 18 पारंपरिक शाखाओं (vidyāsthānas) का नक्शा देखते हैं और Kaṭha Upaniṣad में पढ़ते हैं कि कैसे क्षणिक सुख की जगह टिकाऊ सत्य को चुना जाता है। इसके बाद K. C. Bhattacharyya और Rajiv Malhotra दिखाते हैं कि विदेशी फ्रेमवर्क की अंधी नकल भारतीय विचारों को कैसे विकृत करती है, और ’Swaraj in ideas’ की मांग करते हैं। फिर हम सपनों, भावनाओं और मन पर Buddhist, Jaina और Advaita दृष्टि समझते हैं, और अंत में Mahābhārata तथा सम्राट Aśoka के ज़रिए राजसत्ता के भीतर नैतिकता की जांच करते हैं।',
     whatIsIt:
       'Indian Knowledge System (IKS)—DU M.A. Elective DSE 5 (introduced under NEP 2025–26)—examines the philosophical foundations, epistemic architecture, conceptual untranslatability, psycho-ethical depth, and statecraft of classical Indic civilization. Bridging **Kapil Kapoor’s Vidyāsthāna taxonomy, K. C. Bhattacharyya’s "Swaraj in Ideas," Rajiv Malhotra’s "Sanskrit Non-Translatables," Gauḍapāda, Asaṅga, Jaina psychology, *Mahābhārata* war ethics, and Upinder Singh’s study of Aśokan statecraft**, DSE 5 reveals Indic knowledge as a living rational–contemplative civilization rather than passive folklore.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'This unit introduces the structural unity, epistemic grammar, and literary canon of Indian Knowledge Systems through **Kapil Kapoor (2014)** (*"Nature, Philosophy and Character"* in *IKS*) and **Swami Ranganāthānanda (2016)** (*The Message of Upaniṣads*, Lectures on *Kaṭha Upaniṣad*): clarifying the holistic integration of **14/18 Vidyāsthānas**, *śruti* vs. *smṛti*, and the perennial human quest articulated by fearless **Naciketā**.',
       simpleIntro:
         'If you walked into a classical Indian university, what subjects would fill its curriculum—from astronomy, grammar, and medicine to law, music, and self-knowledge? Kapil Kapoor helps us see that Indian tradition treated all these disciplines as connected branches of one living quest for truth, organized into foundational texts (Śruti, timeless principles) and adaptable social traditions (Smṛti, practices updated across changing times). Pairing this map with Swami Ranganāthānanda’s warm commentary on the Kaṭha Upaniṣad, we meet young Naciketā, who refuses wealth and long life in order to ask Death himself the deepest question about what endures.',
+      simpleIntroHi:
+        'अगर आप किसी प्राचीन भारतीय विश्वविद्यालय में जाते, तो वहां कौन-कौन से विषय पढ़ाए जा रहे होते — खगोलशास्त्र, व्याकरण और चिकित्सा से लेकर कानून, संगीत और आत्म-ज्ञान तक? Kapil Kapoor हमें समझाते हैं कि भारतीय परंपरा इन सबको सत्य की एक ही जीवंत खोज की आपस में जुड़ी शाखाओं के रूप में देखती थी, जो बुनियादी सिद्धांतों (Śruti) और बदलते समय के साथ ढलने वाली सामाजिक परंपराओं (Smṛti) में बंटी थीं। इसके साथ Swami Ranganāthānanda की Kaṭha Upaniṣad वाली व्याख्या हमें युवा Naciketā से मिलाती है, जो धन और लंबी उम्र ठुकराकर सीधे मृत्यु के देवता से पूछ बैठता है कि आखिर हमेशा क्या टिकता है।',
       readingGuides: [
         {
           citation: 'Kapil Kapoor (2014) — Nature, Philosophy and Character in Indian Knowledge Systems & Swami Ranganāthānanda (2016) — The Message of Upaniṣads',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Kapoor shows Indian knowledge wasn’t split into warring ’science versus religion’ camps; it organized 14 or 18 connected branches (vidyāsthānas), balancing timeless truths (Śruti) with evolving social rules (Smṛti). Ranganāthānanda then brings the Kaṭha Upaniṣad to life: young Naciketā shows fearless curiosity, choosing enduring inner good (śreyas) over short-lived pleasant distractions (preyas).',
           deepInsight:
             'Kapoor systematizes the Indic epistemic architecture (parā/aparā vidyā, śāstra taxonomy, oral-textual transmission) and clarifies how śruti anchors trans-historical principles while smṛti permits contextual revision. Ranganāthānanda’s exposition of the Kaṭha frames śraddhā (trusting inquiry) and the śreyas–preyas distinction as the ethical-epistemic prerequisite for self-knowledge (ātma-vidyā).',
+          simpleTakeawayHi:
+            'Kapoor दिखाते हैं कि भारतीय ज्ञान ’science बनाम religion’ के झगड़ते हुए खेमों में नहीं बंटा था; बल्कि उसने 14 या 18 जुड़ी हुई शाखाओं (vidyāsthānas) में शाश्वत सत्य (Śruti) और बदलते सामाजिक नियमों (Smṛti) के बीच संतुलन बनाया। फिर Ranganāthānanda Kaṭha Upaniṣad को जीवंत बनाते हैं: युवा Naciketā निडर जिज्ञासा दिखाते हुए कम समय टिकने वाले सुख (preyas) के बजाय टिकाऊ भीतरी कल्याण (śreyas) को चुनता है।',
+          deepInsightHi:
+            'Kapoor भारतीय ज्ञान-व्यवस्था (parā/aparā vidyā, śāstra का वर्गीकरण, और मौखिक-लिखित परंपरा) को व्यवस्थित करते हुए स्पष्ट करते हैं कि कैसे śruti इतिहास से परे मूल सिद्धांतों को थामे रखती है जबकि smṛti समय और संदर्भ के अनुसार बदलाव की गुंजाइश देती है। Ranganāthānanda की Kaṭha व्याख्या śraddhā (अंधविश्वास नहीं बल्कि भरोसेमंद खोजी भाव) और śreyas–preyas के विवेक को आत्म-ज्ञान (ātma-vidyā) की पहली नैतिक-बौद्धिक शर्त बनाती है।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Kapil Kapoor (2014): Nature, Epistemology & the 14/18 Vidyāsthānas of IKS',
           tier: 'Basic',
+          simpleBasicsHi:
+            '2014 के अपने लेख ’Nature, Philosophy and Character’ में Kapil Kapoor बताते हैं कि Indian Knowledge System (IKS) हजारों साल से चली आ रही मौखिक और लिखित परंपरा है, जो व्यावहारिक विज्ञान (vijñāna), ज्ञान (jñāna) और मुक्ति देने वाली समझ (prajñā / mokṣa) को एक साथ जोड़ती है। आज के विश्वविद्यालयों के बंद कमरों की तरह नहीं जहाँ भौतिकशास्त्री कवि से बात नहीं करता — बल्कि यह एक विशाल बरगद के पेड़ की तरह है जिसकी 14 या 18 Vidyāsthānas एक ही जड़ से जुड़ी हैं।',
+          simpleDeepHi:
+            'Kapil Kapoor (2014) के अनुसार IKS चार खंभों पर टिका है: मौखिक-गुरु-शिष्य परंपरा और शास्त्रार्थ (vāda) की निरंतरता, और चार वेद, छह Vedāṅgas, चार Śāstras तथा चार Upavedas वाला समग्र वर्गीकरण। यह परंपरा शब्द (Śabda), तर्क (Tarka) और प्रत्यक्ष अनुभव (Anubhava) को मिलाकर सांसारिक उन्नति (Abhyudaya) और परम कल्याण (Niḥśreyasa) दोनों का रास्ता खोलती है।',
           layer1_whatIsIt:
             'In *"Nature, Philosophy and Character"* (*Indian Knowledge Systems*, 2014), **Kapil Kapoor** defines the **Indian Knowledge System (`IKS`)** as an unbroken, multi-millennial oral-and-textual civilizational pursuit of truth unifying **knowledge (*jñāna*), practical sciences (*vijñāna*), and liberating realization (*prajñā / mokṣa*)**. Rejecting artificial Western silos splitting physics from ethics, astronomy from grammar, or mind from cosmos, IKS organizes all human inquiry coherently into **14 (`later 18`) *Vidyāsthānas* (Abodes of Learning)** plus **64 empirical arts (*Kalās*)**.',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Śruti and Smṛti Literature: Eternal Principles vs. Historical Adaptability',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'भारतीय परंपरा अपने मूल ग्रंथों को दो हिस्सों में बांटती है: Śruti (’जो सुना गया’) और Smṛti (’जो याद रखा गया’)। Swami Ranganāthānanda (2016) समझाते हैं कि Śruti (चार वेद, जिनमें Saṃhitā, Brāhmaṇa, Āraṇyaka और अंत में Upaniṣads आते हैं) शाश्वत सत्यों को बताती है, ठीक वैसे जैसे गुरुत्वाकर्षण के नियम इंसानों ने बनाए नहीं बल्कि खोजे हैं — जबकि Smṛti (Itihāsas, Gītā, Purāṇas, Dharmaśāstras) शहर के ट्रैफिक नियमों की तरह हैं जो बदलते समाज के साथ बदलते हैं।',
+          simpleDeepHi:
+            'जब कभी Śruti और Smṛti में टकराव हो, तो शाश्वत सिद्धांत होने के कारण Śruti की बात ऊपर मानी जाती है और Smṛti को नए युग के अनुसार फिर से रचा जा सकता है। हर वेद के भीतर कर्मकांड (Saṃhitā और Brāhmaṇa) से चिंतन (Āraṇyaka) और फिर दार्शनिक शिखर (Upaniṣads) तक की यात्रा होती है — और दिलचस्प बात यह है कि Bhagavad Gītā, Prasthāna-trayī का हिस्सा होते हुए भी, तकनीकी रूप से Smṛti श्रेणी में आती है।',
           layer1_whatIsIt:
             'Indian textual tradition classifies its foundational canon into **Śruti ("that which is heard")** and **Smṛti ("that which is remembered")**. As **Swami Ranganāthānanda (2016)** explains in *The Message of Upaniṣads*, **Śruti** (`four Vedas, each structured into Saṃhitā, Brāhmaṇa, Āraṇyaka, and culminating in the philosophical **Upaniṣads**`) records **timeless universal spiritual truths discovered by *Ṛṣis* like physical laws**, whereas **Smṛti** (*Epics Rāmāyaṇa & Mahābhārata, Purāṇas, Dharmaśāstras, Philosophical Sūtras*) **applies those eternal values practically into shifting social eras—changing whenever society outgrows old rules**!',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Swami Ranganāthānanda on Kaṭha Upaniṣad: Śreyas vs. Preyas & Fearless Inquiry',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '’The Message of Upaniṣads’ (2016) में Swami Ranganāthānanda Kaṭha Upaniṣad का वह मशहूर संवाद खोलते हैं जहाँ किशोर Naciketā खुद मृत्यु के देवता Yama के सामने खड़ा है। Yama उसे अथाह दौलत, राजपाट, संगीत और हज़ार साल की जवानी का लालच देते हैं ताकि वह आत्म-ज्ञान वाला तीसरा सवाल छोड़ दे — लेकिन Naciketā टस से मस नहीं होता और कहता है कि सारे भोग कल की सुबह तक थका देंगे, मुझे तो असली अमर सत्य जानना है।',
+          simpleDeepHi:
+            'Ranganāthānanda समझाते हैं कि ’Upa-ni-ṣad’ का मतलब है गुरु के पास बैठकर अज्ञान (avidyā) मिटाना, और Naciketā की śraddhā कोई डरपोक अंधविश्वास नहीं बल्कि निडर सत्य-खोज है। इस संवाद का केंद्र Śreyas (टिकाऊ श्रेष्ठ कल्याण) और Preyas (तुरंत लुभाने वाला पर क्षणिक सुख) का फर्क है, जो हमें उसी प्रसिद्ध आह्वान तक लाता है: ’उठो, जागो और लक्ष्य पाने तक मत रुको!’ (Kaṭha 1.3.14)।',
           layer1_whatIsIt:
             'In **The Message of Upaniṣads** (2016, *Lectures on Kaṭha Upaniṣad*), **Swami Ranganāthānanda** unpacks one of world literature’s greatest philosophical dialogues: teenage truth-seeker **Naciketā** rejecting wealth, kingdoms, music, and centuries of sensual luxury offered by **Yama (Lord of Death)** (`First & Second Boons settled, demanding purely Third Boon: **"What lies beyond bodily death?"**`), grounding IKS’s supreme ethical–epistemic choice between **Śreyas (*the enduring Good*)** and **Preyas (*the fleeting Pleasant*)**.',
           layer2_whyItMattersAndAnalogy:
@@ -202,6 +222,8 @@ const suite: CourseStudySuite = {
         'This unit examines the methodological crisis of postcolonial Indian thought via **Krishna Chandra Bhattacharyya’s (1977, orig. ~1929)** celebrated lecture **"Swaraj in Ideas"**—warning against silent **"slavery of the mind"** and advocating **critical creative assimilation** over mechanical mimicry—alongside **Rajiv Malhotra’s (2020)** **Sanskrit Non-Translatables** demonstrating how false English equivalences distort *Dharma, Advaita, Rāṣṭra, Darśana, Yajña, Tapa, Samādhi, and Brahman*.',
       simpleIntro:
         'Have you ever tried translating a beloved family proverb into another language, only to feel half its soul evaporated in translation? Now imagine translating an entire civilization’s core philosophical words—like dharma, ātman, or yoga—by swapping them for ’religion,’ ’soul,’ or ’stretching’! In 1931, philosopher K. C. Bhattacharyya warned against ’slavery of the mind,’ urging Indians to think creatively from their own intellectual roots rather than borrowing lenses uncritically. Together with Rajiv Malhotra’s case for keeping key Sanskrit terms untranslated, this unit teaches how to compare world traditions without erasing their distinctive insights.',
+      simpleIntroHi:
+        'क्या आपने कभी किसी प्यारी घरेलू कहावत का दूसरी भाषा में अनुवाद करने की कोशिश की है, और महसूस किया कि अनुवाद में उसकी आधी जान ही निकल गई? अब सोचिए कि पूरी सभ्यता के बुनियादी दार्शनिक शब्दों — जैसे dharma, ātman या yoga — का अनुवाद बस ’religion’, ’soul’ या ’stretching’ से कर दिया जाए तो क्या होगा! 1931 में दार्शनिक K. C. Bhattacharyya ने ’दिमागी गुलामी’ से आगाह किया और कहा कि उधार के चश्मे पहनने के बजाय भारतीयों को अपनी जड़ों से रचनात्मक चिंतन करना चाहिए। Rajiv Malhotra के इस तर्क के साथ कि कुछ खास संस्कृत शब्दों का अनुवाद नहीं किया जाना चाहिए, यह unit सिखाती है कि अपनी मौलिकता खोए बिना दुनिया की परंपराओं से संवाद कैसे करें।',
       readingGuides: [
         {
           citation: 'K. C. Bhattacharyya (1977) — ’Swaraj in Ideas’ & Rajiv Malhotra (2020) — Sanskrit Non-Translatables',
@@ -209,6 +231,10 @@ const suite: CourseStudySuite = {
             'Bhattacharyya distinguishes outward political freedom from inner ’Swaraj in ideas’—thinking for yourself instead of automatically judging your own heritage through imported Western categories, while still welcoming genuine dialogue. Malhotra builds on this practically: words like dharma, karma, or prāṇa carry rich meanings that shrink or twist when forced into rough English substitutes, so we should learn the original concepts directly.',
           deepInsight:
             'Bhattacharyya’s 1931 lecture diagnoses cultural subjection—where colonized thinkers lose confidence in indigenous categories and engage in uncritical mimicry—advocating critical synthesis rather than xenophobic isolation. Malhotra operationalizes this at the lexical-ontological level by arguing that translating Sanskrit technical terms into Judeo-Christian or secular-modern equivalents (dharma → ’religion’, ātman → ’soul’) introduces systematic semantic distortion.',
+          simpleTakeawayHi:
+            'Bhattacharyya बाहरी राजनीतिक आज़ादी और भीतरी ’Swaraj in ideas’ में फर्क करते हैं — यानी अपनी विरासत को आँख बंद करके विदेशी पैमानों से तौलने के बजाय खुद सोचना, हालांकि खुले संवाद का स्वागत भी करते रहना। Malhotra इसे भाषा के स्तर पर आगे बढ़ाते हैं: dharma, karma या prāṇa जैसे शब्दों में इतने गहरे अर्थ होते हैं कि मोटे अंग्रेजी विकल्पों में ढालने पर वे सिकुड़ या बदल जाते हैं, इसलिए हमें मूल शब्द ही सीखने चाहिए।',
+          deepInsightHi:
+            'Bhattacharyya का 1931 का व्याख्यान cultural subjection का निदान करता है — जहाँ उपनिवेश बने समाज के विचारक अपनी देशज श्रेणियों पर भरोसा खोकर अंधी नकल करने लगते हैं — और संकीर्ण अलगाव के बजाय आलोचनात्मक संश्लेषण (critical synthesis) का रास्ता चुनते हैं। Malhotra इसे शब्द-स्तर पर लागू करते हुए तर्क देते हैं कि संस्कृत के तकनीकी शब्दों को Judeo-Christian या आधुनिक सेकुलर शब्दों (जैसे dharma → ’religion’, ātman → ’soul’) में बदलने से व्यवस्थित अर्थ-विकृति पैदा होती है।',
         },
       ],
       concepts: [
@@ -216,6 +242,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'K. C. Bhattacharyya: "Swaraj in Ideas" — Cultural Subjection vs. Critical Synthesis',
           tier: 'Basic',
+          simpleBasicsHi:
+            'अपने मशहूर भाषण ’Swaraj in Ideas’ (1977) में Krishna Chandra Bhattacharyya (KCB) राजनीतिक आज़ादी (केवल शासक बदलने) और असली वैचारिक आज़ादी (Cultural / Intellectual Swaraj) के बीच बड़ा फर्क दिखाते हैं। एक बढ़ई के उदाहरण से समझिए: एक तरीका तो यह है कि पड़ोसी की विदेशी आरी देखकर वह अपने पुरखों के औज़ारों से शर्मिंदा होकर उनकी अंधी नकल करने लगे (Cultural Subjection), और दूसरा तरीका यह है कि अपनी कारीगरी को ज़िंदा रखते हुए उस नई तकनीक को अपनी ज़रूरत के हिसाब से अपनाए।',
+          simpleDeepHi:
+            'KCB चेतावनी देते हैं कि राजनीतिक गुलामी से तुरंत गुस्सा आता है, पर cultural subjection विश्वविद्यालयों के ज़रिए चुपचाप दिमाग पर कब्ज़ा कर लेती है। इसलिए वे सार्वभौमिक विज्ञान (universal sciences) और जड़ों से जुड़े सांस्कृतिक आदर्शों (rooted cultural ideals) में फर्क करते हुए ’critical assimilation’ की वकालत करते हैं — यानी न अंधी पश्चिमी नकल (mimicry) और न ही संकीर्ण कूपमंडूक अलगाव (xenophobic isolation)।',
           layer1_whatIsIt:
             'In his landmark Chandernagore address **"Swaraj in Ideas"** (*Four Indian Critical Essays*, 1977), philosopher **Krishna Chandra Bhattacharyya (KCB)** draws a scorching contrast between **Political Swaraj** (replacing British governors with Indian officials) and deeper **Cultural / Intellectual Swaraj**. When an educated elite unthinkingly absorbs **foreign conceptual frameworks**—evaluating its own literature, politics, ethics, and philosophy exclusively through alien Western lenses—it suffers **unconscious "cultural subjection" (slavery of the mind)** far deadlier than physical chains!',
           layer2_whyItMattersAndAnalogy:
@@ -233,6 +263,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Rajiv Malhotra (2020): Sanskrit Non-Translatables & Semantic Distortion',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '’Sanskrit Non-Translatables’ (2020) में Rajiv Malhotra दिखाते हैं कि जब Dharma, Advaita, Rāṣṭra, Yajña, Tapa, Darśana, Sanskriti, Samādhi, Īśvara, Brahman और Varṇa–Guṇa जैसे गहरे शब्दों को सीधे अंग्रेजी के घिसे-पिटे शब्दों में बदल दिया जाता है, तो उनका असली मतलब गायब हो जाता है। ठीक वैसे ही जैसे भारतीय शास्त्रीय ’Rāga’ को सिर्फ ’Song’ या ’Yoga’ को सिर्फ ’Gym Stretching’ कह देने से पूरी गहराई ही छिन जाती है।',
+          simpleDeepHi:
+            'Malhotra और DSE 5 के अनुसार कई मूल संस्कृत शब्द किसी दूसरे ढांचे में नहीं समा सकते: Dharma (जो ’dhṛ’ यानी धारण करने और प्राकृतिक/नैतिक व्यवस्था से जुड़ा है) सिर्फ ’Religion/Faith’ नहीं है; Darśana प्रत्यक्ष तत्व-दृष्टि है न कि कोरी अटकल; Samādhi कोई निष्क्रिय बेहोशी नहीं; Ātman/Brahman सृजित ’Soul’ या दूर बैठे ’God’ से अलग हैं; और Rāṣṭra आधुनिक Westphalian राष्ट्र-राज्य की नकल नहीं है।',
           layer1_whatIsIt:
             'In **Sanskrit Non-Translatables** (2020; read alongside Course Learning Outcomes naming *Dharma, Advaita, Rāṣṭra, Yajña, Tapa, Darśana, Sanskriti, Samādhi, Īśvara, Brahman, Varṇa–Guṇa*), **Rajiv Malhotra** demonstrates how translating complex Sanskrit philosophical terms mechanically into **Judeo-Christian / Western academic English words** systematically **mutilates Indic metaphysics, epistemology, and civic categories**—turning distinct non-dual and cosmic concepts into shallow distorted Western twins.',
           layer2_whyItMattersAndAnalogy:
@@ -250,6 +284,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Decolonizing Conceptual Methodology: Bhattacharyya, Malhotra & World Philosophy',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Unit 2 की सभी प्रमुख पढ़ाइयों — K. C. Bhattacharyya (1929/1977), Rajiv Malhotra (2020) और Bernard Cohn, Lewis Gordon व Nirmalya Chakraborty जैसी सहायक सामग्री — को साथ पढ़ने पर दिखता है कि औपनिवेशिक सत्ता ने सिर्फ ज़मीन नहीं, बल्कि ज्ञान के तरीकों को भी जीता। जैसा Bernard Cohn दिखाते हैं, ब्रिटिश प्रशासकों ने भारत के कानूनों, भाषाओं और परंपराओं का अनुवाद करते समय अनजाने में उन्हें यूरोपीय खांचों में जमाकर बदल दिया।',
+          simpleDeepHi:
+            'Decolonial methodology की तीन परतें यहाँ जुड़ती हैं: Cohn का ’Epistemological Space of Conquest’ बताता है कि कैसे वर्गीकरण और अनुवाद ने लचीली भारतीय परंपराओं को जड़ बना दिया; KCB ’Swaraj in Ideas’ से अपनी परंपरा से मौलिक चिंतन करने का हौसला देते हैं; और Malhotra तकनीकी संस्कृत शब्दों को बचाए रखने पर जोर देते हैं — हालांकि इसे संकीर्ण अस्मितावाद (essentialism) से बचाकर विश्व दर्शन के खुले संवाद में रखना ज़रूरी है।',
           layer1_whatIsIt:
             'Synthesizing **Unit 2 (*Conceptual Clarifications*)**, **K. C. Bhattacharyya (1929/1977)** and **Rajiv Malhotra (2020)**—reinforced by Course Suggested Readings like **Bernard Cohn (*Colonialism and Its Forms of Knowledge*)**, **Lewis Gordon (*Decolonizing Philosophy*)**, and **Nirmalya N. Chakraborty (*Methodology in Indian Philosophy*)**—unveil how **colonialism operated *inside* dictionaries and university syllabi**, turning European conceptual categories into invisible defaults (`"universal reason"`) while demoting Indian *darśanas* into `"theology"`, `"myth"`, or distorted English paraphrases.',
           layer2_whyItMattersAndAnalogy:
@@ -342,6 +380,8 @@ const suite: CourseStudySuite = {
         'This unit examines consciousness, illusion, and psychological affliction across **India’s three grand traditions**: **(1) Upaniṣadic–Advaita** via **Māṇḍūkya Upaniṣad Ch. II (*Vaitathya Prakaraṇa*, Gauḍapāda’s Kārikās, Nikhilananda trans.)** (*proving waking-world relativity via dreams*); **(2) Indian Buddhism** via **Asaṅga’s *Abhidharmasamuccaya* Ch. 1** (*skandhas, dhātus, āyatanas, & 6 root *kleśas* / 20 *upakleśas**); and **(3) Jaina Psychology** via **Mohan Lal Mehta (1957, Ch. V, pp. 113–140)** (*senses, feelings, four binding *Kaṣāyas*, and 9 *No-Kaṣāyas**).',
       simpleIntro:
         'When you wake up from a terrifying chase in a nightmare, your heart is still pounding—even though the monster vanished the second you opened your eyes! Classical Indian thinkers spent centuries studying dreams, illusions, cravings, and moods to understand what makes our minds suffer or settle. Here we compare three sharp psychological traditions side by side: Gauḍapāda’s Māṇḍūkya Kārikā asks whether waking life is just as constructed as a dream; Buddhist thinker Asaṅga maps the five ever-changing heaps of personality and mental toxins (kleśas); and Jaina scholar Mohan Lal Mehta analyzes how sense feelings and sticky passions (kaṣāyas) color awareness.',
+      simpleIntroHi:
+        'जब आप किसी डरावने सपने में पीछा किए जाने के बाद जागते हैं, तो आपका दिल तब भी तेज़ धड़क रहा होता है — भले ही आंख खुलते ही राक्षस गायब हो गया हो! प्राचीन भारतीय विचारकों ने सपनों, भ्रमों, इच्छाओं और भावनाओं का सदियों तक गहरा अध्ययन किया ताकि समझ सकें कि मन दुखी क्यों होता है और शांत कैसे होता है। यहाँ हम तीन तेज़ मनोवैज्ञानिक परंपराओं को आमने-सामने रखते हैं: Gauḍapāda का Māṇḍūkya Kārikā पूछता है कि क्या जागती हुई दुनिया भी सपने जितनी ही गढ़ी हुई है; बौद्ध चिंतक Asaṅga व्यक्तित्व के पाँच बदलते हिस्सों और मानसिक विकारों (kleśas) की सूची बनाते हैं; और जैन विद्वान Mohan Lal Mehta समझाते हैं कि इंद्रियों की अनुभूतियां और चिपचिपे भाव (kaṣāyas) चेतना को कैसे रंगते हैं।',
       readingGuides: [
         {
           citation: 'Gauḍapāda (Māṇḍūkya Kārikā Ch. II), Asaṅga (Abhidharmasamuccaya Ch. 1) & Mohan Lal Mehta (1957, Jaina Psychology Ch. V)',
@@ -349,6 +389,10 @@ const suite: CourseStudySuite = {
             'Gauḍapāda points out that both dream tigers and waking objects vanish when you shift states—pushing us to look for the unchanging awareness behind both. Asaṅga offers a clean Buddhist checklist of what makes up a person and which emotional habits poison peace. Meanwhile, Mehta explains Jaina psychology: sticky passions—anger, pride, deceit, and greed—glue karma onto the soul.',
           deepInsight:
             'This triad contrasts three Indic psycho-philosophical ontologies: Gauḍapāda’s Vaitathya-prakaraṇa argues for the equipollent falsity (vaitathya) of dream and waking experience to establish non-dual ajātivāda; Asaṅga’s Yogācāra Abhidharma systematizes the five skandhas and mental afflictions (kleśas) without a permanent self; and Mehta unpacks Jaina pariṇāmi-nitya cognition where kaṣāyas condition karmic influx (āsrava).',
+          simpleTakeawayHi:
+            'Gauḍapāda याद दिलाते हैं कि सपने के बाघ और जागने की चीज़ें दोनों अवस्था बदलने पर गायब हो जाती हैं — इसलिए हमें दोनों के पीछे छिपी न बदलने वाली चेतना को देखना चाहिए। Asaṅga साफ-सुथरा बौद्ध चार्ट देते हैं कि इंसान किन हिस्सों से बनता है और कौन-सी आदतें मन की शांति बिगाड़ती हैं। वहीं Mehta जैन मनोविज्ञान समझाते हैं: क्रोध, मान, माया और लोभ जैसे चिपचिपे भाव आत्मा पर कर्म की धूल चिपका देते हैं।',
+          deepInsightHi:
+            'यह तिकड़ी तीन अलग भारतीय मनो-दार्शनिक दृष्टियों की तुलना करती है: Gauḍapāda का Vaitathya-prakaraṇa स्वप्न और जाग्रत दोनों की समान मिथ्यात्व (vaitathya) सिद्ध करके अद्वैत ajātivāda स्थापित करता है; Asaṅga का Yogācāra Abhidharma बिना किसी स्थायी आत्मा को माने पाँच skandhas और मानसिक क्लेशों (kleśas) का विश्लेषण करता है; और Mehta जैन pariṇāmi-nitya चेतना को समझाते हैं जहाँ kaṣāyas कर्म के आगमन (āsrava) को तय करते हैं।',
         },
       ],
       concepts: [
@@ -356,6 +400,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Māṇḍūkya Kārikā Ch. II (Vaitathya Prakaraṇa): Dream–Waking Equivalence & Illusion',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Māṇḍūkya Kārikā के दूसरे अध्याय (Vaitathya Prakaraṇa — ’भ्रम या असत्यता’) में Advaita के महान आचार्य Gauḍapāda चौंकाने वाला तर्क देते हैं कि हमारी ठोस दिखने वाली जागती दुनिया (jāgarita) की असलियत भी बिल्कुल सपने (svapna) जैसी ही है। जरा सुबह जागने का अनुभव सोचिए: सपने में आप विशाल रथ, हिमालय और नदियां देखते हैं जो आपकी छोटी-सी खोपड़ी में तो समा ही नहीं सकते — फिर भी उस वक्त वे सौ फीसदी असली लगते हैं!',
+          simpleDeepHi:
+            'Gauḍapāda पाँच कदमों से अपनी बात साबित करते हैं: सपने में बाहर जितनी जगह न होने से साबित होता है कि चेतना ही पूरा देश-काल रचती है (II.1–3); जो चीज़ पहले और अंत में नहीं है वह बीच में भी सच नहीं होती (II.6); और सपने का खाना सपने की भूख भी मिटा देता है (II.7), यानी उपयोगिता किसी चीज़ को परम सत्य नहीं बनाती। आखिर में रस्सी में साँप के भ्रम की तरह जाग्रत और स्वप्न दोनों एक ही अद्वैत Ātman पर कल्पित सिद्ध होते हैं (II.32)।',
           layer1_whatIsIt:
             'In **Chapter II (*Vaitathya Prakaraṇa* — "Illusoriness")** of the **Māṇḍūkya Upaniṣad with Gauḍapāda’s Kārikās** (Swami Nikhilananda trans. 1949), Advaita patriarch **Gauḍapāda** constructs a razor-sharp philosophical argument demonstrating that **our seemingly solid waking world (*jāgarita*) shares the exact same illusory (*vaitathya*) metaphysical status as our vivid dream world (*svapna*)**—neither standing outside non-dual witnessing **Ātman**!',
           layer2_whyItMattersAndAnalogy:
@@ -373,6 +421,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Asaṅga’s Abhidharmasamuccaya (Ch. 1): Skandhas, Mind & Mental Afflictions (Kleśas)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अपने ग्रंथ Abhidharmasamuccaya (Ch. 1) में बौद्ध आचार्य Asaṅga मानव मन और दुख का बेहद सटीक मनोवैज्ञानिक नक्शा बनाते हैं। किसी स्थायी ’soul’ के बजाय वे इंसान को 5 Aggregates (Skandhas), 12 Sense Bases (Āyatanas) और 18 Elements (Dhātus) में तोड़कर देखते हैं — ठीक आज के clinical manuals की तरह जो गुस्से, ईर्ष्या या घमंड को पहचानते हैं, लेकिन यहाँ इन्हें किसी ’अहं’ की संपत्ति नहीं बल्कि बदलती मानसिक घटनाओं का प्रवाह माना जाता है।',
+          simpleDeepHi:
+            'Asaṅga के पाँच Skandhas में Rūpa (रूप), Vedanā (सुख-दुख-तटस्थ अनुभूति), Saṃjñā (पहचान), Saṃskāra (भावनाएं और कर्म-संस्कार) और Vijñāna (चेतना) आते हैं। वे साफ सूची देते हैं कि मन को 6 मूल Kleśas (Rāga, Pratigha, Māna, Avidyā, Vicikitsā, Dṛṣṭi) और 20 Upakleśas बिगाड़ते हैं, जबकि 11 Kuśala (स्वस्थ और शांत) मानसिक गुण इस धारा को निर्मल और मुक्त बनाने का काम करते हैं।',
           layer1_whatIsIt:
             'In Chapter 1 of his towering Mahāyāna–Abhidharma compendium **Abhidharmasamuccaya** (trans. Sara Boin-Webb 2001), **Asaṅga** constructs an extraordinarily precise **scientific psychology of human experience and affliction**. Replacing eternal soul-myths with rigorous empirical breakdown into **5 Aggregates (*Skandhas*)**, **12 Sense Bases (*Āyatanas*)**, and **18 Elements (*Dhātus*)**, Asaṅga systematically catalogs every wholesome and destructive factor moving consciousness—mapping **6 Root Afflictions (*Mūla-kleśas*)** and **20 Secondary Afflictions (*Upakleśas*)** that bind humans into *saṃsāric* suffering.',
           layer2_whyItMattersAndAnalogy:
@@ -390,6 +442,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Mohan Lal Mehta (1957, Ch. V): Jaina Psychology — Senses, Passions (Kaṣāyas) & Emotion',
           tier: 'Expert',
+          simpleBasicsHi:
+            '’Jaina Psychology’ (1957, Ch. V) में Mohan Lal Mehta मन और भावनाओं का एक बहुत ही ठोस मॉडल समझाते हैं। जैन दर्शन मानता है कि हमारे क्रोध, अहंकार, छल और लोभ (Kaṣāyas) बिल्कुल एक साफ चमकते कांच (Jīva) पर लगे चिपचिपे गोंद जैसे होते हैं: जैसे सूखे शीशे से हवा में उड़ती धूल बिना चिपके गुजर जाती है, वैसे ही शांत आत्मा से कर्म-कण नहीं चिपकते — लेकिन जरा सा गुस्सा या लालच आते ही चारों तरफ के कर्म-पुद्गल आकर चिपक जाते हैं।',
+          simpleDeepHi:
+            'Mehta पांच बाहरी इंद्रियों (भौतिक dravyendriya और मानसिक bhāvendriya) के साथ मन (Manas) को ’No-Indriya’ यानी एक अर्ध-इंद्रिय के रूप में समझाते हैं। चार मुख्य Kaṣāyas (Krodha, Māna, Māyā, Lobha — जो पत्थर की लकीर से लेकर पानी की लकीर जितनी चार तीव्रताओं में होते हैं) और नौ No-Kaṣāyas (हँसी, रति, अरति, भय आदि) वास्तव में सूक्ष्म कर्म-पुद्गल (karma-pudgala) को Jīva से बांधने का काम करते हैं।',
           layer1_whatIsIt:
             'In Chapter V (**"Sense, Feelings and Emotions"**, pp. 113–140) of **Jaina Psychology** (1957), **Mohan Lal Mehta** unveils Jainism’s astonishingly concrete **psycho-physical model of mind and emotion**: unlike Buddhism’s purely immaterial mind-stream, Jainism teaches that **emotional passions (*Kaṣāyas*: Anger, Pride, Deceit, Greed)** act like **sticky resin staining the inherently luminous conscious *Jīva***—literally attracting **ultra-fine subtle material karmic particles (*karma-pudgala*)** that cloud knowledge and dictate emotional states (`pleasure/pain` via **Vedanīya** karma)!',
           layer2_whyItMattersAndAnalogy:
@@ -482,6 +538,8 @@ const suite: CourseStudySuite = {
         'This concluding unit transitions from consciousness to **Indian ethics, just-war philosophy, and enlightened statecraft** through two monumental political–moral readings: **(1) The *Anuśāsana Parva* of *Mahābhārata*** (**Book 13**, M. N. Dutta trans.—celebrating **Ahiṃsā Paramo Dharmaḥ**, **Anṛśaṃsya** [non-cruelty], and **Dharma-yuddha** restraints amid tragic conflict); and **(2) Upinder Singh’s (2012)** authoritative study *"Governing the State and the Self: Political Philosophy and Practice in the Edicts of Aśoka"* (*South Asian Studies* 28(2), pp. 131–145).',
       simpleIntro:
         'Does political power automatically mean ’might makes right,’ or must even kings and armies answer to compassion and moral restraint? This final unit looks at Indian social and political ethics through two remarkable lenses. First, the Anuśāsana Parva of the Mahābhārata argues that even during unavoidable conflict, warriors are bound by rules of fairness and non-cruelty (ānṛśaṃsya): you never strike someone helpless or burn crops out of spite. Second, historian Upinder Singh studies Emperor Aśoka’s rock edicts, watching a conqueror haunted by war try to govern a vast empire by first governing his own anger and arrogance.',
+      simpleIntroHi:
+        'क्या राजनीतिक ताकत का मतलब अपने आप ’जिसकी लाठी उसकी भैंस’ होता है, या राजाओं और सेनाओं को भी करुणा और नैतिक मर्यादा के आगे झुकना पड़ता है? यह आखिरी unit दो अनूठे चश्मों से भारतीय सामाजिक और राजनीतिक नीतिशास्त्र को देखता है। पहले, Mahābhārata का Anuśāsana Parva तर्क देता है कि जब युद्ध टाला न जा सके तब भी योद्धा निष्पक्षता और अक्रूरता (ānṛśaṃsya) के नियमों से बंधे होते हैं: आप कभी किसी निहत्थे पर वार नहीं करते और न ही खुंदक में फसलें जलाते हैं। दूसरे, इतिहासकार Upinder Singh सम्राट Aśoka के शिलालेखों को पढ़ती हैं, जहाँ युद्ध के बाद पश्ताचाप से भरा एक विजेता पहले अपने गुस्से और घमंड पर शासन करके विशाल साम्राज्य को न्याय से चलाने की कोशिश करता है।',
       readingGuides: [
         {
           citation: 'Mahābhārata (Anuśāsana Parva) & Upinder Singh (2012) — ’Governing the State and the Self’ (with IKS Supplementary Canon)',
@@ -489,6 +547,10 @@ const suite: CourseStudySuite = {
             'In the Mahābhārata, wise Bhīṣma teaches that moral strength outranks brute victory: dharma-yuddha (ethical war) forbids harming civilians, unarmed foes, or nature, placing compassion above revenge. Upinder Singh shows Emperor Aśoka putting a similar ideal into public policy after the bloody Kaliṅga war—carving laws in stone that link ruling fairly with taming one’s own pride, alongside supplementary texts on decolonized Indian thought.',
           deepInsight:
             'The Anuśāsana Parva articulates ānṛśaṃsya (non-cruelty) and dharma-yuddha proportionality as immanent moral constraints on kṣatra (sovereign coercion). Upinder Singh (2012) analyzes Aśoka’s edicts as an original political philosophy fusing dhamma-based paternalism, pluralism, and imperial self-discipline—supported by the syllabus’s supplementary canon (Cohn, Gordon, Olivelle, Kane, Jinpa, Śaṅkara) spanning colonial historiography, logic, and dharmaśāstra.',
+          simpleTakeawayHi:
+            'Mahābhārata में ज्ञानी Bhīṣma सिखाते हैं कि नैतिक बल क्रूर जीत से ऊपर होता है: dharma-yuddha (नैतिक युद्ध) आम लोगों, निहत्थे दुश्मनों या प्रकृति को नुकसान पहुँचाने से मना करता है और बदले की जगह करुणा को रखता है। Upinder Singh दिखाती हैं कि भीषण Kaliṅga युद्ध के बाद सम्राट Aśoka ने इसी आदर्श को सरकारी नीति में ढाला — पत्थरों पर ऐसे नियम खुदवाए जो साफ बताते हैं कि अच्छा शासन पहले अपने घमंड को काबू करने से शुरू होता है, साथ ही सहायक ग्रंथ उपनिवेश-मुक्त भारतीय चिंतन की बात भी रखते हैं।',
+          deepInsightHi:
+            'Anuśāsana Parva राजसत्ता की दंड-शक्ति (kṣatra) पर अंदरूनी नैतिक अंकुश के रूप में ānṛśaṃsya (अक्रूरता) और dharma-yuddha के आनुपातिक नियमों को सामने रखता है। Upinder Singh (2012) Aśoka के अभिलेखों को एक मौलिक राजनीतिक दर्शन के रूप में पढ़ती हैं जो dhamma-आधारित लोक-कल्याण, धार्मिक बहुलता और शाही आत्म-संयम को जोड़ता है — और जिसे इस unit की सहायक पठन-सामग्री (Cohn, Gordon, Olivelle, Kane, Jinpa, Śaṅkara) तर्क, धर्मशास्त्र और उत्तर-औपनिवेशिक इतिहास के साथ और समृद्ध बनाती है।',
         },
       ],
       concepts: [
@@ -496,6 +558,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Mahābhārata (Anuśāsana Parva): Dharma-Yuddha, Non-Cruelty & Moral Limits in War',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Mahābhārata के 13वें पर्व (Anuśāsana Parva) में युद्ध की भीषण तबाही के बाद मृत्युशय्या पर लेटे Bhīṣma राजा Yudhiṣṭhira को राजनीति का सबसे गहरा पाठ पढ़ाते हैं। किसी भी कीमत पर जीत हासिल करने (Total War) के बजाय यह ग्रंथ ’Ahiṃsā Paramo Dharmaḥ’ और Dharma-Yuddha का नियम देता है: युद्ध के संकट में भी राजा कुओं में जहर नहीं मिला सकता, सोते हुए या निहत्थे पर हमला नहीं कर सकता और किसानों-महिलाओं की रक्षा करने को बाध्य है।',
+          simpleDeepHi:
+            'Anuśāsana Parva (Ch. 114–116 सहित) में तीन बड़े नैतिक तनाव दिखते हैं: मन-वचन-कर्म से Ahiṃsā और करुणा की सर्वोपरिता, Ānṛśaṃsya (क्रूरता का अभाव यानी हर हालत में मानवीय संवेदनशीलता बचाए रखना), और राज्य की सुरक्षा के लिए ज़रूरी सीमित हिंसा पर सख्त Dharma-yuddha (jus in bello) की सीमाएं — जो युद्ध की जीत के बाद भी उसकी त्रासदी पर गहरा शोक प्रकट करती हैं।',
           layer1_whatIsIt:
             'In **Book 13 (*Anuśāsana Parva* — "The Book of Instruction") of the *Mahābhārata*** (M. N. Dutta trans.), dying patriarch **Bhīṣma** delivers India’s deepest ethical reflections to King Yudhiṣṭhira after the devastating Kurukṣetra slaughter. Rather than glorifying ruthless triumph (*Machiavellian Realpolitik*), *Anuśāsana Parva* explicitly enshrines **"Ahiṃsā Paramo Dharmaḥ"** (*Non-violence/Non-injury is the highest Dharma*, Ch. 115–116!) alongside **Anṛśaṃsya** (*non-cruelty/compassion*)—forcing ancient statecraft to justify *strict humanitarian rules of righteous combat* (**Dharma-yuddha**)!',
           layer2_whyItMattersAndAnalogy:
@@ -513,6 +579,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Upinder Singh (2012): Political Philosophy of Aśoka — Governing Empire & Self',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '’Governing the State and the Self’ (2012) में Upinder Singh दिखाती हैं कि सम्राट Aśoka न तो राजनीति छोड़ देने वाले भोले संत थे और न ही कोई चालाक प्रचारक — बल्कि वे एक ऐसे व्यावहारिक राजनीतिक चिंतक थे जिन्होंने धर्म और शासन का नया रास्ता निकाला। जहाँ Kauṭilya का Arthaśāstra मुख्य रूप से जासूसी और दंड पर टिकता है और संन्यासी कहते हैं ’ताज छोड़कर जंगल जाओ’, वहीं Aśoka सिंहासन पर रहते हुए भी सेवा और आत्म-नियंत्रण से राज्य चलाते हैं।',
+          simpleDeepHi:
+            'Rock Edict XIII में Kaliṅga के एक लाख मारे गए और डेढ़ लाख बेघर हुए लोगों के लिए Aśoka का सार्वजनिक पश्चाताप दुनिया के इतिहास में दुर्लभ शाही आत्म-आलोचना है, जहाँ से Dhammavijaya शुरू होता है। उनका Dhamma किसी एक संप्रदाय का थोपना नहीं बल्कि जन-कल्याणकारी, बहुलतावादी नैतिकता है (RE XII की vācā-guttī यानी वाणी पर संयम और सभी मतों का सम्मान), और PE III में वे राज्य के शासन को सीधे राजा के अपने क्रोध और अहंकार को जीतने (Governing the Self) से जोड़ते हैं।',
           layer1_whatIsIt:
             'In *"Governing the State and the Self: Political Philosophy and Practice in the Edicts of Aśoka"* (*South Asian Studies* 28(2), 2012, pp. 131–145), historian **Upinder Singh** reveals **Emperor Aśoka** (3rd c. BCE Maurya ruler) not as a naive pacifist saint who abandoned politics, nor as a cynical propagandist, but as a visionary political theorist whose **Rock and Pillar Edicts** forged a unique **political philosophy linking external Empire-governance (*State*) inseparably with inner moral self-mastery (*Self*)** via universal civic **Dhamma**!',
           layer2_whyItMattersAndAnalogy:
@@ -530,6 +600,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Indian Ethics of Non-Violence, Statecraft & Self-Rule (Mahābhārata + Aśoka)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Mahābhārata के Anuśāsana Parva और सम्राट Aśoka के अभिलेखों को साथ रखकर देखें तो दोनों में एक ही अद्भुत समानता चमकती है: प्राचीन भारतीय परंपरा में राजा की सफलता सिर्फ जीत या खजाने से नहीं, बल्कि इस बात से नापी जाती है कि उसने अपनी भीतरी लालच और क्रोध पर कितना काबू पाया है। Yudhiṣṭhira और Aśoka दोनों युद्ध जीतने के बाद जश्न मनाने के बजाय युद्ध की राख के बीच रोते और अपने मन को टटोलते दिखते हैं।',
+          simpleDeepHi:
+            'दोनों परंपराओं में तीन गहरे संवाद और तनाव हैं: पहला, आत्म-विजय राज्य-विजय से पहले आती है (छह भीतरी शत्रुओं काम-क्रोध आदि पर जीत); दूसरा, दोनों लोक-कल्याण और सीमित बल-प्रयोग (Dharma-yuddha और Dhammavijaya) के बीच संतुलन साधते हैं; और तीसरा, आधुनिक दृष्टि से देखें तो राजशाही की पितृसत्तात्मक करुणा (paternalism) को आज संवैधानिक लोकतंत्र और नागरिक अधिकारों में बदलना ही इस विरासत का सच्चा विस्तार है।',
           layer1_whatIsIt:
             'Reading **Book 13 (*Anuśāsana Parva*) of *Mahābhārata*** side by side with **Upinder Singh’s (2012)** study of **Aśoka’s Edicts** uncovers a unified philosophical insight running across *both* **Epics** and **Mauryan Epigraphy**: **legitimate political authority in ancient India is judged *not* by sheer conquest or GDP, but by whether the ruler internalizes *Ahiṃsā* (minimal harm), *Anṛśaṃsya* (compassion), and *Self-Governance***—turning **self-conquest** into the indispensable root of **just governance**.',
           layer2_whyItMattersAndAnalogy:

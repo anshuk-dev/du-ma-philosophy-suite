@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Why do smart people fall for obvious scams, share fake news without checking, or panic over tiny risks while ignoring major dangers? This course connects everyday philosophy of rationality with hands-on statistical thinking. In the first half, we ask what it truly means to be rational: not being a cold, emotionless robot, but choosing reliable rules of evidence, spotting faulty shortcuts, and weighing probabilities honestly. We learn how logic, Bayesian updating, and careful scientific experiments protect us from self-deception. In the second half, we step into data and real-world decisions—exploring how human reason differs from AI chatbots, how life-changing choices test standard models of decision-making, and how basic tools like sampling, averages, and hypothesis tests help you separate genuine patterns from lucky noise.',
+    simpleOverviewHi:
+      'आखिर समझदार लोग भी साफ दिखने वाले scams में क्यों फंस जाते हैं, बिना जांचे fake news क्यों बांट देते हैं, या छोटे खतरों से घबराकर बड़े खतरों को नजरअंदाज क्यों करते हैं? यह course रोजमर्रा की philosophy of rationality को व्यावहारिक statistical thinking से जोड़ता है। पहले हिस्से में हम समझते हैं कि rational होने का मतलब भावना-रहित robot बनना नहीं, बल्कि सबूत के पक्के नियम चुनना, गलत मानसिक shortcuts पहचानना और probabilities को ईमानदारी से तौलना है। दूसरे हिस्से में हम data और असली जिंदगी के फैसलों में उतरते हैं—यह देखते हुए कि इंसानी समझ AI chatbots से कैसे अलग है, जीवन बदलने वाले फैसले सामान्य decision models को कैसे चुनौती देते हैं, और sampling व hypothesis testing हमें तुक्के से असली pattern अलग करने में कैसे मदद करते हैं।',
     whatIsIt:
       '**Rationality and Statistical Understanding (`DU SBC 1`, NEP 2025–26, 2 Credits)** bridges normative **philosophical rationality** (`Steven Pinker 2021`, `Nigel Warburton 2000`, `L. A. Paul 2014`) with **practical statistical literacy and cognitive bias debugging** (`Paul Bloom 2023`, `Lydia Page 2024`, `Danielle Navarro 2015`, `Andy Field et al. 2012`). Instead of treating logic, probability, and experimental design as dry algebra divorced from human choices, SBC 1 teaches students how evidence, base rates, causal control groups, Type I/II hypothesis errors, and transformative personal decisions shape daily reason.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Explores normative rules of logic, probability, evolutionary/ecological rationality, everyday fallacies, and scientific control logic via **Steven Pinker (2021)** (*Rationality*, Chs. 1, 2, 3, 4, 10, 11), **Nigel Warburton (2000)** (*Thinking from A to Z*), and core experimental principles (**Replication & Control Groups**).',
       simpleIntro:
         'Suppose a medical test is ninety-nine percent accurate, and you test positive for a rare disease that affects one in ten thousand people. Most people—even doctors—guess they almost certainly have the disease, when in reality the odds are still under one percent! Why do our gut instincts stumble so reliably on puzzles like this? This unit introduces normative rationality: the shared standards of logic, probability, and evidence that help us form truer beliefs. Alongside Steven Pinker’s tour of human reason and Nigel Warburton’s pocket guide to everyday fallacies, we learn how to debug our own blind spots.',
+      simpleIntroHi:
+        'मान लीजिए कोई medical test निन्यानवे प्रतिशत सटीक है, और दस हजार में से एक व्यक्ति को होने वाली एक दुर्लभ बीमारी के लिए आपका test positive आता है। ज्यादातर लोग—यहां तक कि डॉक्टर भी—सोच लेते हैं कि उन्हें बीमारी पक्का हो गई है, जबकि असल में इसकी संभावना एक प्रतिशत से भी कम होती है! हमारी सहज सूझबूझ ऐसी पहेलियों में इतनी बार क्यों चूकती है? यह unit normative rationality—यानी logic, probability और सबूत के उन मानकों—से परिचय कराता है जो हमें सच्चे विश्वास बनाने में मदद करते हैं। Steven Pinker और Nigel Warburton के साथ हम अपने ही दिमाग की गलतियां पकड़ना सीखते हैं।',
       readingGuides: [
         {
           citation: 'Pinker, S. (2021), Chs. 1–4, 10–11 & Warburton, N. (2000), Thinking from A to Z.',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Pinker shows that humans are not hopelessly foolish—our instincts fit small-group survival well, which is why they misfire on modern statistics, rare risks, and social media echo chambers. Learning logic, base-rate math, and fair experimental controls upgrades our toolkit, while Warburton gives quick alphabetized habits to spot sneaky tricks in daily arguments.',
           deepInsight:
             'Pinker synthesizes evolutionary psychology with normative rationality: ecological heuristics diverge from formal deductive logic and Bayesian probability updating, yet collective institutions—peer review, replication, adversarial debate—correct individual cognitive biases. Warburton complements this macro-account with micro-level informal fallacy diagnostics for ordinary discourse.',
+          simpleTakeawayHi:
+            'Pinker दिखाते हैं कि इंसान पूरी तरह बेवकूफ नहीं हैं—हमारी सहज आदतें छोटे कबीलों में जिंदा रहने के लिए ठीक थीं, इसलिए वे आधुनिक statistics, दुर्लभ खतरों और social media के शोर में गड़बड़ा जाती हैं। Logic, base-rate math और सही experimental controls सीखकर हम अपनी सोच को बेहतर बना सकते हैं, जबकि Warburton रोज की बहसों में चालाक तरकीबें पकड़ने की तेज आदत देते हैं।',
+          deepInsightHi:
+            'Pinker evolutionary psychology को normative rationality के साथ जोड़ते हैं: प्राकृतिक परिस्थितियों में काम करने वाले heuristics औपचारिक deductive logic और Bayesian probability updating से अलग चलते हैं, लेकिन peer review, replication और खुली बहस जैसी सामूहिक संस्थाएं व्यक्तिगत पूर्वाग्रहों को सुधारती हैं। Warburton इसी बड़े ढांचे के साथ सामान्य बोलचाल के लिए informal fallacy diagnostics जोड़ते हैं।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Pinker (2021, Chs. 1–2): Normative Rationality, Ecological Fit & Why Humans Look Irrational',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Steven Pinker बताते हैं कि rationality का मतलब logic, probability और decision theory की मदद से सच्ची जानकारी जुटाना और अपने लक्ष्य हासिल करना है। इंसान चांद पर यान भेजकर भी भ्रमों में इसलिए फंस जाता है क्योंकि हमारा दिमाग ’100 में से 3 शिकारियों को बुखार हुआ’ जैसी प्राकृतिक संख्याओं में तो तेज चलता है, लेकिन आधुनिक प्रतिशत और अमूर्त आंकड़ों में फिसल जाता है, जैसे Conjunction Fallacy में दो शर्तों के एक साथ सच होने की संभावना अकेली शर्त से ज्यादा मान लेना।',
+          simpleDeepHi:
+            'Pinker rationality के दो हिस्से अलग करते हैं: Epistemic Rationality (अपने विश्वासों को सबूत और हकीकत के हिसाब से ढालना) और Instrumental Rationality (अपने लक्ष्यों तक पहुंचने के सबसे कारगर तरीके चुनना)। Gerd Gigerenzer की Ecological Rationality से जोड़ते हुए वे दिखाते हैं कि abstract probability की गलतियां दरअसल गलत framing से पैदा होती हैं, जिन्हें concrete frequencies और औपचारिक मानकों से सुधारा जा सकता है।',
           layer1_whatIsIt:
             'In Chapters 1–2 of *Rationality: What It Is, Why It Seems Scarce, Why It Matters* (2021), cognitive scientist **Steven Pinker** defines **rationality** cleanly as **using systematic knowledge (`logic, probability, empirical decision theory`) to achieve true beliefs and effective goals**—resolving a glaring paradox: why can brilliant humans put rovers on Mars yet stumble miserably on *Linda the Bank Teller (`Conjunction Fallacy`)* and *Monty Hall* puzzles?!',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Pinker (2021, Chs. 3–4): Logic, Critical Thinking & Bayesian Base-Rate Reasoning',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Pinker के अनुसार सबूत परखने के दो बड़े औजार हैं: पहला है formal logic, जहां सिर्फ अपनी बात सही साबित करने वाले उदाहरण ढूंढने के बजाय हमें ऐसे उदाहरण ढूंढने चाहिए जो नियम को गलत साबित कर सकें (जैसे Wason 4-Card Task में p और ¬q पलटना)। दूसरा है Bayes’s Theorem, जो याद दिलाता है कि किसी test के नतीजे से पहले उस बीमारी की आम दर (base rate) जरूर देखनी चाहिए—जैसे 1% बीमारी में 90% सटीक test positive आने पर भी असली chance सिर्फ 9/98 यानी लगभग 9% ही होता है।',
+          simpleDeepHi:
+            'Wason Selection Task में करीब 90% लोग ’p → q’ की पुष्टि करने वाले कार्ड पलटने की गलती करते हैं और ¬q को नजरअंदाज करते हैं, जो confirmation bias दिखाता है। दूसरी तरफ Bayesian Epistemology हमें Posterior = Prior × Likelihood के जरिए Base-Rate Neglect से बचाती है, जिससे हम किसी एक चौंकाने वाले सबूत पर आंख मूंदकर यकीन करने के बजाय पुरानी संभावना और नई जांच की सटीकता दोनों का संतुलन करते हैं।',
           layer1_whatIsIt:
             'Across Chapters 3–4 of *Rationality* (2021), **Pinker** equips learners with the twin pillars of exact evidence evaluation: **Formal Propositional Logic (`avoiding Wason’s confirmation trap by checking counterexamples ¬q`)** in Chapter 3, and **Bayesian Epistemology (`Bayes’s Theorem`: updating degree of belief proportional to Base-Rate Priors × Diagnostic Likelihood)** in Chapter 4!',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Pinker (2021, Chs. 10–11) & Experimental Rigor: Replication, Control Groups & Collective Rationality',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'समझदार लोग भी कई बार बेतुकी conspiracy theories क्यों फैलाते हैं जिन पर वे अपनी जेब से पैसा लगाने को तैयार न हों? Pinker समझाते हैं कि जब किसी एक व्यक्ति के सच बोलने से चुनाव या बड़ा नतीजा नहीं बदलता, तो वह सच की बजाय अपने समूह की वफादारी दिखाने के लिए ऐसी बातें चुनता है (Expressive Rationality); और वहीं Prisoner’s Dilemma जैसी स्थितियों में हर व्यक्ति अपने छोटे फायदे के लिए ऐसा कदम उठाता है जिससे सबका नुकसान हो जाता है।',
+          simpleDeepHi:
+            'Pinker के इस विश्लेषण को scientific जांच की सख्ती से जोड़ा गया है: व्यक्तिगत या सामूहिक भ्रमों से बचने के लिए Control Groups (ताकि placebo असर या regression-to-mean को असली दवा का कमाल न मान लिया जाए) और Replication (ताकि किसी एक संयोग को पक्का नियम न समझा जाए) अनिवार्य हैं। इस तरह संस्थागत विज्ञान व्यक्ति के अकेले दिमाग की सीमाओं को पार करके सामूहिक rationality बनाता है।',
           layer1_whatIsIt:
             'In Chapters 10–11 of *Rationality* (2021), **Pinker** exposes **Rationality of Irrationality (`Ch. 10`)**—why seemingly stupid self-sabotage (`climate deadlock, arms races, partisan rage`) actually reflects **rational actors trapped in Game-Theoretic *Prisoner’s Dilemmas*** or **"Beliefs as Moral Badges" (`Expressive Rationality`)**—before crowning **Chapter 11** with how **science’s social checks (`Replication, Randomized Control Groups, Blinding`)** redeem human reason!',
           layer2_whyItMattersAndAnalogy:
@@ -127,6 +147,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c4',
           name: 'Nigel Warburton (2000): Everyday Fallacy Hygiene in "Thinking from A to Z"',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Nigel Warburton की किताब ’Thinking from A to Z’ एक तेज handbook की तरह काम करती है जो रोजमर्रा की बहसों के झांसे पहचानना सिखाती है। जैसे बिना नाम जाने आप किसी कार्ड के खेल में धोखा तो महसूस करते हैं पर बता नहीं पाते कि गड़बड़ क्या है, वैसे ही Ad Hominem, Straw Man, False Dichotomy, Post Hoc और Begging the Question जैसे नाम जान लेने से आप तुरंत पकड़ लेते हैं कि सामने वाला तर्क में कहां चूक रहा है।',
+          simpleDeepHi:
+            'Warburton सिर्फ fallacies के नाम रटने से मना करते हैं; वे Principle of Charity पर जोर देते हैं, यानी सामने वाले के तर्क को कमजोर कार्टून (Straw Man) बनाने के बजाय उसके सबसे मजबूत रूप में समझकर जवाब देना। साथ ही वे दिखाते हैं कि कब कोई सवाल वैध bias या चरित्र-जांच है (जैसे गवाह की विश्वसनीयता) और कब वह बेवजह का personal attack बनकर मुद्दे से भटकाता है।',
           layer1_whatIsIt:
             'Prescribed cleanly alongside Pinker, **Nigel Warburton’s *Thinking from A to Z* (2000)** works as an accessible **philosophical field-manual** alphabetizing sharp critical concepts and reasoning traps—training students to dismantle weak rhetoric instantly (*Ad Hominem, Begging the Question, Equivocation, False Dichotomy, Post Hoc, Red Herring, Slippery Slope, Straw Man*) with fairness and precision.',
           layer2_whyItMattersAndAnalogy:
@@ -227,6 +251,8 @@ const suite: CourseStudySuite = {
         'Unites cognitive psychology & AI boundaries (**Paul Bloom 2023** Ch. 8; **Lydia Page 2024** on ChatGPT pragmatics), **L. A. Paul’s (2014)** *Transformative Experience* & Hierarchical Bayesian Models (`pp. 159–193`), and hands-on **statistical inference (`Danielle Navarro 2015`, Chs. 1–2, 5–7, 9–11; `Field et al. 2012`, Chs. 1–2)**: distributions, H₀/H₁, p-values, sampling, Type I/II errors.',
       simpleIntro:
         'Chatbots can write fluent essays, yet still fail simple common-sense checks that a child passes. Meanwhile, real people face big life decisions—like becoming a parent or moving to a new country—where nobody can calculate the emotional payoff beforehand. This unit pairs philosophical puzzles about human vs. machine rationality and transformative choices with practical statistical literacy. You will learn how researchers design experiments, avoid skewed samples, interpret p-values without hype, and test hypotheses honestly against real data.',
+      simpleIntroHi:
+        'Chatbots धड़ल्ले से अच्छे निबंध लिख सकते हैं, फिर भी वे कई बार ऐसी सामान्य सूझबूझ वाले सवालों में फंस जाते हैं जिन्हें एक बच्चा भी आसानी से समझ ले। दूसरी तरफ, असली जिंदगी में इंसान ऐसे बड़े फैसले लेते हैं—जैसे माता-पिता बनना या नए देश में बसना—जहां पहले से कोई भी खुशियों का हिसाब नहीं लगा सकता। यह unit इंसान बनाम machine की समझ और जीवन बदलने वाले फैसलों की दार्शनिक गुत्थियों को व्यावहारिक statistical literacy से जोड़ता है। इसमें आप सीखते हैं कि शोध में सही samples कैसे चुने जाएं, p-values को बिना बढ़ा-चढ़ाकर कैसे पढ़ा जाए और data से ईमानदारी से hypothesis कैसे परखी जाए।',
       readingGuides: [
         {
           citation: 'Bloom (2023), Page (2024), Paul (2014, pp. 159–193), Navarro (2015) & Field et al. (2012).',
@@ -234,6 +260,10 @@ const suite: CourseStudySuite = {
             'Bloom and Page show why human rationality relies on real-world stakes and common sense that statistical chatbots lack, while L. A. Paul examines choices that transform who you are before you can predict the outcome. The practice guides from Navarro and Field turn those ideas into hands-on skills: collecting fair samples, checking distributions, and running honest hypothesis tests.',
           deepInsight:
             'This unit bridges decision-theoretic philosophy and frequentist inference: Paul’s epistemic challenge of transformative experience tests hierarchical Bayesian expectation models, while Page’s critique of disembodied LLM token-prediction contrasts with Bloom’s adaptive human reasoning. Navarro and Field ground these debates operationally through sampling theory, Type I/II error trade-offs, and experimental design.',
+          simpleTakeawayHi:
+            'Bloom और Page दिखाते हैं कि इंसानी समझ असली दुनिया के दांव और सामान्य सूझबूझ पर टिकी होती है जिसकी कमी statistical chatbots में दिखती है, जबकि L. A. Paul ऐसे फैसलों की जांच करती हैं जो परिणाम का अनुमान लगाने से पहले ही आपको बदल देते हैं। Navarro और Field के practical guides इन्हीं विचारों को काम के औजारों में बदलते हैं—सही samples लेना, distributions देखना और ईमानदार hypothesis tests चलाना।',
+          deepInsightHi:
+            'यह unit decision-theoretic philosophy को frequentist inference से जोड़ता है: Paul की transformative experience वाली चुनौती मानक expected utility और hierarchical Bayesian models की सीमा दिखाती है, जबकि Page की disembodied LLM token-prediction की आलोचना Bloom के adaptive human reasoning से टकराती है। Navarro और Field इन बहसों को sampling theory, Type I/II error संतुलन और experimental design के जरिए जमीन पर उतारते हैं।',
         },
       ],
       concepts: [
@@ -241,6 +271,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Paul Bloom (2023) vs. Lydia Page (2024): Human Rational Resilience vs. ChatGPT’s Missing Grounding',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Paul Bloom का मानना है कि इंसान पूरी तरह irrational नहीं हैं—तेज System 1 और सोच-विचार वाला System 2 मिलकर रोज के कामों में काफी सही फैसले लेते हैं। वहीं Lydia Page दिखाती हैं कि ChatGPT जैसे LLM से अगर कोई पूछे कि दिल्ली से अंटार्कटिका की सीधी बस कब है, तो वह बात के पीछे का असली इरादा या मजाक समझने के बजाय सिर्फ शब्द-जोड़ने के statistical पैटर्न पर अटक सकता है।',
+          simpleDeepHi:
+            'Bloom और Page की तुलना से यह फर्क साफ होता है कि इंसानी तर्क में वास्तविक दुनिया की समझ (grounding), बातचीत के संदर्भ (Gricean intention-tracking) और अपनी अनिश्चितता को सही नापने की क्षमता होती है। इसके उलट भाषा के बड़े मॉडल्स के पास केवल word-token statistics होता है, इसलिए वे आत्मविश्वास के साथ गलत बात गढ़ सकते हैं और उनमें calibrated epistemic agency नहीं होती।',
           layer1_whatIsIt:
             'In *Psych* Ch. 8 (**"The Rational Animal"**, 2023), psychologist **Paul Bloom** pushes back against extreme "humans are irrational zombies" pessimism—arguing dual-process heuristics (`fast System 1 + reflective System 2`) balance adaptive accuracy under real-time limits. Paired directly against this, **Lydia Page (2024)** (*"Why ChatGPT fails to interact like a human"*) reveals why **Large Language Models**—despite fluency in predicting next token probabilities—systematically break human **pragmatic rational cooperation (`Gricean common ground, epistemic modesty, knowing what you don’t know`)**!',
           layer2_whyItMattersAndAnalogy:
@@ -258,6 +292,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'L. A. Paul (2014, pp. 159–193): Transformative Experience & Hierarchical Bayesian Models',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'L. A. Paul एक दिलचस्प पहेली रखती हैं: मान लीजिए आपके सारे दोस्त कह रहे हैं कि ’vampire बनना’ बहुत शानदार है, या असल जिंदगी में आप पहली बार माता-पिता बनने की सोच रहे हैं। सामान्य नियम कहता है कि दोनों तरफ के सुख-दुख का अंदाजा लगाकर फैसला लो—लेकिन आप बिना उस अनुभव से गुजरे यह कैसे जान सकते हैं कि वह अनुभव अंदर से कैसा महसूस होगा?',
+          simpleDeepHi:
+            'Paul इसे दो हिस्सों में तोड़ती हैं: Epistemically Transformative अनुभव (जो बिल्कुल नया qualia या अनुभव ज्ञान देता है) और Personally Transformative अनुभव (जो आपकी पसंद, मूल्यों और पहचान को ही बदल देता है)। जब दोनों साथ आते हैं तो standard Expected Utility Theory टूट जाती है; बाहर के लोगों के आंकड़ों वाले Hierarchical Bayesian Models भी उस अंदरूनी बदलाव की जगह नहीं ले सकते।',
           layer1_whatIsIt:
             'In *Transformative Experience* (Oxford UP, 2014, pp. 159–193), philosopher **L. A. Paul** uncovers an astonishing philosophical crack inside orthodox **Expected Utility Theory**: some major life choices (**having your first child, fighting a war, regaining sight after lifelong blindness, or becoming a "vampire"**) are *both* **Epistemically Transformative** (`you literally cannot know what *it is like* inside that new experience until living it!`) AND **Personally Transformative** (`the new experience radically rewires your own future core preferences/values!`)—making standard subjective utility maximization impossible unless viewed through **Hierarchical Bayesian Models** or non-alienating curiosity!',
           layer2_whyItMattersAndAnalogy:
@@ -275,6 +313,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Hypothesis Testing Logic: Null (H₀) vs. Alternative (H₁), p-Values & Type I / II Errors (Navarro 2015)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Danielle Navarro और Andy Field समझाते हैं कि Null Hypothesis Significance Testing (NHST) एक अदालत की तरह काम करती है जहां आरोपी को पहले निर्दोष माना जाता है। मान लीजिए एक सिक्के को 10 बार उछालने पर 6 बार Heads आए—तो आप तुरंत नहीं कह सकते कि सिक्का बेईमान है, क्योंकि निष्पक्ष सिक्के (Null Hypothesis H₀) से भी ऐसा होना काफी आम है।',
+          simpleDeepHi:
+            'NHST के चार नियम बेहद जरूरी हैं: p-value का मतलब P(Data | H₀) है, न कि P(H₀ | Data); Type I Error (α) का मतलब है सच होते हुए भी H₀ को खारिज कर देना (False Alarm), जबकि Type II Error (β) का मतलब है गलत H₀ को न पकड़ पाना (Missed Detection)। साथ ही सिर्फ p < 0.05 काफी नहीं—Effect Size और Statistical Power (1 − β) देखना भी उतना ही जरूरी है।',
           layer1_whatIsIt:
             'Synthesizing **Danielle Navarro (2015)** (*Learning Statistics with R*, Chs. 9–11) and **Andy Field et al. (2012)** (*Discovering Statistics Using R*, Chs. 1–2), **Null Hypothesis Significance Testing (`NHST`)** provides the formal courtroom procedure guarding empirical science against random coincidence: analysts presume the conservative **Null Hypothesis (H₀: *"no real difference / effect = 0"*)** unless sample data falls sufficiently extreme (`small p-value < α = 0.05`) to reject H₀ in favor of the **Alternative Hypothesis (H₁)**—constantly balancing **Type I (α false positive)** against **Type II (β false negative)** risks!',
           layer2_whyItMattersAndAnalogy:
@@ -292,6 +334,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c4',
           name: 'Sampling Bias, Distributions & Descriptive vs. Inferential Foundations (Navarro 2015 / Field 2012)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Navarro और Field हमें आंकड़ों के दो बड़े हिस्से समझाते हैं: Descriptive Statistics (जो आपके पास मौजूद data को mean, median, spread से समझाती है) और Inferential Statistics (जो छोटे sample से पूरी आबादी का अनुमान लगाती है)। 1936 के मशहूर Literary Digest poll में एक करोड़ लोगों से राय लेने के बाद भी नतीजा बुरी तरह गलत निकला, क्योंकि सूची सिर्फ फोन और कार मालिक अमीरों की थी—यानी बड़ा लेकिन biased sample भी फेल हो जाता है।',
+          simpleDeepHi:
+            'Data की शुद्धता के लिए चार बातों पर ध्यान देना चाहिए: जहां कुछ बहुत बड़े outliers हों (जैसे अरबपतियों की आमदनी) वहां Mean के बजाय Median और IQR ज्यादा भरोसेमंद होते हैं; बड़े आंकड़ों के बावजूद Selection Bias और Survivorship Bias से बचना जरूरी है; और नतीजे देखने के बाद अपनी पुरानी hypothesis बदलकर पेश करने (HARKing) से वैज्ञानिक ईमानदारी खत्म हो जाती है।',
           layer1_whatIsIt:
             'Across **Navarro (2015, Chs. 1–2, 5–7, 10)** and **Field et al. (2012, Chs. 1–2)**, statistical literacy hinges on distinguishing **(1) Descriptive Statistics** (`summarizing observed numbers via mean, median, mode, variance, standard deviation, normal skew`) cleanly from **(2) Inferential Statistics** (`generalizing honestly from a finite **Sample** onto an unobserved **Population** via probability distributions and random sampling`)—where biased sampling (`convenience, survivorship, volunteer skew`) poisons every downstream test regardless of fancy software!',
           layer2_whyItMattersAndAnalogy:

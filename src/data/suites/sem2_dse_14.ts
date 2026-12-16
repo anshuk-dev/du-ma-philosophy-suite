@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Look at a faded baby photo of yourself: every cell in your body has changed, your opinions and memories are utterly different, yet you unhesitatingly call that infant me. What actually makes you the exact same person from childhood through old age—and makes you a unified self right now rather than a chaotic crowd of passing moods? Western Philosophical Approaches to Self & Problems of Identity guides you through four major philosophical lenses on personal identity. Unit 1 opens with Locke’s memory test, Hume’s startling claim that the self is just a bundle of passing thoughts, and Freud’s divided psyche. Unit 2 asks what counts as a person through Strawson, Frankfurt’s second-order desires, and Ricoeur’s life-story approach. Unit 3 weighs physical brain and body continuity against embodied consciousness. Finally, Unit 4 reaches radical contemporary views—Parfit’s claim that strict identity does not matter, Dainton’s unified consciousness, and Metzinger’s bold no-self theory.',
+    simpleOverviewHi:
+      'अपनी किसी पुरानी धुंधली बचपन की तस्वीर को देखिए: तब से आज तक आपके शरीर की हर कोशिका बदल चुकी है, आपकी राय और यादें बिल्कुल अलग हैं, फिर भी आप बिना सोचे उस छोटे बच्चे को ’मैं’ कहते हैं। आखिर बचपन से बुढ़ापे तक आपको वही एक इंसान कौन सी चीज़ बनाती है — और अभी इसी वक्त आपको अलग-अलग मूड की भीड़ की जगह एक एकीकृत Self कौन बनाता है? यह कोर्स Personal Identity के चार बड़े पश्चिमी नज़रिओं से गुज़रता है। Unit 1 में Locke का याददाश्त वाला टेस्ट, Hume का चौंकाने वाला दावा कि Self सिर्फ गुज़रते ख्यालों की एक गठरी (bundle) है, और Freud का बंटा हुआ मन आता है। Unit 2 में Strawson, Frankfurt की second-order इच्छाएँ और Ricoeur का जीवन-कहानी (narrative) दृष्टिकोण आता है। Unit 3 दिमाग और शरीर की निरंतरता को तौलता है, और Unit 4 में Parfit, Dainton व Metzinger के आधुनिक व क्रांतिकारी विचार मिलते हैं।',
     whatIsIt:
       '**Western Philosophical Approaches to Self & Problems of Identity (`DU DSE 14`, CBCS `PHIL 420`, 4 Credits)** investigates the foundational puzzle of personal persistence and selfhood: **what makes you the exact same person from childhood through old age—and what, if anything, truly constitutes a “self”—when every physical cell, memory, emotion, and belief transforms across a lifetime?** Tracing the complete trajectory of Western metaphysics, moral psychology, and philosophy of mind, the course unfolds from **Unit 1’s Empiricist crucible (`Locke`, `Hume`, `Freud`)** through **Unit 2’s Personhood & Narrative turn (`P. F. Strawson`, `Harry Frankfurt`, `Paul Ricoeur`)** and **Unit 3’s Brain, Body & Embodied Witnessing (`Sydney Shoemaker`, `Bernard Williams`, `Aaron Henry & Evan Thompson`)** to **Unit 4’s Phenomenal & Minimal/No-Self frontier (`Derek Parfit`, `Barry Dainton`, `Galen Strawson`, `Thomas Metzinger`)**.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines how early empiricism and psychoanalysis dismantled Cartesian soul-substance—rooting personal identity in **John Locke’s** *consciousness & forensic appropriation*, dissolving substantial selfhood into **David Hume’s** *perceptual bundle* (and *Appendix* crisis), and reconstructing conflicted dynamic self-unity through **Sigmund Freud’s** *Id, Ego, and Superego*.',
       simpleIntro:
         'Have you ever wondered whether a completely amnesiac stranger who wakes up with zero memories of your life is still truly you—or if somebody else’s memories uploaded into your brain would move you into a new body? John Locke sparked the modern debate by anchoring personal identity in remembered consciousness rather than an invisible soul or body. David Hume peered inside his own mind looking for that unchanging I and found nothing except a fast-moving parade of sensations and thoughts—calling the self a mere bundle. Then Sigmund Freud complicated the picture even further: far from being a tidy ruler inside our heads, the self is split into warring urges, moral scruples, and unconscious drives.',
+      simpleIntroHi:
+        'क्या आपने कभी सोचा है कि अगर कोई अजनबी पूरी तरह याददाश्त खोकर (amnesia) जागे और उसे आपकी ज़िंदगी की एक भी बात याद न हो, तो क्या वह सचमुच आप ही है — या अगर किसी और की यादें आपके दिमाग में डाल दी जाएं, तो क्या आप दूसरे शरीर में पहुँच जाएंगे? John Locke ने इसी सवाल से आधुनिक बहस शुरू की और Personal Identity को किसी अदृश्य आत्मा या शरीर के बजाय याद रखी गई चेतना (remembered consciousness) से जोड़ा। फिर David Hume ने अपने ही मन के भीतर उस स्थायी ’मैं’ को खोजा, पर उन्हें सिर्फ बदलती संवेदनाओं और विचारों की एक तेज़ परेड दिखी — इसलिए उन्होंने Self को महज़ एक Bundle कह दिया। इसके बाद Sigmund Freud ने तस्वीर और पेचीदा कर दी: हमारा Self कोई शांत राजा नहीं, बल्कि जंगली इच्छाओं, नैतिक नियमों और अचेतन ताकतों के बीच फँसा हुआ है।',
       readingGuides: [
         {
           citation: 'Locke (Of Identity and Diversity), Hume (Of Personal Identity) & Freud (The Ego and the Id) — Atkins (2005)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'These three foundational empiricist classics dismantle the idea of a simple, glassy soul. Locke argues you stay the same person as far backward as your conscious memory reaches—the key link for moral blame and praise. Hume looks inward and finds no fixed self beneath passing feelings, only a changing bundle. Freud shows the ego caught refereeing wild instincts (id) and harsh ideals (superego).',
           deepInsight:
             'Together, these selections map the crisis of substantial selfhood. Locke separates biological human continuity from forensic personhood anchored in same consciousness. Hume exposes the bundle theory’s tension in his famous Appendix confession—unable to explain what binds perceptions together—while Freud’s structural triad (ego, id, superego) splits conscious self-mastery into competing psychodynamic forces.',
+          simpleTakeawayHi:
+            'ये तीन बुनियादी empiricist रचनाएँ एक साफ़, कांच जैसी स्थायी आत्मा के विचार को तोड़ती हैं। Locke कहते हैं कि आप उतने ही पीछे तक वही इंसान हैं जहाँ तक आपकी सचेत याददाश्त पहुँचती है — जो नैतिक ज़िम्मेदारी और सजा-तारीफ की असली कड़ी है। Hume अंदर झाँककर देखते हैं तो गुज़रती भावनाओं के नीचे कोई पक्का Self नहीं मिलता, बस एक बदलती गठरी मिलती है। Freud दिखाते हैं कि Ego बेलगाम इच्छाओं (Id) और सख्त आदर्शों (Superego) के बीच रेफरी बना फँसा है।',
+          deepInsightHi:
+            'ये तीनों पाठ एक साथ ’स्थायी द्रव्य-रूप Self (substantial selfhood)’ के संकट को दिखाते हैं। Locke जैविक मानव (Man) की निरंतरता को कानूनी-नैतिक व्यक्ति (forensic Personhood) से अलग करके ’same consciousness’ पर टिकाते हैं। Hume अपने प्रसिद्ध Appendix में Bundle Theory के तनाव को स्वीकार करते हैं — यह न समझा पाने की मजबूरी कि अलग-अलग अनुभूतियों को साथ कौन बाँधता है — जबकि Freud का संरचनात्मक मॉडल (Ego, Id, Superego) सचेत आत्म-नियंत्रण को आपस में लड़ती मानसिक ताकतों में बाँट देता है।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'John Locke: Same Consciousness, Sortal Relativity & Forensic Personhood',
           tier: 'Basic',
+          simpleBasicsHi:
+            'John Locke (Essay II.xxvii) ने एक क्रांतिकारी बात कही: समय के साथ आपको वही इंसान शरीर या कोई अदृश्य आत्मा नहीं बनाती, बल्कि आपकी ’Same Consciousness’ (याद और आत्म-चेतना) बनाती है। उनके मशहूर Prince and the Cobbler उदाहरण को देखिए: अगर सुबह एक मोची के शरीर में राजकुमार की सारी यादें, राज़ और बचपन की बातें आ जाएं, तो वह इंसान असल में राजकुमार ही कहलाएगा — भले ही शरीर मोची का हो! क्योंकि ’Person’ एक ’forensic term’ (कानूनी और नैतिक ज़िम्मेदारी वाला शब्द) है।',
+          simpleDeepHi:
+            'Locke ’Sortal Relativity’ समझाते हैं: पत्थरों के ढेर की पहचान एक कण बदलने से टूटती है, जीवित पेड़ या इंसान (’Man’) की पहचान जैविक जीवन से चलती है, और ’Person’ की पहचान सचेत याददाश्त से। हालांकि इस पर दो मशहूर आपत्तियाँ आईं: Bishop Butler ने कहा कि ’याद रखना’ तो पहले से मान लेता है कि वह मैं ही था (circularity), और Thomas Reid के Brave Officer केस ने दिखाया कि बुढ़ापे वाला जनरल बचपन की पिटाई भूल जाए पर जवानी याद रखे, तो Locke के नियम से Identity की transitivity (A=B और B=C तो A=C) टूट जाती है।',
           layer1_whatIsIt:
             'In *"Of Identity and Diversity"* (`An Essay Concerning Human Understanding` II.xxvii; Atkins 2005, pp. 24–32), **John Locke** revolutionizes Western philosophy by severing **personal identity** from sameness of physical body or immaterial Cartesian soul: **what makes someone the same *person* across time is solely the extension of *same consciousness* (`self-reflective awareness and memory`) back to past thoughts and actions**.',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'David Hume: The Bundle Theory of Self & the Appendix Labyrinth',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'David Hume (Treatise I.iv.6) ने सख्त empiricism अपनाकर अपने ही मन में झाँका कि क्या ’मैं’ नाम का कोई स्थायी मालिक अंदर बैठा है। वे कहते हैं कि उन्हें गर्मी, ठंड, खुशी, दर्द और रोशनी के तेज़ी से गुज़रते हुए टुकड़ों के सिवा कुछ भी स्थायी नहीं मिला — ठीक एक सिनेमा हॉल की तरह जहाँ सिर्फ बदलते दृश्य चल रहे हैं, पर कोई स्थायी हॉल या मालिक दिखता ही नहीं! इसलिए Self बस अलग-अलग अनुभूतियों का एक ’Bundle’ (गठरी) है।',
+          simpleDeepHi:
+            'Hume बताते हैं कि समानता (Resemblance) और कारण-कार्य (Causation) की वजह से हमारी कल्पना इस बदलती नदी को एक स्थिर ’Self’ मान लेने की गलती (fiction) कर बैठती है — जैसे कोई शहर या कॉमनवेल्थ कानून और नागरिक बदलने पर भी एक रहता है। लेकिन अपने ही Treatise के Appendix में Hume ईमानदारी से हार मान लेते हैं कि अगर सभी अनुभूतियाँ बिल्कुल अलग अस्तित्व (distinct existences) हैं, तो वे खुद यह नहीं समझा पा रहे कि दिमाग उन्हें एक ही गठरी में किस असली बंधन से जोड़ता है।',
           layer1_whatIsIt:
             'In *"Of Personal Identity"* (`A Treatise of Human Nature` I.iv.6 & *Appendix*; Atkins 2005, pp. 37–44), **David Hume** turns strict empiricism against both Cartesian souls and Lockean unity: **introspection never discovers any simple, enduring “Self” underneath changing thoughts—only a rapidly shifting *bundle or collection of distinct perceptions***, meaning strict enduring personal identity is an imaginative **fiction** forged by associative relations.',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Sigmund Freud: The Ego, the Id & the Divided Structural Self',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Sigmund Freud (The Ego and the Id, 1923) इस भरोसे को तोड़ देते हैं कि हमारा Self वही है जिसके बारे में हम सचेत (conscious) हैं। उनकी मशहूर Horse-and-Rider मिसाल देखिए: Id एक ताकतवर, बेलगाम जंगली घोड़ा है जो सिर्फ तुरंत सुख चाहता है (Pleasure Principle); Ego घुड़सवार है जो लगाम थामकर बाहर की असल दुनिया देखता है (Reality Principle); और Superego हमारे माता-पिता व समाज की सख्त अंदरूनी आवाज़ है जो हर वक्त दोष और नियम सुनाती रहती है।',
+          simpleDeepHi:
+            '1923 के इस मॉडल में बड़ा मोड़ यह है कि खुद Ego का भी एक बड़ा हिस्सा अचेतन (unconscious) होता है — जैसे दमन (repression) करने वाली रक्षा-प्रणालियाँ। इस तरह इंसान का Self कोई मालिक नहीं, बल्कि ’तीन सख्त मालिकों’ (बाहरी दुनिया, Id की वासना और Superego की सख्ती) के बीच संतुलन बनाने की कोशिश करता एक नाज़ुक मध्यस्थ है।',
           layer1_whatIsIt:
             'In *"The Ego and the Id"* (`Das Ich und das Es`, 1923; Atkins 2005, pp. 200–205), **Sigmund Freud** shatters the Cartesian-Lockean axiom that **the Self equals transparent conscious awareness**, proposing a **tripartite structural model (`Id, Ego, Superego`)** in which the conscious self is merely a fragile, partly unconscious mediator striving to forge structural unity across conflicting instinctual, external, and moral pressures.',
           layer2_whyItMattersAndAnalogy:
@@ -215,6 +235,8 @@ const suite: CourseStudySuite = {
         'Reconstructs personhood beyond classic empiricist puzzles via **P. F. Strawson’s** descriptive metaphysics of *persons as primitive basic particulars*, **Harry Frankfurt’s** *volitional hierarchy* distinguishing persons from *wantons*, and **Paul Ricoeur’s** *narrative identity* mediating *idem* sameness and *ipse* self-constancy.',
       simpleIntro:
         'Maybe we run into trouble because we picture the self as a hidden ghost tucked inside a meat machine. Unit 2 asks us to step back and ask what it even means to be a person. P. F. Strawson argues that persons are basic building blocks—not a mind glued onto a body, but a single entity that can both weigh 70 kilograms and feel embarrassed. Harry Frankfurt then asks what separates a mature person from a creature driven purely by impulse: humans can reflect on our own urges and care about what kind of desires we want to have. Finally, Paul Ricoeur argues that you build your identity much like reading or writing a coherent life story over time.',
+      simpleIntroHi:
+        'शायद हम मुश्किल में इसलिए फँसते हैं क्योंकि हम Self को किसी मांस की मशीन के अंदर बैठे एक छिपे भूत की तरह सोचते हैं। Unit 2 हमें एक कदम पीछे हटकर यह पूछने को कहती है कि आखिर ’Person’ होने का मतलब क्या है। P. F. Strawson तर्क देते हैं कि Persons बुनियादी इकाई हैं — न कि शरीर से चिपकाया गया कोई अलग मन — एक ही इकाई जिसका वज़न 70 किलो भी हो सकता है और जिसे शर्मिंदगी भी महसूस हो सकती है। Harry Frankfurt पूछते हैं कि इंसान और सिर्फ आवेग पर चलने वाले जानवर में क्या फर्क है: हम अपनी खुद की इच्छाओं के बारे में सोच सकते हैं कि हमें कौन सी इच्छा रखनी चाहिए। अंत में Paul Ricoeur कहते हैं कि हम समय के साथ अपनी पहचान एक सुसंगत जीवन-कहानी (narrative) की तरह बुनते हैं।',
       readingGuides: [
         {
           citation: 'P. F. Strawson, Persons (in Atkins 2005)',
@@ -222,6 +244,10 @@ const suite: CourseStudySuite = {
             'Strawson breaks a centuries-old deadlock between dualists (mind plus body) and pure physicalists. In everyday language, we talk about one person who both sits on a chair and solves a math puzzle—never two separate ghosts and skeletons. In fact, you could not even recognize your own inner thoughts unless you already knew how to spot other embodied people.',
           deepInsight:
             'Strawson posits the concept of a person as logically primitive—prior to both disembodied consciousness and mere material bodies—bearing both M-predicates (corporeal properties) and P-predicates (states of consciousness). Since P-predicates require shared public criteria for self- and other-ascription, Cartesian solipsism becomes conceptually incoherent.',
+          simpleTakeawayHi:
+            'Strawson द्वैतवादियों (मन + शरीर) और शुद्ध भौतिकवादियों के बीच सदियों पुराने गतिरोध को तोड़ते हैं। रोज़ की भाषा में हम एक ही इंसान के बारे में बात करते हैं जो कुर्सी पर बैठता भी है और गणित की पहेली भी सुलझाता है — कभी दो अलग भूतों और कंकालों की बात नहीं करते। असल में आप अपने खुद के विचारों को तब तक पहचान ही नहीं सकते थे जब तक आप दूसरे देह-युक्त लोगों को पहचानना न जानते हों।',
+          deepInsightHi:
+            'Strawson ’person’ की अवधारणा को तार्किक रूप से आदिम (logically primitive) मानते हैं — जो अशरीरी चेतना और केवल भौतिक शरीर दोनों से पहले आती है — जिस पर M-predicates (शारीरिक गुण) और P-predicates (चेतन मानसिक अवस्थाएँ) दोनों लागू होते हैं। चूँकि P-predicates के लिए खुद पर और दूसरों पर लागू करने के साझा सार्वजनिक मानदंड (shared public criteria) ज़रूरी हैं, इसलिए Cartesian एकांतवाद (solipsism) वैचारिक रूप से असंभव हो जाता है।',
         },
         {
           citation: 'Harry Frankfurt, Freedom of the Will and the Concept of a Person (in Atkins 2005)',
@@ -229,6 +255,10 @@ const suite: CourseStudySuite = {
             'What separates a person from a purely instinct-driven animal? Frankfurt points to a second story inside our desires: an unwilling addict craves a cigarette (first-order desire) yet desperately wishes they did not want it (second-order volition). Wantons simply follow whichever impulse wins; persons take responsibility for which desires steer their lives.',
           deepInsight:
             'Frankfurt grounds personhood and free will in hierarchical volitional structure. Unlike wantons who act on first-order desires without reflective preference, persons form second-order volitions specifying which first-order desire ought to move them to action—redefining agency as reflective endorsement rather than unconstrained metaphysical liberty.',
+          simpleTakeawayHi:
+            'किसी व्यक्ति और सिर्फ प्रवृत्ति से चलने वाले जानवर में क्या अंतर है? Frankfurt हमारी इच्छाओं की दूसरी मंजिल (second story) की ओर इशारा करते हैं: एक नशे का आदी जो छोड़ना चाहता है, उसे सिगरेट की तलब तो लगती है (first-order desire), पर वह दिल से चाहता है कि काश उसमें यह तलब न हो (second-order volition)। ’Wantons’ बस उस आवेग के पीछे चलते हैं जो भारी पड़े; जबकि असल ’Persons’ यह तय करते हैं कि कौन सी इच्छा उनकी ज़िंदगी चलाए।',
+          deepInsightHi:
+            'Frankfurt व्यक्तित्व (personhood) और स्वतंत्र इच्छा (free will) की जड़ें इच्छाओं के पदानुक्रम (hierarchical volitional structure) में रखते हैं। उन wantons से उलट जो बिना किसी विचार के पहली श्रेणी की इच्छाओं पर चलते हैं, व्यक्ति second-order volitions बनाते हैं जो तय करती हैं कि कौन सी इच्छा उन्हें कार्य करने के लिए प्रेरित करे — इस तरह वे एजेंसी को असीम तात्विक स्वतंत्रता के बजाय चिंतनशील समर्थन (reflective endorsement) के रूप में फिर से परिभाषित करते हैं।',
         },
         {
           citation: 'Paul Ricoeur, Personal Identity and Narrative Identity (in Atkins 2005)',
@@ -236,6 +266,10 @@ const suite: CourseStudySuite = {
             'If your body cells change and your habits evolve, how can you remain yourself from teen years to retirement? Ricoeur distinguishes staying literally identical like a stone (sameness) from keeping your word across change (selfhood). We bridge both through narrative identity—weaving unpredictable events and choices into one meaningful life story.',
           deepInsight:
             'Ricoeur resolves the Lockean–Humean impasse by separating idem-identity (numerical sameness and static character) from ipse-identity (self-constancy through promise-keeping). Through emplotment—synthesizing discordant life events into a concordant narrative arc—narrative identity mediates permanence in time with ethical accountability, explaining how selfhood endures even across profound personal transformation.',
+          simpleTakeawayHi:
+            'अगर आपके शरीर की कोशिकाएँ और आपकी आदतें बदलती रहती हैं, तो आप जवानी से बुढ़ापे तक खुद वही कैसे रह सकते हैं? Ricoeur किसी पत्थर की तरह हूबहू एक जैसा रहने (sameness) और बदलाव के बावजूद अपना वादा निभाने (selfhood) में फर्क करते हैं। हम दोनों को Narrative Identity से जोड़ते हैं — अप्रत्याशित घटनाओं और फैसलों को एक अर्थपूर्ण जीवन-कहानी में पिरोकर।',
+          deepInsightHi:
+            'Ricoeur Locke और Hume के गतिरोध को idem-identity (संख्यात्मक समानता और स्थिर चरित्र) तथा ipse-identity (वादा निभाने के ज़रिए आत्म-स्थिरता) को अलग करके सुलझाते हैं। Emplotment — यानी जीवन की बिखरी घटनाओं को एक सुसंगत कथा-सूत्र में पिरोने — के माध्यम से narrative identity समय में स्थायित्व और नैतिक जवाबदेही के बीच पुल बनाती है, और बताती है कि गहरे बदलावों के बावजूद स्वत्व कैसे बना रहता है।',
         },
       ],
       concepts: [
@@ -243,6 +277,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'P. F. Strawson: Persons as Basic Particulars (M-Predicates & P-Predicates)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'P. F. Strawson कहते हैं कि यह सोचना अजीब है कि ’किसी इंसान की मुस्कान’ दो अलग चीज़ें जोड़कर बनी है — एक हिलता हुआ चेहरा और उसके पीछे तैरता कोई अदृश्य भूत! उनके हिसाब से ’Person’ एक बुनियादी, अविभाज्य इकाई (logically primitive) है जिस पर दोनों तरह के शब्द लागू होते हैं: M-predicates (जैसे 68 किलो वज़न, रसोई में खड़ा होना — जो भौतिक चीज़ों से जुड़े हैं) और P-predicates (जैसे दर्द महसूस करना, सोचना, खुश होना — जो चेतना से जुड़े हैं)।',
+          simpleDeepHi:
+            'Strawson दोनों चरम पक्षों को खारिज करते हैं: Cartesian Dualism इसलिए गलत है क्योंकि आप P-predicates अपने ऊपर (’मुझे दर्द है’) तभी लगा सकते हैं जब आप दूसरों के व्यवहार के आधार पर दूसरों को भी वे गुण दे सकें — वरना सिर्फ ’मेरे’ अनुभव का कोई अर्थ ही नहीं बचेगा। वहीं No-Ownership सिद्धांत भी खुद को काटता है क्योंकि ’मेरे सारे अनुभव’ कहने में ही वह ’मेरे’ को मान बैठा है।',
           layer1_whatIsIt:
             'In *"Persons"* (`Individuals`, Ch. 3; Atkins 2005, pp. 132–138), **P. F. Strawson** argues that the concept of a **Person** is **logically primitive (`underived`)**: a **Person** is a single irreducible type of **basic particular** to which **both corporeal traits (`M-predicates`) and conscious mental traits (`P-predicates`) apply**, rather than an uneasy compound glued together out of an immaterial mind and a physical corpse!',
           layer2_whyItMattersAndAnalogy:
@@ -260,6 +298,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Harry Frankfurt: Second-Order Volitions, Wantons & Freedom of the Will',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Harry Frankfurt (1971) व्यक्ति होने की पहचान शरीर से नहीं, बल्कि अपनी ही इच्छाओं पर सोचने की ताकत से करते हैं। एक क्लिनिक में तीन लोग सोचिए: पहला है ’Wanton’ (जैसे एक जानवर या बेपरवाह नशेड़ी), जो बस हर पल की सबसे तेज़ तलब के पीछे दौड़ता है और उसे परवाह ही नहीं कि कौन सी आदत जीते। दूसरा है ’Unwilling Addict’, जिसे सिगरेट की तलब (First-order desire) तो है, पर वह चाहता है कि ’न सिगरेट पीने की इच्छा’ उसकी असली इच्छा बने — यही ’Second-order volition’ उसे एक सच्चा Person बनाती है।',
+          simpleDeepHi:
+            'Frankfurt बारीक फर्क करते हैं: एक डॉक्टर जो बस यह महसूस करना चाहता है कि ’नशे की तलब कैसी होती है’ (बिना उसे अपनाने के), उसमें सिर्फ ’second-order desire’ है, ’second-order volition’ नहीं। जब कोई व्यक्ति अपनी पसंद की First-order इच्छा को ही अपनी प्रभावी इच्छा (The Will) बनाने में सफल हो जाता है, तभी उसे Freedom of the Will हासिल होती है।',
           layer1_whatIsIt:
             'In *"Freedom of the Will and the Concept of a Person"* (`1971`; Atkins 2005, pp. 144–152), **Harry Frankfurt** defines **personhood** not by bodily form or bare rationality, but by **reflective volitional hierarchy**: a **Person** is a creature capable of forming **second-order volitions**—desiring *which* of its own competing first-order desires actually moves it to act (`constituting its Will`).',
           layer2_whyItMattersAndAnalogy:
@@ -277,6 +319,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Paul Ricoeur: Idem vs. Ipse Identity, Emplotment & Narrative Selfhood',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Paul Ricoeur कहते हैं कि पुराने दार्शनिक ’Identity’ के दो अलग मतलबों को मिलाकर उलझ जाते हैं। मान लीजिए 20 साल पहले आपने किसी दोस्त की मदद करने का वादा किया था — आज आपका शरीर, सोच और आदतें सब बदल चुकी हैं। फिर भी आप अपना वादा निभाते हैं! यहाँ ’Idem-identity’ (क्या मैं हूबहू वैसा ही पत्थर हूँ? — Sameness / ’What?’) बदल चुकी है, पर ’Ipse-identity’ (मेरा वचन और जिम्मेदारी — Selfhood / ’Who?’) बरकरार है।',
+          simpleDeepHi:
+            'Ricoeur दिखाते हैं कि Idem और Ipse के बीच की खाई को ’Narrative Identity’ (कथात्मक पहचान) भरती है। हम ’Emplotment’ (कथा-विन्यास) के ज़रिए अपने जीवन के उतार-चढ़ाव, अचानक आई घटनाओं और अपने फैसलों को एक सुसंगत जीवन-कहानी (discordant concordance) में गूँथते हैं, जिससे बदलाव के बीच भी नैतिक जवाबदेही और स्वत्व बना रहता है।',
           layer1_whatIsIt:
             'In *"Personal Identity and Narrative Identity"* (`Oneself as Another` Study 5; Atkins 2005, pp. 225–234), **Paul Ricoeur** diagnoses why analytic theories (`Locke, Hume, Parfit`) land in paradox: they conflate **two radically distinct meanings of identity**—***idem*-identity (`sameness / “what am I?”`)** and ***ipse*-identity (`selfhood / “who am I?”`)**—which only **Narrative Identity (`emplotment`)** bridges coherently across lived time.',
           layer2_whyItMattersAndAnalogy:
@@ -382,6 +428,8 @@ const suite: CourseStudySuite = {
         'Tests the fierce contemporary collision between **brain-realized psychological continuity** (`Sydney Shoemaker’s Brownson transplant & quasi-memory`), **spatiotemporal bodily continuity** (`Bernard Williams’s Charles/Robert reduplication puzzle & practical concerns`), and **enactive embodied phenomenology** (`Aaron Henry & Evan Thompson’s` *“Witnessing from Here”* on pre-reflective bodily self-awareness and mineness).',
       simpleIntro:
         'Suppose doctors perform a wild sci-fi surgery: they transplant your brain into someone else’s healthy body, and when the patient wakes up, they remember your childhood, speak in your voice, and love your family. Did you move into the new body, or did the original person simply vanish? Sydney Shoemaker invents that famous puzzle to argue that psychological continuity follows the brain, not the rest of the body. Bernard Williams counters sharply: what if surgeons split your brain and copy your memories into two bodies—they cannot both be you! Maybe stubborn bodily continuity matters more than we think. Finally, Henry and Thompson contrast treating the body as a biological container with living inside an active, feeling perspective.',
+      simpleIntroHi:
+        'मान लीजिए डॉक्टर एक sci-fi सर्जरी करते हैं: वे आपका दिमाग किसी दूसरे व्यक्ति के स्वस्थ शरीर में लगा देते हैं, और होश आने पर वह मरीज़ आपका बचपन याद करता है, आपकी तरह बोलता है और आपके परिवार को पहचानता है। तो क्या आप नए शरीर में चले गए, या असली इंसान खत्म हो गया? Sydney Shoemaker इस मशहूर पहेली से तर्क देते हैं कि मानसिक निरंतरता शरीर के बजाय दिमाग के साथ चलती है। Bernard Williams तीखा पलटवार करते हैं: अगर सर्जन आपके दिमाग के दो हिस्से करके दोनों को दो अलग शरीरों में लगा दें, तो वे दोनों तो आप नहीं हो सकते! शायद शरीर की ठोस निरंतरता हमारी सोच से ज़्यादा मायने रखती है। अंत में Henry और Thompson शरीर को एक डिब्बा मानने की तुलना जीवित शरीर के अंदर से महसूस किए जाने वाले दृष्टिकोण से करते हैं।',
       readingGuides: [
         {
           citation: 'Shoemaker (Materialist Account), Williams (Bodily Continuity) & Henry and Thompson (Witnessing from Here)',
@@ -389,6 +437,10 @@ const suite: CourseStudySuite = {
             'Shoemaker’s Brownson puzzle—transferring a brain into another body—pushes us to think we follow our memories and personality rather than our limbs. Williams fights back with the reduplication puzzle: if identical memories were copied into two people, neither could uniquely be you, proving physical continuity matters. Henry and Thompson explore how self-awareness feels lived from an active body rather than sitting inside a shell.',
           deepInsight:
             'This unit contrasts Shoemaker’s functionalist materialism (linking quasi-memory and brain-carried causal chains) with Williams’s reduplication argument against purely psychological criteria, which exposes non-transitivity problems unless tied to unique bodily continuity. Henry and Thompson deepen the inquiry by contrasting an external bodily container model with pre-reflective embodied perspective drawn from phenomenology and meditation.',
+          simpleTakeawayHi:
+            'Shoemaker की Brownson पहेली — दिमाग को दूसरे शरीर में बदल देना — हमें सोचने पर मजबूर करती है कि हम अपने हाथ-पैरों के बजाय अपनी यादों और व्यक्तित्व के साथ जाते हैं। Williams अपने Reduplication तर्क से लड़ते हैं: अगर एक जैसी यादें दो लोगों में कॉपी हो जाएँ, तो दोनों में से कोई एक अद्वितीय रूप से ’आप’ नहीं हो सकता, जो साबित करता है कि शारीरिक निरंतरता जरूरी है। Henry और Thompson खोजते हैं कि आत्म-चेतना किसी खोल में बैठने के बजाय एक सक्रिय शरीर से कैसे महसूस होती है।',
+          deepInsightHi:
+            'यह यूनिट Shoemaker के प्रकार्यात्मक भौतिकवाद (जो quasi-memory और दिमाग-आधारित कारण-श्रृंखलाओं को जोड़ता है) की तुलना Williams के reduplication तर्क से करती है, जो केवल मानसिक मानदंडों में transitivity के टूटने को उजागर करता है। Henry और Thompson इस बहस को और गहरा करते हुए बाहरी ’शारीरिक कंटेनर मॉडल’ और ध्यान व अनुभवशास्त्र से लिए गए पूर्व-चिंतनशील (pre-reflective) देह-बोध के बीच अंतर स्पष्ट करते हैं।',
         },
       ],
       concepts: [
@@ -396,6 +448,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Sydney Shoemaker: Materialist Functionalism, Brownson & Quasi-Memory',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Sydney Shoemaker Locke की याददाश्त वाली सोच को आधुनिक दिमाग-विज्ञान से जोड़ते हैं। उनकी मशहूर कहानी में Brown और Robinson नाम के दो मरीज़ों की सर्जरी होती है, और Brown का दिमाग Robinson के शरीर में डाल दिया जाता है (नया व्यक्ति ’Brownson’)। जब Brownson जागता है, तो उसे Brown की सारी यादें, डर और व्यक्तित्व याद हैं — ज़्यादातर लोग कहेंगे कि Brownson असल में Brown ही है! यानी Personal Identity दिमाग से जुड़ी मानसिक निरंतरता का अनुसरण करती है।',
+          simpleDeepHi:
+            'Shoemaker Locke पर आई दोनों बड़ी आपत्तियों का इलाज करते हैं: Bishop Butler की circularity को वे ’Quasi-Memory (Q-Memory)’ की अवधारणा से तोड़ते हैं (एक ऐसा अनुभव जो किसी असली घटना का मानसिक निशान तो है, पर पहले से यह नहीं मानता कि वह घटना ’मेरे’ साथ ही हुई थी)। और Reid की transitivity वाली समस्या को वे ’लगातार ओवरलैप होती हुई मानसिक कड़ियों (overlapping psychological continuity)’ से हल करते हैं।',
           layer1_whatIsIt:
             'In *"Personal Identity: A Materialist’s Account"* (`Atkins 2005, pp. 157–162`), **Sydney Shoemaker** defends a **materialist Neo-Lockean theory** uniting Locke’s psychological insight with modern brain science: **personal identity consists in overlapping causal chains of psychological continuity (`including quasi-memories, beliefs, intentions, and personality`) realized physically inside a functioning brain**, tracked dramatically by his **Brownson** brain-transplant thought experiment.',
           layer2_whyItMattersAndAnalogy:
@@ -413,6 +469,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Bernard Williams: Bodily Continuity, Practical Concerns & the Reduplication Argument',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Bernard Williams (1960) दिखाते हैं कि सिर्फ याददाश्त और चरित्र को पहचान मानना कैसे फेल हो जाता है। मान लीजिए एक दिन लंदन का क्लर्क Charles अचानक 17वीं सदी के Guy Fawkes की सारी गुप्त बातें हूबहू याद करने लगे। आप कहेंगे शायद वह Guy Fawkes बन गया — लेकिन तब क्या होगा अगर उसी वक्त रूस में Robert नाम के एक और आदमी को भी ठीक वही सारी यादें आ जाएँ? Charles और Robert दो अलग इंसान हैं, तो दोनों एक ही Guy Fawkes तो हो नहीं सकते (क्योंकि identity में A=B और A=C हो तो B=C होना ही चाहिए)!',
+          simpleDeepHi:
+            'इस Reduplication / Branching Proof के अलावा Williams एक व्यावहारिक सवाल भी उठाते हैं: अगर Charles को कल किसी भीषण दर्द का सामना करना हो और उसकी यादें किसी और को दे दी जाएं या मिटा दी जाएं, तो भी वह अपने शरीर के दर्द से डरेगा। इसलिए शारीरिक और स्थान-समय की निरंतरता (spatiotemporal bodily continuity) को सिर्फ यादों से बदलना संभव नहीं है।',
           layer1_whatIsIt:
             'In *"Bodily Continuity and Personal Identity"* (`Analysis` 1960; Atkins 2005, pp. 168–172), **Bernard Williams** challenges Neo-Lockean psychological theories (`like Shoemaker’s`), arguing that **spatiotemporal bodily continuity is an indispensable necessary criterion of personal identity** because purely psychological/memory similarity can **reduplicate across two simultaneous candidates**, destroying numerical identity’s logic.',
           layer2_whyItMattersAndAnalogy:
@@ -430,6 +490,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Henry & Thompson: “Witnessing from Here” — Bodily Container vs. Embodied Perspective',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Aaron Henry और Evan Thompson (2011) शरीर और आत्म-बोध के बीच दो उलटे तरीकों को समझाते हैं। ’Bodily Perspective’ (Container View) शरीर को एक कांच के बूथ या मशीन की तरह देखता है जिसके अंदर कोई अलग, शांत ’Witness’ (साक्षी) बैठा बाहर झाँक रहा हो। इसके उलट ’Embodied Perspective’ दिखाता है कि हमारी बुनियादी आत्म-चेतना शरीर के किसी अलग कोने से नहीं, बल्कि खुद चलते-फिरते, महसूस करते हुए जीते-जागते शरीर (’from here’) के भीतर से पैदा होती है।',
+          simpleDeepHi:
+            'Phenomenology और enactive cognitive science को जोड़ते हुए वे Körper (एक बाहरी भौतिक वस्तु के रूप में शरीर) और lived body (जीवंत अनुभवशील शरीर) के बीच अंतर करते हैं। वे Miri Albahari जैसे ’बिना स्वामित्व वाली साक्षी-चेतना (unowned witness-consciousness)’ के सिद्धांतों के खिलाफ तर्क देते हैं कि ध्यान की गहरी अवस्थाओं में भी एक सूक्ष्म ’शारीरिक अपनत्व (pre-reflective bodily mineness)’ बना रहता है।',
           layer1_whatIsIt:
             'In *"Witnessing from Here: Self-Awareness from a Bodily versus Embodied Perspective"* (`Oxford Handbook of the Self`, 2011, pp. 228–249), **Aaron Henry & Evan Thompson** bridge phenomenology and enactive cognitive science to prove that **fundamental self-awareness is neither a detached observer sitting inside a physical container (`“bodily perspective”`) nor an unowned pure consciousness (`criticizing Miri Albahari’s witness-consciousness`):** rather, every conscious experience is **pre-reflectively structured as an *embodied*, sensorimotor perspective oriented “from here”**.',
           layer2_whyItMattersAndAnalogy:
@@ -534,6 +598,8 @@ const suite: CourseStudySuite = {
         'Traces the contemporary breakdown of unitary ego-metaphysics and the rival rescues of minimal or phenomenal selfhood: **Derek Parfit’s** *Reductionism* (`Relation R`, fission, *identity does not matter*), **Barry Dainton’s** *Phenomenal Self* (`co-consciousness` & *experience-producing capacities*), **Galen Strawson’s** *Minimal Subject* (`thin subject / SESMET`), and **Thomas Metzinger’s** radical *No-Self Alternative* (`transparent Phenomenal Self-Model`).',
       simpleIntro:
         'Imagine stepping into a Star Trek teleporter that scans every atom of your brain, destroys your body on Earth, and builds an exact duplicate on Mars with all your memories intact. Did you survive, or did you die while a replica took your place? Derek Parfit delivers a breathtaking conclusion: strict yes-or-no identity is the wrong question—what truly matters for survival is simply psychological connectedness, even if two replicas walk out! Barry Dainton shifts focus to the seamless stream of conscious awareness connecting your thoughts moment by moment. Finally, Galen Strawson shrinks the self down to a fleeting string-of-pearls subject, while Thomas Metzinger boldly declares that the self is a brilliant virtual-reality illusion created by the brain.',
+      simpleIntroHi:
+        'कल्पना कीजिए आप Star Trek के एक Teleporter में कदम रखते हैं, जो धरती पर आपके शरीर के हर परमाणु को स्कैन करके उसे नष्ट कर देता है और मंगल ग्रह पर आपकी सारी यादों के साथ ठीक वैसी ही कॉपी बना देता है। क्या आप बच गए, या आप मर गए और आपकी जगह किसी नकल ने ले ली? Derek Parfit एक चौंकाने वाला जवाब देते हैं: ’हाँ या ना’ वाली पक्की identity पूछना ही गलत है — जीने में असल चीज़ सिर्फ ’Relation R’ (मानसिक जुड़ाव) है, भले ही आपकी दो कॉपियाँ निकल आएं! Barry Dainton ध्यान को एक पल से दूसरे पल जुड़ती चेतना की धारा पर लाते हैं। अंत में Galen Strawson Self को कुछ सेकंड के मोतियों की लड़ी तक समेट देते हैं, जबकि Thomas Metzinger ऐलान करते हैं कि असल में कोई Self है ही नहीं — यह सिर्फ दिमाग का बनाया एक कमाल का Virtual-Reality भ्रम है।',
       readingGuides: [
         {
           citation: 'Parfit (What We Believe Ourselves to Be), Dainton (Phenomenal Self), G. Strawson (Minimal Subject) & Metzinger (No-Self)',
@@ -541,6 +607,10 @@ const suite: CourseStudySuite = {
             'Parfit argues that we are not separate soul-gems; like a club or nation, a person is just connected mental and bodily events, so survival comes in degrees—especially in branching fission cases. Dainton locates the self inside overlapping streams of felt awareness. Strawson trims the self to brief conscious pearls, while Metzinger contends no real self exists—only a convincing brain-generated user interface.',
           deepInsight:
             'Unit 4 culminates in four cutting-edge reductionist and phenomenal accounts: Parfit’s Relation R (non-branching psychological continuity showing identity is not what matters); Dainton’s C-theory grounding diachronic selfhood in co-consciousness and experience-producing capacities; Galen Strawson’s SESMET (episodic minimal subject lasting seconds); and Metzinger’s Self-Model Theory of Subjectivity, treating the phenomenal ego as a transparent neural simulation.',
+          simpleTakeawayHi:
+            'Parfit तर्क देते हैं कि हम कोई अलग आत्मा-रत्न नहीं हैं; एक क्लब या देश की तरह इंसान बस जुड़े हुए मानसिक और शारीरिक अनुभवों की एक श्रृंखला है, इसलिए बचे रहना कम-ज्यादा (degrees) हो सकता है — खासकर तब जब दिमाग दो हिस्सों में बँट जाए। Dainton Self को महसूस की गई चेतना की आपस में जुड़ी धारा में खोजते हैं। Strawson इसे कुछ सेकंड के छोटे ’चेतन मोतियों’ तक सीमित करते हैं, जबकि Metzinger दावा करते हैं कि कोई असली Self है ही नहीं — बस दिमाग का बनाया एक असरदार यूज़र-इंटरफेस है।',
+          deepInsightHi:
+            'Unit 4 चार आधुनिक reductionist और phenomenal सिद्धांतों पर समाप्त होता है: Parfit का Relation R (जो fission मामलों में दिखाता है कि identity वह नहीं है जो असल में मायने रखती है); Dainton की C-theory जो समय के पार स्वत्व को co-consciousness और अनुभव पैदा करने की क्षमताओं में रखती है; Galen Strawson का कुछ सेकंड टिकने वाला SESMET; और Metzinger का Self-Model Theory of Subjectivity, जो स्व को एक पारदर्शी तंत्रिका सिमुलेशन (transparent neural simulation) मानता है।',
         },
       ],
       concepts: [
@@ -548,6 +618,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Derek Parfit: Reductionism, Relation R, Fission & Why Identity Does Not Matter',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Derek Parfit अपने प्रसिद्ध Mars Teletransporter उदाहरण से हमारे दिमाग को झकझोरते हैं। मान लीजिए मशीन में खराबी आ जाए (Branch-Line Case): धरती पर आप जिंदा रहते हैं (हालांकि दिल कुछ दिनों में रुक जाएगा), और मंगल पर भी आपकी हूबहू कॉपी बन जाती है! अगर आप पूछें ’क्या मैं मरूँगा या मंगल पर बचूँगा?’, तो Parfit कहते हैं कि यहाँ कोई छिपा हुआ ’further fact’ (आत्मा) नहीं है जो ’हाँ या ना’ तय करे — यह बस एक खाली सवाल (empty question) है, जैसे यह पूछना कि किसी क्लब के वही सदस्य लौट आएं तो वह बिल्कुल वही पुराना क्लब है या नया।',
+          simpleDeepHi:
+            'Parfit Reductionism को अपनाते हुए बताते हैं कि असल में मायने सिर्फ ’Relation R’ (यानी मानसिक जुड़ाव और निरंतरता) रखता है, न कि सख्त एक-से-एक Identity। Fission (अगर आपके दिमाग के दो हिस्से दो शरीरों में लग जाएं) के केस में आपकी दोनों से सख्त identity तो टूट जाती है (एक व्यक्ति दो नहीं हो सकता), फिर भी आपका आगे जीना (survival) किसी मृत्यु जैसा नहीं है — यानी Identity ≠ What Matters!',
           layer1_whatIsIt:
             'In *"What We Believe Ourselves to Be"* (`Reasons and Persons` Ch. 10–12; Atkins 2005, pp. 178–191), **Derek Parfit** argues for **Reductionism** about personal identity: **a person’s persistence over time involves no deep, indivisible Cartesian “further fact”—only the existence of a brain, body, and interrelated physical/mental events (`Relation R`)**—leading to his revolutionary claim that **strict personal identity is *NOT* what matters in survival**!',
           layer2_whyItMattersAndAnalogy:
@@ -565,6 +639,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Barry Dainton: The Phenomenal Self, Co-Consciousness & Experience-Producing Capacities',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Barry Dainton (2004/2005) पूछते हैं: मान लीजिए कोई वैज्ञानिक आपको ऐसी गोली दे जो आपकी सारी यादें, नाम और आदतें मिटा दे (पूर्ण Parfitian amnesia), लेकिन आपकी जागरूकता की धारा बिना टूटे चलती रहे — तो क्या आप आगे भी जीवित रहेंगे? Dainton कहते हैं बिल्कुल हाँ! क्योंकि हमारी असली पहचान याददाश्त के बजाय ’Phenomenal Continuity’ यानी अभी इसी पल आसमान देखने, आवाज़ सुनने और कुर्सी महसूस करने की एक जुड़ी हुई धारा (Co-consciousness) से बनती है।',
+          simpleDeepHi:
+            'पर गहरी नींद (dreamless sleep) में तो यह धारा टूट जाती है, फिर सुबह उठने पर हम वही कैसे रहते हैं? इसके लिए Dainton अपनी ’C-Theory’ देते हैं: समय के पार हम एक ही Phenomenal Self तब रहते हैं जब हमारी चेतना उन्हीं स्थायी और जुड़े हुए मस्तिष्क तंत्रों यानी ’Experience-Producing Capacities’ से उत्पन्न होती रहे जो सोते वक्त भी मौजूद रहते हैं।',
           layer1_whatIsIt:
             'In *"The Self and the Phenomenal"* (`Ratio` 2004; G. Strawson Ed., *The Self*, 2005, pp. 1–25), **Barry Dainton** rejects both Parfit’s impersonal psychology and animalism, proposing a **Phenomenal Continuity theory (`C-Theory`)**: **we are fundamentally *phenomenal selves*—subjects whose identity across time is rooted in the stream of conscious *co-consciousness* and the underlying *experience-producing capacities* that sustain continuity even across unconscious gaps like dreamless sleep**.',
           layer2_whyItMattersAndAnalogy:
@@ -582,6 +660,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Galen Strawson’s Minimal Subject (SESMET) vs. Thomas Metzinger’s No-Self Alternative',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'कोर्स की आखिरी बहस दो विपरीत छोरों को आमने-सामने लाती है। मान लीजिए आप अभी एक घूँट कड़वी कॉफी पी रहे हैं। Galen Strawson उस दो-सेकंड के सचेत अनुभव को देखकर कहते हैं कि इस अनुभव के लिए किसी 40 साल की जीवनी (Thick Subject) की ज़रूरत नहीं, पर कम से कम उस एक पल को महसूस करने वाला एक असली छोटा विषय यानी ’Thin Subject (SESMET)’ तो ज़रूर है — जो बस एक-एक अनुभव के मोती (string of pearls) जितनी देर ही जीता है।',
+          simpleDeepHi:
+            'इसके बिल्कुल उलट Thomas Metzinger अपनी ’No-Self Alternative’ में कहते हैं कि दुनिया में कोई ’Self’ कभी था ही नहीं — न मोटा, न पतला! दिमाग बस हमारे शरीर और दुनिया से निपटने के लिए एक वर्चुअल मॉडल — ’Phenomenal Self-Model (PSM)’ — बनाता है और उसे इतना ’पारदर्शी’ (transparent) रखता है कि हम खुद को वह मॉडल न समझकर एक असली ’मैं’ मान बैठते हैं, बिल्कुल जैसे किसी वीडियो गेम के अवतार को असली समझ लिया जाए।',
           layer1_whatIsIt:
             'Unit 4’s closing showdown pits **Galen Strawson’s** *"The Minimal Subject"* (`Gallagher 2011, pp. 253–278`) directly against **Thomas Metzinger’s** *"The No-Self Alternative"* (`Gallagher 2011, pp. 279–296`): **Strawson** strips away thick biography and body to rescue a **real, ephemeral, physicalist *thin subject (`SESMET`)* strictly coextensive with each conscious episode**, whereas **Metzinger** declares that **nobody has ever *been* or *had* a self**—what feels like an “I” is merely the **transparent `Phenomenal Self-Model (PSM)`** simulated by an information-processing brain!',
           layer2_whyItMattersAndAnalogy:

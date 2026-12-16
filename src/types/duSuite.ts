@@ -45,6 +45,8 @@ export interface LayeredConcept {
   layer3_deepMechanism: string;
   layer4_dialecticalObjections: string;
   layer5_expertFrontierAndTrap: string;
+  simpleBasicsHi?: string;
+  simpleDeepHi?: string;
   primarySource: string;
   recallAnchor: string;
 }
@@ -75,12 +77,15 @@ export interface ReadingGuideItem {
   citation: string;
   simpleTakeaway: string;
   deepInsight: string;
+  simpleTakeawayHi?: string;
+  deepInsightHi?: string;
 }
 
 export interface UnitStudyModule {
   unitNumber: number;
   unitTitle: string;
   simpleIntro?: string;
+  simpleIntroHi?: string;
   whatThisUnitCovers: string;
   readingGuides?: ReadingGuideItem[];
   concepts: LayeredConcept[];
@@ -158,6 +163,7 @@ export interface CourseStudySuite {
   guideWords: string;
   orientation: {
     simpleOverview?: string;
+    simpleOverviewHi?: string;
     whatIsIt: string;
     whyItMatters: string;
     unitArc: string;

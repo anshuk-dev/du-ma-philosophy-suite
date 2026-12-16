@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Religion inspires deep kindness, art, and community—yet it also sparks sharp debates about suffering, fairness, and truth. This course examines religion thoughtfully across both Indian and Western traditions without taking any single creed for granted. We begin by asking what words like religion and dharma (ethical and cosmic order) actually mean, why evil challenges belief in an all-good God, and how B. R. Ambedkar tests religious traditions against human equality. Next, we explore karma, free choice, and feminist critiques of religion. We then examine mystical experience, from Sufi poetry to skeptical philosophy, and conclude by asking how diverse faiths and secular morality can coexist peacefully.',
+    simpleOverviewHi:
+      'धर्म लोगों में गहरी करुणा, कला और समुदाय की भावना जगाता है—लेकिन साथ ही यह दुख, न्याय और सच को लेकर तीखी बहस भी छेड़ता है। यह course भारतीय और पश्चिमी, दोनों परंपराओं के भीतर से धर्म पर गहराई से विचार करता है, बिना किसी एक मत को आँख मूँदकर सच माने। हम शुरुआत करते हैं यह पूछकर कि ’religion’ और ’dharma’ (नैतिक और ब्रह्मांडीय व्यवस्था) जैसे शब्दों का असली अर्थ क्या है, बुराई (evil) का होना एक सर्वशक्तिमान और भले ईश्वर की धारणा को कैसे चुनौती देता है, और B. R. Ambedkar किसी भी धर्म को मानवीय बराबरी की कसौटी पर कैसे परखते हैं। इसके बाद हम karma, आजाद चुनाव और धर्म पर feminist आलोचनाओं को समझते हैं। फिर हम Sufi शायरी से लेकर संदेहवादी दर्शन तक mystical experience को टटोलते हैं, और अंत में पूछते हैं कि अलग-अलग धर्म और धर्मनिरपेक्ष नैतिकता (secular morality) साथ-साथ शांति से कैसे रह सकते हैं।',
     whatIsIt:
       '**Philosophy of Religion (`DU DSE 42`, 4 Credits, CBCS PHIL 404)** undertakes a rigorous cross-cultural interrogation of religious truth-claims, moral agency, mystical knowledge, and pluralistic coexistence. Rather than confining inquiry to Western natural theology, the course places classical Indic and Islamic philosophical traditions in direct conversation with analytic and feminist philosophy of religion. Across four units, students examine **Patrick Olivelle’s** historical semantics of *dharma*, **H. J. McCloskey’s** logical problem of evil (paired with **Alvin Plantinga’s** Free Will Defense), **B. R. Ambedkar’s** normative audit of Hinduism, the Buddhist *Cūḷakammavibhaṅga Sutta* (*MN* 135) on volitional *kamma*, **A. Ramamurthy’s** Vedic–Āgamic duality, **Elizabeth D. Burns’s** assessment of feminist philosophy of religion, **Annemarie Schimmel’s** study of Sufi mysticism, **C. B. Martin’s** epistemic critique of religious experience, **John Hick’s** Kantian pluralism, **Swami Vivekananda’s** *Universal Religion*, and **Patrick Nowell-Smith’s** defense of autonomous secular morality.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines how religious truth-claims and social norms are defined and evaluated across Indic and analytic traditions through **Patrick Olivelle** (*“Introduction”*, *A Dharma Reader*, `2017`), **H. J. McCloskey** (*“God and Evil”*, `1974`, paired with Suggested Reading **Alvin Plantinga** `1974`), and **B. R. Ambedkar** (*Philosophy of Hinduism*, `2016`).',
       simpleIntro:
         'Before arguing about whether religion is true or false, we have to ask a basic question: what are we even talking about? Have you noticed that "dharma" in India means duty, fairness, and cosmic order—not quite the same as Western "religion"? This unit unpacks that difference with Patrick Olivelle. Next, H. J. McCloskey raises one of philosophy’s toughest puzzles: if God is all-powerful and all-good, why does terrible suffering exist? Finally, B. R. Ambedkar insists we judge any religion not by blind tradition, but by whether it treats every human being with dignity and reason.',
+      simpleIntroHi:
+        'यह बहस करने से पहले कि धर्म सच है या झूठ, हमें एक बुनियादी सवाल पूछना होगा: हम किस चीज़ के बारे में बात कर रहे हैं? क्या आपने ध्यान दिया है कि भारत में ’dharma’ का मतलब कर्तव्य, न्याय और व्यवस्था रहा है—जो पश्चिमी ’religion’ से बिल्कुल एक जैसा नहीं है? यह unit Patrick Olivelle के साथ इसी फर्क को खोलती है। इसके बाद H. J. McCloskey दर्शनशास्त्र की सबसे कठिन पहेलियों में से एक रखते हैं: अगर ईश्वर सब कुछ कर सकता है और पूरी तरह भला है, तो दुनिया में भयानक दुख क्यों है? आखिर में, B. R. Ambedkar जोर देते हैं कि हमें किसी भी धर्म को अंधी परंपरा से नहीं, बल्कि इस आधार पर परखना चाहिए कि वह हर इंसान को सम्मान और तर्क की नजर से देखता है या नहीं।',
       readingGuides: [
         {
           citation: 'Olivelle (2017), McCloskey (1974), & Ambedkar (2016) — Dharma, Evil, and Moral Critique',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Olivelle shows that dharma originally meant royal duty and moral order, not private churchgoing. McCloskey asks the plain question every skeptic raises: why wouldn’t a loving, all-powerful God prevent needless pain? Ambedkar then draws a sharp line between rigid rules that protect privilege and universal moral principles—arguing that real religion must stand up to justice and reason.',
           deepInsight:
             'Together, these readings interrogate religious truth and normativity from philological, analytic, and emancipatory angles. Olivelle traces dharma’s semantic shift from Vedic ritual order to contested Brahmanical and Buddhist ethics. McCloskey presses the logical problem of evil against free-will and character-building theodicies, while Ambedkar’s distinction between rules and principles grounds an objective moral audit of caste-encoded scripture.',
+          simpleTakeawayHi:
+            'Olivelle दिखाते हैं कि dharma का शुरुआती मतलब राजधर्म, यज्ञ और नैतिक व्यवस्था था, न कि केवल निजी पूजा-पाठ। McCloskey वह सीधा सवाल पूछते हैं जो हर संदेहवादी के मन में आता है: एक प्यार करने वाला, सर्वशक्तिमान ईश्वर बेवजह का दर्द क्यों नहीं रोक देता? फिर Ambedkar उन सख्त नियमों (जो विशेषाधिकार बचाते हैं) और सार्वभौमिक नैतिक सिद्धांतों के बीच लकीर खींचते हैं—और कहते हैं कि सच्चे धर्म को न्याय और तर्क की कसौटी पर खरा उतरना होगा।',
+          deepInsightHi:
+            'साथ मिलकर ये पाठ धार्मिक सत्य और नैतिकता को भाषाई-ऐतिहासिक (philological), विश्लेषणात्मक (analytic) और मुक्तिवादी (emancipatory) नजरियों से जाँचते हैं। Olivelle वैदिक कर्मकांड व्यवस्था से लेकर ब्राह्मणवादी और बौद्ध नैतिकता तक dharma के बदलते अर्थों को ट्रेस करते हैं। McCloskey free-will और चरित्र-निर्माण वाले theodicies के खिलाफ logical problem of evil को कसते हैं, जबकि Ambedkar का rules बनाम principles का फर्क जाति-आधारित धर्मशास्त्र के नैतिक मूल्यांकन का वस्तुनिष्ठ आधार देता है।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Patrick Olivelle (2017): Etymological & Historical Semantics of Dharma',
           tier: 'Basic',
+          simpleBasicsHi:
+            'अक्सर लोग ’dharma’ का अनुवाद सीधे ’religion’ कर देते हैं, जबकि एक नदी की तरह इसके मायने सदियों में बदलते रहे हैं। Patrick Olivelle (2017) बताते हैं कि संस्कृत धातु **`dhṛ`** (जिसका अर्थ है ’थामना या संभालना’) से निकले *dharma* का अर्थ शुरुआती वेदों में ब्रह्मांड और यज्ञ को थामने वाला नियम था, बौद्ध परंपरा में बुद्ध का सिखाया सत्य (*dhamma*) बना, और बाद के धर्मशास्त्रों में समाज और वर्ण-आश्रम (*varṇāśrama*) के कर्तव्यों में बदल गया।',
+          simpleDeepHi:
+            'Olivelle (2017) *dharma* के चार ऐतिहासिक पड़ावों को स्पष्ट करते हैं: (1) वैदिक *dharman* (नपुंसकलिंग) जो यज्ञ और वरुण जैसे देवों द्वारा टिके ब्रह्मांडीय आधार को दर्शाता था, (2) मीमांसा दर्शन में केवल वेद के आदेश (*codanā*), (3) बौद्धों का नैतिक *dhamma* जिसने जन्म के बजाय आचरण को केंद्र में रखा, और (4) *Dharmaśāstra* का सामाजिक-कानूनी ढाँचा।',
           layer1_whatIsIt:
             'In his *“Introduction”* to *A Dharma Reader* (`2017`), **Patrick Olivelle** demonstrates that *dharma* (derived from the Sanskrit root **`dhṛ`**, “to hold, support, sustain”) has no single static equivalent in English such as “religion” or “law.” Instead, its meaning underwent crucial historical transformations—from Vedic ritual-cosmic foundation (*dharman*), to Mīmāṃsā Vedic injunctions, to Dharmaśāstra socio-legal duties, and to Buddhist *dhamma* as cosmic truth and mental phenomena.',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'H. J. McCloskey (1974): The Logical Problem of Evil vs. Theodicies',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'मान लीजिए एक बहुत बड़ा इंजीनियर है जिसके पास अनगिनत ताकत है, हर खतरा पहले से पता है और वह घर में रहने वालों से बेइंतहा प्यार करता है—फिर भी उसके बनाए घर की छत मासूम लोगों पर गिर जाए! H. J. McCloskey (1974) इसी **Logical Problem of Evil** के जरिए पूछते हैं: अगर ईश्वर **omnipotent** (सर्वशक्तिमान), **omniscient** (सर्वज्ञ) और **wholly good** (पूरी तरह भला) है, तो दुनिया में बीमारी, भूकंप और क्रूरता जैसी भयानक बुराइयाँ एक साथ कैसे मौजूद हो सकती हैं?',
+          simpleDeepHi:
+            'McCloskey (1974) ईश्वर के बचाव में दिए जाने वाले मानक **Theodicies** को काटते हैं—जैसे ’बुराई अच्छाई का विरोधी पक्ष है’ या ’यह इंसान के Free Will और साहस की परीक्षा के लिए जरूरी है’—यह पूछकर कि क्या सर्वशक्तिमान ईश्वर प्राकृतिक आपदाओं और बेवजह की पीड़ा के बिना स्वतंत्र, दयालु दुनिया नहीं बना सकता था? इसके सामने Alvin Plantinga (1974) Free Will Defense के जरिए केवल तार्किक संभावना (logical consistency) बचाने की कोशिश करते हैं।',
           layer1_whatIsIt:
             'In *“God and Evil”* (`1974`), **H. J. McCloskey** argues that the existence of real evil in the world is **logically incompatible** with the classical theistic God—defined as simultaneously **omnipotent** (all-powerful), **omniscient** (all-knowing), and **wholly good** (omnibenevolent). Because evil undeniably exists, traditional theism must either surrender one of these divine attributes or fail rational scrutiny.',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'B. R. Ambedkar (2016): Rules vs. Principles & Objective Audit of Religion',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'ट्रैफिक के नियमों की किताब और संविधान के न्याय के सिद्धांतों में बड़ा फर्क होता है: नियम सिर्फ बिना सवाल पूछे ’ये करो, वो मत करो’ रटवाते हैं, जबकि सिद्धांत बताते हैं कि हर इंसान के साथ बराबरी का बर्ताव क्यों होना चाहिए। B. R. Ambedkar (*Philosophy of Hinduism*, 2016) कहते हैं कि किसी भी धर्म को उसके चमत्कारों या प्राचीनता से नहीं, बल्कि **Justice, Liberty, Equality और Fraternity** के पैमाने पर परखना चाहिए—और जाति आधारित श्रेणीबद्ध असमानता (graded inequality) की वजह से परंपरागत हिंदू धर्म सिद्धांतों के बजाय सख्त नियमों का धर्म बन गया।',
+          simpleDeepHi:
+            'Ambedkar (2016) धार्मिक इतिहास में दो चरण दिखाते हैं: आदिम समाज के जादू-टोने और वर्जनाओं से निकलकर नैतिक धर्म तक की क्रांति, और फिर धर्म को मापने की दो कसौटियाँ—**Utility** (सामाजिक भलाई) और **Justice** (हर व्यक्ति को समान नैतिक मूल्य देना)। उनका ’Rules vs. Principles’ विश्लेषण दिखाता है कि कैसे पवित्र ग्रंथों के नाम पर बनाए गए अटल नियम मानवीय तर्क और स्वतंत्रता को कुचलते हैं।',
           layer1_whatIsIt:
             'In selected sections of *Philosophy of Hinduism* (`2016`), **B. R. Ambedkar** proposes an objective, philosophical methodology for evaluating any religion: instead of judging faiths by miraculous origins or antiquity, we must measure their **moral consequences** against universal human ideals—**justice, liberty, equality, and fraternity**. Applying this standard, Ambedkar diagnoses orthodox Hinduism as a **“religion of rules”** rather than a **“religion of principles.”**',
           layer2_whyItMattersAndAnalogy:
@@ -214,6 +234,8 @@ const suite: CourseStudySuite = {
         'Explores cosmic origins (“Genesis”), moral agency, karmic causation, and gender critique across **Cūḷakammavibhaṅga Sutta** (*MN* 135, Ñāṇamoli & Bodhi `1995`; cf. **Rajendra Prasad** `1989`), **A. Ramamurthy** (*“Two Traditions”*, `2019`), and **Elizabeth D. Burns** (*“Is There a Distinctively Feminist Philosophy of Religion?”*, `2012`; cf. **Pamela Sue Anderson** `2011`).',
       simpleIntro:
         'When something good or painful happens to you, is it destiny, free choice, or social conditioning? This unit explores agency and justice across three traditions. First, a famous Buddhist dialogue shows the Buddha redefining kamma (karma) not as rigid fate, but as deliberate intention—what you choose to think, say, and do. Second, A. Ramamurthy explains how Hinduism weaves together Vedic ritual traditions and Tantric/Āgamic paths centered on devotion and inner discipline. Third, Elizabeth Burns asks a timely question: when almost all classic religious philosophy was written by men, what changes when women’s voices and experiences take center stage?',
+      simpleIntroHi:
+        'जब हमारे जीवन में कोई सुखद या दुखद घटना घटती है, तो क्या वह पहले से लिखी किस्मत है, हमारा आजाद चुनाव है, या सामाजिक ढाँचे का असर? यह unit तीन परंपराओं में कर्म (agency) और न्याय की पड़ताल करती है। सबसे पहले, एक मशहूर बौद्ध संवाद दिखाता है कि बुद्ध kamma (karma) को जड़ भाग्य की तरह नहीं, बल्कि सचेत इरादे (intention) की तरह समझाते हैं—जो आप आज सोचते, बोलते और करते हैं। दूसरे, A. Ramamurthy बताते हैं कि हिंदू धर्म कैसे प्राचीन वैदिक यज्ञ परंपरा और भक्ति-योग वाली आगम/तांत्रिक धाराओं के संगम से बना है। तीसरे, Elizabeth Burns एक सामयिक सवाल पूछती हैं: जब धर्म का लगभग सारा क्लासिक दर्शन पुरुषों ने लिखा, तो महिलाओं की आवाज और अनुभव केंद्र में आने पर क्या बदलता है?',
       readingGuides: [
         {
           citation: 'Ñāṇamoli & Bodhi (MN 135), Ramamurthy (2019), & Burns (2012) — Kamma, Two Traditions, and Feminist Critique',
@@ -221,6 +243,10 @@ const suite: CourseStudySuite = {
             'In the Buddha’s teaching, karma isn’t a cosmic trap locking your future—it is your everyday intention (cetanā), like choosing kindness over anger right now. Ramamurthy shows how Hindu thought grew out of two distinct streams—ancient Vedic rituals and inclusive devotional practices—while Burns explains how feminist philosophers challenge male-centered images of God, authority, and moral virtue.',
           deepInsight:
             'This unit connects moral psychology, sectarian history, and feminist epistemology. In Majjhima Nikāya 135, ethical responsibility hinges on volitional action (cetanā) rather than fatalistic determinism. Ramamurthy contrasts Vedic orthopraxy with Āgamic/Tantric inclusivity on liberation and social hierarchy, while Burns evaluates whether feminist philosophy of religion offers merely corrective inclusion or a structural reconceptualization of divine attributes and rational authority.',
+          simpleTakeawayHi:
+            'बुद्ध की शिक्षा में karma आपका भविष्य बंद करने वाला कोई आसमानी जाल नहीं है—यह आपका रोजमर्रा का इरादा (*cetanā*) है, जैसे अभी गुस्से के बजाय करुणा चुनना। Ramamurthy दिखाते हैं कि हिंदू चिंतन दो अलग धाराओं—प्राचीन वैदिक कर्मकांड और समावेशी भक्ति-साधना—से मिलकर विकसित हुआ, जबकि Burns समझाती हैं कि feminist philosophers ईश्वर, सत्ता और नैतिक गुणों की पुरुष-केंद्रित छवियों को कैसे चुनौती देती हैं।',
+          deepInsightHi:
+            'यह unit नैतिक मनोविज्ञान, सांप्रदायिक इतिहास और feminist epistemology को जोड़ती है। *Majjhima Nikāya* 135 में नैतिक जिम्मेदारी नियतिवाद के बजाय इच्छा-शक्ति (*cetanā*) पर टिकती है। Ramamurthy मुक्ति और सामाजिक भेदभाव के सवालों पर वैदिक orthopraxy और आगम/तांत्रिक समावेशिता की तुलना करते हैं, जबकि Burns यह परखती हैं कि feminist philosophy of religion केवल स्त्रियों को शामिल करने का सुधार है या ईश्वर के गुणों और तर्क की सत्ता का बुनियादी पुनर्गठन।',
         },
       ],
       concepts: [
@@ -228,6 +254,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Buddhist Kamma, Volition (Cetanā), and Moral Responsibility (MN 135)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'जैसे किसान कड़वे बीज बोकर मीठे फल की उम्मीद नहीं कर सकता—और न ही आज की खेती किए बिना कल की फसल तय होती है—वैसे ही बौद्ध दर्शन में **Kamma** कोई बंद किस्मत नहीं है। *Cūḷakammavibhaṅga Sutta* (*MN* 135) में जब युवा ब्राह्मण Subha पूछता है कि दुनिया में लोग अमीर-गरीब या स्वस्थ-बीमार अलग-अलग क्यों हैं, तो बुद्ध समझाते हैं कि हर इंसान अपने सचेत इरादे और कर्म (**Cetanā**) का मालिक और वारिस है—यही हमारी जीवन-दशा गढ़ता है।',
+          simpleDeepHi:
+            '*MN* 135 (trans. Ñāṇamoli & Bodhi 1995) कर्म को सृष्टिकर्ता ईश्वर और अंधे **fatalism** दोनों से अलग करके विशुद्ध नैतिक मनोविज्ञान (volitional action) बनाता है: हिंसा या ईर्ष्या जैसी आदतें वैसे ही अस्तित्वगत परिणाम लाती हैं। Suggested reading में Rajendra Prasad (1989) इसकी तार्किक जांच करते हुए पूछते हैं कि अलग-अलग जन्मों में सजा या फल मिलने के इस retributive सिद्धांत में नैतिक संगति कितनी है।',
           layer1_whatIsIt:
             'In the **Cūḷakammavibhaṅga Sutta** (*Majjhima Nikāya* No. 135, trans. Ñāṇamoli & Bodhi `1995`), the young Brahmin **Subha Todeyyaputta** asks the Buddha why human beings exhibit striking disparities—short-lived vs. long-lived, sickly vs. healthy, ugly vs. beautiful, poor vs. wealthy, foolish vs. wise. The Buddha replies that **beings are owners and heirs of their intentional actions (*kamma*)**, grounding disparity in **ethical volition (*cetanā*)** rather than arbitrary divine creation or blind chance.',
           layer2_whyItMattersAndAnalogy:
@@ -245,6 +275,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'A. Ramamurthy (2019): The Vedic and Āgamic/Tantric “Two Traditions”',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'कल्पना कीजिए दो बड़ी नदियाँ मिलकर एक विशाल धारा बनाती हैं। अगर आप सिर्फ बर्फ से निकली **Vedic** नदी (यज्ञ, संस्कृत मंत्र और उपनिषदों का चिंतन) को ही देखें, तो आप आज के जीवंत मंदिरों, मूर्ति-पूजा, योग और देवी (*Śakti*) की उपासना को बिल्कुल नहीं समझ पाएँगे! A. Ramamurthy (2019) समझाते हैं कि हिंदू धर्म इन्हीं दो धाराओं—**Vedic** और **Āgamic/Tantric** परंपराओं—के ऐतिहासिक मिलन से बना है।',
+          simpleDeepHi:
+            'Ramamurthy (2019) दोनों के बीच का गहरा संरचनात्मक अंतर दिखाते हैं: जहाँ वैदिक धारा *śruti*, अग्नि-यज्ञ (*yajña*) और प्रायः द्विज-केंद्रित व्यवस्था से जुड़ी थी, वहीं आगम/तांत्रिक परंपरा *pūjā*, व्यक्तिगत *yoga*, शिव-शक्ति उपासना और जाति व लिंग की सीमाओं से परे व्यापक जन-भागीदारी लेकर आई, जिसने आगे चलकर पूरे भारतीय भक्ति आंदोलन को आकार दिया।',
           layer1_whatIsIt:
             'In Chapter *“Two Traditions”* of *Foundations of Hinduism* (`2019`), **A. Ramamurthy** (note: spelled “Rammurthy” in the DU syllabus PDF) argues that classical and living Hinduism did not emerge from a single monolithic source, but from the historical interaction and synthesis of **two distinct spiritual currents**: the **Vedic tradition** and the **Āgamic (including Tantric) tradition**.',
           layer2_whyItMattersAndAnalogy:
@@ -262,6 +296,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Elizabeth D. Burns (2012): Is There a Distinctively Feminist Philosophy of Religion?',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'मान लीजिए मेडिकल विज्ञान ने सालों तक दिल की बीमारियों की दवा सिर्फ पुरुषों पर टेस्ट की, यह मानकर कि पुरुष का शरीर ही ’पूरे इंसान’ का नमूना है। जब महिला डॉक्टर उस कमी को ठीक करती हैं, तो वे कोई अलग ’महिला रसायन शास्त्र’ नहीं बनातीं, बल्कि विज्ञान को सचमुच सबके लिए पूरा करती हैं। इसी तरह Elizabeth Burns (2012) पूछती हैं कि क्या धर्म के दर्शन में महिलाओं की अनदेखी को ठीक करने के लिए पूरी तरह अलग ’Feminist Philosophy of Religion’ की जरूरत है, या मुख्यधारा के दर्शन को ही अधिक **Inclusivist** बनाने की?',
+          simpleDeepHi:
+            'Burns (2012, pp. 422–435) Grace Jantzen और Pamela Sue Anderson (2011) की इस बात से सहमत हैं कि पारंपरिक दर्शन ने मर्दाना (masculine-coded) ’तटस्थ तर्क’ और पुरुष-प्रधान ईश्वर की छवि को प्राथमिकता दी। लेकिन Burns तर्क देती हैं कि नारीवादी सुधारों को एक अलग टापू बनाने के बजाय, हमें ऐसी समावेशी philosophy of religion गढ़नी चाहिए जो महिलाओं के अनुभवों और गैर-मर्दाना ईश्वरीय रूपकों (divine metaphors) को बराबर जगह दे।',
           layer1_whatIsIt:
             'In *“Is There a Distinctively Feminist Philosophy of Religion?”* (*Philosophy Compass* 7(6), `2012`, pp. 422–435), **Elizabeth D. Burns** critically evaluates leading feminist philosophers of religion—especially **Grace Jantzen** and **Pamela Sue Anderson** (`2011`)—who challenge patriarchal bias in Western philosophy of religion. Burns argues that while feminist critiques of masculine divine imagery and neglected human spheres are vital, their proposed epistemologies are less separate from traditional philosophy than claimed, making **“inclusivist philosophy of religion”** the most accurate characterization.',
           layer2_whyItMattersAndAnalogy:
@@ -366,6 +404,8 @@ const suite: CourseStudySuite = {
         'Investigates mystical phenomenology, symbolic interpretation, and the epistemic credibility of religious experience through **Annemarie Schimmel** (*Mystical Dimensions of Islam*, Ch. 3, first three sections; spelled “Schemmel” in the DU syllabus PDF) and **C. B. Martin** (*“A Religious Way of Knowing”*, `1974`), alongside Suggested Readings **W. T. Stace (`1974`)**, **John Hick (`1974`)**, and **D. Fasching (`2008`)**.',
       simpleIntro:
         'Across centuries, mystics have described moments of overwhelming peace or closeness to the divine—experiences that feel far more vivid than ordinary sight or hearing. Can an inner spiritual feeling count as real knowledge, or could it just be wishful thinking? In this unit, Annemarie Schimmel guides us through Islamic mysticism (Sufism), showing how seekers travel a disciplined inner path of spiritual stations and fleeting states of grace toward ego-surrender. Then, analytic philosopher C. B. Martin pushes back sharply, asking whether private mystical experiences can ever prove anything beyond the believer’s own mind.',
+      simpleIntroHi:
+        'सदियों से सूफी-संत और रहस्यवादी (mystics) ऐसी गहरी शांति या ईश्वर से जुड़ाव के अनुभवों की बात करते रहे हैं, जो आँख-कान से दिखने वाली आम दुनिया से कहीं ज्यादा सजीव लगते हैं। क्या अंदर की ऐसी कोई आध्यात्मिक अनुभूति असली ज्ञान मानी जा सकती है, या वह सिर्फ मन की कल्पना भी हो सकती है? इस unit में Annemarie Schimmel हमें इस्लामी रहस्यवाद (Sufism) की यात्रा कराती हैं, जहाँ साधक संयम के पड़ावों और कृपा से मिलने वाली अवस्थाओं से गुजरते हुए अहंकार के समर्पण तक पहुँचते हैं। फिर विश्लेषणात्मक दार्शनिक C. B. Martin तीखा सवाल उठाते हैं कि क्या निजी आध्यात्मिक अनुभव अपने मन से बाहर किसी भी सच को साबित कर सकते हैं।',
       readingGuides: [
         {
           citation: 'Schimmel (n.d.) & Martin (1974) — Sufi Mysticism and Epistemic Critique',
@@ -373,6 +413,10 @@ const suite: CourseStudySuite = {
             'Think of Sufi mysticism like learning music: first comes steady daily practice—stations (maqāmāt) like patience and honesty—and then unexpected moments of inspiration—states (aḥwāl) that feel like gifts. Schimmel explains how Sufis even speak of losing the small ego in God. Martin replies skeptically: feeling certain inside doesn’t prove God exists outside, any more than feeling scared proves a ghost is real.',
           deepInsight:
             'The tension between Schimmel and Martin turns on whether mystical awareness is self-authenticating. Schimmel maps the Sufi path (ṭarīqa) through effortful stations, graced states, fanāʾ (annihilation of egoic selfhood), and baqāʾ (abiding in God), within a rich symbolic hermeneutic. Martin counters that religious experience lacks independent, public verification criteria, reducing claims of direct divine encounter to non-inferential psychological states.',
+          simpleTakeawayHi:
+            'Sufi mysticism को संगीत सीखने जैसा समझिए: पहले रोज का पक्का अभ्यास आता है—सब्र और ईमानदारी जैसे पड़ाव (*maqāmāt*)—और फिर अचानक प्रेरणा के ऐसे पल आते हैं जो उपहार जैसे लगते हैं (*aḥwāl*)। Schimmel समझाती हैं कि सूफी ईश्वर में छोटे ’मैं’ को मिटा देने की बात कैसे करते हैं। Martin इस पर संदेह जताते हैं: भीतर पक्का महसूस होने का मतलब यह नहीं कि बाहर ईश्वर मौजूद ही है, ठीक वैसे ही जैसे डर लगने से भूत सच साबित नहीं होता।',
+          deepInsightHi:
+            'Schimmel और Martin के बीच तनाव इस बात पर टिका है कि क्या रहस्यवादी जागरूकता खुद को प्रमाणित (self-authenticating) करती है। Schimmel सूफी पथ (*ṭarīqa*) को प्रयास से प्राप्त *maqāmāt*, कृपा-प्रदत्त *aḥwāl*, *fanāʾ* (अहंकार के विलय) और *baqāʾ* (ईश्वर में टिकने) के जरिए एक समृद्ध प्रतीकात्मक ढाँचे में रखती हैं। Martin प्रतिवाद करते हैं कि धार्मिक अनुभव में सार्वजनिक जाँच के स्वतंत्र नियम नहीं होते, इसलिए वे प्रत्यक्ष ज्ञान के बजाय सिर्फ निजी मानसिक अवस्था बनकर रह जाते हैं।',
         },
       ],
       concepts: [
@@ -380,6 +424,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Annemarie Schimmel: The Sufi Path (Ṭarīqa), Stations (Maqāmāt), and States (Aḥwāl)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'पहाड़ पर चढ़ाई करने जैसा सोचिए: मजबूत कदम और दमखम बनाना आपकी खुद की रोज की मेहनत है—और हर कैंप पार किए बिना आप आगे नहीं बढ़ सकते; लेकिन चोटी के पास अचानक बादल छँटकर जो सुनहरा नजारा दिखता है, वह एक पल का तोहफा है। Annemarie Schimmel सूफी रास्ते (**Ṭarīqa**) में यही फर्क बताती हैं: **Maqāmāt** (तौबा, सब्र, तवक्कुल जैसे नैतिक पड़ाव) साधक की अपनी मेहनत से हासिल और टिकाऊ होते हैं, जबकि **Aḥwāl** (आध्यात्मिक भाव-दशाएँ) ईश्वर की कृपा से आने वाले क्षणिक अनुभव हैं।',
+          simpleDeepHi:
+            'Schimmel (*Mystical Dimensions of Islam*, Ch. 3) सूफी यात्रा की तीन सीढ़ियाँ समझाती हैं: बाहरी धार्मिक नियम (**Sharīʿa**) जमीन देते हैं, भीतरी पथ (**Ṭarīqa**) निचले अहंकार (*nafs*) को साफ करता है, और अंतिम सत्य (**Ḥaqīqa**) सीधे ईश्वर की एकता दिखाता है। *Maqāmāt* (enduring earned stations) और *Aḥwāl* (fleeting graced states) का यह संतुलन बताता है कि सूफीवाद बिना नैतिक अनुशासन के हवा में उड़ने की चीज़ नहीं है।',
           layer1_whatIsIt:
             'In Chapter 3 (first three sections) of *Mystical Dimensions of Islam*, **Annemarie Schimmel** maps the inner architecture of **Sufism (*taṣawwuf*)** as a disciplined spiritual journey (**ṭarīqa**, “path”) leading from outer religious law (**sharīʿa**) to inward mystical reality (**ḥaqīqa**). Along this path, Sufis distinguish systematically between **maqāmāt** (“stations” earned by sustained ethical effort) and **aḥwāl** (“states” bestowed fleetingly by divine grace).',
           layer2_whyItMattersAndAnalogy:
@@ -397,6 +445,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Sufi Fanāʾ, Baqāʾ, and Symbolic Interpretive Frameworks (Schimmel; cf. Stace 1974)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'जब लोहे के एक ठंडे, काले टुकड़े को जलती भट्टी में डाला जाता है, तो लोहा खत्म नहीं होता—पर उसका कालापन और ठंडक मिटकर वह खुद आग की तरह दमकने लगता है। सूफीवाद में अहंकार और स्वार्थ के मिट जाने को **Fanāʾ** कहते हैं, और ईश्वर के गुणों में रंगकर जीते रहने को **Baqāʾ**। इस अनकहे अनुभव को समझाने के लिए सूफी शायर अक्सर प्रेम, शराब, शमा-परवाना या आईने जैसे प्रतीकों की भाषा इस्तेमाल करते हैं।',
+          simpleDeepHi:
+            'Schimmel (Ch. 3) दिखाती हैं कि *fanāʾ* सिर्फ एक पल का बेहोश हो जाना नहीं, बल्कि **Baqāʾ**—यानी ईश्वर में टिकते हुए वापस दुनिया की सेवा में लौटने—की ओर खुलता है, जिसमें शांत संयम (*ṣaḥw*) और प्रेम के नशे (*sukr*) की दो धाराएँ दिखती हैं। इसकी तुलना W. T. Stace (1974) के introvertive और extrovertive mysticism के वर्गीकरण से की जा सकती है जहाँ अनुभव और उसकी सांस्कृतिक व्याख्या (interpretation) के रिश्ते को परखा जाता है।',
           layer1_whatIsIt:
             'In the culminating sections of Chapter 3, **Annemarie Schimmel** explores the summit of the Sufi path—**fanāʾ** (annihilation or passing away of the self-centered ego) and **baqāʾ** (subsistence or abiding in God)—alongside the rich **symbolic frameworks** (love, wine, moth and flame, mirror) through which mystics interpret experiences that strain ordinary prose. In comparative context, **W. T. Stace (`1974`)** distinguishes **introvertive** (formless inner unity) from **extrovertive** (transfigured worldly unity) mysticism.',
           layer2_whyItMattersAndAnalogy:
@@ -414,6 +466,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'C. B. Martin (1974): Critique of Religious Experience as a “Way of Knowing”',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अगर कोई कहे कि ’मैंने लाइब्रेरी में नीला हाथी देखा’, तो हम मानेंगे कैसे? हम दूसरों से पूछेंगे, फोटो देखेंगे या पैरों के निशान खोजेंगे! C. B. Martin (1974) कहते हैं कि आँख-कान से मिलने वाला ज्ञान इसलिए सच होता है क्योंकि उसकी बाहर से जांच (public check / falsification) हो सकती है। लेकिन ’मैंने सीधे ईश्वर को महसूस किया’ जैसी आध्यात्मिक अनुभूति की ऐसी कोई बाहरी जांच नहीं हो सकती—इसलिए यह ज्यादा से ज्यादा इंसान के अपने मन की अवस्था की खबर देती है, बाहर की किसी सच्चाई का सबूत नहीं।',
+          simpleDeepHi:
+            'Martin (1974) ज्ञान के व्याकरण (**epistemic grammar**) का विश्लेषण करते हैं: एक सच्चा perceptual दावा अपने भीतर के एहसास से बाहर भी कुछ शर्तें रखता है जिन्हें गलत या सही साबित किया जा सके। धार्मिक अनुभव चूँकि खुद को हर संदेह से ऊपर (’self-authenticating’) मानता है और स्वतंत्र जांच का कोई रास्ता नहीं छोड़ता, इसलिए वह ’perception-like knowledge’ न होकर केवल एक **psychological report** रह जाता है।',
           layer1_whatIsIt:
             'In *“A Religious Way of Knowing”* (`1974`), analytic philosopher **C. B. Martin** challenges the widespread claim that direct religious or mystical experience provides a valid, self-authenticating **way of knowing** God analogous to sense perception. Martin argues that sense perception qualifies as objective knowledge only because it is governed by **public, independent checkable procedures** capable of falsifying illusions—whereas religious experience possesses **no objective falsification criteria** and thus collapses into subjective psychological reporting.',
           layer2_whyItMattersAndAnalogy:
@@ -518,6 +574,8 @@ const suite: CourseStudySuite = {
         'Examines models of interfaith coexistence and the autonomy of ethics through **John Hick** (*“Religious Pluralism”*, `1997`; cf. **Coward** `1997`, **Smart** `1997`, **Langerak** `2003`, **Grelle** `2008`), **Swami Vivekananda** (*“Universal Religion”*, `1986`), and **Patrick Nowell-Smith** (*“Morality: Religious and Secular”*, `1974`).',
       simpleIntro:
         'If sincere people in Varanasi, Rome, Mecca, and Kyoto hold very different religious beliefs—and millions of good people hold none at all—who is right? And do we even need religion to be moral? This concluding unit examines three bold answers. John Hick argues that the major world religions are different cultural responses to one ultimate reality. Swami Vivekananda envisions a universal spirit uniting diverse paths, like photographs taken of the same sun from different angles. Meanwhile, Patrick Nowell-Smith defends secular morality, arguing that adults should choose goodness because it is right—not out of fear of divine punishment.',
+      simpleIntroHi:
+        'अगर वाराणसी, रोम, मक्का और क्योटो में ईमानदार लोग बिल्कुल अलग-अलग धार्मिक विश्वास रखते हैं—और करोड़ों अच्छे लोग किसी धर्म को नहीं मानते—तो सही कौन है? और क्या अच्छा इंसान बनने के लिए धर्म की जरूरत भी है? यह आखिरी unit तीन दमदार जवाब पेश करती है। John Hick का तर्क है कि दुनिया के बड़े धर्म एक ही परम सत्य के प्रति अलग-अलग सांस्कृतिक प्रतिक्रियाएँ हैं। Swami Vivekananda एक ऐसे सार्वभौमिक धर्म (Universal Religion) का सपना देखते हैं जो विविध रास्तों को जोड़ता है, जैसे एक ही सूरज की अलग-अलग कोणों से ली गई तस्वीरें। वहीं Patrick Nowell-Smith धर्मनिरपेक्ष नैतिकता (secular morality) का बचाव करते हैं, यह कहते हुए कि वयस्कों को भलाई इसलिए चुननी चाहिए क्योंकि वह सही है—न कि ईश्वर की सजा के डर से।',
       readingGuides: [
         {
           citation: 'Hick (1997), Nowell-Smith (1974), & Vivekananda (1986) — Pluralism and Secular Morality',
@@ -525,6 +583,10 @@ const suite: CourseStudySuite = {
             'Imagine several travelers describing the same mountain from different sides: Hick and Vivekananda suggest world religions see different faces of one shared truth, all capable of making people kinder and less selfish. Nowell-Smith disagrees that ethics needs religion at all—just as a grown-up helps a neighbor out of care, not to earn a gold star from a parent.',
           deepInsight:
             'Here, pluralistic theology meets metaethical autonomy. Adapting Kant’s noumenon–phenomenon distinction, Hick argues that diverse traditions achieve soteriological parity by shifting adherents from self-centeredness to Reality-centeredness. Vivekananda articulates a radial Universal Religion honoring concrete diversity. Against religious ethics, Nowell-Smith invokes Kantian autonomy: obedience to divine commands as such reflects moral heteronomy—what he terms religious infantility—rather than mature moral agency.',
+          simpleTakeawayHi:
+            'कल्पना कीजिए कई मुसाफिर एक ही पहाड़ को अलग-अलग दिशाओं से देखकर उसका वर्णन कर रहे हैं: Hick और Vivekananda सुझाव देते हैं कि विश्व के धर्म एक ही साझा सत्य के अलग-अलग चेहरे देखते हैं, और ये सभी लोगों को अधिक दयालु और कम स्वार्थी बना सकते हैं। Nowell-Smith इस बात से असहमत हैं कि नैतिकता को धर्म की कोई जरूरत है—जैसे कोई बड़ा इंसान पड़ोसी की मदद प्यार से करता है, न कि माता-पिता से इनाम पाने के लिए।',
+          deepInsightHi:
+            'यहाँ बहुलतावादी धर्मशास्त्र (pluralistic theology) और नैतिक स्वायत्तता (metaethical autonomy) आमने-सामने हैं। Kant के noumenon–phenomenon फर्क को अपनाते हुए Hick तर्क देते हैं कि अलग-अलग परंपराएँ लोगों को ’आत्म-केंद्रित’ से ’सत्य-केंद्रित’ (Reality-centeredness) बनाकर समान मुक्ति-क्षमता (soteriological parity) रखती हैं। Vivekananda विविधता का सम्मान करने वाला एक केंद्र से जुड़ा ’Universal Religion’ रखते हैं। इसके उलट, Nowell-Smith Kantian autonomy का सहारा लेते हैं: केवल ईश्वरीय आदेश मानकर चलना नैतिक पराधीनता—जिसे वे ’religious infantility’ कहते हैं—है, न कि परिपक्व नैतिक निर्णय।',
         },
       ],
       concepts: [
@@ -532,6 +594,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'John Hick (1997): The Pluralistic Hypothesis, Kant, and Soteriological Parity',
           tier: 'Basic',
+          simpleBasicsHi:
+            'जैसे एक ही सफेद रोशनी अलग-अलग रंगीन काँच की खिड़कियों से गुजरने पर अलग-अलग रंगों में दिखती है, वैसे ही **John Hick** (1997) कहते हैं कि दुनिया के बड़े धर्म एक ही परम सत्य (**The Real**) को अपनी-अपनी संस्कृति के चश्मे से देखते हैं। इसलिए न तो **Exclusivism** (’सिर्फ मेरा धर्म सच है’) सही है और न ही **Inclusivism** (’बाकी धर्म सिर्फ मेरे धर्म के अधूरे रास्ते हैं’); सभी बड़े धर्म इंसान को स्वार्थ से निकालकर करुणा और सत्य की ओर ले जाने में बराबर सक्षम (**Soteriological Parity**) हैं।',
+          simpleDeepHi:
+            'Hick (1997) Kant के **Noumenal–Phenomenal** फर्क का इस्तेमाल करते हैं: असली परम तत्व (**Real *an sich***) मानवीय शब्दों से परे है, और अलग-अलग संस्कृतियों में वही कभी सगुण ईश्वर (*personae* जैसे कृष्ण, अल्लाह, पिता ईश्वर) तो कभी निराकार तत्व (*impersonae* जैसे ब्रह्म, शून्यता, ताओ) के रूप में प्रकट होता है। किसी भी धर्म की सचाई का पैमाना इस बात से तय होता है कि वह व्यक्ति को self-centeredness से Reality-centeredness तक कितना ले जाता है।',
           layer1_whatIsIt:
             'In *“Religious Pluralism”* (`1997`), **John Hick** rejects both **exclusivism** (only my religion holds salvific truth) and **inclusivism** (my religion is the supreme norm while others offer partial paths) in favor of **religious pluralism**: the major post-axial world traditions represent culturally distinct, equally valid responses to one ultimate **Real *an sich*** (Reality in itself).',
           layer2_whyItMattersAndAnalogy:
@@ -549,6 +615,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Swami Vivekananda (1986): “Universal Religion” & Radial Unity in Diversity',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'सोचिए अगर कोई सौ अलग-अलग लोगों को एक ही साइज का कोट पहनने और एक ही तरह का खाना खाने पर मजबूर करे, तो कैसी घुटन होगी! **Swami Vivekananda** (1986) कहते हैं कि **’Universal Religion’** का मतलब पूरी दुनिया को एक जैसी किताब या एक जैसी पूजा में बदल देना नहीं है, क्योंकि ’विविधता ही जीवन की निशानी है’ और एकरूपता (uniformity) मृत्यु जैसी जड़ता है। जैसे एक ही सूरज की अलग दूरी से ली गई तस्वीरें अलग दिखती हैं पर सूरज एक है, वैसे ही अलग धर्म और **Karma, Bhakti, Rāja, Jñāna** के मार्ग एक ही सत्य के चारों ओर खिंची किरणें (radial unity) हैं।',
+          simpleDeepHi:
+            'Vivekananda (1986, *CW* Vol. II) दिखाते हैं कि हर धर्म के तीन हिस्से—philosophy, mythology और ritual—होते हैं, इसलिए एक संस्कृति की कथा या कर्मकांड को पूरी दुनिया पर थोपना संभव नहीं। उनका Universal Religion पहले से ही सब धर्मों की भीतरी एकता के रूप में मौजूद है, जिसे पहचानने के लिए दूसरे विश्वासों को मिटाने नहीं बल्कि उन्हें अपनाने और उनसे सीखने की जरूरत है।',
           layer1_whatIsIt:
             'In *“Universal Religion”* (*The Complete Works*, Vol. II, `1986`), **Swami Vivekananda** argues that a truly universal religion cannot mean converting humanity to a single uniform creed, book, or temple—because **variation is the very sign of life**. Instead, **Universal Religion** already exists as the underlying spiritual harmony uniting diverse traditions like **radii converging toward one center** (or diverse photographs of the very same sun).',
           layer2_whyItMattersAndAnalogy:
@@ -566,6 +636,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Patrick Nowell-Smith (1974): Autonomous Secular Morality vs. Religious Infantility',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'एक छोटा बच्चा तब तक अपने भाई को नहीं मारता जब तक माता-पिता छड़ी या टॉफी लेकर पास खड़े हों; लेकिन एक समझदार बड़ा व्यक्ति दूसरों को नुकसान इसलिए नहीं पहुँचाता क्योंकि वह खुद दूसरों के दर्द और गरिमा को समझता है। **Patrick Nowell-Smith** (1974) कहते हैं कि ईश्वर के आदेश मानकर, इनाम के लालच या नर्क के डर से भला बनना एक तरह की नैतिक बचकानापन (**Moral Infantility / Heteronomy**) है—जबकि सच्ची, परिपक्व नैतिकता आजाद और **Secular** होती है, जो इंसान की अपनी समझ और करुणा पर टिकी होती है।',
+          simpleDeepHi:
+            'Nowell-Smith (1974) Kant की **Autonomy vs. Heteronomy** और प्लेटो के Euthyphro प्रश्न को जोड़ते हैं: अगर कोई काम ईश्वर के कहने पर सिर्फ इसलिए अच्छा माना जाए कि वह ताकतवर है, तो नैतिकता बिना तर्क की गुलामी बन जाती है; और अगर ईश्वर खुद किसी बात को इसलिए कहता है क्योंकि वह नैतिक रूप से अच्छी है, तो अच्छाई ईश्वर के आदेश से पहले और स्वतंत्र है। इसलिए परिपक्व नैतिक एजेंसी किसी धर्म की मोहताज नहीं है।',
           layer1_whatIsIt:
             'In *“Morality: Religious and Secular”* (`1974`), **Patrick Nowell-Smith** delivers a powerful defense of **autonomous secular morality** over **religious ethics**. He argues that grounding moral duty in obedience to God’s commands—motivated by divine authority, reward, or fear of punishment—reflects moral **“infantility” (heteronomy)** rather than genuine adult moral agency, which must rest on independent rational reflection and human concern.',
           layer2_whyItMattersAndAnalogy:

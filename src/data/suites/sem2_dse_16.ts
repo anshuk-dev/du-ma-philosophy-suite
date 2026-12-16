@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'When you catch a ball, recognize a friend’s laugh, or choose the right word in a conversation, is your brain running software like a laptop inside your skull, or is thinking woven into your whole living body and environment? This course takes you through the big scientific and philosophical battles over how the human mind works. First, we test the classic computer model of mind and see why critics argue that pure symbol-shuffling cannot create real meaning. Next, we explore two rival models: embodied and dynamical cognition (thinking as real-time interaction with the world) and neural networks (brain-like webs that learn patterns). Finally, we test these theories on real cases—seeing, sharing emotions, and evolving language together.',
+    simpleOverviewHi:
+      'जब आप कोई गेंद लपकते हैं, दोस्त की हँसी पहचानते हैं या बातचीत में सही शब्द चुनते हैं, तो क्या आपका दिमाग खोपड़ी के अंदर लैपटॉप जैसा सॉफ्टवेयर चला रहा होता है, या आपकी सोच आपके पूरे जीवित शरीर और आसपास के माहौल में गुँथी हुई है? यह कोर्स मानव मन के काम करने पर चल रही बड़ी वैज्ञानिक और दार्शनिक लड़ाइयों की सैर कराता है। Unit 1 में हम दिमाग के पुराने ’कंप्यूटर मॉडल’ (Classical Cognitivism) और Searle के Chinese Room जैसी उसकी आलोचनाओं को परखते हैं। Unit 2 में दो बड़े विकल्प आते हैं: Embodied/Grounded Cognition और Dynamical Systems Theory (DST)। Unit 3 में न्यूरल नेटवर्क्स यानी Parallel Distributed Processing (PDP) आता है, और Unit 4 में हम इन सिद्धांतों को देखने, सहानुभूति और मानव भाषा के विकास के असली केसों पर आज़माते हैं।',
     whatIsIt:
       '**Fundamentals of Human Cognition (`DU DSE 16`, CBCS `PHIL 317`, 4 Credits)** investigates the ultimate architecture of human thought, perception, language, and social understanding: **Is the human mind essentially a disembodied digital computer manipulating abstract internal symbols (`First-Generation Classical Cognitivism`), or is cognition dynamically enacted across living biology, bodily sensorimotor loops, distributed neural networks, and cumulative culture (`Second-Generation Cognitive Science`)?** Beginning with **John Heil (2013 Ch. 7)**, **John Searle (1980)**, and **Stevan Harnad (1990)** on the triumphs and internal crises of symbolic computation, the course turns via **Michael Wheeler & Julian Kiverstein (2008)**, **Charles Taylor (1993)**, and **Evan Thompson (2007)** toward **Heideggerian Engaged Agency** and **Biological Autopoiesis**, before systematically evaluating **Grounded Cognition (`Barsalou 2008`; `Prinz & Barsalou 2000`)**, **Dynamical Systems Theory (`Keijzer 2002`; `Clark 2014 Ch. 7`; `Smith & Thelen 2003`)**, **Connectionism / PDP (`Clark 2014 Ch. 4`; `McClelland & Cleeremans 2009`)**, and concrete empirical testbeds in **Visual Penetration (`Vetter & Newen 2014`)**, **Intersubjectivity (`Ratcliffe 2008`)**, **Mirror-Neuron Language Evolution (`Arbib & Rizzolatti 1997`; `Gallese 2008`)**, and **Social-Cultural Origins (`Seyfarth & Cheney 2018`; `Tomasello 1999`)**.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines first-generation **Classical Cognitivism / Representational Theory of Mind (`Heil 2013 Ch. 7`)**, its internal semantic critiques (**`Searle 1980`**, **`Harnad 1990`**), and the **Heideggerian & Enactive phenomenological turn** (**`Wheeler & Kiverstein 2008 Ch. 1`**, **`Taylor 1993`**, **`Thompson 2007 Chs. 2–3`**).',
       simpleIntro:
         'Imagine a software program that translates Chinese using a rulebook without knowing what a single word means. Does that program really understand Chinese? This unit asks whether the human mind is just a symbol-crunching machine inside the head, or something deeply alive and engaged with the world. We start with the classic Representational Theory of Mind—the view that thoughts are inner symbols manipulated by rules—and examine John Searle’s famous Chinese Room critique. Then we ask how symbols ever get tied to real things in the world (the symbol grounding problem), before turning to philosophers who argue that thinking begins in active, bodily coping and living biology.',
+      simpleIntroHi:
+        'कल्पना कीजिए एक ऐसा कंप्यूटर प्रोग्राम है जो अंग्रेजी नियम-पुस्तिका की मदद से चीनी भाषा का अनुवाद करता है, बिना एक भी चीनी शब्द का मतलब जाने। क्या वह प्रोग्राम सचमुच चीनी समझता है? यह unit पूछती है कि क्या मानव मन बस सिर के अंदर प्रतीकों को घुमाने वाली एक मशीन है, या कुछ ऐसा जो दुनिया से सक्रिय रूप से जुड़ा हुआ जीवित अनुभव है। हम Representational Theory of Mind से शुरू करते हैं और John Searle की मशहूर Chinese Room आलोचना देखते हैं। फिर हम Stevan Harnad के Symbol Grounding Problem से पूछते हैं कि प्रतीकों का रिश्ता असली दुनिया से कैसे जुड़ता है, और आखिर में Heideggerian और Enactive विचारों को देखते हैं जो सोच की जड़ें रोज़मर्रा के सक्रिय व्यवहार और जीवित जीवविज्ञान में पाते हैं।',
       readingGuides: [
         {
           citation: 'Heil, J. (2013) — Philosophy of Mind (Ch. 7: The Representational Theory of Mind)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'This chapter explains the classic computer picture of the mind: thinking works like writing sentences in an inner mental language. Just as a calculator follows rules on numbers without knowing what the numbers buy, the brain processes mental symbols according to their shape and structure to guide intelligent behavior.',
           deepInsight:
             'Heil lays out the architectural commitments of the Classical Computational Theory of Mind (RTM)—specifically how syntactic operations over language-of-thought representations preserve semantic coherence, while exposing the core metaphysical tension between purely formal causation and intentional content.',
+          simpleTakeawayHi:
+            'यह अध्याय मन के क्लासिकल कंप्यूटर चित्र को समझाता है: सोचना एक भीतरी मानसिक भाषा में वाक्य लिखने जैसा है। जैसे कैलकुलेटर यह जाने बिना कि नंबर किस चीज़ के हैं, सिर्फ नियमों से अंकों को जोड़ता-घटाता है, वैसे ही दिमाग बुद्धिमान व्यवहार को चलाने के लिए मानसिक प्रतीकों को उनके आकार और ढाँचे के हिसाब से प्रोसेस करता है।',
+          deepInsightHi:
+            'Heil Classical Computational Theory of Mind (RTM) की संरचनात्मक प्रतिबद्धताओं को रखते हैं — खास तौर पर यह कि कैसे language-of-thought प्रतिनिधित्वों पर होने वाले वाक्य-विन्यास (syntactic) ऑपरेशन अर्थ की संगति (semantic coherence) को बचाए रखते हैं — और साथ ही केवल औपचारिक कारण-कार्य तथा सचेत आशय (intentional content) के बीच के बुनियादी तात्विक तनाव को भी उजागर करते हैं।',
         },
         {
           citation: 'Searle, J. R. (1980) — Minds, Brains, and Programs',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Imagine sitting in a room with an English rulebook that tells you which Chinese squiggles to pass back whenever someone slips Chinese notes under the door. Outsiders think you speak Chinese, yet you understand nothing. Searle argues computers are in the exact same boat: following rules (syntax) never produces genuine understanding (semantics).',
           deepInsight:
             'Searle’s Chinese Room targets Strong AI by separating syntax from intentionality, motivating his distinction between observer-relative computation and intrinsic biological causal powers—sparking decades of Systems, Robot, and Brain Simulator replies.',
+          simpleTakeawayHi:
+            'सोचिए आप एक बंद कमरे में बैठे हैं और आपके पास अंग्रेजी नियमों की किताब है जो बताती है कि दरवाज़े के नीचे से आने वाली चीनी पर्चियों के जवाब में कौन सी चीनी आकृतियाँ वापस भेजनी हैं। बाहर वालों को लगेगा आप चीनी बोलते हैं, पर असल में आप कुछ नहीं समझते। Searle तर्क देते हैं कि कंप्यूटर भी ठीक इसी हालत में हैं: सिर्फ नियम (syntax) मानने से कभी असली समझ (semantics) पैदा नहीं होती।',
+          deepInsightHi:
+            'Searle का Chinese Room विचार प्रयोग syntax को intentionality से अलग करके Strong AI पर सीधा हमला करता है, और observer-relative गणना तथा मस्तिष्क की आंतरिक जैविक कारण-शक्तियों (intrinsic causal powers) के बीच अंतर करता है — जिसने Systems, Robot और Brain Simulator जैसे दशकों लंबे जवाबों को जन्म दिया।',
         },
         {
           citation: 'Harnad, S. (1990) — The Symbol Grounding Problem',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'If you try to learn a foreign language using only a dictionary written in that same language, you go around in endless circles. Harnad points out the same problem for artificial minds: abstract symbols stay meaningless unless they are anchored from the bottom up in direct sensory experiences and physical interaction.',
           deepInsight:
             'Harnad diagnoses the ungrounded circularity of purely symbolic AI and proposes a hybrid bottom-up architecture combining iconic and categorical neural-net representations with symbolic compositionality, bridging connectionism and classical cognitivism.',
+          simpleTakeawayHi:
+            'अगर आप सिर्फ उसी भाषा में लिखे शब्दकोश से कोई विदेशी भाषा सीखने की कोशिश करें, तो आप कभी न खत्म होने वाले चक्कर में फँस जाएंगे। Harnad कृत्रिम बुद्धि (AI) के लिए ठीक यही दिक्कत दिखाते हैं: अमूर्त प्रतीक तब तक अर्थहीन रहते हैं जब तक उनकी जड़ें नीचे से सीधे संवेदी अनुभवों और भौतिक जुड़ाव में न जुड़ी हों।',
+          deepInsightHi:
+            'Harnad शुद्ध प्रतीकात्मक AI की आधारहीन चक्राकारता (ungrounded circularity) का निदान करते हैं और एक हाइब्रिड बॉटम-अप ढाँचे का प्रस्ताव रखते हैं, जो प्रतिष्ठित (iconic) और वर्गीकृत (categorical) न्यूरल-नेट प्रतिनिधित्वों को प्रतीकात्मक संयोजनशीलता (symbolic compositionality) से जोड़कर connectionism और शास्त्रीय संज्ञानवाद के बीच पुल बनाता है।',
         },
         {
           citation: 'Wheeler, M., & Kiverstein, J. (2008) — What Is Heideggerian Cognitive Science?',
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
             'When a skilled carpenter hammers a nail, she does not stop to calculate angles and forces in her head—she is smoothly absorbed in the task. Drawing on Martin Heidegger, the authors argue that most human intelligence looks like this everyday practical coping rather than detached mental rule-following.',
           deepInsight:
             'Wheeler and Kiverstein translate Heidegger’s phenomenology of ready-to-hand (Zuhandenheit) engagement and smooth coping into cognitive science, challenging internalist cognitivism and outlining a non-Cartesian framework of action-oriented representation.',
+          simpleTakeawayHi:
+            'जब कोई कुशल बढ़ई कील ठोकता है, तो वह अपने सिर में कोण और बल का हिसाब लगाने के लिए नहीं रुकता — वह बस अपने काम में सहजता से डूबा रहता है। Martin Heidegger से प्रेरणा लेते हुए लेखक तर्क देते हैं कि ज़्यादातर मानवीय बुद्धि अलग बैठकर मानसिक नियम चलाने के बजाय इसी तरह के रोज़मर्रा के व्यावहारिक तालमेल (smooth coping) जैसी दिखती है।',
+          deepInsightHi:
+            'Wheeler और Kiverstein Heidegger की ready-to-hand (Zuhandenheit) सहभागिता और सहज समायोजन के अनुभवशास्त्र को संज्ञानात्मक विज्ञान में उतारते हैं, और आंतरिकतावादी (internalist) संज्ञानवाद को चुनौती देते हुए action-oriented representation की एक गैर-Cartesian रूपरेखा खींचते हैं।',
         },
         {
           citation: 'Thompson, E. (2007) — Mind in Life (Chs. 2–3)',
@@ -97,6 +117,10 @@ const suite: CourseStudySuite = {
             'Even a single-celled bacterium swims toward sugar and away from toxins because staying alive gives things value to it. Thompson argues that mind is not an extra add-on dropped into a mechanical brain; rather, real meaning and awareness grow naturally out of how living organisms actively maintain themselves.',
           deepInsight:
             'Thompson grounds enactivism in autopoiesis (self-producing living organization) and sense-making, defending the strong continuity thesis between life and mind against both computational functionalism and disembodied neural reductionism.',
+          simpleTakeawayHi:
+            'एक एक-कोशिकीय बैक्टीरिया भी चीनी की तरफ तैरता है और ज़हर से दूर भागता है क्योंकि जीवित रहने की कोशिश उसके लिए चीज़ों को मायने देती है। Thompson तर्क देते हैं कि मन किसी यांत्रिक मस्तिष्क पर ऊपर से डाला गया कोई अतिरिक्त सॉफ्टवेयर नहीं है; बल्कि असली अर्थ और जागरूकता इस बात से स्वाभाविक रूप से पैदा होती है कि जीवित प्राणी खुद को कैसे बनाए रखते हैं।',
+          deepInsightHi:
+            'Thompson enactivism की नींव autopoiesis (स्वयं को निर्मित करने वाला जैविक संगठन) और sense-making में रखते हैं, और कम्प्यूटेशनल functionalism तथा देह-रहित तंत्रिका न्यूनीकरणवाद दोनों के खिलाफ जीवन और मन के बीच प्रबल निरंतरता सिद्धांत (strong continuity thesis) का बचाव करते हैं।',
         },
         {
           citation: 'Taylor, C. (1993) — Engaged Agency and Background in Heidegger',
@@ -104,6 +128,10 @@ const suite: CourseStudySuite = {
             'You know how close to stand to a friend versus a stranger without ever reciting a rulebook. Taylor explains that our explicit thoughts only make sense against an unspoken background of shared habits, bodily skills, and social practices that cannot be turned into a neat list of computer instructions.',
           deepInsight:
             'Taylor criticizes modern epistemology’s disengagement bias, showing how Heidegger’s notion of the holistic, unarticulated Background undermines atomistic representationalism and establishes embodied social agency as the precondition for explicit thought.',
+          simpleTakeawayHi:
+            'बिना किसी नियम-पुस्तिका को रटे आप जानते हैं कि एक दोस्त के कितने करीब खड़ा होना है और एक अजनबी से कितनी दूरी रखनी है। Taylor समझाते हैं कि हमारे स्पष्ट विचार केवल साझा आदतों, शारीरिक कौशलों और सामाजिक प्रथाओं की एक अनकही पृष्ठभूमि (Background) पर ही टिके होते हैं, जिसे कंप्यूटर निर्देशों की साफ सूची में नहीं बदला जा सकता।',
+          deepInsightHi:
+            'Taylor आधुनिक ज्ञानमीमांसा के ’विलग रहने के पूर्वाग्रह (disengagement bias)’ की आलोचना करते हैं और दिखाते हैं कि कैसे Heidegger का समग्र, अनकहा Background परमाणुवादी प्रतिनिधित्ववाद की जड़ें हिला देता है तथा देह-युक्त सामाजिक एजेंसी को स्पष्ट विचार की पूर्व-शर्त के रूप में स्थापित करता है।',
         },
       ],
       concepts: [
@@ -111,6 +139,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Classical RTM, Syntactic Engines & Searle’s Chinese Room (Heil 2013; Searle 1980)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'पहली पीढ़ी का संज्ञानात्मक विज्ञान (Classical Cognitivism / GOFAI) सोच को Representational Theory of Mind (RTM, Heil 2013) से समझाता है: जैसे पॉकेट कैलकुलेटर सिर्फ संख्याओं के आकार (syntax) पर नियम चलाकर हमेशा सही जोड़ (semantics: 2+2=4) देता है, वैसे ही दिमाग Mentalese प्रतीकों पर तार्किक गणना करता है। लेकिन John Searle (1980) अपने Chinese Room प्रयोग से इसे चुनौती देते हैं कि नियम मानकर सही आउटपुट देना (Weak AI) और सचमुच अर्थ समझना (Strong AI) एक बात नहीं है — क्योंकि कमरे में बैठा आदमी बिना एक शब्द समझे चीनी पर्चियाँ बाहर भेज सकता है!',
+          simpleDeepHi:
+            'Searle के खिलाफ Systems Reply (’पूरा कमरा मिलकर समझता है’) और Robot Reply (’कमरे को रोबोट शरीर में लगा दो’) जैसे जवाब आए, पर Searle अड़े रहे कि असली समझ के लिए मस्तिष्क की जैविक causal powers चाहिए, न कि सिर्फ बाहरी लोगों द्वारा समझा जाने वाला syntax।',
           layer1_whatIsIt:
             'First-generation cognitive science (**Classical Cognitivism / GOFAI**) explains thinking through the **Representational Theory of Mind (`RTM`, Heil 2013 Ch. 7)**: having a belief or desire means standing in a computational relation to internal symbolic sentences (**Jerry Fodor’s *Language of Thought / Mentalese***) manipulated by formal syntactic rules—the exact target of **John Searle’s (1980) *Chinese Room Argument*** proving **syntax alone never yields semantic understanding (`Strong AI fails`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -128,6 +160,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Harnad (1990): The Symbol Grounding Problem & Hybrid Bottom-Up Grounding',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Stevan Harnad (1990) Searle की चुनौती को एक नई दिशा देते हैं: ’Symbol Grounding Problem’। सोचिए आप बिल्कुल चीनी जाने बिना बीजिंग में उतरें और आपके पास केवल एक चीनी-से-चीनी डिक्शनरी हो — आप एक शब्द का मतलब देखने पर दूसरे चीनी शब्द पर जाएंगे और गोल-गोल घूमते रहेंगे (’Dictionary Merry-Go-Round’)! कंप्यूटर के अमूर्त प्रतीक भी तब तक बेमतलब रहते हैं जब तक वे नीचे से असली दुनिया के अनुभव से न जुड़ें।',
+          simpleDeepHi:
+            'Harnad इसका तीन-चरणीय Hybrid समाधान देते हैं: (1) Iconic Representations (इंद्रियों से आने वाली सीधी तस्वीरें/आकार), (2) Connectionist Categorical Representations (जो अलग-अलग नमूनों से स्थायी विशेषताएँ छांटकर पहचानना सीखती हैं), और सबसे ऊपर (3) Grounded Symbols, जो नीचे की पहचान से जुड़कर ’Zebra = Horse + Stripes’ जैसे नए संयोजन बना सकते हैं।',
           layer1_whatIsIt:
             'In *"The Symbol Grounding Problem"* (*Physica D*, 1990), **Stevan Harnad** asks how the semantic meaning of symbols inside a formal symbol system (`like GOFAI or Searle’s Chinese Room`) can be made **intrinsic to the system itself** rather than **parasitic on human interpreters outside the box**—proposing a **hybrid connectionist–symbolic solution** grounding elementary symbols bottom-up in **iconic** and **categorical** sensory-motor invariants.',
           layer2_whyItMattersAndAnalogy:
@@ -145,6 +181,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Heideggerian Engaged Agency, Background & Enactive Autopoiesis (Wheeler & Kiverstein 2008; Taylor 1993; Thompson 2007)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Wheeler & Kiverstein (2008), Charles Taylor (1993) और Evan Thompson (2007) सोच के कंप्यूटर मॉडल को जड़ से बदलते हैं। Heidegger की बढ़ई वाली मिसाल देखिए: जब आप कील ठोकते हैं तो आप हथौड़े के वज़न और कोण की गणना नहीं करते — हथौड़ा आपके हाथ का हिस्सा बन जाता है (’Zuhandenheit’ / ready-to-hand)। सिर्फ जब हथौड़ा टूट जाए, तब आप उसे अलग बैठकर एक चीज़ की तरह गौर से देखते हैं (’Vorhandenheit’)।',
+          simpleDeepHi:
+            'Charles Taylor दिखाते हैं कि हमारी सारी स्पष्ट सोच एक अनकही सामाजिक-शारीरिक ’Background’ पर टिकी है जिसे नियमों की लिस्ट में नहीं लिखा जा सकता। और Evan Thompson ’Autopoiesis’ (जीवित कोशिकाओं का खुद को बनाए रखना) और Adaptivity से दिखाते हैं कि जहाँ जीवन है वहीं अपने माहौल से अर्थ बनाने की क्षमता (’Sense-Making’) शुरू होती है — यानी मन और जीवन एक साथ जुड़े हैं।',
           layer1_whatIsIt:
             'Replacing detached Cartesian cognitivism altogether, **Wheeler & Kiverstein (2008 Ch. 1)**, **Charles Taylor (1993)**, and **Evan Thompson (2007 Chs. 2–3)** ground cognition inside lived **Being-in-the-world (`In-der-Welt-sein`)** and **Living Biology**: smooth practical coping (**ready-to-hand / *Zuhandenheit***) grounded in an unarticulated **holistic Background (`Taylor`)** precedes detached symbolic theorizing (**present-at-hand / *Vorhandenheit***), while **Enactivism (`Thompson`)** demonstrates **Life–Mind Continuity** through **autopoiesis, operational closure, and adaptive sense-making**.',
           layer2_whyItMattersAndAnalogy:
@@ -249,6 +289,8 @@ const suite: CourseStudySuite = {
         'Explores second-generation cognitive architectures centered on **Grounded Cognition & Embodied Representation (`Barsalou 2008`; `Prinz & Barsalou 2000`)** and **Dynamical Systems Theory (`Keijzer 2002`; `Clark 2014 Ch. 7`; `Smith & Thelen 2003`)**.',
       simpleIntro:
         'Think about how a child learns to walk or how you recall the smell of fresh rain—you do not just read dry text files in your head; you re-live sensations and move in rhythm with gravity and ground. This unit explores two major alternatives to the computer metaphor. Grounded cognition argues that concepts use the brain’s actual sensory and movement systems. Dynamical Systems Theory (DST) models mind, body, and world as continuously coupled loops—like two dancers adjusting to each other in real time—challenging whether we even need internal symbols for every smart action.',
+      simpleIntroHi:
+        'सोचिए एक बच्चा चलना कैसे सीखता है या आप पहली बारिश की खुशबू को कैसे याद करते हैं — आप दिमाग में कोई सूखी टेक्स्ट फाइल नहीं पढ़ते, बल्कि गुरुत्वाकर्षण, ज़मीन और पुरानी संवेदनाओं के साथ तालमेल में जीते हैं। यह unit कंप्यूटर मॉडल के दो बड़े विकल्पों को दिखाती है। Grounded Cognition का कहना है कि हमारे Concepts दिमाग के उन्हीं संवेदी और मोटर हिस्सों से बनते हैं जिनसे हम देखते और हिलते हैं। वहीं Dynamical Systems Theory (DST) मन, शरीर और दुनिया को लगातार जुड़े हुए छल्लों की तरह देखती है — जैसे दो नर्तक एक-दूसरे के हिसाब से हर पल कदम बदलते हैं — और पूछती है कि क्या हर स्मार्ट काम के लिए दिमाग में प्रतीकों की ज़रूरत भी है।',
       readingGuides: [
         {
           citation: 'Barsalou, L. W. (2008) — Grounded Cognition (Part 1: Perceptual Simulation)',
@@ -256,6 +298,10 @@ const suite: CourseStudySuite = {
             'When someone mentions a juicy lemon, your mouth may water slightly because your brain partially replays real tasting and seeing experiences rather than looking up an abstract word definition. Barsalou shows that thought is built from modal simulations—mini sensory, motor, and emotional replays.',
           deepInsight:
             'Barsalou reviews behavioral and neuroimaging evidence against amodal symbol systems, detailing how Perceptual Symbol Systems (PSS) capture, store, and re-enact multimodal brain states across perception, memory, and conceptual reasoning.',
+          simpleTakeawayHi:
+            'जब कोई रसीले नींबू का ज़िक्र करता है, तो आपके मुँह में हल्का पानी आ सकता है क्योंकि आपका दिमाग किसी अमूर्त शब्द-परिभाषा को देखने के बजाय चखने और देखने के असली अनुभवों को थोड़ा सा दोबारा चलाता है। Barsalou दिखाते हैं कि हमारी सोच ऐसे ही modal simulations — यानी छोटे संवेदी, गतिशील और भावनात्मक रिप्ले — से बनी होती है।',
+          deepInsightHi:
+            'Barsalou amodal प्रतीक प्रणालियों के खिलाफ व्यवहारिक और न्यूरोइमेजिंग प्रमाणों की समीक्षा करते हैं, और विस्तार से बताते हैं कि कैसे Perceptual Symbol Systems (PSS) देखने, सुनने, याद रखने और वैचारिक तर्क में दिमाग की बहु-संवेदी अवस्थाओं को पकड़ते, जमा करते और फिर से सक्रिय करते हैं।',
         },
         {
           citation: 'Barsalou, L. W. (2008) — Grounded Cognition (p. 645 / Social & Abstract Grounding)',
@@ -263,6 +309,10 @@ const suite: CourseStudySuite = {
             'Even abstract ideas like justice or pride are not floating in pure thin air. In the concluding section of his landmark review, Barsalou highlights how bodily postures, social situations, and real-world environments anchor even our most complex concepts and future research in cognitive science.',
           deepInsight:
             'Barsalou addresses the standard objection from abstract concepts by showing how situated simulations, introspective states, and social-situational frames ground non-concrete categories without reverting to classical amodal transduction.',
+          simpleTakeawayHi:
+            'न्याय (justice) या गर्व (pride) जैसे अमूर्त विचार भी हवा में खाली नहीं तैरते। अपनी इस प्रसिद्ध समीक्षा के अंतिम हिस्से में Barsalou बताते हैं कि कैसे शरीर की मुद्राएँ, सामाजिक परिस्थितियाँ और असली माहौल हमारे सबसे जटिल विचारों और संज्ञानात्मक विज्ञान के भविष्य की दिशा को भी ज़मीन से जोड़े रखते हैं।',
+          deepInsightHi:
+            'Barsalou अमूर्त अवधारणाओं से आने वाली आम आपत्ति का जवाब देते हुए दिखाते हैं कि कैसे परिस्थितिजन्य सिमुलेशन (situated simulations), अंतर्मुखी अवस्थाएँ और सामाजिक-परिस्थितिगत ढाँचे बिना पुराने amodal रूपांतरण में लौटे गैर-ठोस श्रेणियों को आधार प्रदान करते हैं।',
         },
         {
           citation: 'Keijzer, F. (2002) — Representation in Dynamical and Embodied Cognition',
@@ -270,6 +320,10 @@ const suite: CourseStudySuite = {
             'If a thermostat keeps a room warm without picturing temperature in its head, how much of human behavior happens without inner pictures or symbols? Keijzer carefully sorts out when we really need the idea of mental representation and when smooth body-world loops explain behavior better.',
           deepInsight:
             'Keijzer critiques the inflation of representation across embodied cognitive science, distinguishing genuine inner stand-ins from mere causal covariation and proposing a scale-sensitive dynamical account of sensorimotor coordination.',
+          simpleTakeawayHi:
+            'अगर एक थर्मोस्टेट अपने सिर में तापमान की तस्वीर बनाए बिना कमरे को गर्म रखता है, तो मानव व्यवहार का कितना हिस्सा बिना भीतरी तस्वीरों या प्रतीकों के चलता है? Keijzer सावधानी से छांटते हैं कि हमें कब सचमुच मानसिक प्रतिनिधित्व (representation) की ज़रूरत होती है और कब शरीर और दुनिया के सहज जुड़ाव व्यवहार को बेहतर समझा देते हैं।',
+          deepInsightHi:
+            'Keijzer देह-युक्त संज्ञानात्मक विज्ञान में ’representation’ शब्द के ज़रूरत से ज़्यादा फैलाव की आलोचना करते हैं, वास्तविक भीतरी प्रतिनिधित्व और केवल कारण-सहसंबंध (causal covariation) के बीच अंतर करते हैं, तथा संवेदी-मोटर समन्वय का एक पैमाने-संवेदनशील गतिशील विवरण पेश करते हैं।',
         },
         {
           citation: 'Prinz, J., & Barsalou, L. (2000) — Steering a Course for Embodied Representation',
@@ -277,6 +331,10 @@ const suite: CourseStudySuite = {
             'Some thinkers say we should throw out the idea of mental representation altogether, while traditionalists say representations must be abstract code. Prinz and Barsalou take a middle road: representations do exist, but they are deeply rooted in bodily perception and action rather than cold computer symbols.',
           deepInsight:
             'Responding to radical anti-representationalist dynamical models, Prinz and Barsalou defend a middle-way embodied representationalism in which tracking, perceptual simulation, and situated action work together without disembodied symbolic modules.',
+          simpleTakeawayHi:
+            'कुछ विचारक कहते हैं कि हमें मानसिक प्रतिनिधित्व के विचार को पूरी तरह फेंक देना चाहिए, जबकि परंपरावादी कहते हैं कि प्रतिनिधित्व अमूर्त कोड ही होना चाहिए। Prinz और Barsalou बीच का रास्ता चुनते हैं: प्रतिनिधित्व मौजूद हैं, लेकिन वे ठंडे कंप्यूटर प्रतीकों के बजाय शारीरिक अनुभव और क्रिया में गहराई से जमे हुए हैं।',
+          deepInsightHi:
+            'कट्टर प्रतिनिधित्व-विरोधी गतिशील मॉडलों का जवाब देते हुए Prinz और Barsalou एक मध्य-मार्गी देह-युक्त प्रतिनिधित्ववाद (embodied representationalism) का बचाव करते हैं, जहाँ ट्रैकिंग, संवेदी सिमुलेशन और परिस्थितिजन्य क्रिया बिना अशरीरी प्रतीकात्मक मॉड्यूल के साथ मिलकर काम करते हैं।',
         },
         {
           citation: 'Clark, A. (2014) — Mindware (Ch. 7: Dynamics)',
@@ -284,6 +342,10 @@ const suite: CourseStudySuite = {
             'James Watt’s steam-engine governor regulates speed smoothly through spinning weights and steam feedback—no computer chip required. Clark uses this famous machine to show how Dynamical Systems Theory views thinking as continuous, coupled change across brain, body, and environment.',
           deepInsight:
             'Clark evaluates van Gelder’s dynamical hypothesis against computationalism, analyzing whether continuous coupled differential systems eliminate representation or merely shift explanatory focus onto representation-hungry tasks.',
+          simpleTakeawayHi:
+            'James Watt का भाप-इंजन गवर्नर बिना किसी कंप्यूटर चिप के घूमते वज़न और भाप के फीडबैक से इंजन की रफ्तार को आराम से काबू में रखता है। Clark इस मशहूर मशीन का इस्तेमाल करके दिखाते हैं कि कैसे Dynamical Systems Theory सोच को मस्तिष्क, शरीर और पर्यावरण के बीच लगातार जुड़े बदलाव के रूप में देखती है।',
+          deepInsightHi:
+            'Clark कम्प्यूटेशनलिज़्म के खिलाफ van Gelder की dynamical hypothesis का मूल्यांकन करते हैं और परखते हैं कि क्या निरंतर जुड़े हुए differential systems सचमुच प्रतिनिधित्व को खत्म कर देते हैं या केवल उन जटिल ’representation-hungry’ कार्यों पर व्याख्या का फोकस बदलते हैं।',
         },
         {
           citation: 'Smith, L. B., & Thelen, E. (2003) — Development as a Dynamic System',
@@ -291,6 +353,10 @@ const suite: CourseStudySuite = {
             'Why do babies keep reaching to an old hiding spot for a toy even after watching you move it to a new spot? Smith and Thelen show this is not because babies lack a concept of object permanence, but because reaching habits, posture, memory, and sight dynamically pull their hands together in real time.',
           deepInsight:
             'Using the infant A-not-B error as a model system, Smith and Thelen replace innate cognitive modules with multi-causal dynamical field equations where motor history, visual input, and bodily state co-construct developmental change.',
+          simpleTakeawayHi:
+            'आखिर छोटे बच्चे यह देखने के बाद भी कि आपने खिलौना नई जगह छिपा दिया है, पुरानी छिपने की जगह पर ही हाथ क्यों बढ़ाते हैं? Smith और Thelen दिखाते हैं कि ऐसा इसलिए नहीं है कि बच्चों में वस्तुओं के टिके रहने की समझ (object permanence) नहीं है, बल्कि हाथ बढ़ाने की आदत, बैठने की मुद्रा, याददाश्त और नज़र सब मिलकर रियल-टाइम में उनके हाथ को पुरानी जगह खींच लेते हैं।',
+          deepInsightHi:
+            'शिशु की प्रसिद्ध A-not-B त्रुटि को एक मॉडल सिस्टम के रूप में इस्तेमाल करते हुए Smith और Thelen जन्मजात संज्ञानात्मक मॉड्यूलों की जगह बहु-कारण गतिशील क्षेत्र समीकरण (multi-causal dynamical field equations) रखते हैं, जहाँ मोटर इतिहास, दृश्य इनपुट और शारीरिक अवस्था मिलकर विकासात्मक बदलाव गढ़ते हैं।',
         },
       ],
       concepts: [
@@ -298,6 +364,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Barsalou (2008) & Prinz & Barsalou (2000): Grounded Cognition & Modal Perceptual Symbols',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Lawrence Barsalou (2008) और Jesse Prinz (2000) कहते हैं कि सोचने का मतलब शब्दकोश के अमूर्त, संवेदनहीन प्रतीकों (amodal symbols) को पढ़ना नहीं है। ज़रा जल्दी सोचिए: ’क्या मिक्सर आवाज़ करता है?’ या ’क्या आंवला खट्टा होता है?’ प्रयोग दिखाते हैं कि हम शब्द की परिभाषा पढ़ने के बजाय अपने दिमाग के सुनने या स्वाद लेने वाले हिस्सों में हल्का सा ’Perceptual Simulation’ (मानसिक रिप्ले) चलाकर जवाब देते हैं!',
+          simpleDeepHi:
+            'इसलिए Barsalou अपने Perceptual Symbol Systems (PSS) को सिर्फ ’शरीर के अंगों’ तक सीमित न रखकर ’Grounded Cognition’ कहते हैं, जो संवेदी अनुभव, शरीर की मुद्रा, आंतरिक भावनाओं और सामाजिक माहौल सब को समेटती है। और Prinz & Barsalou (2000) साफ करते हैं कि वे प्रतिनिधित्व के खिलाफ नहीं हैं — बस वे प्रतिनिधित्व अमूर्त कंप्यूटर कोड के बजाय जीवित संवेदी सिमुलेशन हैं।',
           layer1_whatIsIt:
             'In *"Grounded Cognition"* (`Annual Review of Psychology`, 2008) and *"Steering a Course for Embodied Representation"* (`Prinz & Barsalou 2000`), **Lawrence Barsalou** and **Jesse Prinz** replace Classical Cognitivism’s **amodal arbitrary symbols** (`abstract computer-like feature lists divorced from brain sensory areas`) with **Perceptual Symbol Systems (`PSS`)**: concepts are **simulators** stored across brain association zones that **reactivate modal sensorimotor, bodily, and introspective simulations** during thought, memory, and language comprehension.',
           layer2_whyItMattersAndAnalogy:
@@ -315,6 +385,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Dynamical Systems Theory (DST), Watt Governors & Representation Debates (Clark 2014 Ch. 7; Keijzer 2002)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Andy Clark (2014, Ch. 7) और Fred Keijzer (2002) Dynamical Systems Theory (DST) की तस्वीर पेश करते हैं। भाप के इंजन की गति एक जैसी रखने के दो तरीके हैं: एक डिजिटल कंप्यूटर जो हर सेकंड RPM नापकर बाइनरी गणित लगाए, और दूसरा James Watt का Centrifugal Governor — जिसमें इंजन तेज़ होते ही दो घूमती धातु की गेंदें अपने आप ऊपर उठकर भाप का वाल्व कम कर देती हैं! यहाँ कोई प्रतीक या हिसाब-किताब नहीं, बस लगातार चलने वाला ’Continuous Reciprocal Causation (CRC)’ है।',
+          simpleDeepHi:
+            'DST में हम State Space, Trajectory और Attractors की भाषा में सोचते हैं जहाँ दिमाग, शरीर और माहौल एक ही सिस्टम हैं। बहस इस पर टिकती है: Keijzer कहते हैं कि ऐसी प्रणालियों में हमें स्थिर प्रतिनिधित्व की बात छोड़ देनी चाहिए, जबकि Clark चेतावनी देते हैं कि जब हमें भविष्य की योजना बनाने या सामने मौजूद न होने वाली चीज़ (’representation-hungry’ काम) के बारे में सोचना हो, तब भी आंतरिक प्रतिनिधित्व की ज़रूरत बनी रहती है।',
           layer1_whatIsIt:
             'In *Mindware* Ch. 7 (`"Dynamics"`, 2014) and *"Representation in Dynamical and Embodied Cognition"* (`2002`), **Andy Clark** and **Fred Keijzer** examine **Dynamical Systems Theory (`DST`)**: replacing static digital symbol-crunching (`"clockware"`) with **coupled differential equations** tracking continuous, real-time reciprocal trajectories (`state spaces, attractors`) spanning **brain, body, and environment (`Continuous Reciprocal Causation`)**, sparking intense debate over whether **mental representation** disappears entirely or gets radically transformed.',
           layer2_whyItMattersAndAnalogy:
@@ -332,6 +406,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Smith & Thelen (2003): Development as a Dynamic System & The Infant A-not-B Error',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Linda Smith & Esther Thelen (2003) बच्चों के विकास को दिमाग में लिखे किसी पक्के सॉफ्टवेयर के बजाय एक लचीले गतिशील सिस्टम की तरह समझाती हैं। Piaget के प्रसिद्ध A-not-B प्रयोग में 8–10 महीने के बच्चे के सामने खिलौने को चार बार ढक्कन A के नीचे छिपाया जाता है और बच्चा उसे निकाल लेता है। फिर ठीक उसकी आँखों के सामने खिलौने को ढक्कन B के नीचे छिपाया जाता है — फिर भी बच्चा अक्सर हाथ A की तरफ ही बढ़ाता है!',
+          simpleDeepHi:
+            'Smith & Thelen दिखाते हैं कि यह किसी गायब ’object concept’ की वजह से नहीं, बल्कि ’Soft Assembly’ का नतीजा है: बार-बार A तक हाथ बढ़ाने की मोटर आदत, B की ताज़ा दिखती याद का जल्दी फीका पड़ना, और बच्चे के बैठने की मुद्रा व हाथ के वज़न जैसे शारीरिक कारण आपस में मिलकर व्यवहार तय करते हैं — यानी अगर आप बच्चे को A और B के बीच खड़ा कर दें या हाथ में छोटा वज़न बांध दें, तो यह गलती गायब हो जाती है!',
           layer1_whatIsIt:
             'In *"Development as a Dynamic System"* (*Trends in Cognitive Sciences*, 2003), **Linda B. Smith & Esther Thelen** dismantle traditional stage-theories (`which blame infant errors on missing innate "object concepts" or pre-written genetic blueprints`) by explaining cognitive development—and specifically Piaget’s famous **A-not-B reaching error**—as **soft assembly**: emergent patterns arising from **multi-causal, real-time interactions across neural motor memory, posture, visual attention, and bodily context**.',
           layer2_whyItMattersAndAnalogy:
@@ -436,6 +514,8 @@ const suite: CourseStudySuite = {
         'Analyzes **Connectionism / Parallel Distributed Processing (`PDP`)** via **Andy Clark (2014 Ch. 4, *Mindware*)** and **James L. McClelland & Axel Cleeremans (2009, *Oxford Companion to Consciousness*)**, contrasting subsymbolic distributed neural networks with Classical GOFAI across learning, graceful degradation, consciousness, and systematicity.',
       simpleIntro:
         'How do you recognize your grandmother’s face in half a second, even in dim light or from a new angle, without running through a checklist of facial measurements? This unit introduces Connectionism—also called Parallel Distributed Processing (PDP)—which models the mind after webs of interconnected neurons rather than step-by-step computer rules. Instead of storing facts in separate memory boxes, these networks store knowledge across connection strengths, letting them handle messy, incomplete clues gracefully. Yet we also ask the tough counter-question: can web-like networks explain our ability to combine ideas systematically in language and logic?',
+      simpleIntroHi:
+        'आप हल्की रोशनी में या एक नए कोण से देखने पर भी आधे सेकंड में अपनी दादी का चेहरा कैसे पहचान लेते हैं, बिना चेहरे के नाप-तौल की कोई चेकलिस्ट चलाए? यह unit Connectionism — जिसे Parallel Distributed Processing (PDP) भी कहते हैं — से परिचय कराती है, जो मन को एक-एक कदम चलने वाले कंप्यूटर नियमों के बजाय आपस में जुड़े हुए neurons के जाल की तरह देखती है। ये नेटवर्क तथ्यों को अलग मेमोरी बॉक्स में रखने के बजाय कनेक्शन की मजबूती (weights) में जानकारी फैलाते हैं, जिससे वे अधूरे और धुंधले सुरागों को भी बखूबी संभाल लेते हैं। लेकिन हम इसका कड़ा उलटा सवाल भी पूछते हैं: क्या वेब जैसे ये नेटवर्क भाषा और तर्क में विचारों को व्यवस्थित ढंग से जोड़ने की हमारी क्षमता समझा सकते हैं?',
       readingGuides: [
         {
           citation: 'Clark, A. (2014) — Mindware (Ch. 4: Connectionism)',
@@ -443,6 +523,10 @@ const suite: CourseStudySuite = {
             'Instead of one central processor following rigid instructions one line at a time, connectionist networks work like a team of simple units adjusting their links through practice. Clark explains why these webs excel at pattern matching, survive minor damage gracefully, and spark a debate over whether they replace or merely implement classical rules.',
           deepInsight:
             'Clark unpacks distributed weight-space representation, backpropagation, graceful degradation, and Fodor and Pylyshyn’s systematicity challenge, framing the crucial debate between eliminative connectionism and mere classical implementation.',
+          simpleTakeawayHi:
+            'एक ही मुख्य प्रोसेसर द्वारा एक-एक लाइन में सख्त निर्देश चलाने के बजाय, connectionist networks सरल इकाइयों की एक टीम की तरह काम करते हैं जो अभ्यास से अपने बीच के जुड़ाव को समायोजित करती हैं। Clark समझाते हैं कि ये जाल पैटर्न पहचानने में क्यों माहिर हैं, छोटे नुकसान को आसानी से क्यों झेल जाते हैं, और यह बहस क्यों छेड़ते हैं कि वे पुराने नियमों की जगह लेते हैं या बस उन्हें अंदर ही चलाते हैं।',
+          deepInsightHi:
+            'Clark वितरित भार-स्थान प्रतिनिधित्व (distributed weight-space representation), backpropagation, graceful degradation, और Fodor व Pylyshyn की systematicity चुनौती को खोलकर समझाते हैं, और eliminative connectionism बनाम शास्त्रीय नियमों के महज़ कार्यान्वयन (mere implementation) के बीच की महत्वपूर्ण बहस को स्पष्ट करते हैं।',
         },
         {
           citation: 'McClelland, J. L., & Cleeremans, A. (2009) — Connectionist Models',
@@ -450,6 +534,10 @@ const suite: CourseStudySuite = {
             'Why does a partial clue—like three notes of a song—instantly bring back the whole melody? McClelland and Cleeremans show how neural-style networks satisfy many soft clues at once, settling into a stable pattern that sheds light on memory, learning, and graded levels of conscious awareness.',
           deepInsight:
             'The authors detail parallel constraint satisfaction, attractor dynamics, and emergent subsymbolic representations, explaining how continuous activation settling accounts for graded consciousness and implicit-to-explicit learning transitions.',
+          simpleTakeawayHi:
+            'आखिर किसी गाने के सिर्फ तीन सुरों जैसा अधूरा सुराग भी तुरंत पूरी धुन क्यों याद दिला देता है? McClelland और Cleeremans दिखाते हैं कि कैसे न्यूरल-शैली के नेटवर्क एक साथ कई नरम सुरागों को संतुलित करके एक स्थिर पैटर्न में बैठते हैं — जिससे याददाश्त, सीखने और सचेत जागरूकता के क्रमिक स्तरों पर रोशनी पड़ती है।',
+          deepInsightHi:
+            'लेखक समानांतर बाधा संतुष्टि (parallel constraint satisfaction), आकर्षण गतिकी (attractor dynamics) और उभरते हुए उप-प्रतीकात्मक प्रतिनिधित्वों (emergent subsymbolic representations) का विवरण देते हैं, और बताते हैं कि कैसे निरंतर सक्रियता का स्थिर होना क्रमिक चेतना (graded consciousness) तथा अनजान सीखने से सचेत समझ में बदलाव को समझाता है।',
         },
       ],
       concepts: [
@@ -457,6 +545,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Subsymbolic Distributed Architecture & Weight-Space Learning (Clark 2014 Ch. 4; McClelland & Cleeremans 2009)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Parallel Distributed Processing (PDP / Connectionism) मन को एक तेज़ सिंगल CPU की तरह नहीं, बल्कि एक साथ काम करने वाली (Parallel) छोटी-छोटी न्यूरॉन जैसी इकाइयों के जाल की तरह देखता है। क्लासिकल हार्ड ड्राइव में ’रिया = 9811...’ एक पते पर लिखा होता है और वह जगह खराब होते ही नंबर गायब हो जाता है। इसके उलट PDP में कोई भी ज्ञान किसी एक जगह नहीं, बल्कि पूरे जाल के कनेक्शनों (weights) में फैला (Distributed) होता है, जहाँ Input, Hidden और Output परतें मिलकर अनुभव से सीखती हैं।',
+          simpleDeepHi:
+            'इसमें दो मुख्य अवस्थाएँ होती हैं: अभी चल रहा विचार ’activation vector’ है (जो एक पल में बदल सकता है), जबकि लंबे समय का सीखा ज्ञान ’connection weights’ में सुरक्षित रहता है, जिसे Backpropagation जैसे एल्गोरिद्म गलतियाँ सुधारते हुए धीरे-धीरे सांख्यिकीय अनुभव से ढालते हैं।',
           layer1_whatIsIt:
             '**Parallel Distributed Processing (`PDP` / Connectionism)** models cognition not as a single fast CPU shuffling discrete rules (`GOFAI`), but as **vast networks of simple, neuron-like processing units firing simultaneously (`Parallel`)** where concepts and memories reside **across shared overlapping patterns of activation (`Distributed`)** and knowledge is encoded inside **adaptable connection weights** tuned gradually by experience (**Clark 2014 Ch. 4**; **McClelland & Cleeremans 2009**).',
           layer2_whyItMattersAndAnalogy:
@@ -474,6 +566,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Graceful Degradation, Parallel Constraint Satisfaction & Graded Consciousness (McClelland & Cleeremans 2009; Clark 2014 Ch. 4)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'क्योंकि PDP नेटवर्क्स जानकारी को पूरे जाल में फैलाते हैं, इसलिए उनमें ऐसे गुण आते हैं जो पारंपरिक कंप्यूटर में नहीं होते: पहला Graceful Degradation — अगर जाल के कुछ हिस्से या न्यूरॉन खराब हो जाएँ, तब भी सिस्टम एकदम क्रैश होने के बजाय बस थोड़ा कमज़ोर प्रदर्शन करता है। दूसरा Pattern Completion — ’C _ T’ जैसे धुंधले शब्द या किसी पुराने दोस्त की धुंधली तस्वीर देखकर पूरा पैटर्न तुरंत याद आ जाता है।',
+          simpleDeepHi:
+            'McClelland & Cleeremans (2009) दिखाते हैं कि PDP ’Parallel Constraint Satisfaction’ से कई हल्के संकेतों (’पंख हैं’ + ’उड़ता है’) को एक साथ तौलकर सही नतीजे तक पहुँचता है। साथ ही यह ’Graded Consciousness’ भी समझाता है: जो पैटर्न कमज़ोर या पल भर के लिए सक्रिय हों वे अचेतन रहते हैं, और जो मजबूत व स्थिर attractor में बैठ जाएं वे सचेत जागरूकता बन जाते हैं।',
           layer1_whatIsIt:
             'Because PDP networks distribute knowledge across weighted micro-connections firing together, they exhibit biological signatures utterly alien to brittle GOFAI (**Clark 2014 Ch. 4**; **McClelland & Cleeremans 2009**): **Graceful Degradation** under noise or damage, **Content-Addressable Pattern Completion**, **Parallel Constraint Satisfaction (`solving soft multiple clues simultaneously`)**, and a natural **graded continuum between unconscious implicit learning and stable conscious representations**.',
           layer2_whyItMattersAndAnalogy:
@@ -491,6 +587,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Fodor & Pylyshyn’s Systematicity Challenge & The Implementation Debate (Clark 2014 Ch. 4)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Andy Clark (2014, Ch. 4) क्लासिकल सोच और PDP के बीच की सबसे तीखी टक्कर दिखाते हैं: Fodor और Pylyshyn की Systematicity चुनौती। अगर आप किसी साधारण न्यूरल नेट को ’बिल्लियाँ चूहों को दौड़ाती हैं’ जैसे 1,000 वाक्य सिखा दें, पर ’चूहे शेर को दौड़ाते हैं’ कभी न सिखाएँ, तो वह फँस सकता है। जबकि कोई भी इंसान जो ’A, B से प्यार करता है’ समझता है, वह बिना अलग प्रशिक्षण के तुरंत ’B, A से प्यार करता है’ भी समझ जाता है!',
+          simpleDeepHi:
+            'Fodor & Pylyshyn कहते हैं कि PDP या तो बिना संरचना के Systematicity में फेल होगा, या अगर उसमें संरचना जोड़ोगे तो वह बस GOFAI की ’Mere Implementation’ बन जाएगा। इसके बीच से निकलने के लिए Paul Smolensky (Tensor Product Representations) और हाइब्रिड PDP मॉडल एक तीसरा रास्ता बनाते हैं जहाँ सबसिंबोलिक नेटवर्क स्वाभाविक रूप से ’quasi-systematic’ संरचना पैदा कर सकते हैं।',
           layer1_whatIsIt:
             'In *Mindware* Ch. 4 (`2014`), **Andy Clark** dissects cognitive science’s fiercest clash between Classicists and Connectionists: **Jerry Fodor & Zenon Pylyshyn’s (1988) Systematicity & Compositionality Challenge**, arguing that genuine human thought possesses **combinatorial syntactic structure** (`if you can think "John loves Mary", you can systematically think "Mary loves John"`), which standard associative neural nets fail to guarantee unless they collapse into **mere hardware "implementation" of a Classical symbol machine**!',
           layer2_whyItMattersAndAnalogy:
@@ -595,6 +695,8 @@ const suite: CourseStudySuite = {
         'Tests second-generation embodied, dynamical, and social architectures across four empirical-philosophical domains: **Cognitive Penetration in Visual Perception (`Vetter & Newen 2014`)**, **Intersubjectivity (`Ratcliffe 2008`)**, **Mirror Neurons & Language (`Arbib & Rizzolatti 1997`; `Gallese 2008`)**, and **Social-Cultural Origins (`Seyfarth & Cheney 2018`; `Tomasello 1999`)**.',
       simpleIntro:
         'Our abstract theories of the mind only matter if they illuminate how real humans perceive, feel, and talk together. In this final unit, we put cognitivism, embodiment, and neural networks to the test across three vivid areas of human life. Can what you believe or expect literally change what your eyes see? How do we understand another person’s feelings directly—through brain mirroring or shared lived experience? And how did human language and culture grow into a cumulative snowball that lets each generation stand on the shoulders of the last?',
+      simpleIntroHi:
+        'दिमाग के ये अमूर्त सिद्धांत तभी मायने रखते हैं जब वे समझा सकें कि असली इंसान कैसे देखते हैं, महसूस करते हैं और साथ मिलकर बात करते हैं। इस आखिरी unit में हम cognitivism, embodiment और न्यूरल नेटवर्क्स को मानवीय जीवन के तीन जीवंत क्षेत्रों पर आज़माते हैं। क्या आप जो मानते हैं या डरते हैं, वह सचमुच आपकी आँखों के देखने को बदल सकता है? हम दूसरे व्यक्ति की पीड़ा या खुशी को सीधे कैसे समझते हैं — दिमाग के mirror neurons से या साझा जीवित अनुभव से? और इंसान की भाषा व संस्कृति कैसे एक ऐसे संचयी स्नोबॉल (cultural ratchet) में बदल गई जहाँ हर पीढ़ी पिछली पीढ़ी के कंधों पर खड़ी होती है?',
       readingGuides: [
         {
           citation: 'Vetter, P., & Newen, A. (2014) — Cognitive Penetration in Visual Perception',
@@ -602,6 +704,10 @@ const suite: CourseStudySuite = {
             'If you are afraid of snakes, a curled garden hose at dusk might briefly look like a snake before you even think about it. Vetter and Newen examine whether beliefs, moods, and expectations genuinely reach down to reshape early visual seeing, or only influence how we interpret what we see afterward.',
           deepInsight:
             'Vetter and Newen distinguish genuine cognitive penetration of early perceptual processing from post-perceptual judgment or attentional shifts, integrating top-down predictive feedback loops with neurophysiological evidence.',
+          simpleTakeawayHi:
+            'अगर आपको साँपों से डर लगता है, तो शाम के धुंधलके में पड़ा एक गोल मुड़ा हुआ बगीचे का पाइप भी सोचने से पहले ही पल भर के लिए साँप जैसा दिख सकता है। Vetter और Newen जांचते हैं कि क्या हमारे विश्वास, मूड और उम्मीदें सचमुच शुरुआती देखने की प्रक्रिया को नीचे आकर बदल देती हैं, या सिर्फ बाद में हमारे समझने के तरीके पर असर डालती हैं।',
+          deepInsightHi:
+            'Vetter और Newen शुरुआती संवेदी प्रोसेसिंग के वास्तविक संज्ञानात्मक भेदन (genuine cognitive penetration) को देखने के बाद के फैसले (post-perceptual judgment) या ध्यान बदलने (attentional shifts) से अलग करते हैं, और शीर्ष-से-नीचे के भविष्य कहने वाले फीडबैक लूप (top-down predictive feedback) को तंत्रिका-शारीरिक प्रमाणों के साथ जोड़ते हैं।',
         },
         {
           citation: 'Ratcliffe, M. (2008) — Phenomenology, Neuroscience, and Intersubjectivity',
@@ -609,6 +715,10 @@ const suite: CourseStudySuite = {
             'When you see a friend wince in pain, you do not have to run a logical deduction to guess she hurts—you perceive her distress right in her expression and posture. Ratcliffe brings philosophy and brain science together to show how understanding others begins in direct, embodied connection rather than detached mindreading.',
           deepInsight:
             'Ratcliffe challenges standard Theory-Theory and Simulation-Theory models of social cognition, drawing on phenomenological empathy and neuroscientific resonance to argue that primary intersubjectivity is perceptual and world-embedded.',
+          simpleTakeawayHi:
+            'जब आप किसी दोस्त को दर्द में चेहरा सिकोड़ते देखते हैं, तो आपको यह अंदाज़ा लगाने के लिए कोई तार्किक सूत्र नहीं चलाना पड़ता कि उसे तकलीफ हो रही है — आप उसकी पीड़ा सीधे उसके चेहरे और हावभाव में देख लेते हैं। Ratcliffe दर्शन और मस्तिष्क विज्ञान को साथ लाकर दिखाते हैं कि दूसरों को समझना अलग बैठकर दिमाग पढ़ने के बजाय सीधे देह-युक्त जुड़ाव से शुरू होता है।',
+          deepInsightHi:
+            'Ratcliffe सामाजिक संज्ञान के मानक Theory-Theory और Simulation-Theory मॉडलों को चुनौती देते हैं, और घटनाविज्ञान संबंधी सहानुभूति तथा तंत्रिका-वैज्ञानिक अनुगूँज का सहारा लेकर तर्क देते हैं कि प्राथमिक अंतर-व्यक्तिपरकता (primary intersubjectivity) प्रत्यक्ष, संवेदी और दुनिया से जुड़ी होती है।',
         },
         {
           citation: 'Arbib, M. A., & Rizzolatti, G. (1997) — Language Within Grasp',
@@ -616,6 +726,10 @@ const suite: CourseStudySuite = {
             'Why do people talk with their hands? Arbib and Rizzolatti suggest human speech evolved out of hand-and-grasping brain circuits. Neurons that fire both when you grab an object and when you watch someone else grab it created a shared action code that later scaled up into gestures and spoken language.',
           deepInsight:
             'The authors propose the Mirror System Hypothesis: Broca’s area evolved as an exaptation of primate premotor area F5’s hand-grasping mirror system, linking manual action recognition to protosign and compositional speech.',
+          simpleTakeawayHi:
+            'लोग बात करते समय हाथ क्यों हिलाते हैं? Arbib और Rizzolatti सुझाते हैं कि इंसान की बोली हाथ से चीज़ें पकड़ने वाले दिमाग के सर्किट से विकसित हुई है। वे neurons जो तब भी फायर होते हैं जब आप कोई चीज़ पकड़ते हैं और तब भी जब आप किसी और को पकड़ते देखते हैं, उन्होंने एक साझा क्रिया-कोड बनाया जो आगे चलकर इशारों और बोली जाने वाली भाषा में बदल गया।',
+          deepInsightHi:
+            'लेखक Mirror System Hypothesis रखते हैं: Broca का भाषा क्षेत्र प्राइमेट के premotor area F5 की हाथ-पकड़ने वाली मिरर प्रणाली के एक रूपांतरण (exaptation) के रूप में विकसित हुआ, जिसने हाथ की क्रिया की पहचान को आदि-संकेतों (protosign) और संयोजनात्मक वाणी से जोड़ा।',
         },
         {
           citation: 'Gallese, V. (2008) — Mirror Neurons and the Social Nature of Language',
@@ -623,6 +737,10 @@ const suite: CourseStudySuite = {
             'When you hear the word kick, your brain’s foot-movement areas quietly light up as if simulating the kick. Gallese argues that language is not an abstract code detached from the body; shared mirror mechanisms let speakers and listeners physically resonate with the same actions and meanings.',
           deepInsight:
             'Gallese advances embodied simulation theory in linguistics, showing how motor-somatosensory mirror circuits ground action semantics, syntax-motor parallels, and intersubjective attunement prior to explicit propositional inference.',
+          simpleTakeawayHi:
+            'जब आप ’लात मारना (kick)’ शब्द सुनते हैं, तो आपके दिमाग के पैर चलाने वाले हिस्से चुपचाप हल्के से जगमगा उठते हैं मानो उस क्रिया का अभ्यास कर रहे हों। Gallese तर्क देते हैं कि भाषा शरीर से कटा हुआ कोई अमूर्त कोड नहीं है; साझा मिरर तंत्र बोलने और सुनने वालों को शारीरिक रूप से उन्हीं क्रियाओं और अर्थों से जोड़ देते हैं।',
+          deepInsightHi:
+            'Gallese भाषाविज्ञान में embodied simulation सिद्धांत को आगे बढ़ाते हैं, और दिखाते हैं कि कैसे मोटर-सोमैटोसेंसरी मिरर सर्किट स्पष्ट तार्किक अनुमान से पहले ही क्रिया के अर्थ, वाक्य-विन्यास और गति के समानांतर संबंधों तथा आपसी तालमेल को आधार देते हैं।',
         },
         {
           citation: 'Seyfarth, R. M., & Cheney, D. L. (2018) — The Social Origins of Language',
@@ -630,6 +748,10 @@ const suite: CourseStudySuite = {
             'Wild baboons have rich social lives—tracking friendships, ranks, and alliances—even without words. Seyfarth and Cheney argue that before our ancestors ever spoke a sentence, primate social brains already organized complex mental thoughts about who did what to whom, giving language its evolutionary launchpad.',
           deepInsight:
             'Drawing on primate vocal communication and social cognition, Seyfarth and Cheney argue that structured social knowledge—tracking hierarchical triadic relationships—provided the pre-linguistic representational scaffolding for recursive syntax.',
+          simpleTakeawayHi:
+            'जंगली बबूनों का सामाजिक जीवन बहुत समृद्ध होता है — वे बिना शब्दों के भी दोस्ती, ओहदे और गठजोड़ का पूरा हिसाब रखते हैं। Seyfarth और Cheney तर्क देते हैं कि हमारे पूर्वजों के पहला वाक्य बोलने से बहुत पहले ही प्राइमेट के सामाजिक दिमागों में ’किसने किसके साथ क्या किया’ जैसे जटिल विचार व्यवस्थित थे, जिसने भाषा के लिए लॉन्चपैड तैयार किया।',
+          deepInsightHi:
+            'प्राइमेट के ध्वनि-संचार और सामाजिक संज्ञान के आधार पर Seyfarth और Cheney तर्क देते हैं कि पदानुक्रमित त्रि-पक्षीय संबंधों को ट्रैक करने वाले संरचित सामाजिक ज्ञान ने ही पुनरावर्ती वाक्य-विन्यास (recursive syntax) के लिए भाषा-पूर्व प्रतिनिधित्व का ढाँचा प्रदान किया।',
         },
         {
           citation: 'Tomasello, M. (1999) — The Cultural Origins of Human Cognition (Ch. 8)',
@@ -637,6 +759,10 @@ const suite: CourseStudySuite = {
             'No single human could invent a smartphone or even a stone axe from scratch in one lifetime, yet children inherit centuries of accumulated know-how through shared attention and imitation. Tomasello calls this the cultural ratchet effect—the uniquely human superpower that turns small inventions into lasting collective wisdom.',
           deepInsight:
             'Tomasello synthesizes biological adaptation for shared intentionality with ontogenetic cultural learning, explaining how cumulative cultural evolution (the ratchet effect) transforms modest primate cognition into uniquely human symbolic thinking.',
+          simpleTakeawayHi:
+            'कोई एक इंसान एक ही जीवनकाल में शुरू से स्मार्टफोन तो क्या पत्थर की कुल्हाड़ी भी नहीं बना सकता, फिर भी बच्चे साझा ध्यान और नकल के ज़रिए सदियों का संचित ज्ञान विरासत में पा लेते हैं। Tomasello इसे ’Cultural Ratchet Effect’ कहते हैं — वह अनोखी मानवीय शक्ति जो छोटे आविष्कारों को फिसलकर खोने के बजाय स्थायी सामूहिक समझ में बदल देती है।',
+          deepInsightHi:
+            'Tomasello साझा आशय (shared intentionality) के जैविक अनुकूलन को व्यक्तिगत जीवन में सांस्कृतिक सीखने (ontogenetic cultural learning) के साथ जोड़ते हैं, और समझाते हैं कि कैसे संचयी सांस्कृतिक विकास (the ratchet effect) साधारण प्राइमेट समझ को अनोखी मानवीय प्रतीकात्मक सोच में बदल देता है।',
         },
       ],
       concepts: [
@@ -644,6 +770,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Vetter & Newen (2014): Cognitive Penetration in Visual Perception & Predictive Cascades',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Jerry Fodor के क्लासिकल मॉडल में देखना एक बंद पनडुब्बी जैसा था: आँखों से प्रकाश अंदर जाता है और सबसे आखिर में जाकर ही आपके विचार उसे छूते हैं (Informational Encapsulation)। लेकिन Petra Vetter & Albert Newen (2014) न्यूरोसाइंस के सबूतों से दिखाते हैं कि आपके डर, उम्मीदें और भाषाई संदर्भ (’predictive coding’) शुरुआती दृश्य क्षेत्रों (जैसे V1) तक वापस संकेत भेजकर देखने के अनुभव को ही बदल सकते हैं!',
+          simpleDeepHi:
+            'Vetter & Newen बेहद सावधानी से यह फर्क करते हैं कि ’असली Cognitive Penetration’ सिर्फ तब होता है जब उच्च विचार खुद संवेदी प्रसंस्करण (early visual processing) को बदलें — न कि तब जब आप सिर्फ अपनी आँखों का ध्यान (attention) कहीं और मोड़ लें या देखने के बाद अलग फैसला (post-judgment bias) लें। वे न तो पूरी तरह बंद पनडुब्बी मानते हैं न सब कुछ घुला हुआ, बल्कि एक आंशिक रूप से स्वतंत्र multi-level cascade का मॉडल देते हैं।',
           layer1_whatIsIt:
             'In *"Varieties of Cognitive Penetration in Visual Perception"* (*Consciousness and Cognition* 27: 62–75, 2014), **Petra Vetter & Albert Newen** challenge strict **Fodorian Cognitive Impenetrability (`Informational Encapsulation`)** by marshaling neuroanatomical and psychophysical evidence that **top-down cognitive expectations, concepts, and contextual knowledge modulate early visual processing (`even down to primary visual cortex V1`)**—while proposing a **partially independent multi-level processing cascade** (`aligned with Predictive Coding`) so perception doesn’t simply dissolve into wishful thinking!',
           layer2_whyItMattersAndAnalogy:
@@ -661,6 +791,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Intersubjectivity, Embodied Simulation & Mirror-Neuron Language Origins (Ratcliffe 2008; Arbib & Rizzolatti 1997; Gallese 2008)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'हम दूसरों के मन को कैसे समझते हैं? पुराने सिद्धांत (’Theory-Theory’ और ’Simulation-Theory’) मानते थे कि दूसरों के मन त्वचा के पीछे बंद हैं और हम जासूस की तरह उनके हावभाव से अनुमान लगाते हैं। Matthew Ratcliffe (2008) इसे खारिज करते हैं कि हम सीधे सामने वाले के चेहरे और शरीर में उसकी खुशी या दर्द महसूस करते हैं (direct embodied intersubjectivity)। यहीं Arbib & Rizzolatti (1997) और Vittorio Gallese (2008) मिरर न्यूरॉन्स से दिखाते हैं कि जब आप किसी को काम करते देखते हैं या कोई क्रिया-शब्द (’kick’) सुनते हैं, तो आपका दिमाग शरीर के उन्हीं मोटर हिस्सों को चलाकर ’Embodied Simulation’ करता है।',
+          simpleDeepHi:
+            'Arbib और Rizzolatti के Mirror System Hypothesis के अनुसार बंदरों में हाथ से पकड़ने वाले क्षेत्र F5 से ही आगे चलकर मानव मस्तिष्क में भाषा का केंद्र (Broca’s area) विकसित हुआ; और Gallese के ’Neural Exploitation’ सिद्धांत के मुताबिक भाषा पुराने मोटर सर्किट का ही इस्तेमाल करके बोलने वाले और सुनने वाले के बीच अर्थ की सीधी गूँज पैदा करती है।',
           layer1_whatIsIt:
             'Uniting **Phenomenology** and **Social Neuroscience**, **Matthew Ratcliffe (2008)** dismantles detached **"Theory-Theory (`TT`) / Simulation-Theory (`ST`)"** accounts of other minds in favor of **direct embodied, second-personal perceptual intersubjectivity**—while **Arbib & Rizzolatti (1997)** and **Vittorio Gallese (2008)** discover its motor-neural backbone in **Area F5 / Broca’s Mirror Neurons**, proposing that human **language evolved out of manual action parity (`Language Within Grasp`)** and remains grounded in **Embodied Simulation (`Neural Exploitation Hypothesis`)**!',
           layer2_whyItMattersAndAnalogy:
@@ -678,6 +812,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Social Origins & Cumulative Cultural Ratchet Evolution (Seyfarth & Cheney 2018; Tomasello 1999)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'DSE 16 के समापन पर दो बड़े विकासवादी सिद्धांत आते हैं। पहला, बोत्सवाना के जंगली बबूनों के अध्ययन में Seyfarth & Cheney (2018) ने दिखाया कि जब शोधकर्ताओं ने स्पीकर से ऐसी नकली आवाज़ चलाई मानो कोई कम ओहदे वाली बबून किसी ऊँचे ओहदे वाली को धमका रही हो, तो पूरा झुंड हैरान रह गया! इससे साबित हुआ कि भाषा आने से पहले ही सामाजिक रिश्तों को क्रम में रखने की ’combinatorial’ क्षमता दिमाग में मौजूद थी।',
+          simpleDeepHi:
+            'दूसरा, Michael Tomasello (1999) दिखाते हैं कि इंसान चिंपैंजी से सबसे अलग करीब 9 महीने की उम्र में होते हैं, जब बच्चे में ’Shared Intentionality’ और Joint Attention (किसी चीज़ पर बड़ों के साथ मिलकर ध्यान देना) जागती है। इसी साझापन और नकल से ’Cultural Ratchet Effect’ चलता है — यानी ज्ञान पीछे खिसकने के बजाय हर पीढ़ी के साथ ऊपर चढ़ता जाता है, जिससे मानव संस्कृति और भाषा इतना विशाल रूप लेती है।',
           layer1_whatIsIt:
             'Closing **DSE 16**, **Robert Seyfarth & Dorothy Cheney (2018)** and **Michael Tomasello (1999)** anchor human language and unique cognition in **evolutionary sociality and culture**: **Seyfarth & Cheney’s** primate fieldwork proves **discrete, combinatorial, rule-governed *social cognition* preceded speech** (`providing pre-linguistic syntactic structure`), while **Tomasello’s** three-timescale framework (**phylogenetic, cultural-historical, ontogenetic**) explains how a single biological adaptation—**understanding conspecifics as intentional agents**—ignites **joint attention, imitative learning, and the cumulative Cultural Ratchet Effect**.',
           layer2_whyItMattersAndAnalogy:

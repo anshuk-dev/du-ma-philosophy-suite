@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Have you ever wondered why the electrical signals zipping through three pounds of brain tissue actually feel like something—why tasting mango feels sweet or stubbing a toe hurts? This course explores how modern philosophers and neuroscientists tackle that mystery. Rather than treating the mind like disembodied software, it asks why consciousness evolved in the first place, whether living cells or brain-wide electromagnetic fields help produce it, and whether only biological ’meat machines’—or future silicon computers too—could ever feel anything. Unit by unit, we move from the biological purpose of awareness, to physical candidates like field theories and cellular sentience, to what makes a sensory experience feel vivid and unified into one seamless inner world.',
+    simpleOverviewHi:
+      'क्या आपने कभी सोचा है कि तीन पाउंड के दिमाग के ऊतकों में दौड़ते बिजली के संकेतों से आखिर "महसूस" क्यों होता है—जैसे आम मीठा क्यों लगता है या पैर में चोट लगने पर दर्द क्यों होता है? यह कोर्स देखता है कि आधुनिक दार्शनिक और neuroscientists **consciousness** की इस पहेली को कैसे सुलझाते हैं। दिमाग को शरीर से कटे किसी कंप्यूटर सॉफ्टवेयर की तरह मानने के बजाय यह कोर्स पूछता है कि विकासवाद (evolution) में चेतना क्यों बनी, क्या जीवित कोशिकाएं या पूरे दिमाग में फैला electromagnetic field इसे जन्म देता है, और क्या सिर्फ जीवित "meat machines" ही महसूस कर सकती हैं या भविष्य के silicon computers भी? चार units में हम चेतना के जैविक काम से शुरू करके field theories, कोशिकीय संवेदनशीलता, **qualia** के स्वरूप और आखिर में **binding problem** व भाषा के जुड़ाव तक पहुंचते हैं।',
     whatIsIt:
       '**Contemporary Western Theories of Consciousness (`DU DSE 32`, Semester 3, 4 Credits, CBCS PHIL 416)** investigates the central frontier where philosophy of mind meets evolutionary biology, neurophysics, and cognitive neuroscience: **how do physical systems—from single cells and cortical electromagnetic fields to complex mammalian brains—generate subjective phenomenal experience (`what it is like`), why did evolution build consciousness, and could silicon AI ever possess it?** Moving past armchair dualism, **DSE 32** maps the contemporary scientific-philosophical landscape across **Seth & Bayne (2022)**, **Fitch, Allen & Roskies (2025)**, **Klein & Barron (2025)**, **McFadden (2023)**, **Reber & Baluška (2021)**, **Ned Block (2025)**, **Nicholas Humphrey (2025)**, **Mostyn Jones (2019)**, **Jonathan J. Winters (2021)**, **Antti Revonsuo (1999)**, and **Jeremy I. Skipper (2022)**.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Maps contemporary theories of consciousness (**Seth & Bayne 2022**) alongside evolutionary accounts of why consciousness exists (**Fitch, Allen & Roskies 2025**; **Klein & Barron 2025**), while framing **Electromagnetic, Resonance (`Hunt & Schooler 2019`), and Cellular Basis** hypotheses.',
       simpleIntro:
         'Why did nature bother making us conscious instead of leaving us as clever autopilots? Think of driving home on a familiar road without remembering the turns, versus suddenly braking when a child chases a ball. This unit asks what job awareness actually performs for living creatures. We map out the leading scientific theories of consciousness, explore how evolution may have built a simplified ’user interface’ so animals can navigate complex worlds quickly, and look at physical proposals—like shared electrical rhythms—that might tie scattered brain activity together into one helpful guide for action.',
+      simpleIntroHi:
+        'प्रकृति ने हमें सिर्फ तेज, बिना महसूस करने वाले autopilots बनाने के बजाय हमें conscious यानी सचेत क्यों बनाया? ज़रा सोचिए: जाने-पहचाने रास्ते पर बिना याद रखे गाड़ी चलाते जाना, और अचानक किसी बच्चे के सड़क पर आने पर तुरंत ब्रेक मारने के बीच कितना बड़ा फर्क है। इस unit में हम पूछते हैं कि जीवित प्राणियों के लिए जागरूकता असल में क्या काम करती है—हम आज के प्रमुख वैज्ञानिक सिद्धांतों का नक्शा बनाते हैं, समझते हैं कि विकासवाद ने तेज़ फैसले लेने के लिए एक "phenomenal interface" या dashboard कैसे बनाया, और दिमाग में एकजुटता लाने वाले EM व resonance जैसे भौतिक प्रस्तावों को देखते हैं।',
       readingGuides: [
         {
           citation: 'Fitch, Allen & Roskies (2025); Seth & Bayne (2022); Klein & Barron (2025)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Seth and Bayne sort today’s main brain theories of consciousness into clear families. Fitch, Allen, and Roskies ask why awareness evolved, like how pain makes an animal learn and avoid danger instead of reacting blindly. Klein and Barron add that simple awareness works like a dashboard, turning messy body and world signals into one quick picture for survival.',
           deepInsight:
             'Seth and Bayne contrast global workspace, higher-order, integrated information, and predictive-processing frameworks by their empirical predictions. Fitch et al. challenge epiphenomenalism by linking phenomenal valence to flexible behavioral control, while Klein and Barron’s phenomenal interface theory locates basal sentience in midbrain action-selection architectures rather than strictly human neocortical circuits.',
+          simpleTakeawayHi:
+            'Seth और Bayne आज के मुख्य मस्तिष्क-आधारित चेतना सिद्धांतों को साफ परिवारों में बांटते हैं। Fitch, Allen और Roskies पूछते हैं कि चेतना क्यों विकसित हुई—जैसे दर्द किसी जानवर को सिर्फ रोबोट की तरह हाथ हटाने के बजाय खतरे को याद रखकर सीखने में मदद करता है। Klein और Barron जोड़ते हैं कि शुरुआती जागरूकता एक dashboard की तरह काम करती है जो शरीर और दुनिया के बिखरे संकेतों को जीवित रहने के लिए एक आसान तस्वीर में बदल देती है।',
+          deepInsightHi:
+            'Seth और Bayne Global Workspace, Higher-Order, Integrated Information और Predictive-Processing ढांचों की तुलना उनके वैज्ञानिक पूर्वानुमानों के आधार पर करते हैं। Fitch et al. अनुभव की सुखद-दुखद तीव्रता (valence) को लचीले व्यवहार नियंत्रण से जोड़कर epiphenomenalism को चुनौती देते हैं, जबकि Klein और Barron की phenomenal interface theory बुनियादी संवेदनशीलता को सिर्फ मानव neocortex के बजाय midbrain के action-selection तंत्र में खोजती है।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Seth & Bayne (2022): Taxonomy of Contemporary Theories of Consciousness',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Anil K. Seth और Tim Bayne (2022) चेतना के मुख्य वैज्ञानिक सिद्धांतों को चार बड़े परिवारों में समझाते हैं। मान लीजिए चार इंजीनियर एक एयरपोर्ट कंट्रोल टावर देखकर बता रहे हैं कि स्क्रीन क्यों चमकती है: **GNWT** (Global Neuronal Workspace Theory) सबको खबर भेजने वाले लाउडस्पीकर की बात करता है, **IIT** (Integrated Information Theory) सभी हिस्सों के आपसी जुड़ाव (`Φ`) को नापता है, **HOT** (Higher-Order Theories) सोच के ऊपर सोच पर जोर देता है, और **RPT/PP** दिमाग द्वारा दुनिया का अनुमान लगाने पर।',
+          simpleDeepHi:
+            'Seth और Bayne *creature consciousness* (जाग्रत प्राणी होना) बनाम *state consciousness*, तथा **P-consciousness** (जैसा अनुभव भीतर से लगता है) बनाम **A-consciousness** (सोच-बोलने के लिए जानकारी उपलब्ध होना) के बीच स्पष्ट फर्क करते हैं। वे यह भी समझाते हैं कि कैसे ये सिद्धांत David Chalmers की "Hard Problem" और Seth की "Real Problem" (अनुभव के पैटर्न को तंत्रिकाओं से जोड़ना) को हल करने की कोशिश करते हैं।',
           layer1_whatIsIt:
             'In *"Theories of Consciousness"* (`Nature Reviews Neuroscience 2022`), **Anil K. Seth & Tim Bayne** organize rival empirical-philosophical accounts of consciousness around **four major families—Global Neuronal Workspace Theory (`GNWT`), Integrated Information Theory (`IIT`), Higher-Order Theories (`HOT`), and Re-entry / Predictive Processing (`RPT/PP`)**—showing how each answers distinct questions about **phenomenal character (`what it is like`), functional access, and neural markers**.',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Fitch, Allen & Roskies (2025) & Klein & Barron (2025): Evolutionary Function & Phenomenal Interface',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'W. T. Fitch, Colin Allen और Adina Roskies (2025) तथा Colin Klein और Andrew Barron (2025) **epiphenomenalism** (यह विचार कि चेतना सिर्फ इंजन के धुएं की तरह बेकार उप-उत्पाद है) को खारिज करते हैं। एक चलती पनडुब्बी के बारे में सोचिए जिसे एक ही समय में कम बैटरी, सामने शार्क और पानी की धारा सब संभालना हो—तयशुदा रिफ्लेक्स टकरा जाएंगे! इसलिए विकासवाद ने जीवों को एक **Phenomenal Interface** (रंग, दर्द, डर वाला सरल dashboard) दिया ताकि वे लचीले फैसले ले सकें।',
+          simpleDeepHi:
+            'चूंकि मस्तिष्क बहुत ज़्यादा ऊर्जा खर्च करता है, इसलिए प्राकृतिक चयन ने चेतना को तभी बचाए रखा जब वह जीव की **fitness** बढ़ाती हो। Klein और Barron दिखाते हैं कि यह **Phenomenal Interface** एक "common currency" (जैसे प्यास बनाम डर के बीच तुलना करने वाली भावना) और एक **egocentric perspective** देता है जो गतिशील जानवरों के लिए multi-objective action selection को संभव बनाता है।',
           layer1_whatIsIt:
             'In *Phil. Trans. R. Soc. B* (`2025`), **W. T. Fitch, Colin Allen & Adina L. Roskies** (*"The Evolutionary Functions of Consciousness"*) and **Colin Klein & Andrew B. Barron** (*"Phenomenal Interface Theory: A Model for Basal Consciousness"*) reject **epiphenomenalism**—arguing that consciousness is a **metabolically costly biological adaptation** evolved in mobile animals to solve **multi-objective action selection, serial credit assignment, and unified behavioral coordination**.',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'EM, Resonance (Hunt & Schooler 2019) & Cellular Basis Themes: Physical Candidates for Functional Unity',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Unit 1 के तीन गैर-पारंपरिक भौतिक सिद्धांत पूछते हैं कि अलग-अलग हिस्से एक साथ कैसे जुड़ते हैं? जैसे एक ऑर्केस्ट्रा में 100 संगीतकार तालमेल में कैसे बजते हैं: या तो हवा की एक साझा ध्वनि-तरंग से (**EM Theory**), या एक जैसी लय में साथ कंपन करने से (**Resonance Theory**, Hunt & Schooler 2019), या फिर हर वादक के अंदर अपनी बुनियादी समझ होने से (**Cellular Basis of Consciousness**, CBC)।',
+          simpleDeepHi:
+            'मानक GNWT और IIT से आगे जाते हुए, **EM Theory** दिमाग के आयनिक करंट से बने विद्युत-चुंबकीय क्षेत्र को एकीकृत माध्यम मानती है। **Resonance Theory** साझा phase-locked दोलनों के ज़रिए "combination problem" को सुलझाने की कोशिश करती है, जबकि **CBC** जागरूकता की जड़ को सीधे एकल जीवित कोशिकाओं तक ले जाती है।',
           layer1_whatIsIt:
             'Unit 1’s three official topic pillars—**Electromagnetic (`EM`) Theory**, **Resonance Theory (`Hunt & Schooler 2019`)**, and **Cellular Basis of Consciousness (`CBC`)**—propose **non-standard physical mechanisms** explaining *how* nature achieves functional integration and phenomenal presence across scales (`from single biological cells to whole-brain oscillating fields`), bridging **Unit 1’s evolutionary role** straight into **Unit 2’s biological models**.',
           layer2_whyItMattersAndAnalogy:
@@ -214,6 +234,8 @@ const suite: CourseStudySuite = {
         'Examines substrate-grounded biological theories of consciousness: **Johnjoe McFadden’s (2023)** *CEMI field theory*, **Reber & Baluška’s (2021)** *Cellular Basis of Consciousness (CBC)* on sentience, and **Ned Block’s (2025)** *“Can only meat machines be conscious?”* (`paired with Anil Seth 2025`).',
       simpleIntro:
         'Could a laptop made of silicon ever feel genuine joy, or does real consciousness depend on living, wet biology? When you look at a tiny single-celled organism swimming toward food and away from toxins, it already seems to sense and respond to its world. This unit steps outside standard computer metaphors to examine theories grounded directly in biology and physics. We ask whether consciousness lives in the brain’s shared electromagnetic waves, whether even single cells carry a spark of basic awareness, and why some thinkers argue only living ’meat machines’ can truly feel.',
+      simpleIntroHi:
+        'क्या सिलिकॉन से बना कोई लैपटॉप कभी सच्ची खुशी महसूस कर सकता है, या असली चेतना के लिए जीवित, गीली biology ज़रूरी है? जब आप एक छोटी एक-कोशिकीय अमीबा को भोजन की ओर बढ़ते और ज़हर से दूर भागते देखते हैं, तो लगता है वह अपनी दुनिया को किसी बुनियादी स्तर पर महसूस कर रही है। यह unit कंप्यूटर की तुलना को छोड़कर सीधे जीवविज्ञान और भौतिकी पर टिके सिद्धांतों की जांच करता है: क्या चेतना दिमाग की साझा विद्युत-चुंबकीय तरंगों में बसती है, क्या एक कोशिका में भी बुनियादी एहसास होता है, और कुछ विचारक क्यों मानते हैं कि सिर्फ जीवित "meat machines" ही सच में महसूस कर सकती हैं।',
       readingGuides: [
         {
           citation: 'McFadden (2023); Reber & Baluška (2021); Block (2025)',
@@ -221,6 +243,10 @@ const suite: CourseStudySuite = {
             'McFadden argues that thoughts feel unified because neurons broadcast into one shared electromagnetic field—much like radio stations filling the same air. Reber and Baluška suggest basic awareness begins in single living cells adapting to stress. Block then asks whether conscious feelings require living biological tissues rather than pure silicon computer code.',
           deepInsight:
             'McFadden’s CEMI field theory seeks to solve the neural binding problem via field-level integration influencing motor firing. Reber and Baluška’s Cellular Basis of Consciousness pushes sentience down to prokaryotic homeostasis, while Block weighs biological naturalism against computational functionalism by examining substrate-level metabolic and electrochemical constraints on phenomenal realization.',
+          simpleTakeawayHi:
+            'McFadden कहते हैं कि हमारे विचार एक जुड़े हुए लगते हैं क्योंकि न्यूरॉन्स एक साझा electromagnetic field में संकेत भेजते हैं—जैसे हवा में गूंजती रेडियो तरंगें। Reber और Baluška सुझाव देते हैं कि बुनियादी जागरूकता की शुरुआत अकेली जीवित कोशिकाओं के माहौल से तालमेल बिठाने में ही हो जाती है। वहीं Ned Block पूछते हैं कि क्या अनुभव करने के लिए शुद्ध सिलिकॉन कंप्यूटर कोड के बजाय जीवित जैविक ऊतक ज़रूरी हैं।',
+          deepInsightHi:
+            'McFadden की **CEMI field theory** तंत्रिकाओं के जुड़ने की समस्या (binding problem) को field-level integration और motor firing पर पड़ने वाले प्रभाव से हल करना चाहती है। Reber और Baluška का **Cellular Basis of Consciousness** संवेदनशीलता को प्रोकैरियोटिक homeostasis तक नीचे ले जाता है, जबकि Block जैविक उपापचयी (metabolic) और विद्युत-रासायनिक शर्तों को परखकर **biological naturalism** बनाम **computational functionalism** की बहस को तौलते हैं।',
         },
       ],
       concepts: [
@@ -228,6 +254,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Johnjoe McFadden (2023): Conscious Electromagnetic Information (CEMI) Field Theory',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Johnjoe McFadden (2023) अपनी **CEMI (Conscious Electromagnetic Information) Field Theory** में कहते हैं कि चेतना ठोस न्यूरॉन्स के अलग-अलग तारों में नहीं, बल्कि दिमाग के साझा **electromagnetic (EM) field** में होती है। आपके लैपटॉप में इंजीनियर हर तार को अलग-थलग रखते हैं ताकि करंट बगल के तार को प्रभावित न करे—लेकिन जीवित दिमाग में न्यूरॉन्स अपने चारों तरफ एक निरंतर EM फील्ड में जानकारी डालते हैं जो सबको एक अनुभव में जोड़ देता है।',
+          simpleDeepHi:
+            'McFadden तंत्रिका पदार्थ के बिखरे संकेतों (discrete spikes) और अनुभव की अखंड एकता (**binding**) के बीच के अंतर को **EM field** से भरते हैं। खास बात यह है कि यह फील्ड सिर्फ एक निष्क्रिय छाया नहीं है, बल्कि **ephaptic coupling** के ज़रिए वापस न्यूरॉन्स की फायरिंग और मोटर एक्शन को भी प्रभावित करता है—जो कि शील्डेड सिलिकॉन चिप्स में नहीं होता।',
           layer1_whatIsIt:
             'In *"Consciousness: Matter or EMF?"* (`Frontiers in Human Neuroscience 2023`), **Johnjoe McFadden** argues that consciousness is **not** located in solid neuronal matter (`separate axons and synapses`)—instead, consciousness **is** the brain’s **spatially integrated endogenous electromagnetic (`EM`) field**, which pools distributed electrical spikes instantly and feeds back causally onto cortical firing (`CEMI Field Theory`).',
           layer2_whyItMattersAndAnalogy:
@@ -245,6 +275,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Reber & Baluška (2021): Cellular Basis of Consciousness (CBC) & Basal Sentience',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Arthur S. Reber और František Baluška (2021) अपनी **Cellular Basis of Consciousness (CBC)** थ्योरी में उस सोच ("neuro-chauvinism") को चुनौती देते हैं जो कहती है कि चेतना सिर्फ बड़े दिमाग वाले जीवों में आई। एक छोटे से अमीबा या बैक्टीरिया को देखिए जो पोषण की ओर जाता है और खतरे से बचता है—उनके मुताबिक सबसे पहली जीवित कोशिकाओं में ही माहौल के प्रति बुनियादी अच्छा-बुरा एहसास (**basal sentience**) पैदा हो गया था।',
+          simpleDeepHi:
+            'Reber और Baluška मानव के भाषाई आत्म-चिंतन से **basal sentience** को अलग रखते हैं। प्रोकैरियोटिक कोशिकाओं की उत्तेजक झिल्लियां (excitable membranes) और साइटोस्केलेटन उन्हें अनुभव की क्षमता देते हैं—जिससे चेतना जीवन (biopsychism) के साथ जुड़ती है, न कि निर्जीव पत्थरों (panpsychism) या कंप्यूटर AI के साथ।',
           layer1_whatIsIt:
             'In *"Cognition in Some Surprising Places"* (`BBRC 2021`), **Arthur S. Reber & František Baluška** defend the **Cellular Basis of Consciousness (`CBC`)** model: **sentience (`basic valenced felt awareness of environment`) originated with the very first living prokaryotic cells**, meaning single-celled organisms (`bacteria, amoebae, Paramecia`) already possess basal subjective sentience rather than consciousness waiting passively for large vertebrate brains!',
           layer2_whyItMattersAndAnalogy:
@@ -262,6 +296,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Ned Block (2025) & Anil Seth (2025): “Meat Machines”, Biological Naturalism vs. Computational Functionalism',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'AI के दौर का सबसे बड़ा सवाल Ned Block (2025) और Anil Seth (2025) उठाते हैं: "क्या केवल Meat Machines (जीवित शरीर) ही conscious हो सकती हैं?" मान लीजिए इंजीनियर मौसम का एक शानदार कंप्यूटर सिमुलेशन बनाएं जिसमें आभासी बादल और बारिश 100% सटीक हों—फिर भी वह कंप्यूटर भीगेगा नहीं! इसी तरह Block व Seth पूछते हैं कि क्या चेतना का सिमुलेशन चलाना सच में महसूस करने के बराबर है।',
+          simpleDeepHi:
+            'Block **Computational Functionalism** (सही एल्गोरिदम किसी भी चीज़ पर चले, तो चेतना आ जाएगी) और **Biological Naturalism** (अनुभव के लिए जीवित कोशिकाओं की विशिष्ट विद्युत-रासायनिक व metabolic भौतिकी ज़रूरी है) के बीच टकराव दिखाते हैं। Seth के साथ मिलकर वे तर्क देते हैं कि जब तक चेतना **living autopoietic** प्रक्रियाओं से जुड़ी है, तब तक शुद्ध डिजिटल AI केवल सचेत होने का नाटक या simulation होगा।',
           layer1_whatIsIt:
             'In *"Can Only Meat Machines Be Conscious?"* (`Trends in Cognitive Sciences 2025`), **Ned Block** confronts the defining question of the AI era—whether **silicon computers running consciousness-like algorithms (`GNWT, attention, predictive architectures`) can be genuinely conscious**—exposing a deep clash between **Computational Functionalism** (`substrate neutrality`) and **Subcomputational Biological Realism (`“meat realism”`)**, closely echoed by **Anil K. Seth’s (2025)** *Biological Naturalism* (`BBS`, Suggested Reading).',
           layer2_whyItMattersAndAnalogy:
@@ -367,6 +405,8 @@ const suite: CourseStudySuite = {
         'Probes the qualitative texture of consciousness (**qualia**), why sensory loops feel like something (**Humphrey 2025**), whether qualia are **neuroelectrical rather than computational (`Jones 2019`)**, and how **spatiotemporal causal geometry (`Winters 2021` TICL; `Pang et al. 2023`)** constrains phenomenality.',
       simpleIntro:
         'Pause and notice the warmth of a teacup or the sharp ring of an alarm. Psychologists call these raw felt qualities ’qualia’—the private ’what-it-is-like’ side of experience. Why do we have these vivid feelings instead of just silent information processing? This unit zooms in on the texture of experience itself. We trace how ancient sensory loops may have evolved into an inner theater of feelings, examine evidence that sensory qualia come from living electrical activity rather than abstract calculations, and explore how overlapping brain signals across time could create a rich inner landscape.',
+      simpleIntroHi:
+        'ज़रा रुकिए और चाय के गर्म कप की गर्माहट या अलार्म की तीखी आवाज़ को महसूस कीजिए। दार्शनिक इन कच्चे, महसूस किए जाने वाले गुणों को **qualia** कहते हैं—अनुभव का वह निजी रूप कि भीतर से कोई चीज "कैसी लगती है"। हमारे भीतर सूचना की प्रक्रिया के साथ ये रंगीन भावनाएं आखिर क्यों होती हैं? इस unit में हम अनुभव की बनावट के करीब जाते हैं: प्राचीन संवेदी चक्र कैसे भावनाओं का आंतरिक रंगमंच बने, क्या रंग और दर्द दिमाग की बिजली से आते हैं या गणना से, और समय के साथ जुड़ते मस्तिष्क संकेत कैसे एक भीतर का परिदृश्य बनाते हैं।',
       readingGuides: [
         {
           citation: 'Humphrey (2025); Jones (2019); Winters (2021)',
@@ -374,6 +414,10 @@ const suite: CourseStudySuite = {
             'Humphrey explains that feelings began when early animals turned outward reactions into internal feedback loops—like feeling pain ’in’ a finger rather than just pulling away. Jones argues sensory qualities come from actual electrical fields in brain tissue, not abstract math. Winters maps awareness onto shifting, overlapping waves of brain activity over time.',
           deepInsight:
             'Humphrey develops his ipsundrum model of privatized sensory loops to explain phenomenal subjectivity within evolutionary boundaries. Jones marshals neurophysiological data against pure computationalism in favor of neuroelectrical field realism, while Winters’ Temporally-Integrated Causality Landscape (TICL) bridges IIT-style causal integration with the spatial-temporal geometry of ongoing phenomenology.',
+          simpleTakeawayHi:
+            'Humphrey समझाते हैं कि एहसास तब शुरू हुए जब शुरुआती जानवरों ने बाहरी प्रतिक्रियाओं को अंदरूनी फीडबैक लूप में बदल दिया—जैसे सिर्फ उंगली खींचने के बजाय उंगली में दर्द "महसूस" करना। Jones तर्क देते हैं कि संवेदनाएं अमूर्त गणित से नहीं बल्कि मस्तिष्क के ऊतकों के वास्तविक विद्युत क्षेत्रों से आती हैं। Winters जागरूकता को समय के साथ बदलती, एक-दूसरे पर चढ़ती मस्तिष्क सक्रियता की लहरों से जोड़ते हैं।',
+          deepInsightHi:
+            'Humphrey विकासवाद की सीमाओं के भीतर विषयनिष्ठ अनुभव समझाने के लिए निजी संवेदी लूप्स का **ipsundrum** मॉडल देते हैं। Jones शुद्ध संगणनावाद के खिलाफ neuroelectrical field realism के पक्ष में न्यूरोफिजियोलॉजिकल सबूत जुटाते हैं, जबकि Winters का **Temporally-Integrated Causality Landscape (TICL)** IIT के कार्य-कारण एकीकरण को चलते हुए अनुभव की स्थान-काल ज्यामिति से जोड़ता है।',
         },
       ],
       concepts: [
@@ -381,6 +425,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Nicholas Humphrey (2025): Scope, Limits & the Evolved Sensory Loop (Ipsundrum)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Nicholas Humphrey (2025) क्लीनिकल **blindsight** के उदाहरण से समझाते हैं कि बिना महसूस किए "देखना" और सचेत अनुभव (**phenomenal consciousness**) दो अलग चीजें हैं। उनके प्रसिद्ध मरीज DB ने अपने अंधे हिस्से में चमकती रोशनी की तरफ बिल्कुल सही उंगली उठाई, लेकिन कसम खाई कि "मुझे कुछ भी दिखाई नहीं दे रहा!"—इसका मतलब है कि देखने की गणना के साथ जब प्राचीन शरीर-संवेदी प्रतिक्रिया शरीर के भीतर एक बंद चक्र (**ipsundrum**) बनाती है, तभी अनुभव की चमक पैदा होती है।',
+          simpleDeepHi:
+            'Humphrey बाहरी दुनिया को ट्रैक करने वाले वस्तुनिष्ठ **perception** और शरीर की सतह पर होने वाले व्यक्तिपरक **sensation** के बीच फर्क करते हैं। विकासवाद में जब रक्षात्मक प्रतिक्रियाएं (जैसे घाव से उंगली हटाना) निजी बनकर मस्तिष्क के भीतर ही गूंजने (**ipsundrum** loop) लगीं, तो "यहाँ कुछ हो रहा है और यह मेरे लिए मायने रखता है" वाली **phenomenal presence** पैदा हुई।',
           layer1_whatIsIt:
             'In *"Phenomenal Consciousness: Its Scope and Limits"* (`Phil. Trans. R. Soc. B 2025`), **Nicholas Humphrey** uses clinical **blindsight** (`accurately guessing unseen shapes without felt visual awareness`) to separate cold unconscious perception from **phenomenal consciousness**—proposing that phenomenal *"glow"* evolved when ancient sensory-motor reflex loops **folded inward upon themselves (`the ipsundrum`)**, creating self-sustaining subjective presence that makes experiences **matter** to the animal.',
           layer2_whyItMattersAndAnalogy:
@@ -398,6 +446,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Mostyn Jones (2019): Perceptual Qualia Are Neuroelectrical, Not Computational',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Mostyn Jones (2019) **computational functionalism** को चुनौती देते हुए कहते हैं कि रंग, आवाज़ और दर्द जैसे **perceptual qualia** अमूर्त गणना से नहीं, बल्कि दिमाग के स्थानीय **neuroelectrical / electromagnetic** राज्यों से पैदा होते हैं। जैसे दो रेडियो में एक ही सिम्फनी की डिजिटल फाइल हो, लेकिन एक बंद मेमोरी स्टिक में चुप रहे और दूसरा तांबे के कॉइल हिलाकर आवाज़ निकाले—समान सूचना के बजाय वास्तविक भौतिक विद्युत क्रिया ही असली अंतर पैदा करती है।',
+          simpleDeepHi:
+            'Jones चार वैज्ञानिक सबूत पेश करते हैं: मस्तिष्क के खास हिस्सों में हल्का बिजली का करंट (microstimulation) देने से सीधे रंग या दर्द पैदा होना, छोटा दिमाग (cerebellum) जिसमें बहुत न्यूरॉन्स और गणना है पर कोई सचेत qualia नहीं, और blindsight के मामले—जो साबित करते हैं कि qualia अमूर्त सॉफ्टवेयर के बजाय स्थानीय विद्युत-चुंबकीय गतिशीलता से जुड़े हैं।',
           layer1_whatIsIt:
             'In *"Growing Evidence That Perceptual Qualia Are Neuroelectrical Not Computational"* (`Journal of Consciousness Studies 2019`), **Mostyn Jones** marshals neuroscientific evidence against **computational functionalism**—arguing that **perceptual qualia (`colors, sounds, pains`) are strictly identical with localized neuroelectrical / electromagnetic states in sensory cortex**, not abstract software computations or symbolic representations.',
           layer2_whyItMattersAndAnalogy:
@@ -415,6 +467,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Jonathan J. Winters (2021): The Temporally-Integrated Causality Landscape (TICL) & Physical Geometry',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Jonathan J. Winters (2021) **TICL (Temporally-Integrated Causality Landscape)** के ज़रिए **GNWT** (पूरे दिमाग का प्रसारण) और **IIT** (स्थानीय एकीकरण `Φ`) के झगड़े को सुलझाते हैं। मान लीजिए आप रात में हवाई जहाज से एक शहर देख रहे हैं: IIT सिर्फ चमकदार सिटी-सेंटर पर ज़ूम करता है और बाकी शहर को काट देता है, जबकि TICL पूरे फैले हुए शहर को एक शांत "पृष्ठभूमि" मानता है जिसके भीतर चमकते हुए उप-क्षेत्र (contents) उभरते हैं।',
+          simpleDeepHi:
+            'Winters IIT के कड़े *exclusion axiom* को छोड़कर एक बड़े एकीकृत **System** (जो अनुभव की पृष्ठभूमि/space बनाता है) और उसके अंदर मौजूद उच्च-एकीकृत **nested Subsystems** (जो ध्यान की खास वस्तुएं बनाते हैं) में अंतर करते हैं। समय के साथ इनके कार्य-कारण प्रभाव (**Temporally-Integrated Causality**) की ज्यामिति हमारी वास्तविक चेतना के अनुभव से सीधे मेल खाती है।',
           layer1_whatIsIt:
             'In *"The Temporally-Integrated Causality Landscape: Reconciling Neuroscientific Theories with the Phenomenology of Consciousness"* (`Frontiers in Human Neuroscience 2021`), **Jonathan J. Winters** proposes **TICL**—a unified neuroscientific framework modeling **conscious experience as a dynamic, bounded physical system whose internal subsystems possess higher *temporally-integrated causality* than surrounding neural noise**, bridging **IIT, GNWT**, and **geometric/topological constraints (`Pang et al. 2023`; `Prentner 2019`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -519,6 +575,8 @@ const suite: CourseStudySuite = {
         'Explores how distributed neural networks produce one **unified conscious scene** (**Revonsuo 1999**), confronts **the Combination & Boundary Problems (`Chalmers 2016`; `Gómez-Emilsson & Percy 2023`; `Fekete et al. 2016`)**, and asks whether consciousness possesses a **language** via **Jeremy I. Skipper (2022)**.',
       simpleIntro:
         'Right now you can see a friend’s face, hear their voice, and smell coffee all as one single moment, even though your eyes, ears, and nose send signals to completely different parts of your brain. How does the brain stitch those separate pieces into one unbroken scene—and how does inner speech fit into that picture? This unit investigates the ’binding problem’ and the unity of consciousness. We look at how the brain builds a seamless world-simulation, why combining tiny conscious parts into one big mind is so puzzling, and how distributed language networks shape our inner voice.',
+      simpleIntroHi:
+        'ठीक इसी वक्त आप अपने दोस्त का चेहरा देख सकते हैं, उसकी आवाज़ सुन सकते हैं और कॉफी की खुशबू ले सकते हैं—सब एक ही पल में, जबकि आपकी आंखें, कान और नाक दिमाग के बिल्कुल अलग-अलग हिस्सों को संकेत भेजते हैं। आखिर दिमाग इन बिखरे हुए टुकड़ों को एक अखंड दृश्य में कैसे सिलता है, और हमारे मन में चलने वाली "अंदरूनी आवाज़" (inner speech) इसमें कहाँ फिट होती है? इस आखिरी unit में हम **binding problem** और चेतना की एकता की जांच करते हैं: दिमाग कैसे एक विश्व-सिमुलेशन बनाता है, छोटे हिस्सों को जोड़कर एक बड़ा मन बनाना इतना पहेलीदार क्यों है, और फैले हुए भाषा नेटवर्क हमारी चेतना को कैसे आकार देते हैं।',
       readingGuides: [
         {
           citation: 'Revonsuo (1999); Skipper (2022)',
@@ -526,6 +584,10 @@ const suite: CourseStudySuite = {
             'Revonsuo compares consciousness to a virtual-reality simulator: different brain areas process color, motion, and sound separately, yet bind them into one continuous world we seem to inhabit. Skipper shows that inner speech and language are not locked in one tiny brain spot; they arise across wide networks linking body, prediction, and context.',
           deepInsight:
             'Revonsuo distinguishes neurobiological feature-binding from phenomenal unity, arguing that consciousness operates as an internal world-simulation whose failures appear in dreams and agnosias. Skipper challenges classical Broca-Wernicke localizationism, proposing a distributed, predictive neurobiology of language that illuminates how linguistic inner experience integrates with broader conscious awareness.',
+          simpleTakeawayHi:
+            'Revonsuo चेतना की तुलना एक virtual-reality simulator से करते हैं: दिमाग के अलग हिस्से रंग, गति और आवाज़ को अलग से पढ़ते हैं, लेकिन उन्हें एक ऐसे लगातार चलने वाले संसार में जोड़ देते हैं जिसमें हम रहते हुए महसूस करते हैं। Skipper दिखाते हैं कि अंदरूनी आवाज़ और भाषा दिमाग के किसी एक छोटे कोने में बंद नहीं हैं, बल्कि शरीर, अनुमान और संदर्भ को जोड़ने वाले बड़े नेटवर्क से पैदा होती हैं।',
+          deepInsightHi:
+            'Revonsuo न्यूरोबायोलॉजिकल feature-binding और **phenomenal unity** के बीच फर्क करते हैं, और तर्क देते हैं कि चेतना एक आंतरिक **world-simulation** की तरह काम करती है जिसकी गड़बड़ियाँ सपनों और agnosias में दिखती हैं। Skipper पारंपरिक Broca–Wernicke स्थानीयकरण को चुनौती देकर भाषा की एक वितरित, predictive neurobiology पेश करते हैं जो दिखाती है कि भाषायी अनुभव व्यापक सचेत जागरूकता से कैसे जुड़ता है।',
         },
       ],
       concepts: [
@@ -533,6 +595,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Antti Revonsuo (1999): Neural Binding vs. Phenomenal Unity & the World-Simulation Metaphor',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Antti Revonsuo (1999) **Binding Problem** को दो हिस्सों में बांटते हैं: एक तरफ दिमाग के अलग कमरे हैं (V4 रंग देखता है, MT गति, और दूसरा हिस्सा आवाज़ सुनता है) जो आपस में तार जोड़कर तालमेल बिठाते हैं (**neural binding**); लेकिन असली जादू यह है कि हमें तार नहीं बल्कि एक लुढ़कती हुई लाल गेंद की पूरी, जीवंत तस्वीर (**phenomenal unity**) दिखती है—मानो दिमाग भीतर एक virtual reality **world-simulation** चला रहा हो।',
+          simpleDeepHi:
+            'Revonsuo दिखाते हैं कि न्यूरॉन्स के एक साथ चमकने (gamma synchrony) जैसा समयबद्ध जुड़ाव सिर्फ जानकारी को टैग कर सकता है, लेकिन वह अपने आप **phenomenal unity** की व्याख्या नहीं करता। सपने और दृश्य विकार (agnosias) साबित करते हैं कि चेतना एक सजीव, स्थानिक और शारीरिक रूप से केंद्रित जैविक विश्व-सिमुलेशन है जिसे केवल बाहरी समय-तालमेल तक सीमित नहीं किया जा सकता।',
           layer1_whatIsIt:
             'In *"Binding and the Phenomenal Unity of Consciousness"* (`Consciousness and Cognition 1999`), **Antti Revonsuo** sharpens the **Binding Problem** into two distinct challenges: **(1) Neural/Functional Binding** (`how scattered cortical areas V4 color, MT motion, and auditory cortex coordinate signals`) versus **(2) Phenomenal Unity** (`how all those separate signals compose **one single lived experiential world-simulation**`)—warning neuroscientists NOT to mistake solving neural synchrony for explaining conscious unity!',
           layer2_whyItMattersAndAnalogy:
@@ -550,6 +616,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'The Combination Problem (Chalmers 2016) & The Boundary Problem (Gómez-Emilsson & Percy 2023)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'यहाँ दो उल्टी पहेलियां जुड़ती हैं: David Chalmers (2016) की **Combination Problem** और Gómez-Emilsson व Percy (2023) की **Boundary Problem**। मान लीजिए एक हॉल में 86 अरब छोटी-छोटी समझदार चींटियां आपस में पर्चियां बांट रही हैं—तेज बात करने के बाद भी वे मिलकर एक विशालकाय "सुपर-चींटी" नहीं बनतीं! ठीक वैसे ही छोटे अनुभव जुड़कर एक "मैं" कैसे बनाते हैं (Combination), और वह एक दिमाग ठीक अपनी ही सीमा पर क्यों रुक जाता है और पड़ोसी के दिमाग में क्यों नहीं मिलता (Boundary)?',
+          simpleDeepHi:
+            'Chalmers *combination problem* के तीन पहलू बताते हैं: **Subject-Summing** (छोटे कर्ताओं का एक बड़ा कर्ता बनना), **Quality** (छोटे रंगों का नया रंग बनाना) और **Structure**। इसके जवाब में Gómez-Emilsson और Percy पूछते हैं कि अनुभव की साफ सीमाएं कौन खींचता है—और सुझाव देते हैं कि मस्तिष्क के **EM field की topology** ही एक बंद सीमा बनाकर अंदर के हिस्सों को जोड़ती और बाहर से अलग करती है।',
           layer1_whatIsIt:
             'Synthesizing Unit 4’s Suggested Readings exposes the deep metaphysical twin of the binding problem: **David Chalmers’s (2016) Combination Problem** (*how do micro-experiences combine into one unified macro-subject?*, generalized by **Mendelovici 2019** *"for everyone"* and **Young et al. 2022**) and **Gómez-Emilsson & Percy’s (2023) Boundary Problem** (*why does conscious unity halt cleanly around your single brain instead of fracturing into tiny sub-minds or merging with your neighbor’s brain?*, cf. **Fekete, Van Leeuwen & Edelman 2016**)!',
           layer2_whyItMattersAndAnalogy:
@@ -567,6 +637,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Jeremy I. Skipper (2022): The Distributed Neurobiology of Language and Consciousness',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Jeremy I. Skipper (2022) पूछते हैं: "क्या चेतना की कोई भाषा होती है?" पुरानी किताबें मानती थीं कि बाएं दिमाग के **Broca’s area** में एक छोटा "रेडियो अनाउंसर" बैठकर हमारे मन की बातें पढ़ता है ("a voice without a mouth")। Skipper इस मिथक को तोड़ते हुए दिखाते हैं कि भाषा और चेतना पूरे दिमाग, शरीर और आसपास की स्थितियों के लगातार भविष्यवाणी करने वाले नेटवर्क में एक साथ उभरते हैं।',
+          simpleDeepHi:
+            'Skipper 19वीं सदी के संकीर्ण Broca/Wernicke बक्सों को खारिज करते हैं। उनकी **distributed predictive neurobiology** बताती है कि बोलने, सुनने और संदर्भ समझने वाले मोटर-संवेदी नेटवर्क हमारी मानवीय सचेत एकता और चिंतन को गहराई से गढ़ते हैं, हालांकि इसका मतलब यह नहीं कि भाषा के बिना बुनियादी चेतना संभव ही नहीं है।',
           layer1_whatIsIt:
             'In *"A Voice Without a Mouth No More: The Neurobiology of Language and Consciousness"* (`Neuroscience & Biobehavioral Reviews 2022`), **Jeremy I. Skipper** tackles Unit 4’s third topic (*“Does consciousness have a language?”*) by dismantling classical **Broca/Wernicke box-and-arrow isolation**—demonstrating that **language and consciousness co-emerge across the entire brain through distributed, predictive sensorimotor networks** rather than living inside one isolated verbal narrator!',
           layer2_whyItMattersAndAnalogy:

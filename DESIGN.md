@@ -28,19 +28,19 @@ Typography controls dynamically update CSS custom properties on `document.docume
 - **Sticky `TopBar.tsx` (`.topbar-inner`, `max-width: 1360px`)**:
   - Left group: `MA Philosophy` brand button and `.topbar-course-pill` (`max-width: 225px`, displays Semester + Paper Code + truncated Title + `⌘K` drawer trigger).
   - Center group: `.topbar-tabs` segmented navigation across all 6 modes (`Overview`, `Concepts`, `Args & Lexicon`, `MCQs`, `Match`, `Q&A`).
-  - Right group: `TypographyPopover` (`Aa` reading & theme menu) and Syllabus/Archive drawer button.
+  - Right group: `.topbar-lang-pill` (`EN / हिंदी` ↔ `हिंदी + EN` bilingual toggle persisted to `localStorage`), `TypographyPopover` (`Aa` reading & theme menu), and Syllabus/Archive drawer button.
 - **URL Deep-Linking (`src/App.tsx`)**: Syncs active paper to `#course=<courseId>` via `window.history.replaceState` and listens for `hashchange` events for live course switching without page reload.
 - **Slide-Over Drawers**:
   - `CourseDrawer.tsx`: Search (`⌘K` / `Ctrl+K`) + Semester filters (`All Sem`, `Sem 1`..`Sem 4`: 16 / 28 / 28 / 31 papers) + Category/Status filters (`All`, `DSC`, `DSE`, `GE`, `SBC`, `Full Suites`) + footer theme switcher.
   - `SyllabusDrawer.tsx`: Project archive map, roadmap overview, and PDF provenance inspector.
 - **Lazy-Loaded Workbench Views (`src/components/workbench/` + `src/data/suiteRegistry.ts`)**:
   - Each of the 103 course suites in `src/data/suites/*.ts` is code-split via dynamic `import()` (`vite.config.ts` `manualChunks`: `suite-<id>`, `syllabus-catalog`, `vendor`).
-  - Views: `OverviewSyllabusView.tsx` (with integrated **Complete Syllabus Reader — Basics → Deep**: `In Simple English` primer, **Key Words Made Simple**, reading-by-reading explanations, ordered `Basic → Expert` concept cards, step-by-step arguments, `Complete` / `Basics Only` / `PDF Outline` mode selector, and `Expand All Units` reader), `LayeredConceptsView.tsx`, `ArgumentsLexiconView.tsx`, `McqLabView.tsx`, `MatchingLabView.tsx`, and `WrittenQAsView.tsx`.
+  - Views: `OverviewSyllabusView.tsx` (with integrated **Complete Syllabus Reader — Basics → Deep** in English or Simple Hindi + preserved English conceptual words via `EN / हिंदी`: `simpleOverview` / `simpleOverviewHi`, unit `simpleIntro` / `simpleIntroHi`, reading-by-reading `readingGuides`, ordered `Basic → Expert` concept cards with `simpleBasicsHi` / `simpleDeepHi`, collapsible `.bilingual-peek` English comparisons, `Complete` / `Basics Only` / `PDF Outline` mode selector, and `Expand All Units` reader), `LayeredConceptsView.tsx` (with `.simple-primer-box` Hindi Basics → Deep primer when `language === 'hi'`), `ArgumentsLexiconView.tsx`, `McqLabView.tsx`, `MatchingLabView.tsx`, and `WrittenQAsView.tsx`.
   - Inline markup: `RichText.tsx` safely renders inline `**bold**`, `***bold italic***`, `*italic*`, and `` `code` `` spans alongside native Unicode logic/Sanskrit symbols without fragile LaTeX dependencies.
 
 ## 4. Responsive Breakpoints (`studio.css`)
 
-- `<= 1280px`: Full desktop tab labels collapse to short labels (`.topbar-tab-full` hidden, `.topbar-tab-short` shown: `Syllabus | Concepts | Args | MCQ | Match | Q&A`) and `.topbar-course-pill` tightens to `190px`, preventing right-edge tab clipping across laptop widths.
+- `<= 1340px`: Full desktop tab labels collapse to short labels (`.topbar-tab-full` hidden, `.topbar-tab-short` shown: `Syllabus | Concepts | Args | MCQ | Match | Q&A`) and `.topbar-course-pill` tightens to `195px`, keeping `.topbar-lang-pill`, `Aa`, and `Archive & Map` cleanly inside laptop widths without clipping.
 - `<= 1023px`: `.topbar-tabs` wraps cleanly onto a centered full-width row (`border-radius: 14px`); 4-column Mastery Ladder collapses to 2 columns; multi-column grids collapse to 1 column.
 - `<= 699px`: Workbench padding tightens (`16px 14px 44px`), secondary topbar labels hide cleanly, and ladder/MCQ options/matching pairs stack in 1 column with zero horizontal overflow (`390px` mobile verified).
 - `prefers-reduced-motion: reduce`: Disables transitions and animations (`0.01ms !important`).

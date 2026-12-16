@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Artificial intelligence already writes emails, grades resumes, diagnoses scans, and steers cars—yet most of us treat it either like magic or like a glorified calculator. Philosophizing Artificial Intelligence strips away both hype and panic to look closely at what AI systems actually do under the hood, and how we should design them so humans flourish. In Unit 1, you step past sci-fi robots to explore how machine learning really finds patterns in giant datasets, why computers still trip over common sense, and how old debates like the Turing Test and Chinese Room illuminate modern AI. In Unit 2, we confront urgent ethical design questions: Who takes blame when an autonomous car crashes? How do hidden data biases punish vulnerable communities? And how can designers build fair, transparent tools instead of manipulative "dark patterns"?',
+    simpleOverviewHi:
+      'Artificial intelligence आज ईमेल लिख रही है, resumes छांट रही है, मेडिकल स्कैन पढ़ रही है और गाड़ियां चला रही है—लेकिन हम में से ज्यादातर लोग इसे या तो कोई जादू समझते हैं या फिर एक बड़ा कैलकुलेटर। Philosophizing Artificial Intelligence इस बढ़ा-चढ़ाकर की जाने वाली hype और घबराहट दोनों को हटाकर दिखाती है कि AI असल में अंदर से क्या करता है, और हमें इसे इंसान की भलाई के लिए कैसे बनाना चाहिए। Unit 1 में आप sci-fi रोबोट्स से आगे बढ़कर समझते हैं कि machine learning बड़े डेटा में पैटर्न कैसे ढूंढती है, कंप्यूटर आम समझ (common sense) में क्यों अटकते हैं, और Turing Test तथा Chinese Room जैसी पुरानी बहसें आज के AI को कैसे समझाती हैं। Unit 2 में हम जरूरी ethical सवाल उठाते हैं: अगर खुद चलने वाली कार टकरा जाए तो दोष किसका है? डेटा में छुपा भेदभाव कमजोर लोगों को कैसे नुकसान पहुंचाता है? और designers चालाक ’dark patterns’ के बजाय साफ-सुथरे, न्यायपूर्ण सिस्टम कैसे बनाएं?',
     whatIsIt:
       '**Philosophizing Artificial Intelligence (`DU SBC 6`, NEP 2025–26, 2 Credits)** interrogates both the **inner computational reality** of modern AI (`Mark Coeckelbergh 2020`, `Meredith Broussard 2018`, `Matt Carter 2007`, `Z. Song 2021`) and the **ethical–political design of human-machine interfaces** (`Cathy O’Neil 2016`, `Mark Coeckelbergh 2016`, `Sasha Costanza-Chock 2018`, `Joy Buolamwini & Timnit Gebru 2018`, `Friedman et al. 2002`, `Shannon Vallor 2024`, `Gray & Mildner 2023`, `Singh et al. 2023`). Rather than accepting sci-fi myths about conscious killer robots or blind Silicon Valley hype, SBC 6 asks what “intelligence” in machines actually computes—and how algorithmic systems reshape human responsibility, justice, empathy, and flourishing.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines what “intelligence” means in AI versus human consciousness (`Mark Coeckelbergh 2020`, *AI Ethics*, “The Technology”, pp. 63–82), compares **GOFAI symbolic AI**, **Connectionism**, the **Turing Test**, and **Searle’s Chinese Room** (`Matt Carter 2007`), unpacks **Supervised vs. Unsupervised Machine Learning** and **technochauvinism** (`Meredith Broussard 2018`, pp. 87–121), and investigates philosophical–ML integration in emotion recognition (`Z. Song 2021`).',
       simpleIntro:
         'Everyone calls today’s apps "smart," yet a facial-recognition program that beats humans on a test set can suddenly mistake a turtle for a rifle if a few pixels change. How can a system be brilliant and clueless at once? This unit pulls back the curtain on what AI really is: contrasting old hand-coded rule systems (GOFAI) with modern data-hungry machine learning, testing whether mimicking conversation counts as real thinking (Turing Test and Chinese Room), and noticing where "technochauvinism"—blind faith that math solves every human problem—breaks down.',
+      simpleIntroHi:
+        'आज हर कोई फोन के apps को ’smart’ कहता है, लेकिन जो चेहरा पहचानने वाला सॉफ्टवेयर टेस्ट में इंसानों को हरा देता है, वही कुछ पिक्सल बदलने पर किसी कछुए को बंदूक समझ बैठता है! कोई सिस्टम एक साथ इतना होशियार और इतना नासमझ कैसे हो सकता है? यह unit AI के असली कामकाज से पर्दा उठाती है: पुराने हाथ से लिखे नियम वाले सिस्टम (GOFAI) और आज के डेटा-आधारित machine learning की तुलना करती है, जांचती है कि बातचीत की नकल करना असली सोच है या नहीं (Turing Test और Chinese Room), और दिखाती है कि ’technochauvinism’—यानी यह अंधविश्वास कि गणित हर मानवीय समस्या सुलझा देगा—कहां फेल हो जाता है।',
       readingGuides: [
         {
           citation: 'Coeckelbergh (2020), AI Ethics (Ch. "The Technology", pp. 63–82)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Before debating robot overlords, we need to know what real AI today actually is. Coeckelbergh gently clears the fog: current systems are "narrow AI"—great at spotting patterns in huge piles of data, not conscious beings plotting world domination. Yet because these tools sit inside phones, hospitals, and cars, they reshape human habits and relationships.',
           deepInsight:
             'Coeckelbergh demystifies contemporary machine learning and neural architectures, distinguishing narrow statistical optimization from mythical Artificial General Intelligence (AGI). Emphasizing embodied, socio-technical entanglement, he argues that AI agency is inherently relational—emerging through human-machine practices rather than residing inside isolated silicon minds.',
+          simpleTakeawayHi:
+            'रोबोट्स के दुनिया पर कब्जा करने की बहस से पहले हमें जानना होगा कि आज का असली AI क्या है। Coeckelbergh साफ शब्दों में धुंध हटाते हैं: आज के सिस्टम ’narrow AI’ हैं—जो डेटा के पहाड़ों में पैटर्न खोजने में माहिर हैं, न कि दुनिया पर राज करने की साजिश रचने वाले चेतन जीव। फिर भी, क्योंकि ये फोन, अस्पताल और कारों में बसे हैं, इसलिए ये हमारी आदतों और रिश्तों को बदलते हैं।',
+          deepInsightHi:
+            'Coeckelbergh (2020, pp. 63–82) आधुनिक machine learning और neural architectures से भ्रम हटाकर narrow statistical optimization को काल्पनिक Artificial General Intelligence (AGI) से अलग करते हैं। वे embodied और socio-technical जुड़ाव पर जोर देते हुए बताते हैं कि AI की agency अकेले सिलिकॉन दिमाग में नहीं, बल्कि इंसान-मशीन के साझा व्यवहार से बनती है।',
         },
         {
           citation: 'Broussard (2018), Artificial Unintelligence (Ch. "Machine Learning: The DL on ML", pp. 87–121)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Computers are phenomenal rule-followers, not mind-readers. Broussard walks cleanly through how machine learning actually works—feeding algorithms labeled examples so they guess mathematical boundaries—and exposes "technochauvinism," the mistaken belief that computational math is always wiser than human judgment. When training data reflects messy human bias, software simply scales mistakes faster.',
           deepInsight:
             'Broussard demystifies supervised and unsupervised ML pipelines—training-test splits, feature selection, and optimization limits—to critique "technochauvinism." Demonstrating how mathematical formalization strips away social context and naturalizes flawed historical proxies, she distinguishes narrow computational prediction from genuine world-understanding.',
+          simpleTakeawayHi:
+            'कंप्यूटर नियम मानने में लाजवाब हैं, मन पढ़ने में नहीं। Broussard सरल ढंग से बताती हैं कि machine learning असल में कैसे काम करती है—एल्गोरिदम को ढेर सारे उदाहरण देकर गणितीय सीमाएं सिखाना—और ’technochauvinism’ की पोल खोलती हैं, यानी यह गलतफहमी कि कंप्यूटर का गणित हमेशा इंसान की समझ से बेहतर होता है। अगर पुराने डेटा में भेदभाव हो, तो सॉफ्टवेयर उन गलतियों को और तेजी से फैला देता है।',
+          deepInsightHi:
+            'Broussard (2018, pp. 87–121) supervised और unsupervised ML की प्रक्रियाओं—training-test splits, feature selection और optimization की सीमाओं—को खोलकर ’technochauvinism’ की आलोचना करती हैं। वे दिखाती हैं कि गणितीय ढांचा सामाजिक संदर्भ को मिटाकर अधूरे ऐतिहासिक डेटा को प्राकृतिक सच बना देता है, इसलिए सांख्यिकीय भविष्यवाणी दुनिया को सच में समझने के बराबर नहीं है।',
         },
         {
           citation: 'Carter (2007), Minds and Computers: An Introduction to the Philosophy of AI',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'Suppose a person locked inside a room passes back fluent Chinese replies purely by matching symbols in a thick rulebook, without knowing a word of Chinese. Searle’s famous Chinese Room thought experiment asks: is that "understanding," or just clever shuffling? Carter introduces these classic puzzles comparing human minds, rule-based programs, and brain-like neural networks.',
           deepInsight:
             'Carter maps the foundational philosophy of AI across Good Old-Fashioned AI (GOFAI symbolic manipulation) and connectionist neural networks. By unpacking Alan Turing’s imitation game alongside John Searle’s Chinese Room and the frame problem, he clarifies the divide between syntactic computation and semantic intentionality.',
+          simpleTakeawayHi:
+            'मान लीजिए एक कमरा बंद है और अंदर बैठा व्यक्ति एक मोटी नियम-पुस्तिका देखकर बाहर से आने वाले चीनी अक्षरों का बिल्कुल सही जवाब लौटा देता है, जबकि उसे चीनी का एक शब्द भी नहीं आता। Searle का मशहूर Chinese Room प्रयोग पूछता है: क्या यह ’समझना’ है, या सिर्फ चालाकी से चिन्हों की अदला-बदली? Carter ऐसे ही क्लासिक सवालों से मानव मन, नियम-आधारित प्रोग्राम और neural networks की तुलना करते हैं।',
+          deepInsightHi:
+            'Carter (2007) AI दर्शन की बुनियाद को GOFAI (प्रतीकात्मक नियम हेरफेर) और connectionist neural networks के बीच रखते हैं। Alan Turing के imitation game, John Searle के Chinese Room और frame problem की जांच करते हुए वे syntactic computation और semantic intentionality के बीच की गहरी खाई को स्पष्ट करते हैं।',
         },
         {
           citation: 'Song (2021), "Facial Expression Emotion Recognition Model Integrating Philosophy & ML"',
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
             'Can a camera tell how you feel just by measuring the curve of your mouth? People smile out of joy, politeness, embarrassment, or stress! Song blends philosophical insights about emotion with machine-learning engineering, showing why software reads faces better when it models human context and meaning rather than blindly matching static snapshots.',
           deepInsight:
             'Song bridges philosophy of emotion and affective computing, arguing that naive facial-expression classifiers flatten rich, context-sensitive intentional states into rigid geometric taxonomies. Integrating philosophical theories of expressive ambiguity into machine-learning architecture improves classification robustness and highlights limits of purely behaviorist emotion decoding.',
+          simpleTakeawayHi:
+            'क्या कोई कैमरा सिर्फ आपके होंठों का घुमाव नापकर बता सकता है कि आप कैसा महसूस कर रहे हैं? लोग खुशी, शिष्टाचार, शर्मिंदगी या तनाव—सब में मुस्कुराते हैं! Song भावनाओं के दर्शन (philosophy of emotion) को machine learning के साथ जोड़ती हैं और दिखाती हैं कि बिना संदर्भ को समझे सिर्फ तस्वीरों का मिलान करने की बजाय मानव संदर्भ समझने से सॉफ्टवेयर चेहरे बेहतर पढ़ता है।',
+          deepInsightHi:
+            'Song (2021) philosophy of emotion और affective computing को जोड़ते हुए तर्क देती हैं कि साधारण facial-expression classifiers जटिल और संदर्भ-आधारित मानसिक अवस्थाओं को सख्त ज्यामितीय खांचों में छोटा कर देते हैं। अभिव्यक्ति की अस्पष्टता से जुड़े दार्शनिक सिद्धांतों को ML में शामिल करने से मॉडल बेहतर होता है और कोरे behaviorist तरीकों की सीमा भी दिखती है।',
         },
       ],
       concepts: [
@@ -97,6 +117,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Coeckelbergh (2020, “The Technology”, pp. 63–82): Narrow AI, Embodiment & Relational Agency',
           tier: 'Basic',
+          simpleBasicsHi:
+            'एक शतरंज के ग्रैंडमास्टर और Stockfish जैसे कंप्यूटर इंजन के बीच फर्क सोचिए। इंसान खेलते समय घबराहट महसूस करता है, पुराने टूर्नामेंट याद करता है और शारीरिक थकान झेलता है, जबकि सॉफ्टवेयर सिर्फ करोड़ों चालों का हिसाब लगाता है। Mark Coeckelbergh (2020) कहते हैं कि आज का असली AI कोई जाग्रत रोबोट (Strong AI / AGI) नहीं है, बल्कि एक खास काम करने वाला Narrow AI है जो हमारे समाज के ढांचे से जुड़कर काम करता है।',
+          simpleDeepHi:
+            'Coeckelbergh (2020, pp. 63–82) स्पष्ट करते हैं कि तैनात किया गया AI केवल सीमित कामों में statistical optimization करता है और उसमें सामान्य मानवीय समझ (common sense) नहीं होती। क्योंकि मानवीय बुद्धिमत्ता embodied (शरीर से जुड़ी) और relational होती है, इसलिए हमें sci-fi के काल्पनिक खतरों में भटकने के बजाय इंसान-तकनीक के इस साझा socio-technical तंत्र की असली जिम्मेदारी समझनी चाहिए।',
           layer1_whatIsIt:
             'In *AI Ethics* (Chapter 5, “The Technology”, pp. 63–82), philosopher **Mark Coeckelbergh** strips away science-fiction fantasies of self-aware humanoid machines (**Artificial General Intelligence / Strong AI**) to show what real-world AI actually is: **narrow, data-hungry, task-specific computational systems** embedded inside human institutions, sensors, physical hardware, and social practices (**socio-technical systems**).',
           layer2_whyItMattersAndAnalogy:
@@ -114,6 +138,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Matt Carter (2007, Minds and Computers): GOFAI vs. Connectionism, Turing Test & Chinese Room',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'किसी बच्चे को बिल्ली पहचानना सिखाने के दो रास्ते हैं: पहला, एक सख्त checklist लिख देना (’मूंछें हों, नुकीले कान हों, म्याऊं बोले’)—जो धुंधली फोटो या मुड़े कान वाली बिल्ली देखते ही फेल हो जाती है (GOFAI)। दूसरा, 10,000 अलग-अलग तस्वीरें दिखाना ताकि वह खुद पैटर्न पकड़ ले (Connectionism / Neural Networks)। Matt Carter (2007) इसी के साथ Turing Test और Searle के Chinese Room की बहस समझाते हैं।',
+          simpleDeepHi:
+            'Carter (2007) चार स्तंभों को साफ रखते हैं: GOFAI Newell और Simon के Physical Symbol System Hypothesis पर चलता है; Connectionism मस्तिष्क जैसे weighted neural nets से सीखता है; Turing Test बाहरी बातचीत से बुद्धिमत्ता आंकता है; जबकि John Searle का Chinese Room दिखाता है कि सिर्फ नियमों से प्रतीक सजाना (syntax) असली अर्थ समझने (semantics) के बराबर नहीं होता।',
           layer1_whatIsIt:
             'In *Minds and Computers: An Introduction to the Philosophy of Artificial Intelligence* (2007), **Matt Carter** traces the two great paradigms of AI—**GOFAI** (*Good Old-Fashioned AI*, manipulating explicit symbolic rules like `IF fever AND cough THEN flu`) and **Connectionism** (brain-inspired **artificial neural networks** learning weighted statistical associations across interconnected nodes)—alongside two classic philosophical tests of machine mind: **Alan Turing’s Imitation Game (`Turing Test`)** and **John Searle’s Chinese Room Argument**.',
           layer2_whyItMattersAndAnalogy:
@@ -131,6 +159,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Meredith Broussard (2018, pp. 87–121): Machine Learning Mechanics & Critique of Technochauvinism',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Meredith Broussard (2018) Titanic के यात्रियों के डेटा का मजेदार उदाहरण देती हैं: अगर आप मशीन को पुराने यात्रियों की क्लास, उम्र और लिंग बताकर ’बचे या मरे’ के साथ सिखाएं, तो सॉफ्टवेयर सिर्फ गणित से अंदाजा लगा लेगा कि अमीर महिलाओं के बचने की संभावना ज्यादा थी। Machine Learning कोई चमत्कारी सूझबूझ नहीं, बल्कि पुराने डेटा पर चलने वाला गणित है—और इस गणित को इंसान से श्रेष्ठ मान लेना ’technochauvinism’ है।',
+          simpleDeepHi:
+            'Broussard (2018, pp. 87–121) Supervised Learning (labeled input-output से भविष्यवाणी, जैसे Titanic डेटा) और Unsupervised Learning (बिना लेबल के समूह बनाना) की असली प्रक्रिया खोलती हैं। वे दिखाती हैं कि चूंकि डेटा हमेशा अतीत के अधूरे या पक्षपाती इतिहास से आता है, इसलिए गणितीय मॉडल को सामाजिक विवेक मान लेना (technochauvinism) पुरानी असमानताओं को और पक्का कर देता है।',
           layer1_whatIsIt:
             'In Chapter 7 (**“Machine Learning: The DL on ML”**, pp. 87–121) of *Artificial Unintelligence: How Computers Misunderstand the World* (2018), data journalist and computer scientist **Meredith Broussard** demystifies **Machine Learning (`ML`)** as mundane **applied mathematical optimization over historical training data**—not magic intuition—and coins **“technochauvinism”** for the dangerous delusion that computational or algorithmic fixes are always superior to human or social solutions.',
           layer2_whyItMattersAndAnalogy:
@@ -148,6 +180,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c4',
           name: 'Z. Song (2021): Integrating Philosophy and Machine Learning in Facial Emotion Recognition',
           tier: 'Expert',
+          simpleBasicsHi:
+            'मान लीजिए एक video-interview AI किसी महिला उम्मीदवार को इसलिए खारिज कर दे क्योंकि उसकी सिकुड़ी हुई भौंहों को कंप्यूटर ने ’गुस्सा’ समझ लिया—जबकि वह असल में ध्यान लगाकर सोच रही थी या दर्द दबा रही थी! Z. Song (2021) दिखाती हैं कि चेहरा देखकर भावना पहचानने वाले आम ML सिस्टम अक्सर इस बारीकी को चूक जाते हैं, और दर्शन की मदद से इन्हें ज्यादा संवेदनशील बनाया जा सकता है।',
+          simpleDeepHi:
+            'Song (2021) पारंपरिक चेहरे के landmark वाले ML मॉडल को भावनाओं के दार्शनिक सिद्धांतों से जोड़ती हैं ताकि संदर्भ (context), शरीर और भावनात्मक अस्पष्टता को समझा जा सके। लेकिन इसके बावजूद एक बड़ी दार्शनिक सीमा बनी रहती है: किसी चेहरे से भावना का सांख्यिकीय अनुमान लगाना (emotion recognition) खुद उस भावना को भीतर से महसूस करने (phenomenal consciousness) जैसा नहीं है।',
           layer1_whatIsIt:
             'In *“Facial expression emotion recognition model integrating philosophy and machine learning theory”* (*Frontiers in Psychology*, 2021), **Z. Song** explores how **computational affective systems** can move beyond naive pixel-classification by pairing **machine learning feature extraction** with **philosophical theories of emotion, embodiment, and intentionality**—exposing both the technical promise and deep philosophical limits of teaching machines to “read” human feelings.',
           layer2_whyItMattersAndAnalogy:
@@ -248,6 +284,8 @@ const suite: CourseStudySuite = {
         'Investigates **algorithmic injustice and Big Data feedback loops** (`Cathy O’Neil 2016`, *Weapons of Math Destruction* Ch. 5), **moral phenomenology and responsibility gaps** in autonomous interfaces (`Mark Coeckelbergh 2016`), **intersectional accuracy disparities** (`Buolamwini & Gebru 2018`), **empathic atrophy in AI mirrors** (`Shannon Vallor 2024`, pp. 133–160), **dark patterns** (`Gray & Mildner 2023`), **child-robot ethics in under-resourced settings** (`Singh et al. 2023`), and constructive alternatives via **Value Sensitive Design** (`Friedman et al. 2002`) and **Design Justice** (`Sasha Costanza-Chock 2018`).',
       simpleIntro:
         'Software is never neutral—every button, risk score, and recommendation feed quietly nudges human choices and redistributes power. When an automated loan system rejects qualified applicants from certain neighborhoods, or a self-driving car hits a pedestrian in tricky fog, nobody can point to one simple villain. This unit moves from diagnosis to responsible building: examining Cathy O’Neil’s "Weapons of Math Destruction" and Mark Coeckelbergh’s moral phenomenology of shared responsibility, then contrasting design toolkits—from Value Sensitive Design to Design Justice—that fight manipulative dark patterns and center overlooked communities.',
+      simpleIntroHi:
+        'सॉफ्टवेयर कभी तटस्थ (neutral) नहीं होता—स्क्रीन का हर बटन, जोखिम स्कोर और recommendation feed चुपचाप इंसानों के फैसले मोड़ता है और ताकत बांटता है। जब कोई ऑटोमैटिक लोन सिस्टम कुछ खास मोहल्लों के काबिल लोगों को मना कर दे, या कोहरे में एक self-driving car किसी पैदल यात्री से टकरा जाए, तो कोई एक साफ गुनहगार नहीं दिखता। यह unit समस्या पकड़ने से आगे बढ़कर जिम्मेदार निर्माण सिखाती है: पहले Cathy O’Neil के ’Weapons of Math Destruction’ और Mark Coeckelbergh की साझा जिम्मेदारी की पड़ताल होती है, फिर Value Sensitive Design से लेकर Design Justice तक ऐसे तरीके परखे जाते हैं जो चालाक dark patterns रोककर कमजोर समुदायों की आवाज केंद्र में रखते हैं।',
       readingGuides: [
         {
           citation: 'O’Neil (2016), Weapons of Math Destruction (Ch. 5: "Civilian Casualties: Justice in Big Data")',
@@ -255,6 +293,10 @@ const suite: CourseStudySuite = {
             'If police use crime-prediction software trained on past arrest records from heavily patrolled neighborhoods, the algorithm sends even more patrols there—making more arrests, which "proves" the software right in a vicious loop! O’Neil shows how secret, unchecked scoring models in policing and courts punish poor citizens while hiding behind math’s objective mask.',
           deepInsight:
             'O’Neil diagnoses "Weapons of Math Destruction" as predictive models characterized by opacity, massive scale, and self-reinforcing feedback loops. Focusing on predictive policing and recidivism scoring (such as COMPAS), she exposes how proxy variables encode historical racial and class disparities, converting systemic inequality into seemingly neutral mathematical verdicts.',
+          simpleTakeawayHi:
+            'अगर पुलिस ऐसे इलाकों के पुराने गिरफ्तारी रिकॉर्ड पर बना crime-prediction सॉफ्टवेयर इस्तेमाल करे जहां पहले से ज्यादा गश्त होती थी, तो सॉफ्टवेयर वहीं और पुलिस भेजेगा—जिससे और गिरफ्तारियां होंगी और एक दुष्चक्र (vicious loop) में सॉफ्टवेयर खुद को सही साबित करता रहेगा! O’Neil दिखाती हैं कि अदालतों और पुलिसिंग में बिना जांच के चलने वाले गुप्त मॉडल गणित के निष्पक्ष मुखौटे के पीछे गरीब नागरिकों को सजा देते हैं।',
+          deepInsightHi:
+            'O’Neil (2016, Ch. 5) ’Weapons of Math Destruction’ (WMDs) को ऐसे predictive models बताती हैं जिनमें तीन खतरे साथ आते हैं: opacity, विशाल scale और आत्म-प्रबलित feedback loops। Predictive policing और COMPAS जैसे recidivism स्कोर का विश्लेषण करते हुए वे उजागर करती हैं कि कैसे proxy variables नस्लीय व वर्ग भेदभाव को तटस्थ गणितीय फैसले में बदल देते हैं।',
         },
         {
           citation: 'Coeckelbergh (2016), "Responsibility and the Moral Phenomenology of Using Self-Driving Cars"',
@@ -262,6 +304,10 @@ const suite: CourseStudySuite = {
             'Suppose you are sitting in a partially self-driving car watching the road, and it swerves unexpectedly into a cyclist. Is the crash your fault, the programmer’s fault, or the car company’s? Coeckelbergh focuses on what it actually feels like to share control with an algorithm, showing how fuzzy handoffs create dangerous "responsibility gaps."',
           deepInsight:
             'Coeckelbergh shifts autonomous-vehicle ethics from artificial "trolley problems" to moral phenomenology: how automated mediation reshapes drivers’ lived sense of agency, attention, and answerability. By analyzing distributed human-machine control, he highlights acute responsibility gaps where neither user nor developer feels clearly accountable for harms.',
+          simpleTakeawayHi:
+            'मान लीजिए आप एक आंशिक रूप से खुद चलने वाली कार में बैठे सड़क देख रहे हैं, और अचानक वह मुड़कर एक साइकिल वाले से टकरा जाती है। क्या गलती आपकी है, प्रोग्रामर की है या कार कंपनी की? Coeckelbergh इस बात पर ध्यान देते हैं कि एल्गोरिदम के साथ नियंत्रण बांटने का असली अनुभव कैसा होता है—और दिखाते हैं कि यह धुंधला बंटवारा खतरनाक ’responsibility gaps’ पैदा करता है।',
+          deepInsightHi:
+            'Coeckelbergh (2016) autonomous vehicles की ethics को कृत्रिम ’trolley problems’ से हटाकर moral phenomenology पर ले जाते हैं: यानी स्वचालन हमारे नियंत्रण, ध्यान और जवाबदेही के जीवंत अनुभव को कैसे बदलता है। इंसान-मशीन के बंटे हुए नियंत्रण को जांचते हुए वे ऐसे तीव्र responsibility gaps दिखाते हैं जहां न तो उपयोगकर्ता और न ही डेवलपर नुकसान की साफ जिम्मेदारी महसूस करता है।',
         },
       ],
       concepts: [
@@ -269,6 +315,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Coeckelbergh (2016) & Vallor (2024): Moral Phenomenology, Responsibility Gaps & The AI Mirror',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'बारिश भरी रात में साधारण कार का स्टीयरिंग थामे रहने पर आपको सड़क की पकड़ हाथ में महसूस होती है और पूरा नियंत्रण व नैतिक जिम्मेदारी आपकी होती है। लेकिन semi-autonomous कार में सेंसर लेन संभालते हैं और आपका ध्यान भटकने लगता है—फिर अचानक संकट में कार आपको एक सेकंड में नियंत्रण लौटा देती है! Mark Coeckelbergh (2016) इसे ’responsibility gap’ कहते हैं, और Shannon Vallor (2024) चेताती हैं कि AI हमारे पुराने व्यवहारों का आईना बनकर मानवीय संवेदना घटा सकता है।',
+          simpleDeepHi:
+            'Coeckelbergh (2016) नैतिकता को किताबी trolley problems (’गाड़ी एक को मारे या पांच को?’) से निकालकर ’moral phenomenology’ में लाते हैं, क्योंकि नैतिक जिम्मेदारी शरीर के सीधे जुड़ाव और अभ्यास से बनती है। जब मशीन और इंसान के बीच नियंत्रण बंटता है तो न ड्राइवर पूरी तरह दोषी दिखता है न इंजीनियर। इसी के साथ Vallor (2024, The AI Mirror) बताती हैं कि AI कोई अलग मस्तिष्क नहीं बल्कि हमारे ही डेटा का आईना है, जिस पर हद से ज्यादा निर्भरता हमारी अपनी moral skills को कमजोर कर सकती है।',
           layer1_whatIsIt:
             'In *“Responsibility and the moral phenomenology of using self-driving cars”* (2016), **Mark Coeckelbergh** shifts ethics away from abstract courtroom blame puzzles (`“should the car hit one pedestrian or five?”`) to **moral phenomenology**—how automated human–machine interfaces transform our *lived, bodily, skillful experience* of agency and create **responsibility gaps**. Complementing this, **Shannon Vallor (2024)** (*The AI Mirror*, Chapter “The Empathy Box”, pp. 133–160) warns that AI systems mirror our historical habits back to us, threatening to erode real human **empathy and moral muscle** when smooth machine interfaces replace vulnerable human care.',
           layer2_whyItMattersAndAnalogy:
@@ -286,6 +336,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Cathy O’Neil (2016, Ch. 5) & Buolamwini & Gebru (2018): WMDs, Feedback Loops & Intersectional Bias',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Cathy O’Neil (2016, Ch. 5) कहती हैं कि जब कोई एल्गोरिदम तीन चीजों—Opacity (अंदर क्या है किसी को पता नहीं), Scale (लाखों लोगों पर लागू) और Damage (जिंदगियां बर्बाद करना)—को जोड़ता है, तो वह ’Weapon of Math Destruction’ (WMD) बन जाता है। जैसे predictive policing गरीब बस्तियों को ही बार-बार निशाना बनाती है। वहीं Buolamwini और Gebru (2018) ने दिखाया कि चेहरा पहचानने वाले सिस्टम गहरे रंग की महिलाओं के मामले में भयानक रूप से नाकाम रहते हैं।',
+          simpleDeepHi:
+            'O’Neil (2016) दिखाती हैं कि PredPol और COMPAS जैसे मॉडल ’गरीबी’ या ’गिरफ्तारी’ जैसे proxies के जरिए pernicious feedback loops रचते हैं, जहां मॉडल अपनी ही पैदा की गई असमानता से खुद को सही ठहराता है। साथ ही Joy Buolamwini और Timnit Gebru (2018, Gender Shades) साबित करती हैं कि केवल कुल accuracy देखने से वो intersectional bias छुप जाता है जो नस्ल और लिंग के मेल पर सबसे ज्यादा चोट करता है।',
           layer1_whatIsIt:
             'In *Weapons of Math Destruction* (Chapter 5, **“Civilian Casualties: Justice in the Age of Big Data”**, 2016), mathematician **Cathy O’Neil** shows how algorithmic systems marketed as “neutral, objective math” act as **Weapons of Math Destruction (`WMDs`)** whenever they combine **Opacity, Scale, and Damage**—especially in **predictive policing (`PredPol`)** and **criminal recidivism risk scores**. Alongside her, **Joy Buolamwini & Timnit Gebru (2018, *Gender Shades*)** empirically exposed how commercial facial/gender-classification AI exhibits staggering **intersectional accuracy disparities**, failing worst on **darker-skinned women**.',
           layer2_whyItMattersAndAnalogy:
@@ -303,6 +357,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Value Sensitive Design (Friedman et al. 2002) vs. Design Justice (Costanza-Chock 2018)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'मान लीजिए एक नया रेलवे स्टेशन बन रहा है: साधारण इंजीनियर पहले सिर्फ सीढ़ियां बनाएगा और बाद में विकलांगों के लिए पीछे की गली में एक लिफ्ट जोड़ देगा (बाद की सोच)। इसके उलट Value Sensitive Design (Friedman et al., 2002) शुरुआत से ही privacy, fairness और autonomy को डिजाइन के भीतर पिरोती है। एक कदम आगे बढ़कर Sasha Costanza-Chock (2018) की Design Justice पूछती है: डिजाइन की मेज पर बैठा कौन है, और नुकसान कौन झेलेगा?',
+          simpleDeepHi:
+            'दोनों ढांचों की तुलना साफ है: VSD (Friedman, Kahn & Borning 2002) एक तीन-स्तरीय दोहराव वाली पद्धति (Conceptual, Empirical, Technical investigations) पर चलती है ताकि direct और indirect stakeholders के मूल्यों का संतुलन बने। वहीं Design Justice (Costanza-Chock 2018) intersectional feminism से प्रेरित होकर कहती है कि सिर्फ मूल्य जोड़ना काफी नहीं; सत्ता और निर्णय की प्रक्रिया खुद हाशिए के समुदायों के नेतृत्व में होनी चाहिए।',
           layer1_whatIsIt:
             'Moving from critique to constructive engineering, Unit 2 pairs two influential ethical design frameworks: **Value Sensitive Design (`VSD`)** (`Batya Friedman, Peter Kahn & Alan Borning 2002`)—a proactive **tripartite methodology (`Conceptual, Empirical, Technical`)** embedding human values (`privacy, autonomy, fairness, trust`) directly into technology architecture—and **Design Justice** (`Sasha Costanza-Chock 2018`), an **intersectional feminist framework** demanding that marginalized communities themselves lead design decisions rather than merely serving as “consulted subjects” for elite engineers.',
           layer2_whyItMattersAndAnalogy:
@@ -320,6 +378,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c4',
           name: 'Dark Patterns (Gray & Mildner 2023) & Child-Robot Ethics in Under-Resourced Settings (Singh et al. 2023)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'अपने फोन पर ध्यान दीजिए: ’Accept All Cookies’ पर एक चमकता हरा बटन होता है, लेकिन ट्रैकिंग बंद करने के लिए चार भूरे मेन्यू और डराने वाले सवाल पार करने पड़ते हैं (’क्या आप वाकई खराब अनुभव चाहते हैं?’)। Gray और Mildner (2023) इन्हें ’Dark Patterns’ कहते हैं। वहीं D. K. Singh और उनके साथी (2023) जांचते हैं कि कम संसाधन वाले इलाकों में बच्चों के साथ रोबोट इस्तेमाल करने में धोखे और दबाव के क्या नैतिक खतरे हैं।',
+          simpleDeepHi:
+            'Gray और Mildner (2023) dark patterns की एक व्यवस्थित ontology बनाते हैं—जिसमें nagging, sneaking, forced action, obstruction (Roach Motel) और interface interference जैसी रणनीतियां शामिल हैं जो user autonomy को कमजोर करती हैं। उधर Singh et al. (2023) दिखाते हैं कि संसाधन-विहीन समुदायों में child-robot deployment भावनात्मक लगाव का गलत इस्तेमाल, कमजोर informed consent और सांस्कृतिक असमानता का जोखिम लाता है।',
           layer1_whatIsIt:
             'Exploring the fine grain of **Human–Machine Interfaces (`HMI`)**, **Colin M. Gray & Thomas Mildner (2023)** construct a rigorous transdisciplinary **Ontology of Dark Patterns**—exposing how deceptive UI/UX choice architectures hijack human autonomy (`nagging, forced action, sneaking, obstruction, interface interference`). Meanwhile, **D. K. Singh et al. (2023)** (*“Ethical considerations from child-robot interactions in under-resourced communities”*) probe the acute ethical risks of deploying social AI robots among vulnerable children in socio-economically marginalized Global South/under-resourced contexts.',
           layer2_whyItMattersAndAnalogy:

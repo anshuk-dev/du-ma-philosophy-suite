@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Remember Descartes’s famous image of a lone thinker sitting by a fireplace, sure that his own clear mind is the solid starting point of all knowledge? Twentieth-century Continental philosophy took that confident picture apart piece by piece. Thinkers asked: can you ever step outside language, signs, your living body, social interests, and unconscious desires to view yourself from nowhere? Across four units, you begin with how signs create meaning (Peirce, Barthes, Eco), move into how we actually experience existence and other people through our bodies (Sartre and Merleau-Ponty), uncover hidden power and political illusions behind neutral-sounding knowledge (Habermas and Žižek), and conclude with Jacques Lacan and Michel Foucault questioning the very idea of a self-transparent ’I.’',
+    simpleOverviewHi:
+      'Descartes की वह मशहूर तस्वीर याद है जिसमें एक अकेला चिंतक अंगीठी के पास बैठकर मान लेता है कि उसका साफ-सुथरा मन ही सारे ज्ञान की पक्की बुनियाद है? बीसवीं सदी की **Continental philosophy** ने इस आत्मविश्वासी तस्वीर को टुकड़े-टुकड़े करके परखा। दार्शनिकों ने पूछा: क्या हम कभी भाषा, चिह्नों (`signs`), अपने जीते-जागते शरीर, सामाजिक हितों और अनजाने इरादों से बाहर निकलकर खुद को बिल्कुल तटस्थ नज़र से देख सकते हैं? इन चार units में आप सबसे पहले Peirce, Barthes और Eco के साथ समझेंगे कि चिह्न अर्थ कैसे बनाते हैं; फिर Sartre और Merleau-Ponty के ज़रिए शरीर और दूसरे लोगों के अनुभव को जानेंगे; तीसरे unit में Habermas और Žižek के साथ देखेंगे कि तटस्थ दिखने वाले ज्ञान और ’tolerance’ के पीछे सत्ता और राजनीति कैसे छिपी रहती है; और आखिर में Lacan तथा Foucault से पूछेंगे कि जिसे हम अपना पक्का ’मैं’ समझते हैं, वह कितना असली और कितना गढ़ा हुआ है।',
     whatIsIt:
       '**Debates in Continental Philosophy (`DU DSE 51 / CBCS PHIL 402`, 4 Credits)** investigates how twentieth-century Continental thinkers dismantled the sovereign, self-transparent Cartesian ego—replacing a fixed “thinking substance” with a **sign-mediated, embodied, interest-governed, and split subject**. Moving from **semiotics** (`Peirce, Barthes, Eco`), through **existential phenomenology** (`Sartre, Merleau-Ponty`) and **critical theory / ideology critique** (`Habermas, Žižek`), to **psychoanalysis and archaeology/genealogy** (`Lacan, Foucault`), the course asks: *If signs, bodies, social interests, and unconscious mirrors constitute “who we are,” what becomes of truth, freedom, and self-identity?*',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Explores how meaning is generated through sign systems, comparing **C. S. Peirce’s (1998)** triadic semiotics (*“What is a sign?”*, pp. 4–10), **Roland Barthes’s (1964)** structuralist semiology (*Elements of Semiology*, Part II, Chs. 1–4), and **Umberto Eco’s (1985)** theory of sign production (*“Producing signs”*, pp. 176–183).',
       simpleIntro:
         'Stop and notice how many signs you read before breakfast: a red traffic light, a friend’s raised eyebrow, a coffee logo, a weather app icon. Nothing around us carries meaning silently on its own; we live inside webs of signs! This unit explores semiotics—the study of how signs work—through three modern masters. C. S. Peirce maps signs into icons (pictures that resemble), indexes (clues like smoke for fire), and symbols (learned rules like words). Roland Barthes shows how culture turns arbitrary signs into ’natural’ myths, while Umberto Eco reminds us that signs do not fall from the sky—human labor actively makes and codes them.',
+      simpleIntroHi:
+        'सुबह नाश्ते से पहले ही ज़रा ध्यान दीजिए कि आप कितने चिह्नों (`signs`) को पढ़ते हैं: लाल ट्रैफिक लाइट, दोस्त की उठी हुई भौंह, कॉफी का लोगो, या मौसम ऐप का आइकन। हमारे आसपास कुछ भी अपने आप चुपचाप अर्थ नहीं रखता; हम चिह्नों के एक पूरे जाल में जीते हैं! यह unit **semiotics** — यानी चिह्न कैसे काम करते हैं — को तीन बड़े विचारकों के ज़रिए समझाता है: C. S. Peirce चिह्नों को Icon, Index और Symbol में बांटते हैं; Roland Barthes दिखाते हैं कि संस्कृति कैसे मनमाने चिह्नों को ’प्राकृतिक’ सच बनाकर पेश करती है; और Umberto Eco याद दिलाते हैं कि चिह्न आसमान से नहीं गिरते — इंसानी मेहनत उन्हें गढ़ती और कोड करती है।',
       readingGuides: [
         {
           citation: 'Peirce, C. S. (1998) — What Is a Sign?',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Unlike theories that lock signs into two-part pairs, C. S. Peirce sees every sign as a three-way handshake: the sign itself, what it stands for, and the mind-response (’interpretant’) it sparks. He famously sorts signs into Icons (a portrait), Indexes (footprints in mud), and Symbols (words learned by social habit).',
           deepInsight:
             'Peirce’s triadic semiosis (representamen, object, interpretant) embeds meaning in an ongoing interpretive process rather than static mental correspondence. His taxonomy of icon (resemblance), index (causal/physical contiguity), and symbol (conventional rule) remains foundational across linguistics, media theory, and philosophy of mind.',
+          simpleTakeawayHi:
+            'चिह्नों को शब्द और चीज़ के दो-तरफा जोड़ के बजाय C. S. Peirce एक तीन-तरफा मेल मानते हैं: खुद चिह्न (`representamen`), वह चीज़ जिसके लिए वह खड़ा है (`object`), और हमारे मन में पैदा होने वाली उसकी समझ (`interpretant`)। वे चिह्नों की मशहूर तीन श्रेणियां बनाते हैं — Icon (जो तस्वीर की तरह दिखता है), Index (जैसे कीचड़ में पैरों के निशान जो सीधे कारण से जुड़े हों), और Symbol (जैसे शब्द जिनका अर्थ समाज की आदत से तय होता है)।',
+          deepInsightHi:
+            'Peirce का **triadic semiosis** (`representamen, object, interpretant`) अर्थ को किसी स्थिर मानसिक चित्र के बजाय लगातार चलने वाली व्याख्या की प्रक्रिया में रखता है। उनकी **Icon** (समानता), **Index** (भौतिक या कारण-संबंध), और **Symbol** (सामाजिक नियम/आदत) की तिकड़ी आज भी भाषाविज्ञान, मीडिया थ्योरी और philosophy of mind की बुनियाद है।',
         },
         {
           citation: 'Barthes, R. (1964) — Elements of Semiology (Part II, Chs. 1–4)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Think of a red rose: at one level it is just a flower (signifier) paired with the plant concept (signified). Yet when handed over on Valentine’s Day, society stacks a second message—’passion!’—on top. Roland Barthes explains how everyday clothes, ads, and habits carry coded social meanings we often mistake for pure nature.',
           deepInsight:
             'Extending Saussure beyond spoken language into fashion, food, and mass culture, Barthes analyzes the interplay of signifier, signified, signification, and systemic value—demonstrating how ’motivation,’ connotation, and ideological myth naturalize historically contingent cultural codes.',
+          simpleTakeawayHi:
+            'एक लाल गुलाब के बारे में सोचिए: पहले स्तर पर वह सिर्फ एक फूल (`signifier`) और पौधे का विचार (`signified`) है। लेकिन जब वही गुलाब Valentine’s Day पर दिया जाता है, तो समाज उस पर ’इश्क़’ का एक दूसरा अर्थ चढ़ा देता है। Roland Barthes समझाते हैं कि हमारे रोज़मर्रा के कपड़े, विज्ञापन और आदतें ऐसे सांस्कृतिक कोड ढोते हैं जिन्हें हम गलती से शुद्ध प्रकृति समझ लेते हैं।',
+          deepInsightHi:
+            'Saussure के भाषा-सिद्धांत को बोलचाल से आगे बढ़ाकर फैशन, भोजन और जन-संस्कृति पर लागू करते हुए Barthes **signifier, signified, signification**, और पूरे सिस्टम में मिलने वाली **value (`valeur`)** के रिश्ते का विश्लेषण करते हैं — और दिखाते हैं कि **connotation** तथा वैचारिक **myth** किस तरह ऐतिहासिक रूप से बने सांस्कृतिक कोड्स को ’स्वाभाविक’ दिखाते हैं।',
         },
         {
           citation: 'Eco, U. (1985) — Producing Signs',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'We often talk as if signs just sit there waiting to be read, forgetting who painted the billboard or filmed the news clip. Umberto Eco shifts focus to the real human work behind communication—from pointing a finger to crafting complex metaphors and artworks that stretch old cultural codes.',
           deepInsight:
             'Eco shifts semiotics from passive code-decoding to a typology of sign production grounded in physical and cognitive labor (recognition, ostension, replica, invention). By analyzing how producers manipulate or invent codes, he bridges structural semiotics with pragmatics and material social practice.',
+          simpleTakeawayHi:
+            'हम अक्सर ऐसे बात करते हैं जैसे चिह्न पहले से तैयार पड़े हों और हमें बस उन्हें पढ़ना हो, यह भूलकर कि बिलबोर्ड किसने पेंट किया या न्यूज़ क्लिप किसने एडिट की। Umberto Eco ध्यान को उस असली इंसानी काम की तरफ मोड़ते हैं जो संवाद के पीछे होता है — किसी चीज़ की तरफ उंगली उठाने से लेकर ऐसे नए रूपक और कला बनाने तक जो पुराने कोड्स को ही बदल दें।',
+          deepInsightHi:
+            'Eco **semiotics** को सिर्फ बने-बनाए कोड डिकोड करने से हटाकर **sign production** के एक ऐसे मॉडल की ओर ले जाते हैं जो भौतिक और संज्ञानात्मक मेहनत (*recognition, ostension, replica, invention*) पर टिका है। यह दिखाकर कि बनाने वाले पुराने कोड कैसे इस्तेमाल करते हैं या नए कोड गढ़ते हैं, वे संरचनात्मक semiotics को व्यावहारिक सामाजिक अभ्यास से जोड़ते हैं।',
         },
       ],
       concepts: [
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'C. S. Peirce (1998): Triadic Semiosis and Icon, Index, Symbol',
           tier: 'Basic',
+          simpleBasicsHi:
+            '**Charles Sanders Peirce (1998)** कहते हैं कि कोई भी चिह्न (`representamen`) सिर्फ शब्द और चीज़ पर चिपकाए गए दो-तरफा लेबल की तरह काम नहीं करता, बल्कि हर चिह्न एक तीन-हिस्सों वाले (**triadic**) रिश्ते में चलता है: खुद चिह्न, उसका Object, और उसे समझने वाले के मन में बनने वाला **Interpretant**। जैसे पहाड़ पर उठता धुआं (**Index**), नक्शे पर बनी आग की तस्वीर (**Icon**), और ’FIRE’ लिखा शब्द (**Symbol**) — बिना एक समझने वाले मन (`Interpretant`) के इनमें से कोई भी असली संकेत नहीं बन सकता।',
+          simpleDeepHi:
+            '**Peirce (1998, pp. 4–10)** बताते हैं कि हमारी सोच तीन मानसिक आधारों — एहसास (`qualities`), भौतिक टकराव (`effort`), और आदत/नियम (`thinking`) — से निकलती है। इसी से तीन तरह के चिह्न बनते हैं: **Likeness/Icon** (जो रूप में मिलता है), **Indication/Index** (जो अपने Object से भौतिक या कारण-संबंध से जुड़ा है), और **Symbol** (जो पूरी तरह सामाजिक परंपरा और आदत से अर्थ देता है)।',
           layer1_whatIsIt:
             'In *“What is a sign?”* (`1998, Vol. 2, pp. 4–10`), American logician and pragmatist **Charles Sanders Peirce** argues that a **sign (`representamen`)** never works as a flat two-term label sticking a word onto an object; rather, every sign operates in an irreducible **three-part (`triadic`) relation** uniting *(1)* the **Sign** itself, *(2)* its **Object**, and *(3)* its **Interpretant** (the mental or behavioral effect produced in an interpreter). From how signs connect to objects, Peirce classifies three fundamental sign-types: **Likenesses (`Icons`)**, **Indications (`Indices`)**, and **Symbols**.',
           layer2_whyItMattersAndAnalogy:
@@ -107,6 +127,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Roland Barthes (1964): Signifier, Signified, Signification, and Value',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**Roland Barthes (1964)** *Elements of Semiology* में Saussure के विचारों को भाषा से आगे बढ़ाकर पूरी संस्कृति पर लागू करते हैं। उनके मुताबिक हर चिह्न गत्ते के एक टुकड़े जैसा दो-तरफा होता है — जिसके एक तरफ **Signifier (`signifiant`)** (बोलने की ध्वनि या भौतिक रूप) और दूसरी तरफ **Signified (`signifié`)** (मानसिक अवधारणा, न कि बाहर रखी कोई असली चीज़) है; आप एक तरफ को काटे बिना दूसरी तरफ नहीं काट सकते।',
+          simpleDeepHi:
+            '**Barthes (1964, Part II, Chs. 1–4)** दो चीज़ों में बारीक फर्क करते हैं: **Signification** चिह्न के भीतर Signifier और Signified का जोड़ है, जबकि **Value (`valeur`)** पूरे सिस्टम में दूसरे चिह्नों से उसके अंतर से तय होती है — जैसे 100 रुपये के नोट की कीमत कागज़ से नहीं, बल्कि 50 और 500 के नोटों से उसके फर्क से बनती है। इसके अलावा कपड़ों या खाने जैसे **semiological signs** का एक व्यावहारिक उपयोग (*utilitarian substratum*) भी होता है जिसे संस्कृति अर्थ देती है।',
           layer1_whatIsIt:
             'In Part II (**“Signifier and Signified”**, Chapters 1–4) of *Elements of Semiology* (`1964`), **Roland Barthes** adapts Ferdinand de Saussure’s linguistics into a general science of cultural signs (**semiology**). A **sign** is a two-sided slice uniting an expressive plane—the **Signifier (`signifiant`)**—with a conceptual plane—the **Signified (`signifié`)**—like the front and back of a single sheet of paper. Crucially, the **Signified** is *not* a physical object out in the world, nor a vague mysterious essence; it is purely the **mental representation (`concept`)** activated by the signifier.',
           layer2_whyItMattersAndAnalogy:
@@ -124,6 +148,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Umberto Eco (1985): Sign Production, Typology of Labor & Coding',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '**Umberto Eco (1985)** चिह्नों को ’प्राकृतिक बनाम कृत्रिम’ जैसे पुराने बाइनरी खांचों में बांटने के बजाय पूछते हैं कि चिह्न बनाने में किस तरह की इंसानी मेहनत लगी है। तुलना कीजिए: कॉफी के कप की तरफ उंगली दिखाना (**ostension**), पासपोर्ट पर रबर स्टैंप लगाना (**replica**), और ऐसी नई पेंटिंग बनाना जिसका कोई पुराना नियम ही मौजूद न हो (**invention**) — तीनों अलग तरह की मेहनत से अर्थ पैदा करते हैं।',
+          simpleDeepHi:
+            '**Eco (1985, pp. 176–183)** **sign-production** को चार श्रेणियों में रखते हैं: *recognition* (लक्षण या सुराग पहचानना), *ostension* (असली नमूना दिखाना), *replica* (तय इकाइयों को दोहराना), और *invention* (बिल्कुल नया कोड रच देना)। इसके साथ वे **Ratio Facilis** (जहाँ अभिव्यक्ति पहले से तय कोड के हिसाब से बनती है) और **Ratio Difficilis** (जहाँ सामग्री के अनुसार नया रूप गढ़ना पड़ता है) के बीच फर्क करके semiotics को भौतिक श्रम से जोड़ते हैं।',
           layer1_whatIsIt:
             'In *“Producing signs”* (`1985, pp. 176–183`), Italian semiotician **Umberto Eco** shifts semiotics from passively classifying static signs to asking **how signs are physically and culturally produced**. Rejecting naive theories that divide signs cleanly into “natural vs. conventional” or “iconic vs. arbitrary,” Eco classifies signs by the **kind of human labor (`sign-production`)** required to generate an expression and map it—via established or newly invented **codes**—onto cultural content.',
           layer2_whyItMattersAndAnalogy:
@@ -230,6 +258,8 @@ const suite: CourseStudySuite = {
         'Examines phenomenological ontology and intersubjectivity through **Jean-Paul Sartre’s (1962)** *Being and Nothingness* (Ch. 1 / Introduction: *“The pursuit of being”*) and **Maurice Merleau-Ponty’s (2004, 2007)** *“Other selves and the human world”* (pp. 154–165) and *“What is phenomenology?”* (pp. 55–68).',
       simpleIntro:
         'Think about sitting in a café waiting for a friend who does not show up: you do not merely note an abstract fact—you actively experience her absence coloring the whole room! Existentialism and phenomenology study how the world actually shows up to living, breathing humans rather than sterile laboratory instruments. In this unit, Jean-Paul Sartre opens Being and Nothingness by distinguishing solid, unthinking things (’being-in-itself’) from free, questioning human awareness (’being-for-itself’). Then Maurice Merleau-Ponty explains what phenomenology really asks of us—and shows why you recognize another person’s anger or warmth directly in their gestures, without running a cold logical guess inside your skull.',
+      simpleIntroHi:
+        'सोचिए आप एक कैफे में अपनी दोस्त का इंतज़ार कर रहे हैं और वह नहीं आती: आप सिर्फ एक सूखी जानकारी नोट नहीं करते, बल्कि उसकी गैर-मौजूदगी पूरे कमरे के माहौल पर छा जाती है! **Existentialism** और **phenomenology** यही पढ़ते हैं कि दुनिया किसी प्रयोगशाला की ठंडी मशीन को नहीं, बल्कि जीते-जागते इंसान को असल में कैसी महसूस होती है। इस unit में Jean-Paul Sartre ठोस, बेजान चीज़ों (`being-in-itself`) और आज़ाद, सवाल पूछती हुई मानवीय चेतना (`being-for-itself`) में फर्क दिखाते हैं। फिर Maurice Merleau-Ponty समझाते हैं कि phenomenology हमें जीते-जागते अनुभव के पास वापस कैसे ले जाती है — और हम बिना कोई दिमागी हिसाब लगाए किसी के चेहरे या हाव-भाव में ही उसका गुस्सा या अपनापन सीधे क्यों पढ़ लेते हैं।',
       readingGuides: [
         {
           citation: 'Sartre, J.-P. (1962) — Being and Nothingness (Ch. 1: The Pursuit of Being)',
@@ -237,6 +267,10 @@ const suite: CourseStudySuite = {
             'A paperknife simply is what it is—solid, fixed, and unaware (’being-in-itself,’ en-soi). Human consciousness (’being-for-itself,’ pour-soi) is the opposite: it always looks at objects, asks ’what if?,’ and stands slightly apart from itself—meaning you are defined by your free choices, never stuck like a stone.',
           deepInsight:
             'Sartre’s phenomenological ontology overcomes the Kantian phenomenon/noumenon split by treating appearances as direct disclosures of ’transphenomenal’ being. He establishes a sharp structural divide between dense, self-identical en-soi and pre-reflective, non-substantial consciousness (pour-soi), laying the ontological foundation for radical human freedom.',
+          simpleTakeawayHi:
+            'कागज काटने वाला चाकू बस वही है जो वह है — ठोस, तय और खुद से अनजान (`en-soi` या being-in-itself)। मानवीय चेतना (`pour-soi` या being-for-itself) इसके बिल्कुल उलट है: वह हमेशा चीज़ों को देखती है, ’अगर ऐसा होता तो?’ पूछती है और खुद से एक कदम दूर खड़ी रहती है — यानी आप पत्थर की तरह बंधे नहीं हैं, आपके आज़ाद चुनाव ही आपको गढ़ते हैं।',
+          deepInsightHi:
+            'Sartre की **phenomenological ontology** Kant के appearance बनाम hidden noumenon वाले विभाजन को खत्म करके दिखाती है कि हर दृश्य रूप सीधे **transphenomenal being** को ही प्रकट करता है। वे घने, स्वयं में बंद **en-soi** और पूर्व-चिंतनशील, गैर-ठोस चेतना (**pour-soi**) के बीच तेज ढांचागत अंतर खड़ा करके मानवीय स्वतंत्रता की नींव रखते हैं।',
         },
         {
           citation: 'Merleau-Ponty, M. (2004) — Other Selves and the Human World',
@@ -244,6 +278,10 @@ const suite: CourseStudySuite = {
             'How do you know the stranger across the table actually has feelings and is not a clever robot? Traditional philosophy guessed you infer it by comparing their tears to your own (’argument by analogy’). Merleau-Ponty replies that babies smile back before doing logic—we meet other minds directly through shared, expressive bodily behavior.',
           deepInsight:
             'Merleau-Ponty dismantles the classic ’problem of other minds’ and the intellectualist argument from analogy by rooting intersubjectivity in embodied perception and shared world-engagement. Because mind and gesture are woven together in lived behavior, we encounter others directly within a common cultural and bodily world.',
+          simpleTakeawayHi:
+            'आपको कैसे पता कि सामने बैठा अजनबी सच में दुखी है और कोई चालाक रोबोट नहीं? पुराने दार्शनिक कहते थे कि आप अपने आंसुओं की तुलना उसके आंसुओं से करके अंदाज़ा लगाते हैं (`argument by analogy`)। Merleau-Ponty जवाब देते हैं कि छोटा बच्चा भी तर्क सीखने से पहले ही मुस्कान का जवाब मुस्कान से देता है — हम दूसरे के मन से सीधे उसके शरीर और हाव-भाव की साझा दुनिया में मिलते हैं।',
+          deepInsightHi:
+            'Merleau-Ponty क्लासिक **problem of other minds** और बौद्धिक **argument from analogy** को खारिज करते हुए **intersubjectivity** की जड़ें **embodied perception** और दुनिया से हमारे साझा जुड़ाव में रखते हैं। क्योंकि मन और भाव-भंगिमा जीते-जागते व्यवहार में एक-दूसरे से गुंथे हैं, हम दूसरों से सीधे एक साझी सांस्कृतिक और शारीरिक दुनिया में मिलते हैं।',
         },
         {
           citation: 'Merleau-Ponty, M. (2007) — What Is Phenomenology?',
@@ -251,6 +289,10 @@ const suite: CourseStudySuite = {
             'Before science measures light waves or brain neurons, you are already living inside a colorful, touchable world (the Lebenswelt). Merleau-Ponty explains that phenomenology hits ’pause’ on our textbook theories to look closely at lived experience again—knowing we can never step completely out of our bodies to achieve a god’s-eye view.',
           deepInsight:
             'Synthesizing four hallmarks of phenomenology—description over causal explanation, the radical yet necessarily ’incomplete’ Husserlian epochē, eidetic reflection anchored in existence, and intentionality—Merleau-Ponty shows why Philosophy cannot sever consciousness from its embodied, historical lifeworld (Lebenswelt).',
+          simpleTakeawayHi:
+            'विज्ञान के प्रकाश की तरंगें या दिमाग के न्यूरॉन्स मापने से पहले ही आप एक रंगीन, छूने लायक दुनिया (**Lebenswelt**) में जी रहे होते हैं। Merleau-Ponty बताते हैं कि phenomenology हमारी किताबी थ्योरीज़ पर थोड़ी देर के लिए ’pause’ बटन दबाकर उस सीधे अनुभव को फिर से देखती है — यह मानते हुए कि हम कभी अपने शरीर से पूरी तरह बाहर निकलकर भगवान जैसी तटस्थ नज़र नहीं पा सकते।',
+          deepInsightHi:
+            'Phenomenology के चार मुख्य स्तंभों — व्याख्या के बजाय **description**, ज़रूरी पर हमेशा ’अधूरी’ रहने वाली Husserlian **epochē**, असली जिंदगी से जुड़ी **eidetic reflection**, और **intentionality** — को जोड़कर Merleau-Ponty साबित करते हैं कि दर्शन चेतना को उसके **embodied, historical lifeworld (`Lebenswelt`)** से अलग नहीं कर सकता।',
         },
       ],
       concepts: [
@@ -258,6 +300,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Sartre (1962): “The Pursuit of Being,” Phenomenon vs. Transphenomenality, and En-soi vs. Pour-soi',
           tier: 'Basic',
+          simpleBasicsHi:
+            '**Jean-Paul Sartre (1962)** *Being and Nothingness* की शुरुआत में ’भीतरी सच बनाम बाहरी दिखावा’ जैसे पुराने द्वंद्वों को हटाते हुए कहते हैं कि चीज़ें अपने रूपों (`phenomena`) के ज़रिए ही खुलती हैं। लेकिन एक बेंच पर रखे पत्थर (`être-en-soi`) और अपने भविष्य के बारे में सोचते छात्र (`être-pour-soi`) की तुलना करें: पत्थर बस वही है जो वह है — ठोस, पूरा और बिना किसी पछतावे या संभावना के — जबकि चेतना लगातार अपने आप से बाहर झांकती और चुनाव करती रहती है।',
+          simpleDeepHi:
+            '**Sartre (1962, Ch. 1)** का तर्क तीन चरणों में चलता है: पहला, **Monism of the Phenomenon** यानी भीतर-बाहर का द्वैत खत्म; दूसरा, **Pre-reflective Cogito** और **Ontological Proof** जो दिखाते हैं कि चेतना हमेशा अपने से परे किसी वास्तविक सत्ता (`transphenomenal being`) की ओर खुलती है; और तीसरा, **En-soi** (जो अपने आप से पूरी तरह एक है) बनाम **Pour-soi** (चेतना, जो **negation** लाती है और वह नहीं है जो वह है, बल्कि जो वह खुद को बनाती है)।',
           layer1_whatIsIt:
             'In *“The pursuit of being”* (Introduction to *Being and Nothingness*, `1962`), **Jean-Paul Sartre** clears away old dualisms—such as “hidden essence vs. surface appearance” or “inner mind vs. outer matter”—by embracing phenomenology’s starting point: the **phenomenon** reveals what something truly is in a series of appearances. Yet Sartre immediately warns against collapsing reality into mere subjective perceptions (`Berkeleyan idealism`): the **being of the phenomenon** exceeds our fleeting glimpse of it (**transphenomenality**), splitting fundamental reality into two radically opposed modes: **Being-in-itself (`être-en-soi`)** and **Being-for-itself (`être-pour-soi`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -275,6 +321,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Merleau-Ponty (2007): “What Is Phenomenology?” — Description, Incomplete Epochē & Lebenswelt',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**Maurice Merleau-Ponty (2007)** *Phenomenology of Perception* की मशहूर भूमिका में पूछते हैं कि जब विज्ञान पहले से ही सब कुछ माप रहा है तो phenomenology क्या करती है? किसी जंगल को सिर्फ सैटेलाइट नक्शे और केमिस्ट्री से समझना एक बात है, और उसके पत्तों के नीचे पैदल चलकर नमी और रास्ता महसूस करना दूसरी बात — phenomenology विज्ञान या किताबी बुद्धि से पहले की उस जीती-जागती दुनिया (**Lebenswelt**) का सीधा **description** करती है।',
+          simpleDeepHi:
+            '**Merleau-Ponty (2007, pp. 55–68)** चार विरोधाभास सुलझाते हैं: विज्ञान की यांत्रिक व्याख्या के बजाय शुद्ध **description**; Husserl की **epochē (reduction)** का लगातार अभ्यास, जिसका ’पूरी तरह संभव न होना’ ही साबित करता है कि हम दुनिया से जुड़े हैं; अमूर्त तत्व (`essences`) के बजाय अस्तित्व में बसी समझ; और चेतना की **intentionality** जो हमें हमारी ऐतिहासिक **Lebenswelt** में जड़ती है।',
           layer1_whatIsIt:
             'In *“What is phenomenology?”* (`2007, pp. 55–68`—the famous Preface to *Phenomenology of Perception*), **Maurice Merleau-Ponty** asks why phenomenology seems perpetually caught in contradictions (`seeking essences yet returning to concrete existence; aiming at rigor yet rooted in historical life`). His answer redefines philosophy: phenomenology is neither objective causal **explanation** (`empirical science`) nor bloodless **intellectualist reconstruction** (`neo-Kantianism`); it is a rigorous **descriptive return to the “things themselves”**—to the pre-reflective **lived world (`Lebenswelt`)** prior to scientific abstraction.',
           layer2_whyItMattersAndAnalogy:
@@ -292,6 +342,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Merleau-Ponty (2004): “Other Selves and the Human World” — Embodied Intersubjectivity vs. Analogy',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '**Merleau-Ponty (2004)** पुरानी समस्या ’दूसरों के मन को कैसे जानें’ को उलट देते हैं। पारंपरिक दर्शन कहता है कि हम अपनी निजी चेतना में बंद हैं और दूसरे के चेहरे को देखकर रिस्की अंदाज़ा (**Argument from Analogy**) लगाते हैं कि शायद उसके अंदर भी मन होगा। लेकिन ज़रा एक छोटे बच्चे को देखिए — बिना किसी मनोविज्ञान की थ्योरी जाने वह तुरंत मुस्कुराने या गुस्से के तनाव को सामने वाले के शरीर में ही महसूस कर लेता है।',
+          simpleDeepHi:
+            '**Merleau-Ponty (2004, pp. 154–165)** तीन कदमों में **solipsism** को तोड़ते हैं: पहला, **Argument from Analogy** गोल-मोल तर्क में फंसता है क्योंकि तुलना करने के लिए पहले से दूसरे के मन की पहचान चाहिए; दूसरा, शरीर और हाव-भाव ही जीती-जागती चेतना की अभिव्यक्ति हैं (**embodied comportment**); और तीसरा, एक साझे सांस्कृतिक **interworld** और संवाद में हम मिलते हैं — हालांकि यहाँ Sartre के सिर्फ वस्तु बना देने वाले **Gaze** से बचकर भी अनुभव की असली विषमता बनी रहती है।',
           layer1_whatIsIt:
             'In *“Other selves and the human world”* (`2004, pp. 154–165`), **Maurice Merleau-Ponty** dismantles the classic “Problem of Other Minds.” Traditional philosophy traps me inside my private consciousness and forces me to *infer* by risky analogy (`“his body moves like mine when angry, so maybe a hidden mind lurks inside him”`). Merleau-Ponty argues instead that we perceive **another self directly through expressive bodily comportment** inside a shared **human/cultural world** (`tools, language, streets, gestures`), long before reflective doubt invents solipsism.',
           layer2_whyItMattersAndAnalogy:
@@ -398,6 +452,8 @@ const suite: CourseStudySuite = {
         'Examines how human knowledge, truth, and political co-existence are structured by deeper interests and ideological frames via **Jürgen Habermas** (*“Knowledge and human interests: A general perspective”*, pp. 255–267) and **Slavoj Žižek (2008)** (*“Tolerance as an ideological category”*, *Critical Inquiry* 34/4, pp. 660–682).',
       simpleIntro:
         'We like to think pure knowledge sits high above politics and human desires—that facts are simply facts. Yet ask yourself: why do societies pour billions into rocket engineering or surveillance tech, while struggling to fund conversations about historical injustice? Jürgen Habermas argues that human knowledge is always steered by three deep interests: controlling nature, understanding one another, and freeing ourselves from hidden domination. Slavoj Žižek then adds a provocative modern twist: when politicians tell us conflicts over poverty or power are merely ’cultural differences’ we should politely ’tolerate,’ tolerance itself can become a disguise that keeps unfair structures safely untouched.',
+      simpleIntroHi:
+        'हम यह मानकर चलते हैं कि शुद्ध ज्ञान राजनीति और मानवीय इच्छाओं से बहुत ऊपर बैठा है — तथ्य बस तथ्य होते हैं। लेकिन खुद से पूछिए: समाज रॉकेट इंजीनियरिंग या निगरानी तकनीक पर अरबों रुपये क्यों खर्च करता है, जबकि ऐतिहासिक अन्याय पर खुलकर बातचीत के लिए संसाधन क्यों कम पड़ते हैं? **Jürgen Habermas** तर्क देते हैं कि हमारा ज्ञान हमेशा तीन गहरे **interests** से चलता है: प्रकृति पर काबू पाना, एक-दूसरे को समझना, और छिपे हुए दमन से आज़ाद होना। **Slavoj Žižek** इसमें एक तीखा आधुनिक मोड़ जोड़ते हैं: जब नेता गरीबी या सत्ता के झगड़ों को बस ’सांस्कृतिक मतभेद’ कहकर हमें शालीनता से **’tolerate’** करने की सलाह देते हैं, तो यही tolerance अन्यायपूर्ण व्यवस्था को सुरक्षित रखने का पर्दा बन जाती है।',
       readingGuides: [
         {
           citation: 'Habermas, J. (n.d.) — Knowledge and Human Interests',
@@ -405,6 +461,10 @@ const suite: CourseStudySuite = {
             'Is science completely detached from human needs? Habermas argues against that ’objectivist illusion,’ showing that three deep drives guide our knowing: a technical interest in controlling nature (natural sciences), a practical interest in understanding people (humanities), and an emancipatory interest in spotting and breaking unfair social blinders.',
           deepInsight:
             'Habermas dismantles positivism’s value-neutral ’objectivist illusion’ by rooting inquiry in three transcendental-anthropological knowledge-constitutive interests (technical, practical/hermeneutic, and emancipatory). Combining psychoanalysis and Marxian ideology critique, emancipatory reflection dissolves ’pseudo-nature’—social domination disguised as unchangeable natural necessity.',
+          simpleTakeawayHi:
+            'क्या विज्ञान सचमुच इंसानी ज़रूरतों से बिल्कुल अलग और तटस्थ होता है? Habermas इस **’objectivist illusion’** का खंडन करते हुए दिखाते हैं कि ज्ञान की तीन बुनियादी इच्छाएं होती हैं: प्रकृति को काबू करने की **technical interest** (प्राकृतिक विज्ञान), लोगों और अर्थों को समझने की **practical interest** (मानविकी), और गलत सामाजिक बंधनों को पहचानकर तोड़ने की **emancipatory interest**।',
+          deepInsightHi:
+            'Habermas **positivism** के मूल्य-तटस्थ ’objectivist illusion’ को तोड़कर ज्ञान को तीन गहरे **knowledge-constitutive interests** (*technical, practical/hermeneutic, emancipatory*) में जोड़ते हैं। मनोविश्लेषण और मार्क्सवादी विचारधारा-आलोचना को मिलाकर **emancipatory reflection** उस **pseudo-nature** को खोलती है जहाँ सामाजिक दमन खुद को अटल प्राकृतिक नियम जैसा दिखाता है।',
         },
         {
           citation: 'Žižek, S. (2008) — Tolerance as an Ideological Category',
@@ -412,6 +472,10 @@ const suite: CourseStudySuite = {
             'Being tolerant sounds purely virtuous—until you notice how often political problems get relabeled as private ’lifestyle clashes.’ Žižek warns that today’s liberal ’tolerance’ frequently tells oppressed groups to stay peaceful while ignoring real economic and political inequalities, turning urgent struggles for justice into polite cultural etiquette.',
           deepInsight:
             'Žižek diagnoses liberal multiculturalism’s discourse of tolerance as a key mechanism of ’post-politics’—the culturalization of political antagonism. By translating structural socio-economic conflict into issues of cultural sensitivity and private lifestyle, ideological tolerance forecloses genuine collective transformation.',
+          simpleTakeawayHi:
+            'सहनशील या ’tolerant’ होना सुनने में बहुत अच्छा लगता है — जब तक आप यह न देखें कि राजनीतिक लड़ाई को कितनी बार निजी ’लाइफस्टाइल का फर्क’ बताकर टाल दिया जाता है। Žižek चेतावनी देते हैं कि आज की उदारवादी **tolerance** अक्सर दबे हुए समूहों को शांत रहने को कहती है जबकि असली आर्थिक और राजनीतिक गैर-बराबरी को अनदेखा करती है, और न्याय के संघर्ष को बस शिष्टाचार का मुद्दा बना देती है।',
+          deepInsightHi:
+            'Žižek उदारवादी **multiculturalism** की **tolerance** वाली भाषा को **post-politics** — यानी राजनीतिक विरोध के **culturalization of politics** — के मुख्य औज़ार के रूप में पहचानते हैं। ढांचागत आर्थिक-राजनीतिक टकरावों को सांस्कृतिक संवेदनशीलता और निजी पहचान का मसला बनाकर वैचारिक सहनशीलता असली सामाजिक बदलाव का रास्ता बंद कर देती है।',
         },
       ],
       concepts: [
@@ -419,6 +483,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Habermas: Critique of the “Objectivist Illusion” and the Three Knowledge-Constitutive Interests',
           tier: 'Basic',
+          simpleBasicsHi:
+            '**Jürgen Habermas** **positivism** के इस भ्रम (**objectivist illusion**) पर हमला करते हैं कि विज्ञान बस चुपचाप दुनिया का आईना दिखाता है और उसका मानवीय हितों से कोई लेना-देना नहीं। एक ही नदी घाटी को देखते तीन लोगों पर सोचिए: इंजीनियर बांध बनाने के लिए बहाव नापता है (**technical**), इतिहासकार वहां की पुरानी कविताएं पढ़कर लोगों की जीवनशैली समझता है (**practical**), और एक आलोचक पूछता है कि बांध से किसकी ज़मीन छिनेगी और किसका मुनाफा बढ़ेगा (**emancipatory**)।',
+          simpleDeepHi:
+            '**Habermas (pp. 255–267)** सामाजिक माध्यम, ज्ञान-हित और विज्ञान का सटीक त्रिकोण बनाते हैं: *Work / Instrumental Action* से **Technical Interest** वाले **Empirical-Analytic Sciences** चलते हैं; *Language / Interaction* से **Practical Interest** वाले **Hermeneutic Sciences** चलते हैं; और *Power / Domination* से **Emancipatory Interest** वाले **Critical Sciences** जन्म लेते हैं जो **self-reflection** से विचारधारात्मक जकड़न तोड़ते हैं।',
           layer1_whatIsIt:
             'In *“Knowledge and human interests: A general perspective”* (`pp. 255–267`), Frankfurt School philosopher **Jürgen Habermas** attacks **positivism’s “objectivist illusion”**—the myth that science is pure, disinterested contemplation mirroring an untouched universe. Against classical Greek *theōria* and modern scientism alike, Habermas proves that all human inquiry is guided by three deep **knowledge-constitutive cognitive interests (`Erkenntnisinteressen`)** anchored in how our species reproduces itself: *(1)* **Technical interest** (control over nature), *(2)* **Practical interest** (mutual understanding in culture/history), and *(3)* **Emancipatory interest** (liberation from unexamined domination).',
           layer2_whyItMattersAndAnalogy:
@@ -436,6 +504,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Žižek (2008): “Tolerance as an Ideological Category” & the Culturalization of Politics',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**Slavoj Žižek (2008)** आज के सबसे प्यारे उदारवादी गुण **’tolerance’** को उलटकर दिखाते हैं। सोचिए दो कारखानों वाले शहरों में कम वेतन और बेरोज़गारी से नाराज़ मज़दूर आपस में जातीय या धार्मिक तनाव में उलझे हैं, और एक कॉर्पोरेट NGO आकर ’Cross-Cultural Tolerance Workshop’ चलाता है — सबके खाने और संगीत की तारीफ करता है, लेकिन वेतन या हक पर एक शब्द नहीं बोलता।',
+          simpleDeepHi:
+            '**Žižek (2008, pp. 660–682)** इसे **culturalization of politics** कहते हैं: उदारवादी **post-politics** ने न्याय और समानता जैसे शब्दों की जगह ’सहनशीलता’ रख दी है। यह दूसरों की नज़दीकी और असली सांस्कृतिक भिन्नता (*Neighbor’s jouissance*) को सुरक्षित दूरी पर रखती है और असली आर्थिक-राजनीतिक टकरावों को मानो प्राकृतिक ’सांस्कृतिक फर्क’ मानकर ढक देती है।',
           layer1_whatIsIt:
             'In *“Tolerance as an ideological category”* (`Critical Inquiry`, `2008, pp. 660–682`), **Slavoj Žižek** flips today’s most celebrated liberal virtue upside down: far from being a neutral ethical triumph, contemporary multicultural **“tolerance” operates as a post-political ideology**. Through what Žižek calls the **culturalization of politics**, concrete political and economic antagonisms—exploitation, class struggle, imperial violence, structural inequality—are **repackaged as harmless “cultural differences”** that simply need polite mutual “respect” and sensitivity training instead of systemic change.',
           layer2_whyItMattersAndAnalogy:
@@ -453,6 +525,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Unit 3 Synthesis: Naturalization of Antagonisms — Pseudo-Nature (Habermas) Meets Post-Politics (Žižek)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Unit 3 के **Habermas** और **Žižek** को एक साथ रखने पर इस पूरे अध्याय का असली सूत्र सामने आता है: **’Naturalization of political antagonisms’**। चाहे कोई समाज कहे कि ’गरीबी तो बस बाजार के प्राकृतिक नियम की तरह काम करती है’ (Habermas जिस भ्रम से लड़ते हैं) या कहे कि ’सारा झगड़ा तो पुरानी सांस्कृतिक गलतफहमी है जिसे प्यार से झेलना चाहिए’ (Žižek जिसकी पोल खोलते हैं) — दोनों मामलों में इंसान के बनाए अन्याय को अटल प्रकृति बता दिया जाता है।',
+          simpleDeepHi:
+            'दोनों चिंतक **naturalization** की अलग-अलग परतें खोलते हैं: **Habermas** के यहाँ तकनीकवादी तटस्थता सामाजिक दबावों को **pseudo-nature** बना देती है, जिसका इलाज **emancipatory self-reflection** और संवाद है; वहीं **Žižek** के यहाँ बहुसंस्कृतिवादी **post-politics** वर्ग और सत्ता के संघर्ष को सांस्कृतिक पहचान में बदल देती है, जिसे तोड़ने के लिए असली राजनीतिक **antagonism** को फिर से मंच पर लाना ज़रूरी है।',
           layer1_whatIsIt:
             'Bringing **Habermas** and **Žižek (2008)** together uncovers the unifying theme of Unit 3: **“Naturalization of political antagonisms.”** Both thinkers expose how historically manufactured power structures disguise themselves as **unchangeable “natural” facts**—whether through **positivist scientism** (`Habermas`: treating social relations as mechanical laws) or **liberal multicultural tolerance** (`Žižek`: treating class and geopolitical conflicts as timeless cultural/ethnic traits). Yet they sharply disagree over **what cures ideology**: rational communicative emancipation (`Habermas`) vs. confronting irreducible traumatic antagonism (`Žižek`).',
           layer2_whyItMattersAndAnalogy:
@@ -559,6 +635,8 @@ const suite: CourseStudySuite = {
         'Investigates how self-identity is forged through external images, representational spaces, and historical practices of the self via **Jacques Lacan’s (2002)** *“The mirror stage”* (*Écrits*), **Michel Foucault’s (1966)** analysis of Velázquez’s *Las Meninas* [printed *“Las minas”* in the DU PDF] (*The Order of Things*, pp. 3–42), and **Foucault’s (2000)** *“The hermeneutic of the subject”* (*Essential Works*, Vol. 1).',
       simpleIntro:
         'Look in a mirror and say ’that’s me!’—it feels obvious, right? Yet this closing unit reveals why that confident sense of ’I’ might be our deepest illusion. Psychoanalyst Jacques Lacan traces it back to infancy: seeing a neat, whole reflection in the mirror makes a clumsy baby fall in love with an imaginary unity (’méconnaissance’) that hides inner fragmentation. Michel Foucault then studies Velázquez’s famous painting Las Meninas to show how classical art and knowledge leave out the very sovereign observer who thinks they run the show—before turning to ancient Greek ’care of the self’ to ask how we might ethically remake ourselves today.',
+      simpleIntroHi:
+        'आईने में देखकर ’यह मैं हूँ!’ कहना कितना आसान लगता है, है ना? लेकिन यह आखिरी unit बताता है कि हमारा यह आत्मविश्वासी ’मैं’ शायद हमारी सबसे गहरी गलतफहमी हो सकती है। मनोविश्लेषक **Jacques Lacan** इसकी जड़ बचपन में खोजते हैं: जब ठीक से चल भी न पाने वाला छोटा बच्चा आईने में अपनी एक साफ, जुड़ी हुई तस्वीर देखता है, तो वह उस काल्पनिक पूर्णता से प्यार कर बैठता है (**méconnaissance**), जो उसके भीतर की बिखरी हुई बेबसी को छिपा लेती है। इसके बाद **Michel Foucault** Velázquez की मशहूर पेंटिंग *Las Meninas* से दिखाते हैं कि ज्ञान की शास्त्रीय प्रणाली उस देखने वाले मालिक को ही बाहर छोड़ देती है जो खुद को केंद्र मानता है — और फिर वे प्राचीन यूनानी **’care of the self’** की ओर लौटकर पूछते हैं कि आज हम खुद को नैतिक रूप से कैसे गढ़ सकते हैं।',
       readingGuides: [
         {
           citation: 'Lacan, J. (2002) — The Mirror Stage',
@@ -566,6 +644,10 @@ const suite: CourseStudySuite = {
             'Around six to eighteen months, a baby who cannot yet walk steadily sees its whole tidy body in a mirror and beams with delight. Lacan says our adult ego stays hooked on that mirror trick: we identify with a neat outer image that masks how split, needy, and unfixed we actually feel inside.',
           deepInsight:
             'Lacan’s Mirror Stage accounts for the formation of the ego (moi) within the Imaginary order: by identifying with an external, unified gestalt, the infant overcomes felt motor helplessness only through foundational misrecognition (méconnaissance)—permanently shattering Descartes’s self-transparent, sovereign cogito.',
+          simpleTakeawayHi:
+            'छह से अठारह महीने का बच्चा, जो अभी ठीक से खड़ा भी नहीं हो पाता, आईने में अपना पूरा साफ़ शरीर देखकर खुशी से उछल पड़ता है। Lacan कहते हैं कि बड़ा होने के बाद भी हमारा **ego** उसी आईने के जादू में फंसा रहता है: हम एक साफ़-सुथरी बाहरी छवि को खुद समझ लेते हैं जो भीतर के टूटेपन, ज़रूरतों और अस्थिरता को ढके रहती है।',
+          deepInsightHi:
+            'Lacan का **Mirror Stage** **Imaginary order** में **ego (`moi`)** के बनने की प्रक्रिया समझाता है: बाहर की एक एकीकृत **gestalt** से पहचान जोड़कर शिशु अपनी शारीरिक असहायता को एक बुनियादी गलतफहमी (**méconnaissance**) के ज़रिए पार करता है — जिससे Descartes का खुद को पूरी तरह जानने वाला **cogito** हमेशा के लिए टूट जाता है।',
         },
         {
           citation: 'Foucault, M. (1966) — Las Meninas (The Order of Things)',
@@ -573,6 +655,10 @@ const suite: CourseStudySuite = {
             'In Velázquez’s famous painting Las Meninas, the artist looks straight out at you, yet a tiny mirror in the back shows the King and Queen standing right where you stand! Foucault uses this clever visual puzzle to reveal a blind spot in classical thought: a system can map everything except the human viewer organizing the map.',
           deepInsight:
             'Foucault reads Velázquez’s Las Meninas as the visual emblem of the Classical episteme’s limits: representation represents every element of its own staging except the sovereign spectator-subject, whose empty, paradoxical place signals the threshold before ’Man’ emerges as both knowing subject and known object.',
+          simpleTakeawayHi:
+            'Velázquez की मशहूर पेंटिंग *Las Meninas* में चित्रकार कैनवास के पीछे से सीधे आपकी तरफ देख रहा है, लेकिन पीछे लगे एक छोटे से आईने में राजा-रानी बिल्कुल उसी जगह खड़े दिखते हैं जहाँ आप खड़े हैं! Foucault इस चालाक पहेली के ज़रिए दिखाते हैं कि शास्त्रीय ज्ञान हर चीज़ का नक्शा बना सकता है, सिवाय उस देखने वाले इंसान के जो उस नक्शे को बना रहा है।',
+          deepInsightHi:
+            'Foucault *Las Meninas* को **Classical episteme** की सीमा के प्रतीक के रूप में पढ़ते हैं: यहाँ **representation** अपनी पूरी व्यवस्था दिखाता है, सिवाय उस **sovereign spectator-subject** के, जिसकी खाली जगह उस मोड़ का संकेत देती है जहाँ से आधुनिक ’Man’ जानने वाले विषय और जाने जाने वाले वस्तु दोनों के रूप में उभरता है।',
         },
         {
           citation: 'Foucault, M. (2000) — The Hermeneutic of the Subject',
@@ -580,6 +666,10 @@ const suite: CourseStudySuite = {
             'Modern schools assume anyone can grasp truth purely by solving equations or reading books, no matter how recklessly they live. Foucault looks back to Socrates and the Stoics—who insisted ’care of the self’ (practicing honesty, courage, and self-discipline) must transform who you are before you can truly receive truth.',
           deepInsight:
             'Contrasting ancient epimeleia heautou (care of the self) with the modern ’Cartesian moment’—which severed spiritual self-transformation from cognitive access to truth—Foucault outlines an ethics of self-fashioning (askēsis) that resists normalizing biopower without retreating into sovereign egoism.',
+          simpleTakeawayHi:
+            'आधुनिक स्कूल-कॉलेज मानते हैं कि कोई भी व्यक्ति चाहे जैसा भी लापरवाह जीवन जिए, बस किताबें पढ़कर या समीकरण हल करके सच जान सकता है। Foucault Socrates और Stoics की याद दिलाते हैं, जो मानते थे कि सच को पाने के लिए पहले **’care of the self’** — यानी ईमानदारी, साहस और आत्म-अनुशासन के अभ्यास से खुद को बदलना ज़रूरी होता है।',
+          deepInsightHi:
+            'प्राचीन **epimeleia heautou** (आत्म-देखभाल) और आधुनिक **Cartesian moment** — जिसने सत्य तक पहुँच को भीतरी बदलाव से अलग कर दिया — की तुलना करके Foucault **askēsis** पर आधारित आत्म-निर्माण की एक ऐसी नैतिकता रखते हैं जो सामान्य बनाने वाली **biopower** का विरोध करती है।',
         },
       ],
       concepts: [
@@ -587,6 +677,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Lacan (2002): The Mirror Stage, Imaginary Gestalt, and Méconnaissance',
           tier: 'Basic',
+          simpleBasicsHi:
+            '**Jacques Lacan (2002)** Descartes के आज़ाद, खुद को जानने वाले ’मैं’ के सपने को तोड़ देते हैं। सोचिए एक छोटा बच्चा जो अभी अपने हाथ-पैर भी ठीक से संभाल नहीं पा रहा (`fragmented body`), अचानक आईने में अपनी एक सीधी, जुड़ी हुई मूर्ति जैसी तस्वीर देखता है और खुश हो जाता है — ’अंदर मैं लड़खड़ा रहा हूँ, पर आईने में कितना पूरा दिखता हूँ!’ यही शुरुआती भ्रम हमारे **ego (`moi`)** की नींव बन जाता है।',
+          simpleDeepHi:
+            '**Lacan (2002)** **Imaginary ego** के पाँच चरण दिखाते हैं: इंसान समय से पहले जन्म के कारण शुरुआती बिखराव (*corps morcelé*) झेलता है; आईने की एकीकृत **gestalt** (*Ideal-I*) देखकर खुशी से जुड़ता है; इससे जो पहचान बनती है वह **méconnaissance (misrecognition)** है क्योंकि हमारी असली पूर्णता एक बाहरी छवि में फंसी है; यही एक कठोर **alienating armor** और दूसरों के प्रति अंदरूनी **aggressivity** पैदा करती है।',
           layer1_whatIsIt:
             'In *“The Mirror Stage as Formative of the *I* Function as Revealed in Psychoanalytic Experience”* (`2002, Écrits`), French psychoanalyst **Jacques Lacan** overturns the Cartesian dream of an autonomous, self-made “I.” Observing human infants (6–18 months) recognizing their reflection in a mirror with sudden **jubilation**, Lacan argues that the **ego (`moi`) is NOT an inner biological core**, nor a self-transparent rational master: it is an **externalized visual armor** forged by identifying with a deceptive image outside oneself—a structural **misrecognition (`méconnaissance`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -604,6 +698,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Foucault (1966): Las Meninas [“Las minas”] — Self-Referential Representation & Sovereign Absence',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '*The Order of Things* की शुरुआत में **Michel Foucault (1966)** (जिसे DU सिलेबस में गलती से ’Las minas’ लिखा गया है) Diego Velázquez की पेंटिंग *Las Meninas* का गहरा विश्लेषण करते हैं। सोचिए आप उस कैमरे की तस्वीर खींचने की कोशिश कर रहे हैं जिससे आप ठीक अभी फोटो खींच रहे हैं — कैमरे के लेंस और फ्रेम बनाने वाला खुद हमेशा फ्रेम से बाहर रह जाता है; ठीक वैसे ही इस पेंटिंग में कैनवास की पीठ और सामने खड़ा दर्शक/राजा एक अनोखा खाली केंद्र बनाते हैं।',
+          simpleDeepHi:
+            '**Foucault (1966, pp. 3–42)** दिखाते हैं कि *Las Meninas* **representation** के खुद को दर्शाने की कोशिश है: चित्रकार की नज़र दर्शक से टकराती है, कैनवास का सामने वाला हिस्सा छुपा है, और पीछे का छोटा आईना मॉडल बने राजा-रानी की झलक देता है। इस पेंटिंग में मॉडल, चित्रकार और दर्शक के इस **absent nexus** से साबित होता है कि **Classical episteme** में अभी आधुनिक ’Man’ — जो देखता भी है और खुद अध्ययन का विषय भी है — पैदा नहीं हुआ था।',
           layer1_whatIsIt:
             'Opening *The Order of Things: An Archaeology of the Human Sciences* (`1966, pp. 3–42`—listed with the PDF typo *“Las minas”* in the DU syllabus), **Michel Foucault** conducts a dazzling philosophical anatomy of Diego Velázquez’s 1656 masterpiece ***Las Meninas*** (`pp. 3–16`, introducing the Classical *episteme* explored through p. 42). Velázquez paints himself standing behind a huge canvas turned away from us, gazing outward toward the viewer’s exact spot—while a tiny background mirror dimly reflects **King Philip IV and Queen Mariana** standing *where we stand*! Foucault reads this as **“representation undertaking to represent itself”**—exposing the hidden paradox of Classical knowledge: **representation cannot represent the very subject (`“Man”`) who makes representation possible**.',
           layer2_whyItMattersAndAnalogy:
@@ -621,6 +719,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Foucault (2000): “The Hermeneutic of the Subject” — Care of the Self (Epimeleia Heautou) vs. the Cartesian Moment',
           tier: 'Expert',
+          simpleBasicsHi:
+            '**Foucault (2000)** प्राचीन और आधुनिक दर्शन में दो मंत्रों का फर्क बताते हैं: **’Know thyself’ (`gnōthi seauton`)** और **’Care for yourself’ (`epimeleia heautou`)**। संगीत या चिकित्सा की दो तरह की ट्रेनिंग सोचिए: एक में आप घमंडी और बिखरे रहकर भी बस टेक्निकल किताबें रट लेते हैं (**modern knowledge without conversion**), जबकि प्राचीन दर्शन में सच तक पहुँचने के लिए पहले अभ्यास, संयम और गुरु के साथ खुद के स्वभाव को बदलना शर्त थी।',
+          simpleDeepHi:
+            '**Foucault (2000)** की यह **genealogy** दिखाती है कि Socrates से लेकर Stoics तक **epimeleia heautou** (आत्म-देखभाल / आध्यात्मिक **askēsis**) मुख्य था और ’खुद को जानना’ उसी का हिस्सा था। लेकिन **Cartesian moment** ने ज्ञान को सिर्फ सही विधि (`method`) का मामला बना दिया और सत्य को व्यक्ति के **transformation of being** से अलग कर दिया।',
           layer1_whatIsIt:
             'In *“The hermeneutic of the subject”* (`2000, Essential Works Vol. 1`—Foucault’s summary of his 1981–82 Collège de France lectures), **Michel Foucault** transforms our view of ancient and modern philosophy by contrasting two imperatives: **“Know thyself” (`gnōthi seauton`)** and **“Care for yourself” (`epimeleia heautou`)**. For nearly a millennium of Greek, Hellenistic, and Roman antiquity, self-knowledge was **subordinate** to *care of the self*—meaning you could only access truth by **transforming your very mode of being** through ascetic exercises (**spirituality**). Foucault’s bombshell: the **“Cartesian moment”** severed truth from self-transformation, declaring **methodical cognition alone** sufficient for truth without spiritual conversion!',
           layer2_whyItMattersAndAnalogy:

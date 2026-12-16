@@ -5,7 +5,10 @@ import { RichText } from '../RichText';
 
 interface LayeredConceptsViewProps {
   suite: CourseStudySuite;
+  language: StudyLanguage;
 }
+
+import type { StudyLanguage } from '../../utils/storage';
 
 const TIER_CLASS: Record<DifficultyTier, string> = {
   Basic: 'is-valid',
@@ -14,7 +17,7 @@ const TIER_CLASS: Record<DifficultyTier, string> = {
   Expert: 'is-danger',
 };
 
-export function LayeredConceptsView({ suite }: LayeredConceptsViewProps) {
+export function LayeredConceptsView({ suite, language }: LayeredConceptsViewProps) {
   const [unitFilter, setUnitFilter] = useState<'all' | number>('all');
   const [tierFilter, setTierFilter] = useState<'all' | DifficultyTier>('all');
   const [query, setQuery] = useState('');
@@ -137,6 +140,16 @@ export function LayeredConceptsView({ suite }: LayeredConceptsViewProps) {
             <div className="surface-panel unit-intro-card">
               <span className="unit-badge tabular">Unit {unit.unitNumber}</span>
               <h2 className="section-title">{unit.unitTitle}</h2>
+              {language === 'hi' && unit.simpleIntroHi && (
+                <div className="simple-primer-box" style={{ marginTop: 10, marginBottom: 8 }}>
+                  <div className="simple-primer-head">
+                    <span>सरल हिंदी में Unit {unit.unitNumber} की समझ (English Terms Included)</span>
+                  </div>
+                  <p className="prose-body">
+                    <RichText text={unit.simpleIntroHi} />
+                  </p>
+                </div>
+              )}
               <p className="prose-body">
                 <RichText text={unit.whatThisUnitCovers} />
               </p>
@@ -156,6 +169,24 @@ export function LayeredConceptsView({ suite }: LayeredConceptsViewProps) {
                       </div>
                       <span className={`ledger-pill ${TIER_CLASS[c.tier]}`}>{c.tier}</span>
                     </div>
+
+                    {language === 'hi' && c.simpleBasicsHi && (
+                      <div className="simple-primer-box">
+                        <div className="simple-primer-head">
+                          <span>सरल हिंदी · Basics → Deep (English Terms Preserved)</span>
+                        </div>
+                        <p className="prose-body">
+                          <strong>आसान समझ (Basics): </strong>
+                          <RichText text={c.simpleBasicsHi} />
+                        </p>
+                        {c.simpleDeepHi && (
+                          <p className="prose-body prose-sub">
+                            <strong>गहरी समझ (Deep &amp; Debate): </strong>
+                            <RichText text={c.simpleDeepHi} />
+                          </p>
+                        )}
+                      </div>
+                    )}
 
                     <div className="layer-grid-base">
                       <div className="concept-slot">

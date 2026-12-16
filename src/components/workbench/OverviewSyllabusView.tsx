@@ -5,6 +5,7 @@ import {
   CheckCircle2,
   ChevronDown,
   ChevronRight,
+  Languages,
   Lightbulb,
   Sparkles,
   XCircle,
@@ -16,7 +17,7 @@ import type {
   ReadingGuideItem,
   SemesterNumber,
 } from '../../types/duSuite';
-import type { WorkspaceTab } from '../../utils/storage';
+import type { StudyLanguage, WorkspaceTab } from '../../utils/storage';
 import { isSuiteAuthored } from '../../data/suiteRegistry';
 import { RichText } from '../RichText';
 
@@ -26,6 +27,8 @@ interface OverviewSyllabusViewProps {
   allCourses: CatalogCourse[];
   onSelectCourse: (courseId: string) => void;
   onNavigateTab: (tab: WorkspaceTab) => void;
+  language: StudyLanguage;
+  onToggleLanguage: () => void;
 }
 
 type SyllabusReadingMode = 'complete' | 'basics' | 'outline';
@@ -44,11 +47,6 @@ const TIER_ORDER: Record<DifficultyTier, number> = {
   Expert: 3,
 };
 
-/**
- * Normalizes minor PDF extraction line-wrap fractures (e.g. single words like
- * "of", "this", "course", or split numbered headings across adjacent lines)
- * purely for cleaner human reading in the syllabus view.
- */
 function cleanSyllabusLines(rawItems: string[]): string[] {
   const out: string[] = [];
   for (const item of rawItems) {
@@ -101,12 +99,15 @@ export function OverviewSyllabusView({
   allCourses,
   onSelectCourse,
   onNavigateTab,
+  language,
+  onToggleLanguage,
 }: OverviewSyllabusViewProps) {
   const [specimenPick, setSpecimenPick] = useState<number | null>(null);
   const [openUnits, setOpenUnits] = useState<Set<number>>(() => new Set([1]));
   const [readingMode, setReadingMode] = useState<SyllabusReadingMode>('complete');
   const [activeSemGrid, setActiveSemGrid] = useState<SemesterNumber>(course.semester);
 
+  const isHi = language === 'hi';
   const specimen = suite?.assessments.mcqs[0] ?? null;
   const semCourses = allCourses.filter((c) => c.semester === activeSemGrid);
 
@@ -140,15 +141,48 @@ export function OverviewSyllabusView({
       {suite ? (
         <>
           <section className="surface-panel orientation-panel">
-            {suite.orientation.simpleOverview && (
+            {(suite.orientation.simpleOverview || suite.orientation.simpleOverviewHi) && (
               <div className="simple-primer-box">
-                <div className="simple-primer-head">
-                  <Lightbulb size={15} />
-                  <span>In Simple English · Big Picture Before Any Jargon</span>
+                <div className="simple-primer-head-row">
+                  <div className="simple-primer-head">
+                    <Lightbulb size={15} />
+                    <span>
+                      {isHi
+                        ? 'सरल हिंदी में पूरी समझ · Big Picture (English Terms Preserved)'
+                        : 'In Simple English · Big Picture Before Any Jargon'}
+                    </span>
+                  </div>
+                  <button
+                    type="button"
+                    className={`lang-inline-chip${isHi ? ' is-active' : ''}`}
+                    onClick={onToggleLanguage}
+                  >
+                    <Languages size={13} />
+                    {isHi ? 'English में पढ़ें' : 'हिंदी + EN में समझें'}
+                  </button>
                 </div>
-                <p className="prose-body">
-                  <RichText text={suite.orientation.simpleOverview} />
-                </p>
+
+                {isHi && suite.orientation.simpleOverviewHi ? (
+                  <>
+                    <p className="prose-body">
+                      <RichText text={suite.orientation.simpleOverviewHi} />
+                    </p>
+                    {suite.orientation.simpleOverview && (
+                      <details className="bilingual-peek">
+                        <summary>English Simple Summary भी देखें (Compare English)</summary>
+                        <p className="prose-body prose-sub" style={{ marginTop: 6 }}>
+                          <RichText text={suite.orientation.simpleOverview} />
+                        </p>
+                      </details>
+                    )}
+                  </>
+                ) : (
+                  suite.orientation.simpleOverview && (
+                    <p className="prose-body">
+                      <RichText text={suite.orientation.simpleOverview} />
+                    </p>
+                  )
+                )}
               </div>
             )}
 
@@ -308,14 +342,20 @@ export function OverviewSyllabusView({
       <section className="surface-panel" aria-label="Official DU Syllabus Units and Complete Study Reader">
         <div className="section-head-row">
           <div>
-            <h2 className="section-title">Complete Syllabus Reader — Unit by Unit (Basics → Deep)</h2>
+            <h2 className="section-title">
+              {isHi
+                ? 'Complete Syllabus Reader · सरल हिंदी + English (Basics → Deep)'
+                : 'Complete Syllabus Reader — Unit by Unit (Basics → Deep)'}
+            </h2>
             <p className="section-sub tabular">
-              Source: {course.sourcePdf} (pp. {course.pageRange}) · {course.units.length} Official Units ·
-              Plain-English Explanations Paired with Readings
+              Source: {course.sourcePdf} (pp. {course.pageRange}) · {course.units.length} Official Units ·{' '}
+              {isHi
+                ? 'सरल हिंदी और English conceptual शब्दों के साथ पूरी तैयारी'
+                : 'Plain-English Explanations Paired with Readings'}
             </p>
           </div>
           <span className="ledger-pill is-accent">
-            <BookOpenCheck size={12} /> Full Guided Reader
+            <BookOpenCheck size={12} /> {isHi ? 'हिंदी + EN Bilingual' : 'Full Guided Reader'}
           </span>
         </div>
 
@@ -326,14 +366,14 @@ export function OverviewSyllabusView({
               className={`filter-pill${readingMode === 'complete' ? ' is-active' : ''}`}
               onClick={() => setReadingMode('complete')}
             >
-              Complete Guide (Basics → Deep)
+              {isHi ? 'Complete (Basics → Deep · हिंदी + EN)' : 'Complete Guide (Basics → Deep)'}
             </button>
             <button
               type="button"
               className={`filter-pill${readingMode === 'basics' ? ' is-active' : ''}`}
               onClick={() => setReadingMode('basics')}
             >
-              Simple English &amp; Basics Only
+              {isHi ? 'आसान Basics (सरल हिंदी)' : 'Simple English & Basics Only'}
             </button>
             <button
               type="button"
@@ -344,9 +384,19 @@ export function OverviewSyllabusView({
             </button>
           </div>
 
-          <button type="button" className="btn btn-ghost-surface btn-sm" onClick={toggleExpandAllUnits}>
-            {allUnitsOpen ? 'Collapse to Unit 1' : `Expand All ${course.units.length} Units`}
-          </button>
+          <div className="filter-group">
+            <button
+              type="button"
+              className={`filter-pill${isHi ? ' is-active' : ''}`}
+              onClick={onToggleLanguage}
+            >
+              <Languages size={13} style={{ marginRight: 4, verticalAlign: -2 }} />
+              {isHi ? 'हिंदी + EN On' : 'सरल हिंदी On करें'}
+            </button>
+            <button type="button" className="btn btn-ghost-surface btn-sm" onClick={toggleExpandAllUnits}>
+              {allUnitsOpen ? 'Collapse to Unit 1' : `Expand All ${course.units.length} Units`}
+            </button>
+          </div>
         </div>
 
         {(cleanedObjectives.length > 0 || cleanedOutcomes.length > 0) && (
@@ -406,20 +456,52 @@ export function OverviewSyllabusView({
                       <div className="simple-primer-box">
                         <div className="simple-primer-head">
                           <Lightbulb size={14} />
-                          <span>Step 1 · Understand Unit {u.unitNumber} in Simple English (Basics)</span>
+                          <span>
+                            {isHi
+                              ? `Step 1 · Unit ${u.unitNumber} को सरल हिंदी में समझें (English Terms Included)`
+                              : `Step 1 · Understand Unit ${u.unitNumber} in Simple English (Basics)`}
+                          </span>
                         </div>
-                        {unitStudy.simpleIntro && (
-                          <p className="prose-body">
-                            <RichText text={unitStudy.simpleIntro} />
-                          </p>
+
+                        {isHi && unitStudy.simpleIntroHi ? (
+                          <>
+                            <p className="prose-body">
+                              <RichText text={unitStudy.simpleIntroHi} />
+                            </p>
+                            <details className="bilingual-peek">
+                              <summary>English Intro &amp; Unit Overview देखें (Compare English)</summary>
+                              <div style={{ marginTop: 6 }}>
+                                {unitStudy.simpleIntro && (
+                                  <p className="prose-body prose-sub">
+                                    <RichText text={unitStudy.simpleIntro} />
+                                  </p>
+                                )}
+                                <p className="prose-body prose-sub" style={{ marginTop: 6 }}>
+                                  <RichText text={unitStudy.whatThisUnitCovers} />
+                                </p>
+                              </div>
+                            </details>
+                          </>
+                        ) : (
+                          <>
+                            {unitStudy.simpleIntro && (
+                              <p className="prose-body">
+                                <RichText text={unitStudy.simpleIntro} />
+                              </p>
+                            )}
+                            <p className={`prose-body${unitStudy.simpleIntro ? ' prose-sub' : ''}`}>
+                              <RichText text={unitStudy.whatThisUnitCovers} />
+                            </p>
+                          </>
                         )}
-                        <p className={`prose-body${unitStudy.simpleIntro ? ' prose-sub' : ''}`}>
-                          <RichText text={unitStudy.whatThisUnitCovers} />
-                        </p>
 
                         {unitStudy.technicalLexicon.length > 0 && (
                           <div className="mini-glossary-wrap">
-                            <div className="field-label">Key Words Made Simple (Read First)</div>
+                            <div className="field-label">
+                              {isHi
+                                ? 'Key Words Made Simple · मुख्य Conceptual शब्द (पहले इन्हें समझें)'
+                                : 'Key Words Made Simple (Read First)'}
+                            </div>
                             <div className="mini-glossary-grid">
                               {unitStudy.technicalLexicon.map((lex, i) => (
                                 <div key={i} className="mini-glossary-card">
@@ -457,9 +539,13 @@ export function OverviewSyllabusView({
                           <div className="field-label">
                             {readingMode === 'outline'
                               ? 'Essential Readings'
-                              : 'Step 2 · What Each Essential Reading Actually Teaches'}
+                              : isHi
+                                ? 'Step 2 · हर Essential Reading का सरल हिंदी + Deep सार'
+                                : 'Step 2 · What Each Essential Reading Actually Teaches'}
                           </div>
-                          {readingMode !== 'outline' && unitStudy?.readingGuides && unitStudy.readingGuides.length > 0 ? (
+                          {readingMode !== 'outline' &&
+                          unitStudy?.readingGuides &&
+                          unitStudy.readingGuides.length > 0 ? (
                             <div className="reading-guide-stack">
                               {cleanedReadings.map((r, i) => {
                                 const guide = matchReadingGuide(r, i, unitStudy.readingGuides);
@@ -468,15 +554,47 @@ export function OverviewSyllabusView({
                                     <div className="reading-guide-citation">{r}</div>
                                     {guide && (
                                       <div className="reading-guide-notes">
-                                        <p className="prose-body">
-                                          <strong>In Simple English: </strong>
-                                          <RichText text={guide.simpleTakeaway} />
-                                        </p>
-                                        {readingMode === 'complete' && (
-                                          <p className="prose-body prose-sub">
-                                            <strong>Deeper Philosophical Point: </strong>
-                                            <RichText text={guide.deepInsight} />
-                                          </p>
+                                        {isHi && guide.simpleTakeawayHi ? (
+                                          <>
+                                            <p className="prose-body">
+                                              <strong>सरल हिंदी में: </strong>
+                                              <RichText text={guide.simpleTakeawayHi} />
+                                            </p>
+                                            {readingMode === 'complete' && guide.deepInsightHi && (
+                                              <p className="prose-body prose-sub">
+                                                <strong>गहरी बात (Deep Insight): </strong>
+                                                <RichText text={guide.deepInsightHi} />
+                                              </p>
+                                            )}
+                                            <details className="bilingual-peek">
+                                              <summary>English Notes देखें</summary>
+                                              <div style={{ marginTop: 6 }}>
+                                                <p className="prose-body prose-sub">
+                                                  <strong>In Simple English: </strong>
+                                                  <RichText text={guide.simpleTakeaway} />
+                                                </p>
+                                                {readingMode === 'complete' && (
+                                                  <p className="prose-body prose-sub" style={{ marginTop: 4 }}>
+                                                    <strong>Deeper Philosophical Point: </strong>
+                                                    <RichText text={guide.deepInsight} />
+                                                  </p>
+                                                )}
+                                              </div>
+                                            </details>
+                                          </>
+                                        ) : (
+                                          <>
+                                            <p className="prose-body">
+                                              <strong>In Simple English: </strong>
+                                              <RichText text={guide.simpleTakeaway} />
+                                            </p>
+                                            {readingMode === 'complete' && (
+                                              <p className="prose-body prose-sub">
+                                                <strong>Deeper Philosophical Point: </strong>
+                                                <RichText text={guide.deepInsight} />
+                                              </p>
+                                            )}
+                                          </>
                                         )}
                                       </div>
                                     )}
@@ -498,9 +616,13 @@ export function OverviewSyllabusView({
                     {unitStudy && readingMode !== 'outline' && orderedConcepts.length > 0 && (
                       <div className="syllabus-reader-block">
                         <div className="field-label">
-                          {readingMode === 'basics'
-                            ? 'Step 3 · Core Ideas & Everyday Examples (Basics)'
-                            : 'Step 3 · Complete Concept Walkthrough (From Simple Basics to Deep Mastery)'}
+                          {isHi
+                            ? readingMode === 'basics'
+                              ? 'Step 3 · हर Concept सरल हिंदी में (Basics + Everyday Examples)'
+                              : 'Step 3 · हर Concept Basics से Deep तक (सरल हिंदी + English Comparison)'
+                            : readingMode === 'basics'
+                              ? 'Step 3 · Core Ideas & Everyday Examples (Basics)'
+                              : 'Step 3 · Complete Concept Walkthrough (From Simple Basics to Deep Mastery)'}
                         </div>
                         <div className="syllabus-concept-stack">
                           {orderedConcepts.map((c, idx) => (
@@ -512,46 +634,109 @@ export function OverviewSyllabusView({
                                 </h3>
                               </div>
 
-                              <div className="syllabus-concept-layers">
-                                <div className="concept-slot">
-                                  <div className="field-label">Start Here · The Idea in Simple Words</div>
-                                  <p className="prose-body">
-                                    <RichText text={c.layer1_whatIsIt} />
-                                  </p>
-                                </div>
-
-                                <div className="concept-slot is-analogy">
-                                  <div className="field-label">Why It Matters &amp; Everyday Example</div>
-                                  <p className="prose-body">
-                                    <RichText text={c.layer2_whyItMattersAndAnalogy} />
-                                  </p>
-                                </div>
-
-                                {readingMode === 'complete' && (
-                                  <>
+                              {isHi && c.simpleBasicsHi && (
+                                <div className="simple-primer-box">
+                                  <div className="concept-slot">
+                                    <div className="field-label">सरल हिंदी · आसान समझ (Basics &amp; Example)</div>
+                                    <p className="prose-body">
+                                      <RichText text={c.simpleBasicsHi} />
+                                    </p>
+                                  </div>
+                                  {readingMode === 'complete' && c.simpleDeepHi && (
                                     <div className="concept-slot is-mechanism">
-                                      <div className="field-label">Deep Dive · How It Works Step by Step</div>
+                                      <div className="field-label">गहरी समझ · Mechanism, Objections &amp; Deep Meaning</div>
                                       <p className="prose-body">
-                                        <RichText text={c.layer3_deepMechanism} />
+                                        <RichText text={c.simpleDeepHi} />
                                       </p>
                                     </div>
+                                  )}
+                                </div>
+                              )}
 
-                                    <div className="concept-slot is-nuance">
-                                      <div className="field-label">Critics &amp; Debate · Objections and Replies</div>
+                              {isHi && c.simpleBasicsHi ? (
+                                <details className="bilingual-peek">
+                                  <summary>
+                                    Full English Explanation देखें (Original Layers 1–{readingMode === 'complete' ? '5' : '2'})
+                                  </summary>
+                                  <div className="syllabus-concept-layers" style={{ marginTop: 8 }}>
+                                    <div className="concept-slot">
+                                      <div className="field-label">Start Here · The Idea in Simple Words</div>
                                       <p className="prose-body">
-                                        <RichText text={c.layer4_dialecticalObjections} />
+                                        <RichText text={c.layer1_whatIsIt} />
                                       </p>
                                     </div>
+                                    <div className="concept-slot is-analogy">
+                                      <div className="field-label">Why It Matters &amp; Everyday Example</div>
+                                      <p className="prose-body">
+                                        <RichText text={c.layer2_whyItMattersAndAnalogy} />
+                                      </p>
+                                    </div>
+                                    {readingMode === 'complete' && (
+                                      <>
+                                        <div className="concept-slot is-mechanism">
+                                          <div className="field-label">Deep Dive · How It Works Step by Step</div>
+                                          <p className="prose-body">
+                                            <RichText text={c.layer3_deepMechanism} />
+                                          </p>
+                                        </div>
+                                        <div className="concept-slot is-nuance">
+                                          <div className="field-label">Critics &amp; Debate · Objections and Replies</div>
+                                          <p className="prose-body">
+                                            <RichText text={c.layer4_dialecticalObjections} />
+                                          </p>
+                                        </div>
+                                        <div className="concept-slot is-trap">
+                                          <div className="field-label">Scholarly Mastery &amp; Common Confusions</div>
+                                          <p className="prose-body">
+                                            <RichText text={c.layer5_expertFrontierAndTrap} />
+                                          </p>
+                                        </div>
+                                      </>
+                                    )}
+                                  </div>
+                                </details>
+                              ) : (
+                                <div className="syllabus-concept-layers">
+                                  <div className="concept-slot">
+                                    <div className="field-label">Start Here · The Idea in Simple Words</div>
+                                    <p className="prose-body">
+                                      <RichText text={c.layer1_whatIsIt} />
+                                    </p>
+                                  </div>
 
-                                    <div className="concept-slot is-trap">
-                                      <div className="field-label">Scholarly Mastery &amp; Common Confusions</div>
-                                      <p className="prose-body">
-                                        <RichText text={c.layer5_expertFrontierAndTrap} />
-                                      </p>
-                                    </div>
-                                  </>
-                                )}
-                              </div>
+                                  <div className="concept-slot is-analogy">
+                                    <div className="field-label">Why It Matters &amp; Everyday Example</div>
+                                    <p className="prose-body">
+                                      <RichText text={c.layer2_whyItMattersAndAnalogy} />
+                                    </p>
+                                  </div>
+
+                                  {readingMode === 'complete' && (
+                                    <>
+                                      <div className="concept-slot is-mechanism">
+                                        <div className="field-label">Deep Dive · How It Works Step by Step</div>
+                                        <p className="prose-body">
+                                          <RichText text={c.layer3_deepMechanism} />
+                                        </p>
+                                      </div>
+
+                                      <div className="concept-slot is-nuance">
+                                        <div className="field-label">Critics &amp; Debate · Objections and Replies</div>
+                                        <p className="prose-body">
+                                          <RichText text={c.layer4_dialecticalObjections} />
+                                        </p>
+                                      </div>
+
+                                      <div className="concept-slot is-trap">
+                                        <div className="field-label">Scholarly Mastery &amp; Common Confusions</div>
+                                        <p className="prose-body">
+                                          <RichText text={c.layer5_expertFrontierAndTrap} />
+                                        </p>
+                                      </div>
+                                    </>
+                                  )}
+                                </div>
+                              )}
 
                               <div className="recall-anchor-bar">
                                 <strong>Quick Memory Summary:</strong>{' '}

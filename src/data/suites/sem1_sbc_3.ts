@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'People often imagine critical thinking means sitting back with arms crossed and picking holes in everyone else’s ideas. Real critical thinking is far more creative and practical: it is the skill of slowing down your own automatic thoughts, checking what you are taking for granted, and building stronger ideas from the ground up. This hands-on course teaches you the core toolkit of philosophical reasoning. In the first half, we look inward at how your mind forms beliefs—distinguishing what you observe from what you assume, applying clear standards like accuracy and fairness, and noticing how critical rigor actually fuels creativity. In the second half, we map arguments visually like blueprints, apply a three-step method to test whether premises truly support conclusions, and practice Socrates’ timeless art of asking gentle, probing questions that expose hidden confusion.',
+    simpleOverviewHi:
+      'अक्सर लोग समझते हैं कि critical thinking का मतलब हाथ बांधकर बैठना और हर किसी की बात में नुक्स निकालना है। असली critical thinking इससे कहीं ज्यादा रचनात्मक और काम की चीज है: यह अपनी ही तेज चलने वाली सोच को थोड़ा धीमा करने, अनदेखी मान्यताओं को जांचने और बुनियाद से मजबूत विचार खड़े करने का हुनर है। यह व्यावहारिक course आपको दार्शनिक तर्क के जरूरी औजार सिखाता है। पहले हिस्से में हम अपने दिमाग की कार्यशैली देखते हैं—जो देखा है उसे जो मान लिया है उससे अलग करना, स्पष्टता और निष्पक्षता जैसे मानक लगाना, और देखना कि सख्त तर्क रचनात्मकता को कैसे बढ़ाता है। दूसरे हिस्से में हम तर्कों का नक्शा बनाना सीखते हैं, तीन कदमों से उनकी मजबूती जांचते हैं, और सुकरात की विनम्र लेकिन गहरी सवाल पूछने की कला का अभ्यास करते हैं।',
     whatIsIt:
       '**Critical Thinking and Abstract Thought (`DU SBC 3`, NEP 2025–26, 2 Credits)** equips students with concrete diagnostic tools at the core of "doing philosophy": pairing **Joe Y. F. Lau’s (2011)** creative–analytical rigor and **Richard Paul & Linda Elder’s (2021)** *Elements of Thought* & *Intellectual Standards* in Unit 1 with **Anand Vaidya & A. Erickson’s (2011)** formal *Argument Diagramming* & *Three-Stage Appraisal* alongside **Peter Wyss (2014)** and **Ronald Riggio (2017)** on **Socratic *Elenchus*, *Aporeia*, and *Dialectics*** in Unit 2.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Explores the nature, cognitive barriers, and structural anatomy of reflective reasoning through **Joe Y. F. Lau (2011)** (*An Introduction to Critical Thinking and Creativity*, pp. 1–28) and **Richard Paul & Linda Elder (2021)** (*Critical Thinking: Tools for Taking Charge of Your Learning and Your Life*, 4th ed., pp. 85–125).',
       simpleIntro:
         'Have you ever jumped to a conclusion after reading just one headline, only to realize later that an unexamined assumption led you astray? We think constantly, yet rarely step back to inspect how our thinking works. This unit introduces critical thinking as an active, creative craft rather than mere fault-finding. You will learn how to break any piece of reasoning down into eight basic parts—such as purpose, evidence, assumptions, and consequences—and test each part against simple quality checks like clarity, relevance, and open-minded fairness.',
+      simpleIntroHi:
+        'क्या कभी ऐसा हुआ है कि आपने सिर्फ एक headline पढ़कर तुरंत राय बना ली, और बाद में पता चला कि कोई अनदेखी मान्यता आपको गलत दिशा में ले गई? हम लगातार सोचते हैं, पर बहुत कम रुककर देखते हैं कि हमारी सोच काम कैसे करती है। यह unit critical thinking को कोरी आलोचना के बजाय एक सक्रिय, रचनात्मक कला के रूप में पेश करता है। आप सीखेंगे कि किसी भी सोच को आठ बुनियादी हिस्सों—जैसे उद्देश्य, सबूत, मान्यताएं और नतीजे—में कैसे बांटा जाए और उन्हें स्पष्टता, प्रासंगिकता व खुले मन की निष्पक्षता से कैसे परखा जाए।',
       readingGuides: [
         {
           citation: 'Lau, J. Y. F. (2011). An Introduction to Critical Thinking and Creativity (pp. 1–28).',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Lau busts the myth that critical thinking kills imagination. Just as an architect needs both bold sketches and sound engineering so a roof does not collapse, good thinkers combine creativity to generate fresh options with critical reflection to check which ones actually hold up in practice.',
           deepInsight:
             'Lau integrates normative critical thinking with metacognitive self-regulation and cognitive psychology, showing how deliberate reflection monitors automatic System 1 heuristics. Rather than stifling imagination, structured analytical constraints scaffold divergent problem-solving by clarifying goals, testing hidden assumptions, and filtering weak hypotheses early.',
+          simpleTakeawayHi:
+            'Lau इस भ्रम को तोड़ते हैं कि critical thinking कल्पना को मार देती है। जैसे किसी architect को नए डिजाइन के साथ-साथ मजबूत engineering भी चाहिए ताकि छत न गिरे, वैसे ही अच्छे विचारक नए विकल्प खोजने वाली creativity और उन्हें जमीन पर परखने वाले critical reflection को एक साथ लेकर चलते हैं।',
+          deepInsightHi:
+            'Lau normative critical thinking को metacognitive self-regulation और cognitive psychology से जोड़ते हैं, और दिखाते हैं कि सोच-समझकर किया गया चिंतन तेज System 1 आदतों की निगरानी कैसे करता है। कल्पना को दबाने के बजाय व्यवस्थित विश्लेषणात्मक नियम लक्ष्य स्पष्ट करके, छिपी मान्यताओं को जांचकर और कमजोर अनुमानों को समय रहते छांटकर समस्या-समाधान को मजबूत सहारा देते हैं।',
         },
         {
           citation: 'Paul, R., & Elder, L. (2021). Critical Thinking: Tools for Taking Charge (pp. 85–125).',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Paul and Elder offer a practical checklist for inspecting any argument or personal decision. Every time we reason, eight parts are in motion—our goal, question, facts, assumptions, concepts, inferences, point of view, and consequences—and we can audit them using universal standards like clarity, fairness, and depth.',
           deepInsight:
             'The Paul–Elder framework operationalizes reasoning through the triad of Elements of Thought, Universal Intellectual Standards, and Intellectual Virtues (humility, courage, empathy, perseverance). It diagnoses how egocentric and sociocentric biases systematically distort inferences by concealing unstated assumptions, framing, and overlooked implications in everyday judgment.',
+          simpleTakeawayHi:
+            'Paul और Elder किसी भी तर्क या निजी फैसले को जांचने की एक व्यावहारिक जांच-सूची देते हैं। जब भी हम सोचते हैं, आठ हिस्से एक साथ चलते हैं—हमारा उद्देश्य, सवाल, तथ्य, मान्यताएं, अवधारणाएं, निष्कर्ष, नजरिया और परिणाम—और हम इन्हें स्पष्टता, निष्पक्षता और गहराई जैसे सार्वभौमिक मानकों से परख सकते हैं।',
+          deepInsightHi:
+            'Paul–Elder ढांचा तर्क को तीन स्तंभों—Elements of Thought, Universal Intellectual Standards और Intellectual Virtues (विनम्रता, साहस, सहानुभूति, धैर्य)—के जरिए लागू करता है। यह स्पष्ट करता है कि स्वार्थी (egocentric) और समूह-केंद्रित (sociocentric) पूर्वाग्रह रोज के फैसलों में छिपी मान्यताओं, नजरिए और अनदेखे परिणामों को ढककर निष्कर्षों को कैसे विकृत करते हैं।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Joe Y. F. Lau (2011): Critical Thinking, Metacognition & Alliance With Creativity',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Joe Y. F. Lau बताते हैं कि critical thinking का मतलब कड़वाहट या हर बात काटना नहीं, बल्कि साफ और तार्किक ढंग से सोचना और अपनी ही सोच पर नजर रखना (metacognition) है। जैसे एक अच्छा चित्रकार सिर्फ नियमों के भरोसे बेजान नकल नहीं बनाता और न ही बिना अनुपात सोचे रंग फेंकता है, वैसे ही creativity और critical evaluation एक साथ मिलकर बेहतर हल निकालते हैं।',
+          simpleDeepHi:
+            'Lau रट्टा मारने को विचारशीलता से अलग करते हैं और छह मुख्य कौशल गिनाते हैं: विचारों के तार्किक जोड़ समझना, विरोधाभास पकड़ना, क्रमबद्ध समस्या सुलझाना, प्रासंगिकता पहचानना, अपने विश्वासों पर खुद सवाल उठाना और उन्हें सुसंगत रूप से व्यवस्थित करना। उनके अनुसार अच्छी तार्किक सोच कल्पना की दुश्मन नहीं बल्कि उसका दिशा-निर्देशक सहारा है।',
           layer1_whatIsIt:
             'In *An Introduction to Critical Thinking and Creativity* (`2011, pp. 1–28`), philosopher **Joe Y. F. Lau** defines **critical thinking** clearly as **thinking clearly and rationally**—following precise logical links between ideas, checking hidden assumptions systematically, evaluating evidence charitably without prejudice, and turning **metacognitive scrutiny** onto *one’s own* biases! Crucially, Lau rejects the tired cliché pitting dull `"critical logic"` against `"free creativity"`: genuine breakthroughs require **both generating novel ideas (`Creativity`) AND rigorously testing/refining them (`Critical Thinking`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Paul & Elder (2021, pp. 85–125): The Eight Elements of Thought',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Richard Paul और Linda Elder समझाते हैं कि जब भी इंसान कुछ सोचता है—चाहे परीक्षा पर बहस हो या जीवन का बड़ा फैसला—उसकी सोच में आठ हिस्से (Elements of Thought) काम कर रहे होते हैं: Purpose, Question at Issue, Information, Interpretation/Inference, Concepts, Assumptions, Implications और Point of View। सिर्फ ’तुम गलत हो’ चिल्लाने के बजाय इन आठ हिस्सों को खोलकर देखना समस्या की असली जड़ पकड़वा देता है।',
+          simpleDeepHi:
+            'यह आठ-पहियों वाला ढांचा किसी तर्क की गुणवत्ता नहीं बल्कि उसकी संरचना (anatomy) दिखाता है—यह हमेशा मौजूद रहता है, चाहे सोच अच्छी हो या बुरी। जब हम किसी बहस में सामने वाले के Concepts, उसके चुने हुए Information और उसकी अनकही Assumptions को अलग करके देखते हैं, तो टकराव की असली वजह साफ दिखाई देने लगती है।',
           layer1_whatIsIt:
             'In Chapter 5 (`pp. 85–125`) of *Critical Thinking: Tools for Taking Charge of Your Learning and Your Life* (4th ed., 2021), **Richard Paul and Linda Elder** decompose **every act of human thinking** into an interactive wheel of **Eight Universal Elements of Thought**: whenever humans reason about *anything*—science, friendships, law, or morality—we inevitably operate with a **Purpose**, an articulated **Question**, **Information**, **Inferences**, **Concepts**, **Assumptions**, **Implications**, and a **Point of View**!',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Universal Intellectual Standards & Intellectual Virtues (Paul & Elder 2021)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'सोच के आठ हिस्सों की गुणवत्ता परखने के लिए Paul और Elder नौ Universal Intellectual Standards देते हैं, जिनमें सबसे पहला दरवाजा Clarity है—क्योंकि अगर बात साफ ही नहीं है, तो यह पता ही नहीं चल सकता कि वह सच है या नहीं। साथ ही Precision, Accuracy और Relevance अलग हैं: कोई बात बहुत सटीक आंकड़ों वाली (Precise) होकर भी तथ्य से गलत (Inaccurate) या मुद्दे से भटकी (Irrelevant) हो सकती है।',
+          simpleDeepHi:
+            'अच्छी सोच के लिए Depth (ऊपरी लक्षणों के बजाय जड़ की जटिलता देखना) और Breadth (विरोधी नजरियों को भी जगह देना) जरूरी है। लेकिन Paul और Elder चेतावनी देते हैं कि सिर्फ चालाकी काफी नहीं: ’Weak-Sense’ आलोचना सिर्फ दूसरों को हराने के लिए कौशल चलाती है, जबकि ’Strong-Sense’ चिंतक अपने खुद के पूर्वाग्रहों पर लागू करने के लिए Humility, Courage, Empathy और Integrity जैसे गुण अपनाता है।',
           layer1_whatIsIt:
             'Having dissected the 8 Elements of reasoning, **Paul & Elder (2021, pp. 105–125)** apply **Nine Universal Intellectual Standards** (`Clarity, Accuracy, Precision, Relevance, Depth, Breadth, Logic, Significance, Fairness`) to audit quality across every Element—pairing analytical technique with essential **Intellectual Virtues (`Humility, Courage, Empathy, Integrity, Perseverance, Autonomy`)** preventing smart thinkers from turning into ruthless *"sophists"* (`clever manipulators winning bad causes`)!',
           layer2_whyItMattersAndAnalogy:
@@ -134,6 +158,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c4',
           name: 'Surgical Triad: Distinguishing Assumptions, Inferences & Implications (SBC 3 Practical Core)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'अक्सर लोग तीन अलग शब्दों को एक मान लेते हैं: Information (जो सामने दिखा), Assumption (जो बिना जांचे पहले ही मान लिया गया), Inference (जो दिमाग ने छलांग लगाकर नतीजा निकाला) और Implication (उस नतीजे से आगे क्या निकलेगा)। जैसे रात की गली में टूटी खिड़की के पास हाथ में लोहे की छड़ लिए किसी आदमी को देखकर आपका दिमाग तुरंत Inference निकालता है कि ’वह चोरी कर रहा है’—जबकि आपने चुपचाप यह Assumption बना लिया कि वह दुकान का मालिक या पहरेदार नहीं है।',
+          simpleDeepHi:
+            'इनकी दिशा समझना बेहद जरूरी है: Assumptions हमेशा तर्क के नीचे या पहले छिपी हुई आधारशिला होती हैं, उन्हीं और सबूत के आधार पर दिमाग Inference नाम का कदम उठाता है, और उस निष्कर्ष या दावे से आगे जो परिणाम निकलते हैं वे Implications कहलाते हैं। सीधी पहचान यह है: इंसान हमेशा infer करता है, जबकि दावे या स्थितियां आगे की बातें imply करती हैं।',
           layer1_whatIsIt:
             'One of SBC 3’s highest-value diagnostic skills (`Practical Sessions 4–5` + **Paul & Elder pp. 95–120**) is tearing apart three everyday terms students routinely mash together blindly: **(1) Assumptions** (`background beliefs taken for granted *BEFORE/BENEATH* a leap`), **(2) Inferences** (`active cognitive *steps/conclusions* drawn cleanly by the thinker from cues`), and **(3) Implications** (`logical/practical *consequences* flowing *FORWARD* from an utterance/claim regardless of whether the speaker noticed them!`).',
           layer2_whyItMattersAndAnalogy:
@@ -234,6 +262,8 @@ const suite: CourseStudySuite = {
         'Equips learners with structural analytical evaluation and dialogical dialectic through **Anand Vaidya & A. Erickson (2011)** (*Logic and Critical Reasoning*, pp. 6–43: *Identifying, Diagramming, Three-Stage Appraisal*), **Ronald E. Riggio (2017)** (*"Socratic Method"*), and **Peter Wyss (2014)** (*"Socratic Method: Aporeia, Elenchus, and Dialectics"* on *Euthyphro*, *Meno*, *Republic*).',
       simpleIntro:
         'When two people trade paragraphs in an editorial or online debate, it is easy to lose track of which sentence is supposed to prove which. One clean trick is to draw an argument map—like sketching a quick family tree showing which reasons hold up the main claim together and which offer independent support. In this unit, you will practice diagramming real arguments, running a systematic three-stage check on their strength, and using Socrates’ famous questioning style to uncover contradictions and reach deeper clarity.',
+      simpleIntroHi:
+        'जब दो लोग किसी लेख या ऑनलाइन बहस में लंबे-लंबे पैराग्राफ लिखते हैं, तो यह पकड़ना मुश्किल हो जाता है कि कौन-सा वाक्य किसे साबित करने के लिए कहा गया है। इसका आसान तरीका है argument map बनाना—जैसे एक छोटा नक्शा खींचकर दिखाना कि कौन से कारण मिलकर मुख्य दावे को संभाल रहे हैं और कौन से अलग से सहारा दे रहे हैं। इस unit में आप असली तर्कों के नक्शे बनाना, तीन चरणों में उनकी मजबूती जांचना और सुकरात के सवाल पूछने वाले ढंग से छिपे विरोधाभास बाहर लाना सीखेंगे।',
       readingGuides: [
         {
           citation: 'Vaidya & Erickson (2011), Riggio (2017), Wyss (2014) & Unit 1 Practical Header.',
@@ -241,6 +271,10 @@ const suite: CourseStudySuite = {
             'Vaidya and Erickson teach you to draw clean diagrams of arguments and judge them in three clear steps—check the structure, check if the premises are true, and check for hidden traps. Riggio and Wyss show how Socrates used friendly, persistent questions to help people discover contradictions in their own beliefs.',
           deepInsight:
             'Combining Vaidya and Erickson’s formal argument-mapping (convergent versus linked support) and three-stage appraisal (acceptability, relevance, sufficiency) with the Socratic elenchus bridges modern informal logic with Plato’s dialectical method. Rather than winning debates through rhetoric, questioning exposes contradictions and induces productive perplexity (aporia).',
+          simpleTakeawayHi:
+            'Vaidya और Erickson आपको तर्कों के साफ नक्शे बनाना और तीन कदमों में उन्हें परखना सिखाते हैं—संरचना जांचो, देखो कि बातें सच हैं या नहीं, और छिपे फंदे पकड़ो। Riggio और Wyss दिखाते हैं कि सुकरात दोस्ताना लेकिन लगातार सवाल पूछकर लोगों को खुद अपने विश्वासों के भीतर छिपे टकराव पहचानने में कैसे मदद करते थे।',
+          deepInsightHi:
+            'Vaidya और Erickson के औपचारिक argument-mapping (convergent बनाम linked सहारा) और तीन-चरणीय मूल्यांकन (acceptability, relevance, sufficiency) को Socratic elenchus के साथ जोड़ना आधुनिक informal logic को प्लेटो की द्वंद्वात्मक पद्धति से मिलाता है। भाषणबाजी से जीतने के बजाय सवाल पूछना विरोधाभासों को उजागर करके सार्थक उलझन (aporia) जगाता है।',
         },
         {
           citation: 'Unit 1 Practice 1: Understand the Logical Connections Between Ideas.',
@@ -248,6 +282,10 @@ const suite: CourseStudySuite = {
             'Here you practice spotting whether idea B actually follows from idea A, or merely sits next to it in the same paragraph. Seeing the invisible glue between sentences stops clever transitions from disguising weak logic.',
           deepInsight:
             'Parsing inferential structure trains sensitivity to entailment, probabilistic support, and rhetorical non-sequiturs beneath surface prose cohesion.',
+          simpleTakeawayHi:
+            'यहां आप यह पकड़ने का अभ्यास करते हैं कि क्या विचार B सचमुच विचार A से निकलता है, या बस एक ही पैराग्राफ में बगल में रखा हुआ है। वाक्यों के बीच का अदृश्य जोड़ देखने से चालाक शब्दों के पीछे छिपा कमजोर तर्क साफ दिख जाता है।',
+          deepInsightHi:
+            'अनुमान की संरचना का विश्लेषण करना सतही भाषाई जुड़ाव के नीचे छिपे entailment, संभाव्य सहारे और वाक्पटु non-sequiturs के प्रति संवेदनशीलता विकसित करता है।',
         },
         {
           citation: 'Unit 1 Practice 2: Formulate Ideas Succinctly and Precisely.',
@@ -255,6 +293,10 @@ const suite: CourseStudySuite = {
             'Rambling sentences often hide fuzzy thinking. In this exercise, you boil sprawling paragraphs down to crisp, clear claims so everyone can see exactly what is being argued and test it fairly.',
           deepInsight:
             'Distilling natural-language discourse into canonical premise–conclusion form enforces semantic precision and eliminates protective vagueness.',
+          simpleTakeawayHi:
+            'बिखरे और लंबे वाक्य अक्सर धुंधली सोच को छिपा लेते हैं। इस अभ्यास में आप लंबे पैराग्राफ को छोटे, स्पष्ट दावों में निचोड़ते हैं ताकि हर कोई साफ देख सके कि क्या तर्क दिया जा रहा है और उसे निष्पक्षता से परख सके।',
+          deepInsightHi:
+            'प्राकृतिक भाषा के संवाद को मानक premise–conclusion रूप में ढालना अर्थगत सटीकता लाता है और बचाव करने वाली अस्पष्टता को हटाता है।',
         },
         {
           citation: 'Unit 1 Practice 3: Identify, Construct, and Evaluate Arguments.',
@@ -262,6 +304,10 @@ const suite: CourseStudySuite = {
             'Instead of only criticizing other people’s mistakes, you build strong arguments of your own from scratch and stress-test them for weak spots before presenting them.',
           deepInsight:
             'Alternating between argument construction and steel-manning critique cultivates balanced epistemic agency rather than purely adversarial skepticism.',
+          simpleTakeawayHi:
+            'सिर्फ दूसरों की गलतियां निकालने के बजाय यहां आप खुद नए मजबूत तर्क गढ़ते हैं और उन्हें सामने रखने से पहले खुद ही कमजोर कड़ियों के लिए परखते हैं।',
+          deepInsightHi:
+            'तर्क गढ़ने और विरोधी पक्ष के सबसे मजबूत रूप (steel-manning) की समीक्षा के बीच अभ्यास केवल विरोध के बजाय संतुलित ज्ञान-क्षमता विकसित करता है।',
         },
         {
           citation: 'Unit 1 Practice 4: Inferences and Assumptions.',
@@ -269,6 +315,10 @@ const suite: CourseStudySuite = {
             'Suppose you hear footsteps in the hall and think, my roommate is home. The footsteps are data; concluding your roommate is home is an inference; taking for granted that no burglar or neighbor is inside is an assumption. Separating these three prevents jumping to conclusions.',
           deepInsight:
             'Disentangling observed evidence, implicit enthymematic premises (assumptions), and inferential leaps exposes the hidden normative or empirical bridges on which everyday reasoning depends.',
+          simpleTakeawayHi:
+            'मान लीजिए आप हॉल में कदमों की आहट सुनकर सोचते हैं कि आपका रूममेट आ गया है। आहट सबूत है; रूममेट का अंदाजा inference है; और यह मान लेना कि कोई पड़ोसी या चोर अंदर नहीं है, assumption है। इन तीनों को अलग करने से जल्दबाजी में गलत नतीजे निकालने से बचाव होता है।',
+          deepInsightHi:
+            'देखे गए सबूतों, अनकही आधारभूत मान्यताओं और अनुमान की छलांग को अलग करने से वे छिपे व्यावहारिक या अनुभवजन्य पुल सामने आते हैं जिन पर रोज की सोच टिकी होती है।',
         },
         {
           citation: 'Unit 1 Practice 5: Implications.',
@@ -276,6 +326,10 @@ const suite: CourseStudySuite = {
             'Every belief brings follow-on consequences whether you notice them or not. Practicing implications trains you to ask, if I accept this rule here, what else am I committed to accepting tomorrow?',
           deepInsight:
             'Tracing logical and practical implications tests theoretical consistency via reductio-style stress tests across wider scenarios.',
+          simpleTakeawayHi:
+            'हर विश्वास अपने साथ आगे के नतीजे लाता है, चाहे आप उन पर ध्यान दें या न दें। Implications का अभ्यास आपको पूछना सिखाता है कि अगर मैं आज यह नियम मान लेता हूं, तो कल मुझे और क्या-क्या मानना पड़ेगा?',
+          deepInsightHi:
+            'तार्किक और व्यावहारिक परिणामों का पता लगाना व्यापक स्थितियों में reductio-style तनाव-परीक्षण के जरिए सैद्धांतिक सुसंगतता की जांच करता है।',
         },
         {
           citation: 'Exercises Unit 2 (15 hrs).',
@@ -283,6 +337,10 @@ const suite: CourseStudySuite = {
             'Unit 2’s fifteen-hour lab shifts from understanding single statements to unpacking full multi-step debates using diagrams, fallacy checks, Socratic dialogues, and real-world case studies.',
           deepInsight:
             'Structured laboratory exercises integrate visual argument mapping, dialectical questioning, and applied ethical/public-policy cases into unified analytical fluency.',
+          simpleTakeawayHi:
+            'Unit 2 की पंद्रह घंटे की प्रयोगशाला एकल वाक्यों को समझने से आगे बढ़कर नक्शों, fallacy जांच, Socratic संवाद और असली केस स्टडीज के जरिए पूरी बहसों को खोलती है।',
+          deepInsightHi:
+            'ये व्यवस्थित अभ्यास दृश्य तर्क-मानचित्रण, द्वंद्वात्मक प्रश्नोत्तरी और व्यावहारिक नीतिगत मामलों को एक साथ जोड़कर विश्लेषणात्मक प्रवाह तैयार करते हैं।',
         },
         {
           citation: 'Unit 2 Exercise 1: Identifying.',
@@ -290,6 +348,10 @@ const suite: CourseStudySuite = {
             'Before evaluating any claim, you first spot which sentences are actually giving reasons, which sentence is the main conclusion, and which lines are just background noise or side remarks.',
           deepInsight:
             'Distinguishing argumentative inference from mere explanation, illustration, or narrative description prevents misdiagnosing non-arguments.',
+          simpleTakeawayHi:
+            'किसी दावे को परखने से पहले आप यह पहचानते हैं कि कौन से वाक्य सचमुच कारण दे रहे हैं, कौन-सा वाक्य मुख्य निष्कर्ष है, और कौन सी पंक्तियां सिर्फ पृष्ठभूमि या इधर-उधर की टिप्पणी हैं।',
+          deepInsightHi:
+            'तार्किक अनुमान को केवल व्याख्या, उदाहरण या कथात्मक विवरण से अलग करना गैर-तर्कों को गलत ढंग से तर्क मानने की भूल से बचाता है।',
         },
         {
           citation: 'Unit 2 Exercise 2: Diagramming.',
@@ -297,6 +359,10 @@ const suite: CourseStudySuite = {
             'You draw numbered boxes and arrows for real passages—showing when two reasons depend on each other like legs of a stool versus when each gives separate support like backup ropes.',
           deepInsight:
             'Mapping linked versus convergent premise architectures reveals structural fragility: breaking one premise collapses a linked chain while leaving convergent branches intact.',
+          simpleTakeawayHi:
+            'आप असली गद्यांशों के लिए नंबर वाले बक्से और तीर बनाते हैं—यह दिखाते हुए कि कब दो कारण तिपाई के पैरों की तरह एक-दूसरे पर निर्भर हैं और कब वे अलग-अलग रस्सियों की तरह स्वतंत्र सहारा देते हैं।',
+          deepInsightHi:
+            'Linked बनाम convergent आधार-संरचनाओं का मानचित्रण ढांचागत नाजुकता दिखाता है: एक भी कड़ी टूटने से linked श्रृंखला गिर जाती है जबकि convergent शाखाएं बची रहती हैं।',
         },
         {
           citation: 'Unit 2 Exercise 3: Fallacious Argumentation.',
@@ -304,6 +370,10 @@ const suite: CourseStudySuite = {
             'Once an argument is sketched out on paper, faulty shortcuts stand out immediately—like circular loops, unfair caricatures of an opponent, or false either-or choices.',
           deepInsight:
             'Integrating fallacy diagnostics with argument maps demonstrates why fallacies are context-sensitive defects in relevance, acceptability, or sufficiency rather than mechanical magic words.',
+          simpleTakeawayHi:
+            'जब किसी तर्क का नक्शा कागज पर बन जाता है, तो उसके शॉर्टकट तुरंत दिखने लगते हैं—जैसे गोल-गोल घूमते तर्क, विरोधी की गलत तस्वीर बनाना, या झूठे दो-विकल्प पेश करना।',
+          deepInsightHi:
+            'Fallacy जांच को argument maps के साथ जोड़ने से स्पष्ट होता है कि fallacies कोई यांत्रिक शब्द नहीं बल्कि संदर्भ के अनुसार प्रासंगिकता, स्वीकार्यता या पर्याप्तता के दोष हैं।',
         },
         {
           citation: 'Unit 2 Exercise 4: Three-Stage Strategies.',
@@ -311,6 +381,10 @@ const suite: CourseStudySuite = {
             'You test arguments through three steady checkpoints: are the premises believable, do they actually connect to the conclusion, and are they strong enough together to settle the case?',
           deepInsight:
             'Applying the ARS criteria (Acceptability, Relevance, Sufficiency) separates truth-value assessment of premises from inferential-strength assessment, countering confirmation bias.',
+          simpleTakeawayHi:
+            'आप तर्कों को तीन स्थिर जांच-चौकियों से गुजारते हैं: क्या आधार-वाक्य भरोसेमंद हैं, क्या वे सचमुच निष्कर्ष से जुड़ते हैं, और क्या वे मिलकर बात साबित करने के लिए काफी हैं?',
+          deepInsightHi:
+            'ARS मानदंडों (Acceptability, Relevance, Sufficiency) को लागू करना आधार-वाक्यों की सच्चाई के आकलन को अनुमान की मजबूती के आकलन से अलग करके confirmation bias का मुकाबला करता है।',
         },
         {
           citation: 'Unit 2 Exercise 5: Socratic Method & Aporia in Euthyphro and Republic.',
@@ -318,6 +392,10 @@ const suite: CourseStudySuite = {
             'Reading Plato’s dialogues Euthyphro and Republic, you watch Socrates gently test bold claims about piety and justice until confident speakers reach aporia—an honest moment of puzzlement that clears space for real learning.',
           deepInsight:
             'Examining Socratic elenchus in Plato illustrates how destructive refutation serves a constructive maieutic aim: inducing aporia dismantles unexamined conventional dogma to motivate genuine inquiry.',
+          simpleTakeawayHi:
+            'प्लेटो के संवाद Euthyphro और Republic पढ़ते हुए आप देखते हैं कि सुकरात धर्म और न्याय के बड़े दावों को विनम्रता से कैसे परखते हैं, जब तक कि आत्मविश्वासी वक्ता aporia—यानी सीखने के लिए जगह बनाने वाली ईमानदार उलझन—तक न पहुंच जाएं।',
+          deepInsightHi:
+            'प्लेटो में Socratic elenchus की जांच दिखाती है कि खंडन की प्रक्रिया असल में रचनात्मक उद्देश्यों की सेवा करती है: aporia जगाकर बिना परखी पारंपरिक रूढ़ियों को तोड़ना ताकि सच्ची खोज शुरू हो सके।',
         },
         {
           citation: 'Unit 2 Exercise 6: Case Study Method.',
@@ -325,6 +403,10 @@ const suite: CourseStudySuite = {
             'Finally, you bring all your tools—standards, diagrams, three-stage checks, and Socratic questions—to bear on messy real-life dilemmas in law, media, or everyday life.',
           deepInsight:
             'Applied case analysis synthesizes analytic diagramming and dialectical inquiry under realistic ambiguity, demonstrating how critical thinking arbitrates contested empirical and normative stakes.',
+          simpleTakeawayHi:
+            'अंत में आप अपने सारे औजार—मानक, नक्शे, तीन-चरणीय जांच और सुकरात के सवाल—कानून, मीडिया या रोजमर्रा के उलझे हुए असली मामलों पर आजमाते हैं।',
+          deepInsightHi:
+            'व्यावहारिक केस विश्लेषण वास्तविक अस्पष्टता के बीच विश्लेषणात्मक मानचित्रण और द्वंद्वात्मक प्रश्नोत्तरी को मिलाकर दिखाता है कि critical thinking विवादित तथ्यात्मक और नैतिक दांवों को कैसे सुलझाती है।',
         },
       ],
       concepts: [
@@ -332,6 +414,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Vaidya & Erickson (2011): Identifying & Diagramming Linked vs. Convergent Arguments',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Vaidya और Erickson तर्क को साफ देखने के लिए उसका नक्शा बनाना सिखाते हैं। पहले तो हमें Argument (जहां कारण देकर किसी विवादित बात को साबित किया जाता है) को Explanation (जहां किसी पहले से मानी हुई बात के घटने की वजह बताई जाती है) से अलग करना होता है, क्योंकि दोनों में ’because’ शब्द आता है। फिर नक्शे में देखना होता है कि कारण Linked हैं (जैसे एक गिरते ही दोनों बेकार) या Convergent (जहां एक टूटे तो दूसरा स्वतंत्र रूप से निष्कर्ष को संभाले रहे)।',
+          simpleDeepHi:
+            'नक्शा बनाने की चार-चरणीय विधि में पहले बिना तर्क वाले वाक्यों को छांटा जाता है, फिर ’because’ या ’therefore’ जैसे शब्दों से premises और conclusion नंबर किए जाते हैं, और अंत में तीरों से उनकी बनावट दिखती है। Linked मॉडल [1 + 2] → 3 की तरह काम करता है जहां दोनों को जुड़ना जरूरी है, जबकि Convergent मॉडल 1 → 3 और 2 → 3 की अलग शाखाएं बनाता है, जिससे तर्क की कमजोरी एक नजर में पकड़ी जाती है।',
           layer1_whatIsIt:
             'In *Logic and Critical Reasoning* (`2011, pp. 6–30`), **Anand Vaidya and A. Erickson** move beyond vague intuition to build exact structural **Argument Diagrams**: first stripping away non-argumentative prose (`unsupported opinions, illustrations, narrative descriptions, causal **Explanations** of *already accepted* events`) using **Indicator Words** (*Premise: "since, because, for"* vs. *Conclusion: "therefore, thus, hence"*), then visually mapping whether premises support conclusions **Dependently (`Linked`: needing one another jointly)** or **Independently (`Convergent`: standing as separate pillars)**!',
           layer2_whyItMattersAndAnalogy:
@@ -349,6 +435,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Vaidya & Erickson (2011): The Three-Stage Argument Appraisal Strategy',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'नक्शा बन जाने के बाद Vaidya और Erickson तुक्के से आलोचना करने के बजाय Three-Stage Appraisal Strategy देते हैं। पहले चरण (Stage 1) में देखते हैं कि मान लीजिए कारण सच हैं, तो क्या उनसे निष्कर्ष निकलता है (Logic); दूसरे चरण (Stage 2) में देखते हैं कि क्या वे कारण असल में सच या भरोसेमंद हैं (Truth/Acceptability); और तीसरे चरण (Stage 3) में देखते हैं कि क्या तर्क गोल-गोल तो नहीं घूम रहा या बड़े विरोधी सबूतों को छिपा तो नहीं रहा (Dialectics)।',
+          simpleDeepHi:
+            'तीनों चरणों को अलग रखने से आम बहस की गलती रुकती है: ’सभी बत्तखें अदृश्य गेंडे हैं; डोनाल्ड एक बत्तख है; इसलिए डोनाल्ड अदृश्य गेंडा है’—Stage 1 में यह तर्क तार्किक रूप से पूरी तरह Valid है, और यह Stage 2 में आकर झूठे आधार के कारण Unsound बनता है। इसी तरह Stage 3 सुनिश्चित करता है कि तर्क न तो circular (petitio principii) हो और न ही मजबूत counter-arguments से आंख मूंदे।',
           layer1_whatIsIt:
             'Having diagrammed an argument’s skeleton clearly, **Vaidya & Erickson (`2011, pp. 30–43`)** prescribe a disciplined **Three-Stage Argument Appraisal Strategy** replacing scattershot nitpicking: evaluate systematically **(Stage 1) Structural Logic (`Valid Deductive / Strong Inductive Link`)**, **(Stage 2) Premise Truth / Acceptability (`Soundness / Cogency`)**, and **(Stage 3) Dialectical Resilience (`Non-Circularity, Complete Evidence & Anticipating Counter-Arguments`)**!',
           layer2_whyItMattersAndAnalogy:
@@ -366,6 +456,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Socratic Method: Elenchus, Aporeia & Dialectics (Peter Wyss 2014 & Ronald Riggio 2017)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Peter Wyss और Ronald Riggio कागजी नक्शों से आगे बढ़कर सुकरात की जीवंत प्रश्न-कला समझाते हैं। प्लेटो के Euthyphro में जब Euthyphro अकड़कर कहता है कि वह धर्म (Piety) को सौ फीसदी जानता है, तो सुकरात भाषण देने के बजाय उसी की मानी हुई बातों से विनम्र सवाल पूछते हैं—और जल्दी ही खुद Euthyphro अपने ही विचारों के टकराव में फंसकर उलझ जाता है।',
+          simpleDeepHi:
+            'सुकरात की विधि के तीन चरण हैं: Elenchus (विरोधी की अपनी ही मान्यताओं से शुरू करके उनमें छिपा आंतरिक विरोधाभास दिखाना), Aporeia (झूठे ज्ञान के घमंड को तोड़कर एक स्वस्थ और ईमानदार उलझन पैदा करना) और Dialectic (सिर्फ बहस जीतने वाले eristic झगड़े के बजाय मिलकर सच्चाई खोजने की साझा यात्रा)। यही इसकी रचनात्मक ताकत है।',
           layer1_whatIsIt:
             'Across **Ronald E. Riggio (2017)** (*"Socratic Method"*) and **Peter Wyss (2014)** (*"Socratic Method: Aporeia, Elenchus, and Dialectics"*, Oxford Handout 3), philosophy turns away from solitary paper diagrams into **living philosophical inquiry**: Socrates’ distinctive **Elenchus** (`critical refutative cross-examination` testing whether a speaker’s own beliefs contradict their confident definition), leading constructively into **Aporeia** (`healing philosophical perplexity — "I realize I didn’t truly know what Justice/Piety meant!"`) as the necessary doorway to genuine **Dialectics** (`collaborative dialogic ascent toward deeper clarity in Plato’s *Euthyphro*, *Meno*, and *Republic*`)!',
           layer2_whyItMattersAndAnalogy:
@@ -383,6 +477,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c4',
           name: 'Case Study Integration: Bridging Diagramming, 3-Stage Appraisal & Socratic Dialectic in Practice',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Unit 2 की दोनों विधियां—लिखे हुए नक्शे बनाना और सुकरात की तरह सवाल पूछना—आपस में विरोधी नहीं बल्कि एक-दूसरे की साथी हैं। मान लीजिए कोई नीतिगत रिपोर्ट कहती है कि automation से काम 40% तेज होगा और कीमत घटेगी इसलिए सुरक्षा नियम ढीले कर देने चाहिए—तो पहले आप नक्शे और 3-Stage जांच से उसकी तकनीकी और तथ्यात्मक कमियां पकड़ते हैं, और फिर Socratic सवालों से पूछते हैं कि क्या अकेली ’रफ्तार’ ही इंसान की सुरक्षा से बड़ी चीज है?',
+          simpleDeepHi:
+            'इस पूरे SBC 3 ढांचे में चारों औजार क्रम से जुड़ते हैं: पहले Lau/Paul के जरिए भावनात्मक शोर हटाना और Explanation को Argument से अलग करना; फिर Linked/Convergent नक्शा बनाना; इसके बाद Stage 1–3 से तर्क, सच्चाई और विरोधी पक्ष परखना; और अंत में Socratic Elenchus से उस व्यक्ति या संस्था की अनदेखी जीवन-दृष्टि के विरोधाभासों को उजागर करना।',
           layer1_whatIsIt:
             'Comparing **Unit 2’s two methodologies**—structural **Diagramming & Three-Stage Appraisal (`Vaidya & Erickson`)** versus dialogical **Socratic *Elenchus* & Case-Study Method (`Wyss, Riggio, Mago`)**—demonstrates that abstract philosophy isn’t split between "cold formal checklists" and "live human questioning": **formal diagramming unpacks *written/policy arguments*, while Socratic elenchus probes *the hidden unexamined worldview behind them*!**',
           layer2_whyItMattersAndAnalogy:

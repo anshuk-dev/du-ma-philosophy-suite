@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'We talk about culture all the time—from classical music and street food to TikTok trends and office norms—yet what actually is culture from a philosophical angle? This course treats culture not as a dusty museum shelf, but as the shared web of symbols, habits, power, and media that shapes who we become. We start by defining human beings as symbol-makers and seeing how cultural studies maps power in everyday life. Next, we examine modernity’s tensions: living authentically versus drifting with the crowd, ruling through cultural common sense, and turning art into mass entertainment. Then we explore postmodern fragmentation and hybridity, ending with today’s hyperculture of global screens, simulations, and marginalized communities defending their autonomy.',
+    simpleOverviewHi:
+      'हम रोज़ culture की बात करते हैं—शास्त्रीय संगीत और सड़क के खाने से लेकर सोशल मीडिया ट्रेंड्स और दफ्तर के तौर-तरीकों तक—लेकिन दार्शनिक नज़रिए से culture असल में है क्या? यह course culture को किसी धूल खाती म्यूज़ियम की अलमारी नहीं, बल्कि प्रतीकों, आदतों, सत्ता और मीडिया का वह साझा जाल मानता है जो हमें इंसान बनाता है। पहले हम इंसान को प्रतीक गढ़ने वाले प्राणी के रूप में समझते हैं और Cultural Studies से रोज़मर्रा की सत्ता देखते हैं; फिर आधुनिकता में Kierkegaard, Gramsci, Benjamin और Adorno–Horkheimer के विचारों को पढ़ते हैं; इसके बाद postmodern दौर के Habermas, Foucault, Lyotard, Deleuze–Guattari, Jameson और Bhabha के बीच की बहसें देखते हैं, और आखिर में आज की global hyperculture और simulation की दुनिया पर पहुँचते हैं।',
     whatIsIt:
       '**Philosophy of Culture (`DU DSE 19 / CBCS PHIL 319`, 4 Credits)** investigates what human culture is at its philosophical root—not merely as a museum of art objects or etiquette, **but as the symbolic, normative, institutional, and power-laden architecture through which human beings make meaning and become subjects**. Tracing a dramatic historical arc from **Symbolic Forms and Cultural Studies** (`Cassirer, Kemling, Miller`), through **Enlightenment, Modernity, and Industrial Mass Culture** (`Kierkegaard, Gramsci, Benjamin, Adorno & Horkheimer`) and **Postmodern Critique** (`Habermas, Deleuze & Guattari, Foucault, Lyotard, Jameson, Bhabha`), the course culminates in **Hypermodernity, Digital Hyperculture, and Global Marginalization** (`Miyoshi & Jameson, Byung-Chul Han, Baudrillard, Sasaki & Baba, Storey`).',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines the nature, meaning, and philosophical essence of culture, the constitutive relation between human existence and symbolic mediation, and competing approaches to studying culture via **Ernst Cassirer (1944)** (*An Essay on Man*, pp. 63–71), **Jared Kemling (2022)** (*“Toward a ‘Cultural Philosophy’: Five Forms of Philosophy of Culture”*, pp. 17–38), and **Toby Miller (2001)** (*A Companion to Cultural Studies*, pp. 139–215).',
       simpleIntro:
         'Bees build hives by instinct, but humans build languages, myths, laws, and art—worlds made of meaning. Why do we rely so deeply on symbols, and how do those symbols turn into institutions with real power? This unit introduces the philosophy of culture from three angles: Ernst Cassirer’s classic idea that humans are uniquely symbol-using animals; Jared Kemling’s map of five ways philosophers study culture today; and Toby Miller’s Cultural Studies approach, which asks whose interests our everyday cultural habits and institutions serve.',
+      simpleIntroHi:
+        'मधुमक्खियाँ सहज प्रवृत्ति से छत्ता बनाती हैं, लेकिन इंसान भाषा, मिथक, कानून और कला रचते हैं—यानी अर्थों की एक पूरी दुनिया। हम प्रतीकों पर इतना निर्भर क्यों हैं, और वे प्रतीक असली सत्ता वाले संस्थानों में कैसे बदल जाते हैं? यह unit culture का दर्शन तीन कोणों से खोलती है: Ernst Cassirer इंसान को ’animal symbolicum’ कहते हैं; Jared Kemling संस्कृति को पढ़ने के पाँच दार्शनिक तरीके दिखाते हैं; और Toby Miller का Cultural Studies नज़रिया पूछता है कि हमारी रोज़मर्रा की आदतें और मीडिया किसके हित साधते हैं।',
       readingGuides: [
         {
           citation: 'Cassirer, E. (1944) — An Essay on Man (The Definition of Man in Terms of Human Culture)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Other animals react directly to signals in their environment, whereas humans live inside a rich web of language, myth, art, and science. Cassirer famously redefines us not just as rational animals, but as symbol-making animals—creatures who understand reality through shared cultural forms.',
           deepInsight:
             'Cassirer pivots from substance-based metaphysics of human nature to a neo-Kantian functional philosophy of symbolic forms, treating myth, language, art, and science as irreducible modes of world-making.',
+          simpleTakeawayHi:
+            'दूसरे जानवर अपने आसपास के संकेतों पर सीधे प्रतिक्रिया देते हैं, जबकि इंसान भाषा, मिथक, कला और विज्ञान के घने जाल के भीतर रहते हैं। Ernst Cassirer हमें केवल तार्किक प्राणी कहने के बजाय ’symbol-making animals’ (प्रतीक गढ़ने वाला प्राणी) कहते हैं, जो साझा सांस्कृतिक रूपों के ज़रिए दुनिया को समझते हैं।',
+          deepInsightHi:
+            'Cassirer मानव प्रकृति की पुरानी substance-आधारित परिभाषा छोड़कर neo-Kantian functional philosophy लाते हैं। वे मिथक, भाषा, कला और विज्ञान को दुनिया रचने के स्वतंत्र और अपरिहार्य प्रतीकात्मक रूपों (symbolic forms) के रूप में देखते हैं।',
         },
         {
           citation: 'Kemling, J. (2022) — Toward a “Cultural Philosophy”: Five Forms of Philosophy of Culture',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Is philosophy of culture about analyzing grand artworks, studying everyday customs, or practicing a way of life? Kemling sorts out five distinct ways philosophers approach culture and argues for an embodied cultural philosophy that stays close to lived human experience.',
           deepInsight:
             'Kemling constructs a meta-philosophical typology distinguishing hermeneutic, critical-theoretical, phenomenological, analytic, and pragmatic-experiential models, advocating a situated cultural philosophy over disembodied abstraction.',
+          simpleTakeawayHi:
+            'क्या philosophy of culture का काम महान कलाकृतियों का विश्लेषण करना है, रोज़मर्रा के रिवाजों को पढ़ना है, या खुद जीने का एक तरीका बनना है? Jared Kemling पांच अलग-अलग दार्शनिक तरीकों को अलग करके एक ऐसी ’Cultural Philosophy’ की वकालत करते हैं जो जीते-जागते मानवीय अनुभव के करीब रहे।',
+          deepInsightHi:
+            'Kemling hermeneutic, critical-theoretical, phenomenological, analytic और pragmatic-experiential मॉडलों का एक meta-philosophical नक्शा बनाते हैं। वे शरीर-विहीन अमूर्त सिद्धांतों के मुकाबले स्थिति-आधारित (situated) सांस्कृतिक दर्शन की पैरवी करते हैं।',
         },
         {
           citation: 'Miller, T. (2001) — A Companion to Cultural Studies (pp. 139–215)',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'Why does a pop song, a sports broadcast, or a fashion rule feel completely normal to one generation and strange to another? Toby Miller shows how Cultural Studies steps outside traditional art appreciation to ask how everyday media, taste, and policies silently shape power and identity.',
           deepInsight:
             'Miller surveys the institutional and theoretical architecture of Cultural Studies, linking Foucauldian governmentality, political economy, and audience reception to trace how cultural practices produce subjects and distribute authority.',
+          simpleTakeawayHi:
+            'कोई पॉप गाना, खेल का प्रसारण या फैशन का नियम एक पीढ़ी को बिल्कुल सामान्य और दूसरी को अजीब क्यों लगता है? Toby Miller दिखाते हैं कि कैसे Cultural Studies पारंपरिक कला-समीक्षा से बाहर निकलकर यह पूछता है कि रोज़मर्रा का मीडिया, पसंद और नीतियाँ चुपचाप सत्ता और पहचान कैसे गढ़ती हैं।',
+          deepInsightHi:
+            'Miller Cultural Studies के सैद्धांतिक ढाँचे को दिखाते हैं, जो Foucauldian governmentality, राजनीतिक अर्थव्यवस्था और दर्शकों की प्रतिक्रिया को जोड़कर समझाता है कि सांस्कृतिक अभ्यास कैसे नागरिकों और अधिकारों का निर्माण करते हैं।',
         },
       ],
       concepts: [
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Ernst Cassirer (1944): Animal Symbolicum & The Functional Unity of Symbolic Forms',
           tier: 'Basic',
+          simpleBasicsHi:
+            'एक कुत्ता घंटी बजने पर सीधे प्रतिक्रिया करता है (stimulus से सीधा शरीर का reaction), लेकिन इंसान किसी भाषा के वाक्य, झंडे या पेंटिंग को देखकर अर्थों के पूरे संसार में प्रवेश करता है। इसीलिए Ernst Cassirer इंसान को सिर्फ ’animal rationale’ न कहकर ’animal symbolicum’ कहते हैं।',
+          simpleDeepHi:
+            'Cassirer प्राचीन तत्वमीमांसा (substance metaphysics) को छोड़ते हैं और Uexküll के receptor-effector तंत्र के बीच इंसान में एक ’symbolic system’ जोड़ते हैं। भाषा, मिथक, धर्म, कला और विज्ञान की यही functional unity इंसानी संस्कृति बनाती है।',
           layer1_whatIsIt:
             'In *“The Definition of Man in Terms of Human Culture”* (*An Essay on Man*, 1944, pp. 63–71), neo-Kantian philosopher **Ernst Cassirer** argues that human nature cannot be discovered by isolating a static metaphysical substance inside the soul or reducing humanity to biological instincts. Instead, humanity is defined **functionally** by its work—**the system of human activities (`myth, religion, language, art, history, science`)**. Because **reason** alone fails to capture myth, poetry, and religion, Cassirer replaces the classical definition *animal rationale* (`rational animal`) with ***animal symbolicum*** (`symbol-making animal`).',
           layer2_whyItMattersAndAnalogy:
@@ -107,6 +127,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Jared Kemling (2022): Five Forms of Philosophy of Culture & Embodied “Cultural Philosophy”',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'कल्पना कीजिए एक संगीत आलोचक चालीस साल तक जैज़ के सुरों पर भारी किताबें लिखता रहे, लेकिन खुद कभी कोई वाद्य न बजाए और न ही संगीत से खुद को बदलने दे। Jared Kemling कहते हैं कि ज्यादातर दार्शनिक संस्कृति को ऐसे ही दूर से नापते हैं, जबकि असली ’Cultural Philosophy’ खुद संस्कृति को जीने का तरीका होना चाहिए।',
+          simpleDeepHi:
+            'Kemling पांच रूपों का वर्गीकरण करते हैं: Descriptive (प्रतीकों की सूची बनाना), Critical (वर्चस्व उजागर करना), Process (संस्कृति के बनने की प्रक्रिया), Teleological (लक्ष्य देखना), और पांचवां खुद ’Cultural Philosophy’—जो सिद्धांत की दूरी तोड़कर दर्शन को जीवन के अभ्यास में उतारता है।',
           layer1_whatIsIt:
             'In *“Toward a ‘Cultural Philosophy’: Five Forms of Philosophy of Culture”* (2022, pp. 17–38), **Jared Kemling** maps five distinct ways philosophers approach culture—**Descriptive, Critical, Process, Teleological, and Cultural Philosophy**—and diagnoses a persistent academic blind spot: most philosophers treat culture as a passive object inspected from a detached theoretical perch (**Philosophy *of* Culture**), forgetting that philosophy itself is a cultural practice meant to be lived and transformed (**Cultural Philosophy**).',
           layer2_whyItMattersAndAnalogy:
@@ -124,6 +148,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Toby Miller (2001): Cultural Studies, Power, Lived Practices & Disciplines',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'पुरानी अभिजात सोच में ’cultured’ उसे कहा जाता था जो लैटिन कविता पढ़े या ओपेरा सुने, जबकि आम लोगों के लोकगीत, टीवी और बोली को ’असभ्य शोर’ मान लिया जाता था। Toby Miller (Douglas Kellner और अन्य लेखकों के साथ) इस अभिजात दीवार को गिराते हैं और रोज़मर्रा की संस्कृति को अध्ययन के केंद्र में लाते हैं।',
+          simpleDeepHi:
+            'Miller और Kellner Philosophy (मानक आलोचना) और Cultural Studies (भौतिकता, मीडिया, मानवशास्त्र और सत्ता) के बीच दोतरफा पुल बनाते हैं। वे दिखाते हैं कि संस्कृति कोई जड़ संग्रहालय नहीं, बल्कि राजनीतिक अर्थव्यवस्था और जीवित सत्ता-संघर्षों का मैदान है।',
           layer1_whatIsIt:
             'In *A Companion to Cultural Studies* (2001, pp. 139–215), **Toby Miller**’s edited section maps the uneasy, fertile borderlands where **Cultural Studies** intersects **Philosophy** (**Douglas Kellner**, *“Cultural Studies and Philosophy: An Intervention”*, pp. 139–153), **Archaeology** (**Silke Morgenroth**), **Anthropology** (**George E. Marcus**), and **Media Studies** (**John Nguyet Erni**). Against narrow nineteenth-century definitions equating “culture” with high-brow European **Civilization** (`Matthew Arnold’s “best that has been thought and said”`), Cultural Studies treats culture as **contested lived practices, material objects, representations, and media circuits saturated with power**. ',
           layer2_whyItMattersAndAnalogy:
@@ -224,6 +252,8 @@ const suite: CourseStudySuite = {
         'Examines the existential, political, and aesthetic crises of modern Enlightenment culture—contrasting individual ethical self-choice with ideological consent, mechanical art, and capitalist mass deception via **Søren Kierkegaard (1987)** (*Either/Or*, Vol. II, pp. 155–205), **Antonio Gramsci (2003)** (*Selections from the Prison Notebooks*, pp. 5–43), **Walter Benjamin (1936)** (*“The Work of Art in the Age of Mechanical Reproduction”*, pp. 1–26), and **Adorno & Horkheimer (2016)** (*Dialectic of Enlightenment*, pp. 120–167).',
       simpleIntro:
         'Modern life promised individual freedom and mass progress—yet why do so many modern people feel distracted, conformist, or passively entertained? This unit explores four classic philosophical critiques of modern culture. Søren Kierkegaard contrasts chasing surface pleasures (the aesthetic life) with choosing committed moral responsibility (the ethical life). Antonio Gramsci shows how ruling groups keep power not just by force, but by shaping everyday common sense (hegemony). Finally, Walter Benjamin and Adorno & Horkheimer debate whether mass-reproduced art empowers ordinary people or turns culture into a standardized factory product.',
+      simpleIntroHi:
+        'आधुनिक जीवन ने व्यक्तिगत आज़ादी और सामूहिक प्रगति का वादा किया था—फिर भी इतने सारे आधुनिक लोग भटके हुए, भीड़ के पीछे चलने वाले या महज़ मशीनी मनोरंजन के उपभोक्ता क्यों महसूस करते हैं? यह unit आधुनिक संस्कृति की चार मशहूर दार्शनिक आलोचनाओं को सामने लाती है। Søren Kierkegaard सतही मज़े (aesthetic life) और जिम्मेदार चुनाव (ethical life) का फर्क बताते हैं; Antonio Gramsci सांस्कृतिक common sense के ज़रिए राज (hegemony) दिखाते हैं; और Walter Benjamin व Adorno–Horkheimer बहस करते हैं कि मशीनी दौर की कला आम लोगों को ताकत देती है या संस्कृति को एक फैक्ट्री में बदल देती है।',
       readingGuides: [
         {
           citation: 'Kierkegaard, S. (1987) — Either/Or, Vol. II (pp. 155–205)',
@@ -231,6 +261,10 @@ const suite: CourseStudySuite = {
             'If you spend life chasing novelty, avoiding commitment, and treating every moment as entertainment, sooner or later boredom and emptiness creep in. Kierkegaard contrasts this restless aesthetic lifestyle with the ethical life, where choosing lasting commitments gives your self genuine depth and continuity.',
           deepInsight:
             'Through Judge William’s critique of the aesthete, Kierkegaard analyzes existential despair and presents the ethical sphere—grounded in decisive self-choice and temporal continuity—as a dialectical overcoming of modern aesthetic fragmentation.',
+          simpleTakeawayHi:
+            'अगर आप पूरी ज़िंदगी सिर्फ नए मज़ों के पीछे भागते रहें, किसी रिश्ते या कर्तव्य से बंधने से बचें और हर पल को बस मनोरंजन की तरह जिएँ, तो देर-सवेर भीतर से बोरियत और खालीपन घेर लेता है। Kierkegaard इस बेचैन aesthetic जीवन की तुलना ethical जीवन से करते हैं, जहाँ टिकाऊ प्रतिबद्धता चुनने से व्यक्तित्व को असली गहराई मिलती है।',
+          deepInsightHi:
+            'Judge William के पात्र के ज़रिए Kierkegaard आधुनिक aesthetic बिखराव के भीतर छिपी अस्तित्वगत निराशा का विश्लेषण करते हैं। वे दिखाते हैं कि निर्णायक आत्म-चयन और समय की निरंतरता पर टिका ethical क्षेत्र ही इसका द्वंद्वात्मक समाधान है।',
         },
         {
           citation: 'Gramsci, A. (2003) — Selections from the Prison Notebooks (pp. 5–43)',
@@ -238,6 +272,10 @@ const suite: CourseStudySuite = {
             'People rarely obey unjust systems solely out of fear; they obey when schools, media, and traditions make those systems look like plain common sense. Gramsci calls this cultural hegemony and explains how organic intellectuals—thinkers rooted in everyday communities—can build a fairer common sense.',
           deepInsight:
             'Gramsci conceptualizes civil society as the arena of cultural hegemony, distinguishing traditional intellectuals who claim neutrality from organic intellectuals who articulate counter-hegemonic consciousness in a war of position.',
+          simpleTakeawayHi:
+            'लोग अन्यायपूर्ण व्यवस्थाओं को सिर्फ डर के कारण नहीं मानते; वे तब मानते हैं जब स्कूल, मीडिया और परंपराएँ उन व्यवस्थाओं को बिल्कुल सामान्य ’common sense’ बना देती हैं। Antonio Gramsci इसे cultural hegemony कहते हैं और बताते हैं कि समुदायों से जुड़े organic intellectuals एक नया और बेहतर common sense बना सकते हैं।',
+          deepInsightHi:
+            'Gramsci civil society को cultural hegemony के मुख्य अखाड़े के रूप में परिभाषित करते हैं। वे खुद को तटस्थ मानने वाले traditional intellectuals और किसी वर्ग की नई चेतना गढ़ने वाले organic intellectuals के बीच फर्क करके war of position की रणनीति समझाते हैं।',
         },
         {
           citation: 'Benjamin, W. (1936) — The Work of Art in the Age of Mechanical Reproduction',
@@ -245,6 +283,10 @@ const suite: CourseStudySuite = {
             'You used to have to travel to a cathedral or palace to see a great painting, which gave it an almost sacred aura. Photography and film shattered that distance, bringing art into everyone’s hands. Benjamin sees democratic potential here—so long as art resists being hijacked for political propaganda.',
           deepInsight:
             'Benjamin traces the decay of aura (the unique cult value of art) under mechanical reproducibility, arguing that film’s exhibition value restructures human perception and opens emancipatory mass politics against fascist aestheticization.',
+          simpleTakeawayHi:
+            'पहले किसी महान पेंटिंग को देखने के लिए किसी महल या चर्च तक जाना पड़ता था, जिससे उसके चारों ओर एक पवित्र ’aura’ बना रहता था। फोटोग्राफी और सिनेमा ने वह दूरी तोड़कर कला को आम लोगों के हाथों में ला दिया। Walter Benjamin इसमें लोकतंत्र की संभावना देखते हैं—बशर्ते राजनीति इसे झूठे प्रचार के लिए न छीने।',
+          deepInsightHi:
+            'Benjamin यांत्रिक पुनरुत्पादन (mechanical reproducibility) के दौर में कला के aura और cult value के क्षरण को देखते हैं। वे तर्क देते हैं कि फिल्म का exhibition value मानवीय दृष्टि को बदलता है और फासीवाद के ’aestheticization of politics’ के मुकाबले मुक्तिकारी जन-राजनीति का रास्ता खोलता है।',
         },
         {
           citation: 'Adorno, T. W., & Horkheimer, M. (2016) — Dialectic of Enlightenment (pp. 120–167)',
@@ -252,6 +294,10 @@ const suite: CourseStudySuite = {
             'While Benjamin saw hope in cinema, Adorno and Horkheimer saw danger: movies, radio, and pop hits churned out like assembly-line cars lull exhausted workers into passive conformity. They call this the Culture Industry—a system that sells fake variety while keeping real social critique off the screen.',
           deepInsight:
             'Adorno and Horkheimer dissect the Culture Industry’s standardization and pseudo-individualization, demonstrating how instrumental reason colonizes leisure and absorbs dissent into marketable amusement.',
+          simpleTakeawayHi:
+            'जहाँ Benjamin ने सिनेमा में उम्मीद देखी, वहीं Adorno और Horkheimer ने बड़ा खतरा देखा: फैक्ट्री की कारों की तरह बनने वाली फिल्में, रेडियो और पॉप गाने थके हुए मजदूरों को निष्क्रिय आज्ञाकारिता में सुला देते हैं। वे इसे Culture Industry कहते हैं—एक ऐसी व्यवस्था जो नकली विविधता बेचकर असली सामाजिक सवालों को स्क्रीन से बाहर रखती है।',
+          deepInsightHi:
+            'Adorno और Horkheimer Culture Industry के standardization और pseudo-individualization की चीर-फाड़ करते हैं। वे दिखाते हैं कि कैसे instrumental reason खाली समय (leisure) पर भी कब्ज़ा कर लेता है और विरोध को भी बिकने वाले मनोरंजन में सोख लेता है।',
         },
       ],
       concepts: [
@@ -259,6 +305,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Søren Kierkegaard (1987): The Aesthetic vs. The Ethical Spheres of Existence',
           tier: 'Basic',
+          simpleBasicsHi:
+            'कल्पना कीजिए कोई इंसान लगातार शहर, शौक और रिश्ते बदलता रहता है ताकि हमेशा हर विकल्प खुला रहे और कोई पक्का वादा न करना पड़े। Kierkegaard (’Either/Or II’ में Judge William के माध्यम से) इसे Aesthetic Sphere कहते हैं, जो ऊपर से आज़ाद दिखता है पर भीतर से खालीपन और निराशा से भरा होता है।',
+          simpleDeepHi:
+            'Judge William इसके सामने Ethical Sphere रखते हैं—जहाँ इंसान खुद को चुनकर जिम्मेदारी और समय की निरंतरता (continuity) स्वीकार करता है। मज़ेदार बात यह है कि ethical जीवन aesthetic सुंदरता को मिटाता नहीं, बल्कि उसे सही जगह देकर नया रूप देता है।',
           layer1_whatIsIt:
             'In *Either/Or*, Volume II (1987, pp. 155–205), **Søren Kierkegaard**—writing pseudonymously as the earnest magistrate **Judge William** addressing his hedonistic young friend **“A”**—stages modernity’s deepest existential fork: living in the **Aesthetic Sphere** (`chasing immediate pleasure, mood, poetic novelty, and endless uncommitted possibility`) versus choosing the **Ethical Sphere** (`decisively choosing oneself in continuity, duty, responsibility, and historical commitment across time`).',
           layer2_whyItMattersAndAnalogy:
@@ -276,6 +326,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Antonio Gramsci (2003): Cultural Hegemony, Civil Society & Organic Intellectuals',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अगर कोई राजा सिर्फ हर नागरिक पर बंदूक तानकर राज करे, तो सिपाहियों की आँख झपकते ही राज ढह जाएगा। लेकिन अगर स्कूल, अखबार और रीति-रिवाज लोगों को खुद ही यह मानने के लिए तैयार कर दें कि मौजूदा व्यवस्था बिल्कुल सही है, तो शासन मज़बूत हो जाता है—Gramsci इसी को Cultural Hegemony कहते हैं।',
+          simpleDeepHi:
+            'Gramsci Political Society (पुलिस, अदालत, बल) और Civil Society (सहमति बनाने वाले संस्थान) को मिलाकर Integral State कहते हैं। उनके लिए बदलाव की लड़ाई में Organic Intellectuals की बड़ी भूमिका होती है जो लंबे सांस्कृतिक संघर्ष (War of Position) से नई counter-hegemony बनाते हैं।',
           layer1_whatIsIt:
             'In *Selections from the Prison Notebooks* (2003, pp. 5–43), Italian Marxist philosopher **Antonio Gramsci** asks why Western workers rarely revolted even during brutal economic crises. His answer transforms cultural philosophy: ruling classes maintain power not primarily through police violence (`coercion`), but through **Cultural Hegemony**—winning the **active “spontaneous” consent** of subordinate classes by shaping common sense, schooling, religion, journalism, and morality through **Intellectuals** embedded across **Civil Society**.',
           layer2_whyItMattersAndAnalogy:
@@ -293,6 +347,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Walter Benjamin (1936) vs. Adorno & Horkheimer (2016): Aura vs. The Culture Industry',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'एक तरफ मंदिर के भीतर रखी इकलौती प्राचीन मूर्ति है जिसके दर्शन करने दूर-दूर से जाना पड़ता है (Benjamin का Aura और cult value); और दूसरी तरफ वही फिल्म है जिसे लाखों लोग एक साथ हॉल में देखते हैं (exhibition value)। जहाँ Benjamin इसे लोकतांत्रिक मानते हैं, वहीं Adorno और Horkheimer इसे दिमाग सुन्न करने वाली ’Culture Industry’ कहते हैं।',
+          simpleDeepHi:
+            'Benjamin फासीवाद की ’aestheticized politics’ (युद्ध और रैलियों को सुंदर तमाशा बनाना) के खिलाफ ’politicized art’ चाहते हैं। इसके उलट Adorno–Horkheimer दिखाते हैं कि Culture Industry में standardization और pseudo-individuality (जैसे अलग-अलग मॉडल पर एक जैसी कार) लोगों को वास्तविक आलोचना से दूर रखती है।',
           layer1_whatIsIt:
             'Unit 2 culminates in a legendary Frankfurt School clash over modern technological culture. In *“The Work of Art in the Age of Mechanical Reproduction”* (1936, pp. 1–26), **Walter Benjamin** sees photography and cinema shattering traditional art’s elitist ***Aura*** (`unique here-and-now presence`), converting **cult value** into democratic **exhibition value** capable of **politicizing art** against fascism. Ten years later in *“The Culture Industry: Enlightenment as Mass Deception”* (*Dialectic of Enlightenment*, 2016, pp. 120–167), **Theodor W. Adorno and Max Horkheimer** violently invert that optimism: mechanized studio film, radio, and jazz do not liberate the masses—they enforce **standardized conformity and “pseudo-individuality”**, turning Enlightenment reason itself into totalitarian myth!',
           layer2_whyItMattersAndAnalogy:
@@ -393,6 +451,8 @@ const suite: CourseStudySuite = {
         'Analyzes the theoretical transition from Enlightenment modernity to postmodern fragmentation, disciplinary power, and late-capitalist globalization across six canonical texts: **Jürgen Habermas (1991)** (pp. 1–56), **Deleuze & Guattari (2013)** (pp. 1–27), **Michel Foucault (1991)** (pp. 195–228), **Jean-François Lyotard (1984)** (pp. 18–37, 53–60, 71–82), **Fredric Jameson (1991)** (pp. 1–54), and **Homi K. Bhabha (2004)** (pp. 1–27, 121–131, 245–282, 338–367).',
       simpleIntro:
         'In the late twentieth century, grand promises of steady human progress began to crack, replaced by irony, collage, global brands, and competing voices. What did thinkers mean by calling this era postmodern? This unit pairs six landmark theorists who debated what happened to reason, power, and identity. We contrast Jürgen Habermas’s faith in open public debate with Michel Foucault’s warning about invisible surveillance, explore Lyotard’s skepticism toward grand master-stories and Deleuze & Guattari’s non-hierarchical rhizome, and compare Fredric Jameson’s critique of consumer capitalism with Homi Bhabha’s celebratory Third Space of cultural mixing.',
+      simpleIntroHi:
+        'बीसवीं सदी के आखिर में लगातार मानवीय तरक्की के बड़े वादे दरकने लगे, और उनकी जगह विडंबना, कोलाज, ग्लोबल ब्रांड्स और कई तरह की बिखरी आवाज़ों ने ले ली। विचारकों ने इस दौर को postmodern क्यों कहा? यह unit छह बड़े सिद्धांतकारों को आमने-सामने रखती है: Jürgen Habermas की खुली सार्वजनिक बहस बनाम Michel Foucault की अदृश्य निगरानी (Panopticism); Lyotard की बड़ी कहानियों पर अविश्वास बनाम Deleuze–Guattari का बिना केंद्र वाला rhizome; और Fredric Jameson के late capitalism बनाम Homi Bhabha का सांस्कृतिक मिश्रण (Third Space)।',
       readingGuides: [
         {
           citation: 'Habermas, J. (1991) — The Structural Transformation of the Public Sphere (pp. 1–56)',
@@ -400,6 +460,10 @@ const suite: CourseStudySuite = {
             'Think of eighteenth-century coffeehouses where ordinary citizens gathered to debate newspapers and politics on the strength of their arguments rather than noble rank. Habermas traces how this public sphere was born as a space for open democratic reason—and how commercial media later eroded it.',
           deepInsight:
             'Habermas reconstructs the historical rise of the bourgeois public sphere as an institutional locus of communicative rationality, diagnosing its later refeudalization under mass publicity and corporate-state management.',
+          simpleTakeawayHi:
+            '18वीं सदी के उन कॉफीहाउसों को याद कीजिए जहाँ आम नागरिक बिना किसी पद या रसूख के सिर्फ तर्क के दम पर अखबारों और राजनीति पर बहस करते थे। Jürgen Habermas बताते हैं कि कैसे यह ’public sphere’ खुली लोकतांत्रिक समझ के मंच के रूप में पैदा हुआ—और बाद में व्यावसायिक मीडिया ने इसे कैसे कमजोर कर दिया।',
+          deepInsightHi:
+            'Habermas bourgeois public sphere के ऐतिहासिक उदय को communicative rationality के स्थान के रूप में देखते हैं। साथ ही वे दिखाते हैं कि बड़े कॉरपोरेट मीडिया और पीआर-आधारित राज्य प्रबंधन के तहत उसका ’refeudalization’ कैसे हुआ।',
         },
         {
           citation: 'Deleuze, G., & Guattari, F. (2013) — A Thousand Plateaus (pp. 1–27: Rhizome)',
@@ -407,6 +471,10 @@ const suite: CourseStudySuite = {
             'Traditional knowledge looks like a tree—one thick trunk branching out in fixed hierarchy. Deleuze and Guattari prefer the image of a rhizome, like ginger or grass roots spreading sideways in unexpected directions without a boss or center, modeling how culture, creativity, and resistance actually connect.',
           deepInsight:
             'Deleuze and Guattari contrast arborescent (hierarchical, binary) representation with rhizomatic multiplicities—heterogeneous networks characterized by connection, rupture, and cartographic becoming rather than deep-structure origins.',
+          simpleTakeawayHi:
+            'पारंपरिक ज्ञान एक पेड़ जैसा दिखता है—एक मोटा तना और ऊपर से नीचे बँटी हुई तय शाखाएँ। इसके बजाय Deleuze और Guattari ’rhizome’ (जैसे अदरक या दूब घास की जड़ें) का उदाहरण देते हैं जो बिना किसी बॉस या केंद्र के हर दिशा में फैलती हैं—और संस्कृति व प्रतिरोध असल में ऐसे ही जुड़ते हैं।',
+          deepInsightHi:
+            'Deleuze और Guattari क्रमबद्ध, द्वंद्वात्मक पेड़ जैसी संरचना (arborescent representation) के विपरीत rhizomatic multiplicities रखते हैं—ऐसे नेटवर्क जो जड़ और केंद्र की जगह जुड़ाव, दरार और अनपेक्षित गति (cartographic becoming) से चलते हैं।',
         },
         {
           citation: 'Foucault, M. (1991) — Discipline and Punish (pp. 195–228: Panopticism)',
@@ -414,6 +482,10 @@ const suite: CourseStudySuite = {
             'Imagine a circular prison where one guard can see every cell without prisoners knowing when they are being watched—so inmates end up policing themselves. Foucault argues modern schools, hospitals, and offices work on this same quiet surveillance principle, training obedient habits from the inside out.',
           deepInsight:
             'Foucault analyzes Jeremy Bentham’s Panopticon as the diagram of modern disciplinary power, showing how visibility, normalization, and examination produce self-regulating subjects without overt sovereign violence.',
+          simpleTakeawayHi:
+            'एक ऐसी गोल जेल की कल्पना कीजिए जहाँ बीच के टॉवर में बैठा एक पहरेदार हर कोठरी देख सकता है, लेकिन कैदियों को नहीं पता कि कब उन पर नज़र रखी जा रही है—नतीजा यह कि कैदी खुद ही खुद पर पहरा देने लगते हैं। Michel Foucault कहते हैं कि आधुनिक स्कूल, अस्पताल और दफ्तर इसी शांत निगरानी (Panopticism) से आज्ञाकारी नागरिक गढ़ते हैं।',
+          deepInsightHi:
+            'Foucault Jeremy Bentham के Panopticon को आधुनिक disciplinary power का मॉडल मानते हैं। वे दिखाते हैं कि कैसे लगातार दृश्यता, मानकीकरण (normalization) और परीक्षा खुली हिंसा के बिना भी खुद को नियंत्रित करने वाले विषय (subjects) पैदा करती है।',
         },
         {
           citation: 'Lyotard, J.-F. (1984) — The Postmodern Condition',
@@ -421,6 +493,10 @@ const suite: CourseStudySuite = {
             'For centuries, big master-stories—like inevitable scientific progress or total revolution—promised to explain all of human history. Lyotard defines postmodernism simply as losing faith in those all-in-one grand narratives, leaving us with smaller, local conversations that must respect difference instead of forcing one rule on everyone.',
           deepInsight:
             'Lyotard diagnoses postmodernity as incredulity toward metanarratives, analyzing the shift of knowledge toward performativity and defending Wittgensteinian paralogy against consensus-driven totalization.',
+          simpleTakeawayHi:
+            'सदियों तक विज्ञान की अटूट तरक्की या संपूर्ण क्रांति जैसी बड़ी ’मास्टर कहानियों’ ने पूरे मानव इतिहास को समझाने का दावा किया। Jean-François Lyotard postmodernism को सीधे तौर पर इन बड़ी कहानियों (metanarratives) पर भरोसा टूटने के रूप में परिभाषित करते हैं—अब हमारे पास स्थानीय संवाद हैं जो एक ही नियम सब पर थोपने के बजाय विविधता का सम्मान करते हैं।',
+          deepInsightHi:
+            'Lyotard postmodernity को ’incredulity toward metanarratives’ कहते हैं। वे दिखाते हैं कि ज्ञान अब performativity (सिर्फ दक्षता और मुनाफे) की तरफ झुक गया है, जिसके मुकाबले वे Wittgenstein से प्रेरित नियम-तोड़ने वाली रचनात्मक असहमति (paralogy) का समर्थन करते हैं।',
         },
         {
           citation: 'Jameson, F. (1991) — Postmodernism, or, the Cultural Logic of Late Capitalism (pp. 1–54)',
@@ -428,6 +504,10 @@ const suite: CourseStudySuite = {
             'Why do so many new movies feel like nostalgic remakes and downtown districts look like glossy theme parks? Jameson argues that postmodern style is not just an artistic whim—it reflects global consumer capitalism turning history, art, and even rebellion into shallow, purchasable images.',
           deepInsight:
             'Jameson historicizes postmodernism as the cultural dominant of multinational late capitalism, diagnosing the waning of affect, pastiche, spatial disorientation (hyperspace), and the collapse of critical distance.',
+          simpleTakeawayHi:
+            'इतनी सारी नई फिल्में पुराने दौर की नकल क्यों लगती हैं और आधुनिक शहर चमकीले थीम पार्क जैसे क्यों दिखते हैं? Fredric Jameson कहते हैं कि postmodern शैली सिर्फ कला का शौक नहीं है—यह वैश्विक उपभोक्ता पूंजीवाद (Late Capitalism) का सांस्कृतिक तर्क है जो इतिहास, कला और विद्रोह तक को सस्ते, खरीदे जा सकने वाले चित्रों में बदल देता है।',
+          deepInsightHi:
+            'Jameson postmodernism को बहुराष्ट्रीय Late Capitalism का ’cultural dominant’ मानते हैं। वे इसमें गहराई की कमी (depthlessness), भावनाओं के फीके पड़ने (waning of affect), pastiche और ऐतिहासिक आलोचनात्मक दूरी के खत्म होने की पहचान करते हैं।',
         },
         {
           citation: 'Bhabha, H. K. (2004) — The Location of Culture',
@@ -435,6 +515,10 @@ const suite: CourseStudySuite = {
             'When colonized peoples speak the language or adopt the customs of rulers, they rarely copy them unchanged—they remix them in ways that unsettle pure authority. Homi Bhabha calls this in-between zone the Third Space, where cultural mixing (hybridity) creates fresh possibilities for resistance and identity.',
           deepInsight:
             'Bhabha theorizes colonial mimicry, ambivalence, and the Third Space of enunciation, dismantling essentialist notions of pure national culture by locating agency in liminal, agonistic hybridity.',
+          simpleTakeawayHi:
+            'जब उपनिवेश बनाए गए लोग शासकों की भाषा या तौर-तरीके अपनाते हैं, तो वे उन्हें हूबहू नहीं दोहराते—वे उन्हें ऐसे बदल देते हैं कि शासक की सत्ता ही असहज हो जाती है। Homi Bhabha इस बीच की जगह को ’Third Space’ कहते हैं, जहाँ सांस्कृतिक मेलजोल (hybridity) प्रतिरोध और नई पहचान की ताकत पैदा करता है।',
+          deepInsightHi:
+            'Bhabha colonial mimicry, दुविधा (ambivalence) और Third Space of enunciation का सिद्धांत देते हैं। वे ’शुद्ध राष्ट्रीय संस्कृति’ के essentialist दावों को तोड़कर सीमावर्ती और मिश्रित सांस्कृतिक जगहों में सक्रिय एजेंसी ढूँढते हैं।',
         },
       ],
       concepts: [
@@ -442,6 +526,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Jürgen Habermas (1991) vs. Michel Foucault (1991): Public Sphere Reason vs. Panopticism',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'आधुनिक समाज को देखने के दो बिल्कुल उलट नक्शे देखिए: Habermas हमें 18वीं सदी के कॉफीहाउस दिखाते हैं जहाँ लोग अपनी पदवी दरवाज़े पर छोड़कर बेहतर तर्क के सहारे बहस करते थे (Public Sphere)। वहीं Foucault आधुनिक जेल और स्कूलों में चलती ऐसी निगरानी (Panopticism) दिखाते हैं जहाँ सत्ता लोगों को बाहर से दबाने के बजाय उनके भीतर से आज्ञाकारी बनाती है।',
+          simpleDeepHi:
+            'Habermas मानते हैं कि सार्वजनिक क्षेत्र बाद में जन-माध्यमों के व्यावसायिक कब्ज़े से फिर ’refeudalize’ हो गया। Foucault के लिए तो तर्क और ज्ञान खुद ही सत्ता से अलग नहीं हैं—उनका power/knowledge मॉडल दिखाता है कि कैसे मानक और निरीक्षण हर संस्था के भीतर अदृश्य अनुशासन लागू करते हैं।',
           layer1_whatIsIt:
             'Unit 3 opens with a foundational confrontation inside modern social theory. In *The Structural Transformation of the Public Sphere* (1991, pp. 1–56), **Jürgen Habermas** reconstructs the ideal of the **Bourgeois Public Sphere (`Öffentlichkeit`)**—where private citizens met in coffeehouses, salons, and free journals to critique state power solely through **rational argument**, bracketing noble rank—before commercial mass media caused its **refeudalization**. By sharp contrast, in *Discipline and Punish* (1991, pp. 195–228), **Michel Foucault** denies that Enlightenment reason freed modern subjects: through Bentham’s **Panopticon**, modern institutions operate through capillary **disciplinary power/knowledge (`savoir-pouvoir`)** that normalizes individuals from within.',
           layer2_whyItMattersAndAnalogy:
@@ -459,6 +547,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Jean-François Lyotard (1984) & Deleuze & Guattari (2013): Postmodern Incredulity & The Rhizome',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'बरगद या ओक के पेड़ में एक मुख्य तना और सीधी ऊपर-नीचे की व्यवस्था होती है, लेकिन अदरक या घास की जड़ (Rhizome) जमीन के नीचे बिना किसी मुखिया के हर ओर फैलती है और कहीं से टूटने पर वहीं से फिर उग जाती है। Lyotard और Deleuze–Guattari इसी तरह परंपरागत बंधे-बंधाए दर्शन को तोड़ते हैं।',
+          simpleDeepHi:
+            'Lyotard बड़ी metanarratives पर अविश्वास जताते हुए कहते हैं कि आज व्यवस्था सिर्फ efficiency (performativity) चाहती है, जबकि रचनात्मक जीवन ’paralogy’ यानी तय नियमों को चुनौती देने वाले नए खेल गढ़ने से चलता है। Deleuze–Guattari भी यही करते हुए Arborescent Tree की जगह flat और बहु-दिशात्मक Rhizome और ’lines of flight’ रखते हैं।',
           layer1_whatIsIt:
             'If modernity sought unified foundations and vertical hierarchies, two landmark postmodern texts shatter that geometry completely. In *The Postmodern Condition* (1984, pp. 18–37, 53–60, 71–82), **Jean-François Lyotard** famously defines the postmodern as **“incredulity toward metanarratives”** (`loss of faith in grand Hegelian/Enlightenment stories of total human emancipation or unified science`), analyzing fragmented **language games** hijacked by technological **performativity** (`efficiency optimization`) and defended via creative **paralogy**. Simultaneously, in *A Thousand Plateaus* (2013, pp. 1–27), **Gilles Deleuze and Félix Guattari** contrast hierarchical **Arborescent (`tree-root`)** thought against the **Rhizome**—an underground, horizontal, multi-entry network bursting with **lines of flight**.',
           layer2_whyItMattersAndAnalogy:
@@ -476,6 +568,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Fredric Jameson (1991) & Homi K. Bhabha (2004): Late Capitalism vs. Third Space Hybridity',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Van Gogh के फटे-पुराने किसान जूतों की पेंटिंग में मेहनत और दर्द की गहराई दिखती है, जबकि Andy Warhol के चमकीले जूते बिल्कुल सपाट और भावना-शून्य लगते हैं। Fredric Jameson कहते हैं कि यही फर्क आधुनिकता और Late Capitalism की postmodern संस्कृति (depthlessness और pastiche) के बीच है।',
+          simpleDeepHi:
+            'जहाँ Jameson इसे multinational पूंजीवाद के hyperspace से जोड़ते हैं और रास्ता देखने के लिए ’Cognitive Mapping’ मांगते हैं, वहीं Homi Bhabha एक उम्मीदभरा मोड़ लाते हैं: colonial mimicry (’लगभग वैसा, पर पूरा नहीं’) और Third Space Hybridity दिखाते हैं कि कोई भी संस्कृति पूरी तरह शुद्ध या बंद नहीं होती।',
           layer1_whatIsIt:
             'Closing Unit 3 are two titans mapping postmodern culture at global scale. In *Postmodernism, or, the Cultural Logic of Late Capitalism* (1991, pp. 1–54), Marxist critic **Fredric Jameson** argues postmodernism is NOT merely an artistic style, **but the “cultural dominant” of multinational Late Capitalism**—marked by **depthlessness**, **waning of affect**, **pastiche** (`blank imitation without parody’s satirical bite`), **schizophrenic temporal breakdown**, and dizzying **hyperspace** (`Hotel Bonaventure`) demanding a new pedagogical aesthetic of **Cognitive Mapping**. Countering Western-centric Marxism, postcolonial theorist **Homi K. Bhabha** in *The Location of Culture* (2004, pp. 1–27, 121–131, 245–282, 338–367) uncovers revolutionary agency at colonial margins: **Hybridity**, **Mimicry**, and the **Third Space of Enunciation**.',
           layer2_whyItMattersAndAnalogy:
@@ -576,6 +672,8 @@ const suite: CourseStudySuite = {
         'Explores globalization, hyperreality, networked subjectivity, cultural marginalization, and popular/folk distinctions in contemporary hypermodernity through **Masao Miyoshi & Fredric Jameson (1998)** (pp. 54–78), **Byung-Chul Han (2022)** (*Hyperculture*, pp. 29–43), **Jean Baudrillard (1994)** (*“The Precession of Simulacra”*, pp. 3–25), **I. Sasaki & S. Baba (2024)** (*“Shades of Cultural Marginalization”*, pp. 1–29), and **John Storey (2009)** (*“Popular Culture as Folk Culture”*, pp. 1–15, 63–77).',
       simpleIntro:
         'Today, you can listen to Korean pop in Delhi, order Mexican tacos in Tokyo, and scroll through thousands of filtered photos before breakfast—all without leaving your chair. Welcome to hypermodernism, or hyperculture. This unit asks what happens when globalization and digital screens speed culture into overdrive. Does hyperculture make us shallow window tourists browsing identities like store items (Byung-Chul Han), or trap us in simulations more real to us than reality itself (Baudrillard)? And how do marginalized communities protect their cultural survival and invent living traditions amid global homogenization?',
+      simpleIntroHi:
+        'आज आप दिल्ली में बैठकर कोरियाई पॉप सुन सकते हैं, दुनिया भर के व्यंजन ऑर्डर कर सकते हैं और नाश्ते से पहले हजारों फ़िल्टर की हुई तस्वीरें स्क्रॉल कर सकते हैं। यही hypermodernism या hyperculture का दौर है। यह unit पूछती है कि जब वैश्वीकरण और डिजिटल स्क्रीन संस्कृति को तेज रफ्तार दे देते हैं, तो क्या होता है? हम Fredric Jameson के globalization विश्लेषण, Byung-Chul Han के ’hyperculture’ और ’window tourists’, Jean Baudrillard की hyperreality, और फिर Sasaki–Baba व John Storey के ज़रिए हाशिए के समुदायों व ’folk culture’ की हकीकत को समझते हैं।',
       readingGuides: [
         {
           citation: 'Miyoshi, M., & Jameson, F. (1998) — Notes on Globalization as a Philosophical Issue',
@@ -583,6 +681,10 @@ const suite: CourseStudySuite = {
             'Globalization gets praised for bringing the world closer, yet often spreads one consumer lifestyle while erasing local livelihoods. Jameson asks how philosophy should grapple with a world where Hollywood, global finance, and local traditions collide—and whether authentic cultural resistance can still flourish.',
           deepInsight:
             'Jameson examines globalization as both a communicational network and an asymmetrical economic totality, probing the dialectic between transnational cultural homogenization and local difference.',
+          simpleTakeawayHi:
+            'Globalization की अक्सर इस बात के लिए तारीफ होती है कि उसने दुनिया को करीब ला दिया, लेकिन साथ ही यह हर जगह एक जैसी उपभोक्ता जीवनशैली थोपकर स्थानीय आजीविकाओं को मिटा भी देता है। Fredric Jameson पूछते हैं कि दर्शन उस दुनिया को कैसे समझे जहाँ हॉलीवुड, वैश्विक वित्त और स्थानीय परंपराएँ आपस में टकराती हैं।',
+          deepInsightHi:
+            'Jameson globalization को एक साथ संचार नेटवर्क और असमान आर्थिक संरचना (totality) के रूप में देखते हैं। वे अंतरराष्ट्रीय सांस्कृतिक एकरूपता और स्थानीय विविधता के बीच के द्वंद्व का विश्लेषण करते हैं।',
         },
         {
           citation: 'Han, B.-C. (2022) — Hyperculture: Culture and Globalisation (pp. 29–43)',
@@ -590,6 +692,10 @@ const suite: CourseStudySuite = {
             'Instead of growing deep roots in one neighborhood tradition, modern city dwellers sample cuisines, meditation apps, and styles from around the globe like window-shopping. Byung-Chul Han calls this hyperculture—a borderless buffet of culture that feels free and colorful, yet can leave us rootless and hurried.',
           deepInsight:
             'Han characterizes hyperculture as the de-spatialized, de-ritualized juxtaposition of cultural fragments under global hypercapitalism, contrasting the hurried window tourist with contemplative cultural rootedness.',
+          simpleTakeawayHi:
+            'किसी एक मोहल्ले की परंपरा में गहरी जड़ें जमाने के बजाय, आज के शहरी लोग दुनिया भर के व्यंजन, ध्यान के ऐप्स और फैशन ऐसे चुनते हैं जैसे मॉल में window-shopping कर रहे हों। Byung-Chul Han इसे ’hyperculture’ कहते हैं—एक बे-सरहद बुफ़े जो आज़ाद और रंगीन तो दिखता है, पर हमें जड़ों से काटकर हड़बड़ी में छोड़ देता है।',
+          deepInsightHi:
+            'Han hyperculture को वैश्विक hypercapitalism के तहत स्थान और अनुष्ठान से कटे हुए सांस्कृतिक टुकड़ों के जमावड़े के रूप में परिभाषित करते हैं। वे गहरे ठहराव वाली संस्कृति के सामने जल्दबाज़ ’window tourist’ की तुलना रखते हैं।',
         },
         {
           citation: 'Baudrillard, J. (1994) — Simulacra and Simulation (The Precession of Simulacra)',
@@ -597,6 +703,10 @@ const suite: CourseStudySuite = {
             'Have you ever felt a movie version of a city seems more vivid than the actual street, or a social media profile matters more than the messy person behind it? Baudrillard argues we now live in hyperreality—a hall of mirrors where copies and simulations replace original reality altogether.',
           deepInsight:
             'Baudrillard charts the four orders of the sign—from faithful reflection to pure simulacrum—arguing that media-saturated societies enter hyperreality where simulation precedes and neutralizes the real.',
+          simpleTakeawayHi:
+            'क्या आपको कभी लगा है कि किसी शहर का फिल्मी रूप असली सड़क से ज़्यादा जीवंत दिखता है, या किसी का सोशल मीडिया प्रोफाइल उसके पीछे बैठे असली इंसान से ज़्यादा मायने रखता है? Jean Baudrillard कहते हैं कि हम अब ’hyperreality’ में रहते हैं—एक ऐसा शीशमहल जहाँ नकल और मॉडल असली दुनिया की जगह ले चुके हैं।',
+          deepInsightHi:
+            'Baudrillard संकेत के चार चरणों का वर्णन करते हैं—सच्चे प्रतिबिंब से लेकर शुद्ध simulacrum तक। उनका तर्क है कि मीडिया से भरे समाज उस hyperreality में पहुँच जाते हैं जहाँ simulation असली हकीकत से पहले आता है और उसे बेअसर कर देता है।',
         },
         {
           citation: 'Sasaki, I., & Baba, S. (2024) — Shades of Cultural Marginalization',
@@ -604,6 +714,10 @@ const suite: CourseStudySuite = {
             'When small or indigenous craft communities join the global market, do they have to water down their traditions just to sell to tourists? Sasaki and Baba study how marginalized communities navigate this tightrope, finding creative ways to survive economically while safeguarding their own cultural autonomy.',
           deepInsight:
             'Sasaki and Baba develop an organizational-theoretical framework distinguishing degrees of cultural marginalization, analyzing how endangered communities deploy strategic adaptation and boundary work to preserve autonomous cultural reproduction.',
+          simpleTakeawayHi:
+            'जब छोटे या आदिवासी कारीगर समुदाय वैश्विक बाज़ार में उतरते हैं, तो क्या उन्हें पर्यटकों को बेचने के लिए अपनी परंपराओं को हल्का करना पड़ता है? Innan Sasaki और Sofiane Baba अध्ययन करते हैं कि कैसे हाशिए के समुदाय आर्थिक रूप से टिकते हुए भी अपनी सांस्कृतिक स्वायत्तता को बचाने के रचनात्मक रास्ते ढूँढते हैं।',
+          deepInsightHi:
+            'Sasaki और Baba सांस्कृतिक हाशिएकरण के अलग-अलग स्तरों का एक संगठनात्मक ढाँचा बनाते हैं। वे दिखाते हैं कि खतरे में पड़े समुदाय अपनी स्वायत्त सांस्कृतिक निरंतरता बचाने के लिए कैसे रणनीतिक अनुकूलन और सीमा-निर्माण (boundary work) करते हैं।',
         },
         {
           citation: 'Storey, J. (2009) — Inventing Popular Culture (Popular Culture as Folk Culture)',
@@ -611,6 +725,10 @@ const suite: CourseStudySuite = {
             'We often imagine authentic folk culture as something ancient and untouched by money or mass media. John Storey challenges that romantic myth, showing how the very idea of pure folk culture was often invented by modern scholars—and how real popular culture blends commerce, tradition, and everyday creativity.',
           deepInsight:
             'Storey excavates the historical invention of the folk category in Romantic nationalism and folklore studies, demonstrating how authentic-folk versus commercial-mass binaries obscure dynamic popular agency.',
+          simpleTakeawayHi:
+            'हम अक्सर कल्पना करते हैं कि असली ’folk culture’ कोई बहुत पुरानी, पैसे और मास मीडिया से अछूती चीज़ है। John Storey इस रूमानी मिथक को तोड़ते हुए दिखाते हैं कि ’शुद्ध लोक संस्कृति’ का विचार खुद आधुनिक विद्वानों ने गढ़ा था—और असली लोकप्रिय संस्कृति हमेशा व्यापार, परंपरा और आम लोगों की रचनात्मकता का मेल रही है।',
+          deepInsightHi:
+            'Storey रोमांटिक राष्ट्रवाद और लोकगीत अध्ययन में ’folk’ श्रेणी के ऐतिहासिक आविष्कार की पड़ताल करते हैं। वे दिखाते हैं कि ’असली लोक बनाम व्यावसायिक जन-संस्कृति’ का द्वंद्व आम लोगों की सक्रिय रचनात्मकता को छिपा देता है।',
         },
       ],
       concepts: [
@@ -618,6 +736,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Miyoshi & Jameson (1998) & Byung-Chul Han (2022): Globalization, Hyperculture & Window Tourists',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'मध्यकालीन यात्री (Pilgrim) महीनों चलकर किसी दूर पवित्र तीर्थ पर जाता था—उसके लिए ’यहाँ’ और ’वहाँ’ में गहरा फर्क था। आज का स्मार्टफोन चलाने वाला इंसान (Byung-Chul Han के शब्दों में ’Window Tourist’) घर बैठे ही दुनिया भर की संस्कृतियों की खिड़कियों में झाँकता है और हर ’वहाँ’ को तुरंत ’यहाँ’ बना लेता है।',
+          simpleDeepHi:
+            'Fredric Jameson दिखाते हैं कि globalization सांस्कृतिक जश्न और आर्थिक एकरूपता के बीच फँसा विरोधाभास है। वहीं Han बताते हैं कि hyperculture में स्थान की सीमाएँ (de-spatialization) मिट जाती हैं और मनुष्य Leibniz के बंद monad के बजाय बाहर की ओर खुलने वाले तेज ’window creatures’ बन जाते हैं।',
           layer1_whatIsIt:
             'In *“Notes on Globalization as a Philosophical Issue”* (*The Cultures of Globalization*, 1998, pp. 54–78), **Fredric Jameson** (in the landmark volume co-edited with **Masao Miyoshi**) frames globalization not as smooth cultural harmony, **but as a sharp philosophical contradiction** between celebratory **communicational/cultural integration** (`global media networks`) and **economic/corporate standardization** (`transnational export of Americanized consumer culture eroding national traditions`). Pushing this spatial implosion further in *Hyperculture: Culture and Globalization* (2022, pp. 29–43), **Byung-Chul Han** coins **Hyperculture**: freed from geographic origin, soil, and *aura*, global culture flattens into a hyperlinked mosaic where **“There becomes just another Here”**, transforming rooted metaphysical **Pilgrims** into **Hypercultural Tourists** and inward-looking **Leibnizian Monads** into outward-browsing **Window Creatures**.',
           layer2_whyItMattersAndAnalogy:
@@ -635,6 +757,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Jean Baudrillard (1994): Precession of Simulacra, Four Sign Orders & Hyperreality',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Jorge Luis Borges की कहानी में नक्शा बनाने वालों ने साम्राज्य के बराबर इतना बड़ा नक्शा बनाया कि वह पूरी ज़मीन पर फैल गया। Jean Baudrillard इस कहानी को उलट देते हैं: आज पहले नक्शा (simulation, इंस्टाग्राम फ़िल्टर, मॉडल) आता है और फिर असली ज़मीन उस नक्शे की नकल करने लगती है।',
+          simpleDeepHi:
+            'Baudrillard ’dissimulation’ (जो है उसे छिपाना) और ’simulation’ (जो नहीं है उसके असली लक्षण पैदा करना) में फर्क करते हैं। छवि के चार चरणों से गुज़रते हुए चौथे चरण में pure simulacrum बनता है—जैसे Disneyland हमें यह भ्रम देने के लिए बनाया गया है कि उसके बाहर का पूरा अमेरिका ’असली’ है, जबकि पूरा समाज ही hyperreal हो चुका है।',
           layer1_whatIsIt:
             'In *“The Precession of Simulacra”* (*Simulacra and Simulation*, 1994, pp. 3–25), French theorist **Jean Baudrillard** pushes postmodernity past **Jameson’s** critique of representation into **Hyperreality**: today, signs and models no longer mirror, distort, or imitate an underlying physical world—**the map now *precedes* and generates the territory (`the precession of simulacra`)**. Distinguishing **simulation** (`feigning to have what one doesn’t have, collapsing the real/false border`) from mere **dissimulation** (`pretending not to have what one has`), Baudrillard traces **four successive phases of the image** culminating in **pure simulacrum**—exemplified by **Disneyland**, which acts as a **third-order deterrence machine** masking that *all of Los Angeles and America are already hyperreal*!',
           layer2_whyItMattersAndAnalogy:
@@ -652,6 +778,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'I. Sasaki & S. Baba (2024) & John Storey (2009): Marginalized Survival/Autonomy & Inventing “Folk” Culture',
           tier: 'Expert',
+          simpleBasicsHi:
+            'समाजशास्त्र अक्सर मान लेता है कि संस्कृति किसी खुले टूलकिट की तरह है जहाँ से कोई भी अपनी पसंद की आदत उठा ले—लेकिन उन आदिवासी समुदायों का क्या जिनकी भाषा या जमीन ही छीन ली गई? Sasaki और Baba (2024) ऐसे ही ’power-blind’ विचारों की पोल खोलते हैं, जबकि John Storey दिखाते हैं कि ’शुद्ध लोक संस्कृति’ भी एक आधुनिक आविष्कार है।',
+          simpleDeepHi:
+            'Sasaki और Baba सांस्कृतिक हाशिएकरण के चार रूप (Extermination, Isolation, Exiting, Distancing) और समुदायों की survival व autonomy रणनीतियाँ दिखाते हैं। साथ ही Storey Herder और Cecil Sharp का हवाला देकर साबित करते हैं कि Romantic राष्ट्रवाद ने ’folk’ को गढ़ा ताकि अतीत को शुद्ध दिखाकर आज की जीवंत popular culture को कमतर आंका जा सके।',
           layer1_whatIsIt:
             'Closing Unit 4, two sharp empirical-philosophical interventions recover concrete historical agency and ideological genealogy beneath hypermodern theory. In *“Shades of Cultural Marginalization: Cultural Survival and Autonomy Processes”* (*Organization Theory*, 2024, pp. 1–29), **Innan Sasaki and Sofiane Baba** critique Ann Swidler’s classic “culture-as-toolkit” metaphor (`which assumes everyone freely grabs cultural tools!`) by centering power hierarchies: mapping **four distinct “shades” of cultural marginalization** (*extermination, isolation, exiting, distancing*) and showing how excluded groups actively edit and mobilize constrained toolkits for **cultural survival** and **cultural autonomy**. Alongside them, in *Inventing Popular Culture* (2009, pp. 1–15, 63–77), **John Storey** exposes **“folk culture”** itself as an **eighteenth- and nineteenth-century Romantic-nationalist invention** (`Herder, middle-class collectors like Cecil Sharp`) forged to invent its binary opposite—**commercial “popular/mass culture.”**',
           layer2_whyItMattersAndAnalogy:

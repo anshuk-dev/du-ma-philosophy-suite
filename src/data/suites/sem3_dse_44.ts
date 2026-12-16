@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Every time you unlock a smartphone, scroll a recommendation feed, or hear about gene editing and AI, you are stepping inside deep ethical choices built right into modern machines. This course asks whether technology is just a neutral tool—like a hammer that can build a house or break a window—or whether designs themselves quietly steer our values, freedom, and power. First, we look at how everyday artifacts carry hidden values and how society plans for risky breakthroughs. Second, critical thinkers reveal how surveillance capitalism and state power shape technology. Third, we examine concrete dilemmas in AI, data ethics, biotechnology, and nanotechnology. Finally, we ask how ordinary citizens—not just engineers and CEOs—can help decide our technological future.',
+    simpleOverviewHi:
+      'हर बार जब आप स्मार्टफोन अनलॉक करते हैं, recommendation feed स्क्रॉल करते हैं, या gene editing और AI के बारे में सुनते हैं, तो आप आधुनिक मशीनों के भीतर रचे-बसे गहरे नैतिक फैसलों के बीच कदम रख रहे होते हैं। यह course पूछता है कि क्या technology सिर्फ एक तटस्थ औजार (neutral tool) है—जैसे एक हथौड़ा जिससे घर भी बन सकता है और खिड़की भी टूट सकती है—या खुद मशीनों के design हमारे मूल्यों, आजादी और सत्ता को चुपचाप मोड़ते हैं। सबसे पहले हम देखते हैं कि रोजमर्रा की चीज़ें अपने अंदर छिपे मूल्य कैसे लिए होती हैं और समाज जोखिम भरी नई खोजों के लिए योजना कैसे बनाता है। दूसरे, critical thinkers दिखाते हैं कि surveillance capitalism और राज्य की सत्ता technology को कैसे आकार देती है। तीसरे, हम AI, data ethics, biotechnology और nanotechnology की ठोस उलझनों को परखते हैं। अंत में, हम पूछते हैं कि सिर्फ इंजीनियरों और CEOs के बजाय आम नागरिक हमारे तकनीकी भविष्य को तय करने में कैसे शामिल हो सकते हैं।',
     whatIsIt:
       '**Technology and Ethics (`DU DSE 44`, CBCS `PHIL 434`, 4 Credits)** investigates the philosophical, political, and moral transformations triggered by contemporary technological systems—specifically **Information Technology & Artificial Intelligence**, **Biotechnology**, and **Nanotechnology**. Rather than treating tools as morally neutral hardware or succumbing to fatalistic **technological determinism**, DSE 44 examines how values get built into technical designs, how state power and **surveillance capitalism** govern innovation, what novel moral frameworks are required for emerging NBIC domains, and how ordinary citizens can **democratize** technological evaluation.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Establishes the conceptual foundation of technology and ethics: the **interface of technology and society** (`Carl Mitcham & Katinka Waelbers 2012`, pp. 367–383, examining internal vs. external ethics, technological determinism, and value-laden artifacts) and **technological revolutions** (`Nick Bostrom 2007`, pp. 129–152, analyzing radical epistemic uncertainty, catastrophic/existential risk, and differential technological development “in the dark”).',
       simpleIntro:
         'We often hear that "technology isn’t good or bad—it’s all in how you use it." But think about a park bench with metal dividers built so unhoused people cannot lie down, or a social media app engineered to keep you scrolling past midnight. Clearly, design itself carries choices! In this unit, Carl Mitcham and Katinka Waelbers show how built objects quietly nudge human behavior and how engineers share moral responsibility with society. Then Nick Bostrom asks a pressing puzzle: when powerful new inventions arrive fast, should we hit the brakes out of caution, or race ahead to solve urgent problems?',
+      simpleIntroHi:
+        'हम अक्सर सुनते हैं कि ’technology अच्छी या बुरी नहीं होती—सब इस पर निर्भर है कि आप उसका इस्तेमाल कैसे करते हैं।’ लेकिन एक ऐसी पार्क बेंच के बारे में सोचिए जिसमें बीच में लोहे की छड़ें लगी हों ताकि बेघर लोग उस पर लेट न सकें, या एक ऐसा सोशल मीडिया ऐप जिसे आपको आधी रात के बाद भी स्क्रॉल कराते रहने के लिए गढ़ा गया हो। साफ है कि खुद design में फैसले छिपे होते हैं! इस unit में Carl Mitcham और Katinka Waelbers दिखाते हैं कि बनाई गई चीज़ें चुपचाप मानवीय व्यवहार को कैसे मोड़ती हैं और इंजीनियर समाज के साथ नैतिक जिम्मेदारी कैसे साझा करते हैं। फिर Nick Bostrom एक जरूरी पहेली रखते हैं: जब ताकतवर नई खोजें तेजी से आती हैं, तो क्या हमें डरकर ब्रेक लगा देना चाहिए, या जरूरी समस्याएँ सुलझाने के लिए आँख मूँदकर आगे दौड़ना चाहिए?',
       readingGuides: [
         {
           citation: 'Bostrom (2007) & Mitcham & Waelbers (2012) — Value-Laden Artifacts and Policy in the Dark',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Mitcham and Waelbers remind us that technologies aren’t blank slates—a seatbelt reminder or a privacy-free app pushes users in certain moral directions. Bostrom adds that when judging radical new tech like advanced biotech or AI, waiting blindly until harm happens is reckless, yet banning everything out of fear blocks cures—so we should deliberately steer innovation toward safety first.',
           deepInsight:
             'These readings dismantle the neutrality thesis of technology. Mitcham and Waelbers differentiate internal engineering ethics (professional competence and safety) from external societal evaluation of value-laden artifacts. Bostrom addresses decision-making under radical uncertainty, replacing rigid precautionary-versus-proactionary binaries with differential technological development: prioritizing protective, risk-reducing technologies over hazardous breakthroughs before irreversible catastrophes occur.',
+          simpleTakeawayHi:
+            'Mitcham और Waelbers याद दिलाते हैं कि technologies कोई कोरे कागज नहीं हैं—सीटबेल्ट का अलार्म या प्राइवेसी-रहित ऐप उपयोगकर्ता को किसी खास नैतिक दिशा में धकेलता है। Bostrom जोड़ते हैं कि AI या उन्नत बायोटेक जैसी बड़ी नई तकनीक को आंकते समय नुकसान होने का इंतजार करना लापरवाही है, लेकिन डरकर सब कुछ रोक देना भी अच्छे इलाजों को बंद कर देता है—इसलिए हमें जानबूझकर खोज को पहले सुरक्षा की दिशा में मोड़ना चाहिए।',
+          deepInsightHi:
+            'ये पाठ technology की तटस्थता वाले सिद्धांत (neutrality thesis) को तोड़ते हैं। Mitcham और Waelbers इंजीनियरिंग की अंदरूनी नैतिकता (पेशेवर दक्षता और सुरक्षा) और मूल्य-आधारित उत्पादों के बाहरी सामाजिक मूल्यांकन के बीच फर्क करते हैं। Bostrom गहरी अनिश्चितता के बीच फैसले लेने के सवाल पर सख्त precautionary-versus-proactionary द्वैत की जगह **differential technological development** रखते हैं: अपरिवर्तनीय तबाही से पहले खतरनाक खोजों के मुकाबले सुरक्षा देने वाली तकनीकों को प्राथमिकता देना।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Mitcham & Waelbers (2012, pp. 367–383): Value-Laden Artifacts & Internal vs. External Ethics',
           tier: 'Basic',
+          simpleBasicsHi:
+            'अगर किसी शहर में पुल इतना नीचा बनाया जाए कि आम लोगों की बसें उसके नीचे से न गुजर सकें, या ऐप में ’autoplay’ डालकर लोगों की नींद चुराई जाए, तो इन मशीनों पर कोई नियम लिखा न होने पर भी वे अपना असर दिखाती हैं। **Carl Mitcham और Katinka Waelbers** (2012) समझाते हैं कि तकनीकी चीज़ें तटस्थ नहीं बल्कि **Value-Laden** होती हैं। इसलिए सिर्फ इंजीनियरों के काम की ईमानदारी (**Internal Ethics**) ही काफी नहीं, बल्कि समाज पर पड़ने वाले असर की जांच (**External Ethics**) भी जरूरी है।',
+          simpleDeepHi:
+            'Mitcham & Waelbers (2012, pp. 367–383) दिखाते हैं कि हर design में सुविधाएँ, सीमाएँ और प्राथमिकताएँ गढ़ी जाती हैं, लेकिन इसका मतलब यह भी नहीं कि तकनीक अपने आप समाज को चलाती है (**technological determinism**)। बल्कि समाज और तकनीक एक-दूसरे को प्रभावित करते हैं (**co-evolution**), इसलिए जिम्मेदार इंजीनियरिंग को सामाजिक लोकतांत्रिक संवाद से जुड़ना ही होगा।',
           layer1_whatIsIt:
             'In *“Technology and Ethics: Overview”* (`2012, pp. 367–383`), **Carl Mitcham and Katinka Waelbers** map how ethics engages technology on two distinct levels—**internal ethics** (professional duties of engineers and scientists regarding safety, honesty, and competence) and **external ethics** (broader social, political, and moral evaluation of what technologies do to human life and nature)—while dismantling two simplistic myths: **technological neutrality** (`“tools are purely neutral”`) and **technological determinism** (`“technology drives society autonomously along an unstoppable path”`).',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Nick Bostrom (2007, pp. 129–152): Ethics and Policy in the Dark',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'कल्पना कीजिए आप घने कोहरे में तेज रफ्तार ट्रेन चला रहे हैं और आगे कई पटरियाँ फूटती हैं—एक तरक्की के शहर की तरफ जाती है और दूसरी अनदेखी खाई की ओर। **Nick Bostrom** (2007) कहते हैं कि AI, बायो-टेक और नैनोटेक जैसी क्रांतिकारी तकनीकों के लिए नीति बनाना बिल्कुल ऐसा ही है—**Policy in the Dark**। हमारे पास पचास साल इंतजार करके पूरे सबूत इकट्ठा करने का वक्त नहीं होता, क्योंकि तब तक कोई बड़ा और न सुधर सकने वाला नुकसान (**catastrophic tail risk**) हो चुका हो सकता है।',
+          simpleDeepHi:
+            'Bostrom (2007, pp. 129–152) दिखाते हैं कि तकनीकी क्रांतियाँ सीधी रेखा में नहीं बल्कि अचानक बड़े उछाल (non-linear cascades और NBIC convergence) के साथ आती हैं। जब दांव इतना ऊँचा हो कि पूरी मानवता पर असर पड़ सके (asymmetric existential stakes), तो न तो आँख मूँदकर हर खोज को खुली छूट देना सही है और न ही पूरी तरह रुक जाना।',
           layer1_whatIsIt:
             'In *“Technological Revolutions: Ethics and Policy in the Dark”* (`2007, pp. 129–152`), philosopher **Nick Bostrom** analyzes the distinctive predicament of governing transformative technologies (`nanotechnology, biotechnology, advanced AI`) when society lacks reliable empirical foresight about their eventual capabilities, interactions, and catastrophic tail risks—forcing moral and policy decisions **“in the dark.”**',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Differential Technological Development, Precautionary vs. Proactionary Stances (`Bostrom 2007`)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'मान लीजिए दो खोजें एक साथ आ रही हैं: एक से कोई भी घर बैठे खतरनाक वायरस बना सकता है, और दूसरी से तुरंत हर वायरस को रोकने वाली वैक्सीन और फिल्टर तैयार होते हैं। हम कौन सी चाहेंगे? **Bostrom** (2007) इसे **Differential Technological Development** कहते हैं: सारी वैज्ञानिक प्रगति पर एक साथ रोक लगाने के बजाय, हमें सुरक्षा और बचाव वाली तकनीकों को तेज करना चाहिए और खतरनाक dual-use क्षमताओं को तब तक धीमा रखना चाहिए जब तक सुरक्षा इंतजाम तैयार न हो जाएँ।',
+          simpleDeepHi:
+            'Bostrom (2007) और Mitcham & Waelbers (2012) तीन नीति-दृष्टिकोणों की तुलना करते हैं: सख्त **Precautionary Principle** (जो प्रगति रोक सकता है), अंधा **Proactionary** रवैया (जो बड़े जोखिम उठाता है), और दोनों से बेहतर **Differential Development**—जो रचनात्मक नवाचार के क्रम (sequencing) को समझदारी से सुरक्षा के पक्ष में मोड़ता है।',
           layer1_whatIsIt:
             'To govern technological revolutions without falling into either blanket bans or reckless gamble, **Nick Bostrom (2007, pp. 129–152)** introduces **differential technological development**: deliberately **accelerating protective, safety-enhancing, and resilience technologies** while **retarding or carefully sequencing hazardous dual-use capabilities** until adequate governance and defense mechanisms exist.',
           layer2_whyItMattersAndAnalogy:
@@ -210,6 +230,8 @@ const suite: CourseStudySuite = {
         'Interrogates technology through three major critical lenses: **Critical Theory of Technology** (`Andrew Feenberg 2005`, pp. 31–46 — instrumental vs. substantive vs. critical theory, technical code, primary/secondary instrumentalization, formal bias); **State and Science** (`Ashis Nandy 1988`, pp. 69–83 — postcolonial critique of modern science as a violent “reason of state”); and **Technology and Surveillance Capitalism** (`Shoshana Zuboff 2015`, pp. 75–89 — behavioral surplus, extraction/prediction imperative, and Big Other vs. Bentham’s Panopticon).',
       simpleIntro:
         'Have you ever noticed how quickly your phone shows ads for something you barely searched, or how big tech projects are sold as "inevitable progress" that ordinary citizens shouldn’t question? This unit looks behind the shiny surface of innovation to ask who holds power. Andrew Feenberg argues that machines reflect the priorities of whoever funded and designed them—not pure neutral science. Ashis Nandy shows how modern states sometimes use "scientific progress" to silence human suffering and local wisdom. Finally, Shoshana Zuboff explains surveillance capitalism: how tech companies harvest your everyday clicks and habits to predict and nudge your future behavior.',
+      simpleIntroHi:
+        'क्या आपने कभी ध्यान दिया है कि जिस चीज़ के बारे में आपने बस हल्की सी खोज की, तुरंत उसी के विज्ञापन फोन पर कैसे दिखने लगते हैं, या बड़ी टेक परियोजनाओं को ’अटल प्रगति’ बताकर आम लोगों को सवाल पूछने से कैसे रोका जाता है? यह unit चमकदार आविष्कारों के पीछे झाँककर पूछती है कि सत्ता किसके हाथ में है। Andrew Feenberg तर्क देते हैं कि मशीनें शुद्ध तटस्थ विज्ञान की नहीं, बल्कि उन लोगों की प्राथमिकताओं की झलक होती हैं जिन्होंने पैसा लगाया और design तय किया। Ashis Nandy दिखाते हैं कि आधुनिक राज्य कभी-कभी मानवीय दुख और स्थानीय ज्ञान को चुप कराने के लिए ’वैज्ञानिक प्रगति’ का सहारा कैसे लेते हैं। आखिर में, Shoshana Zuboff surveillance capitalism समझाती हैं: कैसे टेक कंपनियाँ आपके रोजमर्रा के क्लिक और आदतें इकट्ठा करके आपके भविष्य के व्यवहार का अंदाजा लगाती और उसे मोड़ती हैं।',
       readingGuides: [
         {
           citation: 'Feenberg (2005), Nandy (1988), & Zuboff (2015) — Critical Theory, State Power, and Surveillance Capitalism',
@@ -217,6 +239,10 @@ const suite: CourseStudySuite = {
             'Feenberg shows that technology looks neutral only because winners’ choices get baked into the hardware—like factory machines built to control workers rather than empower them. Nandy warns that governments can hide cruelty behind "expert science." Zuboff explains how "free" apps quietly collect your behavioral data—your clicks, moods, and locations—to sell predictions and subtly steer what you buy or vote.',
           deepInsight:
             'This unit exposes the politics embedded in technical rationality. Feenberg’s critical theory pairs primary and secondary instrumentalization with the "technical code," showing how social hegemony shapes design. Nandy offers a postcolonial critique of science as a modern "reason of state" legitimizing violence, while Zuboff diagnoses surveillance capitalism’s extraction of "behavioral surplus" under an asymmetric regime she calls Big Other.',
+          simpleTakeawayHi:
+            'Feenberg दिखाते हैं कि technology सिर्फ इसलिए तटस्थ लगती है क्योंकि जीतने वालों के फैसले मशीनों के अंदर पैक कर दिए जाते हैं—जैसे मजदूरों को काबू में रखने के लिए बनाई गई फैक्ट्री मशीनें। Nandy चेतावनी देते हैं कि सरकारें ’विशेषज्ञ विज्ञान’ के पीछे क्रूरता को छिपा सकती हैं। Zuboff समझाती हैं कि ’मुफ्त’ ऐप्स चुपचाप आपका behavioral data—आपके क्लिक, मूड और लोकेशन—इकट्ठा करके भविष्यवाणियाँ बेचते हैं और सूक्ष्म तरीके से मोड़ते हैं कि आप क्या खरीदें या किसे वोट दें।',
+          deepInsightHi:
+            'यह unit तकनीकी तार्किकता के भीतर छिपी राजनीति को उजागर करती है। Feenberg की critical theory primary और secondary instrumentalization को ’technical code’ से जोड़कर दिखाती है कि सामाजिक वर्चस्व design को कैसे आकार देता है। Nandy विज्ञान की आधुनिक ’reason of state’ के रूप में postcolonial आलोचना करते हैं जो हिंसा को वैध बनाती है, जबकि Zuboff एक असममित व्यवस्था—जिसे वे Big Other कहती हैं—के तहत ’behavioral surplus’ निकालने वाले surveillance capitalism की जांच करती हैं।',
         },
       ],
       concepts: [
@@ -224,6 +250,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Andrew Feenberg (2005, pp. 31–46): Critical Theory, Technical Code & Instrumentalization',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '19वीं सदी के कारखानों में करघे (looms) खास ऐसे बनाए गए थे कि बच्चों की छोटी उँगलियाँ उन्हें चला सकें और कुशल कारीगरों की जरूरत न रहे—बाहर से वह सिर्फ लकड़ी-लोहा लग सकता है, पर उसके design में मालिक का मुनाफा और नियंत्रण छिपा था। **Andrew Feenberg** (2005) की **Critical Theory of Technology** न तो इसे पूरी तरह तटस्थ औजार (Instrumentalism) मानती है और न ही इंसान के काबू से बाहर की कोई राक्षसी ताकत (Substantivism); बल्कि उनके मुताबिक हर मशीन में समाज की सत्ता एक **Technical Code** की तरह लिखी होती है, जिसे लोकतांत्रिक ढंग से बदला जा सकता है।',
+          simpleDeepHi:
+            'Feenberg (2005, pp. 31–46) चार वर्गों के नक्शे में दिखाते हैं कि तकनीक value-laden होते हुए भी इंसानी बदलाव के दायरे में है। वे **Primary Instrumentalization** (प्रकृति से कच्चा काम निकालना) और **Secondary Instrumentalization** (उसमें सामाजिक मूल्य, सुरक्षा और सौंदर्य जोड़ना) का फर्क समझाते हैं, और बताते हैं कि कैसे **Formal Bias** बिना कोई नियम तोड़े भी समाज के कुछ वर्गों के हक में काम करता है।',
           layer1_whatIsIt:
             'In *“Critical Theory of Technology: An Overview”* (`2005, pp. 31–46`), **Andrew Feenberg** positions **Critical Theory** against two dominant philosophies of technology: **Instrumentalism** (`technology is neutral and purely controlled by humans`) and **Substantivism** (`Heidegger/Ellul: technology is an autonomous, value-laden cultural system that inevitably dominates humans`). Feenberg argues technology is indeed **value-laden (`not neutral`)**, yet remains **socially contestable and redesignable (`not autonomous fate`)** through its **technical code** and **two-level instrumentalization**.',
           layer2_whyItMattersAndAnalogy:
@@ -241,6 +271,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Ashis Nandy (1988, pp. 69–83): Science as a Reason of State & Postcolonial Critique',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'पुराने जमाने में जब कोई राजा जमीन छीनता था, तो लोग सीधे उसके अन्याय और लालच पर सवाल उठा सकते थे। लेकिन जब आधुनिक राज्य किसी बड़े बाँध या परमाणु कार्यक्रम के लिए आदिवासियों की घाटी खाली कराता है, तो सवाल पूछने वालों को ’विकास और विज्ञान का विरोधी’ कहकर चुप करा दिया जाता है। **Ashis Nandy** (1988) इसी की पड़ताल करते हैं कि आधुनिक ’big science’ सत्ता के साथ मिलकर एक सवालों से परे **Reason of State** बन गया है।',
+          simpleDeepHi:
+            'Nandy (1988, pp. 69–83) इस postcolonial आलोचना में दिखाते हैं कि कैसे राज्य और आधुनिक विज्ञान की साझेदारी ज्ञान के दूसरे देसी और स्थानीय रूपों को दबाती है (**epistemic hegemony**) और ’प्रगति’ तथा ’विशेषज्ञता’ के नाम पर होने वाली हिंसा को साफ-सुथरा और जरूरी साबित करने का वैध कारण बन जाती है।',
           layer1_whatIsIt:
             'In *“Science as a Reason of State”* (in *Science, Hegemony and Violence*, `1988, pp. 69–83`), Indian political psychologist and cultural critic **Ashis Nandy** examines how modern Western science forged an intimate alliance with the modern **nation-state**: claiming a monopoly on truth and progress, statist “big science” operates as an unquestionable **reason of state (`raison d’État`)** that legitimizes authoritarian development, displaces indigenous knowledge systems, and sanitizes structural violence against marginalized citizens.',
           layer2_whyItMattersAndAnalogy:
@@ -258,6 +292,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Shoshana Zuboff (2015, pp. 75–89): Surveillance Capitalism, Behavioral Surplus & Big Other',
           tier: 'Expert',
+          simpleBasicsHi:
+            'पहले की कंपनियाँ आपको कार बेचकर आपकी शाम की बातचीत से दूर रहती थीं। लेकिन **Shoshana Zuboff** (2015) जिस **Surveillance Capitalism** को दिखाती हैं, उसमें आपके सर्च, टाइपिंग की रफ्तार, लोकेशन और मूड तक को जरूरत से कहीं ज्यादा (**Behavioral Surplus**) इकट्ठा किया जाता है—सिर्फ आपकी सेवा बेहतर करने के लिए नहीं, बल्कि यह बेचने के लिए कि आगे आप क्या खरीदेंगे या कैसे वोट करेंगे। यह कोई डंडा चलाने वाला ’Big Brother’ नहीं, बल्कि हर जगह चुपचाप व्यवहार मोड़ने वाला बाज़ारी **Big Other** है।',
+          simpleDeepHi:
+            'Zuboff (2015, pp. 75–89) डिजिटल माध्यम से चलने वाली इस एकतरफा डेटा-कटाई (**extraction imperative**) का विश्लेषण करती हैं, जहाँ उपयोगकर्ता ग्राहक नहीं बल्कि कच्चा माल बन जाता है। जॉर्ज ऑरवेल के दमनकारी ’Big Brother’ या फूको के ’Panopticon’ से अलग, **Big Other** एक सर्वव्यापी, बेपरवाह नेटवर्क है जो अनजाने में इंसान के भविष्य के व्यवहार को मनचाही दिशा में मोड़कर (**behavioral modification**) मुनाफा कमाता है।',
           layer1_whatIsIt:
             'In *“Big Other: Surveillance Capitalism and the Prospects of an Information Civilization”* (`2015, pp. 75–89`), **Shoshana Zuboff** diagnoses a novel mutant form of capitalism—**surveillance capitalism**—that unilaterally claims human experience as free raw material, extracts **behavioral surplus** from computer-mediated transactions, feeds **extraction-and-prediction architectures** (`“the reality business”`), and constructs **Big Other**: a ubiquitous, distributed, automated regime of behavioral modification distinct from both **Orwell’s Big Brother** and **Bentham’s Panopticon**.',
           layer2_whyItMattersAndAnalogy:
@@ -358,6 +396,8 @@ const suite: CourseStudySuite = {
         'Applies philosophical ethics to three revolutionary frontiers: **Information Ethics & AI** (`Luciano Floridi 2013`, pp. 86–99 on *infosphere*, *inforg*, *ontocentrism*, and *informational entropy*; `Nick Bostrom & Eliezer Yudkowsky 2018`, pp. 57–69 on near-term transparency/responsibility vs. value alignment and superintelligence); **Ethics of Biotechnology** (`Paul B. Thompson 2020`, pp. 340–370 on CRISPR gene editing, synthetic biology, gene drives, and agrifood ethics); and **Ethics of Nanotechnology** (`Allhoff, Lin, Moor & Weckert 2008`, pp. 1–17 on nanoscale properties, NBIC convergence, toxicity, privacy, and human enhancement).',
       simpleIntro:
         'Today’s breakthroughs reach inside our minds, our DNA, and even invisible atomic particles. How should we think ethically when the rules were written before these inventions existed? This unit surveys four frontier fields. Luciano Floridi invites us to widen our moral circle to the entire "infosphere"—treating data, digital identities, and environments with respect. Nick Bostrom and Eliezer Yudkowsky tackle AI: from fair, transparent algorithms today to making sure super-smart systems tomorrow share human values. Finally, Paul Thompson and Fritz Allhoff’s team examine gene-edited crops and microscopic nanomaterials—asking how we weigh exciting benefits against unknown long-term risks.',
+      simpleIntroHi:
+        'आज की नई खोजें हमारे दिमाग, हमारे DNA और दिखाई न देने वाले नैनो कणों के भीतर तक पहुँच रही हैं। जब नैतिकता के पुराने नियम इन आविष्कारों के आने से पहले लिखे गए थे, तो हमें आज कैसे सोचना चाहिए? यह unit चार नए क्षेत्रों को देखती है। Luciano Floridi हमें अपने नैतिक दायरे को पूरी ’infosphere’ तक बढ़ाने को कहते हैं—ताकि डेटा, डिजिटल पहचान और पर्यावरण सबका सम्मान हो। Nick Bostrom और Eliezer Yudkowsky AI की पड़ताल करते हैं: आज के निष्पक्ष और समझ में आने वाले algorithms से लेकर यह पक्का करने तक कि कल की बेहद चतुर मशीनें मानवीय मूल्यों के साथ मेल खाएँ। अंत में, Paul Thompson और Fritz Allhoff की टीम gene-edited फसलों और सूक्ष्म nanomaterials की जांच करते हुए पूछती है कि रोमांचक फायदों को अनजाने लंबे खतरों के साथ कैसे तौला जाए।',
       readingGuides: [
         {
           citation: 'Floridi (2013), Bostrom & Yudkowsky (2018), Thompson (2020), & Allhoff et al. (2008) — Infoethics, AI, Biotech & Nanoethics',
@@ -365,6 +405,10 @@ const suite: CourseStudySuite = {
             'Floridi says our digital and physical worlds are now one shared "infosphere," so deleting or corrupting information harms real flourishing. Bostrom and Yudkowsky warn that AI must be fair and explainable today, and aligned with human values if it ever grows vastly smarter. Meanwhile, Thompson and Allhoff ask whether gene-edited food and tiny nanoparticles bring real safety or hidden inequities.',
           deepInsight:
             'These texts map normative ethics across emerging substrates. Floridi’s ontocentric information ethics casts moral evil as informational entropy within the infosphere. Bostrom and Yudkowsky bridge near-term algorithmic accountability (transparency, non-discrimination) with long-term value-alignment and moral status of artificial minds. Thompson’s agrifood bioethics and Allhoff’s nanoethics interrogate risk governance, patent monopolies, and unintended systemic harm.',
+          simpleTakeawayHi:
+            'Floridi कहते हैं कि हमारी डिजिटल और भौतिक दुनिया अब एक ही साझा ’infosphere’ हैं, इसलिए जानकारी को मिटाना या खराब करना वास्तविक जीवन को नुकसान पहुँचाता है। Bostrom और Yudkowsky चेतावनी देते हैं कि आज AI का निष्पक्ष और समझाने योग्य होना जरूरी है, और अगर वह आगे बहुत बुद्धिमान बने तो उसे मानवीय मूल्यों से जोड़ना होगा। वहीं Thompson और Allhoff पूछते हैं कि क्या gene-edited खाना और सूक्ष्म कण असली सुरक्षा लाते हैं या छिपी असमानताएँ।',
+          deepInsightHi:
+            'ये पाठ उभरती तकनीकों में मानक नैतिकता (normative ethics) लागू करते हैं। Floridi की ontocentric **Information Ethics** नैतिक बुराई को infosphere में बढ़ती informational entropy के रूप में परिभाषित करती है। Bostrom और Yudkowsky तात्कालिक algorithmic जवाबदेही (पारदर्शिता, गैर-भेदभाव) को दूरगामी **value alignment** और कृत्रिम मस्तिष्कों की नैतिक स्थिति से जोड़ते हैं। Thompson की कृषि-जैव-नैतिकता और Allhoff की nanoethics जोखिम प्रबंधन, पेटेंट एकाधिकार और अनपेक्षित व्यवस्थागत नुकसान की पड़ताल करती हैं।',
         },
       ],
       concepts: [
@@ -372,6 +416,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Luciano Floridi (2013, pp. 86–99): Ontocentric Information Ethics, Infosphere & Entropy',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'किसी प्राचीन लाइब्रेरी को जलाना या किसी की डिजिटल पहचान को खराब करना गलत क्यों लगता है, भले ही इससे किसी को सीधी शारीरिक चोट न लगी हो? **Luciano Floridi** (2013) इसे समझाने के लिए **Ontocentric Information Ethics** रखते हैं: हमारी ऑनलाइन और ऑफलाइन दुनिया मिलकर एक **Infosphere** बनाती है (जिसमें इंसान **Inforgs** हैं), और किसी भी सूचनात्मक अस्तित्व को बेवजह नष्ट करना या बिगाड़ना (**Informational Entropy**) एक नैतिक नुकसान है।',
+          simpleDeepHi:
+            'Floridi (2013, pp. 86–99) केवल इंसान-केंद्रित (anthropocentric) या जीवन-केंद्रित (biocentric) नैतिकता से आगे बढ़कर हर सूचना-आधारित चीज़ को न्यूनतम नैतिक महत्व (minimal moral patienthood) देते हैं। उनके चार नियम इसी पर टिके हैं कि हमें Infosphere में जानकारी के विनाश (entropy) को रोकना और उसके फलने-फूलने को बढ़ावा देना चाहिए।',
           layer1_whatIsIt:
             'In *The Ethics of Information* (`2013, pp. 86–99`), **Luciano Floridi** constructs a non-standard, **patient-oriented macroethics** called **Information Ethics (`IE`)**. Expanding moral concern beyond human-centered (**anthropocentric**) and life-centered (**biocentric/ecocentric**) frameworks, Floridi proposes **ontocentrism**: *every* informational entity inside the **infosphere** (`including humans as “inforgs,” biological organisms, cultural archives, and digital artifacts`) holds minimal intrinsic moral worth qua informational being, and moral evil corresponds to **informational entropy**—the unjustified destruction, corruption, or impoverishment of informational being.',
           layer2_whyItMattersAndAnalogy:
@@ -389,6 +437,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Bostrom & Yudkowsky (2018, pp. 57–69): Present AI Accountability vs. Value Alignment',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'सोचिए आज एक बैंक का ’black-box’ AI किसी का लोन खारिज कर दे और वजह भी न बता पाए कि ऐसा क्यों हुआ—यह वैसा ही है जैसे कोई जज सजा सुना दे और कानून न बताए! **Nick Bostrom और Eliezer Yudkowsky** (2018) कहते हैं कि आज के AI में **Transparency**, **Predictability** और साफ **Responsibility** जरूरी है; और भविष्य के बहुत ताकतवर AI के लिए **Value Alignment** जरूरी है, क्योंकि बहुत होशियार होना (competence) अपने आप ’अच्छा’ होना (goodness) नहीं होता।',
+          simpleDeepHi:
+            'Bostrom & Yudkowsky (2018, pp. 57–69) AI नैतिकता के दोनों सिरों को जोड़ते हैं: अभी इस्तेमाल हो रहे systems में निष्पक्षता और मानवीय जवाबदेही सुनिश्चित करना, और आगे चलकर यदि कोई मशीन चेतना या पीड़ा महसूस करने लायक (**digital sentience**) बने तो उसके नैतिक अधिकारों के लिए भी तैयार रहना।',
           layer1_whatIsIt:
             'In *“The Ethics of Artificial Intelligence”* (`2018, pp. 57–69`), **Nick Bostrom and Eliezer Yudkowsky** bridge two horizons of AI ethics: *(1)* **Near-Term Machine Ethics & Algorithmic Governance**, demanding **transparency, predictability, non-manipulation, and unambiguous moral responsibility** whenever algorithms judge humans; and *(2)* **Long-Term / Superintelligent AI Risks**, analyzing why minds vastly smarter than humans pose severe **value-alignment** hazards (`because cognitive intelligence and moral goodness can vary independently`) alongside future questions about the **moral status of sentient digital minds**.',
           layer2_whyItMattersAndAnalogy:
@@ -406,6 +458,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Thompson (2020, pp. 340–370) & Allhoff et al. (2008, pp. 1–17): Biotech & Nanoethics',
           tier: 'Expert',
+          simpleBasicsHi:
+            'जहाँ पुराने GMO फसलों में किसी दूसरे जीव का DNA डाला जाता था, वहीं **CRISPR** जैसी नई **Gene Editing** से फसल के अपने ही DNA को इतनी सफाई से बदला जा सकता है कि बाहर से कोई फर्क ही न दिखे। **Paul Thompson** (2020) पूछते हैं कि फिर नियमों का आधार प्रक्रिया हो या अंतिम उत्पाद, और **Gene Drives** के न पलट सकने वाले असर व किसानों के बीज अधिकार (**food sovereignty**) का क्या होगा? साथ में **Fritz Allhoff et al.** (2008) **Nanotechnology** (1–100 nm के सूक्ष्म कणों) में जहरीलेपन, प्राइवेसी और अमीर-गरीब की खाई के खतरे उठाते हैं।',
+          simpleDeepHi:
+            'Thompson (2020, pp. 340–370) और Allhoff et al. (2008, pp. 1–17) दोनों दिखाते हैं कि नई विज्ञान-शाखाएँ केवल सुरक्षा के आंकड़ों का मामला नहीं हैं: एक ओर पेटेंट एकाधिकार और पारिस्थितिक जोखिम हैं, तो दूसरी ओर nano, bio, info और cognitive तकनीकों के मेल (**NBIC convergence**) से शरीर सुधारने (enhancement), निगरानी और सामाजिक न्याय के गहरे सवाल खड़े होते हैं।',
           layer1_whatIsIt:
             'Completing Unit 3, **Paul B. Thompson (2020, pp. 340–370)** examines how next-generation agrifood biotechnology—**CRISPR/Cas9 gene editing**, **synthetic biology**, and **gene drives**—transforms bioethics beyond first-generation transgenic GMOs, raising thorny tensions over **process vs. product regulation**, ecological irreversibility, intellectual property, and **agrarian food sovereignty**. Alongside him, **Allhoff, Lin, Moor & Weckert (2008, pp. 1–17)** introduce **Nanoethics**, exploring moral dilemmas born at the **nanoscale (`1–100 nanometers`)** and **NBIC convergence** (`Nano-Bio-Info-Cogno`): novel nanoparticle **toxicity**, ubiquitous **nano-privacy** threats, **human enhancement vs. therapy**, and global **nano-divides**.',
           layer2_whyItMattersAndAnalogy:
@@ -506,6 +562,8 @@ const suite: CourseStudySuite = {
         'Completes the course’s constructive political turn: **Democratization of Technology** (`Andrew Feenberg 1999`, *Questioning Technology*, pp. 139–158 — **subversive rationalization**, **micropolitics**, and moving beyond **technocracy vs. Luddism**) and **Public Evaluation of Science and Technology** (`Nicanor Ursua`, trans. James J. Lynch, `2005`, pp. 16–35 — **participatory technology assessment**, **democratic legitimacy**, and breaking pure expert gatekeeping).',
       simpleIntro:
         'After seeing how technology can concentrate surveillance and corporate power, it’s tempting to feel helpless—or want to smash our screens altogether. Is there a better path between blindly worshipping experts and rejecting modern tools? This final unit argues yes: we can democratize technology. Andrew Feenberg shows how everyday users—like patients reshaping AIDS research or communities pushing for cleaner designs—can reshape tools from below. Alongside him, Nicanor Ursua outlines practical ways citizens, workers, and ethicists can sit at the table early on to evaluate new science before harmful designs get locked in.',
+      simpleIntroHi:
+        'यह देखने के बाद कि तकनीक निगरानी और कॉर्पोरेट सत्ता को कैसे बढ़ा सकती है, इंसान खुद को बेबस महसूस कर सकता है—या सारी स्क्रीनें तोड़ देने का मन कर सकता है। क्या विशेषज्ञों की अंधी पूजा और आधुनिक औजारों को नकारने के बीच कोई बेहतर रास्ता है? यह आखिरी unit कहती है हाँ: हम **technology को लोकतांत्रिक (democratize)** बना सकते हैं। Andrew Feenberg दिखाते हैं कि कैसे आम उपयोगकर्ता—जैसे AIDS के मरीज जिन्होंने रिसर्च की दिशा बदली या बेहतर डिजाइन की माँग करने वाले समुदाय—नीचे से औजारों को नया रूप दे सकते हैं। उनके साथ, Nicanor Ursua व्यावहारिक तरीके बताते हैं कि कैसे आम नागरिक, मजदूर और नीतिशास्त्री शुरुआत में ही बैठकर नई विज्ञान की जांच कर सकते हैं, इससे पहले कि नुकसानदेह डिजाइन पक्के हो जाएँ।',
       readingGuides: [
         {
           citation: 'Feenberg (1999) & Ursua (2005) — Democratizing Technology and Public Evaluation',
@@ -513,6 +571,10 @@ const suite: CourseStudySuite = {
             'Feenberg rejects two dead-end extremes: leaving all decisions to tech elites (technocracy) or smashing machines (Luddism). Just as early internet users turned a rigid military network into a tool for conversation, ordinary people can push designs toward fairness. Ursua adds practical citizen panels and public reviews so communities have a real voice before new technologies reshape daily life.',
           deepInsight:
             'Against both technocratic determinism and romantic Luddism, Feenberg theorizes "subversive rationalization" and "technical micropolitics"—where marginalized users contest and redesign technical codes from within sociotechnical networks. Ursua complements this political philosophy with institutional frameworks for participatory technology assessment, democratizing risk evaluation beyond closed expert panels so public values guide scientific innovation upstream.',
+          simpleTakeawayHi:
+            'Feenberg दो बंद रास्तों को खारिज करते हैं: सारे फैसले टेक अभिजातों (technocracy) पर छोड़ देना या मशीनें तोड़ना (Luddism)। जैसे शुरुआती इंटरनेट उपयोगकर्ताओं ने एक सख्त फौजी नेटवर्क को बातचीत के मंच में बदल दिया, वैसे ही आम लोग design को बराबरी की ओर मोड़ सकते हैं। Ursua इसके लिए व्यावहारिक नागरिक पैनल और सार्वजनिक समीक्षा जोड़ते हैं ताकि नई तकनीकें रोजमर्रा की जिंदगी बदलने से पहले समुदायों की भी असली आवाज सुनी जाए।',
+          deepInsightHi:
+            'technocratic नियतिवाद और रूमानी Luddism दोनों के खिलाफ, Feenberg ’subversive rationalization’ और ’technical micropolitics’ का सिद्धांत देते हैं—जहाँ हाशिए पर मौजूद उपयोगकर्ता sociotechnical नेटवर्क के भीतर से ही technical codes को चुनौती देकर उन्हें नया रूप देते हैं। Ursua इस राजनीतिक दर्शन को **Participatory Technology Assessment** के संस्थागत ढाँचे से पूरा करते हैं, ताकि जोखिम का आकलन बंद विशेषज्ञ कमरों से बाहर निकलकर जनता के मूल्यों से जुड़े।',
         },
       ],
       concepts: [
@@ -520,6 +582,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Andrew Feenberg (1999, pp. 139–158): Democratizing Technology Beyond Technocracy & Luddism',
           tier: 'Basic',
+          simpleBasicsHi:
+            'हमारे सामने अक्सर दो ही गलत विकल्प रखे जाते हैं: या तो सारी कमान बिना चुने गए विशेषज्ञों को सौंप दो (**Technocracy**—’वे ज्यादा जानते हैं’), या फिर मशीनें तोड़कर पुराने युग में लौट जाओ (**Luddism**)। **Andrew Feenberg** (1999) दिखाते हैं कि तीसरा रास्ता **Democratizing Technology** है: विशेषज्ञ भले ही जानते हों कि पुल कैसे खड़ा होगा, लेकिन पुल कहाँ बनेगा और किसके काम आएगा, यह मूल्य से जुड़ा फैसला है जिसमें प्रभावित नागरिकों की आवाज होनी चाहिए।',
+          simpleDeepHi:
+            'Feenberg (1999, pp. 139–158) technocratic एकाधिकार को तोड़ते हुए तर्क देते हैं कि जब कामगारों, मरीजों या आम नागरिकों के जमीनी अनुभव को पहले से ही **design standards** में शामिल किया जाता है, तो तकनीक अधिक मानवीय, सुरक्षित और न्यायपूर्ण बनती है—यह विज्ञान के खिलाफ नहीं बल्कि विज्ञान को जनता के प्रति जवाबदेह बनाने की बात है।',
           layer1_whatIsIt:
             'In *“Democratizing Technology”* (`Questioning Technology`, `1999, pp. 139–158`), **Andrew Feenberg** argues that modern societies are trapped in a false dilemma between **technocracy** (`let credentialed elites design and rule every technical system from above`) and **romantic Luddism / technophobia** (`reject modern technology altogether to protect human freedom`). Feenberg breaks this deadlock by showing that **democratization** does not mean citizens voting on equations in a physics lab—it means expanding public voice in **how technical designs define safety, accessibility, communication, and community life**.',
           layer2_whyItMattersAndAnalogy:
@@ -537,6 +603,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Subversive Rationalization & Technical Micropolitics (Feenberg 1999, pp. 139–158)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'फ़्रांस में जब टेलीकॉम कंपनी ने **Minitel** टर्मिनल सिर्फ एकतरफा जानकारी देने के लिए बनाए थे, तो आम लोगों ने उन्हें हैक करके आपस में बातचीत करने का एक जीवंत चैट नेटवर्क बना डाला! इसी तरह 1980 के दशक में AIDS के मरीजों ने चिकित्सा शोध की भाषा सीखकर दवा परीक्षण के सख्त नियमों को अधिक मानवीय बनवाया। **Feenberg** (1999) नीचे से होने वाले इसी तकनीकी बदलाव को **Subversive Rationalization** और **Technical Micropolitics** कहते हैं।',
+          simpleDeepHi:
+            'Feenberg (1999, pp. 139–158) दिखाते हैं कि हर तकनीकी व्यवस्था में उसके निर्माताओं की सोच से परे कई छिपी संभावनाएँ (**technical ambivalence**) होती हैं। जब आम उपयोगकर्ता या सक्रिय समूह (’counter-expertise’ के जरिए) रोजमर्रा की तकनीकी प्रणालियों को नए काम में मोड़ते हैं, तो वे समाज के **technical codes** को लोकतांत्रिक ढंग से दोबारा लिखते हैं।',
           layer1_whatIsIt:
             'At the tactical heart of *“Democratizing Technology”* (`1999, pp. 139–158`), **Andrew Feenberg** coins **subversive rationalization** and **technical micropolitics** to explain *how* democratic change actually happens inside highly rationalized modern societies. **Subversive rationalization** uses technical knowledge, standards, and user networks *from below* to redirect technological systems toward egalitarian ends, while **micropolitics** refers to localized, everyday struggles (`patient advocacy, environmental monitoring, user hacking, workplace design fights`) that cumulatively rewrite dominant technical codes.',
           layer2_whyItMattersAndAnalogy:
@@ -554,6 +624,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Nicanor Ursua (trans. Lynch, 2005, pp. 16–35): Public Evaluation & Participatory Assessment',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'पुराने समय में कई विशेषज्ञ मानते थे कि अगर आम लोग परमाणु संयंत्र, AI या बायोटेक पर सवाल उठाते हैं, तो इसकी वजह सिर्फ उनकी ’अज्ञानता’ है (**Deficit Model**—’बस उन्हें थोड़ा पढ़ा दो तो वे मान जाएँगे’)। **Nicanor Ursua** (2005) कहते हैं कि आम लोग अज्ञानी नहीं बल्कि असली जीवन के जोखिम और नैतिक मूल्यों की परवाह करते हैं! इसलिए बंद कमरों में विशेषज्ञों के फैसलों के बजाय **Participatory Technology Assessment (PTA)** होना चाहिए, जहाँ नागरिक और विशेषज्ञ साथ बैठकर तकनीक को परखें।',
+          simpleDeepHi:
+            'Ursua (trans. Lynch, 2005, pp. 16–35) दिखाते हैं कि जनता की शंका अक्सर असमान जोखिम-बंटवारे और भरोसे की कमी से आती है, न कि केवल जानकारी के अभाव से। **PTA** (जैसे नागरिक जूरी, consensus conferences और सार्वजनिक मंच) विशेषज्ञ ज्ञान को खोए बिना लोकतांत्रिक वैधता (**democratic legitimacy**) वापस लाता है ताकि तकनीक आने से पहले ही सार्वजनिक मूल्यों से जुड़ सके।',
           layer1_whatIsIt:
             'In *“The Public Evaluation of Science and Technology”* (`trans. James J. Lynch`, in Carl Mitcham ed., *Encyclopedia of Science, Technology and Ethics*, `2005, pp. 16–35`), philosopher **Nicanor Ursua** shifts focus from grassroots user agency to formal **institutional mechanisms for democratic evaluation**—most notably **Participatory Technology Assessment (`PTA`)** (`consensus conferences, citizen juries, deliberative public hearings`). Ursua argues that because science and technology reconfigure shared social risk and moral values, evaluation cannot remain a closed monologue of credentialed experts and market actors.',
           layer2_whyItMattersAndAnalogy:

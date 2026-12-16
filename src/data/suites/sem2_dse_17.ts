@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Many textbooks paint Indian philosophy as a single, timeless quest by monks sitting in caves seeking mokṣa (final spiritual release from rebirth), untouched by society or politics. Is that really the whole story? This course uncovers the vibrant, rebellious traditions that challenged caste hierarchy, priestly authority, and otherworldly dogma across Indian history. We begin by asking how social conditions shape philosophy and exposing popular myths about Indian thought. Next, we meet folk poets, non-caste mystics, and Śramaṇa (ascetic/renouncer) critics who spoke against Brahminical orthodoxy. We then examine materialist thinkers who argued this physical world is all there is, before concluding with modern anti-caste philosophers—from Phule to Ambedkar—who rebuilt Indian philosophy for human dignity and equality.',
+    simpleOverviewHi:
+      'अक्सर किताबें Indian Philosophy को एक ऐसी कहानी की तरह दिखाती हैं जहाँ गुफाओं में बैठे साधु बस mokṣa पाने के लिए दुनिया से दूर रहते थे, और समाज या राजनीति से उनका कोई लेना-देना नहीं था। लेकिन क्या सच में पूरी कहानी यही है? यह course हमें उन बागी और सवाल उठाने वाले traditions से मिलवाता है जिन्होंने सदियों तक caste hierarchy, पुरोहितों के दबदबे और अंधविश्वास को चुनौती दी। पहले हम देखते हैं कि समाज के हालात philosophy को कैसे बनाते हैं और Indian thought से जुड़े बड़े myths को तोड़ते हैं; फिर Śramaṇa, Kabir और दक्षिण भारतीय लोक-कवियों की आवाज़ सुनते हैं, उसके बाद Cārvāka और Lokāyata के materialism को समझते हैं, और आखिर में Phule से लेकर Ambedkar तक आधुनिक anti-caste thinkers को पढ़ते हैं।',
     whatIsIt:
       '**Critical Philosophical Traditions of India (`DU DSE 17 / CBCS PHIL 204`, 4 Credits)** challenges the conventional textbook portrait of Indian philosophy as an exclusively otherworldly, *Vedāntic*, and *mokṣa*-obsessed heritage. Drawing on socio-historical philosophy (**Albert William Levy / Levi 1974**), meta-philosophical critique (**Daya Krishna 1991**), **Śramaṇic** and medieval **subaltern Bhakti** dissent (**G. C. Pande 1978; Kabir; Potuluri Veerabrahmendra Swamy; Vemana**), **materialist historiography** (**M. N. Roy; Rahul Sankrityayan; Debiprasad Chattopadhyaya**), and modern anti-caste **social rationality** (**Jotirao Phule; Iyothee Thass; P. Lakshmi Narasu; Sree Narayana Guru; Periyar E. V. Ramasamy; B. R. Ambedkar**), the paper reconstructs Indian philosophy as a living arena of ideological contestation and human emancipation.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines philosophy as an expression of social conflict, status, and power through **Albert William Levy (Levi, 1974)** (*Philosophy as Social Expression*, pp. 1–38), while dismantling canonical Brahmanical-idealist constructions (**S. Radhakrishnan, M. Hiriyanna, P. T. Raju**) and orthodox dogmas (**S. N. Dasgupta**) via **Daya Krishna’s (1991)** *“Three Myths about Indian Philosophy”* (pp. 4–15).',
       simpleIntro:
         'Why do philosophies change from one era to another, and who decides which thinkers make it into the official textbooks? Before studying specific Indian rebels, this unit teaches us how to read philosophy with socially alert eyes. Albert William Levy shows that philosophical ideas never float in a vacuum—they express the conflicts and hopes of their historical world. Then Daya Krishna famously dismantles three widespread myths about Indian philosophy, proving it was never blindly obedient to scripture, obsessed only with spiritual escape, or frozen in the ancient past.',
+      simpleIntroHi:
+        'क्या philosophy हवा में पैदा होती है, या समाज के असली झगड़े और उम्मीदें तय करती हैं कि कौन से विचार मशहूर होंगे और किन्हें किताबों से बाहर रखा जाएगा? किसी भी बागी Indian thinker को पढ़ने से पहले यह unit हमें समाज के नज़रिए से philosophy पढ़ना सिखाती है। Albert William Levy बताते हैं कि हर philosophical system अपने दौर की social realities और power struggles को व्यक्त करता है, जबकि Daya Krishna Indian philosophy के तीन बड़े myths तोड़ते हैं—कि वह सिर्फ spiritual है, सिर्फ Vedas को मानती है, और सदियों पहले रुक गई थी।',
       readingGuides: [
         {
           citation: 'Levy, A. W. (1974) — Philosophy as Social Expression (Introduction, pp. 1–38)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Philosophy books often look like timeless puzzles, yet behind every great thinker is a real society with classes, tensions, and cultural shifts. Levy compares philosophy to art and literature: it translates the deepest social struggles of an age into reasoned arguments and ideals.',
           deepInsight:
             'Levy articulates a socio-historical methodology for philosophy, showing how metaphysical and ethical systems mediate lived institutional crises rather than emerging from pure, ahistorical speculative reason.',
+          simpleTakeawayHi:
+            'किताबों में philosophy अक्सर समय से परे पहेलियों जैसी दिखती है, लेकिन असल में हर बड़े thinker के पीछे एक जीता-जागता समाज, उसकी classes और बदलाव की लड़ाइयाँ होती हैं। Levy कहते हैं कि कला और साहित्य की तरह philosophy भी अपने दौर के सबसे गहरे social conflicts को तर्क और विचारों की भाषा में पेश करती है।',
+          deepInsightHi:
+            'Levy philosophy को पढ़ने के लिए एक socio-historical methodology देते हैं। वे दिखाते हैं कि metaphysical और ethical systems शुद्ध, इतिहास-से-कटे हुए दिमाग से नहीं निकलते, बल्कि अपने दौर के institutional crises और status-power संबंधों से आकार लेते हैं।',
         },
         {
           citation: 'Daya Krishna (1991) — Three Myths About Indian Philosophy',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Have you heard that Indian philosophy is purely spiritual, endlessly repeats the Vedas, and stopped growing centuries ago? Daya Krishna takes a sharp broom to all three clichés, showing how classical thinkers fiercely argued over logic, science, politics, and everyday joy across living, evolving schools.',
           deepInsight:
             'Daya Krishna deconstructs the colonial-orientalist and neo-Vedāntic consensus on spirituality, Vedic authority, and mokṣa-centrism, reclaiming the internal plurality, conceptual innovation, and secular rigor of classical Indian darśanas.',
+          simpleTakeawayHi:
+            'आपने भी सुना होगा कि Indian philosophy बस अध्यात्म और mokṣa की बात करती है, आँख मूँदकर Vedas मानती है और पुराने जमाने के बाद आगे बढ़ी ही नहीं। Daya Krishna इन तीनों clichés को साफ करते हैं और दिखाते हैं कि classical Indian thinkers ने logic, राजनीति, विज्ञान और रोज़मर्रा के सुख पर जमकर बहस की और अलग-अलग schools लगातार विकसित होते रहे।',
+          deepInsightHi:
+            'Daya Krishna colonial-orientalist और neo-Vedāntic consensus को तोड़ते हैं जो spirituality, Vedic authority और mokṣa-centrism को पूरे भारत की पहचान बना देता है। वे दिखाते हैं कि classical darśanas में गहरी internal plurality, नए conceptual प्रयोग और तार्किक सख्ती मौजूद थी।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Albert William Levy / Levi (1974): Philosophy as Social Expression',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Albert William Levy (जिन्हें कहीं-कहीं Levi भी लिखा जाता है) मानते हैं कि philosophy किसी बिना क्लास वाले खाली आसमान में नहीं तैरती, बल्कि वह एक social expression होती है। मान लीजिए एक बड़े museum में ’Universal Beauty’ की प्रदर्शनी लगी है जिसमें सिर्फ राजाओं की तस्वीरें हैं और किसानों या कारीगरों का काम तहखाने में बंद है—तो सवाल यह उठेगा कि प्रदर्शनी सजाने की ताकत किसके हाथ में थी।',
+          simpleDeepHi:
+            'Levy के socio-philosophical method में चार मुख्य बातें हैं: abstract systems कभी अकेले दिमाग से नहीं उपजते, बल्कि भाषा और समाज की चिंताओं से आते हैं; ideas अक्सर सत्ता या विरोध को सही ठहराते हैं; इसलिए canon के बाहर रखे गए दबे हुए विचारों को खोजना ज़रूरी है।',
           layer1_whatIsIt:
             'In the Introduction to *Philosophy as Social Expression* (`1974, pp. 1–38`; cited in the DU syllabus as **Albert William Levy**), **Albert William Levi** rejects the comforting myth that philosophy floats in a timeless, classless sky of pure logical contemplation. Instead, philosophy is a **social expression**: its core questions, cherished ideals, and canonical blind spots emerge directly out of **concrete social structures, status hierarchies, power struggles, and institutional crises**—so what a society calls “eternal Reason” often encodes whose interests dominate that society.',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Daya Krishna (1991): Deconstructing the “Three Myths About Indian Philosophy”',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Daya Krishna अपनी मशहूर essay ’Three Myths about Indian Philosophy’ में उन तीन आलसी clichés पर हमला करते हैं जिन्हें Western Indologists और भारतीय textbooks बार-बार दोहराते हैं। जैसे कोई पूरी European philosophy को सिर्फ बाइबिल और Thomas Aquinas तक सीमित बता दे तो हर इतिहासकार हँसेगा, वैसे ही भारत के Cārvāka, Nyāya और Navya-Nyāya को अनदेखा करना गलत है।',
+          simpleDeepHi:
+            'Daya Krishna एक-एक करके तीनों myths को तथ्यों से गिराते हैं: Cārvāka और शुरुआती Pūrva Mīmāṃsā mokṣa को केंद्र में नहीं रखते; Buddhism, Jainism और Cārvāka Vedic authority को ठुकराते हैं; और Navya-Nyāya जैसी धाराएँ 17वीं सदी के बाद भी लगातार तर्कशास्त्र में नए काम करती रहीं।',
           layer1_whatIsIt:
             'In his landmark essay *“Three Myths about Indian Philosophy”* (*Indian Philosophy: A Counter Perspective*, `1991, pp. 4–15`; originally *Diogenes*, `1966`), **Daya Krishna** attacks three lazy clichés repeated by Western Indologists and Indian textbook writers alike: **(1) that Indian philosophy is essentially “spiritual” and preoccupied with *mokṣa* (liberation)**; **(2) that it rests submissively on Vedic scriptural authority (*śruti*)**; and **(3) that it consists of closed, unchanging “schools” (*darśanas*) that ceased developing centuries ago**.',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Brahmanical–Idealist Construction (`Radhakrishnan, Hiriyanna, P. T. Raju`) vs. S. N. Dasgupta’s Dogmas',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'बीसवीं सदी की मशहूर किताबों में S. Radhakrishnan, M. Hiriyanna और P. T. Raju ने Indian philosophy की एक खास Brahmanical–Idealist तस्वीर बनाई, जिसमें Advaita Vedānta और intuitive spirituality को सबसे ऊँचा दिखाया गया। Colonial दौर के अंग्रेज़ आलोचकों को जवाब देने की कोशिश में इस तस्वीर ने materialist और anti-caste आवाज़ों को हाशिए पर धकेल दिया।',
+          simpleDeepHi:
+            'S. N. Dasgupta जहाँ orthodox systems को karma, rebirth और mokṣa जैसे साझा dogmas से जोड़कर देखते हैं, वहीं Radhakrishnan और Raju आध्यात्मिक अनुभव (anubhava) और Advaita को पूरे भारत का सार बना देते हैं—जिससे लोकायत और बगावती परंपराएँ छिप जाती हैं।',
           layer1_whatIsIt:
             'Twentieth-century standard textbooks—led by **S. Radhakrishnan (`2009`)**, **M. Hiriyanna**, and **P. T. Raju**—constructed an authoritative **Brahmanical–Idealist picture** of Indian philosophy that elevated *Advaita Vedānta* and intuitive spirituality as India’s crowning essence, while **S. N. Dasgupta** summarized orthodox systems through shared foundational **“dogmas”** (`karma-rebirth, Vedic infallibility, moral pessimism cured by mokṣa`). Unit 1 exposes how these constructions naturalized upper-caste idealism while silencing materialist, Śramaṇic, and subaltern traditions.',
           layer2_whyItMattersAndAnalogy:
@@ -217,6 +241,8 @@ const suite: CourseStudySuite = {
         'Traces India’s historical counter-traditions from ancient **Śramaṇic and folk currents** (**G. C. Pande 1978**, pp. 25–73) to medieval **subaltern Bhakti** critiques of caste, priestly mediation, and ritualism through **Kabir** (**David Lorenzen 1987; Vinay Dharwadker 2003; Roland Stahl 1954**), **Potuluri Veerabrahmendra Swamy** (**P. Kesava Kumar 2008**), and **Vemana** (**C. P. Brown 2008**).',
       simpleIntro:
         'Long before modern democracy, ordinary artisans, wandering seekers, and village poets asked bold philosophical questions in everyday speech: if the same life breathes in everyone, how can birth make one person pure and another untouchable? This unit explores India’s rich undercurrent of protest traditions. We trace the ancient Śramaṇa movement (non-Vedic seekers like Buddhists and Jainas), the fearless verses of Kabir and the non-caste Kabir Panth, and sharp-tongued South Indian philosopher-poets Vemana and Potuluri Veerabrahmendra Swamy, who ridiculed empty ritual and preached lived equality.',
+      simpleIntroHi:
+        'आधुनिक लोकतंत्र से बहुत पहले, गांवों के कारीगरों, घुमक्कड़ साधकों और लोक-कवियों ने सीधी बोलचाल में बड़े सवाल उठाए: जब सबके भीतर एक ही सांस चलती है, तो जन्म किसी को ऊँचा और किसी को अछूत कैसे बना सकता है? यह unit भारत की उन विरोध करने वाली परंपराओं को सामने लाती है। इसमें हम G. C. Pande के साथ प्राचीन Śramaṇa आंदोलन, David Lorenzen के साथ Kabir और गैर-जातिवादी Kabir Panth, और P. Kesava Kumar तथा C. P. Brown के ज़रिए दक्षिण भारतीय कवि-दार्शनिकों Veerabrahmendra Swamy और Vemana को पढ़ते हैं।',
       readingGuides: [
         {
           citation: 'Pande, G. C. (1978) — Śramaṇa Tradition (pp. 25–73)',
@@ -224,6 +250,10 @@ const suite: CourseStudySuite = {
             'Not all ancient Indian wisdom agreed with Vedic animal sacrifices or rigid birth-based status. Pande traces the Śramaṇa movement—wandering seekers who valued personal moral effort, non-violence, and inner awakening over hereditary privilege and priestly rituals.',
           deepInsight:
             'Pande reconstructs the dialectical tension between Vedic Brāhmaṇism and Śramaṇic heterodoxy, demonstrating how ascetic self-cultivation, karma-ethical autonomy, and anti-ritualism reshaped Indian metaphysics and social ethics.',
+          simpleTakeawayHi:
+            'प्राचीन भारत में हर कोई न तो Vedic animal sacrifice से सहमत था और न ही जन्म पर टिकी ऊँच-नीच से। G. C. Pande बताते हैं कि Śramaṇa परंपरा—जैसे Buddhists और Jainas—वंशानुगत अधिकार और कर्मकांड के मुकाबले व्यक्तिगत मेहनत, ahiṃsā और भीतर की समझ को सबसे बड़ा मानती थी।',
+          deepInsightHi:
+            'Pande Vedic Brāhmaṇism और Śramaṇic heterodoxy के बीच गहरे द्वंद्व को उभारते हैं। वे दिखाते हैं कि कैसे ascetic self-cultivation, नैतिक karma और anti-ritualism ने भारतीय metaphysics और social ethics की दिशा बदल दी।',
         },
         {
           citation: 'Kesava Kumar, P. (2008) — Subaltern Philosopher Veerabrahmendra Swamy (Author & Context)',
@@ -231,6 +261,10 @@ const suite: CourseStudySuite = {
             'History remembers kings and high-caste scholars, while village thinkers from working communities are often brushed aside as mere folklore. P. Kesava Kumar recovers Potuluri Veerabrahmendra Swamy, a seventeenth-century Telugu artisan-philosopher, as a serious thinker who spoke from the margins against social oppression.',
           deepInsight:
             'Kesava Kumar situates Veerabrahmendra Swamy within subaltern historiography, challenging elite Sanskritic canons by treating vernacular prophetic-artisanal discourse as rigorous socio-philosophical critique.',
+          simpleTakeawayHi:
+            'इतिहास अक्सर राजाओं और ऊँची जाति के विद्वानों को याद रखता है, जबकि मेहनतकश तबके के गांव के विचारकों को सिर्फ लोककथा मानकर किनारे कर दिया जाता है। P. Kesava Kumar 17वीं सदी के तेलुगु कारीगर-दार्शनिक Potuluri Veerabrahmendra Swamy को एक गंभीर subaltern philosopher के रूप में सामने लाते हैं।',
+          deepInsightHi:
+            'Kesava Kumar Veerabrahmendra Swamy को subaltern historiography के भीतर रखते हैं। वे elitist Sanskritic canons को चुनौती देते हुए दिखाते हैं कि स्थानीय भाषा और कारीगर समाज की prophetic वाणी भी ठोस socio-philosophical critique हो सकती है।',
         },
         {
           citation: 'Kesava Kumar, P. (2008) — Subaltern Philosopher Veerabrahmendra Swamy (Caste & Kālajñāna)',
@@ -238,6 +272,10 @@ const suite: CourseStudySuite = {
             'Rather than accepting caste inequality as divine fate, Veerabrahmendra Swamy drew followers across castes and taught that character, labor, and wisdom—never birth—define human worth. His Kālajñāna verses imagined a future world where rigid social hierarchies collapse.',
           deepInsight:
             'Through the Kālajñāna prophetic idiom and egalitarian fellowship, Veerabrahmendra Swamy subverts varṇāśrama orthodoxy, articulating a localized, plebeian universalism rooted in moral praxis over ritual purity.',
+          simpleTakeawayHi:
+            'जाति की गैर-बराबरी को भगवान की मर्ज़ी मानने के बजाय Veerabrahmendra Swamy ने हर जाति के शिष्य बनाए और सिखाया कि इंसान की कीमत जन्म से नहीं, बल्कि उसके कर्म, मेहनत और समझ से तय होती है। उनके Kālajñāna पदों में एक ऐसे आने वाले दौर की कल्पना है जहाँ पुरानी कट्टर ऊँच-नीच टूट जाती है।',
+          deepInsightHi:
+            'Kālajñāna की भविष्यवाणी शैली और बराबरी वाले संगत के ज़रिए Veerabrahmendra Swamy varṇāśrama orthodoxy को उलट देते हैं। वे कर्मकांड की पवित्रता की जगह moral praxis पर टिके हुए एक स्थानीय, आम लोगों के universalism को खड़ा करते हैं।',
         },
         {
           citation: 'Kesava Kumar, P. (2008) — Subaltern Philosopher Veerabrahmendra Swamy (pp. 47–59)',
@@ -245,6 +283,10 @@ const suite: CourseStudySuite = {
             'In the main analysis of this essay, Kesava Kumar shows how Veerabrahmendra Swamy turned simple daily crafts and village idioms into tools of social justice—questioning idol worship, priestly monopoly, and discrimination while building an inclusive spiritual community.',
           deepInsight:
             'Kesava Kumar analyzes the philosophical core of Veerabrahmendra’s egalitarian theology, illustrating how subaltern dissent in early modern Andhra blended advaitic unity with practical anti-caste solidarity.',
+          simpleTakeawayHi:
+            'इस मुख्य हिस्से में Kesava Kumar दिखाते हैं कि कैसे Veerabrahmendra Swamy ने रोज़मर्रा के औज़ारों और गांव की भाषा को सामाजिक न्याय का जरिया बनाया। उन्होंने मूर्ति-पूजा, पुरोहितों के एकाधिकार और भेदभाव पर सवाल उठाते हुए एक समावेशी आध्यात्मिक समुदाय रचा।',
+          deepInsightHi:
+            'Kesava Kumar Veerabrahmendra की egalitarian theology के दार्शनिक केंद्र का विश्लेषण करते हैं। वे दिखाते हैं कि शुरुआती आधुनिक आंध्र में subaltern विरोध ने advaitic एकता और व्यावहारिक anti-caste भाईचारे को एक साथ जोड़ा।',
         },
         {
           citation: 'Lorenzen, D. N. (1987) — Traditions of Non-Caste Hinduism: The Kabir Panth',
@@ -252,6 +294,10 @@ const suite: CourseStudySuite = {
             'Kabir, a fifteenth-century weaver-poet, famously asked why God would care about temple walls or caste lines when truth lives inside every human heart. Lorenzen studies the Kabir Panth—the movement formed around Kabir’s songs—showing how ordinary working communities kept a non-caste vision of religion alive.',
           deepInsight:
             'Lorenzen examines the sociological and doctrinal structure of the Kabir Panth, contrasting Nirguṇa (formless) bhakti’s egalitarian rejection of caste and scripture with institutional pressures toward sectarian accommodation.',
+          simpleTakeawayHi:
+            '15वीं सदी के बुनकर-कवि Kabir ने सीधा सवाल पूछा था कि जब सच हर इंसान के दिल में रहता है तो भगवान को मंदिर की दीवारों या जाति की लकीरों से क्या लेना-देना। David Lorenzen Kabir Panth का अध्ययन करके दिखाते हैं कि कैसे आम मेहनतकश समुदायों ने जाति-मुक्त धर्म की इस सोच को जिंदा रखा।',
+          deepInsightHi:
+            'Lorenzen Kabir Panth के समाजशास्त्र और सिद्धांतों को जांचते हैं। वे Nirguṇa bhakti के जाति-और-शास्त्र विरोधी बराबरी वाले विचार और समय के साथ आए सांप्रदायिक संस्थागत दबावों के बीच के तनाव को दिखाते हैं।',
         },
         {
           citation: 'Vemana (2008, trans. C. P. Brown) — Verses of Vemana (pp. 7–99)',
@@ -259,6 +305,10 @@ const suite: CourseStudySuite = {
             'Using short, witty four-line Telugu poems anyone could memorize, Vemana poked fun at hypocrisy: fasting while mistreating neighbors, boasting about high birth while acting cruelly, or worshipping stones while ignoring hungry people. His verses turn sharp everyday observation into fearless moral philosophy.',
           deepInsight:
             'Vemana’s epigrammatic poetry deploys vernacular satire and naturalist skepticism to dismantle Brahminical ritualism, caste essentialism, and scholastic pretension in favor of experiential ethics and universal humanism.',
+          simpleTakeawayHi:
+            'चार-चार लाइन की तेज़ और यादगार तेलुगु कविताओं के ज़रिए Vemana ने समाज के पाखंड पर सीधा निशाना साधा—जैसे व्रत रखकर पड़ोसी से बुरा बर्ताव करना, ऊँचे जन्म का घमंड करना या भूखे इंसान को छोड़कर पत्थर पूजना। उनकी कविता रोज़मर्रा के अनुभव को निडर moral philosophy में बदल देती है।',
+          deepInsightHi:
+            'Vemana की छोटी, चुटीली कविताएँ vernacular satire और naturalist skepticism का इस्तेमाल करती हैं। वे Brahminical ritualism, caste essentialism और किताबी घमंड को तोड़कर experiential ethics और universal humanism की बात करते हैं।',
         },
       ],
       concepts: [
@@ -266,6 +316,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'G. C. Pande (1978): The Śramaṇic & Folk Tradition Against Brāhmaṇa Orthodoxy',
           tier: 'Basic',
+          simpleBasicsHi:
+            'G. C. Pande अपनी किताब ’Śramaṇa Tradition’ में प्राचीन भारत के दो बड़े ध्रुवों का फर्क बताते हैं: एक तरफ Brāhmaṇa परंपरा थी जो जन्म-आधारित varṇa, पशु-बलि (yajña) और वेद-प्रामाण्य पर टिकी थी, और दूसरी तरफ Śramaṇa परंपरा थी जो सबके लिए खुले नैतिक प्रयास (śrama), ahiṃsā और आत्म-संयम को मानती थी।',
+          simpleDeepHi:
+            'Pande दिखाते हैं कि Śramaṇism महज़ ’हिंदू धर्म से निकले बागी पंथ’ नहीं थे, बल्कि उनकी जड़ें स्वतंत्र और गैर-वैदिक लोक-परंपराओं में भी थीं। Patañjali ने भी दोनों को शाश्वत विरोधी कहा, क्योंकि Śramaṇa thinkers ने वैदिक हिंसा और जन्म-जात भेदभाव की जगह सार्वभौमिक नैतिकता रखी।',
           layer1_whatIsIt:
             'In *Śramaṇa Tradition* (`1978, pp. 25–51, 52–73`), historian-philosopher **G. C. Pande** maps the foundational polarity shaping ancient India: the **Brāhmaṇa** tradition (`hereditary caste varṇa, blood-animal sacrifice yajña, domestic ritualism, and infallible Vedic revelation`) versus the **Śramaṇa** tradition (`voluntary renunciatory striving śrama, non-violence ahiṃsā, universal ethical causality without birth-privilege, and open monastic communities`), encompassing Buddhism, Jainism, Ājīvikism, and folk ascetics.',
           layer2_whyItMattersAndAnalogy:
@@ -283,6 +337,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Kabir & The Non-Caste Nirguṇa Kabir Panth (`Lorenzen 1987; Dharwadker 2003; Stahl 1954`)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'बनारस के जुलाहे (बुनकर) कवि Kabir और उन पर बने Kabir Panth को Lorenzen, Dharwadker और Stahl ने गहरे नज़रिए से पढ़ा है। मान लीजिए एक बुनकर अपने करघे से सिर उठाकर मंदिर के पंडित और मस्जिद के काज़ी की लड़ाई देखता है और कहता है कि पत्थर पूजने के बजाय अपने भीतर की सांस और इंसानियत देखो।',
+          simpleDeepHi:
+            'Saguṇa bhakti में अक्सर varṇāśrama की मर्यादा बनी रहती थी, लेकिन Kabir की nirguṇa bhakti साकार मूर्ति, शास्त्र के एकाधिकार और jāti को सिरे से खारिज करती है। Lorenzen दिखाते हैं कि कैसे Kabir Panth ने ulatbāṃsī जैसी उल्टी पहेलियों और बुनाई के प्रतीकों से गैर-जातिवादी आस्था को बचाए रखा।',
           layer1_whatIsIt:
             'Fifteen-century Benares weaver-poet **Kabir**—examined across **David N. Lorenzen (`1987`)**, **Vinay Dharwadker (`2003`)**, and **Roland Stahl (`1954`)**—stands at the epicenter of **medieval subaltern *nirguṇa* Bhakti**. Rejecting *saguṇa* temple idols, Sanskrit-Arabic scholastic elitism, and hereditary *jāti*, Kabir appeals directly to a **formless, attribute-less Truth (*nirguṇa Rāma*)** equally accessible to weavers, leatherworkers, and women.',
           layer2_whyItMattersAndAnalogy:
@@ -300,6 +358,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'South Indian Subaltern Philosophers: Potuluri Veerabrahmendra Swamy (`Kesava Kumar 2008`) & Vemana (`C. P. Brown 2008`)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'दक्षिण भारत में तेलुगु भाषा के दो बड़े subaltern दार्शनिक—कारीगर संत Potuluri Veerabrahmendra Swamy और लोक-कवि Vemana—महलों या संस्कृत की बंद किताबों के बजाय गांव की गलियों और आम भाषा में बोलते थे। चार लाइन के āṭaveladi छंदों में Vemana ऐसी बात कहते थे जिसे अनपढ़ से लेकर विद्वान तक तुरंत याद कर ले।',
+          simpleDeepHi:
+            'Viśvabrahmin (कारीगर) परिवार से आने वाले Veerabrahmendra ने Achalabodha और Kālajñāna के ज़रिए जाति तोड़ी और दलित शिष्य Siddhaiah के साथ बराबरी का उदाहरण पेश किया। वहीं Vemana ने अपनी तार्किक और स्वाभाविक (empirical) व्यंग्य-शैली से पुरोहितों, मूर्तियों और जाति के अभिमान पर लगातार प्रहार किया।',
           layer1_whatIsIt:
             'Within Telugu vernacular thought, **Potuluri Veerabrahmendra Swamy** (17th-century artisan sage analyzed by **P. Kesava Kumar 2008**) and **Vemana** (radical folk poet translated by **C. P. Brown 2008**, *Verses of Vemana*, pp. 7–99) exemplify **indigenous South Indian subaltern critique**—combining **anti-caste egalitarianism, piercing anti-idolatry satire, artisan dignity, and composite Dalit–Muslim–Bahujan solidarity** against Brahmanical hegemony.',
           layer2_whyItMattersAndAnalogy:
@@ -401,6 +463,8 @@ const suite: CourseStudySuite = {
         'Reconstructs India’s suppressed naturalist, rationalist, and materialist philosophy through **M. N. Roy** (*A Naturalistic and Humanist’s View of Indian Philosophy*, `2007, pp. 253–256`; *Materialism*, `1982, pp. 124–166`), **Rahul Sankrityayan** (`spelled “Rahu Sankrutyayan” in the syllabus`), and **Debiprasad Chattopadhyaya** (*Materialism in Indian Philosophy*, `1985, pp. 196–227`; *What is Living and What is Dead in Indian Philosophy*, `1976`).',
       simpleIntro:
         'What if there is no heaven, no rebirth, and no soul floating away after death—only the living, breathing material world right in front of us? Ancient India had bold materialists called Lokāyata or Cārvāka (literally, those grounded in this world), though most of their books were lost or mocked by opponents. This unit examines modern Indian thinkers—M. N. Roy and Debiprasad Chattopadhyaya—who dug beneath layers of hostile commentary to recover India’s forgotten scientific, naturalist, and materialist heritage, arguing that practical human reason matters as much as mysticism.',
+      simpleIntroHi:
+        'क्या होगा अगर कोई स्वर्ग, पुनर्जन्म या शरीर से निकलकर उड़ने वाली आत्मा न हो—बस यही जीती-जागती भौतिक दुनिया ही सच हो? प्राचीन भारत में Lokāyata या Cārvāka जैसे निडर materialists थे, भले ही विरोधियों ने उनकी ज़्यादातर किताबें नष्ट कर दीं या उनका मज़ाक उड़ाया। इस unit में हम M. N. Roy, Debiprasad Chattopadhyaya और Rahul Sankrityayan जैसे आधुनिक भारतीय चिंतकों को पढ़ते हैं जिन्होंने दबी हुई परतों के नीचे से भारत की scientific, naturalist और materialist परंपरा को फिर से खोज निकाला।',
       readingGuides: [
         {
           citation: 'Roy, M. N. (2007) — A Naturalistic and Humanist’s View of Indian Philosophy',
@@ -408,6 +472,10 @@ const suite: CourseStudySuite = {
             'M. N. Roy pushes back against the claim that India’s true genius lies solely in otherworldly mysticism. In this short, punchy piece, he highlights ancient Indian logic, physics, and skepticism to argue that India’s intellectual revival depends on embracing science, reason, and human freedom in this life.',
           deepInsight:
             'Roy advances a radical humanist historiography, contesting spiritual exceptionalism by identifying rationalist and materialist seeds inside classical Indian thought as vital resources for modern secular enlightenment.',
+          simpleTakeawayHi:
+            'M. N. Roy इस बात का कड़ा विरोध करते हैं कि भारत की असली प्रतिभा सिर्फ दुनिया से भागने वाले अध्यात्म में है। इस छोटे और दमदार लेख में वे प्राचीन भारतीय तर्कशास्त्र, भौतिक विज्ञान और संशयवाद को सामने लाकर कहते हैं कि भारत की तरक्की science, reason और इस जीवन की आज़ादी अपनाने से ही होगी।',
+          deepInsightHi:
+            'Roy एक radical humanist historiography पेश करते हैं। वे ’spiritual East’ वाले अपवादवाद को चुनौती देते हुए दिखाते हैं कि classical Indian thought के भीतर मौजूद rationalist और materialist बीज आधुनिक धर्मनिरपेक्ष ज्ञानोदय की असली बुनियाद हैं।',
         },
         {
           citation: 'Roy, M. N. (1982) — Materialism (pp. 124–166)',
@@ -415,6 +483,10 @@ const suite: CourseStudySuite = {
             'How did ancient Indian thinkers explain mind, nature, and happiness without invoking gods or unseen spirits? Roy surveys Lokāyata materialism alongside Sāṃkhya and Vaiśeṣika naturalism, showing how early Indian philosophy treated nature as self-governed matter rather than divine illusion.',
           deepInsight:
             'Roy traces materialist currents from Vedic skepticism and Cārvāka deha-vāda (body-consciousness identity) through early Sāṃkhya and atomism, analyzing how idealism later marginalized Indian scientific naturalism.',
+          simpleTakeawayHi:
+            'प्राचीन भारतीय विचारकों ने किसी भगवान या अदृश्य आत्मा के बिना मन, प्रकृति और सुख को कैसे समझाया? Roy Lokāyata materialism के साथ-साथ शुरुआती Sāṃkhya और Vaiśeṣika के परमाणुवाद को दिखाते हुए बताते हैं कि कैसे शुरुआती चिंतन ने प्रकृति को अपने नियमों से चलने वाला पदार्थ माना था।',
+          deepInsightHi:
+            'Roy वैदिक संदेह से लेकर Cārvāka के deha-vāda (शरीर और चेतना की एकता) और शुरुआती Sāṃkhya-Vaiśeṣika naturalism तक की धारा को जोड़ते हैं। साथ ही वे विश्लेषण करते हैं कि बाद में idealism ने इस भारतीय वैज्ञानिक प्रकृतिवाद को कैसे किनारे लगाया।',
         },
         {
           citation: 'Chattopadhyaya, D. (1985) — Materialism in Indian Philosophy',
@@ -422,6 +494,10 @@ const suite: CourseStudySuite = {
             'Since critics burned or mocked Lokāyata texts, reading ancient Indian materialism is like solving a detective mystery from hostile clues. Chattopadhyaya separates what is still scientifically alive in Indian philosophy—observation, debate, and material reality—from what was used to justify social inequality.',
           deepInsight:
             'Chattopadhyaya employs Marxist ideology critique to reconstruct Lokāyata from hostile doxographies, linking anti-materialist idealism to the ideological defense of varṇa hierarchy and priestly privilege.',
+          simpleTakeawayHi:
+            'चूँकि विरोधियों ने Lokāyata की किताबें मिटा दीं, इसलिए प्राचीन भारतीय materialism को पढ़ना दुश्मनों के दिए सुरागों से सच्चाई ढूँढने जैसा जासूसी काम है। Debiprasad Chattopadhyaya भारतीय दर्शन में जो आज भी वैज्ञानिक रूप से जिंदा है—जैसे अनुभव, तर्क और भौतिक सच—उसे उस हिस्से से अलग करते हैं जो जातिगत भेदभाव बचाने के काम आया।',
+          deepInsightHi:
+            'Chattopadhyaya Marxist ideology critique का इस्तेमाल करके विरोधी ग्रंथों (hostile doxographies) से Lokāyata को फिर से गढ़ते हैं। वे दिखाते हैं कि कैसे anti-materialist idealism का इस्तेमाल varṇa hierarchy और पुरोहितों के विशेषाधिकार की रक्षा के लिए किया गया।',
         },
       ],
       concepts: [
@@ -429,6 +505,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'M. N. Roy (1982, 2007): Materialism & The Naturalist-Humanist Critique of “Spiritual India”',
           tier: 'Basic',
+          simpleBasicsHi:
+            'क्रांतिकारी विचारक M. N. Roy इस joint Orientalist-nationalist myth पर चोट करते हैं कि भारत सिर्फ अध्यात्म के लिए बना है। जैसे किसी मरीज़ का ’आध्यात्मिक खून’ बताकर असली दवा रोक दी जाए, वैसे ही भारत को सिर्फ आध्यात्मिक कहना हमें अंधविश्वास और भाग्यवाद में कैद रखता है।',
+          simpleDeepHi:
+            'Roy दिखाते हैं कि ’Spiritual India’ का नारा असल में सामंती सोच को बचाता है। इसके मुकाबले वे Cārvāka, nirīśvara (ईश्वर-रहित) Sāṃkhya की prakṛti और Vaiśeṣika के atomism को भारत के असली scientific naturalism के रूप में वापस लाते हैं।',
           layer1_whatIsIt:
             'In *Materialism* (`1982, pp. 124–166`) and *“A Naturalistic and Humanist’s View of Indian Philosophy”* (`2007, pp. 253–256`), revolutionary thinker **M. N. Roy** challenges the joint Orientalist-nationalist myth that India’s genius is uniquely “spiritual.” Roy uncovers a vibrant **materialist, atomic, and rationalist tradition** across ancient *Lokāyata/Cārvāka*, early non-theistic *Sāṃkhya* (`prakṛti`), and *Vaiśeṣika* atomism (*paramāṇuvāda*), arguing India’s democratic renaissance requires recovering this **scientific naturalism** over priestly idealism.',
           layer2_whyItMattersAndAnalogy:
@@ -446,6 +526,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Debiprasad Chattopadhyaya (1976, 1985): Lokāyata, Deha-vāda & “What is Living and What is Dead”',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Debiprasad Chattopadhyaya बताते हैं कि Lokāyata का असली मतलब है ’आम लोगों में फैला हुआ दृष्टिकोण’—जो इस धरती और शरीर को सच मानता है (deha-vāda)। एक वैद्य (Caraka Saṃhitā) मरीज़ की नब्ज़ और जड़ी-बूटियों के असली असर पर भरोसा किए बिना इलाज नहीं कर सकता, जबकि राजदरबार का पुरोहित दुनिया को māyā बता सकता है।',
+          simpleDeepHi:
+            'अपनी किताब ’What is Living and What is Dead in Indian Philosophy’ में Chattopadhyaya दो हिस्से करते हैं: जो जीवित है वह है कारीगरों और वैद्यों का empiricism, svabhāva-vāda और तर्कशास्त्र; और जो मर चुका है वह है शासक वर्ग का māyāvāda idealism, विज्ञान-विरोध और varṇa-dogma।',
           layer1_whatIsIt:
             'Across *“Materialism in Indian Philosophy”* (`1985, pp. 196–227`) and *What is Living and What is Dead in Indian Philosophy* (`1976, pp. 1–19, 171–196, 404–435`), **Debiprasad Chattopadhyaya** pioneers a dialectical-materialist sociology of Indian thought. He reclaims **Lokāyata** (“world-view of the common people”) as an authentic **deha-vāda** (`consciousness rooted in the living physical body`) nurtured by manual labor and ancient **medical science (*Āyurveda*)**, while splitting India’s philosophical canon sharply into **What is Living** (`secularism, science, causal naturalism`) and **What is Dead** (`anti-empirical Advaitic māyāvāda, blind śruti dogma, and caste ideology`).',
           layer2_whyItMattersAndAnalogy:
@@ -463,6 +547,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Rahul Sankrityayan, Naturalistic Thought (`Riepe 1961`) & Contesting Dominance (`A. P. Rao 1984`)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'M. N. Roy और Chattopadhyaya के साथ-साथ Rahul Sankrityayan (जिन्हें syllabus में Rahu Sankrutyayan लिखा गया है) भारतीय दर्शन को धर्म और विज्ञान के बीच के ऐतिहासिक संघर्ष की तरह देखते हैं। उन्होंने तिब्बत की कठिन यात्राएँ करके संस्कृत की खोई हुई Buddhist तर्कशास्त्र की पांडुलिपियाँ (जैसे Dharmakīrti की Pramāṇavārttika) वापस खोजीं।',
+          simpleDeepHi:
+            'Unit 3 की यह कड़ी (Dale Riepe और A. P. Rao के संदर्भों के साथ) दिखाती है कि कैसे भारत में एक तरफ स्थिर ātman और Brahman को मानने वाला orthodox idealism था, और दूसरी तरफ Lokāyata व क्षणिकवाद पर टिका Buddhist rationalism, जो पुरोहिती वर्चस्व के खिलाफ बौद्धिक हथियार बना।',
           layer1_whatIsIt:
             'Complementing **M. N. Roy** and **Debiprasad Chattopadhyaya**, renowned Marxist polymath **Rahul Sankrityayan** (`listed in the syllabus as “Rahu Sankrutyayan”`)—author of *Darśana-Digdarśana* and legendary discoverer of lost Buddhist logic manuscripts in Tibet—traces the historical war between **scientific materialism/Buddhist rationalist flux** and **priestly idealist reaction**. Alongside **Dale M. Riepe (`1961`)** and **A. P. Rao (`1984`)**, Unit 3 establishes materialism not merely as an ancient school (*Cārvāka*), but as a **political-philosophical contest against dominance and socio-cultural exploitation**.',
           layer2_whyItMattersAndAnalogy:
@@ -566,6 +654,8 @@ const suite: CourseStudySuite = {
         'Examines anti-caste **social rationality** and modern emancipatory reconstructions of Indian philosophy across **Jotirao Phule** (*Gulamgiri*, ed. **G. P. Deshpande 2002**), **Iyothee Thass** (**G. Aloysius 2010**), **P. Lakshmi Narasu** (*Religion of Modern Buddhist*, `2003, pp. 34–66`), **Sree Narayana Guru** (*Jāti Mīmāṃsā*), **Periyar E. V. Ramasamy** (*Collected Works*, ed. **K. Veeramani 2005**, pp. 47–120), and **B. R. Ambedkar** (*Annihilation of Caste*, `Vol. 1, pp. 25–96`; *The Buddha and His Dhamma*, `Vol. 11, pp. 272–388`).',
       simpleIntro:
         'Philosophy is not only about interpreting the past—it can also remake the future. In the nineteenth and twentieth centuries, anti-caste thinkers across India took classical scriptures and social customs to court, asking a simple moral question: if a tradition denies basic human dignity to millions, what gives it authority? This unit studies towering social reformers—Jotirao Phule, Iyothee Thass, P. Lakshmi Narasu, Periyar, Sree Narayana Guru, and B. R. Ambedkar—who transformed Indian philosophy into a living tool for equality, self-respect, and democratic liberation.',
+      simpleIntroHi:
+        'Philosophy का काम सिर्फ पुराने अतीत की व्याख्या करना नहीं है—वह भविष्य को नए सिरे से बना भी सकती है। 19वीं और 20वीं सदी में भारत के anti-caste विचारकों ने पुराने शास्त्रों और रीति-रिवाजों से एक सीधा नैतिक सवाल पूछा: अगर कोई परंपरा करोड़ों लोगों को बुनियादी इंसानी सम्मान नहीं देती, तो उसकी सत्ता किस बात की? इस unit में हम Jotirao Phule, Iyothee Thass, P. Lakshmi Narasu, Periyar, Sree Narayana Guru और B. R. Ambedkar को पढ़ते हैं, जिन्होंने Indian philosophy को बराबरी, आत्म-सम्मान और लोकतांत्रिक मुक्ति का जीता-जागता औज़ार बनाया।',
       readingGuides: [
         {
           citation: 'Phule, J. (2002, ed. Deshpande) — Gulamgiri (Slavery)',
@@ -573,6 +663,10 @@ const suite: CourseStudySuite = {
             'Written in 1873 as a lively dialogue, Jotirao Phule’s Gulamgiri compares the caste system to mental and social slavery. Phule argues that myths were crafted to convince working castes that their oppression was natural and sacred, and calls for education and critical thinking to break those chains.',
           deepInsight:
             'Phule pioneers counter-mythological ideology critique in modern India, inverting elite Purāṇic narratives to expose caste as an engineered system of Brahmanical domination rather than divine cosmic order.',
+          simpleTakeawayHi:
+            '1873 में एक दिलचस्प बातचीत की शैली में लिखी गई Jotirao Phule की किताब ’Gulamgiri’ जाति व्यवस्था की तुलना दिमागी और सामाजिक गुलामी से करती है। Phule दिखाते हैं कि कैसे पौराणिक कहानियाँ गढ़कर मेहनतकश जातियों को यकीन दिलाया गया कि उनका दमन ईश्वर की बनाई व्यवस्था है—और शिक्षा ही उन बेड़ियों को तोड़ सकती है।',
+          deepInsightHi:
+            'Phule आधुनिक भारत में counter-mythological ideology critique की शुरुआत करते हैं। वे अभिजात Purāṇic कथाओं (जैसे वामन-बलि कथा) को उलटकर दिखाते हैं कि जाति कोई ईश्वरीय व्यवस्था नहीं, बल्कि ब्राह्मणवादी वर्चस्व का बनाया हुआ राजनीतिक ढाँचा है।',
         },
         {
           citation: 'Aloysius, G. (2010) — Dalit-Subaltern Self-Identifications: Iyothee Thass',
@@ -580,6 +674,10 @@ const suite: CourseStudySuite = {
             'Long before Ambedkar’s famous conversion, Tamil thinker Iyothee Thass argued that marginalized communities were not low-ranking Hindus at all, but the original heirs of an egalitarian Buddhist culture. Aloysius shows how Thass used history and print to give oppressed people proud self-respect.',
           deepInsight:
             'Aloysius recovers Iyothee Thassar’s counter-hegemonic Tamil modernity, showing how his recovery of indigenous Śramaṇic-Buddhist identity dismantled colonial-Brahminical definitions of religion and caste.',
+          simpleTakeawayHi:
+            'Ambedkar के प्रसिद्ध धर्मांतरण से बहुत पहले, तमिल चिंतक Iyothee Thass ने कहा कि हाशिए के समुदाय ’नीची जाति के हिंदू’ नहीं हैं, बल्कि एक पुरानी बराबरी वाली Buddhist संस्कृति के असली वारिस हैं। G. Aloysius दिखाते हैं कि कैसे Thass ने इतिहास और प्रिंट मीडिया का उपयोग करके दबे हुए लोगों को गर्व और स्वाभिमान दिया।',
+          deepInsightHi:
+            'Aloysius Iyothee Thassar की counter-hegemonic तमिल आधुनिकता को सामने लाते हैं। वे दिखाते हैं कि कैसे उनकी देसी Śramaṇic-Buddhist पहचान की पुनर्खोज ने धर्म और जाति की colonial-Brahminical परिभाषाओं को तोड़ दिया।',
         },
         {
           citation: 'Lakshmi Narasu, P. (2003, ed. Aloysius) — Religion of Modern Buddhist',
@@ -587,6 +685,10 @@ const suite: CourseStudySuite = {
             'Can a religion welcome science, equality, and modern ethics without demanding blind faith? P. Lakshmi Narasu—a physics professor and early Tamil Buddhist thinker who deeply inspired Ambedkar—presents Buddhism as a rational, compassionate way of life built on human equality rather than caste or superstition.',
           deepInsight:
             'Lakshmi Narasu formulates an early anti-caste modernist Buddhism, reconciling scientific naturalism with ethical universalism while offering a sustained philosophical critique of Brahminical hierarchy.',
+          simpleTakeawayHi:
+            'क्या कोई धर्म बिना अंधविश्वास के विज्ञान, बराबरी और आधुनिक नैतिकता को अपना सकता है? फिजिक्स के प्रोफेसर और शुरुआती तमिल बौद्ध चिंतक P. Lakshmi Narasu—जिन्होंने Ambedkar को गहराई से प्रभावित किया—Buddhism को जाति और पाखंड से मुक्त एक तार्किक और करुणामय जीवन-पद्धति के रूप में पेश करते हैं।',
+          deepInsightHi:
+            'Lakshmi Narasu शुरुआती anti-caste modernist Buddhism की रूपरेखा तैयार करते हैं। वे scientific naturalism और ethical universalism को जोड़ते हुए Brahminical hierarchy की लगातार दार्शनिक आलोचना करते हैं।',
         },
         {
           citation: 'Veeramani, K. (2005) — Collected Works of Periyar EVR (pp. 47–120)',
@@ -594,6 +696,10 @@ const suite: CourseStudySuite = {
             'Periyar E. V. Ramasamy urged people to test every custom, scripture, and god against one simple test: does it respect your reason and equal dignity? This selection captures his fierce, plain-spoken Self-Respect philosophy challenging caste supremacy, blind belief, and patriarchy.',
           deepInsight:
             'Periyar’s Self-Respect (Suyamariyādai) rationalism links anti-caste materialism with feminist critique, arguing that true liberation requires dismantling both religious dogma and naturalized social hierarchy.',
+          simpleTakeawayHi:
+            'Periyar E. V. Ramasamy लोगों से कहते थे कि हर रिवाज, शास्त्र और भगवान को एक आसान कसौटी पर परखो: क्या वह तुम्हारे तर्क और बराबरी के सम्मान को मानता है? K. Veeramani द्वारा संकलित यह हिस्सा उनके निडर Self-Respect दर्शन को दिखाता है, जो जातिवाद, अंधभक्ति और पितृसत्ता तीनों पर हमला करता है।',
+          deepInsightHi:
+            'Periyar का Self-Respect (Suyamariyādai) तर्कवाद anti-caste materialism को नारीवादी आलोचना से जोड़ता है। उनका तर्क है कि असली आज़ादी के लिए धार्मिक अंधविश्वास और ’स्वाभाविक’ मानी गई सामाजिक ऊँच-नीच—दोनों को खत्म करना ज़रूरी है।',
         },
         {
           citation: 'Guru, Sree Narayana — Jāti Mīmāṃsā (Critique of Caste)',
@@ -601,6 +707,10 @@ const suite: CourseStudySuite = {
             'In just a few lyrical verses, Sree Narayana Guru asks a disarmingly simple question: cattle belong to the cattle kind, humans belong to the human kind—so where on earth do different castes come from? He uses everyday biology and spiritual unity to prove that humanity is one single caste.',
           deepInsight:
             'Sree Narayana Guru deploys Advaitic ontology and empirical species-unity against śāstric caste distinctions, condensing his universalist ethics into the maxim: one caste, one religion, one God for humankind.',
+          simpleTakeawayHi:
+            'सिर्फ कुछ ही सरल श्लोकों में Sree Narayana Guru एक बेहद सीधा सवाल पूछते हैं: गायें गाय की जाति की हैं और इंसान इंसान की जाति का—तो भला इंसानों में अलग-अलग जातियाँ कहाँ से आ गईं? वे रोज़मर्रा के जीवविज्ञान और आध्यात्मिक एकता से साबित करते हैं कि पूरी मानवता की एक ही जाति है।',
+          deepInsightHi:
+            'Sree Narayana Guru शास्त्रों के जाति-विभाजन के खिलाफ Advaitic ontology और प्रत्यक्ष प्रजाति-एकता (species-unity) का प्रयोग करते हैं। वे अपनी सार्वभौमिक नैतिकता को इस प्रसिद्ध सूत्र में समेटते हैं: मानवता के लिए एक जाति, एक धर्म, एक ईश्वर।',
         },
         {
           citation: 'Ambedkar, B. R. (1979) — Annihilation of Caste',
@@ -608,6 +718,10 @@ const suite: CourseStudySuite = {
             'In this famous 1936 speech he was never allowed to deliver in person, B. R. Ambedkar argues that political freedom means little if society stays divided into graded cages of birth. Real democracy requires more than polite social tweaks—it demands uprooting the sacred texts that sanctify caste.',
           deepInsight:
             'Ambedkar diagnoses caste not merely as a division of labor but as a graded division of laborers enforced through endogamy and śāstric sanction, demanding constitutional morality and the critique of religious authority.',
+          simpleTakeawayHi:
+            '1936 के अपने इस ऐतिहासिक भाषण में—जिसे उन्हें मंच से पढ़ने नहीं दिया गया—B. R. Ambedkar तर्क देते हैं कि अगर समाज जन्म के छोटे-छोटे दड़बों में बँटा रहे तो राजनीतिक आज़ादी बेमानी है। सच्चा लोकतंत्र केवल दिखावटी सुधारों से नहीं आता, बल्कि उन धर्मशास्त्रों की सत्ता को नकारने से आता है जो जाति को पवित्र ठहराते हैं।',
+          deepInsightHi:
+            'Ambedkar विश्लेषण करते हैं कि जाति सिर्फ division of labor नहीं, बल्कि श्रमिकों का जन्म-आधारित बँटवारा (division of laborers) है जो endogamy और śāstric मान्यता से टिकी है। वे constitutional morality और धार्मिक सत्ता की आलोचना की मांग करते हैं।',
         },
         {
           citation: 'Ambedkar, B. R. (1992) — The Buddha and His Dhamma (Vol. 11, pp. 272–388)',
@@ -615,6 +729,10 @@ const suite: CourseStudySuite = {
             'In his final major work, Ambedkar reinterprets Buddhism as a practical path of justice in this world rather than escape from it. He highlights three pillars—prajñā (clear understanding), karuṇā (active compassion), and maitrī (friendship across all divides)—to build a moral, casteless society.',
           deepInsight:
             'Ambedkar’s Navayāna reconstruction shifts the Buddhist project from individual nirvāṇic withdrawal to collective dukkha-eradication grounded in social equality, rational inquiry, and ethical reconstruction (dhamma vs. religion).',
+          simpleTakeawayHi:
+            'अपनी अंतिम बड़ी किताब में Ambedkar Buddhism को दुनिया से भागने के रास्ते के बजाय इसी दुनिया में न्याय करने के व्यावहारिक रास्ते की तरह पढ़ते हैं। वे एक नैतिक और जाति-मुक्त समाज बनाने के लिए तीन स्तंभ रखते हैं: prajñā (सही समझ), karuṇā (सक्रिय करुणा) और maitrī (सबके बीच मैत्री)।',
+          deepInsightHi:
+            'Ambedkar का Navayāna पुनर्गठन बौद्ध परियोजना को व्यक्तिगत nirvāṇa से हटाकर सामूहिक dukkha-निवारण की ओर मोड़ता है। वे सामाजिक बराबरी, तार्किक जांच और नैतिक पुनर्निर्माण के लिए धर्म (religion) और Dhamma में स्पष्ट फर्क करते हैं।',
         },
       ],
       concepts: [
@@ -622,6 +740,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Anti-Caste Social Rationality: Jotirao Phule (`Gulamgiri`) & Sree Narayana Guru (`Jāti Mīmāṃsā`)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'आधुनिक भारतीय मुक्ति-दर्शन की शुरुआत में Jotirao Phule (’Gulamgiri’) और Sree Narayana Guru (’Jāti Mīmāṃsā’) जाति पर दो तरफ से वार करते हैं। जहाँ Purāṇas में वामन द्वारा राजा बलि को पाताल भेजने की जयजयकार होती है, वहीं Phule इस कहानी को पलटकर दिखाते हैं कि बलि राजा बराबरी के नायक थे और ब्राह्मणवादी ग्रंथों ने Śūdras व Atiśūdras पर दिमागी गुलामी थोपी।',
+          simpleDeepHi:
+            'Phule ने Satyashodhak Samaj और शिक्षा के ज़रिए Śūdra–Atiśūdra एकता बनाई और ’मानसिक गुलामी’ को भौतिक दमन से भी ज़्यादा खतरनाक बताया। दूसरी ओर Narayana Guru ने शास्त्रीय तर्क (mīmāṃsā) से साबित किया कि जैसे आम के पेड़ की एक ही जाति है वैसे ही मनुष्यत्व (manuṣyatva) ही इंसान की एकमात्र जाति है—’एक जाति, एक धर्म, एक ईश्वर’।',
           layer1_whatIsIt:
             'Opening India’s modern emancipatory philosophy, **Jotirao Phule** (*Gulamgiri*, `1873`; ed. **G. P. Deshpande 2002**) exposes Brahmanical scriptures as ideological weapons imposing **mental and social slavery (`gulamgiri`)** upon **Śūdras and Atiśūdras**, while **Sree Narayana Guru** (*Jāti Mīmāṃsā*) deploys rigorous classical logical inquiry (*mīmāṃsā*) to prove **caste (*jāti*) has zero ontological reality**—declaring **“One Caste, One Religion, One God for Humankind.”**',
           layer2_whyItMattersAndAnalogy:
@@ -639,6 +761,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Tamil Anti-Caste Modernity: Iyothee Thass (`Aloysius 2010`), P. Lakshmi Narasu (`2003`) & Periyar (`Veeramani 2005`)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'तमिल चिंतकों ने भारतीय दर्शन में दो बड़ी क्रांतियाँ कीं: Iyothee Thass और P. Lakshmi Narasu ने तार्किक Buddhism को दबे-कुचले लोगों की अपनी देसी विरासत के रूप में वापस पाया, और Periyar ने Self-Respect आंदोलन चलाया। जब colonial जनगणना में दलितों को ’Untouchable Hindus’ लिखा जाने लगा, तब Thass ने साफ इनकार किया कि हम हिंदू नहीं, बल्कि असली तमिल बौद्ध (Sakyas) हैं।',
+          simpleDeepHi:
+            'Iyothee Thass ने ’Oru Paisa Tamizhan’ पत्रिका से Veśa Brāhmaṇas की आलोचना की, और Lakshmi Narasu ने विज्ञान-संगत गैर-ईश्वरवादी Buddhism गढ़ा। वहीं Periyar ने pakuttarivu (तार्किक विवेक), नास्तिकता और स्त्रियों की बराबरी को जोड़कर समाज की हर जड़ परंपरा को सवाल के घेरे में खड़ा किया।',
           layer1_whatIsIt:
             'Tamil anti-caste thinkers forged two distinct emancipatory revolutions in Indian philosophy: **(1) Dalit-Subaltern Buddhist Self-Identification** by **Pandit Iyothee Thass** (`G. Aloysius 2010`) and **P. Lakshmi Narasu** (*Religion of Modern Buddhist*, `2003, pp. 34–66`), who reclaimed rationalist, non-theistic **Buddhism** as the indigenous anti-caste heritage of oppressed Tamils; and **(2) Periyar E. V. Ramasamy’s Self-Respect Movement** (*Collected Works*, `K. Veeramani 2005, pp. 47–120`), deploying **militant atheism, critical rationalism (*pakuttarivu*), and feminist Self-Respect marriages** to dismantle *varṇāśrama* and patriarchy altogether.',
           layer2_whyItMattersAndAnalogy:
@@ -656,6 +782,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'B. R. Ambedkar’s Revolution & Navayāna Reconstruction (`Annihilation of Caste; The Buddha and His Dhamma`)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Dr. B. R. Ambedkar अपने दोनों मुख्य ग्रंथों—’Annihilation of Caste’ और ’The Buddha and His Dhamma’—में इस पूरी आलोचनात्मक परंपरा को शिखर पर पहुँचाते हैं। वे पूछते हैं कि भारत के मजदूर मार्क्स की उम्मीद की तरह एकजुट क्यों नहीं हो सके? क्योंकि जाति सिर्फ काम का बँटवारा नहीं, बल्कि ’ऊँच-नीच के दर्जे वाली असमानता’ (graded inequality) है जहाँ हर निचली जाति के नीचे एक और जाति होती है।',
+          simpleDeepHi:
+            'Vol. 1 में Ambedkar कहते हैं कि endogamy और śāstras को तोड़े बिना जाति खत्म नहीं होगी, और वे Liberty–Equality–Fraternity को आदर्श मानते हैं। Vol. 11 में वे Navayāna Dhamma रचते हैं जो भाग्यवादी कर्मकांड को ठुकराकर सामाजिक नैतिकता और Prajñā–Karuṇā–Maitrī पर टिका एक न्यायपूर्ण समाज बनाने का रास्ता दिखाता है।',
           layer1_whatIsIt:
             'In *Annihilation of Caste* (`Vol. 1, 1979, pp. 25–96`) and *The Buddha and His Dhamma* (`Vol. 11, 1992, pp. 272–388`), **Dr. B. R. Ambedkar** carries DSE 17’s critical tradition to its culminating philosophical reconstruction: proving caste is a **hierarchical system of “graded inequality”** sanctified by religious *śāstras* that cannot be reformed politely (`requiring total annihilation of śāstric authority`), and reconstructing classical Buddhism into **`Navayāna`**—a democratic, ethical, non-fatalistic **Dhamma** rooted in **Prajñā (`understanding`), Karuṇā (`compassion`), and Maitrī (`fellowship`)** aimed at transforming the social world.',
           layer2_whyItMattersAndAnalogy:

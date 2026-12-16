@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'When you figure out a tricky jigsaw puzzle, you do not just stare at the pieces and solve it purely inside your head—you pick pieces up, rotate them with your fingers, and try fits on the table. Traditional philosophy treated the mind like an isolated computer locked inside the skull, feeding on symbols. This course introduces a major shift: embodied and enactive cognition. It shows how thinking depends on having a living body moving through a real environment. Across four units, we discover how our brains lean on tools and surroundings, how seeing is really an active skill of exploring, how even abstract math grows out of bodily metaphors, and where critics push back.',
+    simpleOverviewHi:
+      'जब आप कोई मुश्किल jigsaw puzzle सुलझाते हैं, तो आप सिर्फ टुकड़ों को घूरकर दिमाग के अंदर ही पूरा हल नहीं सोचते—आप हाथों से टुकड़ों को उठाते हैं, घुमाते हैं और मेज़ पर रखकर आज़माते हैं। पारंपरिक दर्शन मानता था कि मन खोपड़ी के अंदर बंद एक कंप्यूटर जैसा है जो केवल अमूर्त प्रतीकों से चलता है। यह कोर्स एक बड़ा बदलाव दिखाता है: **embodied and enactive cognition**—यानी सोचना एक जीवित शरीर के असली माहौल में चलने-फिरने पर टिका होता है। चार units में हम देखते हैं कि दिमाग कैसे औज़ारों और आसपास की जगह का सहारा लेता है, देखना असल में सक्रिय खोज का एक कौशल है, अमूर्त गणित भी शारीरिक रूपकों से कैसे उपजता है, और आलोचक इस दृष्टिकोण पर कहाँ सवाल उठाते हैं।',
     whatIsIt:
       '**Embodied–Enactive Cognition (`DU DSE 33`, CBCS `PHIL 428`, 4 Credits)** investigates one of the most decisive paradigm shifts in contemporary philosophy of mind and cognitive science: **Is cognition a disembodied, skull-bound computation over abstract internal symbols, or is mind constitutively rooted in living bodily autonomy, environmental scaffolding, sensorimotor exploration, and grounded conceptual simulation?** Moving systematically from **Andy Clark’s (1997, *Being There* Chs. 1–3)** action-oriented, externally scaffolded brain and **Varela, Thompson & Rosch’s (1991, *The Embodied Mind* Chs. 1 & 8)** synthesis of **enactive structural coupling**, phenomenology (**Merleau-Ponty 1962**), and **Buddhist *śūnyatā***, through **Evan Thompson’s (2011)** **Radical Embodiment** (`autopoiesis, precarious living autonomy, and the body–body problem`), the course next turns to **Enactive Perception** (**O’Regan & Noë 2001**; **Noë 2004**; **Clark 2006**), **Embodied Abstraction and Mathematics** (**Barsalou 2003**; **Núñez 2006/2008**), and finally rigorous **Disembodied & Pluralist Critiques** (**Mahon & Caramazza 2008**; **Dove 2011**).',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines the foundational break with disembodied classical cognitivism across **Andy Clark’s (`1997`, *Being There* Chs. 1–3)** action-oriented, externally scaffolded mind, **Varela, Thompson & Rosch’s (`1991`, *The Embodied Mind* Chs. 1 & 8)** enactive structural coupling and dialogue with **Husserl / Merleau-Ponty (`1962`)** and **Buddhist *śūnyatā***, and **Evan Thompson’s (`2011`)** **Radical Embodiment** (`autopoiesis, precariousness, and life–mind continuity`).',
       simpleIntro:
         'If you write a shopping list on your phone or count on your fingers, where does your thinking happen? Does it stay strictly inside your skull, or does your mind ’leak’ out into your hands, notebooks, and surroundings? This unit lays the groundwork for embodied cognition. We examine how the brain constantly offloads work onto the body and environment, how living organisms bring forth a meaningful world through ongoing interaction rather than passively copying it, and why understanding a living body’s self-maintenance changes the classic mind–body puzzle.',
+      simpleIntroHi:
+        'अगर आप अपने फोन में खरीदारी की लिस्ट लिखें या उंगलियों पर गिनती करें, तो आपका सोचना आखिर कहाँ हो रहा है? क्या वह सिर्फ खोपड़ी के अंदर बंद रहता है, या आपका मन आपके हाथों, नोटबुक और आसपास की दुनिया में "लीक" होकर फैल जाता है? यह unit **embodied cognition** की नींव रखता है: हम देखते हैं कि दिमाग कैसे शरीर और माहौल पर काम बांटता है, जीवित प्राणी कैसे अपने अनुभव से एक सार्थक दुनिया गढ़ते (**enact**) हैं, और जीवित शरीर का खुद को ज़िंदा रखने का संघर्ष पारंपरिक mind–body पहेली को कैसे बदल देता है।',
       readingGuides: [
         {
           citation: 'Clark (1997), Being There, Chs. 1–3',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Clark shows that smart behavior is not just deep inner calculation; it is a messy partnership between brain, body, and world. Just as a cook arranges ingredients on a counter so she doesn’t have to memorize every step, humans use notebooks, tools, and physical space as scaffolding that makes thinking faster and easier.',
           deepInsight:
             'Clark challenges classical GOFAI internalism with the principle of ’leaky minds’ and ’epistemic action’—bodily moves performed to simplify cognitive computation rather than execute plans already computed. By foregrounding real-time sensorimotor loops and external environmental scaffolding, he shifts explanation from central representations to dynamic brain-body-world coupling.',
+          simpleTakeawayHi:
+            'Clark दिखाते हैं कि स्मार्ट व्यवहार सिर्फ अंदरूनी गहरी गणना नहीं है, बल्कि दिमाग, शरीर और दुनिया की एक व्यावहारिक साझेदारी है। जैसे एक रसोइया सारी सामग्री काउंटर पर क्रम से सजा लेती है ताकि हर कदम रटना न पड़े, वैसे ही इंसान नोटबुक, औज़ारों और जगह को **scaffolding** की तरह इस्तेमाल कर सोचना आसान बना लेते हैं।',
+          deepInsightHi:
+            'Clark पारंपरिक GOFAI के अंदरूनी मॉडल को "**leaky minds**" और **epistemic action** के सिद्धांत से चुनौती देते हैं—यानी वे शारीरिक हरकतें जो पहले से सोची योजना लागू करने के बजाय सोचने की गणना को ही आसान बनाने के लिए की जाती हैं। वे स्थिर प्रतिनिधित्व के बजाय brain-body-world के जीवंत तालमेल (coupling) को केंद्र में रखते हैं।',
         },
         {
           citation: 'Varela, Thompson & Rosch (1991), The Embodied Mind, Chs. 1 & 8',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Rather than treating the brain like a camera snapping pictures of a pre-made world, these authors argue that creatures and environments shape each other together. Like a trail appearing only because people keep walking on the grass, perception and meaning are ’enacted’ through living activity—an idea they connect to Buddhist non-self insights.',
           deepInsight:
             'Varela, Thompson, and Rosch introduce ’enaction’ via biological structural coupling, rejecting both objectivist realism and subjectivist idealism. Drawing on Merleau-Ponty and Madhyamaka Buddhism (sunyata, emptiness of intrinsic essence), they argue cognition lacks an absolute inner or outer ground, emerging relationally from embodied history.',
+          simpleTakeawayHi:
+            'दिमाग को पहले से बनी दुनिया की तस्वीर खींचने वाला कैमरा मानने के बजाय, ये लेखक तर्क देते हैं कि प्राणी और पर्यावरण एक-दूसरे को साथ मिलकर आकार देते हैं। जैसे घास पर चलने से ही पगडंडी बनती है, वैसे ही अनुभव और अर्थ जीवित गतिविधि से "**enacted**" होते हैं—जिसकी तुलना वे बौद्ध धर्म के शून्यता और अनत्ता विचार से करते हैं।',
+          deepInsightHi:
+            'Varela, Thompson और Rosch जैविक **structural coupling** के ज़रिए **enaction** पेश करते हैं, जो objectivist realism और subjectivist idealism दोनों को नकारता है। Merleau-Ponty और Madhyamaka बौद्ध दर्शन (**śūnyatā**, स्वतंत्र सार का अभाव) के सहारे वे तर्क देते हैं कि संज्ञान की कोई स्थायी बाहरी या भीतरी जड़ नहीं बल्कि संबंधपरक ऐतिहासिक प्रक्रिया है।',
         },
         {
           citation: 'Thompson (2011), Radical Embodiment',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'Thompson argues that mind is not merely housed in a body like a driver in a car; mental life grows out of the very struggle of a living body to keep itself alive. Because organisms must constantly feed, protect, and rebuild themselves, everything they notice automatically matters to them—giving rise to feeling and meaning.',
           deepInsight:
             'Thompson distinguishes mild embodiment (bodily formatting of representations) from radical embodiment rooted in autopoiesis—self-producing biological organization under precarious conditions. He reframes the classic mind-body problem into Hanna and Thompson’s ’body-body problem’: how lived, feeling subjectivity relates to the physical, self-organizing living organism.',
+          simpleTakeawayHi:
+            'Thompson का कहना है कि मन शरीर में किसी कार के ड्राइवर की तरह सिर्फ बैठा नहीं है, बल्कि मानसिक जीवन खुद एक जीवित शरीर के ज़िंदा बने रहने के संघर्ष से पैदा होता है। चूंकि हर जीव को लगातार खाना जुटाना, खुद को बचाना और बनाना होता है, इसलिए वह जो कुछ भी महसूस करता है वह अपने आप उसके लिए मायने रखता है—और यहीं से भावना व अर्थ जन्म लेते हैं।',
+          deepInsightHi:
+            'Thompson सतही embodiment और **autopoiesis** (अस्थिर परिस्थितियों में खुद को लगातार निर्मित करने वाले जैविक संगठन) पर आधारित **radical embodiment** में अंतर करते हैं। वे पुराने mind–body problem को बदलकर Hanna और Thompson का "**body–body problem**" बनाते हैं: कि कैसे जीवंत, महसूस करने वाली देह (Leib) स्व-संगठित भौतिक जीव से जुड़ी है।',
         },
       ],
       concepts: [
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Clark (1997 Chs. 1–3): The Leaky Mind, Epistemic Action & Scaffolding',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Andy Clark (1997) अपनी किताब *Being There* में कहते हैं कि दिमाग का विकास अंदर बैठकर दुनिया का भारी-भरकम नक्शा बनाने (SMPA मॉडल) के लिए नहीं हुआ, बल्कि वह शरीर और दुनिया के साथ मिलकर तुरंत काम करने वाला "**Leaky Mind**" है। जैसे Tetris खेलते वक्त खिलाड़ी मन के अंदर आकृति घुमाने की धीमी कल्पना करने के बजाय तुरंत बटन दबाकर स्क्रीन पर घुमाकर देख लेते हैं—इस शारीरिक हरकत को **epistemic action** कहते हैं।',
+          simpleDeepHi:
+            'Clark **007 Principle** देते हैं कि दिमाग अपने भीतर तभी जानकारी रखता है जब वह बाहरी दुनिया में तुरंत उपलब्ध न हो, और इसके लिए **action-oriented representations** तथा **external scaffolding** (जैसे कागज़-पेन, Scrabble की टाइलें या चींटियों की **stigmergy**) का इस्तेमाल करता है। इस तरह सोचना केवल दिमाग के अंदर नहीं बल्कि brain–body–world की साझेदारी में होता है।',
           layer1_whatIsIt:
             'In *Being There: Putting Brain, Body, and World Together Again* (**1997, Chs. 1–3**), **Andy Clark** argues that biological brains did not evolve to build detached, encyclopedic inner models of the world (`classical "Sense–Model–Plan–Act" cognitivism`), but to serve as **opportunistic, real-time control engines** that leak outward into bodily motion and physical/social **scaffolding** via **action-oriented representations** and **epistemic actions**.',
           layer2_whyItMattersAndAnalogy:
@@ -107,6 +127,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Varela, Thompson & Rosch (1991 Chs. 1 & 8): Enaction, Structural Coupling & Śūnyatā',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Francisco Varela, Evan Thompson और Eleanor Rosch (1991) अपने सिद्धांत **Enaction** को Antonio Machado की पंक्ति से समझाते हैं: "मुसाफिर, रास्ता तुम्हारे कदमों के निशान ही हैं; पहले से कोई रास्ता नहीं है, चलते-चलते ही रास्ता बनता है।" जैसे "लाल" रंग न तो पूरी तरह बाहरी वस्तु में पैक होकर पड़ा है और न ही सिर्फ दिमाग की मनगढ़ंत कल्पना है—बल्कि आंख, प्रकाश और जीवित अनुभव के मिलन से पैदा होता है।',
+          simpleDeepHi:
+            'वे **Fundamental Circularity** (हम अपने ही जीवंत अनुभव से मन का विज्ञान पढ़ते हैं) से शुरू करते हुए objectivism और subjectivism के बीच एक **Middle Way** बनाते हैं। जीव और पर्यावरण के बीच लंबे समय के **structural coupling** को वे Madhyamaka बौद्ध धर्म के **Śūnyatā** (groundlessness—कि किसी भी चीज़ का स्वतंत्र, अकेला स्वभाव नहीं) से जोड़ते हैं।',
           layer1_whatIsIt:
             'In *The Embodied Mind* (**1991, Chs. 1 & 8**), **Francisco Varela, Evan Thompson, and Eleanor Rosch** coin **Enaction** (`Enactivism`): cognition is neither the passive mirroring of a pre-given objective world (`realism/objectivism`) nor the arbitrary inner projection of a pre-given mind (`idealism/subjectivism`), but the **co-emergent *bringing forth of a world*** through **sensorimotor structural coupling**—bridging **continental phenomenology (`Husserl, Merleau-Ponty 1962`)** with **Buddhist *Madhyamaka* philosophy (`śūnyatā` / groundlessness)**.',
           layer2_whyItMattersAndAnalogy:
@@ -124,6 +148,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Thompson (2011): Radical Embodiment, Autopoietic Precariousness & the Body–Body Problem',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Evan Thompson (2011) सामान्य embodiment और **Radical Embodiment** में बड़ा फर्क करते हैं। अगर आप एक कंप्यूटर या रोबोट का प्लग निकाल दें, तो उसके पुर्जे सालों तक ज्यों के त्यों रखे रहेंगे; लेकिन एक जीवित कोशिका से भोजन-ऊर्जा काट दें, तो वह तुरंत नष्ट हो जाती है! इसी खुद को लगातार बनाने और बचाने की प्रक्रिया (**autopoiesis** और **precariousness**) से असली अर्थ और समझ (**sense-making**) पैदा होती है।',
+          simpleDeepHi:
+            'Thompson दिखाते हैं कि एक जीव अपने अंदर **operational closure** के ज़रिए खुद अपनी सीमा (membrane) और घटक पैदा करता है, जिससे बाहरी दुनिया उसके लिए तटस्थ नहीं बल्कि जीवित रहने का प्रश्न बन जाती है। इससे Descartes का पुराना *Mind–Body Problem* हटकर phenomenological **Body–Body Problem** बन जाता है—कि अनुभूत जीवंत देह (*Leib*) और भौतिक जीवित शरीर कैसे एक हैं।',
           layer1_whatIsIt:
             'In *"Radical Embodiment"* (**2011**), **Evan Thompson** sharpens the divide between *weak/conservative functionalist embodiment* (`treating the body merely as an input–output periphery or computational prop`) and **Radical Embodiment**: cognition is constitutively rooted in **autonomous, precarious, self-producing (`autopoietic`) living organization**, dissolving the classical **mind–body problem** into the **body–body problem** (`how lived phenomenal body relates to the living autopoietic organism`).',
           layer2_whyItMattersAndAnalogy:
@@ -229,6 +257,8 @@ const suite: CourseStudySuite = {
         'Develops the **Sensorimotor Contingency (`SMC`) theory of vision and perceptual consciousness** (**O’Regan & Noë 2001**), **Alva Noë’s (`2004`, *Action in Perception*)** enactive treatment of **perceptual presence and constancy**, and **Andy Clark’s (`2006`, *Psyche*)** three empirical-neuroscientific challenges (`ventral/dorsal visual dissociation, fine-grained motor sensitivity, and internal representation`).',
       simpleIntro:
         'Open your eyes and look around a room: everything feels crisp and complete, yet your eyes only focus sharply on a tiny spot at a time and blink every few seconds. How can seeing feel so effortless and full? This unit explores the ’enactive’ view of perception. Instead of building a detailed 3D movie inside your head, maybe seeing is more like feeling a bottle in the dark with your fingertips—an active skill of knowing how sights change whenever you turn your head or move your eyes. We also examine sharp objections to this daring idea.',
+      simpleIntroHi:
+        'अपनी आंखें खोलकर कमरे के चारों ओर देखिए: सब कुछ एकदम साफ और पूरा दिखता है, जबकि आपकी आंखें एक बार में सिर्फ एक छोटे-से बिंदु पर फोकस करती हैं और हर कुछ सेकंड में पलक झपकाती हैं। फिर भी देखना इतना सहज और पूरा क्यों लगता है? इस unit में हम **enactive perception** को समझते हैं: दिमाग के भीतर कोई 3D फिल्म बनाने के बजाय, शायद देखना अंधेरे में उंगलियों से किसी बोतल को टटोलने जैसा एक सक्रिय कौशल है—यह जानना कि सिर या आंख हिलाने पर दृश्य कैसे बदलता है, और इस दिलचस्प विचार पर उठने वाली तीखी आपत्तियों को भी परखते हैं।',
       readingGuides: [
         {
           citation: 'O’Regan & Noë (2001); Noë (2004); Clark (2006)',
@@ -236,6 +266,10 @@ const suite: CourseStudySuite = {
             'O’Regan and Noë compare vision to tapping a cane: you don’t need a full inner picture because the world itself sits right there as outside memory, ready whenever you glance. Noë adds that we experience whole objects because we tacitly know how they shift as we move. Clark challenges whether sensorimotor skills alone explain every visual feeling.',
           deepInsight:
             'O’Regan and Noë ground perceptual awareness in mastery of sensorimotor contingencies (SMCs)—lawful ways sensory input co-varies with bodily movement—explaining change blindness and perceptual presence. Noë generalizes this to perceptual constancy, while Clark’s ’Vision as Dance?’ presses three objections regarding offline imagery, subtle neural bottlenecks, and subpersonal representation.',
+          simpleTakeawayHi:
+            'O’Regan और Noë देखने की तुलना छड़ी से रास्ता टटोलने से करते हैं: आपको दिमाग के अंदर पूरी तस्वीर रटने की ज़रूरत नहीं क्योंकि दुनिया खुद बाहर "outside memory" की तरह मौजूद है, जिसे आप नज़र घुमाते ही देख सकते हैं। Noë जोड़ते हैं कि हमें आधी छिपी चीजें भी पूरी इसलिए लगती हैं क्योंकि हम जानते हैं कि हिलने पर वे कैसे दिखेंगी, जबकि Clark सवाल उठाते हैं कि क्या केवल हरकत का कौशल हर दृश्य अनुभव को समझा सकता है।',
+          deepInsightHi:
+            'O’Regan और Noë दृश्य जागरूकता को **sensorimotor contingencies (SMCs)**—यानी शारीरिक गति के साथ संवेदी इनपुट के नियमबद्ध बदलाव—के कौशल पर आधारित करते हैं, जिससे change blindness और perceptual presence समझ आती है। Noë इसे perceptual constancy तक बढ़ाते हैं, जबकि Clark का "Vision as Dance?" दो दृश्य धाराओं (dorsal vs. ventral) के विभाजन और आंतरिक प्रतिनिधित्व की ज़रूरत पर तीन सख्त आपत्तियां रखता है।',
         },
       ],
       concepts: [
@@ -243,6 +277,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'O’Regan & Noë (2001): Sensorimotor Contingencies (`SMCs`) & World as Outside Memory',
           tier: 'Basic',
+          simpleBasicsHi:
+            'J. Kevin O’Regan और Alva Noë (2001) कहते हैं कि देखना दिमाग के अंदर कोई हाई-डेफिनिशन फोटो खींचना नहीं, बल्कि **Sensorimotor Contingencies (SMCs)** के नियमों की व्यावहारिक महारत है। जैसे एक नेत्रहीन व्यक्ति सफेद छड़ी टकराते समय फुटपाथ को अपनी हथेली के भीतर नहीं बल्कि **छड़ी की नोक पर** महसूस करता है, वैसे ही हम आंखों को हिलाकर बाहर की दुनिया (**World as Outside Memory**) को सीधे तलाशते हैं।',
+          simpleDeepHi:
+            'इनके अनुसार देखना, सुनना और छूना किसी रहस्यमयी "विजुअल न्यूरॉन जादू" की वजह से अलग नहीं हैं, बल्कि उनके **SMCs** अलग हैं (जैसे पलक झपकने से दृश्य गायब होता है, आंख घुमाने से छवि सरकती है)। यही सिद्धांत **Change Blindness** जैसे प्रयोगों को समझाता है: चूंकि हम अंदर फोटो सहेजकर नहीं रखते, इसलिए जहां हमारा सक्रिय ध्यान नहीं होता वहां हुए बड़े बदलाव भी हम नहीं देख पाते।',
           layer1_whatIsIt:
             'In *"A Sensorimotor Approach to Vision and Visual Consciousness"* (*Behavioral and Brain Sciences*, **2001**), **J. Kevin O’Regan and Alva Noë** argue that **seeing is not building an internal high-definition photograph in the brain**; rather, visual experience is a **mode of active exploration** constituted by practical **mastery of the laws of sensorimotor contingencies (`SMCs`)**—the systematic ways sensory inputs change as we move our eyes, head, and body.',
           layer2_whyItMattersAndAnalogy:
@@ -260,6 +298,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Noë (2004): Enactive Perceptual Presence & Perceptual Constancy',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Alva Noë (2004) अपने *Action in Perception* में दो पहेलियां सुलझाते हैं: सामने से मेज़ पर रखे टमाटर का सिर्फ अगला हिस्सा ही दिखता है, फिर भी वह हमें एक चपटे लाल टुकड़े के बजाय **पूरा गोल टमाटर** क्यों लगता है (**Perceptual Presence**)? और तिरछी रखी गोल प्लेट अंडाकार दिखने के बावजूद हमें गोल ही क्यों महसूस होती है (**Perceptual Constancy**)? क्योंकि हमें व्यावहारिक रूप से पता होता है कि अगर हम घूमकर देखें, तो छिपा हिस्सा तुरंत दिख जाएगा।',
+          simpleDeepHi:
+            'Noë के अनुसार यह उपस्थिति किसी काल्पनिक "mental fill-in" से नहीं बल्कि **virtual sensorimotor access** से आती है—यानी वास्तविक दृश्य के साथ संभावित हरकत से मिलने वाले बदलावों की समझ। इसी तरह **relational P-properties** (परिप्रेक्ष्य के गुण) और वस्तु के असली आकार के बीच का नियमबद्ध संबंध हमें बदलते कोणों के बावजूद वस्तु की स्थिरता (constancy) का अनुभव कराता है।',
           layer1_whatIsIt:
             'In *Action in Perception* (**2004**), **Alva Noë** extends sensorimotor enactivism to solve the **Problem of Perceptual Presence** (`why hidden backs of tomatoes or occluded cats feel visually present`) and **Perceptual Constancy** (`why a tilted circular dinner plate looks both elliptical in perspective and genuinely round`): perceptual presence is **virtual, skillful accessibility** grounded in **implicit sensorimotor understanding**, not internal mental painting.',
           layer2_whyItMattersAndAnalogy:
@@ -277,6 +319,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Clark (2006): “Vision as Dance?” & Three Challenges for Sensorimotor Theory',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Andy Clark (2006) O’Regan और Noë के सिद्धांत की सहानुभूति के साथ कड़ी परीक्षा लेते हैं और पूछते हैं कि क्या कमजोर SMC (कि हरकत जानकारी जुटाने में मदद करती है) से आगे बढ़कर कट्टर दावा सही है? जैसे **Patient D.F.** (जिसका ventral stream क्षतिग्रस्त था) यह नहीं बता सकती कि सामने की डाक-पेटी का छेद खड़ा है या आड़ा, लेकिन उसका हाथ चिट्ठी डालते वक्त बिल्कुल सही कोण पर मुड़ जाता है!',
+          simpleDeepHi:
+            'Clark तीन बड़ी चुनौतियां रखते हैं: (1) **Dorsal (action) बनाम Ventral (conscious perception)** धाराओं का अलग होना (जैसे D.F. और Ebbinghaus भ्रम में दिखता है); (2) हर सूक्ष्म मोटर हरकत सचेत अनुभव का हिस्सा नहीं होती; और (3) इस वजह से सचेत दृश्य के लिए **ventral stream** में कुछ आंतरिक प्रतिनिधित्व (representations) ज़रूरी लगते हैं।',
           layer1_whatIsIt:
             'In *"Vision as Dance? Three Challenges for Sensorimotor Contingency"* (*Psyche*, **2006**, 12: 22–43; see also *"Challenges for Sensorimotor Theory"*), **Andy Clark** sympathetically probes **O’Regan & Noë’s** sensorimotor enactivism by distinguishing **weak SMC theory** (`motor loops help gather information`) from **strong SMC actionism** (`visual experience IS exercise of SMC mastery`)—pressing **three decisive challenges**, led by **Milner & Goodale’s Ventral/Dorsal two-visual-streams dissociation**.',
           layer2_whyItMattersAndAnalogy:
@@ -381,6 +427,8 @@ const suite: CourseStudySuite = {
         'Tests whether embodied cognition can scale upward from sensorimotor perception (`Unit 2`) to **abstract concepts and formal mathematics** via **Lawrence Barsalou’s (`2003`)** **Abstraction in Perceptual Symbol Systems (`PSS`)** and **Rafael Núñez’s (`2006/2008`)** **Embodied Mathematics** (`image schemas, conceptual metaphors, fictive motion, gesture, and the Basic Metaphor of Infinity`), alongside **Dreyfus (`2002`)** and **Chemero (`2009`)**.',
       simpleIntro:
         'Using our hands makes sense when we catch a ball or peel an orange—but what about purely abstract thoughts like ’justice,’ ’democracy,’ or ’infinity’? Surely math and concepts happen far away from muscles and senses? This unit challenges that assumption. We explore how the brain may understand abstract ideas by running quiet, miniature replays of past sights, sounds, and movements, and how mathematicians rely on everyday bodily experiences—like walking along a path or stacking objects—to invent concepts like negative numbers and infinite sets.',
+      simpleIntroHi:
+        'किसी गेंद को पकड़ते या संतरा छीलते समय शरीर के इस्तेमाल की बात समझ में आती है—लेकिन "न्याय", "लोकतंत्र" या "अनंत (infinity)" जैसे बिल्कुल अमूर्त विचारों के बारे में क्या? क्या गणित और अमूर्त अवधारणाएं मांसपेशियों और इंद्रियों से कोसों दूर खोपड़ी में होती हैं? यह unit उस मान्यता को तोड़ता है: हम देखते हैं कि दिमाग किस तरह पुराने दृश्यों और हरकतों का हल्का replay चलाकर अमूर्त विचार समझता है, और गणितज्ञ रोज़मर्रा के शारीरिक अनुभवों—जैसे रास्ते पर चलने या डिब्बों में चीजें रखने—से नकारात्मक संख्याओं और अनंत समुच्चयों (infinite sets) की रचना कैसे करते हैं।',
       readingGuides: [
         {
           citation: 'Barsalou (2003); Núñez (2006/2008)',
@@ -388,6 +436,10 @@ const suite: CourseStudySuite = {
             'Barsalou argues that concepts are not dry dictionary definitions stored in the brain; thinking about a ’chair’ lightly reactivates the feel of sitting and seeing wood. Núñez shows that even pure mathematics grows from bodily metaphors and hand gestures—like imagining numbers as steps along a path or stretching a repeating task toward infinity.',
           deepInsight:
             'Barsalou’s Perceptual Symbol Systems (PSS) accounts for abstraction, property verification, and conceptual combination via multimodal neural simulators rather than amodal symbol manipulation. Núñez extends Lakoff and Núñez’s conceptual metaphor framework to mathematics, introducing the Basic Metaphor of Infinity (BMI) while testing radical anti-representationalist boundaries.',
+          simpleTakeawayHi:
+            'Barsalou तर्क देते हैं कि अवधारणाएं दिमाग में रखी शब्दकोश की सूखी परिभाषाएं नहीं हैं; "कुर्सी" सोचने पर बैठने का एहसास और लकड़ी देखने का अनुभव हल्के से फिर सक्रिय हो जाता है। Núñez दिखाते हैं कि शुद्ध गणित भी शारीरिक रूपकों और हाथों के इशारों से बढ़ता है—जैसे संख्याओं को रास्ते के कदमों की तरह समझना या किसी दोहराए जाने वाले काम को अनंत की ओर खींचना।',
+          deepInsightHi:
+            'Barsalou का **Perceptual Symbol Systems (PSS)** अमूर्त symbol के बजाय **multimodal neural simulators** के माध्यम से abstraction, गुणों की जांच और नए विचारों के मेल की व्याख्या करता है। Núñez Lakoff के साथ दिए अपने conceptual metaphor मॉडल को गणित तक बढ़ाते हैं, **Basic Metaphor of Infinity (BMI)** पेश करते हैं, और साथ ही अतिवादी anti-representationalism की सीमाओं को भी परखते हैं।',
         },
       ],
       concepts: [
@@ -395,6 +447,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Barsalou (2003): Abstraction in Perceptual Symbol Systems (`PSS`)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Lawrence W. Barsalou (2003) इस पुरानी जिद को तोड़ते हैं कि अमूर्त सोच के लिए संवेदनाओं से कटे "amodal symbols" चाहिए। आलोचक मज़ाक में कहते थे कि अगर "CHAIR" सोचना सिर्फ दादी की लाल कुर्सी की तस्वीर याद करना है, तो आप "फर्नीचर" या "सभी कुर्सियां" कैसे सोचेंगे? Barsalou के **Perceptual Symbol Systems (PSS)** में दिमाग एक तस्वीर नहीं रखता, बल्कि कई अनुभवों से बना एक लचीला **multimodal simulator** चलाता है।',
+          simpleDeepHi:
+            'Barsalou PSS में तीन तरह के **Abstraction** दिखाते हैं: (1) **Type–Token binding** (किसी सामान्य simulator को सामने दिखती खास कुर्सी से जोड़ना), (2) **Schematic extraction** (अनगिनत अनुभवों से बार-बार आने वाले मुख्य ढांचे को छांटना), और (3) **Situated conceptualizations**, जो संवेदी-मोटर-आंतरिक प्रणालियों के भीतर ही जटिल और अमूर्त चिंतन संभव बना देते हैं।',
           layer1_whatIsIt:
             'In *"Abstraction in Perceptual Symbol Systems"* (*Philosophical Transactions of the Royal Society B*, **2003**), **Lawrence W. Barsalou** refutes the classical dogma that **conceptual abstraction requires amodal symbols** (`arbitrary Mentalese lists divorced from perception`): he shows how **modal sensorimotor simulators** achieve **categorical knowledge, schematic compression, and flexible generalization** natively inside perceptual-motor neural systems via **situated conceptualizations**.',
           layer2_whyItMattersAndAnalogy:
@@ -412,6 +468,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Núñez (2006/2008): Embodied Mathematics — Image Schemas, Metaphors & Gesture',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Rafael E. Núñez (2006/2008) न तो यह मानते हैं कि संख्याएं किसी स्वर्गीय लोक में तैरती हैं (**Platonism**), और न यह कि गणित सिर्फ बिना मतलब के चिन्ह खिसकाना है। कभी कैलकुलस के प्रोफेसर को सुनिए: "जैसे-जैसे x शून्य के करीब **जाता है**, वक्र ऊपर **चढ़ता है** और सीमा को **कूदता है**!"—असली संख्याएं चलती या कूदती नहीं हैं, बल्कि हमारा शरीर **Fictive Motion** और हाथों के इशारों से उन्हें गढ़ता है।',
+          simpleDeepHi:
+            'Núñez गणित की संज्ञानात्मक नींव चार परतों में रखते हैं: जन्मजात **subitizing** (1–4 तक तुरंत पहचानना), पूर्व-भाषायी स्थानिक **image schemas** (जैसे Container या Source–Path–Goal), **conceptual metaphors** (जैसे अंकगणित को वस्तुएं इकट्ठा करने या रास्ते पर चलने की तरह समझना), और बोलने वाले के स्वाभाविक हाथ के **gestures**, जो अमूर्त अवधारणाओं की शारीरिक जड़ साबित करते हैं।',
           layer1_whatIsIt:
             'In *"Embodied Mathematics"* (**2006/2008**, building with George Lakoff in *Where Mathematics Comes From*), **Rafael E. Núñez** rejects both **Mathematical Platonism** (`numbers floating in a transcendent realm`) and **disembodied formalist symbol-pushing**: human mathematics—from basic counting to calculus—is built systematically from **bodily image schemas**, **cross-domain conceptual metaphors**, **fictive motion**, and **spontaneous mathematical gesture**.',
           layer2_whyItMattersAndAnalogy:
@@ -429,6 +489,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Núñez’s Basic Metaphor of Infinity (`BMI`) & Radical Anti-Representationalist Limits',
           tier: 'Expert',
+          simpleBasicsHi:
+            '80 साल जीने वाला एक सीमित नश्वर दिमाग भला **"सभी प्राकृतिक संख्याओं के पूरे अनंत समुच्चय (ℵ₀)"** को एक पूर्ण इकाई के रूप में कैसे समझ सकता है? आप कभी गिनकर अनंत तक तो पहुंच नहीं सकते! Núñez बताते हैं कि हम यह **Basic Metaphor of Infinity (BMI)** के ज़रिए करते हैं—किसी खत्म होने वाले काम (शुरू → कदम → अंतिम मंजिल) के विचार को खींचकर कभी न खत्म होने वाली प्रक्रिया पर लागू कर देते हैं।',
+          simpleDeepHi:
+            'BMI में एक समाप्त होने वाली प्रक्रिया का "अंतिम परिणामी बिंदु" एक अनंत प्रक्रिया के ऊपर प्रोजेक्ट किया जाता है, जिससे **potential infinity** (चलती गिनती) बदलकर **actual infinity (`∞`, `ℵ₀`, limits)** बन जाती है। साथ ही, Suggested Readings में यह **Chemero/Dreyfus** के कट्टर anti-representationalism के बीच की बहस से जुड़ता है कि क्या इतना जटिल चिंतन बिना किसी मानसिक मॉडल के संभव है।',
           layer1_whatIsIt:
             'Extending embodied grounding to the utmost abstract frontier, **Núñez (2006/2008)** explains how finite embodied humans rigorously conceptualize **actual infinity (`∞`)**, **infinite series limits**, and **Cantor’s transfinite sets (`ℵ₀`)** via the **Basic Metaphor of Infinity (`BMI`)**—a conceptual mechanism projecting the **completed end-state of a bounded process** onto an **unending iterative process**—while raising deep questions about whether **Barsalou/Núñez’s representational embodiment** clashes with **Chemero’s (`2009`) & Dreyfus’s (`2002`) radical non-representationalism**.',
           layer2_whyItMattersAndAnalogy:
@@ -533,6 +597,8 @@ const suite: CourseStudySuite = {
         'Critically interrogates the empirical and philosophical limits of strong embodiment via **Bradford Z. Mahon & Alfonso Caramazza’s (`2008`)** neuropsychological critique (`secondary spreading activation vs. constitutive embodiment` and **Grounding by Interaction**) and **Guy Dove’s (`2011`)** **Representational Pluralism** (`combining embodied modal simulation with dis-embodied amodal/linguistic symbols`), integrated with **Kiverstein & Miller (`2015`)**, **Prinz (`2008`)**, **Chemero (`2009`)**, and **Garzón & Keijzer (`2011`)**.',
       simpleIntro:
         'Once an exciting idea catches on, good philosophers ask: has it gone too far? Sure, picking up a hammer wakes up motor areas in your brain—but does that prove your concept of a hammer actually consists in muscle movements, or do brain areas simply chatter with one another? This final unit examines tough criticisms of embodied cognition. We look at arguments that abstract symbols still play a vital role alongside bodily feelings, how language itself acts as an external tool we think with, and whether pure bodily interaction can ever explain conscious awareness by itself.',
+      simpleIntroHi:
+        'जब कोई नया विचार लोकप्रिय हो जाता है, तो अच्छे दार्शनिक पूछते हैं: क्या यह दावा ज़रूरत से ज़्यादा आगे बढ़ गया है? बेशक "हथौड़ा" शब्द सुनकर दिमाग के मोटर हिस्से जाग जाते हैं—लेकिन क्या इससे साबित होता है कि हथौड़े का विचार खुद मांसपेशियों की हरकत से बना है, या दिमाग के अलग हिस्से बस आपस में संदेश भेज रहे हैं? इस आखिरी unit में हम **embodied cognition** की कड़ी आलोचनाएं पढ़ते हैं: कि अमूर्त प्रतीक अभी भी ज़रूरी भूमिका निभाते हैं, भाषा खुद एक "dis-embodied" औज़ार की तरह काम करती है, और क्या केवल शारीरिक तालमेल चेतना को समझा सकता है।',
       readingGuides: [
         {
           citation: 'Mahon & Caramazza (2008); Dove (2011)',
@@ -540,6 +606,10 @@ const suite: CourseStudySuite = {
             'Mahon and Caramazza argue that motor areas lighting up when we read ’kick’ doesn’t prove thinking is bodily—just as smelling baking bread makes your mouth water, an abstract idea may simply trigger nearby movement areas. Dove suggests a middle path: our minds use both bodily experiences and abstract, language-based symbols together.',
           deepInsight:
             'Mahon and Caramazza advance the ’spreading activation’ critique, proposing ’grounding by interaction’ where abstract conceptual content remains distinct from downstream sensorimotor resonance. Dove defends representational pluralism, arguing that natural language supplies ’dis-embodied’ symbolic media essential for abstract thought, bridging classical and embodied paradigms.',
+          simpleTakeawayHi:
+            'Mahon और Caramazza तर्क देते हैं कि "kick" पढ़ते समय मोटर हिस्सों का चमकना यह साबित नहीं करता कि सोचना शारीरिक है—जैसे पकती ब्रेड की खुशबू से मुंह में पानी आ जाए, वैसे ही एक अमूर्त विचार बस बगल के मोटर हिस्से को जगा सकता है। Guy Dove एक बीच का रास्ता सुझाते हैं: हमारा मन शारीरिक अनुभवों और भाषा पर आधारित अमूर्त प्रतीकों दोनों का साथ मिलकर उपयोग करता है।',
+          deepInsightHi:
+            'Mahon और Caramazza **spreading activation** की आलोचना रखते हैं और **grounding by interaction** का प्रस्ताव देते हैं जहाँ अमूर्त वैचारिक सामग्री संवेदी-मोटर गूंज से अलग रहती है। वहीं Dove **representational pluralism** का बचाव करते हैं और दिखाते हैं कि प्राकृतिक भाषा हमें "**dis-embodied**" प्रतीकात्मक माध्यम देती है जो अमूर्त विचारों के लिए अनिवार्य है और दोनों धाराओं को जोड़ती है।',
         },
       ],
       concepts: [
@@ -547,6 +617,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Mahon & Caramazza (2008): Spreading Activation Critique & Grounding by Interaction',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Bradford Z. Mahon और Alfonso Caramazza (2008) fMRI स्कैन से मिलने वाले सबूतों पर बड़ा सवाल उठाते हैं। मान लीजिए "लात मारना" (**kick**) शब्द पढ़ने पर दिमाग के पैर हिलाने वाले हिस्से में गतिविधि दिखे—क्या इसका मतलब यह है कि "लात" का अर्थ ही पैर हिलाना है? वे कहते हैं कि ऐसा **spreading activation** से हो सकता है: पहले एक अमूर्त विचार सक्रिय होता है और फिर उससे जुड़ा मोटर हिस्सा भी चमक उठता है (जैसे भूखे न होने पर भी खाने का ज़िक्र सुनकर लार टपकना)।',
+          simpleDeepHi:
+            'इसके सबूत में वे **Apraxia** के मरीजों को दिखाते हैं जो औज़ार चलाने की शारीरिक क्षमता खो देने के बावजूद उस औज़ार के अर्थ और नाम को बिल्कुल सही पहचानते हैं। इसलिए वे **Grounding by Interaction** सुझाते हैं: अवधारणा का मूल हिस्सा अमूर्त (amodal) हो सकता है, जिसे इंद्रियों और हरकतों का अनुभव समृद्ध बनाता है।',
           layer1_whatIsIt:
             'In *"A Critical Look at Embodied Cognition"* (*Journal of Physiology – Paris*, **2008**, 102: 59–70), **Bradford Z. Mahon and Alfonso Caramazza** challenge the empirical foundation of neuro-embodiment: observing motor or sensory cortex activation during word/concept processing (`fMRI/behavioral priming`) **does not prove concepts are constitutively embodied**—it can equally reflect **secondary spreading activation** cascading downward *after* an **amodal, disembodied concept** has already been accessed (**Grounding by Interaction**).',
           layer2_whyItMattersAndAnalogy:
@@ -564,6 +638,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Dove (2011): Representational Pluralism & “Dis-embodied” Linguistic Symbols',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Guy Dove (2011) एक व्यावहारिक मध्य मार्ग—**Representational Pluralism**—देते हैं। किसी "लाल सेब" या "हथौड़े" के लिए शारीरिक अनुभव की कल्पना करना आसान है, लेकिन "लोकतंत्र", "न्याय", "अभाज्य संख्या" या "नहीं (not)" जैसे शब्दों के लिए केवल मांसपेशियों का replay काफी नहीं होता! इसलिए हमें एक साथ दोनों तरह के मानसिक साधनों की ज़रूरत पड़ती है।',
+          simpleDeepHi:
+            'Dove जानबूझकर **dis-embodied** शब्द में हाइफन लगाते हैं ताकि इसे किसी हवा में तैरती पुरानी कार्टेशियन या Fodor की भाषा (Mentalese) न समझ लिया जाए। उनका मतलब है कि प्राकृतिक भाषा के प्रतीक सीखे तो शारीरिक और सामाजिक अनुभवों से ही जाते हैं, लेकिन एक बार सीखने के बाद वे amodal प्रारूप में काम करके हमें शुद्ध अमूर्त चिंतन की अद्भुत ताकत देते हैं।',
           layer1_whatIsIt:
             'In *"On the Need for Embodied and Dis-embodied Cognition"* (*Frontiers in Psychology / Cognition*, **2011**, 1: 242, pp. 1–13), **Guy Dove** defends **Representational Pluralism**: while concrete cognition genuinely relies on **embodied modal simulations** (`Barsalou`), human mastery of abstract thought (`justice, democracy, negation, prime numbers`) also requires **“dis-embodied” representations**—defined precisely as **amodal, arbitrary symbolic tokens** acquired through **embodied natural language**.',
           layer2_whyItMattersAndAnalogy:
@@ -581,6 +659,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Radical Embodied Neuroscience (`Kiverstein & Miller 2015`) & Consciousness Limits (`Prinz 2008`)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Unit 4 की **Suggested Readings** पूरी बहस को एक व्यापक स्पेक्ट्रम में रखती हैं: Julian Kiverstein और Mark Miller (2015) कहते हैं कि Barsalou और Mahon दोनों दिमाग के अलग-अलग "बक्सों" (modal बनाम amodal) की पुरानी सोच में फंसे हैं—जबकि असल दिमाग पूरा एक साथ, भावना और विचार को जोड़े बिना बंटे काम (**neural reuse**) करता है।',
+          simpleDeepHi:
+            'इसी स्पेक्ट्रम में Anthony Chemero (2009) बिना मानसिक प्रतिनिधित्व के Gibson और dynamical systems से कट्टर **radical embodied cognitive science** देते हैं, Garzón और Keijzer (2011) पौधों तक में न्यूनतम संज्ञान तलाशते हैं, और Jesse Prinz (2008) एक ज़रूरी सीमा खींचते हैं कि संज्ञान भले बाहरी दुनिया में फैला हो, लेकिन **conscious experience** अभी भी मस्तिष्क के भीतर ही घटता है।',
           layer1_whatIsIt:
             'Synthesizing the **Suggested Readings** across **DSE 33**, **Julian Kiverstein & Mark Miller (2015, *"Radical Embodied Neuroscience"*)** counter localized "amodal vs. modal" localization debates (`Mahon & Caramazza` vs. `Barsalou`) with **whole-brain, dynamic neural-reuse networks** tightly coupled to organism–environment affordances—while **Jesse Prinz (2008, *"Is Consciousness Embodied?"*)** and **Garzón & Keijzer (2011, *"Plants: Minimal Cognition"*)** map the outer boundaries of embodied consciousness and minimal biological cognition.',
           layer2_whyItMattersAndAnalogy:

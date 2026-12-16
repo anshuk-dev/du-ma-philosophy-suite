@@ -1,4 +1,5 @@
 export type ThemeId = 'titanium' | 'obsidian' | 'vellum';
+export type StudyLanguage = 'en' | 'hi';
 export type WorkspaceTab =
   | 'overview'
   | 'concepts'
@@ -112,6 +113,7 @@ export interface CourseProgress {
 export type ProgressMap = Record<string, CourseProgress>;
 
 const KEY_THEME = 'du_ma_phil_theme_v1';
+const KEY_LANG = 'du_ma_phil_lang_v1';
 const KEY_TYPO = 'du_ma_phil_typo_v1';
 const KEY_ACTIVE_COURSE = 'du_ma_phil_active_course_v1';
 const KEY_PROGRESS = 'du_ma_phil_progress_v1';
@@ -200,4 +202,22 @@ export function getCourseProgress(map: ProgressMap, courseId: string): CoursePro
       completedWrittenIds: [],
     }
   );
+}
+
+export function loadLanguage(): StudyLanguage {
+  try {
+    const raw = localStorage.getItem(KEY_LANG);
+    if (raw === 'en' || raw === 'hi') return raw;
+  } catch {
+    // ignore
+  }
+  return 'en';
+}
+
+export function saveLanguage(lang: StudyLanguage): void {
+  try {
+    localStorage.setItem(KEY_LANG, lang);
+  } catch {
+    // ignore
+  }
 }

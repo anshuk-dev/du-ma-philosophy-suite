@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Power without ethics turns public rules into private favors. Have you ever wondered why honest officers get pressured to stay silent, why a bribe feels tempting when "everyone does it," or why huge corporations collapse in scandal despite thick legal rulebooks? Ethics in Governance bridges moral philosophy with real public administration and corporate boardrooms. Unit 1 lays out core civic virtues—integrity, transparency, impartiality—alongside the traps of corruption and whistleblowing dilemmas. Unit 2 examines practical watchdogs like citizen charters, Right to Information (RTI), and codes of conduct. Unit 3 moves into corporate governance, asking whether businesses owe duty only to shareholders or to society too. Finally, Unit 4 applies philosophical tools like Peter Singer’s ethics and the "dirty hands" problem to tough policy choices.',
+    simpleOverviewHi:
+      'बिना नैतिकता के सत्ता जनहित के नियमों को निजी फायदे में बदल देती है। क्या आपने कभी सोचा है कि ईमानदार अफसरों पर चुप रहने का दबाव क्यों आता है, जब "हर कोई रिश्वत ले रहा है" तो वह सही क्यों लगने लगती है, या मोटी-मोटी कानूनी किताबों के बावजूद बड़ी कंपनियां घोटालों में क्यों डूब जाती हैं? Ethics in Governance नैतिक दर्शन को असली सरकारी प्रशासन और corporate boardrooms से जोड़ता है। Unit 1 में ईमानदारी, पारदर्शिता और निष्पक्षता जैसे बुनियादी लोक-सेवा मूल्यों के साथ भ्रष्टाचार व whistleblowing की दुविधाएं समझेंगे। Unit 2 में Citizen Charters, Right to Information (RTI) और Codes of Conduct जैसे व्यावहारिक औज़ार देखेंगे। Unit 3 corporate governance में पूछता है कि कंपनी का फर्ज़ सिर्फ मुनाफा है या समाज भी। और Unit 4 में Peter Singer और "dirty hands" जैसी दार्शनिक कसौटियों को कठिन नीतिगत फैसलों पर परखेंगे।',
     whatIsIt:
       '**Ethics in Governance (`DU DSE 69`, 4 Credits, New in NEP 2025–26)** is a philosophical and institutional investigation of **how public power, administrative discretion, corporate authority, and policy choices ought to be governed by moral reasoning rather than bare legal compliance or procedural expediency**. Bridging public administration theory (*Government of India 2nd ARC Report 2007; P. J. Sheeran 2007; OECD Public Integrity Handbook 2020; Michael Davis 1996*), corporate governance philosophy (*A. C. Fernando 2010; J. P. Sharma 2011; Adrian Davies 2012*), and applied moral theory (*Peter Singer 2011; James Rachels 2007*), the paper asks what makes governance trustworthy, just, and accountable in democratic and market societies.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines foundational normative principles of democratic governance (`rule of law, transparency, justice, equality`), core civil-service virtues (`integrity, neutrality, compassion, non-partisanship`), governance pathologies (`corruption, nepotism, conflict of interest`), and philosophical justification and protection of **whistleblowing** via **Government of India (2007) 2nd ARC Report**, **P. J. Sheeran (2007)**, **OECD (2020) Public Integrity Handbook**, and **Michael Davis (1996)**.',
       simpleIntro:
         'Imagine you work in a city office approving building permits, and your cousin asks you to fast-track his application—or worse, you discover your boss quietly takes kickbacks from contractors. Should you keep your head down out of loyalty, or blow the whistle and risk your career? This unit lays the ethical foundation of public administration. You will examine core public-service values—rule of law, neutrality, integrity, and transparency—and see how power slips into nepotism, conflicts of interest, and corruption. Through Michael Davis’s famous paradoxes of whistleblowing, you will also learn when speaking out is a moral duty rather than betrayal.',
+      simpleIntroHi:
+        'मान लीजिए आप शहर के दफ्तर में इमारतों के नक्शे पास करते हैं, और आपका रिश्तेदार अपनी फाइल जल्दी आगे बढ़ाने को कहे—या इससे भी बुरा, आपको पता चले कि आपका बॉस ठेकेदारों से चुपके से कमीशन खा रहा है। क्या आप वफादारी के नाम पर चुप रहेंगे, या करियर दाव पर लगाकर सच बोलेंगे (whistleblowing)? यह unit सरकारी प्रशासन की नैतिक बुनियाद रखती है। यहां आप rule of law, निष्पक्षता, सत्यनिष्ठा (integrity) और पारदर्शिता जैसे मूल्यों को जानेंगे, और देखेंगे कि सत्ता कैसे भाई-भतीजावाद, conflict of interest और भ्रष्टाचार में फिसलती है। Michael Davis के whistleblowing वाले विरोधाभासों से आप यह भी सीखेंगे कि कब सच बोलना गद्दारी नहीं बल्कि नैतिक कर्तव्य बन जाता है।',
       readingGuides: [
         {
           citation: 'Government of India (2007). Second Administrative Reforms Commission Report: Ethics in Governance.',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Why does corruption survive even when tough laws already exist? India’s landmark Second ARC Report explains that rules alone fail without an ethical public culture. It breaks down how hidden discretion, weak accountability, and blurred lines between private gain and public duty turn public offices into personal fiefdoms.',
           deepInsight:
             'The Second ARC Report diagnoses systemic governance pathologies—collusive versus coercive corruption, political-administrative nexus, and unchecked bureaucratic discretion—arguing that constitutional integrity requires pairing legal deterrence (anti-corruption architecture) with institutional virtue, radical transparency, and conflict-of-interest disclosure across public offices.',
+          simpleTakeawayHi:
+            'कड़े कानून मौजूद होने के बावजूद भ्रष्टाचार क्यों बचा रहता है? भारत की ऐतिहासिक Second ARC Report बताती है कि नैतिक सार्वजनिक संस्कृति के बिना सिर्फ नियम नाकाफी हैं। यह रिपोर्ट खोलकर रखती है कि कैसे छिपा हुआ विवेकाधिकार, कमजोर जवाबदेही और निजी फायदे व सार्वजनिक कर्तव्य की धुंधली रेखा सरकारी दफ्तरों को निजी जागीर बना देती है।',
+          deepInsightHi:
+            'Second ARC Report व्यवस्थागत प्रशासनिक बीमारियों—collusive बनाम coercive corruption, राजनीतिक-प्रशासनिक गठजोड़ और अनियंत्रित नौकरशाही विवेकाधिकार—का निदान करती है, और तर्क देती है कि संवैधानिक सत्यनिष्ठा के लिए कानूनी डर (anti-corruption तंत्र) को संस्थागत सद्गुण, गहन पारदर्शिता और conflict-of-interest प्रकटीकरण के साथ जोड़ना जरूरी है।',
         },
         {
           citation: 'Sheeran, P. J. (2007). Ethics in Public Administration: A Philosophical Approach.',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Think of a civil servant as more than a robot blindly stamping forms—every day brings gray-area choices where no manual gives the exact answer. Patrick J. Sheeran connects everyday administrative dilemmas to classic moral philosophy, showing how virtue, fairness, and principled reasoning guide honest public service under pressure.',
           deepInsight:
             'Sheeran grounds administrative discretion in deontological, consequentialist, and virtue-ethical frameworks, arguing that bureaucratic neutrality cannot mean moral indifference: public administrators function as moral trustees bound to impartiality, rule of law, and protection of public trust.',
+          simpleTakeawayHi:
+            'एक सिविल सेवक को सिर्फ आंख मूंदकर फॉर्म पर मुहर लगाने वाला रोबोट मत समझिए—हर दिन ऐसे धुंधले मोड़ आते हैं जहां किसी मैनुअल में सीधा जवाब नहीं होता। Patrick J. Sheeran रोज़मर्रा के प्रशासनिक फैसलों को शास्त्रीय नैतिक दर्शन से जोड़कर दिखाते हैं कि कैसे सद्गुण, न्याय और सिद्धांतों पर टिका तर्क दबाव के बीच भी ईमानदार सेवा का रास्ता दिखाते हैं।',
+          deepInsightHi:
+            'Sheeran प्रशासनिक विवेकाधिकार को deontological, consequentialist और virtue-ethical ढांचों से जोड़ते हैं और तर्क देते हैं कि नौकरशाही तटस्थता (neutrality) का मतलब नैतिक उदासीनता नहीं हो सकता: लोक सेवक निष्पक्षता, विधि के शासन और जन-विश्वास की रक्षा से बंधे नैतिक ट्रस्टी हैं।',
         },
         {
           citation: 'OECD (2020). OECD Public Integrity Handbook.',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'Saying "be honest!" on a poster changes very little if an office rewards speed over fairness. The OECD Public Integrity Handbook treats integrity like a full ecosystem—combining clear leadership, open hiring, safe reporting channels, and everyday coaching so doing the right thing becomes the easy, expected path.',
           deepInsight:
             'The OECD framework operationalizes public integrity across three interlocking pillars—systemic institutional coherence, culture-building through ethical leadership, and external accountability—moving governance beyond compliance-only rulebooks toward proactive risk-management, open civic participation, and institutional safeguards against undue political or corporate influence.',
+          simpleTakeawayHi:
+            'दीवार पर "ईमानदार बनो!" का पोस्टर लगाने से कुछ नहीं बदलता अगर दफ्तर में न्याय के बजाय सिर्फ तेज़ फाइलों को इनाम मिले। OECD Public Integrity Handbook ईमानदारी को एक पूरे ecosystem की तरह देखता है—जहां साफ नेतृत्व, निष्पक्ष भर्ती, सुरक्षित शिकायत रास्ते और रोज़ की सीख मिलकर सही काम करना आसान और सामान्य आदत बना देते हैं।',
+          deepInsightHi:
+            'OECD ढांचा सार्वजनिक सत्यनिष्ठा को तीन जुड़े स्तंभों—व्यवस्थित संस्थागत तालमेल, नैतिक नेतृत्व के जरिए संस्कृति-निर्माण, और बाहरी जवाबदेही—पर लागू करता है, जिससे प्रशासन सिर्फ नियम-पालन (compliance) से आगे बढ़कर सक्रिय जोखिम प्रबंधन, खुली नागरिक भागीदारी और अनुचित राजनीतिक या कॉर्पोरेट दबाव से सुरक्षा की ओर बढ़ता है।',
         },
         {
           citation: 'Davis, M. (1996). Some Paradoxes of Whistleblowing.',
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
             'We praise whistleblowers as heroes, yet insiders often hate them as traitors! Michael Davis unpacks three sharp puzzles: why blow the whistle inside an organization you already pledged loyalty to, and when does staying silent make you guilty too? He offers clear tests showing when exposing wrongdoing becomes genuine moral duty.',
           deepInsight:
             'Davis resolves the "paradox of burden" and "paradox of loyalty" by reframing whistleblowing through a complicity theory: employees owe no loyalty to grave public harm, and disclosure is morally justified—even obligatory—when internal channels fail and the insider’s role makes silence complicit in preventable injury.',
+          simpleTakeawayHi:
+            'हम बाहर से whistleblowers को हीरो कहते हैं, पर अंदर के लोग अक्सर उन्हें गद्दार मानकर नफरत करते हैं! Michael Davis तीन तीखे सवाल उठाते हैं: जिस संस्था के प्रति आपने वफादारी की कसम खाई उसी के खिलाफ़ सीटी क्यों बजाएं, और कब चुप रहना आपको भी गुनहगार बना देता है? वे साफ कसौटियां देते हैं कि कब गलत काम उजागर करना असली नैतिक कर्तव्य बन जाता है।',
+          deepInsightHi:
+            'Davis अपनी complicity theory से "paradox of burden" और "paradox of loyalty" को सुलझाते हैं: कर्मचारियों की गंभीर जन-हानि के प्रति कोई वफादारी नहीं होती, और जब आंतरिक रास्ते नाकाम हों व अंदरूनी भूमिका के कारण चुप्पी किसी टाले जा सकने वाले नुकसान में भागीदार बना दे, तो सच उजागर करना नैतिक रूप से उचित ही नहीं बल्कि अनिवार्य हो जाता है।',
         },
       ],
       concepts: [
@@ -97,6 +117,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Foundational Governance Values: Rule of Law, Transparency, Integrity & Neutrality',
           tier: 'Basic',
+          simpleBasicsHi:
+            'लोक प्रशासन दो मज़बूत पायों पर खड़ा होता है: पहला, संस्थागत नियम—जैसे Rule of Law (सबके लिए एक कानून, किसी VIP रिश्तेदार के लिए शॉर्टकट नहीं), Transparency, Justice और Equality; और दूसरा, अफसरों के अपने गुण—Integrity, Neutrality, Non-Partisanship और Compassion। जब दोनों साथ चलते हैं, तभी जनता के पैसों से चलने वाला सरकारी तंत्र बिना डर और पक्षपात के काम कर पाता है।',
+          simpleDeepHi:
+            '2nd ARC (2007), OECD (2020) और Sheeran (2007) दिखाते हैं कि इन आठ मूल्यों में एक गहरी कसावट है: निष्पक्षता व non-partisanship का अर्थ अन्याय के प्रति उदासीन होना नहीं, बल्कि लोकतांत्रिक संविधान और जन-कल्याण के प्रति समर्पित रहते हुए निजी और दलीय दबाव से स्वतंत्र रहना है—जिसमें कमजोरों के प्रति करुणा (compassion) नियमों को मानवीय बनाती है।',
           layer1_whatIsIt:
             'Public administration rests on two interlocking pillars: **institutional governance norms** (**rule of law, transparency, justice, equality**) that constrain state power, and **personal-professional virtues of civil servants** (**integrity, neutrality, compassion, non-partisanship**) that guide discretionary judgment inside public offices (`2nd ARC 2007; Sheeran 2007; OECD 2020`).',
           layer2_whyItMattersAndAnalogy:
@@ -116,6 +140,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Pathologies of Power: Corruption, Nepotism & Conflict of Interest',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'शासन तब बिगड़ता है जब जनहित के लिए मिली ताकत निजी या पारिवारिक फायदे में मुड़ जाती है। इसमें Corruption (पद का गलत इस्तेमाल), Nepotism (योग्यता छोड़ रिश्तेदारों को फायदा) और Conflict of Interest शामिल हैं। सोचिए एक क्रिकेट अंपायर जिसका भाई एक टीम का मालिक है—भले ही वह हर गेंद ईमानदारी से परखे, तब भी रिश्तों का यह टकराव खेल के भरोसे को तोड़ देता है।',
+          simpleDeepHi:
+            '2nd ARC (2007) दो तरह का भ्रष्टाचार बांटती है: coercive corruption (जहां आम नागरिक को अपना हक पाने के लिए मजबूरन रिश्वत देनी पड़े) और collusive corruption (जहां अधिकारी और कारोबारी मिलकर देश को लूटें)। वहीं OECD बताता है कि conflict of interest तीन तरह का—actual, potential या perceived—हो सकता है, और बिना एक भी रुपया लिए सिर्फ खुलासा (disclosure) न करना व खुद को अलग (recusal) न रखना गलत है।',
           layer1_whatIsIt:
             'Governance failures occur when public authority—entrusted solely for collective welfare—is diverted for private, familial, or sectional advantage. **Corruption** (`abuse of entrusted power for private gain`), **nepotism** (`favoring kin or close associates in appointments, contracts, or decisions regardless of merit`), and **conflict of interest** (`a clash between an official’s public duty and private financial, familial, or personal interests`) erode institutional legitimacy (`2nd ARC 2007; OECD 2020`).',
           layer2_whyItMattersAndAnalogy:
@@ -135,6 +163,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Michael Davis (1996): Paradoxes of Whistleblowing & Protection Mechanisms',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'मान लीजिए एक इंजीनियर को पता चलता है कि उसकी कंपनी ने पुल के लिए ऐसे कमजोर तार मंजूर किए हैं जो मानसून में टूट सकते हैं। पुरानी सोच कहती है कि "या तो टीम से वफादारी निभाओ या अजनबियों को बचाने की भारी कुर्बानी दो।" Michael Davis (1996) अपनी Complicity Theory से पूरा रुख बदल देते हैं: अगर आप काम करते हुए चुप रहते हैं, तो आप खुद उस बड़े हादसे में हिस्सेदार बन जाते हैं!',
+          simpleDeepHi:
+            'Davis (1996) Standard Theory (जिसे वे विरोधाभासों से भरा मानते हैं) को खारिज करते हैं कि वफादारी और जनहित में हमेशा त्रासद टकराव होता है। उनके मुताबिक किसी संगठन का काम आम जनता को नुकसान पहुंचाना नहीं है; इसलिए जब आंतरिक सुधार विफल हो जाएं और गंभीर नुकसान रोकने में आपकी भूमिका अहम हो, तो whistleblowing कोई अलग "heroism" नहीं बल्कि खुद को गुनाह से बचाने का बुनियादी फर्ज़ है—जिसके लिए कानूनी सुरक्षा (Whistleblower Protection) जरूरी है।',
           layer1_whatIsIt:
             'In *“Some Paradoxes of Whistleblowing”* (`Business & Professional Ethics Journal, 1996, pp. 3–19`), **Michael Davis** dismantles the conventional view that whistleblowing is an extraordinary, tragic clash between **organizational loyalty** and **public welfare**. Instead, Davis advances the **Complicity Theory**: an insider who knows of grave institutional wrongdoing has a *normal moral duty* to blow the whistle whenever staying silent makes her **morally complicit** in the harm caused by her own organization’s work.',
           layer2_whyItMattersAndAnalogy:
@@ -240,6 +272,8 @@ const suite: CourseStudySuite = {
         'Explores the meaning and scope of **probity**, tripartite **administrative accountability (`moral, legal, institutional`)**, the five institutional instruments of ethical governance (**Code of Ethics, Code of Conduct, Citizen Charters, RTI, E-Governance**), normative **policy ethics (`utilitarian vs. rights-based approaches`)**, and **cross-cultural governance ethics** (`2nd ARC 2007; Sheeran 2007; OECD 2020`, alongside suggested readings `Peetush 2015; Majumdar 2010`).',
       simpleIntro:
         'Good intentions inside government mean little without tools that let ordinary citizens check what officials actually do! How do you turn big ideals like "probity" (complete uprightness) into real accountability? This unit explores the practical machinery that keeps public power answerable: vertical accountability to voters, horizontal checks between courts and auditors, and citizen-facing tools like Codes of Ethics, Citizen Charters, the Right to Information (RTI), and transparent e-governance. You will also weigh how different moral compasses—maximizing overall welfare versus protecting individual rights—guide real public policies.',
+      simpleIntroHi:
+        'सरकार के अंदर अच्छी नीयत होना काफी नहीं है, जब तक आम नागरिकों के पास यह जांचने के औज़ार न हों कि अफसर असल में क्या कर रहे हैं! बड़े आदर्शों जैसे "probity" (पूरी ईमानदारी और साफ-सुथरापन) को रोज़ की जवाबदेही में कैसे बदला जाए? यह unit उन व्यावहारिक यंत्रों को दिखाती है जो सत्ता को जवाबदेह रखते हैं: वोटरों के प्रति जवाबदेही, अदालतों व ऑडिट की निगरानी, और नागरिकों के हाथ के हथियार—जैसे Codes of Ethics, Citizen Charters, Right to Information (RTI) और पारदर्शी e-governance। इसके साथ आप यह भी तौलेंगे कि नीतियां बनाते समय अधिकतम लोगों की भलाई (utilitarianism) और हर व्यक्ति के पक्के अधिकारों (rights) के बीच संतुलन कैसे बिठाया जाए।',
       readingGuides: [
         {
           citation: 'Government of India (2007). Second Administrative Reforms Commission Report: Ethics in Governance.',
@@ -247,6 +281,10 @@ const suite: CourseStudySuite = {
             'In its practical chapters, the Second ARC Report asks how citizens can hold slow or opaque offices to account. It champions Citizen Charters (clear promises of service timelines), stronger Right to Information (RTI) access, and transparent e-governance platforms that remove secret middlemen and arbitrary delays.',
           deepInsight:
             'The Report designs an institutional accountability architecture integrating aspirational Codes of Ethics with enforceable Codes of Conduct, Citizen Charters, social audits, and digital e-governance—reducing information asymmetry between officials and citizens while strengthening horizontal, vertical, and social accountability.',
+          simpleTakeawayHi:
+            'अपने व्यावहारिक अध्यायों में Second ARC Report पूछती है कि आम लोग सुस्त या बंद कमरों में चलने वाले दफ्तरों को कैसे जवाबदेह बना सकते हैं। यह Citizen Charters (सेवा की समय-सीमा का पक्का वादा), मजबूत Right to Information (RTI) और ऐसे पारदर्शी e-governance मंचों की वकालत करती है जो बीच के दलालों और मनमानी देरी को खत्म करें।',
+          deepInsightHi:
+            'यह रिपोर्ट एक संस्थागत जवाबदेही ढांचा गढ़ती है जो आदर्शवादी Codes of Ethics को लागू होने वाले Codes of Conduct, Citizen Charters, social audits और डिजिटल e-governance से जोड़ता है—ताकि अफसरों व नागरिकों के बीच जानकारी की खाई घटे और क्षैतिज, ऊर्ध्वाधर व सामाजिक जवाबदेही मजबूत हो।',
         },
         {
           citation: 'Sheeran, P. J. (2007). Ethics in Public Administration: A Philosophical Approach.',
@@ -254,6 +292,10 @@ const suite: CourseStudySuite = {
             'Suppose a city planner can build a highway that helps ten thousand commuters, yet displaces fifty poor families without fair compensation. Should numbers win, or rights? Sheeran shows how utilitarian math and rights-based justice collide in public policy, helping administrators justify tough rules transparently and fairly.',
           deepInsight:
             'Sheeran examines tripartite administrative accountability (internal professional norms, hierarchical/legislative oversight, and public responsiveness) alongside competing policy-ethics frameworks, clarifying how rights-based constraints check purely utilitarian welfare trade-offs and why cross-cultural governance ethics requires balancing universal fairness with local institutional contexts.',
+          simpleTakeawayHi:
+            'मान लीजिए एक शहरी योजनाकार ऐसा highway बना सकता है जिससे दस हजार यात्रियों को फायदा होगा, पर उचित मुआवजे के बिना पचास गरीब परिवार उजड़ जाएंगे। क्या गिनती जीतनी चाहिए, या अधिकार? Sheeran दिखाते हैं कि कैसे सार्वजनिक नीति में utilitarian गणित और अधिकार-आधारित न्याय आपस में टकराते हैं, और कठिन फैसलों को पारदर्शी व न्यायसंगत बनाने का तरीका सिखाते हैं।',
+          deepInsightHi:
+            'Sheeran त्रिस्तरीय प्रशासनिक जवाबदेही (आंतरिक पेशेवर नियम, पदानुक्रमिक/विधायी निगरानी, और जन-उत्तरदायित्व) के साथ नीति-नैतिकता के प्रतिस्पर्धी ढांचों की जांच करते हैं। वे स्पष्ट करते हैं कि अधिकार-आधारित सीमाएं शुद्ध उपयोगितावादी लाभ-हानि के समझौतों पर कैसे रोक लगाती हैं और cross-cultural शासन में सार्वभौमिक न्याय व स्थानीय संदर्भों का संतुलन क्यों जरूरी है।',
         },
         {
           citation: 'OECD (2020). OECD Public Integrity Handbook.',
@@ -261,6 +303,10 @@ const suite: CourseStudySuite = {
             'What turns a printed Code of Conduct from dusty shelf paper into real daily protection? The OECD Handbook lays out concrete mechanisms—protected whistleblower hotlines, open asset declarations, procurement audits, and independent oversight bodies—that catch conflicts of interest early before they grow into full-blown public scandals.',
           deepInsight:
             'Focusing on institutional enforcement and oversight, the OECD details measurable accountability mechanisms—internal risk control, independent external audit, transparent lobbying and procurement rules, and safe disclosure protections—demonstrating how structural incentives sustain ethical probity across the entire public policy cycle.',
+          simpleTakeawayHi:
+            'क्या चीज़ किसी छपे हुए Code of Conduct को अलमारी की धूल फांकती किताब से निकालकर रोज़ की असली ढाल बनाती है? OECD Handbook ठोस उपाय बताता है—सुरक्षित whistleblower hotlines, संपत्ति की खुली घोषणा, खरीद (procurement) के ऑडिट और स्वतंत्र निगरानी संस्थाएं—जो किसी हितों के टकराव को बड़े घोटाले बनने से पहले ही पकड़ लेते हैं।',
+          deepInsightHi:
+            'संस्थागत प्रवर्तन और निगरानी पर केंद्रित होकर OECD मापने योग्य जवाबदेही तंत्र—आंतरिक जोखिम नियंत्रण, स्वतंत्र बाहरी ऑडिट, पारदर्शी लॉबिंग व खरीद नियम, और सुरक्षित प्रकटीकरण सुरक्षा—का ब्योरा देता है, और दिखाता है कि कैसे संरचनात्मक प्रोत्साहन पूरे नीति चक्र में नैतिक सत्यनिष्ठा को टिकाए रखते हैं।',
         },
       ],
       concepts: [
@@ -268,6 +314,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Probity in Governance & Tripartite Administrative Accountability',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Probity का मतलब सिर्फ "रिश्वत न लेना" भर नहीं है, बल्कि पूरे कामकाज में सच्चाई, खुलापन और भरोसा बनाए रखना है। जैसे एक अस्पताल निदेशक न केवल पैसे लेने से इनकार करे, बल्कि मरीज़ों की वेटिंग लिस्ट भी सबके सामने रखे और टेंडर में किसी दबाव में न आए! इसे पक्का करने के लिए तीन स्तर की जवाबदेही काम करती है: नैतिक (अंतरात्मा), कानूनी (अदालत व कानून) और संस्थागत (ऑडिट, संसद व नागरिक)।',
+          simpleDeepHi:
+            '2nd ARC (2007) और Sheeran (2007) के मुताबिक probity सार्वजनिक संसाधनों की ईमानदार रखवाली (stewardship) और मनमाने फैसले रोकने से जुड़ी है। बिना जवाबदेही के probity टिक नहीं सकती: इसलिए ऊर्ध्वाधर (मतदाता व मीडिया), क्षैतिज (CAG, अदालतें, सतर्कता आयोग) और आंतरिक नैतिक अनुशासन तीनों का तालमेल शासन में भरोसा बनाता है।',
           layer1_whatIsIt:
             '**Probity** (`from Latin probitas, “tested goodness / uprightness”`) goes beyond merely *not stealing public money*: it denotes **complete moral uprightness, procedural fairness, transparency, and trustworthiness** across public decision-making. To sustain probity, governance binds officials through **three overlapping dimensions of accountability**: **moral accountability** (`answerability to conscience and ethical standards`), **legal accountability** (`answerability to statutes, courts, and criminal liability`), and **institutional accountability** (`answerability to legislative committees, audit bodies, ombudsmen, and citizens`) (`2nd ARC 2007; Sheeran 2007; OECD 2020`).',
           layer2_whyItMattersAndAnalogy:
@@ -287,6 +337,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Instruments of Ethical Governance: Codes, Citizen Charters, RTI & E-Governance',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'बड़े नैतिक विचारों को दफ्तर की रोज़ की हकीकत बनाने के लिए पांच खास हथियार काम आते हैं। विश्वविद्यालय की परीक्षा से समझिए: Code of Ethics बताता है कि हमारा मकसद ईमानदारी और छात्रों की गरिमा है; Code of Conduct पक्के नियम तय करता है कि पेपर लीक न हो और रिश्तेदार के होने पर दूरी बनाएं; Citizen Charter नतीजों की तारीख बताता है; RTI से कॉपी देखने का हक मिलता है; और E-Governance पूरा रिकॉर्ड डिजिटल व साफ रखता है।',
+          simpleDeepHi:
+            '2nd ARC (2007) और OECD (2020) इनके अलग-अलग काम स्पष्ट करते हैं: Code of Ethics सिद्धांत-आधारित और मार्गदर्शक होता है जबकि Code of Conduct दंडनीय नियम तय करता है। Citizen Charter सेवा की गुणवत्ता की गारंटी देता है, RTI सूचना के असंतुलन को तोड़कर सत्ता पर नज़र रखता है, और E-Governance मानवीय बिचौलियों व मनमानी देरी को घटाता है—बशर्ते डिजिटल खाई (digital divide) का ध्यान रखा जाए।',
           layer1_whatIsIt:
             'To translate abstract ideals into daily administrative practice, modern states deploy **five complementary instruments of ethical governance**: **(a) Code of Ethics** (`aspirational statement of shared public values`), **(b) Code of Conduct** (`specific, enforceable do’s and don’ts`), **(c) Citizen Charters** (`public commitments on service standards, timelines, and grievance redressal`), **(d) Right to Information (`RTI`)** (`citizen’s statutory right to inspect state records`), and **(e) E-Governance** (`digital workflows reducing discretion, intermediaries, and opacity`) (`2nd ARC 2007; OECD 2020`).',
           layer2_whyItMattersAndAnalogy:
@@ -306,6 +360,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Policy Ethics (`Utilitarian vs. Rights-Based`) & Cross-Cultural Governance Ethics',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'सार्वजनिक नीतियों में अक्सर दो बड़े नैतिक रास्ते टकराते हैं: Utilitarian ethics कहता है कि "ज्यादा लोगों का सबसे बड़ा फायदा" देखा जाए, जबकि Rights-based ethics कहता है कि किसी के बुनियादी मानवाधिकार या गरिमा को कुचला नहीं जा सकता—भले ही उससे लाखों लोगों को सस्ती बिजली मिल जाए। साथ ही, Cross-cultural governance दिखाती है कि अलग-अलग संस्कृतियों में भी कुछ साझा मानवीय मूल्य—जैसे Sādhāraṇa Dharma—संवाद का पुल बन सकते हैं।',
+          simpleDeepHi:
+            'Sheeran (2007) के साथ Peetush (2015) और Majumdar (2010) इस बहस को गहरा करते हैं: एक ओर rights-based सीमाएं cost–benefit विश्लेषण की क्रूरता को रोकती हैं; दूसरी ओर cross-cultural नीति-निर्माण अंधे सापेक्षवाद (relativism) या पश्चिमी थोपे जाने से बचते हुए सार्वभौमिक ईमानदारी को भारतीय परंपरा की आपसी जुड़ाव वाली दृष्टि और Sādhāraṇa Dharma से जोड़ता है।',
           layer1_whatIsIt:
             'Public policy choices routinely force clashes between **Utilitarian policy ethics** (`maximizing aggregate welfare, cost–benefit efficiency, and the greatest good for the greatest number`) and **Rights-Based policy ethics** (`treating fundamental human rights, dignity, and constitutional entitlements as inviolable moral constraints even when violating them might raise total utility`). Furthermore, **Cross-Cultural Governance Ethics** asks how universal integrity and human-rights norms dialogue with diverse moral traditions—such as Indian concepts of *Sādhāraṇa Dharma* (`universal moral duty`), *Svadharma* (`role-specific duty`), and relational toleration (`Sheeran 2007; 2nd ARC 2007; OECD 2020; Peetush 2015; Majumdar 2010`).',
           layer2_whyItMattersAndAnalogy:
@@ -412,6 +470,8 @@ const suite: CourseStudySuite = {
         'Examines the ethical foundations of corporate power—**corporate responsibility and stakeholder accountability**, **ethical business practices and Corporate Social Responsibility (`CSR`)**, **regulatory frameworks and compliance**, and systemic corporate pathologies (**corporate frauds, insider trading, crony capitalism**)—grounded in **A. C. Fernando (2010, Chs. 1–2)**, **J. P. Sharma (2011)**, and **Adrian Davies (2012)** (`plus R. C. Solomon 1993` in suggested readings).',
       simpleIntro:
         'We often hear that a company’s only job is making maximum profit for shareholders—as long as it doesn’t break the law. Yet look at massive corporate collapses, insider trading, polluted rivers, and cozy deals between billionaires and politicians: purely chasing quarterly stock prices destroys trust and harms millions! This unit carries ethics into the corporate boardroom. You will compare narrow shareholder profit with broader stakeholder responsibility (employees, customers, communities, and the planet), explore Corporate Social Responsibility (CSR), and examine classic corporate scandals to see why honest governance matters long before the police arrive.',
+      simpleIntroHi:
+        'हम अक्सर सुनते हैं कि किसी कंपनी का एकमात्र काम शेयरधारकों के लिए ज्यादा से ज्यादा मुनाफा कमाना है—बस कानून न टूटे। पर बड़े कॉर्पोरेट घोटालों, insider trading, प्रदूषित नदियों और अरबपतियों व नेताओं की मिलीभगत को देखिए: सिर्फ तिमाही शेयर भाव के पीछे भागना भरोसा तोड़ता है और करोड़ों लोगों को नुकसान पहुंचाता है! यह unit नैतिकता को कॉर्पोरेट boardroom के अंदर ले जाती है। यहां आप संकीर्ण shareholder profit की तुलना कर्मचारियों, ग्राहकों, समाज और धरती के प्रति व्यापक stakeholder जिम्मेदारी से करेंगे, Corporate Social Responsibility (CSR) को समझेंगे और प्रसिद्ध घोटालों से सीखेंगे कि पुलिस के आने से बहुत पहले ही ईमानदार शासन क्यों जरूरी है।',
       readingGuides: [
         {
           citation: 'Fernando, A. C. (2010). Business Ethics and Corporate Governance (Chs. 1–2).',
@@ -419,6 +479,10 @@ const suite: CourseStudySuite = {
             'Can "business ethics" be a contradiction in terms, like jumbo shrimp? A. C. Fernando says no: trust is the invisible oxygen every market needs! Introducing corporate governance in Chapters 1 and 2, he explains why transparent boards, honest accounting, and Aristotelian virtues like fairness protect companies long after slick shortcuts collapse.',
           deepInsight:
             'Fernando bridges philosophical ethics (Aristotelian virtue, Kantian duty, and stakeholder accountability) with Indian and global corporate governance frameworks, refuting Milton Friedman-style pure-shareholder reductionism by showing how fiduciary trust, transparent reporting, and ethical compliance sustain long-term enterprise legitimacy.',
+          simpleTakeawayHi:
+            'क्या "business ethics" एक विरोधाभासी शब्द है? A. C. Fernando कहते हैं नहीं: भरोसा वह अदृश्य ऑक्सीजन है जिसकी जरूरत हर बाज़ार को होती है! पहले दो अध्यायों में corporate governance का परिचय देते हुए वे समझाते हैं कि कैसे पारदर्शी boards, साफ लेखा-जोखा और Aristotle जैसा न्याय-सद्गुण कंपनियों को तब भी बचाए रखते हैं जब चालाकी भरे शॉर्टकट ढह जाते हैं।',
+          deepInsightHi:
+            'Fernando दार्शनिक नैतिकता (Aristotelian virtue, Kantian duty और stakeholder accountability) को भारतीय और वैश्विक corporate governance ढांचों से जोड़ते हैं। वे Milton Friedman-शैली के शुद्ध shareholder-reductionism का खंडन करते हुए दिखाते हैं कि विश्वसनीय भरोसा (fiduciary trust), पारदर्शी रिपोर्टिंग और नैतिक अनुपालन ही दीर्घकालिक व्यावसायिक वैधता को टिकाते हैं।',
         },
         {
           citation: 'Sharma, J. P. (2011). Corporate Governance, Business Ethics and CSR.',
@@ -426,6 +490,10 @@ const suite: CourseStudySuite = {
             'Through vivid real-world scandals—from Satyam to Enron—J. P. Sharma shows what happens when compliant boards look the other way while executives cook the books. He pairs those warnings with Corporate Social Responsibility (CSR), showing how fair labor, green practices, and community care belong inside core business strategy, not merely charity.',
           deepInsight:
             'Sharma links structural governance failures—weak independent directors, audit capture, crony capitalism, and insider trading—with regulatory reform and statutory CSR obligations, demonstrating how weak internal checks convert classic corporate agency problems into systemic economic and social harm across markets.',
+          simpleTakeawayHi:
+            'Satyam से Enron तक असली घोटालों के जरिए J. P. Sharma दिखाते हैं कि जब नाममात्र के board चुपचाप आंखें मूंद लेते हैं, तो अधिकारी कैसे खातों में हेराफेरी करते हैं। वे इन चेतावनियों को Corporate Social Responsibility (CSR) से जोड़ते हुए दिखाते हैं कि सही श्रम नीति, हरित उपाय और समाज की देखभाल दान नहीं बल्कि कारोबार की मूल रणनीति का हिस्सा हैं।',
+          deepInsightHi:
+            'Sharma संरचनात्मक शासन विफलताओं—कमजोर स्वतंत्र निदेशक, ऑडिट पर कब्जा, crony capitalism और insider trading—को नियामक सुधार व वैधानिक CSR दायित्वों से जोड़ते हैं। वे दिखाते हैं कि कमजोर आंतरिक नियंत्रण कैसे पारंपरिक principal–agent समस्याओं को पूरे बाज़ार और समाज के लिए बड़े आर्थिक संकट में बदल देते हैं।',
         },
         {
           citation: 'Davies, A. (2012). Best Practices in Corporate Governance.',
@@ -433,6 +501,10 @@ const suite: CourseStudySuite = {
             'Good corporate governance isn’t just about catching crooks after money vanishes; it’s designing clear boardroom rules before trouble starts. Adrian Davies maps practical best practices—truly independent directors, clear risk oversight, honest executive pay, and open shareholder communication—that keep company leaders accountable rather than unchecked.',
           deepInsight:
             'Davies provides comparative institutional analysis of board architecture, separation of chair and CEO authority, audit committee independence, and stakeholder reporting, highlighting how formal procedural checks and balanced board oversight mitigate principal–agent moral hazard in large modern corporations.',
+          simpleTakeawayHi:
+            'अच्छी corporate governance सिर्फ पैसा गायब होने के बाद चोर पकड़ने का नाम नहीं, बल्कि मुसीबत शुरू होने से पहले ही boardroom के साफ नियम बनाने की कला है। Adrian Davies व्यावहारिक बेहतरीन तरीके—वाकई स्वतंत्र निदेशक, स्पष्ट जोखिम निगरानी, ईमानदार कार्यकारी वेतन और खुला संवाद—बताते हैं जो कंपनी के नेताओं को बेकाबू होने से रोकते हैं।',
+          deepInsightHi:
+            'Davies बोर्ड संरचना, Chair और CEO की शक्ति के बंटवारे, ऑडिट समिति की स्वतंत्रता और stakeholder रिपोर्टिंग का तुलनात्मक संस्थागत विश्लेषण करते हैं। वे उजागर करते हैं कि औपचारिक प्रक्रियात्मक जांच और संतुलित बोर्ड निगरानी बड़ी आधुनिक कंपनियों में principal–agent moral hazard को कैसे कम करती हैं।',
         },
       ],
       concepts: [
@@ -440,6 +512,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Corporate Governance, Stakeholder Accountability & Aristotelian Business Virtues',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Corporate governance उन नियमों और नैतिक तरीकों का ढांचा है जिनसे कोई कंपनी चलाई जाती है और जवाबदेह रखी जाती है। इसमें बड़ा सवाल यह है कि कंपनी के मालिकों (shareholders) के अलावा क्या कर्मचारियों, यात्रियों, ग्राहकों और पर्यावरण (stakeholders) के प्रति भी उसकी जिम्मेदारी है? जैसे अगर कोई एयरलाइन सिर्फ शेयर का दाम बढ़ाने के लिए विमानों की जांच में कटौती करे, तो वह कानूनी दिखते हुए भी नैतिक तौर पर भयानक गलती करती है।',
+          simpleDeepHi:
+            'Fernando (2010) और Davies (2012) Berle–Means के "agency problem" (जहां मालिक यानी principals और चलाने वाले managers यानी agents अलग होते हैं) को सुलझाने के लिए Fairness, Transparency, Accountability और Responsibility के चार स्तंभ रखते हैं। इसके साथ Robert Solomon व Aristotle की virtue ethics जोड़कर वे दिखाते हैं कि कंपनी के भीतर का चरित्र ही असली सुरक्षा है, न कि केवल शेयरधारक-केंद्रित मुनाफा।',
           layer1_whatIsIt:
             '**Corporate governance** is the system of rules, board oversight, practices, and ethical norms by which corporations are directed and held accountable (`Fernando 2010 Chs. 1–2; Davies 2012`). The central philosophical divide asks *to whom* directors owe fiduciary accountability: **Shareholder Primacy** (`maximizing profits for equity owners within legal bounds`) versus **Stakeholder Accountability** (`balancing fair obligations toward employees, consumers, suppliers, local communities, environment, and shareholders alike`).',
           layer2_whyItMattersAndAnalogy:
@@ -459,6 +535,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Ethical Business Practices, CSR & Regulatory Compliance Frameworks',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Ethical business practices का मतलब है कि कंपनी पैसा कमाने के अपने रोज़मर्रा के तरीके—सही कीमत, सुरक्षित कामकाज, प्रदूषण न फैलाना—को ईमानदार रखे। वहीं CSR (Corporate Social Responsibility) समाज और पर्यावरण के प्रति उसकी अतिरिक्त जिम्मेदारी है। अगर कोई फैक्ट्री हफ्ते के पांच दिन नदी में जहर बहाए और शनिवार को 2% मुनाफे से एक क्लिनिक बनवा दे, तो वह असली CSR नहीं बल्कि दिखावा (greenwashing) है!',
+          simpleDeepHi:
+            'Fernando (2010), Sharma (2011) और Davies (2012) स्पष्ट करते हैं कि कानूनी नियम सिर्फ न्यूनतम सीमा (minimum floor) तय करते हैं, जबकि सच्ची नैतिकता कर-चोरी की चालाकियों और दिखावटी "box-ticking" अनुपालन से ऊपर उठकर व्यवसाय के मूल संचालन (core operations) में सामाजिक और पर्यावरणीय देखभाल को शामिल करती है।',
           layer1_whatIsIt:
             '**Ethical business practices** embed honesty, fair pricing, safe working conditions, and environmental stewardship into a firm’s **core operations** (`how it earns money`), while **Corporate Social Responsibility (`CSR`)** reflects the firm’s broader commitment to contribute positively to social, economic, and ecological well-being beyond minimum legal compulsion (`Sharma 2011; Fernando 2010`). **Regulatory frameworks and compliance** provide statutory guardrails (`company law, securities regulators, independent audits, disclosure mandates`) enforcing baseline accountability.',
           layer2_whyItMattersAndAnalogy:
@@ -478,6 +558,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Corporate Pathologies: Corporate Frauds, Insider Trading & Crony Capitalism',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'जब निगरानी कमजोर पड़ती है और लालच हावी होता है, तो तीन बड़ी कॉर्पोरेट बीमारियां फैलती हैं—जैसे ताश के खेल में कोई खिलाड़ी नकली चिप्स छापे (corporate fraud या खातों में फर्जीवाड़ा), कोई पहले ही डीलर के पत्ते देख ले (insider trading यानी गुप्त जानकारी से शेयर बाजार में मुनाफा कमाना), और कोई रेफरी को ही रिश्वत देकर नियम बदलवा दे (crony capitalism यानी नेताओं व कारोबारियों की मिलीभगत)।',
+          simpleDeepHi:
+            'J. P. Sharma (2011) Enron और Satyam जैसे उदाहरणों से दिखाते हैं कि किस तरह फर्जी कमाई दिखाना, शेल कंपनियों में कर्ज छिपाना और बाहरी ऑडिटर्स को मिला लेना संस्थागत भरोसे को खत्म करता है। Insider trading विश्वासघात (fiduciary theft) से बाजार को बिगाड़ती है, जबकि crony capitalism सरकारी नीतियों को खरीदकर स्वतंत्र प्रतिस्पर्धा और लोकतंत्र दोनों को खोखला कर देती है।',
           layer1_whatIsIt:
             'When regulatory oversight weakens and ethical restraint collapses, corporate governance degenerates into three destructive pathologies analyzed by **J. P. Sharma (2011)**, **Fernando (2010)**, and **Davies (2012)**: **corporate fraud** (`deliberate falsification of accounts, off-balance-sheet deception, or asset siphoning`), **insider trading** (`buying or selling securities using material, non-public information in breach of fiduciary trust`), and **crony capitalism** (`collusive nexus between state officials and favored corporations securing licenses, bailouts, or policy capture at public expense`).',
           layer2_whyItMattersAndAnalogy:
@@ -582,6 +666,8 @@ const suite: CourseStudySuite = {
         'Translates ethical theory into practical **Ethical Decision-Making** and **Ethical Dilemmas and Conflict Resolution** through **Peter Singer (2011)** (*Practical Ethics*) and **James Rachels (2007)** (*The Right Thing to Do*), enriched by applied case frameworks on **moral commitment (`Prasad 2010`)**, **climate policy (`Jamieson 1993`)**, **affirmative action (`Boxill & Boxill 2003`)**, and **sustainable development ends–means ethics (`Shastri 2015`)**.',
       simpleIntro:
         'Real leaders rarely choose between pure sainthood and obvious villainy. Often, every available path carries moral cost—a problem philosophers call "dirty hands." Think of rationing scarce hospital beds, setting climate targets across rich and poor nations, or defending affirmative action where helping one historically excluded group seems to disappoint another. In this final unit, you put abstract theory to work on live ethical dilemmas. Guided by James Rachels’s "minimum conception of morality" (good reasons plus impartial care for everyone affected) and Peter Singer’s principle of equal consideration of interests, you learn how to weigh ends, means, and competing duties without blinking.',
+      simpleIntroHi:
+        'असली नेताओं को शायद ही कभी शुद्ध साधुता और साफ बुराई के बीच चुनना पड़ता है। अक्सर हर उपलब्ध रास्ते में कोई न कोई नैतिक कीमत चुकानी पड़ती है—जिसे दार्शनिक "dirty hands" की समस्या कहते हैं। सोचिए अस्पताल में सीमित बिस्तर बांटने हों, अमीर और गरीब देशों के बीच जलवायु लक्ष्य तय करने हों, या आरक्षण (affirmative action) का बचाव करना हो जहां एक वंचित समूह को आगे बढ़ाने से किसी दूसरे को शिकायत हो। इस आखिरी unit में आप अमूर्त सिद्धांतों को असली नैतिक दुविधाओं पर आजमाते हैं। James Rachels की "minimum conception of morality" (ठोस कारण और सबकी बराबर परवाह) और Peter Singer के equal consideration of interests के सिद्धांत से आप सीखेंगे कि बिना हिचकिचाए लक्ष्य, साधन और टकराते कर्तव्यों को कैसे तौला जाए।',
       readingGuides: [
         {
           citation: 'Singer, P. (2011). Practical Ethics (3rd ed.).',
@@ -589,6 +675,10 @@ const suite: CourseStudySuite = {
             'Peter Singer starts from one simple, demanding rule: everyone’s pain and happiness count equally, regardless of race, gender, or nationality—and even across species! Applying that principle to poverty, climate policy, and public fairness, he challenges comfortable excuses and shows how consistent moral reasoning reshapes everyday policy choices.',
           deepInsight:
             'Singer develops preference and interest-utilitarianism anchored in universalizability and equal consideration of interests, generating rigorous applied arguments across global poverty, climate-change burdens, affirmative action, and ends–means policy trade-offs that challenge conventional anthropocentric and nationalist moral boundaries.',
+          simpleTakeawayHi:
+            'Peter Singer एक सरल पर बेहद कड़े नियम से शुरुआत करते हैं: हर किसी का दुख और सुख बराबर मायने रखता है, चाहे उसकी जाति, लिंग या देश कोई भी हो—और यहां तक कि जानवरों के मामले में भी! इस सिद्धांत को गरीबी, जलवायु नीति और सामाजिक न्याय पर लागू करके वे सुविधाजनक बहानों को चुनौती देते हैं और दिखाते हैं कि सुसंगत नैतिक सोच नीतियों को कैसे बदल देती है।',
+          deepInsightHi:
+            'Singer universalizability और equal consideration of interests पर टिका preference व interest-utilitarianism विकसित करते हैं। इससे वैश्विक गरीबी, जलवायु परिवर्तन के बोझ, affirmative action और ends–means नीतिगत समझौतों पर ऐसे सटीक व्यावहारिक तर्क निकलते हैं जो पारंपरिक मानव-केंद्रित और संकीर्ण राष्ट्रवादी सीमाओं को चुनौती देते हैं।',
         },
         {
           citation: 'Rachels, J. (Ed.) (2007). The Right Thing to Do: Basic Readings in Moral Philosophy.',
@@ -596,6 +686,10 @@ const suite: CourseStudySuite = {
             'How do you think straight when two moral values collide? James Rachels’s classic collection equips you with a clear "minimum conception of morality": base your judgment on solid facts and reasons, and give equal weight to everyone affected rather than playing favorites—then tests that toolkit on thorny real-world dilemmas.',
           deepInsight:
             'Rachels curates foundational debates across utilitarianism, Kantian respect, virtue, and social contract theory, empowering students to analyze complex governance dilemmas—including "dirty hands" compromises, ends–means integrity, and policy conflicts—through disciplined philosophical argument rather than partisan intuition.',
+          simpleTakeawayHi:
+            'जब दो नैतिक मूल्य आपस में टकरा जाएं, तो सीधी तरह से कैसे सोचें? James Rachels का यह संकलन आपको एक साफ "minimum conception of morality" देता है: अपने फैसले को पक्के तथ्यों व कारणों पर टिकाएं, और पक्षपात करने के बजाय हर प्रभावित व्यक्ति के हित को बराबर वजन दें—फिर इस औज़ार को कठिन वास्तविक दुविधाओं पर परखें।',
+          deepInsightHi:
+            'Rachels utilitarianism, Kantian सम्मान, सद्गुण और social contract theory की बुनियादी बहसों को एक साथ रखते हैं। यह छात्रों को किसी गुटबाजी के बजाय अनुशासित दार्शनिक तर्क के जरिए "dirty hands" समझौतों, साधन-साध्य की शुद्धता और नीतिगत टकरावों का विश्लेषण करने की क्षमता देता है।',
         },
       ],
       concepts: [
@@ -603,6 +697,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Ethical Decision-Making: Rachels’s Minimum Conception & Singer’s Equal Consideration',
           tier: 'Basic',
+          simpleBasicsHi:
+            'असली शासन सिर्फ अंदर की भावना या वफादारी से नहीं चल सकता। मान लीजिए किसी शहर में बाढ़ आने पर कमिश्नर को तय करना है कि पंप पहले अमीर चंदा देने वालों की कॉलोनी में जाएं या बीमारी के खतरे से जूझती गरीब बस्ती में। James Rachels की Minimum Conception कहती है कि फैसला ठोस कारणों और सबके बराबर ध्यान पर हो, और Peter Singer कहते हैं कि सबके बराबर हितों को एक जैसा वजन मिलना चाहिए (equal consideration ≠ एक जैसा बर्ताव, बल्कि जरूरत के अनुसार बराबरी)।',
+          simpleDeepHi:
+            'Rachels (2007) और Singer (2011) व्यावहारिक निर्णय लेने का एक अनुशासित रास्ता देते हैं: पहले प्रचार हटाकर तथ्य और सभी प्रभावित लोग (stakeholders) पहचानें, फिर अपने फैसले को सार्वभौमिक रूप से जांचें कि कहीं पक्षपात तो नहीं हो रहा, और अंत में मानवाधिकारों की सीमा का सम्मान करते हुए कुल कल्याण (welfare) व दुख घटाने के परिणामों को तौलें।',
           layer1_whatIsIt:
             'Real-world governance cannot rely on gut feelings, partisan loyalty, or unexamined custom. **James Rachels (2007)** defines a baseline **Minimum Conception of Morality** as guiding one’s conduct by **reason**—giving **equal weight to the interests of every individual affected**. **Peter Singer (2011)** deepens this into the **Principle of Equal Consideration of Interests**: morality takes a universal point of view where *any* being’s suffering or welfare counts equally regardless of status, race, nationality, or species.',
           layer2_whyItMattersAndAnalogy:
@@ -622,6 +720,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Ethical Dilemmas, “Dirty Hands” & Conflict Resolution in Governance',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'रिश्वत लेने से मना करना कोई "नैतिक दुविधा" (ethical dilemma) नहीं, बल्कि नियम का साधारण पालन है! असली दुविधा तब होती है जब दो सही नैतिक कर्तव्य आपस में भिड़ जाएं—जैसे किसी भयानक बाढ़ में 21 दिन की टेंडर प्रक्रिया का नियम मानें या नियम तोड़कर आज रात भूखे लोगों की जान बचाएं! कभी-कभी किसी जरूरी काम के लिए थोड़ा गलत सहना पड़ता है, जिसे "dirty hands" कहते हैं।',
+          simpleDeepHi:
+            'इस तरह के "right vs. right" टकराव को सुलझाने के चार कदम हैं: पहले देखें कि क्या पारदर्शी emergency प्रक्रिया से दोनों नियम बच सकते हैं; अगर नहीं, तो जीवन बचाने (anti-calamity / Sādhāraṇa Dharma) और बुनियादी अधिकारों को प्राथमिकता दें; नियम को कम-से-कम तोड़ें (proportionality); और बाद में सब कुछ लिखित व RTI के जरिए पारदर्शी रखकर "moral residue" की जिम्मेदारी लें।',
           layer1_whatIsIt:
             'An **ethical dilemma** is not an easy temptation between “right vs. selfish gain” (e.g., refusing a bribe—that is merely a *compliance test*, not a philosophical dilemma!). A genuine dilemma occurs when **two or more valid moral obligations clash** (`e.g., truth-telling vs. protecting public security; procedural non-partisanship vs. preventing urgent calamity; individual privacy vs. epidemic control`), so *any* choice leaves **moral residue** (`something morally weighty must be compromised`) (`Rachels 2007; Singer 2011; Majumdar 2010`).',
           layer2_whyItMattersAndAnalogy:
@@ -641,6 +743,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Applied Governance Case Arenas: Climate Policy, Affirmative Action & Ends–Means Integrity',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Unit 4 के तीन बड़े केस दिखाते हैं कि पुरानी अफसरशाही आदतें आधुनिक समस्याओं में कैसे फंस जाती हैं। जलवायु परिवर्तन (Jamieson/Singer) देश और पीढ़ियों की सीमाएं तोड़ता है क्योंकि आज का धुआं कल दूसरे देश में बाढ़ लाता है; आरक्षण या Affirmative Action (Boxill & Boxill) अतीत के अन्याय को सुधारने और भविष्य की बराबरी बनाने का रास्ता खोजता है; और Sustainable Development Goals (Shastri) सिखाते हैं कि टिकाऊ नतीजे पाने के लिए हमारे रास्ते (means) भी उतने ही नैतिक होने चाहिए।',
+          simpleDeepHi:
+            'Dale Jamieson (1993) चेताते हैं कि कई छोटे-छोटे काम मिलकर वैश्विक नुकसान पहुंचाते हैं जिससे पारंपरिक दोष तय करना कठिन होता है, इसलिए नए वैश्विक नैतिक मानक चाहिए। Boxill & Boxill (2003) दिखाते हैं कि affirmative action सिर्फ अतीत की भरपाई नहीं बल्कि भविष्य में समान अवसर बनाने का भी उपाय है। और Shastri (2015) गांधीवादी दृष्टि से स्पष्ट करते हैं कि अन्यायी साधनों से कभी न्यायपूर्ण और टिकाऊ विकास (SDGs) हासिल नहीं हो सकता।',
           layer1_whatIsIt:
             'Applying **Singer (2011)** and **Rachels (2007)**—alongside DSE 69’s suggested case literature (**Jamieson 1993** on global warming, **Boxill & Boxill 2003** on affirmative action, and **Shastri 2015** on Sustainable Development Goals)—tests ethical reasoning across three enduring governance frontiers: **(1) Intergenerational & global climate justice**, **(2) Compensatory vs. forward-looking equality (`affirmative action`)**, and **(3) The ends–means relation in sustainable development**.',
           layer2_whyItMattersAndAnalogy:

@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'When a doctor, a family, and a government face life-or-death medical choices—Who gets a scarce ventilator during a pandemic? Should a terminal patient have help dying peacefully? Is commercial surrogacy liberating income or hidden exploitation?—good intentions alone are not enough. This course equips you to think clearly through real-world bioethics. We start with the classic four-principles toolkit (respecting autonomy, doing good, avoiding harm, and fairness) alongside feminist care ethics. Next, we confront beginning- and end-of-life dilemmas around euthanasia and transnational surrogacy. Then we zoom out to public health ethics and lessons from India’s COVID-19 crisis, before ending with futuristic human enhancement and disability rights.',
+    simpleOverviewHi:
+      'सोचिए जब किसी डॉक्टर, परिवार और सरकार के सामने ज़िंदगी और मौत से जुड़े मुश्किल फैसले आ जाएं—जैसे महामारी में कम वेंटिलेटर किसे मिले, गंभीर दर्द से जूझते मरीज़ को शांति से मरने की मदद मिले या नहीं, या कमर्शियल सरोगेसी (commercial surrogacy) गरीब महिलाओं के लिए कमाई का मौका है या छुपा हुआ शोषण—तो सिर्फ अच्छी नीयत से काम नहीं चलता। यह कोर्स आपको असल दुनिया की Bioethics को साफ और समझदारी से परखना सिखाता है। शुरुआत में हम चार बड़े Moral Principles (Autonomy, Non-maleficence, Beneficence, Justice) और Feminist Care Ethics की बुनियाद समझते हैं। इसके बाद Euthanasia और Transnational Surrogacy जैसे जीवन की शुरुआत और अंत के सवाल आते हैं, फिर भारत के COVID-19 अनुभव से जुड़े Public Health Ethics, और आखिर में Human Enhancement और Disability Rights की बहस।',
     whatIsIt:
       '**Exploring Bioethics (`DU DSE 23 / CBCS PHIL 225`, 4 Credits)** investigates how moral philosophy confronts concrete dilemmas across birth, dying, public health, pandemic governance, bodily enhancement, and disability. Moving rigorously from foundational **Common-Morality Principlism (`Beauchamp & DeGrazia 2004`)** and **Feminist Relational Bioethics (`Tong 2004`)**, through **End-of-Life Safeguards (`Wolf 2016; Rachels 1986`)** and **Transnational Commercial Surrogacy (`Khader 2013; Wadekar 2011`)**, onto **Public Health & Kantian Autonomy (`Canning 2020`)** and **Indian Pandemic Social-Asset Ethics (`Dwivedi 2024`)**, before culminating in **Human Enhancement (`Lin & Allhoff 2008`)** and **Disability Bioethics (`Kuczewski 2001; Koch 2004; Scully 2008`)**, DSE 23 trains students to bridge clinical rules, structural justice, and lived embodiment.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines the foundational methodology of biomedical ethics via **Tom L. Beauchamp & David DeGrazia (2004)** (*"Principles and Principlism"*, in Khushf ed. *Handbook of Bioethics*, pp. 55–74) and **Rosemarie Tong (2004)** (*"Feminist Approaches to Bioethics"*, in Khushf ed. *Handbook of Bioethics*, pp. 142–159), contextualized alongside **Helga Kuhse & Peter Singer (1998)** and **Alastair V. Campbell (2013)**.',
       simpleIntro:
         'Imagine a hospital emergency where respecting a patient’s personal wish clashes with preventing harm or sharing limited beds fairly. How do bioethicists weigh competing moral values without getting paralyzed? This unit introduces the two main compasses of modern bioethics. Beauchamp and DeGrazia lay out the famous four principles—autonomy, nonmaleficence, beneficence, and justice—showing how we specify and balance them in real cases. Then Rosemarie Tong brings a feminist lens, reminding us that real patients are not isolated islands; they live inside relationships of trust, care, vulnerability, and unequal power.',
+      simpleIntroHi:
+        'मान लीजिए अस्पताल की इमरजेंसी में एक मरीज़ की अपनी मर्ज़ी (Autonomy) और नुकसान रोकने या सीमित बेड बराबर बांटने (Justice) की ज़रूरत आपस में टकरा जाती है। ऐसे में Bioethicists बिना उलझे सही रास्ता कैसे निकालते हैं? यह यूनिट आधुनिक Bioethics के दो मुख्य तरीकों को सामने रखती है: Beauchamp और DeGrazia के चार famous Principles—Autonomy, Non-maleficence, Beneficence और Justice—जिन्हें Specification और Balancing से सुलझाया जाता है। साथ ही Rosemarie Tong का Feminist नज़रिया याद दिलाता है कि असली मरीज़ कोई अकेला द्वीप नहीं होता, बल्कि वह देखभाल (Care), भरोसे और असमान ताकत वाले रिश्तों के बीच जीता है।',
       readingGuides: [
         {
           citation: 'Beauchamp, T. L., & DeGrazia, D. (2004) — Principles and Principlism',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Instead of arguing endlessly from one abstract grand theory like Kant or utilitarianism, principlism gives doctors and patients four practical moral rules grounded in everyday morality: respect choice, avoid harm, help others, and be fair. The real art lies in specifying and balancing them when rules collide.',
           deepInsight:
             'Beauchamp and DeGrazia defend common-morality principlism against both top-down deductivism and pure case-by-case casuistry, articulating specification and balancing as coherentist methods for resolving normative conflicts.',
+          simpleTakeawayHi:
+            'Kant या Utilitarianism जैसे किसी एक भारी सिद्धांत पर अंतहीन बहस करने के बजाय, Principlism डॉक्टरों और मरीज़ों को रोज़मर्रा की नैतिकता से निकले चार व्यावहारिक नियम देता है: मरीज़ की पसंद का सम्मान करें, नुकसान से बचें, भलाई करें और इंसाफ रखें। असली हुनर तब दिखता है जब ये नियम टकरा जाएं और हमें उन्हें Specification और Balancing के ज़रिए सुलझाना पड़े।',
+          deepInsightHi:
+            'Beauchamp और DeGrazia अपनी Common-morality Principlism का बचाव ऊपर से थोपे जाने वाले Deductivism और सिर्फ केस-दर-केस चलने वाली शुद्ध Casuistry—दोनों के खिलाफ करते हैं। वे दिखाते हैं कि Coherentism और Reflective Equilibrium के भीतर Specification और Balancing कैसे Moral Conflicts को व्यवस्थित ढंग से हल करते हैं।',
         },
         {
           citation: 'Tong, R. (2004) — Feminist Approaches to Bioethics',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Traditional medical ethics often pictures an independent patient signing consent forms all alone. Rosemarie Tong asks: what about exhausted caregivers, unequal gender power, or patients terrified of burdening family? Feminist bioethics centers relational autonomy and care ethics so healthcare serves real, interconnected people.',
           deepInsight:
             'Tong critiques the atomistic individualism of mainstream principlism, introducing care-focused and power-focused feminist frameworks that reconceptualize autonomy as socially embedded and foreground structural inequities in clinical practice.',
+          simpleTakeawayHi:
+            'पारंपरिक Medical Ethics अक्सर मान लेती है कि एक आज़ाद मरीज़ अकेले बैठकर Consent form साइन कर रहा है। Rosemarie Tong पूछती हैं कि उन थके हुए Caregivers, घर में मौजूद Gender Power के फर्क, या उन मरीज़ों का क्या जो परिवार पर बोझ बनने के डर से चुप रह जाते हैं? Feminist Bioethics हमें Relational Autonomy और Care Ethics के ज़रिए असली, रिश्तों में जुड़े इंसानों को केंद्र में रखना सिखाती है।',
+          deepInsightHi:
+            'Tong मुख्यधारा के Principlism के Atomistic Individualism (अकेले अमूर्त व्यक्ति की कल्पना) की आलोचना करती हैं। वे Care-focused और Power-focused Feminist ढांचे पेश करती हैं, जो Autonomy को सामाजिक रिश्तों के भीतर (Relational Autonomy) नए सिरे से गढ़ते हैं और क्लिनिक के अंदर मौजूद Structural Inequities को उजागर करते हैं।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Beauchamp & DeGrazia (2004): The Four Bioethical Principles & Common-Morality Principlism',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Beauchamp और DeGrazia के मुताबिक Bioethics चार Prima Facie Principles पर टिकी है: Respect for Autonomy (मरीज़ की स्वतंत्र पसंद और Informed Consent), Non-maleficence (नुकसान न पहुंचाना), Beneficence (भलाई करना), और Justice (संसाधनों और देखभाल का सही बंटवारा)। इनमें से कोई एक नियम हमेशा के लिए बाकी सबसे ऊपर नहीं है। उदाहरण के लिए, अगर किसी मरीज़ की पसंद से दूसरों को गंभीर खतरा हो, तो बाकी सिद्धांतों को भी तौलना पड़ता है।',
+          simpleDeepHi:
+            'इन चारों सिद्धांतों की बुनियाद Common Morality (साझा मानवीय नैतिकता) और W. D. Ross की Prima Facie Duties की परंपरा में है, जहां कोई Fixed Lexical Hierarchy नहीं होती। अलग-अलग दर्शन या धर्म मानने वाले डॉक्टर भी इन चार मध्यम-स्तरीय सिद्धांतों और Coherentism के ज़रिए असल क्लिनिकल फैसलों पर सहमत हो सकते हैं।',
           layer1_whatIsIt:
             'In *"Principles and Principlism"* (`2004, pp. 55–74`), **Tom L. Beauchamp and David DeGrazia** explain and defend **Principlism**—the landmark biomedical ethics framework popularized by Beauchamp and James F. Childress (*Principles of Biomedical Ethics*, rooted in the 1979 Belmont Report)—which anchors clinical and research morality in four **prima facie** principles drawn from **common morality**: **(1) Respect for Autonomy**, **(2) Non-maleficence**, **(3) Beneficence**, and **(4) Justice**.',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Specification & Balancing vs. Deductivism and Casuistry (`Beauchamp & DeGrazia 2004`)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'जब दो सिद्धांत आपस में टकराएं—जैसे "मरीज़ से कभी झूठ मत बोलो" (Veracity/Autonomy) बनाम "मासूम लोगों को जानलेवा नुकसान से बचाओ" (Non-maleficence)—तो Beauchamp और DeGrazia दो टूल्स देते हैं: Specification और Balancing। Specification का मतलब है नियम के दायरे को ठोस शर्तों (कौन, कब, क्यों, कैसे) के साथ साफ करना, और Balancing का मतलब है किसी खास केस में एक सिद्धांत को दूसरे पर तरजीह देने का वजन तौलना।',
+          simpleDeepHi:
+            'यहां तीन पद्धतियों का साफ फर्क है: Top-down Deductivism (जो Universal Axiom + Fact से जड़ निष्कर्ष निकालता है) और शुद्ध Casuistry (जो बिना सामान्य सिद्धांतों के सिर्फ केसों की तुलना करती है) दोनों अधूरे हैं। Beauchamp और DeGrazia बीच का रास्ता अपनाते हैं, जहां Specification और Proportionality की शर्तों वाली Balancing मिलकर Reflective Equilibrium बनाती हैं।',
           layer1_whatIsIt:
             'To defeat the charge that broad moral principles stay helplessly vague or gridlocked in tough cases, **Beauchamp & DeGrazia (`2004, pp. 55–74`)** introduce two disciplined bridge-methods—**Specification** (`narrowing a principle’s abstract scope with concrete clauses specifying *who, when, why, and by what means* so conflict dissolves`) and **Balancing** (`deliberating the relative moral weight of competing *prima facie* norms in particular cases under strict justification constraints`)—charting a middle path between rigid **Deductivism** and rule-skeptical **Casuistry**.',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Rosemarie Tong (2004): Feminist Bioethics, Relational Autonomy & Care Ethics',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Rosemarie Tong कहती हैं कि अगर किसी गरीब गर्भवती महिला को 12 पन्ने का अंग्रेज़ी Consent Form थमा दिया जाए, तो कागज़ पर Autonomy पूरी हो गई, पर असल ज़िंदगी में क्या वह सच में आज़ाद है अगर घर के पैसे पति या ससुराल के हाथ में हैं? इसलिए Tong Care Ethics और Relational Autonomy पर ज़ोर देती हैं। इसका मतलब है कि इंसान की समझ और चुनाव क्षमता हमेशा रिश्तों, देखभाल और सामाजिक माहौल से जुड़कर बनती है।',
+          simpleDeepHi:
+            'Tong मुख्यधारा के Bioethics में छुपे अमूर्त "Rational Male Self" के मॉडल को चुनौती देती हैं, जो शरीर, भावना और देखभाल के काम को कमतर मानता था। वे Care-focused और Power-focused Feminist दृष्टिकोणों को जोड़कर Gendered Power Asymmetries और हाशिए पर धकेले गए शारीरिक अनुभवों को Ethical Analysis के केंद्र में लाती हैं।',
           layer1_whatIsIt:
             'In *"Feminist Approaches to Bioethics"* (`2004, pp. 142–159`), **Rosemarie Tong** interrogates mainstream bioethics (`including liberal Principlism`) for centering an abstract, isolated, disembodied **"rational male self"** while neglecting **gendered power asymmetries, concrete caring relationships, and women’s marginalized bodily realities**—proposing instead **Relational Autonomy**, **Ethics of Care**, and explicit attention to **patriarchal clinical and reproductive institutions**.',
           layer2_whyItMattersAndAnalogy:
@@ -217,6 +241,8 @@ const suite: CourseStudySuite = {
         'Tests bioethical frameworks across life’s outer limits through **Susan M. Wolf (2016)** (*"Physician-Assisted Suicide and Euthanasia"*, in May & Delston eds. *Applied Ethics: A Multicultural Reader*, pp. 462–477; linked with **James Rachels 1986**) and **Serene J. Khader (2013)** (*"Intersectionality and the Ethics of Transnational Commercial Surrogacy"*, *IJFAB* 6(1): 68–90; contextualized in India via **Neha Wadekar 2011**).',
       simpleIntro:
         'Few moral choices cut deeper than how we enter the world and how we leave it. Should someone enduring unbearable terminal illness be allowed a doctor’s help to die, or could legalizing that quietly pressure vulnerable, underinsured, or elderly people? And at the start of life, when wealthy couples hire surrogates across borders, is that fair freedom of contract or unequal exploitation? This unit examines both controversies carefully: Susan Wolf probes the hidden social and gender risks around physician-assisted suicide, while Serene Khader uses intersectionality to evaluate transnational commercial surrogacy.',
+      simpleIntroHi:
+        'इंसानी ज़िंदगी की शुरुआत और उसके अंत से जुड़े सवाल सबसे गहरे होते हैं। क्या किसी लाइलाज बीमारी के असहनीय दर्द में फंसे व्यक्ति को डॉक्टर की मदद से मरने (PAS या Euthanasia) का हक होना चाहिए, या इसकी कानूनी छूट से गरीब, बुज़ुर्ग और असहाय लोगों पर बोझ न बनने का दबाव बढ़ जाएगा? और जीवन की शुरुआत में, जब अमीर दंपती दूसरे देशों की महिलाओं को Surrogate बनाते हैं, तो यह आज़ाद अनुबंध (Contract) है या असमान हालात का फायदा उठाना? इस यूनिट में Susan Wolf मौत से जुड़े फैसलों के छुपाए हुए सामाजिक-लैंगिक खतरों को दिखाती हैं, और Serene Khader Transnational Commercial Surrogacy को Intersectionality के नज़रिए से परखती हैं।',
       readingGuides: [
         {
           citation: 'Wolf, S. M. (2016) — Physician-Assisted Suicide and Euthanasia',
@@ -224,6 +250,10 @@ const suite: CourseStudySuite = {
             'On paper, allowing assisted dying sounds like pure personal freedom. Yet Susan Wolf asks us to look at real clinics: women, disabled individuals, and poorer patients often face worse pain care and subtle social pressure not to be a burden. Fixing palliative care and power gaps must come before expanding assisted dying.',
           deepInsight:
             'Wolf challenges purely autonomy-centered defenses of PAS and euthanasia by exposing relational vulnerability, gendered social expectations, and healthcare disparities that distort ostensibly free end-of-life choices.',
+          simpleTakeawayHi:
+            'कागज़ पर Assisted Dying की इजाज़त बिल्कुल निजी आज़ादी (Personal Freedom) जैसी लगती है। लेकिन Susan Wolf कहती हैं कि असली अस्पतालों में झांककर देखिए: महिलाओं, दिव्यांगों और गरीब मरीज़ों को अक्सर बेहतर दर्द निवारक देखभाल (Palliative Care) नहीं मिलती और उन पर परिवार का बोझ न बनने का अनकहा दबाव रहता है। इसलिए Assisted Dying को बढ़ावा देने से पहले Palliative Care और असमानताओं को सुधारना ज़रूरी है।',
+          deepInsightHi:
+            'Wolf केवल Autonomy पर टिके PAS और Euthanasia के तर्कों को चुनौती देती हैं। वे Relational Vulnerability, लैंगिक आत्म-त्याग की सामाजिक अपेक्षाओं, और स्वास्थ्य व्यवस्था में मौजूद असमानताओं को उजागर करती हैं जो बाहर से आज़ाद दिखने वाले End-of-life फैसलों को अंदर से मोड़ देती हैं।',
         },
         {
           citation: 'Khader, S. J. (2013) — Intersectionality and Transnational Commercial Surrogacy',
@@ -231,6 +261,10 @@ const suite: CourseStudySuite = {
             'Calling global surrogacy either pure female empowerment or total victimhood misses what surrogates in places like India actually experience. Serene Khader uses intersectionality—looking at poverty, gender, caste, and global inequality together—to ask how we can reduce exploitation without stripping women of real economic options.',
           deepInsight:
             'Khader applies intersectional feminist analysis to transnational commercial surrogacy, steering between libertarian contractarianism and reductive abolitionism by addressing background structural injustices and constrained agency.',
+          simpleTakeawayHi:
+            'भारत जैसी जगहों में होने वाली ग्लोबल Surrogacy को सिर्फ "महिला सशक्तिकरण" या "पूरी तरह शिकार होना" कह देना हकीकत को आधा देखना है। Serene Khader Intersectionality का इस्तेमाल करती हैं—यानी गरीबी, Gender, Caste और अमीर-गरीब देशों के फर्क को एक साथ देखती हैं—ताकि महिलाओं के कामकाजी विकल्प छीने बिना शोषण को कम करने का रास्ता निकल सके।',
+          deepInsightHi:
+            'Khader Transnational Commercial Surrogacy पर Intersectional Feminist विश्लेषण लागू करती हैं। वे Libertarian Contractarianism और सरलीकृत Abolitionism के बीच रास्ता बनाते हुए दिखाती हैं कि Constrained Agency का सम्मान करते हुए भी पृष्ठभूमि की Structural Injustices से कैसे लड़ा जा सकता है।',
         },
       ],
       concepts: [
@@ -238,6 +272,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Euthanasia & PAS Taxonomy: Active vs. Passive & Killing vs. Letting Die (`Wolf 2016; Rachels 1986`)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'मौत से जुड़े मेडिकल फैसलों में तीन बातों का फर्क समझना बहुत ज़रूरी है: Physician-Assisted Suicide (PAS) में डॉक्टर जानलेवा दवा लिखकर देता है और मरीज़ खुद उसे लेता है; Active Euthanasia में डॉक्टर खुद वह जानलेवा दवा देता है; जबकि Passive Euthanasia या Treatment Refusal (Letting Die) में मरीज़ के मना करने पर वेंटिलेटर या इलाज हटा लिया जाता है। James Rachels पूछते हैं कि जब नीयत और नतीजा दोनों में दर्द से राहत देना है, तो Active और Passive में इतना बड़ा नैतिक फर्क क्यों माना जाता है?',
+          simpleDeepHi:
+            'Rachels (1986) अपने प्रसिद्ध तर्क से Killing और Letting Die के बीच स्वाभाविक नैतिक भेद (Equivalence Thesis के ज़रिए) पर सवाल उठाते हैं। वहीं Susan Wolf (2016) इस बहस को सिर्फ अमूर्त तर्क से निकालकर संस्थागत सुरक्षा उपायों (Institutional Clinical Safeguards) और असली अस्पताल की कार्यप्रणाली के संदर्भ में रखती हैं।',
           layer1_whatIsIt:
             'Unit 2 begins by drawing razor-sharp clinical and moral lines across end-of-life practices (`Wolf 2016, pp. 462–477; Rachels 1986, pp. 29–35`): **Physician-Assisted Suicide (`PAS`)** occurs when a clinician prescribes/supplies a lethal dose that the **patient self-administers**; **Active Euthanasia** occurs when a clinician **directly administers** the lethal agent (`voluntary, non-voluntary, or involuntary`); and **Passive Euthanasia (`forgoing life-sustaining treatment`)** withholds or withdraws ventilators/interventions, permitting underlying disease to cause death.',
           layer2_whyItMattersAndAnalogy:
@@ -255,6 +293,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Susan M. Wolf (2016): Relational Vulnerability, Gender/Social Risks & Palliative Limits in PAS',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Susan Wolf (2016) हमें याद दिलाती हैं कि अस्पताल का फैसला कोई अकेला व्यक्ति बंद कमरे में नहीं लेता। मान लीजिए एक बुज़ुर्ग मां देखती है कि घर में देखभाल न मिलने की वजह से अस्पताल का बिल परिवार को कंगाल कर रहा है—ऐसे में "मरने का अधिकार" धीरे-धीरे "मर जाने का फर्ज़" (Duty to feel less a burden) बन सकता है। Wolf कहती हैं कि कानूनी Safeguards जैसे Waiting Periods या Second Opinions असली क्लिनिक की जल्दबाज़ी और भेदभाव को रोक नहीं पाते।',
+          simpleDeepHi:
+            'Tong (2004) की Relational Autonomy को आगे बढ़ाते हुए Wolf दिखाती हैं कि Insurance Bias, Gendered Self-sacrifice, और अधूरी Palliative Care मिलकर कानूनी PAS की शर्तों (जैसे Uncoerced Competence और Six-month Prognosis) को व्यवहार में खोखला कर सकते हैं।',
           layer1_whatIsIt:
             'In *"Physician-Assisted Suicide and Euthanasia"* (`2016, pp. 462–477`), bioethicist and legal scholar **Susan M. Wolf** reframes the right-to-die debate away from idealized **"isolated self-determination"** toward **contextual, relational, and institutional critique**: warning that even well-crafted procedural safeguards (`waiting periods, second opinions, "terminal prognosis" checks`) risk **disproportionately pressuring women, elderly patients, disabled people, minorities, and uninsured families** when palliative care, pain relief, and social caregiving remain chronically under-resourced.',
           layer2_whyItMattersAndAnalogy:
@@ -272,6 +314,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Serene J. Khader (2013): Intersectionality & Transnational Commercial Surrogacy (`with Wadekar 2011`)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'गुजरात के आनंद जैसी जगहों की वर्किंग-क्लास महिलाओं (Neha Wadekar 2011 का संदर्भ) पर बात करते समय दो पक्ष अक्सर टकराते हैं: एक कहता है यह आज़ाद बाज़ार की कमाई है, दूसरा कहता है यह कोख का शोषण है। Serene Khader (2013) Intersectionality की मदद से इस "Free Choice बनाम Total Victim" के जाल को तोड़ती हैं। वे कहती हैं कि महिलाएं बहुत सीमित और कठिन आर्थिक हालात में सोच-समझकर फैसला लेती हैं (Constrained Agency), इसलिए उन्हें बिना विकल्प दिए बैन करना भी नुकसानदेह हो सकता है।',
+          simpleDeepHi:
+            'Crenshaw की परंपरा में Intersectionality (Race + Class/Caste + Gender + North–South Power) अपनाकर Khader दिखाती हैं कि Transnational Surrogacy की समस्या अकेली महिला के अनुबंध में नहीं, बल्कि Background Structural Injustice में है। इसलिए असली सुधार उसकी Agency छीनने के बजाय शोषणकारी शर्तों और आर्थिक असमानता को बदलने में है।',
           layer1_whatIsIt:
             'In *"Intersectionality and the Ethics of Transnational Commercial Surrogacy"* (*IJFAB* `6(1), 2013, pp. 68–90`), feminist philosopher **Serene J. Khader** breaks the deadlocked global debate over cross-border surrogacy (`prominently centered in India prior to regulatory bans, examined in Neha Wadekar 2011`): rejecting *both* **Western liberal contract optimism** (`"poor women simply exercise autonomous market choice!"`) *and* **monolithic radical-feminist condemnation** (`"every commercial surrogate is totally brainwashed and commodified!"`) through **intersectional analysis of race, class, global North–South hierarchy, and constrained agency**.',
           layer2_whyItMattersAndAnalogy:
@@ -372,6 +418,8 @@ const suite: CourseStudySuite = {
         'Scales bioethics from bedside consent to public health policy and Indian pandemic ethics via **Una P. Canning (2020)** (*"Public health ethics: a flawed view of Kant’s argument from autonomy"*, *Journal of Public Health* 42(4): e477–e481; paired with **Childress et al. 2002**) and **O. P. Dwivedi (2024)** (*"COVID-19: Lessons in Ethics for Social Assets"*, in Bilimoria & Rayner eds. *Routledge Companion to Indian Ethics*, pp. 54–62; paired with **Churchill et al. 2020**).',
       simpleIntro:
         'At a doctor’s clinic, ethics centers on one patient’s consent—but during an epidemic or a pollution crisis, one person’s choice affects an entire city. How should public health balance personal liberty against protecting everyone together? This unit shifts from bedside medicine to population health. Una Canning rescues Immanuel Kant’s real idea of autonomy, showing it does not mean selfishly doing whatever you like, as critics of mask or vaccine rules often claim. Then O. P. Dwivedi reflects on India’s COVID-19 crisis, arguing that healthcare must be treated as a shared social asset backed by a real state duty of care.',
+      simpleIntroHi:
+        'डॉक्टर के क्लिनिक में बात एक मरीज़ की Consent पर टिकी होती है, लेकिन महामारी या प्रदूषण के संकट में एक इंसान का फैसला पूरे शहर को प्रभावित करता है। ऐसे में Public Health व्यक्ति की आज़ादी और सबकी सुरक्षा के बीच संतुलन कैसे बनाए? यह यूनिट क्लिनिक से निकलकर पूरे समाज की सेहत पर आती है। Una Canning दिखाती हैं कि Kant की असली Autonomy का मतलब मनमर्ज़ी करना नहीं है, बल्कि ऐसे नियम मानना है जिन्हें सबके लिए सही माना जा सके—जो Public Health की मदद करता है। इसके बाद O. P. Dwivedi भारत के COVID-19 संकट से सबक लेते हुए कहते हैं कि स्वास्थ्य सेवा बाज़ार की चीज़ नहीं, बल्कि एक साझा Social Asset है जिस पर राज्य की Care Duty बनती है।',
       readingGuides: [
         {
           citation: 'Canning, U. P. (2020) — Public Health Ethics: A Flawed View of Kant’s Autonomy',
@@ -379,6 +427,10 @@ const suite: CourseStudySuite = {
             'People often cite Kantian autonomy to fight public health rules like seatbelts or lockdowns, claiming individuals know best. Una Canning shows this misunderstands Kant completely: true Kantian autonomy means following moral rules you could rationally wish everyone followed—which strongly supports protecting community health.',
           deepInsight:
             'Canning dismantles the conflation of Kantian moral autonomy (rational self-legislation under universalizable duty) with Millian lifestyle individualism, demonstrating how genuine Kantianism justifies solidarity-oriented public health interventions.',
+          simpleTakeawayHi:
+            'मास्क, सीटबेल्ट या लॉकडाउन जैसे Public Health नियमों का विरोध करने वाले अक्सर Kant की Autonomy का हवाला देकर कहते हैं कि हर व्यक्ति अपना भला खुद तय करेगा। Una Canning दिखाती हैं कि यह Kant को बिल्कुल गलत समझना है: Kantian Autonomy का असली मतलब है अपने स्वार्थ से ऊपर उठकर ऐसे नैतिक नियम चुनना जिन्हें आप चाहेंगे कि हर कोई माने—और यही बात सामुदायिक सेहत की रक्षा को सही ठहराती है।',
+          deepInsightHi:
+            'Canning इस गलतफहमी को तोड़ती हैं कि Kantian Moral Autonomy (Universalizable Duty के तहत Rational Self-legislation) और Millian Lifestyle Individualism एक ही चीज़ हैं। वे स्पष्ट करती हैं कि असली Kantianism एकजुटता (Solidarity) आधारित Public Health उपायों का मजबूत समर्थन करता है।',
         },
         {
           citation: 'Dwivedi, O. P. (2024) — COVID-19: Lessons in Ethics for Social Assets',
@@ -386,6 +438,10 @@ const suite: CourseStudySuite = {
             'When oxygen tanks and hospital beds ran short during India’s pandemic waves, privatized healthcare showed its tragic limits. O. P. Dwivedi draws clear ethical lessons from COVID-19: hospitals, oxygen, and clean water are vital social assets, and the state carries an unshakeable moral duty of care toward every citizen.',
           deepInsight:
             'Dwivedi critiques marketized healthcare governance through the lens of Indian pandemic experience, framing public health infrastructure as collective social assets governed by state fiduciary care duty and equitable access.',
+          simpleTakeawayHi:
+            'भारत की COVID-19 लहरों के दौरान जब ऑक्सीजन सिलेंडर और अस्पताल के बेड कम पड़े, तो मुनाफाखोर निजी स्वास्थ्य व्यवस्था की सीमाएं खुलकर सामने आ गईं। O. P. Dwivedi इस त्रासदी से साफ नैतिक सबक निकालते हैं: अस्पताल, ऑक्सीजन और साफ पानी ज़रूरी Social Assets हैं, और हर नागरिक की देखभाल करना राज्य का अटल नैतिक कर्तव्य (Care Duty) है।',
+          deepInsightHi:
+            'Dwivedi भारतीय महामारी के अनुभव के ज़रिए Marketized Healthcare Governance की आलोचना करते हैं। वे Public Health Infrastructure को सामूहिक Social Assets के रूप में स्थापित करते हैं, जिनका संचालन State Fiduciary Care Duty और न्यायपूर्ण पहुंच (Equitable Access) के आधार पर होना चाहिए।',
         },
       ],
       concepts: [
@@ -393,6 +449,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Una P. Canning (2020): Reclaiming Kantian Autonomy from Lifestyle Individualism in Public Health',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'कई बार नेता और लेखक बीमारी के लिए गरीब या व्यस्त लोगों को ही दोषी ठहरा देते हैं—जैसे कहें कि "लोगों में Kantian Autonomy है, अगर कोई खराब माहौल में स्मोकिंग करे या डायबिटीज़ का शिकार हो, तो यह उसकी Lifestyle Choice है"। Una Canning (2020) कहती हैं कि Kant की Autonomie मनमानी करने या खुद को नुकसान पहुंचाने का लाइसेंस नहीं है। असल में Kant के लिए Autonomy का मतलब है विवेक से सबकी भलाई और गरिमा (Kingdom of Ends) के हिसाब से फैसले लेना।',
+          simpleDeepHi:
+            'Canning दिखाती हैं कि Public Health साहित्य ने Bedside Patient Consent को गलती से Libertarian Lifestyle Blame में बदल दिया। सही Kantian Autonomy उन Social Determinants of Health (SDoH), सामूहिक सहयोग और Health in All Policies (HiAP) के पक्ष में खड़ी होती है जो लोगों के जीने के हालात सुधारती हैं।',
           layer1_whatIsIt:
             'In *"Public health ethics: a flawed view of Kant’s argument from autonomy"* (*Journal of Public Health* `42(4), 2020, e477–e481`), **Una P. Canning** exposes a pervasive philosophical error across public health literature: policy theorists routinely invoke **"Kantian autonomy"** to portray health outcomes strictly as **individual lifestyle choices (`holding citizens personally responsible for obesity, smoking, or chronic illness`)**—which completely twists Kant’s actual concept of **moral self-legislation (`Autonomie`)** into **libertarian consumerism** and blinds policy to **Social Determinants of Health (`SDoH`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -410,6 +470,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Public Health Ethics Terrain: Bedside Consent vs. Collective Justificatory Criteria (`Childress et al. 2002`)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'शांत क्लिनिक में निमोनिया के मरीज़ से बस यह पूछना काफी है कि "क्या आप एंटीबायोटिक लेना चाहते हैं?", लेकिन 2 करोड़ की आबादी वाले शहर में संक्रामक महामारी रोकते समय सिर्फ एक-एक व्यक्ति की Consent से काम नहीं चल सकता। Childress et al. (2002) बताते हैं कि Public Health Ethics में लोगों की आज़ादी सीमित करने वाले कदम (जैसे Quarantine या अनिवार्य नियम) तभी सही माने जाएंगे जब वे पांच कड़ी कसौटियों पर खरे उतरें।',
+          simpleDeepHi:
+            'ये पांच Justificatory Conditions—Effectiveness (सच में असरदार होना), Proportionality (फायदा नुकसान से बड़ा हो), Necessity (दूसरा रास्ता न हो), Least Infringement (आज़ादी में कम से कम दखल), और Public Justification (जनता के सामने पारदर्शी तर्क)—Unit 1 की Balancing प्रक्रिया के साथ सीधे जुड़कर Population-level Ethics की नींव रखती हैं।',
           layer1_whatIsIt:
             'Complementing Canning’s critique, **James F. Childress et al. (2002)** (*Suggested Reading*: *"Public Health Ethics: Mapping the Terrain"*, *JLME* `30(2): 170–178`) delineate why **Public Health Ethics** cannot simply copy clinical bedside ethics: whereas doctors treat identifiable individual patients via one-on-one informed consent, public health safeguards **entire populations** through systemic prevention (`sanitation, epidemiological surveillance, vaccination, quarantine`), requiring explicit **justificatory conditions** whenever collective health goals collide with individual liberties.',
           layer2_whyItMattersAndAnalogy:
@@ -427,6 +491,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'O. P. Dwivedi (2024): Indian COVID-19 Lessons, State "Care Duty" & Healthcare as Social Assets',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '2020–2021 की COVID-19 लहरों में लाखों प्रवासी मज़दूरों का पैदल घर लौटना और अस्पतालों के बाहर ऑक्सीजन के लिए तड़पते परिवार भारत की खंडित स्वास्थ्य व्यवस्था की कड़वी सच्चाई थे। O. P. Dwivedi (2024) कहते हैं कि स्वास्थ्य सेवा कोई आम बाज़ारी वस्तु (Commodity) नहीं है जिसे सिर्फ पैसे वाले खरीद सकें। अस्पताल, दवाएं और साफ माहौल पूरे समाज की साझा धरोहर (Social Assets) हैं।',
+          simpleDeepHi:
+            'Dwivedi के अनुसार महामारी ने Market Illusions को तोड़कर Elite Private Care और ग्रामीण/गरीब आबादी के बीच की गहरी खाई उजागर की। वे राज्य के ऊपर एक अनिवार्य नैतिक Care Duty रखते हैं, जो भारतीय नैतिक परंपरा के Dharma, Lokasaṅgraha और Karuṇā जैसे मूल्यों से भी गहराई से जुड़ती है।',
           layer1_whatIsIt:
             'In *"COVID-19: Lessons in Ethics for Social Assets"* (`2024, pp. 54–62` in *Routledge Companion to Indian Ethics*), **O. P. Dwivedi** examines the devastating human toll exposed across India during the **COVID-19 pandemic** (`fragmented hospital capacity, desperate migrant worker exoduses, rural inequities, profit-driven private care gaps`), arguing that accessible healthcare infrastructure must be safeguarded ethically as collective **Social Assets** anchored by the nation-state’s non-negotiable **care duty** (`resonating deeply with Indian normative ideals of dharma, lokasaṅgraha, and karuṇā`).',
           layer2_whyItMattersAndAnalogy:
@@ -527,6 +595,8 @@ const suite: CourseStudySuite = {
         'Questions the hidden norm of `"normal bodily functioning"` across emerging biotechnology and disability justice via **Patrick Lin & Fritz Allhoff (2008)** (*"Untangling the Debate: The Ethics of Human Enhancement"*, *NanoEthics* 2: 251–264; paired with **Allen E. Buchanan 2011**) and **Mark G. Kuczewski (2001)** (*"Disability: An Agenda for Bioethics"*, *AJOB* 1(3): 36–44; paired with **Tom Koch 2004**, **Jackie Leach Scully 2008**, and **Mukherjee et al. 2022**).',
       simpleIntro:
         'Fixing a broken bone or curing an infection clearly counts as therapy—but what about gene editing to boost memory, bionic limbs faster than human legs, or drugs to erase shyness? Where does healing end and human enhancement begin? And who gets to define a normal body in the first place? In this closing unit, Lin and Allhoff untangle the blurry line between therapy and enhancement, while Mark Kuczewski brings disability bioethics to the center—warning that chasing physical perfection can quietly treat disabled lives as defective rather than demanding an accessible, welcoming society.',
+      simpleIntroHi:
+        'टूटी हुई हड्डी जोड़ना या संक्रमण ठीक करना साफ तौर पर इलाज (Therapy) है—लेकिन याददाश्त बढ़ाने वाली Gene Editing, इंसानी पैरों से तेज़ दौड़ने वाले Bionic Limbs, या झिझक मिटाने वाली दवाओं के बारे में क्या कहें? आखिर इलाज कहां खत्म होता है और Human Enhancement कहां शुरू होता है? और सबसे पहले यह कौन तय करता है कि एक "Normal Body" कैसी होनी चाहिए? इस अंतिम यूनिट में Lin और Allhoff Therapy बनाम Enhancement की धुंधली रेखा को सुलझाते हैं, और Mark Kuczewski Disability Bioethics को सामने लाते हैं—चेतावनी देते हुए कि शारीरिक पूर्णता के पीछे भागने से दिव्यांग लोगों के जीवन को कमतर समझने का खतरा पैदा होता है।',
       readingGuides: [
         {
           citation: 'Lin, P., & Allhoff, F. (2008) — Untangling the Debate: The Ethics of Human Enhancement',
@@ -534,6 +604,10 @@ const suite: CourseStudySuite = {
             'Vaccines boost your immune system above natural levels, yet nobody objects—so why do brain chips or gene edits spark alarm? Lin and Allhoff unpack why the therapy-versus-enhancement line is messier than it looks, sorting out real risks like unfairness and coercion from vague fears about playing God.',
           deepInsight:
             'Lin and Allhoff systematically analyze conceptual ambiguities in the therapy–enhancement distinction and evaluate normative objections—naturalness, authenticity, distributive justice, and arms-race coercion—in emerging neuro- and nano-technologies.',
+          simpleTakeawayHi:
+            'एक साधारण Vaccine भी हमारी इम्युनिटी को प्राकृतिक स्तर से कहीं ऊपर ले जाती है, फिर भी कोई उसे गलत नहीं कहता—तो फिर Brain Chips या Gene Edits पर इतना डर क्यों है? Lin और Allhoff दिखाते हैं कि Therapy बनाम Enhancement की सीमा उतनी साफ नहीं है जितनी दिखती है, और हमें "ईश्वर से छेड़छाड़" जैसे अस्पष्ट डरों के बजाय गैर-बराबरी और सामाजिक दबाव जैसे असली खतरों को परखना चाहिए।',
+          deepInsightHi:
+            'Lin और Allhoff Therapy–Enhancement के फर्क में मौजूद वैचारिक अस्पष्टता का बारीकी से विश्लेषण करते हैं। वे उभरती Neuro- और Nano-technologies (NBIC) के संदर्भ में Naturalness, Authenticity, Distributive Justice और Arms-race Coercion जैसे Normative Objections का मूल्यांकन करते हैं।',
         },
         {
           citation: 'Kuczewski, M. G. (2001) — Disability: An Agenda for Bioethics',
@@ -541,6 +615,10 @@ const suite: CourseStudySuite = {
             'If a wheelchair user cannot enter a library, is the problem her legs—or the architect who built only stairs? Mark Kuczewski urges bioethicists to stop viewing disability solely as a medical tragedy to fix, and instead hear disabled people’s lived wisdom about dignity, inclusion, and everyday fairness.',
           deepInsight:
             'Kuczewski contrasts the individualist medical model with the social model of disability, exposing ableist assumptions inside quality-of-life metrics and setting a structural-justice agenda for mainstream bioethics.',
+          simpleTakeawayHi:
+            'अगर कोई व्हीलचेयर इस्तेमाल करने वाला व्यक्ति लाइब्रेरी में नहीं जा पा रहा, तो समस्या उसके पैरों में है या उस आर्किटेक्ट में जिसने सिर्फ सीढ़ियां बनाईं? Mark Kuczewski Bioethicists से कहते हैं कि वे दिव्यांगता (Disability) को सिर्फ एक मेडिकल त्रासदी समझकर "ठीक" करने की ज़िद छोड़ें, और दिव्यांग लोगों के अपने अनुभव से गरिमा, बराबरी और सुगम समाज की बात सुनें।',
+          deepInsightHi:
+            'Kuczewski व्यक्तिवादी Medical Model और Social/Minority-Group Model की तुलना करते हैं। वे दिखाते हैं कि Quality-of-Life (QoL/QALY) पैमानों में कैसे अनजाने ही Ableist पूर्वाग्रह छुपे होते हैं, और मुख्यधारा की Bioethics के लिए Structural Justice का एजेंडा तय करते हैं।',
         },
       ],
       concepts: [
@@ -548,6 +626,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Patrick Lin & Fritz Allhoff (2008): Untangling Human Enhancement & the Therapy–Enhancement Line',
           tier: 'Basic',
+          simpleBasicsHi:
+            'आम तौर पर माना जाता है कि Therapy बीमारी को ठीक करके शरीर को "Species-typical Normal" स्तर पर लाती है, जबकि Enhancement इंसान को सामान्य सीमा से आगे बढ़ाती है (जैसे याददाश्त या दौड़ने की रफ्तार बढ़ाने वाले चिप्स)। लेकिन Lin और Allhoff (2008) एक Vaccine का उदाहरण देकर दिखाते हैं कि यह लकीर कितनी धुंधली है। इसलिए किसी तकनीक को सिर्फ "अप्राकृतिक" कहकर खारिज करने के बजाय सीधे उसके नतीजों को देखना चाहिए।',
+          simpleDeepHi:
+            'Lin और Allhoff बताते हैं कि "Normalcy" की रेखा (Norman Daniels का स्वास्थ्य मानक) खुद अस्थिर है। इसलिए असली नैतिक बहस पांच ठोस मुद्दों पर होनी चाहिए: Safety (सुरक्षा), Distributive Equity (अमीर-गरीब की खाई), Coercion (नौकरी या पढ़ाई में दूसरों से पिछड़ने का दबाव), Authenticity (असली व्यक्तित्व), और Human Nature।',
           layer1_whatIsIt:
             'In *"Untangling the Debate: The Ethics of Human Enhancement"* (*NanoEthics* `2, 2008, pp. 251–264`), **Patrick Lin and Fritz Allhoff** clarify why futuristic debates around **cognitive stimulants, genetic engineering, longevity extension, and converging nanotechnology (`NBIC`)** stall endlessly: ethicists blur distinct questions around **defining enhancement vs. therapy**, **moral permissibility**, **positional inequality**, and **appeals to "human nature"**—requiring rigorous analytic untangling (`paired with Allen Buchanan 2011`).',
           layer2_whyItMattersAndAnalogy:
@@ -565,6 +647,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Mark G. Kuczewski (2001): Medical vs. Social Model & Disability Bioethics’ Critique of Ableist Bias',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'दिलचस्प बात यह है कि "Disability Paradox" दिखाता है कि जिन दिव्यांग लोगों की ज़िंदगी को स्वस्थ डॉक्टर कमतर या दुखी मान लेते हैं, वे खुद अपनी ज़िंदगी की गुणवत्ता (Quality of Life) को काफी संतोषजनक बताते हैं। Kuczewski (2001) Medical Model (जो कमी को सिर्फ शरीर के अंदर मानता है) की जगह Social Model पर ज़ोर देते हैं—जहां असली बाधा शरीर नहीं, बल्कि समाज का बनाया हुआ गैर-सहयोगी ढांचा है।',
+          simpleDeepHi:
+            'Kuczewski आगाह करते हैं कि गैर-दिव्यांग लोगों की गलत QoL और QALY धारणाएं Prenatal Testing, End-of-life फैसलों और संसाधनों के बंटवारे में गंभीर Ableist Bias पैदा करती हैं। वे Bioethics में दिव्यांग लोगों की Lived Testimony और भागीदारी को अनिवार्य बनाने की मांग करते हैं।',
           layer1_whatIsIt:
             'In his watershed target article *"Disability: An Agenda for Bioethics"* (*American Journal of Bioethics* `1(3), 2001, pp. 36–44`), **Mark G. Kuczewski** confronts an embarrassing historic rift: why have **disability rights scholars and activists viewed mainstream bioethics with deep distrust (`almost as an existential adversary`)**?! Diagnosing bioethics’ uncritical reliance on the **Medical Model of disability** and non-disabled clinicians’ bleak **Quality-of-Life (`QoL`) assumptions**, Kuczewski proposes an urgent agenda integrating the **Social Model**, **disabled lived testimony**, and **institutional accessibility** into the core of bioethics.',
           layer2_whyItMattersAndAnalogy:
@@ -582,6 +668,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Normalcy Under Interrogation: Bridging Enhancement (`Lin & Allhoff`) and Embodied Disability (`Scully 2008; Mukherjee et al. 2022`)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'यूनिट 4 के दोनों हिस्से—Human Enhancement और Disability Bioethics—एक ही सवाल के इर्द-गिर्द घूमते हैं: आखिर "Normal Body" क्या होती है? अगर हम मान लें कि शरीर में हर तरह की भिन्नता कोई खराबी है जिसे तकनीक से मिटाना ही बेहतर है, तो अनजाने में दिव्यांग लोगों को कमतर संदेश जाता है। Scully (2008) और Mukherjee et al. (2022) याद दिलाते हैं कि इंसान की ताकत सिर्फ औसत शरीर से नहीं, बल्कि हमारे पर्यावरण और समाज के सहयोग से तय होती है।',
+          simpleDeepHi:
+            'यहां Normalcy एक Value-free जीववैज्ञानिक तथ्य नहीं, बल्कि सामाजिक रूप से गढ़ा गया मानक साबित होती है (Scully 2008; Koch 2004)। Unit 4 का यह Synthesis दिखाता है कि Enhancement की वकालत (जैसे Buchanan 2011) और Crisis के समय होने वाले Medical Ableism (Mukherjee et al. 2022)—दोनों से बचने के लिए Embodied Difference का सम्मान करना ज़रूरी है।',
           layer1_whatIsIt:
             'Synthesizing Unit 4 (`Lin & Allhoff 2008` alongside `Kuczewski 2001`, `Jackie Leach Scully 2008`, and `Mukherjee et al. 2022`) reveals that **Human Enhancement** and **Disability Bioethics** both orbit the **exact same contested axis**: **"species-typical normal bodily functioning"**! Where enhancement theorists ask whether crossing *above* normalcy is virtuous or dangerous, disability bioethicists (`Scully 2008, Moral Bodies, Moral Difference`) expose how worshiping **"normalcy"** as the sole standard of a flourishing life stigmatizes non-normative bodies (`morphological difference`), fueling **backdoor eugenics (`selective termination, triage exclusion`)** unless enhancement ethics builds disability justice right into its core.',
           layer2_whyItMattersAndAnalogy:

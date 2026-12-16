@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Why does your mind bounce endlessly between yesterday’s regrets and tomorrow’s worries, even when you just want five minutes of peace? Over two thousand years ago, Patañjali’s Yoga Sūtra gave one of the sharpest psychological and philosophical answers ever written. Yoga here is not merely stretching on a mat; it is learning to quiet the spinning waves of thought (citta-vṛtti-nirodha) so your deeper, calm witness-self (Puruṣa) shines clearly, untangled from restless nature (Prakṛti). Through Swami Hariharānanda Āraṇya’s classic edition pairing Patañjali’s terse aphorisms with Vyāsa’s authoritative commentary, you travel through all four chapters—from mental stillness and ethical discipline to extraordinary focus and ultimate freedom (kaivalya).',
+    simpleOverviewHi:
+      'जब आप सिर्फ पांच मिनट की शांति चाहते हैं, तब भी आपका मन कल के पछतावे और आने वाले कल की चिंताओं के बीच लगातार क्यों भटकता रहता है? दो हज़ार साल से भी पहले, पतंजलि के Yoga Sūtra ने इसका सबसे पैना मनोवैज्ञानिक और दार्शनिक जवाब लिखा। यहाँ योग का मतलब केवल चटाई पर शरीर मोड़ना नहीं है; इसका असली अर्थ है विचारों की चंचल लहरों को शांत करना (citta-vṛtti-nirodha) ताकि आपका गहरा, शांत साक्षी-स्वयं (Puruṣa) चंचल प्रकृति (Prakṛti) के उलझाव से निकलकर साफ चमक सके। स्वामी हरिहरानंद आरण्य के क्लासिक संस्करण—जो पतंजलि के संक्षिप्त सूत्रों को व्यास की प्रामाणिक टीका के साथ जोड़ता है—के ज़रिए आप चारों अध्यायों से गुज़रते हैं: मानसिक स्थिरता और नैतिक अनुशासन से लेकर असाधारण एकाग्रता और अंतिम स्वतंत्रता (kaivalya) तक।',
     whatIsIt:
       '**Yoga Sūtra of Patañjali (`DU DSE 49`, 4 Credits)** is a systematic philosophical, psychological, and soteriological study of classical **Pātañjala Yoga** through the complete four-*pāda* text (*Samādhi, Sādhana, Vibhūti, Kaivalya*) read primarily alongside **Vyāsa’s *Yoga Bhāṣya*** in **Swami Hariharānanda Āraṇya’s (1983)** landmark *Yoga Philosophy of Patañjali* (`pp. xv–xxi, 113–410`), supplemented by classical commentaries (**Vācaspatimiśra’s *Tattva-vaiśāradī***, **Bhoja’s *Rājamārtaṇḍa***) and modern scholarship (**Woods 1914, Taimni 1961, Bryant 2009, Eliade 1958, Feuerstein 2001, Maas 2006/2013, Larson & Bhattacharya 1987**). Far more than physical posture, Yoga here stands as a rigorous **epistemology of meditative transformation** and a dualist metaphysics of liberation (`kaivalya`).',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Establishes Yoga’s position within classical Indian philosophy—its alliance with Sāṅkhya (`Seśvara Sāṅkhya`), textual history (`Pātañjalayogaśāstra`), major commentaries (`Vyāsa, Vācaspatimiśra, Bhoja, Hariharānanda Āraṇya 1983, pp. xv–xxi`), and foundational categories (`puruṣa, prakṛti, citta, kleśa, karma, saṃskāra`)—before examining the `Samādhi Pāda`: `citta-vṛtti-nirodha` (`YS 1.2`), the five `vṛttis`, `abhyāsa` and `vairāgya`, `sabīja` vs. `nirbīja samādhi`, and `Īśvara`.',
       simpleIntro:
         'Imagine looking into a windy pond: the ripples break your reflection into jagged fragments, even though the water itself is clear. Patañjali’s opening chapter (Samādhi Pāda) says your mind (citta) works the same way. Its opening definition—’Yoga is the stilling of the mind’s fluctuating waves’ (citta-vṛtti-nirodha)—sets the stage for the whole system. Working alongside Sāṃkhya philosophy’s map of pure awareness (Puruṣa) versus dynamic nature (Prakṛti), you classify five mental habits (from valid knowing to daydreaming and sleep), learn how steady practice (abhyāsa) and non-clinging (vairāgya) calm the water, and see why devotion to Īśvara (a supreme, untouched exemplar) speeds up clarity.',
+      simpleIntroHi:
+        'किसी हवा से हिलते तालाब में झांकने की कल्पना कीजिए: लहरें आपके चेहरे की परछाई को टूटे हुए टुकड़ों में बाँट देती हैं, जबकि पानी खुद बिल्कुल साफ होता है। पतंजलि का पहला अध्याय (Samādhi Pāda) कहता है कि आपका मन (citta) ठीक ऐसे ही काम करता है। इसकी पहली ही परिभाषा—’योग मन की चंचल तरंगों का रुकना है’ (citta-vṛtti-nirodha)—पूरे दर्शन की नींव रखती है। शुद्ध चेतना (Puruṣa) और गतिशील प्रकृति (Prakṛti) के Sāṃkhya नक्शे के साथ काम करते हुए, आप मन की पांच आदतों (सही ज्ञान से लेकर कल्पना और नींद तक) को बांटते हैं, देखते हैं कि निरंतर अभ्यास (abhyāsa) और आसक्ति छोड़ना (vairāgya) कैसे पानी को शांत करते हैं, और समझते हैं कि Īśvara का आदर्श ध्यान में तेज़ी कैसे लाता है।',
       readingGuides: [
         {
           citation: 'Hariharānanda Āraṇya, S. (1983) — Yoga Philosophy of Patañjali (pp. xv–xxi)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Before diving into the aphorisms, Hariharānanda Āraṇya lays out Yoga’s basic map: you are not your anxious thoughts. Pure silent awareness (Puruṣa) watches nature’s changing show (Prakṛti). Calming the mind’s five daily ripples through patient practice and letting go reveals that stillness—with Īśvara standing as an ever-free guiding ideal.',
           deepInsight:
             'Āraṇya’s introduction and Samādhi Pāda framework align Patañjali and Vyāsa’s Bhāṣya with Sāṃkhya dualism (satkāryavāda, three guṇas, and puruṣa-bahutva). He distinguishes cognitive (samprajñāta) from objectless (asamprajñāta) absorption while clarifying why Yoga adds Īśvara as an unblemished puruṣa-viśeṣa without making Him a creator deity.',
+          simpleTakeawayHi:
+            'सूत्रों में उतरने से पहले, हरिहरानंद आरण्य योग का बुनियादी नक्शा खींचते हैं: आप अपने बेचैन विचार नहीं हैं। शुद्ध मौन जागरूकता (Puruṣa) प्रकृति के बदलते तमाशे (Prakṛti) को देखती है। धैर्यपूर्ण अभ्यास और छोड़ने की कला से मन की पाँच दैनिक लहरों को शांत करना उस निश्चलता को सामने लाता है—जहाँ Īśvara एक सदा-मुक्त मार्गदर्शक आदर्श के रूप में खड़े हैं।',
+          deepInsightHi:
+            'आरण्य की भूमिका और Samādhi Pāda की रूपरेखा पतंजलि व व्यास के भाष्य को सांख्य द्वैतवाद (सत्कार्यवाद, तीन गुण, और पुरुष-बहुत्व) के साथ जोड़ती है। वे संप्रज्ञात (वस्तु-आधारित) और असंप्रज्ञात (निर्बीज) समाधि के बीच फर्क करते हैं और यह भी स्पष्ट करते हैं कि योग बिना ईश्वर को सृष्टिकर्ता बनाए उन्हें एक अमल पुरुष-विशेष (puruṣa-viśeṣa) के रूप में क्यों जोड़ता है।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Sāṅkhya–Yoga Alliance, Textual History & Foundational Ontology',
           tier: 'Basic',
+          simpleBasicsHi:
+            'शास्त्रीय Pātañjala Yoga भारतीय दर्शन के छह आस्तिक दर्शनों में से एक है और Sāṃkhya के साथ जुड़वाँ प्रणाली (samāna-tantra) बनाता है। जैसे एक खगोलशास्त्री (Sāṃkhya) ब्लैकबोर्ड पर गुरुत्वाकर्षण के सारे नियम लिख दे और एक अंतरिक्ष इंजीनियर (Yoga) उनसे बाहर निकलने का रॉकेट और प्रशिक्षण तैयार करे—दोनों मिलकर अचेतन Prakṛti व मन (citta) को शुद्ध साक्षी Puruṣa से अलग करने का रास्ता देते हैं।',
+          simpleDeepHi:
+            'इस ’Seśvara Sāṃkhya’ व्यवस्था में Yoga Sūtra के लगभग 195–196 सूत्र चार अध्यायों (Samādhi, Sādhana, Vibhūti, Kaivalya) में बंटे हैं, जिन्हें आधुनिक शोध (जैसे Maas) व्यास-भाष्य सहित एक जुड़े हुए ग्रंथ (Pātañjalayogaśāstra) के रूप में देखता है। यह दिखाता है कि कैसे क्लेश → कर्म → संस्कार → वृत्ति का चक्र बंधन चलाता है, जिसे योग अभ्यास से तोड़ा जाता है।',
           layer1_whatIsIt:
             'Classical **Pātañjala Yoga** is one of the six orthodox (`āstika`) *darśanas* of Indian philosophy, forming a twin system (*samāna-tantra*) with **Sāṅkhya** (`Larson & Bhattacharya 1987`; `Hariharānanda Āraṇya 1983, pp. xv–xxi`). While adopting Sāṅkhya’s dualist ontology—separating pure unchanging consciousness (**Puruṣa**) from dynamic, three-`guṇa` material nature (**Prakṛti**)—Yoga adds practical psychological discipline (`citta` cultivation) and a distinctive non-creator special `Puruṣa`, **Īśvara** (*Seśvara Sāṅkhya*).',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'YS 1.2–1.11: Yoga as Citta-Vṛtti-Nirodha & the Five Vṛttis',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'YS 1.2 योग की सबसे प्रसिद्ध परिभाषा देता है: ’योगश्चित्तवृत्तिनिरोधः’—मन के क्षेत्र (citta) की लहरों (vṛttis) का शांत हो जाना। पहाड़ी झील के तल पर पड़े सिक्के की तरह, हवा चलने पर लहरों की वजह से तस्वीर हिली हुई दिखती है; लेकिन जब पानी शांत होता है, तो साक्षी (Puruṣa) अपने असली शांत स्वरूप में टिक जाता है (YS 1.3)।',
+          simpleDeepHi:
+            'पतंजलि मन की पांच वृत्तियाँ (YS 1.6) गिनते हैं: Pramāṇa (सही ज्ञान), Viparyaya (भ्रम/गलती), Vikalpa (केवल शब्दों से बनी कल्पना), Nidrā (तमस-प्रधान नींद), और Smṛti (याददाश्त)। इनमें से हर वृत्ति या तो क्लेश बढ़ाने वाली (kliṣṭa) होती है या मुक्ति की ओर ले जाने वाली (akliṣṭa); और व्यास बताते हैं कि मन की पांच अवस्थाओं में से केवल अंतिम दो—Ekāgra (एकाग्र) और Niruddha (निस्तब्ध)—ही योग में फलदायी होती हैं।',
           layer1_whatIsIt:
             'Patañjali’s master definition in **YS 1.2** states: **“Yoga is the cessation of the fluctuations of the mind-field” (`yogaś citta-vṛtti-nirodhaḥ`)**. When all five kinds of mental modifications (`pramāṇa, viparyaya, vikalpa, nidrā, smṛti`, `YS 1.6`) are stilled, the seer (`Puruṣa`) abides in its own true nature (`YS 1.3`); otherwise, it conforms itself to those fluctuations (`vṛtti-sārūpya`, `YS 1.4`).',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Abhyāsa, Vairāgya, Samādhi Stages & Īśvara (YS 1.12–1.51)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'व्यास मन को एक ऐसी नदी (citta-nadī) बताते हैं जो या तो संसार की ओर बहती है या मुक्ति की ओर। YS 1.12 में पतंजलि इसके लिए दो कदम बताते हैं: Vairāgya (संसार के आकर्षण की तरफ बहने वाले रास्ते पर बांध लगाना) और Abhyāsa (निरंतर, ईमानदार अभ्यास से मन को शांति के रास्ते की ओर मोड़ना)। इसमें Īśvara (प्रणव/ॐ के जाप से) एक बिना दोष वाले प्रकाशस्तंभ की तरह मदद करते हैं।',
+          simpleDeepHi:
+            'अभ्यास और वैराग्य से समाधि दो बड़े चरणों में बढ़ती है: पहले Apara-vairāgya से Samprajñāta (Sabīja / बीज सहित) समाधि आती है, जो vitarka, vicāra, ānanda और asmitā के सूक्ष्म स्तरों से गुज़रती है; और फिर पर-वैराग्य (Para-vairāgya) से Asamprajñāta (Nirbīja / बिना किसी विचार-बीज के) समाधि प्राप्त होती है। यहाँ Īśvara संसार रचने वाले मालिक नहीं, बल्कि क्लेश-कर्म से सदा अछूते ’puruṣa-viśeṣa’ (YS 1.24) हैं।',
           layer1_whatIsIt:
             'Patañjali specifies a twin method for stilling `citta-vṛtti` (**YS 1.12**): **abhyāsa** (sustained, earnest practice to remain in steadiness, `YS 1.13–1.14`) and **vairāgya** (dispassion/detachment from seen and scripturally promised objects, `YS 1.15–1.16`). Through them, the mind ascends from **sabīja / samprajñāta samādhi** (seeded cognitive absorption) to **nirbīja / asamprajñāta samādhi** (seedless cessation), optionally aided by devotion to **Īśvara** (`YS 1.23–1.29`).',
           layer2_whyItMattersAndAnalogy:
@@ -218,6 +238,8 @@ const suite: CourseStudySuite = {
         'Examines Patañjali’s diagnostic and therapeutic path for minds not yet ready for immediate `Samādhi Pāda` absorption (`Hariharānanda Āraṇya 1983, pp. 113–248`): **Kriyā Yoga** (`tapas, svādhyāya, Īśvara-praṇidhāna`), the five **Kleśas** (`avidyā, asmitā, rāga, dveṣa, abhiniveśa`) and the fourfold soteriological schema (`heya, heyahetu, hāna, hānopāya`), and all eight limbs of **Aṣṭāṅga Yoga** (`yama, niyama, āsana, prāṇāyāma, pratyāhāra, dhāraṇā, dhyāna, samādhi`).',
       simpleIntro:
         'You cannot jump straight into effortless stillness if your daily life is full of conflict, dishonesty, and inner tension. Chapter Two (Sādhana Pāda) gets practical—diagnosing why we suffer in the first place! Patañjali traces our pain to five hidden mental knots (kleśas): mistaking the temporary for permanent (avidyā), inflating an ego (’I-ness’), clinging to pleasure, recoiling from pain, and fearing extinction. To untangle them, he introduces Action Yoga (Kriyā Yoga) and the famous Eight Limbs—beginning with outer ethical commitments (yama), personal habits (niyama), steady posture (āsana), breath regulation (prāṇāyāma), and turning the senses inward (pratyāhāra) like a turtle tucking in its limbs.',
+      simpleIntroHi:
+        'अगर आपकी रोज़ की ज़िंदगी झगड़ों, बेईमानी और अंदरूनी तनाव से भरी है, तो आप सीधे गहरी निश्चलता में छलांग नहीं लगा सकते। दूसरा अध्याय (Sādhana Pāda) बेहद व्यावहारिक हो जाता है—यह बताकर कि हमें दुख होता ही क्यों है! पतंजलि हमारे दर्द की जड़ पाँच छिपी हुई मानसिक गाँठों (kleśas) में खोजते हैं: अस्थायी को स्थायी समझना (avidyā), अहंकार (’मैं-पन’) पालना, सुख से चिपकना, दुख से नफरत करना और मौत या मिटने से डरना। इन्हें सुलझाने के लिए वे क्रिया योग (Kriyā Yoga) और प्रसिद्ध अष्टांग योग (Eight Limbs) लाते हैं—बाहरी नैतिक नियमों (yama), निजी अनुशासन (niyama), स्थिर आसन, प्राणायाम और कछुए के अंगों की तरह इंद्रियों को भीतर मोड़ने (pratyāhāra) से शुरुआत करते हुए।',
       readingGuides: [
         {
           citation: 'Hariharānanda Āraṇya, S. (1983) — Yoga Philosophy of Patañjali (pp. 113–248)',
@@ -225,6 +247,10 @@ const suite: CourseStudySuite = {
             'Why do we keep hurting ourselves even when we want happiness? Patañjali identifies five root habits—starting with forgetting our true nature—and offers a step-by-step training plan: honest, non-violent living (yama and niyama), steady posture, calm breathing, and unplugging senses from constant distraction so inward focus can begin.',
           deepInsight:
             'Reading Sādhana Pāda with Vyāsa’s commentary, Āraṇya analyzes the causal anatomy of suffering (duḥkha-vāda and the five kleśas), karmic deposit mechanics (karmāśaya), and the progressive eightfold structure (aṣṭāṅga-yoga), treating pratyāhāra as the crucial pivot from external ethical-somatic preparation (bahiraṅga) to internal contemplative discipline.',
+          simpleTakeawayHi:
+            'सुख चाहने के बावजूद हम खुद को बार-बार चोट क्यों पहुँचाते रहते हैं? पतंजलि पाँच मूल आदतों—अपनी सच्ची प्रकृति को भूल जाने से शुरू होकर—की पहचान करते हैं और एक क्रमिक प्रशिक्षण योजना देते हैं: ईमानदार व अहिंसक जीवन (yama और niyama), स्थिर आसन, शांत सांस, और लगातार भटकाव से इंद्रियों का संपर्क तोड़ना ताकि भीतरी एकाग्रता शुरू हो सके।',
+          deepInsightHi:
+            'व्यास की टीका के साथ Sādhana Pāda को पढ़ते हुए, आरण्य दुख के कारण-तंत्र (दुखवाद और पांच क्लेश), कर्माशय के नियम, और क्रमिक अष्टांग-योग ढांचे का विश्लेषण करते हैं—जहाँ प्रत्याहार को बाहरी नैतिक-शारीरिक तैयारी (बहिरंग) और भीतरी ध्यानात्मक अनुशासन (अंतरंग) के बीच के निर्णायक मोड़ के रूप में देखा गया है।',
         },
       ],
       concepts: [
@@ -232,6 +258,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Kriyā Yoga & the Five Kleśas: Psychology of Suffering (YS 2.1–2.16)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'चंचल मन सीधे उच्च समाधि में नहीं बैठ सकता, इसलिए YS 2.1 क्रिया योग (Tapas, Svādhyāya और Īśvara-praṇidhāna) से शुरुआत करता है। जैसे बगीचे में गहरी जड़ वाली खरपतवार (kleśas) को सीधे हाथ से उखाड़ने के बजाय पहले पानी बंद करके कमजोर (’tanu’) किया जाता है, वैसे ही क्रिया योग हमारी पाँच बुनियादी मानसिक उलझनों की ताकत को ढीला कर देता है।',
+          simpleDeepHi:
+            'पांच क्लेशों (YS 2.3–2.9) की जड़ Avidyā (अस्थायी को नित्य, दुख को सुख और अन-आत्मा को आत्मा मानना) है, जिससे Asmitā (अस्मिता), Rāga (राग), Dveṣa (द्वेष) और Abhiniveśa (जीने की अंधी आसक्ति/मृत्यु-भय) निकलते हैं। पतंजलि इसी हिस्से में चार चिकित्सा-सत्यों (Heya, Heyahetu, Hāna, Hānopāya) जैसा ढाँचा भी प्रस्तुत करते हैं—कि दुख से बचा जा सकता है और उसका अचूक उपाय विवेकख्याति है।',
           layer1_whatIsIt:
             'Because restless (`vyutthita`) minds cannot plunge straight into `nirbīja samādhi`, Unit 2 opens (**YS 2.1**) with **Kriyā Yoga** (the Yoga of Action): **tapas** (disciplined austerity/endurance), **svādhyāya** (self-study and mantra/scriptural recitation), and **Īśvara-praṇidhāna** (surrendering fruits of action to `Īśvara`). Its twin purpose (**YS 2.2**) is cultivating `samādhi` and attenuating (**tanūkaraṇa**) the five **kleśas**—the psychological roots of existential suffering (`duḥkha`).',
           layer2_whyItMattersAndAnalogy:
@@ -249,6 +279,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Bahiraṅga Sādhana: Yama, Niyama, Āsana & Prāṇāyāma (YS 2.29–2.53)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'बिना नैतिकता (yama और niyama) के समाधि चाहना वैसा ही है जैसे बजते हुए सायरनों से भरे कमरे में शांत संगीत रिकॉर्ड करने की कोशिश करना। झूठ, हिंसा या लालच मन में लगातार उथल-पुथल पैदा करते हैं; इसलिए अष्टांग योग (YS 2.29) के पहले चार बाहरी अंग (Bahiraṅga)—Yama, Niyama, Āsana (स्थिर और सुखद बैठना, YS 2.46) और Prāṇāyāma—जीवन और सांस को शांत व व्यवस्थित करते हैं।',
+          simpleDeepHi:
+            'व्यास के अनुसार पांच यमों (अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह) में Ahiṃsā सबका मूल है और यह जाति, देश, काल व परिस्थिति से परे ’महाव्रत’ (YS 2.31) है। नकारात्मक विचार आने पर उनके विपरीत शुभ विचार लाना (’प्रतिपक्ष-भावना’, YS 2.33) सिखाया जाता है, और प्राणायाम से ज्ञान के प्रकाश पर पड़ा पर्दा हटकर मन धारणा के योग्य हो जाता है (YS 2.52–53)।',
           layer1_whatIsIt:
             'Within **Aṣṭāṅga Yoga** (`YS 2.29`), the outer ethical and psychophysical limbs (**bahiraṅga**)—**Yama** (social restraints), **Niyama** (personal observances), **Āsana** (steady, comfortable posture, `YS 2.46`), and **Prāṇāyāma** (regulation of breath, `YS 2.49`)—systematically quiet outward interpersonal violence, inner restlessness, bodily agitation, and autonomic breath fluctuation so meditative inwardness becomes possible.',
           layer2_whyItMattersAndAnalogy:
@@ -266,6 +300,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Pratyāhāra as Pivot & the Cognitive-Contemplative Arc (YS 2.54–2.55 & Bridge to Dhāraṇā–Samādhi)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'साधन पाद के अंत में Pratyāhāra (YS 2.54–55) आता है, जो बाहरी अनुशासन और भीतरी ध्यान के बीच का पुल है। व्यास इसके लिए रानी मक्खी और उसके झुंड का सुंदर उदाहरण देते हैं: जब रानी मक्खी छत्ते में शांत बैठ जाती है, तो बाकी सारी मक्खियाँ बिना एक-एक को पकड़े अपने आप शांत बैठ जाती हैं—वैसे ही जब मन बाहर भागना बंद कर देता है, तो सारी इंद्रियाँ अपने आप भीतर की ओर मुड़ जाती हैं।',
+          simpleDeepHi:
+            'प्रत्याहार में इंद्रियाँ बाहरी विषयों (शब्द, स्पर्श, रूप, रस, गंध) से जुड़ना छोड़कर संयमित चित्त के स्वरूप का अनुकरण करती हैं (YS 2.54)। इससे इंद्रियों पर पूरा नियंत्रण मिल जाता है और साधक अंतरंग योग (Antaraṅga—धारणा, ध्यान और समाधि) में प्रवेश के लिए तैयार हो जाता है—हालाँकि YS 3.8 स्पष्ट करता है कि यह अंतरंग त्रयी भी निर्बीज समाधि की तुलना में अभी बहिरंग ही है।',
           layer1_whatIsIt:
             'Closing `Sādhana Pāda` (**YS 2.54–2.55**), **Pratyāhāra** (sensory withdrawal) acts as the crucial hinge between outer physical/ethical discipline (`yama`–`prāṇāyāma`) and inner contemplative practice (`dhāraṇā, dhyāna, samādhi`). In `pratyāhāra`, when the senses disengage from external objects, they imitate the restrained form of the mind itself (`cittasya svarūpānukāra`), yielding supreme sensory mastery (`paramā vaśyatā`, `YS 2.55`).',
           layer2_whyItMattersAndAnalogy:
@@ -374,6 +412,8 @@ const suite: CourseStudySuite = {
         'Explores the inner contemplative triad (`dhāraṇā, dhyāna, samādhi`) unified as **saṃyama**, the subtle transformations of `citta` (*pariṇāma-traya*: `nirodha, samādhi, ekāgratā` alongside `dharma–lakṣaṇa–avasthā pariṇāma`), the **siddhis** (`vibhūtis`), competing **hermeneutic approaches** (literal, symbolic, psychological), and **epistemological concerns** regarding extraordinary knowledge (`Hariharānanda Āraṇya 1983, pp. 249–345`).',
       simpleIntro:
         'What happens when a distracted mind finally learns to stay with one object without drifting? Chapter Three (Vibhūti Pāda) traces the three inner stages of deep meditation: holding attention (dhāraṇā), letting attention flow like pouring oil (dhyāna), and merging completely with the object (samādhi). Together, these three form saṃyama—laser-like focus. Patañjali and Vyāsa describe astonishing insights and powers (siddhis) said to arise from saṃyama—reading whether literally, symbolically, or psychologically—yet warn clearly that getting dazzled by superpowers is a trap. True wisdom (vivekaja-jñāna) simply distinguishes pure awareness from even the brightest mental mirror.',
+      simpleIntroHi:
+        'जब भटकता हुआ मन आखिरकार बिना फिसले किसी एक चीज़ पर टिकना सीख ले, तो क्या होता है? तीसरा अध्याय (Vibhūti Pāda) गहरे ध्यान के तीन भीतरी चरणों का वर्णन करता है: ध्यान को एक जगह रोकना (dhāraṇā), तेल की धार की तरह विचार का लगातार बहना (dhyāna), और केवल विषय ही रह जाने तक उसमें लय हो जाना (samādhi)। ये तीनों मिलकर ’संयम’ (saṃyama) कहलाते हैं—लेज़र जैसा तीखा फोकस। पतंजलि और व्यास इस संयम से मिलने वाली अद्भुत अंतर्दृष्टियों और सिद्धियों (powers) का वर्णन करते हैं—जिन्हें अलग-अलग विद्वान शाब्दिक, प्रतीकात्मक या मनोवैज्ञानिक ढंग से पढ़ते हैं—लेकिन साफ़ चेतावनी भी देते हैं कि चमत्कारी शक्तियों के मोह में फँसना एक जाल है; असली लक्ष्य तो विवेक-ज्ञान है जो शुद्ध चेतना को सबसे चमकदार मन से भी अलग देख लेता है।',
       readingGuides: [
         {
           citation: 'Hariharānanda Āraṇya, S. (1983) — Yoga Philosophy of Patañjali (pp. 249–345)',
@@ -381,6 +421,10 @@ const suite: CourseStudySuite = {
             'Moving from effortful concentration to seamless absorption (samādhi) reshapes how the mind processes time and change. Patañjali lists extraordinary perceptual powers (siddhis) that deep focus can unlock, yet insists they are mere side-effects—the real goal is razor-sharp discernment seeing awareness clearly apart from mental energy.',
           deepInsight:
             'Āraṇya unpacks the three internal transformations of citta (nirodha, samādhi, and ekāgratā pariṇāmas in YS 3.9–15) alongside Vyāsa’s realist theory of dharmi-dharma change. He situates extraordinary cognitions (prātibha and vivekaja-jñāna) epistemically while demonstrating why attachment to vibhūtis obstructs ultimate discrimination (sattva-puruṣa-anyatā-khyāti).',
+          simpleTakeawayHi:
+            'कोशिश भरी एकाग्रता से सहज समाधि की ओर बढ़ना इस बात को बदल देता है कि मन समय और बदलाव को कैसे ग्रहण करता है। पतंजलि गहरे फोकस से मिलने वाली असाधारण क्षमताओं (siddhis) की सूची देते हैं, लेकिन ज़ोर देकर कहते हैं कि वे केवल राह में मिलने वाले सह-उत्पाद (side-effects) हैं—असली लक्ष्य वह पैना विवेक है जो जागरूकता को मानसिक ऊर्जा से अलग साफ देख ले।',
+          deepInsightHi:
+            'आरण्य YS 3.9–15 में चित्त के तीन आंतरिक परिणामों (निरोध, समाधि और एकाग्रता परिणाम) को व्यास के यथार्थवादी ’धर्मि-धर्म’ बदलाव के सिद्धांत के साथ खोलते हैं। वे असाधारण ज्ञान (प्रातिभ और विवेकज-ज्ञान) को ज्ञानमीमांसा में स्थान देते हैं और दिखाते हैं कि विभूतियों से लगाव अंतिम विवेक (सत्त्व-पुरुष-अन्याता-ख्याति) में कैसे बाधा बनता है।',
         },
       ],
       concepts: [
@@ -388,6 +432,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'From Dhāraṇā to Samādhi: Saṃyama & the Three Mental Pariṇāmas (YS 3.1–3.15)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'धारणा, ध्यान और समाधि को बर्तन से कप में तेल डालने (taila-dhārā) की तरह समझिए: बार-बार बर्तन को कप के ऊपर लाना Dhāraṇā है; बिना टूटे तेल की एक सीधी सुनहरी धार का गिरते रहना Dhyāna है; और जब बर्तन व डालने वाले का होश मिटकर बस तेल और कप ही दिखें तो वह Samādhi है। एक ही विषय पर इन तीनों का एक साथ सध जाना ’Saṃyama’ (YS 3.4) कहलाता है।',
+          simpleDeepHi:
+            'YS 3.9–3.15 दिखाते हैं कि मन और पदार्थ कैसे बदलते हैं: मन के भीतर तीन Citta-pariṇāmas होते हैं—Nirodha-pariṇāma (पुराने चंचल संस्कारों का दबकर शांति के संस्कार उठना), Samādhi-pariṇāma (मन का बिखराव घटकर एक बिंदु पर जुड़ना), और Ekāgratā-pariṇāma (एक के बाद एक बिल्कुल एक जैसा शांत विचार बहना); ठीक वैसे ही जैसे भौतिक संसार में धर्म, लक्षण और अवस्था परिणाम चलते हैं।',
           layer1_whatIsIt:
             'Opening *Vibhūti Pāda*, **dhāraṇā** (holding attention on a locus, `YS 3.1`), **dhyāna** (unbroken stream of uniform cognition, `YS 3.2`), and **samādhi** (absorption where only the object shines forth, `YS 3.3`) merge into a single three-tiered contemplative discipline on one object called **saṃyama** (`YS 3.4`). Mastering `saṃyama` yields the radiant light of wisdom (**prajñāloka**, `YS 3.5`) and reveals three profound transformations (**pariṇāmas**) of `citta` (`YS 3.9–3.12`).',
           layer2_whyItMattersAndAnalogy:
@@ -405,6 +453,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Siddhis (Vibhūtis) & Hermeneutic Approaches: Literal, Symbolic, Psychological',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'विभूति पाद का बड़ा हिस्सा (YS 3.16–3.52) संयम से मिलने वाली चमत्कारी सिद्धियों—जैसे दूसरों का मन पढ़ना, अदृश्य होना या शरीर पर नियंत्रण—की बात करता है। मान लीजिए कोई पर्वतारोही चोटी (kaivalya) तक जाते हुए रास्ते में सुंदर नज़ारों (siddhis) के पास रुककर फोटो खिंचवाने और घमंड करने लगे, तो उसकी असली चढ़ाई वहीं रुक जाएगी। इसलिए पतंजलि YS 3.37 में साफ कहते हैं कि ये समाधि में बाधाएँ (upasargas) हैं।',
+          simpleDeepHi:
+            'इन सिद्धियों को पढ़ने के तीन प्रमुख तरीके हैं: यथार्थवादी/शाब्दिक (व्यास, वाचस्पति मिश्र, Bryant—जो इन्हें सत्कार्यवाद के तहत प्रकृति की सूक्ष्म शक्तियाँ मानते हैं), प्रतीकात्मक (Taimni, Feuerstein), और मनोवैज्ञानिक/संरचनात्मक (Eliade, आरण्य)। लेकिन व्याख्या चाहे जो हो, YS 3.50 तय करता है कि सर्वज्ञता और सर्वशक्तिमत्ता से भी वैराग्य (vairāgya) रखने पर ही बंधन के बीज नष्ट होते हैं।',
           layer1_whatIsIt:
             'Roughly two-thirds of *Vibhūti Pāda* (`YS 3.16–3.52`) catalogs extraordinary attainments (**vibhūtis / siddhis**) unlocked by applying `saṃyama` to specific objects—such as reading others’ minds (`YS 3.19`), invisibility (`YS 3.21`), knowing time of death (`YS 3.22`), cosmic/inner anatomy (`YS 3.26–3.31`), disembodied flight (`YS 3.42`), and mastery over the five elements (`bhūta-jaya`, `YS 3.44–3.45`). Crucially, `YS 3.37` warns these powers are **attainments (`siddhis`) in the outward-turned state (`vyutthāna`), yet obstacles (`upasargas`) to `samādhi`**!',
           layer2_whyItMattersAndAnalogy:
@@ -422,6 +474,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Epistemology of Extraordinary Knowledge: Prātibha, Vivekaja-Jñāna & Puruṣa-Sattva Purity (YS 3.33–3.55)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'सामान्य इंद्रियों और अनुमान से दुनिया को जानना कम रोशनी में नक्शा पढ़ने जैसा है—वह रोज़ के काम तो चलाता है, लेकिन हमेशा शब्दों और इंद्रियों की सीमा में बंधा रहता है। इसके उलट योगज-प्रत्यक्ष (yogi-pratyakṣa) और प्रातिभ ज्ञान (YS 3.33) बिना किसी बाहरी उपकरण के सीधे सत्य को देख लेने जैसा है—जिसका शिखर Vivekaja-jñāna है, जो बुद्धि के सबसे शुद्ध भाग (Sattva) और साक्षी (Puruṣa) का भेद साफ देख लेता है।',
+          simpleDeepHi:
+            'YS 3.33–3.55 तीन बड़े ज्ञान-सोपान गिनते हैं: Prātibha (स्वतःस्फूर्त अंतर्ज्ञान), Puruṣa-sattva विवेक (YS 3.35—यह जानना कि अनुभव बुद्धि का है और मैं केवल शुद्ध साक्षी हूँ), और क्रम-रहित सब कुछ एक साथ जानने वाला Tāraka / Vivekaja-jñāna (YS 3.54)। जब बुद्धि के सत्व की पवित्रता Puruṣa की पवित्रता के बराबर शांत हो जाती है (YS 3.55), तो वही Kaivalya है।',
           layer1_whatIsIt:
             'Beyond spectacular powers, *Vibhūti Pāda* develops a rigorous **epistemology of yogic perception (`yogi-pratyakṣa`)**: culminating in spontaneous intuitive omniscience (**prātibha**, `YS 3.33`), cognition of the distinction between `sattva` and `Puruṣa` (`YS 3.35, 3.49`), and **tāraka / vivekaja-jñāna** (discriminative knowledge born of `saṃyama` on sequential moments, `kṣaṇa-tat-kramayoḥ`, `YS 3.52–3.54`), ending in **YS 3.55**: *kaivalya* upon equal purity of `sattva` and `Puruṣa`.',
           layer2_whyItMattersAndAnalogy:
@@ -530,6 +586,8 @@ const suite: CourseStudySuite = {
         'Synthesizes Yoga’s mature metaphysics and soteriology (`Hariharānanda Āraṇya 1983, pp. 346–410`): **karma**, subliminal **vāsanās**, and **citta-pariṇāma** (`nirmāṇa-citta`, fourfold `karma`); **guṇa** theory, **dharma-megha-samādhi**, and dis-identification (`pratiprasava`); the nature of **kaivalya** (`YS 4.34`); Yoga’s dualist commitments; and inter-school polemics against **Buddhist** (`Vijñānavāda` / `anātman`) and **Advaita Vedānta** critiques of dualism.',
       simpleIntro:
         'In the final chapter (Kaivalya Pāda), Patañjali steps back to defend Yoga’s whole picture of mind and reality against rival philosophies—especially Buddhist thinkers who denied both enduring physical objects and an unchanging self! If thoughts flicker past like frames in a movie, asks Patañjali, who remembers them and why do two people look at the exact same tree? Tracing how hidden habit-seeds (vāsanās) drive karma, why one shared material world exists independently of our moods, and how the mind itself cannot illuminate itself without the light of Puruṣa, the book closes with ’aloneness’ (kaivalya): awareness resting cleanly in its own native freedom.',
+      simpleIntroHi:
+        'अंतिम अध्याय (Kaivalya Pāda) में पतंजलि थोड़ा पीछे हटकर योग के पूरे मन और वास्तविकता के चित्र का बचाव अपने प्रतिद्वंद्वियों से करते हैं—खासकर उन बौद्ध चिंतकों से जो न तो स्थायी बाहरी वस्तुएँ मानते थे और न ही कोई न बदलने वाला स्वयं! पतंजलि पूछते हैं कि अगर विचार फिल्म के फ्रेम की तरह पल भर में आकर मिट जाते हैं, तो उन्हें याद कौन रखता है और दो लोग एक ही पेड़ को क्यों देखते हैं? छुपी हुई वासनाओं (vāsanās) से कर्म कैसे चलते हैं, हमारी भावनाओं से अलग एक साझा भौतिक दुनिया कैसे मौजूद है, और मन खुद को बिना Puruṣa की रोशनी के क्यों नहीं देख सकता—यह समझाते हुए ग्रंथ ’कैवल्य’ (kaivalya) पर समाप्त होता है: जहाँ चेतना अपनी स्वाभाविक आज़ादी में निश्चल ठहर जाती है।',
       readingGuides: [
         {
           citation: 'Hariharānanda Āraṇya, S. (1983) — Yoga Philosophy of Patañjali (pp. 346–410)',
@@ -537,6 +595,10 @@ const suite: CourseStudySuite = {
             'Can everything just be a private dream inside my head? Patañjali answers no: a real world sits outside us, even though our likes and dislikes color how we react to it. As habit-imprints dissolve, even the desire for spiritual fame falls away (’Dharma-cloud’ samādhi), leaving pure awareness permanently free and untouched.',
           deepInsight:
             'Āraṇya’s commentary on Kaivalya Pāda illuminates Yoga’s polemic against Yogācāra idealism (YS 4.14–17)—defending mind-independent object realism and non-self-luminosity of citta (YS 4.19)—and traces the final withdrawal of the guṇas (guṇa-pratiprasava) from dharma-megha-samādhi into kaivalya, while inviting comparison with Buddhist and Advaita critiques.',
+          simpleTakeawayHi:
+            'क्या सब कुछ केवल मेरे सिर के अंदर चल रहा एक निजी सपना हो सकता है? पतंजलि ’ना’ कहते हैं: हमारे बाहर एक असली दुनिया मौजूद है, भले ही हमारी पसंद-नापसंद यह रंग भरती हो कि हम उस पर कैसी प्रतिक्रिया देते हैं। जैसे-जैसे आदतों के संस्कार घुलते हैं, यहाँ तक कि आध्यात्मिक शोहरत की इच्छा भी झड़ जाती है (’धर्ममेघ समाधि’), और शुद्ध चेतना हमेशा के लिए मुक्त व अछूती रह जाती है।',
+          deepInsightHi:
+            'कैवल्य पाद पर आरण्य की टीका योगाचार विज्ञानवाद (idealism) के खिलाफ़ योग के तर्क (YS 4.14–17) को रोशन करती है—मन से स्वतंत्र वस्तु-यथार्थवाद और चित्त की अ-स्वयंप्रकाशिता (YS 4.19) का बचाव करते हुए—तथा धर्ममेघ-समाधि से गुणों के प्रतिप्रसव (guṇa-pratiprasava) और कैवल्य तक की अंतिम यात्रा को रेखांकित करती है।',
         },
       ],
       concepts: [
@@ -544,6 +606,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Karma, Vāsanā Latency & Anti-Buddhist Realist Ontology (YS 4.1–4.22)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'एक ही गुलाब के फूल को देखकर एक कंजूस उसकी कीमत सोचकर परेशान होता है और एक वनस्पतिशास्त्री उसकी सुंदर बनावट पर मुग्ध होता है (YS 4.15)। क्या दो लोगों की अलग भावना का मतलब यह है कि बाहर कोई असली गुलाब है ही नहीं? पतंजलि बौद्ध विज्ञानवाद (citta-mātra) को खारिज करते हुए कहते हैं कि वस्तु एक ही है, बस मन की आदतों (vāsanās) के कारण उस पर प्रतिक्रिया अलग होती है।',
+          simpleDeepHi:
+            'YS 4.1–4.22 में पतंजलि तीन सिद्धांत जोड़ते हैं: योगी के कर्म न सफेद (पुण्य) और न काले (पाप) यानी ’अशुक्लाकृष्ण’ (YS 4.7) होते हैं इसलिए नए कर्म नहीं बनाते; वस्तु हमारे मन के सोचने की मोहताज नहीं है (YS 4.15–16); और मन खुद एक दृश्य वस्तु होने के कारण स्वयं-प्रकाश (na svābhāsa, YS 4.19) नहीं है—उसे जानने के लिए न बदलने वाले साक्षी Puruṣa (YS 4.18) की ज़रूरत है।',
           layer1_whatIsIt:
             'The opening half of *Kaivalya Pāda* (`YS 4.1–4.22`) connects moral psychology with realism: ordinary actions are white (`śukla`), black (`kṛṣṇa`), or mixed, whereas a yogin’s action is **neither white nor black (`aśuklākṛṣṇa`)** (`YS 4.7`), producing no new `karma`. Meanwhile, subliminal **vāsanās** (beginningless habit-dispositions) persist across time, space, and birth via memory–`saṃskāra` identity (`YS 4.9–4.10`)—leading Patañjali (`YS 4.14–4.22`) to mount a direct metaphysical refutation of Buddhist *Vijñānavāda* (`mind-only` idealism).',
           layer2_whyItMattersAndAnalogy:
@@ -561,6 +627,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Guṇa Theory, Dharma-Megha-Samādhi & Kaivalya (YS 4.23–4.34)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'सांख्य-योग अपनी अंतिम स्थिति को मंच छोड़ती हुई एक नर्तकी (Prakṛti) के उदाहरण से समझाता है: प्रकृति का सारा नाच (सत्व-रजस-तमस का बदलाव) तभी तक चलता है जब तक Puruṣa को अनुभव और मुक्ति का बोध न हो जाए। जब विवेक होने के बाद भी योगी किसी आध्यात्मिक लाभ या शक्ति की बिल्कुल इच्छा नहीं रखता (’akusīda’), तो धर्ममेघ समाधि (Dharma-megha-samādhi) आती है और सारे क्लेश व कर्म हमेशा के लिए उखड़ जाते हैं।',
+          simpleDeepHi:
+            'YS 4.23–4.34 के अंतिम सोपान में, मन चाहे देखने वाले और देखे जाने वाले दोनों से रंगा दिखे, पर वह केवल दूसरे (Puruṣa) के लिए ही काम करता है (parārtha)। धर्ममेघ समाधि के बाद क्लेश और कर्म की निवृत्ति होती है, गुण अपना काम पूरा करके अपने मूल कारण में वापस लौट जाते हैं (guṇa-pratiprasava), और चिति-शक्ति अपने शुद्ध स्वरूप में टिक जाती है (YS 4.34)—यही Kaivalya है।',
           layer1_whatIsIt:
             'The climax of the *Yoga Sūtra* (`YS 4.23–4.34`) traces total **dis-identification** (`viveka-khyāti` unbroken by latent habits): even when discriminative vision shines everywhere, the yogin who refuses any egoic profit (`akusīda`) enters **dharma-megha-samādhi** (“cloud of virtue absorption,” `YS 4.29`), permanently uprooting `kleśas` and `karmas` (`YS 4.30`). Once the `guṇas` have fulfilled both `Puruṣa`’s aims (`bhoga` and `apavarga`), they undergo **pratiprasava** (involution back into `Prakṛti`), leaving **kaivalya** (`YS 4.34`)—either the involution of purpose-emptied `guṇas` or consciousness-power (`citi-śakti`) established in its own pure nature (`svarūpa-pratiṣṭhā`).',
           layer2_whyItMattersAndAnalogy:
@@ -578,6 +648,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Yoga’s Metaphysical Commitments vs. Buddhist & Advaita Critiques of Dualism',
           tier: 'Expert',
+          simpleBasicsHi:
+            'चेतना के रहस्य पर मानो तीन बड़े संप्रदाय एक मेज़ पर बैठे हों: बौद्ध कहते हैं कि केवल बहती नदी (skandhas) है और किसी स्थिर किनारे (Puruṣa) की ज़रूरत नहीं; अद्वैत वेदांती कहते हैं कि केवल एक असीम महासागर (Brahman) है और लहरें केवल आभास हैं; जबकि पतंजलि का योग द्वैतवाद (dualism) पर डटा रहता है कि अनंत Puruṣa और वास्तविक Prakṛti दोनों अलग-अलग सच हैं।',
+          simpleDeepHi:
+            'यहाँ तीन-तरफा दार्शनिक टकराव दिखता है: बौद्ध योग पर आरोप लगाते हैं कि एक बिल्कुल निष्क्रिय, न बदलने वाला Puruṣa भला मन को देख या जान कैसे सकता है (अर्थक्रियाकारित्व का विरोध); वहीं Advaita पूछता है कि जड़ प्रकृति बिना किसी बड़े आधार के अपने आप कैसे काम करती है और कई अलग-अलग Puruṣas कैसे हो सकते हैं। फिर भी शास्त्रीय योग अपनी अलग पहचान बचाए रखता है—उसके लिए मुक्ति अद्वैत विलय नहीं, बल्कि प्रकृति से अलग हो जाना (’viyoga’ / संयोगाभाव) है।',
           layer1_whatIsIt:
             'Pātañjala Yoga stands squarely on **dualistic realism (`dvaita`) + plurality of Puruṣas (`puruṣa-bahutva`) + real transformation of Prakṛti (`satkāryavāda / pariṇāmavāda`)**. Consequently, Yoga faces sustained cross-fire from two rival giants of Indian philosophy: **Buddhism** (which rejects permanent `Puruṣa`/`ātman` and often rejects external `Prakṛti`) and **Advaita Vedānta** (which accepts Yoga’s psychology as propaedeutic while rejecting ultimate `Puruṣa–Prakṛti` dualism and `Puruṣa`-plurality in favor of non-dual `Brahman`).',
           layer2_whyItMattersAndAnalogy:

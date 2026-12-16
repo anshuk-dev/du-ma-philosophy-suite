@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'What makes an action truly good, how can we learn something we do not already know, and what separates an individual thing—like a horse or a human—from its color or size? Greek Philosophy takes us to classical Athens, where Plato and Aristotle turned everyday conversations into the bedrock of Western thought. First, Socrates questions confident experts in Plato’s Euthyphro and chooses moral integrity over prison escape in Crito. Next, in Meno, Plato asks whether virtue can be taught and explores learning as ’recollection.’ Then Aristotle’s Categories builds a crisp map of being, putting concrete individuals first. Finally, De Anima asks how mind and living body fit together.',
+    simpleOverviewHi:
+      'क्या चीज़ किसी काम को सच में अच्छा बनाती है, जो बात हम बिल्कुल नहीं जानते उसे हम खोजें कैसे, और एक असली घोड़े व उसके सफेद रंग या ऊँचाई में क्या फर्क है? **Greek Philosophy** हमें पुराने एथेंस ले जाती है, जहाँ **Plato** और **Aristotle** ने आम बातचीत को Western philosophy की बुनियाद बना दिया। पहले Socrates **Euthyphro** में पक्के जानकारों की परिभाषाओं की जांच करते हैं और **Crito** में जान बचाने के लिए जेल से भागने के बजाय नैतिक सिद्धांत चुनते हैं। फिर **Meno** पूछता है कि क्या virtue सिखाया जा सकता है और सीखने को ’recollection’ से जोड़ता है, जबकि **Aristotle** अपनी **Categories** में ठोस व्यक्तियों को पहली जगह देते हैं और **De Anima** में mind और living body के जुड़ाव को समझाते हैं।',
     whatIsIt:
       'Greek Philosophy (DSC 2) traces the decisive birth of systematic Western philosophy in Classical Athens through two foundational architects: Plato and Aristotle. Beginning with Socrates on the steps of the Athenian court and in his prison cell (*Euthyphro*, *Crito*), moving into the aporetic and epistemological turning point of the *Meno*, and progressing into Aristotle\'s rigorous ontology (*Categories*) and philosophy of mind (*De Anima* Books II–III), the paper asks four enduring questions: What makes an action or character genuinely good? How is discovery possible if we do not yet know what we seek? What are the fundamental kinds of things that exist? And what is the mind—neither a ghost in a machine nor inert matter, but the living form and rational capacity of an embodied organism?',
     whyItMatters:
@@ -58,6 +60,8 @@ const suite: CourseStudySuite = {
         'Grounds Plato\'s early Socratic dialogues—*Euthyphro* and *Crito* (Reeve 2012)—exploring the priority of definition, the mechanics of Socratic questioning (*elenchus*), the *Euthyphro* dilemma on piety and divine love, the moral authority of reason (*logos*) over majority opinion, non-retaliation, and the personified Laws\' argument for civic obligation.',
       simpleIntro:
         'Imagine someone bragging they know all about justice or religion—until a single polite question makes their definition collapse. That is Socrates’ famous method (elenchus): testing beliefs by asking ’What is it, really?’ rather than accepting a list of examples. In Plato’s Euthyphro, Socrates asks whether something is pious because the gods love it, or loved by the gods because it is pious—a puzzle still argued in ethics today. Then, sitting in prison in Crito, Socrates refuses to break the law to save his own life, showing why moral principles outrank public opinion or revenge.',
+      simpleIntroHi:
+        'सोचिए कोई बड़े दावे कर रहा हो कि उसे धर्म या न्याय सब पता है—और तभी एक विनम्र सवाल उसकी पूरी परिभाषा को हिला दे! यही Socrates का मशहूर तरीका (**elenchus**) है: उदाहरणों की लिस्ट के बजाय पूछना कि ’आखिर वह चीज़ असल में है क्या?’। **Euthyphro** में Socrates पूछते हैं कि कोई काम पवित्र (pious) इसलिए है क्योंकि देवता उससे प्यार करते हैं, या देवता इसलिए प्यार करते हैं क्योंकि वह पवित्र है। वहीं जेल में बैठे **Crito** में Socrates जान बचाने के लिए कानून तोड़ने से मना कर देते हैं, दिखाते हुए कि सही तर्क (**logos**) भीड़ की राय से हमेशा बड़ा होता है।',
       readingGuides: [
         {
           citation: 'Plato — Euthyphro and Crito (C. D. C. Reeve Ed., 2012, A Plato Reader)',
@@ -65,6 +69,10 @@ const suite: CourseStudySuite = {
             'In Euthyphro, Socrates refuses to settle for mere examples (’piety is prosecuting wrongdoers’) and pushes for one clear standard explaining what makes all pious acts pious. In Crito, facing unfair execution, he refuses his friend’s escape plan, arguing that two wrongs never make a right and that citizens owe reasoned respect to their city’s laws.',
           deepInsight:
             'Euthyphro establishes Socratic elenchus and the priority of definition—seeking the single explanatory Form (eidos) as a paradigm—culminating in the Euthyphro Dilemma separating intrinsic essence (ousia) from relational affection (pathos). Crito articulates early social-contract reasoning via the personified Nomoi (Laws), grounding political obligation in voluntary residence and strict non-retaliation.',
+          simpleTakeawayHi:
+            '**Euthyphro** में Socrates सिर्फ उदाहरणों (’गलत करने वाले पर केस करना पवित्रता है’) से संतुष्ट नहीं होते, बल्कि एक ऐसा साफ मापदंड मांगते हैं जो हर पवित्र काम को समझा सके। **Crito** में, गलत मौत की सजा के सामने भी वे अपने दोस्त का भागने का प्लान ठुकरा देते हैं—यह कहते हुए कि अन्याय का बदला अन्याय से नहीं दिया जाता और नागरिकों को अपने शहर के कानूनों का तर्कसंगत सम्मान करना चाहिए।',
+          deepInsightHi:
+            '**Euthyphro** Socratic **elenchus** और definition की priority स्थापित करता है—एक ऐसे explanatory Form (**eidos**) की खोज जो **paradeigma** बने—और **Euthyphro Dilemma** पर पहुँचता है जो intrinsic essence (**ousia**) को relational affection (**pathos**) से अलग करता है। **Crito** मानवीकृत **Nomoi** (Laws) के ज़रिए शुरुआती social-contract reasoning रखता है, जो स्वेच्छा से शहर में रहने और strict non-retaliation पर टिकी है।',
         },
       ],
       concepts: [
@@ -72,6 +80,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Socratic Elenchus & the Rejection of Mere Examples',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Socratic **elenchus** सवाल-जवाब की वह मिलजुलकर चलने वाली जांच है जिसमें Socrates सामने वाले से किसी शब्द की पक्की परिभाषा (’What is F?’) मांगते हैं और फिर उसी की दूसरी बातों से दिखाते हैं कि उसकी परिभाषा में contradiction है। अगर कोई पूछे ’पत्ता क्या होता है?’ और आप एक सूखा पत्ता उठाकर दिखा दें, तो यह सिर्फ एक उदाहरण है, परिभाषा नहीं—यही गलती Euthyphro अपने पिता पर केस चलाने को पवित्रता बताकर करता है।',
+          simpleDeepHi:
+            '**Euthyphro** (5c–6e) में यह method तीन कदमों में चलता है: पहले Socrates एक ऐसा सामान्य गुण (**eidos / idea**) मांगते हैं जो हर पवित्र काम में साझा हो। फिर जब Euthyphro अपनी खुद की कार्रवाई को उदाहरण बनाकर देता है, तो Socrates उसकी अन्य मान्यताओं (जैसे देवताओं के बीच के झगड़े) को सामने रखकर दिखाते हैं कि एक ही उदाहरण कभी पूरे **eidos** को नहीं समझा सकता।',
           layer1_whatIsIt:
             'Socratic *elenchus* (cross-examination) is a cooperative logical test in which Socrates asks an interlocutor for a universal definition ("What is F?"), draws out their other firmly held beliefs, and exposes a contradiction between the proposed definition and those beliefs. Crucially, listing concrete instances of F (such as "prosecuting wrongdoers") does not answer the *ti esti* ("what is it?") question.',
           layer2_whyItMattersAndAnalogy:
@@ -89,6 +101,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Priority of Definition & the Form (Eidos) as Paradigm',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**Priority of Definition** का सिद्धांत कहता है कि जब तक आप यह नहीं जानते कि कोई गुण असल में *क्या है* (उसका एक साझा **Form / eidos**), तब तक आप पक्के तौर पर यह फैसला नहीं कर सकते कि कोई खास काम पवित्र या न्यायपूर्ण है या नहीं। जैसे बिना एक पक्के मीटर-पैमाने के दो व्यापारी कपड़े की लंबाई पर लड़ते ही रहेंगे, वैसे ही Euthyphro और उसके रिश्तेदार बिना सही मापदंड (**paradeigma**) के लड़ रहे थे कि पिता पर केस करना सही है या गलत।',
+          simpleDeepHi:
+            '**Euthyphro** 6d–e में Plato परिभाषा के दो स्तंभ रखते हैं: पहला ontological unity—सारी पवित्र चीज़ें एक ही **eidos** (*heni eidei*) से पवित्र होती हैं; दूसरा epistemic **paradeigma**—उस Form को एक कसौटी की तरह इस्तेमाल करके हम किसी भी नए या विवादित काम को परख सकते हैं। इसी वजह से आगे चलकर Middle Plato की Theory of Forms का रास्ता खुलता है।',
           layer1_whatIsIt:
             'The Socratic Priority of Definition thesis holds that to know reliably whether any particular action is F (pious, just, virtuous) or what qualities F possesses, one must first know *what F itself is*—namely, the one identical Form (*eidos* / *idea*) by which all F things are F and which serves as a standard (*paradeigma*) for judgment.',
           layer2_whyItMattersAndAnalogy:
@@ -106,6 +122,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'The Euthyphro Dilemma: Essence (Ousia) vs. Affection (Pathos)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '**Euthyphro** 10a पर Socrates अपना सबसे मशहूर सवाल पूछते हैं: ’क्या कोई चीज़ पवित्र इसलिए है क्योंकि सभी देवता उसे प्यार करते हैं, या देवता उससे प्यार इसलिए करते हैं क्योंकि वह पवित्र है?’ फर्क समझिए—हीरा जौहरियों के तारीफ करने से सख्त नहीं बनता, बल्कि वह अपनी अंदरूनी मजबूती की वजह से तारीफ पाता है। यहाँ ’देवताओं का प्यार पाना’ सिर्फ एक बाहरी घटना (**pathos**) है, पवित्रता का असली स्वभाव (**ousia**) नहीं।',
+          simpleDeepHi:
+            'Socrates `10a–11b` में ’देखे जाने/देखने’ और ’उठाए जाने/उठाने’ जैसे participles से एक causal asymmetry साबित करते हैं: कोई चीज़ ’देखी हुई’ तब कहलाती है जब कोई उसे देखता है, न कि पहले से देखी हुई होने के कारण कोई उसे देखता है। इसलिए **theophiles** (god-loved) होना केवल एक passive **pathos** है, जो पवित्रता की असली **ousia** को explain नहीं कर सकता।',
           layer1_whatIsIt:
             'At *Euthyphro* `10a`, Socrates confronts Euthyphro\'s third definition ("the pious is what all the gods love", `9e`) with a decisive fork: "Is the pious being loved by the gods *because* it is pious, or is it pious *because* it is being loved by the gods?" Plato uses this dilemma to show that being god-loved (*theophiles*) is merely something that *happens* to piety—an affection (*pathos*)—not its defining essence (*ousia*, `11a`).',
           layer2_whyItMattersAndAnalogy:
@@ -123,6 +143,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c4',
           name: 'Supremacy of Reason, Non-Retaliation, and the Nomoi Contract in Crito',
           tier: 'Expert',
+          simpleBasicsHi:
+            '**Crito** में जेल के अंदर Socrates अपने दोस्त की भागने की सलाह तीन बड़े कारणों से ठुकरा देते हैं: पहली बात, हमें हमेशा भीड़ (**hoi polloi**) की राय के बजाय सबसे सही तर्क (**logos**) मानना चाहिए; दूसरी बात, अन्याय का बदला कभी अन्याय से नहीं लेना चाहिए (**no retaliation**); और तीसरी बात, जिंदगी भर एथेंस के कानूनों (**Nomoi**) के फायदे लेने के बाद मुसीबत में भागना शहर से किया गया समझौता तोड़ना होगा।',
+          simpleDeepHi:
+            'Socrates का नैतिक आधार (46b–49e) कहता है कि अहमियत सिर्फ जिंदा रहने (**zēn**) की नहीं, बल्कि सही और न्याय से जीने (**eu zēn**) की है, क्योंकि गलत काम करने से खुद की आत्मा को नुकसान पहुँचता है। फिर 51b–52d में कानूनों का **peithein ē poiein** (’मनाओ या मानो’) सिद्धांत एक tacit social contract सामने रखता है: चूंकि वे स्वेच्छा से वहीं रहे, इसलिए कानूनी रास्ते से कानून न बदल पाने पर उन्हें उसे मानना ही होगा।',
           layer1_whatIsIt:
             'In *Crito* (`46b–54d`), Plato shifts from conceptual definition to moral and political reasoning under life-or-death urgency: Socrates rejects Crito\'s plea to escape prison by defending three interlocking principles—(1) follow only the best *logos*, never majority opinion (*hoi polloi*); (2) never commit injustice or return injustice for injustice (*antadikein*); and (3) honor one\'s tacit civic agreement (*homologia*) with the Laws (*Nomoi*) by either persuading them or obeying them.',
           layer2_whyItMattersAndAnalogy:
@@ -238,6 +262,8 @@ const suite: CourseStudySuite = {
         'Examines Plato\'s transitional dialogue *Meno* (Reeve 2012), tracing the inquiry into whether virtue (*aretē*) can be taught, the demand for a unified definition of virtue over a "swarm," Meno\'s Paradox of Inquiry, the Theory of Recollection (*anamnēsis*) demonstrated via the slave-boy geometry proof, the hypothetical method, and the distinction between knowledge (*epistēmē*) and true belief (*orthē doxa*).',
       simpleIntro:
         'Suppose you want to find a stranger in a crowded airport—how can you search if you have zero idea what they look like, and why search if you already know? That puzzle is Meno’s Paradox, and it strikes at the heart of how anyone learns. In Plato’s Meno, Socrates first clears away a ’swarm’ of examples of virtue, leaving Meno puzzled (aporia) so genuine inquiry can begin. Then, guiding an uneducated boy through a geometry puzzle using only questions, Socrates argues that learning awakens truths already within the soul, separating lucky guesses from real knowledge.',
+      simpleIntroHi:
+        'मान लीजिए आपको भीड़ भरे एयरपोर्ट में किसी अनजान इंसान को ढूंढना है—अगर आपको उसका चेहरा बिल्कुल नहीं पता तो आप ढूंढेंगे कैसे, और अगर पता है तो ढूंढने की ज़रूरत क्या? यही **Meno’s Paradox** है, जो सीधे सीखने के तरीके पर सवाल उठाता है। Plato के **Meno** में पहले Socrates गुणों के ’झुंड’ को हटाकर Meno को उलझन (**aporia**) में लाते हैं ताकि सच्ची खोज शुरू हो सके। फिर वे एक अनपढ़ गुलाम लड़के से सिर्फ सवाल पूछकर एक geometry का सवाल हल करवाते हैं और दिखाते हैं कि सीखना असल में आत्मा के भीतर पहले से छिपे सच को जगाना (**anamnēsis**) है।',
       readingGuides: [
         {
           citation: 'Plato — Meno (C. D. C. Reeve Ed., 2012, A Plato Reader)',
@@ -245,6 +271,10 @@ const suite: CourseStudySuite = {
             'Meno asks whether virtue can be taught, then springs a riddle: how can you search for what you don’t know? Socrates responds by asking a slave boy simple questions until the boy discovers how to double a square’s area himself. This shows learning isn’t pouring facts into an empty bucket—it’s uncovering understanding, and true knowledge needs reasons, not lucky guesses.',
           deepInsight:
             'Meno moves from Socratic definition (hen eidos against a ’swarm’ of virtues) through productive aporia to the theory of recollection (anamnēsis) demonstrated via the geometry proof. Introducing the hypothetical method, Plato concludes by distinguishing orthē doxa (true belief, unstable like Daedalus’s statues) from epistēmē (knowledge tethered by aitias logismos, an account of why it is true).',
+          simpleTakeawayHi:
+            'Meno पूछता है कि क्या virtue सिखाया जा सकता है, और फिर एक पहेली फेंकता है: जो चीज़ पता ही न हो उसे खोजा कैसे जाए? जवाब में Socrates एक गुलाम लड़के से छोटे-छोटे सवाल पूछते हैं जब तक लड़का खुद नहीं खोज लेता कि किसी square का area दोगुना कैसे करें। इससे साबित होता है कि सीखना खाली घड़े में जानकारी भरना नहीं है, बल्कि समझ को भीतर से बाहर लाना है—और सच्चे ज्ञान (**epistēmē**) को तुक्के के बजाय कारण की डोर चाहिए।',
+          deepInsightHi:
+            '**Meno** Socratic definition (**hen eidos**) से शुरू होकर उपयोगी **aporia** के ज़रिए **anamnēsis** (theory of recollection) तक जाता है, जिसे geometry के proof से दिखाया जाता है। आखिर में **hypothetical method** का इस्तेमाल करते हुए Plato **orthē doxa** (सही राय, जो Daedalus की मूर्तियों की तरह भाग जाती है) और **epistēmē** (जिसे **aitias logismos** यानी कारणों का तर्क बांधकर रखता है) के बीच फर्क साफ करते हैं।',
         },
       ],
       concepts: [
@@ -252,6 +282,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Unity of Virtue (Hen Eidos) & Critique of the "Swarm"',
           tier: 'Basic',
+          simpleBasicsHi:
+            'इससे पहले कि हम पूछें कि virtue (**aretē**) सिखाकर आता है या अभ्यास से, Socrates कहते हैं कि हमें पहले यह जानना होगा कि virtue खुद क्या है। जब Meno मर्द, औरत, बच्चे और गुलाम के अलग-अलग गुणों का एक ’झुंड’ (**smēnos aretōn**) गिना देता है, तो Socrates मधुमक्खियों की मिसाल देते हैं: जैसे कई तरह की मधुमक्खियां होने पर भी एक गुण उन सबको मधुमक्खी बनाता है, वैसे ही सभी सद्गुणों में एक साझा **eidos** होना चाहिए।',
+          simpleDeepHi:
+            '71e–79e में Meno की तीनों कोशिशें नाकाम होती हैं: पहली में गुणों का झुंड गिनाना; दूसरी (’लोगों पर शासन करने की क्षमता’) में न्याय जोड़े बिना कमी रहना और ’बच्चे/गुलाम’ पर लागू न होना; और तीसरी (’अच्छी चीज़ों की चाह और उन्हें न्याय से पाना’) में **circularity** आ जाना—क्योंकि न्याय खुद virtue का ही एक हिस्सा है, और पूरे को उसके टुकड़े से परिभाषित नहीं कर सकते।',
           layer1_whatIsIt:
             'Before asking *how* virtue (*aretē*) is acquired—by teaching, practice, or nature (*Meno* `70a`)—Socrates insists we must first identify the single defining Form (*hen ge ti eidos*, `72c`) that all forms of human virtue share, rather than listing a "swarm of virtues" (*smēnos aretōn*, `72a`) or splitting virtue into isolated pieces like courage or justice.',
           layer2_whyItMattersAndAnalogy:
@@ -269,6 +303,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Meno\'s Paradox of Inquiry & the Pedagogical Value of Aporia',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'जब Socrates के सवालों से Meno बिल्कुल चकरा जाता है और उनकी तुलना सुन्न कर देने वाली torpedo fish (**narkē**) से करता है, तो वह **Meno’s Paradox** रखता है: आप जो बिल्कुल नहीं जानते उसे खोजेंगे कैसे, और मिल भी जाए तो पहचानेंगे कैसे? लेकिन Plato दिखाते हैं कि यह उलझन (**aporia**) बुरी नहीं, बल्कि बहुत काम की है—जब तक झूठे ज्ञान का घमंड नहीं टूटता, इंसान सच सीखने के लिए तैयार ही नहीं होता।',
+          simpleDeepHi:
+            '80d–e में Meno के सवाल के दो हिस्से हैं—खोज का निशाना कैसे लगाएं (aiming) और मिलने पर पहचानें कैसे (recognition)—जिसे Socrates और पैना करते हैं कि कोई चीज़ या तो पूरी तरह जानी हुई होगी या बिल्कुल अनजानी। इसका हल यह है कि हमारी अज्ञानता शून्य नहीं होती; **aporia** (84b–c) गलत विश्वास साफ करके दिमाग में सच्ची जिज्ञासा और सीखने की जगह बनाती है।',
           layer1_whatIsIt:
             'After Socrates reduces Meno to speechless perplexity—comparing him to a numbing torpedo fish (*narkē*, `80a`)—Meno poses a famous skeptical challenge (`80d`): How can you search for what you do not know at all, and even if you stumbled upon it, how would you recognize it as what you did not know? Plato counters this paralysis by showing that *aporia* (perplexity) is not an endpoint, but a liberating threshold that clears false certainty and awakens genuine inquiry.',
           layer2_whyItMattersAndAnalogy:
@@ -286,6 +324,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Theory of Recollection (Anamnēsis) & the Slave-Boy Geometry Proof',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Meno की पहेली को हराने के लिए Plato **Anamnēsis** (Theory of Recollection) लाते हैं: सीखना बाहर से दिमाग में जानकारी ठूंसना नहीं, बल्कि हमारी अमर आत्मा में पहले से सोए हुए सच को याद करना है। इसे साबित करने के लिए Socrates एक अनपढ़ लड़के को बिना कुछ बताए सिर्फ सवाल पूछकर सिखाते हैं कि 2×2 के square का क्षेत्रफल दोगुना (8) करने के लिए 4 या 3 की नहीं, बल्कि उसके **diagonal (diametros)** की लंबाई का square बनाना होगा।',
+          simpleDeepHi:
+            '82b–85d के इस **Slave-Boy Demonstration** के कई कदम हैं: पहले लड़का सहज होकर गलत जवाब ’4’ (area 16) और ’3’ (area 9) देता है; फिर गलत साबित होने पर **aporia** (84a) में आता है; और अंत में चार squares के **diagonal** पर बना नया square सही साबित होता है। Plato 86b–c में मानते हैं कि इसका सबसे बड़ा फायदा नैतिक है—यह हमें आलसी बनने के बजाय खोज करने का हौसला देता है।',
           layer1_whatIsIt:
             'To defeat Meno\'s Paradox, Plato advances the Theory of Recollection (*anamnēsis*, `81a–86c`): learning is not pouring information into an empty mind from outside, but recovering truth already latent within an immortal soul (*psuchē*). Plato illustrates this empirically by guiding Meno\'s uneducated slave boy through questions alone to discover how to double the area of a square.',
           layer2_whyItMattersAndAnalogy:
@@ -303,6 +345,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c4',
           name: 'Hypothetical Method, Aitias Logismos, and Epistēmē vs. Orthē Doxa',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Meno की जिद पर यह जांचने के लिए कि क्या virtue सिखाया जा सकता है, Socrates गणित की **method of hypothesis** लेते हैं: मान लें अगर virtue ज्ञान (**knowledge**) है, तो उसे सिखाया जा सकेगा—वरना नहीं। लेकिन एथेंस में गुणों का कोई पक्का शिक्षक न मिलने पर वे आखिर में बड़ा फर्क समझाते हैं: सही रास्ता बताने वाला तुक्का (**orthē doxa**) भी मंज़िल तक पहुँचा सकता है, पर सच्चा ज्ञान (**epistēmē**) कारणों से बंधा होने के कारण कभी भागता नहीं।',
+          simpleDeepHi:
+            '86e–96c में ’virtue is knowledge’ वाली hypothesis तब अटकती है जब Anytus के साथ चर्चा में दिखता है कि बड़े नेता भी अपने बेटों को गुणी नहीं बना पाए। तब 98a में Plato **epistēmē** और **orthē doxa** का प्रसिद्ध अंतर करते हैं: बिना कारण के सही राय Daedalus की भाग जाने वाली मूर्तियों जैसी अस्थायी होती है, जबकि **aitias logismos** (कारण का हिसाब) उसे बांधकर पक्का ज्ञान बनाता है।',
           layer1_whatIsIt:
             'Pressed by Meno to determine whether virtue is teachable before defining what virtue is, Socrates borrows the geometer\'s **method of hypothesis** (`86e–89a`), testing "virtue is knowledge" against empirical evidence (`89c–96c`). When the lack of teachers seems to refute teachability, Socrates pivots (`96d–100b`) to distinguish **knowledge** (*epistēmē*) from **true belief** (*orthē doxa*)—arguing that true belief suffices for right action (like knowing the road to Larisa), but only knowledge is stabilized by an **explanatory account of the cause** (*aitias logismos*, `98a`).',
           layer2_whyItMattersAndAnalogy:
@@ -418,6 +464,8 @@ const suite: CourseStudySuite = {
         'Presents Aristotle\'s foundational metaphysics and classification in the *Categories* (Barnes 1991, *Complete Works*): linguistic-ontological distinctions (homonymy, synonymy, paronymy), the fourfold ontological division ("said of" vs. "present in" a subject), the ten categories, and the primacy and six distinctive marks of substance (*ousia*).',
       simpleIntro:
         'Look around your room: there is a wooden desk, its brown color, its three-foot height, and its place beside the window. Notice a simple difference: ’brown’ or ’three feet’ cannot float in midair on their own—they need a desk or a cat to belong to! While Plato treated abstract Forms like ’Beauty’ as the most real things, his student Aristotle flipped the picture in his Categories. Concrete individual things—this horse, this person—are the bedrock of reality (primary substance), while qualities and sizes depend on them. Here we learn how Aristotle sorts everything into ten neat boxes.',
+      simpleIntroHi:
+        'अपने कमरे के चारों ओर देखिए: वहां एक लकड़ी की मेज है, उसका भूरा रंग है, तीन फीट ऊँचाई है और खिड़की के पास उसकी जगह है। एक सीधी बात पर गौर कीजिए: ’भूरापन’ या ’तीन फीट’ हवा में अकेले नहीं तैर सकते—उन्हें टिकने के लिए किसी मेज या बिल्ली का सहारा चाहिए! जहाँ Plato ने ’Beauty’ जैसे abstract Forms को सबसे ज्यादा real माना, वहीं उनके शिष्य **Aristotle** ने **Categories** में तस्वीर पलट दी। उनके लिए ठोस व्यक्तिगत चीज़ें—यह घोड़ा, यह इंसान—ही असली बुनियाद (**primary substance**) हैं, और बाकी सब उन पर निर्भर करते हैं।',
       readingGuides: [
         {
           citation: 'Aristotle — Categories (J. Barnes Ed., 1991, Complete Works, pp. 2–27)',
@@ -425,6 +473,10 @@ const suite: CourseStudySuite = {
             'Aristotle starts by sorting how words connect to things, then maps out ten basic ways anything can exist—such as what something is (a horse), its quality (white), its size (five feet), or where it is. Above all, he insists individual concrete things (this human, this horse) come first, because without them, colors and sizes would have nowhere to live.',
           deepInsight:
             'Categories 1–5 introduces homonymy, synonymy, and paronymy before constructing the fourfold ontological square via two cross-cutting relations: ’said-of’ (essential predication) and ’present-in’ (inherence). Aristotle’s anti-Platonic priority thesis elevates individual particulars as prōtē ousia (primary substance) over universals (deuterai ousiai) and identifies six marks of substance, including tode ti (’this somewhat’) and receiving contraries.',
+          simpleTakeawayHi:
+            'Aristotle पहले यह साफ करते हैं कि शब्द चीज़ों से कैसे जुड़ते हैं, और फिर किसी भी चीज़ के मौजूद होने के दस बुनियादी खाने (**Ten Categories**) बनाते हैं—जैसे वह क्या है (घोड़ा), उसका गुण (सफेद), उसका नाप (पाँच फीट) या वह कहाँ है। सबसे बढ़कर वे इस बात पर अड़ जाते हैं कि ठोस व्यक्तिगत चीज़ें (यह इंसान, यह घोड़ा) सबसे पहले आती हैं, क्योंकि उनके बिना रंग और आकार के रहने की कोई जगह ही नहीं बचेगी।',
+          deepInsightHi:
+            '**Categories** 1–5 **homonymy, synonymy** और **paronymy** को समझाने के बाद ’said-of’ (essential predication) और ’present-in’ (inherence) के ज़रिए चार खानों का **ontological square** बनाता है। Aristotle की anti-Platonic priority thesis व्यक्तिगत प्राणियों को **prōtē ousia** (primary substance) का दर्जा देती है और **deuterai ousiai** (universals) को दूसरे नंबर पर रखती है, साथ ही substance की छह निशानियाँ (जैसे **tode ti** और विरोधियों को ग्रहण करना) बताती है।',
         },
       ],
       concepts: [
@@ -432,6 +484,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Homonymy, Synonymy, Paronymy & the Ten Categories',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Aristotle **Categories** की शुरुआत शब्दों और चीज़ों के तीन रिश्तों से करते हैं: **homonymy** (नाम एक पर परिभाषा अलग, जैसे उड़ने वाला ’bat’ और क्रिकेट का ’bat’), **synonymy** (नाम भी एक और परिभाषा भी एक, जैसे शेर और हाथी दोनों ’animal’ हैं), और **paronymy** (नाम से जुड़ा बदला रूप, जैसे ’grammar’ से ’grammarian’)। फिर Chapter 4 में वे हर अकेले शब्द को **Ten Categories**—substance, quantity, quality, relation, place, time आदि—में बांटते हैं।',
+          simpleDeepHi:
+            'Aristotle के यहाँ *homōnyma* और *synōnyma* सिर्फ शब्द नहीं, बल्कि वे वास्तविक चीज़ें हैं जिनके नाम जुड़ते हैं (`1a1–15`)। Chapter 4 (`1b25–2a10`) में वे दिखाते हैं कि ये दस categories अकेले शब्द हैं जो किसी वाक्य में जुड़े बिना न सच होते हैं न झूठ—सत्य या असत्य सिर्फ तब पैदा होता है जब आप इन शब्दों को मिलाकर कोई दावा (जैसे ’Socrates दौड़ता है’) बनाते हैं।',
           layer1_whatIsIt:
             'Aristotle opens the *Categories* (`1a1–15`) by distinguishing three ways words connect to real things: *homonymy* (same name, different definition), *synonymy* (same name AND same definition), and *paronymy* (name derived with a grammatical inflection). In Chapter 4 (`1b25–2a10`), he classifies every uncombined word into **ten irreducible categories** of being and predication: Substance, Quantity, Quality, Relative, Where, When, Posture, Having, Doing, and Being-affected.',
           layer2_whyItMattersAndAnalogy:
@@ -449,6 +505,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'The Fourfold Ontological Square: "Said Of" vs. "Present In"',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Chapter 2 में Aristotle दुनिया की हर चीज़ को दो आसान सवालों से चार खानों में बांटते हैं: (1) क्या यह किसी पर **’said of’** होता है (यानी उसकी असली जाति बताता है, जैसे Socrates पर ’Human’), और (2) क्या यह किसी में **’present in’** होता है (यानी उसमें चिपके हुए गुण की तरह है, जैसे Socrates में ’सफेदी’)? दोनों के हाँ-न मिलाने से चार साफ वर्ग बन जाते हैं।',
+          simpleDeepHi:
+            'Aristotle ’in a subject’ की कड़ी शर्त (`1a24–25`) रखते हैं कि वह चीज़ हिस्से की तरह नहीं होनी चाहिए और अपने आधार के बिना अलग नहीं रह सकती। इन दो पैमानों से चारों खाने साफ दिखते हैं: न said-of न in = **Primary Substance** (यह व्यक्ति); said-of पर in नहीं = **Secondary Substance** (Human जाति); in पर said-of नहीं = **Individual Accident** (यह खास सफेदी); और दोनों = **Universal Accident** (सफेदी सामान्य रूप से)।',
           layer1_whatIsIt:
             'In *Categories* Chapter 2 (`1a16–1b9`), Aristotle classifies everything that exists using two cross-cutting relations: **being said of a subject** (*kath\' hypokeimenou legesthai*, universal classification) and **being present in a subject** (*en hypokeimenō einai*, accidental inherence). Combining Yes/No along both axes produces a clean four-part ontological map of reality: (1) universal substances, (2) particular accidents, (3) universal accidents, and (4) primary individual substances.',
           layer2_whyItMattersAndAnalogy:
@@ -466,6 +526,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Primary vs. Secondary Ousia & the Anti-Platonic Priority Thesis',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Plato के लिए ’Horsehood’ का अमूर्त Form खेत में दौड़ते किसी असली घोड़े से ज्यादा real था, लेकिन Aristotle ने इसे उलट दिया। वे कहते हैं कि ठोस व्यक्तिगत चीज़ें (यह इंसान, यह घोड़ा) ही **Primary Substance (prōtai ousiai)** हैं, जबकि ’Human’ (species) या ’Animal’ (genus) जैसी जातियाँ केवल **Secondary Substances (deuterai ousiai)** हैं। अगर दुनिया में एक भी असली घोड़ा न बचे, तो ’Horsehood’ भी कहीं नहीं बचेगा।',
+          simpleDeepHi:
+            '`2b5–6` में Aristotle अपनी famous **anti-Platonic priority thesis** रखते हैं: अगर primary substances न हों, तो बाकी किसी भी चीज़ का होना नामुमकिन है (क्योंकि बाकी सब या तो इन्हीं पर टिके हैं या इन्हीं की जाति बताते हैं)। साथ ही वे species को genus से ज्यादा substance मानते हैं (`2b7–22`), क्योंकि ’Human’ कहना ’Animal’ कहने से ज्यादा सटीक जानकारी देता है (ध्यान दें: बाद की *Metaphysics* Z में यह बहस form की ओर मुड़ती है)।',
           layer1_whatIsIt:
             'In *Categories* Chapter 5 (`2a11–3a6`), Aristotle overturns Plato\'s ontology of transcendent Forms by naming concrete, everyday individuals (this horse, this human being) **primary substances** (*prōtai ousiai*), while demoting universal species ("human") and genera ("animal") to **secondary substances** (*deuterai ousiai*). Everything else in the universe exists only because it is predicated of or inheres in primary substances (`2b5–6`).',
           layer2_whyItMattersAndAnalogy:
@@ -483,6 +547,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c4',
           name: 'The Six Marks of Substance: Tode Ti, No Contraries, Receiving Contraries',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Aristotle substance की छह खास निशानियाँ परखते हैं, जैसे किसी ’यह खास चीज़’ (**tode ti**) की तरह दिखना, या किसी के उल्टा (contrary) न होना। लेकिन अंत में वे बताते हैं कि substance का सबसे अनोखा गुण (`malista idion`) यह है कि वह खुद वही रहते हुए अपने अंदर विपरीत गुणों को बदल-बदल कर धारण कर सकता है—जैसे एक ही पत्ता वसंत में हरा और पतझड़ में लाल हो सकता है, या एक ही इंसान कभी शांत तो कभी गुस्सा हो सकता है।',
+          simpleDeepHi:
+            'पहली पाँच निशानियाँ substance के लिए पूरी तरह exclusive नहीं बैठतीं: ’not in a subject’ होना **differentiae** (’दो पैरों वाला’) पर भी लागू होता है, और कोई opposite न होना या ’कम-ज्यादा’ न होना **quantity** (जैसे ’तीन फीट’) में भी मिलता है। छठा परीक्षण (`4a10–4b19`) ही सटीक है: कोई बयान या राय भी सच से झूठ हो सकती है, पर वह खुद नहीं बदलती बल्कि दुनिया बदलती है; केवल **primary ousia** खुद भीतर से बदलकर विपरीत गुण लेती है।',
           layer1_whatIsIt:
             'After defining primary and secondary substance, Aristotle tests six diagnostic marks (`3a7–4b19`) to isolate what uniquely characterizes substance (*ousia*). While lacking inherence, having no contraries, and refusing degrees ("more or less") belong to substance alongside certain other categories, Aristotle concludes (`4a10–4b19`) that **the single most distinctive mark** (*malista idion*) of substance is its capacity, while remaining **numerically one and the same**, to receive contraries through its own change.',
           layer2_whyItMattersAndAnalogy:
@@ -598,6 +666,8 @@ const suite: CourseStudySuite = {
         'Explores Aristotle\'s hylomorphic philosophy of mind in *De Anima* Books II–III (Shields trans., pp. 50–73): soul (*psuchē*) as the first actuality of an organic natural body, the nested hierarchy of life capacities, sense perception (*aisthēsis*) as receiving form without matter, imagination (*phantasia*), receptive vs. productive intellect (*nous*), and Aristotle\'s relevance to modern philosophy of mind.',
       simpleIntro:
         'Is your mind a separate ghost trapped inside a flesh-and-blood machine, or is it just electrical sparks in brain tissue? Aristotle offers a refreshing third option in De Anima (’On the Soul’). Think of an eye and its power to see, or an axe and its power to chop: you cannot separate the chopping power from the iron blade as a second physical object, yet the power isn’t just raw metal either. For Aristotle, soul (psuchē) is the living organization and active capacity of a natural body. In this unit, we trace life’s layered powers up to human intellect (nous).',
+      simpleIntroHi:
+        'क्या आपका मन शरीर नाम की मशीन में बैठा कोई अलग भूत है, या सिर्फ दिमाग के अंदर दौड़ती हुई बिजली की चिंगारियाँ? Aristotle **De Anima** (’On the Soul’) में एक ताज़ा तीसरा रास्ता दिखाते हैं। एक आंख और उसकी देखने की ताकत, या एक कुल्हाड़ी और उसकी काटने की ताकत के बारे में सोचिए: आप लोहे के ब्लेड से ’काटने की ताकत’ को खींचकर अलग जेब में नहीं रख सकते, फिर भी वह ताकत सिर्फ कच्चा लोहा नहीं है। Aristotle के लिए **soul (psuchē)** एक जीवित शरीर की अंदरूनी बनावट और काम करने की क्षमता है।',
       readingGuides: [
         {
           citation: 'Aristotle — De Anima (Christopher Shields Trans., 2016, pp. 50–73)',
@@ -605,6 +675,10 @@ const suite: CourseStudySuite = {
             'Aristotle explains that body and soul are like wax and the shape stamped into it—not two separate things glued together, but matter and its living form. Plants have souls that nourish and grow; animals add sensation and desire; humans add reason. Even more striking, while eyes need eyeballs to see, pure thinking (nous) grasps forms without needing one dedicated bodily organ.',
           deepInsight:
             'In De Anima II–III, Aristotle develops hylomorphism, defining psuchē as the first actuality (entelecheia) of an organic body potentially having life, structured as nested capacities where perception receives sensible form without matter. Book III.4–5 analyzes receptive intellect (nous) as unmixed and impassive (apathēs)—lacking a bodily organ—and raises the enduring debate over nous poiētikos (productive intellect) versus nous pathētikos.',
+          simpleTakeawayHi:
+            'Aristotle समझाते हैं कि शरीर और आत्मा मोम और उस पर लगी मुहर के आकार की तरह हैं—दो अलग चीज़ें जिन्हें चिपकाया गया हो ऐसा नहीं, बल्कि matter और उसका जीवित form। पौधों की आत्मा बढ़ने और पोषण का काम करती है; जानवरों में महसूस करने और चलने की ताकत जुड़ती है; और इंसानों में तर्क और विचार (**nous**) जुड़ता है। हैरानी की बात यह है कि देखने के लिए आंख चाहिए, पर शुद्ध सोच (**nous**) बिना किसी खास शारीरिक अंग के ही विचारों को पकड़ लेती है।',
+          deepInsightHi:
+            '**De Anima** II–III में Aristotle **hylomorphism** विकसित करते हैं, जहाँ **psuchē** को जीवन की क्षमता वाले प्राकृतिक **organic body** की **first actuality (entelecheia)** कहा गया है, और perception बिना matter के sensible form ग्रहण करता है। Book III.4–5 में **receptive nous** को बिना अंग के और **apathēs** (अप्रभावित) दिखाया जाता है, जिससे **nous poiētikos** (active intellect) बनाम **nous pathētikos** की लंबी बहस जन्म लेती है।',
         },
       ],
       concepts: [
@@ -612,6 +686,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Hylomorphism of Soul (Psuchē) as First Actuality of an Organic Body',
           tier: 'Basic',
+          simpleBasicsHi:
+            '**De Anima** II.1 में Aristotle न तो Plato की तरह आत्मा को शरीर से अलग भूत मानते हैं और न Democritus की तरह उसे महज़ भौतिक कण कहते हैं। इसके बजाय वे **Hylomorphism** देते हैं: आत्मा (**psuchē**) किसी प्राकृतिक **organic body** का **form** और उसकी **first actuality (entelecheia)** है। जैसे आंख का देखना आंख की आत्मा है—अगर देखना हमेशा के लिए चला जाए, तो वह आंख सिर्फ नाम की आंख रह जाती है।',
+          simpleDeepHi:
+            'Aristotle `412a6–413a10` में **first actuality** (जैसे भाषा जानना, भले अभी बोल न रहे हों) और **second actuality** (अभी बोलना) में फर्क करते हैं; आत्मा **first actuality** है क्योंकि वह सोते समय भी जीवित शरीर को संभाले रखती है। कुल्हाड़ी और आंख के उदाहरणों से वे साबित करते हैं कि आत्मा और शरीर का रिश्ता मोम और उसके आकार की तरह एक है—एक मृत आंख केवल **homonymously** ही आंख कहलाती है (`412b20`)।',
           layer1_whatIsIt:
             'In *De Anima* II.1 (`412a3–413a10`, Shields trans.), Aristotle rejects both Platonic substance-dualism (soul as a detachable ghost) and Democritean materialism (soul as fine physical atoms). Instead, he defines the soul (*psuchē*) hylomorphically as the **form** (*eidos*) and **first actuality** (*entelecheia hē prōtē*) of a natural **organic body** (*sōma physikon organikon*) that potentially has life.',
           layer2_whyItMattersAndAnalogy:
@@ -629,6 +707,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Nested Soul Capacities & Perception as Receiving Form Without Matter',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Aristotle जीवन की क्षमताओं को एक सीढ़ी (**nested hierarchy**) की तरह देखते हैं: पौधों में पोषण की शक्ति, जानवरों में उसमें जुड़कर महसूस करने व चलने की शक्ति, और इंसानों में इन सबके ऊपर सोचने की शक्ति। जब आपकी आंख लाल गुलाब देखती है, तो आंख खुद लाल नहीं हो जाती, बल्कि वह ठीक वैसे ही सिर्फ आकार और रंग को पकड़ लेती है जैसे मोम बिना लोहे की बने अंगूठी की छाप ले लेती है।',
+          simpleDeepHi:
+            'Book II.3 (`414b20`) में इस क्रम की तुलना triangle, quadrilateral और pentagon से की गई है, जहाँ पिछला रूप अगले के भीतर समाया रहता है। Book II.5 में **aisthēsis** (perception) को नुकसान पहुँचाने वाले बदलाव के बजाय अपनी क्षमता को बचाने वाला सुधार (**preservative actualization**) बताया गया है, और II.12 (`424a19–24`) में यह **logos** (अनुपात) के रूप में बिना matter के ग्रहण होता है—इसीलिए तेज शोर या चमक इंद्रिय का संतुलन बिगाड़ देती है।',
           layer1_whatIsIt:
             'Aristotle organizes living beings along a **nested hierarchy** of soul capacities (`II.2–4`)—nutritive (plants), perceptive/desiderative/locomotive (animals), and rational (humans)—and explains **sense perception** (*aisthēsis*, `II.5`, `II.12`) as a preservative transition from first actuality to active awareness in which a sense organ **receives the perceptible form without the matter**, like wax taking a gold ring\'s impression without absorbing any gold.',
           layer2_whyItMattersAndAnalogy:
@@ -646,6 +728,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Receptive Nous, Impassivity, and the Absence of a Bodily Organ',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Book III.4 में Aristotle सोचने की ताकत (**nous**) को समझाते हैं: अगर आपकी आंखों पर हमेशा के लिए हरा चश्मा चढ़ा हो, तो आप बाकी रंग साफ नहीं देख पाएंगे। चूंकि हमारी बुद्धि हर तरह के विचार और रूप को समझ सकती है, इसलिए **nous** खुद किसी भी भौतिक गुण से मिला हुआ नहीं (**amigēs**) हो सकता और न ही इसका आंख या कान जैसा कोई एक तय शारीरिक अंग होता है।',
+          simpleDeepHi:
+            'Anaxagoras की तर्ज पर Aristotle (`429a18–b5`) कहते हैं कि सबको जानने के लिए **nous** को **unmixed** और **apathēs** होना होगा। वे एक बड़ा सबूत देते हैं: तेज रोशनी देखने के बाद आंख चौंधिया जाती है (organ overload), पर कोई बहुत गहरा और कठिन विचार सोचने के बाद बुद्धि कमजोर नहीं होती बल्कि और तेज़ हो जाती है! इसलिए विचार करने से पहले बुद्धि किसी कोरी स्लेट (**unwritten tablet**, `429b31`) जैसी होती है।',
           layer1_whatIsIt:
             'In *De Anima* III.4 (`429a10–430a9`), Aristotle turns from perception to thought/intellect (*nous*). Just as sight must be receptive to all colors without being inherently colored, *nous* thinks *all* intelligible forms—and therefore must be **unmixed** (*amigēs*) with body, **impassive** (*apathēs*), possess **no bodily organ**, and exist prior to actual thought merely as potentiality, like an **unwritten writing tablet** (*grammateion*).',
           layer2_whyItMattersAndAnalogy:
@@ -663,6 +749,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c4',
           name: 'Nous Poiētikos vs. Nous Pathētikos & Contemporary Philosophy of Mind',
           tier: 'Expert',
+          simpleBasicsHi:
+            '**De Anima** III.5 के बेहद छोटे हिस्से में Aristotle बुद्धि के दो रूप अलग करते हैं: एक जो सब कुछ ग्रहण करके बन जाती है (जिसे बाद में **nous pathētikos** कहा गया) और दूसरी जो सब कुछ रौशन करके सक्रिय करती है (**nous poiētikos**)। सोचिए एक अंधेरे कमरे में रंगीन पेंटिंग टंगी है—आपकी आंख ठीक होने पर भी बिना **light** के कुछ नहीं दिखता; वैसे ही सोए हुए विचारों को जगाने के लिए रोशनी जैसी सक्रिय बुद्धि चाहिए।',
+          simpleDeepHi:
+            '`430a10–25` में Aristotle प्रकृति के सामान्य नियम (matter बनाम efficient cause) को आत्मा के भीतर लागू करते हैं: **nous poiētikos** अलग हो सकने वाला (**chōristos**), **apathēs**, **amigēs** और शुद्ध गतिशीलता (**energeia**) वाला है जो मरता नहीं। इसके उलट **passive nous** नाशवान (**phthartos**) है, और Aristotle के प्रसिद्ध शब्द *ou mnēmoneuomen* (’हमें याद नहीं रहता’) के पीछे यही कारण है कि मृत्यु के बाद व्यक्तिगत स्मृतियाँ क्यों नहीं टिकतीं।',
           layer1_whatIsIt:
             'In the famously compressed five paragraphs of *De Anima* III.5 (`430a10–25`), Aristotle applies his universal nature dichotomy (matter vs. efficient cause) to intellect itself, distinguishing the intellect that **becomes all things** (later called *nous pathētikos*, passive/receptive intellect) from an intellect that **makes all things** (later called *nous poiētikos*, productive/active intellect)—likened to **light** turning potential colors into actual colors, and described as **separable, impassive, unmixed, essentially activity, and alone immortal and eternal**. This chapter marks the exact frontier where Aristotelian hylomorphism both anticipates and resists modern philosophy of mind.',
           layer2_whyItMattersAndAnalogy:

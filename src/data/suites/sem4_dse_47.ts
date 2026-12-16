@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Have you ever woken from a vivid dream—where you were chased across an entire city—and realized in a flash that both the city and the runner existed only in your sleeping mind? Śaṃkara, the great eighth-century master of Advaita Vedānta (’non-duality’), offers an equally startling claim about waking life: beneath the crowded world of separate objects, worried egos, and changing bodies, there is truly only one boundless, unchanging reality—pure awareness itself, called Brahman. Through crisp philosophical manuals and Śaṃkara’s monumental commentary on the first four verses of the Brahmasūtra, this course guides you step by step from everyday illusion and mistaken identity to the rigorous logic of non-dual liberation.',
+    simpleOverviewHi:
+      'क्या आपने कभी किसी ऐसे सजीव सपने से जागकर चौंका है जहाँ आप पूरे शहर में भाग रहे थे, और आँख खुलते ही पल भर में समझ आया कि वह शहर और दौड़ने वाला दोनों आपके सोते हुए मन के भीतर ही थे? आठवीं सदी के महान Advaita Vedānta (’अद्वैत’) आचार्य Śaṃkara जागते हुए जीवन के बारे में भी ऐसा ही चौंकाने वाला दावा करते हैं: अलग-अलग वस्तुओं, चिंतित अहंकार और बदलते शरीरों की इस भीड़ के नीचे वास्तव में केवल एक अनंत, अपरिवर्तनीय वास्तविकता है—शुद्ध चेतना खुद, जिसे वे Brahman कहते हैं। सरल दार्शनिक पुस्तिकाओं और Brahmasūtra के शुरुआती चार सूत्रों पर Śaṃkara के महान भाष्य (Catuḥsūtrī) के ज़रिए, यह course आपको रोज़मर्रा के भ्रम से अद्वैत मुक्ति के कठोर तर्क तक कदम-दर-कदम ले जाता है।',
     whatIsIt:
       '**Śaṃkara’s Advaita Vedānta (`DU DSE 47 / CBCS PHIL 411`, 4 Credits)** investigates **absolute non-dualism (`Advaita`) as articulated in Śaṃkara’s *Brahmasūtra-bhāṣya* (*Śārīraka-bhāṣya*) and foundational *prakaraṇa* texts**. Its core claim is radical yet precise: ultimate reality is singular, partless, non-dual Consciousness (`Brahman`), identical with the innermost Self (`Ātman`); the familiar world of finite agents (`jīva`), cosmic lordship (`Īśvara`), and spatio-temporal plurality (`jagat`) arises neither from an independent second substance nor from real transformation (`pariṇāma`), but through beginningless mutual superimposition (`adhyāsa`) powered by indeterminable *māyā*/*avidyā* (`vivarta`). Liberation (`mokṣa`) is therefore not an action-produced future reward (`karma-phala`) but the immediate cognitive removal of ignorance through liberating knowledge (`jñāna`).',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Establishes the foundational ontology, epistemology, and soteriology of Advaita Vedānta—`Brahman`, `Ātman`, `jīva`, `adhyāsa`, `māyā`, `Īśvara`, `jagat`, `jñāna`, and `mokṣa`—grounded in **A. Ramamurti (1996)** (*Advaita: A Conceptual Analysis*) and **S. Radhakrishnan (1930)** (*Indian Philosophy*, Vol. II, Ch. VIII).',
       simpleIntro:
         'Why do we feel separate, anxious, and incomplete if ultimate reality is truly one whole? Advaita Vedānta uses a simple everyday mistake to explain: mistaking a coiled rope in dim evening light for a venomous snake. Your heart races at a snake that was never there—the rope never stopped being a rope. Similarly, we superimpose limits (upādhis) like body and mind onto our true aware nature (Ātman), turning boundless Brahman into a stressed individual (jīva). In this opening unit, you map Advaita’s core toolkit: non-duality (advaita), superimposition (adhyāsa), cosmic appearance (māyā), three tiers of reality, and liberation right here in this life (jīvanmukti).',
+      simpleIntroHi:
+        'अगर परम वास्तविकता सच में एक अखंड पूर्णता है, तो हम खुद को अलग, बेचैन और अधूरा क्यों महसूस करते हैं? Advaita Vedānta इसे समझाने के लिए एक सीधा रोज़मर्रा का उदाहरण देता है: शाम के धुंधलके में पड़ी रस्सी को ज़हरीला साँप समझ लेना। जिस साँप से आपका दिल धड़क उठा वह कभी था ही नहीं—रस्सी एक पल के लिए भी रस्सी होना नहीं भूली। ठीक वैसे ही, हम शरीर और मन जैसी सीमाओं (upādhis) को अपनी सच्ची जागरूक प्रकृति (Ātman) पर थोप देते हैं, जिससे असीम Brahman एक तनावग्रस्त व्यक्ति (jīva) जैसा दिखने लगता है। इस शुरुआती unit में आप Advaita के मुख्य औज़ार समझते हैं: अद्वैत (advaita), अध्यास (adhyāsa), माया (māyā), सत्ता के तीन स्तर, और जीते-जी मुक्ति (jīvanmukti)।',
       readingGuides: [
         {
           citation: 'Ramamurti, A. (1996) — Advaita: A Conceptual Analysis',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'What does ’non-dual’ actually mean? Ramamurti breaks down Advaita’s key building blocks in plain conceptual order: Brahman (ultimate reality), Ātman (the true inner awareness), jīva (the everyday person who identifies with a body), and adhyāsa (our habit of projecting body-limits onto pure awareness, like seeing a ghost in a tree stump).',
           deepInsight:
             'Ramamurti systematically clarifies Advaita’s ontological grammar—distinguishing paramārtha (absolute reality), vyāvahāra (empirical transaction), and prātibhāsika (illusory appearance). He unpacks how conditioning adjuncts (upādhis) generate apparent plurality via vivarta (apparent transformation without real change in Brahman) rather than Sāṃkhya-style pariṇāma (real causal modification).',
+          simpleTakeawayHi:
+            '’अद्वैत’ (non-dual) का असल मतलब क्या है? Ramamurti Advaita के मुख्य हिस्सों को साफ़ क्रम में समझाते हैं: Brahman (परम सत्य), Ātman (भीतरी शुद्ध चेतना), jīva (शरीर से जुड़ने वाला रोज़मर्रा का व्यक्ति), और adhyāsa (रस्सी में साँप या ठूंठ में भूत देखने की तरह, शुद्ध चेतना पर शरीर की सीमाएँ थोपने की हमारी आदत)।',
+          deepInsightHi:
+            'Ramamurti व्यवस्थित रूप से Advaita के सत्ताशास्त्रीय व्याकरण को स्पष्ट करते हैं—paramārtha (परमार्थ), vyāvahāra (व्यावहारिक), और prātibhāsika (प्रातिभासिक) में फर्क करते हुए। वे समझाते हैं कि कैसे उपाधियाँ (upādhis) सांख्य के वास्तविक बदलाव (pariṇāma) के बजाय विवर्त (vivarta—Brahman में बिना वास्तविक बदलाव के आभासी रूप) के ज़रिए अनेकता का भ्रम पैदा करती हैं।',
         },
         {
           citation: 'Radhakrishnan, S. (1930) — Indian Philosophy, Vol. II (Chapter VIII)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'If the world is appearance (māyā), does Śaṃkara mean life is pure nonsense? Radhakrishnan explains that Advaita gives our everyday world real practical weight—until awakening reveals something deeper, just as dream money buys dream bread while you sleep. He also shows why mokṣa (liberation) is realizing what you already are, not earning a distant heaven.',
           deepInsight:
             'Radhakrishnan situates Śaṃkara’s Advaita within the broader Upaniṣadic and polemical landscape, defending māyā as anirvacanīya (neither absolutely real nor utterly non-existent) rather than crude subjective illusionism. He analyzes the roles of Īśvara (cosmic ruler), empirical science, and direct non-dual knowledge (jñāna) in attaining jīvanmukti.',
+          simpleTakeawayHi:
+            'अगर दुनिया केवल आभास (māyā) है, तो क्या Śaṃkara का मतलब है कि जीवन बिल्कुल बकवास है? Radhakrishnan समझाते हैं कि Advaita हमारी रोज़ की दुनिया को पूरा व्यावहारिक महत्व देता है—जब तक ज्ञान से जागृति न हो जाए, ठीक वैसे ही जैसे सपने में सपने के पैसे से सपने की रोटी खरीदी जाती है। वे यह भी दिखाते हैं कि मोक्ष कहीं दूर के स्वर्ग जाने जैसा नहीं, बल्कि जो आप पहले से हैं उसे पहचान लेना है।',
+          deepInsightHi:
+            'Radhakrishnan Śaṃkara के अद्वैत को व्यापक उपनिषदिक और वाद-विवाद की पृष्ठभूमि में रखते हुए māyā का बचाव ’anirvacanīya’ (न तो पूरी तरह सत्य और न ही बिल्कुल असत्य) के रूप में करते हैं, न कि कच्चे व्यक्तिपरक भ्रमवाद की तरह। वे जीवनमुक्ति (jīvanmukti) प्राप्त करने में ईश्वर (Īśvara), अनुभवजन्य विज्ञान और सीधे अद्वैत ज्ञान (jñāna) की भूमिका का विश्लेषण करते हैं।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Brahman, Ātman, and Jīva: Non-Duality and Upādhi-Conditioned Plurality',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Advaita Vedānta में Brahman ही एकमात्र अनंत, न बदलने वाला अस्तित्व है—जिसका स्वरूप सत्य (Sat), चेतना (Cit) और आनंद (Ānanda) है—और Ātman उससे अलग कोई छोटी आत्मा नहीं बल्कि खुद वही Brahman है। एक खुली घाटी के असीम आकाश (mahākāśa) में मिट्टी का घड़ा रखने जैसा सोचिए: घड़े के अंदर की जगह ’घड़ा-आकाश’ (ghaṭākāśa) जैसी अलग दिखती है, लेकिन घड़े की दीवार असल में आकाश को काटती नहीं—बस शरीर और मन रूपी upādhi के कारण एक ही Ātman कई सीमित jīvas जैसा दिखता है।',
+          simpleDeepHi:
+            'Ramamurti और Radhakrishnan दिखाते हैं कि Sat-Cit-Ānanda Brahman के तीन अलग गुण नहीं (क्योंकि इससे स्वगत भेद आ जाएगा), बल्कि उसका एक ही स्वरूप-लक्षण है जो तीनों प्रकार के भेदों (bheda-traya-śūnya) से मुक्त है। जैसे ही अंतःकरण (antaḥkaraṇa) की झूठी सीमा को ज्ञान से पार किया जाता है, jīva और Brahman की एकता स्पष्ट हो जाती है।',
           layer1_whatIsIt:
             'In Advaita Vedānta (`Ramamurti 1996`; `Radhakrishnan 1930, Ch. VIII`), **Brahman** is the sole, infinite, non-dual, unchanging ground of all existence—essentially Truth (`sat`), Consciousness (`cit`), and Bliss (`ānanda`). **Ātman** is not a separate miniature soul inside the body, nor an attribute belonging to *Brahman*, but *Brahman* itself as the innermost self-luminous witness (`Tat tvam asi`, `Ahaṃ brahmāsmi`). The **jīva** (empirical individual) is *Ātman* appearing as limited, active, and suffering solely due to misidentification with limiting adjuncts (`upādhis`) such as the internal organ (`antaḥkaraṇa`), senses, and physical body.',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Adhyāsa and Māyā: Superimposition, Anirvacanīya-Khyāti, and Vivarta',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अध्यास (Adhyāsa) का मतलब है किसी एक चीज़ पर दूसरी देखी या याद की हुई चीज़ के गुण थोप देना—जैसे शाम की कम रोशनी में रस्सी को साँप या सीप (śukti) को चाँदी समझ लेना। ध्यान दें कि वह रस्सी वाला साँप बिल्कुल शून्य (’asat’, जैसे चौकोर गोला) नहीं है क्योंकि उसे देखकर आपको असली पसीना आता है, और न ही वह सच (’sat’) है क्योंकि टॉर्च जलाते ही वह गायब हो जाता है।',
+          simpleDeepHi:
+            'Advaita इसी रहस्य को Māyā और Anirvacanīya-khyāti (’सत् और असत् दोनों से अलग’) कहता है: Adhyāsa इसकी व्यक्तिपरक भूल है, जबकि Māyā इसकी दो शक्तियों—Āvaraṇa (सच्चाई को ढँकना) और Vikṣepa (उस पर दुनिया का भ्रम खड़ा करना)—के साथ ब्रह्मांडीय शक्ति है। यहाँ Brahman से संसार वास्तविक परिवर्तन (pariṇāma, जैसे दूध से दही) से नहीं, बल्कि आभासी रूप (vivarta, जैसे रस्सी से साँप) से दिखता है।',
           layer1_whatIsIt:
             '**Adhyāsa** (superimposition) is the cognitive error of mistaking one reality for another by projecting the attributes or nature of a remembered/perceived object onto an unrelated present substrate—classically, mistaking a rope in twilight for a snake, or mother-of-pearl (`śukti`) for silver (`rajata`). **Māyā** (also discussed alongside cosmic/individual *avidyā*) is the beginningless (`anādi`), positive (`bhāvarūpa`) yet logically indeterminable (`sadasadvilakṣaṇa` / `anirvacanīya`) cosmic power through which the one non-dual *Brahman* appears as a manifold world without actually transforming (`vivarta-vāda`).',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Īśvara, Jagat, Jñāna, and Mokṣa: Three Tiers of Reality and Liberation-While-Living',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Advaita दुनिया की रोज़मर्रा की सच्चाई, भक्ति और परम एकता के बीच तालमेल बिठाने के लिए वास्तविकता के तीन स्तर (sattā-traividhya) मानता है। सपने का शेर (Prātibhāsika) तब तक डरावना लगता है जब तक आप जागकर अपने कमरे (Vyāvahārika) में न आ जाएं; उसी तरह यह पूरा व्यावहारिक संसार—जिसमें ईश्वर, जीव और जगत आते हैं—तब तक पूरी तरह काम करता है जब तक परम सत्य Brahman (Pāramārthika) का बोध न हो जाए।',
+          simpleDeepHi:
+            'Advaita में Īśvara (सगुण ब्रह्म) किसी कुम्हार की तरह बाहर से परमाणु गढ़ने वाले नहीं, बल्कि जगत के अभिन्न-निमित्तोपादान कारण (efficient और material cause दोनों) हैं। अंतिम मुक्ति (Mokṣa) कर्मों से नहीं बल्कि केवल Jñāna से मिलती है—जैसे खुद को भूल गए ’दसवें आदमी’ की गिनती पूरी होना—और यह इसी शरीर के रहते (jīvanmukti) संभव है, जहाँ शरीर पुराने कर्मों के वेग से घूमते कुम्हार के चाक की तरह कुछ देर चलता रहता है।',
           layer1_whatIsIt:
             'Advaita reconciles everyday religious devotion, empirical science, and absolute non-duality through the **threefold hierarchy of reality (`sattā-traividhya`)**: **Pāramārthika** (absolute unsublatable reality: *nirguṇa Brahman*), **Vyāvahārika** (empirical/transactional reality: **Īśvara**, **jīva**, and **jagat**), and **Prātibhāsika** (illusory/dream reality: rope-snake, dreams). **Īśvara** is *Brahman* reflected in or associated with *māyā*, serving as both material (*upādāna*) and efficient (*nimitta*) cause of **jagat**. **Mokṣa** (liberation) is neither reaching a distant heaven nor becoming a new entity; it is the immediate awakening via **jñāna** (direct non-dual knowledge) that *Ātman* is eternally free, realized even while embodied (**jīvanmukti**).',
           layer2_whyItMattersAndAnalogy:
@@ -221,6 +245,8 @@ const suite: CourseStudySuite = {
         'Investigates the inner discrimination between the unobjectifiable Seer (`dṛk` / `sākṣī`) and the changing Seen (`dṛśya`) in **Swami Nikhilananda’s (1931)** translation of *Dṛg-Dṛśya Viveka* (`first 15 verses`) alongside apophatic self-affirmation in **Swami Tejomayananda’s** *Nirvāṇa Śaṭakam* (`all 6 verses`).',
       simpleIntro:
         'Stop and try a quick experiment right now: notice your phone or book—you see it. Notice your eyes—you feel them straining. Notice your thoughts—you watch them pass. Now ask: who is watching those thoughts? Every time you try to point at the watcher, whatever you point to turns into one more seen object, while the true ’Seer’ stays quietly behind the camera! This unit reads two beloved Advaita contemplation texts: Dṛg-Dṛśya Viveka (’Distinguishing the Seer from the Seen’), which traces awareness all the way back to the unobjectifiable witness, and Śaṃkara’s rhythmic six-verse hymn Nirvāṇa Śaṭakam, stripping away false labels until only pure, joyful awareness remains.',
+      simpleIntroHi:
+        'रुकिए और अभी एक छोटा-सा प्रयोग कीजिए: अपने सामने रखे फोन या किताब को देखिए—आप उसे देख रहे हैं। अपनी आँखों पर ध्यान दीजिए—आप उनका तनाव महसूस करते हैं। अपने विचारों पर ध्यान दीजिए—आप उन्हें गुज़रते हुए देखते हैं। अब पूछिए: उन विचारों को कौन देख रहा है? जब भी आप देखने वाले की तरफ इशारा करने की कोशिश करते हैं, तो जिस चीज़ पर आप उंगली रखते हैं वह एक और ’देखी गई चीज़’ बन जाती है, जबकि असली ’देखने वाला’ (Seer) हमेशा कैमरे के पीछे चुपचाप खड़ा रहता है! यह unit दो प्रसिद्ध Advaita चिंतन ग्रंथ पढ़ती है: Dṛg-Dṛśya Viveka (जो चेतना को अन-ऑब्जेक्टिफ़ाएबल साक्षी तक ले जाता है) और Śaṃkara का लयबद्ध स्तोत्र Nirvāṇa Śaṭakam, जो सारे झूठे लेबल उतारकर शुद्ध, आनंदमय चेतना को सामने लाता है।',
       readingGuides: [
         {
           citation: 'Nikhilananda, S. (1931) — Dṛg-Dṛśya Viveka (vv. 1–15)',
@@ -228,6 +254,10 @@ const suite: CourseStudySuite = {
             'Your eyes see shapes, your mind watches your eyes, and silent awareness watches your mind—meaning pure awareness can never become an object you observe. These fifteen crisp verses also explain how māyā works with two tricks: first hiding our true wholeness, then projecting a world of separate worries onto it.',
           deepInsight:
             'Through the Seer–Seen dialectic (dṛg-dṛśya-viveka), the text establishes the Witness-consciousness (sākṣī) as self-luminous and non-objectifiable, avoiding an infinite regress of observers. Verses 6–15 refine Advaita psychology via cidābhāsa (reflected consciousness) and māyā’s dual powers of concealment (āvaraṇa) and projection (vikṣepa).',
+          simpleTakeawayHi:
+            'आपकी आँखें आकृतियों को देखती हैं, आपका मन आँखों को देखता है, और एक मौन जागरूकता आपके मन को देखती है—यानी शुद्ध चेतना कभी ऐसी चीज़ नहीं बन सकती जिसे आप बाहर से देखें। ये पंद्रह सटीक श्लोक यह भी समझाते हैं कि māyā दो चालों से काम करती है: पहले हमारी सच्ची पूर्णता को ढँककर (āvaraṇa) और फिर उस पर अलग-अलग चिंताओं की दुनिया खड़ा करके (vikṣepa)।',
+          deepInsightHi:
+            'द्रष्टा–दृश्य विवेक (dṛg-dṛśya-viveka) के माध्यम से यह ग्रंथ साक्षी-चेतना (sākṣī) को स्वयं-प्रकाश और अ-विषय (non-objectifiable) सिद्ध करता है, जिससे देखने वालों की अनंत शृंखला (infinite regress) से बचा जा सके। श्लोक 6–15 चिदाभास (cidābhāsa—बुद्धि में चेतना का प्रतिबिंब) और माया की दो शक्तियों के ज़रिए अद्वैत मनोविज्ञान को स्पष्ट करते हैं।',
         },
         {
           citation: 'Tejomayananda, S. (n.d.) — Nirvāṇa Śaṭakam',
@@ -235,6 +265,10 @@ const suite: CourseStudySuite = {
             '’I am not the mind, nor intellect, nor ego, nor breath, nor senses—I am pure awareness and bliss!’ In six unforgettable verses, this chant invites you to peel off every cramped identity—caste, body, fear, merit, and death—like taking off heavy costumes until only open, peaceful presence shines.',
           deepInsight:
             'Serving as contemplative soteriology rather than dry scholasticism, Nirvāṇa Śaṭakam enacts apophatic negation (neti, neti—’not this, not this’) over the five sheaths and karmic markers, culminating in positive non-dual self-recognition (cidānandarūpaḥ śivo’ham). It illustrates how Advaitic nididhyāsana (deep contemplation) converts conceptual non-duality into lived realization.',
+          simpleTakeawayHi:
+            '’मैं न मन हूँ, न बुद्धि, न अहंकार, न प्राण, न इंद्रियाँ—मैं शुद्ध चेतना और आनंद हूँ!’ छह न भूलने वाले श्लोकों में यह गीत आपसे जाति, शरीर, डर, पुण्य-पाप और मृत्यु जैसी हर तंग पहचान को भारी कपड़ों की तरह उतार फेंकने को कहता है, जब तक कि केवल खुला, शांत अस्तित्व न चमक उठे।',
+          deepInsightHi:
+            'शुष्क पांडित्य के बजाय एक ध्यानात्मक मुक्ति-साधना के रूप में, Nirvāṇa Śaṭakam पाँचों कोशों और कर्म संबंधी पहचानों पर ’नेति, नेति’ (’यह नहीं, यह नहीं’) का निषेधात्मक अभ्यास चलाता है, जो अंत में सकारात्मक अद्वैत आत्म-बोध (’चिदानन्दरूपः शिवोऽहम्’) पर जाकर समाप्त होता है। यह दिखाता है कि कैसे निदिध्यासन वैचारिक अद्वैत को जीवित अनुभूति में बदल देता है।',
         },
       ],
       concepts: [
@@ -242,6 +276,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'The Seer–Seen Dialectic (Dṛg-Dṛśya Viveka, vv. 1–5): The Regress to the Unobjectifiable Witness',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Dṛg-Dṛśya Viveka के पहले पाँच श्लोक एक आसान सीढ़ी से ’देखने वाले’ (Dṛk) और ’देखी जाने वाली चीज़’ (Dṛśya) को अलग करते हैं। किसी सिनेमा हॉल की कल्पना कीजिए: बाहरी रंग-रूप (rūpa) फिल्म के दृश्य हैं जिन्हें आँखें देखती हैं; आँखों की कमज़ोरी या तेज़ी को मन (manas) देखता है; और मन में उठने वाले हर विचार को एक स्थिर, न बदलने वाला पर्दा—असली साक्षी (Sākṣī)—देखता है, जिसे कोई और नहीं देख सकता।',
+          simpleDeepHi:
+            'श्लोक 1–5 दिखाते हैं कि जो कुछ भी बदलता है और दृश्य है वह बाहरी है, जबकि Sākṣī एक और स्वयं-प्रकाश (svayaṃ-prakāśa) है—वह न कभी उगता है और न डूबता है, न कभी वस्तु बनता है। चूंकि साक्षी स्वयं ही प्रकाश है, इसलिए उसे देखने के लिए किसी दूसरे साक्षी की ज़रूरत नहीं पड़ती और अनंत शृंखला (infinite regress) का दोष यहीं समाप्त हो जाता है।',
           layer1_whatIsIt:
             'The opening five verses of *Dṛg-Dṛśya Viveka* (`Nikhilananda 1931, vv. 1–5`) execute a crisp phenomenological inquiry separating **Dṛk** (the Seer / knowing subject) from **Dṛśya** (the Seen / known object). Stepping inward layer by layer—from external physical forms (`rūpa`), to the sensory eye (`dṛk`), to the restless mind (`manas`), and finally to the unchanging Witness-Consciousness (`sākṣī`)—the text establishes one foundational rule: **the Seer is always one, invariant, and non-objectifiable, whereas the Seen is always manifold, variable, and objectified.**',
           layer2_whyItMattersAndAnalogy:
@@ -259,6 +297,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Cidābhāsa, Mutual Superimposition & Māyā’s Two Powers (Dṛg-Dṛśya Viveka, vv. 6–15)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अगर असली साक्षी (Sākṣī) हमेशा शांत और अलग है, तो फिर मैं ’मैं गुस्सा हूँ’ या ’मैं बूढ़ा हो रहा हूँ’ जैसी उलझन में क्यों फँसता हूँ? श्लोक 6–15 इसे आग में तपे लोहे के गोले की तरह समझाते हैं: बुद्धि (buddhi) में शुद्ध चेतना का प्रतिबिंब (Cidābhāsa) ऐसे मिल जाता है कि लोहा जलता हुआ और आग गोल दिखने लगती है—ठीक वैसे ही हम शरीर-मन के बदलावों को शुद्ध चेतना पर और चेतना के प्रकाश को अहंकार पर थोप देते हैं।',
+          simpleDeepHi:
+            'ये श्लोक Māyā की दो शक्तियों का सटीक तंत्र खोलते हैं: Āvaraṇa-śakti भीतर के साक्षी और दृश्य दुनिया के फर्क को ढँक देती है, और Vikṣepa-śakti जड़ जगत व जीव को रचती है। यहीं Brahman के तीन सच्चे पहलुओं—Asti (होना), Bhāti (चमकना) और Priya (प्रिय/आनंद)—पर अस्थायी Nāma और Rūpa (नाम-रूप) चिपक जाते हैं।',
           layer1_whatIsIt:
             'Verses 6–15 of *Dṛg-Dṛśya Viveka* (`Nikhilananda 1931`) answer the urgent psychological riddle left by Verses 1–5: **if *sākṣī* is forever detached and unobjectifiable, why do I feel like a confused, finite ego saying “I am angry,” “I am aging,” or “I am ignorant”?** The text introduces **Cidābhāsa** (the reflection of pure Consciousness in the subtle intellect/`buddhi`), showing how mutual superimposition (`itaretara-adhyāsa`) fuses `sākṣī` with `ahaṃkāra` (ego) and body, and traces this entire cosmic-psychological mirage to the **two powers of Māyā (`vikṣepa` and `āvaraṇa`, vv. 13–15)**.',
           layer2_whyItMattersAndAnalogy:
@@ -276,6 +318,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Apophatic Contemplation and Non-Dual Self-Affirmation (Nirvāṇa Śaṭakam)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'छह श्लोकों वाला स्तोत्र Nirvāṇa Śaṭakam (Ātma Śaṭakam) दार्शनिक समझ को सीधे ध्यान में बदल देता है। जैसे एक मूर्तिकार पत्थर पर कुछ चिपकाता नहीं, बल्कि जो मूर्ति नहीं है उसे छेनी से काटकर हटाता जाता है, वैसे ही यह स्तोत्र ’नेति-नेति’ के छह प्रहारों से मन, इंद्रियाँ, पंचभूत, प्राण, राग-द्वेष, जाति-धर्म और बंधन-मुक्ति जैसे सारे झूठे आवरण हटा देता है।',
+          simpleDeepHi:
+            'छहों श्लोकों का क्रम एक सुगठित यात्रा है: श्लोक 1 में अंतःकरण व ज्ञानेंद्रियाँ, श्लोक 2 में प्राण व पाँच कोश, श्लोक 3 में राग-द्वेष व अहंकार, श्लोक 4 में पाप-पुण्य व कर्मकांड, श्लोक 5 में मृत्यु व जाति-भेद, और श्लोक 6 में बंधन-मुक्ति के द्वैत का भी निषेध होता है—जिसके बाद केवल अखंड आत्म-घोषणा बचती है: ’चिदानन्दरूपः शिवोऽहम्’।',
           layer1_whatIsIt:
             'The six-verse hymn *Nirvāṇa Śaṭakam* (also known as *Ātma Śaṭakam*, studied via **Swami Tejomayananda**) translates the metaphysical reasoning of *Dṛg-Dṛśya Viveka* into direct meditative self-inquiry (*nididhyāsana*). Each verse systematically negates false self-identifications (`neti, neti`—“not this, not this”) across the mind, senses, vital airs (`prāṇas`), elements, emotions, caste/ritual roles, and even scriptural virtues, concluding every stanza with the triumphant non-dual affirmation: **“Cidānandarūpaḥ Śivo’ham Śivo’ham”** (*“I am of the nature of pure Consciousness and Bliss; I am the auspicious Non-Dual Absolute”*).',
           layer2_whyItMattersAndAnalogy:
@@ -380,6 +426,8 @@ const suite: CourseStudySuite = {
         'Examines Śaṃkara’s celebrated *Adhyāsa-bhāṣya* preface alongside his commentaries on the first two aphorisms of the *Brahmasūtra*—`1.1.1` (*Athāto brahmajijñāsā*) and `1.1.2` (*Janmādyasya yataḥ*)—based on **V. H. Date (1954, pp. 6–13)** and **H. D. Sharma (1940, pp. 36–85)**.',
       simpleIntro:
         'Now you step directly into Śaṃkara’s intellectual masterpiece: his commentary on the opening of the Brahmasūtra, specifically the famous ’first four aphorisms’ (catuḥsūtrī). Before explaining even one verse, Śaṃkara drops a bombshell preface on superimposition (adhyāsa): every time you say ’I am tired’ or ’I am six feet tall,’ you have already tangled pure consciousness (’I’) with body-matter (’that’), like mixing light and darkness—yet paradoxically, all everyday reasoning rests on that mistake! Then you tackle Sūtra 1.1.1 (’Now, therefore, the inquiry into Brahman’) and Sūtra 1.1.2, asking how we define the source of the entire cosmos.',
+      simpleIntroHi:
+        'अब आप सीधे Śaṃkara की सबसे बड़ी बौद्धिक कृति में कदम रखते हैं: Brahmasūtra के शुरुआती चार सूत्रों पर उनका प्रसिद्ध भाष्य—Catuḥsūtrī। पहले ही शब्द पर टिप्पणी करने से पहले Śaṃkara अध्यास (adhyāsa) पर एक धमाकेदार भूमिका लिखते हैं: हर बार जब आप कहते हैं ’मैं थक गया हूँ’ या ’मैं छह फीट लंबा हूँ’, तो आप शुद्ध चेतना (’मैं’) को शरीर-पदार्थ (’वह’) के साथ मिला चुके होते हैं, जैसे दिन के उजाले और रात के अंधेरे को मिला दिया जाए—फिर भी हैरानी की बात है कि हमारे ज्ञान के सारे तरीके इसी भूल पर टिके हैं! फिर आप सूत्र 1.1.1 (’अब, इसलिए, ब्रह्म की जिज्ञासा’) और सूत्र 1.1.2 में उतरते हैं कि पूरे ब्रह्मांड के स्रोत को कैसे परिभाषित किया जाए।',
       readingGuides: [
         {
           citation: 'Date, V. H. (1954) — Vedānta Explained (pp. 6–13)',
@@ -387,6 +435,10 @@ const suite: CourseStudySuite = {
             'Date offers a clear walkthrough of Śaṃkara’s famous opening puzzle: consciousness (’I’) and physical things (’not-I’) are opposites like light and shadow, yet we constantly mix them up whenever we say ’I am hurt’ or ’my body.’ He also clarifies what readiness a student needs before inquiring into Brahman.',
           deepInsight:
             'Date unpacks the Adhyāsa-bhāṣya’s epistemological paradox—that all empirical means of valid knowledge (pramāṇas) presuppose erroneous mutual identification of subject (asmat) and object (yuṣmad)—alongside Sūtra 1.1.1’s prerequisite fourfold discipline (sādhana-catuṣṭaya) and Sūtra 1.1.2’s provisional definition of Brahman (taṭastha-lakṣaṇa).',
+          simpleTakeawayHi:
+            'Date Śaṃkara की इस मशहूर शुरुआती पहेली को साफ़-साफ़ समझाते हैं: चेतना (’मैं’) और भौतिक चीज़ें (’मेरा नहीं’) उजाले और छाया की तरह बिल्कुल उलट हैं, फिर भी हम हर वक्त ’मैं घायल हूँ’ कहकर दोनों को आपस में मिलाते हैं। वे यह भी बताते हैं कि ब्रह्म-जिज्ञासा शुरू करने से पहले एक विद्यार्थी में कैसी मानसिक तैयारी होनी चाहिए।',
+          deepInsightHi:
+            'Date Adhyāsa-bhāṣya के ज्ञानमीमांसीय विरोधाभास को खोलते हैं—कि अनुभवजन्य ज्ञान के सभी साधन (pramāṇas) विषय (asmat) और विषय-वस्तु (yuṣmad) के भ्रमपूर्ण परस्पर अध्यास को पहले से मानकर चलते हैं—और साथ ही सूत्र 1.1.1 की चार आवश्यक योग्यताओं (sādhana-catuṣṭaya) व सूत्र 1.1.2 के तटस्थ लक्षण (taṭastha-lakṣaṇa) की व्याख्या करते हैं।',
         },
         {
           citation: 'Sharma, H. D. (1940) — Brahmasūtra Catuḥsūtrī (pp. 36–85)',
@@ -394,6 +446,10 @@ const suite: CourseStudySuite = {
             'Reading Śaṃkara’s actual Sanskrit wording alongside close commentary reveals how sharply he argues against rival Indian schools. Here he shows why Sūtra 1.1.2 (’from which comes the birth, upkeep, and dissolution of this universe’) points to an intelligent cosmic ground—not blind unconscious nature (Sāṃkhya’s prakṛti) or bare guesswork.',
           deepInsight:
             'Sharma’s annotated edition illuminates the technical debates in Sūtras 1.1.1–2: analyzing ’atha’ (immediacy after sādhana-catuṣṭaya, rejecting prior Vedic ritual eligibility) and ’ataḥ,’ and dismantling Sāṃkhya’s insentient pradhāna and Nyāya’s purely inferential God by showing how scriptural clues anchor causal cosmology.',
+          simpleTakeawayHi:
+            'गहन टिप्पणियों के साथ Śaṃkara के मूल संस्कृत शब्दों को पढ़ने पर दिखता है कि वे प्रतिद्वंद्वी भारतीय संप्रदायों से कितनी तेज़ी से बहस करते हैं। यहाँ वे दिखाते हैं कि सूत्र 1.1.2 (’जिससे इस जगत का जन्म, स्थिति और लय होता है’) एक चेतन ब्रह्मांडीय आधार की तरफ इशारा करता है—न कि सांख्य की अचेतन प्रकृति या सिर्फ कोरे अनुमान की ओर।',
+          deepInsightHi:
+            'Sharma का संपादित ग्रंथ सूत्र 1.1.1–2 की तकनीकी बहसों को सामने लाता है: ’अथ’ (वैदिक कर्मकांड के बजाय साधन-चतुष्टय के ठीक बाद) और ’अतः’ का विश्लेषण, और यह दिखाते हुए कि श्रुति के संकेत ही ब्रह्मांडीय कारणता को सहारा देते हैं, सांख्य के जड़ प्रधान और न्याय के केवल अनुमान-आधारित ईश्वर का खंडन।',
         },
       ],
       concepts: [
@@ -401,6 +457,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'The Adhyāsa-bhāṣya Preamble: Yuṣmad–Asmat Opposition and the Ground of All Pramāṇas',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'पहले ही सूत्र की व्याख्या करने से पहले Śaṃkara एक छोटा पर क्रांतिकारी परिचय देते हैं—Adhyāsa-bhāṣya। इसमें वे समझाते हैं कि ’मैं’ (Asmat—देखने वाली चेतना) और ’तुम/यह’ (Yuṣmad—देखे जाने वाले शरीर व विषय) दिन के उजाले और रात के अंधेरे की तरह एक-दूसरे के उलट हैं। फिर भी पीले चश्मे से चाँद को पीला देखने की तरह, हम अपनी आदत से इन दोनों को मिलाकर ’मैं मोटा हूँ’ या ’मेरा मन दुखी है’ मान लेते हैं।',
+          simpleDeepHi:
+            'Śaṃkara अध्यास की सटीक परिभाषा देते हैं—’स्मृतिरूपः परत्र पूर्वदृष्टावभासः’ (पहले कहीं देखी हुई चीज़ का किसी दूसरी जगह आभास होना)। सबसे बड़ा ज्ञानमीमांसीय मोड़ यह है कि इस शुरुआती भूल के बिना न कोई इंद्रिय काम कर सकती है और न कोई शास्त्र या pramāṇa—क्योंकि जब तक चेतना खुद को शरीर का मालिक मानकर ’अहम-कर्ता’ नहीं बनती, तब तक देखने-सुनने का सारा व्यावहारिक कारोबार ही शुरू नहीं हो सकता।',
           layer1_whatIsIt:
             'Before commenting on even a single word of *Brahmasūtra* `1.1.1`, Śaṃkara writes a brief, explosive introduction called the **Adhyāsa-bhāṣya** (`Sharma 1940, pp. 36–85`; `Date 1954, pp. 6–13`). He defines **adhyāsa** concisely as **“the apparent presentation, in the form of memory, of something previously seen elsewhere, onto another substrate”** (`smṛtirūpaḥ paratra pūrvadṛṣṭāvabhāsaḥ`). Although the Subject (**Asmat** / *I*-consciousness) and the Object (**Yuṣmat** / *thou*-body-world) are as radically opposed as **light and darkness** (`tamaḥ-prakāśavat`), human beings beginninglessly confuse the two—giving rise to *all* everyday life, moral agency, perception, inference, and even Vedic ritual injunctions.',
           layer2_whyItMattersAndAnalogy:
@@ -418,6 +478,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Sūtra 1.1.1 (Athāto brahmajijñāsā): Atha, Ataḥ, and Sādhana-catuṣṭaya',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Brahmasūtra का पहला सूत्र है—’अथातो ब्रह्मजिज्ञासा’ (अब, इसलिए, ब्रह्म को जानने की इच्छा)। यहाँ Mīmāṃsā के आचार्य तर्क देते थे कि ब्रह्म के बारे में सोचने से पहले वर्षों तक वैदिक कर्मकांड (karma-kāṇḍa) करना अनिवार्य है—मानो चिकित्सा पढ़ने से पहले खेती की किताबें रटना ज़रूरी हो! Śaṃkara साफ़ कहते हैं कि ’अथ’ का मतलब कर्मकांड के बाद नहीं, बल्कि सही मानसिक तैयारी के बाद है।',
+          simpleDeepHi:
+            'Śaṃkara ’अथ’ को ānantarya (ठीक बाद में) के अर्थ में लेते हैं—यानी केवल Sādhana-catuṣṭaya (नित्य-अनित्य विवेक, इहामुत्रफलभोगविराग, शमादि षट्-संपत्ति, और मुमुक्षुत्व) आ जाने के बाद। और ’अतः’ (’इसलिए’) का कारण बताते हैं कि कर्मकांड से मिलने वाले स्वर्ग आदि फल खत्म हो जाते हैं, जबकि ब्रह्मज्ञान से अनंत और कभी न मिटने वाला मोक्ष मिलता है।',
           layer1_whatIsIt:
             'The opening aphorism of the *Brahmasūtra*—**Athāto brahmajijñāsā** (*“Now, therefore, the inquiry into Brahman”*)—establishes the exact eligibility (`adhikāra`), motivation, and starting point of Vedānta (`Date 1954, pp. 6–13`; `Sharma 1940, pp. 36–85`). Śaṃkara analyzes every word: **atha** (“then/after”) denotes immediate sequence (*ānantarya*) following the acquisition of the **fourfold spiritual qualification (`sādhana-catuṣṭaya`)**—NOT after completing Vedic rituals (`karma-mīmāṃsā`); **ataḥ** (“therefore”) gives the philosophical reason—since Vedic ritual fruits are fleeting and perishable, whereas *Brahmajñāna* yields eternal liberation; and **brahmajijñāsā** means the desire to *know* (`jñātum icchā`) *Brahman*, culminating in direct experiential realization (`avagati`).',
           layer2_whyItMattersAndAnalogy:
@@ -435,6 +499,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Sūtra 1.1.2 (Janmādyasya yataḥ): Taṭastha-lakṣaṇa and Critique of Sāṃkhya & Pure Inference',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अब सूत्र 1.1.2 (’जन्माद्यस्य यतः’) पूछता है कि वह ब्रह्म क्या है? चूंकि शुद्ध ब्रह्म इंद्रियों से दिखता नहीं, इसलिए सटीक पहचान बताने के लिए ’तटस्थ लक्षण’ (taṭastha-lakṣaṇa) दिया जाता है—जैसे दूर से किसी अनजान घर की पहचान बताने के लिए कहना, ’वह घर जिसकी छत पर कौवा बैठा है’। कौवा ईंट-पत्थर का हिस्सा नहीं है, पर घर तक पहुँचा देता है; वैसे ही संसार का जन्म, पालन और विलय ब्रह्म का संकेत देता है।',
+          simpleDeepHi:
+            'Śaṃkara यहाँ दो प्रतिद्वंद्वियों को हराते हैं: पहला, Taittirīya Upaniṣad 3.1 के आधार पर वे दिखाते हैं कि विश्व जैसी जटिल व्यवस्था किसी जड़ पदार्थ (Sāṃkhya के Pradhāna) से नहीं, बल्कि सर्वज्ञ और सर्वशक्तिमान चेतन कारण से ही आ सकती है। दूसरा, वे स्पष्ट करते हैं कि यह सूत्र Nyāya जैसा केवल सूखा तर्क (anumāna) नहीं है, बल्कि यह उपनिषदिक वाक्यों के चिंतन और अनुभूति की ओर ले जाने वाला संकेत है।',
           layer1_whatIsIt:
             'After *1.1.1* announces the inquiry into *Brahman*, **Sūtra 1.1.2 — *Janmādyasya yataḥ*** (*“That from which the origination, sustenance, and dissolution of this [universe proceed]”*)—supplies a provisional definition of *Brahman* (`Date 1954, pp. 6–13`; `Sharma 1940, pp. 36–85`). Because *Brahman* in itself transcends empirical predicates, the Sūtra characterizes *Brahman* via **Taṭastha-lakṣaṇa** (extrinsic/accidental qualification): pointing to *Brahman* as the omniscient, omnipotent cause of this richly ordered world (`nāma-rūpa`), thereby ruling out insentient *Pradhāna* (*Sāṃkhya*), unconscious atoms (*Vaiśeṣika*), blind chance (*svabhāva*), or sheer non-being (*asat*).',
           layer2_whyItMattersAndAnalogy:
@@ -539,6 +607,8 @@ const suite: CourseStudySuite = {
         'Completes the *Catuḥsūtrī* with Sūtras `1.1.3` (*Śāstra-yonitvāt*) and `1.1.4` (*Tat tu samanvayāt*), examining scriptural epistemology, the hermeneutic refutation of *Pūrva-Mīmāṃsā* action-primacy, the fourfold impossibility of *mokṣa* as a *kriyā-phala*, and classical/modern receptions (`Vācaspati Miśra’s Bhāmatī`, `Ganeśwar Miśra 1990`) via **Date (1954, pp. 13–32)**, **Sharma (1940, pp. 85–145)**, and **Gambhirananda (1993)**.',
       simpleIntro:
         'Suppose someone tells you that sacred texts matter only because they command rituals—like ’do this sacrifice to reach heaven’—and that words describing what already exists are useless poetry unless linked to an action. That was the powerhouse Mīmāṃsā school’s challenge to Vedānta! In Sūtras 1.1.3 and 1.1.4, Śaṃkara fights back brilliantly. First, he shows why sacred wisdom (śāstra) uniquely reveals Brahman (1.1.3). Second, he proves that the Upaniṣads harmonize around one truth—not ritual action, but awakening to what you already are (1.1.4). Think of finding a lost necklace right around your own neck: you do not manufacture it by acting; you simply see it!',
+      simpleIntroHi:
+        'मान लीजिए कोई आपसे कहे कि पवित्र ग्रंथ केवल तभी मायने रखते हैं जब वे कोई काम करने का आदेश दें—जैसे ’स्वर्ग पाने के लिए यह यज्ञ करो’—और जो वाक्य केवल पहले से मौजूद सच्चाई बताते हैं वे किसी काम के बिना बेकार कविता हैं। यही ताकतवर Mīmāṃsā संप्रदाय की Vedānta को सबसे बड़ी चुनौती थी! सूत्र 1.1.3 और 1.1.4 में Śaṃkara शानदार पलटवार करते हैं। पहले वे दिखाते हैं कि ब्रह्म को जानने का एकमात्र प्रमाण शास्त्र (śāstra) क्यों है (1.1.3)। दूसरे में वे साबित करते हैं कि सारे उपनिषद कर्मकांड में नहीं, बल्कि जो आप पहले से हैं उसे पहचानने में एक सुर में बोलते हैं (1.1.4)—जैसे अपने ही गले में पड़ा खोया हुआ हार ढूँढ लेना, जिसे कर्म से बनाना नहीं बल्कि बस देख लेना होता है!',
       readingGuides: [
         {
           citation: 'Date, V. H. (1954) — Vedānta Explained (pp. 13–32)',
@@ -546,6 +616,10 @@ const suite: CourseStudySuite = {
             'Date clarifies Śaṃkara’s decisive reply to ritualists: you cannot build liberation by performing good deeds, because anything manufactured by action eventually wears out and ends. Liberation (mokṣa) is eternal because it is recognizing your true nature right now—and scriptural harmony (samanvaya) points straight to that awakening.',
           deepInsight:
             'Date traces Sūtra 1.1.3’s dual grammatical analysis of ’śāstra-yonitvāt’ (Brahman as source of scripture, and scripture as the sole pramāṇa for Brahman) and Sūtra 1.1.4’s ’tat tu samanvayāt,’ demonstrating how Śaṃkara refutes Mīmāṃsā’s action-centered hermeneutics (kriyārthatva) by grounding mokṣa as eternally accomplished (nitya-siddha).',
+          simpleTakeawayHi:
+            'Date कर्मकांडियों को दिए Śaṃkara के निर्णायक जवाब को स्पष्ट करते हैं: आप अच्छे काम करके मोक्ष का निर्माण नहीं कर सकते, क्योंकि किसी भी क्रिया से बनी हर चीज़ एक दिन घिसकर खत्म हो जाती है। मोक्ष इसलिए शाश्वत है क्योंकि वह अभी इसी वक्त अपने सच्चे स्वरूप को पहचानना है—और शास्त्रों की एकरसता (samanvaya) सीधे इसी जागृति की ओर इशारा करती है।',
+          deepInsightHi:
+            'Date सूत्र 1.1.3 में ’शास्त्रयोनित्वात्’ के दोहरे व्याकरणिक विश्लेषण (शास्त्र का स्रोत ब्रह्म, और ब्रह्म का एकमात्र प्रमाण शास्त्र) और सूत्र 1.1.4 के ’तत् तु समन्वयात्’ को खोलते हैं, यह दिखाते हुए कि कैसे Śaṃkara मोक्ष को नित्य-सिद्ध (eternally accomplished) मानकर Mīmāṃsā के क्रियार्थत्व (kriyārthatva) का खंडन करते हैं।',
         },
         {
           citation: 'Sharma, H. D. (1940) — Brahmasūtra Catuḥsūtrī (pp. 85–145)',
@@ -553,6 +627,10 @@ const suite: CourseStudySuite = {
             'In these dense pages, you watch Śaṃkara debate Mīmāṃsā scholars blow by blow over whether ’That Thou Art’ (Tat Tvam Asi) is mere praise or real knowledge. Sharma’s notes lay out every objection and reply so you see how Indian philosophers argue from grammar, logic, and experience.',
           deepInsight:
             'Sharma details the classical polemic in Sūtras 1.1.3–4—examining why perception and inference cannot reach Brahman without śruti, how Upaniṣadic mahāvākyas convey already-existent reality (bhūta-vastu) without subordinating to injunctions (vidhi), and how later interpreters like Vācaspati Miśra and modern analysts read this epistemological turn.',
+          simpleTakeawayHi:
+            'इन गहन पन्नों में आप Śaṃkara को Mīmāṃsā के विद्वानों से पंक्ति-दर-पंक्ति बहस करते देखते हैं कि क्या ’तत् त्वम् असि’ (वह तुम हो) केवल एक स्तुति है या असली ज्ञान। Sharma की टिप्पणियाँ हर आपत्ति और जवाब को खोलकर रख देती हैं ताकि आप देख सकें कि भारतीय दार्शनिक व्याकरण, तर्क और अनुभव से कैसे बहस करते हैं।',
+          deepInsightHi:
+            'Sharma सूत्र 1.1.3–4 की शास्त्रीय बहस का विस्तार से ब्यौरा देते हैं—यह जांचते हुए कि प्रत्यक्ष और अनुमान श्रुति के बिना ब्रह्म तक क्यों नहीं पहुँच सकते, उपनिषदिक महावाक्य किसी आदेश (विधि) के अधीन हुए बिना पहले से मौजूद सत्ता (भूत-वस्तु) का बोध कैसे कराते हैं, और वाचस्पति मिश्र जैसे परवर्ती टीकाकार इसे कैसे पढ़ते हैं।',
         },
         {
           citation: 'Gambhirananda, S. (1993) — Brahma Sūtra Bhāṣya of Śaṃkarācārya',
@@ -560,6 +638,10 @@ const suite: CourseStudySuite = {
             'Swami Gambhirananda’s faithful, clear English translation lets you read Śaṃkara’s complete voice directly from start to finish of the Catuḥsūtrī. Instead of relying only on summaries, you experience how Śaṃkara weaves quotes, everyday analogies, and sharp logical rebuttals into one seamless vision.',
           deepInsight:
             'Gambhirananda preserves Śaṃkara’s exact scholastic architecture—marking pūrvapakṣa (opponent’s position) and siddhānta (established conclusion)—enabling advanced readers to track how Vedic exegesis, epistemological pramāṇa theory, and non-dual soteriology interlock across the foundational four sūtras and later commentarial debates.',
+          simpleTakeawayHi:
+            'स्वामी गंभीरानंद का सटीक और साफ अंग्रेजी अनुवाद आपको Catuḥsūtrī की शुरुआत से अंत तक Śaṃkara की पूरी आवाज़ सीधे पढ़ने का मौका देता है। केवल सारांश पर निर्भर रहने के बजाय, आप महसूस करते हैं कि Śaṃkara उद्धरणों, रोज़मर्रा के उदाहरणों और तीखे तार्किक खंडनों को एक अखंड दर्शन में कैसे बुनते हैं।',
+          deepInsightHi:
+            'गंभीरानंद Śaṃkara की सटीक शास्त्रीय संरचना—पूर्वपक्ष (विरोधी का मत) और सिद्धांत (स्थापित निष्कर्ष) को चिह्नित करते हुए—को सुरक्षित रखते हैं, जिससे उच्च स्तर के पाठक यह देख सकें कि वैदिक मीमांसा, प्रमाण-सिद्धांत और अद्वैत मोक्षशास्त्र चारों मूल सूत्रों में आपस में कैसे गुंथे हुए हैं।',
         },
       ],
       concepts: [
@@ -567,6 +649,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Sūtra 1.1.3 (Śāstra-yonitvāt): Dual Compound Analysis and Scriptural Epistemology',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'सूत्र 1.1.3 (’शास्त्रयोनित्वात्’) दो ज़रूरी सवालों का जवाब देता है। जैसे किसी महान चिकित्सा ग्रंथ को देखकर हम जानते हैं कि इसका लेखक बहुत बड़ा विद्वान होगा, वैसे ही वेदों का स्रोत होने के कारण ब्रह्म सर्वज्ञ है; और दूसरी बात, आँखों से न दिखने वाले और गुणों से परे ब्रह्म को जानने का एकमात्र भरोसेमंद रास्ता भी यही शास्त्र (उपनिषद) ही है।',
+          simpleDeepHi:
+            'संस्कृत व्याकरण में Śaṃkara इस समास के दो अर्थ करते हैं: पहला Ṣaṣṭhī-tatpuruṣa (’शास्त्रस्य योनिः’—ब्रह्म संपूर्ण वेद-शास्त्र का स्रोत है, जो उसकी सर्वज्ञता दिखाता है); और दूसरा Bahuvrīhi (’शास्त्रं योनिः प्रमाणं यस्य’—शास्त्र ही ब्रह्म के ज्ञान का स्रोत/प्रमाण है, क्योंकि इंद्रियों के प्रत्यक्ष और सांसारिक अनुमान की पहुँच गुणरहित ब्रह्म तक नहीं होती)।',
           layer1_whatIsIt:
             'Having defined *Brahman* extrinsically in `1.1.2` (*Janmādyasya yataḥ*), **Sūtra 1.1.3 — *Śāstra-yonitvāt*** (*“Because of being the source of scripture / because scripture is its source of knowledge”*)—justifies *Brahman*’s omniscience and establishes *śāstra* (`Upaniṣads`) as the sole valid means of knowing (`pramāṇa`) *Brahman* (`Date 1954, pp. 13–32`; `Sharma 1940, pp. 85–145`; `Gambhirananda 1993`). Śaṃkara intentionally presents **two grammatical resolutions (`samāsa`)** of *śāstra-yonitvāt*, proving *both* *Brahman*’s supreme omniscience as the author/source of the Vedas and scripture’s unique epistemic authority over sensory perception and bare inference.',
           layer2_whyItMattersAndAnalogy:
@@ -584,6 +670,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Sūtra 1.1.4 (Tat tu samanvayāt): Samanvaya Hermeneutics Against Mīmāṃsā Kriyārthatva',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'सूत्र 1.1.4 (’तत् तु समन्वयात्’) Catuḥsūtrī का शिखर है। Mīmāṃsā मानती थी कि वेद का हर वाक्य किसी क्रिया (’यह यज्ञ करो’) से जुड़कर ही सार्थक होता है। Śaṃkara एक आसान उदाहरण देते हैं: अंधेरे कमरे में कोई टॉर्च जलाकर कहे, ’यह साँप नहीं, बस रस्सी है’—तो इस सूचना भर से ही आपका डर मिट जाता है; इसके लिए किसी अतिरिक्त क्रिया की ज़रूरत नहीं पड़ती।',
+          simpleDeepHi:
+            'Śaṃkara Pūrva-Mīmāṃsā के kriyārthatva (Jaimini Sūtra 1.2.1) को पूरी तरह पलट देते हैं: उपनिषद के वाक्य (जैसे ’तत् त्वम् असि’) किसी कर्म या उपासना के आदेश के गुलाम नहीं हैं, बल्कि वे छह व्याकरणिक संकेतों (ṣaḍvidha-liṅga) के ज़रिए एक पहले से मौजूद सत्य (bhūta-vastu) यानी ब्रह्म पर एकमत (samanvaya) होते हैं—क्योंकि ज्ञान हमेशा वस्तु पर निर्भर (vastu-tantra) होता है, मनुष्य की इच्छा या क्रिया (puruṣa-tantra) पर नहीं।',
           layer1_whatIsIt:
             '**Sūtra 1.1.4 — *Tat tu samanvayāt*** (*“But that [Brahman has scripture as its valid source] because of harmonious purport / full syntactic-semantic agreement”*)—is the philosophical climax of the *Catuḥsūtrī* (`Date 1954, pp. 13–32`; `Sharma 1940, pp. 85–145`; `Gambhirananda 1993`). Here Śaṃkara confronts **Pūrva-Mīmāṃsā’s** fiercest hermeneutic attack: Mīmāṃsakas claim *every* meaningful Vedic sentence must enjoin or prohibit an **action (`kriyārthatva`)**, reducing *Upaniṣadic* statements about *Brahman* to mere praise (`arthavāda`) motivating meditative or ritual acts! Śaṃkara demolishes this via **Samanvaya**: *Upaniṣadic* *mahāvākyas* (`Satyam Jñānam Anantam Brahma`, `Tat tvam asi`) possess direct, independent purport in an **already-existent reality (`bhūta-vastu`)** without requiring any command (`vidhi`).',
           layer2_whyItMattersAndAnalogy:
@@ -601,6 +691,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Mokṣa as Nitya-siddha & Commentarial Receptions (Vācaspati Miśra’s Bhāmatī vs. Ganeśwar Miśra)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'मोक्ष किसी काम का फल क्यों नहीं हो सकता? Śaṃkara अपने ही गले में पड़े लेकिन भूले हुए सोने के हार (kaṇṭha-cāmīkara) का उदाहरण देते हैं: क्या किसी पूजा या दौड़-भाग से उस हार को नया बनाया जा सकता है? नहीं, केवल देखना काफी है! बाद के चिंतकों ने भी इस पर गहराई से काम किया—वाचस्पति मिश्र ने इसे ध्यान के साथ जोड़ा, और आधुनिक दार्शनिक गणेश्वर मिश्र ने अध्यास को भाषाई और तार्किक ’category mistake’ की तरह पढ़ा।',
+          simpleDeepHi:
+            'Śaṃkara सिद्ध करते हैं कि मोक्ष क्रिया के चारों फलों (utpādya—उत्पन्न, āpya—प्राप्त, vikārya—बदला हुआ, saṃskārya—सुधारा हुआ) से परे है; यह ’nitya-siddha’ (हमेशा से सिद्ध) है। बाद में Bhāmatī परंपरा (वाचस्पति मिश्र) ने अविद्या का आधार जीव को मानकर निदिध्यासन की भूमिका पर ज़ोर दिया, जबकि आधुनिक विश्लेषक गणेश्वर मिश्र ने Śaṃkara के अध्यास की तुलना समकालीन तार्किक विश्लेषण से की।',
           layer1_whatIsIt:
             'Within the conclusion of `1.1.4` (`Sharma 1940, pp. 85–145`; `Gambhirananda 1993`), Śaṃkara seals his argument by proving **mokṣa** cannot be any of the four possible products of action (**kriyā-phala**: *utpādya, āpya, vikārya, saṃskārya*), establishing liberation as **nitya-siddha** (eternally accomplished). Across later history (`Course Objectives`), this text generated rich internal and modern debates—notably **Vācaspati Miśra’s *Bhāmatī*** (explaining how *śravaṇa–manana–nididhyāsana* remove *jīva*-located *avidyā*) and **Ganeśwar Miśra’s (1990)** contemporary analytic reconstruction of Śaṃkara’s philosophy as **logico-linguistic conceptual clarification**.',
           layer2_whyItMattersAndAnalogy:

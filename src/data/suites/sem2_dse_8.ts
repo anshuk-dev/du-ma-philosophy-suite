@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Traditional philosophy often speaks as if a thinker can float above body, gender, caste, and geography to gaze at pure, universal truth. Philosophizing Gender asks what happens when we take seriously the simple fact that every knower lives in a gendered, embodied, and socially unequal world. Unit 1 examines why science and philosophy actually become more objective—not less—when they learn to see from marginalized standpoints, including non-Western contexts. Unit 2 asks how social roles and even our images of the divine quietly shape who counts as authoritative. Unit 3 unpacks how power operates not just by saying no, but by molding everyday desires and trapping people inside interlocking social cages. Finally, Unit 4 bridges Indian feminist movements and global justice to ask how we can honor cultural differences while still defending universal human dignity.',
+    simpleOverviewHi:
+      'पारंपरिक दर्शन अक्सर ऐसे बात करता है मानो कोई विचारक अपने शरीर, gender, जाति और भूगोल से ऊपर हवा में तैरकर शुद्ध और सार्वभौम सच देख सकता हो। **Philosophizing Gender** पूछता है कि तब क्या होता है जब हम इस सीधी सच्चाई को मान लें कि हर जानने वाला एक gendered, शरीर-धारी और सामाजिक रूप से असमान दुनिया में जीता है? Unit 1 में हम देखते हैं कि हाशिए के लोगों (और गैर-पश्चिमी दुनिया) के अनुभव से शुरू करने पर ज्ञान कम नहीं, बल्कि ज़्यादा निष्पक्ष (**Strong Objectivity**) कैसे बनता है। Unit 2 दिखाता है कि सामाजिक भूमिकाएँ और ईश्वर की छवियाँ भी gender नियमों से जुड़ी हैं। Unit 3 में **Foucault** और **Frye** सत्ता और दमन की छिपी परतों को खोलते हैं, और Unit 4 भारतीय नारीवादी आंदोलनों तथा **Martha Nussbaum** के वैश्विक मानवाधिकारों को जोड़ता है।',
     whatIsIt:
       '**Philosophizing Gender (`DU DSE 8 / CBCS PHIL 418`, 4 Credits)** confronts core pillars of traditional Western and Indian philosophy—**scientific objectivity, theology, structural power, and universal human values**—through feminist epistemology (`Sandra Harding`, `Uma Narayan`), South Asian gender–caste history (`V. Geetha`), apophatic mysticism (`Luce Irigaray` via `Ann-Marie Priest`), Foucauldian sexuality and analytic oppression theory (`Michel Foucault`, `Marilyn Frye`), and comparative moral–political philosophy (`Nandita Gandhi & Nandita Shah`, `Martha Nussbaum`).',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Challenges disembodied neutralist epistemology via **Sandra Harding (1991)** (*"‘Strong objectivity’ and socially situated knowledge"*, *Whose Science? Whose Knowledge?*, pp. 138–163) and **Uma Narayan (2013)** (*"The project of feminist epistemology: Perspective from a nonwestern feminist"*, pp. 370–378).',
       simpleIntro:
         'Have you noticed how a wheelchair user spots stairs and missing ramps in a building that able-bodied architects never even noticed? That everyday gap reveals the core question of feminist epistemology: does who you are affect what you can know? Traditional science claimed to look from nowhere, yet often mistook one privileged group’s assumptions for neutral truth. Sandra Harding flips this around with strong objectivity, arguing that starting research from the lives of marginalized people exposes hidden blind spots. Uma Narayan then adds a crucial caution from the Global South: non-Western feminists navigate two worlds at once, avoiding both Western arrogance and romanticized local traditions.',
+      simpleIntroHi:
+        'क्या आपने कभी गौर किया है कि किसी इमारत में सीढ़ियाँ तो सबको सामान्य दिखती हैं, पर व्हीलचेयर इस्तेमाल करने वाले व्यक्ति को तुरंत रैंप की कमी दिख जाती है? यही छोटा-सा फर्क **Feminist Epistemology** का मुख्य सवाल है: क्या यह बात कि आप *कौन* हैं, इस पर असर डालती है कि आप *क्या* जान सकते हैं? पारंपरिक विज्ञान ने खुद को ’तटस्थ’ बताया, पर अक्सर ताकतवर वर्ग की नज़र को ही सच मान लिया। **Sandra Harding** **Strong Objectivity** के ज़रिए इसे पलटती हैं, जबकि **Uma Narayan** गैर-पश्चिमी नारीवादियों को दोनों तरफ—पश्चिमी अहंकार और स्थानीय रूढ़ियों—के बीच की बारीक चुनौती समझाती हैं।',
       readingGuides: [
         {
           citation: 'Sandra Harding, Strong Objectivity and Socially Situated Knowledge (1991)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Harding shows that pretending scientists have no gender, class, or cultural biases actually makes science less accurate—what she calls weak objectivity. If researchers systematically examine their own social assumptions and begin asking questions from women’s and marginalized lives, they catch blind spots that privileged insiders overlook, achieving stronger objectivity.',
           deepInsight:
             'Harding’s feminist standpoint theory rejects both value-free positivism (weak objectivism) and anything-goes relativism. Because all knowledge is socially situated, maximizing objectivity requires bringing the subject of knowledge into the same critical causal plane as the object of study—turning marginal social location into an epistemic resource rather than bias.',
+          simpleTakeawayHi:
+            'Harding दिखाती हैं कि यह नाटक करना कि वैज्ञानिकों का कोई gender, वर्ग या सांस्कृतिक पूर्वाग्रह नहीं होता, असल में विज्ञान को कम सटीक बनाता है—जिसे वे **Weak Objectivity** कहती हैं। अगर शोधकर्ता अपनी सामाजिक स्थिति की ईमानदारी से जांच करें और महिलाओं तथा हाशिए पर मौजूद लोगों की ज़िंदगी से सवाल पूछना शुरू करें, तो वे वे अंधे बिंदु पकड़ लेते हैं जो ताकतवर लोग नहीं देख पाते।',
+          deepInsightHi:
+            'Harding का **feminist standpoint theory** एक साथ मूल्य-मुक्त *positivism* (weak objectivism) और ’हर बात बराबर है’ वाले *relativism* दोनों को नकारता है। चूँकि सारा ज्ञान सामाजिक रूप से स्थित होता है, इसलिए सच्ची objectivity के लिए जानने वाले कर्ता को भी उसी आलोचनात्मक जांच के दायरे में लाना ज़रूरी है—जिससे हाशिए का अनुभव पक्षपात नहीं, बल्कि ज्ञान का साधन बनता है।',
         },
         {
           citation: 'Uma Narayan, The Project of Feminist Epistemology: Perspective from a Nonwestern Feminist (2013)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Narayan explains why non-Western women often feel caught in the middle: Western writers sometimes treat them as passive victims needing rescue, while local conservatives dismiss feminism as a Western import. Living across traditions gives non-Western feminists a sharp double vision—an ability to spot contradictions on both sides without turning suffering into an exotic badge.',
           deepInsight:
             'Narayan nuances standpoint epistemology by exposing hidden Western-centric assumptions inside feminist theory itself. While non-Western feminists possess epistemic privilege from inhabiting multiple worlds (double vision), Narayan warns against romanticizing oppression or assuming seamless sisterhood, urging careful attention to colonial histories and divergent material contexts.',
+          simpleTakeawayHi:
+            'Narayan समझाती हैं कि गैर-पश्चिमी (जैसे भारतीय) महिलाएँ अक्सर दो पाटों के बीच पिसती हैं: कुछ पश्चिमी लेखक उन्हें केवल ’बेचारी पीड़ित’ समझते हैं, जबकि स्थानीय रूढ़िवादी नारीवाद को ’पश्चिमी नकल’ कहकर खारिज कर देते हैं। दो दुनियाओं के बीच जीने से गैर-पश्चिमी नारीवादियों को एक पैनी **Double Vision** मिलती है, पर नारायण चेतावनी देती हैं कि यह दर्द कोई जादुई सच की गारंटी नहीं है।',
+          deepInsightHi:
+            'Narayan खुद **Feminist Epistemology** के भीतर छिपे पश्चिमी-केंद्रित अनुमानों को उजागर करके *standpoint theory* को और गहरा करती हैं। दो दुनियाओं में रहने से मिलने वाले *epistemic privilege* को स्वीकारते हुए भी वे दमन को रोमांटिक बनाने या आसान ’global sisterhood’ मान लेने से मना करती हैं, और औपनिवेशिक इतिहास व ठोस भौतिक संदर्भों पर ध्यान देने को कहती हैं।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Sandra Harding (1991): Standpoint Theory & "Strong Objectivity" vs. Weak Objectivism',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Sandra Harding कहती हैं कि पारंपरिक विज्ञान जिस ’तटस्थता’ पर गर्व करता है, वह असल में **Weak Objectivism** है। जैसे अगर 1970 में पुरुष डॉक्टरों का एक बोर्ड सिर्फ 10,000 पुरुषों पर दिल की दवाइयों का बेहद सटीक लैब टेस्ट करे और महिलाओं के अलग लक्षणों को अनदेखा कर दे, तो लैब के भीतर नियम सही होने के बाद भी नतीजा अधूरा होगा! **Strong Objectivity** कहती है कि रिसर्च के सवाल हाशिए के लोगों के जीवन से उठने चाहिए।',
+          simpleDeepHi:
+            'Harding तीन बारीक फर्क करती हैं: पहला, विज्ञान *Context of Justification* (लैब टेस्ट) को तो देखता है पर *Context of Discovery* (किसके सवाल चुने गए) के पूर्वाग्रह छोड़ देता है। दूसरा, **Strong Reflexivity** से वैज्ञानिक खुद अपने वर्ग-gender पूर्वाग्रह जाँचते हैं। तीसरा, **Standpoint** कोई जन्मजात हक नहीं बल्कि संघर्ष से हासिल की गई नज़र है—जो *Absolutism* और *Relativism* दोनों से बेहतर है।',
           layer1_whatIsIt:
             'In *"‘Strong objectivity’ and socially situated knowledge"* (`1991, pp. 138–163`), feminist philosopher of science **Sandra Harding** reverses mainstream epistemology completely: conventional **"Value-Free Objectivism"** (`calling itself neutral while letting privileged elite assumptions steer what questions scientists even ask`) achieves only **Weak Objectivity**, whereas **Feminist Standpoint Epistemology** delivers genuine **Strong Objectivity** by **explicitly turning scientific scrutiny upon social location itself (`starting research from marginalized lives`)**!',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Uma Narayan (2013): Non-Western Feminist Epistemology & Limits of Western "Double Vision"',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Uma Narayan (2013) पश्चिमी नारीवाद के इस विचार का स्वागत करती हैं कि ज्ञान अनुभव से जुड़ा होता है, लेकिन वे भारतीय या गैर-पश्चिमी नारीवादियों को एक बड़ा खतरा दिखाती हैं: कुछ पश्चिमी नारीवादियों ने कहा कि ’तर्क और विज्ञान’ मर्दों का औज़ार है इसलिए इन्हें छोड़ दो। नारायण चेतावनी देती हैं कि अगर भारतीय महिलाएँ तर्क और विश्लेषण छोड़ देंगी, तो यह ठीक वही पुरानी पितृसत्तात्मक बात हो जाएगी कि औरतें केवल भावुक होती हैं!',
+          simpleDeepHi:
+            'Narayan बताती हैं कि गैर-पश्चिमी नारीवादी आधुनिक पश्चिमी शिक्षा और अपने पारंपरिक परिवारों के बीच की **Double Vision** से दोनों तरफ के विरोधाभासों को ज़्यादा साफ देख पाती हैं। लेकिन वे स्पष्ट करती हैं कि यह *epistemic privilege* बहुत मानसिक तनाव लाता है और इसका मतलब यह हरगिज़ नहीं कि हाशिए पर होने से किसी के पास बिना जाँच के हर सच अपने आप आ जाता है।',
           layer1_whatIsIt:
             'In *"The project of feminist epistemology: Perspective from a nonwestern feminist"* (`2013, pp. 370–378`), Indian-origin philosopher **Uma Narayan** welcomes feminist epistemology’s revolt against male positivism—yet warns non-Western feminists against uncritically importing **Western feminist binaries (`Reason vs. Emotion`, rejecting all Western logic cleanly as `"white male garbage"`)** OR romanticizing **"Epistemic Privilege of the Oppressed"** into effortless automatic truth!',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Situated Knowers vs. Relativism & Positivism: Uniting Harding and Narayan',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Harding और Narayan को साथ पढ़ने पर **Feminist Epistemology** का एक संतुलित बीच का रास्ता दिखता है। मानो चार अलग-अलग कैंप से किसी बड़े पहाड़ को देखा जा रहा हो: एक ओर **Positivism** दावा करता है कि सिर्फ आसमान से देखने वाला अदृश्य पक्षी ही ’असली’ पहाड़ देखता है; दूसरी ओर **Relativism** कहता है कि हर किसी की अधूरी फोटो बराबर सच है। ये दोनों किनारे गलत हैं!',
+          simpleDeepHi:
+            '**Situated Knowers** का रास्ता दोनों गलतियों से बचता है: Harding **Strong Objectivity** और ’traitorous’ सहयोगियों (जो अपनी सुविधा पहचानकर हाशिए से सीखते हैं) के ज़रिए बेहतर, ज़्यादा सच्चे नक्शे बनाती हैं; और Narayan सुनिश्चित करती हैं कि गैर-पश्चिमी संदर्भों में **critical reason** और ऐतिहासिक बारीकी पूरी तरह सुरक्षित रहे।',
           layer1_whatIsIt:
             'Synthesizing **Sandra Harding (1991)** and **Uma Narayan (2013)** reveals Feminist Epistemology’s disciplined middle path: rejecting **two extreme dead-ends**—**Disembodied Positivist Absolutism** (`claiming knowers are interchangeable zero-perspective lenses`) AND **Self-Defeating Relativism** (`saying every biased claim holds equal validity`)—by building accountable **Socially Situated Knowledge** (`where background social position explains *better* empirical detection, yet claims remain openly tested against real worlds and cross-cultural scrutiny`)!',
           layer2_whyItMattersAndAnalogy:
@@ -217,6 +241,8 @@ const suite: CourseStudySuite = {
         'Unpacks the historical–caste construction of masculinity/femininity and feminine approaches to the sacred via **V. Geetha (2002)** (*Introduction* in *Gender*, Stree Calcutta) and **Ann-Marie Priest (2003)** (*"Woman as god, god as woman: Mysticism, negative theology, and Luce Irigaray"*, *The Journal of Religion* 83(1): 1–23).',
       simpleIntro:
         'Growing up, children quickly absorb unspoken rules about how boys and girls ought to look, speak, and dream—even though biology never wrote those scripts. This unit looks at how gender norms are woven into both earthly society and our highest ideals of the sacred. Historian V. Geetha distinguishes biological sex from socially constructed gender, showing how ideas of masculinity and femininity in India intertwine closely with caste hierarchies and family honor. Then Ann-Marie Priest, drawing on philosopher Luce Irigaray, turns skyward to ask: if God is always pictured as a disembodied Father, what changes when women imagine a divine anchored in living, embodied experience?',
+      simpleIntroHi:
+        'बचपन से ही बच्चे चुपचाप यह नियम सीख लेते हैं कि लड़कों और लड़कियों को कैसे दिखना, बोलना और सपने देखने चाहिए—जबकि जीवविज्ञान ने ऐसी कोई किताब नहीं लिखी। यह unit देखती है कि **Gender Norms** हमारे समाज और हमारे सबसे ऊँचे धार्मिक आदर्शों दोनों में कैसे बुने होते हैं। इतिहासकार **V. Geetha** जैविक *Sex* और सामाजिक *Gender* का फर्क करते हुए दिखाती हैं कि भारत में मर्दानगी और नारीत्व के नियम जाति (**Caste**) और परिवार की इज़्ज़त से कैसे जुड़े हैं। फिर **Ann-Marie Priest**, दार्शनिक **Luce Irigaray** के माध्यम से पूछती हैं कि अगर ईश्वर की छवि हमेशा ’पिता’ और पुरुष तर्क की हो, तो महिलाओं के पास अपनी आध्यात्मिक ऊँचाई का क्या आदर्श होगा?',
       readingGuides: [
         {
           citation: 'V. Geetha, Introduction in Gender (2002)',
@@ -224,6 +250,10 @@ const suite: CourseStudySuite = {
             'Geetha separates sex—anatomical differences at birth—from gender, the shifting social expectations of how men and women must behave. Using everyday Indian realities, she shows that gender never operates alone; rules about proper womanhood and manhood are deeply tied to caste boundaries, household labor, and control over marriage.',
           deepInsight:
             'Geetha provides a materialist-sociological genealogy of gender in the South Asian context, demonstrating how patriarchy does not float above society as an abstract ideology. Instead, norms of masculinity and femininity are continuously reproduced through caste endogamy, kinship property relations, and bodily discipline, turning cultural convention into seemingly natural destiny.',
+          simpleTakeawayHi:
+            'Geetha जन्म के शारीरिक फर्क (**Sex**) और समाज की थोपी हुई उम्मीदों (**Gender**) को अलग करती हैं। रोज़मर्रा के भारतीय जीवन से वे दिखाती हैं कि gender कभी अकेले काम नहीं करता; ’अच्छी औरत’ और ’असली मर्द’ के नियम जाति की सीमाओं, घर के बिना-पैसे वाले काम और शादी पर नियंत्रण से गहराई से जुड़े होते हैं।',
+          deepInsightHi:
+            'Geetha दक्षिण एशियाई संदर्भ में gender का एक **materialist-sociological** इतिहास रखती हैं। वे दिखाती हैं कि पितृसत्ता हवा में तैरती कोई अमूर्त विचारधारा नहीं है, बल्कि यह जातिगत सजातीय विवाह (*caste endogamy*), संपत्ति के संबंधों और शरीर के अनुशासन से लगातार दोहराई जाती है, जिससे सांस्कृतिक नियम ’प्राकृतिक नियति’ जैसे दिखने लगते हैं।',
         },
         {
           citation: 'Ann-Marie Priest, Woman as God, God as Woman (2003)',
@@ -231,6 +261,10 @@ const suite: CourseStudySuite = {
             'Priest explores Luce Irigaray’s provocative claim that women lack a spiritual ideal shaped in their own image. Historically, religious language linked the divine with male rationality and treated female bodies as earthly distractions. By reading medieval women mystics alongside Irigaray, Priest imagines a sacredness that honors bodily existence instead of escaping it.',
           deepInsight:
             'Priest bridges Irigaray’s sensible transcendental with medieval apophatic mysticism (negative theology). Rather than reversing patriarchy by installing an anthropomorphic goddess, Irigaray and mystics such as Hadewijch and Angela of Foligno use the breakdown of masculine symbolic language to articulate an immanent, embodied horizon of becoming and transcendence.',
+          simpleTakeawayHi:
+            'Priest, Luce Irigaray के इस अनोखे विचार को समझाती हैं कि महिलाओं के पास खुद अपनी छवि में गढ़ा कोई आध्यात्मिक आदर्श नहीं रहा। सदियों तक धार्मिक भाषा ने ईश्वर को पुरुष बुद्धि से जोड़ा और महिला शरीर को सांसारिक भटकाव माना। मध्यकालीन महिला रहस्यवादियों को Irigaray के साथ पढ़कर Priest एक ऐसी पवित्रता की कल्पना करती हैं जो शरीर से भागने के बजाय उसका सम्मान करे।',
+          deepInsightHi:
+            'Priest Irigaray के **sensible transcendental** को मध्यकालीन **apophatic mysticism** (नेति-नेति की रहस्यवादी परंपरा) से जोड़ती हैं। पितृसत्ता को पलटकर बस एक मूर्तिनुमा देवी स्थापित करने के बजाय, Irigaray और Hadewijch या Angela of Foligno जैसी रहस्यवादी पुरुष-केंद्रित प्रतीकात्मक भाषा के टूटने से एक शरीर-युक्त, जीवंत आध्यात्मिक क्षितिज रचती हैं।',
         },
       ],
       concepts: [
@@ -238,6 +272,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'V. Geetha (2002): Sex vs. Gender, Masculinity, Femininity & Indian Caste–Patriarchy',
           tier: 'Basic',
+          simpleBasicsHi:
+            'V. Geetha अपनी किताब *Gender* (2002) की भूमिका में बताती हैं कि **Sex** शारीरिक या जैविक अंतर है, जबकि **Gender** (मर्दानगी और नारीत्व) समाज द्वारा गढ़ी गई सत्ता की व्यवस्था है। जब लड़की को इंजीनियरिंग से रोककर घर की सेवा और ’इज्ज़त’ का बोझ उठाने को कहा जाता है और लोग इसे ’कुदरती स्वभाव’ कह देते हैं, तो असल में वे सामाजिक नियमों पर प्रकृति का पर्दा डाल रहे होते हैं।',
+          simpleDeepHi:
+            'Geetha भारतीय संदर्भ में तीन अहम परतें खोलती हैं: पहला, पितृसत्ता ’नारीत्व’ को हमेशा ’मर्दानगी’ के उल्टे और कमतर पूरक के रूप में गढ़ती है; दूसरा, भारत में महिला की यौनिकता और विवाह पर नियंत्रण सीधे **Caste Endogamy** (जातिगत शुद्धता) को बचाए रखने का औज़ार है; और तीसरा, घर के भीतर के अवैतनिक श्रम (*unpaid care*) को कर्तव्य बताकर छिपाया जाता है।',
           layer1_whatIsIt:
             'In her crisp foundational *Introduction* to *Gender* (`Stree, Calcutta, 2002`), Indian feminist historian and theorist **V. Geetha** explains how **"Gender"** dismantles centuries of biological destiny: while **Sex** tracks anatomical/reproductive differences (`even these sit within diverse bodily spectra`), **Gender (`Masculinity and Femininity`)** is an **arbitrary, historically built social hierarchy** instructing boys (`"don’t cry, command public space"`) and girls (`"be modest, obey elders"`) differently—crucially woven in India directly into **caste-endogamy, household unpaid labor, and religious honor**!',
           layer2_whyItMattersAndAnalogy:
@@ -255,6 +293,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Ann-Marie Priest (2003): Luce Irigaray, Sensible Transcendental & Feminine Divine',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Ann-Marie Priest (2003) पूछती हैं कि आधुनिक नारीवादी दार्शनिक Luce Irigaray नास्तिक बनने के बजाय महिलाओं के लिए एक **’Feminine Divine’** की बात क्यों करती हैं? कारण यह है कि दो हज़ार साल तक तर्क, पूर्णता और ईश्वर के हर बड़े प्रतीक को पुरुष (’He/Father’) के रूप में देखा गया—जिससे महिलाओं के पास खुद को दिव्य या पूर्ण मानने का कोई प्रतीकात्मक आदर्श (*symbolic horizon*) बचा ही नहीं।',
+          simpleDeepHi:
+            'Feuerbach की तरह Irigaray मानती हैं कि बिना उच्च आदर्श के कोई समूह पूर्ण विकास नहीं कर सकता; पर एक सख्त पुरुष भगवान की नकल के बजाय वे **Negative Theology (*Apophasis*)** और मध्यकालीन महिला रहस्यवादियों (जैसे Marguerite Porete, Angela of Foligno) का सहारा लेती हैं। इससे एक **Sensible Transcendental** बनता है—जहाँ दिव्यता शरीर से परे भागने में नहीं, बल्कि जीवंत मानवीय अनुभव के भीतर खिलती है।',
           layer1_whatIsIt:
             'In *"Woman as god, god as woman: Mysticism, negative theology, and Luce Irigaray"* (*The Journal of Religion*, 2003, pp. 1–23), **Ann-Marie Priest** examines French feminist philosopher **Luce Irigaray’s** startling provocation: *why do women need a **"Feminine Divine"** (`"a God in the feminine"`), rather than simply adopting secular atheism?!* Arguing that **masculine Western monotheism (`Father-God`) functions psychologically as an unreachable transcendent ideal legitimizing male ego-subjectivity (`Feuerbach` inverted!)**, Irigaray insists women need an open **horizon of infinite becoming (`The Sensible Transcendental`)**—surprisingly prefigured inside **medieval women mystics’ apophatic "Negative Theology"**!',
           layer2_whyItMattersAndAnalogy:
@@ -272,6 +314,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Materialist Sociology (`Geetha`) Meets Symbolic Mysticism (`Priest / Irigaray`): Norms & Transcendence',
           tier: 'Expert',
+          simpleBasicsHi:
+            'V. Geetha की भौतिक समाजशास्त्रीय नज़र और Priest/Irigaray की प्रतीकात्मक-रहस्यवादी नज़र को साथ रखने से Gender के दो बड़े मोर्चे दिखते हैं: एक तरफ रोटी, मजदूरी, जाति और शादी के ठोस नियम बदलने हैं; दूसरी तरफ वे सांस्कृतिक और धार्मिक प्रतीक भी बदलने हैं जो तय करते हैं कि सम्मान और पवित्रता का असली हकदार कौन है।',
+          simpleDeepHi:
+            'भारतीय संदर्भ में इसकी तुलना हमारे अपने मध्यकालीन **Bhakti आंदोलन** (जैसे अक्कमहादेवी, मीराबाई, जनाबाई, लाल देद) से की जा सकती है, जहाँ महिला संतों ने प्रेम-भक्ति की ऐसी भाषा रची जिसने पारंपरिक पितृसत्तात्मक धर्म को चुनौती दी। इस तरह Geetha की ठोस सामाजिक आलोचना और Irigaray का *Sensible Transcendental* एक-दूसरे को पूरा करते हैं।',
           layer1_whatIsIt:
             'Putting **V. Geetha (2002)** (`Indian materialist history of caste-gender labor`) directly alongside **Ann-Marie Priest / Irigaray (2003)** (`Continental symbolic–mystical critique of God-language`) stages a classic tension inside global gender theory: **materialist construction of everyday social norms vs. symbolic disruption of sacred patriarchal imagery**—revealing how *both* institutional caste–labor rules *and* divine religious symbols work together to lock gender hierarchies in place!',
           layer2_whyItMattersAndAnalogy:
@@ -372,6 +418,8 @@ const suite: CourseStudySuite = {
         'Analyzes modern disciplinary power and structural oppression via **Michel Foucault (1978)** (*"The Repressive Hypothesis"* in *The History of Sexuality Vol. 1*, pp. 15–50) and **Marilyn Frye (1983)** (*"Oppression"* in *The Politics of Reality: Essays in Feminist Theory*).',
       simpleIntro:
         'We usually picture power as a boss or police officer shouting stop!—something purely negative that blocks our desires. This unit reveals two subtler ways oppression works even when nobody is holding a stick. Michel Foucault challenges the famous story that Victorian society simply silenced talk about sex; instead, schools, doctors, and confessions multiplied labels and anxieties that actively shaped who we think we are. Marilyn Frye then offers a vivid picture of oppression as a birdcage: looking at a single wire, you wonder why the bird does not fly away, until you step back and see how all the wires lock together into double binds where every choice hurts.',
+      simpleIntroHi:
+        'हम अक्सर **Power** (सत्ता) को किसी बॉस या पुलिस वाले की तरह समझते हैं जो चिल्लाकर कहता है—’रुको!’—यानी सिर्फ बाहर से रोकने वाली चीज़। यह unit दिखाती है कि दमन दो और बारीक तरीकों से काम करता है, तब भी जब कोई डंडा लेकर न खड़ा हो। **Michel Foucault** उस मशहूर कहानी को पलट देते हैं कि विक्टोरियाई समाज ने सेक्स की बातें चुप करा दी थीं; असल में डॉक्टरों, स्कूलों और अदालतों ने हर चीज़ पर इतने लेबल लगाए कि सत्ता हमारी इच्छाओं और पहचान को अंदर से गढ़ने लगी। वहीं **Marilyn Frye** दमन को एक **पिंजरे (Birdcage)** की तरह समझाती हैं: एक पतली तार देखकर लगता है कि पंछी उड़ क्यों नहीं जाता, पर पीछे हटकर देखने पर पता चलता है कि सारी तारें मिलकर उसे हर तरफ से जकड़े हुए हैं।',
       readingGuides: [
         {
           citation: 'Michel Foucault, The Repressive Hypothesis in The History of Sexuality Vol. 1 (1978)',
@@ -379,6 +427,10 @@ const suite: CourseStudySuite = {
             'Foucault flips our usual story about power upside down. We assume modern society merely hushed up sexuality and that talking openly frees us. Actually, institutions—clinics, schools, census takers—never stopped talking about sex; they classified normal and abnormal people so thoroughly that power operates by creating our labels and desires from the inside.',
           deepInsight:
             'Foucault rejects the juridico-discursive model of power (power as mere prohibition or law) in favor of productive power. Through the incitement to discourse across medicine, psychiatry, and pedagogy, modern biopower constructs sexual identities as objects of surveillance and self-policing, making confession itself an instrument of subjection.',
+          simpleTakeawayHi:
+            'Foucault सत्ता की हमारी आम कहानी को उल्टा कर देते हैं। हम सोचते हैं कि आधुनिक समाज ने सेक्सुअलिटी को दबाया और बस खुलकर बोलना ही आज़ादी है। असल में क्लिनिक, स्कूल और जनगणना जैसी संस्थाओं ने लगातार इस पर बात करवाई और ’सामान्य’ व ’असामान्य’ की श्रेणियाँ बनाईं—यानी सत्ता केवल रोकती नहीं, बल्कि हमारे अंदर से हमारी पहचान और इच्छाएँ गढ़ती है।',
+          deepInsightHi:
+            'Foucault **juridico-discursive** (कानून या निषेध वाली) सत्ता के मॉडल को छोड़कर **productive power** का सिद्धांत रखते हैं। चिकित्सा, मनोविज्ञान और शिक्षा में *incitement to discourse* के ज़रिए आधुनिक **biopower** यौन पहचानों को निगरानी और आत्म-अनुशासन का विषय बना देता है, जिससे ’confession’ (स्वीकारोक्ति) भी अधीनता का औज़ार बन जाती है।',
         },
         {
           citation: 'Marilyn Frye, Oppression in The Politics of Reality (1983)',
@@ -386,6 +438,10 @@ const suite: CourseStudySuite = {
             'Frye explains why someone can face genuine oppression even when no single rule looks unbearable on its own. Like a birdcage made of thin wires, one barrier—say, an unfair expectation at work—seems easy to step around. Only when you step back do you see the whole cage of interlocking expectations and no-win choices.',
           deepInsight:
             'Frye distinguishes mere human suffering or inconvenience from systematic structural oppression using two analytic criteria: macroscopic interlocking barriers (the birdcage analogy) and double binds—situations where options are sharply restricted and every available choice incurs penalty or censure, systematically immobilizing members of a group as members of that group.',
+          simpleTakeawayHi:
+            'Frye समझाती हैं कि कोई इंसान बिना किसी एक बड़े दिखने वाले अत्याचार के भी असली **Oppression** (दमन) में कैसे जी सकता है। एक पिंजरे की एक पतली-सी तार को नज़दीक से देखें तो लगता है कि पंछी आसानी से उड़कर निकल सकता है। लेकिन दूर से पूरा पिंजरा देखने पर समझ आता है कि कैसे कई छोटे-छोटे नियम, उम्मीदें और **Double Binds** मिलकर बाहर निकलने का हर रास्ता बंद कर देते हैं।',
+          deepInsightHi:
+            'Frye साधारण मानवीय दुख या असुविधा को व्यवस्थित **structural oppression** से अलग करने के लिए दो सटीक कसौटियाँ देती हैं: एक दूसरे से जुड़ी हुई समग्र बाधाएँ (**birdcage analogy**) और **double binds**—जहाँ विकल्प बेहद कम हों और हर उपलब्ध चुनाव पर सजा या निंदा मिलती हो, जिससे किसी समूह के लोग उसी समूह का हिस्सा होने के नाते बंध जाते हैं।',
         },
       ],
       concepts: [
@@ -393,6 +449,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Michel Foucault (1978): Refuting the "Repressive Hypothesis" (`Productivity of Power`)',
           tier: 'Basic',
+          simpleBasicsHi:
+            '*The History of Sexuality Vol. 1* में Michel Foucault इस प्रचलित कहानी (**Repressive Hypothesis**) को तोड़ते हैं कि 17वीं–19वीं सदी के समाज ने सेक्स पर चुप्पी साध ली थी। वे दिखाते हैं कि बोर्डिंग स्कूलों के काँच के डिज़ाइन, डॉक्टरों के चेकअप और कन्फेशन के ज़रिए समाज ने सेक्स पर बात रोकी नहीं, बल्कि पहले से कहीं ज़्यादा चर्चा शुरू की—क्योंकि आधुनिक सत्ता सिर्फ ’ना’ नहीं कहती, वह नई श्रेणियाँ और पहचानें *पैदा* करती है।',
+          simpleDeepHi:
+            'Foucault पारंपरिक ’राजा की तलवार’ वाली नकारात्मक सत्ता (*juridico-discursive power*) के बदले **Productive Bio-Power** का विचार देते हैं। *Incitement to discourse* और *Scientia Sexualis* के माध्यम से व्यवहारों को इंसान की स्थायी ’पहचान’ बना दिया जाता है, और इंसान खुद ही डॉक्टर या विशेषज्ञ के सामने अपने मन के राज़ खोलकर खुद को काबू में रखने लगता है।',
           layer1_whatIsIt:
             'In *"The Repressive Hypothesis"* (*The History of Sexuality Vol. 1*, 1978, pp. 15–50), French thinker **Michel Foucault** overturns modern history’s favorite myth (`"From the 17th-century Victorians onward, bourgeois society grimly silenced and repressed sex until heroic modern liberation finally spoke up!"`): arguing power didn’t merely say **"No!"**—modern institutions launched an unprecedented **"discursive explosion" (`incitement to discourse`)**, multiplying medical clinics, schools, psychiatric confessionals, and laws to **classify, monitor, and *produce* sexual identities (`"perversions"`, *"homosexual species"*)**!',
           layer2_whyItMattersAndAnalogy:
@@ -410,6 +470,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Marilyn Frye (1983): The Birdcage Analogy, Double Binds & Defining Oppression',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Marilyn Frye (1983) पूछती हैं कि हर मुसीबत (जैसे ट्रैफिक या तूफान) को हम ’दमन’ क्यों नहीं कहते? अपनी मशहूर **Birdcage Analogy** से वे बताती हैं कि अगर आप अपनी आँख पिंजरे की *एक* तार पर सटा दें (**Microscopic Vision**), तो लगेगा कि पंछी आराम से आज़ाद है। सिर्फ कुछ कदम पीछे हटकर (**Macroscopic Vision**) देखने पर दिखता है कि सारी तारें एक जाल बनाती हैं, जिसमें इंसान **Double Bind** (’आगे कुआँ, पीछे खाई’) में फँस जाता है।',
+          simpleDeepHi:
+            'Frye बताती हैं कि *Oppression* शब्द का मूल अर्थ ही ’दबाना या साँचे में ढालना’ (*pressing/molding*) है। **Double Bind** का उदाहरण देखें तो महिलाओं से उम्मीद की जाती है कि वे अगर मुखर हों तो ’बदतमीज़’ कहलाती हैं, और चुप रहें तो ’कमज़ोर’—यानी दोनों तरफ सज़ा तय है। यह व्यवस्थित अवरोध किसी व्यक्ति की निजी कमज़ोरी नहीं बल्कि समूहगत **structural** व्यवस्था है।',
           layer1_whatIsIt:
             'In *"Oppression"* (*The Politics of Reality*, 1983), analytic feminist philosopher **Marilyn Frye** provides philosophy’s sharpest conceptual clarification of why **individual misfortune (`suffering/inconvenience`) is NOT the same thing as systematic *Oppression***: unpacking **Macroscopic Vision vs. Microscopic Blindness (`The Birdcage Analogy`)** alongside **The Double Bind** (*"damned if you do, damned if you don’t"*), defining oppression cleanly as being caught inside an interlocking network of **systematic barriers reducing genuine choices regardless of which turn you take!**',
           layer2_whyItMattersAndAnalogy:
@@ -427,6 +491,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Productive Norms (`Foucault`) & Macroscopic Cages (`Frye`): Power’s Double Face',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Foucault और Frye को साथ रखने पर सत्ता के दोनों चेहरे साफ दिखते हैं। आज की कॉर्पोरेट ब्यूटी या फिटनेस संस्कृति को ही लें: Frye का **Birdcage** बाहर का *Double Bind* दिखाता है (मेकअप न करो तो ’अनप्रोफेशनल’ कहा जाए, ज़्यादा करो तो ’दिखावटी’ कहा जाए); वहीं Foucault का **Productive Power** दिखाता है कि कैसे हम खुद ही अपने भीतर ’सेल्फ-केयर’ के नाम पर उन नियमों को अपनाने के लिए बेताब हो जाते हैं!',
+          simpleDeepHi:
+            'इन दोनों में एक उपयोगी अंतर भी है: Frye की **structural** नारीवादी नज़र साफ दिखाती है कि बाहर से *कौन* *किस पर* हावी है (असमान समूह-व्यवस्था), जबकि Foucault सूक्ष्म स्तर पर दिखाते हैं कि ज्ञान और बातचीत (*discourse*) कैसे खुद पीड़ित के मन के भीतर इच्छाएँ और आत्म-निगरानी पैदा कर देते हैं। दोनों को जोड़कर ही दमन की पूरी तस्वीर समझ आती है।',
           layer1_whatIsIt:
             'Bringing **Michel Foucault (1978)** directly alongside **Marilyn Frye (1983)** exposes a vital synthesis (`echoed later by Judith Butler and Amy Allen`, *Suggested Reading!*): **oppression isn’t built purely out of external iron bars (`Frye’s macro-barriers`); it simultaneously molds our *internal desires, confessional identities, and self-policing scripts* (`Foucault’s productive bio-power`)**—making us participate daily inside the cage while imagining we act purely spontaneously!',
           layer2_whyItMattersAndAnalogy:
@@ -527,6 +595,8 @@ const suite: CourseStudySuite = {
         'Examines feminist political autonomy in India alongside universalist ethical benchmarks against relativism via **Nandita Gandhi & Nandita Shah (2008)** (*"The question of autonomy"*, *Women’s Studies in India*, pp. 68–73) and **Martha C. Nussbaum (2000)** (*"Women and cultural universals"*, pp. 197–227).',
       simpleIntro:
         'Once we recognize how deeply power and cultural norms shape our lives, a thorny practical question arises: how should women organize for freedom, and what standards apply across different cultures? Nandita Gandhi and Nandita Shah chronicle how Indian women’s groups fought hard to protect political autonomy—refusing to let women’s issues become a minor footnote inside male-led political parties, while also learning to collaborate broadly. Martha Nussbaum then tackles a global philosophical dilemma: when local traditions deny women basic education or bodily safety, is criticizing them cultural imperialism? She answers with a universal baseline of human capabilities that every person deserves everywhere.',
+      simpleIntroHi:
+        'यह समझने के बाद कि सत्ता और सांस्कृतिक नियम हमारे जीवन को कितनी गहराई से गढ़ते हैं, दो बड़े व्यावहारिक सवाल खड़े होते हैं: महिलाओं को आज़ादी के लिए संगठन कैसे बनाना चाहिए, और अलग-अलग संस्कृतियों के बीच नैतिक मानक क्या होने चाहिए? **Nandita Gandhi** और **Nandita Shah** बताती हैं कि कैसे भारतीय महिला आंदोलनों ने पुरुष-प्रधान राजनीतिक दलों से अपनी **Autonomy** बचाने के लिए संघर्ष किया ताकि घरेलू हिंसा और दहेज जैसे मुद्दे दब न जाएँ। फिर **Martha Nussbaum** एक वैश्विक बहस पर आती हैं: क्या दूसरी संस्कृतियों में लड़कियों की शिक्षा या सुरक्षा के लिए आवाज़ उठाना ’पश्चिमी थोपाव’ है? वे हर इंसान के लिए ज़रूरी बुनियादी **Capabilities** का एक साझा आधार रखती हैं।',
       readingGuides: [
         {
           citation: 'Nandita Gandhi and Nandita Shah, The Question of Autonomy (2008)',
@@ -534,6 +604,10 @@ const suite: CourseStudySuite = {
             'Gandhi and Shah trace the lively debates inside Indian women’s movements during the 1970s and 1980s over staying independent from political parties. Keeping autonomous groups meant women could set their own priorities—like tackling domestic violence—without being sidelined, though it also sparked tough questions about funding, leadership, and working alongside broader social struggles.',
           deepInsight:
             'The authors map autonomy as a contested organizational and ideological principle within contemporary Indian feminism. Distinguishing autonomous collectives from party-affiliated women’s wings, they examine tensions between ideological purity, organizational structurelessness, state engagement, and coalitional solidarity across class, caste, and community movements.',
+          simpleTakeawayHi:
+            'Gandhi और Shah 1970 और 1980 के दशक के भारतीय महिला आंदोलनों के भीतर की जीवंत बहसों को दर्ज करती हैं। राजनीतिक दलों से अलग **Autonomous Women’s Organizations** रखने का मतलब था कि महिलाएँ खुद अपनी प्राथमिकताएँ—जैसे दहेज हत्या और घरेलू हिंसा—तय कर सकती थीं, हालांकि इससे फंडिंग, नेतृत्व और दूसरे जन-आंदोलनों के साथ तालमेल के कठिन सवाल भी उठे।',
+          deepInsightHi:
+            'लेखिकाएँ समकालीन भारतीय नारीवाद में **autonomy** को एक संघर्षशील संगठनात्मक और वैचारिक सिद्धांत के रूप में देखती हैं। स्वायत्त समूहों और पार्टी से जुड़े महिला मोर्चों के बीच अंतर करते हुए वे वैचारिक शुद्धता, बिना-ढाँचे वाले समूहों की चुनौतियों, राज्य से जुड़ाव और वर्ग-जाति आंदोलनों के साथ **coalitional solidarity** के तनावों का विश्लेषण करती हैं।',
         },
         {
           citation: 'Martha Nussbaum, Women and Cultural Universals (2000)',
@@ -541,6 +615,10 @@ const suite: CourseStudySuite = {
             'Nussbaum pushes back against the claim that universal human rights ignore local cultures. Real cultures are never unanimous—women inside every tradition debate unfair practices. Her capabilities approach lists essential opportunities every human needs—health, bodily safety, education, political voice—leaving each person free to decide how to use them.',
           deepInsight:
             'Nussbaum refutes three standard objections to universalism—arguments from culture, the good of diversity, and paternalism—showing that cultural relativism often silences internal dissenters. Grounded in cross-cultural overlapping consensus, her Capabilities Approach prioritizes real freedoms to function rather than imposed outcomes, uniting feminist cosmopolitanism with respect for plural agency.',
+          simpleTakeawayHi:
+            'Nussbaum इस बात को खारिज करती हैं कि सार्वभौम मानवाधिकार स्थानीय संस्कृतियों की अनदेखी करते हैं। कोई भी संस्कृति एकमत नहीं होती—हर परंपरा के भीतर महिलाएँ अन्यायपूर्ण रिवाज़ों के खिलाफ खुद बोलती हैं। उनका **Capabilities Approach** जीवन, स्वास्थ्य, शारीरिक सुरक्षा, शिक्षा और राजनीतिक आवाज़ जैसे बुनियादी अवसर सबके लिए तय करता है, और फिर हर व्यक्ति को अपनी पसंद से जीने की आज़ादी छोड़ता है।',
+          deepInsightHi:
+            'Nussbaum **universalism** के खिलाफ तीन आम तर्कों—संस्कृति से तर्क, विविधता की अच्छाई, और पितृसत्तात्मक थोपाव (*paternalism*)—को तोड़ती हैं, यह दिखाते हुए कि **cultural relativism** अक्सर भीतर की असहमति को दबाता है। **Cross-cultural overlapping consensus** पर टिका उनका मॉडल तय नतीजे थोपने के बजाय वास्तविक क्षमताओं (*capabilities*) पर ज़ोर देता है।',
         },
       ],
       concepts: [
@@ -548,6 +626,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Nandita Gandhi & Nandita Shah (2008): Political Autonomy in Indian Feminist Movements',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Nandita Gandhi और Nandita Shah (2008) बताती हैं कि 1970–90 के दशक में भारत में *Saheli*, *Stree Sangharsh* और *Forum Against Oppression of Women* जैसे **Autonomous Women’s Organizations (AWOs)** क्यों बने। जब महिला शाखाएँ किसी बड़ी राजनीतिक पार्टी के अधीन होती थीं, तो चुनाव या वोट बैंक की खातिर पार्टी नेता घरेलू हिंसा या वैवाहिक बलात्कार जैसे मुद्दों को चुपचाप पीछे धकेल देते थे।',
+          simpleDeepHi:
+            'इन लेखिकाओं के लिए **Autonomy** का मतलब ’पुरुषों से नफरत’ या ’राजनीति से दूरी’ नहीं, बल्कि अपना एजेंडा खुद तय करने की आज़ादी थी। हालांकि वे इसकी सीमाओं पर भी ईमानदारी से सोचती हैं—जैसे सिर्फ स्वायत्त रहने से शहरी मध्यवर्गीय अलगाव का खतरा रहता है, इसलिए जाति, वर्ग और मज़दूर आंदोलनों के साथ सिद्धांतों पर आधारित **principled coalitions** बनाना उतना ही ज़रूरी है।',
           layer1_whatIsIt:
             'In their classic excerpt *"The question of autonomy"* (*Issues at Stake* / *Women’s Studies in India*, 2008, pp. 68–73), Indian feminist activists **Nandita Gandhi and Nandita Shah** document the defining organizational tension of late-1970s–90s India: why **Autonomous Women’s Organizations (`AWOs`: *Forum Against Oppression of Women, Saheli, Stree Sangharsh*)** insisted on **organizational independence from patriarchal party wings, rigid trade-union hierarchies, and state paternalism**—while navigating acute trade-offs between **principled autonomy** and **coalition mass-reach / donor funding**!',
           layer2_whyItMattersAndAnalogy:
@@ -565,6 +647,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Martha C. Nussbaum (2000): Capabilities Approach Against Three Relativist Arguments',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Martha Nussbaum (2000) इस गंभीर सवाल का जवाब देती हैं कि क्या महिलाओं के सार्वभौम अधिकारों की बात करना पश्चिमी सांस्कृतिक साम्राज्यवाद है? वे दिखाती हैं कि **Cultural Relativism** अक्सर ताकतवर पुरुषों की बात को ’पूरी संस्कृति’ मानकर खुद वहाँ की पीड़ित महिलाओं (जैसे विधवाओं या गरीब मजदूर महिलाओं) की बगावत को अनसुना कर देता है। कोई भी संस्कृति एक बंद पत्थर नहीं, बल्कि भीतर से बदलती बहस होती है।',
+          simpleDeepHi:
+            'Nussbaum तीन विरोधों—*Argument from Culture*, *Good of Diversity*, और *Paternalism*—को तोड़कर **Central Human Capabilities** (जीवन, स्वास्थ्य, सुरक्षा, शिक्षा, आदि) रखती हैं। उनकी खास बारीकी यह है कि वे किसी को एक जैसा जीवन (*Functioning*) जीने के लिए मजबूर नहीं करतीं, बल्कि हर इंसान को बुनियादी **Capability** (असली अवसर और आज़ादी) देने की माँग करती हैं—चाहे वह उसका इस्तेमाल करे या न करे।',
           layer1_whatIsIt:
             'In *"Women and cultural universals"* (`2000, pp. 197–227`, echoing *Women and Human Development*), **Martha C. Nussbaum** answers one of philosophy’s fiercest postcolonial–ethical challenges: *Doesn’t claiming **Universal Cross-Cultural Norms for Women** (`right against hunger, domestic beatings, denied schooling`) repeat Western colonial arrogance?!* Turning that challenge upside-down, Nussbaum defends her **10 Central Human Capabilities** by systematically dismantling **three favorite defenses of Cultural Relativism**: **(1) Argument from Culture (`"respect local traditions"`), (2) Argument from the Good of Diversity, and (3) Argument from Paternalism**!',
           layer2_whyItMattersAndAnalogy:
@@ -582,6 +668,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Care, Autonomy & Feminist Cosmopolitanism: Integrating Unit 4 & Full DSE 8 Synthesis',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Unit 4 और पूरे कोर्स को जोड़ें तो दिखता है कि **Care Ethics** (देखभाल की नैतिकता) बिना राजनीतिक अधिकारों के खतरनाक हो सकती है—क्योंकि अक्सर महिलाओं की ’प्यार और त्याग करने की क्षमता’ को हथियार बनाकर उन्हें कम मज़दूरी या घर की गुलामी में रखा जाता है। इसलिए देखभाल को एक तरफ **Nussbaum** के व्यक्तिगत अधिकारों की सुरक्षा और दूसरी तरफ **Gandhi-Shah** की राजनीतिक स्वायत्तता की ज़रूरत होती है।',
+          simpleDeepHi:
+            'यह पूरा पाठ्यक्रम एक सुंदर चाप रचता है: Unit 1 की **Strong Objectivity** (Harding) और गैर-पश्चिमी सतर्कता (Narayan) हाशिए के सच को सामने लाती है; Unit 2 और 3 (Geetha, Irigaray, Foucault, Frye) जाति, धर्म और सत्ता के अदृश्य पिंजरों को खोलते हैं; और Unit 4 में **Capabilities** व **Political Autonomy** मिलकर एक ठोस, न्यायपूर्ण नारीवादी विश्व-दृष्टि बनाते हैं।',
           layer1_whatIsIt:
             'Rounding out **Unit 4 (*Norms & Values*)** alongside its prescribed **Care Ethics lens (`Syllabus Topic 1: Care & Gender`; Baier/Jaggar *Suggested Readings*)**, pairing **Nussbaum’s (2000) Capabilities (`including Emotional & Practical Reason / Affiliation care`)** with **Gandhi & Shah’s (2008) Grassroots Political Autonomy** solves feminist philosophy’s toughest normative dilemma: **how to honor relational care (`avoiding cold atomistic selfishness`) AND universal non-negotiable rights (`protecting bodily integrity & political autonomy`) without either relativist surrender OR colonial paternalism!**',
           layer2_whyItMattersAndAnalogy:

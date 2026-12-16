@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Why do humans laugh—and why do philosophers care about something as playful as a punchline? Far from being a trivial distraction, humour reveals what we value, fear, notice, and judge as fair. This course invites you into the philosophy of humour from ancient Greece and classical India to modern stand-up and existential crisis. First, we test the three classic explanations of why jokes work: feeling superior, releasing pent-up tension, and spotting surprising mismatches. Next, we tackle ethics—when does laughing punch up versus cross into cruelty? We then explore India’s rich comic traditions (hāsya rasa and satirical farce) alongside Daoist and Buddhist irony, before asking how humour helps us face life’s deepest absurdities.',
+    simpleOverviewHi:
+      'इंसान हँसते क्यों हैं—और बड़े दार्शनिक किसी मज़ाक या पंचलाइन जैसी हल्की दिखने वाली चीज़ की इतनी परवाह क्यों करते हैं? मज़ाक कोई बेकार की बात नहीं है; हँसी दिखाती है कि हम किन मूल्यों को मानते हैं, किससे डरते हैं और किसे सही या गलत समझते हैं। यह course प्राचीन ग्रीस और शास्त्रीय भारत से लेकर आधुनिक स्टैंड-अप कॉमेडी और जीवन के गहरे संकटों तक humour का दर्शन समझाता है। पहले हम हँसी के तीन मशहूर सिद्धांतों (Superiority, Relief और Incongruity) को परखते हैं; फिर कॉमेडी के नैतिक नियमों पर बहस करते हैं कि कब हँसी क्रूर बनती है; इसके बाद भारत के hāsya rasa, Mattavilāsa Prahasana और Daoist–Zen व्यंग्य को पढ़ते हैं, और आखिर में देखते हैं कि ज़िंदगी की बेतुकी हकीकत (absurdity) का सामना करने में हँसी कैसे मदद करती है।',
     whatIsIt:
       '**Philosophy of Humour (`DU DSE 20`, 4 Credits, New in NEP 2025–26)** treats laughter, wit, comedy, irony, and the absurd not as frivolous distractions from serious thought, **but as privileged windows into human cognition, moral responsibility, aesthetic judgment, social critique, and existential survival**. Spanning Western classical and analytic aesthetics (*Plato, Thomas Hobbes, Immanuel Kant, Arthur Schopenhauer, Sigmund Freud, John Morreall, Noël Carroll, Simon Critchley, Berys Gaut, Ronald de Sousa, Henri Bergson, Linda Hutcheon*) alongside classical Indian dramaturgy and Asian philosophical traditions (*Bharata Muni’s Nāṭyaśāstra, Abhinavagupta, Mahendravarman I’s Mattavilāsa Prahasana, Daoism, Zen, and Madhyamaka Buddhism via Jay L. Garfield*) before closing with existential therapeutics (*Søren Kierkegaard, Albert Camus, Viktor Frankl, Lydia Amir*), DSE 20 asks a deceptively radical question: **why does a creature acutely aware of mortality, error, and injustice burst into laughter?**',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines why humour warrants sustained philosophical scrutiny alongside the four classical and contemporary explanatory paradigms—**Superiority & Inferiority (`Plato, Hobbes, Solomon/Morreall`)**, **Play & Relief (`Morreall 2009, Freud 1960/2003`)**, and **Incongruity (`Kant, Schopenhauer, Carroll 2014, Critchley 2002`)**.',
       simpleIntro:
         'Think of the last time you burst out laughing—maybe someone slipped gently without getting hurt, a friend told a dark joke in a tense room, or a pun twisted two unrelated ideas together. Why did your body react with laughter? This unit maps the three major philosophical theories of humour. Superiority Theory (Plato, Hobbes) says we laugh when we feel suddenly above someone else’s slip. Relief Theory (Freud) views laughter as a pressure valve releasing forbidden nervous energy. Incongruity Theory (Kant, Schopenhauer, Carroll, Critchley) explains humour as the playful delight of seeing our expectations delightfully tripped up.',
+      simpleIntroHi:
+        'आखिरी बार जब आप खुलकर हँसे थे, तो वह पल याद कीजिए—शायद कोई बिना चोट खाए हल्के से फिसला हो, तनाव भरे कमरे में किसी ने तीखा मज़ाक किया हो, या दो बिल्कुल अलग बातें अचानक जुड़ गई हों। हमारे शरीर ने हँसी के ज़रिए प्रतिक्रिया क्यों दी? यह unit humour के तीन प्रमुख दार्शनिक सिद्धांत समझाती है: Plato और Hobbes की Superiority Theory (दूसरों से श्रेष्ठ महसूस करना), Freud की Relief Theory (दबी ऊर्जा बाहर निकलना), और Kant, Schopenhauer, Carroll व Critchley की Incongruity Theory (उम्मीद और हकीकत के बीच मज़ेदार टकराव), साथ ही John Morreall की Play Theory।',
       readingGuides: [
         {
           citation: 'Morreall, J. (2009) — Comic Relief (Chs. 1 & 2)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Why did philosophers historically distrust laughter as childish or cruel? John Morreall surveys the classic Superiority, Relief, and Incongruity theories, then argues that humour evolved as a form of playful mental disengagement—letting us enjoy surprises safely instead of panicking or fighting.',
           deepInsight:
             'Morreall systematizes the three canonical theories of humour, exposing Superiority and Relief theories’ narrow scope before defending a cognitive-affective Play Theory linking incongruity enjoyment to evolutionary flexibility.',
+          simpleTakeawayHi:
+            'दार्शनिकों ने सदियों तक हँसी को बचकाना या क्रूर मानकर उस पर शक क्यों किया? John Morreall पारंपरिक Superiority, Relief और Incongruity सिद्धांतों का सर्वेक्षण करते हैं और फिर कहते हैं कि humour असल में मानसिक खेल की तरह विकसित हुआ—ताकि हम चौंकाने वाली स्थितियों में घबराने या लड़ने के बजाय उनका सुरक्षित आनंद ले सकें।',
+          deepInsightHi:
+            'Morreall हँसी के तीनों प्रमुख सिद्धांतों को व्यवस्थित रूप से परखते हैं और Superiority व Relief की संकीर्ण सीमाओं को दिखाते हैं। इसके बाद वे अपनी cognitive-affective Play Theory रखते हैं जो incongruity के आनंद को मानवीय लचीलेपन से जोड़ती है।',
         },
         {
           citation: 'Plato (1997) — Philebus (in Complete Works)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Why does watching a pompous friend brag and embarrass himself feel strangely amusing yet slightly guilty? Plato observes that comedy mixes pleasure with subtle malice—we enjoy laughing at ignorant self-conceit in harmless people, which is why Plato warned guardians against losing dignity through excess laughter.',
           deepInsight:
             'In Philebus (48a–50b), Plato pioneers the Superiority Theory by analyzing the comic as a mixed pleasure-pain emotion rooted in benign malice (phthonos) directed at powerless self-ignorance.',
+          simpleTakeawayHi:
+            'जब कोई घमंडी दोस्त अपनी तारीफ करते हुए खुद ही शर्मिंदा हो जाए, तो हमें हँसी तो आती है लेकिन थोड़ा अजीब भी लगता है। Plato ’Philebus’ में कहते हैं कि कॉमेडी में सुख और हल्की ईर्ष्या (malice) मिली होती है—हम कमजोर लोगों की आत्म-अज्ञानता पर हँसने का मज़ा लेते हैं, इसलिए उन्होंने अभिभावकों को ज़्यादा हँसी से बचने की सलाह दी।',
+          deepInsightHi:
+            'Philebus (48a–50b) में Plato Superiority Theory की नींव रखते हैं। वे comic को आत्मा के मिश्रित सुख-दुख के रूप में देखते हैं, जो शक्तिहीन लोगों के self-ignorance (agnoia) पर केंद्रित कोमल ईर्ष्या (phthonos) से पैदा होता है।',
         },
         {
           citation: 'Freud, S. (2003) — The Joke and Its Relation to the Unconscious',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'Ever wonder why people make edgy jokes about taboo topics like death, authority, or sex? Freud argues that polite society forces us to bottle up aggressive or forbidden impulses, and a clever joke sneaks past our inner censor, letting out saved mental energy in a burst of laughter.',
           deepInsight:
             'Freud develops a psychoanalytic Relief Theory comparing joke-work (condensation, displacement, double meaning) to dream-work, explaining tendentious humour as an economy of psychic expenditure in inhibition.',
+          simpleTakeawayHi:
+            'लोग मौत, सत्ता या सेक्स जैसे वर्जित विषयों पर तीखे मज़ाक क्यों बनाते हैं? Sigmund Freud कहते हैं कि सभ्य समाज हमें अपनी आक्रामक या दबी इच्छाओं को भीतर रोकने पर मजबूर करता है, और एक चतुर मज़ाक हमारे भीतरी पहरेदार को चकमा देकर बची हुई मानसिक ऊर्जा को हँसी के धमाके में बाहर निकाल देता है।',
+          deepInsightHi:
+            'Freud अपनी psychoanalytic Relief Theory में joke-work (condensation, displacement) की तुलना dream-work से करते हैं। वे उद्देश्यपूर्ण (tendentious) मज़ाकों को मानसिक दमन में लगने वाली ऊर्जा की बचत (economy of psychic expenditure) से समझाते हैं।',
         },
         {
           citation: 'Freud, S. (1960) — Jokes and Their Relation to the Unconscious (Ch. IV)',
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
             'In this key chapter, Freud asks why innocent wordplay feels fun even without naughty themes. Just like children delighting in rhyming nonsense before schoolteachers insist on strict sense, adult wordplay briefly frees our minds from heavy logical rules—giving us a burst of pure mental pleasure.',
           deepInsight:
             'Freud’s Chapter IV traces the psychogenesis of jokes from playful infantile experimentation with words and nonsense to adult jest, separating the mechanical pleasure of technique from libidinal or hostile relief.',
+          simpleTakeawayHi:
+            'इस महत्वपूर्ण अध्याय में Freud पूछते हैं कि बिना किसी गंदे या गुस्सैल विषय के भी मासूम शब्द-खेल (wordplay) मज़ेदार क्यों लगते हैं। जैसे बच्चे स्कूल के कड़े नियमों से पहले तुकबंदी और बेतुके शब्दों से खेलते हैं, वैसे ही बड़ों का शब्द-खेल हमारे दिमाग को थोड़ी देर के लिए भारी तर्क के बोझ से आज़ाद कर देता है।',
+          deepInsightHi:
+            'Freud का अध्याय IV मज़ाकों के मनोवैज्ञानिक विकास को बचपन के निर्दोष शब्द-प्रयोगों से लेकर वयस्क व्यंग्य तक ले जाता है, और तकनीक से मिलने वाले मशीनी सुख को दबी इच्छाओं की राहत से अलग करता है।',
         },
         {
           citation: 'Carroll, N. (2014) — Humour: A Very Short Introduction (Chs. 1–2)',
@@ -97,6 +117,10 @@ const suite: CourseStudySuite = {
             'Suppose a solemn judge slips on a banana peel—that clash between dignity and clumsiness is funny, whereas a brutal car crash is horrifying. Noël Carroll sharpens Incongruity Theory by explaining that comic amusement requires spotting a surprising mismatch in a safe, playful, non-threatening frame.',
           deepInsight:
             'Carroll refines Incongruity Theory into comic amusement: perceived incongruity (deviation from standard norms or categories) coupled with an absence of intense anxiety, threat, or moral outrage.',
+          simpleTakeawayHi:
+            'अगर कोई गंभीर जज केले के छिलके पर फिसल जाए, तो गरिमा और फूहड़पन का वह मेल मज़ेदार लगता है—लेकिन कोई भयानक कार हादसा डरावना होता है। Noël Carroll Incongruity Theory को साफ करते हुए कहते हैं कि comic amusement के लिए एक अनपेक्षित बेमेलपन के साथ-साथ सुरक्षित, गैर-खतरनाक माहौल का होना ज़रूरी है।',
+          deepInsightHi:
+            'Carroll Incongruity Theory को ’comic amusement’ की सटीक परिभाषा में ढालते हैं: यह सामान्य मानकों से विचलन (perceived incongruity) को ऐसे भाव से जोड़ता है जहाँ गहरी चिंता, खतरा या नैतिक आक्रोश न हो।',
         },
         {
           citation: 'Critchley, S. (2002) — On Humour (Ch. 1)',
@@ -104,6 +128,10 @@ const suite: CourseStudySuite = {
             'Jokes often sound bizarre if you explain them to a visitor from another planet because they depend on shared local habits. Simon Critchley shows how humour briefly turns our ordinary world upside down—revealing what is strange about our own customs and reminding us gently of human limits.',
           deepInsight:
             'Critchley develops a phenomenological account of humour as sensus communis disrupted—an experiential disjunction between expectation and reality that defamiliarizes everyday practices and exposes human finitude.',
+          simpleTakeawayHi:
+            'किसी दूसरे ग्रह के मेहमान को हमारे मज़ाक अजीब लग सकते हैं क्योंकि वे हमारे साझे स्थानीय रिवाजों पर टिके होते हैं। Simon Critchley दिखाते हैं कि कैसे humour एक पल के लिए हमारी रोज़मर्रा की दुनिया को उल्टा कर देता है—जिससे हमें अपने रीति-रिवाजों का अनोखापन और इंसानी सीमाओं की याद आती है।',
+          deepInsightHi:
+            'Critchley humour का एक phenomenological विवरण देते हैं जहाँ साझा बोध (sensus communis) बाधित होता है—उम्मीद और हकीकत के बीच का यह अंतर रोज़मर्रा के अभ्यासों को अपरिचित बनाकर मानवीय सीमितता को सामने लाता है।',
         },
       ],
       concepts: [
@@ -111,6 +139,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Why Study Humour Philosophically? Classical Superiority Theory (Plato, Hobbes) & Inferiority Critiques',
           tier: 'Basic',
+          simpleBasicsHi:
+            'दो हज़ार से ज़्यादा सालों तक पश्चिमी दर्शन ने हँसी को ईर्ष्या और घमंड से जोड़कर संदेह की नज़र से देखा। सबसे पुराने सिद्धांत—Superiority Theory—में Plato (’Philebus’) इसे कमजोर दोस्तों के आत्म-अज्ञान पर हल्की ईर्ष्या से मिला सुख कहते हैं, और Thomas Hobbes इसे दूसरों की या अपने पुराने रूप की कमज़ोरी देखकर पैदा होने वाली ’sudden glory’ कहते हैं।',
+          simpleDeepHi:
+            'आधुनिक विचारक (Morreall, Robert Solomon) इस पर सवाल उठाते हैं कि हर हँसी जीत या घमंड से नहीं आती—हम बिना किसी को नीचा दिखाए भी wordplay या खुद की बेवकूफी पर मुस्कुरा सकते हैं। इस तरह Inferiority या आत्म-विनम्रता भी humour का बड़ा हिस्सा है।',
           layer1_whatIsIt:
             'For over two millennia, Western philosophy treated humour with deep suspicion as an irrational loss of self-control rooted in malice and pride—until contemporary thinkers (**John Morreall 2009**, **Noël Carroll 2014**, **Simon Critchley 2002**) showed that studying humour illuminates logic, emotion, social norms, and human finitude. The oldest classical explanation, **Superiority Theory**, claims we laugh whenever we suddenly feel superior over someone else’s weakness, ignorance, or misfortune—challenged directly by modern **Inferiority modifications** emphasizing shared human smallness and self-deprecating humility.',
           layer2_whyItMattersAndAnalogy:
@@ -128,6 +160,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Psychological & Cognitive Theories: Freud’s Relief Theory & Morreall’s Play Theory',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'हँसी को समझने के लिए दो तस्वीरें देखें: एक प्रेशर कुकर (Freud की Relief Theory) और घास पर खेलते हुए दो पिल्ले (Morreall की Play Theory)। किसी सख्त सेमिनार में हम लगातार गुस्से या अनुचित इच्छाओं को दबाने में ऊर्जा खर्च करते हैं; जैसे ही कोई मज़ाक आता है, वह बची हुई ऊर्जा हँसी बनकर बाहर निकलती है।',
+          simpleDeepHi:
+            'Freud ने बचाई गई मानसिक ऊर्जा को तीन रूपों में बाँटा: Jokes (दमन से ऊर्जा बचना), Comic (सोचने की मेहनत बचना) और Humour (दुखद भावना से ऊर्जा बचना)। दूसरी ओर Morreall कहते हैं कि मज़ाक से इंसान व्यावहारिक गंभीरता छोड़कर ’disengaged cognitive play mode’ में आ जाता है और हँसी दूसरों को सुरक्षित खेल का संकेत देती है।',
           layer1_whatIsIt:
             'Moving beyond power hierarchies, psychological and cognitive accounts ask what laughter does inside the mind and nervous system. **Sigmund Freud’s Relief Theory** (`1960/2003, Ch. IV pp. 206–246`) explains comic laughter as the sudden venting of **saved psychic energy** previously built up to repress forbidden desires or sustain logical attention. **John Morreall’s Play Theory** (`2009, Chs. 1–2`) shifts to cognitive-evolutionary philosophy, defining humour as **disengaged cognitive play**: enjoying perceived incongruity in a safe, non-serious play mode signaled to the group by laughter.',
           layer2_whyItMattersAndAnalogy:
@@ -145,6 +181,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Logical & Aesthetic Theories: Incongruity Theory (Kant, Schopenhauer, Carroll & Critchley)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'आज सबसे ज़्यादा मानी जाने वाली Incongruity Theory मानती है कि हँसी तब आती है जब हमारी दिमागी उम्मीद और असली नतीजे में अचानक मज़ेदार टकराव हो—जैसे भारी ईंटों से भरा समझकर सूटकेस उठाने पर उसका खाली निकल आना। Immanuel Kant के शब्दों में हँसी तब उठती है जब एक तनी हुई उम्मीद अचानक ’nothing’ में बदल जाती है।',
+          simpleDeepHi:
+            'चार बड़े दार्शनिक इसे अलग ढंग से निखारते हैं: Kant तनी हुई उम्मीद के शून्य में ढहने को देखते हैं; Schopenhauer अमूर्त विचार (concept) और ठोस अनुभव (perception) के टकराव को देखते हैं; Noël Carroll कहते हैं कि बेमेलपन के साथ खतरे का न होना ज़रूरी है; और Critchley दिखाते हैं कि humour हमारे साझे sensus communis की हदें दिखाता है।',
           layer1_whatIsIt:
             'Today’s dominant philosophical paradigm—**Incongruity Theory**—holds that comic amusement is fundamentally cognitive-aesthetic: it arises when we perceive a **mismatch, violation, or sudden clash between our conceptual expectations or mental patterns and what actually occurs**, experienced pleasurably without anxiety or threat (**Immanuel Kant**, **Arthur Schopenhauer**, **Noël Carroll 2014**, **Simon Critchley 2002**).',
           layer2_whyItMattersAndAnalogy:
@@ -247,6 +287,8 @@ const suite: CourseStudySuite = {
         'Analyzes when humour becomes morally culpable, how ethical defects alter comic merit, and how laughter disciplines or subverts power via **Berys Gaut (2003)** (*Ethicism vs. Moralism/Amoralism*), **Ronald de Sousa (1987, Ch. 11)** (*phthonic jokes*), **Henri Bergson (2007)** (*social corrective*), **Linda Hutcheon (1994, Ch. 2)** (*politics of irony*), and **Viktor Frankl (2006, pp. 62–65)**.',
       simpleIntro:
         'It’s just a joke!—people often say that right after a remark stings. So when is a joke genuinely harmless, and when does humour cross an ethical line? This unit tackles the morality and social power of comedy. Berys Gaut asks whether a morally ugly punchline makes a joke worse as a joke (ethicism) or whether funny and good live in separate worlds. Ronald de Sousa examines why laughing at cruel stereotypes reveals real character endorsement, Henri Bergson portrays laughter as society’s corrective nudge against rigid habits, and Linda Hutcheon and Viktor Frankl weigh irony’s political edge against humour’s healing resilience.',
+      simpleIntroHi:
+        '’अरे, बस मज़ाक ही तो था!’—अक्सर चुभने वाली बात कहने के बाद लोग यही कहते हैं। तो आखिर कब कोई मज़ाक सचमुच निर्दोष होता है, और कब humour नैतिक सीमा पार कर जाता है? यह unit कॉमेडी की नैतिकता और सामाजिक ताकत से जूझती है। Berys Gaut पूछते हैं कि क्या एक नैतिक रूप से घिनौना मज़ाक कॉमेडी के तौर पर भी खराब हो जाता है (ethicism); Ronald de Sousa क्रूर रूढ़ियों पर हँसने को असली मानसिक सहमति मानते हैं; Henri Bergson हँसी को समाज का सुधारक कोड़ा कहते हैं; और Linda Hutcheon व Viktor Frankl व्यंग्य की धार और मुश्किल वक्त में हँसी की ताकत को तौलते हैं।',
       readingGuides: [
         {
           citation: 'Gaut, B. (2003) — Just Joking: The Ethics and Aesthetics of Humour',
@@ -254,6 +296,10 @@ const suite: CourseStudySuite = {
             'Can a racist or cruel joke still be genuinely funny, or does its cruelty spoil the comedy itself? Berys Gaut argues for ethicism: because jokes ask us to share an attitude, a joke that depends on an unfair, nasty attitude fails both morally and aesthetically when a fair-minded listener cannot play along.',
           deepInsight:
             'Gaut defends ethicism against amoralism and immoralism in aesthetics of humour, arguing via the merited-response argument that morally defective attitudes prescribed by a joke constitute genuine artistic-comic flaws.',
+          simpleTakeawayHi:
+            'क्या कोई नस्लवादी या क्रूर मज़ाक फिर भी सचमुच मज़ेदार हो सकता है, या उसकी क्रूरता कॉमेडी को ही खराब कर देती है? Berys Gaut ’ethicism’ का समर्थन करते हैं: चूँकि हर मज़ाक हमसे एक खास नज़रिया अपनाने को कहता है, इसलिए जो मज़ाक किसी अन्यायपूर्ण रवैये पर टिका हो वह नैतिक और कलात्मक—दोनों स्तरों पर कमज़ोर पड़ जाता है।',
+          deepInsightHi:
+            'Gaut कॉमेडी के सौंदर्यशास्त्र में amoralism और immoralism के खिलाफ ethicism का बचाव करते हैं। उनके ’merited-response argument’ के मुताबिक मज़ाक द्वारा मांगा गया नैतिक रूप से दोषपूर्ण रवैया एक वास्तविक कलात्मक-हास्य दोष है।',
         },
         {
           citation: 'de Sousa, R. (1987) — The Rationality of Emotion (Ch. 11: When Is It Wrong to Laugh?)',
@@ -261,6 +307,10 @@ const suite: CourseStudySuite = {
             'Why can you chuckle at a dark joke about a fictional villain, yet freeze when someone tells a demeaning joke at a marginalized person’s expense? Ronald de Sousa argues that laughing at certain jokes only works if you actually buy into the demeaning assumption—which exposes real endorsement, not mere pretend play.',
           deepInsight:
             'de Sousa distinguishes hypothetical (non-endorsed) suspension of belief from phthonic endorsement: jokes grounded in malicious stereotypes require genuine attitudinal complicity, rendering laughter morally culpable.',
+          simpleTakeawayHi:
+            'हम किसी काल्पनिक खलनायक पर बने डार्क जोक पर तो हँस सकते हैं, लेकिन किसी हाशिए के व्यक्ति के अपमान पर बने मज़ाक पर सन्न क्यों रह जाते हैं? Ronald de Sousa कहते हैं कि ऐसे कुछ मज़ाक तभी काम करते हैं जब आप सचमुच उस अपमानजनक मान्यता से सहमत हों—यह दिखाता है कि हँसी महज़ दिखावा नहीं बल्कि असली समर्थन है।',
+          deepInsightHi:
+            'de Sousa काल्पनिक (गैर-समर्थित) मान्यता मान लेने और phthonic endorsement में फर्क करते हैं। उनका तर्क है कि द्वेषपूर्ण रूढ़ियों पर बने मज़ाक सुनने वाले से वास्तविक मानसिक भागीदारी मांगते हैं, जिससे हँसना नैतिक रूप से दोषी बन जाता है।',
         },
         {
           citation: 'Frankl, V. E. (2006) — Man’s Search for Meaning (pp. 62–65)',
@@ -268,6 +318,10 @@ const suite: CourseStudySuite = {
             'Even inside the horrors of Nazi concentration camps, Viktor Frankl and fellow prisoners deliberately shared grim jokes to stay sane for five more minutes. Frankl calls humour one of the soul’s weapons—a way to step slightly outside unbearable pain and keep human freedom alive.',
           deepInsight:
             'Frankl grounds humour therapeutically in self-detachment—the uniquely human capacity to gain existential distance from extreme suffering—establishing comic perspective as a protective factor in logotherapy.',
+          simpleTakeawayHi:
+            'नाज़ी यातना शिविरों की भयावहता के बीच भी Viktor Frankl और उनके साथी कैदी जानबूझकर अपने हालात पर चुटकुले बनाते थे ताकि पांच मिनट के लिए ही सही, उनका दिमाग सलामत रहे। Frankl हँसी को आत्मा का एक हथियार (soul’s weapon) कहते हैं—जो असहनीय दुख से थोड़ा बाहर निकलकर मानवीय आज़ादी को बचाए रखता है।',
+          deepInsightHi:
+            'Frankl चिकित्सकीय रूप से humour को self-detachment की क्षमता से जोड़ते हैं—यानी चरम पीड़ा के बीच भी खुद से अस्तित्वगत दूरी बना लेने की अनोखी मानवीय ताकत, जो logotherapy का एक सुरक्षात्मक आधार बनती है।',
         },
         {
           citation: 'Bergson, H. (2007) — Laughter: An Essay on the Meaning of the Comic',
@@ -275,6 +329,10 @@ const suite: CourseStudySuite = {
             'Why is it funny when someone keeps walking straight into a lamppost while staring at their phone? Henri Bergson argues we laugh whenever a living, adaptable human acts like a stiff wind-up machine. Society uses laughter as a gentle social whip to nudge rigid people back into flexible living.',
           deepInsight:
             'Bergson defines the comic as the mechanical encrusted upon the living (raideur), analyzing laughter as an emotionally detached, collective social corrective enforcing adaptive vitality over automatism.',
+          simpleTakeawayHi:
+            'जब कोई व्यक्ति फोन देखते हुए सीधे खंभे से टकराता चला जाए तो हमें हँसी क्यों आती है? Henri Bergson कहते हैं कि हम तब हँसते हैं जब एक जीता-जागता लचीला इंसान किसी चाबी वाली कठोर मशीन की तरह बर्ताव करता है। समाज हँसी को एक नरम चाबुक की तरह इस्तेमाल करके जड़ आदतों को फिर से लचीला बनाता है।',
+          deepInsightHi:
+            'Bergson कॉमिक को जीवित पर थोपी गई यांत्रिक जड़ता (’the mechanical encrusted upon the living’ / raideur) के रूप में परिभाषित करते हैं। वे हँसी को भावनात्मक दूरी से काम करने वाला एक सामूहिक सामाजिक सुधारक मानते हैं।',
         },
         {
           citation: 'Hutcheon, L. (1994) — Irony’s Edge (Ch. 2)',
@@ -282,6 +340,10 @@ const suite: CourseStudySuite = {
             'Saying Great weather! during a downpour is simple irony—but political irony can cut deeply, and audiences do not always read it the same way. Linda Hutcheon shows that irony always carries an edge: it builds cozy insider communities while risking misunderstanding or exclusion for outsiders.',
           deepInsight:
             'Hutcheon theorizes irony’s transideological politics and discursive communities, showing how ironic meaning arises between the said and unsaid in ways that can equally subvert hierarchy or reinforce elite exclusion.',
+          simpleTakeawayHi:
+            'तेज़ बारिश में ’वाह, क्या बढ़िया मौसम है!’ कहना तो सीधी irony है, लेकिन राजनीतिक व्यंग्य की धार बहुत गहरी होती है और हर कोई उसे एक तरह से नहीं समझता। Linda Hutcheon दिखाती हैं कि irony हमेशा एक ’edge’ रखती है: यह अंदरूनी लोगों का अपना दायरा बनाती है, लेकिन बाहर वालों के लिए गलतफहमी या बहिष्कार का जोखिम भी लाती है।',
+          deepInsightHi:
+            'Hutcheon irony की transideological राजनीति और discursive communities का सिद्धांत देती हैं। वे दिखाती हैं कि कहे गए और अनकहे के बीच से निकलने वाला व्यंग्यात्मक अर्थ सत्ता को चुनौती भी दे सकता है और अभिजात बहिष्कार को भी पक्का कर सकता है।',
         },
       ],
       concepts: [
@@ -289,6 +351,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Berys Gaut (2003): Ethicism vs. Moralism, Amoralism & Immoralism in Comedy',
           tier: 'Basic',
+          simpleBasicsHi:
+            'मान लीजिए एक बेहद तेज-तर्रार और सटीक टाइमिंग वाला मज़ाक किसी समुदाय के प्रति क्रूर नफरत पर टिका है—तो क्या वह कम मज़ेदार हो जाता है? Berys Gaut चार विचारों को परखते हैं: Moralism (अनैतिक तो बिल्कुल मज़ेदार नहीं), Amoralism (नैतिकता और हँसी अलग हैं), Immoralism (बुराई इसे और मज़ेदार बनाती है), और खुद उनका Ethicism।',
+          simpleDeepHi:
+            'Gaut अपने Merited-Response Argument में कहते हैं कि किसी मज़ाक को ’मज़ेदार’ मानना यह मानना है कि वह हँसी के लायक (merits amusement) है। अगर कोई मज़ाक क्रूर या अन्यायपूर्ण रवैया अपनाने की शर्त रखता है, तो एक संवेदनशील श्रोता उसमें शामिल नहीं हो पाता—और यही नैतिक कमी उस मज़ाक का वास्तविक aesthetic/comic दोष बन जाती है।',
           layer1_whatIsIt:
             'Suppose a stand-up comic tells a dazzlingly clever, impeccably timed joke that simultaneously depends on cruel racial or sexist contempt. Does its moral ugliness make it **less funny**—or are ethics and comedy totally separate spheres? In *“Just Joking: The Ethics and Aesthetics of Humour”* (listed as **Gaut 2003** in the DU syllabus), **Berys Gaut** rejects both **Amoralism** (“morals have zero effect on funniness”) and strict **Moralism** (“an immoral joke can *never* be funny at all”), defending **Ethicism**: **an ethical flaw in a joke’s prescribed attitude is a *pro tanto* (to that extent) aesthetic defect that diminishes—even if it doesn’t erase—its comic merit!**',
           layer2_whyItMattersAndAnalogy:
@@ -306,6 +372,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Ronald de Sousa on Phthonic Endorsement & Henri Bergson on Laughter as Social Corrective',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'खाने की मेज़ पर दो अलग मज़ाक सुनिए: एक गणितज्ञ पर बना बेतुका पहेली वाला जोक जिसमें किसी को चोट नहीं (hypothetical play), और दूसरा किसी अल्पसंख्यक समूह का मज़ाक उड़ाने वाला जोक। Ronald de Sousa कहते हैं कि द्वेषपूर्ण (’phthonic’) जोक का मज़ा लेने के लिए इंसान को भीतर से उस पूर्वाग्रह को सच मानना ही पड़ता है।',
+          simpleDeepHi:
+            'de Sousa स्पष्ट करते हैं कि हम नफरत या पक्षपात को ’पाँच मिनट के लिए काल्पनिक खेल’ की तरह उधार नहीं ले सकते—वह हमारे चरित्र की असली सहमति दिखाता है। दूसरी तरफ Henri Bergson बताते हैं कि हँसी के वक्त दिल कुछ देर के लिए सुन्न (’anesthesia of the heart’) हो जाता है ताकि समाज इंसान की यांत्रिक जड़ता को सुधार सके।',
           layer1_whatIsIt:
             'Two towering analyses dissect *how* laughter exercises social power and moral harm. In *“When Is It Wrong to Laugh?”* (**1987, Ch. 11 pp. 268–297**), **Ronald de Sousa** draws an ingenious line between jokes relying on mere **hypothetical assumptions** (`which leave our moral character untouched`) and **phthonic jokes** (`rooted in Platonic malice/prejudice`), arguing that **to laugh at a phthonic joke, you cannot merely “pretend”—you must actually share its harmful attitude**! Meanwhile, **Henri Bergson’s *Laughter* (2007)** frames comedy as society’s cool, unsentimental corrective mocking **“something mechanical encrusted on the living”** whenever individuals become rigid, distracted, or antisocial.',
           layer2_whyItMattersAndAnalogy:
@@ -323,6 +393,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Critique vs. Harm: Linda Hutcheon’s Politics of Irony & Viktor Frankl’s Defensive Humour',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'एक ही तरह के व्यंग्यात्मक वाक्य या कार्टून से एक तरफ भ्रष्ट शासकों की पोल खुलती है, तो दूसरी तरफ किसी कमजोर समूह पर हमला भी हो सकता है। Linda Hutcheon (’Irony’s Edge’) समझाती हैं कि irony कभी तटस्थ नहीं होती—उसमें हमेशा मूल्यांकन की एक धार (evaluative edge) होती है और वह पहले से मौजूद ’discursive communities’ पर चलती है।',
+          simpleDeepHi:
+            'Hutcheon के मुताबिक irony ’transideological’ है, यानी इसका इस्तेमाल दमनकारी और बागी दोनों कर सकते हैं, और संदर्भ न समझने पर गलतफहमी होती है। वहीं Viktor Frankl दिखाते हैं कि जब हँसी किसी कमजोर को कुचलने के बजाय खुद अपने दर्द से दूरी बनाने (’self-detachment’) के काम आती है, तो वह आत्मा का रक्षक हथियार बनती है।',
           layer1_whatIsIt:
             'When does biting humour act as an emancipatory weapon of **critique**, and when does it become an exclusionary instrument of **harm**? In *Irony’s Edge* (**1994, Ch. 2**), **Linda Hutcheon** shows that **irony is never neutral ambiguity—it always cuts with an evaluative “edge”**, yet remains **transideological** (`usable by both oppressors and rebels`) and operates strictly inside pre-existing **discursive communities**. Completing Unit 2’s ethical arc, **Viktor Frankl (2006, pp. 62–65)** reveals the supreme moral boundary of humour inside Nazi death camps: humour used *not* to punch down at victims, but as **“the soul’s weapon in the fight for self-preservation”** restoring inner dignity against total terror.',
           layer2_whyItMattersAndAnalogy:
@@ -425,6 +499,8 @@ const suite: CourseStudySuite = {
         'Explores classical Indian aesthetic psychology and political satire alongside East Asian and Buddhist paradox-wit via **Bharata Muni’s *Nāṭyaśāstra* (`Ghosh trans. Vol. 1 pp. 108–112`)** and **Abhinavagupta**, **Mahendravarman I’s *Mattavilāsa Prahasana* (`Lockwood & Bhat 1981`)**, and **Jay L. Garfield’s (2015, Ch. 9 pp. 267–297)** analysis of **Zen, Daoism, and Buddhist irony**.',
       simpleIntro:
         'Philosophy of humour did not belong only to Athens or Paris. Across South and East Asia, playwrights, aestheticians, and Zen or Daoist sages used comedy to poke holes in solemnity and point toward deeper wisdom. This unit explores three rich Asian traditions: Bharata Muni’s Nāṭyaśāstra, which treats hāsya rasa (the shared aesthetic flavor of laughter) as a fine art; King Mahendravarman I’s hilarious seventh-century farce Mattavilāsa Prahasana, which skewers pompous monks and corrupt judges; and Jay Garfield’s study of how Daoist, Zen, and Buddhist masters use absurd paradox and gentle irony to shake us awake.',
+      simpleIntroHi:
+        'Humour का दर्शन सिर्फ एथेंस या पेरिस तक सीमित नहीं था। दक्षिण और पूर्वी एशिया में नाटककारों, सौंदर्यशास्त्रियों और Zen व Daoist गुरुओं ने गंभीरता के गुब्बारे फोड़ने और गहरी समझ जगाने के लिए कॉमेडी का बखूबी इस्तेमाल किया। यह unit तीन समृद्ध एशियाई परंपराओं को सामने लाती है: Bharata Muni का Nāṭyaśāstra जो hāsya rasa को एक सूक्ष्म कला मानता है; राजा Mahendravarman I का 7वीं सदी का मज़ेदार नाटक Mattavilāsa Prahasana जो पाखंडी संन्यासियों और भ्रष्ट जजों की खिल्ली उड़ाता है; और Jay L. Garfield का अध्ययन जो दिखाता है कि कैसे Daoist, Zen और Buddhist गुरु विरोधाभासों और हल्की मुस्कान से हमें जगाते हैं।',
       readingGuides: [
         {
           citation: 'Bharata Muni (1996) — Nāṭyaśāstra (Vol. 1, pp. 108–112: Hāsya Rasa)',
@@ -432,6 +508,10 @@ const suite: CourseStudySuite = {
             'Classical Indian drama theory treats laughter not as cheap distraction, but as one of the eight great emotional flavors (rasas) of art. Bharata Muni carefully classifies smiles, chuckles, and belly laughs—from refined amusement to silly slapstick—showing how comedy springs from mismatched clothes, speech, or manners.',
           deepInsight:
             'Bharata’s rasa aesthetics categorizes hāsya (derived from hāsa sthāyibhāva and anchored in śṛṅgāra parody) into six graded physical expressions across social registers, grounding comic incongruity in theatrical relish (rasāsvāda).',
+          simpleTakeawayHi:
+            'शास्त्रीय भारतीय नाट्य सिद्धांत हँसी को कोई सस्ता टाइमपास नहीं, बल्कि कला के आठ महान रसों (rasas) में से एक मानता है। Bharata Muni मुस्कान से लेकर ठहाके तक को छह सलीकेदार स्तरों में बाँटते हैं और दिखाते हैं कि कॉमेडी बेमेल कपड़ों, बोली या तौर-तरीकों की नकल से कैसे पैदा होती है।',
+          deepInsightHi:
+            'Bharata का रस-शास्त्र hāsya (जिसका sthāyibhāva hāsa है और जो śṛṅgāra की पैरोडी से भी उपजता है) को सामाजिक स्तरों के अनुसार छह शारीरिक अभिव्यक्तियों में वर्गीकृत करता है, जिससे comic incongruity का एक कलात्मक आस्वादन (rasāsvāda) तैयार होता है।',
         },
         {
           citation: 'Mahendravarman I (1981) — Mattavilāsa Prahasana (The Farce of Drunken Sport)',
@@ -439,6 +519,10 @@ const suite: CourseStudySuite = {
             'Imagine a tipsy religious ascetic losing his beloved skull-bowl, accusing a passing Buddhist monk of stealing it, and arguing before a foolish magistrate—only for a stray dog to turn up with it! This brisk seventh-century Sanskrit farce uses slapstick comedy to mock religious hypocrisy and rigid self-importance.',
           deepInsight:
             'Mahendravarman’s one-act prahasana deploys carnivalesque satire against sectarian vanity (Kāpālika, Śākya-bhikṣu, and Pāśupata tropes) and judicial venality, showcasing classical Sanskrit comedy’s capacity for institutional critique.',
+          simpleTakeawayHi:
+            'कल्पना कीजिए एक नशे में धुत संन्यासी का प्यारा कपाल-पात्र खो जाए, वह गुज़रते हुए एक बौद्ध भिक्षु पर चोरी का इल्ज़ाम लगाए, और एक मूर्ख मजिस्ट्रेट के सामने झगड़ा हो—तभी एक पागल आदमी वह कटोरा एक आवारा कुत्ते के पास से ले आए! 7वीं सदी का यह तेज़ संस्कृत प्रहसन धार्मिक पाखंड और झूठी शान पर जबरदस्त तमाचा मारता है।',
+          deepInsightHi:
+            'Mahendravarman I का एक-अंकीय prahasana उस समय के संप्रदायों (Kāpālika, Śākya-bhikṣu और Pāśupata) के दिखावे और न्याय व्यवस्था के भ्रष्टाचार पर carnivalesque व्यंग्य करता है, जो संस्कृत कॉमेडी की सामाजिक आलोचना की ताकत दिखाता है।',
         },
         {
           citation: 'Garfield, J. L. (2015) — Engaging Buddhism (Ch. 9: Paradox, Humor, and Irony)',
@@ -446,6 +530,10 @@ const suite: CourseStudySuite = {
             'Why do Zen masters answer deadly serious questions with funny nonsense, or Daoist stories laugh at overly clever scholars? Jay Garfield shows that when words trap us in rigid concepts, paradox and cosmic irony gently pop our illusions—using a smile to reveal truths too fluid for stiff lectures.',
           deepInsight:
             'Garfield analyzes how Buddhist prasaṅga reductio, Zen kōans, and Daoist irony function as philosophical therapy—disrupting reified conceptual clinging (prapañca) through humorous self-subversion rather than mere logical skepticism.',
+          simpleTakeawayHi:
+            'Zen गुरु बेहद गंभीर सवालों का जवाब अजीबोगरीब बेतुके वाक्यों से क्यों देते हैं, या Daoist कहानियाँ ज़्यादा होशियार बनने वाले विद्वानों पर क्यों हँसती हैं? Jay Garfield दिखाते हैं कि जब शब्द हमें कट्टर विचारों में जकड़ लेते हैं, तब विरोधाभास और ब्रह्मांडीय व्यंग्य एक मुस्कान के ज़रिए हमारे भ्रमों को फोड़कर सच दिखाते हैं।',
+          deepInsightHi:
+            'Garfield विश्लेषण करते हैं कि कैसे Buddhist prasaṅga (तर्क से खंडन), Zen kōans और Daoist irony दार्शनिक उपचार की तरह काम करते हैं—जो महज़ संदेहवाद नहीं बल्कि जड़ हो चुकी अवधारणाओं (prapañca) को खुद अपने भीतर से मज़ाकिया ढंग से तोड़ देते हैं।',
         },
       ],
       concepts: [
@@ -453,6 +541,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Hāsya Rasa in Bharata Muni’s Nāṭyaśāstra & Abhinavagupta’s Aesthetics',
           tier: 'Basic',
+          simpleBasicsHi:
+            'जहाँ Plato और Hobbes को डर था कि दूसरों की गलती पर हँसना घमंड पैदा करता है, वहीं भारतीय परंपरा में Bharata Muni ने ’Nāṭyaśāstra’ में हँसी को एक सुंदर कलात्मक स्वाद—Hāsya Rasa—का दर्जा दिया। इसका बुनियादी भाव (sthāyibhāva) ’hāsa’ यानी प्रफुल्लता है, जो खुद हँसने (ātmastha) या दूसरों को हँसाने (parastha) से जागती है।',
+          simpleDeepHi:
+            'Bharata ने Hāsya को तीन वर्गों में छह रूपों में बाँटा: Uttama (smita, hasita), Madhyama (vihasita, upahasita) और Adhama (apahasita, atihasita)—और कहा कि यह अक्सर Śṛṅgāra की नकल से निकलता है। बाद में Abhinavagupta ने बताया कि हँसी का मूल कारण हर रस का अनुचित ढंग से उलट जाना (anaucitya) है।',
           layer1_whatIsIt:
             'Long before modern Western aesthetics rescued comedy from suspicion, **Bharata Muni’s *Nāṭyaśāstra*** (`Ch. 6; Ghosh Vol. 1, pp. 108–112`) elevated laughter into one of the eight canonical aesthetic sentiments: **Hāsya Rasa** (the Comic Sentiment), rooted in the durable human emotion (**sthāyibhāva**) of mirth (**hāsa**). Rather than reducing humour to cruel malice, classical Indian *rasa* theory provides a fine-grained taxonomy of **stimuli (*vibhāvas*)**, **bodily expressions (*anubhāvas*)**, **self- vs. other-directedness (*ātmastha / parastha*)**, and **six calibrated gradations of laughter** mapped across character refinement.',
           layer2_whyItMattersAndAnalogy:
@@ -470,6 +562,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Satire & Institutional Critique in Mahendravarman I’s Mattavilāsa Prahasana',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '7वीं सदी में कांचीपुरम के पल्लव राजा Mahendravarman I ने खुद एक ऐसा बेबाक नाटक लिखा जो किसी भी धार्मिक या सरकारी ठेकेदार को नहीं बख्शता! ’Mattavilāsa Prahasana’ में नशे में झूमते Kāpālika संन्यासी Satyasoma और Devasomā का कपाल-पात्र खो जाता है, और वे मांस-छिपाने की चर्चा करते बौद्ध भिक्षु Nāgasena से भिड़ जाते हैं।',
+          simpleDeepHi:
+            'इस व्यंग्य में वेदांत और शिव के मुक्ति-सूत्रों को शराबखाने की तारीफ में बदला गया है, पाखंडी Pāśupata संन्यासी को रिश्वत लेने वाले जज की तरह दिखाया गया है, और अंत में एक पागल (Unmattaka) कटोरा लौटाता है जिसे कुत्ता उठा ले गया था—इस तरह हर संप्रदाय के खोखले दिखावे की धज्जियाँ उड़ाई गई हैं।',
           layer1_whatIsIt:
             'Written in the 7th century CE by the brilliant Pallava ruler **King Mahendravarman I** of Kāñcīpuram (*Mattavilāsa Prahasana: The Farce of Drunken Sport*, trans. **Lockwood & Bhat 1981**), **Mattavilāsa** is the crowning Sanskrit **prahasana** (one-act comic farce). Through slapstick brawls over a missing skull-bowl, it launches fearless philosophical and social satire against **sectarian hypocrisy, fake asceticism, ritual literalism, and corrupt law courts** across rival religious orders!',
           layer2_whyItMattersAndAnalogy:
@@ -487,6 +583,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Paradox, Humour & Irony in Daoism, Zen & Buddhism (Jay L. Garfield 2015)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अक्सर बाहरी लोग एशियाई धर्मों को पत्थर जैसे गंभीर चेहरे वाले संन्यासियों की परंपरा मान लेते हैं। लेकिन Jay Garfield (’Engaging Buddhism’) दिखाते हैं कि Daoism, Zen और Madhyamaka बौद्ध धर्म के केंद्र में मज़ाक, पहेली और गहरा व्यंग्य बैठा है—ताकि अड़े हुए अहंकार को एक मुस्कान से पिघलाया जा सके।',
+          simpleDeepHi:
+            'Daoism (Laozi व Zhuangzi) ’बेकार’ और ’काम के’ होने के घमंड पर हँसता है; Zen के kōans तार्किक दिमाग पर इतना बोझ डालते हैं कि वह किसी ब्रह्मांडीय पंचलाइन की तरह टूटकर जाग्रत हो जाए; और Madhyamaka का prasaṅga तर्क किसी ठोस svabhāva की जकड़न को बिना nihilism में गिरे हल्केपन से खाली कर देता है।',
           layer1_whatIsIt:
             'While outsiders often stereotype Asian wisdom traditions as grim, stony-faced asceticism, **Jay L. Garfield** (*Engaging Buddhism*, **2015, Ch. 9 pp. 267–297**) reveals that **humour, paradox, and radical irony sit at the philosophical engine of Daoism, Chan/Zen Buddhism, and Indian Madhyamaka**. Far from mere entertainment, witty reversals, absurd **kōans**, and self-undermining **prasaṅga** (reductio) jokes function as **soteriological and epistemic shock-therapy**, bursting the bubble of linguistic literalism and our solemn, reified ego (**svabhāva / ātman**).',
           layer2_whyItMattersAndAnalogy:
@@ -591,6 +691,8 @@ const suite: CourseStudySuite = {
         'Culminates DSE 20 by confronting mortality, suffering, and cosmic silence through **Existentialist Humour (`Albert Camus 1955`, `Søren Kierkegaard`)**, **Logotherapeutic Self-Detachment (`Viktor Frankl 2006, pp. 62–65`)**, **Philosophical Practice (`Lydia Amir 2015, pp. 97–128`)**, and **The Existential & Ethical Limits of Humour**.',
       simpleIntro:
         'Life can feel deeply absurd: we search desperately for lasting meaning in a vast, silent universe, and we still lose people we love or face unfairness. Should that make us bitter, or can humour help us live bravely anyway? This final unit brings humour face to face with life’s biggest existential questions. We read Albert Camus on keeping lucidity and joy even in an absurd world (like Sisyphus smiling beside his boulder), revisit Viktor Frankl on humour as inner freedom under extreme hardship, and learn from Lydia Amir how philosophical humour helps us accept our flaws without despair.',
+      simpleIntroHi:
+        'ज़िंदगी कभी-कभी बेहद बेतुकी (absurd) लग सकती है: हम एक शांत और उदासीन ब्रह्मांड में पक्के अर्थ खोजते रहते हैं, जबकि हमें अपनों को खोना पड़ता है और अन्याय झेलना पड़ता है। क्या इस बात से हमें कड़वा हो जाना चाहिए, या humour हमें फिर भी हिम्मत से जीने में मदद कर सकता है? यह अंतिम unit humour को जीवन के सबसे बड़े अस्तित्वगत सवालों के सामने रखती है। हम Albert Camus के साथ बिना किसी नकली सहारे के जीवन से प्यार करना सीखते हैं, Viktor Frankl के साथ चरम दुख में भीतरी आज़ादी देखते हैं, और Lydia Amir से सीखते हैं कि कैसे दार्शनिक humour हमें बिना निराश हुए अपनी कमज़ोरियों पर मुस्कुराना सिखाता है।',
       readingGuides: [
         {
           citation: 'Camus, A. (1955) — The Myth of Sisyphus (Absurdity & Lucid Revolt)',
@@ -598,6 +700,10 @@ const suite: CourseStudySuite = {
             'In Greek myth, Sisyphus is cursed to roll a heavy boulder uphill forever only to watch it roll back down. Camus uses this stark image for human life: the universe offers no built-in cosmic script, yet instead of giving up in gloom, we can face the absurdity with clear eyes, humor, and defiant joy.',
           deepInsight:
             'Camus defines the Absurd as the confrontation between human longing for unified meaning and the world’s unreasonable silence, advocating lucid revolt and ironic freedom over philosophical suicide.',
+          simpleTakeawayHi:
+            'ग्रीक मिथक में Sisyphus को श्राप मिला था कि वह हमेशा एक भारी चट्टान पहाड़ पर चढ़ाएगा और वह फिर नीचे लुढ़क जाएगी। Albert Camus इसे मानवीय जीवन की तस्वीर मानते हैं: ब्रह्मांड हमें कोई बना-बनाया मकसद नहीं देता, लेकिन हार मानने के बजाय हम साफ आँखों, हल्के व्यंग्य और विद्रोही खुशी के साथ इसका सामना कर सकते हैं।',
+          deepInsightHi:
+            'Camus ’Absurd’ को इंसान की अर्थ की प्यास और दुनिया की अतार्किक चुप्पी के बीच के टकराव के रूप में देखते हैं। वे निराशा या दार्शनिक आत्महत्या (philosophical suicide) की जगह सचेत विद्रोह और आज़ादी चुनते हैं।',
         },
         {
           citation: 'Camus, A. (1955) — The Myth of Sisyphus (Conclusion: Imagining Sisyphus Happy)',
@@ -605,6 +711,10 @@ const suite: CourseStudySuite = {
             'Why does Camus famously end by saying we must imagine Sisyphus happy? Once Sisyphus stops begging for fake guarantees and owns his struggle, every step back down the mountain belongs to him. A quiet, ironic courage lets us embrace an imperfect, finite life wholeheartedly.',
           deepInsight:
             'The concluding essay transforms absurd consciousness into affirmative tragedy—paralleling comic detachment in rejecting teleological consolation while reclaiming immanent dignity and vitality.',
+          simpleTakeawayHi:
+            'Camus अपने लेख के आखिर में यह मशहूर बात क्यों कहते हैं कि हमें Sisyphus को खुश समझना चाहिए? क्योंकि जब Sisyphus झूठी उम्मीदें माँगना बंद कर देता है और अपने संघर्ष को अपना लेता है, तो पहाड़ से नीचे उतरने का हर कदम उसका अपना बन जाता है। एक शांत और विडंबनापूर्ण साहस हमें अधूरी ज़िंदगी को भी पूरे दिल से जीने देता है।',
+          deepInsightHi:
+            'निबंध का निष्कर्ष बेतुकी चेतना को एक सकारात्मक त्रासदी में बदल देता है—जो comic detachment की तरह ही किसी बाहरी दैवीय दिलासे को नकारकर इसी दुनिया की गरिमा और जीवंतता को अपनाती है।',
         },
         {
           citation: 'Frankl, V. E. (2006) — Man’s Search for Meaning (pp. 62–65: Humour & Self-Detachment)',
@@ -612,6 +722,10 @@ const suite: CourseStudySuite = {
             'Revisiting Frankl alongside existentialism highlights how humour works differently from bitter cynicism. By playfully stepping back from our own panicked ego, humour turns crushing pressure into something we can look straight in the eye—proving we still possess an inner space nobody can take away.',
           deepInsight:
             'Read against Camus’s absurdism, Frankl’s logotherapeutic self-detachment demonstrates how humour operationalizes existential freedom, converting tragic absurdity into meaningful ethical resilience.',
+          simpleTakeawayHi:
+            'अस्तित्ववाद के साथ Viktor Frankl को दोबारा पढ़ने पर पता चलता है कि humour कड़वे व्यंग्य (cynicism) से कितना अलग है। अपने घबराए हुए अहं से खेल-खेल में एक कदम पीछे हटकर, humour कुचलने वाले दबाव को भी आँखों में आँखें डालकर देखने लायक बना देता है—यह साबित करते हुए कि हमारे भीतर एक आज़ाद जगह हमेशा बची रहती है।',
+          deepInsightHi:
+            'Camus के absurdism के साथ रखने पर Frankl का logotherapeutic self-detachment दिखाता है कि कैसे humour अस्तित्वगत आज़ादी को व्यावहारिक बनाता है और त्रासद बेतुकेपन को नैतिक लचीलेपन में बदलता है।',
         },
         {
           citation: 'Amir, L. (2015) — The Tragic Sense of the Good Life (Homo Risibilis)',
@@ -619,6 +733,10 @@ const suite: CourseStudySuite = {
             'Humans are not just thinkers—we are Homo risibilis, the laughing animal capable of seeing our own contradictions. Lydia Amir shows how philosophical humour avoids both naive optimism and bleak despair, teaching us to smile gently at our weaknesses while striving to live wisely and kindly.',
           deepInsight:
             'Amir synthesizes Shaftesbury, Kierkegaard, Santayana, and Nietzsche into a philosophical-practice model of Homo risibilis, using self-directed redemptive humour to resolve the tragic conflict between ideal aspiration and human finitude.',
+          simpleTakeawayHi:
+            'इंसान सिर्फ सोचने वाले नहीं, बल्कि ’Homo risibilis’ हैं—यानी वे प्राणी जो हँस भी सकते हैं और खुद के विरोधाभासों पर भी मुस्कुरा सकते हैं। Lydia Amir दिखाती हैं कि कैसे दार्शनिक humour नकली आशावाद और काली निराशा दोनों से बचकर हमें अपनी कमजोरियों को प्यार से स्वीकार करते हुए समझदारी से जीना सिखाता है।',
+          deepInsightHi:
+            'Amir Shaftesbury, Kierkegaard, Santayana और Nietzsche को मिलाकर Homo risibilis का एक philosophical-practice मॉडल बनाती हैं, जो ऊँचे आदर्शों और मानवीय सीमाओं के बीच के त्रासद टकराव को आत्म-सुधारक हँसी से सुलझाता है।',
         },
       ],
       concepts: [
@@ -626,6 +744,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Existentialist Humour & Irony: Søren Kierkegaard & Albert Camus (The Myth of Sisyphus)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'क्या यह ब्रह्मांड हमें एक साफ-सुथरा मकसद देने के लिए बाध्य है? अस्तित्ववाद (Existentialism) साफ कहता है—नहीं। Søren Kierkegaard और Albert Camus इस खोज के बाद हँसी और व्यंग्य को सिर्फ चुटकुले नहीं, बल्कि जीने के गहरे पड़ाव मानते हैं—जैसे कोई खाली पहाड़ पर चिल्लाने के बजाय अपनी ही हड़बड़ी पर धीमे से मुस्कुरा दे।',
+          simpleDeepHi:
+            'Kierkegaard के जीवन-चरणों में Irony व्यक्ति को Aesthetic (मज़े) से Ethical की तरफ ले जाने वाला सीमा-क्षेत्र (confinium) है, और Humour Ethical से Religious के बीच का पुल है। वहीं Camus के लिए Absurd इंसान और दुनिया के बीच का अलगाव है—जिसका उत्तर आत्महत्या या अंधी छलांग नहीं, बल्कि Sisyphus की तरह सचेत विद्रोह और खुशी है।',
           layer1_whatIsIt:
             'Does the universe owe human beings an obvious, tidy cosmic purpose? Existentialism answers bluntly: no—and asks how laughter and irony respond to that discovery. For **Søren Kierkegaard**, **irony** and **humour** are not mere jokes but profound existential **boundary-zones (*confinia*)**: irony exposes the hollowness of living purely for pleasure (*bridging the Aesthetic to the Ethical*), while humour perceives the tragiccomic discrepancy between infinite ethical longing and broken finite human capacity (*bridging the Ethical to the Religious*). For **Albert Camus** (*The Myth of Sisyphus*, **1955**), confronting **the Absurd**—the irreconcilable divorce between our desperate hunger for clarity and a silent universe—demands neither physical suicide nor comforting “philosophical suicide,” **but lucid, defiant revolt exemplified by imagining Sisyphus happy**!',
           layer2_whyItMattersAndAnalogy:
@@ -643,6 +765,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Viktor Frankl (2006): Humour as the Soul’s Weapon, Self-Detachment & Logotherapy',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Auschwitz जैसे यातना शिविर में जहाँ भूख और मौत हर पल सामने खड़ी हो, वहाँ कोई मज़ाक कैसे कर सकता है? Viktor Frankl (’Man’s Search for Meaning’) अपने एक डॉक्टर दोस्त के साथ किए समझौते की सच्ची घटना बताते हैं: दोनों रोज़ कम से कम एक मज़ेदार कहानी गढ़ने की कोशिश करते थे ताकि कुछ सेकंड के लिए ही सही, अपनी आत्मा को आज़ाद रख सकें।',
+          simpleDeepHi:
+            'Frankl इसे ’Selbstdistanzierung’ (self-detachment) कहते हैं—जानवरों से अलग, इंसान अपने डर से थोड़ा दूर खड़ा होकर खुद को देख सकता है। यही क्षमता उनकी logotherapy की तकनीक ’paradoxical intention’ की नींव बनती है, जहाँ त्रासदी से इनकार किए बिना भी व्यक्ति भय पर काबू पा लेता है।',
           layer1_whatIsIt:
             'In pages 62–65 of *Man’s Search for Meaning* (**2006**), psychiatrist and Holocaust survivor **Viktor E. Frankl** strips away abstract armchair theories to record how humour functioned inside Auschwitz as **“another of the soul’s weapons in the fight for self-preservation.”** Even under starvation and brutal terror, the uniquely human capacity to **step outside oneself (`self-detachment`) and laugh for even a few seconds** proved that external atrocity could not totally colonize inner freedom—becoming a cornerstone of Frankl’s existential psychotherapy (**logotherapy**).',
           layer2_whyItMattersAndAnalogy:
@@ -660,6 +786,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Lydia Amir (2015): Homo Risibilis, Philosophical Practice & The Limits of Humour',
           tier: 'Expert',
+          simpleBasicsHi:
+            'ज़्यादातर सलाहकार दुखी लोगों को बस यही उपदेश देते हैं कि चीज़ों की परवाह करना छोड़ दो। Lydia Amir (’The Tragic Sense of the Good Life’) एक ज़्यादा मानवीय रास्ता दिखाती हैं: इंसान ’Homo risibilis’ है—हँसने वाला और खुद पर भी हँस सकने वाला प्राणी—क्योंकि हमारे बड़े सपने और हमारी छोटी सीमाएँ हमेशा टकराती रहती हैं।',
+          simpleDeepHi:
+            'Amir philosophical counseling में इस त्रासद बेमेलपन (tragic incongruity) को न तो झूठे आशावाद से ढँकती हैं और न ही निराशा में डूबती हैं, बल्कि आत्म-स्वीकार वाले दार्शनिक humour से शांति गढ़ती हैं। साथ ही यह विषय humour की सीमाओं को भी याद रखता है—क्रूर phthonic मज़ाक, बदनीयत irony या ताज़ा गहरे आघात के समय हँसी अपनी सीमा पार कर जाती है।',
           layer1_whatIsIt:
             'In *“The Tragic Sense of the Good Life”* (**2015, *Socratic Handbook*, pp. 97–128**), **Lydia Amir** transforms philosophy of humour into a concrete method of **philosophical counseling and practice**. Rejecting naive escapism and despair alike, Amir treats human beings as **Homo risibilis** (“the laughing and laughable animal”) trapped in structural tragic incongruity between lofty ideals and messy mortal reality. By training clients to meet existential absurdity with **compassionate self-directed humour**, philosophical practice converts tragic bitterness into serene, courageous equilibrium—while also respecting **the real existential and moral limits of humour** (`where cruelty, unspeakable trauma, or bereavement forbids forcing a punchline`).',
           layer2_whyItMattersAndAnalogy:

@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'What do we actually mean by "religion" in India? Is it an ancient, all-embracing spiritual path called dharma, a rigid social hierarchy disguised as sacred duty, or an illusion that reason should outgrow? Modern Indian philosophers clash fiercely over this question. First, we hear thinkers like S. Radhakrishnan and A. Ramamurty defend Hinduism as an open, experiential dharma rather than a closed set of dogmas. Then Jyotirao Phule and B. R. Ambedkar turn that sunny view upside down, exposing how religious rules justified caste oppression and proposing a religion of truth, justice, and equality. Next, rationalists and materialists—Debiprasad Chattopadhyaya, Periyar, and P. Lakshmi Narasu—question gods and priestly authority altogether. Finally, J. Krishnamurti and Ramachandra Gandhi ask whether genuine moral life and truth can survive without organized religion.',
+    simpleOverviewHi:
+      'भारत में जब हम "धर्म" या "religion" कहते हैं, तो असल में हमारा मतलब क्या होता है? क्या यह एक खुला spiritual रास्ता (dharma) है, समाज में ऊंच-नीच को सही ठहराने वाला नियम है, या एक ऐसा भ्रम जिससे आगे बढ़कर हमें तर्क (reason) पर भरोसा करना चाहिए? आधुनिक भारतीय दार्शनिक इस सवाल पर आपस में जमकर बहस करते हैं। पहले S. Radhakrishnan और A. Ramamurty धर्म को dogmas के बजाय direct inner experience के रूप में बचाते हैं, फिर Jyotirao Phule और B. R. Ambedkar इस पर कड़ा सवाल उठाते हैं कि क्या धर्म ने जातिगत अन्याय को बढ़ावा दिया है। इसके बाद Debiprasad Chattopadhyaya, Periyar और P. Lakshmi Narasu जैसे rationalists ईश्वर और पुरोहितों की सत्ता को चुनौती देते हैं, और आखिर में J. Krishnamurti व Ramachandra Gandhi पूछते हैं कि क्या सच्ची morality और truth बिना organized religion के भी ज़िंदा रह सकते हैं।',
     whatIsIt:
       '**Contemporary Indian Philosophy of Religion (`DU DSE 28`, 4 Credits, NEP 2025–26)** investigates a foundational conflict in modern Indian thought: **is “religion” in India best understood as an inclusive spiritual *dharma*, an ideological structure of caste power requiring radical social critique, a field to be dismantled or reconstructed by scientific rationalism, or an unconditioned ethical awakening beyond dogma?** Across four tightly linked units, the course brings into sharp dialogue neo-Vedāntic idealists (**S. Radhakrishnan, A. Ramamurty, Sri Aurobindo**), anti-caste emancipatory reformers (**Jyotirao Phule, B. R. Ambedkar**), materialist and rationalist critics (**Debiprasad Chattopadhyaya, Periyar E. V. Ramasamy via Sundar Kaali, P. Lakshmi Narasu**), and post-dogmatic ethical thinkers (**J. Krishnamurti, Ramachandra Gandhi**).',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines the philosophical meaning of **dharma** and the idealistic neo-Vedāntic view of Hinduism through **S. Radhakrishnan** (*“The Supreme Spiritual Ideal: Hindu View”*, *Eastern Religions and Western Thought*, pp. 35–57) and **A. Ramamurty** (*“Dharma as a Religion”*, *Philosophical Foundations of Hinduism*, 2000, pp. 103–126), enriched by Suggested Readings on **Sri Aurobindo** (*“Religion as Law of Life”*) and **Robert N. Minor (`1979`)**.',
       simpleIntro:
         'If you ask someone what religion they follow, Western dictionaries usually point to a specific creed, scripture, and church. Many modern Indian philosophers argue that label does not fit India’s traditions. Think of the Sanskrit word dharma—meaning what holds life and cosmos together through ethical duty and inner growth. In this unit, S. Radhakrishnan and A. Ramamurty present Indian religion not as blind belief in fixed doctrines, but as a living quest for direct spiritual experience that welcomes diverse paths.',
+      simpleIntroHi:
+        'अगर आप किसी से पूछें कि उसका religion क्या है, तो आम तौर पर एक तय किताब, creed और संस्था की बात आती है। लेकिन कई आधुनिक भारतीय दार्शनिक मानते हैं कि यह ढांचा भारत की परंपराओं पर फिट नहीं बैठता, क्योंकि यहाँ dharma का मतलब वह नैतिक और cosmic नियम है जो जीवन को संभालता है। इस unit में S. Radhakrishnan और A. Ramamurty भारतीय धर्म को अंधविश्वास या तय dogmas के बजाय direct spiritual experience (anubhava) की एक खुली और जीती-जागती खोज के रूप में पेश करते हैं।',
       readingGuides: [
         {
           citation: 'Radhakrishnan (Eastern Religion and Western Thought) & Ramamurty (2000)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Radhakrishnan argues that true religion is an inner awakening—direct spiritual experience—rather than fighting over rigid creeds, making tolerance natural rather than forced. A. Ramamurty clarifies why "dharma" differs from Western "religion": dharma weaves ethics, cosmic order, and personal transformation into a way of living rather than belonging to an exclusive club.',
           deepInsight:
             'Radhakrishnan constructs a Neo-Vedāntic perennialism grounded in anubhava (integral spiritual experience) to position Hinduism as a universal spiritual ideal, echoing Sri Aurobindo’s "religion as law of life." Ramamurty philosophically differentiates dharma—as holistic, non-creedal value-orientation—from Semitic-Western institutional models of religion.',
+          simpleTakeawayHi:
+            'Radhakrishnan का मानना है कि सच्चा धर्म बंद नियमों पर लड़ने के बजाय एक अंदरूनी spiritual awakening है, जिससे अलग-अलग रास्तों के लिए tolerance अपने आप पैदा होती है। वहीं A. Ramamurty समझाते हैं कि dharma को Western "religion" नहीं कहा जा सकता, क्योंकि यह किसी exclusive club की सदस्यता नहीं बल्कि ethics, cosmic order और personal transformation को जोड़ने वाला जीने का तरीका है।',
+          deepInsightHi:
+            'Radhakrishnan यहाँ Neo-Vedāntic perennialism खड़ा करते हैं, जिसकी बुनियाद integral spiritual experience (anubhava) पर है और जो Sri Aurobindo के "religion as law of life" की तरह Hinduism को एक universal ideal के रूप में रखता है। दूसरी तरफ Ramamurty दार्शनिक तौर पर dharma की holistic, non-creedal value-orientation को Semitic-Western institutional religion से अलग करके दिखाते हैं।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'S. Radhakrishnan: Integral Spiritual Experience & The Supreme Spiritual Ideal',
           tier: 'Basic',
+          simpleBasicsHi:
+            'S. Radhakrishnan अपनी किताब Eastern Religions and Western Thought में कहते हैं कि धर्म कोई पुरानी किताब या dogmas को आंख मूंदकर मानना नहीं है, बल्कि Divine Reality (Brahman / Ātman) का सीधा अंदरूनी अनुभव यानी **anubhava** है। जैसे किसी संगीत की नोट्स की किताब रट लेने और खुद live symphony सुनने में फर्क होता है, वैसे ही तय नियम रटना धर्म नहीं बल्कि उसे जीना और महसूस करना असली धर्म है।',
+          simpleDeepHi:
+            'Radhakrishnan के argument में तीन कदम हैं: पहला, dogma से ऊपर **anubhava** (sākṣātkāra) और **Supreme Spiritual Ideal** को रखना, जो तर्क के खिलाफ नहीं बल्कि उससे आगे जाता है। इसी वजह से वे अलग-अलग धर्मों को दुश्मन मानने के बजाय एक ही सत्य की ओर बढ़ने वाले रास्ते मानते हैं, हालांकि आलोचक पूछते हैं कि क्या हर धर्म इस Vedāntic सांचे में फिट होना चाहेगा।',
           layer1_whatIsIt:
             'In *“The Supreme Spiritual Ideal: Hindu View”* (*Eastern Religions and Western Thought*, pp. 35–57), **S. Radhakrishnan** defines religion not as blind assent to historical dogmas or ecclesiastical creeds, but as **anubhava**—direct, integral **spiritual experience** of the Divine Reality (`Brahman / Ātman`) that transforms human consciousness and expresses itself ethically in the world.',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'A. Ramamurty (2000): Dharma vs. Western Creedal “Religion”',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'A. Ramamurty (2000) समझाते हैं कि Sanskrit शब्द **dharma** (जो धातु `dhṛ` यानी "सँभालना या बनाए रखना" से बना है) का अनुवाद सिर्फ "religion" कर देना गलत है। किसी club में नियम मानकर member बनने (creedal religion) के उलट, dharma एक जंगल के ecological law की तरह है जो पूरे cosmos, समाज और इंसान के नैतिक जीवन को आपस में जोड़कर संभालता है।',
+          simpleDeepHi:
+            'Ramamurty दिखाते हैं कि वैदिक **ṛta** (cosmic order) से निकला **dharma** वास्तविकता (sat) और कर्तव्य को एक साथ जोड़ता है। इसमें सबको मानने वाले सामान्य नियम (**sādhāraṇa dharma**) और व्यक्तिगत/सामाजिक भूमिका (**svadharma**) दोनों आते हैं, इसलिए यह किसी एक founder या exclusive revelation पर टिके Western मॉडल से बुनियादी तौर पर अलग है।',
           layer1_whatIsIt:
             'In *“Dharma as a Religion”* (*Philosophical Foundations of Hinduism*, `2000, pp. 103–126`), **A. Ramamurty** argues that translating *dharma* simply as “religion” distorts Indian thought. Rooted in the Sanskrit verbal root **`dhṛ`** (*“to uphold, sustain, support”*), **dharma** denotes the **cosmic, moral, and existential order** that sustains both individual flourishing and collective harmony—unlike Western religions anchored in a single historical founder, revealed book, and exclusionary creed.',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Hinduism, the Idealistic View & Sri Aurobindo’s “Religion as Law of Life” (`Minor 1979`)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Sri Aurobindo और Robert N. Minor (1979) धर्म को **Law of Life** के रूप में देखते हैं और बाहरी दिखावे यानी **religionism** से अलग करते हैं। जैसे कोई इमारत बनाते समय बाहर लगाई गई मचान (scaffolding) सिर्फ काम चलाने के लिए होती है, वैसे ही मंदिर, मूर्तियाँ और रस्में शुरुआत में मदद करती हैं—लेकिन अगर हम मचान को ही असली इमारत समझ बैठें, तो धर्म जड़ हो जाता है।',
+          simpleDeepHi:
+            'Aurobindo और Minor (1979) बताते हैं कि institutional **religionism** संकीर्ण गर्व और कट्टरता पैदा करता है, जबकि सच्ची spirituality अंदरूनी बदलाव लाती है। इसी आधार पर वे **Integral Inclusivism** देते हैं, जो दुनिया के सभी धर्मों को इंसान के supramental unity की ओर बढ़ते हुए विकास के अलग-अलग पड़ाव मानता है।',
           layer1_whatIsIt:
             'Topic 2 of Unit 1 (*“Hinduism and the Idealistic View”*) links **Radhakrishnan’s** spiritual idealism with Suggested Readings **Sri Aurobindo’s** *“Religion as Law of Life”* and **Robert N. Minor’s (`1979`)** *“Sri Aurobindo’s Integral View of Other Religions”* (*Religious Studies*, Vol. 15, No. 3, pp. 365–377). Together they present **evolutionary spiritual idealism**: authentic religion is not an external social code (*“religionism”*), but the **inner evolutionary law of human consciousness** ascending toward the Divine.',
           layer2_whyItMattersAndAnalogy:
@@ -213,6 +233,8 @@ const suite: CourseStudySuite = {
         'Reverses Unit 1’s idealist defense through foundational anti-caste philosophy of religion: **Jyotirao Phule’s** *Satsar 1 and 2* (*Selected Writings of Jotirao Phule*, pp. 207–222) on **Satyadharma** (*True Faith* centered on an impartial **Nirmik**), and **B. R. Ambedkar’s** *“Philosophy of Hindu Religion”* (*The Essential Ambedkar*, ed. **Bhalchandra Mungekar**, `2022, pp. 69–103`, plus Suggested Reading *The Buddha and His Dhamma*, Vol. 11).',
       simpleIntro:
         'Calling religion "pure spiritual harmony" sounds uplifting—until you ask whose voices were silenced in its name. What if sacred books and purity rules actually served to keep whole communities in servitude? Jyotirao Phule and B. R. Ambedkar judge religion not by poetic metaphysics, but by how it treats the lowest, most vulnerable human being. Phule imagines a creator (Nirmik) who values honesty and equality over priestly rituals, while Ambedkar tests Hinduism against the touchstone of justice and utility, contrasting blind rules with living moral principles.',
+      simpleIntroHi:
+        'धर्म को केवल "pure spiritual harmony" कहना सुनने में बहुत अच्छा लगता है—जब तक आप यह न पूछें कि इसके नाम पर किन लोगों की आवाज़ दबाई गई। क्या पवित्र किताबों और शुद्धता के नियमों का इस्तेमाल पूरे के पूरे समुदायों को गुलामी में रखने के लिए किया गया? इस unit में Jyotirao Phule और B. R. Ambedkar धर्म को किसी ऊंची कविता से नहीं, बल्कि इस कसौटी पर परखते हैं कि वह सबसे कमजोर इंसान के साथ कैसा बर्ताव करता है।',
       readingGuides: [
         {
           citation: 'Phule (Satsar 1 & 2) & Ambedkar ("Philosophy of Hindu Religion", ed. Mungekar 2022)',
@@ -220,6 +242,10 @@ const suite: CourseStudySuite = {
             'In Satsar, Jyotirao Phule uses sharp, everyday dialogue to dismantle priestly myths and defend "Satyadharma"—a true faith built on truthfulness, kindness, and equal rights for all under one benevolent Creator. Ambedkar takes this critique further, asking whether Hinduism treats justice and human dignity as sacred, and arguing that a religion of fixed rules must give way to principled ethics.',
           deepInsight:
             'Phule’s Satyadharma subverts brahmanical scripture through an egalitarian moral theology centered on Nirmik and human truth. Ambedkar’s "Philosophy of Hindu Religion" applies comparative philosophical criteria—evaluating religion by social utility vs. moral justice—to expose caste-theology’s structural anti-egalitarianism, laying the philosophical basis for Navayāna Dhamma.',
+          simpleTakeawayHi:
+            'Satsar में Jyotirao Phule सीधी, बोलचाल की बहस के ज़रिए पुरोहितों के गढ़े मिथकों को तोड़ते हैं और **Satyadharma** की बात करते हैं—यानी एक ऐसा सच्चा धर्म जो एक दयालु Nirmik के नीचे सच, दया और बराबरी पर टिका हो। B. R. Ambedkar इस जांच को आगे बढ़ाते हुए पूछते हैं कि क्या हिंदू धर्म में justice और मानवीय गरिमा को पवित्र माना जाता है, और तर्क देते हैं कि अंधे नियमों वाले धर्म की जगह सिद्धांतों पर आधारित ethics लेनी चाहिए।',
+          deepInsightHi:
+            'Phule का Satyadharma ब्राह्मणवादी शास्त्रों को चुनौती देकर Nirmik और मानवीय सत्य पर आधारित एक egalitarian moral theology खड़ा करता है। Ambedkar का "Philosophy of Hindu Religion" धर्मों को परखने के लिए social utility और moral justice के तुलनात्मक मानदंड लागू करता है, जिससे caste-theology की संरचनात्मक असमानता सामने आती है और Navayāna Dhamma की दार्शनिक नींव पड़ती है।',
         },
       ],
       concepts: [
@@ -227,6 +253,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Jyotirao Phule: Satsar 1 & 2, Nirmik, and True Faith (`Satyadharma`)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Jyotirao Phule अपने लेख **Satsar 1 और 2** में उन ब्राह्मणवादी शास्त्रों को खारिज करते हैं जो जातिगत ऊंच-नीच को ईश्वर की मर्जी बताते हैं। मान लीजिए कोई बेईमान चौकीदार मालिक के नाम से नकली नियम-किताब छपवा ले कि आधे गांव को भूखा रहना है और सारा टोल उसे देना है—Phule के मुताबिक जाति वाले शास्त्र ऐसे ही forged rulebooks हैं, जबकि असली **Satyadharma** एक निष्पक्ष ईश्वर (**Nirmik**) और सबकी बराबरी पर टिका है।',
+          simpleDeepHi:
+            'Satsar 1 और 2 में Phule न केवल रूढ़िवादी पुरोहितों पर बल्कि उन सवर्ण reform movements पर भी निशाना साधते हैं जो जाति की जड़ छोड़े बिना सिर्फ ऊपरी सुधार करते हैं। उनका तर्क है कि जब Nirmik ने सबको एक जैसे प्राकृतिक गुण और बुद्धि दी है, तो जन्म के आधार पर किसी को नीचा ठहराना सीधे ईश्वर के न्याय और मानवीय conscience के खिलाफ है।',
           layer1_whatIsIt:
             'In **Satsar 1 and 2** (*“Essence of Truth,” Selected Writings*, pp. 207–222), **Mahatma Jyotirao Phule** rejects caste-sanctioning Brahmanical scriptures as fabricated instruments of priestly deceit, proposing in their place **True Faith (*Satyadharma / Sarvajanik Satyadharma*)**: an egalitarian ethical religion worshipping one impartial Creator (**Nirmik**) directly through truth, compassion, and human equality without priestly intermediaries.',
           layer2_whyItMattersAndAnalogy:
@@ -244,6 +274,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'B. R. Ambedkar: “Philosophy of Hindu Religion” — Justice, Utility & Revolutions',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'B. R. Ambedkar अपने निबंध "Philosophy of Hindu Religion" (2022) में कहते हैं कि किसी धर्म की महानता उसकी प्राचीनता या रहस्यमयी बातों से नहीं, बल्कि **Justice** और **Utility** से तय होनी चाहिए। जैसे किसी पुल की तारीफ उसकी सुंदर नक्काशी देखकर नहीं बल्कि यह देखकर की जाती है कि वह आम लोगों को सुरक्षित पार कराता है या आधे लोगों को गिरा देता है, वैसे ही Ambedkar पूछते हैं कि क्या हिंदू सामाजिक व्यवस्था सबको बराबरी देती है।',
+          simpleDeepHi:
+            'Ambedkar philosophy of religion को descriptive और normative दोनों मानते हैं—यानी धर्म सिर्फ क्या है यह नहीं देखना, बल्कि एक ideal norm पर उसे परखना। उनकी जांच में **Graded Inequality** की वजह से हिंदू व्यवस्था Justice (व्यक्ति का सम्मान) और Utility (समाज का भला) दोनों कसौटियों पर विफल होती है, क्योंकि यह Equality, Liberty और Fraternity को नकारती है।',
           layer1_whatIsIt:
             'In *“Philosophy of Hindu Religion”* (*The Essential Ambedkar*, ed. **Bhalchandra Mungekar**, `2022, pp. 69–103`), **Dr. B. R. Ambedkar** subjects Hinduism to an unprecedented **normative philosophy of religion**: evaluating any religion not by ancient pedigree or metaphysical poetry, but by the twin moral criteria of **Justice** (`treatment of the individual`) and **Utility** (`flourishing of society`). Judged by these tests, Ambedkar proves orthodox Hinduism fails both.',
           layer2_whyItMattersAndAnalogy:
@@ -261,6 +295,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Religion of Rules vs. Religion of Principles (`Ambedkar`) & Reconstruction as Navayāna Dhamma',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Ambedkar धर्म के दो बिल्कुल अलग रूपों में फर्क करते हैं: **Religion of Rules** और **Religion of Principles**। Rules वाले धर्म किसी robotic instruction manual की तरह होते हैं ("सुबह यह रस्म करो, फलां व्यक्ति को मत छुओ, सवाल मत पूछो"), जबकि **Principles** वाले धर्म संवैधानिक न्याय की तरह हमें सामान्य नैतिक दिशा देते हैं कि हर स्थिति में समझदारी और बराबरी से फैसला कैसे करें।',
+          simpleDeepHi:
+            'The Buddha and His Dhamma से जोड़ते हुए Ambedkar दिखाते हैं कि rules इंसान की moral autonomy खत्म कर देते हैं और जाति की जकड़न बनाए रखते हैं। इसके उलट **Navayāna Dhamma** ईश्वर या पिछले जन्म के भाग्यवादी **karma** के बजाय **Prajñā** (विवेक), **Karuṇā** (करुणा) और **Maitrī** (बंधुत्व) के सिद्धांतों पर टिका एक स्वतंत्र नैतिक समाज बनाता है।',
           layer1_whatIsIt:
             'Synthesizing *“Philosophy of Hindu Religion”* (`2022, pp. 69–103`) with Suggested Reading *The Buddha and His Dhamma* (`Vol. 11, 2014`), **Ambedkar** draws a sharp structural divide between a **Religion of Rules** (`mechanical obedience to fixed commands, rituals, and birth-codes`) and a **Religion of Principles** (`rational, universal moral guidelines fostering conscientious responsibility`)—and reconstructs **Dhamma** as a post-theistic civic ethics grounded in **Prajñā, Karuṇā, and Maitrī**.',
           layer2_whyItMattersAndAnalogy:
@@ -363,6 +401,8 @@ const suite: CourseStudySuite = {
         'Explores three distinct Indian rationalist confrontations with religion: **Debiprasad Chattopadhyaya’s** historical materialism in *“The Vedic Gods and the Vedic Priests”* (*Religion and Society*, `2013`), **Periyar E. V. Ramasamy’s** anti-caste ethical rationalism (*pakutharivu*) analyzed by **Sundar Kaali** (*“Rationale for Reason: Periyar on Religion”*, *Cambridge Companion to Periyar*, `2025, pp. 113–128`), and **P. Lakshmi Narasu’s** scientific Buddhist rationalism in *“Is Buddhism a Religion?”* (*Religion of the Modern Buddhist*, ed. **G. Aloysius**, `2002, pp. 157–164`).',
       simpleIntro:
         'Could humans think, act ethically, and understand the world without invoking gods, miracles, or priests at all? This unit brings together three bold Indian rationalist and materialist voices. Debiprasad Chattopadhyaya traces early Vedic rituals back to ancient survival magic that later hardened into priestly privilege. Periyar E. V. Ramasamy champions pakutharivu—fearless critical reason—arguing that unquestioned faith keeps caste hierarchy intact. Meanwhile, P. Lakshmi Narasu asks whether Buddhism, stripped of superstition, stands as a rational, scientific ethic rather than a conventional religion.',
+      simpleIntroHi:
+        'क्या इंसान बिना किसी ईश्वर, चमत्कार या पुरोहित का सहारा लिए सही सोच सकता है, नैतिक बन सकता है और दुनिया को समझ सकता है? इस unit में हम तीन ऐसे भारतीय rationalist और materialist विचारकों से मिलते हैं जो बिना डरे धर्म और सत्ता पर सवाल उठाते हैं। Debiprasad Chattopadhyaya बताते हैं कि शुरुआती वैदिक मंत्र असल में ज़िंदगी की ज़रूरतों से जुड़ा जादू थे जिन पर बाद में पुरोहितों ने कब्ज़ा कर लिया, Periyar जाति तोड़ने के लिए **pakutharivu** (आलोचनात्मक तर्क) का हथियार उठाते हैं, और P. Lakshmi Narasu पूछते हैं कि क्या बौद्ध धर्म अंधविश्वास से मुक्त एक वैज्ञानिक ethics है।',
       readingGuides: [
         {
           citation: 'Chattopadhyaya (2013), Sundar Kaali (2025, Periyar) & Lakshmi Narasu (2002)',
@@ -370,6 +410,10 @@ const suite: CourseStudySuite = {
             'Chattopadhyaya argues that early Vedic chants began as practical group magic for rain and food before priests monopolized them into mystic power. Periyar uses sharp everyday logic (pakutharivu) to challenge gods and caste together, while Lakshmi Narasu presents Buddhism as a down-to-earth, rational path focused on ending human suffering rather than pleasing deities.',
           deepInsight:
             'Chattopadhyaya applies historical materialism to reconstruct Vedic ritual as pre-class sympathetic magic co-opted by priestly ideology. Sundar Kaali analyzes Periyar’s pakutharivu as an emancipatory atheism targeting epistemic authority and caste subjugation, while Narasu’s "Is Buddhism a Religion?" reconstructs Dhamma as non-theistic, scientifically compatible ethical humanism.',
+          simpleTakeawayHi:
+            'Chattopadhyaya का तर्क है कि शुरुआती वैदिक मंत्र बारिश और अनाज के लिए सामूहिक जादू की तरह थे, जिन्हें बाद में पुरोहितों ने अपने रहस्यमयी अधिकार में बदल लिया। Periyar रोज़मर्रा के तेज़ तर्क (**pakutharivu**) से ईश्वर और जाति दोनों की जड़ों पर चोट करते हैं, जबकि Lakshmi Narasu बौद्ध धर्म को देवताओं की पूजा नहीं बल्कि दुख खत्म करने वाले एक व्यावहारिक, तर्कसंगत रास्ते के रूप में रखते हैं।',
+          deepInsightHi:
+            'Chattopadhyaya historical materialism का इस्तेमाल करके वैदिक कर्मकांड को वर्ग-विभाजन से पहले के sympathetic magic के रूप में पढ़ते हैं जिसे बाद में पुरोहित वर्ग ने अपनी विचारधारा बनाया। Sundar Kaali दिखाते हैं कि Periyar का pakutharivu ज्ञान की सत्ता और जातिगत गुलामी के खिलाफ एक मुक्तिकारी नास्तिकता है, जबकि Narasu का "Is Buddhism a Religion?" Dhamma को बिना ईश्वर वाले वैज्ञानिक ethical humanism के रूप में गढ़ता है।',
         },
       ],
       concepts: [
@@ -377,6 +421,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Debiprasad Chattopadhyaya (2013): Materialist Critique of Vedic Gods, Magic & Priests',
           tier: 'Basic',
+          simpleBasicsHi:
+            'मार्क्सवादी दार्शनिक और इतिहासकार Debiprasad Chattopadhyaya (2013) वैदिक धर्म को आसमान से उतरे रहस्य के बजाय **historical materialism** की नजर से देखते हैं। जैसे किसी गांव का साझा फसल-उत्सव धीरे-धीरे कुछ खास लोगों के "copyrighted tollbooth" में बदल जाए जो कहें कि सिर्फ हमारे गुप्त मंत्रों से ही बारिश होगी, वैसे ही शुरुआती कबीलाई **collective magic** को बाद में **Vedic priests** ने अपने फायदे की संस्था बना लिया।',
+          simpleDeepHi:
+            'Chattopadhyaya दिखाते हैं कि प्राचीन वैदिक सूक्तों में पशुपालक समाज की भौतिक इच्छाएं (गाय, बारिश, अन्न) थीं, न कि अमूर्त एकैश्वरवाद। जब समाज में वर्ग बने, तो **yajña** पर पुरोहितों का एकाधिकार हो गया और कर्मकांड ने शासक वर्ग के लिए आर्थिक surplus इकट्ठा करने और समाज में अपनी सत्ता बनाए रखने का काम किया।',
           layer1_whatIsIt:
             'In *“The Vedic Gods and the Vedic Priests”* (*Religion and Society*, `2013`), Marxist historian-philosopher **Debiprasad Chattopadhyaya** demystifies Vedic religion through historical materialism. Rather than timeless mystical revelations, early Vedic hymns reflect **collective tribal magic** aimed at material survival (`cattle, rain, food`), which was later hijacked by an emerging **priestly class** (`Brāhmaṇas`) who monopolized ritual formulas (`yajña`) to extract wealth and legitimize class-caste power.',
           layer2_whyItMattersAndAnalogy:
@@ -394,6 +442,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Periyar’s Rationale for Reason (`Sundar Kaali 2025`): Pakutharivu, Atheism & Anti-Caste Critique',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Sundar Kaali (2025) बताते हैं कि E. V. Ramasamy "Periyar" के लिए **reason (pakutharivu)** कोई किताबों में बंद सूखा सिद्धांत नहीं, बल्कि अन्याय से लड़ने का ज़मीनी औज़ार है। अगर किसी कुएं का पानी ज़हरीला हो, तो एक डॉक्टर चुपचाप लैब में रिपोर्ट लिख सकता है, लेकिन Periyar उस कुएं पर लगा "पवित्र जल" का बोर्ड तोड़कर गांव वालों को खुद पानी परखना सिखाते हैं—ताकि अंधविश्वास (**nambikkai**) और जाति का डर खत्म हो।',
+          simpleDeepHi:
+            'Periyar का **pakutharivu** (विवेकशील आलोचनात्मक बुद्धि) बिना सोचे-समझे मानने (nambikkai) को खारिज करके अनुभव, कार्य-कारण और मानवीय बराबरी को सामने रखता है। उनकी उग्र नास्तिकता यूरोपीय तर्कवाद से अलग इसलिए है क्योंकि वह सीधे **Self-Respect** आंदोलन के ज़रिए जातिगत और पितृसत्तात्मक ढांचे को तोड़ने से जुड़ी है।',
           layer1_whatIsIt:
             'In *“Rationale for Reason: Periyar on Religion”* (*The Cambridge Companion to Periyar*, `2025, pp. 113–128`), **Sundar Kaali** examines **E. V. Ramasamy “Periyar’s”** uncompromising assault on religion, God, and scripture. For Periyar, **reason (*pakutharivu* — “discriminating/critical intellect”)** is not an armchair European abstraction, but a **historically grounded ethical weapon** forged to liberate oppressed castes and women from religious superstition and priestly hierarchy.',
           layer2_whyItMattersAndAnalogy:
@@ -411,6 +463,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'P. Lakshmi Narasu (2002): Scientific Rationalism & “Is Buddhism a Religion?”',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'तमिल बौद्ध दार्शनिक और भौतिक विज्ञानी P. Lakshmi Narasu (2002) अपने निबंध "Is Buddhism a Religion?" में एक दिलचस्प बात कहते हैं: अगर धर्म का मतलब किसी सृष्टिकर्ता ईश्वर, अमर आत्मा या चमत्कार पर विश्वास है, तो बौद्ध धर्म कोई religion नहीं है। जैसे आधुनिक चिकित्सा (germ theory आने के बाद) तावीज़-झाड़फूंक छोड़कर विज्ञान पर चलती है लेकिन इंसान का दर्द मिटाना नहीं छोड़ती, वैसे ही बौद्ध धर्म अंधविश्वास छोड़कर कार्य-कारण और करुणा पर टिका है।',
+          simpleDeepHi:
+            'Lakshmi Narasu पारंपरिक theistic धर्म के स्तंभों—supernatural revelation, प्रार्थना और पुरोहिती मध्यस्थता—को आधुनिक विज्ञान के विरुद्ध मानकर खारिज करते हैं। इसके बदले वे बौद्ध धर्म को एक **scientific non-theistic religion** के रूप में पेश करते हैं जो प्राकृतिक नियम (causality) और सार्वभौमिक नैतिकता के मेल पर चलता है।',
           layer1_whatIsIt:
             'In *“Is Buddhism a Religion?”* (*Religion of the Modern Buddhist*, ed. **G. Aloysius**, `2002, pp. 157–164`), pioneer Tamil-Buddhist philosopher and physicist **P. Lakshmi Narasu** answers a classic paradox: **if “religion” means belief in a supernatural Creator God, eternal soul, revelation, and prayer, then Buddhism is NOT a religion—yet if religion means an ethical-spiritual discipline unifying human life around cosmic law and compassion, Buddhism is the highest scientific religion of modernity.**',
           layer2_whyItMattersAndAnalogy:
@@ -513,6 +569,8 @@ const suite: CourseStudySuite = {
         'Investigates the intimate relationship between religion, reason, truth, and ethical life beyond dogmatic orthodoxy through **J. Krishnamurti’s** *“Truth Must be Holy”* (*Total Freedom: The Essential Krishnamurti*, `2018, pp. 343–360`) and **Ramachandra Gandhi’s** *“Theism, Non-Theism, and Morality”* (*The Availability of Religious Ideas*, `2019, pp. 82–102`).',
       simpleIntro:
         'Once you question both cozy spiritualism and organized dogma, a profound question remains: do we need religion at all to be good human beings? J. Krishnamurti insists that truth cannot be handed to you by gurus, temples, or traditions—each person must look clearly at their own conditioned mind without fear. Ramachandra Gandhi takes a subtler route: whether you believe in God or not, genuine morality points beyond selfish calculation toward an unconditional respect for others. Together, they help us synthesize the whole course.',
+      simpleIntroHi:
+        'जब आप मीठे आध्यात्मिक दावों और अंधे dogmas दोनों पर सवाल उठा लेते हैं, तब एक सबसे बड़ा सवाल बचता है: क्या अच्छा इंसान बनने के लिए हमें धर्म की ज़रूरत है भी? J. Krishnamurti साफ कहते हैं कि सत्य कोई गुरु या मंदिर नहीं दे सकता—इंसान को बिना डर के अपने ही conditioned मन को देखना होगा। वहीं Ramachandra Gandhi दिखाते हैं कि आप ईश्वर को मानें या न मानें, सच्ची नैतिकता (morality) हमें अपने स्वार्थ से ऊपर उठकर दूसरों के प्रति गहरे सम्मान की ओर ले जाती है।',
       readingGuides: [
         {
           citation: 'Krishnamurti (2018, "Truth Must Be Holy") & Ramachandra Gandhi (2019)',
@@ -520,6 +578,10 @@ const suite: CourseStudySuite = {
             'Krishnamurti challenges both religious believers and proud skeptics: secondhand beliefs copied from books or authorities deaden the mind, whereas unconditioned curiosity—seeing life freshly without fear—is truly sacred. Ramachandra Gandhi explores whether moral duty needs God, showing how deep ethical seriousness often blurs the neat line between theist and non-theist.',
           deepInsight:
             'Krishnamurti’s "Truth Must Be Holy" radicalizes inquiry by dismantling psychological conditioning and external epistemic authority—distinguishing authentic religiosity from organized belief. Ramachandra Gandhi’s "Theism, Non-Theism, and Morality" probes the conceptual independence of moral necessity, showing how self-transcending ethical responsiveness resonates across theistic and non-theistic frameworks.',
+          simpleTakeawayHi:
+            'Krishnamurti आस्तिकों और घमंडी नास्तिकों दोनों को चुनौती देते हैं: किताबों या गुरुओं से उधार लिया गया विश्वास मन को सुस्त कर देता है, जबकि बिना डर के जीवन को बिल्कुल नए सिरे से देखना ही असली पवित्रता है। दूसरी तरफ Ramachandra Gandhi जांचते हैं कि क्या नैतिक कर्तव्य के लिए ईश्वर ज़रूरी है, और दिखाते हैं कि गहरी नैतिक गंभीरता अक्सर आस्तिक और नास्तिक के बीच की लकीर को धुंधला कर देती है।',
+          deepInsightHi:
+            'Krishnamurti का "Truth Must Be Holy" मनोवैज्ञानिक conditioning और बाहरी epistemic authority को पूरी तरह खारिज कर देता है, जिससे सच्ची धार्मिकता और organized belief के बीच स्पष्ट अंतर बनता है। Ramachandra Gandhi का "Theism, Non-Theism, and Morality" नैतिक अनिवार्यता की वैचारिक स्वतंत्रता पर विचार करता है, और दिखाता है कि अहंकार से ऊपर उठने वाली नैतिक संवेदनशीलता theistic और non-theistic दोनों दृष्टिकोणों में कैसे गूंजती है।',
         },
       ],
       concepts: [
@@ -527,6 +589,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'J. Krishnamurti (2018): “Truth Must be Holy” — Unconditioned Inquiry Beyond Authority',
           tier: 'Basic',
+          simpleBasicsHi:
+            'J. Krishnamurti (2018) अपने संवाद "Truth Must be Holy" में **organized religion** और **truly religious mind** के बीच बड़ा फर्क करते हैं। अगर कोई आपको आम के स्वाद पर एक मोटी किताब रटने को कहे और उसे ही भक्ति मान ले, तो आप पचास साल रटकर भी आम का स्वाद नहीं जान पाएंगे—इसी तरह परंपरा, गुरु या शास्त्र रटने से सत्य नहीं मिलता, क्योंकि सत्य एक **"pathless land"** है।',
+          simpleDeepHi:
+            'Krishnamurti के अनुसार organized religion सुरक्षा की चाह और डर से पैदा होता है, जो हमें "what is" (जो सच में सामने है) देखने से रोकता है। असली पवित्रता (the holy) और सहज morality तब आती है जब मन किसी बाहरी सत्ता या पुरस्कृत-दंडित करने वाले karma-हिसाब के बिना **choiceless self-inquiry** में खुद की conditioning को देख पाता है।',
           layer1_whatIsIt:
             'In *“Truth Must be Holy”* (*Total Freedom*, `2018, pp. 343–360`), **J. Krishnamurti** draws a radical boundary between **organized religion** (`belief systems, rituals, sacred authorities, and fear-driven conformity`) and the **truly religious mind** (`an empty, unconditioned awareness free of psychological conditioning`). For Krishnamurti, **“Truth is a pathless land”**—no guru, scripture, or creed can hand it to you; **only what is discovered directly through fearless self-observation is holy and moral.**',
           layer2_whyItMattersAndAnalogy:
@@ -544,6 +610,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Ramachandra Gandhi (2019): Theism, Non-Theism, and Moral Necessity',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Ramachandra Gandhi (2019) धर्म के दर्शन को "ईश्वर है या नहीं" की अदालत जैसी सूखी बहस में कैद करने से मना करते हैं। मान लीजिए दो संगीतकार दो सुरों के बीच के गहरे सन्नाटे को सुन रहे हैं: एक को उसमें प्रेममयी उपस्थिति (**theism**) सुनाई देती है और दूसरे को बिना अहंकार वाली असीम शांति (**non-theism**)—Ramachandra Gandhi पूछते हैं कि क्या वे सच में एक-दूसरे के दुश्मन हैं, या एक ही गहरे मानवीय अनुभव को अलग तरह से कह रहे हैं?',
+          simpleDeepHi:
+            'Advaita Vedānta और communicative phenomenology के सहारे वे तर्क देते हैं कि ईश्वर या Brahman को किसी भौतिक वस्तु या dinosaur fossil की तरह साबित करने की कोशिश धार्मिक भाषा को गलत समझना है। जब हम दूसरे व्यक्ति से सच्चे नैतिक संवाद (relational Thou) में मिलते हैं, तो वहां अहंकार के पार जाने का अनुभव ही धार्मिक विचारों की सार्थकता (**availability of religious ideas**) पैदा करता है—जहाँ theism और non-theism एक-दूसरे की रक्षा करते हैं।',
           layer1_whatIsIt:
             'In *“Theism, Non-Theism, and Morality”* (*The Availability of Religious Ideas*, `2019, pp. 82–102`), Oxford-trained Indian philosopher **Ramachandra Gandhi** refuses to trap philosophy of religion in a barren courtroom duel between “God exists” and “God does not exist.” Drawing on **Advaita Vedānta**, **linguistic/communicative phenomenology**, and **moral philosophy**, he argues that **deep moral life—treating another person as an irreducible “Thou” rather than a mere object—naturally generates and illuminates both *theistic* and *non-theistic* religious ideas**.',
           layer2_whyItMattersAndAnalogy:
@@ -561,6 +631,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Can Morality Stand Independent of Religion? Synthesizing DSE 28 Across Units 1–4',
           tier: 'Expert',
+          simpleBasicsHi:
+            'क्या नैतिकता बिना धर्म के टिक सकती है? पूरे DSE 28 कोर्स के सभी चार units इस सवाल के चार अलग जवाब देते हैं: क्या नैतिकता ब्रह्मांड के आध्यात्मिक नियम से जुड़ी है (Unit 1), या न्याय ही धर्म की कसौटी है (Unit 2), या तर्क हमें धर्म की ज़रूरत से आज़ाद करता है (Unit 3), या फिर dogmas से आगे एक सचेत मानवीय जागृति ही नैतिकता की जड़ है (Unit 4)।',
+          simpleDeepHi:
+            'यह बहस आधुनिक भारत में Euthyphro Question जैसी है: क्या जाति-न्याय इसलिए सही है कि शास्त्र कहते हैं, या शास्त्रों को खुद न्याय, तर्क और करुणा की कसौटी पर खरा उतरना होगा? हर चिंतक अंधी सत्ता को नकारता है—U1 का **Dharma-Idealism**, U2 का **Justice Audit**, U3 का **Rationalist Unmasking**, और U4 का **Post-Dogmatic Moral Awakening** मिलकर हमें धर्म, तर्क और नैतिकता का पूरा नक्शा देते हैं।',
           layer1_whatIsIt:
             'Unit 4’s overarching question—**what is the true nexus between religion, reason, and morality?**—brings all four units of **DSE 28** into a single philosophical debate across **four distinct models**: *(1)* **Dharma-Idealism** (`morality rooted in cosmic-spiritual order: Radhakrishnan, Ramamurty`), *(2)* **Anti-Caste Moral Criterion** (`religion subordinated to Justice, Utility & Equality: Phule, Ambedkar`), *(3)* **Rationalist Autonomy** (`morality emancipated from priestly religion—either via atheist pakutharivu or scientific Dhamma: Chattopadhyaya, Periyar, Narasu`), and *(4)* **Post-Dogmatic Moral Awakening** (`Krishnamurti’s unconditioned inquiry & Ramachandra Gandhi’s theism/non-theism dialogue`).',
           layer2_whyItMattersAndAnalogy:

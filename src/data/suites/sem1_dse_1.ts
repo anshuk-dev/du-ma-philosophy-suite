@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Why should anyone obey a government, why do some people own vast property while others have none, and can society protect both individual freedom and marginalized groups? Social and Political Philosophy (Western) explores how modern thinkers answer these urgent everyday questions. First, Thomas Hobbes and Jean-Jacques Rousseau explain political authority through a ’social contract’—either trading freedom for safety under a strong ruler, or obeying laws we make together. Next, John Locke justifies private property through labor, sparking debates over money and inequality. Then Karl Marx and Michael Sandel challenge liberal ideas of fairness and isolated selves. Finally, Foucault, Charles Mills, and Iris Marion Young expose hidden power, racial ideology, and structural injustice.',
+    simpleOverviewHi:
+      'किसी को सरकार की बात क्यों माननी चाहिए, कुछ लोगों के पास बहुत सारी संपत्ति और दूसरों के पास कुछ न होना क्यों सही या गलत माना जाता है, और क्या समाज व्यक्तिगत आज़ादी के साथ-साथ पिछड़े समूहों की भी रक्षा कर सकता है? **Social and Political Philosophy (Western)** आज के इन्हीं बड़े सवालों से टकराती है। इस course की चार units में पहले **Hobbes** और **Rousseau** **Social Contract** से राज्य की ताकत समझाते हैं; फिर **John Locke** मेहनत के आधार पर private property और पैसे से होने वाली असमानता पर बात करते हैं। इसके बाद **Karl Marx** और **Michael Sandel** उदारवादी न्याय और अकेले ’मैं’ की तस्वीर को चुनौती देते हैं, और अंत में **Foucault, Charles Mills** व **Iris Marion Young** छिपी सत्ता, नस्लीय विचारधारा और संरचनात्मक अन्याय को उजागर करते हैं।',
     whatIsIt:
       'Social and Political Philosophy (Western)—DU M.A. Elective DSE 1—traces modern European and contemporary theories explaining **why political authority exists, what makes property and capitalism legitimate or exploitative, how individual freedom collides with community goods, and why abstract "colorblind" justice often conceals structural domination**. Spanning **Hobbes, Rousseau, Locke, Marx, Sandel, Foucault, Mills, and Iris Marion Young**, it asks who counts as a free political subject and how societies ought to be structured.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'This unit examines the two rival foundations of modern state sovereignty: **Thomas Hobbes’s *Leviathan*** (Part II, Ch. 17, 18, 21, Macpherson ed.)—deriving an undivided, irresistible **Mortal God** via mutual covenants among fearful equals—and **Jean-Jacques Rousseau’s *The Social Contract*** (Book II, Frankel trans.)—grounding legitimate republic law in the **inalienable, indivisible General Will (*volonté générale*)** where obeying public law means obeying oneself.',
       simpleIntro:
         'Imagine living in a town with zero laws, zero police, and nobody to settle fights—how safe would you feel, and what would you give up for peace? That thought experiment powers social contract theory. Thomas Hobbes paints life without government as fearful and violent, arguing rational people empower a strong sovereign just to stay alive—while still keeping the right to defend their lives where the law stays silent. Jean-Jacques Rousseau flips the script: true freedom means obeying laws made by the General Will of the community aiming at everyone’s common good.',
+      simpleIntroHi:
+        'सोचिए आप एक ऐसे शहर में रहते हैं जहाँ न कोई कानून है, न पुलिस और न झगड़ा निपटाने वाला कोई—वहाँ आप कितने सुरक्षित महसूस करेंगे, और शांति के लिए अपनी कितनी आज़ादी छोड़ने को तैयार होंगे? यही सोच **social contract theory** की जान है। **Thomas Hobbes** बिना सरकार के जीवन को डरावना और हिंसक दिखाते हैं, जहाँ लोग जान बचाने के लिए एक मजबूत **Leviathan** (sovereign) चुनते हैं—पर कानून चुप हो तो वे आजाद भी रहते हैं। **Jean-Jacques Rousseau** पासा पलटते हैं: सच्ची आज़ादी अपनी ही बनाई **General Will** के कानून मानने में है।',
       readingGuides: [
         {
           citation: 'Thomas Hobbes — Leviathan (Part II, Chs. 17, 18, 21, Macpherson Ed., 1985)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Hobbes argues that because frightened, self-interested humans cannot trust one another on their own, they agree to empower a single sovereign—the Leviathan—to enforce peace. Yet he doesn’t endorse total tyranny: in Chapter 21, he explains that subjects stay free wherever the law makes no rule, and no one can ever give up the right to defend their own life.',
           deepInsight:
             'In Chapters 17–18, Hobbes constructs political obligation through covenantal authorization, deriving near-absolute sovereign rights (indivisibility, censorship, legislation) as the logical remedy to collective-action insecurity in the state of nature. Chapter 21 sharpens his concept of negative liberty (’absence of external impediments’) and establishes the inalienable right of self-preservation, creating a lasting tension inside absolutism.',
+          simpleTakeawayHi:
+            'Hobbes कहते हैं कि डरे हुए और स्वार्थी इंसान अकेले आपस में भरोसा नहीं कर सकते, इसलिए वे शांति बनाए रखने के लिए एक साझा शासक (**Leviathan**) को पूरी ताकत सौंप देते हैं। फिर भी वे अंधी तानाशाही का समर्थन नहीं करते: Chapter 21 में वे साफ करते हैं कि जहाँ कानून कोई रोक न लगाए वहाँ नागरिक आजाद हैं, और कोई भी अपनी जान बचाने का अधिकार कभी नहीं छोड़ सकता।',
+          deepInsightHi:
+            'Chapters 17–18 में Hobbes covenantal authorization के ज़रिए राजनीतिक दायित्व रचते हैं और **state of nature** की असुरक्षा के इलाज के रूप में अखंड और व्यापक **sovereign rights** निकालते हैं। Chapter 21 **negative liberty** (’बाहरी बाधाओं की अनुपस्थिति’) को पैना करता है और आत्मरक्षा के **inalienable right** को सुरक्षित रखता है, जिससे absolutism के भीतर ही एक स्थायी तनाव पैदा होता है।',
         },
         {
           citation: 'Jean-Jacques Rousseau — The Social Contract (Book II, Frankel Trans., 1947)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Instead of handing your freedom to a king, Rousseau asks how we can join a community and remain just as free as before. His answer is the General Will: when citizens vote asking ’What is best for all of us?’ rather than ’What helps just me?’ (the mere Will of All), obeying that shared law is obeying your own higher civic voice.',
           deepInsight:
             'Book II articulates the sovereignty of the volonté générale (General Will) as inalienable, indivisible, and strictly distinct from the volonté de tous (mere aggregate of private preferences). Rousseau confronts the paradox of democratic founding—how unformed citizens can recognize wise laws—by introducing the extraordinary Lawgiver (législateur) who persuades without coercive force.',
+          simpleTakeawayHi:
+            'अपनी आज़ादी किसी राजा को सौंपने के बजाय Rousseau पूछते हैं कि हम समाज में शामिल होकर भी पहले जितने आजाद कैसे रह सकते हैं। उनका जवाब है **General Will**: जब नागरिक वोट देते समय यह पूछते हैं कि ’हम सबके लिए क्या बेहतर है?’ न कि ’सिर्फ मुझे क्या फायदा होगा?’ (जो केवल **Will of All** है), तो उस साझा कानून को मानना खुद अपनी ही समझदार आवाज़ को मानने जैसा है।',
+          deepInsightHi:
+            'Book II **volonté générale** (General Will) की संप्रभुता को **inalienable** और **indivisible** बताता है, और उसे **volonté de tous** (निजी स्वार्थों के जोड़) से साफ अलग करता है। Rousseau लोकतांत्रिक शुरुआत के इस विरोधाभास से भी जूझते हैं कि अनगढ़ नागरिक अच्छे कानून कैसे पहचानेंगे—जिसके लिए वे बिना दबाव के प्रेरित करने वाले **Lawgiver (législateur)** को लाते हैं।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Hobbes: Generation of Leviathan & Sovereign Rights (Ch. 17–18)',
           tier: 'Basic',
+          simpleBasicsHi:
+            '**Leviathan** (Ch. 17–18) में Hobbes पूछते हैं कि बिना कानून वाली खूनी हालत (’war of all against all’) से इंसान बाहर कैसे निकलें। मान लीजिए दो दुश्मन हथियार ताने बैठे हैं: दोनों शांति चाहते हैं, पर कोई पहले चाकू नीचे नहीं रखेगा क्योंकि बिना पुलिस के वादा टूटना तय है—याद रखिए, *’covenants, without the sword, are but words’*! इसलिए दोनों एक साथ एक तीसरे ताकतवर शासक (**Sovereign**) को अपने सारे अधिकार दे देते हैं।',
+          simpleDeepHi:
+            'Hobbes चींटियों और मधुमक्खियों से अलग बताते हैं कि इंसान मान-सम्मान के झगड़ों और स्वार्थी भाषण के कारण बिना डर के मिलजुल कर नहीं रह सकते। इसमें **Sovereign** खुद किसी अनुबंध का पक्ष नहीं होता (इसलिए वह करार तोड़ने का दोषी नहीं हो सकता), बल्कि सभी नागरिक आपस में एक-दूसरे से **authorization** का करार करके अखंड अधिकारों (**indivisible rights**) वाला राज्य बनाते हैं।',
           layer1_whatIsIt:
             'In *Leviathan* (Chapters 17–18), Thomas Hobbes asks how naturally fearful, competitive humans escape the violent state of nature (*"war of all against all"*). Unlike bees or ants whose instincts naturally align private good with hive good, humans need a **"visible power to keep them in awe"** because *"covenants, without the sword, are but words."* They therefore covenant **with each other**—not with the ruler!—to **authorize** one Sovereign (**that great Leviathan / Mortal God**) bearing everyone’s collective person and sword.',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Hobbes on the Liberty of Subjects (Chapter 21): Silence of the Law & Self-Defense',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**Chapter 21** में Hobbes एक बेहद ताकतवर शासक के होते हुए भी नागरिकों की आज़ादी को समझाते हैं। उनके लिए **Liberty** का सीधा मतलब है **’बाहरी रुकावटों का न होना’ (absence of external impediments)**। जैसे तूफान में जहाज डूबने से बचाने के लिए कप्तान डर के मारे खुद सामान फेंक देता है, तो वह पूरी तरह आजाद काम था—क्योंकि बाहर से किसी ने हाथ नहीं बांधे थे; वैसे ही जहाँ कानून चुप हो (**Silence of the Law**), नागरिक अपनी मर्जी से जीने को आजाद हैं।',
+          simpleDeepHi:
+            'Hobbes की **negative liberty** डर और नियति (**compatibilism**) के साथ भी काम करती है। लेकिन उनकी राजसत्ता की अपनी एक बड़ी सीमा है: कोई भी नागरिक अपनी खुद की जान बचाने (**self-preservation**) का अधिकार कभी नहीं त्याग सकता—इसलिए फांसी की सजा पाने वाले को भागने या विरोध करने का हक है, और जिस दिन राजा रक्षा करने में नाकाम हो जाए, उस दिन प्रजा की आज्ञा मानने की जिम्मेदारी खत्म हो जाती है।',
           layer1_whatIsIt:
             'In **Chapter 21 (*"Of the Liberty of Subjects"*)** of *Leviathan*, Hobbes reconciles absolute sovereign power with human freedom by giving a strictly **mechanistic (negative) definition of liberty**: **"Liberty, or freedom, signifieth properly the absence of opposition (by opposition, I mean external impediments of motion)."** Therefore, acting out of fear of punishment—or obeying sovereign laws—leaves human freedom intact, alongside wide spheres where the Sovereign’s laws remain silent and one **inalienable core of bodily self-preservation**.',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Rousseau: The General Will vs. Will of All, Inalienability & the Lawgiver (Bk. II)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Rousseau Hobbes की बात पलटते हुए कहते हैं कि जनता अपनी संप्रभुता कभी किसी राजा को नहीं दे सकती—यह हमेशा पूरी नागरिक सभा (**General Will**) के पास रहती है, न इसे बांटा जा सकता है (`Ch. 2`) और न किसी को सौंपा जा सकता है (`Ch. 1`)। ध्यान रहे: **General Will** का मतलब सिर्फ ’मेरा फायदा’ जोड़कर निकाला गया बहुमत (**Will of All**) नहीं है, बल्कि वह साझा भलाई है जो निजी स्वार्थों के आपस में कटने के बाद बचती है।',
+          simpleDeepHi:
+            'Rousseau दिखाते हैं कि कार्यपालिका (government) को सिर्फ ताकत दी जा सकती है, कानून बनाने की **legislative sovereignty** नहीं। Ch. 7 में वे लोकतंत्र की शुरुआत का विरोधाभास उठाते हैं—अच्छे कानून अच्छे नागरिक बनाते हैं, और अच्छे नागरिक ही अच्छे कानून चुन सकते हैं! इस चक्र को तोड़ने के लिए एक असाधारण **Lawgiver (législateur)** आता है जो बिना राजसत्ता लिए जनता को दूरदृष्टि वाले संविधान के लिए राजी करता है।',
           layer1_whatIsIt:
             'In **Book II** of *The Social Contract* (Frankel trans.), Jean-Jacques Rousseau overturns Hobbes’s alienation of sovereignty to a ruler: **sovereignty belongs permanently to the collective citizen-body (*the General Will*)** and is therefore strictly **inalienable (`Ch. 1`)** and **indivisible (`Ch. 2`)**. Crucially, **Ch. 3** distinguishes the **General Will (*volonté générale*)**—which looks solely to the **common interest**—from the **Will of All (*volonté de tous*)**, which is merely a noisy sum of competing private selfish wills.',
           layer2_whyItMattersAndAnalogy:
@@ -209,6 +233,8 @@ const suite: CourseStudySuite = {
         'This unit centers on **John Locke’s *Second Treatise of Civil Government*** (Chapter 5, *"Of Property"*, C. L. Sherman ed.) and its political-economic significance for **natural rights and the emergence of capitalism**—unpacking Locke’s **labor-mixing justification**, his three natural **provisos**, and how **the tacit invention of durable money** overturns spoilage limits and justifies vast unequal accumulation and wage labor (*alongside Macpherson/Engels critical perspectives*).',
       simpleIntro:
         'If the earth originally belonged to everyone in common, how can one person put a fence around an acre of land and say, ’This is mine, keep out’? John Locke offers an answer that feels instantly familiar: if you pick wild apples, clear weeds, and sweat to grow wheat, you have mixed your own labor with the earth, making that harvest rightfully yours! Yet there is a catch: you shouldn’t hoard more than you can use before it spoils. Then Locke shows how inventing gold and silver coins changes everything—allowing huge wealth accumulation without rotting, fueling capitalism and colonial debates.',
+      simpleIntroHi:
+        'अगर धरती शुरू में सबकी साझी थी, तो कोई एक व्यक्ति जमीन के चारों तरफ बाड़ लगाकर यह कैसे कह सकता है, ’यह मेरी है, बाहर रहो’? **John Locke** इसका एक बहुत सहज जवाब देते हैं: जब आप जंगल से सेब तोड़ते हैं या पसीना बहाकर गेहूँ उगाते हैं, तो आप अपनी खुद की मेहनत (**labor**) प्रकृति में मिला देते हैं—इसलिए फसल आपकी हो जाती है! लेकिन एक शर्त थी: उतना ही लें जितना खराब होने से पहले काम आए। फिर Locke दिखाते हैं कि सोने-चांदी के सिक्कों (**money**) के आविष्कार ने कैसे सारा खेल बदल दिया और बड़े पूंजीवाद की नींव रखी।',
       readingGuides: [
         {
           citation: 'John Locke — Second Treatise of Civil Government (Ch. 5, Sherman Ed., 1937)',
@@ -216,6 +242,10 @@ const suite: CourseStudySuite = {
             'Locke starts with a puzzle: God gave the world to all humanity, so how does private ownership become fair? Since you own your own body and work, mixing your sweat with unowned nature makes the product yours—provided you leave ’enough and as good’ for others and nothing spoils. Once people agree to use money, which never rots, unequal fortunes become morally acceptable to Locke.',
           deepInsight:
             'Chapter 5 (’Of Property’) transforms natural-law original communism into a foundational defense of capitalist accumulation. By treating tacit consent to non-perishable money as bypassing the spoilage proviso and invoking productivity gains over ’unimproved’ land, Locke enables C. B. Macpherson’s critique of ’possessive individualism’ and postcolonial critiques of terra nullius and colonial enclosure.',
+          simpleTakeawayHi:
+            'Locke इस पहेली से शुरू करते हैं: ईश्वर ने जमीन सबको दी, तो निजी मालिकाना हक सही कैसे हो सकता है? चूंकि आपका अपने शरीर और मेहनत पर पूरा हक है, अनछुई प्रकृति में पसीना मिलाने से वह चीज़ आपकी हो जाती है—बशर्ते दूसरों के लिए ’enough and as good’ बचे और कुछ सड़े नहीं। लेकिन जब लोग पैसे पर सहमत हो जाते हैं जो कभी नहीं सड़ता, तो असमान दौलत जमा करना भी Locke के हिसाब से जायज बन जाता है।',
+          deepInsightHi:
+            'Chapter 5 (’Of Property’) natural-law के शुरुआती साझेपन को capitalist accumulation के मजबूत बचाव में बदल देता है। कभी न सड़ने वाले **money** के लिए **tacit consent** को spoilage proviso का तोड़ मानकर और ’unimproved’ जमीन के मुकाबले ज्यादा पैदावार का तर्क देकर, Locke C. B. Macpherson के **possessive individualism** और **terra nullius** जैसी औपनिवेशिक आलोचनाओं के निशाने पर आते हैं।',
         },
       ],
       concepts: [
@@ -223,6 +253,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Locke’s Problem of Original Communism & the Labor-Mixing Theory (Ch. 5)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Sir Robert Filmer के इस सवाल का जवाब देने के लिए कि साझी धरती में से कोई एक व्यक्ति बिना पूरी दुनिया की इजाजत लिए जमीन कैसे ले सकता है, Locke **Self-Ownership** और **Labor-Mixing** का सिद्धांत देते हैं। हर इंसान अपने शरीर और अपने हाथों की मेहनत का खुद मालिक है। जब आप जंगल के किसी पेड़ से सेब तोड़ते हैं या बंजर जमीन जोतते हैं, तो आप उसमें अपनी मेहनत मिला देते हैं—और इस तरह वह हिस्सा आपका बन जाता है।',
+          simpleDeepHi:
+            'Locke के Ch. 5 (§§25–30) में यह निजीकरण शुरू में दो कड़े नियमों से बंधा था: (1) **Enough and as good** (दूसरों के लिए भी उतनी ही अच्छी जमीन बचे) और (2) **No Spoilage** (जितना इस्तेमाल कर सको उससे ज्यादा जमा करके सड़ाना पाप है)। हालांकि §28 में एक चौंकाने वाली बात दिखती है जहाँ Locke ’मेरे नौकर की काटी हुई घास’ को भी मेरी ही संपत्ति मान लेते हैं—जो आगे मजदूरी और पूंजीवाद का रास्ता खोलती है।',
           layer1_whatIsIt:
             'In Chapter 5 (*"Of Property"*) of the *Second Treatise*, John Locke confronts an explosive riddle posed by royalist Sir Robert Filmer: if **God originally gave the Earth to all humanity in common** (*"original common"*), how can a single individual fence off apples, acorns, or farmland as *exclusive private property* **without asking every other human on Earth for express consent**? Locke solves this through his **Labor-Mixing Theory**: every person owns **their own person and bodily labor**, so mixing that labor with unowned natural goods extracts them from the common and makes them rightful private property.',
           layer2_whyItMattersAndAnalogy:
@@ -240,6 +274,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'The Invention of Money and Locke’s Legitimation of Capitalism',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'शुरुआती नियम में कोई भी किसान दस हजार एकड़ में स्ट्रॉबेरी नहीं उगा सकता था क्योंकि वे चार दिन में सड़ जातीं। लेकिन Chapter 5 के दूसरे हिस्से में इंसान चुपचाप **Money** (सोने-चांदी) की कीमत पर सहमत हो जाते हैं। चूंकि सोना कभी नहीं सड़ता, अब कोई भी अपनी अतिरिक्त फसल बेचकर तिजोरी में सोना जमा कर सकता है—और इस तरह Locke के पहले की बराबरी टूटकर बड़ी **inequality** को नैतिक मंजूरी मिल जाती है।',
+          simpleDeepHi:
+            'Locke पैसे से तीन बड़ी बातें साबित करते हैं: पहली, **spoilage proviso** बिना किसी का नुकसान किए टूट जाता है; दूसरी, खेती व व्यापार से जमीन की पैदावार इतनी बढ़ जाती है कि इंग्लैंड का एक गरीब दिहाड़ी मजदूर (**day-labourer**) भी अमेरिकी आदिवासी राजा से बेहतर खाता-पहनता है; और तीसरी, पैसा अपनाने के साथ लोगों ने असमान संपत्ति रखने पर **tacit consent (§50)** दे दिया है।',
           layer1_whatIsIt:
             'In the second half of Chapter 5 (§§36–51), Locke dramatically **overturns the egalitarian limits** of his initial state of nature through one decisive human agreement: **the tacit, mutual invention of Money (gold, silver, and durable shells)**. Because gold coins never rot like apples or plums, a landlord can legitimately accumulate **vast estates and fortunes** without violating God’s **"no-spoilage" prohibition**—and by silently using money, humanity implicitly **consents to disproportionate, unequal possession** (**the philosophical birth of capitalism**).',
           layer2_whyItMattersAndAnalogy:
@@ -257,6 +295,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Possessive Individualism, Colonial Enclosure & Natural Rights Debates',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Locke के Chapter 5 के एक ही सिक्के के दो पहलू हैं: एक तरफ यह निरंकुश राजाओं से आम नागरिकों की संपत्ति बचाने वाली ढाल बना, तो दूसरी तरफ इसी ने **agrarian capitalism** और **colonial enclosure** को सही ठहराने के तर्क दिए। यह कहकर कि जो जमीन ’खेती से सुधारी’ (**improved**) नहीं गई वह अभी भी खाली पड़ी है, यूरोपीय विचारकों ने दुनिया भर के मूल निवासियों की जमीनों पर कब्जे को जायज ठहराया।',
+          simpleDeepHi:
+            'बीसवीं सदी के सिद्धांत इसे तीन कोणों से परखते हैं: **C. B. Macpherson** इसे **’Possessive Individualism’** कहते हैं क्योंकि Locke पहले मेहनत की बराबरी से शुरू करके अंत में बिना मेहनत किए वेतन पर काम कराने वाले पूंजीवाद को सही ठहराते हैं। वहीं **Tully** और postcolonial आलोचक दिखाते हैं कि Locke के **’waste land’** (`§37`) के तर्क ने **terra nullius** की औपनिवेशिक नीति को मजबूत वैचारिक हथियार दिया।',
           layer1_whatIsIt:
             'Examining Unit 2’s twin themes (**Concept of Property** + **Emergence of Capitalism**) through twentieth-century political theory reveals how **Locke’s Chapter 5** simultaneously laid the cornerstone for **liberal limited government** (*natural rights curbing royal confiscation*) AND provided the ideological engine for **agrarian capitalism and settler colonialism** via **"possessive individualism"** and **"agricultural improvement."**',
           layer2_whyItMattersAndAnalogy:
@@ -349,6 +391,8 @@ const suite: CourseStudySuite = {
         'This unit examines the profound debate over **labor, distributive justice, the moral subject, and the priority of Right over Common Good** through **Karl Marx’s *Critique of the Gotha Programme*** (1875; Carver ed., pp. 208–226) and **Michael Sandel’s *Liberalism and the Limits of Justice*** (Ch. 1, *"Justice and the Moral Subject"*, 1998)—confronting *both* naive socialist slogans and John Rawls’s liberal **"unencumbered self."**',
       simpleIntro:
         'When we judge whether a society is fair, should we picture an isolated individual choosing rules alone, or recognize that we are born inside families, histories, and shared work? This unit stages two powerful challenges to standard liberal individualism. First, Karl Marx criticizes a popular socialist slogan—’equal right to the full fruits of labor’—showing why measuring unequal people by one identical ruler still creates unfairness, and sketching a higher stage: ’From each according to ability, to each according to need!’ Then Michael Sandel challenges John Rawls’s theory of justice, arguing humans are not free-floating ghosts detached from community ties.',
+      simpleIntroHi:
+        'जब हम तय करते हैं कि कोई समाज न्यायपूर्ण है या नहीं, तो क्या हमें ऐसे अकेले व्यक्तियों की कल्पना करनी चाहिए जो बिना किसी रिश्ते के नियम चुनते हैं, या यह मानना चाहिए कि हम परिवार, इतिहास और साझा काम के बीच जन्म लेते हैं? यह unit उदारवाद को दो बड़ी चुनौतियाँ देती है। पहले **Karl Marx** इस नारे को काटते हैं कि ’मजदूर को पूरी कमाई मिले’, दिखाते हुए कि एक जैसे पैमाने से अलग लोगों को नापना भी अन्याय है—और असल लक्ष्य है ’अपनी क्षमता के अनुसार काम, अपनी जरूरत के अनुसार मिलना’। फिर **Michael Sandel** John Rawls के **’unencumbered self’** पर सवाल उठाते हैं।',
       readingGuides: [
         {
           citation: 'Karl Marx — Critique of the Gotha Programme (Carver Ed., 1996, pp. 208–226)',
@@ -356,6 +400,10 @@ const suite: CourseStudySuite = {
             'Marx slams lazy slogans claiming ’workers should get 100% of what they produce,’ pointing out that society must first set aside funds for repairs, schools, healthcare, and people unable to work. He even critiques ’equal pay for equal work,’ because a healthy single worker and a parent with three sick kids still end up unequally off—leading to his famous ideal based on ability and genuine need.',
           deepInsight:
             'Marx dismantles Lassallean distributionism by insisting that nature alongside labor is the source of use-values, detailing necessary social deductions before distribution. Crucially, he distinguishes the first phase of communism (still marked by bourgeois ’equal right,’ applying an abstract measure to unequal individuals) from the higher phase transcending the narrow horizon of bourgeois right altogether.',
+          simpleTakeawayHi:
+            'Marx उन अधूरे समाजवादियों के नारों को तोड़ते हैं जो कहते हैं कि मजदूर को अपनी पैदावार का 100% हिस्सा मिलना चाहिए। वे याद दिलाते हैं कि पहले मशीनों की मरम्मत, स्कूलों, अस्पतालों और काम न कर पाने वालों के लिए हिस्सा अलग रखना पड़ता है। यहाँ तक कि ’बराबर काम के बराबर पैसे’ भी अधूरा है, क्योंकि एक अकेले स्वस्थ मजदूर और तीन बीमार बच्चों वाले पिता की जरूरतें बराबर नहीं होतीं।',
+          deepInsightHi:
+            'Marx Lassalle के distributionism को यह कहकर खारिज करते हैं कि श्रम के साथ **nature** भी use-values का उतना ही बड़ा स्रोत है, और वितरण से पहले अनिवार्य **social deductions** गिनाते हैं। सबसे अहम, वे **first phase of communism** (जो अभी भी बुर्जुआ **equal right** यानी असमान लोगों पर एक समान मापदंड से बंधा है) को **higher phase** से अलग करते हैं जो इस संकीर्ण दायरे से आगे जाता है।',
         },
         {
           citation: 'Michael Sandel — Liberalism and the Limits of Justice (Ch. 1, 1998)',
@@ -363,6 +411,10 @@ const suite: CourseStudySuite = {
             'John Rawls famously asked us to imagine designing a fair society behind a ’veil of ignorance,’ where we don’t know our talents, family, or values. Sandel pushes back: can a real person strip away every friendship, heritage, and moral commitment and still be you? He argues that picturing an ’unencumbered self’ misses how deep community attachments shape who we are.',
           deepInsight:
             'Sandel’s communitarian critique targets Rawlsian deontological liberalism’s priority of the right over the good and its underlying Kantian philosophical anthropology. By diagnosing Rawls’s subject as an ’unencumbered self’—antecedently individuated prior to its ends—Sandel argues that moral identity and civic obligations like solidarity depend on constitutive attachments liberalism cannot coherently theorize.',
+          simpleTakeawayHi:
+            'John Rawls ने हमें एक **’veil of ignorance’** के पीछे बैठकर न्याय के नियम बनाने को कहा था—जहाँ हमें अपनी जाति, परिवार, हुनर या जीवन मूल्य कुछ न पता हों। Sandel पूछते हैं: क्या कोई असली इंसान अपनी सारी दोस्ती, संस्कृति और नैतिक जुड़ावों को उतारकर भी वही इंसान बचा रह सकता है? वे दिखाते हैं कि ऐसा **’unencumbered self’** उन सामुदायिक रिश्तों को नहीं समझ सकता जो हमें सच में गढ़ते हैं।',
+          deepInsightHi:
+            'Sandel की **communitarian critique** Rawls के deontological liberalism—खासकर ’good’ के ऊपर ’right’ की प्राथमिकता और उसके पीछे की Kantian anthropology—को निशाना बनाती है। Rawls के विषय को पहले से अलग बने हुए **’unencumbered self’** के रूप में पकड़ते हुए Sandel तर्क देते हैं कि नैतिक पहचान और **solidarity** जैसे कर्तव्य उन्हीं गहरे **constitutive attachments** पर टिकते हैं जिन्हें उदारवाद समझ नहीं पाता।',
         },
       ],
       concepts: [
@@ -370,6 +422,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Marx: Critique of the Gotha Programme — Nature, Value & Necessary Deductions',
           tier: 'Basic',
+          simpleBasicsHi:
+            '**Critique of the Gotha Programme** में Marx पहले ही वाक्य से सुधार शुरू करते हैं: सारा धन केवल मेहनत से नहीं बनता—**Nature** भी उतनी ही जरूरी है, वरना बिना जमीन और औजारों के मजदूर भूखा मरेगा। साथ ही, कोई भी समाज पूरी कमाई (’undiminished proceeds’) नहीं बांट सकता: सोचिए अगर एक बेकरी सहकारी समिति सारी कमाई बांट दे, तो ओवन टूटने पर मरम्मत, आटे, स्कूल या बूढ़े-बीमार लोगों के लिए पैसा कहाँ से आएगा?',
+          simpleDeepHi:
+            'Section I (pp. 208–216) में Marx Lassalle के दोहरे भ्रम को तोड़ते हैं: पहला, श्रम को कोई ’अलौकिक शक्ति’ मानना पूंजीपतियों के नियंत्रण वाले प्राकृतिक संसाधनों को अनदेखा करना है। दूसरा, वितरण से पहले दो बड़े **social deductions** अनिवार्य हैं—आर्थिक (खराब मशीनें बदलना, विस्तार, आपदा फंड) और सामाजिक (प्रशासन, **schools, healthcare**, और असमर्थ लोगों की देखभाल)।',
           layer1_whatIsIt:
             'In his razor-sharp 1875 marginal notes (*"Critique of the Gotha Programme"*, Carver ed., pp. 208–226), Karl Marx tears apart the sloppy draft platform uniting German socialists around Ferdinand Lassalle’s slogans. Opening immediately on sentence one, Marx rejects **"Labor is the source of all wealth"**: **Nature is just as much the source of use-values** (raw soil, sunlight, minerals) as labor, which itself is simply a natural force! Equally, he explodes the naive demand for **"the undiminished proceeds of labor,"** proving any viable socialist society *must* deduct capital replacement, disaster insurance, schools, healthcare, and solidarity funds first.',
           layer2_whyItMattersAndAnalogy:
@@ -387,6 +443,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Marx’s Two Phases of Communist Society & Critique of "Equal Right"',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Marx पूंजीवाद के बाद के समाज के **दो चरण** बताते हैं। **पहले चरण** में सबको काम के घंटों के हिसाब से बराबर मिलता है—पर सोचिए, दो मजदूर 8 घंटे काम करके `₹1000` पाते हैं, लेकिन एक अविवाहित और सेहतमंद है जबकि दूसरे पर चार बीमार बच्चों का बोझ है! यानी बराबर का हक (**Equal Right**) असमान लोगों पर लागू होकर फिर से असमानता ही पैदा करता है। इसलिए **दूसरे चरण** में समाज इस संकीर्ण नियम से आगे बढ़कर **’From each according to ability, to each according to need!’** तक जाता है।',
+          simpleDeepHi:
+            '**Lower Phase** अभी भी पूंजीवादी समाज के जन्मजात निशानों (’birthmarks’) से जुड़ा रहता है क्योंकि यहाँ एक जैसा श्रम-पैमाना (**bourgeois equal right**) लागू होता है, जो स्वाभाविक शारीरिक अंतरों और पारिवारिक जिम्मेदारियों को नजरअंदाज करता है। **Higher Phase** तब आता है जब मानसिक और शारीरिक श्रम का फर्क मिट जाता है, काम बोझ के बजाय जीवन की पहली जरूरत (**prime want**) बन जाता है और समृद्धि के साथ आवश्यकतानुसार वितरण संभव होता है।',
           layer1_whatIsIt:
             'In the culminating philosophical passage of Section I (*Gotha Programme*), Marx constructs an astonishingly subtle critique of **egalitarian "Equal Right"** across **two historical phases of post-capitalist society**: in the **first (lower) phase**, emerging freshly stained from capitalist birthmarks, workers receive vouchers proportional to labor contributed (**equal standard of labor**)—which Marx exposes as still **bourgeois right** in essence because unequal people yield unequal well-being! Only in a **higher phase** does society cross *"the narrow horizon of bourgeois right"* to inscribe: **"From each according to his ability, to each according to his needs!"**',
           layer2_whyItMattersAndAnalogy:
@@ -404,6 +464,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Michael Sandel: Communitarian Critique of Rawls’s "Unencumbered Self" (Ch. 1)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Rawls का प्रसिद्ध वाक्य है: ’न्याय सामाजिक संस्थाओं का पहला गुण है’ (**Priority of Right over Good**)। लेकिन Sandel पूछते हैं कि अगर एक प्यार करने वाले परिवार में भी हर भाई-बहन हर वक्त कोर्ट के नियम गिनाकर ’50% सोफे का हक’ मांगने लगे, तो क्या वह परिवार खुशहाल होगा या वहां कोई रिश्ता टूट चुका है? Sandel कहते हैं कि Rawls का नियम मानता है कि इंसान अपने रिश्तों और मूल्यों से पहले ही अकेला बना हुआ (**unencumbered self**) है।',
+          simpleDeepHi:
+            'Sandel Chapter 1 में दिखाते हैं कि Rawls का subject पहले से तय **antecedently individuated** है—जिसके लिए उसके उद्देश्य और सामुदायिक लगाव बस पहने जाने वाले कपड़ों की तरह हैं जिन्हें वह कभी भी उतार सकता है। लेकिन कई नैतिक जिम्मेदारियाँ (जैसे परिवार, देश या दोस्ती के प्रति निष्ठा) हमारी पहचान का अंदरूनी हिस्सा (**constitutive commitments**) होती हैं, और हर जगह कड़क न्याय को सबसे ऊपर रखने से आत्मीयता व उदारता की जगह छिन जाती है।',
           layer1_whatIsIt:
             'In Chapter 1 (*"Justice and the Moral Subject"*) of *Liberalism and the Limits of Justice* (1998), communitarian philosopher Michael Sandel attacks the philosophical bedrock of twentieth-century deontological liberalism—specifically **John Rawls’s *A Theory of Justice*** (*Suggested Reading*). Rawls famously declares *"Justice is the first virtue of social institutions"* and argues **"the Right is prior to the Good"** (rights cannot be traded away for collective happiness). Sandel demonstrates that prioritizing Justice so absolutely presupposes an incoherent theory of personhood: an **"unencumbered self"** standing entirely detached from its deepest attachments, roles, and community goods!',
           layer2_whyItMattersAndAnalogy:
@@ -496,6 +560,8 @@ const suite: CourseStudySuite = {
         'This unit interrogates late-modern power, racialized abstraction, and structural marginalization via **three pathbreaking contemporary readings**: **Michel Foucault’s *"The Birth of Biopolitics"*** (1979 summary in Rabinow 1997, pp. 73–79—liberalism/neoliberalism as frugal *governmentality* and market *veridiction*), **Charles W. Mills’s *"Ideal Theory as Ideology"*** (*Hypatia* 2005, pp. 165–184—exposing Rawlsian abstraction over race and gender), and **Iris Marion Young’s *"Structural Injustice and the Politics of Difference"*** (2009, pp. 362–383).',
       simpleIntro:
         'Traditional political theories often imagine fair rules in an ideal world where everyone enters the room as equals. Yet look around real cities and clinics: why do market rules quietly steer how we see ourselves, why do polite ’ideal’ theories gloss over centuries of racial oppression, and why do people with disabilities or unpaid caregiving duties face unfair hurdles even when laws look neutral on paper? Here Michel Foucault shows how modern power manages populations through markets and health, Charles Mills exposes how ’ideal theory’ hides racial injustice, and Iris Marion Young argues for recognizing structural, group-based differences.',
+      simpleIntroHi:
+        'पुराने राजनीतिक सिद्धांत अक्सर एक ऐसी आदर्श दुनिया की कल्पना करते हैं जहाँ हर कोई बराबर खड़ा होकर नियम तय करता है। लेकिन असली शहरों और दफ्तरों में देखिए: बाजार के नियम हमारे जीने के तरीके को कैसे चलाते हैं, ’आदर्श न्याय’ की किताबें सदियों के नस्लीय अन्याय को क्यों अनदेखा कर देती हैं, और जब कानून कागज पर सबके लिए बराबर दिखता है तब भी दिव्यांग लोगों या देखभाल करने वालों के लिए रास्ते बंद क्यों मिलते हैं? यहाँ **Foucault**, **Charles Mills** और **Iris Marion Young** सत्ता और अन्याय के इन छिपे चेहरों को सामने लाते हैं।',
       readingGuides: [
         {
           citation: 'Michel Foucault — The Birth of Biopolitics (in Rabinow Ed., 1997, pp. 73–79)',
@@ -503,6 +569,10 @@ const suite: CourseStudySuite = {
             'Rather than asking simply whether liberalism gives us ’more freedom,’ Foucault treats it as a clever style of governing. Instead of a king shouting orders, modern society steers populations by watching birth rates, health, and especially market prices—turning the market into a judge of what counts as ’true’ or sensible policy, so governments manage lives while seeming to step back.',
           deepInsight:
             'In this 1979 Collège de France course summary, Foucault analyzes liberalism and neoliberalism not as timeless doctrines of liberty, but as historical arts of governmentality. He traces how political economy replaces juridical limits with the market as a site of veridiction (truth-production) and links these rationalities to biopolitics—the regulatory administration of population life.',
+          simpleTakeawayHi:
+            'यह पूछने के बजाय कि उदारवाद हमें ’ज्यादा आजादी’ देता है या नहीं, Foucault इसे **शासन करने की एक चतुर कला (governmentality)** की तरह देखते हैं। राजा की तरह हर बात पर हुक्म चलाने के बजाय, आधुनिक सरकारें जन्म दर, स्वास्थ्य और खासकर बाजार की कीमतों पर नजर रखकर लोगों को चलाती हैं—बाजार को यह तय करने वाला जज बना देती हैं कि कौन सी नीति ’सही’ है, ताकि पीछे हटने का दिखावा करते हुए भी जीवन पर पूरा काबू रहे।',
+          deepInsightHi:
+            '1979 के इस Collège de France सारांश में Foucault liberalism और neoliberalism को आज़ादी के शाश्वत सिद्धांतों के बजाय **arts of governmentality** के ऐतिहासिक रूप की तरह पढ़ते हैं। वे दिखाते हैं कि कैसे political economy ने कानूनी सीमाओं की जगह बाजार को **site of veridiction** (सत्य तय करने की जगह) बना दिया, और यही सोच आगे **biopolitics**—यानी पूरी आबादी के जीवन और सेहत के प्रबंधन—से जुड़ती है।',
         },
         {
           citation: 'Charles W. Mills — ’Ideal Theory as Ideology’ (Hypatia, 2005, pp. 165–184)',
@@ -510,6 +580,10 @@ const suite: CourseStudySuite = {
             'Imagine writing a guidebook for fair driving while pretending potholes, broken traffic lights, and reckless drivers don’t exist! Mills argues mainstream political philosophy does something similar: by focusing almost entirely on ’ideal’ societies, it ignores real histories of racism and patriarchy, quietly functioning as an ideology that protects privileged groups from fixing concrete injustices.',
           deepInsight:
             'Mills distinguishes legitimate abstraction from idealization—counterfactually assuming ideal capacities, absence of historical oppression, and strict compliance. He demonstrates how non-ideal theory is epistemologically and normatively indispensable for diagnosing white supremacy and patriarchy, arguing that Rawlsian ideal theory systematically sidelines rectificatory justice and naturalizes privileged social perspectives.',
+          simpleTakeawayHi:
+            'सोचिए कोई शहर में सही गाड़ी चलाने की ऐसी गाइडबुक लिखे जिसमें मान लिया जाए कि सड़क पर न कोई गड्ढा है, न टूटी लाइट और न कोई लापरवाह ड्राइवर! Charles Mills कहते हैं कि मुख्यधारा की political philosophy भी यही करती है: सिर्फ ’आदर्श’ समाजों की बात करके वह नस्लवाद और पितृसत्ता के असली इतिहास को दबा देती है, और अनजाने में एक ऐसी **ideology** बन जाती है जो ताकतवर लोगों को असली अन्याय सुधारने से बचाती है।',
+          deepInsightHi:
+            'Mills सही **abstraction** और खतरनाक **idealization** (जिसमें ऐतिहासिक उत्पीड़न की अनुपस्थिति और नियमों का पूरा पालन मान लिया जाता है) के बीच साफ लकीर खींचते हैं। वे साबित करते हैं कि white supremacy और patriarchy को समझने के लिए **non-ideal theory** जरूरी है, क्योंकि Rawlsian ideal theory सुधार और क्षतिपूर्ति के न्याय को हाशिये पर डालकर विशेषाधिकार प्राप्त नजरिए को सामान्य मान लेती है।',
         },
         {
           citation: 'Iris Marion Young — ’Structural Injustice and the Politics of Difference’ (2009, pp. 362–383)',
@@ -517,6 +591,10 @@ const suite: CourseStudySuite = {
             'Sometimes unfairness happens not because one villain broke a rule, but because housing costs, transit routes, and job norms stack up against certain groups—that is structural injustice. Young argues that pretending everyone is identical (’colorblind’ or ’gender-blind’) often worsens these gaps; genuine fairness requires noticing how people sit in different social positions and giving them real voice.',
           deepInsight:
             'Young differentiates two paradigms: the politics of positional difference (focusing on structural inequality tied to disability, gender, and the racialized division of labor) versus the politics of cultural difference (typified by Kymlicka’s liberal multiculturalism). Rejecting assimilationist ’difference-blind’ neutrality, she shows how group-conscious remedies address institutionalized norms that systematically disadvantage non-dominant bodies and roles.',
+          simpleTakeawayHi:
+            'कई बार अन्याय किसी एक बुरे आदमी के नियम तोड़ने से नहीं होता, बल्कि शहर की महंगी रिहायश, सीढ़ियों वाली इमारतें और नौकरी के पुराने नियम मिलकर कुछ समूहों के खिलाफ खड़े हो जाते हैं—यही **structural injustice** है। Young कहती हैं कि ’हम रंग या लिंग नहीं देखते’ वाला रवैया अक्सर खाई को और गहरा करता है; असली बराबरी के लिए हमें लोगों की अलग सामाजिक स्थिति (**positional difference**) को समझकर उन्हें असली मौका देना होगा।',
+          deepInsightHi:
+            'Young दो मॉडलों में फर्क करती हैं: **politics of positional difference** (जो दिव्यांगता, जेंडर और नस्लीय श्रम-विभाजन से जुड़ी संरचनात्मक असमानता देखती है) बनाम **politics of cultural difference** (जैसे Kymlicka का उदारवादी बहुसंस्कृतिवाद)। वे **difference-blind** समावेश को खारिज करके दिखाती हैं कि कैसे समूह-केंद्रित नीतियां ही संस्थागत मानकों से पैदा होने वाले नुकसान को ठीक कर सकती हैं।',
         },
       ],
       concepts: [
@@ -524,6 +602,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Foucault: Liberalism as Governmentality, Market Veridiction & Biopolitics (1979)',
           tier: 'Basic',
+          simpleBasicsHi:
+            '1979 में **Michel Foucault** liberalism को सिर्फ किताबों में लिखे अधिकारों या आर्थिक नियमों के बजाय **’कम से कम शासन करने की कला’ (frugal governmentality)** के रूप में देखते हैं। पहले के राजा हर अनाज की कीमत खुद तय करते थे, पर 18वीं सदी के उदारवाद ने बाजार को एक ऐसी कसौटी (**site of veridiction**) बना दिया जो सरकार को बताती है कि वह ’बहुत ज्यादा शासन’ तो नहीं कर रही—और इसी फ्रेम में पूरी आबादी की सेहत व जीवन संभालने वाली **Biopolitics** पैदा होती है।',
+          simpleDeepHi:
+            'Foucault (1997, pp. 73–79) ’State’ या ’Society’ जैसे बड़े नामों से शुरू करने के बजाय **methodological nominalism** अपनाते हैं और देखते हैं कि शासन की असली प्रथाएं कैसे काम करती हैं। जब बाजार सच का पैमाना बन जाता है, तो जीवन की सुरक्षा, जन्म-मृत्यु और नस्ल से जुड़े मुद्दे **biopolitics** का हिस्सा बनकर आबादी को बिना सीधे डंडे के लगातार नियमित करते रहते हैं।',
           layer1_whatIsIt:
             'In his 1979 Collège de France course summary *"The Birth of Biopolitics"* (*Ethics, Subjectivity and Truth*, Rabinow Ed. 1997, pp. 73–79), Michel Foucault refuses to read **Liberalism** merely as an economic textbook theory (`Adam Smith`) or a legal doctrine about individual rights (`Locke`). Instead, he diagnoses liberalism—and later twentieth-century German **ordoliberalism** and American **neoliberalism**—as a radical **"art of governing" (*governmentality*)** built around the permanent suspicion: **"One always governs too much"** (*frugal government*), installing **the competitive Market as a privileged site of *veridiction* (truth-telling)** alongside **biopolitical population management**.',
           layer2_whyItMattersAndAnalogy:
@@ -541,6 +623,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Charles W. Mills: "Ideal Theory as Ideology" (Hypatia 2005)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'मान लीजिए एक बाढ़ से टूटे हुए, सीलन भरे घर की मरम्मत के लिए आपने आर्किटेक्ट बुलाया, और वह तीस साल तक किसी बादल पर बने कांच के महल का नक्शा बनाता रहे! **Charles Mills** यही आरोप John Rawls से प्रभावित **Ideal Theory** पर लगाते हैं: अच्छी नैतिक कसौटी (**Ideal-as-Norm**) होना जरूरी है, पर असली दुनिया के नस्लवाद, लिंगभेद और गुलामी को भूलकर ’बिल्कुल साफ समाज’ (**Ideal-as-Idealized-Model**) की कल्पना करना एक **ideology** बन जाता है जो असली बदलाव टालती है।',
+          simpleDeepHi:
+            'Mills (2005) **Ideal Theory** की छह बड़ी कमियाँ दिखाते हैं—जैसे यह मान लेना कि सभी की क्षमताएं बराबर हैं, किसी ऐतिहासिक अन्याय का कोई असर नहीं है, परिवार व सामाजिक संस्थाएं आदर्श हैं, और सभी लोग नियमों का पालन करते हैं। इससे न केवल **rectificatory justice** गायब हो जाती है, बल्कि कमज़ोर लोगों की निर्भरता और सफेद/पुरुष वर्चस्व का सच भी अदृश्य हो जाता है—जिसका इलाज केवल **Non-Ideal Theory** है।',
           layer1_whatIsIt:
             'In *"Ideal Theory as Ideology"* (*Hypatia* 20(3), 2005, pp. 165–184), Charles W. Mills mounts a scorching **non-ideal theory challenge** to post-1971 analytic political philosophy dominated by **John Rawls’s *A Theory of Justice***. Ideal theory invents imaginary perfectly compliant worlds (*zero racism, zero patriarchy, zero colonial theft*) before addressing real injustice. Drawing on **feminism, Marxism, and critical philosophy of race**, Mills proves that **ideal theory is NOT merely harmless simplification—it functions functionally as *class, race, and gender Ideology*** erasing real subordination!',
           layer2_whyItMattersAndAnalogy:
@@ -558,6 +644,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Iris Marion Young: Structural Injustice & the Politics of Positional Difference (2009)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'भेदभाव के दो रूप देखिए: पहला, दरवाजे पर बोर्ड लगा देना कि ’फलां समूह अंदर नहीं आ सकता’ (सीधी नफरत); दूसरा, हर सरकारी दफ्तर में सिर्फ संकरी सीढ़ियाँ बनाना और कोई रैंप न रखना—इसमें किसी एक का बुरा इरादा नहीं, पर व्हीलचेयर वाले व्यक्ति के लिए पूरा सिस्टम बंद है! **Iris Marion Young** इसी को **Structural Injustice** कहती हैं और **’difference-blind’** समानता के बजाय **politics of positional difference** की वकालत करती हैं।',
+          simpleDeepHi:
+            'Young (2009) दिखाती हैं कि **structural injustice** कानूनों, शहरों के नक्शों, श्रम के विभाजन और अनजाने पूर्वाग्रहों के मिल जाने से पैदा होता है। वे इसे सांस्कृतिक पहचान (**cultural difference**, जैसे भाषा या धर्म) की बहस से आगे ले जाती हैं ताकि **disability, gender care-labor** और नस्लीय विभाजन जैसी **positional** स्थितियों में सम्मान (**recognition**) और संसाधनों का बंटवारा (**redistribution**) एक साथ मिल सके।',
           layer1_whatIsIt:
             'In *"Structural Injustice and the Politics of Difference"* (2009, pp. 362–383), **Iris Marion Young** rejects the standard liberal **"politics of difference-blind assimilation"** (assuming equal justice simply means erasing group identity into neutral citizens), proposing instead a **politics of positional difference** anchored in **structural injustice**—contrasting it subtly with Charles Taylor’s *"politics of cultural recognition"* AND engaging Nancy Fraser’s critique (**Suggested Reading**).',
           layer2_whyItMattersAndAnalogy:

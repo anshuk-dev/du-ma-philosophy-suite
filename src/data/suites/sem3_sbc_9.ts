@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Everyone wants to be happy, yet chasing "feeling good" all the time often leaves us tired or disappointed. This practical, cross-cultural course asks what genuine happiness really is—and how to build it thoughtfully. In Unit 1, we compare ancient Greek thinkers like Aristotle and Epicurus, John Stuart Mill’s higher and lower pleasures, and rich Eastern wisdom from the Bhagavad Gītā, Buddhist meditation, and Daoist effortless flow (wu wei). In Unit 2, we test happiness with modern science and art: exploring Martin Seligman’s well-being pillars, asking whether questionnaires can truly measure joy or if we sometimes misread our own moods, and practicing classical Indian aesthetics of laughter alongside mindful breathing.',
+    simpleOverviewHi:
+      'खुश तो हर कोई रहना चाहता है, लेकिन हर समय सिर्फ ’अच्छा महसूस करने’ की दौड़ हमें अक्सर थका देती है या निराश छोड़ जाती है। यह व्यावहारिक और cross-cultural course पूछता है कि सच्ची खुशी असल में क्या है—और इसे सोच-समझकर कैसे गढ़ा जाए। Unit 1 में हम प्राचीन यूनान के Aristotle और Epicurus, J. S. Mill के ऊंचे व निचले सुखों की तुलना करते हैं, और फिर पूर्वी ज्ञान—Bhagavad Gītā, बौद्ध ध्यान और Daoist सहज प्रवाह (wu wei)—की ओर मुड़ते हैं। Unit 2 में हम खुशी को आधुनिक विज्ञान और कला की कसौटी पर परखते हैं: Martin Seligman के PERMA स्तंभ, Erik Angner व Daniel Haybron के मापन व आत्म-भ्रम के सवाल, और अंत में भरत मुनि के Nāṭyaśāstra के रस-हास्य व Glen Schneider के सहज सांस-ध्यान का अभ्यास।',
     whatIsIt:
       '**On Happiness (`DU SBC 9`, 2 Credits, New in NEP 2025–26)** is an interdisciplinary, cross-cultural, and experiential inquiry into what makes a human life genuinely flourish. Moving seamlessly from classical normative ethics to contemporary empirical science and contemplative praxis, the course stages a dialogue between **Western theories of flourishing and pleasure** (**Aristotle**, **Epicurus**, and **J. S. Mill**, examined via **Diana Lobel 2017**—listed in the syllabus PDF under the clerical typo *“Diana Lobe”*—**Christoph Schmidt-Petri 2003**, and **Julia Annas 1993**), **Eastern contemplative traditions** (the *Bhagavad Gītā*’s three *guṇa*-modes of pleasure and *brahma-saṃsparśa* via **Swāmī Raṅganāthānanda 2001**, the Buddhist *Bahuvedanīya Sutta* [*MN* 59] via **Bhikkhu Sujato**, and Daoist *wu wei* via **Lobel 2017 Ch. 4**), **positive psychology and affective epistemology** (**Martin Seligman 2018**, **Erik Angner 2013**, **Daniel M. Haybron 2007**, and **Daniel Kahneman 1999**), and **embodied aesthetic and meditative practice** (Bharata’s *Nāṭyaśāstra* Ch. 6 on *Rasas* and six varieties of *Hāsya* via **Manmohan Ghosh 2016**, alongside **Glen Schneider 2009** on breath-anchored mindfulness and *sevā*).',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines **Western conceptions of happiness**—**Aristotle** (*eudaimonia* as engaged virtuous activity), **Epicurus** (*ataraxia* and *aponia*), and **J. S. Mill** (qualitative vs. quantitative hedonism)—alongside **Eastern conceptions**—the **Bhagavad Gītā** (`5.21–24`, `6.21–23`, `18.26–40` on three *guṇa* pleasures and *ānanda*), the **Buddhist *Bahuvedanīya Sutta*** (*MN* 59 on meditative *sukha* up to Nibbānic cessation), and **Daoist *wu wei*** (attentive awareness and effortless ease of action).',
       simpleIntro:
         'Is happiness simply eating your favorite dessert and avoiding pain, or is it living purposefully—even when life feels challenging? This unit puts East and West into lively conversation. We begin with Diana Lobel and Christoph Schmidt-Petri examining Aristotle’s idea of flourishing through virtue (eudaimonia), Epicurus’s quiet peace of mind (ataraxia), and Mill’s puzzle over why poetry beats simple bodily thrills. Then we journey eastward: the Bhagavad Gītā’s three grades of joy leading to deep inner peace (ānanda), the Buddha’s ladder of subtler happiness beyond sensory cravings, and Daoism’s art of flowing effortlessly with life.',
+      simpleIntroHi:
+        'क्या खुशी का मतलब सिर्फ मनपसंद मिठाई खाना और दर्द से बचना है, या जीवन में सार्थक रूप से खिलना—भले ही रास्ता चुनौतीपूर्ण क्यों न हो? यह unit पूर्व और पश्चिम को एक जीवंत बातचीत में लाती है। पहले Diana Lobel और Christoph Schmidt-Petri हमें Aristotle की गुणों वाली परिपूर्णता (eudaimonia), Epicurus के शांत मन (ataraxia) और Mill के ऊंचे बनाम निचले सुखों की पहेली से मिलवाते हैं। फिर हम पूर्व की ओर चलते हैं: Bhagavad Gītā के तीन तरह के सुख और अंदरूनी ānanda, बुद्ध द्वारा बताई गई ध्यान से मिलने वाली सूक्ष्म शांति की सीढ़ियां, और Daoism की बिना जोर-जबरदस्ती के जीवन के साथ बहने की कला।',
       readingGuides: [
         {
           citation: 'Diana Lobel (2017) — Philosophies of Happiness (Chs. 1–2)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Lobel introduces two classic Greek blueprints for a good life. For Aristotle, happiness isn’t a passive mood—it’s actively using your best strengths, friendships, and character over a whole lifetime. For Epicurus, it’s learning to want less: enjoying simple food, calm friends, and freedom from needless fear (ataraxia).',
           deepInsight:
             'Lobel contrasts Aristotelian eudaimonia—an objective, activity-based flourishing requiring virtue (aretē), practical wisdom (phronēsis), and favorable circumstances—with Epicurean ataraxia, a tranquil hedonic minimalism grounded in distinguishing natural-necessary desires from vain ambitions. Together they frame the foundational Western debate between excellence-centered perfectionism and serenity-centered hedonism.',
+          simpleTakeawayHi:
+            'Lobel अच्छे जीवन के दो प्रसिद्ध यूनानी नक्शे दिखाती हैं। Aristotle के लिए खुशी कोई सुस्त मूड नहीं, बल्कि पूरी जिंदगी अपनी सबसे अच्छी क्षमताओं, दोस्ती और गुणों का सक्रिय इस्तेमाल करना है। वहीं Epicurus के लिए खुशी कम चाहने की कला है: सादा भोजन, शांत दोस्त और बेवजह के डर से आजादी (ataraxia)।',
+          deepInsightHi:
+            'Lobel अरस्तू की eudaimonia—जो virtue (aretē), practical wisdom (phronēsis) और अनुकूल परिस्थितियों की मांग करने वाली सक्रिय उत्कृष्टता है—की तुलना Epicurus की ataraxia से करती हैं, जो प्राकृतिक-जरूरी इच्छाओं को व्यर्थ महत्वाकांक्षाओं से अलग करने वाला शांत hedonic minimalism है। दोनों मिलकर उत्कृष्टता बनाम मानसिक शांति की पश्चिमी बहस की नींव रखते हैं।',
         },
         {
           citation: 'C. Schmidt-Petri (2003) — Mill on Quality and Quantity',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'John Stuart Mill famously claimed that reading Shakespeare beats eating junk food, no matter how much junk food you eat—because some pleasures have higher "quality." Schmidt-Petri takes a critical look at Mill’s claim, asking whether human choices truly back up the idea that "higher" mental pleasures always outweigh physical ones.',
           deepInsight:
             'Schmidt-Petri challenges the standard "lexical superiority" reading of Mill’s qualitative hedonism—the claim that any amount of a higher pleasure outweighs any amount of a lower one. Through close textual and decision-theoretic scrutiny of competent judges’ preferences, he questions whether Mill commits to strict lexical priority or a more nuanced weighting model.',
+          simpleTakeawayHi:
+            'John Stuart Mill ने कहा था कि Shakespeare पढ़ना ढेर सारे जंक फूड खाने से बेहतर है, क्योंकि कुछ सुखों की ’quality’ ऊंची होती है। Schmidt-Petri Mill के इस दावे की बारीकी से जांच करते हैं और पूछते हैं कि क्या इंसानी चुनाव सचमुच यह साबित करते हैं कि मानसिक सुख हमेशा शारीरिक सुख पर भारी पड़ते हैं।',
+          deepInsightHi:
+            'Schmidt-Petri Mill के qualitative hedonism की आम ’lexical superiority’ व्याख्या—कि किसी भी ऊंचे सुख की थोड़ी सी मात्रा भी निचले सुख की अनंत मात्रा से बढ़कर होती है—को चुनौती देते हैं। योग्य निर्णायकों (competent judges) की पसंद का बारीक विश्लेषण करके वे दिखाते हैं कि Mill कठोर lexical प्राथमिकता के बजाय शायद ज्यादा सूक्ष्म तुलना कर रहे थे।',
         },
         {
           citation: 'Syllabus Section B: Eastern Conceptions of Happiness (Overview)',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'Moving from Greece and Britain to India and China changes the big question: instead of just collecting pleasant feelings, Eastern traditions ask how our restless desires create suffering in the first place. Across Hindu, Buddhist, and Daoist paths, lasting joy grows from inner steadiness, awareness, and harmony rather than chasing external thrills.',
           deepInsight:
             'Section B transitions from Western normative hedonism and civic eudaimonism to soteriological and contemplative models of flourishing. Across the Bhagavad Gītā, early Buddhism, and classical Daoism, happiness is systematically decoupled from egoistic craving and re-anchored in self-mastery, cognitive clarity, and non-coercive alignment with cosmic or psychological reality.',
+          simpleTakeawayHi:
+            'यूनान और ब्रिटेन से भारत और चीन आते ही मुख्य सवाल बदल जाता है: सिर्फ सुखद भावनाएं इकट्ठा करने के बजाय पूर्वी परंपराएं पूछती हैं कि हमारी बेचैन इच्छाएं ही दुख क्यों पैदा करती हैं। हिंदू, बौद्ध और ताओवादी रास्तों में स्थायी खुशी बाहरी मजे के पीछे भागने से नहीं, बल्कि अंदरूनी स्थिरता, जागरूकता और तालमेल से पैदा होती है।',
+          deepInsightHi:
+            'Section B पश्चिमी hedonism और नागरिक कल्याणवाद से आगे बढ़कर आत्म-मुक्ति और चिंतनशील विकास के मॉडलों की ओर मुड़ता है। Bhagavad Gītā, प्रारंभिक बौद्ध धर्म और शास्त्रीय ताओवाद—इन तीनों में खुशी को अहंकारपूर्ण लालसा से अलग करके आत्म-संयम, स्पष्ट दृष्टि और वास्तविकता के साथ सहज तालमेल पर टिकाया जाता है।',
         },
         {
           citation: 'Topic 1: Bhagavad Gītā — Three Modes of Pleasure and Ānanda',
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
             'The Bhagavad Gītā notices that not all happiness feels the same afterward. Quick thrills from greed or addiction leave a bitter hangover; flashy status feels tiring; while steady, honest discipline feels tough at first yet blooms into lasting peace—pointing toward ānanda, a deep joy that doesn’t depend on outer luck.',
           deepInsight:
             'This topic maps the Gītā’s psychological taxonomy of sukha (pleasure) across the three guṇas (qualities of nature)—tamas (deluded inertia), rajas (restless sensory craving), and sattva (lucid harmony)—culminating in transcendent ānanda (bliss) realized when a yogī remains steady beyond external sensory contact.',
+          simpleTakeawayHi:
+            'Bhagavad Gītā ध्यान दिलाती है कि हर खुशी बाद में एक जैसा असर नहीं छोड़ती। लालच या आलस्य से मिलने वाला नशा कड़वा अंजाम देता है और दिखावे की चमक थका देती है, जबकि ईमानदार अनुशासन शुरू में कठिन लगकर भी आखिर में गहरी शांति देता है—जो हमें ऐसे ānanda की ओर ले जाता है जो बाहरी किस्मत का मोहताज नहीं।',
+          deepInsightHi:
+            'यह विषय गीता में बताए गए तीन गुणों—tamas (मोहपूर्ण जड़ता), rajas (अशांत इंद्रिय लालसा) और sattva (निर्मल सामंजस्य)—के आधार पर sukha की मनोवैज्ञानिक श्रेणियां बनाता है, जो आखिर में बाहरी इंद्रिय संपर्क से परे स्थिर योगी के असीम ānanda तक पहुंचता है।',
         },
         {
           citation: 'Topic 2: Buddhist Approaches — Suffering, Meditation, and Nirvāṇa',
@@ -97,6 +117,10 @@ const suite: CourseStudySuite = {
             'Buddhism starts with an honest diagnosis: chasing pleasure and pushing away pain keeps us stressed (dukkha). Yet instead of rejecting joy, Buddhist meditation trains the mind to enjoy calmer, cleaner states of contentment—moving from sensory comfort toward deep stillness and ultimately nirvāṇa, complete freedom from craving and fear.',
           deepInsight:
             'Buddhist ethics reframes happiness through the Four Noble Truths: diagnosing craving-rooted dukkha (unsatisfactoriness) while cultivating progressive meditative sukha (wholesome joy across jhāna absorptions). Rather than mere world-denial, contemplative refinement systematically weakens attachment until unconditioned nibbāna (nirvāṇa) extinguishes greed, hatred, and delusion.',
+          simpleTakeawayHi:
+            'बौद्ध धर्म एक ईमानदार पहचान से शुरू होता है: सुख के पीछे भागना और दर्द को धकेलना हमें हमेशा तनाव (dukkha) में रखता है। लेकिन यह खुशी को नकारने के बजाय मन को शांत और साफ संतोष का स्वाद लेना सिखाता है—जो इंद्रियों के आराम से ऊपर उठकर गहरे ध्यान और आखिर में हर डर व लालसा से आजादी (nirvāṇa) तक पहुंचता है।',
+          deepInsightHi:
+            'बौद्ध नैतिकता Four Noble Truths के जरिए खुशी को नया रूप देती है: लालसा से जन्मे dukkha की पहचान करते हुए ध्यान (jhāna) के क्रमिक और स्वस्थ sukha को विकसित करना। दुनिया से भागने के बजाय चिंतन का यह अभ्यास धीरे-धीरे लगाव को कमजोर करता है, जब तक कि परम nibbāna (nirvāṇa) लोभ, द्वेष और मोह को शांत न कर दे।',
         },
         {
           citation: 'Topic 3: Daoism — Attentive Awareness and Effortless Action (Wu Wei)',
@@ -104,6 +128,10 @@ const suite: CourseStudySuite = {
             'Think of a skilled swimmer riding an ocean wave instead of thrashing against it, or a cook slicing effortlessly without forcing the knife. Daoism calls this wu wei—"effortless action." Happiness comes not from micromanaging every outcome, but from slowing down, noticing the rhythm of things, and moving smoothly with reality.',
           deepInsight:
             'Classical Daoism (Laozi and Zhuangzi) locates flourishing in wu wei—not passive laziness, but non-coercive, attentively responsive agency aligned with the Dao (natural way). By dropping rigid egoistic striving and over-intellectualization, one attains ziran (spontaneous naturalness) and supple ease amid constant change.',
+          simpleTakeawayHi:
+            'सोचिए एक कुशल तैराक की जो लहरों से लड़ने के बजाय लहर की चाल पर तैरता है, या एक रसोइए की जिसका चाकू बिना जोर लगाए आसानी से चलता है। ताओवाद इसे ’wu wei’ या सहज कर्म कहता है। खुशी हर चीज को जबरदस्ती काबू करने से नहीं, बल्कि थोड़ा रुककर चीजों की लय समझने और वास्तविकता के साथ बहने से मिलती है।',
+          deepInsightHi:
+            'शास्त्रीय ताओवाद (Laozi और Zhuangzi) समृद्धि और आनंद को wu wei में देखता है—जिसका अर्थ आलस्य नहीं, बल्कि Dao (प्राकृतिक मार्ग) के अनुरूप बिना जोर-जबरदस्ती वाली सजग सक्रियता है। अड़ियल अहंकार और ज्यादा बौद्धिक उलझन छोड़कर इंसान बदलावों के बीच भी सहज स्वाभाविकता (ziran) पा लेता है।',
         },
         {
           citation: 'Eastern Conceptions — Essential Readings Overview',
@@ -111,6 +139,10 @@ const suite: CourseStudySuite = {
             'These three readings bring Eastern ideas off the chalkboard and into real practice. Swāmi Ranganāthānanda walks verse-by-verse through the Gītā’s guide to steady inner joy; Bhikkhu Sujato’s translation records the Buddha ranking ten levels of happiness; and Diana Lobel illuminates Daoist calm through everyday stories of craft and flow.',
           deepInsight:
             'Taken together, these essential texts pair primary scriptural commentary with comparative philosophical synthesis. Ranganāthānanda’s Vedāntic exegesis, Sujato’s canonical translation of MN 59, and Lobel’s cross-cultural chapter allow students to trace textual arguments directly from Sanskrit and Pali sources into contemporary comparative ethics of well-being.',
+          simpleTakeawayHi:
+            'ये तीन जरूरी पाठ पूर्वी विचारों को किताब से उतारकर सीधे अभ्यास में लाते हैं। स्वामी रंगनाथानंद गीता के श्लोकों से स्थिर आंतरिक आनंद समझाते हैं, भिक्खु सुजातो का अनुवाद बुद्ध द्वारा बताई गई खुशी की दस सीढ़ियां दिखाता है, और Diana Lobel कारीगरी व सहज प्रवाह की कहानियों से ताओवाद की शांति को जीवंत बनाती हैं।',
+          deepInsightHi:
+            'एक साथ पढ़ने पर ये तीनों पाठ मूल ग्रंथों की टीका और तुलनात्मक दार्शनिक मेल का सुंदर रूप देते हैं। रंगनाथानंद का वेदांतिक भाष्य, सुजातो का MN 59 अनुवाद और Lobel का तुलनात्मक अध्याय विद्यार्थियों को संस्कृत व पालि स्रोतों से सीधे समकालीन कल्याण-दर्शन तक ले जाते हैं।',
         },
         {
           citation: 'Swāmi Ranganāthānanda (2001) — Bhagavad Gītā Commentaries (5.21–24, 6.21–23, 18.26–40)',
@@ -118,6 +150,10 @@ const suite: CourseStudySuite = {
             'Ranganāthānanda explains the Gītā’s three-tier test for everyday pleasures. Sensory highs (rājasic) look sweet like nectar at first and turn sour later; lazy, escapist habits (tāmasic) cloud the mind from start to finish; while healthy, disciplined growth (sāttvic) feels demanding like bitter medicine at first, yet yields deep, unshakable peace.',
           deepInsight:
             'Commenting on Gītā chapters 5, 6, and 18, Ranganāthānanda interprets inner yogic joy (ātmānanda) as independent of external stimulus-response loops. He links the three-guṇa classification of action, intellect, and happiness to practical character formation—showing how disciplined mastery over rajas and tamas matures into serene sattva and liberated self-contentment.',
+          simpleTakeawayHi:
+            'रंगनाथानंद गीता के तीन स्तरों की कसौटी से रोजमर्रा के सुखों को परखते हैं। इंद्रियों के तेज मजे (rājasic) शुरू में अमृत जैसे लगकर बाद में जहर बन जाते हैं; आलसी और पलायनवादी आदतें (tāmasic) शुरू से अंत तक मन को धुंधला रखती हैं; जबकि सही अनुशासन (sāttvic) शुरू में कड़वी दवा जैसा लगकर भी आखिर में अटूट शांति देता है।',
+          deepInsightHi:
+            'गीता के अध्याय 5, 6 और 18 पर टिप्पणी करते हुए रंगनाथानंद आंतरिक योगिक आनंद (ātmānanda) को बाहरी उत्तेजना के चक्र से स्वतंत्र बताते हैं। वे कर्म, बुद्धि और सुख के त्रिगुणात्मक विभाजन को चरित्र निर्माण से जोड़ते हैं—दिखाते हुए कि rajas और tamas पर काबू पाकर ही शांत sattva और आत्म-संतोष पकता है।',
         },
         {
           citation: 'Bhikkhu Sujato (trans.) — Bahuvedanīya Sutta (Majjhima Nikāya 59)',
@@ -125,6 +161,10 @@ const suite: CourseStudySuite = {
             'In this lively Pali discourse, two thinkers argue over how many kinds of feelings exist before asking the Buddha to settle it. The Buddha politely turns the debate into a ladder of joy: bodily comforts are real, yet the quiet bliss of deep meditation—and letting go of craving altogether—rises far higher.',
           deepInsight:
             'Majjhima Nikāya 59 (translated by Sujato) resolves a taxonomic dispute by ranking affective states along a contemplative hierarchy. Moving from the five sensory pleasures through the four jhānas (meditative absorptions), the four formless attainments, and cessation of perception and feeling, the Buddha establishes an experiential scale correlating mental liberation with ever-subtler sukha.',
+          simpleTakeawayHi:
+            'इस जीवंत पालि संवाद में दो लोग बहस करते हैं कि भावनाएं कितने तरह की होती हैं और फैसला करने के लिए बुद्ध के पास जाते हैं। बुद्ध बड़े सलीके से उस बहस को खुशी की एक सीढ़ी में बदल देते हैं: शरीर के सुख असली हैं, पर गहरे ध्यान का शांत आनंद—और लालसा को पूरी तरह छोड़ देना—उनसे कहीं ज्यादा ऊंचा है।',
+          deepInsightHi:
+            'Majjhima Nikāya 59 (सुजातो द्वारा अनूदित) एक श्रेणी विवाद को सुलझाते हुए भावनात्मक अवस्थाओं को ध्यान की ऊंचाई के क्रम में सजाता है। पांच इंद्रिय सुखों से शुरू होकर चार jhāna, चार अरूप अवस्थाओं और संज्ञा-वेदना निरोध तक जाते हुए बुद्ध दिखाते हैं कि जैसे-जैसे मन की मुक्ति गहरी होती है, sukha और सूक्ष्म व श्रेष्ठ होता जाता है।',
         },
         {
           citation: 'Diana Lobel (2017) — Philosophies of Happiness (Ch. 4: Daoism)',
@@ -132,6 +172,10 @@ const suite: CourseStudySuite = {
             'Lobel brings Daoist wisdom alive using Zhuangzi’s memorable characters, like Cook Ding, whose knife stays sharp for nineteen years because he glides cleanly through natural spaces instead of hacking through bone. Real joy arrives when forced anxiety fades and you move in playful, attentive harmony with what is right before you.',
           deepInsight:
             'Lobel’s fourth chapter examines Daoist quietism and skillful spontaneity (wu wei) in the Daodejing and Zhuangzi. By contrasting Confucian ritual cultivation with Zhuangzi’s flexible "fasting of the mind," she demonstrates how loosening rigid conceptual categories fosters resilient adaptability and effortless ease amid uncertainty and loss.',
+          simpleTakeawayHi:
+            'Lobel झ्वांगज़ी के यादगार पात्रों से ताओवाद को जिंदा कर देती हैं—जैसे बावर्ची डिंग, जिसका चाकू उन्नीस साल बाद भी धारदार है क्योंकि वह हड्डियों पर जोर आजमाने के बजाय स्वाभाविक खाली जगहों से फिसलता है। सच्ची खुशी तब आती है जब जबरदस्ती की चिंता मिटे और आप सामने मौजूद पल के साथ खेलते हुए लय में चलें।',
+          deepInsightHi:
+            'Lobel का चौथा अध्याय Daodejing और Zhuangzi में ताओवादी शांति और कुशल सहजता (wu wei) की जांच करता है। कन्फ्यूशियस के नियमबद्ध संस्कारों की तुलना में झ्वांगज़ी के ’मन के उपवास’ (fasting of the mind) को रखकर वे दिखाती हैं कि कठोर वैचारिक खांचों को ढीला करने से अनिश्चितता के बीच भी लचीलापन और सहज आनंद आता है।',
         },
       ],
       concepts: [
@@ -139,6 +183,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Aristotle’s Eudaimonia vs. Epicurus’s Ataraxia: Activity vs. Tranquil Pleasure',
           tier: 'Basic',
+          simpleBasicsHi:
+            'फर्क सोचिए एक बड़े ऑर्केस्ट्रा का संचालन करने में और हर तूफान गुजरने के बाद किसी शांत, धूप खिले बगीचे में आराम करने में। Aristotle की खुशी (eudaimonia) उस कुशल संगीतकार जैसी है जो हिम्मत, न्याय और दोस्ती के साथ पूरी जिंदगी अपने सबसे अच्छे गुणों को सक्रिय जीता है; जबकि Epicurus की खुशी (ataraxia) उस शांत बगीचे जैसी है जहाँ कम जरूरतों और अच्छे दोस्तों के साथ डर से आजाद सुकून मिलता है।',
+          simpleDeepHi:
+            'Lobel (2017) और Annas (1993) दिखाते हैं कि अरस्तू के लिए खुशी इंसान के खास कार्य (ergon)—यानी तर्क (logos) और गुणों (aretē)—के सक्रिय उपयोग (energeia) में है। दूसरी तरफ Epicurus दुख के अभाव (aponia) और मानसिक अशांति के अभाव (ataraxia) को असली सुख मानते हैं, जिसे वे व्यर्थ की इच्छाएं छोड़कर और philia (मित्रता) को अपनाकर हासिल करते हैं।',
           layer1_whatIsIt:
             'In **Diana Lobel (2017, Chs. 1–2)** and **Julia Annas (1993)**, Greek antiquity frames the foundational divide in Western happiness theory. For **Aristotle** (*Nicomachean Ethics*), **eudaimonia** (human flourishing) is not a passive mood or lucky stroke, but **energeia**—active exercise of the soul’s rational capacities in accordance with complete virtue (*aretē*) over a full, engaged life. For **Epicurus**, by contrast, happiness (**eudaimonia**) just *is* **hēdonē** (pleasure)—yet understood radically not as sensual excess, but as **aponia** (absence of bodily pain) and **ataraxia** (tranquil untroubledness of soul).',
           layer2_whyItMattersAndAnalogy:
@@ -156,6 +204,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'J. S. Mill’s Grades of Pleasure & Schmidt-Petri’s Critique of Lexical Dominance',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'सोचिए किसी शास्त्रीय संगीतकार के सामने दो विकल्प रखे जाएं: या तो वह बिना किसी चिंता के कीचड़ में लोटते हुए एक संतुष्ट सूअर जैसी 70 साल की जिंदगी जिए, या फिर Socrates की तरह सवालों, चुनौतियों और अधूरे जवाबों के साथ एक सोचने वाला जीवन चुने। J. S. Mill कहते हैं कि समझदार इंसान हमेशा दूसरा रास्ता चुनेगा क्योंकि कुछ सुखों की quality दूसरी चीजों से ऊंची होती है।',
+          simpleDeepHi:
+            'Bentham ने सुख को सिर्फ सात मात्रा वाले पैमानों (intensity, duration आदि) से नापा था, जिसे सुधारते हुए Mill ने ’competent judges’ के आधार पर ऊंचे (बौद्धिक-नैतिक) और निचले (शारीरिक) सुखों का अंतर दिया। हालांकि Christoph Schmidt-Petri (2003) दिखाते हैं कि Mill का मतलब यह नहीं कि ऊंचा सुख हमेशा अनंत गुना बड़ा होता है (lexical infinity), बल्कि वे कम मात्रा के बावजूद गुणवत्ता के आधार पर दी जाने वाली प्राथमिकता को समझाते हैं।',
           layer1_whatIsIt:
             'To rescue utilitarianism from the charge that it is a “doctrine worthy only of swine,” **John Stuart Mill** (*Utilitarianism*, Ch. 2) revises Jeremy Bentham’s purely quantitative hedonism by introducing **qualitative grades of pleasure**: intellectual, moral, and aesthetic pleasures (*higher*) are qualitatively superior to bodily sensations (*lower*), as certified by **competent judges** experienced in both. In a crisp landmark note, **Christoph Schmidt-Petri (2003)** (*“Mill on Quality and Quantity,” Philosophical Quarterly* 53(210): 102–104) challenges the textbook assumption that Mill posits absolute **lexical superiority** of quality over quantity.',
           layer2_whyItMattersAndAnalogy:
@@ -173,6 +225,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Bhagavad Gītā: Three Guṇa Modes of Pleasure & Transcendent Ānanda (`BG 5.21–24, 6.21–23, 18.26–40`)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'मोबाइल पर लगातार रीलें देखना या इंद्रियों के पीछे भागना दस मिनट के लिए नशा तो देता है पर बाद में अंदर एक खालीपन छोड़ जाता है, जबकि किसी कला को साधना, निस्वार्थ सेवा करना या ध्यान में बैठना शुरू में कठिन लगकर भी बाद में गहरी शांति देता है। भगवद्गीता इसी फर्क को तीन गुणों के जरिए बहुत साफ ढंग से समझाती है।',
+          simpleDeepHi:
+            'स्वामी रंगनाथानंद (2001) के गीता भाष्य (5.21–24, 6.21–23, 18.26–40) तीन सूत्र देते हैं: 5.22 बताता है कि बाहरी संपर्क से जन्मे भोग (saṃsparśajā bhogāḥ) दुख की जड़ हैं क्योंकि वे शुरू और खत्म होते हैं; 6.23 योग को दुख के संयोग से वियोग कहता है; और 18.37–39 सुख को Sāttvika (शुरू में विष, अंत में अमृत), Rājasika (शुरू में अमृत, अंत में विष) और Tāmasika (शुरू से अंत तक भ्रम) में बांटता है।',
           layer1_whatIsIt:
             'In **Swāmī Raṅganāthānanda’s (2001)** commentaries on the *Bhagavad Gītā* (`5.21–24`, `6.21–23`, `18.26–40`), human happiness is split sharply between fleeting **saṃsparśajā bhogāḥ** (pleasures born of external sense-object contact) and imperishable **āntarika-sukha / ānanda** (inner bliss born of **brahma-saṃsparśa**, direct contact with infinite Consciousness). Chapter 18 (`18.36–40`) further classifies empirical human enjoyment through the three *guṇas* of *Prakṛti*: **Sāttvika** (luminous, disciplined), **Rājasika** (passionate, stimulant-driven), and **Tāmasika** (deluded, inertial).',
           layer2_whyItMattersAndAnalogy:
@@ -190,6 +246,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c4',
           name: 'Buddhist Hierarchy of Sukha (`Bahuvedanīya Sutta, MN 59`) & Daoist Wu Wei (`Lobel Ch. 4`)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'कोई यह क्यों कहेगा कि गहरी शांत स्थिरता लॉटरी जीतने से कहीं ज्यादा सुखद है? सोचिए जैसे तेज खरखराते रेडियो का शोर धीरे-धीरे कम किया जाए: पहले शोर की आदत के कारण अजीब लगता है, फिर हर शांत परत के साथ साफ संगीत सुनाई देता है—और अंत में सन्नाटे की गहरी शांति मिल जाती है। बौद्ध ध्यान और ताओवादी wu wei इसी शांति का रास्ता बताते हैं।',
+          simpleDeepHi:
+            'Bahuvedanīya Sutta (MN 59) में बुद्ध अलग-अलग सूचियों को जोड़ते हुए इंद्रिय सुख (kāmasukha) से लेकर चार jhāna, चार अरूप अवस्थाओं और अंत में ’saññāvedayitanirodha’ तक सुख की सूक्ष्म होती सीढ़ी दिखाते हैं। वहीं शास्त्रीय ताओवाद (Lobel Ch. 4) में wu wei का अर्थ काम से बचना नहीं, बल्कि पानी की तरह सहज, सजग और बिना अहंकारी जोर-जबरदस्ती के प्रवाह के साथ जीना है।',
           layer1_whatIsIt:
             'Both the **Buddhist *Bahuvedanīya Sutta*** (*Majjhima Nikāya* 59, trans. **Bhikkhu Sujato**) and **classical Daoism** (**Diana Lobel 2017, Ch. 4**) locate supreme well-being not in escalating emotional stimulation, but in progressive **quieting of craving and forced control**. *MN* 59 resolves a dispute between the carpenter Pañcakaṅga (two feelings: pleasant/painful) and Venerable Udāyī (three feelings: pleasant, painful, neutral) by unveiling an ascending scale of refined **sukha** from sensual delight through the *jhānas* up to **saññāvedayitanirodha** (cessation of perception and feeling). Daoism complements this with **wu wei**—attentive, uncontrived alignment with the *Dao*.',
           layer2_whyItMattersAndAnalogy:
@@ -298,6 +358,8 @@ const suite: CourseStudySuite = {
         'Connects empirical **Positive Psychology and Neuroscience**—**Seligman’s (2018) PERMA** model, **Erik Angner’s (2013)** critique of happiness measurability, **Daniel Haybron’s (2007)** *affective ignorance*, and **Kahneman’s (1999)** objective happiness—with **Practical Dimensions of Happiness**: aesthetic **Rasas** and the six types of **Hāsya** (laughter) in **Bharata’s *Nāṭyaśāstra* Ch. 6** (**Ghosh 2016**), **Glen Schneider’s (2009)** *Ten Breaths to Happiness*, and **sevā** (community service) against loneliness.',
       simpleIntro:
         'Can a ten-point survey actually capture how happy your life is—or can we fool ourselves into thinking we’re fine when we’re quietly exhausted? This unit puts modern science and classical Indian art side by side. Martin Seligman maps five measurable ingredients of flourishing (PERMA), while Erik Angner asks whether happiness numbers really measure up scientifically, and Daniel Haybron shows how easily we misread our own moods. Finally, we move into embodied practice: exploring how Bharata’s Nāṭyaśāstra classifies aesthetics (rasas) and six shades of laughter (hāsya), alongside Glen Schneider’s simple breath-based mindfulness exercises.',
+      simpleIntroHi:
+        'क्या दस नंबर वाला कोई सर्वे सचमुच बता सकता है कि आपका जीवन कितना खुशहाल है—या फिर हम खुद ही यह मानकर अपनी थकान छुपा लेते हैं कि ’सब ठीक है’? यह unit आधुनिक विज्ञान और शास्त्रीय भारतीय कला को आमने-सामने रखती है। Martin Seligman खुशहाली के पांच मापने योग्य हिस्से (PERMA) बताते हैं, Erik Angner पूछते हैं कि क्या खुशी को सच में वैज्ञानिक ढंग से नापा जा सकता है, और Daniel Haybron दिखाते हैं कि हम अपने ही मूड को पढ़ने में कितनी आसानी से धोखा खा जाते हैं। आखिर में हम व्यावहारिक अभ्यास में आते हैं: भरत के Nāṭyaśāstra के रस और हंसी के छह प्रकार (hāsya), तथा Glen Schneider के सरल सांस-ध्यान के अभ्यास।',
       readingGuides: [
         {
           citation: 'Martin Seligman (2018) — PERMA and the Building Blocks of Well-Being',
@@ -305,6 +367,10 @@ const suite: CourseStudySuite = {
             'Seligman argues that happiness isn’t just smiling—it’s a five-part recipe he calls PERMA: Positive emotion (feeling good), Engagement (losing yourself in flow), Relationships (warm connection), Meaning (serving something bigger than yourself), and Accomplishment (achieving worthwhile goals). Checking all five shows why you can have a great day even without constant laughs.',
           deepInsight:
             'Defending PERMA against critics who collapse well-being into a single subjective factor, Seligman argues that each of the five elements contributes independently to flourishing, is pursued for its own sake, and admits distinct measurement. This multidimensional architecture bridges hedonic mood tracking with eudaimonic meaning, competence, and relational goods.',
+          simpleTakeawayHi:
+            'Seligman कहते हैं कि खुशी सिर्फ मुस्कुराना नहीं, बल्कि पांच चीजों से बनी एक पूरी थाली है जिसे वे PERMA कहते हैं: Positive emotion (अच्छा लगना), Engagement (काम में डूब जाना), Relationships (गर्मजोशी भरे रिश्ते), Meaning (खुद से बड़े मकसद से जुड़ना) और Accomplishment (सार्थक लक्ष्य पाना)। इन पांचों को देखने से समझ आता है कि बिना हर वक्त हंसे भी दिन बहुत अच्छा क्यों हो सकता है।',
+          deepInsightHi:
+            'उन आलोचकों को जवाब देते हुए जो कल्याण को एक ही व्यक्तिपरक कारक में समेट देते हैं, Seligman तर्क देते हैं कि PERMA के पांचों तत्व स्वतंत्र रूप से योगदान देते हैं, अपने आप में चाहे जाते हैं और अलग-अलग मापे जा सकते हैं। यह बहुआयामी ढांचा सुखद मूड की निगरानी को सार्थकता, दक्षता और संबंधों वाले गुणों से जोड़ता है।',
         },
         {
           citation: 'Erik Angner (2013) — Is It Possible to Measure Happiness?',
@@ -312,6 +378,10 @@ const suite: CourseStudySuite = {
             'Governments and researchers love "happiness scores," yet how can you measure a feeling the way you measure height with a ruler? Angner compares "subjective" surveys ("How happy are you today?") with Daniel Kahneman’s "objective" moment-by-moment mood tracking, warning that sloppy numbers can mislead public policy unless scientists stay crystal clear about what they’re measuring.',
           deepInsight:
             'Applying philosophy of science and measurement theory, Angner evaluates psychometric and hedonic tools—including Kahneman’s "objective happiness" built from real-time pleasant/unpleasant moment integrals. He shows that measurement legitimacy depends on clear construct definition and representational validity, cautioning against treating ordinal self-reports as simple cardinal welfare metrics.',
+          simpleTakeawayHi:
+            'सरकारें और शोधकर्ता ’happiness scores’ को बहुत पसंद करते हैं, पर क्या किसी भावना को वैसे नापा जा सकता है जैसे फीते से लंबाई नापी जाती है? Angner ’आज आप कितने खुश हैं?’ जैसे सर्वे की तुलना Daniel Kahneman के हर पल के मूड को रिकॉर्ड करने वाले ’objective’ तरीके से करते हैं और चेताते हैं कि कच्चे आंकड़े नीतियों को भटका सकते हैं।',
+          deepInsightHi:
+            'विज्ञान के दर्शन और measurement theory को लागू करते हुए Angner साइकोमेट्रिक उपकरणों और Kahneman की ’objective happiness’ (वास्तविक समय के सुखद-दुखद पलों का जोड़) की जांच करते हैं। वे दिखाते हैं कि वैध मापन के लिए स्पष्ट परिभाषा और रचनात्मक वैधता जरूरी है, और साधारण ordinal आत्म-रिपोर्ट को सीधी गणना मान लेने से बचना चाहिए।',
         },
         {
           citation: 'Daniel M. Haybron (2007) — Do We Know How Happy We Are?',
@@ -319,6 +389,10 @@ const suite: CourseStudySuite = {
             'Surely you know best whether you’re happy—right? Haybron surprises us: people regularly misjudge their own emotional state! Like someone living beside noisy highway traffic who stops noticing the roar until they visit a quiet forest, we get used to chronic stress and tell surveys "I’m fine" when our deeper mood is worn thin.',
           deepInsight:
             'Haybron challenges Cartesian transparency in well-being research by defending the possibility of widespread "affective ignorance." Because mood states, background anxiety, and emotional repression operate largely beneath explicit introspection—and survey judgments suffer framing and adaptation biases—first-person life-satisfaction reports frequently diverge from an individual’s underlying emotional condition.',
+          simpleTakeawayHi:
+            'बेशक आप खुद से बेहतर जानते होंगे कि आप खुश हैं या नहीं—सही है न? Haybron चौंकाते हैं: लोग अक्सर अपनी ही भावनात्मक हालत का गलत अंदाजा लगाते हैं! जैसे शोर वाले हाईवे के पास रहने वाला शोर का आदी हो जाता है और किसी शांत जंगल में जाकर ही चैन महसूस करता है, वैसे ही हम लगातार तनाव को ’मैं ठीक हूँ’ कहकर सामान्य मान लेते हैं।',
+          deepInsightHi:
+            'Haybron कल्याण अनुसंधान में Cartesian पारदर्शिता के दावे को तोड़ते हुए व्यापक ’affective ignorance’ की संभावना साबित करते हैं। चूंकि background तनाव, मूड और दबी हुई भावनाएं सचेत आत्म-निरीक्षण के नीचे काम करती हैं—और सर्वे के उत्तर आदत व संदर्भ से प्रभावित होते हैं—इसलिए जीवन-संतुष्टि के दावे अक्सर व्यक्ति की असली भावनात्मक स्थिति से मेल नहीं खाते।',
         },
         {
           citation: 'Syllabus Section B: Practical Dimensions of Happiness (Overview)',
@@ -326,6 +400,10 @@ const suite: CourseStudySuite = {
             'Studying happiness only from books is like reading recipes without tasting food. Section B brings well-being into the body, voice, and breath—moving from how traditional Indian theater uses art and genuine laughter to refresh the mind, to quiet breathing techniques that turn ordinary walking or tea-drinking into moments of calm presence.',
           deepInsight:
             'Section B shifts from analytic psychometrics to embodied, aesthetic, and contemplative praxis. Pairing classical Indian rasa theory (affective refinement through dramatic art and hāsya) with secular mindfulness breathwork and sevā (selfless service), this module treats joy as an experiential skill cultivated through sensory, social, and somatic discipline.',
+          simpleTakeawayHi:
+            'खुशी को सिर्फ किताबों से पढ़ना बिना चखे पकवान की विधि पढ़ने जैसा है। Section B खुशहाली को शरीर, आवाज और सांस में उतारता है—यह दिखाते हुए कि पारंपरिक भारतीय नाटक किस तरह कला और सच्ची हंसी से मन को ताजा करता है, और शांत सांस लेने की तकनीकें कैसे साधारण चलने या चाय पीने को भी सुकून के पल बना देती हैं।',
+          deepInsightHi:
+            'Section B analytic मापन से हटकर मूर्त, aesthetic और चिंतनशील अभ्यास की ओर बढ़ता है। शास्त्रीय भारतीय रस सिद्धांत (नाट्य कला और hāsya से भावनात्मक निखार) को सांसों की सचेतनता और निस्वार्थ सेवा (sevā) के साथ जोड़कर यह मॉड्यूल आनंद को शरीर, समाज और संवेदना के अनुशासन से साधने योग्य कौशल मानता है।',
         },
         {
           citation: 'Topic 1: Sentiments (Rasas) and Six Types of Laughter (Hāsya) in the Nāṭyaśāstra',
@@ -333,6 +411,10 @@ const suite: CourseStudySuite = {
             'Ancient Indian drama theory treats joy as an art form. Watching a play lets us taste refined emotional "flavors" (rasas) safely from the audience. Even laughter (hāsya) isn’t one crude guffaw—the Nāṭyaśāstra maps six distinct shades, from a gentle, wise smile (smita) to booming, belly-shaking mirth (atihasita), showing how humor elevates or coarsens character.',
           deepInsight:
             'In Bharata’s Nāṭyaśāstra, rasa is distilled aesthetic sentiment arising from everyday emotions (sthāyībhāvas) stripped of narrow ego-attachment. Mapping six grades of hāsya—smita, hasita, vihasita, upahasita, apahasita, and atihasita—across noble, middling, and crude temperaments links emotional expression directly to social poise, ethical refinement, and communal catharsis.',
+          simpleTakeawayHi:
+            'प्राचीन भारतीय नाट्यशास्त्र खुशी को भी एक कला मानता है। नाटक देखते हुए हम सुरक्षित तरीके से भावनाओं के परिष्कृत ’स्वाद’ (rasas) चखते हैं। यहां तक कि हंसी (hāsya) भी सिर्फ एक भोंडा ठहाका नहीं—Nāṭyaśāstra हल्की समझदार मुस्कान (smita) से लेकर पेट पकड़कर लोटपोट होने वाली हंसी (atihasita) तक छह अलग-अलग रंग गिनवाता है।',
+          deepInsightHi:
+            'भरत के Nāṭyaśāstra में rasa का अर्थ व्यक्तिगत स्वार्थ से मुक्त होकर परिष्कृत हुई स्थायी भावना (sthāyībhāva) का aesthetic आस्वादन है। श्रेष्ठ, मध्यम और अधम स्वभावों के अनुसार hāsya की छह श्रेणियां—smita, hasita, vihasita, upahasita, apahasita और atihasita—बताकर यह पाठ भावनात्मक शैली को सीधे सामाजिक शालीनता और नैतिक परिष्कार से जोड़ता है।',
         },
         {
           citation: 'Topic 2: Meditative Happiness and Embodied Mindfulness',
@@ -340,6 +422,10 @@ const suite: CourseStudySuite = {
             'You don’t need a quiet mountain cave to taste meditative peace. When you slow down for just ten conscious breaths—noticing your shoulders drop, air moving in, and birds outside—your nervous system steps off the worry treadmill. Paired with sevā (kindly helping others), simple awareness turns everyday chores into grounded calm.',
           deepInsight:
             'Meditative happiness develops metacognitive awareness and parasympathetic composure in everyday action rather than escaping daily duties. Integrating somatic breath-anchoring with relational practices like sevā (selfless service) transforms attention from ruminative self-preoccupation into present-centered equanimity, reinforcing empirical findings on mindfulness and prosocial flourishing.',
+          simpleTakeawayHi:
+            'ध्यान की शांति महसूस करने के लिए किसी शांत पहाड़ी गुफा में जाने की जरूरत नहीं है। जब आप सिर्फ दस सचेत सांसों के लिए ठहरते हैं—कंधों को ढीला छोड़कर अंदर जाती हवा और बाहर पक्षियों की आवाज सुनते हैं—तो आपका तंत्रिका तंत्र चिंता की दौड़ से उतर आता है। इसके साथ निस्वार्थ मदद (sevā) जुड़ जाए तो रोजमर्रा के काम भी सुकून दे जाते हैं।',
+          deepInsightHi:
+            'ध्यानजन्य खुशी रोजमर्रा के कर्तव्यों से भागने के बजाय काम के बीच ही metacognitive जागरूकता और शांत संतुलन विकसित करती है। शारीरिक सांस-केंद्रण को sevā जैसे सामाजिक अभ्यास से जोड़ने पर ध्यान बार-बार घूमने वाली आत्म-चिंता से हटकर वर्तमान के शांत समत्व में टिक जाता है।',
         },
         {
           citation: 'Practical Dimensions — Essential Readings Overview',
@@ -347,6 +433,10 @@ const suite: CourseStudySuite = {
             'These two practical readings pair ancient Indian performance art with modern mindful breathing. Manomohan Ghosh’s translation lets you explore Bharata’s classic rules on how theater evokes joy and laughter, while Glen Schneider offers short, doable breathing exercises you can practice in three minutes between classes or stressful moments.',
           deepInsight:
             'These paired readings bridge historical Sanskrit aesthetics and contemporary contemplative practice. Ghosh’s critical English rendering of Nāṭyaśāstra Chapter 6 supplies primary textual grounding in rasa-bhāva psychology, while Schneider’s Plum Village–inspired techniques translate Buddhist sati (mindfulness) into accessible somatic habits of breath awareness and appreciative presence.',
+          simpleTakeawayHi:
+            'ये दो व्यावहारिक पाठ प्राचीन भारतीय मंच कला को आधुनिक सचेत श्वसन से मिलाते हैं। मनमोहन घोष का अनुवाद आपको भरत मुनि के वे नियम पढ़ाता है कि नाटक खुशी और हंसी कैसे जगाता है, जबकि Glen Schneider तीन मिनट में हो सकने वाले सरल सांस अभ्यास देते हैं जिन्हें आप कक्षाओं के बीच या तनाव के वक्त कर सकते हैं।',
+          deepInsightHi:
+            'ये जुड़े हुए पाठ ऐतिहासिक संस्कृत aesthetics और समकालीन चिंतन अभ्यास के बीच सेतु बनाते हैं। घोष द्वारा अनूदित Nāṭyaśāstra का छठा अध्याय रस-भाव मनोविज्ञान का मूल आधार देता है, जबकि Schneider के अभ्यास बौद्ध सचेतनता (sati) को रोजमर्रा की सांस और कृतज्ञ उपस्थिति की सरल शारीरिक आदतों में ढालते हैं।',
         },
         {
           citation: 'Manomohan Ghosh (2016) — Nāṭyaśāstra (Ch. 6: Rasas & Hāsya, pp. 142–163)',
@@ -354,6 +444,10 @@ const suite: CourseStudySuite = {
             'Ghosh’s translation of Chapter 6 introduces the eight classic rasas—the emotional "juices" of art, from love and wonder to courage and comedy. It explains how actors spark laughter (hāsya) through playful gestures, witty surprises, or gentle imitation, classifying six styles of smiling and laughing so comedy uplifts listeners rather than turning cruel.',
           deepInsight:
             'Chapter 6 of Bharata’s Nāṭyaśāstra (translated by Ghosh) articulates the foundational rasa-sūtra: aesthetic relish emerges through the interplay of determinants (vibhāvas), consequents (anubhāvas), and transitory states (vyabhicāribhāvas). In detailing hāsya-rasa and its six graduated manifestations (smita through atihasita), Bharata offers a sophisticated phenomenology of humor’s social and ethical register.',
+          simpleTakeawayHi:
+            'घोष का छठे अध्याय का अनुवाद आठ शास्त्रीय रसों से मिलवाता है—प्रेम और आश्चर्य से लेकर वीरता और हास्य तक कला के वे भावनात्मक स्वाद। यह समझाता है कि अभिनेता चंचल इशारों, मजेदार आश्चर्य या कोमल नकल से हंसी (hāsya) कैसे जगाते हैं, और मुस्कुराने व हंसने के छह ढंग बताता है ताकि हास्य किसी को चोट न पहुंचाए बल्कि मन को ऊपर उठाए।',
+          deepInsightHi:
+            'भरत के Nāṭyaśāstra का छठा अध्याय मूल रस-सूत्र सामने रखता है कि विभाव, अनुभाव और व्यभिचारी भावों के संयोग से ही रस का अनुभव होता है। हास्य रस और उसकी छह क्रमिक अवस्थाओं (smita से atihasita तक) का ब्यौरा देकर भरत मुनि हास्य के सामाजिक व नैतिक स्तर की बेहद सूक्ष्म जांच करते हैं।',
         },
         {
           citation: 'Glen Schneider (2009) — Ten Breaths to Happiness (Selected Techniques)',
@@ -361,6 +455,10 @@ const suite: CourseStudySuite = {
             'When your mind races over deadlines or regrets, Schneider offers a wonderfully simple reset button: pause for ten mindful breaths. By paying warm attention to breathing in, smiling gently, or walking slowly without rushing, you rediscover quiet happiness hiding inside ordinary moments—no fancy equipment or hours of free time required.',
           deepInsight:
             'Rooted in Thich Nhat Hanh’s engaged mindfulness tradition, Schneider operationalizes ānāpānasati (mindfulness of breathing) through brief, repeatable micro-practices. Rather than waiting for dramatic peak experiences, these somatic exercises interrupt habitual cognitive autopilot, cultivating interoceptive calm, compassionate presence, and "interbeing" awareness within everyday routines.',
+          simpleTakeawayHi:
+            'जब आपका दिमाग काम की समयसीमा या पछतावे पर तेजी से दौड़ रहा हो, तो Schneider एक प्यारा सा रीसेट बटन देते हैं: दस सचेत सांसों के लिए रुकें। सांस अंदर लेने, हल्का मुस्कुराने या बिना हड़बड़ी के धीरे चलने पर प्यार से ध्यान देकर आप साधारण पलों में छिपी शांत खुशी को फिर पा लेते हैं—बिना किसी खास सामान या घंटों के खाली समय के।',
+          deepInsightHi:
+            'Thich Nhat Hanh की सचेतन परंपरा से जुड़कर Schneider आनापानसति (सांस की सचेतनता) को छोटे, दोहराए जा सकने वाले सूक्ष्म अभ्यासों में बदलते हैं। किसी बड़े चमत्कारी अनुभव का इंतजार करने के बजाय ये शारीरिक अभ्यास autopilot विचारों को रोककर दैनिक जीवन में ही शांत सजगता और करुण जुड़ाव जगाते हैं।',
         },
       ],
       concepts: [
@@ -368,6 +466,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Martin Seligman’s PERMA Model & Multidimensional Well-Being (`Seligman 2018`)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'मानव कल्याण को एक अकेले वायलिन के बजाय पांच वाद्ययंत्रों के एक संगीत समूह की तरह समझिए। पहले लोग सोचते थे कि खुशहाली का मतलब सिर्फ ज्यादा मुस्कुराना है; लेकिन सोचिए एक सर्जन जो पांच घंटे के कठिन ऑपरेशन में पूरी तरह डूबा है—वह उस पल हंस नहीं रहा, फिर भी वह गहरे ’Engagement’ और ’Meaning’ में है। Martin Seligman के PERMA के पांचों हिस्से मिलकर पूरी खुशहाली बनाते हैं।',
+          simpleDeepHi:
+            'Seligman (2018) स्पष्ट करते हैं कि PERMA के पांच तत्व—Positive Emotion (P), Engagement (E), Relationships (R), Meaning (M) और Accomplishment (A)—अलग-अलग मापे जाते हैं और प्रत्येक अपने आप में मूल्यवान है। यह subjective well-being के विरोध में नहीं, बल्कि यह दिखाने वाला ढांचा है कि मानव जीवन किन स्वतंत्र स्तंभों पर खिलता है।',
           layer1_whatIsIt:
             'Formulated by **Martin E. P. Seligman** (*Flourish*, 2011) and sharpened in his essential 2018 article **“PERMA and the Building Blocks of Well-Being”** (*Journal of Positive Psychology* 13(4): 333–335), **PERMA** is a pluralistic framework of human flourishing organized around five independently pursued pillars: **Positive Emotion (P)**, **Engagement (E)**, **Relationships (R)**, **Meaning (M)**, and **Accomplishment (A)**.',
           layer2_whyItMattersAndAnalogy:
@@ -385,6 +487,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Is Happiness Measurable? Angner’s Philosophy of Science Critique & Kahneman’s Objective Happiness',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'कल्पना कीजिए कि दो लोगों को एक ऐसी रबर की पट्टी दे दी जाए जो हर किसी के हाथ में अलग खिंचती हो, और कहा जाए कि इससे अपनी लंबाई नापो! जब नीति बनाने वाले देशों के ’National Happiness Scores’ की तुलना करते हैं, तो Erik Angner सवाल उठाते हैं कि क्या बिना ठोस पैमाने के सिर्फ गिनती लिख देने से वह सचमुच विज्ञान जैसा मापन बन जाता है।',
+          simpleDeepHi:
+            'Angner (2013) representational measurement theory के जरिए दिखाते हैं कि असली मापन के लिए साफ परिभाषित गुण और सटीक संरचनात्मक मेल चाहिए, जबकि सर्वे के ordinal नंबरों को लोग अक्सर cardinal मानकर बड़ी गलती करते हैं और भाषा या सवाल के तरीके (framing) से जवाब बदल जाते हैं। यहीं Daniel Kahneman (1999) ’experiencing self’ (हर पल का वास्तविक अनुभव) और पक्षपाती ’remembering self’ के बीच अंतर करते हैं।',
           layer1_whatIsIt:
             'Can scientists genuinely *measure* happiness the way physicists measure temperature or mass? In **“Is It Possible to Measure Happiness?: The Argument from Measurability”** (*European Journal for Philosophy of Science* 3(2): 221–240, 2013), **Erik Angner** applies rigorous representational measurement theory and philosophy of science to subjective well-being (SWB) surveys. Alongside **Daniel Kahneman’s (1999)** *“Objective Happiness,”* Angner exposes deep gaps between **numerical questionnaire scores** (`1 to 10`) and genuine quantitative measurement.',
           layer2_whyItMattersAndAnalogy:
@@ -402,6 +508,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Knowledge of Happiness: Daniel Haybron on Affective Ignorance (`Noûs 2007`)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'सोचिए किसी तेज शोर वाले हाईवे या घरघराते फ्रिज के पास सालों रहने वाले इंसान की—वह कसम खाकर कहेगा कि घर ’बिल्कुल शांत’ है, जब तक बिजली जाने पर अचानक वह शोर बंद न हो और उसके कंधे राहत से न झुक जाएं! ठीक ऐसे ही हफ्ते में 70 घंटे काम करने वाला व्यक्ति खुद को ’खुश’ मान सकता है, भले ही भीतर से वह पूरी तरह थका और तनावग्रस्त हो।',
+          simpleDeepHi:
+            'Daniel Haybron (2007) Descartes से चली आ रही इस मान्यता (affective infallibility) को तोड़ते हैं कि हमें अपनी ही भावनाओं का हमेशा पक्का ज्ञान होता है। वे दिखाते हैं कि background मूड, तनाव का सामान्य लगना (normalization), याद करने के शॉर्टकट और अनुभव व सचेत पहुंच (phenomenal बनाम access consciousness) के बीच की खाई हमें व्यापक ’affective ignorance’ में रख सकती है।',
           layer1_whatIsIt:
             'In **“Do We Know How Happy We Are?”** (*Noûs* 41(3): 394–428, 2007) and *The Pursuit of Unhappiness* (Ch. 1), **Daniel M. Haybron** dismantles the deeply entrenched Cartesian dogma of **affective transparency/infallibility**—the belief that if you feel happy, you *know* you are happy and cannot be systematically mistaken about your own emotional condition. Haybron argues that humans suffer widespread, profound **affective ignorance** regarding both their past and present emotional states.',
           layer2_whyItMattersAndAnalogy:
@@ -419,6 +529,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c4',
           name: 'Practical Dimensions: Rasas & Six Types of Hāsya (`Nāṭyaśāstra` Ch. 6) and Meditative Happiness (`Schneider 2009` & `Sevā`)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'न तो हर हंसी मन को ऊपर उठाती है और न ही ध्यान के लिए जंगल जाना जरूरी है। एक समझदार गुरु की कोमल मुस्कान (smita) पूरे कमरे का तनाव पिघला देती है, जबकि किसी का मजाक उड़ाने वाली हंसी (upahasita) या बेकाबू पागलपन वाला ठहाका (atihasita) मन को मैला करता है। इसी तरह दिन में सिर्फ 30 सेकंड (10 सांसों) का सचेत ठहराव और निस्वार्थ sevā हमारे तनाव को शांत कर देते हैं।',
+          simpleDeepHi:
+            'Unit 2 का Part B दो व्यावहारिक स्तंभों को मिलाता है: पहला, भरत का Nāṭyaśāstra (Ghosh 2016, Ch. 6) जहाँ शृंगार से जन्मे हास्य रस को उत्तम (smita, hasita), मध्यम (vihasita, upahasita) और अधम (apahasita, atihasita) में बांटा गया है; दूसरा, Glen Schneider (2009) की 10 सांसों की mindfulness तकनीक और सेवा (sevā), जो तनाव के मार्ग बदलकर अकेलेपन को कम करती है।',
           layer1_whatIsIt:
             'Part B of Unit 2 turns from abstract measurement to **lived, embodied practices of joy**. First, **Bharata’s *Nāṭyaśāstra*** (**Manmohan Ghosh 2016**, Ch. 6, pp. 142–163) maps human emotional resonance (**Rasas** emerging from *vibhāva–anubhāva–vyabhicāribhāva* union with *sthāyibhāvas*) and codifies **Hāsya** (the comic sentiment of mirth) into **six finely calibrated varieties** sorted by character refinement. Second, **Glen Schneider (2009)** (*Ten Breaths to Happiness: Touching Life in Its Fullness*) translates Zen mindfulness and neuroscience into a 30-second breath practice—paired in the DU syllabus with **Sevā** (community service) to combat modern loneliness.',
           layer2_whyItMattersAndAnalogy:

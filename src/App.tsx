@@ -11,14 +11,17 @@ import {
   READING_SIZE_VALUES,
   getCourseProgress,
   loadActiveCourseId,
+  loadLanguage,
   loadProgressMap,
   loadTheme,
   loadTypography,
   saveActiveCourseId,
+  saveLanguage,
   saveProgressMap,
   saveTheme,
   saveTypography,
   type ProgressMap,
+  type StudyLanguage,
   type ThemeId,
   type TypographySettings,
   type WorkspaceTab,
@@ -37,6 +40,7 @@ import { WrittenQAsView } from './components/workbench/WrittenQAsView';
 export function App() {
   const validIds = useMemo(() => SYLLABUS_CATALOG.map((c) => c.id), []);
   const [theme, setTheme] = useState<ThemeId>(() => loadTheme());
+  const [language, setLanguage] = useState<StudyLanguage>(() => loadLanguage());
   const [typography, setTypography] = useState<TypographySettings>(() => loadTypography());
   const [activeCourseId, setActiveCourseId] = useState<string>(() => loadActiveCourseId(validIds));
   const [activeTab, setActiveTab] = useState<WorkspaceTab>('overview');
@@ -53,6 +57,10 @@ export function App() {
     document.documentElement.setAttribute('data-theme', theme);
     saveTheme(theme);
   }, [theme]);
+
+  useEffect(() => {
+    saveLanguage(language);
+  }, [language]);
 
   useEffect(() => {
     const root = document.documentElement;
@@ -230,6 +238,8 @@ export function App() {
         onChangeTypography={setTypography}
         theme={theme}
         onSelectTheme={setTheme}
+        language={language}
+        onToggleLanguage={() => setLanguage((prev) => (prev === 'en' ? 'hi' : 'en'))}
       />
 
       <main className="codex-workbench">
@@ -246,10 +256,14 @@ export function App() {
             allCourses={SYLLABUS_CATALOG}
             onSelectCourse={setActiveCourseId}
             onNavigateTab={handleSelectTab}
+            language={language}
+            onToggleLanguage={() => setLanguage((prev) => (prev === 'en' ? 'hi' : 'en'))}
           />
         )}
 
-        {suite && activeTab === 'concepts' && <LayeredConceptsView suite={suite} />}
+        {suite && activeTab === 'concepts' && (
+          <LayeredConceptsView suite={suite} language={language} />
+        )}
         {suite && activeTab === 'arguments' && <ArgumentsLexiconView suite={suite} />}
         {suite && activeTab === 'mcq' && (
           <McqLabView

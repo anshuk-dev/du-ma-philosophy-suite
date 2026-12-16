@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Climate change is often presented through melting glaciers and carbon graphs, yet the hardest questions are moral: Who owes whom for past emissions? Why is it so tempting for today’s voters to push costs onto unborn children who cannot vote back? And what counts as fair climate action across rich and developing nations? This course applies clear philosophical tools directly to the climate crisis and the UN’s Sustainable Development Goal 13. In Unit 1, we explore why global warming creates a uniquely tricky moral trap—stretching across borders, across generations, and across gaps in our moral theories—and why human rights help clarify our duties. In Unit 2, we test competing ideas of climate justice, look at real governance obstacles facing global agreements, weigh risky geoengineering fixes like dimming sunlight, and ask what Hindu and Jain traditions of restraint add to modern climate ethics.',
+    simpleOverviewHi:
+      'Climate change को अक्सर पिघलते glaciers और carbon graphs के रूप में दिखाया जाता है, लेकिन इसके सबसे कठिन सवाल नैतिक हैं: पुराने उत्सर्जन की कीमत किसने किसे चुकानी है? आज के मतदाता अभी जन्मे भी नहीं बच्चों पर बोझ डाल देने का लालच क्यों करते हैं—वे तो वापस वोट भी नहीं दे सकते? और अमीर व विकासशील देशों के बीच न्यायपूर्ण climate action कैसा दिखेगा? यह course साफ दार्शनिक औजारों को सीधे climate संकट और UN के Sustainable Development Goal 13 पर लागू करता है। Unit 1 में हम समझते हैं कि global warming सीमाओं, पीढ़ियों और नैतिक सिद्धांतों के पार जाकर एक अजीब जाल कैसे बुनती है और human rights इसमें क्या राह दिखाते हैं। Unit 2 में हम climate justice की अलग-अलग धाराएं, वैश्विक संधियों की असली अड़चनें, धूप कम करने वाले जोखिम भरे geoengineering प्रयोग और Hindu–Jain परंपराओं से मिलने वाली संयम की सीख परखते हैं।',
     whatIsIt:
       '**Applying Ethics to Climate Change (`DU SBC 4`, NEP 2025–26, 2 Credits)** brings cutting-edge analytical, political, and cross-cultural ethics straight into humanity’s greatest existential challenge. Moving deliberately beyond purely scientific charts (`climate PPMs`) or cost-efficiency models, Unit 1 dissects why climate crisis triggers **Stephen M. Gardiner’s (2004/2006)** paralyzing **"Perfect Moral Storm"** alongside **Tim Hayward’s (2012)** climate–human-rights framework; Unit 2 tackles applied governance through **Dale Jamieson’s (2015)** nuanced *"Two Cheers for Climate Justice"*, **Marquardt & Schreurs’s (2024)** *Three Challenges for UN SDG 13*, and the explosive **Geoengineering Debate (`Jamieson 1996`; `Pankaj Jain 2019` from Hindu–Jain Perspectives)**.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Explores why climate disruption constitutes a unique global and intergenerational ethical crisis through **Tim Hayward (2012)** (*"Climate Change and Ethics"*, *Nature Climate Change* 2: 843–848) and **Stephen M. Gardiner (2004)** (*"Ethics and Global Climate Change"*, *Ethics* 114(3): 555–600).',
       simpleIntro:
         'If you borrow a friend’s bicycle and break it, fixing it feels obviously fair. Now imagine billions of drivers and factories slowly altering the atmosphere over two centuries, hurting coastal villagers and great-grandchildren who had nothing to do with it. Suddenly our usual sense of blame and fairness feels stretched to the limit. This unit examines why climate change acts like a perfect moral storm: it tempts every country to pass the buck globally, tempts the present generation to pass costs onto the future, and strains our everyday moral ideas—making it crucial to frame a stable climate around basic human rights.',
+      simpleIntroHi:
+        'अगर आप अपने दोस्त की साइकिल उधार लें और उसे तोड़ दें, तो उसे ठीक कराकर देना साफ तौर पर सही लगता है। अब सोचिए दो सदियों में अरबों गाड़ियों और कारखानों ने धीरे-धीरे हवा को बदल दिया, जिससे समुद्र किनारे के गांवों और आने वाले परपोतों को नुकसान हो रहा है जिनका इसमें कोई कसूर नहीं था। अचानक दोष और इंसाफ की हमारी रोज की समझ कम पड़ने लगती है। यह unit बताता है कि climate change एक ’perfect moral storm’ की तरह काम क्यों करता है—जो दुनिया भर में जिम्मेदारी टालने, भविष्य पर बोझ डालने और हमारे नैतिक विचारों को उलझाने का लालच देता है—और इसमें सुरक्षित जलवायु को basic human rights से जोड़ना क्यों जरूरी है।',
       readingGuides: [
         {
           citation: 'Hayward, T. (2012). Climate Change and Ethics.',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Hayward cuts straight to the moral heart of climate change: burning fossil fuels is not just an engineering headache—it threatens basic human rights to food, water, health, and a livable home. Treating a safe climate as a shared human right helps decide fairly who must cut emissions first and who deserves help adapting.',
           deepInsight:
             'Hayward frames climate mitigation and adaptation around basic subsistence rights and equitable carbon-budget allocation. He argues that historical cumulative emissions, disproportionate per-capita footprints, and differentiated economic capabilities ground asymmetric duties between wealthy industrialized emitters and climate-vulnerable developing populations.',
+          simpleTakeawayHi:
+            'Hayward सीधे climate change के नैतिक केंद्र पर बात करते हैं: कोयला-तेल जलाना सिर्फ engineering की दिक्कत नहीं है, बल्कि यह भोजन, पानी, सेहत और रहने लायक घर के बुनियादी human rights के लिए खतरा है। एक सुरक्षित जलवायु को साझा मानव अधिकार मानने से यह तय करने में मदद मिलती है कि किसे पहले उत्सर्जन घटाना चाहिए और किसे ढलने में मदद मिलनी चाहिए।',
+          deepInsightHi:
+            'Hayward climate mitigation और adaptation को बुनियादी subsistence rights और न्यायपूर्ण carbon-budget बंटवारे के इर्द-गिर्द रखते हैं। उनका तर्क है कि ऐतिहासिक संचयी उत्सर्जन, प्रति-व्यक्ति असमान पदचिह्न और अलग-अलग आर्थिक क्षमताएं अमीर औद्योगिक उत्सर्जकों और जलवायु-संवेदनशील विकासशील आबादियों के बीच असमान कर्तव्य तय करती हैं।',
         },
         {
           citation: 'Gardiner, S. M. (2004). Ethics and Global Climate Change.',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Gardiner calls climate change a perfect moral storm because three traps hit at once: rich countries pollute while poor ones suffer most, today’s adults enjoy cheap energy while future kids pay the bill, and our moral theories struggle with huge, scattered harms. Worse, this storm tempts us into clever excuses to delay action.',
           deepInsight:
             'Gardiner diagnoses the convergence of global spatial dispersion, intergenerational buck-passing, and theoretical gaps—compounded by Parfit’s Non-Identity Problem and contested social discount rates. Together these storms foster moral corruption: using sophisticated yet distorted ethical rationalizations to disguise self-interested procrastination and inaction.',
+          simpleTakeawayHi:
+            'Gardiner climate change को ’perfect moral storm’ कहते हैं क्योंकि तीन बड़े जाल एक साथ फंसते हैं: अमीर देश ज्यादा प्रदूषण फैलाते हैं जबकि गरीब सबसे ज्यादा झेलते हैं, आज के लोग सस्ती बिजली का मजा लेते हैं जबकि भविष्य के बच्चे बिल भरते हैं, और हमारे नैतिक सिद्धांत इतने विशाल व बिखरे नुकसानों को संभालने में अटकते हैं। इससे भी बुरा, यह तूफान हमें काम टालने के चालाक बहाने बनाने का लालच देता है।',
+          deepInsightHi:
+            'Gardiner तीन संकटों के संगम की पहचान करते हैं—वैश्विक स्थानिक फैलाव, अंतर-पीढ़ीगत जिम्मेदारी टालना और सैद्धांतिक कमियां, जिनमें Parfit की Non-Identity Problem और विवादित social discount rates शामिल हैं। ये तीनों मिलकर ’moral corruption’ पैदा करते हैं: यानी स्वार्थी टालमटोल और निष्क्रियता को छिपाने के लिए परिष्कृत लेकिन विकृत नैतिक तर्कों का इस्तेमाल।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Tim Hayward (2012): Climate Change as Human Rights & Carbon Equity Problem',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Tim Hayward समझाते हैं कि धरती के सुरक्षित carbon budget को ऐसे समझिए जैसे चार लोग एक ही बंद कमरे में एक साझा ऑक्सीजन टैंक इस्तेमाल कर रहे हों। अगर एक व्यक्ति दशकों से फालतू मशीनें चलाकर 75% ऑक्सीजन खत्म कर चुका है और बाकी तीन को सांस लेने भर की जरूरत है, तो सबको बराबर कटौती करने को कहना नाइंसाफी होगी; इसलिए जरूरी बुनियादी हकों (Subsistence Emissions) को आराम वाली विलासिता (Luxury Emissions) से अलग करना होगा।',
+          simpleDeepHi:
+            'Hayward जलवायु नीति को economic cost-efficiency के बजाय foundational human rights (जीवन, सेहत, भोजन-पानी) की जमीन पर टिकाते हैं। बचे हुए carbon budget को बांटने में वे तीन नैतिक सिद्धांतों का संतुलन दिखाते हैं: Polluter-Pays (जिसने गंदगी फैलाई वह भरे), Beneficiary-Pays (जिसने पुराने प्रदूषण से समृद्धि पाई वह मदद करे) और Ability-to-Pay (जिसके पास ज्यादा संसाधन हैं वह बोझ उठाए)।',
           layer1_whatIsIt:
             'In *"Climate Change and Ethics"* (*Nature Climate Change*, 2012, pp. 843–848), political philosopher **Tim Hayward** explains why climate stabilization cannot rely solely on economic cost-efficiency spreadsheets: destabilizing Earth’s climate threatens foundational **human rights (`life, health, subsistence`)**, forcing ethics to arbitrate **fair sharing of finite planetary "Ecological Space" (`Carbon Budgets`)**—above all separating essential **Subsistence Emissions** (`cooking, village heating, basic clinics`) cleanly from dispensable **Luxury Emissions** (`private jets, excess SUV consumption`)!',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Stephen M. Gardiner (2004): The Perfect Moral Storm (Global, Intergenerational, Theoretical)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Stephen M. Gardiner के अनुसार climate change किसी एक समस्या के बजाय तीन तूफानों के एक साथ टकराने जैसा है: Global Storm में प्रदूषण एक देश करता है और बाढ़ हजारों मील दूर किसी द्वीप पर आती है; Intergenerational Storm में आज की पीढ़ी सस्ती ऊर्जा का फायदा लेती है और आने वाली पीढ़ियां बोल या वोट ही नहीं सकतीं; और Theoretical Storm में हमारे पास इन नए अनिश्चित खतरों से निपटने के पक्के दार्शनिक औजार नहीं हैं।',
+          simpleDeepHi:
+            'Global Storm में देश Prisoner’s Dilemma में फंस जाते हैं जहां हर देश को लगता है कि वह अकेले कटौती क्यों करे। Intergenerational Storm को वे ’Tyranny of the Contemporary’ कहते हैं क्योंकि हर वर्तमान पीढ़ी भविष्य पर लागत टाल सकती है। Theoretical Storm में discounting, uncertainty और Non-Identity जैसे मसले जुड़कर सरकारों को आसान रास्ता चुनने और कार्यवाही टालने के लिए उकसाते हैं।',
           layer1_whatIsIt:
             'In his landmark treatise *"Ethics and Global Climate Change"* (*Ethics*, 2004, pp. 555–600; expanded into *A Perfect Moral Storm*), **Stephen M. Gardiner** diagnoses why climate change triggers catastrophic ethical paralysis: **three independent moral storms (`Dispersion, Fragmentation, Institutional Inadequacy`) converge simultaneously across Global Space, Intergenerational Time, and Theoretical Tools**, creating overwhelming temptation for each living generation to pass toxic devastation onto future generations!',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Moral Corruption & Critiquing High Social Discount Rates (Gardiner 2004 / 2006)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Gardiner दो और बड़े खतरों पर रोशनी डालते हैं: पहला, अर्थशास्त्रियों की high Social Discount Rate, जिसमें 5% सालाना छूट लगाने पर 200 साल बाद के दस लाख लोगों की जान आज की 60 जानों से भी कम कीमत की दिखने लगती है! दूसरा है Moral Corruption, जहां हम अपनी स्वार्थी टालमटोल को छुपाने के लिए बड़े-बड़े दार्शनिक या आर्थिक बहाने गढ़ लेते हैं।',
+          simpleDeepHi:
+            'Gardiner का तीखा तर्क है कि पैसे पर discount लगाना तो समझ आता है (अगर भविष्य में लोग अमीर हों तो एक अतिरिक्त डॉलर का महत्व कम होगा), लेकिन शुद्ध समय के आधार पर (pure time discounting) भविष्य के लोगों के जीवन, सेहत और मानव अधिकारों को शून्य के करीब गिरा देना नैतिक रूप से गलत है। यही सैद्धांतिक धुंध Moral Corruption को बढ़ावा देती है जहां लोग खुद को सही ठहराते हुए जिम्मेदारी से बच निकलते हैं।',
           layer1_whatIsIt:
             'Building cleanly out of his Perfect Moral Storm (`2004` & `2006` *Suggested Reading*), **Stephen Gardiner** isolates two lethal traps inside policy economics and psychology: **(1) High Economic Discounting**, which mathematically shrinks future deaths a century away into pocket change today (`justifying stalling climate cuts`), and **(2) The Problem of Moral Corruption**, where living generations **cover up intergenerational selfishness behind fake noble-sounding moral excuses (`"cutting emissions today would actually hurt poor grandparents!"` / `"scientific certainty isn’t 100% yet!"`)**—corrupting moral discourse itself!',
           layer2_whyItMattersAndAnalogy:
@@ -134,6 +158,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c4',
           name: 'Derek Parfit’s Non-Identity Puzzle & Theoretical Paralysis in Climate Ethics (Unit 1 Bridge)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Derek Parfit की Non-Identity Problem एक अजीब पहेली खड़ी करती है: अगर कोई बड़ा energy या climate फैसला लोगों की नौकरियां, शहर और शादियों का समय बदल देता है, तो सौ साल बाद पैदा होने वाले बच्चे बिल्कुल अलग व्यक्ति होंगे बनिस्बत इसके कि अगर हमने दूसरी नीति अपनाई होती। तो कोई भविष्य का बच्चा यह कैसे शिकायत करेगा कि ’गलत नीति ने मुझे नुकसान पहुंचाया’, जबकि सही नीति अपनाने पर तो वह बच्चा पैदा ही न हुआ होता?',
+          simpleDeepHi:
+            'Person-affecting (व्यक्ति-केंद्रित) नुकसान की यह पहेली बताती है कि सिर्फ ’किस खास व्यक्ति को पहले से बुरा बना दिया गया’ पूछने पर हम फंस सकते हैं। Gardiner के अनुसार इसका हल यह है कि हम व्यक्ति-विशेष के बजाय Impersonal Welfare (इतना खराब संसार छोड़ना ही गलत है जब बेहतर संसार मुमकिन था) और Future Human Rights Thresholds (कोई भी भविष्य में जन्मे, उसके बुनियादी जीवन स्तर को तोड़ना अनुचित है) को आधार बनाएं।',
           layer1_whatIsIt:
             'Featured directly inside **Gardiner (2004)** as a flagship element of the **Theoretical Storm**, **Derek Parfit’s Non-Identity Problem** poses a bizarre philosophical riddle threatening standard person-affecting ethics: because drastic energy policies change daily jobs, commutes, weddings, and conception timing (`when specific sperm meets specific egg!`), **choosing reckless high-carbon fossil energy brings into existence *different future individuals* (`say Sara-B born on a hot 2150 planet`) who would NEVER have existed at all had humanity chosen clean solar (`which brings Mary-A cleanly into existence instead`)!** So can Sara-B complain we "harmed" her compared to non-existence?!',
           layer2_whyItMattersAndAnalogy:
@@ -234,6 +262,8 @@ const suite: CourseStudySuite = {
         'Tests applied political action, governance bottlenecks, and planetary geoengineering ethics through **Dale Jamieson (2015)** (*"Two Cheers for Climate Justice"*), **Jens Marquardt & Miranda Schreurs (2024)** (*"Governing the Climate Crisis: Three Challenges for SDG 13"*), **Dale Jamieson (1996)** (*"Ethics and Intentional Climate Change"*), and **Pankaj Jain (2019)** (*"Climate Engineering From Hindu–Jain Perspectives"*).',
       simpleIntro:
         'Everyone agrees we need climate justice, yet nations sharply disagree on what justice actually requires—cutting emissions equally, paying climate reparations, or building cleaner tech fast? Even more controversial: what if warming gets so severe that scientists propose cooling Earth artificially by spraying reflective particles into the upper sky? This unit moves from theory into action under UN Sustainable Development Goal 13. We examine why global climate promises often stall, weigh the risks of intentionally engineering the planet’s climate, and bring Hindu and Jain insights on non-harm and restraint into the conversation.',
+      simpleIntroHi:
+        'Climate justice की जरूरत पर तो सब सहमत दिखते हैं, पर असल में न्याय क्या मांगता है—सब देश बराबर उत्सर्जन घटाएं, अमीर देश मुआवजा दें, या सिर्फ साफ तकनीक तेजी से बने—इस पर देश आपस में भिड़ते हैं। इससे भी ज्यादा विवादित बात यह है कि अगर गर्मी बहुत बढ़ जाए, तो क्या वैज्ञानिक आसमान में सूरज की रोशनी लौटाने वाले कण छिड़ककर धरती को कृत्रिम रूप से ठंडा करने का प्रयोग करें? यह unit सिद्धांत से निकलकर UN के SDG 13 पर कार्रवाई की तरफ बढ़ता है, वैश्विक समझौतों के अटकने की वजहें देखता है, geoengineering के खतरे तौलता है और Hindu व Jain परंपराओं से अहिंसा और संयम की दृष्टि जोड़ता है।',
       readingGuides: [
         {
           citation: 'Jamieson, D. (2015). Two Cheers for Climate Justice.',
@@ -241,6 +271,10 @@ const suite: CourseStudySuite = {
             'Jamieson cheers for putting fairness at the center of climate policy, yet adds a realistic warning: classic courtroom ideas of justice—finding one clear villain and one victim—struggle when billions of ordinary people contribute tiny amounts of carbon. Alongside justice, we need greener political institutions and everyday virtues like humility and care.',
           deepInsight:
             'Jamieson exposes how paradigm models of retributive and corrective justice—designed for localized, intentional harms between identifiable agents—falter on diffuse, cumulative climate harms. He argues for a pragmatic synthesis pairing global distributive norms and structural governance reform with cultivated green virtues.',
+          simpleTakeawayHi:
+            'Jamieson जलवायु नीति के केंद्र में निष्पक्षता रखने की तारीफ करते हैं, लेकिन एक वास्तविक चेतावनी भी देते हैं: अदालत वाला पुराना न्याय—जिसमें एक साफ अपराधी और एक शिकार ढूंढा जाता है—तब अटक जाता है जब अरबों आम लोग थोड़ा-थोड़ा carbon जोड़ते हैं। न्याय के साथ-साथ हमें बेहतर राजनीतिक संस्थाएं और विनम्रता व देखभाल जैसे रोजमर्रा के गुण भी चाहिए।',
+          deepInsightHi:
+            'Jamieson दिखाते हैं कि retributive और corrective justice के पारंपरिक मॉडल—जो पहचाने जा सकने वाले एजेंटों के बीच स्थानीय व जानबूझकर किए गए नुकसान के लिए बने थे—बिखरे और संचयी जलवायु नुकसानों पर कैसे कमजोर पड़ते हैं। वे वैश्विक वितरण मानकों और संस्थागत सुधार के साथ हरित सद्गुणों (green virtues) को जोड़ने वाले व्यावहारिक संश्लेषण का समर्थन करते हैं।',
         },
         {
           citation: 'Marquardt, J., & Schreurs, M. (2024). Governing the Climate Crisis: Three Challenges for SDG 13.',
@@ -248,6 +282,10 @@ const suite: CourseStudySuite = {
             'Passing a global goal like UN SDG 13 sounds inspiring on paper, yet turning promises into clean power grids hits three stubborn roadblocks: short-term national politics, clash of priorities with rapid economic growth, and uneven resources between countries. Understanding these traps helps design realistic climate action.',
           deepInsight:
             'Marquardt and Schreurs analyze institutional implementation gaps in SDG 13 across multilevel climate governance. They highlight polycentric coordination failures, entrenched fossil-fuel infrastructure lock-in, and persistent tensions between North–South equity demands and fragmented, non-binding national pledges.',
+          simpleTakeawayHi:
+            'UN SDG 13 जैसा वैश्विक लक्ष्य कागज पर बहुत प्रेरणादायक लगता है, पर वादों को साफ ऊर्जा में बदलने के रास्ते में तीन सख्त रुकावटें आती हैं: तात्कालिक राष्ट्रीय राजनीति, तेज आर्थिक विकास से टकराव, और देशों के बीच संसाधनों की असमानता। इन अड़चनों को समझने से व्यावहारिक climate action बनाने में मदद मिलती है।',
+          deepInsightHi:
+            'Marquardt और Schreurs बहु-स्तरीय जलवायु शासन में SDG 13 के संस्थागत कार्यान्वयन की कमियों का विश्लेषण करते हैं। वे बहुकेंद्रित समन्वय (polycentric coordination) की विफलताओं, जमे हुए जीवाश्म-ईंधन ढांचे के lock-in, और North–South न्याय की मांगों बनाम बिखरे व गैर-बाध्यकारी राष्ट्रीय संकल्पों के बीच लगातार तनाव को उजागर करते हैं।',
         },
         {
           citation: 'Jamieson, D. (1996). Ethics and Intentional Climate Change.',
@@ -255,6 +293,10 @@ const suite: CourseStudySuite = {
             'Suppose engineers could cool the planet quickly by mimicking a volcanic eruption with sky-dimming aerosols. Sounds tempting—until you ask who controls the global thermostat! Jamieson warns that intentional climate engineering could trigger droughts elsewhere, create moral laziness about cutting emissions, and leave us worse off if stopped abruptly.',
           deepInsight:
             'In a foundational critique of solar radiation management, Jamieson argues that intentional climate engineering fails ethical scrutiny due to deep systemic uncertainty, undemocratic unilateral governance risks, and moral hazard—weakening mitigation resolve while turning Earth’s atmospheric commons into an irreversible experiment.',
+          simpleTakeawayHi:
+            'मान लीजिए ज्वालामुखी के फटने की नकल करते हुए engineer आसमान में धूप रोकने वाले कण छिड़ककर धरती को जल्दी ठंडा कर दें। सुनने में आकर्षक लगता है—पर धरती का thermostat किसके हाथ में होगा? Jamieson आगाह करते हैं कि जानबूझकर मौसम से छेड़छाड़ कहीं और सूखा ला सकती है, उत्सर्जन घटाने की कोशिशों में आलस पैदा कर सकती है और बीच में रोकने पर अचानक भारी गर्मी ला सकती है।',
+          deepInsightHi:
+            'Solar radiation management की अपनी शुरुआती आलोचना में Jamieson तर्क देते हैं कि जानबूझकर किया जाने वाला climate engineering नैतिक कसौटी पर इसलिए फेल होता है क्योंकि इसमें गहरी अनिश्चितता, अलोकतांत्रिक एकतरफा नियंत्रण का खतरा और moral hazard शामिल है—जो उत्सर्जन घटाने के संकल्प को कमजोर करके धरती के वातावरण को एक अपरिवर्तनीय प्रयोग बना देता है।',
         },
         {
           citation: 'Jain, P. (2019). Climate Engineering From Hindu–Jain Perspectives & Unit 1 Exercises Header.',
@@ -262,6 +304,10 @@ const suite: CourseStudySuite = {
             'Jain asks how Hindu and Jain traditions—which revere nature as alive and practice ahimsa (non-harm) and aparigraha (non-greed)—view schemes to engineer Earth’s sky. Rather than rushing into risky technological fixes, these traditions urge humility, simpler living, and stopping harm at the source. Classroom workshops then put Unit 1’s ideas into group projects.',
           deepInsight:
             'Jain brings Dharmic ethics—karma, cosmic interdependence, ahimsa, and Jain anekāntavāda (epistemic humility)—into dialogue with modern geoengineering. He contends that manipulative planetary interventions risk deepening ecological violence compared with demand-side restraint, simpler living, and conscientious dharmic stewardship.',
+          simpleTakeawayHi:
+            'Jain पूछते हैं कि Hindu और Jain परंपराएं—जो प्रकृति को जीवित मानकर ahimsa (अहिंसा) और aparigraha (लालच न करने) पर चलती हैं—धरती के आसमान को बदलने की योजनाओं को कैसे देखती हैं। जोखिम भरी तकनीकी तरकीबों में भागने के बजाय ये परंपराएं विनम्रता, सादगी भरे जीवन और जड़ पर ही नुकसान रोकने की सीख देती हैं। इसके बाद कक्षा की कार्यशालाएं समूह परियोजनाओं में इन्हें लागू करती हैं।',
+          deepInsightHi:
+            'Jain धर्म-आधारित नैतिकता—कर्म, ब्रह्मांडीय परस्पर निर्भरता, अहिंसा और जैन अनेकांतवाद (ज्ञानगत विनम्रता)—को आधुनिक geoengineering के संवाद में लाते हैं। उनका कहना है कि ग्रह के साथ छेड़छाड़ करने वाले हस्तक्षेप मांग कम करने, सादे जीवन और सचेत धर्मी संरक्षण की तुलना में पारिस्थितिक हिंसा को बढ़ाने का जोखिम रखते हैं।',
         },
         {
           citation: 'Unit 1 Activity 1: Group Project on Sustainability, Biodiversity or Greenhouse Effect.',
@@ -269,6 +315,10 @@ const suite: CourseStudySuite = {
             'Working in teams with digital tools, you investigate real local issues like biodiversity loss or urban heat islands, turning abstract climate numbers into concrete stories you can explain clearly.',
           deepInsight:
             'Collaborative inquiry grounds ethical reflection in empirical ecological systems, counteracting abstract moral paralysis with place-based analysis.',
+          simpleTakeawayHi:
+            'डिजिटल औजारों के साथ टीम में काम करते हुए आप biodiversity loss या urban heat islands जैसे वास्तविक स्थानीय मुद्दों की पड़ताल करते हैं, और सूखे जलवायु आंकड़ों को ऐसी ठोस कहानियों में बदलते हैं जिन्हें आप साफ समझा सकें।',
+          deepInsightHi:
+            'सहयोगात्मक खोज नैतिक चिंतन को वास्तविक पारिस्थितिक प्रणालियों से जोड़ती है, और स्थान-आधारित विश्लेषण के जरिए अमूर्त नैतिक निष्क्रियता को तोड़ती है।',
         },
         {
           citation: 'Unit 1 Activity 2: Group Presentations.',
@@ -276,6 +326,10 @@ const suite: CourseStudySuite = {
             'Each team shares its findings with the class, practicing how to communicate complex climate facts and moral trade-offs plainly without losing accuracy.',
           deepInsight:
             'Peer presentation cultivates civic deliberation and tests whether ethical claims survive public scrutiny and diverse perspectives.',
+          simpleTakeawayHi:
+            'हर टीम अपने निष्कर्ष कक्षा के सामने रखती है, जिससे जटिल जलवायु तथ्यों और नैतिक दुविधाओं को बिना सटीकता खोए सरल भाषा में रखने का अभ्यास होता है।',
+          deepInsightHi:
+            'सहपाठियों के सामने प्रस्तुति नागरिक विमर्श को बढ़ावा देती है और परखती है कि नैतिक दावे सार्वजनिक जांच और अलग-अलग नजरियों के सामने कितने टिकते हैं।',
         },
         {
           citation: 'Unit 1 Activity 3: Expert Lecture.',
@@ -283,6 +337,10 @@ const suite: CourseStudySuite = {
             'Hearing from a practitioner or scientist connects classroom ethics directly to fieldwork, policy hurdles, and real-world climate research.',
           deepInsight:
             'Interdisciplinary dialogue bridges normative philosophical theory with active atmospheric, ecological, or policy expertise.',
+          simpleTakeawayHi:
+            'किसी विशेषज्ञ या वैज्ञानिक से सुनना कक्षा की नैतिकता को सीधे जमीनी काम, नीतिगत अड़चनों और असली जलवायु शोध से जोड़ देता है।',
+          deepInsightHi:
+            'अंतर-विषयक संवाद मानक दार्शनिक सिद्धांत को सक्रिय वायुमंडलीय, पारिस्थितिक या नीतिगत विशेषज्ञता के साथ जोड़ता है।',
         },
         {
           citation: 'Unit 1 Activity 4: Film on Climate Change.',
@@ -290,6 +348,10 @@ const suite: CourseStudySuite = {
             'Watching a documentary brings real human faces, flooded homes, and disappearing forests into the room—reminding us that climate ethics is about lived lives, not abstract puzzles.',
           deepInsight:
             'Narrative cinema bypasses psychological distancing, counteracting what Gardiner calls theoretical insulation from tangible ecological suffering.',
+          simpleTakeawayHi:
+            'एक documentary देखने से असली इंसानी चेहरे, डूबे हुए घर और गायब होते जंगल कमरे के भीतर जीवंत हो उठते हैं—यह याद दिलाते हुए कि जलवायु नैतिकता कोरी पहेलियां नहीं बल्कि जीती-जागती जिंदगियों की बात है।',
+          deepInsightHi:
+            'कथात्मक सिनेमा मनोवैज्ञानिक दूरी को तोड़ता है, और Gardiner द्वारा बताए गए वास्तविक पारिस्थितिक दुख से सैद्धांतिक अलगाव का मुकाबला करता है।',
         },
         {
           citation: 'Unit 1 Activity 5: Group Discussion on Lecture and Film.',
@@ -297,6 +359,10 @@ const suite: CourseStudySuite = {
             'Right after the talk and film, you unpack what hit hardest, spot where scientific facts meet moral choices, and hear classmates’ varied reactions.',
           deepInsight:
             'Guided discussion converts emotional resonance into reasoned ethical inquiry, testing individual intuitions against collective argument.',
+          simpleTakeawayHi:
+            'व्याख्यान और फिल्म के ठीक बाद आप चर्चा करते हैं कि किस बात ने सबसे ज्यादा असर डाला, वैज्ञानिक तथ्य नैतिक फैसलों से कहां मिलते हैं, और बाकी साथियों की प्रतिक्रियाएं कैसी रहीं।',
+          deepInsightHi:
+            'निर्देशित चर्चा भावनात्मक असर को तार्किक नैतिक पड़ताल में बदलती है, और व्यक्तिगत समझ को सामूहिक तर्कों पर परखती है।',
         },
         {
           citation: 'Unit 1 Activity 6: Debating Misinformation, Avoidance & Emotional Toll.',
@@ -304,6 +370,10 @@ const suite: CourseStudySuite = {
             'Why do people deny obvious warming or shut down from climate anxiety? Debating misinformation and emotional burnout helps you recognize denial tactics while staying hopeful and resilient.',
           deepInsight:
             'Examining epistemic denial and eco-anxiety directly operationalizes Gardiner’s concept of moral corruption and Jamieson’s call for psychological resilience.',
+          simpleTakeawayHi:
+            'साफ दिखती गर्मी को लोग क्यों नकारते हैं या जलवायु चिंता से क्यों टूट जाते हैं? गलत सूचना और मानसिक थकान पर बहस करने से आप इनकार की चालों को पहचानते हुए उम्मीद और हिम्मत बनाए रखना सीखते हैं।',
+          deepInsightHi:
+            'ज्ञानगत इनकार और eco-anxiety की जांच सीधे Gardiner की moral corruption की अवधारणा और Jamieson की मनोवैज्ञानिक मजबूती की पुकार को व्यावहारिक रूप देती है।',
         },
         {
           citation: 'Unit 2 Activity 1: Expert Lecture.',
@@ -311,6 +381,10 @@ const suite: CourseStudySuite = {
             'A specialist session on climate justice and SDG 13 shows how international treaties, city plans, and grassroots campaigns actually negotiate fairness.',
           deepInsight:
             'Grounded policy analysis connects abstract distributive principles to concrete governance bottlenecks in SDG 13 implementation.',
+          simpleTakeawayHi:
+            'Climate justice और SDG 13 पर एक विशेषज्ञ सत्र दिखाता है कि अंतरराष्ट्रीय संधियां, शहर की योजनाएं और जमीनी अभियान असल में न्याय की बातचीत कैसे करते हैं।',
+          deepInsightHi:
+            'ठोस नीतिगत विश्लेषण अमूर्त वितरण सिद्धांतों को SDG 13 लागू करने की वास्तविक शासन-बाधाओं से जोड़ता है।',
         },
         {
           citation: 'Unit 2 Activity 2: Short Film and Written Review.',
@@ -318,6 +392,10 @@ const suite: CourseStudySuite = {
             'After watching a focused short film on climate impacts, writing a brief review sharpens your ability to judge arguments, evidence, and ethical framing cleanly.',
           deepInsight:
             'Critical film reviewing trains evaluative synthesis—dissecting implicit justice frameworks in public climate media.',
+          simpleTakeawayHi:
+            'जलवायु प्रभावों पर एक छोटी केंद्रित फिल्म देखने के बाद उसकी संक्षिप्त समीक्षा लिखने से तर्कों, सबूतों और नैतिक दृष्टिकोण को साफ तौर पर परखने की क्षमता तेज होती है।',
+          deepInsightHi:
+            'आलोचनात्मक फिल्म-समीक्षा सार्वजनिक जलवायु मीडिया में छिपे हुए न्याय के ढांचों को अलग करके परखने का अभ्यास कराती है।',
         },
         {
           citation: 'Unit 2 Activity 3: Group Presentation on Social Impact.',
@@ -325,6 +403,10 @@ const suite: CourseStudySuite = {
             'Teams trace how heatwaves, crop failures, and floods hit farmworkers, women, and low-income neighborhoods hardest—making climate inequality visible close to home.',
           deepInsight:
             'Mapping intersectional vulnerability links climate impacts to structural socio-economic inequality rather than treating harm as uniform.',
+          simpleTakeawayHi:
+            'टीमें पता लगाती हैं कि लू, फसल की बर्बादी और बाढ़ खेत मजदूरों, महिलाओं और कम आय वाले मोहल्लों पर सबसे ज्यादा मार क्यों करते हैं—जिससे जलवायु असमानता घर के पास ही साफ दिखती है।',
+          deepInsightHi:
+            'परस्पर जुड़ी कमजोरियों का मानचित्रण जलवायु प्रभावों को एक जैसा मानने के बजाय उन्हें ढांचागत सामाजिक-आर्थिक असमानता से जोड़ता है।',
         },
         {
           citation: 'Unit 2 Activity 4: Project on Environmental Justice / SDG 13.',
@@ -332,6 +414,10 @@ const suite: CourseStudySuite = {
             'You design a focused mini-project tackling one concrete justice challenge under SDG 13, weighing fair solutions for all stakeholders involved.',
           deepInsight:
             'Applied policy design integrates Hayward’s rights baseline with Marquardt and Schreurs’s institutional realism.',
+          simpleTakeawayHi:
+            'आप SDG 13 के तहत किसी एक ठोस न्याय चुनौती को हल करने के लिए छोटा प्रोजेक्ट डिजाइन करते हैं, जिसमें जुड़े सभी लोगों के लिए न्यायपूर्ण विकल्प तौले जाते हैं।',
+          deepInsightHi:
+            'व्यावहारिक नीति-डिजाइन Hayward के अधिकारों की बुनियाद को Marquardt और Schreurs के संस्थागत यथार्थवाद के साथ मिलाता है।',
         },
         {
           citation: 'Unit 2 Activity 5: Telling Stories About the Climate Crisis.',
@@ -339,6 +425,10 @@ const suite: CourseStudySuite = {
             'Sharing personal or community stories shows how changing seasons and weather touch ordinary lives, building empathy where dry statistics often fail.',
           deepInsight:
             'Storytelling activates moral imagination across temporal and spatial distance, countering abstract collective-action apathy.',
+          simpleTakeawayHi:
+            'व्यक्तिगत या सामुदायिक कहानियां साझा करने से दिखता है कि बदलते मौसम आम जिंदगियों को कैसे छूते हैं, और जहां सूखे आंकड़े असर नहीं कर पाते वहां यह संवेदना जगाती है।',
+          deepInsightHi:
+            'कथा-वाचन समय और दूरी के पार नैतिक कल्पना को सक्रिय करता है, जो अमूर्त सामूहिक उदासीनता का तोड़ बनता है।',
         },
         {
           citation: 'Unit 2 Activity 6: Reading Popular Climate Literature.',
@@ -346,6 +436,10 @@ const suite: CourseStudySuite = {
             'Reading short essays or fiction about climate change reveals how writers help everyday readers picture future worlds and moral dilemmas vividly.',
           deepInsight:
             'Literary engagement bridges conceptual ethics and cultural imagination, illuminating lived human–ecological entanglements.',
+          simpleTakeawayHi:
+            'जलवायु परिवर्तन पर छोटे निबंध या कहानियां पढ़ने से पता चलता है कि लेखक आम पाठकों को आने वाली दुनिया और नैतिक दुविधाओं की जीती-जागती तस्वीर कैसे दिखाते हैं।',
+          deepInsightHi:
+            'साहित्यिक जुड़ाव वैचारिक नैतिकता को सांस्कृतिक कल्पना से जोड़कर इंसान और प्रकृति के उलझे रिश्तों को उजागर करता है।',
         },
         {
           citation: 'Unit 2 Activity 7: Debate on Climate Education & Awareness.',
@@ -353,6 +447,10 @@ const suite: CourseStudySuite = {
             'You debate why simple fact-sheets rarely change behavior and brainstorm honest, creative ways to spark real climate awareness on campus and beyond.',
           deepInsight:
             'Evaluating pedagogical and communication strategies probes the gap between cognitive awareness and collective behavioral transformation.',
+          simpleTakeawayHi:
+            'आप इस पर बहस करते हैं कि सिर्फ जानकारी के पर्चे व्यवहार क्यों नहीं बदल पाते, और परिसर व समाज में सच्ची जलवायु जागरूकता जगाने के ईमानदार व रचनात्मक तरीके खोजते हैं।',
+          deepInsightHi:
+            'शिक्षण और संवाद रणनीतियों का मूल्यांकन केवल जानकारी होने और सामूहिक व्यवहार बदलने के बीच की खाई की जांच करता है।',
         },
         {
           citation: 'Unit 2 Activity 8: Awareness Drive / Field Trip.',
@@ -360,6 +458,10 @@ const suite: CourseStudySuite = {
             'Stepping outside the classroom—whether visiting a local watershed, waste plant, or running a campus drive—grounds big theories in tangible neighborhood action.',
           deepInsight:
             'Experiential fieldwork translates abstract civic responsibility into situated ecological praxis.',
+          simpleTakeawayHi:
+            'कक्षा से बाहर निकलकर—चाहे किसी स्थानीय जलाशय या कचरा संयंत्र को देखना हो या परिसर में अभियान चलाना—बड़े सिद्धांतों को ठोस स्थानीय कार्रवाई से जोड़ देता है।',
+          deepInsightHi:
+            'अनुभवात्मक क्षेत्र-कार्य अमूर्त नागरिक जिम्मेदारी को स्थानीय पारिस्थितिक अभ्यास में बदलता है।',
         },
         {
           citation: 'Unit 2 Activity 9: Student-Organized Solutions & Activism Workshop.',
@@ -367,6 +469,10 @@ const suite: CourseStudySuite = {
             'In the capstone workshop, students take the lead—designing practical, fair campus or community initiatives that turn ethical understanding into real momentum.',
           deepInsight:
             'Student-led deliberative action synthesizes normative ethics, governance literacy, and civic agency into constructive climate engagement.',
+          simpleTakeawayHi:
+            'अंतिम कार्यशाला में विद्यार्थी नेतृत्व संभालते हैं—परिसर या समुदाय के लिए व्यावहारिक और न्यायपूर्ण पहलें बनाते हैं जो नैतिक समझ को वास्तविक गति में बदलती हैं।',
+          deepInsightHi:
+            'विद्यार्थी-नेतृत्व वाली विचारशील पहल मानक नैतिकता, शासन की समझ और नागरिक क्षमता को रचनात्मक जलवायु सहभागिता में एकजुट करती है।',
         },
       ],
       concepts: [
@@ -374,6 +480,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Dale Jamieson (2015): "Two Cheers for Climate Justice" & Beyond Paradigm Harms',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Dale Jamieson अपने लेख में ’Climate Justice’ को दो cheers तो खुशी से देते हैं, लेकिन तीसरा रोक लेते हैं। वजह यह है कि हमारी आम अदालत वाली न्याय-समझ ’Jack ने Jill की साइकिल चुराई’ जैसे साफ मामलों के लिए बनी है—जहां एक गुनहगार, एक पीड़ित और साफ इरादा हो—जबकि जलवायु संकट में करोड़ों लोगों की रोजमर्रा की गतिविधियों से धीरे-धीरे नुकसान जमा होता है।',
+          simpleDeepHi:
+            'Jamieson मानते हैं कि Climate Justice ने अमीर और गरीब देशों की असमानता को उजागर करने का बड़ा काम किया है (दो cheers), पर सिर्फ पुराने अपराधी-खोजने वाले मॉडल से वैश्विक संधियां नहीं बन पा रहीं। इसलिए न्याय के साथ हमें आगे की ओर देखने वाला व्यावहारिक सहयोग, संस्थागत सुधार और संयम व जिम्मेदारी जैसे ’green virtues’ भी विकसित करने होंगे।',
           layer1_whatIsIt:
             'In *"Two Cheers for Climate Justice"* (*Social Research* 82(3), 2015, pp. 791–809), philosopher **Dale Jamieson** asks a bracingly honest pragmatic question: *Why hasn’t moral outrage over **"Climate Justice"** produced transformative global climate treaties?* Giving Climate Justice **two enthusiastic cheers** (`applauding its spotlight on unequal North–South exposure, poverty equity, and rights!`), Jamieson withholds a **third cheer** because **climate disruption shatters our inherited "Paradigm Moral Harm" (`Jack intentionally stealing Jill’s bicycle right now!`)**—meaning narrow backward-looking legal blame/punishment narratives frequently stall rather than spark pragmatic global transformation!',
           layer2_whyItMattersAndAnalogy:
@@ -391,6 +501,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Marquardt & Schreurs (2024): Governing the Climate Crisis — Three Challenges for SDG 13',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Marquardt और Schreurs बताते हैं कि UN के SDG 13 के पोस्टर और Paris Agreement की तारीफों के बावजूद जमीन पर काम तीन बड़ी वजहों से अटक जाता है। देश बाध्यकारी नियम मानने के बजाय स्वैच्छिक वादे (NDCs) करते हैं जो पूरे नहीं पड़ते, गरीब देशों के सामने बिजली पहुंचाने व गरीबी मिटाने से टकराव होता है, और स्थानीय से लेकर वैश्विक स्तर तक तालमेल बिगड़ा रहता है।',
+          simpleDeepHi:
+            'तीन शासन-अड़चनों में पहला है Ambition–Implementation Deficit (कमजोर राष्ट्रीय संकल्प और लागू न होने का अंतर); दूसरा है अन्य विकास लक्ष्यों के साथ Just Transition का तनाव (जैसे बिना वैकल्पिक रोजगार के कोयला बंद न हो पाना); और तीसरा है Polycentric Multi-Level Coordination की कमी, जहां राष्ट्रीय नीतियां, शहरों के कदम और वैश्विक वित्त एक साथ जुड़ नहीं पाते।',
           layer1_whatIsIt:
             'In *"Governing the Climate Crisis: Three Challenges for SDG 13"* (2024, pp. 21–46), political scientists **Jens Marquardt and Miranda Schreurs** examine **UN Sustainable Development Goal 13 (`"Take urgent action to combat climate change and its impacts"`)**—revealing why even universal diplomatic applause (`the 2015 Paris Agreement & Agenda 2030`) stalls inside **three entrenched global governance challenges**: **(1) The Ambition & Sovereign-Fragmentation Gap**, **(2) Tension Between Climate Action (`SDG 13`) and Socio-Economic Development Goals (`No Poverty SDG 1 / Clean Energy SDG 7`)**, and **(3) Multi-Level Coordination & Political Contestation**!',
           layer2_whyItMattersAndAnalogy:
@@ -408,6 +522,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Dale Jamieson (1996): Ethics of Intentional Climate Change (`Geoengineering` Hazards)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अगर कोई बीमार इंसान अपनी बुरी आदतें छोड़ने के बजाय बुखार दबाने वाली एक खतरनाक मशीन लगा ले, तो संकट टलने के बजाय और उलझ सकता है—Dale Jamieson 1996 में यही चेतावनी Solar Radiation Management (SRM) जैसी Geoengineering तकनीकों के बारे में देते हैं। आसमान में sulfate कण छिड़ककर धूप रोकने का फैसला कौन लेगा, और अगर इससे कहीं मानसून रुक गया या सूखा पड़ा तो जिम्मेदार कौन होगा?',
+          simpleDeepHi:
+            'Jamieson के चार तीखे नैतिक विरोध हैं: क्षेत्रीय मौसम बिगड़ने का खतरा जिससे प्राकृतिक आपदा राजनीतिक अन्याय बन जाएगी; लोकतांत्रिक सहमति के बिना एकतरफा इस्तेमाल का जोखिम; Moral Hazard (लोग उत्सर्जन घटाना छोड़ देंगे कि तकनीक तो है ही); और Termination Shock (अगर छिड़काव अचानक रुक गया तो धरती एकदम भभक उठेगी), जबकि समुद्र का acidification वैसे ही चलता रहेगा।',
           layer1_whatIsIt:
             'Decades before Silicon Valley hype revived stratospheric sulfate spraying (**Solar Radiation Management / `SRM`**), **Dale Jamieson (1996)** (*"Ethics and Intentional Climate Change"*, *Climatic Change* 33: 323–336) pioneered **Geoengineering Ethics**, distinguishing *unintended* accidental carbon warming from **Intentional Climate Engineering**—warning fiercely against treating planetary aerosol injections as an easy rescue pill across **four acute moral perils**: **Scientific Uncertainty/Regional Harm**, **Governance Monopoly**, **Moral Hazard (`Mitigation Laziness`)**, and **Anthropocentric Hubris**!',
           layer2_whyItMattersAndAnalogy:
@@ -425,6 +543,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c4',
           name: 'Pankaj Jain (2019): Climate Engineering From Hindu–Jain Perspectives & SBC 4 Cross-Synthesis',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Pankaj Jain आधुनिक geoengineering को Hindu और Jain परंपराओं के सामने रखकर पूछते हैं कि जब कोई ज्यादा मीठा खाकर खुद को बीमार कर ले तो इलाज मशीन से शरीर ढकना है या संयम सीखना? धर्म की दृष्टि में Ahiṃsā (किसी जीव या मानसून को चोट न पहुंचाना) और Aparigraha (फालतू जमाखोरी व लालच कम करना) तकनीकी घमंड से कहीं ज्यादा टिकाऊ रास्ता दिखाते हैं।',
+          simpleDeepHi:
+            'Jain चार धर्मी कसौटियां देते हैं: Aparigraha सीधे geoengineering के Moral Hazard को चुनौती देता है कि बिना भोग घटाए आसमान ढकना गलत है; Ahiṃsā संभावित पर्यावरणीय हिंसा से रोकता है; वैदिक Bhūmi भक्ति धरती को प्रयोगशाला बनने से बचाती है; और Jain Anekāntavāda हमें ज्ञान की सीमा याद दिलाकर विनम्रता सिखाता है—जो Jamieson और SDG 13 के साथ मिलकर एक संपूर्ण नीति बनाता है।',
           layer1_whatIsIt:
             'In *"Climate Engineering From Hindu–Jain Perspectives"* (*Zygon* 54(4), 2019, pp. 826–836), scholar **Pankaj Jain** puts contemporary planetary **Geoengineering (`SRM` / Intentional Climate Manipulation)** directly into critical conversation with classical **Hindu and Jain dharma frameworks** (`Ahiṃsā, Aparigraha, Karma, Vedic Bhūmi sanctity, and Bishnoi / sacred-grove traditions`): arguing that *trying to engineer planetary skies mechanically while leaving unlimited consumer greed (`parigraha`) untouched* deepens ecological violence (**hiṃsā**), yet probing carefully whether emergency compassion (**karuṇā / lokasaṃgraha**) permits bounded protective action without arrogant hubris!',
           layer2_whyItMattersAndAnalogy:

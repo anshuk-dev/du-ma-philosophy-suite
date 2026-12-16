@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'When you open your eyes in the morning, it feels obvious that you are a solid, self-aware observer looking out at a fixed world of objects. Continental philosophy asks: is that really how human experience works? This course traces four revolutionary European thinkers who dismantle that tidy picture. First, Hegel shows that truth is not a static slogan on a postcard, but a living journey that unfolds through conflict and growth. Next, Husserl teaches us to pause our everyday assumptions and examine how the mind actively gives meaning to everything it experiences. Then Heidegger turns to moments of deep anxiety, when ordinary things slip away and we confront existence itself and "nothingness." Finally, Freud reveals that we are not even masters in our own minds: hidden desires, bodily instincts, and an inner moral judge shape us from beneath conscious awareness.',
+    simpleOverviewHi:
+      'सुबह आँख खोलते ही हमें लगता है कि हम एक ठोस, सचेत व्यक्ति हैं जो बाहर की स्थिर दुनिया को देख रहे हैं। Continental Philosophy पूछती है: क्या इंसान का अनुभव वाकई इतना सीधा है? यह कोर्स यूरोप के चार बड़े क्रांतिकारी thinkers को दिखाता है जो इस सीधी तस्वीर को पलट देते हैं। Unit 1 में Hegel बताते हैं कि सच किसी पोस्टकार्ड पर लिखा स्थिर नारा नहीं, बल्कि संघर्ष और बदलाव से गुज़रती हुई एक जीवंत यात्रा है। फिर Unit 2 में Husserl हमें सिखाते हैं कि हम अपनी रोज़मर्रा की धारणाओं को कुछ पल रोककर (bracket करके) देखें कि हमारा मन हर अनुभव को अर्थ कैसे देता है। आगे Unit 3 में Heidegger गहरी बेचैनी (**Angst**) के पलों की बात करते हैं जब जानी-पहचानी चीज़ें फिसल जाती हैं और हम "nothing" के सामने खड़े होते हैं; और आखिर में Unit 4 में Freud खुलासा करते हैं कि हम अपने ही मन के मालिक नहीं हैं—छुपी हुई इच्छाएं, शरीर की ऊर्जा (Id) और अंदर बैठा एक नैतिक जज (Super-Ego) हमें चेतना के नीचे से चलाते रहते हैं।',
     whatIsIt:
       'Continental Philosophy—as framed in DU M.A. Core DSC 8—investigates how nineteenth- and twentieth-century European thinkers dismantle the comforting picture of a transparent subject standing outside a static world of ready-made objects. Rather than treating truth as a finished proposition, consciousness as a mental box, Being as one more thing among things, or the self as sovereign master in its own house, **Hegel, Husserl, Heidegger, and Freud** uncover the hidden historical, intentional, ontological, and unconscious conditions that make experience, knowledge, and moral agency possible.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'This unit examines G. W. F. Hegel’s programmatic *Preface to The Phenomenology of Spirit* (Kaufmann 1966; Yovel 2005). It covers why philosophical truth cannot be compressed into isolated results or dogmas but unfolds as an **organic unity** ("The True is the Whole"); why **Substance must be grasped equally as Subject**; the nature of **Spirit (*Geist*)** and the **Absolute** as self-mediating *result* forged through the labor of the negative; and **dialectics as an immanent method** operating via determinate negation, *Aufhebung*, and the speculative proposition—contrasted sharply with mathematical, historical, and Romantic-intuitive formalisms.',
       simpleIntro:
         'Have you ever tried to understand a friend solely by memorizing one label about them, like "stubborn" or "generous"? It fails because people grow through contradictions and lived experience. Hegel argues that philosophy works the same way. Truth cannot be captured in a neat, final summary; "the true is the whole," meaning both the seed and the blossom, the struggle and the outcome. Through what he calls dialectics (learning through contradiction and overcoming), spirit—meaning human consciousness and shared culture—discovers who it is by confronting challenges, absorbing what was partial, and moving to a richer level.',
+      simpleIntroHi:
+        'क्या आपने कभी किसी दोस्त को सिर्फ एक लेबल—जैसे "ज़िद्दी" या "उदार"—याद करके पूरी तरह समझने की कोशिश की है? ऐसा तरीका नाकाम रहता है क्योंकि इंसान विरोधों, गलतियों और अनुभवों से गुज़रकर बड़ा होता है। Hegel कहते हैं कि दर्शन (philosophy) भी बिल्कुल ऐसे ही काम करता है। सच को किसी छोटे, अंतिम सारांश में नहीं समेटा जा सकता; उनका मशहूर वाक्य है "the true is the whole"—यानी बीज, कली, फूल और फल सब मिलकर ही पूरा सच बनाते हैं। इसी dialectics (टकराव और विकास की प्रक्रिया) के ज़रिए मानव चेतना और संस्कृति (**Geist / Spirit**) चुनौतियों से टकराकर, अधूरी बातों को पचाकर एक गहरे स्तर पर खुद को पहचानती है।',
       readingGuides: [
         {
           citation: 'Hegel (1966 / Yovel 2005), Preface to The Phenomenology of Spirit',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Hegel warns against treating truth like a ready-made answer you can pocket like a coin. Just as an oak tree is not just the acorn or the trunk, truth is the entire living process of growth. Real understanding comes from doing the hard work of thinking through mistakes rather than hiding behind vague, mystical slogans.',
           deepInsight:
             'Hegel’s claim that Substance must become Subject redefines reality not as an inert thing, but as self-differentiating Spirit (Geist). Through determinate negation and Aufhebung (canceling yet preserving), each partial standpoint collapses under its own internal standards, turning the speculative proposition into a fluid self-movement rather than a static predication.',
+          simpleTakeawayHi:
+            'Hegel चेतावनी देते हैं कि सच को किसी तैयार सिक्के की तरह जेब में डालने की कोशिश मत कीजिए। जैसे बरगद का पेड़ सिर्फ उसकी गुठली या सिर्फ उसका तना नहीं है, वैसे ही सच उसके पूरे विकास की जीवंत प्रक्रिया है। असली समझ हवा में लटके रहस्यमयी नारों से नहीं, बल्कि अपनी गलतियों और विरोधों के बीच सोचने की कड़ी मेहनत से आती है।',
+          deepInsightHi:
+            'Hegel का यह दावा कि Substance को Subject भी बनना होगा, वास्तविकता को किसी जड़ वस्तु की जगह आत्म-विभेदन करने वाले Spirit (Geist) के रूप में परिभाषित करता है। Determinate negation और Aufhebung (निरस्त करते हुए सुरक्षित व ऊपर उठाना) के ज़रिए हर अधूरा दृष्टिकोण अपनी ही आंतरिक शर्तों के नीचे टूटता है, जिससे speculative proposition एक स्थिर कथन के बजाय खुद आगे बढ़ने वाली गति बन जाती है।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'The True Is the Whole: Organic Unity and the Critique of Bare Results',
           tier: 'Basic',
+          simpleBasicsHi:
+            '*The Phenomenology of Spirit* की भूमिका (Preface) में Hegel उस मांग को ठुकराते हैं कि किसी दार्शनिक किताब के शुरू में ही उसका "अंतिम नतीजा" एक लाइन में बता दिया जाए। सच कोई नया ढला हुआ सिक्का नहीं जिसे बिना मेहनत के जेब में रख लिया जाए, बल्कि **the True is the whole (*Das Wahre ist das Ganze*)**। जैसे कली फूल बनने में गायब हो जाती है और फूल फल आने पर झड़ जाता है, पर इनमें से कोई "गलत" नहीं—तीनों मिलकर एक ही पौधे की जीवंत एकता बनाते हैं।',
+          simpleDeepHi:
+            'Hegel दो बड़े फर्क समझाते हैं: किसी किताब का **Preface** एक बाहरी परिचय भर है, जबकि दर्शन में असल चीज़ (*die Sache selbst*) पूरी प्रक्रिया के अमल से ही खुलती है। साथ ही वे कहते हैं कि जो सिर्फ परिचित हो (**Bekannt**), वह अभी सचमुच जाना हुआ (**Erkannt**) नहीं होता—अधूरे नतीजे बिना सबूत के खाली रटंत जैसे हैं।',
           layer1_whatIsIt:
             'In the opening sections of the *Preface to The Phenomenology of Spirit*, Hegel rejects the common demand to summarize a philosophical system by stating its "aim and final results" upfront. Truth is not a lifeless conclusion handed over like a newly minted coin (*wie ausgeprägte Münze*); rather, **the True is the whole** (*Das Wahre ist das Ganze*), an **organic unity** in which every developmental stage—from partial truth through contradiction to deeper comprehension—is an indispensable moment of the living system.',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Substance as Subject and the Nature of Spirit (Geist)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Hegel की सबसे प्रसिद्ध बात है कि वास्तविकता को सिर्फ **Substance** (एक स्थिर, बुनियादी चीज़) के रूप में नहीं, बल्कि बराबर **Subject** के रूप में समझना चाहिए। जैसे Spinoza ने ईश्वर/प्रकृति को एक विशाल शांत समुद्र माना जिसमें इंसान बस लहरों की तरह हैं जो खुद को पहचान नहीं पातीं—Hegel पूछते हैं कि अगर दुनिया सिर्फ जड़ पदार्थ होती, तो उसमें आज़ादी, चेतना और खुद को जानने की क्षमता कहाँ से आती? यही आत्म-जागरूकता और सांस्कृतिक विकास **Spirit (*Geist*)** है।',
+          simpleDeepHi:
+            '**Living Substance** असल में **Subject** है क्योंकि वह खुद को सामने रखती है (*Sichselbstsetzen*), खुद से बाहर अजनबी दुनिया में उतरती है (self-othering / alienation), और फिर संघर्ष और अनुभव (**Bildung**) से होते हुए वापस अपने पास लौटकर खुद को पहचानती है। इसलिए **Spirit (Geist)** कोई आकाश में बैठा भूत नहीं, बल्कि इतिहास और समाज में खुद को जानने वाली वास्तविकता की गति है।',
           layer1_whatIsIt:
             'Hegel’s most famous programmatic thesis in the *Preface* declares: *"Everything turns on grasping and expressing the True, not only as Substance, but equally as Subject."* **Substance** signifies an ultimate ground of reality, whereas **Subject** signifies living self-activity—the movement of positing oneself, alienating oneself into otherness, and returning knowingly to oneself. **Spirit (*Geist*)** is precisely Substance realized as Subject: self-knowing, communal, historical actuality.',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'The Absolute as Result, the Labor of the Negative, and the Critique of Formalism',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'कुछ thinkers सीधे **Absolute** से शुरुआत कर देते हैं मानो किसी बंदूक से गोली दाग दी गई हो ("shot from a pistol")। इसके उलट Hegel कहते हैं कि **Absolute** शुरुआत नहीं, बल्कि एक **Result (*Resultat*)** है—यानी वह अंत में ही वह बन पाता है जो वह सच में है। जैसे किसी चार-भाग वाले संगीत में सीधे आखिरी सुर बजा देने से कोई असर नहीं होता जब तक बीच के उतार-चढ़ाव और तनाव न झेले गए हों; वैसे ही सच तक पहुँचने के लिए "labor of the negative" (मेहनत, दर्द और धैर्य) से गुज़रना ज़रूरी है।',
+          simpleDeepHi:
+            'Hegel खाली **Formalism** की निंदा करते हैं जो हर चीज़ पर एक ही रंग पोतकर उसे "Absolute" कह देता है (जैसे अँधेरी रात में सारी गायें काली दिखती हैं)। असली **Absolute** तब पैदा होता है जब **Verstand** (विश्लेषण करने वाली बुद्धि) टूटन और नकारात्मकता (**Arbeit des Negativen**) के साथ टिकी रहती है, और सारा बदलाव मिलकर एक ऐसे नाच (**Bacchanalian revel**) जैसा बन जाता है जहाँ कोई भी हिस्सा शांत नहीं, पर पूरा नाच खुद में स्थिर है।',
           layer1_whatIsIt:
             'Against philosophies that begin immediately with the Absolute as an unexplained premise ("shot from a pistol"), Hegel insists in the *Preface* that **of the Absolute it must be said that it is essentially a result** (*Resultat*)—that only at the end is it what it truly is. Achieving this Absolute demands the **"seriousness, the suffering, the patience, and the labor of the negative"** (*Arbeit des Negativen*), rejecting both cheap "edification" (*Erbauung*) and schematic formalism.',
           layer2_whyItMattersAndAnalogy:
@@ -127,6 +147,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c4',
           name: 'Dialectics as Immanent Self-Movement: Determinate Negation, Aufhebung, and the Speculative Proposition',
           tier: 'Expert',
+          simpleBasicsHi:
+            'अक्सर किताबों में Hegel की **dialectics** को "thesis–antithesis–synthesis" का रटा-रटाया फॉर्मूला बता दिया जाता है—हालांकि Hegel खुद इस शब्दावली का इस्तेमाल Preface में कभी नहीं करते। उनके लिए dialectics कोई बाहर से लगाया गया गणित का फॉर्मूला नहीं है (जैसे ज्यामिति में त्रिभुज साबित करने के लिए बाहर से एक लकीर खींचना); बल्कि हर अधूरे विचार की अपनी अंदरूनी कमी ही उसे आगे धकेलती है।',
+          simpleDeepHi:
+            'Hegel की पद्धति तीन गहरे सिद्धांतों पर टिकती है: (1) **Determinate Negation** (जब कोई दृष्टिकोण फेल होता है तो सब कुछ शून्य नहीं होता, बल्कि उस खास कमी से एक नया, ज़्यादा समृद्ध रूप निकलता है); (2) **Aufhebung** (पुरानी अवस्था को रद्द करना, पर उसके काम के हिस्से को बचाकर ऊँचे स्तर पर ले जाना); और (3) **Speculative Proposition**, जहाँ subject और predicate के बीच का झटका (*Gegenstoß*) विचार को आगे बढ़ाता है।',
           layer1_whatIsIt:
             'For Hegel, **dialectics** is neither a formal logic textbook rule nor an external argumentative trick ("thesis–antithesis–synthesis"—a Fichtean/Chalybäus label Hegel never uses in the *Preface*). Rather, dialectic is the **immanent self-movement of the concept** (*die immanente Bewegung des Begriffs*): every limited standpoint generates its own internal breakdown (**determinate negation**), preserving and elevating its core truth into a higher configuration (***Aufhebung***), expressed linguistically through the **speculative proposition** (*der spekulative Satz*).',
           layer2_whyItMattersAndAnalogy:
@@ -245,6 +269,8 @@ const suite: CourseStudySuite = {
         'This unit examines Edmund Husserl’s 1910/1911 Göttingen lectures in *The Basic Problems of Phenomenology* (Chapters 1 & 7, Farin & Hart trans., 2006). It traces the radical transition from the **natural attitude** (where everyday life and positive empirical sciences uncritically posit a pre-given spatiotemporal world) to the **phenomenological attitude**; clarifies the **intentionality of consciousness** (*cogito–cogitatum*); details the Husserlian **theory of reductions** (*epochē*, phenomenological reduction, and Ch. 7’s double/intersubjective widening via empathy); and executes Husserl’s foundational **critique of psychologism**, distinguishing transcendental phenomenology from naturalistic psychology.',
       simpleIntro:
         'In everyday life, you automatically assume the coffee mug on your desk exists independently out there, and your mind merely takes a mental snapshot of it. Edmund Husserl asks you to hit pause on that habit. What if we bracket—set aside—our assumptions about what causes things, and look directly at how anything appears to consciousness at all? You will notice that your mind is never an empty box: it is always directed toward something, whether remembering a song, fearing a storm, or judging a proof. This unit explores how Husserl builds a rigorous science of pure experience.',
+      simpleIntroHi:
+        'रोज़मर्रा की ज़िंदगी में आप बिना सोचे मान लेते हैं कि मेज़ पर रखा कॉफी मग बाहर स्वतंत्र रूप से मौजूद है, और आपका दिमाग बस उसकी एक फोटो खींच रहा है। Edmund Husserl कहते हैं कि ज़रा इस आदत को रोकिए (pause कीजिए)। क्या हो अगर हम बाहर की चीज़ों के होने या न होने के बारे में अपनी पक्की मान्यताओं को कुछ देर अलग रख दें (**bracket** कर दें), और सीधे यह देखें कि कोई भी चीज़ हमारी चेतना (consciousness) में प्रकट कैसे होती है? तब आप पाएंगे कि आपका मन कभी कोई खाली डिब्बा नहीं होता: वह हमेशा किसी न किसी चीज़ की ओर झुका होता है—चाहे वह किसी गाने को याद करना हो, किसी तूफ़ान से डरना हो या किसी बात को परखना। यही unit दिखाती है कि Husserl शुद्ध अनुभव का एक सटीक विज्ञान कैसे बनाते हैं।',
       readingGuides: [
         {
           citation: 'Husserl (2006), The Basic Problems of Phenomenology (Chs. 1 & 7)',
@@ -252,6 +278,10 @@ const suite: CourseStudySuite = {
             'Husserl asks us to step out of the "natural attitude"—our automatic belief that the world is just a collection of physical things bumping into a brain. By suspending that assumption (epoche), we notice that consciousness is always "intentional," meaning always aimed at an object as experienced, like hearing a melody rather than just airwaves.',
           deepInsight:
             'Husserl dismantles both psychologism and representationalism by distinguishing natural apperception from transcendental constitution. Through the phenomenological and eidetic reductions, the cogito–cogitatum correlation reveals how objective meaning—and even shared intersubjective reality—is constituted within pure consciousness without collapsing logic into empirical psychology.',
+          simpleTakeawayHi:
+            'Husserl हमें "natural attitude"—यानी यह अंधी आदत कि दुनिया बस दिमाग से टकराती हुई भौतिक चीज़ों का ढेर है—से बाहर निकलने को कहते हैं। इस मान्यता को कुछ देर स्थगित (epochē) करते ही हम देखते हैं कि चेतना हमेशा "intentional" होती है, यानी वह हमेशा किसी अनुभव के विषय की ओर मुड़ी रहती है—जैसे हम हवा की तरंगें नहीं बल्कि एक सुर या धुन सुनते हैं।',
+          deepInsightHi:
+            'Husserl natural apperception और transcendental constitution के बीच फर्क करके psychologism और representationalism दोनों को ध्वस्त करते हैं। Phenomenological और eidetic reductions के माध्यम से cogito–cogitatum का रिश्ता दिखाता है कि वस्तुनिष्ठ अर्थ—यहाँ तक कि साझा intersubjective दुनिया भी—logic को empirical psychology में बदले बिना शुद्ध चेतना में कैसे बनती है।',
         },
       ],
       concepts: [
@@ -259,6 +289,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'The Natural Attitude vs. the Phenomenological Attitude',
           tier: 'Basic',
+          simpleBasicsHi:
+            '*The Basic Problems of Phenomenology* के Chapter 1 में Husserl बताते हैं कि हम सभी जन्म से **Natural Attitude (*natürliche Einstellung*)** में जीते हैं—जैसे हमेशा रंगीन चश्मा पहनकर दुनिया देखना और खुद चश्मे को कभी न देखना। हम मानकर चलते हैं कि पत्थर, पेड़, इंसान और यहाँ तक कि विज्ञान की प्रयोगशालाएं बाहर सीधे मौजूद हैं। इसके उलट **Phenomenological Attitude** वह कदम है जहाँ हम एक पल रुककर खुद उस "चश्मे" और अनुभव करने के तरीके को देखने लगते हैं।',
+          simpleDeepHi:
+            'Husserl दिखाते हैं कि physics, biology और यहाँ तक कि empirical psychology भी इसी **natural attitude** के भीतर काम करती हैं—वे दुनिया के अस्तित्व को पहले से मानकर चलती हैं। इसलिए अगर हमें यह समझना है कि "दुनिया हमारे लिए प्रकट कैसे होती है", तो हमें प्राकृतिक विज्ञानों से अलग एक नया **phenomenological** दृष्टिकोण अपनाना होगा।',
           layer1_whatIsIt:
             'In Chapter 1 of *The Basic Problems of Phenomenology*, Husserl defines the **natural attitude** (*natürliche Einstellung*) as our default, pre-philosophical posture toward reality: I immediately find myself awake in a pre-given spatiotemporal world of physical things, living bodies, values, and other persons simply "on hand" (*vorhanden*). The **phenomenological attitude** breaks with this naive acceptance—not by denying the world, but by stepping back to examine *how* any world comes to appear and hold validity for consciousness at all.',
           layer2_whyItMattersAndAnalogy:
@@ -276,6 +310,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'The Intentionality of Consciousness: Cogito, Cogitatum, and Rejection of Representationism',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Descartes और Locke जैसे पुराने thinkers अक्सर मन को एक बंद अंधेरे कमरे या थिएटर जैसा मानते थे, जहाँ बाहरी चीज़ों की छोटी-छोटी नकल (mental images) अंदर बनती हैं—जिससे यह शक खड़ा होता था कि अंदर की तस्वीर बाहर की असली चीज़ से मिलती भी है या नहीं। Husserl इसे खारिज करते हैं और कहते हैं कि चेतना की बुनियादी प्रकृति **Intentionality** है: हर सचेत अनुभव हमेशा **किसी चीज़ की चेतना (*Bewusstsein von etwas*)** होता है।',
+          simpleDeepHi:
+            'Intentionality में अनुभव की क्रिया (**cogito**) और अनुभव में दिखाई देने वाला विषय (**cogitatum**) एक-दूसरे से अविभाज्य रूप से जुड़े हैं। हम किसी नकल या copy को नहीं, बल्कि खुद सामने दिखते पेड़ या याद आते चेहरे को सीधे अनुभव करते हैं—इसे Husserl **transcendence within immanence** कहते हैं, जिससे representationism का बंद कमरा टूट जाता है।',
           layer1_whatIsIt:
             '**Intentionality** (*Intentionalität*) is the defining structural law of consciousness: every conscious act is essentially **consciousness *of* something** (*Bewusstsein von etwas*). Perceiving is perceiving a perceived tree; judging is judging a state of affairs; remembering is remembering a past event. Rather than being an empty container stuffed with internal "mental pictures" (*Vorstellungen*), consciousness is intrinsically self-transcending openness toward an intended object (*cogitatum*).',
           layer2_whyItMattersAndAnalogy:
@@ -293,6 +331,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'The Husserlian Theory of Reductions: Epochē, Eidetic Reduction, and Intersubjective Widening',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'मान लीजिए आप कोई रोमांचक फिल्म देख रहे हैं और अचानक आप यह अध्ययन करना चाहते हैं कि *फिल्म डर या सस्पेंस कैसे पैदा करती है*। इसके लिए आप सिनेमा हॉल नहीं जलाएंगे और न ही कहेंगे कि कलाकार असली इंसान नहीं हैं; आप बस कहानी में बहने की अपनी भावना को कुछ पल रोक देंगे। Husserl का **Epochē** और **Phenomenological Reduction** बिल्कुल यही है: हम दुनिया के होने पर Descartes जैसा शक नहीं करते, बल्कि अपने अस्तित्व-संबंधी विश्वासों को कोष्ठक में (**bracket / *einklammern***) रखकर शुद्ध अनुभव को देखते हैं।',
+          simpleDeepHi:
+            'Chapter 7 में Husserl इस प्रक्रिया को दो और स्तरों तक ले जाते हैं: **Eidetic Reduction**, जहाँ हम अलग-अलग उदाहरणों से किसी अनुभव के अपरिवर्तनीय सार (**Eidos**) को पकड़ते हैं; और फिर वह दिखाते हैं कि **memory** और **empathy (*Einfühlung*)** के ज़रिए इस reduction में सिर्फ "मैं" अकेला नहीं, बल्कि दूसरे लोगों के साथ साझा **intersubjective** दुनिया भी शामिल हो जाती है।',
           layer1_whatIsIt:
             'The **phenomenological reduction**—initiated by the **epochē** (*ἐποχή*, suspension/bracketing)—is Husserl’s methodological gate into pure phenomenology. Rather than denying the world or doubting it like Descartes, the phenomenologist **brackets (*einklammern*)** the existential positing of the natural world and all empirical sciences, suspending belief-commitment so that pure consciousness and its essential structures (**eidetic reduction / *Wesensschau***) stand revealed for rigorous description.',
           layer2_whyItMattersAndAnalogy:
@@ -310,6 +352,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c4',
           name: 'The Critique of Psychologism: Naturalistic Apperception vs. Transcendental Constitution',
           tier: 'Expert',
+          simpleBasicsHi:
+            'अगर कोई कहे कि "2 + 2 = 4 सिर्फ इसलिए सच है क्योंकि इंसान के दिमाग के neurons ऐसे ही चलते हैं", तो कल को दिमाग की बनावट बदलने पर गणित भी बदल जाएगा! इसी गलती को **Psychologism** कहते हैं—यानी logic या गणित के आदर्श नियमों को इंसान के दिमाग की भौतिक या मनोवैज्ञानिक प्रक्रिया मान लेना। Husserl दिखाते हैं कि कोई भी **empirical psychology** खुद तर्क के नियमों का इस्तेमाल करती है, इसलिए वह तर्क की बुनियाद नहीं बन सकती।',
+          simpleDeepHi:
+            'Husserl Chapter 1 और 7 में **naturalistic apperception** (मन को शरीर से जुड़ा एक प्राकृतिक तथ्य मानना) और **transcendental constitution** (शुद्ध चेतना में अर्थ बनने की प्रक्रिया) में साफ लकीर खींचते हैं। Psychologism न केवल आत्म-विरोधी relativism पैदा करता है, बल्कि **mundane circularity** में भी फंसता है—जिसे केवल phenomenological reduction ही सुलझा सकता है।',
           layer1_whatIsIt:
             '**Psychologism** is the philosophical error of reducing ideal laws (logic, mathematics, meaning) or transcendental structures of world-constitution to empirical, causal facts of human psychology. In *The Basic Problems of Phenomenology* (Ch. 1 & 7), Husserl extends his anti-psychologistic critique into the heart of phenomenology: **empirical psychology** operates inside the natural attitude by treating consciousness as a worldly appendix to a physical brain/body (*psychophysical apperception*), whereas **phenomenology** investigates pure consciousness as the *a priori* transcendental ground in which nature and psychology themselves receive meaning.',
           layer2_whyItMattersAndAnalogy:
@@ -428,6 +474,8 @@ const suite: CourseStudySuite = {
         'This unit centers on Martin Heidegger’s 1929 Freiburg inaugural lecture *"What Is Metaphysics?"* (in David Farrell Krell, ed., *Basic Writings*, 2nd ed., 1993). It diagnoses the **shortcomings of traditional metaphysics** and the specialized positive sciences (which examine "beings and nothing else" while dismissing the Nothing and forgetting Being itself); analyzes *Dasein*’s mood-attuned encounter with **the Nothing (*das Nichts*)** in uncanny **Anxiety (*Angst*)** as radically distinct from determinate fear; demonstrates how **the Nothing itself nihilates (*das Nichts selbst nichtet*)** prior to logical negation; and reveals the existential consequences—**transcendence** (*Hineingehaltenheit in das Nichts*), freedom, selfhood, scientific wonder, and the ultimate metaphysical question: *"Why are there beings at all instead of nothing?"*',
       simpleIntro:
         'Science is brilliant at studying things: stars, cells, atoms, and brains. Yet when you ask a scientist about "nothing," they rightly say science only studies what is, and nothing is not a thing. Martin Heidegger notices something startling in that dismissal. Think of a quiet, unsettling moment of deep anxiety—not fear of a specific spider or exam, but an uncanny feeling where everything around you suddenly feels strange and meaningless. In that slipping away of familiar things, we brush against "the Nothing" itself. This unit asks why encountering nothingness is the key to understanding why anything exists at all.',
+      simpleIntroHi:
+        'विज्ञान सितारों, कोशिकाओं, अणुओं और दिमाग का शानदार अध्ययन करता है। लेकिन जब आप किसी वैज्ञानिक से "nothing" (शून्य/कुछ नहीं) के बारे में पूछते हैं, तो वह ठीक ही कहता है कि विज्ञान सिर्फ उन चीज़ों को पढ़ता है जो मौजूद हैं—और "nothing" कोई चीज़ नहीं है। Martin Heidegger इसी अनदेखी में एक चौंकाने वाली बात पकड़ते हैं। सोचिए उस शांत पर बेचैन कर देने वाले पल के बारे में जब आपको किसी खास मकड़ी या इम्तिहान का डर नहीं होता, बल्कि अचानक सब कुछ—कमरा, किताबें, योजनाएं—अजीब और अर्थहीन लगने लगता है (**Angst**)। जानी-पहचानी चीज़ों के इस फिसलने में हमारा सामना खुद **"the Nothing"** से होता है। यह unit पूछती है कि "कुछ नहीं" का यह अनुभव यह समझने की चाबी क्यों है कि दुनिया में *कुछ* है भी क्यों।',
       readingGuides: [
         {
           citation: 'Heidegger (1993), "What Is Metaphysics?"',
@@ -435,6 +483,10 @@ const suite: CourseStudySuite = {
             'Unlike fear, which always targets a specific danger like a barking dog, deep anxiety (Angst) has no clear object. Everything familiar slips away, leaving a strange emptiness. Heidegger shows that this mood reveals "the Nothing"—not as a word game, but as the backdrop that lets us notice that things exist in the first place.',
           deepInsight:
             'Heidegger reverses traditional metaphysics and formal logic: logical negation derives from the ontological "nihilation" (das Nichten des Nichts), not vice versa. Because Dasein (human existence) is "held out into the nothing" (Hineingehaltenheit), it transcends individual beings to grasp Being as such, grounding the fundamental question: why are there beings rather than nothing?',
+          simpleTakeawayHi:
+            'डर (fear) हमेशा किसी पक्के खतरे जैसे भौंकते कुत्ते से लगता है, लेकिन गहरी बेचैनी (Angst) का कोई साफ निशाना नहीं होता। उसमें सारी जानी-पहचानी चीज़ें फिसलती हुई लगती हैं और एक अजीब खालीपन घेर लेता है। Heidegger दिखाते हैं कि यह मूड हमें "the Nothing" का एहसास कराता है—जो कोई शब्दों का खेल नहीं, बल्कि वह पृष्ठभूमि है जो हमें पहली बार यह देखने देती है कि दुनिया में चीज़ें मौजूद हैं।',
+          deepInsightHi:
+            'Heidegger पारंपरिक metaphysics और formal logic को उलट देते हैं: तार्किक नकार (logical negation) खुद "das Nichten des Nichts" (the Nothing के क्रियाशील होने) से निकलता है, न कि इसका उल्टा। चूंकि Dasein (मानव अस्तित्व) इस "nothing" में टिका या बाहर थमा हुआ है (Hineingehaltenheit), वह अलग-अलग चीज़ों से ऊपर उठकर Being को समझ पाता है—यही उस मूल सवाल की ज़मीन है: आखिर कुछ नहीं के बजाय अस्तित्व क्यों है?',
         },
       ],
       concepts: [
@@ -442,6 +494,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Shortcomings of Traditional Metaphysics and the Blind Spot of the Positive Sciences',
           tier: 'Basic',
+          simpleBasicsHi:
+            'अपने 1929 के मशहूर भाषण *"What Is Metaphysics?"* में Martin Heidegger दिखाते हैं कि विज्ञान और पुरानी metaphysics दोनों की एक ही कमज़ोरी है। मान लीजिए एक कला समीक्षक गैलरी की हर पेंटिंग और फ्रेम की गिनती कर ले, और जब उससे उस **रोशनी और खाली जगह** के बारे में पूछा जाए जिसमें पेंटिंग दिखती हैं, तो वह कहे "हम सिर्फ पेंटिंग्स देखते हैं, और *कुछ नहीं* (nothing else)"—यही "nothing" विज्ञान का blind spot है।',
+          simpleDeepHi:
+            'विज्ञान कहता है कि वह सिर्फ **beings (*das Seiende*)** का अध्ययन करता है "और कुछ नहीं"—यानी *Nothing* का नाम लेकर भी वह उसे झटक देता है। वहीं **traditional metaphysics** भी Being और Nothing के इस गहरे अंतर को भूलकर हर चीज़ को formal logic और अलग-अलग वस्तुओं के खांचे में फिट करने की कोशिश करती रही।',
           layer1_whatIsIt:
             'In *"What Is Metaphysics?"* (1929), Martin Heidegger refuses to lecture *about* metaphysics from the outside. Instead, he exposes a shared blind spot in both the specialized sciences and **traditional metaphysics**: sciences study **beings (*das Seiende*)**—physical objects, cells, historical events—*"and nothing else,"* dismissively brushing aside that "nothing"; meanwhile, traditional metaphysics treats Being itself as merely the highest *being* (substance or creator) and abandons "the Nothing" to formal logic as bare non-existence.',
           layer2_whyItMattersAndAnalogy:
@@ -459,6 +515,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Fundamental Moods (Stimmungen): Fear vs. Anxiety (Angst) and the Slipping Away of Beings',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'इंसान का दिमाग इतना बड़ा नहीं कि वह दुनिया की सारी चीज़ों को एक साथ सोचकर उन पर "नहीं" का निशान लगा सके। तो फिर हम "the Nothing" का सामना कैसे करते हैं? Heidegger कहते हैं: हमारे बुनियादी मूड (**Stimmungen**) के ज़रिए। रात 3 बजे अचानक उठने वाली उस बेनाम बेचैनी (**Angst**) की तुलना किसी कुत्ते के डर (**Fear / *Furcht***) से कीजिए: डर हमेशा किसी खास चीज़ से होता है और घबराहट लाता है, जबकि *Angst* में हर चीज़ अजीब (*unheimlich*) और दूर लगने लगती है और मानो हाथ से फिसल जाती है।',
+          simpleDeepHi:
+            'Heidegger बताते हैं कि गहरी बोरियत या खुशी हमें दुनिया को "एक पूरे समूचे (*das Seiende im Ganzen*)" के रूप में महसूस कराती है, लेकिन केवल **Angst** में ही सारी चीज़ें एक साथ फिसलती हैं—पर खत्म नहीं होतीं—और अपनी पकड़ खोकर हमें सीधे **the Nothing** के सामने खड़ा कर देती हैं।',
           layer1_whatIsIt:
             'Because finite human existence (**Dasein**) can never conceptually grasp the infinite sum of all beings in thought to negate them, how can *Dasein* ever encounter the Nothing? Heidegger answers: through fundamental **moods or attunements (*Stimmungen*)**. While profound **boredom** and **joy** reveal beings *as a whole*, only the rare fundamental mood of **Anxiety (*Angst*)**—radically distinct from ordinary **fear (*Furcht*)**—causes all beings as a whole to slip away, bringing *Dasein* directly face to face with the Nothing.',
           layer2_whyItMattersAndAnalogy:
@@ -476,6 +536,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Nihilation (Das Nichten des Nichts) and the Ontological Priority of the Nothing Over Logic',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'जब *Angst* हमें **the Nothing** के सामने लाती है, तो वह कोई चीज़ों को निगल जाने वाला ब्लैक होल नहीं है। Heidegger का प्रसिद्ध वाक्य है **"Das Nichts selbst nichtet"** ("The Nothing itself nihilates")। इसे किसी तराशे हुए हीरे के पीछे लगे काले मखमली पर्दे या पियानो के एक सुर के चारों ओर की चुप्पी की तरह समझिए: वह चुप्पी सुर को मिटाती नहीं, बल्कि अलग रहकर उस सुर को साफ उभारती है कि वह *क्या है*।',
+          simpleDeepHi:
+            '**Nihilation (*das Nichten*)** न तो भौतिक विनाश (*Vernichtung*) है और न ही तर्कशास्त्र का "not" (*Verneinung*)। उलटे, यह चीज़ों को पीछे धकेलकर उनकी अजीब मौजूदगी को उजागर करता है—और Heidegger साबित करते हैं कि यही ontological Nothing हमारे तर्कशास्त्र के "नकार" (negation) से भी पुराना और उसका असली आधार है।',
           layer1_whatIsIt:
             'When *Angst* brings *Dasein* before the Nothing, the Nothing is neither a static void nor a violent destroyer. Rather, **the Nothing itself nihilates** (*Das Nichts selbst nichtet*). **Nihilation (*das Nichten*)** is neither the physical annihilation (*Vernichtung*) of things nor logical negation (*Verneinung*); it is the active **repelling gesture** (*abweisende Verweisung*) by which the Nothing turns *Dasein* toward sinking beings as a whole, disclosing beings **for the first time *as* beings—namely, as radically other than Nothing**.',
           layer2_whyItMattersAndAnalogy:
@@ -493,6 +557,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c4',
           name: 'Dasein as Being Held Out into the Nothing (Hineingehaltenheit), Transcendence, and the Fundamental Question',
           tier: 'Expert',
+          simpleBasicsHi:
+            'एक पत्थर कभी रुककर यह नहीं पूछ सकता कि "यह ब्रह्मांड क्यों है?" क्योंकि वह दूसरी चीज़ों के बीच पूरी तरह दबा और कैद है। लेकिन इंसान (**Dasein**) पूछ सकता है—क्योंकि Heidegger के शब्दों में *Dasein* का मतलब ही है "the nothing में बाहर थमे रहना" (**Hineingehaltenheit in das Nichts**)। पहाड़ की चोटी से नीचे पूरी घाटी को देखने की तरह, यही दूरी हमें खुद को जानने, आज़ाद फैसले लेने और वैज्ञानिक हैरानी महसूस करने की ताकत देती है।',
+          simpleDeepHi:
+            'इसी दूरी को Heidegger **Transcendence** कहते हैं—और यही इंसान के भीतर की असली **metaphysics** है। क्योंकि *Dasein* व्यक्तिगत वस्तुओं से परे *the Nothing* में टिका रहता है, इसलिए वह चीज़ों को *beings के रूप में* देख पाता है और दर्शन के सबसे बुनियादी सवाल तक पहुँचता है: **"Why are there beings at all instead of nothing?"**',
           layer1_whatIsIt:
             'Heidegger draws startling existential consequences from the experience of the Nothing: **Da-sein literally means "being held out into the nothing"** (*Da-sein heißt: Hineingehaltenheit in das Nichts*). Because *Dasein* holds itself out into the Nothing, *Dasein* is already **beyond beings as a whole**—an ontological movement Heidegger calls **transcendence** (*Transzendenz*). Consequently, **metaphysics** is not a dusty academic elective or speculative theory; **metaphysics is the basic occurrence in *Dasein* itself**, making possible human **selfhood**, **freedom**, scientific wonder, and the ultimate question: *"Why are there beings at all, and why not rather nothing?"*',
           layer2_whyItMattersAndAnalogy:
@@ -611,6 +679,8 @@ const suite: CourseStudySuite = {
         'This unit studies Sigmund Freud’s landmark 1923 metapsychological treatise *The Ego and the Id* (Chapters 1 to 3, *Standard Edition* Vol. XIX, 1975). Chapter 1 traces why clinical evidence of **unconscious resistance** inside the ego forces Freud beyond the simple conscious/unconscious divide by distinguishing the **descriptive/latent preconscious (*Pcs.*)** from the **dynamic repressed unconscious (*Ucs.*)**. Chapter 2 introduces the structural division between **the Id (*das Es*)** and **the Ego (*das Ich*)**, explaining how *word-presentations* mediate consciousness, how the Ego enforces the reality principle like a rider on horseback, and why the Ego is *"first and foremost a bodily ego."* Chapter 3 unveils **the Super-Ego (*Über-Ich*) / Ego Ideal**, tracing how abandoned Oedipal object-cathexes precipitate via identification into the internalized moral agency of conscience, guilt, and ethical ideals.',
       simpleIntro:
         'We like to think our decisions come from a calm, rational captain steering the ship of the mind. Sigmund Freud shows the ship has hidden engine rooms and an invisible backseat driver. Think of a slip of the tongue, a recurring dream, or a wave of guilt you cannot explain. Freud divides the mind into three interacting forces: the Id (raw, unconscious drives seeking immediate satisfaction), the Ego (the practical negotiator dealing with reality and bodily sensations), and the Super-Ego (an internalized moral voice born from early family attachments). This unit maps how our conscious self emerges from—and clashes with—forces we barely see.',
+      simpleIntroHi:
+        'हमें यह सोचना अच्छा लगता है कि हमारे फैसले एक शांत, समझदार कप्तान लेता है जो मन के जहाज़ को चला रहा है। Sigmund Freud दिखाते हैं कि इस जहाज़ में नीचे छुपे इंजन रूम भी हैं और पीछे से चिल्लाने वाला एक अनदेखा ड्राइवर भी। कभी जुबान फिसल जाना, कोई अजीब सपना बार-बार आना, या बिना वजह गहरी अपराध-भावना (guilt) महसूस होना—ये सब इसके इशारे हैं। Freud मन को तीन आपस में टकराती ताकतों में बाँटते हैं: **Id** (कच्ची, अचेतन इच्छाएं जो तुरंत सुख चाहती हैं), **Ego** (व्यावहारिक समझौता करने वाला हिस्सा जो शरीर और असल दुनिया से निपटता है), और **Super-Ego** (बचपन में माता-पिता के असर से अंदर बसा नैतिक पहरेदार)। यह unit समझाती है कि हमारा "मैं" इन्हीं अनदेखी ताकतों के बीच कैसे बनता और जूझता है।',
       readingGuides: [
         {
           citation: 'Freud (1975), The Ego and the Id (Chs. 1–3)',
@@ -618,6 +688,10 @@ const suite: CourseStudySuite = {
             'Freud argues that your "I" (the Ego) is not pure reason floating above the body. It grows out of physical sensations and tries to balance wild, unconscious impulses (the Id) against the real world. Meanwhile, your conscience (the Super-Ego) forms by absorbing your parents’ rules—explaining why we can feel deep, mysterious guilt without knowing why.',
           deepInsight:
             'Freud’s structural model (Id, Ego, Super-Ego) replaces his earlier conscious/unconscious topography because repression itself operates unconsciously. Crucially, the Super-Ego’s origin via identification upon dissolving the Oedipus complex binds moral agency directly to unconscious Id-energies, explaining the paradoxical ferocity of unconscious guilt.',
+          simpleTakeawayHi:
+            'Freud कहते हैं कि आपका "मैं" (Ego) शरीर से ऊपर तैरती कोई शुद्ध बुद्धि नहीं है। यह शारीरिक अनुभवों से पैदा होता है और असल दुनिया व जंगली अचेतन इच्छाओं (Id) के बीच संतुलन बनाने की कोशिश करता है। वहीं आपकी अंतरात्मा (Super-Ego) माता-पिता के नियमों को अंदर उतार लेने से बनती है—इसीलिए कई बार हमें बिना जाने भी गहरा guilt महसूस होता रहता है।',
+          deepInsightHi:
+            'Freud का structural model (Id, Ego, Super-Ego) उनके पुराने conscious/unconscious मानचित्र की जगह लेता है क्योंकि खुद दमन (repression) की प्रक्रिया भी अचेतन रूप से चलती है। सबसे खास बात यह है कि Oedipus complex के खत्म होने पर identification से बना Super-Ego नैतिकता को सीधे Id की अचेतन ऊर्जा से जोड़ देता है, जिससे अचेतन guilt की सख्ती समझ आती है।',
         },
       ],
       concepts: [
@@ -625,6 +699,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Conscious, Preconscious, and the Dynamic Unconscious (The Ego and the Id, Ch. 1)',
           tier: 'Basic',
+          simpleBasicsHi:
+            '*The Ego and the Id* के Chapter 1 में Freud इस पुरानी मान्यता को तोड़ते हैं कि "मानसिक (psychical)" का मतलब सिर्फ "चेतन (conscious)" होता है। अगर आप किसी रिश्तेदार का फोन नंबर एक पल को भूल जाएं और दो सेकंड बाद याद आ जाए, तो वह **Preconscious (*Pcs.*)** में था—एक खुली हुई तिजोरी जैसा। लेकिन कई दर्दनाक यादें और इच्छाएं ऐसी होती हैं जिन्हें दिमाग भीतर से रोक कर (**repression**) रखता है; यही गतिशील अचेतन या **Dynamic Unconscious (*Ucs.*)** है।',
+          simpleDeepHi:
+            'Freud दिखाते हैं कि उनका पुराना *Cs./Ucs.* मॉडल इसलिए नाकाफी पड़ गया क्योंकि मरीज के भीतर इलाज के दौरान जो **resistance** (दबाव) दिखता है, वह खुद **Ego** से आता है—और हैरानी की बात यह है कि Ego का अपना यह प्रतिरोध भी खुद उसे पता नहीं होता (unconscious रहता है)। इसलिए मन को केवल "चेतन बनाम अचेतन" के खांचों में नहीं बाँटा जा सकता।',
           layer1_whatIsIt:
             'In Chapter 1 of *The Ego and the Id*, Freud dismantles the traditional Cartesian and academic-psychological assumption that "psychical" equals "conscious." Consciousness is merely a fleeting surface quality of mental life. Crucially, Freud splits the unconscious into two distinct kinds: the **Preconscious (*Pcs.*)**—latent thoughts easily recalled to awareness—and the **dynamic Unconscious (*Ucs.*)**—ideas forcefully kept out of consciousness by **repression (*Verdrängung*)** and clinically encountered as **resistance**.',
           layer2_whyItMattersAndAnalogy:
@@ -642,6 +720,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'The Ego and the Id: Pcpt.-Cs., Word-Presentations, Reality Principle, and the Bodily Ego (Ch. 2)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Chapter 2 में Freud समझाते हैं कि **Id (*das Es*)** हमारी अचेतन इच्छाओं और वृत्तियों का विशाल भंडार है जो सिर्फ सुख (**pleasure principle**) चाहता है, और **Ego (*das Ich*)** कोई अलग ताकत नहीं बल्कि Id का ही बाहरी दुनिया से टकराकर बदला हुआ हिस्सा है। इसे एक ताकतवर जंगली घोड़े (**Id**) और उस पर बैठे घुड़सवार (**Ego**) की तरह समझिए: घुड़सवार के पास अपनी कोई अलग ताकत नहीं होती, उसे घोड़े की ही ताकत से रास्ता (**reality principle**) निकालना पड़ता है।',
+          simpleDeepHi:
+            'Freud यह भी बताते हैं कि अंदर के अचेतन विचार सतह (**Pcpt.-Cs.**) पर चेतन कैसे बनते हैं: सुने हुए शब्दों के निशान (**word-presentations / *Wortvorstellungen***) उन्हें जोड़ते हैं। और सबसे बड़ी बात, Ego मुख्य रूप से शारीरिक संवेदनाओं और स्पर्श से बनता है—यानी Freud के शब्दों में Ego **"first and foremost a bodily ego"** है।',
           layer1_whatIsIt:
             'In Chapter 2 (*"The Ego and the Id"*), Freud maps how consciousness actually arises and defines the structural relation between **the Id (*das Es*)** and **the Ego (*das Ich*)**. The **Id** is the vast, unknown, impersonal reservoir of instinctual passions operating under the **pleasure principle**; the **Ego** is *not* an independent opposite entity, but *"that part of the id which has been modified by the direct influence of the external world through the medium of the Pcpt.-Cs."*—enforcing the **reality principle** and rooted as **"first and foremost a bodily ego."**',
           layer2_whyItMattersAndAnalogy:
@@ -659,6 +741,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Identification, Dissolution of the Oedipus Complex, and Genesis of the Super-Ego (Ch. 3)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'क्या आपने कभी गौर किया है कि लोग बड़े होकर अपने उन्हीं माता-पिता की सख्त आवाज़ या आदतों की नकल क्यों करने लगते हैं जिनसे वे कभी बगावत करते थे? Chapter 3 में Freud इसका राज़ खोलते हैं: जब बच्चा बड़े होने पर अपने माता-पिता के प्रति शुरुआती गहरे लगाव (**Oedipus complex**) को बाहर से हासिल करने की उम्मीद छोड़ता है, तो वह अपने भीतर उन्हीं की एक तस्वीर बिठा लेता है (**Identification**) और वही Ego के भीतर **Super-Ego (Ego Ideal)** बन जाती है।',
+          simpleDeepHi:
+            'Freud दिखाते हैं कि **Ego का चरित्र** असल में छोड़े गए प्रेम-लगावों (abandoned object-cathexes) का ही जमाव है। दोहरे (complete) Oedipus complex के सुलझने पर बना **Super-Ego** सिर्फ एक सीधा आदेश नहीं देता ("पिता जैसे बनो"), बल्कि एक दोहरा निषेध भी रखता है ("पिता जैसा सब कुछ मत करना")—जो बचपन की लंबी निर्भरता और दमन का नतीजा है।',
           layer1_whatIsIt:
             'In Chapter 3 (*"The Ego and the Super-Ego [Ego Ideal]"*), Freud explains how a specialized judging grade splits off *inside* the Ego—called the **Ego Ideal (*Ichideal*)** or **Super-Ego (*Über-Ich*)**. When the child must surrender its earliest intense **object-cathexes** (erotic attachments to the parents) during the dissolution of the **Oedipus complex**, the Ego internalizes the lost objects and parental prohibitions through **identification (*Identifizierung*)**, forging the Super-Ego as the permanent psychic heir to the Oedipus complex.',
           layer2_whyItMattersAndAnalogy:
@@ -676,6 +762,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c4',
           name: 'The Super-Ego as Moral Agency, Unconscious Guilt, and Its Paradoxical Depth in the Id (Ch. 3)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Kant ने इंसान के भीतर बैठे "moral law" को शुद्ध तर्क की चमकदार आवाज़ माना था, लेकिन Freud इसके पीछे के अदालती कमरे का पर्दा हटाते हैं। जब हमारी अंतरात्मा (**Super-Ego / Ego Ideal**) और हमारा असली **Ego** आपस में टकराते हैं, तो हमें अपराध-बोध (**sense of guilt**) महसूस होता है। यही Super-Ego धर्म, नैतिकता और सामाजिक भावनाओं को पैदा करता है—पर अक्सर यह बहुत कठोर भी हो जाता है।',
+          simpleDeepHi:
+            'Freud एक विरोधाभास दिखाते हैं: क्योंकि **Super-Ego** की जड़ें **Oedipus complex** के दमन और **Id** की गहरी ऊर्जा में धंसी हैं, इसलिए इंसान खुद अपने बारे में जितना जानता है उससे कहीं ज़्यादा अनैतिक *और* उससे कहीं ज़्यादा नैतिक (**"more moral than he knows"**) होता है—क्योंकि उसकी कड़क नैतिक सख्ती भी अचेतन रूप से चलती है।',
           layer1_whatIsIt:
             'At the climax of Chapter 3, Freud answers critics who accused psychoanalysis of ignoring "higher" human values: **the Super-Ego (Ego Ideal) is precisely the agency that turns us into moral, religious, and social beings**. The tension between the demands of conscience (Ego Ideal) and the actual achievements of the Ego is experienced as the **sense of guilt (*Schuldgefühl*)**. Paradoxically, however, because the Super-Ego originates from the Id’s earliest Oedipal cathexes, **it plunges deeply into the unconscious Id**—making human beings *"not only far more immoral than they believe, but also far more moral than they know."*',
           layer2_whyItMattersAndAnalogy:

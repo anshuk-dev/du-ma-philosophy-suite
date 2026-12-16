@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Look at a wooden chair, a passing cloud, or even your own thoughts, and ask a simple question: what is really real here, and what is only a temporary shape or name? Tattva Mīmāṃsā—disciplined inquiry into the true nature of reality (tattva)—takes that everyday wonder seriously. Across four units, this course traces how classical Indian thinkers wrestled with existence. First, Vedic hymns and Upaniṣadic teachers ask how one undivided reality appears as our many-sided world. Next, Jaina philosophers argue that reality holds many sides at once, so no single label captures everything. Then Buddhist thinker Nāgārjuna challenges the idea that anything exists on its own without depending on causes. Finally, Mīmāṃsā thinkers ask how timeless sacred words and moral duty (dharma) connect to reality.',
+    simpleOverviewHi:
+      'एक लकड़ी की कुर्सी, उड़ते हुए बादल या खुद अपने विचारों को देखिए और एक सीधा सवाल पूछिए: इनमें सच में permanent और real क्या है, और क्या सिर्फ बदलता हुआ रूप या नाम है? **Tattva Mīmāṃsā** यानी reality के असली स्वरूप की जांच इसी रोजमर्रा के सवाल से शुरू होती है। इस course की चार units में हम देखते हैं कि classical Indian thinkers ने existence के इस सवाल को कैसे सुलझाया: पहले Vedic hymns और Upaniṣads पूछते हैं कि एक undivided reality इस अनेक रूपों वाली दुनिया में कैसे दिखती है। फिर Jaina thinkers कहते हैं कि reality के कई पहलू एक साथ होते हैं, फिर Buddhist thinker **Nāgārjuna** साबित करते हैं कि कोई भी चीज़ अपने दम पर (independent) नहीं टिकती, और आखिर में Mīmāṃsā thinkers बताते हैं कि eternal Vedic words और moral duty (**dharma**) reality से कैसे जुड़ते हैं।',
     whatIsIt:
       '*Tattva Mīmāṃsā* means the disciplined inquiry (*mīmāṃsā*) into the ultimate nature, status, and structure of reality (*tattva*). Rather than asking casually what things exist in the world, classical Indian thinkers ask a sharper metaphysical question: *Do things possess an independent, intrinsic, self-sustaining essence (svabhāva), or are all apparent things empty (śūnya / niḥsvabhāva) of intrinsic essence precisely because they arise through dependence?* This paper stages the foundational clash between India’s great essentialist traditions—the Vedic hymns, Upaniṣadic non-dualism, Jaina perspectival realism, and Mīmāṃsā realist hermeneutics—and the radical anti-essentialism of Nāgārjuna and Candrakīrti.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'This unit examines the earliest Indian cosmological and metaphysical inquiries into the source and ground of existence. Part A studies the *Nāsadīya-sūkta* (Ṛgveda 10.129) through Raimundo Panikkar and Marta Bręgiel-Pant, tracing how the hymn transcends *sat* and *asat*, posits *Tad Ekam* breathing windlessly by *svadhā*, introduces *tapas* and *kāma*, and culminates in epistemic puzzlement. Part B turns to *Chāndogya Upaniṣad* Chapter 6 (*Sad-vidyā*) with Śaṃkara’s *Bhāṣya* (Som Raj Gupta and S. Radhakrishnan), examining Uddālaka Āruṇi’s refutation of *Asadvāda*, the clay/gold/iron analogies (*vācārambhaṇa*), *trivṛtkaraṇa*, the nine *dṛṣṭāntas*, and the non-dual identity *Tat Tvam Asi*.',
       simpleIntro:
         'Have you ever looked up at the night sky and wondered how anything came to exist at all—and whether human words can even describe the beginning? This unit opens with that exact awe. First, the ancient Nāsadīya-sūkta (Hymn of the Origin) admits that before the universe began, there was neither being nor non-being, daring to leave the mystery open rather than pretending to know everything. Then the Chāndogya Upaniṣad offers a bold answer through everyday images like clay and pots: just as pots are only temporary shapes and names given to one clay, all things belong to one underlying reality (Brahman), identical with your deepest self (Ātman).',
+      simpleIntroHi:
+        'क्या आपने कभी रात के आसमान को देखकर सोचा है कि यह सब शुरू कैसे हुआ होगा—और क्या इंसान के शब्द उस शुरुआत को बयां भी कर सकते हैं? यह unit इसी गहरे आश्चर्य से शुरू होती है। पहले **Nāsadīya-sūkta** साफ मान लेता है कि सृष्टि से पहले न being (**sat**) था न non-being (**asat**), और किसी बनावटी जवाब के बजाय इस रहस्य को खुला छोड़ देता है। फिर **Chāndogya Upaniṣad** मिट्टी और घड़े जैसे आसान उदाहरणों से दिखाता है कि अलग-अलग नाम-रूप के पीछे एक ही reality (**Brahman / Sat**) है, जो आपके सबसे भीतरी **Ātman** से अलग नहीं है।',
       readingGuides: [
         {
           citation: 'Nāsadīya-sūkta (Ṛgveda 10.129)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Before our world existed, there was neither existence nor non-existence, neither death nor immortality—only ’That One’ (Tad Ekam) breathing by its own power without air. Like standing before a fog so thick you cannot see its edge, the poet closes with radical humility: perhaps the highest overseer in heaven knows how it began, or perhaps even he does not.',
           deepInsight:
             'This hymn pioneers second-order epistemic skepticism in Indian philosophy by rejecting the binary logic of sat (being) and asat (non-being). Its concepts of svadhā (autonomous inner impulse) and kāma (desire) as the primal seed of mind anticipate later debates over whether cosmic order emerges from conscious agency or self-organizing ontological potential.',
+          simpleTakeawayHi:
+            'दुनिया बनने से पहले न existence था न non-existence, न मौत थी न अमरता—बस **Tad Ekam** (’That One’) था जो बिना हवा के अपनी खुद की power (**svadhā**) से सांस ले रहा था। जैसे घने कोहरे के सामने खड़े होकर उसका छोर न दिखे, वैसे ही कवि पूरी ईमानदारी से मान लेता है कि शायद आसमान के सबसे बड़े **adhyakṣa** को भी पता हो, या शायद उन्हें भी न पता हो।',
+          deepInsightHi:
+            'यह hymn **sat** (being) और **asat** (non-being) के binary logic को नकारकर Indian philosophy में second-order epistemic skepticism की नींव रखता है। इसमें **svadhā** (inner autonomous impulse) और **kāma** (desire, जो **manas** का पहला बीज है) जैसे ideas आगे की बहस की जमीन तैयार करते हैं कि cosmic order किसी conscious creator से आता है या self-organizing potential से।',
         },
         {
           citation: 'Panikkar, Raimundo — The Vedic Experience: Mantramañjarī (pp. 54–59)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Panikkar translates and introduces the Creation Hymn so modern readers hear it not as a naive myth, but as a profound meditation on mystery. Whenever we ask ’Who made everything?’, our minds hit a wall because every answer assumes something already existed. Panikkar shows why Vedic poets treated honest wonder and silence as disciplined philosophical stances.',
           deepInsight:
             'Panikkar situates Ṛgveda 10.129 within a ’cosmotheandric’ hermeneutic where cosmic, divine, and human awareness co-emerge. He highlights how the hymn resists both dogmatic creationism and flat materialism by treating aporia (epistemic puzzlement) as an intellectually rigorous stance rather than a failure to be prematurely resolved.',
+          simpleTakeawayHi:
+            'Panikkar इस Creation Hymn को ऐसे समझाते हैं कि आज के readers इसे कोई पुरानी कहानी न समझें, बल्कि गहरे रहस्य पर एक शांत चिंतन की तरह सुनें। जब भी हम पूछते हैं कि ’सब कुछ किसने बनाया?’, दिमाग अटक जाता है क्योंकि हर जवाब में मान लिया जाता है कि पहले से कुछ मौजूद था। Panikkar दिखाते हैं कि Vedic कवियों ने ईमानदार wonder और चुप्पी को एक disciplined philosophical stance माना।',
+          deepInsightHi:
+            'Panikkar **Ṛgveda 10.129** को एक ’cosmotheandric’ hermeneutic में रखते हैं जहाँ cosmic, divine और human awareness एक साथ उभरते हैं। वे दिखाते हैं कि यह hymn dogmatic creationism और flat materialism दोनों से बचते हुए **aporia** (epistemic puzzlement) को बौद्धिक कमजोरी नहीं, बल्कि एक rigorous stance बनाता है।',
         },
         {
           citation: 'Marta Bręgiel-Pant (Trans., 2021) — Why Is There I Rather Than It?; Nāsadīya-sūkta (pp. 17–36)',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'Instead of asking the familiar question ’Why is there something rather than nothing?’, this study asks why first-person awareness (’I’) exists rather than mere dead objects (’it’). Reading the Nāsadīya-sūkta alongside modern thought, it highlights how desire and conscious awareness sit right at the origin of how a world becomes meaningful to us.',
           deepInsight:
             'Bręgiel-Pant brings Vedic cosmogony into dialogue with phenomenology and philosophy of consciousness, examining the transition from undifferentiated Tad Ekam to subject–object polarity. By tracing kāma (desire) as the ’first seed of manas’ (mind), she analyzes how intentionality and selfhood arise out of pre-reflective unity.',
+          simpleTakeawayHi:
+            'आमतौर पर पूछा जाता है ’कुछ भी क्यों है, शून्य क्यों नहीं?’—लेकिन यह study पूछती है कि सिर्फ बेजान चीज़ों (’It’) के बजाय महसूस करने वाला ’मैं’ (’I’) क्यों मौजूद है? **Nāsadīya-sūkta** को modern thought के साथ पढ़ते हुए यह दिखाती है कि हमारी desire (**kāma**) और conscious awareness शुरू से ही दुनिया को meaningful बनाती हैं।',
+          deepInsightHi:
+            'Bręgiel-Pant Vedic cosmogony को phenomenology और philosophy of consciousness के साथ जोड़ती हैं और देखती हैं कि बिना भेद वाले **Tad Ekam** से subject–object polarity कैसे बनती है। **kāma** को **manas** (mind) के पहले बीज के रूप में समझते हुए वे दिखाती हैं कि pre-reflective unity से intentionality और selfhood कैसे निकलते हैं।',
         },
         {
           citation: 'B: Upaniṣadic Philosophy (Chāndogya Syllabus Sub-unit)',
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
             'Moving from early Vedic hymns to the Upaniṣads shifts our focus from outer rituals to inner discovery. Instead of only asking how the cosmos started long ago, teachers ask what you are right now. Like realizing ocean waves are still water, this section explores how everyday changing life connects to one unchanging reality.',
           deepInsight:
             'Pedagogically, this syllabus transition marks the shift from karma-kāṇḍa (ritual action) to jñāna-kāṇḍa (knowledge of reality) within Vedāntic exegesis. The curriculum isolates Chapter 6 of the Chāndogya Upaniṣad (Sad-vidyā) as the primary scriptural anchor for debates between Advaita non-dualism and qualified or dualistic readings of Brahman.',
+          simpleTakeawayHi:
+            'Early Vedic hymns से Upaniṣads की ओर आने पर ध्यान बाहरी rituals से हटकर भीतर की खोज पर आ जाता है। सिर्फ यह पूछने के बजाय कि ब्रह्मांड बहुत पहले कैसे बना, गुरु पूछते हैं कि अभी इस वक्त आप सच में क्या हैं। जैसे समुद्र की लहरें आखिर में पानी ही हैं, यह हिस्सा बताता है कि बदलती जिंदगी एक न बदलने वाली reality से कैसे जुड़ी है।',
+          deepInsightHi:
+            'Syllabus का यह मोड़ Vedāntic exegesis में **karma-kāṇḍa** (ritual action) से **jñāna-kāṇḍa** (knowledge of reality) की ओर बदलाव दिखाता है। यह हिस्सा **Chāndogya Upaniṣad** के Chapter 6 (**Sad-vidyā**) को Advaita non-dualism और qualified या dualistic readings के बीच की मुख्य बहस के आधार के रूप में चुनता है।',
         },
         {
           citation: 'Concept of Tat (Chāndogya Upaniṣad 6.2 & 6.8–6.16)',
@@ -97,6 +117,10 @@ const suite: CourseStudySuite = {
             'In the famous teaching ’Tat Tvam Asi’ (’You are That’), ’Tat’ (’That’) names the single living reality behind the whole cosmos. Just as one lump of clay is the true substance of every jar, bowl, and brick made from it, Tat is the hidden root from which everything arises, lives, and returns—not a distant ruler, but reality itself.',
           deepInsight:
             'In Sad-vidyā, Tat denotes Sat (pure Being), characterized as ekam eva advitīyam (’one only, without a second’). Refuting asadvāda (origination from sheer non-being), Uddālaka Āruṇi establishes satkāryavāda—effects pre-exist in their material cause—laying the logical foundation for Śaṃkara’s grammatical analysis of sāmānādhikaraṇya (co-referentiality) between Tat and Tvam.',
+          simpleTakeawayHi:
+            'मशहूर शिक्षा **’Tat Tvam Asi’** (’You are That’) में **’Tat’** (’That’) उस एक जिंदा reality का नाम है जो पूरे ब्रह्मांड के पीछे है। जैसे मिट्टी का एक ढेला उससे बने हर घड़े, कटोरे और ईंट की असली बुनियाद है, वैसे ही **Tat** वह जड़ है जिससे सब कुछ निकलता है, टिकता है और उसी में लौट जाता है।',
+          deepInsightHi:
+            '**Sad-vidyā** में **Tat** शुद्ध **Sat** (Being) को बताता है, जिसे **ekam eva advitīyam** (’one only, without a second’) कहा गया है। **asadvāda** (शून्य से उत्पत्ति) का खंडन करके Uddālaka Āruṇi **satkāryavāda** स्थापित करते हैं—कि effect अपने material cause में पहले से मौजूद होता है—जो आगे Śaṃkara के **sāmānādhikaraṇya** विश्लेषण की नींव बनता है।',
         },
         {
           citation: 'Methods to Attain Brahman (Chāndogya Chapter 6)',
@@ -104,6 +128,10 @@ const suite: CourseStudySuite = {
             'How do you recognize something that is already right here? Not by traveling far away, but by careful listening, questioning, and clearing away confusion—like being untied when blindfolded in a forest and shown the road home. Through dialogue between father and son, the text shows inquiry, fasting, and reflection stripping away false ideas.',
           deepInsight:
             'The Upaniṣad models a progressive pedagogical methodology combining scriptural listening, reflection, and empirical demonstration—such as Śvetaketu’s fifteen-day fast proving the dependence of mental clarity (manas) on food (anna). Rather than treating liberation (mokṣa) as a newly produced product of action, it frames realization as cognitive sublation (bādha) of misidentification.',
+          simpleTakeawayHi:
+            'जो चीज़ पहले से यहीं मौजूद है, उसे पहचानने के लिए कहीं दूर जाने की ज़रूरत नहीं होती। जैसे जंगल में आंखों की पट्टी खोलकर घर का रास्ता दिखा दिया जाए, वैसे ही ध्यान से सुनने, सवाल करने और भ्रम हटाने से बात साफ होती है। बाप-बेटे के संवाद में उपवास और तर्क के ज़रिए गलतफहमियां दूर की जाती हैं।',
+          deepInsightHi:
+            'यह Upaniṣad एक step-by-step pedagogical method दिखाता है जिसमें scriptural listening, reflection और empirical test शामिल हैं—जैसे Śvetaketu का 15 दिन का उपवास यह दिखाने के लिए कि **manas** की स्पष्टता **anna** (food) पर निर्भर है। यहाँ **mokṣa** किसी कर्म से बनने वाला नया product नहीं, बल्कि गलत पहचान का cognitive sublation (**bādha**) है।',
         },
         {
           citation: 'Illustrations / Nine Dṛṣṭāntas (Chāndogya 6.8–6.16)',
@@ -111,6 +139,10 @@ const suite: CourseStudySuite = {
             'To make an abstract truth unforgettable, the teacher uses nine vivid everyday pictures (dṛṣṭāntas): bees mixing nectars into one honey, rivers losing their names in the sea, sap nourishing a whole tree, and salt dissolving invisibly into water. You cannot point to the salt with a finger, yet every drop tastes salty—just like the unseen reality inside everything.',
           deepInsight:
             'The nine dṛṣṭāntas function as analogical proofs (udāharaṇa) addressing distinct metaphysical objections: indistinguishability in unity (honey, rivers), immanent vitality (tree), invisible pervasiveness (salt-water, banyan seed), and soteriological guidance (the Gandhāra traveler). Crucially, Advaita and Viśiṣṭādvaita exegetes debate whether these analogies teach absolute identity or organic inseparability.',
+          simpleTakeawayHi:
+            'गहरी बात को हमेशा के लिए यादगार बनाने के लिए गुरु नौ रोजमर्रा के उदाहरण (**dṛṣṭāntas**) देते हैं: मधुमक्खियों का अलग-अलग फूलों का रस मिलाकर एक शहद बनाना, नदियों का समुद्र में मिलकर नाम खो देना, और पानी में नमक का घुल जाना। आप उंगली रखकर नमक नहीं दिखा सकते, पर पानी की हर बूंद नमकीन होती है—यही हाल हर चीज़ में मौजूद अदृश्य reality का है।',
+          deepInsightHi:
+            'नौ **dṛṣṭāntas** अलग-अलग metaphysical आपत्तियों के जवाब में analogical proofs (**udāharaṇa**) की तरह काम करते हैं: एकता में भेद न बचना (शहद, नदियाँ), भीतर की जीवन-शक्ति (पेड़), अदृश्य व्याप्ति (नमक-पानी, बरगद का बीज) और ज्ञान का मार्गदर्शन (गंधार का यात्री)। Advaita और Viśiṣṭādvaita इसी बात पर बहस करते हैं कि ये उपमाएं absolute identity दिखाती हैं या organic inseparability।',
         },
         {
           citation: 'Essential Readings: Chāndogya Upaniṣad Primary Texts',
@@ -118,6 +150,10 @@ const suite: CourseStudySuite = {
             'Rather than relying only on secondhand summaries, this syllabus marker directs you to read Chapter 6 of the Chāndogya Upaniṣad directly through trusted translations and classical commentary. Seeing the exact conversation between wise Uddālaka and his proud, newly graduated son Śvetaketu lets you watch real philosophical questioning unfold line by line.',
           deepInsight:
             'Reading the primary Sanskrit discourse alongside classical bhāṣya (commentary) exposes the exegetical mechanics by which later darśanas (schools) extract systematic ontology from dialogical Upaniṣadic prose—especially how vācārambhaṇa (’a modification resting merely on speech’) is mobilized to argue for non-dual causation (vivartavāda versus pariṇāmavāda).',
+          simpleTakeawayHi:
+            'सिर्फ दूसरी किताबों की summary पढ़ने के बजाय यह हिस्सा आपको सीधे **Chāndogya Upaniṣad** का Chapter 6 पढ़ने को कहता है। बुद्धिमान Uddālaka और अपने ज्ञान पर घमंड करने वाले उनके बेटे Śvetaketu की असली बातचीत को लाइन-दर-लाइन पढ़कर आप देख सकते हैं कि असली philosophical questioning कैसे आगे बढ़ती है।',
+          deepInsightHi:
+            'Primary Sanskrit text को classical **bhāṣya** (commentary) के साथ पढ़ने से दिखता है कि बाद के **darśanas** संवाद वाली Upaniṣadic prose से systematic ontology कैसे निकालते हैं—खासकर **vācārambhaṇa** (’वाणी पर टिका हुआ रूप-बदलाव’) के ज़रिए **vivartavāda** बनाम **pariṇāmavāda** की बहस।',
         },
         {
           citation: 'Chāndogya Upaniṣad with Śaṃkara-bhāṣya (Som Raj Gupta Trans., 2001)',
@@ -125,6 +161,10 @@ const suite: CourseStudySuite = {
             'Here we read Chapter 6 together with the great philosopher Śaṃkara’s line-by-line explanation. When a goldsmith turns one gold bar into rings and necklaces, only the shapes and words change; the gold never stops being gold. Śaṃkara uses that simple insight to explain why changing things depend completely on one unchanging reality (Brahman).',
           deepInsight:
             'Śaṃkara’s bhāṣya on vācārambhaṇa (6.1.4) and trivṛtkaraṇa (tripartition of fire, water, earth) advances vivartavāda: effects are apparent superimpositions (adhyāsa) lacking independent ontological status (mithyā), whereas Sat alone is ultimately real. His analysis of Tat Tvam Asi employs jahad-ajahal-lakṣaṇā (partial-inclusion secondary implication) to strip away incompatible empirical qualifiers.',
+          simpleTakeawayHi:
+            'यहाँ हम Chapter 6 को महान दार्शनिक **Śaṃkara** की आसान और गहरी explanation के साथ पढ़ते हैं। जब सुनार एक सोने की ईंट से अंगूठी और हार बनाता है, तो सिर्फ आकार और नाम बदलते हैं—सोना कभी सोना होना नहीं छोड़ता। Śaṃkara इसी सीधी बात से समझाते हैं कि बदलती हुई हर चीज़ एक न बदलने वाले **Brahman** पर टिकी है।',
+          deepInsightHi:
+            '**vācārambhaṇa** (6.1.4) और **trivṛtkaraṇa** (fire, water, earth का तीन गुना मिश्रण) पर Śaṃkara का **bhāṣya** **vivartavāda** को आगे बढ़ाता है: effects सिर्फ **adhyāsa** (superimposition) हैं जिनकी अपनी स्वतंत्र सत्ता (**mithyā**) नहीं है, जबकि केवल **Sat** ही ultimately real है। वे **Tat Tvam Asi** में **jahad-ajahal-lakṣaṇā** लगाकर विरोधाभासी गुणों को हटाते हैं।',
         },
         {
           citation: 'Radhakrishnan, S. — The Principal Upaniṣads (pp. 446–467)',
@@ -132,6 +172,10 @@ const suite: CourseStudySuite = {
             'Radhakrishnan offers a smooth English translation and clear notes on Chapter 6 of the Chāndogya Upaniṣad. He helps first-time readers follow Uddālaka’s lessons—from ’in the beginning there was Being alone’ to the famous refrain ’Tat Tvam Asi’—without getting lost in unfamiliar Sanskrit grammar.',
           deepInsight:
             'Radhakrishnan’s commentary bridges traditional Advaita readings with comparative idealism, framing Sat as dynamic spiritual reality rather than static abstraction. His notes clarify textual variants and show how the Chāndogya reconciles empirical plurality (nāma-rūpa) with non-dual ground without dismissing the world’s value prematurely.',
+          simpleTakeawayHi:
+            'Radhakrishnan **Chāndogya Upaniṣad** के Chapter 6 का साफ English translation और सरल notes देते हैं। इससे नए students बिना मुश्किल Sanskrit grammar में उलझे Uddālaka की पूरी सीख—’शुरुआत में केवल Being था’ से लेकर **’Tat Tvam Asi’** तक—आसानी से समझ सकते हैं।',
+          deepInsightHi:
+            'Radhakrishnan की commentary पारंपरिक Advaita और comparative idealism के बीच पुल बनाती है, और **Sat** को किसी static abstraction के बजाय dynamic spiritual reality की तरह पेश करती है। उनके notes textual variants साफ करते हैं और दिखाते हैं कि यह पाठ empirical plurality (**nāma-rūpa**) को non-dual ground से कैसे जोड़ता है।',
         },
         {
           citation: 'Mitra, R. L. & Cowell, E. B. (Trans.) — The Twelve Principal Upaniṣads, Vol. II',
@@ -139,6 +183,10 @@ const suite: CourseStudySuite = {
             'This classic translation lets you compare how another pair of careful scholars renders the Chāndogya dialogues into English. Reading two translations side by side is like viewing a sculpture from two angles: small differences in how words like ’being,’ ’mind,’ or ’modification’ are translated reveal rich hidden layers in the original text.',
           deepInsight:
             'Consulting Mitra and Cowell alongside Gupta and Radhakrishnan trains philological sensitivity to Sanskrit technical compounds—especially vācārambhaṇaṃ vikāro nāmadheyam and sāmānādhikaraṇya. Comparing nineteenth-century Indological renderings with twentieth-century philosophical translations illuminates how translation choices subtly tilt the text toward realism, pantheism, or strict Advaita.',
+          simpleTakeawayHi:
+            'यह classic translation आपको दो विद्वानों की नज़रों से एक ही संवाद की तुलना करने का मौका देता है। दो translations को आमने-सामने पढ़ना एक मूर्ति को दो angles से देखने जैसा है: ’being’, ’mind’ या ’modification’ जैसे शब्दों के छोटे-छोटे फर्क मूल पाठ की कई छिपी परतें खोल देते हैं।',
+          deepInsightHi:
+            'Gupta और Radhakrishnan के साथ Mitra और Cowell को पढ़ने से Sanskrit के तकनीकी compounds—खासकर **vācārambhaṇaṃ vikāro nāmadheyam** और **sāmānādhikaraṇya**—की बारीक समझ बनती है। उन्नीसवीं और बीसवीं सदी के translations की तुलना दिखाती है कि शब्द-चयन पाठ को realism, pantheism या strict Advaita की ओर कैसे मोड़ सकता है।',
         },
       ],
       concepts: [
@@ -146,6 +194,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Nāsadīya-sūkta (Ṛgveda 10.129): Tad Ekam, Svadhā, and Epistemic Puzzlement',
           tier: 'Basic',
+          simpleBasicsHi:
+            '**Nāsadīya-sūkta** (Ṛgveda 10.129) दुनिया की शुरुआत पर सात मंत्रों का एक ऐसा hymn है जो यह मानने से मना करता है कि पहले सिर्फ **sat** (होना) था या सिर्फ **asat** (न होना)। मान लीजिए किसी ने पूछा कि ’पहला शब्द बोलने से पहले कौन-सी भाषा थी?’—यहाँ पुराने शब्द काम ही नहीं करते। इसलिए ऋषि **Tad Ekam** (’That One’) की बात करते हैं, जो बिना हवा के अपनी अंदरूनी ताकत (**svadhā**) से सांस ले रहा था।',
+          simpleDeepHi:
+            'यह hymn पहले दोनों छोर (**sat** और **asat**), फिर **tapas** (तप/ऊष्मा) से **kāma** (desire, जो **manas** का पहला बीज है) के उभरने की बात करता है। सबसे गहरा philosophical point अंत में आता है: देवता (**devāḥ**) तो सृष्टि के बाद आए, इसलिए शायद आकाश का सबसे ऊँचा **adhyakṣa** जानता हो, या शायद वह भी न जानता हो—यानी यह खुले **epistemic puzzlement** को ईमानदार ज्ञान मानता है।',
           layer1_whatIsIt:
             'The *Nāsadīya-sūkta* ("Hymn of Not-Non-Being," Ṛgveda 10.129) is a seven-verse Vedic inquiry into cosmic origins that refuses to begin with either an absolute Being (*sat*) or an absolute Void (*asat*). Instead, it gestures toward a gender-neutral, pre-cosmic unity called *Tad Ekam* ("That One"), which breathes without air by its own intrinsic power (*svadhā*), before Desire (*kāma*) sparks differentiation—and ends by questioning whether even the supreme cosmic overseer (*adhyakṣa*) knows how creation occurred.',
           layer2_whyItMattersAndAnalogy:
@@ -163,6 +215,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Sad-vidyā (Chāndogya Upaniṣad 6.2): Ekam Evādvitīyam and the Refutation of Asadvāda',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**Chāndogya Upaniṣad** 6.2 में Uddālaka अपने बेटे Śvetaketu को **Sad-vidyā** सिखाते हैं: शुरुआत में यह पूरा जगत केवल शुद्ध **Sat** (Being) था—एक ही, बिना किसी दूसरे के (**ekam evādvitīyam**)। अगर कोई कहे कि ’कुछ नहीं’ (**asat**) से दुनिया बनी, तो मान लीजिए कोई सुनार कहे कि उसने बिना सोने के हवा से हार बना दिया—यह बात तर्क से बिल्कुल नामुमकिन है।',
+          simpleDeepHi:
+            'Uddālaka **Asadvāda** (शून्य से उत्पत्ति) को यह पूछकर खारिज करते हैं कि *katham asataḥ saj jāyeta?*—बिना कारण के अगर कुछ भी बन जाए, तो पत्थर से भी आम उगने लगेंगे। इसलिए **Sat** ने खुद संकल्प किया (**tad aikṣata**—’मैं बहुत हो जाऊँ’) और क्रम से **Tejas** (अग्नि/प्रकाश), **Āpaḥ** (जल) और **Annam** (पृथ्वी/अन्न) को रचा, जो **satkāryavāda** की नींव है।',
           layer1_whatIsIt:
             '*Sad-vidyā* ("Knowledge of Being") in *Chāndogya Upaniṣad* 6.2 is Uddālaka Āruṇi’s foundational metaphysical thesis taught to his son Śvetaketu: in the beginning, this universe was pure Being (*Sat*) alone, One only without a second (*ekam evādvitīyam*). It explicitly rejects the rival view (*Asadvāda*) that non-being (*asat*) came first and generated being.',
           layer2_whyItMattersAndAnalogy:
@@ -180,6 +236,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Vācārambhaṇa and Trivṛtkaraṇa (Chāndogya 6.1, 6.3–6.5): Śaṃkara’s Non-Dual Cause–Effect Analysis',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Uddālaka **vācārambhaṇa** के नियम से समझाते हैं कि मिट्टी का घड़ा, सोने की अंगूठी या लोहे की कील जैसे सारे बदलाव (**vikāra**) असल में सिर्फ बोलचाल के नाम हैं; असली सच केवल मिट्टी, सोना या लोहा है। ठीक वैसे ही **Trivṛtkaraṇa** बताता है कि दुनिया की हर दिखने वाली चीज़—चाहे आग हो, खाना हो या हमारा मन—तीन बुनियादी तत्वों (**Tejas, Āpaḥ, Annam**) के आपसी मेल से बनती है।',
+          simpleDeepHi:
+            'Chāndogya 6.1.4–6 में **vācārambhaṇaṃ vikāro nāmadheyam** को आधार बनाकर **Śaṃkara** अपना **vivartavāda** रखते हैं: effects कारण का कोई नया स्वतंत्र रूप नहीं हैं, बल्कि केवल **adhyāsa** (appearance) हैं। वहीं **Trivṛtkaraṇa** (6.3–6.5) दिखाता है कि लाल रंग **Tejas**, सफेद **Āpaḥ** और काला **Annam** है, और खाए हुए **anna** का सबसे बारीक हिस्सा हमारा **manas** बनाता है।',
           layer1_whatIsIt:
             '*Vācārambhaṇa* ("grounded in/originating in speech") is Uddālaka’s key formula (Chāndogya 6.1.4–6) declaring that all modifications (*vikāra*) like pots, dishes, or ornaments are merely names arising from speech (*vācārambhaṇaṃ vikāro nāmadheyam*), while the underlying substance (clay, gold, iron) alone is real (*satyam*). *Trivṛtkaraṇa* (6.3–6.5) is the cosmological rule that every empirical object is a threefold mixture of Fire (*tejas*), Water (*āpaḥ*), and Food/Earth (*annam*).',
           layer2_whyItMattersAndAnalogy:
@@ -197,6 +257,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c4',
           name: 'Tat Tvam Asi and the Nine Dṛṣṭāntas (Chāndogya 6.8–6.16): Sāmānādhikaraṇya and Sublation',
           tier: 'Expert',
+          simpleBasicsHi:
+            '**Tat Tvam Asi** (’That Thou Art’) इस Upaniṣad का वह मशहूर **mahāvākya** है जिसे Uddālaka नौ बार दोहराते हैं ताकि छात्र यह न सोचे कि भगवान या **Sat** कहीं दूर ऊपर बैठे हैं। नौ सुंदर उदाहरणों (**dṛṣṭāntas**) जैसे पानी में घुला नमक या सागर में मिली नदियाँ—इनके ज़रिए वे दिखाते हैं कि दिखने वाला यह पूरा जगत और आपके भीतर का असली **Self (Pratyagātman)** एक ही हैं।',
+          simpleDeepHi:
+            'Advaita के अनुसार, वाक्य **Tat Tvam Asi** में ’Tat’ (सर्वज्ञ सृष्टि-मूल) और ’Tvam’ (सीमित जीव) सीधे एक नहीं लग सकते, इसलिए **sāmānādhikaraṇya** और **jahad-ajahal-lakṣaṇā** का इस्तेमाल होता है। इससे दोनों के बाहरी **upādhis** (सीमित और असीमित गुण) हट जाते हैं और उनके भीतर की एक शुद्ध चेतना की एकता (**sublation** के ज़रिए) साफ दिखाई देती है।',
           layer1_whatIsIt:
             '*Tat Tvam Asi* ("That Thou Art"), repeated nine times across *Chāndogya Upaniṣad* 6.8.7–6.16.3, is the great Upaniṣadic *mahāvākya* declaring the ultimate non-difference between the cosmic ground of all existence (*Tat* = *Sat*) and the innermost self of the seeker (*Tvam* = Śvetaketu’s *Pratyagātman*). Uddālaka pairs this refrain with vivid empirical illustrations (*dṛṣṭāntas*) and methods of inward concentration to awaken direct self-realization.',
           layer2_whyItMattersAndAnalogy:
@@ -315,6 +379,8 @@ const suite: CourseStudySuite = {
         'This unit explores Jaina non-absolutist realism (*Anekāntavāda*) as systematized in Malliṣeṇa’s *Syādvādamañjarī* (Chapters 21–30; A. B. Dhruva ed. & F. W. Thomas trans., pp. 129–165), the commentary on Hemacandra’s *Anyayogavyavacchedadvātriṃśikā*. It covers Jaina ontology of reality (*utpāda-vyaya-dhrauvya* across *dravya* and *paryāya*), the sevenfold conditional predication (*Syādvāda / Saptabhaṅgī*) with Malliṣeṇa’s defense against contradiction (*virodha*), *Nayavāda* vs. *Pramāṇa* (exposing rival *darśanas* as *ekāntavāda* / *nayābhāsa*), and the Jaina doctrine of the soul (*Jīva*) as *upayoga*, *pariṇāmi-nitya*, and coextensive with its body (*svadehaparimāṇa*).',
       simpleIntro:
         'Imagine six blindfolded people touching different parts of an elephant—one feels a leg like a pillar, another a trunk like a snake, and each insists the others are wrong. Jaina philosophy begins with that everyday insight: reality is far richer than any single viewpoint. Instead of claiming a person either never changes or changes completely, Jaina thinkers teach Anekāntavāda (the many-sidedness of reality). In this unit, we see how things both endure and change at once, how careful qualified statements (Syādvāda, ’in a certain respect’) prevent dogmatism, and how the living soul (Jīva) acts as an aware, dynamic center.',
+      simpleIntroHi:
+        'सोचिए छह आंखों पर पट्टी बंधे लोग एक हाथी को छू रहे हैं—कोई पैर पकड़कर उसे खंभा कहता है, कोई सूंड पकड़कर सांप, और हर कोई दूसरे को गलत मानता है। Jaina philosophy इसी रोजमर्रा की समझ से शुरू होती है कि reality किसी एक नज़रिए से बहुत बड़ी है। यह कहने के बजाय कि कोई चीज़ या तो कभी नहीं बदलती या पूरी तरह बदल जाती है, Jaina thinkers **Anekāntavāda** सिखाते हैं। इस unit में हम देखते हैं कि चीज़ें एक साथ टिकती और बदलती कैसे हैं, **Syādvāda** (’किसी एक नज़रिए से’) कट्टरता से कैसे बचाता है, और **Jīva** क्या है।',
       readingGuides: [
         {
           citation: 'Malliṣeṇa — Syādvādamañjarī (A. B. Dhruva Ed., 1933, Chs. 21–30)',
@@ -322,6 +388,10 @@ const suite: CourseStudySuite = {
             'Malliṣeṇa defends the Jaina idea that one-sided claims always miss part of the truth. Just as water feels cold next to boiling tea yet warm next to ice, real things hold many traits depending on the angle you take. In these chapters, he shows how seven careful ways of speaking capture that richness without contradiction.',
           deepInsight:
             'Composed as a commentary on Hemacandra’s Anyayogavyavacchedadvātriṃśikā, Chapters 21–30 articulate anekāntavāda as utpāda-vyaya-dhrauvya (simultaneous origination, cessation, and persistence of substance dravya and modes paryāya). Malliṣeṇa distinguishes valid partial perspectives (naya) from dogmatic absolutism (ekāntavāda / nayābhāsa) and formalizes sevenfold predication (saptabhaṅgī) via conditional syāt.',
+          simpleTakeawayHi:
+            'Malliṣeṇa इस Jaina विचार का बचाव करते हैं कि एकतरफा दावे हमेशा सच का कोई न कोई हिस्सा छोड़ देते हैं। जैसे वही पानी उबलती चाय के बाद ठंडा लगता है और बर्फ के बाद गर्म, वैसे ही असली चीज़ों में देखने के कोण के हिसाब से कई गुण होते हैं। इन chapters में वे दिखाते हैं कि सात सावधान तरीकों से बात कहने पर बिना किसी contradiction के पूरा सच पकड़ में आ सकता है।',
+          deepInsightHi:
+            'Hemacandra की **Anyayogavyavacchedadvātriṃśikā** पर लिखी इस commentary के Chapters 21–30 **anekāntavāda** को **utpāda-vyaya-dhrauvya** (एक साथ उत्पत्ति, नाश और स्थायित्व) के रूप में रखते हैं। Malliṣeṇa सही आंशिक दृष्टिकोण (**naya**) और कट्टर एकतरफापन (**ekāntavāda / nayābhāsa**) में फर्क करते हैं और **syāt** के ज़रिए **saptabhaṅgī** को व्यवस्थित करते हैं।',
         },
         {
           citation: 'F. W. Thomas (Trans., 1960) — The Flowers’ Spray of the Quodammodo Doctrine (pp. 129–165)',
@@ -329,6 +399,10 @@ const suite: CourseStudySuite = {
             'Thomas translates Malliṣeṇa’s ’Doctrine of In a Certain Way’ (quodammodo = syāt) into clear English. He helps you see that Jaina philosophy is not lazy relativism saying ’anything goes.’ Rather, it insists every claim is true under specific conditions—which is simply honest, disciplined thinking.',
           deepInsight:
             'Thomas’s annotated translation clarifies kathaṃcit / syāt as a modal-contextual operator rather than skeptical doubt (saṃśaya). These pages illuminate Jaina critiques of both Advaitin pure permanence (kūṭastha-nityatā) and Buddhist momentariness (kṣaṇikatva), defending the jīva as pariṇāmi-nitya (changing-yet-enduring), characterized by upayoga (consciousness) and co-extensive with its body (svadehaparimāṇa).',
+          simpleTakeawayHi:
+            'Thomas Malliṣeṇa के ’किसी खास तरीके से सच होने के सिद्धांत’ (**quodammodo = syāt**) का साफ English translation देते हैं। वे यह समझने में मदद करते हैं कि Jaina philosophy कोई आलसी relativism नहीं है जो कहे कि ’सब कुछ चलता है’। बल्कि यह मानती है कि हर दावा खास शर्तों में ही सच होता है—जो कि ईमानदार और अनुशासित सोच है।',
+          deepInsightHi:
+            'Thomas का annotated translation साफ करता है कि **kathaṃcit / syāt** कोई संदेह (**saṃśaya**) नहीं, बल्कि एक modal-contextual operator है। ये पन्ने Advaita के शुद्ध स्थायित्व (**kūṭastha-nityatā**) और Buddhist क्षणिकवाद (**kṣaṇikatva**) दोनों पर Jaina आलोचना दिखाते हैं, और **jīva** को **pariṇāmi-nitya** (बदलते हुए भी स्थायी), **upayoga** युक्त और **svadehaparimāṇa** साबित करते हैं।',
         },
       ],
       concepts: [
@@ -336,6 +410,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Anekāntavāda: Reality as Utpāda–Vyaya–Dhrauvya (Dravya and Paryāya)',
           tier: 'Basic',
+          simpleBasicsHi:
+            '**Anekāntavāda** का सीधा मतलब है कि कोई भी असली चीज़ एकतरफा नहीं होती, बल्कि उसमें अनगिनत गुण एक साथ होते हैं। जैसे सोने की अंगूठी को पिघलाकर हार बना दिया जाए, तो सोना (**dravya**) वही रहता है (**dhrauvya**), अंगूठी का रूप चला जाता है (**vyaya**) और हार का नया रूप आता है (**utpāda**)। यानि permanence और change दोनों एक ही सिक्के के दो पहलू हैं।',
+          simpleDeepHi:
+            'Umāsvāti के सूत्र *utpāda-vyaya-dhrauvya-yuktaṃ sat* के आधार पर Malliṣeṇa दिखाते हैं कि हर **vastu** में गुण (**guṇa**) और बदलते रूप (**paryāya**) एक साथ टिकते हैं। यह कोई ’कुछ भी सच है’ वाला relativism नहीं, बल्कि सख्त pluralistic realism है जहाँ हर चीज़ अपने **svacatuṣṭaya** (अपनी substance, place, time, form) से है और **paracatuṣṭaya** (दूसरों के गुणों) से नहीं है।',
           layer1_whatIsIt:
             '*Anekāntavāda* ("doctrine of non-one-sidedness / many-facetedness") is the Jaina ontological thesis that every real thing (*sat* / *vastu*) simultaneously possesses infinite attributes (*anantadharmātmaka*) uniting persistence (*dhrauvya*), origination (*utpāda*), and cessation (*vyaya*). Reality is neither frozen permanence alone (like Advaita’s *Sat*) nor pure perishing flux alone (like Buddhist *kṣaṇikatva*), but an enduring substance (*dravya*) constantly expressing itself through changing modes (*paryāya*).',
           layer2_whyItMattersAndAnalogy:
@@ -353,6 +431,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Syādvāda and Saptabhaṅgī: Sevenfold Conditional Predication (Kathaṃcit)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**Syādvāda** बात कहने का वह तरीका है जहाँ हर वाक्य की शुरुआत **syāt** शब्द से होती है—जिसका मतलब ’शायद’ नहीं, बल्कि ’किसी एक खास पहलू से’ (**kathaṃcit**) होता है। अगर कोई पूछे ’क्या घड़ा मौजूद है?’, तो बिना शर्त ’हाँ’ कहने का मतलब होगा कि घड़ा हर जगह और कपड़े के रूप में भी मौजूद है! इसलिए Jaina logic सात सटीक वाक्य (**Saptabhaṅgī**) बनाता है ताकि बात कभी अधूरी या गलत न हो।',
+          simpleDeepHi:
+            'Malliṣeṇa तीन मूल पदों—**asti** (है), **nāsti** (नहीं है) और **avaktavya** (एक साथ शब्दों में न कहा जा सकने वाला)—को मिलाकर **सात bhaṅgas** बनाते हैं। यहाँ तीसरे भंग (*syād asti nāsti ca*) में दोनों बातें क्रम से (**kramārpaṇa**) कही जाती हैं, जबकि चौथे (*syād avaktavya*) में दोनों को एक साथ (**sahārpaṇa**) पकड़ने की कोशिश होती है—जो दिखाता है कि हमारी भाषा reality की तुलना में सीमित है।',
           layer1_whatIsIt:
             '*Syādvāda* ("doctrine of conditional predication") is the Jaina logical-linguistic method of qualifying every factual judgment with the particle *syāt* ("in a certain respect / somehow / *kathaṃcit*," translated by F. W. Thomas as *quodammodo*). Its systematic formulation is **Saptabhaṅgī**—a complete matrix of seven logically non-redundant ways to predicate existence, non-existence, and inexpressibility of any *anekānta* object.',
           layer2_whyItMattersAndAnalogy:
@@ -370,6 +452,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Nayavāda vs. Pramāṇa and the Critique of Ekāntavāda (Nayābhāsa)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '**Nayavāda** में एक **naya** का मतलब है किसी चीज़ को एक सही कोण से देखना, बिना यह कहे कि बाकी कोण झूठे हैं। वहीं **pramāṇa** पूरी तस्वीर को एक साथ (**sakalādeśa**) देखता है, जबकि **naya** एक हिस्से (**vikalādeśa**) पर ध्यान देता है। दिक्कत तब होती है जब कोई अपने आंशिक सच में ’ONLY’ (केवल यही सच है) जोड़ दे—तब सही **sunaya** बिगड़कर **nayābhāsa** (ekāntavāda) बन जाता है।',
+          simpleDeepHi:
+            'Malliṣeṇa **nayas** को दो मुख्य धाराओं में बांटते हैं: **Dravyārthika-naya** (जो न बदलने वाले substance और unity पर जोर देता है, जैसे Advaita) और **Paryāyārthika-naya** (जो पल-पल के बदलाव पर जोर देता है, जैसे Buddhism)। इनके भीतर चार **Artha-nayas** और तीन **Śabda-nayas** आते हैं; इनमें से कोई भी तब गलत (**nayābhāsa**) हो जाता है जब वह दूसरे पहलुओं का निषेध कर दे।',
           layer1_whatIsIt:
             '*Nayavāda* is the Jaina epistemology of partial standpoints (*nayas*). Whereas **pramāṇa** (valid comprehensive cognition) grasps the whole multifaceted reality (*sakalādeśa*), a **naya** grasps one genuine aspect of that reality without denying its other aspects (*vikalādeśa*). When a partial standpoint falsely claims to be the *whole* truth and denies all rival facets, it degenerates into a pseudo-standpoint (**nayābhāsa** or *ekāntavāda*).',
           layer2_whyItMattersAndAnalogy:
@@ -387,6 +473,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c4',
           name: 'The Jaina Theory of Jīva: Upayoga, Pariṇāmi-Nitya, and Svadehaparimāṇa',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Jaina philosophy में पूरी दुनिया **Jīva** (चेतन आत्मा) और **Ajīva** (अचेतन तत्व जैसे **pudgala** यानी matter, space, time आदि) में बंटी है। यहाँ **Jīva** कोई पत्थर की तरह स्थिर चीज़ नहीं, बल्कि सक्रिय चेतना (**upayoga**) वाला कर्ता और भोक्ता (**kartā/bhoktā**) है। जैसे कमरे के हिसाब से दीपक की रोशनी फैलती या सिमटती है, वैसे ही **Jīva** अपने शरीर के आकार (**svadehaparimāṇa**) के बराबर फैलता है।',
+          simpleDeepHi:
+            'Malliṣeṇa **Jīva** की अवधारणा से तीन विरोधी मतों को काटते हैं: Cārvāka (जो चेतना को सिर्फ शरीर मानता है), Nyāya-Vaiśeṣika (जो **ātman** को **vibhu** यानी सर्वव्यापी मानता है और चेतना को उसका बाहरी गुण बताता है) और Advaita (जो आत्मा को पूरी तरह **kūṭastha** यानी न बदलने वाला कहता है)। इसके उलट Jaina **Jīva** बदलते हुए भी एक बना रहता है (**pariṇāmi-nitya**) और उसमें ज्ञान व दर्शन रूपी **upayoga** हमेशा रहते हैं।',
           layer1_whatIsIt:
             'In Jaina metaphysics, reality divides fundamentally into **Jīva** (conscious living souls) and **Ajīva** (non-conscious substances: *pudgala* matter, *dharma* medium of motion, *adharma* medium of rest, *ākāśa* space, and *kāla* time). *Jīva* is a real, plural, eternal-yet-modifiable (*pariṇāmi-nitya*) substance whose defining mark is **upayoga** (active conscious attention: knowledge *jñāna* and perception/intuition *darśana*), which acts as genuine agent (*kartā*) and experiencer (*bhoktā*) and expands or contracts to fit the body it occupies (*svadehaparimāṇa*).',
           layer2_whyItMattersAndAnalogy:
@@ -505,6 +595,8 @@ const suite: CourseStudySuite = {
         'This unit presents the anti-essentialist (*niḥsvabhāvavādin*) pinnacle of *Tattva Mīmāṃsā* through Nāgārjuna’s *Mūlamadhyamakakārikā* (*Madhyamakaśāstra*) Chapter 1 (*Pratyaya-parīkṣā*) and Candrakīrti’s monumental commentary *Prasannapadā* (P. L. Vaidya ed., 1960; Mervyn Sprung trans., *Lucid Exposition of the Middle Way*, pp. 32–75). Topics include *pratītyasamutpāda* characterized by the Eight Negations (*aṣṭa-niṣedha*), the *catuṣkoṭi* dismantling intrinsic causation (MMK 1.1), the critique of the four Ābhidharmika *pratyayas* (*hetu, ālambana, samanantara, adhipati*, MMK 1.2–1.14), the Two Truths (*saṃvṛti* and *paramārtha*), and Candrakīrti’s methodological defense of *prasaṅga* against Bhāviveka’s *svatantra* logic.',
       simpleIntro:
         'Think of a candle flame burning all night: is the flame at midnight the exact same flame you lit at dusk, or a totally new one? Neither answer feels quite right—each moment of flame depends on the previous moment, the wax, and the air. Buddhist philosopher Nāgārjuna pushes this insight to its daring limit. Nothing in the universe has a solid, standalone core (svabhāva); everything arises only in dependence on other things (Pratītyasamutpāda). In this unit, we watch Nāgārjuna dismantle four common theories of causation to reveal emptiness (śūnyatā)—not blank nothingness, but complete interdependence.',
+      simpleIntroHi:
+        'रात भर जलती हुई मोमबत्ती की लौ के बारे में सोचिए: क्या आधी रात की लौ बिल्कुल वही है जो शाम को जली थी, या कोई बिल्कुल नई लौ है? कोई भी एक जवाब सही नहीं लगता—हर पल की लौ पिछले पल, मोम और हवा पर निर्भर होकर ही बनती है। Buddhist philosopher **Nāgārjuna** इसी समझ को सबसे आगे ले जाते हैं। दुनिया में किसी भी चीज़ का अपना अकेला, स्वतंत्र **svabhāva** नहीं होता; सब कुछ दूसरों के सहारे पैदा होता है (**Pratītyasamutpāda**)—और इसी interdependence को वे **śūnyatā** कहते हैं।',
       readingGuides: [
         {
           citation: 'Nāgārjuna & Candrakīrti — Madhyamakaśāstra with Prasannapadā (Ch. 1, Vaidya Ed., 1960)',
@@ -512,6 +604,10 @@ const suite: CourseStudySuite = {
             'In his famous opening chapter, Nāgārjuna examines how a cause makes an effect—say, how a seed becomes a sprout. Does the sprout come from itself, from something completely different, from both, or from pure luck? Showing that every option breaks down under questioning, he concludes nothing has a standalone essence; things exist only through mutual dependence.',
           deepInsight:
             'Mūlamadhyamakakārikā Chapter 1 deploys the catuṣkoṭi (tetralemma: neither self-caused, other-caused, both, nor uncaused) and eight negations (aṣṭa-niṣedha) to refute intrinsic nature (niḥsvabhāvavāda) across the four Abhidharma conditions (hetu, ālambana, samanantara, adhipati). Candrakīrti’s Prasannapadā defends Prāsaṅgika reductio against Bhāviveka’s Svātantrika syllogisms, grounding the two truths (satya-dvaya).',
+          simpleTakeawayHi:
+            'अपने मशहूर पहले chapter में **Nāgārjuna** जांचते हैं कि कारण से फल—जैसे बीज से अंकुर—कैसे बनता है। क्या अंकुर खुद अपने आप से बनता है, किसी बिल्कुल अलग चीज़ से, दोनों से, या बिना किसी कारण के? यह दिखाकर कि चारों विकल्प तर्क की कसौटी पर टूट जाते हैं, वे साबित करते हैं कि किसी चीज़ का अपना standalone essence नहीं है; सब आपसी निर्भरता से चलते हैं।',
+          deepInsightHi:
+            '**Mūlamadhyamakakārikā** Chapter 1 चार Abhidharma conditions (**hetu, ālambana, samanantara, adhipati**) में intrinsic nature (**niḥsvabhāvavāda**) को खारिज करने के लिए **catuṣkoṭi** और आठ निषेधों (**aṣṭa-niṣedha**) का इस्तेमाल करता है। Candrakīrti की **Prasannapadā** Bhāviveka के **Svātantrika** syllogisms के खिलाफ **Prāsaṅgika** reductio का बचाव करती है और **satya-dvaya** (two truths) की नींव रखती है।',
         },
         {
           citation: 'Mervyn Sprung (Trans.) — Lucid Exposition of the Middle Way (pp. 32–75)',
@@ -519,6 +615,10 @@ const suite: CourseStudySuite = {
             'Sprung translates Candrakīrti’s ’Clear Words’ (Prasannapadā) so you can follow Nāgārjuna’s rapid-fire arguments step by step. You discover why ’emptiness’ does not mean the world vanishes into thin air; it means nothing stands frozen on its own, which is precisely why change, growth, and everyday speech are possible.',
           deepInsight:
             'Sprung’s rendering clarifies the meta-philosophical clash between prasaṅga (deconstructive consequence exposing an opponent’s contradiction without asserting a counter-thesis) and svatantra (autonomous inference). It shows how śūnyatā acts as a therapeutic solvent of conceptual reification (prapañca), establishing that pratītyasamutpāda and śūnyatā are co-extensive within conventional truth (saṃvṛti-satya).',
+          simpleTakeawayHi:
+            'Sprung Candrakīrti की ’Clear Words’ (**Prasannapadā**) का English translation देते हैं ताकि आप **Nāgārjuna** के तेज़ तर्कों को step by step पकड़ सकें। यहाँ आपको समझ आता है कि ’emptiness’ (**śūnyatā**) का मतलब दुनिया का गायब हो जाना नहीं है; इसका मतलब है कि कुछ भी पत्थर की तरह जड़ और अलग-थलग नहीं है, और इसी वजह से बदलाव, विकास और बातचीत मुमकिन हैं।',
+          deepInsightHi:
+            'Sprung का translation **prasaṅga** (बिना अपना अलग thesis रखे प्रतिद्वंद्वी के तर्क में खुद विरोधाभास दिखाना) और **svatantra** (स्वतंत्र अनुमान) के बीच के meta-philosophical टकराव को साफ करता है। यह दिखाता है कि **śūnyatā** वैचारिक जकड़न (**prapañca**) को घोलने की दवा की तरह काम करती है, जिससे **pratītyasamutpāda** और **śūnyatā** **saṃvṛti-satya** में एक ही साबित होते हैं।',
         },
       ],
       concepts: [
@@ -526,6 +626,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Pratītyasamutpāda and the Eight Negations (Aṣṭa-niṣedha): Emptiness as Niḥsvabhāvavāda',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Madhyamaka में **Pratītyasamutpāda** (dependent origination) का मतलब सिर्फ एक चीज़ का दूसरी को धक्का देना नहीं है, बल्कि यह कि जो भी चीज़ शर्तों पर निर्भर है, उसका अपना कोई स्वतंत्र core (**svabhāva**) नहीं होता—यही **niḥsvabhāvavāda** या **śūnyatā** है। जैसे पहाड़ की गूंज (echo) आवाज़, चट्टान और हवा के बिना अकेली कोई ’चीज़’ नहीं है, फिर भी हम उसे साफ सुनते हैं।',
+          simpleDeepHi:
+            '**Prasannapadā** के शुरू में Candrakīrti बताते हैं कि **Aṣṭa-niṣedha** (उत्पत्ति, नाश, शाश्वत, उच्छेद, एकता, अनेकता, आना, जाना का निषेध) सीधे **pratītyasamutpāda** से निकलता है और **Middle Way (madhyamā pratipad)** बनाता है। अगर चीज़ों में पक्का **svabhāva** होता, तो वे कभी बदल ही नहीं पातीं—इसलिए असली **śūnyatā** **śāśvatavāda** (eternalism) और **ucchedavāda** (nihilism) दोनों अतियों को काटती है।',
           layer1_whatIsIt:
             'In Madhyamaka philosophy, **pratītyasamutpāda** (dependent origination) does NOT mean a chain of essence-bearing entities pushing each other like billiard balls; it means that *whatever arises in dependence on conditions lacks intrinsic, independent self-nature (niḥsvabhāva / śūnya)*. At the opening of the *Mūlamadhyamakakārikā* (*Prasannapadā* Ch. 1), Nāgārjuna salutes the Buddha for teaching dependent origination as the pacification of conceptual proliferation (*prapañcopaśama*) marked by **Eight Negations (*aṣṭa-niṣedha*)**: no cessation (*anirodha*), no arising (*anutpāda*), no annihilation (*anuccheda*), no permanence (*aśāśvata*), no unity (*anekārtha*), no plurality (*anānārtha*), no coming (*anāgama*), and no going (*anirgama*).',
           layer2_whyItMattersAndAnalogy:
@@ -543,6 +647,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'The Catuṣkoṭi of Causation (MMK 1.1): Na Svato Nāpi Parataḥ',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**MMK 1.1** में Nāgārjuna अपना मशहूर चार-कोनों वाला निषेध (**Catuṣkoṭi**) रखते हैं: कोई भी चीज़ न तो खुद अपने आप से (**na svataḥ**) पैदा होती है, न किसी बिल्कुल अलग चीज़ से (**nāpi parataḥ**), न दोनों से (**na dvābhyām**), और न बिना कारण के (**nāpy ahetutaḥ**)। सोचिए, अगर मेज पहले से ही लकड़ी में पूरी बनी बैठी थी, तो बढ़ई की मेहनत बेकार है—और अगर बिल्कुल अलग थी, तो किसी भी चीज़ से कुछ भी बन जाना चाहिए!',
+          simpleDeepHi:
+            'Candrakīrti इन चारों **koṭis** को चार ऐतिहासिक विचारधाराओं पर लागू करते हैं: **na svataḥ** Sāṃkhya के **satkāryavāda** को काटता है (पहले से मौजूद चीज़ का दोबारा बनना बेकार है), **nāpi parataḥ** Nyāya और Abhidharma को काटता है (अगर कारण और फल में अपना अलग **svabhāva** हो तो उनमें कोई रिश्ता ही नहीं बनेगा)। इसी तरह दोनों का जोड़ और Cārvāka जैसी अकारण उत्पत्ति भी तर्क से गिर जाते हैं।',
           layer1_whatIsIt:
             '*Mūlamadhyamakakārikā* 1.1 states Nāgārjuna’s famous four-cornered negation (**catuṣkoṭi**) of essentialist origination: *"Not from self (*na svataḥ*), not from other (*nāpi parataḥ*), not from both (*na dvābhyām*), nor without a cause (*nāpy ahetutaḥ*)—do any entities (*bhāvāḥ*) ever arise anywhere."* Every logically conceivable model of *svabhāva*-bearing production collapses under scrutiny.',
           layer2_whyItMattersAndAnalogy:
@@ -560,6 +668,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Critique of the Four Pratyayas (MMK 1.2–1.14): Hetu, Ālambana, Samanantara, Adhipati',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'सामान्य उत्पत्ति के सिद्धांतों को नकारने के बाद, **MMK 1.2–1.14** में Nāgārjuna Buddhist Abhidharma की खास चार शर्तों (**catvāraḥ pratyayāḥ**: **hetu**, **ālambana**, **samanantara**, **adhipati**) की बारीकी से जांच करते हैं। एक ईमानदार ऑडिटर की तरह वे पूछते हैं कि इन चार शर्तों में ’फल’ (**phala**) कहाँ छिपा है? न वह इन शर्तों के अंदर पहले से है, और न बाहर से जादू की तरह टपक सकता है।',
+          simpleDeepHi:
+            'MMK 1.3 दिखाता है कि अगर खुद का **svabhāva** नहीं है, तो दूसरे का **parabhāva** भी नहीं हो सकता। आगे 1.6 साबित करता है कि न तो पहले से मौजूद (**sat**) चीज़ को शर्तों की ज़रूरत है, और न गैर-मौजूद (**asat**) चीज़ कोई शर्त ले सकती है; और 1.11–14 दिखाते हैं कि चूंकि फल न शर्तों में है न उनके बाहर, इसलिए वे शर्तें कोई real **pratyayas** नहीं बन पातीं।',
           layer1_whatIsIt:
             'After dismissing general models of origination in MMK 1.1, Nāgārjuna turns in **MMK 1.2–1.14** to the technical causal taxonomy of Buddhist Abhidharma: the **Four Conditions (*catvāraḥ pratyayāḥ*)**—root/primary cause (*hetu*), objective support (*ālambana*), immediately preceding condition (*samanantara*), and dominant/governing condition (*adhipati*). Nāgārjuna demonstrates that not a single one of these four can generate an essence-bearing effect (*phala*).',
           layer2_whyItMattersAndAnalogy:
@@ -577,6 +689,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c4',
           name: 'Prasannapadā Methodological Debate & Satya-dvaya: Prasaṅga vs. Svatantra',
           tier: 'Expert',
+          simpleBasicsHi:
+            '**Prasannapadā** में Candrakīrti बहस करने का एक अनोखा तरीका अपनाते हैं जिसे **Prasaṅga** कहते हैं: अपना कोई नया कट्टर दावा करने के बजाय, वे सामने वाले की ही मानी हुई बातों से उसमें contradiction दिखा देते हैं। साथ ही वे **Satya-dvaya** (Two Truths) समझाते हैं—हमारी रोजमर्रा की दुनिया (**saṃvṛti**) शर्तों और बातचीत से बिल्कुल सही चलती है, और गहरा सच (**paramārtha**) यही है कि किसी चीज़ का ठोस स्वतंत्र स्वभाव नहीं है।',
+          simpleDeepHi:
+            'यहाँ **Prāsaṅgika** (Candrakīrti और Buddhapālita) और **Svātantrika** (Bhāviveka) के बीच method की बड़ी बहस है: Bhāviveka स्वतंत्र syllogism (**svatantra-anumāna**) चाहते हैं, पर Candrakīrti कहते हैं कि इसके लिए दोनों पक्षों को किसी साझा **hetu** के **svabhāva** पर सहमत होना पड़ेगा, जो Madhyamaka के खिलाफ है। इसलिए सिर्फ **prasajya-pratiṣedha** (बिना नया दावा थोपे निषेध) ही सही रास्ता है।',
           layer1_whatIsIt:
             'In *Prasannapadā* Ch. 1, Candrakīrti develops two pillars of **Prāsaṅgika Madhyamaka**: **(1) Methodologically**, Madhyamaka proceeds via **prasaṅga** (reductio ad absurdum using *prasajya-pratiṣedha*, non-implicative negation) rather than **svatantra-anumāna** (Bhāviveka’s autonomous syllogisms grounded in a mutually shared essence-bearing *hetu*); **(2) Ontologically**, it reconciles everyday discourse with ultimate emptiness via the **Two Truths (*Satya-dvaya*)**—conventional truth (*saṃvṛti-satya*) and ultimate truth (*paramārtha-satya*).',
           layer2_whyItMattersAndAnalogy:
@@ -695,6 +811,8 @@ const suite: CourseStudySuite = {
         'This unit moves into Pūrva Mīmāṃsā’s realist and linguistic defense of Vedic *tattva* and *dharma*, grounded in Jaimini’s *Mīmāṃsā-sūtra* Chapter 1 (*Tarkapāda*), *Śabara-bhāṣya* (Ganganatha Jha 1933, pp. 1–48), and Kumārila Bhaṭṭa’s *Ślokavārttika*, Sūtras I–IV (Ganganatha Jha 1909, pp. 1–112). Topics include the inquiry into Dharma (*athāto dharmajijñāsā*), *codanā* as the sole *pramāṇa* of Dharma, exclusion of sense-perception (*vidyamānopalambhanatvāt*), *svataḥ-prāmāṇya* (intrinsic validity), *autpattika* (eternal) word–meaning relation, *apūrva*, and the landmark debate between **Kumārila Bhaṭṭa** and **Prabhākara Miśra** on *arthatantra*, *śābdabodha*, *khyāti*, and *codanā*.',
       simpleIntro:
         'Suppose a friend tells you, ’I’ll meet you at five,’ and you naturally take their word at face value unless something looks suspicious. Mīmāṃsā philosophers care deeply about language, moral duty (dharma), and how we know what we ought to do. Since ordinary eyesight cannot show unseen moral obligations, Mīmāṃsā turns to timeless Vedic injunctions (Śabda). In this unit, you explore their bold claim that knowledge is innocent until proven guilty (svataḥ-prāmāṇya), why words naturally link to meanings, and how two great Mīmāṃsā rivals—Kumārila and Prabhākara—argue over how sentences convey meaning.',
+      simpleIntroHi:
+        'मान लीजिए कोई दोस्त आपसे कहता है, ’मैं पाँच बजे मिलूँगा,’ तो जब तक कोई शक की खास वजह न हो, आप उसकी बात को सीधे सच मान लेते हैं। **Mīmāṃsā** दार्शनिक भाषा, नैतिक कर्तव्य (**dharma**) और सही ज्ञान की इसी भरोसेमंद बुनियाद को गहराई से समझते हैं। चूंकि हमारी आंखें यह नहीं देख सकतीं कि आगे चलकर किस कर्म से **dharma** मिलेगा, Mīmāṃsā अनंत Vedic शब्दों (**Śabda**) को आधार बनाती है। इस unit में आप जानेंगे कि ज्ञान अपने आप में सच क्यों माना जाता है (**svataḥ-prāmāṇya**) और **Kumārila** व **Prabhākara** वाक्य के अर्थ पर क्यों भिड़ते हैं।',
       readingGuides: [
         {
           citation: 'Jaimini — Mīmāṃsā-sūtra, Ch. 1 (with Kumārila & Prabhākara on Arthatantra)',
@@ -702,6 +820,10 @@ const suite: CourseStudySuite = {
             'Jaimini opens his treatise with a clear mission: let us inquire into dharma—what ought to be done. Because our eyes only show what is happening right now, not what should be done, he argues duty comes through authoritative Vedic commands. Later thinkers Kumārila and Prabhākara famously clash over whether words point to things first or directly to action.',
           deepInsight:
             'Mīmāṃsā-sūtra 1.1.1–1.1.5 establishes dharmajijñāsā, excludes perception (pratyakṣa) as a pramāṇa for dharma (since dharma is future-oriented), and posits an innate (autpattika) word–meaning relation alongside apauruṣeyatva (authorlessness of the Veda) and apūrva (unseen ritual efficacy). The Kumārila–Prabhākara dispute over arthatantra, śābdabodha, and khyāti (theories of error) anchors classical Indian semantics.',
+          simpleTakeawayHi:
+            'Jaimini अपने ग्रंथ की शुरुआत एक साफ सवाल से करते हैं: आइए हम **dharma** की जांच करें—यानी हमें क्या करना चाहिए। चूंकि हमारी आंखें सिर्फ वही देखती हैं जो अभी सामने है, यह नहीं कि क्या करना उचित है, इसलिए वे कहते हैं कि कर्तव्य का ज्ञान Vedic आदेशों (**codanā**) से मिलता है। बाद के दो बड़े गुरु **Kumārila** और **Prabhākara** इस पर भिड़ते हैं कि शब्द पहले चीज़ों की ओर इशारा करते हैं या सीधे काम करने के निर्देश की ओर।',
+          deepInsightHi:
+            '**Mīmāṃsā-sūtra** 1.1.1–1.1.5 **dharmajijñāsā** स्थापित करता है, **dharma** के लिए **pratyakṣa** को खारिज करता है (क्योंकि **dharma** भविष्य से जुड़ा है), और **apauruṣeyatva** (वेद का बिना किसी इंसान या ईश्वर के रचा होना) तथा **apūrva** के साथ शब्द-अर्थ का **autpattika** (जन्मजात) रिश्ता मानता है। **arthatantra**, **śābdabodha** और **khyāti** पर Kumārila–Prabhākara विवाद शास्त्रीय भारतीय भाषा-दर्शन का केंद्र है।',
         },
         {
           citation: 'Ganganatha Jha (Trans., 1909) — Ślokavārttika, Sūtra I–IV (pp. 1–112)',
@@ -709,6 +831,10 @@ const suite: CourseStudySuite = {
             'Jha translates Kumārila Bhaṭṭa’s brilliant verse commentary on Jaimini’s first four aphorisms. Kumārila argues that when you see a cup or hear a sentence, your mind naturally trusts it immediately—doubt only enters later if you spot a flaw. Otherwise, if you needed a proof to trust every single proof, knowing anything would trigger an endless chain!',
           deepInsight:
             'In Ślokavārttika Sūtra II (Codanā-sūtra), Kumārila formulates svataḥ-prāmāṇya (intrinsic validity of cognition in origination and ascertainment) and parataḥ-aprāmāṇya (extrinsic falsification via defect or sublation), avoiding infinite regress (anavasthā) against Nyāya’s parataḥ-prāmāṇya. Sūtras I–IV also systematically defend eternal śabda against Buddhist momentariness and apoha.',
+          simpleTakeawayHi:
+            'Jha Kumārila Bhaṭṭa की प्रसिद्ध काव्य-टीका (**Ślokavārttika**) का आसान English अनुवाद देते हैं। Kumārila समझाते हैं कि जब आप कोई कप देखते हैं या कोई बात सुनते हैं, तो मन उसे तुरंत सच मान लेता है—शक तभी आता है जब कोई खराबी दिखे। वरना अगर हर बात को सच मानने के लिए एक अलग सबूत चाहिए होता, तो जांच की कतार कभी खत्म ही न होती!',
+          deepInsightHi:
+            '**Ślokavārttika** के Sūtra II (**Codanā-sūtra**) में Kumārila **svataḥ-prāmāṇya** (उत्पत्ति और ज्ञान दोनों में स्वयंसिद्ध सत्यता) और **parataḥ-aprāmāṇya** (खराबी या खंडन से बाहरी असत्यता) का सिद्धांत देते हैं, जिससे Nyāya के **parataḥ-prāmāṇya** में आने वाले **anavasthā** (infinite regress) से बचा जा सके। साथ ही वे Buddhist क्षणिकवाद और **apoha** के खिलाफ नित्य **śabda** का बचाव करते हैं।',
         },
       ],
       concepts: [
@@ -716,6 +842,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Jaimini’s Dharmajijñāsā and Exclusion of Pratyakṣa (MS 1.1.1–1.1.4; Ślokavārttika I–IV)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Jaimini पहले चार सूत्रों (**MS 1.1.1–1.1.4**) में साफ करते हैं कि अब हम **dharma** की जांच शुरू कर रहे हैं, और **dharma** वह भला कर्म है जिसकी पहचान केवल Vedic **codanā** (आदेश) से होती है। हमारी आंख-कान जैसे **pratyakṣa** केवल उसी चीज़ को पकड़ सकते हैं जो अभी इस वक्त सामने मौजूद है; वे यह नहीं देख सकते कि किसी अच्छे काम का अदृश्य फल भविष्य में कैसे मिलेगा।',
+          simpleDeepHi:
+            'Śabara और Kumārila के **Ślokavārttika** के मुताबिक, **MS 1.1.1** का ’atha’ वेद पढ़ने के ठीक बाद (**vedādhyayanānantaram**) की अवस्था को बताता है। **1.1.2** में **artha** शब्द का होना जरूरी है ताकि **śyena** जैसे नुकसानदेह जादू-टोने को **dharma** न मान लिया जाए। **1.1.4** **pratyakṣa** को *sat-saṃprayoga* कहकर यह तय कर देता है कि इंद्रियां सिर्फ वर्तमान वस्तु (**vidyamānopalambhana**) ही देख सकती हैं, **dharma** नहीं।',
           layer1_whatIsIt:
             'Jaimini opens the *Mīmāṃsā-sūtra* with four foundational aphorisms: **1.1.1** (*athāto dharmajijñāsā*—"Now, therefore, the inquiry into Dharma"), **1.1.2** (*codanālakṣaṇo ’rtho dharmaḥ*—"Dharma is that desirable good whose sole indicator is Vedic injunction *codanā*"), **1.1.3** (*tasya nimitta-parīkṣā*—"Examining the means of knowing Dharma"), and **1.1.4** (*sat-saṃprayoge... vidyamānopalambhanatvāt*—"Perception arises from sense-contact with an existent object, and is NOT the means of knowing Dharma because it grasps only what is currently present").',
           layer2_whyItMattersAndAnalogy:
@@ -733,6 +863,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Svataḥ-prāmāṇya and Parataḥ-aprāmāṇya (Ślokavārttika, Sūtra II: Codanā-sūtra)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**Svataḥ-prāmāṇya** का सीधा मतलब है ’innocent until proven guilty’—हर ज्ञान पैदा होते ही अपने आप सच और भरोसेमंद होता है, और उसे सच मानने के लिए किसी दूसरे test की ज़रूरत नहीं। मान लीजिए अगर किसी बात को सच साबित करने के लिए एक दूसरा सबूत चाहिए, फिर उस दूसरे के लिए तीसरा—तो ज्ञान का यह सिलसिला कभी रुकेगा ही नहीं (**anavasthā**)! गलती (**aprāmāṇya**) ही सिर्फ किसी बाहरी खराबी से आती है।',
+          simpleDeepHi:
+            'Kumārila **Ślokavārttika** के Sūtra II में एक अनोखा symmetry-breaking सिद्धांत देते हैं: **prāmāṇya** (validity) अपने बनने (**utpattau**) और पता चलने (**jñaptau**) दोनों में **svataḥ** (intrinsic) है, जबकि **aprāmāṇya** (invalidity) हमेशा **parataḥ** (extrinsic) होता है—यानी या तो कारण में कोई दोष (**kāraṇa-doṣa**, जैसे पीलिया) हो या बाद में कोई खंडन करने वाला ज्ञान (**bādhaka**, जैसे रस्सी दिख जाना) मिल जाए। यह सिद्धांत Nyāya के खिलाफ वेद की प्रामाणिकता को बचाता है।',
           layer1_whatIsIt:
             '**Svataḥ-prāmāṇya** ("intrinsic validity of cognition") is Kumārila Bhaṭṭa’s flagship epistemological doctrine in *Ślokavārttika* Sūtra II (*Codanā-sūtra*, Jha pp. 27–88). It states that every cognition’s **truth/validity (*prāmāṇya*)** both *arises* intrinsically from the very causal factors that produce the cognition (*utpattau svataḥ*) and is *known/ascertained* automatically without needing an external test (*jñaptau svataḥ*). Conversely, **invalidity (*aprāmāṇya*) is extrinsic (*parataḥ*)**, arising only from defects (*doṣas*) in the cognitive apparatus or revealed by a sublating cognition (*bādhaka-jñāna*).',
           layer2_whyItMattersAndAnalogy:
@@ -750,6 +884,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Autpattika Word–Meaning Relation (MS 1.1.5), Apauruṣeyatva, and Apūrva',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '**MS 1.1.5** में Jaimini कहते हैं कि शब्द (**śabda**) और उसके अर्थ (**artha**) का रिश्ता किसी राजा या इंसान के बनाए समझौते (**saṃketa**) से नहीं बना, बल्कि जन्म से ही पक्का और हमेशा रहने वाला (**autpattika / nitya**) है। इसी से जुड़ा है **Apauruṣeyatva**—यानी वेदों को न किसी इंसान ने लिखा है न किसी ईश्वर ने, इसलिए उनमें मानवीय गलती हो ही नहीं सकती। और **Apūrva** वह अदृश्य शक्ति है जो आज किए गए कर्म को भविष्य के फल से जोड़ती है।',
+          simpleDeepHi:
+            'Śabara **autpattika** का अर्थ **nitya** (eternal) करते हैं: शब्द के अक्षर (**varṇa**) अमर हैं और उनका अर्थ से रिश्ता **saṃketa** के बजाय स्वाभाविक है। इसके चलते Mīmāṃsā सृष्टिकर्ता **Īśvara** की ज़रूरत भी नहीं मानती और वेद को दोष-मुक्त (**apauruṣeya**) बताती है। चूंकि यज्ञ या कर्म तो तुरंत खत्म हो जाता है, **Apūrva** उस कर्म और दूर भविष्य में मिलने वाले **svarga** जैसे फल के बीच एक ज़रूरी causal bridge बनता है।',
           layer1_whatIsIt:
             'In *Mīmāṃsā-sūtra* 1.1.5, Jaimini declares: *"The relation between word (śabda) and its meaning (artha) is innate/uncreated (**autpattika**); therefore, Vedic instruction (**upadeśa**) is an unfailing, independent means of knowledge (pramāṇa), as Bādarāyaṇa too holds."* Combined with the authorlessness of the Veda (**apauruṣeyatva**) and **apūrva** (the unprecedented subtle potency linking present ritual action to future fruit), this secures objective reality and authority for Vedic speech.',
           layer2_whyItMattersAndAnalogy:
@@ -767,6 +905,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c4',
           name: 'Kumārila Bhaṭṭa vs. Prabhākara on Arthatantra, Śābdabodha, and Khyāti',
           tier: 'Expert',
+          simpleBasicsHi:
+            'एक ही Mīmāṃsā परंपरा के होते हुए भी **Kumārila Bhaṭṭa** और **Prabhākara** भाषा, गलती और कर्तव्य की समझ पर आपस में खूब बहस करते हैं। इसे यूं समझिए: Kumārila भाषा को एक map की तरह देखते हैं जो दुनिया की असली चीज़ों और उनसे मिलने वाले फायदों (**artha / siddhārtha**) को बताता है, जबकि Prabhākara भाषा को एक instruction manual की तरह मानते हैं जहाँ हर शब्द का असली मकसद किसी काम या कर्तव्य (**kārya / niyoga**) से जुड़ना है।',
+          simpleDeepHi:
+            'इस बहस के चार मुख्य मोर्चे हैं: (1) **Meaning (Śābdabodha):** Kumārila **Abhihitānvayavāda** मानते हैं (शब्द पहले अपना-अपना अलग अर्थ देते हैं, फिर वाक्य में जुड़ते हैं), जबकि Prabhākara **Anvitābhidhānavāda** मानते हैं (शब्द किसी क्रिया/आदेश से जुड़े होकर ही अर्थ देते हैं)। (2) **Error (Khyāti):** Kumārila **Viparītakhyāti** (एक चीज़ को दूसरी समझ लेना, जैसे सीप को चांदी) मानते हैं, जबकि Prabhākara **Akhyāti** (गलत ज्ञान होता ही नहीं, बस दो अलग स्मृतियों का फर्क भूल जाना) और स्व-प्रकाशित **Triputī-pratyakṣa** का पक्ष लेते हैं।',
           layer1_whatIsIt:
             'While both Kumārila Bhaṭṭa (*Bhāṭṭa* school) and Prabhākara Miśra (*Prābhākara / Guru* school) defend Mīmāṃsā realism against Buddhist anti-essentialism, they clash systematically in *Mīmāṃsā-sūtra* Chapter 1 over **Arthatantra** (what determines reality, cognition, and Vedic meaning—objective real facts/ends *artha* vs. imperative action *kārya*). Their conflict splits across four tightly linked battlegrounds: **śābdabodha** (sentence meaning), **prāmāṇya of non-injunctive statements** (*siddhārtha*), **theories of error** (*khyātivāda*), and **self-luminosity of cognition** (*triputī* vs. *jñātatā*).',
           layer2_whyItMattersAndAnalogy:

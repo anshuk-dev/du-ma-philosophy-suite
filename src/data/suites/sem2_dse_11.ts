@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'We constantly talk not only about what actually happens, but about what must be true, what might have happened, and what could never be otherwise. Saying I might miss the bus uses modality—the logic and metaphysics of possibility, necessity, and essence. Unit 1 starts with everyday modal words like must and can, showing how context shifts their meaning, and follows W. V. O. Quine’s famous suspicion that modal logic tangles up how we describe things with what things essentially are. Unit 2 enters the dazzling world of possible worlds, comparing Saul Kripke’s claim that names lock onto individuals across worlds with David Lewis’s bold belief that alternate worlds are physically real. Unit 3 unpacks essential versus accidental properties, and Unit 4 asks whether essence and natural powers can explain necessity without relying on possible worlds at all.',
+    simpleOverviewHi:
+      'हम रोज़ सिर्फ यह नहीं कहते कि अभी क्या हो रहा है, बल्कि यह भी कहते हैं कि क्या ज़रूर सच होना चाहिए (must), क्या हो सकता था (might), या क्या कभी बदल ही नहीं सकता। जब आप कहते हैं ’मेरी बस छूट सकती है’, तो आप Modality यानी Possibility, Necessity और Essence की दुनिया में कदम रखते हैं। Unit 1 रोज़मर्रा के modal words जैसे ’must’ और ’can’ से शुरू होता है कि context से इनका मतलब कैसे बदलता है, और फिर W. V. O. Quine का मशहूर शक सामने आता है कि modal logic चीज़ों के नाम और उनके असली स्वभाव को उलझा देती है। Unit 2 आपको Possible Worlds की दुनिया में ले जाती है, जहाँ Saul Kripke का दावा है कि नाम हर world में एक ही व्यक्ति से जुड़े रहते हैं, जबकि David Lewis मानते हैं कि बाकी worlds भी हमारे ही जैसे असली physical universes हैं। Unit 3 में हम Essential बनाम Accidental properties और Possible Objects की बहस समझते हैं, और Unit 4 में देखते हैं कि Kit Fine और Barbara Vetter बिना possible worlds का सहारा लिए सिर्फ Essence और real-world powers से necessity को कैसे समझाते हैं।',
     whatIsIt:
       '**Modality (`DU DSE 11 / CBCS PHIL 443 / PHIL 220`, 4 Credits)** investigates the logic, natural-language semantics, and metaphysics of **necessity (`□`), possibility (`◇`), counterfactuals, and essence**—moving from **Kai von Fintel (2005)** on linguistic modal bases and **W. V. O. Quine (1953)** on referential opacity and the three grades of modal involvement, through **Saul A. Kripke (1971)** on rigid designation and *a posteriori* necessity and **David Lewis (1971)** on counterpart theory, to **Teresa Robertson & Philip Atkins (2018)** on essential vs. accidental properties, **Takashi Yagisawa (2018)** on actualism vs. possibilism and the Barcan formulas, **Kit Fine (1994)** on putting essence ahead of modality, and **Barbara Vetter (2011)** on dispositional modality without possible worlds.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Maps natural-language modal expressions and formal modal skepticism via **Kai von Fintel (2005)** (*"Modality and language"*, *Encyclopedia of Philosophy*, pp. 20–27) and **W. V. O. Quine (1953)** (*"Three grades of modal involvement"*, *Proceedings of the 11th International Congress of Philosophy*, 14: 65–81).',
       simpleIntro:
         'Notice how the single word must changes flavor in everyday speech: It must be raining outside (judging from wet umbrellas), You must wear a helmet (safety rule), or Two plus two must equal four (logical necessity). Kai von Fintel shows how human language handles all these shades neatly using context—what we already know or what rules apply. Then W. V. O. Quine raises an alarm: logic works smoothly when talking about truths and numbers, yet the moment we plug necessity inside sentences about real objects—like asking whether the number of planets is necessarily greater than seven—we trigger referential opacity, forcing philosophers to ask whether things truly have essential traits apart from how we label them.',
+      simpleIntroHi:
+        'ध्यान दीजिए कि एक ही शब्द ’must’ रोज़ की बातचीत में कैसे अलग-अलग रंग बदलता है: ’बाहर बारिश हो रही होगी (It must be raining)’ गीले छाते देखकर अंदाज़ा है, ’आपको helmet पहनना ज़रूरी है’ नियम है, और ’दो और दो चार ही होने चाहिए’ logical necessity है। Kai von Fintel दिखाते हैं कि हमारी भाषा context — यानी हमारी जानकारी या लागू नियमों — के हिसाब से इन सारे मतलबों को बड़े आराम से संभाल लेती है। फिर W. V. O. Quine खतरे की घंटी बजाते हैं: जब हम necessity को असल चीज़ों पर लागू करते हैं, जैसे यह पूछना कि ’planets की संख्या necessarily 7 से बड़ी है या नहीं’, तो Referential Opacity पैदा होती है। यहीं से बड़ा सवाल उठता है कि क्या चीज़ों के पास हमारे labels से अलग कोई असली Essential गुण होते हैं।',
       readingGuides: [
         {
           citation: 'Kai von Fintel, Modality and Language (2005)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Words like must, might, and can appear in dozens of everyday situations—guessing the weather, stating legal rules, or checking physical limits. Von Fintel shows that beneath these varied flavors lies one tidy system: modals look at a set of relevant possibilities (the modal base) and rank the best or most normal ones (the ordering source).',
           deepInsight:
             'Von Fintel synthesizes Angelika Kratzer’s contextualist semantics for natural-language modals. Epistemic, deontic, and circumstantial flavors are not lexical ambiguities; rather, a uniform quantifier over possible worlds is restricted by two context-supplied parameters—a modal base (realistic or epistemic facts) and an ordering source (laws, ideals, or stereotypes)—resolving puzzles of conditional obligation.',
+          simpleTakeawayHi:
+            'रोज़मर्रा में ’must’, ’might’ और ’can’ जैसे शब्द मौसम का अंदाज़ा लगाने, कानून बताने या किसी सीमा को दिखाने में आते हैं। Von Fintel समझाते हैं कि इन अलग-अलग flavors के पीछे एक ही साफ system काम करता है: modals कुछ खास possibilities के set (Modal Base) को देखते हैं और फिर उनमें से सबसे सही या normal विकल्पों को rank करते हैं (Ordering Source)।',
+          deepInsightHi:
+            'Von Fintel यहाँ Angelika Kratzer के contextualist semantics को एक साथ जोड़ते हैं। Epistemic, deontic और circumstantial flavors शब्दों के अलग-अलग meanings नहीं हैं, बल्कि possible worlds पर काम करने वाला एक ही quantifier है जिसे context दो parameters से सीमित करता है — Modal Base (तथ्य या जानकारी) और Ordering Source (कानून, आदर्श या सामान्य नियम) — जिससे conditional obligation की पहेलियाँ भी सुलझ जाती हैं।',
         },
         {
           citation: 'W. V. O. Quine, Three Grades of Modal Involvement (1953)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Quine is deeply skeptical of mixing necessity with talk about individual things. Suppose 9 is necessarily odd, and 9 happens to be the number of planets—yet the number of planets is obviously not necessarily odd! Switching labels changes truth values, which Quine warns lures us back into discredited Aristotelian claims about hidden essences.',
           deepInsight:
             'Quine charts three escalating levels of modal commitment: necessity as a metalinguistic predicate (harmless), as a sentential operator (de dicto), and as quantifying into modal contexts (de re). The third grade breaks substitutivity of identicals due to referential opacity, confronting philosophers with a forced choice between rejecting de re modality or reviving Aristotelian essentialism.',
+          simpleTakeawayHi:
+            'Quine को इस बात पर गहरा शक है कि हम necessity को किसी खास चीज़ के बारे में बात करने से मिला दें। मान लीजिए 9 संख्या necessarily odd है, और 9 ग्रहों की संख्या भी है — फिर भी यह कहना अजीब लगता है कि ’ग्रहों की संख्या necessarily odd है’! लेबल बदलने से सच-झूठ बदल जाता है, जिसे Quine चेतावनी मानते हैं कि यह हमें पुराने Aristotelian essentialism की तरफ वापस ले जा रहा है।',
+          deepInsightHi:
+            'Quine modal involvement के तीन बढ़ते हुए स्तर दिखाते हैं: Grade 1 में necessity quoted sentences पर एक metalinguistic predicate है (जो सुरक्षित है), Grade 2 में यह वाक्य के बाहर लगने वाला sentential operator (de dicto) है, और Grade 3 में हम modal context के अंदर quantify करते हैं (de re, यानी ∃x□Fx)। यही तीसरा स्तर Referential Opacity के कारण substitution of identicals को तोड़ता है और philosophers को मजबूर करता है कि या तो वे de re modality छोड़ें या Aristotelian essentialism को अपनाएँ।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Kai von Fintel (2005): Modal Flavors, Modal Base & Ordering Source',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Kai von Fintel (2005) समझाते हैं कि भाषा में ’must’, ’might’, ’can’ और ’ought’ जैसे modal words हर situation में एक ही बुनियादी काम करते हैं: ’must’ सभी चुनी हुई possibilities में सच दिखाता है (universal quantification □ = ∀), और ’might’ कम से कम एक possibility में सच दिखाता है (existential quantification ◇ = ∃)। फर्क सिर्फ context से आता है — जैसे ’बारिश हुई होगी’ (epistemic, यानी सबूत के आधार पर), ’लाल बत्ती पर रुकना होगा’ (deontic, यानी नियम के आधार पर) या ’पानी 100° पर उबलेगा’ (circumstantial)।',
+          simpleDeepHi:
+            'Kratzer के मॉडल के मुताबिक दो contextual parameters हर modal का सही flavor तय करते हैं: पहला है Modal Base f, जो दुनिया के relevant तथ्यों या agent की जानकारी से possible worlds का दायरा तय करता है। दूसरा है Ordering Source g, जो उन worlds को कानून, इच्छाओं (bouletic) या सामान्य नियमों के हिसाब से क्रम में लगाता है, ताकि conditional obligations और conflicting rules वाली पहेलियाँ बिना किसी lexical ambiguity के हल हो सकें।',
           layer1_whatIsIt:
             'In *"Modality and language"* (`2005, pp. 20–27`), semanticist **Kai von Fintel** explains how natural-language modals (`must, might, can, ought`) express **relative necessity (`universal quantification over selected possible worlds`)** and **relative possibility (`existential quantification`)** across radically different conversational flavors—unified formally by **Angelika Kratzer’s** twin contextual parameters: **Modal Base (`f`)** and **Ordering Source (`g`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'W. V. O. Quine (1953): Three Grades of Modal Involvement & Referential Opacity',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'W. V. O. Quine (1953) का मशहूर उदाहरण देखिए: ’Necessarily, 9 > 7’ गणित के हिसाब से सच है, और ’9 = number of planets’ (1953 की गिनती के हिसाब से) सच था; तो अगर हम 9 की जगह ’the number of planets’ रख दें (Leibniz’s Law के मुताबिक), तो नतीजा आएगा ’Necessarily, the number of planets > 7’ — जो साफ गलत है क्योंकि ग्रहों की संख्या कुछ और भी हो सकती थी! इसी गड़बड़ी को Referential Opacity कहते हैं।',
+          simpleDeepHi:
+            'Quine तीन Grades का फर्क बताते हैं: Grade 1 में ’Nec’ सिर्फ quoted sentence-name पर लगने वाला एक metalinguistic predicate है, जो बिल्कुल सुरक्षित है। Grade 2 में यह statement operator (□) बनता है (de dicto), और Grade 3 में ∃x□Fx की तरह modal operator के अंदर से बाहर binding (quantifying-in / de re) होती है — यहीं substitution fail होता है और Quine कहते हैं कि Grade 3 को बचाने के लिए Aristotelian Essentialism मानना पड़ेगा, यानी चीज़ों में वर्णन से स्वतंत्र आवश्यक गुण मानने होंगे।',
           layer1_whatIsIt:
             'In *"Three grades of modal involvement"* (`1953, pp. 65–81`), empiricist logician **W. V. O. Quine** launches the century’s sharpest attack on **quantified modal logic**, distinguishing three ascending commitments to `"Necessity"`: **Grade 1** (`semantical predicate "is-necessary" applied to quoted sentence-names`), **Grade 2** (`statement operator "□" prefixing closed sentences`), and **Grade 3** (`quantifying-in: binding variables inside □ across modal boundaries, e.g. ∃x □Fx`)—arguing **Grade 3 crashes into Referential Opacity and forces "Aristotelian Essentialism."**',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'De Dicto vs. De Re Modality & How Linguistic Opacity Prompts Metaphysics',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Unit 1 की दोनों readings को जोड़कर Modality का सबसे बड़ा फर्क सामने आता है: De Dicto बनाम De Re। उदाहरण के लिए, ’New Delhi का हर नागरिक Mumbai में रह सकता था’ के दो मतलब हैं: De Dicto (◇∀x...) में यह अजीब बात लगती है कि सभी दिल्लीवाले एक साथ ही मुंबई में बसें, जबकि De Re (∀x◇...) का सीधा मतलब है कि आज दिल्ली में रहने वाला हर इंसान अलग से मुंबई में बस सकता था।',
+          simpleDeepHi:
+            'यहाँ linguistic scope ambiguity सीधे metaphysics की बहस खड़ी करती है: De Dicto necessity पूरे proposition या description से जुड़ी होती है (□[Desc]), इसलिए वह भाषा के स्तर पर रह सकती है। लेकिन De Re modality किसी असली object के साथ सीधे जुड़ती है (∃x□Fx), जिसका मतलब है कि वही object अलग-अलग possible worlds में भी बना रह सकता है — और यही बात Unit 2 में Kripke और Lewis के बीच बड़ी बहस का रास्ता खोलती है।',
           layer1_whatIsIt:
             'Crossing **von Fintel (2005)** and **Quine (1953)** crystallizes the master distinction of **Modality**: ***De Dicto* necessity (`necessity attaching to a proposition/dictum`: `□∃xFx`)** versus ***De Re* necessity (`necessity attaching directly to a thing/res`: `∃x□Fx`)**—determining whether modality lives purely inside **human language and descriptions** (`conventionalist`) or cuts **joints inside mind-independent reality** (`essentialist`).',
           layer2_whyItMattersAndAnalogy:
@@ -223,6 +247,8 @@ const suite: CourseStudySuite = {
         'Revolutions in modal metaphysics and possible-worlds semantics via **Saul A. Kripke (1971)** (*"Identity and necessity"*, *Identity and Individuation*, pp. 135–164) and **David Lewis (1971)** (*"Counterparts of persons and their bodies"*, *Journal of Philosophy* 68: 203–211).',
       simpleIntro:
         'If modal claims need possible worlds to make sense, what exactly are those worlds, and how do our names reach inside them? Saul Kripke answers Quine by showing that ordinary names like Hesperus and Phosphorus act as rigid designators—tags that stick to the exact same object (Venus) in every possible scenario. Because of this, true identity statements between names turn out to be necessary even when we only discover them through science! David Lewis then takes possible worlds completely literally: other worlds are concrete universes just as real as ours, where your counterparts—not strictly you—live out alternative choices.',
+      simpleIntroHi:
+        'अगर modal बातों को समझने के लिए Possible Worlds की ज़रूरत है, तो ये worlds आखिर हैं क्या और हमारे नाम उन तक कैसे पहुँचते हैं? Saul Kripke ने Quine को जवाब देते हुए दिखाया कि ’Hesperus’ और ’Phosphorus’ जैसे नाम Rigid Designators होते हैं — यानी वे हर possible scenario में ठीक उसी एक चीज़ (Venus ग्रह) से चिपके रहते हैं। इसलिए दो नामों के बीच का सच्चा identity statement (जैसे Hesperus = Phosphorus) scientific खोज होने के बावजूद necessary होता है! दूसरी तरफ David Lewis ने possible worlds को पूरी तरह सच मान लिया: उनके हिसाब से बाकी worlds भी हमारे जैसे असली physical universes हैं, जहाँ खुद आप नहीं बल्कि आपके Counterparts दूसरी ज़िंदगी जीते हैं।',
       readingGuides: [
         {
           citation: 'Saul A. Kripke, Identity and Necessity (1971)',
@@ -230,6 +256,10 @@ const suite: CourseStudySuite = {
             'Kripke separates two questions philosophers used to lump together: how we learn a truth (by experience vs. pure thought) and whether it could have been otherwise. Even though astronomers needed telescopes to discover that the Morning Star and Evening Star are the same planet, Venus could never fail to be itself—making that identity necessary.',
           deepInsight:
             'Kripke dismantles the traditional conflation of apriority (epistemic) and necessity (metaphysical). Because proper names function as rigid designators—picking out the identical object across every counterfactual situation stipulated as a possible world—any true identity statement flanked by rigid designators (a = b) is metaphysically necessary, establishing the category of the necessary a posteriori.',
+          simpleTakeawayHi:
+            'Kripke उन दो सवालों को अलग करते हैं जिन्हें पुराने philosophers एक मान लेते थे: हम किसी सच को कैसे जानते हैं (अनुभव से या सिर्फ सोच से) और क्या वह सच कुछ और हो सकता था। भले ही खगोलशास्त्रियों को दूरबीन से पता चला कि Morning Star और Evening Star एक ही ग्रह हैं, पर Venus कभी खुद से अलग नहीं हो सकता — इसलिए यह identity हमेशा necessary है।',
+          deepInsightHi:
+            'Kripke apriority (epistemic श्रेणी) और necessity (metaphysical श्रेणी) के पारंपरिक घालमेल को तोड़ते हैं। चूँकि proper names Rigid Designators की तरह काम करते हैं — यानी हर उस counterfactual स्थिति या possible world में ठीक उसी एक object को चुनते हैं जहाँ वह मौजूद है — इसलिए दो rigid designators के बीच कोई भी सच्चा identity statement (a = b) metaphysically necessary होता है, और इसी से ’necessary a posteriori’ की नई श्रेणी स्थापित होती है।',
         },
         {
           citation: 'David Lewis, Counterparts of Persons and Their Bodies (1971)',
@@ -237,6 +267,10 @@ const suite: CourseStudySuite = {
             'What does it mean to say you might have been a violinist instead of a student? For David Lewis, other possible worlds are real physical universes disconnected from ours. You do not literally exist inside two universes at once; instead, someone remarkably similar to you in another world—your counterpart—plays the violin, making the claim true.',
           deepInsight:
             'Lewis combines genuine modal realism with counterpart theory to dissolve transworld identity paradoxes. Because one individual cannot possess incompatible properties across worlds without violating Leibniz’s Law, de re modal truths hold via similarity-based counterpart relations. Moreover, because similarity depends on conversational criteria (personal vs. bodily), one individual can have distinct counterparts under different contexts.',
+          simpleTakeawayHi:
+            'इस बात का क्या मतलब है कि आप student की जगह एक violinist हो सकते थे? David Lewis के अनुसार दूसरे possible worlds सचमुच के physical universes हैं जो हमारी दुनिया से कटे हुए हैं। आप एक साथ दो दुनियाओं में मौजूद नहीं रहते; बल्कि किसी दूसरे world में आपसे बेहद मिलता-जुलता कोई इंसान — आपका Counterpart — violin बजाता है, और इसी वजह से आपका दावा सच होता है।',
+          deepInsightHi:
+            'Lewis transworld identity के विरोधाभासों को खत्म करने के लिए genuine Modal Realism को Counterpart Theory के साथ जोड़ते हैं। चूँकि एक ही व्यक्ति अलग-अलग worlds में आपस में टकराने वाले गुण बिना Leibniz’s Law तोड़े नहीं रख सकता, इसलिए de re modal truths similarity पर आधारित counterpart relations से तय होते हैं — और चूँकि similarity बातचीत के संदर्भ (जैसे personal बनाम bodily गुण) पर निर्भर करती है, एक ही व्यक्ति के अलग संदर्भ में अलग counterparts हो सकते हैं।',
         },
       ],
       concepts: [
@@ -244,6 +278,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Saul A. Kripke (1971): Rigid Designators & Necessity of Identity',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Saul Kripke (1971) दिखाते हैं कि ’Hesperus’ या ’Nixon’ जैसे proper names Rigid Designators हैं, जो हर possible world में उसी एक चीज़ को दिखाते हैं, जबकि ’the evening star’ या ’1970 का US President’ जैसे descriptions अलग दुनिया में किसी और पर भी लागू हो सकते हैं। जब विज्ञान से पता चलता है कि Hesperus और Phosphorus दोनों Venus ग्रह ही हैं, तो वह identity बात a posteriori (अनुभव से जानी गई) होने के बाद भी हर world में सच यानी necessary होती है।',
+          simpleDeepHi:
+            'Barcan–Kripke proof के अनुसार हर चीज़ खुद से necessarily identical है: ∀x □(x = x)। अगर असल दुनिया में x = y है (और दोनों rigid designators हैं), तो Indiscernibility of Identicals से □(x = y) भी सच होगा; इस तरह Kripke ने epistemic जोड़े (a priori / a posteriori) को metaphysical जोड़े (necessary / contingent) से पूरी तरह अलग कर दिया।',
           layer1_whatIsIt:
             'In *"Identity and necessity"* (`1971, pp. 135–164`), **Saul Kripke** detonates two classical dogmas simultaneously: *(1)* Proper names (`"Hesperus"`, `"Nixon"`) are **Rigid Designators** (`designating the exact same individual in every possible world where that individual exists`), unlike accidental definite descriptions (`"the evening star"`, `"the 1970 US President"`); and *(2)* **Identity between rigid designators is always Necessary (`□(a = b)` if `a = b`)**—establishing **Necessary *A Posteriori*** truths!',
           layer2_whyItMattersAndAnalogy:
@@ -261,6 +299,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'David Lewis (1971): Modal Realism & Counterpart Theory for Persons and Bodies',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'David Lewis (1971) की Modal Realism मानती है कि दूसरे possible worlds सचमुच के spacetime universes हैं, लेकिन कोई एक व्यक्ति दो दुनियाओं में एक साथ नहीं रहता (no trans-world numerical identity)। जब हम कहते हैं कि आप अपने शरीर से अलग हो सकते थे या शरीर बदल सकते थे, तो दूसरे world में आपके जैसा एक Counterpart मौजूद होता है जो आपके mind या body के हिसाब से आपसे सबसे ज़्यादा मेल खाता है।',
+          simpleDeepHi:
+            'Counterpart relation strict identity (=) की तरह transitive नहीं होती और संदर्भ के हिसाब से बदलती है। इसलिए असल दुनिया में Person = Body होने पर भी, जब हम ’personal traits’ पर ध्यान देते हैं तो किसी दूसरी दुनिया में आपका personal counterpart अलग शरीर में हो सकता है, जबकि ’bodily traits’ देखने पर bodily counterpart कुछ और हो सकता है — इस तरह Lewis बिना किसी विरोधाभास के Descartes की mind-body पहेली सुलझाते हैं।',
           layer1_whatIsIt:
             'In *"Counterparts of persons and their bodies"* (`1971, pp. 203–211`), **David Lewis** defends **Modal Realism** (`other possible worlds exist literally as concrete spacetime realms just as real as ours, disconnected causally`) paired with **Counterpart Theory**: NO ordinary individual literally lives across two worlds (**banning trans-world numerical identity**); instead, *"Kripke could have been a carpenter"* means a **distinct individual inside another world (`Kripke’s closest relevant counterpart`)** IS a carpenter!',
           layer2_whyItMattersAndAnalogy:
@@ -278,6 +320,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Possible Worlds: Modal Realism (Lewis) vs. Abstractionism / Stipulation (Kripke)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Unit 2 में Possible Worlds की हकीकत पर दो बिल्कुल उलटे विचार टकराते हैं: David Lewis के लिए दूसरे worlds दूर किसी सचमुच के concrete universes हैं, जो हमारी तरह ही असली हैं। वहीं Saul Kripke मज़ाक में कहते हैं कि हम किसी दूरबीन से दूसरी दुनिया में ’Nixon’ के नाम का टैग लगा आदमी नहीं खोजते — बल्कि possible worlds तो बस इसी दुनिया के संभावित हालात हैं जिन्हें हम खुद भाषा से तय (stipulate) करते हैं।',
+          simpleDeepHi:
+            'दोनों के बीच explanatory priority का बड़ा फर्क है: Lewis का मॉडल reductive है, जहाँ concrete possible worlds बुनियादी (primitive) हैं और उन्हीं से □ तथा ◇ को बिना circularity के explain किया जाता है (counterparts के ज़रिए)। इसके उलट Kripke का मॉडल abstractionist/primitivist है, जो modality और trans-world identity को पहले से मानकर चलता है और possible worlds को बस counterfactual स्थितियाँ मानता है।',
           layer1_whatIsIt:
             'Unit 2 splits cleanly over the **ontological status of Possible Worlds**: **David Lewis’s Extreme Concretism (`Modal Realism`: concrete causally-isolated universes just as real as Earth, reducing `□` and `◇` non-circularly to plain quantification)** versus **Saul Kripke’s Stipulation / Actualist Abstractionism (`possible worlds are NOT distant planets seen through Jules Verne telescopes—they are counterfactual ways *this* actual world might have been`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -384,6 +430,8 @@ const suite: CourseStudySuite = {
         'Analyzes criteria of essence and the ontology of unactualized possibilia via **Teresa Robertson & Philip Atkins (2018)** (*"Essential vs. accidental properties"*, *Stanford Encyclopedia of Philosophy*) and **Takashi Yagisawa (2018)** (*"Possible objects"*, *Stanford Encyclopedia of Philosophy*).',
       simpleIntro:
         'You could dye your hair blue or move to another city and still remain you—those are accidental features. Yet could you have been born a teacup or a triangle? Features you cannot lose without ceasing to exist are your essential properties. Robertson and Atkins walk through the main ways philosophers define essence, contrasting the standard test (what holds in every possible world where a thing exists) with deeper non-modal definitions. Takashi Yagisawa then raises a mind-bending puzzle about nonexistent possibilities: when we say Sherlock Holmes or my unbuilt sister could have existed, are there genuinely merely possible objects waiting in the wings (possibilism), or does only what actually exists have being (actualism)?',
+      simpleIntroHi:
+        'आप अपने बाल नीले रंगवा सकते हैं या दूसरे शहर में बस सकते हैं, फिर भी आप ’आप’ ही रहेंगे — ये आपके Accidental गुण हैं। लेकिन क्या आप एक चाय के कप या त्रिभुज के रूप में पैदा हो सकते थे? वे गुण जिन्हें खोने पर कोई चीज़ खुद ही खत्म हो जाए, उसके Essential properties कहलाते हैं। Robertson और Atkins समझाते हैं कि philosophers इन गुणों को कैसे परिभाषित करते हैं — और क्या ’हर world में होना’ काफी है या कुछ और गहरा चाहिए। फिर Takashi Yagisawa एक अजीब पहेली उठाते हैं: जब हम कहते हैं कि मेरी अनजन्मी जुड़वाँ बहन या Sherlock Holmes हो सकते थे, तो क्या ऐसे ’merely possible objects’ कहीं सचमुच मौजूद हैं (Possibilism), या सिर्फ वही मौजूद है जो असल में है (Actualism)?',
       readingGuides: [
         {
           citation: 'Teresa Robertson and Philip Atkins, Essential vs. Accidental Properties (SEP 2018)',
@@ -391,6 +439,10 @@ const suite: CourseStudySuite = {
             'This guide unpacks how philosophers draw the boundary between traits you just happen to have—like wearing a red shirt—and traits that make you what you are. The classic test checks whether you have a trait in every possible scenario where you exist, though newer philosophers question whether mere necessity captures what essence really means.',
           deepInsight:
             'Robertson and Atkins survey modal versus non-modal characterizations of essence—tracing the shift from standard existence-entailing modal accounts (Socrates is essentially human iff he is human in every world where he exists) toward Finean definitional approaches—while reviewing debates over origin essentialism, sortal essentialism, and whether essential truths require modal reduction.',
+          simpleTakeawayHi:
+            'यह guide बताती है कि philosophers किसी चीज़ के मामूली गुण (जैसे लाल शर्ट पहनना) और उसके असली, जरूरी गुण (जैसे इंसान होना) के बीच लाइन कैसे खींचते हैं। पुराना तरीका यह देखता है कि क्या वह गुण हर उस possible scenario में मौजूद है जहाँ वह चीज़ है, हालांकि नए दार्शनिक सवाल उठाते हैं कि क्या सिर्फ necessity से असली essence पकड़ा जा सकता है।',
+          deepInsightHi:
+            'Robertson और Atkins essence के modal बनाम non-modal तरीकों की तुलना करते हैं — यानी standard existence-entailing modal परिभाषा (Socrates हर उस world में human है जहाँ वह मौजूद है) से लेकर Kit Fine के definitional दृष्टिकोण तक। इसके साथ वे origin essentialism, sortal essentialism और इस बहस की भी जांच करते हैं कि क्या essential truths को modality में reduce किया जा सकता है।',
         },
         {
           citation: 'Robertson and Atkins, Essential vs. Accidental Properties (SEP Archive URL Resource)',
@@ -398,6 +450,10 @@ const suite: CourseStudySuite = {
             'This direct encyclopedia reference accompanies the unit’s core study of essential properties, laying out clear examples of how modal logic handles quantified statements about what exists across worlds—including tricky cases where objects exist in one possible world yet never appear in another.',
           deepInsight:
             'Within the formal semantics covered in the archived Stanford Encyclopedia text, the Barcan Formula (∀x□Fx → □∀xFx) and Converse Barcan Formula (□∀xFx → ∀x□Fx) hinge on whether possible worlds share a constant domain of objects or permit variable domains, directly shaping the metaphysical debate between necessitism and contingentism.',
+          simpleTakeawayHi:
+            'यह encyclopedia reference इस बात के साफ उदाहरण देता है कि modal logic उन वाक्यों को कैसे संभालती है जो अलग-अलग worlds में मौजूद चीज़ों के बारे में बात करते हैं — खासकर तब जब कोई चीज़ एक world में तो हो, पर दूसरे world में कभी पैदा ही न हुई हो।',
+          deepInsightHi:
+            'इस Stanford Encyclopedia पाठ की formal semantics में Barcan Formula (∀x□Fx → □∀xFx) और Converse Barcan Formula (□∀xFx → ∀x□Fx) इस बात पर निर्भर करते हैं कि सभी possible worlds में objects का domain एक जैसा (constant) है या बदलता रहता है (variable) — और यही बात सीधे necessitism और contingentism की metaphysical बहस तय करती है।',
         },
         {
           citation: 'Takashi Yagisawa, Possible Objects (SEP 2018)',
@@ -405,6 +461,10 @@ const suite: CourseStudySuite = {
             'Suppose I could have had a twin sister, even though in reality I am an only child. When I talk about that unbuilt sister, am I referring to some shadowy possible person out there, or just describing how our actual world could have gone differently? Yagisawa contrasts thinkers who welcome possible objects with actualists who refuse.',
           deepInsight:
             'Yagisawa analyzes the clash between actualism—everything that exists is actual—and possibilism—there are non-actual possible objects. Assessing Meinongian non-existent objects, Williamson’s necessitism, and modal-dimensional realism, he demonstrates how variable-domain quantified modal logic forces actualists to paraphrase away apparent reference to merely possible individuals.',
+          simpleTakeawayHi:
+            'मान लीजिए मैं इकलौता बच्चा हूँ, पर मेरी एक जुड़वाँ बहन हो सकती थी। जब मैं उस अनजन्मी बहन की बात करता हूँ, तो क्या मैं किसी धुंधली possible दुनिया की असली लड़की की तरफ इशारा कर रहा हूँ, या बस यह बता रहा हूँ कि हमारी असल दुनिया अलग ढंग से जा सकती थी? Yagisawa उन लोगों की बहस दिखाते हैं जो possible objects को मानते हैं बनाम वे Actualists जो उन्हें नकारते हैं।',
+          deepInsightHi:
+            'Yagisawa Actualism (जो कुछ भी मौजूद है वह actual है) और Possibilism (कुछ non-actual possible objects भी हैं) के बीच के टकराव का विश्लेषण करते हैं। Meinongian non-existent objects, Williamson के necessitism और modal-dimensional realism का आकलन करते हुए वे दिखाते हैं कि variable-domain quantified modal logic कैसे actualists को मजबूर करती है कि वे केवल संभावित वस्तुओं के संदर्भों को paraphrase करके समझाएँ।',
         },
       ],
       concepts: [
@@ -412,6 +472,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Robertson & Atkins (2018): Modal vs. Non-Modal Characterizations of Essence',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Robertson & Atkins (2018) के मुताबिक Essential property वह गुण है जिसके बिना कोई चीज़ रह ही नहीं सकती (जैसे Socrates का human होना), जबकि Accidental property वह है जिसे वह खो या बदल सकता है (जैसे कुर्ता पहनना)। अगर हम नादानी से मान लें कि ’F हर world में सच हो (□Fx)’, तो कोई भी इंसान कभी किसी चीज़ को essential नहीं रख पाएगा क्योंकि हम सभी कई worlds में पैदा ही नहीं हुए; इसलिए बेहतर modal test कहता है ’हर उस world में F हो जहाँ x मौजूद है’ — □(∃y(y=x) → Fx)।',
+          simpleDeepHi:
+            'लेकिन इस conditional modal test में भी एक बड़ी कमज़ोरी है: ’2 + 2 = 4 होना’ या ’पत्थर न होना’ जैसे trivial necessary गुण भी हर किसी के essential बन जाते हैं! इससे बचने के लिए Sortal Essentialism (किसी चीज़ का बुनियादी प्रकार) और Origin Essentialism (किस माता-पिता या सामग्री से बनी) जैसे असली object-level मानदंड सामने आते हैं, जो Quine के ’Mathematical Cyclist’ जैसी पहेलियों को भी हल करते हैं।',
           layer1_whatIsIt:
             'In *"Essential vs. accidental properties"* (`SEP, 2018`), **Teresa Robertson & Philip Atkins** map the classic divide between **Essential properties (`traits an object cannot exist without, e.g. Socrates being human`)** and **Accidental properties (`traits an object could gain or lose while remaining itself, e.g. Socrates wearing a tunic`)**, comparing **Existential Modal** definitions (`□(Ex → Fx)`) against **Categorical Modal (`□Fx`)** and **Deflationary / Non-Modal (`Finean`)** accounts.',
           layer2_whyItMattersAndAnalogy:
@@ -429,6 +493,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Takashi Yagisawa (2018): Actualism, Possibilism & Possible Objects',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Takashi Yagisawa (2018) पूछते हैं कि जब आप कहते हैं ’मेरी एक बेटी हो सकती थी जो असल में कभी हुई ही नहीं’, तो ’वह’ किसकी तरफ इशारा करता है? Possibilists कहते हैं कि हमारे quantifier (∃) में unactualized possible objects भी आते हैं और ’actual’ शब्द बस ’यहाँ’ या ’अभी’ जैसा एक indexical है; इसके उलट Actualists मानते हैं कि असल दुनिया के बाहर कोई भी चीज़ सचमुच मौजूद नहीं है।',
+          simpleDeepHi:
+            'Yagisawa तीन मुख्य पक्ष दिखाते हैं: (1) Actualists (जैसे Plantinga/Adams) ’केवल संभावित चीजों’ को असल दुनिया के abstract propositions या uninstantiated haecceities से paraphrase करते हैं; (2) Possibilists या Meinongians non-actual objects को स्वीकार करते हैं; और (3) Timothy Williamson का Necessitism मानता है कि हर चीज़ necessarily मौजूद है, बस कुछ चीज़ें contingently non-concrete होती हैं।',
           layer1_whatIsIt:
             'In *"Possible objects"* (`SEP, 2018`), **Takashi Yagisawa** examines the fierce ontological dispute over **Merely Possible Objects (`possibilia`: Sherlock Holmes, my unborn twin sister, a golden mountain)**: **Actualists (`Plantinga, Adams, Williamson`)** maintain **everything that exists is actual (`there are NO non-actual merely possible things`)**, whereas **Possibilists (`Lewis, Meinongian/noneist variations, Yagisawa`)** hold **possibilia genuinely belong in our widest domain of quantification (`∃x`)** even though they fail to inhabit our actual world!',
           layer2_whyItMattersAndAnalogy:
@@ -446,6 +514,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Barcan Formula (BF), Converse Barcan (CBF) & Variable-Domain Semantics',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Quantified modal logic में Actualism बनाम Possibilism की लड़ाई दो मशहूर सूत्रों में सिमट जाती है: Barcan Formula (BF: ◇∃x Fx → ∃x ◇Fx) और Converse Barcan Formula (CBF: ∃x ◇Fx → ◇∃x Fx)। सोचिए: अगर यह संभव है कि कोई पंखों वाला घोड़ा (winged horse) मौजूद हो (◇∃x Fx), तो BF कहेगा कि अभी असल में ही कोई ऐसी चीज़ मौजूद है जो पंखों वाला घोड़ा बन सकती थी (∃x ◇Fx) — जो आम समझ के खिलाफ लगता है!',
+          simpleDeepHi:
+            'Kripke (1963) की model theory इसका साफ कारण दिखाती है: अगर हर possible world में objects का Domain बिल्कुल एक जैसा रहे (constant domain), तो BF और CBF दोनों हमेशा सच होते हैं। लेकिन Variable-Domain semantics में अगर दूसरे accessible worlds में नए objects जुड़ सकते हैं (D(w′) ⊈ D(w)) तो BF fail हो जाता है, और अगर कोई असल object किसी दूसरे world में पैदा ही न हो (D(w) ⊈ D(w′)) तो CBF fail हो जाता है।',
           layer1_whatIsIt:
             'Quantified modal logic crystallizes the Actualism–Possibilism war inside two legendary axioms: the **Barcan Formula (`BF: ∀x □Fx → □∀x Fx`, equivalently `◇∃x Fx → ∃x ◇Fx`)** and the **Converse Barcan Formula (`CBF: □∀x Fx → ∀x □Fx`, equivalently `∃x ◇Fx → ◇∃x Fx`)**—which **Ruth Barcan Marcus (`1946`)** proved in constant-domain S5, yet **Saul Kripke (`1963`)** famously blocked using **Variable-Domain World Semantics**!',
           layer2_whyItMattersAndAnalogy:
@@ -550,6 +622,8 @@ const suite: CourseStudySuite = {
         'Completes the course’s post-modal turn from **possible-worlds reductionism** to **Neo-Aristotelian Essentialism and Powers** via **Kit Fine (1994)** (*"Essence and modality"*, *Philosophical Perspectives* 8: 1–16) and **Barbara Vetter (2011)** (*"Recent work: Modality without possible worlds"*, *Analysis* 71(4): 742–754).',
       simpleIntro:
         'For decades, philosophers treated possible worlds as the ultimate toolbox for explaining essence: something is essential to Socrates just in case he has it in every possible world where he lives. In Unit 4, two influential thinkers flip that picture upside down. First, Kit Fine presents an unforgettable puzzle: Socrates necessarily belongs to the mathematical set containing only Socrates, yet being inside a set clearly has nothing to do with what Socrates essentially is! Essence comes first, and necessity flows from it. Then Barbara Vetter takes the revolution further: instead of relying on mysterious alternate worlds at all, why not explain possibility and necessity directly through the real-world powers and dispositions of everyday things?',
+      simpleIntroHi:
+        'दशकों तक philosophers ने possible worlds को essence समझाने का सबसे बड़ा औज़ार माना: Socrates के लिए कोई चीज़ essential तब होती है जब वह हर उस world में हो जहाँ Socrates है। Unit 4 में दो असरदार thinkers इस पूरी तस्वीर को उलट देते हैं। पहले Kit Fine एक न भूलने वाली पहेली रखते हैं: Socrates हर उस दुनिया में mathematical set {Socrates} का हिस्सा ज़रूर है जहाँ वह रहता है, पर किसी set का member होना भला Socrates की असली पहचान कैसे हो सकता है! पहले Essence आती है, और उसी से necessity निकलती है। फिर Barbara Vetter इस क्रांति को आगे बढ़ाती हैं: दूर की नकली दुनियाओं की बजाय, हम रोज़ की चीज़ों की असली powers और dispositions (जैसे कांच का टूटने का गुण) से ही possibility और necessity क्यों न समझाएँ?',
       readingGuides: [
         {
           citation: 'Kit Fine, Essence and Modality (1994)',
@@ -557,6 +631,10 @@ const suite: CourseStudySuite = {
             'Fine offers a clean knock-out against defining essence purely through necessity. Necessarily, whenever Socrates exists, the set containing Socrates also exists—yet belonging to a math set obviously does not define who Socrates is! Instead of reducing essence to possible worlds, Fine treats essence like a thing’s real definition, from which necessity follows.',
           deepInsight:
             'Fine’s asymmetry argument using Socrates and the singleton {Socrates} refutes modal reductionism: although □(Socrates exists → Socrates ∈ {Socrates}) holds, being a member of {Socrates} is no part of Socrates’s essence, whereas containing Socrates is essential to {Socrates}. Fine proposes a neo-Aristotelian reversal, grounding metaphysical necessity in constitutive real definitions.',
+          simpleTakeawayHi:
+            'Fine इस विचार को साफ तौर पर खारिज करते हैं कि essence को सिर्फ necessity से समझाया जा सकता है। यह सच है कि जहाँ भी Socrates होगा, वहाँ {Socrates} नाम का set भी ज़रूर होगा — लेकिन एक mathematical set में होना Socrates के असली स्वरूप का हिस्सा बिल्कुल नहीं है! Fine essence को किसी चीज़ की ’real definition’ मानते हैं, जिससे necessity बाद में निकलती है।',
+          deepInsightHi:
+            'Socrates और उसके singleton set {Socrates} के बीच की asymmetry से Fine modal reductionism को गलत साबित करते हैं: यद्यपि □(Socrates exists → Socrates ∈ {Socrates}) सच है, फिर भी {Socrates} का सदस्य होना Socrates के essence में नहीं आता, जबकि Socrates को अपने अंदर रखना {Socrates} के essence में आता है। इसलिए Fine एक neo-Aristotelian मोड़ देते हुए metaphysical necessity की नींव constitutive real definitions पर रखते हैं।',
         },
         {
           citation: 'Barbara Vetter, Recent Work: Modality without Possible Worlds (2011)',
@@ -564,6 +642,10 @@ const suite: CourseStudySuite = {
             'Why invent invisible alternate universes just to explain that a glass vase can break? Vetter reviews a growing movement that explains possibility using real capacities right here in the actual world: the vase can break simply because fragility is already built into its glass structure. Reality’s own powers do the work.',
           deepInsight:
             'Vetter surveys new actualist dispositional accounts of modality that eliminate possible-worlds machinery in favor of localized potentialities, powers, and causal dispositions. By anchoring metaphysical possibility in what actual objects have the capacity to do or undergo, powers dispositionalism offers a naturalistic alternative alongside Finean essentialism, though it faces challenges accounting for global or non-causal necessities.',
+          simpleTakeawayHi:
+            'यह समझाने के लिए कि एक कांच का फूलदान टूट सकता है, अदृश्य दूसरे ब्रह्मांड क्यों गढ़े जाएँ? Vetter एक नए आंदोलन की समीक्षा करती हैं जो possibility को हमारी इसी असल दुनिया की क्षमताओं से समझाता है: फूलदान इसलिए टूट सकता है क्योंकि उसके कांच में टूटने की ताकत (fragility) पहले से मौजूद है। असल दुनिया की powers ही काफी हैं।',
+          deepInsightHi:
+            'Vetter modality के नए actualist dispositional सिद्धांतों का सर्वेक्षण करती हैं, जो possible worlds की मशीनरी छोड़कर localized potentialities, powers और causal dispositions को आधार बनाते हैं। वास्तविक वस्तुओं की क्षमताओं में metaphysical possibility की जड़ें जमाकर powers dispositionalism, Fine के essentialism के साथ एक naturalistic विकल्प देता है, हालांकि global या non-causal necessities को समझाने में इसके सामने चुनौतियाँ आती हैं।',
         },
       ],
       concepts: [
@@ -571,6 +653,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Kit Fine (1994): Refuting Modal Reductionism via Socrates & {Socrates}',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Kit Fine (1994) ने 20वीं सदी की इस पुरानी सोच को तोड़ दिया कि ’Essence को Necessity से परिभाषित किया जा सकता है’। उनका मशहूर उदाहरण है Socrates और सेट {Socrates}: हर possible world में जहाँ Socrates होता है, वहां सेट {Socrates} में Socrates ज़रूर होता है — पर क्या आप कहेंगे कि ’एक mathematical set का member होना’ Socrates के इंसान होने की बुनियादी परिभाषा है? बिल्कुल नहीं!',
+          simpleDeepHi:
+            'Fine चार बड़े counterexamples देते हैं — जैसे {Socrates}, ’Eiffel Tower से अलग होना’, और ’2+2=4 का सच होना’ — जो दिखाते हैं कि modal परिभाषा □(Ex → Fx) ज़रूरत से ज़्यादा मोटी (coarse-grained) है क्योंकि वह एक-तरफा निर्भरता नहीं पकड़ पाती। इसलिए Fine Aristotle के रास्ते पर लौटकर कहते हैं कि Essence (’Real Definition’ — कोई चीज़ असल में क्या है) पहले आती है, और Metaphysical Necessity (□) उन्हीं चीज़ों के स्वभाव से निकलती है।',
           layer1_whatIsIt:
             'In his landmark paper *"Essence and modality"* (`1994, pp. 1–16`), **Kit Fine** overthrows 20th-century modal orthodoxy cleanly: philosophers assumed **Essence** could be defined away via **Metaphysical Necessity (`□`)** (`"F is essential to x iff necessarily if x exists, x has F"`). Fine proves by devastating **asymmetry counterexamples**—chiefly **Socrates and his singleton set `{Socrates}`**—that **Necessity is MUCH wider than Essence**, forcing us to define **Modality in terms of Essence**, NEVER Essence in terms of Modality!',
           layer2_whyItMattersAndAnalogy:
@@ -588,6 +674,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Barbara Vetter (2011): Modality Without Possible Worlds via Dispositions',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Barbara Vetter (2011) दिखाती हैं कि कैसे कई आधुनिक दार्शनिक (जैसे Borghini, Williams, Jacobs और खुद Vetter) बिना किसी possible worlds के भी ’क्या संभव है (◇)’ समझाते हैं। अगर एक नाज़ुक कांच का फूलदान सुरक्षित अलमारी में रखा है, तो ’यह टूट सकता है’ इसलिए सच नहीं है कि किसी और ब्रह्मांड में इसका जुड़वाँ टूट रहा है — बल्कि इसलिए सच है क्योंकि अभी इसी असल कांच में टूटने की real disposition या potentiality मौजूद है!',
+          simpleDeepHi:
+            'Vetter तीन dispositionalist मॉडलों की तुलना करती हैं और बताती हैं कि ’potentiality’ को सीधा ’if-then conditional’ मान लेने पर ’masking’ (जैसे बबल-रैप में लपेटा कांच न टूटे तो क्या वह fragile नहीं?) की दिक्कत आती है। इसलिए वे potentiality को ज़्यादा बुनियादी (primitive) गुण मानती हैं, हालांकि बिना किसी कारण या वस्तु से जुड़ी global logical necessities को इससे समझाना अभी भी एक चुनौती बना हुआ है।',
           layer1_whatIsIt:
             'In *"Recent work: Modality without possible worlds"* (`2011, pp. 742–754`), **Barbara Vetter** maps the radical **Dispositionalist (`Powers / Potentiality`)** campaign (`Andrea Borghini & Neil Williams`, `Jonathan Jacobs`, `Barbara Vetter`) to explain **metaphysical possibility (`◇`) and necessity (`□`)** purely from **localized causal powers and potentialities actually possessed by worldly objects**—dispensing cleanly with BOTH **David Lewis’s parallel concrete universes** AND **ghostly abstract propositions**!',
           layer2_whyItMattersAndAnalogy:
@@ -605,6 +695,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Finean Essentialism vs. Powers Dispositionalism: Two Non-World Foundations of Modality',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Kit Fine (1994) और Barbara Vetter (2011) आज की actualist metaphysics के दो मजबूत खंभे हैं, जो ’पहले possible worlds, फिर सब कुछ’ वाले नज़िए को पलट देते हैं। पानी (H₂O) का उदाहरण लीजिए: Fine पूछते हैं ’पानी का H₂O होना क्यों ज़रूरी (□) है?’ और जवाब पानी की अंदरूनी परिभाषा (Real Definition / Essence) में पाते हैं; वहीं Vetter पूछती हैं ’नमक पानी में क्यों घुल सकता (◇) है?’ और जवाब उनकी असल causal powers में पाती हैं।',
+          simpleDeepHi:
+            'दोनों एक दूसरे की कमियों को पूरा करते दिखते हैं: Fine का essentialism logical, mathematical और identity वाली necessities (□) को बड़े सलीके से समझाता है, लेकिन दुनिया की कच्ची संभावनाओं (contingent ◇) पर कम बोलता है। इसके उलट Vetter का powers dispositionalism causal laws और बदलाव की संभावनाओं (◇) को असल दुनिया की शक्तियों से जोड़ता है, जिससे Aristotle की परंपरा आधुनिक रूप में लौट आती है।',
           layer1_whatIsIt:
             'Synthesizing **Kit Fine (1994)** and **Barbara Vetter (2011)** reveals the twin wings of **21st-century Actualist Metaphysics**: both overthrow **"Possible Worlds First"** reductionism, replacing external multiverse talk with **immanent, actual-world anchors**—either **Static/Constitutive Real Definitions (`Fine`: what an object *IS*, grounding necessity `□`)** or **Dynamic/Causal Potentialities (`Vetter`: what an object *CAN DO*, grounding possibility `◇`)**.',
           layer2_whyItMattersAndAnalogy:

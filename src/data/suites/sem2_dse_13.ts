@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Why do we willingly weep over a tragic play or get goosebumps listening to a rainy-season rāga, even though nobody in the room is actually in danger? Indian Aesthetics explores over two thousand years of rich Indian reflection on drama, poetry, music, and visual art—asking how ordinary human emotions are transformed into serene aesthetic delight called rasa (literally, juice or savor). Unit 1 enters Bharata Muni’s ancient Nāṭyaśāstra, discovering how actors, music, and stagecraft invite a sensitive viewer (sahṛdaya) to taste universalized feeling. Unit 2 traces medieval debates over suggestion (dhvani) and poetic schools. Unit 3 follows modern pioneers—from Ananda Coomaraswamy and Tagore to Sri Aurobindo and Kapila Vatsyayan—reclaiming Indian art’s spiritual and cosmic vision. Unit 4 brings Abhinavagupta into dialogue with Kant and Herder over beauty, the sublime, and mystical wonder.',
+    simpleOverviewHi:
+      'हम किसी दुखभरे नाटक को देखकर अपनी मर्जी से क्यों रोते हैं, या बारिश के मौसम वाला rāga सुनकर रोंगटे क्यों खड़े हो जाते हैं, जबकि कमरे में किसी को असल खतरा नहीं होता? Indian Aesthetics दो हज़ार साल से ज़्यादा पुरानी भारतीय सोच को टटोलता है कि कैसे नाटक, कविता, संगीत और कला हमारे आम जज़्बातों को बदलकर एक शांत, मीठे आनंद यानी Rasa में बदल देते हैं। Unit 1 हमें Bharata Muni के प्राचीन Nāṭyaśāstra में ले जाता है कि कैसे मंच, अभिनय और संगीत एक संवेदनशील दर्शक (Sahṛdaya) को सबके साझा एहसास का स्वाद चखाते हैं। Unit 2 में मध्यकालीन कविता की बहसें आती हैं — जैसे Ānandavardhana की Dhvani (इशारा/व्यंजना) और Bhartṛhari का Sphoṭa। Unit 3 में Ananda Coomaraswamy, Tagore, Sri Aurobindo और Kapila Vatsyayan जैसे आधुनिक विचारक भारतीय कला की आध्यात्मिक और ब्रह्मांडीय दृष्टि को समझाते हैं, और Unit 4 में Abhinavagupta की Kant व Herder से तुलना होती है।',
     whatIsIt:
       '**Indian Aesthetics (`DU DSE 13 / CBCS PHIL 318`, 4 Credits)** investigates classical, medieval, modern, and comparative Indian philosophy of art (**Nāṭyaśāstra, Kāvyaśāstra, Sāhitya, Saundarya-śāstra**)—progressing from **Bharata Muni’s *Nāṭyaśāstra*** (**Manmohan Ghosh 1950**, **Pushpendra Kumar 2006**, **V. S. Seturaman 1992**, **Satya Dev Choudhary 2020**, **Saxena 2009**) and **Abhinavagupta’s Theory of *Sādhāraṇīkaraṇa* (`Universalization`)**, through the structural pillars of poetics (**Rasa, Bhāva, Dhvani, Sphoṭa, Alaṃkāra, Vakrokti, Rīti, Aucitya, Guṇa-Doṣa** — **V. Raghavan 1975**, **Rājaśekhara**, **J. A. Honeywell 1969 on Viśvanātha**), into modern Indian aesthetic reconstruction (**Sri Aurobindo, Rabindranath Tagore, Ananda Coomaraswamy 1994, K. C. Pandey 1950, Kapila Vatsyayan 2006**) and a luminous metaphysical dialogue comparing **Immanuel Kant (2008)**, **Herder/Zuckert (2003)**, and **Gordon Graham (2005)** against **Abhinavagupta’s *Brahmāsvāda-sahodara*** (**Raniero Gnoli 1968**).',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Explores the foundations of Indian **Sāhitya, Kāvya, Saundarya-śāstra**, **Bharata Muni’s *Nāṭyaśāstra*** (**Ghosh 1950**, **Pushpendra Kumar 2006**), **Abhinavagupta’s *Abhinavabhāratī***, and **The Theory of Generalisation (`Sādhāraṇīkaraṇa`)** (**V. S. Seturaman 1992**, **Saxena 2009**, **Satya Dev Choudhary 2020**).',
       simpleIntro:
         'Think about watching a brilliant stage performance where a heartbroken character weeps: you feel sorrow intensely, yet instead of wanting to run out of the theater in misery, you leave deeply moved and refreshed. Two millennia ago, Bharata Muni wrote the Nāṭyaśāstra—a master manual of theater, dance, and music—to explain that magic. Bharata compares artistic experience to a gourmet meal: raw ingredients (story situations, gestures, passing moods) blend smoothly until the attentive audience tastes rasa, a purified emotional essence freed from personal selfishness. Through great commentators like Abhinavagupta and modern scholar Sushil Kumar Saxena on Hindustani music, this unit shows how Indian aesthetics values both disciplined craft and the shared sensitivity of the ideal spectator.',
+      simpleIntroHi:
+        'सोचिए आप एक शानदार नाटक देख रहे हैं जहाँ एक टूटा हुआ किरदार फूट-फूटकर रो रहा है: आपको गहरा दुख महसूस होता है, फिर भी आप थिएटर छोड़कर भागने के बजाय अंदर से हिला हुआ और तरोताज़ा महसूस करते हुए बाहर निकलते हैं। दो हज़ार साल पहले Bharata Muni ने नाटक, नृत्य और संगीत की इसी जादूगरी को समझाने के लिए Nāṭyaśāstra लिखा। वे कला के अनुभव की तुलना एक लाजवाब पकवान से करते हैं: अलग-अलग कच्ची चीज़ें (कहानी के हालात, हावभाव, आते-जाते मूड) मिलकर एक नया स्वाद यानी Rasa बनाती हैं, जो हमारे निजी स्वार्थ से आज़ाद होता है। Abhinavagupta और आधुनिक विद्वान Sushil Kumar Saxena के ज़रिए यह unit दिखाती है कि भारतीय सौंदर्यशास्त्र कलाकार के हुनर और दर्शक (Sahṛdaya) की संवेदनशीलता दोनों को बराबर महत्व देता है।',
       readingGuides: [
         {
           citation: 'V. S. Seturaman, Indian Aesthetics: An Introduction (Section I, 1992)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Seturaman provides an approachable gateway to classic Indian thinking on art, explaining why Indian critics treat poetry and drama as an experience to be tasted rather than a cold object to be dissected. He outlines how everyday emotions transform inside art so audiences enjoy even grief and fear without personal distress.',
           deepInsight:
             'Section I maps the foundational shift from external ornamentation toward internal aesthetic relish (rasāsvāda). Seturaman situates Bharata’s rasa-sūtra alongside Abhinavagupta’s synthesis, highlighting how sādhāraṇīkaraṇa (universalization or generalization) strips away ego-bound anxiety so latent emotional traces (vāsanās) resonate sympathetically in the trained spectator (sahṛdaya).',
+          simpleTakeawayHi:
+            'Seturaman भारतीय कला-चिंतन में उतरने का आसान रास्ता खोलते हैं और बताते हैं कि भारतीय आलोचक कविता या नाटक को कोई ठंडी चीज़ मानकर काट-छाँट करने के बजाय एक ’चखने वाले अनुभव (rasāsvāda)’ की तरह क्यों देखते हैं। वे साफ करते हैं कि कला के भीतर दुख और डर भी बिना निजी तनाव दिए आनंद में कैसे बदल जाते हैं।',
+          deepInsightHi:
+            'Section I बाहरी सजावट (ornamentation) से हटकर अंदरूनी सौंदर्य स्वाद (rasāsvāda) की ओर बुनियादी बदलाव को दिखाता है। Seturaman Bharata के rasa-sūtra को Abhinavagupta के संश्लेषण के साथ रखते हुए बताते हैं कि कैसे sādhāraṇīkaraṇa (साधारणीकरण / universalization) अहं से जुड़ी बेचैनी को हटा देता है, ताकि एक प्रशिक्षित दर्शक (sahṛdaya) के मन में छिपे पुराने संस्कार (vāsanās) सहानुभूति से जाग उठें।',
         },
         {
           citation: 'Manmohan Ghosh, The Nāṭyaśāstra of Bharata Muni Vol. 1 (pp. 1–147, 1950)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Ghosh’s classic translation opens the door straight into Bharata’s foundational treatise on Indian theater. Bharata treats drama as a total art—blending myth, stage architecture, movement, speech, and music—designed as a fifth Veda open to everyone regardless of social rank, guiding viewers through eight primary emotional flavors.',
           deepInsight:
             'Covering Chapters 1–7 of the Nāṭyaśāstra, Ghosh translates Bharata’s origin narrative and the canonical rasa-sūtra: rasa arises from the union of vibhāvas (determinants), anubhāvas (consequents), and vyabhicāribhāvas (transitory feelings) acting upon sthāyibhāvas (durable emotional states), establishing the analytical grammar of all classical Indian dramaturgy.',
+          simpleTakeawayHi:
+            'Ghosh का यह क्लासिक अनुवाद सीधे Bharata के बुनियादी ग्रंथ Nāṭyaśāstra का दरवाज़ा खोलता है। Bharata नाटक को एक संपूर्ण कला मानते हैं — जिसमें मिथक, मंच की बनावट, चाल, संवाद और संगीत सब मिले होते हैं — और जिसे सभी वर्गों के लिए ’पाँचवाँ वेद’ बनाया गया, ताकि दर्शक आठ मुख्य भावनात्मक स्वादों (Rasas) से गुज़र सकें।',
+          deepInsightHi:
+            'Nāṭyaśāstra के अध्याय 1–7 को समेटते हुए Ghosh इसकी उत्पत्ति की कथा और प्रसिद्ध rasa-sūtra का अनुवाद करते हैं: vibhāva (कारण/आलंबन), anubhāva (हावभाव/परिणाम) और vyabhicāribhāva (क्षणिक संचारी भाव) के मेल से मन के स्थायी भाव (sthāyibhāva) से rasa पैदा होता है — और यही सूत्र पूरे शास्त्रीय भारतीय नाट्यशास्त्र का व्याकरण बनता है।',
         },
         {
           citation: 'Pushpendra Kumar, Nāṭyaśāstra with Abhinavabhāratī (Introduction, 2006)',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'Over a thousand years after Bharata, the Kashmiri philosopher Abhinavagupta wrote the most famous commentary on the Nāṭyaśāstra. Kumar’s introduction unpacks how Abhinavagupta resolved fierce earlier debates—showing that rasa is neither mechanically produced like pots nor merely imitated by actors, but awakened as shared, joyous contemplation inside the viewer.',
           deepInsight:
             'Kumar guides readers through Abhinavagupta’s critique of Bhaṭṭa Lollaṭa (utpattivāda), Śaṅkuka (anumitivāda), and Bhaṭṭa Nāyaka (bhuktivāda). Refining Nāyaka’s sādhāraṇīkaraṇa, Abhinavagupta presents abhivyaktivāda (manifestation theory): stripped of ego-time and space, latent emotional impressions shine forth as blissful self-awareness akin to contemplative repose.',
+          simpleTakeawayHi:
+            'Bharata के एक हज़ार साल बाद कश्मीर के दार्शनिक Abhinavagupta ने Nāṭyaśāstra पर सबसे प्रसिद्ध टीका Abhinavabhāratī लिखी। Kumar की भूमिका समझाती है कि Abhinavagupta ने पुराने विवादों को कैसे सुलझाया — उन्होंने दिखाया कि rasa न तो घड़े की तरह कारखाने में बनता है और न ही सिर्फ अभिनेता की नकल का अनुमान है, बल्कि दर्शक के भीतर जागा हुआ एक साझा आनंदमय अनुभव है।',
+          deepInsightHi:
+            'Kumar पाठकों को Bhaṭṭa Lollaṭa (utpattivāda), Śaṅkuka (anumitivāda) और Bhaṭṭa Nāyaka (bhuktivāda) पर Abhinavagupta की आलोचना से परिचित कराते हैं। Nāyaka के sādhāraṇīkaraṇa को और निखारते हुए Abhinavagupta abhivyaktivāda (अभिव्यक्तिवाद / manifestation theory) रखते हैं: निजी समय-स्थान की सीमा टूटने पर मन की सुप्त भावनाएँ शुद्ध आत्म-चैतन्य के आनंद की तरह चमक उठती हैं।',
         },
         {
           citation: 'Sushil Kumar Saxena, Hindustani Music and Aesthetics Today (pp. 1–30, 2009)',
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
             'Classical Indian aesthetics focused heavily on drama and poetry, so how do its insights apply to pure instrumental or vocal music without a story? Saxena explores live Hindustani khyāl and tablā performances, showing how patiently unfolding a rāga creates living tension, poise, and aesthetic fullness.',
           deepInsight:
             'Saxena bridges classical rasa-dhvani theory with contemporary musicology and Western aesthetics (Langer, Reid). Analyzing bandish, ālāp, and rhythmic laykārī, he demonstrates how Hindustani music achieves expressive form and aesthetic absorption without representational narrative, expanding Indian aesthetic vocabulary to non-verbal temporal arts.',
+          simpleTakeawayHi:
+            'शास्त्रीय भारतीय सौंदर्यशास्त्र ज़्यादातर नाटक और कविता पर केंद्रित था, तो बिना किसी कहानी वाले शुद्ध वाद्य या गायन संगीत पर इसके नियम कैसे लागू होते हैं? Saxena लाइव हिंदुस्तानी khyāl और tablā की महफ़िल पर गौर करते हैं और दिखाते हैं कि धीरे-धीरे एक rāga का खुलना कैसे जीवंत तनाव, ठहराव और सौंदर्यपूर्ण पूर्णता रचता है।',
+          deepInsightHi:
+            'Saxena शास्त्रीय rasa-dhvani सिद्धांत को आधुनिक संगीतशास्त्र और पश्चिमी सौंदर्यशास्त्र (Langer, Reid) से जोड़ते हैं। Bandish, ālāp और लयकारी (laykārī) का विश्लेषण करते हुए वे साबित करते हैं कि हिंदुस्तानी संगीत बिना किसी कहानी या वर्णन के भी expressive form और रसमग्नता पैदा करता है, जिससे भारतीय सौंदर्यशास्त्र का दायरा गैर-शाब्दिक कलाओं तक फैलता है।',
         },
         {
           citation: 'Satya Dev Choudhary, Glimpses of Indian Poetics (pp. 1–87, 2020)',
@@ -97,6 +117,10 @@ const suite: CourseStudySuite = {
             'Choudhary offers a clear tour of the big questions Indian literary thinkers asked: what gives poetry its unmistakable spark, and why does great art feel so different from an ordinary news report? He walks smoothly through core terms—style, figure of speech, suggestion, and emotional savor—without drowning beginners in Sanskrit grammar.',
           deepInsight:
             'Choudhary surveys the major Sanskrit kāvyaśāstra schools (Alaṃkāra, Rīti, Vakrokti, Dhvani, Rasa, and Aucitya) in their historical progression, clarifying key distinctions between vācyārtha (literal sense) and vyaṅgyārtha (suggested resonance) and tracing how disparate stylistic norms gradually converged under rasa-dhvani.',
+          simpleTakeawayHi:
+            'Choudhary भारतीय साहित्यिक विचारकों के बड़े सवालों की साफ सैर कराते हैं: कविता में वह खास चमक कहाँ से आती है जो उसे किसी साधारण अखबार की खबर से अलग बनाती है? वे संस्कृत व्याकरण की उलझन में डाले बिना शैली, अलंकार, व्यंजना (suggestion) और रस के बुनियादी शब्दों को सहजता से समझाते हैं।',
+          deepInsightHi:
+            'Choudhary संस्कृत kāvyaśāstra की छह प्रमुख धाराओं (Alaṃkāra, Rīti, Vakrokti, Dhvani, Rasa और Aucitya) के ऐतिहासिक विकास को दिखाते हैं। वे vācyārtha (सीधा शाब्दिक अर्थ) और vyaṅgyārtha (ध्वनित या सुझाया गया अर्थ) के अंतर को साफ करते हैं और बताते हैं कि कैसे अलग-अलग शैलीगत नियम धीरे-धीरे rasa-dhvani के नीचे एकजुट हुए।',
         },
       ],
       concepts: [
@@ -104,6 +128,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'From Sāhitya & Kāvya to Saundarya-śāstra: Bharata’s Nāṭyaśāstra & The Rasa-Sūtra',
           tier: 'Basic',
+          simpleBasicsHi:
+            'भारतीय सौंदर्यशास्त्र की शुरुआत Bharata Muni के Nāṭyaśāstra (नाटक) से होती है और फिर यह Kāvyaśāstra (कविता) और Saundarya-śāstra (संगीत व कला दर्शन) तक फैलता है। Bharata का प्रसिद्ध Rasa-Sūtra खाना बनाने जैसा है: जैसे कच्चा आम (Vibhāva), भुना जीरा (Anubhāva) और काला नमक-पुदीना (Vyabhicāribhāva) अलग-अलग कुछ और हैं, पर मिल जाएं तो शानदार आम-पन्ना बन जाता है — वैसे ही ये तीनों मिलकर दर्शक के भीतर सोए हुए Sthāyibhāva (जैसे प्रेम, शोक या वीरता) को जगाकर Rasa बना देते हैं।',
+          simpleDeepHi:
+            'Bharata ने 8 मुख्य Sthāyibhāva और उनसे जुड़े 8 Rasas तय किए — जैसे Rati से Śṛṅgāra, Hāsa से Hāsya, Śoka से Karuṇa, Krodha से Raudra, Utsāha से Vīra आदि। ध्यान देने वाली बात यह है कि आम ज़िंदगी का भाव (जैसे व्यक्तिगत डर या शोक) अपने आप में Rasa नहीं होता; वह तभी Rasa बनता है जब Vibhāva, Anubhāva और Vyabhicāribhāva के कलात्मक मेल से एक Sahṛdaya के मन में अनुभव किया जाए।',
           layer1_whatIsIt:
             'Classical Indian aesthetics originates as **Nāṭyaśāstra** (`dramaturgy — Bharata Muni, c. 2nd BCE–2nd CE`, *Ghosh 1950*; *Pushpendra Kumar 2006*) and expands into **Kāvyaśāstra / Sāhitya** (`poetics & literature`, *Seturaman 1992*; *Choudhary 2020*) and **Saundarya-śāstra** (`philosophy of art and music`, *Saxena 2009*). At its beating heart stands **Bharata’s immortal *Rasa-sūtra* (`NS VI.31 prose`)**: ***"Vibhāvānubhāva-vyabhicāri-saṃyogād rasa-niṣpattiḥ"***—**Rasa (`aesthetic relishing/essence`) arises through the dynamic union of Determinants (`Vibhāva`), Consequents (`Anubhāva`), and Transitory Feelings (`Vyabhicāribhāva`) awakening an inner Permanent Emotion (`Sthāyibhāva`)!**',
           layer2_whyItMattersAndAnalogy:
@@ -121,6 +149,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Four Great Interpreters of Rasa & Theory of Generalisation (`Sādhāraṇīkaraṇa`)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Bharata के सूत्र में दो छोटे शब्दों — ’Saṃyogād’ (मेल से) और ’Niṣpattiḥ’ (बनना) — पर सदियों तक बड़ी बहस चली कि आखिर जब राम सीता के लिए रोते हैं, तो दर्शक को उसमें दुख की जगह आनंद (Karuṇa-Rasa) क्यों मिलता है? असली ज़िंदगी में अगर कोई गुंडा आपका पीछा करे तो आपको तकलीफ होगी, लेकिन मंच पर यह दुख निजी नहीं रहता — इसी बदलाव को Bhaṭṭanāyaka और Abhinavagupta ’Sādhāraṇīkaraṇa’ (साधारणीकरण / universalization) कहते हैं।',
+          simpleDeepHi:
+            'Abhinavagupta चार व्याख्याएँ बताते हैं: (1) Bhaṭṭa Lollaṭa (Utpattivāda) मानते थे कि रस असली किरदार में पैदा होता है; (2) Śaṅkuka (Anumitivāda) कहते थे कि दर्शक चित्र में बने घोड़े (Citraturaga) की तरह अभिनेता में रस का अनुमान लगाते हैं; (3) Bhaṭṭanāyaka (Bhuktivāda) ने Sādhāraṇīkaraṇa खोजा कि कला समय-स्थान और ’मेरा-तेरा’ मिटा देती है; और (4) खुद Abhinavagupta (Abhivyaktivāda) ने दिखाया कि Vyañjanā (व्यंजना) से रस हमारे ही भीतर सुप्त Vāsanās के रूप में प्रकट होता है।',
           layer1_whatIsIt:
             'Bharata left two brief words **unexplained** in his *Rasa-sūtra*—***Saṃyogād* ("through union")** and ***Niṣpattiḥ* ("arising/accomplishment")**—triggering Indian philosophy’s greatest hermeneutic debate (**Abhinavagupta’s *Abhinavabhāratī***, *Pushpendra Kumar 2006*; *Choudhary 2020*), culminating in **Bhaṭṭanāyaka & Abhinavagupta’s Theory of Generalisation (`Sādhāraṇīkaraṇa`)**: aesthetic terror or grief delights us **only because art universalizes emotions beyond narrow selfish ego boundaries (`"mine vs. enemy’s"`)**!',
           layer2_whyItMattersAndAnalogy:
@@ -138,6 +170,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'The Ideal Spectator (`Sahṛdaya`), Music (`Saxena`) & Aesthetics Beyond Mere Pleasure',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Unit 1 साफ करता है कि कला न तो सिर्फ पत्थर की मूरत में बंद है और न ही किसी के भी मनमौजी ख्याल में; यह तीन लोगों के मेल से जीवित होती है: कवि की कल्पना (Kavi-pratibhā), कलाकृति (Nāṭya / Rāga / Kāvya) और एक संवेदनशील दर्शक/श्रोता यानी Sahṛdaya। जैसे Ustad Amir Khan का धीमा Rāga सुनते वक्त एक आम इंसान घड़ी देखता है कि ’गाने के बोल कब आएंगे’, जबकि एक Sahṛdaya के आँसू बह निकलते हैं।',
+          simpleDeepHi:
+            'Abhinavagupta और Saxena (2009) के अनुसार Sahṛdaya वह है जिसका दिल कला के साथ एक ताल में धड़क सके (Hṛdaya-saṃvāda) और जो Abhinavagupta के बताए 7 Rasa-Vighnas (रस में आने वाली रुकावटें — जैसे विश्वास न होना, निजी स्वार्थ में उलझना या ध्यान भटकना) से पार पा ले। इस तरह नाटक से लेकर बिना शब्दों वाले शास्त्रीय संगीत तक, कला का आनंद सिर्फ इंद्रियों के मज़े से कहीं ऊपर एक शांत, गहरी चेतना का अनुभव बन जाता है।',
           layer1_whatIsIt:
             'Unit 1 grounds aesthetic judgment neither solely inside passive objective stones (`realism`) nor chaotic private whims (`relativism`), locating art inside an **intersubjective triangular encounter** uniting **(1) Poet/Artist Vision (`Kavi-pratibhā`)**, **(2) Structured Work (`Nāṭya / Rāga / Kāvya`)**, and **(3) Cultivated Responsive Connoisseur (`Sahṛdaya`)**—illustrated dramatically across literary poetics (**Choudhary 2020**) AND live Hindustani classical music (**Sushil Kumar Saxena 2009**).',
           layer2_whyItMattersAndAnalogy:
@@ -242,6 +278,8 @@ const suite: CourseStudySuite = {
         'Traces the **eight classical schools and structural elements of *Kāvyaśāstra*** (**Rasa, Bhāva, Dhvani, Sphoṭa, Alaṃkāra, Vakrokti, Rīti–Aucitya, Guṇa–Doṣa, Kāvya/Akāvya**) via **V. Raghavan (1975)** (*Number of Rasas*), **Rājaśekhara** (*Kāvyamīmāṃsā* Ch. 1–3), **V. S. Seturaman (1992 Sec. II)**, and **J. A. Honeywell (1969)** (*"The Poetic Theory of Viśvanātha"*).',
       simpleIntro:
         'If someone tells you, my hut sits right on the Ganges, they probably do not mean floating on the waves—they want you to feel the cool, sacred stillness beside the river. Great poetry works by suggestion rather than blunt dictionary facts. Unit 2 examines the rich toolbox Indian thinkers built to explain poetic power: Ānandavardhana’s dhvani (echoing suggestion) and Bhartṛhari’s sphoṭa (a single burst of unified meaning), alongside rival schools championing decorative figures, crisp style, clever turns of phrase, and artistic propriety. We also ask whether peaceful serenity (śānta-rasa) belongs on stage alongside love and anger, and follow Viśvanātha’s famous motto: poetry is a sentence whose very soul is rasa.',
+      simpleIntroHi:
+        'अगर कोई आपसे कहे, ’मेरी झोपड़ी ठीक गंगा नदी पर है (गङ्गायां घोषः)’, तो उसका मतलब यह नहीं कि झोपड़ी पानी के ऊपर तैर रही है — बल्कि वह आपको नदी किनारे की ठंडक और पवित्र शांति महसूस कराना चाहता है! महान कविता भी सीधे शब्दकोश वाले मतलब से नहीं, बल्कि इशारे यानी Dhvani से काम करती है। Unit 2 में हम भारतीय काव्यशास्त्र के उन औज़ारों को समझते हैं जो भाषा को जादुई बनाते हैं: Ānandavardhana की Dhvani और Bhartṛhari का Sphoṭa (एक झटके में पूरा अर्थ खुलना), साथ ही अलंकार, रीति, वक्रोक्ति और औचित्य वाले स्कूल। आखिर में हम देखते हैं कि क्या शांति (Śānta-rasa) को भी 9वाँ रस माना जाए और Viśvanātha की मशहूर लाइन: ’वाक्यं रसात्मकं काव्यम्’ — कविता वही है जिसकी आत्मा रस हो।',
       readingGuides: [
         {
           citation: 'V. Raghavan, Number of Rasas (Introduction, 1975)',
@@ -249,6 +287,10 @@ const suite: CourseStudySuite = {
             'Bharata listed eight basic artistic moods—like love, humor, sorrow, and heroism—yet later thinkers noticed a glaring gap: what about deep inner peace? Raghavan traces the lively centuries-long debate over whether peaceful detachment (śānta-rasa) counts as a ninth rasa, or even the quiet ocean from which every other emotion rises.',
           deepInsight:
             'Raghavan reconstructs the canonical controversy over the enumeration of rasas, focusing on Abhinavagupta’s defense of śānta-rasa (with śama or ātmajñāna as sthāyibhāva) against objections that total detachment cannot be dramatized. He also surveys proposals for bhakti, vātsalya, and preya, illuminating how ethical-spiritual ideals reshaped aesthetic taxonomy.',
+          simpleTakeawayHi:
+            'Bharata ने आठ बुनियादी कलात्मक मूड गिने थे — जैसे प्रेम, हास्य, शोक और वीरता — पर बाद के विचारकों को एक बड़ी कमी लगी: गहरी आंतरिक शांति का क्या? Raghavan सदियों पुरानी उस जीवंत बहस को सामने रखते हैं कि क्या शांत वैराग्य (śānta-rasa) को नवाँ रस माना जाए, या वह वह शांत समंदर है जिससे बाकी सारी भावनाएँ उठती हैं।',
+          deepInsightHi:
+            'Raghavan रसों की गिनती पर चले प्रसिद्ध विवाद को फिर से रचते हैं, और खास तौर पर Abhinavagupta द्वारा śānta-rasa (जिसका स्थायी भाव śama या ātmajñāna है) के बचाव पर ध्यान देते हैं — उन आपत्तियों के खिलाफ कि पूर्ण वैराग्य का नाट्य मंचन नहीं हो सकता। इसके अलावा वे bhakti, vātsalya और preya रसों के प्रस्तावों की भी समीक्षा करते हैं, जिससे दिखता है कि आध्यात्मिक आदर्शों ने सौंदर्यशास्त्र के वर्गीकरण को कैसे नया रूप दिया।',
         },
         {
           citation: 'Ramshankar Tripathi, The Kāvyamīmāṃsā of Rājaśekhara (Chs. 1–3, 1916)',
@@ -256,6 +298,10 @@ const suite: CourseStudySuite = {
             'Unlike textbooks meant solely for critics, Rājaśekhara wrote a practical handbook for aspiring poets! In these opening chapters, he blends literary myth with real-world advice on imagination, daily habits, and how a poet’s creative vision (pratibhā) must pair natural inspiration with disciplined craft.',
           deepInsight:
             'Rājaśekhara’s Kāvyamīmāṃsā pioneers a holistic sociology and phenomenology of poetic creation (kavi-śikṣā). Chapters 1–3 trace the mythic origin of Kāvyapuruṣa and Sāhityavidyā while dissecting the interplay of kārayitrī pratibhā (creative genius) and bhāvayitrī pratibhā (receptive critical imagination), balancing talent against learned training.',
+          simpleTakeawayHi:
+            'सिर्फ आलोचकों के लिए किताब लिखने के बजाय Rājaśekhara ने नए कवियों के लिए एक व्यावहारिक गाइडबुक लिखी! इन शुरुआती अध्यायों में वे साहित्य से जुड़े मिथकों के साथ-साथ कल्पना, रोज़मर्रा की आदतों और इस बात पर सलाह देते हैं कि एक कवि की जन्मजात प्रतिभा (pratibhā) को अनुशासित अभ्यास से कैसे जुड़ना चाहिए।',
+          deepInsightHi:
+            'Rājaśekhara की Kāvyamīmāṃsā काव्य-रचना (kavi-śikṣā) के समाजशास्त्र और अनुभवशास्त्र की अग्रणी शुरुआत करती है। अध्याय 1–3 में Kāvyapuruṣa और Sāhityavidyā की कथा के साथ-साथ kārayitrī pratibhā (रचनात्मक प्रतिभा) और bhāvayitrī pratibhā (रसिक की ग्रहणशील कल्पना) के आपसी संबंध को परखा गया है, जो जन्मजात गुण और सीखे गए कौशल में संतुलन बनाती है।',
         },
         {
           citation: 'V. S. Seturaman, Indian Aesthetics: An Introduction (Section II, 1992)',
@@ -263,6 +309,10 @@ const suite: CourseStudySuite = {
             'Seturaman introduces the great medieval debates over what makes language poetic instead of plain prose. He covers the six rival schools—focusing on figures of speech, graceful style, indirect phrasing, fittingness, suggestion (dhvani), and holistic word-meaning (sphoṭa)—showing how Ānandavardhana proved suggestion outshines them all.',
           deepInsight:
             'Section II compiles core debates across Sanskrit poetics, tracking how Bhartṛhari’s sphoṭa-vāda (indivisible flash of sentence-meaning) inspired Ānandavardhana’s Dhvanyāloka. Ānandavardhana subordinates alaṃkāra (ornament), rīti (diction), vakrokti (obliquity), and guṇa-doṣa (merits and blemishes) to rasa-dhvani—unintended literal meaning giving way to evocative aesthetic resonance.',
+          simpleTakeawayHi:
+            'Seturaman उन बड़े मध्यकालीन विवादों का परिचय कराते हैं कि साधारण गद्य के मुकाबले भाषा को काव्य (poetry) क्या बनाता है। वे छह प्रतिद्वंद्वी विचारधाराओं को समझाते हैं — जो अलंकार, सुंदर शैली, घुमावदार बात, उपयुक्तता (aucitya), व्यंजना (dhvani) और समग्र शब्द-अर्थ (sphoṭa) पर ज़ोर देती हैं — और दिखाते हैं कि Ānandavardhana ने कैसे साबित किया कि व्यंजना (suggestion) सबसे ऊपर है।',
+          deepInsightHi:
+            'Section II संस्कृत काव्यशास्त्र की मुख्य बहसों को एक साथ लाता है और दिखाता है कि कैसे Bhartṛhari के sphoṭa-vāda (वाक्य के अर्थ की अखंड कौंध) ने Ānandavardhana के Dhvanyāloka को प्रेरित किया। Ānandavardhana ने alaṃkāra (अलंकार), rīti (शैली), vakrokti (वक्रता) और guṇa-doṣa को गौण स्थान देकर rasa-dhvani को केंद्र में रखा, जहाँ शाब्दिक अर्थ पीछे हटकर गहरी कलात्मक अनुगूँज पैदा करता है।',
         },
         {
           citation: 'J. A. Honeywell, The Poetic Theory of Viśvanātha (1969)',
@@ -270,6 +320,10 @@ const suite: CourseStudySuite = {
             'In the fourteenth century, Viśvanātha summed up centuries of Indian poetics in one crisp line: poetry is speech whose soul is rasa. Honeywell unpacks how Viśvanātha turns every line, metaphor, and plot twist into tools serving one unified emotional taste, explaining why great poetry feels effortlessly alive.',
           deepInsight:
             'Honeywell analyzes Viśvanātha’s Sāhityadarpaṇa as a mature synthesis of kāvyaśāstra. Defining kāvya as vākyaṃ rasātmakam (discourse whose essence is rasa), Viśvanātha rejects purely formalist definitions by grounding poetic unity in emotional response, organizing figures, qualities, and aucitya (propriety) teleologically around aesthetic relish.',
+          simpleTakeawayHi:
+            'चौदहवीं सदी में Viśvanātha ने सदियों के भारतीय काव्य-चिंतन को एक चुस्त लाइन में समेट दिया: कविता वह वाणी है जिसकी आत्मा रस है (vākyaṃ rasātmakam kāvyam)। Honeywell समझाते हैं कि कैसे Viśvanātha हर पंक्ति, रूपक और कहानी के मोड़ को एक ही भावनात्मक स्वाद की सेवा में लगा देते हैं, जिससे महान कविता सहज और जीवित लगती है।',
+          deepInsightHi:
+            'Honeywell Viśvanātha के Sāhityadarpaṇa का विश्लेषण kāvyaśāstra के एक परिपक्व संश्लेषण के रूप में करते हैं। काव्य को ’वाक्यं रसात्मकम्’ कहकर Viśvanātha केवल बाहरी नियम या आकारवादी परिभाषाओं को नकार देते हैं और काव्य की एकता को भावनात्मक रस-बोध में स्थापित करते हैं, जहाँ अलंकार, गुण और aucitya (औचित्य) सभी रस के उद्देश्य की ओर काम करते हैं।',
         },
       ],
       concepts: [
@@ -277,6 +331,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Dhvani (`Ānandavardhana`) & Sphoṭa (`Bhartṛhari`): How Suggestion Outshines Literal Word',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Ānandavardhana ने Dhvanyāloka में घोषणा की कि ’काव्यस्यात्मा ध्वनिः’ — यानी कविता की आत्मा उसका इशारा (suggestion) है। शब्दों की तीन ताकतें (Śabda-Śaktis) होती हैं: Abhidhā (सीधा डिक्शनरी मतलब), Lakṣaṇā (जब सीधा मतलब न बैठे तो लक्षण से अर्थ निकालना, जैसे ’गंगा पर घर’), और Vyañjanā — वह जादुई ध्वनि जो दोनों के पार जाकर दिल में एक नया एहसास जगा दे। जैसे एक युवती किसी साधु से मीठे शब्दों में कहती है ’अब नदी किनारे निडर घूमें, वह खूंखार कुत्ता आज शेर ने मार दिया’ — ऊपर से यह खबर है, पर असल व्यंजना है ’वहाँ शेर घूम रहा है, दूर ही रहिए!’',
+          simpleDeepHi:
+            'इस व्यंजना को ताकत व्याकरण के दार्शनिक Bhartṛhari के Sphoṭa सिद्धांत से मिलती है, जो कहता है कि शब्द अक्षरों की टुकड़ों वाली आवाज़ नहीं बल्कि मन में एक अखंड अर्थ-विस्फोट (Sphoṭa) है। बाद में Mahimabhaṭṭa ने Dhvani को सिर्फ तर्क या अनुमान (Anumāna) मानने की कोशिश की, लेकिन Ānandavardhana और Abhinavagupta ने साबित किया कि Rasa-Dhvani अनुमान की ठंडी प्रक्रिया नहीं बल्कि सीधे दिल में कौंधने वाली संवेदनशील अनुभूति है।',
           layer1_whatIsIt:
             'Why isn’t a poetic masterpiece simply a grammatical prose report decorated with clever rhymes? **Ānandavardhana (*Dhvanyāloka*, Seturaman Sec. II)** declares **`"Kāvyasyātmā dhvaniḥ"` (`Suggestion/Resonance is the very Soul of Poetry`)**: beyond literal dictionary force (**Abhidhā**) and secondary metaphorical rescue (**Lakṣaṇā**), supreme poetry pulses through a third irreducible power—**Vyañjanā (`Suggestion`)**—adapting **Bhartṛhari’s Philosophy of Grammar (`Sphoṭa`: the indivisible flash of holistic meaning bursting past successive spoken syllables like a vibrating bell)**!',
           layer2_whyItMattersAndAnalogy:
@@ -294,6 +352,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Poetic Schools (`Alaṃkāra, Rīti, Vakrokti, Aucitya`), Guṇa-Doṣa & Rājaśekhara’s Kāvyamīmāṃsā',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'संस्कृत काव्यशास्त्र के छह प्रमुख स्कूल ठीक ऐसे हैं जैसे कोई इंसान के शरीर को देखकर कहे कि असली जान कहाँ है: Bhāmaha (Alaṃkāra) कहते हैं कविता चमकदार गहनों (अलंकार/उपमा) से बनती है; Vāmana (Rīti) कहते हैं सुंदर चाल-ढाल (शैली) से; Kuntaka (Vakrokti) कहते हैं बात को अनोखे, टेढ़े-दिलचस्प ढंग से कहने से; और Kṣemendra (Aucitya) कहते हैं सब कुछ मौके के हिसाब से सही जँचने (propriety) से — पर इन सबकी असली आत्मा Rasa-Dhvani ही है।',
+          simpleDeepHi:
+            'यहीं Rājaśekhara की Kāvyamīmāṃsā और Guṇa-Doṣa की भूमिका आती है: जैसे Mammaṭa और Ānandavardhana तीन मुख्य काव्य-गुण मानते हैं — Mādhurya (मिठास, जो प्रेम/करुणा में खिलता है), Ojas (तेज, जो वीर/रौद्र में चमकता है) और Prasāda (साफ समझ आना, जो हर रस में चाहिए) — जबकि Doṣa (काव्यदोष) वे गलतियाँ हैं जो रस के प्रवाह में रुकावट डालती हैं और अच्छी कविता (Kāvya) को साधारण गद्य (Akāvya) से नीचे गिरा देती हैं।',
           layer1_whatIsIt:
             'Around **Rasa-Dhvani**, Sanskrit poetics debates **five structural elements of Kāvya (`poetry`) vs. Akāvya (`mere flat prose`)** (**Seturaman Sec. II**; **Rājaśekhara’s *Kāvyamīmāṃsā* Ch. 1–3, Tripathi 1916**): **Alaṃkāra** (`figures of speech — Bhāmaha, Daṇḍin`), **Rīti** (`stylistic diction — Vāmana`), **Vakrokti** (`artistic oblique expression — Kuntaka`), **Aucitya** (`aesthetic propriety — Kṣemendra`), and **Guṇa–Doṣa Nirūpaṇa** (`artistic virtues — sweetness Mādhurya, vigor Ojas, clarity Prasāda — versus compositional flaws Doṣas`)!',
           layer2_whyItMattersAndAnalogy:
@@ -311,6 +373,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'V. Raghavan (1975) on `Śānta-Rasa` & J. A. Honeywell (1969) on Viśvanātha’s Sāhityadarpaṇa',
           tier: 'Expert',
+          simpleBasicsHi:
+            'पुराने नाट्यशास्त्रियों ने Śānta-Rasa (शांति का रस) का कड़ा विरोध किया: उनका कहना था कि नाटक तो जोश, झगड़े, प्रेम और रोने-हँसने से चलता है — भला मंच पर चुपचाप बैठे किसी संन्यासी की परम शांति का नाटक कोई कैसे दिखाएगा? लेकिन V. Raghavan (1975) बताते हैं कि कैसे Udbhaṭa, Ānandavardhana और Abhinavagupta ने डटकर Śānta को 9वाँ रस साबित किया (जैसे महाभारत का मुख्य रस शांत ही है) — जिसका आधार मन का संयम (Śama) और सत्य ज्ञान (Tattvajñāna) है।',
+          simpleDeepHi:
+            'इसके साथ J. A. Honeywell (1969) Viśvanātha के Sāhityadarpaṇa की बड़ी छलांग दिखाते हैं: Viśvanātha ने साफ सूत्र दिया — ’Vākyaṃ rasātmakaṃ kāvyam’ — यानी अलंकार या सुंदर शब्द हों या न हों, जिस वाक्य में रस नहीं वह कविता नहीं है। Raghavan की चर्चा में आगे Vātsalya (माता-पिता का स्नेह), Preyas (मित्रता) और Bhakti को भी रस मानने की बहसों से पता चलता है कि भारतीय सौंदर्यशास्त्र कैसे लगातार जीवन के नए आध्यात्मिक और मानवीय अनुभवों के लिए फैलता गया।',
           layer1_whatIsIt:
             'Closing **Unit 2**, **V. Raghavan (1975)** (*The Number of Rasas*, Intro) traces the fierce historical battle expanding Bharata’s 8 Rasas to **9 Rasas by defending *Śānta-Rasa* (`Tranquility/Peace` — championed by Udbhaṭa, Ānandavardhana & Abhinavagupta!)** (`alongside debates on Bhakti & Vātsalya`), while **J. A. Honeywell (1969)** (*"The Poetic Theory of Viśvanātha"*, *JAAC* pp. 120–168) unpacks **Viśvanātha’s celebrated verdict: *"Vākyaṃ rasātmakaṃ kāvyam"*** (`"Poetry IS speech whose very soul/essence is Rasa"`)!',
           layer2_whyItMattersAndAnalogy:
@@ -415,6 +481,8 @@ const suite: CourseStudySuite = {
         'Surveys twentieth-century philosophical defenders and interpreters of Indian art via **Ananda K. Coomaraswamy (1994)** (*The Transformation of Nature in Art*, pp. 1–34), **V. S. Seturaman (1992 Sec. III & Appendix)** covering **Sri Aurobindo & Rabindranath Tagore**, **K. C. Pandey (1950)** (*Comparative Aesthetics Vol. II*, Ch. III), and **Kapila Vatsyayan (2006)** (*Bharata: The Nāṭyaśāstra*, Intro).',
       simpleIntro:
         'During colonial rule, many Western critics dismissed traditional Indian sculptures of multi-armed deities as weird distortions of human anatomy. In the twentieth century, a brilliant wave of Indian thinkers pushed back—not by begging for Western approval, but by showing that Indian art plays by completely different, deeply philosophical rules. Ananda Coomaraswamy explains that Indian painters aimed at inner spiritual archetypes rather than photographic snapshots. Rabindranath Tagore sees art as an overflow of human creative joy beyond survival needs, while Sri Aurobindo listens for poetry shaped like a cosmic mantra. Finally, Kapila Vatsyayan reveals the Nāṭyaśāstra as an organic, geometric cosmos enacted through the living human body.',
+      simpleIntroHi:
+        'औपनिवेशिक दौर में कई पश्चिमी आलोचकों ने कई भुजाओं वाली भारतीय मूर्तियों को मानवीय शरीर की ’अजीब और गलत नकल’ कहकर खारिज कर दिया। बीसवीं सदी में भारतीय विचारकों की एक चमकदार पीढ़ी ने जवाब दिया — पश्चिमी माफी मांगकर नहीं, बल्कि यह दिखाकर कि भारतीय कला बिल्कुल अलग, गहरे दार्शनिक नियमों पर चलती है। Ananda Coomaraswamy बताते हैं कि भारतीय कलाकार कैमरे जैसी फोटो नहीं, बल्कि ध्यान से देखे गए भीतरी आध्यात्मिक रूप रचते थे। Rabindranath Tagore कला को इंसान की ज़रूरतों से आगे बहने वाला आनंद (Surplus) मानते हैं, Sri Aurobindo मंत्र जैसी कविता की बात करते हैं, और Kapila Vatsyayan Nāṭyaśāstra को शरीर के भीतर रचा गया ब्रह्मांड दिखाती हैं।',
       readingGuides: [
         {
           citation: 'Ananda Coomaraswamy, The Transformation of Nature in Art (pp. 1–34, 1994)',
@@ -422,6 +490,10 @@ const suite: CourseStudySuite = {
             'Why does a classical Indian Buddha statue not look like a realistic Greek athlete? Coomaraswamy explains that Indian artists never tried to copy camera-like outer surfaces; instead, through meditation, they visualized inner spiritual ideals (sādṛśya—likeness of inner character) and gave them visible form, making art a doorway to contemplation.',
           deepInsight:
             'Coomaraswamy contrasts Asian idealistic symbolism with post-Renaissance European naturalism. Grounded in medieval Scholastic and Indian yoga aesthetics (dhī-yāna), he redefines sādṛśya as formal correspondence to an interior mental archetype (pramāṇa) rather than optical resemblance, framing Indian art as traditional metaphysics made concrete.',
+          simpleTakeawayHi:
+            'आखिर एक प्राचीन भारतीय बुद्ध की मूर्ति किसी ग्रीक खिलाड़ी जैसी यथार्थवादी क्यों नहीं दिखती? Coomaraswamy समझाते हैं कि भारतीय कलाकारों ने कभी कैमरे की तरह बाहरी सतह की नकल करने की कोशिश नहीं की; बल्कि उन्होंने ध्यान के ज़रिए भीतरी आध्यात्मिक आदर्शों (sādṛśya — भीतरी स्वभाव की समानता) को देखा और उन्हें आकार दिया, ताकि कला ध्यान का दरवाज़ा बन सके।',
+          deepInsightHi:
+            'Coomaraswamy एशियाई आदर्शवादी प्रतीकवाद (idealistic symbolism) की तुलना पुनर्जागरण के बाद के यूरोपीय प्रकृतिवाद (naturalism) से करते हैं। मध्यकालीन स्कॉलास्टिक दर्शन और भारतीय योग-सौंदर्यशास्त्र (dhī-yāna) पर आधारित होकर वे sādṛśya को बाहरी आँखों से दिखने वाली हूबहू शक्ल के बजाय भीतरी मानसिक आद्यरूप (pramāṇa) के अनुरूप बताते हैं, जिससे भारतीय कला ठोस रूप में उतरी हुई तत्वमीमांसा बन जाती है।',
         },
         {
           citation: 'V. S. Seturaman, Indian Aesthetics: An Introduction (Section III & Appendix, 1992)',
@@ -429,6 +501,10 @@ const suite: CourseStudySuite = {
             'Seturaman gathers modern Indian voices who brought ancient aesthetics into the twentieth century. Rabindranath Tagore describes art as the surplus in human beings—the playful excess left over once basic survival is met—while Sri Aurobindo traces poetry ascending toward mantra, verse pulsing with serene spiritual insight.',
           deepInsight:
             'Section III juxtaposes Tagore’s humanist aesthetic of the surplus of personality (where creative expression reveals kinship with the universe) with Sri Aurobindo’s evolutionary poetics of Overmind inspiration and mantric rhythm, alongside modern critical appraisals bridging classical rasa theory with contemporary literary criticism.',
+          simpleTakeawayHi:
+            'Seturaman उन आधुनिक भारतीय आवाज़ों को जमा करते हैं जिन्होंने प्राचीन सौंदर्यशास्त्र को बीसवीं सदी में नया जीवन दिया। Rabindranath Tagore कला को इंसान के भीतर मौजूद ’surplus’ (ज़रूरत से बचा हुआ अतिरिक्त आनंद और रचनात्मकता) कहते हैं, जबकि Sri Aurobindo कविता को मंत्र की ऊँचाई तक जाते देखते हैं — ऐसी पंक्तियाँ जो शांत आध्यात्मिक प्रकाश से गूँजती हैं।',
+          deepInsightHi:
+            'Section III में Tagore के मानवतावादी ’व्यक्तित्व के अधिशेष (surplus of personality)’ वाले सौंदर्यशास्त्र — जहाँ रचनात्मक अभिव्यक्ति ब्रह्मांड के साथ अपनापन दिखाती है — को Sri Aurobindo के विकासात्मक काव्यशास्त्र (Overmind प्रेरणा और मंत्रमयी लय) के साथ रखा गया है, साथ ही शास्त्रीय रस-सिद्धांत को आधुनिक साहित्यिक आलोचना से जोड़ने वाले चिंतन को भी दिखाया गया है।',
         },
         {
           citation: 'K. C. Pandey, Comparative Aesthetics Vol. II (Chapter III, 1950)',
@@ -436,6 +512,10 @@ const suite: CourseStudySuite = {
             'K. C. Pandey builds a pioneering bridge between East and West, walking carefully through classic Indian concepts of beauty, imagination, and emotional taste so readers trained in European philosophy can see how they work side by side. Chapter III spotlights how inner mental vision transforms raw nature into meaningful art.',
           deepInsight:
             'Pandey’s Comparative Aesthetics Vol. II systematically translates Sanskrit metaphysical-aesthetic categories—such as pratibhā, vyakti, and Abhinavagupta’s Śaiva monistic backdrop—into dialogue with Western idealist aesthetics, illuminating how anti-naturalistic Indian theory grounds artistic creation in creative consciousness rather than empirical imitation.',
+          simpleTakeawayHi:
+            'K. C. Pandey पूरब और पश्चिम के बीच एक शुरुआती पुल बनाते हैं, और सुंदरता, कल्पना व भावनात्मक स्वाद की शास्त्रीय भारतीय अवधारणाओं को इतने सलीके से समझाते हैं कि यूरोपीय दर्शन पढ़ने वाले पाठक भी दोनों को साथ-साथ देख सकें। Chapter III खास तौर पर दिखाता है कि कैसे भीतरी मानसिक दृष्टि कच्ची प्रकृति को अर्थपूर्ण कला में बदलती है।',
+          deepInsightHi:
+            'Pandey की Comparative Aesthetics Vol. II संस्कृत की तत्वमीमांसीय-सौंदर्यशास्त्रीय श्रेणियों — जैसे pratibhā, vyakti और Abhinavagupta की शैव अद्वैत पृष्ठभूमि — को पश्चिमी आदर्शवादी सौंदर्यशास्त्र के साथ संवाद में लाती है। वे स्पष्ट करते हैं कि कैसे प्रकृति की नकल न करने वाला भारतीय कला-सिद्धांत कलात्मक सृजन की नींव बाहरी अनुकरण के बजाय रचनात्मक चेतना में रखता है।',
         },
         {
           citation: 'Kapila Vatsyayan, Bharata: The Nāṭyaśāstra (Introduction, 2006)',
@@ -443,6 +523,10 @@ const suite: CourseStudySuite = {
             'Vatsyayan urges us to stop reading Bharata’s Nāṭyaśāstra like a dry rulebook and see it as a living ecosystem. Just as a tree grows outward from one seed into branches, leaves, and fruit, Indian stagecraft weaves geometry, breath, posture, rhythm, and emotion into one sacred picture of the universe.',
           deepInsight:
             'Vatsyayan interprets the Nāṭyaśāstra through an interdisciplinary, ecological-structural lens rooted in Vedic ritual geometry (the yajña and maṇḍala). Demonstrating how cosmic order (ṛta) translates into bodily stillness, center-and-periphery spatial choreography, and sensory integration, she challenges rigid Western splits between mind, body, and ritual.',
+          simpleTakeawayHi:
+            'Vatsyayan हमसे आग्रह करती हैं कि हम Bharata के Nāṭyaśāstra को सूखी नियमों की किताब समझकर न पढ़ें, बल्कि एक जीवित पारिस्थितिकी तंत्र (ecosystem) की तरह देखें। जैसे एक बीज से पेड़ की शाखाएँ, पत्ते और फल फूटते हैं, वैसे ही भारतीय रंगमंच ज्यामिति, सांस, मुद्रा, लय और भाव को पिरोकर पूरे ब्रह्मांड की एक पवित्र तस्वीर गढ़ता है।',
+          deepInsightHi:
+            'Vatsyayan Nāṭyaśāstra की व्याख्या वैदिक यज्ञ और मंडल (maṇḍala) की ज्यामिति से जुड़े एक अंतःविषयक, पारिस्थितिक-संरचनात्मक (ecological-structural) चश्मे से करती हैं। वे दिखाती हैं कि कैसे ब्रह्मांडीय व्यवस्था (ṛta) शरीर की स्थिरता, केंद्र-और-परिधि के मंच-विन्यास और इंद्रियों के एकीकरण में ढलती है — और इस तरह वे मन, शरीर और अनुष्ठान के बीच पश्चिमी दरार को चुनौती देती हैं।',
         },
       ],
       concepts: [
@@ -450,6 +534,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Ananda Coomaraswamy (1994) & K. C. Pandey (1950): `Sādṛśya`, Yogic Archetypes & Anti-Naturalism',
           tier: 'Basic',
+          simpleBasicsHi:
+            'जब विक्टोरियन दौर के आलोचकों ने कहा कि भारत के कलाकारों को शरीर का नाप-तौल नहीं आता क्योंकि वे कई हाथ-सिर वाली मूर्तियाँ बनाते हैं, तो Ananda Coomaraswamy (1994) ने करारा जवाब दिया: Elephanta Caves की तीन मुख वाली Śiva Maheśamūrti कोई फोटो खींचने की कोशिश नहीं थी! भारतीय और मध्यकालीन यूरोपीय कला बाहरी धोखे (surface illusionism) के बजाय भीतरी आध्यात्मिक सत्य को दिखाती है — जहाँ कलाकार पहले ध्यान (dhī-yāna) में रूप देखता है और फिर उसे पत्थर में उतारता है।',
+          simpleDeepHi:
+            'Coomaraswamy के दो मुख्य सिद्धांत हैं: पहला Pramāṇa (सही भीतरी आध्यात्मिक अनुपात), और दूसरा Sādṛśya (जिसका अर्थ हूबहू नकल नहीं, बल्कि किसी भाव या गुण से आध्यात्मिक समानता है — जैसे प्रकृति की तरह सृजन करना, न कि प्रकृति की फोटो उतारना)। साथ ही K. C. Pandey (1950) दिखाते हैं कि कैसे इन कला-रूपों के पीछे Abhinavagupta का शैव दर्शन और प्रतिभा (creative consciousness) की गहरी दार्शनिक नींव काम करती है।',
           layer1_whatIsIt:
             'In *The Transformation of Nature in Art* (`1994, pp. 1–34`), pioneering art philosopher **Ananda K. Coomaraswamy** answers bewildered Victorian colonial critics complaining `"Indian sculptures ignore anatomical realism and multiple arms aren’t photographic!"`: revealing that **classical Indian and medieval European art reject surface illusionism (`*Trompe-l’œil*`) altogether**! Instead, the Indian craftsman (**Śilpin**) enters contemplative yoga (**Dhyāna-mantra**) visualizing an **internal mental archetype (`Pramāṇa`)**, forging works governed by **Sādṛśya (`sympathetic spiritual correspondence of form to idea`, NOT retinal copy!)** so the beholder attains **Rasāsvādana (`twin to Brahmāsvāda`)**!',
           layer2_whyItMattersAndAnalogy:
@@ -467,6 +555,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Sri Aurobindo (`Mantra & Overmind`) & Rabindranath Tagore (`Surplus in Man`)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Rabindranath Tagore कहते हैं कि जानवरों का जीवन ’ज़्यादातर ज़रूरत (Must)’ में बँधा है — जैसे भेड़िया भूख मिटाने के लिए शिकार करता है। लेकिन इंसान पेट भरने के बाद भी चाँदनी में कविता या संगीत रचता है — यही ’Surplus in Man’ (जरूरत से ऊपर बहता रचनात्मक आनंद) कला है, जो सूखे तथ्यों (Tathya) से ऊपर उठकर जीते-जागते सत्य (Satya) को व्यक्त करती है (’Raso vai saḥ’)।',
+          simpleDeepHi:
+            'दूसरी तरफ Sri Aurobindo कविता को चेतना के विकास की सीढ़ी मानते हैं, जो साधारण बुद्धि से ऊपर उठकर ’Overmind Consciousness’ तक जाती है — जिसे वे ’The Mantra’ कहते हैं। ऐसे मंत्र-काव्य में शब्द, लय और आध्यात्मिक आनंद (Truth-Ananda) एक हो जाते हैं; इस तरह Tagore जहाँ मानव व्यक्तित्व की सार्वभौमिक आत्मीयता पर ज़ोर देते हैं, वहीं Aurobindo कविता को उच्चतर दिव्य चेतना के अवतरण का माध्यम बनाते हैं।',
           layer1_whatIsIt:
             'Inside **Seturaman’s Section III & Appendix** (`1992`), India’s two towering 20th-century poet-philosophers reinterpret classical **Rasa & Ānanda** for modern creativity: **Rabindranath Tagore** (*"The Religion of an Artist" / "What is Art?"*) defines Art cleanly as **The Response of "The Surplus in Man"** (`where human creative personality overflows biological survival needs to embrace the Infinite personally`), while **Sri Aurobindo** (*The Future Poetry* / *Letters on Poetry*) ascends through **Planes of Inspiration**, crowning **The Mantra (`rhythmic Overmind word radiating *Ananda*, *Satyam*, and *Śivam* directly`)**!',
           layer2_whyItMattersAndAnalogy:
@@ -484,6 +576,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Kapila Vatsyayan (2006): Bharata’s Nāṭyaśāstra as Organic Embodiment & Cosmic Geometry',
           tier: 'Expert',
+          simpleBasicsHi:
+            'पश्चिमी दर्शन अक्सर मन (ऊँचा तर्क) और शरीर (नीचा मांस) को दो अलग टुकड़ों में बाँटता है, लेकिन Kapila Vatsyayan (2006) दिखाती हैं कि Bharata के Nāṭyaśāstra में ऐसी कोई दरार कभी थी ही नहीं! Bharata वैदिक दृष्टिकोण से ब्रह्मांड (Brahmāṇḍa) और मानव शरीर (Piṇḍāṇḍa) को एक-दूसरे का आईना मानते हैं, जहाँ नाटक का मंच एक पवित्र Maṇḍala (ज्यामितीय ब्रह्मांड) होता है और नर्तक की साँस, आँखें, हाथ व रीढ़ की हड्डी मिलकर जीवंत विचार रचती हैं।',
+          simpleDeepHi:
+            'Vatsyayan तीन बड़ी बातें स्पष्ट करती हैं: (1) भारतीय कलाएँ (चित्रकला का Citrasūtra, मूर्तिकला, वास्तु, संगीत और काव्य) अलग-अलग द्वीप नहीं बल्कि एक ही साँचे की विभिन्न अभिव्यक्तियाँ हैं; (2) Abhinaya के ज़रिए शरीर खुद चेतना का वाहक (somatic embodiment) है; और (3) केंद्र (bindu/stasis) और परिधि की गति के माध्यम से Nāṭyaśāstra ब्रह्मांडीय लय (Ṛta) को मानव अनुभव में साकार करता है।',
           layer1_whatIsIt:
             'In *Bharata: The Nāṭyaśāstra* (`Sahitya Akademi 2006, Introduction`), renowned scholar–dancer **Kapila Vatsyayan** liberates *Nāṭyaśāstra* cleanly from narrow `"textbook drama notes"` into a **unified macro-theory of embodied Indian civilization**: demonstrating how Bharata translates Vedic **Brahman–Puruṣa organic cosmology (`Brahmāṇḍa–Piṇḍāṇḍa` mirror)** straight into the actor’s **live dancing geometry (`Trika, Bhaṅgas, Cārīs, Mudrās, Rasas`), temple architecture (*Vāstupuruṣa-maṇḍala*), and musical *tāla***, unifying **sense, body, space, and spirit (`zero Cartesian mind–body split!`)**!',
           layer2_whyItMattersAndAnalogy:
@@ -588,6 +684,8 @@ const suite: CourseStudySuite = {
         'Stages a rigorous cross-cultural dialogue uniting Western aesthetics (**Gordon Graham 2005**, *The Philosophy of Arts*, pp. 3–73; **Immanuel Kant 2008**, *Critique of Judgment*, pp. 14–27; **Rachel Zuckert 2003**, *"Awe or Envy: Herder contra Kant on the Sublime"*, pp. 217–232) directly with Indian metaphysics of **Abhinavagupta’s Aesthetic–Mystical Convergence** (**K. C. Pandey 1950**, Ch. I & X; **Raniero Gnoli 1968**, *The Aesthetic Experience According to Abhinavagupta*, pp. 1–78).',
       simpleIntro:
         'In our final unit, Indian and Western philosophies of art sit down at the same table to tackle the deepest mystery of all: what kind of truth or transcendence does great art unlock? Gordon Graham surveys Western theories from ancient imitation to personal expression, while Immanuel Kant defines pure aesthetic judgment as disinterested delight—loving a sunset or rose purely for its beauty, with zero urge to own or eat it. Rachel Zuckert follows Johann Herder’s spirited pushback against Kant’s idea of the sublime. Finally, Raniero Gnoli and K. C. Pandey reveal Abhinavagupta’s stunning climax: aesthetic wonder (camatkāra) acts like a shimmering sibling of mystical realization.',
+      simpleIntroHi:
+        'आखिरी unit में भारतीय और पश्चिमी कला-दर्शन एक ही मेज़ पर बैठकर सबसे गहरे रहस्य पर बात करते हैं: महान कला आखिर किस तरह का सत्य या अतींद्रिय अनुभव खोलती है? Gordon Graham नकल से लेकर भावनात्मक अभिव्यक्ति तक पश्चिमी सिद्धांतों की जांच करते हैं, जबकि Immanuel Kant शुद्ध सौंदर्य को ’disinterested delight’ (बिना किसी स्वार्थ या पाने की लालसा के मिलने वाला आनंद) कहते हैं। Rachel Zuckert दिखाती हैं कि कैसे Herder ने Kant के ’sublime’ (विराट भव्यता) के विचार को चुनौती दी। अंत में Raniero Gnoli और K. C. Pandey Abhinavagupta के शिखर तक ले जाते हैं: जहाँ कला का चमत्कार (Camatkāra) दिव्य ब्रह्मानंद के सगे भाई जैसा अनुभव बन जाता है।',
       readingGuides: [
         {
           citation: 'Gordon Graham, The Philosophy of the Arts (pp. 3–73, 2005)',
@@ -595,6 +693,10 @@ const suite: CourseStudySuite = {
             'Graham asks a deceptively simple question: why do we care so deeply about paintings, symphonies, and novels? Walking clearly through Western answers—does art just feel pleasant, imitate the world, or vent an artist’s personal feelings?—he finds each partial answer wanting, paving the way for art as deepening human understanding.',
           deepInsight:
             'Graham critically evaluates Western normative theories of art—hedonism, expressivism (Collingwood/Tolstoy), representation, and formalism—exposing why reducing art to sensory pleasure or emotional catharsis fails to account for cognitive depth, preparing his cognitivist synthesis connecting aesthetic form with imaginative illumination of human experience.',
+          simpleTakeawayHi:
+            'Graham एक सीधा पर गहरा सवाल पूछते हैं: हमें पेंटिंग्स, सिम्फनी और उपन्यासों की इतनी परवाह क्यों होती है? वे पश्चिमी जवाबों को एक-एक कर परखते हैं — क्या कला सिर्फ अच्छा महसूस कराती है, दुनिया की नकल करती है या कलाकार की निजी भावनाएँ उंडेलती है? — और हर अधूरे जवाब की सीमा दिखाकर यह रास्ता बनाते हैं कि कला मानवीय समझ को गहरा करती है।',
+          deepInsightHi:
+            'Graham पश्चिमी कला-सिद्धांतों — सुखवाद (hedonism), अभिव्यक्तिवाद (Collingwood/Tolstoy), अनुकरण (representation) और रूपवाद (formalism) — का आलोचनात्मक मूल्यांकन करते हैं। वे दिखाते हैं कि कला को महज़ इंद्रिय-सुख या भावनात्मक विरेचन तक समेटना उसकी संज्ञानात्मक गहराई को नहीं समझा पाता, और यहीं से वे अपने उस संश्लेषण की भूमि तैयार करते हैं जो सौंदर्य के रूप को मानवीय अनुभव के कल्पनाशील बोध से जोड़ता है।',
         },
         {
           citation: 'Immanuel Kant, Critique of Judgment (pp. 14–27, trans. J. C. Meredith, 2008)',
@@ -602,6 +704,10 @@ const suite: CourseStudySuite = {
             'Why does calling a mountain beautiful feel different from saying you like chocolate ice cream? Kant answers that beauty is disinterested: you admire it freely without wanting to consume or possess it, and you expect anyone with clear eyes to agree—even though no scientific formula can prove beauty.',
           deepInsight:
             'In the Analytic of the Beautiful (Moments 1–4), Kant defines the judgment of taste as disinterested, universally valid without concepts, exhibiting purposiveness without a purpose, and grounded in the free, harmonious play of imagination and understanding—laying the foundation for modern Western aesthetic autonomy.',
+          simpleTakeawayHi:
+            'आखिर किसी पहाड़ को ’खूबसूरत’ कहना इस बात से अलग क्यों है कि ’मुझे चॉकलेट आइसक्रीम पसंद है’? Kant जवाब देते हैं कि सौंदर्य ’disinterested’ (स्वार्थ-रहित) होता है: आप गुलाब या सूर्यास्त की तारीफ बिना उसे खरीदने या खाने की इच्छा के करते हैं, और उम्मीद करते हैं कि साफ नजर वाला हर इंसान आपसे सहमत होगा — भले ही सुंदरता साबित करने का कोई वैज्ञानिक फॉर्मूला न हो।',
+          deepInsightHi:
+            'Analytic of the Beautiful (Moments 1–4) में Kant रुचि के निर्णय (judgment of taste) को स्वार्थ-रहित, अवधारणाओं के बिना सार्वभौमिक रूप से वैध, किसी उद्देश्य के बिना उद्देश्यपूर्णता (purposiveness without a purpose) दिखाने वाला, और कल्पना व समझ के मुक्त, सामंजस्यपूर्ण खेल (free play) पर आधारित बताते हैं — और यही आधुनिक पश्चिमी सौंदर्यशास्त्र की स्वायत्तता की नींव रखता है।',
         },
         {
           citation: 'Rachel Zuckert, Awe or Envy: Herder contra Kant on the Sublime (2003)',
@@ -609,6 +715,10 @@ const suite: CourseStudySuite = {
             'Standing beneath a towering storm cloud, Kant thinks we feel frightened at first and then proud that human reason stands taller than raw nature. Zuckert shows how Herder strongly disagreed: that pride sounds like competitive envy, whereas true wonder comes from humbly admiring nature’s majesty as part of one living cosmos.',
           deepInsight:
             'Zuckert contrasts Kant’s transcendental account of the sublime—where sensory inadequacy awakens pride in autonomous moral reason—with Herder’s naturalistic, embodied aesthetics. Herder diagnoses Kantian sublimity as alienated antagonism toward nature, advocating instead an affective awe rooted in sympathy, scale, and continuous engagement with natural forces.',
+          simpleTakeawayHi:
+            'किसी विशाल तूफानी बादल के नीचे खड़े होने पर Kant सोचते हैं कि पहले हम डरते हैं और फिर हमें गर्व होता है कि हमारी मानवीय बुद्धि कच्ची प्रकृति से भी ऊँची है। Zuckert दिखाती हैं कि Herder ने इसका कड़ा विरोध किया: यह गर्व तो प्रकृति से जलन और होड़ जैसा लगता है, जबकि सच्चा विस्मय (awe) इसी जीवित ब्रह्मांड का हिस्सा बनकर प्रकृति की विशालता को विनम्रता से सराहने में है।',
+          deepInsightHi:
+            'Zuckert Kant के पारलौकिक (transcendental) sublime — जहाँ इंद्रियों की हार स्वायत्त नैतिक बुद्धि का गौरव जगाती है — की तुलना Herder के प्रकृतिवादी, देह-युक्त सौंदर्यशास्त्र से करती हैं। Herder Kant की भव्यता को प्रकृति के प्रति अलगाव और प्रतिद्वंद्विता का भाव मानते हैं, और इसके बजाय सहानुभूति, परिमाण और प्राकृतिक शक्तियों से निरंतर जुड़ाव पर आधारित एक आत्मीय विस्मय (awe) का समर्थन करते हैं।',
         },
         {
           citation: 'K. C. Pandey, Comparative Aesthetics Vol. II (Ch. I p. 7 & Ch. X pp. 292, 323–342, 1950)',
@@ -616,6 +726,10 @@ const suite: CourseStudySuite = {
             'Pandey brings our East–West journey to a thrilling finish by putting Abhinavagupta directly beside Kant and Western idealists. Where Western beauty often stays a calm mental judgment, Abhinavagupta traces aesthetic delight right up to the threshold of spiritual bliss—momentarily dissolving the tight wall between viewer and artwork.',
           deepInsight:
             'In Chapters I and X, Pandey aligns Kantian aesthetic disinterestedness and Hegelian spirit with Abhinavagupta’s Kashmiri Śaiva metaphysics. Reading aesthetic savor (rasāsvāda) through camatkāra (wonder) and viśrānti (repose in pure consciousness), Pandey clarifies how art achieves temporary liberation from narrow ego-agency (brahmāsvāda-sahodara) without collapsing into permanent yogic samādhi.',
+          simpleTakeawayHi:
+            'Pandey हमारी पूर्व-पश्चिम यात्रा को एक रोमांचक मोड़ पर लाते हैं, जहाँ Abhinavagupta सीधे Kant और पश्चिमी आदर्शवादियों के बगल में बैठते हैं। जहाँ पश्चिमी सौंदर्य अक्सर एक शांत मानसिक निर्णय तक रुक जाता है, वहीं Abhinavagupta कलात्मक आनंद को आध्यात्मिक आनंद की दहलीज़ तक ले जाते हैं — जो कुछ पल के लिए दर्शक और कला के बीच की तंग दीवार को घुला देता है।',
+          deepInsightHi:
+            'अध्याय I और X में Pandey Kant की निस्स्वार्थता और Hegel की चेतना को Abhinavagupta के कश्मीरी शैव दर्शन से जोड़ते हैं। Camatkāra (चमत्कार/विस्मय) और viśrānti (शुद्ध चेतना में विश्राम) के माध्यम से rasāsvāda को पढ़ते हुए Pandey स्पष्ट करते हैं कि कला कैसे स्थायी यौगिक समाधि में बदले बिना भी संकीर्ण अहं से अस्थायी मुक्ति (brahmāsvāda-sahodara) दिलाती है।',
         },
         {
           citation: 'Raniero Gnoli, The Aesthetic Experience According to Abhinavagupta (pp. 1–78, 1968)',
@@ -623,6 +737,10 @@ const suite: CourseStudySuite = {
             'Gnoli translates and unpacks Abhinavagupta’s famous pages explaining what happens inside a captivated theatergoer. Stripped of everyday worries like bills or deadlines, your consciousness opens up like clear mirror-light, tasting pure joy—an experience Abhinavagupta famously calls the twin brother of tasting divine bliss.',
           deepInsight:
             'Gnoli provides the authoritative critical edition and philosophical exposition of Abhinavagupta’s Abhinavabhāratī commentary on the rasa-sūtra. Detailing seven obstacles (vighnas) to aesthetic immersion and the phenomenology of camatkāra, Gnoli reveals how Abhinavagupta grounds artistic delight in non-dual Śaiva consciousness (saṃvit) freeing awareness from practical self-interest.',
+          simpleTakeawayHi:
+            'Gnoli Abhinavagupta के उन प्रसिद्ध पन्नों का अनुवाद और व्याख्या करते हैं जो बताते हैं कि एक मंत्रमुग्ध दर्शक के भीतर क्या घटता है। बिल चुकाने या रोज़ की चिंताओं से आज़ाद होकर आपकी चेतना एक साफ आईने के प्रकाश की तरह खुल जाती है और शुद्ध आनंद चखती है — एक ऐसा अनुभव जिसे Abhinavagupta मशहूर तौर पर दिव्य आनंद का ’सगा भाई’ कहते हैं।',
+          deepInsightHi:
+            'Gnoli Abhinavagupta की Abhinavabhāratī (रस-सूत्र की टीका) का प्रामाणिक दार्शनिक विश्लेषण प्रस्तुत करते हैं। रसानुभूति में आने वाली सात बाधाओं (vighnas) और camatkāra के अनुभव का विस्तार से वर्णन करते हुए Gnoli दिखाते हैं कि कैसे Abhinavagupta कलात्मक आनंद की जड़ें अद्वैत शैव चेतना (saṃvit) में रखते हैं, जो व्यावहारिक स्वार्थ से जागरूकता को मुक्त कर देती है।',
         },
       ],
       concepts: [
@@ -630,6 +748,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Gordon Graham (2005) & Immanuel Kant (2008): From Mimesis/Expression to Disinterested Judgment',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Gordon Graham (2005) बताते हैं कि सिर्फ ’मज़ा आना’, ’दुनिया की नकल करना’ या ’भावना उंडेलना’ कला की पूरी गहराई नहीं समझा पाते। इसके बाद Immanuel Kant (1790/2008) सौंदर्य के चार प्रसिद्ध खंभे रखते हैं: किसी जंगली गुलाब को देखकर अगर आप सोचें ’इसे ₹100 में बेच दूँगा’, तो वह सौंदर्य नहीं स्वार्थ है। असली सौंदर्य Disinterested (निस्स्वार्थ) होता है, बिना किसी नियम/परिभाषा के सबके लिए सच लगता है (Universal without concepts), उसमें बिना किसी मकसद के एक सुंदर तालमेल दिखता है (Purposiveness without purpose), और वह कल्पना व समझ का ’Free Play’ जगाता है।',
+          simpleDeepHi:
+            'हैरानी की बात है कि अठारहवीं सदी के Kant की ’निस्स्वार्थ सौंदर्य-दृष्टि’ दसवीं सदी के Abhinavagupta के ’Sādhāraṇīkaraṇa’ से बहुत मिलती है — दोनों कहते हैं कि कला का स्वाद तभी आता है जब हम ’मुझे क्या फायदा होगा’ वाले व्यावहारिक अहं को एक तरफ रख दें। फर्क इतना है कि Kant इसे ज्ञान-शक्तियों के संतुलन तक रखते हैं, जबकि भारतीय परंपरा इसे चेतना के गहरे विश्राम तक ले जाती है।',
           layer1_whatIsIt:
             'Unit 4 maps Western aesthetics’ ascent from basic theories (**Gordon Graham 2005, pp. 3–73**: testing **Representation/Imitation**, **Expressionism**, and **Normative Value**) straight onto **Immanuel Kant’s *Critique of the Power of Judgment* (`2008, pp. 14–27`)**: where **Taste (`Judgment of the Beautiful`)** rests upon **four famous paradoxical pillars**: *(1)* **Disinterested Pleasure** (`caring purely for the form itself without wanting to own, eat, or weaponize it!`), *(2)* **Universality Without Concepts** (`claiming everyone ought to agree *without* geometric rules!`), *(3)* **Purposiveness Without Purpose** (`looking effortlessly harmonious with zero practical manual!`), and *(4)* **Free Play of Imagination and Understanding**!',
           layer2_whyItMattersAndAnalogy:
@@ -647,6 +769,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Rachel Zuckert (2003): "Awe or Envy: Herder contra Kant on the Sublime"',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Rachel Zuckert (2003) ऊँचे पहाड़ों या तूफानी समंदर जैसे ’The Sublime’ (विराट भव्यता) पर Kant और उनके छात्र Herder की बड़ी टकराहट दिखाती हैं। Kant कहते हैं कि जब विशाल हिमालय या तूफान हमारे शरीर को छोटा और बेबस महसूस कराते हैं, तो अचानक हमारा ’Moral Reason’ सीना तानकर कहता है कि ’मेरी बुद्धि प्रकृति से बड़ी है!’ इसके उलट Herder कहते हैं कि यह तो प्रकृति से जलन (’Envy’) और घमंड जैसा है — असली भव्यता में हम खुद को प्रकृति से ऊपर नहीं, बल्कि उसी विशाल जीवित सृष्टि का विनम्र हिस्सा महसूस कर के विस्मित (Awe) होते हैं।',
+          simpleDeepHi:
+            'Zuckert तीन गहरे फर्क उजागर करती हैं: (1) Kant तर्क को जड़ प्रकृति के ऊपर रखते हैं, जबकि Herder इंसान को प्रकृति के साथ सजीव रिश्ते में देखते हैं; (2) Kant का मॉडल अहं-केंद्रित और द्वैतवादी है, जबकि Herder का अनुभव सहानुभूति और शरीर की गहराई से जुड़ा है — और यही Herder वाला सहानुभूतिपूर्ण ’Awe’ भारतीय सौंदर्यशास्त्र के Vismaya (अद्भुत) और Śānta-rasa के कहीं ज़्यादा करीब बैठता है।',
           layer1_whatIsIt:
             'In *"Awe or Envy: Herder contra Kant on the Sublime"* (`JAAC 2003, pp. 217–232`), **Rachel Zuckert** recovers **Johann Gottfried Herder’s** sizzling anti-Kantian critique of **The Sublime (`storms, starry infinite cosmos, towering Alps`)**: whereas **Kant (`Third Critique`)** claims terrifying Alpine peaks crush our animal senses *only so* we suddenly congratulate OUR OWN moral Reason inside as *"even superior to nature!"*, **Herder** charges Kant’s model with covert **anthropocentric egoism ("Envy" rather than humble "Awe")**, defending an **embodied, sympathetic communion (`Sublime as Relational Awe`)** closely echoing **Indian aesthetics**!',
           layer2_whyItMattersAndAnalogy:
@@ -664,6 +790,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Raniero Gnoli (1968) & K. C. Pandey (1950): Abhinavagupta’s *Camatkāra* & Metamorphosis into Mystical Experience',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Raniero Gnoli (1968) और K. C. Pandey (1950) Abhinavagupta के सबसे ऊँचे शिखर को खोलते हैं। रोज़मर्रा के जीवन (Laukika) में हम ’मैं बनाम वस्तु’ (यह चाहिए, वह नहीं चाहिए) में उलझे रहते हैं। जब कला उन सात रुकावटों (Vighnas) को हटा देती है, तो चेतना बिना किसी बाधा के खुद का शुद्ध स्वाद चखती है (Nirvighna-saṃvid-viśrānti) — इसी झिलमिलाते विस्मय को Abhinavagupta ’Camatkāra’ कहते हैं।',
+          simpleDeepHi:
+            'लेकिन ध्यान रहे: Abhinavagupta कलात्मक आनंद (Rasāsvāda) को सीधे मोक्ष या Brahmāsvāda के बराबर नहीं मानते, बल्कि उसे ’Brahmāsvāda-sahodara’ — यानी दिव्य आनंद का ’सगा भाई’ कहते हैं। क्यों? क्योंकि योग का मोक्ष स्थायी होता है और उसमें नाटक के भाव पूरी तरह विलीन हो जाते हैं, जबकि कला का आनंद नाटक खत्म होने तक रहता है और उसमें Vibhāva आदि के मीठे संस्कार बने रहते हैं — जो Kant के सूखे नियमवाद से कहीं अधिक जीवंत और गहरा दर्शन है।',
           layer1_whatIsIt:
             'In *The Aesthetic Experience According to Abhinavagupta* (`1968, pp. 1–78`) paired with **K. C. Pandey** (*Comparative Aesthetics Vol. II*, 1950 Ch. I p. 7 & Ch. X pp. 292, 323–342), **Abhinavagupta** reveals why **Aesthetic Experience (`Rasāsvāda / Camatkāra`)** mirrors **Mystical Realization (`Brahmāsvāda` / Kashmiri Śaiva *Pratyabhijñā*)** yet stops subtly right at the threshold: **removing egoistic obstacles (`Vighnas`) dissolves finite duality temporarily into non-conceptual self-luminous bliss (*Saṃvid-viśrānti*), making Art the *"Twin Brother of Mystic Liberation" (`Brahmāsvāda-sahodara`)**—never total permanent *Mokṣa* because latent emotional seeds (*Vāsanās*) remain gently illuminated inside Art!',
           layer2_whyItMattersAndAnalogy:

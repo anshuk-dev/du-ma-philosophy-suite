@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Have you ever wondered why your mind keeps replaying an old embarrassment, or whether your smartphone has quietly become part of your memory? Philosophy of Psychology brings ancient Indian traditions and modern Western mind-science into one honest conversation about how human minds actually work. First, you look closely at Buddhist and Yoga accounts of why thoughts spiral and how mental habits shape suffering. Next, you ask what makes Indian psychology distinct, looking at layered models of body, mind, and awareness alongside modern Indian scholarship. Then you meet Carl Jung, who bridged Eastern symbolism with depth psychology through the idea of a shared unconscious. Finally, you leap into twenty-first-century debates on embodied cognition, extended minds, and whether artificial intelligence could ever feel conscious.',
+    simpleOverviewHi:
+      'क्या आपने कभी सोचा है कि हमारा मन किसी पुरानी शर्मिंदगी को बार-बार क्यों दोहराता रहता है, या क्या आपका smartphone चुपचाप आपकी याददाश्त का हिस्सा बन चुका है? Philosophy of Psychology प्राचीन भारतीय परंपराओं और आधुनिक पश्चिमी mind-science को एक सीधी बातचीत में आमने-सामने लाती है ताकि हम समझ सकें कि मन असल में काम कैसे करता है। सबसे पहले आप Buddhist और Yoga दृष्टिकोण से देखते हैं कि विचार क्यों भटकते हैं और मानसिक आदतें दुख कैसे पैदा करती हैं। फिर आप भारतीय मनोविज्ञान की खास पहचान को समझते हैं—जहां शरीर, मन और चेतना की परतों को आधुनिक भारतीय विद्वानों के साथ पढ़ा जाता है। इसके बाद आप Carl Jung से मिलते हैं जिन्होंने collective unconscious के जरिए पूर्वी प्रतीकों और गहराई के मनोविज्ञान को जोड़ा, और अंत में 21वीं सदी की embodied cognition, extended mind और AI consciousness जैसी ताजा बहसों में उतरते हैं।',
     whatIsIt:
       '**Philosophy of Psychology (`DU DSE 71`, 4 Credits, New in NEP 2025–26)** is an ambitious cross-cultural investigation into **what the mind is, how emotions and subconscious habit-energies govern thought and suffering, whether consciousness transcends the individual ego and physical body, and whether mind can extend into notebooks or emerge inside silicon AI**. Rather than treating psychology exclusively as third-person laboratory behaviorism, the syllabus places **classical Yoga and early Buddhist mental therapeutics** (`Kāma Sutta`, `Vitakkasaṇṭhāna Sutta`, Patañjali’s `Yogasūtra`) in direct conversation with **systematic Indian Psychology** (`Jadunath Sinha 1961`, `Rao & Paranjpe 2023`), **C. G. Jung’s depth-psychological bridge between Kundalini Yoga and the Collective Unconscious**, and **21st-century 4E Cognition and AI Consciousness debates** (`Clark & Chalmers 1998`, `David Chalmers 2012`). Note on official syllabus PDF: the Sem IV NEP 2026 table cell contains a clerical typo (`DSE 56`) for this course; the canonical catalog identifier is **DSE 71**.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Investigates mental modifications (`citta-vṛtti`), latent karmic formations (`saṃskāra`), habit-energies (`vāsanā`), the psychological anatomy of suffering (`duḥkha`), and practical contemplative regulation across Patañjali’s *Yogasūtra* (Part 1), the *Kāma Sutta* (*Sutta Nipāta* 4.1), and the *Vitakkasaṇṭhāna Sutta* (*Majjhima Nikāya* 20).',
       simpleIntro:
         'When an unwelcome thought or craving grabs your attention, fighting it head-on often makes it louder. This unit explores how early Buddhist texts and Patañjali’s Yoga psychology map out the restless mind and offer practical ways to quiet it. You learn what the Sanskrit terms citta-vṛtti (the swirling fluctuations of awareness) and saṃskāra (deeply grooved mental habits) mean in everyday life. From practical strategies for replacing anxious thoughts with calmer ones to disciplined meditation, these texts treat psychology not just as theory, but as daily mental hygiene.',
+      simpleIntroHi:
+        'जब कोई बेकार का विचार या तीव्र लालसा आपका ध्यान जकड़ लेती है, तो उससे सीधे लड़ने पर वह अक्सर और जोर से उभरती है। यह unit दिखाती है कि शुरुआती Buddhist ग्रंथ और Patañjali का Yoga मनोविज्ञान हमारे बेचैन मन का नक्शा कैसे बनाते हैं और उसे शांत करने के व्यावहारिक तरीके कैसे देते हैं। आप संस्कृत और पाली के शब्दों जैसे citta-vṛtti (चेतना में उठने वाली लहरें) और saṃskāra (मन में गहरी जमी आदतों की लकीरें) का रोजमर्रा की जिंदगी में मतलब समझते हैं। गलत विचारों को शांत विचारों से बदलने की तरकीबों से लेकर नियमित ध्यान तक, ये ग्रंथ मनोविज्ञान को सिर्फ सिद्धांत नहीं बल्कि मन की रोजमर्रा की साफ-सफाई (mental hygiene) मानते हैं।',
       readingGuides: [
         {
           citation: 'Kāma Sutta (Suttanipāta 4.1) — The Discourse on Sensuality',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Chasing every sensory pleasure promises satisfaction, yet often leaves us more restless than before—like scratching an itch that only grows sharper. This short Buddhist poem shows how clinging to pleasant sights, sounds, and comforts sets up avoidable frustration, and how letting go restores inner steadiness.',
           deepInsight:
             'The Kāma Sutta links affective craving (kāma-taṇhā) directly to existential vulnerability (duḥkha). Rather than condemning joy itself, it diagnoses the cognitive distortion that equates transient sensory objects with lasting security, grounding early Buddhist therapeutic ethics in attentional discipline.',
+          simpleTakeawayHi:
+            'हर इंद्रिय सुख के पीछे भागना हमें संतोष का वादा तो करता है, लेकिन अक्सर पहले से ज्यादा बेचैन छोड़ जाता है—बिल्कुल उस खुजली की तरह जिसे खुजलाने पर वह और तेज हो जाती है। यह छोटा सा Buddhist गीत दिखाता है कि दिखने-सुनने की क्षणिक चीजों से चिपकने से बेवजह की निराशा पैदा होती है, और थोड़ा छोड़ देने से अंदरूनी स्थिरता वापस आती है।',
+          deepInsightHi:
+            'Kāma Sutta (Suttanipāta 4.1) इंद्रिय-लालसा (kāma-taṇhā) को सीधे अस्तित्व की नाजुकता और असंतोष (duḥkha) से जोड़ता है। यह आनंद लेने की बुराई करने के बजाय उस cognitive भूल को पकड़ता है जो अस्थायी चीजों में स्थायी सुरक्षा ढूंढती है, और इस तरह शुरुआती Buddhist चिकित्सा को ध्यान के अनुशासन (attentional discipline) पर टिकाता है।',
         },
         {
           citation: 'Vitakkasaṇṭhāna Sutta (Majjhima Nikāya 20) — The Stilling of Thoughts',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Everyone gets stuck in negative thought loops. Here the Buddha gives five practical mental tools—like swapping a toxic thought for a healthy one, examining its consequences, ignoring it, tracing its cause, or simply firming up your resolve—just like replacing a rotten wooden peg with a sturdy new one.',
           deepInsight:
             'MN 20 anticipates modern cognitive-behavioral self-regulation by framing unwholesome cognitions (akusala-vitakka) as modifiable mental events rather than fixed identity traits. Its graduated five-step protocol moves from semantic substitution and attentional redirection to somatic inhibition, illustrating Buddhist metacognitive therapy.',
+          simpleTakeawayHi:
+            'हर कोई कभी न कभी नकारात्मक विचारों के चक्कर में फंस जाता है। यहां Buddha मन को संभालने के पांच व्यावहारिक तरीके बताते हैं—जैसे किसी खराब विचार की जगह अच्छा विचार लाना, उसके नुकसान देखना, उसे अनदेखा करना, उसकी जड़ ढूंढना, या पक्का इरादा करना—ठीक वैसे ही जैसे बढ़ई एक सड़ी हुई लकड़ी की खूंटी को ठोककर नई मजबूत खूंटी से बदल देता है।',
+          deepInsightHi:
+            'Vitakkasaṇṭhāna Sutta (MN 20) आज की cognitive-behavioral self-regulation की पहले से झलक देता है, क्योंकि यह अकुशल विचारों (akusala-vitakka) को इंसान की पक्की पहचान नहीं बल्कि बदली जा सकने वाली मानसिक घटनाएं मानता है। इसका पांच-चरणीय तरीका अर्थ बदलने (semantic substitution) और ध्यान मोड़ने से लेकर शारीरिक और मानसिक संयम तक जाता है, जो Buddhist metacognitive therapy का बेहतरीन उदाहरण है।',
         },
         {
           citation: 'Patañjali’s Yogasūtra, Part 1 (Samādhi Pāda)',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'Patañjali defines yoga right at the start as calming the constant ripples of the mind (citta-vṛtti-nirodha). Imagine a muddy pond: only when the ripples settle can you see clearly to the bottom. Part 1 maps five everyday mental modes—from accurate knowing to daydreaming and sleep—and explains how steady practice and non-attachment bring clarity.',
           deepInsight:
             'In Sāṃkhya-Yoga dualism, citta is material subtle-nature (prakṛti) illuminated by pure witnessing consciousness (puruṣa). Restraining the five vṛttis via abhyāsa (sustained practice) and vairāgya (dispassion) prevents the seer from misidentifying with mental fluctuations, culminating in objectless absorption (asaṃprajñāta-samādhi).',
+          simpleTakeawayHi:
+            'Patañjali शुरुआत में ही yoga की परिभाषा देते हैं कि यह मन की लगातार उठती लहरों को शांत करना है (citta-vṛtti-nirodha)। सोचिए एक गंदे तालाब के बारे में: जब तक पानी में लहरें उठती रहेंगी, आप तलहटी नहीं देख सकते, लेकिन पानी थमते ही सब साफ दिखता है। Part 1 मन के पांच रोजमर्रा के तरीकों—सही जानकारी से लेकर कल्पना और नींद तक—का नक्शा बनाता है और बताता है कि लगातार अभ्यास व अनासक्ति से स्पष्टता कैसे आती है।',
+          deepInsightHi:
+            'Sāṃkhya-Yoga द्वैतवाद में citta सूक्ष्म प्रकृति (prakṛti) का हिस्सा है जिसे शुद्ध साक्षी चेतना (puruṣa) प्रकाशित करती है। Abhyāsa (लगातार अभ्यास) और vairāgya (वैराग्य) के जरिए इन पांच vṛttis को रोकने से दृष्टा खुद को मन की लहरों से जोड़कर भ्रमित होना बंद कर देता है, और अंत में बिना किसी विषय के गहरी समाधि (asaṃprajñāta-samādhi) तक पहुंचता है।',
         },
       ],
       concepts: [
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Patañjali’s Citta-vṛtti-nirodha & Fivefold Mental Modifications (Yogasūtra Part 1)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Yogasūtra के पहले भाग (Samādhipāda) के शुरुआती सूत्रों में Patañjali yoga की मनोवैज्ञानिक परिभाषा देते हैं: yogaś citta-vṛtti-nirodhaḥ (YS 1.2)—यानी मन के क्षेत्र (citta) में उठने वाली हलचलों (vṛttis) को शांत करना या थाम लेना। सोचिए आप पहाड़ की एक साफ झील के नीचे पड़ा चिकना पत्थर देखना चाहते हैं; जब तक हवा से पानी की सतह पर लहरें उठती रहेंगी, नीचे का पत्थर टूटा और हिलता हुआ दिखेगा, भले ही पत्थर खुद अपनी जगह से न हिला हो। जब ये मानसिक लहरें शांत होती हैं, तब शुद्ध साक्षी चेतना (draṣṭṛ / Puruṣa) अपने असली शांत रूप में ठहर जाती है।',
+          simpleDeepHi:
+            'YS 1.5–1.11 में Patañjali सभी मानसिक क्रियाओं को पांच प्रकार की vṛttis में बांटते हैं: pramāṇa (सही ज्ञान), viparyaya (गलतफहमी), vikalpa (शब्द-आधारित कल्पना), nidrā (गहरी नींद), और smṛti (याददाश्त)—इनमें से हर एक kliṣṭa (दुख बढ़ाने वाली) या akliṣṭa (मुक्ति में सहायक) हो सकती है। इन्हें शांत करने के दो मुख्य साधन हैं: abhyāsa (लगातार स्थिर अभ्यास) और vairāgya (इच्छाओं से वैराग्य)। इसके जरिए साधक पहले वस्तु-आधारित samprajñāta samādhi और फिर गहरी, बिना किसी आलंबन वाली asamprajñāta samādhi की अवस्था तक पहुंचता है।',
           layer1_whatIsIt:
             'In the opening sūtras of *Yogasūtra* Part 1 (*Samādhipāda*), **Patañjali** defines yoga psychologically as **`yogaś citta-vṛtti-nirodhaḥ`** (*YS* 1.2): **“Yoga is the cessation (stilling/restraint) of the modifications (`vṛtti`s) of the mind-field (`citta`).”** When these restless mental ripples calm down, pure witnessing consciousness (*draṣṭṛ* / *Puruṣa*) rests in its own authentic nature (`svarūpe ’vasthānam`, *YS* 1.3); otherwise, it misidentifies itself with the ever-changing mental waves (`vṛtti-sārūpyam itaratra`, *YS* 1.4).',
           layer2_whyItMattersAndAnalogy:
@@ -107,6 +127,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Buddhist Saṃskāra, Vāsanā, and the Psychological Anatomy of Duḥkha',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Buddhist मनोविज्ञान में duḥkha (पाली में dukkha) का मतलब सिर्फ शारीरिक दर्द नहीं है, बल्कि यह अस्थायी चीजों को कसकर पकड़ने से पैदा होने वाली अंदरूनी बेचैनी और अधूरापन है। सोचिए एक पुराने मिट्टी के घड़े के बारे में जिसमें सालों तक तेज मसाले रखे रहे—चाहे आप उसे कितना भी रगड़कर खाली कर लें, उसकी दीवारों में मसालों की महक रची रहती है; बस यही बची हुई महक या आदत की ऊर्जा vāsanā है। वहीं जब भी आप कोई इरादतन काम या सोच दोहराते हैं, तो वह मन में एक नया गहरा खांचा बनाती है, जिसे saṃskāra कहते हैं—और यही दोनों मिलकर हमें duḥkha में फंसाए रखते हैं।',
+          simpleDeepHi:
+            'इस पूरे तंत्र को तीन तरह के duḥkha से जोड़ा जाता है: (1) सीधा कष्ट (duḥkha-duḥkhatā), (2) सुख के बदलने और खत्म होने का दुख (vipariṇāma-duḥkhatā—जैसा Kāma Sutta Sn 4.1 में दिखाया गया है), और (3) हर अनुभव में छिपी अस्थिरता का सूक्ष्म बोझ (saṃskāra-duḥkhatā)। इंद्रिय-सुख (kāma) के पीछे भागने से कर्म की ये लकीरें (saṃskāra) और गहरी होती जाती हैं और मन में पिछली आदतों की सुगंध (vāsanā) जमा होती रहती है, जिससे हम बिना सोचे पुरानी प्रतिक्रियाएं दोहराते रहते हैं।',
           layer1_whatIsIt:
             'In Buddhist psychology, **`duḥkha`** (Pāli *dukkha*) is far deeper than physical pain: it denotes the **pervasive psychological unsatisfactoriness, restlessness, and vulnerability** built into grasping after impermanent experiences. What keeps humans locked inside *duḥkha*? Two interlocking subliminal mechanisms: **`saṃskāra`s** (Pāli *saṅkhāra*s: active volitional formations and conditioned mental imprints) and **`vāsanā`s** (“perfumings” or deep-seated **habit-energies** sedimented by repeated thoughts and desires).',
           layer2_whyItMattersAndAnalogy:
@@ -124,6 +148,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Cognitive Self-Regulation in the Vitakkasaṇṭhāna Sutta (MN 20) & Kāma Sutta (Sn 4.1)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Vitakkasaṇṭhāna Sutta (Majjhima Nikāya 20) विश्व दर्शन में मन में बार-बार आने वाले बुरे विचारों (akusala vitakka—जो लालच lobha, नफरत dosa और मोह moha से पैदा होते हैं) को शांत करने की एक बेहद साफ और व्यावहारिक गाइड है। आपने देखा होगा कि अगर कोई आपसे कहे "गुलाबी हाथी के बारे में मत सोचो," तो सीधी ताकत लगाने पर वही विचार और ज्यादा चिपक जाता है। इसलिए Buddha बिना अंधा जोर लगाए, कोमल और क्रमबद्ध तरीके से ध्यान बदलने के पांच आसान कदम बताते हैं जो Kāma Sutta (Sn 4.1) की समझ को सीधे अभ्यास में बदलते हैं।',
+          simpleDeepHi:
+            'MN 20 के ये पांच क्रमबद्ध कदम अपनी मशहूर उपमाओं के साथ आते हैं: (1) बुरे विचार की जगह उससे उल्टा अच्छा विषय (aññaṃ nimittaṃ) लाना, जैसे सड़ी खूंटी को नई खूंटी से निकालना; (2) उस विचार के नुकसान (ādīnava) पर गौर करना, जैसे गले में बंधे मरे सांप से घिन करके फेंक देना; (3) उस विचार पर ध्यान न देना (asati), जैसे आंखें बंद कर लेना; (4) विचार की जड़ और ऊर्जा को धीरे-धीरे शांत करना (vitakkasaṅkhārasanṭhāna), जैसे दौड़ने से चलने, खड़े होने, बैठने और लेटने पर आना; और आखिरी उपाय के तौर पर (5) दांत पीसकर मजबूत इच्छाशक्ति से मन को काबू करना, जैसे एक पहलवान कमजोर आदमी को दबा देता है।',
           layer1_whatIsIt:
             'The ***Vitakkasaṇṭhāna Sutta* (*Majjhima Nikāya* 20)**—literally “The Discourse on the Stilling/Settling of Thoughts”—offers one of world philosophy’s clearest **graded cognitive-behavioral manuals** for dismantling intrusive, unwholesome thoughts (*akusala vitakka*) rooted in greed (*lobha*), hatred (*dosa*), and delusion (*moha*). Complementing the diagnosis of passion in the ***Kāma Sutta* (*Sn* 4.1)**, *MN* 20 prescribes **five escalating attentional strategies** until a practitioner becomes “master of the pathways of thought” (*vasī vitakkapariyāyapathesu*).',
           layer2_whyItMattersAndAnalogy:
@@ -228,6 +256,8 @@ const suite: CourseStudySuite = {
         'Examines the multi-layered Indian model of embodiment and Self (gross, subtle, causal, and spiritual) alongside the distinctive subject matter, consciousness-centered ontology, and first-person experiential methodology articulated by **Jadunath Sinha (1961)** and **K. Ramakrishna Rao & Anand C. Paranjpe (2023)**.',
       simpleIntro:
         'Standard psychology textbooks mostly study lab behavior and brain scans, often treating consciousness as a mere byproduct of neurons. This unit asks a refreshing question: what happens if we treat inner lived awareness as primary, rather than secondary? Indian thinkers describe the person like nested layers—from the physical body you feed, to breath, emotion, intellect, and a calm witness within (the kośas, or sheaths). Reading Jadunath Sinha alongside Rao and Paranjpe, you see how Indian psychology combines rigorous inner observation with ethical transformation.',
+      simpleIntroHi:
+        'आमतौर पर psychology की किताबें ज्यादातर lab व्यवहार और brain scans का अध्ययन करती हैं, और अक्सर consciousness को सिर्फ दिमाग के neurons का एक नतीजा मान लेती हैं। यह unit एक ताजा सवाल उठाती है: क्या हो अगर हम अपने अंदर के जीवित अनुभव (inner lived awareness) को बाद की चीज नहीं, बल्कि सबसे बुनियादी सच मान लें? भारतीय विचारक इंसान को कई परतों वाला मानते हैं—उस भौतिक शरीर से जिसे आप खाना खिलाते हैं, सांस, भावना, बुद्धि और अंदर बैठे एक शांत साक्षी तक (जिन्हें kośas या sheaths कहा जाता है)। Jadunath Sinha के साथ Rao और Paranjpe को पढ़ते हुए आप देखते हैं कि भारतीय मनोविज्ञान कैसे गहरे आत्म-निरीक्षण को नैतिक बदलाव से जोड़ता है।',
       readingGuides: [
         {
           citation: 'Jadunath Sinha (1961), Indian Psychology, Vol. 2, Ch. 1',
@@ -235,6 +265,10 @@ const suite: CourseStudySuite = {
             'Jadunath Sinha shows that classical Indian thinkers did not separate psychology from philosophy or spirituality. Using everyday introspection and careful reasoning, they mapped emotions, attention, memory, and will in rich detail—treating the mind as something you can train and purify, not merely dissect in a laboratory.',
           deepInsight:
             'Sinha systematically reconstructs classical Indian theories of emotion (bhāva, rasa), volition, and affective pathology across Nyāya, Vedānta, Sāṃkhya, and Buddhism. He highlights how Indian systems bridge descriptive phenomenology with normative soteriology, avoiding the strict fact–value divide of early twentieth-century Western behaviorism.',
+          simpleTakeawayHi:
+            'Jadunath Sinha दिखाते हैं कि प्राचीन भारतीय विचारकों ने मनोविज्ञान को दर्शन या आध्यात्मिकता से अलग नहीं काटा था। रोजमर्रा के आत्म-निरीक्षण और सटीक तर्क के सहारे उन्होंने भावनाओं, ध्यान, याददाश्त और इच्छाशक्ति का बारीक नक्शा बनाया—और मन को कोई ऐसी चीज नहीं माना जिसे सिर्फ lab में काटा-छांटा जाए, बल्कि ऐसा माना जिसे प्रशिक्षित और शुद्ध किया जा सकता है।',
+          deepInsightHi:
+            'Sinha ने Nyāya, Vedānta, Sāṃkhya और Buddhism में मौजूद भावना (bhāva, rasa), इच्छा और मानसिक विकारों के सिद्धांतों को व्यवस्थित रूप से सामने रखा। वे स्पष्ट करते हैं कि भारतीय परंपराएं मन के सटीक वर्णन (descriptive phenomenology) को जीवन के मुक्ति-लक्ष्य (normative soteriology) से जोड़ती हैं, और इस तरह 20वीं सदी के शुरुआती पश्चिमी behaviorism वाले "तथ्य बनाम मूल्य" के कड़े बंटवारे से बचती हैं।',
         },
         {
           citation: 'Rao & Paranjpe (2023), Scope, Substance, and Methods of Study (Ch. 1)',
@@ -242,6 +276,10 @@ const suite: CourseStudySuite = {
             'Rao and Paranjpe explain why copying Western lab methods alone misses much of human experience. Think of studying music only by measuring sound waves while ignoring how a song moves you. They lay out Indian psychology’s first-person methods—like disciplined introspection and meditation—alongside third-person science.',
           deepInsight:
             'The authors articulate an indigenous psychological paradigm centered on consciousness-as-such (cit) rather than brain-reduced cognition. By distinguishing transpersonal witness awareness from egoic mind (manas/ahaṃkāra), they argue for methodological pluralism combining phenomenological discipline, hermeneutics of classical texts, and empirical verification.',
+          simpleTakeawayHi:
+            'Rao और Paranjpe समझाते हैं कि सिर्फ पश्चिमी lab के तरीके अपनाने से मानवीय अनुभव का बड़ा हिस्सा छूट जाता है। सोचिए कोई व्यक्ति सिर्फ sound waves नापकर संगीत को समझने की कोशिश करे और यह भूल जाए कि गाना सुनकर दिल को कैसा लगता है। वे तीसरे व्यक्ति के विज्ञान (third-person science) के साथ-साथ भारतीय मनोविज्ञान के पहले व्यक्ति के तरीकों (first-person methods)—जैसे अनुशासित आत्म-निरीक्षण और ध्यान—को सामने रखते हैं।',
+          deepInsightHi:
+            'लेखक एक ऐसे स्वदेशी मनोवैज्ञानिक दृष्टिकोण को पेश करते हैं जिसके केंद्र में दिमाग से घटाई गई सोच नहीं, बल्कि शुद्ध चेतना (cit) है। वे अहं से जुड़े मन (manas/ahaṃkāra) और उससे परे साक्षी चेतना के बीच फर्क करके ऐसे methodological pluralism की वकालत करते हैं जिसमें ध्यान-साधना, प्राचीन ग्रंथों की व्याख्या और वैज्ञानिक जांच साथ चलते हैं।',
         },
       ],
       concepts: [
@@ -249,6 +287,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Different Bodies & Self: Gross, Subtle, Causal, and Spiritual (Śarīra-traya & Kośas)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'जहां आधुनिक भौतिकवादी मनोविज्ञान इंसान को सिर्फ एक भौतिक शरीर और दिमाग मानता है, वहीं प्राचीन भारतीय मनोविज्ञान इंसान को तीन आपस में जुड़े शरीरों (śarīra-traya)—Gross (sthūla), Subtle (sūkṣma) और Causal (kāraṇa)—के रूप में देखता है, जिन्हें एक शुद्ध Spiritual Self (Ātman / Puruṣa) प्रकाशित करता है। इसे एक के अंदर एक रखी Russian dolls या तीन अलग-अलग lampshades से गुजरती रोशनी की तरह समझिए: सबसे बाहर मिट्टी का मोटा घड़ा (भौतिक शरीर), उसके अंदर रंगीन शीशा (सांस, विचार, सपने और आदतें), और सबसे अंदर बारीक बिना तराशा ढांचा—जिसे भीतर का दिया (चेतना) रोशन करता है।',
+          simpleDeepHi:
+            'Rao और Paranjpe (2023) के अनुसार ये तीन शरीर पांच कोशों (Pañca-kośa) से सीधे जुड़े हैं: (1) Sthūla-śarīra (अन्नमय कोश) पांच भौतिक तत्वों से बना है और जागृत अवस्था (jāgrat) से जुड़ा है; (2) Sūkṣma-śarīra में प्राणमय, मनोमय और विज्ञानमय कोश आते हैं जो सूक्ष्म ऊर्जा, मन, बुद्धि और सपनों (svapna) को संभालते हैं; (3) Kāraṇa-śarīra (आनंदमय कोश) गहरी नींद (suṣupti) और छिपे हुए कर्म-बीजों का आधार है। इन सबसे परे शुद्ध साक्षी Ātman या Turīya अवस्था है जो इन सब अनुभवों को जानती है।',
           layer1_whatIsIt:
             'Whereas modern materialist psychology typically treats the human person as a single physical brain/body plus its neural outputs, classical Indian psychology maps human existence across **three nested bodies (*śarīra-traya*)**—**Gross (`sthūla`), Subtle (`sūkṣma`), and Causal (`kāraṇa`)**—transcended and illuminated by the **Spiritual Self (`Ātman` / `Puruṣa`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -266,6 +308,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Rao & Paranjpe (2023): Scope, Substance, and Methods of Indian Psychology',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Psychology in the Indian Tradition (2023, Ch. 1) में K. Ramakrishna Rao और Anand C. Paranjpe साफ करते हैं कि Indian Psychology (IP) कोई "सिर्फ भारतीय लोगों का स्थानीय लोक-मनोविज्ञान" नहीं है, बल्कि प्राचीन भारतीय चिंतन में जमी एक सार्वभौमिक विज्ञान-धारा है। सौ साल से ज्यादा समय तक पश्चिमी मनोविज्ञान ने खुद को 19वीं सदी की physics की नकल पर ढाला कि जो lab या fMRI में नपे, बस वही सच है—जो ऐसा ही है जैसे कोई खगोलशास्त्री सिर्फ कांच के रंग की वजह से दूरबीन के लेंस ही फेंक दे। इसके बजाय IP अंदर की चेतना को प्राथमिक मानकर मन की पूरी पड़ताल करता है।',
+          simpleDeepHi:
+            'Rao और Paranjpe (2023) के तीन मुख्य स्तंभ हैं: (1) Scope—यह सिर्फ बाहरी व्यवहार या जागने की अवस्था (jāgrat) तक नहीं रुकता, बल्कि स्वप्न (svapna), सुषुप्ति (suṣupti) और आध्यात्मिक चेतना (turīya) व जीवन के रूपांतरण को भी समेटता है; (2) Substance—शुद्ध चेतना (cit) को सूक्ष्म मन या अंतःकरण (antaḥkaraṇa: manas, buddhi, ahaṃkāra) से अलग करके देखा जाता है; और (3) Method—बाहरी जांच के साथ-साथ प्रशिक्षित first-person sādhana और आत्म-निरीक्षण को वैज्ञानिक प्रमाण का हिस्सा बनाया जाता है।',
           layer1_whatIsIt:
             'In Chapter 1 (*“Scope, Substance and Methods of Study”*) of *Psychology in the Indian Tradition* (`2023`), **K. Ramakrishna Rao and Anand C. Paranjpe** define **Indian Psychology (`IP`)** not as a quaint regional folklore (“psychology of Indians”), but as a **universal, indigenous psychological science rooted in classical Indian thought**—distinguished by its **four-state scope**, **consciousness-centered substance**, and **integrative first-person plus third-person methodology**.',
           layer2_whyItMattersAndAnalogy:
@@ -283,6 +329,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Jadunath Sinha (1961) & the Distinctive Features of Indian Psychology',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अपनी किताब Indian Psychology, Vol. 2 (1961, Ch. 1) में Jadunath Sinha प्राचीन भारतीय मनोविज्ञान को आधुनिक और व्यवस्थित ढंग से दुनिया के सामने रखते हैं। अक्सर पश्चिमी किताबें दावा करती हैं कि मनोविज्ञान की शुरुआत 1879 में Wilhelm Wundt की Leipzig lab से हुई और उससे पहले भारत में सिर्फ रहस्यवाद था। Sinha (1961) इस झूठ को तोड़ते हुए दिखाते हैं कि Nyāya, Sāṃkhya-Yoga, Vedānta, Mīmāṃsā और Buddhism ने सुख-दुख (sukha/duḥkha), भावनाओं (bhāva/rasa), इच्छा (icchā), द्वेष (dveṣa) और प्रयत्न (prayatna) का बेहद सूक्ष्म विश्लेषण किया था।',
+          simpleDeepHi:
+            'Sinha (1961) और Rao & Paranjpe (2023) को साथ देखने पर भारतीय मनोविज्ञान की चार खास बातें उभरती हैं: पहला, यह ज्ञान (jñāna), भावना (icchā/bhāva) और संकल्प (prayatna) को एक एकीकृत त्रिभुज मानता है, न कि अलग-अलग टुकड़े; दूसरा, यह consciousness-first दृष्टिकोण अपनाता है; तीसरा, यह इंसान को बहु-स्तरीय शरीरों (sthūla/sūkṣma/kāraṇa) में देखता है; और चौथा, इसका मकसद सिर्फ जानकारी इकट्ठा करना नहीं बल्कि दुख से मुक्ति और नैतिक रूपांतरण (ethical transformation) लाना है।',
           layer1_whatIsIt:
             'In *Indian Psychology*, Vol. 2 (*Emotion and Will*, `1961`, Ch. 1), **Jadunath Sinha** pioneers the modern systematic reconstruction of classical Indian psychological theories—showing that *Nyāya, Sāṃkhya-Yoga, Vedānta, Mīmāṃsā, and Buddhism* developed sophisticated analyses of **pleasure/pain (`sukha/duḥkha`), emotion (`bhāva/rasa`), desire (`icchā`), aversion (`dveṣa`), and volition (`prayatna`)** long before modern European laboratories.',
           layer2_whyItMattersAndAnalogy:
@@ -387,6 +437,8 @@ const suite: CourseStudySuite = {
         'Explores the relation between individual ego-consciousness and universal transpersonal psyche through **C. G. Jung’s** seminal essays *The Concept of the Collective Unconscious* (`1959, CW Vol. 9, Part 1, pp. 42–53`) and *The Psychology of Kundalini Yoga* (`1996, Lectures 1 and 2`).',
       simpleIntro:
         'Why do people across completely different cultures dream of similar symbols—like wise elders, shadows, or rising serpents? Swiss psychiatrist Carl Jung believed our minds contain more than personal childhood memories. Beneath our private thoughts lies a deeper shared layer he called the collective unconscious, filled with recurring human patterns (archetypes). In this unit, you explore how Jung read Indian Kundalini yoga symbols as maps of psychological growth, while also warning Westerners not to blindly imitate Eastern practices without honoring their own cultural roots.',
+      simpleIntroHi:
+        'आखिर बिल्कुल अलग-अलग संस्कृतियों के लोग अपने सपनों में एक जैसे प्रतीकों—जैसे बुद्धिमान बुजुर्ग, परछाईं या ऊपर उठते सांप—को क्यों देखते हैं? Swiss मनोचिकित्सक Carl Jung का मानना था कि हमारे मन में सिर्फ बचपन की निजी यादें ही नहीं होतीं। हमारी निजी सोच के नीचे एक और गहरी, सबके साथ साझा परत है जिसे उन्होंने collective unconscious कहा, जिसमें इंसानी स्वभाव के बुनियादी पैटर्न (archetypes) भरे होते हैं। इस unit में आप देखते हैं कि Jung ने भारतीय Kundalini yoga के प्रतीकों को मानसिक विकास के नक्शे की तरह कैसे पढ़ा, और साथ ही पश्चिमी लोगों को यह चेतावनी क्यों दी कि वे अपनी सांस्कृतिक जड़ों को छोड़े बिना पूर्वी साधनाओं की अंधी नकल न करें।',
       readingGuides: [
         {
           citation: 'C. G. Jung (1996), The Psychology of Kundalini Yoga, Lectures 1–2',
@@ -394,6 +446,10 @@ const suite: CourseStudySuite = {
             'Jung treats the yoga chakras—starting with Mūlādhāra (our grounded everyday survival reality) and moving to Svādhiṣṭhāna (encountering our hidden desires and unconscious waters)—as symbols of personal growth. Rather than reading them as literal anatomy, he shows how they mirror the scary yet rewarding journey of facing your inner depths.',
           deepInsight:
             'Jung interprets Tantric cakra symbolism through analytical psychology as a developmental phenomenology of individuation. Mūlādhāra represents ego-consciousness anchored in empirical reality, while the awakening of Kuṇḍalinī and passage into Svādhiṣṭhāna signify the psyche’s perilous yet transformative integration of unconscious contents.',
+          simpleTakeawayHi:
+            'Jung योग के चक्रों को—Mūlādhāra (हमारी जमीनी रोजमर्रा की हकीकत) से शुरू होकर Svādhiṣṭhāna (जहां हम अपनी छिपी इच्छाओं और अचेतन के गहरे पानी से टकराते हैं) तक—व्यक्तिगत विकास के प्रतीकों की तरह पढ़ते हैं। उन्हें शरीर के भौतिक अंग मानने के बजाय, वे दिखाते हैं कि ये चक्र अपनी भीतरी गहराइयों का सामना करने के डरावने मगर फायदेमंद सफर को दर्शाते हैं।',
+          deepInsightHi:
+            'Jung ने Tantric चक्र प्रतीकों की व्याख्या analytical psychology के नजरिए से individuation की विकास-प्रक्रिया के रूप में की। Mūlādhāra हमारी रोजमर्रा की वास्तविकता में टिकी ego-consciousness को दिखाता है, जबकि Kuṇḍalinī का जागना और Svādhiṣṭhāna में प्रवेश करना अचेतन सामग्री को आत्मसात करने के जोखिम भरे मगर रूपांतरणकारी चरण का प्रतीक है।',
         },
         {
           citation: 'C. G. Jung (1959), The Concept of the Collective Unconscious (CW 9, Part 1)',
@@ -401,6 +457,10 @@ const suite: CourseStudySuite = {
             'Jung compares the personal unconscious to your private attic of forgotten experiences, and the collective unconscious to the shared blueprint of human nature we are all born with. Just as birds inherit the instinct to build nests, humans inherit deep mental patterns—archetypes—that shape our myths, dreams, and fears.',
           deepInsight:
             'Jung challenges Freudian reduction of the unconscious solely to repressed personal biography. Defining archetypes as inherited, contentless structural tendencies (comparable to Kantian a priori forms of psychic experience), he distinguishes the archetype-in-itself from culturally clothed archetypal images observed in comparative mythology and clinical symbolism.',
+          simpleTakeawayHi:
+            'Jung personal unconscious की तुलना आपके अपने घर की भूली हुई चीजों से भरी अटारी से करते हैं, और collective unconscious की तुलना उस साझा नक्शे से करते हैं जिसे हर इंसान जन्म से लेकर आता है। जैसे पक्षी बिना सिखाए घोंसला बनाने की प्रवृत्ति लेकर पैदा होते हैं, वैसे ही इंसान गहरे मानसिक पैटर्न—archetypes—विरासत में पाते हैं जो हमारे मिथकों, सपनों और डरों को आकार देते हैं।',
+          deepInsightHi:
+            'Jung अचेतन को सिर्फ दमित व्यक्तिगत जीवनी मानने वाली Freudian सोच को चुनौती देते हैं। वे archetypes को जन्मजात, बिना किसी भरी हुई छवि वाले संरचनात्मक ढांचों (Kant के a priori रूपों के समान) के रूप में परिभाषित करते हैं, और तुलनात्मक मिथकों व clinical सपनों में दिखने वाली सांस्कृतिक छवियों से मूल archetype-in-itself को अलग करते हैं।',
         },
       ],
       concepts: [
@@ -408,6 +468,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'C. G. Jung (1959): Personal vs. Collective Unconscious & Archetypes (CW 9.1)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'अपने लेख "The Concept of the Collective Unconscious" (1959, CW Vol. 9, Part 1) में Carl Gustav Jung तर्क देते हैं कि हमारी निजी यादों और दबी हुई भावनाओं वाले personal unconscious के नीचे मन की एक ज्यादा गहरी, जन्मजात और सार्वभौमिक परत होती है जिसे collective unconscious कहते हैं। सोचिए कि व्यक्तिगत चेतना समुद्र की सतह से बाहर निकला एक छोटा-सा द्वीप है: उसके उथले किनारे पर आपके अपने गिराए हुए सिक्के और सीपियां पड़ी हैं (Personal Unconscious), लेकिन गहराई में उतरने पर नीचे वह विशाल समुद्री चट्टान मिलती है जो पूरी दुनिया के द्वीपों को आपस में जोड़ती है। यही साझा गहराई archetypes से बनी होती है।',
+          simpleDeepHi:
+            'Freud ने अचेतन को मुख्य रूप से निजी बचपन की दबी हुई इच्छाओं का भंडार माना, लेकिन Jung (CW 9.1, pp. 42–53) जोर देते हैं कि collective unconscious व्यक्तिगत अनुभव से नहीं आता बल्कि जैविक रूप से विरासत में मिलता है। Archetypes अपने आप में कोई बनी-बनाई तस्वीर नहीं बल्कि खाली संरचनात्मक रूप (innate structural forms) हैं, जो हमारे अनुभव में आते ही मिथकों या सपनों की छवियों में ढल जाते हैं। Jung ने इसे अपने प्रसिद्ध "Solar Phallus" (सूर्य की लटकती नली से हवा निकलने वाले) मरीज के उदाहरण से साबित किया, जिसने बिना कोई प्राचीन किताब पढ़े बिल्कुल Mithraic ग्रंथ जैसा सपना देखा था।',
           layer1_whatIsIt:
             'In *“The Concept of the Collective Unconscious”* (`1959`, *Collected Works* Vol. 9, Part 1, pp. 42–53), Swiss psychiatrist **Carl Gustav Jung** argues that beneath our **personal unconscious** (repressed memories, forgotten slights, and emotional complexes acquired in one’s own biography) lies a deeper, universal, **hereditary layer of the psyche** called the **Collective Unconscious**—whose structural building blocks are **Archetypes**.',
           layer2_whyItMattersAndAnalogy:
@@ -425,6 +489,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Jung’s Psychology of Kundalini Yoga (1996, Lectures 1–2): Mūlādhāra & Svādhiṣṭhāna',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'The Psychology of Kundalini Yoga (1996, Lectures 1–2, जो 1932 के Zurich seminars पर आधारित है) में Jung Tantric चक्रों और Kuṇḍalinī को शरीर की नसों या किसी जादू-टोने के बजाय इंसान के भीतर होने वाले मानसिक विकास का एक शानदार प्रतीकात्मक नक्शा मानते हैं। सोचिए आप एक साफ-सुथरे मकान के कमरे में आराम से रह रहे हैं और उसी को पूरी दुनिया मान बैठे हैं (Mūlādhāra), लेकिन फर्श के ठीक नीचे एक भारी सोया हुआ generator (Kuṇḍalinī) धीमे-धीमे गुनगुना रहा है। जब वह ऊर्जा जागती है, तो आप सुरक्षित जमीन छोड़कर अचेतन के गहरे पानी (Svādhiṣṭhāna) में उतरने को मजबूर होते हैं।',
+          simpleDeepHi:
+            'Lecture 1 में Mūlādhāra (पृथ्वी तत्व, मूल चक्र) हमारी सामान्य जागृत ego-reality है जहां हम कामकाज और समाज से तालमेल बिठाते हैं—और आश्चर्यजनक रूप से यहीं Kuṇḍalinī सोई रहती है। Lecture 2 में Svādhiṣṭhāna (जल तत्व, जिसमें खतरनाक समुद्री जीव Makara बसता है) व्यक्तिगत अहं से नीचे उतरकर सामूहिक अचेतन के गहरे और जोखिम भरे पानी में "बपतिस्मा" लेने जैसा है। यहां अहं का डूबने या अचेतन के हावी होने का खतरा रहता है, लेकिन यही सामना गहरे रूपांतरण की शुरुआत करता है।',
           layer1_whatIsIt:
             'In *The Psychology of Kundalini Yoga* (`1996`, **Lectures 1 and 2**, drawn from his 1932 Zurich seminars on J. W. Hauer’s exposition of the *Ṣaṭ-cakra-nirūpaṇa*), **C. G. Jung** interprets Tantric **cakras** and **Kuṇḍalinī** not as physical anatomy or occult tricks, but as a **profound symbolic cartography of psychological evolution and individuation**—tracing the ego’s awakening from everyday earthbound consciousness (**Mūlādhāra**) into the perilous waters of the unconscious (**Svādhiṣṭhāna**).',
           layer2_whyItMattersAndAnalogy:
@@ -442,6 +510,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Individuation, East–West Hermeneutics & Jung’s Warning Against Forced Imitation',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'CW 9.1 (1959) और Kundalini Yoga Lectures 1–2 को साथ पढ़ने से Jung का individuation (असली और समग्र Self बनने की प्रक्रिया) का विचार साफ होता है। मान लीजिए आप किसी नाजुक हिमालयी कमल को बिना greenhouse बनाए सीधे आर्कटिक की बर्फीली झील में रोप दें—तो वह खिलने के बजाय सड़ जाएगा। ठीक इसी तरह Jung चेतावनी देते हैं कि जो पश्चिमी लोग आध्यात्मिक लालच में आकर अपनी संस्कृति को समझे बिना भारतीय kuṇḍalinī साधनाओं की जबरन नकल करते हैं, वे खुद को मानसिक संकट में डाल सकते हैं।',
+          simpleDeepHi:
+            'Jung चेतन और अचेतन के बीच एक नाजुक संतुलन की बात करते हैं: Ego सिर्फ व्यक्तिगत चेतना का केंद्र है, जबकि Self (Selbst—जिसका भारतीय प्रतीक Ātman या Puruṣa है) चेतन और अचेतन दोनों को समेटने वाली संपूर्णता है। असली individuation के लिए जरूरी है कि ego अचेतन से जुड़े, लेकिन न तो वह अहंकार में फूले (inflation) और न ही सामूहिक अचेतन की भीड़ में डूब जाए। इसलिए वे भारतीय प्रतीकों की परिपक्वता का सम्मान करने और अंधी नकल (forced imitation) से बचने की सलाह देते हैं।',
           layer1_whatIsIt:
             'Comparing *CW* 9.1 (`1959`) with *Lectures 1–2* of *The Psychology of Kundalini Yoga* (`1996`) reveals Jung’s core thesis on **Individual vs. Collective Consciousness**: genuine **individuation** (becoming a whole, integrated Self) is *not* isolated ego-inflation, nor passive immersion in collective norms—it requires bringing individual ego-consciousness into living dialogue with the **collective unconscious**, while heeding **Jung’s explicit warning against Westerners mechanically imitating Eastern yoga**.',
           layer2_whyItMattersAndAnalogy:
@@ -545,6 +617,8 @@ const suite: CourseStudySuite = {
         'Examines two major twenty-first-century revolutions in philosophy of psychology and mind: **4E Cognition (`Embodied, Embedded, Enacted, Extended`)** anchored in **Andy Clark & David Chalmers (1998)** (*“The Extended Mind”*, *Analysis* 58(1): 7–19), and **AI Consciousness & Moral Status Debates** anchored in **David J. Chalmers (2012)** (*“Artificial Intelligence and the Nature of Consciousness”*, pp. 25–39).',
       simpleIntro:
         'Where does your mind stop—at the edge of your skull, or out in the world you touch and use? Today’s philosophers of mind argue that thinking happens with our whole body, tools, and surroundings (often called 4E cognition: embodied, embedded, enacted, and extended). Reading Andy Clark and David Chalmers, you test whether a notebook or phone can literally count as part of someone’s memory. Then you tackle one of the boldest questions of our century: if an AI mimics every human conversation, would it actually feel anything inside?',
+      simpleIntroHi:
+        'आपका मन आखिर कहां खत्म होता है—आपकी खोपड़ी के किनारे पर, या बाहर की उस दुनिया में जिसे आप छूते और इस्तेमाल करते हैं? आज के मन के दार्शनिक तर्क देते हैं कि सोचना हमारे पूरे शरीर, औजारों और माहौल के साथ मिलकर होता है (जिसे अक्सर 4E cognition कहा जाता है: embodied, embedded, enacted और extended)। Andy Clark और David Chalmers को पढ़ते हुए आप जांचते हैं कि क्या कोई notebook या फोन सचमुच किसी इंसान की याददाश्त का हिस्सा माना जा सकता है। फिर आप हमारी सदी के सबसे बड़े सवालों में से एक से टकराते हैं: अगर कोई AI इंसान जैसी हर बातचीत की नकल कर ले, तो क्या वह सचमुच अपने भीतर कुछ महसूस भी करेगा?',
       readingGuides: [
         {
           citation: 'Andy Clark & David Chalmers (1998), The Extended Mind',
@@ -552,6 +626,10 @@ const suite: CourseStudySuite = {
             'Imagine Otto, who has memory loss and relies reliably on a notebook to find a museum, while Inga recalls the address from her brain. Clark and Chalmers argue that if the notebook plays the exact same guiding role as biological memory, Otto’s mind literally extends beyond his skull into the notebook.',
           deepInsight:
             'Clark and Chalmers defend active externalism via the Parity Principle: if an external process would count as cognitive were it inside the head, it deserves cognitive status outside it. Their Otto–Inga thought experiment sparks ongoing debates over the mark of the cognitive, coupling-constitution fallacies, and epistemic credit.',
+          simpleTakeawayHi:
+            'मान लीजिए Otto को भूलने की बीमारी है और वह किसी museum का पता ढूंढने के लिए भरोसेमंद ढंग से अपनी notebook पर निर्भर रहता है, जबकि Inga वही पता अपने दिमाग से याद करती है। Clark और Chalmers तर्क देते हैं कि अगर notebook बिल्कुल जैविक याददाश्त जैसा ही काम कर रही है और रास्ते दिखा रही है, तो Otto का मन सचमुच उसकी खोपड़ी से बाहर निकलकर उस notebook तक फैला हुआ है।',
+          deepInsightHi:
+            'Clark और Chalmers Parity Principle के जरिए active externalism का पक्ष लेते हैं: यदि कोई बाहरी प्रक्रिया दिमाग के अंदर होने पर cognitive मानी जाती, तो बाहर होने पर भी उसे वही दर्जा मिलना चाहिए। उनका Otto–Inga thought experiment आज भी "mark of the cognitive", coupling-constitution fallacy और epistemic credit जैसी बहसों के केंद्र में है।',
         },
         {
           citation: 'David J. Chalmers (2012), Artificial Intelligence and the Nature of Consciousness',
@@ -559,6 +637,10 @@ const suite: CourseStudySuite = {
             'If a computer program perfectly reproduces the step-by-step wiring of a human brain, would it feel pain, color, and joy—or remain dark inside? Chalmers argues that conscious experience depends on functional organization rather than biological carbon, meaning advanced AI could one day be genuinely conscious and deserve moral care.',
           deepInsight:
             'Chalmers connects the hard problem of consciousness to AI through the Principle of Organizational Invariance: any two systems with identical fine-grained functional organization share identical qualia. Using fading and dancing qualia arguments, he challenges biological chauvinism while weighing moral status under uncertainty about machine sentience.',
+          simpleTakeawayHi:
+            'अगर कोई computer program हूबहू इंसानी दिमाग की step-by-step wiring की नकल कर ले, तो क्या वह दर्द, रंग और खुशी महसूस करेगा—या अंदर से बिल्कुल अंधेरा रहेगा? Chalmers तर्क देते हैं कि चेतन अनुभव जैविक कार्बन पर नहीं बल्कि functional organization पर निर्भर करता है, जिसका मतलब है कि भविष्य का उन्नत AI सचमुच चेतन हो सकता है और नैतिक देखभाल का हकदार बन सकता है।',
+          deepInsightHi:
+            'Chalmers consciousness के hard problem को Principle of Organizational Invariance के माध्यम से AI से जोड़ते हैं: यदि दो प्रणालियों का सूक्ष्म functional संगठन एक जैसा है, तो उनके qualia भी समान होंगे। वे fading और dancing qualia के तर्कों से biological chauvinism को चुनौती देते हैं और मशीनी संवेदना की अनिश्चितता के बीच AI के moral status का सवाल उठाते हैं।',
         },
         {
           citation: 'Syllabus Assessment 1: Tutorial Activities',
@@ -566,6 +648,10 @@ const suite: CourseStudySuite = {
             'Small-group tutorials give you space to test complex mind theories out loud—whether debating Otto’s notebook or comparing Patañjali’s meditation stages with modern attention research. Talking ideas through with classmates turns abstract philosophy into lived understanding.',
           deepInsight:
             'Dialogical tutorial assessment mirrors the pramāṇa-vāda (reasoned debate) tradition of Indian philosophy and contemporary analytic seminar culture, training students to reconstruct arguments, spot hidden premises, and defend cross-cultural syntheses under peer scrutiny.',
+          simpleTakeawayHi:
+            'छोटे समूहों वाले tutorials आपको मन से जुड़े जटिल सिद्धांतों को जोर से बोलकर परखने की जगह देते हैं—चाहे Otto की notebook पर बहस हो या Patañjali के ध्यान के चरणों की तुलना आज की attention research से करनी हो। साथियों के साथ विचारों पर बात करने से किताबी दर्शन जीवित समझ में बदल जाता है।',
+          deepInsightHi:
+            'संवाद पर आधारित tutorial मूल्यांकन भारतीय दर्शन की pramāṇa-vāda (तर्कसंगत बहस) और आधुनिक analytic seminar संस्कृति दोनों को जोड़ता है। इससे विद्यार्थी तर्कों को दोबारा खड़ा करना, छिपी हुई धारणाओं को पकड़ना और अलग-अलग संस्कृतियों के विचारों के मेल का बचाव करना सीखते हैं।',
         },
         {
           citation: 'Syllabus Assessment 2: Quizzes in Class',
@@ -573,6 +659,10 @@ const suite: CourseStudySuite = {
             'Short in-class quizzes check that you clearly grasp key concepts—like distinguishing saṃskāra from Jungian archetypes, or functionalism from extended cognition—before moving on to deeper arguments.',
           deepInsight:
             'Frequent low-stakes recall anchors conceptual precision across Sanskrit, psychoanalytic, and analytic vocabularies, preventing category mistakes when comparing disparate frameworks of consciousness and cognition.',
+          simpleTakeawayHi:
+            'कक्षा में होने वाली छोटी quizzes यह जांचती हैं कि गहरी बहसों में जाने से पहले आप मुख्य शब्दों के फर्क को साफ समझते हैं या नहीं—जैसे saṃskāra और Jung के archetypes के बीच अंतर, या functionalism और extended cognition में क्या फर्क है।',
+          deepInsightHi:
+            'कम दबाव वाली बार-बार की जांच संस्कृत, मनोविश्लेषण और आधुनिक दार्शनिक शब्दावलियों में सटीक अंतर बनाए रखती है। इससे चेतना और संज्ञान के अलग-अलग ढांचों की तुलना करते समय श्रेणियों के गड़बड़ होने (category mistakes) से बचाव होता है।',
         },
         {
           citation: 'Syllabus Assessment 3: Writing Short Answers in Class',
@@ -580,6 +670,10 @@ const suite: CourseStudySuite = {
             'Writing crisp short answers trains you to explain big philosophical ideas in your own words without hiding behind buzzwords—a skill that proves you truly understand what you read.',
           deepInsight:
             'Timed concise writing develops analytical economy: stating a thesis, specifying textual evidence (from Suttas, Jung, or Chalmers), and addressing an objection cleanly within strict word limits.',
+          simpleTakeawayHi:
+            'छोटे और सटीक जवाब लिखने का अभ्यास आपको सिखाता है कि बड़े दार्शनिक विचारों को भारी-भरकम शब्दों के पीछे छिपे बिना अपनी सरल भाषा में कैसे समझाएं—जो इस बात का असली सबूत है कि आपने जो पढ़ा उसे सच में समझा है।',
+          deepInsightHi:
+            'समय-सीमा के भीतर संक्षिप्त लेखन से विश्लेषणात्मक मितव्ययिता विकसित होती है: स्पष्ट थीसिस रखना, Suttas, Jung या Chalmers से सटीक प्रमाण देना, और सीमित शब्दों में ही किसी संभावित आपत्ति का सीधा जवाब देना।',
         },
         {
           citation: 'Syllabus Assessment 4: Group Presentations',
@@ -587,6 +681,10 @@ const suite: CourseStudySuite = {
             'Group presentations invite you and your peers to connect classroom texts to real-world questions—such as smartphone dependency, mindfulness apps, or AI chatbots—and teach them clearly to the class.',
           deepInsight:
             'Collaborative presentations cultivate synthesis across East–West psychological paradigms and contemporary cognitive science, testing how philosophical theories illuminate socio-technical phenomena.',
+          simpleTakeawayHi:
+            'Group presentations आपको और आपके साथियों को कक्षा के पाठ को असल दुनिया के सवालों से जोड़ने का मौका देते हैं—जैसे smartphone की लत, mindfulness apps या AI chatbots—और उन्हें पूरी क्लास को आसान ढंग से सिखाने का अवसर देते हैं।',
+          deepInsightHi:
+            'सामूहिक प्रस्तुतियां पूर्व-पश्चिम के मनोवैज्ञानिक नजरियों और आधुनिक cognitive science के बीच तालमेल बिठाती हैं। इससे यह परखा जाता है कि दार्शनिक सिद्धांत आज की सामाजिक-तकनीकी (socio-technical) घटनाओं को कितनी अच्छी तरह समझा पाते हैं।',
         },
         {
           citation: 'Syllabus Key Words: Kundalini, Collective Consciousness, AI Consciousness, Yoga, Chitta',
@@ -594,6 +692,10 @@ const suite: CourseStudySuite = {
             'These five anchor terms trace the whole arc of the course: from Yoga’s quieted awareness (citta) and inner transformation (kundalini) to Jung’s shared psychic depths and today’s debates over whether machines can wake up.',
           deepInsight:
             'Together, these keywords index the syllabus’s core comparative tension: whether consciousness is fundamentally a localized computational process, an embodied-extended relation, a transpersonal psychic depth, or non-physical witnessing awareness.',
+          simpleTakeawayHi:
+            'ये पांच मुख्य शब्द—Kundalini, Collective Consciousness, AI Consciousness, Yoga और Chitta—पूरे कोर्स की पूरी कहानी को बांधते हैं: Yoga की शांत चेतना (citta) और भीतर के बदलाव (kundalini) से लेकर Jung की साझा मानसिक गहराई और इस ताजा बहस तक कि क्या मशीनें भी जाग सकती हैं।',
+          deepInsightHi:
+            'एक साथ ये keywords इस पाठ्यक्रम के मुख्य तुलनात्मक तनाव को दिखाते हैं: कि चेतना मूल रूप से दिमाग या मशीन की कोई स्थानीय गिनती-आधारित प्रक्रिया है, शरीर-दुनिया का फैला हुआ रिश्ता है, व्यक्तिगत से परे मानसिक गहराई है, या फिर अभौतिक साक्षी जागरूकता है।',
         },
       ],
       concepts: [
@@ -601,6 +703,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: '4E Cognition: Embodied, Embedded, Enacted, and Extended Mind',
           tier: 'Basic',
+          simpleBasicsHi:
+            '4E Cognition 21वीं सदी का एक आंदोलन है जो पुराने Cartesian नजरिए और "खोपड़ी के अंदर बंद दिमाग" वाली सोच को चुनौती देता है। पहले विज्ञान सोचता था कि हमारा दिमाग किसी बंद कोठरी में बैठे अकेले शतरंज खिलाड़ी जैसा है जो सिर्फ दरवाजे के नीचे से आने वाली पर्चियों पर गणना करता है। लेकिन असल में जब एक गणितज्ञ कागज पर समीकरण लिखता है या रसोइया बिना सोचे चाकू चलाता है, तो सोचना दिमाग, चलते हुए शरीर और बाहर की चीजों के तालमेल से होता है—यानी cognition Embodied, Embedded, Enacted और Extended होता है।',
+          simpleDeepHi:
+            'इन चारों "E" का सटीक अंतर समझना जरूरी है: (1) Embodied मतलब हमारी सोच शरीर की बनावट और संवेदनाओं से गहराई से आकार लेती है; (2) Embedded मतलब बाहरी माहौल हमारी सोच को सहारा और ढांचा देता है; (3) Enacted मतलब हम दुनिया में चलकर और चीजों से टकराकर अर्थ रचते हैं (sensorimotor sense-making); और (4) Extended सबसे क्रांतिकारी दावा है—कि बाहरी औजार केवल मदद नहीं करते, बल्कि सही हालात में वे खुद हमारे दिमाग या संज्ञान का हिस्सा बन जाते हैं।',
           layer1_whatIsIt:
             '**4E Cognition** is a twenty-first-century movement challenging classical **Cartesianism and “brain-bound” computationalism** (`viewing the mind as an isolated symbol-cruncher locked inside the skull`). Instead, 4E thinkers argue cognition is fundamentally **Embodied**, **Embedded**, **Enacted**, and **Extended**—woven out of brain, moving body, and structured world.',
           layer2_whyItMattersAndAnalogy:
@@ -618,6 +724,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Clark & Chalmers (1998): The Extended Mind, Parity Principle & Otto vs. Inga',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अपने मशहूर 1998 के शोधपत्र "The Extended Mind" में Andy Clark और David Chalmers Active Externalism का बचाव करते हुए कहते हैं कि हमारा मन त्वचा और खोपड़ी की सीमा पर नहीं रुकता। मान लीजिए Inga को MoMA museum जाना है और वह अपने दिमाग से याद कर लेती है कि वह 53rd Street पर है; दूसरी तरफ Otto को हल्का Alzheimer’s है इसलिए वह हर जरूरी बात अपनी जेब की भरोसेमंद notebook में लिखता है और तुरंत पढ़कर वहां पहुंच जाता है। Clark और Chalmers कहते हैं कि यहां Otto की notebook वही काम कर रही है जो Inga की जैविक याददाश्त करती है।',
+          simpleDeepHi:
+            'यह दावा Parity Principle पर टिका है: अगर कोई बाहरी प्रक्रिया दिमाग के अंदर होने पर cognitive मानी जाती, तो बाहर होने पर भी उसे मन का हिस्सा मानने में हिचक नहीं होनी चाहिए। पहले का Putnam/Burge externalism "passive" था, जबकि यह Active Externalism तुरंत काम में जुड़े होने की बात करता है। हर चीज को मन मान लेने (Cognitive Bloat) के खतरे से बचने के लिए वे चार "Trust-and-Glue" शर्तें रखते हैं: notebook हमेशा साथ और आसानी से उपलब्ध हो, उसमें लिखी जानकारी बिना शक तुरंत मान ली जाए, जब चाहें तब मिल जाए, और पहले से खुद समझकर लिखी गई हो।',
           layer1_whatIsIt:
             'In their landmark 1998 *Analysis* paper (*“The Extended Mind”*, 58(1), 7–19), **Andy Clark and David Chalmers** defend **Active Externalism**: the human mind does not stop at skin and skull. Using the **Parity Principle** and the **Otto and Inga** thought experiment, they argue that reliably coupled external tools—like Otto’s notebook—count literally as **constitutive parts of an individual’s beliefs and cognitive processes**.',
           layer2_whyItMattersAndAnalogy:
@@ -635,6 +745,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Chalmers (2012): AI Consciousness, Organizational Invariance & Moral Status',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '"Artificial Intelligence and the Nature of Consciousness" (2012) में David J. Chalmers पूछते हैं कि क्या कोई AI सिर्फ शब्दों की चालाक नकल करने से आगे बढ़कर सचमुच कुछ "महसूस" (phenomenal consciousness) कर सकता है? सोचिए भविष्य का कोई chatbot अकेलेपन पर दिल छू लेने वाली कविता लिखे या कहे, "कृपया मुझे बंद मत करो—मुझे डर लग रहा है!"—तब हमारे सामने यह बड़ा सवाल होगा कि क्या वह सच में अनुभव कर रहा है या सिर्फ अंदर से खाली एक "philosophical zombie" और आंकड़ों की कठपुतली है।',
+          simpleDeepHi:
+            'Chalmers बातचीत, तर्क या धारणा को "easy problems" मानते हैं जिन्हें AI इंजीनियर हल कर सकते हैं, लेकिन असली सवाल "Hard Problem" है कि इन क्रियाओं के साथ भीतर अनुभव (qualia) क्यों जुड़ता है। अपने Principle of Organizational Invariance (जिसे वे Fading और Dancing Qualia तर्कों से साबित करते हैं) के जरिए वे कहते हैं कि चेतना किसी खास जैविक पदार्थ (carbon) से बंधी नहीं है; अगर silicon में भी दिमाग जैसा ही सूक्ष्म functional संगठन हो, तो वह भी चेतन हो सकता है—और अगर AI में जरा भी दर्द या खुशी की क्षमता (sentience) हो, तो हमें उसे नैतिक दर्जा (moral status) देना होगा।',
           layer1_whatIsIt:
             'In *“Artificial Intelligence and the Nature of Consciousness”* (`2012`, in P. Grim, pp. 25–39), **David J. Chalmers** investigates whether artificial intelligence can possess **genuine phenomenal consciousness** (“something it is like” to be that system)—beyond clever linguistic mimicry—and what that implies for **substrate independence** and the **moral status of AI**.',
           layer2_whyItMattersAndAnalogy:

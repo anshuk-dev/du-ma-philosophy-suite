@@ -10,6 +10,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Compare two scenes: in the first, you raise your arm to wave hello to a friend. In the second, your arm shoots up because a doctor tapped your knee reflex—or someone grabbed your wrist. Physically, your arm moved the exact same way, yet only the first was genuinely YOUR action! What turns a mere physical event into a human action? This course explores that puzzle from four angles. First, Donald Davidson and his critics ask whether reasons literally cause actions. Next, Ludwig Wittgenstein rejects hidden mental triggers, looking instead at how intentions live in ordinary human practices. Unit 3 asks what an action actually IS—a fleeting event, a repeatable type, or an unfolding process. Finally, Unit 4 inspects how our grammar of action-verbs, adverbs, and everyday excuses reveals what we hold each other responsible for.',
+    simpleOverviewHi:
+      'दो scene की तुलना कीजिए: पहले में आप किसी दोस्त को hello बोलने के लिए अपना हाथ उठाते हैं। दूसरे में डॉक्टर आपके घुटने पर reflex चेक करता है या कोई आपकी कलाई पकड़कर खींच देता है और आपका हाथ ऊपर उठ जाता है। दोनों बार शरीर की movement बिल्कुल एक जैसी हुई, लेकिन असली Human Action सिर्फ पहला वाला था! आखिर एक मामूली physical movement को इंसान का action कौन-सी चीज़ बनाती है? इस course में हम यही गुत्थी चार angles से सुलझाते हैं: पहले Donald Davidson और उनके critics पूछते हैं कि क्या हमारे reasons सचमुच action को cause करते हैं; फिर Ludwig Wittgenstein दिमाग के अंदर छुपे किसी mental trigger को खारिज करके दिखाते हैं कि intention हमारे रोज़मर्रा के human practices में बसती है; Unit 3 पूछता है कि action असल में क्या चीज़ है—एक event, repeatable type, या चलता हुआ process; और Unit 4 दिखाता है कि हमारी बोलचाल के action-verbs, adverbs और रोज़मर्रा के excuses हमारी responsibility का नक्शा कैसे बनाते हैं।',
     whatIsIt:
       'DSE 60: Understanding Human Actions (CBCS Crosswalk: PHIL 424) investigates the most intimate yet philosophically elusive boundary in human existence: the difference between something I genuinely DO (raising my hand, flipping a light switch, signing a pact) and something that merely HAPPENS to me (my arm jerking in a reflex spasm, stumbling on loose gravel). The course moves across four foundational debates: (1) whether rational explanations of action are disguised causal explanations (Davidson) or non-causal normative/teleological understandings (Danto, Tanney, Glock); (2) how Wittgenstein dismantles the Cartesian myth of inner “acts of will” and dissolves the free-will vs. determinism impasse by examining the grammar of intention, belief, and cause; (3) what metaphysical category actions actually belong to—unrepeatable event-particulars (Davidson), repeatable act-universals (Landesman), or unfolding processes and Aristotelian activities (Steward, Charles); and (4) whether the logical grammar of action-verbs, adverbs, and excuses (Davidson vs. Austin) holds the decisive key to action ontology and responsibility.',
     whyItMatters:
@@ -59,6 +61,8 @@ const suite: CourseStudySuite = {
         'Examines the foundational clash between causal and non-causal theories of action explanation. Focuses on Davidson’s defense of primary reasons as causes (Actions, Reasons, and Causes), Danto’s structural distinction between basic and mediated actions (What We Can Do), and anti-causalist challenges centered on normativity, conceptual connections, and deviant causal chains (Glock; Tanney).',
       simpleIntro:
         'Why did you walk to the kitchen? "Because I wanted water and believed there was a pitcher on the counter." That sounds completely natural—yet what kind of "because" is that? Donald Davidson famously argued that your wanting and believing (your "primary reason") genuinely CAUSED your walk, just like lightning causes thunder! Unit 1 explores Davidson’s Causal Theory of Action alongside Arthur Danto’s "basic actions" (things we just do directly, like moving a finger, to do bigger things). Then Hans-Johann Glock and Julia Tanney push back hard, asking whether reasons justify actions rather than mechanically pushing them around.',
+      simpleIntroHi:
+        'आप किचन में क्यों गए? ’क्योंकि मुझे पानी पीना था और मुझे पता था कि काउंटर पर जग रखा है।’ सुनने में यह जवाब बिल्कुल सीधा लगता है, लेकिन इसमें लगा ’क्योंकि’ किस तरह का है? Donald Davidson ने मशहूर तरीके से कहा कि आपका चाहना और मानना—यानी आपका Primary Reason—सचमुच आपकी walk को cause करता है, ठीक वैसे ही जैसे बिजली चमकने से गड़गड़ाहट होती है। इस unit में आप Davidson की Causal Theory of Action और Arthur Danto के Basic Actions (जैसे सिर्फ उंगली हिलाना, जिसके सहारे हम बड़े काम करते हैं) को समझेंगे, और फिर देखेंगे कि Hans-Johann Glock और Julia Tanney कैसे इस mechanical picture को चुनौती देते हैं।',
       readingGuides: [
         {
           citation: 'Davidson, D. (2001) — Actions, Reasons, and Causes (pp. 3–19)',
@@ -66,6 +70,10 @@ const suite: CourseStudySuite = {
             'Imagine you have two good reasons to open the window—it’s stuffy, AND you want to see your neighbor—yet you actually opened it only to check on your neighbor. How do we tell the real reason you acted on from the spare excuse you didn’t use? Davidson argues there’s only one clear way: the real reason is the one that actually caused your action!',
           deepInsight:
             'Davidson overturns mid-century Wittgensteinian anti-causalism by arguing that a "primary reason" (a pro-attitude plus a means-end belief) both rationalizes an action—making it intelligible under a favorable description—and causally produces it. Without causal efficacy, mere rationalization cannot distinguish reasons an agent merely possessed from the actual reason *for which* she acted.',
+          simpleTakeawayHi:
+            'मान लीजिए आपके पास खिड़की खोलने की दो अच्छी वजहें हैं—कमरे में घुटन है और आप पड़ोसी को देखना चाहते हैं—लेकिन असल में आपने खिड़की सिर्फ पड़ोसी को देखने के लिए खोली। हम यह कैसे तय करेंगे कि आपने किस reason की वजह से काम किया और कौन-सा सिर्फ एक spare बहाना था? Davidson कहते हैं कि इसका एक ही साफ तरीका है: असली reason वही है जिसने सचमुच आपके action को cause किया!',
+          deepInsightHi:
+            'Davidson mid-century Wittgensteinian anti-causalism को पलटते हुए तर्क देते हैं कि एक Primary Reason (एक Pro-Attitude और एक means-end Belief का जोड़ा) किसी action को न सिर्फ intelligible बनाकर Rationalize करता है, बल्कि उसे causally पैदा भी करता है। बिना Causal Efficacy के, सिर्फ Rationalization यह फर्क नहीं कर सकता कि किसी agent के पास कौन-से reasons बस मौजूद थे और असल में किस reason की वजह से उसने वह काम किया।',
         },
         {
           citation: 'Danto, A. (1963) — What We Can Do (Journal of Philosophy, 60, pp. 435–445)',
@@ -73,6 +81,10 @@ const suite: CourseStudySuite = {
             'You turn on a light by flipping a switch, and you flip the switch by moving your finger—yet what do you do in order to move your finger? Nothing! You just move it. Arthur Danto calls moving your finger a "basic action": the simple starting blocks we perform directly without needing another action first, chaining outward into complex deeds.',
           deepInsight:
             'Danto introduces the structural distinction between "basic" and "non-basic" actions to halt an infinite instrumental regress in agency. While non-basic actions occur *by doing* something else along teleological or causal chains, basic actions are performed directly by the agent—raising sharp ontological questions about whether raising an arm and signaling a turn are two actions or one event.',
+          simpleTakeawayHi:
+            'आप स्विच दबाकर लाइट जलाते हैं, और उंगली हिलाकर स्विच दबाते हैं—लेकिन उंगली हिलाने के लिए आप पहले क्या करते हैं? कुछ नहीं, आप बस सीधे उंगली हिला देते हैं! Arthur Danto ऐसे सीधे किए जाने वाले कामों को Basic Actions कहते हैं, जो बिना किसी पहले वाले action के किए जाते हैं और आगे बड़े कामों की कड़ी शुरू करते हैं।',
+          deepInsightHi:
+            'Danto agency में infinite instrumental regress को रोकने के लिए Basic और Non-Basic Actions का बुनियादी फर्क सामने लाते हैं। जहाँ Non-Basic Actions किसी और चीज़ को करके (by doing something else) teleological या causal chain में होते हैं, वहीं Basic Actions agent सीधे perform करता है—जिससे यह गहरा सवाल उठता है कि हाथ उठाना और turn का signal देना दो अलग actions हैं या एक ही event।',
         },
         {
           citation: 'Glock, H.-J. (2014) — Reasons for Action (Nordic Wittgenstein Review, 3[1])',
@@ -80,6 +92,10 @@ const suite: CourseStudySuite = {
             'Davidson treated reasons like mental states inside your head ("I believe it’s raining") pushing your muscles. Hans-Johann Glock argues that isn’t how everyday reasons work at all! When someone asks why you grabbed an umbrella, you don’t point to a belief inside your brain; you point to the weather outside—"because it’s raining!" Reasons are facts that justify your choice, not inner billiard balls.',
           deepInsight:
             'Glock mounts a Neo-Wittgensteinian critique of Davidsonian psychologism and causalism, distinguishing motivating reasons as worldly facts (rather than mental states) from causal preconditions. Challenging Davidson’s "causal because" and the problem of "deviant causal chains" (where a reason triggers nervousness that accidentally causes the intended result), Glock insists rational explanation is irreducibly normative and teleological rather than mechanistic.',
+          simpleTakeawayHi:
+            'Davidson ने reasons को दिमाग के अंदर बैठी mental states (’मैं मानता हूँ कि बारिश हो रही है’) की तरह देखा जो हमारी मांसपेशियों को धक्का देती हैं। Hans-Johann Glock कहते हैं कि रोज़मर्रा के reasons ऐसे काम नहीं करते! जब कोई पूछता है कि आपने छाता क्यों उठाया, तो आप अपने दिमाग के अंदर के किसी belief की तरफ इशारा नहीं करते—आप बाहर के मौसम की तरफ इशारा करके कहते हैं, ’क्योंकि बारिश हो रही है!’',
+          deepInsightHi:
+            'Glock Davidsonian psychologism और causalism की Neo-Wittgensteinian आलोचना करते हुए motivating reasons को दुनिया के facts मानते हैं (न कि mental states), और उन्हें causal preconditions से अलग रखते हैं। वे Davidson के ’causal because’ और Deviant Causal Chains की समस्या को चुनौती देते हुए जोर देते हैं कि rational explanation मूल रूप से normative और teleological होती है, mechanical नहीं।',
         },
         {
           citation: 'Tanney, J. (1995) — Why Reasons May Not Be Causes (Mind & Language, 10[1/2], 103–126)',
@@ -87,6 +103,10 @@ const suite: CourseStudySuite = {
             'Imagine a nervous climber wants to drop his heavy rope-partner; that awful thought shakes him so badly he accidentally loosens his grip! Notice: his desire and belief caused the drop, yet he didn’t intentionally drop him—it was an accident! Julia Tanney uses tricky cases like this to argue that reason-giving explanations follow logical, rational patterns of sense-making, not inner mechanical causation.',
           deepInsight:
             'Tanney challenges Davidson’s master argument that only causation separates reasons an agent *acted on* from mere ex-post rationalizations. Highlighting "wayward" or deviant causal chains alongside holistic, normative constraints on rationalizing interpretation, she argues that citing a reason locates an action within an intelligible pattern of character, circumstance, and justification rather than isolating an antecedent mental trigger.',
+          simpleTakeawayHi:
+            'मान लीजिए पहाड़ चढ़ने वाला एक घबराया हुआ climber चाहता है कि रस्सी पर लटके अपने साथी का बोझ छोड़ दे; यही डरावना खयाल उसे इतना हिला देता है कि घबराहट में उसका हाथ फिसल जाता है और साथी गिर जाता है! ध्यान दीजिए: उसकी इच्छा और belief ने ही गिरने को cause किया, फिर भी उसने जानबूझकर नहीं छोड़ा—यह एक accident था! Julia Tanney ऐसे tricky उदाहरणों से दिखाती हैं कि reason-giving explanation किसी अंदरूनी धक्के से नहीं, बल्कि sense-making के rational pattern से चलती है।',
+          deepInsightHi:
+            'Tanney Davidson के इस मुख्य तर्क को चुनौती देती हैं कि सिर्फ causation ही असली acting-for-a-reason को बाद में गढ़े गए ex-post rationalization से अलग कर सकती है। वे Wayward या Deviant Causal Chains और rationalizing interpretation की holistic, normative शर्तों को दिखाकर तर्क देती हैं कि reason बताने का मतलब action को किसी अंदरूनी mental trigger से जोड़ना नहीं, बल्कि उसे character, हालात और justification के एक समझ आने वाले pattern में रखना है।',
         },
       ],
       concepts: [
@@ -94,6 +114,10 @@ const suite: CourseStudySuite = {
           id: 'dse60_u1_c1',
           name: 'Primary Reasons and Rationalization (Davidson)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Donald Davidson के अनुसार किसी action को intentional ठहराने (यानी Rationalize करने) के लिए एक Primary Reason चाहिए, जो दो चीज़ों से बनता है: पहला, एक Pro-Attitude (कोई चाहत, इच्छा, preference या moral conviction), और दूसरा, एक Belief कि मैं अभी जो कर रहा हूँ वह उसी तरह का काम है। जैसे अगर आप स्विच दबाकर लाइट जलाते हैं और अनजाने में बाहर खड़े चोर को भी अलर्ट कर देते हैं, तो movement एक ही है पर आपका Primary Reason सिर्फ लाइट जलाने को explain करता है, चोर को अलर्ट करने को नहीं।',
+          simpleDeepHi:
+            '‘Actions, Reasons, and Causes’ में Davidson reason-explanation के लिए दो ज़रूरी शर्तें रखते हैं: Condition C1 कहती है कि R तभी किसी action A (description d के तहत) का Primary Reason है जब उसमें प्रॉपर्टी वाला Pro-Attitude और Belief शामिल हो; Condition C2 जोड़ती है कि उस Primary Reason को सचमुच उस action को cause भी करना होगा। यही C2 बताता है कि एक ही physical event extensional रूप से एक होते हुए भी अलग-अलग intensional descriptions के तहत intentional या unintentional क्यों होता है।',
           layer1_whatIsIt:
             'According to Donald Davidson, an action is rationalized (explained as intentional) by a primary reason, which is a mental pair consisting of (a) a pro-attitude (a desire, want, urge, moral conviction, or preference) toward actions of a certain kind, and (b) a belief that the particular action being performed belongs to that kind.',
           layer2_whyItMattersAndAnalogy:
@@ -111,6 +135,10 @@ const suite: CourseStudySuite = {
           id: 'dse60_u1_c2',
           name: 'Basic Actions and Teleological Chains (Danto)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Arthur Danto Non-Basic Actions (जिन्हें हम किसी दूसरे काम के ज़रिए करते हैं, जैसे स्विच दबाकर लाइट जलाना) और Basic Actions (जिन्हें हम बिना किसी पहले वाले action के सीधे करते हैं, जैसे उंगली हिलाना) में फर्क करते हैं। इसे dominoes की कतार की तरह समझिए: पाँचवाँ domino चौथे से और चौथा तीसरे से गिरता है, लेकिन अगर हर काम के लिए उससे पहले एक और काम करना ज़रूरी हो तो कुछ भी कभी शुरू ही नहीं हो पाएगा—इसलिए Basic Actions वह पहला सीधा कदम हैं।',
+          simpleDeepHi:
+            '‘What We Can Do’ (1963) में Danto दिखाते हैं कि अगर agent हर action B को किसी अलग पहले वाले action A के ज़रिए (जहाँ A ≠ B) करे, तो infinite regress खड़ा हो जाएगा। इसी वजह से Basic Actions के पीछे कोई अलग अंदरूनी mental ‘volition’ भी एक पहले वाले action के रूप में नहीं हो सकती, वरना उसे करने के लिए एक और volition चाहिए होगी।',
           layer1_whatIsIt:
             'Arthur Danto distinguishes between non-basic (mediated) actions—things we do BY doing something else (such as turning on a light by flipping a switch)—and basic actions—things we do directly without performing any prior action as a means (such as raising our arm or moving a finger).',
           layer2_whyItMattersAndAnalogy:
@@ -128,6 +156,10 @@ const suite: CourseStudySuite = {
           id: 'dse60_u1_c3',
           name: 'The Causal “Because”, Deviant Chains, and Anti-Causalist Critiques (Tanney & Glock)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Davidson का सबसे बड़ा सवाल यह है: मान लीजिए आपके पास कोई काम करने की वजह भी है और आप वह काम करते भी हैं, फिर भी आपने वह काम उस वजह से नहीं किया—तो फर्क कैसे पता चलेगा? Anti-causalists Julia Tanney और H.-J. Glock जवाब देते हैं कि Davidson का causal मॉडल यहाँ फेल हो जाता है, क्योंकि कई बार हमारे belief और desire घबराहट पैदा करके गलती से वही नतीजा ले आते हैं (जैसे nervous climber का रस्सी छोड़ देना), जिसे कोई भी intentional action नहीं कहेगा।',
+          simpleDeepHi:
+            'Julia Tanney (1995) Davidson के इस inference पर सवाल उठाती हैं कि ‘केवल reason होना’ और ‘reason के कारण काम करना’ के बीच का ‘because’ सिर्फ efficient causation ही हो सकता है; वे इसे holistic rational pattern मानती हैं। वहीं H.-J. Glock (2014) Davidson के मानसिक-अवस्था वाले causalism को खारिज करते हैं और कहते हैं कि motivating reasons दिमाग की अंदरूनी चीज़ें नहीं बल्कि दुनिया के normative facts होते हैं।',
           layer1_whatIsIt:
             'Davidson’s sharpest weapon is the “because” challenge: you can HAVE a good reason for acting and still perform the act, yet NOT act FOR that reason—so what makes the reason the actual operative reason? Anti-causalists Julia Tanney and H.-J. Glock argue that Davidson’s causal answer fails, both because causalism falls prey to deviant causal chains and because reasons are normative considerations rather than mechanical pushes.',
           layer2_whyItMattersAndAnalogy:
@@ -224,6 +256,8 @@ const suite: CourseStudySuite = {
         'Explores Ludwig Wittgenstein’s grammatical dissolution of mentalistic causalism across Philosophical Investigations (§§611–628 on Will, §§629–660 on Intending, §§571–594 & Part II on Beliefs), Cause and Effect: An Intuitive Awareness (1976), and On the Freedom of Will (1993), supported by Michael Scott (1996) and Claudine Verheggen (2017, Ch. 1).',
       simpleIntro:
         'Take away the physical motion of your arm rising—what magic extra ingredient is left over that makes "I raised my arm" an action? Earlier philosophers said: "A silent inner push called an act of will!" Ludwig Wittgenstein tests that idea and blows it apart: if willing were a separate little action inside your head, wouldn’t you have to "will" your willing too? Unit 2 explores Wittgenstein’s non-causal approach across his later notebooks and essays by Michael Scott and Claudine Verheggen—showing that intention, belief, and will aren’t ghostly inner engines, but ways our actions fit into shared human life.',
+      simpleIntroHi:
+        'अगर आपके हाथ के ऊपर उठने के physical fact में से हाथ उठने की movement को घटा दिया जाए, तो पीछे कौन-सी जादुई चीज़ बचती है जो कहती है ’मैंने अपना हाथ उठाया’? पुराने दार्शनिक कहते थे कि दिमाग के अंदर एक चुपचाप धक्का देने वाला Act of Will होता है! Ludwig Wittgenstein इस विचार को पूरी तरह तोड़ देते हैं: अगर चाहना या will करना दिमाग का एक अलग छोटा action होता, तो क्या आपको उस will को भी will करना पड़ता? इस unit में Wittgenstein के later notebooks, Michael Scott और Claudine Verheggen की मदद से आप देखेंगे कि intention, belief और will कोई भुतहा अंदरूनी इंजन नहीं, बल्कि हमारी साझा इंसानी ज़िंदगी और भाषा के तरीकों का हिस्सा हैं।',
       readingGuides: [
         {
           citation: 'Wittgenstein, L. (1991) — Philosophical Investigations (§§571–594, 611–660; II, pp. 193–229)',
@@ -231,6 +265,10 @@ const suite: CourseStudySuite = {
             'Wittgenstein asks a famous question: "What is left over if I subtract the fact that my arm goes up from the fact that I raise my arm?" People expect a hidden inner zap called "willing"! Yet try "willing" your paralyzed arm or noticing a separate click inside your mind—there isn’t one. Likewise, saying "I intend to leave" isn’t reporting a secret inner crystal ball; it’s making a real commitment in life.',
           deepInsight:
             'Across PI §§611–660 and §§571–594, Wittgenstein dismantles volitionalism—the myth of inner "acts of will" bridging mental desire and bodily motion—via his "subtraction question." Reconceptualizing intention and belief not as inner causal states or objects of introspection, he highlights non-observational avowals ("I know what I am doing without looking") grounded in mastery of normative linguistic practices.',
+          simpleTakeawayHi:
+            'Wittgenstein एक मशहूर सवाल पूछते हैं: ’अगर मैं इस बात में से कि मेरा हाथ ऊपर उठता है, यह घटा दूँ कि मैंने अपना हाथ उठाया, तो क्या बचता है?’ लोग सोचते हैं अंदर एक secret बिजली का झटका या ’willing’ बचेगी, लेकिन लकवा मार जाने पर सिर्फ ’will’ करके देखिए—कोई अलग अंदरूनी बटन नहीं मिलता! इसी तरह ’मेरा जाने का इरादा है’ कहना किसी अंदरूनी क्रिस्टल बॉल को देखना नहीं, बल्कि ज़िंदगी में एक पक्का commitment करना है।',
+          deepInsightHi:
+            'Philosophical Investigations (§§571–594, 611–660) में Wittgenstein अपने Subtraction Question के ज़रिए Volitionalism—यानी इच्छा और शरीर की गति के बीच पुल बनाने वाले अंदरूनी ’acts of will’ के मिथक—को ध्वस्त करते हैं। वे intention और belief को अंदरूनी causal states के बजाय normative linguistic practices में टिके हुए Non-Observational Avowals (’बिना देखे जानना कि मैं क्या कर रहा हूँ’) के रूप में पेश करते हैं।',
         },
         {
           citation: 'Wittgenstein, L. (1976) — Cause and Effect: An Intuitive Awareness [Context]',
@@ -238,6 +276,10 @@ const suite: CourseStudySuite = {
             'How do you learn what a "cause" is as a child—by staring at billiard balls colliding, or by directly pulling a toy and feeling what happens? Wittgenstein’s late notes on "Cause and Effect" explore our immediate, instinctive reactions to the world—before we ever turn them into abstract scientific theories.',
           deepInsight:
             'In his 1937–38 manuscripts published as "Cause and Effect: Intuitive Awareness," Wittgenstein investigates the primitive, pre-inferential roots of causal language-games—distinguishing immediate behavioral reactivity (like recoiling from a flame) from hypothetical causal reasoning.',
+          simpleTakeawayHi:
+            'एक बच्चा ’cause’ का मतलब कैसे सीखता है—क्या बैठकर बिलियर्ड बॉल्स के टकराने का हिसाब लगाकर, या सीधे खिलौना खींचकर और असर महसूस करके? Wittgenstein के 1937–38 के नोट्स ’Cause and Effect: An Intuitive Awareness’ बताते हैं कि हमारी causal समझ किसी ठंडी वैज्ञानिक थ्योरी से पहले हमारी फौरन होने वाली सहज प्रतिक्रियाओं से जन्म लेती है।',
+          deepInsightHi:
+            'अपने 1937–38 के manuscripts में Wittgenstein causal language-games की आदिम, pre-inferential जड़ों की जांच करते हैं। वे आँच से हाथ पीछे खींच लेने जैसी तुरंत behavioral reactivity और बाद में बनने वाली hypothetical causal reasoning के बीच साफ रेखा खींचते हैं।',
         },
         {
           citation: 'Wittgenstein, L. (1976) — Cause and Effect: An Intuitive Awareness (Philosophia, 6, pp. 409–425)',
@@ -245,6 +287,10 @@ const suite: CourseStudySuite = {
             'Wittgenstein flips David Hume’s famous claim that we never directly experience causation and just guess from habit. On the contrary, we instinctively react right toward the source of pain or pull a string to ring a bell—yet knowing why we jumped isn’t guessing an inner science experiment! Keeping "reasons" and "causes" separate clears up deep confusions about human action.',
           deepInsight:
             'Wittgenstein argues against Russell and Hume that our concept of cause grows out of primitive "language-games" of bodily intervention and tracking, not detached statistical observation. Crucially, contrasting causal investigation (which remains perpetually revisable by experiment) with immediate reason-avowal (where no inner hypothesis is tested) underscores why reasons and causes obey distinct grammatical rules.',
+          simpleTakeawayHi:
+            'David Hume ने कहा था कि हम कभी causation को सीधे महसूस नहीं करते, बस आदत से अंदाज़ा लगाते हैं। Wittgenstein इस बात को पलटते हुए कहते हैं कि हम दर्द की जगह पर फौरन हाथ ले जाते हैं या रस्सी खींचकर घंटी बजाते हैं—यह कोई अंदाज़ा नहीं है! लेकिन यह जानना कि हम क्यों उछले, अपने अंदर कोई science experiment चलाना नहीं है; इसलिए Reasons और Causes को अलग रखना ज़रूरी है।',
+          deepInsightHi:
+            'Wittgenstein Russell और Hume के खिलाफ तर्क देते हैं कि cause का concept दूर खड़े statistical observation से नहीं बल्कि bodily intervention और tracking के primitive Language-Games से निकलता है। साथ ही, वे बार-बार experiment से बदल सकने वाली causal जांच और सीधे Reason-Avowal (जहाँ कोई अंदरूनी hypothesis टेस्ट नहीं होती) के बीच का grammatical फर्क साफ करते हैं।',
         },
         {
           citation: 'Wittgenstein, L. (1993) — On the Freedom of Will (1912–31) [Edition Intro]',
@@ -252,6 +298,10 @@ const suite: CourseStudySuite = {
             'Why do people feel trapped between two scary ideas: either brain chemistry forces every choice like dominoes, or magic free will breaks the laws of nature? In his notes collected in Philosophical Occasions, Wittgenstein suggests that whole dilemma comes from mixing up scientific prediction with personal responsibility.',
           deepInsight:
             'Drawn from lectures and manuscripts edited by Klagge and Nordmann, these remarks bring Wittgenstein’s early-to-middle grammatical therapy to bear on the classical determinism–libertarianism impasse over human agency.',
+          simpleTakeawayHi:
+            'अक्सर लोग दो डरावने विचारों के बीच फँस जाते हैं: या तो दिमाग के केमिकल हमारे हर फैसले को dominoes की तरह मजबूर करते हैं, या फिर जादुई Free Will प्रकृति के नियमों को तोड़ती है। Philosophical Occasions के इन नोट्स में Wittgenstein दिखाते हैं कि यह पूरी उलझन scientific prediction और personal responsibility को आपस में मिला देने से पैदा होती है।',
+          deepInsightHi:
+            'Klagge और Nordmann द्वारा संपादित इन lectures और manuscripts में Wittgenstein अपने early-to-middle काल की grammatical therapy को Determinism बनाम Libertarianism के क्लासिकल विवाद पर लागू करते हैं, ताकि agency से जुड़ी उलझन को सुलझाया जा सके।',
         },
         {
           citation: 'Wittgenstein, L. (1993) — On the Freedom of Will (Philosophical Occasions)',
@@ -259,6 +309,10 @@ const suite: CourseStudySuite = {
             'Suppose a scientist predicts what ice cream you’ll pick based on your brain—does that mean someone forced you? Wittgenstein argues "determined" doesn’t mean "pushed against your will"! Calling an action "free" marks everyday responsibility—no one twisted your arm—not some spooky miracle outside physics. When we stop confusing physical laws with human coercion, the panic over free will melts away.',
           deepInsight:
             'Wittgenstein dissolves the free-will dilemma by showing that causal regularity in nature does not entail compulsion or fatalism: "determined" in physics describes lawful predictability, whereas "unfree" in ethics describes external coercion or pathological incapacity. Neither determinism nor indeterminism undermines ordinary practices of blaming, choosing, and giving reasons.',
+          simpleTakeawayHi:
+            'मान लीजिए कोई वैज्ञानिक आपके दिमाग को पढ़कर पहले ही बता देता है कि आप कौन-सी आइसक्रीम चुनेंगे—क्या इसका मतलब यह है कि किसी ने आपके साथ ज़बरदस्ती की? Wittgenstein समझाते हैं कि ’determined’ होने का मतलब ’मजबूर होना’ नहीं है! किसी काम को ’free’ कहने का रोज़मर्रा में मतलब यही है कि किसी ने आपका हाथ नहीं मरोड़ा—न कि भौतिक नियमों से बाहर कोई चमत्कार हुआ।',
+          deepInsightHi:
+            'Wittgenstein Free Will की दुविधा को यह दिखाकर खत्म करते हैं कि प्रकृति में causal regularity का मतलब compulsion या fatalism नहीं होता: physics में ’determined’ का अर्थ नियमबद्ध पूर्वानुमेयता है, जबकि ethics में ’unfree’ का अर्थ बाहरी दबाव या मानसिक अक्षमता है। इसलिए न determinism और न ही indeterminism हमारी blame, choice और reason-giving की प्रथाओं को खतरे में डालता है।',
         },
         {
           citation: 'Scott, M. (1996) — Wittgenstein’s Philosophy of Action (Philosophical Quarterly, 46[184])',
@@ -266,6 +320,10 @@ const suite: CourseStudySuite = {
             'Many modern philosophers think Wittgenstein had nothing positive to say about action—only grumpy warnings against "acts of will." Michael Scott shows that’s unfair! By pulling together Wittgenstein’s scattered notes on intention, trying, and kinesthetic feeling, Scott reveals a clear, positive picture: acting isn’t pulling invisible internal levers; it’s knowing your way around the world directly.',
           deepInsight:
             'Scott reconstructs a systematic Wittgensteinian philosophy of action from PI §§611–660, refuting causal-volitionalist misreadings. Showing how Wittgenstein separates physical bodily feelings from the grammar of agency, intention, and trying, Scott clarifies why first-person authority over one’s actions rests on expressive non-observational criteria rather than privileged inner scanning of mental causes.',
+          simpleTakeawayHi:
+            'कई आधुनिक दार्शनिक समझते हैं कि Wittgenstein के पास action पर कोई ठोस बात नहीं थी, बस ’acts of will’ पर गुस्से भरे सवाल थे। Michael Scott साबित करते हैं कि यह गलतफहमी है! Wittgenstein के intention, trying और शारीरिक एहसास पर बिखरे नोट्स को जोड़कर Scott एक साफ तस्वीर दिखाते हैं: काम करना अंदरूनी लीवर खींचना नहीं, बल्कि दुनिया में अपनी राह खुद जानना है।',
+          deepInsightHi:
+            'Scott PI §§611–660 से Wittgenstein की एक व्यवस्थित Philosophy of Action तैयार करते हैं और causal-volitionalist गलत व्याख्याओं का खंडन करते हैं। वे दिखाते हैं कि Wittgenstein शारीरिक kinesthetic feelings को agency, intention और trying के grammar से अलग करके यह समझाते हैं कि अपने कामों पर हमारा first-person अधिकार अंदरूनी मानसिक कारणों की जासूसी से नहीं, बल्कि expressive non-observational criteria से आता है।',
         },
         {
           citation: 'Verheggen, C. (Ed.) (2017) — Wittgenstein and Davidson on Language, Thought, and Action (Ch. 1)',
@@ -273,6 +331,10 @@ const suite: CourseStudySuite = {
             'At first glance, Davidson ("reasons are causes!") and Wittgenstein ("reasons are not causes!") look like polar opposites. This opening chapter puts the two giants side by side, showing they actually agree on huge basics—like rejecting ghostly private minds—even while sparring sharply over whether human actions fit inside the same causal web as falling rocks.',
           deepInsight:
             'Examining the dialogue between Wittgenstein and Davidson on agency and meaning, this chapter maps their shared rejection of Cartesian privacy alongside their decisive fracture over causalism: whether Davidson’s anomalous monism successfully reconciles normative rationalization with physical causation, or whether Wittgenstein rightly insists on a fundamental grammatical divide between causal explanation and rational agency.',
+          simpleTakeawayHi:
+            'पहली नज़र में Davidson (’reasons कारण होते हैं!’) और Wittgenstein (’reasons कारण नहीं होते!’) बिल्कुल उल्टे लगते हैं। यह chapter दोनों दिग्गजों को आमने-सामने रखकर दिखाता है कि दोनों दिमाग को कोई बंद प्राइवेट दुनिया मानने से इनकार करने में एक साथ हैं, भले ही इस बात पर उनकी तीखी बहस हो कि इंसानी काम पत्थर गिरने जैसे causal जाल में फिट होते हैं या नहीं।',
+          deepInsightHi:
+            'यह अध्ययन agency और meaning पर Wittgenstein और Davidson के संवाद को सामने रखता है, जहाँ दोनों Cartesian privacy को तो खारिज करते हैं, पर causalism पर अलग हो जाते हैं: सवाल यह है कि क्या Davidson का Anomalous Monism normative rationalization और physical causation का मेल करा पाता है, या Wittgenstein का कारण और तर्क के बीच grammatical विभाजन ही सही है।',
         },
       ],
       concepts: [
@@ -280,6 +342,10 @@ const suite: CourseStudySuite = {
           id: 'dse60_u2_c1',
           name: 'Critique of Volitionalism and the Subtraction Question (PI §§611–628)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Philosophical Investigations §§611–628 में Wittgenstein उस पुरानी सोच पर हमला करते हैं कि कोई भी voluntary action दरअसल शरीर की हलचल के साथ जुड़ा एक अंदरूनी mental ’act of will’ या खास तरह के खिंचाव का एहसास है। वे पूछते हैं कि अगर आप भारी कप उठाएँ बनाम डॉक्टर के टेस्ट में आपका हाथ अपने-आप उछले, तो क्या दोनों के बीच फर्क कोई भुतहा अंदरूनी बटन दबाना है? असल में नहीं।',
+          simpleDeepHi:
+            'Wittgenstein का दो-तरफ़ा grammatical तर्क यह है: अगर ’willing’ कोई अलग अंदरूनी घटना है जो हाथ को उठाती है, तो या तो वह खुद ’अपने-आप आ जाती है’ (जिससे वह voluntary नहीं रहती), या फिर उसे भी अलग से will करना पड़ेगा—जिससे infinite regress शुरू होगा। इसलिए PI §621 के Subtraction Question के ज़रिए वे दिखाते हैं कि willing कोई अलग अंदरूनी कारण नहीं, बल्कि PI §615 के मुताबिक खुद action ही है।',
           layer1_whatIsIt:
             'In Philosophical Investigations §§611–628, Wittgenstein attacks the traditional picture that a voluntary action consists of an ordinary bodily movement caused by an inner mental event called an “act of will” or a special kinaesthetic feeling of effort.',
           layer2_whyItMattersAndAnalogy:
@@ -297,6 +363,10 @@ const suite: CourseStudySuite = {
           id: 'dse60_u2_c2',
           name: 'Intention, Belief, and Non-Observational Avowal (PI §§571–594, 629–660)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Wittgenstein कहते हैं कि इरादा (intention) या विश्वास (belief) दिमाग के अंदर टंगी कोई तस्वीर या अंदरूनी मशीन नहीं हैं जो व्यवहार को धक्का दें। जब आप कहते हैं ’मेरा जाने का इरादा है’ या ’मुझे लगता है बारिश हो रही है’, तो आप अपने दिमाग के अंदर झाँककर कोई रिपोर्ट नहीं दे रहे, बल्कि सीधे अपनी बात जाहिर (Non-Observational Avowal) कर रहे हैं—ठीक जैसे शतरंज के नियमों और बोर्ड के बिना आप सिर्फ दिमाग में कोई चिंगारी महसूस करके ’शतरंज खेलने का इरादा’ नहीं कर सकते।',
+          simpleDeepHi:
+            'PI §§571–594 और §§629–660 में Wittgenstein दिखाते हैं कि कोई पल भर का अंदरूनी snapshot या खास feeling ’मैं X कहने वाला था’ को सच नहीं बनाती; बल्कि intention अपने हालात, और इंसानी customs व institutions में जड़ी होती है। यही कारण है कि बिल्ली का चिड़िया पर झपटना एक प्राकृतिक expression है और first-person avowals में Moore’s Paradox जैसी खास asymmetry दिखती है।',
           layer1_whatIsIt:
             'Wittgenstein argues that intending and believing are neither hidden inner pictures nor inner physiological mechanisms that cause behavior. First-person expressions like “I intend to leave” or “I believe it is raining” are immediate avowals rooted in shared human customs and situations, not observational self-reports of inner causes.',
           layer2_whyItMattersAndAnalogy:
@@ -314,6 +384,10 @@ const suite: CourseStudySuite = {
           id: 'dse60_u2_c3',
           name: 'Cause vs. Reason and Dissolving the Free-Will Dilemma (Cause and Effect; On the Freedom of Will)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Cause and Effect और On the Freedom of Will में Wittgenstein कारण बताने और तर्क (reason) देने के नियमों को अलग करते हैं, और समझाते हैं कि Determinism बनाम Indeterminism की पुरानी लड़ाई नियमों को ज़बरदस्ती समझ लेने की गलती है। अगर कोई वैज्ञानिक आपकी दिमागी तरंगें देखकर बता दे कि आप शतरंज में अगली चाल क्या चलेंगे, तो भी उसने आपका हाथ पकड़कर ज़बरदस्ती नहीं की—पूर्वानुमान लगाना और मजबूर करना दो बिल्कुल अलग बातें हैं।',
+          simpleDeepHi:
+            'Wittgenstein Hume और Russell के इस विचार को चुनौती देते हैं कि causation सिर्फ बार-बार देखकर लगाया गया inductive अनुमान है; वे ’primitive’ या ’intuitive’ causal reactions की बात करते हैं—जैसे बिना किसी hypothesis के फौरन आग से हाथ खींचना या आवाज़ की तरफ मुड़ना। साथ ही, natural laws ≠ compulsion और randomness ≠ freedom दिखाकर वे फ्री-विल की समस्या को grammar के स्तर पर ही शांत कर देते हैं।',
           layer1_whatIsIt:
             'Across Cause and Effect: An Intuitive Awareness (1976) and On the Freedom of Will (1993), Wittgenstein distinguishes the grammar of causal investigation from the grammar of giving reasons, and argues that the perennial war between determinism and indeterminism rests on confusing natural regularities with external compulsion.',
           layer2_whyItMattersAndAnalogy:
@@ -410,6 +484,8 @@ const suite: CourseStudySuite = {
         'Investigates the fundamental metaphysical question: what sort of entity IS a human action? Contrasts Donald Davidson’s ontology of actions as concrete, coarse-grained event-particulars (Events as Particulars), Charles Landesman’s thesis that actions are repeatable universals/act-types (Actions as Universals), Helen Steward’s process-ontology challenge via the imperfective paradox (Actions as Processes), and David Charles’s Aristotelian integration of processes, activities, and actions.',
       simpleIntro:
         'Suppose you flip a switch, turn on the kitchen light, wake up your sleeping cat, and alert a burglar outside—all with one flick of your thumb! Wait: did you perform FOUR separate actions, or just ONE action described four different ways? And is an action a finished, one-off "thing" like a flash of lightning, a repeatable pattern like "signing a check," or an unfolding movie-in-progress like "walking to school"? Unit 3 enters the metaphysics of action through Donald Davidson, Charles Landesman, Helen Steward, and David Charles.',
+      simpleIntroHi:
+        'मान लीजिए आपने अंगूठे के एक इशारे से स्विच दबाया, किचन की लाइट जलाई, सोती हुई बिल्ली को जगा दिया और बाहर खड़े चोर को भी सतर्क कर दिया! ज़रा रुकिए: क्या आपने चार अलग-अलग actions किए, या फिर एक ही action को चार अलग तरीकों से बताया गया? और आखिर एक action है क्या—बिजली की चमक जैसा एक बार होने वाला Event, ’चेक साइन करने’ जैसा बार-बार दोहराया जाने वाला Type, या ’स्कूल पैदल जाने’ जैसा चलता हुआ Process? Unit 3 में हम Donald Davidson, Charles Landesman, Helen Steward और David Charles के साथ actions की असली बनावट यानी ontology को समझेंगे।',
       readingGuides: [
         {
           citation: 'Davidson, D. (2001) — The Individuation of Events / Events as Particulars',
@@ -417,6 +493,10 @@ const suite: CourseStudySuite = {
             'If one flick of your finger flips the switch, lights the room, and alerts a burglar, Davidson says you didn’t perform three stacked actions—you did ONE physical event that gets three different descriptions! Think of one person who is both "the mayor" and "Maya’s dad": one thing, multiple labels, not multiple people crowded in one suit.',
           deepInsight:
             'Davidson defends a "coarse-grained" ontology of actions as concrete, unrepeatable event particulars—against "fine-grained" property-exemplification theories (like Alvin Goldman’s) that multiply actions whenever descriptions differ. One physical bodily movement can be intentionally described in one way (flipping the switch) and unintentionally in another (alerting the prowler) while remaining numerically one event.',
+          simpleTakeawayHi:
+            'अगर आपकी एक उंगली हिलाने से स्विच दबता है, कमरा रोशन होता है और चोर अलर्ट हो जाता है, तो Davidson कहते हैं कि आपने तीन चिपके हुए काम नहीं किए—आपने सिर्फ एक physical event किया जिसे तीन अलग-अलग नाम या descriptions मिल गए! यह बिल्कुल एक ही इंसान को ’मेयर’ और ’माया के पापा’ कहने जैसा है: इंसान एक ही है, बस लेबल अलग हैं।',
+          deepInsightHi:
+            'Davidson Alvin Goldman जैसे Fine-Grained theories (जो हर अलग description पर नया action मानती हैं) के मुकाबले अपनी Coarse-Grained ontology बचाते हैं, जहाँ actions concrete और unrepeatable Event Particulars हैं। एक ही शारीरिक हरकत एक description के तहत intentional (’स्विच दबाना’) और दूसरे के तहत unintentional (’चोर को अलर्ट करना’) हो सकती है, पर संख्या में वह एक ही event रहती है।',
         },
         {
           citation: 'Landesman, C. (1969) — Actions as Universals (APQ, 6[3], pp. 247–252)',
@@ -424,6 +504,10 @@ const suite: CourseStudySuite = {
             'Suppose you and your friend both raise your right hands at noon. Obviously, two separate events happened—yet in another sense, you both performed "the same action"! Landesman reminds us that we talk about actions as repeatable general types (universals, like "voting" or "waving"), not just unique one-time physical sparks, raising sharp puzzles for event-only theories.',
           deepInsight:
             'Landesman challenges purely particularist event-ontologies by arguing that actions are fundamentally repeatable universals (act-types) instantiated by concrete performances. Distinguishing token occurrences from generic action-types, he shows how moral rules, skills, and intentions typically target generalizable act-universals rather than one-off spatiotemporal particulars.',
+          simpleTakeawayHi:
+            'मान लीजिए आप और आपका दोस्त ठीक दोपहर बारह बजे अपना दाहिना हाथ उठाते हैं। बेशक दो अलग घटनाएँ हुईं, लेकिन एक दूसरी नज़र से देखें तो आप दोनों ने ’एक ही काम’ (the same action) किया! Landesman याद दिलाते हैं कि हम अक्सर actions को दोहराए जाने वाले general types या Universals (जैसे ’वोट देना’ या ’हाथ हिलाना’) के रूप में देखते हैं, न कि सिर्फ एक बार होने वाले unique sparks की तरह।',
+          deepInsightHi:
+            'Landesman शुद्ध particularist event-ontologies को चुनौती देते हुए कहते हैं कि actions बुनियादी तौर पर repeatable Universals (Act-Types) हैं जो अलग-अलग performances में साकार होते हैं। वे token occurrences और generic action-types में फर्क करके दिखाते हैं कि नैतिक नियम, कौशल और इरादे अक्सर सामान्य act-universals पर टिके होते हैं, न कि एक बार घटने वाले particulars पर।',
         },
         {
           citation: 'Steward, H. (2012) — Actions as Processes (Philosophical Perspectives, 26[1], 373–388)',
@@ -431,6 +515,10 @@ const suite: CourseStudySuite = {
             'If you are halfway across the street when a car honks and makes you run back, were you "crossing the street"? Yes—even though you never finished! Davidson treated actions as completed event-packages, yet Helen Steward argues actions are unfolding "processes" happening right now over time, guided moment by moment by an active, living agent.',
           deepInsight:
             'Steward critiques Davidson’s event-ontology by recovering the ontological category of ongoing "processes" (marked by progressive aspect: "is walking") as distinct from completed "events" ("walked"). Because processes endure through change, admit interruption before completion, and remain dynamically steered by an agent, treating actions as processes captures live agential control far better than static event-particulars.',
+          simpleTakeawayHi:
+            'अगर आप सड़क के बीच में थे तभी एक कार ने हॉर्न बजाया और आप वापस दौड़ गए, तो क्या आप ’सड़क पार कर रहे थे’? हाँ—भले ही आप पूरा पार कभी नहीं कर पाए! Davidson ने actions को पूरे हो चुके event-packages की तरह देखा, लेकिन Helen Steward तर्क देती हैं कि actions समय के साथ लगातार चलने वाले Processes हैं जिन्हें एक जीवित agent हर पल चलाता है।',
+          deepInsightHi:
+            'Steward Davidson की event-ontology की आलोचना करते हुए पूरा हो चुके ’events’ (’walked’) से अलग चल रहे ’processes’ (progressive aspect: ’is walking’) की श्रेणी को सामने लाती हैं। चूँकि processes बदलाव के बीच चलते रहते हैं, पूरे होने से पहले रुक भी सकते हैं और agent के सीधे नियंत्रण में रहते हैं, इसलिए इन्हें process मानना जीवित agential control को कहीं बेहतर पकड़ता है।',
         },
         {
           citation: 'Charles, D. (2018) — Processes, Activities, and Actions (Process, Action, and Experience)',
@@ -438,6 +526,10 @@ const suite: CourseStudySuite = {
             'Compare "building a chair" (which has a finish line—once the chair is done, you stop) with "enjoying music" or "living bravely" (which is complete at every single moment you do it!). Reaching back to Aristotle, David Charles distinguishes incomplete processes heading toward a goal from pure "activities," sharpening how human actions unfold in time.',
           deepInsight:
             'Reviving Aristotle’s Metaphysics Theta distinction between kinēsis (goal-directed, incomplete process) and energeia (complete activity), Charles tests contemporary process-theories of action like Steward’s. He argues that fully grasping intentional agency requires distinguishing processes that unfold toward an external end-state from activities whose value and completion reside within the ongoing performance itself.',
+          simpleTakeawayHi:
+            '’कुर्सी बनाना’ (जिसकी एक मंजिल है—कुर्सी बनते ही काम खत्म) और ’संगीत का मज़ा लेना’ या ’बहादुरी से जीना’ (जो हर पल अपने आप में पूरा है) की तुलना कीजिए। Aristotle की पुरानी समझ को वापस लाते हुए David Charles लक्ष्य की तरफ बढ़ते अधूरे processes और शुद्ध activities में फर्क करते हैं, जिससे हमारी समझ और पैनी होती है कि इंसानी काम समय में कैसे फैलते हैं।',
+          deepInsightHi:
+            'Aristotle के Metaphysics Theta के kinēsis (लक्ष्य-निर्देशित, अधूरा process) और energeia (पूर्ण activity) के भेद को जिंदा करते हुए, Charles Steward जैसी आधुनिक process-theories की परख करते हैं। उनका तर्क है कि intentional agency को पूरी तरह समझने के लिए हमें बाहरी नतीजे की ओर जाने वाले processes और उन activities में फर्क करना होगा जिनका मूल्य और पूर्णता उनके चलते रहने में ही बसी होती है।',
         },
       ],
       concepts: [
@@ -445,6 +537,10 @@ const suite: CourseStudySuite = {
           id: 'dse60_u3_c1',
           name: 'Events as Coarse-Grained Particulars (Davidson)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Donald Davidson के लिए actions दरअसल events की ही एक किस्म हैं, और events समय व जगह में एक ही बार घटने वाले concrete, unrepeatable Particulars होते हैं जिन्हें कई अलग-अलग descriptions से पुकारा जा सकता है। जैसे Morning Star और Evening Star दो अलग नाम होकर भी एक ही ग्रह Venus को दिखाते हैं, वैसे ही ’स्विच दबाना’, ’लाइट जलाना’ और ’चोर को अलर्ट करना’ तीन अलग काम नहीं बल्कि अलग-अलग वजहों से पहचाना गया एक ही event है।',
+          simpleDeepHi:
+            '‘Events as Particulars’ में Davidson Roderick Chisholm के इस विचार का विरोध करते हैं कि events दोहराए जा सकने वाले abstract propositions या states of affairs हैं। Davidson की Coarse-Grained Particularism के मुताबिक हर event एक खास समय और स्थान पर एक ही बार घटता है—अगर मैं आज घर पैदल गया और कल फिर गया, तो वह दो अलग event-particulars हैं, चाहे उनकी कहानी एक जैसी हो।',
           layer1_whatIsIt:
             'For Donald Davidson, actions are a subclass of events, and events are concrete, unrepeatable, dated particulars—individual occurrences in space and time (like Brutus’s stabbing of Caesar on the Ides of March) that can be referred to under many different descriptions.',
           layer2_whyItMattersAndAnalogy:
@@ -462,6 +558,10 @@ const suite: CourseStudySuite = {
           id: 'dse60_u3_c2',
           name: 'Actions as Universals and Act-Types (Landesman)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Charles Landesman इस particularist सोच को चुनौती देते हुए कहते हैं कि actions दरअसल Universals (यानी दोहराए जा सकने वाले Act-Types) हैं, न कि सिर्फ एक बार होकर खत्म हो जाने वाली घटनाएँ। अगर दो वायलिन वादक एक ही C-major scale बजाएँ या आप हर सुबह दरवाज़ा खोलें, तो आम भाषा में हम यही कहते हैं कि दोनों ने ’वही काम’ किया—ठीक जैसे कई लाल सेबों में ’लालपन’ (redness) एक ही Universal होता है।',
+          simpleDeepHi:
+            '1969 के अपने पेपर में Landesman खुद Action (जिसे दोहराया जा सकता है, सिखाया जा सकता है, या जिसका आदेश दिया जा सकता है) और उसके concrete instantiations या dated doings (performances) में फर्क करते हैं। हालाँकि इससे एक नया तनाव भी खड़ा होता है कि अगर actions abstract universals हैं, तो वे दुनिया में भौतिक कारण-असर (causal efficacy) कैसे पैदा करते हैं।',
           layer1_whatIsIt:
             'Charles Landesman challenges particularism by proposing that actions are universals (repeatable act-types or properties/relations exemplified by agents at times) rather than unrepeatable concrete event-particulars.',
           layer2_whyItMattersAndAnalogy:
@@ -479,6 +579,10 @@ const suite: CourseStudySuite = {
           id: 'dse60_u3_c3',
           name: 'Actions as Unfolding Processes and Aristotelian Activities (Steward & Charles)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Helen Steward कहती हैं कि actions कोई पूरे हो चुके event-particulars नहीं, बल्कि लगातार आगे बढ़ते हुए unfolding Processes हैं—जैसे अगर कोई सड़क पार करते-करते बीच में हादसे से रुक जाए, तो उसने सड़क पार करने का पूरा event नहीं किया, पर वह सचमुच सड़क पार कर रही थी। David Charles इसी बात को आगे बढ़ाते हुए Aristotle के दो रूपों—लक्ष्य की तरफ जाते हुए process (kinēsis) और हर पल पूरे होने वाले activity (energeia)—का फर्क जोड़ते हैं।',
+          simpleDeepHi:
+            'Steward (2012) Imperfective Paradox का इस्तेमाल करती हैं: ’S घर बना रहा था’ सच हो सकता है भले ही ’S ने घर बनाया’ कभी सच न हो, जो साबित करता है कि action के केंद्र में ongoing agential steering है, न कि पूरा हुआ नतीजा। David Charles (2018) इसमें जोड़ते हैं कि घर बनाने जैसे goal-directed kinēsis को विचार करने या संगीत सुनने जैसी atelic energeia से अलग समझना ज़रूरी है।',
           layer1_whatIsIt:
             'Helen Steward argues that actions are NOT completed event-particulars at all, but dynamic, unfolding PROCESSES (entities defined by ongoing progress rather than finished completion); David Charles deepens this by adapting Aristotle’s distinction between goal-directed processes (kinēseis) and atelic activities (energeiai).',
           layer2_whyItMattersAndAnalogy:
@@ -576,6 +680,8 @@ const suite: CourseStudySuite = {
         'Connects philosophy of language to action ontology and responsibility: examines Davidson’s logical-form analysis of action-verbs and adverbial modifiers via existential quantification over events (Logical Form of Action-Sentences), explores the extension vs. intension of action-words under intentional descriptions, and studies J. L. Austin’s ordinary-language method of analyzing justifications, excuses, and aberrant contexts (A Plea for Excuses).',
       simpleIntro:
         'Pay close attention to the tiny words we use every day when talking about what people do! Saying "Maya buttered the toast slowly in the bathroom at midnight" looks effortless—yet traditional logic couldn’t figure out why dropping "at midnight" still leaves the sentence true! Meanwhile, saying "I didn’t mean to spill the coffee—it slipped" or "I only threw it because a wasp stung me" uses subtle excuses to draw the line between mistakes, accidents, and blame. Unit 4 explores the language of action through Donald Davidson’s logical grammar and J. L. Austin’s delightful study of everyday excuses.',
+      simpleIntroHi:
+        'हम लोगों के कामों के बारे में बात करते समय जो छोटे-छोटे शब्द इस्तेमाल करते हैं, उन पर ध्यान दीजिए! ’माया ने आधी रात को बाथरूम में धीरे-धीरे टोस्ट पर मक्खन लगाया’ कहना कितना आसान लगता है, लेकिन पारंपरिक logic यह नहीं समझा पा रही थी कि ’आधी रात को’ हटा देने पर भी बाकी वाक्य सच क्यों बना रहता है! दूसरी तरफ, ’मेरा कॉफी गिराने का इरादा नहीं था—हाथ फिसल गया’ या ’ततैये ने काट लिया इसलिए फेंक दिया’ जैसे रोज़मर्रा के बहाने गलतियों, हादसों और जिम्मेदारी की बारीक रेखा खींचते हैं। Unit 4 में हम Donald Davidson के logical grammar और J. L. Austin के बहाने वाले दिलचस्प विश्लेषण से action की भाषा को समझेंगे।',
       readingGuides: [
         {
           citation: 'Davidson, D. (2001) — The Logical Form of Action Sentences (pp. 105–122)',
@@ -583,6 +689,10 @@ const suite: CourseStudySuite = {
             'If "Jones buttered the toast slowly in the bathroom," we immediately know "Jones buttered the toast" must also be true! Yet why does that simple drop-off rule work logically? Davidson had a famous brainwave: the hidden meaning of the sentence says "There exists some event e that was a buttering of toast by Jones, and e was slow, and e happened in the bathroom"—proving everyday grammar quietly assumes events exist!',
           deepInsight:
             'Davidson solves the problem of adverbial modification in formal semantics by proposing existential quantification over events: action-verbs introduce an implicit event variable, while adverbs function as predicates of that event (∃e [Buttered(Jones, toast, e) ∧ Slowly(e) ∧ In(bathroom, e)]). Furthermore, noting that intentionality creates referential opacity—making "intentional under description A" false under description B—he connects logical form to event-particularism.',
+          simpleTakeawayHi:
+            'अगर यह सच है कि ’Jones ने बाथरूम में धीरे-धीरे टोस्ट पर मक्खन लगाया’, तो हम तुरंत समझ जाते हैं कि ’Jones ने टोस्ट पर मक्खन लगाया’ भी सच है! पर पुराने logic के नियमों में यह सीधा drop-off कैसे काम करता है? Davidson ने इसका कमाल का हल निकाला: वाक्य का असली मतलब कहता है कि ’कोई एक event e मौजूद है जो Jones द्वारा टोस्ट पर मक्खन लगाना था, और e धीरे था, और e बाथरूम में हुआ’—यानी हमारी भाषा खुद मानकर चलती है कि events असली हैं!',
+          deepInsightHi:
+            'Davidson formal semantics में adverbial modification की समस्या को Existential Quantification over Events से हल करते हैं: action-verbs एक छुपा हुआ event variable लाते हैं, और adverbs उसी event के predicates बन जाते हैं (∃e [Buttered(Jones, toast, e) ∧ Slowly(e) ∧ In(bathroom, e)])। साथ ही, वे दिखाते हैं कि ’intentionally’ जैसे शब्द Referential Opacity पैदा करते हैं, जिससे logical form सीधे event-particularism से जुड़ जाती है।',
         },
         {
           citation: 'Austin, J. L. (1970) — A Plea for Excuses (Philosophical Papers, pp. 175–204)',
@@ -590,6 +700,10 @@ const suite: CourseStudySuite = {
             'Instead of starting with giant abstract slogans like "Freedom of the Will," J. L. Austin asks us to study the clever everyday excuses people give when things go wrong: "It was an accident," "I did it by mistake," "I wasn’t thinking," "I had no choice." Studying these tiny differences—like shooting your donkey by mistake versus shooting mine by accident—reveals the rich map of real human responsibility!',
           deepInsight:
             'Austin models ordinary-language philosophy as "linguistic phenomenology," distinguishing "justifications" (accepting responsibility while arguing the act was right) from "excuses" (admitting the act was bad while denying full responsibility). By dissecting fine-grained distinctions—mistake vs. accident, inadvertence vs. carelessness, compulsion vs. temptation—Austin exposes how classical determinism overlooks the actual nuances of agential breakdown.',
+          simpleTakeawayHi:
+            '’Freedom of the Will’ जैसे बड़े-बड़े नारों से शुरू करने के बजाय J. L. Austin कहते हैं कि उन चतुर और आम बहानों को ध्यान से देखिए जो लोग काम बिगड़ने पर देते हैं: ’यह एक accident था’, ’मुझसे गलती से (by mistake) हो गया’, ’मेरा ध्यान नहीं था’, ’कोई चारा नहीं था’। आपका गधा गलती से (by mistake) मार देने बनाम हादसे से (by accident) मेरा ही गधा मार देने के छोटे से फर्क को समझना असली इंसानी जिम्मेदारी का पूरा नक्शा खोल देता है!',
+          deepInsightHi:
+            'Austin ordinary-language philosophy को ’linguistic phenomenology’ के रूप में पेश करते हुए Justifications (जहाँ आप जिम्मेदारी कबूल करते हुए काम को सही ठहराते हैं) और Excuses (जहाँ काम गलत मानते हुए पूरी जिम्मेदारी से बचते हैं) में फर्क करते हैं। Mistake बनाम accident, inadvertence बनाम carelessness, और compulsion बनाम temptation जैसी बारीकियों को खोलकर वे दिखाते हैं कि क्लासिकल determinism वास्तविक agential breakdown की इन परतों को अनदेखा कर देता है।',
         },
       ],
       concepts: [
@@ -597,6 +711,10 @@ const suite: CourseStudySuite = {
           id: 'dse60_u4_c1',
           name: 'Verbs, Adverbs, and Existential Event-Quantification (Davidson)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Davidson कई adverbs वाले action-sentences (जैसे ’Jones ने आधी रात को बाथरूम में चाकू से धीरे-धीरे टोस्ट पर मक्खन लगाया’) को एक छुपे हुए quantifier ’there exists an event e’ (∃e) के ज़रिए समझते हैं, जिससे हर adverb उसी event के बारे में एक अलग जोड़ (conjunct) बन जाता है। बिना इसके, standard textbook logic यह नहीं समझा पाती कि इस लंबे वाक्य में से कोई भी adverb हटाने पर छोटा वाक्य अपने-आप सच क्यों बना रहता है।',
+          simpleDeepHi:
+            '‘The Logical Form of Action Sentences’ में Davidson बताते हैं कि अगर ’buttered’ को एक fixed-place predicate मानें, तो हर नए adverb के साथ predicate की जगहें (variable polyadicity) बदलनी पड़ेंगी और नियम टूट जाएंगे। लेकिन ∃e (... ∧ Slowly(e) ∧ In(bathroom, e)) लेने पर कोई भी adverb हटाना सीधा ∧-elimination बन जाता है—जो यह भी साबित करता है कि हमारी भाषा events की ontology को भीतर से मानती है।',
           layer1_whatIsIt:
             'Davidson analyzes ordinary action-sentences with multiple adverbs (e.g., “Jones buttered the toast slowly in the bathroom with a knife at midnight”) by introducing a hidden existential quantifier over events (∃e), turning every adverbial modifier into a separate conjunct about that event.',
           layer2_whyItMattersAndAnalogy:
@@ -614,6 +732,10 @@ const suite: CourseStudySuite = {
           id: 'dse60_u4_c2',
           name: 'Extension and Intension of Action-Words: Opacity Under Intentional Descriptions',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Action-sentences में लगने वाले शब्द दो तरह के होते हैं: Extensional modifiers (जिनका सच सिर्फ घटना पर निर्भर करता है, चाहे उसे किसी भी नाम से बुलाएँ) और Intensional modifiers (जैसे ’intentionally’ या ’जानबूझकर’, जो इस पर निर्भर करते हैं कि करने वाले के दिमाग में कौन-सा description था)। Kurosawa की फिल्म Rashomon की तरह, जंगल की एक ही असली घटना अलग-अलग किरदारों के इरादों और descriptions के हिसाब से बिल्कुल अलग दिखाई देती है।',
+          simpleDeepHi:
+            'अगर Davidson के मुताबिक ’स्विच दबाने’ का event e और ’चोर को अलर्ट करने’ का event e एक ही है, तो ’हॉलवे में’ जैसा extensional adverb दोनों वाक्यों में सच बना रहेगा (referential transparency)। लेकिन ’जानबूझकर’ (intentionally) शब्द Referentially Opaque (intensional) होता है: Jones ने जानबूझकर स्विच दबाया सच है, पर उसने जानबूझकर चोर को अलर्ट किया यह झूठ है।',
           layer1_whatIsIt:
             'Action-words and modifiers split sharply into extensional modifiers (whose truth depends only on the concrete event itself, regardless of how it is described) and intensional modifiers (like “intentionally” or “deliberately”), which depend on the specific description or sense under which the agent acted.',
           layer2_whyItMattersAndAnalogy:
@@ -631,6 +753,10 @@ const suite: CourseStudySuite = {
           id: 'dse60_u4_c3',
           name: 'Austin’s Plea for Excuses: Justifications, Aberrations, and Ordinary-Language Nuance',
           tier: 'Basic',
+          simpleBasicsHi:
+            '‘A Plea for Excuses’ (1970) में J. L. Austin कहते हैं कि इंसानी action और जिम्मेदारी को समझने का सबसे बढ़िया तरीका Excuses यानी बहानों का अध्ययन है—ठीक जैसे एक मैकेनिक कार के इंजन को तब सबसे बेहतर समझता है जब कोई खराबी आती है। वे ’Justification’ (काम सही था, पूरी जिम्मेदारी मेरी) और ’Excuse’ (काम गलत था, पर मेरे काबू में नहीं था) में साफ फर्क करते हैं।',
+          simpleDeepHi:
+            'Austin तीन बुनियादी बातें रखते हैं: (1) Justification बनाम Excuse का फर्क; (2) ’No modification without aberration’—यानी जब हम रोज़मर्रा में ’intentionally’ या ’voluntarily’ जैसे शब्द खासतौर पर जोड़ते हैं, तो आमतौर पर वहाँ कोई गड़बड़ या असामान्य स्थिति हुई होती है, न कि हर सामान्य काम के साथ कोई अंदरूनी मानसिक ठप्पा जुड़ा होता है; और (3) mistake बनाम accident जैसे भाषाई भेद जिम्मेदारी के असली मानदंड उजागर करते हैं।',
           layer1_whatIsIt:
             'In “A Plea for Excuses” (1970), J. L. Austin argues that the best way to understand normal human action and responsibility is to study EXCUSES—the subtle ways actions go wrong—distinguishing excuses from justifications and showing that action-adverbs mark abnormal departures rather than inner mental causes.',
           layer2_whyItMattersAndAnalogy:

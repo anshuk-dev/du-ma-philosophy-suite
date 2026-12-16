@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Step up to a building with only stairs and no ramp: is the difficulty caused by a wheelchair user’s legs, or by the architect who assumed everyone walks? Philosophy has long imagined the ’normal’ thinker as young, able-bodied, and completely independent—treating disability either as a private medical tragedy or ignoring it altogether. This course turns that assumption upside down. Bringing together analytic, feminist, Foucaultian, and Indian perspectives, we ask whether disability is socially constructed, how medical and social models define it, whose voices get dismissed as ’unreliable’ in clinics and courts, and how disability challenges our deepest ideas of equality, care, and a good life.',
+    simpleOverviewHi:
+      'मान लीजिए एक ऐसी इमारत है जहाँ सिर्फ सीढ़ियाँ हैं और कोई ramp नहीं है: तो wheelchair इस्तेमाल करने वाले व्यक्ति को जो दिक्कत हो रही है, उसकी वजह उसके पैर हैं या वह architect जिसने मान लिया कि हर कोई चलता है? Philosophy ने लंबे समय तक ’normal’ इंसान को जवान, पूरी तरह सक्षम (able-bodied) और आत्मनिर्भर मानकर चला—और disability को या तो एक निजी medical tragedy समझा या बिल्कुल नजरअंदाज कर दिया। यह course इस सोच को पूरी तरह पलट देता है। Analytic, feminist, Foucaultian और Indian नजरियों को जोड़ते हुए हम पूछते हैं कि क्या disability socially constructed है, Medical Model और Social Model इसे कैसे समझते हैं, किन लोगों की बात को clinics और courts में ’unreliable’ मानकर टाल दिया जाता है, और disability हमारी equality, care और अच्छे जीवन (good life) की बुनियादी समझ को कैसे चुनौती देती है।',
     whatIsIt:
       '**Philosophy and Disability (`DU DSE 40`, 4 Credits, New in NEP 2025–26)** interrogates how Western analytic, continental, feminist, and Indian philosophical traditions have historically conceptualized—or erased—bodily, sensory, and cognitive variation. Moving systematically from **social construction and democratic equality (`Hacking 1999; Anderson 1999`)** through **ontological models, Foucaultian biopower, and definitional skepticism (`Wasserman 2018; Tremain 2018; Beaudry 2016`)**, into **linguistic politics and epistemic injustice (`Linton 2010; Scully 2020`)**, and culminating in **the ethics of care, dependency, and value-neutrality (`Kittay 2011; Barnes 2014`)**, DSE 40 demonstrates that disability is neither a peripheral bioethical anomaly nor a purely private medical tragedy—it tests the core foundations of ontology, epistemology, and justice.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Establishes the conceptual and normative groundwork of the course through **Ian Hacking (1999)** (*“Why Ask What?”*, in *The Social Construction of What?*, pp. 1–34) and **Elizabeth S. Anderson (1999)** (*“What Is the Point of Equality?”*, *Ethics* 109(2): 287–337), introducing how disability categories are constructed as interactive human kinds and how egalitarian justice must reject condescending deficit-compensation in favor of democratic social standing.',
       simpleIntro:
         'When people say something like ’money’ or ’gender’ or ’disability’ is socially constructed, what do they actually mean? Surely a broken bone or blindness is physically real, not just made up in conversation! This opening unit untangles that puzzle using Ian Hacking’s famous toolkit: a condition can be physically real while the labels, buildings, and expectations around it change how people experience it—and even change people themselves in a feedback loop. We then ask Elizabeth Anderson’s crucial question: should equality treat disabled people with charitable pity, or ensure everyone can stand together as equal democratic citizens?',
+      simpleIntroHi:
+        'जब लोग कहते हैं कि ’पैसा’, ’gender’ या ’disability’ socially constructed है, तो उनका असली मतलब क्या होता है? जाहिर है टूटी हड्डी या अंधापन सिर्फ बातचीत में गढ़ी गई कोई बात नहीं, बल्कि physically real है! यह पहली unit Ian Hacking के मशहूर toolkit से इस उलझन को सुलझाती है: कोई condition physically real हो सकती है, जबकि उसके आसपास बने labels, इमारतें और उम्मीदें यह बदल देती हैं कि लोग उसे कैसे महसूस करते हैं—और एक feedback loop में वे खुद इंसान को भी बदल देती हैं। इसके बाद हम Elizabeth Anderson का अहम सवाल उठाते हैं: क्या equality का मतलब disabled लोगों पर दया (charitable pity) दिखाना है, या ऐसा समाज बनाना है जहाँ हर कोई बराबर के democratic citizens की तरह साथ खड़ा हो सके?',
       readingGuides: [
         {
           citation: 'Hacking (1999); Anderson (1999)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Hacking separates brute physical facts from social categories: unlike rocks (’indifferent kinds’), people react to being labeled (’interactive kinds’)—a diagnosis changes how others treat you and how you see yourself. Anderson critiques equality theories that offer insulting pity for ’bad luck,’ arguing true equality ensures everyone participates as equals in public life.',
           deepInsight:
             'Hacking introduces the ’matrix’ of institutions and six grades of social-construction commitment alongside the ’looping effect’ of interactive human kinds. Anderson attacks luck egalitarianism’s demeaning compensation logic, advancing ’democratic equality’ centered on dismantling oppressive social hierarchies and securing capabilities for equal civic standing.',
+          simpleTakeawayHi:
+            'Hacking बुनियादी physical facts और social categories के बीच साफ फर्क करते हैं: पत्थरों (’indifferent kinds’) के उलट, इंसान अपने ऊपर लगे label पर react करते हैं (’interactive kinds’)—एक diagnosis बदल देता है कि दूसरे आपके साथ कैसा बर्ताव करते हैं और आप खुद को कैसे देखते हैं। Anderson उन equality theories की आलोचना करती हैं जो ’bad luck’ के नाम पर अपमानजनक pity और मुआवजा बाँटती हैं, और कहती हैं कि असली equality का मतलब है हर किसी का public life में बराबरी से शामिल होना।',
+          deepInsightHi:
+            'Hacking संस्थाओं के ’matrix’ और social-construction commitment की six grades के साथ interactive human kinds के ’looping effect’ की व्याख्या करते हैं। Anderson luck egalitarianism के अपमानजनक compensation logic पर हमला करती हैं और ’democratic equality’ पेश करती हैं, जिसका फोकस दमनकारी social hierarchies को तोड़कर बराबर civic standing के लिए capabilities सुरक्षित करने पर है।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Ian Hacking (1999): Social Construction, the Matrix & Six Grades of Commitment',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Ian Hacking (1999) बताते हैं कि जब लोग कहते हैं कि कोई चीज़ (जैसे gender या disability) ’socially constructed’ है, तो वे अक्सर आपस में उलझ जाते हैं क्योंकि वे साफ नहीं करते कि क्या बना है—सिर्फ एक idea, खुद इंसान, या पूरा institutional **matrix**। सीधी भाषा में, constructionism यह दिखाना चाहता है कि जो चीज़ आज हमें ’natural’ और अटल (inevitable) लगती है—जैसे सीढ़ियों वाली दुनिया में disability का अनुभव—वह असल में हमारे इतिहास और संस्थाओं की देन है और वैसी होना जरूरी नहीं है।',
+          simpleDeepHi:
+            'Hacking (1999, pp. 1–34) के मुताबिक serious social constructionism सिर्फ शब्दों का खेल नहीं है, बल्कि एक institutional **Matrix** (schools, clinics, laws, architecture) की बात करता है। वे constructionist दावों को **six grades of commitment** में बाँटते हैं—historical (यह आज जैसा है वैसा इतिहास से बना) से लेकर ironic, reformist, unmasking, rebellious और revolutionary (इसे पूरी तरह बदलना चाहिए) तक।',
           layer1_whatIsIt:
             'In *“Why Ask What?”* (`1999, pp. 1–34`), **Ian Hacking** diagnoses why debates over “the social construction of X” (`gender, race, mental illness, disability`) talk past one another: theorists blur *what* is constructed (**an idea/classification vs. an object/person vs. a causal matrix**), and blur *how strongly* they challenge it. Hacking shows that serious social constructionists expose how a seemingly natural, inevitable category **need not have existed (`contingency`)** and is sustained by a concrete **matrix** of institutions, laws, diagnostics, buildings, and practices.',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Indifferent vs. Interactive Kinds & The Looping Effect (`Hacking 1999`)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'मान लीजिए वैज्ञानिक Pluto को ’planet’ की जगह ’dwarf planet’ कह दें—तो क्या Pluto बुरा मानेगा या अपना रास्ता बदल लेगा? बिल्कुल नहीं! Hacking ऐसे वर्गों को **Indifferent Kinds** कहते हैं जिन्हें हमारे labels से कोई फर्क नहीं पड़ता। इसके उलट, इंसान **Interactive Kinds** हैं: जब किसी को ’autistic’ या ’disabled’ का label मिलता है, तो वह खुद इस label को समझता है, उस पर react करता है और कई बार उससे जुड़कर या लड़कर खुद को बदलता है।',
+          simpleDeepHi:
+            'Hacking (1999, pp. 31–34) इसे **Looping Effect** कहते हैं: पहले विशेषज्ञ और संस्थाएं (matrix) एक human category बनाते हैं; फिर लोग उस classification के हिसाब से अपने व्यवहार और पहचान को ढालते हैं (या उसका विरोध करते हैं); और फिर लोगों के बदले हुए व्यवहार की वजह से विशेषज्ञों को खुद उस category को बदलना पड़ता है।',
           layer1_whatIsIt:
             'At the heart of **Hacking’s (`1999, pp. 31–34` and throughout)** epistemology sits a razor-sharp divide between **Indifferent Kinds** (`classifications like quarks, plutonium, or mud that do not know or care how we classify them`) and **Interactive Kinds** (`classifications of human beings—such as “autistic,” “disabled,” “genius,” or “refugee”—where classified people become aware of the label, interpret it, resist or embrace it, and thereby change their behavior, forcing the classification itself to change in a continuous **Looping Effect**`).',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Elizabeth Anderson (1999): Democratic Equality vs. Luck-Egalitarian Pity & Stigma',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'कल्पना कीजिए सरकार किसी disabled नागरिक को चिट्ठी भेजे: ’हम मानते हैं कि कुदरत ने आपके साथ नाइंसाफी की है (brute bad luck), इसलिए तरस खाकर हम आपको पैसे दे रहे हैं।’ Elizabeth Anderson (1999) कहती हैं कि यह **Luck Egalitarianism** लोगों की मदद कम और बेइज्जती ज्यादा करता है। असली **Democratic Equality** दया या भीख पर नहीं, बल्कि बराबरी के रिश्ते (relational standing) पर टिकी होती है—जहाँ समाज में ऐसी सुविधाएँ और सम्मान हों कि हर नागरिक बिना शर्म के बराबर हिस्सा ले सके।',
+          simpleDeepHi:
+            'Anderson (1999, pp. 287–337) Luck Egalitarianism (Dworkin, Arneson, Cohen) की चार तरह से आलोचना करती हैं: यह ’brute luck vs. option luck’ के नाम पर लोगों की गलतियों की जाँच करती है, पंगुता को ’inferior body’ मानकर paternalistic pity थोपती है, और सामाजिक ढाँचे (accessible transport, discrimination) को बदलने के बजाय सिर्फ cash compensation पर रुक जाती है। इसके मुकाबले Democratic Equality सबके लिए equal civic capabilities पक्की करती है।',
           layer1_whatIsIt:
             'In *“What Is the Point of Equality?”* (*Ethics* `109(2), 1999, pp. 287–337`), **Elizabeth S. Anderson** launches a landmark attack on **Luck Egalitarianism** (`associated with Ronald Dworkin, Richard Arneson, and G. A. Cohen`), which defines justice as neutralizing unchosen “brute bad luck” (`including congenital disability`) through cash compensation. Anderson argues this model treats disabled people with **condescending pity and intrusive “inferiority audits,”** proposing instead **Democratic Equality**: a **relational** ideal whose point is ending oppression and guaranteeing every citizen the capabilities to stand as **an equal member of a democratic community**.',
           layer2_whyItMattersAndAnalogy:
@@ -210,6 +230,8 @@ const suite: CourseStudySuite = {
         'Examines competing ontological models and philosophical strategies for defining disability via **David Wasserman (2018)** (*“Disability: Definitions and Models”*, *Stanford Encyclopedia of Philosophy*), **Shelley Lynn Tremain (2018)** (*“Philosophy and the Apparatus of Disability”*, *Oxford Handbook of Philosophy and Disability*, pp. 82–99), and **Jonas-Sébastien Beaudry (2016)** (*“Theoretical Strategies to Define Disability”*, *Journal of Medicine and Philosophy* 41(2): 210–232), enriched by **Kingma (2007)** on health/normalcy and **Siebers (2008)** on the new realism of the body.',
       simpleIntro:
         'If you ask a doctor, a disability rights activist, and a philosopher ’What is disability?’, you may get three totally different answers. Does disability mean an individual body part isn’t working properly (the medical model), an unaccommodating society putting barriers in the way (the social model), or an interaction between both? This unit maps the major theories of disability. We examine David Wasserman’s clear comparison of rival definitions, Shelley Tremain’s Foucaultian argument that even the line between ’natural impairment’ and ’social barrier’ is shaped by power, and Jonas-Sébastien Beaudry’s call to stay flexible rather than hunting one rigid formula.',
+      simpleIntroHi:
+        'अगर आप एक doctor, एक disability rights activist और एक philosopher से पूछें कि ’disability क्या है?’, तो शायद आपको तीन बिल्कुल अलग जवाब मिलें। क्या disability का मतलब यह है कि शरीर का कोई हिस्सा ठीक से काम नहीं कर रहा (Medical Model), या एक असहयोगी समाज रास्ते में रुकावटें खड़ी कर रहा है (Social Model), या फिर दोनों के बीच की बातचीत? यह unit disability की प्रमुख theories का नक्शा खींचती है। हम David Wasserman द्वारा अलग-अलग definitions की साफ तुलना देखते हैं, Shelley Tremain का Foucaultian तर्क समझते हैं कि ’natural impairment’ और ’social barrier’ की लकीर भी सत्ता (power) से तय होती है, और Jonas-Sébastien Beaudry की यह सलाह देखते हैं कि एक सख्त formula ढूँढने के बजाय लचीला न्याय-केंद्रित नजरिया अपनाना बेहतर है।',
       readingGuides: [
         {
           citation: 'Wasserman (2018); Tremain (2018); Beaudry (2016)',
@@ -217,6 +239,10 @@ const suite: CourseStudySuite = {
             'Wasserman maps the classic debate between the medical model (fixing bodies) and the social model (fixing ramps and attitudes), plus middle-ground relational views. Tremain goes deeper, arguing that what doctors label ’normal’ vs. ’impaired’ is already shaped by social power. Beaudry suggests skipping one rigid dictionary definition in favor of flexible justice-focused approaches.',
           deepInsight:
             'Wasserman surveys medical, social, welfarist, and interactive/relational models across conceptual and normative adequacy tests. Tremain deploys Foucault’s biopower and ’apparatus’ (dispositif) to denaturalize the impairment/disability distinction itself, while Beaudry critiques both medical essentialism and strict social-model dogmatism via open-ended, pluralistic theoretical strategies.',
+          simpleTakeawayHi:
+            'Wasserman Medical Model (शरीर को ठीक करना) और Social Model (ramps और सोच को ठीक करना) के बीच की पुरानी बहस और बीच के relational नजरियों को साफ समझाते हैं। Tremain और गहराई में जाकर कहती हैं कि डॉक्टर जिसे ’normal’ बनाम ’impaired’ कहते हैं, वह भी पहले से social power से तय होता है। Beaudry सुझाव देते हैं कि एक सख्त dictionary परिभाषा की जगह हमें हालात के हिसाब से न्याय और जरूरतों पर ध्यान देना चाहिए।',
+          deepInsightHi:
+            'Wasserman medical, social, welfarist और interactive/relational models को conceptual और normative कसौटियों पर परखते हैं। Tremain Foucault के biopower और ’apparatus’ (dispositif) का इस्तेमाल करके impairment और disability के बुनियादी फर्क को ही natural मानने से इनकार करती हैं, जबकि Beaudry open-ended, pluralistic theoretical strategies के जरिए medical essentialism और कट्टर social-model dogmatism दोनों की सीमाएँ दिखाते हैं।',
         },
       ],
       concepts: [
@@ -224,6 +250,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'David Wasserman (2018): Medical, Social, Welfarist & Relational Models of Disability',
           tier: 'Basic',
+          simpleBasicsHi:
+            'सोचिए एक wheelchair user बारह सीढ़ियों वाली library में क्यों नहीं जा पा रहा? **Medical Model** कहेगा: ’पैर काम नहीं कर रहे, इलाज चाहिए।’ **Social Model** कहेगा: ’शरीर में **impairment** है, लेकिन **disability** तो उन सीढ़ियों और बिना lift की इमारत ने पैदा की है!’ David Wasserman (2018) इन दोनों के साथ-साथ **Welfarist Model** (जो जीवन की भलाई कम होने पर ध्यान देता है) और **Relational/Interactive Model** (जो शरीर और माहौल के तालमेल या mismatch को देखता है) को साफ समझाते हैं।',
+          simpleDeepHi:
+            'Wasserman (2018) चारों models की कमजोरियाँ और ताकत दिखाते हैं: Medical Model (जो Boorsean naturalism और ’species-typical normal functioning’ पर टिका है) सामाजिक भेदभाव को छिपा देता है; कट्टर Social Model शारीरिक दर्द और सीमाओं को नजरअंदाज कर सकता है; जबकि Relational/Interactive Model मानता है कि disability किसी एक में नहीं, बल्कि शरीर की विशेषताओं और सामाजिक-भौतिक माहौल के interaction से पैदा होती है।',
           layer1_whatIsIt:
             'In his landmark *SEP* survey *“Disability: Definitions and Models”* (`2018`), **David Wasserman** (`with Adrienne Asch, Jeffrey Blustein, and Daniel Putnam`) classifies the core theoretical models of disability: the **Medical (Individual) Model** (`treating disadvantage as caused directly by bodily pathology`), the **Social Model** (`separating neutral physiological *impairment* from *disability* imposed by exclusionary society`), the **Welfarist Account** (`defining disability purely as a stable bodily/mental state reducing well-being`), and **Relational / Interactive Models** (`such as the Nordic relational approach and WHO ICF, treating disability as an ongoing mismatch between body and environment`).',
           layer2_whyItMattersAndAnalogy:
@@ -241,6 +271,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Shelley Lynn Tremain (2018): Foucaultian Biopower & the Apparatus of Disability',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'आम तौर पर Social Model मान लेता है कि ’impairment’ (जैसे कम सुनाई देना या अलग तरह से चलना) तो कुदरत से मिला है, और समाज सिर्फ ’disability’ (रुकावटें) बनाता है। Shelley Tremain (2018) Michel Foucault के विचारों से इस लकीर को भी तोड़ देती हैं: उनका कहना है कि हम किस शारीरिक अंतर को ’normal’ कहते हैं और किसे ’impairment’ मानकर नापते-तौलते हैं, वह कोई शुद्ध प्राकृतिक सच नहीं बल्कि समाज, चिकित्सा और कानून की सत्ता का बनाया हुआ हिस्सा है।',
+          simpleDeepHi:
+            'Tremain (2018, pp. 82–99) Foucault के **Biopower** और **Apparatus (dispositif)** का इस्तेमाल करके दिखाती हैं कि आधुनिक सत्ता लोगों को सिर्फ दबाती नहीं, बल्कि clinics, tests और demographics के जरिए ’normal’ के पैमाने बनाकर खुद ’impairment’ की category गढ़ती है। इसलिए वे Medicalism के साथ-साथ British Social Model के nature/society binary की भी आलोचना करती हैं।',
           layer1_whatIsIt:
             'In *“Philosophy and the Apparatus of Disability”* (`2018, pp. 82–99`), **Shelley Lynn Tremain** deploys **Michel Foucault’s** concepts of **biopower** and the **apparatus (`dispositif`)** to radicalize disability theory—arguing that *both* the Medical Model *and* mainstream philosophy (including even the British Social Model!) mistakenly treat **“impairment” as a pre-social, purely natural biological given** rather than recognizing how medical, statistical, legal, and philosophical apparatuses *produce and materialize* impairment itself.',
           layer2_whyItMattersAndAnalogy:
@@ -258,6 +292,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Jonas-Sébastien Beaudry (2016): Beyond Rigid Definitions toward Open-Ended Strategies',
           tier: 'Expert',
+          simpleBasicsHi:
+            'जैसे ’खेल’ (game) या ’परिवार’ की एक ऐसी सख्त dictionary परिभाषा बनाना नामुमकिन है जो हर स्थिति में फिट बैठे, वैसे ही disability की भी एक अकेली watertight परिभाषा बनाने की हर कोशिश फेल हो जाती है। Jonas-Sébastien Beaudry (2016) कहते हैं कि एक सख्त formula के पीछे भागने में समय बर्बाद करने के बजाय, हमें अलग-अलग संदर्भों (जैसे कानून, इलाज या सम्मान) में होने वाले असली नुकसान और जरूरतों पर सीधा ध्यान देना चाहिए।',
+          simpleDeepHi:
+            'Beaudry (2016, pp. 210–232) दिखाते हैं कि disability एक value-laden और ’essentially contested’ concept है, इसलिए कोई भी single-axis model (चाहे purely medical, social या welfarist) boundary failures से नहीं बच सकता। वे rigid definitions को छोड़कर open-ended, contextual और family-resemblance strategies अपनाने का समर्थन करते हैं ताकि न्याय के व्यावहारिक मुद्दों से न भटका जाए।',
           layer1_whatIsIt:
             'In *“Theoretical Strategies to Define Disability”* (*The Journal of Medicine and Philosophy* `41(2), 2016, pp. 210–232`), **Jonas-Sébastien Beaudry** investigates why every attempt by philosophers, bioethicists, and jurists to lock down a single, airtight, necessary-and-sufficient **model or definition of disability** (`Medical, Social, Welfarist, or Interactive`) generates stubborn counterexamples and political exclusions. Beaudry argues that disability is **inherently value-laden and essentially contested**, recommending instead **open-ended, contextual, or family-resemblance strategies** tailored to specific moral and legal problems rather than rigid metaphysical gatekeeping.',
           layer2_whyItMattersAndAnalogy:
@@ -358,6 +396,8 @@ const suite: CourseStudySuite = {
         'Turns from ontology to language, meaning-making, and epistemic authority via **Simi Linton (2010)** (*“Reassigning Meaning”*, in L. Davis ed. *The Disability Studies Reader*, 3rd ed., pp. 161–172) and **Jackie Leach Scully (2020)** (*“Epistemic Exclusion, Injustice, and Disability”*, *Oxford Handbook of Philosophy and Disability*, pp. 296–309), illuminating how euphemisms mask power and how disabled testimony suffers systemic epistemic exclusion (`contextualized with Siebers 2008 and Ghai 2015`).',
       simpleIntro:
         'Notice how everyday language talks about disability: phrases like ’wheelchair-bound’ or ’suffers from autism,’ or polite euphemisms like ’differently abled’ that tiptoe around reality. And notice how often doctors, teachers, or judges talk over disabled people instead of believing what they say about their own pain or needs. This unit builds an ’epistemology of disability’—how disability affects who gets heard and believed. We follow Simi Linton’s call to reclaim honest language, and Jackie Leach Scully’s account of ’epistemic injustice,’ where prejudice strips disabled speakers of credibility before they finish a sentence.',
+      simpleIntroHi:
+        'ध्यान दीजिए कि आम भाषा में disability के बारे में कैसे बात होती है: ’wheelchair-bound’ या ’bechara victim’ जैसे शब्द, या फिर ’differently abled’ जैसे मीठे euphemisms जो असली हकीकत से आँख चुराते हैं। और यह भी देखिए कि डॉक्टर, शिक्षक या जज कितनी बार disabled लोगों की अपनी बात सुनने के बजाय उनके ऊपर से बात कर देते हैं। यह unit एक ’epistemology of disability’ बनाती है—यानी disability इस बात को कैसे प्रभावित करती है कि किसकी बात सुनी और सच मानी जाती है। हम Simi Linton की ईमानदार भाषा वापस पाने की पुकार सुनते हैं, और Jackie Leach Scully का ’epistemic injustice’ का सिद्धांत समझते हैं जहाँ पूर्वाग्रह (prejudice) किसी की बात पूरी होने से पहले ही उसकी विश्वसनीयता (credibility) छीन लेता है।',
       readingGuides: [
         {
           citation: 'Linton (2010); Scully (2020)',
@@ -365,6 +405,10 @@ const suite: CourseStudySuite = {
             'Linton shows how medicalized labels and cute euphemisms alike hide real pride and real barriers, urging communities to reclaim direct, respectful language. Scully reveals ’epistemic injustice’: disabled people are routinely doubted as witnesses to their own bodies (’testimonial injustice’) and lack mainstream concepts for sharing their lived experience (’hermeneutical injustice’).',
           deepInsight:
             'Linton critiques both pathologizing clinical terminology and depoliticizing euphemisms in disability representation. Extending Miranda Fricker, Scully analyzes ’global epistemic incapacity’—where bias against a specific impairment bleeds into distrust of a person’s entire testimony—while highlighting the distinct embodied epistemic authority of disabled knowers.',
+          simpleTakeawayHi:
+            'Linton दिखाती हैं कि बीमार दिखाने वाले medical labels और प्यारे दिखने वाले euphemisms दोनों ही असली गर्व और सामाजिक रुकावटों को छिपाते हैं, इसलिए समुदाय को सीधी, सम्मानजनक भाषा अपनानी चाहिए। Scully ’epistemic injustice’ उजागर करती हैं: disabled लोगों पर उनके अपने शरीर की गवाही में ही शक किया जाता है (’testimonial injustice’) और उनके अनुभव साझा करने के लिए आम भाषा में शब्द ही नहीं होते (’hermeneutical injustice’)।',
+          deepInsightHi:
+            'Linton disability representation में pathologizing clinical शब्दावली और राजनीति को कमजोर करने वाले euphemisms दोनों की आलोचना करती हैं। Miranda Fricker के सिद्धांत को आगे बढ़ाते हुए Scully ’global epistemic incapacity’ का विश्लेषण करती हैं—जहाँ किसी एक खास impairment के प्रति पूर्वाग्रह व्यक्ति की पूरी गवाही पर अविश्वास बन जाता है—और disabled knowers की खास embodied epistemic authority को सामने लाती हैं।',
         },
       ],
       concepts: [
@@ -372,6 +416,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Simi Linton (2010): Reassigning Meaning, Medical Labels & the Politics of Euphemisms',
           tier: 'Basic',
+          simpleBasicsHi:
+            'कई बार लोग अच्छे इरादे से ’disabled’ कहने से झिझकते हैं और ’differently abled’ या ’special needs’ जैसे मीठे शब्द इस्तेमाल करते हैं। Simi Linton (2010) समझाती हैं कि एक तरफ ’invalid’ या ’confined to a wheelchair’ जैसे शब्द इंसान को दयनीय मरीज बना देते हैं, तो दूसरी तरफ मीठे euphemisms असली भेदभाव और सामाजिक रुकावटों पर पर्दा डाल देते हैं। इसलिए वे गर्व और राजनीतिक पहचान के साथ ’disabled’ शब्द को अपनाने और ’normal’ की जगह **’nondisabled’** कहने पर जोर देती हैं।',
+          simpleDeepHi:
+            'Linton (2010, pp. 161–172) दिखाती हैं कि भाषा सिर्फ विवरण नहीं देती, बल्कि यह तय करती है कि कौन ’normal’ है और किसे तंग दायरे में रखा जाए। ’Wheelchair-bound’ जैसा शब्द इस सच को छिपाता है कि wheelchair इंसान को कैद नहीं करती बल्कि आज़ादी देती है, और ’special needs’ बुनियादी अधिकारों (जैसे ramp या sign language) को किसी खास अहसान जैसा दिखाता है।',
           layer1_whatIsIt:
             'In *“Reassigning Meaning”* (`2010, pp. 161–172`), **Simi Linton** analyzes how dominant vocabulary around disability serves the comfort and authority of nondisabled society rather than disabled people’s self-understanding. Linton critiques both **derogatory/medicalized labels** (`“invalid,” “cripple,” “handicapped,” “victim”`) and seemingly polite **euphemisms** (`“differently abled,” “physically challenged,” “special needs”`), urging the disability community to **reclaim “disabled”** as a politicized collective identity and adopt **“nondisabled”** (instead of “normal” or “able-bodied”) to expose unmarked privilege.',
           layer2_whyItMattersAndAnalogy:
@@ -389,6 +437,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Jackie Leach Scully (2020): Testimonial & Hermeneutical Injustice in Disability',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'मान लीजिए एक chronic pain वाली महिला डॉक्टर को बताती है कि उसे सीने में अजीब दर्द है, लेकिन डॉक्टर यह मानकर बात टाल दे कि ’disabled मरीज तो घबराते ही रहते हैं’—यह **Testimonial Injustice** है, जहाँ पहचान से जुड़े पूर्वाग्रह के कारण किसी की सच्ची गवाही पर कम भरोसा किया जाता है। वहीं, अगर समाज में ’sensory overload’ या ’ableism’ जैसे अनुभव को समझाने के लिए आम शब्द ही न हों, तो इसे **Hermeneutical Injustice** कहते हैं।',
+          simpleDeepHi:
+            'Jackie Leach Scully (2020, pp. 296–309) Miranda Fricker के framework को disability पर लागू करती हैं। Testimonial injustice में ableist stereotypes disabled वक्ताओं का credibility deficit पैदा करते हैं, जबकि Hermeneutical injustice तब होती है जब disabled लोगों को ज्ञान बनाने वाले मंचों से बाहर रखने के कारण उनकी lived experience को नाम देने वाले साझा concepts ही विकसित नहीं हो पाते।',
           layer1_whatIsIt:
             'In *“Epistemic Exclusion, Injustice, and Disability”* (`2020, pp. 296–309`), **Jackie Leach Scully** adapts **Miranda Fricker’s** theory of **epistemic injustice** to show how disabled people are systematically wronged specifically *in their capacity as knowers*. **Testimonial injustice** occurs when identity prejudice causes listeners (`doctors, judges, policymakers`) to downgrade a disabled speaker’s credibility; **hermeneutical injustice** occurs when society’s shared interpretive vocabulary lacks concepts generated from disabled experience, leaving disabled people unable to make their lived reality intelligible to others—or sometimes even to themselves.',
           layer2_whyItMattersAndAnalogy:
@@ -406,6 +458,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Global Epistemic Incapacity & Embodied Authority (`Scully 2020; Siebers 2008; Ghai 2015`)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'आपने अक्सर देखा होगा कि लोग wheelchair पर बैठे व्यक्ति के बजाय उसके साथ खड़े साथी से पूछते हैं, ’क्या ये चाय में चीनी लेंगे?’ मानो पैरों से न चल पाने से कान, जुबान और दिमाग भी काम करना बंद कर देते हों! Scully (2020) इसे **Global Epistemic Incapacity** कहती हैं—जहाँ एक छोटे या सीमित शारीरिक/संवेदी अंतर से लोग मान लेते हैं कि वह व्यक्ति पूरी तरह सोचने-समझने और अपनी बात कहने के काबिल ही नहीं है।',
+          simpleDeepHi:
+            'Scully (2020, pp. 296–309) दिखाती हैं कि localized impairment से पूरे व्यक्ति को अयोग्य मान लेना (’spillover exclusion’) और उन्हें पहले से ही बातचीत से बाहर रखना (’pre-emptive exclusion’) गहरी epistemic हिंसा है। Tobin Siebers (2008) और Anita Ghai (2015) के साथ जोड़कर देखें तो इस अन्याय को तोड़ने के लिए disabled लोगों के अपने शरीर से उपजे ज्ञान (**embodied epistemic authority**) को केंद्र में रखना जरूरी है।',
           layer1_whatIsIt:
             'Going beyond Fricker’s basic categories, **Jackie Leach Scully (`2020, pp. 296–309`)** diagnoses **epistemic exclusion** and the attribution of **“global epistemic incapacity”**: the pervasive non-disabled assumption that having *one specific physical, sensory, or cognitive impairment* renders a person broadly unreliable as a moral, political, or self-reporting agent across *all* domains. Countering this requires recognizing **disabled people’s distinctive epistemic authority** rooted in embodied experience (`linking Tobin Siebers’s 2008 “complex embodiment” and Anita Ghai’s 2015 South Asian context`).',
           layer2_whyItMattersAndAnalogy:
@@ -506,6 +562,8 @@ const suite: CourseStudySuite = {
         'Confronts the ethical and axiological climax of the course through **Eva Feder Kittay (2011)** (*“The Ethics of Care, Dependence, and Disability”*, *Ratio Juris* 24(1): 49–58) and **Elizabeth Barnes (2014)** (*“Valuing Disability, Causing Disability”*, *Ethics* 125(1): 88–113), pairing universal care justice (`inevitable dependency` and *doulia*) with Barnes’s **Mere-Difference** defense and resolution of the causing/removing asymmetry (`contextualized via Howard & Aas 2018 and Anita Ghai 2015`).',
       simpleIntro:
         'Imagine a philosophy class debating whether caring for someone with a severe cognitive disability is merely a heavy burden, or whether having a disability automatically makes someone’s life worse. Those questions touch raw nerves because they affect real healthcare policies, family support, and dignity. This final unit investigates ethics, care, and the value of disability. Eva Feder Kittay reminds us that every single human begins and often ends life utterly dependent on others—so care work deserves shared societal backing (’doulia’). Elizabeth Barnes then argues disability is often a neutral ’mere difference,’ not inherently a tragedy.',
+      simpleIntroHi:
+        'सोचिए एक philosophy की क्लास इस बात पर बहस कर रही है कि क्या गंभीर cognitive disability वाले व्यक्ति की देखभाल करना सिर्फ एक भारी बोझ है, या क्या disability होने से जीवन अपने आप कम अच्छा हो जाता है। ये सवाल गहरी भावनाओं को छूते हैं क्योंकि इन्हीं से असली healthcare policies, परिवारों को मिलने वाली मदद और इंसान की गरिमा तय होती है। यह आखिरी unit ethics, care और disability के मूल्य की पड़ताल करती है। Eva Feder Kittay याद दिलाती हैं कि हर इंसान जिंदगी की शुरुआत और अक्सर आखिरी वक्त में दूसरों पर पूरी तरह निर्भर रहता है—इसलिए care work को पूरे समाज का सहारा (’doulia’) मिलना चाहिए। फिर Elizabeth Barnes तर्क देती हैं कि disability अक्सर एक तटस्थ ’mere difference’ है, अपने आप में कोई त्रासदी नहीं।',
       readingGuides: [
         {
           citation: 'Kittay (2011); Barnes (2014)',
@@ -513,6 +571,10 @@ const suite: CourseStudySuite = {
             'Kittay argues independence is a myth: we all depend on caregivers at some point, so society owes support to those who care for others (’caring for the caregiver’). Barnes contends disability—like being gay or left-handed—is often a ’mere difference’ rather than an automatic ’bad difference’; much of its hardship comes from prejudice and costly transitions, not the body itself.',
           deepInsight:
             'Kittay challenges Rawlsian ideals of fully independent contractors through an ethics of care grounded in inevitable human dependency and ’doulia’ (public reciprocity for dependency workers). Barnes distinguishes ’mere-difference’ from ’bad-difference’ accounts of disability, explaining high transition costs and resolving the seeming asymmetry between valuing disability and refraining from causing it.',
+          simpleTakeawayHi:
+            'Kittay तर्क देती हैं कि पूरी तरह आत्मनिर्भर होने का विचार एक झूठ है: हम सब कभी न कभी देखभाल करने वालों पर निर्भर होते हैं, इसलिए समाज का फर्ज है कि जो दूसरों की देखभाल करते हैं उन्हें भी सहारा दे (’caring for the caregiver’)। Barnes कहती हैं कि disability—बाएं हाथ से लिखने या अलग पहचान की तरह—अक्सर एक ’mere difference’ है, न कि अपने आप ’bad difference’; इसकी ज़्यादातर मुश्किलें शरीर से नहीं बल्कि भेदभाव और बदलाव के कठिन दौर (transition costs) से आती हैं।',
+          deepInsightHi:
+            'Kittay पूरी तरह स्वतंत्र contractors वाले Rawlsian आदर्शों को चुनौती देती हैं और अनिवार्य मानवीय निर्भरता (inevitable dependency) व ’doulia’ (dependency workers के लिए सार्वजनिक सहयोग) पर आधारित care ethics रखती हैं। Barnes ’mere-difference’ और ’bad-difference’ दृष्टिकोणों में फर्क करती हैं, ऊँचे transition costs को समझाती हैं, और यह पहेली सुलझाती हैं कि disability को सम्मान देना और उसे जानबूझकर पैदा करने से बचना—इन दोनों बातों में कोई विरोधाभास क्यों नहीं है।',
         },
       ],
       concepts: [
@@ -520,6 +582,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Eva Feder Kittay (2011): Ethics of Care, Inevitable Dependency & Doulia',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अक्सर राजनीति और ethics की किताबें मान लेती हैं कि समाज ’आत्मनिर्भर, तार्किक और बराबर सौदेबाजी करने वाले’ लोगों से बनता है। Eva Feder Kittay (2011) पूछती हैं: फिर छोटे बच्चों, गंभीर रूप से बीमार या बुजुर्गों और उनकी देखभाल करने वाली माताओं-परिजनों का क्या? असल में **inevitable dependency** हर इंसान की सच्चाई है, और जो लोग दूसरों की देखभाल करते हैं (**dependency workers**), वे खुद समाज की मदद के बिना आर्थिक-सामाजिक रूप से कमजोर पड़ जाते हैं—इसलिए समाज को **Doulia** (caregiver की देखभाल) का इंतजाम करना चाहिए।',
+          simpleDeepHi:
+            'Kittay (2011, pp. 49–58) Rawls के hyper-cognitive contractarianism को चुनौती देती हैं और **inevitable dependency** (जैविक निर्भरता) तथा **derivative dependency** (देखभाल करने वाले की सामाजिक-आर्थिक निर्भरता) के बीच साफ फर्क करती हैं। उनकी **Doulia** की अवधारणा पक्की करती है कि सार्वजनिक संस्थाएँ care work का बोझ सिर्फ परिवारों या औरतों पर न डालें, बल्कि दोनों—disabled व्यक्ति और caregiver—की गरिमा बचाएँ।',
           layer1_whatIsIt:
             'In *“The Ethics of Care, Dependence, and Disability”* (*Ratio Juris* `24(1), 2011, pp. 49–58`), **Eva Feder Kittay** challenges mainstream Western liberal political philosophy (`especially John Rawls’s ideal of justice among “fully cooperating, independent, rational contractors”`) by centering **inevitable human dependency** (`infancy, severe illness, frailty, and profound cognitive/physical disability`). To ensure neither cared-for disabled individuals nor **dependency workers** (`predominantly women, migrants, and family caregivers`) are exploited, Kittay anchors public care justice in the principle of ***doulia***: society must care for those who care for the dependent.',
           layer2_whyItMattersAndAnalogy:
@@ -537,6 +603,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Elizabeth Barnes (2014): Mere-Difference vs. Bad-Difference & Transition Costs',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'बहुत से nondisabled लोग मान लेते हैं कि न देख पाना या wheelchair इस्तेमाल करना जीवन को अपने आप ही कमतर बनाता है (**Bad-Difference View**)—जबकि कई disabled लोग अपनी जिंदगी से उतने ही खुश मिलते हैं। Elizabeth Barnes (2014) **Mere-Difference View** रखती हैं: disability बस शरीर का एक तटस्थ अलग रूप है (जैसे बाएं हाथ से काम करना), न कि अपने आप में बुरी चीज़। जब किसी को अचानक बाद में disability होती है, तो शुरुआती दुख और मुश्किलें शरीर के ’बुरे’ होने से नहीं बल्कि नए तरीके से जीना सीखने की कीमत (**Transition Costs**) और समाज के पूर्वाग्रह से आती हैं।',
+          simpleDeepHi:
+            'Barnes (2014, pp. 88–113) साफ करती हैं कि Mere-Difference का मतलब यह नहीं कि कोई स्थानीय दर्द या दिक्कत (local harm) नहीं होती, बल्कि यह कि पूरी जिंदगी की भलाई (**global well-being**) अपने आप कम नहीं होती। वे समाज के बनाए **ableism** और जीवन की आदतें बदलने के भारी **Transition Costs** को अलग करके दिखाती हैं कि क्यों समाज में disability को ’bad difference’ समझ लिया जाता है।',
           layer1_whatIsIt:
             'In *“Valuing Disability, Causing Disability”* (*Ethics* `125(1), 2014, pp. 88–113`), **Elizabeth Barnes** defends the **Mere-Difference View** of physical disability (`targeting standard “common-sense” philosophy’s **Bad-Difference View**`). Whereas the **Bad-Difference View** holds that disability is *inherently* a suboptimal state that reduces well-being even in an ideal non-ableist world, the **Mere-Difference View** holds that having a disability is a value-neutral bodily variation (`like being gay, left-handed, or female in a sexist society`)—compatible with local inconveniences and social prejudice, yet **not intrinsically worse for overall flourishing**.',
           layer2_whyItMattersAndAnalogy:
@@ -554,6 +624,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'The Causing/Removing Asymmetry & Cross-Unit Synthesis (`Barnes 2014; Ghai 2015`)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Barnes के आलोचक एक बड़ा सवाल दागते हैं: ’अगर disability सिर्फ एक Mere-Difference है और कोई बुरी चीज़ नहीं, तो फिर किसी स्वस्थ बच्चे को जानबूझकर बहरा या नेत्रहीन बनाना गलत क्यों होगा?’ Barnes (2014) इसका बहुत सीधा जवाब देती हैं: किसी चीज़ की कद्र करना (**valuing disability**) और किसी दूसरे के शरीर में बिना उसकी मर्जी के बड़ा बदलाव करना (**causing disability**) दो बिल्कुल अलग बातें हैं। किसी के शरीर में दखल देना उसकी शारीरिक आजादी (bodily autonomy) का उल्लंघन है और उसे भारी transition costs में धकेलना है।',
+          simpleDeepHi:
+            'Barnes (2014, pp. 88–113) इस **Asymmetry Problem** को बिना Bad-Difference माने सुलझाती हैं: न तो किसी disabled व्यक्ति पर जबरदस्ती ’cure’ थोपना सही है, और न ही किसी nondisabled व्यक्ति में गैर-सहमति से disability पैदा करना। यह फर्क **non-interference**, **bodily integrity** और **transition costs** के नैतिक सिद्धांतों पर टिका है, न कि इस सोच पर कि disabled जीवन कम मूल्यवान है।',
           layer1_whatIsIt:
             'The sharpest philosophical puzzle in **Elizabeth Barnes’s (`2014, pp. 88–113`)** paper is **The Asymmetry Problem**: *If disability is genuinely a Mere-Difference (`not inherently bad`), why is it morally permissible—even admirable—to **value disability** (and wrong to force an unwanted “cure” on a proud disabled person), yet **wrong to intentionally cause a disability** in a nondisabled person (or in a fetus)?* Barnes resolves this apparent paradox without retreating to the Bad-Difference View by appealing to **non-interference, bodily autonomy, and asymmetric transition costs** (`synthesizing Units 1–4 alongside Anita Ghai 2015`).',
           layer2_whyItMattersAndAnalogy:

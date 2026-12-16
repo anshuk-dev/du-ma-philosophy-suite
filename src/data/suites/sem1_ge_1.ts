@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Right now, as you read these words, silent electrical sparks in your brain turn black shapes on a screen into meaning, memories, and feelings. How does a physical brain—or a clever computer—actually think? This course explores cognitive science, the interdisciplinary study of the mind, through four big philosophical questions. First, we ask whether thinking is just running software, comparing Alan Turing’s test for machine intelligence with John Searle’s famous warning that manipulating symbols is not understanding. Next, we ask whether language comes pre-wired in newborns, shapes how we see colors, and builds concepts from sensory snapshots. Third, we turn to phenomenology—the study of lived experience—to see why robots stumble when they try to navigate real rooms by textbook rules alone. Finally, we ask whether the mind stops inside your skull or extends through your whole moving body.',
+    simpleOverviewHi:
+      'ठीक इसी वक्त, जब आप ये शब्द पढ़ रहे हैं, आपके दिमाग में शांत बिजली की चिंगारियां स्क्रीन के काले निशानों को मतलब, यादों और भावनाओं में बदल रही हैं। आखिर एक भौतिक दिमाग — या कोई चालाक कंप्यूटर — सचमुच कैसे सोचता है? ’Introduction to Cognitive Science’ मन के इस interdisciplinary अध्ययन को चार बड़े दार्शनिक सवालों के ज़रिए खोलता है। पहले हम पूछते हैं कि क्या सोचना सिर्फ software चलाना है, जहाँ Alan Turing की मशीन-बुद्धि की परीक्षा और John Searle की यह चेतावनी आमने-सामने आती है कि प्रतीकों को घुमाना समझना नहीं होता। आगे हम जांचते हैं कि क्या भाषा नवजात शिशु के दिमाग में पहले से फिट आती है, रंगों को पहचानने पर असर डालती है, और इंद्रियों के अनुभव से विचार बनाती है। तीसरे हिस्से में हम phenomenology — यानी जिए हुए अनुभव — से समझते हैं कि रोबोट किताबी नियमों से असली कमरों में क्यों लड़खड़ाते हैं, और अंत में पूछते हैं कि क्या मन खोपड़ी के अंदर बंद है या पूरे चलते-फिरते शरीर में फैला है।',
     whatIsIt:
       '**Introduction to Cognitive Science (`DU GE 1 / CBCS PHIL 222`)** traces the evolution of cognitive architecture from classical **computational functionalism (`Turing 1950`, `Searle 1980`, `Andrew Brook 2009`)**, through foundational **battles over innate vs. usage-based language and concepts (`Chomsky 1993`, `Kay & Kempton 1984`, `Ibbotson & Tomasello 2016`, `Prinz 2002`)**, to **phenomenological and embodied revolutions (`Dreyfus 1999`, `Hooijmans & Keijzer 2007`, `Kiverstein 2012`, `Mark Johnson 1999`)**. Combining philosophy of mind, linguistics, AI robotics, and phenomenology, GE 1 asks how minds generate meaning inside biological bodies.',
     whyItMatters:
@@ -62,12 +64,18 @@ const suite: CourseStudySuite = {
         'Maps the foundational philosophical role inside interdisciplinary cognitive science and stages the classic AI–understanding debate via **Andrew Brook (2009)** (*Topics in Cognitive Science* 1(2): 216–230), **Alan Turing (1950)** (*"Computing Machinery and Intelligence"*, *Mind* 59: 433–460), and **John R. Searle (1980)** (*"Minds, Brains, and Programs"*, *BBS* 3: 417–424).',
       simpleIntro:
         'If you chat online with an AI and cannot tell whether it is a human or a machine, does that prove the machine truly thinks? Or is it only faking understanding very well? This unit introduces the partnership between philosophy and cognitive science. We look at how philosophers both help scientists design theories inside the field and step back to test its foundations. Through Alan Turing’s Imitation Game and John Searle’s Chinese Room thought experiment, we test whether following clever rules on paper can ever equal genuinely understanding what you mean.',
+      simpleIntroHi:
+        'अगर आप ऑनलाइन किसी AI से चैट करें और यह न पहचान पाएं कि सामने इंसान है या मशीन, तो क्या यह साबित करता है कि मशीन सचमुच सोचती है? या वह सिर्फ समझने की बहुत बढ़िया नकल कर रही है? यह unit दर्शनशास्त्र और cognitive science की साझेदारी से परिचय कराती है। हम देखते हैं कि दार्शनिक वैज्ञानिकों के साथ मिलकर सिद्धांत गढ़ने और उनकी बुनियाद की जांच करने दोनों का काम कैसे करते हैं। Alan Turing के Imitation Game और John Searle के Chinese Room विचार-प्रयोग से हम परखते हैं कि कागज़ पर चालाक नियम लागू करना कभी असली अर्थ समझने के बराबर हो सकता है या नहीं।',
       readingGuides: [],
       concepts: [
         {
           id: 'u1_c1',
           name: 'Philosophy IN Cognitive Science vs. Philosophy OF Cognitive Science (Brook 2009)',
           tier: 'Basic',
+          simpleBasicsHi:
+            '2009 के अपने लेख में Andrew Brook समझाते हैं कि cognitive science के भीतर दर्शनशास्त्र दो बिल्कुल अलग भूमिकाएं निभाता है। जब वैज्ञानिक ’mental representations’ या ’innate concepts’ पर प्रयोग बनाते हैं, तो Philosophy IN Cognitive Science (जैसे Fodor, Dennett, Chalmers) सीधे वैचारिक मॉडल तैयार करने में हाथ बंटाती है; वहीं Philosophy OF Cognitive Science बाहर खड़े होकर जांचती है कि विज्ञान के तरीके और व्याख्याएं खुद कितनी तर्कसंगत हैं।',
+          simpleDeepHi:
+            'Brook (2009, pp. 216–230) ऐतिहासिक मोड़ याद दिलाते हैं कि हालांकि 19वीं सदी में psychology दर्शन से अलग हुई थी, लेकिन 1950 के दशक की Cognitive Revolution (Chomsky, Putnam, Fodor, Turing) ने दर्शन को सीधे मन-विज्ञान के केंद्र में वापस ला दिया। दोनों के काम का फर्क साफ है: Philosophy IN CogSci पहली पंक्ति की सिद्धांत-निर्माण प्रक्रिया है, जबकि Philosophy OF CogSci उस विज्ञान की पद्धति और सीमाओं का meta-scientific ऑडिट करती है।',
           layer1_whatIsIt:
             'In *"Introduction: Philosophy in and Philosophy of Cognitive Science"* (*Topics in Cognitive Science*, 2009), **Andrew Brook** clarifies why philosophy sits at the very heart of cognitive science across **two distinct modes**: **(1) Philosophy *IN* Cognitive Science** uses conceptual analysis, thought experiments, and model-building directly to answer empirical psychological puzzles (`consciousness, representation, inference`); **(2) Philosophy *OF* Cognitive Science** acts as meta-science scrutinizing methods, reductionism, and conceptual consistency across psychology, neuroscience, linguistics, and AI.',
           layer2_whyItMattersAndAnalogy:
@@ -85,6 +93,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Alan Turing (1950): The Imitation Game & Anticipating AI Objections',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '1950 के अपने मशहूर paper ’Computing Machinery and Intelligence’ में Alan M. Turing इस उलझे हुए सवाल को छोड़ देते हैं कि ’क्या मशीनें सोच सकती हैं?’, और उसकी जगह एक व्यावहारिक परीक्षा रखते हैं — The Imitation Game (Turing Test)। इसे सिर्फ लिखे हुए text-chat तक इसलिए सीमित रखा गया ताकि कोई इंसान धातु के तार या सिलिकॉन देखकर पहले से ही फैसला न सुना दे, बल्कि केवल बातचीत की बुद्धिमत्ता के दम पर मशीन और इंसान में फर्क करने की कोशिश करे।',
+          simpleDeepHi:
+            'Turing (Mind 1950) न केवल तीन खिलाड़ियों वाले Teletype गेम का ढांचा देते हैं, बल्कि नौ संभावित आपत्तियों का जवाब भी देते हैं। चेतना वाली आपत्ति (कि मशीन खुद को महसूस नहीं करती) पर वे ’other-minds parity’ से कहते हैं कि किसी दूसरे इंसान के अंदर भी हम झांक नहीं सकते; और Lady Lovelace की इस बात पर कि मशीन कुछ नया नहीं करती, वे एक ऐसी ’Child-Machine’ की कल्पना रखते हैं जो अनुभव से खुद सीख सके।',
           layer1_whatIsIt:
             'In *"Computing Machinery and Intelligence"* (*Mind*, 1950), mathematician **Alan M. Turing** famously refuses the ambiguous metaphysical riddle *"Can machines think?"*—replacing it with an operational empirical criterion: **The Imitation Game (`Turing Test`)**, asking whether a discrete digital computer can fool an alert human interrogator via text-only chat into failing to distinguish computer from human respondent reliably over sustained conversation.',
           layer2_whyItMattersAndAnalogy:
@@ -102,6 +114,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'John Searle’s Chinese Room Argument & Strong vs. Weak AI (1980)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '1980 में John R. Searle Strong AI (कि सही प्रोग्राम वाला कंप्यूटर सचमुच सोचने और समझने वाला मन है) के खिलाफ अपना प्रसिद्ध Chinese Room विचार-प्रयोग लाते हैं। कल्पना कीजिए एक कमरे में बंद अंग्रेज़ी बोलने वाले व्यक्ति को चीनी बिल्कुल नहीं आती, पर उसके पास नियमों की एक मोटी किताब है जो बताती है कि किस चीनी आकृति के बदले कौन-सी आकृति बाहर सरकानी है — बाहर बैठे लोगों को लगता है अंदर कोई चीनी विद्वान बैठा है, ठीक वैसे ही जैसे आज लोग ChatGPT जैसे LLMs को देखकर चौंकते हैं।',
+          simpleDeepHi:
+            'Searle की दलील तीन कदमों में है: कंप्यूटर प्रोग्राम केवल औपचारिक नियम (Syntax) चलाते हैं, मानव मन में वास्तविक अर्थ और आशय (Semantics / Intentionality) होता है, और सिर्फ Syntax कभी Semantics पैदा नहीं कर सकता। वे तीनों मशहूर जवाबी तर्कों — Systems Reply (किताब याद कर लेने पर भी अर्थ नहीं आता), Robot Reply (कैमरे-हाथ लगाने पर भी अंदर का व्यक्ति अंधे प्रतीक ही मिलाता है) और Brain Simulator (पानी के पाइपों से दिमाग की नकल करने पर भी समझ नहीं जागती) — को खारिज करके सिर्फ Weak AI को उपयोगी मानते हैं।',
           layer1_whatIsIt:
             'In *"Minds, Brains, and Programs"* (*Behavioral and Brain Sciences*, 1980), **John R. Searle** targets **Strong AI** (`the claim that an appropriately programmed computer literally *is* a mind holding real cognitive understanding, distinct from **Weak AI** = merely a handy simulation tool`), unveiling his explosive **Chinese Room thought experiment**: an English monolingual locked inside a room matching unknown Chinese squiggles solely via flawless English rule-books passes a native Turing Test outside—**yet understands ZERO Chinese!**',
           layer2_whyItMattersAndAnalogy:
@@ -202,6 +218,8 @@ const suite: CourseStudySuite = {
         'Explores three towering debates linking language, thought, and conceptual architecture via **Noam Chomsky (1993)** (*innate Universal Grammar*), **Paul Kay & Willett Kempton (1984)** (*experimental Sapir–Whorf linguistic relativity*), **Paul Ibbotson & Michael Tomasello (2016)** (*usage-based rejection of UG*), and **Jesse Prinz (2002)** (*Concept Empiricism & Proxytypes*).',
       simpleIntro:
         'Think about how effortlessly a three-year-old learns to speak, or notice how having two separate words for blue and green might affect how quickly you spot the difference between them. This unit investigates the tug-of-war between language, perception, and concepts. We compare the view that babies are born with a built-in grammar blueprint against newer evidence that children learn language step by step from everyday conversation. We also test whether your native tongue steers what you notice in the world, and whether abstract thoughts are built from real sights, sounds, and feelings.',
+      simpleIntroHi:
+        'सोचिए कि तीन साल का बच्चा इतनी आसानी से बोलना कैसे सीख जाता है, या नीले और हरे के लिए अलग-अलग शब्द होने से आप दोनों रंगों का फर्क कितनी जल्दी पकड़ते हैं। यह unit भाषा, प्रत्यक्ष अनुभव और विचारों के बीच की खींचतान को जांचती है। हम उस विचार की तुलना करते हैं कि बच्चे जन्म से ही व्याकरण का एक भीतरी ब्लूप्रिंट लेकर पैदा होते हैं, उन नए सबूतों से जो दिखाते हैं कि बच्चे रोज़ की बातचीत के पैटर्न देखकर कदम-दर-कदम भाषा सीखते हैं। हम यह भी परखते हैं कि आपकी मातृभाषा आपके देखने के तरीके को कितना मोड़ती है, और क्या अमूर्त विचार असली दृश्यों, आवाज़ों और एहसासों से बनते हैं।',
       readingGuides: [
         {
           citation: 'Fodor / Chomsky, Kay & Kempton (1984), Ibbotson & Tomasello (2016), Prinz (2002).',
@@ -209,6 +227,10 @@ const suite: CourseStudySuite = {
             'Together these studies ask three everyday questions about words and thoughts: Do kids speak because of built-in mental rules or by copying patterns they hear? Do language labels nudge how we group colors like green and blue? And when you think of a dog, do you use an abstract dictionary entry or replay sights and sounds you have sensed?',
           deepInsight:
             'This cluster tracks the collapse of classical amodal symbol systems: Ibbotson and Tomasello’s usage-based linguistics challenges Chomskyan Universal Grammar; Kay and Kempton empirically vindicate weak Sapir–Whorf effects at category boundaries; and Prinz’s concept empiricism replaces Fodorian innate Mentalese with modal perceptual proxytypes grounded in sensorimotor memory.',
+          simpleTakeawayHi:
+            'ये अध्ययन शब्दों और विचारों के बारे में तीन रोज़मर्रा के सवाल पूछते हैं: क्या बच्चे जन्मजात मानसिक नियमों की वजह से बोलते हैं या सुनी हुई चीज़ों के पैटर्न पकड़कर? क्या भाषा के लेबल हरे और नीले जैसे रंगों को बांटने के हमारे तरीके पर असर डालते हैं? और जब आप ’कुत्ते’ के बारे में सोचते हैं, तो क्या आप दिमाग की किसी अमूर्त डिक्शनरी का इस्तेमाल करते हैं या देखे-सुने अनुभवों को दोहराते हैं?',
+          deepInsightHi:
+            'यह समूह शास्त्रीय amodal symbol systems के पतन को दिखाता है: Ibbotson और Tomasello का usage-based linguistics Chomsky की Universal Grammar को चुनौती देता है; Kay और Kempton श्रेणी की सीमाओं पर कमजोर Sapir–Whorf प्रभाव को प्रयोगों से सिद्ध करते हैं; और Prinz का concept empiricism Fodor की जन्मजात Mentalese की जगह इंद्रिय-मोटर स्मृति में जमे modal perceptual proxytypes को रखता है।',
         },
       ],
       concepts: [
@@ -216,6 +238,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Chomsky’s Nativism vs. Ibbotson & Tomasello’s Usage-Based Revolution (1993 / 2016)',
           tier: 'Basic',
+          simpleBasicsHi:
+            '1993 में Noam Chomsky तर्क देते हैं कि छोटे बच्चे बड़ों की टूटी-फूटी बातें सुनकर भी (Poverty of the Stimulus) इतनी जल्दी अनगिनत सही वाक्य इसलिए बना लेते हैं, क्योंकि उनके दिमाग में जन्म से एक ’Universal Grammar (UG)’ नाम की माइक्रोचिप फिट होती है। लेकिन 2016 में Paul Ibbotson और Michael Tomasello इस विचार को चुनौती देते हुए कहते हैं कि बच्चे किसी जन्मजात ग्रामर से नहीं, बल्कि लोगों के इरादे पढ़कर (Intention-Reading) और भाषा के पैटर्न ढूंढकर (Pattern-Finding) बोलना सीखते हैं।',
+          simpleDeepHi:
+            'Chomsky (1993) बाहरी सामाजिक भाषा (E-language) के बजाय दिमाग के अंदरूनी व्याकरणिक ज्ञान (I-language) को केंद्र में रखकर जन्मजात UG की वकालत करते हैं। इसके विपरीत Ibbotson & Tomasello (2016) दिखाते हैं कि दुनिया की हज़ारों भाषाओं में इतनी ज़्यादा संरचनात्मक विविधता है कि कोई एक स्थिर UG उन सबको समेट नहीं सकती — बल्कि सामान्य social-cognitive कौशल ही भाषा को जन्म देते हैं।',
           layer1_whatIsIt:
             'In *"On the nature, use, and acquisition of language"* (1993), **Noam Chomsky** argues human language rests on an **innate, genetically hardwired Universal Grammar (`UG` / Language Faculty)**: facing noisy fragmentary adult speech (**Poverty of the Stimulus** / *Plato’s Problem*), toddlers acquire infinite recursive syntax far too fast for behaviorist habit-learning! Nearly twenty-five years later, **Paul Ibbotson & Michael Tomasello (2016)** (*"Language in a New Key"*, *Scientific American*) strike hard from evolutionary developmental psychology—arguing **Universal Grammar (`UG`) has collapsed under empirical scrutiny**, replaced cleanly by **usage-based pattern-finding + shared social intention-reading**!',
           layer2_whyItMattersAndAnalogy:
@@ -233,6 +259,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Kay & Kempton (1984): Testing the Sapir–Whorf Linguistic Relativity Hypothesis',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '1984 में Paul Kay और Willett Kempton जांचते हैं कि क्या हमारी भाषा सचमुच हमारे रंग देखने के तरीके को मोड़ती है (Sapir-Whorf Hypothesis)। वे अंग्रेज़ी बोलने वालों (जिनके पास ’green’ और ’blue’ के दो अलग शब्द हैं) की तुलना मेक्सिको की Tarahumara भाषा बोलने वालों से करते हैं (जहाँ दोनों के लिए एक ही शब्द ’siyóname’ है), और दोनों को बराबर दूरी वाले तीन नीले-हरे रंग के कार्ड दिखाकर पूछते हैं कि इनमें सबसे अलग कौन-सा दिखता है।',
+          simpleDeepHi:
+            'Kay और Kempton (1984) कट्टर भाषाई नियतिवाद (Strong Whorf) को तो खारिज करते हैं, पर कमजोर सापेक्षवाद (Weak Whorf) को सिद्ध करते हैं: पहले प्रयोग में अंग्रेज़ी बोलने वालों ने नामकरण की रणनीति (’Name Strategy’) के कारण ’green’ और ’blue’ की सीमा के आर-पार के फर्क को बढ़ा-चढ़ाकर आंका, जबकि Tarahumara वक्ताओं ने वैसा नहीं किया — और दूसरे प्रयोग में जब नाम लेने की रणनीति रोकी गई, तो अंग्रेज़ी बोलने वालों का वह अतिरिक्त फर्क भी गायब हो गया!',
           layer1_whatIsIt:
             'In *"What is the Sapir-Whorf Hypothesis?"* (*American Anthropologist*, 1984), cognitive anthropologists **Paul Kay and Willett Kempton** test whether natural vocabulary actively bends non-linguistic perception—comparing **English** (`separating "green" and "blue" strictly`) against **Tarahumara** (`indigenous Uto-Aztecan Mexican language possessing one single basic umbrella word *siyóname* covering both green and blue!`). They uncover a subtle, verifiable **Moderate Whorfian Effect**: language reshapes perceptual judgment via **"The Name Strategy"—and vanishes the moment verbal naming tricks are blocked!**',
           layer2_whyItMattersAndAnalogy:
@@ -250,6 +280,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Jesse Prinz (2002): Return of Concept Empiricism & Perceptual Proxytypes',
           tier: 'Expert',
+          simpleBasicsHi:
+            '2002 में Jesse J. Prinz Jerry Fodor की उस तर्कवादी सोच को चुनौती देते हैं कि दिमाग किसी कंप्यूटर स्प्रेडशीट की तरह ’#DOG#’ जैसे अदृश्य अमूर्त टोकन पर चलता है जिनका कान, फर या भौंकने से सीधा नाता नहीं होता। Prinz ’Concept Empiricism’ को वापस लाते हुए कहते हैं कि जब हम ’कुत्ता’ या यहाँ तक कि कोई अमूर्त विचार सोचते हैं, तो दिमाग उन्हीं रंगों, आवाज़ों, छूने और भावनाओं के सक्रिय अनुभवों (Proxytypes) को फिर से चलाता है।',
+          simpleDeepHi:
+            'Prinz (2002) पुराने अनुभववाद (Locke/Hume) की उन कमज़ोरियों को दूर करते हैं जिन पर Berkeley ने हमला किया था कि कोई धुंधला ’सामान्य त्रिभुज’ दिमाग में कैसे टिकेगा। वे दिखाते हैं कि Proxytypes कोई स्थिर तस्वीर नहीं बल्कि संदर्भ के हिसाब से तुरंत बनने वाले बहु-इंद्रिय और शारीरिक-भावनात्मक (sensory, somatic, affective) सिमुलेशन हैं, जो abstract concepts तक को ठोस आधार देते हैं।',
           layer1_whatIsIt:
             'In *"The Return of Concept Empiricism"* (*Cognition*, 2002), philosopher **Jesse J. Prinz** challenges 20th-century computational rationalism (**Jerry Fodor’s amodal *Language of Thought* / Mentalese**), rescuing empiricism from Locke/Hume’s clumsy static-picture flaws: arguing **all human concepts—concrete AND abstract—are dynamically assembled out of modality-specific perceptual/bodily simulations** (`visual, auditory, somatic memories`), which Prinz calls **Proxytypes**!',
           layer2_whyItMattersAndAnalogy:
@@ -350,12 +384,18 @@ const suite: CourseStudySuite = {
         'Examines why early symbolic AI struggled to capture real-world intelligence, pairing **Hubert Dreyfus (1999)** (*"The Primacy of Phenomenology over Logical Analysis"*, *Philosophical Topics* 27(2): 3–24) with **M. P. L. M. Hooijmans & Fred Keijzer (2007)** (*"Robotics, biological grounding and the Fregean tradition"*, *Pragmatics & Cognition* 15(3): 515–546).',
       simpleIntro:
         'Notice what happens when you walk into your own kitchen in the dark: your hand finds the light switch without listing a hundred geometry rules in your head. Early artificial intelligence tried to give robots giant lists of logical facts, yet those machines froze at simple doors and coffee cups. In this unit, we see why philosophers like Hubert Dreyfus drew on lived bodily experience—phenomenology—to critique rule-bound AI, and how robotics researchers argue that real intelligence must grow from an organism’s biological goals and direct contact with its environment.',
+      simpleIntroHi:
+        'ध्यान दीजिए कि अंधेरे में अपनी ही रसोई में जाने पर क्या होता है: दिमाग में सौ ज्यामिति के नियम गिने बिना ही आपका हाथ लाइट स्विच तक पहुँच जाता है। शुरुआती artificial intelligence ने रोबोट्स को तार्किक तथ्यों की बड़ी-बड़ी सूचियां देने की कोशिश की, लेकिन वे मशीनें साधारण दरवाज़ों और कॉफी के कप के सामने जम गईं। इस unit में हम देखते हैं कि Hubert Dreyfus जैसे दार्शनिकों ने नियम-बद्ध AI की आलोचना करने के लिए जीते-जागते शारीरिक अनुभव (phenomenology) का सहारा क्यों लिया, और रोबोटिक्स के शोधकर्ता क्यों कहते हैं कि असली बुद्धिमत्ता को किसी जीव के जैविक लक्ष्यों और परिवेश से सीधे संपर्क से ही उपजना होगा।',
       readingGuides: [],
       concepts: [
         {
           id: 'u3_c1',
           name: 'Dreyfus (1999): Primacy of Heideggerian Coping Over Husserlian/Logical Analysis',
           tier: 'Basic',
+          simpleBasicsHi:
+            '1999 के अपने लेख में Hubert L. Dreyfus पूछते हैं कि जब आप कार चलाते या क्लासरूम का दरवाज़ा खोलते हैं, तो क्या आप मन में नियम दोहराते हैं कि ’हैंडल फर्श से 90 सेमी ऊपर है, अब इसे 45 डिग्री घुमाओ’? बिल्कुल नहीं — बल्कि शरीर खुद-ब-खुद माहौल के साथ तालमेल बिठा लेता है। Dreyfus दिखाते हैं कि शुरुआती AI (GOFAI) और यहां तक कि Husserl व Searle भी जब हर काम के पीछे स्पष्ट मानसिक नियम ढूंढते हैं, तो वे Frame Problem जैसी दीवार से टकरा जाते हैं।',
+          simpleDeepHi:
+            'Dreyfus (1999, pp. 3–24) Edmund Husserl की transcendental phenomenology (जो हर अनुभव के अंदर एक मानसिक प्रतिनिधित्व यानी noema रखती है) से Martin Heidegger और Merleau-Ponty के दृष्टिकोण को अलग करते हैं। उनके अनुसार सचेत तार्किक ज्ञान (Know-That) से पहले और उससे ज़्यादा बुनियादी हमारा बिना सोचे संसार से जुड़ाव यानी absorbed bodily coping (Know-How) होता है।',
           layer1_whatIsIt:
             'In *"The Primacy of Phenomenology over Logical Analysis"* (*Philosophical Topics*, 1999), **Hubert L. Dreyfus** explains why both **early analytic logical analysis (`Russell, Frege, Searle`)** AND **classical Good Old-Fashioned AI (`GOFAI` rule-libraries)** run straight into a brick wall—and remarkably, why **Edmund Husserl’s transcendental phenomenology (`treating mind as explicit rule-bound mental representations inside consciousness`)** fell into the exact same trap, whereas **Martin Heidegger & Maurice Merleau-Ponty** uncover our deeper pre-reflective foundation: **absorbed, non-representational skilled bodily coping (`Know-How`)**!',
           layer2_whyItMattersAndAnalogy:
@@ -373,6 +413,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Hooijmans & Keijzer (2007): Biological Grounding vs. The Fregean AI Tradition',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '2007 के अपने लेख में M. P. L. M. Hooijmans और Fred Keijzer पूछते हैं कि कंप्यूटर के अंदर के 0-1 वाले निशान असली दुनिया की चीज़ों से कैसे जुड़ें (Symbol Grounding Problem)? मान लीजिए एक रोबोट ने ’सेब के पोषण’ पर दस हज़ार किताबें पढ़ लीं, पर उसके पास न मुंह है, न पेट, और न ज़हर से डर — तो उसके लिए ’सेब’ शब्द सिर्फ डिक्शनरी के दूसरे शब्दों की ओर इशारा करने वाला एक खोखला गोला भर है।',
+          simpleDeepHi:
+            'Hooijmans और Keijzer (2007, pp. 515–546) इस संकट की जड़ Gottlob Frege के anti-psychologism में खोजते हैं: गणित की वस्तुनिष्ठता बचाने के लिए Frege ने तार्किक अर्थ (Sense/Reference) को जैविक मनोविज्ञान से बिल्कुल काट दिया, और बाद में Symbolic AI ने उसी मॉडल की नकल कर ली। लेखक तर्क देते हैं कि असली अर्थ के लिए रोबोट या जीव में जैविक चयापचय (metabolic) और संवेदी-मोटर grounding होनी ही चाहिए।',
           layer1_whatIsIt:
             'In *"Robotics, biological grounding and the Fregean tradition"* (*Pragmatics & Cognition*, 2007), philosophers **M. P. L. M. Hooijmans and Fred Keijzer** trace the deep crisis behind **Searle’s Symbol Grounding Problem** (`how internal bits inside a computer ever link genuinely to real world things!`) directly back to **Gottlob Frege’s logical anti-psychologism**: classic AI inherited Frege’s disembodied model treating cognition as **abstract truth-conditional calculus**, ignoring **biological grounding**—how living nervous systems emerged specifically to keep **metabolic organisms moving safely inside dynamic habitats**!',
           layer2_whyItMattersAndAnalogy:
@@ -390,6 +434,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'From Searle’s Room to Dreyfus’s Coping & Robotic Grounding: Solving the Representation Crisis',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Unit 1 के Searle और Unit 3 के Dreyfus व Hooijmans & Keijzer को एक साथ रखने पर एक दिलचस्प सवाल उठता है: पहले तो Searle ने खुद Robot Reply को खारिज करके कहा था कि रोबोट के अंदर भी कोई नियमों की नकल ही कर रहा होगा — तो क्या Searle नए रोबोटिक्स वालों को भी हरा देते हैं? असल में नहीं, क्योंकि Hooijmans & Keijzer और Dreyfus कंप्यूटर के भीतर नियमों का बक्सा रखने की बात ही छोड़ देते हैं।',
+          simpleDeepHi:
+            'यहाँ तीन अलग समाधान दिखते हैं: Searle अपने Biological Naturalism में अब भी दिमाग के अंदर आंतरिक मानसिक सामग्री (intentionality, जिसमें Husserl की झलक है) बनाए रखते हैं; जबकि Dreyfus (bodily coping) और Hooijmans & Keijzer (metabolic & sensorimotor grounding) दिमाग के अंदर बैठे अलग नियम-प्रतीकों की तस्वीर को ही भंग करके अर्थ को सीधे जीव और संसार के गतिशील रिश्ते में स्थापित करते हैं।',
           layer1_whatIsIt:
             'Placing **Searle (`Unit 1`)**, **Dreyfus (`1999`)**, and **Hooijmans & Keijzer (`2007`)** side by side exposes **two radically contrasting diagnoses** of *why* abstract computation lacks genuine meaning—clarifying why **John Searle’s Robot Reply rebuttal (`1980`)** doesn’t close the book against genuine biological–embodied robotics!',
           layer2_whyItMattersAndAnalogy:
@@ -490,12 +538,18 @@ const suite: CourseStudySuite = {
         'Unpacks the internal architecture and metaphors of embodied cognitive science via **Julian Kiverstein (2012)** (*"The Meaning of Embodiment"*, *Topics in Cognitive Science* 4(4): 740–758 — *Conservative vs. Radical Embodiment*) and **Mark Johnson (1999)** (*"Embodied reason"*, pp. 81–102 — *image schemas & conceptual metaphor*).',
       simpleIntro:
         'Imagine trying to explain the word balance or grasping an idea without ever having stood upright on two feet or reached out with your hands. This closing unit asks what it really means to say the mind is embodied. We compare two views: a cautious view that the body merely shapes symbols still stored inside the brain, and a bold view that thinking happens directly through active, bodily engagement with the world. We also see how everyday bodily patterns—like containers, paths, and pressure—quietly structure even our most abstract reasoning and metaphors.',
+      simpleIntroHi:
+        'सोचिए कि बिना कभी दो पैरों पर सीधे खड़े हुए या हाथों से कोई चीज़ थामे, आप ’संतुलन’ (balance) या ’किसी बात को पकड़ना’ (grasping an idea) जैसे शब्दों को कैसे समझाते? यह आखिरी unit पूछता है कि मन के ’embodied’ होने का असली मतलब क्या है। हम दो विचारों की तुलना करते हैं: एक सतर्क विचार कि शरीर सिर्फ दिमाग के अंदर जमा प्रतीकों को प्रभावित करता है, और एक साहसी विचार कि सोचना खुद शरीर और दुनिया के सक्रिय जुड़ाव के ज़रिए होता है। हम यह भी देखते हैं कि शरीर के रोज़मर्रा के अनुभव — जैसे बर्तन, रास्ते और दबाव — चुपचाप हमारे सबसे अमूर्त तर्क और रूपकों को कैसे आकार देते हैं।',
       readingGuides: [],
       concepts: [
         {
           id: 'u4_c1',
           name: 'Julian Kiverstein (2012): Conservative vs. Radical Enactive Embodiment',
           tier: 'Basic',
+          simpleBasicsHi:
+            'आज हर कोई कहता है ’cognition is embodied!’, लेकिन इस नारे के दो अलग मतलब हैं जिन्हें Julian Kiverstein (2012) साफ करते हैं। जब आप किसी गणित के सवाल को समझाते वक्त हाथ हिलाते हैं तो हाथ दिमाग के काम का बोझ थोड़ा हल्का कर देते हैं (Conservative Embodiment), लेकिन असल सोचना तब भी दिमाग के अंदर ही रहता है — जबकि साइकिल चलाते वक्त आपका दिमाग, शरीर और सड़क एक साथ मिलकर संतुलन की पूरी प्रक्रिया खुद बन जाते हैं (Radical/Enactive Embodiment)।',
+          simpleDeepHi:
+            'Kiverstein (2012, pp. 740–758) इन दोनों रूपों का अंतर स्पष्ट करते हैं: Conservative या Body-Bounded Embodiment (जैसे Goldman और Barsalou के मॉडल) में cognition दिमाग के neural structures और इंद्रिय-सिमुलेशन के भीतर ही रहता है जहाँ शरीर केवल सहायक भूमिका निभाता है; वहीं Radical/Enactive Embodiment में दिमाग, शरीर और माहौल के बीच चलने वाले गतिशील लूप खुद ही cognition का निर्माण (constitute) करते हैं।',
           layer1_whatIsIt:
             'Seeing everyone declare `"cognition is embodied!"` without agreeing what that slogan actually entails, **Julian Kiverstein (2012)** (*"The Meaning of Embodiment"*, *Topics in Cognitive Science* 4(4)) clarifies **two competing paradigms inside Embodied Cognition**: **(1) Body-Bounded / Conservative Embodiment** (`Alvin Goldman, Andy Clark early models`, treating the body/environment purely as *useful causal helpers or neural inputs* while preserving traditional inner brain representation) vs. **(2) Enactive / Radical Embodiment** (`Evan Thompson, Alva Noë, Anthony Chemero`, asserting cognition **literally *is* dynamically constituted by closed organism–environment sensorimotor interactions**, dismantling pure skull-bound computationalism!).',
           layer2_whyItMattersAndAnalogy:
@@ -513,6 +567,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Mark Johnson (1999): Embodied Reason, Image Schemas & Conceptual Metaphor',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '1999 के अपने लेख ’Embodied reason’ में Mark Johnson (George Lakoff के साथ किए काम को आगे बढ़ाते हुए) पश्चिमी दर्शन के सबसे पुराने दावे को तोड़ते हैं कि शुद्ध तर्क (Reason) शरीर से ऊपर हवा में तैरने वाला कोई अदृश्य गणित है। ज़रा सुनिए कि वकील या दार्शनिक भी कैसे बोलते हैं: ’तुम्हारे तर्क में वज़न नहीं है’, ’न्याय के तराजू पर तौलो’, या ’समस्या के अंदर जाकर देखो’ — ये सब शरीर के सीधे अनुभव से उठे रूपक हैं!',
+          simpleDeepHi:
+            'Johnson (1999, pp. 81–102) Kant और Descartes के शरीर-विहीन शुद्ध तर्क (Objectivism) को खारिज करके तीन कदम रखते हैं: हमारा शरीर गति और अनुभव से बुनियादी Image Schemas (जैसे Container, Path, Balance, Force) बनाता है, और फिर Conceptual Metaphor के ज़रिए यही शारीरिक ढांचे ऊपर उठकर हमारे अमूर्त तर्कशास्त्र, न्याय, नैतिकता और विज्ञान को संरचना देते हैं।',
           layer1_whatIsIt:
             'In *"Embodied reason"* (1999, pp. 81–102; building on *Philosophy in the Flesh* with George Lakoff), philosopher **Mark Johnson** strikes cleanly at Western philosophy’s longest dogma—that **human Reason (`logic, morality, abstract law`) floats high above messy fleshy bodies like pure ghostly arithmetic**! Instead, Johnson proves **abstract reason itself grows organically up out of recurring bodily *Image Schemas* (`Container, Balance, Path, Force`) projected systematically upward via *Conceptual Metaphor*!**',
           layer2_whyItMattersAndAnalogy:
@@ -530,6 +588,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Full GE 1 Synthesis: Comparing Classical Computationalism, Concept Empiricism & 4E Cognition',
           tier: 'Expert',
+          simpleBasicsHi:
+            'पूरे GE 1 के चारों units को एक साथ देखें तो मन-विज्ञान में एक बड़ा बदलाव साफ दिखाई देता है: यात्रा पहली पीढ़ी के अमूर्त कंप्यूटर मॉडल (Turing, Chomsky, GOFAI, Fodor) से शुरू होकर दूसरे दौर की जीवंत, शरीर-आधारित समझ (Prinz, Dreyfus, Johnson, Kiverstein) तक पहुँचती है। जैसे आज के text-only Large Language Models भाषा में तो Turing की परीक्षा में कमाल दिखाते हैं, लेकिन शरीर और वास्तविक दुनिया से जुड़ाव न होने के कारण वे आज भी Searle और Dreyfus की चुनौती का सामना करते हैं।',
+          simpleDeepHi:
+            'GE 1 के तीनों बड़े फ्रेमवर्क इस प्रकार हैं: (1) Classical Cognitivism (दिमाग = जन्मजात अमूर्त प्रतीकों का नियम-चालक, जहाँ शरीर सिर्फ बाहरी आवरण है); (2) Searle और Dreyfus का Grounding Crisis (जो दिखाता है कि कोरे नियम अर्थ और कुशल जुड़ाव नहीं दे सकते); और (3) Proxytype Empiricism व 4E Enactive Embodiment, जहाँ संवेदी सिमुलेशन, Image Schemas और दिमाग-शरीर-माहौल का गहरा तालमेल ही असली मानवीय बुद्धि की नींव बनता है।',
           layer1_whatIsIt:
             'Standing back across all four units of **GE 1 (*Introduction to Cognitive Science*)**, two distinct **paradigm shifts** define modern mind-science: moving *away* from **First-Generation Computationalism (`Turing–Chomsky–GOFAI–Fodor`: amodal inner symbol manipulation independent of flesh)** toward **Second-Generation Embodied–Enactive–Grounded Cognition (`Prinz, Dreyfus, Hooijmans & Keijzer, Kiverstein, Johnson`)**—while preserving critical respect for how abstract human language and simulation still operate!',
           layer2_whyItMattersAndAnalogy:

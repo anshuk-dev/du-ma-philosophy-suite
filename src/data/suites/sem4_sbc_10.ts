@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Most of us talk every day without noticing the difference between winning an argument, lecturing someone, and genuinely listening to discover truth together. On Dialogue and its Application treats dialogue not as polite small talk, but as a sharp philosophical tool, a moral way of meeting other people, and a force for social justice. First, you enter ancient Athens and classical India to see how questioning exposes blind spots in Socrates, Arjuna, and Upaniṣadic debates. Next, you explore Martin Buber’s famous contrast between treating someone as an object versus meeting them as a whole person, alongside psychology’s idea of many inner voices inside one self. Finally, you see how Jürgen Habermas and Paulo Freire use honest dialogue to challenge propaganda, oppression, and unfair power.',
+    simpleOverviewHi:
+      'हम में से ज्यादातर लोग रोज बातें करते हैं, लेकिन अक्सर यह फर्क नहीं देख पाते कि किसी बहस को जीतने, किसी को भाषण देने, और सच को साथ मिलकर खोजने के लिए दिल से सुनने में क्या अंतर है। On Dialogue and its Application संवाद को सिर्फ मीठी बातचीत नहीं, बल्कि एक तेज दार्शनिक औजार, दूसरों से जुड़ने का नैतिक तरीका, और सामाजिक न्याय की ताकत के रूप में देखता है। पहले आप प्राचीन Athens और प्राचीन भारत में जाकर देखते हैं कि कैसे सवाल पूछना Socrates, Arjuna और उपनिषदों की बहसों में छिपे भ्रम को तोड़ता है। फिर आप Martin Buber का प्रसिद्ध अंतर पढ़ते हैं—किसी को वस्तु की तरह इस्तेमाल करने बनाम पूरे इंसान के रूप में मिलने का—और मनोविज्ञान में अपने अंदर की कई आवाजों (dialogical self) को समझते हैं। अंत में आप देखते हैं कि कैसे Jürgen Habermas और Paulo Freire ईमानदार संवाद के जरिए प्रचार, दमन और अन्यायपूर्ण सत्ता को चुनौती देते हैं।',
     whatIsIt:
       '**On Dialogue and its Application (`DU SBC 10`, Semester 4, NEP 2025–26, 2 Credits)** investigates dialogue not merely as polite conversation or literary ornament, but as a foundational **philosophical method of inquiry, an ethical structure of encounter, a psychic architecture of the self, and a political practice of emancipation**. Moving across classical Greek, Indian, continental-phenomenological, dialogical-psychological, and critical-pedagogical traditions, the course asks how genuine speech-with-an-other transforms knowledge, identity, and oppressive power structures.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines dialogue as disciplined philosophical inquiry and cross-examination through **Plato’s *Apology*** (`pp. 21–22, 31, 35`) and **Gregory Vlastos’s *Socratic Studies*** (`1991, pp. 1–20`), alongside comparative Indian dialogues in the ***Bhagavad Gītā* (`Ch. 1–2`)** and ***Bṛhadāraṇyaka Upaniṣad* (`Yājñavalkya–Gārgī`)**.',
       simpleIntro:
         'Why did Socrates spend his days in the marketplace asking uncomfortable questions until people admitted they did not actually know what justice or courage meant? Because real wisdom begins when false certainty cracks open. In this unit, you study Socratic questioning (elenchus)—where you must say only what you truly believe—and place it side by side with India’s great dialogue traditions. Watching Arjuna freeze on the battlefield in the Bhagavad Gītā and Gargī press Yājñavalkya in the Bṛhadāraṇyaka Upaniṣad, you practice turning careful questioning into a skill for reading texts, art, and everyday beliefs.',
+      simpleIntroHi:
+        'आखिर Socrates पूरा दिन बाजार में लोगों से ऐसे असहज सवाल क्यों पूछते रहते थे जब तक कि वे खुद मान न लें कि उन्हें न्याय या साहस का असली मतलब नहीं पता? क्योंकि असली ज्ञान तभी शुरू होता है जब झूठा आत्मविश्वास टूटता है। इस unit में आप Socratic questioning (elenchus) का अध्ययन करते हैं—जहां आपको सिर्फ वही बोलना होता है जिस पर आप सच में विश्वास करते हैं—और इसकी तुलना भारत की महान संवाद परंपराओं से करते हैं। युद्धभूमि पर Arjuna के ठहर जाने (Bhagavad Gītā) और Yājñavalkya से Gārgī के तीखे सवालों (Bṛhadāraṇyaka Upaniṣad) को देखते हुए आप ध्यान से सवाल पूछने की कला को ग्रंथों, कला और रोजमर्रा के विश्वासों को परखने के लिए इस्तेमाल करना सीखते हैं।',
       readingGuides: [
         {
           citation: 'Gregory Vlastos (1991), Socratic Studies (pp. 1–20)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Vlastos shows that Socratic questioning is not a cheap debating trick to embarrass opponents. The golden rule is sincerity: you may only defend claims you genuinely believe. When Socrates exposes a contradiction in your own beliefs, you discover the gap yourself and begin searching seriously for truth.',
           deepInsight:
             'Vlastos formalizes the standard Socratic elenchus as a structured search for moral consistency constrained by the say what you believe rule. He resolves the puzzle of how refuting an interlocutor’s premise-set yields positive moral insight—not deductive proof, but inductive corroboration of Socrates’ core ethical commitments.',
+          simpleTakeawayHi:
+            'Vlastos दिखाते हैं कि Socratic questioning विरोधियों को नीचा दिखाने की कोई सस्ती बहसबाजी नहीं है। इसका सुनहरा नियम ईमानदारी है: आप सिर्फ उन्हीं बातों का बचाव कर सकते हैं जिन्हें आप सच में मानते हैं। जब Socrates आपके अपने ही विचारों में विरोधाभास दिखाते हैं, तो आप खुद कमी पहचानकर गंभीरता से सच ढूंढना शुरू करते हैं।',
+          deepInsightHi:
+            'Vlastos मानक Socratic elenchus को नैतिक संगति की एक व्यवस्थित खोज के रूप में सामने रखते हैं जो "say what you believe" के नियम से बंधी होती है। वे इस पहेली को सुलझाते हैं कि किसी के तर्क को काटने से सकारात्मक नैतिक ज्ञान कैसे मिलता है—यह शुद्ध निगमनात्मक प्रमाण नहीं, बल्कि Socrates की मूल नैतिक प्रतिबद्धताओं की आगमनात्मक पुष्टि होती है।',
         },
         {
           citation: 'Plato (1997), Apology (Complete Works, pp. 21–35)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'On trial for his life, Socrates explains why the Oracle called him the wisest man in Athens: unlike politicians and poets who pretend to know everything, Socrates knows what he does not know. His famous line—the unexamined life is not worth living—turns everyday questioning into a courageous moral duty.',
           deepInsight:
             'Plato’s Apology frames philosophical questioning as civic service (acting as a gadfly to an unreflective polis) and spiritual vocation. Socratic ignorance (aporia) dismantles epistemic arrogance while distinguishing genuine philosophical inquiry from sophistic rhetoric aimed merely at courtroom victory.',
+          simpleTakeawayHi:
+            'अपनी जान बचाने के मुकदमे में Socrates बताते हैं कि भविष्यवाणी ने उन्हें Athens का सबसे बुद्धिमान व्यक्ति क्यों कहा: बाकी राजनेताओं और कवियों की तरह सब कुछ जानने का नाटक करने के बजाय, Socrates यह जानते हैं कि वे क्या नहीं जानते। उनकी मशहूर बात—बिना परखा हुआ जीवन जीने लायक नहीं है—रोज के सवाल पूछने को एक साहसी नैतिक कर्तव्य बना देती है।',
+          deepInsightHi:
+            'Plato का Apology दार्शनिक प्रश्नोत्तर को एक नागरिक सेवा (सोए हुए शहर को जगाने वाले gadfly की तरह) और आध्यात्मिक कर्तव्य के रूप में पेश करता है। अपनी अज्ञानता का बोध (aporia) बौद्धिक अहंकार को तोड़ता है और सच्ची दार्शनिक खोज को अदालत जीतने के लिए किए जाने वाले खोखले rhetoric से अलग करता है।',
         },
         {
           citation: 'Suggested Reading 1: Plato (1997), Complete Works',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'Reading Plato’s dialogues in full lets you watch Socrates work in real time—adapting his tone to stubborn generals, flashy speakers, and curious youths—showing that philosophy happens between real personalities, not in dry lists of rules.',
           deepInsight:
             'Plato’s corpus demonstrates how dramatic setting, character psychology, and aporetic endings function philosophically, illustrating that dialogical form resists passive doctrinal transmission.',
+          simpleTakeawayHi:
+            'Plato के पूरे संवाद पढ़ने से आप Socrates को असल हालात में काम करते देखते हैं—जिद्दी सेनापतियों, चमकदार वक्ताओं और जिज्ञासु युवाओं के हिसाब से अपना लहजा बदलते हुए। यह दिखाता है कि दर्शन नियमों की सूखी सूची में नहीं, बल्कि असली व्यक्तित्वों के बीच की बातचीत में जन्म लेता है।',
+          deepInsightHi:
+            'Plato के ग्रंथ दिखाते हैं कि नाटकीय माहौल, पात्रों की मनोदशा और बिना पक्के हल पर खत्म होने वाले संवाद (aporetic endings) दार्शनिक रूप से क्यों जरूरी हैं—यह संवाद शैली किसी बनी-बनाई शिक्षा को चुपचाप थोपने का विरोध करती है।',
         },
         {
           citation: 'Suggested Reading 2: Winthrop Sargeant (1994), The Bhagavad Gītā',
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
             'Seeing the Bhagavad Gītā word by word helps you notice how Arjuna’s panic is not brushed aside with a quick command; instead, Krishna patiently meets his doubts with questions, metaphors, and moral clarity.',
           deepInsight:
             'Sargeant’s interlinear translation preserves Sanskrit syntax and technical vocabulary (dharma, yoga, niṣkāma karma), illuminating how Gītā Ch. 1–2 transform crisis-induced paralysis into reasoned ethical deliberation.',
+          simpleTakeawayHi:
+            'Bhagavad Gītā को शब्द-दर-शब्द पढ़ने से दिखता है कि Arjuna की घबराहट को किसी जल्दबाज हुक्म से दबाया नहीं जाता; बल्कि Kṛṣṇa धैर्य से उनके संदेहों का सामना सवालों, उपमाओं और नैतिक स्पष्टता के साथ करते हैं।',
+          deepInsightHi:
+            'Sargeant का शब्दशः अनुवाद संस्कृत के व्याकरण और तकनीकी शब्दों (dharma, yoga, niṣkāma karma) को सुरक्षित रखता है, जिससे साफ दिखता है कि Gītā के अध्याय 1–2 संकट से उपजी जड़ता को तर्कसंगत नैतिक चिंतन में कैसे बदलते हैं।',
         },
         {
           citation: 'Suggested Reading 3: Patrick Olivelle (1998), The Early Upaniṣads',
@@ -97,6 +117,10 @@ const suite: CourseStudySuite = {
             'The Upaniṣads are full of lively, sometimes fierce philosophical conversations—in palaces, forests, and royal courts—where seekers interrupt, test, and push teachers past easy answers toward the deepest nature of reality.',
           deepInsight:
             'Olivelle’s annotated translation captures the agonistic and pedagogical structures of Vedic prose dialogues (brahmodya), highlighting how Upaniṣadic questioning moves from cosmological puzzles to non-dual self-inquiry.',
+          simpleTakeawayHi:
+            'उपनिषद जीवंत और कभी-कभी तीखी दार्शनिक बातचीत से भरे हुए हैं—राजमहलों, जंगलों और दरबारों में—जहां जिज्ञासु बीच में टोकते हैं, परखते हैं और गुरुओं को आसान जवाबों से आगे बढ़कर वास्तविकता के सबसे गहरे स्वरूप तक ले जाते हैं।',
+          deepInsightHi:
+            'Olivelle का व्याख्या सहित अनुवाद वैदिक गद्य संवादों (brahmodya) की प्रतिस्पर्धी और शैक्षणिक संरचना को पकड़ता है, और दिखाता है कि उपनिषदों के सवाल ब्रह्मांड की पहेलियों से शुरू होकर अद्वैत आत्म-खोज की ओर कैसे बढ़ते हैं।',
         },
         {
           citation: 'Exercise 1: Analyze Philosophical Dialogues (Apology, Bhagavad Gītā Ch. 1–2, Bṛhadāraṇyaka Upaniṣad)',
@@ -104,6 +128,10 @@ const suite: CourseStudySuite = {
             'By laying Plato’s courtroom, Arjuna’s battlefield breakdown, and Gargī’s bold cross-examination of Yājñavalkya side by side, you spot how crisis and sharp questions launch serious thinking across cultures.',
           deepInsight:
             'Comparative textual analysis reveals distinct epistemic aims: Socratic aporia exposes moral inconsistency, Arjuna’s viṣāda triggers therapeutic clarification of duty, and Gargī’s questions test the limits of metaphysical predication.',
+          simpleTakeawayHi:
+            'Plato के न्यायालय, Arjuna के युद्धक्षेत्र वाले संकट, और Yājñavalkya से Gārgī की निडर जिरह को साथ रखकर देखने से आप पहचानते हैं कि कैसे अलग-अलग संस्कृतियों में संकट और तीखे सवाल गंभीर चिंतन की शुरुआत करते हैं।',
+          deepInsightHi:
+            'तुलनात्मक पाठ विश्लेषण अलग-अलग ज्ञानमीमांसीय लक्ष्यों को उजागर करता है: Socratic aporia नैतिक असंगति खोलता है, Arjuna का viṣāda कर्तव्य की स्पष्टता के लिए परामर्श जगाता है, और Gārgī के सवाल तत्वमीमांसीय सीमाओं की परीक्षा लेते हैं।',
         },
         {
           citation: 'Exercise 2: Practice the Socratic Method in Group Discussions',
@@ -111,6 +139,10 @@ const suite: CourseStudySuite = {
             'Leading a group discussion using only curious, clarifying questions—without lecturing or interrupting—feels surprisingly hard at first, yet quickly uncovers hidden assumptions everyone took for granted.',
           deepInsight:
             'Experiential facilitation trains participants in non-combative refutation, active listening, and epistemic humility, operationalizing Vlastos’s sincerity constraint in live peer inquiry.',
+          simpleTakeawayHi:
+            'सिर्फ जिज्ञासु और स्पष्ट करने वाले सवाल पूछकर—बिना भाषण दिए या बीच में टोके—किसी समूह चर्चा को आगे बढ़ाना शुरू में बड़ा कठिन लगता है, लेकिन यह बहुत जल्दी उन छिपी मान्यताओं को सामने ले आता है जिन्हें सब बिना सोचे सच मान रहे थे।',
+          deepInsightHi:
+            'व्यावहारिक संचालन प्रतिभागियों को बिना आक्रामकता के खंडन करने, सक्रिय रूप से सुनने और बौद्धिक विनम्रता रखने का अभ्यास कराता है, जिससे Vlastos की ईमानदारी की शर्त कक्षा की जीवित चर्चा में उतरती है।',
         },
         {
           citation: 'Exercise 3: Compare Questioning Methods in Western and Indian Texts',
@@ -118,6 +150,10 @@ const suite: CourseStudySuite = {
             'Does Socrates ask questions the same way Gargī or Arjuna do? Comparing them reveals when questioning aims to break false pride, when it tests cosmic truth, and when it heals inner confusion.',
           deepInsight:
             'This comparative exercise guards against flattening non-Western traditions into Western molds, mapping differences in teacher–student authority, soteriological goals, and norms of debate (vāda vs. jalpa).',
+          simpleTakeawayHi:
+            'क्या Socrates उसी तरह सवाल पूछते हैं जैसे Gārgī या Arjuna पूछते हैं? इनकी तुलना करने से पता चलता है कि कब सवाल पूछने का मकसद झूठा घमंड तोड़ना होता है, कब ब्रह्मांड के सच को परखना, और कब अंदर की उलझन को शांत करना होता है।',
+          deepInsightHi:
+            'यह तुलनात्मक अभ्यास गैर-पश्चिमी परंपराओं को पश्चिमी सांचे में ढालने की गलती से बचाता है, और गुरु-शिष्य के अधिकार, मुक्ति के लक्ष्यों तथा बहस के नियमों (vāda बनाम jalpa) के अंतर को साफ करता है।',
         },
         {
           citation: 'Exercise 4: Apply Elenchus to Literary Texts or Art Forms',
@@ -125,6 +161,10 @@ const suite: CourseStudySuite = {
             'Films, poems, and paintings also make quiet claims about love, success, or justice. Asking Socratic questions of a story lets you uncover what beliefs the artwork takes for granted—and where those beliefs clash.',
           deepInsight:
             'Extending elenchus to aesthetic artifacts treats literature and visual media as implicit normative arguments, cultivating critical hermeneutics beyond strictly propositional philosophy.',
+          simpleTakeawayHi:
+            'फिल्में, कविताएं और चित्र भी प्यार, सफलता या न्याय के बारे में चुपचाप कुछ दावे करते हैं। किसी कहानी से Socratic सवाल पूछने पर आप पकड़ पाते हैं कि उस कला ने किन मान्यताओं को मान लिया है—और वे कहां आपस में टकराती हैं।',
+          deepInsightHi:
+            'Elenchus को कला और साहित्य तक बढ़ाना उन्हें छिपे हुए नैतिक तर्कों के रूप में देखता है, जिससे सिर्फ सीधे वाक्यों तक सीमित रहने के बजाय गहरी आलोचनात्मक व्याख्या की समझ विकसित होती है।',
         },
       ],
       concepts: [
@@ -132,6 +172,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Methodical Questioning & Human Wisdom in Plato’s Apology',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Plato के Apology (pp. 21–22, 31, 35) में methodical questioning (पद्धतिबद्ध सवाल पूछना) Socrates की जिंदगी भर की आदत है जिसमें वे सीधी जिरह (exetasis) से ज्ञान के दावों को परखते हैं। सोचिए एक ऐसा शहर जहां कारीगर, डॉक्टर और नाविक अपने छोटे-से हुनर में माहिर होने को ही न्याय, अच्छाई और जिंदगी के पूरे मकसद का पूरा ज्ञान मान बैठें—अगर कोई उनसे सवाल न पूछे तो आत्मविश्वास से भरा अज्ञान ही बुद्धिमत्ता कहलाने लगेगा। Socrates इसी भ्रम को तोड़ने के लिए किसी मंच से भाषण देने के बजाय हर इंसान से आमने-सामने सवाल करते हैं।',
+          simpleDeepHi:
+            'इन चुनिंदा अंशों में Socrates के बचाव के मुख्य हिस्से आते हैं: (1) Delphic Oracle की परीक्षा—जब देववाणी ने कहा कि उनसे बुद्धिमान कोई नहीं, तो Socrates ने राजनेताओं, कवियों और कारीगरों से बात करके पाया कि वे बिना जाने भी जानने का दावा करते हैं, जबकि Socrates जानते हैं कि उन्हें नहीं पता (human wisdom = अपने अज्ञान को जानना); (2) Athens के लिए "gadfly" (जागृत रखने वाली मक्खी) की भूमिका, जो सोए हुए नागरिकों को नैतिक रूप से झकझोरती है; और (3) प्रसिद्ध घोषणा कि "the unexamined life is not worth living"।',
           layer1_whatIsIt:
             'In **Plato’s *Apology*** (`Cooper & Hutchinson 1997, pp. 21–22, 31, 35`), **methodical questioning** is Socrates’ lifelong practice of testing claims to wisdom through direct cross-examination (`ἐξέτασις`). Rather than lecturing from a podium or trading clever slogans for fees, Socrates treats dialogue as a shared investigation into how one ought to live, guided by the conviction that **human wisdom (`ἀνθρωπίνη σοφία`) consists in recognizing the limits of one’s own knowledge**.',
           layer2_whyItMattersAndAnalogy:
@@ -149,6 +193,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Socratic Elenchus & the Sincerity Constraint (Vlastos 1991)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Socratic Studies (1991, pp. 1–20) में Gregory Vlastos Socratic elenchus (जिरह या खंडन) को एक खास तरह की बातचीत के रूप में समझाते हैं। यह बिल्कुल किसी ऐसे auditor की तरह है जो कंपनी का खाता जांच रहा हो: वह बाहर से कोई आंकड़ा नहीं लाता, बल्कि CEO के बड़े दावे ("हमें मुनाफा हुआ") की तुलना CEO के ही दस्तखत वाली रसीदों और तनख्वाह के कागजों से करता है। इसी तरह Socrates अपने सामने वाले के दावे (p) को बाहर के किसी सिद्धांत से नहीं, बल्कि उन्हीं के बाकी विचारों (q, r) से टकराकर दिखाते हैं कि उनका अपना सोचना आपस में मेल नहीं खाता।',
+          simpleDeepHi:
+            'Vlastos (1991) इस elenchus के चार चरण और सबसे जरूरी "say-what-you-believe" नियम (sincerity constraint) को रेखांकित करते हैं: सामने वाला कोई नैतिक बात p कहता है, फिर Socrates की मदद से वह q और r बातें दिल से मानता है, और फिर पता चलता है कि q ∧ r से ¬p निकलता है। यहां "Problem of the Elenchus" भी उठता है: सिर्फ विचारों में आपसी टकराव (inconsistency) दिखाने से ¬p पूरी तरह सिद्ध नहीं होता, जब तक यह न माना जाए कि Socrates की बुनियादी नैतिक मान्यताओं का सच से गहरा संबंध है।',
           layer1_whatIsIt:
             'In *Socratic Studies* (`1991, pp. 1–20`), **Gregory Vlastos** defines the **Socratic *elenchus*** (`ἔλεγχος`, literally “cross-examination” or “refutation”) as a specific deductive-adversarial dialogue in which Socrates refutes an interlocutor’s moral thesis (`p`) not by importing his own external dogmas, but by eliciting further premises (`q, r`) that the interlocutor genuinely accepts and showing that **`q ∧ r ⊢ ¬p`**.',
           layer2_whyItMattersAndAnalogy:
@@ -166,6 +214,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Comparative Questioning: Elenchus vs. Bhagavad Gītā (Ch. 1–2) & Bṛhadāraṇyaka Upaniṣad',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Unit 1 के अभ्यास Socratic elenchus की तुलना दो महान भारतीय संवादों से करते हैं: Bhagavad Gītā (अध्याय 1–2) में Arjuna का Kṛṣṇa से सवाल पूछना, और Bṛhadāraṇyaka Upaniṣad (3.6 और 3.8) में Gārgī Vācaknavī की Yājñavalkya से तीखी जिरह। सोचिए तीन अलग-अलग दृश्य: एक अदालत का वकील जो झूठे आत्मविश्वास वाले गवाह की पोल खोल रहा है (Socrates), एक टूटा हुआ सेनापति जो दो बड़े कर्तव्यों के बीच फंसकर अपने गुरु से सलाह मांग रहा है (Arjuna), और एक निडर दार्शनिक जो बार-बार "इसके पीछे क्या है?" पूछकर ब्रह्मांड के अंतिम आधार तक पहुंचती है (Gārgī)।',
+          simpleDeepHi:
+            'तीनों की बनावट में बड़ा अंतर है: Socrates अज्ञानी घमंड को तोड़कर aporia (संदेह की ईमानदार स्थिति) में लाते हैं; Gītā में Arjuna घमंड से नहीं बल्कि गहरे नैतिक संकट (viṣāda) से शुरू करते हैं और खुद को शिष्य (śiṣya) मानकर कर्तव्य की स्पष्टता पाते हैं; वहीं Gārgī एक के बाद एक पीछे ले जाने वाले brahmodya सवालों से यह दिखाती हैं कि सारा संसार किस पर टिका है—अंत में उस Imperishable (akṣara) तक पहुंचकर जहां शब्दों से आगे का मौन आदर शुरू होता है।',
           layer1_whatIsIt:
             'The Unit 1 exercises invite a rigorous comparison between **Socratic *elenchus*** and two canonical Indian dialogical forms: **(a)** Arjuna’s moral crisis (*viṣāda*) and pedagogical questioning of Kṛṣṇa in ***Bhagavad Gītā* (`Ch. 1–2`)**, and **(b)** Gārgī Vācaknavī’s philosophical cross-examination of Yājñavalkya in the ***Bṛhadāraṇyaka Upaniṣad* (`3.6` & `3.8`, *Olivelle 1998*)**.',
           layer2_whyItMattersAndAnalogy:
@@ -274,6 +326,8 @@ const suite: CourseStudySuite = {
         'Explores dialogue as existential-ethical encounter and intrapsychic multiplicity via **Martin Buber’s *I and Thou*** (`1970, Ch. 4 & Ch. 8`) and **Hubert J. M. Hermans’s *Dialogical Self Theory*** (`2001`), applied to *Mahābhārata* (`Sulabhā–Janaka`), Dostoevsky/Bakhtin, *Bhagavad Gītā* counselling (`Devarakonda 2025`), and the Pāli *Nikāyas* (`Nichols 2011`).',
       simpleIntro:
         'Have you ever talked to someone who checked their phone and treated you like a mere errand, versus someone whose full attention made you feel completely seen? Philosopher Martin Buber calls these two stances I–It (using people or things as objects) and I–Thou (meeting another being with whole presence). Meanwhile, psychologist Hubert Hermans shows that dialogue also happens inside your own head, where different inner voices—your cautious parent, ambitious student, or cultural heritage—negotiate who you are. Together with Indian epics, Dostoevsky, and Buddhist texts, this unit shows how dialogue shapes both ethical care and self-understanding.',
+      simpleIntroHi:
+        'क्या आपने कभी किसी ऐसे व्यक्ति से बात की है जो अपना फोन देखते हुए आपसे सिर्फ एक काम की चीज की तरह निपटे, बनाम किसी ऐसे इंसान से जिसके पूरे ध्यान ने आपको महसूस कराया कि आप सचमुच देखे और सुने गए हैं? दार्शनिक Martin Buber इन दोनों रवैयों को I–It (लोगों या चीजों को साधन की तरह इस्तेमाल करना) और I–Thou (दूसरे के सामने पूरे दिल और उपस्थिति के साथ मिलना) कहते हैं। वहीं मनोवैज्ञानिक Hubert Hermans दिखाते हैं कि संवाद सिर्फ बाहर नहीं, बल्कि आपके अपने मन के अंदर भी चलता है, जहां अलग-अलग भीतरी आवाजें—आपका सतर्क अभिभावक, महत्वाकांक्षी छात्र या सांस्कृतिक विरासत—तय करती हैं कि आप कौन हैं। भारतीय महाकाव्यों, Dostoevsky और बौद्ध ग्रंथों के साथ यह unit दिखाती है कि संवाद कैसे नैतिक देखभाल और आत्म-समझ दोनों को गढ़ता है।',
       readingGuides: [
         {
           citation: 'Martin Buber (1970), I and Thou, Ch. 4 & Ch. 8',
@@ -281,6 +335,10 @@ const suite: CourseStudySuite = {
             'Buber distinguishes two ways we relate to the world. In I–It, we measure, categorize, and use people or things like tools. In I–Thou, we drop our labels and truly meet the other person—or even a tree or artwork—in open, respectful presence. Genuine human life depends on stepping out of pure I–It control.',
           deepInsight:
             'Buber’s dialogical ontology asserts that the I is never an isolated substance but emerges through primary relational words (I–Thou vs. I–It). While I–It is indispensable for science and utility, ethical alienation occurs when instrumental objectification eclipses reciprocal encounter (Begegnung) and the eternal Thou.',
+          simpleTakeawayHi:
+            'Buber दुनिया से जुड़ने के हमारे दो तरीकों में अंतर करते हैं। I–It में हम लोगों या चीजों को नापते हैं, बांटते हैं और औजार की तरह इस्तेमाल करते हैं। I–Thou में हम अपने label गिराकर दूसरे इंसान—या यहां तक कि किसी पेड़ या कलाकृति—से खुली और सम्मानजनक उपस्थिति में मिलते हैं। सच्चा मानवीय जीवन शुद्ध I–It नियंत्रण से बाहर कदम रखने पर ही टिका है।',
+          deepInsightHi:
+            'Buber का dialogical ontology मानता है कि "I" कोई अकेला अलग पदार्थ नहीं बल्कि दो बुनियादी संबंध-शब्दों (I–Thou बनाम I–It) के जरिए बनता है। हालांकि विज्ञान और कामकाज के लिए I–It जरूरी है, लेकिन नैतिक अलगाव तब होता है जब काम निकलवाने की सोच आपसी मुलाकात (Begegnung) और eternal Thou को ढक लेती है।',
         },
         {
           citation: 'Hubert J. M. Hermans (2001), The Dialogical Self',
@@ -288,6 +346,10 @@ const suite: CourseStudySuite = {
             'You are not one rigid voice inside your head; you carry a whole small community of perspectives—like I-as-daughter, I-as-friend, or I-as-skeptic—shaped by your culture. Hermans shows that healthy growth happens when these inner voices talk, disagree, and learn from one another rather than letting one harsh voice silence the rest.',
           deepInsight:
             'Synthesizing William James’s I/Me distinction with Mikhail Bakhtin’s polyphonic novel, Hermans conceives identity as a decentralized society of mind populated by dynamic, culturally situated I-positions. Meaning emerges spatially and temporally through dialogical movement, dominance reversals, and coalition-building among voices.',
+          simpleTakeawayHi:
+            'आपके सिर के अंदर सिर्फ एक सख्त आवाज नहीं है; आप अपने भीतर अलग-अलग नजरियों की एक छोटी-सी बस्ती लेकर चलते हैं—जैसे "बेटी के रूप में मैं", "दोस्त के रूप में मैं", या "संदेह करने वाली मैं"—जिन्हें आपकी संस्कृति ने गढ़ा है। Hermans दिखाते हैं कि स्वस्थ विकास तब होता है जब ये भीतरी आवाजें आपस में बात करें, असहमत हों और सीखें, न कि कोई एक कठोर आवाज बाकी सबको चुप करा दे।',
+          deepInsightHi:
+            'William James के I/Me फर्क को Mikhail Bakhtin के बहु-स्वर उपन्यास (polyphonic novel) से जोड़कर Hermans पहचान को एक विकेंद्रीकृत "society of mind" मानते हैं जिसमें गतिशील और सांस्कृतिक रूप से जुड़े I-positions रहते हैं। अर्थ इन्हीं आवाजों के बीच गति, उतार-चढ़ाव और आपसी तालमेल से बनता है।',
         },
         {
           citation: 'Suggested Reading 1: Martin Buber (1947), Between Man and Man',
@@ -295,6 +357,10 @@ const suite: CourseStudySuite = {
             'Here Buber applies his I–Thou philosophy to everyday classrooms, friendships, and community life, explaining what real listening looks like when two people disagree without trying to conquer each other.',
           deepInsight:
             'Buber elaborates the anthropological category of the between (das Zwischen) and contrasts genuine dialogue with technical dialogue and disguised monologue, grounding dialogical education and ethics.',
+          simpleTakeawayHi:
+            'यहां Buber अपने I–Thou दर्शन को कक्षाओं, दोस्ती और सामुदायिक जीवन पर लागू करते हैं, और समझाते हैं कि असली सुनना कैसा दिखता है जब दो लोग बिना एक-दूसरे को जीतने की कोशिश किए असहमत होते हैं।',
+          deepInsightHi:
+            'Buber "बीच के स्थान" (das Zwischen) की मानवीय श्रेणी को विस्तार देते हैं और सच्चे संवाद की तुलना तकनीकी बातचीत तथा छद्म एकालाप (disguised monologue) से करके संवाद-आधारित शिक्षा और नैतिकता की नींव रखते हैं।',
         },
         {
           citation: 'Suggested Reading 2: Hermans & Kempen (1993), The Dialogical Self',
@@ -302,6 +368,10 @@ const suite: CourseStudySuite = {
             'This foundational book unpacks how identity stays flexible instead of frozen, showing how telling your life story always involves imaginary conversations with people you love, fear, or admire.',
           deepInsight:
             'Hermans and Kempen critique Cartesian monological individualism in psychology, developing narrative-spatial models of selfhood where internal and external alterity co-constitute agency.',
+          simpleTakeawayHi:
+            'यह आधारभूत किताब बताती है कि पहचान किसी पत्थर की तरह जमी हुई नहीं रहती, बल्कि हमेशा लचीली होती है—और दिखाती है कि अपनी जिंदगी की कहानी कहते समय हम हमेशा उन लोगों से मन ही मन बात कर रहे होते हैं जिनसे हम प्यार करते हैं, डरते हैं या जिनका सम्मान करते हैं।',
+          deepInsightHi:
+            'Hermans और Kempen मनोविज्ञान में अकेले Cartesian व्यक्तिवाद की आलोचना करते हैं और आत्म के ऐसे आख्यान-स्थानिक मॉडल बनाते हैं जहां भीतरी और बाहरी अन्यता (alterity) मिलकर व्यक्ति की क्रियाशीलता को गढ़ती है।',
         },
         {
           citation: 'Suggested Reading 3: Patrick Olivelle (1998), The Early Upaniṣads',
@@ -309,6 +379,10 @@ const suite: CourseStudySuite = {
             'Looking again at the Upaniṣads through Buber’s lens highlights moments of rare mutual respect—and tense power tests—between seekers and sages across gender and social lines.',
           deepInsight:
             'Re-reading Upaniṣadic exchanges like Yājñavalkya–Maitreyī reveals how pedagogical dialogue balances personal intimacy with radical philosophical detachment.',
+          simpleTakeawayHi:
+            'Buber के नजरिए से उपनिषदों को दोबारा देखने पर गुरुओं और जिज्ञासुओं के बीच लिंग और सामाजिक सीमाओं के पार बने दुर्लभ आपसी सम्मान—और तनावपूर्ण शक्ति परीक्षाओं—के पल साफ नजर आते हैं।',
+          deepInsightHi:
+            'Yājñavalkya–Maitreyī जैसे उपनिषदिक संवादों का पुनरावलोकन दिखाता है कि कैसे शैक्षणिक संवाद व्यक्तिगत आत्मीयता और गहन दार्शनिक वैराग्य के बीच संतुलन बनाता है।',
         },
         {
           citation: 'Suggested Reading 4: John Brockington (1998), The Sanskrit Epics (Sulabhā–Janaka)',
@@ -316,6 +390,10 @@ const suite: CourseStudySuite = {
             'In the Mahābhārata, the female ascetic Sulabhā calmly dismantles King Janaka’s pride when he judges her by gender and social rank, proving that real dialogue demands intellectual equality.',
           deepInsight:
             'The Sulabhā–Janaka saṃvāda in the Śāntiparvan interrogates gender, renunciation, and epistemic authority, offering a classical Indian benchmark for non-objectifying, argument-driven ethical encounter.',
+          simpleTakeawayHi:
+            'महाभारत में महिला तपस्वी Sulabhā शांति से राजा Janaka का घमंड तोड़ देती हैं जब वे उन्हें उनके लिंग और सामाजिक दर्जे से तौलते हैं, और साबित करती हैं कि असली संवाद के लिए बौद्धिक बराबरी जरूरी है।',
+          deepInsightHi:
+            'शांतिपर्व में Sulabhā–Janaka संवाद लिंग, संन्यास और ज्ञान के अधिकार पर तीखे सवाल उठाता है, और बिना वस्तु समझे तर्क-आधारित नैतिक संवाद का एक श्रेष्ठ भारतीय उदाहरण पेश करता है।',
         },
         {
           citation: 'Suggested Reading 5: Charles Taylor (1989), Sources of the Self',
@@ -323,6 +401,10 @@ const suite: CourseStudySuite = {
             'Taylor reminds us that we never invent our identity out of thin air; we figure out who we are by talking with communities and moral traditions that teach us what counts as good.',
           deepInsight:
             'Taylor anchors modern identity in webs of interlocution and strong evaluations, arguing against atomistic individualism by showing selfhood is inherently dialogical and morally oriented.',
+          simpleTakeawayHi:
+            'Taylor हमें याद दिलाते हैं कि हम अपनी पहचान हवा में से खुद नहीं गढ़ लेते; हम कौन हैं यह हम अपने समुदायों और उन नैतिक परंपराओं से बातचीत करके तय करते हैं जो हमें सिखाती हैं कि क्या अच्छा है।',
+          deepInsightHi:
+            'Taylor आधुनिक पहचान को "webs of interlocution" और गहरे नैतिक मूल्यांकन (strong evaluations) से जोड़ते हैं, और अलग-थलग व्यक्तिवाद के विरुद्ध दिखाते हैं कि आत्म स्वाभाविक रूप से संवादात्मक है।',
         },
         {
           citation: 'Suggested Reading 6: Mikhail Bakhtin (1984), Problems of Dostoevsky’s Poetics',
@@ -330,6 +412,10 @@ const suite: CourseStudySuite = {
             'Bakhtin noticed that Dostoevsky’s novels do not sound like one bossy narrator lecturing the reader; instead, every character speaks with fierce independence, turning the novel into a chorus of clashing viewpoints.',
           deepInsight:
             'Bakhtin’s concept of polyphony and unfinalizability shows how literary form resists authoritarian monologue, providing the theoretical engine behind Hermans’s psychological model of the dialogical self.',
+          simpleTakeawayHi:
+            'Bakhtin ने गौर किया कि Dostoevsky के उपन्यास किसी एक दबंग कथावाचक के भाषण जैसे नहीं लगते; बल्कि हर पात्र पूरी आजादी से अपनी बात रखता है, जिससे उपन्यास आपस में टकराते नजरियों का एक समूहगान बन जाता है।',
+          deepInsightHi:
+            'Bakhtin की polyphony और unfinalizability की अवधारणा दिखाती है कि साहित्य कैसे सत्तावादी एकालाप का विरोध करता है, और यही विचार Hermans के dialogical self सिद्धांत का आधार बनता है।',
         },
         {
           citation: 'Suggested Reading 7: Devarakonda (2025), Bhagavad Gītā as a Dialogical Space in Philosophical Counselling',
@@ -337,6 +423,10 @@ const suite: CourseStudySuite = {
             'Modern counselors can use the Gītā’s conversation style to help stressed people explore conflicting duties calmly, rather than handing down snap advice.',
           deepInsight:
             'This contemporary study frames Krishna–Arjuna as an applied philosophical counselling model where structured inquiry resolves moral distress and restores reflective agency.',
+          simpleTakeawayHi:
+            'आधुनिक counsellors परेशान लोगों को फटाफट सलाह थमाने के बजाय, Gītā की बातचीत वाली शैली का इस्तेमाल करके उन्हें टकराते कर्तव्यों को शांत मन से समझने में मदद कर सकते हैं।',
+          deepInsightHi:
+            'यह समकालीन अध्ययन Kṛṣṇa–Arjuna संवाद को एक व्यावहारिक philosophical counselling मॉडल के रूप में देखता है जहां व्यवस्थित पूछताछ नैतिक तनाव कम करके सोचने की क्षमता लौटाती है।',
         },
         {
           citation: 'Suggested Reading 8: Michael Nichols (2011), Bowing to the Buddha (Dialogue in the Nikāyas)',
@@ -344,6 +434,10 @@ const suite: CourseStudySuite = {
             'In early Buddhist scriptures, simple gestures like greeting, bowing, and asking politely set the stage for serious philosophical exchange across social ranks.',
           deepInsight:
             'Nichols demonstrates how narrative framing and ritual etiquette in the Pāli Nikāyas mediate social hierarchy and philosophical persuasion, linking literary structure to social dialogue.',
+          simpleTakeawayHi:
+            'शुरुआती बौद्ध ग्रंथों में अभिवादन करने, झुकने और विनम्रता से पूछने जैसे छोटे इशारे भी अलग-अलग सामाजिक वर्गों के लोगों के बीच गंभीर दार्शनिक बातचीत की जमीन तैयार करते हैं।',
+          deepInsightHi:
+            'Nichols दिखाते हैं कि पाली निकायों में कथात्मक ढांचा और शिष्टाचार के नियम किस तरह सामाजिक ऊंच-नीच और दार्शनिक संवाद को जोड़ते हैं, जिससे साहित्यिक बनावट सामाजिक बातचीत से जुड़ती है।',
         },
         {
           citation: 'Exercise 1: Study Ethical and Inner-Reflection Dialogues (Sulabhā–Janaka, Gītā Ch. 1, Dostoevsky)',
@@ -351,6 +445,10 @@ const suite: CourseStudySuite = {
             'Comparing a sharp queen-and-ascetic debate, a warrior’s panic, and an underground antihero’s bitter self-talk lets you see how outer conversation and inner struggle mirror each other.',
           deepInsight:
             'Examining these three paradigms exposes the spectrum from symmetrical ethical debate and crisis-counseling to fractured internal polyphony.',
+          simpleTakeawayHi:
+            'एक तेजस्वी तपस्विनी और राजा की बहस, एक योद्धा की घबराहट, और एक अकेले चिंतक की कड़वी आत्म-बातचीत की तुलना करने से आप देखते हैं कि कैसे बाहरी बातचीत और भीतरी संघर्ष एक-दूसरे का आईना होते हैं।',
+          deepInsightHi:
+            'इन तीन उदाहरणों की जांच से बराबर नैतिक बहस, संकट-परामर्श, और टूटी हुई भीतरी बहु-आवाजों (internal polyphony) के बीच का पूरा विस्तार सामने आता है।',
         },
         {
           citation: 'Exercise 2: Distinguish Between Dialogue and Monologue in Literary Texts',
@@ -358,6 +456,10 @@ const suite: CourseStudySuite = {
             'Sometimes two characters take turns talking while really giving two solo speeches past each other. This exercise trains you to spot genuine two-way change versus disguised monologue.',
           deepInsight:
             'Students apply Buberian and Bakhtinian criteria—mutual responsiveness, vulnerability to revision, and absence of instrumental control—to diagnose hidden monologism in dramatic texts.',
+          simpleTakeawayHi:
+            'कभी-कभी दो पात्र बारी-बारी से बोलते तो हैं लेकिन असल में एक-दूसरे के ऊपर से दो अलग भाषण दे रहे होते हैं। यह अभ्यास आपको सच्चे दो-तरफा बदलाव और छिपे हुए एकालाप में फर्क करना सिखाता है।',
+          deepInsightHi:
+            'विद्यार्थी नाटकीय पाठों में छिपे monologism को पहचानने के लिए Buber और Bakhtin के मानदंडों—आपसी प्रतिक्रिया, बदलने की तैयारी और नियंत्रण की अनुपस्थिति—का प्रयोग करते हैं।',
         },
         {
           citation: 'Exercise 3: Conduct Group Exercises Using Buberian and Hermansian Approaches',
@@ -365,6 +467,10 @@ const suite: CourseStudySuite = {
             'Role-playing conversations between your own conflicting inner viewpoints—and practicing unhurried, phone-free listening with a partner—makes abstract dialogue theories feel immediately real.',
           deepInsight:
             'Structured experiential labs translate Buber’s I–Thou presence and Hermans’s I-position mapping into observable interpersonal and reflexive competencies.',
+          simpleTakeawayHi:
+            'अपने मन के अंदर के टकराते नजरियों के बीच भूमिका निभाकर बातचीत करना—और किसी साथी की बात बिना फोन देखे, बिना जल्दबाजी के ध्यान से सुनना—किताबी संवाद सिद्धांतों को तुरंत जीता-जागता बना देता है।',
+          deepInsightHi:
+            'व्यवस्थित अनुभवजन्य प्रयोग Buber की I–Thou उपस्थिति और Hermans की I-position mapping को देखे जा सकने वाले आपसी और आत्म-चिंतनशील कौशल में बदलते हैं।',
         },
         {
           citation: 'Exercise 4: Analyze Dialogue as Ethical Engagement and Inner Reflection',
@@ -372,6 +478,10 @@ const suite: CourseStudySuite = {
             'Putting your observations in writing helps you articulate why respectful listening is an ethical stance, not just good manners.',
           deepInsight:
             'Synthesizing textual and experiential findings clarifies how dialogical ethics bridges intersubjective responsibility with intrapersonal self-integration.',
+          simpleTakeawayHi:
+            'अपने अनुभवों को लिखकर रखने से आप साफ बता पाते हैं कि सम्मान के साथ सुनना सिर्फ अच्छी तमीज नहीं, बल्कि एक गहरा नैतिक रुख है।',
+          deepInsightHi:
+            'पाठ्य और व्यावहारिक निष्कर्षों को जोड़ने से स्पष्ट होता है कि कैसे संवादात्मक नैतिकता दूसरों के प्रति जिम्मेदारी और अपने भीतर के एकीकरण के बीच पुल बनाती है।',
         },
       ],
       concepts: [
@@ -379,6 +489,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Martin Buber’s Primary Words: I–Thou Encounter vs. I–It Objectification',
           tier: 'Basic',
+          simpleBasicsHi:
+            'I and Thou (1970, Ch. 4 & Ch. 8) में Martin Buber तर्क देते हैं कि इंसान का "मैं" कभी अकेला नहीं होता, बल्कि वह हमेशा दो बुनियादी संबंध-जोड़ों (Grundworte) में से किसी एक से बनता है: I–Thou (Ich–Du) या I–It (Ich–Es)। तुलना कीजिए: किसी पेड़ या इंसान के चेहरे को उसकी कीमत, उम्र, पद या उपयोगिता के हिसाब से नापना और बांटना I–It है; जबकि किसी से पूरे, बंटे बिना ध्यान के साथ ऐसे मिलना कि आप उसे कोई औजार न समझें, यही I–Thou मुलाकात है।',
+          simpleDeepHi:
+            'अध्याय 4 और 8 में Buber साफ करते हैं कि I–It का "I" एक देखता हुआ विषय है जो अतीत की सूचनाओं और उपयोग की वस्तुओं से घिरा है, जबकि I–Thou का "I" एक जीवित आपसी जुड़ाव यानी "between" (das Zwischen) में उतरता है। Buber यह नहीं कहते कि I–It बुरा है—विज्ञान और रोजमर्रा के काम उसके बिना नहीं चल सकते—बल्कि खतरा तब पैदा होता है जब यह उपयोगितावादी नजरिया हमारे पूरे जीवन पर हावी होकर I–Thou मिलने की क्षमता और Eternal Thou के बोध को कुचल देता है।',
           layer1_whatIsIt:
             'In *I and Thou* (`1970, trans. W. Kaufmann, Ch. 4 [pp. 45–53] & Ch. 8 [pp. 80–88]`), **Martin Buber** argues that human existence never begins with an isolated “I” standing alone; rather, the **I is always constituted by one of two primary word-pairs (*Grundworte*)**: **`I–Thou` (`Ich–Du`)**, the word of direct, mutual relational presence, or **`I–It` (`Ich–Es`)**, the word of detached experiencing, classifying, and instrumental use.',
           layer2_whyItMattersAndAnalogy:
@@ -396,6 +510,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Hubert Hermans’s Dialogical Self Theory: I-Positions, Polyphony & Cultural Positioning',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '"The Dialogical Self" (2001) में मनोवैज्ञानिक Hubert J. M. Hermans बताते हैं कि हमारे भीतर कोई एक अकेला तानाशाह "अहं" नहीं बैठा है, बल्कि मन कई अलग-अलग I-positions (भीतरी आवाजों) की एक जीवंत बस्ती है। सोचिए किसी बड़े फैसले से पहले आपके अंदर चलने वाली बहस: "कर्तव्यनिष्ठ बेटी के रूप में मैं", "महत्वाकांक्षी शोधकर्ता के रूप में मैं", "थकी हुई दोस्त के रूप में मैं" और आपके "आलोचक गुरु की भीतरी आवाज" सब आपस में बात करती, टकराती या समझौता करती हैं। यही संवाद हमारी बदलती हुई पहचान बनाता है।',
+          simpleDeepHi:
+            'Hermans (2001) ने Dialogical Self Theory (DST) बनाने के लिए दो परंपराओं को जोड़ा: William James का I (जानने वाला) बनाम Me (जाना गया, जिसमें कई सामाजिक व भौतिक रूप होते हैं) का विचार, और Mikhail Bakhtin का polyphonic novel जहां हर आवाज स्वतंत्र रहती है। इससे यह सिद्ध होता है कि आंतरिक और बाहरी सांस्कृतिक आवाजें एक स्थानिक-कालिक संवाद में रहकर व्यक्ति को न तो एक सख्त एकालाप में जकड़ती हैं और न ही बिखरने देती हैं।',
           layer1_whatIsIt:
             'In *“The Dialogical Self: Toward a Theory of Personal and Cultural Positioning”* (`Culture & Psychology, 2001, 7(3), 243–281`), psychologist **Hubert J. M. Hermans** defines the self not as a single centralized Cartesian “commander” locked inside the skull, but as a **dynamic multiplicity of relatively autonomous *I*-positions** moving across an imaginal-social landscape and engaging in ongoing internal and external dialogue.',
           layer2_whyItMattersAndAnalogy:
@@ -413,6 +531,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Ethical & Literary Applications: Sulabhā–Janaka, Dostoevsky, Gītā Counselling & Nikāyas',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Unit 2 Buber के नैतिक मिलन और Hermans–Bakhtin के भीतरी संवाद को पाठ्यक्रम के चार खास पाठों पर लागू करता है। आप किसी भी किताब के एक पन्ने पर कैसे पहचानेंगे कि दो पात्र सचमुच बात कर रहे हैं या सिर्फ एकालाप (disguised monologue) कर रहे हैं? सोचिए किसी ऐसे बॉस के बारे में जो घड़ी घूरते हुए पूछे "कोई सवाल है?"—इसी तरह महाभारत में राजा Janaka तपस्विनी Sulabhā से बात करते समय उन पर जाति और लिंग का ठप्पा (I–It) लगाने की कोशिश करते हैं, और Sulabhā उन्हें करारा जवाब देती हैं।',
+          simpleDeepHi:
+            'ये चारों पाठ संवाद के अलग-अलग रूप दिखाते हैं: (1) Mahābhārata (Sulabhā–Janaka, शांतिपर्व; Brockington 1998) में Sulabhā दिखाती हैं कि सच्चे ज्ञान में लिंग या वर्ग का भेदभाव नहीं चलता; (2) Dostoevsky के Notes from Underground (Bakhtin 1984) में एक टूटा हुआ मन दिखता है जहां भीतरी I-positions आपस में लड़ती हैं; (3) Bhagavad Gītā Ch. 1 (Devarakonda 2025) संकट में घिरे व्यक्ति के साथ dialogical counselling का मॉडल है; और (4) Pāli Nikāyas (Nichols 2011) में झुकने और सम्मान देने जैसे सामाजिक शिष्टाचार संवाद की राह खोलते हैं।',
           layer1_whatIsIt:
             'Unit 2 applies Buberian ethical encounter and Hermansian–Bakhtinian inner dialogue to classical and literary texts specified in the syllabus: **Sulabhā vs. King Janaka** (*Mahābhārata*; `Brockington 1998`), **Dostoevsky’s *Notes from Underground*** & **Bakhtin (`1984`)**, **Arjuna’s inner turmoil** (*Bhagavad Gītā* Ch. 1; `Devarakonda 2025`), and **social-literary dialogue in the Pāli *Nikāyas*** (`Nichols 2011`).',
           layer2_whyItMattersAndAnalogy:
@@ -520,6 +642,8 @@ const suite: CourseStudySuite = {
         'Examines dialogue as a normative theory of public rationality, liberation pedagogy, and anti-oppressive resistance via **Jürgen Habermas’s *Theory of Communicative Action*** (`1984, Vol. 1, Ch. 2, pp. 101–115`) and **Paulo Freire’s *Pedagogy of the Oppressed*** (`2000, Ch. 2, pp. 72–91`), paired with resistance texts (**Ambedkar, Omvedt, Woolf, Mahasweta Devi’s *Draupadi*, *Udyoga Parva*, and Bama’s *Karukku***).',
       simpleIntro:
         'What happens when someone claims they want an open conversation, yet money, fear, or social status keeps half the room silent? Dialogue is never innocent of power. In this unit, you see how dialogue becomes a tool for democracy and resistance. Jürgen Habermas explains what fair, unforced communication requires so citizens can reach real agreement instead of being manipulated. Paulo Freire shows how traditional banking education treats students like empty piggy banks, whereas true problem-posing dialogue empowers people to recognize injustice and reshape their world.',
+      simpleIntroHi:
+        'तब क्या होता है जब कोई दावा तो करे कि वह खुली बातचीत चाहता है, लेकिन पैसा, डर या सामाजिक पद आधे कमरे की जुबान बंद रखे? संवाद कभी भी सत्ता से पूरी तरह आजाद नहीं होता। इस unit में आप देखते हैं कि कैसे संवाद लोकतंत्र और अन्याय के खिलाफ प्रतिरोध का हथियार बनता है। Jürgen Habermas समझाते हैं कि बिना दबाव के सच्चे समझौते तक पहुंचने के लिए ईमानदार बातचीत में क्या शर्तें जरूरी हैं। वहीं Paulo Freire दिखाते हैं कि पारंपरिक "banking education" छात्रों को खाली गुल्लक की तरह देखती है, जबकि समस्याएं उठाने वाला सच्चा संवाद लोगों में अन्याय को पहचानने और दुनिया बदलने की चेतना (conscientization) जगाता है।',
       readingGuides: [
         {
           citation: 'Jürgen Habermas (1984), The Theory of Communicative Action, Vol. 1, Ch. 2',
@@ -527,6 +651,10 @@ const suite: CourseStudySuite = {
             'Habermas contrasts strategic talk—where someone says whatever gets them power or a sale—with communicative action, where people aim to truly understand and agree. When you speak sincerely, you implicitly promise your words are true, right, and honest, and any fair debate lets everyone speak without intimidation.',
           deepInsight:
             'Habermas grounds critical social theory in universal pragmatics: speech acts aimed at mutual understanding (Verständigung) raise three redeemable validity claims—propositional truth, normative rightness, and expressive truthfulness. These presuppose an Ideal Speech Situation free from coercion, providing a normative yardstick to critique systematically distorted communication.',
+          simpleTakeawayHi:
+            'Habermas दो तरह की बातचीत में फर्क करते हैं: strategic talk—जहां कोई सत्ता या फायदा पाने के लिए कुछ भी बोलता है—और communicative action, जहां लोग सच में एक-दूसरे को समझकर सहमति बनाना चाहते हैं। जब आप ईमानदारी से बोलते हैं, तो आप अनकहे तौर पर भरोसा दिलाते हैं कि आपकी बात सच, सही और निष्कपट है, और किसी भी सही बहस में हर किसी को बिना डर के बोलने का हक मिलना चाहिए।',
+          deepInsightHi:
+            'Habermas आलोचनात्मक सामाजिक सिद्धांत को universal pragmatics पर टिकाते हैं: आपसी समझ (Verständigung) की ओर बढ़े भाषण तीन परखे जा सकने वाले दावे उठाते हैं—तथ्यात्मक सत्य (truth), नैतिक औचित्य (rightness) और अभिव्यक्ति की सच्चाई (sincerity)। ये एक दबाव-मुक्त Ideal Speech Situation की कल्पना करते हैं जो विकृत संचार की आलोचना करने का पैमाना बनती है।',
         },
         {
           citation: 'Paulo Freire (2000), Pedagogy of the Oppressed, Ch. 2',
@@ -534,6 +662,10 @@ const suite: CourseStudySuite = {
             'Freire slams traditional schooling as the banking model: teachers deposit facts into passive students who repeat them on exams without questioning the world around them. Real education is problem-posing dialogue—teachers and learners investigate life side by side, waking up critical awareness (conscientization) to challenge oppression.',
           deepInsight:
             'Freire argues that monological banking education reproduces structural domination by naturalizing passive adaptation. Dialogical problem-posing education dissolves the rigid teacher–student contradiction, fostering praxis—critical reflection coupled with transformative action (conscientização)—as the ontological vocation of humanization.',
+          simpleTakeawayHi:
+            'Freire पारंपरिक पढ़ाई पर "banking model" कहकर तीखा हमला करते हैं: शिक्षक निष्क्रिय छात्रों के दिमाग में जानकारी जमा करते हैं जो बिना सवाल पूछे परीक्षा में उसे उगल देते हैं। असली शिक्षा problem-posing dialogue है—जहां शिक्षक और छात्र साथ मिलकर जिंदगी की जांच करते हैं, और अन्याय को चुनौती देने वाली आलोचनात्मक समझ (conscientization) जगाते हैं।',
+          deepInsightHi:
+            'Freire तर्क देते हैं कि एकतरफा banking education चुपचाप हालात को स्वीकार करने की आदत डालकर ढांचागत वर्चस्व को बनाए रखती है। इसके उलट problem-posing संवाद शिक्षक-छात्र के कड़े बंटवारे को तोड़ता है और praxis—यानी आलोचनात्मक चिंतन और रूपांतरणकारी कर्म के मेल (conscientização)—को मानवीकरण के बुनियादी लक्ष्य के रूप में स्थापित करता है।',
         },
       ],
       concepts: [
@@ -541,6 +673,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Habermas: Communicative Action, Validity Claims & the Ideal Speech Situation',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'The Theory of Communicative Action, Vol. 1 (1984, Ch. 2) में Jürgen Habermas "communicative action" (जहां लोग बिना किसी दबाव के आपसी समझ—Verständigung—से काम करते हैं) को "strategic action" (जहां दूसरों को अपने फायदे का मोहरा समझा जाता है) से अलग करते हैं। तुलना कीजिए: एक खुली जनसभा या jury चर्चा जहां कोई भी पूछ सकता है "क्या यह दावा सच या सही है?", बनाम एक पहले से तय press briefing या डरा-धमकाकर की जाने वाली पूछताछ जहां नतीजा पैसे और डर से पहले ही लिख दिया गया हो।',
+          simpleDeepHi:
+            'Habermas (1984) के तीन मुख्य आधार हैं: (1) Strategic तर्क सिर्फ सफलता और साधनों को देखता है, जबकि communicative तर्क सहमति चाहता है; (2) हर ईमानदार बातचीत में तीन परखे जाने वाले validity claims शामिल रहते हैं—सच्चाई (objective truth), नैतिक सहीपन (normative rightness), और मन की ईमानदारी (subjective sincerity); और (3) Ideal Speech Situation एक काल्पनिक मगर जरूरी नैतिक मानदंड है जो बताता है कि बातचीत तभी सही है जब सबको बिना डर या भेदभाव के बराबर बोलने की आजादी हो।',
           layer1_whatIsIt:
             'In *The Theory of Communicative Action, Vol. 1* (`1984, trans. T. McCarthy, Ch. 2, pp. 101–115`), **Jürgen Habermas** distinguishes **communicative action**—where participants coordinate plans through **uncoerced mutual understanding (*Verständigung*)**—from **strategic action**, where speakers treat others as obstacles or tools to achieve **egocentric success** via threat, bribery, or manipulation.',
           layer2_whyItMattersAndAnalogy:
@@ -558,6 +694,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Paulo Freire: Banking vs. Problem-Posing Education, Conscientization & Humanization',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Pedagogy of the Oppressed के दूसरे अध्याय (2000, pp. 72–91) में Paulo Freire "banking" शिक्षा की तुलना "problem-posing" शिक्षा से करते हैं। यह ठीक वैसा ही अंतर है जैसे किसी factory की बेल्ट पर रखे खाली डिब्बों में ऊपर से सूप भरा जाए (banking model) बनाम मोहल्ले के लोग मिल-बैठकर यह जांचें कि उनके साझा कुएं का पानी क्यों सूख रहा है (problem-posing dialogue)। Banking शिक्षा लोगों को चुपचाप अन्याय सहना सिखाती है, जबकि संवाद वाली शिक्षा सवाल पूछकर बदलाव की राह खोलती है।',
+          simpleDeepHi:
+            'Freire इसे "narration sickness" कहते हैं, जहां शिक्षक दुनिया को जड़ और टुकड़ों में बंटा बताकर छात्रों से सिर्फ रट्टा लगवाते हैं। इसके जवाब में Problem-posing शिक्षा "teacher-student" और "students-teachers" के बीच बराबरी का रिश्ता बनाती है ताकि लोगों में अपने हालात की गहरी समझ (conscientization) पैदा हो। इसका लक्ष्य praxis है—यानी चिंतन (reflection) और कर्म (action) का संतुलित मेल—क्योंकि बिना कर्म का कोरा चिंतन सिर्फ "verbalism" और बिना सोचा-समझा काम अंधा "activism" बन जाता है।',
           layer1_whatIsIt:
             'In Chapter 2 of *Pedagogy of the Oppressed* (`2000, trans. M. B. Ramos, pp. 72–91`), **Paulo Freire** contrasts **“banking” education**—in which an all-knowing teacher deposits static facts into passive, obedient students—with **problem-posing education**, a radically horizontal, dialogical method in which **teacher-student and students-teachers** jointly investigate lived reality toward **humanization and liberation**.',
           layer2_whyItMattersAndAnalogy:
@@ -575,6 +715,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Distorted Dialogue & Resistance: Ambedkar, Omvedt, Draupadi, Udyoga Parva & Karukku',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Unit 3 के सुझावित पाठ और अभ्यास Habermas और Freire के विचारों को जाति, लिंग और राज्य की हिंसा की ठोस हकीकत पर परखते हैं। जरा सोचिए: अगर कोई समाज जातिगत भेदभाव या पुलिसिया क्रूरता पर टिका हो, और वहां किसी ऐसे इंसान को "विनम्र और तार्किक बातचीत" का न्योता दिया जाए जिससे पढ़ने-लिखने, संपत्ति या बोलने का बुनियादी हक ही छीन लिया गया हो (जैसा Virginia Woolf भी औरतों की आर्थिक आजादी के बारे में पूछती हैं), तो क्या वहां कोई बराबर संवाद हो सकता है?',
+          simpleDeepHi:
+            'ये प्रतिरोध के ग्रंथ इस टूटे संवाद का सच सामने लाते हैं: B. R. Ambedkar (Annihilation of Caste, 2014) और Gail Omvedt (1994) दिखाते हैं कि जाति व्यवस्था समाज में साझा संवाद और "endosmosis" को जड़ से खत्म करती है। वहीं Mahābhārata के Udyoga Parva में Draupadī के सवाल, Mahasweta Devi की कहानी Draupadi (1981) में टूटे शरीर के साथ अदम्य विरोध, और Bama की आत्मकथा Karukku (2012) में दलित ईसाई अनुभव दिखाते हैं कि जब सत्ता संवाद बंद कर दे, तो जाग्रत प्रतिरोध (conscientized counter-speech) ही चुप्पी तोड़ता है।',
           layer1_whatIsIt:
             'Unit 3’s suggested readings and exercises test Habermasian and Freirean theories against concrete contexts of **caste, gender, and state violence**: **B. R. Ambedkar’s *Annihilation of Caste*** (`2014`), **Gail Omvedt’s *Dalits and the Democratic Revolution*** (`1994`), **Virginia Woolf’s *A Room of One’s Own*** (`2002`), **Mahasweta Devi’s *Draupadi*** (`1990`), **Draupadī’s counsel in *Udyoga Parva*** (`Mahābhārata`, Book 5), and **Bama’s *Karukku*** (`2000`).',
           layer2_whyItMattersAndAnalogy:

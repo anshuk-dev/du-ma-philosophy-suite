@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Many people know Dr. B. R. Ambedkar as the chief architect of India’s Constitution or a fearless champion of Dalit rights. This course approaches him as a rigorous, systematic philosopher—standing alongside the world’s great social, religious, and political thinkers. First, we examine his sharpest diagnosis: caste is not a harmless division of jobs, but a "division of laborers" locked in place by forced marriage rules and graded inequality. Next, we study why Ambedkar rejected the old social order and turned to the Buddha’s Dhamma as a moral blueprint for reconstructing society around wisdom and compassion. Then we explore his bold vision of democracy—not just voting every five years, but "associated living" backed by constitutional socialism. Finally, contemporary scholars debate Ambedkar’s ideas of time, moral idealism, and his famous clash with Gandhi.',
+    simpleOverviewHi:
+      'ज़्यादातर लोग Dr. B. R. Ambedkar को भारतीय संविधान के निर्माता या दलित अधिकारों के नायक के रूप में जानते हैं। यह कोर्स उन्हें एक गहरे और व्यवस्थित दार्शनिक (systematic philosopher) के रूप में पढ़ता है, जिनका काम दुनिया के बड़े सामाजिक, धार्मिक और राजनीतिक विचारकों के बराबर खड़ा है। सबसे पहले हम जाति पर उनका सबसे तीखा विश्लेषण देखते हैं कि जाति सिर्फ काम का बंटवारा नहीं बल्कि श्रमिकों का बंटवारा (division of laborers) है, जिसे forced endogamy और graded inequality ज़िंदा रखती है। इसके बाद हम समझते हैं कि Ambedkar ने पुरानी व्यवस्था को क्यों नकारा और करुणा व प्रज्ञा पर आधारित Buddha’s Dhamma को समाज के पुनर्निर्माण का रास्ता क्यों चुना, उनका संविधान और राज्य समाजवाद (state socialism) वाला लोकतंत्र कैसा था, और आज के विद्वान उनके समय, नैतिक आदर्शवाद तथा Gandhi से उनकी बहस को कैसे देखते हैं।',
     whatIsIt:
       '**Philosophy of B. R. Ambedkar (`DU DSE 29 / CBCS PHIL 323`, 4 Credits)** investigates Dr. Bhimrao Ramji Ambedkar as a systematic social, religious, political, and moral philosopher—not merely a constitutional jurist or protest leader. Moving from his devastating sociological and scriptural critique of caste and untouchability (**Unit 1**: *Annihilation of Caste*, **Valerian Rodrigues**), through his philosophical evaluation of religion and reconstruction of Buddhism as an ethical social gospel (**Unit 2**: *Hindu Social Order*, *The Buddha and His Dhamma*), to his blueprints for social democracy, constitutional State Socialism, and autonomous Dalit liberation (**Unit 3**: *States and Minorities*, **Rodrigues**, **Gail Omvedt**), the course culminates in contemporary theoretical debates (**Unit 4**: **Aishwary Kumar**, **Gopal Guru**, **D. R. Nagaraj**) on temporality, moral idealism, and the historic Gandhi–Ambedkar clash over *self-purification* versus *self-respect*.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines **Dr. B. R. Ambedkar’s** landmark 1936 undelivered address *Annihilation of Caste* (`BAWS Vol. 1, GOI 2020, pp. 50–80`) alongside **Valerian Rodrigues’s (2024)** *“Caste and Untouchability”* (`Ambedkar’s Political Philosophy, Delhi: OUP, pp. 67–105`), unpacking caste as an anti-social **division of laborers**, **graded inequality**, spatial-ritual segregation, the primacy of **endogamy** and **śāstric** authority, and the ideal society of **Liberty, Equality, and Fraternity**.',
       simpleIntro:
         'Apologists often defend caste as a tidy ancient system for dividing work—like doctors, engineers, and farmers today. Ambedkar exposes the fatal flaw in that excuse: a carpenter’s child is forced into carpentry regardless of talent or desire, and every rung looks down on the rung below it. That turns society into suspicious, walled-off camps incapable of shared sympathy. In this unit, we trace how caste destroys public spirit, how untouchability operates as extreme structural humiliation, and why real change demands breaking birth-based marriage restrictions.',
+      simpleIntroHi:
+        'जाति का बचाव करने वाले अक्सर कहते हैं कि यह तो काम बांटने का एक पुराना और व्यवस्थित तरीका था—जैसे आज डॉक्टर, इंजीनियर और किसान होते हैं। Ambedkar इस बहाने की कमर तोड़ देते हैं: एक बढ़ई के बच्चे को उसकी प्रतिभा या इच्छा देखे बिना जन्म से ही बढ़ई बनने पर मजबूर करना काम का बंटवारा नहीं, बल्कि इंसान को कैद करना है, और हर सीढ़ी अपने से नीचे वाली सीढ़ी को घृणा से देखती है। इस unit में हम देखते हैं कि जाति कैसे समाज में भाईचारा (public spirit) खत्म करती है, untouchability कैसे एक गहरी व्यवस्थागत गुलामी है, और इसे खत्म करने के लिए जन्म आधारित विवाह की दीवारें तोड़ना क्यों ज़रूरी है।',
       readingGuides: [
         {
           citation: 'Ambedkar (Annihilation of Caste) & Rodrigues (2024, Caste and Untouchability)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'In Annihilation of Caste, Ambedkar explains that caste does not just divide work—it divides workers into ranked boxes, killing solidarity and leaving people trapped by birth. Valerian Rodrigues unpacks how "graded inequality" ensures almost everyone feels superior to someone below them, making untouchability a deeply entrenched system rather than occasional prejudice.',
           deepInsight:
             'Ambedkar diagnoses caste as an anti-social mechanism that destroys "public spirit" and natural human capacities by enforcing hereditary occupation and endogamy, refuting both racial-eugenic defenses and idealized Chāturvarṇya. Rodrigues conceptualizes graded inequality and untouchability as structural subjection—a self-stabilizing hierarchy that fractures subaltern solidarity.',
+          simpleTakeawayHi:
+            'Annihilation of Caste में Ambedkar समझाते हैं कि जाति सिर्फ काम नहीं बांटती, बल्कि काम करने वालों को ऊंच-नीच के बंद डिब्बों में बांट देती है, जिससे आपसी सहयोग खत्म हो जाता है। Valerian Rodrigues आगे बताते हैं कि "graded inequality" के चलते लगभग हर जाति अपने से नीचे वाली जाति से खुद को ऊपर समझती है, इसलिए untouchability कोई छोटी-मोटी आदत नहीं बल्कि एक मजबूत सामाजिक ढांचा बन जाती है।',
+          deepInsightHi:
+            'Ambedkar जाति को एक ऐसी समाज-विरोधी व्यवस्था साबित करते हैं जो जन्मजात पेशे और endogamy थोपकर "public spirit" तथा मानवीय क्षमता को नष्ट करती है, और वे नस्लीय या आदर्शवादी Chāturvarṇya दोनों बयानों को खारिज करते हैं। Rodrigues graded inequality और untouchability को structural subjection के रूप में रखते हैं—एक ऐसी self-stabilizing hierarchy जो निचले तबकों की आपसी एकता को ही रोक देती है।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Caste as “Division of Laborers” & the Destruction of Public Spirit',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Ambedkar अपनी प्रसिद्ध कृति *Annihilation of Caste* में उस दलील को खारिज करते हैं जो जाति को "division of labor" कहकर सही ठहराती है। एक orchestra में संगीतकार अपनी प्रतिभा और पसंद से वायलिन या तबला चुनते हैं, लेकिन जाति एक ऐसी कैद है जहाँ पैदा होते ही तय हो जाता है कि कौन गंदगी साफ करेगा और कौन पढ़ेगा—यानी यह काम का नहीं बल्कि **"division of laborers"** (श्रमिकों का ऊंच-नीच वाला बंटवारा) है।',
+          simpleDeepHi:
+            'Ambedkar तीन स्तरों पर इस आर्थिक बचाव को तोड़ते हैं: पहला, जन्म आधारित पेशा इंसान की **natural aptitude** और बदलते उद्योगों के लचीलेपन को मार देता है। दूसरा, हर जाति अपने में बंद होकर दूसरों से कट जाती है, जिससे समाज में सहयोग, दया और **public spirit**—यानी एक साझा सार्वजनिक जीवन—पूरी तरह खत्म हो जाता है।',
           layer1_whatIsIt:
             'In *Annihilation of Caste* (`BAWS Vol. 1, 2020, pp. 50–80`), **Dr. B. R. Ambedkar** refutes apologists who defend caste as a benign “division of labor” needed by every civilized economy. He shows that caste is **not a division of labor**, it is a **“division of laborers”**—carving workers into watertight, hereditary compartments graded one above another, assigned before birth by parental lineage rather than individual capacity or free choice.',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Valerian Rodrigues (2024): Graded Inequality & Untouchability as Structural Subjection',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Valerian Rodrigues (2024) Ambedkar की **graded inequality** और **untouchability** की अवधारणा को बहुत साफ उदाहरण से समझाते हैं: दो मंजिला इमारत में नीचे वाला तबका आसानी से ऊपर वाले के खिलाफ एकजुट हो सकता है। लेकिन जाति दस मंजिला पिरामिड जैसी है जहाँ नौवीं से दूसरी मंजिल तक हर कोई अपने ऊपर वाले से अपमानित होता है, मगर अपने से नीचे वाले पर रौब जमाकर मन बहला लेता है—इसलिए सब मिलकर व्यवस्था के खिलाफ खड़े नहीं हो पाते।',
+          simpleDeepHi:
+            'Rodrigues दिखाते हैं कि यह "ascending scale of reverence and descending scale of contempt" जाति को खुद-ब-खुद टिकाऊ बनाता है। इसके भीतर **untouchability** सिर्फ आर्थिक गरीबी नहीं है, बल्कि स्थान, कर्मकांड और गरिमा से जुड़ा ऐसा **structural subjection** है जो अछूतों को सामान्य मानवीय संपर्क से भी बाहर कर देता है।',
           layer1_whatIsIt:
             'In *“Caste and Untouchability”* (`Ambedkar’s Political Philosophy, OUP 2024, pp. 67–105`), **Valerian Rodrigues** reconstructs Ambedkar’s philosophical analysis of **graded inequality** and **untouchability**. Unlike binary class conflict (`rich vs. poor` or `master vs. slave`), caste operates as a multi-tiered **ascending scale of reverence and descending scale of contempt**, culminating in **untouchability**: a totalizing regime of spatial segregation, ritual pollution, and civic erasure.',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Annihilation of Caste: Endogamy, Critique of Chāturvarṇya & Ideal Society',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '*Annihilation of Caste* में Ambedkar बीमारी की जड़ पर उंगली रखते हैं: अगर कोई डॉक्टर बुखार में सिर्फ बर्फ की पट्टी रखे और संक्रमण का इलाज न करे, तो बुखार नहीं जाएगा। इसी तरह सिर्फ साथ खाना खा लेने (inter-dining) से जाति नहीं मिटेगी; जाति की असली रीढ़ **endogamy** (अपनी ही जाति में शादी की बाध्यता) और वे **śāstras** हैं जो इस भेदभाव को पवित्र ठहराते हैं।',
+          simpleDeepHi:
+            'Ambedkar साफ करते हैं कि आर्य समाज द्वारा सुझाया गया गुण-कर्म आधारित **Chāturvarṇya** भी व्यावहारिक नहीं है, क्योंकि वह फिर से चार खानों और पुरानी ऊंच-नीच को ज़िंदा करता है। उनके मुताबिक राजनीति और अर्थव्यवस्था से पहले समाज सुधार ज़रूरी है, ताकि **Liberty, Equality, Fraternity** और **social endosmosis** (खुले सामाजिक मेलजोल) वाला एक आदर्श समाज बन सके।',
           layer1_whatIsIt:
             'In the constructive and polemical core of *Annihilation of Caste* (`BAWS Vol. 1, 2020, pp. 50–80`), **Ambedkar** diagnoses **endogamy** (*prohibition of inter-caste marriage*) and **scriptural sanctity (*śāstras*)** as the twin pillars sustaining caste, refutes the Arya Samajist revival of **Chāturvarṇya** (`four-fold varṇa based on worth`), and defines an **Ideal Society** grounded in **Liberty, Equality, and Fraternity (*social endosmosis*)**.',
           layer2_whyItMattersAndAnalogy:
@@ -213,6 +233,8 @@ const suite: CourseStudySuite = {
         'Explores Ambedkar’s philosophy of religion and social reconstruction through two canonical texts: *“Hindu Social Order: Its Essential Principles”* (`BAWS Vol. 3, GOI 2020, pp. 94–115`)—exposing how Brahmanical order systematically institutionalizes inequality and lacks Liberty, Equality, and Fraternity—and *The Buddha and His Dhamma* (`BAWS Vol. 11, GOI 2020, pp. 281–309`), reconstructing **Dhamma** and **Saddhamma** as righteous social life centered on **prajñā**, **karuṇā**, and **maitrī**.',
       simpleIntro:
         'If you tear down an unjust social system, what moral values should replace it? Ambedkar did not think humans could build a compassionate society purely through cold laws; people also need shared ethical ideals that inspire respect. Yet he argued traditional ideas like blaming suffering on past-life karma only taught the oppressed to accept mistreatment. Reinterpreting the Buddha in The Buddha and His Dhamma, Ambedkar draws a sharp line between "religion" (blind ritual and private salvation) and "Dhamma"—a social ethics of wisdom, friendship, and active compassion.',
+      simpleIntroHi:
+        'अगर आप एक अन्यायपूर्ण सामाजिक ढांचे को गिरा दें, तो उसकी जगह कौन से नैतिक मूल्य रखेंगे? Ambedkar का मानना था कि सिर्फ कड़े कानून बनाकर एक संवेदनशील समाज नहीं चल सकता—लोगों को ऐसे साझा नैतिक आदर्श भी चाहिए जो एक-दूसरे का सम्मान सिखाएं। लेकिन परंपरागत सोच में पिछले जन्म के karma को दुख का कारण मानने से शोषित लोग अन्याय को चुपचाप सहने लगते हैं; इसलिए Ambedkar बुद्ध के **Dhamma** की नई व्याख्या करते हैं और इसे अंधे कर्मकांड वाले "religion" से अलग एक सामाजिक नैतिकता के रूप में रखते हैं।',
       readingGuides: [
         {
           citation: 'Ambedkar ("Hindu Social Order" & The Buddha and His Dhamma)',
@@ -220,6 +242,10 @@ const suite: CourseStudySuite = {
             'Ambedkar lays bare the hidden rules of the traditional social order: it openly rejects equality, locks people into birth status, and teaches victims to blame karma rather than unjust rulers. In contrast, his vision of Saddhamma turns religion outward—replacing fear and ritual with prajna (clear understanding), karuna (compassion), and maitri (universal friendliness).',
           deepInsight:
             'Ambedkar’s "Hindu Social Order" critiques brahmanical normativity for inverting liberty, equality, and fraternity into fixed graded hierarchy. In The Buddha and His Dhamma, he reconstructs Buddhism (Navayāna) as social Dhamma—rejecting escapist mokṣa and fatalistic karma in favor of prajñā, karuṇā, and maitrī as foundations for an egalitarian moral community.',
+          simpleTakeawayHi:
+            'Ambedkar परंपरागत सामाजिक व्यवस्था के छिपे नियमों को उजागर करते हैं: यह खुल्लम-खुल्ला बराबरी को नकारती है, इंसान को जन्म के दर्जे में बांधती है और पीड़ितों को सिखाती है कि वे अन्यायी लोगों के बजाय अपने पिछले karma को दोष दें। इसके उलट उनका **Saddhamma** धर्म को बाहर की दुनिया की ओर मोड़ता है—जहाँ डर और पूजा-पाठ की जगह **prajñā** (सही समझ), **karuṇā** (करुणा) और **maitrī** (सबके साथ मित्रता) लेते हैं।',
+          deepInsightHi:
+            'Ambedkar का "Hindu Social Order" दिखाता है कि ब्राह्मणवादी नियम किस तरह liberty, equality और fraternity को उलटकर एक जड़ीभूत graded hierarchy बनाते हैं। *The Buddha and His Dhamma* में वे बौद्ध धर्म (**Navayāna**) को सामाजिक Dhamma के रूप में गढ़ते हैं—पलायनवादी mokṣa और भाग्यवादी karma को नकारकर prajñā, karuṇā और maitrī को एक समतावादी नैतिक समुदाय का आधार बनाते हैं।',
         },
       ],
       concepts: [
@@ -227,6 +253,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Philosophy of Religion & Critique of the “Hindu Social Order”',
           tier: 'Basic',
+          simpleBasicsHi:
+            '"Hindu Social Order: Its Essential Principles" (BAWS Vol. 3) में Ambedkar किसी धर्म को उसकी ऊंची दार्शनिक बातों से नहीं, बल्कि इस बात से परखते हैं कि वह रोज़मर्रा के समाज में इंसान के साथ कैसा व्यवहार करता है। जैसे किसी इमारत का नक्शा कागज़ पर खूबसूरत हो लेकिन असल मकान में आधे लोगों के लिए दरवाज़े ही न हों, वैसे ही Ambedkar दिखाते हैं कि **Hindu Social Order** एक **Free Social Order** के बिल्कुल उलट संरचनात्मक असमानता पर टिका है।',
+          simpleDeepHi:
+            'Ambedkar के मुताबिक एक मुक्त समाज दो सिद्धांतों पर चलता है: व्यक्ति खुद अपना साध्य है (न कि किसी वर्ग का औज़ार) और समाज को **Liberty, Equality, Fraternity** सुरक्षित करनी चाहिए। इसके विपरीत Hindu Social Order श्रेणीबद्ध दर्जे से Equality, जन्मजात पेशे की मजबूरी से Liberty और जाति की दीवारों से Fraternity को व्यवस्थित तरीके से खत्म कर देता है।',
           layer1_whatIsIt:
             'In *“Hindu Social Order: Its Essential Principles”* (`BAWS Vol. 3, 2020, pp. 94–115`), **Ambedkar** evaluates religious systems philosophically by testing the **social order** they mandate. Contrasting a **Free Social Order** (`grounded in individual moral worth and Liberty, Equality, Fraternity`) with the **Hindu Social Order**, he argues the latter rests on **the principle of inequality as its foundational law**, systematically denying individual merit, freedom of occupation, and social fellowship.',
           layer2_whyItMattersAndAnalogy:
@@ -244,6 +274,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Dhamma vs. Religion: Righteous Social Life & Critique of Karma/Mokṣa Escapism',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '*The Buddha and His Dhamma* में Ambedkar पारंपरिक **Religion** और बौद्ध **Dhamma** के बीच एक साफ लकीर खींचते हैं। पारंपरिक धर्म एक अकेले साधु जैसा है जो पड़ोस में लगी आग को अनदेखा कर सिर्फ अपने स्वर्ग या मोक्ष के लिए प्रार्थना करता है; जबकि **Dhamma** वह नागरिक नैतिकता है जो आग बुझाती है, घर बनाती है और पड़ोसियों के साथ न्याय से रहना सिखाती है।',
+          simpleDeepHi:
+            'Ambedkar तीन क्रांतिकारी बदलाव करते हैं: पहला, धर्म व्यक्तिगत हो सकता है लेकिन **Dhamma** पूरी तरह सामाजिक है ("morality is Dhamma")। दूसरा, वे ईश्वर, अमर आत्मा (ātman) और पारलौकिक mokṣa को हटाते हैं। तीसरा, वे पिछले जन्म के भाग्यवादी **karma** की निंदा करते हैं क्योंकि यह शोषितों को अपनी हालत पर संतोष करने और शोषण को चुपचाप मान लेने की सीख देता है।',
           layer1_whatIsIt:
             'In *The Buddha and His Dhamma* (`BAWS Vol. 11, 2020, pp. 281–309`), **Ambedkar** draws a sharp philosophical boundary between traditional **Religion** and Buddhist **Dhamma**. Traditional religion is private, supernatural, obsessed with **God, immutable soul (*ātman*), prayer, ritual sacrifice, and otherworldly salvation (*mokṣa*)**; **Dhamma**, by contrast, is **inherently social and moral**: *“morality is Dhamma and Dhamma is morality,”* aimed at reconstructing human relations and ending worldly suffering (*dukkha*).',
           layer2_whyItMattersAndAnalogy:
@@ -261,6 +295,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Saddhamma: Prajñā, Karuṇā, Maitrī & Breaking Caste/Gender Barriers',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Ambedkar **Saddhamma** (सच्चा धम्म) को सिर्फ निजी सद्गुण नहीं, बल्कि दुनिया को बेहतर बनाने की सक्रिय प्रक्रिया मानते हैं। अगर किसी के पास तेज़ बुद्धि (**prajñā**) हो लेकिन करुणा (**karuṇā**) और मित्रता (**maitrī**) न हो, तो वह बुद्धि चालाकी से दूसरों को दबाने में लगेगी—और अगर बिना समझ के दया हो तो वह अंधी होगी; इसलिए Saddhamma इन तीनों को जोड़ता है।',
+          simpleDeepHi:
+            'Saddhamma के दो स्पष्ट उद्देश्य हैं: पहला, मन को लोभ (lobha), द्वेष (dosa), मोह (moha) और अंधविश्वास से भीतर से साफ करना। दूसरा, समाज के बाहर जाति और लिंग (caste/gender) की सभी दीवारों को तोड़कर एक ऐसा **righteousness** पर टिका संसार खड़ा करना जहाँ प्रज्ञा और करुणा साथ-साथ चलें।',
           layer1_whatIsIt:
             'In the culminating sections of *The Buddha and His Dhamma* (`BAWS Vol. 11, 2020, pp. 281–309`), **Ambedkar** defines **Saddhamma** (“True Dhamma” / Righteousness) as the **active ethical-social reconstruction of the world**. Unlike passive virtue or sectarian dogma, *Saddhamma* operates through two essential purposes—**cleansing the mind (*paññā/prajñā* and *śīla*)** and **making the world a “Kingdom of Righteousness” by breaking down all barriers between human beings (`caste, class, gender`)**, animated by **prajñā** (*understanding*), **karuṇā** (*compassion*), and **maitrī** (*universal fellowship*).',
           layer2_whyItMattersAndAnalogy:
@@ -365,6 +403,8 @@ const suite: CourseStudySuite = {
         'Analyzes Ambedkar’s distinctive democratic and economic philosophy across **Valerian Rodrigues’s (2024)** *“The Idea of Democracy”* (`Ambedkar’s Political Philosophy, Delhi: OUP, pp. 67–105`, alongside **Scott Stroud’s 2023** *Navayana Pragmatism*), **Ambedkar’s** 1947 constitutional memorandum *“States and Minorities”* (`BAWS Vol. 1, GOI 2020, pp. 392–428`), and **Gail Omvedt’s (1994)** *“Ambedkarism: The Theory of Dalit Liberation”* (`Dalits and the Democratic Revolution, Sage`).',
       simpleIntro:
         'Is a country truly democratic just because it holds elections and writes "equal rights" on paper? Ambedkar warned that political equality on paper means very little if a worker faces social boycott or starvation when demanding dignity. For him, democracy is a way of "associated living"—where citizens actually share experiences, respect each other, and uphold constitutional morality over mob custom. In States and Minorities, he goes even further, proposing bold state socialism so economic power cannot crush marginalized citizens.',
+      simpleIntroHi:
+        'क्या कोई देश सिर्फ हर पांच साल में चुनाव कराकर और कागज़ पर "समान अधिकार" लिखकर सच में लोकतांत्रिक बन जाता है? Ambedkar ने चेताया था कि अगर कोई मजदूर अपने सम्मान या मजदूरी की मांग करने पर गांव में सामाजिक बहिष्कार (social boycott) और भूख का शिकार हो जाए, तो कागज़ी राजनीतिक बराबरी बेकार है। उनके लिए लोकतंत्र का मतलब **"associated living"** है—जहाँ नागरिक सच में साझा अनुभव जीते हैं और संवैधानिक नैतिकता को भीड़ की रस्मों से ऊपर रखते हैं; और *States and Minorities* में वे आर्थिक ताकत से कमजोर लोगों को कुचले जाने से रोकने के लिए **state socialism** तक का प्रस्ताव देते हैं।',
       readingGuides: [
         {
           citation: 'Ambedkar (States and Minorities), Rodrigues (2024) & Omvedt (1994)',
@@ -372,6 +412,10 @@ const suite: CourseStudySuite = {
             'In States and Minorities, Ambedkar proposes concrete economic shields—like public ownership of key industries and agricultural land, plus punishments for social boycotts—so minorities are not bullied into submission. Valerian Rodrigues explains how Ambedkar ties democracy to everyday empathy, while Gail Omvedt shows how Ambedkarism grew into an independent philosophy of Dalit liberation.',
           deepInsight:
             'Ambedkar’s "constitutional state socialism" embeds socio-economic guarantees directly into constitutional structure to prevent private monopoly from nullifying political citizenship. Rodrigues links this to Deweyan "associated living" and constitutional morality, while Omvedt situates Ambedkarism as an autonomous emancipatory theory distinct from both Gandhian nationalism and orthodox Marxism.',
+          simpleTakeawayHi:
+            '*States and Minorities* में Ambedkar साफ आर्थिक सुरक्षा कवच सुझाते हैं—जैसे प्रमुख उद्योगों व खेती की ज़मीन का राष्ट्रीयकरण और सामाजिक बहिष्कार के खिलाफ सजा—ताकि अल्पसंख्यकों को दबाया न जा सके। Valerian Rodrigues बताते हैं कि कैसे Ambedkar लोकतंत्र को रोज़मर्रा की सहानुभूति से जोड़ते हैं, जबकि Gail Omvedt दिखाती हैं कि **Ambedkarism** दलित मुक्ति का एक स्वतंत्र और संपूर्ण दर्शन बनकर उभरा।',
+          deepInsightHi:
+            'Ambedkar का "constitutional state socialism" सामाजिक-आर्थिक गारंटियों को सीधे संविधान के ढांचे में रखता है ताकि निजी एकाधिकार राजनीतिक नागरिकता को बेअसर न कर सके। Rodrigues इसे John Dewey के "associated living" और constitutional morality से जोड़ते हैं, वहीं Omvedt Ambedkarism को गांधीवादी राष्ट्रवाद और रूढ़िवादी मार्क्सवाद दोनों से अलग एक स्वायत्त मुक्तिकारी सिद्धांत के रूप में रखती हैं।',
         },
       ],
       concepts: [
@@ -379,6 +423,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Valerian Rodrigues (2024): Idea of Democracy, Associated Living & Constitutional Morality',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Valerian Rodrigues (2024) दिखाते हैं कि Ambedkar के लिए **democracy** सिर्फ सरकार बनाने या वोट गिनने की मशीन नहीं है। जैसे छह इंच के कंक्रीट के गमले में बरगद का पौधा लगाने पर ऊपर से सब सुंदर दिखता है लेकिन अंदर जड़ें दम तोड़ देती हैं, वैसे ही जातिगत भेदभाव वाले समाज में सिर्फ संसद और चुनाव टिकाऊ नहीं हो सकते—इसलिए राजनीतिक लोकतंत्र से पहले **social democracy** यानी **associated living** ज़रूरी है।',
+          simpleDeepHi:
+            'John Dewey से प्रेरित होकर Ambedkar लोकतंत्र को बिना खून-खराबे के क्रांतिकारी बदलाव का तरीका मानते हैं। इसे जिंदा रखने के लिए सिर्फ कानून काफी नहीं हैं, बल्कि **constitutional morality** (संवैधानिक संस्थाओं और नियमों के प्रति सम्मान), एक जाग्रत **public conscience**, और बहुसंख्यकों की तानाशाही के खिलाफ **minority rights** की पक्की सुरक्षा ज़रूरी है।',
           layer1_whatIsIt:
             'In *“The Idea of Democracy”* (`Ambedkar’s Political Philosophy, OUP 2024, pp. 67–105`), **Valerian Rodrigues** shows that Ambedkar treats **democracy** not merely as a ballot-counting mechanism for forming cabinets, but as **a transformative social ethos and non-violent revolutionary method**. Drawing on **John Dewey’s** pragmatist definition of democracy as an **“associated mode of living”** (`highlighted also by Scott Stroud 2023`), Ambedkar insists **political democracy collapses into sham unless rooted in social democracy and constitutional morality**.',
           layer2_whyItMattersAndAnalogy:
@@ -396,6 +444,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'States and Minorities (1947): Constitutional State Socialism & Anti-Boycott Safeguards',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '1947 के ज्ञापन *States and Minorities* में Ambedkar कहते हैं कि अगर संविधान सबको बोलने और अनुबंध करने की आज़ादी दे दे, लेकिन गांव की सारी ज़मीन और दुकानें कुछ जमींदारों के पास हों, तो मजदूरी मांगने पर गरीब का सामाजिक-आर्थिक बहिष्कार हो जाएगा। इसलिए वे संसदीय लोकतंत्र के साथ **Constitutional State Socialism** जोड़ने की बात करते हैं ताकि आर्थिक ताकत किसी के मौलिक अधिकार न छीन सके।',
+          simpleDeepHi:
+            'Ambedkar सवाल करते हैं: खुली बाजार व्यवस्था में "आज़ादी किसके लिए है?"—संपत्ति मालिकों के लिए तो यह आज़ादी है, पर भूमिहीन मजदूर के लिए भूख और गुलामी। इसलिए वे बुनियादी उद्योगों और खेती की ज़मीन के राष्ट्रीयकरण (collective farming), जीवन बीमा के राज्य-नियंत्रण, और **social boycott** को अपराध घोषित करने की संवैधानिक व्यवस्था प्रस्तावित करते हैं।',
           layer1_whatIsIt:
             'In *“States and Minorities: What Are Their Rights and How to Secure Them in the Constitution of Free India”* (`1947 Memorandum, BAWS Vol. 1, 2020, pp. 392–428`), **Ambedkar** proposes a bold synthesis of **Parliamentary Democracy** and **Constitutional State Socialism**. Arguing that unregulated capitalism leaves landless workers with nothing but the “freedom” to starve or submit to landlords, he demands that **state ownership of key industries, insurance, and collective agriculture**—plus **Scheduled Caste political protections and criminalization of social boycott**—be entrenched directly in **Fundamental Constitutional Law**.',
           layer2_whyItMattersAndAnalogy:
@@ -413,6 +465,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Gail Omvedt (1994): Ambedkarism as an Autonomous Theory of Dalit Liberation',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Gail Omvedt (1994) बताती हैं कि लंबे समय तक बुद्धिजीवियों ने Ambedkar को उधार के खानों में फिट करने की कोशिश की—उदारवादियों ने उन्हें सिर्फ "संविधान वकील" कहकर उनका समाजवाद भुला दिया और मार्क्सवादियों ने उन्हें जाति पर जोर देने के कारण "बुर्जुआ" कह दिया। असल में **Ambedkarism** दलित और शोषित मुक्ति का एक स्वतंत्र और संपूर्ण क्रांतिकारी सिद्धांत है।',
+          simpleDeepHi:
+            'Omvedt के अनुसार Ambedkar ने न केवल औपनिवेशिक और सवर्ण उदारवाद की सीमाएं दिखाईं जो जाति को "निजी मामला" मानकर छोड़ देता था, बल्कि उन्होंने रूढ़िवादी मार्क्सवाद की उस आर्थिक संकीर्णता से भी आगे रास्ता बनाया जो जाति की सांस्कृतिक-धार्मिक सत्ता को सिर्फ ऊपरी ढांचा मानती थी। Ambedkarism जाति-विरोधी सांस्कृतिक क्रांति, समाजवादी अर्थव्यवस्था और संवैधानिक लोकतंत्र को एक साथ जोड़ता है।',
           layer1_whatIsIt:
             'In *“Ambedkarism: The Theory of Dalit Liberation”* (`Dalits and the Democratic Revolution, Sage 1994`), **Gail Omvedt** argues that Ambedkar’s thought is neither a derivative footnote to Western liberalism nor an incomplete version of Marxism, but **Ambedkarism**: a comprehensive, autonomous revolutionary theory uniting **anti-caste cultural-social struggle** (`inherited from Phule and anti-Brahman traditions`), **economic socialism**, and **democratic constitutionalism**.',
           layer2_whyItMattersAndAnalogy:
@@ -517,6 +573,8 @@ const suite: CourseStudySuite = {
         'Engages cutting-edge contemporary philosophical debates interpreting Ambedkar’s legacy: **Aishwary Kumar (2020)** (*“War without End, or, Ambedkar, Time and Stasis”*, *Oxford Handbook of Comparative Political Theory*) on radical temporality and force against stasis; **Gopal Guru (2015)** (*“Bhimrao Ramji’s Modern Moral Idealism: A Metaphysics of Emancipation”*, *Oxford Handbook of Indian Philosophy*, pp. 737–749); and **D. R. Nagaraj (2014)** (*“Self-Purification vs. Self-Respect”*, *The Flaming Feet*, pp. 21–60*) on the philosophical encounter between Gandhi and Ambedkar.',
       simpleIntro:
         'Great philosophers remain alive because later generations keep arguing with them. In this final unit, contemporary thinkers uncover surprising depth in Ambedkar’s writings. Aishwary Kumar reads Ambedkar as confronting a "war without end" against frozen, stagnant social time. Gopal Guru uncovers an original "metaphysics of emancipation" rooted in moral idealism and lived dignity. And D. R. Nagaraj revisits the historic tension between Gandhi and Ambedkar—asking whether caste is overcome mainly by upper-caste self-purification or by Dalit self-respect and political power.',
+      simpleIntroHi:
+        'महान दार्शनिक इसलिए ज़िंदा रहते हैं क्योंकि आने वाली पीढ़ियां उनके विचारों से लगातार संवाद और बहस करती हैं। इस आखिरी unit में समकालीन विद्वान Ambedkar के लेखन में नई दार्शनिक गहराइयाँ खोजते हैं। Aishwary Kumar दिखाते हैं कि Ambedkar जमी हुई, ठहरी हुई सामाजिक समय-व्यवस्था (stasis) के खिलाफ "war without end" लड़ रहे थे, Gopal Guru उनके विचारों में मानवीय गरिमा पर टिका एक मौलिक **metaphysics of emancipation** खोजते हैं, और D. R. Nagaraj गांधी व Ambedkar की ऐतिहासिक बहस को फिर से जांचते हैं।',
       readingGuides: [
         {
           citation: 'Kumar (2020), Guru (2015) & Nagaraj (2014, Flaming Feet)',
@@ -524,6 +582,10 @@ const suite: CourseStudySuite = {
             'Aishwary Kumar explores how Ambedkar fought against a culture stuck in timeless repetition, demanding urgent moral change now. Gopal Guru shows Ambedkar built a moral philosophy centered on human dignity and self-worth, while D. R. Nagaraj examines the classic Gandhi–Ambedkar debate: inward moral repentance versus asserting proud political self-respect.',
           deepInsight:
             'Kumar theorizes Ambedkar’s agonistic temporality—how equality disrupts the mythic stasis of caste-time. Guru reconstructs Ambedkar’s "modern moral idealism" as an embodied metaphysics of emancipation grounded in self-respect and non-humiliation. Nagaraj diagnoses the tragic complementarity and clash between Gandhian self-purification and Ambedkarite self-respect.',
+          simpleTakeawayHi:
+            'Aishwary Kumar बताते हैं कि कैसे Ambedkar एक ऐसी संस्कृति से लड़े जो सदियों से एक जैसी दोहराव में फंसी थी, और उन्होंने अभी-इसी वक्त बदलाव की मांग की। Gopal Guru दिखाते हैं कि Ambedkar ने मानवीय गरिमा और आत्मसम्मान पर टिका एक नया नैतिक दर्शन रचा, जबकि D. R. Nagaraj प्रसिद्ध गांधी-Ambedkar बहस को परखते हैं: सवर्णों का अंदरूनी पश्चाताप बनाम दलितों का राजनीतिक आत्मसम्मान।',
+          deepInsightHi:
+            'Kumar Ambedkar की agonistic temporality का विश्लेषण करते हैं—कि कैसे समानता की मांग जाति-समय के पौराणिक stasis को तोड़ती है। Guru Ambedkar के "modern moral idealism" को एक ऐसे embodied metaphysics of emancipation के रूप में रखते हैं जो आत्मसम्मान और गैर-अपमान पर आधारित है। Nagaraj गांधीवादी self-purification और अंबेडकरवादी self-respect के बीच के गहरे टकराव और अनदेखी पूरकता को सामने लाते हैं।',
         },
       ],
       concepts: [
@@ -531,6 +593,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Aishwary Kumar (2020): “War without End” — Ambedkar, Time and Stasis',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Aishwary Kumar (2020) Ambedkar को तुलनात्मक राजनीतिक दर्शन के केंद्र में रखते हुए समय (time) और जड़ता (**stasis**) के सवाल पर बात करते हैं। जैसे ऊपर से शांत दिखने वाली जमी हुई नदी के नीचे मछलियां दम तोड़ रही हों, और जब कोई बर्फ तोड़ने के लिए कुल्हाड़ी चलाए तो व्यवस्था के समर्थक उसे "शांति भंग करने वाला" कहें—Kumar के मुताबिक जाति भी ऐसी ही एक शांत दिखने वाली **"war without end"** थी जिसे Ambedkar ने तोड़ा।',
+          simpleDeepHi:
+            'Kumar दिखाते हैं कि अछूतों के लिए पारंपरिक सामाजिक शांति कोई शांति नहीं बल्कि लगातार चलने वाला युद्ध था। Ambedkar गांधी के धीमे नैतिक बदलाव के बजाय ऐतिहासिक समय में तीखे हस्तक्षेप (**ruptural historical time**), तर्क की ताकत और संवैधानिक बगावत के ज़रिए उस शाश्वत चक्रीय जड़ता को खत्म करना चाहते थे।',
           layer1_whatIsIt:
             'In *“War without End, or, Ambedkar, Time and Stasis”* (`Oxford Handbook of Comparative Political Theory, 2020`), **Aishwary Kumar** places Ambedkar at the center of comparative political theory by examining how he theorized **historical time, structural violence, and the disruption of *stasis***. Contrary to narratives that cast Hindu-Gandhian tradition as serene non-violence and Ambedkar as merely a reactive jurist, Kumar shows Ambedkar diagnosed caste itself as an ongoing, normalized **civil war (*stasis*)** concealed beneath illusory peace.',
           layer2_whyItMattersAndAnalogy:
@@ -548,6 +614,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Gopal Guru (2015): Modern Moral Idealism & A Metaphysics of Emancipation',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Gopal Guru (2015) Ambedkar को सिर्फ आरक्षण या व्यावहारिक सुधारों के नेता से आगे बढ़कर **Modern Moral Idealism** के दार्शनिक के रूप में देखते हैं। अगर किसी ने आपका घर छीन लिया हो और आप सिर्फ रोज़ के किराए की छूट पर बहस करें, तो घर पर उसका मालिकाना हक बना रहेगा; आपको तो उसके नैतिक मालिकाने के दावे को ही जड़ से चुनौती देनी होगी—और Ambedkar ने ब्राह्मणवादी तत्वमीमांसा को जड़ से चुनौती दी।',
+          simpleDeepHi:
+            'Guru के मुताबिक पारंपरिक दर्शन ने सामाजिक दर्जे को त्रिगुण (sattva-rajas-tamas) और कर्म के ब्रह्मांडीय नियमों से जोड़कर प्राकृतिक दिखा दिया था। इसके मुकाबले Ambedkar ने एक **metaphysics of emancipation** बनाया जो किसी ब्रह्मांडीय नियति को नकारकर **normative human dignity**, अपमान के विरोध (anti-humiliation) और **Navayāna** की समानता को सबसे ऊंचा मानता है।',
           layer1_whatIsIt:
             'In *“Bhimrao Ramji’s Modern Moral Idealism: A Metaphysics of Emancipation”* (`The Oxford Handbook of Indian Philosophy, OUP 2015, pp. 737–749`), **Gopal Guru** elevates Ambedkar from a pragmatic reformer of affirmative action into a systematic philosopher who constructed a **Modern Moral Idealism**. Rejecting classical Brahmanical metaphysics (`which naturalizes inequality through karma, guṇa, and ontological purity`), Ambedkar articulates a **metaphysics of emancipation** rooted in **human dignity, normative equality, and self-respect (*ātmābhimāna*)**.',
           layer2_whyItMattersAndAnalogy:
@@ -565,6 +635,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'D. R. Nagaraj (2014): Self-Purification vs. Self-Respect (Gandhi and Ambedkar)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'D. R. Nagaraj (2014) गांधी और Ambedkar के बीच के टकराव को व्यक्तिगत अहंकार नहीं बल्कि दो अलग नैतिक दृष्टिकोणों के रूप में पढ़ते हैं। जैसे एक ही गहरे सामाजिक घाव पर डॉक्टर A (गांधी) अपराधी के विवेक से कहें कि उपवास और प्रायश्चित करके अपना मन शुद्ध करो (**Self-Purification**), जबकि डॉक्टर B (Ambedkar) पीड़ित के पास जाकर कहें कि दूसरों की दया पर नहीं, अपने अधिकार और गौरव से खड़े हो जाओ (**Self-Respect**)।',
+          simpleDeepHi:
+            'Nagaraj के अनुसार गांधी का **Ātmaśuddhi** वाला रास्ता सवर्ण सुधारक की नैतिकता पर केंद्रित था जिसमें पितृसत्तात्मक दया (paternalism) का खतरा था, जबकि Ambedkar का **Self-Respect** दलितों की राजनीतिक स्वायत्तता, अधिकारों और हिंदू दायरे से बाहर निकलने (exit) पर टिका था—लेकिन इस तीखे टकराव ने इतिहास में दोनों ही धाराओं को गहराई से बदला।',
           layer1_whatIsIt:
             'In *“Self-Purification vs. Self-Respect”* (`The Flaming Feet, Permanent Black 2014, pp. 21–60`), **D. R. Nagaraj** offers one of the deepest philosophical readings of the **Gandhi–Ambedkar debate**. Instead of reducing their conflict to personal ego or political rivalry, Nagaraj traces two competing moral ontologies: **Gandhi’s paradigm of *Self-Purification* (*ātmaśuddhi*)**—viewing untouchability as a moral sin of caste Hindus requiring inner penance and reform within Hinduism—versus **Ambedkar’s paradigm of *Self-Respect* (*svābhimāna*)**—treating untouchability as a structural violation of Dalit rights demanding political autonomy, state power, and exit from Hinduism.',
           layer2_whyItMattersAndAnalogy:

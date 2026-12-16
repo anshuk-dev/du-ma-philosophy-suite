@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Have you ever noticed how a textbook or syllabus can make certain ideas look like the only natural, timeless truth, while quietly leaving out other voices? This course asks how the standard story of Western philosophy was put together—and how twentieth-century thinkers took it apart to see what was hidden underneath. Beginning with language as a network of differences rather than fixed labels, you explore how texts hide contradictions, how power shapes what counts as common sense or exotic ’otherness,’ and how thinkers like Levinas, Rorty, and the Frankfurt School look for freer, fairer ways to think. By the end, you see philosophy not as a museum of eternal truths, but as a living, contested craft.',
+    simpleOverviewHi:
+      'क्या आपने कभी गौर किया है कि कोई textbook या syllabus कुछ विचारों को ही एकमात्र स्वाभाविक और हमेशा रहने वाला सच दिखाता है, जबकि बाकी आवाज़ों को चुपचाप बाहर छोड़ देता है? यह course पूछता है कि Western philosophy की मानक कहानी को कैसे जोड़ा गया—और बीसवीं सदी के चिंतकों ने उसे खोलकर यह कैसे देखा कि उसके नीचे क्या छिपा था। शुरुआत में आप भाषा को fixed labels के बजाय differences के एक network (Saussure) की तरह समझते हैं, फिर देखते हैं कि texts कैसे अपने अंदर के contradictions छिपाते हैं (Derrida), power कैसे तय करती है कि किसे ’common sense’ और किसे ’Orient’ कहा जाएगा (Gramsci, Said, Ngũgĩ), और कैसे Levinas, Rorty, Frankfurt School, Deleuze–Guattari और Foucault सोचने के ज़्यादा आज़ाद व न्यायपूर्ण रास्ते खोजते हैं। आखिर में आपको philosophy शाश्वत सच का कोई museum नहीं, बल्कि एक जीती-जागती, बहस से भरी कला दिखती है।',
     whatIsIt:
       'Critical Readings of Western Philosophy—DU M.A. Core DSC 9—interrogates how the supposedly neutral, universal "Western philosophical canon" was historically assembled, and mobilizes **structuralism, deconstruction, post-Marxist praxis, postcolonial critique, neopragmatism, Levinasian ethics, Frankfurt School Critical Theory, and postmodern genealogy** to expose its concealed hierarchies of language, Eurocentrism, egoism, and disciplinary power.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'This unit interrogates how the **modern Western philosophical canon** was historically constructed and challenged—combining historiographical canon-critique (Rorty 1984, Skinner 1969, Witt & Shapiro 2017) with the structuralist and post-structuralist linguistic revolution in **Ferdinand de Saussure**’s *Course in General Linguistics* ("Introduction Ch. 3" & "Part One Ch. 1") and **Jacques Derrida**’s *"Structure, Sign, and Play in the Discourse of the Human Sciences"* (1978).',
       simpleIntro:
         'Why do we treat a shelf of mostly European male thinkers as ’universal’ philosophy? Think of a playlist called ’The Greatest Songs Ever’—someone chose those tracks, and someone left others out. This unit examines how the Western philosophical canon was built and how language shapes our sense of fixed truth. Starting with Ferdinand de Saussure, who showed that words get their meaning by differing from other words rather than pointing to ready-made essences, you move to Jacques Derrida’s deconstruction—his way of showing how every system that claims one solid center actually relies on shaky assumptions it tries to hide.',
+      simpleIntroHi:
+        'हम ज़्यादातर European पुरुष चिंतकों की एक तय सूची को ’universal’ philosophy क्यों मान लेते हैं? मान लीजिए किसी ने ’दुनिया के सबसे महान गानों’ की एक playlist बनाई—किसी ने वे गाने चुने और किसी ने बाकी गानों को बाहर रखा। यह unit दिखाती है कि Western philosophical canon को कैसे गढ़ा गया और भाषा हमारे ’fixed truth’ के एहसास को कैसे आकार देती है। Ferdinand de Saussure से शुरू करके—जिन्होंने दिखाया कि शब्द ready-made essences की तरफ इशारा करने के बजाय दूसरे शब्दों से फर्क के ज़रिए अर्थ पाते हैं—आप Jacques Derrida के deconstruction तक पहुँचते हैं, जो साबित करते हैं कि हर ऐसा system जो एक ठोस center का दावा करता है, असल में अस्थिर मान्यताओं पर टिका होता है।',
       readingGuides: [
         {
           citation: 'de Saussure, F. (1959) — Course in General Linguistics',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Words do not work like name-tags stuck onto pre-existing things. Instead, language is a shared rulebook (langue) where signs mean what they do because of how they differ from other signs—just as ’cat’ means something only because it is not ’bat’ or ’hat,’ and the link between sound and idea is conventional rather than natural.',
           deepInsight:
             'By separating the abstract linguistic system (langue) from everyday speech (parole) and treating the sign as a differential, arbitrary pairing of signifier and signified, Saussure shifts philosophy away from substance metaphysics toward relational structure—laying the indispensable groundwork for structuralism and post-structuralist critique.',
+          simpleTakeawayHi:
+            'शब्द पहले से मौजूद चीज़ों पर चिपकाए गए name-tags की तरह काम नहीं करते। इसके बजाय, भाषा एक साझा rulebook (langue) है जहाँ signs का अर्थ इसलिए बनता है क्योंकि वे दूसरे signs से अलग हैं—जैसे ’cat’ का मतलब इसलिए है क्योंकि वह ’bat’ या ’hat’ नहीं है, और ध्वनि व विचार का रिश्ता प्राकृतिक नहीं बल्कि सामाजिक समझौते पर टिका है।',
+          deepInsightHi:
+            'अमूर्त भाषाई system (langue) को रोज़मर्रा के बोलने (parole) से अलग करके और sign को signifier व signified की एक differential, arbitrary जोड़ी मानकर, Saussure philosophy को substance metaphysics से हटाकर relational structure की ओर मोड़ देते हैं—जो structuralism और post-structuralist critique की असली बुनियाद बनता है।',
         },
         {
           citation: 'Derrida, J. (1978) — Structure, Sign, and Play in the Discourse of the Human Sciences',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Think of a wheel: we assume the hub stays still while the spokes turn around it. Derrida shows that Western thought has always hunted for such a fixed ’center’—God, Reason, or Being—to anchor meaning. Yet because the center both governs the system and stands outside it, meaning never stops shifting into endless play.',
           deepInsight:
             'Derrida diagnoses ’logocentrism’ and the metaphysics of presence as an anxious attempt to halt freeplay through a transcendental signified. Contrasting nostalgic mourning for lost origins with Nietzschean joyful affirmation of play, he inaugurates deconstruction by turning structuralism’s own differential logic against stable centers.',
+          simpleTakeawayHi:
+            'एक पहिए की कल्पना कीजिए: हम मान लेते हैं कि बीच का hub बिल्कुल स्थिर रहता है जबकि तीलियाँ उसके चारों ओर घूमती हैं। Derrida दिखाते हैं कि Western thought ने हमेशा अर्थ को बांधने के लिए एक ऐसे ही fixed ’center’—जैसे God, Reason या Being—की तलाश की है। लेकिन क्योंकि वह center system को चलाते हुए भी उसके बाहर खड़ा रहता है, इसलिए अर्थ कभी ठहरता नहीं और अंतहीन play में बदल जाता है।',
+          deepInsightHi:
+            'Derrida ’logocentrism’ और metaphysics of presence को एक ऐसी घबराई हुई कोशिश बताते हैं जो transcendental signified के ज़रिए freeplay को रोकना चाहती है। खोए हुए origin के लिए nostalgic उदासी (Rousseauistic nostalgia) और Nietzschean joyful affirmation of play के बीच अंतर करके, वे structuralism के ही differential logic को स्थिर centers के खिलाफ़ मोड़ते हैं और deconstruction की शुरुआत करते हैं।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Construction of the Western Canon and Its Feminist/Contextual Critiques',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Modern Western Philosophy का हर standard syllabus (Descartes → Spinoza → Leibniz → Locke → Berkeley → Hume → Kant) खुद को एक स्वाभाविक hall of fame जैसा पेश करता है। लेकिन canon-historiography दिखाती है कि असल में ऐसे canons बाद में गढ़े गए political और शैक्षणिक निर्माण हैं—जैसे किसी art gallery में 1640–1790 के कुछ European चित्रों को ’Rationalist’ और ’Empiricist’ दो खानों में सजाकर बाकी पूरी दुनिया और महिला चिंतकों को बाहर छोड़ दिया जाए।',
+          simpleDeepHi:
+            'Critical readings इसके पीछे तीन mechanisms उजागर करती हैं: Rorty और Skinner दिखाते हैं कि Kantian और analytic textbooks कैसे teleological ’rational reconstruction’ से पुराने चिंतकों को केवल Kant तक पहुँचने की सीढ़ी बना देती हैं; दूसरा, ’Rationalism vs. Empiricism’ का कृत्रिम बंटवारा ऐतिहासिक सच्चाई से मेल नहीं खाता; और तीसरा, feminist व anti-colonial आलोचक दिखाते हैं कि कैसे Margaret Cavendish या Elisabeth of Bohemia जैसी आवाज़ों और गैर-यूरोपीय परंपराओं को जानबूझकर बाहर रखा गया।',
           layer1_whatIsIt:
             'Every syllabus of "Modern Western Philosophy" (`Descartes → Spinoza → Leibniz → Locke → Berkeley → Hume → Kant`) presents itself as an obvious, natural hall of fame. Yet **canon-historiography** proves that canons are *retroactively constructed political and pedagogical artifacts*—shaped by nineteenth- and twentieth-century European nation-building, university curricula, and strict exclusions of women philosophers, non-European thinkers, and embodied politics.',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Saussurean Structuralism: Langue, Parole, and the Differential Sign',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Ferdinand de Saussure भाषा को चीज़ों के नाम रखने की एक सीधी सूची मानने वाले naive ’nomenclature’ model को तोड़ते हैं। वे भाषा को langue (साझा सामाजिक नियम-व्यवस्था) और parole (व्यक्तिगत बोलना) में बाँटते हैं, और chess के खेल से समझाते हैं कि अगर लकड़ी का घोड़ा खो जाए तो उसकी जगह बोतल का ढक्कन रखकर भी खेल वही रहता है—क्योंकि उसकी पहचान किसी अंदरूनी पदार्थ से नहीं, बल्कि दूसरे मोहरों से उसके फर्क और नियम से तय होती है।',
+          simpleDeepHi:
+            'Saussure के चार मुख्य सिद्धांत हैं: पहला, linguistics का असली विषय parole नहीं बल्कि सामाजिक रूप से साझा langue है; दूसरा, Sign = Signifier (sound-image) + Signified (मानसिक concept, बाहर का भौतिक पेड़ नहीं); तीसरा, Sign के दो सिद्धांत हैं—Arbitrariness (कोई प्राकृतिक बंधन नहीं, सामाजिक रूप से तय) और Linearity (समय की रेखा में एक के बाद एक आना); और चौथा, भाषा में कोई positive terms नहीं होते, केवल pure differences होते हैं।',
           layer1_whatIsIt:
             'In *Course in General Linguistics* ("Introduction Ch. 3" & "Part One Ch. 1", Baskin trans.), Ferdinand de Saussure fractures naive "nomenclature" models of language (that words merely sticker-tag pre-existing objects). He splits language (*langage*) into **langue** (the shared, unconscious social rule-system) vs. **parole** (individual speech acts), and defines the **linguistic sign** as a **differential, arbitrary psychic bond** uniting a **signifier** (*sound-image*) and **signified** (*concept*).',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Derrida: Logocentrism, Metaphysics of Presence, and the Paradox of the Center',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अपने 1966 के प्रसिद्ध lecture ’Structure, Sign, and Play’ में Jacques Derrida Structuralism से Post-Structuralism की ओर मोड़ लाते हैं। वे समझाते हैं कि Western metaphysics हमेशा एक ’Center’ (archē, telos, God, Subject) ढूँढती रही है जो पहिए के hub की तरह पूरे system को संभाले और play को सीमित करे—लेकिन यह center एक paradox में फँसा है क्योंकि वह structure के अंदर भी है और उसके नियमों से बाहर भी, यानी ’center खुद center नहीं है।’',
+          simpleDeepHi:
+            'Derrida Western परंपरा को logocentrism और metaphysics of presence कहते हैं, जो एक परम transcendental signified मानकर अर्थ को स्थिर करना चाहती है। जब यह एहसास होता है कि ऐसा कोई अंतिम anchor नहीं है, तो सब कुछ discourse और infinite play बन जाता है—जहाँ Lévi-Strauss के ’bricolage’ की तरह हम पहले से मौजूद टूटे-फूटे शब्दों और औज़ारों को लेकर ही उन्हीं के खिलाफ़ आलोचनात्मक काम करते हैं।',
           layer1_whatIsIt:
             'In his landmark 1966 lecture *"Structure, Sign, and Play in the Discourse of the Human Sciences"* (*Writing and Difference*, 1978, pp. 278–294), Jacques Derrida triggers the transition from **Structuralism** to **Post-Structuralism**. Analyzing Western metaphysics as the **metaphysics of presence** (**logocentrism**), he reveals that every traditional structure relies on a fixed **"Center"** (*God, Cogito, Substance, Origin*) that paradoxically sits **both inside and outside** the structure—and shows how an irreversible **"event" (rupture)** replaced timeless centers with infinite **play (*jeu*)** of signification.',
           layer2_whyItMattersAndAnalogy:
@@ -134,6 +158,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c4',
           name: 'Derrida’s "Two Interpretations of Interpretation": Nostalgia vs. Nietzschean Affirmation',
           tier: 'Expert',
+          simpleBasicsHi:
+            'इस निबंध के आखिर में Derrida interpretation, structure और play को देखने के दो बिल्कुल अलग तरीकों का फर्क बताते हैं। मान लीजिए दो archaeologists को एक पुराने मंदिर का मूल नक्शा नहीं मिलता: पहला दुखी होकर हर दरार पर रोता है और खोए हुए ’Original Blueprint’ को खोजने की कोशिश करता है (Rousseauistic nostalgia), जबकि दूसरा उन बचे हुए टुकड़ों से नई-नई रचनाएँ बनाने का आनंद लेता है (Nietzschean affirmation)।',
+          simpleDeepHi:
+            'Derrida के अनुसार Interpretation 1 (Rousseau/Lévi-Strauss) पीछे मुड़कर एक खोई हुई origin या presence को फिर से पाने की उदास और दोषी लालसा है, जो अर्थ के भटकाव को मजबूरी की तरह झेलती है। इसके उलट Interpretation 2 (Nietzsche) बिना किसी परम सच या केंद्र की चाह के signs के मुक्त play को खुशी-खुशी स्वीकार करती है—हालांकि Derrida जोड़ते हैं कि हम अभी सीधे दोनों में से एक को चुन नहीं सकते, बल्कि एक अनजानी, नामहीन ’monstrosity’ के जन्म के मोड़ पर खड़े हैं।',
           layer1_whatIsIt:
             'At the climax of *"Structure, Sign, and Play"* (pp. 292–294), Derrida frames the epochal crossroads of postmodern thought as **two irreconcilable ways of interpreting interpretation, structure, sign, and play**: **(1) the saddened, guilty Rousseauistic nostalgia** that dreams of deciphering an original, uncorrupted truth beyond play; versus **(2) the joyful Nietzschean affirmation** of a world of signs devoid of absolute origin, truth, or fault, surrendered to **active interpretation**.',
           layer2_whyItMattersAndAnalogy:
@@ -234,6 +262,8 @@ const suite: CourseStudySuite = {
         'This unit shifts critical focus from linguistic signs to **class hegemony, autonomous philosophical truth, imperial representation, and colonial language domination** via **Antonio Gramsci** (*"Intellectuals and Hegemony"* & *Philosophy of Praxis*), **Alain Badiou** (*"The (Re)turn of Philosophy Itself"* in *Manifesto for Philosophy*, 1992), **Edward W. Said** (*Introduction* to *Orientalism*, 1978), and **Ngũgĩ wa Thiong’o** (*Decolonising the Mind*, 1986).',
       simpleIntro:
         'Ideas never float in a vacuum—they grow inside struggles over money, empires, classrooms, and languages. Think about how colonial schools once taught children that their own mother tongue was backward while European literature was ’civilized.’ This unit connects post-Marxist politics with postcolonial critique. You study Antonio Gramsci on how ruling groups win consent through everyday culture, Alain Badiou on freeing philosophy from political or scientific captivity, Edward Said on how Europe invented a distorted ’Orient’ to justify rule, and Ngũgĩ wa Thiong’o on reclaiming native languages to decolonize thought.',
+      simpleIntroHi:
+        'विचार कभी हवा में नहीं तैरते—वे पैसे, साम्राज्य, कक्षाओं और भाषाओं से जुड़े संघर्षों के भीतर पनपते हैं। सोचिए कैसे colonial schools में बच्चों को यह महसूस कराया जाता था कि उनकी अपनी मातृभाषा पिछड़ी हुई है और European साहित्य ही ’सभ्य’ है। यह unit post-Marxist राजनीति को postcolonial आलोचना से जोड़ती है। आप Antonio Gramsci से समझते हैं कि शासक वर्ग रोज़मर्रा की संस्कृति से आम सहमति (consent) कैसे जीतता है, Alain Badiou से कि philosophy को राजनीति या विज्ञान की गुलामी से कैसे आज़ाद किया जाए, Edward Said से कि Europe ने शासन को सही ठहराने के लिए एक विकृत ’Orient’ कैसे गढ़ा, और Ngũgĩ wa Thiong’o से कि सोच को decolonize करने के लिए अपनी मातृभाषा को फिर से अपनाना क्यों ज़रूरी है।',
       readingGuides: [
         {
           citation: 'Gramsci, A. (1999) — Intellectuals and Hegemony',
@@ -241,6 +271,10 @@ const suite: CourseStudySuite = {
             'Power does not survive by police and armies alone; it lasts when ordinary people accept a system as plain common sense. Gramsci explains how teachers, writers, and community organizers—’organic intellectuals’—either reinforce the ruling class’s story or help everyday workers build a fairer worldview from the ground up.',
           deepInsight:
             'Gramsci’s concept of cultural hegemony moves beyond crude economic determinism by analyzing civil society as the decisive terrain of ideological consent. Distinguishing traditional from organic intellectuals, his philosophy of praxis treats consciousness and structural transformation as mutually constitutive historical processes.',
+          simpleTakeawayHi:
+            'सत्ता केवल पुलिस और सेना के दम पर नहीं टिकती; वह तब लंबे समय तक चलती है जब आम लोग किसी व्यवस्था को सीधा ’common sense’ मानकर स्वीकार कर लेते हैं। Gramsci बताते हैं कि शिक्षक, लेखक और समुदाय के नेता—जिन्हें वे ’organic intellectuals’ कहते हैं—या तो शासक वर्ग की कहानी को मज़बूत करते हैं या आम मेहनतकश लोगों को नीचे से एक न्यायपूर्ण विश्व-दृष्टि बनाने में मदद करते हैं।',
+          deepInsightHi:
+            'Gramsci का cultural hegemony का सिद्धांत मोटे आर्थिक निर्धारणवाद (economic determinism) से आगे बढ़कर civil society को वैचारिक सहमति के निर्णायक मैदान के रूप में देखता है। Traditional और organic intellectuals में फर्क करते हुए, उनकी philosophy of praxis चेतना और संरचनात्मक बदलाव को एक-दूसरे को गढ़ने वाली ऐतिहासिक प्रक्रियाओं के रूप में पेश करती है।',
         },
         {
           citation: 'Badiou, A. (1992) — The (Re)turn of Philosophy Itself',
@@ -248,6 +282,10 @@ const suite: CourseStudySuite = {
             'When philosophy lets one field—say, politics, science, or poetry—do all its thinking for it, it loses its own job. Badiou argues that philosophy does not invent truths on its own; instead, it gathers and thinks together the breakthroughs happening in science, art, politics, and love.',
           deepInsight:
             'Badiou diagnoses modern philosophy’s crisis as ’suture’—subordinating philosophy exclusively to one of its four truth conditions (positivism to science, Marxism to politics, Heideggerianism to poetry). Unsuturing restores philosophy’s distinct task: constructing a conceptual space where disparate generic truths become compossible.',
+          simpleTakeawayHi:
+            'जब philosophy किसी एक क्षेत्र—जैसे राजनीति, विज्ञान या कविता—को अपनी जगह सारा सोचने का काम सौंप देती है, तो वह अपना असली काम खो बैठती है। Badiou का कहना है कि philosophy खुद नए truths नहीं बनाती; इसके बजाय, वह विज्ञान, कला, राजनीति और प्रेम में हो रही बड़ी खोजों को इकट्ठा करके उन्हें एक साथ सोचने का काम करती है।',
+          deepInsightHi:
+            'Badiou आधुनिक philosophy के संकट को ’suture’ कहते हैं—यानी philosophy को अपनी चार truth conditions में से किसी एक के अधीन कर देना (जैसे positivism का विज्ञान के, Marxism का राजनीति के, या Heideggerianism का कविता के अधीन होना)। De-suturing से philosophy का असली काम वापस मिलता है: एक ऐसा conceptual space बनाना जहाँ अलग-अलग generic truths एक साथ compossible हो सकें।',
         },
         {
           citation: 'Said, E. W. (1978) — Introduction to Orientalism',
@@ -255,6 +293,10 @@ const suite: CourseStudySuite = {
             'Imagine someone writing a travel guide about your neighborhood without ever listening to you, then using that book to run your town. Said shows that ’Orientalism’ was never neutral scholarship about the East; it was a Western way of talking that painted Asia and the Middle East as exotic, passive, and needing European rule.',
           deepInsight:
             'Drawing on Foucault’s power–knowledge nexus and Gramscian hegemony, Said demonstrates that Orientalism is a productive discourse rather than mere misinformation: scholarly, literary, and administrative texts actively constituted the ’Orient’ as Europe’s contrasting image, enabling imperial governance under the guise of objective expertise.',
+          simpleTakeawayHi:
+            'मान लीजिए कोई व्यक्ति आपसे कभी बात किए बिना आपके मोहल्ले पर एक travel guide लिख दे और फिर उसी किताब के आधार पर आपके शहर पर राज करने लगे। Said दिखाते हैं कि ’Orientalism’ पूर्व के बारे में कोई निष्पक्ष अध्ययन नहीं था; यह बोलने और लिखने का एक Western तरीका था जिसने Asia और Middle East को रहस्यमयी, सुस्त और European शासन के लायक बनाकर पेश किया।',
+          deepInsightHi:
+            'Foucault के power–knowledge संबंध और Gramscian hegemony की मदद से Said साबित करते हैं कि Orientalism सिर्फ गलत जानकारी नहीं बल्कि एक productive discourse है: विद्वानों, साहित्य और प्रशासन के ग्रंथों ने सक्रिय रूप से ’Orient’ को Europe की विपरीत छवि के रूप में रचा, जिससे निष्पक्ष ज्ञान के नाम पर साम्राज्यवादी शासन चलाना आसान हो गया।',
         },
         {
           citation: 'Ngũgĩ wa Thiong’o (1986) — Decolonising the Mind',
@@ -262,6 +304,10 @@ const suite: CourseStudySuite = {
             'Language carries memory, dignity, and ways of seeing the world. When colonial schools punished children for speaking Gĩkũyũ and forced them to use English, they taught young minds to look down on their own heritage. Ngũgĩ argues that real freedom requires writing and thinking in African languages again.',
           deepInsight:
             'Ngũgĩ conceptualizes linguistic imperialism as the cultural bomb that alienates colonized subjects from their material history and self-worth. By abandoning English for Gĩkũyũ in creative and theoretical prose, he demonstrates how language choice constitutes an epistemic and political act of anti-colonial resistance.',
+          simpleTakeawayHi:
+            'भाषा अपने साथ यादें, सम्मान और दुनिया को देखने का नज़रिया लेकर चलती है। जब colonial schools ने बच्चों को Gĩkũyũ बोलने पर सज़ा दी और English इस्तेमाल करने के लिए मजबूर किया, तो उन्होंने युवा मन को अपनी ही विरासत से नफरत करना सिखाया। Ngũgĩ कहते हैं कि असली आज़ादी के लिए फिर से African भाषाओं में लिखना और सोचना ज़रूरी है।',
+          deepInsightHi:
+            'Ngũgĩ linguistic imperialism को एक ’cultural bomb’ के रूप में समझते हैं जो गुलाम बनाए गए लोगों को उनके भौतिक इतिहास और आत्म-सम्मान से काट देता है। रचनात्मक और सैद्धांतिक लेखन के लिए English छोड़कर Gĩkũyũ चुनकर, वे दिखाते हैं कि भाषा का चुनाव खुद में उपनिवेश-विरोधी प्रतिरोध का एक epistemic और राजनीतिक कदम है।',
         },
       ],
       concepts: [
@@ -269,6 +315,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Gramsci: Cultural Hegemony, Organic Intellectuals & Philosophy of Praxis',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Antonio Gramsci ने Prison Notebooks में दिखाया कि शासक वर्ग केवल पुलिस की लाठी या कानून के डर (domination / political society) से लंबे समय तक राज नहीं कर सकता। असली ताकत cultural hegemony से आती है—यानी स्कूल, मीडिया, धर्म और रोज़मर्रा की आदतों (civil society) के ज़रिए आम लोगों के मन में यह बात बिठा देना कि मौजूदा व्यवस्था ही स्वाभाविक और सही है।',
+          simpleDeepHi:
+            'Gramsci दो तरह के intellectuals में फर्क करते हैं: Traditional Intellectuals (जैसे पादरी या पारंपरिक विद्वान) खुद को वर्गों से ऊपर और निष्पक्ष समझते हैं, जबकि हर नया सामाजिक वर्ग अपने Organic Intellectuals पैदा करता है जो उसके अनुभवों को दिशा देते हैं। उनकी Philosophy of Praxis सिद्धांत और जमीनी संघर्ष को जोड़ती है ताकि मेहनतकश लोग अपनी नई counter-hegemony खड़ी कर सकें।',
           layer1_whatIsIt:
             'In *Selections from the Prison Notebooks* (*"Intellectuals and Hegemony"*; 1999), Marxist philosopher Antonio Gramsci revolutionizes political thought by showing why ruling classes rarely stay in power by police batons alone (**domination / political society**): they rule durably through **cultural hegemony**—winning the spontaneous moral, intellectual, and *"common-sense"* **consent** of subordinate groups inside **civil society** (schools, churches, newspapers, folklore, language).',
           layer2_whyItMattersAndAnalogy:
@@ -286,6 +336,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Alain Badiou: The Four Truth Conditions, Suture, and the "(Re)turn of Philosophy"',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Alain Badiou उन सभी विचारकों को चुनौती देते हैं जो कहते हैं कि ’philosophy खत्म हो गई है।’ वे philosophy को एक कुशल curator या अनुवादक की तरह देखते हैं: philosophy खुद कोई सच नहीं गढ़ती, बल्कि चार अलग-अलग क्षेत्रों—Science (Matheme), Politics, Art (Poem) और Love—में पैदा होने वाले नए Truths को पहचानती है और उनके बीच संवाद बनाती है।',
+          simpleDeepHi:
+            'Badiou के अनुसार आधुनिक philosophy की बीमारी ’suture’ है—जब वह अपनी आज़ादी खोकर केवल किसी एक condition से चिपक जाती है (जैसे Positivism का विज्ञान से, या orthodox Marxism का राजनीति से जुड़ जाना)। De-suturing के ज़रिए philosophy फिर से लौटती है और एक ऐसा conceptual मंच बनाती है जहाँ इन चारों truth procedures के events की compossibility सोची जा सके।',
           layer1_whatIsIt:
             'In *"The (Re)turn of Philosophy Itself"* (*Manifesto for Philosophy*, 1992, pp. 113–140), post-Marxist philosopher Alain Badiou launches a fearless counter-attack against everyone—Heideggerians, Wittgensteinians, Positivists, and Derrideans—proclaiming the *"end of philosophy."* Badiou argues **philosophy IS possible and urgent**, provided we grasp a shocking paradox: **philosophy produces NO truths of its own!** Instead, philosophy stands **under four independent external conditions (Truth Procedures)**—**Science (*Matheme*), Politics, Art (*Poem*), and Love**—constructing a shared conceptual space of **compossibility**.',
           layer2_whyItMattersAndAnalogy:
@@ -303,6 +357,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Edward Said’s Orientalism: Power–Knowledge, Discourse, and the Constructed East',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Edward W. Said ने अपनी किताब Orientalism में साबित किया कि ’the Orient’ कोई सीधा-सादा भौगोलिक स्थान नहीं था जिसे European विद्वानों ने निष्पक्ष होकर खोजा हो। जैसे किसी अनजान देश के बारे में सिर्फ एकतरफा ’expert’ किताबें पढ़कर वहाँ के लोगों को सुस्त और अपने से कमतर मान लिया जाए, वैसे ही Orientalism ने East को गढ़ा ताकि West खुद को ज़्यादा तर्कशील और शासन करने का हकदार दिखा सके।',
+          simpleDeepHi:
+            'Said Orientalism के तीन जुड़े हुए अर्थ बताते हैं: Academic (पूर्व पर शोध व अध्यापन), East और West के बीच एक Ontological और Epistemological अंतर, और एक Corporate Institution जो Orient पर अधिकार जताती है। Foucault के Discourse और Gramsci की Hegemony को मिलाकर Said यह मिथक तोड़ते हैं कि ज्ञान कभी पूरी तरह गैर-राजनीतिक या शुद्ध हो सकता है।',
           layer1_whatIsIt:
             'In his pathbreaking *Introduction* to *Orientalism* (1978, pp. 1–30), Edward W. Said transforms Western intellectual self-understanding by proving that **"the Orient"** was never an innocent geographical place discovered objectively by curious European scholars. Rather, **Orientalism** is a **Western style for dominating, restructuring, and having authority over the Orient**—an unbroken institutional discourse fusing **Michel Foucault’s Power/Knowledge** with **Antonio Gramsci’s cultural hegemony**.',
           layer2_whyItMattersAndAnalogy:
@@ -320,6 +378,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c4',
           name: 'Ngũgĩ wa Thiong’o: Linguistic Imperialism and Decolonising the Mind',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Kenyan चिंतक Ngũgĩ wa Thiong’o कहते हैं कि साम्राज्यवाद का सबसे गहरा हमला बंदूक या व्यापार से नहीं, बल्कि भाषा के ज़रिए दिमाग पर कब्ज़ा करके होता है—जिसे वे ’cultural bomb’ कहते हैं। वे अपने बचपन का अनुभव याद करते हैं कि घर पर Gĩkũyũ भाषा मिट्टी और समुदाय से जुड़ी थी, लेकिन colonial school में Gĩkũyũ बोलने पर अपमान मिलता था और English थोपी जाती थी, जिससे बच्चे की असली दुनिया और स्कूली सीख के बीच का तालमेल टूट गया।',
+          simpleDeepHi:
+            'Ngũgĩ के अनुसार भाषा के दो काम हैं—communication और culture का वाहक (carrier of culture) होना। Colonial linguistic alienation लोगों को अपने नाम, इतिहास और आत्मविश्वास से काट देती है; इसलिए Chinua Achebe के ’English को मोड़कर इस्तेमाल करने’ के सुझाव के विपरीत Ngũgĩ अपनी मूल African भाषाओं में लिखने और फिर अनुवाद करने को सच्ची मानसिक आज़ादी का रास्ता मानते हैं।',
           layer1_whatIsIt:
             'In *Decolonising the Mind: The Politics of Language in African Literature* (1986; DU excerpt pp. 384–393), Kenyan thinker and novelist Ngũgĩ wa Thiong’o exposes the deepest injury of colonialism—far more enduring than military occupation or unfair trade treaties: the **colonization of the mind through language** (**"the cultural bomb"**). Real liberation remains unfinished until colonized thinkers reclaim their **indigenous mother tongues** (*Gĩkũyũ, Kiswahili, etc.*) as the active medium of philosophy, science, and literature rather than trapping thought inside imperial European languages.',
           layer2_whyItMattersAndAnalogy:
@@ -420,6 +482,8 @@ const suite: CourseStudySuite = {
         'This unit examines three radical alternatives to Western epistemology’s obsession with neutral representation and totalizing ontology: **(1) Richard Rorty**’s *"Philosophy Without Mirrors"* (*Philosophy and the Mirror of Nature*, Ch. VIII, 2008—edification, hermeneutics, and **philosophy as conversation**); **(2) Emmanuel Levinas**’s excerpts from *Totality and Infinity* (pp. 33–52—Same vs. Other, Infinity, the Face, and **Ethics as First Philosophy**); and **(3) Max Horkheimer**’s *"Traditional and Critical Theory"* (1982, pp. 188–243).',
       simpleIntro:
         'If Western philosophy’s traditional quest for one absolute mirror of reality leaves out difference, justice, and real human suffering, what should replace it? Imagine trading a courtroom interrogation for an honest conversation—or realizing that meeting another person’s eyes makes a moral demand before you even start theorizing. In this unit, Richard Rorty urges philosophy to drop the ’mirror of nature’ fantasy and become a catalyst for open dialogue, Emmanuel Levinas places responsibility to the vulnerable Other ahead of abstract metaphysics, and Max Horkheimer contrasts theories that merely describe society with Critical Theory that aims to free people from oppression.',
+      simpleIntroHi:
+        'अगर पारंपरिक Western philosophy की एक ’परम सच का आईना’ बनने की जिद असमानता, दर्द और विविधता को अनदेखा करती है, तो उसकी जगह क्या आना चाहिए? सोचिए कि अदालती पूछताछ की जगह एक ईमानदार बातचीत हो—या यह एहसास हो कि किसी दूसरे इंसान की आँखों में देखने भर से, किसी सिद्धांत से पहले ही, एक नैतिक ज़िम्मेदारी पैदा हो जाती है। इस unit में Richard Rorty philosophy से ’mirror of nature’ का सपना छोड़कर संवाद (edification) शुरू करने को कहते हैं, Emmanuel Levinas असहाय Other के प्रति ज़िम्मेदारी को metaphysics से ऊपर रखते हैं, और Max Horkheimer केवल समाज का वर्णन करने वाली Traditional Theory के सामने समाज को बदलने वाली Critical Theory रखते हैं।',
       readingGuides: [
         {
           citation: 'Rorty, R., Williams, M., & Bromwich, D. (2008) — Philosophy Without Mirrors',
@@ -427,6 +491,10 @@ const suite: CourseStudySuite = {
             'For centuries, philosophers pictured the mind as a mirror trying to copy the world accurately. Rorty says we should drop that metaphor. Philosophy works better as ’edification’—an ongoing conversation that helps us find fresher, kinder, more useful ways of talking and living together, without claiming one final absolute vocabulary.',
           deepInsight:
             'Rorty opposes ’systematic’ epistemology—rooted in representationalism and privileged foundations—with ’edifying’ hermeneutics inspired by Gadamer, Dewey, and late Wittgenstein. Rejecting commensurable truth-criteria across discourses, he recasts objectivity as intersubjective solidarity and warns against freezing inquiry into a single final vocabulary.',
+          simpleTakeawayHi:
+            'सदियों से philosophers ने मन को एक ऐसे आईने की तरह देखा जो दुनिया की हूबहू नकल उतारने की कोशिश करता है। Rorty कहते हैं कि हमें यह रूपक छोड़ देना चाहिए। Philosophy ’edification’ के रूप में ज़्यादा बेहतर काम करती है—एक चलती हुई बातचीत जो हमें एक अंतिम, निरपेक्ष शब्दावली का दावा किए बिना साथ रहने और बोलने के नए, बेहतर और ज़्यादा मानवीय तरीके खोजने में मदद करे।',
+          deepInsightHi:
+            'Rorty representationalism और विशेषाधिकार प्राप्त नींवों पर टिकी ’systematic’ epistemology के खिलाफ़ Gadamer, Dewey और late Wittgenstein से प्रेरित ’edifying’ hermeneutics रखते हैं। विभिन्न discourses के बीच एक जैसे पैमाने (commensurable truth-criteria) को नकारते हुए, वे objectivity को intersubjective solidarity के रूप में दोबारा परिभाषित करते हैं और किसी एक final vocabulary में जड़ हो जाने से आगाह करते हैं।',
         },
         {
           citation: 'Levinas, E. (1979) — Excerpts from Totality and Infinity',
@@ -434,6 +502,10 @@ const suite: CourseStudySuite = {
             'Western philosophy usually tries to fit everything—including other people—into neat mental categories I control, turning the unfamiliar into more of ’the Same.’ Levinas flips this around: when you truly encounter another person’s face (le Visage), their vulnerability commands ’do not kill me’ before any theory begins.',
           deepInsight:
             'Levinas critiques Western ontology as a totalizing philosophy of power that reduces alterity (the Other) to the Same (le Même). Through ’metaphysical desire’ and the ethical epiphany of the Face, which resists conceptual assimilation, he dethrones ontology and establishes ethics as first philosophy.',
+          simpleTakeawayHi:
+            'Western philosophy आमतौर पर हर चीज़—यहाँ तक कि दूसरे इंसानों को भी—अपने मानसिक खाँचों में फिट करने की कोशिश करती है, जिससे हर अनजानी चीज़ ’the Same’ का हिस्सा बन जाती है। Levinas इसे उलट देते हैं: जब आप सच में किसी दूसरे व्यक्ति के चेहरे (le Visage) से रूबरू होते हैं, तो उसकी लाचारी किसी भी सिद्धांत के शुरू होने से पहले ही हुक्म देती है—’मेरी हत्या मत करो।’',
+          deepInsightHi:
+            'Levinas Western ontology की आलोचना एक ऐसी totalizing philosophy of power के रूप में करते हैं जो alterity (the Other) को Same (le Même) में घटा देती है। ’Metaphysical desire’ और Face की नैतिक epiphany—जो अवधारणात्मक कब्ज़े का विरोध करती है—के ज़रिए वे ontology को गद्दी से उतारकर ethics को first philosophy के रूप में स्थापित करते हैं।',
         },
         {
           citation: 'Horkheimer, M. (1982) — Traditional and Critical Theory',
@@ -441,6 +513,10 @@ const suite: CourseStudySuite = {
             'A ’traditional’ scientist studies society like an outsider watching weather patterns, taking the existing world as fixed. Horkheimer argues that ’Critical Theory’ knows the thinker sits inside history too—so its real goal is not just describing society as it is, but exposing hidden unfairness to help transform it.',
           deepInsight:
             'Horkheimer distinguishes bourgeois ’traditional theory,’ modeled on Cartesian deduction and value-neutral natural science that unwittingly reproduces capitalist social relations, from Critical Theory—an immanent, historically self-reflexive critique that unites rigorous social analysis with emancipatory praxis against domination.',
+          simpleTakeawayHi:
+            'एक ’traditional’ वैज्ञानिक समाज को ऐसे देखता है जैसे कोई मौसम विज्ञान वाला बाहर से मौसम देख रहा हो और मौजूदा दुनिया को हमेशा के लिए तय मान लेता हो। Horkheimer कहते हैं कि ’Critical Theory’ जानती है कि सोचने वाला खुद भी इतिहास के अंदर खड़ा है—इसलिए उसका असली मकसद सिर्फ समाज का वर्णन करना नहीं, बल्कि छिपे हुए अन्याय को उजागर करके उसे बदलने में मदद करना है।',
+          deepInsightHi:
+            'Horkheimer Cartesian deduction और value-neutral प्राकृतिक विज्ञान पर आधारित bourgeois ’traditional theory’—जो अनजाने में पूंजीवादी सामाजिक संबंधों को ही दोहराती है—और Critical Theory के बीच फर्क करते हैं। Critical Theory एक immanent, ऐतिहासिक रूप से आत्म-सचेत आलोचना है जो वर्चस्व के खिलाफ़ मुक्तिदायी praxis के साथ गहरे सामाजिक विश्लेषण को जोड़ती है।',
         },
       ],
       concepts: [
@@ -448,6 +524,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Rorty: "Philosophy Without Mirrors," Hermeneutics, and Edification',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Richard Rorty सदियों पुरानी उस epistemology को अलविदा कहते हैं जो मानव मन को ’Mirror of Nature’ (प्रकृति का आईना) मानती थी, जिसका काम सिर्फ सच्चाई की सही तस्वीर उतारना हो। वे इसकी तुलना एक सख्त court clerk से करते हैं जो मानता है कि हर बहस के लिए एक पक्का, स्थायी नियम पहले से मौजूद है; जबकि Rorty कहते हैं कि जहाँ नियम खत्म होते हैं वहाँ हमें Hermeneutics और खुले संवाद की ज़रूरत होती है।',
+          simpleDeepHi:
+            'Thomas Kuhn के normal बनाम revolutionary science के फर्क का सहारा लेते हुए Rorty Epistemology (जो सामान्य, तय नियमों के भीतर काम करती है) और Hermeneutics (जो अनजान विचारों के बीच संवाद बनाती है) में अंतर करते हैं। इसी से वे ’Systematic Philosophy’ के सामने ’Edifying Philosophy’ (Bildung) का विचार रखते हैं, जिसका उद्देश्य अंतिम सच पर मुहर लगाना नहीं, बल्कि मानवता की बातचीत को जीवित और खुला रखना है।',
           layer1_whatIsIt:
             'In *"Philosophy Without Mirrors"* (Chapter VIII of *Philosophy and the Mirror of Nature*, pp. 357–394), American neopragmatist **Richard Rorty** bids farewell to three centuries of modern epistemology—the Cartesian–Lockean–Kantian obsession with treating the human mind as a **Mirror of Nature** ("our glassy essence") whose job is polishing accurate representations of reality. In its place, Rorty proposes **Hermeneutics** and **Edifying Philosophy (*Bildung*)**, shifting philosophy’s role from supreme judge of truth to **keeping the conversation of mankind going**.',
           layer2_whyItMattersAndAnalogy:
@@ -465,6 +545,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Levinas: Same (le Même), Totalizing Ontology, and Metaphysical Desire',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Emmanuel Levinas पूरे Western दर्शन—Parmenides से लेकर Hegel और Heidegger तक—पर एक बड़ा आरोप लगाते हैं कि उसने हमेशा बाहरी दुनिया और दूसरे इंसानों को अपने कब्ज़े में लेकर ’the Same’ (le Même) बना दिया है। भूख (Need) और किसी इंसान के प्रति गहरे आदर (Metaphysical Desire) का फर्क देखिए: सेब खाकर आप उसे अपने शरीर में मिला लेते हैं, लेकिन दूसरे इंसान की वास्तविकता को आप अपने अहं में समेट नहीं सकते।',
+          simpleDeepHi:
+            'Levinas ’Ontology’ (जो Other को मेरी अवधारणाओं की Totality में बांधती है) और ’Metaphysics’ (जो कभी न मिटने वाली Desire के ज़रिए Infinite Other की ओर बढ़ती है) के प्रचलित अर्थों को उलट देते हैं। वे इसे Ulysses (जो भटककर फिर अपने ही घर लौट आता है) और Abraham (जो अनजानी राह पर निकलता है और कभी घर वापस नहीं लौटता) के अंतर से समझाते हैं।',
           layer1_whatIsIt:
             'In the opening section of *Totality and Infinity* (1979 excerpts, pp. 33–52, *"Metaphysics and Transcendence"*), Emmanuel Levinas launches a devastating ethical indictment of the entire Western philosophical tradition: from Parmenides and Socrates through Hegel and even Heidegger, Western **Ontology** has been a philosophy of **power and totalization** (*egology*), tirelessly reducing **the Other (*l’Autre*)** back into **the Same (*le Même*)**.',
           layer2_whyItMattersAndAnalogy:
@@ -482,6 +566,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Levinas: Epiphany of the Face (le Visage) and Ethics as First Philosophy',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Levinas पूछते हैं कि जब आप किसी अजनबी की आँखों का रंग या चेहरे की बनावट देखते हैं, तो वह किसी तस्वीर जैसा लगता है—लेकिन जैसे ही वह इंसान आपकी ओर देखता है और बोलता है, तो वह कोई वस्तु नहीं रहता। यही Face-to-Face encounter (’le Visage’) हमें झकझोर देता है और बताता है कि मेरे मनमाने अहं से पहले दूसरे के प्रति मेरी नैतिक ज़िम्मेदारी खड़ी है।',
+          simpleDeepHi:
+            'Levinas के लिए ’The Face’ कोई शारीरिक चमड़ी या नाक-नक्श नहीं, बल्कि एक गैर-दृश्य ethical epiphany है जो एक साथ असहाय कमज़ोरी और ऊँचा नैतिक आदेश (’तुम हत्या नहीं करोगे’) लेकर आती है। इसी आधार पर वे Ontology और Politics से पहले Ethics को ’First Philosophy’ घोषित करते हैं—और बताते हैं कि जब समाज में ’the Third’ (तीसरा व्यक्ति) जुड़ता है, तब समान न्याय (Justice) की ज़रूरत पैदा होती है।',
           layer1_whatIsIt:
             'In the culminating pages of the prescribed *Totality and Infinity* excerpt (pp. 48–52), Levinas names the concrete everyday event in which **Infinity breaks cleanly through Egoism and Totality**: the **face-to-face encounter (*face à face*)** with **the Face (*le Visage*)** of the Other. This encounter reverses the entire Western hierarchy of disciplines (**Logic/Ontology First, Ethics Later**), establishing **Ethics as First Philosophy**.',
           layer2_whyItMattersAndAnalogy:
@@ -499,6 +587,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c4',
           name: 'Max Horkheimer: Traditional vs. Critical Theory',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Max Horkheimer ने 1937 में ’Traditional Theory’ और ’Critical Theory’ के बीच गहरा फर्क किया। कल्पना कीजिए एक शहर में ट्रैफिक जाम का अध्ययन करने वाले दो इंजीनियरों की: Traditional Theory वाला छत पर बैठकर गाड़ियों की रफ्तार नापता है और जाम को गुरुत्वाकर्षण जैसा प्राकृतिक नियम मानकर खुद को ’neutral’ कहता है, जबकि Critical Theory वाला देखता है कि यह जाम शहर की गलत योजना और व्यवस्था से पैदा हुआ है जिसे बदला जा सकता है।',
+          simpleDeepHi:
+            'Horkheimer दिखाते हैं कि Cartesian और Positivist मॉडल पर टिकी Traditional Theory तथ्यों को कच्चा और तटस्थ मानती है और मौजूदा श्रम-विभाजन को अनदेखा करके अनजाने में उसी व्यवस्था की सेवा करती है। इसके उलट Critical Theory subject और object दोनों की ’double social mediation’ को पहचानती है और समाज की विसंगतियों के भीतर से तर्कसंगत मानवीय मुक्ति (rational emancipation) के लक्ष्य के साथ आलोचना करती है।',
           layer1_whatIsIt:
             'In his programmatic 1937 manifesto *"Traditional and Critical Theory"* (*Critical Theory: Selected Essays*, 1982, pp. 188–243), Frankfurt School founder Max Horkheimer attacks the dominant Cartesian–Positivist model of science (**Traditional Theory**). Rather than treating facts as raw givens observed passively by detached scholars, **Critical Theory** demonstrates that **both the observing scientist AND the "facts" perceived are historically shaped by social labor**—aiming openly at **human emancipation** from blind social domination.',
           layer2_whyItMattersAndAnalogy:
@@ -599,6 +691,8 @@ const suite: CourseStudySuite = {
         'This unit examines late-twentieth-century French postmodern philosophy of culture, concept-creation, discourse, and power through **Gilles Deleuze & Félix Guattari**’s *"What Is a Concept?"* in *What Is Philosophy?* (1994, pp. 1–34) and **Michel Foucault**’s *"The Discourse on Language"* (1986, pp. 148–162) alongside his **Two Lectures** in *Power/Knowledge* (1980, pp. 77–108)—culminating in **disciplinary normalization** and **biopower**.',
       simpleIntro:
         'Notice how rules about what counts as ’normal,’ ’sane,’ or ’scientific’ quietly shape our bodies, schools, and daily speech—even when no king or dictator is giving orders. This final unit enters contemporary French thought through Gilles Deleuze, Félix Guattari, and Michel Foucault. You discover why Deleuze and Guattari define philosophy not as passive contemplation, but as the active invention of sharp new concepts to tackle urgent problems. Then you follow Foucault as he uncovers how societies police who gets to speak, excavates forgotten ’subjugated knowledges,’ and traces how modern power shifted from royal punishment to quiet normalization.',
+      simpleIntroHi:
+        'क्या आपने कभी सोचा है कि ’normal’, ’पागल’ या ’वैज्ञानिक’ क्या है—ये नियम बिना किसी राजा या तानाशाह के आदेश के भी हमारे शरीर, स्कूलों और रोज़ की बातचीत को कैसे काबू में रखते हैं? यह आखिरी unit आपको समकालीन French चिंतकों—Gilles Deleuze, Félix Guattari और Michel Foucault—के पास ले जाती है। आप देखते हैं कि Deleuze और Guattari philosophy को शांत चिंतन नहीं बल्कि वास्तविक समस्याओं से जूझने के लिए नए concepts गढ़ने का कारखाना मानते हैं। फिर आप Foucault के साथ चलते हैं, जो दिखाते हैं कि समाज बोलने की आज़ादी पर अदृश्य पहरे कैसे लगाता है, दबी हुई ’subjugated knowledges’ को बाहर निकालता है, और आधुनिक सत्ता राजा की तलवार से बदलकर चुपचाप ’normalization’ करने वाली ताकत कैसे बन गई।',
       readingGuides: [
         {
           citation: 'Deleuze, G., & Guattari, F. (1994) — What Is a Concept?',
@@ -606,6 +700,10 @@ const suite: CourseStudySuite = {
             'Philosophy is not just staring at timeless truths or endlessly debating definitions. For Deleuze and Guattari, philosophers are inventors whose workshop builds ’concepts’—tailor-made thinking tools composed of linked parts that help us slice through real-life problems in new ways, much as scientists build functions or artists compose sensations.',
           deepInsight:
             'Deleuze and Guattari define a concept as an intensive, fragmentary multiplicity—an incorporeal event linking heterogeneous components on a plane of immanence—rather than a discursive proposition or representational universal. This constructivism separates philosophy’s creative rigor from both scientific reference and opinion-driven communication.',
+          simpleTakeawayHi:
+            'Philosophy केवल हमेशा रहने वाले सच को निहारने या शब्दों की परिभाषा पर बहस करने का नाम नहीं है। Deleuze और Guattari के लिए philosophers ऐसे आविष्कारक हैं जिनकी कार्यशाला में ’concepts’ बनते हैं—खास समस्याओं को नए ढंग से सुलझाने के लिए जुड़े हुए हिस्सों से बने सोच के औज़ार, ठीक वैसे ही जैसे वैज्ञानिक functions बनाते हैं और कलाकार sensations रचते हैं।',
+          deepInsightHi:
+            'Deleuze और Guattari concept को किसी discursive proposition या सार्वभौमिक प्रतिनिधित्व के बजाय एक intensive, खंडित बहुलता—plane of immanence पर अलग-अलग हिस्सों को जोड़ने वाली एक incorporeal event—के रूप में परिभाषित करते हैं। यह constructivism philosophy की रचनात्मक गंभीरता को वैज्ञानिक संदर्भ और महज़ राय-मशविरे (opinion) दोनों से अलग करता है।',
         },
         {
           citation: 'Foucault, M. (1986) — The Discourse on Language',
@@ -613,6 +711,10 @@ const suite: CourseStudySuite = {
             'Not everyone can walk into a hospital or university and be heard as speaking the truth. Foucault shows that every society polices speech through invisible filters—taboos, dismissing ’mad’ voices, and strict academic gatekeeping—so we mistake historically built rules for pure, timeless truth.',
           deepInsight:
             'Foucault analyzes the internal and external procedures controlling discourse—prohibition, the reason/folly division, and the institutionalized ’will to truth’—arguing that a statement must already satisfy specific disciplinary conditions (’in the true’) before it can even be judged true or false.',
+          simpleTakeawayHi:
+            'हर कोई किसी अस्पताल या विश्वविद्यालय में जाकर सच बोलने वाला मान नहीं लिया जाता। Foucault दिखाते हैं कि हर समाज बोलने की प्रक्रिया को अदृश्य छलनियों—वर्जनाओं (taboos), ’पागल’ आवाज़ों को खारिज करने और सख्त शैक्षणिक पहरेदारी—से नियंत्रित करता है, ताकि हम इतिहास में बने नियमों को ही शुद्ध, शाश्वत सच समझ बैठें।',
+          deepInsightHi:
+            'Foucault discourse को काबू करने वाली आंतरिक और बाहरी प्रक्रियाओं का विश्लेषण करते हैं—prohibition, reason/folly का बंटवारा, और संस्थागत ’will to truth’—और तर्क देते हैं कि किसी कथन को सच या झूठ मानने से पहले ही उसे किसी discipline की तय शर्तों (’in the true’ / dans le vrai) पर खरा उतरना पड़ता है।',
         },
         {
           citation: 'Foucault, M. (1980) — Two Lectures',
@@ -620,6 +722,10 @@ const suite: CourseStudySuite = {
             'Instead of writing history only from the winners’ viewpoint, Foucault digs up ’subjugated knowledges’—the lived memories of patients, prisoners, and locals dismissed as unscientific. He also shows that modern power works less like a sword from above and more like an everyday network of habits, clinics, and classrooms shaping who we become.',
           deepInsight:
             'Foucault pairs ’genealogy’ (insurrection of disqualified local knowledges against unitary scientific hierarchies) with a relational analytics of power/knowledge. Moving beyond the juridical-sovereign model of law and repression, he shows how disciplinary normalization produces compliant subjects—bridging toward his theory of biopower.',
+          simpleTakeawayHi:
+            'इतिहास को केवल विजेताओं की नज़र से लिखने के बजाय Foucault उन ’subjugated knowledges’ को खोदकर बाहर लाते हैं—मरीज़ों, कैदियों और स्थानीय लोगों की वे यादें जिन्हें ’गैर-वैज्ञानिक’ कहकर दबा दिया गया। वे यह भी दिखाते हैं कि आधुनिक सत्ता ऊपर से चलने वाली तलवार जैसी कम, और आदतों, अस्पतालों व कक्षाओं के एक रोज़मर्रा के जाल जैसी ज़्यादा है जो तय करती है कि हम क्या बनते हैं।',
+          deepInsightHi:
+            'Foucault ’genealogy’ (अयोग्य ठहराए गए स्थानीय ज्ञानों का एकल वैज्ञानिक पदानुक्रम के खिलाफ़ विद्रोह) को power/knowledge के संबंधपरक विश्लेषण के साथ जोड़ते हैं। कानून और दमन के juridical-sovereign model से आगे बढ़कर वे दिखाते हैं कि disciplinary normalization कैसे आज्ञाकारी subjects का निर्माण करती है—जो उनके biopower सिद्धांत की ओर रास्ता खोलती है।',
         },
       ],
       concepts: [
@@ -627,6 +733,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Deleuze & Guattari: Philosophy as the Creation of Concepts (What Is Philosophy?)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'अपनी किताब What Is Philosophy? में Gilles Deleuze और Félix Guattari साफ़ कहते हैं कि philosophy न तो निष्क्रिय contemplation है, न दूसरी विद्याओं पर बहस, और न ही आज की marketing कंपनियों की तरह मीटिंग में उछाला जाने वाला कोई ’brand concept’। असल में philosophy का काम किसी वास्तविक समस्या के जवाब में सचेत रूप से नए, तीखे और जुड़े हुए Concepts का निर्माण करना है।',
+          simpleDeepHi:
+            'Deleuze और Guattari ज्ञान के तीन बराबर क्षेत्रों में फर्क करते हैं: Philosophy एक plane of immanence पर (conceptual personae के साथ) Concepts बनाती है, Science Functives रचती है, और Art Percepts व Affects गढ़ती है। हर philosophical concept कई घटकों (components) की एक ऐसी अनोखी बनावट (endoconsistency) है जिस पर उसके रचयिता चिंतक के हस्ताक्षर होते हैं—यह महज़ राय या consensus नहीं है।',
           layer1_whatIsIt:
             'Opening *What Is Philosophy?* (*"Introduction: The Question Then..."* and *"Chapter 1: What Is a Concept?"*, pp. 1–34), Gilles Deleuze and Félix Guattari sweep away centuries of solemn definitions: **philosophy is NOT passive contemplation** of eternal Platonic forms, **NOT rational reflection** over other disciplines, and **NOT polite dinner-table communication** (*contra Rorty/Habermas!*). Rather, **"philosophy is the art of forming, inventing, and fabricating concepts"**—an active, signed creation strictly distinct from Science and Art.',
           layer2_whyItMattersAndAnalogy:
@@ -644,6 +754,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Foucault’s "The Discourse on Language": Exclusions & "In the True"',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Michel Foucault अपने प्रसिद्ध lecture ’The Discourse on Language’ में बताते हैं कि ’free speech’ की सोच के बावजूद हर समाज तय करता है कि कौन, कब और क्या बोल सकता है। जैसे किसी अदृश्य सीमा-चौकी पर रोक-टोक हो: कुछ विषयों पर बात करना taboo है, ’पागल’ या गैर-तार्किक कहे गए लोगों की बात अनसुनी कर दी जाती है, और सिर्फ तय संस्थाओं में मान्य सच को ही सुना जाता है।',
+          simpleDeepHi:
+            'Foucault discursive control के तीन स्तर बताते हैं: (1) External exclusions (Prohibition, Reason vs. Madness, और ऐतिहासिक रूप से बना Will to Truth); (2) Internal procedures (Commentary, Author-function, और Disciplines—जहाँ Mendel की खोज को तब तक सच नहीं माना गया जब तक वह जीवविज्ञान के ’dans le vrai’ या ’in the true’ ढाँचे में फिट नहीं हुई); और (3) Subject rarefaction, जो शिक्षा और विशेष समूहों के ज़रिए बोलने वालों की संख्या सीमित करती है।',
           layer1_whatIsIt:
             'In his 1970 inaugural Collège de France lecture *"The Discourse on Language"* (*L’Ordre du discours*, 1986, pp. 148–162), Michel Foucault advances a startling hypothesis: *"in every society the production of discourse is at once **controlled, selected, organised and redistributed** by a certain number of procedures"* designed to tame its dangerous, unpredictable power and mask **chance and materiality** behind an illusion of pure, disembodied Truth.',
           layer2_whyItMattersAndAnalogy:
@@ -661,6 +775,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Foucault’s "Two Lectures": Subjugated Knowledges, Genealogy & Power/Knowledge',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अपने 1976 के ’Two Lectures’ में Foucault सत्ता के उस पुराने चित्र को तोड़ते हैं जहाँ सत्ता राजा के मुकुट या तिजोरी की तरह ऊपर से ’नहीं’ कहकर लोगों को दबाती है (Juridical/Repressive model)। वे उन दबी हुई ’subjugated knowledges’ को जगाने की बात करते हैं—चाहे वे इतिहास के दफन दस्तावेज़ हों या मानसिक मरीज़ों और कैदियों के स्थानीय अनुभव—जिन्हें बड़े-बड़े सिद्धांतों ने तुच्छ मानकर किनारे कर दिया था।',
+          simpleDeepHi:
+            'Foucault दो तरह के subjugated knowledges को मिलाकर Genealogy की पद्धति रचते हैं ताकि सर्वव्यापी सिद्धांतों के वर्चस्व को चुनौती दी जा सके। वे ऊपर से नीचे देखने के बजाय सत्ता का ’ascending capillary analysis’ सुझाते हैं—यह देखते हुए कि सत्ता कोई चीज़ नहीं बल्कि एक उत्पादक जाल है जो ज्ञान के साथ मिलकर (Power/Knowledge) रोज़मर्रा की संस्थाओं में लोगों के व्यवहार और पहचान को गढ़ती है।',
           layer1_whatIsIt:
             'In his celebrated January 1976 lectures (*"Two Lectures"* in *Power/Knowledge*, ed. Colin Gordon, 1980, pp. 77–108), Michel Foucault diagnoses both the **insurrection of subjugated knowledges** (*against tyrannizing global theories*) and a profound revolution in political philosophy: abandoning the **juridical-sovereign model** (*power as a top-down property saying "No!"*) to analyze **Power/Knowledge** as a **productive, relational, capillary network** running upward from micro-institutions across the social body.',
           layer2_whyItMattersAndAnalogy:
@@ -678,6 +796,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c4',
           name: 'Disciplinary Normalization vs. Sovereign Right — The Bridge to Biopower',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Lecture Two के अंत में Foucault पुराने राजा के शासन (Sovereign Right) और आधुनिक समाज के नियंत्रण के फर्क को बेहद साफ़ दिखाते हैं। प्राचीन राजा साल भर किसानों को उनके हाल पर छोड़ देता था, टैक्स वसूलता था और कानून तोड़ने पर भव्य सार्वजनिक सज़ा देता था—उसका सूत्र था ’जान लेना या ज़िंदा छोड़ देना’। इसके उलट आधुनिक स्कूल, अस्पताल और जेलें रोज़ हमारे शरीर को अनुशासित करके एक ’normal’ नागरिक बनाती हैं।',
+          simpleDeepHi:
+            'Foucault समझाते हैं कि अठारहवीं सदी के लोकतांत्रिक कानूनी अधिकारों (Sovereign Law) ने असल में नीचे चल रही Disciplinary Power को ढँककर रखा: जहाँ Discipline शरीर को norms और human sciences के ज़रिए सुधारती है, वहीं आगे चलकर Biopower जन्म-मृत्यु दर, स्वास्थ्य और आँकड़ों के सहारे पूरी आबादी के जीवन को संवारने और नियंत्रित करने (’make live and let die’) का काम संभालती है।',
           layer1_whatIsIt:
             'At the climax of *"Two Lectures"* (Lecture Two, pp. 102–108—setting the theoretical architecture for *Biopolitics / Biopower* in DSC 9 Topic 2), Foucault contrasts the declining medieval/monarchical mechanism of **Sovereign Right** (*monarch’s juridical law backed by sword and death*) with the rising modern twin machinery of **Disciplinary Power** (*training individual bodies*) and **Biopower** (*statistically regulating entire living populations* through **norms**).',
           layer2_whyItMattersAndAnalogy:

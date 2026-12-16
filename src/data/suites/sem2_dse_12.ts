@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Look at a shiny red apple on your desk: it feels as if your eyes open straight onto the apple itself, sitting out there in the room. Yet optical illusions, tilted coins looking oval, and vivid dreams force a dizzying question: if fake experiences can feel completely indistinguishable from real seeing, do we ever actually make direct contact with the world—or are we locked inside a mental theater of private impressions? Philosophy of Perception explores the central battleground between four competing answers. Unit 1 frames the core dilemma between openness to reality and the threat of illusion. Unit 2 weighs classical sense-datum theories against modern views that treat perception as carrying representational content like a sentence or map. Unit 3 champions naïve realism—the bold claim that real seeing literally includes external objects—alongside adverbialism and qualia. Finally, Unit 4 examines where raw perception ends, thinking begins, and how sight, hearing, and touch weave one unified world.',
+    simpleOverviewHi:
+      'अपनी मेज़ पर रखे चमकदार लाल सेब को देखिए: ऐसा लगता है मानो आपकी आँखें सीधे कमरे में रखे उस असली सेब से जुड़ गई हों। लेकिन optical illusions, तिरछे देखने पर अंडाकार दिखता गोल सिक्का और असली लगने वाले सपने एक चकराने वाला सवाल खड़ा करते हैं: अगर नकली अनुभव बिल्कुल असली देखने जैसा लग सकता है, तो क्या हम कभी सचमुच बाहरी दुनिया को सीधे छू पाते हैं — या हम अपने ही दिमाग के किसी बंद सिनेमा हॉल में निजी तस्वीरें देख रहे हैं? Philosophy of Perception में इसी के चार बड़े जवाबों की टक्कर होती है। Unit 1 सीधे जुड़ाव (openness) और भ्रम (illusion) के टकराव को समझाता है। Unit 2 पुराने Sense-Datum सिद्धांत की तुलना आधुनिक Content View (जहाँ अनुभव किसी नक्शे या वाक्य की तरह दुनिया को represent करता है) से करता है। Unit 3 Naïve Realism (असली देखना खुद बाहर की चीज़ों को शामिल करता है) के साथ Adverbialism और Qualia की जांच करता है, और Unit 4 देखता है कि कहाँ देखना खत्म होकर सोचना शुरू होता है और हमारी पांचों इंद्रियाँ कैसे मिलकर एक दुनिया बनाती हैं।',
     whatIsIt:
       '**Philosophy of Perception (`DU DSE 12`, New in NEP 2025–26, 4 Credits)** investigates the central puzzle of conscious sensory contact with reality: **how can perceptual experience deliver immediate direct access to mind-independent tables and apples (`Openness / Transparency`) when vivid illusions and hallucinations appear phenomenologically identical from the inside?** Guiding learners cleanly from **Tim Crane & Craig French (2021)** and **William Fish (2021)** on the Problem of Perception, through **Sense-Data (`Paul Snowdon 2015`)**, **Intentionalist Content (`Susanna Siegel 2010`, `Alex Byrne 2009`)**, **Naïve Realism & Relationalism (`John Campbell 2002`, `Harold Langsam 2017`)**, and **Adverbialism (`William Fish 2021`)**, the course concludes at the cognitive-neuroscience frontier with **Nes, Sundberg & Watzl (2021)** on the **Perception/Cognition border** and **Casey O’Callaghan (2017)** on **Multimodal Integration**.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Sets up the foundational triadic puzzle confronting perceptual realism via **Tim Crane & Craig French (2021)** (*"The Problem of Perception"*, *SEP*) and **William Fish (2021)** (*Philosophy of Perception: A Contemporary Introduction*, Intro & Ch. 1).',
       simpleIntro:
         'Whenever you look out a window, your experience seems transparent—you notice trees and sky, not weird floating patches inside your skull. Yet if you press gently on one eyeball, you suddenly see two lamps instead of one, even though only one lamp sits on the table! That simple mismatch launches the Problem of Perception. Tim Crane and Craig French explain how cases of illusion and hallucination collide with our natural assumption that perception opens directly onto physical objects. William Fish then gives us a clear roadmap for comparing every major theory of perception across three lenses: what experience feels like, how it justifies beliefs, and what exists inside it.',
+      simpleIntroHi:
+        'जब आप खिड़की से बाहर देखते हैं, तो आपका अनुभव बिल्कुल पारदर्शी (transparent) लगता है — आपको पेड़ और आसमान दिखते हैं, न कि दिमाग के अंदर तैरते कोई अजीब रंगीन धब्बे। लेकिन अपनी एक आँख को हल्के से दबाकर देखिए: मेज़ पर एक ही लैंप होते हुए भी आपको अचानक दो लैंप दिखने लगेंगे! यही छोटा सा फर्क Problem of Perception को जन्म देता है। Tim Crane और Craig French दिखाते हैं कि illusion और hallucination के केस हमारे इस सहज भरोसे से कैसे टकराते हैं कि हम सीधे भौतिक चीज़ों को देखते हैं, और William Fish हमें हर सिद्धांत को परखने का एक साफ पैमाना देते हैं।',
       readingGuides: [
         {
           citation: 'Tim Crane and Craig French, The Problem of Perception (SEP 2021)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Why is perception a philosophical puzzle? In everyday life, seeing feels like direct openness to tables and trees. Yet illusions (a straight stick looking bent in water) and hallucinations (seeing a pink elephant that is not there) feel just as vivid. If fake experiences do not contain real objects, maybe ordinary seeing never directly reaches them either.',
           deepInsight:
             'Crane and French formulate the Problem of Perception as an inconsistent triad between our intuitive openness to mind-independent objects and the Arguments from Illusion and Hallucination. Assuming the Common Kind Principle—that indistinguishable veridical and hallucinatory experiences share the same fundamental mental nature—forces philosophers either to abandon direct perceptual contact or to adopt disjunctivism.',
+          simpleTakeawayHi:
+            'आखिर देखना-सुनना एक दार्शनिक पहेली क्यों है? रोज़ की ज़िंदगी में हमें लगता है कि हम सीधे मेज़ और पेड़ों को देख रहे हैं। लेकिन भ्रम (पानी में सीधी छड़ी का मुड़ा दिखना) और मतिभ्रम (वहाँ न होने पर भी गुलाबी हाथी दिखना) उतने ही असली महसूस होते हैं — तो अगर नकली अनुभव में कोई असली चीज़ नहीं होती, शायद आम देखने में भी हम सीधे असली चीज़ों तक नहीं पहुँचते।',
+          deepInsightHi:
+            'Crane और French Problem of Perception को एक inconsistent triad के रूप में रखते हैं, जो हमारी सहज Openness और Arguments from Illusion तथा Hallucination के बीच बनता है। अगर हम Common Kind Principle मान लें — यानी एक जैसे लगने वाले सच्चे अनुभव और hallucination की बुनियादी मानसिक प्रकृति एक ही है — तो दार्शनिकों को या तो direct perceptual contact छोड़ना पड़ता है या फिर Disjunctivism अपनाना पड़ता है।',
         },
         {
           citation: 'William Fish, Philosophy of Perception: A Contemporary Introduction (Introduction & Ch. 1, 2021)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Fish gives newcomers a tidy compass before diving into competing theories of perception. Every theory must answer three practical tests: does it match what seeing actually feels like from the inside, explain how seeing gives us knowledge about the world, and clarify what ingredients make up an experience?',
           deepInsight:
             'Fish structures the contemporary debate around three evaluative frameworks—phenomenological adequacy (transparency and sensory presence), epistemological power (non-inferential warrant against skepticism), and metaphysical coherence (how mind-independent particulars enter or fail to enter conscious states). This taxonomy lets students test Sense-Datum, Intentional, and Naïve Realist accounts consistently.',
+          simpleTakeawayHi:
+            'अलग-अलग perception theories में कूदने से पहले William Fish नए विद्यार्थियों को एक आसान compass देते हैं। हर सिद्धांत को तीन कसौटियों पर खरा उतरना होता है: क्या वह अंदर से महसूस होने वाले देखने के अनुभव से मेल खाता है, क्या वह बताता है कि देखने से हमें दुनिया का ज्ञान कैसे मिलता है, और अनुभव के अंदर असल में क्या-क्या शामिल है?',
+          deepInsightHi:
+            'Fish आज की बहस को तीन मूल्यांकन ढाँचों में बाँटते हैं — phenomenological adequacy (transparency और sensory vividness), epistemological power (skepticism के खिलाफ सीधा प्रमाण), और metaphysical coherence (दिमाग से बाहर की भौतिक चीज़ें चेतना में कैसे शामिल होती हैं या नहीं हो पातीं)। इस खाँचे से छात्र Sense-Datum, Intentional और Naïve Realist विचारों की एक समान तुलना कर सकते हैं।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Crane & French (2021): The Problem of Perception (`Openness vs. Illusion & Hallucination`)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Tim Crane & Craig French (2021) समझाते हैं कि आम तौर पर हमें लगता है हमारी चेतना सीधे बाहर की चीज़ों के लिए खुली है (Openness / Naïve Realism)। लेकिन तीन केस में फर्क समझना जरूरी है: Veridical (सच्चा दिखना), Illusion (असली छड़ी का पानी में मुड़ा दिखना — गुण गलत दिखना) और Hallucination (सामने कुछ न होते हुए भी बिल्कुल वैसा ही दिखना)। अगर hallucination में कोई बाहरी चीज़ नहीं है, पर अनुभव अंदर से हूबहू वैसा ही है, तो असली देखने में भी हम शायद सीधे बाहर की चीज़ नहीं देख रहे!',
+          simpleDeepHi:
+            'इस argument की असली जड़ दो सिद्धांतों में छिपी है: पहला Phenomenal Principle (अगर कुछ लाल दिखता है, तो कोई न कोई लाल चीज़ मेरे सामने मौजूद होनी चाहिए) और दूसरा Common Kind Principle (एक जैसे दिखने वाले सच्चे अनुभव और hallucination एक ही मानसिक श्रेणी के होते हैं)। ये दोनों सिद्धांत सीधे Openness से टकराते हैं, जिससे हर दार्शनिक को इनमें से कोई एक बात छोड़नी पड़ती है।',
           layer1_whatIsIt:
             'In *"The Problem of Perception"* (`SEP Fall 2021`), **Tim Crane & Craig French** diagnose the engine driving the entire philosophy of perception: ordinary human awareness feels transparently **Open to mind-independent physical things** (`Naive Realism`), yet vivid **Illusions** (`misperceiving real traits, e.g. straight stick looking bent`) and **Hallucinations** (`Macbeth seeing an unreal dagger`) seem **subjectively indistinguishable from veridical sight**, threatening to trap consciousness behind private inner appearances!',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'William Fish (2021): Phenomenal, Epistemological & Metaphysical Frameworks',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'William Fish (2021) कहते हैं कि किसी भी अच्छी perception theory को तीन सवालों के जवाब देने चाहिए: पहला Phenomenology — यानी देखने का अंदरूनी एहसास (जैसे किसी लाल फूल को देखना उसके बारे में सिर्फ सोचने से कितना अलग और vivid होता है, और G. E. Moore की ’Transparency’ यानी हम अनुभव को नहीं बल्कि चीज़ को देखते हैं)। दूसरा Epistemology (देखने से हमें बिना किसी अनुमान के दुनिया का पक्का ज्ञान कैसे मिलता है) और तीसरा Metaphysics (दिमाग की हलचल और hallucination कैसे बनते हैं)।',
+          simpleDeepHi:
+            'Fish के इन तीन मानदंडों से हर सिद्धांत की कमज़ोरी पकड़ में आती है: जैसे Sense-Datum theory phenomenology को तो अच्छे से पकड़ती है पर epistemology में skepticism का खतरा बढ़ाती है, जबकि Intentionalism और Naïve Realism अलग-अलग तरीकों से Transparency और direct world-knowledge को बचाने की कोशिश करते हैं।',
           layer1_whatIsIt:
             'In *"Introduction" and Chapter 1* of *Philosophy of Perception* (`Routledge, 2021`), **William Fish** maps the **two core philosophical jobs (`Phenomenological Adequacy` + `Epistemological Directness`)** any theory of perception must satisfy alongside **Phenomenal Transparency (`G. E. Moore / Harman`)**—showing how **Sense-Data, Intentionalism, Adverbialism, and Naïve Realism** make conflicting metaphysical bargains!',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Common Kind vs. Disjunctivism: Mapping the Conceptual Architecture of Units 1–3',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Crane & French और Fish को साथ पढ़ने से पूरे कोर्स का नक्शा साफ हो जाता है: दो मुख्य खेमे हैं। पहले खेमे — Common Factor / Common Kind Theories (Sense-Datum, Adverbialism, Intentionalism) — का मानना है कि जब आप असली ₹500 का नोट देखते हैं और जब बिल्कुल वैसा ही नकली नोट या hallucination देखते हैं, तो दोनों में दिमाग के अंदर बुनियादी रूप से एक ही तरह की मानसिक अवस्था होती है। दूसरे खेमे — Disjunctivism (Naïve Realism) — का कहना है कि दोनों देखने में भले एक से लगें, पर वे बुनियाद से ही बिल्कुल अलग किस्म की घटनाएँ हैं।',
+          simpleDeepHi:
+            'इस grid में चार मुख्य सिद्धांत बसते हैं: Common Kind के साथ Act-Object जोड़ें तो Sense-Datum बनता है; Common Kind में objectless मानसिक ढंग जोड़ें तो Adverbialism; Common Kind में representational content जोड़ें तो Intentionalism; और जब आप Common Kind को ही खारिज करके कहते हैं कि सच्चे देखने में असली बाहरी वस्तु खुद अनुभव का हिस्सा है, तो वह Naïve Realist Disjunctivism बन जाता है।',
           layer1_whatIsIt:
             'Synthesizing **Crane & French (2021)** and **Fish (2021)** yields the master strategic split organizing contemporary philosophy of perception: **Common Factor / Common Kind Theories (`Sense-Datum Theory, Adverbialism, Intentionalism` — agreeing veridical sight and matched hallucination share the *exact same fundamental mental state type*)** versus **Disjunctivist Theories (`Naïve Realism` — denying any shared fundamental mental essence across veridical seeing and hallucination)**.',
           layer2_whyItMattersAndAnalogy:
@@ -221,6 +245,8 @@ const suite: CourseStudySuite = {
         'Dissects **Sense-Data Theory** via **Paul Snowdon (2015)** (*"Sense-Data"*, *Oxford Handbook of Philosophy of Perception*, pp. 118–135) alongside **Representational / Intentionalist Content Theories** via **Susanna Siegel (2010)** (*The Contents of Visual Experience*, Ch. 2) and **Alex Byrne (2009)** (*"Experience and Content"*, *Philosophical Quarterly* 59(236): 429–451).',
       simpleIntro:
         'If a round coin viewed from the side looks elliptical, what exactly is elliptical? Since the metal coin itself stays round, early twentieth-century philosophers concluded your mind must be directly inspecting a flat, elliptical mental patch—a sense-datum. Paul Snowdon traces the rise and painful cracks of this classical view, which struggles to explain how private mental screens ever connect back to physical reality. A major modern rival—the Content View—replaces inner pictures with representation: just as a sentence or weather map can represent rain accurately or falsely, your visual experience represents a round coin as facing you, whether it is truly there or not.',
+      simpleIntroHi:
+        'अगर एक गोल सिक्का तिरछे से अंडाकार दिखता है, तो आखिर अंडाकार क्या है? धातु का असली सिक्का तो गोल ही रहता है, इसलिए 20वीं सदी के शुरुआती philosophers ने सोचा कि आपका मन ज़रूर किसी चपटे, अंडाकार मानसिक पैच — यानी एक Sense-Datum — को देख रहा होगा। Paul Snowdon इस पुराने सिद्धांत के उभार और उसकी गंभीर कमियों को दिखाते हैं, क्योंकि यह हमें निजी मानसिक पर्दे के पीछे कैद कर देता है। इसका एक बड़ा आधुनिक प्रतिद्वंद्वी — Content View — अंदरूनी तस्वीरों की जगह Representation को लाता है: जैसे मौसम का नक्शा या कोई वाक्य सही या गलत जानकारी दे सकता है, वैसे ही आपकी नज़र भी दुनिया के बारे में कुछ सही या गलत बताती (represent करती) है।',
       readingGuides: [
         {
           citation: 'Paul Snowdon, Sense-Data (2015)',
@@ -228,6 +254,10 @@ const suite: CourseStudySuite = {
             'Snowdon reviews the once-popular Sense-Datum Theory, which claims we never directly see physical tomatoes—we directly sense private red, round mental patches caused by light bouncing off tomatoes. Though this neatly explains illusions and double vision, it traps us behind a mental curtain, leaving us unsure where sense-data live or whether physical objects exist.',
           deepInsight:
             'Snowdon reconstructs the phenomenal principle behind classical sense-datum theories (Broad, Price, Russell, Ayer): whenever something appears F to a subject, there exists an F-bearing inner object of direct acquaintance. He exposes fatal metaphysical and epistemic cracks—including indeterminacy (the speckled hen problem) and the veil-of-perception invitation to external-world skepticism.',
+          simpleTakeawayHi:
+            'Snowdon उस मशहूर Sense-Datum Theory की समीक्षा करते हैं जो कहती है कि हम कभी सीधे असली टमाटर नहीं देखते — हम तो सिर्फ अपने दिमाग में बने निजी लाल, गोल मानसिक पैच देखते हैं। हालांकि इससे भ्रम और double vision तो आराम से समझ आ जाते हैं, पर यह हमें एक मानसिक पर्दे के पीछे बंद कर देती है और हम पक्के से नहीं जान पाते कि बाहर की असली दुनिया है भी या नहीं।',
+          deepInsightHi:
+            'Snowdon क्लासिकल sense-datum सिद्धांतकारों (Broad, Price, Russell, Ayer) के पीछे काम करने वाले phenomenal principle को सामने रखते हैं: जब भी कोई चीज़ किसी को F दिखती है, तो प्रत्यक्ष परिचय (direct acquaintance) के लिए एक F गुण वाली भीतरी वस्तु मौजूद होती है। वे इसकी गहरी metaphysical और epistemic दरारें उजागर करते हैं — जिनमें indeterminacy (जैसे चितकबरी मुर्गी या speckled hen की समस्या) और बाहरी दुनिया के प्रति skepticism बढ़ाने वाला veil of perception शामिल है।',
         },
         {
           citation: 'Susanna Siegel, The Content View (2010)',
@@ -235,6 +265,10 @@ const suite: CourseStudySuite = {
             'Siegel defends the intuitive idea that visual experiences say something about the world—they carry accuracy conditions, much like a photograph or claim that can turn out right or wrong. Using her method of phenomenal contrast, she compares seeing meaningless squiggles before and after learning to read a language to show how rich our visual content is.',
           deepInsight:
             'Siegel defines the Content View via experiences possessing accuracy conditions and develops the method of phenomenal contrast to isolate high-level representational contents (such as natural kinds or causation). By contrasting two experiences that differ in overall phenomenology while holding low-level color and shape fixed, she argues perception represents richer properties than classical views allow.',
+          simpleTakeawayHi:
+            'Siegel इस सहज विचार का पक्ष लेती हैं कि हमारी नज़र दुनिया के बारे में कुछ कहती है — उसमें Accuracy Conditions होती हैं, बिल्कुल एक फोटो या दावे की तरह जो सही या गलत हो सकता है। वे अपना मशहूर Method of Phenomenal Contrast इस्तेमाल करती हैं: जैसे किसी भाषा को सीखने से पहले और बाद में उन्हीं अक्षरों को देखने के अनुभव में फर्क आता है, जिससे पता चलता है कि हमारी नज़र कितनी समृद्ध जानकारी लेती है।',
+          deepInsightHi:
+            'Siegel Content View को ऐसे अनुभवों के रूप में परिभाषित करती हैं जिनमें accuracy conditions होती हैं, और high-level representational contents (जैसे natural kinds या causation) को अलग पहचानने के लिए Method of Phenomenal Contrast विकसित करती हैं। दो ऐसे अनुभवों की तुलना करके जिनमें बुनियादी रंग और आकार एक जैसे हों फिर भी समग्र अनुभव अलग महसूस हो, वे तर्क देती हैं कि perception पुराने सिद्धांतों की तुलना में कहीं ज़्यादा गहरे गुणों को represent करता है।',
         },
         {
           citation: 'Alex Byrne, Experience and Content (2009)',
@@ -242,6 +276,10 @@ const suite: CourseStudySuite = {
             'Does visual experience literally assert facts like a sentence, or does it just present silent objects to us like an open window? Against critics like Charles Travis who insist bare sight never makes claims—only our judgments do—Byrne defends representationalism, arguing that even simple optical illusions prove our eyes themselves deliver right or wrong verdicts.',
           deepInsight:
             'Byrne defends intentionalism (representationalism) against Charles Travis’s austere naïve realism, which denies perceptual content altogether because a look underdetermines truth. Distinguishing the epistemic and semantic content of experience, Byrne uses perceptual illusions and sub-doxastic accuracy conditions to show that sensory states inherently possess representational content prior to judgment.',
+          simpleTakeawayHi:
+            'क्या आँखों से देखना किसी वाक्य की तरह सच-झूठ बताता है, या वह एक खुली खिड़की की तरह बस चुपचाप सामने की चीज़ें दिखाता है? Charles Travis जैसे आलोचकों के खिलाफ — जो कहते हैं कि हमारी इंद्रियाँ चुप रहती हैं और सिर्फ हमारे फैसले (judgments) ही सही-गलत होते हैं — Byrne Representationalism का बचाव करते हैं और दिखाते हैं कि साधारण optical illusions साबित करते हैं कि आँखें खुद सही या गलत संदेश देती हैं।',
+          deepInsightHi:
+            'Byrne intentionalism (representationalism) का बचाव Charles Travis के कठोर naïve realism के खिलाफ करते हैं, जो कहता है कि केवल ’दिखने’ (look) से कोई एक निश्चित सत्य तय नहीं होता। अनुभव की epistemic और semantic सामग्री में फर्क करते हुए, Byrne perceptual illusions और sub-doxastic accuracy conditions के सहारे दिखाते हैं कि हमारे सोच-विचार और फैसले से पहले ही संवेदी अनुभव में representational content मौजूद होता है।',
         },
       ],
       concepts: [
@@ -249,6 +287,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Paul Snowdon (2015): Classical Sense-Datum Theory, Arguments & Fatal Cracks',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Paul Snowdon (2015) समझाते हैं कि Moore, Russell, Price और Ayer जैसे thinkers ने Sense-Datum Theory क्यों बनाई: Bertrand Russell की मेज़ को अलग-अलग कोण से देखें तो कभी वह चमकदार सफ़ेद, कभी भूरे, तो कभी आयताकार के बजाय तिरछी दिखती है — लेकिन असली मेज़ नहीं बदलती। तो जो लगातार बदलता दिख रहा है वह दिमाग का एक निजी, गैर-भौतिक पैच (Sense-Datum) है जिससे मन सीधा जुड़ा (Act-Object structure) रहता है।',
+          simpleDeepHi:
+            'लेकिन इस सिद्धांत की चार बड़ी कमजोरियाँ सामने आईं: (1) Speckled Hen Problem — आप एक चितकबरी मुर्गी देखते हैं तो क्या आपके मानसिक sense-datum पर ठीक 47 या 48 बिंदु हैं? (2) Veil of Perception — अगर हम सिर्फ अपने भीतरी पर्दे देखते हैं, तो असली बाहरी दुनिया के होने का सबूत क्या है? (3) Location Paradox — यह sense-datum न तो दिमाग के भौतिक हिस्से में है और न ही बाहर कमरे में, तो आखिर रहता कहाँ है?',
           layer1_whatIsIt:
             'In *"Sense-Data"* (`2015, pp. 118–135`), **Paul Snowdon** offers a rigorous historical and critical reconstruction of **Sense-Datum Theory (`G. E. Moore, Bertrand Russell, H. H. Price, A. J. Ayer`)**: the **Act-Object** doctrine claiming that the **immediate direct objects of conscious sensory awareness** are private, mind-dependent non-physical entities (**Sense-Data**: color-patches, sound-qualia) generated causally inside perceptual organs, from which external physical objects can at best be **inferred or constructed**!',
           layer2_whyItMattersAndAnalogy:
@@ -266,6 +308,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Susanna Siegel (2010): The Content View & Method of Phenomenal Contrast',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Susanna Siegel (2010) Content View का बचाव करती हैं: हर visual experience किसी फोटो या वाक्य की तरह दुनिया के बारे में एक दावा करता है — यानी उसमें Accuracy Conditions होती हैं कि दुनिया कैसी दिख रही है, जो सच भी हो सकती हैं और गलत भी। उनका प्रसिद्ध Pine-Tree उदाहरण देखिए: पहले दिन जंगल में देवदार (pine) के पेड़ सिर्फ हरे धब्बे लगते हैं, पर 30 दिन बाद विशेषज्ञ बनने पर वही रंग-आकार देखते हुए भी अनुभव बिल्कुल बदल जाता है।',
+          simpleDeepHi:
+            'Siegel के इस Method of Phenomenal Contrast से पता चलता है कि जब निचले स्तर के रंग और आकार (low-level properties) वही रहते हैं, फिर भी समग्र अनुभव (phenomenology) बदल जाता है, तो उसका कारण यह है कि हमारी नज़र अब ’यह एक देवदार का पेड़ है’ जैसे High-Level Properties को भी represent करने लगी है। इस तरह Content View बिना sense-data गढ़े अनुभव की समृद्धि को समझाता है।',
           layer1_whatIsIt:
             'In *Chapter 2 ("The Content View")* of *The Contents of Visual Experience* (`2010`), **Susanna Siegel** defends the foundational pillar of **Representationalism (`Intentionalism`)**: **Every visual experience has *Accuracy-Evaluable Representational Content***—meaning your experience represents the physical world as being a certain way (`e.g. "there is a blue sphere ahead"`) and therefore can be **accurate (`veridical`)** OR **inaccurate (`illusory / hallucinatory`)**, just like a map or sentence without needing inner physical sense-data!',
           layer2_whyItMattersAndAnalogy:
@@ -283,6 +329,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Alex Byrne (2009): "Experience and Content" — Defending Representationalism Against Travis & Naïve Realism',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Alex Byrne (2009) Charles Travis की इस मशहूर चुनौती का जवाब देते हैं कि ’इंद्रियाँ चुप रहती हैं (Silence of the Senses)’। Travis कहते हैं कि एक नकली मोम का नींबू (wax lemon) और असली नींबू बिल्कुल एक जैसे दिखते हैं, तो आपकी आँखें भला यह कैसे कह सकती हैं कि ’सामने असली नींबू है’? लेकिन Byrne Müller-Lyer illusion जैसे उदाहरणों से दिखाते हैं कि चाहे हम पैमाने से नापकर जान लें कि दोनों रेखाएँ बराबर हैं, फिर भी हमारी आँखें एक को लंबा ’बताती’ रहती हैं — मतलब आँखों में अपना representational content होता है।',
+          simpleDeepHi:
+            'Byrne दिखाते हैं कि Travis अनुभव के ’साधन’ और उसकी ’सामग्री’ को मिला देते हैं। अगर अनुभव केवल बिना दावे वाली खुली खिड़की होता, तो illusion नाम की कोई चीज़ संवेदी स्तर पर हो ही नहीं सकती थी, सब कुछ सिर्फ गलत judgment होता। मोम के नींबू के केस में भी हमारी नज़र के पास पीले रंग और गोल आकार जैसा low-level chromatic और spatial content बिल्कुल साफ होता है, जो झूठे या सच्चे होने की शर्त रखता है।',
           layer1_whatIsIt:
             'In *"Experience and Content"* (`Philosophical Quarterly 2009, pp. 429–451`), **Alex Byrne** mounts analytic philosophy’s sharpest counter-offensive defending **The Content View (`Representationalism`)** directly against **Charles Travis’s** *"Silence of the Senses"* and **Naïve Realist Relationalism (`John Campbell`)**—arguing that **perceptual illusions, partial correctness, and rational belief-formation force us to grant visual experience truth-evaluable propositional/pictorial Content**!',
           layer2_whyItMattersAndAnalogy:
@@ -387,6 +437,8 @@ const suite: CourseStudySuite = {
         'Examines anti-representationalist **Naïve Realism / Relationalism** via **John Campbell (2002)** (*"The Relational View of Experience"*, *Reference and Consciousness*) and **Harold Langsam (2017)** (*"The Intuitive Case for Naïve Realism"*, *Philosophical Explorations* 20(1): 106–122), alongside **Adverbial Theory** via **William Fish (2021)** (*Philosophy of Perception*, Ch. 4: *"Adverbialism and Qualia Theories"*).',
       simpleIntro:
         'Imagine looking at a bright yellow lemon and being told that the yellowness is merely coded words inside your brain or an inner painted screen. Many philosophers protest that this misses the obvious: the lemon’s own bright skin is literally part of your conscious visual experience! Unit 3 turns to Relational Views (Naïve Realism) and their quirky rivals. John Campbell argues that direct acquaintance with real objects around us makes it possible even to think and talk about them (that cup!). Harold Langsam builds a three-part defense of naïve realism, while William Fish examines two non-relational shortcuts—adverbialism (sensing redly) and qualia—and why they struggle with complex scenes.',
+      simpleIntroHi:
+        'सोचिए आप एक चमकदार पीला नींबू देख रहे हैं और कोई कहे कि वह पीलापन दरअसल आपके दिमाग के अंदर लिखा हुआ कोई कोड या भीतरी पेंटिंग है। कई दार्शनिक इस बात पर भड़क उठते हैं कि यह तो सीधी-सीधी बात को घुमाना हुआ: असली नींबू का वह पीला रंग खुद आपके देखने के अनुभव का सीधा हिस्सा है! Unit 3 में हम Relational Views (Naïve Realism) और उनके अजीब प्रतिद्वंद्वियों को देखते हैं। John Campbell तर्क देते हैं कि बाहर की असली चीज़ों से सीधा जुड़ाव न हो तो हम ’वह कप!’ कहकर उनके बारे में सोच भी नहीं पाएंगे। Harold Langsam naïve realism के पक्ष में तीन मज़बूत स्तंभ खड़े करते हैं, जबकि William Fish Adverbialism और Qualia जैसे विकल्पों की सीमाएँ जांचते हैं।',
       readingGuides: [
         {
           citation: 'John Campbell, The Relational View of Experience (2002)',
@@ -394,6 +446,10 @@ const suite: CourseStudySuite = {
             'Campbell champions a radical return to common sense: when you look at a coffee mug, the mug itself—not an inner copy or description—is literally a building block of your conscious experience. Without that direct, open connection to real objects, we could never even point mentally at things to think about them.',
           deepInsight:
             'Campbell advances the Relational View (Naïve Realism) through an explanatory link between conscious experience and demonstrative reference (knowing which object is meant by that F). Unlike representationalism, which treats conscious experience as sharing a common core with hallucination, Campbell argues only genuine object-involving acquaintance grounds our grasp of truth-evaluable reference.',
+          simpleTakeawayHi:
+            'Campbell आम समझ की तरफ एक दमदार वापसी करते हैं: जब आप किसी कॉफी मग को देखते हैं, तो वह असली मग खुद — न कि उसकी कोई भीतरी कॉपी या विवरण — आपके सचेत अनुभव की एक ईंट होता है। बाहरी चीज़ों से इस सीधे, खुले रिश्ते के बिना हम मानसिक रूप से उनकी तरफ इशारा करके उनके बारे में सोच भी नहीं सकते थे।',
+          deepInsightHi:
+            'Campbell Relational View (Naïve Realism) को conscious experience और demonstrative reference (’वह F’ का मतलब जानना) के बीच एक व्याख्यात्मक कड़ी बनाकर आगे बढ़ाते हैं। Representationalism जहाँ मानता है कि देखने और hallucination के बीच एक common core है, वहीं Campbell तर्क देते हैं कि केवल वास्तविक वस्तु से जुड़ा सीधा परिचय (acquaintance) ही हमारी सच-झूठ बताने वाली सोच और reference को आधार दे सकता है।',
         },
         {
           citation: 'Harold Langsam, The Intuitive Case for Naïve Realism (2017)',
@@ -401,6 +457,10 @@ const suite: CourseStudySuite = {
             'Langsam spells out why naïve realism feels so true to everyday life. When you notice the blue of the ocean, you find the color out in the water—not inside your head—and seeing directly justifies your beliefs without guessing. Accepting that hallucinations are totally different states lets us keep this direct bond during real seeing.',
           deepInsight:
             'Langsam systematizes the positive case for naïve realism across three pillars: phenomenal transparency (introspection reveals external qualities, not inner vehicles), immediate epistemological warrant, and metaphysical disjunctivism. Rejecting the Common Kind assumption allows veridical perception to be constitutively world-involving while leaving hallucinations as mere subjective counterfeits.',
+          simpleTakeawayHi:
+            'Langsam साफ बताते हैं कि naïve realism रोज़मर्रा के जीवन में इतना सच्चा क्यों महसूस होता है। जब आप समंदर का नीला रंग देखते हैं, तो आप उस नीलेपन को बाहर पानी में पाते हैं — अपने सिर के अंदर नहीं — और यह देखना बिना किसी अंदाज़े के आपके विश्वास को सही ठहराता है। Hallucinations को बिल्कुल अलग किस्म की घटना मानकर हम असली देखने का यह सीधा रिश्ता बचा सकते हैं।',
+          deepInsightHi:
+            'Langsam naïve realism के सकारात्मक पक्ष को तीन स्तंभों में व्यवस्थित करते हैं: phenomenal transparency (आत्मनिरीक्षण करने पर भीतरी माध्यम नहीं, बल्कि बाहरी गुण दिखते हैं), सीधा epistemological warrant, और metaphysical disjunctivism। Common Kind धारणा को अस्वीकार करने से सच्चा देखना दुनिया को शामिल करने वाला (world-involving) बना रहता है, जबकि hallucinations केवल व्यक्तिपरक नकल बनकर रह जाते हैं।',
         },
         {
           citation: 'William Fish, Adverbialism and Qualia Theories (Ch. 4, 2021)',
@@ -408,6 +468,10 @@ const suite: CourseStudySuite = {
             'To dodge inventing spooky inner objects like sense-data, adverbialism treats seeing a red circle not as staring at a red mental dot, but as sensing redly and circularly—like dancing gracefully. Yet Fish shows how this clever grammar trick breaks down fast when you try to describe seeing a red square beside a green circle simultaneously.',
           deepInsight:
             'Fish evaluates adverbialism and non-intentional qualia theories as internalist alternatives to sense-data. While adverbial modification dissolves reified mental particulars, it collapses on Frank Jackson’s Many-Property Problem: sensing redly-and-squarely-and-greenly-and-circularly cannot distinguish a red square plus green circle from a green square plus red circle without smuggling structural relations back in.',
+          simpleTakeawayHi:
+            'Sense-data जैसी अजीब भीतरी चीज़ें न माननी पड़ें, इसके लिए Adverbialism कहता है कि लाल गोला देखने का मतलब किसी लाल मानसिक बिंदु को घूरना नहीं, बल्कि ’लाल-ढंग से और गोल-ढंग से अनुभव करना (sensing redly and circularly)’ है — जैसे कोई खूबसूरती से नाचता है। लेकिन Fish दिखाते हैं कि यह चतुर व्याकरण वाली तरकीब तब फेल हो जाती है जब आप एक साथ हरे गोले के बगल में लाल चौकोर को देखते हैं।',
+          deepInsightHi:
+            'Fish adverbialism और non-intentional qualia सिद्धांतों को sense-data के भीतरी (internalist) विकल्पों के रूप में परखते हैं। जहाँ क्रियाविशेषण (adverbial modification) अलग से गढ़ी गई मानसिक वस्तुओं को तो हटा देता है, वहीं यह Frank Jackson की Many-Property Problem पर ढह जाता है: ’redly-and-squarely-and-greenly-and-circularly’ अनुभव करना यह अंतर नहीं बता सकता कि लाल चौकोर के साथ हरा गोला है या हरे चौकोर के साथ लाल गोला।',
         },
       ],
       concepts: [
@@ -415,6 +479,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'John Campbell (2002): The Relational View (`Naïve Realism`) & Conscious Demonstrative Reference',
           tier: 'Basic',
+          simpleBasicsHi:
+            'John Campbell (2002) भाषा और सोच के दर्शन से Representationalism पर बड़ा हमला करते हैं। वे पूछते हैं: आप किसी मेज़ की तरफ देखकर कैसे सोच पाते हैं कि ’वह मेज़ चौकोर है’ (conscious demonstrative reference)? Content View में तो आपके दिमाग में एक फिल्म जैसी तस्वीर घूम रही होती है, भले बाहर कुछ न हो। Campbell कहते हैं कि अगर असली बाहरी मेज़ खुद आपकी चेतना का सीधा हिस्सा (three-place relation) न हो, तो आपको कभी पक्का पता ही नहीं चल पाएगा कि आपका ’वह’ शब्द आखिर दुनिया की किस चीज़ की ओर इशारा कर रहा है।',
+          simpleDeepHi:
+            'Campbell के Relationalism (Naïve Realism) में सच्चे अनुभव और hallucination के बीच कोई एक जैसा भीतरी ढाँचा नहीं होता। जब आप एक असली कॉफी मग देखते हैं, तो वह मग खुद अनुभव के संविधान (constitution) में शामिल होकर हमें demonstrative thought और knowledge of reference देता है — जो किसी भी अंदरूनी representation से मुमकिन नहीं है क्योंकि भीतरी तस्वीर यह तय नहीं कर सकती कि असली संदर्भ बाहर किस वस्तु से जुड़ा है।',
           layer1_whatIsIt:
             'In *"The Relational View of Experience"* (`2002, Ch. 6` of *Reference and Consciousness*), **John Campbell** attacks Representationalism (`Siegel/Byrne`) from an unexpected **Philosophy of Language & Thought** angle: arguing that **you could never even think `"THAT physical cup is chipped"` (`conscious demonstrative reference`) unless conscious experience literally consists in a primitive three-place Acquaintance *Relation* holding directly between you and the physical cup itself (`Naïve Realism`)!**',
           layer2_whyItMattersAndAnalogy:
@@ -432,6 +500,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Harold Langsam (2017): The Intuitive Case for Naïve Realism (`Transparency + Epistemology + Disjunctivism`)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Harold Langsam (2017) तीन आसान और मजबूत कारणों से Naïve Realism को सबसे सहज सिद्धांत बताते हैं: पहला Transparency — जब आप टमाटर का लाल रंग देखते हैं, तो वह लालिमा बाहर टमाटर पर महसूस होती है, दिमाग के अंदर नहीं। दूसरा Epistemology — देखना हमें बाहर की चीज़ों का सीधा प्रमाण देता है। तीसरा Disjunctivism — अगर दो चीज़ें एक जैसी दिखती हैं, तब भी असली देखना और नकली hallucination अंदर से दो अलग घटनाएँ हैं।',
+          simpleDeepHi:
+            'Langsam की खास चाल Unit 2 के Intentionalists (Siegel और Byrne) के खिलाफ है: वे कहते हैं कि सिर्फ ’content’ की बात करके Intentionalists भी Common Kind फंदे में फँस जाते हैं — क्योंकि उनके अनुसार भी दिमाग को एक vat (जार) में रखकर बिल्कुल वही अनुभव पैदा किया जा सकता है! जबकि Naïve Realism कहता है कि दिमाग केवल अनुभव का कारण (causal condition) है, पर असली अनुभव के बनने (constitutive nature) में बाहर की दुनिया खुद शामिल होती है।',
           layer1_whatIsIt:
             'In *"The Intuitive Case for Naïve Realism"* (`Philosophical Explorations 2017, pp. 106–122`), **Harold Langsam** rebuilds Naïve Realism cleanly from everyday pre-theoretical intuition—arguing that **Common-Factor theories (`Sense-Data AND Intentionalism!`) secretly alienate us from genuine external truth**, whereas **Naïve Realism + Epistemic Disjunctivism** honors both **Phenomenal Transparency** (`revealing physical surfaces directly`) and **Unmediated Empirical Justification**!',
           layer2_whyItMattersAndAnalogy:
@@ -449,6 +521,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'William Fish (2021): Adverbialism, Qualia & Frank Jackson’s Many-Property Problem',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'William Fish (2021, Ch. 4) दिखाते हैं कि Chisholm और Ducasse जैसे thinkers ने Sense-Data से बचने के लिए Adverbialism कैसे बनाया: जैसे ’दर्द महसूस करना’ का मतलब यह नहीं कि हवा में ’दर्द’ नाम की कोई मूर्ति तैर रही है — बल्कि बस आपके महसूस करने का तरीका ’दर्दभरा’ है। वैसे ही ’लाल चौकोर देखना’ असल में कोई लाल चीज़ देखना नहीं, बल्कि ’लाल-और-चौकोर ढंग से देखना’ (sensing redly and squarely) है।',
+          simpleDeepHi:
+            'लेकिन Frank Jackson की Many-Property Problem ने Adverbialism को धराशायी कर दिया: मान लीजिए आप एक ही समय में एक ’लाल चौकोर और हरा गोला’ देखते हैं, और दूसरी बार ’हरा चौकोर और लाल गोला’ देखते हैं। Adverbialism में दोनों का विवरण एक ही निकलेगा (’redly, squarely, greenly, circularly’)! इसके अलावा यह Transparency के भी खिलाफ जाता है, क्योंकि लाल रंग हमें बाहर किसी चीज़ का गुण दिखता है, न कि हमारे खुद के देखने का कोई तरीका।',
           layer1_whatIsIt:
             'In *Chapter 4 ("Adverbialism and Qualia Theories")* of *Philosophy of Perception* (`2021`), **William Fish** examines **Adverbial Theory (`Roderick Chisholm, Curt Ducasse, Wilfrid Sellars`)**—an ingenious **anti-object strategy** avoiding non-physical Sense-Data cleanly by converting **Nouns (`"I sense a red sense-datum"`)** into **Adverbs modifying the verb of sensing (`"I sense redly"`)**, just as `"waltzing a waltz"` means `"dancing in a waltzing manner"` with NO separate spooky object `"a waltz"`!',
           layer2_whyItMattersAndAnalogy:
@@ -553,6 +629,8 @@ const suite: CourseStudySuite = {
         'Explores contemporary empirical–philosophical frontiers via **Anders Nes, Kristoffer Sundberg & Sebastian Watzl (2021)** (*"The Perception/Cognition Distinction"*, *Inquiry* 66(2): 165–195) and **Casey O’Callaghan (2017)** (*"Enhancement Through Coordination"*, *Current Controversies in Philosophy of Perception*, pp. 109–120).',
       simpleIntro:
         'Walk past a bakery, smell warm bread, hear a kettle whistle, and see golden loaves through the glass—everything fuses seamlessly into one rich moment, and you immediately think, fresh sourdough! This closing unit asks two cutting-edge questions at the edge of philosophy and cognitive science. First, where does automatic sensory perception stop and conscious thinking (cognition) begin—for instance, why do two lines in an optical illusion still look unequal even after a ruler proves they match? Second, Casey O’Callaghan challenges textbooks that treat sight, hearing, and touch as five separate tunnels, showing how our senses constantly team up to reveal things—like flavor or speech—that no single sense could grasp alone.',
+      simpleIntroHi:
+        'किसी बेकरी के पास से गुज़रते हुए ताज़ी ब्रेड की खुशबू, केतली की सीटी और कांच के पीछे सुनहरे पाव का दिखना — सब कुछ एक ही पल में घुलमिल जाता है और आप तुरंत सोचते हैं, ’ताज़ा sourdough!’ इस आखिरी unit में दर्शन और cognitive science के दो सबसे ताज़ा सवाल आते हैं। पहला: अपने आप होने वाला संवेदी देखना (Perception) कहाँ खत्म होता है और सचेत सोचना (Cognition) कहाँ शुरू होता है — जैसे नाप लेने के बाद भी भ्रम में दोनों रेखाएँ बराबर क्यों नहीं दिखतीं? दूसरा: Casey O’Callaghan उन पुरानी किताबों को चुनौती देते हैं जो पाँचों इंद्रियों को अलग-अलग सुरंगें मानती हैं, और दिखाते हैं कि हमारी इंद्रियाँ मिलकर स्वाद या बातचीत जैसी चीज़ें पकड़ती हैं जो कोई एक इंद्री अकेले नहीं समझ सकती।',
       readingGuides: [
         {
           citation: 'Anders Nes and Kristoffer Sundberg (Part 1: Nes, Sundberg & Watzl 2021)',
@@ -560,6 +638,10 @@ const suite: CourseStudySuite = {
             'Every day we switch effortlessly from seeing shapes to judging what they mean, yet scientists still argue fiercely over whether there is a sharp border between perception and thought. This opening author line introduces the core challenge: how do we separate raw sensory intake from beliefs and reasoning without drawing an arbitrary line?',
           deepInsight:
             'Opening the collaborative inquiry by Nes, Sundberg, and Watzl (2021), this part sets up the architectural problem in philosophy of mind and cognitive science: whether perception and cognition constitute distinct natural kinds with sharp functional boundaries or lie along a continuous predictive spectrum.',
+          simpleTakeawayHi:
+            'हर रोज़ हम बिना सोचे चीज़ें देखने से लेकर उनका मतलब निकालने तक फिसलते रहते हैं, फिर भी वैज्ञानिक इस बात पर बहस करते हैं कि क्या Perception और Thought के बीच कोई पक्की दीवार है। यह शुरुआती हिस्सा मुख्य चुनौती रखता है: बिना मनमानी लकीर खींचे हम कच्चे संवेदी अनुभव को अपने विश्वासों और तर्क से कैसे अलग करें?',
+          deepInsightHi:
+            'Nes, Sundberg और Watzl (2021) के साझा शोध की शुरुआत करते हुए, यह भाग philosophy of mind और cognitive science की बुनियादी architectural समस्या को रखता है: क्या perception और cognition अलग-अलग प्राकृतिक श्रेणियाँ (distinct natural kinds) हैं जिनकी फंक्शनल सीमाएँ पक्की हैं, या फिर दोनों एक निरंतर predictive spectrum पर फैले हुए हैं।',
         },
         {
           citation: 'Kristoffer Sundberg and Sebastian Watzl (Part 2: Encapsulation & Cognitive Penetration)',
@@ -567,6 +649,10 @@ const suite: CourseStudySuite = {
             'Even when you measure two lines in an illusion and know with 100% certainty they are equal, your eyes stubbornly keep seeing one as longer. That stubbornness suggests perception runs largely on autopilot—encapsulated away from what you consciously believe or wish.',
           deepInsight:
             'Continuing Nes, Sundberg, and Watzl’s framework, this strand examines informational encapsulation and cognitive penetration (Fodorian modularity): testing whether beliefs, expectations, or desires can directly reshape early sensory processing, or whether top-down influences operate only via pre-perceptual attention and post-perceptual judgment.',
+          simpleTakeawayHi:
+            'भले ही आप किसी भ्रम की दो रेखाओं को नाप लें और 100% पक्के हों कि वे बराबर हैं, आपकी आँखें ज़िद से एक को लंबा ही देखती रहती हैं। यह ज़िद बताती है कि देखना काफी हद तक autopilot (encapsulated) पर चलता है — और आप जो जानते या चाहते हैं, उससे आसानी से बदलता नहीं है।',
+          deepInsightHi:
+            'Nes, Sundberg और Watzl के ढाँचे को आगे बढ़ाते हुए यह हिस्सा informational encapsulation और cognitive penetration (Fodorian modularity) को परखता है: यानी क्या हमारे विश्वास, उम्मीदें या इच्छाएँ शुरुआती संवेदी प्रोसेसिंग को सीधे बदल सकती हैं, या फिर top-down असर सिर्फ देखने से पहले के ध्यान (attention) और देखने के बाद के फैसले (judgment) तक सीमित रहते हैं।',
         },
         {
           citation: 'Sebastian Watzl (Part 3: Iconic Format & Stimulus Dependence)',
@@ -574,6 +660,10 @@ const suite: CourseStudySuite = {
             'Another big clue separating seeing from thinking is how they store information. Thought works like a sentence—combining separate words like cat and mat—whereas perception works more like a continuous photograph tied closely to whatever object is right in front of you right now.',
           deepInsight:
             'This component of Nes, Sundberg, and Watzl’s taxonomy contrasts representational format (analog, iconic, non-conceptual perceptual maps versus discrete, propositional conceptual structure) alongside stimulus-dependence, showing why sensory experiences normally track ongoing environmental stimulation while thoughts roam freely across memories, hypotheses, and abstract possibilities.',
+          simpleTakeawayHi:
+            'देखने और सोचने को अलग करने वाला एक और बड़ा सुराग है कि वे जानकारी को किस रूप में रखते हैं। सोचना एक वाक्य की तरह काम करता है — ’बिल्ली’ और ’चटाई’ जैसे अलग शब्दों को जोड़कर — जबकि देखना एक लगातार चलती हुई तस्वीर (photograph) की तरह होता है जो ठीक इस वक्त आपके सामने मौजूद चीज़ से बँधा रहता है।',
+          deepInsightHi:
+            'इस वर्ग में representational format (यानी analog, iconic, non-conceptual perceptual नक्शों बनाम discrete, propositional conceptual संरचना) के साथ-साथ stimulus-dependence की तुलना की जाती है। इससे पता चलता है कि संवेदी अनुभव सामान्यतः सामने हो रही उत्तेजनाओं से बँधे रहते हैं, जबकि विचार यादों, अनुमानों और अमूर्त संभावनाओं में आज़ाद घूम सकते हैं।',
         },
         {
           citation: 'Nes, Sundberg & Watzl, The Perception/Cognition Distinction (Inquiry 66(2), 2021)',
@@ -581,6 +671,10 @@ const suite: CourseStudySuite = {
             'Pulling all those clues together, Nes, Sundberg, and Watzl argue that no single magic test cleanly divides seeing from thinking. Instead, perception and cognition differ across a cluster of features—stubborn autopilot habits, picture-like formats, and direct ties to sensory organs—that usually travel together.',
           deepInsight:
             'In their full 2021 synthesis, Nes, Sundberg, and Watzl reject both simplistic single-criterion dividers and radical skepticism about the border. They defend a multi-dimensional cluster account uniting encapsulation, iconic format, phenomenology, and stimulus-control, reframing cognitive-penetration disputes as empirical inquiries into how these dimensions dissociate.',
+          simpleTakeawayHi:
+            'इन सभी सुरागों को जोड़ते हुए Nes, Sundberg और Watzl कहते हैं कि कोई एक जादुई कसौटी देखने और सोचने को साफ-साफ नहीं बाँटती। इसके बजाय Perception और Cognition कई लक्षणों के एक समूह (cluster) से अलग होते हैं — जैसे ज़िद्दी autopilot आदतें, तस्वीर जैसा रूप और इंद्रियों से सीधा जुड़ाव — जो अक्सर साथ चलते हैं।',
+          deepInsightHi:
+            'अपने पूरे 2021 संश्लेषण में Nes, Sundberg और Watzl किसी एक कसौटी वाले आसान विभाजन और इस भेद को पूरी तरह खारिज करने वाले संदेहवाद — दोनों को नकारते हैं। वे encapsulation, iconic format, phenomenology और stimulus-control को जोड़ने वाला एक multi-dimensional cluster account देते हैं, जो cognitive penetration के विवादों को empirical जांच का विषय बना देता है।',
         },
         {
           citation: 'Casey O’Callaghan, Enhancement Through Coordination (2017)',
@@ -588,6 +682,10 @@ const suite: CourseStudySuite = {
             'Traditional philosophy studied vision almost exclusively, treating hearing, touch, smell, and taste as isolated islands. O’Callaghan shows this misses how our senses actually work: watching a speaker’s lips sharpens what you hear in a noisy café, and tasting chocolate combines smell, texture, and temperature into richer awareness.',
           deepInsight:
             'O’Callaghan champions multimodalism against unimodal atomism, demonstrating how cross-modal interactions (such as the McGurk effect, ventriloquism, and flavor perception) yield genuine epistemic and phenomenological enhancement through coordination. By binding shared spatial-temporal features across modalities, integrated perception unlocks properties and reliability inaccessible to any solitary sense.',
+          simpleTakeawayHi:
+            'पारंपरिक दर्शन ने लगभग सिर्फ देखने पर ही ध्यान दिया और सुनने, छूने, सूँघने व चखने को अलग-अलग द्वीप मान लिया। O’Callaghan दिखाते हैं कि यह बात हमारी इंद्रियों के असली कामकाज से चूक जाती है: शोरगुल वाले कैफे में किसी के होंठ हिलते देखने से सुनना भी तेज़ हो जाता है, और चॉकलेट का स्वाद खुशबू, बनावट और तापमान सब के जुड़ने से बनता है।',
+          deepInsightHi:
+            'O’Callaghan एकांगी unimodal atomism के खिलाफ multimodalism की वकालत करते हैं और दिखाते हैं कि cross-modal तालमेल (जैसे McGurk effect, ventriloquism और flavor perception) समन्वय के ज़रिए वास्तविक epistemic और phenomenological बढ़त (enhancement) देते हैं। समय और स्थान के साझा गुणों को जोड़कर मिली-जुली इंद्रियाँ उन पहलुओं को पकड़ लेती हैं जो किसी एक इंद्री की पहुँच से बाहर हैं।',
         },
       ],
       concepts: [
@@ -595,6 +693,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Nes, Sundberg & Watzl (2021): The Perception / Cognition Distinction (`Encapsulation, Format & Stimulus`)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Nes, Sundberg & Watzl (2021) समझाते हैं कि Perception (देखना) और Cognition (सोचना) के बीच कोई एक अकेली दीवार नहीं है, बल्कि तीन बड़े फर्क साथ चलते हैं। पहला है Encapsulation: पैमाने से नापने के बाद भी Müller-Lyer की रेखाएँ अलग दिखती रहती हैं, यानी हमारा ज्ञान आँखों को आसानी से नहीं बदल पाता। दूसरा है Format: सोचना शब्दों/वाक्यों की तरह चलता है, जबकि देखना एक तस्वीर (Iconic) जैसा है। तीसरा है Stimulus-dependence: देखना सामने की चीज़ से बँधा है, जबकि सोचना कहीं भी जा सकता है।',
+          simpleDeepHi:
+            'Cognitive Penetration पर बहस में Firestone और Scholl चेतावनी देते हैं कि जिसे लोग अक्सर ’ज्ञान से देखने का बदलना’ समझ लेते हैं, वह कई बार सिर्फ पहले से ध्यान (attention) भटकने या बाद के judgment की गलती होती है। इसलिए Nes और साथी इन तीनों आयामों का एक multi-dimensional cluster model देते हैं, जिससे समझा जा सके कि कुछ मामलों में ये लक्षण आपस में अलग (dissociate) कैसे हो सकते हैं।',
           layer1_whatIsIt:
             'In *"The Perception/Cognition Distinction"* (`Inquiry 2021, pp. 165–195`), **Anders Nes, Kristoffer Sundberg & Sebastian Watzl** systematically map philosophy and cognitive science’s fierce boundary dispute: **Is there a sharp architectural wall dividing early `Perception` (`seeing shapes/colors`) from higher `Cognition` (`believing, expecting, reasoning`)—and if so, WHICH exact hallmark separates them cleanly (`Informational Encapsulation / Penetrability`, `Iconic vs. Propositional Format`, or `Stimulus Dependence`)?**',
           layer2_whyItMattersAndAnalogy:
@@ -612,6 +714,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Casey O’Callaghan (2017): Multimodal Perception & "Enhancement Through Coordination"',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Casey O’Callaghan (2017) Aristotle और Locke की इस पुरानी सोच को तोड़ते हैं कि हमारी पाँच इंद्रियाँ पाँच अलग-अलग बंद डिब्बों में काम करती हैं। शोर भरे कैफे में जब आप दोस्त के हिलते होंठ देखते हैं, तो उसकी आवाज़ अचानक साफ सुनाई देने लगती है; इसी तरह McGurk effect में आँखें और कान मिलकर एक नई आवाज़ बनाते हैं, और भोजन का स्वाद जीभ, नाक की खुशबू और स्पर्श सबके मेल से बनता है।',
+          simpleDeepHi:
+            'पारंपरिक सिद्धांत McGurk या Ventriloquist (पुतले के मुँह से आवाज़ आती लगना) जैसे प्रभावों को सिर्फ एक इंद्री की दूसरी में दखलअंदाज़ी या गलती मानते थे। इसके उलट O’Callaghan साबित करते हैं कि अलग-अलग इंद्रियों के बीच यह तालमेल — जिसे वे Enhancement Through Coordination कहते हैं — असल में हमारी समझ की सटीकता बढ़ाता है और हमें ’multimodal events’ (जैसे बोलना या स्वाद) को बेहतर पहचानने की ताकत देता है।',
           layer1_whatIsIt:
             'In *"Enhancement Through Coordination"* (`2017, pp. 109–120`), **Casey O’Callaghan** overthrows philosophy’s ancient **Five-Senses Silo Dogma (`Aristotle/Locke treating sight, hearing, touch as isolated independent channels`)**: proving instead that real human and animal perception is **fundamentally Multimodal**—where continuous **cross-modal coordination (`binding vision, audition, touch, proprioception`) systematically *enhances* perceptual accuracy, sensitivity, and object-tracking far beyond any single sense working alone**!',
           layer2_whyItMattersAndAnalogy:
@@ -629,6 +735,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'From Siloed Sense-Data to Embedded Multimodal & Cognitive Boundaries (DSE 12 Synthesis)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'पूरे DSE 12 कोर्स को साथ रखकर देखें तो Unit 4 की वैज्ञानिक खोजें Unit 2 और 3 के पुराने सिद्धांतों की बड़ी परीक्षा लेती हैं। उदाहरण के लिए, जब देखना, सुनना और छूना मिलकर एक ही ’स्वाद’ या ’बातचीत’ का अनुभव रचते हैं (O’Callaghan), तो पुराने Sense-Datum और साधारण Adverbialism की टुकड़ों वाली तस्वीर — जहाँ हर इंद्री का अपना अलग पैच होता है — काम नहीं करती।',
+          simpleDeepHi:
+            'इस तरह अंत में तीन बड़े निष्कर्ष निकलते हैं: (1) अनुभव की दुनियादारी (Openness और Reference) को Naïve Realism अच्छे से बचाता है, जबकि Rich Content और illusions को Representationalism साफ समझाता है; (2) O’Callaghan की Multimodality इंद्रियों के पुराने अलगाव को खत्म करती है; और (3) Nes व साथियों का Perception/Cognition का भेद यह दिखाता है कि कैसे इंद्रियों की Iconic और Stimulus-बँधी पकड़ बाहरी दुनिया से हमारे भरोसेमंद जुड़ाव को बनाए रखती है।',
           layer1_whatIsIt:
             'Closing **DSE 12** across Units 1–4 reveals how contemporary empirical discoveries (**Nes, Sundberg & Watzl 2021; O’Callaghan 2017**) force dramatic revisions right inside classic Unit 1–3 theories (**Sense-Data, Intentionalism, Adverbialism, Naïve Realism**): showing perception is neither passive isolated private **Sense-Datum snapshots (`Snowdon`)** nor hermetically sealed single-channel pixel screens—yet forcing **Naïve Realists (`Campbell/Langsam`)** and **Intentionalists (`Siegel/Byrne`)** alike to accommodate **top-down predictive expectations** and **cross-modal illusions**!',
           layer2_whyItMattersAndAnalogy:

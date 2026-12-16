@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Imagine deciding not to believe anything merely because a textbook or tradition told you so—starting only from what your own mind can verify. That bold reset launched Modern Western Philosophy across the seventeenth and eighteenth centuries. This course follows four giants who remade how we understand knowledge and reality. First, René Descartes doubts dreams, senses, and even math until he hits one unshakable truth: I think, therefore I am. Next, empiricists John Locke and David Hume insist all ideas come from experience, and Hume famously asks what guarantees the sun will rise tomorrow. Third, Gottfried Wilhelm Leibniz pictures a cosmos of tiny, windowless conscious mirrors harmonized by God. Finally, Immanuel Kant fuses reason and experience, arguing our minds actively supply space, time, and cause to every experience.',
+    simpleOverviewHi:
+      'सोचिए कि एक दिन आप तय कर लें कि आप सिर्फ इस वजह से किसी बात को सच नहीं मानेंगे कि किताब, समाज या परंपरा ने ऐसा कहा है—आप सिर्फ उसी को मानेंगे जिसे आपका खुद का दिमाग पक्का साबित कर सके। इसी हिम्मत से 17वीं–18वीं सदी में **Modern Western Philosophy** की शुरुआत हुई। इस course में हम चार बड़े विचारकों की यात्रा करते हैं: पहले **René Descartes**, जो सपनों, इंद्रियों और गणित तक पर शक करके एक अडिग सच खोजते हैं—’मैं सोचता हूँ, इसलिए मैं हूँ’; फिर **John Locke** और **David Hume**, जो कहते हैं कि सारा ज्ञान अनुभव से आता है और Hume पूछते हैं कि कल सूरज निकलेगा इसकी पक्की गारंटी क्या है; तीसरे **Gottfried Wilhelm Leibniz**, जो दुनिया को *Monads* नाम के छोटे, खिड़की-रहित जागरूक शीशों का ईश्वर-रचित तालमेल मानते हैं; और आखिर में **Immanuel Kant**, जो बताते हैं कि हमारा दिमाग ही हर अनुभव को Space, Time और Cause का ढाँचा देता है।',
     whatIsIt:
       'What is Modern Western Philosophy? Between the seventeenth and eighteenth centuries, European philosophy broke decisively with medieval appeal to institutional authority and Scholastic dogma, relocating the foundation of truth inside the knowing human subject. Rather than asking passively what the cosmos is like, modern philosophers asked a prior, sharper question: *By what right do our minds claim to know reality at all—and how much comes from pure reason versus sensory experience?* This paper stages that epoch-making drama across four movements: René Descartes’s hyperbolic doubt and discovery of the thinking self (*Meditationes*); John Locke’s empiricist demolition of innate principles alongside David Hume’s relentless exposure of induction, belief, and causality (*Essay* & *Enquiry*); G. W. Leibniz’s rationalist metaphysics of windowless, perceiving monads and pre-established harmony (*Monadology*); and Immanuel Kant’s Copernican synthesis demonstrating how empirical intuition and *a priori* concepts combine to make objective science possible while closing off transcendent speculation (*Critique of Pure Reason*).',
     whyItMatters:
@@ -61,6 +63,8 @@ const suite: CourseStudySuite = {
         'Grounded in René Descartes’s *Meditations on First Philosophy* (Meditations 1 and 2, translated by John Cottingham) alongside Bernard Williams’s *Introduction*, this unit charts the birth of modern epistemology: the strategy of methodical doubt (*Meditation 1*), the three escalating sceptical arguments (Sense-Deception, Dream, and Evil Demon), the discovery of *"I am, I exist"* and the nature of *res cogitans* (*Meditation 2*), the Wax Argument’s proof of pure mental scrutiny (*solius mentis inspectio*), and the distinction between sensory appearance and intellectual judgment.',
       simpleIntro:
         'Have you ever woken up from a vivid dream and needed a few seconds to check whether you are really awake? René Descartes pushed that everyday moment all the way to its limit: if dreams can fool my senses completely, what if nothing I see—not even my own hands—is trustworthy right now? In this unit, we follow Descartes’ dramatic experiment in Meditations 1 and 2. By tearing down shaky beliefs like a builder checking a house’s foundation, he discovers one certainty no trickster demon can shake—that while he doubts, a thinking self undeniably exists—and tests a melting piece of wax to prove the mind understands things deeper than the eyes alone.',
+      simpleIntroHi:
+        'क्या कभी ऐसा हुआ है कि आप किसी बेहद असली लगने वाले सपने से जागें और कुछ सेकंड तक आपको खुद परखना पड़े कि आप वाकई जाग चुके हैं? **René Descartes** ने इसी आम अनुभव को आखिरी हद तक खींचा: अगर सपने हमारी इंद्रियों को पूरा धोखा दे सकते हैं, तो क्या भरोसा कि अभी मेरे सामने जो हाथ दिख रहे हैं वे भी सच हैं? इस unit में हम *Meditations 1 और 2* पढ़ते हैं, जहाँ Descartes शक के ज़रिए पुराने कमज़ोर विश्वासों को गिराकर एक ऐसी चट्टान खोजते हैं जिसे कोई छलिया शैतान (*Evil Demon*) भी न हिला सके—यानी सोचते हुए ’मैं’ (*Res Cogitans*) का अस्तित्व—और पिघलते मोम (*Wax Argument*) से दिखाते हैं कि असली समझ आँखों से नहीं, दिमाग से आती है।',
       readingGuides: [
         {
           citation: 'Descartes, R. (1996). Meditations 1 and 2 (Cottingham tr.).',
@@ -68,6 +72,10 @@ const suite: CourseStudySuite = {
             'Descartes uses three escalating doubts—optical illusions, lifelike dreams, and an imaginary evil demon—to sweep away every uncertain belief. Yet one truth bounces back every time: to be tricked, I must exist and be thinking! Then, watching solid scented wax melt into liquid, he shows it is our mind’s judgment, not mere eyesight, that grasps it as the same wax.',
           deepInsight:
             'Descartes deploys methodological skepticism asymmetrically to topple Aristotelian sense-empiricism from its foundations. In Meditation 2, the cogito functions not as a syllogism but as an immediate performative certainty establishing the mind as res cogitans—better known than body—while the Wax Argument separates sensory perception from intellectual inspection (inspectio mentis).',
+          simpleTakeawayHi:
+            'Descartes शक की तीन बढ़ती हुई लहरों—इंद्रियों के धोखे, जीवंत सपनों और एक कल्पना किए हुए छलिया दानव—से हर कच्ची मान्यता को साफ कर देते हैं। लेकिन एक सच हर बार वापस लौट आता है: अगर मुझे धोखा दिया जा रहा है, तो धोखा खाने और सोचने के लिए ’मेरा’ होना ज़रूरी है! फिर वे पिघलते हुए मोम को देखकर दिखाते हैं कि बदली हुई शक्ल और खुशबू के बावजूद उसे वही मोम हमारी आँखें नहीं, बल्कि दिमाग का निर्णय पहचानता है।',
+          deepInsightHi:
+            'Descartes **methodological skepticism** को एक हथियार की तरह इस्तेमाल करके पुराने Aristotelian sense-empiricism की नींव ढहाते हैं। *Meditation 2* में **cogito** कोई औपचारिक तर्क नहीं, बल्कि एक तात्कालिक performative certainty है जो मन को **res cogitans** (शरीर से बेहतर जाना हुआ) सिद्ध करती है; वहीं **Wax Argument** इंद्रिय-अनुभव और **inspectio mentis** (मन की जांच) के बीच साफ लकीर खींचता है।',
         },
         {
           citation: 'Williams, B. — Introduction to Descartes’ Meditations.',
@@ -75,6 +83,10 @@ const suite: CourseStudySuite = {
             'Bernard Williams helps first-time readers see why Descartes is not playing silly parlor games with doubt. Doubting is Descartes’ careful lab filter—separating shaky opinions from rock-solid foundations for new science—while also pointing out quiet snags, such as whether Descartes assumes too quickly that thinking proves a separate I.',
           deepInsight:
             'Williams clarifies Descartes’ method of doubt as a search for foundational epistemic certainty compatible with mathematical physics, while probing classic vulnerabilities: the tension between psychological indubitability and objective truth, and Lichtenberg’s objection that I think illicitly smuggles in a substantial ego.',
+          simpleTakeawayHi:
+            'Bernard Williams नए पाठकों को समझाते हैं कि Descartes कोई मज़ाक या बेकार का शक नहीं कर रहे थे। यह शक विज्ञान के लिए पक्की ज़मीन तलाशने का एक प्रयोगशाला फ़िल्टर था। साथ ही Williams कुछ बारीक कमज़ोरियों की तरफ भी इशारा करते हैं—जैसे क्या ’सोच चल रही है’ से तुरंत एक स्थायी ’मैं’ साबित करना जल्दबाज़ी तो नहीं है?',
+          deepInsightHi:
+            'Williams Descartes की **method of doubt** को गणितीय भौतिकी के लिए एक अटल आधार खोजने की ’Pure Enquiry’ के रूप में रखते हैं। वे इसके दो अहम तनाव भी उजागर करते हैं: व्यक्तिगत रूप से शक न कर पाने (psychological indubitability) और वस्तुनिष्ठ सच के बीच की दूरी, तथा Lichtenberg की यह आपत्ति कि ’मैं सोचता हूँ’ बिना सबूत के एक स्थायी *substantial ego* को चुपचाप मान लेता है।',
         },
       ],
       concepts: [
@@ -82,6 +94,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Methodological Doubt and the Strategy of Demolishing Foundations',
           tier: 'Basic',
+          simpleBasicsHi:
+            '**Methodological Doubt** का मतलब है जब तक कोई बात 100% पक्की न लगे, उसे फिलहाल झूठा मान लेना—यह इसलिए नहीं कि Descartes निराशावादी हैं, बल्कि ताकि एक अडिग आधार (**Fundamentum**) मिल सके। जैसे सेब की टोकरी में सड़े सेब ढूँढने के बजाय आप पूरी टोकरी खाली करके सिर्फ बिल्कुल सही सेब वापस रखते हैं, वैसे ही Descartes हर उस बुनियाद को हटाते हैं जिसमें ज़रा भी शक की गुंजाइश हो।',
+          simpleDeepHi:
+            'Bernard Williams और *Meditation 1* साफ करते हैं कि यह शक रोज़मर्रा के व्यावहारिक जीवन (जहाँ हमें अनुमान से काम चलाना होता है) के लिए नहीं, बल्कि सिर्फ ज्ञान की बुनियाद जाँचने के लिए है। हर एक विचार को अलग-अलग जांचने के बजाय Descartes उनकी जड़ों—यानी इंद्रियों और आधारभूत सिद्धांतों—पर सीधा वार करते हैं ताकि विज्ञान के लिए पक्का आधार बने।',
           layer1_whatIsIt:
             'Methodological doubt is Descartes’s deliberate, disciplined decision in *Meditation 1* to treat any belief that admits the slightest rational ground for doubt as if it were wholly false—not because he genuinely despairs of truth, but in order to strip away shaky opinions and uncover an unshakeable foundation (*fundamentum*) for science.',
           layer2_whyItMattersAndAnalogy:
@@ -99,6 +115,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'The Three Sceptical Arguments: Sense-Deception, Dream, and Evil Demon',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '*Meditation 1* में शक तीन सीढ़ियों से ऊपर चढ़ता है: पहले, **Sense-Deception**—इंद्रियाँ दूर या छोटी चीज़ों में धोखा देती हैं (जैसे दूर से चौकोर मीनार गोल दिखती है), पर पास बैठे शरीर पर शक पागलपन लगता है। फिर आता है **Dream Argument**—सपने भी इतने असली लगते हैं कि जागने और सोने में कोई पक्का फर्क नहीं दिखता। आखिर में **Evil Demon (*Malus Genius*)** की कल्पना आती है, जो शायद `2 + 3 = 5` जैसे गणित में भी हमें भरमा रहा हो!',
+          simpleDeepHi:
+            'इन तीन तर्कों में बहुत सख्त तार्किक चढ़ाव है: इंद्रियों का धोखा सिर्फ दूर की चीज़ें गिराता है; सपना पास की चीज़ों और अपने शरीर तक को संदिग्ध बना देता है (हालांकि गणित के साधारण नियम बचे रहते हैं); और सर्वशक्तिमान *Evil Demon* की कल्पना गणित की सच्चाइयों और बाहरी दुनिया के हर निशान को भी शक के घेरे में ले आती है।',
           layer1_whatIsIt:
             '*Meditation 1* progresses through three increasingly radical sceptical hypotheses: (1) the senses occasionally deceive us about distant or tiny objects; (2) dreaming produces vivid waking-like experiences without any intrinsic mark distinguishing dream from waking; and (3) an all-powerful Deceiving God or *Malus Genius* (Evil Demon) might falsify even basic mathematical truths and external reality altogether.',
           layer2_whyItMattersAndAnalogy:
@@ -116,6 +136,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'The Cogito, Self-Knowledge, and the Nature of Res Cogitans',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '*Meditation 2* के चरम पर Descartes को वह एक सच मिलता है जिसे *Evil Demon* भी नहीं काट सकता: मैं शक कर रहा हूँ, यानी सोच रहा हूँ, और अगर कोई मुझे धोखा भी दे रहा है, तो धोखा खाने के लिए मेरा होना ज़रूरी है! इसलिए ’मैं हूँ, मैं मौजूद हूँ’ (**Ego sum, ego existo**) हर उस पल सच है जब मैं इसे सोचता हूँ। और मैं असल में क्या हूँ? एक **Res Cogitans**—यानी एक सोचने वाली चीज़।',
+          simpleDeepHi:
+            'ध्यान देने की बात है कि *Meditation 2* में मशहूर नारा *’Cogito ergo sum’* सीधे नहीं लिखा, बल्कि इसे एक **performative indubitability** की तरह रखा गया है। साथ ही *Res Cogitans* में सिर्फ सोचना ही नहीं, बल्कि इच्छा करना, कल्पना करना और ’लगना कि मैं देख रहा हूँ’ (*seeming-sensing*) भी शामिल है। यह अध्याय यह तो साबित करता है कि मन शरीर से ज़्यादा आसानी से जाना जाता है, पर मन-शरीर के वास्तविक द्वैत (*real dualism*) की स्थापना आगे जाकर होती है।',
           layer1_whatIsIt:
             'At the climax of *Meditation 2*, Descartes finds the one truth impervious even to the Evil Demon: every attempt to doubt or be deceived presupposes a thinker who thinks. Hence the proposition *"I am, I exist"* is necessarily true whenever conceived or uttered, revealing that in the strict sense I am a *res cogitans*—"a thing that thinks."',
           layer2_whyItMattersAndAnalogy:
@@ -133,6 +157,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c4',
           name: 'The Wax Argument, Intellectual Scrutiny, and Seeing vs. Judging',
           tier: 'Expert',
+          simpleBasicsHi:
+            '*Meditation 2* के अंत में Descartes मधुमक्खी के ताज़ा **मोम (Beeswax)** का उदाहरण लेते हैं। पहले उसमें शहद का स्वाद, फूलों की खुशबू, ठोस आकार और रंग होता है; पर आग के पास जाते ही सब कुछ पिघलकर बदल जाता है। फिर भी हम कहते हैं कि ’यह वही मोम है’। यह बात हमारी आँखों या कल्पना ने नहीं जानी, बल्कि केवल बुद्धि की जांच (**Solius mentis inspectio**) ने पकड़ी—जैसे खिड़की से टोपी और कोट देखकर हम दिमाग से निर्णय लेते हैं कि नीचे इंसान चल रहे हैं।',
+          simpleDeepHi:
+            'मोम का आकार अनगिनत तरीकों से बदल सकता है, इसलिए हमारी कल्पना (*imagination*) उन सभी रूपों को एक साथ चित्रित नहीं कर सकती। इससे सिद्ध होता है कि किसी भौतिक वस्तु की असली प्रकृति (फैलाव और बदलाव की क्षमता) को इंद्रियाँ नहीं बल्कि शुद्ध बुद्धि जानती है। और चूँकि मोम के बारे में हर निर्णय मेरी अपनी सोचने की क्रिया को और स्पष्ट करता है, इसलिए मानव मन शरीर की तुलना में कहीं अधिक निश्चित रूप से जाना जाता है।',
           layer1_whatIsIt:
             'In the closing third of *Meditation 2*, Descartes examines a piece of beeswax melting near a fire to prove that even physical bodies are known clearly and distinctly **not by the senses or the imagination**, but solely by an **inspection of the mind alone** (*solius mentis inspectio*)—establishing that the human mind is far better known than any body.',
           layer2_whyItMattersAndAnalogy:
@@ -252,6 +280,8 @@ const suite: CourseStudySuite = {
         'Grounded in John Locke’s *An Essay Concerning Human Understanding* (Book I, Ch. I, §§1–20 in the DU syllabus numbering, corresponding to "No Innate Principles in the Mind") and David Hume’s *An Enquiry Concerning Human Understanding* (Sections I–V, VII, XII, plus L. A. Selby-Bigge’s *Introduction*), this unit traces classical British Empiricism from Locke’s anti-nativist demolition of innate speculative maxims to Hume’s science of human nature: impressions versus ideas, the Copy Principle, association of ideas, Hume’s Fork, the problem of induction, custom and belief, necessary connection and two definitions of cause, and mitigated Academical scepticism.',
       simpleIntro:
         'Descartes believed humans are born with built-in ideas stamped into the mind before experience begins. John Locke and David Hume strongly disagreed, comparing the newborn mind to blank paper waiting for life’s sights, sounds, and feelings to write on it. In this unit, we watch empiricism unfold from Locke’s commonsense challenge against innate truths to Hume’s dazzling skepticism. Hume traces every complex thought back to vivid sensory impressions, splits all knowledge into abstract relations versus matters of fact, and asks a question that still haunts science: simply because bread nourished you yesterday, what logical guarantee proves it will nourish you tomorrow?',
+      simpleIntroHi:
+        'Descartes मानते थे कि इंसान के मन में जन्म से ही कुछ बुनियादी विचार छपे होते हैं। **John Locke** और **David Hume** ने इसका पुरज़ोर विरोध किया और कहा कि जन्म के समय दिमाग एक खाली कागज़ या *blank cabinet* की तरह होता है, जिस पर अनुभव लिखता है। इस unit में हम **Empiricism** का सफर देखते हैं: Locke पूछते हैं कि अगर विचार जन्मजात हैं, तो छोटे बच्चों को वे क्यों नहीं पता? और फिर Hume हर विचार को सीधे अनुभवों (*Impressions*) से जोड़ते हुए वह मशहूर सवाल पूछते हैं जो आज भी विज्ञान को चुनौती देता है—कल रोटी खाने से पेट भरा था, तो कौन-सा तर्क यह गारंटी देता है कि कल भी रोटी ही पोषण देगी?',
       readingGuides: [
         {
           citation: 'Locke, J. (1997). An Essay Concerning Human Understanding (Book I, Ch. I, §§1–20).',
@@ -259,6 +289,10 @@ const suite: CourseStudySuite = {
             'Locke attacks the claim that everyone is born knowing basic logical rules like whatever is, is. Look at young children or people in varied cultures, he says—they neither think of nor agree on abstract axioms from birth! Instead of secret pre-installed truths, our minds gather ideas naturally through sense experience and reflection.',
           deepInsight:
             'Locke dismantles dispositional rationalist innatism by arguing that an unperceived mental imprint is incoherent (nothing is in the mind of which it is unconscious), while demonstrating that universal assent—even if it existed—could be explained empirically without positing innate principles.',
+          simpleTakeawayHi:
+            'Locke उस दावे पर हमला करते हैं कि हर इंसान ’जो है, वह है’ जैसे तार्किक नियम जन्म से लेकर पैदा होता है। वे कहते हैं कि छोटे बच्चों और अलग-अलग समाजों को देखिए—उन्हें इन अमूर्त नियमों की कोई खबर नहीं होती! दिमाग में कोई छिपी हुई जन्मजात छाप नहीं होती, बल्कि हम इंद्रियों के अनुभव और अपने भीतर झांकने (*reflection*) से धीरे-धीरे सारे विचार सीखते हैं।',
+          deepInsightHi:
+            'Locke तार्किक और बुद्धिवादी **innatism** (यहाँ तक कि dispositional रूप भी) को यह कहकर खारिज करते हैं कि मन में किसी ऐसे विचार का होना असंभव है जिसकी मन को कोई जानकारी न हो। वे यह भी दिखाते हैं कि अगर सर्वसम्मति (*universal assent*) होती भी, तो उसे बिना किसी जन्मजात छाप के अनुभव से आसानी से समझाया जा सकता था।',
         },
         {
           citation: 'Hume, D. (1975). An Enquiry Concerning Human Understanding (§§ I–V, VII, XII).',
@@ -266,6 +300,10 @@ const suite: CourseStudySuite = {
             'Hume turns the spotlight on cause and effect. Watch one billiard ball strike another: you see ball A move, touch, and then ball B roll—you never actually see an invisible force called causation pushing them! Hume concludes that expecting tomorrow to resemble yesterday rests on habit and custom, not airtight logic, leaving us with modest, practical skepticism.',
           deepInsight:
             'Deploying the Copy Principle and Hume’s Fork (relations of ideas vs. matters of fact), Hume exposes the circularity of inductive justification and locates necessity in habitual mental expectation rather than observed objects. Offering two definitions of cause and defending mitigated skepticism, he shifts philosophy toward naturalistic epistemology.',
+          simpleTakeawayHi:
+            'Hume हमारी नज़र **Cause and Effect** (कारण और कार्य) पर टिकाते हैं। जब एक बिलियर्ड बॉल दूसरी से टकराती है, तो आप पहली को चलते, दोनों को छूते और दूसरी को लुढ़कते देखते हैं—लेकिन आपको उनके बीच धक्का देने वाली कोई ’जरूरी ताकत’ कभी दिखाई नहीं देती! Hume नतीजा निकालते हैं कि कल आज जैसा होगा यह उम्मीद तर्क से नहीं, बल्कि हमारी आदत (*Custom / Habit*) से पैदा होती है।',
+          deepInsightHi:
+            '**Copy Principle** और **Hume’s Fork** (*Relations of Ideas* बनाम *Matters of Fact*) का इस्तेमाल करते हुए Hume दिखाते हैं कि **induction** को साबित करने की हर कोशिश गोल-गोल घूमती है (*circular*)। वे *necessary connection* को बाहरी चीज़ों के बजाय हमारे मन की आदी अपेक्षा में खोजते हैं और एक व्यावहारिक **mitigated skepticism** का बचाव करते हैं।',
         },
         {
           citation: 'Selby-Bigge, L. A. — Introduction to Hume’s Enquiry.',
@@ -273,6 +311,10 @@ const suite: CourseStudySuite = {
             'Selby-Bigge serves as an experienced tour guide through Hume’s Enquiry, showing how this tighter later book streamlines the sprawling arguments of Hume’s youthful Treatise and pointing out where Hume shifts between playful skepticism and serious analysis of cause, habit, and belief.',
           deepInsight:
             'Selby-Bigge’s classic introduction maps the structural and rhetorical shifts between Hume’s youthful Treatise of Human Nature and the mature Enquiry. It illuminates both Hume’s sharpened exposition of causation and induction and the enduring interpretive tension between his radical skepticism and constructive psychological naturalism.',
+          simpleTakeawayHi:
+            'L. A. Selby-Bigge की यह भूमिका Hume के *Enquiry* के लिए एक बेहतरीन गाइड का काम करती है। वे दिखाते हैं कि कैसे Hume ने अपनी जवानी की बड़ी और उलझी हुई किताब *Treatise* के विचारों को *Enquiry* में ज़्यादा पैना, छोटा और सीधा बनाया, और कहाँ-कहाँ Hume के संदेह और मानवीय स्वभाव की सहज समझ के बीच रोचक खिंचाव दिखता है।',
+          deepInsightHi:
+            'Selby-Bigge *Treatise of Human Nature* और परिपक्व *Enquiry* के बीच के ढाँचागत बदलावों को स्पष्ट करते हैं। वे Hume के causation और induction वाले सुधरे हुए तर्कों के साथ-साथ उनके तीखे skepticism और रचनात्मक **psychological naturalism** के बीच के स्थायी व्याख्यात्मक तनाव को भी रेखांकित करते हैं।',
         },
       ],
       concepts: [
@@ -280,6 +322,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Locke’s Critique of Innate Principles (Essay Book I, §§1–20)',
           tier: 'Basic',
+          simpleBasicsHi:
+            '*An Essay Concerning Human Understanding* (Book I) में John Locke जन्मजात सिद्धांतों (**Innate Principles**—जैसे ’जो है, वह है’ या ’एक ही चीज़ एक साथ हो और न हो, यह नामुमकिन है’) को नकारते हैं। वे पूछते हैं कि अगर ये सच जन्म से आत्मा पर छपे होते, तो छोटे बच्चों या अनपढ़ लोगों को इनकी खबर क्यों नहीं होती? बिना जागरूकता के मन में किसी विचार का ’छिपा रहना’ बिल्कुल बेतुका है।',
+          simpleDeepHi:
+            'Locke जन्मजातवादियों के इस बचाव को भी तोड़ते हैं कि ’इंसान जब **reason** का इस्तेमाल करता है तब ये नियम समझ आते हैं’—वे कहते हैं कि यही बात तो साबित करती है कि वे जन्मजात नहीं बल्कि बाद में सीखे गए! वास्तव में हम पहले अनुभव से खास चीज़ें (जैसे मीठा और कड़वा एक नहीं हैं) सीखते हैं, और ’जो है वह है’ जैसे अमूर्त सूत्र बहुत बाद में बनते हैं।',
           layer1_whatIsIt:
             'In *An Essay Concerning Human Understanding* (Book I, "No Innate Principles in the Mind," §§1–20), John Locke attacks the rationalist doctrine that the human soul enters the world bearing "primary notions" or innate speculative principles (such as *"Whatsoever is, is"* and *"It is impossible for the same thing to be and not to be"*) natively stamped upon it.',
           layer2_whyItMattersAndAnalogy:
@@ -297,6 +343,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Hume’s Two Species, Impressions vs. Ideas, and the Laws of Association',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Hume मन में चलने वाले हर अनुभव को उनकी ताकत और ताज़गी के आधार पर दो हिस्सों में बाँटते हैं: तेज़ और जीवंत **Impressions** (जैसे अभी आग की गर्मी महसूस करना या गुस्सा आना) और उनकी धुंधली नकल यानी **Ideas** (जैसे उस गर्मी को बाद में याद करना)। हमारे सारे विचार इन्हीं *Impressions* की कॉपी से बनते हैं (**Copy Principle**), और तीन नियमों—**Resemblance**, **Contiguity**, और **Cause/Effect**—से आपस में जुड़ते हैं।',
+          simpleDeepHi:
+            'Hume ’सोने के पहाड़’ जैसी अनदेखी कल्पनाओं को भी *Impressions* (’सोना’ + ’पहाड़’) के जोड़ से समझाते हैं, हालांकि वे ईमानदारी से एक छोटा अपवाद—**Missing Shade of Blue**—भी मानते हैं। इसके साथ वे ’आसान और सुंदर’ दर्शन तथा ’गहरे और सटीक’ (*accurate and abstruse*) दर्शन के बीच फर्क करके इंसानी समझ का वैज्ञानिक नक्शा खींचते हैं।',
           layer1_whatIsIt:
             'In *An Enquiry Concerning Human Understanding* (Sections I–III), David Hume launches a scientific "mental geography" of human nature: dividing all mental perceptions by **force and vivacity** into lively **Impressions** and fainter **Ideas**, anchoring meaningful thought in the **Copy Principle**, and explaining the regular train of thought via three **Principles of Association** (Resemblance, Contiguity, and Cause & Effect).',
           layer2_whyItMattersAndAnalogy:
@@ -314,6 +364,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Hume’s Fork, the Problem of Induction, Custom, and Belief',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Hume ज्ञान को दो हिस्सों में बाँटते हैं (**Hume’s Fork**): पहला **Relations of Ideas** (जैसे गणित और ज्यामिति के नियम, जिन्हें नकारने पर तार्किक विरोधाभास होता है); दूसरा **Matters of Fact** (दुनिया की घटनाएँ—जैसे ’कल सूरज उगेगा’—जिनका उल्टा भी सोचा जा सकता है)। हम अनुमान (**Induction**) लगाते हैं कि कल भी आग जलाएगी, पर इसकी कोई तार्किक गारंटी नहीं; हम सिर्फ आदत (**Custom/Habit**) और गहरे एहसास (**Belief**) से ऐसा मानते हैं।',
+          simpleDeepHi:
+            'अगर कोई कहे कि ’भविष्य अतीत जैसा होगा क्योंकि पहले भी ऐसा ही हुआ है’, तो Hume पकड़ लेते हैं कि आप इसी नियम का सबूत देने के लिए इसी नियम को पहले ही सच मान रहे हैं (**circular reasoning**)! चूँकि कारण और कार्य का कोई तार्किक प्रमाण नहीं मिल सकता, इसलिए प्रकृति की हर व्यावहारिक उम्मीद बुद्धि से नहीं बल्कि मानवीय स्वभाव की **Custom** से चलती है।',
           layer1_whatIsIt:
             'In Sections IV–V of the *Enquiry*, Hume divides all objects of human reason into **Relations of Ideas** (demonstratively certain, opposite implies contradiction) and **Matters of Fact** (contingent, opposite conceivable without contradiction), proving that causal and inductive inferences about matters of fact rest not on rational proof, but on **Custom (Habit)** and an instinctive feeling of **Belief**.',
           layer2_whyItMattersAndAnalogy:
@@ -331,6 +385,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c4',
           name: 'Necessary Connection, Two Definitions of Cause, and Mitigated Scepticism',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Hume पूछते हैं कि ’कारण में जरूरी ताकत’ (**Necessary Connection**) का विचार आखिर कहाँ से आता है? बाहर बिलियर्ड बॉल्स में तो सिर्फ एक के बाद एक टकराना दिखता है, कोई अदृश्य रस्सी नहीं; और अपनी बांह हिलाने की इच्छा में भी हम यह नहीं देखते कि इच्छा मांसपेशी को कैसे चलाती है। असल में बार-बार एक जैसी घटनाएँ (**Constant Conjunction**) देखने पर हमारे मन में एक को देखकर दूसरे की उम्मीद जागती है—यही अंदरूनी एहसास **Necessary Connection** का मूल है।',
+          simpleDeepHi:
+            'इस खोज के आधार पर Hume कारण की **दो परिभाषाएँ** देते हैं: एक **Regularity** (वस्तुओं के लगातार एक साथ घटने) पर, और दूसरी मन के एक विचार से दूसरे पर सहज रूप से फिसल जाने (**Mental Conveyance**) पर। चरम संदेह (*Pyrrhonism*) जीवन को रोक देगा, इसलिए Hume **Academical (Mitigated) Scepticism** अपनाते हैं—जो हमें अपनी सीमाएँ याद दिलाता है पर रोज़मर्रा के काम और विज्ञान को चलने देता है।',
           layer1_whatIsIt:
             'In Sections VII and XII of the *Enquiry*, Hume tracks down the elusive idea of **necessary connection** (power/force) to an internal impression of mental transition produced by constant conjunction, codifies causality in **two distinct definitions**, and resolves extreme doubt into **Academical (Mitigated) Scepticism**.',
           layer2_whyItMattersAndAnalogy:
@@ -446,6 +504,8 @@ const suite: CourseStudySuite = {
         'Grounded strictly in G. W. Leibniz’s *Monadology* (§§1–83, G. H. R. Parkinson edition), this unit develops Leibniz’s rationalist metaphysics of simple substances: why composites require unextended, windowless monads; internal principles of perception and appetition; the Mill Argument against mechanism; bare monads, animal souls, and rational spirits; the Principle of Contradiction and Principle of Sufficient Reason; Truths of Reason versus Truths of Fact; the Identity of Indiscernibles; ideal action/passion and Pre-established Harmony between final and efficient causes; divine natural machines; and Leibniz’s relational view of space.',
       simpleIntro:
         'Think of two perfectly tuned clocks set to the exact same time—every hour they chime together, even though neither clock touches or pushes the other. Gottfried Wilhelm Leibniz used that striking image to explain the whole universe! Convinced that truly fundamental building blocks of reality cannot be sliced into parts, he proposed windowless, mind-like simple substances called monads. In this unit, we explore Leibniz’s shimmering vision: how every monad reflects the entire cosmos from its own unique angle, why everything that happens must have a sufficient reason, and how God harmonized all monads from the very start.',
+      simpleIntroHi:
+        'दो बिल्कुल एक जैसी घड़ियों की कल्पना कीजिए जिन्हें ठीक एक ही समय पर सेट किया गया है—बिना एक-दूसरे को छुए या धक्का दिए दोनों हर घंटे ठीक एक साथ बजती हैं। **Gottfried Wilhelm Leibniz** ने इसी मशहूर तस्वीर से पूरे ब्रह्मांड को समझाया! उनका मानना था कि दुनिया की असली इकाइयों के टुकड़े नहीं हो सकते, इसलिए असली ’अणु’ कोई ठोस कण नहीं बल्कि बिना खिड़की वाली, मन जैसी इकाइयाँ—**Monads**—हैं। इस unit में हम देखते हैं कि हर *Monad* अपने अंदर से पूरे ब्रह्मांड का आईना कैसे बनता है, हर घटना के पीछे एक पक्की वजह (**Principle of Sufficient Reason**) क्यों होनी चाहिए, और ईश्वर ने शुरू से सब में तालमेल (**Pre-established Harmony**) कैसे बैठाया।',
       readingGuides: [
         {
           citation: 'Leibniz, G. W. (1973). Monadology (§§1–83, Parkinson ed.).',
@@ -453,6 +513,10 @@ const suite: CourseStudySuite = {
             'Leibniz argues that ordinary bodies can always be split into smaller bits, so the true atoms of nature must be indivisible, non-physical sparks of perception called monads. Nothing enters or leaves a monad from outside—each unfolds its own movie from within—yet God synced every single one in pre-established harmony so minds and bodies match seamlessly.',
           deepInsight:
             'In Monadology §§1–83, Leibniz grounds metaphysics in two master principles—Contradiction (truths of reasoning) and Sufficient Reason (contingent truths of fact)—leading to the Best of All Possible Worlds. Rejecting Newtonian absolute space and physical influx, he explains apparent interaction through ideal action/passion inside a pre-established harmony of perceiving monads.',
+          simpleTakeawayHi:
+            'Leibniz तर्क देते हैं कि भौतिक चीज़ों को हमेशा और छोटे टुकड़ों में बाँटा जा सकता है, इसलिए प्रकृति के असली तत्व बिना किसी आकार या हिस्से वाले जागरूक बिंदु—**Monads**—होने चाहिए। किसी *Monad* के अंदर बाहर से कुछ आता-जाता नहीं (’इनमें खिड़कियाँ नहीं होतीं’), हर कोई अपनी फिल्म अपने भीतर से चलाता है—पर ईश्वर ने सब को **Pre-established Harmony** में इस तरह मिलाया है कि मन और शरीर बिल्कुल साथ चलते हैं।',
+          deepInsightHi:
+            '*Monadology* (§§1–83) में Leibniz अपनी **Metaphysics** को दो महान सिद्धांतों—**Contradiction** (तर्क के जरूरी सच) और **Sufficient Reason** (संयोग वाले तथ्यों के सच)—पर टिकाते हैं, जो **Best of All Possible Worlds** तक ले जाता है। वे Newton के absolute space और शारीरिक प्रभाव (*influxus physicus*) को खारिज करके परस्पर क्रिया को केवल आदर्श रूप में (*ideal action/passion*) समझाते हैं।',
         },
       ],
       concepts: [
@@ -460,6 +524,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Simple Substances (Monads), Windowlessness, and Internal Principles',
           tier: 'Basic',
+          simpleBasicsHi:
+            '*Monadology* (§§1–18) में **Monad** एक ऐसा सरल तत्व (**Simple Substance**) है जिसका कोई हिस्सा, आकार, फैलाव या विभाजन नहीं हो सकता। Democritus के भौतिक अणुओं को भी मन ही मन आधा काटा जा सकता है, पर सच्चे परमाणु केवल मानसिक ऊर्जा के बिंदु हो सकते हैं। *Monads* में ’कोई खिड़की नहीं होती’—यानी बाहर से कोई चीज़ उनमें धक्का देकर बदलाव नहीं कर सकती; उनके सारे बदलाव भीतर से **Perception** (अंदरूनी झलक) और **Appetition** (एक अवस्था से दूसरी में जाने की चाह) से होते हैं।',
+          simpleDeepHi:
+            'एक *Monad* सिर्फ ईश्वर द्वारा अचानक सृष्टि (*creation*) से बन सकता है और विनाश (*annihilation*) से ही खत्म हो सकता है। Leibniz के मशहूर **Mill Argument (§17)** के मुताबिक अगर आप एक सोचने वाली मशीन को पवनचक्की जितना बड़ा बना दें और उसके अंदर घूमें, तो आपको सिर्फ पुर्ज़े एक-दूसरे को धक्का देते दिखेंगे, कहीं ’Perception’ नहीं दिखेगा—यही साबित करता है कि चेतना यांत्रिक पदार्थ से नहीं निकल सकती।',
           layer1_whatIsIt:
             'In *Monadology* §§1–18, a **monad** (*monas*, "unity") is a **simple substance**—completely devoid of parts, extension, shape, or divisibility. Because monads cannot be altered by external physical impacts (*"Monads have no windows"*), every change within a monad springs from an internal principle comprising **Perception** (representing plurality in unity) and **Appetition** (the internal drive transitioning from one perception to the next).',
           layer2_whyItMattersAndAnalogy:
@@ -477,6 +545,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Hierarchy of Monads, Natural Machines, and Relational Space',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Leibniz सभी *Monads* को तीन स्तरों में रखते हैं: **Bare Monads** (जिनमें सोए हुए जैसी धुंधली चेतना होती है), **Animal Souls** (जिनमें याददाश्त होती है, जैसे कुत्ता डंडा देखकर पहले की पिटाई याद कर लेता है), और **Rational Spirits** (इंसान, जिनमें आत्म-चेतना यानी *Apperception* और शाश्वत सच जानने की शक्ति होती है)। वहीं जीवित शरीर घड़ी जैसी आम मशीन नहीं, बल्कि अनंत स्तरों तक फैली प्राकृतिक मशीनें (**Natural Machines**) हैं।',
+          simpleDeepHi:
+            'तुलना करें तो पीतल की घड़ी तोड़ने पर साधारण पीतल के टुकड़े मिलते हैं, पर तालाब के पानी की एक बूंद में भी सूक्ष्म जीवों की अनंत दुनिया बसी है (*pan-organicism*)। इसी के साथ Leibniz Newton के खाली बर्तन जैसे ’Absolute Space’ को खारिज करके कहते हैं कि **Space** और **Time** अलग चीज़ें नहीं, बल्कि *Monads* और घटनाओं के आपसी क्रम का संबंधपरक (*relational*) ढाँचा हैं।',
           layer1_whatIsIt:
             '*Monadology* §§19–30 and §§61–77 rank monads into three qualitative grades—**bare monads**, **animal souls** (possessing memory), and **rational spirits** (possessing apperception and knowledge of eternal truths)—while explaining physical bodies as infinitely nested **natural machines** (*pan-organicism*) grounded in non-substantival, relational space.',
           layer2_whyItMattersAndAnalogy:
@@ -494,6 +566,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Principle of Contradiction, Sufficient Reason, and the Two Classes of Truth',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Leibniz हमारी पूरी समझ को दो महा-सिद्धांतों पर टिकाते हैं: पहला **Principle of Contradiction**, जो **Truths of Reasoning** (जैसे `2 + 2 = 4`, जिनका उल्टा सोचना असंभव है) को चलाता है। दूसरा **Principle of Sufficient Reason**, जो **Truths of Fact** (दुनिया की वे घटनाएँ जो अलग भी हो सकती थीं—जैसे आज दिल्ली में बारिश होना) पर लागू होता है, यानी बिना पर्याप्त कारण के कुछ भी नहीं होता।',
+          simpleDeepHi:
+            'गणित के सच को सीमित कदमों में `A = A` तक सिद्ध किया जा सकता है; पर किसी एक ठोस घटना के कारणों की सूची अनंत होती है। इसलिए उन सभी संयोगी (*contingent*) तथ्यों का अंतिम पर्याप्त कारण इस दुनिया के बाहर कोई ज़रूरी सत्ता—यानी **God**—ही हो सकता है। §46 में Leibniz Descartes के इस विचार को भी खारिज करते हैं कि शाश्वत सच ईश्वर की मनमानी इच्छा से बने हैं।',
           layer1_whatIsIt:
             'In *Monadology* §§31–48, Leibniz grounds all human reasoning on two supreme logical–metaphysical axioms: the **Principle of Contradiction** (governing necessary **Truths of Reasoning**) and the **Principle of Sufficient Reason** (governing contingent **Truths of Fact**, ultimately requiring a necessary extramundane substance—God—as their final explanation).',
           layer2_whyItMattersAndAnalogy:
@@ -511,6 +587,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c4',
           name: 'Pre-Established Harmony, Ideal Action/Passion, and Living Mirrors',
           tier: 'Expert',
+          simpleBasicsHi:
+            'अगर *Monads* खिड़की-रहित हैं और एक-दूसरे को धक्का नहीं दे सकते, तो जब मैं सुई चुभने पर दर्द महसूस करता हूँ तो यह कैसे होता है? Leibniz इसका उत्तर **Pre-established Harmony** से देते हैं: ईश्वर ने सृष्टि की शुरुआत में ही हर *Monad* को पूरे ब्रह्मांड का एक ’जीवंत आईना’ (**Living Mirror**) बनाया और मन के इरादों तथा शरीर की भौतिक गति को दो पूरी तरह मिलाई हुई घड़ियों की तरह पहले से सेट कर दिया।',
+          simpleDeepHi:
+            'इस प्रणाली में एक *Monad* दूसरे पर केवल **Ideal Action** करता है—जिसके पास ज़्यादा स्पष्ट *Perception* होता है वह कारण (active) कहलाता है और जिसमें धुंधला होता है वह प्रभाव (passive)। इस तरह आत्मा के लक्ष्यों का राज्य (*final causes*) और शरीर के नियमों का राज्य (*efficient causes*) बिना किसी अजीब शारीरिक हस्तक्षेप के साथ-साथ चलते हैं, और Descartes के संवेग संरक्षण वाले नियम की तकनीकी चूक (§80) भी बच जाती है।',
           layer1_whatIsIt:
             'Because windowless monads cannot exchange physical impulses, Leibniz explains apparent causation and mind–body interaction through **Pre-established Harmony** (*Monadology* §§49–60, 78–83): God creates each monad as a self-unfolding **"living mirror of the universe"** from a unique perspective, synchronizing the soul’s kingdom of **final causes** with the body’s kingdom of **efficient causes** like two perfectly matched clocks.',
           layer2_whyItMattersAndAnalogy:
@@ -630,6 +710,8 @@ const suite: CourseStudySuite = {
         'Grounded in Immanuel Kant’s *Critique of Pure Reason* (2nd / B-edition, translated by Norman Kemp Smith): Introduction §§I, IV–VI (pp. 41–43, 49–62), Transcendental Aesthetic §§1–6 (pp. 65–78), Transcendental Deduction of the Pure Concepts of Understanding §§15–22 (pp. 151–162), and On the Schematism of Pure Concepts of Understanding (pp. 180–187). This unit examines Kant’s Critical synthesis of rationalism and empiricism: synthetic *a priori* judgments, Space and Time as pure *a priori* intuitions combining empirical reality with transcendental ideality, the *"I think"* (original synthetic unity of apperception) grounding Categories and objective judgment, and temporal Schemata bridging pure concepts to sensible appearances while restricting knowledge to possible experience.',
       simpleIntro:
         'For two centuries, rationalists like Descartes and Leibniz trusted pure reason while empiricists like Hume insisted only experience counts—until Hume’s doubts about cause and effect nearly wrecked science itself. Immanuel Kant woke up from what he called his dogmatic slumber and proposed a revolutionary compromise, comparing it to Copernicus switching how we picture the sun and earth. Instead of our minds passively copying an outside world, Kant argues our minds actively supply the basic framing—space, time, and organizing rules like cause and effect—that makes any experience possible at all! This unit guides you through the opening architecture of Kant’s masterpiece, the Critique of Pure Reason.',
+      simpleIntroHi:
+        'दो सदियों तक Descartes और Leibniz जैसे बुद्धिवादियों ने शुद्ध तर्क पर भरोसा किया, जबकि Hume जैसे अनुभववादियों ने कहा कि केवल अनुभव ही सच बताता है—जब तक Hume के संदेह ने विज्ञान की नींव ही नहीं हिला दी। **Immanuel Kant** ने अपनी ’गहरी नींद’ से जागकर एक क्रांतिकारी समाधान दिया, जिसे वे Copernicus की क्रांति जैसा बताते हैं: हमारा दिमाग बाहरी दुनिया की नकल नहीं करता, बल्कि खुद **Space**, **Time** और **Cause** जैसे बुनियादी साँचे लेकर चलता है जिनके बिना कोई अनुभव हो ही नहीं सकता! यह unit हमें Kant की महान किताब *Critique of Pure Reason* की मुख्य संरचना समझाती है।',
       readingGuides: [
         {
           citation: 'Kant, I. (1992). Critique of Pure Reason (N. K. Smith tr.).',
@@ -637,6 +719,10 @@ const suite: CourseStudySuite = {
             'Imagine wearing tinted glasses you can never take off: everything you see looks blue not because objects are blue, but because your lenses color your sight. Kant suggests human minds work similarly—we cannot experience anything outside space, time, and cause-and-effect, which explains why math and physics work reliably on every possible experience.',
           deepInsight:
             'Norman Kemp Smith’s classic translation frames Kant’s Copernican Revolution as a synthesis overcoming both dogmatic rationalism and Humean skepticism: distinguishing empirical reality from transcendental ideality, Kant shows how objects of experience must conform to the a priori conditions of human sensibility and understanding.',
+          simpleTakeawayHi:
+            'मान लीजिए आप जन्म से ऐसा नीला चश्मा पहने हैं जिसे कभी उतार नहीं सकते: आपको हर चीज़ नीली इसलिए नहीं दिखती कि चीज़ें नीली हैं, बल्कि आपके लेंस रंग देते हैं। Kant कहते हैं कि हमारा मन भी ठीक ऐसे ही काम करता है—हम Space, Time और Cause-Effect के बाहर कुछ देख ही नहीं सकते, इसीलिए गणित और विज्ञान हमारे हर अनुभव पर पक्के बैठते हैं।',
+          deepInsightHi:
+            'Norman Kemp Smith का अनुवाद Kant की **Copernican Revolution** को बुद्धिवाद और Hume के संदेहवाद के मेल (**synthesis**) के रूप में रखता है। **Empirical reality** और **transcendental ideality** में भेद करके Kant दिखाते हैं कि अनुभव की वस्तुओं को हमारी इंद्रियों और बुद्धि की *a priori* शर्तों के अनुसार ढलना ही पड़ता है।',
         },
         {
           citation: 'Kant, I. — B-Introduction (§§ I, IV, V, VI, pp. 41–43, 49–62).',
@@ -644,6 +730,10 @@ const suite: CourseStudySuite = {
             'Kant opens with one crisp question: how are synthetic a priori judgments possible? Put simply, how can statements like every event has a cause give us real new knowledge about the world (synthetic) while still holding strictly everywhere before we test every case (a priori)? Answering that puzzle unlocks the whole Critique.',
           deepInsight:
             'In the B-Introduction, Kant distinguishes analytic from synthetic judgments and empirical (a posteriori) from universal-necessary (a priori) cognition. Demonstrating that mathematics, pure natural science, and contested metaphysics all depend on synthetic a priori propositions, he defines the Critique’s overarching transcendental project.',
+          simpleTakeawayHi:
+            'Kant *Critique* की शुरुआत एक तीखे सवाल से करते हैं: **Synthetic a priori judgments** कैसे संभव हैं? सरल भाषा में, ’हर घटना का कोई कारण होता है’ जैसा वाक्य हमें दुनिया के बारे में नई जानकारी भी दे (synthetic) और बिना हर केस परखे हर जगह पक्का भी हो (a priori)—ऐसा कैसे हो सकता है? इसी एक पहेली का जवाब उनकी पूरी किताब की चाबी है।',
+          deepInsightHi:
+            'B-Introduction में Kant **analytic** बनाम **synthetic** निर्णयों और **a priori** (सार्वभौम-अनिवार्य) बनाम **a posteriori** ज्ञान का फर्क साफ करते हैं। यह दिखाकर कि गणित, शुद्ध भौतिक विज्ञान और विवादित **Metaphysics** सभी *synthetic a priori* वाक्यों पर टिके हैं, वे अपनी transcendental जांच का लक्ष्य तय करते हैं।',
         },
         {
           citation: 'Kant, I. — Transcendental Aesthetic (§§1–6), B-Deduction (§§15–22) & Schematism (pp. 180–187).',
@@ -651,6 +741,10 @@ const suite: CourseStudySuite = {
             'Kant lays out three mental workshops that build ordinary experience. First, space and time are not containers sitting outside you—they are your mind’s built-in screen for receiving sensations. Second, a unified self pulls scattered sights together using core rules like cause and substance. Third, imagination bridges pure rules with flowing time so concepts fit real moments.',
           deepInsight:
             'This core arc executes Kant’s two-stem epistemology: the Transcendental Aesthetic proves space and time are pure a priori forms of intuition; the B-Deduction grounds the objective validity of pure categories in the Transcendental Unity of Apperception; and the Schematism uses transcendental time-determinations to mediate pure concepts with sensible intuitions.',
+          simpleTakeawayHi:
+            'Kant तीन मानसिक कार्यशालाएँ दिखाते हैं जो हमारा रोज़मर्रा का अनुभव बनाती हैं। पहला (**Transcendental Aesthetic**): Space और Time बाहर रखे डिब्बे नहीं, बल्कि अनुभव ग्रहण करने की हमारी अंदरूनी स्क्रीन हैं। दूसरा (**B-Deduction**): एक साझा ’मैं’ (*I think*) बिखरी संवेदनाओं को Cause और Substance के नियमों में पिरोता है। तीसरा (**Schematism**): कल्पना समय के ज़रिए अमूर्त नियमों को असली पलों से जोड़ती है।',
+          deepInsightHi:
+            'यह त्रयी Kant के दो-शाखाओं वाले ज्ञान-सिद्धांत को पूरा करती है: *Transcendental Aesthetic* Space और Time को इंद्रिय-संवेदन के शुद्ध *a priori* रूप सिद्ध करता है; *B-Deduction* शुद्ध **Categories** की वस्तुनिष्ठ वैधता को **Transcendental Unity of Apperception** पर टिकाता है; और *Schematism* समय-निर्धारण के माध्यम से शुद्ध प्रत्ययों को इंद्रिय-अनुभव से जोड़ता है।',
         },
       ],
       concepts: [
@@ -658,6 +752,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'The Critical Problem and Synthetic A Priori Judgments (B-Intro §§I, IV–VI)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'B-Introduction में Kant कहते हैं कि हमारा सारा ज्ञान अनुभव के साथ *शुरू* तो होता है, पर सारा ज्ञान अनुभव से ही *पैदा* नहीं होता। वे दो फर्क बताते हैं: **Analytic** (जहाँ बात पहले से शब्द के अर्थ में छिपी हो, जैसे ’हर अविवाहित पुरुष कुंवारा है’) बनाम **Synthetic** (जो नई जानकारी दे), और **A priori** (अनुभव से पहले पक्का) बनाम **Empirical**। `7 + 5 = 12` और ’हर घटना का कारण है’ दोनों **Synthetic a priori** हैं!',
+          simpleDeepHi:
+            'Hume ने ज्ञान को केवल Analytic या कमजोर Empirical में कैद कर दिया था। Kant दिखाते हैं कि गणित और शुद्ध भौतिक विज्ञान इसलिए संभव हैं क्योंकि उनमें *Synthetic a priori* निर्णय काम करते हैं—और यही सवाल *Metaphysics* (ईश्वर, आत्मा, स्वतंत्र इच्छा) के लिए भी उठता है कि क्या वह सचमुच विज्ञान बन सकती है या केवल तर्क का भ्रम रचती है।',
           layer1_whatIsIt:
             'In the B-edition *Introduction* (§§I, IV–VI), Kant cuts through the rationalism–empiricism stalemate by separating the *origin* of cognition from its *ground of validity*: while all human knowledge **begins with experience**, not all knowledge **arises out of experience** (§I). Its central engine is the **synthetic *a priori* judgment**—a statement both informative (extending concepts rather than merely unpacking them) and strictly universal and necessary.',
           layer2_whyItMattersAndAnalogy:
@@ -675,6 +773,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Transcendental Aesthetic: Space & Time as Pure Intuitions (B §§1–6)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '*Transcendental Aesthetic* (§§1–6) में Kant साबित करते हैं कि **Space** (बाहरी चीज़ों को देखने का साँचा) और **Time** (भीतरी भावनाओं और सभी अनुभवों का साँचा) दुनिया में अलग से पड़ी कोई भौतिक वस्तुएँ या खाली डिब्बे नहीं हैं, बल्कि ये हमारे देखने-महसूस करने (**Sensibility**) के जन्मजात **Pure A Priori Forms** हैं। इसी वजह से ज्यामिति Space के नियमों को बिना नापे ही पक्का बता पाती है।',
+          simpleDeepHi:
+            'Kant इसे एक साथ दो रूपों में देखते हैं: अनुभव की दुनिया में Space और Time पूरी तरह असली हैं (**Empirical Reality**), लेकिन चीज़ें खुद अपने आप में (*Things-in-themselves / Noumena*) कैसी हैं, वहाँ वे लागू नहीं होते (**Transcendental Ideality**)। साथ ही ये दोनों सामान्य वर्ग नहीं बल्कि एक अनंत, अखंड शुद्ध अंतर्दृष्टि (*pure intuition*) हैं जिनके भीतर हिस्से होते हैं।',
           layer1_whatIsIt:
             'In the *Transcendental Aesthetic* (§§1–6), Kant proves that **Space** (the form of outer sense) and **Time** (the form of inner sense, and mediately all appearances) are neither physical properties of things-in-themselves nor abstract empirical concepts—they are **pure *a priori* forms of human sensibility**, possessing **empirical reality** (objectively valid for all appearances) alongside **transcendental ideality** (nothing apart from human sensibility).',
           layer2_whyItMattersAndAnalogy:
@@ -692,6 +794,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'The B-Deduction: Apperception, Judgment, and Categories (B §§15–22)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '**B-Deduction** (§§15–22) में Kant यह कानूनी सवाल (*quid juris*) उठाते हैं: आँखों से मिलने वाली रंगों-आवाज़ों की भीड़ हमारी बुद्धि के शुद्ध नियमों (**Categories**—जैसे Substance और Causality) को मानने के लिए मजबूर क्यों है? इसका जवाब है कि बिखरे हुए पज़ल के टुकड़ों को एक तस्वीर बनाने के लिए एक साझा कर्ता चाहिए—और वह है **’I think’** (**Transcendental Unity of Apperception**), जो सभी अनुभवों को एक सूत्र में बाँधता है।',
+          simpleDeepHi:
+            'Kant की कड़ी बिल्कुल साफ है: इंद्रियाँ केवल निष्क्रिय सामग्री लेती हैं, उसे जोड़ना (*conjunctio*) बुद्धि का स्वतंत्र काम है (§15); इस जोड़ (**synthesis**) के बिना ’मैं’ की एकता संभव नहीं (§16); निर्णय का ’है’ (*is*) शब्द व्यक्तिगत एहसास को वस्तुनिष्ठ तथ्य बनाता है (§§17–19); और चूँकि हर अनुभव को इसी एकता से गुज़रना पड़ता है, इसलिए सभी वस्तुएँ **Categories** से बँधी होती हैं—हालांकि *Categories* को अनुभव से परे केवल सोचा जा सकता है, जाना नहीं जा सकता (§22)।',
           layer1_whatIsIt:
             'In the second-edition *Transcendental Deduction* (§§15–22), Kant answers the legal *quid juris* question: *Why must objects given to our senses obey the Understanding’s pure concepts (**Categories**, such as Substance and Causality)?* His proof anchors all synthesis in the **Original Synthetic Unity of Apperception** (*"The ’I think’ must be able to accompany all my representations"*), showing that unifying any manifold into an objective judgment automatically subjects it to the Categories—while limiting **knowledge** (*Erkennen*) strictly to sensible experience.',
           layer2_whyItMattersAndAnalogy:
@@ -709,6 +815,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c4',
           name: 'The Transcendental Schematism: Mediating Categories and Time (pp. 180–187)',
           tier: 'Expert',
+          simpleBasicsHi:
+            '**Transcendental Schematism** एक बड़े व्यावहारिक पुल की बात करता है: ’Causality’ या ’Substance’ जैसे अमूर्त दिमाग के नियम बिल्कुल बिना तस्वीर के हैं, जबकि आँखों के सामने दिखने वाली बिजली और बारिश ठोस पल हैं। ये दोनों अलग-अलग भाषाएँ बोलते हैं! इन्हें आपस में जोड़ने के लिए हमारी कल्पना **Time** (जो दिमाग और इंद्रिय दोनों में मौजूद है) से बना एक बीच का सेतु—**Transcendental Schema**—बनाती है।',
+          simpleDeepHi:
+            'ध्यान रहे कि *Schema* कोई तस्वीर (*Image*) नहीं, बल्कि कल्पना द्वारा समय को आकार देने का एक नियम है: जैसे ’Substance’ का Schema है समय में स्थायी बने रहना (*permanence*), और ’Causality’ का Schema है एक घटना के बाद दूसरी का नियम से लगातार आना (*rule-governed succession*)। इसका बड़ा नतीजा यह होता है कि *Categories* का असली उपयोग केवल समय के भीतर आने वाले अनुभवों (*Phenomena*) तक सीमित हो जाता है।',
           layer1_whatIsIt:
             'In *On the Schematism of the Pure Concepts of Understanding* (pp. 180–187), Kant solves how utterly abstract, unpicturable intellectual **Categories** (like Substance or Causality) can ever apply to concrete **sensible appearances**: through a mediating "third thing"—the **Transcendental Schema**—crafted by the productive imagination as an **a priori determination of time** (*transzendentale Zeitbestimmung*).',
           layer2_whyItMattersAndAnalogy:

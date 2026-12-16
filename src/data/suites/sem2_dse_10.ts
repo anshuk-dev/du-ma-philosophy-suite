@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'How do you actually know you are sitting in a room reading these words right now rather than dreaming or inside a lifelike computer simulation? Epistemology is the philosophical study of knowledge—what separates genuine knowing from lucky guessing, and how far human certainty reaches. Unit 1 stages the classic showdown between radical skepticism and G. E. Moore’s famous common-sense proof holding up his two hands. Unit 2 asks what exact ingredients turn a true belief into knowledge, moving from Gettier’s clever counterexamples to Robert Nozick’s truth-tracking theory and medieval Indian thinker Śrīharṣa’s ruthless critique of definitions. Unit 3 investigates whether knowledge rests on rock-bottom foundations or supports itself like a raft afloat at sea. Finally, Unit 4 explores naturalized epistemology, reliability, and modern experiments testing our philosophical intuitions.',
+    simpleOverviewHi:
+      'आपको यह पक्के तौर पर कैसे पता है कि आप अभी एक कमरे में बैठकर ये शब्द पढ़ रहे हैं, न कि कोई बेहद असली लगने वाला सपना देख रहे हैं या किसी कंप्यूटर सिमुलेशन में बंद हैं? **Epistemology** इसी सवाल की जांच करती है कि असली ज्ञान और महज़ संयोग में क्या फर्क है। Unit 1 में हम कट्टर संदेहवाद (**Skepticism**) और **G. E. Moore** के मशहूर हाथ उठाने वाले आम-समझ के सबूत की भिड़ंत देखते हैं। Unit 2 में **Gettier** दिखाते हैं कि *Justified True Belief* ज्ञान क्यों नहीं है, जबकि **Nozick** (*Truth-Tracking*) और 12वीं सदी के भारतीय दार्शनिक **Śrīharṣa** नए रास्ते खोलते हैं। Unit 3 पूछता है कि ज्ञान किसी चट्टान पर टिका है या नाव की तरह आपस में जुड़ा है, और Unit 4 **Quine**, **Goldman** व **X-Phi** के ज़रिए इसे विज्ञान और मनोविज्ञान से जोड़ता है।',
     whatIsIt:
       '**Epistemology (`DU DSE 10 / CBCS PHIL 219`, 4 Credits)** delivers an intensive analytical and comparative investigation into **what human knowledge is, whether radical skepticism can be answered, how beliefs gain justification, and whether epistemology should surrender armchair intuition to empirical cognitive psychology (`Naturalism`)**. Bridging Anglo-American classics (*G. E. Moore, Michael Huemer, Edmund Gettier, Robert Nozick, Wilfrid Sellars, Laurence BonJour, W. V. O. Quine, Alvin Goldman, Wesley Buckwalter*) directly with **12th-century Indian philosopher Śrīharṣa’s radical anti-definitional epistemology (`Jonardon Ganeri 2017`)**, DSE 10 places Indian *pramāṇa* skepticism centuries ahead of Western Gettier puzzles!',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines philosophical skepticism (`Veil of Perception` & Brain-in-a-Vat Closure puzzles) alongside common-sense and direct-realist defenses through **Michael Huemer (2001)** (*"The Lure of Skepticism"*, Ch. II in *Skepticism and the Veil of Perception*) and **G. E. Moore (2008)** (*"Proof of an External World"* pp. 26–28 & *"Certainty"* pp. 31–34).',
       simpleIntro:
         'Think of a movie where a character wakes up only to discover their whole life was a hallucination. Skeptics turn that sci-fi chill into a logical puzzle: if all your sensory experiences would feel identical inside a vivid dream, how can you rule out that you are dreaming right now—and if you cannot rule that out, do you really know anything about the world outside your mind? Michael Huemer breaks down how skeptical arguments trap us behind a veil of private mental images. Then G. E. Moore strikes back with an unforgettable move: he holds up his hands and says, here is one hand, here is another—claiming we can be far surer of our hands than of any clever philosophical doubt.',
+      simpleIntroHi:
+        'किसी ऐसी फिल्म के बारे में सोचिए जहाँ मुख्य किरदार जागता है और पता चलता है कि उसकी पूरी ज़िंदगी एक डिजिटल भ्रम थी। संदेहवादी इसी डर को एक तार्किक जाल बना देते हैं: अगर किसी ’Brain-in-a-Vat’ (जार में रखे दिमाग) को भी ठीक वही अनुभव कराए जा सकते हैं जो अभी आपको हो रहे हैं, तो आप यह साबित नहीं कर सकते कि आप जार में नहीं हैं—और अगर यह नहीं पता, तो क्या आपको कुछ भी पता है? **Michael Huemer** दिखाते हैं कि इंद्रिय-छवियों का पर्दा (*Veil of Perception*) हमें कैसे फँसाता है, जबकि **G. E. Moore** मंच पर अपने दोनों हाथ उठाकर सीधा और बोल्ड जवाब देते हैं!',
       readingGuides: [
         {
           citation: 'Michael Huemer, The Lure of Skepticism (2001)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Huemer explains why philosophical skepticism feels so hard to beat once you accept a tempting picture of perception. If we never directly touch apples and chairs, but only see private mental snapshots inside our heads, a clever deceiver could fake those snapshots easily. Skepticism gets its bite by pairing that veil of perception with a rule saying knowledge transfers to ruling out wild alternatives.',
           deepInsight:
             'Huemer formalizes the standard skeptical argument via epistemic closure: if you know you have hands, and knowing that entails knowing you are not a disembodied brain-in-a-vat, yet you cannot know the latter, then ordinary perceptual knowledge collapses. He diagnoses the trap as indirect realism—treating sense-data as an evidentiary barrier—setting up direct realism as the cure.',
+          simpleTakeawayHi:
+            'Huemer बताते हैं कि संदेहवाद को हराना इतना मुश्किल क्यों लगता है जब हम यह मान लेते हैं कि हम कभी मेज़-कुर्सी को सीधे नहीं देखते, बल्कि केवल अपने दिमाग के भीतर उनकी मानसिक तस्वीरें (*sense-data*) देखते हैं। अगर हम उन तस्वीरों के पर्दे के पीछे कैद हैं, तो कोई भी उन्हें नकली बना सकता है—और **Epistemic Closure** का नियम जुड़ते ही हमारा सारा साधारण ज्ञान ढह जाता है।',
+          deepInsightHi:
+            'Huemer मानक संदेहवादी तर्क को **epistemic closure** के रूप में रखते हैं: यदि आप जानते हैं कि आपके पास हाथ हैं, और यह भी कि इसके लिए जार में दिमाग न होना जरूरी है, पर आप यह नहीं जान सकते कि आप जार में नहीं हैं, तो आपका साधारण ज्ञान खतरे में पड़ जाता है। वे इसकी जड़ **indirect realism** (मानसिक पर्दा) को बताकर **direct realism** को इलाज मानते हैं।',
         },
         {
           citation: 'G. E. Moore, Proof of an External World (2008)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Instead of debating abstract theories of reality, Moore steps up to a podium, raises both hands, and offers a crisp two-step proof: here is one hand, here is another, so at least two external objects exist. His point is not to ignore skeptics out of laziness, but to show that everyday facts have stronger evidence than skeptical premises.',
           deepInsight:
             'Moore’s proof illustrates the famous Moorean Shift: faced with an argument whose premises entail rejecting everyday knowledge, it is more rational to reject one of the skeptic’s philosophical premises than to abandon the starting certainties of common sense. Yet critics object that the proof begs the question against radical skepticism by presupposing perceptual reliability.',
+          simpleTakeawayHi:
+            'अमूर्त सिद्धांतों में उलझने के बजाय Moore मंच पर खड़े होकर अपने दोनों हाथ ऊपर उठाते हैं और एक दो-कदम का सीधा सबूत देते हैं: ’यह एक हाथ है, और यह दूसरा—इसलिए दुनिया में कम से कम दो बाहरी चीज़ें मौजूद हैं।’ उनका मकसद संदेहवादियों को नज़रअंदाज़ करना नहीं, बल्कि यह दिखाना है कि आम जीवन की सच्चाइयों के पक्ष में किसी भी दार्शनिक संदेह से ज़्यादा मज़बूत सबूत होते हैं।',
+          deepInsightHi:
+            'Moore का यह सबूत मशहूर **Moorean Shift** का उदाहरण है: जब किसी तर्क के निष्कर्ष से हमारे सबसे पक्के आम अनुभव कटते हों, तो आम ज्ञान छोड़ने के बजाय संदेहवादी के किसी एक दार्शनिक आधार को ठुकराना ज़्यादा तार्किक है। हालांकि आलोचक पूछते हैं कि क्या यह सबूत इंद्रियों की विश्वसनीयता को पहले से मान लेने (*begging the question*) का दोषी है।',
         },
         {
           citation: 'G. E. Moore, Certainty (2008)',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'Moore examines what it takes to say you know something with complete certainty, focusing on simple claims like I am standing up right now. Even if he cannot prove he is not dreaming by pointing to a single guaranteed sign, Moore argues that our certainty about ordinary physical surroundings remains more credible than the skeptic’s sweeping doubt.',
           deepInsight:
             'In Certainty, Moore distinguishes grammatical, logical, and epistemic senses of certainty and confronts the dream argument head-on. While acknowledging he lacks a strict deductive proof of not dreaming, Moore insists the skeptic also presupposes external empirical claims in formulating the skeptical scenario, exposing an internal asymmetry in the skeptic’s burden of proof.',
+          simpleTakeawayHi:
+            '*Certainty* में Moore ’मैं अभी खड़ा हूँ’ जैसे सरल वाक्यों के संदर्भ में जाँचते हैं कि किसी बात को पूरे यकीन से जानने का क्या मतलब है। वे मानते हैं कि उनके पास यह दिखाने का कोई पक्का गणितीय सबूत नहीं है कि वे सपना नहीं देख रहे, फिर भी अपने आसपास के ठोस माहौल का यकीन संदेहवादी के व्यापक शक से कहीं ज़्यादा भरोसेमंद बना रहता है।',
+          deepInsightHi:
+            'Moore निश्चितता के व्याकरणिक, तार्किक और **epistemic** अर्थों में फर्क करते हैं और *dream argument* का सीधा सामना करते हैं। खुद एक सख्त **deductive** प्रमाण न दे पाने पर भी वे दिखाते हैं कि संदेहवादी भी अपना सपना-तर्क गढ़ने के लिए बाहरी अनुभव की बातों का ही सहारा लेता है—जिससे सबूत के बोझ में एक भीतर का असंतुलन खुल जाता है।',
         },
       ],
       concepts: [
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Michael Huemer (2001): Anatomy of Skepticism, Veil of Perception & Closure Puzzles',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Michael Huemer (2001) बताते हैं कि संदेहवाद हमें दो चीज़ों से फँसाता है: एक तरफ **Veil of Perception** (*Indirect Realism*—कि हम बाहर की दुनिया को सीधे नहीं, बल्कि अपने मन के अंदर की 4K टीवी स्क्रीन जैसी तस्वीरों के ज़रिए देखते हैं); और दूसरी तरफ **Epistemic Closure** (कि अगर मैं जानता हूँ मेरे पास हाथ हैं, तो मुझे यह भी जानना होगा कि मैं कोई जार में रखा दिमाग यानी *Brain-in-a-Vat / BIV* नहीं हूँ)।',
+          simpleDeepHi:
+            'Huemer संदेहवाद के कई रूपों (जैसे *Agrippan infinite regress* और *Dream/BIV error possibilities*) की जांच करते हैं। चूँकि एक *BIV* के पास भी बिल्कुल वही मानसिक स्क्रीन हो सकती है, इसलिए परोक्ष यथार्थवाद में फँसा दिमाग कभी साबित नहीं कर पाता कि स्क्रीन के बाहर असली बगीचा है। Huemer का मानना है कि इसे तोड़ने के लिए हमें *Direct Realism* और सामान्य समझ को वापस लाना होगा।',
           layer1_whatIsIt:
             'In Chapter II (**"The Lure of Skepticism"**) of *Skepticism and the Veil of Perception* (`2001`), epistemologist **Michael Huemer** anatomizes why radical external-world **Skepticism** feels so hypnotically hard to refute: combining **Cartesian Demon / Brain-in-a-Vat (`BIV`)** scenarios with the **Epistemic Closure Principle** (`If you know P, and know P entails ¬BIV, you must know ¬BIV!`) AND classical **"Veil of Perception"** indirect realism (`assuming we directly know only private internal sense-ideas, leaving outer physical chairs forever hidden behind a mental curtain!`).',
           layer2_whyItMattersAndAnalogy:
@@ -107,6 +127,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'G. E. Moore (2008): Proof of an External World & The Moorean Shift',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'G. E. Moore (2008) संदेहवादी के उसी तार्किक नियम को पलट देते हैं जिसे **Moorean Shift** कहते हैं। संदेहवादी और Moore दोनों मानते हैं कि ’अगर मुझे पता है मेरे पास हाथ हैं, तो मुझे पता है मैं *BIV* नहीं हूँ’। संदेहवादी कहता है: ’तुम्हें *BIV* न होने का सबूत नहीं पता, इसलिए तुम्हें हाथ भी नहीं पता!’ Moore पलटकर कहते हैं: ’मुझे अपने दोनों हाथ बिल्कुल साफ दिख रहे हैं—यह बात तुम्हारे किसी भी संदेहवादी सिद्धांत से ज़्यादा पक्की है, इसलिए मैं *BIV* नहीं हूँ!’',
+          simpleDeepHi:
+            'Moore दिखाते हैं कि उनका ’Here is one hand’ वाला तर्क एक सख्त प्रमाण की तीनों शर्तें पूरी करता है (आधार निष्कर्ष से अलग है, आधार सच में ज्ञात है, और निष्कर्ष उससे निकलता है)। वे मानते हैं कि कुछ सीधे अनुभव बिना किसी और सबूत की अनंत श्रृंखला के भी पक्के जाने जा सकते हैं—हालांकि संदेहवादी इसे हमेशा *circular* मानकर चुनौती देते हैं।',
           layer1_whatIsIt:
             'In his legendary papers *"Proof of an External World"* (`pp. 26–28`) and *"Certainty"* (`pp. 31–34`, Sosa et al. 2008), Cambridge philosopher **G. E. Moore** shocks generations of philosophers by marching onstage, holding up both hands, and declaring calmly: **"Here is one hand... and here is another! Hands exist outside our minds; ∴ at least two external things exist!"**—not as naive dismissal of logic, **but as a rigorous epistemic inversion called *The Moorean Shift*: ordinary perceptual truths (`"I am holding up a hand right now"`) stand vastly MORE certain than abstract skeptical premises!**',
           layer2_whyItMattersAndAnalogy:
@@ -124,6 +148,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Evaluating the Skeptical Dilemma: Closure, Fallibilism & Realism (`Unit 1 Bridge`)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Huemer और Moore को साथ रखने पर **Epistemology** का एक बड़ा तिकोना संकट (**Master Trilemma**) दिखता है। इन तीन आकर्षक बातों में से कोई एक ज़रूर टूटेगी: (1) **Closure** सही है, (2) हम यह नहीं जान सकते कि हम *BIV* नहीं हैं, और (3) हम जानते हैं कि हमारे पास हाथ हैं। संदेहवादी (3) को छोड़ते हैं, Moore और Huemer (2) को नकारते हैं, और आगे Robert Nozick (1) यानी *Closure* को ही छोड़ देंगे!',
+          simpleDeepHi:
+            'यहाँ एक और अहम फर्क उभरता है: संदेहवाद अक्सर चुपचाप **Infallibilism** की शर्त रख देता है (’कुछ जानने का मतलब है कि गलती की 0% संभावना हो’)। इसके उलट Moore और Huemer **Fallibilism** अपनाते हैं—यानी मानवीय ज्ञान पूरी तरह भरोसेमंद हो सकता है, भले ही सैद्धांतिक तौर पर भ्रम की कोई दूर की कल्पना की जा सके।',
           layer1_whatIsIt:
             'Putting **Michael Huemer (2001)** alongside **G. E. Moore (2008)** frames **Epistemology’s Master Trilemma**: out of three deeply appealing claims—**(1) Closure holds (`if K(h) & K(h→¬BIV), then K(¬BIV)`), (2) We cannot know `¬BIV` (`indistinguishable appearances`), and (3) We know ordinary truths (`"I have hands"`)**—logically **at least ONE must bend!** Unit 1–2 explores *each* bold escape route!',
           layer2_whyItMattersAndAnalogy:
@@ -224,6 +252,8 @@ const suite: CourseStudySuite = {
         'Examines the breakdown of the classical tripartite definition (`JTB`) and rival post-Gettier rescues across traditions via **Edmund Gettier (1963)** (*"Is Justified True Belief Knowledge?"*, *Analysis* 23(6): 121–123), **Robert Nozick (2008)** (*"Knowledge and Skepticism"*, pp. 255–279), and **Jonardon Ganeri (2017)** (*"Śrīharṣa’s Dissident Epistemology: Of Knowledge as Assurance"*, *Oxford Handbook of Indian Philosophy*).',
       simpleIntro:
         'Suppose a broken clock happens to stop at 3:15, and you glance at it at exactly 3:15—your belief about the time is both true and backed by a usually reliable clock, yet nobody calls that real knowledge! For centuries, philosophers thought knowledge meant simply Justified True Belief (JTB). In a three-page bombshell, Edmund Gettier wrecked that formula with clever cases of double luck where you end up right for the wrong reasons. Robert Nozick responds by requiring beliefs to track the truth across nearby possibilities, while Jonardon Ganeri introduces 12th-century Indian thinker Śrīharṣa, who uncovered Gettier-like traps centuries earlier while dismantling Nyāya definitions of knowledge.',
+      simpleIntroHi:
+        'मान लीजिए एक खराब घड़ी ठीक 3:15 पर रुक गई है, और आप ठीक 3:15 पर उस घड़ी को देखकर मान लेते हैं कि सवा तीन बजे हैं—आपका विश्वास सच भी है और एक भरोसेमंद दिखती घड़ी पर टिका है, पर क्या कोई इसे असली ज्ञान कहेगा? सदियों से माना जाता रहा कि ज्ञान का मतलब **Justified True Belief (JTB)** है। लेकिन **Edmund Gettier** ने सिर्फ तीन पन्नों के एक लेख में किस्मत के ऐसे संयोग (**Double Luck**) दिखाए जिन्होंने JTB की धज्जियाँ उड़ा दीं। इसके जवाब में **Robert Nozick** ने **Truth-Tracking** का सिद्धांत दिया, जबकि **Jonardon Ganeri** हमें 12वीं सदी के भारतीय दार्शनिक **Śrīharṣa** से मिलाते हैं जिन्होंने Gettier से 800 साल पहले ठीक यही पहेलियाँ खोज निकाली थीं!',
       readingGuides: [
         {
           citation: 'Edmund Gettier, Is Justified True Belief Knowledge? (1963)',
@@ -231,6 +261,10 @@ const suite: CourseStudySuite = {
             'Gettier shattered a two-thousand-year-old recipe for knowledge using two simple stories about lucky accidents. Suppose a friend gives you good reason to think Jones owns a Ford, so you infer either Jones owns a Ford or Brown is in Barcelona—and it turns out Jones does not, yet Brown happens by sheer coincidence to be in Barcelona. Your belief is justified and true, yet clearly not knowledge.',
           deepInsight:
             'Gettier exploits two assumptions: fallibilism (justification does not guarantee truth) and closure of justification under entailment. Because a justified false belief can entail a truth that holds for completely unrelated reasons, JTB leaves an open gap for epistemic luck, triggering decades of post-Gettier attempts to add an anti-luck or safety condition.',
+          simpleTakeawayHi:
+            'Gettier ने दो हजार साल पुराने ज्ञान के फॉर्मूले को संयोग से सच हुई दो आसान कहानियों से तोड़ दिया। मान लीजिए बॉस के भरोसे और खुद जेब में गिने हुए 10 सिक्कों से आप मानते हैं कि ’जोन्स को नौकरी मिलेगी, जिसके पास 10 सिक्के हैं’—और संयोग से जोन्स की जगह *आपको* नौकरी मिल जाए और आपकी जेब में भी 10 सिक्के हों! आपका विश्वास उचित भी था और सच भी निकला, पर ज्ञान बिल्कुल नहीं था।',
+          deepInsightHi:
+            'Gettier दो नियमों का इस्तेमाल करते हैं: **fallibilism** (उचित कारण होने पर भी कोई विश्वास झूठा हो सकता है) और **closure of justification under entailment**। जब किसी गलत लेकिन उचित आधार से कोई ऐसा निष्कर्ष निकाला जाए जो बिल्कुल किसी अनजानी वजह से सच निकल आए, तो **JTB** में **epistemic luck** घुस आती है—जिसने इसके बाद ’anti-luck’ शर्तों की लंबी खोज शुरू की।',
         },
         {
           citation: 'Robert Nozick, Knowledge and Skepticism (2008)',
@@ -238,6 +272,10 @@ const suite: CourseStudySuite = {
             'Nozick replaces standard justification with truth-tracking: you know something only if your belief acts like a good thermometer—if the truth had been different, you would not have believed it, and if it holds in slightly varied circumstances, you still believe it. Cleverly, this lets you know you have hands without needing to know you are not a brain in a vat.',
           deepInsight:
             'Nozick’s tracking account pairs sensitivity (if ¬p were true, S would not believe p) with adherence across close possible worlds. Because the brain-in-a-vat world is too remote to undermine sensitivity for ordinary beliefs, yet our belief in not being envatted fails sensitivity, Nozick rescues everyday knowledge by boldly denying epistemic closure.',
+          simpleTakeawayHi:
+            'Nozick पारंपरिक justification की जगह **Truth-Tracking** रखते हैं: आप तभी कुछ जानते हैं जब आपका विश्वास एक अच्छे थर्मामीटर जैसा काम करे—अगर सच अलग होता तो आप उसे न मानते, और अगर सच थोड़ा बदलकर भी बना रहे तो आप उसे मानते रहें। इसकी चतुराई यह है कि आप जान सकते हैं कि आपके पास हाथ हैं, बिना यह जाने कि आप जार में रखे दिमाग नहीं हैं।',
+          deepInsightHi:
+            'Nozick का मॉडल संभावित दुनियाओं (*possible worlds*) में **sensitivity** (यदि ¬p होता, तो S p को न मानता) और **adherence** को जोड़ता है। चूँकि ’दिमाग जार में होने’ की दुनिया बहुत दूर की है, वह सामान्य ज्ञान की *sensitivity* नहीं बिगाड़ती; लेकिन ’मैं जार में नहीं हूँ’ पर खुद *sensitivity* फेल हो जाती है—जिससे Nozick **epistemic closure** को नकारकर आम ज्ञान बचा लेते हैं।',
         },
         {
           citation: 'Jonardon Ganeri, Śrīharṣa’s Dissident Epistemology: Of Knowledge as Assurance (2017)',
@@ -245,6 +283,10 @@ const suite: CourseStudySuite = {
             'Long before Gettier, the 12th-century Indian philosopher Śrīharṣa spotted the exact same flaw in classical Indian definitions of knowledge. Imagine mistaking shimmering fog for smoke and correctly guessing there is fire—your guess happens to be true, yet it is sheer luck. Śrīharṣa argued that knowledge cannot be neatly defined by rules; instead, we treat beliefs as knowledge when they give practical assurance.',
           deepInsight:
             'Ganeri reconstructs Śrīharṣa’s Khaṇḍanakhaṇḍakhādya as a radical critique of Nyāya causal definitions of pramā (veridical cognition). By generating Gettier-style counterexamples (e.g., mistaking dust for smoke over a hidden fire) and regress puzzles around defining rightness, Śrīharṣa anticipates modern skepticism toward conceptual analysis and proposes an anti-essentialist, pragmatic model of knowledge as assured inquiry.',
+          simpleTakeawayHi:
+            'Gettier से सदियों पहले 12वीं सदी के भारतीय दार्शनिक Śrīharṣa ने भारतीय ज्ञान-परिभाषाओं में ठीक यही कमी पकड़ ली थी। सोचिए कि आप दूर उड़ती धूल या कोहरे को धुआँ समझकर अनुमान लगा लें कि वहाँ आग है—और संयोग से वहाँ सचमुच आग छिपी हो! Śrīharṣa ने कहा कि ज्ञान को सख्त नियमों में नहीं बाँधा जा सकता; हम उन विश्वासों को ज्ञान मानते हैं जो व्यावहारिक भरोसा (**Assurance**) देते हैं।',
+          deepInsightHi:
+            'Ganeri *Khaṇḍanakhaṇḍakhādya* को *Nyāya* की **pramā** परिभाषाओं के एक क्रांतिकारी खंडन के रूप में पेश करते हैं। Gettier जैसे उदाहरण (कोहरे को धुआँ समझना या जुए में कौड़ियों का तुक्का) और परिभाषा के अनंत दोष दिखाकर Śrīharṣa आधुनिक परिभाषा-विरोधी दर्शन से पहले ही ज्ञान का एक व्यावहारिक **assurance model** देते हैं।',
         },
       ],
       concepts: [
@@ -252,6 +294,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Edmund Gettier (1963): Refuting Justified True Belief (`JTB`) via Fallible Epistemic Luck',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Edmund Gettier (1963) ने ढाई पन्नों के अपने ऐतिहासिक लेख में साबित किया कि **Justified True Belief (JTB)** ज्ञान के लिए काफी नहीं है। चाहे Smith और Jones के **10 Coins** वाला किस्सा हो या Brown के **Barcelona** में होने का संयोग—दोनों में कर्ता के पास अच्छा सबूत (*fallible justification*) होता है, पर उसकी बुनियादी बात झूठी निकलती है और उसका आखिरी वाक्य किसी बिल्कुल दूसरी वजह से सच हो जाता है!',
+          simpleDeepHi:
+            'इस ’Double Luck’ में पहले बुरी किस्मत से सबूत धोखा देता है, और फिर अच्छी किस्मत से निष्कर्ष सच हो जाता है। इसके लिए Gettier केवल दो बातें मानते हैं: पहली, कोई उचित विश्वास भी झूठा हो सकता है (**Fallibilism**); और दूसरी, अगर किसी उचित विश्वास से तार्किक रूप से कोई दूसरी बात निकलती है तो वह भी उचित होती है। यह संयोग **JTB ≠ Knowledge** साबित कर देता है।',
           layer1_whatIsIt:
             'In a legendary three-page paper (*"Is Justified True Belief Knowledge?"*, *Analysis* 1963, pp. 121–123), **Edmund Gettier** refuted the 2,400-year tripartite consensus defining Knowledge (**S knows P ↔ P is true, S believes P, and S is justified in believing P — `JTB`**) using two unforgettable **Double-Luck Counterexamples**: combining **(1) Fallible Justification (`having strong rational warrant for a FALSE belief`)** + **(2) Deductive Entailment (`deducing a distinct conclusion that turns out TRUE strictly by freak coincidence`)**—producing **Justified True Belief that is emphatically NOT Knowledge!**',
           layer2_whyItMattersAndAnalogy:
@@ -269,6 +315,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Robert Nozick (2008): Truth-Tracking Theory (`Sensitivity`) & Rejecting Closure',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Gettier और संदेहवाद दोनों को एक साथ हराने के लिए Robert Nozick (2008) ने **Tracking Theory** दिया: S जानता है कि p केवल तब जब (1) p सच हो, (2) S मानता हो कि p, (3) **Sensitivity** (अगर p सच न होता, तो S उसे न मानता), और (4) **Adherence** (थोड़े बदले हालातों में भी अगर p सच होता, तो S उसे मानता)। Gettier के मामलों में अगर सिक्के न होते तब भी Smith वही मानता—इसलिए *Sensitivity* उन्हें ज्ञान होने से रोक देती है!',
+          simpleDeepHi:
+            'इसी *Sensitivity* से Nozick **Epistemic Closure** को खारिज करते हैं: मेरे पास हाथ हैं यह ज्ञान *sensitive* है (अगर हाथ न होते तो मुझे न दिखते), पर ’मैं BIV नहीं हूँ’ *sensitive* नहीं है (क्योंकि BIV होने पर भी मुझे हाथ दिखते!)। हालांकि इससे एक अजीब नतीजा (**’Abominable Conjunction’**) निकलता है: ’मैं जानता हूँ मेरे पास हाथ हैं, पर मैं यह नहीं जानता कि मैं बिना हाथों वाला BIV नहीं हूँ!’',
           layer1_whatIsIt:
             'In *"Knowledge and Skepticism"* (`Sosa et al. 2008, pp. 255–279`; *Philosophical Explanations*), **Robert Nozick** scraps internal "Justification" entirely to conquer **BOTH Gettier AND Skepticism** in one bold **Subjunctive/Modal Tracking Formula**: S knows p if and only if: **(1) p is true**, **(2) S believes p**, **(3) Sensitivity (`If p weren’t true, S wouldn’t believe p` — ¬ p □→ ¬ B(p))**, and **(4) Adherence (`If p were true, S would believe p` — p □→ B(p))** (*indexed cleanly to S’s exact belief-forming **Method M***)!',
           layer2_whyItMattersAndAnalogy:
@@ -286,6 +336,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Jonardon Ganeri (2017): Śrīharṣa’s Pre-Gettier Refutation of Nyāya & "Knowledge as Assurance"',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Jonardon Ganeri (2017) दिखाते हैं कि 12वीं सदी के बनारस में Advaita दार्शनिक **Śrīharṣa** ने अपनी किताब *Khaṇḍanakhaṇḍakhādya* में Gettier से 800 साल पहले ठीक वैसी ही पहेलियाँ बनाई थीं! जैसे कोई तार्किक व्यक्ति दूर पहाड़ी पर कोहरे या मच्छरों के झुंड को गलती से धुआँ समझ ले और कह दे कि वहाँ आग है—और संयोग से नीचे सचमुच आग जल रही हो; या कोई जुआरी बंद मुट्ठी की कौड़ियों का सही तुक्का लगा दे!',
+          simpleDeepHi:
+            'Śrīharṣa केवल Nyāya की *pramā* परिभाषाओं को नहीं तोड़ते, बल्कि किसी भी सख्त और अंतिम परिभाषा (*Lakṣaṇa-Khaṇḍana*) की संभावना पर ही सवाल उठाते हैं। इसकी जगह वे एक लचीला, व्यावहारिक मॉडल देते हैं: ज्ञान कोई अटूट तार्किक कवच नहीं, बल्कि अनुभव और जांच से मिला एक कामचलाऊ भरोसा (**Knowledge as Assurance**) है।',
           layer1_whatIsIt:
             'In *"Śrīharṣa’s Dissident Epistemology: Of Knowledge as Assurance"* (*Oxford Handbook of Indian Philosophy*, 2017), **Jonardon Ganeri** unveils an astonishing historical discovery transforming Unit 2: **nearly EIGHT CENTURIES before Edmund Gettier (1963)**, twelfth-century Indian Advaitin dialectician **Śrīharṣa (*Khaṇḍanakhaṇḍakhādya*)** shattered the *Nyāya* school’s tidy definitions of **knowledge (*pramā*)** using the **EXACT same Double-Luck Gettier structure** (*the Gambler’s Five-Shells Lucky Guess* & *Fog-Mistaken-for-Smoke Fire Case*!), concluding playfully that **no airtight definitional boundary (`lakṣaṇa`) captures knowledge—leaving human life strictly with provisional, fallible *Assurance*!**',
           layer2_whyItMattersAndAnalogy:
@@ -386,6 +440,8 @@ const suite: CourseStudySuite = {
         'Unpacks the **Regress Problem of Justification** (`Foundationalism vs. Coherentism`) and the decisive assault on naive empiricism via **Wilfrid Sellars (2008)** (*"Does Empirical Knowledge Have a Foundation?"*, pp. 94–98 — **The Myth of the Given**) and **Laurence BonJour (2017)** (*"The dialectic of foundationalism and coherentism"*, *Blackwell Guide to Epistemology*, pp. 117–142).',
       simpleIntro:
         'Ask a curious child why? enough times, and every answer sparks another question. Beliefs work the same way: if Belief A is justified by Belief B, and B by C, where does the chain end? Ancient skeptics argued there are only three messy exits—an endless regress, a circular loop, or an arbitrary stop. Foundationalists answer that basic sensory experiences halt the chain safely like concrete footings beneath a house. In this unit, Wilfrid Sellars attacks that idea as the Myth of the Given, arguing a raw sensation cannot justify anything unless you already possess concepts, while Laurence BonJour weighs coherentism—a web of mutually supporting beliefs—against revised forms of foundationalism.',
+      simpleIntroHi:
+        'किसी जिज्ञासु बच्चे से हर जवाब पर ’क्यों?’ सुनते रहिए, तो हर उत्तर एक नए सवाल को जन्म देता है। विश्वासों के साथ भी यही होता है: अगर विश्वास A का कारण B है और B का C, तो यह कड़ी कहाँ रुकेगी? पुराने संदेहवादियों ने कहा कि इसके तीन ही बुरे नतीजे (**Agrippan Trilemma**) हैं: अनंत सिलसिला, गोल चक्कर, या मनमानी रोक। **Foundationalists** कहते हैं कि सीधे इंद्रिय-अनुभव इस कड़ी को ज़मीन की तरह रोक लेते हैं। इस unit में **Wilfrid Sellars** उस विचार पर **Myth of the Given** कहकर हमला करते हैं, जबकि **Laurence BonJour** एक तैरते बेड़े जैसे आपसी जुड़ाव (**Coherentism**) और परिष्कृत आधारवाद के बीच की लड़ाई समझाते हैं।',
       readingGuides: [
         {
           citation: 'Wilfrid Sellars, Does Empirical Knowledge Have a Foundation? (2008)',
@@ -393,6 +449,10 @@ const suite: CourseStudySuite = {
             'Sellars challenges the comforting idea that pure sensory flashes—just feeling redness—can automatically anchor all our knowledge without help from language or concepts. A parrot or thermometer reacts to red light without knowing anything. To justify a belief, an experience must enter the logical space of reasons, where we can question, infer, and defend claims.',
           deepInsight:
             'Sellars dismantles the Myth of the Given—the claim that non-conceptual episodes can be both causally immediate and epistemically authoritative. Justification requires placing beliefs within the normative space of reasons rather than mere causal impact. Rather than flatly rejecting foundations, Sellars reinterprets observation reports as reliable social-conceptual responses whose authority depends on broader background competence.',
+          simpleTakeawayHi:
+            'Sellars इस आरामदायक विचार को चुनौती देते हैं कि शुद्ध इंद्रिय-झलक—जैसे बस ’लालपन’ महसूस करना—बिना भाषा या **concepts** की मदद के हमारे पूरे ज्ञान की नींव बन सकती है। एक तोता या थर्मामीटर भी लाल रंग या गर्मी पर प्रतिक्रिया करता है, पर उसे ’ज्ञान’ नहीं होता! किसी अनुभव को सबूत बनने के लिए **logical space of reasons** में आना ज़रूरी है, जहाँ हम तर्क दे और सवाल पूछ सकें।',
+          deepInsightHi:
+            'Sellars **Myth of the Given** का खंडन करते हैं—यानी यह भ्रम कि बिना सोच-विचार और **concepts** (*non-conceptual*) वाले अनुभव एक साथ मात्र भौतिक कारण भी हों और ज्ञान को सही ठहराने वाले अधिकारी भी। वे आधारों को पूरी तरह खत्म करने के बजाय अवलोकन को एक सामाजिक-व्यावहारिक अभ्यास के रूप में देखते हैं, और विज्ञान को उसकी खुद को सुधारने की क्षमता पर टिका मानते हैं।',
         },
         {
           citation: 'Laurence BonJour, The Dialectic of Foundationalism and Coherentism (2017)',
@@ -400,6 +460,10 @@ const suite: CourseStudySuite = {
             'BonJour maps the classic tug-of-war over how beliefs get justified. If foundations cannot stop the endless why? chain without seeming arbitrary, maybe beliefs support one another like interlocking planks in a raft floating at sea (coherentism). Yet pure coherence seems cut off from the real world—pushing BonJour to explore whether direct conscious awareness can safely anchor us after all.',
           deepInsight:
             'BonJour frames the epistemic regress problem (Agrippan trilemma) and systematically evaluates classical foundationalism against coherentism. After exposing coherentism’s vulnerability to the input and alternative-coherent-systems objections, he probes modest foundationalism and direct acquaintance with one’s own conscious states as ways to combine rational non-arbitrariness with world-directed constraint.',
+          simpleTakeawayHi:
+            'BonJour यह दिखाते हैं कि विश्वासों को सही ठहराने की रस्साकशी कैसे चलती है। अगर कच्ची नींव मनमानी लगे, तो शायद सारे विश्वास समुद्र में तैरती नाव की लकड़ियों की तरह एक-दूसरे को संभालते हैं (**Coherentism**)। पर शुद्ध सामंजस्य बाहरी दुनिया से कटा हुआ एक सुसंगत सपना भी हो सकता है—इसलिए BonJour आखिर में पूछते हैं कि क्या खुद अपनी चेतना का सीधा अनुभव हमें सुरक्षित नींव दे सकता है।',
+          deepInsightHi:
+            'BonJour **epistemic regress problem** को रखकर शास्त्रीय आधारवाद और सुसंगतवाद (*coherentism*) का बारीक मूल्यांकन करते हैं। *Coherentism* के खिलाफ **input objection** और **alternative coherent systems** जैसी कमज़ोरियाँ दिखाने के बाद वे नरम आधारवाद और अपने मानसिक अनुभवों से सीधे परिचय (**direct acquaintance**) की संभावना तलाशते हैं।',
         },
       ],
       concepts: [
@@ -407,6 +471,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Wilfrid Sellars (2008): Refuting "The Myth of the Given" & The Logical Space of Reasons',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Wilfrid Sellars (2008) ने Locke, Russell और Ayer के इस विचार को **Myth of the Given** कहकर तोड़ा कि बिना किसी सोच या भाषा के मिलने वाले कच्चे ’sense-data’ (जैसे सिर्फ एक लाल धब्बा दिखना) हमारे ज्ञान की अटल नींव हो सकते हैं। एक स्मोक-अलार्म भी धुएँ पर बजता है, पर वह कुछ ’जानता’ नहीं! किसी अनुभव के आधार पर दावा करने के लिए हमें पहले से ’लाल’, ’रोशनी’ और ’भ्रम’ जैसे **concepts** जानने पड़ते हैं।',
+          simpleDeepHi:
+            'Sellars का कहना है कि ’जानना’ दिमाग में न्यूरॉन चलने की कोई जैविक घटना नहीं है—बल्कि यह किसी दावे को **Logical Space of Reasons** (जहाँ कारण दिए और माँगे जाते हैं) में रखना है। इसका मतलब यह नहीं कि इंद्रियों का कोई रोल नहीं, बल्कि विज्ञान किसी अटल निचली फर्श पर नहीं टिकता; वह एक **self-correcting enterprise** है जो किसी भी पुराने अवलोकन को ज़रूरत पड़ने पर खुद सुधार सकता है।',
           layer1_whatIsIt:
             'In his landmark excerpt *"Does Empirical Knowledge Have a Foundation?"* (`Sosa et al. 2008, pp. 94–98`, from *Empiricism and the Philosophy of Mind*), **Wilfrid Sellars** explodes classical empiricist foundationalism (**Locke, Russell, Ayer’s raw *"sense-data"***) as **"The Myth of the Given"**: exposing the fatal confusion between **(1) non-conceptual causal sensory hits (`a sharp photon tickling the retina`)** and **(2) conceptually articulated *epistemic justification* operating strictly inside the normative "Logical Space of Reasons"!**',
           layer2_whyItMattersAndAnalogy:
@@ -424,6 +492,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Laurence BonJour (2017): The Epistemic Regress Problem (Agrippan Trilemma)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Laurence BonJour (2017) **Epistemic Regress Problem** की चार ही संभावनाएँ गिनते हैं: या तो कारणों की कड़ी अनंत चलती रहे, या गोल घूमकर वापस आए, या किसी मनमाने बिंदु पर रुक जाए, या फिर कुछ ऐसे **Basic Beliefs** हों जो खुद अपनी रोशनी से चमकते हों (**Foundationalism**)। इसके ठीक उलट **Coherentism** (Neurath की समुद्र में तैरती नाव की तरह) कहता है कि कोई एक ईंट सबसे नीचे नहीं, बल्कि सभी विश्वास एक जाल में एक-दूसरे को थामते हैं।',
+          simpleDeepHi:
+            'BonJour दोनों पक्षों की कमज़ोरियाँ तौलते हैं: मजबूत आधारवाद **Myth of the Given** और मेटा-विश्वासों के नए *regress* में फँसता है (’यह कैसे पता कि यह अनुभव सच की गारंटी है?’); वहीं शुद्ध *Coherentism* के सामने तीन बड़े खतरे हैं—बाहरी दुनिया के अनुभव (**Input**) को कैसे शामिल करे, एक ही जैसे दो काल्पनिक सुसंगत किस्सों (**Alternative Coherent Systems**) में से किसे चुने, और क्या सुसंगतता ही सच का रास्ता है।',
           layer1_whatIsIt:
             'In *"The dialectic of foundationalism and coherentism"* (*Blackwell Guide to Epistemology*, 2017, pp. 117–142), **Laurence BonJour** presents the rigorous logical engine driving the entire foundations battle (**The Epistemic Regress Argument / Agrippan Trilemma**): If knowing/justifying belief B₁ requires holding inferential reason B₂, and B₂ requires B₃... how does justification avoid crashing into **(1) Infinite Regress**, **(2) Vicious Circularity**, **(3) Unjustified Dogmatic Stop**, OR **(4) Non-Inferential Basic Beliefs (`Foundationalism`)** vs. **(5) Holistic Mutual System Support (`Coherentism`)**?!',
           layer2_whyItMattersAndAnalogy:
@@ -441,6 +513,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Foundationalism vs. Coherentism Verdict: Direct Acquaintance, Neurath’s Boat & Foundherentism',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Sellars और BonJour की बहस का आधुनिक निचोड़ **Susan Haack** की **Crossword Puzzle Analogy** में बहुत साफ दिखता है। जैसे क्रॉसवर्ड भरते वक्त हमें संकेतों (**Clues** = अनुभव के संकेत) की भी ज़रूरत होती है और पहले से भरे गए दूसरे शब्दों से मेल खाने (**Cross-checking** = आपसी सुसंगतता) की भी—कोई भी शब्द पत्थर की लकीर नहीं होता, और न ही पूरा क्रॉसवर्ड हवा में बनता है!',
+          simpleDeepHi:
+            'आज लगभग कोई भी दार्शनिक न तो Descartes जैसा अभेद्य *Sense-Data Foundationalism* मानता है और न ही बाहरी दुनिया से कटा *Armchair Coherentism*। इसके बजाय **Moderate Foundationalism** (जो चेतना के सीधे परिचय यानी *direct acquaintance* और सुधर सकने वाले अनुभवों पर टिकता है) और **Foundherentism** (जो अनुभव और सुसंगतता दोनों को जोड़ता है) बीच का सबसे मजबूत रास्ता बनते हैं।',
           layer1_whatIsIt:
             'Weighing **Sellars (`2008`)** directly against **BonJour (`2017`)** clarifies why virtually no living epistemologist defends either **naive Cartesian Infallible Sense-Data Foundationalism** OR **hermetically sealed pure armchair Coherentism**: modern epistemology synthesizes **defeasible experiential grounding (`moderate acquaintance / non-Mythical seemings`)** together with **holistic mutual coherence (`Sellars’s self-correcting enterprise` & `Susan Haack’s crossword puzzle Foundherentism`)**!',
           layer2_whyItMattersAndAnalogy:
@@ -541,6 +617,8 @@ const suite: CourseStudySuite = {
         'Examines the naturalistic turn away from traditional armchair justification toward cognitive science, reliable processes, and experimental metaphilosophy via **W. V. O. Quine (2008)** (*"Epistemology Naturalized"*, pp. 528–537), **Alvin Goldman (2008)** (*"What is Justified Belief?"*, pp. 333–347), and **Wesley Buckwalter (2024)** (*"A Guide to Thought Experiments in Epistemology"*, 3rd ed.).',
       simpleIntro:
         'Instead of sitting in an armchair inventing airtight definitions of knowledge, what if philosophy teamed up with psychology and brain science to study how real humans actually form reliable beliefs? W. V. O. Quine makes that bold proposal in Epistemology Naturalized—suggesting we hand the question of how limited sensory inputs produce rich theories over to empirical psychology, sparking fierce debate over whether science can capture what we ought to believe. Alvin Goldman offers a bridge with process reliabilism: a belief counts as justified when produced by a trustworthy cognitive habit like sharp vision rather than wishful thinking. Finally, Wesley Buckwalter shows how experimental philosophy tests real people’s intuitions about thought experiments.',
+      simpleIntroHi:
+        'आरामकुर्सी पर बैठकर ज्ञान की अचूक परिभाषाएँ गढ़ने के बजाय, क्या हो अगर दर्शनशास्त्र मनोविज्ञान और विज्ञान के साथ मिलकर यह पढ़े कि असली इंसान भरोसेमंद विश्वास कैसे बनाते हैं? **W. V. O. Quine** अपने मशहूर लेख *Epistemology Naturalized* में यही सुझाव देते हैं—कि ज्ञान की जांच को **empirical psychology** का हिस्सा बना दो, हालांकि **Jaegwon Kim** चेतावनी देते हैं कि इससे ’सही क्या होना चाहिए’ (*normativity*) छूट जाता है। इसके बाद **Alvin Goldman** **Process Reliabilism** के ज़रिए इस कमी को भरते हैं, और **Wesley Buckwalter** दिखाते हैं कि **Experimental Philosophy (X-Phi)** दार्शनिक कहानियों पर आम लोगों के सोचने के तरीकों को कैसे परखती है।',
       readingGuides: [
         {
           citation: 'W. V. O. Quine, Epistemology Naturalized (2008)',
@@ -548,6 +626,10 @@ const suite: CourseStudySuite = {
             'Quine argues that the traditional quest to prove science from pure logic and sensory certainty has failed completely. Instead of trying to build knowledge from scratch outside science, epistemologists should study how real human brains turn tiny hits of light and sound into whole maps of the physical world—making epistemology a chapter of psychology.',
           deepInsight:
             'Following Carnap’s failure to reduce theoretical sentences to sensory observation, Quine urges replacing foundationalist justification with naturalistic description of the causal link between sensory stimulation and scientific theory. Critics like Jaegwon Kim object that stripping away normative evaluation (what counts as good evidence) leaves Quine changing the subject rather than answering epistemology.',
+          simpleTakeawayHi:
+            'Quine कहते हैं कि शुद्ध तर्क और पक्के इंद्रिय-अनुभवों से विज्ञान को साबित करने का पुराना दार्शनिक सपना पूरी तरह नाकाम हो चुका है। दुनिया के बाहर खड़े होकर ज्ञान की नींव बनाने के बजाय हमें अध्ययन करना चाहिए कि असली इंसानी दिमाग रोशनी और आवाज़ के छोटे संकेतों से पूरी भौतिक दुनिया का नक्शा कैसे बना लेता है—यानी **Epistemology** को मनोविज्ञान का एक अध्याय बन जाना चाहिए।',
+          deepInsightHi:
+            'Carnap द्वारा सैद्धांतिक वाक्यों को इंद्रिय-अवलोकन में बदलने की विफलता के बाद, Quine आधारवादी न्याय-सिद्धांत को छोड़कर संवेदी उत्तेजना और वैज्ञानिक सिद्धांत के बीच के **causal** संबंध के **naturalistic description** की वकालत करते हैं। Jaegwon Kim आपत्ति करते हैं कि ’क्या सही सबूत है’ जैसे परखने वाले सवाल (*normativity*) हटा देने से Quine मूल दार्शनिक सवाल ही बदल देते हैं।',
         },
         {
           citation: 'Alvin Goldman, What is Justified Belief? (2008)',
@@ -555,6 +637,10 @@ const suite: CourseStudySuite = {
             'Why is trusting careful memory justified while trusting a horoscope is not? Goldman offers a delightfully simple answer: a belief is justified whenever it comes from a reliable mental process—one that produces mostly true beliefs in the real world. You do not even have to inspect your brain’s wiring to benefit from its reliability.',
           deepInsight:
             'Goldman pioneers externalist process reliabilism, defining justification in terms of truth-conducive cognitive mechanisms rather than internal conscious access. While cleanly naturalizing epistemic normativity, the view faces two iconic counterexamples: BonJour’s reliable clairvoyant (reliability without subjective evidence appears insufficient) and the New Evil Demon problem (deceived victims still seem intuitively justified).',
+          simpleTakeawayHi:
+            'सावधानी से की गई याददाश्त पर भरोसा करना सही और राशिफल पर भरोसा करना गलत क्यों है? Goldman एक सीधा और ताज़ा जवाब देते हैं: कोई विश्वास तब **Justified** होता है जब वह एक ऐसे भरोसेमंद मानसिक तरीके (**reliable process**—जैसे स्वस्थ आँखें या सही तर्क) से पैदा हो जो असल दुनिया में ज़्यादातर सच नतीजे देता है। इसके लिए आपको खुद अपने दिमाग के भीतर झाँकने की ज़रूरत भी नहीं।',
+          deepInsightHi:
+            'Goldman **externalist process reliabilism** की शुरुआत करते हैं, जो भीतर की सचेत पहुँच के बजाय सच तक ले जाने वाले मानसिक तरीकों से **justification** को परिभाषित करते हैं। हालांकि प्राकृतिक दुनिया में फिट होने वाले इस सिद्धांत को दो बड़ी चुनौतियों का सामना करना पड़ता है: BonJour का विश्वसनीय भविष्यवक्ता (*clairvoyant*) और **New Evil Demon** की समस्या।',
         },
         {
           citation: 'Wesley Buckwalter, A Guide to Thought Experiments in Epistemology (2024)',
@@ -562,6 +648,10 @@ const suite: CourseStudySuite = {
             'Philosophers love wild stories—broken clocks, evil demons, fake barns—to test what counts as knowledge. Buckwalter asks a practical check: do ordinary people actually agree with philosophers’ verdicts about those stories, or do results shift with framing and background? Experimental philosophy treats armchair intuitions as real psychological data worth testing carefully.',
           deepInsight:
             'Buckwalter audits the role of intuition pumps and thought experiments across contemporary epistemology through the lens of experimental philosophy (X-Phi). Examining empirical studies on Gettier cases, fake-barn scenarios, and contextualism, he explores when variation across demographics or framing reveals cognitive bias versus genuine conceptual sensitivity, sharpening philosophical methodology.',
+          simpleTakeawayHi:
+            'दार्शनिक ज्ञान को परखने के लिए अजीब कहानियाँ—टूटी घड़ियाँ, नकली खलिहान, शैतान—बनाते हैं। Buckwalter एक व्यावहारिक जांच करते हैं: क्या आम लोग उन कहानियों पर दार्शनिकों से सहमत होते हैं, या कहानी सुनाने के तरीके और पृष्ठभूमि बदलने से उनके जवाब बदल जाते हैं? **Experimental Philosophy (X-Phi)** आरामकुर्सी की सहज समझ को वैज्ञानिक डेटा की तरह परखती है।',
+          deepInsightHi:
+            'Buckwalter समकालीन **Epistemology** में **thought experiments** और *intuition pumps* की भूमिका का X-Phi के नजरिए से ऑडिट करते हैं। *Gettier cases*, *fake-barn* परिदृश्यों और *contextualism* पर हुए प्रयोगों को देखकर वे जाँचते हैं कि कब लोगों के जवाबों में फर्क **cognitive bias** दिखाता है और कब भाषा या **concepts** की असली संवेदनशीलता।',
         },
       ],
       concepts: [
@@ -569,6 +659,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'W. V. O. Quine (2008): Epistemology Naturalized & Jaegwon Kim’s Normativity Objection',
           tier: 'Basic',
+          simpleBasicsHi:
+            'W. V. O. Quine (2008) ऐलान करते हैं कि Descartes और Rudolf Carnap का यह सपना मर चुका है कि विज्ञान को सिर्फ इंद्रियों के पक्के अनुभवों और तर्क से नीचे से ऊपर तक साबित किया जा सकता है। Hume ने दिखाया कि एक-दो अनुभव से भविष्य के कानून नहीं निकलते, और Carnap के अर्थ-परिवर्तन भी फेल रहे। इसलिए Quine कहते हैं कि **Epistemology** को ’प्रथम दर्शन’ छोड़कर **Empirical Psychology** का हिस्सा बन जाना चाहिए (**Naturalism**)।',
+          simpleDeepHi:
+            'लेकिन **Jaegwon Kim** एक तीखा सवाल उठाते हैं: **Epistemology** का काम केवल यह *बताना* नहीं कि दिमाग कैसे सोचता है, बल्कि यह *तय करना* है कि कौन-सा विश्वास **justified** (सही/उचित) है और कौन-सा नहीं! अगर आप मूल्यांकन (*normativity / ’ought’*) को निकालकर सिर्फ कारण-प्रभाव का वर्णन करेंगे, तो आप सवाल का जवाब नहीं दे रहे बल्कि विषय ही बदल रहे हैं।',
           layer1_whatIsIt:
             'In his revolutionary manifesto *"Epistemology Naturalized"* (`Sosa et al. 2008, pp. 528–537`, orig. 1969), **W. V. O. Quine** declares the centuries-old Cartesian–Carnapian dream of **deriving science securely from infallible sense-data foundations** dead—calling philosophers to abandon armchair "First Philosophy" completely and rebuild epistemology **simply as a descriptive chapter of empirical psychology and cognitive neuroscience**: studying *scientifically how limited human brains take meager two-dimensional retinal nerve-inputs and construct rich four-dimensional theories of the world!*',
           layer2_whyItMattersAndAnalogy:
@@ -586,6 +680,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Alvin Goldman (2008): Process Reliabilism vs. Clairvoyance & Evil Demon Challenges',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Kim की इसी चुनौती का जवाब प्राकृतिक दुनिया में रहकर **Alvin Goldman** (2008) देते हैं। उनके **Process Reliabilism** के अनुसार एक विश्वास इसलिए उचित (**Justified**) है क्योंकि वह एक ऐसे मानसिक तरीके (*reliable cognitive process*—जैसे अच्छी नज़र, याददाश्त, या सही अनुमान) से बना है जो लगातार ऊँचे अनुपात में सच देता है। एक छोटे बच्चे को यह समझाने की ज़रूरत नहीं कि उसकी आँखें कैसे काम करती हैं—उसका पहचानना फिर भी *Externalism* की वजह से सही है!',
+          simpleDeepHi:
+            'इस मज़बूत सिद्धांत के सामने तीन प्रसिद्ध चुनौतियाँ आती हैं: (1) **Norman the Clairvoyant** (उसके पास जादुई विश्वसनीय शक्ति है, पर खुद उसे कोई सबूत नहीं दिखता—फिर भी क्या वह *justified* है?); (2) **New Evil Demon** (अगर कोई राक्षस मुझे धोखा दे रहा है पर मैं सामान्य तर्क से सोच रहा हूँ, तो प्रक्रिया *unreliable* होकर भी हम उसे *justified* मानते हैं); और (3) **Generality Problem** (किसी खास घटना में ’प्रक्रिया’ को कितना बड़ा या छोटा मानें)।',
           layer1_whatIsIt:
             'Rescuing normative Epistemology *inside* a naturalistic worldview (`answering Kim’s critique of Quine!`), **Alvin Goldman (2008)** (*"What is Justified Belief?"*, pp. 333–347) proposes **Process Reliabilism**: a belief B counts as **Epistemically Justified** (`not by transparent conscious reasons, Cartesian introspections, or internal arguments!`) if and only if B is **produced (`or sustained`) by a reliable cognitive belief-forming process**—one possessing a high objective tendency to produce **true beliefs rather than falsehoods (`truth-ratio`!)**!',
           layer2_whyItMattersAndAnalogy:
@@ -603,6 +701,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Wesley Buckwalter (2024): Auditing Thought Experiments & Experimental Philosophy (X-Phi)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'पूरे पाठ्यक्रम का समापन करते हुए **Wesley Buckwalter** (2024) खुद **Epistemology** के सबसे बड़े औज़ार—**Thought Experiments** (*Gettier के 10 सिक्के, Fake Barns, BIV, Norman*)—को विज्ञान की कसौटी पर रखते हैं! साठ साल तक दार्शनिकों ने मान लिया कि ’हर कोई ऐसा ही सोचेगा’। **Experimental Philosophy (X-Phi)** ने असल लोगों से पूछकर जांच की कि क्या सचमुच ऐसा है।',
+          simpleDeepHi:
+            'Buckwalter दिखाते हैं कि ये कहानियाँ अलग-अलग पहलुओं (जैसे किस्मत और उचित कारण) को अलग करने में बेहद काम आती हैं, पर प्रयोगों से पता चला कि कभी-कभी लोगों के जवाब कहानी सुनाने के ढंग (*framing biases*) से भी हिल जाते हैं। फिर भी *Gettier* के मूल **anti-luck** निष्कर्ष विभिन्न संस्कृतियों और भाषाओं में बेहद मज़बूत पाए गए—जो दार्शनिक सहज ज्ञान (*armchair intuition*) को **empirical** जांच के साथ संतुलित करने का रास्ता दिखाते हैं।',
           layer1_whatIsIt:
             'Concluding the entire course with cutting-edge twenty-first-century metaphilosophy, **Wesley Buckwalter (2024)** (*"A Guide to Thought Experiments in Epistemology"*, *Contemporary Debates in Epistemology*, 3rd ed.) places **epistemology’s own core method—Thought Experiments (`Gettier coins, Fake Barns, Truetemp/Norman, Brain-in-a-Vat, Chinese Rooms`)**—under **empirical naturalistic audit (`Experimental Philosophy / X-Phi`)**: probing how intuitions vary across phrasing, culture, expertise, and stakes, and clarifying whether philosopher intuitions discover genuine knowledge boundaries or merely **folk-linguistic bias!**',
           layer2_whyItMattersAndAnalogy:

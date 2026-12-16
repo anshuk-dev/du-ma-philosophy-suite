@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Could a 2,500-year-old Sanskrit grammar rulebook have something urgent to teach modern computer scientists, cognitive psychologists, and AI researchers? Topics in Indian Philosophy: Contemporary Reflections proves it does! This course pairs four giants of classical Indian thought with cutting-edge debates in linguistics, perception, aesthetics, and brain science. First, Pāṇini’s computational grammar and Bhartṛhari’s holistic theory of sentence meaning meet modern linguistics. Next, Buddhist thinker Dignāga’s startling idea—that words define things by ruling out what they are not—illuminates visual illusions. Then Ānandavardhana explores how poetry evokes unspoken emotion (dhvani). Finally, modern research on a geometric ’language of thought’ brings ancient and contemporary minds together.',
+    simpleOverviewHi:
+      'क्या कोई 2,500 साल पुरानी संस्कृत grammar की किताब आज के computer scientists, cognitive psychologists और AI researchers को कुछ ज़रूरी बात सिखा सकती है? ’Topics in Indian Philosophy: Contemporary Reflections’ साबित करता है कि हाँ, बिल्कुल सिखा सकती है! इस course में हम प्राचीन भारतीय दर्शन के चार बड़े नामों को आज की linguistics, perception, aesthetics और brain science की बहसों के साथ जोड़कर देखते हैं। पहले Pāṇini की computational grammar और Bhartṛhari की sentence-meaning theory आधुनिक linguistics से जुड़ती है, फिर Buddhist thinker Dignāga का apoha विचार (कि शब्द चीज़ों को दूसरों से अलग करके बताते हैं) visual illusions को समझने में मदद करता है। इसके बाद Ānandavardhana दिखाते हैं कि कविता अनकही भावना (dhvani और rasa) कैसे जगाती है, और आखिर में ’language of thought’ पर आज की geometric research प्राचीन और आधुनिक दिमाग को एक साथ लाती है।',
     whatIsIt:
       'Topics in Indian Philosophy: Contemporary Reflections—DU M.A. Elective DSE 4 (`CBCS PHIL 324`)—puts **classical Indian philosophy of language, logic, and aesthetics** (*Pāṇini, Bhartṛhari, Dignāga, and Ānandavardhana*) into direct conversation with **modern cognitive science, formal computation, linguistics, visual modularity, and Dehaene’s symbolic "Language of Thought."** Rather than treating ancient Sanskrit treatises as dusty museum relics, DSE 4 shows how Indian theories of **generative rules, sentence-holism (*sphoṭa*), exclusion-semantics (*apoha*), and aesthetic suggestion (*dhvani*)** directly illuminate twenty-first-century puzzles of mental representation.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'This unit explores the classical Indian roots of formal linguistics and cognitive architecture via **Pāṇini’s *Aṣṭādhyāyī*** (focusing on `5.2.93` *indriya*, *jñāna*, *saṃjñāna*, contextualized with *Śatapatha Brāhmaṇa 6.1.1.2* & **John Kadvany 2016** on formal computation) and **Bhartṛhari’s *Vākyapadīya* Vol. I** (trans. K. A. S. Iyer; **John Brough 1953**) introducing **Śabda-tattva**, **Sphoṭa**, and **unconscious grammatical cognition**.',
       simpleIntro:
         'When you hear a friend say, ’Watch out, there’s a step!’ you don’t pause to add up word one plus word two like beads on a string—the whole meaning hits you in a single flash. Centuries ago, Indian thinkers asked two remarkably modern questions about that everyday miracle: how do grammar rules work like an exact computer program, and how does meaning leap from sounds to your mind? Here we see Pāṇini build an ultra-compact rule system for language and senses, and watch Bhartṛhari argue that a whole sentence carries an indivisible flash of insight (sphoṭa) rather than disconnected word-chunks.',
+      simpleIntroHi:
+        'जब कोई दोस्त आपसे कहता है, ’संभल कर, आगे सीढ़ी है!’, तो आप एक-एक शब्द को माला के दानों की तरह जोड़कर मतलब नहीं निकालते — पूरी बात एक झटके में समझ आ जाती है। सदियों पहले भारतीय दार्शनिकों ने इस रोज़मर्रा के करिश्मे पर दो बेहद आधुनिक सवाल पूछे: भाषा के rules एक सटीक computer program की तरह कैसे काम करते हैं, और आवाज़ से निकलकर अर्थ दिमाग तक कैसे पहुँचता है? यहाँ हम देखते हैं कि Pāṇini भाषा और indriya के लिए कितना compact rule system बनाते हैं, और Bhartṛhari तर्क देते हैं कि पूरा वाक्य टुकड़ों के बजाय एक indivisible flash of insight (sphoṭa) देता है।',
       readingGuides: [
         {
           citation: 'Pāṇini (Aṣṭādhyāyī 5.2.93), Kadvany (2016), Bhartṛhari (Vākyapadīya I, Iyer 1965) & Brough (1953)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Pāṇini wrote grammar rules so tight and systematic that John Kadvany compares them to modern computer algorithms—even examining how words for ’sense organs’ (indriya) tie into knowing. Meanwhile, Bhartṛhari (explained clearly by John Brough) argues meaning isn’t built one isolated word at a time: just like a melody makes sense as a whole tune, a sentence triggers one unified flash of understanding (sphoṭa).',
           deepInsight:
             'This cluster links Pāṇini’s rule-ordered generative formalism (meta-rules, recursion, and sūtra 5.2.93 on indriya as sign of Indra/mind) via Kadvany with Bhartṛhari’s Vākyapadīya I (Brahmakāṇḍa). Brough’s 1953 rehabilitation translates sphoṭa out of mystified ’sound-substance’ readings into structuralist linguistics, defending sentence-holism (akhaṇḍa-pakṣa) and pre-reflective verbal cognition (śabdabhāvanā) against atomistic word-meaning theories.',
+          simpleTakeawayHi:
+            'Pāṇini ने grammar के नियम इतने सटीक और व्यवस्थित लिखे कि John Kadvany उनकी तुलना आज के computer algorithms से करते हैं — यहाँ तक कि वे यह भी जांचते हैं कि ’sense organs’ (indriya) वाले शब्द जानने की प्रक्रिया से कैसे जुड़ते हैं। वहीं Bhartṛhari (जिन्हें John Brough साफ भाषा में समझाते हैं) कहते हैं कि मतलब एक-एक शब्द जोड़कर नहीं बनता: जैसे पूरी धुन मिलकर गाना बनती है, वैसे ही पूरा वाक्य एक साथ समझ की एक चमक (sphoṭa) पैदा करता है।',
+          deepInsightHi:
+            'यह reading cluster Pāṇini के rule-ordered generative formalism (meta-rules, recursion, और indriya को Indra/mind के संकेत के रूप में समझाने वाला sūtra 5.2.93) को Kadvany के ज़रिए Bhartṛhari के Vākyapadīya I (Brahmakāṇḍa) से जोड़ता है। John Brough का 1953 वाला लेख sphoṭa को किसी रहस्यमयी ’sound-substance’ की गलतफहमी से निकालकर structuralist linguistics में लाता है, और शब्द-दर-शब्द (atomistic) अर्थ-सिद्धांत के खिलाफ sentence-holism (akhaṇḍa-pakṣa) तथा pre-reflective verbal cognition (śabdabhāvanā) को मज़बूती से खड़ा करता है।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Pāṇini’s Aṣṭādhyāyī (5.2.93): Indriya, Cognition & Formal Computation (Kadvany 2016)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Pāṇini की Aṣṭādhyāyī (~5th–4th century BCE) सिर्फ संस्कृत सीखने की किताब नहीं है, बल्कि दुनिया का सबसे पुराना generative formal system है जिसमें लगभग 4,000 algebraic sūtras हैं। मान लीजिए जैसे आज के computer compilers कुछ छोटे-छोटे rules और variables के ज़रिए पूरा code पढ़ लेते हैं, वैसे ही Pāṇini ने पूरी बोली जाने वाली संस्कृत को एक algorithmic grammar में समेट दिया, और sūtra 5.2.93 में indriya शब्द की जड़ें भी खोजकर mind (Indra / Prāṇa / Ātman) से जोड़ीं।',
+          simpleDeepHi:
+            'Kadvany (2016) दिखाते हैं कि Pāṇini ने modern computation (Post और Chomsky) जैसे meta-tags (it), zero-deletion (lopa), और recursive algorithms का इस्तेमाल हज़ारों साल पहले कर लिया था। साथ ही Aṣṭādhyāyī 5.2.93 (Śatapatha, Mahābhārata और Amarakośa के हवालों के साथ) indriyam को पाँच तरह से Indra यानी भीतरी Prāṇa या Ātman का संकेत (indraliṅgam, indradṛṣṭam आदि) बताकर grammar को सीधे cognitive philosophy की नींव से जोड़ता है।',
           layer1_whatIsIt:
             'Pāṇini’s monumental **Aṣṭādhyāyī** (~5th–4th century BCE) isn’t merely a Sanskrit rule-book—it is the world’s earliest **generative formal system** (`~4,000 algebraic sūtras`). Right inside `Aṣṭādhyāyī 5.2.93` (*"indriyam indraliṅgam indradṛṣṭam indrasṛṣṭam indrajuṣṭam indradattam iti vā"*), Pāṇini anchors cognitive philosophy in grammar (`citing Śatapatha 6.1.1.2 where Indra = Prāṇa/Ātman`), while **John Kadvany (2016)** demonstrates how Pāṇini invented **metalanguage markers (*it / anubandha*), recursion, and rewrite rules** mathematically equivalent to modern **Emil Post / Chomsky / Turing computation**!',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Bhartṛhari’s Vākyapadīya (Vol. I): Sphoṭa Theory & Unconscious Verbal Cognition',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Bhartṛhari अपने ग्रंथ Vākyapadīya Vol. I (Brahmakāṇḍa) में Sphoṭa-vāda का बड़ा सिद्धांत देते हैं: दुनिया में कोई भी सोच या समझ भाषा और शब्द से पूरी तरह अलग नहीं होती (na so ’sti pratyayo loke yaḥ śabdānugamād ṛte)। उदाहरण के लिए, जब कोई ’COW’ बोलता है, तो /k/ की आवाज़ हवा में गायब होने के बाद ही /aʊ/ की आवाज़ आती है — फिर भी आपके दिमाग में पूरा शब्द एक साथ चमकता है, इसी एकीकृत समझ की चमक को Sphoṭa (या Pratibhā) कहते हैं।',
+          simpleDeepHi:
+            'Bhartṛhari के अनुसार Śabda-Brahman (Śabda-Tattva) ही वह चेतन आधार है जिससे सोच और जगत दोनों आकार लेते हैं, और वाणी तीन स्तरों से गुजरकर बाहर आती है: Paśyantī (भीतरी अविभाज्य दृष्टि), Madhyamā (मानसिक रूप), और Vaikharī (बोलने पर सुनाई देने वाली ध्वनि)। क्रम से आने वाली और मिटने वाली ध्वनियाँ अलग-अलग होते हुए भी अंदर मौजूद एक indivisible Sphoṭa को प्रकट करती हैं, और जन्मजात word–thought fusion की यह बात आधुनिक Chomsky की cognitive linguistics से जुड़ती है।',
           layer1_whatIsIt:
             'In **Vākyapadīya Volume I (*Brahmakāṇḍa*)** (K. A. S. Iyer trans. 1965), fifth-century philosopher-grammarian **Bhartṛhari** advances one of linguistics’ boldest cognitive hypotheses (**Sphoṭa-vāda**): **thought and language are completely inseparable** (*"no cognition occurs in the world without being intertwined with word-meaning"* — *na so ’sti pratyayo loke yaḥ śabdānugamād ṛte*), and meaning flashes instantaneously as an **indivisible holistic unit (*Sphoṭa*)** rather than a loose chain of dead separate letter-sounds!',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'John Brough (1953): Rehabilitating Sphoṭa in Modern Linguistics & Sentence Holism',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '1953 के अपने मशहूर paper ’Some Indian Theories of Meaning’ में John Brough ने Bhartṛhari के Sphoṭa सिद्धांत को ’कोई रहस्यमयी संस्कृत जादू’ कहे जाने से बचाया और दिखाया कि यह आज की structural linguistics (Saussure और phoneme theory) के बहुत करीब है। आसान मिसाल लें: दिल्ली के तेज़ लहजे वाला कोई व्यक्ति और धीमे बोलने वाला कोई दूसरा व्यक्ति जब ’CAT’ बोलते हैं, तो आवाज़ की waves (Vaikṛta-dhvani: pitch, speed, loudness) बिल्कुल अलग होती हैं, फिर भी दिमाग एक ही स्थिर शब्द-रूप पहचान लेता है।',
+          simpleDeepHi:
+            'Brough (1953) साफ अंतर करते हैं कि पहले के व्याकरणकार Patañjali के लिए sphoṭa एक invariant sound-type या phoneme था (जबकि dhvani वास्तविक उच्चारण की आवाज़ थी), लेकिन Bhartṛhari इसे आगे बढ़ाकर indivisible Sentence-Sphoṭa तक ले जाते हैं। Brough यह भी समझाते हैं कि Prākṛta-dhvani (मूल ध्वनि-पैटर्न) और Vaikṛta-dhvani (बोलने वाले की रफ्तार या accent के बदलाव) को अलग रखने से पता चलता है कि वाक्य-समग्रता (sentence holism) शब्द-टुकड़ों के जोड़ पर नहीं बल्कि एक पूरे communicative flash पर टिकी है।',
           layer1_whatIsIt:
             'In his landmark paper *"Some Indian Theories of Meaning"* (*Transactions of the Philological Society* 52, 1953, pp. 161–176), Sanskritist-linguist **John Brough** rescues Bhartṛhari’s **Sphoṭa** doctrine from century-old Western dismissal (`"mystical Sanskrit magic"`), demonstrating that **Sphoṭa anticipates twentieth-century structural linguistics (*Saussurean sign*, *phonemes vs. allophones*, and *sentence-semantics holism*)** with extraordinary precision!',
           layer2_whyItMattersAndAnalogy:
@@ -202,6 +222,8 @@ const suite: CourseStudySuite = {
         'This unit examines the sharp boundary between **non-conceptual perception and conceptualized language/inference** via **Dignāga’s *Pramāṇasamuccaya* Chapter V (*Anyāpoha-pariccheda*, Hayes 1988 & Pind 2015)**—unveiling Buddhism’s radical negative semantics (`apoha`: words refer solely by **excluding the non-X**)—alongside **Dorsa Amir & Chaz Firestone’s (2025)** empirical cognitive-science test of **Visual Modularity & the Müller-Lyer Illusion** (*against simplistic WEIRD cultural claims!*).',
       simpleIntro:
         'Point to a cow and say ’cow’—how does one word cover millions of totally different spotted, brown, and white cows? Instead of claiming an invisible ’Cowness’ floats in the sky, Buddhist thinker Dignāga offers a brilliant twist called apoha (’exclusion’): the word ’cow’ simply marks off what is not a non-cow—like drawing a chalk circle by pushing everything else outside! This unit pairs Dignāga’s fierce nominalism (only unique momentary details are real; general labels are mental shortcuts) with Amir and Firestone’s 2025 psychology paper testing whether classic optical illusions are hardwired in our eyes or shaped by culture.',
+      simpleIntroHi:
+        'एक गाय की तरफ इशारा करके ’गाय’ कहिए — सोचिए, एक ही शब्द लाखों अलग-अलग चित्तीदार, भूरी और सफेद गायों को कैसे समेट लेता है? आसमान में तैरती किसी अदृश्य ’Cowness’ को मानने के बजाय Buddhist दार्शनिक Dignāga एक शानदार तरकीब बताते हैं जिसे apoha (’exclusion’) कहते हैं: ’गाय’ शब्द बस हर उस चीज़ को बाहर निकाल देता है जो non-cow है — जैसे बाकी सब कुछ बाहर धकेलकर चॉक से एक गोला खींच देना! यह unit Dignāga के तीखे nominalism (कि सिर्फ अनूठे क्षणिक ब्योरे असली हैं, और आम लेबल दिमाग के शॉर्टकट हैं) को Amir और Firestone के 2025 psychology paper से जोड़ता है, जो जांचता है कि optical illusions हमारी आंखों में जन्मजात हैं या संस्कृति से बनते हैं।',
       readingGuides: [
         {
           citation: 'Dignāga (Pramāṇasamuccaya Ch. V: Hayes 1988 & Pind 2015) & Amir & Firestone (2025)',
@@ -209,6 +231,10 @@ const suite: CourseStudySuite = {
             'Dignāga draws a sharp line between raw, one-of-a-kind reality you directly touch or see and the tidy labels your mind slaps onto it—arguing words work negatively by excluding what things aren’t. Jumping to modern psychology, Amir and Firestone examine the famous Müller-Lyer arrow illusion to ask: does growing up in carpentry-filled cities literally change how our eyes judge line length?',
           deepInsight:
             'Dignāga’s Pramāṇasamuccaya V (Anyāpoha-pariccheda, via Hayes and Pind) anchors Buddhist nominalism: only bare particulars (svalakṣaṇa) are causally efficacious reals, while universals (sāmānya-lakṣaṇa) are conceptual constructs (kalpanā) generated via double negation (anyāpoha). Pairing this with Amir & Firestone (2025) probes cognitive impenetrability and modularity—testing whether cultural experience penetrates early perception or operates post-perceptually.',
+          simpleTakeawayHi:
+            'Dignāga सीधे अनुभव होने वाली अनूठी असलियत और उस पर हमारे दिमाग द्वारा लगाए गए साफ-सुथरे लेबल्स के बीच तीखी लकीर खींचते हैं — उनका कहना है कि शब्द नकारात्मक तरीके से काम करते हैं, यानी वे जो नहीं हैं उसे बाहर करके मतलब बनाते हैं। फिर आज की psychology में आते हुए, Amir और Firestone मशहूर Müller-Lyer तीर वाले illusion को जांचते हैं ताकि पता चले कि क्या चौकोर इमारतों वाले शहरों में पलने-बढ़ने से सचमुच हमारी आंखों की लंबाई नापने का तरीका बदल जाता है।',
+          deepInsightHi:
+            'Dignāga का Pramāṇasamuccaya V (Anyāpoha-pariccheda, Hayes और Pind के ज़रिए) Buddhist nominalism की नींव रखता है: सिर्फ bare particulars (svalakṣaṇa) ही कार्य करने में सक्षम वास्तविक सत्ता (arthakriyā-samartha) हैं, जबकि universals (sāmānya-lakṣaṇa) दोहरे नकार (anyāpoha) से गढ़ी गई मानसिक रचनाएँ (kalpanā) हैं। इसे Amir & Firestone (2025) के साथ रखने से cognitive impenetrability और modularity की बहस खुलती है — यानी क्या सांस्कृतिक अनुभव शुरुआती perception के अंदर घुसता है या बाद की सोच के स्तर पर काम करता है।',
         },
       ],
       concepts: [
@@ -216,6 +242,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Dignāga: Svalakṣaṇa vs. Sāmānya-lakṣaṇa & Nominalism',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Pramāṇasamuccaya में Dignāga जानने के तरीके और असलियत को दो हिस्सों में बाँटते हैं: Direct Perception (Pratyakṣa) सिर्फ Svalakṣaṇa को पकड़ता है — यानी एकदम अनूठा, दोहराया न जा सकने वाला असली पल, जिसमें कोई शब्द या लेबल (kalpanāpoḍha) नहीं जुड़ा होता। मान लीजिए अभी आपकी चाय के प्याले पर पड़ती डूबते सूरज की एक चमकती बूंद: आंखें उस पल को बिना ’कप’ या ’नारंगी’ कहे सीधे पकड़ती हैं, लेकिन जैसे ही आप ’यह कप है’ बोलते हैं, दिमाग अपने बनाए आम खांचे (Sāmānya-lakṣaṇa) में चला जाता है।',
+          simpleDeepHi:
+            'Dignāga की इस Radical Epistemic Bifurcation (Pramāṇa-vyavasthā) में दोनों स्तर एक-दूसरे में नहीं घुलते: Pratyakṣa हमेशा क्षणिक, स्थान-समय में अनूठे और वास्तविक असर डालने वाले Svalakṣaṇa (जैसे असली आग जो जलाती है) को जानता है। इसके उलट भाषा और Anumāna (Inference) सिर्फ मानसिक कल्पनाओं (kalpanā) से बने Sāmānya-lakṣaṇa से काम चलाते हैं — यानी प्रत्यक्ष अनुभव और भाषा बिल्कुल अलग दो प्रमाण क्षेत्र हैं।',
           layer1_whatIsIt:
             'In *Pramāṇasamuccaya* (Ch. I & **Ch. V *Anyāpoha-pariccheda***, Hayes 1988 & **Ole Holten Pind 2015**), Buddhist master **Dignāga** splits reality and human cognition cleanly in two: **(1) Direct Perception (*Pratyakṣa*)** grasps strictly **Svalakṣaṇa**—the **unique, unrepeatable, ineffable real particular** free of all conceptual labels (`kalpanāpoḍha`)! **(2) Words and Inference (*Anumāna*)**, by contrast, NEVER touch unique real particulars directly; language operates solely over **Sāmānya-lakṣaṇa** (*mentally constructed general features*), making **verbal testimony a disguised species of inference (`śabda = anumāna`)**!',
           layer2_whyItMattersAndAnalogy:
@@ -233,6 +263,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Dignāga’s Anyāpoha Theory: How Words Mean by Excluding the Other (Ch. V)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Pramāṇasamuccaya के Chapter V (Anyāpoha-pariccheda) में Dignāga के सामने बड़ा सवाल आता है: अगर Buddhists किसी असली ’Cowness’ (jāti/universal) को नहीं मानते, तो ’गाय’ शब्द दुनिया की लाखों भूरी-काली गायों के लिए एक साथ कैसे काम करता है? Dignāga कहते हैं कि शब्द एक digital search filter की तरह काम करता है — ’आम’ कहने के लिए किसी ’Mango-hood’ नाम के भूत की ज़रूरत नहीं, बस वह हर चीज़ को बाहर कर देता है जो ’non-mango’ है।',
+          simpleDeepHi:
+            'Pind (2015) और Hayes (1988) के मुताबिक Dignāga (PS V.1) शब्द को एक inferential mark मानते हैं जो केवल Anyāpoha (अन्य के अपोह यानी excluding non-X) से अर्थ देता है। अगर असली jāti हर गाय के अंदर पूरी बैठी होती, तो एक गाय के मरने या सींग कटने पर अजीब उलझनें पैदा होतीं; इसके बिना भी Anyāpoha ’Tree बनाम Śiṃśapā’ और ’blue lotus’ जैसे संबंधों को संभाल लेता है — हालांकि बाद में Kumārila इस पर ’non-cow circularity’ का बड़ा पलटवार करते हैं।',
           layer1_whatIsIt:
             'In **Chapter V (*Anyāpoha-pariccheda*)** of *Pramāṇasamuccaya* (Hayes 1988; Pind 2015), Dignāga faces a tough puzzle: *"Since you Buddhists fiercely deny real Platonic Universals (`sāmānya / jāti` like `cowness`), how does the word `"cow"` refer coherently to millions of brown, black, and spotted cows without collapsing into endless ambiguity?"* Dignāga’s genius answer is **Anyāpoha** (**"Exclusion of the Other / Non-X"**): the word `"cow"` never denotes a positive metaphysical universal `Cow-ness`; it functions purely by **differentiating/excluding everything that is NOT a cow (*apoha* of *a-go* / non-cow)**!',
           layer2_whyItMattersAndAnalogy:
@@ -250,6 +284,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Visual Illusion & Modularity: Amir & Firestone (2025) on Müller-Lyer',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अपने 2025 के paper ’Is Visual Perception WEIRD?’ में Dorsa Amir और Chaz Firestone cognitive science की मशहूर बहस (Fodor की Modularity of Mind और Cognitive Impenetrability) की जांच करते हैं: क्या हमारा शुरुआती देखना संस्कृति से बदल जाता है? क्लासिक Müller-Lyer illusion देखिए — बराबर लंबाई की दो लाइनों पर अगर एक पर बाहर की ओर तीर (>—<) और दूसरी पर अंदर की ओर (<—>) हों, तो स्केल से नापकर जानने के बाद भी आंखें एक को लंबा देखती ही रहती हैं।',
+          simpleDeepHi:
+            'Amir और Firestone (2025) इस पुराने दावे (’Carpentered World’ और Segall et al. 1966 वाली थ्योरी कि non-WEIRD समाजों के लोगों को यह illusion नहीं होता) का बारीकी से ऑडिट करके उसे खारिज कर देते हैं। उनकी जांच बताती है कि उच्च-स्तरीय सोच या स्केल की जानकारी शुरुआती visual modules (Encapsulation) को नहीं मोड़ पाती — यह ठीक Dignāga के उस फर्क से मेल खाता है जहाँ raw perception (pratyakṣa) हमारी सीखी हुई conceptual सोच (kalpanā) से अलग और स्वतंत्र काम करता है।',
           layer1_whatIsIt:
             'In their landmark cognitive-science critique *"Is Visual Perception WEIRD? The Müller-Lyer Illusion and the Cultural Byproduct Hypothesis"* (*Psychological Review*, 2025), **Dorsa Amir and Chaz Firestone** test one of cognitive science’s boldest debates (**Fodor’s Modularity of Mind & Cognitive Impenetrability**): *Is early human visual perception strictly an automatic, encapsulated biological module (`like eye reflexes`), OR do cultural experiences—like living inside boxy Western right-angled rooms—literally rewire even basic illusions like the **Müller-Lyer arrow-line illusion** (`"WEIRD" populations`)*?',
           layer2_whyItMattersAndAnalogy:
@@ -342,6 +380,8 @@ const suite: CourseStudySuite = {
         'This unit moves into Indian philosophy of **poetic language, non-literal thought, and aesthetic consciousness** through **Ānandavardhana’s *Dhvanyāloka*** (*paired with Suggested Reading Ingalls, Masson & Patwardhan’s *Locana* of Abhinavagupta*): mapping **Dhvani (suggestive power / *vyañjanā*)** over literal *abhidhā* and metaphorical *lakṣaṇā*, culminating in **Rasa-dhvani** and its deep philosophical synthesis with Kaśmīra Śaiva **Pratyabhijñā** (aesthetic *recognition* and ego-free contemplation).',
       simpleIntro:
         'Suppose someone says at midnight, ’Your village sits right on the Ganges river.’ Taken literally, their houses would be underwater! Taken figuratively, it means ’right on the riverbank.’ Yet why did the speaker say ’on the river’ instead of ’on the bank’? To make you feel the coolness, purity, and closeness of the water—without ever spelling those words out! That third, atmospheric layer of meaning is dhvani (resonance or suggestion), discovered by Kashmiri aesthetician Ānandavardhana. Here we explore how great poetry wakes up deep shared feelings (rasa) that flat literal language can never name directly.',
+      simpleIntroHi:
+        'मान लीजिए कोई रात में कहता है, ’तुम्हारा गांव गंगा नदी के ऊपर बसा है।’ शब्दशः लें तो घर पानी के अंदर डूबे होने चाहिए! थोड़ा घुमाकर लें तो मतलब है ’गंगा के किनारे’। पर बोलने वाले ने ’किनारे’ की जगह ’नदी पर’ क्यों कहा? ताकि बिना एक भी शब्द बोले आपको पानी की ठंडक, पवित्रता और नज़दीकी महसूस हो जाए! अर्थ की यही तीसरी, माहौल रचने वाली परत dhvani (resonance या suggestion) है, जिसे कश्मीरी सौंदर्यशास्त्री Ānandavardhana ने खोजा। यहाँ हम समझते हैं कि महान कविता उन गहरे साझा भावों (rasa) को कैसे जगाती है जिन्हें सपाट सीधी भाषा कभी नाम लेकर पैदा नहीं कर सकती।',
       readingGuides: [
         {
           citation: 'Ānandavardhana — Dhvanyāloka',
@@ -349,6 +389,10 @@ const suite: CourseStudySuite = {
             'Ānandavardhana shows language works on three levels: dictionary meaning (abhidhā), stretched metaphor (lakṣaṇā), and subtle suggestion (vyañjanā or dhvani). Just as you cannot make someone laugh by solemnly announcing ’this is funny,’ a poem cannot stir grief, love, or wonder merely by naming those emotions—it lets them resonate quietly between the lines so the reader tastes rasa firsthand.',
           deepInsight:
             'The Dhvanyāloka establishes vyañjanā (suggestion) as an irreducible semantic power distinct from abhidhā (denotation) and lakṣaṇā (secondary indication), crowning rasa-dhvani as the ’soul of poetry’ (kāvyasyātmā). Crucially, emotional rasa cannot be vācya (literally stated) without collapsing into flat reportage; later Kashmiri thinkers like Abhinavagupta link this resonant aesthetic recognition to non-dual Pratyabhijñā consciousness.',
+          simpleTakeawayHi:
+            'Ānandavardhana दिखाते हैं कि भाषा तीन स्तरों पर काम करती है: डिक्शनरी वाला सीधा अर्थ (abhidhā), ज़रूरत पड़ने पर घुमाया हुआ अर्थ (lakṣaṇā), और बारीक इशारा या गूंज (vyañjanā या dhvani)। जैसे किसी से गंभीर मुँह बनाकर ’यह बात मज़ाकिया है’ कहने से हँसी नहीं आती, वैसे ही कोई कविता दुख, प्रेम या अचरज के नाम लिखकर उन्हें महसूस नहीं करा सकती — वह शब्दों के बीच ऐसा स्पेस रचती है कि पाठक खुद rasa का स्वाद ले सके।',
+          deepInsightHi:
+            'Dhvanyāloka स्थापना करता है कि vyañjanā (suggestion) एक स्वतंत्र semantic शक्ति है जिसे abhidhā (denotation) या lakṣaṇā (secondary indication) में घटाया नहीं जा सकता, और यही rasa-dhvani ’काव्य की आत्मा’ (kāvyasyātmā) है। सबसे अहम बात यह है कि भावनात्मक rasa कभी svaśabda-vācya (सीधे नाम लेकर कहा गया) नहीं हो सकता वरना वह सूखी रिपोर्ट बन जाता है; आगे चलकर Abhinavagupta जैसे कश्मीरी चिंतक इस गूंजते aesthetic अनुभव को non-dual Pratyabhijñā चेतना से जोड़ते हैं।',
         },
       ],
       concepts: [
@@ -356,6 +400,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Ānandavardhana’s Dhvanyāloka: Three Semantic Powers (Abhidhā, Lakṣaṇā, Vyañjanā/Dhvani)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'नौवीं सदी के अपने क्रांतिकारी ग्रंथ Dhvanyāloka में Ānandavardhana साबित करते हैं कि भाषा सिर्फ डिक्शनरी के सीधे मतलब या तर्कशास्त्र तक सीमित नहीं है — सच्ची कविता की आत्मा Dhvani (व्यंजना/गूंज) है (kāvyasyātmā dhvaniḥ)। जैसे अगर शाम को कोई शांत स्वर में कहे ’सूरज डूब गया है’, तो डिक्शनरी का सीधा अर्थ (Abhidhā) सिर्फ शाम 6:30 बजे का वक्त बताता है, पर सुनने वाले के हिसाब से उसका असली इशारा (Vyañjanā) ’अब घर लौट चलो’, ’दुकान बंद करो’ या ’मिलने का वक्त हो गया’ बन जाता है।',
+          simpleDeepHi:
+            'Ānandavardhana (Uddyota I–II) शब्दों की तीन शक्तियों को साफ बांटते हैं: (1) Abhidhā (Vācyārtha), जो सामुदायिक संकेत (saṃketa) से सीधा डिक्शनरी अर्थ देती है; (2) Lakṣaṇā (Lakṣyārtha), जो तब आती है जब सीधा अर्थ अटक जाए (जैसे ’गाँव गंगा पर है’ से मतलब ’किनारे पर है’ लेना); और (3) Vyañjanā / Dhvani, जो सीधा अर्थ सही रहते हुए भी एक नई परत जगाती है — जैसे ’गंगा पर’ कहने से शीतलता और पावनता की गूंज पैदा होना।',
           layer1_whatIsIt:
             'In his revolutionary 9th-century Sanskrit masterpiece **Dhvanyāloka** (*"Light on Suggestion"*), Kashmiri philosopher **Ānandavardhana** proves human language cannot be reduced purely to dictionary literalism or dry logical deductions (`as Nyāya/Mīmāṃsā tried!`): **"The soul of true poetry is *Dhvani* (suggestive resonance)"** (*kāvyasyātmā dhvaniḥ*, *Dhvanyāloka* 1.1)—naming a distinctive **third semantic power (*Vyañjanā*)** operating above both **Literal Denotation (*Abhidhā*)** and **Secondary Metaphor (*Lakṣaṇā*)**!',
           layer2_whyItMattersAndAnalogy:
@@ -373,6 +421,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Rasa-Dhvani: Why Aesthetic Emotions Cannot Be Literally Named',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Dhvanyāloka की सबसे गहरी बात यह है कि सच्चा कलात्मक आनंद यानी Rasa हमेशा Asaṃlakṣyakrama-vyaṅgya Dhvani से आता है — यानी ऐसा इशारा जिसका असर बिना क्रम के सीधे दिल पर उतरता है। अगर कोई खराब उपन्यास लिखे: ’रोहन कमरे में खड़ा भारी दुख महसूस कर रहा था, बहुत ही दुखद!’, तो यह मौसम की रिपोर्ट जैसा सूखा लगता है; लेकिन माहौल, हरकतों और बिंबों से रचा गया दुख पाठक के भीतर खुद Karuṇa या Śṛṅgāra जगा देता है।',
+          simpleDeepHi:
+            'Ānandavardhana बताते हैं कि सुझाव तीन तरह का हो सकता है — Vastu-dhvani (कोई अनकहा तथ्य), Alaṅkāra-dhvani (कोई अनकहा अलंकार), और सबसे ऊँचा Rasa-dhvani। कोई भी भाव सीधे अपने नाम से कहे जाने (svaśabda-vācya) पर रस नहीं बनता; बल्कि क्रौंच पक्षी के वियोग से उभरा व्यक्तिगत शोक (śoka) जब श्लोक (śloka) में ढलता है, तो वह निजी दर्द से ऊपर उठकर सार्वभौम, अहं-मुक्त Rasa बन जाता है।',
           layer1_whatIsIt:
             'Within *Dhvanyāloka*, Ānandavardhana’s deepest insight into **thought, emotion, and art** is that genuine aesthetic experience (**Rasa**) belongs exclusively to **Asaṃlakṣyakrama-vyaṅgya Dhvani** (*suggestion whose cognitive transition goes unnoticed*): **no poet can make a reader feel tragic grief (*Karuṇa*), awe (*Adbhuta*), or romantic longing (*Śṛṅgāra*) merely by writing the dictionary word `"Grief!"` or `"Love!"`** (*svaśabda-vācyatva failure*)—aesthetic **Rasa** can ONLY be **suggested (*dhvanita*)** indirectly via vivid scenes, gestures, and situations!',
           layer2_whyItMattersAndAnalogy:
@@ -390,6 +442,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Dhvani & Pratyabhijñā: Aesthetic Recognition & Non-Dual Consciousness',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Unit 3 की थीम ’Dhvani and Pratyabhijñā, Art’ में Abhinavagupta की प्रसिद्ध टीका Locana कश्मीरी साहित्य-सिद्धांत और Kaśmīra Śaiva Pratyabhijñā (’प्रत्यभिज्ञा’ यानी खुद को पहचानना) दर्शन को एक साथ लाती है। सोचिए, जब आप कोई बेहतरीन नाटक देखते या शानदार राग सुनते हैं, तो कुछ घंटों के लिए रोज़ की छोटी चिंताएं, बिल और अहंकार (ahaṅkāra) गायब हो जाते हैं — आप खुद को बेहद खुला, जीवंत और शांत महसूस करते हैं।',
+          simpleDeepHi:
+            'Abhinavagupta इस बदलाव को Sādhāraṇīkaraṇa (अहं की सीमाओं से परे सार्वभौमीकरण) कहते हैं: आम जीवन में कोई घटना ’मेरे’ या ’दुश्मन के’ खांचे में बंधी होती है, पर Dhvani से जन्मा Rasa सहृदय (Sahṛdaya) की संकीर्ण दीवारें तोड़ देता है। इससे चेतना का गहरा चमत्कार (Camatkāra / Vimarśa) जागता है, और इसी वजह से Rasa (खासकर Śānta Rasa) को ब्रह्म के आनंद का सगा भाई (Brahmāsvāda-sahodara) कहा गया है।',
           layer1_whatIsIt:
             'Following Unit 3’s prescribed theme **"Dhvani and Pratyabhijñā, Art"** (*anchored explicitly through **Abhinavagupta’s *Locana*** commentary on *Dhvanyāloka*, Suggested Reading #2!), Kashmiri philosophy unites **Ānandavardhana’s literary *Dhvani*** with **Kaśmīra Śaiva *Pratyabhijñā* ("Recognition")**: aesthetic appreciation is not an accidental emotional trick, but a **vivid worldly mirror of *Self-Recognition***—dissolving the tight boundary between spectator, artwork, and dynamic luminous **Consciousness (*Cit / Śiva–Śakti*)**!',
           layer2_whyItMattersAndAnalogy:
@@ -474,6 +530,8 @@ const suite: CourseStudySuite = {
         'This concluding unit puts classical Indian formal-symbolic insight (**Unit 1 Pāṇini**, **Unit 2 Dignāga**) into vivid empirical dialogue with cutting-edge **cognitive psychology and computational neurobiology** via **Mathias Sablé-Meyer, Kevin Ellis, Joshua Tenenbaum & Stanislas Dehaene (2022)** (*"A Language of Thought for the Mental Representation of Geometric Shapes"*, *Cognitive Psychology* 139:101527)—testing **human symbolic geometric programs** (`Language of Thought`, *Minimum Description Length*) against pure neural-network pattern recognition (`CNNs`) and non-human primates!',
       simpleIntro:
         'Look at a square, a star, or a crooked doodle: how does your mind remember shapes and spot patterns across cultures? Could human brains actually run on an inner ’language of thought’ built out of simple building blocks like symmetry, straight lines, and loops—almost like a mental geometry toolkit? In this final unit, we bring our whole journey into modern neuroscience and cognitive psychology! Reading a landmark 2022 study by Sablé-Meyer, Ellis, Tenenbaum, and Dehaene, we compare modern neuro-symbolic models of mental rules with Pāṇini’s formal rules and Dignāga’s mental categories to see how ancient insight and brain science illuminate each other.',
+      simpleIntroHi:
+        'एक वर्ग (square), एक तारे या किसी टेढ़ी-मेढ़ी लकीर को देखिए: अलग-अलग संस्कृतियों के लोग आकृतियों को कैसे याद रखते हैं और एक झटके में पैटर्न कैसे पकड़ लेते हैं? क्या इंसान का दिमाग सचमुच symmetry, सीधी रेखा और loops जैसे सरल building blocks से बने एक भीतरी ’language of thought’ पर चलता है — लगभग एक मानसिक geometry toolkit की तरह? इस आखिरी unit में हम पूरे सफर को आधुनिक neuroscience और cognitive psychology तक लाते हैं! Sablé-Meyer, Ellis, Tenenbaum और Dehaene की 2022 की मशहूर स्टडी पढ़कर हम आधुनिक neuro-symbolic models की तुलना Pāṇini के नियमों और Dignāga की मानसिक श्रेणियों से करते हैं।',
       readingGuides: [
         {
           citation: 'Sablé-Meyer, Ellis, Tenenbaum & Dehaene (2022) — ’A Language of Thought for the Mental Representation of Geometric Shapes’',
@@ -481,6 +539,10 @@ const suite: CourseStudySuite = {
             'Why can young children and remote communities instantly spot when one shape among six breaks a clean rule—like being the only crooked rectangle? These scientists test human minds alongside computer programs and find we don’t just store fuzzy pictures; we mentally build shapes out of basic geometric rules (’repeat,’ ’parallel,’ ’equal sides’), much like combining simple words into new sentences.',
           deepInsight:
             'Sablé-Meyer et al. (2022) provide empirical evidence for a compositional, symbolic ’geometric language of thought’ (GLoT) predicting human and non-human primate shape perception better than pure convolutional neural networks. Synthesizing this with Pāṇinian generative recursion, Dignāgian conceptual construction (kalpanā), and Fodorian modularity illuminates cutting-edge neuro-symbolic AI debates over structured representations versus sub-symbolic connectionism.',
+          simpleTakeawayHi:
+            'छोटे बच्चे और दूर-दराज के समुदायों के लोग भी छह आकृतियों में से उस एक आकृति को तुरंत क्यों पकड़ लेते हैं जो साफ नियम तोड़ती है — जैसे सिर्फ एक टेढ़ा आयत (rectangle)? ये वैज्ञानिक इंसानी दिमाग और computer programs की जांच करके पाते हैं कि हम दिमाग में सिर्फ धुंधली तस्वीरें जमा नहीं करते, बल्कि ’दोहराव’, ’समानांतर’ और ’बराबर भुजाओं’ जैसे बुनियादी नियमों से आकृतियाँ बनाते हैं — ठीक वैसे ही जैसे सरल शब्दों को जोड़कर नए वाक्य बनते हैं।',
+          deepInsightHi:
+            'Sablé-Meyer et al. (2022) एक compositional, symbolic ’geometric language of thought’ (GLoT) के पक्ष में ठोस सबूत देते हैं, जो इंसान और non-human primates के shape perception को सिर्फ convolutional neural networks (CNNs) के मुकाबले कहीं बेहतर समझाता है। इसे Pāṇini के generative recursion, Dignāga की मानसिक संरचना (kalpanā) और Fodor की modularity के साथ जोड़कर पढ़ने से neuro-symbolic AI की आज की सबसे बड़ी बहस (structured representations बनाम sub-symbolic connectionism) साफ हो जाती है।',
         },
       ],
       concepts: [
@@ -488,6 +550,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Sablé-Meyer, Ellis, Tenenbaum & Dehaene (2022): Geometric Language of Thought',
           tier: 'Basic',
+          simpleBasicsHi:
+            '2022 के अपने मशहूर paper ’A Language of Thought for the Mental Representation of Geometric Shapes’ में Sablé-Meyer, Ellis, Tenenbaum और Dehaene दिखाते हैं कि जब हम किसी square या triangle को देखते हैं, तो दिमाग सिर्फ pixel-by-pixel फोटो नहीं खींचता। मान लीजिए आपसे छह एक जैसे वर्गों (squares) के बीच एक गलत आकृति ढूंढने को कहें तो वह तुरंत मिल जाएगी, लेकिन छह टेढ़े-मेढ़े चतुर्भुजों में अंतर पकड़ना बहुत कठिन होता है — क्योंकि दिमाग नियमित आकृतियों को छोटे-छोटे mental rules से compress कर लेता है।',
+          simpleDeepHi:
+            'Sablé-Meyer et al. (2022) इसे एक Domain-Specific Language (DSL) या Geometric Language of Thought (GLoT) के रूप में मॉडल करते हैं, जो Minimum Description Length (MDL), loops और symmetries से बनता है। उनके प्रयोगों में फ्रांसीसी प्रतिभागियों और बिना औपचारिक ज्यामिति शिक्षा वाले Himba समुदाय के लोगों दोनों ने एक जैसा प्रदर्शन किया, जबकि Baboons और मानक CNNs इंसानों की इस symbolic regularity पकड़ने की क्षमता से काफी पीछे रह गए।',
           layer1_whatIsIt:
             'In their pathbreaking *Cognitive Psychology* paper (**"A Language of Thought for the Mental Representation of Geometric Shapes"**, 2022), neuroscientists and AI researchers **Mathias Sablé-Meyer, Kevin Ellis, Joshua Tenenbaum, and Stanislas Dehaene** prove that when human beings look at simple 2D polygons (`squares, triangles, diamonds, zigzags`), our brains do **NOT** process shapes merely like fuzzy photographic pixel grids! Instead, humans intuitively **compress visual shapes into discrete, algebraic, program-like symbolic codes** built from nested **symmetries, angles, parallelisms, and loops** (**a formal Geometric Language of Thought / `LoT`**)!',
           layer2_whyItMattersAndAnalogy:
@@ -505,6 +571,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Mental Representation & Thought: Classical Indian Philosophy Meets Neurobiology',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Unit 4 पूरे DSE 4 को जोड़ते हुए दिखाता है कि 2,500 साल के फासले पर बैठे चिंतक असल में दिमाग की एक ही इंजीनियरिंग समस्या हल कर रहे थे: सीमित दिमाग इस अनंत दुनिया को कैसे समझे? Pāṇini ने संस्कृत में lāghava (कम से कम शब्दों में अधिकतम नियम) खोजा, Dignāga ने अलग-अलग अनुभवों को मानसिक श्रेणियों (kalpanā) में समेटा, और आज के Dehaene व Tenenbaum इसे दिमाग की Minimum Description Length (MDL) और Geometric LoT कहते हैं।',
+          simpleDeepHi:
+            'इस तुलना में तीन स्तर उभरते हैं: (1) Raw Pixel / Svalakṣaṇa स्तर (जहाँ CNNs या Baboon vision बिना recursive नियमों के सिर्फ लगातार दृश्य पकड़ते हैं), (2) Unconscious Geometric LoT (जो बिना किताबी geometry शब्दों के भी हर संस्कृति में पूर्व-भाषिक रूप से काम करता है), और (3) Lāghava से MDL तक का वैज्ञानिक सिद्धांत जो इंसान के अमूर्त चिंतन को शुद्ध pixel-CNNs से अलग खड़ा करता है।',
           layer1_whatIsIt:
             'Connecting Unit 4 back across the whole architecture of **DSE 4**, **Mental Representation and Thought** reveals a striking convergence between **classical Indian cognitive frameworks (`Pāṇini, Bhartṛhari, Dignāga`)** and **contemporary neuro-symbolic cognitive science (`Chomsky, Fodor, Dehaene/Tenenbaum 2022`)**: human intelligence stands out across nature neither via raw unstructured pixels nor mysterious unanalyzed essences, but through **rule-governed recursive composition, abstraction, and minimal-description compression**!',
           layer2_whyItMattersAndAnalogy:
@@ -522,6 +592,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Comparing Cognitive Models: Pāṇini, Dignāga, Modularity & Neuro-Symbolic AI',
           tier: 'Expert',
+          simpleBasicsHi:
+            'पूरे DSE 4 का निचोड़ यह है कि आज का cognitive philosophy हमारे मन-मस्तिष्क में काम करने वाले तीन इंजनों को जोड़कर देखता है: नीचे के स्तर पर आंखों के स्वचालित reflexes (Amir & Firestone 2025 का Müller-Lyer उदाहरण), बीच में Pāṇini और Sablé-Meyer जैसा नियम-आधारित अमूर्त चिंतन (Neuro-Symbolic LoT), और ऊपर शब्दों व कला से अर्थ बुनने की क्षमता। जैसे कोई मंदिर की नक्काशी देखते वक्त आंखें पहले किनारे देखती हैं, फिर दिमाग symmetry पकड़ता है और मन में सौंदर्य जगता है।',
+          simpleDeepHi:
+            'भारतीय दर्शन की स्पष्टता आज की neurobiology और AI बहसों को धार देती है: Pāṇini का Lāghava और Bayesian/MDL compression एक ही मितव्ययिता का नियम हैं, Dignāga का Anyāpoha दिखाता है कि कैसे सीमित श्रेणियां बिना भारी Platonic बोझ के काम करती हैं, और Bhartṛhari–Ānandavardhana याद दिलाते हैं कि Sphoṭa और Dhvani जैसी holistic अर्थ-परतें किसी भी सच्चे cognitive model में छूट नहीं सकतीं।',
           layer1_whatIsIt:
             'Synthesizing the entire intellectual arc of **DSE 4**, contemporary cognitive philosophy balances **three complementary engines** inside human mind–brain study: **(1) Modular Perceptual Reflexes (`Amir & Firestone 2025`, *Müller-Lyer*)**, **(2) Recursive Neuro-Symbolic Abstraction (`Pāṇini / Kadvany 2016` + `Sablé-Meyer et al. 2022` Geometric `LoT`)**, and **(3) Holistic Semantic & Aesthetic Resonance (`Bhartṛhari’s Sphoṭa` + `Ānandavardhana’s Dhvani`)**—forming a cohesive blueprint for modern **Neuro-Symbolic AI and Philosophy of Mind**.',
           layer2_whyItMattersAndAnalogy:

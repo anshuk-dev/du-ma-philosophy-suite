@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'How can a few vibrations in the air—spoken words like "Bring a white cow"—make a clear, unified picture pop into someone else’s mind? Classical Indian thinkers spent centuries debating this everyday miracle. This course explores India’s deepest philosophies of language. First, we look at how words carry literal, metaphorical, and suggested meanings, what a word actually points to (one individual, a shape, or a shared universal?), and what conditions turn random words into a meaningful sentence. Next, we compare Bhartrhari’s holistic view that meaning flashes all at once against the Buddhist claim that words work purely by exclusion. Finally, we study Dignaga’s radical critique of universals and Kumarila Bhatta’s fierce realist counterattack.',
+    simpleOverviewHi:
+      'जब कोई बोलता है "एक सफ़ेद गाय लाओ", तो हवा के कुछ कंपन किसी दूसरे के दिमाग में एक साफ, जुड़ी हुई तस्वीर कैसे बना देते हैं? प्राचीन भारतीय दार्शनिकों ने इस रोज़मर्रा के चमत्कार पर सदियों तक गहराई से सोचा। यह कोर्स भारत के सबसे महत्वपूर्ण भाषा-दर्शनों से आपका परिचय कराता है। Unit 1 में हम देखते हैं कि शब्द सीधे, लाक्षणिक और व्यंग्यात्मक अर्थ कैसे देते हैं, "गाय" जैसा शब्द असल में किस चीज़ की ओर इशारा करता है, और अलग-अलग शब्द मिलकर एक पूरा वाक्य-अर्थ (**Śābdabodha**) कैसे बनाते हैं। Unit 2 में भर्तृहरि का यह विचार कि पूरा अर्थ एक झलक (**Sphoṭa**) में चमक उठता है, बौद्धों के **Apoha** (अन्य के निषेध) सिद्धांत से टकराता है; और फिर Unit 3 व Unit 4 में हमें दिङ्नाग के *Pramāṇasamuccaya* (Chapter V) और कुमारिल भट्ट के *Ślokavārttika* के बीच ऐतिहासिक द्वंद्व देखने को मिलता है।',
     whatIsIt:
       '**Indian Philosophy of Language (`DU DSE 26 / CBCS PHIL 315`, 4 Credits)** investigates classical India’s deepest debates over how fleeting audible sounds carry determinate, shareable meaning and hook onto reality—moving from foundational semantics (**V. N. Jha 1991**; **K. Kunjunni Raja 1963**) on ***abhidhā* (*śakti*), *lakṣaṇā*, *vyañjanā*, the *vyakti–ākṛti–jāti* dispute (*Nyāyasūtra* 2.2.58–68), and *śābdabodha* conditions (*ākāṅkṣā, yogyatā, āsatti, tātparya*)**, through **Bhartṛhari’s holistic *Sphoṭavāda*** and **Buddhist nominalist *Apohavāda*** (**Raja 1977**; **B. K. Matilal 1990**), straight into the titanic epistemological clash between **Dignāga’s *Pramāṇasamuccaya* Chapter V (*Anyāpohapariccheda*)** (**R. P. Hayes 1988**; **O. H. Pind**) and **Kumārila Bhaṭṭa’s *Ślokavārttika* Chapter XVII (*Apohavāda*)** (**G. Jha 1909**; **Kataoka & Taber 2021**).',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines the foundational Indian inquiry into word–object reference, semantic powers (*abhidhā, lakṣaṇā, vyañjanā*), the classical **vyakti–ākṛti–jāti** debate (*Nyāyasūtra* 2.2.58–68), and the four conditions of **śābdabodha** (*ākāṅkṣā, yogyatā, āsatti, tātparya*) through **V. N. Jha (1991)** and **K. Kunjunni Raja (1963, pp. 1–15)**.',
       simpleIntro:
         'When someone tells you "Her face is a moon," you do not look for craters—you instantly switch from literal to poetic meaning. How does the mind seamlessly navigate literal speech, metaphor, and subtle suggestion? And when you say "cow," are you pointing to one specific animal, its physical shape, or an invisible shared "cow-ness"? In this unit, we unpack India’s core semantic framework: the three powers of words, the great debate over what words refer to, and the rules that bind separate words into a single sentence thought.',
+      simpleIntroHi:
+        'जब कोई कहता है "उसका चेहरा चाँद है", तो आप वहाँ गड्ढे नहीं ढूँढते—आपका दिमाग तुरंत शाब्दिक अर्थ छोड़कर काव्यात्मक अर्थ पकड़ लेता है। आखिर मन यह बदलाव इतनी सहजता से कैसे कर लेता है? और जब आप "गाय" कहते हैं, तो आपका इशारा किसी एक खास जानवर की तरफ होता है, उसके शारीरिक ढांचे की तरफ, या सबमें रहने वाली किसी "गायत्व" जाति की तरफ? इस unit में हम शब्दों की तीन शक्तियों, शब्द के असली संदर्भ (referent) की बड़ी बहस, और अलग-अलग शब्दों को एक विचार में बांधने वाली चार शर्तों को समझते हैं।',
       readingGuides: [
         {
           citation: 'Jha (1991) & Kunjunni Raja (1963, pp. 1–15)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'These two classics map how Indian thinkers dissect meaning. Words operate at three levels: direct meaning (abhidha), secondary metaphor (laksana, as when "a village on the Ganges" means on its riverbank), and poetic suggestion (vyanjana). For separate words to form one clear thought (sabdabodha), they also need grammatical expectation, logical fit, and closeness in time.',
           deepInsight:
             'Jha and Raja synthesize the Nyāya Sūtra (2.2.58–68) debate over whether a word primarily denotes the individual (vyakti), configuration (ākṛti), or universal (jāti), alongside the four conditions of sentential cognition (ākāṅkṣā, yogyatā, āsatti, and tātparya), laying the groundwork for rival semantic architectures.',
+          simpleTakeawayHi:
+            'V. N. Jha और Kunjunni Raja की ये दो महत्वपूर्ण किताबें बताती हैं कि भारतीय विचारक अर्थ को कैसे खोलते हैं। शब्द तीन स्तरों पर काम करते हैं: सीधा मुख्य अर्थ (abhidhā), लक्षणा से निकला दूसरा अर्थ (lakṣaṇā, जैसे "गंगा में गाँव" का अर्थ गंगा के किनारे गाँव), और गहरी व्यंजना (vyañjanā)। कई शब्दों से एक साफ वाक्य-बोध (śābdabodha) बनने के लिए व्याकरण की उम्मीद, तार्किक मेल और शब्दों की नज़दीकी भी ज़रूरी है।',
+          deepInsightHi:
+            'Jha और Raja Nyāya Sūtra (2.2.58–68) की इस बुनियादी बहस को पिरोते हैं कि शब्द मुख्य रूप से व्यक्ति (vyakti), आकृति (ākṛti) या जाति (jāti) किसे कहता है—साथ ही वाक्य-अर्थ ज्ञान की चार शर्तों (ākāṅkṣā, yogyatā, āsatti और tātparya) को स्पष्ट करते हैं जो आगे के विरोधी भाषा-सिद्धांतों की नींव बनती हैं।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'The Semantic Triad: Abhidhā (Śakti), Lakṣaṇā, and Vyañjanā',
           tier: 'Basic',
+          simpleBasicsHi:
+            'शब्दों को ताले खोलने वाली चाबियों की तरह समझिए। पहली शक्ति **Abhidhā** (जो **śakti** या परंपरा पर टिकी है) सीधी मास्टर चाबी है: "गंगा" सुनते ही बहती नदी याद आती है। जब कोई कहे "गंगा में गाँव है" (*gaṅgāyāṃ ghoṣaḥ*), तो पानी में गाँव असंभव होने से मुख्य अर्थ रुकता है और दूसरी चाबी **Lakṣaṇā** घूमती है—यानी "गंगा के किनारे गाँव"। और इसके आगे इस वाक्य से जो पवित्रता या ठंडक की गूंज निकलती है, वह तीसरी शक्ति **Vyañjanā** (suggestion) है।',
+          simpleDeepHi:
+            'इन तीन **śabda-vṛttis** के स्रोतों पर भी मतभेद हैं: प्राचीन **Nyāya** *śakti* को ईश्वर की इच्छा (**īśvarecchā**) मानता है (बाद के नैयायिक इसे किसी भी इच्छा से जोड़ते हैं), जबकि **Mīmāṃsā** इसे नित्य और स्वाभाविक मानती है। *Lakṣaṇā* के लिए मुख्य अर्थ में बाधा (*mukhyārtha-bādha*) और मुख्य अर्थ से कोई जुड़ाव अनिवार्य है, जबकि *Vyañjanā* साहित्यिक ध्वनि-सिद्धांत की जान है।',
           layer1_whatIsIt:
             'Classical Indian philosophy of language classifies how an utterance conveys meaning into three ascending semantic powers (**śabda-vṛttis**): **abhidhā** (primary literal denotation rooted in **śakti**, the expressive convention linking word and referent), **lakṣaṇā** (secondary or metaphorical indication triggered when literal sense breaks down), and **vyañjanā** (suggestive resonance beyond both literal and secondary sense, championed by poetics and analyzed by **K. Kunjunni Raja 1963** and **V. N. Jha 1991**).',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'The Referent Debate: Vyakti, Ākṛti, and Jāti (Nyāyasūtra 2.2.58–68)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अगर आप किसी बच्चे को एक लकड़ी की कुर्सी दिखाकर "कुर्सी" शब्द सिखाएं, तो क्या इसका मतलब सिर्फ वही एक कुर्सी है? नहीं—वरना कल वह लोहे की कुर्सी नहीं पहचान पाएगा! *Nyāyasūtra* 2.2.58–68 में यही बड़ा सवाल उठता है कि "गाय" शब्द मुख्य रूप से किसे बताता है: सिर्फ एक खास **व्यक्ति (*Vyakti*)** को, उसकी **बनावट (*Ākṛti*)** को, या उसकी साझा **जाति (*Jāti*)** को?',
+          simpleDeepHi:
+            'तीनों में से किसी एक को अकेले मानने में दोष हैं: शुद्ध *Vyaktivāda* अनंत गायों (*ānantya*) और व्यभिचार (*vyabhicāra*) में फंसता है; शुद्ध *Ākṛtivāda* मिट्टी की बनी गाय की मूर्ति को भी असली गाय मान लेगा; और शुद्ध *Jātivāda* की समस्या यह है कि आप अमूर्त "गायत्व" को रस्सी से बाँध नहीं सकते! इसलिए **Nyāya** तीनों को मिलाकर **jātiviśiṣṭa-vyakti** (जाति और आकृति से युक्त व्यक्ति) का सिद्धांत देता है।',
           layer1_whatIsIt:
             'What exact ontological entity does a common noun like `"cow"` (*gauḥ*) primarily signify? **V. N. Jha (1991)** and **Raja (1963)** highlight India’s classic four-way debate crystallized in **Gautama’s *Nyāyasūtra* 2.2.58–68**: **(1) *Vyaktivāda*** (it denotes the concrete individual), **(2) *Ākṛtivāda*** (it denotes the characteristic structural configuration/shape), **(3) *Jātivāda*** (it denotes the eternal universal, *gotva* / cow-ness), and **(4) Nyāya’s synthetic *Jātiviśiṣṭa-vyakti*** (it denotes the concrete individual as qualified by both universal and configuration).',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Sentential Cognition (Śābdabodha) and Its Four Conditions',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'सिर्फ डिक्शनरी के चार शब्द—"गाय घोड़ा आदमी हाथी"—लाइन से बोल देने से कोई वाक्य नहीं बनता। अलग-अलग शब्दों से एक जुड़ा हुआ वाक्य-अर्थ (**Śābdabodha**) बनने के लिए चार शर्तें पूरी होनी ज़रूरी हैं, बिल्कुल पत्थर के पुल के खांचों की तरह: (1) **Ākāṅkṣā** (व्याकरण की अपेक्षा, जैसे "लाता है" सुनते ही मन पूछे "क्या?"), (2) **Yogyatā** (तार्किक योग्यता—"आग से सींचता है" बात नहीं जंचती), (3) **Āsatti** (शब्दों का बिना लंबे अंतराल के पास-पास बोलना), और (4) **Tātparya** (वक्ता का इरादा)।',
+          simpleDeepHi:
+            '**Tātparya** की अहमियत "सैंधव लाओ" जैसे उदाहरण से खुलती है—भोजन के समय उसका अर्थ "नमक" है और युद्ध में "घोड़ा"! **Nyāya** और **Mīmāṃsā** इन चारों कारणों का बारीक विश्लेषण करते हैं, जहाँ *ākāṅkṣā* व्याकरण के बंधन को जोड़ती है और *yogyatā* यह तय करती है कि अर्थ आपस में टकराए नहीं।',
           layer1_whatIsIt:
             'Merely stringing dictionary entries together (`"cow horse man elephant"`) never creates a sentence. Indian semanticists (**V. N. Jha 1991**; **Raja 1963, pp. 1–15**) explain how discrete word-meanings (*padārthas*) synthesize into a unified sentence-meaning (**vākyārtha** / **śābdabodha**) only when four strict conditions operate together: **ākāṅkṣā** (syntactic expectancy), **yogyatā** (semantic compatibility), **āsatti / sannidhi** (spatiotemporal contiguity), and **tātparya** (speaker’s contextual purport/intention).',
           layer2_whyItMattersAndAnalogy:
@@ -217,6 +237,8 @@ const suite: CourseStudySuite = {
         'Contrasts **Bhartṛhari’s *Sphoṭavāda*** (*prākṛta-dhvani* vs. *vaikṛta-dhvani*, *paśyantī–madhyamā–vaikharī*, *akhaṇḍa-vākya-sphoṭa* vs. *varṇavāda*) with the **Buddhist *Apohavāda*** (meaning through exclusion / double negation) via **K. Kunjunni Raja (1977, pp. 78–94)** and **B. K. Matilal (1990, pp. 77–105)**.',
       simpleIntro:
         'Suppose someone utters a sentence slowly, syllable by syllable. By the time they reach the last sound, the first sound has already vanished into thin air. So how do you grasp the whole meaning? Bhartrhari argues that meaning cannot be glued together from tiny dead syllables; instead, the entire meaning bursts forth as one seamless, timeless flash called sphota—rooted in language as the very fabric of reality. Buddhist philosophers reply with the exact opposite intuition: there are no timeless wholes or shared essences at all, only useful shortcuts created by excluding what a word is not.',
+      simpleIntroHi:
+        'मान लीजिए कोई धीरे-धीरे एक-एक अक्षर करके कोई शब्द बोल रहा है। जब तक वह आखिरी अक्षर पर पहुँचता है, तब तक पहला अक्षर तो हवा में गायब हो चुका होता है! फिर आपके दिमाग में पूरे शब्द या वाक्य का एक साथ मतलब कैसे आ जाता है? **Bhartṛhari** कहते हैं कि अर्थ टुकड़े-टुकड़े मरे हुए अक्षरों को जोड़कर नहीं बनता, बल्कि पूरा अर्थ एक अखंड, समय से परे चमक के रूप में—जिसे **Sphoṭa** कहते हैं—दिमाग में फूट पड़ता है। इसके ठीक उलट, बौद्ध दार्शनिक कहते हैं कि न तो ऐसे अखंड समूचे रूप होते हैं और न कोई शाश्वत सार, बल्कि शब्द सिर्फ "जो वह नहीं है" उसे काटकर काम चलाने वाले आसान निशान भर हैं।',
       readingGuides: [
         {
           citation: 'Kunjunni Raja (1977, pp. 78–94) & Matilal (1990, pp. 77–105)',
@@ -224,6 +246,10 @@ const suite: CourseStudySuite = {
             'Raja explains Bhartrhari’s sphota theory: just as a single idea exists silently in your mind before you speak, hearing a word triggers a sudden, holistic flash of understanding rather than adding letter-meanings like beads on a string. Matilal then contrasts this with Buddhist apoha: "cow" does not name an eternal essence; it simply flags "not a non-cow."',
           deepInsight:
             'Raja unpacks Bhartṛhari’s critique of varṇavāda (atomistic phoneme-meaning theories) and his three speech levels (paśyantī, madhyamā, vaikharī) grounded in Śabdabrahman. Matilal rigorously reconstructs Buddhist apohavāda as nominalist exclusion (anyāpoha) using double negation to explain shared reference without ontological universals.',
+          simpleTakeawayHi:
+            'Kunjunni Raja भर्तृहरि के sphoṭa सिद्धांत को समझाते हैं: जैसे कोई विचार बोलने से पहले आपके मन में एक पूरे रूप में मौन रहता है, वैसे ही शब्द सुनने पर अक्षरों के अर्थ माला की तरह पिरोने के बजाय समझ की एक अचानक, पूरी चमक उठती है। इसके बाद B. K. Matilal इसकी तुलना बौद्धों के apoha से करते हैं: "गाय" कोई अमर तत्व नहीं बताता, बल्कि बस यह इशारा करता है कि यह "गैर-गाय नहीं" है।',
+          deepInsightHi:
+            'Raja भर्तृहरि द्वारा अक्षर-परमाणुवाद (varṇavāda) के खंडन और Śabdabrahman पर टिकी वाणी की तीन अवस्थाओं (paśyantī, madhyamā, vaikharī) का विश्लेषण करते हैं। वहीं Matilal बिना वास्तविक universals को माने साझा संदर्भ समझाने के लिए बौद्धों के apohavāda को दोहरे निषेध (double negation / anyāpoha) के रूप में तार्किक ढंग से पुनर्निर्मित करते हैं।',
         },
       ],
       concepts: [
@@ -231,6 +257,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Bhartṛhari’s Sphoṭavāda: Holistic Meaning vs. Varṇavāda',
           tier: 'Basic',
+          simpleBasicsHi:
+            'धीमे-धीमे "क-म-ल" बोलकर देखिए: जब आप "ल" बोलते हैं, तब तक "क" और "म" की आवाज़ हवा में मिट चुकी होती है। जो आवाज़ें एक साथ मौजूद ही नहीं रहीं, वे मिलकर अर्थ कैसे देंगी? *Vākyapadīya* में 5वीं सदी के व्याकरण-दार्शनिक **Bhartṛhari** कहते हैं कि अक्षर (**varṇavāda**) अर्थ के असली वाहक नहीं हैं; असली अर्थवाहक **Sphoṭa** है (√*sphuṭ* से, यानी "अचानक फूट पड़ना")—जो सुनने वाले की चेतना में एक पूरे, अखंड रूप में चमक उठता है।',
+          simpleDeepHi:
+            'भर्तृहरि हर उच्चारण के दो स्तर बताते हैं: कानों को सुनाई देने वाली बदलती हुई ध्वनि (**dhvani**) और भीतर चमकने वाला अपरिवर्तनीय **sphoṭa**। ध्वनि में भी *prākṛta-dhvani* (मूल ध्वनि-ढांचा) स्फोट को प्रकट करती है जबकि *vaikṛta-dhvani* बोलने की रफ्तार या ऊंचाई तय करती है—और भाषा की सबसे सच्ची अखंड इकाई पूरा वाक्य (**Akhaṇḍa-vākya-sphoṭa**) है।',
           layer1_whatIsIt:
             'In his masterwork *Vākyapadīya*, the 5th-century grammarian-philosopher **Bhartṛhari** argues that linguistic meaning is NOT built piecemeal out of vanishing physical letters (**varṇavāda**). Instead, the real bearer of meaning is **sphoṭa** (from √*sphuṭ*, *"to burst forth"*): an indivisible, timeless, partless linguistic unit that flashes instantaneously into the listener’s consciousness once sequentially uttered sounds (**dhvani**) manifest it (**Raja 1977, pp. 78–94**; **Matilal 1990, pp. 77–105**).',
           layer2_whyItMattersAndAnalogy:
@@ -248,6 +278,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Stages of Speech (Paśyantī, Madhyamā, Vaikharī) and Śabdabrahman',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'गौर कीजिए कि किसी गहरी बात को बोलने से ठीक पहले आपके मन में क्या होता है। सबसे पहले बिना शब्दों के एक चमकती हुई "अहा!" वाली पूरी तस्वीर उभरती है—जैसे मोरनी के एक साधारण अंडे के भीतर मोर के सारे रंगीन पंख सिमटे रहते हैं—इसे भर्तृहरि **Paśyantī** कहते हैं। फिर मन के भीतर बिना आवाज़ के शब्द क्रम में सजना शुरू होते हैं (**Madhyamā**), और आखिर में साँस और होंठों से आवाज़ बाहर निकलती है (**Vaikharī**)।',
+          simpleDeepHi:
+            'भर्तृहरि के दर्शन (**Śabdādvaita**) में परम सत्य खुद **Śabdabrahman** (शब्द-तत्व) है। *Paśyantī* में कहने वाले और अर्थ के बीच कोई क्रम या भेद नहीं होता; *Madhyamā* मानसिक संवाद है; और *Vaikharī* सुनाई देने वाली वाणी है। उनके अनुसार दुनिया का कोई भी स्पष्ट ज्ञान शब्द के बिना संभव ही नहीं है।',
           layer1_whatIsIt:
             'In *Vākyapadīya* Kāṇḍa I (*Brahmakāṇḍa*), **Bhartṛhari** embeds linguistics inside a sweeping philosophy of consciousness (**Śabdādvaita**): Ultimate Reality itself is **Śabdabrahman** (Word-Principle), and every human utterance unfolds downward from non-sequential intuition into physical speech across three classical levels—**paśyantī** (luminous undifferentiated vision), **madhyamā** (internal mental speech with latent sequence), and **vaikharī** (gross audible articulation) (**Matilal 1990, pp. 77–105**; **Raja 1977**).',
           layer2_whyItMattersAndAnalogy:
@@ -265,6 +299,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Buddhist Apohavāda: Meaning via Exclusion (Anyāpoha) and Double Negation',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'मान लीजिए दुनिया का हर बर्फ का कण (snowflake) बिल्कुल अनोखा है और स्वर्ग में कोई स्थायी "बर्फत्व" नहीं रहता—फिर भी हम सब को एक ही शब्द "बर्फ" से कैसे पुकार लेते हैं? बौद्ध दार्शनिक **Dignāga** एक मूर्तिकार या छलनी जैसा तरीका (**Apohavāda / *anyāpoha***) बताते हैं: किसी चीज़ के अंदर कोई अदृश्य गुण खोजने के बजाय शब्द वह सब कुछ काटकर अलग कर देता है जो वह **नहीं** है—जैसे "गाय" का मतलब है "अ-गाय (non-cow) से अलग होना"।',
+          simpleDeepHi:
+            'क्षणिक और अनोखे **svalakṣaṇas** पर टिके इस nominalism में दोहरे निषेध (*atadvyāvṛtti*) से काम चलता है। आगे चलकर **Dharmakīrti** ने इसमें एक समान कार्य करने की क्षमता (*arthakriyā*) और मानसिक कल्पना (*vikalpa*) जोड़ी, और **Ratnakīrti** ने इसे ऐसे मानसिक चित्र के रूप में सुधारा जिसमें अन्य का निषेध भीतर घुला रहता है।',
           layer1_whatIsIt:
             'Pioneered by **Dignāga** and refined by Dharmakīrti and Śāntarakṣita, **Apohavāda** (*anyāpoha* = *"exclusion of the other"*) is Buddhism’s radical nominalist alternative to Nyāya–Mīmāṃsā universal realism. Rejecting eternal shared essences (*jāti*) in favor of momentary unique particulars (**svalakṣaṇas**), *apohavāda* holds that a general word like `"cow"` does NOT positively point to a real shared entity `"cow-ness"`—it functions solely by **excluding everything that is non-cow (*atadvyāvṛtti / ago-vyāvṛtti*)** (**Matilal 1990, pp. 77–105**; **Raja 1977, pp. 78–94**).',
           layer2_whyItMattersAndAnalogy:
@@ -373,6 +411,8 @@ const suite: CourseStudySuite = {
         'Analyzes **Dignāga’s *Pramāṇasamuccaya* Chapter V (*Anyāpohapariccheda*)** via **R. P. Hayes (1988, Ch. VII, pp. 252–308)** and **Ole Holten Pind**: the reduction of linguistic testimony (*śabda*) to inference (*anumāna*) via *trairūpya*, word-to-word relations (*sāmānādhikaraṇya* and *viśeṣaṇa–viśeṣya*) without universals, and Dignāga’s systematic demolition of realist *jāti*.',
       simpleIntro:
         'If you believe, as Buddhists do, that reality consists solely of unique, fleeting moments—and that invisible eternal universals like "cow-ness" are pure myths—then language becomes a serious puzzle. How can a general word apply to thousands of different cows without an underlying shared universal? In Chapter 5 of his masterpiece Pramanasamuccaya, Dignaga makes a daring move: he says understanding a word is actually a kind of inference! Hearing "tree" does not hand you a mysterious universal; it simply excludes everything that is non-tree, allowing concepts to overlap cleanly without real essences.',
+      simpleIntroHi:
+        'अगर आप बौद्धों की तरह यह मानते हैं कि असलियत सिर्फ अनोखे और पल भर में बदल जाने वाले क्षणों से बनी है—और "गायत्व" जैसी अमर जातियां बस कोरा वहम हैं—तो भाषा एक बड़ी पहेली बन जाती है। बिना किसी साझा जाति के, एक सामान्य शब्द हज़ारों अलग-अलग गायों पर कैसे लागू हो सकता है? अपनी मशहूर किताब *Pramāṇasamuccaya* के पाँचवें अध्याय में **Dignāga** एक साहसी कदम उठाते हैं: वे कहते हैं कि किसी शब्द को समझना असल में एक तरह का **अनुमान (inference)** है! "पेड़" सुनने पर आपके हाथ कोई रहस्यमयी जाति नहीं आती, बल्कि वह बस हर "गैर-पेड़" चीज़ को काटकर आपका ध्यान सामने मौजूद असली चीज़ तक ले आता है।',
       readingGuides: [
         {
           citation: 'Dignāga, Pramāṇasamuccaya Ch. V (Hayes 1988; Pind n.d.)',
@@ -380,6 +420,10 @@ const suite: CourseStudySuite = {
             'Dignaga treats spoken words like smoke signaling fire: words do not magically touch timeless essences, because no such essences exist. Instead, "blue lotus" works by crossing out everything that is not-blue and everything that is not-lotus, narrowing your attention down to the real, unique object right in front of you.',
           deepInsight:
             'In Anyāpohapariccheda, Dignāga subsumes verbal testimony (śabda) under inference (anumāna) governed by trairūpya, systematically dismantling Nyāya–Vaiśeṣika and Mīmāṃsā universals (jāti/sāmānya). He explains coreference (sāmānādhikaraṇya) and qualification (viśeṣaṇa–viśeṣya) strictly via intersecting negative exclusions without positive commonalities.',
+          simpleTakeawayHi:
+            'दिङ्नाग बोले गए शब्दों को आग की खबर देने वाले धुएं जैसा मानते हैं: शब्द किसी अमर सार को नहीं छूते, क्योंकि ऐसा कोई सार होता ही नहीं। इसके बजाय "नीला कमल" सुनकर आपका मन हर उस चीज़ को काट देता है जो नीली नहीं है और जो कमल नहीं है, और इस तरह ठीक आपके सामने रखी अनोखी चीज़ पर आकर टिक जाता है।',
+          deepInsightHi:
+            'Anyāpohapariccheda (PS V) में दिङ्नाग शब्द-प्रमाण (śabda) को तीन लक्षणों (trairūpya) वाले अनुमान (anumāna) के भीतर समेट लेते हैं, और न्याय-वैशेषिक व मीमांसा की जातियों (jāti/sāmānya) को व्यवस्थित ढंग से ध्वस्त करते हैं। वे बिना किसी सकारात्मक सामान्य गुण के, केवल परस्पर काटते हुए नकारात्मक अपोह से समानाधिकरण्य और विशेषण-विशेष्य संबंध समझाते हैं।',
         },
       ],
       concepts: [
@@ -387,6 +431,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Word as Inferential Sign (Śabda = Anumāna) and Trairūpya in Pramāṇasamuccaya V',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '*Pramāṇasamuccaya* के पाँचवें अध्याय की पहली ही पंक्ति में दिङ्नाग बड़ा धमाका करते हैं: **"शब्द कोई अलग प्रमाण नहीं, बल्कि अनुमान (inference) ही है!"** उनकी नजर में ज्ञान के सिर्फ दो साधन हैं—**प्रत्यक्ष** (जो बिना नाम के सीधे कच्चे क्षण को छूता है) और **अनुमान**। जैसे धुआँ तीन नियमों से आग का इशारा करता है, वैसे ही कोई शब्द उन्हीं नियमों से यह बताता है कि क्या-क्या *नहीं* है।',
+          simpleDeepHi:
+            'दिङ्नाग साबित करते हैं कि आम शब्द सीधे असली व्यक्तियों (*bhedas*) को नहीं पकड़ सकते क्योंकि गिनती अनंत (*ānantya*) है और अर्थ भटक जाएगा (*vyabhicāra*), न ही वे काल्पनिक जातियों को छू सकते हैं। इसलिए **trairūpya** के तहत शब्द अपने विपरीत वर्ग को पूरी तरह काटकर (**vyatireka**) ठीक उसी तरह काम करता है जैसे अनुमान में हेतु काम करता है।',
           layer1_whatIsIt:
             'Opening **Pramāṇasamuccaya Chapter V (`Anyāpohapariccheda`, *PS* V.1)**, **Dignāga** declares boldly: ***"Na pramāṇāntaraṃ śābdam anumānāt"*** — **verbal testimony (*śabda*) is NOT a separate *pramāṇa* independent of inference (*anumāna*)!** Just like smoke proves fire through the three conditions of a valid logical mark (**trairūpya**), a spoken word signifies its object exclusively through **exclusion of the other (*anyāpoha*)** (**Hayes 1988, pp. 252–308**; **Pind**).',
           layer2_whyItMattersAndAnalogy:
@@ -404,6 +452,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Relation Between Words: Sāmānādhikaraṇya and Viśeṣaṇa–Viśeṣya Without Universals',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अगर हर शब्द सिर्फ "नहीं" या निषेध करता है, तो "नीला कमल" (**nīlotpala**) जैसे दो शब्द मिलकर एक ही चीज़ की बात कैसे करते हैं (**sāmānādhikaraṇya**)? इसे एक अंधेरे मंच पर दो सर्चलाइट्स की तरह सोचिए: पहली लाइट हर "गैर-नीली" चीज़ (लाल, पीला...) को बाहर करती है और दूसरी लाइट हर "गैर-कमल" चीज़ (गुलाब, पत्थर...) को—दोनों की बची हुई साझा रोशनी में बिना किसी अदृश्य "नीलत्व" या "कमलत्व" के ही एक नीला कमल साफ चमकने लगता है!',
+          simpleDeepHi:
+            'इसी तरह दिङ्नाग **विशेषण-विशेष्य** संबंध और उप-वर्गों का संबंध समझाते हैं: जैसे "शीशम" (एक खास पेड़) "गैर-शीशम" और पलाश जैसे पेड़ों को बाहर करता है पर "पेड़" होने को शामिल रखता है, जबकि अकेला "पेड़" शब्द यह खुला छोड़ देता है कि वह शीशम है या पलाश—यानी पूरा काम समवाय (inherence) के बिना नकारात्मक कटौतियों के मिलान से हो जाता है।',
           layer1_whatIsIt:
             'If words signify nothing positive—only exclusions (*anyāpoha*)—how can two words combine meaningfully into a compound phrase like **“blue lotus” (*nīlotpala*)** (**sāmānādhikaraṇya**, co-reference, and **viśeṣaṇa–viśeṣya**, qualifier–qualified relation)? **Dignāga (*PS* V)** solves this nominalistically: **“blue” excludes non-blue things, “lotus” excludes non-lotus things, and placing them in apposition narrows the field to their intersection without any real inhering universal!** (**Hayes 1988, pp. 252–308**; **Pind**).',
           layer2_whyItMattersAndAnalogy:
@@ -421,6 +473,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Dignāga’s Systematic Critique of Realist Universals (Jāti / Sāmānya)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'इससे पहले कि *apoha* टिक पाए, दिङ्नाग को Nyāya और Mīmāṃsā की अमर **जाति (*Jāti / Sāmānya*)** को गिराना होगा। मान लीजिए कोई कहता है कि "गायत्व" नाम की एक ही अखंड, शाश्वत चीज़ दिल्ली की गाय में भी है और चेन्नई की गाय में भी। दिङ्नाग एक सीधा-सादा सवाल पूछते हैं: **क्या वह *पूरा* गायत्व दिल्ली वाली गाय के भीतर रहता है?** अगर हाँ, तो वह चेन्नई की गाय में कैसे होगा—और अगर आधा-आधा बंटा है, तो फिर वह "एक अखंड" कहाँ रहा?',
+          simpleDeepHi:
+            'दिङ्नाग *Jāti* पर पांच तीखे प्रहार करते हैं: (1) पूरी या आंशिक उपस्थिति का जाल (*kārtsnya–ekadeśa vikalpa*); (2) नई गाय के जन्म पर जाति के आने या पहले से होने का संकट; (3) जाति और व्यक्ति को जोड़ने वाले **समवाय (*samavāya*)** संबंध में अनंत श्रृंखला (*anavasthā*); (4) एक ही साथ भेद और अभेद (*bhedābheda*) का विरोधाभास; और (5) "इसके पास गायत्व है" (*tadvat*) कहने का तार्किक विफल होना।',
           layer1_whatIsIt:
             'Before *apoha* can stand as the sole credible semantics, **Dignāga (*PS* V)** must demolish the Nyāya–Vaiśeṣika and Mīmāṃsā belief in real, eternal, mind-independent universals (**jāti / sāmānya**). He deploys a devastating logical battery targeting **subsistence dilemmas (*vṛtti-vikalpa*)**, **infinite regress (*anavasthā*)**, **identity–difference paradoxes (*bhedābheda*)**, and **epistemic redundancy** (**Hayes 1988, pp. 252–308**; **Pind**; **Dravid 1972**).',
           layer2_whyItMattersAndAnalogy:
@@ -528,6 +584,8 @@ const suite: CourseStudySuite = {
         'Studies **Kumārila Bhaṭṭa’s *Ślokavārttika*, Chapter XVII (*Apohavāda*)** via **Ganganatha Jha (1909, pp. 295–328)** and **Kataoka & Taber (2021, pp. 223–249)**: Mīmāṃsā’s positive theory of meaning (*ākṛti / jāti*, *autpattika* relation, *abhihitānvayavāda* vs. *anvitābhidhānavāda*) and Kumārila’s multi-pronged refutation of Dignāga’s *apohavāda*.',
       simpleIntro:
         'Try telling an ordinary person that when they think "cow," their mind is actually performing a double negative: "not a non-cow." That feels completely backward! You see a positive furry creature, not an infinite list of exclusions. Kumarila Bhatta, the formidable Mimamsa philosopher, launches an all-out assault on Dignaga’s exclusion theory in his Slokavarttika. He points out devastating logical traps—like circular definitions—and defends a commonsense realist view where words directly express real, positive shared features in the world.',
+      simpleIntroHi:
+        'ज़रा किसी आम इंसान से कहकर देखिए कि जब वह "गाय" सोचता है, तो असल में उसका दिमाग दोहरा नकार कर रहा होता है—"जो गैर-गाय नहीं है!" सुनने में ही यह बिल्कुल उल्टा लगता है, क्योंकि आपको तो सामने एक रोएँदार सकारात्मक जीव दिखता है, न कि नकारों की अनंत सूची। Mīmāṃsā के दिग्गज दार्शनिक **Kumārila Bhaṭṭa** अपने ग्रंथ *Ślokavārttika* में दिङ्नाग के इस निषेध सिद्धांत पर चौतरफा हमला बोलते हैं। वे परिभाषाओं में गोल-गोल घूमने जैसी घातक तार्किक खामियाँ पकड़ते हैं और इस सीधी-सच्ची वास्तविकता की रक्षा करते हैं कि शब्द सीधे दुनिया के वास्तविक, सकारात्मक और साझा गुणों को व्यक्त करते हैं।',
       readingGuides: [
         {
           citation: 'Kumārila Bhaṭṭa, Ślokavārttika Ch. XVII (Apohavāda) (Jha 1909)',
@@ -535,6 +593,10 @@ const suite: CourseStudySuite = {
             'Kumarila hits Dignaga where it hurts: our immediate experience (anubhava) of hearing "cow" is positive, not negative. Worse, how can you define "non-cow" unless you already know what a "cow" is? He also challenges apoha to explain phrases like "blue lotus" or "all knowable things"—since if nothing falls outside "knowable," there is nothing left to exclude!',
           deepInsight:
             'Kumārila’s Apohavāda mounts a multi-pronged realist refutation of Dignāga: (1) phenomenological fidelity to positive cognition, (2) circularity (anyonyāśraya) in defining cow via non-cow, (3) breakdown of co-referential modification, and (4) failure on universal terms like "knowable" (prameya) and grammatical particles—reasserting real ākṛti/jāti and abhihitānvayavāda semantics.',
+          simpleTakeawayHi:
+            'कुमारिल दिङ्नाग की सबसे दुखती रग पर हाथ रखते हैं: "गाय" शब्द सुनने का हमारा सीधा अनुभव (anubhava) सकारात्मक होता है, नकारात्मक नहीं। उससे भी बुरा, जब तक आप पहले से "गाय" को न जानते हों, आप "गैर-गाय" की परिभाषा ही कैसे देंगे? वे "नीला कमल" और "सभी जानने लायक चीज़ें" (prameya) जैसे शब्दों पर भी apoha को घेरते हैं—क्योंकि जब कुछ बाहर बचा ही नहीं, तो आप काटेंगे किसे!',
+          deepInsightHi:
+            'कुमारिल का Apohavāda दिङ्नाग के विरुद्ध कई मोर्चों पर यथार्थवादी खंडन खड़ा करता है: (1) सकारात्मक बोध के प्रति अनुभवनिष्ठ निष्ठा, (2) गाय और गैर-गाय के बीच अन्योन्याश्रय (circularity), (3) समानाधिकरण विशेषण का टूटना, और (4) प्रमेय (knowable) जैसे सर्वव्यापी शब्दों व निपातों पर विफलता—जिससे वास्तविक ākṛti/jāti और अभिहितान्वयवाद की फिर से स्थापना होती है।',
         },
       ],
       concepts: [
@@ -542,6 +604,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Mīmāṃsā Theory of Positive Meaning: Ākṛti / Jāti and Abhihitānvayavāda',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'दिङ्नाग का खंडन करने से पहले **Kumārila Bhaṭṭa** **Pūrva Mīmāṃsā** के अपने सकारात्मक भाषा-दर्शन को पक्का करते हैं। चूंकि Mīmāṃsā का पूरा लक्ष्य वेदों की अपौरुषेय (बिना किसी इंसान के रचे) प्रामाणिकता बचाना है, इसलिए वे मानते हैं कि शब्दों (अक्षरों) और उनके अर्थों का संबंध नित्य और स्वाभाविक (**autpattika**) है, और शब्द सीधे सकारात्मक जातियों (**ākṛti / jāti**) को दिखाते हैं।',
+          simpleDeepHi:
+            'वाक्य का अर्थ कैसे बनता है, इस पर कुमारिल (भाट्ट मत) **Abhihitānvayavāda** देते हैं: पहले हर शब्द अपना अलग-अलग मुख्य अर्थ बताता है, और फिर आकांक्षा आदि से वे अर्थ आपस में जुड़कर वाक्य-अर्थ बनाते हैं। इसके विपरीत प्रभाकर (प्राभाकर मत) **Anvitābhidhānavāda** मानते हैं—कि शब्द वाक्य में पहले से जुड़े हुए रूप में ही अपने अर्थ को कहते हैं।',
           layer1_whatIsIt:
             'Before dismantling Dignāga’s *apoha*, **Kumārila Bhaṭṭa** anchors **Pūrva Mīmāṃsā’s** positive realism of language (**Ślokavārttika**; **G. Jha 1909, pp. 295–328**; **Kataoka & Taber 2021**). For Mīmāṃsā, words possess an innate, beginningless (**autpattika**) relation to real positive universals (**ākṛti / jāti**), and Kumārila explains sentence meaning via **abhihitānvayavāda**: individual words first denote their isolated positive universals independently, and *then* those expressed word-meanings combine syntactically into sentence-meaning (**vākyārtha**).',
           layer2_whyItMattersAndAnalogy:
@@ -559,6 +625,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Kumārila’s Core Assault on Apoha: Positive Anubhava and Anyonyāśraya',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'आँखें बंद करके "आम" शब्द सुनिए: मन में तुरंत एक मीठा, सुनहरा फल आता है—न कि "साइकिल नहीं, हाथी नहीं, बादल नहीं" की अनंत लिस्ट! *Ślokavārttika* के *Apohavāda* अध्याय में कुमारिल दिङ्नाग पर पहला वार इसी सीधे अनुभव (**Anubhava**) से करते हैं। और दूसरा वार है **Anyonyāśraya** (गोल-गोल घूमने का दोष): "गाय" को समझने के लिए "गैर-गाय" जानना ज़रूरी है, और "गैर-गाय" समझने के लिए पहले "गाय" को जानना होगा!',
+          simpleDeepHi:
+            'कुमारिल यह भी दिखाते हैं कि अगर हर शब्द सिर्फ किसी चीज़ का अभाव (*abhāva* / निषेध) बताता, तो सारे शब्दों का अर्थ एक जैसा "खाली शून्य" हो जाता—तो "गाय" और "घोड़ा" में कोई फर्क ही क्यों बचता? किसी सकारात्मक आधार (*ākṛti/jāti*) के बिना न तो *apoha* के भेद हो सकते हैं और न ही किसी एक पर रुकने की कोई वजह।',
           layer1_whatIsIt:
             'In **Ślokavārttika Chapter XVII (*Apohavāda*)** (**G. Jha 1909, pp. 295–328**; **Kataoka & Taber 2021, pp. 223–249**), **Kumārila Bhaṭṭa** launches classical India’s sharpest refutation of Dignāga’s exclusion theory. His twin foundational blows are: **(1) The Phenomenology Objection (*Anubhava*)**—hearing `"cow"` produces an unmistakable **positive cognition** (*vidhi-pratīti*), never a negative exclusion; and **(2) The Circularity Objection (*Anyonyāśraya*)**—defining `"cow"` as `"exclusion of non-cow"` presupposes positive `"cow"` to define `"non-cow"`!',
           layer2_whyItMattersAndAnalogy:
@@ -576,6 +646,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Failure of Co-reference ("Blue Lotus"), Grammatical Particles, and "All Knowables"',
           tier: 'Expert',
+          simpleBasicsHi:
+            'मान भी लें कि "गाय" पर exclusion कुछ चल जाता है, पर कुमारिल *apoha* को तीन किनारे वाले उदाहरणों (edge cases) में फंसा देते हैं। पहला, **"सभी जानने योग्य चीज़ें" (*prameya / sarva*)** या **"अस्तित्वमान" (*sat*)**: जब दुनिया में सब कुछ इसके अंदर आ गया और बाहर एक भी चीज़ नहीं बची, तो आप किसे बाहर निकालकर इस शब्द का अर्थ बताएंगे?',
+          simpleDeepHi:
+            'बाकी दो फंदे भी उतने ही घातक हैं: (2) **"नीला कमल" (*nīlotpala*)**: दो अलग-अलग अभाव आपस में मिलकर किसी एक सकारात्मक गुण की व्याख्या नहीं कर सकते जब तक कोई वास्तविक वस्तु आधार न हो; और (3) **क्रियाएं, "और" जैसे शब्द (निपात), व खुद "अ-गाय"** जैसे नकारात्मक शब्द—इन सब पर "अन्य का निषेध" लागू करने पर भाषा का पूरा ढांचा ढह जाता है।',
           layer1_whatIsIt:
             'Beyond phenomenology and circularity, **Kumārila (*Ślokavārttika* XVII)** tests **apohavāda** against actual Sanskrit grammar and boundary-case concepts—proving exclusion theory fails on **(1) Co-referential adjectives (`"blue lotus"`, *nīlotpala*)**, **(2) Universal-scope terms (`"knowable"`, *prameya / jñeya*, or `"existent"`, *sat*)**, and **(3) Verbs, suffixes, and negative particles (`"not-cow"`, *nañ*)** (**G. Jha 1909, pp. 295–328**; **Kataoka & Taber 2021**).',
           layer2_whyItMattersAndAnalogy:

@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Have you ever walked out of a dark cinema theatre feeling unsettled—not just entertained, but genuinely questioning what is real, whether your choices are truly free, or what makes a life worth living? This course asks a bold question: can films actually do philosophy on their own, rather than simply serving as colorful pop-culture examples of old textbooks? Starting with the lively debate over "film as philosophy," you will step straight into classic cinematic thought experiments. Through The Matrix, Inception, and Rashomon, we test whether you can ever prove you are not dreaming. Through Memento, Minority Report, and The Seventh Seal, we confront free will and innocent suffering. Finally, films like Moon, Ship of Theseus, Vikram Vedha, and Anand help explore identity, impossible moral dilemmas, and finding meaning in an absurd world.',
+    simpleOverviewHi:
+      'क्या कभी ऐसा हुआ है कि आप किसी cinema hall से बाहर निकले हों और सिर्फ मनोरंजन के बजाय यह सोचने लगे हों कि असली सच क्या है, क्या हमारे फैसले वाकई आजाद हैं, या जिंदगी का मतलब क्या है? यह course एक बड़ा और मजेदार सवाल उठाता है: क्या फिल्में खुद philosophy कर सकती हैं, या वे सिर्फ पुरानी किताबों के रंगीन उदाहरण भर हैं? शुरुआत में हम ’film as philosophy’ की बहस समझते हैं और फिर सीधा cinematic thought experiments में उतरते हैं। The Matrix, Inception और Rashomon के जरिए हम जांचते हैं कि क्या आप कभी साबित कर सकते हैं कि आप सपना नहीं देख रहे, जबकि Memento, Minority Report और The Seventh Seal हमें free will और मासूम लोगों के दुख (problem of evil) से रूबरू कराती हैं। आखिर में Moon, Ship of Theseus, Vikram Vedha और Anand जैसी फिल्में personal identity, मुश्किल moral dilemmas और एक बेमतलब दिखती दुनिया में असली meaning खोजने में मदद करती हैं।',
     whatIsIt:
       '**Exploring Philosophy Through Films (`DU GE 7 / CBCS PHIL 216`)** investigates whether and how cinema can *practice* philosophy rather than merely supply glossy illustrations for textbook lectures. Beginning with the metaphilosophical foundations laid by **Thomas McClelland (2011)** and **Diana Neiva (2019)**, the course separates traditional aesthetics *of* cinema from doing rigorous philosophy *through* cinema—asking whether moving images, editing, sound, and narrative perspective can construct genuine thought experiments and Socratic provocations. Guided across Units 2–4 by **Mary Litch and Amy Karofsky’s *Philosophy through Film* (2015)** alongside landmark Indian and global cinema, the paper explores six enduring philosophical problems on screen: **external-world skepticism** (*The Matrix*, *Inception*, *Aankhon Dekhi*), **truth and relativism** (*Hilary and Jackie*, *Rashomon*), **free will, determinism, and moral responsibility** (*Memento*, *Minority Report*, *Kya Kehna*), **the problem of evil** (*The Seventh Seal*, *The Rapture*, *God on Trial*, *Earth 1947*), **personal identity** (*Moon*, *Memento*, *Vikram Vedha*, *Ship of Theseus*), and **normative ethics and existentialism** (*Crimes and Misdemeanors*, *Gone Baby Gone*, *Leaving Las Vegas*, *Anand*, *Gharaunda*).',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Establishes the metaphilosophical foundations of cinematic inquiry through **Thomas McClelland (2011)** (*“The Philosophy of Film and Film as Philosophy,” Cinema: Journal of Philosophy and the Moving Image 2, pp. 11–35*) and **Diana Neiva (2019)** (*“Are There Definite Objections to Film as Philosophy?: Metaphilosophical Considerations,” in Philosophy and Film, pp. 116–134*). Covers the distinction between philosophy *of* cinema and philosophy *through* cinema, moderate vs. bold theses of **Film as Philosophy (FAP)**, **Livingston’s dilemma of paraphrase**, **explicitness/propositional objections**, **medium essentialism**, and **thought-experiment / Socratic models** of cinematic philosophizing.',
       simpleIntro:
         'Everyone agrees you can write a philosophy paper about movies (studying what makes a film beautiful or realistic). A far trickier question is whether a movie itself can actually perform philosophy—not by filming two professors talking on a bench, but through images, editing, suspense, and emotional shock. Critics argue movies lack strict logical proofs and clear conclusions. Defenders reply that philosophy is not only dry syllogisms: like Plato’s dialogues, films can act as vivid thought experiments that shake up our lazy assumptions and force us to think for ourselves.',
+      simpleIntroHi:
+        'यह बात तो सब मानते हैं कि आप फिल्मों के बारे में philosophy का paper लिख सकते हैं—जैसे यह पूछना कि कोई फिल्म सुंदर या realistic क्यों लगती है। लेकिन असली पेंच यह है कि क्या एक फिल्म खुद अपने स्तर पर philosophy कर सकती है—वह भी बिना किसी professor के lecture के, सिर्फ अपनी images, editing, suspense और emotional झटके के जरिए? Critics का कहना है कि फिल्मों में साफ logical proofs और पक्के निष्कर्ष नहीं होते। इसके जवाब में समर्थक कहते हैं कि philosophy सिर्फ सूखे arguments नहीं हैं: Plato के dialogues की तरह फिल्में भी जिंदा thought experiments की तरह काम करती हैं जो हमारी जमी हुई सोच को हिला देती हैं।',
       readingGuides: [
         {
           citation: 'McClelland (2011), "The Philosophy of Film and Film as Philosophy"',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'There is a big difference between analyzing movies as art (philosophy of film) and using movies to wrestle with big human questions (philosophy through film). McClelland maps out this boundary clearly: can a cinematic story genuinely create philosophical insight on screen, or does it always need written commentary afterward to turn images into real arguments?',
           deepInsight:
             'McClelland clarifies the metaphilosophical divide between traditional aesthetics of cinema and the "film-as-philosophy" thesis. Surveying moderate versus bold claims, he asks what epistemic work cinematic narratives perform—whether films merely illustrate pre-existing philosophical theses pedagogically or make original, irreducible contributions to philosophical inquiry.',
+          simpleTakeawayHi:
+            'फिल्मों को एक कला के रूप में समझना (philosophy of film) और फिल्मों के जरिए जिंदगी के बड़े सवालों से जूझना (philosophy through film)—इन दोनों में बहुत बड़ा फर्क है। McClelland इस सीमा को साफ समझाते हैं और पूछते हैं कि क्या कोई फिल्मी कहानी सचमुच screen पर नई philosophical समझ पैदा कर सकती है, या उसे असली तर्क बनाने के लिए हमेशा बाद में लिखी हुई commentary की जरूरत पड़ती है।',
+          deepInsightHi:
+            'McClelland (2011) cinema की पारंपरिक aesthetics और ’film-as-philosophy’ thesis के बीच के metaphilosophical अंतर को साफ करते हैं। वे हल्के और मजबूत दावों की तुलना करते हुए जांचते हैं कि cinematic narratives असल में क्या epistemic काम करते हैं—क्या वे केवल पहले से मौजूद दार्शनिक विचारों को सिखाने के उदाहरण हैं या स्वतंत्र philosophical योगदान भी देते हैं।',
         },
         {
           citation: 'Neiva (2019), "Are There Definite Objections to Film as Philosophy?"',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Skeptics complain that movies cannot do real philosophy because they never lay out explicit premises and tight logical conclusions, and viewers often walk away with totally different interpretations. Neiva pushes back: philosophy itself is not one rigid textbook recipe. Like Socrates asking unsettling questions, great films work as living thought experiments that provoke readers into sharper self-examination.',
           deepInsight:
             'Neiva dismantles standard metaphilosophical objections—the explicitness, generality, and banality charges—by defending an anti-essentialist picture of philosophy alongside a "maieutic" (midwifery) model of cinematic thought experiments. Rather than replacing deductive argument, cinema exercises legitimate philosophical agency by reframing intuitions and prompting dialectical reflection.',
+          simpleTakeawayHi:
+            'Skeptics शिकायत करते हैं कि फिल्में असली philosophy नहीं कर सकतीं क्योंकि उनमें साफ premises और कसा हुआ logical conclusion नहीं होता, और दर्शक भी अलग-अलग मतलब निकाल लेते हैं। Neiva इसका करारा जवाब देती हैं: philosophy खुद कोई एक सख्त textbook recipe नहीं है। जैसे Socrates चुभने वाले सवाल पूछकर लोगों को सोचने पर मजबूर करते थे, वैसे ही बेहतरीन फिल्में जीवंत thought experiments की तरह काम करके हमें खुद के विचारों को परखने के लिए उकसाती हैं।',
+          deepInsightHi:
+            'Neiva (2019) मानक metaphilosophical आपत्तियों—जैसे explicitness, generality और banality की चुनौतियों—को तोड़ने के लिए philosophy की एक anti-essentialist तस्वीर और cinematic thought experiments का ’maieutic’ (midwifery) model पेश करती हैं। उनके मुताबिक cinema deductive argument की जगह लिए बिना भी हमारी intuitions को नया रूप देकर गंभीर dialectical reflection शुरू करता है।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Philosophy of Film vs. Philosophy through Film (McClelland 2011)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'मान लीजिए एक तरफ आप यह पढ़ रहे हैं कि microscope का कांच रोशनी को कैसे मोड़ता है, और दूसरी तरफ उस microscope से झांककर जिंदा cells की खोज कर रहे हैं। Thomas McClelland (2011) इसी तरह दो कामों को अलग करते हैं: Philosophy of Film में cinema खुद अध्ययन की वस्तु (object) है—जैसे फिल्म क्या होती है या हम काल्पनिक राक्षसों से क्यों डरते हैं। वहीं Philosophy through Film में हम फिल्म को एक माध्यम (vehicle) बनाकर ethics, reality या free will जैसे बड़े सवालों पर सोचते हैं।',
+          simpleDeepHi:
+            'McClelland (2011) बताते हैं कि Philosophy of Film मुख्य रूप से aesthetics और ontology of the moving image (Cavell, Carroll) से जुड़ती है, जबकि Film as Philosophy (FAP) का दावा है कि सिनेमा खुद philosophical inquiry का माध्यम बन सकता है। यहां असली बहस ’bold’ बनाम ’moderate’ दावे पर होती है—यानी क्या फिल्म सिर्फ पुरानी theory को illustrate करती है या अपने दृश्य और कहानी से नया epistemic insight पैदा करती है।',
           layer1_whatIsIt:
             'In *“The Philosophy of Film and Film as Philosophy”* (`Cinema 2, 2011, pp. 11–35`), **Thomas McClelland** separates two fundamentally different academic enterprises: **Philosophy *of* Film** is a branch of aesthetics and art theory that takes cinema as its *object* of study (asking what a film is, how photographic realism works, or why we fear fictional monsters), whereas **Philosophy *through* Film** (or **Film as Philosophy, FAP**) treats cinema as a *medium or vehicle* for doing general philosophy—exploring skepticism, free will, personal identity, or ethics via filmic narrative.',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Metaphilosophical Objections to Film as Philosophy (Neiva 2019)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अगर कोई कहे कि ’कविता कभी physics नहीं हो सकती क्योंकि equations में algebra चाहिए, तुकबंदी नहीं’, तो यह फैसला ’physics’ की सख्त परिभाषा पर टिका है। Diana Neiva (2019) दिखाती हैं कि Film as Philosophy (FAP) के आलोचक भी अक्सर philosophy की एक बेहद संकीर्ण परिभाषा मानकर चलते हैं। तीन बड़ी आपत्तियां उठती हैं: Paisley Livingston का Problem of Paraphrase, Russell की explicit argument की मांग, और Murray Smith की artistic ambiguity वाली चिंता।',
+          simpleDeepHi:
+            'Neiva (2019) Livingston के Dilemma of Paraphrase को खोलती हैं: अगर फिल्म का दार्शनिक विचार शब्दों में आसानी से कहा जा सके तो वह तुच्छ (banal) या किताब की नकल लगेगा, और अगर शब्दों में न आ सके तो वह अस्पष्ट रह जाएगा। इसके साथ Russell मांगते हैं कि दर्शन में साफ premises और logical inferences दिखने चाहिए, जबकि Smith कहते हैं कि कला जानबूझकर ambiguity रखती है जो दर्शन की clarity से टकराती है।',
           layer1_whatIsIt:
             'In *“Are There Definite Objections to Film as Philosophy?: Metaphilosophical Considerations”* (`2019, pp. 116–134`), **Diana Neiva** examines the strongest skeptical arguments claiming that cinema *cannot* genuinely do philosophy. Rather than rushing to applaud movies, she isolates the exact **metaphilosophical assumptions**—criteria about what counts as “real philosophy”—on which classic objections by **Paisley Livingston**, **Bruce Russell**, and **Murray Smith** secretly depend.',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Cinematic Thought Experiments, Anti-Essentialism, and the Maieutic Model (Neiva 2019)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Plato के dialogue Meno में Socrates पाठक को तैयार उत्तर नहीं थमाते, बल्कि उलझन (aporia) पैदा करते हैं ताकि पाठक खुद सच खोजे। Neiva (2019) कहती हैं कि Memento की उल्टी editing या Rashomon के टकराते बयान भी ऐसे ही screened thought experiments हैं। ये फिल्में screen पर सूखा लेक्चर नहीं छापतीं, बल्कि हमारे भीतर खलबली मचाकर हमें खुद सोचने के लिए प्रेरित करती हैं।',
+          simpleDeepHi:
+            'Neiva (2019) तीन कदमों में FAP का बचाव करती हैं: पहला, वे strict medium essentialism को खारिज करती हैं (Carroll, Wartenberg)—जरूरी नहीं कि फिल्म कुछ ऐसा करे जो किताब कभी न कर सके, बल्कि वह अलग और असरदार ढंग से करती है। दूसरा, paraphrase का मतलब फिल्म का बेकार होना नहीं है; और तीसरा, उनका maieutic model दिखाता है कि सिनेमा दर्शकों में dialectical reflection जगाकर सच्चा philosophical काम करता है।',
           layer1_whatIsIt:
             'How does **Diana Neiva (2019)** rehabilitate **Film as Philosophy (FAP)** against Livingston, Russell, and Smith? She argues that once we reject **medium essentialism** and overly narrow prose-only metaphilosophy, films genuinely philosophize through two interconnected capacities: **(1) performing vivid audiovisual thought experiments** (`Carroll`, `Wartenberg`, `Smuts`) and **(2) functioning Socratically (maieutically)** by prompting spectators to actively reason, question assumptions, and generate philosophical realizations.',
           layer2_whyItMattersAndAnalogy:
@@ -221,6 +245,8 @@ const suite: CourseStudySuite = {
         'Explores radical epistemic doubt, appearance versus reality, and theories of truth and relativism through **Mary Litch & Amy Karofsky (2015)** (*Philosophy through Film*, “Truth: *Hilary and Jackie*,” pp. 9–33; “Skepticism: *The Matrix*, *Inception*,” pp. 34–64), complemented by Indian and Japanese cinema (**Aankhon Dekhi** and **Rashomon**) alongside **David Hume (*Treatise* I.4.7)**, **Richard Popkin (1979)**, and **Meiland & Krausz (1982)**.',
       simpleIntro:
         'Right now, reading these words, how do you know for sure that you are not asleep in a vivid dream—or plugged into a digital simulation? René Descartes raised that dizzying worry centuries ago, and films like The Matrix and Inception make you feel it in your stomach. Once we doubt our senses, an even sharper question follows: if three witnesses describe the exact same crime in three incompatible ways—as in Kurosawa’s Rashomon or the musical biography Hilary and Jackie—does objective truth still exist, or is everyone trapped inside their own private perspective?',
+      simpleIntroHi:
+        'इस वक्त जब आप ये शब्द पढ़ रहे हैं, आप पक्के तौर पर कैसे जानते हैं कि आप किसी गहरे सपने में नहीं हैं—या किसी digital simulation से जुड़े हुए नहीं हैं? सदियों पहले René Descartes ने यह चकरा देने वाला सवाल उठाया था, और The Matrix तथा Inception जैसी फिल्में इसे सीधा हमारे पेट में महसूस कराती हैं। और जब हम अपनी इंद्रियों पर ही शक करने लगें, तो एक और तीखा सवाल खड़ा होता है: अगर एक ही जुर्म को तीन गवाह तीन अलग-अलग तरीकों से बताएं—जैसे Rashomon या Hilary and Jackie में होता है—तो क्या कोई objective truth बचा है, या हर कोई अपनी ही निजी नजर के दायरे में कैद है?',
       readingGuides: [
         {
           citation: 'Litch & Karofsky (2015), "Skepticism: The Matrix & Inception"',
@@ -228,6 +254,10 @@ const suite: CourseStudySuite = {
             'Why should you trust your eyes when dreams and virtual realities can mimic everyday life down to the smallest detail? Using The Matrix and Inception, Litch and Karofsky walk straight into Cartesian skepticism, testing three classic escapes—trusting pure reason, trusting sensory patterns, or asking whether our beliefs reliably track reality even if we cannot prove it from inside.',
           deepInsight:
             'Litch and Karofsky translate Descartes’s First Meditation dreaming and evil-demon arguments into cinematic epistemology via The Matrix and Inception. They systematically evaluate rationalist foundationalism, empiricist responses, and reliabilist externalism, demonstrating why radical skeptical scenarios remain resistant to purely internalist refutation.',
+          simpleTakeawayHi:
+            'जब सपने और virtual reality रोजमर्रा की जिंदगी की बिल्कुल हूबहू नकल कर सकते हैं, तो आप अपनी आंखों पर भरोसा कैसे करें? The Matrix और Inception की मदद से Litch और Karofsky हमें Cartesian skepticism के बीच ले जाते हैं और तीन पुराने जवाब परखते हैं: शुद्ध तर्क (reason) पर भरोसा, इंद्रियों के पैटर्न पर भरोसा, या यह देखना कि क्या हमारे beliefs बिना अंदर से साबित हुए भी सच्चाई से जुड़ते हैं।',
+          deepInsightHi:
+            'Litch और Karofsky (2015) Descartes के First Meditation के dreaming और evil-demon तर्कों को The Matrix और Inception के जरिए cinematic epistemology में बदलते हैं। वे rationalist foundationalism, empiricist जवाबों और reliabilist externalism का मूल्यांकन करते हुए दिखाते हैं कि अंदरूनी प्रमाण (internalist refutation) से इन radical skeptical scenarios को तोड़ना कितना कठिन है।',
         },
         {
           citation: 'Litch & Karofsky (2015), "Truth: Hilary and Jackie" (& Rashomon)',
@@ -235,6 +265,10 @@ const suite: CourseStudySuite = {
             'Two sisters remember the same childhood—one recalls warm support, the other remembers bitter rivalry. Does that mean there is no real truth at all, only "your truth" and "my truth"? Through Hilary and Jackie (and Rashomon), this reading separates healthy respect for multiple viewpoints from extreme relativism, showing why calling every claim equally true quickly ties itself in knots.',
           deepInsight:
             'Using conflicting narrative perspectives in Hilary and Jackie (paired in the course with Rashomon), Litch and Karofsky examine correspondence, coherence, and pragmatic theories of truth against epistemic relativism and perspectivism. They expose the self-referential instability of radical alethic relativism while honoring how subjective vantage points shape interpretation.',
+          simpleTakeawayHi:
+            'दो बहनें एक ही बचपन को याद करती हैं—एक को प्यार भरा सहारा याद है, तो दूसरी को कड़वी जलन और अकेलापन। क्या इसका मतलब यह है कि कोई असली सच होता ही नहीं, सिर्फ ’मेरा सच’ और ’तुम्हारा सच’ होता है? Hilary and Jackie (और Rashomon) के जरिए यह reading अलग-अलग नजरियों (perspectivism) के सम्मान और चरम relativism के बीच फर्क करती है, और दिखाती है कि हर बात को बराबर सच मानने पर खुद वही दावा टूट जाता है।',
+          deepInsightHi:
+            'Hilary and Jackie (कोर्स में Rashomon के साथ) की टकराती कहानियों के आधार पर Litch और Karofsky (2015) correspondence, coherence और pragmatic theories of truth को epistemic relativism और perspectivism के सामने रखते हैं। वे दिखाते हैं कि radical alethic relativism खुद को ही काटता है (self-referential instability), जबकि अलग-अलग subjective नजरिए व्याख्या को गहरा असर जरूर डालते हैं।',
         },
       ],
       concepts: [
@@ -242,6 +276,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Cartesian Skepticism, Reality vs. Appearance, and Dream Hypotheses',
           tier: 'Basic',
+          simpleBasicsHi:
+            'कभी ऐसा हुआ है कि आप इतने असली सपने से जागें कि कुछ सेकंड तक फोन में वे मैसेज ढूंढने लगें जो कभी आए ही नहीं? अगर सपना अंदर रहते हुए 100% असली लग सकता है, तो आप कैसे पक्का कहेंगे कि अभी जो हो रहा है वह भी कोई simulation नहीं है? Litch और Karofsky (2015) इसी external-world skepticism को The Matrix (Brain-in-a-Vat / Evil Demon) और Inception (जहां totem भी सवाल को गोल घुमाता है) के जरिए समझाते हैं।',
+          simpleDeepHi:
+            'यहां Cartesian skepticism का तार्किक ढांचा दो स्तंभों पर खड़ा है: Indistinguishability Premise (जागने और सपने या Matrix के अनुभव में अंदर से कोई पक्का फर्क नहीं दिखता) और Closure Principle (अगर आपको नहीं पता कि आप Brain-in-a-Vat नहीं हैं, तो आपको यह भी नहीं पता कि आपके सामने मेज है)। इसी के साथ भारतीय फिल्म Aankhon Dekhi इस पर एक hyper-empiricist मोड़ लाती है जहां किरदार सुनी-सुनाई बात छोड़कर सिर्फ आंखों देखी पर अड़ जाता है।',
           layer1_whatIsIt:
             'In *“Skepticism: The Matrix, Inception”* (`2015, pp. 34–64`), **Litch and Karofsky** define **external-world skepticism** as the philosophical challenge questioning whether any of our beliefs about physical reality can ever be known with certainty. Because every sensory experience of an external tree or table could in principle be duplicated internally—by a vivid **dream** (*Inception*), a simulated neural computer (**The Matrix**), or an **Evil Demon / Brain-in-a-Vat (BIV)**—our senses alone cannot prove that appearance matches reality. *Aankhon Dekhi* pushes the everyday mirror image: Bauji insists he will believe *only* what he sees with his own eyes, exposing how hyper-skeptical rejection of testimony (*śabda*) collides with lived knowledge.',
           layer2_whyItMattersAndAnalogy:
@@ -259,6 +297,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Epistemological Responses to Skepticism: Rationalism, Empiricism & Externalism',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अगर skepticism एक पिंजरे से भागा हुआ शेर है, तो दार्शनिकों ने उसे पकड़ने के अलग-अलग तरीके आजमाए हैं। Descartes अपने दिमाग से शुरुआत करते हैं (’मैं सोच रहा हूं, इसलिए मैं हूं’—Cogito); Locke मानते हैं कि दिमाग की तस्वीरों के पीछे कोई असली भौतिक चीज है; Berkeley पूरी भौतिक दुनिया की जरूरत ही हटाकर सब कुछ अनुभव में मान लेते हैं; और Hume कहते हैं कि कारण-परिणाम का पक्का सबूत नहीं, बस हमारी आदत (habit) हमें चलाती है।',
+          simpleDeepHi:
+            'Litch और Karofsky (2015) प्रत्येक epistemology को The Matrix के सामने परखते हैं: Descartes का Cogito Evil Demon से बच जाता है पर बाहरी दुनिया के लिए उन्हें God और Cartesian Circle का सहारा लेना पड़ता है; Locke Veil of Perception में फंसते हैं; Berkeley का ’Esse est percipi’ Matrix से मिलता-जुलता लगता है; और Hilary Putnam अपनी semantic externalism से दिखाते हैं कि अगर कोई जिंदगी भर Brain-in-a-Vat रहा है तो उसके शब्द ’पेड़’ का मतलब असली पेड़ हो ही नहीं सकता।',
           layer1_whatIsIt:
             'After *The Matrix* and *Inception* spring the skeptical trap, **Litch and Karofsky (2015, pp. 34–64)** survey the classical and contemporary philosophical escape routes: **Descartes’s Rationalist *Cogito***, **Locke’s Representative Realism**, **Berkeley’s Subjective Idealism**, **Hume’s Naturalistic Skepticism**, **Moore’s Common-Sense Realism**, and **Putnam’s Semantic Externalism**.',
           layer2_whyItMattersAndAnalogy:
@@ -276,6 +318,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Truth, Perspectivism, and Relativism (Hilary and Jackie & Rashomon)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'एक ही कमरे में चार लोग एक झगड़ा देखते हैं और चारों अपने फायदे की अलग कहानी सुनाते हैं (Rashomon), या दो बहनें बचपन को बिल्कुल उल्टे ढंग से याद करती हैं (Hilary and Jackie)। क्या इसका मतलब है कि सच नाम की कोई चीज नहीं? सच की तीन मुख्य theories हैं: Correspondence (बात बाहरी हकीकत से मेल खाती है), Coherence (बात बाकी बातों के ताने-बाने में फिट बैठती है), और Pragmatism (जो बात काम आए और नतीजे दे)।',
+          simpleDeepHi:
+            'Litch और Karofsky (2015) तथा Meiland और Krausz (1982) यहां एक बारीक फर्क करते हैं: Epistemic Relativism / Perspectivism मानता है कि अलग लोगों के पास सबूत और देखने का नजरिया अलग होता है, जो समझ में आता है। लेकिन Alethic Relativism (कि सच खुद ही हर व्यक्ति के लिए अलग है) self-refutation के जाल में फंस जाता है—क्योंकि अगर ’सब कुछ relative है’ तो यह दावा खुद भी सिर्फ एक नजरिया बनकर रह जाता है।',
           layer1_whatIsIt:
             'In *“Truth: Hilary and Jackie”* (`2015, pp. 9–33`), **Litch and Karofsky** distinguish between **theories of truth** (what makes a belief true: Correspondence, Coherence, Pragmatism) and **Relativism** (the claim that truth or justification is never absolute, but holds only relative to an individual, culture, or conceptual framework). Both *Hilary and Jackie* and Akira Kurosawa’s *Rashomon* narrate the *same* past events through sharply contradictory eyewitness accounts—challenging viewers to decide whether **objective truth exists behind biased perspectives** or **truth itself fractures into multiple realities**.',
           layer2_whyItMattersAndAnalogy:
@@ -380,6 +426,8 @@ const suite: CourseStudySuite = {
         'Examines causal determinism, human freedom, manipulation, and moral accountability alongside the problem of evil and protest theodicy through **Mary Litch & Amy Karofsky (2015)** (*Philosophy through Film*, “Free Will, Determinism, and Moral Responsibility: *Memento*, *Minority Report*,” pp. 120–144; “The Problem of Evil: *The Seventh Seal*, *God on Trial*,” pp. 198–222), **Dirk Pereboom (2001)** (*Living Without Free Will*), **John Perry (1999)**, and the syllabus films **Kya Kehna**, **The Rapture** (listed with clerical typo *“The Rupture”* in the DU PDF), and **Earth 1947**.',
       simpleIntro:
         'If your brain chemistry, childhood upbringing, and past events fully locked in every choice you make today, could you honestly be blamed—or praised—for anything? Films like Minority Report and Memento plunge straight into this tug-of-war between causal destiny and genuine free will, while Hindi cinema like Kya Kehna highlights how social conditioning shapes choices. Then we face an equally haunting puzzle: if an all-good, all-powerful God exists, why do innocent people suffer cruel disasters and violence? Through The Seventh Seal, God on Trial, and Earth 1947, cinema gives voice to both honest doubt and fierce moral protest.',
+      simpleIntroHi:
+        'अगर आपके दिमाग की chemistry, बचपन की परवरिश और पुराने हालात ने आज आपके हर फैसले को पहले से तय कर दिया है, तो क्या आपको किसी बात के लिए सच में दोषी या तारीफ के काबिल माना जा सकता है? Minority Report और Memento जैसी फिल्में causal destiny और असली free will के बीच इस रस्साकशी को सामने लाती हैं, जबकि Kya Kehna दिखाती है कि समाज की सोच (social conditioning) हमारे चुनावों को कैसे घेरती है। इसके बाद हम एक और दर्दनाक पहेली से टकराते हैं: अगर ईश्वर सर्वशक्तिमान और पूरी तरह दयालु है, तो मासूम लोगों पर इतनी क्रूरता और तबाही क्यों टूटती है? The Seventh Seal, God on Trial और Earth 1947 हमें ईमानदार शक और नैतिक विरोध दोनों की आवाज देते हैं।',
       readingGuides: [
         {
           citation: 'Litch & Karofsky (2015), "Free Will, Determinism and Moral Responsibility: Memento & Minority Report"',
@@ -387,6 +435,10 @@ const suite: CourseStudySuite = {
             'Suppose precogs in Minority Report can predict a murder before it happens, or a man with no short-term memory in Memento sets traps for his future self. Are those characters truly free? Litch and Karofsky use both films to explain three classic views: hard determinism (free will is an illusion), libertarianism (we break causal chains), and compatibilism (freedom means acting on your own desires without coercion).',
           deepInsight:
             'Through Memento and Minority Report (alongside social-conditioning cases and Frankfurt-style counterexamples), Litch and Karofsky dissect the Principle of Alternate Possibilities and the incompatibility debate. They evaluate whether moral responsibility requires metaphysical indeterminism or survives within compatibilist accounts of endorsement, rational responsiveness, and uncoerced agency.',
+          simpleTakeawayHi:
+            'मान लीजिए Minority Report में precogs किसी कत्ल के होने से पहले ही उसे देख लें, या Memento में एक आदमी जिसकी याददाश्त कुछ मिनट में मिट जाती है, अपने भविष्य के लिए जाल बिछाए। क्या ये किरदार सच में आजाद हैं? Litch और Karofsky दोनों फिल्मों से तीन बड़ी सोच समझाते हैं: hard determinism (free will एक भ्रम है), libertarianism (हम कारणों की जंजीर तोड़ सकते हैं), और compatibilism (आजादी का मतलब है बिना जबरदस्ती के अपनी इच्छा से काम करना)।',
+          deepInsightHi:
+            'Memento, Minority Report (और social conditioning व Frankfurt-style counterexamples) के माध्यम से Litch और Karofsky (2015) Principle of Alternate Possibilities और incompatibilism की बहस को खोलते हैं। वे जांचते हैं कि moral responsibility के लिए क्या metaphysical indeterminism जरूरी है, या वह compatibilist शर्तों—जैसे rational responsiveness, अपने फैसलों को दिल से अपनाना (endorsement) और बाहरी दबाव से मुक्त agency—में भी टिकी रह सकती है।',
         },
         {
           citation: 'Litch & Karofsky (2015), "The Problem of Evil: The Seventh Seal & God on Trial"',
@@ -394,6 +446,10 @@ const suite: CourseStudySuite = {
             'When a medieval knight faces plague and silence in The Seventh Seal, or prisoners put God on trial inside Auschwitz, they ask an agonizing question: why would an all-loving, all-powerful Creator permit hideous cruelty? This reading tests classic answers—such as human free will—against the sharp, honest protest of people who refuse to sugarcoat innocent suffering.',
           deepInsight:
             'Drawing on The Seventh Seal and God on Trial (expanded in class with The Rapture and Earth 1947), Litch and Karofsky formulate the logical and evidential problems of evil. Assessing free-will and soul-making theodicies against protest theodicy, they examine whether moral outrage at horrific evil resists neat metaphysical justification.',
+          simpleTakeawayHi:
+            'जब The Seventh Seal में एक योद्धा महामारी और ईश्वर की खामोशी का सामना करता है, या Auschwitz में कैदी खुद ईश्वर पर मुकदमा चलाते हैं (God on Trial), तो वे एक तड़पाने वाला सवाल पूछते हैं: एक सर्वशक्तिमान और दयालु रचयिता इतनी भयानक क्रूरता क्यों होने देता है? यह reading इंसान के free will जैसे पुराने जवाबों को उस तीखे नैतिक विरोध के सामने परखती है जो मासूमों के दर्द पर मीठी लीपापोती करने से इनकार करता है।',
+          deepInsightHi:
+            'The Seventh Seal और God on Trial (तथा क्लास में The Rapture और Earth 1947) के आधार पर Litch और Karofsky (2015) Problem of Evil के logical और evidential दोनों रूप रखते हैं। वे free-will defense और soul-making theodicy की तुलना protest theodicy से करते हुए पूछते हैं कि क्या भयानक त्रासदियों के सामने कोई भी साफ-सुथरा metaphysical justification नैतिक गुस्से को शांत कर सकता है।',
         },
       ],
       concepts: [
@@ -401,6 +457,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Hard Determinism, Libertarianism, and Compatibilism (Minority Report & Memento)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Minority Report में ’PreCrime’ पुलिस लोगों को कत्ल करने से पहले ही गिरफ्तार कर लेती है। अगर कत्ल पहले से ही पुराने कारणों से तय था, तो John Anderton को सजा देना वैसा ही लगेगा जैसे किसी गिरते पत्थर को सजा देना। इस उलझन पर तीन views हैं: Hard Determinism (सब कुछ तय है, इसलिए कोई free will नहीं), Libertarianism (कुछ फैसले तय नहीं हैं, हम आजाद हैं), और Compatibilism (चीजें कारणों से बंधी हों तब भी बिना मजबूरी के अपनी चाह से किया गया काम free will है)।',
+          simpleDeepHi:
+            'Litch और Karofsky (2015) दिखाते हैं कि Minority Report में Principle of Alternative Possibilities (PAP—’मैं कुछ और भी कर सकता था’) की परीक्षा होती है, क्योंकि भविष्य की भविष्यवाणी के बावजूद Anderton अपने विकल्प चुनता है। वहीं Memento में Leonard की टूटी हुई याददाश्त और खुद से की गई manipulation यह सवाल खड़ा करती है कि जब अतीत की कड़ी टूट जाए या कोई हमें चालाकी से चलाए, तो agency और moral responsibility कहां टिकती है।',
           layer1_whatIsIt:
             'In *“Free Will, Determinism, and Moral Responsibility”* (`2015, pp. 120–144`), **Litch and Karofsky** define **determinism** as the thesis that every event—including every human choice—is completely necessitated by antecedent physical causes and natural laws. This generates three rival views on **free will and moral responsibility**: **(1) Hard Determinism** (determinism is true, so free will and ultimate moral blame are illusions); **(2) Libertarianism** (we possess genuine free will—ability to do otherwise—so determinism must be false); and **(3) Compatibilism / Soft Determinism** (free will means acting from our own uncoerced desires and reasons, which remains compatible with causal determinism).',
           layer2_whyItMattersAndAnalogy:
@@ -418,6 +478,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Social Conditioning, Frankfurt Cases, and Moral Responsibility (Kya Kehna)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Sci-fi से हटकर भारतीय फिल्म Kya Kehna रोजमर्रा के समाज के दबाव (social determinism) को दिखाती है। जब प्रिया शादी से पहले गर्भवती होती है और राहुल उसे छोड़कर भाग जाता है, तो राहुल अपने पौरुष और माहौल का बहाना बना सकता है, जबकि प्रिया परिवार और समाज के भारी बहिष्कार के बावजूद अपने बच्चे को जन्म देने का खुद का फैसला लेती है। ऐसे में हम किसी की जिम्मेदारी कैसे तय करें?',
+          simpleDeepHi:
+            'Litch और Karofsky (2015), Pereboom (2001) और Kya Kehna को जोड़ने पर तीन बारीकियां सामने आती हैं: Harry Frankfurt के counterexamples दिखाते हैं कि अगर कोई व्यक्ति वाकई कोई और रास्ता नहीं चुन सकता था, तब भी वह जिम्मेदार हो सकता है बशर्ते वह खुद अपनी चाहत से काम करे (sourcehood over PAP)। साथ ही Memento में ’tracing responsibility’ दिखती है कि अनजाने में नहीं, पर जानबूझकर खुद को अज्ञान में रखने पर भी जवाबदेही बनती है।',
           layer1_whatIsIt:
             'While sci-fi cinema tests determinism through precognition (*Minority Report*) or amnesia (*Memento*), the Indian film **Kya Kehna** explores **social determinism and moral responsibility** within everyday patriarchal conditioning. When Priya becomes pregnant outside marriage and is abandoned by Rahul while pressured by family and community to abort or hide in shame, her refusal to surrender—choosing instead to bear and raise her child on her own moral terms—dramatizes the clash between **causal social pressures** and **responsible autonomous agency**.',
           layer2_whyItMattersAndAnalogy:
@@ -435,6 +499,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'The Problem of Evil and Protest Theodicy (The Seventh Seal, God on Trial, The Rapture, Earth 1947)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'God on Trial में Auschwitz के यहूदी कैदी चुपचाप किस्मत को कोसने के बजाय बाकायदा अदालत लगाकर भगवान को ही वादा तोड़ने का दोषी ठहराते हैं। अगर भगवान सब कुछ कर सकता है (omnipotent), सब कुछ जानता है (omniscient) और पूरी तरह भला है (omnibenevolent), तो फिर दुनिया में इतनी भयानक बुराइयां और बेगुनाहों का दर्द (The Seventh Seal, Earth 1947, The Rapture) क्यों मौजूद है?',
+          simpleDeepHi:
+            'Litch और Karofsky (2015) और John Perry (1999) Problem of Evil के दो रूप बताते हैं: J. L. Mackie का Logical Problem (तीनों बातें एक साथ तार्किक विरोधाभास हैं) और William Rowe का Evidential Problem (दुनिया में इतना बेवजह का दुख है कि ऐसे ईश्वर का होना असंभव सा लगता है)। इसके जवाब में Alvin Plantinga का Free Will Defense और John Hick की Soul-Making Theodicy आती है, लेकिन God on Trial जैसी रचनाएं इन्हें खारिज कर Protest Theodicy—यानी अन्याय के आगे ईमानदार नैतिक विद्रोह—को सामने रखती हैं।',
           layer1_whatIsIt:
             'In *“The Problem of Evil: The Seventh Seal, God on Trial”* (`2015, pp. 198–222`), **Litch and Karofsky** examine the sharpest challenge to classical theism: if God is **omnipotent** (all-powerful), **omniscient** (all-knowing), and **omnibenevolent** (all-good), how can horrendous natural and moral **evil** exist? The syllabus deepens this clash across four stark films: *The Seventh Seal* (the Black Plague and divine silence), *God on Trial* (Auschwitz inmates placing God on formal legal trial), *The Rapture* (note official PDF typo *“The Rupture”*—protesting a God who allows tragic suffering and rejects defiant human integrity), and *Earth 1947* (Partition’s brutal sectarian slaughter shattering childhood innocence).',
           layer2_whyItMattersAndAnalogy:
@@ -539,6 +607,8 @@ const suite: CourseStudySuite = {
         'Unites metaphysics of the self, normative ethics, and existential meaning through **Mary Litch & Amy Karofsky (2015)** (*Philosophy through Film*, “Personal Identity: *Memento*, *Moon*,” pp. 65–91; “Ethics: *Crimes and Misdemeanors*, *Gone Baby Gone*,” pp. 145–176; “Existentialism: *The Seventh Seal*, *Crimes and Misdemeanors*, *Leaving Las Vegas*,” pp. 223–240), **Walter Kaufmann (1975)**, **Andrew Kowalski (2012)**, and the Indian films **Vikram Vedha**, **Ship of Theseus**, **Anand**, and **Gharaunda**.',
       simpleIntro:
         'What makes you the same person today as the toddler in your childhood photos? Every cell in your body has changed, and memories fade or get rewritten—as Leonard discovers tragically in Memento or a cloned astronaut discovers in Moon. From there, we ask how luck and hidden motives twist moral choices (Crimes and Misdemeanors, Gone Baby Gone, Ship of Theseus): if nobody catches your crime, why be good? Finally, existentialist films like Anand and Leaving Las Vegas stare straight at death and absurdity, asking how anyone creates authentic meaning without hiding behind comforting excuses.',
+      simpleIntroHi:
+        'क्या बात आपको आज वही इंसान बनाती है जो बचपन की तस्वीर में छोटा बच्चा था? आपके शरीर की हर कोशिका बदल चुकी है और यादें भी धुंधली पड़ती हैं या बदल दी जाती हैं—जैसा Memento में Leonard या Moon में एक clone हुए अंतरिक्ष यात्री के साथ होता है। इसके बाद हम पूछते हैं कि किस्मत और छुपे हुए स्वार्थ हमारे नैतिक फैसलों को कैसे मोड़ते हैं (Crimes and Misdemeanors, Gone Baby Gone, Ship of Theseus): अगर कोई आपको गलत काम करते न पकड़े, तो आप अच्छे क्यों बनें? अंत में, Anand और Leaving Las Vegas जैसी existentialist फिल्में मौत और बेमतलबीपन की आंखों में आंखें डालकर पूछती हैं कि बिना झूठे बहानों के कोई इंसान खुद अपनी जिंदगी का मतलब कैसे गढ़ता है।',
       readingGuides: [
         {
           citation: 'Litch & Karofsky (2015), "Personal Identity: Memento & Moon"',
@@ -546,6 +616,10 @@ const suite: CourseStudySuite = {
             'If a clone wakes up carrying all your childhood memories, which one of you is really "you"? What if your memories vanish every five minutes, or you receive someone else’s organs as in Ship of Theseus? Through Memento and Moon, this reading tests whether personal identity rests on having the same body, keeping connected memories, or something deeper—and asks if strict identity even matters.',
           deepInsight:
             'Using Memento and Moon (complemented in the syllabus by Vikram Vedha and Ship of Theseus), Litch and Karofsky test Lockean psychological-continuity and bodily criteria of personal identity against Derek Parfit’s fission puzzles. Split memories and cloned consciousness challenge the assumption that personal survival must be an all-or-nothing, one-to-one relation.',
+          simpleTakeawayHi:
+            'अगर एक clone आपकी सारी बचपन की यादें लेकर जागे, तो आप दोनों में से असली ’आप’ कौन होगा? क्या होगा अगर आपकी यादें हर पांच मिनट में मिट जाएं, या Ship of Theseus की तरह आपके शरीर में किसी और के अंग लग जाएं? Memento और Moon के जरिए यह reading जांचती है कि क्या हमारी पहचान (personal identity) एक ही शरीर से जुड़ी है, जुड़ी हुई यादों से, या फिर सख्त एक-जैसा बने रहने से भी आगे कुछ और मायने रखता है।',
+          deepInsightHi:
+            'Memento और Moon (सिलेबस में Vikram Vedha और Ship of Theseus के साथ) के जरिए Litch और Karofsky (2015) Locke के psychological-continuity और bodily criteria की तुलना Derek Parfit के fission puzzles से करते हैं। बंटी हुई यादें और cloned consciousness इस मान्यता को तोड़ते हैं कि personal survival हमेशा एक सख्त एक-से-एक, या-तो-सब-या-कुछ-नहीं (all-or-nothing) जैसा रिश्ता होना चाहिए।',
         },
         {
           citation: 'Litch & Karofsky (2015), "Ethics: Crimes and Misdemeanors & Gone Baby Gone"',
@@ -553,6 +627,10 @@ const suite: CourseStudySuite = {
             'If you had a magic ring that made you completely invisible so you could get away with anything, would you still act morally? In Crimes and Misdemeanors, a guilty man walks away happy and unpunished; in Gone Baby Gone, returning a kidnapped child might ruin her life. These films show how moral luck and tragic tradeoffs test whether goodness pays on its own.',
           deepInsight:
             'Through Crimes and Misdemeanors and Gone Baby Gone (and Indian cases like Ship of Theseus), Litch and Karofsky revisit Plato’s Ring of Gyges alongside consequentialist versus deontological conflicts and Bernard Williams’s problem of moral luck. The films expose situations where right action neither guarantees happiness nor avoids tragic harm.',
+          simpleTakeawayHi:
+            'अगर आपके पास एक ऐसी जादुई अंगूठी हो जो आपको पूरी तरह अदृश्य कर दे ताकि आप बिना पकड़े गए कुछ भी कर सकें, तो क्या आप फिर भी ईमानदार बने रहेंगे? Crimes and Misdemeanors में एक अपराधी बिना सजा पाए खुशहाल जिंदगी जीता है, जबकि Gone Baby Gone में एक अगवा की गई बच्ची को लौटाना उसकी जिंदगी बर्बाद कर सकता है। ये फिल्में दिखाती हैं कि moral luck और मुश्किल हालात हमारी भलाई के भरोसे की कैसे परीक्षा लेते हैं।',
+          deepInsightHi:
+            'Crimes and Misdemeanors और Gone Baby Gone (साथ में Ship of Theseus) के माध्यम से Litch और Karofsky (2015) Plato की Ring of Gyges की चुनौती, consequentialism बनाम deontology के टकराव और Bernard Williams की moral luck की समस्या पर लौटते हैं। ये कहानियां ऐसे हालात दिखाती हैं जहां सही कदम उठाने से न तो खुशी की गारंटी मिलती है और न ही किसी बड़े नुकसान से बचा जा सकता है।',
         },
         {
           citation: 'Litch & Karofsky (2015), "Existentialism: The Seventh Seal, Crimes and Misdemeanors & Leaving Las Vegas"',
@@ -560,6 +638,10 @@ const suite: CourseStudySuite = {
             'When life offers no guaranteed cosmic script or neat happy ending, what keeps us from giving up or numbing ourselves? Existentialist cinema refuses easy fairy tales. Comparing characters who flee into denial (bad faith) with those who face mortality honestly—much like Anand choosing joy in the face of cancer—these stories show how meaning is forged by owning your choices.',
           deepInsight:
             'Connecting The Seventh Seal, Crimes and Misdemeanors, and Leaving Las Vegas (alongside Anand and Gharaunda), Litch and Karofsky unpack existentialist themes of absurdity, Sartrean bad faith (mauvaise foi), angst, and authenticity. Cinema dramatizes how individuals confront contingency and death without appealing to prefabricated teleologies.',
+          simpleTakeawayHi:
+            'जब जिंदगी के पास कोई पहले से लिखी स्क्रिप्ट या पक्का happy ending नहीं होता, तो हमें टूटने या सुन्न पड़ जाने से कौन बचाता है? Existentialist cinema मीठे सपने नहीं बेचती। यह उन किरदारों की तुलना करती है जो झूठे बहानों (bad faith) में छुपते हैं, उन लोगों से जो मौत का सामना ईमानदारी से करते हैं—जैसे आनंद जो कैंसर के सामने भी जिंदगी को जीने का फैसला करता है—और दिखाती है कि meaning अपने फैसलों की जिम्मेदारी लेने से बनता है।',
+          deepInsightHi:
+            'The Seventh Seal, Crimes and Misdemeanors और Leaving Las Vegas (साथ में Anand और Gharaunda) को जोड़ते हुए Litch और Karofsky (2015) existentialism के मुख्य विचारों—absurdity, Sartre के bad faith (mauvaise foi), angst और authenticity—को समझाते हैं। सिनेमा दिखाता है कि लोग बिना किसी पहले से तय cosmic purpose के सहारे आकस्मिकता और मृत्यु से कैसे जूझते हैं।',
         },
       ],
       concepts: [
@@ -567,6 +649,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Personal Identity: Body, Memory, and Parfitian Fission (Moon, Memento, Vikram Vedha, Ship of Theseus)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'प्राचीन पहेली Ship of Theseus (जिसे आनंद गांधी की फिल्म में आंख, लिवर और किडनी के organ transplant से दिखाया गया है) पूछती है: अगर किसी नाव या शरीर के सारे हिस्से धीरे-धीरे बदल दिए जाएं, तो क्या वह फिर भी वही नाव या इंसान है? Moon में जब दो clones के पास बिल्कुल एक जैसी यादें होती हैं, और Memento में Leonard की यादें आगे नहीं जुड़ पातीं, तो यह पहेली और गहरी हो जाती है कि ’मैं’ क्या हूं।',
+          simpleDeepHi:
+            'Litch और Karofsky (2015) पहचान के चार बड़े सिद्धांत परखते हैं: Soul Theory, Bodily/Animalism Criterion (Ship of Theseus में क्रमिक बदलाव से शरीर की निरंतरता), Lockean Psychological Continuity (Memento दिखाता है कि memory gaps से transitivity टूटती है), और Derek Parfit का Fission / Relation R (Moon में जब एक चेतना दो शरीरों में बंट जाए, तो strict numerical identity टूट जाती है, पर psychological connectedness बनी रहती है)।',
           layer1_whatIsIt:
             'In *“Personal Identity: Memento, Moon”* (`2015, pp. 65–91`), **Litch and Karofsky** ask what makes you **numerically the same person** across time despite constant physical and mental change. Four main theories compete: the **Soul Theory** (same immaterial substance), the **Bodily/Brain Theory** (continuous biological organism or functioning brain), **Locke’s Psychological/Memory Criterion** (continuous conscious memory links), and **Derek Parfit’s Reductionism** (strict numerical identity does not matter; what matters is **Relation R**—psychological connectedness and continuity, which can branch in cases of cloning or fission).',
           layer2_whyItMattersAndAnalogy:
@@ -584,6 +670,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Ethical Dilemmas: Gyges, Moral Luck, and Tragic Choices (Crimes and Misdemeanors, Gone Baby Gone, Ship of Theseus)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Gone Baby Gone में एक जासूस को पता चलता है कि लापरवाह और नशेड़ी मां के पास से अगवा हुई चार साल की बच्ची अब एक प्यार करने वाले पुलिस कप्तान के घर में सुरक्षित पल रही है। बच्ची को वापस लौटाना कानून और मां के हक (Kantian duty) के मुताबिक सही है, पर उसे वहीं छोड़ देना शायद बच्ची की भलाई (Utilitarianism) के लिए बेहतर है। वहीं Crimes and Misdemeanors Plato की Ring of Gyges का सवाल उठाती है: अगर गलत करके भी सजा न मिले, तो नेक क्यों बनें?',
+          simpleDeepHi:
+            'Litch और Karofsky (2015) और Andrew Kowalski (2012) यहां तीन नैतिक ढांचे परखते हैं: पहला, Psychological/Ethical Egoism और Ring of Gyges (क्या लोग सिर्फ पकड़े जाने के डर से अच्छे बनते हैं?); दूसरा, Kantian Deontology बनाम Utilitarian Welfare का तीखा टकराव (Gone Baby Gone); और तीसरा, Ship of Theseus में moral complicity बनाम व्यक्तिगत ईमानदारी, साथ ही Bernard Williams की Moral Luck की भूमिका।',
           layer1_whatIsIt:
             'In *“Ethics: Crimes and Misdemeanors, Gone Baby Gone”* (`2015, pp. 145–176`), **Litch and Karofsky** test the foundations of morality when doing wrong goes unpunished and doing right causes devastation. *Crimes and Misdemeanors* stages Plato’s **Ring of Gyges** challenge: after ophthalmologist Judah Rosenthal arranges his mistress Dolores’s murder, he suffers brief guilt—then prospers peacefully without remorse or cosmic punishment, asking **“Why be moral if you can get away with crime?”** Conversely, *Gone Baby Gone* and *Ship of Theseus* confront agonizing **tragic choices** between Deontology (rights/integrity) and Utilitarianism (overall welfare).',
           layer2_whyItMattersAndAnalogy:
@@ -601,6 +691,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Existentialism: Absurdity, Bad Faith, and Authentic Meaning (The Seventh Seal, Crimes and Misdemeanors, Leaving Las Vegas, Anand, Gharaunda)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अगर आसमान खाली हो और भगवान चुप रहें—जैसे The Seventh Seal में Antonius Block के ऊपर—तो क्या इंसान की जिंदगी बेकार हो जाती है? Existentialism, खासकर Jean-Paul Sartre का मशहूर विचार ’existence precedes essence’, कहता है कि इंसान किसी तय सांचे में ढलकर नहीं आता; हम खुद अपने कामों से अपना मतलब बनाते हैं। Anand में मौत के सामने भी जिंदादिली चुनना या Block का शतरंज के बीच एक अच्छा काम करना इसी हिम्मत की मिसाल है।',
+          simpleDeepHi:
+            'Litch और Karofsky (2015) तथा Walter Kaufmann (1975) चार existentialist मुद्दों को यूरोपीय, अमेरिकी और भारतीय सिनेमा में देखते हैं: The Seventh Seal में ईश्वर की खामोशी के बीच anguish और ’one meaningful deed’; Leaving Las Vegas में आत्म-विनाश के जरिए भयानक निराशा से भागना (bad faith); Anand में मृत्यु के सामने जीवन का सच्चा स्वीकार (authenticity); और Gharaunda में शहरी alienation का दर्द।',
           layer1_whatIsIt:
             'In *“Existentialism: The Seventh Seal, Crimes and Misdemeanors, Leaving Las Vegas”* (`2015, pp. 223–240`), **Litch and Karofsky** (paired with **Walter Kaufmann 1975**) define **existentialism** around Jean-Paul Sartre’s maxim **“existence precedes essence”**: human beings possess no pre-written cosmic script or fixed divine purpose; thrown into an indifferent or silent universe (**the Absurd**), we experience **anguish** over radical freedom and must create authentic meaning in the face of certain death rather than fleeing into **bad faith (*mauvaise foi*)**.',
           layer2_whyItMattersAndAnalogy:

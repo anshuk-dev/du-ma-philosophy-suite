@@ -1,6 +1,6 @@
-import { BookOpen, ChevronDown, Columns3, FileText, GitBranch, Layers, ListChecks, Scale } from 'lucide-react';
+import { BookOpen, ChevronDown, Columns3, FileText, GitBranch, Languages, Layers, ListChecks, Scale } from 'lucide-react';
 import type { CatalogCourse } from '../types/duSuite';
-import type { ThemeId, TypographySettings, WorkspaceTab } from '../utils/storage';
+import type { StudyLanguage, ThemeId, TypographySettings, WorkspaceTab } from '../utils/storage';
 import { TypographyPopover } from './TypographyPopover';
 
 interface TopBarProps {
@@ -18,6 +18,8 @@ interface TopBarProps {
   onChangeTypography: (next: TypographySettings) => void;
   theme: ThemeId;
   onSelectTheme: (t: ThemeId) => void;
+  language: StudyLanguage;
+  onToggleLanguage: () => void;
 }
 
 export function TopBar({
@@ -35,6 +37,8 @@ export function TopBar({
   onChangeTypography,
   theme,
   onSelectTheme,
+  language,
+  onToggleLanguage,
 }: TopBarProps) {
   const tabs: { id: WorkspaceTab; label: string; short: string; icon: typeof BookOpen; disabled?: boolean }[] = [
     { id: 'overview', label: 'Overview', short: 'Syllabus', icon: BookOpen },
@@ -112,6 +116,16 @@ export function TopBar({
         </nav>
 
         <div className="topbar-right">
+          <button
+            type="button"
+            className={`topbar-lang-pill${language === 'hi' ? ' is-active' : ''}`}
+            onClick={onToggleLanguage}
+            aria-pressed={language === 'hi'}
+            title="Toggle Simple Hindi + English Bilingual Mode (सरल हिंदी + English terms)"
+          >
+            <Languages size={14} strokeWidth={1.85} />
+            <span>{language === 'hi' ? 'हिंदी + EN' : 'EN / हिंदी'}</span>
+          </button>
           <TypographyPopover
             settings={typography}
             onChange={onChangeTypography}

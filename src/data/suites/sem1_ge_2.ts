@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'When a factory dumps dyes into a river, or a supermarket ships out-of-season strawberries across oceans, environmental damage is never just a science problem—it is a fairness problem about who pays the price and who reaps the comfort. This course connects big ideas in green ethics straight to urgent global and Indian policy battles. We begin by asking why ecological science alone cannot tell us what to protect without moral values. Next, we examine air and water pollution, asking how hidden costs, poverty, and scientific uncertainty complicate fair regulation. Third, we look at the plates in front of us and the land beneath our feet, questioning who owns food, farmland, and freshwater. Finally, we bring Indian perspectives into dialogue with Western conservation, contrasting wilderness protection with the environmentalism of communities whose daily survival depends on rivers and forests.',
+    simpleOverviewHi:
+      'जब कोई factory नदी में जहरीला रंग बहाती है, या कोई supermarket बिना मौसम के strawberries समुद्र पार से मंगवाता है, तो पर्यावरण का नुकसान सिर्फ science की problem नहीं रहता—यह fairness का सवाल बन जाता है कि कीमत कौन चुकाता है और आराम किसे मिलता है। यह course green ethics के बड़े ideas को सीधे आज की global और Indian policy बहसों से जोड़ता है। शुरुआत में हम समझते हैं कि अकेली ecological science हमें बिना moral values के यह नहीं बता सकती कि किसे बचाना है। फिर हम air और water pollution में hidden costs, गरीबी और scientific uncertainty की उलझनों को देखते हैं, उसके बाद food, farmland और freshwater पर ownership के सवाल उठाते हैं, और आखिर में Indian perspectives को Western wilderness conservation के सामने रखकर communities के हक की बात करते हैं।',
     whatIsIt:
       '**Environmental Ethics: Global and Indian Perspectives (`DU GE 2 / CBCS PHIL 311`)** bridges foundational green moral theory straight into urgent applied policy crises—**air and water pollution (`Boylan 2009; Elliott 2015`), global food biotechnology & consumer responsibility (`Korthals 2015`), land/water property commons (`Paul Thompson 2000`), Indian sacred water rights (`Bilimoria & Sridhar 2024`), and Ramachandra Guha’s postcolonial "Environmentalism of the Poor" (`1997`)**. Unlike purely abstract surveys, GE 2 forces philosophical principles to face slums, pesticide drift, privatized aquifers, and Global North–South justice.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines core ethical frameworks alongside the relationship between ecological empirical science and normative philosophy via **Robin Attfield (2014)** (*Environmental Ethics*, 2nd ed., pp. 1–29) and **Joseph R. DesJardins (2012)** (*"Science, Ethics, and the Environment"*, 5th ed., pp. 2–13).',
       simpleIntro:
         'A climate report can tell you how fast glaciers are melting or how many parts per million of carbon fill the air, yet numbers alone cannot tell you whether it is wrong to let an island nation sink. That takes an ethical judgment. This opening unit explores why environmental crises demand philosophy alongside biology and economics. We look at how human choices reshape the whole planet, compare stewardship of nature with broader life-centered concern, and ask why caring about future generations and non-human species changes how we measure progress.',
+      simpleIntroHi:
+        'कोई climate report आपको बता सकती है कि glaciers कितनी तेजी से पिघल रहे हैं या हवा में carbon कितने parts per million है, लेकिन सिर्फ आंकड़े यह नहीं बता सकते कि किसी island nation को डूबने देना गलत है या नहीं। इसके लिए एक ethical judgment चाहिए। यह पहला unit समझाता है कि environmental संकट को सुलझाने के लिए biology और economics के साथ philosophy क्यों जरूरी है। इसमें हम देखते हैं कि इंसानी फैसले पूरी धरती को कैसे बदलते हैं, nature की stewardship और life-centered concern में क्या फर्क है, और future generations व non-human species की चिंता progress का पैमाना कैसे बदल देती है।',
       readingGuides: [
         {
           citation: 'Attfield, R. (2014). Environmental Problems and Humanity.',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Attfield walks us through the interlocking crises of climate disruption, habitat loss, and global inequality, showing that humans are not apart from nature but deeply woven into it. Rather than seeing ourselves as absolute rulers of Earth, he urges a stewardship role that balances human needs with care for future people and living ecosystems.',
           deepInsight:
             'Attfield defends a non-anthropocentric biocentric consequentialism: all organisms with a good of their own carry moral considerability, though capacities like sentience and self-consciousness yield weighted degrees of moral significance. Crucially, he links global ecological restoration directly to poverty alleviation and international distributive justice.',
+          simpleTakeawayHi:
+            'Attfield हमें दिखाते हैं कि climate disruption, habitat loss और global inequality एक-दूसरे से जुड़े संकट हैं, और इंसान nature से अलग नहीं बल्कि उसी का हिस्सा हैं। धरती के मालिक बनने के बजाय वे एक ऐसे stewardship role की बात करते हैं जो इंसानी जरूरतों के साथ future people और living ecosystems की देखभाल का संतुलन बनाए।',
+          deepInsightHi:
+            'Attfield एक non-anthropocentric biocentric consequentialism का बचाव करते हैं: हर जीव जिसका अपना एक good of its own है, moral considerability का हकदार है, हालांकि sentience और self-consciousness जैसी क्षमताएं moral significance के स्तर तय करती हैं। खास बात यह है कि वे global ecological restoration को सीधे poverty alleviation और international distributive justice से जोड़ते हैं।',
         },
         {
           citation: 'DesJardins, J. R. (2012). Science, Ethics, and the Environment.',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'People often wish science alone could settle environmental arguments. DesJardins shows why that fails: science tells us what happens if we cut down a forest, not whether preserving the forest matters more than building a highway. Every environmental policy hides value choices about health, fairness, and what kind of world we want.',
           deepInsight:
             'DesJardins exposes the naturalistic fallacy embedded in technocratic environmentalism—moving straight from empirical ecological data to policy prescriptions without normative premises. By distinguishing descriptive ecology from normative environmental ethics, he clarifies how economic cost–benefit models smuggle in contested utilitarian and anthropocentric assumptions.',
+          simpleTakeawayHi:
+            'अक्सर लोग चाहते हैं कि अकेली science ही पर्यावरण से जुड़े सारे झगड़े सुलझा दे। DesJardins समझाते हैं कि ऐसा क्यों नहीं हो सकता: science सिर्फ यह बताती है कि जंगल काटने पर क्या होगा, यह नहीं बताती कि जंगल बचाना highway बनाने से ज्यादा जरूरी है या नहीं। हर environmental policy के पीछे health, fairness और दुनिया के स्वरूप से जुड़े value choices छिपे होते हैं।',
+          deepInsightHi:
+            'DesJardins technocratic environmentalism में छिपी naturalistic fallacy को उजागर करते हैं—जहां बिना किसी normative premise के सीधे empirical ecological data से policy फैसले निकाल लिए जाते हैं। Descriptive ecology और normative environmental ethics में साफ फर्क करके वे दिखाते हैं कि economic cost–benefit models में अक्सर विवादित utilitarian और anthropocentric assumptions छिपे रहते हैं।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Robin Attfield (2014): Global Ecological Crisis, Stewardship & Biocentric Consequentialism',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Robin Attfield की सोच सीधी है: आज के बड़े संकट—जैसे तेजी से खत्म होती species, deforestation और greenhouse gases—सिर्फ technical गड़बड़ियां नहीं हैं, बल्कि हमारी नैतिक जिम्मेदारी से जुड़े हैं। वे Biocentric Consequentialism और Human Stewardship को जोड़ते हैं, यानी सिर्फ इंसान ही नहीं बल्कि हर जीवित प्राणी की अपनी intrinsic value है और धरती के मालिक नहीं बल्कि जिम्मेदार caretaker होने के नाते हमें future generations और non-humans का भी ख्याल रखना है।',
+          simpleDeepHi:
+            'Attfield किसी एक कारण को दोष देने वाली सरल कहानियों (जैसे सिर्फ धर्म या सिर्फ population को दोष देना, जबकि अमीर देशों की overconsumption को नजरअंदाज करना) को खारिज करते हैं। उनके model में सभी जीवों को moral considerability मिलती है, पर sentience जैसी क्षमताओं के हिसाब से उनकी moral significance अलग हो सकती है, और साथ ही वे ecological सुधार को global poverty alleviation और distributive justice से जोड़ते हैं।',
           layer1_whatIsIt:
             'In *"Environmental problems and humanity"* (*Environmental Ethics*, 2014, pp. 1–29), British philosopher **Robin Attfield** opens environmental philosophy by pairing urgent empirical crises (`extinction rates, deforestation, greenhouse gases, oceanic plastic`) against moral accountability—defending **Biocentric Consequentialism** combined with a non-despotic ethic of **Planetary Stewardship** (`holding humans accountable as trustees for both future generations AND intrinsic value across all living organisms!`).',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Joseph R. DesJardins (2012): Science, Values & Why Ecology Needs Ethics',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'DesJardins एक बड़ी गलतफहमी दूर करते हैं कि climate change को सिर्फ scientists पर छोड़ देना चाहिए। मान लीजिए marine biologists सटीक बता देते हैं कि समुद्र में oil drilling से 2 billion barrels तेल मिलेगा लेकिन झींगे की पैदावार 35% घट जाएगी—तो science आपको ये facts (’IS’) तो दे देगी, पर drilling करनी चाहिए या नहीं (’OUGHT’), इसका फैसला ethics ही करेगी।',
+          simpleDeepHi:
+            'DesJardins बताते हैं कि सिर्फ ’technological fix’ पर भरोसा करना खतरनाक है क्योंकि नई तकनीक अक्सर अनचाहे side effects पैदा करती है। Descriptive ecology से सीधे policy निकालना naturalistic fallacy है; इसके अलावा economic cost–benefit models भी चुपचाप anthropocentric और utilitarian values मान लेते हैं, इसलिए fact–value analysis और precaution दोनों जरूरी हैं।',
           layer1_whatIsIt:
             'In *"Science, Ethics, and the Environment"* (2012, pp. 2–13), **Joseph R. DesJardins** tackles an urgent misconception (`"Just let atmospheric scientists solve climate change cleanly without philosophical talk!"`): while **natural science** supplies vital empirical facts (`carbon parts-per-million, toxin levels, species extinction rates`), **science itself cannot decide how humans *ought* to value those facts (`Hume’s Is–Ought gap`)**—every environmental policy debate hides silent normative **value judgments**!',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'From Abstract Value Theory to Global Equity: Bridging Northern Theory & Commons Governance (Unit 1 Horizon)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Garrett Hardin के प्रसिद्ध उदाहरण ’Tragedy of the Commons’ में सोचिए कि छह चरवाहे एक खुली चारागाह इस्तेमाल करते हैं और हर कोई अपने फायदे के लिए एक-एक गाय बढ़ाता जाता है, क्योंकि फायदा पूरा उसका होता है और नुकसान सबमें बंटता है—आखिर में पूरी जमीन बर्बाद हो जाती है। यही दिखाता है कि सिर्फ abstract moral theory काफी नहीं, बल्कि हमें rules और commons governance भी चाहिए।',
+          simpleDeepHi:
+            'Attfield की axiology (future generations और non-humans को moral value देना) और DesJardins की fact–value accountability को मिलाकर Unit 1 हमें आगे के units के लिए तैयार करता है। यहां से साफ होता है कि पर्यावरणीय संकट एक साथ मूल्य (value), ज्ञान (epistemic limits) और संस्थानों (commons governance vs. open-access) का मामला है, जो सीधे pollution justice और food-water politics तक जाता है।',
           layer1_whatIsIt:
             'Synthesizing **Attfield (2014)** and **DesJardins (2012)** with the course’s overarching trajectory illuminates why **GE 2** shifts fast from theoretical meta-ethics into **pollution justice (`Unit 2`), food/commons (`Unit 3`), and Global South–Indian perspectives (`Unit 4`)**: environmental crises are simultaneously **axiological (`what nature is worth`)**, **epistemic (`how scientific uncertainty gets policed`)**, and **distributional (`who profits vs. who breathes soot!`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -217,6 +241,8 @@ const suite: CourseStudySuite = {
         'Analyzes the moral, economic, evidentiary, and distributive justice dimensions of air, water, and land contamination via **Michael Boylan (2009)** (*"Air and Water Pollution"*, pp. 203–215) and **Kevin Elliott (2015)** (*"The Ethics of Environmental Pollution"*, *Oxford Handbook*, pp. 369–379).',
       simpleIntro:
         'If your neighbor plays loud music at midnight, the annoyance lands right in your living room even though your neighbor did not pay a rupee for disturbing your sleep. Pollution works the same way on a massive scale. In this unit, we investigate the ethics of dirty air and poisoned water. Why do markets fail when factories pass cleanup costs onto nearby towns? And when scientists are not yet one hundred percent sure whether a new chemical causes cancer, should governments wait for proof or act early to protect vulnerable neighborhoods?',
+      simpleIntroHi:
+        'अगर आपका पड़ोसी आधी रात को तेज संगीत बजाए, तो शोर आपके कमरे में आकर आपकी नींद खराब करता है, भले ही पड़ोसी ने आपकी परेशानी का एक रुपया भी न चुकाया हो। Pollution भी बड़े पैमाने पर ठीक ऐसे ही काम करता है। इस unit में हम गंदी हवा और जहरीले पानी की ethics को समझते हैं। हम देखते हैं कि जब factories सफाई की लागत आसपास के कस्बों पर डाल देती हैं तो markets क्यों fail होते हैं, और जब किसी नए chemical के खतरे का सौ फीसदी सबूत अभी न हो, तब सरकार को इंतजार करना चाहिए या पहले से बचाव करना चाहिए।',
       readingGuides: [
         {
           citation: 'Boylan, M. (2009). Air and Water Pollution.',
@@ -224,6 +250,10 @@ const suite: CourseStudySuite = {
             'Boylan explains why polluters often get away with harming air and water: nobody owns the sky, so factories treat clean air like a free dump while nearby families pay with asthma and medical bills. He argues that basic health and clean water are foundational human needs that no property right or profit margin should override.',
           deepInsight:
             'Boylan evaluates pollution through competing normative frameworks—market-based externality pricing, utilitarian trade-offs, and his own Personal Worldview Imperative—to argue that clean air and water belong to basic biological goods. Consequently, libertarian property defenses fail whenever private emissions violate others’ foundational agency and bodily integrity.',
+          simpleTakeawayHi:
+            'Boylan समझाते हैं कि polluters हवा और पानी को खराब करके अक्सर बच क्यों निकलते हैं: आसमान किसी की निजी जमीन नहीं है, इसलिए factories साफ हवा को मुफ्त कूड़ेदान बना देती हैं और आसपास के परिवार asthma व अस्पताल के बिल चुकाते हैं। उनका तर्क है कि अच्छी सेहत और साफ पानी इतनी बुनियादी जरूरतें हैं कि कोई भी property right या मुनाफा इनसे ऊपर नहीं हो सकता।',
+          deepInsightHi:
+            'Boylan प्रदूषण को market-based externality pricing, utilitarian trade-offs और अपने Personal Worldview Imperative जैसे अलग-अलग normative ढांचों से परखते हैं और दिखाते हैं कि साफ हवा और पानी basic biological goods हैं। इसलिए जब निजी emissions दूसरों की बुनियादी agency और शारीरिक सुरक्षा को नुकसान पहुंचाते हैं, तो libertarian property rights के तर्क टूट जाते हैं।',
         },
         {
           citation: 'Elliott, K. (2015). The Ethics of Environmental Pollution.',
@@ -231,6 +261,10 @@ const suite: CourseStudySuite = {
             'Suppose a pesticide might harm bees or farmworkers, but studies will take ten years to be certain. Do we keep spraying or pause first? Elliott lays out the tough moral trade-offs in setting pollution rules under uncertainty, showing why poor communities almost always end up living closest to smokestacks and landfills.',
           deepInsight:
             'Elliott analyzes three ethical fault lines in pollution governance: standards of proof under epistemic uncertainty (the Precautionary Principle versus risk–cost analysis), acceptable thresholds for low-dose exposures, and environmental racism. He highlights how hidden value judgments inside toxicological risk assessments disproportionately burden marginalized populations.',
+          simpleTakeawayHi:
+            'मान लीजिए किसी pesticide से मधुमक्खियों या खेत मजदूरों को नुकसान का शक है, पर पक्के सबूत आने में दस साल लगेंगे—तो क्या हम छिड़काव जारी रखें या पहले रोक लगाएं? Elliott ऐसे ही uncertainty वाले moral फैसले समझाते हैं और दिखाते हैं कि गरीब समुदाय ही लगभग हमेशा smokestacks और कचरा-घरों के सबसे करीब क्यों बसने को मजबूर होते हैं।',
+          deepInsightHi:
+            'Elliott pollution governance की तीन गहरी दरारों का विश्लेषण करते हैं: epistemic uncertainty में सबूत का मानक (Precautionary Principle बनाम risk–cost analysis), कम मात्रा के लगातार exposure की सीमा तय करना, और environmental racism। वे दिखाते हैं कि toxicological risk assessments के भीतर छिपे value judgments किस तरह हाशिए के समुदायों पर असमान बोझ डालते हैं।',
         },
       ],
       concepts: [
@@ -238,6 +272,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Michael Boylan (2009): Externalities, Property Rights & Worldview Ethics in Air/Water Pollution',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Michael Boylan दिखाते हैं कि कोई factory मालिक यह नहीं कह सकता कि ’यह मेरी निजी जमीन और मेरी निजी चिमनी है, इसलिए मुझे कोई रोक नहीं सकता।’ क्योंकि धुआं और जहरीला पानी बाड़ के अंदर नहीं रुकते—वे बहकर दूसरों के कुओं और फेफड़ों में पहुंचते हैं, जिसे economics में forced externality कहते हैं और यह लोगों की सेहत पर सीधा हमला है।',
+          simpleDeepHi:
+            'Boylan के Table of Embeddedness के अनुसार सांस लेने लायक साफ हवा और पीने योग्य पानी Tier-1 Basic Biological Goods हैं, जो किसी भी luxury या private property से कहीं ऊपर आते हैं। अपने Personal Worldview Imperative के जरिए वे साबित करते हैं कि libertarian property-rights का बचाव वहां नैतिक रूप से फेल हो जाता है जहां emissions दूसरों की बुनियादी agency छीन लेते हैं।',
           layer1_whatIsIt:
             'In *"Air and Water Pollution"* (2009, pp. 203–215), philosopher **Michael Boylan** shows why air and water contamination tears apart naive libertarian **"strict property rights"**: unlike fence-lines on land, smoke plumes and chemical runoff **migrate invisibly across borders (`externalities`)**, violating neighbors’ bodily health (`primary basic goods`) unless governed by an integrated **Shared-Community Worldview** prioritizing human basic needs and non-human watershed health over pure profit.',
           layer2_whyItMattersAndAnalogy:
@@ -255,6 +293,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Kevin Elliott (2015): Cost–Benefit, Precaution & Environmental Justice Under Uncertainty',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Kevin Elliott बताते हैं कि नए chemicals को regulate करने के तीन रास्ते होते हैं: Cost–Benefit Analysis (CBA), Precautionary Principle और Environmental Justice। उदाहरण के लिए, किसी नए plastic chemical पर hormone गड़बड़ करने का शक हो लेकिन 20 साल का पक्का cancer proof अभी न हो, तो CBA मुनाफा देखते हुए इजाजत दे सकता है, जबकि Precaution कहता है कि बड़ा और न सुधरने वाला खतरा हो तो पहले सावधानी बरती जाए।',
+          simpleDeepHi:
+            'Elliott CBA की बड़ी कमजोरी दिखाते हैं कि वह इंसानी बीमारी या उजड़े पर्यावरण की कीमत ’willingness-to-pay’ से नापता है, जिससे गरीबों की जान सस्ती दिखने लगती है। वे Inductive Risk की अवधारणा से समझाते हैं कि वैज्ञानिक भी जब सबूत का threshold तय करते हैं, तो उसमें नैतिक जोखिम छिपा होता है; इसलिए Environmental Justice में distributive और procedural consent दोनों शामिल होने चाहिए।',
           layer1_whatIsIt:
             'In *"The Ethics of Environmental Pollution"* (*Oxford Handbook of Environmental Ethics*, 2015, pp. 369–379), philosopher of science **Kevin Elliott** provides a crystal-clear diagnostic triad evaluating how societies regulate chemicals and industrial wastes—contrasting **(1) Economic Cost–Benefit Analysis (`CBA`)**, **(2) The Precautionary Principle**, and **(3) Rights & Environmental Justice (`EJ`)**—while exposing how powerful industries weaponize **scientific uncertainty (`"manufacture doubt!"`)** to delay life-saving protections!',
           layer2_whyItMattersAndAnalogy:
@@ -272,6 +314,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Environmental Racism, Caste-Class Geography & Free-Market Paradoxes in Pollution Policy',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Boylan और Elliott को भारत और Global South के संदर्भ में देखने पर एक कड़वी सच्चाई दिखती है: सस्ता और ’economically optimal’ दिखने वाला pollution नियंत्रण अक्सर गरीब बस्तियों, शहरी नालों के किनारे रहने वालों और कमजोर समुदायों की सेहत की बलि दे देता है। इसका मशहूर उदाहरण वह तर्क है जिसमें कम मजदूरी वाले इलाकों में बीमारी से होने वाले आर्थिक नुकसान को कम मानकर वहां गंदे उद्योग भेजने की बात की गई।',
+          simpleDeepHi:
+            'ग्लोबल pollution policy में तीन बड़े ढांचागत जाल हैं: पहला, CBA में कमाई के आधार पर कीमत तय होने से गरीब इलाकों के फेफड़े ’सस्ते’ दिखते हैं; दूसरा, caste-class geography की वजह से marginalized लोगों के पास bargaining power नहीं होती; और तीसरा, सच्चा Environmental Justice सिर्फ बोझ बराबर बांटने (distributive) से नहीं, बल्कि फैसले में हिस्सेदारी (procedural consent) और समुदायों की आवाज को सम्मान (recognition) देने से आता है।',
           layer1_whatIsIt:
             'Putting **Boylan (2009)** and **Elliott (2015)** directly into global–Indian conversation unmasks how **"economically optimal" pollution policies systematically sacrifice marginalized bodies (`Global South waste dumping, urban informal settlements along toxic drains, Bhopal/Flint tragedies`)** through a vicious cycle uniting unequal bargaining power (`distressed consent`), asymmetric epistemic proof, and geographic invisibility.',
           layer2_whyItMattersAndAnalogy:
@@ -372,6 +418,8 @@ const suite: CourseStudySuite = {
         'Examines agricultural ethics, consumer politics, Lockean property commons, and watershed stewardship via **Michiel Korthals (2015)** (*"Ethics of Food Production and Consumption"*, *Oxford Handbook of Food, Politics, and Society*, pp. 231–252) and **Paul B. Thompson (2000)** (*"Land and Water"*, *A Companion to Environmental Philosophy*, pp. 460–472).',
       simpleIntro:
         'Before dinner reaches your table, it passes through seeds, soil, farmworkers, irrigation canals, and global corporations. Yet most food advice treats ethics like a solo trip down a supermarket aisle—buy organic, skip plastic, and your conscience is clear. In this unit, we widen the lens to ask who controls land, seeds, and freshwater. We examine whether private ownership of land has moral limits when others go hungry or thirsty, and why fair food systems require collective rules rather than leaving shoppers to fix industrial agriculture alone.',
+      simpleIntroHi:
+        'थाली में खाना पहुंचने से पहले वह बीजों, मिट्टी, खेत मजदूरों, सिंचाई की नहरों और बड़ी कंपनियों के नेटवर्क से गुजरता है। फिर भी ज्यादातर सलाहें food ethics को सिर्फ supermarket में खरीदारी की पसंद तक सीमित कर देती हैं—organic खरीदो, plastic छोड़ो, और आपकी जिम्मेदारी पूरी। इस unit में हम नजरिया बड़ा करके पूछते हैं कि जमीन, बीज और मीठे पानी पर किसका नियंत्रण होना चाहिए। हम परखते हैं कि जब दूसरे भूखे या प्यासे हों तो जमीन की निजी मालिकी की क्या नैतिक सीमाएं हैं, और खेती के लिए सिर्फ खरीदारों की नहीं बल्कि सामूहिक नियमों की जरूरत क्यों है।',
       readingGuides: [
         {
           citation: 'Korthals, M. (2015). Ethics of Food Production and Consumption.',
@@ -379,6 +427,10 @@ const suite: CourseStudySuite = {
             'Korthals points out that telling individuals to fix global hunger or factory farming just by reading food labels misses the bigger picture. When giant companies control seeds and subsidies, shoppers have few real choices. Food ethics must look at fair farm wages, transparent technology, and public decisions—not just shopping-cart guilt.',
           deepInsight:
             'Korthals critiques atomized consumer ethics—what he terms shopping-cart politics—for depoliticizing structural food injustice. Advocating a pragmatist, participatory food ethics, he balances consumer autonomy, precautionary assessment of agricultural biotechnology, and animal welfare against global food security and smallholder livelihoods.',
+          simpleTakeawayHi:
+            'Korthals बताते हैं कि वैश्विक भूख या factory farming की समस्या को सिर्फ खाने के labels पढ़कर हल करने की जिम्मेदारी अकेले ग्राहक पर डाल देना अधूरा है। जब बड़ी कंपनियां बीजों और सरकारी subsidies को नियंत्रित करती हैं, तो ग्राहकों के पास असली विकल्प बहुत कम होते हैं। इसलिए food ethics में किसानों की सही मजदूरी, पारदर्शी तकनीक और public decisions की बात होनी चाहिए।',
+          deepInsightHi:
+            'Korthals व्यक्तिवादी consumer ethics—जिसे वे shopping-cart politics कहते हैं—की आलोचना करते हैं क्योंकि यह ढांचागत food injustice को गैर-राजनीतिक बना देती है। एक pragmatist और participatory food ethics के पक्ष में वे consumer autonomy, agricultural biotechnology के precautionary आकलन और animal welfare का संतुलन global food security व छोटे किसानों की आजीविका के साथ बैठाते हैं।',
         },
         {
           citation: 'Thompson, P. B. (2000). Land and Water.',
@@ -386,6 +438,10 @@ const suite: CourseStudySuite = {
             'If you buy a plot of land with a natural spring, may you bottle all the water and leave downstream villages dry? Thompson revisits John Locke’s classic rule on property—taking only while leaving enough and as good for others—to show why land and flowing water are shared lifelines that cannot be treated like ordinary private gadgets.',
           deepInsight:
             'Thompson traces how Lockean labor-mixing theories of private land title break down when applied to fugitive resources like aquifers and watersheds. Contrasting commodity-efficiency models with agrarian and common-pool resource ethics, he demonstrates why sustainable water governance requires communal duties beyond individual ownership.',
+          simpleTakeawayHi:
+            'अगर आप ऐसी जमीन खरीद लें जिसमें एक प्राकृतिक झरना है, तो क्या आप उसका सारा पानी बोतलों में भरकर नीचे के गांवों को सूखा छोड़ सकते हैं? Thompson, John Locke के पुराने property rule—उतना ही लो जिससे दूसरों के लिए भी उतना ही और उतना ही अच्छा बचा रहे—को फिर से परखते हैं और दिखाते हैं कि जमीन और बहता पानी निजी सामान की तरह नहीं बांटे जा सकते।',
+          deepInsightHi:
+            'Thompson दिखाते हैं कि जमीन पर निजी मालिकी के Lockean labor-mixing सिद्धांत aquifers और watersheds जैसे बहते संसाधनों पर लागू होते ही कैसे टूट जाते हैं। वे बाजारू commodity-efficiency मॉडल की तुलना agrarian और common-pool resource ethics से करके साबित करते हैं कि टिकाऊ जल प्रबंधन के लिए निजी हक से आगे बढ़कर सामुदायिक कर्तव्य जरूरी हैं।',
         },
       ],
       concepts: [
@@ -393,6 +449,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Michiel Korthals (2015): Food Ethics Beyond Individual "Shopping-Cart Politics"',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Michiel Korthals का कहना है कि सिर्फ ’shopping-cart politics’ यानी ’अच्छे उत्पाद खरीदकर दुनिया बदलने’ से खाने की समस्याएं नहीं सुलझतीं। एक मेहनत करने वाले परिवार के पास न तो इतना समय होता है और न पैसा कि वह हर बारकोड स्कैन करके 12-कड़ियों वाली supply chain की जांच करे; असली सुधार के लिए खेती, मजदूरी और नीतियों के स्तर पर बदलाव जरूरी है।',
+          simpleDeepHi:
+            'Korthals के अनुसार food ethics चार हिस्सों में फैली है: production (मिट्टी, GMO patents, मजदूरी), processing/labeling, consumption और cultural identity। वे individual consumer guilt की जगह ’Food Democracy’ और systemic co-responsibility पर जोर देते हैं, जहां किसान, वैज्ञानिक, नागरिक और नीति-निर्माता मिलकर biotechnology और animal welfare के मानक तय करें।',
           layer1_whatIsIt:
             'In *"Ethics of Food Production and Consumption"* (*Oxford Handbook*, 2015, pp. 231–252), Dutch philosopher **Michiel Korthals** transforms how we analyze **food ethics**: rather than reducing complex global food crises (`hunger, corporate seed patents, factory animal cruelty, climate emissions`) solely to **individual guilt at the supermarket checkout (`"Buy organic/vegan and everything’s fixed!"`)**, Korthals urges **Co-Responsibility and Food Democracy** linking producers, regulators, biotechnology labs, supermarkets, and citizen-consumers across public institutions!',
           layer2_whyItMattersAndAnalogy:
@@ -410,6 +470,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Paul B. Thompson (2000): Land Ownership, Lockean Proviso & Water Commons',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Paul B. Thompson सवाल उठाते हैं कि John Locke का नियम—जमीन पर मेहनत करके उसे निजी संपत्ति बना लो, बशर्ते दूसरों के लिए ’enough and as good’ बचा रहे—पानी के मामले में क्यों फेल हो जाता है। बहती नदी या जमीन के नीचे का पानी किसी कांटेदार बाड़ के अंदर रुकता नहीं; अगर ऊपरी गांव या बोतल बंद कंपनी सारा पानी खींच ले, तो नीचे वालों के लिए कुछ नहीं बचता।',
+          simpleDeepHi:
+            'Thompson तीन जल-नियमों का फर्क समझाते हैं: Locke का सिद्धांत तब मान लिया गया जब जमीन अनंत मानी जाती थी (और मूल निवासियों को नजरअंदाज किया गया), जबकि आधुनिक तकनीक और जनसंख्या में वह proviso टूट जाता है। वे Riparian Rights (नदी किनारे के सीमित उपयोग) और Prior Appropriation (’पहले आओ, पहले पाओ’ वाला निजी हक) की तुलना Public Commons Stewardship से करते हैं जहां पानी साझी धरोहर है।',
           layer1_whatIsIt:
             'In *"Land and Water"* (*A Companion to Environmental Philosophy*, 2000, pp. 460–472), philosopher **Paul B. Thompson** probes the deepest property-rights foundation beneath agriculture and watersheds—dissecting **John Locke’s labor-mixing theory of land** (`"mixing human sweat with unowned soil makes it private property, provided ‘enough and as good’ remains for others"`) and proving why **modern industrial extraction, fertilizers, and private groundwater pumping shattered Lockean individualist boundaries across land AND water**!',
           layer2_whyItMattersAndAnalogy:
@@ -427,6 +491,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Agrarian Sustainability, Corporate Patents & Food–Water Sovereignty (Unit 3 Synthesis)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Korthals और Thompson को साथ पढ़ने पर खेती, बीज और पानी का गहरा रिश्ता सामने आता है—जैसे पंजाब जैसी जगहों में मुफ्त बिजली, hybrid बीज और ज्यादा अनाज उगाने के दबाव ने मिलकर भूजल को खतरनाक स्तर तक नीचे गिरा दिया। जब बीज और पानी पर मुनाफा कमाने वाली कंपनियों का कब्जा हो जाए, तो रोटी और पानी जैसे बुनियादी अधिकार खतरे में पड़ जाते हैं।',
+          simpleDeepHi:
+            'यह संश्लेषण Food Security (सिर्फ गोदामों में calories पहुंचना, जिसमें corporate एकाधिकार भी चल सकता है) से आगे बढ़कर Food Sovereignty (समुदायों का अपने बीजों, मिट्टी और खेती के तरीकों पर लोकतांत्रिक हक) की ओर ले जाता है। Watershed Commons और बीज-संप्रभुता को जोड़कर ही monoculture privatization और जमीन-पानी के संकट का मुकाबला किया जा सकता है।',
           layer1_whatIsIt:
             'Connecting **Michiel Korthals (2015)** directly with **Paul B. Thompson (2000)** exposes the intimate material spine linking global dining tables directly to rural aquifers and seed monopolies: **corporate seed-chemical integration (`GMO monopolies`) + water privatization turn biological basics (`bread and water`) into exclusionary profit commodities**, sparking global movements for **Food Sovereignty** (`farmers’ & communities’ democratic control over local seeds, soils, and water`).',
           layer2_whyItMattersAndAnalogy:
@@ -527,6 +595,8 @@ const suite: CourseStudySuite = {
         'Unpacks India’s distinctive sacred–ecological water ethics, postcolonial movements, and North–South critique through **Purushottama Bilimoria & M. K. Sridhar (2024)** (*"Water Rites, Rights and Ecological Justice in India"*, *Routledge Companion to Indian Ethics*, pp. 197–210) and **Ramachandra Guha (1997)** (*"Towards a Cross-Cultural Environmental Ethic"*, *Varieties of Environmentalism*, pp. 77–90).',
       simpleIntro:
         'In recent years, courts in India have experimented with calling rivers like the Ganga and Yamuna legal persons with rights of their own, echoing centuries-old traditions of revering waterways. At the same time, Indian thinkers have challenged Western environmentalism for obsessing over untouched wilderness while overlooking millions of rural people who live within forests and depend on them daily. This closing unit brings Indian water ethics and the environmentalism of the poor into conversation with global debates, asking what true cross-cultural ecological justice looks like.',
+      simpleIntroHi:
+        'हाल के वर्षों में भारत की अदालतों ने गंगा और यमुना जैसी नदियों को कानूनी अधिकारों वाला legal person मानने के प्रयोग किए हैं, जो सदियों पुरानी जल-पूजा की परंपराओं से जुड़ता है। वहीं भारतीय चिंतकों ने Western environmentalism को इस बात पर चुनौती दी है कि वह इंसान-रहित सुनसान जंगलों की चिंता में उन लाखों ग्रामीणों को भूल जाता है जो जंगलों में रहते हुए उन्हीं पर जीते हैं। यह अंतिम unit भारतीय जल-नैतिकता और गरीबों के पर्यावरणवाद को वैश्विक बहसों से जोड़कर पूछता है कि सच्चा cross-cultural ecological justice कैसा दिखता है।',
       readingGuides: [
         {
           citation: 'Bilimoria, P. & Bilimoria, M. K. S. (2024). Water Rites, Rights and Ecological Justice in India.',
@@ -534,6 +604,10 @@ const suite: CourseStudySuite = {
             'In India, water sits at the center of daily prayers, temple rituals, and fierce disputes over dams and drinking wells. The Bilimorias trace how sacred reverence for rivers meets modern law—including court efforts to grant rivers legal personhood—and ask how spiritual respect and fair access to clean water can reinforce each other.',
           deepInsight:
             'The authors weave classical Indian ritual-cosmological understandings of water (āpaḥ and tīrtha) together with contemporary jurisprudence on rights of nature and caste-gendered water exclusion. They argue that legal personhood for rivers remains symbolic unless paired with distributive justice for marginalized communities.',
+          simpleTakeawayHi:
+            'भारत में पानी रोज की प्रार्थना, मंदिर के रिवाजों और बांध व पीने के कुओं के तीखे झगड़ों—सबके केंद्र में रहता है। Bilimoria और Sridhar दिखाते हैं कि नदियों के प्रति पवित्र सम्मान और आधुनिक कानून—जिसमें नदियों को legal personhood देने की कोशिशें शामिल हैं—कैसे मिलते हैं, और आस्था व साफ पानी के बराबर हक को एक साथ कैसे मजबूत किया जा सकता है।',
+          deepInsightHi:
+            'लेखक शास्त्रीय भारतीय अनुष्ठानिक-ब्रह्मांडीय जल दृष्टि (āpaḥ और tīrtha) को आधुनिक rights of nature कानून और जाति-जेंडर आधारित जल बहिष्कार के सवालों से जोड़ते हैं। उनका तर्क है कि नदियों को legal personhood देना तब तक सिर्फ प्रतीकात्मक रहेगा जब तक इसे हाशिए के समुदायों के लिए distributive justice से न जोड़ा जाए।',
         },
         {
           citation: 'Guha, R. (1997). Towards a Cross-Cultural Environmental Ethic.',
@@ -541,6 +615,10 @@ const suite: CourseStudySuite = {
             'Guha challenges a popular Western ideal of saving nature by fencing off empty national parks with zero people inside. In countries like India, kicking forest-dwellers out in the name of wildlife hurts the very communities who know how to live sustainably there. True environmental ethics must pair caring for ecosystems with social justice for the poor.',
           deepInsight:
             'Guha’s classic critique of North American deep ecology contrasts post-materialist wilderness preservation with the Global South’s environmentalism of the poor, where ecological defense is a struggle for livelihood and survival. He warns that exporting fortress conservation erases overconsumption in affluent nations while displacing Indigenous and peasant stewards.',
+          simpleTakeawayHi:
+            'Guha एक लोकप्रिय Western सोच को चुनौती देते हैं कि प्रकृति को बचाने का तरीका इंसान-रहित राष्ट्रीय पार्क बनाकर चारों तरफ बाड़ लगाना है। भारत जैसे देशों में वन्यजीवों के नाम पर जंगल में रहने वालों को बाहर निकालना उन्हीं समुदायों को चोट पहुंचाता है जो वहां टिकाऊ ढंग से जीना जानते हैं। सच्ची environmental ethics में प्रकृति की देखभाल के साथ गरीबों का सामाजिक न्याय जुड़ना जरूरी है।',
+          deepInsightHi:
+            'North American deep ecology की अपनी क्लासिक आलोचना में Guha अमीर समाजों के post-materialist wilderness preservation की तुलना Global South के environmentalism of the poor से करते हैं, जहां पर्यावरण की रक्षा असल में आजीविका और अस्तित्व का संघर्ष है। वे चेतावनी देते हैं कि fortress conservation को निर्यात करने से अमीर देशों की overconsumption छिप जाती है और आदिवासी व किसान उजड़ते हैं।',
         },
       ],
       concepts: [
@@ -548,6 +626,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Bilimoria & Sridhar (2024): Water Rites, Legal River Rights & Ecological Justice in India',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Bilimoria और Sridhar भारत के पानी के दोहरे संकट को उजागर करते हैं: एक ओर वैदिक मंत्रों में नदियों को जीवन देने वाली मां और पवित्र Tīrtha माना गया है (Water Rites), तो दूसरी ओर उन्हीं नदियों में कारखानों का जहर बह रहा है और ऐतिहासिक रूप से गांवों के कुओं व तालाबों पर जाति के आधार पर रोक भी रही है। इसलिए नदियों की पूजा के साथ कानूनी हक (Water Rights) और सबको बराबर पहुंच (Water Justice) जरूरी है।',
+          simpleDeepHi:
+            'इस पाठ में चार आयाम जुड़ते हैं: वैदिक Āpas और सामुदायिक Kalyāṇīs की परंपरा, गंगा-यमुना को legal personhood देने के आधुनिक न्यायिक प्रयास, जाति-आधारित जल-बहिष्कार के खिलाफ Dr. Ambedkar के Mahad Satyagraha से जुड़ा न्याय, और जलवायु संकट के बीच दोनों का मेल। लेखक साफ करते हैं कि धार्मिक आस्था या अदालती दर्जा तब तक अधूरा है जब तक सबसे वंचित तबकों को साफ पानी का हक न मिले।',
           layer1_whatIsIt:
             'In *"Water Rites, Rights and Ecological Justice in India"* (*Routledge Companion to Indian Ethics*, 2024, pp. 197–210), **Purushottama Bilimoria and M. K. Sridhar** trace a compelling conceptual bridge connecting classical **Indic sacred water traditions (`Vedic *Āpas*, *Nadi-Stuti*, purifying *Tīrtha* river goddesses, village water-tank *Kalyāṇīs*/stepwells`)** directly with **modern legal struggles (`Uttarakhand High Court’s 2017 declaration of Gaṅgā & Yamunā as living juristic persons`)** and caste–gender **water justice** (`Ambedkar’s Mahad Satyāgraha` & Dalit/women water access)!',
           layer2_whyItMattersAndAnalogy:
@@ -565,6 +647,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Ramachandra Guha (1997): Deep Ecology Critique & Environmentalism of the Poor',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Ramachandra Guha दो अलग-अलग तरह के पर्यावरण आंदोलनों का फर्क दिखाते हैं: कैलिफोर्निया में अमीर सैलानी छुट्टियों में घूमने के लिए इंसान-रहित ’untouched wilderness’ की मांग करते हैं, लेकिन अगर यही मॉडल भारत में लागू कर दिया जाए तो लाखों आदिवासी और ग्रामीण अपने ही जंगल से बेदखल हो जाएंगे। इसके उलट भारत में Chipko जैसे आंदोलन ’Environmentalism of the Poor’ हैं, जहां लोग अपनी रोजी-रोटी और जंगल दोनों को बचाने के लिए लड़ते हैं।',
+          simpleDeepHi:
+            'Guha अमेरिकी Radical Deep Ecology पर तीन तीखे प्रहार करते हैं: पहली, वह मानवीय लालच के बजाय हर इंसान को बराबर दोषी ठहराकर अमीर देशों की overconsumption और सैन्यीकरण को छिपाती है; दूसरी, wilderness को सबसे ऊंचा मानकर सामाजिक न्याय को अनदेखा करती है; और तीसरी, गरीब देशों में विकास के नाम पर होने वाली उजाड़ नीतियों के सामने आम लोगों की आजीविका-आधारित पारिस्थितिकी को कमतर आंकती है।',
           layer1_whatIsIt:
             'In *"Towards a Cross-Cultural Environmental Ethic"* (*Varieties of Environmentalism*, 1997, pp. 77–90; extending his landmark *1989* critique), Indian environmental historian **Ramachandra Guha** launches one of the most influential Southern challenges to Western environmental philosophy: exposing how **Northern/American "Radical Deep Ecology" (`obsessing over human-free untouched "Pristine Wilderness"`) turns elitist and socially cruel when exported onto densely populated agrarian landscapes across India and the Global South**—proposing instead a grounded **Environmentalism of the Poor** integrating ecology with social equity and peasant survival!',
           layer2_whyItMattersAndAnalogy:
@@ -582,6 +668,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Full GE 2 Global–Indian Synthesis: Cross-Cultural Environmental Justice',
           tier: 'Expert',
+          simpleBasicsHi:
+            'पूरे GE 2 course को एक साथ देखने पर एक तीन-पायों वाली मेज जैसी तस्वीर बनती है: पहला पाया Unit 1–2 से आता है जहां science के साथ Precaution और Environmental Justice मिलकर pollution रोकते हैं; दूसरा पाया Unit 3 का है जो खाने और पानी के निजी कब्जे के बजाय Food Sovereignty और Commons की बात करता है; और तीसरा पाया Unit 4 का है जो भारतीय जल परंपरा और गरीबों के पर्यावरणवाद को केंद्र में लाता है।',
+          simpleDeepHi:
+            'यह वैश्विक-भारतीय संश्लेषण दिखाता है कि न तो अकेली विज्ञान, न अकेला ग्राहक चुनाव और न ही सिर्फ सुनसान जंगलों की बाड़बंदी धरती को बचा सकती है। Thompson के watershed commons और Bilimoria के Tīrtha/Kalyāṇī मॉडल, तथा Elliott के Environmental Justice और Guha के Environmentalism of the Poor एक-दूसरे को पूरा करते हुए एक संपूर्ण cross-cultural eco-justice का ढांचा बनाते हैं।',
           layer1_whatIsIt:
             'Synthesizing **GE 2** across **Global North foundations (`Attfield, DesJardins, Boylan, Elliott, Korthals, Thompson`)** and **Indian eco-philosophy (`Bilimoria & Sridhar, Guha`)** reveals an urgent global consensus: **true planetary sustainability cannot be purely *scientific* (`DesJardins`), purely *consumer-driven* (`Korthals`), purely *wilderness-exclusive* (`Guha`), or purely *ritual-textual* (`Bilimoria & Sridhar`)**—it must fuse **scientific accountability (`Precaution`), Commons governance (`Food/Water Democracy`), and Southern Social–Ecological Equity**!',
           layer2_whyItMattersAndAnalogy:

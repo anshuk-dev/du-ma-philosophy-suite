@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Should we protect forests, rivers, and wild species simply because humans need clean air and timber—or do nature and living ecosystems matter in their own right? This course explores the boldest ideas and sharpest debates in environmental ethics. We start with Deep Ecology, which urges us to stop treating nature like a human warehouse and start seeing ourselves as part of one living web. Next, we examine tough criticisms from analytic philosophers and Gandhian thinkers who question whether "deep" ecology overlooks human reality. We then explore ecofeminism—connecting how societies dominate both women and nature—before finishing with India’s rich grassroots traditions, from Chipko tree-huggers to the Bishnoi community’s everyday sacred care for life.',
+    simpleOverviewHi:
+      'क्या हमें जंगलों, नदियों और जंगली जीवों को सिर्फ इसलिए बचाना चाहिए क्योंकि इंसानों को साफ हवा और लकड़ी चाहिए—या प्रकृति और जीवित पारिस्थितिकी तंत्र (ecosystems) का अपने आप में कोई मोल है? यह course environmental ethics के सबसे दमदार विचारों और सबसे तीखी बहसों की पड़ताल करता है। हम Deep Ecology से शुरुआत करते हैं, जो हमें प्रकृति को इंसानों के गोदाम की तरह देखने के बजाय खुद को एक जीवित जाल का हिस्सा समझने को कहती है। फिर हम analytic philosophers और गांधीवादी विचारकों की कड़ी आलोचनाएँ देखते हैं जो सवाल उठाते हैं कि क्या ’deep’ ecology इंसानी हकीकत को भूल जाती है। इसके बाद हम ecofeminism—यानी कैसे समाज महिलाओं और प्रकृति दोनों पर एक साथ हावी होता है—को समझते हैं, और अंत में भारत की जमीनी परंपराओं जैसे Chipko आंदोलन और Bishnoi समुदाय की जीवों के प्रति पवित्र देखभाल को देखते हैं।',
     whatIsIt:
       '**Approaches to Environmental Ethics (`DU DSE 43 / CBCS PHIL 215`)** investigates the deepest normative fault lines of contemporary ecological philosophy—moving from **Arne Naess’s and John Rodman’s Deep Ecology (`Unit 1`)** through **William Grey’s analytic critique and Vinay Lal’s Gandhian alternative (`Unit 2`)**, across **Rosemarie Tong’s and Vandana Shiva’s Ecofeminism (`Unit 3`)**, and culminating in **Ramachandra Guha’s postcolonial environmental history and Pankaj Jain’s study of Bishnoi Dharma (`Unit 4`)**. Rather than treating environmentalism as a single monolithic creed, this paper forces radical ecocentrism, analytical moral philosophy, feminist political ecology, and Indian vernacular ecological praxis into rigorous philosophical dialogue.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Explores the philosophical architecture, platform, and historical typology of Deep Ecology through **Arne Naess (1995)** (*“The Deep Ecological Movement”*, in G. Sessions ed., pp. 64–84) and **John Rodman (1995)** (*“Four Forms of Ecological Consciousness Reconsidered”*, listed as *“Roadman, J.”* in the official DU syllabus PDF, pp. 121–130), enriched by Suggested Readings from Naess and George Sessions.',
       simpleIntro:
         'When we recycle or plant trees just to keep our cities livable, Norwegian philosopher Arne Naess calls that "shallow" ecology. What would it mean to go deeper? Have you ever felt a quiet sense of kinship standing beside an ancient tree or mountain? This unit introduces Deep Ecology: instead of fixing pollution while keeping a consumer lifestyle intact, Naess asks us to rethink who we are—expanding our sense of self to include the whole natural world. Alongside him, John Rodman traces how environmentalism matured from saving resources for profit to respecting nature’s own wild integrity.',
+      simpleIntroHi:
+        'जब हम सिर्फ अपने शहरों को रहने लायक रखने के लिए रीसाइकल करते हैं या पेड़ लगाते हैं, तो नॉर्वे के दार्शनिक Arne Naess इसे ’shallow’ ecology कहते हैं। इससे गहरा जाने का क्या मतलब होगा? क्या आपने कभी किसी प्राचीन पेड़ या पहाड़ के पास खड़े होकर एक शांत अपनापन महसूस किया है? यह unit Deep Ecology से मिलवाती है: उपभोक्ता जीवनशैली को वैसा ही रखकर सिर्फ प्रदूषण पर पट्टी बाँधने के बजाय, Naess हमसे अपनी पहचान को बड़ा करके पूरी प्रकृति को उसमें शामिल करने को कहते हैं। उनके साथ, John Rodman बताते हैं कि पर्यावरण-सोच कैसे संसाधनों को मुनाफे के लिए बचाने से आगे बढ़कर प्रकृति की अपनी आजाद अखंडता का सम्मान करने तक पहुँची।',
       readingGuides: [
         {
           citation: 'Naess (1995) — The Deep Ecological Movement',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Naess asks us to keep asking "why?" until we reach our deepest values. Shallow ecology only trims pollution so business can go on as usual. Deep ecology, by contrast, says plants, rivers, and animals have value simply because they exist—and when we truly identify with nature, hurting a forest feels like hurting ourselves.',
           deepInsight:
             'Naess anchors Ecosophy T in a relational total-field image that dissolves isolated substance-ego boundaries in favor of interconnected nodes. Through his method of deep questioning, practical environmental policies are derived from the single ultimate norm “Self-realization!”—where expanded ecological identification makes caring for non-human flourishing an expression of enlightened self-interest rather than reluctant self-sacrifice.',
+          simpleTakeawayHi:
+            'Naess हमसे तब तक ’क्यों?’ पूछते रहने को कहते हैं जब तक हम अपने सबसे गहरे मूल्यों तक न पहुँच जाएँ। Shallow ecology सिर्फ इतना प्रदूषण घटाती है कि पुराना कारोबार चलता रहे। इसके उलट, Deep ecology कहती है कि पौधों, नदियों और जानवरों की कीमत सिर्फ उनके मौजूद होने से है—और जब हम खुद को प्रकृति से जुड़ा महसूस करते हैं, तो जंगल को चोट पहुँचाना खुद को चोट पहुँचाने जैसा लगता है।',
+          deepInsightHi:
+            'Naess Ecosophy T को एक relational total-field image पर टिकाते हैं जो अलग-थलग अहंकार (substance-ego) की सीमाएँ मिटाकर आपस में जुड़ी गांठों जैसी पहचान बनाती है। उनकी ’deep questioning’ पद्धति से व्यावहारिक नीतियाँ एक सर्वोच्च नियम ’Self-realization!’ से निकलती हैं—जहाँ विस्तृत पारिस्थितिक पहचान (ecological identification) गैर-मानवीय जीवन की रक्षा को बोझिल त्याग के बजाय सहज आत्म-प्रेम बना देती है।',
         },
         {
           citation: 'Rodman (1995) — Four Forms of Ecological Consciousness Reconsidered',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Rodman maps four ways humans see nature: first, as raw timber to use wisely; second, as scenery to preserve like museum art; third, as fellow creatures deserving moral rights; and fourth—the deepest shift—seeing ecosystems as self-organizing communities with their own story, meaning we should let rivers and forests thrive on their own terms.',
           deepInsight:
             'Rodman’s typology—Resource Conservation, Wilderness Preservation, Moral Extensionism, and Ecological Sensibility—critiques anthropocentric utilitarianism and even liberal rights-extension. By advancing an ethic of non-interference grounded in ecological sensibility, he argues that genuine environmental ethics requires revising Western metaphysics of agency and value rather than merely stretching human legal categories to animals or trees.',
+          simpleTakeawayHi:
+            'Rodman प्रकृति को देखने के चार तरीके गिनते हैं: पहला, इस्तेमाल करने के लिए कच्चा माल; दूसरा, म्यूजियम की तस्वीर की तरह बचाने योग्य सुंदर नजारा; तीसरा, नैतिक अधिकारों के हकदार साथी प्राणी; और चौथा—सबसे गहरा बदलाव—ecosystems को खुद को सँवारने वाले जीवित समुदाय समझना, यानी नदियों और जंगलों को उनकी अपनी शर्तों पर पनपने देना।',
+          deepInsightHi:
+            'Rodman का वर्गीकरण—Resource Conservation, Wilderness Preservation, Moral Extensionism और Ecological Sensibility—मानव-केंद्रित उपयोगितावाद और यहाँ तक कि उदारवादी अधिकार-विस्तार (rights-extension) की भी आलोचना करता है। वे ecological sensibility पर आधारित हस्तक्षेप-न-करने (non-interference) की नैतिकता रखकर तर्क देते हैं कि सच्चे पर्यावरणीय दर्शन के लिए सिर्फ पेड़ों या जानवरों पर मानवीय कानूनी श्रेणियाँ लागू करना काफी नहीं, बल्कि agency और मूल्य की पश्चिमी सोच बदलनी होगी।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Arne Naess (1995): Shallow vs. Deep Ecology & the “Deep Questioning” Methodology',
           tier: 'Basic',
+          simpleBasicsHi:
+            'मान लीजिए छत टपक रही है और घर मालिक टूटी कड़ियों को देखने के बजाय लगातार तेज पोंछे और चमकदार बाल्टियाँ खरीदता रहे। **Arne Naess** (1995) कहते हैं कि **Shallow Ecology** बस यही करती है—अमीर समाजों की सेहत और आर्थिक रफ्तार बचाए रखने के लिए तकनीकी सुधार (जैसे थोड़ा कम प्रदूषण)। इसके उलट, **Deep Ecology** सुकरात की तरह बार-बार ’क्यों?’ पूछती है (**Deep Questioning**) और कहती है कि हर जीव और जंगल की अपनी अंदरूनी कीमत (intrinsic value) है।',
+          simpleDeepHi:
+            'Naess (1995, pp. 64–84) अपनी **Apron Diagram** से चार स्तर जोड़ते हैं: सबसे ऊपर अलग-अलग आध्यात्मिक या दार्शनिक आधार (Level 1—चाहे बौद्ध, ईसाई या गांधीवादी), उनसे निकलने वाला 8-सूत्रीय **Deep Ecology Platform** (Level 2), फिर सामाजिक नीतियाँ (Level 3) और रोजमर्रा के कदम (Level 4)। यहाँ मुख्य फर्क इंसान की बुनियादी **vital needs** और अंधे उपभोक्तावाद (consumer wants) के बीच किया जाता है।',
           layer1_whatIsIt:
             'In his landmark 1973 summary and expanded 1995 essay *“The Deep Ecological Movement”* (pp. 64–84), Norwegian philosopher **Arne Naess** distinguishes **Shallow Ecology**—fighting pollution and resource depletion solely to protect affluent human health and economic growth—from **Deep Ecology**, which asks radical *“why?”* questions down to our foundational metaphysical assumptions about what a human being is and how nature carries intrinsic value.',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Ecosophy T, Relational Total-Field Image & “Self-Realization!”',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अक्सर पर्यावरण बचाने की बातें किसी सख्त डांट जैसी लगती हैं: ’अपना आराम छोड़ो और पेड़ों के लिए त्याग करो!’ Naess अपनी निजी प्रणाली **Ecosophy T** में इसे पूरी तरह पलट देते हैं। जैसे आप अपने हाथ को किसी कर्टव्य के बोझ में नहीं बल्कि अपने हिस्से के तौर पर बचाते हैं, वैसे ही जब आप ’Self’ (बड़े कैपिटल S वाला **Self-Realization!**) को संकीर्ण शरीर से बढ़ाकर पहाड़, नदी और जंगल तक फैला लेते हैं, तो प्रकृति की रक्षा करना त्याग नहीं बल्कि सहज खुशी बन जाती है।',
+          simpleDeepHi:
+            'Naess (1995) पुराने ’Man-in-Environment’ चित्र को खारिज करके **Relational Total-Field Image** अपनाते हैं, जहाँ कोई जीव अकेला नहीं बल्कि रिश्तों के जाल की एक गाँठ है। गांधी और Spinoza से प्रेरित होकर वे दिखाते हैं कि विस्तृत पहचान (**ecological identification**) का मतलब अहंकारी स्वार्थ नहीं, बल्कि वह व्यापक आत्म-बोध है जहाँ दूसरों के खिलने में ही हमारा अपना खिलना शामिल हो जाता है।',
           layer1_whatIsIt:
             'At **Level 1** of his Apron Diagram, **Arne Naess (1995)** proposes his own personal philosophical system—**Ecosophy T**—built from a single supreme norm: **“Self-realization!”** (`with capital S`). Instead of imagining the self as an isolated skin-encapsulated ego fighting nature, Naess adopts a **relational total-field ontology**: organisms are knots in an indivisible web of intrinsic relationships, so maturing psychologically means expanding identification outward into the **Ecological Self**.',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'John Rodman (1995): Four Forms of Ecological Consciousness Reconsidered',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'John Rodman (1995) पर्यावरण-चेतना के चार ऐतिहासिक चरण दिखाते हैं: (1) **Resource Conservation** (जंगल बचाओ ताकि लकड़ी की सप्लाई खत्म न हो), (2) **Wilderness Preservation** (कुदरत के सुंदर नजारे सैलानियों और सुकून के लिए बचाओ), (3) **Moral Extensionism** (जानवरों या पेड़ों को इंसानों जैसे अधिकार दे दो), और सबसे गहरा (4) **Ecological Sensibility**—जहाँ हम जंगल को उसकी अपनी जटिल लय में बिना बेवजह दखल दिए आजाद छोड़ देते हैं।',
+          simpleDeepHi:
+            'Rodman (1995, pp. 121–130) दिखाते हैं कि Pinchot का ’wise-use’ प्रकृति को सिर्फ कच्चा माल मानता है, Muir का preservation उसे धार्मिक-सौंदर्य संग्रहालय बना देता है, और Singer/Regan का **Moral Extensionism** इस जाल में फँसता है कि जो जीव इंसानों से मिलते-जुलते हों उन्हीं को मूल्य मिलता है। सच्ची **Ecological Sensibility** पूरी व्यवस्था की अपनी अखंडता और non-interference का सम्मान करती है।',
           layer1_whatIsIt:
             'In *“Four Forms of Ecological Consciousness Reconsidered”* (1995, pp. 121–130—spelled *“Roadman, J.”* in the DU syllabus PDF), political theorist **John Rodman** maps four historically unfolding paradigms of environmental concern: **(1) Resource Conservation**, **(2) Wilderness Preservation**, **(3) Moral Extensionism**, and **(4) Ecological Sensibility**—arguing that only the fourth genuinely breaks free from anthropocentric domination.',
           layer2_whyItMattersAndAnalogy:
@@ -221,6 +245,8 @@ const suite: CourseStudySuite = {
         'Evaluates Deep Ecology through two decisive critical lenses: **William Grey’s (1986)** analytic challenge (*“A Critique of Deep Ecology”*, *Journal of Applied Philosophy*, 3(2), pp. 211–216) and **Vinay Lal’s (2000)** postcolonial turn beyond Western ecocentrism (*“Gandhi and the Ecological Vision of Life”*, *Environmental Ethics*, 22(2), pp. 149–168).',
       simpleIntro:
         'Deep Ecology sounds inspiring, yet philosophers quickly spot thorny problems. Can human beings really step outside a human point of view, or is even caring for nature a human way of valuing things? And what happens when protecting untouched wilderness clashes with poor villagers who depend on forests to survive? In this unit, William Grey offers a crisp logical critique, arguing that Deep Ecology asks for an impossible non-human standpoint. Then Vinay Lal brings Mahatma Gandhi into the conversation, showing how frugal living, non-violence, and local self-reliance offer a grounded ecological vision without romanticizing empty wilderness.',
+      simpleIntroHi:
+        'Deep Ecology सुनने में बहुत प्रेरक लगती है, लेकिन दार्शनिक तुरंत इसमें पेचीदा सवाल खोज लेते हैं। क्या इंसान सचमुच एक मानवीय नजरिए से बाहर कदम रख सकते हैं, या प्रकृति की परवाह करना भी चीजों को आंकने का एक मानवीय तरीका ही है? और तब क्या होता है जब अनछुए जंगल को बचाने की जिद उन गरीब ग्रामीणों से टकराती है जिनकी रोजी-रोटी उसी जंगल पर टिकी है? इस unit में William Grey एक तेज तार्किक आलोचना रखते हैं और कहते हैं कि Deep Ecology एक असंभव गैर-मानवीय नजरिए की माँग करती है। फिर Vinay Lal महात्मा गांधी को इस चर्चा में लाते हैं, यह दिखाते हुए कि सादगी भरा जीवन, अहिंसा और स्थानीय स्वावलंबन बिना खाली जंगल की कल्पना किए एक ठोस पारिस्थितिक दृष्टि देते हैं।',
       readingGuides: [
         {
           citation: 'Grey (1986) — A Critique of Deep Ecology',
@@ -228,6 +254,10 @@ const suite: CourseStudySuite = {
             'Grey plays devil’s advocate with a sharp point: if every mosquito, virus, and tree has equal moral worth, how could humans ever farm, build homes, or cure disease? He argues we cannot escape seeing the world through human eyes—so we need honest, humane standards for what matters, rather than pretending we aren’t human.',
           deepInsight:
             'Grey distinguishes epistemic anthropocentrism—the unavoidable fact that human evaluators generate moral judgments—from moral chauvinism. He dismantles strict biospherical egalitarianism as practically incoherent because biological life requires selective consumption and conflict resolution. Instead, Grey advocates a broadened, non-chauvinistic human-centered ethic capable of recognizing non-instrumental natural goods without collapsing practical decision-making.',
+          simpleTakeawayHi:
+            'Grey एक तीखा सवाल उठाते हैं: अगर हर मच्छर, वायरस और पेड़ की नैतिक कीमत बिल्कुल बराबर है, तो इंसान कभी खेती कैसे करेंगे, घर कैसे बनाएंगे या बीमारी का इलाज कैसे करेंगे? वे कहते हैं कि हम दुनिया को मानवीय आँखों से देखने से बच नहीं सकते—इसलिए यह दिखावा करने के बजाय कि हम इंसान नहीं हैं, हमें ईमानदार और दयालु मानवीय पैमानों की जरूरत है।',
+          deepInsightHi:
+            'Grey **epistemic anthropocentrism**—यह अटल तथ्य कि नैतिक निर्णय आखिरकार मानवीय मूल्यांकन करने वाले ही करते हैं—और **moral chauvinism** के बीच फर्क करते हैं। वे सख्त **biospherical egalitarianism** को व्यावहारिक रूप से बेतुका ठहराते हैं क्योंकि जीवित रहने के लिए भी चयनात्मक उपयोग और टकराव सुलझाने की जरूरत होती है। इसकी जगह वे एक व्यापक, गैर-अहंकारी मानव-केंद्रित नैतिकता का समर्थन करते हैं जो प्राकृतिक भलाइयों को बिना व्यावहारिक फैसले ठप किए पहचानती है।',
         },
         {
           citation: 'Lal (2000) — Gandhi and the Ecological Vision of Life',
@@ -235,6 +265,10 @@ const suite: CourseStudySuite = {
             'Gandhi never wrote a book called "Environmental Ethics," yet his daily habits were deeply green: spinning simple cloth, limiting personal wants, and treating wasted food or water as a moral failure. Lal shows that for Gandhi, caring for the Earth isn’t a weekend hike in a national park—it is a humble, non-violent way of living every day.',
           deepInsight:
             'Lal positions Gandhi’s ecological praxis outside Western wilderness dualism, which separates pristine nature from polluted human cities. Rooted in ahiṃsā (non-violence), aparigraha (non-possession), and village self-rule, Gandhian ecology treats nature and human culture as co-constitutive. Rather than fetishizing untouched nature, it critiques industrial growth itself as structurally violent toward both rural communities and ecosystems.',
+          simpleTakeawayHi:
+            'गांधी ने ’Environmental Ethics’ नाम की कोई किताब नहीं लिखी, फिर भी उनकी रोज की आदतें गहरी हरी-भरी थीं: साधारण खादी कातना, अपनी इच्छाओं को सीमित रखना, और खाने या पानी की बर्बादी को नैतिक हार मानना। Lal दिखाते हैं कि गांधी के लिए धरती की परवाह करना किसी नेशनल पार्क में वीकेंड की सैर नहीं है—यह हर दिन जीने का एक विनम्र, अहिंसक तरीका है।',
+          deepInsightHi:
+            'Lal गांधी के पर्यावरणीय व्यवहार को पश्चिमी wilderness dualism से बाहर रखते हैं, जो अछूती प्रकृति और प्रदूषित इंसानी शहरों को अलग बाँटता है। *Ahiṃsā* (अहिंसा), *aparigraha* (अपरिग्रह) और ग्राम स्वराज पर टिकी गांधीवादी पारिस्थितिकी प्रकृति और मानव संस्कृति को एक-दूसरे का पूरक मानती है। अनछुए जंगलों की मूर्तिपूजा करने के बजाय यह खुद अनियंत्रित औद्योगिक विकास को ग्रामीण समुदायों और पारिस्थितिकी के खिलाफ हिंसा के रूप में देखती है।',
         },
       ],
       concepts: [
@@ -242,6 +276,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'William Grey (1986): Epistemic Anthropocentrism & the Critique of Biospherical Egalitarianism',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अगर कोई कहे कि चेचक का वायरस, मच्छर, बरगद का पेड़ और एक इंसान का बच्चा—सबके जीने का हक बिल्कुल एक बराबर है, तो आप बीमारी ठीक करने के लिए एंटीबायोटिक भी कैसे ले पाएँगे? **William Grey** (1986) यही बात पकड़ते हैं: इंसानी घमंड या क्रूरता (moral chauvinism) को छोड़ना सही है, लेकिन हर चीज़ को मानवीय नजरिए से देखना (**Epistemic Anthropocentrism**) हमारी मजबूरी और स्वभाव है, जिसे कोई इंसान छोड़ ही नहीं सकता।',
+          simpleDeepHi:
+            'Grey (1986, pp. 211–216) दिखाते हैं कि सख्त **Biospherical Egalitarianism** या तो इंसान को हर काम करने से रोककर पंगु (paralysis) कर देगी, या फिर लोग चुपचाप बड़े स्तनधारियों और सुंदर पेड़ों को प्राथमिकता देकर छिपी हुई hierarchy बना लेंगे। इसलिए नामुमकिन गैर-मानवीय नजरिए का नाटक करने के बजाय, वे दूरदर्शी और करुणा से भरी ’enlightened human-scaled conservation’ का बचाव करते हैं।',
           layer1_whatIsIt:
             'In *“A Critique of Deep Ecology”* (1986, pp. 211–216), Australian philosopher **William Grey** argues that Deep Ecology’s sweeping rejection of **anthropocentrism** rests on a conceptual confusion: while human **moral arrogance** (*chauvinism*) should be rejected, **human-centered valuation (`epistemic/perspectival anthropocentrism`)** is unavoidable, and strict **biospherical egalitarianism** collapses into practical paralysis or hypocrisy.',
           layer2_whyItMattersAndAnalogy:
@@ -259,6 +297,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Vinay Lal (2000): Gandhi’s Ecological Vision Beyond Wilderness Dualism',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'पश्चिमी पर्यावरण सोच में अक्सर शहर को एक जहरीला बाजार मानकर छोड़ दिया जाता है और दूर कहीं बिना इंसान वाले सुंदर जंगलों (’pristine wilderness’) को बचाने की कोशिश होती है। **Vinay Lal** (2000) समझाते हैं कि **महात्मा गांधी** के लिए शहर और जंगल ऐसे दो अलग दुनिया नहीं थे; उन्होंने घनी आबादी वाले भारत में ही अहिंसा (**Ahiṃsā**), कम से कम चीजों में गुजारा (**Aparigraha**) और स्थानीय उत्पादन (**Khādī**) के जरिए प्रकृति के साथ रोजमर्रा के तालमेल की सबसे गहरी राह दिखाई।',
+          simpleDeepHi:
+            'Lal (2000, pp. 149–168) के अनुसार गांधी का *Hind Swaraj* औद्योगिक सभ्यता के अंतहीन विस्तार (unlimited wants) पर ही हमला करता है, जो आधुनिक पर्यावरण संकट की असली जड़ है। बिना ’wilderness dualism’ में फँसे गांधी की यह संयम-केंद्रित सभ्यताई नैतिकता दिखाती है कि संसाधनों का न्यायसंगत और अहिंसक उपयोग ही सच्ची पारिस्थितिकी है।',
           layer1_whatIsIt:
             'In *“Gandhi and the Ecological Vision of Life”* (2000, pp. 149–168), historian and cultural theorist **Vinay Lal** argues that **Mahatma Gandhi**—even though he never wrote a modern environmental treatise or celebrated untouched wilderness—offers a **more radical ecological philosophy** than Western Deep Ecology, because Gandhi rooted ecological harmony inside **everyday village restraint, *ahiṃsā*, *aparigraha*, and *sarvodaya*** rather than an artificial split between “humans” and “wild nature.”',
           layer2_whyItMattersAndAnalogy:
@@ -276,6 +318,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Beyond Deep Ecology: Comparing Analytical Realism (Grey) and Civilizational Praxis (Gandhi)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'William Grey (1986) और Vinay Lal (2000) को साथ पढ़ें तो वे दोनों तरफ से Unit 1 की Deep Ecology की परीक्षा लेते हैं। एक तरफ **Grey** तर्क की कसौटी पर पूछते हैं कि इंसान अपना मानवीय नजरिया छोड़े कैसे? दूसरी तरफ **Lal** भारत की जमीनी हकीकत से पूछते हैं कि करोड़ों लोगों की रोजी-रोटी और साधारण जीवनशैली को भुलाकर सिर्फ खाली जंगल बचाने से क्या होगा?',
+          simpleDeepHi:
+            'यह तुलना दिखाती है कि **Grey** Deep Ecology के गैर-मानवीय समतावाद की तार्किक सुसंगति पर प्रहार करके प्रबुद्ध anthropocentrism को बेहतर बताते हैं, जबकि **Lal के गांधी** पश्चिमी anthropocentric बनाम ecocentric बहस से ही बाहर निकल जाते हैं—क्योंकि जब जीवन स्वयं संयम, *ahiṃsā* और *aparigraha* पर टिका हो, तो प्रकृति को बचाने के लिए इंसान को उससे अलग करके देखने की जरूरत ही नहीं पड़ती।',
           layer1_whatIsIt:
             'Reading **William Grey (1986)** alongside **Vinay Lal (2000)** reveals a striking pincer critique against **Unit 1’s Deep Ecology**: Grey challenges Deep Ecology from **within analytic Western meta-ethics** (`questioning non-anthropocentric equality`), while Lal challenges it from **within South Asian civilizational ethics** (`exposing Deep Ecology’s blindness to consumer civilization and non-Western human-nature coexistence`).',
           layer2_whyItMattersAndAnalogy:
@@ -382,6 +428,8 @@ const suite: CourseStudySuite = {
         'Examines the conceptual, material, and epistemic intersections between the domination of women and the domination of nature via **Rosemarie Tong (2018)** (*“Ecofeminism: A More Comprehensive Introduction”*, 3rd ed., pp. 1–22) and **Vandana Shiva (1988)** (*“Women, Ecology and Development”*, *Staying Alive*, pp. 1–13), contextualized alongside Suggested Readings (**Ruether 1996; Agarwal 1992; Omvedt 1984**).',
       simpleIntro:
         'Why are women in rural communities often the first to feel the pain when forests are cleared or wells dry up? And why have writers so often called nature "Mother Earth" while simultaneously trying to conquer and control both? This unit introduces ecofeminism—the insight that the exploitation of women and the destruction of nature share the same roots in habits of domination. Rosemarie Tong maps the diverse branches of ecofeminist thought, while Indian thinker Vandana Shiva challenges Western industrial development models, showing how peasant women in movements like Chipko protected forests as living sources of nourishment rather than timber cash.',
+      simpleIntroHi:
+        'जब जंगल कटते हैं या कुएँ सूखते हैं, तो ग्रामीण समुदायों में सबसे पहले तकलीफ महिलाओं को ही क्यों उठानी पड़ती है? और लेखकों ने अक्सर प्रकृति को ’Mother Earth’ कहकर भी दोनों को काबू करने और उन पर हुकूमत चलाने की कोशिश क्यों की है? यह unit **ecofeminism** से मिलवाती है—यानी यह समझ कि महिलाओं का शोषण और प्रकृति की बर्बादी दोनों एक ही प्रभुत्व-वादी मानसिकता से जुड़े हैं। Rosemarie Tong ecofeminism की अलग-अलग शाखाओं का नक्शा खींचती हैं, जबकि भारतीय विचारक Vandana Shiva पश्चिमी औद्योगिक विकास मॉडल को चुनौती देती हैं और दिखाती हैं कि Chipko जैसे आंदोलनों में गाँव की महिलाओं ने जंगलों को लकड़ी की कमाई नहीं बल्कि जीवन देने वाले स्रोत की तरह बचाया।',
       readingGuides: [
         {
           citation: 'Tong (2018) — Ecofeminism: A More Comprehensive Introduction',
@@ -389,6 +437,10 @@ const suite: CourseStudySuite = {
             'Tong explains the core idea of ecofeminism: societies that rank men over women and humans over nature use the exact same "boss-and-resource" mindset. Whether through cultural pride in caring, social reform, or spiritual connection, ecofeminists argue we cannot heal the planet without also dismantling unfair power hierarchies among people.',
           deepInsight:
             'Tong synthesizes ecofeminism’s central thesis—the twin domination of women and non-human nature via hierarchical dualisms (reason/emotion, culture/nature, male/female)—and maps its internal debates across liberal, cultural, social, and socialist strands. She highlights the tension between essentialist celebrations of women’s closeness to nature and constructivist analyses of gendered labor and power.',
+          simpleTakeawayHi:
+            'Tong ecofeminism की मूल बात समझाती हैं: जो समाज पुरुष को महिला से और इंसान को प्रकृति से ऊँचा मानता है, वह दोनों जगह एक ही ’मालिक और संसाधन’ वाली सोच चलाता है। चाहे देखभाल के गुणों पर गर्व करके हो, सामाजिक सुधार से हो या आध्यात्मिक जुड़ाव से, ecofeminists मानती हैं कि इंसानों के बीच अन्यायपूर्ण सत्ता के ढाँचे को तोड़े बिना हम धरती को ठीक नहीं कर सकते।',
+          deepInsightHi:
+            'Tong ecofeminism के मुख्य सिद्धांत—तर्क/भावना, संस्कृति/प्रकृति, पुरुष/महिला जैसे ऊँच-नीच वाले dualisms के जरिए महिलाओं और गैर-मानवीय प्रकृति के दोहरे दमन—को समेटती हैं और उदारवादी, सांस्कृतिक, सामाजिक व समाजवादी धाराओं की भीतरी बहसों का नक्शा रखती हैं। वे महिलाओं के प्रकृति से करीबी रिश्ते के essentialist जश्न और लिंग-आधारित श्रम व सत्ता के constructivist विश्लेषण के बीच के तनाव को उजागर करती हैं।',
         },
         {
           citation: 'Shiva (1988) — Women, Ecology and Development',
@@ -396,6 +448,10 @@ const suite: CourseStudySuite = {
             'Shiva argues that "development" projects often make local families poorer. Turning a mixed village forest into a single-crop pine plantation looks profitable on paper, yet destroys firewood, fodder, and clean water for women. Drawing on Indian thought, she calls for honoring prakṛti—living, creative nature—and listening to the village women who protected trees in the Chipko movement.',
           deepInsight:
             'Shiva critiques Enlightenment reductionist science and growth-centric "maldevelopment" as patriarchal projects that invisibilize subsistence economies and ecological regeneration. Invoking the Indic concept of prakṛti (active, creative nature), she interprets women’s grassroots resistance—exemplified by Chipko—not as backward anti-progress sentiment, but as an alternative epistemology of sustenance and biodiversity.',
+          simpleTakeawayHi:
+            'Shiva कहती हैं कि आधुनिक ’विकास’ परियोजनाएँ अक्सर स्थानीय परिवारों को और गरीब बना देती हैं। एक मिले-जुले गाँव के जंगल को काटकर सिर्फ चीड़ (pine) के पेड़ लगाना कागज पर मुनाफा दिखाता है, लेकिन महिलाओं से जलावन, चारा और साफ पानी छीन लेता है। भारतीय दर्शन से जुड़कर वे जीवित, रचनात्मक प्रकृति (*prakṛti*) के सम्मान और Chipko आंदोलन में पेड़ों को बचाने वाली ग्रामीण महिलाओं की आवाज सुनने की पुकार लगाती हैं।',
+          deepInsightHi:
+            'Shiva ज्ञानोदय-कालीन (Enlightenment) reductionist विज्ञान और विकास-केंद्रित ’maldevelopment’ को पितृसत्तात्मक प्रोजेक्ट बताती हैं जो गुजर-बसर की अर्थव्यवस्थाओं और प्राकृतिक पुनर्जीवन को अदृश्य कर देता है। भारतीय अवधारणा *prakṛti* (सक्रिय, सृजनशील प्रकृति) का आह्वान करते हुए वे Chipko जैसे जमीनी प्रतिरोध को पिछड़ेपन की नहीं, बल्कि पोषण और जैव-विविधता की एक वैकल्पिक ज्ञान-प्रणाली (epistemology) के रूप में प्रस्तुत करती हैं।',
         },
       ],
       concepts: [
@@ -403,6 +459,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Rosemarie Tong (2018): Core Ecofeminist Thesis & Typology of Ecofeminisms',
           tier: 'Basic',
+          simpleBasicsHi:
+            'आम भाषा पर गौर कीजिए: जंगल को ’virgin forest’ जिसे ’जीतकर काबू करना है’ कहा जाता है, और महिलाओं को अक्सर ’भावुक और प्रकृति के करीब’ कहकर ’तार्किक पुरुष संस्कृति’ से कमतर आंका जाता है। **Rosemarie Tong** (2018) बताती हैं कि **Ecofeminism** की केंद्रीय बात यही है कि महिलाओं का दमन और प्रकृति की लूट एक ही प्रभुत्व के तर्क (**Logic of Domination**) से जुड़े हैं, जो हर चीज़ को ऊँच-नीच के जोड़ों (**Value-Dualisms**) में बाँटता है।',
+          simpleDeepHi:
+            'Tong (2018, pp. 1–22) ecofeminism की मुख्य धाराओं को अलग-अलग दिखाती हैं: **Nature/Cultural** (जो महिला के पोषण गुणों को सम्मान देती है), **Spiritual** (पवित्र धरती और देवी-भाव से जुड़ने वाली), **Socialist** (जो पूँजीवाद और पितृसत्ता के आर्थिक ढाँचे को देखती है), और **Conceptual/Transformative** (जो तर्क बनाम भावना जैसे हर dualism को जड़ से बदलने की बात करती है)।',
           layer1_whatIsIt:
             'In *“Ecofeminism: A More Comprehensive Introduction”* (2018, pp. 1–22), feminist philosopher **Rosemarie Tong** defines **ecofeminism** around one unifying insight: the **oppression of women** (`patriarchy/androcentrism`) and the **domination of non-human nature** (`anthropocentrism/naturism`) are **conceptually, historically, and materially intertwined**—meaning neither women nor the Earth can be liberated while ignoring the other.',
           layer2_whyItMattersAndAnalogy:
@@ -420,6 +480,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Vandana Shiva (1988): Maldevelopment, Reductionist Science & Prakṛti',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'हिमालय के एक गाँव के मिले-जुले जंगल से महिलाओं को सदियों से चारा, लकड़ी, जड़ी-बूटियाँ और झरनों का पानी मिलता था। फिर वन विभाग उसे काटकर व्यापार के लिए एक ही किस्म के चीड़ या यूकेलिप्टस की कतारें लगा दे—कागज पर इसे ’विकास’ कहा गया, पर असल में पानी सूख गया और जिंदगी कठिन हो गई। **Vandana Shiva** (1988) इसी एकरूपी पश्चिमी विकास मॉडल को **Maldevelopment** कहती हैं, जो जीवित और सृजनशील प्रकृति (**Prakṛti**) को मुनाफे के लिए निर्जीव कच्चा माल बना देता है।',
+          simpleDeepHi:
+            'Shiva (1988, pp. 1–13) दिखाती हैं कि Cartesian **Reductionist Science** और बाज़ार-केंद्रित विकास महिलाओं के निर्वाह-आधारित ज्ञान को ’अवैज्ञानिक’ कहकर मिटा देते हैं, जबकि भारतीय **Prakṛti** प्रकृति को निष्क्रिय पदार्थ नहीं बल्कि सक्रिय जीवन-शक्ति मानती है। ध्यान रहे, Bina Agarwal (1992) जैसी विद्वान इस बात की आलोचना भी करती हैं कि महिलाओं को स्वाभाविक रूप से प्रकृति के करीब मानना ’essentialism’ हो सकता है—असली रिश्ता उनके जमीनी काम और संसाधनों तक पहुँच से बनता है।',
           layer1_whatIsIt:
             'In *“Women, Ecology and Development”* (*Staying Alive*, 1988, pp. 1–13), Indian physicist-ecofeminist **Vandana Shiva** indicts post-colonial Western-style economic “development” as **“maldevelopment”**—a violent, patriarchal–reductionist project that destroys both nature’s regenerative cycles (`Prakṛti`) and Third World women’s productive subsistence economies while calling that destruction “growth.”',
           layer2_whyItMattersAndAnalogy:
@@ -437,6 +501,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Women and Environment in India: Philosophical Lessons of the Chipko Movement',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '1970 के दशक में गढ़वाल हिमालय में जब ठेकेदार जंगल काटने आए, तो रेनी गाँव की गौरा देवी और दूसरी महिलाओं ने पेड़ों को गले लगा लिया—यही **Chipko Movement** था। जब अफसरों ने उन्हें ’वैज्ञानिक वानिकी’ का पाठ पढ़ाकर कहा कि जंगल से राल, लकड़ी और विदेशी मुद्रा मिलती है, तो महिलाओं ने मशहूर नारा लौटाया: ’जंगल क्या देते हैं? मिट्टी, पानी और शुद्ध हवा—जिंदा रहने का आधार!’',
+          simpleDeepHi:
+            'Shiva (1988) और Ramachandra Guha (1999) Chipko के तीन दार्शनिक सबक दिखाते हैं: (1) स्थानीय महिलाओं का रोजमर्रा का श्रम उन्हें बाहरी विशेषज्ञों से बेहतर व्यावहारिक पारिस्थितिक ज्ञान (**epistemic authority**) देता है, (2) बांज (oak) के बजाय व्यापारिक चीड़ (pine) लगाना बाढ़ और सूखे को बढ़ाता है, और (3) गांधीवादी **Satyāgraha** (शांतिपूर्ण अडिगता) ने इसे आधुनिक भारत का सबसे प्रभावशाली जन-आंदोलन बनाया।',
           layer1_whatIsIt:
             'Both **Vandana Shiva (1988)** and **Ramachandra Guha (1999)** anchor Indian ecological consciousness in the **Chipko Movement** (1970s Garhwal Himalayas, meaning *“to hug/embrace”* trees)—where village women (`like Gaura Devi at Reni in 1974`) physically shielded oak and mixed forests from state-auctioned commercial logging, demonstrating that forest protection is simultaneously a **feminist, epistemic, and anti-extractive struggle**.',
           layer2_whyItMattersAndAnalogy:
@@ -542,6 +610,8 @@ const suite: CourseStudySuite = {
         'Examines the historical roots, Gandhian lineages, North–South ideological tensions, and religious–communal ecology of Indian environmentalism via **Ramachandra Guha (1999)** (*“Mahatma Gandhi and the Environmental Movement in India”*, pp. 65–82; alongside Suggested Reading **Guha 2017**, *“Radical American Environmentalism and Wilderness Preservation: A Third World Critique”*, pp. 179–191) and **Pankaj Jain (2011)** (*“The Bishnoi Community and Environmental Ethics”*, pp. 51–78).',
       simpleIntro:
         'Environmental philosophy isn’t confined to university classrooms; in India, it has been forged on dusty hillsides, riverbanks, and desert villages by ordinary people defending their homes. Have you heard how villagers hugged trees to stop loggers, or how a desert community protected blackbucks and khejri trees for centuries? This unit examines real Indian ecological movements. Ramachandra Guha shows how Gandhian methods of peaceful protest shaped grassroots movements—and challenges Western environmentalists who ignore poverty. Then Pankaj Jain explores the Bishnoi community in Rajasthan, where care for trees and wildlife is woven directly into daily faith and dharma.',
+      simpleIntroHi:
+        'पर्यावरण दर्शन केवल विश्वविद्यालयों के कमरों तक सीमित नहीं है; भारत में यह धूल भरी पहाड़ियों, नदी के किनारों और रेगिस्तानी गाँवों में अपने घर बचाने वाले आम लोगों के बीच गढ़ा गया है। क्या आपने सुना है कि कैसे ग्रामीणों ने लकड़हारों को रोकने के लिए पेड़ों को गले लगाया, या कैसे एक रेगिस्तानी समुदाय ने सदियों से काले हिरण और खेजड़ी के पेड़ों की रक्षा की? यह unit भारत के वास्तविक पर्यावरणीय आंदोलनों को देखती है। Ramachandra Guha दिखाते हैं कि गांधी के शांतिपूर्ण विरोध के तरीकों ने जमीनी आंदोलनों को कैसे आकार दिया—और वे उन पश्चिमी पर्यावरणविदों को चुनौती देते हैं जो गरीबी को नजरअंदाज करते हैं। फिर Pankaj Jain राजस्थान के Bishnoi समुदाय की पड़ताल करते हैं, जहाँ पेड़ों और वन्यजीवों की देखभाल सीधे रोजमर्रा की आस्था और dharma में बुनी हुई है।',
       readingGuides: [
         {
           citation: 'Guha (1999) — Mahatma Gandhi and the Environmental Movement in India',
@@ -549,6 +619,10 @@ const suite: CourseStudySuite = {
             'Guha shows how Indian environmental protests—like Chipko and Narmada Bachao—borrowed Gandhi’s toolkit of peaceful marches, fasts, and moral courage. At the same time, he pushes back against rich Western conservationists who want to fence off wildlife parks while ignoring poor villagers who need land and water to feed their families.',
           deepInsight:
             'Guha formulates the classic "Third World critique" of American Deep Ecology, contrasting elite wilderness preservation with India’s "environmentalism of the poor"—where ecological defense is inseparable from livelihood justice. Tracing how Gandhian satyāgraha (non-violent truth-force) and constructive critiques of industrialism animate Chipko and anti-dam struggles, Guha relocates environmentalism within political economy and social equity.',
+          simpleTakeawayHi:
+            'Guha दिखाते हैं कि Chipko और Narmada Bachao जैसे भारतीय पर्यावरण आंदोलनों ने गांधी के शांतिपूर्ण मार्च, उपवास और नैतिक साहस के औजार अपनाए। साथ ही, वे उन अमीर पश्चिमी संरक्षणवादियों का विरोध करते हैं जो गरीब ग्रामीणों को अनदेखा करके वन्यजीव पार्कों की बाड़बंदी करना चाहते हैं, जबकि उन्हीं लोगों को अपने परिवार पालने के लिए जमीन और पानी की जरूरत है।',
+          deepInsightHi:
+            'Guha अमेरिकी Deep Ecology की क्लासिक ’Third World critique’ पेश करते हैं, जहाँ वे अभिजात वर्ग के ’wilderness preservation’ की तुलना भारत के ’environmentalism of the poor’ से करते हैं—जहाँ पर्यावरण की रक्षा आजीविका के न्याय से अलग नहीं है। यह ट्रेस करते हुए कि कैसे गांधीवादी *satyāgraha* और औद्योगिकता की रचनात्मक आलोचना ने Chipko व बाँध-विरोधी संघर्षों को ऊर्जा दी, Guha पर्यावरणवाद को राजनीतिक अर्थव्यवस्था और सामाजिक समता के भीतर रखते हैं।',
         },
         {
           citation: 'Jain (2011) — The Bishnoi Community and Environmental Ethics',
@@ -556,6 +630,10 @@ const suite: CourseStudySuite = {
             'In the harsh Thar Desert, the Bishnoi community follows twenty-nine practical rules set down centuries ago—including strict bans on cutting green trees and harming wild animals. Jain tells the inspiring story of Amrita Devi and hundreds of villagers who gave their lives protecting khejri trees, showing how lived faith becomes fearless conservation.',
           deepInsight:
             'Jain challenges the secular assumption that effective environmental ethics requires Western academic theory, presenting Bishnoi practices as "lived dharma." Through Guru Jambheshwar’s twenty-nine ecological precepts, sacred groves (orans), and non-violent martyrdom for khejri trees, Jain demonstrates how vernacular religious commitments sustain biodiversity and interspecies solidarity across generations.',
+          simpleTakeawayHi:
+            'कठोर थार रेगिस्तान में Bishnoi समुदाय सदियों पहले बनाए गए उनतीस व्यावहारिक नियमों का पालन करता है—जिनमें हरे पेड़ काटने और जंगली जानवरों को नुकसान पहुँचाने पर सख्त मनाही शामिल है। Jain Amrita Devi और उन सैकड़ों ग्रामीणों की प्रेरक कहानी सुनाते हैं जिन्होंने खेजड़ी के पेड़ों को बचाने के लिए अपने प्राण दे दिए, यह दिखाते हुए कि जीती-जागती आस्था कैसे निडर संरक्षण बन जाती है।',
+          deepInsightHi:
+            'Jain इस धर्मनिरपेक्ष धारणा को चुनौती देते हैं कि कारगर पर्यावरणीय नैतिकता के लिए पश्चिमी अकादमिक सिद्धांत की ही जरूरत है, और Bishnoi प्रथाओं को ’lived dharma’ के रूप में रखते हैं। गुरु जम्भेश्वर के 29 पारिस्थितिक नियमों, पवित्र उपवनों (*orans*) और खेजड़ी पेड़ों के लिए अहिंसक बलिदान के जरिए Jain दिखाते हैं कि कैसे स्थानीय धार्मिक प्रतिबद्धताएँ पीढ़ियों तक जैव-विविधता और अंतर-प्रजातीय एकजुटता को थामे रखती हैं।',
         },
       ],
       concepts: [
@@ -563,6 +641,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Ramachandra Guha (1999): Gandhi’s Living Legacy in Indian Environmental Movements',
           tier: 'Basic',
+          simpleBasicsHi:
+            '1950–60 के दशक में जब नेहरूजी बड़े बाँधों को ’आधुनिक भारत के मंदिर’ कह रहे थे, तब गांधी के कुछ अनुयायी—जैसे J. C. Kumarappa (*Economy of Permanence*), Mira Behn और Sarala Behn—एक भूमिगत नदी की तरह चेतावनी देते रहे कि अंधाधुंध औद्योगीकरण पहाड़ों और नदियों को तबाह कर देगा। **Ramachandra Guha** (1999) दिखाते हैं कि गांधी की यही सादगी और ग्राम स्वराज की सोच आगे चलकर **Chipko** और **Narmada Bachao** जैसे बड़े अहिंसक **Satyāgraha** आंदोलनों में फिर फूट पड़ी।',
+          simpleDeepHi:
+            'Guha (1999, pp. 65–82) 1928 के गांधी के उस प्रसिद्ध कथन को याद करते हैं कि अगर भारत ने ब्रिटेन की तरह शोषण का रास्ता अपनाया तो पूरी धरती को नंगा कर देगा। वे दिखाते हैं कि कैसे Kumarappa के सतत अर्थशास्त्र, Mira Behn की बांज बनाम चीड़ की चेतावनी और Sarala Behn के महिला आश्रमों ने उत्तर भारतीय आंदोलनों को स्थानीय नेतृत्व और अहिंसक रणनीतियाँ दीं।',
           layer1_whatIsIt:
             'In *“Mahatma Gandhi and the Environmental Movement in India”* (1999, pp. 65–82), historian **Ramachandra Guha** traces how Gandhi’s critique of Western industrialism and ideal of village *swarāj*—originally sidelined during Nehruvian heavy-industrial modernization—survived through dedicated Gandhians (`J. C. Kumarappa, Mira Behn, Sarala Behn`) and erupted in the 1970s–1980s as the moral backbone of **Chipko, Appiko, and the Narmada Bachao Andolan**.',
           layer2_whyItMattersAndAnalogy:
@@ -580,6 +662,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Guha’s Third World Critique of American Deep Ecology & “Environmentalism of the Poor”',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'सोचिए कोई अमीर सैलानी हजारों मील हवाई जहाज से भारी कार्बन फैलाकर भारत के किसी टाइगर रिजर्व में बाघ देखने आए—जहाँ से सदियों से जंगल में साथ रहने वाले गरीब आदिवासियों को बाहर निकाल दिया गया हो! **Ramachandra Guha** (1999/2017) इसी बात पर अमेरिकी **Deep Ecology** की आलोचना करते हैं कि वह गरीब देशों की असलियत जाने बिना ’इंसान से खाली जंगल’ (pristine wilderness) का मॉडल थोपती है, जबकि भारत में पर्यावरण की लड़ाई तो **Environmentalism of the Poor** है—यानी आजीविका और अस्तित्व बचाने का संघर्ष।',
+          simpleDeepHi:
+            'Guha (2017, pp. 179–191) ’Third World Critique’ में दो मुख्य गड़बड़ियाँ दिखाते हैं: (1) असली संकट आम ’मानवता’ से नहीं बल्कि अमीर देशों की अंधाधुंध खपत (**overconsumption**) और सैन्यीकरण से पैदा हो रहा है, और (2) पश्चिमी जंगल-संरक्षण मॉडल विकासशील देशों में स्थानीय किसानों और आदिवासियों के विस्थापन को सही ठहराने का औजार बन जाता है।',
           layer1_whatIsIt:
             'Complementing Unit 4’s core essay with his classic Suggested Reading (*“Radical American Environmentalism and Wilderness Preservation: A Third World Critique”*, **Guha 2017**, pp. 179–191), **Ramachandra Guha** argues that exporting **American Deep Ecology’s obsession with human-free “wilderness”** to the Global South is both **sociologically blind** (ignoring Northern overconsumption and militarization) and **socially oppressive** (evicting poor forest-dwellers and Adivasis to build elite wildlife parks).',
           layer2_whyItMattersAndAnalogy:
@@ -597,6 +683,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Pankaj Jain (2011): Bishnoi Environmentalism as Lived Dharma',
           tier: 'Expert',
+          simpleBasicsHi:
+            'जहाँ सरकारी जंगल विभाग कँटीले तार और बंदूकधारी पहरेदारों के बाद भी शिकार नहीं रोक पाता, वहीं पश्चिमी राजस्थान के थार रेगिस्तान में **Bishnoi** गाँवों में काले हिरण बेखौफ घूमते हैं और खेजड़ी के पेड़ सुरक्षित रहते हैं। **Pankaj Jain** (2011) बताते हैं कि 1485 में गुरु जम्भेश्वर (**Jāmbhojī**) के दिए **29 नियमों** (बीस + नौ) और 1730 में खेजड़ली में पेड़ों को बचाने के लिए **Amrita Devi** सहित 363 लोगों के बलिदान ने पर्यावरण की रक्षा को किसी बाहरी कानून के बजाय उनके रोजमर्रा के **Lived Dharma** का हिस्सा बना दिया।',
+          simpleDeepHi:
+            'Jain (2011, pp. 51–78) स्पष्ट करते हैं कि Bishnoi समुदाय में हरी डाल न काटने, जीव दया रखने, नीला कपड़ा न पहनने और ईंधन की लकड़ी बचाने के लिए शव को जलाने के बजाय दफनाने जैसी प्रथाएँ किसी पश्चिमी ’secular environmentalism’ की मोहताज नहीं हैं। यह धर्म और पारिस्थितिकी के गहरे मिलन का उदाहरण है जहाँ आध्यात्मिक कर्तव्य सीधे रेगिस्तानी जैव-विविधता को बचाता है।',
           layer1_whatIsIt:
             'In *“The Bishnoi Community and Environmental Ethics”* (*Dharma and Ecology of Hindu Communities*, 2011, pp. 51–78), religious studies scholar **Pankaj Jain** demonstrates how Rajasthan’s **Bishnoi community**—founded in 1485 CE by **Guru Jambheśvara (`Jāmbhojī`)** around **29 (`Bīs + Nau`) sacred rules**—practices centuries-old desert biodiversity protection not as modern secular “environmentalism” imported from the West, but as **lived *dharma*** (`religious duty, compassion, and community ethos`).',
           layer2_whyItMattersAndAnalogy:

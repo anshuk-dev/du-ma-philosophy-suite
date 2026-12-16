@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Is Indian philosophy an ancient museum piece meant only for reverence, or a living conversation that argues fiercely about caste, science, consciousness, and freedom today? This course invites you into modern Indian philosophy’s sharpest debates since the colonial era. You see how thinkers asked whether British education created a ’slavery of the spirit’ in Indian minds, whether classic ideas like the four life-goals (puruṣārthas) or Vedāntic consciousness can speak to modern ethics and neuroscience, and how scholars like Daya Krishna, J. N. Mohanty, and B. K. Matilal rethought reason and perception. Finally, you confront urgent questions of caste, untouchability, and moral obligation through Ambedkar, Rajendra Prasad, Gopal Guru, and Sundar Sarukkai.',
+    simpleOverviewHi:
+      'क्या भारतीय दर्शन केवल श्रद्धा से देखने लायक कोई प्राचीन museum है, या एक जीती-जागती बहस जो आज भी जाति, विज्ञान, चेतना और आज़ादी पर तीखे सवाल पूछती है? यह course आपको colonial दौर से लेकर आज तक की modern Indian philosophy की सबसे तेज़ बहसों में ले जाता है। आप देखते हैं कि चिंतकों ने कैसे पूछा कि क्या अंग्रेजी शिक्षा ने भारतीय मन में ’slavery of the spirit’ पैदा की (K. C. Bhattacharya, Ramchandra Gandhi), कैसे puruṣārthas और Vivekananda की Vedāntic चेतना आज की ethics व neuroscience से संवाद करते हैं, और कैसे Daya Krishna, J. N. Mohanty व B. K. Matilal ने तर्क और प्रत्यक्ष को नया रूप दिया। आखिर में आप Ambedkar, Rajendra Prasad, Gopal Guru और Sundar Sarukkai के साथ जाति, अस्पृश्यता और नैतिक कर्तव्य के ज़रूरी सवालों से टकराते हैं।',
     whatIsIt:
       'What are *Contemporary Debates in Indian Philosophy*? They represent the critical self-interrogation, renewal, and argumentative contestation of Indian philosophical traditions from the colonial encounter to the present day. Rather than treating Indian philosophy as a closed museum of ancient *darśanas*, modern and contemporary thinkers ask urgent conceptual questions: *How did colonialism fracture classical India’s vibrant debate culture? Can classical concepts like the puruṣārthas and Sāṃkhya–Vedānta solve modern problems of value and the Hard Problem of Consciousness? What does intellectual freedom (svarāj) demand in a post-colonial world? Is Indian philosophy inherently tied to mokṣa, or is it an autonomous rational enterprise compatible with phenomenology and analytic realism? And how must ethics confront caste, hereditary varṇadharma, and the lived social self?*',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'This unit introduces the historical, axiological, and metaphysical terrain of contemporary Indian philosophy through three prescribed readings. First, A. Raghuramaraju (*Debates in Indian Philosophy*, pp. 1–28) contrasts classical India’s dialogical *pūrvapakṣa–siddhānta* culture with the fragmented monologues produced under colonial disruption, and surveys three modern reconstructions (Spiritualist, Rationalist, and Materialist). Second, Arvind Sharma (*The Puruṣārthas: An Axiological Exploration of Hinduism*) examines *dharma*, *artha*, *kāma*, and *mokṣa* as a coherent system of intrinsic and instrumental human values. Third, Swami Medhananda (*Panentheistic Cosmopsychism*) reconstructs Swami Vivekananda’s Sāṃkhya–Vedāntic metaphysics as a viable solution to the contemporary Hard Problem of Consciousness.',
       simpleIntro:
         'When someone speaks of ’Indian philosophy,’ do they imagine lonely sages sitting silently in caves, or sharp thinkers arguing face to face? In fact, classical India thrived on lively debate (saṃvāda)—where schools challenged one another’s logic line by line—until colonial classrooms froze them into separate textbooks. This unit introduces contemporary debates by contrasting India’s dialogical past with colonial monologues, reframing the four human aims (puruṣārthas: moral duty, material prosperity, pleasure, and spiritual freedom) as a balanced guide to values, and exploring how Swami Vivekananda’s Vedānta tackles today’s mind–brain puzzle of consciousness.',
+      simpleIntroHi:
+        'जब कोई ’भारतीय दर्शन’ कहता है, तो क्या दिमाग में केवल गुफा में चुपचाप बैठे अकेले साधु की छवि आती है, या आमने-सामने तीखी बहस करते चिंतक? असल में प्राचीन भारत जीवंत बहस (saṃvāda) पर फलता-फूलता था—जहाँ अलग-अलग संप्रदाय एक-दूसरे के तर्क को पंक्ति-दर-पंक्ति परखते थे—जब तक colonial कक्षाओं ने उन्हें अलग-अलग बक्सों में बंद नहीं कर दिया। यह unit इस संवाद को फिर से जगाती है: यह जीवन के चार उद्देश्यों (puruṣārthas: धर्म, अर्थ, काम, मोक्ष) को आधुनिक value theory की तरह देखती है और परखती है कि स्वामी विवेकानंद का Vedānta आज की चेतना (consciousness) की गुत्थी को कैसे सुलझाता है।',
       readingGuides: [
         {
           citation: 'Raghuramaraju, A. (2007) — Debates in Indian Philosophy',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Classical Indian thinkers did not work in isolated bubbles; Buddhists, Nyāya logicians, and Vedāntins constantly debated each other’s claims in lively dialogue (saṃvāda). Raghuramaraju shows how colonial modernity broke that shared debate space into rigid, separate compartments—and asks how modern Indian philosophy can restart genuine conversation.',
           deepInsight:
             'Raghuramaraju critiques how Orientalist historiography and nationalist reactions turned fluid, inter-school polemics (vāda/saṃvāda) into reified, static systems. Examining encounters between Vivekananda, Gandhi, Bhattacharya, and Western modernity, he calls for recovering indigenous dialogical rigor without retreating into uncritical traditionalism.',
+          simpleTakeawayHi:
+            'प्राचीन भारतीय चिंतक अलग-अलग कमरों में बंद होकर नहीं सोचते थे; Buddhist, Nyāya के तर्कशास्त्री और Vedāntin लगातार जीवंत संवाद (saṃvāda) में एक-दूसरे के दावों को चुनौती देते थे। Raghuramaraju दिखाते हैं कि colonial आधुनिकता ने उस साझे बहस के मैदान को तोड़कर अलग-अलग बंद खाँचे बना दिए—और पूछते हैं कि आधुनिक भारतीय दर्शन असली संवाद फिर कैसे शुरू कर सकता है।',
+          deepInsightHi:
+            'Raghuramaraju आलोचना करते हैं कि कैसे Orientalist इतिहास-लेखन और राष्ट्रवादी प्रतिक्रियाओं ने गतिशील अंतर-संप्रदाय बहस (vāda/saṃvāda) को जड़ और स्थिर प्रणालियों में बदल दिया। Vivekananda, Gandhi, Bhattacharya और पश्चिमी आधुनिकता के बीच की टकराहट को जाँचते हुए, वे बिना अंध-परंपरावाद में लौटे स्वदेशी संवाद की तार्किक गंभीरता को वापस पाने का आह्वान करते हैं।',
         },
         {
           citation: 'Sharma, A. (2002) — The Puruṣārthas: An Axiological Exploration of Hinduism',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Instead of treating religion as purely otherworldly, classical Indian thought organized life around four balanced goals (puruṣārthas): dharma (ethical responsibility), artha (wealth and security), kāma (desire and enjoyment), and mokṣa (liberation). Sharma examines how these four aims fit together as a practical map of human values.',
           deepInsight:
             'Sharma analyzes the puruṣārtha schema as a sophisticated axiological framework balancing worldly flourishing (pravṛtti) and ultimate transcendence (nivṛtti). Investigating tensions—such as whether mokṣa negates or fulfills the trivarga (dharma, artha, kāma)—he demonstrates how Hindu ethics accommodates plural goods across life stages.',
+          simpleTakeawayHi:
+            'धर्म को केवल परलोक की बात मानने के बजाय, शास्त्रीय भारतीय चिंतन ने जीवन को चार संतुलित लक्ष्यों (puruṣārthas) के इर्द-गिर्द सजाया: dharma (नैतिक ज़िम्मेदारी), artha (धन और सुरक्षा), kāma (इच्छा और आनंद), और mokṣa (मुक्ति)। Sharma जांचते हैं कि ये चारों लक्ष्य मानवीय मूल्यों के एक व्यावहारिक नक्शे के रूप में आपस में कैसे फिट होते हैं।',
+          deepInsightHi:
+            'Sharma puruṣārtha ढाँचे का विश्लेषण एक परिष्कृत axiological framework के रूप में करते हैं जो सांसारिक विकास (pravṛtti) और परम transcendence (nivṛtti) के बीच संतुलन बनाता है। यह देखते हुए कि क्या mokṣa पहले तीन लक्ष्यों (trivarga—dharma, artha, kāma) को नकारता है या पूरा करता है, वे दिखाते हैं कि हिंदू नीतिशास्त्र जीवन की अलग-अलग अवस्थाओं में बहुल मूल्यों को कैसे जगह देता है।',
         },
         {
           citation: 'Medhananda, S. (2022) — Panentheistic Cosmopsychism',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'How can soggy physical brain cells give rise to the vivid feeling of tasting mango or feeling joy? Medhananda presents Swami Vivekananda’s creative blend of Sāṃkhya and Vedānta: instead of dead matter mysteriously creating mind, fundamental consciousness underlies the universe and narrows itself down into individual minds and bodies.',
           deepInsight:
             'Addressing analytic philosophy of mind’s ’hard problem’ and cosmopsychism’s ’individuation problem,’ Medhananda reconstructs Vivekananda’s panentheistic Vedānta. Through involution and self-limitation (māyā), a single cosmic consciousness grounds finite conscious subjects without either collapsing into illusionism or facing physicalist emergence gaps.',
+          simpleTakeawayHi:
+            'भौतिक मस्तिष्क की कोशिकाओं से आम चखने या खुशी महसूस करने जैसा जीवंत अनुभव कैसे पैदा हो सकता है? Medhananda स्वामी विवेकानंद द्वारा Sāṃkhya और Vedānta के रचनात्मक मेल को सामने रखते हैं: मृत पदार्थ से अचानक मन पैदा नहीं होता, बल्कि मूलभूत चेतना ही पूरे ब्रह्मांड का आधार है जो खुद को सीमित करके अलग-अलग मनों और शरीरों के रूप में प्रकट होती है।',
+          deepInsightHi:
+            'Analytic philosophy of mind के ’hard problem’ और cosmopsychism के ’individuation problem’ का सामना करते हुए, Medhananda विवेकानंद के panentheistic Vedānta का पुनर्निर्माण करते हैं। Involution और आत्म-सीमा (māyā) के ज़रिए, एक अकेली ब्रह्मांडीय चेतना बिना भ्रमवाद में गिरे या physicalist emergence की खाई में फँसे सीमित चेतन जीवों को आधार देती है।',
         },
       ],
       concepts: [
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Classical Debate Culture (Saṃvāda) vs. Colonial Monologues (A. Raghuramaraju)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'A. Raghuramaraju बताते हैं कि प्राचीन भारतीय दर्शन एक व्यस्त अदालत जैसा था जहाँ Nyāya, Buddhism, Jainism, Mīmāṃsā और Advaita हर प्रतिद्वंद्वी के सबसे मज़बूत तर्क (pūrvapakṣa) को खुद सामने रखकर फिर अपना निष्कर्ष (siddhānta) देते थे। Colonial शिक्षा ने इस साझे मंच को खत्म करके आधुनिक भारतीय चिंतकों को एक-दूसरे से अनजान, अलग-अलग ’parallel monologues’ में धकेल दिया।',
+          simpleDeepHi:
+            'Raghuramaraju आधुनिक भारतीय चिंतन को तीन अलग खाँचों में बंटा देखते हैं—Spiritualist, Rationalist और Materialist—जो आपस में संवाद नहीं करते। उनका मकसद फिर से ऐसा आंतरिक saṃvāda शुरू करना है जहाँ Vivekananda, Gandhi या K. C. Bhattacharya जैसे चिंतकों को अलग-अलग द्वीपों के बजाय एक ही बहस की मेज़ पर लाकर परखा जा सके।',
           layer1_whatIsIt:
             'In the opening chapter of *Debates in Indian Philosophy* (pp. 1–28), A. Raghuramaraju observes that while classical Indian philosophy thrived on direct, rigorous inter-school debate (*pūrvapakṣa–siddhānta*), the colonial encounter fractured that shared intellectual space—leaving modern Indian thinkers writing parallel monologues rather than engaging one another critically.',
           layer2_whyItMattersAndAnalogy:
@@ -107,6 +127,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'The Puruṣārthas as an Axiological Matrix (Arvind Sharma)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Arvind Sharma जीवन के चार हिंदू लक्ष्यों (puruṣārthas)—Dharma, Artha, Kāma और Mokṣa—को मूल्य सिद्धांत (axiology) के चश्मे से देखते हैं। यह छवि गलत है कि भारतीय दर्शन केवल संसार से भागने की शिक्षा देता है: जैसे किसी अच्छे शहर में आर्थिक और निजी क्षेत्रों के लिए zoning laws होते हैं, वैसे ही यहाँ धर्म के दायरे में रहकर धन (artha) और सुख (kāma) पाने को पूरा महत्व दिया गया है।',
+          simpleDeepHi:
+            'Sharma सांसारिक सक्रियता वाले Trivarga (Dharma, Artha, Kāma = pravṛtti) और परम लक्ष्य Mokṣa (nivṛtti / paramapuruṣārtha) को मिलाकर Caturvarga का ढाँचा समझाते हैं। इसमें Dharma वह नैतिक नियामक है जो अर्थ और काम को अंधे लालच में बदलने से रोकता है, और आश्रम व्यवस्था के ज़रिए सांसारिक जिम्मेदारी व आध्यात्मिक मुक्ति दोनों को संतुलित किया जाता है।',
           layer1_whatIsIt:
             'Arvind Sharma analyzes the four classical Hindu aims of human life (*puruṣārthas*)—**Dharma** (moral/cosmic order and duty), **Artha** (material security, wealth, and power), **Kāma** (aesthetic and sensory pleasure/desire), and **Mokṣa** (ultimate spiritual liberation)—through formal **axiology** (the philosophical theory of value), demonstrating how worldly flourishing and transcendent freedom form a structured normative hierarchy.',
           layer2_whyItMattersAndAnalogy:
@@ -124,6 +148,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Panentheistic Cosmopsychism and the Hard Problem of Consciousness (Swami Medhananda)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Swami Medhananda दिखाते हैं कि आधुनिक neuroscience यह तो बता देता है कि न्यूरॉन कैसे काम करते हैं (’easy problems’), लेकिन यह नहीं समझा पाता कि बेजान अणुओं से शहद चखने या लाल रंग देखने का भीतरी एहसास (’Hard Problem’ / qualia) कैसे पैदा होता है। स्वामी विवेकानंद Sāṃkhya और Vedānta को जोड़कर ’panentheistic cosmopsychism’ रखते हैं, जहाँ अनंत चेतना (Brahman) ही जड़ और चेतन सबका असली आधार है।',
+          simpleDeepHi:
+            'Materialism जहाँ शून्य से चेतना निकलने के कारण ’Hard Problem’ में अटकता है और micro-panpsychism छोटे कणों की चेतना जोड़ने के ’Combination Problem’ में फँसता है, वहीं विवेकानंद Sāṃkhya के satkāryavāda (प्रभाव पहले से कारण में छिपा होता है) और involution के सिद्धांत का उपयोग करते हैं। उनके अनुसार चेतना पदार्थ से नहीं निकलती, बल्कि ब्रह्मांडीय चेतना ही प्रकृति में उतरकर खुद को विकसित करती है।',
           layer1_whatIsIt:
             'Swami Medhananda (*Swami Vivekananda’s Vedantic Cosmopolitanism*, pp. 299–331) reconstructs Swami Vivekananda’s synthesis of **Sāṃkhya** and **Vedānta** as **panentheistic cosmopsychism**: the metaphysical thesis that the ultimate ground of reality is infinite Divine Consciousness (*Brahman / Saccidānanda*), which immanently constitutes and pervades the entire physical universe while also transcending it—dissolving David Chalmers’s **Hard Problem of Consciousness** without collapsing into reductive physicalism or bottom-up panpsychism.',
           layer2_whyItMattersAndAnalogy:
@@ -141,6 +169,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c4',
           name: 'Involution, Grounding by Self-Limitation (Māyā), and the Individuation Problem',
           tier: 'Expert',
+          simpleBasicsHi:
+            'अगर ब्रह्मांड की चेतना एक ही है, तो मुझे सीधे यह क्यों नहीं पता चलता कि आप क्या सोच रहे हैं? इसे Cosmopsychism की ’Individuation Problem’ कहते हैं। Medhananda बताते हैं कि विवेकानंद इसके लिए मंच पर Hamlet का किरदार निभा रहे एक अभिनेता जैसा उदाहरण देते हैं: अभिनेता कई टुकड़ों में बंटता नहीं, बल्कि अभिनय के दौरान खुद पर एक सीमा (self-limitation / māyā) ओढ़ लेता है।',
+          simpleDeepHi:
+            'David Chalmers जैसे आलोचकों के विपरीत जो मान लेते हैं कि बड़ी चेतना को केक की तरह काटना (’mereological decombination’) होगा, विवेकानंद और Medhananda इसे non-mereological self-limitation (māyā) और involution से समझाते हैं। इसमें असीम Brahman टुकड़ों में टूटे बिना ही अलग-अलग सीमित जीवों (jīvas) का आधार बनता है, जो बाद में फिर अपने मूल स्वरूप को पहचान सकते हैं।',
           layer1_whatIsIt:
             'Even if cosmopsychism solves the micro-panpsychist Combination Problem, it faces its own mirror-image puzzle—the **Decombination or Individuation Problem**: *How does one infinite, unified cosmic consciousness differentiate into millions of finite, private, ignorant human and animal minds?* Medhananda demonstrates that Vivekananda resolves this through **involution** and **grounding by self-limitation (*māyā*)**, engaging contemporary analytic cosmopsychists such as Philip Goff, Yujin Nagasawa & Khai Wager, and Miri Albahari.',
           layer2_whyItMattersAndAnalogy:
@@ -259,6 +291,8 @@ const suite: CourseStudySuite = {
         'This unit examines the philosophical dimensions of decolonization through two landmark Indian essays. K. C. Bhattacharya’s *Svaraj in Ideas* (1954, delivered earlier as a lecture) distinguishes political domination from insidious "cultural subjection" ("slavery of the spirit"), exposing how uncritical colonial education breeds a rootless "shadow mind" while advocating open-eyed **assimilation** rooted in vernacular life. Ramchandra Gandhi’s *The Svaraj of India* (1984) deepens *svarāj* into an *Advaitic* (non-dual) ontology of civilizational self-rule, rejecting exclusionary "dualist degenerative nativism" in favor of "monist regenerative nativism" and *ahiṃsā*.',
       simpleIntro:
         'Imagine a country winning political independence, yet its thinkers still borrow every concept, standard, and inferiority complex from the former ruler. In 1929, philosopher K. C. Bhattacharya warned of exactly this hidden ’slavery of the spirit’ and called for Svarāj—self-rule—in ideas. Decades later, Ramchandra Gandhi picked up that challenge through Advaita (non-dualism). In this unit, you distinguish mindless imitation from living assimilation—taking in outside ideas while keeping your own roots alive—and compare narrow, defensive nativism with a generous, confident self-rule that speaks to the whole human family.',
+      simpleIntroHi:
+        'कल्पना कीजिए कि एक देश राजनीतिक रूप से तो आज़ाद हो जाए, लेकिन उसके चिंतक अब भी हर विचार, हर पैमाना और अपनी हीन-भावना पुराने शासक से उधार लेते रहें। 1929 में दार्शनिक K. C. Bhattacharya ने इसी छिपी हुई ’slavery of the spirit’ के खिलाफ़ आवाज़ उठाई और विचारों में Svarāj (स्व-राज) का आह्वान किया। दशकों बाद, Ramchandra Gandhi ने Advaita (अद्वैत) के माध्यम से इस चुनौती को आगे बढ़ाया। इस unit में आप बिना सोचे-समझे की गई नकल और ’living assimilation’—बाहरी विचारों को पचाकर अपनी जड़ों से जोड़ने—के बीच फर्क समझते हैं, और संकीर्ण, आक्रामक nativism की तुलना उस उदार, आत्मविश्वासी स्वराज से करते हैं जो पूरी मानवता से जुड़ता है।',
       readingGuides: [
         {
           citation: 'Bhattacharya, K. C. (1954) — Svaraj in Ideas',
@@ -266,6 +300,10 @@ const suite: CourseStudySuite = {
             'Winning freedom from foreign armies is not enough if your mind stays colonized. Bhattacharya warns against becoming a ’shadow mind’—mechanically repeating Western theories without testing them against your own lived reality. True ’Svarāj in ideas’ means welcoming global thought only through confident, active assimilation rather than passive imitation.',
           deepInsight:
             'Bhattacharya distinguishes political subjection from cultural subjection—where an imported conceptual grammar displaces vernacular thinking without genuine synthesis. Rejecting both uncritical Westernization and reactionary isolationism, he advocates ’living assimilation’ grounded in critical self-awareness and creative vernacular theorizing.',
+          simpleTakeawayHi:
+            'अगर दिमाग गुलाम रहे, तो केवल विदेशी सेनाओं से आज़ादी मिल जाना काफी नहीं है। Bhattacharya ’shadow mind’ बनने से आगाह करते हैं—जहाँ हम बिना अपनी ज़मीनी हकीकत से परखे पश्चिमी सिद्धांतों को तोते की तरह दोहराते रहें। विचारों में सच्चे ’Svarāj’ का मतलब है अंधी नकल के बजाय आत्मविश्वास और सक्रिय समझदारी (assimilation) के साथ दुनिया भर के विचारों को अपनाना।',
+          deepInsightHi:
+            'Bhattacharya राजनीतिक अधीनता (political subjection) और सांस्कृतिक अधीनता (cultural subjection) में फर्क करते हैं—जहाँ आयातित अवधारणात्मक व्याकरण बिना किसी असली संश्लेषण के देसी सोच की जगह ले लेता है। बिना सोचे पश्चिमीकरण और प्रतिक्रियावादी अलगाववाद दोनों को नकारते हुए, वे आलोचनात्मक आत्म-जागरूकता और रचनात्मक देसी चिंतन पर टिकी ’living assimilation’ की वकालत करते हैं।',
         },
         {
           citation: 'Gandhi, R. (1984) — The Svaraj of India',
@@ -273,6 +311,10 @@ const suite: CourseStudySuite = {
             'Does valuing your own tradition mean slamming the door on everyone else? Ramchandra Gandhi uses Advaita (non-duality—seeing one shared reality beneath surface differences) to show why Indian self-rule (svarāj) must never decay into angry tribal pride, but instead celebrate open, fearless kinship across cultures.',
           deepInsight:
             'Gandhi contrasts ’degenerative nativism’—a reactive, dualistic chauvinism born of colonial humiliation—with ’regenerative nativism’ rooted in Advaitic non-duality. By reading svarāj as spiritual and civilizational self-mastery rather than exclusionary nationalism, he reframes decolonization as an ethics of universal hospitality.',
+          simpleTakeawayHi:
+            'क्या अपनी परंपरा का सम्मान करने का मतलब बाकी सबके लिए दरवाज़े बंद कर लेना है? Ramchandra Gandhi अद्वैत (non-duality—ऊपरी भेदों के नीचे एक साझा वास्तविकता देखना) की मदद से दिखाते हैं कि भारतीय स्वराज कभी गुस्सैल कबीलाई अहंकार में नहीं बदलना चाहिए, बल्कि उसे सभी संस्कृतियों के बीच निडर और खुले भाईचारे का जश्न मनाना चाहिए।',
+          deepInsightHi:
+            'Gandhi औपनिवेशिक अपमान से जन्मे ’degenerative nativism’—एक प्रतिक्रियावादी, द्वैतवादी संकीर्णता—की तुलना अद्वैत अद्वैतवाद पर आधारित ’regenerative nativism’ से करते हैं। स्वराज को बहिष्कार करने वाले राष्ट्रवाद के बजाय आध्यात्मिक और सभ्यतागत आत्म-संयम के रूप में पढ़कर, वे decolonization को सार्वभौमिक आतिथ्य (universal hospitality) की नैतिकता के रूप में फिर से गढ़ते हैं।',
         },
       ],
       concepts: [
@@ -280,6 +322,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Political Subjection vs. Cultural Subjection ("Slavery of the Spirit") (K. C. Bhattacharya)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'K. C. Bhattacharya के अनुसार अगर कोई बाहर से आपके घर पर ताला लगा दे, तो आपको गुस्सा आता है और आप उसे तोड़ने की कोशिश करते हैं—यह visible ’political subjection’ है। लेकिन ’cultural subjection’ कहीं ज़्यादा खतरनाक है: जब कोई बचपन से आपके दिमाग में यह बैठा दे कि आपकी अपनी भाषा और विचार बेकार हैं, तो वह अनजाने ही ’slavery of the spirit’ बन जाती है जो भूत की तरह मन पर कब्ज़ा कर लेती है।',
+          simpleDeepHi:
+            'Bhattacharya दिखाते हैं कि राजनीतिक गुलामी में व्यक्ति जानता है कि वह गुलाम है, जबकि सांस्कृतिक गुलामी बिना किसी खुली तुलना या बहस के हमारे देसी विचारों की जगह विदेशी साँचों को चुपचाप बिठा देती है। इससे बचने का रास्ता अतीत में भागना नहीं, बल्कि आँखों पर से पट्टी हटाकर अपनी और बाहर की दोनों परंपराओं का सचेत और आलोचनात्मक मूल्यांकन करना है।',
           layer1_whatIsIt:
             'In *Svaraj in Ideas* (pp. 103–114), Krishnachandra Bhattacharya defines **cultural subjection** as a subtle, unconscious "slavery of the spirit" that occurs when a people’s inherited cast of ideas and sentiments is "superseded without comparison or competition by a new cast representing an alien culture which possesses one like a ghost." Unlike political subjection, which is externally felt and openly resisted, cultural subjection silently colonizes the mind itself.',
           layer2_whyItMattersAndAnalogy:
@@ -297,6 +343,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Living Assimilation vs. Shadow Mind and Vernacular Creativity (K. C. Bhattacharya)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'एक जीवित पेड़ बाहर से धूप और पानी लेकर अपने ही असली पत्ते और फल उगाता है—यही स्वस्थ ’assimilation’ है। इसके उलट, जड़ों को भूखा रखकर ऊपर से प्लास्टिक के विदेशी पत्ते चिपका देना colonial शिक्षा से बना ’shadow mind’ है, जो नकल तो करता है लेकिन कुछ नया पैदा नहीं कर पाता और विचारों में एक ’hopeless Babel’ (बेमेल शोर) खड़ा कर देता है।',
+          simpleDeepHi:
+            'Bhattacharya का सुझाव है कि हमें अपने असली मन को फिर से जगाने के लिए देसी भाषाओं (vernacular) और स्थानीय अनुभवों में चिंतन करना होगा। इसका अर्थ पश्चिमी दर्शन से मुंह मोड़ना नहीं है, बल्कि दोनों के बीच ईमानदार तुलनात्मक संश्लेषण (comparative synthesis) करके सार्वभौमिक विचारों को अपनी जीवित मिट्टी से जोड़ना है।',
           layer1_whatIsIt:
             'Bhattacharya sharpens his critique of colonial education by contrasting **healthy assimilation**—conscious, selective digestion of foreign ideas that enriches autonomy—with the **shadow mind** induced by English-only schooling: an uprooted, imitative double that drives the authentic indigenous mind underground, creating a "hopeless Babel in the world of ideas" whose output is "hybrid through and through and inevitably sterile."',
           layer2_whyItMattersAndAnalogy:
@@ -314,6 +364,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Advaita as Civilizational and Political Self-Rule (Ramchandra Gandhi)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Ramchandra Gandhi पूछते हैं कि अगर कोई गुलाम देश विदेशी शासकों को हटाकर उन्हीं के जैसे दमन, शोषण और हिंसा का तंत्र अपने ही देसी नेताओं के हाथ में दे दे, तो क्या यह स्वराज होगा—या केवल मैनेजर बदलना? वे महात्मा गांधी के स्वराज को Advaita से जोड़ते हैं: सच्चे ’Sva-rāj’ का ’Sva’ छोटा अहंकार नहीं, बल्कि सब में मौजूद एक ही Ātman है।',
+          simpleDeepHi:
+            'Ramchandra Gandhi भीतर के आत्म-संयम (brahmacarya, सत्य) और बाहरी राजनीतिक आज़ादी के बीच अद्वैत का पुल बनाते हैं। जब व्यक्ति खुद और दूसरे के बीच की कृत्रिम दीवार तोड़ देता है, तो अहिंसा (Ahiṃsā) कोई कमज़ोरी नहीं बल्कि स्वराज को जीने का सबसे सक्रिय और साहसी तरीका बन जाती है।',
           layer1_whatIsIt:
             'In *The Svaraj of India* (*Indian Philosophical Quarterly*, 1984, pp. 461–471), Ramchandra Gandhi shifts *svarāj* from an epistemic-cultural manifesto into a radical **Advaitic ontology of self-rule**. Interpreting Mahatma Gandhi’s *svarāj* through non-dualism (*Advaita*), he argues that genuine freedom cannot be mere political transfer of state power or selfish individualism; it requires realizing the non-dual continuity between the individual self (*Ātman*), the human "Other," and the entire living cosmos.',
           layer2_whyItMattersAndAnalogy:
@@ -331,6 +385,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c4',
           name: 'Dualist Degenerative Nativism vs. Monist Regenerative Nativism (Ramchandra Gandhi)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'अपमान झेलने के बाद अक्सर मन करता है कि एक किला बनाकर चिल्लाया जाए कि ’बाहर का सब खराब है और हमारा सब शुद्ध है!’ Ramchandra Gandhi इसे ’dualist degenerative nativism’ कहते हैं, क्योंकि नफरत के सहारे अपनी पहचान बनाने का मतलब है कि आपका दुश्मन अब भी तय कर रहा है कि आप कौन हैं। इसके विपरीत ’monist regenerative nativism’ अपनी जड़ों में लौटते हुए भी हर किसी के लिए खुला रहता है।',
+          simpleDeepHi:
+            'Gandhi इन दोनों के बीच तीखा ढाँचागत अंतर रखते हैं: Dualist nativism औपनिवेशिक बंटवारे (Self vs. Other, Native vs. Foreign) की ही भाषा अपनाकर संकीर्ण अंधराष्ट्रवाद में फँस जाता है; जबकि Advaitic Monist nativism अपनी परंपरा के पुनर्जीवन (’nativity as resurrection’) को पूरे विश्व की साझा विरासत और आत्मिक मुक्ति से जोड़ता है।',
           layer1_whatIsIt:
             'At the climax of *The Svaraj of India* (pp. 461–471), Ramchandra Gandhi resolves the modern intellectual dilemma over "nativism" (returning to indigenous roots) by splitting it into two diametrically opposed projects: **dualist degenerative nativism**, which traps native identity inside angry opposition to an alien "Other," and **monist regenerative nativism**, which draws on *Advaitic* self-realization ("nativity as resurrection") to renew tradition inclusively for the entire world.',
           layer2_whyItMattersAndAnalogy:
@@ -449,6 +507,8 @@ const suite: CourseStudySuite = {
         'This unit examines three pivotal twentieth-century methodological interventions defining *how* Indian philosophy should be conceptualized and practiced alongside global philosophy. Daya Krishna (*Three Conceptions of Indian Philosophy*) challenges the entrenched dogma that Indian philosophy exists solely for *mokṣa*, outlining three competing models and championing Indian thought as autonomous critical inquiry. J. N. Mohanty (*Phenomenology and Indian Philosophy: The Concept of Rationality*, pp. 258–273) deploys Husserlian phenomenology to refute Eurocentric exclusions of Indian reason and clarify how consciousness, *pramāṇa*, and even *śruti* function rationally. B. K. Matilal (*Naive Realism, Nyāya Realism, and Causal Theory*, pp. 97–113) stages an analytic synthesis between Nyāya direct realism (*pratyakṣa*) and H. P. Grice’s causal theory of perception to resolve the problem of illusion.',
       simpleIntro:
         'Three powerhouse philosophers of the twentieth century—Daya Krishna, J. N. Mohanty, and B. K. Matilal—refused to let Indian philosophy be dismissed as mere religion or mysticism. Have you ever wondered whether classical Indian thinkers cared only about spiritual salvation, or whether their views on logic and seeing a pot in front of you hold up against modern analytic philosophy and European phenomenology? This unit tackles three bold revisions: Daya Krishna dismantling myths about mokṣa (liberation) as the sole goal, Mohanty showing how Indian reason works through perception, inference, and scriptural testimony, and Matilal defending Nyāya’s common-sense realism about perception.',
+      simpleIntroHi:
+        'बीसवीं सदी के तीन दमदार चिंतकों—Daya Krishna, J. N. Mohanty और B. K. Matilal—ने भारतीय दर्शन को महज़ धर्म या रहस्यवाद कहकर खारिज किए जाने से इनकार कर दिया। क्या आपने कभी सोचा है कि क्या प्राचीन भारतीय चिंतकों को सिर्फ मोक्ष की ही चिंता थी, या तर्क और सामने रखे घड़े को देखने (perception) पर उनके विचार आज की analytic philosophy और European phenomenology के सामने टिकते हैं? यह unit तीन बड़े बदलाव दिखाती है: Daya Krishna का यह साबित करना कि भारतीय दर्शन सिर्फ मोक्ष-शास्त्र नहीं था; Mohanty का यह दिखाना कि भारतीय तर्क अनुभव, अनुमान और परंपरा को कैसे जोड़ता है; और Matilal का Nyāya के direct realism का बचाव।',
       readingGuides: [
         {
           citation: 'Krishna, D. (1995) — Three Conceptions of Indian Philosophy',
@@ -456,6 +516,10 @@ const suite: CourseStudySuite = {
             'Many textbooks claim Indian philosophy is purely spiritual and obsessed only with escaping rebirth (mokṣa). Daya Krishna challenges that cliché as a modern myth, showing three distinct ways Indian thought actually works—including razor-sharp logic, grammar, and worldly analysis that have nothing to do with renouncing life.',
           deepInsight:
             'Daya Krishna critiques the reductive ’mokṣa-centric’ narrative constructed by both colonial Orientalists and neo-Vedāntic apologists. By mapping three competing models of Indian philosophizing—mokṣa-oriented soteriology, pramāṇa-based rational inquiry, and conceptual-hermeneutic creativity—he restores Indian philosophy’s plural, open-ended argumentative vitality.',
+          simpleTakeawayHi:
+            'कई किताबें दावा करती हैं कि भारतीय दर्शन पूरी तरह आध्यात्मिक है और सिर्फ पुनर्जन्म (mokṣa) से छुटकारा पाने में लगा रहता है। Daya Krishna इस घिसी-पिटी छवि को एक आधुनिक मिथक बताते हैं और दिखाते हैं कि भारतीय चिंतन वास्तव में तीन अलग-अलग तरीकों से काम करता है—जिसमें बेहद पैना तर्क, व्याकरण और दुनिया का विश्लेषण भी शामिल है जिनका संन्यास से कोई लेना-देना नहीं है।',
+          deepInsightHi:
+            'Daya Krishna colonial Orientalists और neo-Vedāntic समर्थकों द्वारा गढ़ी गई एकतरफा ’mokṣa-centric’ कहानी की आलोचना करते हैं। भारतीय चिंतन के तीन प्रतिस्पर्धी मॉडल—mokṣa-आधारित साधना, pramāṇa-आधारित तार्किक जांच, और अवधारणात्मक-व्याख्यात्मक रचनात्मकता—को स्पष्ट करके वे भारतीय दर्शन की बहुल और खुली तर्कशील जीवंतता को वापस लौटाते हैं।',
         },
         {
           citation: 'Mohanty, J. N. (1993) — Phenomenology and Indian Philosophy',
@@ -463,6 +527,10 @@ const suite: CourseStudySuite = {
             'Western philosophers often assumed Indian thinkers appealed blindly to sacred texts instead of genuine reason. J. N. Mohanty uses phenomenology (studying how consciousness experiences things) to show that Indian philosophy built a sophisticated model of rationality combining direct experience, logical reasoning, and living cultural tradition.',
           deepInsight:
             'Bridging Husserlian transcendental phenomenology and classical pramāṇa theory, Mohanty unpacks India’s tripartite structure of rationality—perception (pratyakṣa), inference (anumāna), and verbal/scriptural testimony (śabda/śruti). He argues that śruti functions not as anti-rational dogma, but as a hermeneutic horizon open to reasoned interpretation.',
+          simpleTakeawayHi:
+            'पश्चिमी दार्शनिक अक्सर मान लेते थे कि भारतीय चिंतक असली तर्क के बजाय केवल पवित्र ग्रंथों के आगे सिर झुकाते थे। J. N. Mohanty phenomenology (चेतना चीज़ों का अनुभव कैसे करती है, इसका अध्ययन) का इस्तेमाल करके दिखाते हैं कि भारतीय दर्शन ने तर्कशीलता का एक परिष्कृत मॉडल बनाया जो प्रत्यक्ष अनुभव, तार्किक अनुमान और जीवंत सांस्कृतिक परंपरा को जोड़ता है।',
+          deepInsightHi:
+            'Husserlian transcendental phenomenology और शास्त्रीय pramāṇa सिद्धांत को जोड़ते हुए, Mohanty भारतीय तर्कशीलता के त्रिस्तरीय ढाँचे—pratyakṣa (प्रत्यक्ष), anumāna (अनुमान), और śabda/śruti (शब्द प्रमाण)—को खोलते हैं। वे तर्क देते हैं कि śruti तर्क-विरोधी हठधर्मिता नहीं बल्कि एक hermeneutic horizon है जो तार्किक व्याख्या के लिए खुला रहता है।',
         },
         {
           citation: 'Matilal, B. K. (2002) — Naive Realism, Nyāya Realism, and Causal Theory',
@@ -470,6 +538,10 @@ const suite: CourseStudySuite = {
             'When you look at a red apple, do you see the apple itself, or only a private mental picture inside your head? While modern philosophy often trapped us inside mental copies, B. K. Matilal shows how India’s Nyāya school defends robust direct realism—explaining how real objects causally contact our senses without inventing ghostly middlemen.',
           deepInsight:
             'Matilal brings Nyāya epistemology into dialogue with contemporary analytic philosophy of perception. Defending Nyāya’s causal direct realism against sense-datum representationalism and naive realism’s vulnerability to illusion, he shows how Nyāya’s relational account of sensory contact (indriyārtha-sannikarṣa) and error (anyathākhyāti) preserves objectivity.',
+          simpleTakeawayHi:
+            'जब आप एक लाल सेब को देखते हैं, तो क्या आप सीधे असली सेब को देखते हैं या अपने दिमाग के भीतर बनी केवल एक मानसिक तस्वीर को? जहाँ आधुनिक दर्शन हमें अक्सर मानसिक नकलों के भीतर कैद कर देता है, वहीं B. K. Matilal दिखाते हैं कि भारत का Nyāya संप्रदाय मज़बूत direct realism का बचाव कैसे करता है—बिना किसी भूतिया बिचौलिए के यह समझाते हुए कि बाहरी वस्तुएँ हमारी इंद्रियों से सीधे संपर्क कैसे करती हैं।',
+          deepInsightHi:
+            'Matilal Nyāya ज्ञानमीमांसा को समकालीन analytic philosophy of perception के साथ संवाद में लाते हैं। Sense-datum representationalism और भ्रम के सामने कमज़ोर पड़ने वाले naive realism दोनों के खिलाफ़ Nyāya के causal direct realism का बचाव करते हुए, वे दिखाते हैं कि इंद्रिय-अर्थ सन्निकर्ष (indriyārtha-sannikarṣa) और भ्रम-विश्लेषण (anyathākhyāti) वस्तुनिष्ठता को कैसे सुरक्षित रखते हैं।',
         },
       ],
       concepts: [
@@ -477,6 +549,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Daya Krishna’s Three Conceptions of Indian Philosophy & Critique of the Mokṣa Myth',
           tier: 'Basic',
+          simpleBasicsHi:
+            'कल्पना कीजिए कि अगर कोई कहे कि यूरोप का सारा गणित और भौतिकी केवल ईसाई मोक्ष की सीढ़ी थे क्योंकि पुराने पादरी त्योहारों की तारीख निकालने के लिए खगोलशास्त्र पढ़ते थे—तो कितना अजीब लगेगा! Daya Krishna ठीक इसी तरह उस आम धारणा को तोड़ते हैं कि भारतीय दर्शन केवल ’mokṣa-śāstra’ है, और बताते हैं कि यहाँ तर्क, भाषा और विज्ञान पर स्वतंत्र रूप से गहन चिंतन हुआ है।',
+          simpleDeepHi:
+            'Daya Krishna भारतीय दर्शन को देखने के तीन अलग नज़रिया पेश करते हैं: Conception I (Karl Potter: दर्शन केवल मोक्ष की राह की शंकाएँ दूर करने का साधन है); Conception II (K. C. Bhattacharyya: यह आध्यात्मिक साधना का सैद्धांतिक रूप है); और Conception III (खुद Daya Krishna का मत: ’philosophy proper’—एक स्वतंत्र तार्किक और अवधारणात्मक खोज जो किसी मोक्ष-हठधर्मिता की मोहताज नहीं है)।',
           layer1_whatIsIt:
             'In *Three Conceptions of Indian Philosophy* (in *Indian Philosophy: A Counter Perspective*, 1995), Daya Krishna attacks the widespread assumption—shared by Western orientalists and pious Indian textbooks alike—that Indian philosophy is fundamentally a **mokṣa-śāstra** (a soteriological handbook aimed exclusively at spiritual liberation). Analyzing **three distinct conceptions**, he argues for freeing Indian philosophy to stand as autonomous, critical **"philosophy proper."**',
           layer2_whyItMattersAndAnalogy:
@@ -494,6 +570,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Transcendental Phenomenology and the Tripartite Structure of Indian Rationality (J. N. Mohanty)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Edmund Husserl ने हर चीज़ को खुले मन से ’सीधे अनुभव’ के आधार पर समझने का तरीका (Phenomenology) दिया, लेकिन विडंबना यह रही कि खुद उन्होंने ही भारत को शुद्ध सिद्धांत (theoria) से वंचित और केवल ’व्यावहारिक-मिथकीय’ कहकर बाहर कर दिया। J. N. Mohanty उन्हीं के तरीके का इस्तेमाल करके दिखाते हैं कि भारतीय दर्शन में तर्कशीलता और चेतना का बेहद गहन विश्लेषण मौजूद है।',
+          simpleDeepHi:
+            'Mohanty सापेक्षवाद (relativism) को नकारते हुए भारतीय तर्कशीलता के तीन आपस में जुड़े स्तंभ सामने रखते हैं: चेतना और अर्थ (consciousness/intentionality) का विश्लेषण, ज्ञान के प्रमाणों (pramāṇa) की कठोर व्यवस्था, और जीवन-व्यवहार (praxis) के साथ उनका संबंध। इस तरह वे Husserl के अपने Eurocentrism को phenomenological खुलेपन से ही ठीक कर देते हैं।',
           layer1_whatIsIt:
             'In *Phenomenology and Indian Philosophy: The Concept of Rationality* (pp. 258–273), J. N. Mohanty brings Edmund Husserl’s transcendental phenomenology into dialogue with Indian philosophy. Rejecting Husserl’s own Eurocentric thesis (that pure theoretical reason/*theoria* is uniquely Greek-European while India is merely "practical-mythical"), Mohanty demonstrates that classical Indian philosophy embodies a rigorous, anti-relativistic rationality structured across **consciousness**, **pramāṇa**, and **praxis**.',
           layer2_whyItMattersAndAnalogy:
@@ -511,6 +591,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Śruti-Pramāṇa, Hermeneutic Pluralism, and Tradition as Rational Horizon (J. N. Mohanty)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Enlightenment के बाद अक्सर मान लिया गया कि ’परंपरा’ (tradition) और ’तर्क’ (reason) एक-दूसरे के जानी दुश्मन हैं। J. N. Mohanty समझाते हैं कि भारतीय दर्शन में पवित्र वचन (śruti-pramāṇa) कोई अंधा कानून नहीं है जो सोचने पर रोक लगाए; बल्कि जैसे संविधान में मौलिक अधिकार तय होने के बावजूद हर मामले में गहरी बहस होती है, वैसे ही śruti केवल उन्हीं बातों पर लागू होती है जहाँ आँख या अनुमान नहीं पहुँच सकते।',
+          simpleDeepHi:
+            'Mohanty śruti-pramāṇa की तर्कशीलता चार बिंदुओं में दिखाते हैं: यह प्रत्यक्ष और अनुमान का विरोध नहीं कर सकती, इसका क्षेत्र केवल अतींद्रिय (trans-empirical) विषय तक सीमित है, इसे अपौरुषेय मानने से यह एक खुले अर्थ-क्षितिज (meaning-horizon) का काम करती है, और tarka व अलग-अलग टीकाओं के ज़रिए इसमें बहुल व्याख्याओं (plural hermeneutics) की पूरी गुंजाइश रहती है।',
           layer1_whatIsIt:
             'How can a tradition that grants epistemic authority to sacred word (**śruti-pramāṇa**) claim to be "rational"? Mohanty’s bold answer (*Phenomenology and Indian Philosophy*, pp. 258–273) is that *śruti* in Indian *darśanas* does **not** operate as blind authoritarian dogma silencing reason; rather, it functions as an autonomous, meaning-disclosing horizon (*śabda-pramāṇa*) continuously subjected to critical dialectic (*tarka*, *mīmāṃsā* rules, and competing interpretations).',
           layer2_whyItMattersAndAnalogy:
@@ -528,6 +612,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c4',
           name: 'Naive Realism, Nyāya Direct Realism, and Causal Theory of Perception (B. K. Matilal)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'जब आप नीले कमल को देखते हैं, तो क्या आप बाहर मौजूद असली कमल को देखते हैं या दिमाग में बनी उसकी तस्वीर को? भ्रम (जैसे रस्सी को साँप समझ लेना) की वजह से कई पश्चिमी चिंतकों ने कहा कि हम केवल मानसिक तस्वीर (’sense-data’) देखते हैं। B. K. Matilal भारत के Nyāya दर्शन और H. P. Grice के Causal Theory को मिलाकर दिखाते हैं कि हम सीधे बाहरी वस्तु को ही देखते हैं, बस इंद्रियों का सही कारण-संबंध जुड़ना ज़रूरी है।',
+          simpleDeepHi:
+            'Matilal चार कदमों में इसे सिद्ध करते हैं: सादे naive realism को भ्रम का तर्क कमजोर करता है, जिसमें Grice का causal condition जोड़ने से मज़बूती आती है, और Nyāya इसमें तीन खास तत्व जोड़ता है—इंद्रियार्थ सन्निकर्ष (sensory contact), निराकार ज्ञान (nirākāra cognition—मन खुद तस्वीर नहीं बनाता) और अन्यथाख्याति (anyathākhyāti—भ्रम में भी हम किसी दूसरी असली चीज़ के गुण को गलत जगह जोड़ देते हैं, न कि कोई मानसिक भूत बनाते हैं)।',
           layer1_whatIsIt:
             'In *Naive Realism, Nyāya Realism, and Causal Theory* (pp. 97–113), Bimal Krishna Matilal uses a "diagonal" comparative approach to unite classical **Nyāya direct realism** (*pratyakṣa*) with **H. P. Grice’s Causal Theory of Perception**. Against both Western sense-data representationalism and Buddhist phenomenalism/idealism, Matilal argues that causal conditions (*indriyārtha-sannikarṣa*) explain veridicality and illusion *without* trapping the mind behind mental intermediaries ("veil of ideas").',
           layer2_whyItMattersAndAnalogy:
@@ -646,6 +734,8 @@ const suite: CourseStudySuite = {
         'This unit shifts contemporary Indian philosophy toward urgent questions of caste, moral obligation, and lived social identity through three prescribed texts. Pradeep K. Gokhale (*Ambedkar and Modern Buddhism: Continuity and Discontinuity*) examines B. R. Ambedkar’s *Navayāna* (Neo-Buddhism), weighing what it retains from classical Buddhism (*anātman*, rationalism, *śīla–karuṇā–prajñā*) against radical transformations of *duḥkha*, *karma*, *dhamma*, and the *bhikkhu* ideal. Rajendra Prasad (*Varṇadharma as Natural and Obligatory—How Maintainable?*, pp. 3–32) analytically dismantles the claim that caste duty is simultaneously innate (*svabhāvaja*) and morally binding, championing universal *sādhāraṇa dharma*. Finally, Gopal Guru & Sundar Sarukkai (*Social Self and Identity*) dissect how caste constructs a collective "we-self" and "discriminated self" through touch, untouchability, and "authorless agencies," challenging detached elite theorizing.',
       simpleIntro:
         'Philosophy cannot stay comfortable in the classroom if it ignores how caste, stigma, and exclusion shape who gets touched, heard, or treated as a full human being. In this closing unit, you engage four sharp Indian thinkers confronting caste and moral obligation head-on. Pradeep Gokhale examines how B. R. Ambedkar reshaped classical Buddhism into Navayāna—a socially engaged ethical path against caste. Rajendra Prasad tests whether caste-based duties (varṇadharma) make any moral or logical sense. Finally, Gopal Guru and Sundar Sarukkai explore the everyday lived experience of caste, touch, and who gets the privilege to write theory.',
+      simpleIntroHi:
+        'अगर दर्शन यह अनदेखा कर दे कि जाति, कलंक और बहिष्कार कैसे तय करते हैं कि किसे छुआ जाएगा, किसकी बात सुनी जाएगी और किसे पूरा इंसान माना जाएगा, तो वह कक्षा में बैठा-बैठा आरामदायक नहीं रह सकता। इस अंतिम unit में आप चार भारतीय चिंतकों से मिलते हैं जो जाति और नैतिक ज़िम्मेदारी का सीधा सामना करते हैं। Pradeep Gokhale दिखाते हैं कि B. R. Ambedkar ने पारंपरिक बौद्ध धर्म को जाति-विरोधी ’Navayāna’ में कैसे बदला। Rajendra Prasad परखते हैं कि क्या जन्म-आधारित वर्णधर्म नैतिक या तार्किक रूप से टिक सकता है। अंत में, Gopal Guru और Sundar Sarukkai जाति, स्पर्श (touch) और ’सिद्धांत गढ़ने’ के विशेषाधिकार पर सवाल उठाते हैं।',
       readingGuides: [
         {
           citation: 'Gokhale, P. K. (2023) — Ambedkar and Modern Buddhism',
@@ -653,6 +743,10 @@ const suite: CourseStudySuite = {
             'Why did B. R. Ambedkar adopt Buddhism in 1956, yet revise parts of its traditional teaching? Gokhale shows that Ambedkar’s Navayāna (’New Vehicle’) kept the Buddha’s core commitments to reason, compassion, and equality while reinterpreting karma and suffering as social, not just individual, realities—turning Buddhism into a tool for human liberation.',
           deepInsight:
             'Gokhale traces the exact points of continuity and radical discontinuity between classical Pāli Buddhism and Ambedkar’s Navayāna in The Buddha and His Dhamma. By reframing dukkha as social exploitation and rejecting karmic fatalism and monastic elitism, Ambedkar reconstructs Buddhism as a rational, egalitarian civic morality.',
+          simpleTakeawayHi:
+            '1956 में B. R. Ambedkar ने बौद्ध धर्म क्यों अपनाया, और फिर भी उसकी कुछ पारंपरिक शिक्षाओं में बदलाव क्यों किया? Gokhale दिखाते हैं कि Ambedkar के Navayāna (’नया यान’) ने बुद्ध के तर्क, करुणा और समानता के मूल सिद्धांतों को अपनाया, लेकिन कर्म और दुःख को सिर्फ निजी नहीं बल्कि सामाजिक हकीकत मानकर बौद्ध धर्म को मानवीय मुक्ति का औज़ार बना दिया।',
+          deepInsightHi:
+            'Gokhale शास्त्रीय पालि बौद्ध धर्म और Ambedkar की ’The Buddha and His Dhamma’ में प्रस्तुत Navayāna के बीच निरंतरता (continuity) और आमूल-चूल बदलाव (discontinuity) के बिंदुओं का सटीक विश्लेषण करते हैं। दुःख को सामाजिक शोषण के रूप में फिर से परिभाषित करके और कर्मकांडीय भाग्यवाद व भिक्षु-अभिजात्यवाद को नकारकर, Ambedkar बौद्ध धर्म को एक तर्कसंगत, समतामूलक नागरिक नैतिकता के रूप में गढ़ते हैं।',
         },
         {
           citation: 'Prasad, R. (1999) — Varnadharma as Natural and Obligatory—How Maintainable?',
@@ -660,6 +754,10 @@ const suite: CourseStudySuite = {
             'Defenders of caste sometimes claim birth-based duties (varṇadharma) are ’natural’ and morally binding, like a heart naturally pumping blood. Using sharp everyday logic, Rajendra Prasad dismantles that argument: even if people differ in temperament, biology never dictates hereditary social rank or justifies denying anyone equal moral respect.',
           deepInsight:
             'Applying analytic moral philosophy, Prasad exposes the naturalistic fallacy and conceptual incoherence in orthodox defenses of varṇadharma. Demonstrating that neither birth (janma) nor alleged aptitude (guṇa-karma) can generate universalizable moral obligations, he separates genuine practical ethics from caste-stratified duty.',
+          simpleTakeawayHi:
+            'जाति व्यवस्था के समर्थक कभी-कभी दावा करते हैं कि जन्म-आधारित कर्तव्य (varṇadharma) ’स्वाभाविक’ और नैतिक रूप से बाध्यकारी हैं, जैसे दिल का धड़कना स्वाभाविक है। पैने रोज़मर्रा के तर्क से Rajendra Prasad इस दलील की धज्जियाँ उड़ाते हैं: अगर लोगों के स्वभाव अलग हों भी, तब भी जीवविज्ञान कभी वंशानुगत सामाजिक ऊँच-नीच या किसी का सम्मान छीनने को सही नहीं ठहरा सकता।',
+          deepInsightHi:
+            'Analytic moral philosophy का उपयोग करते हुए, Prasad varṇadharma के रूढ़िवादी बचाव में छिपी naturalistic fallacy और वैचारिक असंगति को उजागर करते हैं। यह साबित करके कि न तो जन्म (janma) और न ही कथित गुण-कर्म (guṇa-karma) सार्वभौमिक नैतिक कर्तव्य पैदा कर सकते हैं, वे सच्ची व्यावहारिक नैतिकता को जाति-आधारित कर्तव्य से अलग करते हैं।',
         },
         {
           citation: 'Guru, G., & Sarukkai, S. (2019) — Social Self and Identity',
@@ -667,6 +765,10 @@ const suite: CourseStudySuite = {
             'When someone thinks ’I am myself,’ who is inside that ’I’? Gopal Guru and Sundar Sarukkai show that our sense of self is never purely private—it is forged through touch, space, and social hierarchy. By looking closely at untouchability and everyday prejudice, they ask who gets to speak as a neutral theorist and whose pain gets sidelined.',
           deepInsight:
             'Guru and Sarukkai examine the phenomenology of the ’discriminated self’ and the collective ’we-self’ formed under caste domination. Analyzing touch as both physical boundary and moral-social taboo, they challenge the division between privileged upper-caste ’theorists’ and Dalit ’empirical subjects,’ forging an ethics of embodied theorizing.',
+          simpleTakeawayHi:
+            'जब कोई सोचता है ’मैं खुद हूँ’, तो उस ’मैं’ के भीतर कौन समाया है? Gopal Guru और Sundar Sarukkai दिखाते हैं कि हमारे आत्म-बोध का एहसास कभी पूरी तरह निजी नहीं होता—यह स्पर्श, स्थान और सामाजिक ऊँच-नीच से गढ़ा जाता है। अस्पृश्यता और रोज़मर्रा के भेदभाव को करीब से देखकर वे पूछते हैं कि ’तटस्थ चिंतक’ बनकर बोलने का हक किसे मिलता है और किसका दर्द हाशिये पर धकेल दिया जाता है।',
+          deepInsightHi:
+            'Guru और Sarukkai जाति वर्चस्व के तहत बने ’discriminated self’ और सामूहिक ’we-self’ की phenomenology की जांच करते हैं। स्पर्श का विश्लेषण भौतिक सीमा और नैतिक-सामाजिक वर्जना दोनों के रूप में करते हुए, वे विशेषाधिकार प्राप्त सवर्ण ’theorists’ और दलित ’empirical subjects’ के बीच के विभाजन को चुनौती देते हैं, और देह-अनुभव आधारित चिंतन (embodied theorizing) की नैतिकता गढ़ते हैं।',
         },
       ],
       concepts: [
@@ -674,6 +776,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Ambedkar’s Navayāna Buddhism: Continuity and Discontinuity (Pradeep Gokhale)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Pradeep Gokhale बताते हैं कि Dr. B. R. Ambedkar ने बुद्ध के विचारों का एक पुराना और मज़बूत घर पाकर न तो उसकी नींव जलाई और न ही उसमें जमा अंधविश्वासों को वैसा ही रहने दिया—उन्होंने उसका पुनर्निर्माण करके ’Navayāna’ (नया यान) तैयार किया। Ambedkar ने वेद, ईश्वर और स्थायी आत्मा के निषेध तथा प्रज्ञा-करुणा-शील को वैसे ही रखा, लेकिन सामाजिक अन्याय से लड़ने के लिए कई पारंपरिक धारणाओं को बदल दिया।',
+          simpleDeepHi:
+            'Gokhale Navayāna में दो हिस्से स्पष्ट करते हैं: Continuity (बौद्ध तर्कवाद, समानता, अनीश्वरवाद, अनात्मवाद) और Discontinuity (निजी दुःख के बजाय सामाजिक शोषण से जन्मा दुःख, भाग्यवाद और पिछले जन्म के कर्म-पुनर्जन्म की जगह इसी जीवन में कर्म का असर, तथा भिक्षु को एकांतवासी की जगह समाज-सेवक मानना)—इस तरह Dhamma एक नागरिक और सामाजिक नैतिकता बन जाता है।',
           layer1_whatIsIt:
             'Pradeep Gokhale (*Ambedkar and Modern Buddhism: Continuity and Discontinuity*, 2023) evaluates Dr. B. R. Ambedkar’s modern reconstruction of Buddhism—**Navayāna** ("New Vehicle," articulated in *The Buddha and His Dhamma*)—showing how Ambedkar selectively retains classical Buddhist rationalism and anti-caste humanism (**continuity**) while radically reinterpreting *duḥkha*, *karma*, rebirth, and monasticism into an engaged social ethics (**discontinuity**).',
           layer2_whyItMattersAndAnalogy:
@@ -691,6 +797,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Analytic Critique of Varṇadharma as Natural and Obligatory (Rajendra Prasad)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'कल्पना कीजिए कोई आपसे कहे: ’ऑक्सीजन सांस लेना आपके शरीर में अपने आप होता है—और इसलिए सांस लेना आपका पवित्र नैतिक कर्तव्य है, और न लेने पर आप पापी हैं!’ Rajendra Prasad ठीक यही सवाल varṇadharma के समर्थकों से पूछते हैं: अगर कोई कर्म जन्म या स्वभाव से अपने आप (svabhāvaja) होता है, तो फिर उपदेश देने या नैतिक कर्तव्य (kartavya) की ज़रूरत ही क्या है?',
+          simpleDeepHi:
+            'Prasad चार चरणों में दिखाते हैं कि गीता और धर्मशास्त्रों का ’स्वभावज कर्म’ वाला तर्क खुद ही टूट जाता है—क्योंकि अगर वर्ण-कर्तव्य स्वाभाविक होता तो अर्जुन को युद्ध के लिए राजी करने की ज़रूरत न पड़ती। वे साबित करते हैं कि जन्म या तथाकथित गुण-कर्म से सार्वभौमिक नैतिकता नहीं निकल सकती, और सब मनुष्यों पर समान रूप से लागू होने वाला Sādhāraṇa Dharma हमेशा जातिगत Varṇadharma से ऊपर है।',
           layer1_whatIsIt:
             'In *Varṇadharma as Natural and Obligatory—How Maintainable?* (*Varṇadharma, Niṣkāma Karma and Practical Morality*, pp. 3–32), Rajendra Prasad subjects the classical Hindu defense of **varṇadharma** (duties tied to one’s *varṇa* / social station) to rigorous analytical scrutiny. He proves that the classic dual claim—that *varṇadharma* is both **natural (*svabhāvaja*)** and **morally obligatory (*nibaddha / kartavya*)**—is logically incoherent and ethically untenable.',
           layer2_whyItMattersAndAnalogy:
@@ -708,6 +818,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'The "We-Self," Discriminated Self, and Authorless Agencies (Gopal Guru & Sundar Sarukkai)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'पश्चिमी राजनीतिक सिद्धांत अक्सर इंसान को एक अकेली गेंद या स्वायत्त ’I-self’ मानता है, लेकिन भारत के एक गाँव की चाय की दुकान का दृश्य सोचिए जहाँ काउंटर पर दो अलग तरह के गिलास बिना किसी लिखित नियम के चुपचाप रखे होते हैं। Gopal Guru और Sundar Sarukkai दिखाते हैं कि भारतीय समाज में हमारी पहचान निजी ’I-self’ नहीं, बल्कि जाति की आदतों से गढ़ा हुआ एक सामूहिक ’we-self’ है।',
+          simpleDeepHi:
+            'वे विश्लेषण करते हैं कि कैसे जातिगत अपमान झेलते हुए एक ’discriminated self’ पैदा होता है, और यह रोज़मर्रा का भेदभाव किसी एक व्यक्ति के आदेश से नहीं बल्कि बिना किसी दिखाई देने वाले मालिक के—’Authorless Agencies’ (रीति-रिवाजों, स्थान और आदतों की अदृश्य व्यवस्था)—के ज़रिए अपने आप लागू होता रहता है।',
           layer1_whatIsIt:
             'In *Social Self and Identity* (Ch. 5 of *Experience, Caste and the Everyday Social*, 2019), Gopal Guru and Sundar Sarukkai challenge the Euro-American assumption that the human subject is an isolated, autonomous **"I-self."** Analyzing how caste saturates everyday Indian social life, they theorize the **"we-self"** (a deeply socialized collective self), the **discriminated self**, and **authorless agencies**—systemic cultural mechanisms that enforce caste hierarchy without requiring an identifiable individual villain.',
           layer2_whyItMattersAndAnalogy:
@@ -725,6 +839,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c4',
           name: 'Phenomenology of Touch, Untouchability, and the Ethics of Theorizing (Guru & Sarukkai)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'स्पर्श (touch) का एक सीधा भौतिक नियम है: जब मेरा हाथ मेज़ को छूता है, तो मेज़ भी ठीक उसी पल मेरे हाथ को छूती है—यानी छूना हमेशा दोतरफा (reciprocal) होता है। लेकिन अस्पृश्यता (untouchability) इस बराबरी को तोड़ने का नाटक करती है: सवर्ण अपनी तथाकथित पवित्रता बनाए रखने के लिए दलित के छूने से तो बचते हैं, पर खुद अपनी श्रेष्ठता साबित करने के लिए उसी दूरी पर निर्भर रहते हैं।',
+          simpleDeepHi:
+            'Guru और Sarukkai यहाँ ’Cracked Mirror’ बहस से जुड़ती ’Ethics of Theorizing’ रखते हैं: Merleau-Ponty के reciprocal touch से दिखाते हैं कि कैसे अस्पृश्यता सवर्ण पहचान के लिए एक ’supplement’ का काम करती है, और सवाल करते हैं कि क्या सवर्ण बुद्धिजीवी केवल दलित अनुभव (Anubhava) को कच्चे माल की तरह इस्तेमाल करके खुद ’theorist’ बन बैठें—बल्कि सिद्धांत और जिए गए अनुभव के बीच ईमानदार नैतिक रिश्ता होना चाहिए।',
           layer1_whatIsIt:
             'Deepening their phenomenological account of the *social self*, Guru and Sarukkai examine **touch and untouchability** alongside the **ethics of theorizing**: drawing on phenomenological insights (such as Merleau-Ponty’s reciprocity of touch), they expose how untouchability asymmetrically twists bodily contact to construct upper-caste purity, and argue that **lived experience (*anubhava*)** must discipline detached academic theorizing.',
           layer2_whyItMattersAndAnalogy:

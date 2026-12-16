@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Why get up in the morning, and what makes a whole life feel worthwhile rather than hollow? This course tackles that timeless human question from four angles. First, we look at existential thinkers who say we create our own purpose through free choices, alongside Karl Marx, Sigmund Freud, and Charles Darwin, who point to work, hidden desires, and biology. Next, we turn to positive psychology, exploring what thriving looks like in everyday habits, flow, and healthy relationships. Then, through two beloved novels—Jonathan Livingston Seagull and Siddhartha—we see how stories capture the search for freedom and inner peace. Finally, we examine spiritual insights from J. Krishnamurti and Zen Buddhism on quieting the anxious ego to live fully in the present moment.',
+    simpleOverviewHi:
+      'सुबह उठने की वजह क्या है, और क्या बात किसी पूरी जिंदगी को खोखला लगने के बजाय जीने लायक बनाती है? यह course इस पुराने मानवीय सवाल को चार अलग-अलग नजरियों से देखता है। सबसे पहले हम existential thinkers को पढ़ते हैं जो कहते हैं कि हम अपने आजाद फैसलों से खुद अपना मकसद गढ़ते हैं, और उनके साथ Karl Marx, Sigmund Freud और Charles Darwin को देखते हैं जो काम, दबी हुई इच्छाओं और जीवविज्ञान (biology) की भूमिका दिखाते हैं। इसके बाद हम positive psychology की ओर मुड़ते हैं, जहाँ रोजमर्रा की आदतों, flow और स्वस्थ रिश्तों में खिलने (thriving) का मतलब समझते हैं। फिर दो प्रिय उपन्यासों—Jonathan Livingston Seagull और Siddhartha—के जरिए देखते हैं कि कहानियाँ आजादी और भीतरी शांति की तलाश को कैसे पकड़ती हैं। आखिर में, हम J. Krishnamurti और Zen Buddhism की आध्यात्मिक समझ को देखते हैं कि बेचैन ego को शांत करके वर्तमान पल में पूरी तरह कैसे जिया जाए।',
     whatIsIt:
       '**Meaning of Life (`DU DSE 41 / CBCS PHIL 217`, 4 Credits)** investigates one of philosophy’s oldest and most urgent questions—*what makes human existence worth living?*—across four complementary lenses: **continental existentialism and naturalistic theories of human nature** (`Unit 1`), **humanistic and positive psychology** (`Unit 2`), **philosophical literature as lived allegory** (`Unit 3`), and **radical spiritual deconditioning and Zen awakening** (`Unit 4`). Rather than offering a single dogmatic answer, the course stages a cumulative dialogue between external constraints (`class, unconscious drives, evolutionary biology, social conditioning`) and inward self-transcendence (`freedom, flow, self-actualization, non-dual stillness`).',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Contrasts existentialism’s core themes—**subjectivity, freedom, choice, responsibility, reflection, and authenticity** (`Thomas Flynn 2006, Chs. 1–4`)—against three landmark scientific and socio-historical theories of human nature in **Stevenson, Haberman & Wright (2012)**: **Karl Marx** on economic materialism and alienated *species-being* (`Ch. 9`), **Sigmund Freud** on unconscious drives and psychic conflict (`Ch. 10`), and **Charles Darwin** on evolutionary naturalism and adaptation (`Ch. 12`).',
       simpleIntro:
         'Have you ever wondered whether you were born with a fixed destiny, or whether you are completely free—and responsible—for deciding who you become? This unit explores that tension. Existentialists like Jean-Paul Sartre argue that humans have no pre-written script: we exist first, and define ourselves through our choices, even though that freedom brings real anxiety. We then contrast this radical freedom with three major thinkers who look beneath conscious choice: Marx highlights how economic work shapes us, Freud uncovers unconscious drives beneath our awareness, and Darwin situates human purpose within natural evolution.',
+      simpleIntroHi:
+        'क्या आपने कभी सोचा है कि क्या आप पहले से तय किसी किस्मत के साथ पैदा हुए हैं, या आप यह तय करने के लिए पूरी तरह आजाद—और जिम्मेदार—हैं कि आप क्या बनते हैं? यह unit इसी तनाव की पड़ताल करती है। Jean-Paul Sartre जैसे existentialists का मानना है कि इंसानों के पास कोई पहले से लिखी script नहीं होती: हम पहले मौजूद होते हैं और अपनी पसंद-नापसंद से खुद को गढ़ते हैं, भले ही इस आजादी से सच्ची बेचैनी (anguish) पैदा होती हो। फिर हम इस radical freedom की तुलना तीन बड़े विचारकों से करते हैं जो हमारी सचेत पसंद के नीचे झाँकते हैं: Marx बताते हैं कि आर्थिक काम हमें कैसे ढालता है, Freud हमारी जागरूकता के नीचे छिपे unconscious drives को खोलते हैं, और Darwin इंसानी मकसद को प्राकृतिक विकास (evolution) के भीतर रखते हैं।',
       readingGuides: [
         {
           citation: 'Flynn (2006) & Stevenson, Haberman, & Wright (2012) — Existentialism, Marx, Freud, and Darwin',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Existentialism says you are like an actor walking onstage without a script: nobody hands you a ready-made purpose, so your choices create who you are. Meanwhile, Marx, Freud, and Darwin remind us that our jobs, hidden childhood feelings, and evolutionary instincts quietly pull the strings behind many decisions we think are totally free.',
           deepInsight:
             'The core philosophical friction here is between Sartre’s thesis that existence precedes essence—making human agency radically self-constituting and prone to bad faith when denied—and naturalistic or structural determinisms. Marx’s alienated species-being, Freud’s unconscious tripartite psyche, and Darwinian adaptation each challenge existential humanism by relocating human meaning within material, psychological, or biological processes.',
+          simpleTakeawayHi:
+            'Existentialism कहता है कि आप बिना script के मंच पर आए एक अभिनेता की तरह हैं: कोई आपको बना-बनाया मकसद नहीं थमाता, इसलिए आपके अपने फैसले ही तय करते हैं कि आप कौन हैं। दूसरी तरफ, Marx, Freud और Darwin हमें याद दिलाते हैं कि हमारी नौकरी, बचपन की दबी भावनाएँ और evolutionary instincts चुपचाप उन कई फैसलों की डोर खींचते हैं जिन्हें हम पूरी तरह आजाद समझते हैं।',
+          deepInsightHi:
+            'यहाँ मुख्य दार्शनिक टकराव Sartre की इस बात में है कि ’existence precedes essence’—जो इंसानी agency को खुद को गढ़ने वाला मानता है और इससे भागने को bad faith कहता है—बनाम प्राकृतिक या ढाँचागत नियतिवाद (determinisms)। Marx का alienated species-being, Freud का unconscious tripartite psyche और Darwin का adaptation, ये तीनों इंसानी अर्थ को भौतिक, मनोवैज्ञानिक या जैविक प्रक्रियाओं के भीतर रखकर existential humanism को चुनौती देते हैं।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Existentialist Core Themes: Existence Precedes Essence, Subjectivity, Anguish & Authenticity',
           tier: 'Basic',
+          simpleBasicsHi:
+            'किसी टोस्टर के बनने से पहले ही उसकी design और काम तय होता है, लेकिन Sartre और existentialists के अनुसार इंसान के मामले में **’existence precedes essence’** लागू होता है—यानी आप बिना किसी पहले से लिखी script के दुनिया में आते हैं और अपने फैसलों से खुद को बनाते हैं। Thomas Flynn (2006) समझाते हैं कि अपनी पूरी आजादी को महसूस करने से एक घबराहट (**Anguish**) होती है, और समाज की भीड़ के पीछे छिप जाने या अपनी जिम्मेदारी से भागने के बजाय सच्चाई से खुद को चुनना ही **Authenticity** है।',
+          simpleDeepHi:
+            'Flynn (2006, Chs. 1–4) existentialism को पाँच जुड़े हुए विषयों में पिरोते हैं: radical freedom (चेतना कोई स्थिर चीज़ नहीं बल्कि एक project है), **Subjectivity** (बाहरी किताब से रटा नहीं, बल्कि खुद जिया गया सच), **Anguish** (संभावनाओं के सामने जिम्मेदारी का बोझ), और **Authenticity**—जहाँ व्यक्ति Heidegger के ’das Man’ (भीड़ की सोच) या Sartre के **Bad Faith** (खुद से झूठ बोलना) को ठुकराता है।',
           layer1_whatIsIt:
             'In *Existentialism: A Very Short Introduction* (`2006, Chs. 1–4`), **Thomas Flynn** characterizes existentialism not as a rigid school with a single system, but as a shared philosophical revolt insisting that for human beings, **“existence precedes essence”** (`Sartre`). Rather than inheriting a pre-written human nature (`essence`) from God, cosmic Reason, or biological destiny, an individual **first exists concretely in a lived situation and shapes their identity through free choices, reflective self-questioning, and personal responsibility**, confronting **anxiety (`anguish`)** rather than hiding inside crowd conformity (`authenticity`).',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Marx & Freud on Human Nature: Alienated Species-Being vs. Unconscious Tripartite Psyche',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'कल्पना कीजिए एक मजदूर वेतन पाने के बावजूद अंदर से खाली और थका महसूस करता है। **Karl Marx** बाहर कारखाने की तरफ देखते हैं: इंसान स्वभाव से रचनात्मक और मिलजुलकर काम करने वाला प्राणी (**Species-being**) है, लेकिन जब उससे उसके काम की मिल्कियत और खुशी छिन जाती है, तो वह **Alienation** का शिकार हो जाता है। वहीं **Sigmund Freud** इंसान के मन के भीतर देखते हैं: हमारे सचेत दिमाग के नीचे दबी इच्छाएँ (**Id**), यथार्थ से तालमेल (**Ego**) और अंदर बैठा नैतिक पहरेदार (**Superego**) लगातार आपस में खींचतान करते रहते हैं।',
+          simpleDeepHi:
+            'Stevenson, Haberman & Wright (2012, Chs. 9–10) दोनों ’masters of suspicion’ की तुलना करते हैं: Marx के **historical materialism** में आर्थिक संबंध चेतना तय करते हैं और पूँजीवाद चार तरह का alienation (product, process, species-being और दूसरों से अलगाव) लाता है। इसके उलट, Freud का **psychic determinism** दिखाता है कि हमारे चुनाव पूरी तरह तार्किक नहीं बल्कि अक्सर unconscious instincts और दबे हुए बचपन के तनावों से चलते हैं।',
           layer1_whatIsIt:
             'In *Twelve Theories of Human Nature* (`2012, Chs. 9–10`), **Stevenson, Haberman & Wright** examine two monumental “masters of suspicion” who challenge naive rationalism and existential freedom from opposite angles. **Karl Marx (`Ch. 9`)** grounds human nature in **material social labor (`historical materialism`)**: humans are naturally creative, communal producers (**species-being / `Gattungswesen`**), yet capitalism fractures this essence through **alienation (`Entfremdung`)**. **Sigmund Freud (`Ch. 10`)** locates human nature beneath conscious awareness in **instinctual unconscious drives (`Eros/libido` and `Thanatos/aggression`)** governed by the dynamic conflict of **id, ego, and superego**.',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Darwinian Naturalism & The Clash with Existentialist Humanism',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Charles Darwin के सिद्धांत ने यह पुरानी सोच तोड़ दी कि इंसान किसी खास ब्रह्मांडीय योजना के तहत बाकी जीवों से बिल्कुल अलग बनाया गया है। इसके बजाय, *Homo sapiens* भी **Natural Selection** के जरिए दूसरे primates से धीरे-धीरे विकसित हुआ एक जैविक प्राणी है। इसका मतलब है कि हमारे अंदर की सहयोग करने या संगीत गाने की भावनाएँ भी लाखों सालों के जीवन-संघर्ष और evolution से जुड़ी हैं, न कि किसी आसमानी script से।',
+          simpleDeepHi:
+            'Stevenson et al. (2012, Ch. 12) दिखाते हैं कि Darwinian naturalism (heritable variation, scarcity और differential survival) इंसान और जानवर के बीच की दीवार गिराकर kin और reciprocal altruism की जैविक व्याख्या करता है। लेकिन यह एक जरूरी फर्क भी सिखाता है: विकास की प्रक्रिया में क्या कारगर है (descriptive fitness), इसका मतलब यह नहीं कि नैतिक रूप से वही सही है (’ought’)—इसलिए Social Darwinism एक भारी भूल है।',
           layer1_whatIsIt:
             'In **Chapter 12 of *Twelve Theories of Human Nature* (`2012`)**, **Stevenson, Haberman & Wright** trace how **Charles Darwin’s evolutionary theory** permanently dethroned human exceptionalism: *Homo sapiens* is not a special creation crafted in a cosmic image, but a **biological organism descended with modification from earlier primates through natural selection (`variation, inheritance, differential reproductive success`)**. This raises Unit 1’s deepest metaphysical collision: if human emotions, morality, and purpose evolved merely as **adaptive survival-and-reproduction tools**, can **existential freedom and transcendent meaning** be anything more than evolutionary illusions?',
           layer2_whyItMattersAndAnalogy:
@@ -212,6 +232,8 @@ const suite: CourseStudySuite = {
         'Examines the empirical and humanistic turn from repairing mental illness to cultivating optimal human flourishing: **Martin Seligman & Mihaly Csikszentmihalyi’s (2000)** founding manifesto of positive psychology and *flow*, **Carl Rogers’s (1961)** person-centered account of unconditional positive regard and congruence, and **Abraham Maslow’s (1968)** hierarchy of D-needs vs. B-values, peak experiences, and self-actualization.',
       simpleIntro:
         'For decades, psychology mostly studied what goes wrong in the human mind—anxiety, trauma, and illness. What happens when we flip the question and ask what makes ordinary people flourish? This unit introduces positive psychology and humanistic thinkers who study human strengths at their best. You will meet Martin Seligman and Mihaly Csikszentmihalyi’s idea of flow—getting so absorbed in painting, coding, or playing music that time disappears—alongside Carl Rogers on feeling genuinely accepted and Abraham Maslow on moving from basic survival needs toward self-actualization, or becoming your fullest self.',
+      simpleIntroHi:
+        'दशकों तक psychology ने ज्यादातर यही पढ़ा कि इंसान के मन में क्या गड़बड़ होती है—चिंता, सदमा और बीमारी। लेकिन अगर हम सवाल पलट दें और पूछें कि आम इंसान पूरी तरह खिलता और खुशहाल (flourish) कैसे होता है? यह unit positive psychology और humanistic विचारकों से मिलवाती है जो इंसान की सबसे अच्छी ताकतों का अध्ययन करते हैं। यहाँ आप Martin Seligman और Mihaly Csikszentmihalyi के flow के विचार से मिलेंगे—जैसे painting, coding या संगीत में इतना डूब जाना कि वक्त का पता ही न चले—और साथ ही Carl Rogers (बिना शर्त अपनापन) तथा Abraham Maslow (बुनियादी जरूरतों से आगे बढ़कर self-actualization यानी अपने सबसे पूरे रूप तक पहुँचने) को समझेंगे।',
       readingGuides: [
         {
           citation: 'Seligman & Csikszentmihalyi (2000), Rogers (1961), & Maslow (1968) — Positive & Humanistic Psychology',
@@ -219,6 +241,10 @@ const suite: CourseStudySuite = {
             'Instead of only fixing mental illness, these psychologists study what makes life deeply satisfying. Think of losing yourself in a sport or creative hobby—that effortless absorption is flow. Rogers adds that we grow best when others accept us warmly without conditions, while Maslow shows that once food and safety are secure, we naturally seek truth, creativity, and growth.',
           deepInsight:
             'These texts bridge empirical well-being science and humanistic phenomenology. Seligman and Csikszentmihalyi’s three pillars—positive subjective experience, individual traits, and civic institutions—reorient psychology toward flourishing. Rogers’s congruence and unconditional positive regard, paired with Maslow’s distinction between deficiency-needs and growth-oriented Being-values, reframe self-actualization as an ongoing normative trajectory rather than a static trait.',
+          simpleTakeawayHi:
+            'सिर्फ मानसिक बीमारी ठीक करने के बजाय ये मनोवैज्ञानिक पूछते हैं कि जीवन को गहरा संतोष क्या देता है। सोचिए जब आप किसी खेल या रचनात्मक काम में पूरी तरह खो जाते हैं—वह सहज तल्लीनता ही flow है। Rogers जोड़ते हैं कि हम तब सबसे बेहतर बढ़ते हैं जब दूसरे हमें बिना किसी शर्त के अपनाते हैं, जबकि Maslow दिखाते हैं कि रोटी और सुरक्षा पक्की होने के बाद हम स्वाभाविक रूप से सच, सुंदरता और विकास की तलाश करते हैं।',
+          deepInsightHi:
+            'ये पाठ empirical well-being science और humanistic phenomenology को जोड़ते हैं। Seligman और Csikszentmihalyi के तीन स्तंभ—positive subjective experience, individual traits और civic institutions—मनोविज्ञान को flourishing की ओर मोड़ते हैं। Rogers की congruence व unconditional positive regard, और Maslow का deficiency-needs तथा growth-oriented Being-values के बीच फर्क, self-actualization को एक स्थिर गुण के बजाय एक निरंतर नैतिक यात्रा के रूप में पेश करते हैं।',
         },
       ],
       concepts: [
@@ -226,6 +252,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Seligman & Csikszentmihalyi (2000): Positive Psychology’s Three Pillars & Flow',
           tier: 'Basic',
+          simpleBasicsHi:
+            'द्वितीय विश्व युद्ध के बाद psychology लगभग सिर्फ मानसिक रोग ठीक करने (−8 से 0 तक लाने) का विज्ञान बन गई थी। Martin Seligman और Mihaly Csikszentmihalyi (2000) ने **Positive Psychology** शुरू की ताकि यह समझा जाए कि इंसान 0 से +8 तक, यानी खुशहाली और खिलने की ओर कैसे जाता है। इसमें **Flow** एक खास अवस्था है: जब किसी काम की चुनौती और आपका कौशल (high challenge × high skill) बिल्कुल बराबरी पर हों, तो आप उसमें इतने मगन हो जाते हैं कि वक्त और आत्म-सचेतनता दोनों गायब हो जाते हैं।',
+          simpleDeepHi:
+            'Seligman & Csikszentmihalyi (2000, pp. 33–45) Positive Psychology को तीन स्तरों पर टिकाते हैं: (1) Subjective level (अतीत का संतोष, भविष्य की उम्मीद और वर्तमान का flow/खुशी), (2) Individual level (साहस, करुणा, रचनात्मकता जैसे सद्गुण), और (3) Group/Civic level (जिम्मेदारी और सहिष्णुता बढ़ाने वाली संस्थाएँ), ताकि इंसान केवल रोगमुक्त न हो बल्कि सार्थक जीवन जी सके।',
           layer1_whatIsIt:
             'In their landmark *American Psychologist* introduction (*“Positive Psychology: An Introduction”*, `2000, 55: 33–45`), **Martin E. P. Seligman and Mihaly Csikszentmihalyi** argue that post-WWII psychology became almost exclusively a **“victimology” and pathology-repair science**, focusing on trauma and mental disorders while neglecting what makes normal life worth living. **Positive Psychology** redirects rigorous empirical inquiry toward **human strengths, virtues, optimal experience (*flow*), resilience, and flourishing institutions**—without denying human suffering.',
           layer2_whyItMattersAndAnalogy:
@@ -243,6 +273,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Carl Rogers (1961): Unconditional Positive Regard, Congruence & the Fully Functioning Person',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'सोचिए एक पौधा अंधेरे कमरे में रोशनी की एक पतली दरार की तरफ टेढ़ा होकर बढ़ रहा है; लेकिन खुले आसमान, अच्छी मिट्टी और पानी मिलते ही वह सीधा और मजबूत उगता है। Carl Rogers (1961) कहते हैं कि हर इंसान में बढ़ने की स्वाभाविक ताकत (**Actualizing Tendency**) होती है, जो माता-पिता या समाज की शर्तों (**Conditions of Worth**: ’अच्छे बच्चे तभी कहलाओगे जब ऐसा करोगे’) से दब जाती है। जब हमें सच्चाई (**Congruence**), गहरी समझ (**Empathy**) और बिना शर्त अपनापन (**Unconditional Positive Regard**) मिलता है, तो हम फिर अपने भीतर की आवाज से जुड़कर निखरते हैं।',
+          simpleDeepHi:
+            'Rogers (1961) के अनुसार बाहरी अपेक्षाओं को अंदर बैठा लेने से हमारे असली अनुभव और हमारी आत्म-छवि (self-concept) में दरार (**Incongruence**) आ जाती है। सुरक्षित माहौल मिलने पर व्यक्ति बाहरी दिखावे के बजाय अपने **Organismic Valuing Process** पर भरोसा करना सीखता है और एक **Fully Functioning Person** बनता है—जो अनुभव के लिए खुला रहता है और हर पल में ताजगी से जीता है।',
           layer1_whatIsIt:
             'In *On Becoming a Person* (`1961`), humanistic psychologist **Carl R. Rogers** argues that every human being carries an innate **actualizing tendency**—a directional urge to grow, differentiate, and fulfill potential—and an internal compass called the **organismic valuing process**. Psychological misery arises when parents or society impose **conditions of worth** (*“We love you only when you suppress anger and obey”*), forcing the child to distrust their own lived experience in favor of an artificial facade. Healing requires **unconditional positive regard (`unconditional acceptance`)**, **empathic understanding**, and **congruence (`genuineness`)**, allowing one to become a **fully functioning person**.',
           layer2_whyItMattersAndAnalogy:
@@ -260,6 +294,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Abraham Maslow (1968): Hierarchy of Needs, D-Needs vs. B-Values & Self-Actualization',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'भूख लगने पर रोटी खाना एक कमी को पूरा करना है (**Deficiency Needs / D-needs**)—पेट भरते ही वह चाहत खत्म हो जाती है। लेकिन किसी राग को सुनना या ज्ञान की खोज में डूबना किसी दर्द को मिटाने के लिए नहीं, बल्कि खुद बढ़ने और आनंद लेने के लिए होता है (**Growth / B-Motivation**)। Abraham Maslow (1968) कहते हैं कि जब भोजन, सुरक्षा, प्यार और सम्मान की बुनियादी जरूरतें पूरी हो जाती हैं, तब इंसान **Self-Actualization** की ओर बढ़ता है जहाँ सच, सुंदरता और पूर्णता (**B-Values**) उसे प्रेरित करते हैं।',
+          simpleDeepHi:
+            'Maslow (1968) D-cognition (दूसरों को अपनी कमी पूरी करने का साधन मानकर देखना) और B-cognition (किसी चीज़ या व्यक्ति को बिना स्वार्थ के उसके पूरे रूप में देखना, जैसे **Peak Experiences** में) का फर्क बताते हैं। वे **Jonah Complex** की भी बात करते हैं—अपनी ही महानतम संभावनाओं से डरकर छोटा बने रहने की आदत, जिसे पार करना विकास के लिए जरूरी है।',
           layer1_whatIsIt:
             'In *Toward a Psychology of Being* (`1968`), **Abraham H. Maslow** complements Freud’s study of neurosis with a psychology of **higher human potentials (`“the farther reaches of human nature”`)**. Maslow organizes motivation along a **hierarchy of needs** rising from **deficiency needs (`D-needs`: physiological, safety, belongingness/love, esteem)** to **growth/Being motivation (`B-needs` / self-actualization)**—where individuals pursue **Being-values (`B-values`: truth, beauty, wholeness, justice, aliveness)** and occasionally experience **peak experiences** of non-egocentric awe and unity.',
           layer2_whyItMattersAndAnalogy:
@@ -361,6 +399,8 @@ const suite: CourseStudySuite = {
         'Explores how philosophical fiction embodies the quest for meaning rather than merely theorizing it: **Richard Bach’s (1970) *Jonathan Livingston Seagull*** on transcending utilitarian flock conformity through disciplined mastery and compassionate teaching, and **Hermann Hesse’s (1951) *Siddhartha*** on journeying through orthodoxy, asceticism, the Buddha’s *saṅgha*, and worldly *saṃsāra* to attain non-dual wholeness by Vasudeva’s timeless river.',
       simpleIntro:
         'Sometimes a story teaches us more about life’s meaning than a dense philosophical essay. Have you ever felt pressured to follow the crowd just to fit in, when a quiet voice inside urged you to explore further? This unit reads two classic novels about breaking out of narrow routines. In Richard Bach’s Jonathan Livingston Seagull, a bird refuses to fly merely for scraps of food and discovers joy in mastering flight itself. In Hermann Hesse’s Siddhartha, a young seeker tries every path—wealth, strict fasting, and famous teachers—before learning wisdom by listening to a river.',
+      simpleIntroHi:
+        'कभी-कभी एक कहानी हमें जीवन के अर्थ के बारे में किसी भारी दार्शनिक निबंध से कहीं ज्यादा सिखा देती है। क्या आपने कभी भीड़ के साथ चलने का दबाव महसूस किया है, जबकि अंदर से कोई शांत आवाज आपको कुछ और खोजने के लिए कह रही थी? यह unit दो क्लासिक उपन्यासों को पढ़ती है जो संकीर्ण रूटीन से बाहर निकलने की कहानी कहते हैं। Richard Bach के Jonathan Livingston Seagull में एक पक्षी सिर्फ भोजन के टुकड़ों के लिए उड़ने से इनकार करता है और खुद उड़ान की कला में महारत हासिल करने का आनंद खोजता है। वहीं Hermann Hesse के Siddhartha में एक युवा खोजी हर रास्ता—दौलत, कठोर तप और मशहूर गुरु—आजमाने के बाद एक नदी की आवाज सुनकर ज्ञान पाता है।',
       readingGuides: [
         {
           citation: 'Bach (1970) & Hesse (1951) — Jonathan Livingston Seagull & Siddhartha',
@@ -368,6 +408,10 @@ const suite: CourseStudySuite = {
             'Both stories follow outsiders who refuse to settle for ordinary expectations. Jonathan the seagull learns to fly for sheer love and excellence, then returns to teach others. Siddhartha leaves home, rejects rigid rules, tries luxury and hardship, and finally finds calm beside a ferryman’s river—discovering that wisdom comes from lived experience, not borrowing someone else’s answers.',
           deepInsight:
             'Read comparatively, Bach and Hesse contrast transcendence-through-perfection with immanent reconciliation. Jonathan’s flight allegorizes spiritual liberation beyond bodily limits, yet remains ethically fulfilled only through pedagogical return to the flock. Hesse’s Siddhartha moves beyond both asceticism and Gotama’s doctrine, embracing worldly saṃsāra (the cycle of ordinary existence) and Vasudeva’s river as symbols of timeless wholeness.',
+          simpleTakeawayHi:
+            'दोनों कहानियाँ ऐसे विद्रोहियों की हैं जो आम उम्मीदों से संतुष्ट होने से इनकार करते हैं। Jonathan नाम का समुद्री पक्षी उड़ान से सच्चे प्यार और उत्कृष्टता के लिए उड़ना सीखता है, और फिर दूसरों को सिखाने लौट आता है। Siddhartha घर छोड़ता है, सख्त नियम नकारता है, ऐशो-आराम और कष्ट दोनों देखता है, और आखिर में एक नाविक की नदी के किनारे शांति पाता है—यह समझते हुए कि ज्ञान किसी के उधार दिए जवाबों से नहीं बल्कि खुद जीए हुए अनुभव से मिलता है।',
+          deepInsightHi:
+            'तुलनात्मक रूप से पढ़ें तो Bach और Hesse उत्कृष्टता के जरिए पार जाने (transcendence-through-perfection) और सांसारिक मेल (immanent reconciliation) का फर्क दिखाते हैं। Jonathan की उड़ान शारीरिक सीमाओं से परे आध्यात्मिक मुक्ति का प्रतीक है, जो नैतिक रूप से तभी पूरी होती है जब वह झुंड को सिखाने लौटता है। Hesse का Siddhartha तपस्या और खुद गौतम बुद्ध की शिक्षाओं से भी आगे बढ़कर साधारण संसार (saṃsāra) और Vasudeva की नदी को समय से परे समग्रता के प्रतीक रूप में गले लगाता है।',
         },
       ],
       concepts: [
@@ -375,6 +419,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Richard Bach (1970): Jonathan Livingston Seagull — Flight as Spiritual Freedom & Return',
           tier: 'Basic',
+          simpleBasicsHi:
+            'आमतौर पर समुद्री पक्षियों का झुंड (**Breakfast Flock**) सिर्फ मछली के टुकड़े बटोरने के लिए उड़ता है—जैसे इंसान सिर्फ नौकरी और गुजारे के लिए जीए। लेकिन **Jonathan Livingston Seagull** (Richard Bach, 1970) मानता है कि उड़ान का मकसद सिर्फ पेट भरना नहीं, बल्कि खुद आजादी और पूर्णता का आनंद लेना है। समाज से निकाले जाने के बावजूद वह अभ्यास करता है, गुरु Chiang से अपनी सीमाएँ तोड़ना सीखता है, और अंत में सिर्फ स्वर्ग में रहने के बजाय अपने पुराने झुंड को प्यार और आजादी सिखाने वापस लौटता है।',
+          simpleDeepHi:
+            'Bach (1970) का तीन हिस्सों वाला सफर दिखाता है कि सच्ची आध्यात्मिक आजादी बिना अनुशासन के नहीं मिलती और न ही वह अहंकारी पलायन है। Jonathan पहले ’Breakfast Flock’ की उपयोगितावादी सोच (conformity) तोड़ता है, फिर Chiang से सीखता है कि असली सीमा शरीर की नहीं बल्कि विचारों की है, और तीसरे हिस्से में Fletcher को सिखाते हुए स्पष्ट करता है कि किसी गुरु की मूर्तिपूजा करने के बजाय हर किसी को अपनी भीतरी स्वतंत्रता खुद देखनी है।',
           layer1_whatIsIt:
             'In **Richard Bach’s (1970)** novella *Jonathan Livingston Seagull*, the metaphor of **flying** reifies the human quest for **spiritual freedom and self-transcendence**. While the ordinary **Breakfast Flock** flies solely to scavenge fish-scraps around fishing boats (`utilitarian survival`), Jonathan lives to master **flight for its own perfection and joy**. Exiled as an Outcast by the Elder Council for violating flock tradition, Jonathan pushes past physical limits into higher planes of consciousness under Sullivan and Elder Chiang—only to discover that **true freedom culminates not in aloof escape, but in returning to teach rebellious outcasts on Earth**. ',
           layer2_whyItMattersAndAnalogy:
@@ -392,6 +440,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Hermann Hesse (1951): Siddhartha — Beyond Orthodoxy, Asceticism, Gotama & Worldly Saṃsāra',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Hermann Hesse के उपन्यास *Siddhartha* (1951) में एक बात बार-बार चमकती है: जीवन का सच किसी दूसरे के उधार दिए उपदेशों से नहीं मिल सकता—चाहे वे वैदिक अनुष्ठान हों, जंगल की कठोर तपस्या हो, या खुद भगवान बुद्ध की वाणी! Siddhartha पूरी विनम्रता से गौतम बुद्ध के सामने झुकता है, लेकिन उनका शिष्य बनने से इनकार कर देता है क्योंकि उसे अपना रास्ता खुद चलकर देखना है। इसलिए वह सांसारिक दुनिया (**Saṃsāra**) में उतरता है, प्रेम (Kamala), धन और अपने बेटे के वियोग के दर्द से गुजरकर परिपक्व होता है।',
+          simpleDeepHi:
+            'Hesse (1951) Siddhartha की यात्रा को एक द्वंद्वात्मक चक्र (dialectical spiral) में रचते हैं: Brahmin घर की रस्मों से लेकर Samana तपस्वियों के अहंकार-त्याग तक हर रास्ता अधूरा निकलता है, और बुद्ध का सिद्धांत भी दूसरे के अनुभव पर आधारित होने से सीधा बोध नहीं बन पाता। Saṃsāra में गिरकर, लोभ-मोह और बेटे के प्रति असहाय दुख को झेलकर ही Siddhartha का आध्यात्मिक अभिमान टूटता है और वह जीवन की पूरी वास्तविकता को समझ पाता है।',
           layer1_whatIsIt:
             'In **Hermann Hesse’s (1951)** philosophical novel *Siddhartha*, meaning cannot be inherited secondhand—not from **Vedic Brahmin rituals**, not from **extreme *śramaṇa* (`Samana`) self-mortification**, and **not even from the enlightened doctrine of Gotama the Buddha himself**. Siddhartha must walk a **full existential circle**: leaving spiritual asceticism to plunge directly into **worldly *saṃsāra*** (`wealth under Kamaswami, erotic love with Kamala, gambling, and paternal heartbreak over his rebellious son`) before experiencing the collapse of ego that prepares him for direct realization.',
           layer2_whyItMattersAndAnalogy:
@@ -409,6 +461,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Vasudeva’s River, Timeless Wholeness & Comparative Literary Freedom (Bach vs. Hesse)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'उपन्यास के अंत में Siddhartha एक नाविक **Vasudeva** के पास नदी किनारे रहता है, जो बोलने से ज्यादा ध्यान से सुनना सिखाता है। नदी को सुनते हुए Siddhartha समझता है कि समय एक भ्रम है—नदी एक साथ स्रोत पर भी है, पहाड़ों में भी है और समुद्र में भी। उसी तरह इंसान के बचपन, जवानी, भूलों और ज्ञान के सारे पल एक ही अनंत वर्तमान (**Om**) में मौजूद हैं, और किसी एक शब्द या सिद्धांत के बजाय पूरी दुनिया से प्यार करना ही असली ज्ञान है।',
+          simpleDeepHi:
+            'Vasudeva की pedagogy शांत उपस्थिति (receptive listening) की है, जो अहंकार और दर्द दोनों को बिना फैसले के बहने देती है। यहाँ **Bach (1970)** और **Hesse (1951)** के बीच सुंदर फर्क दिखता है: जहाँ Jonathan की यात्रा ऊपर की ओर सीमाओं से पार जाने (vertical mastery) और फिर वापस लौटने की है, वहीं Siddhartha की यात्रा वृत्ताकार (circular immanence) है जहाँ Saṃsāra और Nirvāṇa एक ही नदी की अलग लहरें बन जाते हैं।',
           layer1_whatIsIt:
             'The philosophical culmination of **Hesse’s *Siddhartha* (`1951`)** unfolds beside a ferryman’s river with **Vasudeva**, who teaches by **listening** rather than preaching. Through Vasudeva and the river, Siddhartha realizes that **time is an illusion**: every moment—youth, age, sin, wisdom, *saṃsāra*, and *nirvāṇa*—coexists simultaneously inside the **eternal sound `Om` (`Perfection`)**. Placing **Hesse’s immanent river** beside **Bach’s transcendent flight (`1970`)** reveals Unit 3’s twin literary paradigms of meaning: **vertical mastery that returns in love (`Jonathan`)** versus **circular reconciliation that embraces every stone and wave of existence (`Siddhartha`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -512,6 +568,8 @@ const suite: CourseStudySuite = {
         'Moves beyond existential will, psychological self-improvement, and literary seeking into **non-dual awareness and radical inner silence**: **J. Krishnamurti’s (1969, Chs. 1–2)** deconstruction of conditioned thought, authority, and the observer–observed split; **D. T. Suzuki & C. G. Jung’s (1948, Chs. 2, 6, 7)** exposition of Zen existence, *kōan*, and *satori* in dialogue with depth psychology; and **Erich Fromm’s (1957, Chs. 4–6)** synthesis of humanistic psychoanalysis and Zen derepression.',
       simpleIntro:
         'Why does our mind keep chattering even when nothing is wrong, constantly comparing today with yesterday or worrying about tomorrow? This final unit turns to spiritual traditions that trace unhappiness to our restless habit of clinging to labels and ego. J. Krishnamurti asks us to drop second-hand beliefs and look directly at how our own thoughts create division. Then D. T. Suzuki, C. G. Jung, and Erich Fromm explore Zen Buddhism—an approach to awakening through direct presence rather than abstract theory—asking how modern psychology and Eastern meditation can work together to heal human alienation.',
+      simpleIntroHi:
+        'जब बाहर सब कुछ ठीक हो, तब भी हमारा मन लगातार बड़बड़ाता क्यों रहता है—कभी कल से तुलना करता है तो कभी आने वाले कल की चिंता? यह आखिरी unit उन आध्यात्मिक परंपराओं की ओर मुड़ती है जो दुख की जड़ लेबल्स और अहंकार (ego) से चिपके रहने की हमारी बेचैन आदत में देखती हैं। J. Krishnamurti हमसे उधार की मान्यताओं को छोड़कर सीधे यह देखने को कहते हैं कि हमारे अपने विचार कैसे बंटवारा पैदा करते हैं। फिर D. T. Suzuki, C. G. Jung और Erich Fromm Zen Buddhism की पड़ताल करते हैं—जो किताबों के बजाय सीधी मौजूदगी से जागने का रास्ता है—और पूछते हैं कि आधुनिक मनोविज्ञान और पूर्वी ध्यान मिलकर इंसान के अलगाव को कैसे भर सकते हैं।',
       readingGuides: [
         {
           citation: 'Krishnamurti (1969), Fromm (1957), & Suzuki & Jung (1948) — Freedom, Psychoanalysis, and Zen',
@@ -519,6 +577,10 @@ const suite: CourseStudySuite = {
             'When you stop trying to control every feeling and simply watch your thoughts without judging, something shifts. Krishnamurti points out that the thinker and the worry are not two separate things. Meanwhile, Suzuki, Jung, and Fromm show that Zen Buddhism aims at the same deep goal as therapy: freeing us from hidden fears so we can feel genuinely alive.',
           deepInsight:
             'This unit stages an East–West dialogue on ego-dissolution and psychological health. Krishnamurti’s claim that “the observer is the observed” deconstructs introspective dualism. Suzuki presents satori (sudden awakening) and kōan practice (paradoxical riddles that exhaust conceptual intellect) as non-discursive breakthroughs, while Jung and Fromm reinterpret Zen awakening as radical derepression—dissolving narcissistic defense mechanisms into direct, unmediated relatedness.',
+          simpleTakeawayHi:
+            'जब आप हर भावना को काबू में करने की कोशिश छोड़कर बिना कोई अच्छा-बुरा ठप्पा लगाए अपने विचारों को बस देखते हैं, तो भीतर कुछ बदलता है। Krishnamurti बताते हैं कि सोचने वाला और उसकी चिंता दो अलग चीज़ें नहीं हैं। वहीं Suzuki, Jung और Fromm दिखाते हैं कि Zen Buddhism और गहरी थेरेपी का एक ही मकसद है: हमें भीतर के छिपे डरों से आज़ाद करना ताकि हम सचमुच जीवंत महसूस कर सकें।',
+          deepInsightHi:
+            'यह unit अहंकार के विसर्जन (ego-dissolution) और मानसिक स्वास्थ्य पर पूर्व-पश्चिम संवाद रचती है। Krishnamurti का कथन कि ’the observer is the observed’ भीतर झाँकने वाले द्वैत (introspective dualism) को तोड़ता है। Suzuki satori (अचानक जागृति) और kōan अभ्यास (ऐसे विरोधाभासी सवाल जो तार्किक बुद्धि को थका दें) को गैर-वैचारिक छलांग के रूप में रखते हैं, जबकि Jung और Fromm Zen जागृति को गहरे derepression के रूप में समझते हैं जो रक्षात्मक अहंकार को पिघलाकर दुनिया से सीधा जुड़ाव रचती है।',
         },
       ],
       concepts: [
@@ -526,6 +588,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'J. Krishnamurti (1969, Chs. 1–2): Freedom from the Known & “The Observer Is the Observed”',
           tier: 'Basic',
+          simpleBasicsHi:
+            'तालाब की लहरों को किसी लकड़ी से पीट-पीटकर शांत करने की कोशिश करेंगे तो नई लहरें ही पैदा होंगी! **J. Krishnamurti** (*Freedom from the Known*, 1969) कहते हैं कि मन की शांति किसी गुरु, विधि या किताब से नहीं खरीदी जा सकती, क्योंकि हमारा मन पुरानी यादों, डरों और उधार की बातों (**The Known**) में कैद रहता है। जब आप अपने गुस्से से लड़ते हैं, तो ’मैं’ (**The Observer**) और ’मेरा गुस्सा’ (**The Observed**) एक ही मन के दो हिस्से होते हैं; जिस पल आप बिना कुछ बदले बस गौर से देखते हैं, यह टकराव शांत हो जाता है।',
+          simpleDeepHi:
+            'Krishnamurti (1969, Chs. 1–2) व्यावहारिक कौशल (जैसे भाषा या विज्ञान सीखना) और मनोवैज्ञानिक कंडीशनिंग (**the known**) में फर्क करते हैं। वे हर तरह की आध्यात्मिक सत्ता (spiritual authority) को नकारते हैं और **’The observer is the observed’** का सूत्र देते हैं: जब भीतर कोई अलग नियंत्रक (censor/ego) नहीं बचता, तो विचारों की पकड़ के बिना **Choiceless Awareness** और सहज मौन प्रकट होता है।',
           layer1_whatIsIt:
             'In *Freedom from the Known* (`1969, Chs. 1–2`), **Jiddu Krishnamurti** delivers a razor-sharp challenge to every tradition, guru, method, and ideology: **human suffering persists because our minds live trapped inside “the known”—accumulated psychological memory, cultural conditioning, fear, and secondhand beliefs**. True freedom and silence cannot be manufactured by meditation techniques or willpower, because **the seeker (`“the observer” / ego`) trying to quiet the mind is itself part of the conditioned thought-stream (`“the observer is the observed”`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -543,6 +609,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'D. T. Suzuki & C. G. Jung (1948, Chs. 2, 6, 7): Zen Existence, Satori, Kōan & East–West Dialogue',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'ठंडे झरने के पानी का स्वाद H₂O के पचास पन्नों के केमिकल फॉर्मूले से नहीं, बल्कि एक घूँट पीने से समझ आता है। **D. T. Suzuki** (1948) बताते हैं कि **Zen** कोई किताबी दर्शन या आँख मूँदकर बैठने की जड़ता नहीं, बल्कि जीवन की वास्तविकता (**Tathatā / Suchness**) को सीधे, बिना शब्दों के महसूस करना है। **Kōan** जैसी पहेलियाँ (’एक हाथ से ताली की आवाज क्या है?’) हमारी हर चीज़ को तराजू में तौलने वाली बुद्धि को थका देती हैं, ताकि अचानक एक नई दृष्टि (**Satori**) खुल सके।',
+          simpleDeepHi:
+            'Suzuki & Jung (1948, Chs. 2, 6, 7) दिखाते हैं कि Zen द्वैतवादी तर्क (dualistic intellect) के पार जाकर रोजमर्रा की जिंदगी—चाय पीने या चलने—को ही जागृत बनाता है। **C. G. Jung** अपनी भूमिका में Satori की तुलना मनोविज्ञान के ’individuation’ (अचेतन से चेतन के मिलन) से करते हैं, साथ ही पश्चिमी लोगों को आगाह भी करते हैं कि वे अपनी जड़ें छोड़े बिना सतही रूप से Zen की नकल न करें।',
           layer1_whatIsIt:
             'In *An Introduction to Zen Buddhism* (`1948, Chs. 2, 6, 7`), **D. T. Suzuki**—framed by **C. G. Jung’s** celebrated psychological foreword—presents **Zen** not as a speculative philosophy, moralistic religion, or quietistic trance, but as **direct, non-conceptual penetration into living reality (`suchness / tathatā`)**. Through paradoxical **kōans** that exhaust dualistic intellect, Zen triggers **satori**—a sudden intuitive awakening that transforms ordinary daily existence (`chopping wood, carrying water`) without escaping the world.',
           layer2_whyItMattersAndAnalogy:
@@ -560,6 +630,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Erich Fromm (1957, Chs. 4–6): Psychoanalysis & Zen Buddhism — Radical Derepression & Well-Being',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'मान लीजिए आप हरे रंग के चश्मे से एक कमरा देख रहे हैं। पारंपरिक Freud की थेरेपी आपके चश्मे की थोड़ी धूल साफ कर देती है ताकि आप फर्नीचर से न टकराएँ—यानी आप ’normal’ समाज में काम करने लायक हो जाएँ। लेकिन **Erich Fromm** (1957) और **Zen** पूछते हैं कि पूरा चश्मा ही क्यों न उतार दिया जाए! भाषा और सामाजिक वर्जनाओं का यह **Social Filter** हमारी गहरी मानवीय भावनाओं को दबा देता है; असली मानसिक स्वास्थ्य (**Well-Being**) सिर्फ बीमार न होने में नहीं, बल्कि बिना डरे पूरी तरह जागृत होकर प्रेम करने और जीने में है।',
+          simpleDeepHi:
+            'Fromm (1957, Chs. 4–6) आधुनिक समाज की ’pathology of normalcy’ उजागर करते हैं जहाँ लोग अंदर से अकेले होते हुए भी बाहर से फिट दिखते हैं। वे दिखाते हैं कि Humanistic Psychoanalysis और Zen दोनों **Radical Derepression** की ओर ले जाते हैं—जहाँ सामाजिक फ़िल्टर के पार जाकर अचेतन को चेतन में लाया जाता है और विषय-वस्तु (subject-object) की दीवार गिरने से वास्तविक आत्म-बोध जन्म लेता है।',
           layer1_whatIsIt:
             'In *Psychoanalysis and Zen Buddhism* (`1957, Chs. 4–6`), psychoanalyst and humanist philosopher **Erich Fromm** asks how Western depth psychology and Eastern Zen illuminate the same human predicament: **why do modern people feel deeply alienated even while appearing “normal”?** Fromm argues that **Freud’s classical psychoanalysis** aimed modestly at freeing neurotic symptoms so patients could adjust to society (`making the repressed conscious partially`), whereas **Fromm’s humanistic psychoanalysis** and **Zen Buddhism** share a far deeper goal: **overcoming ego-alienation through total derepression—awaking from social illusions to direct, loving unity with reality**.',
           layer2_whyItMattersAndAnalogy:

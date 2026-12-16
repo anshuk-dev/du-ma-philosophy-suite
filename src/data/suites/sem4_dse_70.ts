@@ -10,6 +10,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'When someone feels overwhelmed by grief, burnout, moral guilt, or a sudden crisis of meaning, we usually assume the answer lies in medicine or clinical psychotherapy. Yet what if much human suffering isn’t a broken brain chemical at all, but a tangled philosophy of life—conflicting values, unexamined assumptions, or feeling lost about what truly matters? Philosophical Counselling explores how open, thoughtful dialogue with a trained philosopher helps people untangle their own worldviews and live more clearly. Across four units, you compare Socratic questioning and rational-emotive dialogue with psychotherapy, step into Viktor Frankl’s search for meaning and existential phenomenology, draw healing wisdom from the Bhagavadgita, Jain humility, and Zen mindfulness, and prepare for ethical, supervised practice.',
+    simpleOverviewHi:
+      'जब कोई इंसान दुख, काम के burnout, moral guilt, या जिंदगी में अचानक आए meaning crisis से टूटने लगता है, तो हम अक्सर मान लेते हैं कि इसका हल सिर्फ दवाई या clinical psychotherapy में है। लेकिन क्या हो अगर हमारी बहुत-सी बेचैनी किसी खराब brain chemical की वजह से नहीं, बल्कि जिंदगी को देखने के उलझे हुए नजरिए—आपस में टकराते values या यह न समझ पाने कि सच में क्या मायने रखता है—की वजह से हो? Philosophical Counselling यही दिखाता है कि एक trained philosopher के साथ खुली और गहरी बातचीत कैसे लोगों को अपने worldview को सुलझाने और साफ ढंग से जीने में मदद करती है। चारों units में आप Socratic questioning और rational-emotive dialogue की तुलना psychotherapy से करते हैं, Viktor Frankl की will to meaning और existential phenomenology को समझते हैं, Bhagavadgītā, Jain humility और Zen mindfulness से सीख लेते हैं, और ethical, supervised practice के लिए तैयार होते हैं।',
     whatIsIt:
       'Philosophical Counselling asks a deceptively radical question: what if much of human distress—grief, moral paralysis, dread, alienation, burnout, or crisis of identity—is not a broken brain mechanism or an unconscious clinical pathology, but a crisis of worldview, meaning, and unexamined assumptions? Instead of diagnosing symptoms against psychiatric manuals, the philosophical counsellor sits with the client as a reflective co-inquirer. Drawing upon Socratic dialogue, rational-emotive philosophy, existential phenomenology, and Asian contemplative wisdom traditions (the Bhagavadgītā, Jainism, Zen Buddhism, Taoism, and Vipassanā), this course trains you both conceptually and clinically—culminating in a supervised one-month internship in a psychiatric clinic, hospital, or mental-health centre.',
     whyItMatters:
@@ -63,12 +65,18 @@ const suite: CourseStudySuite = {
         'Unit 1 establishes the identity, historical emergence, methods, and professional boundaries of philosophical counselling. Through Shlomit C. Schuster (1991) and Ran Lahav (2013), we learn how philosophical practice approaches human distress as a question of worldview, values, and self-transformation rather than clinical symptom-management. Through Leonard Nelson (1949) and Albert Ellis (2002), we examine two rigorous dialogical engines—Socratic regressive abstraction and Rational Emotive Behavior Therapy (REBT). Finally, Lou Marinoff (1998) and Jon Mills (2001) stage the central disciplinary debate: where does philosophical counselling stop, and how does it relate to psychotherapy?',
       simpleIntro:
         'Imagine sitting down with a counsellor—not to get a medical diagnosis, but to unpack a knotted life dilemma like, "Should I quit a safe job that feels meaningless?" Philosophical counselling treats distress not as a symptom to medicate away, but as an invitation to examine how you see the world. In this unit, you learn what sets philosophical dialogue apart from clinical therapy: using Socratic questioning to uncover hidden assumptions (regressive abstraction) alongside Albert Ellis’s technique of challenging rigid "must" and "should" beliefs, while debating thinkers like Lou Marinoff and Jon Mills over where philosophy ends and psychotherapy begins.',
+      simpleIntroHi:
+        'मान लीजिए आप किसी counsellor के सामने बैठे हैं—कोई medical diagnosis लेने नहीं, बल्कि जिंदगी की एक उलझी गांठ खोलने, जैसे "क्या मुझे एक सुरक्षित लेकिन बेमतलब लगने वाली नौकरी छोड़ देनी चाहिए?" Philosophical counselling बेचैनी को दवाई से दबाने वाला symptom नहीं मानती, बल्कि इसे अपने दुनिया देखने के तरीके को जांचने का मौका मानती है। इस unit में आप समझते हैं कि philosophical dialogue, clinical therapy से अलग कैसे है: यहां Leonard Nelson के regressive abstraction वाले Socratic सवालों और Albert Ellis की rigid "must" व "should" वाली सोच को चुनौती देने वाली technique का इस्तेमाल होता है, साथ ही Lou Marinoff और Jon Mills के बीच इस बहस पर भी बात होती है कि philosophy कहां खत्म होती है और psychotherapy कहां शुरू होती है।',
       readingGuides: [],
       concepts: [
         {
           id: 'u1_c1',
           name: 'Philosophical Counselling as Worldview Interpretation & Self-Transformation',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Philosophical counselling एक मिल-जुलकर की जाने वाली, non-diagnostic बातचीत है, जिसमें एक trained philosopher, client को उन छिपे हुए assumptions, values और पूरे "worldview" को समझने में मदद करता है जो उसकी परेशानी की जड़ में हैं। मान लीजिए आप किसी अनजान शहर में एक पुराने और गलत map के सहारे गाड़ी चला रहे हैं—mechanic आपकी गाड़ी का engine तो ठीक कर सकता है, लेकिन जब तक आप अपना map नहीं जांचेंगे और सुधारेंगे, आप बार-बार बंद गली में ही फंसेंगे। सीधी भाषा में, यह तरीका client को "मानसिक रोगी" नहीं, बल्कि एक सोचने-समझने वाला और meaning तलाशने वाला इंसान मानता है।',
+          simpleDeepHi:
+            'Shlomit C. Schuster (1991) ने Gerd Achenbach के German Philosophische Praxis movement से जुड़ते हुए बताया कि यह एक खुला और non-standardized संवाद है, जहां कोई तय diagnostic checklist नहीं होती। वहीं Ran Lahav दिखाते हैं कि असली मकसद सिर्फ quick self-help tips देना नहीं, बल्कि worldview interpretation के जरिए गहरा self-transformation लाना है। इस तरह counsellor client की अपनी सोच की बनावट को आईना दिखाकर उसे आजाद फैसला लेने लायक बनाता है।',
           layer1_whatIsIt:
             'Philosophical counselling is a collaborative, non-diagnostic dialogue in which a trained philosopher helps a client examine the hidden assumptions, values, concepts, and overarching “worldview” shaping their life struggles. Rather than treating the client as a patient suffering from a mental illness, it treats the client as a rational, meaning-seeking agent whose everyday predicament reflects philosophical puzzles about freedom, responsibility, justice, or flourishing.',
           layer2_whyItMattersAndAnalogy:
@@ -88,6 +96,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Socratic Regressive Abstraction & Rational-Emotive Philosophical Disputation',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'इस unit के दो सबसे तेज व्यावहारिक औजार Leonard Nelson के Neo-Socratic Method (1949) और Albert Ellis की Rational Emotive Behavior Therapy (REBT, 2002) से आते हैं। मान लीजिए कोई गुस्से में कह रहा है, "मेरे colleague की आलोचना साबित करती है कि मैं बिल्कुल बेकार हूं!"—अगर आप सिर्फ उसे शांत कर दें तो अंदर छिपा गलत नियम बना रहेगा। Socratic dialogue एक पुरातत्वविद् की तरह ऊपर की धूल हटाकर उस छिपे हुए नियम को सामने लाता है, और Ellis दिखाते हैं कि हमारा दुख घटना (A) से नहीं, बल्कि हमारे irrational "must" और "should" वाले beliefs (B) से पैदा होता है।',
+          simpleDeepHi:
+            'Kant और Jakob Friedrich Fries से प्रभावित Leonard Nelson का Regressive Method of Abstraction ऊपर से कोई परिभाषा थोपने के बजाय, client के किसी ठोस रोजमर्रा के फैसले (concrete judgment) से पीछे की ओर जाकर उसमें छिपे autonomous universal principle को सामने लाता है। दूसरी तरफ Ellis का A → B → C मॉडल दिखाता है कि Activating event (A) और emotional Consequence (C) के बीच जो irrational Beliefs (B) बैठे हैं, उन्हें philosophical disputation (D) से चुनौती देकर बदला जा सकता है। दोनों ही तरीके client को बिना किसी अंधी आस्था के खुद सोचना सिखाते हैं।',
           layer1_whatIsIt:
             'Two of the sharpest practical tools in Unit 1 come from Leonard Nelson’s Neo-Socratic Method (1949) and Albert Ellis’s Rational Emotive Behavior Therapy (REBT, 2002). Nelson shows how a facilitator guides interlocutors backward from concrete life-judgments to the unexamined universal principles hidden inside them. Ellis shows how emotional misery stems not directly from external events, but from absolutistic, irrational beliefs (“musts” and “shoulds”) that can be philosophically disputed.',
           layer2_whyItMattersAndAnalogy:
@@ -107,6 +119,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Demarcation vs. Eclectic Integration: Marinoff and Mills on Psychotherapy',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'आखिर philosophical counselling कहां खत्म होती है और clinical psychotherapy कहां से शुरू होती है? इसे एक उदाहरण से समझिए: अगर किसी घर में बाढ़ आ गई हो और अंदर कोई बेहोश पड़ा हो, तो आप वहां खड़े होकर कमरे के design पर बहस नहीं करेंगे, बल्कि पहले emergency medical help बुलाएंगे; लेकिन मरीज के संभलने के बाद घर में रहने लायक व्यवस्था भी जरूरी है। इसी तरह सवाल यह है कि कौन-सी समस्याएं बातचीत से सुलझ सकती हैं और किनमें medical या psychiatric मदद जरूरी है।',
+          simpleDeepHi:
+            'Lou Marinoff (1998) एक सख्त Boundary Demarcation खींचते हैं कि philosophical counselling सिर्फ होशोहवास में मौजूद, reality-oriented clients की non-medical "problems in living" (जैसे ethical dilemmas, meaninglessness या bereavement) के लिए है, न कि organic brain disease, गंभीर psychosis या acute psychiatric संकट के लिए। इसके उलट Jon Mills (2001) तर्क देते हैं कि philosophical counselling खुद ही एक तरह की philosophically rich, eclectic psychotherapy है जो गहरी बातचीत से मनोवैज्ञानिक बदलाव लाती है। इस बहस से practitioner को अपनी सीमा और सहयोग की जरूरत साफ समझ आती है।',
           layer1_whatIsIt:
             'Where does philosophical counselling end and clinical psychotherapy begin? Lou Marinoff (1998) draws a strict boundary specifying “what philosophical counseling can’t do”—excluding acute psychiatric pathology, neurochemical disorders, and crisis psychiatry from philosophical practice. By contrast, Jon Mills (2001) argues that philosophical counselling *is* a form of psychotherapy and advocates an eclectic, philosophically grounded clinical integration.',
           layer2_whyItMattersAndAnalogy:
@@ -210,12 +226,18 @@ const suite: CourseStudySuite = {
         'Unit 2 shifts from analytical dialogue to lived existence and first-person phenomenology. Beginning with C. D. Miller’s exposition of Viktor Frankl’s logotherapy (2004), we examine the “will to meaning” and noögenic suffering. Kevin A. Aho (2019) draws on Heideggerian phenomenology to show how depression and anxiety distort bodily-world attunement (affectivity) rather than merely altering internal brain chemistry. Dan Zahavi (2007) challenges purely linguistic “narrative” models of therapy by defending a minimal, pre-reflective self. Finally, Emmy van Deurzen (2014) synthesizes phenomenology and existentialism into Structural Existential Analysis (SEA) across four lived dimensions.',
       simpleIntro:
         'Why do people sometimes feel hollow and directionless even when nothing seems "medically wrong"? Viktor Frankl called this "noogenic distress"—an ache of the spirit when life feels stripped of purpose! Instead of treating emotions as mere private glitches inside the head, existential and phenomenological thinkers look at our whole lived world: how moods color everything we notice, why stories alone can’t capture raw lived experience, and how Emmy van Deurzen’s four-part map (physical, social, personal, and spiritual worlds) helps clients see where their everyday conflicts actually sit.',
+      simpleIntroHi:
+        'कभी-कभी इंसान को अंदर से खालीपन और बिना दिशा के भटकने का अहसास क्यों होता है, जबकि बाहर से और medically सब कुछ ठीक लगता है? Viktor Frankl ने इसे "noogenic distress" कहा—यानी आत्मा की वह बेचैनी जब जिंदगी में कोई purpose न दिखे। भावनाओं को सिर्फ दिमाग के अंदर बंद निजी गड़बड़ी मानने के बजाय, existential और phenomenological thinkers हमारी पूरी जीती-जागती दुनिया को देखते हैं: कैसे हमारे moods हर चीज का रंग बदल देते हैं, क्यों सिर्फ कहानियां हमारे पूरे lived experience को नहीं पकड़ पातीं, और कैसे Emmy van Deurzen का चार हिस्सों वाला नक्शा (physical, social, personal और spiritual worlds) यह दिखाता है कि हमारी रोज की उलझन असल में कहां बैठी है।',
       readingGuides: [],
       concepts: [
         {
           id: 'u2_c1',
           name: 'Logotherapy, the Will to Meaning, and Noögenic Distress',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Viktor Frankl द्वारा विकसित और C. D. Miller (2004) द्वारा समझाई गई Logotherapy (यूनानी शब्द logos से, यानी "meaning के जरिए इलाज") मानती है कि इंसान की सबसे बड़ी प्रेरणा Freud वाला pleasure या Adler वाली power नहीं, बल्कि will to meaning है। मान लीजिए एक पर्वतारोही के पास सबसे बढ़िया जूते, पूरा oxygen और मजबूत शरीर है, लेकिन अचानक उसे याद ही न रहे कि वह पहाड़ की चोटी पर क्यों चढ़ रहा है—तो उसके जूते बदलने से वह आगे नहीं बढ़ेगा, उसे मकसद वापस चाहिए। जब मकसद की यह खोज रुक जाती है, तो इंसान existential vacuum यानी बोरियत और खालीपन में गिर जाता है, जिसे Frankl noögenic distress कहते हैं।',
+          simpleDeepHi:
+            'Logotherapy तीन बुनियादी स्तंभों पर टिकी है: Freedom of will (हम अपनी जैविक इच्छाओं के गुलाम नहीं हैं, हालात के प्रति अपना रुख खुद चुन सकते हैं), Will to meaning (अहं से परे values की तलाश), और Meaning of life (मुश्किल से मुश्किल हालात में भी अर्थ संभव है)। इंसान तीन तरह के values से meaning पाता है: Creative (कुछ रचकर), Experiential (किसी को प्यार करके या प्रकृति/कला को महसूस करके), और Attitudinal (अपरिहार्य दुख के सामने साहस दिखाकर)। इसके खास तरीके Paradoxical Intention और Dereflection हैं, जो जरूरत से ज्यादा चिंता (hyper-intention) को तोड़कर स्वाभाविक संतुलन वापस लाते हैं।',
           layer1_whatIsIt:
             'Developed by Viktor Frankl and interpreted by C. D. Miller (2004), logotherapy (“healing through meaning,” from Greek *logos*) proposes that human beings are primarily motivated not by pleasure (Freud) or power (Adler), but by the *will to meaning*. When that quest is frustrated, people fall into an *existential vacuum*—experiencing emptiness, boredom, and *noögenic neuroses* rooted in conscience and value conflicts.',
           layer2_whyItMattersAndAnalogy:
@@ -235,6 +257,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Phenomenology of Affectivity & Pre-Reflective Limits of Narrative Selfhood',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Kevin A. Aho (2019) बताते हैं कि गहरी उदासी या existential anxiety जैसे moods सिर्फ खोपड़ी के अंदर कैद निजी अहसास नहीं होते, बल्कि वे पूरे माहौल को बदलने वाले world-disclosing atmospheres (Befindlichkeit / Stimmung) हैं। मान लीजिए आप कमरे में गहरे, खुरच लगे काले चश्मे पहनकर आते हैं—तो आपको "साधारण चीजें + मन में अलग उदासी" नहीं दिखती, बल्कि पूरा कमरा ही धुंधला और बोझिल लगता है। इसके साथ ही Dan Zahavi (2007) जोड़ते हैं कि हम अपनी जिंदगी की जो कहानियां (Narrative Self) सुनाते हैं, उनसे पहले भी एक बुनियादी "यह मेरा अनुभव है" वाला अहसास (minimal experiential self या mineness) मौजूद रहता है।',
+          simpleDeepHi:
+            'Heidegger के Being and Time और Husserlian phenomenology (जैसे De Monticelli, 2018) के सहारे Aho साफ फर्क करते हैं कि पल भर की intentional emotions (जैसे कुत्ते से डर लगना) और गहरे moods (Stimmung, जैसे melancholia) अलग हैं—mood हमारे पूरे world-horizon और समय के अनुभव को सिकोड़ देता है। वहीं Zahavi दिखाते हैं कि Narrative Self की भी सीमाएं हैं, क्योंकि कोई भी कहानी बिना उस pre-reflective minimal self के नहीं बन सकती जो हर अनुभव को खुद जीता है। Counselling में इसका मतलब है कि सिर्फ client की कहानी बदलना काफी नहीं, उसके embodied mood और मूल अनुभव को भी सुनना होगा।',
           layer1_whatIsIt:
             'Kevin A. Aho (2019) argues that moods and affective disorders (like severe depression or existential anxiety) are not private internal sensations trapped inside a skull; they are world-disclosing atmospheres (*Befindlichkeit* / *Stimmung*) that alter how the entire world shows up. Complementing this, Dan Zahavi (2007) argues that before we ever tell life-stories about ourselves, there is a basic, pre-reflective first-personal experiential self (“ipseity”) that narrative therapy cannot replace.',
           layer2_whyItMattersAndAnalogy:
@@ -254,6 +280,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Structural Existential Analysis (SEA) and the Four Dimensions of Existence',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Emmy van Deurzen (2014) द्वारा तैयार Structural Existential Analysis (SEA) एक सटीक phenomenological तरीका है, जिसमें counsellor छिपे हुए unconscious रोग ढूंढने या label चिपकाने के बजाय पहले अपने पूर्वाग्रहों को एक तरफ रखता है (epochē)। मान लीजिए किसी हड्डी के डॉक्टर के पास जाएं और वह सिर्फ आपका बायां टखना देखे, लेकिन आपकी रीढ़, जूते, घर की सीढ़ियां और नौकरी की भागदौड़ को अनदेखा कर दे तो इलाज अधूरा रहेगा। SEA इसी अधूरेपन से बचाकर client की पूरी जिंदगी को चार आपस में जुड़े existential dimensions के 360-degree नक्शे पर देखता है।',
+          simpleDeepHi:
+            'Husserl के phenomenological reduction (epochē) और Binswanger के existential Daseinsanalyse (cf. Ghaemi, 2001) का पालन करते हुए SEA जल्दबाजी में व्याख्या करने के बजाय अनुभव का सटीक वर्णन (description) करता है। ये चार दुनियाएं हैं: Umwelt (physical और जैविक दुनिया), Mitwelt (सामाजिक और रिश्तों की दुनिया), Eigenwelt (निजी, मनोवैज्ञानिक और अपने साथ की दुनिया), और Überwelt (values, नैतिकता और आध्यात्मिक विश्वासों की दुनिया)। इन चारों में मौजूद जीवन के स्वाभाविक विरोधाभासों (existential paradoxes) को समझकर client ज्यादा ईमानदारी से जीना सीखता है।',
           layer1_whatIsIt:
             'Formulated by Emmy van Deurzen (2014), Structural Existential Analysis (SEA) is a rigorous phenomenological method for counselling psychology and philosophical practice. Rather than diagnosing hidden unconscious complexes or classifying disorders, SEA suspends bias (*epochē*) and maps a client’s lived world across four interconnected existential dimensions—physical, social, personal, and spiritual—uncovering the unavoidable paradoxes of human choice.',
           layer2_whyItMattersAndAnalogy:
@@ -357,12 +387,18 @@ const suite: CourseStudySuite = {
         'Unit 3 brings classical Indian and East Asian philosophical traditions into direct conversation with contemporary counselling. Through Swami Gambhirananda’s translation of Śaṅkarācārya’s Bhagavadgītā commentary (1997) alongside Devarakonda’s research (2021, 2024, 2025), we explore the Gītā as a dialogical counselling space cultivating samatā (equanimity) and the sthitaprajña ideal. Jeffery D. Long (2010) introduces Jain philosophy—anekāntavāda, syādvāda, and ethical self-discipline—as remedies for dogmatism and emotional violence. Finally, Fromm, Suzuki & De Martino (1960) stage a landmark encounter between Zen Buddhism and psychoanalysis, complemented by Krishnamurti’s choiceless awareness, Vipassanā mindfulness, and Taoist non-coercion.',
       simpleIntro:
         'Long before modern clinics existed, Indian and East Asian philosophies worked directly as medicine for restless minds. Picture Arjuna freezing in panic on a battlefield—and Krishna using calm dialogue in the Bhagavadgita to teach steady action without obsessive fear of results (niskama karma) and balanced composure (samata). Alongside the Gita, you will explore Jainism’s gift for epistemic humility—recognizing that truth has many sides (anekantavada) so we stop fighting rigidly—and Zen and Vipassana awareness, which quiet anxious chatter by returning attention to the living present moment.',
+      simpleIntroHi:
+        'आधुनिक clinics बनने से बहुत पहले से ही भारतीय और पूर्वी एशियाई दर्शन बेचैन मन के लिए सीधी दवा की तरह काम करते रहे हैं। सोचिए कि Arjuna युद्ध के मैदान में घबराकर जड़ हो जाते हैं—और Kṛṣṇa Bhagavadgītā में शांत बातचीत के जरिए उन्हें फल की अंधी चिंता छोड़कर काम करना (niṣkāma karma) और मन का संतुलन (samatā) सिखाते हैं। Gītā के साथ-साथ आप Jainism की बौद्धिक विनम्रता (anekāntavāda) को समझेंगे कि सच के कई पहलू होते हैं ताकि हम जिद छोड़कर शांत रह सकें, और Zen व Vipassanā awareness को जानेंगे जो ध्यान को सीधे इस जीवित वर्तमान पल में लाकर चिंताओं के शोर को शांत करते हैं।',
       readingGuides: [],
       concepts: [
         {
           id: 'u3_c1',
           name: 'The Bhagavadgītā as Dialogical Space: Samatā, Niṣkāma Karma & Sthitaprajña',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Śaṅkarācārya की Advaita व्याख्या (Gambhirananda, 1997) और आधुनिक भारतीय philosophical practice (Devarakonda, 2024; Devarakonda & Goutham, 2025) में Bhagavadgītā को सिर्फ एक धार्मिक ग्रंथ नहीं, बल्कि philosophical counselling का एक आदर्श संवाद माना गया है। सोचिए किसी emergency surgeon की तरह, जो मरीज को बचाने से ज्यादा नतीजे की गारंटी के डर से कांपने लगे—जितना वह फल की चिंता करेगा, उसके हाथ उतने ही डगमगाएंगे। जब Arjuna गहरे दुख और भ्रम (viṣāda और moha) में फंस जाते हैं, तब Kṛṣṇa उन पर हुक्म नहीं चलाते, बल्कि बातचीत का एक सुरक्षित दायरा खोलते हैं ताकि वह खुद अपनी स्पष्टता वापस पा सकें।',
+          simpleDeepHi:
+            'Gītā के पहले दो अध्यायों में Arjuna के कांपते शरीर और उलझी हुई पहचान से संकट की शुरुआत होती है, जिसे Kṛṣṇa एक dialogical space बनाकर सुलझाते हैं। इस प्रक्रिया के मुख्य चरण हैं: पहले फल की आसक्ति छोड़कर काम करना यानी niṣkāma karma (जिससे मन साफ होता है, citta-śuddhi), फिर सुख-दुख या जीत-हार में संतुलन यानी samatā, और अंत में sthitaprajña (स्थिर बुद्धि वाला व्यक्ति) बनना। खास बात यह है कि अंत में Kṛṣṇa Arjuna की आजादी छीनते नहीं, बल्कि कहते हैं "यथेच्छसि तथा कुरु"—यानी पूरी समझ के बाद खुद अपना फैसला चुनो।',
           layer1_whatIsIt:
             'Read through Śaṅkarācārya’s Advaita commentary (Gambhirananda, 1997) and contemporary Indian philosophical practice (Devarakonda, 2024; Devarakonda & Goutham, 2025), the Bhagavadgītā is not merely a scripture but an archetypal philosophical counselling dialogue. Confronted by Arjuna’s acute grief, panic, and moral paralysis (*viṣāda*), Kṛṣṇa guides him from emotional collapse toward *samatā* (equanimity) and the steadiness of wisdom (*sthitaprajña*).',
           layer2_whyItMattersAndAnalogy:
@@ -382,6 +418,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Jain Epistemic Humility (Anekāntavāda & Syādvāda) and Triratna Self-Regulation',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Jeffery D. Long (2010) के अनुसार, Jain philosophy मानती है कि सच्चाई बहुत जटिल और कई पहलुओं वाली है (anekānta—यानी "एकतरफा नहीं")। अंधों और हाथी की मशहूर कहानी की तरह—जहां कोई पैर को खंभा तो कोई सूंड को रस्सी बताकर लड़ता है—हमारे ज्यादातर आपसी झगड़े और अंदरूनी perfectionism इसी वजह से होते हैं कि हम एक अधूरे सच को पूरा सच मान बैठते हैं। इसलिए हर मानवीय राय सिर्फ एक आंशिक नजरिया (naya) होती है और उसे विनम्र शर्त के साथ (syādvāda) कहा जाना चाहिए; साथ ही Triratna (सही नजरिया, सही ज्ञान, सही आचरण) मन को संभालने में मदद करते हैं।',
+          simpleDeepHi:
+            'Anekāntavāda की दार्शनिक नींव यह है कि वास्तविकता (sat) में एक साथ स्थायित्व (dhrauvya), उत्पत्ति (utpāda) और विनाश (vyaya) तीनों होते हैं, इसलिए कोई एक दृष्टिकोण उसे पूरा नहीं बांध सकता (Long, 2010)। Nayavāda आंशिक नजरियों की पहचान करता है और Syādvāda में "syāt" का मतलब अनिश्चित "शायद" नहीं, बल्कि "एक खास संदर्भ या दृष्टि से" होता है—जो बातचीत से कट्टरता खत्म करता है। Counselling में इसे Ahiṃsā (विचार और वाणी में अहिंसा) और Aparigraha (न विचारों से, न चीजों से अंधा चिपकाव) के साथ जोड़कर अहंकार और आत्म-आलोचना को कम किया जाता है।',
           layer1_whatIsIt:
             'As presented by Jeffery D. Long (2010), Jain philosophy regards reality as infinitely complex and multifaceted (*anekānta*—“not one-sided”). Every human judgment captures only a partial perspective (*naya*), and therefore must be articulated conditionally (*syādvāda*). Paired with the Three Jewels (*Triratna*—right worldview, right knowledge, right conduct) and *ahiṃsā* (non-violence in thought, speech, and deed), Jainism offers philosophical counselling a potent cure for intellectual dogmatism and relational hostility.',
           layer2_whyItMattersAndAnalogy:
@@ -401,6 +441,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Zen Buddhism, Humanistic Psychoanalysis, Krishnamurti & Vipassanā Awareness',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Erich Fromm, D. T. Suzuki और Richard De Martino की किताब Zen Buddhism and Psychoanalysis (1960) पूर्व और पश्चिम के बीच एक अनोखा पुल बनाती है। सोचिए किसी तालाब की लहरों को चप्पू से पीट-पीटकर शांत करने की कोशिश करना—जितना जोर लगाएंगे, पानी उतना ही उछलेगा; ठीक वैसे ही जब हमारा घबराया हुआ ego अपनी घबराहट से लड़ता है, तो चिंता और बढ़ जाती है। Suzuki जहां satori (सोच के द्वंद्व से परे सीधी समझ) को समझाते हैं, वहीं Fromm मनोविश्लेषण को दबे हुए मन को आजाद करके अलगाव मिटाने का रास्ता बताते हैं, और Krishnamurti व Vipassanā बिना किसी चुनाव या विरोध के वर्तमान पल को देखने की कला सिखाते हैं।',
+          simpleDeepHi:
+            'Suzuki (1960) के अनुसार मानवीय दुख (duḥkha) की जड़ दुनिया को "मैं" (subject) और "बाहरी वस्तु" (object) में बांटकर पकड़ने या डरने में है; koan और zazen से तर्क की दीवार टूटती है और satori यानी बिना विभाजन की सीधी अनुभूति होती है। Fromm इसे de-repression और alienation से उबरने की प्रक्रिया से जोड़ते हैं। वहीं J. Krishnamurti की choiceless awareness (जहां "observer ही observed है") और Vipassanā में शरीर की संवेदनाओं के बदलाव (anicca) को बिना प्रतिक्रिया के देखना सिखाता है कि मानसिक प्रतिक्रियाशीलता को जड़ से कैसे शांत किया जाए।',
           layer1_whatIsIt:
             'In *Zen Buddhism and Psychoanalysis* (1960), Erich Fromm, D. T. Suzuki, and Richard De Martino stage an extraordinary East–West dialogue: can Western depth psychology and Zen awakening converge? Suzuki illuminates *satori*—non-dual insight transcending the grasping ego—while Fromm reframes psychoanalysis as overcoming existential alienation by making the unconscious conscious. Alongside J. Krishnamurti’s “choiceless awareness” (1954), *Vipassanā* insight into impermanence, and Taoist effortless harmony (*wu-wei*), these resources target the root of neurotic suffering: egoistic dualism and compulsive mental control.',
           layer2_whyItMattersAndAnalogy:
@@ -506,12 +550,18 @@ const suite: CourseStudySuite = {
         'Unit 4 moves from philosophical reflection into live clinical immersion and ethical accountability. Built around a mandatory 1-month internship in a psychiatric clinic, hospital, or mental-health centre, it trains students to keep rigorous field notes, engage in clinical supervision, compose a reflective report, and demonstrate philosophical counselling dialogue skills (Socratic, REBT, existential, and mindfulness-based). To anchor safe real-world practice, we integrate the clinical-demarcation debates of Thomas Szasz (1960), Brendan Kelly et al. (2010), and Devarakonda, Baniwal & Garg (2023).',
       simpleIntro:
         'Talking about wisdom in a classroom feels very different from sitting across from a real person in distress! This hands-on unit bridges philosophical reflection with ethical real-world practice through supervised clinical observation, field notes, and dialogue practice. You will learn the structured phases and listening micro-skills of a counselling conversation—asking open questions without lecturing—while mastering a vital ethical boundary: knowing when a philosopher can help untangle meaning, and when Thomas Szasz’s debates aside, genuine clinical risk demands immediate referral to licensed medical or mental-health professionals.',
+      simpleIntroHi:
+        'कक्षा में दर्शन की बातें करना और सचमुच किसी गहरी तकलीफ में बैठे इंसान के सामने बैठना—दोनों बिल्कुल अलग अनुभव हैं। यह व्यावहारिक unit किताबों की समझ को असली जिंदगी की ethical practice से जोड़ती है, जहां आप supervised clinical observation, field notes और dialogue practice सीखते हैं। आप एक counselling conversation के तय चरणों और ध्यान से सुनने के micro-skills—बिना भाषण दिए खुले सवाल पूछना—सीखेंगे, और साथ ही एक बेहद जरूरी नैतिक सीमा को भी पहचानेंगे: कब एक philosopher अर्थ की गुत्थी सुलझाने में मदद कर सकता है, और कब Thomas Szasz की बहसों से परे, असली clinical खतरे के समय तुरंत licensed medical या mental-health विशेषज्ञ के पास भेजना जरूरी होता है।',
       readingGuides: [],
       concepts: [
         {
           id: 'u4_c1',
           name: 'Clinical Internship, Field Notes, Supervision, and Reflective Practice',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Unit 4 के practicum में किसी psychiatric clinic, hospital या mental-health centre में एक महीने की internship करनी होती है, जिसमें चार जरूरी काम शामिल हैं: व्यवस्थित field notes लिखना, लगातार supervision में रहना, एक reflective report तैयार करना, और एक live counselling dialogue दिखाना। बिना clinic गए किताबों से counselling सीखना वैसा ही है जैसे blackboard पर तैरना सीखना—असली पानी में उतरने पर जब सामने कोई व्यक्ति गहरी उदासी में चुप बैठा हो या टूट रहा हो, तो अनुभव बिल्कुल अलग होता है। इस internship का मकसद छात्रों को वास्तविक मानवीय संकटों से रूबरू कराना और सुरक्षित ढंग से सीखना है।',
+          simpleDeepHi:
+            'अच्छे field notes की सबसे बड़ी शर्त यह है कि intern को तथ्यात्मक विवरण (verbatim/descriptive observation—क्या कहा गया, हाव-भाव, माहौल) को अपनी दार्शनिक व्याख्या (conceptual reflection—क्या यह existential vacuum है या cognitive absolutism) से बिल्कुल अलग रखना होता है, और client की गोपनीयता (confidentiality) का सख्ती से पालन करना होता है। Supervision एक सुरक्षा कवच का काम करता है ताकि छात्र अपनी सीमा से बाहर जाकर कोई नुकसान न करें। अंत में reflective report और dialogue demo इस पूरे अनुभव को सिद्धांत और नैतिक जिम्मेदारी से जोड़ते हैं।',
           layer1_whatIsIt:
             'Unit 4’s practicum requires a one-month internship in a psychiatric clinic, hospital, or mental-health centre, supported by four concrete artifacts: structured **field notes**, ongoing **supervision**, a **reflective report**, and a live **counselling dialogue demonstration**. Its aim is to confront students firsthand with acute human realities—depression, suicidality, fear, and identity crises—so philosophical theories are tested against embodied clinical responsibility.',
           layer2_whyItMattersAndAnalogy:
@@ -531,6 +581,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Demonstrating Philosophical Counselling Dialogue: Structured Phases & Micro-Skills',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Tutorial गतिविधियों और Unit 4 के dialogue demonstration में आप सीखते हैं कि एक असली philosophical counselling session कैसे चलाया जाए—वह भी बिन मांगे सलाह दिए या Kant और Śaṅkara पर लंबा भाषण झाड़े बिना। एक अच्छा practitioner उस jazz musician की तरह होता है जो सारे सुरों के नियम गहराई से जानता है, लेकिन सामने वाले के हिसाब से धुन चुनता है—अगर कोई गहरे शोक में है और आप उस पर जबरदस्ती REBT की worksheet थोप दें तो सुर बेसुरा हो जाएगा। इसके बजाय बातचीत चार साफ चरणों में धीरे-धीरे आगे बढ़ती है।',
+          simpleDeepHi:
+            'इन चार चरणों की शुरुआत Phase 1 (Reflective Listening & Bracketing) से होती है, जहां van Deurzen के epochē के साथ बिना जल्दी सुधारने या label लगाए client की बात को आईने की तरह दोहराया जाता है। Phase 2 (Conceptual & Worldview Mapping) में छिपे विरोधाभासों या existential tensions की पहचान की जाती है। Phase 3 में जरूरत के मुताबिक सही दार्शनिक तरीका (जैसे Nelson, Ellis, Frankl या Gītā संवाद) लगाया जाता है, और Phase 4 में client खुद अपने लिए एक स्वतंत्र और स्पष्ट निष्कर्ष (autonomous synthesis) तक पहुंचता है।',
           layer1_whatIsIt:
             'Tutorial activities and Unit 4’s dialogue demonstration train you to conduct an actual philosophical counselling session. Rather than giving unsolicited advice or lecturing on Kant and Śaṅkara, the counsellor moves skillfully through four phases: reflective listening and phenomenological clarification, surfacing hidden premises or existential tensions, applying a well-matched philosophical method, and co-articulating autonomous client insights.',
           layer2_whyItMattersAndAnalogy:
@@ -550,6 +604,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Differential Boundaries, Szasz’s Critique, and Ethical Triage in Mental Health',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Psychiatrists के साथ काम करते हुए एक बड़ा सवाल खड़ा होता है: क्या मानसिक विकार सच में शारीरिक बीमारियों जैसे medical diseases हैं, या वे नैतिक और अस्तित्व से जुड़े "problems in living" हैं? इसे एक उदाहरण से समझिए: मान लीजिए दो लोग काम पर न जा पाने की हालत में आते हैं—एक अपने दफ्तर में किसी गंभीर ethical dilemma (whistleblower दुविधा) से जूझ रहा है, जबकि दूसरा ऐसी आवाजें सुन रहा है जो उसे खुद को नुकसान पहुंचाने को कह रही हैं। पहले व्यक्ति को सिर्फ नींद की गोलियां देना उसकी असली दुविधा को दबा देगा, जबकि दूसरे व्यक्ति को तुरंत medical और psychiatric मदद चाहिए।',
+          simpleDeepHi:
+            'Thomas Szasz (1960) ने आधुनिक psychiatry को चुनौती देते हुए कहा था कि असली बीमारी के लिए शरीर में कोई ठोस organic lesion होना जरूरी है, इसलिए बिना शारीरिक घाव वाली मानसिक परेशानियों को "बीमारी" कहना एक myth है जिसका इस्तेमाल सामाजिक रूप से अलग लोगों को नियंत्रित करने के लिए होता है। पचास साल बाद Kelly et al. (2010) समझाते हैं कि हमें Szasz की व्यक्तिगत आजादी बचाने वाली चेतावनी को तो याद रखना चाहिए, लेकिन उनकी "सिर्फ lesion ही बीमारी है" वाली जिद को छोड़ना होगा। इसलिए ethical triage का नियम साफ है: acute suicidality, psychosis या गंभीर खतरे की स्थिति में तुरंत medical विशेषज्ञ को refer करना अनिवार्य है।',
           layer1_whatIsIt:
             'Working alongside psychiatrists forces a fundamental question: are mental disorders real medical diseases, or moral and existential “problems in living”? Thomas Szasz (1960) provoked modern psychiatry by calling mental illness a “myth” used to medicalize social deviance. Fifty years later, Kelly et al. (2010) evaluate what survives of Szasz’s warning alongside the undeniable realities of severe psychiatric disability—guiding ethical triage between philosophical counselling and clinical psychiatry.',
           layer2_whyItMattersAndAnalogy:

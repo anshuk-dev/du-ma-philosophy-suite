@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Textbook biology often sounds deceptively tidy: random mutations happen, natural selection picks the fittest traits, DNA acts like computer code, and life marches upward toward clever humans. This course takes you inside the lively arguments where biologists and philosophers challenge that neat picture! In Unit 1, Stephen Jay Gould, Richard Lewontin, Ron Amundson, and Elliott Sober ask when adaptation stories go too far, and what role developmental limits and sheer chance (drift) play. Unit 2 replaces myths of evolutionary "progress" with Gould’s statistical trends and Gilbert Gottlieb’s dynamic development. Unit 3 asks whether calling DNA "information" is just a handy metaphor—and whether living things are really ecosystems of microbes rather than lone individuals. Finally, Unit 4 applies evolutionary thinking to human fairness, punishment, and genuine altruism.',
+    simpleOverviewHi:
+      'किताबों में पढ़ाया जाने वाला जीवविज्ञान अक्सर ज़रूरत से ज़्यादा सीधा लगता है: बेतरतीब mutations होते हैं, natural selection सबसे फिट गुण चुनता है, DNA कंप्यूटर कोड की तरह चलता है, और जीवन सीढ़ी चढ़ता हुआ चालाक इंसानों तक पहुंच जाता है। यह course आपको उन जोशीली बहसों के बीच ले जाता है जहाँ जीवविज्ञानी और दार्शनिक इस साफ-सुथरी तस्वीर को चुनौती देते हैं! Unit 1 में Stephen Jay Gould, Richard Lewontin, Ron Amundson और Elliott Sober पूछते हैं कि adaptation की कहानियां कब हद पार कर जाती हैं, और विकास की सीमाओं व शुद्ध संयोग (drift) की क्या भूमिका है। Unit 2 विकासवादी ’progress’ के मिथक को Gould के सांख्यिकीय रुझानों और Gilbert Gottlieb के गतिशील विकास से बदलता है। Unit 3 पूछता है कि क्या DNA को ’information’ कहना सिर्फ एक कामचलाऊ रूपक है — और क्या जीव अकेले होने के बजाय सूक्ष्मजीवों के पूरे पारिस्थितिकी तंत्र हैं। अंत में Unit 4 विकासवादी सोच को इंसान के न्याय, सज़ा और सच्चे परोपकार (altruism) पर लागू करता है।',
     whatIsIt:
       '**Current Issues in Philosophy of Biology (`DU DSE 59 / CBCS PHIL 417`, 4 Credits)** investigates the sharpest conceptual, methodological, and explanatory controversies confronting contemporary evolutionary and developmental biology. Moving beyond textbook neo-Darwinian slogans, the course interrogates four interlocking questions: *(1)* Can every biological trait be explained as an optimal **direct adaptation**, or must **developmental constraints** and **genetic drift** share explanatory space (`Gould & Lewontin 1979`, `Amundson 1998`, `Sober 2005`)? *(2)* Does macroevolution exhibit genuine **progress**, or merely operational **directionality** driven by boundary asymmetries alongside **probabilistic epigenesis** in development (`Gould 1998`, `Gottlieb 2007`)? *(3)* Is **"biological information"** a literal causal property inside DNA or a useful **fiction** (`Levy 2011`), and do **developmental systems** (`Griffiths 2002`) and **symbiotic holobionts** (`Gilbert, Sapp & Tauber 2012`) dissolve classical genetic determinism and organismal individuality? *(4)* Finally, how do **neural norm-enforcement circuits** (`Buckholtz & Marois 2012`) and the distinction between **evolutionary and psychological altruism** (`Wilson 1998`) illuminate human cooperation and moral agency without collapsing ethics into crude genetic reductionism?',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines three central challenges to naive selectionism in evolutionary theory: whether organic traits are invariably direct adaptations (`Gould & Lewontin 1979`), how developmental constraints differ fundamentally from adaptationist constraints (`Amundson 1998`), and whether pure genetic drift can seriously rival natural selection as an explanation for complex adaptive traits (`Sober 2005`).',
       simpleIntro:
         'Look at a T. rex’s tiny front arms, or ask why your chin sticks out—is every single bump on a body necessarily an ingenious survival tool sculpted by natural selection? Unit 1 challenges hyper-adaptationism, the habit of inventing neat "just-so" survival stories for every trait. Gould and Lewontin’s famous 1979 paper compares quirky biological byproducts to decorative arches in a cathedral. Ron Amundson shows how developmental biology spots physical building constraints that selection cannot ignore, while Elliott Sober asks a crucial statistical question: when does random genetic drift seriously rival natural selection?',
+      simpleIntroHi:
+        'T. rex के नन्हे अगले हाथ देखिए, या पूछिए कि आपकी ठोड़ी आगे क्यों निकली है — क्या शरीर का हर उभार सचमुच natural selection द्वारा तराशा गया कोई होशियार survival tool है? Unit 1 hyper-adaptationism पर हमला करता है, यानी हर गुण के लिए ’just-so’ survival की कहानी गढ़ने की आदत। Gould और Lewontin का 1979 का मशहूर पेपर शरीर के अनचाहे उप-उत्पादों की तुलना एक गिरजाघर के सजावटी मेहराबों से करता है। Ron Amundson दिखाते हैं कि विकास की भौतिक सीमाओं को selection अनदेखा नहीं कर सकता, जबकि Elliott Sober एक बड़ा सांख्यिकीय सवाल पूछते हैं: बेतरतीब genetic drift कब natural selection को गंभीर टक्कर दे सकता है?',
       readingGuides: [
         {
           citation: 'Gould, S. J., & Lewontin, R. C. (1979) — The Spandrels of San Marco',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'In Venice’s San Marco cathedral, four arches meet a dome, leaving triangular spaces called "spandrels" painted with gorgeous art. Nobody built the cathedral just to show off those triangles—they are geometric leftovers! Gould and Lewontin argue biologists fall into a "Panglossian" trap when they assume every body part or behavior evolved directly for survival, ignoring architectural leftovers, chance, and whole-body limits.',
           deepInsight:
             'Gould and Lewontin launch a landmark methodological critique of the "adaptationist programme," accusing neo-Darwinists of atomizing organisms into discrete traits and fabricating unfalsifiable adaptive "just-so stories." Urging pluralistic evolutionary explanation, they elevate developmental constraints, architectural byproducts (spandrels), allometry, and genetic drift alongside natural selection.',
+          simpleTakeawayHi:
+            'वेनिस के San Marco गिरजाघर में चार मेहराब एक गुंबद से मिलते हैं, जिससे बीच में तिकोनी जगहें बच जाती हैं जिन्हें ’spandrels’ कहते हैं और उन पर सुंदर चित्र बने हैं। किसी ने गिरजाघर सिर्फ उन तिकोनों को सजाने के लिए नहीं बनाया था — वे बस निर्माण के बचे हुए ज्यामितीय कोने थे! Gould और Lewontin का तर्क है कि जीवविज्ञानी जब मान लेते हैं कि शरीर का हर हिस्सा या व्यवहार सीधे survival के लिए बना है, तो वे ’Panglossian’ जाल में फंस जाते हैं और बनावट के बाई-प्रोडक्ट, संयोग तथा पूरे शरीर की सीमाओं को भूल जाते हैं।',
+          deepInsightHi:
+            'Gould और Lewontin ’adaptationist programme’ की एक ऐतिहासिक methodological आलोचना करते हैं, जिसमें neo-Darwinists पर आरोप लगाया गया कि वे जीवों को अलग-अलग गुणों में तोड़ते हैं और unfalsifiable अनुकूली ’just-so stories’ गढ़ते हैं। बहुलवादी विकासवादी व्याख्या की मांग करते हुए वे natural selection के साथ-साथ विकासात्मक बाधाओं, बनावट के उप-उत्पादों (spandrels), allometry और genetic drift को बराबर का महत्व देते हैं।',
         },
         {
           citation: 'Amundson, R. (1998) — Two Concepts of Constraint (Constraint_A vs. Constraint_D)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'When adaptationists and developmental biologists talk about "constraints" in evolution, they often talk right past each other! Amundson explains why: an adaptationist asks why evolution failed to build a theoretically optimal wing (Constraint_A), whereas an embryologist asks what shapes an embryo is even physically capable of building from the inside out (Constraint_D)—like why vertebrates never grow six legs like insects.',
           deepInsight:
             'Amundson diagnoses the conceptual impasse between Neo-Darwinian adaptationism and evolutionary developmental biology (evo-devo) by distinguishing Constraint_A (restrictions on optimal adaptation relative to selective environments) from Constraint_D (internal generative restrictions on accessible ontogenetic forms). Recognizing this distinction clarifies why developmentalists view constraints as positive causal explainers of morphology rather than mere friction on selection.',
+          simpleTakeawayHi:
+            'जब adaptationists और developmental biologists विकास में ’constraints’ (बाधाओं) की बात करते हैं, तो वे अक्सर एक-दूसरे की बात अनसुनी कर देते हैं! Amundson समझाते हैं क्यों: एक adaptationist पूछता है कि विकास कोई आदर्श पंख क्यों नहीं बना पाया (Constraint_A), जबकि एक भ्रूणविज्ञानी पूछता है कि भ्रूण भीतर से कौन से आकार बना ही सकता है (Constraint_D) — जैसे रीढ़धारी जीव कीड़ों की तरह छह पैर क्यों नहीं उगाते।',
+          deepInsightHi:
+            'Amundson Neo-Darwinian adaptationism और evolutionary developmental biology (evo-devo) के बीच के वैचारिक गतिरोध को Constraint_A (चयनित वातावरण के सापेक्ष इष्टतम अनुकूलन पर रुकावटें) और Constraint_D (सुलभ विकासात्मक रूपों पर आंतरिक सृजनात्मक सीमाएं) के अंतर से साफ करते हैं। इस फर्क को समझना स्पष्ट करता है कि developmentalists बाधाओं को चयन पर महज़ रुकावट मानने के बजाय आकार के सकारात्मक कारण के रूप में क्यों देखते हैं।',
         },
         {
           citation: 'Sober, E. (2005) — Is Drift a Serious Alternative to Natural Selection?',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'Natural selection works like a loaded coin—heads (better survival) wins more often. Genetic drift is pure luck—like flipping a fair coin ten times and getting seven heads just by chance. Sober tackles a sharp puzzle: could pure luck ever build something complex like an eye? He shows why drift alone cannot assemble intricate adaptations, yet testing selection against drift remains subtle science.',
           deepInsight:
             'Sober rigorously evaluates the explanatory competition between natural selection and random genetic drift for complex adaptive traits. Formalizing likelihood comparisons and probability models, he shows that while drift serves as a legitimate null hypothesis for single-locus molecular traits, the probability of drift independently coordinating multiple interlocking parts into complex adaptation is vanishingly small—preserving selection’s explanatory indispensability for design.',
+          simpleTakeawayHi:
+            'Natural selection एक भारी सिक्के जैसा है — ज़्यादातर चित (बेहतर survival) जीतता है। Genetic drift शुद्ध किस्मत है — जैसे सही सिक्के को दस बार उछालकर संयोग से सात बार चित आ जाना। Sober एक तेज़ पहेली सुलझाते हैं: क्या सिर्फ किस्मत आंख जैसा कोई जटिल अंग बना सकती है? वे दिखाते हैं कि अकेला drift पेचीदा अनुकूलन नहीं जोड़ सकता, फिर भी selection को drift के मुकाबले परखना सूक्ष्म विज्ञान है।',
+          deepInsightHi:
+            'Sober जटिल अनुकूली गुणों के लिए natural selection और random genetic drift के बीच की व्याख्या की टक्कर का कड़ा मूल्यांकन करते हैं। Likelihood तुलनाओं और probability मॉडलों को औपचारिक रूप देकर वे दिखाते हैं कि हालांकि एकल-बिंदु आणविक गुणों के लिए drift एक वैध null hypothesis है, कई जुड़े हुए हिस्सों को एक जटिल अनुकूलन में संयोग से ढालने की संभावना न के बराबर है — जिससे डिज़ाइन की व्याख्या के लिए चयन की ज़रूरत बनी रहती है।',
         },
       ],
       concepts: [
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Gould & Lewontin (1979): The Spandrels of San Marco & Critique of the Panglossian Paradigm',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Stephen Jay Gould और Richard Lewontin (1979) **hyper-adaptationism** पर हमला करते हैं — यानी शरीर के हर छोटे हिस्से के लिए जबरन एक survival की कहानी बनाना। San Marco गिरजाघर के **spandrels** इसका बेहतरीन उदाहरण हैं: मेहराबों से गुंबद टिकाने के कारण तिकोने कोने अपने-आप बन गए, और कलाकारों ने बाद में उन पर चित्र बना दिए — न कि वे चित्र बनाने के लिए बनाए गए थे! इसी को वे **Panglossian Paradigm** कहते हैं।',
+          simpleDeepHi:
+            'वे सख्त Adaptationist कार्यक्रम की चार कमियां दिखाते हैं: पूरे जीव (*Bauplan*) को अलग-अलग टुकड़ों में तोड़ देना, असफल कहानियों को दूसरी कहानी से ढक लेना (unfalsifiability), मौजूदा उपयोगिता को मूल विकास का कारण मान लेना, और selection के अलावा **allometry**, **genetic drift** व **developmental constraints** को नज़रअंदाज़ करना।',
           layer1_whatIsIt:
             'In their landmark 1979 paper *"The Spandrels of San Marco and the Panglossian Paradigm: A Critique of the Adaptationist Programme,"* paleontologist **Stephen Jay Gould** and geneticist **Richard Lewontin** attack **hyper-adaptationism**—the methodological habit of breaking organisms into isolated traits and automatically inventing a Darwinian adaptive "story" for each part. Just as the triangular **spandrels** beneath the domes of Venice’s St. Mark’s Basilica are inevitable geometric **architectural byproducts** of mounting a round dome onto four rounded arches (later decorated with mosaics!), many biological features arise as **structural, developmental, or phyletic byproducts** rather than direct targets of natural selection.',
           layer2_whyItMattersAndAnalogy:
@@ -109,6 +129,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Ron Amundson (1998): Two Concepts of Constraint — Constraint_A vs. Constraint_D',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Ron Amundson (1998) बताते हैं कि जब विकासवादी ’constraints’ शब्द बोलते हैं, तो दो अलग मतलब निकलते हैं। एक पुल की कल्पना कीजिए: कोई अर्थशास्त्री कहे कि गुरुत्वाकर्षण आदर्श हल्के पुल में ’रुकावट’ है — यह **Constraint_A** (अनुकूलन की पूर्णता में बाधा) है; लेकिन इंजीनियर जानता है कि स्टील के नियमों के कारण ही पुल का खास आकार बनता है — यह **Constraint_D** (आकार गढ़ने के नियम) है।',
+          simpleDeepHi:
+            'Amundson के विश्लेषण में **Constraint_A** fitness optimization पर एक नकारात्मक ब्रेक है, जबकि **Constraint_D** विकासात्मक मार्गों (**morphospace और homology**) की सकारात्मक व सृजनात्मक संरचना है। इसलिए evo-devo सिर्फ selection की कमी नहीं दिखाता, बल्कि बताता है कि कौन से रूप जैविक रूप से संभव ही हैं।',
           layer1_whatIsIt:
             'In *"Two Concepts of Constraint: Adaptationism and the Challenge from Developmental Biology"* (`1998`), philosopher of biology **Ron Amundson** diagnoses why **evolutionary adaptationists** and **developmental biologists** talk completely past each other whenever they debate "evolutionary constraints." They are using the same English word (`constraint`) for **two fundamentally different concepts**: **Constraint_A** (*constraints on adaptation*, negative limits blocking optimality) versus **Constraint_D** (*constraints on organic form*, positive generative rules of embryological systems).',
           layer2_whyItMattersAndAnalogy:
@@ -128,6 +152,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Elliott Sober (2005): Selection vs. Genetic Drift for Complex Adaptive Traits',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Elliott Sober (2005) पूछते हैं कि क्या शुद्ध संयोग (**genetic drift**) आंख जैसे जटिल अंग बना सकता है। इसे 1,000 नंबर वाले ताले से समझिए: अगर कोई आंखों पर पट्टी बांधकर सारे डायल बेतरतीब घुमाए (**H_Drift**), तो ताला खुलने की संभावना लगभग शून्य है; जबकि **H_Selection** यानी सही दिशा में लगातार बदलाव धीरे-धीरे ताला खोल सकता है।',
+          simpleDeepHi:
+            'Sober **likelihood comparison** का इस्तेमाल करते हैं: बहु-स्तरीय जटिल कार्यात्मक अंग के लिए `P(Complex Adaptive Trait | Selection)` की संभावना `P(Complex Adaptive Trait | Drift)` से अरबों गुना ज़्यादा है। हालांकि वे आणविक या तटस्थ स्तर पर genetic drift के महत्व से इनकार नहीं करते।',
           layer1_whatIsIt:
             'In *"Is Drift a Serious Alternative to Natural Selection as an Explanation of Complex Adaptive Traits?"* (`2005`), **Elliott Sober** tackles a classic philosophical and evolutionary challenge: could **genetic drift** (random sampling variation in finite populations, with zero fitness advantage for the trait) seriously explain **complex adaptive organs** like the vertebrate camera eye or intricate camouflage? Using **Bayesian / Likelihood comparative model testing**, Sober demonstrates that while drift is a genuine evolutionary force for neutral molecular variation and small populations, it is an overwhelmingly implausible alternative to **cumulative natural selection** for complex, multi-part functional traits.',
           layer2_whyItMattersAndAnalogy:
@@ -234,6 +262,8 @@ const suite: CourseStudySuite = {
         'Interrogates whether evolutionary history exhibits genuine value-laden "progress" or merely statistical, boundary-driven directionality (`Gould 1998`), and introduces **probabilistic epigenesis** (`Gottlieb 2007`) as a bidirectional metatheoretical framework for understanding individual development beyond genetic preformationism.',
       simpleIntro:
         'We all know the famous cartoon march of evolution: a hunched fish crawls onto land, turns into an ape, and triumphantly stands tall as a smart human! Unit 2 challenges that comforting ladder of "progress." Stephen Jay Gould shows that life’s history isn’t an unstoppable escalator heading toward smarter brains; most life has always stayed tiny bacteria, and apparent "progress" often looks like a drunkard stumbling away from a brick wall! Then, Gilbert Gottlieb shifts focus to individual development, showing how behavior, experience, and environment steer genes just as much as genes steer bodies.',
+      simpleIntroHi:
+        'हम सबने विकास की वह मशहूर कार्टून कतार देखी है: एक झुकी हुई मछली ज़मीन पर रेंगती है, बंदर बनती है और फिर शान से सीधी होकर स्मार्ट इंसान बन जाती है! Unit 2 ’progress’ की इस सुकून देने वाली सीढ़ी को चुनौती देता है। Stephen Jay Gould दिखाते हैं कि जीवन का इतिहास बड़े दिमागों की तरफ बढ़ने वाला कोई एस्केलेटर नहीं है; ज़्यादातर जीवन हमेशा से छोटे बैक्टीरिया ही रहा है, और दिखने वाली ’progress’ असल में एक ईंट की दीवार से दूर भटकते शराबी जैसी लगती है! फिर Gilbert Gottlieb व्यक्तिगत विकास पर ध्यान मोड़ते हैं, दिखाते हुए कि व्यवहार, अनुभव और पर्यावरण जीनों को उतना ही चलाते हैं जितना जीन शरीर को।',
       readingGuides: [
         {
           citation: 'Gould, S. J. (1998) — Replacing “Progress” with Operational Directionality',
@@ -241,6 +271,10 @@ const suite: CourseStudySuite = {
             'Picture a drunkard staggering out of a pub: on one side stands a solid wall (he can’t walk through it), while the open street stretches on the other. Even if he stumbles randomly, he’ll eventually drift away from the wall! Gould’s "Left Wall" shows the same thing in evolution: life started as tiny simple cells (the wall), so random branching naturally spills toward more complex forms without any cosmic goal of "progress."',
           deepInsight:
             'Gould replaces teleological and anthropocentric notions of evolutionary "progress" with an operational, statistical account of directional variance across macroevolutionary history. Using the "Left Wall" of minimal bacterial complexity and asymmetrical diffusion models, he demonstrates that expanding right-tail complexity neither implies an inherent upward drive nor alters the persistent modal dominance of prokaryotic life.',
+          simpleTakeawayHi:
+            'एक शराबी की कल्पना कीजिए जो पब से लड़खड़ाता हुआ बाहर आता है: एक तरफ ठोस दीवार है (वह उसके पार नहीं जा सकता), जबकि दूसरी तरफ खुली सड़क फैली है। भले ही वह बिल्कुल बेतरतीब कदम रखे, वह धीरे-धीरे दीवार से दूर ही जाएगा! Gould की ’Left Wall’ विकास में यही दिखाती है: जीवन छोटे सरल कोशिकाओं (दीवार) से शुरू हुआ, तो बेतरतीब फैलाव अपने-आप जटिल रूपों की तरफ थोड़ा फैलता दिखता है, बिना किसी ’प्रगति’ के लक्ष्य के।',
+          deepInsightHi:
+            'Gould विकासवादी ’progress’ की सोद्देश्य और मानव-केंद्रित धारणाओं को macroevolutionary इतिहास में दिशात्मक बदलाव के एक व्यावहारिक, सांख्यिकीय विवरण से बदल देते हैं। न्यूनतम बैक्टीरियल जटिलता की ’Left Wall’ और asymmetrical प्रसार मॉडलों का उपयोग करके वे दिखाते हैं कि दाहिनी पूंछ में बढ़ती जटिलता का मतलब न तो कोई अंदरूनी ऊपर चढ़ने की ताकत है और न ही यह prokaryotic जीवन के लगातार वर्चस्व को बदलती है।',
         },
         {
           citation: 'Gottlieb, G. (2007) — Probabilistic Epigenesis (Developmental Science, 10[1], 1–11)',
@@ -248,6 +282,10 @@ const suite: CourseStudySuite = {
             'Textbook diagrams often show a one-way arrow: DNA → RNA → Protein → Behavior. Gilbert Gottlieb flips that diagram into a two-way street! Yes, genes help build brains and bodies, yet what an animal sees, hears, eats, and feels actually switches genes on and off in return. Development is "probabilistic epigenesis"—a lively back-and-forth across every level, not a rigid pre-recorded tape.',
           deepInsight:
             'Gottlieb formalizes "probabilistic epigenesis" as a metatheoretical alternative to genetic determinism and "predetermined epigenesis." Demonstrating bidirectional causal traffic across four levels—genetic activity, neural activity, behavior, and environment (physical, social, cultural)—he shows how developmental plasticity and behavioral neophenogenesis can initiate evolutionary change prior to underlying genetic divergence.',
+          simpleTakeawayHi:
+            'किताबों के चित्र अक्सर एकतरफा तीर दिखाते हैं: DNA → RNA → Protein → Behavior। Gilbert Gottlieb इस चित्र को दो-तरफा सड़क में बदल देते हैं! हां, जीन दिमाग और शरीर बनाने में मदद करते हैं, लेकिन एक जानवर जो देखता, सुनता, खाता और महसूस करता है, वह बदले में जीनों को चालू या बंद भी करता है। विकास ’probabilistic epigenesis’ है — हर स्तर के बीच एक जीवंत लेन-देन, न कि पहले से रिकॉर्ड किया गया टेप।',
+          deepInsightHi:
+            'Gottlieb आनुवंशिक नियतिवाद और ’predetermined epigenesis’ के एक मेटा-सैद्धांतिक विकल्प के रूप में ’probabilistic epigenesis’ को औपचारिक रूप देते हैं। चार स्तरों — आनुवंशिक गतिविधि, तंत्रिका गतिविधि, व्यवहार और पर्यावरण (भौतिक, सामाजिक, सांस्कृतिक) — के बीच दो-तरफा कारण-प्रवाह को दिखाते हुए वे साबित करते हैं कि विकासात्मक लचीलापन और व्यवहारिक नियोफेनोजेनेसिस अंतर्निहित आनुवंशिक बदलाव से पहले भी विकासवादी परिवर्तन शुरू कर सकते हैं।',
         },
       ],
       concepts: [
@@ -255,6 +293,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Stephen Jay Gould (1998): Replacing "Progress" with Operational Directionality & The Left Wall',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Stephen Jay Gould (1998) कहते हैं कि बैक्टीरिया से कीड़े और फिर इंसान तक की विकास-सीढ़ी कोई प्राकृतिक नियम नहीं, बल्कि हमारा सांस्कृतिक भ्रम है। उनके मशहूर **Drunkard’s Walk** में बाईं तरफ एक ईंट की दीवार (**Left Wall** — यानी जीवन की न्यूनतम सरल सीमा, बैक्टीरिया) है और दाईं तरफ खुली सड़क; बेतरतीब 50/50 कदम रखने पर भी कुछ हिस्से दाईं तरफ (जटिलता) फैलते जाते हैं।',
+          simpleDeepHi:
+            'Gould दो बड़ी बातें साफ करते हैं: पहला, केवल सबसे जटिल किनारे (jellyfish → mammals) को देखकर पूरे जीवन को ’प्रगतिशील’ समझना **extreme-tail bias** है, जबकि पूरी आबादी में बैक्टीरिया हमेशा से प्रमुख रहे हैं; और दूसरा, ’प्रगति’ की जगह **operational directionality** (पूरे वितरण में फैलाव की जांच) लेनी चाहिए।',
           layer1_whatIsIt:
             'In *"On Replacing the Idea of Progress with an Operational Notion of Directionality"* (`1998`), **Stephen Jay Gould** argues that the popular image of evolution as a cosmic ladder of **"progress"**—marching inevitably from bacteria to worms to humans—is a cultural prejudice, not an empirical law. Instead, biologists must track **operational directionality** by examining **the full statistical distribution (`"full house"`) of all lineages over time**, rather than cherry-picking the single most complex species at the extreme right tail.',
           layer2_whyItMattersAndAnalogy:
@@ -274,6 +316,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Gilbert Gottlieb (2007): Probabilistic Epigenesis as a Metatheoretical Framework',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'विकासात्मक मनोवैज्ञानिक **Gilbert Gottlieb** (2007) उस **Predetermined Epigenesis** को नकारते हैं जो मानती है कि तीर हमेशा एक ही दिशा में जाता है (`Genes → Structure → Function`) — मानो संगीत के कागज़ पर लिखे सुर खुद-ब-खुद वायलिन बजा दें! बत्तख के बच्चों (mallard ducklings) पर अपने मशहूर प्रयोगों से उन्होंने दिखाया कि अंडे के अंदर की आवाज़ें और अनुभव भी शरीर व जीनों के काम को मोड़ देते हैं।',
+          simpleDeepHi:
+            'Gottlieb का **Probabilistic Epigenesis** चार स्तरों — **Genetic ↔ Neural ↔ Behavior ↔ Environment** — के बीच पूरी तरह दो-तरफा (bidirectional) संबंध मानता है। यहां तक कि पर्यावरण से उपजा नया व्यवहार (*behavioral neophenogenesis*) बिना पहले जीन बदले भी पीढ़ियों तक टिका रह सकता है और बाद में आनुवंशिक बदलाव को रास्ता दिखा सकता है।',
           layer1_whatIsIt:
             'In *"Probabilistic Epigenesis"* (`Developmental Science, 2007`), developmental psychobiologist **Gilbert Gottlieb** formulates a sweeping **metatheoretical framework** for how organisms develop. He rejects **Predetermined Epigenesis**—the orthodox view that causal arrows run strictly **one-way** from DNA upward (`Genes → Structural Maturation → Function/Behavior`)—and replaces it with **Probabilistic Epigenesis**, which holds that **completely bidirectional coactions** operate across four interacting levels: **Genetic Activity ↔ Neural Activity ↔ Behavior ↔ Environment (`physical, social, cultural`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -293,6 +339,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Macroevolutionary Contingency & Developmental Plasticity: Synthesizing Gould (1998) & Gottlieb (2007)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Gould (1998) और Gottlieb (2007) मिलकर जीवविज्ञान के दो समयों से ’पहले से लिखी किस्मत’ (teleological pre-scripting) को खत्म करते हैं: **phylogeny** (जीवन का लंबा इतिहास) में Gould दिखाते हैं कि इंसान बनने की कोई पहले से तय मंजिल नहीं थी, और **ontogeny** (एक जीव का बड़ा होना) में Gottlieb दिखाते हैं कि DNA कोई पक्का भविष्य तय करने वाला नक्शा नहीं है।',
+          simpleDeepHi:
+            'इस यूनिट का बड़ा संश्लेषण यह है कि दोनों स्तरों पर व्यवस्था का रूप किसी अंदरूनी जादुई लक्ष्य से नहीं, बल्कि **system-level variance, boundary geometry और दो-तरफा पारस्परिक क्रिया (bidirectional coaction)** से उभरता है — जहाँ विकास की लचीली क्षमता (developmental plasticity) विकासवाद को भी दिशा दे सकती है।',
           layer1_whatIsIt:
             'Together, **Gould (1998)** and **Gottlieb (2007)** dismantle **teleological pre-scripting** at *both* great scales of biological time: **phylogeny** (`deep evolutionary history`) and **ontogeny** (`individual lifespan development`). Evolution does not follow an internal escalator toward pre-ordained complexity (`Gould`), and individual embryos do not unroll a pre-written genetic tape independent of neural, behavioral, and environmental coaction (`Gottlieb`).',
           layer2_whyItMattersAndAnalogy:
@@ -399,6 +449,8 @@ const suite: CourseStudySuite = {
         'Examines why biologists talk of DNA "codes" and "information" and whether such language describes literal reality or a useful heuristic fiction (`Levy 2011`), analyzes the **Parity Thesis** and **Developmental Systems Theory (`DST`)** against genetic determinism (`Griffiths 2002`), and explores the **symbiotic holobiont** paradigm dismantling classical organismal individuality (`Gilbert, Sapp & Tauber 2012`).',
       simpleIntro:
         'Biologists constantly talk as if DNA were a "blueprint," a "computer program," or a "book of recipes" carrying coded messages. Wait—is that literally true, or is "genetic information" just a helpful story scientists tell? Unit 3 dives into one of the hottest debates in philosophy of biology. Arnon Levy argues that "information" in DNA is actually a useful scientific fiction! Paul Griffiths goes further, defending Developmental Systems Theory: genes are only one player among many causal inputs. Finally, Scott Gilbert, Jan Sapp, and Alfred Tauber drop a bombshell: your body hosts trillions of helpful microbes, meaning "we have never been individuals"!',
+      simpleIntroHi:
+        'जीवविज्ञानी लगातार ऐसे बात करते हैं मानो DNA कोई ’blueprint’, ’computer program’ या कोड संदेशों वाली ’रेसिपी बुक’ हो। रुकिए — क्या यह सचमुच ऐसा है, या फिर ’genetic information’ सिर्फ वैज्ञानिकों की गढ़ी हुई एक आसान कहानी है? Unit 3 जीवविज्ञान-दर्शन की सबसे गर्म बहसों में से एक में उतरता है। Arnon Levy कहते हैं कि DNA में ’information’ असल में एक उपयोगी वैज्ञानिक कल्पना (fictionalism) है! Paul Griffiths और आगे जाकर Developmental Systems Theory की वकालत करते हैं: जीन कई कारणों में से सिर्फ एक खिलाड़ी हैं। अंत में Scott Gilbert, Jan Sapp और Alfred Tauber एक धमाका करते हैं: आपका शरीर खरबों मददगार सूक्ष्मजीवों का घर है, जिसका मतलब है ’हम कभी अकेले व्यक्ति (individuals) थे ही नहीं’!',
       readingGuides: [
         {
           citation: 'Levy, A. (2011) — Information in Biology: A Fictionalist Account (Noûs, 45[3], 640–657)',
@@ -406,6 +458,10 @@ const suite: CourseStudySuite = {
             'Genes don’t literally read letters or send emails inside your cells! Yet biologists talk about "codes," "messages," and "transcription" constantly. Arnon Levy proposes "fictionalism": genetic information isn’t an extra physical thing hiding inside DNA alongside chemistry; rather, treating molecules as if they carry messages is a smart, helpful storytelling shortcut that helps scientists summarize complex biochemical traffic.',
           deepInsight:
             'Navigating between teleosemantic realism (like Maynard Smith) and strict eliminativism about biological information, Levy defends a pragmatic "fictionalist" account. He argues that informational talk functions as an epistemic prop—a deliberate, non-literal make-believe model that abstracts away messy causal details to track salient developmental regularities, without committing biology to an irreducible semantic ontology.',
+          simpleTakeawayHi:
+            'जीन सचमुच आपकी कोशिकाओं के अंदर अक्षर नहीं पढ़ते या ईमेल नहीं भेजते! फिर भी जीवविज्ञानी लगातार ’कोड’, ’संदेश’ और ’ट्रांसक्रिप्शन’ की बात करते हैं। Arnon Levy ’fictionalism’ का प्रस्ताव रखते हैं: आनुवंशिक जानकारी DNA के अंदर रसायन विज्ञान के बगल में छिपी कोई अतिरिक्त भौतिक चीज़ नहीं है; बल्कि अणुओं को संदेश ले जाने वाले के रूप में देखना एक चतुर, मददगार कहानी जैसा शॉर्टकट है जो वैज्ञानिकों को पेचीदा जैव-रासायनिक ट्रैफिक का सार निकालने में मदद करता है।',
+          deepInsightHi:
+            'Teleosemantic यथार्थवाद (जैसे Maynard Smith) और जैविक सूचना के प्रति कट्टर eliminativism के बीच रास्ता बनाते हुए Levy एक व्यावहारिक ’fictionalist’ विवरण का बचाव करते हैं। वे तर्क देते हैं कि सूचनात्मक भाषा एक epistemic prop — एक जानबूझकर बनाए गए, गैर-शाब्दिक make-believe मॉडल — के रूप में काम करती है जो किसी irreducible semantic ontology को माने बिना महत्वपूर्ण विकासात्मक नियमितताओं को सामने लाती है।',
         },
         {
           citation: 'Griffiths, P. E. (2002) — Molecular and Developmental Biology (pp. 252–271)',
@@ -413,6 +469,10 @@ const suite: CourseStudySuite = {
             'If a cake fails, do you blame only the printed recipe and ignore the oven temperature, flour, and baker? Griffiths argues molecular biology makes that mistake when it gives DNA all the starring credit for building an organism. Through Developmental Systems Theory (DST), he defends "causal parity": DNA, cellular machinery, and outside environments are equally essential co-builders of life.',
           deepInsight:
             'Griffiths critiques the privileging of DNA as the sole bearer of developmental "information" or instructional programming, contrasting molecular reductionism with Developmental Systems Theory (DST). Defending the "parity thesis," he demonstrates that non-genetic developmental resources (epigenetic marks, cytoplasmic gradients, ecological niches) satisfy the exact same informational and causal-control criteria often reserved exclusively for genes.',
+          simpleTakeawayHi:
+            'अगर केक बिगड़ जाए, तो क्या आप सिर्फ छपी हुई रेसिपी को दोष देंगे और ओवन का तापमान, आटा और बनाने वाले को अनदेखा कर देंगे? Griffiths तर्क देते हैं कि आणविक जीवविज्ञान यही गलती करता है जब वह जीव बनाने का सारा श्रेय सिर्फ DNA को दे देता है। Developmental Systems Theory (DST) के ज़रिए वे ’causal parity’ का बचाव करते हैं: DNA, कोशिकीय मशीनरी और बाहरी माहौल जीवन के बराबर के सह-निर्माता हैं।',
+          deepInsightHi:
+            'Griffiths DNA को विकासात्मक ’information’ या निर्देशात्मक प्रोग्रामिंग का एकमात्र वाहक मानने की आलोचना करते हैं और आणविक अपचयनवाद की तुलना Developmental Systems Theory (DST) से करते हैं। ’Parity thesis’ का बचाव करते हुए वे दिखाते हैं कि गैर-आनुवंशिक विकासात्मक संसाधन (epigenetic चिह्न, कोशिकाद्रव्यीय प्रवणता, पारिस्थितिक niches) बिल्कुल उन्हीं सूचनात्मक और कारण-नियंत्रण कसौटियों को पूरा करते हैं जो अक्सर केवल जीनों के लिए आरक्षित मानी जाती हैं।',
         },
         {
           citation: 'Gilbert, S. F., Sapp, J., & Tauber, A. I. (2012) — We Have Never Been Individuals',
@@ -420,6 +480,10 @@ const suite: CourseStudySuite = {
             'You probably think of yourself as one single human organism. Yet half the cells in your body aren’t human—they are trillions of bacteria helping digest your food, train your immune system, and even build organs! Gilbert, Sapp, and Tauber show that by anatomical, genetic, immune, and evolutionary tests alike, living beings are multi-species partnerships ("holobionts"), not isolated solo individuals.',
           deepInsight:
             'Gilbert, Sapp, and Tauber dismantle classical biological individuality across six criteria—anatomical, developmental, physiological, genetic, immune, and evolutionary—by synthesizing symbiosis and microbiome research. Conceiving organisms as "holobionts" (host plus persistent microbial consortia), they argue that immunity acts as ecological mediation rather than pure self/non-self warfare, challenging neo-Darwinian single-genome units of selection.',
+          simpleTakeawayHi:
+            'शायद आप खुद को एक अकेला मानव जीव समझते हैं। लेकिन आपके शरीर की लगभग आधी कोशिकाएं मानवीय नहीं हैं — वे खरबों बैक्टीरिया हैं जो खाना पचाने, आपके immune system को प्रशिक्षित करने और यहां तक कि अंग बनाने में मदद करते हैं! Gilbert, Sapp और Tauber दिखाते हैं कि शारीरिक, आनुवंशिक, प्रतिरक्षा और विकासवादी हर कसौटी पर जीव अकेले व्यक्तियों के बजाय बहु-प्रजाति साझेदारियां (’holobionts’) हैं।',
+          deepInsightHi:
+            'Gilbert, Sapp और Tauber सहजीवन और माइक्रोबायोम शोध को जोड़कर छह कसौटियों — anatomical, developmental, physiological, genetic, immune और evolutionary — पर शास्त्रीय जैविक व्यक्तिवाद को तोड़ते हैं। जीवों को ’holobionts’ (मेज़बान और स्थायी सूक्ष्मजीव समूह) के रूप में देखते हुए वे तर्क देते हैं कि प्रतिरक्षा शुद्ध स्व/गैर-स्व युद्ध के बजाय पारिस्थितिक संवाद है, जो चयन की एकल-जीनोम इकाइयों को चुनौती देता है।',
         },
       ],
       concepts: [
@@ -427,6 +491,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Arnon Levy (2011): Information in Biology — A Fictionalist Account',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Arnon Levy (2011) एक बड़ा विरोधाभास सुलझाते हैं: वैज्ञानिक DNA को लगातार ’कोड’ और ’संदेश’ कहते हैं, पर दर्शन में यह साबित नहीं हो पाता कि रसायनों में सचमुच कोई भाषाई अर्थ छिपा है। जैसे भौतिकी के शिक्षक कहते हैं ’इलेक्ट्रॉन नेगेटिव सिरे से दूर भागना *चाहते* हैं’, वैसे ही DNA कोई अक्षर नहीं पढ़ता — **fictionalism** कहता है कि यह एक जानबूझकर उपयोग किया जाने वाला स्मार्ट रूपक है!',
+          simpleDeepHi:
+            'Levy दिखाते हैं कि न तो Shannon सूचना (जो तापमान और हार्मोन पर भी उतनी ही लागू होती है) और न ही teleosemantics जीन को अनोखा दर्जा दिला पाते हैं। इसलिए **Waltonian prop-oriented make-believe** की तरह सूचनात्मक भाषा बिना किसी काल्पनिक semantic चीज़ को माने **molecular causal specificity** को ट्रैक करने का कारगर वैज्ञानिक औज़ार है।',
           layer1_whatIsIt:
             'In *"Information in Biology: A Fictionalist Account"* (`Noûs, 2011`), philosopher of science **Arnon Levy** solves a famous paradox: molecular biologists speak constantly of DNA as a **"genetic code," "blueprint," "program," or "carrier of semantic information,"** yet philosophical attempts to prove genes *literally* carry unique semantic messages fail (`because non-genetic factors like temperature or cytoplasm equally covary with phenotypes`). Levy’s bold solution is **Fictionalism**: talk of "biological information" is **literally false (a metaphor/fiction)**, yet **epistemically indispensable as prop-oriented make-believe** guiding scientific explanation.',
           layer2_whyItMattersAndAnalogy:
@@ -446,6 +514,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Paul E. Griffiths (2002): Molecular vs. Developmental Biology, Parity & Developmental Systems Theory (DST)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Paul E. Griffiths (2002) **molecular gene-centrism** (DNA को सर्वशक्तिमान ’master molecule’ मानना) और **Developmental Systems Theory (DST)** के टकराव को सामने रखते हैं। जैसे केक की रेसिपी सिर्फ आटे की थैली पर छपी इबारत में नहीं बल्कि ओवन के तापमान, अंडे और बेकर की मेहनत में भी होती है — वैसे ही **Parity Thesis** कहती है कि जानकारी और कारण-शक्ति में गैर-आनुवंशिक संसाधन भी DNA के बराबर हैं।',
+          simpleDeepHi:
+            'Griffiths साफ करते हैं कि **Shannon की causal information** में किसी भी चीज़ को स्थिर मानकर दूसरे से सूचना निकाली जा सकती है। साथ ही **alternative splicing** (एक ही DNA से संदर्भ के हिसाब से अलग प्रोटीन बनना) और **epigenetics** साबित करते हैं कि नियंत्रण सिर्फ DNA में नहीं, बल्कि पूरे विस्तारित विकासात्मक तंत्र में बंटा है।',
           layer1_whatIsIt:
             'In *"Molecular and Developmental Biology"* (`2002`), **Paul E. Griffiths** diagnoses the clash between **molecular gene-centrism** (treating DNA as the sovereign "master molecule" directing development) and **developmental biology / Developmental Systems Theory (`DST`)**. Using the **Parity Thesis**, Griffiths demonstrates that any coherent causal or Shannon definition of "information" applies **symmetrically to non-genetic developmental resources** (`cytoplasmic gradients, chromatin marks, parental care, ecological cues`) just as much as to DNA—dismantling **genetic determinism** in favor of distributed developmental causation.',
           layer2_whyItMattersAndAnalogy:
@@ -465,6 +537,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Gilbert, Sapp & Tauber (2012): A Symbiotic View of Life — "We Have Never Been Individuals"',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Scott F. Gilbert, Jan Sapp और Alfred I. Tauber (2012) एक क्रांतिकारी बात कहते हैं: जैसे मूंगे की चट्टान या लाइकेन दो जीवों के मेल से बनते हैं, वैसे ही **आप खुद भी एक चलता-फिरता पारिस्थितिकी तंत्र (holobiont) हैं**! आपके शरीर की लगभग आधी कोशिकाएं और ज़्यादातर जीन आपके नहीं बल्कि पेट और त्वचा के लाभकारी सूक्ष्मजीवों के हैं, जिनके बिना न तो आपकी आंत ठीक से बनती है और न ही प्रतिरक्षा तंत्र।',
+          simpleDeepHi:
+            'वे शास्त्रीय जैविक व्यक्तिवाद के **छह स्तंभों** — anatomical, developmental, physiological, genetic, immunological और evolutionary — को एक-एक करके तोड़ते हैं। उदाहरण के लिए, **immune system** सिर्फ बाहरी दुश्मनों से लड़ने वाली सेना नहीं बल्कि मित्र बैक्टीरिया से समझौता (**ecological negotiation**) करने वाला तंत्र है, और चयन की इकाई भी पूरा **holobiont** और **sympoiesis** हो सकता है।',
           layer1_whatIsIt:
             'In their revolutionary manifesto *"A Symbiotic View of Life: We Have Never Been Individuals"* (`2012`), developmental biologist **Scott F. Gilbert**, historian **Jan Sapp**, and philosopher-immunologist **Alfred I. Tauber** dismantle the classical Western biological assumption that plants and animals are autonomous **unitary individuals**. Surveying **six distinct biological criteria of individuality** (`anatomical, developmental, physiological, genetic, evolutionary, and immunological`), they prove that multicellular organisms are in fact **holobionts**—multi-species consortia whose bodies, genomes, development, metabolism, and immunity emerge strictly through **co-development (`sympoiesis`) and co-evolution** with persistent microbial symbionts.',
           layer2_whyItMattersAndAnalogy:
@@ -571,6 +647,8 @@ const suite: CourseStudySuite = {
         'Explores how biological, cognitive, and evolutionary frameworks illuminate human sociality and moral behavior without sliding into crude reductionism: charting the neural architecture behind **social norms and third-party punishment** (`Buckholtz & Marois 2012`), and resolving longstanding confusions between **evolutionary and psychological definitions of altruism and selfishness** (`Wilson 1998`).',
       simpleIntro:
         'Why do complete strangers sometimes punish a line-cutter at a coffee shop—even when nobody hurt them personally? And if someone rescues a drowning child only to look heroic on social media, is that real "altruism"? Unit 4 turns biology toward human ethics and social behavior. Neuroscientists Joshua Buckholtz and René Marois examine the brain circuits behind enforcing social rules and fairness. Then evolutionary biologist David Sloan Wilson clears up a classic confusion: why "evolutionary selfishness" (passing on genes) doesn’t automatically mean humans are "psychologically selfish" inside their own hearts!',
+      simpleIntroHi:
+        'अजनबी लोग कभी-कभी कॉफी शॉप में लाइन तोड़ने वाले को क्यों टोकते या सजा दिलाते हैं — तब भी जब उनका अपना कोई नुकसान न हुआ हो? और अगर कोई सोशल मीडिया पर हीरो दिखने के लिए डूबते बच्चे को बचाए, तो क्या वह असली ’altruism’ है? Unit 4 जीवविज्ञान को मानवीय नैतिकता और सामाजिक व्यवहार की तरफ मोड़ता है। न्यूरोसाइंटिस्ट Joshua Buckholtz और René Marois सामाजिक नियम लागू करने के पीछे काम करने वाले दिमागी सर्किट को देखते हैं। फिर विकासवादी जीवविज्ञानी David Sloan Wilson एक पुरानी गलतफहमी साफ करते हैं: क्यों ’evolutionary selfishness’ (जीन आगे बढ़ाना) का मतलब यह बिल्कुल नहीं कि इंसान अपने दिल में भी हमेशा ’psychologically selfish’ ही हों!',
       readingGuides: [
         {
           citation: 'Buckholtz, J. W., & Marois, R. (2012) — Roots of Modern Justice [Part 1: Norm Enforcement]',
@@ -578,6 +656,10 @@ const suite: CourseStudySuite = {
             'Human societies work largely because ordinary bystanders step up to enforce fairness—not just victims seeking personal revenge. Buckholtz and Marois examine "third-party punishment": why we feel moral outrage when someone cheats a stranger, and how brain networks weigh both the harm done and the cheater’s intentions to decide what punishment feels fair.',
           deepInsight:
             'Buckholtz and Marois synthesize evolutionary game theory and cognitive neuroscience to model the proximate neural architecture of third-party norm enforcement. Rather than positing a single dedicated "justice module," they demonstrate how modern legal judgment recruits domain-general systems—combining amygdala/insula salience signals of harm with temporoparietal junction (TPJ) theory-of-mind assessments of culpability.',
+          simpleTakeawayHi:
+            'मानव समाज इसलिए चलते हैं क्योंकि सिर्फ पीड़ित ही बदला नहीं लेते, बल्कि आम दर्शक भी निष्पक्षता लागू करने आगे आते हैं। Buckholtz और Marois ’third-party punishment’ की जांच करते हैं: जब कोई किसी अजनबी को धोखा दे तो हमें नैतिक गुस्सा क्यों आता है, और दिमाग के नेटवर्क नुकसान तथा धोखेबाज़ की नीयत दोनों को तौलकर तय करते हैं कि कितनी सज़ा सही लगेगी।',
+          deepInsightHi:
+            'Buckholtz और Marois विकासवादी गेम थ्योरी और संज्ञानात्मक तंत्रिका-विज्ञान को मिलाकर तीसरे पक्ष द्वारा नियम लागू करने की निकटस्थ तंत्रिका संरचना का मॉडल बनाते हैं। किसी एक समर्पित ’न्याय मॉड्यूल’ को मानने के बजाय वे दिखाते हैं कि आधुनिक कानूनी निर्णय domain-general प्रणालियों का इस्तेमाल करता है — नुकसान के amygdala/insula संकेतों को दोष तय करने वाले temporoparietal junction (TPJ) के theory-of-mind आकलन से जोड़कर।',
         },
         {
           citation: 'Buckholtz, J. W., & Marois, R. (2012) — Roots of Modern Justice [Part 2: Brain Integration]',
@@ -585,6 +667,10 @@ const suite: CourseStudySuite = {
             'Looking further into the brain, Buckholtz and Marois show that fair judgment isn’t pure cold math, nor pure blind rage. Our prefrontal cortex acts like a courtroom judge—combining gut emotional reactions to unfairness with careful calculation of intent and social rules, helping explain how biology supports modern justice systems.',
           deepInsight:
             'Focusing on dorsolateral prefrontal cortex (DLPFC) integration, Buckholtz and Marois show how evaluative signals of harm and mental-state attribution are converted into calibrated punishment decisions. Crucially, they argue that institutional justice co-opted ancient evolutionary mechanisms for norm compliance and reputation management, uniting ultimate adaptive function with flexible proximate cognitive control.',
+          simpleTakeawayHi:
+            'दिमाग के भीतर और गहराई से झांकते हुए Buckholtz और Marois दिखाते हैं कि न्यायपूर्ण फैसला न तो ठंडा गणित है और न ही अंधा गुस्सा। हमारा prefrontal cortex एक जज की तरह काम करता है — अन्याय पर आने वाली अंदरूनी भावनात्मक प्रतिक्रियाओं को नीयत और सामाजिक नियमों के सावधान हिसाब-किताब के साथ जोड़कर, जिससे समझ आता है कि जीवविज्ञान आधुनिक न्याय व्यवस्थाओं को कैसे सहारा देता है।',
+          deepInsightHi:
+            'Dorsolateral prefrontal cortex (DLPFC) के एकीकरण पर ध्यान केंद्रित करते हुए Buckholtz और Marois दिखाते हैं कि नुकसान और मानसिक-अवस्था के संकेतों को सधे हुए दंड के फैसलों में कैसे बदला जाता है। महत्वपूर्ण यह है कि उनका तर्क है कि संस्थागत न्याय ने नियम-पालन और प्रतिष्ठा प्रबंधन की प्राचीन विकासवादी प्रणालियों को अपनाया, जिससे अंतिम अनुकूली कार्य लचीले निकटस्थ संज्ञानात्मक नियंत्रण से जुड़ गया।',
         },
         {
           citation: 'Wilson, D. S. (1998) — Evolutionary vs. Psychological Altruism (pp. 479–488)',
@@ -592,6 +678,10 @@ const suite: CourseStudySuite = {
             'People often hear about "selfish genes" and sigh, "So deep down nobody ever truly cares about anyone else!" David Sloan Wilson shows that’s a huge mix-up. "Evolutionary altruism" measures offspring and fitness; "psychological altruism" is about your genuine feelings and motives. Evolution can actually wire humans to feel real, unselfish empathy—because caring deeply helps cooperative groups survive together!',
           deepInsight:
             'Wilson disentangles two chronically conflated concepts: evolutionary altruism (lowering individual fitness relative to group members while raising group fitness) and psychological altruism (acting with the ultimate desire for another’s welfare). Rejecting both naive cynicism and genetic reductionism, he demonstrates via multilevel selection that genuine psychological altruism can evolve as an efficient proximate mechanism promoting fitness-enhancing social cooperation.',
+          simpleTakeawayHi:
+            'लोग अक्सर ’selfish genes’ सुनकर निराश हो जाते हैं: ’मतलब अंदर से कोई किसी की परवाह नहीं करता!’ David Sloan Wilson दिखाते हैं कि यह एक बहुत बड़ा भ्रम है। ’Evolutionary altruism’ संतान और fitness नापता है; ’psychological altruism’ आपकी सच्ची भावनाओं और इरादों के बारे में है। असल में evolution इंसानों के दिमाग को सच्ची, निस्वार्थ सहानुभूति महसूस करने के लिए तैयार कर सकता है — क्योंकि एक-दूसरे की परवाह करने वाले समूह साथ मिलकर बेहतर बचते हैं!',
+          deepInsightHi:
+            'Wilson दो लगातार उलझाई जाने वाली अवधारणाओं को अलग करते हैं: evolutionary altruism (समूह की fitness बढ़ाते हुए व्यक्तिगत fitness घटाना) और psychological altruism (दूसरे की भलाई की अंतिम इच्छा से काम करना)। भोले सनकीपन और आनुवंशिक अपचयनवाद दोनों को खारिज करते हुए वे multilevel selection के ज़रिए दिखाते हैं कि सच्चा मनोवैज्ञानिक परोपकार सामाजिक सहयोग को बढ़ावा देने वाले एक कुशल निकटस्थ तंत्र के रूप में विकसित हो सकता है।',
         },
       ],
       concepts: [
@@ -599,6 +689,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Buckholtz & Marois (2012): Cognitive and Neural Foundations of Social Norms and Third-Party Punishment',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Joshua W. Buckholtz और René Marois (2012) पूछते हैं कि जब कोई बदमाश भीड़ में किसी अजनबी बुजुर्ग का बैग छीन ले (जबकि न आपको नुकसान हुआ और न आपके किसी रिश्तेदार को), तो आप कंधे उचकाकर आगे क्यों नहीं बढ़ जाते? हमारे दिमाग की दो टीमें मिलकर यह **third-party punishment** चलाती हैं — एक टीम नुकसान व इरादा परखती है और दूसरी सही सज़ा तय करती है।',
+          simpleDeepHi:
+            'fMRI, TMS और व्यवहारिक अर्थशास्त्र से वे दो-चरणीय तंत्र दिखाते हैं: पहले **Assessment Network** में **amygdala और insula** नुकसान की तीव्रता भांपते हैं जबकि **TPJ और mPFC** अपराधी का इरादा (*mentalizing*) पढ़ते हैं; फिर **DLPFC** (cognitive control) इन सबको तौलकर सज़ा की मात्रा तय करता है — बिना किसी अलग जन्मजात ’justice organ’ के।',
           layer1_whatIsIt:
             'In *"The Roots of Modern Justice: Cognitive and Neural Foundations for Social Norms and Their Enforcement"* (`Nature Neuroscience, 2012`), neuroscientists **Joshua W. Buckholtz and René Marois** investigate a profound evolutionary puzzle: how do humans sustain vast cooperation among millions of genetically unrelated strangers? Unlike most animals, humans systematically enforce **social norms** even as **uninvolved third parties**—willingly paying personal costs to punish cheaters who harmed someone else (`third-party / altruistic punishment`). Buckholtz & Marois map the **dual neural systems** transforming moral indignation into calibrated legal-style justice.',
           layer2_whyItMattersAndAnalogy:
@@ -618,6 +712,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'David Sloan Wilson (1998): Evolutionary vs. Psychological Altruism & Selfishness',
           tier: 'Basic',
+          simpleBasicsHi:
+            'David Sloan Wilson (1998) **Evolutionary Altruism (`Altruism_E`)** और **Psychological Altruism (`Altruism_P`)** का बड़ा घालमेल साफ करते हैं। एक मधुमक्खी को सोचिए जो छत्ते को बचाने के लिए भालू को डंक मारकर तुरंत मर जाती है — यह चरम `Altruism_E` (fitness त्याग) है, पर शायद बिना किसी कोमल सहानुभूति के सिर्फ अंधे reflex (`Selfishness_P`) से हुआ! वहीं इंसान सच्चे दिल से दूसरे की मदद करें तो उससे समूह को फायदा (`Selfishness_E`) भी मिल सकता है।',
+          simpleDeepHi:
+            'Wilson एक **2 × 2 Conceptual Matrix** बनाते हैं जो **Ultimate Fitness Outcomes (`_E`)** और **Proximate Psychological Motives (`_P`)** को तार्किक रूप से स्वतंत्र रखता है। इसका सीधा दार्शनिक नतीजा यह है कि विकासवादी स्तर पर जीन या समूह का फायदा (`Selfishness_E`) कभी यह साबित नहीं करता कि इंसान मन से भी स्वार्थी (`Selfishness_P`) ही है।',
           layer1_whatIsIt:
             'In *"On the Relationship Between Evolutionary and Psychological Definitions of Altruism and Selfishness"* (`1998`), evolutionary biologist **David Sloan Wilson** clears up one of the biggest conceptual blunders in sociobiology and moral psychology: conflating **Evolutionary Altruism (`Altruism_E`)** with **Psychological Altruism (`Altruism_P`)**. **Altruism_E** is defined strictly by **net reproductive fitness effects** (`lowering the actor’s own fitness to raise another’s fitness`), whereas **Altruism_P** is defined strictly by **proximate psychological motivation** (`acting with the ultimate desire to benefit another rather than oneself`). **The two definitions are logically independent!**',
           layer2_whyItMattersAndAnalogy:
@@ -637,6 +735,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Integrating Ultimate Function & Proximate Mechanism: Cooperation Without Genetic Reductionism',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Buckholtz & Marois (2012) और Wilson (1998) को जोड़कर हमें एक साफ सबक मिलता है: जैसे कोई पूछे ’थर्मोस्टेट हीटर क्यों चालू करता है?’, तो एक जवाब है ’क्योंकि 20°C से नीचे पट्टी मुड़ गई’ (**Proximate Mechanism**) और दूसरा है ’ताकि कमरा गर्म रहे’ (**Ultimate Function**) — दोनों आपस में लड़ते नहीं, बल्कि अलग स्तर की व्याख्याएं हैं!',
+          simpleDeepHi:
+            'यह संश्लेषण पूरे DSE 59 की कहानी जोड़ता है: न्याय कोई अलग पेंग्लॉसियन मॉड्यूल नहीं बल्कि पुरानी **domain-general** प्रणालियों का नया उपयोग (co-option) है, और विकासवादी चयन के कारणों को समझते हुए भी हम आनुवंशिक अपचयनवाद में फंसे बिना सच्चे मानवीय परोपकार और नैतिकता की रक्षा कर सकते हैं।',
           layer1_whatIsIt:
             'Bringing together **Buckholtz & Marois (2012)** and **David Sloan Wilson (1998)** yields an anti-reductionist synthesis for **Unit 4**: **ultimate evolutionary explanations** (`fitness dynamics, multilevel selection, norm stabilization`) and **proximate neuro-psychological explanations** (`empathy, guilt, TPJ mentalizing, DLPFC norm control`) answer *complementary levels of inquiry*, rather than competing to debunk human morality.',
           layer2_whyItMattersAndAnalogy:

@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'When forests burn or rivers dry up, we usually treat the crisis as a scientific or political problem. Yet our deepest habits toward the Earth also come from what we take to be sacred, valuable, and alive. This course asks a simple human question: do ancient religious traditions help us care for nature, or do some of their ideas get in the way? Moving across Buddhism, Christianity, and Hinduism, you will explore how each faith pictures the bond between people, ultimate reality, and the natural world. First, you test whether Buddhist non-violence and interconnectedness truly support ecology. Next, you examine whether Christian teachings preach domination or loving stewardship. Finally, you discover how Hindu ideas of cosmic duty, sacred rivers, and daily self-restraint speak directly to modern consumerism and sustainability.',
+    simpleOverviewHi:
+      'जब जंगल जलते हैं या नदियाँ सूखती हैं, तो हम आमतौर पर इसे सिर्फ विज्ञान या राजनीति की समस्या मान लेते हैं। लेकिन धरती के प्रति हमारी गहरी आदतें इस बात से भी तय होती हैं कि हम किसे पवित्र, कीमती और जीवित मानते हैं। यह course एक सीधा इंसानी सवाल पूछता है: क्या प्राचीन धार्मिक परंपराएँ हमें प्रकृति की देखभाल करना सिखाती हैं, या उनके कुछ विचार रास्ते में रुकावट बनते हैं? Buddhism, Christianity और Hinduism की यात्रा करते हुए आप देखेंगे कि हर परंपरा इंसान, परम सत्य और कुदरत के रिश्ते को कैसे देखती है। पहले आप परखेंगे कि क्या बौद्ध Ahiṃsā और जुड़ाव सचमुच आधुनिक ecology को सहारा देते हैं; फिर देखेंगे कि ईसाई शिक्षाएँ प्रकृति पर कब्ज़ा सिखाती हैं या प्यार भरी देखभाल (Stewardship); और आखिर में जानेंगे कि हिंदू विचार जैसे Dharma, पवित्र नदियाँ और संयम आज के consumerism और sustainability से कैसे जुड़ते हैं।',
     whatIsIt:
       '**Religion and Ecology (`DU DSE 62 / CBCS PHIL 433`, 4 Credits)** investigates how three major world religious traditions—**Buddhism**, **Christianity**, and **Hinduism**—conceptualize the relationship between human beings, the divine or ultimate reality, and the natural world. Rather than treating religious texts as automatically “green” or automatically anti-ecological, the course follows leading philosophers and historians of religion (**Ian Harris**, **Simon P. James**, **John F. Haught**, **Susan Power Bratton**, **O. P. Dwivedi**, **Vasudha Narayanan**, and **Santosh Kumar**) as they **defend, critique, and reconstruct** doctrinal foundations, virtues, rituals, and practical sustainability ethics.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines foundational Buddhist concepts—*ahiṃsā* (non-harming), *paṭiccasamuppāda* (dependent origination), *anattā* (non-self), *mettā*, and *karuṇā*—alongside critical philosophical challenges to modern “eco-Buddhism” and metaphysical holism through **Ian Harris (`2000`)** and **Simon P. James (`2007`)**.',
       simpleIntro:
         'At first glance, Buddhism seems like the greenest religion on Earth: it teaches kindness to every breathing creature and says that nothing exists all by itself. Yet pause and look closer. Classic Buddhist texts often treat nature as wild, unstable, and full of suffering—something to escape rather than preserve. This unit asks a sharp question: can a tradition aimed at personal awakening truly ground modern environmental ethics? You will see how scholars debate Buddhist non-violence (ahimsa) and dependent origination (paticcasamuppada, the idea that all things arise together through causes), and whether Buddhism cares more about individual virtue than saving whole ecosystems.',
+      simpleIntroHi:
+        'पहली नज़र में Buddhism धरती का सबसे हरियाली-पसंद धर्म लगता है: यह हर साँस लेने वाले जीव के प्रति दया सिखाता है और बताता है कि कोई भी चीज़ अपने आप अकेली नहीं खड़ी होती। लेकिन थोड़ा रुककर करीब से देखिए। प्राचीन बौद्ध ग्रंथ कई बार जंगली प्रकृति को अस्थिर, खतरनाक और दुखों से भरा बताते हैं—ऐसी जगह जिससे बाहर निकलना (निब्बान) लक्ष्य है, न कि जिसे बचाकर रखना। यह unit एक पैना सवाल उठाता है: क्या व्यक्तिगत जागरण पर टिकी एक परंपरा सचमुच आधुनिक पर्यावरण नैतिकता (environmental ethics) की बुनियाद बन सकती है? यहाँ आप Ahiṃsā, Paṭiccasamuppāda और holism पर विद्वानों की बहस को समझेंगे।',
       readingGuides: [
         {
           citation: 'Harris, I. (2000). Buddhism and Ecology.',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'People often assume Buddhism is automatically eco-friendly because monks avoid stepping on insects. Ian Harris shows the picture is trickier: early texts often treat wild nature as chaotic and focus on escaping rebirth rather than saving habitats. Caring for trees or rivers usually mattered only as an expression of inner gentleness, not modern conservation.',
           deepInsight:
             'Harris exposes a category gap between descriptive causality and ecological normativity: paticcasamuppada (dependent origination) originally explains how craving and suffering arise, not that ecosystems possess intrinsic moral rights. Treating traditional Buddhist compassion toward sentient beings as equivalent to modern deep ecology risks anachronistic projection unless re-grounded philosophically.',
+          simpleTakeawayHi:
+            'लोग अक्सर मान लेते हैं कि क्योंकि बौद्ध भिक्षु कीड़ों को कुचलने से बचते हैं, इसलिए Buddhism अपने-आप eco-friendly है। Ian Harris दिखाते हैं कि तस्वीर इतनी सीधी नहीं है: शुरुआती ग्रंथ अक्सर जंगली प्रकृति को उलझा हुआ मानते हैं और पारिस्थितिकी बचाने के बजाय पुनर्जन्म के दुख से निकलने पर ध्यान देते हैं। पेड़ों या नदियों की देखभाल आमतौर पर अंदरूनी कोमलता दिखाने का जरिया थी, न कि आधुनिक पर्यावरण संरक्षण।',
+          deepInsightHi:
+            'Harris वर्णनात्मक कारण-कार्य (descriptive causality) और पारिस्थितिक कर्तव्य (ecological normativity) के बीच का बड़ा फर्क उजागर करते हैं: Paṭiccasamuppāda मूल रूप से यह समझाता है कि तृष्णा और दुख कैसे पैदा होते हैं, न कि यह कि ecosystems के पास अपने नैतिक अधिकार हैं। इसलिए जीवों के प्रति पारंपरिक बौद्ध करुणा को बिना दार्शनिक पुनर्व्याख्या के सीधे आधुनिक Deep Ecology मान लेना ऐतिहासिक रूप से गलत होगा।',
         },
         {
           citation: 'James, S. P. (2007). Against Holism: Rethinking Buddhist Environmental Ethics.',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Many writers say Buddhism saves the planet because everything is one giant connected web, so hurting a forest hurts yourself. Simon James replies that this cosmic oneness can actually weaken real responsibility: if everything blurs together, we lose sight of distinct injured animals and trees. A better Buddhist ethic rests on humble virtue and mindful care.',
           deepInsight:
             'James critiques holistic interpretations of sunyata (emptiness) and interconnectedness for collapsing moral distinctions and inviting quietism—if every change is equally part of the interdependent whole, environmental harm loses clear normative urgency. Instead, he reconstructs Buddhist environmentalism through virtue ethics, where cultivation of non-greed and compassion generates concrete ecological restraint.',
+          simpleTakeawayHi:
+            'कई लेखक कहते हैं कि Buddhism धरती को इसलिए बचाता है क्योंकि सब कुछ एक विशाल जुड़े हुए जाल का हिस्सा है, सो जंगल को चोट पहुँचाना खुद को चोट पहुँचाना है। Simon James जवाब देते हैं कि यह विशाल ’एकता’ असल जिम्मेदारी को कमज़ोर कर सकती है: अगर सब कुछ आपस में घुल जाए, तो हम अलग-अलग घायल जानवरों और कटते पेड़ों को अनदेखा कर सकते हैं। बेहतर बौद्ध पर्यावरण नीति विनम्र सद्गुण (virtue) और सजग देखभाल पर टिकी है।',
+          deepInsightHi:
+            'James Śūnyatā और जुड़ाव की holistic व्याख्याओं की आलोचना करते हैं कि वे नैतिक भेद मिटाकर निष्क्रियता (quietism) ला सकती हैं—अगर हर बदलाव एक ही जुड़े हुए पूरे (whole) का हिस्सा है, तो पर्यावरण के नुकसान की तात्कालिकता धुंधली पड़ जाती है। इसके बजाय वे बौद्ध पर्यावरणवाद को virtue ethics पर खड़ा करते हैं, जहाँ लोभ न करना और करुणा का अभ्यास ठोस पारिस्थितिक संयम पैदा करता है।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Ahiṃsā, Sentient Ethics, and the Buddhist Ambiguity Toward Nature (Harris 2000)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Ahiṃsā (अहिंसा), Mettā (मैत्री) और Karuṇā (करुणा) बौद्ध नैतिकता के केंद्र में हैं। अगर कोई सैलानी देखे कि भिक्षु नदियों को गंदा करने से रोकते हैं और कीड़ों को नहीं कुचलते, तो वह उन्हें आधुनिक पर्यावरणवादी मान लेगा; लेकिन Ian Harris (2000) समझाते हैं कि भिक्षुओं का यह संयम संवेदनशील जीवों को दुख देने से बचने और अपनी साधना की पवित्रता रखने के लिए था, न कि आधुनिक अर्थ में biodiversity बचाने के लिए।',
+          simpleDeepHi:
+            'Harris (2000) के ग्रंथ-परीक्षण से तीन बातें साफ होती हैं: बौद्ध नियम (Sīla और Vinaya) सीधे महसूस करने वाले जीवों (sentient beings) की रक्षा करते हैं, जबकि गैर-संवेदनशील चट्टानों या पूरे ecosystems के अपने अधिकार वहाँ मुख्य विषय नहीं हैं। इसलिए प्राचीन बौद्ध शिक्षाओं से आधुनिक पर्यावरण-संरक्षण निकालने के लिए ईमानदार व्याख्यात्मक पुल बनाने की ज़रूरत है।',
           layer1_whatIsIt:
             '**Ahiṃsā** (non-harming / non-violence) stands at the heart of the first Buddhist moral precept (*pāṇātipātā veramaṇī*—abstaining from destroying living beings), supplemented by *mettā* (loving-kindness) and *karuṇā* (compassion). Yet **Ian Harris (`2000`)** demonstrates that classical Buddhist attitudes toward nature are **philosophically ambivalent** rather than uniformly “environmentalist”: the natural world is revered as a quiet backdrop for ascetic practice (*arañña*) yet simultaneously diagnosed as *saṃsāra*—impermanent (*anicca*), unsatisfactory (*dukkha*), and marked by decay.',
           layer2_whyItMattersAndAnalogy:
@@ -102,6 +118,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Paṭiccasamuppāda (Dependent Origination): Descriptive Causality vs. Ecological Normativity',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Paṭiccasamuppāda (संस्कृत: Pratītyasamutpāda) यानी Dependent Origination सिखाता है कि कोई भी चीज़ अकेले स्वतंत्र रूप से नहीं पैदा होती—हर चीज़ कारणों और शर्तों पर निर्भर होकर जन्म लेती है। आधुनिक eco-Buddhists इसे तुरंत पर्यावरण के इस नियम के बराबर मान लेते हैं कि ’सब कुछ जुड़ा है इसलिए प्रकृति बचाओ’, जबकि Harris और James चेतावनी देते हैं कि सिर्फ कारणों के जुड़े होने से खुद-ब-खुद कोई नैतिक आदेश नहीं निकल आता।',
+          simpleDeepHi:
+            'जैसे कोई डॉक्टर बीमारी के संक्रमण की कड़ी को इसलिए समझता है ताकि उस कड़ी को तोड़कर मरीज़ को ठीक कर सके, वैसे ही Nikāyas में Paṭiccasamuppāda की बारह कड़ियाँ (Twelve Nidānas) यह बताती हैं कि अज्ञान (avijjā) और तृष्णा (taṇhā) से दुख (dukkha) कैसे बनता है ताकि उसे रोका जा सके। इसे पर्यावरण रक्षा से जोड़ने के लिए सिर्फ causal metaphysics नहीं, बल्कि करुणा और अलोभ जैसे नैतिक गुणों का सहारा चाहिए।',
           layer1_whatIsIt:
             '**Paṭiccasamuppāda** (*Sanskrit: pratītyasamutpāda*)—**dependent origination / conditioned co-arising**—teaches that no phenomenon exists independently; every event arises in dependence upon conditions (*imasmiṃ sati idaṃ hoti*: “when this is, that comes to be”). Modern eco-Buddhists often equate this doctrine directly with the ecological principle that “everything in an ecosystem is interconnected.”',
           layer2_whyItMattersAndAnalogy:
@@ -121,6 +141,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Simon P. James (2007): Against Holism & Rethinking Buddhist Environmental Ethics',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '‘Against Holism’ (2007) में Simon P. James इस प्रचलित बात को नकारते हैं कि बौद्ध Anattā (अनात्म) और Śūnyatā का मतलब एक विशाल ब्रह्मांडीय ’बड़ा स्व’ (Gaia-Self) बन जाना है, जिससे जंगल बचाना खुद को बचाना हो। James व्यंग्य से कहते हैं कि इससे अहंकार खत्म नहीं होता, बल्कि पूरी धरती को ही अपना बड़ा अहंकार मान लिया जाता है—जबकि असली बौद्ध मार्ग लोभ कम करने और छोटे-बड़े जीवों की विनम्र देखभाल करने में है।',
+          simpleDeepHi:
+            'James के अनुसार Anattā किसी स्थायी आत्मा के न होने की बात है, न कि एक नए विशाल एकत्व (monistic Whole) को गढ़ने की। Holism व्यक्तिगत जीवों के दर्द को धुंधला कर देता है और ’सब कुछ अपने आप ठीक चल रहा है’ जैसी निष्क्रियता ला सकता है; इसके उलट, अलोभ (non-greed), करुणा और सजगता (mindfulness) पर आधारित Virtue Ethics बौद्ध पर्यावरण नीति को ठोस आधार देती है।',
           layer1_whatIsIt:
             'In **“Against Holism: Rethinking Buddhist Environmental Ethics” (`2007`)**, **Simon P. James** challenges the dominant scholarly consensus that Buddhism supports **Deep Ecology’s metaphysical holism** (the view that *anattā* / *śūnyatā* dissolves individual boundaries into a single cosmic Whole whose Self-realization obliges us to protect nature). James argues that **holism is both un-Buddhist and ethically dangerous**, proposing instead a **non-holistic Buddhist virtue ethics** grounded in mindfulness, humility, compassion, and overcoming the three unwholesome roots.',
           layer2_whyItMattersAndAnalogy:
@@ -231,6 +255,8 @@ const suite: CourseStudySuite = {
         'Examines the Western ecological critique of Christianity (`Lynn White Jr.`) alongside constructive Christian responses centered on **Stewardship**, **Sacramentalism**, **Eschatology (`John F. Haught 2004`)**, and **Old Testament eco-theology & virtues (`Susan Power Bratton 1986`)**.',
       simpleIntro:
         'Imagine hearing a famous line from Genesis telling humans to "subdue" the earth and "have dominion" over every creature. Critics once blamed that single verse for modern ecological ruin, arguing that Christianity treats nature as mere raw material for human use. This unit steps back to test whether that accusation is fair. You will compare three Christian attitudes—indifference toward a passing earth, faithful stewardship of God’s garden, and deep cosmic solidarity—and rediscover forgotten Old Testament poetry where mountains, wild goats, and oceans praise God independently of human utility.',
+      simpleIntroHi:
+        'कल्पना कीजिए आप Genesis की एक मशहूर पंक्ति सुनते हैं जिसमें इंसान से कहा गया है कि वह धरती को अपने काबू में करे (’subdue’) और हर जीव पर राज (’dominion’) करे। आलोचकों ने एक दौर में इसी पंक्ति को आधुनिक पर्यावरण संकट का ज़िम्मेदार ठहराया और कहा कि ईसाई सोच प्रकृति को सिर्फ इंसान के इस्तेमाल का कच्चा माल मानती है। यह unit एक कदम पीछे हटकर परखती है कि क्या यह आरोप सचमुच सही है। आप ईसाई नज़रिए के तीन रूपों—गुज़रती दुनिया से बेपरवाही, ईश्वर के बगीचे की ज़िम्मेदार रखवाली (Stewardship), और पूरी सृष्टि से गहरा नाता—की तुलना करेंगे, और Old Testament की उन भूली हुई कविताओं को पढ़ेंगे जहाँ पहाड़, जंगली बकरियाँ और समुद्र इंसान के काम आए बिना भी ईश्वर की महिमा करते हैं।',
       readingGuides: [
         {
           citation: 'Haught, J. F. (2004). Christianity and Ecology.',
@@ -238,6 +264,10 @@ const suite: CourseStudySuite = {
             'If heaven is our real home, why bother cleaning up a temporary planet? John Haught sorts Christian responses into three paths: an apologetic view defending stewardship, a sacramental view seeing God’s beauty shining inside nature, and an eschatological view trusting that God’s future promise includes renewing the whole earth, not abandoning it.',
           deepInsight:
             'Haught counters Lynn White Jr.’s dominion critique by moving beyond anthropocentric stewardship alone. By synthesizing sacramental theology (creation as divine self-expression) with an evolutionary eschatology of cosmic promise, he avoids both dualistic otherworldliness and pantheistic collapse, grounding ecological care in hope for creation’s ongoing transformation.',
+          simpleTakeawayHi:
+            'अगर असली घर स्वर्ग है, तो इस अस्थायी धरती को साफ रखने की मेहनत क्यों की जाए? John Haught ईसाई जवाबों को तीन रास्तों में बाँटते हैं: एक Apologetic नज़रिया जो ज़िम्मेदार रखवाली (Stewardship) सिखाता है, एक Sacramental नज़रिया जो प्रकृति के भीतर ईश्वर की सुंदरता देखता है, और एक Eschatological नज़रिया जो भरोसा दिलाता है कि ईश्वर की आने वाली योजना में पूरी धरती का नया होना शामिल है, न कि इसे त्याग देना।',
+          deepInsightHi:
+            'Haught Lynn White Jr. की dominion वाली आलोचना का जवाब सिर्फ इंसान-केंद्रित Stewardship तक सीमित न रहकर देते हैं। वे Sacramental theology (सृष्टि ईश्वर की अभिव्यक्ति के रूप में) को विकासवादी Eschatology (पूरे ब्रह्मांड के भविष्य की आशा) के साथ जोड़ते हैं, जिससे न तो दूसरी दुनिया के प्रति पलायन बचता है और न ही pantheism की उलझन—बल्कि पर्यावरण सेवा सृष्टि के रूपांतरण की उम्मीद से जुड़ती है।',
         },
         {
           citation: 'Bratton, S. P. (1986). Christian Eco-Theology and the Old Testament.',
@@ -245,6 +275,10 @@ const suite: CourseStudySuite = {
             'People fixate on Genesis 1:28, as if the whole Bible just hands humans a blank check to exploit the earth. Susan Power Bratton reads the wider Old Testament—Psalms, Job, and Sabbath laws—and finds God caring directly for wild animals, storms, and land rest, reminding humans they are guests, not absolute owners.',
           deepInsight:
             'Bratton demonstrates that Genesis’s "dominion" (radah) sits inside a covenantal framework where nature retains independent theocentric value. Passages like Job 38–41 decenter human mastery by depicting God’s direct delight in untamed creatures useless to agriculture, establishing non-utilitarian norms of land sabbath and ecological restraint.',
+          simpleTakeawayHi:
+            'लोग सिर्फ Genesis 1:28 पर अटक जाते हैं, मानो पूरी बाइबिल इंसान को धरती लूटने का खाली चेक देती हो। Susan Power Bratton पूरा Old Testament—Psalms, Job और Sabbath के नियम—पढ़कर दिखाती हैं कि ईश्वर जंगली जानवरों, तूफानों और ज़मीन के आराम की भी सीधी परवाह करते हैं, और इंसान को याद दिलाते हैं कि वह मालिक नहीं, सिर्फ एक मेहमान है।',
+          deepInsightHi:
+            'Bratton साबित करती हैं कि Genesis का ’dominion’ (rādâ) एक covenantal ढाँचे के भीतर आता है जहाँ प्रकृति का अपना स्वतंत्र ईश्वर-केंद्रित (theocentric) मूल्य है। Job 38–41 जैसे हिस्से इंसानी वर्चस्व को तोड़ते हुए दिखाते हैं कि ईश्वर खेती के काम न आने वाले जंगली जीवों में भी आनंद लेते हैं—जिससे भूमि के Sabbath विश्राम और पारिस्थितिक संयम के गैर-उपयोगितावादी नियम निकलते हैं।',
         },
       ],
       concepts: [
@@ -252,6 +286,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'The Stewardship Debate & John F. Haught’s (2004) Three Eco-Theological Approaches',
           tier: 'Basic',
+          simpleBasicsHi:
+            'John F. Haught (2004) इतिहासकार Lynn White Jr. के इस मशहूर आरोप से टकराते हैं कि पश्चिमी ईसाईयत (खासकर Genesis 1:26–28 के ’dominion’ विचार) ने प्रकृति से पवित्रता छीनकर आधुनिक विनाश को बढ़ावा दिया। इसे ऐसे समझिए जैसे किसी पुराने परिवार के घर पर मोहल्ले में बाढ़ लाने का आरोप लगे—Haught बताते हैं कि ईसाईयत में एक हिस्सा सिर्फ ’रखवाला’ (Steward) बनने की बात करता है, दूसरा प्रकृति को ईश्वर का दर्पण (Sacramental) मानता है, और तीसरा आने वाले भविष्य की आशा (Eschatological) में पूरी धरती की सुरक्षा देखता है।',
+          simpleDeepHi:
+            'Haught के तीन-चरणीय मॉडल में: (1) Apologetic Approach ’dominion’ को देखभाल करने वाले सेवक के रूप में समझाता है; (2) Sacramental Approach प्रकृति को ईश्वर की मौजूदगी का चिह्न मानता है; और (3) Eschatological Approach (Romans 8 से जुड़ा) यह दिखाता है कि सृष्टि को छोड़ने की बजाय उसका उद्धार और नवीनीकरण ही ईसाई आशा है, जो अन्य-लोक की उदासीनता को दूर करता है।',
           layer1_whatIsIt:
             'In **“Christianity and Ecology” (`2004`)**, theologian **John F. Haught** confronts the **“Ambiguity of Christianity”**: historian **Lynn White Jr.** famously blamed Western Christianity—especially **Genesis 1:26–28** (“fill the earth and subdue it; have dominion”)—for stripping nature of sacred spirits and fueling modern ecological destruction. Haught maps three distinct Christian responses: **Apologetic (`Stewardship`)**, **Sacramental**, and **Eschatological**.',
           layer2_whyItMattersAndAnalogy:
@@ -271,6 +309,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Susan Power Bratton (1986): Old Testament Eco-Theology Beyond Genesis 1:28',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Susan Power Bratton (1986) दिखाती हैं कि पूरे Old Testament को सिर्फ Genesis 1:28 की दो पंक्तियों से आँकना वैसा ही है जैसे दो तेज़ बाजों की आवाज़ सुनकर पूरी सिम्फनी का फैसला कर देना। वे Job 38–41, Psalm 104, Noah के साथ जीवों का करार (Genesis 9) और खेतों को हर सातवें साल खाली छोड़ने के Sabbath नियमों को सामने लाती हैं, जहाँ प्रकृति की कीमत इंसान के फायदे से पहले ही तय हो चुकी होती है।',
+          simpleDeepHi:
+            'Bratton के पाँच स्तंभ दिखाते हैं कि Genesis 1 में इंसान के आने से पहले ही ईश्वर सृष्टि को ’good’ (ṭôb) घोषित कर देते हैं, यानी प्रकृति का मूल्य मानव पर निर्भर नहीं है। Job 38–41 में जंगली शेर, पहाड़ी बकरी और समुद्री जीव इंसान की उपयोगिता से आज़ाद दिखाए गए हैं, जो एक स्पष्ट Theocentric Eco-Ethic की नींव रखते हैं।',
           layer1_whatIsIt:
             'In **“Christian Eco-Theology and the Old Testament” (`1986`)**, ecologist and theologian **Susan Power Bratton** demonstrates that reducing Hebrew scripture to **Genesis 1:28** (“dominion”) caricatures the text. Across **Genesis 9 (`Noahic Covenant`)**, **Job 38–41**, **Psalm 104**, **Levitical/Deuteronomic agricultural laws**, and the **Prophets**, the Old Testament establishes a thoroughly **theocentric (`God-centered`), non-anthropocentric** valuation of wild nature.',
           layer2_whyItMattersAndAnalogy:
@@ -290,6 +332,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Christian Ecological Virtues: Humility, Gratitude, Justice, Hope & Cosmic Solidarity',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Unit 2 के दोनों विचारकों को मिलाकर ईसाई पर्यावरण-सद्गुण (Christian Ecological Virtues) सामने आते हैं—जैसे विनम्रता (Humility), Sabbath जैसा संयम, कृतज्ञता (Gratitude), न्याय और पूरी सृष्टि से भाईचारा। सिर्फ कानून बना देने से प्रदूषण नहीं रुकता क्योंकि लालची लोग रास्ते निकाल ही लेते हैं; इसके उलट St. Francis of Assisi जैसा चरित्र सूर्य, जल और जीवों को भाई-बहन मानकर भीतर से बदलाव लाता है।',
+          simpleDeepHi:
+            'संरचनात्मक रूप से, ये सद्गुण बाइबिल की जड़ों से निकलते हैं: Genesis 2:7 में इंसान (’ādām) को मिट्टी (’ădāmâ) से बना बताकर मालिक होने का घमंड तोड़ा जाता है (humus से humility), Sabbath आराम अति-उत्पादन रोकता है, और Eco-Justice गरीबों की रक्षा को धरती की रक्षा से जोड़ता है, जिससे प्रभुत्व की जगह सृष्टि के साथ सह-अस्तित्व बनता है।',
           layer1_whatIsIt:
             'Synthesizing **Unit 2 (`Haught 2004` and `Bratton 1986`)**, **Christian ecological virtues** translate biblical doctrine into moral habits opposing consumerist domination: **cosmic humility** (rejecting human absolutism), **Sabbath restraint and simplicity**, **gratitude** (seeing creation as undeserved divine gift), **eco-justice** (linking care for the poor and the land), and **eschatological hope** (sustaining ecological action without despair).',
           layer2_whyItMattersAndAnalogy:
@@ -400,6 +446,8 @@ const suite: CourseStudySuite = {
         'Investigates Hindu ecological principles of cosmic interconnectedness, *dharma*, *yajña*, *pañcamahābhūta*, and welfare of all beings (*vasudhaiva kuṭumbakam*, *lokasaṅgraha*) via **O. P. Dwivedi (`2001`)**, alongside **Vasudha Narayanan’s (`1997`)** analysis of tree-merit (*“One Tree Is Equal to Ten Sons”*), population, consumption, and the theory–practice gap.',
       simpleIntro:
         'Walk beside a sacred river in India and you immediately feel a paradox: millions of devotees revere the water as a living goddess, yet industrial waste and plastic still choke its banks. How can deep reverence sit beside everyday pollution? This unit looks at Hinduism’s rich ecological heritage—seeing the Earth as sacred mother, trees as blessings, and all beings as bound by dharma (moral and cosmic order). You will learn both why traditional Hindu texts celebrate ecological balance and why religious devotion alone fails unless paired with civic action against modern consumerism.',
+      simpleIntroHi:
+        'भारत की किसी पवित्र नदी के किनारे चलिए और आपको तुरंत एक अजीब विरोधाभास महसूस होगा: करोड़ों श्रद्धालु उस जल को जीवित देवी मानकर पूजते हैं, फिर भी फैक्ट्री का कचरा और प्लास्टिक उसके किनारों को घोंटते रहते हैं। इतनी गहरी श्रद्धा और रोज़मर्रा का प्रदूषण एक साथ कैसे चल सकते हैं? यह unit हिंदू धर्म की समृद्ध पारिस्थितिक विरासत—धरती को पवित्र माँ, पेड़ों को वरदान और सभी जीवों को Dharma (नैतिक और ब्रह्मांडीय व्यवस्था) से जुड़ा मानने—की पड़ताल करती है। आप समझेंगे कि प्राचीन ग्रंथ कैसे संतुलन सिखाते हैं और क्यों सिर्फ धार्मिक भक्ति तब तक नाकाफी है जब तक उसे आधुनिक consumerism के खिलाफ नागरिक जिम्मेदारी से न जोड़ा जाए।',
       readingGuides: [
         {
           citation: 'Dwivedi, O. P. (2001). Dharmic Ecology.',
@@ -407,6 +455,10 @@ const suite: CourseStudySuite = {
             'Think of dharma as the quiet rulebook that keeps family, society, and nature from falling apart. O. P. Dwivedi explains that in Hindu thought, forests, rivers, and animals are not dead scenery—they share the same divine spark. True duty means living simply so that all living beings can flourish together.',
           deepInsight:
             'Dwivedi frames dharmic ecology around vasudhaiva kutumbakam (the world as one family) and sarva-bhuta-hita (welfare of all beings), linking Vedic cosmic order (rta) to ecological limits. Crucially, he highlights how colonial and industrial models displaced sacred restraint, requiring a retrieval of dharmic trusteeship over private extraction.',
+          simpleTakeawayHi:
+            'Dharma को उस शांत नियम-व्यवस्था की तरह समझिए जो परिवार, समाज और प्रकृति को बिखरने से बचाती है। O. P. Dwivedi समझाते हैं कि हिंदू चिंतन में जंगल, नदियाँ और जानवर कोई बेजान सजावट नहीं हैं—उन सबमें एक ही दिव्य चेतना की चमक है। सच्चा कर्तव्य यही है कि सादगी से जिया जाए ताकि सभी जीव एक साथ फल-फूल सकें।',
+          deepInsightHi:
+            'Dwivedi Dharmic Ecology को Vasudhaiva Kuṭumbakam (पूरी दुनिया एक परिवार) और Sarva-Bhūta-Hita (सभी जीवों का कल्याण) के इर्द-गिर्द बुनते हैं, और वैदिक Ṛta (ब्रह्मांडीय लय) को पर्यावरणीय सीमाओं से जोड़ते हैं। वे यह भी रेखांकित करते हैं कि औपनिवेशिक और औद्योगिक मॉडलों ने इस पवित्र संयम की जगह निजी शोषण को दे दी, जिसे रोकने के लिए धर्मिक ट्रस्टीशिप को फिर से जगाना ज़रूरी है।',
         },
         {
           citation: 'Narayanan, V. (1997). One Tree Is Equal to Ten Sons: Hindu Responses to Ecology, Population, and Consumption.',
@@ -414,6 +466,10 @@ const suite: CourseStudySuite = {
             'Why would an ancient text say planting one tree equals raising ten sons? Vasudha Narayanan uses this striking proverb to show how Hindu traditions praised restraint and tree-planting—yet she also warns against romanticizing the past. Ritual purity (keeping a shrine clean) does not automatically solve civic pollution unless communities turn devotion into public care.',
           deepInsight:
             'Narayanan sharply diagnoses the purity–cleanliness paradox: ritual suddhi (sacred purity) and civic safai (physical cleanliness) operate under different logics, explaining why revered rivers suffer severe degradation. Her work bridges textual dharma, temple-sponsored reforestation, and feminist critiques of son-preference, showing how lived ritual practices must adapt to address population and consumerism.',
+          simpleTakeawayHi:
+            'एक प्राचीन कहावत क्यों कहती है कि एक पेड़ लगाना दस बेटों को पालने के बराबर है? Vasudha Narayanan इस अनोखे श्लोक से दिखाती हैं कि हिंदू परंपरा ने संयम और वृक्षारोपण की खूब तारीफ की—लेकिन वे अतीत को जरूरत से ज्यादा रूमानी बनाने से भी आगाह करती हैं। मंदिर की रस्म वाली शुद्धता (ritual purity) अपने-आप सड़क या नदी की सफाई नहीं बन जाती, जब तक लोग भक्ति को सार्वजनिक देखभाल में न बदलें।',
+          deepInsightHi:
+            'Narayanan Purity–Cleanliness Paradox को पैने ढंग से पकड़ती हैं: धार्मिक शुद्धता (śuddhi) और नागरिक सफाई (safai) अलग-अलग तर्क पर चलती हैं, जिससे यह समझ आता है कि पूजी जाने वाली नदियाँ भी क्यों मैली होती हैं। उनका काम संस्कृत शास्त्रों के धर्म, मंदिरों द्वारा वृक्षारोपण और बेटे की चाह पर नारीवादी समीक्षा को जोड़कर दिखाता है कि जनसंख्या और उपभोग से लड़ने के लिए जीवित परंपराओं को खुद को ढालना होगा।',
         },
       ],
       concepts: [
@@ -421,6 +477,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'O. P. Dwivedi (2001): Dharmic Ecology, Cosmic Interconnectedness & Welfare of All',
           tier: 'Basic',
+          simpleBasicsHi:
+            '‘Dharmic Ecology’ (2001) में O. P. Dwivedi हिंदू पर्यावरण दृष्टि की चार जड़ें रखते हैं: Dharma (जो सबको थामे रखे), Īśā Upaniṣad का विचार कि सब कुछ ईश्वरीय है, पाँच तत्वों (Pañcamahābhūta) और धरती माँ (Bhūmi) की पवित्रता, और Yajña यानी प्रकृति के साथ देने-लेने का रिश्ता। जहाँ एक साधारण अर्थशास्त्री जंगल की नदी को सिर्फ बिकाऊ ’प्राकृतिक पूँजी’ मानता है, वहीं Dharmic Ecology उसे एक पवित्र और जीवित साथी के रूप में देखती है।',
+          simpleDeepHi:
+            'Dwivedi के अनुसार वैदिक Ṛta समाज और प्रकृति में Dharma के रूप में उतरता है, जहाँ अधिकार हमेशा कर्तव्यों से जुड़े रहते हैं। Īśā Upaniṣad के पहले मंत्र (’तेन त्यक्तेन भुञ्जीथाः’—त्याग के साथ भोग करो) और Vasudhaiva Kuṭumbakam के जोड़ से पर्यावरण की रक्षा कोई वैकल्पिक शौक नहीं, बल्कि इंसान का बुनियादी पवित्र कर्तव्य बन जाती है।',
           layer1_whatIsIt:
             'In **“Dharmic Ecology” (`2001`)**, **O. P. Dwivedi** presents the classical Hindu ecological worldview grounded in **dharma** (cosmic and moral order that “upholds” all existence, from *√dhṛ*), **divine immanence** (*Īśā Upaniṣad* 1: all is pervaded by the Divine), the sacredness of the **five great elements (*pañcamahābhūta*)** and **Mother Earth (*Bhūmi Sūkta*)**, and moral duties toward **the welfare of all beings (*sarvabhūtahita*, *lokasaṅgraha*, *vasudhaiva kuṭumbakam*)**.',
           layer2_whyItMattersAndAnalogy:
@@ -440,6 +500,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Vasudha Narayanan (1997): “One Tree Is Equal to Ten Sons” — Ecology, Population & Consumption',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Vasudha Narayanan (1997) Matsya और Varāha Purāṇa के मशहूर वचन ’दस पुत्रों के बराबर एक वृक्ष है’ (daśa-putra-samo drumaḥ) का हवाला देकर वनों की कटाई, जनसंख्या और उपभोग पर हिंदू प्रतिक्रिया दिखाती हैं। अक्सर लोग मानते हैं कि हिंदू परंपरा में सिर्फ बेटे पैदा करने पर ज़ोर है, लेकिन खुद पुराणों में ही तालाब खुदवाना और पेड़ लगाना वंश चलाने से बड़ा पुण्य (puṇya) बताया गया है।',
+          simpleDeepHi:
+            'Narayanan तीन स्तरों पर काम करती हैं: संस्कृत शास्त्रों और पुराणों में वृक्षारोपण (vṛkṣāropaṇa) का महत्व, तिरुमाला जैसे मंदिरों में प्रसाद के रूप में पौधे बाँटने की संस्थागत पहल, और महिलाओं की लोक-परंपराओं (जैसे तुलसी पूजा और रंगोली) का योगदान। इन तीनों को जोड़कर वे दिखाती हैं कि जनसंख्या दबाव और उपभोक्तावाद का मुकाबला परंपरा के भीतर मौजूद संसाधनों से ही किया जा सकता है।',
           layer1_whatIsIt:
             'In her landmark article **“‘One Tree Is Equal to Ten Sons’: Hindu Responses to the Problems of Ecology, Population, and Consumption” (`1997`)**, **Vasudha Narayanan** cites the *Matsya/Varāha Purāṇa* maxim (*daśa-putra-samo drumaḥ*)—ranking planting **one tree above fathering ten sons**—to show how Hindu traditions address **deforestation, population growth, and overconsumption** not only via Sanskrit philosophy, but through **Purāṇic texts, temple rituals (`Vṛkṣa Prasāda`), and women’s domestic practices**.',
           layer2_whyItMattersAndAnalogy:
@@ -459,6 +523,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'The Purity–Cleanliness Paradox & Hindu Responses to Modern Consumerism',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Dwivedi और Narayanan दोनों एक अहम विरोधाभास—Purity–Cleanliness Paradox—पर रोशनी डालते हैं। इसे ऐसे समझिए कि कोई अपने घर की कीमती थाली को ’आशीर्वादित और पवित्र’ मानकर रोज़ उसमें खाना खाए पर उसे कभी धोए ही नहीं! इसी तरह लोग गंगा को आध्यात्मिक रूप से पवित्र (pavitra) मानकर सोचते हैं कि वह खुद सब मैल साफ कर लेगी, और उसके भौतिक रूप को गंदा करते रहते हैं।',
+          simpleDeepHi:
+            'असल में परंपरागत धर्मशास्त्र भी नदियों में गंदगी डालने से मना करते हुए शारीरिक और पर्यावरणीय स्वच्छता (śauca) का नियम देते हैं, लेकिन लोकप्रिय भक्ति में आध्यात्मिक पवित्रता (pavitra) को भौतिक सफाई से काट दिया गया। आधुनिक consumerism से लड़ने के लिए हिंदू नीतिशास्त्र Aparigraha (असंग्रह) और Dharma के ज़रिए Artha व Kāma को नियंत्रित करने पर ज़ोर देता है।',
           layer1_whatIsIt:
             'A central insight across **Dwivedi (`2001`)** and **Narayanan (`1997`)** is the **Purity–Cleanliness Paradox** alongside Hindu critiques of **modern consumerism**: while Hindu cosmology views rivers like the *Gaṅgā* as ritually pure (*pavitra*) and teaches *aparigraha* (non-possessiveness), conflating metaphysical sanctity with physical immunity—combined with unbridled industrial/domestic consumption—produces severe ecological degradation.',
           layer2_whyItMattersAndAnalogy:
@@ -569,6 +637,8 @@ const suite: CourseStudySuite = {
         'Examines the integrated understanding and real-world practical dimensions of Hindu ecology through **Santosh Kumar (`2012`)** (*“Three dimensions of Hindu ecology: soil, soul and society”*), connecting Vedic *Bhūmi Sūkta* (*Atharva Veda* XII.1) and *pañcamahābhūta* cosmology to inner spiritual transformation and sustainable social action.',
       simpleIntro:
         'Reading ancient hymns about Mother Earth feels inspiring, yet an obvious question remains: how do those beliefs change the way we farm, shop, vote, and organize a neighborhood today? This final unit brings Hindu ecology down to earth through a clear three-part lens: soil, soul, and society. You will explore how Vedic praise of the five natural elements connects to inner self-discipline and Gandhi’s ideal of sarvodaya (the uplift of all), testing what sustainable living looks like when personal character and fair social institutions work hand in hand.',
+      simpleIntroHi:
+        'धरती माँ के प्राचीन मंत्र पढ़ना प्रेरणादायक लगता है, लेकिन एक सीधा सवाल सामने खड़ा रहता है: ये विश्वास आज हमारे खेती करने, खरीदारी करने, वोट देने और मोहल्ले को व्यवस्थित रखने के तरीके को कैसे बदलते हैं? यह आखिरी unit हिंदू पारिस्थितिकी को ज़मीन पर उतारने के लिए एक तीन-हिस्सों वाला साफ नज़रिया देती है: Soil, Soul और Society। आप देखेंगे कि पाँच प्राकृतिक तत्वों का वैदिक सम्मान कैसे अंदरूनी आत्म-संयम और गांधी जी के Sarvodaya (सबके उदय) के आदर्श से जुड़ता है, और जब निजी चरित्र व न्यायपूर्ण सामाजिक संस्थाएँ हाथ मिलाती हैं तो टिकाऊ जीवन कैसा दिखता है।',
       readingGuides: [
         {
           citation: 'Kumar, S. (2012). Three Dimensions of Hindu Ecology: Soil, Soul and Society.',
@@ -576,6 +646,10 @@ const suite: CourseStudySuite = {
             'Santosh Kumar offers a memorable three-word map for green living: soil, soul, and society. Soil means respecting earth, water, and air as sacred life-support; soul means taming our own endless greed; society means sharing fairly so no one starves while others waste. Ecology fails if we fix only one of the three.',
           deepInsight:
             'Kumar synthesizes the Atharvaveda’s Bhumi Sukta and the pancamahabhuta (five great elements) framework with Advaitic self-discipline and Gandhian sarvodaya. His triadic model prevents ecological ethics from collapsing into either technocratic resource management (soil without soul) or private asceticism indifferent to structural poverty and environmental justice (soul without society).',
+          simpleTakeawayHi:
+            'Santosh Kumar हरित जीवन का एक यादगार तीन-शब्दों का नक्शा देते हैं: Soil, Soul और Society। Soil का मतलब है धरती, पानी और हवा का पवित्र जीवन-आधार के रूप में सम्मान; Soul का मतलब है अपने भीतर के असीम लालच को काबू करना; और Society का मतलब है मिल-बाँटकर रहना ताकि कुछ लोग बर्बाद करें और बाकी भूखे न मरें। इनमें से सिर्फ एक को सुधारने से पर्यावरण नहीं बचेगा।',
+          deepInsightHi:
+            'Kumar Atharvaveda के Bhūmi Sūkta और Pañcamahābhūta ढाँचे को Advaitic आत्म-अनुशासन और गांधीवादी Sarvodaya के साथ जोड़ते हैं। उनका यह त्रिकोणीय मॉडल पर्यावरण-नैतिकता को दो खतरों से बचाता है: न तो यह सिर्फ तकनीकी संसाधन प्रबंधन (आत्मा के बिना मिट्टी) बनकर रह जाता है, और न ही संरचनात्मक गरीबी व न्याय से कटकर निजी संन्यास (समाज के बिना आत्मा) बनता है।',
         },
       ],
       concepts: [
@@ -583,6 +657,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Santosh Kumar (2012): Understanding Hindu Ecology Through Soil, Soul, and Society',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Santosh Kumar (2012) हिंदू पर्यावरण दर्शन को तीन पैरों वाले स्टूल की तरह समझाते हैं—Soil (जीती-जागती धरती, Bhūmi और पाँच तत्व), Soul (भीतर का आध्यात्मिक जागरण, लालच और अहंकार पर लगाम), और Society (नैतिक समाज, Dharma और Sarvodaya)। सिर्फ Soil पर ध्यान देने से लालच नहीं बदलता, सिर्फ Soul पर ध्यान देने से नदियाँ सूखती रहती हैं, और सिर्फ Society की बातें बिना अंदरूनी बदलाव के खोखली रह जाती हैं।',
+          simpleDeepHi:
+            'Kumar के मॉडल में ये तीनों आयाम एक-दूसरे पर टिके हैं: Atharva Veda XII.1 का Bhūmi Sūkta (’माता भूमिः पुत्रो अहं पृथिव्याः’) Soil को माँ बनाता है; Īśā Upaniṣad और Aparigraha Soul को उपभोग की सीमा सिखाते हैं; और गीता का Lokasaṅgraha व गांधी का Sarvodaya सुनिश्चित करते हैं कि पर्यावरण सुधार सामाजिक न्याय के साथ चले।',
           layer1_whatIsIt:
             'In **“Three Dimensions of Hindu Ecology: Soil, Soul and Society” (`2012`)**, **Santosh Kumar** synthesizes Hindu environmental philosophy as an indivisible triad: **Soil** (the living biophysical Earth, *Bhūmi*, *pañcamahābhūta*), **Soul** (inner spiritual awakening, *ātman*, curbing greed and ego), and **Society** (ethical community, *dharma*, *lokasaṅgraha*, and sustainable institutions). Ecological healing fails whenever any one dimension is detached from the other two.',
           layer2_whyItMattersAndAnalogy:
@@ -602,6 +680,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Bhūmi Sūkta & Pañcamahābhūta: Sacred Soil and Biophysical Interdependence',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Soil का आयाम Atharva Veda के 63 मंत्रों वाले Bhūmi Sūkta और Pañcamahābhūta (पृथ्वी, जल, अग्नि, वायु, आकाश) से प्रेरणा लेता है, जो सिखाते हैं कि हमारा शरीर और बाहरी कुदरत उन्हीं पाँच तत्वों से बने हैं। इस नज़रिए से धरती सिर्फ कंक्रीट के नीचे की मिट्टी नहीं, बल्कि हमारी माँ है—जैसे मंत्र AV XII.1.35 प्रार्थना करता है कि ’हे धरती, मैं तुमसे जो भी खोदूँ, वह जल्दी फिर से उग आए, और मैं तुम्हारे मर्म या हृदय को चोट न पहुँचाऊँ!’',
+          simpleDeepHi:
+            'Bhūmi और Pañcamahābhūta की यह समझ मालिक-और-संपत्ति वाले रिश्ते को बदलकर माँ-और-संतान के रिश्ते (filial kinship) में ढाल देती है। खासकर AV XII.1.35 का संदेश सीधे आधुनिक regenerative agriculture और टिकाऊ खनन का वैदिक सिद्धांत जैसा है, जहाँ प्रकृति से सिर्फ उतना ही लिया जाता है जितनी उसकी खुद को फिर से भरने की क्षमता हो।',
           layer1_whatIsIt:
             'The **Soil** dimension of Hindu ecology draws foundational inspiration from the **Bhūmi Sūkta (*Atharva Veda* XII.1)**—a 63-verse Vedic hymn celebrating Earth (*Bhūmi / Pṛthvī*) as sustaining mother—and the **Pañcamahābhūta** cosmology (`earth, water, fire, air, space`), teaching that human bodies and natural ecosystems share the **same five elemental building blocks**.',
           layer2_whyItMattersAndAnalogy:
@@ -621,6 +703,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Practical Dimensions of Hindu Ecology: Soul-Discipline, Sarvodaya & Sustainability Ethics',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Kumar (2012) के Soul और Society आयाम को आज के दौर में उतारने पर निजी सादगी (Aparigraha, Ahiṃsā, कम खपत) सीधे सामूहिक जन-आंदोलनों से जुड़ती है—जैसे गांधी जी का Sarvodaya और Trusteeship, पेड़ों से लिपटने वाला Chipko आंदोलन, और मंदिरों व समाज के संरक्षण प्रयास। गांधी जी का प्रसिद्ध वाक्य—कि धरती हर किसी की ज़रूरत पूरी कर सकती है पर एक व्यक्ति का लालच भी नहीं—आज के जलवायु संकट की जड़ पकड़ता है।',
+          simpleDeepHi:
+            'व्यावहारिक हिंदू पर्यावरण-नीति चार ठोस कदमों में काम करती है: अलोभ और शाकाहार/सादगी से व्यक्तिगत footprint घटाना, Sarvodaya के ज़रिए अमीरों के लालच को रोकते हुए गरीबों का उत्थान करना, Chipko और Sacred Groves (देवराइयों) की परंपरा से स्थानीय जंगल बचाना, और आधुनिक Sustainable Development Goals (SDGs) को सांस्कृतिक मूल्यों से जोड़ना।',
           layer1_whatIsIt:
             'Translating **Kumar’s (`2012`) Soul and Society** dimensions into **practical contemporary policy and lifestyle**, Hindu ecology links **personal ethical restraint** (*ahiṃsā*, *aparigraha*, *santoṣa*, simple living) with **collective civic action**—exemplified by **Gandhian *Sarvodaya* and Trusteeship**, the **Chipko forest movement**, **temple and NGO conservation (`Tirupati, Sankat Mochan`)**, and contemporary **Sustainable Development Goals (`SDGs`)** and **climate justice** debates.',
           layer2_whyItMattersAndAnalogy:

@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Suppose you mistake a coiled rope in dim twilight for a snake, or trust a friend who warns you a bridge is closed. How do we tell genuine knowledge apart from lucky guesses, illusions, and rumors? Classical Indian philosophy built a rigorous science of knowledge called Pramāṇa Śāstra—the study of reliable means of knowing. This course guides you through three towering Indian schools. First, we study Nyāya, India’s realist school of logic, starting from Gautama’s opening aphorisms on why clear knowing frees us from avoidable suffering, and continuing through Annaṃbhaṭṭa’s handbook on perception, inference, and testimony. Next, we turn to Buddhist thinker Dignāga, who argues pure perception grasps only raw, wordless flashes of reality before language steps in. Finally, we read Advaita Vedānta to see how words convey subtle non-dual truth.',
+    simpleOverviewHi:
+      'मान लीजिए शाम के धुंधलके में आप रस्सी को साँप समझ बैठते हैं, या किसी दोस्त की बात पर भरोसा करके पुल पार करने से रुक जाते हैं। हम सच और धोखे, यानी genuine knowledge और महज़ तुक्के या भ्रम में फर्क कैसे करें? Classical Indian Philosophy ने इसी सवाल का जवाब देने के लिए **Pramāṇa Śāstra** (सही जानने के तरीकों का विज्ञान) बनाया। इस course में हम तीन बड़े भारतीय schools को समझेंगे: पहले **Nyāya** (Gautama के *Nyāyasūtra* से लेकर Annaṃbhaṭṭa के *Tarkasaṃgraha* तक), जो Perception, Inference और Testimony को ब्यौरे से समझाता है; फिर Buddhist दार्शनिक **Dignāga**, जो मानते हैं कि शुद्ध Perception शब्दों से पहले के raw, क्षणिक अनुभव को ही पकड़ता है; और आखिर में **Advaita Vedānta**, जहाँ शब्द और *Lakṣaṇā* (indirect implication) मिलकर गैर-द्वैत सत्य (*Tat Tvam Asi*) तक पहुँचाते हैं।',
     whatIsIt:
       '*Pramāṇa Śāstra* is classical Indian epistemology—the disciplined inquiry into what distinguishes genuine knowledge (*pramā*) from mere belief, doubt (*saṃśaya*), or error (*viparyaya*), and into the reliable cognitive instruments (*pramāṇas*) that produce valid awareness. Unlike traditions that treat knowing as an isolated mental representation disconnected from action or ontology, classical Indian thinkers test knowledge through *pravṛtti-sāmarthya* (successful practical engagement) and ask a razor-sharp question: *What kinds of objects can perception, inference, and language actually reach, and where do the limits of one instrument give way to another?*',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'This unit studies the birth of systematic Indian epistemology in Gautama’s *Nyāyasūtra* (1.1.1–1.1.4) read through Vātsyāyana’s foundational *Nyāyabhāṣya* (trans. Ganganatha Jha 1939; Chattopadhyay & Gangopadhyaya 1967). It establishes why *pramāṇa* inquiry arises from practical efficacy (*pravṛtti-sāmarthya*), connects the 16 *padārthas* and the fourfold cognitive structure (*pramātṛ, pramāṇa, prameya, pramiti*) to liberation (*apavarga*, NS 1.1.2), defends the four *pramāṇas* and *pramāṇa-samplava* (NS 1.1.3), and dissects Gautama’s four-part realist definition of *pratyakṣa* (NS 1.1.4).',
       simpleIntro:
         'Why would a philosophy book about logic and evidence begin by promising ultimate freedom from suffering? For Gautama, founder of the Nyāya school, clear thinking is not dry wordplay—confusion about what is real traps us in mistakes, greed, and misery, whereas accurate knowledge guides wise action and peace. In this opening unit, we read the first four founding aphorisms of the Nyāyasūtra alongside Vātsyāyana’s classic commentary: mapping the sixteen tools of rational inquiry, tracing how ignorance leads to suffering, listing the four trusted ways of knowing, and defining direct sensory perception.',
+      simpleIntroHi:
+        'सोचिए कि logic और evidence पर लिखी कोई किताब शुरुआत में ही दुखों से आज़ादी (*Apavarga* / *Niḥśreyasa*) का वादा क्यों करेगी? Gautama के लिए **Nyāya** सिर्फ सूखी बहसबाज़ी नहीं है—उनका मानना है कि सच्चाई को गलत समझना (*Mithyājñāna*) ही हमारे लालच, गुस्से और दुख की जड़ है, जबकि सही जानकारी (*Tattvajñāna*) सही काम और शांति की राह खोलती है। इस पहले unit में हम *Nyāyasūtra* के शुरुआती चार sūtras और Vātsyāyana के *Bhāṣya* को पढ़ते हैं, जहाँ 16 तर्क-उपकरण (*Padārthas*), दुख का 5-कड़ियों वाला चक्र, चार **Pramāṇas** और **Pratyakṣa** (direct perception) की परिभाषा दी गई है।',
       readingGuides: [
         {
           citation: 'Jha, G. (tr.) (1939). Nyāyasūtra with Bhāṣya of Vātsyāyana (Sūtras 1–4).',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Jha’s translation walks us through Nyāya’s grand opening plan: truth matters because knowing things accurately helps our actions succeed—just as recognizing real water quenches thirst while chasing a mirage leaves you dry. Sūtras 1 to 4 link clear debate tools to freedom from suffering and introduce perception, inference, comparison, and reliable testimony.',
           deepInsight:
             'Vātsyāyana’s Bhāṣya establishes Nyāya’s foundational pramāṇa-realist epistemology: truth is verified pragmatically via successful volitional action (pravṛtti-sāmarthya), while Sūtra 1.1.2 links cognitive error (mithyā-jñāna) causally to defect, rebirth, and suffering—grounding logical method soteriologically in apavarga (liberation).',
+          simpleTakeawayHi:
+            'Ganganatha Jha का यह अनुवाद दिखाता है कि Nyāya की पूरी योजना असल ज़िंदगी से जुड़ी है: सच इसलिए ज़रूरी है क्योंकि सही जानकारी होने पर ही हमारा काम सफल होता है—जैसे असली पानी प्यास बुझाता है, जबकि मृगतृष्णा (mirage) के पीछे भागने से निराशा मिलती है। Sūtras 1 से 4 तक साफ बहस के 16 उपकरणों को दुखों से मुक्ति से जोड़ा गया है और Perception, Inference, Comparison तथा Testimony का परिचय दिया गया है।',
+          deepInsightHi:
+            'Vātsyāyana का *Bhāṣya* Nyāya की **pramāṇa-realist epistemology** की नींव रखता है: किसी ज्ञान की सच्चाई **pravṛtti-sāmarthya** (सफल व्यावहारिक प्रयास) से परखी जाती है। वहीं Sūtra 1.1.2 **mithyā-jñāna** (भ्रम या गलत ज्ञान) को दोष (*doṣa*), कर्म (*pravṛtti*), पुनर्जन्म (*janma*) और दुख (*duḥkha*) से जोड़कर logic को सीधे **apavarga** (मुक्ति) से जोड़ देता है।',
         },
         {
           citation: 'Chattopadhyay, D., & Gangopadhyaya, M. K. (1967). Nyāya Philosophy (Vol. 1, Sūtras 1–4).',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'This literal translation and commentary unpacks every word of those same four opening aphorisms with crystal precision—explaining why Nyāya uses a weighing scale as its image for a pramāṇa (a tool that measures truth) and how sense organs connect with objects to produce reliable perception.',
           deepInsight:
             'Chattopadhyay and Gangopadhyaya highlight the materialist-realist pulse of early Nyāya: examining the doctrine of pramāṇa-samplava (multiple means converging on one object) and Vātsyāyana’s causal analysis of indriyārtha-sannikarṣa (sense–object contact) alongside soul–mind conjunction in Sūtra 1.1.4.',
+          simpleTakeawayHi:
+            'Chattopadhyay और Gangopadhyaya की यह शब्द-दर-शब्द व्याख्या उन्हीं चार शुरुआती sūtras को बहुत बारीकी से खोलती है। यहाँ हम समझते हैं कि Nyāya एक **pramāṇa** (सत्य मापने का साधन) के लिए तराज़ू (*Tulā*) का उदाहरण क्यों देता है, और हमारी इंद्रियाँ (*indriyas*) बाहर की चीज़ों से जुड़कर भरोसेमंद Perception कैसे बनाती हैं।',
+          deepInsightHi:
+            'इस commentary में शुरुआती Nyāya के realist और material-causal पक्ष पर खास ज़ोर है। यह **pramāṇa-samplava** (एक ही वस्तु को कई pramāṇas से जान पाना) और Sūtra 1.1.4 में **indriyārtha-sannikarṣa** (इंद्रिय-वस्तु संपर्क) के साथ-साथ आत्मा-मन (*ātman-manas*) के संयोग की causal व्याख्या को विस्तार से समझाती है।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'The 16 Padārthas, Pravṛtti-Sāmarthya, and the Fourfold Epistemic Nexus (NS 1.1.1)',
           tier: 'Basic',
+          simpleBasicsHi:
+            '**Nyāyasūtra 1.1.1** कहता है कि अगर आप 16 दार्शनिक और बहस से जुड़े विषयों (**16 Padārthas**—जैसे *Pramāṇa*, *Prameya*, *Saṃśaya* यानी संदेह, *Vāda-Jalpa-Vitaṇḍā* यानी बहस के तरीके, और *Hetvābhāsa* यानी गलत तर्क) को सही ढंग से समझ लें, तो परम कल्याण (*Niḥśreyasa*) मिलता है। सीधे शब्दों में, जैसे एक डॉक्टर सही टेस्ट किट के बिना मरीज़ का इलाज नहीं कर सकता, वैसे ही जीवन में सही फैसले के लिए हमारे जानने के तरीके भरोसेमंद होने चाहिए।',
+          simpleDeepHi:
+            'Vātsyāyana इस पर चार साफ कदमों में ज़ोर देते हैं: **(1) Pravṛtti-sāmarthya:** जब किसी ज्ञान के आधार पर किया गया काम सफल हो (जैसे पानी देखकर प्यास बुझा पाना), तो वह *Pramāṇa* सार्थक है। **(2) Fourfold Epistemic Nexus:** हर ज्ञान में चार हिस्से होते हैं—जानने वाला (*Pramātṛ*), साधन (*Pramāṇa*), विषय (*Prameya*) और प्राप्त ज्ञान (*Pramiti*)। यही तर्क-पद्धति **Ānvīkṣikī** (Nyāya विद्या) की पहचान है।',
           layer1_whatIsIt:
             '*Nyāyasūtra* 1.1.1 opens the system by declaring that true knowledge (*tattvajñāna*) of sixteen philosophical and dialectical categories (*padārthas*)—beginning with *pramāṇa* (means of valid knowledge) and *prameya* (object of knowledge), and continuing through doubt (*saṃśaya*), debate forms (*vāda, jalpa, vitaṇḍā*), fallacies (*hetvābhāsa*), and defeat-situations (*nigrahasthāna*)—leads to the highest good (*niḥśreyasa*). Vātsyāyana frames this inquiry with a fourfold epistemic model: knower (*pramātṛ*), instrument (*pramāṇa*), object (*prameya*), and valid cognition (*pramiti*).',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'The Causal Chain of Bondage and Liberation (Apavarga) in NS 1.1.2',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**NS 1.1.2** बताता है कि सही ज्ञान (*Tattvajñāna*) हमें बंधन से आज़ाद (**Apavarga**) कैसे करता है। इसे पाँच गिरते हुए dominoes की तरह समझिए: गलत समझ (**Mithyājñāna**) से मन के दोष (**Doṣa**—राग, द्वेष, मोह) पैदा होते हैं; उनसे कर्म (**Pravṛtti**), फिर जन्म (**Janma**) और अंत में दुख (**Duḥkha**) आता है। जब *Tattvajñāna* पहली कड़ी यानी *Mithyājñāna* को मिटा देता है, तो पूरा सिलसिला उल्टे क्रम में ढह जाता है।',
+          simpleDeepHi:
+            'Gautama का सूत्र *uttarottarāpāye tadanantarāpāyād apavargaḥ* साफ दिखाता है कि आप ऊपर से पानी निकालकर ज़हरीली नदी साफ नहीं कर सकते—जड़ यानी *Mithyājñāna* को काटना पड़ता है। Vātsyāyana यह भी स्पष्ट करते हैं कि **Apavarga** का मतलब किसी स्वर्गीय मज़े या sensory bliss को पाना नहीं है, बल्कि सभी दुखों और पुनर्जन्म की कड़ी का हमेशा के लिए खत्म हो जाना है।',
           layer1_whatIsIt:
             '*Nyāyasūtra* 1.1.2 explains exactly *how* true knowledge produces liberation (*apavarga* / *niḥśreyasa*): by breaking a five-link causal chain in reverse order. False cognition (*mithyājñāna*) generates mental defects (*doṣa*), which drive action (*pravṛtti*), causing rebirth (*janma*) and suffering (*duḥkha*); when *tattvajñāna* removes *mithyājñāna*, each succeeding link collapses in turn, culminating in *apavarga*—the absolute cessation of all pain.',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'The Four Pramāṇas, the Tulā Analogy, and Pramāṇa-Samplava (NS 1.1.3)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '**NS 1.1.3** जानने के ठीक चार स्वतंत्र साधन (**Four Pramāṇas**) गिनता है: **Pratyakṣa** (प्रत्यक्ष/Perception), **Anumāna** (अनुमान/Inference), **Upamāna** (उपमान/Comparison) और **Śabda** (शब्द/Verbal Testimony)। मान लीजिए कोई भरोसेमंद व्यक्ति आपसे कहे कि पहाड़ की गुफा में आग है (*Śabda*), फिर आप दूर से धुआँ देखकर आग का अंदाज़ा लगाएँ (*Anumāna*), और पास जाकर खुद आग देख लें (*Pratyakṣa*)—तीनों साधन एक ही सच पर मिलते हैं।',
+          simpleDeepHi:
+            'Vātsyāyana यहाँ **Pramāṇa-samplava** का सिद्धांत देते हैं: अलग-अलग *Pramāṇas* एक ही वस्तु (जैसे आग या *Ātman*) की पुष्टि कर सकते हैं, हालांकि कुछ खास मामलों में नियम के हिसाब से अलग साधन लागू होते हैं (*vyavasthā*)। इसके अलावा **Tulā (तराज़ू)** के उदाहरण से वे समझाते हैं कि एक ही चीज़ स्थिति के हिसाब से कभी *Pramāṇa* (जो तौले, जैसे तराज़ू) और कभी *Prameya* (जिसे तौला जाए, जैसे सोना या खुद तराज़ू की जांच) बन सकती है।',
           layer1_whatIsIt:
             '*Nyāyasūtra* 1.1.3 enumerates exactly four independent means of valid knowledge (*pramāṇas*): *pratyakṣa* (perception), *anumāna* (inference), *upamāna* (comparison/analogical identification), and *śabda* (verbal testimony). In his commentary, Vātsyāyana introduces **pramāṇa-samplava**—the thesis that multiple *pramāṇas* can converge upon and validate the *same* object—alongside the famous *tulā* (weighing balance) analogy showing that *pramāṇa* and *prameya* are context-relative epistemic roles.',
           layer2_whyItMattersAndAnalogy:
@@ -134,6 +158,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c4',
           name: 'Gautama’s Definition of Pratyakṣa and Vātsyāyana’s Exegesis (NS 1.1.4)',
           tier: 'Expert',
+          simpleBasicsHi:
+            '**NS 1.1.4** में Gautama **Pratyakṣa** (valid perception) की सटीक परिभाषा देते हैं: वह ज्ञान जो इंद्रियों और वस्तु के संपर्क (**Indriyārtha-sannikarṣa**) से पैदा हो, जो शब्दों पर निर्भर न हो (**Avyapadeśya**), भ्रम से रहित हो (**Avyabhicāri**), और पक्का व निश्चयात्मक हो (**Vyavasāyātmaka**)। यानी शाम के धुंधलके में ’यह खंभा है या आदमी?’ जैसा संदेह (*Saṃśaya*) या रेगिस्तान में पानी दिखने का भ्रम (*Bhrama*) सच्चा Perception नहीं है।',
+          simpleDeepHi:
+            'Vātsyāyana हर शब्द के खिलाफ उठने वाले सवालों का जवाब देते हैं: भले ही हर ज्ञान में *Ātman–Manas* और *Manas–Indriya* का संपर्क शामिल होता है, पर सूत्र में सिर्फ **Indriyārtha-sannikarṣa** इसलिए लिखा गया क्योंकि यही बाहरी वस्तु के साथ विशिष्ट (*asādhāraṇa*) कारण है (और *Manas* भी अंदरूनी इंद्रिय है)। **Avyapadeśya** का काम Perception को *Śabda-pramāṇa* (शब्द के सहारे हुए ज्ञान) से अलग रखना है।',
           layer1_whatIsIt:
             '*Nyāyasūtra* 1.1.4 defines valid perception (*pratyakṣa*) as cognition produced by sense–object contact (*indriyārtha-sannikarṣotpannam jñānam*), which is non-verbalizable (*avyapadeśyam*), non-erroneous (*avyabhicāri*), and determinate/certain (*vyavasāyātmakam*). Each qualifier serves a precise logical boundary: anchoring perception in direct sensory contact while excluding verbal testimony, perceptual illusions, and perceptual doubt.',
           layer2_whyItMattersAndAnalogy:
@@ -253,6 +281,8 @@ const suite: CourseStudySuite = {
         'This unit examines the mature, systematic Nyāya-Vaiśeṣika account of knowledge in Annaṃbhaṭa’s *Tarkasaṃgraha* and auto-commentary *Tarkasaṃgraha-dīpikā* (trans. Athalye & Bodas 1974; Gopinath Bhattacharya 1994). It traces *buddhi* (*smṛti* vs. *anubhava*, *pramā* vs. *apramā*), the causal theory (*karaṇa*, three *kāraṇas*), *pratyakṣa* (*nirvikalpaka* vs. *savikalpaka* and the sixfold *laukika sannikarṣa*), *anumāna* (*vyāpti*, *upādhi*, *parāmarśa*, *pañcāvayava*, three *liṅgas*, and five *hetvābhāsas*), and *śabda* (*āptavākya*, *śakti*, *ākāṅkṣā*, *yogyatā*, *sannidhi*, and *tātparya*).',
       simpleIntro:
         'Once Nyāya has set out its big vision, how do you actually use its toolkit day to day? Annaṃbhaṭṭa’s Tarkasaṃgraha became India’s favorite handbook for training sharp minds. In this unit, we trace how ordinary awareness turns into true knowledge, explore the six subtle ways your senses can meet an object—whether seeing a jar directly or noticing the color inside it—and study Indian logic’s crown jewel: inference (anumāna), like deducing hidden fire on a distant hill from rising smoke, along with classic mistakes in reasoning and how sentences communicate meaning.',
+      simpleIntroHi:
+        'बड़े दार्शनिक सिद्धांत समझने के बाद सवाल उठता है कि तर्क की इस टूलकिट को रोज़मर्रा के सवालों पर कैसे इस्तेमाल करें? Annaṃbhaṭṭa की किताब **Tarkasaṃgraha** इसी वजह से भारतीय तर्कशास्त्र की सबसे मशहूर हैंडबुक बनी। इस unit में हम देखते हैं कि आम जागरूकता (*Buddhi*) कब सच्चा ज्ञान (*Pramā*) बनती है, हमारी आँखें किसी घड़े, उसके नीले रंग और उसके अभाव (*Abhāva*) तक छह अलग-अलग रास्तों (**Sixfold Sannikarṣa**) से कैसे पहुँचती हैं, और **Anumāna** (जैसे धुएँ से आग का अनुमान), तर्क की पाँच गलतियाँ (**Hetvābhāsas**) और वाक्य समझने के नियम (**Śābdabodha**) कैसे काम करते हैं।',
       readingGuides: [
         {
           citation: 'Athalye, Y. V., & Bodas, M. R. (1974). Tarkasaṃgraha (pp. 211–292, 327–359, 364–368).',
@@ -260,6 +290,10 @@ const suite: CourseStudySuite = {
             'Athalye and Bodas guide us through Annaṃbhaṭṭa’s clear manual of Indian logic. You learn why seeing a rope as a snake is error while seeing a jar as a jar is valid knowing, how inference spots universal connections like smoke-wherever-there-is-fire, how to catch five classic flaws in bad reasons, and what four rules make a spoken sentence make sense.',
           deepInsight:
             'The selected sections systematize Navya-Nyāya’s mature pramāṇa theory: the sixfold sensory contact (ṣaḍ-vidha-sannikarṣa) grounding determinate perception (savikalpaka); the invariable concomitance (vyāpti) and cognitive synthesis (parāmarśa) structuring the five-membered syllogism; five hetvābhāsas; and the four conditions of verbal comprehension (śābdabodha).',
+          simpleTakeawayHi:
+            'Athalye और Bodas हमें Annaṃbhaṭṭa के *Tarkasaṃgraha* की आसान और व्यवस्थित दुनिया में ले जाते हैं। यहाँ आप सीखते हैं कि रस्सी में साँप दिखना *Apramā* और घड़े को घड़ा समझना *Pramā* क्यों है, *Anumāna* कैसे ’जहाँ-जहाँ धुआँ, वहाँ-वहाँ आग’ जैसे पक्के रिश्ते (*Vyāpti*) पकड़ता है, खराब तर्कों की पाँच गलतियाँ कैसे पकड़ें, और किसी वाक्य को समझने के चार नियम क्या हैं।',
+          deepInsightHi:
+            'चुने गए हिस्से **Navya-Nyāya** की परिपक्व epistemology को व्यवस्थित करते हैं: **ṣaḍ-vidha-sannikarṣa** (छह तरह का संपर्क) जो *savikalpaka pratyakṣa* का आधार बनता है; **vyāpti** और **parāmarśa** पर टिका पाँच-अंगों वाला (*pañcāvayava*) अनुमान; पाँच **hetvābhāsas**; और **śābdabodha** की चार अनिवार्य शर्तें।',
         },
         {
           citation: 'Bhattacharya, G. (1994). Tarkasaṃgraha-dīpikā (pp. 168–243, 269–354, 374–403).',
@@ -267,6 +301,10 @@ const suite: CourseStudySuite = {
             'Annaṃbhaṭṭa wrote his own deeper follow-up commentary—the Dīpikā—to answer sharp objections, and Bhattacharya translates it with rich philosophical notes. Here we see why a mere stray remark cannot prove an argument, how subtle definitions of invariable connection guard against exceptions, and why Speaker’s Intention matters alongside grammar when interpreting words.',
           deepInsight:
             'The Dīpikā sharpens Annaṃbhaṭṭa’s primer to Navya-Nyāya rigor—defining pramā as tat-prakāraka-anubhava, defending the causal definition of karaṇa as vyāpāravat-asādhāraṇa-kāraṇa, refining vyāpti via absence of upādhi (vitiating conditions), and debating Nyāya’s inclusion of tātparya (speaker’s intention) in śabda-pramāṇa.',
+          simpleTakeawayHi:
+            'Annaṃbhaṭṭa ने अपने ही छोटे मैनुअल पर एक गहरी commentary—**Dīpikā**—लिखी, जिसे Bhattacharya ने उपयोगी नोट्स के साथ अनुवाद किया है। इसमें हम देखते हैं कि किसी बहस में अचानक याद आई बात *Karaṇa* क्यों नहीं बनती, *Vyāpti* की बारीक परिभाषा अपवादों से कैसे बचाती है, और शब्दों का अर्थ तय करने में बोलने वाले के इरादे (*Tātparya*) की क्या भूमिका है।',
+          deepInsightHi:
+            '*Dīpikā* शुरुआती परिभाषाओं को Navya-Nyāya की सख्ती तक ले जाती है: **pramā** को *tat-prakāraka-anubhava* के रूप में कसती है, **karaṇa** को *vyāpāravat-asādhāraṇa-kāraṇa* बताती है, **upādhi** (छिपी शर्त) के अभाव से *vyāpti* को परिष्कृत करती है, और **śabda-pramāṇa** में *tātparya* की ज़रूरत पर बहस करती है।',
         },
       ],
       concepts: [
@@ -274,6 +312,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Buddhi, Yathārthānubhava (Pramā), and the Causal Theory of Karaṇa',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Annaṃbhaṭṭa ज्ञान या **Buddhi** को आत्मा का वह गुण मानते हैं जो हमारे हर व्यवहार और बातचीत की जड़ है। वे *Buddhi* को दो हिस्सों में बाँटते हैं: याददाश्त (**Smṛti**) और ताज़ा अनुभव (**Anubhava**)। इनमें से सच्चा ज्ञान (**Pramā / Yathārthānubhava**) वही है जहाँ चीज़ को ठीक वैसे ही जाना जाए जैसी वह असल में है—जैसे घड़े को ’घड़ा’ जानना, न कि सीप को ’चाँदी’ समझना (*Apramā*)।',
+          simpleDeepHi:
+            'Annaṃbhaṭṭa सच निकली हुई *Smṛti* (याद) को भी *Pramā* से बाहर रखते हैं—क्योंकि जैसे फोटोकॉपी की सच्चाई असली फोटो पर निर्भर होती है, वैसे ही याद की सच्चाई पुराने *Anubhava* पर टिकी होती है। इसके अलावा वे हर **Pramāṇa** को **Karaṇa** (असाधारण और सबसे असरदार कारण, जिसमें मध्यवर्ती प्रक्रिया यानी *vyāpāra* हो) मानते हैं, और **Tarka** (विरोधी के तर्क को बेतुका साबित करने वाली कल्पना) को *Apramā* होने के बावजूद *Pramā* की मदद करने वाला बताते हैं।',
           layer1_whatIsIt:
             'Annaṃbhaṭa defines cognition (*buddhi / jñāna*) as a quality (*guṇa*) of the self that serves as the basis of all linguistic usage (*sarva-vyavahāra-hetu*). He divides *buddhi* into memory (*smṛti*) and presentative apprehension (*anubhava*), and defines valid knowledge (**pramā** = *yathārtha-anubhava*) as *"an apprehension of a property as belonging to an object that actually possesses it"* (*tadvati tat-prakārako ’nubhavaḥ*), produced by a special instrumental cause (*karaṇa*).',
           layer2_whyItMattersAndAnalogy:
@@ -291,6 +333,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Pratyakṣa: Nirvikalpaka, Savikalpaka, and the Sixfold Sannikarṣa',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Annaṃbhaṭṭa **Pratyakṣa** को दो स्तरों में देखते हैं: पहला **Nirvikalpaka** (शुरुआती धुंधला, नाम-जाति से रहित सीधा संपर्क) और दूसरा **Savikalpaka** (साफ ज्ञान, जहाँ हम नाम, गुण और जाति के साथ कहते हैं—’यह सफेद गाय है’)। पर सवाल यह है कि आँख ठोस घड़े से तो टकरा सकती है, लेकिन घड़े के ’रंग’, ’घड़ापन (*jāti*)’ या मेज़ पर घड़े की ’गैर-मौजूदगी (*Abhāva*)’ से कैसे संपर्क करेगी?',
+          simpleDeepHi:
+            'इसी गुत्थी को सुलझाने के लिए Nyāya **Sixfold Sannikarṣa** देता है: (1) घड़े से **Saṃyoga**, (2) घड़े के रंग से **Saṃyukta-samavāya**, (3) रंग के ’रंगत्व’ से **Saṃyukta-samaveta-samavāya**, (4) कान से शब्द के लिए **Samavāya**, (5) शब्द के ’शब्दत्व’ के लिए **Samaveta-samavāya**, और (6) खाली मेज़ पर घड़े के *Abhāva* को देखने के लिए **Viśeṣaṇa-viśeṣya-bhāva**। *Dīpikā* ईश्वर के नित्य ज्ञान को शामिल करने के लिए प्रत्यक्ष की परिभाषा को *jñānākaraṇakaṃ jñānam* (बिना किसी पूर्व-ज्ञान के होने वाला ज्ञान) तक बढ़ाती है।',
           layer1_whatIsIt:
             'Annaṃbhaṭa defines perceptual cognition (*pratyakṣa-jñāna*) as cognition generated by sense–object contact (*indriyārtha-sannikarṣa-janya*), and divides it into **nirvikalpaka** (indeterminate, *niṣprakāraka*—devoid of qualifier–qualificand structure) and **savikalpaka** (determinate, *saprakāraka*—grasping name, universal, quality, etc.). To explain how a physical sense organ perceives substances, qualities, universals, sounds, and absences, Nyāya posits **six distinct modes of ordinary contact (*laukika sannikarṣa*)**.',
           layer2_whyItMattersAndAnalogy:
@@ -308,6 +354,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Anumāna: Vyāpti, Parāmarśa, Three Liṅgas, and the Pañcāvayava Syllogism',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '**Anumāna** (inference) में हम जानी हुई चीज़ (**Hetu**—जैसे धुआँ) के ज़रिए अनदेखी चीज़ (**Sādhya**—जैसे पहाड़ पर आग) का पक्का ज्ञान (**Anumiti**) पाते हैं। इसके लिए दो बातें जुड़नी चाहिए: एक पक्का नियम कि ’जहाँ-जहाँ धुआँ है, वहाँ-वहाँ आग होती है’ (**Vyāpti**), और यह देखना कि पहाड़ पर अभी धुआँ मौजूद है (**Pakṣadharmatā**)। जब दिमाग इन दोनों को जोड़कर सोचता है—’इस पहाड़ पर आग से जुड़ा हुआ धुआँ है’—तो इसी मानसिक जोड़ को **Parāmarśa** कहते हैं।',
+          simpleDeepHi:
+            '*Dīpikā* में *Vyāpti* को किसी **Upādhi** (छिपी हुई शर्त—जैसे आग से धुआँ निकलने के लिए ’गीले ईंधन’ की शर्त होना, पर धुएँ से आग के लिए कोई अतिरिक्त शर्त न होना) से मुक्त होना ज़रूरी बताया गया है। दूसरों को समझाने के लिए Nyāya पाँच कदमों वाला **Pañcāvayava Syllogism** (*Pratijñā, Hetu, Udāharaṇa, Upanaya, Nigamana*) और तीन तरह के *Liṅga* (**Anvayavyatireki, Kevalānvayi, Kevalavyatireki**) इस्तेमाल करता है।',
           layer1_whatIsIt:
             'In *Tarkasaṃgraha*, *anumāna* (inference) is the instrumental cause (*karaṇa*) of *anumiti* (inferential knowledge), where *anumiti* is cognition produced directly by **parāmarśa** ("subsumptive reflection"). *Parāmarśa* unites two logical pillars—**vyāpti** (invariable concomitance between reason *hetu* and probandum *sādhya*) and **pakṣadharmatā** (presence of *hetu* in the subject *pakṣa*)—into one decisive judgment: *"This hill possesses smoke invariably pervaded by fire."* Inference is split into *svārtha* (for oneself) and *parārtha* (demonstrated to others via the five-membered *pañcāvayava* syllogism).',
           layer2_whyItMattersAndAnalogy:
@@ -325,6 +375,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c4',
           name: 'The Five Hetvābhāsas and Nyāya Śabda-Pramāṇa (*Ākāṅkṣā, Yogyatā, Sannidhi, Tātparya*)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'गलत या खोटे कारण (**Hetvābhāsas**) पाँच तरह के होते हैं जो *Anumiti* को रोक देते हैं: **Savyabhicāra** (ऐसा कारण जो बिना *Sādhya* के भी मिल जाए), **Viruddha** (जो उल्टा विपरीत बात साबित करे), **Satpratipakṣa** (जिसके सामने उतना ही मज़बूत उल्टा तर्क खड़ा हो), **Asiddha** (जिसका आधार ही झूठा हो), और **Bādhita** (जिसे प्रत्यक्ष जैसे ज़्यादा पक्के प्रमाण ने काट दिया हो)। वहीं **Śabda-pramāṇa** भरोसेमंद व्यक्ति की बात (**Āptavākya**) है।',
+          simpleDeepHi:
+            '*Dīpikā* में *Hetvābhāsa* की तकनीकी परिभाषा यह है कि उसकी सही पहचान सीधे *Anumiti* को रोकने की ताकत रखती है। दूसरी तरफ, किसी वाक्य से अर्थ निकलने (**Śābdabodha**) के लिए चार शर्तें ज़रूरी हैं: **Ākāṅkṣā** (शब्दों की आपसी अधूरेपन की माँग), **Yogyatā** (तार्किक मेल, जैसे ’आग से सींचना’ बेमेल है), **Sannidhi** (शब्दों का सही समय पर पास-पास बोला जाना), और *Dīpikā* के अनुसार **Tātparya** (बोलने वाले का इरादा—जैसे भोजन के समय ’सैंधव लाओ’ का मतलब नमक होगा, घोड़ा नहीं)।',
           layer1_whatIsIt:
             'Annaṃbhaṭa concludes his epistemology by cataloging the five **hetvābhāsas** (pseudo-reasons or logical fallacies that block inference: *savyabhicāra, viruddha, satpratipakṣa, asiddha, bādhita*) and analyzing **śabda-pramāṇa** as *āptavākya* (the statement of a trustworthy speaker), whose sentence-meaning comprehension (*śābdabodha*) requires syntactic expectancy (*ākāṅkṣā*), semantic compatibility (*yogyatā*), contiguity (*sannidhi*), and speaker’s purport (*tātparya*).',
           layer2_whyItMattersAndAnalogy:
@@ -443,6 +497,8 @@ const suite: CourseStudySuite = {
         'This unit studies Dignāga’s revolutionary Buddhist epistemology in Chapter 1 (*Pratyakṣa-pariccheda*) of the *Pramāṇasamuccaya* with his *Svavṛtti* (trans. & annotated by Masaaki Hattori 1969, pp. 25–41). It traces the radical reduction of *pramāṇas* to perception and inference matching the dualism of *svalakṣaṇa* and *sāmānyalakṣaṇa* (*pramāṇa-vyavasthā*), Dignāga’s definition *pratyakṣaṃ kalpanāpoḍham*, the fivefold *kalpanā*, the four types of perception including *svasaṃvedana* and *pramāṇa = pramāṇa-phala*, and his incisive refutation of Nyāya’s *indriyārtha-sannikarṣa* and real universals.',
       simpleIntro:
         'Imagine hearing a sharp click before your mind even names it as a door latch, or feeling a flash of warmth before thinking, ah, sunlight. The Buddhist philosopher Dignāga insists that only that raw, wordless first instant counts as pure perception! The moment you attach names, categories, or memories—calling it a brown wooden door—you have already left direct reality and entered mental construction. In this unit, we watch Dignāga overturn Nyāya realism: cutting the reliable ways of knowing down to just two (pure perception and inference) and launching a dazzling critique of words, universals, and sense-contact.',
+      simpleIntroHi:
+        'कल्पना कीजिए कि दरवाज़े की कुंडी खुलने की तेज़ ’क्लिक’ आवाज़ आपके कान में पड़ी, इससे पहले कि आपका दिमाग सोच पाए—’अरे, दरवाज़ा खुला।’ Buddhist दार्शनिक **Dignāga** कहते हैं कि बस वही पहला, शब्दों और लेबल्स से खाली शुद्ध पल ही असली **Perception** (*Pratyakṣa*) है! जैसे ही आप किसी अनुभव को ’गाय’, ’सफेद’ या ’भूरा दरवाज़ा’ नाम देते हैं, आप असली यथार्थ से हटकर दिमाग की बनाई दुनिया में चले जाते हैं। इस unit में हम देखते हैं कि Dignāga कैसे Nyāya के चार *Pramāṇas* को काटकर सिर्फ दो कर देते हैं और शब्दों, जातियों (*Universals*) और *Sannikarṣa* की तीखी आलोचना करते हैं।',
       readingGuides: [
         {
           citation: 'Hattori, M. (1969). Dignāga on Perception (pp. 25–41).',
@@ -450,6 +506,10 @@ const suite: CourseStudySuite = {
             'Hattori translates Dignāga’s revolutionary opening chapter, which defines perception simply as knowing completely free of mental labeling (kalpanāpoḍha). You directly sense unique, momentary particulars—this exact warm flash here and now—whereas naming things like cow or fire belongs to inference and concepts. Dignāga even argues that awareness directly knows itself as it happens.',
           deepInsight:
             'Dignāga’s Pramāṇasamuccaya (Ch. 1) establishes pramāṇa-vyavasthā (strict epistemic division of labor): perception grasps unique momentary particulars (svalakṣaṇa), while inference grasps constructed universals (sāmānyalakṣaṇa). Rejecting Nyāya’s external real universals and sixfold sannikarṣa, Dignāga posits non-dual self-cognition (svasaṃvedana) and the identity of cognitive instrument (pramāṇa) with its result (phala).',
+          simpleTakeawayHi:
+            'Masaaki Hattori का यह अनुवाद Dignāga के क्रांतिकारी पहले अध्याय को सामने लाता है, जहाँ Perception की सीधी परिभाषा है: **Kalpanāpoḍha**—यानी मानसिक लेबल और कल्पना से पूरी तरह आज़ाद ज्ञान। आप सीधे एक अनोखे, पल भर के वास्तविक अनुभव को महसूस करते हैं, जबकि ’गाय’ या ’आग’ जैसे नाम और श्रेणियाँ Inference के हिस्से हैं। Dignāga यह भी बताते हैं कि हर ज्ञान अपने आप को खुद उसी पल जान लेता है।',
+          deepInsightHi:
+            'Dignāga का *Pramāṇasamuccaya* (Ch. 1) **pramāṇa-vyavasthā** (ज्ञान के साधनों का सख्त बंटवारा) स्थापित करता है: *pratyakṣa* केवल अनोखे क्षणिक विशेष (**svalakṣaṇa**) को पकड़ता है, जबकि *anumāna* मन-गढ़ंत सामान्यों (**sāmānyalakṣaṇa**) पर काम करता है। Nyāya की बाहरी *jāti* और *sannikarṣa* को खारिज करते हुए वे **svasaṃvedana** (स्व-संवेदन) और *pramāṇa* तथा *phala* की एकता सिद्ध करते हैं।',
         },
       ],
       concepts: [
@@ -457,6 +517,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Pramāṇa-Dvaividhya, Svalakṣaṇa vs. Sāmānyalakṣaṇa, and Pramāṇa-Vyavasthā',
           tier: 'Basic',
+          simpleBasicsHi:
+            '*Pramāṇasamuccaya* में Dignāga चार या छह *Pramāṇas* को घटाकर सिर्फ **दो** कर देते हैं: **Pratyakṣa** और **Anumāna**। क्यों? क्योंकि दुनिया में जानने लायक चीज़ें (*Prameya*) भी सिर्फ दो ही तरह की हैं: एक, अनोखा और पल-भर का ठोस सच जिसे नाम नहीं दिया जा सकता (**Svalakṣaṇa**—जैसे अभी जलती चिंगारी की वास्तविक तपन); और दूसरा, दिमाग द्वारा बनाए गए सामान्य वर्ग (**Sāmānyalakṣaṇa**—जैसे आम ’आग’ शब्द)।',
+          simpleDeepHi:
+            'Nyāya जहाँ *Pramāṇa-samplava* (कई साधनों का एक ही चीज़ पर मिलना) मानता है, वहीं Dignāga सख्त **Pramāṇa-vyavasthā** लागू करते हैं: *Pratyakṣa* कभी सामान्य शब्दों को नहीं छू सकता, और *Anumāna* कभी अनोखे *Svalakṣaṇa* को सीधे नहीं पकड़ सकता। उनके अनुसार *Śabda* और *Upamāna* कोई अलग साधन नहीं हैं, बल्कि वे *Anumāna* के भीतर ही सिमट जाते हैं।',
           layer1_whatIsIt:
             'In *Pramāṇasamuccaya* 1.2–1.3, Dignāga cuts the traditional Indian list of four or six *pramāṇas* down to **exactly two**: perception (*pratyakṣa*) and inference (*anumāna*). Why two? Because reality offers **exactly two mutually exclusive kinds of knowable objects (*prameya-dvaividhya*)**: the unique, unrepeatable, momentary particular (**svalakṣaṇa**) and the generalized conceptual universal (**sāmānyalakṣaṇa**)—each accessible by one and only one instrument (**pramāṇa-vyavasthā**).',
           layer2_whyItMattersAndAnalogy:
@@ -474,6 +538,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Pratyakṣa as Kalpanāpoḍha, the Fivefold Kalpanā, and the Abhrānta Question',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Dignāga की मशहूर परिभाषा है: **Pratyakṣaṃ kalpanāpoḍham**—यानी Perception वह है जो **Kalpanā** (मानसिक जोड़-तोड़ और शब्दों के लेबल) से पूरी तरह खाली हो। जब आप मैदान में देखते हैं, तो कुछ ही मिलीसेकंड में आपका दिमाग पाँच तरह के लेबल चिपका देता है: नाम (*Nāma*—जैसे ’डिट्ठ’), जाति (*Jāti*—’गाय’), गुण (*Guṇa*—’सफेद’), क्रिया (*Kriyā*—’चरना’) और द्रव्य (*Dravya*—’सींग वाली’)। इन सबसे पहले का शुद्ध अनुभव ही *Pratyakṣa* है।',
+          simpleDeepHi:
+            'Dignāga के अनुसार ये पाँचों *Kalpanās* असल वस्तु में नहीं होतीं, बल्कि भाषा के सहारे हमारा मन उन्हें जोड़ता है—इसलिए वे Perception को *Śabda* से बिल्कुल अलग मानते हैं। आगे चलकर Dharmakīrti ने इसमें **Abhrānta** (भ्रम-रहित) शब्द जोड़ा ताकि रस्सी को साँप या दो चाँद दिखने जैसी इंद्रिय-गलतियाँ बाहर हो सकें; जबकि Dignāga इसे *Akṣa* (इंद्रिय) की विशेषता मानकर साधारण कारण (*asādhāraṇa-hetu*) से समझाते हैं।',
           layer1_whatIsIt:
             'Dignāga’s celebrated definition in *Pramāṇasamuccaya* 1.3c declares: **pratyakṣaṃ kalpanāpoḍham**—"Perception is cognition completely free from conceptual construction (*kalpanā*)." He defines *kalpanā* precisely as the mental association of a bare sensory datum with five linguistic/conceptual determinations (*nāma, jāti, guṇa, kriyā, dravya*), and treats distorted cognitions like mirages as *pratyakṣābhāsa* (pseudo-perception, PS 1.7cd–8ab)—a point later refined by Dharmakīrti into the fuller formula *pratyakṣaṃ kalpanāpoḍham abhrāntam*.',
           layer2_whyItMattersAndAnalogy:
@@ -491,6 +559,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Four Kinds of Perception, Svasaṃvedana, and Pramāṇa–Phala Identity',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Dignāga शुद्ध *Pratyakṣa* के चार प्रकार गिनते हैं: **Indriya-pratyakṣa** (पाँच इंद्रियों से), **Mānasa-pratyakṣa** (बिना शब्दों वाली अंदरूनी मानसिक जागरूकता), **Svasaṃvedana** (सुख-दुख और खुद अपने ज्ञान को सीधे महसूस करना), और **Yogi-pratyakṣa** (योगियों की गहरी निर्विकल्प अंतर्दृष्टि)। साथ ही वे पूछते हैं: आपको कैसे पता कि आपने अभी नीला रंग देखा?',
+          simpleDeepHi:
+            'Nyāya कहता था कि पहले ज्ञान को देखने के लिए एक दूसरा मानसिक ज्ञान (*Anuvyavasāya*) चाहिए, लेकिन Dignāga दिखाते हैं कि इससे अंतहीन सिलसिला (**Anavasthā**) शुरू हो जाएगा और याददाश्त भी नामुमकिन हो जाएगी। इसलिए हर ज्ञान में दो झलकियाँ (**Dvyābhāsa**) होती हैं—वस्तु का रूप (*Viṣayākāra*) और खुद ज्ञान की अपनी अनुभूति (*Svasaṃvedana*)। इसी से **Pramāṇa** (साधन) और **Phala** (परिणाम) एक ही चीज़ साबित होते हैं, दो अलग चीज़ें नहीं।',
           layer1_whatIsIt:
             'Dignāga recognizes four kinds of non-conceptual perception (*PS* 1.4cd–1.7ab): sense perception (*indriya-pratyakṣa*), mental perception (*mānasa-pratyakṣa*), self-awareness (**svasaṃvedana**), and yogic intuition (*yogi-pratyakṣa*). Crucially, he collapses the Nyāya distinction between cognitive instrument (*pramāṇa*) and cognitive result (*pramāṇa-phala*): cognition itself, carrying the form of the object (*viṣayākāra*), serves simultaneously as instrument and result—grounded in cognition’s dual appearance (*dvyābhāsa*) and proved by the memory argument for *svasaṃvedana*.',
           layer2_whyItMattersAndAnalogy:
@@ -508,6 +580,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c4',
           name: 'Dignāga’s Critique of Nyāya Perception, Sannikarṣa, and Realist Universals',
           tier: 'Expert',
+          simpleBasicsHi:
+            '*Pramāṇasamuccaya* के तीसरे हिस्से में Dignāga Nyāya की परिभाषा (*NS 1.1.4*) पर सीधा हमला करते हैं। वे पूछते हैं: अगर *Ātman* (आत्मा) को आप नित्य और बदलाव से परे मानते हैं, तो वह मन या इंद्रियों से जुड़कर नया ज्ञान कैसे पैदा कर सकता है? और अगर आँख दूर के बड़े पहाड़ को छूए बिना देख लेती है, तो हर बार शारीरिक संपर्क (*Sannikarṣa*) वाली शर्त कहाँ टिकती है?',
+          simpleDeepHi:
+            'Dignāga पाँच तीखे वार करते हैं: (1) नित्य *Ātman* में कारण-कार्य संबंध संभव नहीं; (2) *Manas* को इंद्रिय न मानने और फिर जोड़ने में *Nyāyasūtra* के भीतर ही विरोधाभास है; (3) आँख और कान बिना वस्तु को छुए (*Aprāpyakāri*) काम करते हैं; (4) Gautama के शब्द **Avyapadeśya** (शब्द-रहित) और **Vyavasāyātmaka** (निश्चयात्मक निर्णय) आपस में टकराते हैं; और (5) *Jāti* या *Sāmānya* कोई बाहरी सच नहीं बल्कि मन की *Kalpanā* मात्र है।',
           layer1_whatIsIt:
             'In Section 3 of *Pramāṇasamuccaya* Chapter 1 (Hattori pp. 36–41), Dignāga systematically dismantles Gautama’s definition of perception (*NS* 1.1.4) and Vātsyāyana’s *Bhāṣya*. He argues that Nyāya’s eternal *ātman* cannot enter causal contact to produce cognition, that *indriyārtha-sannikarṣa* fails for internal states and distant visual objects, that *avyapadeśya* contradicts *vyavasāyātmaka* while rendering *avyabhicāri* redundant, and that real universals (*sāmānya/jāti*) and substances (*avayavin*) are unperceivable fictions.',
           layer2_whyItMattersAndAnalogy:
@@ -626,6 +702,8 @@ const suite: CourseStudySuite = {
         'This unit studies Chapter 4 (*Āgama-pariccheda*, "On Verbal Testimony") of Dharmarāja Adhvarīndra’s *Vedānta Paribhāṣā* (trans. Swāmi Mādhavānanda 1942, pp. 89–120). It examines how Advaita Vedānta defines *śabda-pramāṇa* without relying on a personal *āpta* speaker, analyzes the four conditions of *śābdabodha* (*ākāṅkṣā, yogyatā, āsatti, tātparya*), reconstructs *śakti* and *lakṣaṇā* (*tātparyānupapatti* trigger; *jahat, ajahat,* and *jahad-ajahal-lakṣaṇā* in *Tat Tvam Asi*), and defends Vedic *apauruṣeyatva* against both Nyāya and Pūrva Mīmāṃsā.',
       simpleIntro:
         'Words can tell us everyday things like pass the salt, yet can language also point toward something beyond ordinary objects—such as the ultimate unity of self and reality? In this final unit, we enter Advaita Vedānta through Dharmarāja Adhvarīndra’s Vedānta Paribhāṣā. We examine how sentences generate understanding when words meet four conditions—expectancy, compatibility, closeness, and intended meaning—and discover a clever linguistic bridge called lakṣaṇā (indirect implication). Just as saying the village on the Ganga actually means the village on the riverbank, Advaita uses partial implication to decode profound statements like That Thou Art.',
+      simpleIntroHi:
+        'शब्दों से हम रोज़मर्रा की बातें जैसे ’नमक पास करना’ तो आसानी से कह देते हैं, लेकिन क्या भाषा हमें दुनिया की सबसे गहरी सच्चाई—जीव और ब्रह्म की एकता—तक भी ले जा सकती है? इस आखिरी unit में हम Dharmarāja Adhvarīndra की किताब **Vedānta Paribhāṣā** के ज़रिए **Advaita Vedānta** में प्रवेश करते हैं। हम समझते हैं कि वाक्य से अर्थ निकलने (*Śābdabodha*) के लिए कौन-सी चार शर्तें चाहिए, और जब किसी वाक्य का सीधा अर्थ अटक जाए—जैसे ’गंगा पर गाँव बसा है’—तो **Lakṣaṇā** (indirect implication) कैसे मदद करती है और *Tat Tvam Asi* जैसे महावाक्य का असली मतलब खोलती है।',
       readingGuides: [
         {
           citation: 'Mādhavānanda, Swāmi (1942). Vedānta Paribhāṣā (pp. 89–120).',
@@ -633,6 +711,10 @@ const suite: CourseStudySuite = {
             'Dharmarāja explains how words actually build meaning in our minds—requiring grammatical expectation, sensible fit (fire wets does not fit!), close timing, and context. Most famously, when literal meanings clash—as in the phrase That Thou Art, linking infinite reality with an ordinary person—indirect implication drops what conflicts and keeps the shared core of pure consciousness.',
           deepInsight:
             'Adhvarīndra adapts Navya-Nyāya epistemic tools for Advaita Vedānta: grounding śābdabodha in four conditions while redefining tātparya objectively as fitness to yield a specific meaning rather than speaker intent. This secures apauruṣeyatva (authorlessness of the Vedas) against Nyāya, while jahad-ajahal-lakṣaṇā resolves apparent contradiction in mahāvākyas like Tat Tvam Asi.',
+          simpleTakeawayHi:
+            'Swāmi Mādhavānanda का यह अनुवाद बताता है कि शब्द हमारे दिमाग में पूरा मतलब कैसे रचते हैं—इसके लिए व्याकरण की माँग (*Ākāṅkṣā*), बात में तुक होना (*Yogyatā*), शब्दों का पास होना (*Āsatti*), और सही संदर्भ (*Tātparya*) ज़रूरी है। सबसे दिलचस्प बात यह है कि जब *Tat Tvam Asi* (’वह तुम हो’) जैसा वाक्य सीधे तौर पर अटपटा लगे, तो **Lakṣaṇā** दोनों तरफ की सीमित चीज़ों को छोड़कर शुद्ध चेतना के साझा सच को बचा लेती है।',
+          deepInsightHi:
+            'Adhvarīndra *Navya-Nyāya* के औज़ारों को Advaita के लिए ढालते हैं: *tātparya* को वक्ता की इच्छा के बजाय अर्थ पैदा करने की वस्तुनिष्ठ योग्यता मानकर वे वेदों की **apauruṣeyatva** (किसी व्यक्ति या ईश्वर द्वारा न रचे जाने की स्थिति) सिद्ध करते हैं, और **jahad-ajahal-lakṣaṇā** के ज़रिए *mahāvākyas* में छिपे प्रत्यक्ष विरोध को सुलझाते हैं।',
         },
       ],
       concepts: [
@@ -640,6 +722,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Āgama-Pramāṇa and the Four Conditions of Śābdabodha (*Ākāṅkṣā, Yogyatā, Āsatti, Tātparya*)',
           tier: 'Basic',
+          simpleBasicsHi:
+            '*Vedānta Paribhāṣā* के चौथे अध्याय में Dharmarāja **Āgama / Śabda-pramāṇa** की परिभाषा करते समय Nyāya की ’भरोसेमंद वक्ता’ (*Āptavākya*) वाली शर्त हटा देते हैं। उनके मुताबिक वह हर वाक्य सही ज्ञान देता है जिसका मुख्य तात्पर्य किसी दूसरे प्रमाण से काटा न गया हो (*Mānāntareṇa na bādhyate*)। वाक्य से अर्थ समझने (**Śābdabodha**) के चार आधार हैं: **Ākāṅkṣā**, **Yogyatā**, **Āsatti** और **Tātparya**।',
+          simpleDeepHi:
+            'इन चारों की बारीकी देखें: (1) **Ākāṅkṣā** शब्द-अर्थों की आपसी जिज्ञासा है (’लाओ’ सुनकर ’क्या?’ पूछना); (2) **Yogyatā** अर्थ का आपसी मेल या *Abādha* है (’आग से सींचता है’ में यह नहीं है); (3) **Āsatti** बिना लंबे अंतराल के शब्दों का लगातार होना है (जहाँ ज़रूरत हो वहाँ छूट गया शब्द *Arthādhyāhāra* के बजाय *Padādhyāhāra* से जोड़ा जाता है); और (4) **Tātparya** संदर्भ के मुताबिक सही अर्थ की ओर इशारा करता है।',
           layer1_whatIsIt:
             'In *Vedānta Paribhāṣā* Chapter 4, Dharmarāja defines valid verbal testimony (**Āgama / Śabda-pramāṇa**) objectively: *"That sentence is a valid means of knowledge whose intended relational meaning (*tātparya-viṣayībhūta-saṃsarga*) is not sublated by any other valid means (*mānāntareṇa na bādhyate*)."* Producing meaningful sentence comprehension (**śābdabodha**) requires four causal conditions: syntactic expectancy (*ākāṅkṣā*), semantic compatibility (*yogyatā*), contiguity (*āsatti*), and knowledge of purport (*tātparya-jñāna*).',
           layer2_whyItMattersAndAnalogy:
@@ -657,6 +743,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Advaita Theory of Śakti (Denotation) and Objective Tātparya',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Nyāya मानता था कि शब्द का पहला अर्थ (**Śakti**) भगवान की मर्ज़ी (*Īśvarecchā*) से तय होता है और वाक्य का तात्पर्य (**Tātparya**) बोलने वाले की व्यक्तिगत इच्छा (*Vaktṛ-icchā*) पर निर्भर है। Dharmarāja इसे खारिज करते हैं: जैसे आग में जलाने की ताकत अपने आप होती है, वैसे ही शब्द के अंदर अर्थ बताने की अपनी स्वतंत्र शक्ति (**Padārthāntara Śakti**) होती है, जो मुख्य रूप से जाति (*Jāti*) को दिखाती है।',
+          simpleDeepHi:
+            'इसी तरह **Tātparya** को वे *tat-pratīti-janana-yogyatva* कहते हैं—यानी किसी वाक्य में किसी खास अर्थ को जगाने की अपनी अंदरूनी काबिलियत (जब तक वह किसी और इरादे से किसी दूसरे अर्थ के लिए न बोला गया हो)। वेदों या बड़े ग्रंथों में सही *Tātparya* पहचानने के लिए छह चिन्ह (**Ṣaḍ-liṅga**—जैसे शुरुआत और अंत का मेल, बार-बार दोहराव, फल, आदि) इस्तेमाल किए जाते हैं।',
           layer1_whatIsIt:
             'Rejecting Nyāya’s view that primary word-meaning (**śakti**) is God’s arbitrary convention (*Īśvarecchā*) and that purport (**tātparya**) is a speaker’s subjective intention (*vaktṛ-icchā*), Dharmarāja defines **śakti** as an intrinsic, distinct ontological potency (*padārthāntara*) residing in words toward their primary referent (the universal *jāti*), and redefines **tātparya** objectively as **tat-pratīti-janana-yogyatva**—"the capacity of a sentence to generate cognition of a specific meaning, provided it is not uttered with the intention of conveying something else."',
           layer2_whyItMattersAndAnalogy:
@@ -674,6 +764,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Lakṣaṇā: Tātparyānupapatti and Jahad-Ajahal-Lakṣaṇā in Tat Tvam Asi',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'जब किसी वाक्य का सीधा शब्दार्थ मुख्य उद्देश्य में फिट न बैठे (**Tātparyānupapatti**), तो हम **Lakṣaṇā** (लक्षणा / जुड़ा हुआ दूसरा अर्थ) लेते हैं। जैसे कोई कहे ’मेरा गाँव गंगा पर बसा है’ (*Gaṅgāyāṃ ghoṣaḥ*), तो पानी पर घर नहीं बन सकता—यहाँ **Jahal-lakṣaṇā** से ’गंगा’ छोड़कर ’गंगा का किनारा’ लिया जाता है। अगर कहा जाए ’कौवों से दही बचाओ’, तो **Ajahal-lakṣaṇā** से कौवे के साथ कुत्ते-बिल्ली भी शामिल समझे जाते हैं।',
+          simpleDeepHi:
+            'पर उपनिषद के महावाक्य **Tat Tvam Asi** (’वह तुम हो’) में तीसरी और सबसे खास **Jahad-ajahal-lakṣaṇā** काम करती है, जैसे ’यह वही देवदत्त है’ (*So ’yaṃ Devadattaḥ*) कहने में। देवदत्त का ’तब का समय-स्थान’ और ’अब का समय-स्थान’ दोनों विरोधी हिस्से छोड़ दिए जाते हैं, और एक ही व्यक्ति बचा रहता है। ठीक वैसे ही, ’सर्वज्ञ ईश्वर’ और ’अल्पज्ञ जीव’ के विरोधी हिस्से हटाकर दोनों में छिपी एक **Śuddha-caitanya** (शुद्ध चेतना) का बोध होता है।',
           layer1_whatIsIt:
             'When the literal primary meaning (*śakya*) of a word fails to satisfy the sentence’s intended purport (**tātparyānupapatti**), the mind shifts to a related secondary meaning via **lakṣaṇā** (*śakya-saṃbandha*). Dharmarāja distinguishes three classic modes—**jahal-lakṣaṇā** (total abandonment of primary sense), **ajahal-lakṣaṇā** (retention + inclusion), and **jahad-ajahal-lakṣaṇā** (partial abandonment and partial retention)—to show how Upaniṣadic *mahāvākyas* like *Tat Tvam Asi* ("That Thou Art") express non-dual identity without contradiction.',
           layer2_whyItMattersAndAnalogy:
@@ -691,6 +785,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c4',
           name: 'Apauruṣeyatva of the Vedas: Advaita’s Path Between Nyāya and Pūrva Mīmāṃsā',
           tier: 'Expert',
+          simpleBasicsHi:
+            'आखिर में Dharmarāja वेदों के **Apauruṣeyatva** (किसी व्यक्ति द्वारा न रचे जाने) को साबित करते हैं। सवाल यह है कि क्या वेद ईश्वर ने खुद बैठकर लिखे? Advaita कहता है—नहीं! अगर कोई सर्वज्ञ ईश्वर भी अपनी मर्ज़ी से नई रचना करता, तो शक हो सकता था कि नियम मनमाने तो नहीं हैं। वेदों की खासियत यह है कि हर सृष्टि में उनका उच्चारण पहले से चले आ रहे क्रम के ठीक अनुसार (*Sajātīyoccāraṇāpekṣa*) होता है।',
+          simpleDeepHi:
+            'यहाँ Advaita **Nyāya** और **Pūrva Mīmāṃsā** दोनों के बीच एक संतुलित रास्ता निकालता है: Nyāya के खिलाफ, *Īśvara* वेदों के स्वतंत्र रचयिता नहीं हैं, बल्कि प्रलय के बाद पहले जैसी ही परंपरा (*yathāpūrvam*) को स्मरण कर दोहराते हैं। और Mīmāṃsā के खिलाफ, Advaita महाप्रलय (*mahāpralaya*) और अक्षरों के अनित्य (*anitya varṇas*) होने को भी मानता है—सिर्फ क्रम की स्वतंत्र रचना का निषेध करता है।',
           layer1_whatIsIt:
             'In the concluding section of *Vedānta Paribhāṣā* Chapter 4 (Mādhavānanda pp. 111–120), Dharmarāja defends the **apauruṣeyatva** (non-personal origin / authorlessness) of the Vedas. Crucially, Advaita carves a **middle path distinct from both Nyāya and Pūrva Mīmāṃsā**: against Nyāya, the Vedas were *not* freely composed by *Īśvara*; against Mīmāṃsā, syllables (*varṇas*) are *impermanent* (*anitya*) and cosmic cycles undergo dissolution (*mahāpralaya*), with *Īśvara* simply recalling and manifesting the exact *same* Vedic order (*yathāpūrvam*) at each new creation.',
           layer2_whyItMattersAndAnalogy:

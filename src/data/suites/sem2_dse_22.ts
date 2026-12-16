@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Why do societies rank human beings into higher and lower rungs from birth or wealth—and why do those rankings feel so natural to people born near the top? This course investigates three powerful systems of inequality: caste, class, and race. We begin by asking what makes these categories social inventions rather than biological facts. Next, we study classic theories of how caste mechanisms, racial double consciousness, and economic class consciousness operate in history. Then we step into a fierce intellectual debate: is Jim Crow racism in America basically a form of caste, or are race and caste fundamentally different systems? Finally, we ask what genuine social justice requires to dismantle these deep-seated hierarchies.',
+    simpleOverviewHi:
+      'समाज इंसानों को जन्म या पैसे के आधार पर ऊँचे और निचले पायदानों में क्यों बाँटता है—और ऊपर पैदा हुए लोगों को यह बाँटवारा इतना स्वाभाविक क्यों लगता है? यह course गैर-बराबरी की तीन ताकतवर व्यवस्थाओं की पड़ताल करता है: caste, class और race। पहले हम देखते हैं कि ये श्रेणियाँ कोई जैविक सच नहीं बल्कि समाज की बनाई हुई रचनाएँ (social constructs) हैं; फिर Ambedkar, Dirks, Srinivas, Du Bois, Appiah, Davis–Moore और E. P. Thompson के ज़रिए इनकी भीतरी मशीनरी समझते हैं; इसके बाद Cox और Berreman के बीच अमेरिका के नस्लवाद और भारतीय जाति की तुलना पर तीखी बहस देखते हैं, और अंत में Isabel Wilkerson व bell hooks के साथ समझते हैं कि सच्चा social justice हासिल करने के लिए हमें क्या बदलना होगा।',
     whatIsIt:
       '**Social Stratification: Caste, Class, Race (`DU DSE 22`, 4 Credits, New in NEP 2025–26)** investigates the **metaphysics, social ontology, historical mechanisms, and justice implications** of ranked human hierarchies across South Asia and the Euro-American world. Moving past treating **caste, class, and race** as brute biological destinies or isolated demographic statistics, this paper probes how societies **construct invidious distinctions (`Gerald D. Berreman 1972; Naomi Zack 2023`)**, enforce **endogamous boundaries and colonial/political power (`B. R. Ambedkar 1916/2015; Nicholas B. Dirks 1989; M. N. Srinivas 1963`)**, breed **racial ideologies and split phenomenology (`Kwame Anthony Appiah 2024; W. E. B. Du Bois 1903`)**, dispute **functionalist vs. historical class dynamics (`Davis & Moore; E. P. Thompson`)**, clash over **the India–United States caste–race comparison (`Oliver C. Cox 1945; Berreman 1960`)**, and resist entrenched oppression through **structural diagnostics and decolonized representation (`Isabel Wilkerson 2021; bell hooks 2014`)**.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Defines **social stratification** and its socio-economic foundations (`Gerald D. Berreman 1972`; `Oliver Cromwell Cox 1959, pp. 3–19`) while dismantling biological essentialism in favor of **social constructionist ontology (`Naomi Zack 2023`)**.',
       simpleIntro:
         'When someone hears the word race or caste, it is easy to assume nature drew those lines in our DNA. Yet look closer across history and borders, and the boundaries keep shifting! This unit introduces the core idea of social construction: caste, class, and race are human-made systems of ranking people—invidious distinctions that hand dignity and opportunity to some while denying them to others. Together, Berreman, Cox, and Zack show us how birth-ascription, economic power, and debunked racial biology combine to create social categories that feel real precisely because institutions enforce them every day.',
+      simpleIntroHi:
+        'जब कोई ’race’ या ’caste’ शब्द सुनता है, तो आसानी से मान लेता है कि शायद प्रकृति ने हमारे DNA में ही ये लकीरें खींच दी हैं। लेकिन इतिहास और सरहदों के पार झाँकने पर दिखता है कि ये लकीरें लगातार बदलती रहती हैं! यह unit ’social construction’ का बुनियादी विचार समझाती है: caste, class और race इंसानों द्वारा बनाई गई ऊँच-नीच की श्रेणियाँ (invidious distinctions) हैं। Gerald Berreman, Oliver Cox और Naomi Zack दिखाते हैं कि कैसे जन्म का ठप्पा, आर्थिक ताकत और झूठा नस्लीय जीवविज्ञान मिलकर ऐसे सामाजिक ढाँचे बनाते हैं जिन्हें संस्थान रोज़मर्रा की हकीकत बना देते हैं।',
       readingGuides: [
         {
           citation: 'Berreman (1972), Cox (1959) & Zack (2023) — Caste, Class, and Race as Social Constructs',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Neither race nor caste is stamped into human biology—laws, marriage rules, and wealth differences build them and make them stick. Berreman highlights how birth-ranked systems use cruel stigma, Cox separates caste, class, and race by their economic roles, and Zack dismantles racial essentialism by showing why mixed-race realities break rigid racial boxes.',
           deepInsight:
             'Synthesizing Berreman’s comparative stratification, Cox’s Marxist-sociological differentiation of caste, class, and race, and Zack’s contemporary social-ontological critique of biological racialism reveals how normative institutions construct and police asymmetric human categories.',
+          simpleTakeawayHi:
+            'न तो race और न ही caste इंसान के शरीर या खून में छपी होती है—कानून, शादी के नियम और दौलत के फर्क इन्हें बनाते और टिकाते हैं। Berreman दिखाते हैं कि जन्म-आधारित व्यवस्थाएँ कैसे क्रूर कलंक का इस्तेमाल करती हैं, Cox आर्थिक भूमिकाओं से caste, class और race को अलग करते हैं, और Zack मिश्रित-नस्ल की हकीकत से नस्लीय कट्टरता को तोड़ती हैं।',
+          deepInsightHi:
+            'Berreman के तुलनात्मक स्तरीकरण, Cox के मार्क्सवादी-समाजशास्त्रीय भेद और Zack की समकालीन सामाजिक-सत्तामीमांसा को एक साथ पढ़ने से साफ होता है कि संस्थाएँ किस तरह असमान मानवीय श्रेणियों का निर्माण और पहरेदारी करती हैं।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Gerald D. Berreman (1972): Social Stratification, Invidious Distinctions & Birth-Ascription',
           tier: 'Basic',
+          simpleBasicsHi:
+            'दो ऑर्केस्ट्रा की कल्पना कीजिए: पहले में वायलिन, बांसुरी और तबला अलग-अलग सुर बजाते हैं पर कोई छोटा-बड़ा नहीं (social differentiation); दूसरे में कुछ वादकों को जन्म से ही सम्मान और बाकी को बेइज्जती व रोक झेलनी पड़े—यही ’social stratification’ है। Gerald Berreman समझाते हैं कि जन्म-आधारित स्तरीकरण (caste/race) काबिलियत के बजाय जन्म से ही सब कुछ तय कर देता है।',
+          simpleDeepHi:
+            'Berreman के विश्लेषण में साधारण मानवीय विविधता तभी ’invidious stratification’ बनती है जब समाज उसे संस्थागत रूप से विशेषाधिकार, अपमान और आर्थिक अवसरों के भेद में बदल दे—जहाँ marriage, प्रतिष्ठा और सत्ता हमेशा के लिए जन्म से बंध जाते हैं।',
           layer1_whatIsIt:
             'In *"Race, caste, and other invidious distinctions in social stratification"* (`Race 13(4): 385–414, 1972`), anthropologist **Gerald D. Berreman** distinguishes **mere social differentiation** (`horizontal human diversity like age roles or craft specialties`) from **social stratification**—which arises only when societies **rank groups hierarchically** with unequal power, prestige, and material life-chances. Crucially, **Berreman** contrasts **achieved class stratification** (`mobility tied theoretically to skill or wealth`) with **birth-ascribed stratification** (`caste, race, estate`), where inherited group membership locks individuals permanently into **invidious distinctions** across entire societies.',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Oliver C. Cox (1959): Socio-Economic Dynamics & Separating Caste, Class, and Race (pp. 3–19)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अगर तीन अलग-अलग तालों को आप एक ही पुराने मंदिर की चाबी से खोलने की कोशिश करें, तो आधुनिक फैक्ट्री का गेट कभी समझ नहीं आएगा। Oliver C. Cox यही चेतावनी देते हैं: जाति, वर्ग और नस्ल को मन की बुरी भावनाएँ समझकर एक टोकरी में मत डालिए, बल्कि उनके पीछे के अलग-अलग आर्थिक और ऐतिहासिक ढाँचों को समझिए।',
+          simpleDeepHi:
+            'Cox के मुताबिक भारतीय जाति एक गैर-प्रतिस्पर्धी, endogamous और धार्मिक-सांस्कृतिक रूप से स्थिर व्यवस्था रही है, जबकि आधुनिक वर्ग (class) और नस्लीय संबंध (race) यूरोपीय पूंजीवादी विस्तार और श्रम-शोषण से पैदा हुए—इसलिए इन तीनों का कारण एक जैसा नहीं है।',
           layer1_whatIsIt:
             'In the opening pages of *Caste, Class & Race: A Study in Social Dynamics* (`Monthly Review Press, 1959, pp. 3–19`), Trinidadian-American Marxist sociologist **Oliver Cromwell Cox** insists that social categories cannot be understood as timeless psychological prejudices floating above history. Instead, **caste, social class, and race relations** emerge from **radically different socio-economic systems**: traditional Indian caste represents an **ancient, sacredly integrated, hereditary status structure**, whereas modern **class and race hierarchies** are historical engines of **capitalist labor exploitation and imperial domination**.',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Naomi Zack (2023): Social Construction of Race vs. Biological Essentialism & Mixed-Race Ontology',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '₹500 के नोट को माइक्रोस्कोप से देखिए—उसमें कागज़ और स्याही के सिवा ’पैसे’ नाम का कोई भौतिक कण नहीं मिलेगा, फिर भी दुकानदार से लेकर बैंक तक सब उस पर चलते हैं। Naomi Zack कहती हैं कि ’race’ भी वैसी ही है: जीवविज्ञान में अलग-अलग मानवीय ’races’ का कोई वजूद नहीं है, पर समाज और इतिहास ने उसे बेहद असली और ताकतवर बना दिया है।',
+          simpleDeepHi:
+            'Zack चार कदमों में बात रखती हैं: आधुनिक आनुवंशिकी नस्लीय ’essences’ को गलत साबित करती है, ’one-drop rule’ (hypodescent) का कोई तार्किक आधार नहीं है, पर औपनिवेशिक इतिहास और मिश्रित-नस्ल (mixed-race) के जीवित अनुभव दिखाते हैं कि socially constructed race का सामाजिक असर आज भी बहुत गहरा है।',
           layer1_whatIsIt:
             'In *"Social Construction and Racial Identities"* (`Philosophy of Race, Palgrave Macmillan, 2023`), American philosopher **Naomi Zack** conducts a rigorous ontological audit of human race: **biologically, discrete human “races” do not exist** (`refuting centuries of scientific racial essentialism`). Yet **socially, politically, and experientially, race is fiercely real as a humanly constructed category** forged through colonial domination, legal rules like **hypodescent**, and deeply entrenched social customs—an ontology powerfully exposed by **mixed-race identities** that shatter rigid racial taxonomy.',
           layer2_whyItMattersAndAnalogy:
@@ -210,6 +230,8 @@ const suite: CourseStudySuite = {
         'Explores **mechanisms, genesis, and development of caste (`B. R. Ambedkar 2015/1916`; `Nicholas B. Dirks 1989`; `M. N. Srinivas 1963`)**, the **making of ‘isms’ and racial phenomenology (`Kwame Anthony Appiah 2024`; `W. E. B. Du Bois 1903`)**, and **functionalist vs. historical principles of stratification (`Kingsley Davis & Wilbert E. Moore 2018/1945`; `E. P. Thompson 1966`)**.',
       simpleIntro:
         'Once a society builds ladders of caste, race, or class, what keeps people in their assigned places generation after generation? This unit brings together classic South Asian and Euro-American thinkers to open up the machinery of stratification. Ambedkar uncovers how strict marriage rules (endogamy) lock caste in place, while Dirks and Srinivas debate colonial history and upward group mobility (Sanskritization). Meanwhile, Du Bois describes the ache of living behind the racial veil, Appiah dissects how racisms work, and Davis & Moore clash with E. P. Thompson over whether class inequality is functional or forged through real historical struggle.',
+      simpleIntroHi:
+        'एक बार जब समाज जाति, नस्ल या वर्ग की सीढ़ियाँ बना लेता है, तो वे पीढ़ी-दर-पीढ़ी लोगों को अपनी जगह पर कैसे जकड़े रखती हैं? यह unit स्तरीकरण की भीतरी मशीनरी खोलने वाले प्रमुख विचारकों को एक साथ लाती है। Ambedkar दिखाते हैं कि अपने ही समूह में शादी के कड़े नियम (endogamy) जाति का असली इंजन हैं, जबकि Dirks और Srinivas औपनिवेशिक इतिहास व Sanskritization की चर्चा करते हैं; वहीं Du Bois नस्लवाद के ’veil’ और double consciousness को समझाते हैं, Appiah racism की विचारधारा की पड़ताल करते हैं, और Davis–Moore व E. P. Thompson वर्ग-असमानता के उद्देश्य पर भिड़ते हैं।',
       readingGuides: [
         {
           citation: 'Ambedkar, Dirks, Srinivas, Appiah, Du Bois, Davis & Moore & Thompson — Theories of Caste, Race & Class',
@@ -217,6 +239,10 @@ const suite: CourseStudySuite = {
             'How do hierarchies reproduce themselves? Ambedkar shows enforced marriage inside one’s group (endogamy) is caste’s engine; Dirks and Srinivas trace colonialism and status climbing; Du Bois reveals how racism forces Black citizens to see themselves through prejudiced eyes (double consciousness), while Appiah maps varieties of racism and Thompson contrasts living working-class struggle against Davis & Moore’s defense of unequal rewards.',
           deepInsight:
             'This foundational cluster juxtaposes Ambedkar’s structural-endogamy thesis, Dirks’s postcolonial historicization, Srinivas’s Sanskritization mobility model, Du Bois’s phenomenology of the veil, Appiah’s analytic taxonomy of racisms, and the functionalist vs. E. P. Thompson’s historical-materialist debate on class formation.',
+          simpleTakeawayHi:
+            'सामाजिक ऊँच-नीच खुद को बार-बार कैसे दोहराती है? Ambedkar दिखाते हैं कि endogamy जाति को बंद रखती है; Dirks और Srinivas राजनीति व सम्मान की होड़ दिखाते हैं; Du Bois बताते हैं कि कैसे नस्लवाद अश्वेत लोगों को खुद को दूसरों की पूर्वाग्रही आँखों से देखने पर मजबूर करता है; Appiah विभिन्न नस्लवादों को परखते हैं; और Thompson व Davis–Moore वर्ग संघर्ष बनाम असमान इनाम की उपयोगिता पर बहस करते हैं।',
+          deepInsightHi:
+            'यह समूह Ambedkar के अंतर्विवाह सिद्धांत, Dirks के औपनिवेशिक ऐतिहासिकीकरण, Srinivas के Sanskritization मॉडल, Du Bois की ’veil’ परिघटना, Appiah के नस्लवाद-विश्लेषण और वर्ग निर्माण पर functionalist बनाम historical-materialist बहस को एक साथ रखता है।',
         },
       ],
       concepts: [
@@ -224,6 +250,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Caste Mechanisms, Power & Mobility: Ambedkar (1916/2015), Dirks (1989) & Srinivas (1963)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'दो पड़ोसी गाँवों को हमेशा अलग रखने के लिए साथ खाने-पीने पर रोक लगा देना काफी नहीं—अगर बच्चे नदी पार करके शादी करते रहे, तो दो पीढ़ियों में दीवार गिर जाएगी। B. R. Ambedkar 1916 में यही बात पकड़ते हैं: जाति असल में एक ’enclosed class’ है, जिसे ’endogamy’ (अपने ही दायरे में शादी) और सती, विधवा-नियम व बाल-विवाह जैसी प्रथाओं से जिंदा रखा गया।',
+          simpleDeepHi:
+            'इस के साथ Nicholas Dirks Dumont की आलोचना करते हुए दिखाते हैं कि आधुनिक जाति को सिर्फ धर्म ने नहीं बल्कि राजाओं की सत्ता और ब्रिटिश जनगणना ने गढ़ा। वहीं M. N. Srinivas बताते हैं कि Varṇa और Jāti एक नहीं हैं, और ’Sanskritization’ से किसी जाति की स्थिति थोड़ी ऊपर खिसक सकती है पर पूरा जाति-ढाँचा नहीं बदलता।',
           layer1_whatIsIt:
             'Three landmark thinkers explain **how Indian caste operates, originated, and transforms**: **(1) B. R. Ambedkar (`2015/1916, pp. 3–22`)** defines caste crisply as an **“enclosed class”** (`endogamy superimposed over exogamy`), maintained mechanically via **satī, enforced widowhood, and girl marriage** to absorb “surplus” spouses; **(2) Nicholas B. Dirks (`1989, pp. 59–77`)** refutes **Louis Dumont’s** purely religious *purity/pollution* model by showing **royal political power (`kingship`)** shaped hierarchy historically before **British colonialism** rigidified caste; and **(3) M. N. Srinivas (`1963`)** illuminates living *jāti* mobility through **Sanskritization** and **Dominant Caste** power.',
           layer2_whyItMattersAndAnalogy:
@@ -241,6 +271,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Making of ‘Isms’ & Phenomenology of the Veil: Appiah (2024) & Du Bois (1903)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'सोचिए आप एक ऐसे घर में बड़े हुए हों जहाँ हर शीशा उन लोगों ने लगाया है जो आपके चेहरे से नफरत करते हैं—तो बाल संवारते वक्त भी आप खुद को उनकी तिरछी निगाहों से देखते हैं। W. E. B. Du Bois इसी पीड़ा को ’The Veil’ और ’Double-Consciousness’ कहते हैं। वहीं Kwame Anthony Appiah बताते हैं कि racism महज़ निजी नफरत नहीं, बल्कि एक संस्थागत विचारधारा है।',
+          simpleDeepHi:
+            'Appiah ’racialism’ (झूठे जैविक नस्ल सिद्धांत) और ’racism’ (जो उस झूठ के सहारे दमन चलाए) में फर्क करते हैं और साफ कहते हैं कि दमन सुधारने वाले कदम (remedial equity) खुद racism नहीं होते। Du Bois के लिए द्वंद्व यह है कि नस्लीय पर्दे के भीतर रहने वाला व्यक्ति एक साथ अपनी मानवीय गरिमा और बाहरी समाज की घृणा दोनों को महसूस करता है।',
           layer1_whatIsIt:
             'How do social categories crystallize into **systematic “isms”** and wound human interiority? In *"Understanding Racisms"* (`Inquiry 67(8): 2229–2242, 2024`), philosopher **Kwame Anthony Appiah** characterizes **racism** not merely as isolated hateful feelings inside individual hearts, but as an **ideology** (`grounded in false racialist beliefs about inherited biological essences`) embedded in **social practices and institutions** sustaining racial oppression. In *"Of Our Spiritual Strivings"* (`The Souls of Black Folk, Ch. 1, 1903`), **W. E. B. Du Bois** captures the devastating lived phenomenology of living inside that racialized order through **“the Veil”** and **“Double-Consciousness.”**',
           layer2_whyItMattersAndAnalogy:
@@ -258,6 +292,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Principles of Stratification: Functionalist Necessity (Davis & Moore) vs. Historical Class Consciousness (E. P. Thompson)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'किसी बड़ी कंपनी के लॉबी में खड़े Davis और Moore (Functionalists) कहेंगे कि CEO को सफाईकर्मी से 300 गुना ज़्यादा तनख्वाह इसलिए मिलनी चाहिए ताकि काबिल लोग कठिन पद संभालने के लिए प्रेरित हों। लेकिन फैक्ट्री के बाहर हड़ताल करते मजदूरों को देखकर इतिहासकार E. P. Thompson कहेंगे कि वर्ग कोई स्थिर चार्ट नहीं, बल्कि संघर्ष से बनने वाला एक जीवित रिश्ता है।',
+          simpleDeepHi:
+            'Davis–Moore के functionalist तर्क की बड़ी खामी इसका गोल-मोल तर्क (जो ज़्यादा कमाता है वही ’ज़रूरी’ मान लिया जाता है) और विरासत में मिली दौलत को अनदेखा करना है। इसके उलट E. P. Thompson ’class’ को कोई बेजान चीज़ मानने से इनकार करते हैं—उनके अनुसार class तब बनता है जब लोग साझे अनुभव और संघर्ष से ’class consciousness’ गढ़ते हैं।',
           layer1_whatIsIt:
             'Why does socio-economic **class inequality** exist at all? **Unit 2 Topic 3 (*Principles of Stratification*)** pairs two diametrically opposed theoretical frameworks: **(1) Kingsley Davis & Wilbert E. Moore (`1945 / Routledge 2018, pp. 16–19`)** advance the **Structural-Functionalist defense**, arguing unequal rewards are *universally necessary* to motivate scarce talent into vital, demanding roles; **(2) E. P. Thompson (`The Making of the English Working Class`, reviewed by Neil Smelser 1966)** advances a **historical-conflict model**, rejecting static sociological brackets to argue **class is an active historical relationship** forged through shared struggle and lived **class consciousness**.',
           layer2_whyItMattersAndAnalogy:
@@ -360,6 +398,8 @@ const suite: CourseStudySuite = {
         'Examines the landmark comparative debate on **Race, Caste, and Social Hierarchies in India and the United States** (`Oliver C. Cox 1945, AJS 50(5): 360–368`; `Gerald D. Berreman 1960, AJS 66(2): 120–127`), deepened through **intersectional race–class–gender analysis (`Angela Davis`; `bell hooks`)**.',
       simpleIntro:
         'During the era of Jim Crow segregation in the American South, many scholars noticed eerie parallels between anti-Black racism and Indian caste—separate schools, bans on intermarriage, and daily humiliations. Yet are they really two versions of the same thing? This unit centers on a classic, high-stakes scholarly duel between Oliver C. Cox and Gerald D. Berreman. Cox insists race and caste are completely different—racism grew out of modern capitalist exploitation, whereas caste rests on traditional religious consensus. Berreman fires back: talk to oppressed people on the ground, and the lived experience of birth-based stigma looks unmistakably alike.',
+      simpleIntroHi:
+        'अमेरिकी दक्षिण में जब ’Jim Crow’ अलगाव चरम पर था, तब कई विद्वानों ने भारतीय जाति और अश्वेत-विरोधी नस्लवाद के बीच चौंकाने वाली समानताएँ देखीं—अलग स्कूल, अंतर्विवाह पर रोक और रोज़मर्रा का अपमान। पर क्या दोनों सच में एक ही चीज़ के दो रूप हैं? यह unit Oliver C. Cox और Gerald D. Berreman के बीच के प्रसिद्ध टकराव पर केंद्रित है। Cox ज़ोर देते हैं कि नस्लवाद आधुनिक पूंजीवादी शोषण है जबकि जाति धार्मिक सहमति पर टिकी है; वहीं Berreman जमीन पर दबे हुए लोगों से बात करके दिखाते हैं कि जन्म-आधारित कलंक का अनुभव दोनों जगह एक जैसा है—जिसके बाद Angela Davis और bell hooks की intersectionality जुड़ती है।',
       readingGuides: [
         {
           citation: 'Cox (1945) & Berreman (1960) — The Race–Caste Analogy Debate',
@@ -367,6 +407,10 @@ const suite: CourseStudySuite = {
             'Should we call American racism a caste system? Oliver Cox says no: racism is a modern tool of profit and racial hostility, very different from India’s ancient religious hierarchy. Gerald Berreman counters that Cox idealized caste as peaceful—both systems trap people by birth, enforce humiliation through threats, and spark quiet resistance from below.',
           deepInsight:
             'Cox’s structuralist-Marxist anti-analogy thesis—separating conflictual racial capitalism from putatively consensual Hindu caste integration—clashes directly with Berreman’s comparative-phenomenological rebuttal exposing coercive power and shared birth-ascribed oppression in both India and the United States.',
+          simpleTakeawayHi:
+            'क्या हमें अमेरिकी नस्लवाद को भी जाति व्यवस्था कहना चाहिए? Oliver Cox मना करते हैं: नस्लवाद मुनाफे और नस्लीय दुश्मनी का आधुनिक औज़ार है, जो भारत की प्राचीन धार्मिक व्यवस्था से बहुत अलग है। इसके जवाब में Gerald Berreman कहते हैं कि Cox ने जाति को खामख्वाह शांतिपूर्ण मान लिया—दोनों व्यवस्थाएँ लोगों को जन्म से कैद करती हैं, डर से अपमान लादती हैं और नीचे से शांत प्रतिरोध झेलती हैं।',
+          deepInsightHi:
+            'Cox का मार्क्सवादी anti-analogy सिद्धांत—जो संघर्षपूर्ण racial capitalism को कथित रूप से सहमति वाली हिंदू जाति व्यवस्था से अलग करता है—Berreman के तुलनात्मक मानवशास्त्रीय खंडन से टकराता है, जो भारत और अमेरिका दोनों में जबरदस्ती और जन्मजात दमन को उजागर करता है।',
         },
       ],
       concepts: [
@@ -374,6 +418,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Oliver C. Cox (1945): The Anti-Caste-Analogy Thesis — Race as Capitalist Exploitation vs. Caste Integration',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'खुद एक क्रांतिकारी अश्वेत विचारक होने के बावजूद Oliver Cox (1945) को अमेरिकी नस्लवाद को ’caste system’ कहने से इतना ऐतराज़ क्यों था? क्योंकि 1940 के दशक में किसी चीज़ को ’caste’ कहने का मतलब उसे एक प्राचीन, अपरिवर्तनीय धार्मिक परंपरा मान लेना था—जिससे आधुनिक पूंजीवाद और मुनाफाखोरी की जिम्मेदारी छिप जाती थी।',
+          simpleDeepHi:
+            'Cox चार अंतर गिनाते हैं: भारतीय जाति उन्हें धार्मिक-सांस्कृतिक रूप से एकीकृत और स्वीकार्य दिखती है, जबकि अमेरिकी नस्लवाद आर्थिक शोषण से उपजा आधुनिक संघर्ष है। हालांकि Cox की बड़ी भूल यह थी कि उन्होंने भारतीय जाति पर ऊँची जातियों के इस दावे पर भरोसा कर लिया कि निचली जातियाँ इसे शांति से मानती हैं।',
           layer1_whatIsIt:
             'In *"Race and caste: a distinction"* (`American Journal of Sociology 50(5): 360–368, 1945`), **Oliver C. Cox** launched a fierce Marxist-historical assault on the influential **"Caste School of Race Relations"** (`led by W. Lloyd Warner, John Dollard, and Allison Davis`), which portrayed Black–White segregation in the American South as a “caste system.” Cox argued that equating **Indian caste** with **US race relations** commits a deep historical error: **Indian caste is an ancient, sacredly sanctioned, non-competitive status order**, whereas **US racism is a modern, dynamic capitalist weapon engineered to exploit Black labor and split the working class**.',
           layer2_whyItMattersAndAnalogy:
@@ -391,6 +439,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Gerald D. Berreman (1960): Caste in India and the United States — Lived Parallels & Refuting Consensus',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अगर आप 1950 के मिसीसिपी में सिर्फ बागान मालिकों से पूछें कि क्या उनके अश्वेत मजदूर खुश हैं, तो वे मुस्कुराकर कहेंगे ’हाँ, यहाँ सब अपनी जगह जानते हैं और मिलजुलकर रहते हैं!’ Gerald Berreman (1960) उत्तर भारत के सिरकंडा गाँव और अमेरिकी दक्षिण के जमीनी शोध से दिखाते हैं कि Cox ने निचली जातियों की चुप्पी को सहमति समझ लेने की गलती की।',
+          simpleDeepHi:
+            'Berreman साबित करते हैं कि सिरकंडा में दलितों ने कभी अपनी हीनता को दिल से नहीं स्वीकारा—वे हिंसा और आर्थिक बहिष्कार के डर से बाहर से चुप थे। इस तरह भारत और Jim Crow अमेरिका दोनों में जन्म-आधारित दर्जा, endogamy, छूत-अछूत के नियम, जबरन झुकने की शर्त और दमनकारी हिंसा एक जैसी दिखती है।',
           layer1_whatIsIt:
             'In *"Caste in India and the United States"* (`American Journal of Sociology 66(2): 120–127, 1960`), **Gerald D. Berreman** directly refuted **Oliver C. Cox (1945)** using original comparative ethnography from **Sirkanda (`a North Indian Himalayan village`)** alongside lived realities in the **American South**. Defining caste cross-culturally as a **birth-ascribed, endogamous hierarchy of ranked groups**, Berreman proved that **once you listen to subordinated Dalits in India rather than Brahmin spokespersons alone**, the supposed chasm between India and the US vanishes: **both operate through purity–pollution taboos, asymmetrical deference, economic exploitation, violent sanctions, and suppressed resistance**!',
           layer2_whyItMattersAndAnalogy:
@@ -408,6 +460,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Caste–Race–Class–Gender Intersectionality: Angela Davis, bell hooks & Anti-Caste Critique',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '19वीं सदी में अमेरिका की मध्यमवर्गीय श्वेत महिलाओं ने कहा कि ’सब औरतें एक जैसा दमन झेलती हैं’, पर वे भूल गईं कि अश्वेत महिलाएँ नस्लवाद, गरीबी और बलात्कार के झूठे मिथकों से अलग तरह जूझती हैं। Intersectionality बताती है कि caste, race, class और gender गणित की तरह बस जुड़ते नहीं हैं, बल्कि मिलकर एक बिल्कुल नया अनुभव गढ़ते हैं।',
+          simpleDeepHi:
+            'Angela Davis (’Women, Race, and Class’) दिखाती हैं कि कैसे नस्लीय और वर्गीय हिंसा नारीवाद को बाँटती है, वहीं bell hooks (’From Margin to Center’) आंदोलन को हाशिए के लोगों के अनुभव से शुरू करने को कहती हैं—ठीक वैसे ही जैसे Gail Omvedt भारतीय जाति-विरोधी आंदोलन में इस बहु-स्तरीय जुड़ाव को सामने लाती हैं।',
           layer1_whatIsIt:
             'Drawing Unit 3’s essential comparison into **Suggested Readings (`Angela Y. Davis, Women, Race, and Class; bell hooks, Feminist Theory: From Margin to Center; Gail Omvedt 2009`)**, **intersectional analysis** proves that **caste, race, class, and gender** never operate as separate, stackable mathematical layers (`“race + gender + class”`). Instead, they **mutually constitute one another inside lived domination**: white bourgeois feminism ignored Black working-class women’s double labor and sexual terror (`Davis`), while Dalit women face simultaneous **economic class exploitation, upper-caste endogamous violence, and intra-community patriarchy** (`linking Ambedkar’s Unit 2 insight cleanly with US Black feminism`).',
           layer2_whyItMattersAndAnalogy:
@@ -508,6 +564,8 @@ const suite: CourseStudySuite = {
         'Analyzes enduring consequences of hierarchical architecture and cultural justice through **Isabel Wilkerson’s (`2021, pp. 89–144`)** comparative *Eight Pillars of Caste* and **bell hooks’s (`2014, pp. 9–20`)** *"Loving Blackness as Political Resistance"* in *Black Looks: Race and Representation*, reinforced by **Gail Omvedt (`2009`)** on anti-caste utopian imagination.',
       simpleIntro:
         'If inequality sits inside our laws, neighborhoods, movies, and everyday habits, passing one polite law won’t automatically fix it. This final unit asks what genuine social justice requires when hierarchies run deep. Isabel Wilkerson compares caste to the hidden steel beams of an old house—invisible until you start renovating and see how much weight they carry. Meanwhile, bell hooks examines how movies, ads, and pop culture train people to see themselves through a white supremacist gaze—arguing that loving your own community boldly is a vital act of political resistance.',
+      simpleIntroHi:
+        'अगर गैर-बराबरी हमारे कानूनों, मोहल्लों, फिल्मों और रोज़मर्रा की आदतों में बैठी हुई है, तो सिर्फ एक अच्छा कानून बना देने से वह अपने आप नहीं मिटेगी। यह अंतिम unit पूछती है कि जब ऊँच-नीच की जड़ें बहुत गहरी हों, तो सच्चे social justice के लिए क्या करना होगा। Isabel Wilkerson जाति की तुलना किसी पुराने घर के छिपे हुए लोहे के खंभों से करती हैं जो पूरी इमारत को टेढ़ा रखते हैं, जबकि bell hooks दिखाती हैं कि मीडिया की छवियाँ कैसे लोगों को खुद से नफरत करना सिखाती हैं—और ’loving Blackness’ कैसे एक राजनीतिक विद्रोह है।',
       readingGuides: [
         {
           citation: 'Wilkerson, I. (2021) — Caste: The Origins of Our Discontents (pp. 89–144)',
@@ -515,6 +573,10 @@ const suite: CourseStudySuite = {
             'Imagine buying a charming old house and discovering crooked beams in the basement shaping every crooked doorframe upstairs. Isabel Wilkerson uses this metaphor to explain caste as hidden social infrastructure—built on pillars like divine will, heredity, marriage control, and dehumanization—that quietly steers prejudice even when nobody calls themselves biased.',
           deepInsight:
             'Wilkerson theorizes caste as an enduring structural grammar underlying race and class hierarchies, detailing its Eight Pillars—especially endogamy, purity-pollution norms, occupational hierarchy, and terror—as interlocking mechanisms requiring systemic renovation.',
+          simpleTakeawayHi:
+            'कल्पना कीजिए आपने एक सुंदर पुराना घर खरीदा और बाद में पता चला कि तहखाने के टेढ़े खंभे ऊपर के हर दरवाज़े को टेढ़ा कर रहे हैं। Isabel Wilkerson इसी रूपक से जाति को एक छिपे हुए बुनियादी ढाँचे (infrastructure) की तरह समझाती हैं—जो ईश्वरीय इच्छा, वंश, विवाह नियंत्रण और अमानवीकरण जैसे आठ स्तंभों पर टिककर बिना किसी के खुद को पक्षपाती कहे भी भेदभाव चलाता रहता है।',
+          deepInsightHi:
+            'Wilkerson जाति को नस्ल और वर्ग के नीचे काम करने वाले एक टिकाऊ संरचनात्मक व्याकरण (structural grammar) के रूप में रखती हैं। उनके ’Eight Pillars’—खासकर endogamy, पवित्रता-अपवित्रता, पेशेवर ऊँच-नीच और आतंक—दिखाते हैं कि सुधार के लिए पूरी व्यवस्था की मरम्मत ज़रूरी है।',
         },
         {
           citation: 'hooks, b. (2014) — Black Looks: Race and Representation (pp. 9–20)',
@@ -522,6 +584,10 @@ const suite: CourseStudySuite = {
             'Think about who usually plays the hero, the wise expert, or the scary villain on screen. bell hooks shows how biased media images teach people to look down on Black beauty and dignity—and argues that fiercely loving Blackness is not cozy self-help, but a radical political rebellion against white supremacy.',
           deepInsight:
             'hooks analyzes visual representation as a site of ideological colonization under white supremacist capitalist patriarchy, framing the decolonization of the gaze and the practice of loving Blackness as militant counter-hegemonic resistance.',
+          simpleTakeawayHi:
+            'सोचिए फिल्मों या विज्ञापनों में हीरो, समझदार विशेषज्ञ या डरावने खलनायक की भूमिका अक्सर किसे मिलती है। bell hooks दिखाती हैं कि पक्षपाती मीडिया छवियाँ लोगों को अश्वेत सुंदरता और गरिमा को कमतर आंकना सिखाती हैं—और तर्क देती हैं कि अश्वेत पहचान से निडर होकर प्यार करना कोई सतही self-help नहीं, बल्कि श्वेत वर्चस्व के खिलाफ एक क्रांतिकारी राजनीतिक प्रतिरोध है।',
+          deepInsightHi:
+            'hooks visual representation को ’white supremacist capitalist patriarchy’ के वैचारिक उपनिवेशीकरण का अखाड़ा मानती हैं। उनके अनुसार देखने के नज़रिए को उपनिवेश से मुक्त करना (decolonization of the gaze) और अश्वेतता से प्रेम करना एक जुझारू counter-hegemonic प्रतिरोध है।',
         },
       ],
       concepts: [
@@ -529,6 +595,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Isabel Wilkerson (2021): Caste as Infrastructure (“The Old House”) & The Eight Pillars (pp. 89–144)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'किसी पुराने ऐतिहासिक घर की दीवारों पर नया रंग पोत देने से (जैसे कुछ नागरिक अधिकार कानून बना देना) उसके तहखाने की सड़ी हुई नींव ठीक नहीं हो जाती। Isabel Wilkerson (’Caste: The Origins of Our Discontents’) इसी तरह कहती हैं कि ’race’ तो दिखने वाली चमड़ी (skin) है, लेकिन ’caste’ उसके भीतर की हड्डियाँ (bones) और छिपा हुआ ढाँचा है।',
+          simpleDeepHi:
+            'Wilkerson class (बदलने योग्य आय), race (दिखने वाला निशान) और caste (जन्म से तय कठोर श्रेणी) में फर्क करती हैं। भारत, अमेरिकी Jim Crow और नाज़ी कानूनों की तुलना करते हुए वे बताती हैं कि वंशानुगत दर्जा, endogamy, शुद्धता-अशुद्धता और दहशत जैसे स्तंभ मिलकर इस व्यवस्था को चलाते हैं।',
           layer1_whatIsIt:
             'In *Caste: The Origins of Our Discontents* (`Thorndike Large Print ed., 2021, pp. 89–144`), journalist-historian **Isabel Wilkerson** argues that while **race** is the visible metric (**“the skin”**), **caste** is the unseen structural grading system (**“the bones”**)—like the hidden foundation and joists inside an **“old house”** inherited by modern Americans. Comparing **India’s caste hierarchy, America’s racial order (`slavery through Jim Crow and contemporary exclusion`), and Nazi Germany**, Wilkerson diagnoses enduring architecture (`“The Eight Pillars of Caste”`) explaining why dismantling individual prejudice alone never tears down inherited hierarchy.',
           layer2_whyItMattersAndAnalogy:
@@ -546,6 +616,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'bell hooks (2014): Black Looks, White Supremacist Gaze & “Loving Blackness as Political Resistance” (pp. 9–20)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अगर कोई अश्वेत बच्ची सौ ऐसी फिल्में देखे जहाँ हर समझदार नायिका गोरी है और गहरे रंग के लोग सिर्फ चुपचाप सेवा करने वाले किरदार हैं, तो वह अनजाने में ही अपने रूप को कमतर मानने लगेगी। इसीलिए bell hooks (’Black Looks’) कहती हैं कि प्रतिनिधित्व (representation) कभी सिर्फ मनोरंजन नहीं होता—यह हमारे मन की राजनीति गढ़ता है।',
+          simpleDeepHi:
+            'hooks दिखाती हैं कि media की छवियाँ इच्छा, घृणा और मानवीय मूल्य तय करती हैं। ऐसे माहौल में ’loving Blackness’ कोई संकीर्ण आत्म-मोह नहीं, बल्कि एक सचेत political resistance है जो श्वेत-वर्चस्व वाली निगाह (white supremacist gaze) के भीतरी कब्ज़े को तोड़ती है।',
           layer1_whatIsIt:
             'In *"Loving Blackness as Political Resistance"* (`Black Looks: Race and Representation, 2nd ed., 2014, pp. 9–20`), cultural critic and feminist philosopher **bell hooks** confronts the **epistemic and aesthetic battlefield of representation**. Because **white supremacist media, film, literature, and beauty norms** saturate public imagination—coding Blackness as ugly, menacing, criminal, or servile—racialized subjects routinely internalize **self-hatred and assimilationist desire**. Consequently, **bell hooks** argues that **“loving Blackness”** (`cherishing Black skin, history, aesthetics, and autonomous subjectivity`) is never shallow vanity or reverse separatism—it is a **radical act of political resistance** breaking colonized consciousness.',
           layer2_whyItMattersAndAnalogy:
@@ -563,6 +637,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Social Justice Beyond Hierarchy: Structural Renovation, Decolonized Representation & Anti-Caste Utopias',
           tier: 'Expert',
+          simpleBasicsHi:
+            'अछूत प्रथा को गैर-कानूनी घोषित करने वाला कानून बना देना काफी क्यों नहीं होता? क्योंकि अगर ज़मीन पर एकाधिकार (class), शादी व बहिष्कार का डर (Wilkerson के स्तंभ) और मीडिया के अपमानजनक रूप (bell hooks) बने रहें, तो पुरानी ऊँच-नीच नए रास्तों से लौट आती है।',
+          simpleDeepHi:
+            'Wilkerson, bell hooks और Gail Omvedt (’Seeking Begumpura’ में Iyothee Thass का बौद्ध यूटोपिया) को जोड़ने पर सच्चे social justice का तीन-तरफा रास्ता निकलता है: संरचनात्मक स्तंभों को तोड़ना, सांस्कृतिक छवियों और निगाह को आज़ाद करना, और सिर्फ ’colorblindness’ के बजाय एक समतामूलक समाज की रचनात्मक कल्पना करना।',
           layer1_whatIsIt:
             'Synthesizing **Unit 4’s essential readings (`Wilkerson 2021; hooks 2014`)** with **Suggested Reading Gail Omvedt (`2009, Seeking Begumpura, pp. 185–204` on Iyothee Thass’s Buddhist utopia)** reveals what **genuine social justice** demands against entrenched **caste, class, and race** hierarchies: justice requires **simultaneous transformation across three levels**—**(a) material and legal renovation** dismantling structural pillars (`endogamy, wealth monopoly, state terror`), **(b) representational and psychological decolonization** (`hooks’s political love & Du Bois’s healing of Double-Consciousness`), and **(c) radical counter-utopian imagination** (`Iyothee Thass’s casteless Buddhist community`) reclaiming ancestral equality.',
           layer2_whyItMattersAndAnalogy:

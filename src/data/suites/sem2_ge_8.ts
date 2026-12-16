@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Everyone talks about love, yet almost nobody agrees on what it actually is—a dizzy rush, a lifelong promise, a hidden power struggle, or an art you have to learn like playing the violin. Philosophy of Love treats love seriously as a puzzle for reason, ethics, and politics rather than leaving it to greeting cards. Beginning with Plato’s vision of love (erōs) as a restless yearning for beauty and goodness, and Nathaniel Branden’s psychology of feeling truly "seen," the course moves to Erich Fromm and J. Krishnamurti, who warn that modern love often hides fear, consumer shopping, and possessiveness. Next, we examine the ethics of sex, virtue, and marriage, contrasting analytic philosophy with Buddhist advice on partnership. Finally, Simone de Beauvoir and contemporary feminist thinkers challenge romantic myths where losing yourself inside a "we" quietly harms equality.',
+    simpleOverviewHi:
+      'प्यार की बात तो हर कोई करता है, लेकिन यह असल में है क्या—दिमाग का एक चक्कर, जिंदगी भर का वादा, ताकत की कोई छुपी हुई लड़ाई, या फिर वायलिन बजाने जैसी एक कला जिसे सीखना पड़ता है? Philosophy of Love प्यार को greeting cards के दायरे से निकालकर reason, ethics और politics की कसौटी पर रखती है। शुरुआत में Plato प्यार (erōs) को खूबसूरती और अच्छाई की बेचैन प्यास बताते हैं, और Nathaniel Branden समझाते हैं कि किसी की आंखों में सचमुच ’देखे जाने’ (psychological visibility) का एहसास क्या होता है। इसके बाद Erich Fromm और J. Krishnamurti चेतावनी देते हैं कि आज के दौर का प्यार अक्सर डर, बाजारू सौदेबाजी और मालिकाना हक छुपाता है। फिर हम sex, virtue और marriage की ethics देखते हैं—जहां analytic philosophy के साथ Buddhist नजरिया भी जुड़ता है—और आखिर में Simone de Beauvoir तथा feminist विचारक उस ’we’ की सोच को चुनौती देते हैं जहां दो के एक होने में अक्सर बराबरी खो जाती है।',
     whatIsIt:
       '**Philosophy of Love (`DU GE 8 / CBCS PHIL 328`)** treats love not as mere sentimental folklore or private neurochemistry, but as a foundational **metaphysical, psychological, ethical, and socio-political problem**. Beginning with **Plato’s *erōs*** as the finite soul’s restless longing for beauty and the Good (`Geier 2002`) alongside **Nathaniel Branden’s** psychology of **self-esteem and mutual visibility** (`2008`), the course moves through **Erich Fromm’s** discipline of **love as an art** (`2013`) and **J. Krishnamurti’s** radical inquiry into **love freed from fear, pleasure, and possession** (`1969`). It then tests love inside the ethics of **sexuality and marriage** via **Raja Halwani** (`2010`) and **Ven. K. Sri Dhammananda’s** Buddhist ethics (`2013`), before culminating in contemporary feminist and relational philosophy—**Simone de Beauvoir** (`1949`), **Noël Merino** (`2004`), **Osho** (`2014`), and **Adriana García-Andrade** (`2018`)—to ask whether love should dissolve two selves into a “We” or liberate free persons beyond possessive institutions.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines the classical metaphysical roots and modern psychological structure of romantic love through **Alfred Geier (2002)** (*Plato’s Erotic Thought: The Tree of the Unknown*, Chapter 1) and **Nathaniel Branden (2008)** (*The Psychology of Romantic Love*, Chapters 2–3), illuminated by Suggested Reading **Lydia Amir (2001)** (*“Plato’s Theory of Love: Rationality as Passion”*). Traces *erōs* from lack, *daimōn*, and the ascent of beauty to self-esteem, passion, and mutual psychological visibility.',
       simpleIntro:
         'Why does falling in love feel both wildly uplifting and strangely terrifying—like we are missing half of ourselves? Over two thousand years ago, Plato described love (erōs) not as a calm possession, but as a hungry bridge between lack and beauty: we desire what we do not yet hold, climbing from loving one attractive body toward loving wisdom itself. Two millennia later, psychologist Nathaniel Branden asks why romantic love hits so deeply in modern life—arguing that we fall for someone in whom we feel psychologically visible, reflected back with respect and emotional honesty.',
+      simpleIntroHi:
+        'प्यार में पड़ना एक तरफ बहुत ऊंचा और खूबसूरत लगता है, और दूसरी तरफ थोड़ा डरावना भी—मानो हमारा कोई आधा हिस्सा खोया हुआ था? दो हजार साल से भी पहले Plato ने प्यार (erōs) को किसी शांत संतुष्टि की तरह नहीं, बल्कि कमी और सुंदरता के बीच एक भूखे पुल की तरह समझाया: हम उसी को चाहते हैं जो हमारे पास पूरी तरह नहीं है, और एक खूबसूरत शरीर से शुरू करके धीरे-धीरे wisdom के प्यार तक चढ़ते हैं। आज के दौर में मनोवैज्ञानिक Nathaniel Branden पूछते हैं कि romantic love इतना गहरा क्यों लगता है—और कहते हैं कि हम उसी से जुड़ते हैं जिसके सामने हमें अपनी असली कीमत और पहचान साफ दिखाई दे।',
       readingGuides: [
         {
           citation: 'Geier (2002), Plato’s Erotic Thought: The Tree of the Unknown (Ch. 1)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Why did Plato compare love (erōs) to a needy spirit rather than a satisfied god? Because you cannot fiercely yearn for something you already fully possess. Geier explains how Platonic erōs starts with feeling incomplete and gradually lifts our attention upward—from being dazzled by one person’s beauty toward caring about noble character, truth, and lasting goodness.',
           deepInsight:
             'Geier unpacks Plato’s account of erōs in the Symposium as an intermediate daemonic force—born of Resource (Poros) and Poverty (Penia)—that drives human aspiration beyond finite possession. By tracing the "ladder of beauty," Geier shows how Plato avoids collapsing desire into bare physical appetite while preserving erotic longing’s epistemic link to philosophical wonder.',
+          simpleTakeawayHi:
+            'Plato ने प्यार (erōs) को किसी संतुष्ट देवता के बजाय एक जरूरतमंद आत्मा जैसा क्यों बताया? क्योंकि जो चीज आपके पास पूरी तरह पहले से हो, आप उसके लिए बेचैनी से तड़प नहीं सकते। Geier समझाते हैं कि Platonic erōs अधूरेपन के एहसास से शुरू होता है और धीरे-धीरे हमारी नजर को ऊपर उठाता है—एक इंसान की बाहरी सुंदरता से लेकर अच्छे चरित्र, सच्चाई और टिकाऊ अच्छाई से प्यार करने तक।',
+          deepInsightHi:
+            'Geier (2002) Symposium में Plato के erōs को एक मध्यवर्ती daemonic शक्ति—जो Resource (Poros) और Poverty (Penia) की संतान है—के रूप में खोलते हैं जो इंसान को सीमित कब्जे से आगे बढ़ाती है। ’Ladder of beauty’ को समझाते हुए वे दिखाते हैं कि Plato इच्छा को सिर्फ शारीरिक भूख तक सीमित किए बिना erotic longing को philosophical wonder और ज्ञान की खोज से कैसे जोड़ते हैं।',
         },
         {
           citation: 'Branden (2008), The Psychology of Romantic Love (Chs. 2–3)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Have you ever noticed how rare it feels when someone truly "gets" you without putting on an act? Branden calls that feeling "psychological visibility"—seeing your real values, humor, and struggles mirrored in another person’s eyes. He argues healthy romantic love grows out of honest self-esteem and mutual understanding, rather than desperate neediness trying to patch an empty inner life.',
           deepInsight:
             'Branden grounds romantic love in developmental psychology and self-esteem theory, identifying "psychological visibility"—the mutual recognition of core values and lived sense of life—as central to deep romantic attachment. He contrasts healthy, rational-affective mutuality against neurotic dependency, where partners weaponize romance to compensate for repressed self-alienation.',
+          simpleTakeawayHi:
+            'क्या आपने कभी गौर किया है कि जब कोई इंसान बिना किसी दिखावे के आपको सचमुच समझ ले, तो कितना खास लगता है? Branden इस एहसास को ’psychological visibility’ कहते हैं—जब किसी दूसरे की आंखों में आपके असली values, हास्य और संघर्ष साफ झलकें। वे कहते हैं कि सेहतमंद romantic love खालीपन भरने की मजबूरी से नहीं, बल्कि ईमानदार self-esteem और आपसी समझ से पैदा होता है।',
+          deepInsightHi:
+            'Branden (2008) romantic love को developmental psychology और self-esteem theory पर टिकाते हैं, और ’psychological visibility’—यानी दोनों के मूल्यों व जीवन-दृष्टि की आपसी पहचान—को गहरे लगाव का केंद्र बताते हैं। वे सेहतमंद, समझदार आपसी जुड़ाव की तुलना neurotic dependency से करते हैं, जहां लोग अपने अंदर के अलगाव को छुपाने के लिए रोमांस का इस्तेमाल करते हैं।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Platonic Erōs as Daemonic Lack, Aspiration, and the Ladder of Beauty (Geier 2002)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'एक तरफ कोई मूर्ति है जो पहले से पूरी तरह परफेक्ट है, और दूसरी तरफ एक पर्वतारोही है जो धुंध से ढकी चोटी की ओर ऊपर देख रहा है। Plato के मुताबिक देवता न तो philosophy करते हैं और न erōs महसूस करते हैं, क्योंकि उनके पास सब कुछ पहले से है; प्यार और चाहत हमेशा किसी कमी (lack / endeia) से पैदा होती है। Alfred Geier (2002) दिखाते हैं कि Plato का erōs हमें एक खूबसूरत शरीर से शुरू कर सुंदर आत्मा, ज्ञान और फिर खुद Beauty Itself तक ऊपर चढ़ाता है।',
+          simpleDeepHi:
+            'Geier (2002, Ch. 1) Symposium में Diotima की बात का ढांचा तीन हिस्सों में खोलते हैं: Erōs Poverty (Penia) और Resourcefulness (Poros) के मेल से जन्मा एक daimōn (बीच का सेतु) है—न पूरा गरीब, न पूरा अमीर। इसलिए यह शारीरिक कामना से ऊपर उठकर बौद्धिक और नैतिक सौंदर्य की ओर ले जाता है, जहां असली इच्छा सुंदरता के सहारे अमर अच्छाई को जन्म देने की होती है।',
           layer1_whatIsIt:
             'In Chapter 1 of *Plato’s Erotic Thought: The Tree of the Unknown* (`2002`), **Alfred Geier** shows that Plato’s ***erōs*** (*Symposium* and *Phaedrus*) is neither a blind physical itch nor a serene possession of perfection. Rather, *erōs* is a **metaphysical longing** rooted in *lack* (*endeia*): we desire what we do not securely possess—above all, wisdom, beauty, and immortality—making *erōs* the driving engine of both human passion and philosophy itself.',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Psychological Visibility, Self-Esteem, and Romantic Love (Branden 2008)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'सोचिए आप सालों से टेढ़े-मेढ़े शीशों वाले कमरे में घूम रहे हों और अचानक किसी की आंखों में आपको अपनी बिल्कुल साफ और सच्ची तस्वीर दिखाई दे—यही Nathaniel Branden (2008) की ’psychological visibility’ है। उनके अनुसार romantic love बिना शर्त की भीख नहीं है, बल्कि एक ’value-response’ है: हम किसी के चरित्र, मूल्यों और जीने के ढंग को पसंद करते हैं, और उसके सामने खुलकर खुद को भी पहचानते हैं।',
+          simpleDeepHi:
+            'Branden (2008, Chs. 2–3) romantic love को चार स्तंभों पर रखते हैं: यह मूल्य-आधारित आकर्षण (value-response) है, न कि बचपन जैसी बेसहारा जरूरत; इसमें स्वस्थ self-esteem जरूरी है ताकि कोई दूसरे को सहारा समझकर न चिपके; इसमें mind और body का गहरा मिलन (passion) होता है; और आपसी psychological visibility इसे एक जीवित आईना बनाती है।',
           layer1_whatIsIt:
             'In Chapters 2 and 3 of *The Psychology of Romantic Love* (`2008`), **Nathaniel Branden** defines **romantic love** as a passionate spiritual-emotional-sexual attachment between two persons that reflects a **high valuation of one another’s deepest self**. Central to Branden’s account is **psychological visibility**: we fall in love when another human being *sees, understands, and responds affirmatively to our authentic values, character, and sense of life*.',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Rationality as Passion vs. Romanticized Illusion: Synthesis of Unit 1',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'फिल्में अक्सर बेचती हैं कि ’प्यार अंधा होता है’—अचानक किसी अजनबी पर फिदा होकर उस पर ख्वाबों की तस्वीर मढ़ देना, और फिर हकीकत सामने आने पर टूट जाना। लेकिन Geier (2002), Amir (2001) और Branden (2008) दोनों दिखाते हैं कि असली प्यार अंधा पागलपन नहीं है। जैसे कोई जानकार कला-प्रेमी बारीकियां देखकर और ज्यादा आनंद लेता है, वैसे ही सही समझ और तर्क (rationality as passion) प्यार को गहरा और सच्चा बनाते हैं।',
+          simpleDeepHi:
+            'Unit 1 की तुलना से एक अहम तनाव और मेल सामने आता है: Plato (Geier, Amir) के यहां erōs तर्कयुक्त आवेग (rationality as passion) है जो व्यक्ति से ऊपर उठकर सार्वभौमिक Beauty Itself की ओर जाता है (जैसे Phaedrus का रथ)। वहीं Branden इस सीढ़ी को जमीन पर उतारते हैं और कहते हैं कि किसी इंसान से प्यार सिर्फ किसी अमूर्त आदर्श की सीढ़ी नहीं, बल्कि उसी वास्तविक हाड़-मांस के व्यक्ति के मूल्यों का उत्सव होना चाहिए।',
           layer1_whatIsIt:
             'Putting **Geier (2002)**, **Amir (2001)**, and **Branden (2008)** in dialogue exposes a crucial philosophical contrast: **rational passion** vs. **romanticized illusion**. Both traditions reject the cliché that love is blind madness opposing reason; instead, authentic love unites **cognition, valuation, and desire** while unmasking fantasy projections that mistake a partner for a savior or a mere mirror of one’s ego.',
           layer2_whyItMattersAndAnalogy:
@@ -224,6 +248,8 @@ const suite: CourseStudySuite = {
         'Explores love as an active ethical discipline and as an unconditioned existential possibility through **Erich Fromm (2013)** (*The Art of Loving*, Chs. 1, 3, 4) and **J. Krishnamurti (1969)** (*Freedom from the Known*, Chs. 1, 6, 7, 10), complemented by **Kevin O’Dwyer (2009)**. Contrasts market-driven “falling in love” and symbiotic dependence with practiced care, and asks whether love can exist where thought, fear, jealousy, and psychological violence end.',
       simpleIntro:
         'In modern cities, people often shop for a partner the way they browse an online store—comparing features and fearing they might settle for a "bad deal"—while expecting love to happen automatically once they find the right person. Erich Fromm challenges that entire mindset: love is not a lucky lightning strike; it is a demanding skill built from active care, responsibility, respect, and patient knowledge. Thinker J. Krishnamurti goes even further, asking whether what we usually call "love" is actually disguised fear, jealousy, and the urge to own someone—and what happens when we let go of possessive control.',
+      simpleIntroHi:
+        'आजकल बड़े शहरों में लोग जीवनसाथी को ऐसे चुनते हैं जैसे online store पर सामान देख रहे हों—फीचर्स की तुलना करना और डरना कि कहीं घाटे का सौदा न हो जाए—और उम्मीद करते हैं कि सही इंसान मिलते ही प्यार अपने आप हो जाएगा। Erich Fromm इस पूरी सोच को गलत ठहराते हैं: प्यार कोई किस्मत से गिरने वाली बिजली नहीं है, बल्कि एक मुश्किल कला (art) है जिसे देखभाल, जिम्मेदारी, सम्मान और सब्र से सीखना पड़ता है। J. Krishnamurti एक कदम और आगे जाकर पूछते हैं कि जिसे हम अक्सर ’प्यार’ कहते हैं, क्या वह असल में डर, जलन और किसी को अपनी मुट्ठी में रखने की चाह नहीं है?',
       readingGuides: [
         {
           citation: 'Fromm (2013), The Art of Loving (Chs. 1, 3 & 4)',
@@ -231,6 +257,10 @@ const suite: CourseStudySuite = {
             'People spend years practicing guitar or medicine, yet assume love takes zero training—you just need to "be lovable." Fromm calls that our biggest mistake. Modern capitalism turns romance into a market swap of attractive personalities. Real love is an active art requiring four daily habits: caring for growth, taking responsibility, respecting freedom, and deeply knowing the other person.',
           deepInsight:
             'Fromm diagnoses the alienation of love under market society—where exchange-value replaces genuine encounter and partners slip into either dominating or submissive "symbiotic union." Countering biological reductionism and romantic escapism, he reconstructs love as a productive character orientation grounded in discipline, concentration, patience, and rational faith.',
+          simpleTakeawayHi:
+            'लोग guitar बजाना या डॉक्टरी सीखने में सालों लगाते हैं, पर मान लेते हैं कि प्यार के लिए किसी मेहनत की जरूरत नहीं—बस खुद को ’प्यार के काबिल’ बनाना काफी है। Fromm इसे हमारी सबसे बड़ी भूल कहते हैं। आज का बाजार रोमांस को आकर्षक खूबियों की अदला-बदली बना देता है, जबकि असली प्यार एक सक्रिय कला है जिसमें चार रोजमर्रा की आदतें चाहिए: दूसरे की बढ़ोतरी की परवाह (care), जिम्मेदारी (responsibility), उसकी आजादी का सम्मान (respect), और उसे गहराई से जानना (knowledge)।',
+          deepInsightHi:
+            'Fromm (2013) बाजार समाज में प्यार के अलगाव (alienation) को पकड़ते हैं, जहां exchange-value असली मानवीय मिलन की जगह ले लेती है और जोड़े हावी होने या दबने वाले ’symbiotic union’ में फंस जाते हैं। वे जैविक या फिल्मी पलायनवाद को नकारते हुए प्यार को एक सक्रिय चरित्र-दिशा (productive character orientation) के रूप में रखते हैं, जो discipline, concentration, patience और rational faith पर टिकती है।',
         },
         {
           citation: 'Krishnamurti (1969), Freedom from the Known (Chs. 1, 6, 7 & 10)',
@@ -238,6 +268,10 @@ const suite: CourseStudySuite = {
             'When you say "I love you, so don’t hurt me or look elsewhere," how much of that is love and how much is fear and ownership? Krishnamurti pushes us to look honestly at jealousy, emotional dependence, and mental image-making. For him, real love cannot survive beside psychological violence or clinging; it begins only when constant calculating thought steps aside.',
           deepInsight:
             'Krishnamurti deconstructs conventional attachment, jealousy, and security-seeking as disguised forms of fear and self-centered thought rather than love. Arguing that genuine relationship requires ending the psychological division between observer and observed, he challenges institutionalized romantic ideals by insisting love is neither a technique nor a thought-built obligation.',
+          simpleTakeawayHi:
+            'जब आप कहते हैं कि ’मैं तुमसे प्यार करता हूं, इसलिए मुझे दुख मत देना या किसी और की तरफ मत देखना’, तो इसमें कितना प्यार है और कितना डर व मालिकाना हक? Krishnamurti हमें ईमानदारी से जलन, भावनात्मक निर्भरता और मन में बनाई छवियों को देखने की चुनौती देते हैं। उनके मुताबिक असली प्यार डर या कब्जे के साथ नहीं रह सकता; वह तभी पैदा होता है जब हिसाब-किताब लगाने वाली सोच थोड़ी देर के लिए शांत होती है।',
+          deepInsightHi:
+            'Krishnamurti (1969) पारंपरिक लगाव, ईर्ष्या और सुरक्षा की खोज को प्यार के बजाय डर और आत्मकेंद्रित विचार (self-centered thought) के छिपे रूप बताते हैं। उनका तर्क है कि सच्चे रिश्ते के लिए observer और observed के बीच की मानसिक दीवार गिरनी जरूरी है; इसलिए वे इस विचार को भी खारिज करते हैं कि प्यार कोई अभ्यास करने की तकनीक या कर्तव्य से बांधा हुआ नियम है।',
         },
       ],
       concepts: [
@@ -245,6 +279,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Love as a Practiced Art: Care, Responsibility, Respect, and Knowledge (Fromm 2013)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'कल्पना कीजिए कोई कहे कि ’मुझे वायलिन बजाना नहीं सीखना, बस सही वायलिन मिल जाए तो मधुर संगीत अपने आप निकलने लगेगा!’ Erich Fromm (2013) कहते हैं कि प्यार के मामले में हम बिल्कुल यही बेवकूफी करते हैं—हम ’प्यार मिलने’ के पीछे भागते हैं, ’प्यार करने’ की कला नहीं सीखते। असली प्यार लेने का नहीं बल्कि देने का काम है, जिसके चार जरूरी स्तंभ हैं: Care (परवाह), Responsibility (जिम्मेदारी), Respect (सम्मान) और Knowledge (समझ)।',
+          simpleDeepHi:
+            'Fromm (2013, Chs. 1, 4) स्पष्ट करते हैं कि परिपक्व प्यार में दो लोग एक होते हुए भी अपनी अलग पहचान बनाए रखते हैं (’two become one and yet remain two’)। इस कला के अभ्यास के लिए discipline, concentration, patience और अपनी narcissism से बाहर निकलना जरूरी है। साथ ही वे बताते हैं कि सच्चा self-love और स्वार्थ (selfishness) एक नहीं हैं—स्वार्थी इंसान दरअसल खुद से भी नफरत करता है।',
           layer1_whatIsIt:
             'In Chapters 1 and 4 of *The Art of Loving* (`2013`), **Erich Fromm** argues that love is **not** a lucky emotional lightning bolt one passively “falls” into, but a **demanding art**—requiring theoretical mastery and lifelong practice just like medicine, carpentry, or music. Authentic love is an **active power of giving** structured by four inseparable elements: **care, responsibility, respect, and knowledge**.',
           layer2_whyItMattersAndAnalogy:
@@ -262,6 +300,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Disintegration of Love: Market Mentality, Symbiotic Union, and Pseudo-Love (Fromm 2013)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'सोचिए दो खरीदार मॉल में लेबल जांचकर सौदा करें: ’मैं तुम्हें अपनी शक्ल और शोहरत दूंगा, तुम मुझे बराबर की इज्जत और सुरक्षा दो।’ Fromm (2013) कहते हैं कि आज के capitalist समाज में रोमांस इसी ’personality market’ की अदला-बदली बन गया है। और जब यह सौदा टूटता है तो लोग या तो ’egotism à deux’ (दो लोगों का साझा स्वार्थ) में सिमटते हैं, या फिर ’symbiotic union’ में जहां एक हुकुम चलाता है और दूसरा दबकर रहता है।',
+          simpleDeepHi:
+            'Fromm (2013, Ch. 3) आधुनिक छद्म-प्यार (pseudo-love) की कई बीमारियां गिनाते हैं: पहला, Personality Market में इंसान खुद एक commodity बन जाता है; दूसरा, ’Teamwork’ वाला खोखला तालमेल जो असल में अकेलेपन से बचने का समझौता है; तीसरा, Symbiotic Union (sadism और masochism के रूप में जहां आजादी खत्म होती है); और चौथा, Idolatry—जहां साथी को भगवान मानकर कुछ ही समय में निराशा हाथ लगती है।',
           layer1_whatIsIt:
             'In Chapter 3 of *The Art of Loving* (`2013`), **Erich Fromm** diagnoses why genuine love has become rare in modern capitalist society. When human beings are trained to treat themselves as **commodities on a “personality market”**, love disintegrates into **mutual egoistic exchange (“two packages trading equal market value”)** or regresses into **symbiotic dependence (sadism/masochism)** and **idolatrous pseudo-love**.',
           layer2_whyItMattersAndAnalogy:
@@ -279,6 +321,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Love Beyond Thought, Fear, Violence, and Possession (Krishnamurti 1969)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अगर कोई किसी जंगली चिड़िया को ’प्यार’ के नाम पर सोने के पिंजरे में बंद कर दे और उसके उड़ जाने के डर से घबराता रहे, तो क्या वह प्यार है? J. Krishnamurti (1969) कहते हैं कि हम रिश्तों में यही करते हैं: हम दूसरे इंसान की एक मानसिक छवि (image) बना लेते हैं और उस छवि को पकड़े रहते हैं। उनके मुताबिक जहां तुलना, डर, जलन और मालिकाना हक है, वहां प्यार नहीं; सच्चा प्यार तभी है जब विचार (thought) का शोर और पकड़ने की चाह खत्म हो जाए।',
+          simpleDeepHi:
+            'Krishnamurti (1969, Chs. 1, 6, 7, 10) एक क्रांतिकारी इनकार (negation) पेश करते हैं: प्यार कोई सुख, कामना, याद या सीखा हुआ कर्तव्य नहीं है, क्योंकि ’thought’ हमेशा अतीत और डर से चलता है। जब हम बिना किसी पुरानी छवि या उम्मीद के किसी इंसान या दुनिया को पूरी सजगता (pure attention) से देखते हैं, तभी हिंसा और कब्जे से मुक्त सच्चा प्रेम अपने आप खिलता है।',
           layer1_whatIsIt:
             'In *Freedom from the Known* (`1969`, Chs. 1, 6, 7, 10), **J. Krishnamurti** delivers a breathtakingly radical negation: **love is NOT thought, pleasure, desire, jealousy, attachment, or ideal duty**. Because conditioned **thought** operates out of memory, comparison, and fear of loss, genuine love—which is always fresh, non-violent, and completely free—comes into being *only* when the psychological self (“me”) and its habits of ownership fall completely quiet.',
           layer2_whyItMattersAndAnalogy:
@@ -383,6 +429,8 @@ const suite: CourseStudySuite = {
         'Examines the ethical links among love, sexuality, and marriage through **Raja Halwani (2010)** (*Philosophy of Love, Sex, and Marriage*, Chs. 4 pp. 89–120, Ch. 6 pp. 153–185, Ch. 9 pp. 259–274) and **Ven. K. Sri Dhammananda (2013)** (*“A Happy Married Life: A Buddhist Perspective”*), contextualized by **Michel Foucault (1976)** (*History of Sexuality, Vol. 1, Ch. 1*). Assesses romantic love as human flourishing, sexual permissibility, philosophical critiques of state marriage and monogamy, and Buddhism’s non-sacramental ethics of *mettā* and reciprocal domestic duty.',
       simpleIntro:
         'Does loving someone require getting married, and does casual sex without love always cross a moral line? Moving from inner emotion to real-world ethics and institutions, this unit puts romantic ideals under a sharp microscope. Philosopher Raja Halwani examines consent, objectification, and honesty in sex, asks how romantic love fits into living a good, virtuous life, and probes tough arguments for and against traditional marriage and lifelong monogamy. Alongside his skeptical analytic review, Venerable Dhammananda offers a warm Buddhist guide to marriage built on daily patience, shared trust, and mutual kindness rather than blind romance.',
+      simpleIntroHi:
+        'क्या किसी से प्यार करने के लिए शादी करना जरूरी है, और क्या बिना प्यार का casual sex हमेशा नैतिक रूप से गलत होता है? अंदरूनी भावनाओं से आगे बढ़कर यह unit रिश्तों के कानून, नैतिकता और सामाजिक ढांचे पर सीधी नजर डालती है। दार्शनिक Raja Halwani sex में consent, ईमानदारी और objectification की जांच करते हैं, पूछते हैं कि क्या romantic love इंसान को एक नेक और समझदार जीवन (virtuous life) जीने में मदद करता है, और पारंपरिक शादी व सख्त monogamy के तर्कों को परखते हैं। उनके इस तीखे विश्लेषण के साथ बौद्ध भिक्षु Venerable Dhammananda शादी की एक व्यावहारिक और शांत तस्वीर रखते हैं—जो अंधे रोमांस के बजाय रोज के धैर्य, भरोसे और आपसी दया पर टिकी है।',
       readingGuides: [
         {
           citation: 'Halwani (2010), Philosophy of Love, Sex, and Marriage (Chs. 4, 6, 9) & Dhammananda (2013)',
@@ -390,6 +438,10 @@ const suite: CourseStudySuite = {
             'Halwani tackles awkward, honest questions: is casual sex wrong if both people consent honestly, does deep love actually make you a wiser person, and why should the state or society privilege one legal marriage model over others? Paired beside him, Buddhist monk Dhammananda offers down-to-earth wisdom for couples: lasting marriage relies on respect, patience, and goodwill, not breathless passion.',
           deepInsight:
             'Halwani delivers an analytic synthesis across virtue ethics, sexual morality, and political philosophy—evaluating non-consensual deception versus permissible casual sex, testing whether romantic partiality aligns with Aristotelian flourishing, and critiquing legal-moral justifications for privileged monogamous marriage. Contrasting Dhammananda’s Buddhist domestic ethics highlights how spiritual reciprocity can stabilize partnership without possessive illusion.',
+          simpleTakeawayHi:
+            'Halwani कुछ सीधे और असहज सवाल पूछते हैं: अगर दोनों बालिग पूरी ईमानदारी और सहमति (consent) से राजी हों तो क्या casual sex गलत है, क्या गहरा प्यार सच में हमें बेहतर इंसान बनाता है, और सरकार व समाज को सिर्फ एक तरह की शादी को ही ऊंचा दर्जा क्यों देना चाहिए? उनके बगल में बौद्ध भिक्षु Dhammananda जोड़ों के लिए जमीन से जुड़ी सलाह देते हैं: टिकाऊ शादी बेकाबू जुनून से नहीं, बल्कि आपसी सम्मान, धीरज और नेक इरादे से चलती है।',
+          deepInsightHi:
+            'Halwani (2010) virtue ethics, sexual morality और political philosophy को जोड़ते हुए धोखे रहित व सहमति वाले casual sex को वैध मानते हैं, romantic partiality की तुलना Aristotelian flourishing से करते हैं, और कानूनी रूप से विशेषाधिकार प्राप्त monogamous marriage के नैतिक आधार पर सवाल उठाते हैं। इसके साथ Dhammananda (2013) की Buddhist गृहस्थ नीति दिखाती है कि कैसे करुणा और आपसी कर्तव्य बिना किसी मालिकाना भ्रम के साझेदारी को मजबूत बनाते हैं।',
         },
       ],
       concepts: [
@@ -397,6 +449,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Sexual Ethics, Consent, and Love vs. Casual Sex (Halwani 2010, Ch. 6; Foucault 1976)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'पुराने रूढ़िवादी लोग sex को एक खतरनाक चीज की तरह देखते हैं जो सिर्फ शादी के लाइसेंस के अंदर ही सुरक्षित मानी जाती है, जबकि कुछ अति-उदारवादी इसे बस एक सैंडविच खाने जैसा मामूली सुख मान लेते हैं। Raja Halwani (2010, Ch. 6) बीच का संतुलित रास्ता लेते हैं: अगर sex में पूरी सहमति (consent) हो, कोई झूठ या धोखा न हो और किसी को नुकसान न हो, तो वह बिना शादी के भी अनैतिक नहीं है—हालांकि एक अच्छा जीवन जीने के लिए संयम (temperance) भी मायने रखता है।',
+          simpleDeepHi:
+            'Halwani (2010, Ch. 6) Natural-Law के इस तर्क को खारिज करते हैं कि sex सिर्फ संतान पैदा करने और शादी के भीतर ही नैतिक है। इसके बजाय वे liberal consent सिद्धांत को Aristotelian virtue ethics के साथ जोड़ते हैं (और Foucault की शक्ति-विश्लेषण की पृष्ठभूमि के साथ देखते हैं): कोई काम नियमों के हिसाब से permissible हो सकता है, पर फिर भी हमें देखना चाहिए कि क्या वह हमारी ईमानदारी, आत्म-नियंत्रण और जीवन की भलाई (flourishing) बढ़ाता है।',
           layer1_whatIsIt:
             'In Chapter 6 (`pp. 153–185`) of *Philosophy of Love, Sex, and Marriage* (`2010`), **Raja Halwani** investigates what makes sexual activity morally permissible or wrong. Rejecting rigid traditionalist claims that sex is moral *only* inside procreative marriage, Halwani defends a **liberal-virtue sexual ethic**: consensual, non-deceptive, non-harmful sex—including **casual sex**—is morally permissible in principle, even while virtue ethics evaluates how sexual choices shape **flourishing and character**.',
           layer2_whyItMattersAndAnalogy:
@@ -414,6 +470,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Romantic Love, Virtue, and Human Flourishing (Halwani 2010, Ch. 4)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'आग को अगर सही चूल्हे में रखा जाए तो वह खाना बनाती है और घर गर्म रखती है, पर बेकाबू हो जाए तो सब कुछ जला सकती है। फिल्मी दुनिया कहती है कि प्यार हमेशा पवित्र और अच्छा होता है (’all you need is love’), लेकिन Halwani (2010, Ch. 4) आगाह करते हैं कि प्यार में पड़कर लोग अक्सर पक्षपात, झूठ या पागलपन भी कर बैठते हैं। प्यार तभी सच में भला बनता है जब उसमें समझदारी (wisdom), न्याय और संतुलन जुड़ा हो।',
+          simpleDeepHi:
+            'Halwani (2010, Ch. 4) Aristotle की virtue ethics के ढांचे में romantic love को परखते हैं। चूंकि प्यार स्वभाव से ही किसी एक खास इंसान के प्रति पक्षपाती (partial) होता है, इसलिए वह Kant या Utilitarianism की निष्पक्ष नैतिकता से टकराता है। Halwani तर्क देते हैं कि अगर प्यार phronēsis (व्यावहारिक सूझबूझ), justice और temperance जैसे गुणों से जुड़ा हो, तभी वह eudaimonia (सार्थक मानव विकास) में योगदान देता है।',
           layer1_whatIsIt:
             'In Chapter 4 (`pp. 89–120`) of *Philosophy of Love, Sex, and Marriage* (`2010`), **Raja Halwani** evaluates the moral standing of **romantic love itself** within an Aristotelian **virtue-ethics framework**. Halwani argues that while romantic love can inspire extraordinary **courage, generosity, and moral growth**, its intense **partiality** and **vulnerability to jealousy or obsession** mean love only contributes reliably to **human flourishing (*eudaimonia*)** when governed by **practical wisdom (*phronēsis*) and virtue**.',
           layer2_whyItMattersAndAnalogy:
@@ -431,6 +491,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Critique of Marriage & Monogamy (Halwani Ch. 9) vs. Buddhist Ethical Marriage (Dhammananda 2013)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'पश्चिमी और पारंपरिक समाज शादी के कानूनी या धार्मिक अनुबंध को ऐसे मानते हैं जैसे वही प्यार को पवित्र बनाता है। Halwani (2010, Ch. 9) सवाल उठाते हैं कि शादी में ऐसा क्या खास है जो बिना शादी के मजबूत रिश्ते में नहीं हो सकता, और क्या जीवन भर एक ही साथी तक सीमित रहना (mandatory monogamy) हर किसी के लिए नैतिक नियम होना चाहिए? दूसरी तरफ, Ven. Dhammananda (2013) शादी को किसी जादुई बंधन के बजाय बुद्ध की सिखाई मैत्री (mettā), धैर्य और बराबरी के कर्तव्यों पर टिका शांत साथीपन बताते हैं।',
+          simpleDeepHi:
+            'Halwani (2010, Ch. 9) तर्क देते हैं कि न तो प्यार, न बच्चों की परवरिश और न ही साथ निभाना कानूनी शादी के बिना असंभव है, और ईमानदार सहमति पर आधारित non-monogamy अनैतिक नहीं मानी जानी चाहिए। वहीं Dhammananda (2013) Sigālovāda Sutta के पारस्परिक कर्तव्यों और बौद्ध करुणा के जरिए एक ऐसी धर्मनिरपेक्ष व नैतिक साझेदारी दिखाते हैं जो अधिकार जताने के बजाय आपसी विकास पर जोर देती है।',
           layer1_whatIsIt:
             'Pairing **Raja Halwani (`2010, Ch. 9, pp. 259–274`)** with **Ven. K. Sri Dhammananda (`2013`)** stages a nuanced debate on the **institution of marriage**. Halwani argues that marriage has **no inherent moral superiority** over committed non-marital partnerships and challenges **mandatory sexual monogamy** as a cultural norm rather than an ethical necessity; **Dhammananda** presents Buddhism’s **non-sacramental, purely secular-ethical view of marriage**, where domestic happiness rests on **mutual respect, patience, and *mettā* (loving-kindness)** rather than divine covenant.',
           layer2_whyItMattersAndAnalogy:
@@ -537,6 +601,8 @@ const suite: CourseStudySuite = {
         'Interrogates collective relational identity, gendered power, and political alternatives to traditional romance through **Simone de Beauvoir (1949)** (*The Second Sex*, Pt. VI Ch. 2 *“The Woman in Love”*), **Noël Merino (2004)** (*“The Problem with ‘We’: Rethinking Joint Identity in Romantic Love”*), **Osho (2014)** (*The Book of Women*, Chs. 4–6), and **Adriana García-Andrade (2018)** (*“Towards Socio-Political Meanings of Love and Non-Monogamous Bonding in Europe”*), complemented by **Linnell Secomb (2007)**.',
       simpleIntro:
         'Romantic movies love the idea of "two hearts beating as one"—losing your separate ego in a dreamy "we." Yet feminist philosophers notice a recurring trap: in unequal societies, when a couple merges into "we," one person—historically the woman—quietly sacrifices her own voice, ambition, and independence while the other keeps his intact. In this closing unit, Simone de Beauvoir exposes how romantic devotion can become an escape from freedom, Noël Merino critiques the philosophical dangers of "joint identity," and Osho and Angela García-Andrade ask how love and bonding might look beyond possessiveness and rigid monogamous norms.',
+      simpleIntroHi:
+        'रोमांटिक फिल्मों में ’दो जिस्म एक जान’ होने—यानी एक सपनीले ’हम’ (we) में अपनी अलग पहचान खो देने—की बड़ी तारीफ होती है। लेकिन नारीवादी (feminist) दार्शनिकों ने इसमें एक गहरा जाल पकड़ा है: गैर-बराबरी वाले समाज में जब जोड़ा ’हम’ में बदलता है, तो अक्सर एक साथी—इतिहास में ज्यादातर महिलाएं—अपनी आवाज, सपने और आजादी चुपचाप कुर्बान कर देती हैं, जबकि दूसरा अपनी पहचान बचाए रखता है। इस अंतिम unit में Simone de Beauvoir दिखाती हैं कि कैसे अंधी भक्ति आजादी से भागने का रास्ता बन सकती है, Noël Merino ’joint identity’ के खतरे समझाती हैं, और Osho तथा Angela García-Andrade पूछते हैं कि मालिकाना हक और बंधे-बंधाए नियमों से बाहर प्यार कैसा दिख सकता है।',
       readingGuides: [
         {
           citation: 'de Beauvoir (1949), The Second Sex: "The Woman in Love" (Part VI, Ch. II)',
@@ -544,6 +610,10 @@ const suite: CourseStudySuite = {
             'Why do people sometimes turn a romantic partner into a god whose approval decides their entire worth? Beauvoir shows how societies teach women to seek meaning through loving a man instead of building independent lives. Yet turning love into self-erasure traps both partners: real, free love requires two equal people standing on their own feet.',
           deepInsight:
             'In existentialist-feminist terms, Beauvoir analyzes "the woman in love" as an asymmetric retreat into immanence and bad faith: denied equal worldly transcendence, a woman idolizes her partner as absolute subject, turning devotion into veiled domination and resentment. Authentic love, by contrast, requires mutual recognition between two free, autonomous existences.',
+          simpleTakeawayHi:
+            'कई बार लोग अपने पार्टनर को भगवान क्यों बना लेते हैं, जिसकी तारीफ या नाराजगी ही उनकी पूरी कीमत तय करने लगे? Beauvoir दिखाती हैं कि समाज महिलाओं को खुद की स्वतंत्र दुनिया बनाने के बजाय किसी पुरुष के प्यार के जरिए जीवन का अर्थ खोजने की सीख देता रहा है। लेकिन प्यार में खुद को मिटा देना दोनों को फंसाता है: सच्चा और आजाद प्यार तभी संभव है जब दो बराबर इंसान अपने-अपने पैरों पर खड़े हों।',
+          deepInsightHi:
+            'Existentialist-feminist नजरिए से Beauvoir (1949) ’the woman in love’ को immanence और bad faith में एक असमान पलायन के रूप में देखती हैं: बाहरी दुनिया में transcendence के रास्ते बंद होने पर महिला अपने साथी को परम स्वामी मान लेती है, जिससे भक्ति के भीतर ही छुपे हुए वर्चस्व और कड़वाहट का जन्म होता है। इसके विपरीत, authentic love दो स्वतंत्र अस्तित्वों की आपसी पहचान मांगता है।',
         },
         {
           citation: 'Merino (2004), "The Problem with ’We’: Rethinking Joint Identity in Romantic Love"',
@@ -551,6 +621,10 @@ const suite: CourseStudySuite = {
             'Couples often say "we think" or "we are one," and philosophers sometimes praise this "union view" of love. Merino spots a dangerous flaw: if two people fuse into a single blended "we," it becomes easy to silence real disagreements, erase personal boundaries, and pressure the weaker partner to cave in. Healthy love respects two distinct individuals walking side by side.',
           deepInsight:
             'Merino mounts a rigorous analytic critique of "joint-identity" or merger theories of romantic love (such as Robert Nozick’s "we"). Demonstrating how merged-identity models obscure power asymmetries, impair autonomous agency, and distort moral accountability within relationships, she argues for relational frameworks that preserve genuine separateness alongside deep care.',
+          simpleTakeawayHi:
+            'जोड़े अक्सर कहते हैं ’हमारा मानना है’ या ’हम एक हैं’, और कई दार्शनिक भी इस ’union view’ की तारीफ करते हैं। Merino इसमें एक बड़ा खतरा देखती हैं: अगर दो लोग पिघलकर एक ’we’ बन जाएं, तो असली मतभेदों को दबाना, निजी सीमाएं मिटाना और कमजोर साथी पर झुकने का दबाव डालना आसान हो जाता है। सेहतमंद प्यार गहरे लगाव के साथ भी दो अलग व्यक्तियों का सम्मान बनाए रखता है।',
+          deepInsightHi:
+            'Merino (2004) Robert Nozick जैसे विचारकों के ’joint-identity’ या merger सिद्धांतों की कड़ी तार्किक आलोचना करती हैं। वे दिखाती हैं कि मिलाजुला ’we’ मॉडल रिश्तों में मौजूद power asymmetries को छुपाता है, व्यक्तिगत स्वायत्तता (autonomous agency) को कमजोर करता है और नैतिक जवाबदेही को धुंधला बनाता है—इसलिए वे अलग पहचान बचाकर रखने वाले सहयोगी रिश्तों का पक्ष लेती हैं।',
         },
         {
           citation: 'Osho (2014), The Book of Women (Chs. 4–6: Sexuality, Marriage & Love)',
@@ -558,6 +632,10 @@ const suite: CourseStudySuite = {
             'When marriage turns into a suspicious contract policed by jealousy and fear of losing face, passion dries up into cold routine. In these chapters, Osho argues that authentic intimacy thrives only when freed from guilt over sexuality and rigid social ownership. Loving someone without cages lets affection stay alive, playful, and genuinely chosen each day.',
           deepInsight:
             'Osho challenges patriarchal moralizing around female sexuality and institutionalized marriage, framing conventional wedlock as an anxiety-driven security arrangement that stifles spontaneous intimacy. Advocating radical emotional honesty and non-possessive awareness, his critique intersects with liberationist philosophies of sexuality while raising questions about long-term relational stability.',
+          simpleTakeawayHi:
+            'जब शादी जलन, शक और समाज में नाक कटने के डर से चलने वाला एक समझौता बन जाती है, तो अपनापन सूखकर ठंडी रस्म रह जाता है। इन अध्यायों में Osho कहते हैं कि सच्ची नजदीकी तभी खिलती है जब sexuality को लेकर अपराधबोध और एक-दूसरे पर मालिक बनने की जिद छूट जाए। बिना पिंजरे के प्यार करने पर ही स्नेह हर दिन ताजा, जीवंत और सच्चे चुनाव जैसा बना रहता है।',
+          deepInsightHi:
+            'Osho (2014) महिला sexuality और संस्थागत विवाह से जुड़ी पितृसत्तात्मक नैतिकता पर सवाल उठाते हैं, और पारंपरिक शादी को असुरक्षा से उपजा एक व्यवस्थागत समझौता बताते हैं जो सहज आत्मीयता को दबाता है। वे भावनात्मक ईमानदारी और अधिकार-मुक्त जागरूकता की वकालत करते हुए हालांकि लंबे रिश्तों की स्थिरता से जुड़े कई प्रश्न भी खुले छोड़ते हैं।',
         },
         {
           citation: 'García-Andrade (2018), "Towards Socio-Political Meanings of Love and Non-Monogamous Bonding"',
@@ -565,6 +643,10 @@ const suite: CourseStudySuite = {
             'Most societies assume only one script works: find one partner, stay strictly exclusive, and build your whole life around that pair. García-Andrade looks at people practicing open and non-monogamous relationships in Europe—not as mere rebellion, but as deliberate experiments in building honest communities, challenging the idea that real care must mean exclusive possession.',
           deepInsight:
             'García-Andrade situates romantic bonding within feminist socio-political theory, analyzing "mononormativity" as a power structure that regulates care, property, and emotional labor. Drawing on qualitative European studies of consensual non-monogamy, she examines how alternative relational ethics negotiate consent, jealousy, equality, and collective care beyond the private nuclear couple.',
+          simpleTakeawayHi:
+            'ज्यादातर समाज मान लेते हैं कि बस एक ही तरीका सही है: एक पार्टनर ढूंढो, सिर्फ उसी तक सीमित रहो, और पूरी जिंदगी उसी जोड़ी के इर्द-गिर्द बुन लो। García-Andrade यूरोप में open और non-monogamous रिश्ते अपनाने वाले लोगों का अध्ययन करती हैं—जिसे वे महज बगावत नहीं, बल्कि ईमानदार समुदाय रचने और इस सोच को चुनौती देने का प्रयोग बताती हैं कि देखभाल के लिए एक-दूसरे पर खास कब्जा होना जरूरी है।',
+          deepInsightHi:
+            'García-Andrade (2018) प्रेम और रिश्तों को नारीवादी सामाजिक-राजनीतिक सिद्धांत के भीतर रखती हैं और ’mononormativity’ को एक ऐसी शक्ति-संरचना के रूप में परखती हैं जो देखभाल, संपत्ति और भावनात्मक श्रम को नियंत्रित करती है। यूरोपीय consensual non-monogamy के अनुभवों के आधार पर वे देखती हैं कि वैकल्पिक रिश्ते सहमति, ईर्ष्या, बराबरी और सामूहिक देखभाल को जोड़ी के दायरे से बाहर कैसे गढ़ते हैं।',
         },
       ],
       concepts: [
@@ -572,6 +654,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Existential Feminism and “The Woman in Love”: Bad Faith vs. Authentic Reciprocity (Beauvoir 1949)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'मान लीजिए एक कलाकार को उसके स्टूडियो से बाहर बंद कर दिया जाए, तो वह खुद मूर्ति बनाने के बजाय किसी दूसरे मूर्तिकार की मूर्ति के नीचे का चबूतरा (pedestal) बनकर ही अपना महत्व पाने की कोशिश करती है। Simone de Beauvoir (1949) अपनी किताब The Second Sex में दिखाती हैं कि पितृसत्तात्मक समाज ने महिलाओं को बाहरी दुनिया में खुद को साबित करने से रोककर प्यार को ही उनका सब कुछ बना दिया—जिससे ’woman in love’ अपनी आजादी छोड़कर साथी को देवता बना बैठती है।',
+          simpleDeepHi:
+            'Beauvoir (1949, Pt. VI Ch. 2) इसे existential-feminist नजरिए से तीन कदमों में समझाती हैं: पुरुषों के लिए प्यार कई कामों (transcendence) के बीच एक अनुभव है, जबकि महिलाओं को immanence में धकेला गया। किसी इंसान को ईश्वर मान लेना ’bad faith’ है क्योंकि इंसान अस्थायी और कमजोर होता है, जिससे अंत में कड़वाहट व टकराव पैदा होता है। सच्चा प्यार केवल दो स्वतंत्र ’transcendences’ की बराबरी और आपसी सम्मान से ही चल सकता है।',
           layer1_whatIsIt:
             'In Part VI, Chapter 2 (*“The Woman in Love”*) of *The Second Sex* (`1949`), **Simone de Beauvoir** exposes how patriarchal socialization pushes women to treat romantic love as an **absolute religion**: denied independent projects in public life, “the woman in love” tries to gain meaning by **abdicating her own freedom (*transcendence*) and idolizing a male partner as a god**—inevitably producing bad faith, tyranny, and tragic disappointment.',
           layer2_whyItMattersAndAnalogy:
@@ -589,6 +675,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'The Problem with “We”: Critiquing the Joint-Identity Merger Model (Merino 2004)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'दो अलग-अलग संगीतकार—एक बांसुरी वाला और एक सितार वाला—मिलकर सुंदर जुगलबंदी करते हैं, पर वे पिघलकर एक नया जीव नहीं बन जाते। Noël Merino (2004) इसी तरह Robert Nozick की ’We’ (यानी प्यार में दो लोगों का एक साझा identity में मिल जाने) की सोच पर हमला करती हैं। वे पूछती हैं कि अगर तुम और मैं एक ही ’We’ हो गए, तो मेरी अलग इच्छा, मेरी आजादी और तुम्हारे लिए मेरा निःस्वार्थ त्याग कैसे बचेगा?',
+          simpleDeepHi:
+            'Merino (2004) Nozick के merger model के खिलाफ तीन मजबूत तर्क रखती हैं: पहला, ’We’ में अपनी अलग निर्णय-क्षमता (individual autonomy) दबती है और अक्सर कमजोर साथी के हित अनदेखे हो जाते हैं; दूसरा, अगर दोनों एक ही स्वार्थ बन गए तो दूसरों के प्रति सच्चे त्याग या परोपकार (altruistic sacrifice) का तर्क ही टूट जाता है; इसलिए वे साझेदारी के बावजूद दो अलग स्वतंत्र selves (cooperative distinct selves) के मॉडल का समर्थन करती हैं।',
           layer1_whatIsIt:
             'In *“The Problem with ‘We’: Rethinking Joint Identity in Romantic Love”* (`Journal of Social Philosophy 35(1): 123–132, 2004`), **Noël Merino** mounts a devastating critique of the **“fusion” or “joint identity” model of romantic love**—popularized by **Robert Nozick** (following Aristophanes in Plato’s *Symposium*). Merino argues that treating lovers as literally merging into a **new, single, unified “We”** undermines **individual autonomy**, distorts **altruistic sacrifice**, and excuses **paternalism or self-erasure**.',
           layer2_whyItMattersAndAnalogy:
@@ -606,6 +696,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Beyond Possessive Marriage & Mononormativity: Osho (2014) and García-Andrade (2018)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'आज का समाज और कानून दो लोगों की जीवन भर चलने वाली शादी को ही मानवीय देखभाल का एकमात्र सही रास्ता मानता है—बाकी हर रूप, चाहे गहरी दोस्ती हो या गैर-पारंपरिक रिश्ते, अधूरा समझा जाता है। इस कोर्स के अंत में Osho (2014) और Adriana García-Andrade (2018) दो अलग तरीकों से इस जकड़न को चुनौती देते हैं: Osho डर और कब्जे से मुक्त आत्मीयता की बात करते हैं, तो García-Andrade ’mononormativity’ की सामाजिक राजनीति को खोलती हैं।',
+          simpleDeepHi:
+            'दोनों का मेल कोर्स को एक बड़ा नजरिया देता है: Osho (2014, Chs. 4–6) धार्मिक दमन से sexuality को मुक्त करने और विवाह को असुरक्षा से भरे कानूनी सौदे के बजाय सहज प्रेम से बदलने की बात करते हैं। वहीं García-Andrade (2018, Linnell Secomb के संदर्भ में) दिखाती हैं कि प्यार एक socio-political care power है, और consensual non-monogamous रिश्ते यह साबित करते हैं कि नैतिक जिम्मेदारी, सहमति और देखभाल सिर्फ बंद जोड़ी के भीतर ही नहीं, बल्कि बड़े समुदाय में भी निभ सकती है।',
           layer1_whatIsIt:
             'Closing the course, **Osho (`2014`, *The Book of Women*, Chs. 4–6)** and **Adriana García-Andrade (`2018`, Ch. 7 in *Feminism and the Power of Love*)** (`contextualized by Linnell Secomb 2007`) challenge conventional **marriage and compulsory monogamy** from complementary **spiritual-celebratory** and **feminist socio-political** standpoints. Love is revealed not as a private apolitical cage, but as a **creative, world-building power** questioning patriarchy, institutional ownership, and **mononormativity**.',
           layer2_whyItMattersAndAnalogy:

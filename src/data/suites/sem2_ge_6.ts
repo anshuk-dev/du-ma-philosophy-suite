@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'When a neuroscientist points to a glowing brain scan and says, "That pattern represents a face," or a psychologist says, "Your mind explains the joke using an internal model," what do those bold claims actually mean? This course unpacks two bedrock ideas behind psychology, neuroscience, and AI: explanation and representation. First, we ask what turns a mere description into a real scientific explanation—whether by general laws, unifying patterns, or finding causal switches you can poke to change an outcome. Next, we dive into the puzzle of mental representation: how can wet neurons or digital circuits stand for things outside them, like apples, memories, or unicorns—and how can they get things wrong? Moving from classic thinkers like Craik and Fodor to cutting-edge 2025 cognitive science, you will learn how philosophers and brain scientists test whether "mind maps" are real physical mechanisms or useful scientific shorthand.',
+    simpleOverviewHi:
+      'जब कोई न्यूरोसाइंटिस्ट चमकते हुए ब्रेन स्कैन की तरफ इशारा करके कहता है कि "यह पैटर्न एक चेहरे को Represent करता है", या कोई मनोवैज्ञानिक कहता है कि "आपका दिमाग एक Internal Model से मज़ाक समझता है", तो इन बड़े दावों का असली मतलब क्या होता है? यह कोर्स Psychology, Neuroscience और AI के पीछे की दो बुनियादी नींवों—Explanation और Representation—को खोलकर समझाता है। पहले हम पूछते हैं कि किसी घटना का सिर्फ वर्णन (Description) करने और उसकी असली Scientific Explanation देने में क्या फर्क है—क्या यह नियमों से होता है, पैटर्न जोड़ने से, या उन Causal स्विच को खोजने से जिन्हें दबाकर नतीजा बदला जा सके? इसके बाद हम इस पहेली में उतरते हैं कि गीले न्यूरॉन्स या डिजिटल सर्किट बाहरी दुनिया की चीज़ों को कैसे दर्शाते हैं—और गलती (Misrepresentation) कैसे कर जाते हैं? Craik और Fodor जैसे क्लासिक विचारकों से 2025 की ताज़ा Neuroscience तक, आप सीखेंगे कि दिमागी नक्शे असल भौतिक तंत्र हैं या वैज्ञानिकों की उपयोगी भाषा।',
     whatIsIt:
       '**Explanation and Representation in Cognitive Science (`DU GE 6`, CBCS Crosswalk `PHIL 316`, 4 Credits)** investigates the twin foundational pillars of the mind and brain sciences: **what counts as a genuine scientific explanation of cognitive and biological phenomena, and what does it mean for a mind or neural circuit to represent the world?** Moving from classical philosophy of science (**Bridgman 1927**, **Hempel & Oppenheim 1948**, **Kitcher 1985**, **Woodward 1979/2003**, **Gould 1996**) and early cognitive psychology (**Craik 1943**, **Tolman 1948**, **Hebb 1958**, **Miller 1962, 1969**) through classical Representational Theory of Mind (**Fodor 1978, 1990**, **Field 1978**, **Sober 1976**, **Stich 1992**, **Coltheart 2001**), the course culminates in cutting-edge 2021–2025 debates on **neural representation, internal models, deflationism, and hippocampal state machines** (**Poldrack 2021**, **Baker, Lansdell & Kording 2022**, **Cao & Warren 2023**, **Favela & Machery 2023/2025**, **Levy 2025**, **Ross 2025**, **Richmond 2025**, **Bárdos & Tuboly 2025**, **Egan 2025**, **Sun et al. 2025**).',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Traces scientific explanation and understanding from **Bridgman (1927)**, **Craik (1943)**, and **Hempel & Oppenheim (1948)** through **Miller (1962)**, **Kitcher (1985)**, **Gould (1996)**, **Woodward (1979/2003)**, **Keil (2006)**, and **Lombrozo (2006)** to **Levy (2025)**, **Ross (2025)**, **Richmond (2025)**, and **Bárdos & Tuboly (2025)**.',
       simpleIntro:
         'Saying "the glass broke because it is fragile" sounds like an explanation, yet it mostly repeats the puzzle in fancy words. Science wants more—it wants to tell us why things happen, not just list what happened. In this unit, we trace how philosophers of science answer "why?": from measuring concepts strictly in lab steps, to using general laws, to finding unified patterns, to James Woodward’s hands-on causal idea—explaining something means knowing which switch to flip to change it. We also look at how real minds feel a sense of understanding, how bad science gets separated from good, and how biologists and computer scientists explain complex systems.',
+      simpleIntroHi:
+        '"कांच इसलिए टूटा क्योंकि वह नाज़ुक है"—यह सुनने में वजह जैसा लगता है, लेकिन असल में पहेली को ही भारी शब्दों में दोहराता है। विज्ञान को इससे ज़्यादा चाहिए: वह सिर्फ "क्या हुआ" नहीं, बल्कि "क्यों हुआ" बताना चाहता है। इस यूनिट में हम देखते हैं कि विज्ञान के दार्शनिक "क्यों?" का जवाब कैसे देते हैं—लैब की नाप-तौल (Operationalism) से लेकर सामान्य नियमों (DN Model), एकीकृत पैटर्न (Unification) और James Woodward के व्यावहारिक Causal Interventionism तक। साथ ही हम समझते हैं कि हमारा दिमाग खुद "Understanding" को कैसे महसूस करता है, अच्छे और नकली विज्ञान (Demarcation) में फर्क कैसे होता है, और जीवविज्ञानी व कंप्यूटर वैज्ञानिक जटिल सिस्टम को कैसे समझाते हैं।',
       readingGuides: [
         {
           citation: 'Foundational Theories of Explanation: Bridgman, Craik, Hempel & Oppenheim, Miller, Gould, Kitcher',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'How do scientists move from guessing to genuine explanation? Early thinkers tried tying every term to lab measurements (Bridgman) or general laws (Hempel & Oppenheim), while Craik proposed that minds build tiny working models of the world to test actions safely in advance. Later, Kitcher argued good science unifies messy facts under one clean pattern, while Gould warned against fake precision.',
           deepInsight:
             'This foundational cluster traces the twentieth-century arc from operationalism and the Deductive-Nomological (DN) covering-law model toward psychological model-building (Craik), cognitive history (Miller), ideological critique of reified metrics (Gould), and Kitcher’s unificationist account—showing why statistical correlations or law-like deductions alone fail to capture causal asymmetry and explanatory depth.',
+          simpleTakeawayHi:
+            'वैज्ञानिक अंदाज़े से आगे बढ़कर असली Explanation तक कैसे पहुंचते हैं? शुरुआती विचारकों ने हर शब्द को लैब के माप से बांधा (Bridgman) या सामान्य नियमों से जोड़ा (Hempel & Oppenheim), जबकि Kenneth Craik ने कहा कि दिमाग दुनिया के छोटे कामकाजी मॉडल बनाकर पहले ही नतीजों का अंदाज़ा लगाता है। बाद में Kitcher ने बताया कि अच्छा विज्ञान बिखरे तथ्यों को एक साफ पैटर्न में जोड़ता है, और Gould ने झूठी सटीकता से आगाह किया।',
+          deepInsightHi:
+            'यह शुरुआती समूह 20वीं सदी के Operationalism और Deductive-Nomological (DN) मॉडल से निकलकर मानसिक मॉडल-निर्माण (Craik), Cognitive इतिहास (Miller), Reified Metrics की आलोचना (Gould), और Kitcher के Unificationism तक का सफर तय करता है—दिखाते हुए कि केवल सांख्यिकीय सहसंबंध या नियम-निगमन Causal Asymmetry को नहीं पकड़ पाते।',
         },
         {
           citation: 'Kitcher (1985), "Two Approaches to Explanation" (p. 639 continuation)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Kitcher sharpens a central clash in science: does explaining an event mean pointing to the exact chain of causes that triggered it right beforehand, or fitting it neatly into a sweeping framework that explains hundreds of other events with the same simple toolkit? Showing how these two ideals pull apart helps clarify debates across physics and psychology.',
           deepInsight:
             'Completing Kitcher’s 1985 comparison, this argument contrasts the bottom-up causal-mechanical tradition (Wesley Salmon) with the top-down unificationist program. Kitcher demonstrates how explanatory power hinges on minimizing independent argument patterns, setting up a decisive tension over whether causal relevance or global systematization is primary.',
+          simpleTakeawayHi:
+            'Philip Kitcher विज्ञान के एक बड़े टकराव को सामने लाते हैं: किसी घटना को समझाने का मतलब उसके ठीक पहले हुई कारणों की कड़ी दिखाना है, या उसे एक ऐसे बड़े ढांचे में फिट करना है जो एक ही आसान टूलकिट से सैकड़ों दूसरी घटनाओं को भी समझा दे? इन दोनों आदर्शों के खिंचाव को समझने से Physics से Psychology तक की बहसें साफ होती हैं।',
+          deepInsightHi:
+            'Kitcher की 1985 की तुलना का यह हिस्सा नीचे से ऊपर जाने वाली Causal-mechanical परंपरा (Wesley Salmon) और ऊपर से नीचे आने वाले Unificationist कार्यक्रम के बीच फर्क करता है। Kitcher दिखाते हैं कि Explanatory Power स्वतंत्र Argument Patterns की संख्या घटाने पर निर्भर करती है।',
         },
         {
           citation: 'Woodward (2003/1979) & Keil (2006), Causal Interventionism & Psychology of Understanding',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'Suppose you notice roosters crow before sunrise. Does crowing cause dawn? Obviously not—because if you muffled the rooster, the sun would still rise. Woodward captures that simple "what-if-things-had-been-different" test: real causal explanation tells you what happens when you actively intervene. Keil then studies how everyday human minds actually sense and sometimes overestimate how well they understand things.',
           deepInsight:
             'Woodward’s interventionist theory defines causal explanation via invariant generalizations supporting answers to "what-if-things-had-been-different" (w-questions), resolving classic asymmetries that defeated Hempel’s DN model. Paired with Keil’s empirical review of explanation and the "illusion of explanatory depth," this pairing bridges normative philosophy of science with human cognitive psychology.',
+          simpleTakeawayHi:
+            'मान लीजिए आपने देखा कि मुर्गा हमेशा सूरज उगने से पहले बांग देता है—तो क्या मुर्गे की बांग से सूरज उगता है? बिल्कुल नहीं, क्योंकि अगर आप मुर्गे की चोंच बंद कर दें तो भी सूरज निकलेगा। James Woodward इसी "अगर-हालात-बदले-जाते" वाले टेस्ट को Causal Explanation का आधार बनाते हैं, जबकि Frank Keil जांचते हैं कि आम इंसान अक्सर अपनी समझ को असलियत से ज़्यादा कैसे मान बैठते हैं।',
+          deepInsightHi:
+            'Woodward का Interventionist सिद्धांत "What-if-things-had-been-different" (w-questions) का जवाब देने वाले अपरिवर्तनीय संबंधों से Causal Explanation को परिभाषित करता है, जिससे DN मॉडल की समस्याएं हल होती हैं। इसके साथ Keil की "Illusion of Explanatory Depth" पर शोध Normative Philosophy को मानव मनोविज्ञान से जोड़ती है।',
         },
         {
           citation: 'Keil (2006) & Lombrozo (2006), Understanding & Explanation as Cognitive Function',
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
             'Why do human beings crave explanations even when simple observation would work? Lombrozo explains that explanations act like mental shortcuts: by highlighting deep patterns and causes, they help us predict new surprises and learn faster from just a few examples. Understanding feels rewarding because it turns scattered clues into durable know-how.',
           deepInsight:
             'Rounding out Keil’s psychological synthesis and transitioning into Lombrozo’s cognitive-science framework, this reading examines the structural constraints—such as simplicity and breadth—that shape human explanatory preferences, revealing how explanatory inference guides generalization, categorization, and belief revision.',
+          simpleTakeawayHi:
+            'जब केवल देखने से भी काम चल सकता है, तो इंसान हर बात की Explanation क्यों खोजता है? Tania Lombrozo समझाती हैं कि Explanations मानसिक शॉर्टकट की तरह काम करती हैं: गहरे पैटर्न और कारणों को पकड़कर वे हमें कुछ ही उदाहरणों से नई परिस्थितियों का अंदाज़ा लगाने और तेज़ी से सीखने में मदद करती हैं।',
+          deepInsightHi:
+            'Keil के मनोवैज्ञानिक संश्लेषण को आगे बढ़ाते हुए और Lombrozo के Cognitive-science ढांचे में उतरते हुए, यह पाठ बताता है कि Simplicity और Breadth जैसे गुण मानव की व्याख्यात्मक पसंद को कैसे आकार देते हैं और सीखने व श्रेणीकरण का मार्गदर्शन करते हैं।',
         },
         {
           citation: 'Contemporary Horizons (2006–2025): Lombrozo, Levy, Ross, Richmond, Bárdos & Tuboly',
@@ -97,6 +117,10 @@ const suite: CourseStudySuite = {
             'Explanations in biology or AI do not always look like tidy physics equations. Recent work (Levy, Ross, Richmond) shows how scientists explain brains, genes, and neural networks using diagrams, pathways, and computational roles that fit practical goals. Meanwhile, Bárdos and Tuboly revisit a timeless worry: how do we draw a fair line between solid science and clever pseudoscience?',
           deepInsight:
             'Bringing the unit into 2025 literature, these readings synthesize functional-pragmatic turns in cognitive and biological explanation (Levy on understanding, Ross on causal pathways in biology, Richmond on pragmatic computational explanation) alongside updated demarcation debates (Bárdos & Tuboly), demonstrating how explanatory standards shift across levels of organization.',
+          simpleTakeawayHi:
+            'Biology या AI में Explanations हमेशा Physics के साफ समीकरणों जैसी नहीं दिखतीं। 2025 के ताज़ा शोध (Levy, Ross, Richmond) दिखाते हैं कि वैज्ञानिक दिमाग, जीन और Neural Networks को डायग्राम, रास्तों (Pathways) और व्यावहारिक Computational भूमिकाओं से समझाते हैं। वहीं Bárdos और Tuboly इस पुराने सवाल को नया रूप देते हैं कि ठोस विज्ञान और चालाक Pseudoscience के बीच सही लकीर कैसे खींचें।',
+          deepInsightHi:
+            '2025 के साहित्य तक आते हुए ये पाठ जैविक व संज्ञानात्मक व्याख्या के Functional-pragmatic मोड़ (Levy Understanding पर, Ross जैविक Causal Pathways पर, Richmond Pragmatic Computational Explanation पर) को नए Demarcation विवादों (Bárdos & Tuboly) से जोड़ते हैं।',
         },
       ],
       concepts: [
@@ -104,6 +128,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'From Operationalism & DN Covering Laws to Unification and Causal Interventionism',
           tier: 'Basic',
+          simpleBasicsHi:
+            'कल्पना कीजिए शाम 4 बजे एक झंडे का खंभा 12 मीटर लंबी परछाईं बनाता है। ज्यामिति के नियमों से आप खंभे की ऊंचाई से परछाईं निकाल सकते हैं—और परछाईं से खंभे की ऊंचाई भी! लेकिन असल कारण तो खंभे की ऊंचाई है, परछाईं नहीं। यही Hempel के DN Model (जो केवल नियमों से Deduction करता है) की कमी थी, जिसे बाद में Kitcher (Unification) और खासकर Woodward (2003) ने Interventionism—"जिस स्विच को बदलने से नतीजा बदले, वही कारण है"—से सुधारा।',
+          simpleDeepHi:
+            'इस सफर की चार कड़ियां हैं: Bridgman (1927) का Operationalism जो शब्दों को नापने की प्रक्रियाओं से बांधता है; Hempel & Oppenheim (1948) का DN Covering-law मॉडल जो Causal Asymmetry में फंसता है; Kitcher (1985) जो कम से कम Argument Patterns से अधिकतम घटनाओं को जोड़ने पर ज़ोर देते हैं; और Woodward का Counterfactual Interventionवाद।',
           layer1_whatIsIt:
             'In philosophy of science, explaining a phenomenon means showing *why* it occurred rather than merely describing *that* it occurred: **Bridgman (`1927`)** anchors scientific terms in measurement operations (**Operationalism**); **Hempel & Oppenheim (`1948`)** formalize explanation as deductive derivation from general laws (**DN Model**); **Kitcher (`1985`)** reframes explanation as **theoretical unification**; and **Woodward (`1979, 2003`)** grounds explanation in **invariant causal interventions** (`“what-if-things-had-been-different”`).',
           layer2_whyItMattersAndAnalogy:
@@ -121,6 +149,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Craik’s Internal Models, Cognitive Psychology of Understanding, Mismeasure & Demarcation',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'जैसे कोई इंजीनियर असली पुल बनाने से पहले विंड-टनल में छोटा मॉडल चलाकर देखता है, Kenneth Craik (1943) ने कहा कि हमारा दिमाग भी खतरनाक गलतियों से बचने के लिए अंदर दुनिया के छोटे मॉडल (Internal Small-scale Models) चलाता है। वहीं Keil और Lombrozo दिखाते हैं कि हमारा दिमाग सरल व्याख्याओं को पसंद करता है और कई बार अधूरी समझ को भी पूरा मान लेता है (Illusion of Explanatory Depth)।',
+          simpleDeepHi:
+            'Craik का तंत्रिका मॉडल तीन चरणों में चलता है: बाहरी घटना का आंतरिक प्रतीकों में अनुवाद (Translation), अंदरूनी कार्य-कारण से नतीजा निकालना (Derivation), और वापस व्यवहार में अनुप्रयोग। इसके साथ Gould (1996) IQ जैसे नंबरों को ठोस सच्चाई मान लेने (Reification) की आलोचना करते हैं, और Bárdos & Tuboly (2025) विज्ञान बनाम छद्मविज्ञान के लिए Cluster Demarcation पेश करते हैं।',
           layer1_whatIsIt:
             'Cognitive science studies explanation from *both* ends: **Craik (`1943`)** pioneers the thesis that minds explain and predict reality by running **small-scale internal models**; **Miller (`1962`)**, **Keil (`2006`)**, and **Lombrozo (`2006`)** examine how human minds actually build, simplify, and evaluate explanations (**Understanding**); while **Gould (`1996`)** and **Bárdos & Tuboly (`2025`)** expose how statistical **reification (`Mismeasure`)** and failed **demarcation** distort scientific explanation into ideology or pseudoscience.',
           layer2_whyItMattersAndAnalogy:
@@ -138,6 +170,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Explanation in Biology, Understanding & Pragmatic Computational Explanation (Levy, Ross, Richmond 2025)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '2025 का दर्शन मानता है कि जीवविज्ञान और AI को Physics के छोटे-छोटे कणों के नियमों में ठूंसकर नहीं समझाया जा सकता। Lauren N. Ross दिखाती हैं कि Biology में कभी मशीन के पुर्ज़े (Mechanisms), कभी रासायनिक रास्ते (Pathways), तो कभी नेटवर्क की बनावट (Topological/Constraint Models) असली Explanation देते हैं। वहीं Arnon Levy और Andrew Richmond व्यावहारिक Computational मॉडलों से मिलने वाली समझ को अहम मानते हैं।',
+          simpleDeepHi:
+            'इस 2025 की त्रयी में Ross की Biological Explanatory Pluralism, Levy का यह विचार कि जानबूझकर सरल बनाए गए Idealized Models भी गहरी Scientific Understanding देते हैं, और Richmond का "Pragmatic Computational Explanation" शामिल हैं—जो भारी Metaphysics के बजाय विज्ञान की व्यावहारिक सफलता को प्राथमिकता देते हैं।',
           layer1_whatIsIt:
             'Contemporary 2025 philosophy of science expands explanation beyond physics-centered covering laws: **Lauren N. Ross (`2025, Chs. 1–3`)** maps plural explanatory forms in biology (`causal mechanisms, pathways, cascades, and topological/constraint models`); **Arnon Levy (`2025, Chs. 3, 7, 9`)** clarifies how scientific **understanding** connects to **idealization and modeling**; and **Andrew Richmond (`2025`)** argues **computational explanations** succeed not through deep metaphysics of “what physical computation is,” but as **pragmatic modeling tools** rendering neural causal structure intelligible.',
           layer2_whyItMattersAndAnalogy:
@@ -242,6 +278,8 @@ const suite: CourseStudySuite = {
         'Examines psychological explanation and mental representation through **Hebb (1958, Chs. 1–2)**, **Miller (1969, Ch. 1)**, **Fodor (1978, 1990)**, **Field (1978)**, **Sober (1976)**, **Stich (1992)**, and **Coltheart (2001)**.',
       simpleIntro:
         'If you close your eyes and picture a red apple, there is no real fruit inside your skull—yet your brain is somehow holding onto "apple-ness." Cognitive science calls that trick mental representation: physical brain states or inner symbols standing in for things in the outside world. This unit charts how psychologists moved from studying behavior alone to mapping inner mental machinery (Hebb, Miller, Coltheart), and how philosophers like Jerry Fodor proposed a "Language of Thought" inside the head. Yet tough puzzles quickly appear: if representations are caused by what they stand for, how can a mind ever make a mistake and misrepresent something?',
+      simpleIntroHi:
+        'अगर आप आंखें बंद करके एक लाल सेब की कल्पना करें, तो आपकी खोपड़ी के अंदर कोई असली सेब नहीं रखा है—फिर भी आपका दिमाग किसी तरह "सेब" की बात पकड़कर रखे हुए है। Cognitive Science इसे Mental Representation कहती है: यानी दिमाग के भौतिक हिस्से जो बाहर की चीज़ों की जगह खड़े होकर उनका मतलब दर्शाते हैं। यह यूनिट दिखाती है कि मनोविज्ञान केवल बाहरी व्यवहार देखने से आगे बढ़कर अंदरूनी दिमागी मशीनरी (Hebb, Miller, Coltheart) को कैसे समझने लगा, और Jerry Fodor ने "Language of Thought" (Mentalese) का विचार कैसे दिया—साथ ही यह कठिन पहेली भी कि अगर चीज़ें ही दिमाग में संकेत पैदा करती हैं, तो दिमाग कभी गलती (Misrepresentation) कैसे कर सकता है?',
       readingGuides: [
         {
           citation: 'Classic Foundations of Mental Representation: Hebb, Miller, Fodor, Field, Sober, Stich, Coltheart',
@@ -249,6 +287,10 @@ const suite: CourseStudySuite = {
             'Think of mental representations like words on a grocery list or pins on a map: physical marks inside the brain carry meaning about things outside it. Hebb, Miller, and Coltheart show how brain injuries and memory limits reveal distinct inner modules. Philosophers Fodor and Field explain thoughts as symbols obeying inner rules—yet Sober and Stich warn how hard it is to define "meaning" cleanly.',
           deepInsight:
             'This core reading bundle anchors classic Representational Theory of Mind (RTM) and cognitive neuropsychology. It tracks the transition from Hebbian cell assemblies and Miller’s information-processing limits to Fodor’s and Field’s functionalist analyses of propositional attitudes, while confronting Fodor’s disjunction/misrepresentation problem alongside Sober’s and Stich’s skeptical challenges to naturalistic semantics.',
+          simpleTakeawayHi:
+            'Mental Representations को किसी किराने की लिस्ट के शब्दों या नक्शे पर लगी पिनों की तरह समझिए: दिमाग के अंदर मौजूद भौतिक निशान बाहर की दुनिया का अर्थ लेकर चलते हैं। Hebb, Miller और Coltheart दिखाते हैं कि दिमागी चोट और याददाश्त की सीमाएं अंदरूनी हिस्सों (Modules) का सबूत देती हैं। दार्शनिक Fodor और Field विचारों को नियमों का पालन करने वाले प्रतीक मानते हैं—लेकिन Sober और Stich चेतावनी देते हैं कि "अर्थ" को साफ-साफ परिभाषित करना बहुत टेढ़ी खीर है।',
+          deepInsightHi:
+            'यह मुख्य पाठ संग्रह शास्त्रीय Representational Theory of Mind (RTM) और Cognitive Neuropsychology को स्थापित करता है। यह Hebbian Cell Assemblies और Miller की Information-processing सीमाओं से चलकर Fodor व Field के Functionalist विश्लेषण तक आता है, और साथ ही Fodor की Disjunction समस्या व Sober–Stich के संदेह का सामना करता है।',
         },
       ],
       concepts: [
@@ -256,6 +298,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Psychological Explanation, Neuropsychology & Cognitive Architecture (Hebb 1958; Miller 1969; Coltheart 2001)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'सिर्फ "Stimulus और Response" देखकर जटिल इंसानी व्यवहार को नहीं समझाया जा सकता। Donald Hebb (1958) ने दिखाया कि आंखों और व्यवहार के बीच दिमाग में "Mediating Central Processes" चलती हैं; George Miller (1969) ने दिमाग को Information-processing और Chunking करने वाला सिस्टम बताया; और Max Coltheart (2001) ने स्ट्रोक के मरीज़ों के Double Dissociation (जैसे एक मरीज़ नियमित शब्द पढ़ ले पर अनियमित नहीं, और दूसरा ठीक उल्टा) से साबित किया कि दिमाग अलग-अलग Modules में बंटा है।',
+          simpleDeepHi:
+            'Coltheart की Cognitive Neuropsychology तीन ठोस नियमों पर चलती है: Modularity (दिमाग के काम अलग स्वायत्त हिस्सों में बंटे हैं), Subtractivity (चोट केवल किसी हिस्से को हटाती है, नया दिमाग नहीं बनाती), और Double Dissociation—जो साबित करता है कि पढ़ने या बोलने के दो अलग-अलग आंतरिक मार्ग सच में मौजूद हैं।',
           layer1_whatIsIt:
             'Psychology cannot explain complex behavior merely by cataloging surface stimulus-response habits: **Hebb (`1958, Chs. 1–2`)** defines psychology as the study of **mediating central processes (`mind`)** inferred from behavior and physiology; **Miller (`1969, Ch. 1`)** highlights **information-processing and communicative coding** (`chunking, symbol transmission`); and **Coltheart (`2001`)** codifies **Cognitive Neuropsychology’s** method for mapping mental modules via **brain-lesion dissociations**.',
           layer2_whyItMattersAndAnalogy:
@@ -273,6 +319,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Propositional Attitudes & Functionalist RTM (Fodor 1978; Field 1978)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '"रवि मानता है कि बर्फ सफेद है" (Belief) और "रवि चाहता है कि कॉफी गर्म हो" (Desire)—Fodor (1978) और Field (1978) इन मानसिक अवस्थाओं (Propositional Attitudes) को कंप्यूटर के दो अलग सॉफ्टवेयर बॉक्स से समझाते हैं। अगर "दरवाज़ा बंद है" वाक्य "Belief Box" में जाए तो रोबोट चाबी ढूंढेगा, और अगर वही वाक्य "Desire Box" में जाए तो वह ताला लगाएगा! यही "Language of Thought" (Mentalese) आधारित RTM है।',
+          simpleDeepHi:
+            'हम किसी अमूर्त Platonic Proposition से सीधा भौतिक रिश्ता नहीं बना सकते, बल्कि हम दिमाग के अंदर मौजूद एक भौतिक Mentalese Token (S) के प्रति एक खास Causal-functional रवैया (BELIEF* या DESIRE*) रखते हैं—और उस Token S का बाहरी दुनिया के साथ एक Semantic Meaning (P) जुड़ा होता है।',
           layer1_whatIsIt:
             'In their landmark 1978 papers, **Jerry Fodor (*“Propositional Attitudes”*)** and **Hartry Field (*“Mental Representation”*)** argue that everyday mental states like *believing that snow is white* or *desiring that coffee be hot* are **three-place functional/computational relations (`RTM`)** between an organism, a functional attitude (`belief vs. desire`), and an **internal symbolic Mental Representation (`Mentalese sentence`)** carrying semantic truth-conditions.',
           layer2_whyItMattersAndAnalogy:
@@ -290,6 +340,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Information, Causal Semantics, Misrepresentation & Naturalistic Skepticism (Fodor 1990; Sober 1976; Stich 1992)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अगर दिमाग का `COW` सिग्नल सिर्फ गाय को देखकर चमकता है (जैसे धुआं आग का संकेत है), तो धुंधली रात में किसी घोड़े को देखकर अगर आपके दिमाग में गलती से `COW` चमक उठे, तो यह "गलतफहमी" (Misrepresentation) कैसे कहलाएगी? आखिर `COW` का मतलब "गाय या धुंध में घोड़ा" क्यों न मान लिया जाए? इसी "Disjunction Problem" को सुलझाने के लिए Jerry Fodor (1990) Asymmetric Causal Dependence का नियम लाते हैं।',
+          simpleDeepHi:
+            'Fodor के अनुसार घोड़े द्वारा `COW` ट्रिगर होना गाय द्वारा `COW` ट्रिगर होने पर निर्भर (Asymmetrically Dependent) है—यानी अगर गायें `COW` को ट्रिगर न करतीं तो घोड़े भी न करते, पर इसका उल्टा सच नहीं है। वहीं Elliott Sober (1976) दिखाते हैं कि नक्शों और तस्वीरों (Pictorial) का प्रतिनिधित्व वाक्यों (Propositional) से कैसे अलग है, और Stephen Stich (1992) सवाल उठाते हैं कि क्या Naturalistic Content की कोई साफ परिभाषा संभव भी है।',
           layer1_whatIsIt:
             'If thoughts are internal physical symbols (`Field 1978`), *what connects a neuron firing inside the skull to a cow standing in a field?* **Fodor (`1990`)** turns to **Causal/Informational Semantics** (`Dretske-style nomic covariance`) and invents **Asymmetric Causal Dependence** to solve **Misrepresentation (`The Disjunction Problem`)**; **Sober (`1976`)** analyzes **structural/abstract mental representations**; and **Stich (`1992`)** questions whether **any** naturalistic theory of mental representation can deliver determinate, scientifically useful content!',
           layer2_whyItMattersAndAnalogy:
@@ -394,6 +448,8 @@ const suite: CourseStudySuite = {
         'Re-evaluates representation in contemporary neuroscience via **Poldrack (2021)**, **Baker, Lansdell & Kording (2022)**, **Cao & Warren (2023)**, **Favela & Machery (2023/2025)**, and **Richmond (2025)**.',
       simpleIntro:
         'In older philosophy, "mental representation" was mostly argued from an armchair. Today, neuroscientists record thousands of firing neurons at once and train massive AI networks—forcing philosophers and lab researchers to rethink what "representation" really means inside living brains. Is a neural signal truly representing an edge or a face, or is "representation" just a handy label scientists slap onto patterns that correlate with a stimulus? This unit explores recent "retakes" from 2021 to 2025: looking at how a neural pattern earns the right to be called an internal model, why researchers disagree on the term, and whether neuroscience even needs traditional mental representations.',
+      simpleIntroHi:
+        'पुराने दर्शन में "Mental Representation" पर बहसें ज़्यादातर आरामकुर्सी पर बैठकर होती थीं। आज न्यूरोसाइंटिस्ट एक साथ हज़ारों चमकते न्यूरॉन्स को रिकॉर्ड करते हैं और विशाल AI नेटवर्क ट्रेन करते हैं—जिसने दार्शनिकों और वैज्ञानिकों को मजबूर कर दिया है कि वे "Representation" का मतलब फिर से जांचें। क्या किसी न्यूरॉन का सिग्नल सच में एक चेहरे को दर्शाता है, या यह बस एक आसान नाम है जो वैज्ञानिक किसी सहसंबंध (Correlation) को दे देते हैं? यह यूनिट 2021 से 2025 तक के नए "Retakes" को देखती है: कोई पैटर्न दिमाग का असली मॉडल कैसे बनता है, वैज्ञानिक खुद इस शब्द पर एकमत क्यों नहीं हैं, और क्या हमें इस शब्द को छोड़ देना चाहिए?',
       readingGuides: [
         {
           citation: 'Neuroscience & Contemporary Retakes: Poldrack, Baker et al., Cao & Warren, Favela & Machery, Richmond',
@@ -401,6 +457,10 @@ const suite: CourseStudySuite = {
             'Just because a neuron lights up whenever a cat walks by does not automatically mean the neuron "knows" or represents a cat—a thermostat reacts to heat without understanding temperature! Recent thinkers (Poldrack, Cao & Warren, Richmond) test what turns mere correlation into genuine "standing-in-for" models used by the brain, while Favela and Machery show scientists themselves strongly disagree.',
           deepInsight:
             'Synthesizing 2021–2025 philosophy of neuroscience, these studies address the "job description challenge": distinguishing mere causal covariance from genuine content-bearing representations that functionally guide downstream behavior. Poldrack, Baker et al., Cao & Warren, Favela & Machery, and Richmond debate realist, eliminativist, and pragmatic-deflationary reconstructions of neural representation.',
+          simpleTakeawayHi:
+            'जब भी कोई बिल्ली गुज़रे और दिमाग का एक न्यूरॉन चमक उठे, तो इसका यह मतलब नहीं कि वह न्यूरॉन बिल्ली को "समझता" या Represent करता है—आखिर थर्मोस्टेट भी गर्मी पर प्रतिक्रिया देता है पर तापमान को समझता नहीं! हाल के विचारक (Poldrack, Cao & Warren, Richmond) जांचते हैं कि महज़ प्रतिक्रिया को दिमाग का असली मॉडल क्या बनाता है, जबकि Favela और Machery दिखाते हैं कि खुद वैज्ञानिक इस शब्द पर बंटे हुए हैं।',
+          deepInsightHi:
+            '2021–2025 के Philosophy of Neuroscience को जोड़ते हुए ये शोध "Job Description Challenge" से जूझते हैं: महज़ Causal Covariance को उन असली Content-bearing Representations से अलग करना जो व्यवहार को निर्देशित करती हैं। Poldrack, Baker et al., Cao & Warren, Favela & Machery, और Richmond इसके Realist, Eliminativist और Pragmatic-deflationary पक्ष रखते हैं।',
         },
       ],
       concepts: [
@@ -408,6 +468,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'The Physics of Representation & Three Aspects in Neuroscience (Poldrack 2021; Baker, Lansdell & Kording 2022)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'मान लीजिए एक मशीन-लर्निंग मॉडल आपके fMRI स्कैन से बता देता है कि आप कौन सी फोटो देख रहे हैं (Decoding)। Russell Poldrack (2021) आगाह करते हैं कि सिर्फ इससे यह साबित नहीं हो जाता कि दिमाग खुद उस पैटर्न का इस्तेमाल किसी फैसले के लिए कर रहा है! इसलिए Baker, Lansdell और Kording (2022) कहते हैं कि किसी दिमागी सिग्नल को असली Neural Representation मानने के लिए तीन चीज़ें ज़रूरी हैं: Correlation (सही जुड़ाव), Causal Role (व्यवहार पर असर), और Teleology (दिमाग में उसका मकसद)।',
+          simpleDeepHi:
+            'Poldrack Brain Imaging के Encoding और Decoding मॉडलों के बीच की वैचारिक खाई को दिखाते हैं: हम बाहर से बहुत कुछ Decode कर सकते हैं जो दिमाग के कामकाज में मात्र एक सह-उत्पाद (Downstream Side-effect) हो। Baker et al. (2022) की तीन शर्तें आंकड़ों के महज़ सहसंबंध को वास्तविक तंत्रिका प्रतिनिधित्व से अलग करती हैं।',
           layer1_whatIsIt:
             'Neuroscientists routinely claim neurons or fMRI patterns “represent” faces, rewards, or edges—yet often conflate bare statistical correlation with true mental representation. **Russell Poldrack (`2021`)** examines how neuroimaging decoding connects physical brain states to cognitive models (**“The Physics of Representation”**), while **Baker, Lansdell & Kording (`2022`)** dissect neuroscientific claims into three essential criteria: **Correlation, Causal Role, and Teleology**.',
           layer2_whyItMattersAndAnalogy:
@@ -425,6 +489,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Standing-in-For, the Job Description Challenge & Internal Models (Cao & Warren 2023)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'एक साधारण थर्मोस्टेट की धातु की पट्टी गर्मी से मुड़ जाती है, लेकिन वह कल के मौसम का अंदाज़ा नहीं लगा सकती और न ही कोई वैकल्पिक रास्ता सोच सकती है। इसके उलट एक स्वायत्त ड्रोन अपने अंदर 3D इलाके का नक्शा (Internal Model) चलाकर बिना देखी पहाड़ी से भी बच निकलता है। Rosa Cao और Jared Warren (2023) कहते हैं कि "Job Description Challenge" का जवाब यही है: दिमाग का कोई हिस्सा तभी असली Representation है जब वह बाहरी उत्तेजना के बिना भी "Standing-in-for" (बाहरी दुनिया की जगह लेकर योजना बनाने) का काम करे।',
+          simpleDeepHi:
+            'William Ramsey (2007) की चुनौती पर प्रतिक्रिया देते हुए Cao & Warren दिखाते हैं कि साधारण Sensory Receptors केवल Causal Transducers हैं; लेकिन जब न्यूरल सिस्टम Decouplable Internal Models बनाकर Planning, Prediction Error और Counterfactual Replay करता है, तब "Standing-in-for" की भूमिका पूरी तरह जायज़ हो जाती है।',
           layer1_whatIsIt:
             'In *"Mental Representation, ‘Standing-in-for’, and Internal Models"* (`2023`), **Rosa Cao & Jared Warren** revisit **William Ramsey’s “Job Description Challenge”**: for a neural state to count as genuinely **representational** rather than a mere causal relay (`like a firing-pin triggering a bullet`), it must play an authentic **“standing-in-for” (`surrogate`) role** inside an **internal model** used to guide behavior—even when the external target is absent or counterfactual.',
           layer2_whyItMattersAndAnalogy:
@@ -442,6 +510,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Empirical Elicitation, Eliminativist Reform & Pragmatic Deflationism (Favela & Machery 2023/2025; Richmond 2025)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'अगर आप 100 काम करने वाले न्यूरोसाइंटिस्ट्स से पूछें कि मेंढक के दिमाग का एक सिग्नल "मक्खी" को Represent करता है या "काले धब्बे" को, तो वे आपस में सहमत नहीं हो पाते! Luis Favela और Edouard Machery (2023/2025) ने सर्वे करके पाया कि वैज्ञानिकों में ही "Representation" शब्द बेहद अस्पष्ट है, इसलिए इसे हटा देना या बदल देना चाहिए (Eliminativism)। इसके जवाब में Andrew Richmond (2025) कहते हैं कि दार्शनिक सवालों के बजाय वैज्ञानिक इसे एक कामचलाऊ Domain-projection टूल की तरह रहने दे सकते हैं।',
+          simpleDeepHi:
+            'यहां दो 2023–2025 दृष्टिकोण टकराते हैं: Favela & Machery Empirical Elicitation के आधार पर इस शब्द के उपयोग में गहरी अराजकता दिखाकर Conceptual Reform की मांग करते हैं; जबकि Richmond "Metaphysics-first" रवैये को छोड़कर इसे Causal Modeling के भीतर एक व्यावहारिक मानचित्रण उपकरण के रूप में बचाते हैं।',
           layer1_whatIsIt:
             'Unit 3 climaxes in a sharp collision over the very survival of “representation” in brain science: **Favela & Machery (`2023, 2025`)** run experimental philosophy surveys on working neuroscientists and psychologists, concluding the concept of representation is **hopelessly vague and expendable** (**Eliminativism / Conceptual Reform**); **Andrew Richmond (`2025`)** counters with **Pragmatic Deflationism** (*“What is a theory of neural representation for?”*): stop hunting for a metaphysical essence of representation and evaluate representational talk by **what modeling work it allows scientists to do**.',
           layer2_whyItMattersAndAnalogy:
@@ -546,6 +618,8 @@ const suite: CourseStudySuite = {
         'Integrates **Tolman’s (1948) cognitive maps**, **Cummins’s (1996, Chs. 1–2) target-content theory**, **Egan’s (2025, Chs. 1 & 3) deflationary mental representation**, and **Sun et al.’s (2025 *Nature*) hippocampal orthogonalized state machine**.',
       simpleIntro:
         'Imagine writing the number "7" on paper versus showing seven fingers versus storing seven in binary code inside a phone. All three carry the same meaning (content), yet they use totally different physical stuff (vehicles) and different ways of arranging information (formats). This final unit separates vehicle, format, and content cleanly. Starting with Edward Tolman’s classic 1948 discovery that rats build flexible "cognitive maps" of mazes rather than blindly memorizing left-right turns, we move through Robert Cummins’s structural theory to Frances Egan’s 2025 deflationary account and a 2025 Nature study showing how the hippocampus actually builds structured state maps during learning.',
+      simpleIntroHi:
+        'सोचिए आपने "7" संख्या कागज़ पर लिखी, सात उंगलियां दिखाईं, या फोन के अंदर बाइनरी कोड में सेव की। तीनों का मतलब (Content) एक ही है, लेकिन उनका भौतिक माध्यम (Vehicle) और जानकारी सजाने का तरीका (Format) बिल्कुल अलग है। यह अंतिम यूनिट Vehicle, Format और Content को साफ-साफ अलग करती है। Edward Tolman की 1948 की उस क्लासिक खोज से शुरू करके कि चूहे भी भूलभुलैया के लचीले "Cognitive Maps" बनाते हैं, हम Robert Cummins के Structural मॉडल से होते हुए Frances Egan (2025) के Deflationism और 2025 की Nature स्टडी (Sun et al.) तक पहुंचते हैं जो दिखाती है कि हिप्पोकैम्पस सच में ज्यामितीय State Maps बनाता है।',
       readingGuides: [
         {
           citation: 'Maps, Vehicles & Formats: Tolman (1948), Cummins (1996), Egan (2025), Sun et al. (2025)',
@@ -553,6 +627,10 @@ const suite: CourseStudySuite = {
             'When a familiar hallway is blocked, a rat—like you—smoothly takes a brand-new shortcut because it carries an inner map, not just memorized muscle habits (Tolman). Cummins separates the physical carrier (vehicle), layout (format), and meaning (content) of such maps. While Egan argues strict "content" is just a useful gloss, Sun et al. reveal real geometric state maps in the hippocampus.',
           deepInsight:
             'This culminating unit pairs Tolman’s purposive behaviorism and Cummins’s distinction between representational vehicles, structural formats, and semantic targets with contemporary philosophy and systems neuroscience. Egan’s deflationary view—treating intentional content as an explanatory gloss over purely mathematical-causal mechanisms—is tested directly against Sun et al.’s (2025) empirical finding of hippocampal orthogonalized state machines.',
+          simpleTakeawayHi:
+            'जब कोई जाना-पहचाना रास्ता बंद हो जाए, तो एक चूहा भी—आपकी ही तरह—तुरंत एक नया शॉर्टकट पकड़ लेता है क्योंकि उसके दिमाग में रटी-रटाई मांसपेशियों की आदत नहीं बल्कि एक अंदरूनी नक्शा (Cognitive Map) होता है (Tolman)। Robert Cummins इस नक्शे के भौतिक माध्यम (Vehicle), बनावट (Format) और अर्थ (Content) को अलग करते हैं। जहां Frances Egan अर्थ को सिर्फ एक उपयोगी वैज्ञानिक लेबल मानती हैं, वहीं Sun et al. (2025) दिमाग के Hippocampus में असल ज्यामितीय स्टेट मैप्स की खोज दिखाते हैं।',
+          deepInsightHi:
+            'यह समापन यूनिट Tolman के Purposive Behaviorism और Cummins के Vehicle/Format/Content/Target भेद को समकालीन दर्शन और Systems Neuroscience से जोड़ती है। Egan का Deflationism—जो दुनिया से जुड़े अर्थ को केवल गणितीय तंत्र पर चढ़ा एक Explanatory Gloss मानता है—की सीधी परीक्षा Sun et al. (2025) की Hippocampal Orthogonalized State Machines की खोज के सामने होती है।',
         },
       ],
       concepts: [
@@ -560,6 +638,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Cognitive Maps, Latent Learning & Purposive Shortcuts (Tolman 1948)',
           tier: 'Basic',
+          simpleBasicsHi:
+            '1948 में Edward Tolman ने सख्त Stimulus-Response (S-R) सिद्धांत को पलट दिया। उन्होंने दिखाया कि जिन चूहों को 10 दिन बिना किसी खाने के इनाम के एक भूलभुलैया में घूमने दिया गया (Latent Learning), उन्होंने अंदर ही अंदर उसका नक्शा (Cognitive Map) बना लिया था—जैसे ही 11वें दिन वहां खाना रखा गया, वे फौरन सीधा रास्ता पकड़कर पहुंच गए और पुराने रास्ते बंद होने पर नए शॉर्टकट (Sunburst Maze) भी ढूंढ लिए।',
+          simpleDeepHi:
+            'Hull के यांत्रिक S–R सिद्धांत के खिलाफ Tolman ने तीन ठोस सबूत दिए: बिना इनाम के भी सीखना (Latent Learning), मोड़ पर रुककर विकल्प तौलना (Vicarious Trial and Error), और बिल्कुल नई दिशा में शॉर्टकट चुनना—जो साबित करता है कि जानवरों में सिर्फ आदत की पट्टी (Strip-map) नहीं बल्कि एक समग्र Comprehensive Cognitive Map बनता है।',
           layer1_whatIsIt:
             'In *"Cognitive Maps in Rats and Men"* (`1948`), **Edward C. Tolman** overturned strict stimulus-response (`S–R`) behaviorism by proving animals construct **internal spatial representations (`Cognitive Maps`)** encoding environmental geometry and routes independently of immediate reward reinforcement.',
           layer2_whyItMattersAndAnalogy:
@@ -577,6 +659,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Vehicle, Format, Content & Cummins’s Representations, Targets, and Attitudes (Cummins 1996)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'मान लीजिए कोई यात्री दिल्ली एयरपोर्ट पर उतरा और उसे गलती से पेरिस का छपा हुआ नक्शा थमा दिया गया। क्या नक्शे की स्याही अपने आप बदलकर दिल्ली की सड़कें दिखाने लगेगी? बिल्कुल नहीं! नक्शे का भौतिक कागज़ और स्याही उसका **Vehicle** है, तस्वीर जैसा रूप उसका **Format** है, पेरिस की सड़कों की जानकारी उसका **Content** है, और यात्री उसे जिस शहर (दिल्ली) के लिए इस्तेमाल कर रहा है वह उसका **Target** है—और जब Content और Target मेल न खाएं, तभी गलती (Misrepresentation) होती है।',
+          simpleDeepHi:
+            'Robert Cummins (1996) और Coelho Mollo & Vernazzani (2024) यह चार-तरफा अंतर स्पष्ट करते हैं: एक ही Content अलग-अलग Vehicles (कागज़ या न्यूरॉन्स) में रह सकता है, और एक ही न्यूरल गतिविधि का Format Iconic Map जैसा या Discursive वाक्य जैसा हो सकता है। Target को Content से अलग करने पर ही सटीकता और भ्रम दोनों का सटीक वैज्ञानिक हिसाब मिल पाता है।',
           layer1_whatIsIt:
             'Rigorous cognitive science distinguishes **Vehicle** (*what physical medium carries the state — ink marks, neural spike trains*), **Format** (*how information is structured — iconic map vs. discrete sentence*), **Content** (*what abstract truth-condition or structure the representation encodes*), and **Target** (*the specific worldly object/event the system aims at*). In *Representations, Targets, and Attitudes* (`1996, Chs. 1–2`), **Robert Cummins** separates **Content** from **Target** (`The Picture-Theory Distinction`) to solve misrepresentation cleanly!',
           layer2_whyItMattersAndAnalogy:
@@ -594,6 +680,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Deflating Mental Representation (Egan 2025) & Hippocampal Orthogonalized State Machines (Sun et al. 2025)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'कल्पना कीजिए किसी पनडुब्बी के सोनार सिस्टम में एक सिलिकॉन चिप गणित का Fast Fourier Transform (FFT) कर रही है। असली तौर पर चिप तो केवल संख्याओं का गणितीय हिसाब लगा रही है—उसे नहीं पता कि बाहर से आई तरंग किसी व्हेल मछली की है या दुश्मन पनडुब्बी की; वह अर्थ तो इंसान अपनी सुविधा के लिए जोड़ते हैं। Frances Egan (2025) इसी को Deflationary Account कहती हैं। दूसरी तरफ Sun et al. (2025) की *Nature* स्टडी दिखाती है कि चूहों का हिप्पोकैम्पस सीखते हुए एक जैसे दिखने वाले स्थानों को भी अलग करके असली State Machines बनाता है।',
+          simpleDeepHi:
+            'Egan (2025) Realism (Fodor/Millikan) और Eliminativism (Favela & Machery) के बीच रास्ता बनाती हैं: दिमाग के भीतर Objective Mathematical Core काम करता है, जिस पर बाहरी दुनिया का अर्थ एक Pragmatic Intentional Gloss होता है। वहीं Sun et al. (2025) के CA1 न्यूरॉन डेटा दिखाते हैं कि सीखने के दौरान दिमाग समान संकेतों को भी Decorrelate करके एक सटीक Orthogonalized State Machine में बदल देता है।',
           layer1_whatIsIt:
             'Unit 4 culminates in a riveting dialogue between cutting-edge philosophy and 2025 *Nature* neuroscience: **Frances Egan (`2025, Chs. 1 & 3`)** defends **Deflationary Mental Representation**—arguing computational cognitive science explains via **purely mathematical/functional content** (`what neural circuits compute`), while everyday world-involving meaning (`“edges, faces, goals”`) is a pragmatic **“Intentional Gloss”** rather than a naturalized metaphysical property; meanwhile **Sun, Winnubst, Natrajan et al. (`2025, Nature`)** reveal that learning in mouse hippocampus CA1 builds an **Orthogonalized State Machine** encoding hidden task states beyond bare physical geometry.',
           layer2_whyItMattersAndAnalogy:

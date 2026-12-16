@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'When ordinary people march in the streets, stop a dam, refuse caste humiliation, or demand safe workplaces, are they just letting off steam—or are they actively creating new moral values and rewriting democracy? This course brings together political philosophy, sociology, and Indian social history to understand contemporary social movements. First, we ask what turns scattered frustration into an organized movement with a shared identity. Next, we examine Marxist theories of collective action, Gramscian hegemony, and radical Indian politics. Then we explore how women’s and anti-caste movements challenged blind spots in mainstream politics, before ending with environmental movements defending livelihoods and democratic rights.',
+    simpleOverviewHi:
+      'जब आम लोग सड़कों पर मार्च करते हैं, किसी बड़े बांध को रोकते हैं, जातिगत अपमान को नकारते हैं या सुरक्षित काम की मांग करते हैं—तो क्या वे बस अपना गुस्सा निकाल रहे होते हैं, या वे नए नैतिक मूल्य रचकर लोकतंत्र को दोबारा लिख रहे होते हैं? यह course political philosophy, समाजशास्त्र और भारतीय सामाजिक इतिहास को जोड़कर contemporary social movements को समझता है। पहले हम जानते हैं कि बिखरी हुई नाराज़गी एक संगठित आंदोलन कैसे बनती है; फिर Marxist praxis, Gramscian hegemony और भारत के 1960 के दशक के Naxalbari दौर को देखते हैं; इसके बाद women’s और anti-caste आंदोलनों की गहरी समझ लेते हैं, और आखिर में जीवन बचाने वाले भारतीय पर्यावरण आंदोलनों का अध्ययन करते हैं।',
     whatIsIt:
       '**Philosophy of Contemporary Social Movements (`DU DSE 18 / CBCS PHIL 435`, 4 Credits)** bridges Political Philosophy, Sociology, and Modern Indian Intellectual History to ask a foundational democratic question: **how, why, and on what normative grounds do ordinary citizens organize collectively outside state institutions to remake society?** Moving from general sociological and action-theoretic foundations (*Alain Touraine, Donatella della Porta & Mario Diani, Dana M. Moss & David A. Snow*) into the three defining emancipatory struggles of the modern world and India specifically—**Marxist & Post-Marxist Movements (`Kitching, Kumar, Gramsci, Mao, Sanjay Seth`)**, **Women’s & Anti-Caste/Dalit Movements (`Geetha, Menon, Tharu & Niranjana, Krishnaraj, Omvedt, Mohanty, Ambedkar, Teltumbde, Michael`)**, and **Environmental & Anti-Nuclear Struggles (`Ashok Swain, Narmada Bachao Andolan, Kudankulam`)**—the paper exposes the hidden philosophical architectures of agency, ideology, patriarchy, graded inequality, and ecological justice.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Builds the analytical and philosophical vocabulary for studying collective action via **Alain Touraine (1985)** (*“An Introduction to the Study of Social Movements”*, *Social Research*, pp. 749–787), **Donatella della Porta & Mario Diani (2006)** (*“The Study of Social Movements: Recurring Questions, (Partially) Changing Answers”*, Ch. 1 in *Social Movements: An Introduction*, pp. 1–32), and **Dana M. Moss & David A. Snow (2016)** (*“Theorizing Social Movements”*, pp. 547–569).',
       simpleIntro:
         'People complain about unfair prices or broken roads every day, yet only sometimes do complaints turn into an organized movement that reshapes a country. What makes the difference? This unit introduces the core building blocks of social movement theory. We learn how shared symbols, informal networks, and clear opponents turn individuals into a collective actor (della Porta & Diani), how movements fight over who gets to steer society’s future—what Alain Touraine calls historicity—and how scholars weigh grievances, resources, political openings, and persuasive framing.',
+      simpleIntroHi:
+        'लोग महँगाई या टूटी सड़कों की शिकायत तो रोज़ करते हैं, लेकिन कभी-कभी ही वे शिकायतें एक बड़े आंदोलन में बदलती हैं जो पूरे देश की दिशा मोड़ देती है। फर्क किस चीज़ से पड़ता है? यह unit social movement theory की बुनियादी ईंटें समझाती है: della Porta और Diani दिखाते हैं कि कैसे साझे प्रतीक और अनौपचारिक नेटवर्क एक collective identity बनाते हैं; Alain Touraine बताते हैं कि असली आंदोलन समाज के भविष्य (historicity) पर कब्ज़े की लड़ाई है; और Moss व Snow समझाते हैं कि शिकायतें, संसाधन, राजनीतिक मौके और framing मिलकर आंदोलन कैसे खड़ा करते हैं।',
       readingGuides: [
         {
           citation: 'Touraine, A. (1985) — An Introduction to the Study of Social Movements',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'For Alain Touraine, a true social movement is not just a protest for slightly better wages—it is a struggle over what kind of society we want to build. Every real movement combines three pieces: who we are (identity), who resists us (opposition), and the shared future we are fighting over (totality).',
           deepInsight:
             'Touraine’s actionalist sociology defines social movements via the Identity–Opposition–Totality triad, distinguishing genuine struggles over historicity (society’s self-production) from mere institutional crisis behavior or defensive pressure groups.',
+          simpleTakeawayHi:
+            'Alain Touraine के लिए असली social movement बस थोड़ी ज़्यादा तनख्वाह के लिए किया गया विरोध नहीं है—वह इस बात की लड़ाई है कि हम कैसा समाज बनाना चाहते हैं। हर सच्चे आंदोलन में तीन हिस्से होते हैं: हम कौन हैं (identity), हमारा विरोध किससे है (opposition), और वह साझा भविष्य जिसके लिए लड़ाई हो रही है (totality)।',
+          deepInsightHi:
+            'Touraine की actionalist sociology movements को Identity–Opposition–Totality की तिकड़ी से परिभाषित करती है। वे historicity (समाज के खुद को गढ़ने की क्षमता) की बड़ी लड़ाइयों को साधारण संस्थागत दबाव समूहों या संकट की प्रतिक्रियाओं से साफ अलग करते हैं।',
         },
         {
           citation: 'della Porta, D., & Diani, M. (2006) — Social Movements: An Introduction (Ch. 1)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'A social movement is not a single club with a membership card, nor is it a random one-day riot. The authors show it is a living web of people and groups bound by a shared identity, engaged in ongoing conflict over cultural or political change, using protest and solidarity to make their voice heard.',
           deepInsight:
             'della Porta and Diani synthesize European New Social Movement theory and American mobilization models, establishing three analytical criteria: dense informal networks, shared collective identity, and conflictual collective action.',
+          simpleTakeawayHi:
+            'एक social movement न तो membership card वाला कोई एक क्लब होता है और न ही एक दिन का अचानक भड़का दंगा। della Porta और Diani समझाते हैं कि यह अलग-अलग लोगों और समूहों का एक जीता-जागता नेटवर्क है जो साझी पहचान के साथ सांस्कृतिक या राजनीतिक बदलाव के लिए लगातार संघर्ष करता है।',
+          deepInsightHi:
+            'della Porta और Diani यूरोपीय New Social Movement theory और अमेरिकी mobilization models को जोड़कर आंदोलन की तीन कसौटियाँ तय करते हैं: गहरे अनौपचारिक नेटवर्क, साझी collective identity और संघर्षपूर्ण सामूहिक कार्रवाई।',
         },
         {
           citation: 'Moss, D. M., & Snow, D. A. (2016) — Theorizing Social Movements',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'Why do movements catch fire in one moment and fizzle out in another? Moss and Snow walk us through four major toolkits: sudden social strain, gathering money and organization (resource mobilization), spotting cracks in government power (political opportunity), and framing the story so ordinary people care.',
           deepInsight:
             'Moss and Snow map the paradigm shifts from classical collective-behavior strain theories to resource mobilization, political process models, and discursive framing theory, showing how structure and meaning-making interact.',
+          simpleTakeawayHi:
+            'आखिर आंदोलन किसी एक खास वक्त पर ही आग क्यों पकड़ते हैं और दूसरे वक्त बुझ क्यों जाते हैं? Moss और Snow इसके चार बड़े तरीके समझाते हैं: अचानक आया सामाजिक तनाव (strain), पैसा और संगठन जुटाना (resource mobilization), सत्ता में दरार देखना (political opportunity), और बात को ऐसे पेश करना कि आम लोग उससे जुड़ सकें (framing)।',
+          deepInsightHi:
+            'Moss और Snow दिखाते हैं कि कैसे सिद्धांत पुराने collective-behavior तनाव मॉडलों से आगे बढ़कर resource mobilization, political process और discursive framing तक पहुँचे—जहाँ संरचना और अर्थ-निर्माण एक साथ काम करते हैं।',
         },
       ],
       concepts: [
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Defining Social Movements: Conflictual Networks & Collective Identity (della Porta & Diani 2006)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'della Porta और Diani साफ करते हैं कि social movement न तो किसी राजनीतिक पार्टी या NGO जैसा एक बंधा-बंधाया क्लब है और न ही सड़क पर अचानक हुई कोई एक रात की झड़प। इसे आप जमीनी स्तर की पूरी लीग की तरह समझिए जहाँ अलग-अलग समूह बिना किसी एक बॉस के भी साझी पहचान और साझे विरोध के लिए जुड़े रहते हैं।',
+          simpleDeepHi:
+            'इनके मुताबिक असली social movement के तीन स्तंभ हैं: किसी स्पष्ट विरोधी (राज्य, कॉरपोरेट या पितृसत्ता) के खिलाफ conflictual action, औपचारिक सीमाओं से परे फैले dense informal networks, और एक मज़बूत shared collective identity जो हर सदस्य को ’हम’ का एहसास देती है।',
           layer1_whatIsIt:
             'In Chapter 1 of *Social Movements: An Introduction* (`2006, pp. 1–32`), **Donatella della Porta and Mario Diani** clarify that a **social movement** is neither a single bureaucratic organization (like a political party or NGO) nor a spontaneous angry mob (like a food riot). Instead, it is a distinct **social process** defined by three essential pillars: **(1) conflictual relations with clearly identified opponents**, **(2) dense informal networks** linking diverse individuals and groups, and **(3) a shared collective identity** that outlasts single protest events.',
           layer2_whyItMattersAndAnalogy:
@@ -107,6 +127,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Alain Touraine (1985): Historicity, Actionalism & the Identity–Opposition–Totality Triad',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'फ्रांसीसी समाजशास्त्री Alain Touraine एक ज़्यादा दार्शनिक परिभाषा देते हैं: कैंटीन के समोसे सस्ते कराने की मांग एक साधारण मोलभाव है, लेकिन यूनिवर्सिटी में किस तरह का ज्ञान पढ़ाया जाएगा और समाज कैसे चलेगा—यह लड़ाई historicity पर नियंत्रण की है। यही असली social movement होता है।',
+          simpleDeepHi:
+            'Touraine की Actionalism पद्धति structural functionalism और आर्थिक नियतिवाद दोनों को नकारती है। वे आंदोलन को Identity (हम कौन हैं), Opposition (दुश्मन कौन है) और Totality (किस केंद्रीय सांस्कृतिक/ऐतिहासिक मॉडल के लिए संघर्ष हो रहा है) के त्रिकोण से जांचते हैं।',
           layer1_whatIsIt:
             'In *“An Introduction to the Study of Social Movements”* (`Social Research, 1985, pp. 749–787`), French sociologist **Alain Touraine** offers a fiercely philosophical definition: a **social movement** is not just complaining about wages or lobbying parliament—it is **organized collective conflict between social adversaries over the control of *historicity***, meaning the core cultural models, knowledge systems, investment patterns, and ethical norms through which a society actively produces itself.',
           layer2_whyItMattersAndAnalogy:
@@ -124,6 +148,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Theorizing Social Movements: Strain, Resource Mobilization, Political Process & Framing (Moss & Snow 2016)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'गरीबी और अन्याय तो हर जगह हर दिन होता है, फिर भी आंदोलन कुछ खास समय पर ही क्यों फूटते हैं? सूखी लकड़ियाँ जंगल में हमेशा पड़ी होती हैं, लेकिन आग लगाने के लिए चिंगारी और हवा चाहिए। Moss और Snow बताते हैं कि यह काम संसाधन, राजनीतिक मौके और सही framing करते हैं।',
+          simpleDeepHi:
+            'Moss और Snow चार सैद्धांतिक चरणों को जोड़ते हैं: शुरुआती Strain theories से Resource Mobilization Theory (RMT) तक, फिर राज्य के खुलेपन को देखने वाले Political Opportunity Structure (POS) और अंत में Framing (Diagnostic, Prognostic, Motivational) व Multi-Institutional Politics तक।',
           layer1_whatIsIt:
             'In *“Theorizing Social Movements”* (`2016, pp. 547–569`), **Dana M. Moss and David A. Snow** synthesize over half a century of theoretical evolution showing how scholars explain **why and how movements emerge, sustain mobilization, and transform institutions**—tracing the shift from **Classical Strain/Breakdown theories** to **Resource Mobilization (`RMT`)**, **Political Process/Opportunity (`POS`)**, **Framing & Collective Identity**, and **Multi-Institutional Politics**.',
           layer2_whyItMattersAndAnalogy:
@@ -224,6 +252,8 @@ const suite: CourseStudySuite = {
         'Examines Marxian philosophy of praxis, socialism, Gramscian cultural-political theory, Post-Marxism, Mao’s Cultural Revolution, and Indian Maoism’s postcolonial legacy through **Gavin Kitching (1988)** (*Karl Marx and the Philosophy of Praxis*, pp. 7–35; syllabus prints “Gavia, Kitching”), **Sunalini Kumar** (*“Socialism”*, pp. 245–257), **Antonio Gramsci** (Hegemony & Passive Revolution), **Post-Marxism**, and **Sanjay Seth (2006)** (*“From Maoism to postcolonialism? The Indian ‘Sixties’, and beyond”*, pp. 589–605).',
       simpleIntro:
         'Why do unfair economic systems often survive without constant police violence, and how do workers or peasants start believing they can change history? This unit explores Marxist approaches to social movements. Starting with Marx’s philosophy of praxis—the idea that we understand the world by actively changing it—we examine how Antonio Gramsci explained cultural hegemony (winning consent through everyday common sense). Finally, we see how Maoist and New Left ideas traveled to India’s 1960s Naxalbari uprising and sparked postcolonial debates about peasants, revolution, and democracy.',
+      simpleIntroHi:
+        'अन्यायपूर्ण आर्थिक व्यवस्थाएँ बिना हर वक्त पुलिस की गोली चलाए भी दशकों तक कैसे टिकी रहती हैं, और मजदूर-किसान कब यह भरोसा करने लगते हैं कि वे इतिहास बदल सकते हैं? यह unit social movements के Marxist नज़रिए को समझाती है। हम Marx के philosophy of praxis (दुनिया को बदलते हुए उसे समझना) और Sunalini Kumar के socialism के नैतिक विचारों से शुरू करते हैं, फिर Antonio Gramsci की cultural hegemony को समझते हैं, और आखिर में Sanjay Seth के ज़रिए देखते हैं कि कैसे Maoism और 1960 के दशक के Naxalbari आंदोलन ने भारतीय चिंतन और postcolonial theory को जन्म दिया।',
       readingGuides: [
         {
           citation: 'Kitching, G. (1988) — Karl Marx and the Philosophy of Praxis (pp. 7–35)',
@@ -231,6 +261,10 @@ const suite: CourseStudySuite = {
             'Many people think Marx saw humans as helpless puppets pushed around by economics. Kitching shows the opposite: Marx’s philosophy of praxis argues that human beings reshape both nature and themselves through conscious, collective labor—so changing society starts with understanding what our own work makes possible.',
           deepInsight:
             'Kitching reconstructs Marx’s early praxis philosophy against rigid economic determinism, demonstrating how human productive agency bridges material constraints and transformative political consciousness.',
+          simpleTakeawayHi:
+            'बहुत से लोग सोचते हैं कि Marx ने इंसानों को अर्थव्यवस्था के हाथों की बेबस कठपुतली माना था। Gavin Kitching इसके उलट दिखाते हैं कि Marx का philosophy of praxis कहता है कि इंसान अपने सचेत और सामूहिक श्रम से प्रकृति और खुद को दोनों को बदलते हैं—इसलिए समाज बदलना हमारे अपने काम की संभावनाओं को समझने से शुरू होता है।',
+          deepInsightHi:
+            'Kitching कठोर आर्थिक नियतिवाद के खिलाफ Marx के शुरुआती praxis दर्शन को उभारते हैं। वे दिखाते हैं कि मानवीय उत्पादक क्षमता (productive agency) भौतिक सीमाओं और क्रांतिकारी राजनीतिक चेतना के बीच पुल बनाती है।',
         },
         {
           citation: 'Kumar, S. — Socialism (in Bhargava, Political Theory)',
@@ -238,6 +272,10 @@ const suite: CourseStudySuite = {
             'What exactly does socialism stand for beyond government ownership? Sunalini Kumar introduces socialism’s core moral vision—cooperation over cutthroat competition, dignity of labor, and substantive equality—while tracing how socialist movements adapted across revolutionary and democratic paths.',
           deepInsight:
             'Kumar unpacks the normative foundations of socialist theory—alienation, exploitation, and democratic self-determination—distinguishing utopian, scientific-Marxist, and democratic-socialist strategies.',
+          simpleTakeawayHi:
+            'सिर्फ सरकारी मालिकाने के अलावा socialism का असली अर्थ क्या है? Sunalini Kumar बताती हैं कि socialism का मूल नैतिक सपना गलाकाट मुकाबले के बजाय सहयोग, श्रम के सम्मान और सच्ची बराबरी (substantive equality) है—और यह दिखाती हैं कि क्रांतिकारी और लोकतांत्रिक रास्तों से यह आंदोलन कैसे बदला।',
+          deepInsightHi:
+            'Kumar socialist theory की नैतिक बुनियाद—alienation, exploitation और लोकतांत्रिक आत्म-निर्णय—को स्पष्ट करती हैं। वे utopian, scientific-Marxist और democratic-socialist रणनीतियों के बीच के फर्क को भी सामने रखती हैं।',
         },
         {
           citation: 'Seth, S. (2006) — From Maoism to Postcolonialism? The Indian ‘Sixties’',
@@ -245,6 +283,10 @@ const suite: CourseStudySuite = {
             'In the late 1960s, young Indian students and rural peasants launched the Naxalbari movement, convinced that standard European Marxism did not fit India’s countryside. Seth traces how this turbulent moment reshaped Indian intellectual life and paved the way for postcolonial theory.',
           deepInsight:
             'Seth links the intellectual radicalism of the Indian Sixties and Maoist peasant-centered praxis to the emergence of Subaltern Studies and postcolonial critique, showing how local realities challenged Eurocentric revolutionary categories.',
+          simpleTakeawayHi:
+            '1960 के दशक के अंत में भारतीय छात्रों और गांव के किसानों ने Naxalbari आंदोलन शुरू किया क्योंकि उन्हें लगा कि यूरोपीय मार्क्सवाद की किताबें भारत के गांवों पर सीधी लागू नहीं होतीं। Sanjay Seth बताते हैं कि कैसे इस उथल-पुथल भरे दौर ने भारतीय बौद्धिक दुनिया को हिला दिया और postcolonial theory का रास्ता खोला।',
+          deepInsightHi:
+            'Seth 1960 के दशक के भारतीय radicalism और Maoist किसान-केंद्रित राजनीति को Subaltern Studies और postcolonial critique के उदय से जोड़ते हैं। वे दिखाते हैं कि कैसे स्थानीय हकीकतों ने Eurocentric क्रांतिकारी श्रेणियों को चुनौती दी।',
         },
       ],
       concepts: [
@@ -252,6 +294,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Marx’s Philosophy of Praxis, Historical Materialism & Normative Socialism (Kitching 1988; Kumar)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Gavin Kitching समझाते हैं कि Marx ने दोनों अधूरे विचारों को ठुकराया—न तो दुनिया सिर्फ दिमाग के ख्यालों से बनती है (idealism) और न ही इंसान पत्थर की तरह बस भौतिक धक्कों से लुढ़कते हैं (mechanical materialism)। असल चीज़ है praxis: दुनिया को समझते हुए उसे अपने श्रम से सक्रिय रूप से बदलना।',
+          simpleDeepHi:
+            'Marx की ’Theses on Feuerbach’ (खासकर Thesis 11) से जुड़ते हुए Kitching दिखाते हैं कि ज्ञान और कर्म अलग नहीं हैं। इसके साथ Sunalini Kumar जुड़ती हैं जो बताती हैं कि socialism सिर्फ आर्थिक फॉर्मूला नहीं, बल्कि substantive equality, सहयोग और सामुदायिक गरिमा का नैतिक लक्ष्य है।',
           layer1_whatIsIt:
             'In *Karl Marx and the Philosophy of Praxis* (`1988, pp. 7–35`), **Gavin Kitching** shows that Marx’s revolution in philosophy begins by rejecting *both* Hegelian idealism (“pure ideas create reality”) *and* passive mechanical materialism (“humans are inert billiard balls pushed by matter”). Through **praxis**—conscious, sensuous, practical-critical human labor—human beings reshape the material world and simultaneously transform their own consciousness, social relations, and needs. Complementing this, **Sunalini Kumar** (*“Socialism”*, pp. 245–257) identifies socialism’s core normative commitments: **substantive equality**, **community/solidarity**, **cooperation over market competition**, and democratic control of production.',
           layer2_whyItMattersAndAnalogy:
@@ -269,6 +315,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Antonio Gramsci: Hegemony, War of Position, Organic Intellectuals & Passive Revolution',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'आर्थिक मंदी के बाद भी पश्चिमी देशों के मजदूरों ने क्रांति क्यों नहीं की? इटली के दार्शनिक Antonio Gramsci ने जवाब दिया कि आधुनिक राज्य सिर्फ पुलिस और फौज (Political Society) से नहीं चलता, बल्कि स्कूल, अखबार, धर्म और परिवार (Civil Society) के ज़रिए लोगों के common sense को जीतकर राज करता है।',
+          simpleDeepHi:
+            'Gramsci का Integral State बल (coercion) और सहमति (consent) का मेल है। जहाँ कमजोर समाज में सीधा हमला (War of Maneuver) चल सकता है, वहीं आधुनिक लोकतंत्र में organic intellectuals को धीरे-धीरे सांस्कृतिक counter-hegemony बनाने की लंबी लड़ाई (War of Position) लड़नी होती है, ताकि सत्ता सुधार के नाम पर आंदोलन को निगल (Passive Revolution) न ले।',
           layer1_whatIsIt:
             'Why did Western European workers refrain from socialist revolution even during catastrophic capitalist depressions? Italian Marxist philosopher **Antonio Gramsci** answered in his *Prison Notebooks* by expanding the state beyond police and army (**Political Society / coercion**) to include schools, churches, newspapers, family, and trade unions (**Civil Society / consent**). Dominant classes rule primarily through **Hegemony (*egemonia*)**—intellectual and moral leadership persuading subaltern classes to accept their own subordination as “common sense”—and neutralize crises from above through **Passive Revolution**.',
           layer2_whyItMattersAndAnalogy:
@@ -286,6 +336,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'From Post-Marxism & Mao’s Cultural Revolution to Indian Naxalbari & Postcolonialism (Seth 2006)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '20वीं सदी में मार्क्सवाद के भीतर तीन बड़े मोड़ आए: Post-Marxism (Laclau और Mouffe), Mao की Cultural Revolution, और भारत का 1967 का Naxalbari आंदोलन। कलकत्ता के पढ़े-लिखे नौजवान शहर छोड़कर गांवों की ओर इसलिए गए क्योंकि उन्हें लगा कि यूरोपीय किताबों की जगह भारत के किसानों की हकीकत से क्रांति शुरू होगी।',
+          simpleDeepHi:
+            'Laclau-Mouffe ने आर्थिक वर्ग की जगह contingent discursive articulation और radical democracy पर जोर दिया, जबकि Mao ने क्रांति के बाद भी संस्कृति (superstructure) में संघर्ष जारी रखने की बात कही। Sanjay Seth दिखाते हैं कि Naxalbari के संकट और अनुभव से ही बाद में भारत में Subaltern Studies और postcolonial critique का जन्म हुआ।',
           layer1_whatIsIt:
             'This cluster captures three pivotal ruptures within 20th-century Marxism explicitly listed in Unit 2: **(1) Post-Marxism** (associated with Ernesto Laclau & Chantal Mouffe), which abandons economic determinism and a single pre-ordained proletariat to view politics as **contingent discursive articulation** across plural struggles (*radical democracy*); **(2) Mao Zedong’s Cultural Revolution**, which argued **class struggle continues *under* socialism** inside party bureaucracy and cultural ideology (*politics in command*); and **(3) Sanjay Seth (2006)** (*“From Maoism to postcolonialism? The Indian ‘Sixties’, and beyond”*, pp. 589–605), tracing how **Naxalbari Indian Maoism** defied orthodox Indian communism yet out of its crisis birthed **Subaltern Studies and postcolonial critique**.',
           layer2_whyItMattersAndAnalogy:
@@ -386,6 +440,8 @@ const suite: CourseStudySuite = {
         'Unit 3 (6 Weeks, 18 hrs) interrogates patriarchy, sexuality, feminist theories, Indian women’s struggles, and the anti-caste/Ambedkarite revolution via **V. Geetha (2007)** (*Patriarchy*, pp. 4–29), **Nivedita Menon** (*“Gender”*, pp. 225–233), **Susie Tharu & Tejaswini Niranjana (1994)** (*“Problems for a Contemporary Theory of Gender”*), **Maithreyi Krishnaraj (2012)** (*“The Women’s Movements in India: A Hundred-Year History”*, pp. 325–333), **Manoranjan Mohanty (2004)** (*Class, Caste, Gender*, pp. 106–130), **Gail Omvedt (1994)** (*“Ambedkarism”*, pp. 107–163), **B. R. Ambedkar** (*Annihilation of Caste*, 1979 pp. 25–96 & *The Buddha and His Dhamma*, 1992 pp. 272–388), **Anand Teltumbde** (*“Theorising Dalit Movement”*), and **S. M. Michael (1999)** (*“Dalit Vision of a Just Society in India”*, pp. 99–117).',
       simpleIntro:
         'If you ask whether someone is oppressed solely as a worker, you miss half the picture—because power works differently across gender, caste, and class all at once. This unit explores India’s intertwined women’s and anti-caste movements. We examine how patriarchy and gender norms are built and challenged, why Indian feminists had to confront caste blind spots inside their own movement, and how Ambedkar’s anti-caste philosophy and later Dalit theorists exposed why equality in India demands uprooting both Brahminical caste hierarchy and gender domination together.',
+      simpleIntroHi:
+        'अगर कोई सिर्फ यह पूछे कि कोई व्यक्ति मजदूर के तौर पर कैसे दबाया जा रहा है, तो आधी तस्वीर छूट जाती है—क्योंकि भारत में सत्ता एक साथ gender, caste और class के रास्ते काम करती है। यह unit भारत के women’s और anti-caste आंदोलनों की आपसी बुनावट को खोलती है। इसमें हम V. Geetha और Nivedita Menon के साथ patriarchy व gender को समझते हैं, Maithreyi Krishnaraj और Tharu–Niranjana के ज़रिए नारीवादी आंदोलन की जातिगत खामियों को देखते हैं, और Ambedkar, Gail Omvedt, Manoranjan Mohanty, Anand Teltumbde व S. M. Michael के ज़रिए दलित मुक्ति के सिद्धांत पढ़ते हैं।',
       readingGuides: [
         {
           citation: 'Geetha, V. (2007) — Patriarchy (pp. 4–29)',
@@ -393,6 +449,10 @@ const suite: CourseStudySuite = {
             'Patriarchy is not just individual men being rude—it is an everyday system of family rules, property rights, and social expectations that treats men’s authority as normal. Geetha explains clearly how patriarchy operates in Indian households and why challenging it means rethinking power, care, and respect.',
           deepInsight:
             'Geetha theorizes patriarchy as an adaptive historical structure intertwined with caste and labor regimes, tracing how control over women’s sexuality and mobility reproduces broader social hierarchies.',
+          simpleTakeawayHi:
+            'Patriarchy का मतलब सिर्फ कुछ पुरुषों का बदतमीज़ी से पेश आना नहीं है—यह परिवार के नियमों, संपत्ति के हक और रोज़मर्रा की उम्मीदों की एक पूरी व्यवस्था है जो मर्दों की सत्ता को सामान्य मान लेती है। V. Geetha साफ बताती हैं कि भारत के घरों में यह व्यवस्था कैसे काम करती है और इसे बदलने का मतलब देखभाल व सम्मान को नए सिरे से सोचना है।',
+          deepInsightHi:
+            'Geetha patriarchy को एक बदलती हुई ऐतिहासिक संरचना के रूप में देखती हैं जो जाति और श्रम व्यवस्थाओं से जुड़ी हुई है। वे दिखाती हैं कि महिलाओं की sexuality और आवाजाही पर नियंत्रण से ही बड़ी सामाजिक ऊँच-नीच टिकी रहती है।',
         },
         {
           citation: 'Menon, N. — Gender (in Bhargava, Political Theory)',
@@ -400,6 +460,10 @@ const suite: CourseStudySuite = {
             'Society often acts as if pink toys, housework, or emotional restraint are naturally coded into biological sex. Nivedita Menon draws a sharp line between physical sex and socially learned gender, showing how feminist movements question taken-for-granted norms about bodies, desire, and citizenship.',
           deepInsight:
             'Menon deconstructs the sex/gender binary through poststructuralist and South Asian feminist lenses, demonstrating how legal and state categories often stabilize heteronormative gender hierarchies even while claiming neutrality.',
+          simpleTakeawayHi:
+            'समाज अक्सर ऐसे दिखाता है मानो गुलाबी रंग, घर का काम या भावुक न होना हमारे शरीर के जन्म से जुड़ा हो। Nivedita Menon जैविक sex और समाज से सीखे गए gender के बीच साफ लकीर खींचती हैं और दिखाती हैं कि feminist आंदोलनों ने शरीर, इच्छा और नागरिकता की तय मान्यताओं को कैसे चुनौती दी।',
+          deepInsightHi:
+            'Menon poststructuralist और दक्षिण एशियाई feminist नज़रिए से sex/gender बाइनरी को तोड़ती हैं। वे दिखाती हैं कि कानून और राज्य की श्रेणियाँ खुद को तटस्थ बताते हुए भी अक्सर heteronormative gender व्यवस्था को पक्का करती हैं।',
         },
         {
           citation: 'Tharu, S., & Niranjana, T. (1994) — Problems for a Contemporary Theory of Gender',
@@ -407,6 +471,10 @@ const suite: CourseStudySuite = {
             'During the 1990s caste-reservation protests, upper-caste women sometimes marched claiming to speak for all citizens, overlooking Dalit women’s struggles. Tharu and Niranjana argue that feminist theory cannot ignore caste and community—otherwise, talking about universal womanhood quietly centers privileged women.',
           deepInsight:
             'Analyzing the post-Mandal conjuncture and Hindutva mobilization, Tharu and Niranjana expose the savarna-liberal assumptions of earlier Indian feminism, calling for an intersectional politics of gender, caste, and hegemony.',
+          simpleTakeawayHi:
+            '1990 के मंडल आरक्षण विरोधी प्रदर्शनों के दौरान कई सवर्ण महिलाएँ यह मानकर सड़कों पर उतरीं कि वे ’सभी नागरिकों’ की आवाज़ हैं, जबकि दलित महिलाओं के संघर्ष को अनदेखा कर दिया गया। Tharu और Niranjana कहती हैं कि अगर feminist theory जाति और समुदाय को छोड़ दे, तो ’एक जैसी नारी’ की बात चुपचाप विशेषाधिकार प्राप्त महिलाओं को ही केंद्र में रख देती है।',
+          deepInsightHi:
+            'Mandal-परवर्ती दौर और Hindutva लामबंदी का विश्लेषण करते हुए Tharu और Niranjana शुरुआती भारतीय नारीवाद की savarna-liberal सीमाओं को उजागर करती हैं। वे gender, caste और hegemony की एक intersectional राजनीति की मांग करती हैं।',
         },
         {
           citation: 'Krishnaraj, M. (2012) — The Women’s Movements in India: A Hundred-Year History',
@@ -414,6 +482,10 @@ const suite: CourseStudySuite = {
             'From nineteenth-century fights for girls’ schools and widow remarriage to modern campaigns against dowry, workplace harassment, and violence, Indian women have organized for over a century. Krishnaraj maps this long journey, highlighting both inspiring victories and ongoing tensions across class and caste.',
           deepInsight:
             'Krishnaraj periodizes a century of Indian feminist mobilization—from nationalist social reform to autonomous post-1970s movements—evaluating shifting alliances with the state, NGOization, and class-caste fissures.',
+          simpleTakeawayHi:
+            '19वीं सदी में लड़कियों के स्कूल और विधवा पुनर्विवाह की लड़ाइयों से लेकर दहेज, कामकाजी जगह पर उत्पीड़न और हिंसा के खिलाफ आधुनिक अभियानों तक, भारतीय महिलाओं ने सौ साल से ज़्यादा संघर्ष किया है। Maithreyi Krishnaraj इस लंबी यात्रा की बड़ी जीतों और class-caste से जुड़े भीतरी तनावों का पूरा नक्शा खींचती हैं।',
+          deepInsightHi:
+            'Krishnaraj भारतीय नारीवादी आंदोलन के सौ वर्षों को सुधारवादी दौर से लेकर 1970 के बाद के स्वायत्त आंदोलनों तक बाँटती हैं। वे राज्य के साथ बदलते रिश्तों, NGOization और वर्ग-जाति की दरारों का मूल्यांकन करती हैं।',
         },
         {
           citation: 'Omvedt, G. (1994) — Ambedkarism (in Dalits and the Democratic Revolution)',
@@ -421,6 +493,10 @@ const suite: CourseStudySuite = {
             'How did B. R. Ambedkar turn scattered local protests into a powerful nationwide philosophy of democracy? Gail Omvedt traces how Ambedkarism combined modern rights, sharp economic critique, and anti-caste resistance to envision a truly equal India from the ground up.',
           deepInsight:
             'Omvedt situates Ambedkarism as an autonomous democratic-revolutionary ideology alongside and in critical tension with Marxism and Gandhian nationalism, emphasizing its synthesis of socio-religious and structural-economic critique.',
+          simpleTakeawayHi:
+            'B. R. Ambedkar ने बिखरे हुए स्थानीय विरोधों को देश भर के लोकतंत्र का एक शक्तिशाली दर्शन कैसे बनाया? Gail Omvedt बताती हैं कि कैसे Ambedkarism ने आधुनिक अधिकारों, तीखी आर्थिक आलोचना और जाति-विरोधी संघर्ष को जोड़कर नीचे से एक सच्चे बराबरी वाले भारत का सपना गढ़ा।',
+          deepInsightHi:
+            'Omvedt Ambedkarism को Marxism और गांधीवादी राष्ट्रवाद के समानांतर और उनसे आलोचनात्मक संवाद करने वाली एक स्वतंत्र लोकतांत्रिक-क्रांतिकारी विचारधारा के रूप में रखती हैं, जो सामाजिक-धार्मिक और संरचनात्मक-आर्थिक आलोचना को जोड़ती है।',
         },
         {
           citation: 'Mohanty, M. (2004) — Dimensions of Power and Social Transformation',
@@ -428,6 +504,10 @@ const suite: CourseStudySuite = {
             'Looking at class without caste, or gender without class, is like trying to see a three-dimensional room through a keyhole. Manoranjan Mohanty argues that Indian movements only gain real transformative power when they trace how class, caste, and gender reinforce one another.',
           deepInsight:
             'Mohanty develops an integrative framework of creative theory and intersectional power, critiquing single-axis analyses in Indian political science and mapping multi-layered structural oppression.',
+          simpleTakeawayHi:
+            'जाति को छोड़कर सिर्फ class देखना या class को छोड़कर सिर्फ gender देखना किसी बड़े कमरे को छोटे छेद से देखने जैसा है। Manoranjan Mohanty तर्क देते हैं कि भारतीय सामाजिक आंदोलनों को असली बदलाव की ताकत तभी मिलती है जब वे यह समझें कि class, caste और gender कैसे एक-दूसरे को मज़बूत करते हैं।',
+          deepInsightHi:
+            'Mohanty रचनात्मक सिद्धांत (creative theory) और intersectional power का एक समग्र ढाँचा बनाते हैं। वे भारतीय राजनीति विज्ञान के एक-आयामी (single-axis) विश्लेषणों की आलोचना करते हुए बहु-स्तरीय संरचनात्मक दमन का नक्शा पेश करते हैं।',
         },
         {
           citation: 'Ambedkar, B. R. (1979) — Annihilation of Caste (Vol. 1, pp. 25–96)',
@@ -435,6 +515,10 @@ const suite: CourseStudySuite = {
             'Why can’t India build real unity or social fairness while caste remains intact? Ambedkar argues that caste destroys public fellow-feeling, traps talent, and blocks reform; therefore, genuine social movement work must question the religious rules that treat inequality as sacred.',
           deepInsight:
             'Within social movement philosophy, Annihilation of Caste serves as a foundational manifesto separating political decolonization from social democratization and exposing endogamy as the engine of graded inequality.',
+          simpleTakeawayHi:
+            'जब तक जाति बची हुई है, तब तक भारत असली एकता या सामाजिक न्याय क्यों नहीं बना सकता? Ambedkar कहते हैं कि जाति भाईचारे को खत्म करती है, प्रतिभा को जकड़ती है और सुधारों को रोकती है—इसलिए सच्चे सामाजिक आंदोलन को उन धार्मिक नियमों पर सवाल उठाना होगा जो गैर-बराबरी को पवित्र मानते हैं।',
+          deepInsightHi:
+            'सामाजिक आंदोलनों के दर्शन में ’Annihilation of Caste’ एक बुनियादी घोषणापत्र है जो राजनीतिक आज़ादी को सामाजिक लोकतंत्रीकरण से अलग करता है और endogamy को graded inequality के इंजन के रूप में उजागर करता है।',
         },
         {
           citation: 'Ambedkar, B. R. (1992) — The Buddha and His Dhamma (Vol. 11, pp. 272–388)',
@@ -442,6 +526,10 @@ const suite: CourseStudySuite = {
             'Ambedkar believed destroying an unjust system is only half the job—you also need a fresh moral compass to live by afterward. Here he presents Dhamma (ethical living rooted in compassion, equality, and reason) as the constructive foundation for a free society.',
           deepInsight:
             'Ambedkar’s re-reading of Buddhist Dhamma supplies the normative-cultural reconstruction complementing structural anti-caste struggle, replacing sacred hierarchy with civic maitrī (fraternity) and rational ethics.',
+          simpleTakeawayHi:
+            'Ambedkar का मानना था कि किसी अन्यायपूर्ण व्यवस्था को गिराना आधा ही काम है—उसके बाद जीने के लिए एक नया नैतिक दिशा-सूचक भी चाहिए। यहाँ वे करुणा, बराबरी और तर्क पर टिके Dhamma को एक आज़ाद समाज की रचनात्मक बुनियाद के रूप में पेश करते हैं।',
+          deepInsightHi:
+            'Ambedkar द्वारा बौद्ध Dhamma की नई व्याख्या संरचनात्मक जाति-विरोधी संघर्ष का सांस्कृतिक-नैतिक पूरक बनती है, जो पवित्र ऊँच-नीच की जगह नागरिक maitrī (भाईचारा) और तार्किक नैतिकता रखती है।',
         },
         {
           citation: 'Teltumbde, A. — Theorising Dalit Movement: A Viewpoint',
@@ -449,6 +537,10 @@ const suite: CourseStudySuite = {
             'Has the post-Ambedkar Dalit movement stayed united around its core goals, or has it sometimes split into narrow vote-bank politics? Anand Teltumbde offers a frank, critical inside assessment, urging anti-caste movements to reconnect grassroots struggles with broader economic and political justice.',
           deepInsight:
             'Teltumbde delivers a materialist critique of post-Ambedkar Dalit politics, warning against identity fragmentation, co-optation by neoliberal electoralism, and detachment from class-caste structural transformation.',
+          simpleTakeawayHi:
+            'क्या Ambedkar के बाद का दलित आंदोलन अपने असली लक्ष्यों पर एकजुट रहा है, या कभी-कभी संकीर्ण वोट-बैंक की राजनीति में बँट गया है? Anand Teltumbde एक बेबाक अंदरूनी आलोचना रखते हैं और जमीनी संघर्षों को फिर से बड़े आर्थिक व राजनीतिक न्याय से जोड़ने की अपील करते हैं।',
+          deepInsightHi:
+            'Teltumbde Ambedkar-परवर्ती दलित राजनीति की भौतिकवादी आलोचना करते हैं। वे पहचान के बिखराव, नव-उदारवादी चुनावी राजनीति द्वारा सहवरण (co-optation) और वर्ग-जाति संरचनात्मक बदलाव से कटने के खतरों से आगाह करते हैं।',
         },
         {
           citation: 'Michael, S. M. (1999) — Dalit Vision of a Just Society in India',
@@ -456,6 +548,10 @@ const suite: CourseStudySuite = {
             'Anti-caste thinkers do not just protest mistreatment—they imagine a better, fairer world for everyone. S. M. Michael outlines the positive Dalit vision of justice built on human dignity, equal access to resources, cultural respect, and shared community.',
           deepInsight:
             'Michael synthesizes historical and sociological currents in Dalit thought to articulate a constructive normative blueprint grounded in Phule-Ambedkarite egalitarianism, human rights, and cultural pluralism.',
+          simpleTakeawayHi:
+            'जाति-विरोधी विचारक सिर्फ बुरे बर्ताव का विरोध नहीं करते—वे हर किसी के लिए एक बेहतर, न्यायपूर्ण दुनिया की कल्पना भी करते हैं। S. M. Michael मानवीय गरिमा, संसाधनों तक बराबर पहुँच, सांस्कृतिक सम्मान और साझे समुदाय पर टिके दलित न्याय के सकारात्मक सपने की रूपरेखा देते हैं।',
+          deepInsightHi:
+            'Michael दलित चिंतन की ऐतिहासिक और समाजशास्त्रीय धाराओं को जोड़कर Phule-Ambedkarite बराबरी, मानवाधिकार और सांस्कृतिक बहुलता पर आधारित एक रचनात्मक आदर्श (normative blueprint) पेश करते हैं।',
         },
       ],
       concepts: [
@@ -463,6 +559,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Patriarchy, Sex/Gender, Sexuality & Feminist Currents (Geetha 2007; Menon)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'V. Geetha बताती हैं कि patriarchy का मतलब सिर्फ पुरुषों का व्यक्तिगत बुरा व्यवहार नहीं, बल्कि परिवार, संपत्ति के उत्तराधिकार, बिना पैसे के घरेलू काम और स्त्रियों की आज़ादी को काबू में रखने की एक गहरी व्यवस्था है—जो भारत में जाति से जुड़ी हुई है। Nivedita Menon इसमें जोड़ती हैं कि जन्म से मिलने वाला sex और समाज से गढ़ा गया gender दो अलग चीज़ें हैं।',
+          simpleDeepHi:
+            'Geetha दिखाती हैं कि विवाह और यौन नियंत्रण से ही जाति और पितृसत्ता दोनों जीवित रहती हैं। वहीं Menon कानूनी और सरकारी श्रेणियों पर सवाल उठाती हैं कि वे भी अक्सर heteronormativity को स्वाभाविक मान लेती हैं—जबकि Dalit Feminism यह साफ करता है कि एक सवर्ण महिला और एक दलित महिला का दमन एक जैसा नहीं होता।',
           layer1_whatIsIt:
             'In *Patriarchy* (`2007, pp. 4–29`), **V. Geetha** defines **patriarchy** not as individual male rudeness or biological destiny, but as a historically resilient **structural system organizing family, kinship, property, unpaid reproductive labor, and sexuality** to subordinate women—in India intricately fused with **caste**. Complementing this, **Nivedita Menon** (*“Gender”*, pp. 225–233) exposes how society constructs **gender** out of supposed natural **sex**, demonstrating across **Liberal, Socialist, Radical, and Dalit Feminisms** that even the binary division of bodies and normative heterosexuality are policed by power.',
           layer2_whyItMattersAndAnalogy:
@@ -480,6 +580,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Indian Women’s Movements & The Savarna-Feminist Blindspot (Krishnaraj 2012; Tharu & Niranjana 1994; Mohanty 2004)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Maithreyi Krishnaraj भारतीय महिला आंदोलन के सौ साल के इतिहास को तीन दौर में बांटती हैं—औपनिवेशिक सुधार, 1970 के बाद के स्वायत्त आंदोलन, और 1990 के बाद की intersectionality। लेकिन Susie Tharu और Tejaswini Niranjana उस ट्रेन के फर्स्ट-क्लास यात्रियों का उदाहरण देती हैं जो खुद को ’सब यात्रियों की आवाज़’ कहते हैं, पर थर्ड-क्लास के लिए आरक्षित सीट का विरोध करते हैं।',
+          simpleDeepHi:
+            '1990 के Mandal और Hindutva दौर ने दिखाया कि मुख्यधारा की नारीवादी भाषा अनजाने में ’सार्वभौमिक महिला’ के नाम पर सिर्फ सवर्ण महिला को देख रही थी। इसीलिए Manoranjan Mohanty ज़ोर देते हैं कि हमें Class, Caste और Gender—इन तीनों के आपसी गठजोड़ को एक साथ समझना होगा।',
           layer1_whatIsIt:
             '**Maithreyi Krishnaraj (2012)** (*“The Women’s Movements in India: A Hundred-Year History”*, pp. 325–333) traces three major waves of women’s collective mobilization across colonial reform, post-1970s autonomous campaigns, and post-1990s intersectionality. Yet in a landmark intervention, **Susie Tharu and Tejaswini Niranjana (1994)** (*“Problems for a Contemporary Theory of Gender”*) expose a profound crisis during the 1990s: mainstream Indian feminism repeatedly treated the **upper-caste, middle-class Hindu woman as the unmarked “universal Indian woman,”** collapsing when faced with **Mandal anti-reservation protests** and **Hindutva right-wing mobilization of women**! **Manoranjan Mohanty (2004)** (*Class, Caste, Gender*, pp. 106–130) resolves this impasse through an integrated **multi-dimensional theory of interlocking power**.',
           layer2_whyItMattersAndAnalogy:
@@ -497,6 +601,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Ambedkarism, Navayāna Buddhism & Post-Ambedkar Dalit Critique (Ambedkar 1979/1992; Omvedt 1994; Teltumbde; Michael 1999)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'अक्सर पूछा जाता है कि भारत के गरीब सवर्ण और गरीब दलित मजदूर सिर्फ वर्ग के नाम पर एक क्यों नहीं हो पाए? Ambedkar ’Annihilation of Caste’ में साफ कहते हैं कि जाति सिर्फ काम का बँटवारा नहीं, बल्कि श्रमिकों का जन्मजात बँटवारा और ’graded inequality’ है, जहाँ हर किसी के पास अपने से नीचे किसी को दबाने का दर्जा है।',
+          simpleDeepHi:
+            'Gail Omvedt Ambedkarism को एक स्वतंत्र लोकतांत्रिक क्रांति मानती हैं और S. M. Michael इसके न्यायपूर्ण समाज के सपने को रखते हैं, वहीं Ambedkar ’The Buddha and His Dhamma’ में Prajñā–Karuṇā–Samatā के ज़रिए सामाजिक endosmosis (मेलजोल) की नींव रखते हैं। दूसरी तरफ Anand Teltumbde चेताते हैं कि आज की दलित राजनीति चुनावी सौदेबाजी में फँसने के बजाय मूल आर्थिक-संरचनात्मक बदलाव पर लौटे।',
           layer1_whatIsIt:
             'Combining **B. R. Ambedkar’s** *Annihilation of Caste* (`1979, pp. 25–96`) and *The Buddha and His Dhamma* (`1992, pp. 272–388`) with **Gail Omvedt (1994)** (*“Ambedkarism”*, pp. 107–163), **S. M. Michael (1999)** (*“Dalit Vision of a Just Society”*, pp. 99–117), and **Anand Teltumbde** (*“Theorising Dalit Movement”*), this cluster presents the philosophical anatomy of the Indian anti-caste revolution. Ambedkar establishes that **caste is a sacredly sanctioned system of “graded inequality” and a “division of laborers”** immune to mere economic redistribution—requiring the destruction of *śāstra* authority, constitutional **Liberty–Equality–Fraternity (`Maitrī`)**, and reconstruction of society via rational social-ethical **Dhamma**.',
           layer2_whyItMattersAndAnalogy:
@@ -599,6 +707,8 @@ const suite: CourseStudySuite = {
         'Analyzes Indian ecological struggles, equitable development, and democratic citizenship through **Ashok Swain (1997)** (*“Democratic Consolidation? Environmental Movements in India”*, *Asian Survey*, 37(9), pp. 818–832) alongside the **Narmada Bachao Andolan (`NBA`)** and the **Anti-Nuclear / Kudankulam (`Kudamkulam`) Movement**.',
       simpleIntro:
         'When villagers hug trees in Chipko or fisherfolk protest mega-dams and nuclear plants, they are rarely arguing over abstract wilderness scenery—they are defending clean water, forests, and their very survival. This unit explores environmental movements in India. Drawing on Ashok Swain’s landmark study, we contrast rich-country post-materialist green activism with India’s livelihood environmentalism, seeing how grassroots ecological protests deepen democracy from below while raising urgent ethical questions about risky mega-projects like Narmada and Kudankulam.',
+      simpleIntroHi:
+        'जब पहाड़ों में गाँव के लोग चिपको आंदोलन में पेड़ों से लिपटते हैं या मछुआरे बड़े बांधों और परमाणु संयंत्रों का विरोध करते हैं, तो वे सिर्फ किसी सुंदर जंगल का नज़ारा बचाने के लिए नहीं लड़ रहे होते—वे अपने पीने के पानी, खेती और जीने के हक को बचा रहे होते हैं। यह unit भारत के पर्यावरण आंदोलनों को समझती है। Ashok Swain के अध्ययन से हम पश्चिमी देशों के शौकिया पर्यावरणवाद और भारत के ’livelihood environmentalism’ का फर्क देखते हैं, और समझते हैं कि Narmada Bachao Andolan तथा Kudankulam जैसे संघर्ष नीचे से लोकतंत्र को कैसे मज़बूत करते हैं।',
       readingGuides: [
         {
           citation: 'Swain, A. (1997) — Democratic Consolidation? Environmental Movements in India',
@@ -606,6 +716,10 @@ const suite: CourseStudySuite = {
             'In wealthier countries, green movements often focus on preserving parks or wildlife for leisure; in India, people march when a dam floods their farmland or a factory poisons their river. Swain shows how movements like Chipko and Narmada Bachao Andolan protect basic livelihoods while teaching citizens to hold governments accountable.',
           deepInsight:
             'Swain distinguishes livelihood-based Southern environmentalism from post-materialist Western green politics, demonstrating how grassroots ecological mobilization strengthens participatory democracy while exposing tensions between state-led mega-development and local rights.',
+          simpleTakeawayHi:
+            'अमीर देशों में हरित आंदोलन अक्सर छुट्टियाँ बिताने के लिए पार्क या जंगली जानवर बचाने पर ध्यान देते हैं, जबकि भारत में लोग तब सड़क पर उतरते हैं जब कोई बांध उनकी जमीन डुबो देता है या कोई कारखाना उनकी नदी ज़हरीली कर देता है। Ashok Swain दिखाते हैं कि Chipko और Narmada Bachao Andolan आजीविका बचाने के साथ-साथ नागरिकों को सरकार से जवाब मांगना भी सिखाते हैं।',
+          deepInsightHi:
+            'Swain भारत के आजीविका-आधारित पर्यावरणवाद को पश्चिमी post-materialist green politics से अलग करते हैं। वे दिखाते हैं कि जमीनी पारिस्थितिक संघर्ष कैसे भागीदारी वाले लोकतंत्र को गहरा करते हैं और विशाल विकास परियोजनाओं बनाम स्थानीय अधिकारों के टकराव को सामने लाते हैं।',
         },
       ],
       concepts: [
@@ -613,6 +727,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Livelihood Environmentalism vs. Post-Materialism & Equitable Development (Swain 1997)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'पश्चिमी समाजशास्त्रियों (जैसे Inglehart) का मानना था कि पर्यावरण की चिंता तभी आती है जब लोगों का पेट भर जाता है (’post-materialist values’)। लेकिन Ashok Swain भारत के उदाहरण से इस बात को पलट देते हैं: हिमालय की गाँव वाली महिला या नर्मदा घाटी का आदिवासी किसान अपनी रोज़ी-रोटी, जंगल और पानी को बचाने के लिए लड़ता है।',
+          simpleDeepHi:
+            'Swain दिखाते हैं कि भारत में पर्यावरण संघर्ष सीधे संसाधनों के संकट और राज्य-व्यापारिक दोहन से उपजता है। इसलिए यह महज़ प्रकृति की सुंदरता बचाने की नहीं, बल्कि livelihood survival और न्यायपूर्ण विकास (equitable development) की राजनीतिक लड़ाई है।',
           layer1_whatIsIt:
             'In *“Democratic Consolidation? Environmental Movements in India”* (`Asian Survey, 1997, pp. 818–832`), **Ashok Swain** overturns a famous Western sociological assumption: Western scholars (such as Inglehart) assumed environmentalism emerges only in affluent societies once basic needs are met (**“post-materialist values”**). Swain proves Indian environmental movements (*Chipko, Silent Valley, Chilika, Baliapal, Narmada*) are **livelihood and survival struggles by the poor** defending **water, forests, and land** against destructive extractivism—demanding **Equitable Development** rather than growth-at-all-costs.',
           layer2_whyItMattersAndAnalogy:
@@ -630,6 +748,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Democratic Consolidation from Below & Narmada Bachao Andolan (Swain 1997)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अगर Narmada Bachao Andolan (NBA) जैसा जमीनी आंदोलन Sardar Sarovar जैसे विशाल बांध को पूरी तरह नहीं रोक पाया, तो क्या वह नाकाम हो गया? कई लोग हर पाँच साल में चुनाव को ही पूरा लोकतंत्र मान लेते हैं, लेकिन Swain कहते हैं कि सक्रिय नागरिक विरोध के बिना चुनाव वाला लोकतंत्र खोखला हो जाता है।',
+          simpleDeepHi:
+            'Swain का तर्क है कि सफलता सिर्फ कंक्रीट की दीवार रोकने से नहीं नापी जाती। NBA ने आदिवासी समुदायों को सशक्त किया, अहिंसक सत्याग्रह और जवाबदेही की संस्कृति बनाई, और विस्थापन व सहमति के नए लोकतांत्रिक मानक तय किए—यही democratic consolidation है।',
           layer1_whatIsIt:
             'What happens to democracy when a grassroots struggle fails to stop a huge dam? Answering directly in his title (*“Democratic Consolidation?”*, `1997, pp. 818–832`), **Ashok Swain** argues Indian environmental movements—exemplified by **Narmada Bachao Andolan (`NBA`)** resisting the **Sardar Sarovar mega-dam**—are **crucial engines of democratic consolidation from below**. Even when courts or governments push mega-projects forward, these movements educate marginalized citizens in constitutional rights, expose opaque state bureaucracies, and hold electoral democracy substantively accountable.',
           layer2_whyItMattersAndAnalogy:
@@ -647,6 +769,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Anti-Nuclear Ethics, Technological Risk & The Kudankulam (Kudamkulam) Movement',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'तमिलनाडु के तटीय इलाके Kudankulam में मछुआरों और ग्रामीणों ने परमाणु बिजली घर के खिलाफ लंबा अहिंसक आंदोलन चलाया। आम कारखाने या सड़क से अलग, परमाणु ऊर्जा में खतरे का पैमाना बिल्कुल अलग होता है—Chernobyl या Fukushima जैसी एक दुर्घटना पीढ़ियों और समुद्र की आजीविका को हमेशा के लिए तबाह कर सकती है।',
+          simpleDeepHi:
+            'Kudankulam आंदोलन के चार दार्शनिक पहलू हैं: बहुत कम संभावना पर अपरिवर्तनीय महाविनाश का जोखिम (Precautionary Principle), मछुआरों की समुद्री आजीविका, परमाणु गोपनीयता के नाम पर आम लोगों को जानकारी से बाहर रखना (epistemic exclusion), और विरोधियों पर राष्ट्रविरोधी का ठप्पा लगाकर लोकतांत्रिक सहमति को कुचलना।',
           layer1_whatIsIt:
             'Representing Topics 2 & 3 of Unit 4 (**Anti-Nuclear** and **Kudankulam / Kudamkulam movement**), coastal fishing communities and rural residents around **Kudankulam** in Tamil Nadu mobilized sustained, non-violent grassroots resistance against the **Kudankulam Nuclear Power Plant**. Philosophically, Kudankulam shifts ecological debate beyond river displacement toward **technological risk justice, intergenerational responsibility, epistemic exclusion of local communities, and the clash between national-security securitization and democratic consent**.',
           layer2_whyItMattersAndAnalogy:

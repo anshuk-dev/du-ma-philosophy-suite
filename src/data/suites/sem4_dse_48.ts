@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'While some spiritual traditions treat the physical world as a trap or a dream to escape, Kashmir Shaivism and Shaktism celebrate the entire universe—your thoughts, breath, art, and senses included—as a vibrant dance of one conscious reality. Picture sunlight and its warmth: they are never two separate things. In the same way, pure radiant awareness (Śiva or Prakāśa) and its dynamic, creative power to feel, know, and manifest (Śakti or Vimarśa) are forever one. Across four units, you journey from the terse aphorisms of the Śiva Sūtras and the Goddess-centered philosophy of Śrī Vidyā to Abhinavagupta’s practical paths of transformation and the cosmic geometry of the Śrī Cakra.',
+    simpleOverviewHi:
+      'जहाँ कुछ परंपराएँ इस भौतिक दुनिया को एक जाल या छूटने लायक सपना मानती हैं, वहीं काश्मीर शैव दर्शन (Kashmir Shaivism) और शाक्त दर्शन (Shaktism) पूरे ब्रह्मांड—आपके विचारों, सांस, कला और इंद्रियों समेत—को एक ही चेतन वास्तविकता के जीवंत नृत्य के रूप में मनाते हैं। सूरज की रोशनी और उसकी गर्मी की कल्पना कीजिए: वे कभी दो अलग चीज़ें नहीं होतीं। ठीक वैसे ही, शुद्ध चमकती जागरूकता (Śiva या Prakāśa) और महसूस करने, जानने व प्रकट होने की उसकी गतिशील रचनात्मक शक्ति (Śakti या Vimarśa) हमेशा एक हैं। चार units में आप Śiva Sūtras के संक्षिप्त सूत्रों और Śrī Vidyā के देवी-केंद्रित दर्शन से लेकर Abhinavagupta के व्यावहारिक मार्गों और Śrī Cakra की ब्रह्मांडीय ज्यामिति तक की यात्रा करते हैं।',
     whatIsIt:
       '**The Philosophy of Kaśmīra Śaivism and Śāktism (`DU DSE 48 / CBCS PHIL 426`, 4 Credits)** investigates India’s most sophisticated **non-dual Tantric idealisms (`Āgamic Advaita`)**: why the world is neither a dead material accident nor a mere false illusion (`vivarta`), **but the dynamic, luminous self-expression (`ābhāsa`) of Free Universal Consciousness (`Paramaśiva / Cit / Lalitā Mahātripurasundarī`)**. Across *Śiva Sūtras*, *Pratyabhijñāhṛdayam*, *Spanda Kārikās*, *Tantrāloka*, *Saundarya Laharī*, *Kulārṇava Tantra*, and *Tripurā Rahasya*, the course explores how infinite consciousness playfully contracts into the bound individual (`paśu / aṇu`) and how contemplative recognition (`Pratyabhijñā`), creative pulsation (`Spanda`), subtle-body ascent (`Kuṇḍalinī`), and geometric cosmology (`Śrīcakra`) restore embodied liberation (`jīvanmukti`).',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Explores the three chapters of Vasugupta’s *Śiva Sūtras*—**(1) Universal Consciousness (`Śāmbhavopāya`)**, **(2) The Emergence of Innate Knowledge (`Śāktopāya`)**, and **(3) The Transformations of the Individual (`Āṇavopāya`)**—together with the 36 *tattvas*, *prakāśa-vimarśa*, and *Pratyabhijñā* self-recognition through **Swami Vishnutirtha (1996)**, **J. C. Chatterji (1914)**, and **Jaideva Singh’s (2008)** *Pratyabhijñāhṛdayam*.',
       simpleIntro:
         'Have you ever noticed that you do not just exist passively like a rock—you know that you exist, feel joy, and form ideas? Kashmir Shaivism calls pure consciousness ’Śiva’ and its active self-awareness ’Vimarśa’ (reflective power). Reading the three chapters of the Śiva Sūtras—alongside classic guides by J. C. Chatterji and Kṣemarāja’s Pratyabhijñāhṛdayam—you discover how one boundless awareness joyfully contracts itself into thirty-six building blocks of experience (tattvas) and three subtle limits (malas) to play the game of being human, and how recognizing your true identity sets you free right in everyday life.',
+      simpleIntroHi:
+        'क्या आपने कभी गौर किया है कि आप किसी पत्थर की तरह बस बेजान नहीं पड़े हैं—आप जानते हैं कि आप हैं, खुशी महसूस करते हैं और विचार गढ़ते हैं? काश्मीर शैव दर्शन शुद्ध चेतना को ’Śiva’ और उसके भीतर की सक्रिय आत्म-जागरूकता को ’Vimarśa’ कहता है। Śiva Sūtras के तीनों अध्यायों के साथ-साथ J. C. Chatterji की व्याख्या और Kṣemarāja के Pratyabhijñāhṛdayam को पढ़कर आप जानते हैं कि एक असीम चेतना कैसे खुद को सिकोड़कर अनुभव के छत्तीस तत्वों (36 tattvas) और तीन बंधनों (malas) के ज़रिए इंसान होने का खेल खेलती है—और खुद को पहचान लेना (Pratyabhijñā) हमें रोज़ के जीवन में ही कैसे मुक्त कर देता है।',
       readingGuides: [
         {
           citation: 'Vishnutirtha, S. (1996) — Śiva Śūtras (pp. 1–34)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Opening with the bold declaration ’Consciousness is the Self’ (caitanyam ātmā), the Śiva Sūtras explain how boundless awareness shrinks into confused ego-thoughts—and how three styles of practice (pure will, clear insight, and bodily discipline) gently unwind that confusion until everyday life glows with freedom.',
           deepInsight:
             'Across its three chapters corresponding to Śāmbhavopāya, Śāktopāya, and Āṇavopāya, the Śiva Sūtras map bondage onto three impurities (āṇava, māyīya, kārma malas) and liberation onto pratyabhijñā (self-recognition), revealing mind (citta) and mantra as dynamic expressions of universal Śiva-consciousness.',
+          simpleTakeawayHi:
+            '’चेतना ही आत्मा है’ (caitanyam ātmā)—इस साहसी घोषणा से शुरू होकर Śiva Sūtras समझाते हैं कि कैसे असीम जागरूकता उलझे हुए अहंकारी विचारों में सिमट जाती है, और अभ्यास की तीन शैलियाँ (शुद्ध इच्छा, स्पष्ट बोध और शारीरिक-प्राणिक अनुशासन) धीरे-धीरे उस उलझन को खोलकर रोज़मर्रा के जीवन को स्वतंत्रता से भर देती हैं।',
+          deepInsightHi:
+            'Śāmbhavopāya, Śāktopāya और Āṇavopāya से जुड़े अपने तीन अध्यायों में, Śiva Sūtras बंधन को तीन मलों (āṇava, māyīya, kārma malas) से और मुक्ति को प्रत्यभिज्ञा (pratyabhijñā—आत्म-पहचान) से जोड़ते हैं, यह दिखाते हुए कि मन (citta) और मंत्र सर्वव्यापी शिव-चेतना की ही गतिशील अभिव्यक्तियाँ हैं।',
         },
         {
           citation: 'Chatterji, J. C. (1914) — Kashmir Shaivism',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'If you find Sanskrit terminology dizzying, J. C. Chatterji gives you a clean architectural blueprint of the whole universe according to Trika Shaivism. He walks clearly through the thirty-six tattvas—showing how cosmic awareness steps down stage by stage into mind, senses, and solid matter.',
           deepInsight:
             'Chatterji’s classic exposition systematizes Kashmir Shaiva ontology (the 36-tattva emanation from Śiva–Śakti through the pure/impure orders) and epistemology of Trika (Pratyabhijñā and Spanda), clarifying how non-dual idealism affirms the reality of manifestation (ābhāsavāda) against Advaita Vedānta’s illusionism.',
+          simpleTakeawayHi:
+            'अगर आपको संस्कृत के भारी शब्द चकरा देते हैं, तो J. C. Chatterji आपको त्रिक शैव दर्शन (Trika Shaivism) के पूरे ब्रह्मांड का एक साफ-सुथरा नक्शा देते हैं। वे छत्तीस तत्वों (36 tattvas) से क्रमशः गुज़रते हुए दिखाते हैं कि कैसे ब्रह्मांडीय चेतना चरण-दर-चरण उतरकर मन, इंद्रियों और ठोस पदार्थ का रूप लेती है।',
+          deepInsightHi:
+            'Chatterji का यह क्लासिक ग्रंथ काश्मीर शैव सत्ताशास्त्र (शुद्ध और अशुद्ध क्रमों में शिव–शक्ति से 36 तत्वों का विस्तार) और त्रिक की ज्ञानमीमांसा (Pratyabhijñā और Spanda) को व्यवस्थित करता है, यह स्पष्ट करते हुए कि अद्वैत आदर्शवाद Advaita Vedānta के भ्रमवाद के विपरीत अभिव्यक्ति की वास्तविकता (ābhāsavāda) को स्वीकार करता है।',
         },
         {
           citation: 'Singh, J. (2008) — Pratyabhijñāhṛdayam (pp. 24–42)',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'Kṣemarāja’s ’Heart of Recognition’ packs an entire philosophy into twenty short lines: the universe does not come from outside God; rather, free consciousness chooses to hide its fullness and appear as you and me—and waking up simply means recognizing who you already are.',
           deepInsight:
             'Kṣemarāja’s opening sūtras articulate svātantryavāda (the doctrine of absolute freedom): Cit (universal consciousness) is the autonomous agent (svatantra) of cosmic manifestation, contracting into individual citta via self-veiling and re-expanding into cosmic fullness through pratyabhijñā.',
+          simpleTakeawayHi:
+            'क्षेमराज की ’पहचान का हृदय’ (Pratyabhijñāhṛdayam) बीस छोटी पंक्तियों में पूरा दर्शन समेट लेती है: ब्रह्मांड किसी बाहरी ईश्वर ने मिट्टी से नहीं गढ़ा; बल्कि स्वतंत्र चेतना खुद अपनी पूर्णता को छिपाकर आपके और मेरे रूप में प्रकट होने का चुनाव करती है—और जागने का मतलब बस यह पहचान लेना है कि आप पहले से क्या हैं।',
+          deepInsightHi:
+            'क्षेमराज के शुरुआती सूत्र स्वातंत्र्यवाद (svātantryavāda) को स्पष्ट करते हैं: चित् (विश्व चेतना) ब्रह्मांडीय अभिव्यक्ति का स्वतंत्र कर्ता (svatantra) है, जो आत्म-आवरण के ज़रिए व्यक्तिगत चित्त (citta) में सिकुड़ता है और प्रत्यभिज्ञा के माध्यम से फिर से ब्रह्मांडीय पूर्णता में फैल जाता है।',
         },
       ],
       concepts: [
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Universal Consciousness: Prakāśa, Vimarśa & Caitanyam Ātmā (Śiva Sūtras Ch. 1)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Śiva Sūtras का पहला सूत्र ही ऐलान करता है—’Caitanyam ātmā’ (चेतना ही असली आत्मा है)। एक साधारण क्रिस्टल और एक जीवित आईने का फर्क सोचिए: क्रिस्टल सिर्फ रोशनी को लौटाता है, उसे खुद के चमकने का कोई एहसास नहीं होता; लेकिन Paramaśiva केवल शांत रोशनी (Prakāśa) नहीं, बल्कि खुद को जानने वाली स्वतंत्र आत्म-चेतना (Vimarśa) भी हैं।',
+          simpleDeepHi:
+            'Śiva Sūtras अध्याय 1 और Pratyabhijñāhṛdayam के अनुसार जब चेतना अपनी असीम एकता को भूलकर द्वैत ज्ञान में उलझ जाती है वही बंधन (ŚS 1.2) है; और जब मन की तर्क-वितर्क वाली भीड़ से परे अचानक आत्म-बोध की एक चमक (’udyama’ / भैरव भाव, ŚS 1.5) कौंधती है, तो साधक उसी क्षण अपनी शिव-प्रकृति को पहचान लेता है।',
           layer1_whatIsIt:
             'In Chapter 1 of the *Śiva Sūtras* (**Vishnutirtha 1996, pp. 1–12**), the very first aphorism declares **`Caitanyam ātmā`**—**Consciousness (`caitanya`) itself is the ultimate Self (`ātmā`), not an unconscious substance or mere attribute of a soul**. Rooted in *Pratyabhijñā* metaphysics (**Jaideva Singh 2008, pp. 24–42**), this supreme Universal Consciousness (**Paramaśiva**) possesses two inseparable dimensions: **`prakāśa`** (pure, self-luminous light that makes anything appear) and **`vimarśa`** (dynamic, self-reflective awareness and sovereign creative freedom, `svātantrya`).',
           layer2_whyItMattersAndAnalogy:
@@ -107,6 +127,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'The Emergence of Innate Knowledge: Cittaṃ Mantraḥ & Śuddha Vidyā (Śiva Sūtras Ch. 2)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Śiva Sūtras का दूसरा अध्याय ’Cittaṃ mantraḥ’ (चित्त ही मंत्र है) कहकर मंत्र का पूरा मतलब बदल देता है। मान लीजिए एक आदमी घड़ी देखते हुए टेप-रिकॉर्डर की तरह संस्कृत रट रहा है, और दूसरा उन शब्दों के गहरे अर्थ में इतना डूब जाता है कि बाहरी शोर शांत हो जाता है: यहाँ मंत्र रटने वाले होंठों की ध्वनि नहीं, बल्कि उच्च चेतना में टिक चुका शांत मन खुद बन जाता है।',
+          simpleDeepHi:
+            'अध्याय 2 Śāktopāya (ज्ञान का रास्ता) को दिखाता है: जब चंचल मन बाहरी वस्तुओं के पीछे भागना छोड़कर परा-वाक् (parā-vāk) और स्पंद में स्थिर होता है, तो जन्मजात शुद्ध विद्या (Śuddha Vidyā) जागती है। यह अध्याय पहले अध्याय की निर्विचार चेतना और तीसरे अध्याय के शारीरिक-प्राणिक रूपांतरण के बीच गुरु-कृपा व मंत्र-चेतना का पुल बनाता है।',
           layer1_whatIsIt:
             'Chapter 2 of the *Śiva Sūtras* (**Vishnutirtha 1996, pp. 13–22**) shifts from immediate sovereign awareness to **the emergence of innate, illuminating knowledge (`Śāktopāya`)**. Its opening aphorism—**`Cittaṃ mantraḥ` (`ŚS 2.1`)**—redefines *mantra* completely: **mantra is not a mechanical string of syllables muttered by habit, but the very mind (`citta`) turned inward and saturated with luminous non-dual awareness (`manana-trāṇa-dharmā`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -124,6 +148,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'The Transformations of the Individual: 36 Tattvas, 3 Malas & Ātmā Cittam (Śiva Sūtras Ch. 3)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अध्याय 3 पूछता है कि सर्वज्ञ महासागर अचानक अपने पानी को भूलकर सूखने से डरने वाली एक छोटी लहर (jīva / aṇu) जैसा क्यों बन जाता है? Chatterji और Jaideva Singh समझाते हैं कि Paramaśiva अपनी खुशी (līlā) से खुद पर Māyā और पाँच सीमाओं (5 Kañcukas—समय, स्थान, शक्ति आदि की कमी) का ज़ूम-लेंस लगाकर खुद को तीन बंधनों (malas) और 36 तत्वों में सिकोड़ लेते हैं।',
+          simpleDeepHi:
+            '36 Tattvas तीन स्तरों में बंटते हैं: 5 शुद्ध तत्व (Śiva, Śakti, Sadāśiva, Īśvara, Śuddhavidyā), 7 शुद्ध-अशुद्ध तत्व (Māyā + 5 Kañcukas + Puruṣa), और 24 Sāṃkhya तत्व (Prakṛti से पृथ्वी तक)। तीन मल—Āṇava (अधूरेपन का बोध), Māyīya (भेद देखना) और Kārma (अच्छे-बुरे कर्मों के बंधन)—जीव को बांधते हैं, और अध्याय 3 (’Ātmā cittam’) बताता है कि Pratyabhijñā से मन फिर अपनी मूल पूर्णता में लौट सकता है।',
           layer1_whatIsIt:
             'Chapter 3 of the *Śiva Sūtras* (**Vishnutirtha 1996, pp. 23–34**) opens with **`Ātmā cittam` (`ŚS 3.1`)**—diagnosing how Universal Consciousness (`Paramaśiva`) playfully contracts into the **limited individual empirical self (`jīva / paśu / aṇu`)** through the **three impurities (`malas`)** and the **36 *tattvas* (`J. C. Chatterji 1914`; `Jaideva Singh 2008, pp. 24–42`)**, and how this contracted individual transforms back into sovereign **Self-Recognition (`Pratyabhijñā`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -228,6 +256,8 @@ const suite: CourseStudySuite = {
         'Examines the philosophical foundations of **Śāktism (*Śrī Vidyā*)**—*Śiva-Śakti* non-duality, regional lineages (*Kaula, Samaya, Hādi, Kādi*), *nāḍī–cakra* subtle body theory, **Kuṇḍalinī and Śaktipāta**, **Mantra–Yantra–Mudrā** science, and Śāktism’s aesthetic impact on music, dance, and poetry through *Saundarya Laharī* (**Subrahmanya Sastri 1957**), *Kulārṇava Tantra* (**Arthur Avalon 1965**), and *Tripurā Rahasya* (**Ramanananda Saraswati 1992**).',
       simpleIntro:
         'If Śiva is still light, Śakti is the living pulse that brings everything to life—celebrated in Shaktism as the Supreme Mother, Tripurasundarī, who pervades body, speech, and cosmos alike. Think of how a seed holds an entire banyan tree inside it before sprouting. In this unit, you explore Śrī Vidyā philosophy and Tantra through the poetic Soundarya Laharī, the Kulārṇava Tantra, and the Tripurā Rahasya. You learn how practitioners view the subtle body (energy channels called nāḍīs, centers called cakras, and dormant power called kuṇḍalinī) and use sacred sound (mantra), geometry (yantra), and gesture (mudrā) as bridges to non-dual awareness.',
+      simpleIntroHi:
+        'अगर Śiva शांत प्रकाश हैं, तो Śakti वह जीवंत धड़कन है जो हर चीज़ में जान फूँकती है—जिसे शाक्त दर्शन में परम माता Tripurasundarī के रूप में पूजा जाता है, जो शरीर, वाणी और पूरे ब्रह्मांड में रची-बसी हैं। सोचिए कैसे एक छोटा-सा बीज अंकुरित होने से पहले अपने अंदर पूरे बरगद के पेड़ को समेटे रखता है। इस unit में आप काव्यात्मक Soundarya Laharī, Kulārṇava Tantra और Tripurā Rahasya के ज़रिए Śrī Vidyā दर्शन और तंत्र को जानते हैं। आप सीखते हैं कि साधक सूक्ष्म शरीर (ऊर्जा की धाराएँ यानी nāḍīs, केंद्र यानी cakras, और सोई हुई kuṇḍalinī शक्ति) को कैसे देखते हैं और अद्वैत चेतना तक पहुँचने के लिए पवित्र ध्वनि (mantra), ज्यामिति (yantra) और मुद्रा (mudrā) का उपयोग कैसे करते हैं।',
       readingGuides: [
         {
           citation: 'Subrahmanya Sastri, S. (1957) — Soundarya Lahari (pp. 1–25)',
@@ -235,6 +265,10 @@ const suite: CourseStudySuite = {
             'Opening with the famous line ’Only when united with Śakti can Śiva act,’ this luminous hymn celebrates the Divine Mother as the creative energy without whom even the Absolute cannot stir. It weaves devotion together with yogic imagery of energy rising through the body’s inner centers.',
           deepInsight:
             'The introductory verses of Soundarya Laharī establish Śākta non-dualism: Śiva and Śakti are inseparable aspects of one transcendent–immanent reality (Parāśakti), while laying out the subtle physiology of six cakras, nāḍīs, and kuṇḍalinī awakening within Śrī Vidyā sādhana.',
+          simpleTakeawayHi:
+            '’शक्ति से जुड़ने पर ही शिव कुछ करने में समर्थ होते हैं’—इस प्रसिद्ध पंक्ति से शुरू होने वाला यह सुंदर स्तोत्र देवी को उस रचनात्मक ऊर्जा के रूप में वंदना करता है जिसके बिना परम सत्ता भी हिल नहीं सकती। यह भक्ति को शरीर के अंदरूनी केंद्रों (cakras) में ऊपर उठती ऊर्जा की यौगिक छवियों के साथ बुनता है।',
+          deepInsightHi:
+            'Saundarya Laharī के शुरुआती श्लोक शाक्त अद्वैतवाद की स्थापना करते हैं: Śiva और Śakti एक ही परात्पर-अंतर्यामी सत्य (Parāśakti) के अविभाज्य पहलू हैं, जबकि साथ ही वे Śrī Vidyā साधना के भीतर छह चक्रों, नाड़ियों और कुंडलिनी जागरण की सूक्ष्म शरीर रचना भी प्रस्तुत करते हैं।',
         },
         {
           citation: 'Avalon, A. (1965) — Kulārṇava Tantra (pp. 33–55)',
@@ -242,6 +276,10 @@ const suite: CourseStudySuite = {
             'Many people assume ’Tantra’ means weird secrecy or breaking rules for kicks. This classic text corrects that myth: true Kaula Tantra teaches inner purity, discipline under a wise guide, and seeing sacredness inside ordinary life—using mantra (sound), yantra (sacred diagram), and mudrā (embodied focus) to steady the mind.',
           deepInsight:
             'Kulārṇava Tantra defines Kula as the non-dual unity of Śiva and Śakti and critiques mere external ritualism without transformative knowledge (jñāna). It explains the philosophical efficacy of mantra-caitanya, yantra, and mudrā as structured disciplines aligning finite embodiment with cosmic consciousness.',
+          simpleTakeawayHi:
+            'बहुत से लोग मान लेते हैं कि ’तंत्र’ का मतलब अजीबोगरीब गोपनीयता या मज़े के लिए नियम तोड़ना है। यह क्लासिक ग्रंथ उस भ्रम को दूर करता है: सच्चा कौल तंत्र (Kaula Tantra) एक ज्ञानी गुरु के मार्गदर्शन में भीतर की पवित्रता, अनुशासन और आम जीवन में ही ईश्वर को देखना सिखाता है—मन को स्थिर करने के लिए मंत्र, यंत्र और मुद्रा का इस्तेमाल करते हुए।',
+          deepInsightHi:
+            'Kulārṇava Tantra ’कुल’ को Śiva और Śakti की अद्वैत एकता के रूप में परिभाषित करता है और रूपांतरणकारी ज्ञान (jñāna) के बिना केवल बाहरी कर्मकांड की आलोचना करता है। यह बताता है कि कैसे मंत्र-चैतन्य, यंत्र और मुद्रा सीमित देह को ब्रह्मांडीय चेतना के साथ जोड़ने वाले सुव्यवस्थित अनुशासन हैं।',
         },
         {
           citation: 'Ramanananda Saraswati, S. (1992) — Tripurā Rahasya (pp. xxi–xiv, 1–55)',
@@ -249,6 +287,10 @@ const suite: CourseStudySuite = {
             'Told as vivid teaching stories, the ’Mystery of Tripurā’ argues that consciousness is the one undeniable mirror behind every thought, dream, and world—personified as the Goddess Tripurā. Rather than fighting the mind by brute force, clear inquiry reveals that everything shining in experience is already Her light.',
           deepInsight:
             'Tripurā Rahasya bridges Śākta Tantrism and non-dual Vedānta through its phenomenology of svātantrya-cit (autonomous consciousness). Critiquing dry scholasticism and sensory bondage alike, its early chapters establish awareness as the self-evident ground (cit-svarūpa) of all appearing phenomena.',
+          simpleTakeawayHi:
+            'रोचक कहानियों के रूप में सुनाई गई ’त्रिपुरा का रहस्य’ (Tripurā Rahasya) दिखाती है कि हर विचार, सपने और दुनिया के पीछे चेतना ही एकमात्र निर्विवाद आईना है—जिसे देवी Tripurā का रूप दिया गया है। मन से ज़बरदस्ती लड़ने के बजाय, साफ विचार (vicāra) से यह दिख जाता है कि अनुभव में चमकने वाली हर चीज़ पहले से ही उन्हीं का प्रकाश है।',
+          deepInsightHi:
+            'Tripurā Rahasya अपने svātantrya-cit (स्वतंत्र चेतना) के अनुभवशास्त्र के माध्यम से शाक्त तंत्र और अद्वैत वेदांत को जोड़ता है। सूखे पांडित्य और इंद्रिय-बंधन दोनों की आलोचना करते हुए, इसके शुरुआती अध्याय जागरूकता को सभी प्रकट होने वाली घटनाओं के स्वयं-सिद्ध आधार (cit-svarūpa) के रूप में स्थापित करते हैं।',
         },
       ],
       concepts: [
@@ -256,6 +298,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Philosophical Foundations of Śrī Vidyā: Śiva–Śakti Non-Duality, Lineages & Tripurā Consciousness',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Śrī Vidyā परंपरा की देवी Tripurasundarī कोई बाहर बैठी मूर्ति नहीं, बल्कि शुद्ध स्वतंत्र चेतना (Saṃvit) हैं। आग और उसकी जलाने की शक्ति की तरह, या नर्तक और उसके नृत्य की तरह, Śiva (स्थिर आधार) और Śakti (गतिशील अभिव्यक्ति) कभी अलग नहीं हो सकते। Tripurā Rahasya में दत्तात्रेय सिखाते हैं कि दुनिया किसी अंधी शक्ति से नहीं, बल्कि चेतना की स्वतंत्र इच्छा (Svātantrya) से एक चित्र की तरह रची गई है।',
+          simpleDeepHi:
+            'ये तीनों ग्रंथ शाक्त दर्शन को जीवन से जोड़ते हैं: Saundarya Laharī (v. 1) Śiva–Śakti अद्वैत को सिद्ध करता है; Tripurā Rahasya विचारात्मक ज्ञान (Vicāra) से मुक्त चेतना की पहचान कराता है; और Kulārṇava Tantra बताता है कि Kaula व Samaya धाराओं में सांसारिक भोग को छोड़े बिना ही उसे योग और कला (Nāda / Rasa) में रूपांतरित किया जा सकता है।',
           layer1_whatIsIt:
             '**Śrī Vidyā** is the premier philosophical and contemplative tradition of **Śāktism**, venerating the Supreme Goddess **Tripurasundarī (`Lalitā / Tripurā`)** as non-dual Pure Consciousness (**Saṃvit**) containing all worlds (`Subrahmanya Sastri 1957, pp. 1–25`; `Ramanananda Saraswati 1992, pp. 1–55`). Its opening axiom in *Saundarya Laharī* (`v. 1`) declares: **Śiva is able to create ONLY when united with Śakti; without Her, He cannot even stir (`na khalu kuśalaḥ spanditum api`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -273,6 +319,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Subtle Body Theory: Nāḍīs, Cakras, Kuṇḍalinī & Śaktipāta',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'शाक्त दर्शन मानता है कि हमारा शरीर पूरे ब्रह्मांड का एक छोटा रूप (microcosm) है। जैसे कमरे की दीवारों के पीछे छिपी बिजली की तारें और ट्रांसफॉर्मर सारे बल्ब जलाते हैं, वैसे ही स्थूल शरीर के भीतर सूक्ष्म नाड़ियाँ (nāḍīs) और ऊर्जा केंद्र (cakras) काम करते हैं। सामान्यतः जीवन-ऊर्जा आधार पर Kuṇḍalinī के रूप में सोई रहती है, जो गुरु या ईश्वर की कृपा (Śaktipāta) से जागकर ऊपर उठती है।',
+          simpleDeepHi:
+            'इस सूक्ष्म व्यवस्था में बाईं ओर की चंद्र नाड़ी Iḍā और दाईं ओर की सूर्य नाड़ी Piṅgalā का संतुलन बीच की सुषुम्ना (Suṣumnā) नाड़ी में आकर मिलता है। जब Kuṇḍalinī जागती है, तो वह सुषुम्ना के रास्ते छह चक्रों को पार करती हुई शीर्ष केंद्र Sahasrāra तक पहुँचती है, जहाँ Śiva और Śakti का पूर्ण अद्वैत मिलन होता है।',
           layer1_whatIsIt:
             'In Śākta philosophy, the human body is a **living microcosm (`kṣudra-brahmāṇḍa`)** mapped through **subtle energy channels (`nāḍīs`)** and **psycho-spiritual vortices (`cakras`)**. At the base lies **Kuṇḍalinī**—universal *Citi-śakti* coiled in latent potential—which awakens and ascends through the central channel (**Suṣumnā**) under the catalytic grace of **Śaktipāta** (descent of divine power, typically mediated via a *Guru* in *Kulārṇava Tantra*, **Avalon 1965, pp. 33–55**), culminating in the union of **Śakti** and **Śiva** at the crown (*Sahasrāra*).',
           layer2_whyItMattersAndAnalogy:
@@ -290,6 +340,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Mantra, Yantra, and Mudrā Science in Kulārṇava Tantra & Śrī Vidyā',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'एक महान संगीत रचना जैसे ध्वनि (ऑडियो), तरंगों की ज्यामिति और कंडक्टर के हाथों की मुद्रा में एक साथ जीती है, वैसे ही Śrī Vidyā भटके हुए मन को शांत करने के लिए तीन साधनों को जोड़ती है: Mantra (देवी का ध्वनि-रूप), Yantra (ज्यामितीय रूप, जैसे Śrīcakra), और Mudrā (शरीर और प्राण को एकाग्र करने वाली मुद्राएँ)।',
+          simpleDeepHi:
+            'Kulārṇava Tantra स्पष्ट करता है कि बिना भीतर की समझ और चेतना (mantra-caitanya / jñāna) के ये तीनों केवल यांत्रिक क्रियाएँ बनकर रह जाते हैं। संस्कृत वर्णमाला के अक्षर Parā Vāk की रचनात्मक अवस्थाएँ हैं, और जब मंत्र, यंत्र व मुद्रा एक साथ साधक की वाणी, दृष्टि और शरीर को साधते हैं, तो सीमित मन देवी-चेतना में लय हो जाता है।',
           layer1_whatIsIt:
             'Within **Śāktism (`Śrī Vidyā`)**, **Mantra**, **Yantra**, and **Mudrā** form an integrated **triadic contemplative science** translating infinite formless Consciousness (**Tripurā**) into disciplined sensory experience (**Avalon 1965, pp. 33–55**; **Subrahmanya Sastri 1957**). **Mantra** is the *sonic body* of the Goddess (`nāda / vāk`), **Yantra** is Her *geometric-spatial body* (`e.g., Śrīcakra`), and **Mudrā** is Her *somatic-energetic seal* uniting body, breath, and intentional awareness.',
           layer2_whyItMattersAndAnalogy:
@@ -394,6 +448,8 @@ const suite: CourseStudySuite = {
         'Analyzes Abhinavagupta’s graduated contemplative taxonomy of **the *Upāyas* (`Śāmbhavopāya, Śāktopāya, Āṇavopāya`, plus *Anupāya*)** and **the doctrine of *Spanda* (Divine Creative Pulsation)** as expounded in **R. S. Mishra’s (1999)** *Essentials of Tantrāloka* (pp. 22–210) and **Jaideva Singh’s (2014)** *Spanda Kārikās* (pp. 119–139).',
       simpleIntro:
         'Knowing a destination on a map is one thing; actually walking there is another. Because people differ in temperament—some intuitive, some analytical, some active—Kashmir Shaivism offers a thoughtful staircase of methods (upāyas) rather than one rigid rule. You study Abhinavagupta’s encyclopedic Tantrāloka (through R. S. Mishra’s guide) to see three escalating paths: the ’no-method’ flash of pure will (śāmbhavopāya), refining distorted thoughts into liberating insight (śāktopāya), and harnessing breath, posture, and ritual (āṇavopāya). Alongside this, the Spanda Kārikās invite you to feel spanda—the subtle, joyous creative throb humming inside every sensation and pause between thoughts.',
+      simpleIntroHi:
+        'नक्शे पर मंज़िल देख लेना एक बात है, और वहाँ तक चलकर पहुँचना दूसरी बात। क्योंकि लोगों के स्वभाव अलग-अलग होते हैं—कोई सीधे अंतर्ज्ञान से समझता है, कोई तर्क-विश्लेषण से, तो कोई शरीर और क्रिया से—इसलिए काश्मीर शैव दर्शन एक ही कठोर नियम के बजाय साधनों की एक समझदार सीढ़ी (upāyas) देता है। आप R. S. Mishra के माध्यम से अभिनवगुप्त के विशाल ग्रंथ Tantrāloka में तीन क्रमशः सूक्ष्म रास्तों को देखते हैं: शुद्ध इच्छा की बिना-विचार वाली चमक (śāmbhavopāya), अशुद्ध विचारों को परिष्कृत ज्ञान में बदलना (śāktopāya), और सांस, आसन व पूजा का सहारा लेना (āṇavopāya)। साथ ही Spanda Kārikās आपको ’स्पंद’—हर अनुभव और दो विचारों के बीच की खाली जगह में गूंजती रचनात्मक धड़कन—को महसूस करने का निमंत्रण देती हैं।',
       readingGuides: [
         {
           citation: 'Mishra, R. S. (1999) — Essentials of Tantrāloka (pp. 22–210)',
@@ -401,6 +457,10 @@ const suite: CourseStudySuite = {
             'Abhinavagupta’s Tantrāloka is huge, and R. S. Mishra distills its practical heart: four pathways tailored to how your mind works—from using breath and sacred objects (āṇava), to sharpening thought (śākta), to dropping all effort in a sudden flash of pure awareness (śāmbhava) and effortless rest (anupāya).',
           deepInsight:
             'Mishra synthesizes Abhinavagupta’s monumental taxonomy of the upāyas (āṇavopāya/kriyā, śāktopāya/jñāna, śāmbhavopāya/icchā, and anupāya/ānanda), clarifying how grace (śaktipāta) and progressive refinement of mental constructs (vikalpa-saṃskāra) lead from dualistic ritual action to immediate non-dual recognition.',
+          simpleTakeawayHi:
+            'अभिनवगुप्त का Tantrāloka बहुत विशाल है, और R. S. Mishra उसका व्यावहारिक सार सामने लाते हैं: आपके मन की बनावट के हिसाब से चार रास्ते—सांस और बाहरी प्रतीकों का सहारा (āṇava), विचारों को पैना करना (śākta), और सारी कोशिश छोड़कर अचानक शुद्ध जागरूकता की चमक में उतरना (śāmbhava) व सहज विश्राम (anupāya)।',
+          deepInsightHi:
+            'Mishra अभिनवगुप्त के उपायों के विशाल वर्गीकरण (āṇavopāya/kriyā, śāktopāya/jñāna, śāmbhavopāya/icchā, और anupāya/ānanda) का संश्लेषण करते हैं, यह स्पष्ट करते हुए कि कैसे शक्तिपात (śaktipāta) और मानसिक विकल्पों का क्रमशः संस्कार (vikalpa-saṃskāra) द्वैत कर्मकांड से सीधे अद्वैत पहचान तक ले जाता है।',
         },
         {
           citation: 'Singh, J. (2014) — Spanda Kārikās (pp. 119–139)',
@@ -408,6 +468,10 @@ const suite: CourseStudySuite = {
             'Reality is not a frozen block of ice; it pulses gently like a heartbeat. The Spanda Kārikās point to that subtle tremor (spanda) felt at moments of intense surprise, anger, delight, or the quiet gap between two thoughts—showing that catching that pulse turns ordinary emotions into doorways to stillness.',
           deepInsight:
             'Jaideva Singh’s exposition of the Spanda Kārikās (traditionally linked to Vasugupta/Kallaṭa) clarifies spanda as the dynamic vibration of absolute consciousness—neither static Vedāntic immutability nor blind mechanical motion—explaining how emotional intensity reveals the subject’s non-dual creative freedom.',
+          simpleTakeawayHi:
+            'वास्तविकता बर्फ की जमी हुई सिल्ली नहीं है; यह दिल की धड़कन की तरह हल्के से स्पंदित होती है। Spanda Kārikās उस सूक्ष्म कंपन (spanda) की ओर इशारा करती हैं जो गहरे आश्चर्य, गुस्से, खुशी या दो विचारों के बीच की शांत दरार में महसूस होता है—और दिखाती हैं कि उस धड़कन को पकड़ लेने से साधारण भावनाएँ भी शांति का द्वार बन जाती हैं।',
+          deepInsightHi:
+            'वसुगुप्त/कल्लट से जुड़ी Spanda Kārikās की Jaideva Singh की व्याख्या spanda को परम चेतना के गतिशील स्पंदन के रूप में स्पष्ट करती है—जो न तो वेदांत की जड़ स्थिरता है और न ही यांत्रिक गति—और समझाती है कि भावनात्मक तीव्रता कैसे कर्ता की अद्वैत रचनात्मक स्वतंत्रता को उजागर करती है।',
         },
       ],
       concepts: [
@@ -415,6 +479,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Śāmbhavopāya (Icchā-Upāya): The Thought-Free Flash of Pure Will',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'घोर अंधेरे में खड़े व्यक्ति के पास टॉर्च (Āṇavopāya) या नक्शा (Śāktopāya) होने पर उसे एक-एक कदम चलना पड़ता है, लेकिन Śāmbhavopāya पूरे आसमान में अचानक सूरज निकल आने जैसा है! इसमें न किसी मंत्र को रटने की ज़रूरत होती है, न सांस रोकने की, और न ही किसी क्रमिक विचार की—तीव्र इच्छा-शक्ति (Icchā-śakti) से मन सीधे निर्विचार शुद्ध चेतना में चमक उठता है।',
+          simpleDeepHi:
+            'Abhinavagupta के Tantrāloka में Śāmbhavopāya को Icchā-upāya कहा गया है क्योंकि यह ज्ञान और क्रिया के बंटने से पहले की अविभाजित इच्छा में काम करता है। यह तीव्र शक्तिपात (śaktipāta) वाले साधकों के लिए है, जहाँ बिना किसी विचार-निर्माण (avikalpa) के आत्म-प्रकाशन (unmeṣa) घटता है—और इसके ऊपर केवल Anupāya (’बिना किसी साधन का आनंद-मार्ग’) आता है।',
           layer1_whatIsIt:
             'In **Abhinavagupta’s *Tantrāloka* (`R. S. Mishra 1999, pp. 22–210`)**, **Śāmbhavopāya** (“the Śiva-way” or *icchā-upāya*, means of pure Sovereign Will) is the highest of the three active paths to Self-Recognition. Requiring **zero discursive thought (`avikalpa` / `nirvikalpa`)**, zero ritual props, and zero breath-manipulation, it drops the aspirant directly into undivided **Paramaśiva** through a sudden, intense flash of unconditioned intuition (`pratibhā`).',
           layer2_whyItMattersAndAnalogy:
@@ -432,6 +500,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Śāktopāya & Āṇavopāya: Refining Thought (Jñāna) and Harnessing Embodiment (Kriyā)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'जो लोग सीधे निर्विचार अवस्था में नहीं टिक सकते, उनके लिए अभिनवगुप्त दो दयालु रास्ते देते हैं। Śāktopāya पैर में चुभे काँटे को दूसरे काँटे से निकालने जैसा है: यहाँ अशुद्ध भेदभाव वाले विचारों को हटाने के लिए एक शुद्ध विचार (’यह सब मेरी ही चेतना है’) का इस्तेमाल करके फिर दोनों को छोड़ दिया जाता है। वहीं Āṇavopāya मन की एकाग्रता के लिए सांस (prāṇa), शरीर के स्थान और बाहरी प्रतीकों का सहारा लेता है।',
+          simpleDeepHi:
+            'Śāktopāya (Jñāna-upāya) में sattarka और bhāvanā के ज़रिए aśuddha-vikalpas को śuddha-vikalpas में बदला जाता है ताकि māyīya-mala कट सके। वहीं Āṇavopāya (Kriyā-upāya) बुद्धि, प्राण, ध्वनि और बाहरी पूजा को संकुचित दायरे से निकालकर अद्वैत एकता की ओर मोड़ता है—और आखिर में ये दोनों मार्ग भी Śāmbhava और Anupāya में ही मिल जाते हैं।',
           layer1_whatIsIt:
             'For aspirants not yet ready for thought-free *Śāmbhavopāya*, **Abhinavagupta’s *Tantrāloka* (`R. S. Mishra 1999, pp. 22–210`)** provides two compassionate, systematic methods: **Śāktopāya (`Jñāna-upāya`)**, which uses **purified conceptual thought (`śuddha-vikalpa` / `sattarka`)** and inner **mantra-awareness (`ŚS 2`)** to dissolve impure dualistic concepts; and **Āṇavopāya (`Kriyā-upāya`)**, which harnesses the finite individual’s (`aṇu`) **breath (`prāṇa`), intellect (`buddhi`), body (`deha`), and external supports (`dhāraṇā, pūjā`)** (`ŚS 3`) to trace contraction back to freedom.',
           layer2_whyItMattersAndAnalogy:
@@ -449,6 +521,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Spanda: The Divine Creative Pulsation (Spanda Kārikās)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'एक जमी हुई झील ऊपर से शांत दिख सकती है, लेकिन हवा का एक झोंका उसकी बर्फ तोड़ देता है; जबकि जीवंत महासागर अपनी लहरों के उठने (unmeṣa) और समाने (nimeṣa) से कभी अलग नहीं होता। Spanda का अर्थ भौतिक जगह में हिलना-डुलना नहीं, बल्कि परम चेतना की वही हल्की, आनंदपूर्ण रचनात्मक धड़कन है जो हर अनुभव के भीतर चलती रहती है।',
+          simpleDeepHi:
+            'Spanda Kārikās (SK 1.1) के अनुसार शिव केवल आंखें खोलने और बंद करने मात्र से जगत को प्रकट और लीन करते हैं। यह न तो निष्क्रिय जड़ अद्वैत है और न ही बौद्ध दर्शन के अलग-अलग टूटे हुए क्षण, बल्कि एक अविभाज्य चेतन प्रवाह है—जिसे कोई भी साधक दो विचारों के बीच की संधि (sandhi) या किसी तीव्र भावना के पल में सीधे पकड़ सकता है।',
           layer1_whatIsIt:
             'Expounded in the ***Spanda Kārikās* (`Jaideva Singh 2014, pp. 119–139`)**, **Spanda** (literally “a slight, subtle throb or vibration”) is the **dynamic, rhythmic pulsation of Supreme Consciousness (`Paramaśiva`)**, oscillating effortlessly between **cosmic unfolding (`unmeṣa`)** and **infolding (`nimeṣa`)**. Crucially, *Spanda* is **not physical motion in space**, but the **unbounded vitality of *svātantrya***—remaining rock-still in its own non-dual essence even while pulsing as every thought, emotion, and galaxy.',
           layer2_whyItMattersAndAnalogy:
@@ -553,6 +629,8 @@ const suite: CourseStudySuite = {
         'Synthesizes **Meditation & Yogic Psychology** across Kaśmīra Śaivism and Śāktism (**Abhinavagupta’s *Tantrāloka*** via **Gopinath Kaviraj 1938**; *Tripurā Rahasya* pp. 150–185; **Arthur Avalon 1919**, *The Serpent Power*), the **Cosmology, Symbolism, Geometry, and 9 *Āvaraṇas* of *Śrīcakra*** (*Saundarya Laharī*, **Subrahmanya Sastri 1957, pp. 40–160**), and **Alexis Sanderson’s (1991)** historical-philosophical mapping of **Śaiva and Tantric traditions** (pp. 688–695).',
       simpleIntro:
         'How do meditation, sacred geometry, and history meet in Tantra? Think of the Śrī Cakra—a dazzling geometric diagram of interlocking triangles and lotus petals—as both a map of the universe and a mirror of your own inner psyche. In this rich concluding unit, you explore advanced Shaiva and Shakta methods: Abhinavagupta on non-dual awakening, the upper chapters of Soundarya Laharī and Tripurā Rahasya on inner knots (granthi-bheda) and supreme rest (turya), Arthur Avalon on kuṇḍalinī yoga, and historian Alexis Sanderson’s bird’s-eye map of Tantric traditions—followed by key scholarly and classic references that anchor further research.',
+      simpleIntroHi:
+        'तंत्र में ध्यान, पवित्र ज्यामिति और इतिहास आपस में कैसे मिलते हैं? Śrī Cakra—एक के भीतर एक गुंथे त्रिकोणों और कमल की पंखुड़ियों की एक चमकदार ज्यामितीय आकृति—को एक साथ ब्रह्मांड के नक्शे और आपके अपने भीतर के मन के आईने की तरह सोचिए। इस समृद्ध अंतिम unit में आप शैव और शाक्त साधना की ऊँचाइयों को देखते हैं: अद्वैत जागरण पर अभिनवगुप्त, भीतर की गाँठों (granthi-bheda) और चौथी अवस्था (turya) पर Soundarya Laharī व Tripurā Rahasya के अगले हिस्से, कुंडलिनी योग पर Arthur Avalon, और तांत्रिक परंपराओं के इतिहास पर Alexis Sanderson का विहंगम मानचित्र—साथ ही आगे के शोध के लिए ज़रूरी ग्रंथ।',
       readingGuides: [
         {
           citation: 'Kaviraj, G. & Yogeshwaranand (1938) — Tantrāloka (pp. 200–391)',
@@ -560,6 +638,10 @@ const suite: CourseStudySuite = {
             'These central sections of Abhinavagupta’s masterwork show how everyday tools—breath, subtle energy, sacred syllables, and initiation—are not mere superstition, but carefully designed ways of dissolving narrow ego boundaries until meditation and daily life flow together.',
           deepInsight:
             'Examining Abhinavagupta’s treatment of mantra-vīrya, temporal/spatial tattva-purification (adhva-śuddhi), and Tantric dīkṣā, this portion demonstrates how Trika liturgy interiorizes cosmic hierarchy into direct experiential realization of non-dual Śiva-nature.',
+          simpleTakeawayHi:
+            'अभिनवगुप्त के महान ग्रंथ के ये केंद्रीय हिस्से दिखाते हैं कि सांस, सूक्ष्म ऊर्जा, पवित्र अक्षर और दीक्षा जैसे रोज़मर्रा के साधन महज़ अंधविश्वास नहीं हैं, बल्कि अहं की तंग सीमाओं को गलाने के लिए बड़ी सावधानी से गढ़े गए तरीके हैं ताकि ध्यान और रोज़ की ज़िंदगी एक साथ बह सकें।',
+          deepInsightHi:
+            'मंत्र-वीर्य, काल और देश के तत्व-शुद्धिकरण (adhva-śuddhi) और तांत्रिक दीक्षा पर अभिनवगुप्त के विश्लेषण को परखते हुए, यह भाग दिखाता है कि कैसे त्रिक उपासना ब्रह्मांडीय क्रम को अद्वैत शिव-प्रकृति की सीधी अनुभूति में उतार देती है।',
         },
         {
           citation: 'Subrahmanya Sastri, S. (1957) — Soundarya Lahari (pp. 40–160)',
@@ -567,6 +649,10 @@ const suite: CourseStudySuite = {
             'The second half of Soundarya Laharī turns from cosmic philosophy toward intimate devotion and inner yoga—describing the Goddess’s beauty from crown to feet while encoding Śrī Vidyā meditation practices and the symbolic structure of the Śrī Cakra.',
           deepInsight:
             'These verses integrate poetic bhakti (bhakti-yoga) with esoteric Śrī Vidyā cosmology, mapping the nine enclosures (āvaraṇas) of the Śrī Cakra and subtle cakra visualization onto non-dual realization of Tripurasundarī.',
+          simpleTakeawayHi:
+            'Soundarya Laharī का दूसरा हिस्सा ब्रह्मांडीय दर्शन से आगे बढ़कर गहरी भक्ति और आंतरिक योग की ओर मुड़ता है—सिर से पैरों तक देवी के सौंदर्य का वर्णन करते हुए Śrī Vidyā ध्यान की विधियों और Śrī Cakra की प्रतीकात्मक संरचना को पिरोता है।',
+          deepInsightHi:
+            'ये श्लोक काव्यात्मक भक्ति-योग को गूढ़ Śrī Vidyā ब्रह्मांडशास्त्र के साथ जोड़ते हैं, Śrī Cakra के नौ आवरणों (āvaraṇas) और सूक्ष्म चक्र-ध्यान को Tripurasundarī के अद्वैत बोध पर लागू करते हैं।',
         },
         {
           citation: 'Ramanananda Saraswati, S. (1992) — Tripurā Rahasya',
@@ -574,6 +660,10 @@ const suite: CourseStudySuite = {
             'In this continuation of Tripurā Rahasya, the narrative shifts from philosophical puzzles toward deep inner practice—showing how steady inquiry and calm awareness untie emotional knots so truth becomes direct lived experience rather than book learning.',
           deepInsight:
             'Focusing on the Jñāna-khaṇḍa’s soteriological climax, this text analyzes levels of samādhi (savikalpa and nirvikalpa), the transcendence of mental impressions (vāsanās), and stabilized awakened awareness (sahaja-samādhi).',
+          simpleTakeawayHi:
+            'Tripurā Rahasya की इस अगली कड़ी में कहानी दार्शनिक पहेलियों से निकलकर गहन आंतरिक अभ्यास की ओर जाती है—दिखाती है कि कैसे निरंतर विचार और शांत जागरूकता भावनात्मक गाँठों को खोल देती हैं ताकि सत्य किताबी ज्ञान न रहकर सीधा जिया हुआ अनुभव बन जाए।',
+          deepInsightHi:
+            'ज्ञान-खंड के मोक्ष-संबधी शिखर पर केंद्रित यह ग्रंथ समाधि के स्तरों (सविकल्प और निर्विकल्प), मानसिक संस्कारों (vāsanās) से पार जाने और स्थिर जागृत अवस्था (सहज-समाधि) का विश्लेषण करता है।',
         },
         {
           citation: 'Tripurā Rahasya (pp. 150–185, cont.)',
@@ -581,6 +671,10 @@ const suite: CourseStudySuite = {
             'Pages 150–185 present the culminating dialogue on the fourth state of awareness (turya)—the silent, alert presence underlying waking, dreaming, and deep sleep—showing that liberation feels effortless once false doubts are seen through.',
           deepInsight:
             'These closing chapters differentiate yogic breath-suspension from wisdom-based non-dual realization, articulating jīvanmukti as unshakeable abidance in pure consciousness (cit) across all three ordinary states of experience.',
+          simpleTakeawayHi:
+            'पृष्ठ 150–185 जागरूकता की चौथी अवस्था (turya)—जागने, सपने देखने और गहरी नींद के नीचे मौजूद मौन, सतर्क उपस्थिति—पर अंतिम संवाद पेश करते हैं, और दिखाते हैं कि एक बार झूठे संदेह कट जाने के बाद मुक्ति बिल्कुल सहज लगती है।',
+          deepInsightHi:
+            'ये अंतिम अध्याय यौगिक श्वास-रोक और ज्ञान-आधारित अद्वैत बोध में अंतर करते हैं, तथा जीवनमुक्ति को अनुभव की तीनों सामान्य अवस्थाओं के पार शुद्ध चेतना (cit) में अडिग ठहराव के रूप में स्पष्ट करते हैं।',
         },
         {
           citation: 'Sanderson, A. (1991) — Śaivism and the Tantric Traditions',
@@ -588,6 +682,10 @@ const suite: CourseStudySuite = {
             'To newcomers, Tantra can look like a confusing soup of names and sects. Historian Alexis Sanderson draws a crystal-clear family tree, separating mainstream Vedic worship from Tantric paths (Atimārga and Mantramārga) and showing how Kashmir’s non-dualists reshaped older fierce cults into subtle philosophy.',
           deepInsight:
             'Sanderson’s landmark typology reconstructs the historical evolution from Pāśupata/Kāpālika Atimārga asceticism to Śaiva Siddhānta dualism and non-dual Bhairava/Śākta Mantramārga traditions (Trika, Krama, Kaula, Śrī Vidyā), explaining Abhinavagupta’s exegetical synthesis.',
+          simpleTakeawayHi:
+            'नए पाठकों को तंत्र अक्सर नामों और पंथों की एक उलझाने वाली खिचड़ी लग सकता है। इतिहासकार Alexis Sanderson एक बिल्कुल साफ वंश-वृक्ष खींचते हैं, मुख्यधारा की वैदिक पूजा को तांत्रिक मार्गों (Atimārga और Mantramārga) से अलग करते हैं और दिखाते हैं कि कैसे काश्मीर के अद्वैतवादियों ने पुराने उग्र पंथों को सूक्ष्म दर्शन में ढाला।',
+          deepInsightHi:
+            'Sanderson का ऐतिहासिक वर्गीकरण पाशुपत/कापालिक अतिमार्ग तपस्या से शैव सिद्धांत के द्वैतवाद और अद्वैत भैरव/शाक्त मंत्रमार्ग परंपराओं (त्रिक, क्रम, कौल, श्री विद्या) तक के विकास का पुनर्निर्माण करता है, और अभिनवगुप्त के व्याख्यात्मक संश्लेषण को समझाता है।',
         },
         {
           citation: 'Avalon, A. (1919) — The Serpent Power (pp. xxiii–xlvii, 90–295)',
@@ -595,6 +693,10 @@ const suite: CourseStudySuite = {
             'Arthur Avalon (Sir John Woodroffe) introduced English readers to Kuṇḍalinī Yoga—imagining dormant spiritual energy coiled at the base of the spine, rising step by step through six inner centers (cakras) and piercing three psychological ’knots’ to awaken clarity.',
           deepInsight:
             'Combining the Ṣaṭ-cakra-nirūpaṇa and Pādukā-pañcaka with comparative analysis, Avalon translates Tantric subtle-body physiology (prāṇa, nāḍīs, granthi-bheda, layayoga) into systematic philosophical terms while distinguishing Tantric embodiment from anti-bodily asceticism.',
+          simpleTakeawayHi:
+            'Arthur Avalon (Sir John Woodroffe) ने अंग्रेजी पाठकों को कुंडलिनी योग से परिचित कराया—रीढ़ के आधार पर कुंडली मारकर बैठी आध्यात्मिक ऊर्जा का चित्र, जो छह भीतर के केंद्रों (cakras) से ऊपर उठकर और तीन मानसिक ’गाँठों’ को भेदकर स्पष्टता जगाती है।',
+          deepInsightHi:
+            'षट्-चक्र-निरूपण और पादुका-पंचक को तुलनात्मक विश्लेषण के साथ जोड़ते हुए, Avalon तांत्रिक सूक्ष्म शरीर विज्ञान (प्राण, नाड़ी, ग्रंथि-भेद, लययोग) का व्यवस्थित दार्शनिक अनुवाद करते हैं और तांत्रिक देह-भाव को शरीर-विरोधी तपस्या से अलग करते हैं।',
         },
         {
           citation: 'Singh, J. (1989) — Abhinavagupta: A Trident of Wisdom (Recommended)',
@@ -602,6 +704,10 @@ const suite: CourseStudySuite = {
             'This translation of Abhinavagupta’s commentary on the Parātrīśikā shows how the sacred Sanskrit alphabet itself becomes a living map of creation—from silent pure awareness down to spoken words and back again.',
           deepInsight:
             'Abhinavagupta’s Parātrīśikā-vivaraṇa (translated by Jaideva Singh, SUNY Press, Albany) develops Trika’s linguistic metaphysics of Parā-vāk (supreme speech) and māṭṛkā-cakra, uniting phonetic cosmology with instant liberation via anuttara consciousness.',
+          simpleTakeawayHi:
+            'परात्रीशिका पर अभिनवगुप्त की टीका का यह अनुवाद दिखाता है कि कैसे पवित्र संस्कृत वर्णमाला खुद सृष्टि का एक जीवंत नक्शा बन जाती है—मौन शुद्ध चेतना से लेकर बोले जाने वाले शब्दों तक और फिर वापस लौटते हुए।',
+          deepInsightHi:
+            'अभिनवगुप्त की परात्रीशिका-विवरण (अनुवाद: जयदेव सिंह) परा-वाक् और मातृका-चक्र की त्रिक भाषा-तत्वमीमांसा का विकास करती है, जो ध्वनि ब्रह्मांडशास्त्र को अनुत्तर चेतना के माध्यम से तत्काल मुक्ति से जोड़ती है।',
         },
         {
           citation: 'Avalon, A. (1965) — Kulārṇava Tantra (Recommended)',
@@ -609,6 +715,10 @@ const suite: CourseStudySuite = {
             'Reading the full Kulārṇava Tantra reveals how Kaula philosophy balances strict ethical and spiritual training with fearless freedom—insisting that true Tantra demands mastery over impulse, not indulgence.',
           deepInsight:
             'As a foundational Kaula scripture, the complete Kulārṇava Tantra details the qualification of guru and disciple, the hierarchy of ācāras, and the non-dual transmutation of ritual ingredients into contemplative awareness.',
+          simpleTakeawayHi:
+            'पूरा Kulārṇava Tantra पढ़ने पर पता चलता है कि कौल दर्शन सख्त नैतिक-आध्यात्मिक प्रशिक्षण और निडर स्वतंत्रता के बीच संतुलन कैसे बनाता है—यह ज़ोर देते हुए कि सच्चा तंत्र आवेगों पर विजय मांगता है, खुली छूट नहीं।',
+          deepInsightHi:
+            'एक आधारभूत कौल ग्रंथ के रूप में, संपूर्ण Kulārṇava Tantra गुरु और शिष्य की योग्यता, आचारों के क्रम और पूजा सामग्री को ध्यानात्मक चेतना में अद्वैत रूप से रूपांतरित करने का विस्तृत विवरण देता है।',
         },
         {
           citation: 'Dyczkowski, M. S. G. (1987) — The Doctrine of Vibration (Recommended)',
@@ -616,6 +726,10 @@ const suite: CourseStudySuite = {
             'Mark Dyczkowski explains Kashmir Shaivism’s central metaphor—the universe as a joyous rhythmic vibration (spanda)—in clear, philosophical English, contrasting it neatly with Śaṃkara’s static view of illusion.',
           deepInsight:
             'Dyczkowski’s scholarly monograph reconstructs the Spanda school’s ontology, epistemic theory of reflective awareness (vimarśa), and soteriological psychology, showing how dynamic monism preserves both cosmic creativity and absolute unity.',
+          simpleTakeawayHi:
+            'Mark Dyczkowski काश्मीर शैव दर्शन के मुख्य रूपक—ब्रह्मांड एक आनंदमय लयबद्ध कंपन (spanda) है—को साफ दार्शनिक अंग्रेजी में समझाते हैं, और इसकी तुलना शंकराचार्य के स्थिर मायावाद से बड़ी खूबी से करते हैं।',
+          deepInsightHi:
+            'Dyczkowski का यह शोध-ग्रंथ स्पंद संप्रदाय की सत्तामीमांसा, विमर्श (reflective awareness) के ज्ञान-सिद्धांत और मुक्ति-मनोविज्ञान को पुनर्गठित करता है, यह दिखाते हुए कि गतिशील अद्वैतवाद कैसे सृष्टि की रचनात्मकता और परम एकता दोनों को बचाए रखता है।',
         },
         {
           citation: 'Dyczkowski, M. S. G. (1992) — The Aphorisms of Śiva: Bhāskara’s Vārttika (Recommended)',
@@ -623,6 +737,10 @@ const suite: CourseStudySuite = {
             'While Kṣemarāja reads the Śiva Sūtras through a strongly non-dual lens, Bhāskara’s older commentary emphasizes disciplined yogic effort and step-by-step practice—giving you a second traditional angle on the same text.',
           deepInsight:
             'Translating Bhāskara’s Śivasūtravārttika, Dyczkowski illuminates early exegetical diversity within Kashmir Shaivism, highlighting subtle doctrinal contrasts between Bhāskara’s practice-oriented reading and Kṣemarāja’s later Pratyabhijñā-infused Vimarśinī.',
+          simpleTakeawayHi:
+            'जहाँ क्षेमराज Śiva Sūtras को गहरे अद्वैत के चश्मे से पढ़ते हैं, वहीं भास्कर की पुरानी टीका अनुशासित यौगिक प्रयास और क्रमिक अभ्यास पर ज़ोर देती है—जिससे आपको उसी ग्रंथ को देखने का एक दूसरा पारंपरिक कोण मिलता है।',
+          deepInsightHi:
+            'भास्कर के शिवसूत्रवार्त्तिक का अनुवाद करके, Dyczkowski काश्मीर शैव दर्शन के भीतर शुरुआती व्याख्यात्मक विविधता को उजागर करते हैं और भास्कर के अभ्यास-प्रधान पाठ तथा क्षेमराज की परवर्ती प्रत्यभिज्ञा-युक्त विमर्षिणी के सूक्ष्म सैद्धांतिक अंतर दिखाते हैं।',
         },
         {
           citation: 'Dwivedi, R. C., & Rastogi, N. (1987) — Abhinavagupta’s Tantrāloka (Recommended)',
@@ -630,6 +748,10 @@ const suite: CourseStudySuite = {
             'This landmark scholarly edition preserves Abhinavagupta’s complete Tantrāloka together with Jayaratha’s indispensable commentary—the gold-standard reference for anyone checking exact Sanskrit arguments.',
           deepInsight:
             'Dwivedi and Rastogi’s critical multi-volume edition of the Tantrāloka with Jayaratha’s Viveka provides the authoritative Sanskrit textual apparatus for advanced research in Trika metaphysics, ritual hermeneutics, and aesthetic-mystical synthesis.',
+          simpleTakeawayHi:
+            'यह प्रतिष्ठित विद्वत्तापूर्ण संस्करण अभिनवगुप्त के संपूर्ण Tantrāloka को जयरथ की अनिवार्य टीका के साथ सुरक्षित रखता है—जो सटीक संस्कृत तर्कों की जांच करने वाले किसी भी शोधकर्ता के लिए सबसे प्रामाणिक संदर्भ है।',
+          deepInsightHi:
+            'द्विवेदी और रस्तोगी द्वारा जयरथ के ’विवेक’ के साथ संपादित Tantrāloka का यह आलोचनात्मक बहु-खंडीय संस्करण त्रिक तत्वमीमांसा, अनुष्ठान-व्याख्या और सौंदर्यशास्त्रीय-रहस्यवादी संश्लेषण में उच्च शोध के लिए प्रामाणिक संस्कृत पाठ प्रदान करता है।',
         },
         {
           citation: 'Kramrisch, S. (1981) — The Presence of Śiva (Recommended)',
@@ -637,6 +759,10 @@ const suite: CourseStudySuite = {
             'Art historian Stella Kramrisch brings myth, sculpture, and philosophy together—helping you picture how Śiva’s paradoxical myths of stillness and wild dance mirror the philosophy of Shaivism.',
           deepInsight:
             'Kramrisch traces Śiva’s mythic iconography from Vedic Rudra through Purāṇic narratives and temple art, demonstrating how visual symbolism embodies non-dual paradoxes of ascetic withdrawal and creative immanence.',
+          simpleTakeawayHi:
+            'कला इतिहासकार Stella Kramrisch मिथक, मूर्तिकला और दर्शन को एक साथ लाती हैं—जिससे आपको यह कल्पना करने में मदद मिलती है कि निश्चलता और तांडव के बीच झूलते शिव के विरोधाभासी मिथक शैव दर्शन को कैसे प्रतिबिंबित करते हैं।',
+          deepInsightHi:
+            'Kramrisch वैदिक रुद्र से लेकर पौराणिक कथाओं और मंदिर कला तक शिव की पौराणिक प्रतिमा-विद्या का पता लगाती हैं, और दिखाती हैं कि दृश्य प्रतीक कैसे वैरागी अलगाव और रचनात्मक अंतर्निहितता के अद्वैत विरोधाभासों को साकार करते हैं।',
         },
         {
           citation: 'Mishra, R. S. (1999) — Essentials of Tantrāloka (Recommended)',
@@ -644,6 +770,10 @@ const suite: CourseStudySuite = {
             'Mishra’s full companion volume provides a readable roadmap through all thirty-seven chapters of Abhinavagupta’s giant Tantrāloka, so students never lose the big picture amidst technical detail.',
           deepInsight:
             'Covering both the philosophical āhnikas (1–12) and ritual-yogic chapters (13–37), Mishra’s complete survey clarifies how Tantrāloka integrates Trika theology, subtle cosmology, and initiation structures into one coherent system.',
+          simpleTakeawayHi:
+            'Mishra का पूरा ग्रंथ अभिनवगुप्त के विशाल Tantrāloka के सभी सैंतीस अध्यायों का एक पठनीय रोडमैप देता है, ताकि विद्यार्थी तकनीकी बारीकियों के बीच कभी भी बड़ी तस्वीर न खोएँ।',
+          deepInsightHi:
+            'दार्शनिक आह्निकों (1–12) और यौगिक-अनुष्ठान अध्यायों (13–37) दोनों को समेटते हुए, Mishra का संपूर्ण सर्वेक्षण स्पष्ट करता है कि Tantrāloka कैसे त्रिक धर्मशास्त्र, सूक्ष्म ब्रह्मांडशास्त्र और दीक्षा ढाँचों को एक सुसंगत प्रणाली में पिरोता है।',
         },
         {
           citation: 'Sanderson, A. (1991) — Śaivism and the Tantric Traditions (Recommended)',
@@ -651,6 +781,10 @@ const suite: CourseStudySuite = {
             'Returning to Sanderson’s essay as an overall reference helps tie Unit 1’s Shaiva texts and Unit 2’s Shakta lineages into one clear historical map.',
           deepInsight:
             'Used across units as a structural anchor, Sanderson’s essay clarifies cross-tradition borrowings between Kashmir’s Trika/Krama streams and South Indian Śrī Vidyā.',
+          simpleTakeawayHi:
+            'एक समग्र संदर्भ के रूप में Sanderson के निबंध पर फिर से लौटना Unit 1 के शैव ग्रंथों और Unit 2 की शाक्त परंपराओं को एक ही साफ ऐतिहासिक नक्शे में जोड़ने में मदद करता है।',
+          deepInsightHi:
+            'संपूर्ण इकाइयों में एक संरचनात्मक आधार के रूप में प्रयुक्त, Sanderson का यह निबंध काश्मीर की त्रिक/क्रम धाराओं और दक्षिण भारतीय श्री विद्या के बीच हुए परस्पर परंपरागत आदान-प्रदान को स्पष्ट करता है।',
         },
         {
           citation: 'Singh, J. (1979) — Śiva Sūtras: The Yoga of Supreme Identity (Recommended)',
@@ -658,6 +792,10 @@ const suite: CourseStudySuite = {
             'Jaideva Singh’s beloved translation pairs the Śiva Sūtras with Kṣemarāja’s commentary and thoughtful English notes—making terse aphorisms clear even for first-time readers.',
           deepInsight:
             'Singh’s translation of Kṣemarāja’s Śivasūtravimarśinī remains the classic English entry into Kashmir Shaiva hermeneutics, preserving exact technical terminology (vimarśa, upāya, śaktipāta) alongside accessible exegesis.',
+          simpleTakeawayHi:
+            'जयदेव सिंह का यह लोकप्रिय अनुवाद Śiva Sūtras को क्षेमराज की टीका और विचारशील अंग्रेजी टिप्पणियों के साथ जोड़ता है—जिससे पहली बार पढ़ने वालों के लिए भी संक्षिप्त सूत्र आसान हो जाते हैं।',
+          deepInsightHi:
+            'क्षेमराज की शिवसूत्रविमर्षिणी का सिंह द्वारा किया गया अनुवाद आज भी काश्मीर शैव व्याख्याशास्त्र में प्रवेश का क्लासिक अंग्रेजी माध्यम है, जो सुगम व्याख्या के साथ सटीक तकनीकी शब्दावली (विमर्श, उपाय, शक्तिपात) को सुरक्षित रखता है।',
         },
         {
           citation: 'Brooks, D. R. (1992) — Auspicious Wisdom (Supplementary)',
@@ -665,6 +803,10 @@ const suite: CourseStudySuite = {
             'Douglas Brooks tells the fascinating story of how Śrī Vidyā—a Goddess-centered Tantric tradition—became deeply respected across South India, bridging Vedic orthodoxy and esoteric inner yoga.',
           deepInsight:
             'Brooks’s ethnographic and textual study of South Indian Śrī Vidyā examines the interplay between Samaya (’orthodox’/internal) and Kaula orientations, illuminating how ritual symbolism and Bhāskararāya’s exegesis shaped modern Śāktism.',
+          simpleTakeawayHi:
+            'Douglas Brooks यह रोचक कहानी बताते हैं कि कैसे Śrī Vidyā—एक देवी-केंद्रित तांत्रिक परंपरा—वैदिक परंपरा और आंतरिक योग के बीच पुल बनाते हुए पूरे दक्षिण भारत में बेहद सम्मानित हुई।',
+          deepInsightHi:
+            'दक्षिण भारतीय श्री विद्या पर Brooks का नृवंशविज्ञान और पाठ-आधारित अध्ययन समय (समयाचार/आंतरिक) और कौल प्रवृत्तियों के परस्पर संबंध की जांच करता है, यह उजागर करते हुए कि कैसे अनुष्ठानिक प्रतीकवाद और भास्करराय की व्याख्या ने आधुनिक शाक्त धर्म को आकार दिया।',
         },
         {
           citation: 'Brooks, D. R. (1990) — The Secret of the Three Cities (Supplementary)',
@@ -672,6 +814,10 @@ const suite: CourseStudySuite = {
             'Using the Tripurā Upaniṣad and classical commentaries, Brooks unpacks what the ’Three Cities’ of the Goddess mean—both as outer cosmic worlds and as three states of your own waking, dreaming, and sleeping mind.',
           deepInsight:
             'Analyzing Tripurā Upaniṣad alongside Bhāskararāya’s commentary, Brooks demonstrates how Śrī Vidyā hermeneutics bridges Vedic authority and Tantric Śākta metaphysics through śrīcakra and mantra symbolism.',
+          simpleTakeawayHi:
+            'त्रिपुरा उपनिषद और शास्त्रीय टीकाओं की मदद से Brooks समझाते हैं कि देवी के ’तीन शहरों’ (Three Cities) का क्या अर्थ है—बाहरी ब्रह्मांडीय लोकों के रूप में भी और आपके अपने जागने, सपने देखने और गहरी नींद वाले मन की तीन अवस्थाओं के रूप में भी।',
+          deepInsightHi:
+            'भास्करराय की टीका के साथ त्रिपुरा उपनिषद का विश्लेषण करते हुए, Brooks दिखाते हैं कि श्री विद्या व्याख्याशास्त्र श्रीचक्र और मंत्र प्रतीकवाद के ज़रिए वैदिक प्रामाणिकता व तांत्रिक शाक्त तत्वमीमांसा को कैसे जोड़ता है।',
         },
         {
           citation: 'Hughes, J. (Ed.) (2002) — Śiva Sūtras: The Supreme Awakening (Supplementary)',
@@ -679,6 +825,10 @@ const suite: CourseStudySuite = {
             'Guided by the living oral teaching of Kashmir master Swami Lakshmanjoo, this edition brings the Śiva Sūtras to life as practical meditation advice rather than dry museum prose.',
           deepInsight:
             'Preserving Swami Lakshmanjoo’s unbroken Kashmir oral lineage (sampradāya) alongside Kṣemarāja’s Vimarśinī, Hughes highlights subtle meditative nuances in the transition between Āṇava, Śākta, and Śāmbhava awareness.',
+          simpleTakeawayHi:
+            'काश्मीर के गुरु स्वामी लक्ष्मणजू की जीवित मौखिक परंपरा से निर्देशित यह संस्करण Śiva Sūtras को किसी नीरस संग्रहालय के गद्य के बजाय व्यावहारिक ध्यान के निर्देश के रूप में जीवंत कर देता है।',
+          deepInsightHi:
+            'क्षेमराज की विमर्षिणी के साथ स्वामी लक्ष्मणजू की अखंड काश्मीरी मौखिक परंपरा (संप्रदाय) को सहेजते हुए, Hughes आणव, शाक्त और शांभव जागरूकता के बीच के संक्रमण की सूक्ष्म ध्यानात्मक बारीकियों को रेखांकित करते हैं।',
         },
         {
           citation: 'Jones, A., & Ryan, J. D. (2006) — Encyclopedia of Hinduism (Supplementary)',
@@ -686,6 +836,10 @@ const suite: CourseStudySuite = {
             'Whenever an unfamiliar deity, scripture, or philosophical term pops up while reading Tantra, this handy encyclopedia gives quick, reliable background entries without bogging you down.',
           deepInsight:
             'Useful as a rapid reference lexicon for cross-checking Purāṇic myths, Āgamic lineages, technical Sanskrit terms, and regional Śaiva–Śākta developments across Indian religious history.',
+          simpleTakeawayHi:
+            'जब भी तंत्र पढ़ते समय कोई अनजान देवता, ग्रंथ या दार्शनिक शब्द सामने आए, तो यह सुविधाजनक विश्वकोश बिना उलझाए तुरंत और विश्वसनीय पृष्ठभूमि की जानकारी देता है।',
+          deepInsightHi:
+            'भारतीय धार्मिक इतिहास में पौराणिक कथाओं, आगम परंपराओं, तकनीकी संस्कृत शब्दों और क्षेत्रीय शैव–शाक्त विकास की त्वरित जांच के लिए एक उपयोगी संदर्भ कोश।',
         },
         {
           citation: 'Muktananda, S. (1983) — Play of Consciousness (Supplementary)',
@@ -693,6 +847,10 @@ const suite: CourseStudySuite = {
             'Swami Muktananda writes a candid spiritual autobiography describing what kuṇḍalinī awakening and meditation experiences felt like from the inside—offering an accessible modern glimpse of Kashmir Shaivism in practice.',
           deepInsight:
             'Written in the Siddha Yoga stream inspired by Kashmir Shaivism, Muktananda’s memoir illustrates the lived phenomenology of śaktipāta (descent of grace) and spontaneous kriyās as framed by Pratyabhijñā non-dualism.',
+          simpleTakeawayHi:
+            'स्वामी मुक्तानंद एक सच्ची आध्यात्मिक आत्मकथा लिखते हैं जिसमें वे बताते हैं कि कुंडलिनी जागरण और ध्यान के अनुभव भीतर से कैसे महसूस हुए—जो अभ्यास में काश्मीर शैव दर्शन की एक सहज आधुनिक झलक देता है।',
+          deepInsightHi:
+            'काश्मीर शैव दर्शन से प्रेरित सिद्ध योग धारा में लिखा गया मुक्तानंद का संस्मरण प्रत्यभिज्ञा अद्वैतवाद के ढाँचे में शक्तिपात (अनुग्रह के अवतरण) और सहज क्रियाओं के जिए हुए अनुभवशास्त्र को दर्शाता है।',
         },
         {
           citation: 'Rastogi, N. (2015) — Introduction to the Tantrāloka (Supplementary)',
@@ -700,6 +858,10 @@ const suite: CourseStudySuite = {
             'Navjivan Rastogi guides readers carefully into Abhinavagupta’s philosophical method—explaining how Abhinavagupta connects aesthetics, scriptural authority, and inner experience into one unified worldview.',
           deepInsight:
             'Rastogi offers an authoritative structural and methodological prolegomenon to Tantrāloka, unpacking Abhinavagupta’s hermeneutic of āgama, reason (tarka), and aesthetic-mystical recognition (pratyabhijñā).',
+          simpleTakeawayHi:
+            'नवजीवन रस्तोगी पाठकों को बड़ी सावधानी से अभिनवगुप्त की दार्शनिक पद्धति में ले जाते हैं—समझाते हुए कि कैसे अभिनवगुप्त सौंदर्यशास्त्र, शास्त्र प्रमाण और भीतरी अनुभव को एक एकीकृत विश्व-दृष्टि में जोड़ते हैं।',
+          deepInsightHi:
+            'रस्तोगी Tantrāloka के लिए एक प्रामाणिक संरचनात्मक और पद्धतिगत भूमिका प्रस्तुत करते हैं, जिसमें वे आगम, तर्क और सौंदर्यात्मक-रहस्यवादी प्रत्यभिज्ञा के अभिनवगुप्त के व्याख्या-शास्त्र को खोलते हैं।',
         },
         {
           citation: 'Sen Sharma, D. B. (1994) — The Philosophy of Sivasutra (Supplementary)',
@@ -707,6 +869,10 @@ const suite: CourseStudySuite = {
             'Sen Sharma gives a concise, systematic account of the Śiva Sūtras as philosophy—showing clearly how bondage happens and how each of the three practices undoes it.',
           deepInsight:
             'Analyzing the Śiva Sūtras in relation to Pratyabhijñā and Sāṃkhya–Yoga categories, Sen Sharma clarifies the ontological status of māyā, the three malas, and the graded phenomenology of upāyas.',
+          simpleTakeawayHi:
+            'सेन शर्मा दर्शन के रूप में Śiva Sūtras का एक संक्षिप्त, व्यवस्थित विवरण देते हैं—साफ़-साफ़ दिखाते हुए कि बंधन कैसे होता है और तीनों अभ्यासों में से प्रत्येक उसे कैसे खोलता है।',
+          deepInsightHi:
+            'प्रत्यभिज्ञा और सांख्य–योग श्रेणियों के संदर्भ में Śiva Sūtras का विश्लेषण करते हुए, सेन शर्मा माया की सत्ताशास्त्रीय स्थिति, तीन मलों और उपायों के क्रमिक अनुभवशास्त्र को स्पष्ट करते हैं।',
         },
         {
           citation: 'Subramuniya, S. (2005) — Satguru Sivaya Saiva Dharma Sastra (Supplementary)',
@@ -714,6 +880,10 @@ const suite: CourseStudySuite = {
             'This modern handbook outlines daily ethics, temple culture, and meditative practice in living Shaiva communities, helping connect ancient philosophy to contemporary religious life.',
           deepInsight:
             'Representing contemporary Śaiva Siddhānta and monastic practice, this text provides comparative context for how ritual ethics, guru-paramparā, and devotional discipline function in living Shaiva traditions.',
+          simpleTakeawayHi:
+            'यह आधुनिक पुस्तिका जीवित शैव समुदायों में दैनिक नैतिकता, मंदिर संस्कृति और ध्यान अभ्यास की रूपरेखा देती है, जिससे प्राचीन दर्शन को समकालीन धार्मिक जीवन से जोड़ने में मदद मिलती है।',
+          deepInsightHi:
+            'समकालीन शैव सिद्धांत और मठवासी अभ्यास का प्रतिनिधित्व करते हुए, यह ग्रंथ इस बात का तुलनात्मक संदर्भ प्रदान करता है कि जीवित शैव परंपराओं में अनुष्ठानिक नैतिकता, गुरु-परंपरा और भक्तिमय अनुशासन कैसे काम करते हैं।',
         },
         {
           citation: 'Urban, H. (2009) — Power of Tantra (Supplementary)',
@@ -721,6 +891,10 @@ const suite: CourseStudySuite = {
             'Hugh Urban examines why ’Tantra’ means power, secrecy, and taboo-breaking in some periods—and why Western pop culture turned it into something totally different—giving sharp historical context.',
           deepInsight:
             'Urban situates Assamese and broader Indian Śākta Tantra within political, royal, and colonial power networks, demonstrating how ritual transgression and secrecy operated as contested forms of symbolic capital.',
+          simpleTakeawayHi:
+            'Hugh Urban जांचते हैं कि कुछ दौर में ’तंत्र’ का अर्थ शक्ति, गोपनीयता और वर्जनाएँ तोड़ने से क्यों जुड़ा—और पश्चिमी पॉप संस्कृति ने इसे कुछ बिल्कुल अलग रूप क्यों दे दिया—जिससे एक तीखा ऐतिहासिक संदर्भ मिलता है।',
+          deepInsightHi:
+            'Urban असमिया और व्यापक भारतीय शाक्त तंत्र को राजनीतिक, राजसी और औपनिवेशिक सत्ता के जाल में रखकर देखते हैं, और दिखाते हैं कि अनुष्ठानिक अतिक्रमण व गोपनीयता ने प्रतीकात्मक पूंजी के विवादित रूपों की तरह कैसे काम किया।',
         },
       ],
       concepts: [
@@ -728,6 +902,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Meditation & Yogic Psychology: Kuṇḍalinī, Granthi-Bheda, Samādhi & Turya',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'तांत्रिक योग मन को ज़बरदस्ती बांधकर रोकने (citta-nirodha as suppression) के बजाय एक समन्वित जागरण में विश्वास रखता है। जैसे किसी मटमैली नदी को बांध बनाकर बिल्कुल जाम कर देने के बजाय, उसे सही दिशा देकर साफ कर दिया जाए—वैसे ही Avalon, अभिनवगुप्त और Tripurā Rahasya सिखाते हैं कि Kuṇḍalinī को केंद्रों से ऊपर उठाकर खुली आँखों वाली सहज समाधि (Sahaja-Samādhi / Turya) में जीना ही असली लक्ष्य है।',
+          simpleDeepHi:
+            'Ṣaṭ-Cakra-Nirūpaṇa और Laya-Yoga में Kuṇḍalinī नीचे से ऊपर छह चक्रों (Mūlādhāra से Ājñā) और तीन गाँठों—Brahmā-granthi, Viṣṇu-granthi और Rudra-granthi—को भेदती हुई तत्वों को एक-दूसरे में लय करके Sahasrāra तक पहुँचती है। वहीं Tantrāloka और Tripurā Rahasya जड़ शून्य समाधि के बजाय Turya अवस्था को सर्वोच्च मानते हैं, जहाँ जागने, सपने और नींद के पार भी शुद्ध चेतना बनी रहती है।',
           layer1_whatIsIt:
             'Across **Abhinavagupta’s *Tantrāloka* (`Kaviraj 1938, pp. 200–391`)**, **Tripurā Rahasya (`Saraswati 1992, pp. 150–185`)**, and **Arthur Avalon’s *The Serpent Power* (`1919, pp. xxiii–xlvii & 90–295`)**, **Tantric yogic psychology** rejects violent repression of the mind (`citta-nirodha` as forced suppression) in favor of **integrative awakening**: ascending **Kuṇḍalinī** pierces the **three psychic knots (`granthis`)** along the subtle spine, while contemplative **samādhi** reveals the fourth witness-dimension (**Turya**) permeating waking, dreaming, and deep sleep (`jīvanmukti`).',
           layer2_whyItMattersAndAnalogy:
@@ -745,6 +923,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Śrī Cakra: Cosmology, Geometry & The Nine Āvaraṇas (Enclosures)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Saundarya Laharī में गाया गया Śrīcakra (Śrī Yantra) शाक्त ब्रह्मांडशास्त्र का सबसे प्रसिद्ध ज्यामितीय नक्शा है—मानो ब्रह्मांड का एक hologram जो दोनों दिशाओं में काम करता है! बीच के केंद्र बिंदु (Bindu) से बाहर की ओर देखने पर यह दिखता है कि कैसे असीम Śiva–Śakti संसार के रूप में फैलते हैं (Sṛṣṭi-krama); और बाहर की चौकोर दीवार से केंद्र की ओर लौटने पर यह ध्यान की वापसी यात्रा (Saṃhāra-krama) बन जाता है।',
+          simpleDeepHi:
+            'ज्यामितीय रूप से इसमें ऊपर की ओर मुँह वाले 4 Śiva त्रिकोण और नीचे की ओर मुँह वाले 5 Śakti त्रिकोण आपस में गुंथकर 43 छोटे त्रिकोण बनाते हैं। पूरे Śrīcakra को 9 आवरणों (Āvaraṇas) में पूजा जाता है—सबसे बाहरी चौकोर Bhūpura (Trailokyamohana), फिर 16-दल व 8-दल कमल, 14, 10, 10 और 8 त्रिकोणों के घेरे, बीच का 1 त्रिकोण, और एकदम केंद्र में स्थित परम आनंदमय Bindu (Sarvānandamaya)।',
           layer1_whatIsIt:
             'The **Śrīcakra (`Śrī Yantra`)**, celebrated in *Saundarya Laharī* (**Subrahmanya Sastri 1957, pp. 40–160**), is the supreme **geometric diagram of Śākta cosmology and meditation**. Composed of **4 upward-pointing *Śiva* triangles (`śrīkaṇṭhas`)** interlocking with **5 downward-pointing *Śakti* triangles (`śivayuvatis`)** around a central **Bindu**, its intersections generate **43 triangles** (44 counting the *Bindu*) organized across **9 concentric enclosures (`navāvaraṇa`)**—each presided over by specific **Yoginī deities** and mapped directly onto the **36 *tattvas*** and the human subtle body.',
           layer2_whyItMattersAndAnalogy:
@@ -762,6 +944,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Alexis Sanderson (1991): Historical-Philosophical Typology of Śaivism & Śākta Tantra',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Alexis Sanderson से पहले किताबें अक्सर सारे तंत्रों को ’जादू-टोना’ कह देती थीं या काश्मीर शैव दर्शन व दक्षिण की Śrī Vidyā को बिल्कुल अलग-थलग द्वीप मान लेती थीं। Sanderson (1991) हमें एक साफ ऐतिहासिक वंश-वृक्ष देते हैं—जैसे वैरागी संन्यासियों के रास्ते (Atimārga) से शुरू होकर गृहस्थ और दीक्षित साधकों के व्यापक रास्ते (Mantramārga) तक की विकास-कथा।',
+          simpleDeepHi:
+            'Sanderson दिखाते हैं कि Atimārga (जैसे पाशुपत) जहाँ कठोर वैराग्य से केवल मोक्ष चाहता था, वहीं Mantramārga ने भोग और मुक्ति (bhukti + mukti) दोनों को अपनाया। इसके भीतर द्वैतवादी Śaiva Siddhānta से अलग, उग्र शाक्त-प्रभावित अद्वैत धाराएँ (Trika, Krama, Kaula) विकसित हुईं—जिन्हें बाद में Abhinavagupta ने परिष्कृत किया और दक्षिण भारत की Śrīvidyā ने Tripurasundarī व Śrīcakra के सौम्य और शुभ रूप में ढाला।',
           layer1_whatIsIt:
             'In his landmark study **“Śaivism and the Tantric Traditions” (`1991, pp. 688–695`)**, Oxford Indologist **Alexis Sanderson** maps the historical and philosophical architecture uniting **Kaśmīra Śaivism** and **Śāktism**. Sanderson distinguishes the early ascetic **Atimārga** (`Pāśupatas, Lākulas`) from the householder-and-initiatory **Mantramārga**, and traces how non-dual Śākta-infused traditions (**Krama, Trika, Kaula, and Śrīvidyā**) broke past **dualistic *Śaiva Siddhānta*** by elevating **Śakti, aesthetic non-duality, and the transcendence of orthodox purity rules**.',
           layer2_whyItMattersAndAnalogy:

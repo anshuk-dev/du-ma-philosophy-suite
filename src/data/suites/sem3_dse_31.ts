@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Today, "meditation" often sounds like a quick phone app for stress relief after work. In classical Indian philosophy, contemplation was something far more radical: a rigorous method for training attention, dismantling illusions about who you are, and attaining complete inner freedom. This course studies meditation directly through primary texts and major modern scholars. First, we read early Upanisads—from the vivid chariot image of mind-control in the Katha Upanisad to six-limbed yoga in the Maitri. Next, we enter early Buddhist mindfulness (Satipatthana), learning how calm awareness observes body, feelings, mind, and mental patterns. Then modern scholars compare two Buddhist styles: deep absorption versus bare insight. Finally, we examine Patanjali’s classic eight-limbed Yoga alongside Mircea Eliade’s reflections on inner autonomy.',
+    simpleOverviewHi:
+      'आजकल "meditation" सुनते ही लोगों के दिमाग में काम के बाद तनाव कम करने वाला कोई मोबाइल ऐप आता है। लेकिन शास्त्रीय भारतीय दर्शन में ध्यान (meditation) कहीं ज़्यादा क्रांतिकारी चीज थी: ध्यान को साधने, "मैं कौन हूं" के झूठे भ्रम तोड़ने और पूरी आंतरिक स्वतंत्रता पाने का एक सख्त और व्यवस्थित विज्ञान। यह कोर्स सीधे मूल ग्रंथों और बड़े आधुनिक विद्वानों के सहारे ध्यान की परंपरा को समझता है। पहले हम शुरुआती Upaniṣads—जैसे Kaṭha Upaniṣad के रथ वाले रूपक से लेकर Maitrī के छह अंगों वाले योग तक—को पढ़ते हैं, फिर प्रारंभिक बौद्ध **Satipaṭṭhāna** में मन, शरीर और भावनाओं को शांत होकर देखना सीखते हैं, इसके बाद आधुनिक विद्वानों के साथ **samatha** बनाम **vipassanā** की तुलना करते हैं, और आखिर में Patañjali के अष्टांग योग तथा Mircea Eliade के विचारों को समझते हैं।',
     whatIsIt:
       '**Meditation in Indian Philosophy (`DU DSE 31`, 4 Credits, CBCS `PHIL 427`)** is a primary-text philosophical inquiry into how contemplative disciplines (*upāsanā*, *dhyāna*, *sati/satipaṭṭhāna*, *samatha–vipassanā*, and *aṣṭāṅga-yoga*) operate not as isolated relaxation techniques, but as embodied arguments rooted in each tradition’s deepest metaphysics and epistemology. Across four units, the course tracks how ancient Upaniṣadic inwardness (*Kaṭha*, *Śvetāśvatara*, and *Maitrī* Upaniṣads), early Buddhist mindfulness (*Satipaṭṭhāna Sutta*, Sarah Shaw, Bhikkhu Anālayo, Donald K. Swearer, and Bhikkhu Bodhi), and classical Pātañjala Yoga (*Yoga-sūtra* with *Vyāsa-bhāṣya*, *Tattvavaiśāradī*, and Mircea Eliade) diagnose human bondage and prescribe radically different attentional pathways to freedom.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Situates meditation (*upāsanā*, *dhyāna*, *yoga*) within classical Indian soteriology and examines three foundational Upaniṣadic texts in Patrick Olivelle (1998, pp. 387–391 & 417–421) and E. B. Cowell (1870, pp. 267–272): **Kaṭha Upaniṣad** (Vallī 3’s chariot hierarchy and 4.1’s inward-turned gaze), **Śvetāśvatara Upaniṣad** (Adhyāya 3.8–15 on knowing and meditating upon the cosmic yet heart-dwelling *Puruṣa*), and **Maitrī Upaniṣad** (6.17–25’s *ṣaḍaṅga-yoga*, *Oṃkāra* contemplation, and fire-without-fuel mind-dissolution).',
       simpleIntro:
         'Long before systematic meditation manuals existed, ancient Indian sages used vivid stories to map the inner life. Picture a horse-drawn chariot: the body is the carriage, the senses are wild horses, the mind holds the reins, and wise discernment is the driver. If the driver falls asleep, the horses bolt off the road! In this unit, we explore three early Upanisads—Katha, Svetasvatara, and Maitri—watching meditation evolve from turning the senses inward to structured six-limbed practices that quiet a restless mind like a fire whose fuel has gently burned out.',
+      simpleIntroHi:
+        'व्यवस्थित योग-पुस्तकों के लिखे जाने से बहुत पहले, प्राचीन भारतीय ऋषियों ने मन के भीतर की दुनिया समझाने के लिए जीवंत कहानियों और रूपकों का सहारा लिया। ज़रा एक घोड़े वाले रथ की कल्पना कीजिए: शरीर रथ है, इंद्रियां बेलगाम घोड़े हैं, मन लगाम है और विवेकशील बुद्धि सारथी है—अगर सारथी सो जाए, तो घोड़े रथ को खाई में गिरा देंगे! इस unit में हम तीन प्रारंभिक Upaniṣads—Kaṭha, Śvetāśvatara और Maitrī—में देखते हैं कि ध्यान कैसे इंद्रियों को भीतर मोड़ने से शुरू होकर छह-अंगों वाले योग (ṣaḍaṅga yoga) तक पहुंचता है, जो बिना ईंधन की आग की तरह मन को शांत कर देता है।',
       readingGuides: [
         {
           citation: 'Olivelle (1998, Early Upaniṣads) & Cowell (1870, Maitrī Upaniṣad)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Patrick Olivelle’s crisp translation lets us hear the Katha Upanisad’s famous chariot parable and the Svetasvatara’s call to turn awareness inward toward the heart. Cowell’s text of the Maitri Upanisad then reveals one of India’s earliest step-by-step yoga lists—six limbs including breath-control, withdrawal, and concentration—to calm thought completely.',
           deepInsight:
             'These Upaniṣadic passages chart the shift from cosmic ritual homology (upāsanā) to interiorized contemplative soteriology: Kaṭha (3 & 4.1) pairs sensory restraint with hierarchical psychology; Śvetāśvatara (3.8–15) anchors contemplation in an immanent Puruṣa; and Maitrī (6.17–25) codifies proto-technical ṣaḍaṅga-yoga and nirindhana-citta (fuel-exhausted mind-dissolution).',
+          simpleTakeawayHi:
+            'Patrick Olivelle के स्पष्ट अनुवाद से हमें Kaṭha Upaniṣad के प्रसिद्ध रथ-रूपक और Śvetāśvatara की उस पुकार की सीधी समझ मिलती है जो ध्यान को भीतर हृदय की ओर मोड़ती है। इसके बाद E. B. Cowell का Maitrī Upaniṣad पाठ भारत के सबसे शुरुआती क्रमबद्ध योग—छह अंगों (प्राणायाम, प्रत्याहार, ध्यान, धारणा, तर्क और समाधि)—को सामने रखता है जो विचारों को पूरी तरह शांत करते हैं।',
+          deepInsightHi:
+            'ये उपनिषद-अंश बाहरी वैदिक कर्मकांड और उपासना (upāsanā) से भीतर की ओर जाने वाले contemplative soteriology में बदलाव को दर्शाते हैं: Kaṭha (3 व 4.1) इंद्रिय-संयम को श्रेणीबद्ध मनोविज्ञान से जोड़ता है, Śvetāśvatara (3.8–15) ध्यान को हृदय में बसे सर्वव्यापी Puruṣa पर केंद्रित करता है, और Maitrī (6.17–25) तकनीकी ṣaḍaṅga-yoga और nirindhana-citta (ईंधन-रहित मन के विलय) को सूत्रबद्ध करता है।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Indian Soteriology & Kaṭha Upaniṣad: The Chariot Allegory and Inward Gaze (Vallī 3 & 4.1)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'भारतीय दर्शन में ध्यान सिर्फ मन बहलाने या तनाव घटाने का तरीका नहीं बल्कि **mokṣa-sādhana** (मुक्ति का साधन) है। **Kaṭha Upaniṣad** (Vallī 3 और 4.1) पूछता है कि हमें बाहर की चीजों से परम सत्य क्यों नहीं दिखता—क्योंकि सृष्टिकर्ता ने हमारी इंद्रियों के दरवाजे बाहर की तरफ (**parāñci khāni**) बनाए हैं, जैसे बाहर की ओर लगे कैमरे! रथ के रूपक में Ātman यात्री है, शरीर रथ, **buddhi** सारथी, **manas** लगाम और इंद्रियां घोड़े हैं, जिन्हें काबू करके ही भीतर की दृष्टि (**āvṛtta-cakṣuḥ**) खुलती है।',
+          simpleDeepHi:
+            'Olivelle के अनुवाद में Kaṭha 3.3–3.15 और 4.1 एक तीन-चरणीय मानचित्र देते हैं: सबसे पहले रथ के घोड़ों (इंद्रियों) को वश में करने वाला **buddhi** रूपी सारथी; दूसरा, सूक्ष्मता की एक पूरी सीढ़ी (Indriya < Artha < Manas < Buddhi < Mahān Ātmā < Avyakta < Puruṣa); और तीसरा, अमरता पाने के लिए बाहरी विषय छोड़कर भीतर की ओर पलटना।',
           layer1_whatIsIt:
             'In Indian philosophy, meditation is rarely an end in itself or a therapeutic stress-reliever; it is a **soteriological discipline** (*mokṣa-sādhana*) aimed at transforming ignorance (*avidyā*) into liberating direct insight. The **Kaṭha Upaniṣad** (Vallī 3 & 4.1; Olivelle 1998, pp. 387–391) supplies one of India’s earliest psychological blueprints for meditation through two linked teachings: the **chariot allegory (`ratha-kalpanā`, 3.3–3.15)** ordering the faculties of the human person, and the famous diagnosis of **outward-pierced senses (`parāñci khāni`, 4.1)** that only a heroic contemplative reverses inward (*āvṛtta-cakṣuḥ*) to behold the inner Self (*pratyag-ātmā*).',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Śvetāśvatara Upaniṣad: The Cosmic Puruṣa & Heart-Seated Contemplation (Adhyāya 3.8–15)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**Śvetāśvatara Upaniṣad** (Adhyāya 3.8–15) एक बड़े दार्शनिक सवाल को हल करता है: अगर परम सत्य पूरे ब्रह्मांड में फैला अनंत **Puruṣa** है (`sahasraśīrṣā`), तो एक छोटे से शरीर में बैठा सीमित इंसान ध्यान लगाकर उसे कैसे पा सकता है? इसका जवाब यह है कि वह महान सूर्य जैसा प्रकाशवान Puruṣa किसी दूर आसमान में नहीं, बल्कि हर प्राणी के हृदय रूपी गुफा में अंगूठे के बराबर (**aṅguṣṭha-mātra**) रूप में बसा है, जिसे शुद्ध हृदय और बुद्धि (**hṛdā manīṣā manasā**) से जाना जा सकता है।',
+          simpleDeepHi:
+            'Olivelle द्वारा अनूदित ये श्लोक वैदिक ब्रह्मांड-विद्या को व्यक्तिगत ध्यान से जोड़ते हैं: 3.8 घोषणा करता है कि अंधकार के पार स्थित उस आदित्य-वर्ण Puruṣa को जाने बिना मृत्यु से पार जाने का कोई अन्य रास्ता (*nānyaḥ panthā*) नहीं है। यह एक साथ आकार-रहित और निर्दोष (*arūpam anāmayam*) भी है और हर प्राणी के भीतर बसा अंतर्यामी (*sarvabhūta-guhāśaya*) भी।',
           layer1_whatIsIt:
             'Whereas *Kaṭha* maps an inward psychological ascent, **Śvetāśvatara Upaniṣad Adhyāya 3.8–15** (Olivelle 1998, pp. 417–421) fuses Vedic cosmic theology with personal meditative realization. It proclaims direct contemplative knowledge of the radiant **Great Person (`Puruṣa mahāntam ādityavarṇaṃ tamasaḥ parastāt`, 3.8)** as the sole path beyond death, portraying this supreme Reality simultaneously as transcendent over all (*3.9–10*), all-pervading across every cosmic form (*3.11, 3.14–15*), and intimately seated as the **thumb-sized inner self (`aṅguṣṭha-mātraḥ puruṣo ’ntarātmā`, 3.13)** apprehended through heart, thought, and mind (*hṛdā manīṣā manasābhiklṛptaḥ*).',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Maitrī Upaniṣad: Ṣaḍaṅga Yoga, Oṃkāra, and Fuel-Exhausted Mind-Dissolution (6.17–25)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अगर आप किसी बेचैन मन को ज़ोर-ज़बरदस्ती शांत करने की कोशिश करें, तो विचारों से लड़ने में और ज़्यादा हलचल बढ़ जाती है। **Maitrī Upaniṣad** (6.17–25; Cowell 1870) इसका एक बेहतरीन उदाहरण देता है: जैसे बिना ईंधन के आग (**nirindhana-agni**) अपने आप शांत होकर बुझ जाती है, वैसे ही जब संकल्प और कल्पना का ईंधन रुकता है तो मन अपने मूल स्रोत में लीन हो जाता है—और इसके लिए वह पहला क्रमबद्ध छह-अंगों वाला योग (**ṣaḍaṅga yoga**) बताता है।',
+          simpleDeepHi:
+            'Maitrī 6.18 में गिने गए छह अंग हैं—**prāṇāyāma, pratyāhāra, dhyāna, dhāraṇā, tarka** और **samādhi** (ध्यान दें कि इसमें Patañjali के yama, niyama और āsana अभी नहीं हैं, जबकि **tarka** शामिल है)। यह अध्याय **Oṃkāra** की ध्वनि (śabda-Brahman) से धीरे-धीरे निःशब्द **aśabda-Brahman** तक पहुंचने का तकनीकी रास्ता भी साफ करता है।',
           layer1_whatIsIt:
             'If *Kaṭha* and *Śvetāśvatara* provide metaphors and visionary intuitions, **Maitrī (Maitrāyaṇīya) Upaniṣad 6.17–25** (Cowell 1870, pp. 267–272) marks a decisive historical transition toward **systematized Yoga methodology**. It codifies an explicit **six-limbed yoga (`ṣaḍaṅga yoga`, 6.18)**—*prāṇāyāma, pratyāhāra, dhyāna, dhāraṇā, tarka,* and *samādhi*—pairs breath-channel (*suṣumnā*) and **Oṃkāra** contemplation with sensory withdrawal, and formulates the seminal doctrine of **mind-dissolution (`manaso laya`)** through the simile of **fire subsiding when deprived of fuel (`nirindhano ’gniḥ`, 6.24–25)**.',
           layer2_whyItMattersAndAnalogy:
@@ -218,6 +238,8 @@ const suite: CourseStudySuite = {
         'Explores early Buddhist meditative praxis centered on **sati** (mindfulness) and the canonical **Satipaṭṭhāna Sutta** (*Majjhima Nikāya* 10, Bhikkhu Ñāṇamoli & Bhikkhu Bodhi 1995, pp. 145–155). Guided by Sarah Shaw (2024, *Introduction to Buddhist Meditation* Ch. 2) and Bhikkhu Anālayo (2006, *Satipaṭṭhāna: The Direct Path to Realization* Chs. 1–6 & 10), this unit clarifies the active, retentive meaning of *sati* and systematically unpacks the *ekāyano maggo*, the four foundations (*kāya, vedanā, citta, dhamma*), the analytical refrain, and the path’s soteriological culmination.',
       simpleIntro:
         'What does "mindfulness" (sati in Pali) actually mean in the Buddha’s earliest teachings? It is not spacing out or forcing your mind blank; it is clear, steady remembrance and non-reactive presence—like a watchful gatekeeper noticing everyone who walks in and out. In the famous Satipatthana Sutta, the Buddha maps "the direct path" to freedom through four practical anchors: the body and breath, raw pleasant or unpleasant feelings, shifting moods of the mind, and deeper patterns of craving and awakening.',
+      simpleIntroHi:
+        'बुद्ध की सबसे शुरुआती शिक्षाओं में "mindfulness" यानी **sati** (संस्कृत: smṛti) का असली मतलब क्या है? यह दिमाग को सुन्न कर देना या खाली बैठ जाना नहीं है, बल्कि एक चौकन्ने द्वारपाल (**dovārika**) की तरह साफ, सजग याददाश्त और बिना किसी प्रतिक्रिया के मौजूद रहना है जो अंदर-बाहर आने वाले हर व्यक्ति को साफ देखता है। प्रसिद्ध **Satipaṭṭhāna Sutta** में बुद्ध दुख से मुक्ति के "सीधे रास्ते" (**ekāyano maggo**) के चार व्यावहारिक आधार बताते हैं: शरीर और सांस, सुखद-दुखद संवेदनाएं, मन के बदलते रंग, और तृष्णा व बोधि के गहरे नियम।',
       readingGuides: [
         {
           citation: 'Shaw (2024, Ch. 2), Ñāṇamoli & Bodhi (1995, MN 10) & Anālayo (2006, Chs. 1–6)',
@@ -225,6 +247,10 @@ const suite: CourseStudySuite = {
             'Sarah Shaw explains early Buddhist sati as alert, ethical remembering rather than mere relaxation. In the Satipatthana Sutta (MN 10), the Buddha shows how to watch breathing, bodily posture, pleasant or painful feelings, and passing moods like anger or calm—while Analayo walks through each step, showing how steady noticing loosens clinging.',
           deepInsight:
             'Shaw and Anālayo unpack sati (smṛti) as lucid, evaluative presence combining recollection with non-distorted observation. Analyzing MN 10’s refrain (internal, external, arising/passing) alongside Anālayo’s chapters on ekāyano maggo (direct path), kāya, vedanā, and citta foundations reveals how somatic and affective observation directly undercuts ego-identification.',
+          simpleTakeawayHi:
+            'Sarah Shaw प्रारंभिक बौद्ध **sati** को सिर्फ आराम करने के बजाय एक सचेत और नैतिक याददाश्त के रूप में समझाती हैं। *Satipaṭṭhāna Sutta* (MN 10) में बुद्ध सिखाते हैं कि सांस, शरीर की स्थिति, सुखद-दुखद संवेदनाओं और गुस्से या शांति जैसे मन के भावों को कैसे देखें—जबकि Bhikkhu Anālayo हर कदम को खोलकर दिखाते हैं कि लगातार बिना पकड़े देखने से आसक्ति कैसे ढीली पड़ती है।',
+          deepInsightHi:
+            'Shaw और Anālayo **sati (smṛti)** को एक स्पष्ट और विवेकपूर्ण उपस्थिति के रूप में स्पष्ट करते हैं जो स्मरण और बिना तोड़-मरोड़ वाले अवलोकन को जोड़ती है। MN 10 के बार-बार आने वाले सूत्र (भीतर, बाहर, उत्पन्न-नष्ट होना) को Anālayo के *ekāyano maggo*, *kāya*, *vedanā* और *citta* वाले अध्यायों के साथ पढ़ने से पता चलता है कि शरीर और भावना का अवलोकन सीधे "मैं" की झूठी पहचान को कैसे काटता है।',
         },
         {
           citation: 'Anālayo (2006, Satipaṭṭhāna, Ch. 10: Culmination & Realization)',
@@ -232,6 +258,10 @@ const suite: CourseStudySuite = {
             'After training awareness on body, feelings, and moods, where does mindfulness finally lead? In Chapter 10, Analayo explains the fourth anchor—observing mental patterns like hindrances and liberating insights—and shows how sustained, balanced practice naturally ripens into deep freedom from suffering rather than becoming another tense performance.',
           deepInsight:
             'Anālayo’s closing synthesis links the fourth satipaṭṭhāna (dhammānupassanā—hindrances, aggregates, sense-spheres, awakening factors, and Four Noble Truths) directly to soteriological realization. It demonstrates how contemplative insight integrates ethical restraint, samādhi stability, and paññā (wisdom) into a unified path culminating in nibbāna.',
+          simpleTakeawayHi:
+            'शरीर, संवेदनाओं और मन के बदलते भावों पर ध्यान साधने के बाद आखिर में यह अभ्यास कहाँ ले जाता है? अध्याय 10 में Anālayo चौथे आधार—यानी मानसिक बाधाओं और मुक्त करने वाले बोधि-तत्वों को देखने—की व्याख्या करते हैं और दिखाते हैं कि संतुलित अभ्यास तनावपूर्ण प्रदर्शन बनने के बजाय स्वाभाविक रूप से दुख से गहरी मुक्ति में कैसे पकता है।',
+          deepInsightHi:
+            'Anālayo का अंतिम संश्लेषण चौथे सतिपट्ठान (**dhammānupassanā**—पांच निवारण, स्कंध, आयतन, बोध्यंग और चार आर्य सत्य) को सीधे निर्वाण के साक्षात्कार से जोड़ता है। यह दिखाता है कि कैसे विपश्यना की प्रज्ञा नैतिक संयम (**sīla**), एकाग्रता (**samādhi**) और **paññā** को एक ऐसे एकीकृत मार्ग में पिरोती है जो अंततः **nibbāna** तक ले जाता है।',
         },
       ],
       concepts: [
@@ -239,6 +269,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Meaning and Function of Sati (Smṛti) in Early Buddhism (Shaw 2024 Ch. 2; Anālayo 2006 Ch. 3)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'आजकल stress-relief शब्द बन जाने से पहले, पाली शब्द **sati** (संस्कृत *smṛti*) का असली अर्थ "स्मरण रखना और ध्यान में लाना" था। Sarah Shaw (2024) और Bhikkhu Anālayo (2006) समझाते हैं कि पालि त्रिपिटक में *sati* कोई सुस्त खालीपन नहीं बल्कि एक सीमांत किले के **watchful gatekeeper (`dovārika`)** जैसी है—जो न तो दुश्मन देखकर घबराती है और न ही किसी अनजान को बिना पहचाने भीतर आने देती है।',
+          simpleDeepHi:
+            'Anālayo और Shaw के मुताबिक *sati* का काम अतीत की बातें दोहराना नहीं, बल्कि वर्तमान में पूरी स्पष्टता के साथ **ātāpī** (उत्साहपूर्ण प्रयास), **sampajāno** (स्पष्ट समझ) और **vineyya abhijjhā-domanassaṃ** (लोभ व दुर्मनस्य को हटाकर) जागरूक रहना है। यही **Sammā-sati** (सम्यक स्मृति) अष्टांगिक मार्ग में प्रज्ञा और समाधि के बीच तालमेल बिठाती है।',
           layer1_whatIsIt:
             'Before becoming a secular buzzword for stress relief, Pāli **sati** (Sanskrit *smṛti*) literally meant **memory, recollection, and calling to mind**. As Sarah Shaw (2024, Ch. 2) and Bhikkhu Anālayo (2006, Ch. 3) show, in early Buddhist meditation *sati* is an **active, lucid, supervisory faculty** that keeps the chosen meditation object and Dhamma truths firmly present in awareness, never operating in isolation from ethical discernment (*sīla*), clear comprehension (*sampajañña*), and diligent energy (*ātāpī*).',
           layer2_whyItMattersAndAnalogy:
@@ -256,6 +290,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Satipaṭṭhāna Sutta (MN 10): Ekāyano Maggo & Kāya–Vedanā Foundations (Anālayo Chs. 1–2, 4–5)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '*Satipaṭṭhāna Sutta* (MN 10) की शुरुआत बुद्ध इस घोषणा से करते हैं: **ekāyano ayaṃ bhikkhave maggo**—अर्थात यह शुद्धि और निर्वाण का "सीधा रास्ता" है। हम अपनी सांस, शरीर के अंगों और साधारण सुखद-दुखद संवेदनाओं को देखकर क्यों शुरुआत करते हैं? क्योंकि हमारा आम मन चार भ्रमों (**vipallāsa**) में फंसा रहता है—नश्वर और अशुद्ध शरीर को स्थायी मान लेना, और दुख को सुख समझ बैठना।',
+          simpleDeepHi:
+            'Anālayo समझाते हैं कि **ekāyano** का अर्थ किसी कट्टर "एकमात्र" मार्ग के बजाय "एक ही लक्ष्य पर ले जाने वाला सीधा रास्ता" है। MN 10 के हर अभ्यास में एक साझा सूत्र (**Refrain**) आता है: अंदर-बाहर (**ajjhattaṃ/bahiddhā**) देखना, चीजों के बनने व मिटने (**samudaya-vaya**) को देखना और बिना किसी चिपकाव (**anissito**) के रहना—जिसे **Kāya** (सांस, आसन, 31 अंग, 4 धातु, श्मशान-चिंतन) और **Vedanā** (सुख, दुख, तटस्थ × सांसारिक/असांसारिक) पर लागू किया जाता है।',
           layer1_whatIsIt:
             'The **Satipaṭṭhāna Sutta (*Majjhima Nikāya* 10; Ñāṇamoli & Bodhi 1995, pp. 145–155)** is early Buddhism’s most influential meditation manual. Opening with the declaration **ekāyano ayaṃ bhikkhave maggo** (“the direct path for the purification of beings... for the realization of Nibbāna”), the Buddha systematically maps four contemplative domains (*satipaṭṭhāna*): **body (*kāya*)**, **feeling-tones (*vedanā*)**, **mind-states (*citta*)**, and **phenomena/principles (*dhamma*)**. Every exercise closes with a unifying **refrain (*anupassanā* insight formula)** shifting attention from internal, external, and both, onto arising-and-passing away (*samudaya-vaya*), free of clinging (*anissito*).',
           layer2_whyItMattersAndAnalogy:
@@ -273,6 +311,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Citta & Dhamma Foundations and Soteriological Culmination (MN 10; Anālayo Chs. 6 & 10)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अगर सांस या संवेदना देखना मौसम के मीटर जांचने जैसा है, तो तीसरा आधार **cittānupassanā** पूरे कमरे के "माहौल" को पहचानने जैसा है—कि मन अभी राग में डूबा है, गुस्से से सिकुड़ा है, बिखरा हुआ है या खुला व शांत है? और चौथा आधार **dhammānupassanā** उन गहराई के नियमों को देखना है जिनसे यह पूरा मानसिक ढांचा चलता है।',
+          simpleDeepHi:
+            'MN 10 और Anālayo (अध्याय 6 व 10) में **citta** को 8 जोड़ियों (16 अवस्थाओं जैसे sarāga/vītarāga, sadosa/vītadosa, samāhita, vimutta) में देखा जाता है। इसके बाद **dhamma** के अंतर्गत पांच **Nīvaraṇa** (बाधाएं), **Khandha** (पांच स्कंध), **Āyatana** (इंद्रिय-विषय), **Bojjhaṅga** (संबोध के सात अंग) और **Ariyasacca** (चार आर्य सत्य) देखे जाते हैं—जिनके ईमानदार अभ्यास से सात वर्ष से सात दिन के भीतर **Arahat** या **Anāgāmī** पद तक की प्राप्ति बताई गई है।',
           layer1_whatIsIt:
             'Completing the fourfold architecture of the **Satipaṭṭhāna Sutta (*MN* 10)**, the third foundation—**cittānupassanā**—trains direct recognition of the mind’s fluctuating affective and concentrative quality across eight contrasting pairs, while the fourth—**dhammānupassanā**—examines experience through five liberating doctrinal lenses: the **Five Hindrances**, **Five Aggregates**, **Six Sense-Bases**, **Seven Awakening Factors**, and **Four Noble Truths**. Bhikkhu Anālayo (2006, Chs. 6 & 10) demonstrates how these later two foundations pivot seamlessly from bare phenomenological monitoring to liberating insight (*paññā*), culminating in the sutta’s closing assurance of Awakening (*Arahatship* or *Non-Return*).',
           layer2_whyItMattersAndAnalogy:
@@ -381,6 +423,8 @@ const suite: CourseStudySuite = {
         'Analyzes the deep structural logic and competing styles of Buddhist contemplative practice through two landmark essays: **Donald K. Swearer (1973)**, *“Control and Freedom: The Structure of Buddhist Meditation in the Pāli Suttas”* (*Philosophy East and West* 23(4), 435–455), which models *samādhi* (control) and *vipassanā* (freedom) as a dialectical hourglass structure; and **Bhikkhu Bodhi (1998)**, *“Two Styles of Insight Meditation”* (BPS Newsletter Essay 45), which contrasts the *samatha-yānika* (serenity-first) and *suddha-vipassanā-yānika* (pure-insight) paths, enriched by B. Alan Wallace (1999) and Johannes Bronkhorst (1993).',
       simpleIntro:
         'If you ask two Buddhist teachers how to meditate, you might get slightly different roadmaps. Should you first develop deep, blissful stillness (samatha) before looking closely at impermanence, or jump straight into observing fleeting sensations moment by moment (vipassana)? Modern scholars help us see the underlying logic behind these styles. Donald Swearer sketches an "hourglass" pattern linking tight mental control with ultimate freedom, while Bhikkhu Bodhi clearly compares the calm-first path and the bare-insight path.',
+      simpleIntroHi:
+        'अगर आप दो बौद्ध शिक्षकों से ध्यान करने का तरीका पूछें, तो आपको थोड़े अलग नक्शे मिल सकते हैं: क्या अनित्य को गहराई से देखने से पहले हमें शांत, आनंदमय समाधि (**samatha**) साधनी चाहिए, या सीधे पल-पल बदलती संवेदनाओं को देखने वाली **vipassanā** से शुरुआत करनी चाहिए? आधुनिक विद्वान इन दोनों तरीकों के पीछे छिपे तर्क को बहुत साफ समझाते हैं। Donald Swearer एक "hourglass" (रेतघड़ी) का मॉडल बनाकर दिखाते हैं कि कैसे कड़ा मानसिक नियंत्रण ही अंतिम स्वतंत्रता देता है, जबकि Bhikkhu Bodhi शांत-प्रथम मार्ग और शुद्ध-विपश्यना मार्ग के फर्क को खोलकर रखते हैं।',
       readingGuides: [
         {
           citation: 'Swearer (1973, "Control and Freedom") & Bhikkhu Bodhi (1998)',
@@ -388,6 +432,10 @@ const suite: CourseStudySuite = {
             'Donald Swearer draws a memorable "hourglass" picture of Pali meditation: you start wide with ethical living, narrow down into intense one-pointed focus (control), and then open wide again into panoramic insight and freedom. Bhikkhu Bodhi complements this by explaining two classic routes: building deep calm first (samatha-yanika) versus diving directly into insight (suddha-vipassana-yanika).',
           deepInsight:
             'Swearer models Pāli contemplative structure as a progressive dialectic between ethical-conceptual breadth, concentrative restriction (samādhi), and liberating wisdom (paññā). Bodhi’s distinction between samatha-yānika (jhāna-grounded insight) and suddha-vipassanā-yānika (dry/bare insight relying on momentary concentration) clarifies key doctrinal and pedagogical debates in Theravāda meditation.',
+          simpleTakeawayHi:
+            'Donald Swearer पालि ध्यान का एक यादगार "hourglass" चित्र बनाते हैं: शुरुआत नैतिक जीवन की चौड़ी जमीन से होती है, फिर बीच में एक-बिंदु एकाग्रता (control) पर मन सिमटता है, और आखिर में गहरी समझ और मुक्ति (freedom) में फिर से फैल जाता है। Bhikkhu Bodhi इसके साथ दो प्रमुख रास्तों को समझाते हैं: पहले गहरी शांति बनाने वाला मार्ग (**samatha-yānika**) और सीधे विपश्यना में उतरने वाला मार्ग (**suddha-vipassanā-yānika**)।',
+          deepInsightHi:
+            'Swearer पालि ध्यान की संरचना को नैतिक विस्तार, एकाग्र नियंत्रण (**samādhi**) और मुक्त करने वाली प्रज्ञा (**paññā**) के बीच एक क्रमिक द्वंद्व के रूप में मॉडल करते हैं। Bodhi का **samatha-yānika** (झान पर आधारित अंतर्दृष्टि) और **suddha-vipassanā-yānika** (क्षणिक समाधि पर आधारित सूखी विपश्यना) के बीच का अंतर Theravāda ध्यान से जुड़े प्रमुख सैद्धांतिक और व्यावहारिक विवादों को साफ करता है।',
         },
       ],
       concepts: [
@@ -395,6 +443,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Swearer’s “Control and Freedom”: The Hourglass Structure of Pāli Meditation (1973)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Donald K. Swearer (1973) दिखाते हैं कि शुरुआती बौद्ध ध्यान में एकाग्रता और अंतर्दृष्टि दो दुश्मन तरीके नहीं हैं, बल्कि **Control** और **Freedom** के रूप में एक ही "hourglass" (रेतघड़ी) की तरह काम करते हैं। जैसे किसी कैमरे के लेंस से साफ तस्वीर लेने के लिए पहले हाथ स्थिर करके फोकस को एक बिंदु पर समेटना (**Control**) पड़ता है ताकि बाद में पूरा दृश्य साफ और मुक्त दिख सके, वैसे ही नैतिक संयम और समाधि हमें **paññā** की आज़ादी देते हैं।',
+          simpleDeepHi:
+            'Swearer के मुताबिक पालि सुत्तों में ध्यान बैठने से पहले ही **sīla** (नैतिक संयम) और **indriya-saṃvara** (इंद्रिय-रक्षा) से शुरू हो जाता है। इसके बाद **samādhi / jhāna** मन को संकीर्ण नहीं बल्कि लचीला और उज्ज्वल (malleable) बनाता है, जिससे साधक **anicca, dukkha, anattā** को सीधे देखकर **Nibbāna** की पूर्ण स्वतंत्रता प्राप्त करता है।',
           layer1_whatIsIt:
             'In his influential essay *“Control and Freedom: The Structure of Buddhist Meditation in the Pāli Suttas”* (1973), **Donald K. Swearer** argues that early Buddhist meditation cannot be understood as a chaotic list of techniques, nor as a rigid split between concentration and insight. Instead, the Pāli Suttas organize meditation around a dynamic polarity between **Control** (*samādhi / samatha*—moral discipline, sensory restraint, and mental unification) and **Freedom** (*vipassanā / paññā / Nibbāna*—liberating insight and unconditioned release), visualized as an **hourglass structure** narrowing to a focal point of concentration before opening into expansive freedom.',
           layer2_whyItMattersAndAnalogy:
@@ -412,6 +464,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Bhikkhu Bodhi’s “Two Styles of Insight Meditation”: Samatha-Yānika vs. Suddha-Vipassanā-Yānika (1998)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Bhikkhu Bodhi (1998) एक पहाड़ की चोटी से सूर्योदय (**Nibbāna**) देखने वाले दो पर्वतारोहियों के उदाहरण से दो मार्ग समझाते हैं। **Samatha-yānika** पहले ऊंचाई पर पत्थर का पक्का बेस-कैंप (**jhāna**) बनाता है—जिसमें समय लगता है पर वहां से हवा बेहद साफ दिखती है—जबकि **Suddha-vipassanā-yānika** बिना भारी कैंप बनाए हल्के सामान के साथ सीधे बदलती चट्टानों यानी पल-पल के अनुभव को देखते हुए ऊपर चढ़ता है।',
+          simpleDeepHi:
+            'Bodhi के अनुसार *samatha-yānika* साधक *appanā-samādhi* (jhāna) हासिल करने के बाद खुद उस झान के अंगों को भी *anicca, dukkha, anattā* के रूप में देखता है। वहीं *suddha-vipassanā-yānika* गहरे झान के बिना ही **khaṇika-samādhi** (क्षणिक एकाग्रता) के सहारे सीधे **nāma-rūpa** के प्रवाह का अवलोकन करता है—और दोनों ही आखिर में **lokuttara-magga** (लोकोत्तर मार्ग) पर एक ही बिंदु पर मिलते हैं।',
           layer1_whatIsIt:
             'In his crisp, authoritative essay *“Two Styles of Insight Meditation”* (1998, BPS Newsletter Essay 45), **Bhikkhu Bodhi** clarifies a major doctrinal and practical divide within Theravāda meditation: whether deep absorptive calm (**jhāna**) must be mastered *before* cultivating liberating insight (**vipassanā**). He contrasts two canonical-commentarial paradigms: the **samatha-yānika** (“serenity-vehicle”) practitioner, who builds full *jhāna* absorption first and then inspects its impermanence, versus the **suddha-vipassanā-yānika** (“pure-insight” or “dry-insight” *sukkhavipassaka* vehicle), who bypasses formal *jhāna* and contemplates moment-to-moment mind-body flux directly using **momentary concentration (`khaṇika-samādhi`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -429,6 +485,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Contemplative Science & Historical Streams: Wallace (1999), Bronkhorst (1993), and Harvey (2015)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'B. Alan Wallace (1999), Johannes Bronkhorst (1993) और Peter Harvey (2015) इस बहस को आधुनिक cognitive science और इतिहास से जोड़ते हैं। जैसे गैलीलियो को बृहस्पति के चांद देखने से पहले दूरबीन के लेंस को घिसकर साफ और स्टैंड को स्थिर करना पड़ा था, वैसे ही Wallace कहते हैं कि मन की गहराइयों को जांचने के लिए **samatha** ध्यान की दो कमियों—सुस्ती (**laxity**) और भटकाव (**excitation**)—को ठीक करने वाला एक सटीक पहला व्यक्ति विज्ञान (first-person science) है।',
+          simpleDeepHi:
+            'Bronkhorst ऐतिहासिक तौर पर दिखाते हैं कि कैसे बुद्ध ने जैन-आजीवक जैसे कट्टर शरीर-दमन और श्वास-रोकने वाले तप के बजाय आनंददायक **jhāna** और प्रज्ञा वाला बीच का रास्ता चुना। वहीं Harvey और Lutz जैसे विद्वान आज के **FA (Focused Attention)** बनाम **OM (Open Monitoring)** प्रयोगों में यह चेतावनी भी जोड़ते हैं कि आधुनिक सेक्युलर "माइंडफुलनेस" को बौद्ध धर्म के गहरे **soteriological** लक्ष्य (दुख और अहं के अंत) से अलग नहीं मान लेना चाहिए।',
           layer1_whatIsIt:
             'Connecting Unit 3’s essential essays with DSE 31’s Suggested Readings deepens both **cognitive philosophy** and **historical reconstruction**. **B. Alan Wallace (1999)** (*“The Buddhist Tradition of Samatha”*) defends *samatha* as a rigorous first-person science refining attention (*stability* and *vividness*) to examine consciousness; **Johannes Bronkhorst (1993)** (*The Two Traditions of Meditation in Ancient India*) separates non-Buddhist *cessation* asceticism from *Buddhist* mindful *jhāna*; and **Peter Harvey (2015)** / **Lutz, Dunne & Davidson (2010)** distinguish traditional *samatha–vipassanā* soteriology from contemporary secularized mindfulness.',
           layer2_whyItMattersAndAnalogy:
@@ -537,6 +597,8 @@ const suite: CourseStudySuite = {
         'Examines classical **Pātañjala Yoga** through selections from **Sādhana Pāda** and **Vibhūti Pāda** of Patañjali’s *Yoga-sūtra* accompanied by **Vyāsa’s *Yoga-bhāṣya*** and **Vācaspati Miśra’s *Tattvavaiśāradī*** (Ganganath Jha 1907), followed by **Mircea Eliade’s** philosophical reflections (*Yoga: Immortality and Freedom*, 2009, Ch. 2). Maps the five external (*bahiraṅga*) limbs, the three internal (*antaraṅga*) limbs culminating in *saṃyama*, the transition from *samprajñāta* to *nirbīja/asamprajñāta samādhi*, and Eliade’s distinction between Yogic “enstasy” and Western “ecstasy” or Buddhist *anattā*.',
       simpleIntro:
         'Most people know "yoga" today as stretching on a mat. In Patanjali’s classical Yoga Sutras, physical posture is just one tiny preparation for mastering attention and separating pure awareness from turbulent thoughts. First come the five "outer" limbs—ethical commitments, posture, and breath regulation—followed by the three "inner" limbs: holding attention steady, flowing meditation, and complete absorption (samadhi). Alongside Vyasa’s classic commentary, scholar Mircea Eliade reflects on what makes Yoga unique: instead of merging outward in ecstasy, it aims at radical inward autonomy.',
+      simpleIntroHi:
+        'आज ज़्यादातर लोग "yoga" का मतलब किसी मैट पर बैठकर शरीर मोड़ना या कसरत करना समझते हैं। लेकिन Patañjali के शास्त्रीय *Yoga Sūtras* में आसन तो सिर्फ एक छोटी-सी तैयारी है, ताकि ध्यान को साधकर शुद्ध चेतना (**Puruṣa**) को बेचैन विचारों की उथल-पुथल से अलग किया जा सके। इसमें पहले पांच "बाहरी" अंग (**bahiraṅga**—यम, नियम, आसन, प्राणायाम, प्रत्याहार) आते हैं और फिर तीन "भीतरी" अंग (**antaraṅga**—धारणा, ध्यान, समाधि), जबकि Vyāsa की टीका और Mircea Eliade के दार्शनिक विश्लेषण बताते हैं कि योग किसी बाहरी उन्माद के बजाय भीतर की पूर्ण स्वायत्तता का विज्ञान है।',
       readingGuides: [
         {
           citation: 'Jha (1907, Yoga Darśana) & Eliade (2009, Yoga: Immortality and Freedom, Ch. 2)',
@@ -544,6 +606,10 @@ const suite: CourseStudySuite = {
             'Ganganath Jha’s translation of Patanjali and Vyasa guides us through ethical vows, steady posture, breath regulation, and then the three inner stages—focus, unbroken flow, and absorption (samyama). Mircea Eliade steps back to capture Yoga’s deeper goal: not dramatic emotional thrills (ecstasy), but calm inward self-possession ("enstasy"), freeing pure awareness from restless mental habits.',
           deepInsight:
             'Patañjali’s Sādhana and Vibhūti Pādas (with Vyāsa’s Bhāṣya and Vācaspati’s Tattvavaiśāradī) map the transition from bahiraṅga-yoga to the antaraṅga triad (dhāraṇā, dhyāna, samādhi = saṃyama) and subtle transformations of consciousness (nirodha/samādhi-pariṇāma). Eliade frames this philosophically as "enstasy"—radical Sāṃkhya–Yoga autonomy of puruṣa distinct from Buddhist non-self.',
+          simpleTakeawayHi:
+            'Ganganath Jha द्वारा किया गया Patañjali और Vyāsa का अनुवाद हमें नैतिक संकल्प, स्थिर आसन और प्राण के नियमन से होते हुए तीन भीतरी चरणों—एक जगह टिकना, लगातार प्रवाह और गहरी समाधि (**saṃyama**)—तक ले जाता है। वहीं Mircea Eliade थोड़ा पीछे हटकर योग का बड़ा लक्ष्य पकड़ते हैं: नाटकीय भावनात्मक उन्माद (ecstasy) नहीं, बल्कि शांत आत्म-नियंत्रण (**"enstasy"**), जो शुद्ध चेतना को पुरानी आदतों से आज़ाद करता है।',
+          deepInsightHi:
+            'Patañjali के *Sādhana* और *Vibhūti Pāda* (Vyāsa के *Bhāṣya* और Vācaspati की *Tattvavaiśāradī* के साथ) **bahiraṅga-yoga** से **antaraṅga** त्रयी (**dhāraṇā, dhyāna, samādhi = saṃyama**) और चेतना के सूक्ष्म रूपांतरणों (**nirodha/samādhi-pariṇāma**) का नक्शा खींचते हैं। Eliade इसे दार्शनिक तौर पर "enstasy" नाम देते हैं—यानी बौद्ध anattā से अलग Sāṃkhya–Yoga में **puruṣa** की पूर्ण स्वायत्तता।',
         },
       ],
       concepts: [
@@ -551,6 +617,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Bahiraṅga Yoga: The Five External Limbs in Sādhana Pāda (YS 2.28–55 with Vyāsa & Tattvavaiśāradī)',
           tier: 'Basic',
+          simpleBasicsHi:
+            '*Sādhana Pāda* (YS 2.28–55) में Patañjali अष्टांग योग के पहले पांच बाहरी अंग (**Bahiraṅga Yoga**) समझाते हैं। कोई भी व्यक्ति पूछेगा कि शुद्ध आत्मा के लिए अहिंसा, आसन और सांस पर इतना ध्यान क्यों देना—तो सोचिए कि अगर आप किसी बड़ी खगोलीय दूरबीन को हिलती हुई नाव पर रख दें, तो कितना भी महंगा लेंस बेकार हो जाएगा! इसलिए मन की स्थिरता (**viveka-khyāti**) के लिए पहले नैतिक जीवन (**yama, niyama**), आरामदायक स्थिर **āsana**, **prāṇāyāma** और इंद्रियों को समेटने वाला **pratyāhāra** ज़रूरी है।',
+          simpleDeepHi:
+            'Vyāsa और Vācaspati की व्याख्या के साथ Ganganath Jha का पाठ बताता है कि **yama** (अहिंसा पर टिका *mahāvrata*) और **niyama** (*pratipakṣa-bhāvana* यानी बुरे विचारों के उलट शुभ विचार लाने की विधि के साथ) अशुद्धि नष्ट करते हैं। **Prāṇāyāma** प्रकाश पर पड़ा आवरण हटाकर मन को **dhāraṇā** के योग्य बनाता है, और **pratyāhāra** में इंद्रियां वैसे ही मन का अनुसरण करती हैं जैसे मधुमक्खियां रानी मक्खी के बैठने पर बैठ जाती हैं।',
           layer1_whatIsIt:
             'In *Sādhana Pāda* (*YS* 2.28–2.55; Ganganath Jha 1907), Patañjali presents the eight-limbed path (**Aṣṭāṅga-yoga**) as the systematic antidote to affliction-born suffering (*kleśa*). Practicing these limbs burns away mental impurity (*aśuddhi-kṣaya*), causing the light of wisdom to shine forth up to discriminative discernment (**viveka-khyāti**, *YS* 2.28). The first five limbs—**yama, niyama, āsana, prāṇāyāma,** and **pratyāhāra**—constitute **bahiraṅga** (external/preliminary) yoga, disciplining ethical relations, psycho-physical steadiness, breath-energy, and sensory withdrawal so inward concentration becomes possible.',
           layer2_whyItMattersAndAnalogy:
@@ -568,6 +638,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Antaraṅga Triad, Saṃyama, and Samādhi Pariṇāmas in Vibhūti Pāda (YS 3.1–16 with Vyāsa & Vācaspati)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '*Vibhūti Pāda* (YS 3.1–16) में हम तीन भीतरी अंगों (**Antaraṅga Triad**)—**dhāraṇā, dhyāna** और **samādhi**—में प्रवेश करते हैं, जिन्हें मिलाकर **saṃyama** कहा जाता है। इनका फर्क ऐसे समझिए: **dhāraṇā** पत्थर के एक स्थान पर टपकती पानी की बूंदों जैसा है (एक जगह टिके रहना पर थोड़ा टूटना), **dhyāna** तेल की अखंड धार की तरह बिना टूटे बहना है, और **samādhi** में सिर्फ ध्यान का विषय चमकता है मानो देखने वाले का "मैं" शून्य हो गया हो।',
+          simpleDeepHi:
+            'Patañjali सूत्र 3.7–8 में बड़ी बारीक बात कहते हैं: यह तीनों अंग **samprajñāta samādhi** (जिसमें विषय का आलंबन रहता है) के लिए तो *antaraṅga* (भीतरी) हैं, लेकिन सबसे ऊंची **nirbīja samādhi** (बीजरहित समाधि) की तुलना में ये भी *bahiraṅga* यानी बाहरी साधन ही रह जाते हैं। इसके साथ मन में **nirodha-pariṇāma, samādhi-pariṇāma** और **ekāgratā-pariṇāma** जैसे सूक्ष्म परिवर्तन होते हैं।',
           layer1_whatIsIt:
             'Opening *Vibhūti Pāda* (*YS* 3.1–3.16; Ganganath Jha 1907), Patañjali shifts from external preparation to the three **antaraṅga** (internal) contemplative limbs: **dhāraṇā** (binding mind to one locus, *3.1*), **dhyāna** (unbroken uniform cognitive flow toward that locus, *3.2*), and **samādhi** (absorption shining solely as the object, seemingly devoid of self-form, *3.3*). Applied sequentially to a single object, this triad is called **saṃyama** (*YS* 3.4), yielding the radiant light of wisdom (*prajñāloka*, *3.5*). Yet Patañjali delivers a decisive caveat (*3.8*): even this lofty *saṃyama* triad remains *external* (**bahiraṅga**) to seedless (**nirbīja / asamprajñāta**) *samādhi*!',
           layer2_whyItMattersAndAnalogy:
@@ -585,6 +659,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Mircea Eliade’s Philosophical Reflections: Autonomy, Enstasy vs. Ecstasy, and Yoga vs. Buddhism (2009, Ch. 2)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'धर्मों के प्रसिद्ध इतिहासकार Mircea Eliade (2009) कहते हैं कि पश्चिमी विद्वानों द्वारा हर गहरी ध्यानावस्था को "mystical ecstasy" कहना Patañjali के योग के साथ अन्याय है। **Ecstasy** (*ek-stasis*) का मतलब है अपने आप से बाहर खिंच जाना या किसी बाहरी शक्ति में खो जाना; इसके उलट योग **Enstasy** है—सारी बाहरी और अवचेतन (**vāsanā**) जंजीरें काटकर अपने ही शुद्ध स्वरूप (**Puruṣa**) के भीतर मजबूती से खड़े हो जाना।',
+          simpleDeepHi:
+            'Eliade के अनुसार *aṣṭāṅga-yoga* असल में जैविक, संवेदी और कर्म-संस्कार आधारित गुलामी को तोड़ने की **techniques of autonomy** (de-conditioning) है। वे इसे दार्शनिक तौर पर बिल्कुल स्पष्ट अलग रखते हैं: योग न तो पश्चिमी **ecstasy** है, न ही बौद्धों का बिना आत्मा वाला **anattā**, और न ही Upaniṣadic **Brahman** में विलीन होना—बल्कि शुद्ध **Puruṣa** की अकेली आज़ादी (**kaivalya**) है।',
           layer1_whatIsIt:
             'In Chapter 2 of *Yoga: Immortality and Freedom* (2009, Vol. 56), historian of religions **Mircea Eliade** interprets Patañjali’s *aṣṭāṅga-yoga* not as bizarre asceticism, but as a systematic phenomenology of **autonomy**—a radical de-conditioning of biological, sensory, and subconscious (*vāsanā*) determinism. To capture what *samādhi* accomplishes philosophically, Eliade famously coins the term **“enstasy”** (*standing inside oneself*, self-coincidence of *Puruṣa* in *svarūpa-pratiṣṭhā*) in direct opposition to Western mystical **“ecstasy”** (*standing outside oneself* in emotional rapture or union with a divine Other).',
           layer2_whyItMattersAndAnalogy:

@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Why should we obey a government, what makes a society fair, and what does genuine freedom look like? This course traces how Indian thinkers—from ancient statecraft manuals and Buddhist critiques to anti-caste revolutionaries and modern democrats—have wrestled with power and justice. We start with why political theory matters, comparing Kautilya’s pragmatic rules for a stable state with early Buddhist stories questioning social hierarchy. Next, we confront caste and gender inequality through Ambedkar’s call to dismantle caste from its roots and feminist critiques of how gender is policed. Then we witness the clash between Tagore and Gandhi over Western nationalism versus moral self-rule (swaraj). Finally, M. N. Roy and Rajeev Bhargava ask how radical humanism and Indian secularism can protect democratic dignity today.',
+    simpleOverviewHi:
+      'हमें किसी सरकार का कानून क्यों मानना चाहिए, एक समाज निष्पक्ष (fair) कैसे बनता है, और सच्ची आज़ादी कैसी दिखती है? यह कोर्स बताता है कि प्राचीन राज्यशास्त्र की किताबों और बौद्ध समानता के विचारों से लेकर आधुनिक जाति-विरोधी क्रांतिकारियों व लोकतंत्रवादियों तक, भारतीय चिंतकों ने सत्ता और न्याय से कैसे जूझा है। Unit 1 में हम देखते हैं कि political theory क्यों ज़रूरी है, और फिर कौटिल्य के व्यावहारिक शासन की तुलना शुरुआती बौद्ध कथाओं के जन्म-आधारित ऊंच-नीच पर सवालों से करते हैं। Unit 2 में जाति और लिंग (gender) की असमानता को डॉ. आंबेडकर के जाति-उन्मूलन और नारीवादी विचारों के ज़रिए परखा जाता है; Unit 3 में टैगोर और गांधी राष्ट्रवाद बनाम नैतिक स्वराज (**Swaraj**) पर टकराते हैं; और आखिर में Unit 4 में एम. एन. रॉय व राजीव भार्गव देखते हैं कि radical humanism और भारतीय **secularism** लोकतांत्रिक गरिमा की रक्षा कैसे कर सकते हैं।',
     whatIsIt:
       '**Social and Political Philosophy (Indian) (`DU DSE 27 / CBCS PHIL 304`, 4 Credits)** investigates how Indian thinkers from antiquity to contemporary democracy have theorized collective power, legitimate governance, social hierarchy, anti-colonial self-rule, and secular humanism. Moving from **Rajeev Bhargava’s** defense of political theory, **Kauṭilya’s** realist statecraft in the *Arthaśāstra*, and **Uma Chakravarti’s** recovery of Buddhist contractualism (*Aggañña Sutta*), the paper confronts caste and gender domination through **Franco, Sherry Chand & Sarvar**, **B. R. Ambedkar**, and **Nivedita Menon**, examines anti-colonial civilizational critique in **Rabindranath Tagore** and **Mahatma Gandhi** (*Hind Swaraj*), and culminates in **M. N. Roy’s** *New Humanism* and **Bhargava’s** reimagined secularism of **Principled Distance**.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Grounds the course in **Rajeev Bhargava’s (2008)** *“Why Do We Need Political Theory?”* (`pp. 18–37`), examines **Kauṭilya’s** *Arthaśāstra* (`trans. R. P. Kangle 2003`, Book 1 §§1–3, Book 6 §§96–97, Book 8 §§127–128) on *ānvīkṣikī*, *saptāṅga*, *rājamaṇḍala*, and *yogakṣema*, and contrasts Brahmanical political-social hierarchy with **Uma Chakravarti’s (2004)** reconstruction of Buddhist social philosophy (*Aggañña Sutta* *Mahāsammata*, anti-*varṇa* critique, and *cakkavatti* governance).',
       simpleIntro:
         'Why argue about politics in philosophy class instead of leaving it to politicians? Because every law, border, and social custom rests on hidden ideas about human nature and fairness. In this unit, we first ask why political theory is indispensable, then travel back to ancient India to see two striking visions of power. Kautilya’s Arthasastra gives rulers a clear-eyed, practical playbook for security, diplomacy, and public welfare. By contrast, early Buddhist texts like the Agganna Sutta demystify kingship and birth hierarchy, treating rulers as ordinary people hired by social agreement.',
+      simpleIntroHi:
+        'राजनीति पर बहस नेताओं के बजाय दर्शन की कक्षा में क्यों की जाए? क्योंकि हर कानून, सीमा और सामाजिक रीति-रिवाज के पीछे इंसान के स्वभाव और न्याय के बारे में छुपे हुए विचार काम करते हैं। इस unit में हम पहले पूछते हैं कि **political theory** क्यों ज़रूरी है, और फिर प्राचीन भारत में सत्ता के दो बिल्कुल अलग चेहरों से मिलते हैं। कौटिल्य का *Arthaśāstra* राजा को सुरक्षा, कूटनीति और जन-कल्याण के लिए साफ, व्यावहारिक नियम देता है—जबकि शुरुआती बौद्ध ग्रंथ जैसे *Aggañña Sutta* राजा और जन्म की ऊंच-नीच के रहस्य को खोलकर शासक को जनता के समझौते से चुना एक साधारण व्यक्ति बताते हैं।',
       readingGuides: [
         {
           citation: 'Bhargava (2008), Kauṭilya (Arthaśāstra) & Chakravarti (2004)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Rajeev Bhargava explains that political theory helps us question everyday power instead of blindly accepting "how things are." Kautilya then shows how a ruler holds a state together through seven pillars (saptanga) and smart alliances, ensuring citizens’ safety and prosperity (yogaksema)—while Uma Chakravarti reveals how early Buddhism exposed birth-based hierarchy as a human invention, not divine law.',
           deepInsight:
             'Bhargava defends normative-empirical political theory against positivist reduction. Placed alongside Kauṭilya’s pragmatic statecraft (grounding artha in ānvīkṣikī, rājamaṇḍala geopolitics, and yogakṣema) and Chakravarti’s reading of the Aggañña Sutta’s contractarian critique of brahmanical varṇa, the unit contrasts realist order-maintenance with egalitarian social critique.',
+          simpleTakeawayHi:
+            'राजीव भार्गव समझाते हैं कि political theory हमें यह सिखाती है कि सत्ता को "जैसा चल रहा है वैसा ही ठीक है" मानकर आँख बंद करके न स्वीकारें, बल्कि सवाल करें। फिर कौटिल्य दिखाते हैं कि राजा सात स्तंभों (saptāṅga) और समझदार गठबंधनों से राज्य को मजबूत रखकर प्रजा की सुरक्षा और समृद्धि (yogakṣema) कैसे पक्की करता है—जबकि उमा चक्रवर्ती बताती हैं कि शुरुआती बौद्ध धर्म ने जन्म से जुड़ी जाति-व्यवस्था को ईश्वरीय नियम नहीं, बल्कि इंसानों का बनाया हुआ ढांचा साबित किया।',
+          deepInsightHi:
+            'भार्गव केवल तथ्य गिनने वाले positivism के खिलाफ normative-empirical political theory का बचाव करते हैं। कौटिल्य के व्यावहारिक राज्यशास्त्र (जिसमें अर्थ को आन्वीक्षिकी, राजमण्डल भू-राजनीति और योगक्षेम से जोड़ा गया है) को जब चक्रवर्ती द्वारा पठित Aggañña Sutta के ब्राह्मणवादी वर्ण के संविदावादी (contractarian) खंडन के साथ रखा जाता है, तो व्यवस्था-रक्षा बनाम समतामूलक सामाजिक आलोचना का गहरा संवाद उभरता है।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Rajeev Bhargava (2008): Why Do We Need Political Theory?',
           tier: 'Basic',
+          simpleBasicsHi:
+            'कल्पना कीजिए एक रेल इंजन के इंजीनियर की जो ट्रेन की रफ्तार और ईंधन तो बिल्कुल ठीक नाप लेता है, लेकिन यह पूछने से मना कर दे कि *पटरी किस शहर को जानी चाहिए* या *पहियों के नीचे कौन कुचला जा रहा है*! राजीव भार्गव (2008) कहते हैं कि आंकड़े गिनने वाला विज्ञान (empirical science) इंजन नापता है, जबकि **Political Theory** न्याय, आज़ादी, समानता और सत्ता की वैधता जैसे बुनियादी सवाल पूछती है।',
+          simpleDeepHi:
+            'भार्गव इस जरूरत को चार कारणों से साबित करते हैं: यह रोज़मर्रा के राजनीतिक शब्दों (*liberty, state, swaraj*) की अस्पष्टता साफ करती है; हमारी छुपी मान्यताओं की पड़ताल करती है; सही-गलत (normative) के पैमाने तय करती है; और दिखाती है कि कोई सत्ता सच में न्यायपूर्ण है या केवल ताकत के बल पर चल रही है।',
           layer1_whatIsIt:
             'In *“Why Do We Need Political Theory?”* (`2008, pp. 18–37`), **Rajeev Bhargava** defines **political theory** as systematic, rational reflection on the concepts, norms, and principles (`justice, power, authority, equality, freedom, secularism`) that govern our collective life together. Unlike purely descriptive empirical science that catalogs *what happens* in elections or legislatures, political theory asks **normative and conceptual questions**: *what makes power legitimate, what do citizens owe one another, and how should institutions be justified?*',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Kauṭilya’s Arthaśāstra: Ānvīkṣikī, Saptāṅga, Rājamaṇḍala & Yogakṣema',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '*Arthaśāstra* में **Kauṭilya** राज्य को एक जीवित शरीर (**Saptāṅga**) की तरह देखते हैं: अगर दिल (कोश/खज़ाना) कमजोर हो जाए या रोग-प्रतिरोधक तंत्र (दंड/सेना) सड़ जाए, तो दिमाग (राजा) अकेले नहीं बच सकता। इसके साथ ही कौटिल्य किसी क्रूर तानाशाही का समर्थन नहीं करते, बल्कि **Ānvīkṣikī** (सांख्य, योग और लोकायत जैसा आलोचनात्मक दर्शन) को हर नीति का मार्गदर्शक मानते हैं ताकि राज्य में जंगल के कानून (**mātsyanyāya**) के बजाय प्रजा की भलाई (**Yogakṣema**) बनी रहे।',
+          simpleDeepHi:
+            'Kangle (2003) के पाठ में कौटिल्य चार विद्याओं में *Ānvīkṣikī* को सबसे ऊपर रखते हैं क्योंकि वह संकट और शांति में मन को संतुलित रखती है, **Saptāṅga** के सात अंगों (स्वामी, अमात्य, जनपद, दुर्ग, कोश, दंड, मित्र) का तालमेल बैठाते हैं, और पड़ोसी राज्यों से निपटने के लिए **Rājamaṇḍala** की यथार्थवादी कूटनीति देते हैं।',
           layer1_whatIsIt:
             'In the *Arthaśāstra* (`trans. R. P. Kangle 2003`; Book 1 §§1–3, Book 6 §§96–97, Book 8 §§127–128), **Kauṭilya** systematizes the science of acquiring and protecting territory and sustaining material-political order (**artha**). Far from endorsing lawless tyranny, Kauṭilya anchors governance (**daṇḍanīti**) under critical philosophical reason (**ānvīkṣikī**), models the state as a seven-limbed organism (**saptāṅga**), maps interstate diplomacy through the circle of kings (**rājamaṇḍala**), and binds the ruler’s legitimacy to public security and welfare (**yogakṣema**).',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Uma Chakravarti (2004): Buddhist Social Philosophy, Aggañña Sutta & Inequality',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'असमानता की दो बिल्कुल उलटी कहानियाँ देखिए: एक ओर *Purūṣasūkta* कहता है कि सामाजिक ऊंच-नीच किसी विराट पुरुष के मुख, भुजा, जांघ और पैरों से पैदा हुई है—यानी यह जन्म से तय पवित्र व्यवस्था है। वहीं **Uma Chakravarti (2004)** दिखाती हैं कि शुरुआती बौद्ध ग्रंथ *Aggañña Sutta* इस रहस्य की हवा निकाल देता है: उसमें सामाजिक वर्ग निजी संपत्ति, लालच और चोरी के बाद हुए एक इंसानी समझौते (**Mahāsammata**) से पैदा होते हैं—जब लोगों ने एक योग्य व्यक्ति को फसल की रक्षा की तनख्वाह देकर राजा चुना।',
+          simpleDeepHi:
+            'इसी तरह *Cakkavatti-Sīhanāda Sutta* में बताया जाता है कि समाज में अपराध किसी जन्म के पाप से नहीं बल्कि राजा द्वारा **गरीबी की अनदेखी** से फैलता है। इस तरह शुरुआती बौद्ध सामाजिक दर्शन जन्म-आधारित वर्ण को नकारकर शासन की वैधता को न्यायपूर्ण **Dhamma** और सबकी बुनियादी खुशहाली पर टिकाता है।',
           layer1_whatIsIt:
             'In *The Social Philosophy of Buddhism and the Problem of Inequality* (`2004`), **Uma Chakravarti** demonstrates that early Buddhism (`Pāli Nikāyas`) mounted a profound sociological and philosophical challenge to Brahmanical birth-hierarchy. Drawing chiefly on the **Aggañña Sutta** and **Cakkavatti-Sīhanāda Sutta** of the *Dīgha Nikāya*, she shows Buddhism replaces divine cosmic creation of *varṇa* with an **evolutionary, contractual account of property and kingship (*Mahāsammata*)** and grounds political legitimacy in **Dhamma** and material equity.',
           layer2_whyItMattersAndAnalogy:
@@ -214,6 +234,8 @@ const suite: CourseStudySuite = {
         'Analyzes caste and gender as intertwined material ideologies and power regimes through **F. Franco, V. Sherry Chand & Sarvar (1989)** (*“Ideology as Social Practice: The Functioning of Varna”*), **B. R. Ambedkar’s** *Annihilation of Caste* (`Ch. XIV onwards, pp. 58–96`) and *States and Minorities* (`pp. 381–430`), and **Nivedita Menon’s (2009)** *“Sexuality, Caste, Governmentality: Contests over ‘Gender’ in India”* (`Feminist Review 91(1): 94–112`, enriched by **Tarabai Shinde’s** *Strī-puruṣa Tulanā* in Suggested Readings).',
       simpleIntro:
         'Inequality rarely survives by brute force alone; it lasts because customs, marriage rules, and daily habits make hierarchy feel "natural." How do caste and gender reinforce one another in Indian society? This unit examines structural oppression from three complementary angles. First, how the fourfold varna ideology shapes everyday practice and labor. Second, B. R. Ambedkar’s thunderous argument that caste cannot be politely reformed—it must be annihilated—paired with constitutional protections for minorities. Third, how modern feminist debates reveal the hidden links between policing sexuality and preserving caste boundaries.',
+      simpleIntroHi:
+        'असमानता सिर्फ डंडे के दम पर ज़िंदा नहीं रहती; वह इसलिए टिकी रहती है क्योंकि रीति-रिवाज, शादी के नियम और रोज़मर्रा की आदतें ऊंच-नीच को बिल्कुल "स्वाभाविक" बना देती हैं। भारतीय समाज में जाति और लिंग (gender) एक-दूसरे को ताकत कैसे देते हैं? यह unit इस ढांचागत अन्याय को तीन कोणों से देखती है: पहला, चार वर्णों की विचारधारा रोज़मर्रा के काम और शोषण में कैसे काम करती है; दूसरा, डॉ. बी. आर. आंबेडकर का गर्जना भरा तर्क कि जाति को सुधारकर नहीं बल्कि जड़ से मिटाकर (**Annihilation of Caste**) और संवैधानिक सुरक्षा देकर ही न्याय मिल सकता है; और तीसरा, निवेदिता मेनन का नारीवादी विश्लेषण कि महिलाओं की यौनिकता (sexuality) पर पहरा असल में जाति की सीमाएं बचाने का हथियार कैसे बनता है।',
       readingGuides: [
         {
           citation: 'Franco et al. (1989), Ambedkar (2014) & Menon (2009)',
@@ -221,6 +243,10 @@ const suite: CourseStudySuite = {
             'Franco and colleagues show how caste ideology works silently inside everyday habits, while Ambedkar’s Annihilation of Caste proves that banning inter-caste marriage is the lock keeping caste alive—and proposes constitutional safeguards in States and Minorities. Nivedita Menon then connects the dots, showing how anxieties over women’s sexuality and "gender" often guard caste purity and state control.',
           deepInsight:
             'This cluster links structural ideology critique (Franco et al. on varṇa as lived practice) with Ambedkar’s normative constitutionalism—which rejects mere religious reform in favor of smashing endogamy and guaranteeing socio-economic rights—and Menon’s post-colonial feminist analysis of how governmentality, caste, and normative sexuality co-constitute "gender" in India.',
+          simpleTakeawayHi:
+            'Franco और उनके साथी दिखाते हैं कि वर्ण-व्यवस्था सिर्फ किताबों में नहीं बल्कि रोज़मर्रा की आदतों में चुपचाप काम करती है, जबकि आंबेडकर अपनी किताब Annihilation of Caste में साबित करते हैं कि अपनी ही जाति में शादी का नियम (endogamy) ही जाति को ज़िंदा रखने वाला ताला है—और States and Minorities में वे संवैधानिक सुरक्षा रखते हैं। निवेदिता मेनन इन कड़ियों को जोड़ते हुए दिखाती हैं कि महिलाओं की यौनिकता और "gender" पर होने वाले झगड़े अक्सर जाति की शुद्धता और राज्य के नियंत्रण से जुड़े होते हैं।',
+          deepInsightHi:
+            'यह समूह संरचनात्मक विचारधारा-आलोचना (Franco et al. द्वारा वर्ण को जीवित सामाजिक प्रैक्टिस के रूप में देखना) को आंबेडकर के संवैधानिक दर्शन—जो केवल धार्मिक सुधार के बजाय अंतर-जातीय विवाह व सामाजिक-आर्थिक अधिकारों की वकालत करता है—और मेनन के उत्तर-औपनिवेशिक नारीवादी विश्लेषण से जोड़ता है, जो दिखाता है कि भारत में governmentality, जाति और नैतिकता मिलकर "gender" को कैसे रचते हैं।',
         },
       ],
       concepts: [
@@ -228,6 +254,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Franco, Sherry Chand & Sarvar (1989): Varṇa as Ideology and Social Practice',
           tier: 'Basic',
+          simpleBasicsHi:
+            'कुछ लोग कहते हैं कि "चार वर्ण तो सिर्फ पुरानी किताबों का सिद्धांत हैं, असल में तो बस अलग-अलग जातियाँ होती हैं"—यह वैसा ही है जैसे किसी इमारत के अंदर रहते हुए कहना कि उसका नक्शा बेकार है! Franco, Sherry Chand और Sarvar (1989) दिखाते हैं कि **Varṇa** कोई मरा हुआ वर्गीकरण नहीं, बल्कि रोज़मर्रा के काम, सम्मान और ज़मीन-पूंजी के बंटवारे में जीती-जागती एक **social ideology** है।',
+          simpleDeepHi:
+            'यह लचीली विचारधारा ऊंच-नीच से पैदा हुए श्रम-शोषण को प्राकृतिक "कर्म या कर्तव्य" का रूप दे देती है और स्थानीय जातियों (*jātis*) को भी एक ऊँचे-नीचे ढांचे में समेटकर इस गैर-बराबरी को टिकाऊ बनाती है।',
           layer1_whatIsIt:
             'In *“Ideology as Social Practice: The Functioning of Varna”* (`EPW 24(47), 1989: 2601–2612`), **F. Franco, V. Sherry Chand, and Sarvar** argue that **varṇa** is neither an extinct Vedic book-classification nor a benign cosmic “division of labor.” Instead, *varṇa* operates as a living **social ideology materialized in everyday practice**: an elastic ideological framework that organizes surplus extraction, controls labor and kinship, absorbs diverse *jātis* and tribal groups into hierarchical subordination, and presents historically constructed inequality as natural *dharma*.',
           layer2_whyItMattersAndAnalogy:
@@ -245,6 +275,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'B. R. Ambedkar: Annihilation of Caste (Ch. XIV+) & States and Minorities',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'मान लीजिए एक पूरे गाँव में ज़हरीला पानी जा रहा है, और कोई सुधारक पानी में इत्र छिड़कने या मीठी बातें करने लगे—पर ज़हर का नल बंद करने से मना कर दे! डॉ. **B. R. Ambedkar** *Annihilation of Caste* (Ch. XIV+) में यही कहते हैं: साथ बैठकर खाना या सिर्फ दया दिखाना काफी नहीं है जब तक उन **शास्त्रों (*śāstras*)** के दैवीय अधिकार को न तोड़ा जाए जो जाति को पवित्र बताते हैं, और अपनी ही जाति में शादी (**endogamy**) का ताला न तोड़ा जाए।',
+          simpleDeepHi:
+            'John Dewey से प्रेरित **social endosmosis** (समूहों के बीच मुक्त मेलजोल और बंधुत्व) को आदर्श समाज की नींव मानते हुए, आंबेडकर ने *States and Minorities* में **Constitutional State Socialism** का खाका भी दिया—जिसमें मुख्य उद्योग व खेती राज्य के अधीन हों और अनुसूचित जातियों को मजबूत संवैधानिक सुरक्षा मिले।',
           layer1_whatIsIt:
             'Across **Annihilation of Caste** (`Ch. XIV onwards, BAWS Vol. 1, 2014, pp. 58–96`) and **States and Minorities** (`pp. 381–430`), **Dr. B. R. Ambedkar** delivers both a scorching philosophical demolition of *varṇāśrama* Hinduism and a concrete constitutional blueprint for democracy. In *AoC*, he argues caste persists because **śāstric texts sanctify graded inequality**, so real emancipation requires **destroying the sacred authority of the *śāstras*** and building an ideal society on **Liberty, Equality, and Fraternity**; in *States and Minorities*, he demands **Constitutional State Socialism** and political safeguards for Scheduled Castes.',
           layer2_whyItMattersAndAnalogy:
@@ -262,6 +296,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Nivedita Menon (2009): Sexuality, Caste, Governmentality & Contests over “Gender”',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'किसी इमारत की छत देखकर उसकी ऊंचाई नहीं नापी जा सकती जब तक नीचे के खंभे न देखे जाएं। **Nivedita Menon (2009)** कहती हैं कि अगर नारीवाद "भारतीय महिला" को एक एकसमान, सादा वर्ग मान ले और नीचे छिपे **caste endogamy** (महिलाएं किससे शादी या संबंध रख सकती हैं इस पर पहरा) के खंभों को अनदेखा कर दे, तो वह आधी तस्वीर ही देखेगा।',
+          simpleDeepHi:
+            'Foucault के **governmentality** (राज्य और समाज द्वारा शरीर व व्यवहार के नियमन) और उमा चक्रवर्ती के "Brahmanical Patriarchy" को जोड़ते हुए मेनन दिखाती हैं कि भारत में "gender" कोई पूर्व-निर्मित जैविक सच नहीं, बल्कि जातिगत शुद्धता, यौनिकता के नियंत्रण और आरक्षण, UCC व queer राजनीति जैसे कानूनी विवादों की टकराहट से बनता है।',
           layer1_whatIsIt:
             'In *“Sexuality, Caste, Governmentality: Contests over ‘Gender’ in India”* (`Feminist Review 91(1), 2009: 94–112`), **Nivedita Menon** challenges any naive politics that assumes “woman” is a pre-given, universal biological category untouched by caste, religion, or sexuality. Combining feminist theory with **Foucault’s** concept of **governmentality**, Menon shows that **“gender” in India is forged at the intersection of caste endogamy, heteronormative sexual policing, and modern state classification**—producing fierce political contests over women’s reservations, personal laws, and queer rights.',
           layer2_whyItMattersAndAnalogy:
@@ -364,6 +402,8 @@ const suite: CourseStudySuite = {
         'Explores anti-colonial Indian reflections on nationhood, self-rule, and civilizational ethics through **Rabindranath Tagore’s** *“Nationalism in India”* (`1917, pp. 95–130`) and **Mahatma Gandhi’s** *Hind Swaraj* (`ed. Anthony Parel 1997`, Ch. 4 *What is Swaraj?*, Ch. 6 *Civilization*, Ch. 13 *What is True Civilization?*), enriched by **K. C. Bhattacharya’s** *Swarāj in Ideas* (`1984`) and **Rudolph & Rudolph (`1999`)** in Suggested Readings.',
       simpleIntro:
         'During India’s freedom struggle, thinkers asked a profound question: if we simply kick out British rulers and copy the British industrial nation-state, are we truly free? Rabindranath Tagore and Mahatma Gandhi both warned against blindly imitating the West, though in very different ways. Tagore feared aggressive, competitive nationalism crushes living human community (samaja) into a cold machine. Gandhi argued in Hind Swaraj that true self-rule (swaraj) begins with inner moral self-mastery and rejecting a civilization obsessed with speed, weapons, and endless consumption.',
+      simpleIntroHi:
+        'भारत के आज़ादी आंदोलन के दौरान चिंतकों ने एक बेहद गहरा सवाल पूछा: अगर हम सिर्फ अंग्रेज़ शासकों को बाहर निकालकर उन्हीं का औद्योगिक **nation-state** अपना लें, तो क्या हम सचमुच आज़ाद होंगे? **Rabindranath Tagore** और **Mahatma Gandhi** दोनों ने पश्चिम की अंधी नकल के खिलाफ चेतावनी दी, लेकिन अपने-अपने अलग तरीकों से। टैगोर को डर था कि आक्रामक, होड़ करने वाला राष्ट्रवाद (**Nationalism**) हमारे जीते-जागते समाज (**samāja**) को एक ठंडी मशीन में बदल देगा। वहीं गांधी *Hind Swaraj* में कहते हैं कि सच्चा **Swaraj** अंदरूनी नैतिक आत्म-संयम (**sudhāro**) से शुरू होता है और उस सभ्यता को ठुकराने से आता है जो सिर्फ रफ्तार, हथियारों और अंतहीन भोग के पीछे भागती है।',
       readingGuides: [
         {
           citation: 'Tagore (1917, Nationalism) & Gandhi (1997, Hind Swaraj, Chs. 4, 6, 13)',
@@ -371,6 +411,10 @@ const suite: CourseStudySuite = {
             'Tagore argues that India’s strength lies in living social harmony (samaja), not importing Europe’s worship of the Nation—which turns neighbors into soulless machines built for power and profit. Gandhi agrees in Hind Swaraj: swapping British faces for Indian ones is not real freedom unless we also outgrow modern civilization’s obsession with greed and brute force.',
           deepInsight:
             'Tagore critiques the modern Nation-State as an organized mechanical egoism that subordinates moral society (samāja) to instrumental power. Gandhi’s Hind Swaraj redefines swarāj via sudhāro (good conduct), diagnosing modern industrial civilization as a moral disease and articulating an alternative civilizational ethics—paralleling K. C. Bhattacharya’s call for "Swaraj in Ideas."',
+          simpleTakeawayHi:
+            'टैगोर तर्क देते हैं कि भारत की असली ताकत उसके जीवित सामाजिक मेलजोल (samāja) में है, न कि यूरोप के Nation-State की पूजा करने में—जो पड़ोसियों को ताकत और मुनाफे के लिए बनी बेजान मशीनों में बदल देता है। गांधी Hind Swaraj में इससे सहमत होते हैं कि अंग्रेज़ चेहरों की जगह भारतीय चेहरे बिठा देना असली आज़ादी नहीं है, जब तक हम आधुनिक सभ्यता के लालच और पशुबल से बाहर न निकलें।',
+          deepInsightHi:
+            'टैगोर आधुनिक Nation-State की आलोचना एक संगठित यांत्रिक स्वार्थ (mechanical egoism) के रूप में करते हैं जो नैतिक समाज (samāja) को सत्ता के अधीन कर देता है। वहीं गांधी का Hind Swaraj स्वराज को सुधारो (सदाचार) के रूप में दोबारा गढ़ता है, आधुनिक औद्योगिक सभ्यता को एक नैतिक रोग बताता है और एक वैकल्पिक सभ्यतागत नीतिशास्त्र रखता है—जिसका समानांतर रूप के. सी. भट्टाचार्य के "Swaraj in Ideas" में दिखता है।',
         },
       ],
       concepts: [
@@ -378,6 +422,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Rabindranath Tagore (1917): Samāja vs. the Mechanical Western Nation-State',
           tier: 'Basic',
+          simpleBasicsHi:
+            'कल्पना कीजिए कि एक जीवंत मोहल्ले के बाज़ार को—जहाँ कलाकार, कारीगर और अलग-अलग परिवार मिल-जुलकर जीते हैं (**Samāja**)—तोड़कर उसकी जगह एक ऐसी स्टील फैक्ट्री लगा दी जाए जिसका मकसद सिर्फ दूसरी फैक्ट्रियों को कुचलना हो (**The Nation**)! *Nationalism* (1917) में **Rabindranath Tagore** ठीक यही चेतावनी देते हैं: पश्चिमी **Nation** केवल सत्ता और मुनाफे के लिए बनी एक ठंडी मशीन है, जबकि भारत की असली समस्या राजनीतिक नहीं बल्कि **सामाजिक** (जाति और आपसी जड़ता) रही है।',
+          simpleDeepHi:
+            'टैगोर कहते हैं कि भारत का ऐतिहासिक मिशन नस्ल, भाषा और धर्म की भारी विविधता के बीच शांतिपूर्ण सह-अस्तित्व खोजना रहा है। इसलिए यूरोप के आक्रामक राष्ट्रवाद की अंधी नकल करना खुद भारत की मानवतावादी आत्मा के साथ विश्वासघात होगा।',
           layer1_whatIsIt:
             'In *“Nationalism in India”* (`Nationalism`, `1917, pp. 95–130`), **Rabindranath Tagore** draws a sharp philosophical line between **society (*samāja*)**—organic, pluralistic human coexistence built on moral sympathy and creative synthesis—and **the Nation**, which he defines as **“the political and economic union of a people... organized for a mechanical purpose”** of power, greed, and competitive efficiency. Warning his own compatriots during the anti-colonial struggle, Tagore insists India’s genius lies in social reconciliation, not in imitating Europe’s predatory Nation-State.',
           layer2_whyItMattersAndAnalogy:
@@ -395,6 +443,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Mahatma Gandhi (Hind Swaraj, Chs. 4, 6, 13): Swaraj, Modern Civilization & Sudhāro',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अगर कोई कैदी जेल तोड़कर बाहर आए और अपने लिए बिल्कुल वैसी ही नई जेल बनवाकर खुद उसका जेलर बन जाए—तो क्या वह आज़ाद हुआ? *Hind Swaraj* के Chapter 4 में **Mahatma Gandhi** यही तीखा सवाल उन लोगों से पूछते हैं जो अंग्रेज़ों को भगाकर भी उन्हीं की सेना, संसद और मशीनें रखना चाहते हैं: वे "बाघ के बिना बाघ का स्वभाव" (**tiger’s nature without the tiger**) मांग रहे हैं!',
+          simpleDeepHi:
+            'Chapter 6 में गांधी आधुनिक औद्योगिक सभ्यता को सिर्फ शारीरिक सुख-सुविधाओं की दौड़ वाला एक रोग बताते हैं, और Chapter 13 में **True Civilization (*Sudhāro*)** की परिभाषा देते हैं—जो हमें कर्तव्य का रास्ता दिखाती है और हमारी अनियंत्रित इच्छाओं पर काबू पाना सिखाती है। यही आंतरिक आत्म-शासन असली **Swaraj** है।',
           layer1_whatIsIt:
             'In *Hind Swaraj* (`1909`; ed. **Anthony Parel 1997**, Ch. 4 *What is Swaraj?*, Ch. 6 *Civilization*, Ch. 13 *What is True Civilization?*), **Mahatma Gandhi** stages a dialogue between *Editor* and *Reader* to redefine anti-colonial liberation from the inside out. Rejecting mere **“English rule without the Englishman”** (`Ch. 4`), Gandhi diagnoses modern industrial Western civilization as a self-destructive **“disease”** (`Ch. 6`) and defines **True Civilization (*sudhāro*)** (`Ch. 13`) as **“that mode of conduct which points out to man the path of duty”**—moral mastery over mind and passions (**Swaraj** = *self-rule*).',
           layer2_whyItMattersAndAnalogy:
@@ -412,6 +464,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Tagore, Gandhi & K. C. Bhattacharya: Contested Visions of Swaraj & Ideas',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'तीनों चिंतकों को एक साथ देखिए: **गांधी** कहते हैं कि गुलामी की मशीनें फेंको और सादगी व आत्म-संयम पर लौटो; **टैगोर** टोकते हैं कि सावधान रहो—राष्ट्रवाद या विदेशी बहिष्कार के जोश में दुनिया के अच्छे विचारों के लिए अपने घर की खिड़कियाँ बंद मत कर लेना; और **K. C. Bhattacharya** (*Swaraj in Ideas*) जोड़ते हैं कि हमें न पश्चिम की अंधी नकल करनी है और न ही अपनी पुरानी परंपरा का अंधा अहंकार—बल्कि अपने विचारों की आज़ादी (**intellectual swaraj**) से दोनों को परखना है।',
+          simpleDeepHi:
+            'गांधी और टैगोर दोनों पश्चिमी राज्य-सत्ता, सैन्यीकरण और औद्योगिक लालच को नकारते हैं और आंतरिक नैतिक-सामाजिक बदलाव को आगे रखते हैं। फिर भी टैगोर का खुला **cosmopolitan samāja** गांधी के सख्त मशीन-विरोध और स्वदेशी बहिष्कार से अलग राह पकड़ता है, जबकि भट्टाचार्य औपनिवेशिक मानसिक गुलामी के विरुद्ध आलोचनात्मक संश्लेषण की मांग करते हैं।',
           layer1_whatIsIt:
             'Putting **Tagore’s** *Nationalism in India* (`1917`), **Gandhi’s** *Hind Swaraj* (`1909`), and **K. C. Bhattacharya’s** *Swarāj in Ideas* (`1984`, Suggested Reading; originally 1928–31 lecture) into dialogue illuminates the profound philosophical debate over **what true Indian self-rule means**: whether freedom demands **cosmopolitan social regeneration beyond nationalism (`Tagore`)**, **moral-civilizational austerity and *ātmabala* (`Gandhi`)**, or **decolonizing the colonized intellect (`K. C. Bhattacharya`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -516,6 +572,8 @@ const suite: CourseStudySuite = {
         'Culminates in modern Indian visions of secularism, rationalist humanism, and democratic reconstruction through **M. N. Roy’s** *New Humanism: A Manifesto* (`1981, pp. 4–9, 34–62`) and **Rajeev Bhargava’s (2023)** *“The Current Discourse on Indian Secularism and Its Problems”* (`in Reimagining Indian Secularism, pp. 83–106`), linking back to Unit 1’s normative political theory and Unit 2–3’s struggles over equality and nationhood.',
       simpleIntro:
         'In a diverse, fiercely divided democracy, what keeps different communities from tearing society apart or silencing minority voices? This unit turns to two modern Indian attempts to rescue democratic freedom. First, M. N. Roy abandons both rigid Marxism and religious nationalism to propose "New Humanism"—trusting ordinary, reasoning individuals organized in local participatory democracies. Second, Rajeev Bhargava defends India’s unique brand of secularism: instead of building a cold wall between state and religion, the state keeps a "principled distance," stepping in to protect equality while respecting religious diversity.',
+      simpleIntroHi:
+        'इतने विविधता भरे और तीखे मतभेदों वाले लोकतंत्र में क्या चीज़ अलग-अलग समुदायों को आपस में टकराने या अल्पसंख्यकों की आवाज़ दबाने से रोकती है? यह unit लोकतांत्रिक आज़ादी को बचाने के दो आधुनिक भारतीय प्रयासों को देखती है। पहले **M. N. Roy** कट्टर मार्क्सवाद और धार्मिक राष्ट्रवाद दोनों को छोड़कर **"New Humanism"** का प्रस्ताव रखते हैं—जो स्थानीय लोक-समितियों (**People’s Committees**) में संगठित समझदार और तर्कशील व्यक्तियों पर भरोसा करता है। फिर **Rajeev Bhargava** भारत के अनोखे **Secularism** का बचाव करते हैं: राज्य और धर्म के बीच कोई ठंडी दीवार खड़ी करने के बजाय राज्य एक **"Principled Distance"** रखता है, ताकि धार्मिक विविधता का सम्मान करते हुए भी बराबरी और न्याय के लिए दखल दिया जा सके।',
       readingGuides: [
         {
           citation: 'Roy (1981, New Humanism) & Bhargava (2023, Reimagining Indian Secularism)',
@@ -523,6 +581,10 @@ const suite: CourseStudySuite = {
             'M. N. Roy puts the thinking individual at the center of politics: real democracy should grow upward from local people’s committees, guided by reason and shared human morality rather than party bosses. Rajeev Bhargava adds that Indian secularism does not hate religion—it engages religions flexibly to defend basic dignity and equal citizenship, even when political abuse threatens it today.',
           deepInsight:
             'Roy’s New Humanism grounds cosmopolitan radical democracy in an evolutionary-rationalist ethics of individual sovereignty, rejecting both collectivist statism and spiritual nationalism. Bhargava’s contextual secularism theorizes "principled distance"—selective state intervention or non-interference calibrated to liberty and equality—while diagnosing its contemporary crisis under majoritarianism.',
+          simpleTakeawayHi:
+            'एम. एन. रॉय सोचने-समझने वाले व्यक्ति को राजनीति के केंद्र में रखते हैं: असली लोकतंत्र पार्टी के बड़े नेताओं के बजाय नीचे की स्थानीय लोक-समितियों से ऊपर बढ़ना चाहिए, जिसे तर्क और साझा मानवीय नैतिकता चलाए। राजीव भार्गव जोड़ते हैं कि भारतीय धर्मनिरपेक्षता धर्म से नफरत नहीं करती—वह नागरिकों की गरिमा और समानता बचाने के लिए धर्मों के साथ लचीले ढंग से जुड़ती या दूरी बनाती है, भले ही आज के राजनीतिक दुरुपयोग से उसे खतरा हो।',
+          deepInsightHi:
+            'रॉय का New Humanism संग्रहवादी राज्य-सत्ता और आध्यात्मिक राष्ट्रवाद दोनों को नकारकर व्यक्तिगत संप्रभुता के विकासवादी-तर्कवादी नीतिशास्त्र पर एक विश्वव्यापी (cosmopolitan) radical democracy खड़ा करता है। वहीं भार्गव का संदर्भगत (contextual) secularism "principled distance"—स्वतंत्रता और समानता के अनुसार चयनात्मक हस्तक्षेप या अहस्तक्षेप—का सिद्धांत देता है और बहुसंख्यकवाद के दौर में उसके वर्तमान संकट का निदान करता है।',
         },
       ],
       concepts: [
@@ -530,6 +592,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'M. N. Roy (1981): New Humanism, Rational Individual Sovereignty & Organized Democracy',
           tier: 'Basic',
+          simpleBasicsHi:
+            'अगर कोई जनता को धार्मिक राजा से छुड़ाकर किसी रहस्यमयी "राष्ट्र" (फ़ासीवाद) या अचूक मानी जाने वाली "पार्टी" (Stalinist कम्युनिज़्म) के हवाले कर दे, तो हर बार पिसता तो एक ज़िंदा इंसान ही है! *New Humanism: A Manifesto* (1981) में **M. N. Roy** राष्ट्रवाद और कट्टर मार्क्सवाद दोनों से आगे बढ़कर **तर्कशील, नैतिक व्यक्ति (individual sovereignty)** को राजनीति का केंद्र बनाते हैं।',
+          simpleDeepHi:
+            'रॉय किसी अलौकिक शक्ति के बजाय प्रकृति के नियमों से ही इंसान की बुद्धि और नैतिकता का विकास मानते हैं। राजनीति के लिए वे दलीय लोकतंत्र की जगह नीचे से ऊपर उठती **Organized Democracy** (ज़मीनी **People’s Committees**) का मॉडल देते हैं, जिसका अंतिम लक्ष्य एक विश्वव्यापी मानव समुदाय (**Cosmopolitan Commonwealth**) है।',
           layer1_whatIsIt:
             'In *New Humanism: A Manifesto* (`1981, pp. 4–9, 34–62`), **M. N. Roy** formulates **New Humanism** (`also called Radical Humanism or Scientific Integral Humanism`) as a post-nationalist, post-Marxist philosophy placing the **sovereignty of the rational, moral individual** at the center of politics. Rejecting both religious fatalism/nationalist collectivism (`fascism/statism`) and orthodox Marxist economic determinism/party dictatorship, Roy envisions a **Cosmopolitan Commonwealth** built from below through **Organized Democracy** (`partyless People’s Committees`).',
           layer2_whyItMattersAndAnalogy:
@@ -547,6 +613,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Rajeev Bhargava (2023): Principled Distance & Indian Contextual Secularism',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'दो अंपायरों की तुलना कीजिए: एक (US-style सख्त अलगाव) हाथ बाँधकर खड़ा रहे चाहे एक ही टीम के ताकतवर खिलाड़ी कमजोर खिलाड़ियों को कुचलते रहें; और दूसरा ज़रूरत पड़ने पर मैदान में उतरकर बराबरी दिलाए। **Rajeev Bhargava (2023)** भारत के **Contextual Secularism** को **Principled Distance** कहते हैं—जहाँ राज्य अमेरिका जैसी सख्त दीवार नहीं बनाता, बल्कि आज़ादी और बराबरी बचाने के लिए कभी धर्म के मामले में मदद करता है और कभी छुआछूत या लैंगिक अन्याय रोकने के लिए दखल देता है।',
+          simpleDeepHi:
+            'जहाँ पश्चिमी secularism मुख्य रूप से अलग-अलग चर्चों और राज्य के टकराव (**inter-religious domination**) से निकला, वहीं भारतीय धर्मनिरपेक्षता को दो मोर्चों पर लड़ना होता है: एक धर्म का दूसरे पर वर्चस्व रोकना, और साथ ही एक ही धर्म के भीतर की जाति-लिंग वाली गैर-बराबरी (**intra-religious domination**) को भी समाप्त करना।',
           layer1_whatIsIt:
             'In *“The Current Discourse on Indian Secularism and Its Problems”* (`Reimagining Indian Secularism, 2023, pp. 83–106`), **Rajeev Bhargava** defends India’s distinctive model of secularism—**Principled Distance**—against Western caricatures and domestic distortions. Rather than building an absolute “wall of separation” (`US mutual exclusion`) or banishing religion aggressively from public life (`French laïcité`), **Principled Distance** permits the state to engage positively or negatively with *any* religion based strictly on universal values of **liberty, equality, and peace** to counter both **inter-religious** and **intra-religious domination**.',
           layer2_whyItMattersAndAnalogy:
@@ -564,6 +634,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Diagnosing the Crisis of Contemporary Indian Secularism & Democratic Humanism',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'किसी बाढ़ प्रभावित शहर को बचाने वाले पुल की कल्पना कीजिए जिसके साइनबोर्ड दुश्मनों ने बिगाड़ दिए, टोल-बूथ लालची ठेकेदारों ने भ्रष्ट कर दिए, और इंजीनियरों ने उसके नक्शे अपडेट करना बंद कर दिया! **Rajeev Bhargava (2023)** बताते हैं कि आज भारतीय **secularism** का संकट तीन तरफ से आई विकृतियों की वजह से है—न कि खुद इस विचार के खराब होने से।',
+          simpleDeepHi:
+            'ये तीन विकृतियाँ हैं: (1) बहुसंख्यकवादी विरोधियों द्वारा इसे "pseudo-secularism" या "अल्पसंख्यक तुष्टिकरण" बताकर बदनाम करना; (2) अवसरवादी नेताओं द्वारा वोट-बैंक के लिए कट्टरपंथियों से समझौते करना; और (3) खुद उदारवादी समर्थकों का इसे पुरानी पश्चिमी परिभाषा में जकड़े रखना। इस संकट का इलाज **Principled Distance** की सही समझ और एम. एन. रॉय जैसी जागरूक लोकतांत्रिक चेतना से ही हो सकता है।',
           layer1_whatIsIt:
             'In the diagnostic core of *“The Current Discourse on Indian Secularism and Its Problems”* (`2023, pp. 83–106`), **Rajeev Bhargava** explains *why* Indian secularism faces existential crisis today—identifying **three distinct distortions** by its **majoritarian opponents**, **opportunistic political practitioners**, and **defensive liberal proponents**. Placing Bhargava’s call to **reimagine secularism** alongside **M. N. Roy’s (`1981`)** **rationalist humanism** and **Amartya Sen’s (`2005`)** pluralist *Argumentative Indian* reveals how modern Indian political philosophy must simultaneously defeat communal majoritarianism and mechanical statism.',
           layer2_whyItMattersAndAnalogy:

@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Many students enter postgraduate philosophy full of curiosity—about free will, justice, or consciousness—yet freeze when staring at a blank page for a research paper. How do you turn a vague interest into a sharp, original thesis? This course teaches the practical craft of doing philosophical research. First, you learn how to read arguments closely, spot weak links, and narrow a broad topic into a testable research question. Next, you learn how to map existing scholarship systematically without drowning in citations. Then you compare three distinct ways of doing philosophy—classical Vedanta pedagogy, formal logical reconstruction in Indian and Western traditions, and modern conceptual engineering. Finally, you master clear prose, accurate citation across Sanskrit and Western sources, and strict academic ethics.',
+    simpleOverviewHi:
+      'कई छात्र दर्शनशास्त्र (philosophy) में बड़े सवालों—जैसे free will, न्याय या चेतना—की गहरी दिलचस्पी लेकर आते हैं, लेकिन रिसर्च पेपर लिखने के लिए खाली पन्ने के सामने बैठते ही अटक जाते हैं। किसी धुंधली दिलचस्पी को एक पैनी, मौलिक **thesis** में कैसे बदला जाए? यह कोर्स दर्शन में शोध करने की व्यावहारिक कला सिखाता है। Unit 1 में आप सीखते हैं कि तर्कों को बारीकी से कैसे पढ़ें, कमज़ोर कड़ियाँ कैसे पकड़ें, और एक बड़े विषय को सटीक **research question** में कैसे ढालें। Unit 2 में आप बिना citations के ढेर में डूबे हुए विद्वानों की बहसों का व्यवस्थित नक्शा (**literature review**) बनाना सीखते हैं; Unit 3 में दर्शन करने के तीन अलग-अलग तरीकों—शास्त्रीय Vedānta की शिक्षा पद्धति, भारतीय व पाश्चात्य तर्कशास्त्र में formalisation, और आधुनिक conceptual engineering—की तुलना होती है; और Unit 4 में आप साफ-सुथरी लेखन शैली, सही citation और सख्त **research ethics** में महारत हासिल करते हैं।',
     whatIsIt:
       '**Research Methodology in Philosophy (`DU DSE 24`, 4 Credits, New in NEP 2025–26)** equips postgraduate scholars with the full intellectual toolkit needed to **transform vague philosophical curiosity into rigorous, original, and ethically sound scholarship**. Unlike descriptive surveys in empirical social sciences, philosophical research investigates conceptual foundations, argumentative coherence, textual traditions, and normative frameworks. DSE 24 trains students systematically across the entire research lifecycle—from framing sharp thesis-driven questions (`Jim Pryor, Jay F. Rosenberg, Wayne Booth et al., Charles Lipson`), designing literature reviews and aporetic resolutions (`Chris Hart, Diana Ridley, Alessandra Tanesini, Nicholas Rescher`), comparing Indian *prakriyā* and formal methods (`Svāmī Saccidānandendra Sarasvatī, Frits Staal`) with contemporary **Conceptual Engineering (`Manuel Gustavo Isaac`)**, to mastering Turabian/Chicago citation craft, Strunk & White prose discipline, and **DU/UGC 2018 Academic Integrity** standards.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Trains students to locate genuine philosophical gaps, contradictions, and new interpretive applications, narrow broad topics into thesis-driven inquiries (`Jim Pryor 2019; Booth, Colomb & Williams 2016; Charles Lipson 2018`), dissect and criticize prose arguments (`Jay F. Rosenberg 1984`), and deploy core philosophical methods (`conceptual analysis, textual interpretation, comparative analysis, thought experiments`).',
       simpleIntro:
         'Starting a paper by saying "I want to write about justice" is like setting out on a road trip without a destination. Good philosophical writing begins by narrowing a giant topic into a puzzle: what exactly is confusing, contested, or broken in an argument? In this unit, you learn to dissect philosophical prose sentence by sentence, uncover hidden assumptions, and build a crisp thesis of your own. You also explore core tools philosophers use—from testing definitions and interpreting primary texts to inventing vivid thought experiments.',
+      simpleIntroHi:
+        'यह कहकर पेपर शुरू करना कि "मैं न्याय (justice) पर लिखना चाहता हूँ", बिना किसी मंज़िल के लंबे सफर पर निकलने जैसा है। अच्छा दार्शनिक लेखन तब शुरू होता है जब आप किसी बड़े विषय को सिकोड़कर एक खास पहेली पर ले आते हैं: आखिर किसी तर्क में क्या अस्पष्ट है, कहाँ विवाद है, या कौन-सी कड़ी टूट रही है? इस unit में आप दार्शनिक गद्य को वाक्य-दर-वाक्य खोलना, छुपे हुए assumptions ढूँढना और खुद की एक साफ **thesis** बनाना सीखते हैं। साथ ही आप परिभाषाओं की जांच, मूल ग्रंथों की व्याख्या (textual interpretation) और सटीक thought experiments जैसे औज़ारों को भी समझते हैं।',
       readingGuides: [
         {
           citation: 'Pryor (2019), Rosenberg (1984), Booth et al. (2016) & Lipson (2018)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Jim Pryor and Jay Rosenberg show that philosophy papers are not book reports: your job is to state a clear claim, defend it step by step, and answer the strongest objections fairly. Booth, Colomb, and Williams add a practical trick—move from "I am studying X" to "I want to find out why Y happens, so my readers understand Z."',
           deepInsight:
             'This cluster bridges argumentative micro-analysis (distinguishing premises, inference rules, and enthymemes in Rosenberg) with macro-problem framing (Booth et al.’s distinction between practical and conceptual research problems). Together with Pryor’s charitable reconstruction rule, they prevent descriptive drift and ground original conceptual or textual theses.',
+          simpleTakeawayHi:
+            'Jim Pryor और Jay Rosenberg बताते हैं कि philosophy paper कोई किताब का सारांश (book report) नहीं होता: आपका काम एक साफ दावा रखना, उसे कदम-दर-कदम तर्कों से बचाना, और सबसे मजबूत आपत्तियों का ईमानदारी से जवाब देना है। Booth, Colomb और Williams इसके लिए एक आसान फॉर्मूला देते हैं—"मैं X पढ़ रहा हूँ" से आगे बढ़कर "मैं यह पता लगाना चाहता हूँ कि Y क्यों होता है, ताकि पाठक Z को समझ सकें।"',
+          deepInsightHi:
+            'यह समूह सूक्ष्म तर्क-विश्लेषण (Rosenberg द्वारा premises, inference rules और छुपे enthymemes को अलग करना) को बड़े शोध-ढांचे (Booth et al. द्वारा practical और conceptual research problems का भेद) से जोड़ता है। Pryor के charitable reconstruction नियम के साथ मिलकर यह केवल विवरण लिखने की आदत (descriptive drift) रोकता है और मौलिक thesis तैयार कराता है।',
         },
         {
           citation: 'Lipson (2018), How to Write a BA Thesis (Ch. 2: "Choosing a Topic and Crafting a Research Question")',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Charles Lipson offers down-to-earth advice for getting unstuck when choosing a research question. Pick a puzzle that genuinely irritates or fascinates you, test whether enough primary texts exist to investigate it, and keep trimming the question until it fits comfortably inside your page limit rather than trying to solve an entire century’s debates.',
           deepInsight:
             'Lipson operationalizes scope calibration—matching a philosophical question’s ambition to evidentiary feasibility and word budget. By framing questions around specific textual anomalies or conceptual tensions rather than sweeping themes, scholars avoid over-generalization and establish clear criteria for what would count as a persuasive answer.',
+          simpleTakeawayHi:
+            'Charles Lipson शोध विषय चुनते समय अटकने से बचने की बेहद जमीनी सलाह देते हैं। ऐसी पहेली चुनिए जो सच में आपको परेशान या आकर्षित करती हो, जांचिए कि उस पर काम करने के लिए पर्याप्त मूल ग्रंथ (primary texts) मौजूद हैं या नहीं, और फिर सवाल को तब तक छोटा करते जाइए जब तक वह आपकी शब्द-सीमा (page limit) में आराम से फिट न हो जाए—पूरी एक सदी की बहस एक ही पेपर में समेटने की कोशिश मत कीजिए।',
+          deepInsightHi:
+            'Lipson शोध के दायरे के संतुलन (scope calibration) को व्यावहारिक बनाते हैं—यानी सवाल की महत्वाकांक्षा को उपलब्ध प्रमाणों और शब्द-सीमा से जोड़ना। बड़े, सामान्य विषयों के बजाय किसी खास ग्रंथ की विसंगति या वैचारिक तनाव पर सवाल टिकाने से अति-सामान्यीकरण टलता है और एक ठोस उत्तर का मानदंड तय होता है।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Jim Pryor (2019) & Jay F. Rosenberg (1984): Arguing a Clear Thesis, Analyzing Prose & Criticizing Arguments',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Jim Pryor (2019) साफ कहते हैं कि philosophy का पेपर कोई निजी डायरी या किताब की कहानी दोहराना नहीं, बल्कि एक सटीक **thesis** का तर्कसंगत बचाव है। वहीं Jay Rosenberg (1984) हमें दिखाते हैं कि किसी दार्शनिक लेख को पढ़ते समय सजावटी भाषा हटाकर उसके लोहे के खंभे—यानी **premises** और **conclusions**—अलग कैसे निकालने हैं। इसके बाद आप ईमानदारी से (charitable reconstruction के साथ) सामने वाले के सबसे मजबूत तर्क पर validity check, counterexample या *reductio* से परीक्षण करते हैं।',
+          simpleDeepHi:
+            'Pryor और Rosenberg की संयुक्त पद्धति में सबसे पहले अपनी **thesis** सादे वाक्यों में सामने रखना, हर अनुच्छेद को मुख्य तर्क की सीढ़ी बनाना, और फिर संभावित **objections** को खुद उठाकर उनका जवाब देना शामिल है। जब आप किसी तर्क की आलोचना करते हैं, तो उसका मकसद लेखक की कमजोर गलती पकड़ना नहीं, बल्कि उसके सबसे मजबूत रूप को परखना होता है।',
           layer1_whatIsIt:
             'In *"Guidelines on Writing a Philosophy Paper"* (`2019`), **Jim Pryor** defines philosophical writing not as a book report, creative monologue, or summary of personal feelings, but as **the reasoned defense of a clear, specific thesis backed by explicit arguments and charitable engagement with the strongest objections**. Complementing Pryor’s practical blueprint, **Jay F. Rosenberg** in *The Practice of Philosophy* (`1984, Ch. 2–3, pp. 23–88`) provides the analytical toolkit for **extracting hidden logical structure from dense philosophical prose (`Ch. 2`)** and **systematically testing or refuting arguments (`Ch. 3`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -102,6 +118,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Booth, Colomb & Williams (2016) & Charles Lipson (2018): From Broad Topics to Focused Questions and Research Problems',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अगर आप अपने guide से कहें, "मैं Nyāya की Epistemology पर लिखना चाहता हूँ", तो यह कोई शोध परियोजना नहीं बल्कि लाइब्रेरी की एक पूरी अलमारी है! Booth, Colomb और Williams (2016) सिखाते हैं कि धुंधले **Topic** से एक पैने **Question** और फिर एक **Research Problem** तक कैसे पहुँचा जाए—और Charles Lipson (2018) इसकी तुलना कैमरे के लेंस से फोकस करने से करते हैं।',
+          simpleDeepHi:
+            'Booth et al. का तीन-कदम वाला फॉर्मूला इसे स्पष्ट करता है: (1) "मैं [X] का अध्ययन कर रहा हूँ", (2) "ताकि यह जान सकूँ कि [Y क्या/क्यों है]", (3) "जिससे पाठकों को [Z बड़े महत्व] को समझने में मदद मिले।" साथ में Lipson की व्यावहारिक जांच (feasibility filter) यह पक्का करती है कि शोध के लिए सटीक स्रोत और समय उपलब्ध हों।',
           layer1_whatIsIt:
             'In *The Craft of Research* (`4th ed., 2016, Ch. 3–4, pp. 35–64`), **Wayne C. Booth, Gregory G. Colomb, and Joseph M. Williams** map the vital transformation from a vague **Topic** (`what you are reading about`) to a focused **Question** (`what you do not yet know`), and finally to a **Research Problem** (`why not knowing the answer matters to the scholarly community`). **Charles Lipson** (*How to Write a BA Thesis*, `2nd ed., 2018, Ch. 2, pp. 7–26`) operationalizes this step practically for thesis writers: choosing a manageable, source-supported angle and testing whether a question is **clear, feasible, and significant** rather than overbroad or settled.',
           layer2_whyItMattersAndAnalogy:
@@ -121,6 +141,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Core Philosophical Research Methods: Conceptual Analysis, Textual Interpretation, Comparative Analysis & Thought Experiments',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'विज्ञान की तरह दर्शन में प्रयोगशालाएं नहीं होतीं, इसलिए यहाँ चार मुख्य शोध पद्धतियाँ काम आती हैं: (1) **Conceptual Analysis** (ज्ञान या न्याय जैसे शब्दों की ज़रूरी शर्तें और सीमाएं परखना), (2) **Textual Interpretation** (मूल ग्रंथों का भाषाई और संदर्भ के साथ अर्थ निकालना), (3) **Comparative Analysis** (दो परंपराओं की सही तुलना), और (4) **Thought Experiments** (कल्पना के ज़रिए किसी एक सिद्धांत को अलग करके परखना)।',
+          simpleDeepHi:
+            'हर पद्धति के कड़े नियम हैं: उदाहरण के लिए, अगर सवाल *Mīmāṃsāsūtra* में *dharma* के अर्थ का है, तो आज के छात्रों का survey करना गलत औज़ार होगा। इसी तरह **Comparative Analysis** में समान आधार (*tertium comparationis*) होना ज़रूरी है ताकि बिना सबूत के "parallelomania" (ज़बरदस्ती समानता बैठाना) न हो, और **Conceptual Analysis** में Gettier जैसे counterexamples से परिभाषाओं को कसा जाता है।',
           layer1_whatIsIt:
             'Unlike laboratory sciences relying on empirical measurement, Unit 1 identifies **four foundational research methods** powering philosophical inquiry: **(1) Conceptual Analysis** (`unpacking necessary and sufficient conditions, logical relations, and boundary cases of core concepts like knowledge, justice, or personhood`), **(2) Textual Interpretation / Hermeneutics** (`reconstructing historical arguments sensitively within linguistic, commentarial, and contextual horizons`), **(3) Comparative Analysis** (`placing distinct traditions—e.g., Indian and Western—into rigorous dialogue without erasing difference`), and **(4) Thought Experiments** (`testing conceptual boundaries and intuitions via disciplined imaginary scenarios`).',
           layer2_whyItMattersAndAnalogy:
@@ -225,6 +249,8 @@ const suite: CourseStudySuite = {
         'Guides students through systematic database searching (`PhilPapers, JSTOR, Google Scholar`), evaluating primary vs. secondary sources, releasing the **research imagination** (`Chris Hart 2018`), practicing **critical analysis and thematic synthesis** (`Diana Ridley 2012`), understanding philosophical practice (`Alessandra Tanesini 2017`) and **rational systematization of aporetic clusters** (`Nicholas Rescher 2017`), and designing coherent proposals and premise–inference architectures.',
       simpleIntro:
         'Before adding your voice to a philosophical conversation, you need to listen carefully to what scholars have already said. A literature review is not a boring laundry list of "Smith said A, Jones said B." Think of it as drawing a map of a busy debate: who agrees with whom, where are the real battle lines, and what crucial question has everyone overlooked? This unit shows you how to search academic databases strategically, critique arguments fairly, and organize competing claims into a clear research design.',
+      simpleIntroHi:
+        'किसी दार्शनिक बातचीत में अपनी आवाज़ जोड़ने से पहले आपको ध्यान से सुनना होगा कि दूसरे विद्वान पहले ही क्या कह चुके हैं। **Literature Review** कोई बोरिंग सूची नहीं है जिसमें लिखा हो "Smith ने A कहा, Jones ने B कहा।" इसे किसी व्यस्त बहस का नक्शा बनाने जैसा समझिए: कौन किससे सहमत है, असली टकराव की लकीरें कहाँ हैं, और वह कौन-सा ज़रूरी सवाल है जिसे सबने नज़रअंदाज़ कर दिया? इस unit में आप academic databases में सही ढंग से खोजना, तर्कों को परखना और अलग-अलग दावों को एक साफ **research design** में सजाना सीखते हैं।',
       readingGuides: [
         {
           citation: 'Tanesini (2017), Rescher (2017) & Hart (2018, Ch. 1)',
@@ -232,6 +258,10 @@ const suite: CourseStudySuite = {
             'Alessandra Tanesini and Nicholas Rescher explain what makes philosophy a shared, rational enterprise: when our common-sense beliefs clash, philosophy organizes those puzzles into coherent systems. Chris Hart adds that reviewing past scholarship requires "research imagination"—reading creatively to spot patterns, hidden assumptions, and fresh connections across authors.',
           deepInsight:
             'Rescher frames philosophy as the rational systematization of aporetic clusters—sets of individually plausible but jointly inconsistent commitments—requiring principled trade-offs. Combined with Tanesini’s account of philosophical inquiry and Hart’s typology of review goals, a literature review becomes an active methodological tool for locating unresolved aporias.',
+          simpleTakeawayHi:
+            'Alessandra Tanesini और Nicholas Rescher समझाते हैं कि दर्शन एक साझा तार्किक काम क्यों है: जब हमारी आम समझ के विश्वास आपस में टकराते हैं, तो दर्शन उन्हें एक सुसंगत व्यवस्था में पिरोता है। Chris Hart जोड़ते हैं कि पुराने शोध की समीक्षा के लिए "research imagination" चाहिए—ताकि आप लेखकों के बीच नए पैटर्न, छुपे assumptions और ताज़ा संबंध देख सकें।',
+          deepInsightHi:
+            'Rescher दर्शन को aporetic clusters—ऐसे दावों के समूह जो अकेले तो सही लगते हैं पर साथ में विरोधाभासी होते हैं—के तर्कसंगत व्यवस्थीकरण (rational systematization) के रूप में देखते हैं, जहाँ सिद्धांतों के बीच सोच-समझकर चुनाव करना पड़ता है। Tanesini और Hart के साथ मिलकर literature review अनसुलझे aporias को खोजने का एक सक्रिय तरीका बन जाता है।',
         },
         {
           citation: 'Hart (2018, Ch. 2) & Ridley (2012, Ch. 4)',
@@ -239,6 +269,10 @@ const suite: CourseStudySuite = {
             'Reading dozens of dense articles without a system leads straight to confusion. Chris Hart shows how to classify sources by their core questions, methods, and conclusions, while Diana Ridley teaches practical note-taking habits to evaluate whether an author’s evidence actually supports their grand claims.',
           deepInsight:
             'Hart’s analytical mapping (extraction matrices, argument trees, and methodological tracking) pairs with Ridley’s critical reading protocol to separate rhetorical persuasion from inferential validity. Scholars learn to audit source authority, detect implicit theoretical commitments, and avoid passive citation-stacking.',
+          simpleTakeawayHi:
+            'बिना किसी सिस्टम के दर्जनों भारी-भरकम लेख पढ़ते जाने से सिर्फ उलझन होती है। Chris Hart दिखाते हैं कि स्रोतों को उनके मुख्य सवाल, पद्धति और निष्कर्षों के हिसाब से कैसे वर्गीकृत (classify) करें, जबकि Diana Ridley नोट्स बनाने की व्यावहारिक आदतें सिखाती हैं जिनसे आप जांच सकें कि लेखक के सबूत सचमुच उसके बड़े दावों का साथ देते हैं या नहीं।',
+          deepInsightHi:
+            'Hart की विश्लेषणात्मक मैपिंग (extraction matrices, argument trees, और methodological tracking) और Ridley का critical reading protocol मिलकर केवल प्रभावी भाषा (rhetoric) और असली तार्किक वैधता के बीच अंतर करते हैं। इससे शोधकर्ता अनदेखी सैद्धांतिक शर्तों को पकड़ना और बिना सोचे citations जमा करने से बचना सीखते हैं।',
         },
         {
           citation: 'Ridley (2012, Ch. 6: "Synthesizing Your Reading")',
@@ -246,6 +280,10 @@ const suite: CourseStudySuite = {
             'Once you have piles of notes, how do you weave them into smooth paragraphs? Diana Ridley shows how to group scholars by shared themes or disagreements rather than summarizing one article after another. Think of yourself as a thoughtful host introducing guests who are arguing about the same issue.',
           deepInsight:
             'Ridley’s thematic synthesis techniques shift the review from author-centric narration to problem-centric architecture. By foregrounding points of convergence, divergence, and evidentiary gaps, the researcher establishes the dialectical necessity of their own thesis as the next logical step in the literature.',
+          simpleTakeawayHi:
+            'जब आपके पास नोट्स के ढेर जमा हो जाएं, तो उन्हें सहज अनुच्छेदों में कैसे पिरोएं? Diana Ridley बताती हैं कि एक के बाद एक लेख का सारांश देने के बजाय विद्वानों को साझा मुद्दों या असहमति के बिंदुओं के हिसाब से एक साथ रखिए। खुद को एक समझदार मेज़बान समझिए जो एक ही मुद्दे पर बहस कर रहे मेहमानों का आपस में परिचय करा रहा हो।',
+          deepInsightHi:
+            'Ridley की thematic synthesis तकनीकें समीक्षा को लेखक-केंद्रित कहानी (author-centric narration) से बदलकर समस्या-केंद्रित ढांचे (problem-centric architecture) में ले जाती हैं। सहमति, मतभेद और शोध की कमियों को उजागर करके शोधकर्ता यह साबित करता है कि साहित्य में उसकी अपनी thesis ही अगला तार्किक कदम है।',
         },
       ],
       concepts: [
@@ -253,6 +291,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Chris Hart (2018) & Diana Ridley (2012): Systematic Literature Review, Research Imagination & Thematic Synthesis',
           tier: 'Basic',
+          simpleBasicsHi:
+            'शुरुआती छात्र अक्सर "Laundry-List Literature Review" लिख देते हैं—"Paragraph 1: लेखक A ने X कहा; Paragraph 2: लेखक B ने Y कहा"—जिसमें कोई संवाद ही नहीं होता! Chris Hart (2018) और Diana Ridley (2012) इसे बदलकर **Research Imagination** और **Thematic Synthesis** सिखाते हैं, जहाँ आप पुराने कामों को एक विषय और बहस के नक्शे की तरह सजाते हैं।',
+          simpleDeepHi:
+            'Hart के अनुसार अच्छी समीक्षा यह साफ करती है कि विषय में अब तक क्या हो चुका है और क्या बाकी है, जबकि Ridley स्रोतों को समालोचनात्मक ढंग से पढ़ने (critical reading) और उन्हें समानता व विरोध के विषयों के आधार पर बुनने का तरीका देती हैं—जिससे पाठक को तुरंत दिख जाता है कि आपका शोध किस खाली जगह को भर रहा है।',
           layer1_whatIsIt:
             'In *Doing a Literature Review: Releasing the Research Imagination* (`2nd ed., 2018, Ch. 1–2, pp. 1–62`), **Chris Hart** defines the **Literature Review** not as a passive bibliographic chore, but as an active mapping exercise that unlocks the **Research Imagination**—classifying existing arguments, methodological traditions, and hidden assumptions so you locate where genuine innovation belongs. **Diana Ridley** (*The Literature Review*, `2nd ed., 2012, Ch. 4 & 6, pp. 51–70, 89–106`) provides the micro-skills for **critical reading (`Ch. 4`)** and **thematic synthesis (`Ch. 6`)**, moving students from isolated article summaries to an integrated scholarly argument.',
           layer2_whyItMattersAndAnalogy:
@@ -272,6 +314,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Alessandra Tanesini (2017) & Nicholas Rescher (2017): Doing Philosophy & Rational Systematization of Aporetic Clusters',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'क्या आप कभी तीन ऐसी बातों के बीच फंसे हैं जो अलग-अलग तो बिल्कुल सच लगती हैं, पर एक साथ सच नहीं हो सकतीं? जैसे—(1) हर भौतिक घटना का एक भौतिक कारण होता है, (2) नैतिक जिम्मेदारी के लिए आज़ाद इच्छा (free will) ज़रूरी है, और (3) इंसान जिम्मेदार प्राणी हैं। Nicholas Rescher (2017) इन्हें **Aporetic Clusters** कहते हैं, और Alessandra Tanesini (2017) दिखाती हैं कि दर्शन कोई यांत्रिक प्रयोग नहीं बल्कि ऐसे ही उलझनों को सुलझाने की एक सजग कला है।',
+          simpleDeepHi:
+            'तथ्यों की कमी के बजाय ज्ञान की अति-प्रतिबद्धता (cognitive over-commitment) से पैदा होने वाले इन **aporetic clusters** को सुलझाने के लिए Rescher **Rational Systematization** का मॉडल देते हैं: यानी कम से कम नुकसान (lowest-cost coherence) के साथ यह तय करना कि किस हिस्से में सुधार या संशोधन करके पूरे तंत्र को सुसंगत बनाया जाए।',
           layer1_whatIsIt:
             'Featured in *The Cambridge Companion to Philosophical Methodology* (`2017`), **Alessandra Tanesini** (*“Doing Philosophy”*) examines the diverse, often contested practices by which philosophers actually conduct inquiry—revealing philosophy as a reflective, normative craft lacking a single universally agreed empirical method. Right beside her, **Nicholas Rescher** (*“Philosophy as Rational Systematization”*, `pp. 32–43`) offers a master framework for understanding *why* philosophical problems arise and *how* research designs solve them: philosophy confronts **Aporetic Clusters** (`sets of individually plausible, collectively inconsistent propositions`) and resolves them through **Rational Systematization (`minimal-cost epistemic coherence`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -291,6 +337,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Database Search Strategy (PhilPapers, JSTOR, Google Scholar), Source Evaluation & Premise–Inference Research Design',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'सिर्फ साधारण Google search के भरोसे शोध करना वैसा ही है जैसे दिल्ली के किसी बड़े नक्शे के बजाय एक टूरिस्ट पोस्टकार्ड से रास्ता खोजना! Unit 2 आपको तीन खास academic databases का सही इस्तेमाल सिखाती है: **PhilPapers** (दर्शन के सटीक विषयों का वर्गीकरण), **JSTOR** (पुरानी और प्रमाणित पत्रिकाओं का संग्रह), और **Google Scholar** (यह देखने के लिए कि किस नए पेपर ने किस पुराने पेपर को cite किया है—forward snowballing)।',
+          simpleDeepHi:
+            'इसके साथ स्रोतों का स्तर (Primary texts > Peer-reviewed secondary > Tertiary encyclopedias) परखना और Boolean operators (`AND, OR, NOT`) के ज़रिए सटीक खोज करना सिखाया जाता है। अंत में पूरा **Research Design** हर अध्याय को एक तार्किक क्रम (Premise–Inference architecture) में बांधता है ताकि हर हिस्सा मुख्य thesis को आगे बढ़ाए।',
           layer1_whatIsIt:
             'Unit 2 grounds lofty metaphilosophy in **concrete scholarly workflow**: **(1) Systematic Database Searching** across **PhilPapers** (`discipline-specific philosophical taxonomy`), **JSTOR** (`deep archival journals & classic humanities`), and **Google Scholar** (`broad citation-tracking & forward snowballing`), **(2) Rigorous Source Evaluation** (`primary texts vs. peer-reviewed secondary scholarship vs. non-scholarly popular blogs/summaries`), and **(3) Research Design & Proposal Architecture** (`synthesizing gaps into timelines, chapter outlines, and explicit premise–inference chains anticipating counterarguments`).',
           layer2_whyItMattersAndAnalogy:
@@ -394,6 +444,8 @@ const suite: CourseStudySuite = {
         'Examines classical and contemporary philosophical methods across Indian and Western traditions: **Svāmī Saccidānandendra Sarasvatī’s (1997)** recovery of the authentic *śruti*-based method of Advaita Vedānta (*anvaya–vyatireka* and *adhyāropa–apavāda*, pp. 9–27), **Frits Staal’s (1988)** comparative study of formalisation via Pāṇinian metalanguage and Navya-Nyāya vs. Western symbolic logic (pp. 81–87), and **Manuel Gustavo Isaac’s (2020)** metatheoretical investigation of **Conceptual Engineering** (*Inquiry* 63(1): 1–24).',
       simpleIntro:
         'Not all philosophy follows one Western blueprint. How do classical Indian thinkers guide a seeker toward truth, or map subtle logical rules without modern algebra? And how do contemporary philosophers deliberately redesign worn-out concepts like "truth" or "gender" instead of merely describing how people already use them? This unit brings three distinct methods side by side: Advaita Vedanta’s teaching pedagogy, comparative formalization in Sanskrit and Western logic, and contemporary conceptual engineering.',
+      simpleIntroHi:
+        'सारा दर्शन केवल एक ही पाश्चात्य सांचे में नहीं ढला होता। शास्त्रीय भारतीय चिंतक किसी जिज्ञासु को उस सत्य की ओर कैसे ले जाते हैं जो शब्दों से परे है, या बिना आधुनिक बीजगणित (algebra) के तर्क के सूक्ष्म नियम कैसे बनाते हैं? और आज के दौर के दार्शनिक "truth" या "gender" जैसे घिसे-पिटे शब्दों का सिर्फ वर्णन करने के बजाय उन्हें जानबूझकर नए और बेहतर रूप में क्यों ढाल रहे हैं? यह unit तीन अनूठी पद्धतियों को आमने-सामने रखती है: Advaita Vedānta की शिक्षण-विधि, संस्कृत व पाश्चात्य तर्कशास्त्र में formalisation की तुलना, और आधुनिक **conceptual engineering**।',
       readingGuides: [
         {
           citation: 'Saccidānandendra Sarasvatī (1997), Methods of Vedānta (pp. 9–27)',
@@ -401,6 +453,10 @@ const suite: CourseStudySuite = {
             'How can words point to an ultimate reality that lies beyond ordinary descriptions? Swami Saccidanandendra explains the classic Vedanta teaching trick: adhyaropa-apavada (first using a helpful provisional idea, then gently withdrawing it once you get the point), like pointing at a distant star using a nearby tree branch.',
           deepInsight:
             'Saccidānandendra argues that Advaita Vedānta relies on an unmistakable traditional prakriyā (methodological pedagogy)—especially anvaya-vyatireka (method of agreement and difference) and adhyāropa-apavāda (superimposition and subsequent sublation)—rather than speculative dry logic, warning that neglecting this interpretive key distorts Śaṅkara’s texts.',
+          simpleTakeawayHi:
+            'शब्द उस परम सत्य तक इशारा कैसे कर सकते हैं जो सामान्य विवरण से परे है? स्वामी सच्चिदानंदेंद्र सरस्वती Vedānta की क्लासिक शिक्षण-युक्ति **adhyāropa-apavāda** समझाते हैं: जैसे पास की पेड़ की टहनी दिखाकर दूर चमकते तारे का पता बताना और फिर टहनी की बात छोड़ देना, वैसे ही गुरु पहले एक कामचलाऊ विचार देता है और बात समझ आते ही उसे हटा लेता है।',
+          deepInsightHi:
+            'सच्चिदानंदेंद्र सरस्वती का तर्क है कि Advaita Vedānta केवल सूखे अनुमान या कोरी तार्किक बहस पर नहीं, बल्कि एक सुस्पष्ट पारंपरिक prakriyā (शिक्षण पद्धति)—खासकर anvaya-vyatireka और adhyāropa-apavāda—पर टिका है, और इस कुंजी को भूलने से Śaṅkara के ग्रंथों की व्याख्या विकृत हो जाती है।',
         },
         {
           citation: 'Staal (1988), "Means of Formalisation in Indian and Western Logic"',
@@ -408,6 +464,10 @@ const suite: CourseStudySuite = {
             'People sometimes assume only Western thinkers used strict formal rules like algebra. Frits Staal shows that ancient Indian grammarians like Panini and later Navya-Nyaya logicians built extraordinarily precise technical languages using Sanskrit suffixes and compounds—achieving mathematical clarity without inventing separate algebraic symbols.',
           deepInsight:
             'Staal compares Western symbolic artificial-language formalization with the Indian use of an abstractly regimented natural metalanguage (rooted in Pāṇinian grammar and Navya-Nyāya abstractor suffixes like -tva and -tā). This challenges Eurocentric definitions of formal logic and illuminates distinct trade-offs between syntactic abstraction and semantic transparency.',
+          simpleTakeawayHi:
+            'अक्सर लोग मान लेते हैं कि सिर्फ पाश्चात्य चिंतकों ने ही algebra जैसे सख्त formal नियम बनाए। Frits Staal दिखाते हैं कि Pāṇini जैसे प्राचीन भारतीय व्याकरण-विदों और बाद के Navya-Nyāya तार्किकों ने संस्कृत के प्रत्ययों (suffixes) और समास से ही एक अद्भुत तकनीकी भाषा रची—और बिना अलग algebraic चिह्न बनाए गणित जैसी स्पष्टता हासिल कर ली।',
+          deepInsightHi:
+            'Staal पाश्चात्य symbolic artificial-language formalisation की तुलना भारतीय परंपरा के नियमबद्ध प्राकृतिक metalanguage (जो Pāṇinian व्याकरण और Navya-Nyāya के `-tva` व `-tā` जैसे abstractor प्रत्ययों पर टिका है) से करते हैं। यह formal logic की यूरो-केंद्रित परिभाषा को चुनौती देता है और syntactic abstraction व अर्थ की पारदर्शिता के अलग-अलग पहलुओं को उजागर करता है।',
         },
         {
           citation: 'Isaac (2020), "How to Conceptually Engineer Conceptual Engineering"',
@@ -415,6 +475,10 @@ const suite: CourseStudySuite = {
             'Traditional philosophy asks, "What does the word freedom actually mean?" Conceptual engineering asks, "Is our current idea of freedom working well, and how could we improve it?" Manuel Gustavo Isaac outlines a clear blueprint for auditing flawed concepts, designing better replacements, and putting them into real-world use.',
           deepInsight:
             'Isaac systematizes conceptual engineering as a normative, ameliorative methodology—moving beyond descriptive conceptual analysis toward evaluating representational deficiencies and designing functionally superior concepts. He clarifies key meta-philosophical hurdles: topic continuity (avoiding mere subject-changing) and implementation mechanics in linguistic and social practice.',
+          simpleTakeawayHi:
+            'पारंपरिक दर्शन पूछता है, "’freedom’ शब्द का असली अर्थ क्या है?" इसके उलट **Conceptual Engineering** पूछता है, "क्या freedom का हमारा मौजूदा विचार ठीक से काम कर रहा है, और हम इसे बेहतर कैसे बना सकते हैं?" Manuel Gustavo Isaac कमज़ोर अवधारणाओं की जांच करने, बेहतर विकल्प गढ़ने और उन्हें वास्तविक जीवन में उतारने का एक साफ खाका देते हैं।',
+          deepInsightHi:
+            'Isaac conceptual engineering को एक normative और सुधारवादी (ameliorative) पद्धति के रूप में व्यवस्थित करते हैं—जो वर्णनात्मक विश्लेषण से आगे बढ़कर वैचारिक कमियों को परखती है और अधिक उपयोगी concepts बनाती है। वे इस प्रक्रिया की मुख्य दार्शनिक चुनौतियों—जैसे विषय की निरंतरता बनाए रखना (topic continuity) और सामाजिक-भाषायी प्रयोग में बदलाव लागू करना—को भी स्पष्ट करते हैं।',
         },
       ],
       concepts: [
@@ -422,6 +486,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Svāmī Saccidānandendra Sarasvatī (1997): The True Method of Vedānta (Prakriyā, Anvaya–Vyatireka & Adhyāropa–Apavāda)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'स्वामी सच्चिदानंदेंद्र सरस्वती (1997) अपनी पुस्तक *The Method of the Vedānta* में बताते हैं कि Advaita Vedānta कोई रटा-रटाया मत या कोरा दिमागी तर्क (*śuṣka-tarka*) नहीं, बल्कि अनुभव (**anubhūti**) तक ले जाने वाली एक जीवंत शिक्षण प्रक्रिया (**prakriyā**) है। जैसे कमरे के खाली आकाश (*ākāśa*) को दिखाने के लिए आप चॉक से दीवार पर एक गोला खींचें और फिर गोला मिटाकर कहें कि खाली जगह तो हमेशा से थी—इसी तरह गुरु पहले कुछ मानकर (**adhyāropa**) फिर उसे हटाकर (**apavāda**) सत्य दिखाता है।',
+          simpleDeepHi:
+            'इस विधि के मुख्य स्तंभ हैं: *Śruti* अंतिम प्रमाण है और तर्क (*tarka*) उसका सहायक है; साथ ही **anvaya–vyatireka** (जाग्रत, स्वप्न और सुषुप्ति अवस्थाओं में क्या बदलता है और क्या साक्षी रूप में हमेशा बना रहता है) के ज़रिए साधक को अपने ही सार्वभौमिक अनुभव से अद्वैत का बोध कराया जाता है।',
           layer1_whatIsIt:
             'In *“The Need for Establishing the True Method”* (`Ch. 1, pp. 9–27` of A. J. Alston’s translation of *The Method of the Vedānta* / *Vedānta-Prakriyā-Pratyabhijñā*, 1997), **Svāmī Saccidānandendra Sarasvatī** argues that **Advaita Vedānta** is not a set of dogmatic metaphysical assertions or a speculative puzzle solved by endless scholastic inventions, but **a precise traditional teaching method (*sampradāya-prakriyā*) rooted in the *prasthāna-trayī* (`Upaniṣads, Brahmasūtra, Bhagavadgītā`) and Śaṅkara’s *bhāṣyas***. Because **Brahman** is non-dual and not an objective thing among things, *śruti* teaches through pedagogical strategies—chiefly **adhyāropa–apavāda (`deliberate superimposition followed by negation`)** and **anvaya–vyatireka (`method of agreement and difference`)**—to awaken direct intuition (*anubhūti*).',
           layer2_whyItMattersAndAnalogy:
@@ -441,6 +509,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Frits Staal (1988): Means of Formalisation in Indian and Western Logic (Pāṇinian Metalanguage & Navya-Nyāya)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Frits Staal (1988) इस पाश्चात्य पूर्वाग्रह को तोड़ते हैं कि भारत में अलग प्रतीक-चिह्न (`∀, →, x`) न होने के कारण **formalisation** नहीं था। जैसे कोई कुशल इंजीनियर बिना नए चिह्न बनाए प्राकृतिक भाषा के शब्दों में सख्त व्याकरणिक टैग जोड़कर बिल्कुल सटीक कोड भाषा बना दे, वैसे ही भारत में **Pāṇinian metalanguage** और **Navya-Nyāya** ने संस्कृत शब्दों और प्रत्ययों से अत्यंत सटीक औपचारिक ढांचा खड़ा किया।',
+          simpleDeepHi:
+            'Staal दोनों धाराओं की तुलना करते हैं: पश्चिम में कृत्रिम अक्षर और quantifiers syntax को आम भाषा से अलग करते हैं, जबकि भारत में Pāṇini के नियमों और Navya-Nyāya के संबंध-सूचक शब्दों (**avacchedakatā, pratiyogitā**) ने प्राकृतिक संस्कृत के अंदर ही बिना किसी अस्पष्टता के सटीकता हासिल की।',
           layer1_whatIsIt:
             'In *“Means of Formalisation in Indian and Western Logic”* (`pp. 81–87` of *Universals: Studies in Indian Logic and Linguistics*, 1988), **Frits Staal** dismantles a famous Western prejudice: the belief that because Indian logicians did not invent an **artificial non-verbal symbolic alphabet** like `∀x(Px → Qx)`, Indian logic lacked formalisation! Staal proves instead that Indian thought pioneered **two world-historical engines of exact formalisation directly inside refined Sanskrit**: **(1) Pāṇini’s generative grammatical metalanguage (`artificial syntactic conventions, markers/anubandhas, and technical rules in the *Aṣṭādhyāyī*`)** and **(2) Navya-Nyāya’s ultra-precise nominalized relational terminology (`abstract suffixes *-tva/-tā*, *avacchedakatā* [limitors], *pratiyogitā* [counterpositiveness]`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -460,6 +532,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Manuel Gustavo Isaac (2020): How to Conceptually Engineer Conceptual Engineering',
           tier: 'Expert',
+          simpleBasicsHi:
+            'अगर कोई विमान बनाने वाला संस्थान इस बात पर लड़े कि पंख बड़े हों या इंजन शांत, पर यह तय ही न करे कि वे असली लोहे का हवाई जहाज़ बना रहे हैं या कंप्यूटर का वीडियो गेम—तो काम अटक जाएगा! Manuel Gustavo Isaac (2020) कहते हैं कि **Conceptual Engineering** (Carnap के *Explication* और Sally Haslanger के सुधारवादी दृष्टिकोण की तरह मौजूदा concepts को सुधारने या बदलने की कला) को भी पहले खुद अपनी बुनियाद तय करनी होगी—यानी **Meta-Engineering** करनी होगी।',
+          simpleDeepHi:
+            'पारंपरिक विश्लेषण पूछता है "हम X का क्या अर्थ लेते हैं?", जबकि conceptual engineering पूछता है "हमें किस उद्देश्य के लिए कैसा concept इस्तेमाल करना चाहिए?" Isaac इस बात पर ज़ोर देते हैं कि इसके लिए पहले यह तय करना ज़रूरी है कि concepts खुद क्या हैं (जैसे संज्ञानात्मक या representational उपकरण) और बदले हुए concepts को समाज व भाषा में लागू कैसे किया जाएगा।',
           layer1_whatIsIt:
             'In his landmark metaphilosophical paper *“How to Conceptually Engineer Conceptual Engineering”* (`Inquiry`, 63(1), 2020, pp. 1–24), **Manuel Gustavo Isaac** examines the booming contemporary method of **Conceptual Engineering**—the practice of **assessing, revising, and replacing defective concepts** (`following Rudolf Carnap’s *Explication* and Sally Haslanger’s *Ameliorative Inquiry*`) rather than merely describing how words are currently used. Isaac’s central thesis is startlingly reflexive: **Conceptual Engineering currently lacks a coherent theory of its own core subject matter—what a “concept” is and what “engineering” it requires—so we must first *conceptually engineer conceptual engineering itself*!**',
           layer2_whyItMattersAndAnalogy:
@@ -565,6 +641,8 @@ const suite: CourseStudySuite = {
         'Completes philosophical training with professional writing architecture (`abstracts, keywords, paragraph coherence`), prose discipline (`William Strunk Jr. & E. B. White 2020, Ch. II & V`), rigorous citation grammar and Notes–Bibliography vs. Author–Date/APA/MLA mastery including Indian non-English sources (`Kate L. Turabian 2018, Ch. 16–17`), citation-management software (`Zotero/Mendeley`), and research integrity/anti-plagiarism law (`DU / UGC 2018 Regulations`).',
       simpleIntro:
         'Even a brilliant idea loses its power if buried in tangled sentences or sloppy footnotes. Good philosophical writing values clarity above showing off: every sentence should carry its weight, and every paragraph should advance your argument. Just as importantly, honest scholarship means giving credit accurately—whether citing a recent journal article or a Sanskrit commentary—and understanding university rules against plagiarism and data fabrication. This unit brings together style, citation craft, and research integrity.',
+      simpleIntroHi:
+        'बेहतरीन से बेहतरीन विचार भी अपना असर खो देता है अगर वह उलझे हुए वाक्यों और लापरवाह footnotes के नीचे दब जाए। अच्छी दार्शनिक लेखनी में दिखावे से ऊपर स्पष्टता को रखा जाता है: हर वाक्य का अपना वज़न होना चाहिए और हर अनुच्छेद को आपके तर्क को आगे बढ़ाना चाहिए। उतना ही ज़रूरी है ईमानदार शोध—चाहे कोई ताज़ा journal article उद्धृत करना हो या कोई संस्कृत भाष्य, सही श्रेय देना और चोरी (plagiarism) या डेटा से छेड़छाड़ के विश्वविद्यालयी नियमों को समझना अनिवार्य है। यह unit लेखन शैली, citation की कला और **research integrity** को एक साथ जोड़ती है।',
       readingGuides: [
         {
           citation: 'Strunk & White (2020), Turabian (2018) & DU/UGC Academic Integrity Guidelines (2018)',
@@ -572,6 +650,10 @@ const suite: CourseStudySuite = {
             'Strunk and White’s golden rule is simple: omit needless words so your argument shines clearly. Kate Turabian shows how citations work as a map helping readers trace your evidence—whether using footnotes or author-date styles—while the UGC guidelines explain exact rules against copying text, self-plagiarism, and uncredited paraphrasing.',
           deepInsight:
             'This trio integrates prose economy (active voice, parallel structure, and paragraph unity in Strunk & White), bibliographic precision across multilingual and classical corpora (Turabian’s notes–bibliography and author–date grammar), and the institutional taxonomy of academic misconduct under UGC 2018 Regulations (similarity tiers, attribution duties, and ethical accountability).',
+          simpleTakeawayHi:
+            'Strunk और White का सुनहरा नियम सीधा है: बेकार शब्दों को काटिए ताकि आपका तर्क साफ चमक सके। Kate Turabian दिखाती हैं कि citations एक नक्शे की तरह काम करते हैं जो पाठकों को आपके सबूतों तक पहुँचाते हैं—चाहे footnotes हों या author-date शैली—जबकि UGC के नियम साफ बताते हैं कि किसी का लेख या विचार बिना श्रेय दिए कॉपी करना, खुद का पुराना काम दोहराना या शब्दों के हेरफेर से चोरी करना कब और कैसे अपराध माना जाता है।',
+          deepInsightHi:
+            'यह समूह भाषाई मितव्ययिता (Strunk & White में active voice, समानांतर संरचना और paragraph unity), बहुभाषी व शास्त्रीय ग्रंथों में सटीक संदर्भ-व्याकरण (Turabian की notes–bibliography और author–date पद्धतियाँ), और UGC 2018 Regulations के तहत शैक्षणिक कदाचार के संस्थागत ढांचे (similarity tiers, attribution दायित्व और नैतिक जवाबदेही) को एकीकृत करता है।',
         },
       ],
       concepts: [
@@ -579,6 +661,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'William Strunk Jr. & E. B. White (2020): Elementary Composition, Paragraph Structure & Philosophical Prose Economy',
           tier: 'Basic',
+          simpleBasicsHi:
+            'कई छात्र गलती से सोचते हैं कि "गहरे दर्शन की भाषा भारी और उलझी होनी चाहिए!" William Strunk Jr. और E. B. White (*The Elements of Style*, 2020) गद्य की तुलना एक साफ कांच की खिड़की से करते हैं। उनका सबसे बड़ा मंत्र है: **paragraph** को विचार की बुनियादी इकाई बनाएं, active voice चुनें, और **"omit needless words"**—यानी हर फालतू शब्द हटा दें ताकि आपकी दार्शनिक बात सीधे पाठक के दिल में उतरे।',
+          simpleDeepHi:
+            'Philosophy के पेपर में इसके व्यावहारिक मायने हैं: एक स्पष्ट ढांचा (Thesis → Argument → Objections → Conclusion), हर अनुच्छेद में सिर्फ एक केंद्रित विचार, सकारात्मक व सक्रिय वाक्य-रचना, और सजावट के बजाय स्पष्टता। साथ ही एक अच्छा **Abstract** सिर्फ "इस पेपर में X की चर्चा होगी" नहीं कहता, बल्कि पेपर की असली thesis और मुख्य निष्कर्ष भी साफ-साफ सामने रखता है।',
           layer1_whatIsIt:
             'In *The Elements of Style* (`4th ed., 2020, Ch. II “Elementary Principles of Composition” pp. 15–33 & Ch. V “An Approach to Style” pp. 66–85`), **William Strunk Jr. and E. B. White** distill timeless principles of crisp, transparent English composition—making the **paragraph the basic unit of composition**, insisting on the **active voice** (`unless focus genuinely demands passive`), putting statements in **positive form**, **omitting needless words**, and anchoring philosophical clarity in **plain honesty rather than pretentious jargon (`Ch. V`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -598,6 +684,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Kate L. Turabian (2018): The Grammar of Citations & Notes–Bibliography vs. Author–Date / APA / MLA (Including Indian Texts)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'क्या आप हर किताब का नाम अपनी मर्ज़ी से किसी भी तरह लिख सकते हैं? नहीं—Kate Turabian (2018) बताती हैं कि **citation styles** डाक के पते और इमारत के नक्शे की तरह होते हैं, ताकि वाराणसी या बर्लिन में बैठा कोई विद्वान आपके दिल्ली में लिखे footnote से ठीक वही पृष्ठ और अनुवादक खोज सके। आप किस पुस्तक से, किस लेखक, किस प्रकाशक और किस पृष्ठ से बात ले रहे हैं, हर citation प्रणाली इन्हीं चार सवालों का व्यवस्थित जवाब देती है।',
+          simpleDeepHi:
+            'Turabian **Chicago Style** के दोनों रूप—**Notes–Bibliography** (humanities में प्रचलित footnotes/endnotes + Bibliography) और **Author–Date** (APA/MLA की तरह पाठ के बीच कोष्ठक में संदर्भ)—का सूक्ष्म व्याकरण सिखाती हैं। भारतीय ग्रंथों में IAST diacritics और अनुवादकों का नाम सहेजना, तथा बिना मूल ग्रंथ देखे "quoted in" से बचकर सीधे primary source की जांच करना अनिवार्य है।',
           layer1_whatIsIt:
             'In *A Manual for Writers of Research Papers, Theses, and Dissertations* (`9th ed., 2018, Ch. 16 “The Grammar of Citations” pp. 142–158 & Ch. 17 “Notes-Bibliography Style” pp. 159–194`), **Kate L. Turabian** lays out the architecture of scholarly attribution across the humanities (`Chicago Style`). Turabian explains **why every citation system answers four universal questions (`Who, What, Where, When`)**, details the mechanics of **Chicago Notes–Bibliography (`superscript footnotes/endnotes + full Bibliography` — standard in history & classical/Indian philosophy)** alongside **Author–Date (`in-text parentheses + Reference List`, cognate with APA/MLA)**, and trains scholars to handle **primary vs. secondary citations** and **citation management software (`Zotero, Mendeley`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -617,6 +707,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'DU / UGC Academic Integrity & Plagiarism Regulations (2018): Similarity Tiers, Misconduct & Responsible Scholarship',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अक्सर छात्र समझते हैं कि Turnitin या Urkund की similarity report ही सब कुछ है—लेकिन यह सिर्फ थर्मामीटर है, डॉक्टर का पूरा इलाज नहीं! अगर कोई किसी का एक मुख्य दार्शनिक विचार या अप्रकाशित तर्क सिर्फ 5% पाठ में बिना श्रेय दिए चुरा ले, तो भी वह गंभीर चोरी है। DU / UGC (2018) के नियम सीधा कॉपी करने, शब्दों को घुमाकर (**paraphrase plagiarism**) लिखने और अपना ही पुराना काम दोबारा छपवाने (**self-plagiarism**) के खिलाफ सख्त हैं।',
+          simpleDeepHi:
+            'UGC 2018 Regulations में साहित्यिक चोरी की चार श्रेणियाँ तय हैं: **Level 0** (10% तक—कोई दंड नहीं), **Level 1** (10–40%—6 महीने में सुधार), **Level 2** (40–60%—1 साल के लिए रोक), और **Level 3** (60% से ऊपर—पंजीकरण रद्द)। इसके अलावा डेटा गढ़ना (**Fabrication**) और परिणामों में हेरफेर करना (**Falsification**) शोध की नैतिकता के खिलाफ अक्षम्य अपराध हैं।',
           layer1_whatIsIt:
             'Under the **University of Delhi / UGC (Promotion of Academic Integrity and Prevention of Plagiarism in Higher Educational Institutions) Regulations, 2018** (`DU Notification 19/09/2018`), **Plagiarism** is defined legally and ethically as taking the work or idea of someone else and passing it off as one’s own (`whether verbatim copying, unattributed paraphrasing, mosaic/patchwriting, or self-plagiarism`). Crucially, the **UGC 2018 Framework** combines **graduated quantitative similarity levels (`Level 0: up to 10%`, `Level 1: >10%–40%`, `Level 2: >40%–60%`, `Level 3: >60%`)** with strict **Zero-Tolerance exclusions** (`verbatim quotes properly cited and standard references excluded from similarity counting, while **Fabrication, Falsification, and stolen ideas** remain grave misconduct at *any* percentage!`).',
           layer2_whyItMattersAndAnalogy:

@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Science builds vaccines, rockets, and smartphones—so why do philosophers still argue fiercely about how science actually works? This course unpacks four big questions hiding underneath every lab experiment. In Unit 1, Karl Popper and Thomas Kuhn clash over whether science grows steadily by knocking down bad guesses, or leaps through dramatic "paradigm" revolutions. Unit 2 asks what makes a scientific answer a genuine *explanation*—is citing a general law enough, or must we trace causes? Unit 3 digs into "laws of nature": is gravity just a pattern of things falling, or an active link between natural properties? Finally, Unit 4 stages the realism debate: when a scientific theory predicts brilliantly, should we believe invisible things like electrons are truly real—or just useful tools?',
+    simpleOverviewHi:
+      'Science हमारे लिए vaccines, रॉकेट और स्मार्टफोन बनाती है—तो फिर philosophers आज भी इस पर इतनी तीखी बहस क्यों करते हैं कि science असल में काम कैसे करती है? यह course हर लैब एक्सपेरिमेंट के पीछे छुपे चार बड़े सवाल खोलता है। Unit 1 में Karl Popper और Thomas Kuhn इस बात पर भिड़ते हैं कि क्या science गलत अंदाज़ों को गिरा-गिराकर धीरे-धीरे बढ़ती है, या बड़े Paradigm revolutions के ज़रिए छलांग लगाती है। Unit 2 पूछता है कि किसी वैज्ञानिक जवाब को असली Explanation कौन बनाता है—सिर्फ कोई नियम बताना, या असली कारण (causes) ढूँढना? Unit 3 ’Laws of Nature’ की जांच करता है: क्या gravity सिर्फ चीज़ों के गिरने का एक पैटर्न है, या natural properties के बीच कोई गहरा जुड़ाव? और Unit 4 Scientific Realism की बहस लाता है: जब कोई थ्योरी शानदार prediction करे, तो क्या हमें electrons जैसी अनदेखी चीज़ों को सचमुच मौजूद मानना चाहिए या सिर्फ काम चलाने वाले tools?',
     whatIsIt:
       '**Philosophy of Science (`DU DSE 61 / CBCS PHIL 405`, 4 Credits)** investigates the rational architecture, metaphysical presuppositions, and epistemic limits of natural science. Moving systematically across four interlocking pillars—**scientific method and historical change**, **scientific explanation**, **laws of nature**, and **scientific realism versus antirealism**—the course asks what separates genuine science from pseudoscience, what turns a collection of facts into an authentic explanation, whether natural laws are mere cosmic patterns or expressions of real causal powers, and whether successful scientific theories reveal unseen reality or merely organize observable experience.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines competing accounts of scientific rationality, demarcation, and historical change: Karl Popper’s falsificationist methodology and its contemporary assessment in **Peter Godfrey-Smith (2016)** (*“Popper’s philosophy of science: Looking ahead”*), paired with Thomas Kuhn’s paradigm-centered model of normal science and revolutions in **Alexander Bird (2004)** (*“Kuhn and philosophy of science in the twentieth century”*).',
       simpleIntro:
         'What separates real science like astronomy from fake science like horoscopes? Karl Popper gave a crisp, famous answer: real science sticks its neck out and makes risky predictions you can *prove wrong* (falsify), while pseudo-science twists every outcome to look right. Then Thomas Kuhn looked at actual history books and shook everything up: scientists don’t spend all day trying to break their theories! Most of the time they do "normal science" inside a shared textbook framework—a "paradigm"—until stubborn weird clues trigger a total scientific revolution. Unit 1 weighs both giants through modern eyes.',
+      simpleIntroHi:
+        'Astronomy जैसी असली science और horoscope जैसी नकली science (pseudo-science) में फर्क कैसे करें? Karl Popper ने एक मशहूर और तेज़ जवाब दिया: असली science जोखिम उठाकर ऐसे दावे करती है जिन्हें आप गलत साबित (Falsify) कर सकें, जबकि नकली science हर नतीजे को मोड़कर खुद को सही बता देती है। फिर Thomas Kuhn ने विज्ञान का इतिहास देखा और पूरा खेल पलट दिया: वैज्ञानिक सारा दिन अपनी थ्योरी तोड़ने की कोशिश नहीं करते, बल्कि ज़्यादातर वक्त वे एक साझा नियम-पुस्तक—एक Paradigm—के अंदर ’Normal Science’ की पहेलियाँ सुलझाते हैं, जब तक कि अजीब उलझनें (Anomalies) किसी क्रांति को जन्म न दे दें। Unit 1 में हम दोनों दिग्गजों को आज के नज़रिए से परखते हैं।',
       readingGuides: [
         {
           citation: 'Godfrey-Smith, P. (2016) — Popper’s Philosophy of Science: Looking Ahead',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Popper said scientists should test bold theories ruthlessly and ditch them the instant one experiment fails. Godfrey-Smith cheers Popper’s passion for honesty and fearless testing, yet points out a catch: in real labs, when a good theory fails once, scientists rarely throw it out right away—they check their telescope, tweak a side assumption, and keep looking!',
           deepInsight:
             'Godfrey-Smith reassesses Popper’s falsificationism and demarcation criterion in light of Quine–Duhem holism and Bayesian confirmation theory. While showing why strict falsificationism fails both descriptively (scientists tolerate anomalies) and normatively (discarding well-supported theories on single counter-instances is irrational), he salvages Popper’s enduring insight into critical openness, severe testing, and anti-dogmatic scientific institutions.',
+          simpleTakeawayHi:
+            'Popper का कहना था कि वैज्ञानिकों को दमदार थ्योरी की बेरहमी से परीक्षा लेनी चाहिए और एक भी एक्सपेरिमेंट फेल होते ही उसे छोड़ देना चाहिए। Godfrey-Smith Popper की ईमानदारी और निडर जांच की तारीफ तो करते हैं, लेकिन एक बड़ी दिक्कत भी दिखाते हैं: असली लैब में जब कोई अच्छी थ्योरी एक बार फेल होती है, तो वैज्ञानिक उसे तुरंत कचरे में नहीं फेंकते—वे पहले अपना टेलिस्कोप चेक करते हैं और दूसरी सह-मान्यताएँ (assumptions) सुधारते हैं!',
+          deepInsightHi:
+            'Godfrey-Smith Quine–Duhem Holism और Bayesian confirmation theory की रोशनी में Popper के Falsificationism और Demarcation criterion की दोबारा समीक्षा करते हैं। वे दिखाते हैं कि सख्त falsificationism न तो ऐतिहासिक रूप से सही है (वैज्ञानिक anomalies को सहते हैं) और न ही normatively समझदारी भरा (एक अकेले counter-instance पर मजबूत थ्योरी छोड़ना अतार्किक है), फिर भी वे Popper की खुली आलोचना और कठोर परीक्षण की भावना को बचाए रखते हैं।',
         },
         {
           citation: 'Bird, A. (2004) — Kuhn and Philosophy of Science in the Twentieth Century',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Thomas Kuhn changed how everyone talks about science by coining "paradigm shift." Normally, scientists solve puzzles inside one trusted rulebook (like Newton’s physics). Only when weird mysteries pile up into a crisis does a brand-new rulebook (like Einstein’s relativity) take over—so radically that the old and new generations almost speak different languages! Bird evaluates what Kuhn got right and where he pushed too far.',
           deepInsight:
             'Bird surveys Kuhn’s Structure of Scientific Revolutions—normal science, anomalies, crisis, paradigm shifts, and incommensurability—against both logical empiricism and later sociological relativism. Arguing that Kuhn was less an irrationalist relativist than often portrayed, Bird shows how Kuhn’s naturalistic turn toward exemplars and cognitive psychology reshaped epistemology, even while criticizing Kuhn’s extreme semantic skepticism about cross-paradigm progress.',
+          simpleTakeawayHi:
+            'Thomas Kuhn ने ’Paradigm Shift’ शब्द को घर-घर पहुँचाया। आमतौर पर वैज्ञानिक एक ही भरोसेमंद नियम-पुस्तक (जैसे न्यूटन की फिजिक्स) के भीतर पहेलियाँ हल करते हैं। सिर्फ जब अनसुलझे रहस्य बढ़कर संकट (crisis) बन जाते हैं, तब एक बिल्कुल नई नियम-पुस्तक (जैसे आइंस्टीन की relativity) उसकी जगह लेती है—इतनी अलग कि पुरानी और नई पीढ़ी लगभग अलग-अलग भाषा बोलती दिखती है! Bird जांचते हैं कि Kuhn कहाँ सही थे और कहाँ उन्होंने बात को बहुत दूर खींच दिया।',
+          deepInsightHi:
+            'Bird logical empiricism और बाद के sociological relativism दोनों के मुकाबले Kuhn की किताब के मुख्य विचारों—Normal Science, Anomalies, Crisis, Paradigm Shifts और Incommensurability—का मूल्यांकन करते हैं। वे तर्क देते हैं कि Kuhn उतने irrational relativist नहीं थे जितना अक्सर मान लिया जाता है; Exemplars और cognitive psychology की तरफ उनका झुकाव epistemology को नया रूप देता है, हालाँकि Bird cross-paradigm प्रगति पर Kuhn के ज़्यादा semantic संदेह की आलोचना करते हैं।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Falsification, Demarcation, and Popper’s Legacy',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Karl Popper के अनुसार असली science की पहचान साबित होने (provability) में नहीं, बल्कि Falsifiability में है—यानी कोई थ्योरी तभी वैज्ञानिक है जब वह ऐसे risky और testable predictions करे जिन्हें अनुभव या एक्सपेरिमेंट गलत साबित कर सके। जैसे एक भविष्यवक्ता कहे कि ’जल्द ही कुछ अनपेक्षित होगा’ तो यह कभी गलत साबित नहीं हो सकता और इससे कुछ सीखने को नहीं मिलता; इसके उलट, Einstein की General Relativity ने ऐसा सटीक दावा किया था कि अगर तारे की रोशनी न मुड़ती तो थ्योरी फेल हो जाती।',
+          simpleDeepHi:
+            'Popper Hume की induction समस्या से बचने के लिए Deductive Asymmetry का सहारा लेते हैं: हज़ारों सही उदाहरण (Fa₁, Fa₂, …) किसी universal law ∀x(Fx → Gx) को साबित नहीं कर सकते, पर एक भी उल्टा उदाहरण Modus Tollens से उसे खारिज कर सकता है। फिर भी, Duhem–Quine Holism दिखाती है कि कोई थ्योरी अकेले टेस्ट नहीं होती बल्कि auxiliary assumptions के साथ टेस्ट होती है, इसलिए गलती थ्योरी की बजाय उपकरण में भी हो सकती है।',
           layer1_whatIsIt:
             'Karl Popper argued that the hallmark of genuine science is **falsifiability**, not provability or inductive confirmation. A theory is scientific only if it makes risky, testable predictions that could, in principle, collide with observation and be proven false via deductive *modus tollens*.',
           layer2_whyItMattersAndAnalogy:
@@ -102,6 +118,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Paradigms, Normal Science, and Anomalies (Kuhn)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Thomas Kuhn (जिन्हें Alexander Bird समझाते हैं) कहते हैं कि परिपक्व science हर वक्त अपनी बुनियादी थ्योरी को गलत साबित करने में नहीं लगी रहती। इसके बजाय वह Normal Science में काम करती है: एक साझा Paradigm (नियमों और उदाहरणों का ढाँचा) मानकर अनुशासित तरीके से पहेलियाँ सुलझाती है—बिल्कुल शतरंज खेलने की तरह, जहाँ आप मोहरों के नियम बदलने के बजाय उन नियमों के भीतर नई चालें खोजते हैं, जब तक कि अनसुलझी Anomalies संकट न खड़ा कर दें।',
+          simpleDeepHi:
+            'Bird (2004) Kuhn के ’Paradigm’ शब्द के दो मतलब साफ करते हैं: पहला, Disciplinary Matrix (साझा गणितीय सूत्र जैसे F = ma, मॉडल और मूल्य); और दूसरा, Exemplar (समस्या हल करने के वे ठोस नमूने जिनसे नए छात्र सीखते हैं)। जब बार-बार कोशिश के बाद भी बुनियादी समस्याएँ (stubborn anomalies) हल नहीं होतीं, तो Normal Science टूटकर Crisis में बदल जाती है।',
           layer1_whatIsIt:
             'Thomas Kuhn (1962), as analyzed by Alexander Bird (2004), argued that mature science does not spend most of its time trying to falsify its own core theories. Instead, it operates inside **normal science**: disciplined **puzzle-solving** governed by a shared **paradigm** until stubborn mismatches (**anomalies**) accumulate into a crisis.',
           layer2_whyItMattersAndAnalogy:
@@ -121,6 +141,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Scientific Revolutions, Incommensurability, and Progress',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'जब पुराना Paradigm संकट में आकर टूटता है और उसकी जगह कोई नया प्रतिद्वंद्वी Paradigm ले लेता है, तो Scientific Revolution होती है। यह बदलाव वैसा ही है जैसे बत्तख-खरगोश (duck–rabbit) वाले चित्र में अचानक ’चोंच’ ’कान’ बन जाती है: नए और पुराने Paradigm के बीच कोई एक तटस्थ तराजू नहीं होता (जिसे Incommensurability कहते हैं), इसलिए Kuhn विज्ञान की प्रगति को एक अंतिम सत्य की ओर दौड़ की बजाय समस्याएँ सुलझाने की विकास-यात्रा मानते हैं।',
+          simpleDeepHi:
+            'Kuhn की Incommensurability के तीन पहलू हैं: Methodological (कौन-से सवाल और व्याख्याएँ मान्य हैं), Perceptual (एक ही चीज़ को अलग ढंग से देखना), और Semantic (उसी शब्द, जैसे ’mass’, का नया अर्थ हो जाना)। फिर भी इसका मतलब पूरी तरह अतार्किक होना नहीं है; Kuhn के अनुसार विज्ञान किसी तयशुदा अंतिम Truth की तरफ नहीं बल्कि evolutionary specialization और बेहतर problem-solving की तरफ बढ़ता है।',
           layer1_whatIsIt:
             'When crisis ends with the adoption of a rival paradigm, science undergoes a **scientific revolution**—a non-cumulative shift in concepts, standards, and perception. Because old and new paradigms lack a fully neutral common measure (**incommensurability**), Kuhn replaces the view of progress toward one final Truth with evolutionary **problem-solving growth**.',
           layer2_whyItMattersAndAnalogy:
@@ -226,6 +250,8 @@ const suite: CourseStudySuite = {
         'Traces the classic rise and multi-front critique of law-based models of explanation: **Carl G. Hempel (1998)** (*Deductive–Nomological model*), **Wesley Salmon** (*critique of D-N and turn to causal explanation*), **Alexander Reutlinger (2017)** (*contemporary causal/interventionist vs. non-causal explanations*), and **Nancy Cartwright (1980)** (*“The truth can’t explain much”*).',
       simpleIntro:
         'Knowing THAT something happens isn’t the same as understanding WHY it happens! Unit 2 asks: what turns a pile of true facts into a real scientific *explanation*? Carl Hempel offered the neat "covering-law" recipe: you explain an event by showing a general law of nature forced it to happen. Yet clever puzzles broke that recipe! A flagpole’s height plus the sun’s angle explains the shadow’s length—yet the shadow’s length plus the sun’s angle can ALSO calculate the flagpole’s height, even though shadows don’t cause flagpoles! Wesley Salmon, Alexander Reutlinger, and Nancy Cartwright hunt for better answers.',
+      simpleIntroHi:
+        'यह जान लेना कि कोई चीज़ होती है, यह समझने जैसा नहीं है कि वह क्यों होती है! Unit 2 पूछता है कि सच्चाई के ढेर को असली Scientific Explanation कौन-सी चीज़ बनाती है? Carl Hempel ने अपना साफ-सुथरा Covering-Law (D-N) मॉडल दिया: किसी घटना को समझाना मतलब दिखाना कि प्रकृति के किसी नियम ने उसका होना पक्का कर दिया था। लेकिन मज़ेदार पहेलियों ने इस नियम को तोड़ दिया! झंडे के खंभे की ऊँचाई और सूरज के कोण से परछाई की लंबाई समझ आती है—पर परछाई की लंबाई से भी तो खंभे की ऊँचाई निकाली जा सकती है, जबकि परछाई खंभे को पैदा नहीं करती! Wesley Salmon, Alexander Reutlinger और Nancy Cartwright बेहतर जवाब खोजते हैं।',
       readingGuides: [
         {
           citation: 'Hempel, C. G. (1998) — The Deductive-Nomological Model (pp. 337–346)',
@@ -233,6 +259,10 @@ const suite: CourseStudySuite = {
             'Why did your water pipe burst last winter? Hempel says a proper scientific explanation works like a tidy logical deduction: start with particular facts (the pipe was full of water and temperature dropped below zero) plus a general law (water expands when freezing), and "the pipe burst" follows automatically! Under Hempel’s covering-law model, explaining why something happened is just showing it had to happen.',
           deepInsight:
             'Hempel formalizes the Deductive–Nomological (D-N) model of scientific explanation, requiring the explanandum to be logically deduced from an explanans containing at least one true general law and antecedent conditions. Designed to purge unscientific metaphysics like vitalism, the D-N model equates explanation with nomic expectability—setting up the symmetry thesis between explanation and prediction that critics subsequently dismantled.',
+          simpleTakeawayHi:
+            'पिछली सर्दियों में पानी का पाइप क्यों फट गया? Hempel कहते हैं कि वैज्ञानिक व्याख्या एक साफ तर्क (logical deduction) की तरह होती है: खास हालात लीजिए (पाइप पानी से भरा था और तापमान शून्य से नीचे गया) और एक आम नियम जोड़िए (जमने पर पानी फैलता है), तो ’पाइप फट गया’ अपने-आप निकल आएगा! इस Covering-Law मॉडल में, किसी चीज़ की वजह समझाना बस यह दिखाना है कि नियमों के मुताबिक उसका होना तय था।',
+          deepInsightHi:
+            'Hempel scientific explanation का Deductive–Nomological (D-N) मॉडल बनाते हैं, जिसमें Explanandum को ऐसे Explanans से तार्किक रूप से निकालना (deduce करना) होता है जिसमें कम-से-कम एक सच्चा universal law और प्रारंभिक शर्तें हों। Vitalism जैसी अस्पष्ट बातों को हटाने के लिए बनाया गया यह मॉडल explanation को nomic expectability से जोड़ता है, जिससे explanation और prediction में बराबरी (symmetry thesis) आती है—जिसे आगे आलोचकों ने तोड़ा।',
         },
         {
           citation: 'Salmon, W. — Scientific Explanation (pp. 7–41)',
@@ -240,6 +270,10 @@ const suite: CourseStudySuite = {
             'Suppose a man takes birth-control pills every day for a year and doesn’t get pregnant! That fits a true general rule (men on birth-control pills never get pregnant), yet obviously the pills didn’t *explain* why he wasn’t pregnant! Using funny counterexamples like this and the flagpole shadow, Wesley Salmon argues Hempel missed the real heart of explanation: tracing actual physical causes, not just logical patterns.',
           deepInsight:
             'Salmon exposes the decisive failures of Hempel’s D-N and Inductive-Statistical (I-S) models through the flagpole asymmetry problem and the birth-control/hexed-salt irrelevance counterexamples. Demonstrating that logical deduction from laws cannot distinguish genuine causal factors from irrelevant correlations or reverse-effects, Salmon champions causal-mechanical explanation grounded in statistical relevance and physical causal processes.',
+          simpleTakeawayHi:
+            'मान लीजिए एक आदमी रोज़ birth-control pills खाता है और पूरे साल गर्भवती नहीं होता! यह एक सच्चे नियम पर खरा उतरता है (’जो पुरुष birth-control pills खाते हैं वे गर्भवती नहीं होते’), पर ज़ाहिर है गोलियों ने यह explain नहीं किया कि वह गर्भवती क्यों नहीं हुआ! ऐसे ही मज़ेदार उदाहरणों और खंभे की परछाई वाले सवाल से Wesley Salmon दिखाते हैं कि Hempel असली बात भूल गए: हमें तर्क के पैटर्न नहीं, बल्कि असली physical causes पकड़ने होते हैं।',
+          deepInsightHi:
+            'Salmon flagpole asymmetry और birth-control/hexed-salt जैसे irrelevance counterexamples से Hempel के D-N और Inductive-Statistical (I-S) मॉडल्स की कमज़ोरियाँ उजागर करते हैं। वे साबित करते हैं कि नियमों से सिर्फ logical deduction करने से असली कारणों और बेकार सहसंबंधों (correlations) में फर्क नहीं होता; इसलिए वे statistical relevance और physical causal processes पर टिका Causal-Mechanical मॉडल पेश करते हैं।',
         },
         {
           citation: 'Reutlinger, A. (2017) — Explanation Beyond Causation? (Philosophy Compass, 12[2])',
@@ -247,6 +281,10 @@ const suite: CourseStudySuite = {
             'Wait—must EVERY scientific explanation be about billiard-ball causes? Think of why you cannot cross seven bridges of a city once without repeating a bridge, or why heavy objects fall on curved paths in Einstein’s relativity: those are explained by geometry and math structure, not tiny physical pushes! Reutlinger maps new debates showing how non-causal explanations work in math, physics, and biology.',
           deepInsight:
             'Reutlinger surveys the contemporary shift beyond strictly causal accounts of explanation, examining distinctively mathematical, topological, structural, and equilibrium explanations in science. Assessing "counterfactual" monist theories (extending Woodward’s interventionism to non-causal dependencies) alongside pluralist approaches, he clarifies how non-causal explanations still preserve explanatory asymmetry and answer "what-if-things-had-been-different" questions.',
+          simpleTakeawayHi:
+            'ज़रा सोचिए: क्या हर वैज्ञानिक व्याख्या बिलियर्ड बॉल्स के टकराने जैसे causes से ही होती है? जैसे किसी शहर के सात पुलों को एक भी पुल दोहराए बिना पार करना क्यों नामुमकिन है, या आइंस्टीन की relativity में भारी चीज़ें मुड़े हुए रास्ते पर क्यों चलती हैं—इनकी वजह किसी धक्के में नहीं, बल्कि गणित और ज्यामिति के ढाँचे में होती है! Reutlinger दिखाते हैं कि विज्ञान में बिना कारण वाली (Non-Causal) व्याख्याएँ कैसे काम करती हैं।',
+          deepInsightHi:
+            'Reutlinger विज्ञान में strictly causal मॉडल्स से आगे बढ़कर mathematical, topological, structural और equilibrium explanations पर हो रही समकालीन बहस का नक्शा खींचते हैं। वे Woodward के interventionism को आगे बढ़ाने वाली counterfactual monist theories और pluralist दृष्टिकोणों की तुलना करते हुए समझाते हैं कि Non-Causal explanations भी ’अगर चीज़ें अलग होतीं तो क्या होता’ के सवालों का जवाब देते हुए explanatory asymmetry बनाए रखती हैं।',
         },
         {
           citation: 'Cartwright, N. (1980) — The Truth Can’t Explain Much (APQ, 17, pp. 159–163)',
@@ -254,6 +292,10 @@ const suite: CourseStudySuite = {
             'We like to assume that big fundamental laws of physics are both literally true and explain everything messy in the real world. Nancy Cartwright drops a cheeky twist: the literal facts on the ground are too messy for neat laws, while neat laws—like "gravity pulls without air drag"—only describe imaginary frictionless worlds! Real explanation relies on simplified models, not sweeping "true" super-laws.',
           deepInsight:
             'Cartwright challenges the standard covering-law assumption that explanatory power guarantees truth. Analyzing how physics actually operates, she argues that low-level phenomenological descriptions are true yet lack unifying explanatory power, whereas high-level fundamental laws explain broadly only because they are idealized ceteris paribus fictions—forcing a radical rethinking of truth, idealization, and realism in scientific modeling.',
+          simpleTakeawayHi:
+            'हम मान लेते हैं कि फिजिक्स के बड़े बुनियादी नियम बिल्कुल सच भी हैं और दुनिया की हर उलझी चीज़ को समझा भी देते हैं। Nancy Cartwright एक तीखा मोड़ लाती हैं: ज़मीनी हकीकत के नियम सच तो होते हैं पर बहुत कम चीज़ें समझाते हैं, जबकि बड़े ’सुंदर’ नियम—जैसे बिना हवा के खिंचाव वाली gravity—सिर्फ एक काल्पनिक घर्षण-रहित दुनिया पर लागू होते हैं! असली व्याख्याएँ कामचलाऊ simplified models पर चलती हैं, न कि ’पूरी तरह सच’ महा-नियमों पर।',
+          deepInsightHi:
+            'Cartwright covering-law मॉडल की इस मान्यता पर चोट करती हैं कि जो चीज़ ज़्यादा समझाती है वही सच भी होती है। वे दिखाती हैं कि असल physics में जमीनी Phenomenological Laws सच होकर भी व्यापक व्याख्या नहीं दे पाते, जबकि उच्च स्तरीय Fundamental Laws व्यापक व्याख्या इसलिए दे पाते हैं क्योंकि वे आदर्श बनाई गई (idealized) ceteris paribus कल्पनाएँ होती हैं—जो scientific realism और idealization पर गंभीर सवाल खड़े करती हैं।',
         },
       ],
       concepts: [
@@ -261,6 +303,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Hempel’s Deductive–Nomological (D-N) Covering-Law Model',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Carl Hempel का Deductive–Nomological (D-N) मॉडल कहता है कि किसी घटना को समझाना मतलब यह दिखाना कि प्रकृति के नियमों के हिसाब से उसका होना अपेक्षित था: आप घटना के विवरण (Explanandum) को सच्चे Universal Laws और शुरुआती हालात (Explanans) से तार्किक रूप से निकालते हैं। जैसे थर्मामीटर को गर्म पानी में डालने पर पारा पहले थोड़ा नीचे आकर फिर तेज़ी से ऊपर क्यों जाता है, इसकी व्याख्या कहानी सुनाकर नहीं बल्कि काँच और पारे के फैलाव के नियमों से होती है।',
+          simpleDeepHi:
+            'Hempel (1998) D-N मॉडल के लिए चार शर्तें तय करते हैं: (1) तर्क पूरी तरह वैध (deductively valid) हो, (2) Explanans में कम-से-कम एक आवश्यक universal law हो, (3) उसकी empirical सामग्री हो (टेस्ट किया जा सके), और (4) Explanans के सभी वाक्य सच हों। यही संरचना आगे चलकर explanation और prediction के एक जैसा होने (symmetry) के विवाद को जन्म देती है।',
           layer1_whatIsIt:
             'Carl Hempel’s **Deductive–Nomological (`D-N`) model** holds that explaining a phenomenon means showing it was *to be expected* given nature’s laws: you deduce a description of the event (`Explanandum`) from true **universal laws** combined with **initial conditions** (`Explanans`).',
           layer2_whyItMattersAndAnalogy:
@@ -280,6 +326,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Asymmetry, Irrelevance, Causal & Non-Causal Explanations (Salmon & Reutlinger)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Wesley Salmon ने दो तेज़ उदाहरणों से Hempel के D-N मॉडल को तोड़ा: पहला Asymmetry (खंभे की ऊँचाई से परछाई की लंबाई तो समझ आती है, पर परछाई की लंबाई से खंभे की ऊँचाई नहीं समझाई जा सकती, जबकि गणित दोनों तरफ चलता है), और दूसरा Irrelevance (एक आदमी का birth-control pills खाकर गर्भवती न होना नियमों में तो फिट है, पर गोलियाँ उसका असली कारण नहीं हैं)। इसी के जवाब में Salmon ने Causal-Mechanical (C-M) मॉडल बनाया और Reutlinger ने Non-Causal व्याख्याएँ समझाईं।',
+          simpleDeepHi:
+            'Salmon का C-M मॉडल बताता है कि असली व्याख्या उन physical processes को पकड़ती है जो ऊर्जा या निशान (marks/conserved quantities) आगे बढ़ाते हैं। वहीं Alexander Reutlinger (2017) दिखाते हैं कि Euler के सात पुलों जैसी गणितीय और topological व्याख्याएँ बिना किसी physical causation के भी काम करती हैं, और एक व्यापक Counterfactual ढाँचे में Causal व Non-Causal दोनों व्याख्याएँ समझी जा सकती हैं।',
           layer1_whatIsIt:
             'Wesley Salmon demolished the D-N model by proving that logical deduction from true laws misses **causal direction** and **relevance**. In response, Salmon built the **Causal-Mechanical (`C-M`) model**, while Alexander Reutlinger (2017) maps both modern **interventionist causal** accounts and genuine **non-causal explanations**.',
           layer2_whyItMattersAndAnalogy:
@@ -299,6 +349,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Cartwright’s Critique: “The Truth Can’t Explain Much”',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Nancy Cartwright (1980) कानून-आधारित मॉडल पर सबसे अनोखा हमला करती हैं: उनकी नज़र में Factual Truth और Explanatory Power में सीधा टकराव है। दुनिया की असली उथल-पुथल को दिखाने वाले छोटे Phenomenological Laws सच तो होते हैं पर कम समझाते हैं, जबकि फिजिक्स के बड़े Fundamental Laws (जैसे आदर्श gravity समीकरण) बहुत कुछ इसलिए समझा पाते हैं क्योंकि वे हवा के झोंके और घर्षण जैसी असली उलझनों को छोड़कर ’मान लीजिए सब कुछ आदर्श है’ पर चलते हैं।',
+          simpleDeepHi:
+            'Hempel की चौथी शर्त कहती है कि व्याख्या में इस्तेमाल होने वाले नियम ’literally true’ होने चाहिए। Cartwright दिखाती हैं कि उड़ते हुए सौ के नोट पर सिर्फ गुरुत्वाकर्षण का नियम GM/r² लागू नहीं होता; बड़े फंडामेंटल नियम केवल आदर्श परिस्थितियों (ceteris paribus) में ही सच होते हैं, यानी या तो नियम पूरी तरह सच होंगे या बहुत कुछ समझाएंगे—दोनों एक साथ नहीं मिल पाते।',
           layer1_whatIsIt:
             'Nancy Cartwright (1980) delivers a radical blow to law-based models like Hempel’s D-N: there is a sharp conflict between **factual truth** and **explanatory power**. Low-level **phenomenological laws** accurately describe messy real behavior yet explain very little, whereas grand **fundamental laws** of physics have massive explanatory reach *precisely because they are literally false*.',
           layer2_whyItMattersAndAnalogy:
@@ -405,6 +459,8 @@ const suite: CourseStudySuite = {
         'Investigates the metaphysical status of natural laws—contrasting Humean **regularity/pattern** accounts against **Fred I. Dretske’s (1977)** (*“Laws of nature”*) higher-order universals model and **Alexander Bird’s (2005)** (*“The dispositionalist conception of laws”*) dispositional essentialism.',
       simpleIntro:
         'Every copper wire conducts electricity, and every chunk of pure gold happens to be under a mile wide! Yet only one of those is a "law of nature"—nobody says there’s a cosmic law banning a giant gold boulder, it’s just an accident of mining! How do we tell a real law of nature apart from a lucky cosmic coincidence? Unit 3 investigates that deep metaphysical divide. David Hume’s followers think laws are just regular patterns in what actually happens. Fred Dretske proves that fails, arguing laws are real links between universal properties—while Alexander Bird goes even further, claiming properties themselves have built-in active powers.',
+      simpleIntroHi:
+        'हर तांबे का तार बिजली गुज़ारता है, और संयोग से दुनिया में शुद्ध सोने का हर गोला एक मील से छोटा ही है! लेकिन इनमें से सिर्फ पहला वाला एक ’Law of Nature’ है—कोई ब्रह्मांडीय नियम यह नहीं रोकता कि एक मील बड़ा सोने का गोला बन जाए, वह बस खनन का संयोग है! हम असली प्राकृतिक नियम और एक खुशकिस्मत इत्तेफाक (cosmic coincidence) के बीच फर्क कैसे करते हैं? Unit 3 इसी गहरी पहेली में उतरता है: David Hume के समर्थक कहते हैं कि नियम बस घटनाओं का एक पक्का पैटर्न हैं, Fred Dretske साबित करते हैं कि यह बात फेल होती है और नियम universal properties के बीच का असली रिश्ता हैं, जबकि Alexander Bird और आगे जाकर कहते हैं कि properties के अंदर ही सक्रिय ताकतें (powers) पहले से मौजूद होती हैं।',
       readingGuides: [
         {
           citation: 'Dretske, F. I. (1977) — Laws of Nature (Philosophy of Science, 44[2], 248–268)',
@@ -412,6 +468,10 @@ const suite: CourseStudySuite = {
             'Suppose every time anyone in history happened to flip a coin on a Tuesday, it landed heads—would "all Tuesday flips land heads" become a law of nature? Obviously not! Dretske shows why Humean theories ("a law is just a universal pattern") cannot separate real laws from lucky accidents or explain "what would happen if." Instead, laws link properties directly: being copper *necessarily* brings electrical conductivity.',
           deepInsight:
             'Dretske refutes naive Humean regularity accounts of laws by exposing their inability to support counterfactuals, confirm unexamined instances, or distinguish nomic necessity from accidental generalizations. Executing an ontological ascent—parallel to Armstrong and Tooley—Dretske analyzes laws not as universal quantifications over particulars (∀x(Fx → Gx)), but as higher-order extensional/intensional relations of nomic necessitation holding directly among universals (F-ness → G-ness).',
+          simpleTakeawayHi:
+            'मान लीजिए इतिहास में जब भी किसी ने मंगलवार को सिक्का उछाला, वह हमेशा चित्त (heads) ही आया—क्या ’मंगलवार को उछाला गया हर सिक्का चित्त आता है’ प्रकृति का नियम बन जाएगा? बिल्कुल नहीं! Dretske दिखाते हैं कि Humean विचार (’नियम बस हर जगह दिखने वाला पैटर्न है’) असली कानूनों को संयोगों से अलग नहीं कर सकता और न यह बता सकता है कि ’अगर ऐसा होता तो क्या होता’—बल्कि नियम सीधे properties को जोड़ते हैं कि तांबा होना अपने साथ बिजली का प्रवाह लाता ही है।',
+          deepInsightHi:
+            'Dretske सरल Humean regularity theories को यह दिखाकर खारिज करते हैं कि वे counterfactuals को सहारा नहीं दे पातीं, अनदेखे उदाहरणों की पुष्टि नहीं करतीं और nomic necessity को accidental generalizations से अलग नहीं कर पातीं। Armstrong और Tooley की तर्ज पर एक ontological छलांग लगाते हुए, Dretske नियमों को particulars पर ∀x(Fx → Gx) के बजाय सीधे universals के बीच उच्च-स्तरीय nomic necessitation संबंध (F-ness → G-ness) के रूप में परिभाषित करते हैं।',
         },
         {
           citation: 'Bird, A. (2005) — The Dispositionalist Conception of Laws (Foundations of Science, 10[4])',
@@ -419,6 +479,10 @@ const suite: CourseStudySuite = {
             'Dretske imagined natural properties sitting passively like bricks until an outside "law" came along to glue them together. Alexander Bird flips that picture: what IS an electron’s negative charge, except its built-in tendency (disposition) to push away other negative charges? If powers are already baked right into properties themselves, laws of nature flow automatically from what things fundamentally are!',
           deepInsight:
             'Rejecting both Humean contingency and Dretske–Armstrong’s external nomic necessitation relation, Bird defends dispositional essentialism: fundamental natural properties have essentially dispositional identities rather than inert "quiddities." Because a property’s causal profile is intrinsic to its essence, laws of nature supervene upon dispositional essences—explaining why laws hold with metaphysical necessity across all worlds sharing those properties.',
+          simpleTakeawayHi:
+            'Dretske ने सोचा कि प्राकृतिक गुण ईंटों की तरह चुपचाप बैठे रहते हैं और कोई बाहरी ’नियम’ आकर उन्हें जोड़ता है। Alexander Bird इस तस्वीर को पलटते हैं: किसी electron का नेगेटिव चार्ज आखिर है क्या, सिवाय दूसरे नेगेटिव चार्ज को दूर धकेलने की उसकी अंदरूनी ताकत (disposition) के? अगर ये ताकतें गुणों के अंदर ही बसी हैं, तो प्रकृति के नियम अपने-आप चीज़ों की बुनियादी पहचान से बहकर बाहर आते हैं!',
+          deepInsightHi:
+            'Humean संयोग और Dretske–Armstrong के बाहरी nomic necessitation दोनों को खारिज करते हुए, Bird Dispositional Essentialism का बचाव करते हैं: मूलभूत प्राकृतिक गुण निष्क्रिय ’quiddities’ नहीं बल्कि बुनियादी रूप से dispositional पहचान रखते हैं। चूँकि किसी गुण का कारण-प्रभाव वाला किरदार उसके सार (essence) में ही शामिल है, इसलिए प्रकृति के नियम उन गुणों पर निर्भर होकर सभी संभावित दुनियाओं में metaphysical necessity के साथ लागू होते हैं।',
         },
       ],
       concepts: [
@@ -426,6 +490,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'The Humean Regularity Account and Dretske’s Refutation',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Humean Regularity Account कहता है कि प्रकृति का नियम बस एक सच्चा और बिना अपवाद वाला सार्वभौमिक पैटर्न है—∀x(Fx → Gx)। Fred Dretske (1977) इसकी धज्जियाँ दो सोने और यूरेनियम के गोलों के उदाहरण से उड़ाते हैं: मान लीजिए ब्रह्मांड में न तो कभी एक मील बड़ा सोने का गोला बना और न यूरेनियम-235 का, तो दोनों वाक्य सच हैं; फिर भी सिर्फ यूरेनियम वाला नियम है (क्योंकि वह फट जाएगा), जबकि सोने का गोला न बनना सिर्फ एक संयोग है।',
+          simpleDeepHi:
+            'Dretske दिखाते हैं कि सिर्फ सच्चे होने के बावजूद सिर्फ यूरेनियम वाला वाक्य counterfactuals (’अगर बनाया जाता तो फटता’), वैज्ञानिक व्याख्या, confirmation और predicate opacity को संभाल पाता है। यहाँ तक कि Mill–Ramsey–Lewis का बेहतर Best System Account भी, जो सबसे सरल और ताकतवर सिस्टम के axioms को नियम मानता है, कई दार्शनिकों के मुताबिक असली प्राकृतिक बाध्यता (nomic necessity) को पकड़ने में चूक जाता है।',
           layer1_whatIsIt:
             'The **Regularity (`Humean`) account** claims that a law of nature is nothing more than a true, exceptionless universal pattern in events—`∀x(Fx → Gx)`. Fred Dretske (1977) refutes this by proving that genuine laws behave completely differently from mere universal generalizations.',
           layer2_whyItMattersAndAnalogy:
@@ -445,6 +513,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Dretske’s Ontological Ascent: Relations Among Universals',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'असली नियमों को संयोग से अलग करने के लिए Dretske (1977) स्तर बदल देते हैं: प्रकृति का नियम अलग-अलग चीज़ों पर लागू होने वाला पैटर्न (∀x(Fx → Gx)) नहीं, बल्कि सीधे दो universal properties को जोड़ने वाला एक खास रिश्ता (F-ness → G-ness) है। जैसे किसी देश के लाखों नीले पासपोर्ट गिनने के बजाय, आप ऊपर कानून की किताब में देखते हैं कि ’पासपोर्ट होना’ और ’नीला होना’ सीधे नियम से बंधे हैं।',
+          simpleDeepHi:
+            'Dretske का यह मॉडल (जिसे बाद में Armstrong ने N(F, G) के रूप में औपचारिक रूप दिया) दूसरे दर्जे के Universals के बीच एक contingent nomic necessitation संबंध मानता है। इससे यह तो समझ आ जाता है कि नियम संयोग क्यों नहीं हैं और वे opaque क्यों होते हैं, लेकिन यह सवाल भी उठता है (जिसे van Fraassen का Inference Problem कहते हैं) कि ऊपर Universals के रिश्ते से नीचे हर एक चीज़ पर नियम लागू होने की गारंटी कैसे मिलती है।',
           layer1_whatIsIt:
             'To explain why laws differ from accidental patterns, Dretske (1977) shifts levels: a law of nature is **not** a generalization about particular objects (`∀x(Fx → Gx)`), but a **singular relationship directly linking universal properties** (`F-ness → G-ness`).',
           layer2_whyItMattersAndAnalogy:
@@ -464,6 +536,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Bird’s Dispositionalist Conception of Laws',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Alexander Bird (2005) दोनों पिछले विचारों को छोड़ते हुए Dispositional Essentialism देते हैं। Dretske की दुनिया में गुण शतरंज के बेजान मोहरों (quiddities) की तरह हैं जिन्हें कोई बाहरी रेफरी बताता है कि कैसे चलना है; इसके उलट Bird के मुताबिक चार्ज या मास जैसे बुनियादी गुण खुद सक्रिय शक्तियाँ (powers/potencies) हैं, और ’उल्टा चार्ज खींचता है’ जैसा नियम बाहर से थोपा नहीं जाता बल्कि चार्ज की अपनी पहचान का हिस्सा है।',
+          simpleDeepHi:
+            'Categoricalism (जहाँ गुणों का अपना कोई causal किरदार नहीं होता) के खिलाफ, Bird तर्क देते हैं कि हर मौलिक गुण के भीतर एक आवश्यक Stimulus-to-Manifestation (S → M) रिश्ता जड़ा होता है। इसका बड़ा नतीजा यह है कि प्रकृति के नियम किसी दूसरी दुनिया में बदल सकने वाले contingent नियम नहीं रह जाते, बल्कि वे हर उस दुनिया में Metaphysically Necessary बन जाते हैं जहाँ वे गुण मौजूद हैं।',
           layer1_whatIsIt:
             'Alexander Bird (2005) rejects both Humean regularities and Dretske/Armstrong’s external relation `N(F, G)`. Under **Dispositional Essentialism**, fundamental natural properties (`like charge or mass`) are essentially **powers/potencies** whose causal behavior is built into their very identity—and **laws of nature** simply describe what those dispositional properties necessarily do.',
           layer2_whyItMattersAndAnalogy:
@@ -568,6 +644,8 @@ const suite: CourseStudySuite = {
         'Explores contemporary realism vs. antirealism debates over **unobservable entities, empirical adequacy, and explanatory success**: **Bas van Fraassen (1998)** (*Constructive Empiricism*), **P. Kyle Stanford (2000)** (*antirealist explanation of predictive success via predictive similarity*), and **K. Brad Wray (2013)** (*success and truth in selective/structural realism debates*).',
       simpleIntro:
         'Science tells us the world is packed with things nobody has ever seen with bare eyes—electrons, quarks, dark matter, tectonic plates. Should we take those theories literally as true portraits of hidden reality (Scientific Realism), or treat them carefully as smart, reliable prediction tools without claiming to know what’s truly "under the hood" (Anti-Realism)? Unit 4 lands right in the middle of modern science’s biggest philosophical showdown. Bas van Fraassen argues for "Constructive Empiricism"—accepting theories as true about what we can observe while staying agnostic about the invisible. P. Kyle Stanford and K. Brad Wray then duel over whether science’s astonishing practical success proves its invisible stories must be true!',
+      simpleIntroHi:
+        'Science हमें बताती है कि दुनिया ऐसी अनदेखी चीज़ों से भरी है जिन्हें कभी किसी ने खुली आँखों से नहीं देखा—electrons, quarks, dark matter, tectonic plates। क्या हमें इन थ्योरीज़ को सचमुच इस अनदेखी दुनिया की असली तस्वीर मान लेना चाहिए (Scientific Realism), या फिर इन्हें सिर्फ काम आने वाले सटीक prediction tools समझना चाहिए बिना यह दावा किए कि पर्दे के पीछे सचमुच क्या है (Anti-Realism)? Unit 4 हमें आधुनिक विज्ञान की सबसे बड़ी बहस में ले जाता है। Bas van Fraassen ’Constructive Empiricism’ के ज़रिए दिखने वाली चीज़ों पर भरोसा रखते हुए अनदेखी पर संदेह रखते हैं, जबकि P. Kyle Stanford और K. Brad Wray इस बात पर भिड़ते हैं कि थ्योरी की शानदार कामयाबी उसकी सच्चाई का सबूत है या नहीं।',
       readingGuides: [
         {
           citation: 'Van Fraassen, B. (1998) — Arguments Concerning Scientific Realism (pp. 1064–1087)',
@@ -575,6 +653,10 @@ const suite: CourseStudySuite = {
             'Realists often say: "If electrons weren’t real, lasers and computers working so well would be a miracle!" Bas van Fraassen replies calmly: wait—science doesn’t have to give us absolute truth about invisible things to be awesome! Under his "Constructive Empiricism," the goal of science is simply "empirical adequacy"—getting every observable measurement right, while keeping an open, skeptical mind about unseen entities.',
           deepInsight:
             'Van Fraassen sharpens the realism/anti-realism debate by replacing semantic verificationism with "constructive empiricism": accepting a theory commits us only to believing it is empirically adequate (saving observable phenomena), not literally true regarding unobservables. Attacking Inference to the Best Explanation (IBE) and the "No Miracles Argument," he uses an evolutionary analogy to explain why surviving theories succeed without invoking truth.',
+          simpleTakeawayHi:
+            'Realists अक्सर कहते हैं: ’अगर electrons सचमुच न होते, तो लेज़र और कंप्यूटर का इतना सही काम करना किसी चमत्कार से कम न होता!’ Bas van Fraassen शांति से जवाब देते हैं कि science के कमाल करने के लिए उसका अनदेखी चीज़ों पर पूरी तरह सच होना ज़रूरी नहीं है! उनके Constructive Empiricism के तहत, विज्ञान का लक्ष्य बस Empirical Adequacy है—यानी जो हम देख-माप सकते हैं वह सब सही बैठे, जबकि अनदेखी चीज़ों पर हम बिना कट्टर हुए चुप रह सकते हैं।',
+          deepInsightHi:
+            'Van Fraassen semantic verificationism के बजाय Constructive Empiricism रखकर realism/anti-realism बहस को धार देते हैं: किसी थ्योरी को स्वीकार करने का मतलब सिर्फ यह मानना है कि वह empirically adequate है (observables को बचाती है), न कि अनदेखी चीज़ों के बारे में भी सच है। वे Inference to the Best Explanation (IBE) और ’No Miracles Argument’ पर हमला करते हुए थ्योरीज़ की कामयाबी समझाने के लिए Darwinian selection जैसा उदाहरण देते हैं कि सिर्फ टिकने वाली थ्योरीज़ ही बचती हैं।',
         },
         {
           citation: 'Stanford, P. K. (2000) — An Antirealist Explanation of the Success of Science',
@@ -582,6 +664,10 @@ const suite: CourseStudySuite = {
             'Newton’s gravity theory sent astronauts close to the moon, even though Einstein later proved Newton’s invisible story about absolute space and force-at-a-distance was strictly wrong! P. Kyle Stanford argues you don’t need a theory to be "true" to succeed: it just needs "predictive similarity"—making predictions close enough to what a true (or better) theory would predict across the tests we’ve run so far.',
           deepInsight:
             'Stanford offers an explicit antirealist alternative to the No Miracles Argument by introducing "predictive similarity"—showing that false theories succeed whenever their empirical consequences align closely with those of a true theory within accessible experimental regimes. Reinforcing historical skepticism about unconceived alternatives, he decouples explanatory and predictive success from approximate truth about unobservables.',
+          simpleTakeawayHi:
+            'न्यूटन की gravity थ्योरी ने अंतरिक्ष यात्रियों को चाँद के करीब पहुँचाया, भले ही बाद में आइंस्टीन ने दिखाया कि न्यूटन की absolute space वाली अनदेखी कहानी सख्ती से गलत थी! P. Kyle Stanford कहते हैं कि किसी थ्योरी के सफल होने के लिए उसका ’सच्चा’ होना ज़रूरी नहीं: बस उसे Predictive Similarity रखनी होती है—यानी अभी तक हुए टेस्ट्स में उसके नतीजे किसी बेहतर या सच्ची थ्योरी के नतीजों से काफी मिलते-जुलते हों।',
+          deepInsightHi:
+            'Stanford No Miracles Argument का एक सीधा antirealist विकल्प ’Predictive Similarity’ पेश करते हैं: कोई गलत थ्योरी भी तब सफल रहती है जब उपलब्ध प्रयोगों के दायरे में उसके empirical नतीजे किसी सच्ची थ्योरी के बहुत करीब हों। अनदेखे विकल्पों (unconceived alternatives) के प्रति ऐतिहासिक संदेह को मजबूत करते हुए, वे भविष्यवाणी की सफलता को अनदेखी हकीकत की लगभग सच्चाई (approximate truth) से अलग कर देते हैं।',
         },
         {
           citation: 'Wray, K. B. (2013) — Success and Truth in the Realism/Anti-Realism Debate (Synthese, 190[9])',
@@ -589,6 +675,10 @@ const suite: CourseStudySuite = {
             'Realists and anti-realists have traded punches for decades—so who’s winning? K. Brad Wray audits the whole scorecard! Examining both the "No Miracles" cheer for truth and the grim "Pessimistic Induction" (remember how many once-famous theories like phlogiston turned out false!), Wray suggests a cautious middle path: maybe we should trust parts of working theories selectively, rather than going all-in or all-out.',
           deepInsight:
             'Wray audits contemporary selective-realism defenses (such as structural realism and entity/working-posit realism) against Stanford’s antirealism and historical theory-change. Analyzing whether realists can reliably isolate the "truth-bearing" components responsible for novel predictive success only in retrospect—or prospectively—Wray reveals deep methodological limits on how far explanatory success can ground realist metaphysical commitments.',
+          simpleTakeawayHi:
+            'Realists और anti-realists दशकों से लड़ रहे हैं—आखिर किसका पलड़ा भारी है? K. Brad Wray पूरे स्कोरकार्ड की जांच करते हैं! वे ’No Miracles’ के उत्साह और ’Pessimistic Induction’ की चेतावनी (याद कीजिए phlogiston जैसी कितनी मशहूर थ्योरीज़ बाद में गलत निकलीं!) दोनों को तौलते हैं, और दिखाते हैं कि कामयाबी के भरोसे थ्योरी के किन ’सच्चे हिस्सों’ को बचाया जाए, यह तय करना बहुत टेढ़ी खीर है।',
+          deepInsightHi:
+            'Wray समकालीन selective-realism (जैसे structural realism और working-posit realism) का Stanford के antirealism और ऐतिहासिक theory-change के खिलाफ ऑडिट करते हैं। वे जांचते हैं कि क्या realists भविष्य की नई सफलताओं के लिए जिम्मेदार ’truth-bearing’ हिस्सों को पहले ही पहचान सकते हैं या सिर्फ घटना के बाद पीछे मुड़कर चुनते हैं—जिससे पता चलता है कि explanatory success से metaphysical realism को साबित करने की बड़ी सीमाएँ हैं।',
         },
       ],
       concepts: [
@@ -596,6 +686,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Scientific Realism vs. Constructive Empiricism (van Fraassen)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Scientific Realism मानता है कि विज्ञान का मकसद हमें दुनिया की बिल्कुल सच्ची तस्वीर देना है—जिसमें electrons और quarks जैसी अनदेखी चीज़ें भी शामिल हैं। इसके उलट, Bas van Fraassen का Constructive Empiricism (1998) कहता है कि विज्ञान का उद्देश्य सिर्फ Empirical Adequacy (जो बातें आँखों या सीधे अनुभव से दिखती हैं उनका सच होना) है—जैसे अगर दो डॉक्टर अलग-अलग अनदेखी ताकतों की थ्योरी दें पर दोनों बुखार और टेस्ट के बिल्कुल एक जैसे नतीजे बताएँ, तो हमें किसी एक अनदेखी कहानी पर दाँव लगाने की ज़रूरत नहीं।',
+          simpleDeepHi:
+            'Van Fraassen दोनों के बीच semantic फर्क नहीं करते (वे शब्दों को literal ही मानते हैं), बल्कि epistemic attitude का फर्क रखते हैं: स्वीकार करने (acceptance) का मतलब अनदेखी सत्ता में belief नहीं बल्कि यह मानना है कि थ्योरी observable घटनाओं पर खरी उतरेगी। वे ’No Miracles Argument’ को Darwinian selection की मिसाल से काटते हैं कि पुरानी असफल थ्योरीज़ खत्म हो गईं, इसलिए आज की सफल थ्योरीज़ का बचना कोई चमत्कार नहीं है।',
           layer1_whatIsIt:
             '**Scientific Realism** holds that science aims to give us a *literally true* story of the world—including invisible entities like electrons and quarks—and accepting a theory means believing it is true. **Bas van Fraassen’s Constructive Empiricism (1998)** counters that science aims only at **empirical adequacy** (truth about *observable* things), so accepting a theory requires believing only that it saves the observable phenomena.',
           layer2_whyItMattersAndAnalogy:
@@ -615,6 +709,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Scientific Success Without Truth: Stanford’s Predictive Similarity',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अगर Darwinian selection सिर्फ यह समझाए कि कौन-सी थ्योरीज़ बचती हैं, तब भी realists पूछते हैं: ’पर यह एक खास गलत थ्योरी बार-बार सही भविष्यवाणियाँ क्यों कर रही है?’ P. Kyle Stanford (2000) बिना सच्चाई का सहारा लिए जवाब देते हैं: कोई गलत थ्योरी तब सफल होती है जब वह हमारे प्रयोगों के दायरे में किसी सच्ची थ्योरी के साथ Predictive Similarity रखती हो—ठीक जैसे घर बनाने के लिए धरती को सपाट (flat-Earth) मानने वाला नक्शा भी काम कर जाता है, भले ही धरती गोल है।',
+          simpleDeepHi:
+            'Boyd और Musgrave जैसे realists का दावा था कि Inference to the Best Explanation (IBE) हमें थ्योरी की approximate truth मानने पर मजबूर करता है। Stanford दिखाते हैं कि Ptolemy के epicycles हों या गलत अनदेखी मान्यताएँ, जब तक कोई थ्योरी T हमारे देखे जा सकने वाले दायरे में सच्ची थ्योरी T* जैसे ही नतीजे दे रही है, तब तक उसकी सफलता से उसकी ontological सच्चाई साबित नहीं होती।',
           layer1_whatIsIt:
             'Even if van Fraassen’s Darwinian selection explains *which* theories survive, realists still press: “*Why* does *this individual false theory* keep making accurate predictions?” **P. Kyle Stanford (2000)** answers without invoking truth: a false theory succeeds whenever it is **predictively similar** to the true theory across the observable domain we actually test.',
           layer2_whyItMattersAndAnalogy:
@@ -634,6 +732,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Explanatory Success, Selective Realism, and Wray’s Audit',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'K. Brad Wray (2013) जांचते हैं कि realists Pessimistic Meta-Induction (PMI—कि अतीत की phlogiston, caloric और ether जैसी सफल थ्योरीज़ बाद में गलत निकलीं, इसलिए आज की थ्योरीज़ भी गलत निकल सकती हैं) से कैसे बचने की कोशिश करते हैं। कई realists कहते हैं कि हमें पूरी थ्योरी नहीं बल्कि सिर्फ उसके ’काम करने वाले हिस्से’ (Selective Realism) सच मानने चाहिए—ठीक जैसे एक शेफ पुरानी गलत किताब से भी बस सही मसालों वाला हिस्सा बचा ले।',
+          simpleDeepHi:
+            'Wray दिखाते हैं कि Selective और Structural Realism की यह बचाव-रणनीति पूरी तरह सफल नहीं हो पाती, क्योंकि इतिहास में कई बिल्कुल नए और चौंकाने वाले predictions (novel predictions) भी गलत मान ली गई इकाइयों (जैसे phlogiston या ether) की मदद से ही निकले थे। इसके अलावा, यह तय करने में कि थ्योरी का कौन-सा हिस्सा सच था, अक्सर hindsight bias काम करता है—जिसे हम भविष्य के लिए पहले से भरोसे के साथ अलग नहीं कर सकते।',
           layer1_whatIsIt:
             '**K. Brad Wray (2013)** examines how realists try to salvage the link between **predictive/explanatory success and truth** against the **Pessimistic Meta-Induction (`PMI`)**. Surveying historical revolutions and **selective/structural realism**, Wray concludes that even the strongest versions of success—including novel predictions—fail to guarantee that our current unobservable posits are true.',
           layer2_whyItMattersAndAnalogy:

@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Why does the exact same smart idea sound ’brilliant’ when spoken by one person, yet get brushed off—or never spoken at all—when someone from a marginalized group tries to say it? Gender & Enquiry into Knowledge & Experience examines how gender, caste, sexuality, disability, and ecology shape who gets believed as a knower and how people are treated. First, Kristie Dotson and bell hooks study silencing and how living on the margins sparks sharp insight. Next, Martha Nussbaum analyzes ’objectification,’ while Susie Tharu and Tejaswini Niranjana examine caste and gender in India. Then Stevi Jackson and Trinh T. Minh-ha unpack heteronormativity and ’difference.’ Finally, Anita Ghai and Rosemarie Tong connect disability, feminism, and ecology.',
+    simpleOverviewHi:
+      'ऐसा क्यों होता है कि एक ही स्मार्ट बात जब कोई एक व्यक्ति बोलता है तो ’शानदार’ मानी जाती है, लेकिन जब कोई हाशिये का व्यक्ति वही बात कहे तो उसे टाल दिया जाता है — या वह बोलने की हिम्मत ही नहीं जुटा पाता? ’Gender & Enquiry into Knowledge & Experience’ जांचता है कि gender, caste, sexuality, disability और ecology कैसे तय करते हैं कि किसे भरोसेमंद जानकार माना जाए और लोगों के साथ कैसा बर्ताव हो। पहले Kristie Dotson और bell hooks दिखाते हैं कि चुप कराए जाने के बीच भी हाशिये से पैनी समझ कैसे जन्म लेती है। इसके बाद Martha Nussbaum ’objectification’ को तोड़कर समझाती हैं, और Susie Tharu व Tejaswini Niranjana भारत में जाति और जेंडर की राजनीति पर नज़र डालती हैं। फिर Stevi Jackson और Trinh T. Minh-ha heteronormativity और ’difference’ के छलावे को खोलती हैं, और अंत में Anita Ghai व Rosemarie Tong disability, नारीवाद और प्रकृति के रिश्ते को जोड़ती हैं।',
     whatIsIt:
       '**Gender & Enquiry into Knowledge & Experience (`DU DSE 6 / CBCS PHIL 214`)** investigates how gender, caste, sexuality, disability, race, and ecology fundamentally shape **who counts as a credible knower, whose pain gets heard, how persons are treated as things, and which bodies stand at the center of "universal" theory**. Moving seamlessly across Anglo-American feminist epistemology (*Kristie Dotson, Martha Nussbaum*), Black & postcolonial feminist theory (*bell hooks, Trinh T. Minh-ha*), Indian feminist-caste-disability critiques (*Susie Tharu & Tejaswini Niranjana, Anita Ghai*), materialist queer sociology (*Stevi Jackson*), and ecological feminism (*Rosemarie Tong*), DSE 6 equips M.A. students to interrogate every neutral-sounding philosophical claim for hidden exclusions.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines how social hierarchies distort epistemic credibility, communicative reciprocity, and voice through **Kristie Dotson (2011)** (*"Tracking epistemic violence, tracking practices of silencing"*, *Hypatia* 26(2): 236–257) and **bell hooks (1989)** (*"Choosing the margin as a space for radical openness"*, *Framework* 39: 15–23).',
       simpleIntro:
         'Have you ever watched someone stop talking halfway through a meeting because they can tell from the blank stares in the room that nobody will genuinely listen—or worse, will twist their words? Philosopher Kristie Dotson calls that everyday harm epistemic violence. When listeners refuse to meet a speaker halfway because of prejudice, speakers either get dismissed (testimonial quieting) or shrink their own message to keep the peace (testimonial smothering). Yet bell hooks reminds us that the ’margin’ isn’t just a place of hurt: standing outside the mainstream center can give you clearer vision and a bold voice of resistance.',
+      simpleIntroHi:
+        'क्या आपने कभी किसी मीटिंग में देखा है कि कोई व्यक्ति बोलते-बोलते बीच में ही चुप हो जाए, क्योंकि कमरे की सपाट निगाहों से उसे समझ आ जाता है कि कोई सचमुच सुनेगा नहीं — या उसकी बात को तोड़-मरोड़ दिया जाएगा? दार्शनिक Kristie Dotson इस रोज़मर्रा के नुकसान को epistemic violence कहती हैं। जब सुनने वाले पूर्वाग्रह की वजह से वक्ता का साथ देने से मना कर दें, तो या तो बात को नकार दिया जाता है (testimonial quieting) या वक्ता शांति बनाए रखने के लिए खुद अपनी बात काट लेता है (testimonial smothering)। फिर भी bell hooks हमें याद दिलाती हैं कि ’margin’ सिर्फ चोट खाने की जगह नहीं है: मुख्यधारा के किनारे खड़े होने से दोनों तरफ साफ दिखता है और प्रतिरोध की मजबूत आवाज़ पैदा होती है।',
       readingGuides: [
         {
           citation: 'Kristie Dotson (2011) — ’Tracking Epistemic Violence, Tracking Practices of Silencing’ (Hypatia)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'For communication to work, speakers need listeners willing to hear them fairly. Dotson shows two ways prejudice breaks that trust: testimonial quieting (audiences simply ignore a speaker’s expertise—like dismissing a Black woman’s medical pain) and testimonial smothering (a speaker censors herself because the audience seems hostile or clueless, hiding nuance so stereotypes aren’t triggered).',
           deepInsight:
             'Grounded in Hornsby’s communicative reciprocity, Dotson defines epistemic violence as a reliable, pernicious ignorance that damages an audience’s ability to grant linguistic uptake. She distinguishes testimonial quieting (failure to recognize a speaker as a credible knower due to controlling images) from testimonial smothering (coerced self-truncation of risky testimony when the audience exhibits situated ignorance).',
+          simpleTakeawayHi:
+            'बातचीत सफल होने के लिए ऐसे सुनने वाले चाहिए जो ईमानदारी से समझने को तैयार हों। Dotson दिखाती हैं कि पूर्वाग्रह दो तरह से इस भरोसे को तोड़ता है: testimonial quieting (जब श्रोता किसी के अनुभव को खारिज कर दें — जैसे किसी अश्वेत महिला के दर्द को अनसुना करना) और testimonial smothering (जब वक्ता को लगे कि सामने वाला अनजान या शत्रुतापूर्ण है, इसलिए वह खुद अपनी बात संक्षिप्त कर दे ताकि रूढ़िवादिता न भड़के)।',
+          deepInsightHi:
+            'Jennifer Hornsby के communicative reciprocity मॉडल पर टिकते हुए Dotson epistemic violence को एक ऐसी स्थायी और नुकसानदेह अनजानगी (reliable, pernicious ignorance) के रूप में परिभाषित करती हैं जो श्रोता की linguistic uptake देने की क्षमता को बिगाड़ती है। वे साफ फर्क करती हैं कि testimonial quieting में वक्ता को नियंत्रणकारी छवियों (controlling images) के कारण भरोसेमंद knower नहीं माना जाता, जबकि testimonial smothering में श्रोता की स्थित अनजानगी देखकर वक्ता खुद अपने जोखिम भरे बयान को काटने पर मजबूर होता है।',
         },
         {
           citation: 'bell hooks (1989) — ’Choosing the Margin as a Space for Radical Openness’',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Most people think ’the margins’ only means being pushed to the edge and left out. bell hooks draws a vital line between having marginality forced on you by poverty or racism versus choosing the margin as a creative lookout post. From the edge, you can see both how the center works and imagine fairer worlds, speaking in a ’counter-language’ that refuses erasure.',
           deepInsight:
             'Writing from Black feminist standpoint epistemology, hooks refuses both bourgeois assimilation into the hegemonic center and voyeuristic romanticization of victimhood. She theorizes the margin as a site of radical openness and political agency—where subjugated memory and insurgent ’counter-language’ foster critical perspective inaccessible from dominant social locations.',
+          simpleTakeawayHi:
+            'ज्यादातर लोग मानते हैं कि ’margins’ पर होने का मतलब सिर्फ धकेलकर बाहर कर दिया जाना है। bell hooks गरीबी या नस्लवाद से थोपी गई लाचारी और एक रचनात्मक मोर्चे के रूप में चुने गए margin के बीच बड़ा फर्क बताती हैं। किनारे पर खड़े रहकर आप देख सकते हैं कि सत्ता का केंद्र कैसे काम करता है और एक ज़्यादा न्यायपूर्ण दुनिया की कल्पना करते हुए ऐसी ’counter-language’ बोल सकते हैं जो खुद को मिटने नहीं देती।',
+          deepInsightHi:
+            'Black feminist standpoint epistemology से लिखते हुए hooks दोनों खतरों को ठुकराती हैं — न तो सत्ता के केंद्र में पूंजीवादी घुलना-मिलना स्वीकार है, न ही पीड़ा का तमाशबीन महिमामंडन। वे margin को radical openness और राजनीतिक कर्तृत्व की ऐसी जगह मानती हैं जहाँ दबी हुई यादें और विद्रोही ’counter-language’ वह तीखी आलोचनात्मक दृष्टि पैदा करते हैं जो केंद्र के भीतर बैठे लोगों को कभी नहीं मिल सकती।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Epistemic Violence, Communicative Reciprocity & Pernicious Ignorance (Dotson 2011)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'अपने 2011 के लेख में Kristie Dotson, Jennifer Hornsby और Gayatri Spivak के विचारों को जोड़ते हुए बताती हैं कि बातचीत बास्केटबॉल का पास फेंकने जैसी है: पास तभी पूरा होता है जब सामने वाला खिलाड़ी घूमकर गेंद पकड़े (reciprocity)। जब कोई श्रोता अपने गहरे पूर्वाग्रह की वजह से वक्ता की बात को समझने या महत्व देने से इनकार कर दे, तो वहाँ Epistemic Violence होता है।',
+          simpleDeepHi:
+            'Dotson इसे तीन चरणों में साफ रखती हैं: पहला, बोलना श्रोता के सहयोग पर निर्भर है (Hornsby की communicative reciprocity); दूसरा, अनजानगी तब ’pernicious ignorance’ बनती है जब वह स्थायी हो (reliable ignorance) और किसी समूह को नुकसान पहुँचाए; और तीसरा, इसी pernicious ignorance के चलते श्रोता द्वारा linguistic uptake न देना ही Epistemic Violence बन जाता है।',
           layer1_whatIsIt:
             'In *"Tracking epistemic violence, tracking practices of silencing"* (*Hypatia*, 2011), Black feminist philosopher **Kristie Dotson** draws on **Jennifer Hornsby** (`communicative reciprocity`) and **Gayatri Spivak** (`subaltern silencing`) to define **epistemic violence** in testimony: it occurs when an audience **refuses, intentionally or unintentionally, to communicatively reciprocate a linguistic exchange** owing to **pernicious ignorance**, thereby injuring a marginalized speaker’s capacity as a knower.',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Testimonial Quieting vs. Testimonial Smothering (Dotson 2011)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Dotson (2011) चुप कराए जाने के दो अलग रूप दिखाती हैं। पहले मामले में मान लीजिए एक अश्वेत महिला विद्वान दमदार तर्क रखती है, लेकिन पैनल उसे ’गुस्सैल’ या ’निजी किस्सा’ कहकर टाल देता है — यह Testimonial Quieting है, क्योंकि उन्होंने उसकी बात को ज्ञान माना ही नहीं। दूसरे मामले में अगर कोई महिला यह सोचकर अपना जटिल दर्द कहती ही नहीं कि सुनने वाले गलत मतलब निकालेंगे, तो यह Testimonial Smothering है।',
+          simpleDeepHi:
+            'स्ट्रक्चर के स्तर पर Testimonial Quieting श्रोता की नाकामी है जो Patricia Hill Collins की बताई ’controlling images’ (जैसे mammy, matriarch आदि) के कारण वक्ता को knower का दर्जा नहीं देती। इसके उलट Testimonial Smothering में वक्ता खुद अपनी बात दबा लेता है, जिसके तीन संकेत होते हैं: बात का जोखिम भरा होना, श्रोता में समझने की अयोग्यता दिखना, और श्रोता की pernicious ignorance।',
           layer1_whatIsIt:
             'Dotson (2011) identifies **two distinct practices of silencing** produced by pernicious ignorance: **(1) Testimonial Quieting** occurs when an audience fails to recognize the speaker as a credible knower at all (`active epistemic devaluation`); **(2) Testimonial Smothering** occurs when the **speaker herself truncates (`cuts down/silences`) her own testimony** because she accurately senses the audience lacks competence and that full speech carries grave social risk.',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Margin as Space for Radical Openness & Counter-Language (bell hooks 1989)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'bell hooks अपने प्रसिद्ध 1989 के निबंध ’Choosing the margin as a space for radical openness’ में किनारे (margin) की परिभाषा ही बदल देती हैं। बचपन में वे देखती थीं कि रेल की पटरी के पार रहने वाले अश्वेत मजदूर शहर के गोरे घरों में काम करने जाते थे — जिससे उन्हें ’दोनों दुनिया’ देखने की डबल नज़र मिली; इसलिए hooks कहती हैं कि लादी गई गरीबी को खत्म करना है, पर किनारे की इस पैनी नज़र को प्रतिरोध की ताकत बनाकर बचाए रखना है।',
+          simpleDeepHi:
+            'hooks के चार मुख्य बिंदु हैं: भाषा संघर्ष की जगह है (Adrienne Rich को याद करते हुए वे अंग्रेजी को छोड़ती नहीं बल्कि उसे बदलकर counter-language बनाती हैं); थोपी गई लाचारी और चुने गए radical margin में फर्क है; और वे केंद्र के उस दिखावटी न्योते से आगाह करती हैं जो कहता है — ’मुझे अपना दर्द बताओ ताकि मैं उसे अपनी किताब में अपनी तरह लिख सकूँ’।',
           layer1_whatIsIt:
             'In her seminal essay *"Choosing the margin as a space for radical openness"* (*Framework* 39, 1989), **bell hooks** transforms how philosophy views **marginality**: instead of seeing the margin *solely* as a site of passive deprivation imposed from above, hooks distinguishes between **marginality imposed by oppressive structures** and **marginality deliberately *chosen* as a dynamic site of epistemic resistance, counter-language, and creative vision**.',
           layer2_whyItMattersAndAnalogy:
@@ -217,6 +241,8 @@ const suite: CourseStudySuite = {
         'Explores moral and feminist critiques of treating human beings as things alongside caste-gender critiques of Indian modernity through **Martha C. Nussbaum (1995)** (*"Objectification"*, *Philosophy & Public Affairs* 24(4): 249–291) and **Susie Tharu & Tejaswini Niranjana (1996)** (*"Problems for a contemporary theory of gender"*, *Subaltern Studies* 9: 232–260).',
       simpleIntro:
         'People often say ads or laws ’objectify’ women—treating a living human being like a coffee mug, a statue, or a tool. Yet wait: is leaning your head on a sleeping partner’s chest like a pillow ’objectification,’ or is that completely harmless and loving? Martha Nussbaum breaks the messy word objectification into seven clear features so we can tell cruel domination apart from healthy closeness. Then Susie Tharu and Tejaswini Niranjana shift our gaze to 1990s India, asking what happens when mainstream feminist campaigns celebrate ’womanhood’ while accidentally sidelining caste struggles or letting conservative politics hijack women’s slogans.',
+      simpleIntroHi:
+        'अक्सर कहा जाता है कि विज्ञापन या कानून महिलाओं को ’objectify’ करते हैं — यानी एक जीते-जागते इंसान को कॉफी मग, मूर्ति या औज़ार जैसा समझते हैं। पर जरा ठहरिए: क्या सोते हुए साथी के पेट पर तकिए की तरह सिर रखकर किताब पढ़ना भी गलत ’objectification’ है, या वह बिल्कुल प्यारा और नुकसानरहित है? Martha Nussbaum इस उलझे हुए शब्द को सात साफ हिस्सों में बांटती हैं ताकि हम क्रूर दबदबे और स्वस्थ नज़दीकी के बीच फर्क कर सकें। फिर Susie Tharu और Tejaswini Niranjana हमें 1990 के दशक के भारत में ले जाती हैं, पूछते हुए कि जब मुख्यधारा का नारीवाद सवर्ण अनुभव को ’सभी भारतीय महिलाओं’ की आवाज़ मान लेता है, तो जाति के संघर्ष कैसे पीछे छूट जाते हैं।',
       readingGuides: [
         {
           citation: 'Martha C. Nussbaum (1995) — ’Objectification’ (Philosophy & Public Affairs)',
@@ -224,6 +250,10 @@ const suite: CourseStudySuite = {
             'Nussbaum unpacks what it actually means to treat a person like a thing by listing seven clues—such as treating them merely as a tool, denying their choices, or assuming they can be owned or swapped. Using novels by D. H. Lawrence and James Joyce, she shows context matters hugely: consensual passion among equals is totally different from one-sided control erasing another’s voice.',
           deepInsight:
             'Nussbaum disaggregates objectification into a cluster of seven distinct notions—instrumentality, denial of autonomy, inertness, fungibility, violability, ownership, and denial of subjectivity. Putting Kant and Catharine MacKinnon in dialogue with literary modernism, she argues that instrumentality and denial of autonomy are uniquely corrupting, whereas limited objectification inside mutual respect can be benign or even humanizing.',
+          simpleTakeawayHi:
+            'Nussbaum बताती हैं कि किसी इंसान को चीज़ की तरह बरतने के सात अलग संकेत होते हैं — जैसे उसे सिर्फ औज़ार मानना, उसकी मर्ज़ी न पूछना, या उसे अपनी संपत्ति या अदला-बदली लायक समझना। D. H. Lawrence और James Joyce के उपन्यासों से वे दिखाती हैं कि संदर्भ बहुत मायने रखता है: बराबरी और सहमति वाला प्यार एकतरफा नियंत्रण से बिल्कुल अलग है जो सामने वाले की आवाज़ मिटा दे।',
+          deepInsightHi:
+            'Nussbaum objectification को सात अलग concepts के एक cluster में बांटती हैं — instrumentality, denial of autonomy, inertness, fungibility, violability, ownership और denial of subjectivity। Kant और Catharine MacKinnon को साहित्यिक आधुनिकतावाद से भिड़ाते हुए वे तर्क देती हैं कि instrumentality और स्वायत्तता का हनन सबसे ज़्यादा भ्रष्ट करने वाले तत्व हैं, जबकि आपसी सम्मान के भीतर सीमित objectification नुकसानरहित या मानवीय भी हो सकता है।',
         },
         {
           citation: 'Susie Tharu & Tejaswini Niranjana (1996) — ’Problems for a Contemporary Theory of Gender’',
@@ -231,6 +261,10 @@ const suite: CourseStudySuite = {
             'In 1990s India, anti-caste protests, market liberalization, and Hindu nationalism collided in surprising ways around women’s images. Tharu and Niranjana point out a trap: when feminism speaks as if upper-caste, middle-class women represent all Indian women (’metonymic feminism’), it hides caste privilege—and even allows right-wing movements to enlist ’empowered women’ against minorities.',
           deepInsight:
             'Analyzing crises around Mandal, Chunduru, and the anti-arrack movement, Tharu and Niranjana critique Indian feminism’s ’metonymic’ universalization of the unmarked upper-caste subject. They demonstrate how the liberal autonomous ’citizen-woman’ can be co-opted by Hindutva and neoliberalism, calling for an intersectional theory of gender constitutively shaped by caste, class, and state power.',
+          simpleTakeawayHi:
+            '1990 के दशक के भारत में जाति-विरोधी आंदोलनों, आर्थिक उदारीकरण और हिंदुत्व राजनीति ने महिलाओं की छवियों को हैरान करने वाले तरीकों से आपस में गूंथ दिया। Tharu और Niranjana एक बड़े जाल की तरफ इशारा करती हैं: जब नारीवाद सवर्ण, मध्यवर्गीय महिलाओं को ही ’सारी भारतीय महिलाओं’ का प्रतिनिधि (’metonymic feminism’) मान लेता है, तो वह जातिगत विशेषाधिकार को छिपा देता है — और दक्षिणपंथी आंदोलनों को भी ’सशक्त महिला’ का नारा अल्पसंख्यकों के खिलाफ इस्तेमाल करने का मौका दे देता है।',
+          deepInsightHi:
+            'Mandal, Chunduru और शराब-विरोधी (anti-arrack) आंदोलनों के संकटों का विश्लेषण करते हुए Tharu और Niranjana भारतीय नारीवाद द्वारा अनकहे रूप से सवर्ण विषय को सार्वभौम मानने (’metonymic’ universalization) की आलोचना करती हैं। वे दिखाती हैं कि कैसे उदारवादी स्वायत्त ’citizen-woman’ की छवि को Hindutva और neoliberalism अपने पक्ष में मोड़ सकते हैं, इसलिए जाति, वर्ग और राज्यसत्ता से गूंथी एक intersectional gender theory की ज़रूरत है।',
         },
       ],
       concepts: [
@@ -238,6 +272,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Nussbaum’s Seven Features of Objectification (Nussbaum 1995)',
           tier: 'Basic',
+          simpleBasicsHi:
+            '1995 के अपने मशहूर लेख ’Objectification’ में Martha C. Nussbaum ’तुम मुझे एक चीज़ समझते हो’ जैसे अस्पष्ट आरोप को सात साफ हिस्सों में तोड़ती हैं। पहले Catharine MacKinnon और Andrea Dworkin हर तरह की यौन वस्तुकरण को एक ही काले टोकने में डाल देती थीं और Kant शादी के बाहर हर कामना को गरिमा के खिलाफ मानते थे; लेकिन Nussbaum दिखाती हैं कि objectification एक अकेला पाप नहीं बल्कि कई लक्षणों का गुच्छा (cluster concept) है।',
+          simpleDeepHi:
+            'Nussbaum (1995, p. 257) के सात ठीक तत्व हैं: Instrumentality (औज़ार समझना — नैतिक रूप से सबसे गंभीर), Denial of Autonomy (खुद निर्णय लेने से रोकना), Inertness (बेजान/निष्क्रिय मानना), Fungibility (किसी और से आसानी से बदल देने लायक समझना), Violability (तोड़ने-फोड़ने लायक मानना), Ownership (मालिकाना हक जताना), और Denial of Subjectivity (उसके अनुभवों और भावनाओं को न गिनना)।',
           layer1_whatIsIt:
             'In her landmark article *"Objectification"* (*Philosophy & Public Affairs*, 1995), **Martha C. Nussbaum** dissects the vague feminist charge *"you are treating me like an object"* into **seven conceptually distinct ways a human being can be treated as a thing**—showing that "objectification" is a **cluster concept**, not a single uniform moral sin.',
           layer2_whyItMattersAndAnalogy:
@@ -255,6 +293,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Benign vs. Pernicious Objectification: Lawrence, Joyce, Kant & MacKinnon (Nussbaum 1995)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'साहित्य और रोज़मर्रा के छह उदाहरणों के ज़रिए Nussbaum Kant और MacKinnon दोनों से असहमत होते हुए दिखाती हैं कि हर तरह का objectification बुरा नहीं होता। जैसे वे खुद एक मज़ेदार उदाहरण देती हैं: पढ़ते वक्त अपने सोते हुए पार्टनर के पेट को आराम से तकिये की तरह इस्तेमाल करना — तकनीकी तौर पर आप शरीर के हिस्से को एक मुलायम चीज़ (instrumentally) की तरह बरत रहे हैं, लेकिन आपसी प्यार और बराबरी में इसमें कुछ भी अपमानजनक नहीं है।',
+          simpleDeepHi:
+            'Nussbaum (pp. 252–290) साहित्य की तुलना से नुकसानदेह और सौम्य रूपों को अलग करती हैं: Alan Hollinghurst के उपन्यास में शरीरों की नस्लीय अदला-बदली (fungibility) अपमानजनक है, और Henry James के ’The Golden Bowl’ में मालिकाना हक व स्वायत्तता की कमी (non-fungible होने के बावजूद) अत्याचार बन जाती है; जबकि D. H. Lawrence के ’Lady Chatterley’s Lover’ में बराबरी और भरोसे के साथ समर्पण benign objectification बन जाता है।',
           layer1_whatIsIt:
             'Applying her seven-feature framework directly to **six literary and theoretical test cases**, Nussbaum argues—against both **Immanuel Kant** (`sex inherently degrades personhood unless fenced inside lifelong mutual legal possession`) and **Catharine MacKinnon / Andrea Dworkin** (`objectification is inherently oppressive under patriarchy`)—that **sexual objectification can actually be morally benign, joyful, and equality-affirming** inside a broader context of mutual respect and shared humanity.',
           layer2_whyItMattersAndAnalogy:
@@ -272,6 +314,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Caste, Metonymic Feminism & Indian Gender Politics (Tharu & Niranjana 1996)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Subaltern Studies IX (1996) में Susie Tharu और Tejaswini Niranjana दिखाती हैं कि भारत में ’भारतीय महिला’ को एक जैसा मान लेना कितनी बड़ी भूल है। 1990 के anti-Mandal विरोध में सवर्ण कॉलेज छात्राएं ’हमें बेरोज़गार पति नहीं चाहिए!’ जैसे पोस्टर लेकर सड़कों पर उतरीं — वे बाहर से तो अधिकार मांगती महिला नागरिकों जैसी दिख रही थीं, पर असल में वे अपनी जातिगत सुविधा बचाने के लिए OBC आरक्षण का विरोध कर रही थीं।',
+          simpleDeepHi:
+            'Tharu और Niranjana चार ठोस घटनाओं — Anti-Mandal प्रदर्शन, Chunduru दलित नरसंहार, जनसंख्या-नियंत्रण के लिए महिलाओं पर Quinacrine के प्रयोग, और Hindutva संगठनों में महिलाओं की उग्र भागीदारी — से साबित करती हैं कि मुख्यधारा के नारीवाद की अनकही सवर्ण हिंदू ’metonymy’ अब टूट चुकी है। इसलिए जेंडर को जाति, वर्ग, सांप्रदायिकता और राज्य के साथ मिलाकर ही समझा जा सकता है।',
           layer1_whatIsIt:
             'In *"Problems for a contemporary theory of gender"* (*Subaltern Studies IX*, 1996), Indian cultural theorists **Susie Tharu and Tejaswini Niranjana** challenge naive universalized feminism in India: analyzing landmark late-20th-century crises (`anti-Mandal protests, the Chunduru Dalit atrocity, anti-population Quinacrine campaigns, and Hindutva’s militant women`), they argue that **"woman"** in India never exists outside **caste, class, and communal power**, exposing how the supposedly neutral "modern secular feminist" quietly encoded an **upper-caste, middle-class Hindu subject (`metonymic substitution`)**!',
           layer2_whyItMattersAndAnalogy:
@@ -372,6 +418,8 @@ const suite: CourseStudySuite = {
         'Questions rigid normative categories and tokenized accounts of "difference" through **Stevi Jackson (2006)** (*"Gender, sexuality and heterosexuality: The complexity (and limits) of heteronormativity"*, *Feminist Theory* 7(1): 105–121) and **Trinh T. Minh-ha (2003)** (*"Difference: A special third world women issue"*, in Amelia Jones *The Feminism and Visual Culture Reader*).',
       simpleIntro:
         'When society assumes that being a ’real woman’ automatically means desiring men and marrying into a nuclear household, two very different things—gender and sexuality—get tangled into one rigid package. Sociologist Stevi Jackson carefully separates gender, sexuality, and heteronormativity (the cultural habit of treating straight marriage as the only normal path), showing how institutions, everyday talk, and inner feelings keep that norm running. Then filmmaker-theorist Trinh T. Minh-ha warns against a subtler trap in multicultural spaces: inviting women from the Global South to speak only if they perform ’authentic, exotic difference’ on cue.',
+      simpleIntroHi:
+        'जब समाज मान लेता है कि ’असली औरत’ होने का मतलब अपने आप पुरुषों को चाहना और एक पारंपरिक परिवार बसाना है, तो दो बिल्कुल अलग बातें — gender और sexuality — एक ही सख्त पैकेट में उलझ जाती हैं। समाजशास्त्री Stevi Jackson बड़ी बारीकी से gender, sexuality और heteronormativity (सीधी शादी को ही एकमात्र सामान्य रास्ता मानने की आदत) को अलग करती हैं, और दिखाती हैं कि संस्थाएं, रोज़ की बातचीत और भीतरी भावनाएं इस नियम को कैसे चलाती हैं। फिर फिल्मकार-सिद्धांतकार Trinh T. Minh-ha एक छिपे हुए जाल से सावधान करती हैं: ग्लोबल साउथ की महिलाओं को मंच पर बुलाकर उनसे सिर्फ तयशुदा ’असली और अनोखी संस्कृति’ दिखाने की उम्मीद रखना।',
       readingGuides: [
         {
           citation: 'Stevi Jackson (2006) — ’Gender, Sexuality and Heterosexuality’ (Feminist Theory)',
@@ -379,6 +427,10 @@ const suite: CourseStudySuite = {
             'Jackson argues we shouldn’t treat ’gender’ and ’sexuality’ as identical, yet they constantly feed each other—especially through heterosexuality, which isn’t just private romance but an institution shaping laws, housework, and status. Looking at four layers—big institutions, shared meanings, daily conversations, and personal feelings—she reveals how ’normalcy’ gets policed without reducing everyone’s life to one script.',
           deepInsight:
             'Advancing materialist feminism against overly textual queer theory, Jackson insists on the analytical distinction between gender (hierarchical social division) and sexuality (erotic desire and practice). She maps heteronormativity across four intersecting dimensions of social reality—structural, cultural/discursive, everyday interactional, and intrapsychic—explaining how heterosexuality regulates both non-normative sexualities and ordinary gendered hierarchy.',
+          simpleTakeawayHi:
+            'Jackson कहती हैं कि हमें ’gender’ और ’sexuality’ को एक ही मानने की गलती नहीं करनी चाहिए, फिर भी ये दोनों लगातार एक-दूसरे को प्रभावित करते हैं — खासकर heterosexuality के ज़रिए, जो सिर्फ निजी रोमांस नहीं बल्कि कानून, घर के काम और समाज में हैसियत तय करने वाली एक बड़ी व्यवस्था है। चार स्तरों — बड़ी संस्थाओं, साझा अर्थों, रोज़ की बातचीत और निजी भावनाओं — को देखकर वे बताती हैं कि हर किसी की ज़िंदगी को एक जैसा माने बिना ’सामान्य’ होने के दबाव को कैसे समझा जाए।',
+          deepInsightHi:
+            'अति-पाठ्य केंद्रित (overly textual) queer theory के मुकाबले materialist feminism को आगे बढ़ाते हुए, Jackson gender (श्रेणीबद्ध सामाजिक विभाजन) और sexuality (कामुक इच्छा और आचरण) के बीच विश्लेषणात्मक अंतर पर ज़ोर देती हैं। वे heteronormativity को सामाजिक यथार्थ के चार आपस में जुड़े आयामों — structural, cultural/discursive, everyday interactional और intrapsychic — पर रखकर दिखाती हैं कि कैसे यह व्यवस्था गैर-मानक कामुकता के साथ-साथ सामान्य जेंडर असमानता को भी नियंत्रित करती है।',
         },
         {
           citation: 'Trinh T. Minh-ha (2003) — ’Difference: A Special Third World Women Issue’',
@@ -386,6 +438,10 @@ const suite: CourseStudySuite = {
             'Imagine being invited to a panel just to wear a traditional label and tell predictable stories about ’your culture,’ while the host keeps the power to judge what counts as ’real.’ Trinh T. Minh-ha exposes this ’planned authenticity’ trap: celebrating ’difference’ on the surface can still lock marginalized women into rigid boxes instead of letting them speak on their own complex terms.',
           deepInsight:
             'Trinh deconstructs First World academic and feminist tokenism, exposing how ’special issues’ and anthropology-style demands for ’authentic native voice’ reproduce colonial binaries of Self versus Other. Refusing essentialist identity traps, she conceptualizes difference as an internal, shifting, non-oppositional relation that unsettles fixed boundaries of race, nation, and gender.',
+          simpleTakeawayHi:
+            'सोचिए आपको किसी मंच पर सिर्फ इसलिए बुलाया जाए कि आप पारंपरिक कपड़े पहनें और ’अपनी संस्कृति’ की तयशुदा कहानियाँ सुनाएं, जबकि मेज़बान यह तय करे कि क्या ’असली’ माना जाएगा। Trinh T. Minh-ha इस ’planned authenticity’ के जाल को बेनकाब करती हैं: ऊपर से ’difference’ का जश्न मनाते हुए भी हाशिये की महिलाओं को सख्त खानों में बंद किया जा सकता है, बजाय इसके कि वे अपनी जटिल शर्तों पर बोल सकें।',
+          deepInsightHi:
+            'Trinh पश्चिमी अकादमिक और नारीवादी tokenism को तोड़ते हुए दिखाती हैं कि ’special issues’ और ’असली देशी आवाज़’ की नृवैज्ञानिक मांग दरअसल Self बनाम Other के colonial द्वैत को ही दोहराती हैं। पहचान को पत्थर की लकीर मानने से इनकार करते हुए वे difference को एक भीतरी, गतिशील और गैर-विरोधी संबंध के रूप में रखती हैं जो नस्ल, राष्ट्र और जेंडर की बंधी सीमाओं को हिला देता है।',
         },
       ],
       concepts: [
@@ -393,6 +449,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Gender, Sexuality & Heterosexuality: The Analytical Split (Stevi Jackson 2006)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'अपनी 2006 की स्टडी में ब्रिटिश समाजशास्त्री Stevi Jackson चेतावनी देती हैं कि तीन अलग चीज़ों को आपस में मिलाना बंद करें: Gender (महिला और पुरुष के बीच ऊँच-नीच वाला सामाजिक बंटवारा), Sexuality (यौन इच्छाएं और पहचान), और Heterosexuality। अगर कोई heterosexuality को सिर्फ बेडरूम की निजी चाहत समझता है, तो वह 90% तस्वीर चूक जाता है — क्योंकि टैक्स नियम, शादी, विरासत और घर के मुफ्त काम का बोझ भी इसी व्यवस्था से चलते हैं।',
+          simpleDeepHi:
+            'Christine Delphy के materialist feminism से जुड़ते हुए Jackson स्पष्ट करती हैं कि gender कोई प्राकृतिक ’sex’ पर चढ़ा सांस्कृतिक रंग नहीं बल्कि सत्ता का सामाजिक विभाजन है। इसके अलावा heteronormativity सिर्फ समलैंगिक लोगों को ही नहीं सताती, बल्कि यह उन विषमलैंगिक (heterosexual) महिलाओं को भी अनुशासित करती है जो पारंपरिक पत्नी या माँ की भूमिका से बाहर जाती हैं।',
           layer1_whatIsIt:
             'In *"Gender, sexuality and heterosexuality"* (*Feminist Theory*, 2006), British sociologist **Stevi Jackson** warns feminist and queer theorists against collapsing three analytically distinct phenomena together: **(1) Gender** (`the hierarchical social division separating women and men`), **(2) Sexuality** (`erotic desires, practices, and identities`), and **(3) Heterosexuality** (`an institutionalized social arrangement + everyday cultural norm far wider than mere sexual acts!`).',
           layer2_whyItMattersAndAnalogy:
@@ -410,6 +470,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Four Intersecting Dimensions of Social Reality & Limits of Heteronormativity (Jackson 2006)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Jackson (2006) बताती हैं कि ’heteronormativity’ को सिर्फ किताबों या विज्ञापनों की भाषा तक सीमित नहीं रखना चाहिए; यह चार जुड़ाव वाली परतों पर काम करती है। जैसे किसी शादी की रस्म को समझने के लिए सिर्फ फैशन मैगज़ीन पढ़ना काफी नहीं, बल्कि यह भी देखना होगा कि संपत्ति के कानून क्या हैं, बच्चों की देखभाल का बोझ किस पर है, और खेल के मैदान में बच्चे उन भूमिकाओं की नकल कैसे करते हैं।',
+          simpleDeepHi:
+            'Jackson के चार सटीक आयाम (pp. 108–112) हैं: (1) Structural (कानून, श्रम बाज़ार, और नातेदारी व्यवस्था), (2) Meaning/Discursive (भाषा और सांस्कृतिक प्रतीक), (3) Everyday Interaction (रोज़मर्रा के व्यवहार में जेंडर निभाना यानी ’doing gender’), और (4) Subjectivity (हमारी भीतरी सोच और स्व-पहचान)। इन्हीं चारों को जोड़ने से queer theory की अति-शाब्दिक सीमाएं दूर होती हैं।',
           layer1_whatIsIt:
             'To rescue `"heteronormativity"` from flattening into pure literary discourse (`mere norms/texts without economics or state law`), **Stevi Jackson (2006)** specifies **four interconnected analytical dimensions** across which gender and heterosexuality constantly reproduce themselves—revealing both the *complexity* and the *conceptual limits* of queer-theory "heteronormativity."',
           layer2_whyItMattersAndAnalogy:
@@ -427,6 +491,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Deconstructing "Difference" & Planned Authenticity (Trinh T. Minh-ha 2003)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Trinh T. Minh-ha (2003 / 1989) पश्चिमी अकादमिक जगत की मीठी ’multicultural inclusion’ के अंदर छिपे colonial जाल को खोलती हैं। मान लीजिए कोई बड़ा पश्चिमी सम्मेलन ’स्वदेशी चिंतन पर विशेष सत्र’ रखता है, और वहां कोई भारतीय या अश्वेत विद्वान अपने गांव के रीति-रिवाज सुनाने के बजाय कठिन तर्कशास्त्र या यूरोपीय सिद्धांत की आलोचना करने लगे, तो आयोजक निराश हो जाते हैं — इसे ही वे ’Planned Authenticity’ कहती हैं।',
+          simpleDeepHi:
+            'Trinh की तीन मुख्य आलोचनाएं हैं: पहला, ’Special Issues’ हाशिये की महिलाओं को मुख्य बहस से अलग एक कोने में सजाकर बहुसंख्यक वर्ग को अपनी उदारता का झूठा संतोष देते हैं; दूसरा, उनसे हमेशा ’असली देशी’ बने रहने की मांग की जाती है; और तीसरा, हमें ’हम बनाम अनोखा दूसरा’ वाले बंटवारे (apartheid difference) को छोड़कर अपने भीतर मौजूद बहुस्तरीय भिन्नता (difference within) को अपनाना चाहिए।',
           layer1_whatIsIt:
             'In her razor-sharp essay *"Difference: A special third world women issue"* (excerpted in *The Feminism and Visual Culture Reader*, 2003, originally *Woman, Native, Other* 1989), Vietnamese-American filmmaker and theorist **Trinh T. Minh-ha** exposes the hidden colonial trap inside Western academia’s polite "multicultural inclusion": inviting Third World women into **"special issues"** under the banner of **"difference"** frequently freezes them as exotic specimens under a neo-colonial gaze (**"planned authenticity"**).',
           layer2_whyItMattersAndAnalogy:
@@ -527,6 +595,8 @@ const suite: CourseStudySuite = {
         'Unpacks the philosophical neglect of disabled women in India alongside the conceptual foundations of ecological feminism via **Anita Ghai (2002)** (*"Disabled women: An excluded agenda of Indian feminism"*, *Hypatia* 17(3): 49–66) and **Rosemarie Tong (1997)** (*"Eco-feminism"* in *Feminist Thought*).',
       simpleIntro:
         'What happens when a movement fighting for women’s rights forgets to build ramps—literally or figuratively—for disabled women, or forgets how the destruction of forests and rivers hits marginalized communities hardest? This final unit brings bodies and the living earth back into philosophy. First, Anita Ghai shows why Indian feminism has too often ignored disabled women—viewing disability as personal tragedy rather than a social barrier—and why disability challenges feminist assumptions about ’independent’ bodies. Then Rosemarie Tong surveys ecofeminism, exploring how the same ’logic of domination’ justifies exploiting both women and nature.',
+      simpleIntroHi:
+        'क्या होता है जब महिलाओं के अधिकारों के लिए लड़ने वाला आंदोलन दिव्यांग महिलाओं के लिए — सचमुच या वैचारिक रूप से — रैंप बनाना भूल जाता है, या यह भूल जाता है कि जंगलों और नदियों की तबाही का सबसे गहरा असर हाशिये के समुदायों पर पड़ता है? यह आखिरी unit शरीर और जीती-जागती धरती को दर्शन के केंद्र में वापस लाता है। पहले, Anita Ghai दिखाती हैं कि भारतीय नारीवाद ने दिव्यांग महिलाओं को अक्सर नजरअंदाज किया है — उनकी स्थिति को सामाजिक बाधा के बजाय निजी त्रासदी या कर्मफल मानकर — और यह कि दिव्यांगता ’स्वतंत्र’ शरीर की धारणाओं को चुनौती देती है। फिर Rosemarie Tong ecofeminism का परिचय देती हैं, जहाँ ’logic of domination’ महिलाओं और प्रकृति दोनों के शोषण को एक साथ सही ठहराता है।',
       readingGuides: [
         {
           citation: 'Anita Ghai (2002) — ’Disabled Women: An Excluded Agenda of Indian Feminism’ (Hypatia)',
@@ -534,6 +604,10 @@ const suite: CourseStudySuite = {
             'Look at how Indian culture often treats a disabled daughter—either as bad karma to pity or hide away, while even progressive feminist spaces focus mainly on able-bodied concerns like campus safety or careers. Ghai argues disability is created not just by physical impairment, but by inaccessible streets, stigma, and exclusion, challenging feminists to rethink beauty, caregiving, and interdependence.',
           deepInsight:
             'Ghai critiques Indian feminism’s theoretical blindness to disability, contrasting the medical/charity model (amplified by fatalistic readings of karma) with a sociopolitical model attuned to caste, poverty, and patriarchy. She shows how disabled women disrupt Western liberal ideals of bodily autonomy and feminist anxieties around caregiving, demanding an embodied politics of interdependence.',
+          simpleTakeawayHi:
+            'देखिए कि भारतीय समाज में अक्सर एक दिव्यांग बेटी को या तो पिछले जन्म का खराब कर्म मानकर दया की जाती है या छिपाया जाता है, जबकि प्रगतिशील नारीवादी मंच भी मुख्य रूप से सक्षम शरीर वाली महिलाओं के करियर और सुरक्षा पर ध्यान देते हैं। Ghai तर्क देती हैं कि दिव्यांगता सिर्फ शारीरिक कमी से नहीं, बल्कि बिना रैंप वाली सड़कों, सामाजिक कलंक और बहिष्कार से बनती है — जो नारीवादियों को सुंदरता, देखभाल और परस्पर निर्भरता पर फिर सोचने को मजबूर करती है।',
+          deepInsightHi:
+            'Ghai भारतीय नारीवाद में दिव्यांगता के प्रति सैद्धांतिक अनदेखी की आलोचना करती हैं, और कर्म की नियतिवादी व्याख्या से मज़बूत हुए medical/charity मॉडल के मुकाबले जाति, गरीबी और पितृसत्ता से जुड़े एक सामाजिक-राजनीतिक मॉडल को रखती हैं। वे दिखाती हैं कि कैसे दिव्यांग महिलाएं पश्चिमी उदारवादी bodily autonomy और देखभाल से जुड़ी नारीवादी चिंताओं को तोड़कर परस्पर निर्भरता (interdependence) की एक देह-आधारित राजनीति की मांग करती हैं।',
         },
         {
           citation: 'Rosemarie Tong (1997) — ’Eco-feminism’ (in Feminist Thought, 4th Ed.)',
@@ -541,6 +615,10 @@ const suite: CourseStudySuite = {
             'Why do cultures talk about ’mother nature,’ ’virgin forests,’ and ’taming wild land’ in the exact same breath as controlling women? Tong walks through Karen Warren’s ’logic of domination’—the habit of turning differences (’mind vs. body,’ ’human vs. nature,’ ’man vs. woman’) into excuses for bossing the ’lower’ side around. She also compares spiritual ecofeminisms with materialist approaches focused on environmental justice.',
           deepInsight:
             'Tong maps conceptual and activist bridges between feminism and ecology, centering Karen Warren’s critique of oppressive conceptual frameworks built on value-hierarchical dualisms and the logic of domination. She evaluates the internal split between cultural/spiritual ecofeminism (risking biological essentialism equating women with nature) and social/materialist ecofeminism (analyzing gendered labor, ecology, and political economy).',
+          simpleTakeawayHi:
+            'आखिर संस्कृतियां ’धरती मां’, ’अछूते जंगल’ और ’जंगली ज़मीन को काबू करने’ जैसी बातें ठीक उसी लहजे में क्यों करती हैं जैसे महिलाओं पर काबू पाने की? Tong Karen Warren के ’logic of domination’ को समझाती हैं — यानी ’मन बनाम शरीर’, ’इंसान बनाम प्रकृति’, ’पुरुष बनाम महिला’ जैसे फर्क को एक को ऊंचा और दूसरे को नीचा मानकर हुकुम चलाने का बहाना बना लेना। वे आध्यात्मिक ecofeminism और पर्यावरणीय न्याय पर टिके भौतिकवादी दृष्टिकोण की तुलना भी करती हैं।',
+          deepInsightHi:
+            'Tong नारीवाद और पारिस्थितिकी के बीच वैचारिक व आंदोलनात्मक सेतुओं का मानचित्र बनाती हैं, जिसमें Karen Warren द्वारा value-hierarchical dualisms और logic of domination पर आधारित दमनकारी ढांचे की आलोचना मुख्य है। वे cultural/spiritual ecofeminism (जिसमें महिलाओं को जैविक रूप से प्रकृति के करीब मानने के essentialism का खतरा है) और social/materialist ecofeminism (जो जेंडर श्रम, पर्यावरण और राजनीतिक अर्थव्यवस्था का विश्लेषण करता है) के बीच की दरार का भी मूल्यांकन करती हैं।',
         },
       ],
       concepts: [
@@ -548,6 +626,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Disabled Women: An Excluded Agenda of Indian Feminism (Anita Ghai 2002)',
           tier: 'Basic',
+          simpleBasicsHi:
+            '2002 के अपने लेख में भारतीय विद्वान Anita Ghai मुख्यधारा के भारतीय नारीवाद को एक बड़े सन्नाटे के लिए कटघरे में खड़ा करती हैं: दहेज और घरेलू हिंसा के खिलाफ लड़ते हुए भी भारतीय नारीवाद ने दिव्यांग महिलाओं को अक्सर बेजान, अलैंगिक और सिर्फ दया का पात्र मान लिया। वे याद दिलाती हैं कि जहां भ्रूण जांच के खिलाफ आवाज़ उठती है, वहीं जब किसी भ्रूण को दिव्यांगता के आधार पर गिराया जाता है तो अक्सर नारीवादी मंच चुप रह जाते हैं।',
+          simpleDeepHi:
+            'Ghai (2002) भारतीय संदर्भ में चार स्तर के बहिष्कार दिखाती हैं: medical/charity दृष्टिकोण के मुकाबले Social Model of Disability का अभाव (कि इमारतें और पूर्वाग्रह लोगों को दिव्यांग बनाते हैं); कर्म-आधारित लाचारी; गरीबी और जाति के साथ दोहरी मार; और पश्चिमी नारीवाद की ’आत्मनिर्भर शरीर’ की धारणा पर चोट — क्योंकि Ghai दिखाती हैं कि हर इंसान असल में परस्पर देखभाल और interdependence पर ही जिंदा रहता है।',
           layer1_whatIsIt:
             'In *"Disabled women: An excluded agenda of Indian feminism"* (*Hypatia*, 2002), Indian disability scholar and feminist **Anita Ghai** confronts mainstream Indian feminism for an alarming silence: while organizing courageously around dowry, domestic abuse, and economic exploitation, Indian feminist scholarship largely treated **disabled women** as **asexual, helpless medical objects (`"bechārī"` victims worthy of charity rather than gender-justice actors!)**—doubly oppressed by **patriarchy** *and* **ableism**. ',
           layer2_whyItMattersAndAnalogy:
@@ -565,6 +647,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Logic of Domination & Feminism–Ecology Bridges (Rosemarie Tong 1997)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अपनी किताब ’Feminist Thought’ के अध्याय ’Eco-feminism’ (1997) में Rosemarie Tong समझाती हैं कि महिलाओं की आज़ादी और प्रकृति की रक्षा एक साथ ही हो सकती है। जरा पश्चिमी दर्शन की पुरानी जोड़ियाँ देखिए — Mind / Body, Reason / Emotion, Culture / Nature, Male / Female — इनमें कभी बराबरी नहीं रही; पहले हिस्से को हमेशा ऊपर और दूसरे को हमेशा नीचे दबाकर रखा गया।',
+          simpleDeepHi:
+            'Karen Warren के ’Oppressive Conceptual Framework’ के ज़रिए Tong बताती हैं कि सिर्फ अंतर देखना (Value Dualism) या ऊपर-नीचे क्रम बनाना (Value-Hierarchical Thinking) अपने आप दमन नहीं बनता। दमन तब शुरू होता है जब ’Logic of Domination’ एक जहरीला नियम जोड़ देता है: ’जो ऊपर/श्रेष्ठ है, उसे नीचे वाले पर शासन करने का नैतिक हक है’ — यही तर्क पुरुषों को महिलाओं और इंसान को प्रकृति का शोषण करने का लाइसेंस देता है।',
           layer1_whatIsIt:
             'In her classic survey *"Eco-feminism"* (*Feminist Thought*, 1997/2009), **Rosemarie Tong** explains why **ecofeminism** insists that women’s liberation and ecological preservation cannot succeed apart: both **patriarchy (`androcentrism`)** and **ecological destruction (`anthropocentrism`)** grow from the exact same patriarchal conceptual root—what **Karen Warren** calls the **"logic of domination."**',
           layer2_whyItMattersAndAnalogy:
@@ -582,6 +668,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Cultural/Spiritual vs. Social/Materialist Ecofeminism: The Essentialism Debate (Tong 1997)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'हर ecofeminist इस बात पर एकमत नहीं है कि महिलाएं और प्रकृति आपस में क्यों जुड़ी हैं। कल्पना कीजिए जंगल बचाने के एक प्रदर्शन में दो पोस्टर हैं: पहला कहता है ’मां होने और कोमल स्वभाव के कारण महिलाएं धरती मां के करीब हैं’ (Cultural/Spiritual Ecofeminism), और दूसरा कहता है ’पूंजीवाद और पितृसत्ता गरीब महिलाओं की बिना वेतन वाली मेहनत और जंगलों दोनों का एक जैसा शोषण करते हैं’ (Social/Materialist Ecofeminism)।',
+          simpleDeepHi:
+            'Tong (1997) इस अंदरूनी बहस को साफ बांटती हैं: Susan Griffin, Mary Daly और Starhawk जैसा Cultural/Spiritual पंथ महिलाओं के मातृत्व और शरीर के प्राकृतिक चक्रों का उत्सव मनाता है, पर इसमें biological essentialism का खतरा है कि औरत को हमेशा सिर्फ देखभाल करने वाली मान लिया जाए। इसके विपरीत Social/Socialist पंथ जैविक नियतिवाद से बचते हुए ऐतिहासिक, आर्थिक और राजनीतिक ढांचों के ज़रिए पितृसत्ता, पूंजीवाद और पर्यावरण विनाश के गठजोड़ को समझाता है।',
           layer1_whatIsIt:
             'Not all ecofeminists agree on *why* women and nature appear linked! **Rosemarie Tong (1997)** organizes internal debate inside ecofeminism into a decisive tension between **Nature/Cultural-Spiritual Ecofeminism** (*Susan Griffin, Mary Daly, Starhawk* — celebrating women’s special biological/spiritual affinity with Mother Earth) and **Social / Socialist-Materialist Ecofeminism** (*Carolyn Merchant, Maria Mies, Vandana Shiva, Val Plumwood* — viewing the link as a *historical, economic, and ideological construction*, never biological destiny!).',
           layer2_whyItMattersAndAnalogy:

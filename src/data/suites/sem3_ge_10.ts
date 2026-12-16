@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'We hear songs and movies about love every day, yet rarely stop to ask what love truly is—and when it frees us versus when it traps us. This course takes love seriously as a philosophical, psychological, and political question. We start with Erich Fromm and Kathleen O’Dwyer, who argue that love isn’t lucky magic you passively "fall into," but a hard-won art requiring care, honesty, and respect for another person’s independence. Next, we explore romantic passion through Plato’s idea of longing and Nathaniel Branden’s insights on feeling truly "seen." We then examine marriage and consent through contemporary analytic philosophy and Buddhist partnership ethics, before closing with Simone de Beauvoir and feminist thinkers on equality, power, and alternatives to self-erasing romance.',
+    simpleOverviewHi:
+      'हम हर दिन प्यार के गाने और फिल्में देखते-सुनते हैं, लेकिन शायद ही कभी रुककर पूछते हैं कि प्यार असल में है क्या—और कब वह हमें आजाद करता है बनाम कब एक पिंजरा बन जाता है? यह course प्यार को एक गंभीर दार्शनिक, मनोवैज्ञानिक और राजनीतिक सवाल की तरह परखता है। शुरुआत Erich Fromm और Kathleen O’Dwyer से होती है, जो बताते हैं कि प्यार कोई किस्मत का जादू नहीं बल्कि सीखने की एक कला है जिसमें देखभाल और दूसरे की आजादी का सम्मान चाहिए। आगे हम Plato और Nathaniel Branden से romantic passion को समझते हैं, फिर Halwani और बौद्ध परंपरा में marriage और consent देखते हैं, और अंत में Beauvoir व नारीवादी चिंतकों के साथ समानता और सत्ता के सवालों को सुलझाते हैं।',
     whatIsIt:
       '**Philosophy of Love (`DU Sem III GE 10 / CBCS PHIL 328`)** investigates love as an existential, psychological, ethical, and political problem rather than mere sentimental folklore. Starting with **Unit 1 (*Love – Art & Possibilities*)**, **Erich Fromm (`2013, Ch. 1`)** and **Kevin O’Dwyer (`2009, Chs. 1–2`)** ask whether love is a passive stroke of luck or a fragile, disciplined human capacity that overcomes existential isolation while honoring the beloved as an autonomous subject (`illuminated by Martin Buber’s I–Thou encounter`). **Unit 2 (*Romantic Love*)** examines classical **Platonic *erōs*** (`Alfred Geier 2002, Ch. 1`) alongside **Nathaniel Branden’s** psychology of **self-esteem and mutual visibility** (`2008, Chs. 2–3`), deepened by **Martha Nussbaum (`2001`)** on emotional intelligence and **Harry Frankfurt (`2004`)** on volitional caring. **Unit 3 (*Marriage*)** tests intimate desire, consent, personhood, and agency in **Raja Halwani (`2010, Ch. 3, pp. 60–88`)** against **Ven. K. Sri Dhammananda’s (`2013`)** Buddhist ethics of non-sacramental, *mettā*-grounded marriage. Finally, **Unit 4 (*“We” Thinking, Feminism*)** interrogates gender hierarchy, identity fusion, and relational politics through **Simone de Beauvoir (`1949`)**, **Noël Merino (`2004`)**, and **Adriana García-Andrade (`2018, Ch. 7`)**, framed by **Eva Illouz’s (`1997`)** critique of commodified romance.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Explores whether love is fleeting spontaneous sentimentality or a disciplined, fragile human possibility through **Erich Fromm (`2013`, *The Art of Loving*, Ch. 1)** and **Kevin O’Dwyer (`2009`, *The Possibility of Love: An Interdisciplinary Analysis*, Chs. 1–2)**, reinforced by Suggested Readings **Martin Buber (`1923/1970`, *I and Thou*)** and **Eva Illouz (`1997`)**. Covers existential isolation, symbiotic pseudo-love, disciplined care, and encountering the beloved as an autonomous subject.',
       simpleIntro:
         'Most people treat love as a lucky stroke—hoping to bump into "the right person" like shopping in a crowded marketplace. What if loving well is actually a skill, much like playing an instrument or practicing carpentry? This unit begins with Erich Fromm, who says mature love takes patience, discipline, and giving without wanting to own the other person. Alongside him, Kathleen O’Dwyer explores why real love feels both uplifting and scary: opening your heart heals human loneliness, yet always leaves you vulnerable to loss—demanding courage to meet another person as an equal, free individual.',
+      simpleIntroHi:
+        'ज्यादातर लोग प्यार को किसी लॉटरी की तरह समझते हैं—कि बस भीड़ भरे बाजार में ’सही इंसान’ टकरा जाए! पर क्या हो अगर प्यार करना भी बांसुरी बजाने या बढ़ईगीरी सीखने जैसा एक हुनर (skill) हो? इस unit में Erich Fromm समझाते हैं कि परिपक्व प्यार में धैर्य, जिम्मेदारी और बिना मालिकाना हक जताए देने की भावना चाहिए। साथ ही Kathleen O’Dwyer बताती हैं कि सच्चा प्यार इंसान के अकेलेपन को भरता है, लेकिन उसमें सामने वाले को खोने का डर और जोखिम हमेशा रहता है—क्योंकि आप दूसरे को अपनी मुट्ठी में बंद नहीं कर सकते।',
       readingGuides: [
         {
           citation: 'Fromm (2013) & O’Dwyer (2009) — The Art and Possibility of Love',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Fromm flips our usual worry upside down: instead of obsessing over how to be loved, ask how to learn to love—with care, responsibility, respect, and real understanding, not shopping-list bargaining. O’Dwyer adds that love is our bravest bridge across human loneliness: because we never control the other person, real affection always stays fragile and free.',
           deepInsight:
             'Both authors critique consumer-market models of romance. Fromm redefines love from passive affect into an active, disciplined capacity grounded in non-possessive respect and objective knowledge of the beloved. O’Dwyer situates love as a fragile existential possibility overcoming isolation—resonating with Buber’s I–Thou encounter, where the Other remains an autonomous subject rather than an object of egoistic projection.',
+          simpleTakeawayHi:
+            'Fromm हमारी आम चिंता को उलट देते हैं: यह सोचने के बजाय कि ’मुझे कोई कैसे प्यार करेगा?’, यह पूछिए कि ’मैं सही से प्यार करना कैसे सीखूं?’—यानी देखभाल, जिम्मेदारी, सम्मान और समझ के साथ, न कि किसी shopping list वाले सौदे की तरह। O’Dwyer जोड़ती हैं कि प्यार हमारे गहरे अकेलेपन के पार जाने का सबसे साहसी पुल है, जो हमेशा नाजुक और आजाद रहता है।',
+          deepInsightHi:
+            'दोनों लेखक रोमांस के उपभोक्तावादी बाजार मॉडल की आलोचना करते हैं। Fromm प्यार को एक निष्क्रिय भावना से हटाकर गैर-अधिकारवादी सम्मान (respicere) और वस्तुनिष्ठ समझ पर टिकी सक्रिय क्षमता (art) के रूप में रखते हैं। O’Dwyer प्यार को अलगाव दूर करने वाली एक नाजुक existential possibility के रूप में देखती हैं, जो Martin Buber के I–Thou संबंध से जुड़ती है जहाँ दूसरा व्यक्ति कोई वस्तु नहीं बल्कि एक स्वतंत्र विषय (autonomous subject) रहता है।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Love as Disciplined Capacity vs. Spontaneous Sentimentality & Market Exchange (Fromm 2013)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'संगीत के कार्यक्रम का टिकट खरीदना अलग बात है और खुद वायलिन बजाना सीखना अलग। Erich Fromm कहते हैं कि आजकल ज्यादातर लोग प्यार को बाजार की खरीदारी बना चुके हैं—हर कोई खुद को आकर्षक सजाकर ’सही डील’ ढूंढता है और सोचता है कि प्यार बस हो जाता है। असल में प्यार एक कला (art) है जिसमें सिद्धांत और लगातार अभ्यास दोनों लगते हैं।',
+          simpleDeepHi:
+            'Fromm आधुनिक प्यार की तीन बड़ी गलतियां पकड़ते हैं: ’प्यार कैसे करें’ के बजाय ’प्यारे कैसे लगें’ की चिंता, किसी एक ’सही वस्तु’ के मिलने का इंतजार, और शुरुआत के जोश (falling in love) को ही स्थायी प्यार (standing in love) समझ लेना। उनके मुताबिक असली प्यार की चार निशानियां हैं: सक्रिय देना (giving), देखभाल (care), जिम्मेदारी (responsibility), सम्मान (respect) और दूसरे को सचमुच जानना (knowledge)।',
           layer1_whatIsIt:
             'In Chapter 1 of *The Art of Loving* (`2013`), **Erich Fromm** asks: *“Is love an art?”* He rejects the popular belief that love is merely a pleasant sensation one passively “falls into” when lucky. Instead, love is an **active, disciplined human capacity**—requiring theory and sustained practice just like music, medicine, or carpentry—centered on **giving** rather than passive **receiving**.',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Love as Fragile Existential Possibility Overcoming Isolation (O’Dwyer 2009; Fromm 2013)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'जानवरों के उलट इंसान को अपने अकेलेपन (existential separateness) का गहरा अहसास होता है, जिससे मन में डर और बेचैनी पैदा होती है। इस अकेलेपन से भागने के लिए लोग नकली रास्ते चुनते हैं—या तो भीड़ में खुद को खो देना (conformity), या दूसरे पर हावी होना/चिपक जाना, या फिर खुद में सिमट जाना (narcissism)। Fromm और O’Dwyer कहते हैं कि असली प्यार ही वह पुल है जो इस दूरी को पाटता है।',
+          simpleDeepHi:
+            'Fromm और O’Dwyer दोनों दिखाते हैं कि ये नकली शॉर्टकट इंसान की आजादी छीन लेते हैं, इसलिए अंत में खालीपन ही देते हैं। सच्चा प्यार वह नाजुक existential possibility है जहाँ बिना किसी गारंटी के भी दो लोग जुड़ते हैं—ऐसा जुड़ाव जिसमें ’दो मिलकर एक हो जाते हैं, फिर भी दो अलग इंसान बने रहते हैं’।',
           layer1_whatIsIt:
             'Across **Fromm (`2013, Ch. 1`)** and **Kevin O’Dwyer (`2009, Chs. 1–2`)**, love emerges as humanity’s primary answer to **existential isolation (separateness)**. Unlike instinct-bound animals, self-conscious human beings experience unbearable awareness of aloneness, finitude, and vulnerability. Yet **O’Dwyer (`2009`)** emphasizes that love is neither automatic nor guaranteed: it is a **fragile, contested *possibility*** constantly threatened by narcissism, cynicism, sentimentality, and fear of rejection.',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'The Other as Autonomous Subject: Respect, I–Thou Encounter, and Anti-Possession (Fromm; O’Dwyer; Buber)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'पिंजरे में बंद एक चिड़िया को पालने और खुले जंगल में एक आजाद पक्षी का गाना सुनने में बहुत बड़ा अंतर है। पिंजरे में आप उस पर ’कब्जा’ कर लेते हैं, पर उसकी असली आजादी और सहजता खत्म हो जाती है। प्यार में भी सामने वाले को अपनी जरूरत पूरा करने का जरिया या ट्रॉफी नहीं बनाया जा सकता—वह एक स्वतंत्र इंसान (autonomous subject) है।',
+          simpleDeepHi:
+            'इस बात को तीन दार्शनिक आधार संभालते हैं: Fromm का ’respect’ (लैटिन respicere से, जिसका अर्थ है किसी को वैसा ही देखना जैसा वह सच में है, न कि अपनी कल्पना के चश्मे से); O’Dwyer की narcissistic projection की आलोचना; और Martin Buber का ’I–Thou’ संबंध—जहाँ दूसरा व्यक्ति ’It’ (इस्तेमाल की चीज) नहीं बल्कि एक जीवंत, स्वतंत्र ’Thou’ होता है।',
           layer1_whatIsIt:
             'The fourth pillar of Unit 1—**“Other in love as an autonomous subject”**—insists that genuine love never reduces the beloved to an object, trophy, or emotional mirror. Synthesizing **Fromm’s (`2013, Ch. 1`)** concept of **respect (*respicere*)**, **O’Dwyer’s (`2009, Chs. 1–2`)** critique of narcissistic projection, and Suggested Reading **Martin Buber’s (`1923/1970`)** ***I–Thou* (*Ich–Du*)** relation, true love encounters the beloved as an irreducible, free center of consciousness.',
           layer2_whyItMattersAndAnalogy:
@@ -215,6 +235,8 @@ const suite: CourseStudySuite = {
         'Examines the philosophical mystery and psychological mechanics of **romantic love** via **Alfred Geier (`2002`, *Plato’s Erotic Thought: The Tree of the Unknown*, Ch. 1)** and **Nathaniel Branden (`2008`, *The Psychology of Romantic Love*, Chs. 2–3)**, deepened by Suggested Readings **Martha C. Nussbaum (`2001`, *Upheavals of Thought*)** and **Harry G. Frankfurt (`2004`, *The Reasons of Love*)**. Traces Platonic *erōs*, mystery, psychological visibility, self-esteem, and the rational-volitional structure of love.',
       simpleIntro:
         'Why does falling in love feel like discovering a missing piece of yourself—and why can desire feel both thrilling and mysterious? This unit looks at romantic passion through ancient Greece and modern psychology. Plato pictures erōs (passionate love) not as a tidy feeling, but as a restless longing sparked by what we lack and crave to understand—the beauty and mystery we cannot fully grasp. Nathaniel Branden adds a warm psychological insight: deep romance happens when someone truly notices, values, and understands who you are—giving you a living mirror of psychological visibility.',
+      simpleIntroHi:
+        'प्यार में पड़ने पर ऐसा क्यों लगता है मानो अपनी ही कोई खोई हुई कड़ी मिल गई हो—और इच्छा में एक अजीब सा रोमांच व रहस्य क्यों जुड़ा रहता है? यह unit romantic love को प्राचीन यूनान और आधुनिक psychology दोनों की नजर से देखती है। Plato के विचार में erōs कोई शांत चीज़ नहीं, बल्कि उस कमी और सुंदरता की बेचैन तलाश है जिसे हम पूरी तरह मुट्ठी में नहीं बांध सकते। वहीं Nathaniel Branden एक बेहद अपनापन भरा मनोवैज्ञानिक कारण बताते हैं: गहरा रोमांस तब खिलता है जब कोई हमारी असली खूबियों और सोच को बिल्कुल साफ देखता है—जिसे वे ’psychological visibility’ कहते हैं।',
       readingGuides: [
         {
           citation: 'Geier (2002) & Branden (2008) — Platonic Erōs and Romantic Visibility',
@@ -222,6 +244,10 @@ const suite: CourseStudySuite = {
             'Geier unpacks Plato’s insight that we desire what we don’t fully possess: real love thrives on wonder and mystery, not boredom or total control. Branden captures why romantic connection feels electric: when a partner genuinely sees your quirks, dreams, and values—without faking—you experience "psychological visibility," feeling unmistakably real and affirmed alongside healthy self-respect.',
           deepInsight:
             'Geier reads Platonic erōs as a "daemonic" mediating force born of poverty and resourcefulness, orienting finite minds toward the transcendent "Tree of the Unknown." Branden grounds romantic attraction in reciprocal self-esteem and "psychological visibility"—where being perceived accurately validates personal agency—providing rich dialogue with Nussbaum’s cognitive emotions and Frankfurt’s reasons of caring.',
+          simpleTakeawayHi:
+            'Geier बताते हैं कि Plato के अनुसार हम उसी चीज की चाहत रखते हैं जो हमारे पास पूरी तरह नहीं है—इसलिए सच्चा प्यार बोरियत या पूरे कब्जे में नहीं, बल्कि हैरानी और रहस्य में जिंदा रहता है। Branden समझाते हैं कि रोमांटिक जुड़ाव में बिजली सा असर क्यों होता है: जब कोई बिना दिखावे के आपकी आदतों, सपनों और मूल्यों को सचमुच पहचानता है, तो आपको ’psychological visibility’ का अहसास होता है कि आप असल में देखे और समझे गए हैं।',
+          deepInsightHi:
+            'Geier प्लेटो के erōs को गरीबी (penia) और संसाधन (poros) से जन्मी एक ’daemonic’ मध्यस्थ शक्ति मानते हैं, जो सीमित मन को अज्ञात (Tree of the Unknown) की ओर ले जाती है। Branden रोमांटिक आकर्षण को परस्पर self-esteem और ’psychological visibility’ से जोड़ते हैं—जहाँ सही ढंग से देखे जाने पर व्यक्तिगत agency को बल मिलता है—जो Martha Nussbaum के cognitive emotions और Harry Frankfurt के care-reasons से समृद्ध संवाद बनाता है।',
         },
       ],
       concepts: [
@@ -229,6 +255,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Platonic Erōs, Daemonic Lack, and the Mystery of the Unknown (Geier 2002)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'कोई संग्राहक (collector) जब कोई ट्रॉफी खरीदकर अलमारी में बंद कर लेता है, तो उसकी तलाश खत्म हो जाती है। लेकिन Plato के अनुसार प्रेम (erōs) किसी बंद खजाने का मालिक बनना नहीं, बल्कि किसी गहरे, धुंध से ढके जंगल (’Tree of the Unknown’) के सामने खड़े होकर विस्मय महसूस करने जैसा है। हम उसी की ओर खिंचते हैं जिसकी हमारे अंदर कमी है और जिसे हम पूरी तरह काबू नहीं कर सकते।',
+          simpleDeepHi:
+            'Alfred Geier प्लेटो के Symposium और Phaedrus के हवाले से बताते हैं कि Socrates poet Agathon की बात काटते हैं: Erōs खुद पूर्ण ईश्वर नहीं, बल्कि Penia (कमी) और Poros (जुगत/साधन) की संतान एक मध्यस्थ ’daimōn’ है। यह शरीर के आकर्षण से शुरू होकर आत्मा, ज्ञान और फिर परम सौंदर्य की ओर सीढ़ी की तरह चढ़ता है, और रहस्य को कभी खत्म नहीं होने देता।',
           layer1_whatIsIt:
             'In Chapter 1 of *Plato’s Erotic Thought: The Tree of the Unknown* (`2002`), **Alfred Geier** interprets Plato’s ***erōs*** (*Symposium* and *Phaedrus*) as the finite human soul’s restless, questioning longing toward what exceeds full comprehension—the **beautiful, the good, and the unknown**. Rather than a god who already owns perfection, *erōs* is an **intermediate *daimōn*** born of **Lack (*Penia*)** and **Resourcefulness (*Poros*)**.',
           layer2_whyItMattersAndAnalogy:
@@ -246,6 +276,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Psychological Visibility, Self-Esteem, and Romantic Passion (Branden 2008)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'कल्पना कीजिए कि आप एक अंधेरे कमरे में हैं जहाँ आप अपने विचार अंदर से तो महसूस कर सकते हैं, पर बाहर से कभी देख नहीं पाए। अचानक कोई ऐसा मिलता है जिसकी आंखें, हंसी और गंभीरता आपके लिए एक साफ जिंदा आईना (living mirror) बन जाती हैं। Nathaniel Branden इसी अहसास को ’mutual psychological visibility’ कहते हैं, जो गहरे romantic love का असली इंजन है।',
+          simpleDeepHi:
+            'Branden के मुताबिक romantic love कोई अंधी दया या बिना शर्त (unconditional) दान नहीं, बल्कि ’value-response’ है—हम किसी के चरित्र, जीवन-दृष्टि और खूबियों को पसंद करते हैं। इसमें स्वस्थ self-esteem बहुत जरूरी है क्योंकि जो खुद की कद्र नहीं करता, वह दूसरे के प्यार को भी सच मानकर संभाल नहीं सकता; और यह प्यार शरीर व मन दोनों को एक साथ जोड़ता है।',
           layer1_whatIsIt:
             'In Chapters 2 and 3 of *The Psychology of Romantic Love* (`2008`), **Nathaniel Branden** defines **romantic love** as a passionate spiritual-emotional-sexual attachment expressing a **high valuation of another person’s deepest character and sense of life**. Its distinctive psychological engine is **mutual psychological visibility**: the joy of seeing oneself accurately reflected and affirmed by a respected partner.',
           layer2_whyItMattersAndAnalogy:
@@ -263,6 +297,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'The Intelligence of Love and Reasons of Caring (Nussbaum 2001; Frankfurt 2004; Unit 2 Synthesis)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अक्सर सवाल उठता है कि क्या प्यार बस एक अंधा आवेग है, गुणों का हिसाब-किताब है, या दिल से किया गया चुनाव? सोचिए माता-पिता या किसी साथी के गहरे प्यार को: अगर वह सिर्फ गुणों की रिपोर्ट कार्ड पर टिका हो, तो बुढ़ापे या बीमारी में क्या होगा? यहीं Martha Nussbaum और Harry Frankfurt हमें Plato और Branden से आगे की समझ देते हैं।',
+          simpleDeepHi:
+            'Unit 2 के चारों विचारों की तुलना करने पर प्यार के अलग-अलग आयाम खुलते हैं: Geier/Plato ऊपर उठती हुई daemonic चाह देखते हैं; Branden गुणों की पहचान और visibility को मुख्य मानते हैं; Nussbaum (2001) प्यार को एक बुद्धिमान ’cognitive-eudaimonistic emotion’ कहती हैं जो हमें नाजुक व संवेदनशील बनाता है; और Frankfurt (2004) मानते हैं कि प्यार कई बार गुण गिनने से पहले ही हमारे ’volitional care’ से किसी को खास बना देता है।',
           layer1_whatIsIt:
             'Integrating Suggested Readings **Martha Nussbaum (`2001`, *Upheavals of Thought*)** and **Harry Frankfurt (`2004`, *The Reasons of Love*)** with **Geier (`2002`)** and **Branden (`2008`)** resolves a central debate in Unit 2: *Is love blind impulse, evaluative judgment, or volitional commitment?* **Nussbaum** proves love is a **cognitive-eudaimonistic emotion** acknowledging human vulnerability, while **Frankfurt** argues love is a **disinterested volitional caring** that *creates* reasons rather than merely reacting to pre-existing merits.',
           layer2_whyItMattersAndAnalogy:
@@ -370,6 +408,8 @@ const suite: CourseStudySuite = {
         'Analyzes the moral architecture of intimate commitment and marriage via **Raja Halwani (`2010`, *Philosophy of Love, Sex, and Marriage*, Ch. 3, pp. 60–88)**—examining desire, consent, commitment, autonomy, personhood, and agency—paired with **Ven. K. Sri Dhammananda (`2013`, *“A Happy Married Life: A Buddhist Perspective”*)** on non-sacramental ethical partnership, *mettā*, and the ***Sigālovāda Sutta***.',
       simpleIntro:
         'Romance makes a dramatic movie, yet marriage asks a quieter, tougher question: how do two independent people share a life without losing fairness, consent, or personal freedom? This unit approaches marriage from two very different angles. Raja Halwani examines love, desire, and marriage through clear modern philosophy, stressing honest consent, mutual respect, and personal autonomy inside long-term commitment. Then Venerable K. Sri Dhammananda offers a warm Buddhist perspective: marriage isn’t a rigid command from heaven, but a practical friendship built on mettā (loving-kindness), shared duties, patience, and mutual support between equals.',
+      simpleIntroHi:
+        'रोमांस पर तो फिल्में बन जाती हैं, लेकिन शादी (marriage) एक ज्यादा शांत और कठिन सवाल पूछती है: दो आजाद इंसान अपनी आजादी, बराबरी और consent को खोए बिना पूरी जिंदगी साथ कैसे निभाएं? यह unit शादी को दो अलग नजरियों से परखती है। Raja Halwani आधुनिक दर्शन के जरिए साफ बताते हैं कि लंबे रिश्ते और शादी में भी हर कदम पर consent, इच्छाओं का सम्मान और personal autonomy जरूरी है। वहीं भिक्षु K. Sri Dhammananda बौद्ध नजरिए से दिखाते हैं कि शादी कोई आसमानी बेड़ी नहीं, बल्कि mettā (मैत्री/प्यार भरी करुणा), धैर्य और बराबर की जिम्मेदारियों पर टिकी एक व्यावहारिक साझेदारी है।',
       readingGuides: [
         {
           citation: 'Halwani (2010) & Dhammananda (2013) — Autonomy and Buddhist Partnership in Marriage',
@@ -377,6 +417,10 @@ const suite: CourseStudySuite = {
             'Halwani reminds us that a wedding ring never cancels personal boundaries: healthy marriage depends on ongoing consent, fairness, and respect for each partner as a full person. Dhammananda shows that Buddhism treats marriage as a down-to-earth social partnership—thriving not on magic, but on daily kindness, fidelity, gentle speech, and sharing household responsibilities fairly.',
           deepInsight:
             'Halwani defends an autonomy-centered ethics of intimate commitment, testing traditional marital exclusivity against consent, personhood, and non-instrumental desire. Dhammananda shifts marriage from sacramental ontology to ethical praxis rooted in the Sigālovāda Sutta’s reciprocal household duties and mettā (universal loving-kindness)—converging around volitional fidelity and non-possessive care rather than patriarchal ownership.',
+          simpleTakeawayHi:
+            'Halwani याद दिलाते हैं कि शादी की अंगूठी कभी किसी की व्यक्तिगत सीमाओं को खत्म नहीं करती: स्वस्थ विवाह लगातार consent, इंसाफ और हर साथी को पूरा इंसान मानने पर टिका होता है। Dhammananda दिखाते हैं कि बौद्ध धर्म शादी को एक सांसारिक सामाजिक साझेदारी मानता है—जो किसी जादू से नहीं, बल्कि रोजमर्रा की करुणा, वफादारी, मीठी वाणी और घर के कामों को बराबर बांटने से चलती है।',
+          deepInsightHi:
+            'Halwani अंतरंग प्रतिबद्धता की एक autonomy-centered ethics रखते हैं, जो पारंपरिक वैवाहिक एकाधिकार को consent, personhood और गैर-उपभोक्तावादी इच्छा की कसौटी पर परखती है। Dhammananda शादी को पवित्र धार्मिक बंधन (sacrament) से हटाकर Sigālovāda Sutta के आपसी कर्तव्यों और mettā (सार्वभौमिक मैत्री) पर टिके नैतिक अभ्यास में बदलते हैं—जहाँ पितृसत्तात्मक मालिकाना हक के बजाय स्वेच्छा से निभाई गई वफादारी केंद्र में है।',
         },
       ],
       concepts: [
@@ -384,6 +428,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Desire, Consent, Personhood, and Autonomy in Intimate Commitment (Halwani 2010, Ch. 3)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'कई समाजों में मान लिया जाता है कि एक बार शादी हो गई तो फिर जीवनसाथी की अलग मर्जी या consent पूछने की जरूरत नहीं, या तेज इच्छा किसी को नियंत्रित करने का हक दे देती है। Raja Halwani इसे एक कोहरे में दस्तखत किए गए contract और खुली आंखों से रोज निभाए जाने वाले भरोसे के फर्क से समझाते हैं—अच्छे रिश्ते में दोनों हमेशा स्वतंत्र व्यक्ति बने रहते हैं।',
+          simpleDeepHi:
+            'Halwani (2010, Ch. 3) छह ideas को जोड़ते हैं: desire (जो अनियंत्रित हो तो objectification बन सकती है), ongoing consent (जो सिर्फ एक बार ’हाँ’ कहने से खत्म नहीं होता), personhood, autonomy, agency और commitment। उनके मुताबिक सच्ची प्रतिबद्धता (commitment) तभी नैतिक है जब वह दोनों साथियों की स्वायत्तता को दबाने के बजाय उसका सम्मान करे।',
           layer1_whatIsIt:
             'In Chapter 3 (`pp. 60–88`) of *Philosophy of Love, Sex, and Marriage* (`2010`), **Raja Halwani** investigates the foundational moral concepts governing romantic and marital intimacy: **desire, consent, commitment, autonomy, personhood, and agency**. Halwani argues that morally healthy intimate relationships—including marriage—require **treating both partners as autonomous persons** whose consent, rational agency, and life-projects are respected rather than overridden by possessive desire.',
           layer2_whyItMattersAndAnalogy:
@@ -401,6 +449,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Buddhist Ethics of Marriage: Non-Sacramental Partnership, Mettā, and Sigālovāda Duties (Dhammananda 2013)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'सोचिए दो घरों के फर्क पर: एक ऐसा घर जिसे ’ईश्वर का बनाया अटूट बंधन’ कह दिया जाए चाहे अंदर रहने वाले घुटते रहें, और दूसरा एक आपसी सहमति से बनाया साझा घर जिसे रोज प्यार, सच और मदद से संवारा जाए—और जरूरत पड़ने पर सम्मान के साथ बाहर निकलने का दरवाजा भी बंद न हो। बौद्ध धर्म शादी को इसी दूसरे व्यावहारिक साझेदारी वाले घर की तरह देखता है।',
+          simpleDeepHi:
+            'Ven. K. Sri Dhammananda (2013) स्पष्ट करते हैं कि बौद्ध परंपरा में विवाह कोई ईश्वरीय sacrament या अनिवार्य धार्मिक कर्तव्य नहीं, बल्कि एक secular और नैतिक मानव संस्था है। यह mettā (loving-kindness), karuṇā और Sigālovāda Sutta में बताए गए पति-पत्नी के पांच आपसी कर्तव्यों पर टिकती है—और यदि रिश्ता पूरी तरह टूट जाए तो करुणा के साथ तलाक की अनुमति भी देती है।',
           layer1_whatIsIt:
             'In *“A Happy Married Life: A Buddhist Perspective”* (`2013`), **Ven. K. Sri Dhammananda** explains that Buddhism views marriage **not as a divinely ordained sacrament**, nor as a compulsory religious duty, but as a **secular, ethical human partnership** sustained by **loving-kindness (*mettā*)**, compassion (*karuṇā*), patience, fidelity, and reciprocal responsibilities.',
           layer2_whyItMattersAndAnalogy:
@@ -418,6 +470,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Volitional Commitment, Agency, and Non-Possessive Fidelity: Bridging Halwani, Dhammananda, and Frankfurt',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'दीवार से जंजीर में बंधा कैदी भी अपनी जगह नहीं छोड़ता, और एक ऑर्केस्ट्रा का संगीतकार भी पूरी लगन से अपने ग्रुप के साथ टिका रहता है—पर पहले वाले की मजबूरी उसकी आजादी छीनती है और दूसरे की प्रतिबद्धता उसकी अपनी पसंद से निकलती है। यही फर्क दिखाता है कि शादी में लंबे समय का साथ बिना मालिकाना कब्जे के भी मुमकिन है।',
+          simpleDeepHi:
+            'Unit 3 के अंत में Halwani की autonomy, Dhammananda की बौद्ध mettā और Harry Frankfurt की ’volitional necessity’ आपस में जुड़ती हैं। जब कोई व्यक्ति पूरे दिल से किसी की परवाह करता है, तो वफादारी बाहर की जंजीर या अहंकार वाले चिपकने (clinging) से नहीं, बल्कि अंदरूनी स्वतंत्र निर्णय और गैर-अधिकारवादी देखभाल से अपने आप जन्म लेती है।',
           layer1_whatIsIt:
             'Unit 3 culminates in a profound question: *How can lifelong marital commitment remain free from possessive control?* Bridging **Halwani’s (`2010, Ch. 3`)** autonomy-centered ethics, **Dhammananda’s (`2013`)** Buddhist ***mettā***, and Suggested Reading **Harry Frankfurt (`2004`)** on **volitional necessity**, authentic commitment arises neither from external coercion nor fickle whim, but from **self-determined caring** that honors the spouse’s personhood.',
           layer2_whyItMattersAndAnalogy:
@@ -523,6 +579,8 @@ const suite: CourseStudySuite = {
         'Interrogates feminist critiques of romantic love, joint identity, and alternative relational structures through **Simone de Beauvoir (`1949`, *The Second Sex*, Pt. VI Ch. 2: *“The Woman in Love”*)**, **Noël Merino (`2004`, *“The Problem with ‘We’: Rethinking Joint Identity in Romantic Love”*)**, and **Adriana García-Andrade (`2018`, Ch. 7: *“Towards Socio-Political Meanings of Love and Non-Monogamous Bonding in Europe”*)**, contextualized by **Eva Illouz (`1997`, *Consuming the Romantic Utopia*)**.',
       simpleIntro:
         'People often say that when two partners marry, "two become one." Sounds sweet—until you ask whose career, name, voice, or freedom gets quietly swallowed inside that "one"! This closing unit brings sharp feminist questions to love. Simone de Beauvoir warns how unequal societies train women to make a man their entire meaning, turning love into self-erasure rather than free friendship. Noël Merino challenges the popular idea that couples must fuse into a single "we," defending distinct personal identities. Finally, Adriana García-Andrade examines how modern relationships—including non-monogamous bonds—expose hidden rules about romance, money, and power.',
+      simpleIntroHi:
+        'अक्सर कहा जाता है कि प्यार या शादी में ’दो जिस्म एक जान’ या एक ’हम (We)’ बन जाते हैं। सुनने में यह बहुत मीठा लगता है—जब तक आप यह न पूछें कि इस ’एक’ के भीतर किसका नाम, करियर, आवाज और आजादी चुपचाप गायब हो जाती है! यह आखिरी unit प्यार पर तीखे feminist सवाल उठाती है। Simone de Beauvoir दिखाती हैं कि असमान समाज महिलाओं को सिर्फ प्यार के भरोसे जीना सिखाकर उनकी अपनी उड़ान कैसे रोक देता है। Noël Merino ’We’ के विलय सिद्धांत की कमियां खोलती हैं, और Adriana García-Andrade दिखाती हैं कि आधुनिक रिश्ते और non-monogamous जुड़ाव समाज में रोमांस, पैसे और देखभाल के छिपे नियमों को कैसे उजागर करते हैं।',
       readingGuides: [
         {
           citation: 'de Beauvoir (1949), Merino (2004), & García-Andrade (2018) — Feminist Critiques of Romance and the “We”',
@@ -530,6 +588,10 @@ const suite: CourseStudySuite = {
             'Beauvoir points out a real trap: when women are told love is their whole life while men chase bigger projects, "devotion" can mask unfair dependence. Merino adds that healthy partners stay two distinct people cheering each other on, rather than erasing boundaries into one merged "we." García-Andrade explores how alternative and non-monogamous bonds challenge society’s packaged scripts about romance.',
           deepInsight:
             'Beauvoir analyzes "the woman in love" as patriarchal immanence and bad faith, contrasting idolatrous self-surrender with authentic reciprocity between free equals. Merino critiques analytic "union" theories of love for dissolving moral autonomy and enabling asymmetric self-sacrifice. García-Andrade situates romantic norms and non-monogamous bonding within socio-political power and commodified capitalism, questioning monogamy’s institutionalized exclusivity.',
+          simpleTakeawayHi:
+            'Beauvoir एक बड़ा जाल पकड़ती हैं: जब महिलाओं को सिखाया जाए कि प्यार ही उनकी पूरी दुनिया है जबकि पुरुष बड़े बाहरी कामों में लगे रहते हैं, तो ’समर्पण’ के पीछे अन्यायपूर्ण निर्भरता छिप जाती है। Merino जोड़ती हैं कि अच्छे साथी एक ही ’We’ में घुलकर अपनी सीमाएं मिटाने के बजाय दो अलग-अलग व्यक्ति बने रहकर एक-दूसरे का हौसला बढ़ाते हैं। García-Andrade दिखाती हैं कि गैर-पारंपरिक और non-monogamous रिश्ते रोमांस के बाजारू और कानूनी नियमों पर सवाल खड़े करते हैं।',
+          deepInsightHi:
+            'Beauvoir ’the woman in love’ को पितृसत्तात्मक immanence और bad faith के रूप में देखती हैं, और मूर्तिपूजक आत्मसमर्पण की जगह दो स्वतंत्र बराबर साथियों की सच्ची reciprocity रखती हैं। Merino analytic दर्शन के ’union/merger’ सिद्धांतों की आलोचना करती हैं क्योंकि वे नैतिक autonomy और असमान बलिदान को छुपाते हैं। वहीं García-Andrade रोमांटिक मानकों व non-monogamous बंधनों को राजनीतिक-आर्थिक सत्ता और बाजारू पूंजीवाद के संदर्भ में रखती हैं।',
         },
       ],
       concepts: [
@@ -537,6 +599,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: '“The Woman in Love”: Patriarchal Immanence, Bad Faith, and Authentic Reciprocity (Beauvoir 1949)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'कल्पना कीजिए दो पर्वतारोहियों की, जिनमें से एक को खुद रस्सी खरीदने या स्वतंत्र चढ़ाई करने से रोक दिया जाए और कहा जाए कि ’बस दूसरे के सहारे लटकी रहो, उसकी जीत ही तुम्हारी जीत है!’ स्वाभाविक है कि वह घबराकर दूसरे से चिपकेगी और अपनी खुद की राह भूल जाएगी। Simone de Beauvoir कहती हैं कि पितृसत्तात्मक समाज महिलाओं को प्यार में ठीक इसी भूमिका में धकेल देता है।',
+          simpleDeepHi:
+            'Beauvoir (The Second Sex, 1949) बताती हैं कि पुरुषों को बाहर सक्रिय रचनात्मक जीवन (transcendence) मिलता है और प्यार उनके जीवन का एक हिस्सा भर रहता है, जबकि महिलाओं को घरेलू सीमित दायरे (immanence) में रखकर सिखाया जाता है कि पुरुष को भगवान मानकर उसमें विलीन हो जाना ही उनका अस्तित्व है। यह ’bad faith’ है; इसका असली इलाज तभी होगा जब दोनों आर्थिक व सामाजिक रूप से बराबर और स्वतंत्र विषय बनें।',
           layer1_whatIsIt:
             'In *The Second Sex* (`1949, Pt. VI Ch. 2: “The Woman in Love”`), **Simone de Beauvoir** exposes why patriarchal society teaches men and women drastically unequal scripts of love. Denied independent creative projects (**transcendence**) and confined to passive domesticity (**immanence**), “the woman in love” tries to justify her existence by **abdicating her freedom** and idolizing a mortal man as an absolute god—a doomed project of **bad faith (*mauvaise foi*)**.',
           layer2_whyItMattersAndAnalogy:
@@ -554,6 +620,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'The Problem with “We”: Critiquing Joint-Identity Merger and Self-Sacrifice (Merino 2004)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अगर दो संगीतकार अपनी अलग पहचान खत्म करके एक ही कंपनी बन जाएं, जहाँ असल में एक ही आदमी ताल तय करे और दोनों बाहर कहें कि ’हमने मिलकर यह तय किया’, तो दूसरे की आवाज दब जाती है। यही बात आपके बाएं हाथ द्वारा दाएं हाथ को पट्टी बांधने जैसी है—अगर दो लोग सचमुच एक ही ’We’ बन जाएं, तो दूसरे के लिए निस्वार्थ त्याग करने का मतलब ही नहीं बचेगा।',
+          simpleDeepHi:
+            'Noël Merino (2004) Robert Nozick की मशहूर ’We’ (joint-identity merger) theory पर दो सटीक हमले करती हैं: पहला, आपसी पहचान का विलय होने से व्यक्तिगत autonomy छुप जाती है और असमान रिश्तों में शक्तिशाली साथी के फैसले ’हमारी मर्जी’ बन जाते हैं; दूसरा, जब खुद और दूसरे की सीमा ही मिट जाए तो self-sacrifice भी एक तरह का egoism बन जाता है। इसलिए वे दो अलग लेकिन सहयोगी व्यक्तियों का मॉडल देती हैं।',
           layer1_whatIsIt:
             'In *“The Problem with ‘We’: Rethinking Joint Identity in Romantic Love”* (`Journal of Social Philosophy 35(1): 123–132, 2004`), **Noël Merino** dismantles the celebrated **“We” (joint-identity / merger) theory of love**—most famously defended by **Robert Nozick** (echoing Aristophanes’ myth of fused halves). Merino proves that treating lovers as literally merging into one unified “We” **erodes individual autonomy** and makes genuine **self-sacrifice for a beloved conceptually incoherent**.',
           layer2_whyItMattersAndAnalogy:
@@ -571,6 +641,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Socio-Political Meanings of Non-Monogamous Bonding and Commodified Romance (García-Andrade 2018; Illouz 1997)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'सोचिए पूरा समाज—घर, टैक्स के नियम, परिवार की परिभाषा—सिर्फ इस बात को मानकर बनाया गया हो कि हर कोई जीवन भर दो लोगों के एक ही जोड़े (monogamy) में रहेगा, और दूसरी तरफ फिल्में व विज्ञापन रोमांस को किसी महंगे प्रोडक्ट की तरह बेचें। Adriana García-Andrade और Eva Illouz दिखाती हैं कि प्यार सिर्फ दो दिलों का निजी मामला नहीं, बल्कि राजनीति और अर्थव्यवस्था से भी जुड़ा है।',
+          simpleDeepHi:
+            'García-Andrade (2018) और Illouz (1997) को जोड़ने पर तीन बातें साफ होती हैं: ’mononormativity’ कानूनी फायदे और घर की मुफ्त देखभाल (unpaid care labor) को जोड़े के भीतर समेट देती है; पूंजीवाद रोमांटिक यूटोपिया को उपभोग की वस्तु बना देता है; और consensual non-monogamous रिश्ते तभी सच्ची आजादी लाते हैं जब वे सिर्फ बाजारू स्वार्थ न दोहराकर देखभाल और अधिकारों को ज्यादा न्यायपूर्ण ढंग से बांटें।',
           layer1_whatIsIt:
             'In Chapter 7 (*“Towards Socio-Political Meanings of Love and Non-Monogamous Bonding in Europe”*, `2018`), **Adriana García-Andrade** shifts love studies from private dyadic ethics to **political economy**, examining how **compulsory monogamy (mononormativity)** organizes state privilege and gendered **unpaid care labor**—and how **consensual non-monogamous bonding** can challenge or inadvertently reproduce capitalist norms (`illuminated by Eva Illouz 1997 on commodified romance`).',
           layer2_whyItMattersAndAnalogy:

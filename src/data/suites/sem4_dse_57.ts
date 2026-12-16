@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Inside your skull sits the most complex object we know—yet how is the mind actually organized? Is it like a Swiss Army knife packed with separate, pre-wired mini-tools—one strictly for faces, one for grammar, one for fear—that fire automatically without talking to each other? Or is your brain more like a flexible orchestra that wires itself into specialized sections only through years of living, learning, and growing inside a body and culture? This course guides you through cognitive science’s biggest architectural debate. You start with Jerry Fodor’s famous "modules" versus Annette Karmiloff-Smith’s developmental view. Next, Jesse Prinz and Developmental Systems thinkers challenge rigid innate blueprints. Then, evolutionary psychologists argue for a "massively modular" mind. Finally, neuroconstructivists and philosophers of genetics show why genes never build a mind alone.',
+    simpleOverviewHi:
+      'आपकी खोपड़ी के भीतर दुनिया की सबसे जटिल चीज़ रखी है — लेकिन हमारा **mind** आखिर बना और सजा कैसे है? क्या यह एक **Swiss Army knife** की तरह है जिसमें जन्म से ही अलग-अलग, बंद छोटे औज़ार फिट हैं — एक सिर्फ चेहरे पहचानने के लिए, एक grammar के लिए, एक खतरे से डरने के लिए — जो आपस में बात किए बिना अपने-आप चलते हैं? या फिर दिमाग एक लचीले orchestra की तरह है जो शरीर और संस्कृति के बीच सालों के अनुभव से खुद को अलग-अलग हिस्सों में ढालता है? यह course आपको cognitive science की सबसे बड़ी बहस से गुज़ारता है: पहले Jerry Fodor के ’modules’ बनाम Annette Karmiloff-Smith का विकासवादी मॉडल, फिर Jesse Prinz और Developmental Systems Theory की चुनौती, आगे evolutionary psychologists की ’massive modularity’, और अंत में neuroconstructivism व genetics का असली रोल।',
     whatIsIt:
       'DSE 57 (CBCS crosswalk: PHIL 415) investigates the fundamental architecture of the human mind: Is cognition built out of specialized, semi-independent, evolutionarily pre-wired “mental organs” called modules, or does specialization emerge dynamically over childhood as a plastic brain interacts with its body, genes, and culture? Moving from Jerry Fodor’s classic distinction between encapsulated peripheral input systems and holistic central thought, the course tests whether modularity applies only to perception and language, extends across the entire mind (Massive Modularity), or dissolves under developmentalist and neuroconstructivist scrutiny.',
     whyItMatters:
@@ -58,6 +60,8 @@ const suite: CourseStudySuite = {
         'This unit sets up the central architectural divide of the course. First, we examine Jerry Fodor’s 1985 BBS Précis of The Modularity of Mind, which divides cognition into non-inferential transducers, domain-specific and informationally encapsulated input modules, and unencapsulated, holistic central systems. Second, we examine Dean D’Souza and Annette Karmiloff-Smith’s 2011 developmental neuropsychology paper, which challenges static innate modularity by proposing that specialization (modularization) is an emergent outcome of ontogenetic development—and shows how developmental failures cascade across interacting brain systems.',
       simpleIntro:
         'Think about an optical illusion like the Müller-Lyer lines: even after you take a ruler and prove the two lines are the exact same length, your eyes still see one as longer! Philosopher Jerry Fodor used illusions like this to argue that our senses run on "modules"—fast, automatic, pre-wired mental gadgets sealed off from what our higher mind knows. Unit 1 puts Fodor’s classic Swiss-Army-knife architecture head-to-head against Annette Karmiloff-Smith’s developmental challenge: what if mental "modules" aren’t born ready-made at birth, but slowly emerge as a baby’s brain interacts with the world?',
+      simpleIntroHi:
+        'Müller-Lyer optical illusion के बारे में सोचिए: स्केल से नापकर आप साबित कर चुके हैं कि दोनों रेखाएं बिल्कुल बराबर हैं, फिर भी आपकी आंखें एक को लंबा ही देखती हैं! दार्शनिक Jerry Fodor ने ऐसे illusions के ज़रिए कहा कि हमारी इंद्रियां ’modules’ पर चलती हैं — तेज़, स्वचालित, जन्मजात मानसिक यंत्र जो हमारे उच्च ज्ञान से बंद रहते हैं। Unit 1 Fodor के इस Swiss-Army-knife ढांचे को Annette Karmiloff-Smith की चुनौती के सामने खड़ा करता है: क्या पता mental modules जन्म से रेडीमेड न हों, बल्कि बच्चे के दुनिया से जुड़ने पर धीरे-धीरे बनते (’modularization’) हों?',
       readingGuides: [
         {
           citation: 'Fodor, J. (1985) — Précis of The Modularity of Mind (BBS, 8, pp. 1–42)',
@@ -65,6 +69,10 @@ const suite: CourseStudySuite = {
             'Fodor divides the mind into three layers: raw senses (transducers), fast specialized "input systems" (modules) for sight and language, and slow, open-ended "central systems" for general reasoning. Modules are "informationally encapsulated"—meaning they wear blinders and ignore outside beliefs, which explains why optical illusions fool us even when we know better. Meanwhile, big-picture thinking stays too messy and interconnected to model easily!',
           deepInsight:
             'Fodor distinguishes domain-specific, mandatory, fast, and informationally encapsulated input modules from isotropic and Quinean central systems responsible for belief fixation. Crucially, "Fodor’s First Law of the Nonexistence of Cognitive Science" argues that precisely because central cognition is non-modular and globally sensitive, computational cognitive science can rigorously model only peripheral modular processes.',
+          simpleTakeawayHi:
+            'Fodor मन को तीन परतों में बांटते हैं: कच्ची इंद्रियां (transducers), देखने और भाषा जैसे काम के लिए तेज़ और खास ’input systems’ (modules), और सामान्य सोच-विचार के लिए धीमे, खुले ’central systems’। Modules ’informationally encapsulated’ होते हैं — यानी उन पर आंखों की पट्टी बंधी होती है और वे बाहर की मान्यताओं को अनदेखा करते हैं, तभी तो हमें पता होने के बाद भी illusions धोखा दे देते हैं। उधर बड़ी तस्वीर वाली सोच इतनी उलझी होती है कि उसका कंप्यूटर मॉडल बनाना लगभग नामुमकिन है!',
+          deepInsightHi:
+            'Fodor domain-specific, अनिवार्य, तेज़ और informationally encapsulated input modules को विश्वास तय करने वाले isotropic और Quinean central systems से अलग करते हैं। खास बात यह है कि ’Fodor’s First Law of the Nonexistence of Cognitive Science’ कहता है कि चूंकि central cognition non-modular और हर तरफ से संवेदनशील है, इसलिए computational cognitive science केवल परिधीय modular प्रक्रियाओं का ही सटीक मॉडल बना सकता है।',
         },
         {
           citation: 'D’Souza, D., & Karmiloff-Smith, A. (2011) — When Modularization Fails to Occur',
@@ -72,6 +80,10 @@ const suite: CourseStudySuite = {
             'If a child has a genetic condition like Williams syndrome, they might speak fluently yet struggle badly with simple puzzles or math. Some theorists claimed this proves the brain has neat, separate pre-wired modules—one intact, one broken. D’Souza and Karmiloff-Smith show that’s wrong: even the "good" skill works differently underneath! Specialization is a gradual developmental result—"modularization"—not a pre-installed factory setting.',
           deepInsight:
             'Critiquing the adult neuropsychology assumption of "residual normality" in developmental disorders, D’Souza and Karmiloff-Smith advance a neuroconstructivist model of gradual "modularization." Demonstrating that atypical brains exhibit subtle cross-domain cascades rather than isolated spared modules, they argue that domain-specificity emerges dynamically over ontogeny rather than being genetically prespecified at birth.',
+          simpleTakeawayHi:
+            'अगर किसी बच्चे को Williams syndrome जैसी आनुवंशिक स्थिति हो, तो वह बड़ी आसानी से अच्छी बातें कर सकता है लेकिन आसान पहेलियों या गणित में बहुत जूझता है। कुछ सिद्धांतकारों ने कहा कि इससे साबित होता है कि दिमाग में अलग-अलग जन्मजात modules हैं — एक ठीक और एक टूटा हुआ। D’Souza और Karmiloff-Smith दिखाते हैं कि यह गलत है: जो कौशल ’अच्छा’ दिख रहा है वह भी भीतर से बिल्कुल अलग तरीके से काम कर रहा होता है! विशेषता जन्मजात factory setting नहीं, बल्कि विकास के साथ धीरे-धीरे बनने वाली प्रक्रिया (’modularization’) है।',
+          deepInsightHi:
+            'विकासात्मक विकारों में वयस्क तंत्रिका-मनोविज्ञान की ’residual normality’ की धारणा की आलोचना करते हुए D’Souza और Karmiloff-Smith धीरे-धीरे होने वाले ’modularization’ का एक neuroconstructivist मॉडल रखते हैं। यह दिखाकर कि असामान्य मस्तिष्कों में अलग-अलग बचे हुए modules के बजाय सूक्ष्म cross-domain असर दिखते हैं, वे तर्क देते हैं कि domain-specificity जन्म से DNA में तय होने के बजाय पूरे विकास के दौरान गतिशील रूप से उभरती है।',
         },
       ],
       concepts: [
@@ -79,6 +91,10 @@ const suite: CourseStudySuite = {
           id: 'dse57_u1_c1',
           name: 'Fodorian Cognitive Architecture: Transducers, Input Systems, and Central Systems',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Jerry Fodor (1985) के मुताबिक मन न तो एक साधारण कंप्यूटर है और न ही पूरी तरह बिखरे टुकड़े, बल्कि इसकी **तीन परतें** हैं: **transducers** (जो रोशनी-आवाज़ को न्यूरॉन संकेतों में बदलते हैं), **input systems / modules** (जैसे airport के X-ray scanner जो सिर्फ बैग की जांच करते हैं, न कि यात्री की खबर पढ़ते हैं), और **central systems** (जो जासूस के briefing room की तरह सब कुछ जोड़कर फैसले लेते हैं)।',
+          simpleDeepHi:
+            'Fodor के 1985 Précis में मानसिक क्षमताओं को ’horizontal’ (memory, attention — जो हर विषय में काम करें) और ’vertical’ (domain-specific, Franz Joseph Gall से प्रेरित) में बांटा गया है। Input modules कुल 9 लक्षण दिखाते हैं — जैसे तेज़, mandatory, shallow outputs, तय neural architecture और सबसे अहम, **informational encapsulation**।',
           layer1_whatIsIt:
             'Jerry Fodor proposes that the mind is not a single uniform general-purpose computer, nor a collection of completely separate minds. Instead, it has three sequential layers: transducers (which convert physical stimuli like light or sound into neural codes), input systems (specialized “modules” for vision, hearing, and linguistic parsing), and central systems (domain-general reasoning and belief fixation). Only input systems are modular.',
           layer2_whyItMattersAndAnalogy:
@@ -96,6 +112,10 @@ const suite: CourseStudySuite = {
           id: 'dse57_u1_c2',
           name: 'Informational Encapsulation, Isotropy, and Fodor’s First Law',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**Informational encapsulation** का मतलब है कि किसी input module के काम करते समय वह हमारे central cognition में रखी बाकी जानकारियों से मदद नहीं ले सकता — जैसे Müller-Lyer रेखाओं को स्केल से बराबर नाप लेने के बाद भी आंख का गहराई वाला module उन्हें अलग ही देखता है। इसके उलट central cognition **isotropic** (कोई भी जानकारी कहीं से भी जुड़ सकती है) और **Quinean** (पूरी व्यवस्था की सुसंगतता देखी जाती है) होता है।',
+          simpleDeepHi:
+            'Fodor encapsulation को ही ’essence of modularity’ मानते हैं — यानी यह domain specificity से भी बड़ा लक्षण है। चूंकि central सोच पूरी दुनिया के ज्ञान के लिए खुली (isotropic और Quinean) है, इसलिए कोई कंप्यूटर प्रोग्राम उसका मॉडल नहीं बना सकता; इसी को Fodor अपना निराशावादी **First Law of the Nonexistence of Cognitive Science** कहते हैं।',
           layer1_whatIsIt:
             'Informational encapsulation means an input module’s internal processing cannot access the broader database of beliefs, expectations, and desires stored in central cognition. By contrast, central cognition is both isotropic (any belief might become relevant to evaluating any other) and Quinean (beliefs are judged holistically by overall coherence and simplicity). Because central systems lack encapsulation, Fodor concludes that cognitive science can explain input modules computationally, but not central thought.',
           layer2_whyItMattersAndAnalogy:
@@ -113,6 +133,10 @@ const suite: CourseStudySuite = {
           id: 'dse57_u1_c3',
           name: 'Developmental Modularization and the Critique of Residual Normality',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Dean D’Souza और Annette Karmiloff-Smith (2011) विकास की तस्वीर उलट देते हैं: बच्चे के दिमाग को बने-बनाए Lego bricks का किला मत मानिए जहाँ एक ईंट टूटने पर बाकी ईंटें बिल्कुल पहले जैसी बची रहें, बल्कि एक परतदार केक समझिए जहाँ शुरुआत की एक कमी पूरे स्वाद और बनावट को बदल देती है। Modules जन्म से फिट नहीं होते, बल्कि समय और अनुभव के साथ **modularization** से बनते हैं।',
+          simpleDeepHi:
+            'वे तीन कदमों में अपनी बात रखते हैं: नवजात शिशु में कड़े domain-specific modules नहीं बल्कि सूक्ष्म **domain-relevant biases** होते हैं; विकासात्मक बदलाव से ये इलाके विशेषज्ञ बनते हैं; और **Williams syndrome** में भाषा अच्छी दिखने के बावजूद भीतर से प्रक्रिया अलग होती है — जो वयस्क मॉडल की **residual normality** धारणा को गलत साबित करती है।',
           layer1_whatIsIt:
             'Dean D’Souza and Annette Karmiloff-Smith (2011) invert Fodor’s picture of development: modules are not pre-packaged biological givens present at birth; rather, modularization is an active, gradual developmental process through which initially plastic, widely interconnected brain circuits specialize over time. When early low-level neurodevelopmental constraints go awry—as in Williams Syndrome—modularization itself fails or unfolds atypically, refuting the nativist claim that disorders leave untouched “intact” innate modules alongside “broken” ones.',
           layer2_whyItMattersAndAnalogy:
@@ -211,6 +235,8 @@ const suite: CourseStudySuite = {
         'This unit examines two powerful challenges to innate, encapsulated modularity. First, Jesse Prinz (2006) systematically attacks Fodor’s and evolutionary psychology’s modularity criteria—arguing that perception and cognition are heavily permeated by top-down expectations, context, and learned expertise rather than encapsulated innate mechanisms. Second, Paul Griffiths and Karola Stotz (2000) bring Developmental Systems Theory (DST) from philosophy of biology into cognitive science, dismantling the “genetic blueprint” model and showing how human cognition grows through multi-level interactions across genetic, cellular, organismal, and environmental resources.',
       simpleIntro:
         'Do your eyes really wear blinders against what you think and feel, or can top-down beliefs and expertise actually reshape how you perceive? And is it even useful anymore to ask whether a trait is "50% innate genes and 50% learned environment"? Unit 2 pushes back hard against static modularity. Jesse Prinz argues that what looks like rigid innate modules often turns out to be flexible, learned habits and top-down influence. Then Paul Griffiths and Karola Stotz introduce Developmental Systems Theory, showing that genes, cells, parents, and culture build the mind together as equal partners.',
+      simpleIntroHi:
+        'क्या आपकी आंखें सचमुच आपकी सोच और उम्मीदों से बंद रहती हैं, या फिर आपका ज्ञान और अनुभव सीधे इस बात को बदल सकता है कि आप क्या देखते हैं? और क्या यह पूछना भी अब सही है कि कोई गुण ’50% जन्मजात जीन से आया और 50% माहौल से सीखा गया’? Unit 2 जड़ modularity का कड़ा विरोध करता है। Jesse Prinz बताते हैं कि जो जन्मजात modules दिखते हैं, वे अक्सर लचीली सीखी हुई आदतें और top-down असर होते हैं। फिर Paul Griffiths और Karola Stotz Developmental Systems Theory लाकर दिखाते हैं कि जीन, कोशिकाएं, माता-पिता और संस्कृति बराबर के साझेदार बनकर मन गढ़ते हैं।',
       readingGuides: [
         {
           citation: 'Prinz, J. J. (2006) — Is the Mind Really Modular? (pp. 22–36)',
@@ -218,6 +244,10 @@ const suite: CourseStudySuite = {
             'Fodor claimed that modules are sealed off, fast, and born ready. Jesse Prinz tests every single item on Fodor’s checklist and finds cracks everywhere. Expert birdwatchers or radiologists train their eyes to see patterns novices miss, and expectations constantly color what we hear or see. Rather than fixed hardware compartments, much of our brain works through flexible, learned specialization.',
           deepInsight:
             'Prinz systematically dismantles Fodor’s nine diagnostic criteria for modularity—especially informational encapsulation, innateness, and domain specificity. Citing evidence of top-down cognitive penetration (how expectations, attention, and concepts modulate early perception) and acquired expertise, Prinz argues that apparent modularity reflects automatized learning and functional specialization rather than hardwired, impenetrable mental organs.',
+          simpleTakeawayHi:
+            'Fodor का दावा था कि modules बंद, तेज़ और जन्म से तैयार होते हैं। Jesse Prinz Fodor की इस सूची के हर एक बिंदु को परखते हैं और हर जगह दरारें ढूंढ निकालते हैं। माहिर पक्षी-प्रेमी या रेडियोलॉजिस्ट अपनी आंखों को ऐसे पैटर्न देखने की ट्रेनिंग दे लेते हैं जो आम लोग नहीं देख पाते, और हमारी उम्मीदें लगातार तय करती हैं कि हम क्या सुनते या देखते हैं। पक्के हार्डवेयर डिब्बों के बजाय, हमारा दिमाग काफी हद तक लचीली और सीखी हुई विशेषज्ञता से चलता है।',
+          deepInsightHi:
+            'Prinz Fodor के नौ modularity मानदंडों — खासकर informational encapsulation, innateness और domain specificity — को एक-एक कर ध्वस्त करते हैं। Top-down cognitive penetration (कि उम्मीदें, ध्यान और अवधारणाएं शुरुआती बोध को कैसे बदलती हैं) और अर्जित विशेषज्ञता के प्रमाण देते हुए Prinz तर्क देते हैं कि कथित modularity जन्मजात अभेद्य मानसिक अंगों के बजाय स्वचालित सीखने और कार्यात्मक विशेषज्ञता का नतीजा है।',
         },
         {
           citation: 'Griffiths, P. E., & Stotz, K. (2000) — How the Mind Grows (Synthese, 122, pp. 29–51)',
@@ -225,6 +255,10 @@ const suite: CourseStudySuite = {
             'Trying to split a person’s mind into "what came from DNA" versus "what came from upbringing" is like asking whether the area of a rectangle comes more from its length or its width! Griffiths and Stotz introduce Developmental Systems Theory: genes do not hold a magic blueprint inside a closed box; a mind grows out of a whole web of DNA, cells, physical bodies, and cultural environments working side by side.',
           deepInsight:
             'Applying Developmental Systems Theory (DST) to cognitive science, Griffiths and Stotz defend the "causal parity thesis" against evolutionary psychology’s gene-centric nativism. Dismantling the classical innate/acquired dichotomy, they conceptualize cognitive development as dynamic epigenetic reconstruction across nested biological, ecological, and sociocultural matrices—where environmental scaffolds are just as evolutionarily inherited as DNA sequences.',
+          simpleTakeawayHi:
+            'किसी इंसान के मन को ’DNA से क्या आया’ और ’परवरिश से क्या आया’ में बांटने की कोशिश वैसी ही है जैसे पूछना कि किसी आयत का क्षेत्रफल उसकी लंबाई से ज़्यादा आता है या चौड़ाई से! Griffiths और Stotz Developmental Systems Theory (DST) पेश करते हैं: जीन किसी बंद बक्से में रखा जादुई नक्शा नहीं हैं; एक मन DNA, कोशिकाओं, शरीर और सांस्कृतिक माहौल के एक पूरे जाल के साथ मिलकर बढ़ता है।',
+          deepInsightHi:
+            'Cognitive science पर Developmental Systems Theory (DST) लागू करते हुए Griffiths और Stotz विकासवादी मनोविज्ञान के जीन-केंद्रित nativism के खिलाफ ’causal parity thesis’ का बचाव करते हैं। क्लासिकल innate/acquired विभाजन को तोड़कर वे संज्ञानात्मक विकास को जैविक, पारिस्थितिक और सामाजिक-सांस्कृतिक परतों में गतिशील epigenetic पुनर्निर्माण के रूप में देखते हैं — जहाँ पर्यावरणीय सहारे भी DNA जितना ही पीढ़ी-दर-पीढ़ी विरासत में मिलते हैं।',
         },
       ],
       concepts: [
@@ -232,6 +266,10 @@ const suite: CourseStudySuite = {
           id: 'dse57_u2_c1',
           name: 'Prinz’s Anti-Modularity Critique: Top-Down Penetration and Learned Expertise',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Jesse Prinz (2006) साफ कहते हैं कि हमारा मन असली अर्थ में **modular नहीं है** — न तो उच्च सोच में और न ही शुरुआती इंद्रियों में। मानिए कोई कहे कि आपके फोन में अंग्रेज़ी पढ़ने, रेसिपी पढ़ने और पक्षी पहचानने के लिए तीन बंद हार्डवेयर चिप लगे हैं, जबकि अंदर एक ही लचीला प्रोसेसर है जो software और अभ्यास से अलग-अलग काम सीख लेता है; ऐसे ही **top-down penetration** और अभ्यास हमारी इंद्रियों के काम करने का तरीका बदल देते हैं।',
+          simpleDeepHi:
+            'Prinz Fodor की कसौटी को सबूतों से काटते हैं: **phonemic restoration** और **McGurk effect** साबित करते हैं कि भाषा व दृष्टि आपस में खुले हैं (no strict encapsulation); **Greeble expertise** जैसे प्रयोग दिखाते हैं कि जन्मजात चेहरा-मॉड्यूल जैसी दिखने वाली चीज़ अभ्यास से बनती है; और पुरानी सोच की तुलना में दिमाग में cross-talk और प्लास्टिसिटी बहुत गहरी है।',
           layer1_whatIsIt:
             'Jesse Prinz argues that the mind is NOT truly modular—not even in peripheral perception, let alone in central thought. When we examine real psychological and neuroscientific data, supposed modules routinely violate Fodor’s key criteria: they are penetrated by top-down beliefs and attention, they are not strictly localized or isolated, and apparent “innate domain-specific modules” (like face recognition) are often products of intensive learned expertise.',
           layer2_whyItMattersAndAnalogy:
@@ -249,6 +287,10 @@ const suite: CourseStudySuite = {
           id: 'dse57_u2_c2',
           name: 'Developmental Systems Theory (DST) and the Causal Parity Thesis',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Paul Griffiths और Karola Stotz (2000) इस मशहूर विचार को नकारते हैं कि जीन मन का एक ’blueprint’ रखते हैं और पर्यावरण बस उसे चालू करता है। सोचिए कोई पूछे कि वायलिन की धुन लकड़ी से आती है, तार से, या बजाने वाले के हाथ से — साफ है कि धुन सबके मेल से बनती है! **Developmental Systems Theory (DST)** इसी को **Causal Parity Thesis** कहती है: मन बनने में DNA और माहौल का बराबरी का कारण-हिस्सा है।',
+          simpleDeepHi:
+            'DST तीन बड़े कदम उठाती है: पहला **Causal Parity** (जीन बनाम सीखने का बंटवारा असंगत है); दूसरा **Extended Inheritance** (मां के अंडे का रसायन, घोंसला, भाषा और औज़ार भी अगली पीढ़ी को विरासत में मिलते हैं); और तीसरा **Niche Construction** (जीव खुद ऐसा माहौल गढ़ते हैं जो उनके विकास को दिशा देता है)।',
           layer1_whatIsIt:
             'Paul Griffiths and Karola Stotz (2000) reject the widespread idea that genes contain a “program” or “blueprint” for innate mental modules while the environment merely triggers or tweaks them. Instead, under Developmental Systems Theory (DST), cognition grows out of an entire developmental matrix of interacting resources—genetic, cellular, organismal, ecological, and cultural—none of which holds privileged instructional monopoly over the phenotype.',
           layer2_whyItMattersAndAnalogy:
@@ -266,6 +308,10 @@ const suite: CourseStudySuite = {
           id: 'dse57_u2_c3',
           name: 'Dismantling the Innate vs. Acquired Dichotomy via Epigenetic Matrices',
           tier: 'Expert',
+          simpleBasicsHi:
+            'आम बहस पूछती है कि कोई दिमाग की खूबी **innate** (जन्म से DNA में पक्की) है या **acquired** (अनुभव से सीखी)। पक्षियों के गाने को देखिए: हर पीढ़ी के पक्षी अपनी प्रजाति का गीत ठीक वैसे ही गाते हैं — इसलिए नहीं कि गाना DNA में रिकॉर्ड है, बल्कि इसलिए कि चूजे उसी घोंसले में पैदा होते हैं जहाँ बड़े पक्षी गाते हैं और सुनने के अंग सही समय पर तैयार होते हैं; इस तरह पुरानी द्विभाजन (binary) टूट जाती है।',
+          simpleDeepHi:
+            'Griffiths और Stotz दिखाते हैं कि evolutionary psychology ’हर सामान्य व्यक्ति में मिलने वाली उपयोगी खूबी’ से सीधे ’जन्मजात जीन मॉड्यूल’ पर छलांग लगा देती है। असल बात यह है कि **phylogenetic recurrence** यानी हर पीढ़ी में दोहराव बिना किसी genetic preformation के भी पूरे developmental matrix के बार-बार मिलने से होता है — जिसे **canalization**, timing और environmental scaffolding चलाते हैं।',
           layer1_whatIsIt:
             'Standard modularity debates ask whether cognitive structures are “innate” (genetically hardwired) or “acquired” (learned from experience). Griffiths and Stotz argue that this binary collapses once we understand epigenesis: traits that reliably reappear across generations in every normal member of a species do so because the whole developmental matrix recurs, not because a module was pre-formed in the genome.',
           layer2_whyItMattersAndAnalogy:
@@ -363,6 +409,8 @@ const suite: CourseStudySuite = {
         'Unit 3 presents the evolutionary and computational counteroffensive: the Massive Modularity Thesis (MMT). First, H. Clark Barrett and Robert Kurzban (2006; listed as 2000 in the DU syllabus PDF) reframe the entire debate, arguing that modularity must be defined by evolutionary functional specialization and proprietary input criteria rather than Fodor’s rigid peripheral checklist. Second, Peter Carruthers (2006) constructs the philosophical and computational case for why not just perception, but central cognition itself—reasoning, decision-making, social cognition—must consist of hierarchically organized, frugally encapsulated modules.',
       simpleIntro:
         'If a Swiss Army knife only had two blades (vision and language) plus one vague "general thinking" blob, how could early humans ever have survived predators, raised babies, detected cheaters, and navigated tribes quickly enough? Unit 3 presents the bold counter-attack from Evolutionary Psychology: "Massive Modularity." H. Clark Barrett, Robert Kurzban, and Peter Carruthers argue that almost the entire mind—not just the senses, but reasoning, emotions, and social smarts—is made of hundreds of specialized evolutionary adaptations, updated to allow flexible, creative thinking.',
+      simpleIntroHi:
+        'अगर एक Swiss Army knife में सिर्फ दो ब्लेड (देखना और भाषा) हों और बाकी सब एक धुंधला ’general thinking’ का ढेर हो, तो शुरुआती इंसान शिकारियों से बचते हुए, बच्चों को पालते हुए, धोखेबाज़ों को पहचानते हुए और कबीले में रहते हुए इतनी तेज़ी से कैसे बच पाए? Unit 3 Evolutionary Psychology का दमदार जवाब लेकर आता है: ’Massive Modularity’। H. Clark Barrett, Robert Kurzban और Peter Carruthers तर्क देते हैं कि लगभग पूरा का पूरा दिमाग — सिर्फ इंद्रियां नहीं, बल्कि तर्क, भावनाएं और सामाजिक समझ भी — सैकड़ों खास विकासवादी औज़ारों से बना है, जो मिलकर लचीली और रचनात्मक सोच पैदा करते हैं।',
       readingGuides: [
         {
           citation: 'Barrett, H. C., & Kurzban, R. (2006/2000) — Modularity in Cognition: Framing the Debate',
@@ -370,6 +418,10 @@ const suite: CourseStudySuite = {
             'Many critics dismissed modularity because they thought a "module" had to be completely deaf to everything outside it, like Fodor’s strict input boxes. Barrett and Kurzban refresh the whole debate: think of modules not as bricked-up caves, but as specialized tools in software—built by evolution to process specific types of information efficiently while still passing useful results to one another.',
           deepInsight:
             'Barrett and Kurzban reframe modularity away from Fodorian strict encapsulation toward "functional specialization" shaped by natural selection. Clarifying that domain specificity concerns the formal properties of inputs a system processes rather than rigid isolation, they dissolve apparent contradictions between evolutionary modularity, developmental plasticity, and cross-system communication.',
+          simpleTakeawayHi:
+            'कई आलोचकों ने modularity को सिर्फ इसलिए खारिज कर दिया क्योंकि उन्हें लगा ’module’ को Fodor के सख्त बक्सों जैसा होना ज़रूरी है जो बाहर की किसी बात को न सुनें। Barrett और Kurzban पूरी बहस को नया मोड़ देते हैं: modules को बंद गुफाओं जैसा मत समझिए, बल्कि software के खास औज़ारों जैसा सोचिए — जिन्हें evolution ने खास तरह की जानकारी को तेज़ी से संभालने के लिए बनाया है, पर जो आपस में ज़रूरी नतीजे बांट सकते हैं।',
+          deepInsightHi:
+            'Barrett और Kurzban modularity को Fodorian सख्त encapsulation से हटाकर प्राकृतिक चयन द्वारा गढ़ी गई ’functional specialization’ पर ले आते हैं। यह साफ करते हुए कि domain specificity किसी सिस्टम द्वारा संभाली जाने वाली जानकारी के औपचारिक गुणों से जुड़ी है न कि कठोर अलगाव से, वे evolutionary modularity, विकासवादी लचीलेपन और अंतर-प्रणाली संवाद के बीच के ऊपरी विरोधाभासों को खत्म कर देते हैं।',
         },
         {
           citation: 'Carruthers, P. (2006) — The Case for Massively Modular Models of Mind (pp. 3–21)',
@@ -377,6 +429,10 @@ const suite: CourseStudySuite = {
             'Why couldn’t the mind just be one big general-purpose computer? Carruthers gives the "tractability argument": a single all-purpose brain trying to check every fact it knows before making a quick decision would freeze up from overload, like a laptop crashing with ten thousand tabs open. Only a mind organized into focused, semi-encapsulated modules can act fast—and even combine ideas creatively through hierarchical teamwork.',
           deepInsight:
             'Carruthers defends massive modularity against Fodorian skepticism through computational tractability (combinatorial explosion forces cognitive systems to use frugal, narrow-scope encapsulation) and evolutionary design constraints. Abandoning Fodor’s rigid central/peripheral divide, he models domain-general flexibility as emerging from hierarchical coordination among specialized modules—plus language acting as an inter-modular workspace.',
+          simpleTakeawayHi:
+            'दिमाग सिर्फ एक बड़ा general-purpose कंप्यूटर क्यों नहीं हो सकता? Carruthers ’tractability argument’ देते हैं: एक सर्व-कार्य-सक्षम दिमाग जो कोई छोटा फैसला लेने से पहले अपनी हर जानकारी जांचने बैठे, वह overload से जाम हो जाएगा — ठीक वैसे ही जैसे दस हज़ार tabs खुलने पर laptop hang हो जाता है। केवल केंद्रित, कम दायरे में बंद modules में बंटा दिमाग ही तेज़ी से काम कर सकता है और hierarchical तालमेल से रचनात्मक सोच भी बना सकता है।',
+          deepInsightHi:
+            'Carruthers Fodorian संदेहवाद के खिलाफ computational tractability (combinatorial explosion दिमाग को किफायती, narrow-scope encapsulation अपनाने पर मजबूर करता है) और विकासवादी डिज़ाइन सीमाओं के ज़रिए massive modularity का बचाव करते हैं। Fodor के कठोर केंद्रीय/बाहरी बंटवारे को छोड़कर वे बताते हैं कि domain-general लचीलापन विशेषज्ञ modules के hierarchical समन्वय और एक अंतर-मॉड्यूलर workspace के रूप में भाषा से उभरता है।',
         },
       ],
       concepts: [
@@ -384,6 +440,10 @@ const suite: CourseStudySuite = {
           id: 'dse57_u3_c1',
           name: 'Functional Specialization and the Reframing of Modularity',
           tier: 'Basic',
+          simpleBasicsHi:
+            'H. Clark Barrett और Robert Kurzban (2006) कहते हैं कि massive modularity के आलोचक गलत निशाने पर तीर चला रहे हैं। एक module को न तो पूरी तरह अनसुना होना ज़रूरी है और न ही दिमाग की किसी एक जगह पर बंद होना — उसकी असली पहचान **functional specialization** है। जैसे आपके शरीर में लिवर और किडनी अपने-अपने रासायनिक कामों में विशेषज्ञ होने के बावजूद पूरे खून के बहाव से जुड़े रहते हैं, वैसे ही दिमाग के औज़ार काम करते हैं।',
+          simpleDeepHi:
+            'Barrett और Kurzban Fodor की नौ बिंदुओं वाली सूची को अलग रखकर दिखाते हैं कि स्वचालित होना, ऊपर-ऊपर के नतीजे देना या पूर्ण अलगाव होना सिर्फ ऊपरी लक्षण हैं। असली बात यह है कि हर module अपने **proprietary input criteria** के आधार पर खास जानकारी को संसाधित करने के लिए बना होता है, जबकि बाकी systems से जानकारी का आदान-प्रदान भी हो सकता है।',
           layer1_whatIsIt:
             'H. Clark Barrett and Robert Kurzban argue that critics of massive modularity are attacking the wrong target. A cognitive module does not need to be reflexively automatic, completely sealed off from all other knowledge, or crammed into one neat anatomical blob of cortex. What makes a system modular is “functional specialization”: it evolved or developed to perform a specific information-processing job using proprietary input criteria and specialized rules.',
           layer2_whyItMattersAndAnalogy:
@@ -401,6 +461,10 @@ const suite: CourseStudySuite = {
           id: 'dse57_u3_c2',
           name: 'Carruthers’s Tractability Argument & Narrow-Scope Encapsulation',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Peter Carruthers (2006) Fodor की केंद्रीय सोच वाली तस्वीर को उलट देते हैं। सोचिए आपकी रसोई में आग लग जाए और फैसला लेने से पहले आपके दिमाग को अपनी हर मान्यता — प्राचीन रोम के बर्तन, चाय की कीमत, prime numbers — से मिलान करके देखना पड़े कि पानी डालना सही है या नहीं; एक सीमित समय वाले दिमाग के लिए यह **combinatorial explosion** उसे पूरी तरह जाम कर देगा! इसलिए उच्च सोच को भी तेज़ **narrow-scope encapsulation** वाले modules की ज़रूरत होती है।',
+          simpleDeepHi:
+            'Carruthers तीन चरणों में तर्क रखते हैं: पहला, सीमित संसाधनों वाले मस्तिष्क के सामने **Frame Problem** और combinatorial explosion खड़ा होता है; दूसरा, केवल कम और खास जानकारी पढ़ने वाले **frugal, narrow-scope modules** ही वास्तविक समय में फैसले ले सकते हैं; और तीसरा, विकासवादी चयन ऐसी ही किफायती व्यवस्था को चुनता है।',
           layer1_whatIsIt:
             'Peter Carruthers (2006) turns Fodor’s own picture of central cognition upside down. Fodor claimed central thinking is holistic and Quinean, consulting any belief in the mind. Carruthers replies that a finite biological brain trying to search its entire web of beliefs in real time would freeze from “combinatorial explosion.” Therefore, even central reasoning must rely on frugally encapsulated, task-specific modules.',
           layer2_whyItMattersAndAnalogy:
@@ -418,6 +482,10 @@ const suite: CourseStudySuite = {
           id: 'dse57_u3_c3',
           name: 'Hierarchical Modular Organization and Domain-General Flexibility',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अगर दिमाग में सिर्फ खास कामों वाले modules हैं, तो इंसान कविता कैसे लिखता है या विज्ञान के नए विचार कैसे जोड़ता है? इसे एक **orchestra** या smartphone के apps जैसा समझिए: कैमरा ऐप रास्ता नहीं बता सकता और बांसुरी ड्रम नहीं बजा सकती, लेकिन जब एक मुख्य प्रणाली उनके तयशुदा नतीजों को जोड़ती है — यानी **hierarchically organized** नेटवर्क में — तो बिल्कुल नई और लचीली सोच पैदा होती है।',
+          simpleDeepHi:
+            'Barrett & Kurzban और Carruthers दोनों दिखाते हैं कि उच्च स्तरीय modules (जैसे Theory of Mind) निचले स्तर के modules के नतीजों का इस्तेमाल करते हैं (producer/consumer interfaces)। इसके साथ ही **natural language** अलग-अलग modules के विचारों को एक साथ लाकर जोड़ने वाले साझा workspace का काम करती है।',
           layer1_whatIsIt:
             'If the mind consists entirely of specialized modules, how do humans write poetry, invent physics, or combine ideas across completely unrelated domains? Massive modularists answer that the mind is not a flat bag of disconnected tools; it is a *hierarchically organized*, selectively interconnected network of modules whose outputs feed higher-level integrative consumer systems—including natural language.',
           layer2_whyItMattersAndAnalogy:
@@ -515,6 +583,8 @@ const suite: CourseStudySuite = {
         'Unit 4 moves into the biological and genetic core of the modularity controversy. First, Sylvain Sirois and collaborators (2008) synthesize Neuroconstructivism—arguing that cognitive representations are progressively sculpted by experience-dependent neural development constrained by genes, cellular environments, inter-regional brain interactions, embodiment, and social context. Second, Kathryn Plaisance, Thomas Reydon, and Mehmet Elgin (2012) analyze one of the most famous anti-modularity arguments in philosophy of biology—the “gene counting argument”—and show why both sides misunderstand gene concepts and genotype–phenotype mapping.',
       simpleIntro:
         'If you ever heard someone claim "our brains must have hundreds of separate evolutionary modules because we have 20,000 genes," Unit 4 is ready to show why biology is far more subtle—and far more fascinating—than counting DNA beads! Neuroconstructivists like Sylvain Sirois and Mark Johnson trace how neurons talk to each other inside a growing brain, inside a moving body, inside a rich social world. Then, Kathryn Plaisance, Thomas Reydon, and Mehmet Elgin expose why the popular "gene-counting argument" misunderstands what genes actually do.',
+      simpleIntroHi:
+        'अगर आपने कभी किसी को यह कहते सुना हो कि ’हमारे पास लगभग 20,000 जीन हैं, तो हमारे दिमाग में सैकड़ों अलग विकासवादी modules कैसे बन सकते हैं?’, तो Unit 4 दिखाने के लिए तैयार है कि जीवविज्ञान DNA के मोती गिनने से कहीं ज़्यादा सूक्ष्म और दिलचस्प है! Sylvain Sirois और Mark Johnson जैसे neuroconstructivists बताते हैं कि न्यूरॉन्स एक बढ़ते दिमाग के भीतर, एक चलते शरीर के भीतर और एक सामाजिक दुनिया के भीतर कैसे आपस में बात करते हैं। फिर Kathryn Plaisance, Thomas Reydon और Mehmet Elgin उजागर करते हैं कि मशहूर ’gene-counting argument’ जीन के काम को ही गलत समझता है।',
       readingGuides: [
         {
           citation: 'Sirois, S., et al. (2008) — Précis of Neuroconstructivism (BBS, 31[3], pp. 321–331)',
@@ -522,6 +592,10 @@ const suite: CourseStudySuite = {
             'Imagine watching a city grow: neighborhoods specialize into markets, harbors, and quiet streets not because a tiny map dictated every brick in advance, but because rivers, roads, and people interact over time. Neuroconstructivism explains brain development the same way—through "encellment" (cells influencing neighbors), "embrainment" (regions shaping regions), "embodiment" (a growing body moving), and "ensocialment" (learning with others).',
           deepInsight:
             'Sirois and colleagues synthesize developmental cognitive neuroscience into "neuroconstructivism," grounded in probabilistic epigenesis and interactive specialization. Rejecting both static nativism and blank-slate empiricism, they formalize how partial, context-dependent representations emerge across nested constraints—encellment, embrainment, embodiment, and ensocialment—demonstrating how cortical specialization is an emergent outcome of activity-dependent competition and cooperation.',
+          simpleTakeawayHi:
+            'एक शहर को बसते हुए सोचिए: मोहल्ले बाज़ार, बंदरगाह और शांत गलियों में इसलिए नहीं बंटते कि पहले से हर ईंट का नक्शा तय था, बल्कि नदियों, सड़कों और लोगों के समय के साथ लेन-देन से बंटते हैं। Neuroconstructivism दिमाग के विकास को ऐसे ही समझाता है — ’encellment’ (कोशिकाओं का पड़ोसियों पर असर), ’embrainment’ (दिमागी हिस्सों का आपसी असर), ’embodiment’ (बढ़ते शरीर का हिलना-डुलना) और ’ensocialment’ (दूसरों के साथ सीखना)।',
+          deepInsightHi:
+            'Sirois और उनके साथी विकासात्मक संज्ञानात्मक तंत्रिका-विज्ञान को ’neuroconstructivism’ में ढालते हैं, जो probabilistic epigenesis और interactive specialization पर टिका है। स्थिर nativism और कोरी स्लेट वाले अनुभववाद दोनों को नकारते हुए वे बताते हैं कि आंशिक, संदर्भ-निर्भर प्रतिनिधित्व चार परतों — encellment, embrainment, embodiment और ensocialment — में गतिविधि-आधारित प्रतिस्पर्धा और सहयोग से उभरते हैं।',
         },
         {
           citation: 'Plaisance, K. S., Reydon, T. A. C., & Elgin, M. (2012) — Why the (Gene) Counting Argument Fails',
@@ -529,6 +603,10 @@ const suite: CourseStudySuite = {
             'Some opponents of massive modularity joked: "Humans only have about 20,000 genes—too few to code for hundreds of brain modules!" Others replied: "Oh, genes combine in trillions of ways, so we have plenty!" Plaisance, Reydon, and Elgin show both sides make the same mistake: genes aren’t little blueprints sitting one-to-one with mental traits; mapping DNA to a mind is vastly more interactive and indirect.',
           deepInsight:
             'Evaluating the "gene counting" debate between critics (like Ehrlich) and defenders (like Marcus) of massive modularity, Plaisance, Reydon, and Elgin expose flawed "blueprint" and one-to-one genotype–phenotype assumptions on both sides. Drawing on contemporary philosophy of biology, they show how pleiotropy, polygeny, and context-sensitive gene concepts render raw gene counts irrelevant to architectural debates about cognitive modularity.',
+          simpleTakeawayHi:
+            'Massive modularity के कुछ विरोधियों ने चुटकी ली: ’इंसानों में तो सिर्फ 20,000 जीन हैं — सैकड़ों दिमागी modules बनाने के लिए बहुत कम!’ बचाव करने वालों ने कहा: ’अरे, जीन खरबों तरीकों से मिल सकते हैं, तो हमारे पास काफी हैं!’ Plaisance, Reydon और Elgin दिखाते हैं कि दोनों पक्ष एक ही गलती कर रहे हैं: जीन मानसिक गुणों के साथ एक-के-बदले-एक रखे छोटे नक्शे नहीं हैं; DNA से मन बनने का रास्ता कहीं ज़्यादा आपसी और अप्रत्यक्ष है।',
+          deepInsightHi:
+            'Massive modularity के आलोचकों (जैसे Ehrlich) और समर्थकों (जैसे Marcus) के बीच चल रही ’gene counting’ बहस को परखते हुए Plaisance, Reydon और Elgin दोनों पक्षों की गलत ’blueprint’ और एक-से-एक genotype–phenotype मान्यताओं को उजागर करते हैं। समकालीन जीवविज्ञान-दर्शन के आधार पर वे दिखाते हैं कि pleiotropy, polygeny और संदर्भ-निर्भर जीन अवधारणाएं संज्ञानात्मक modularity की बहस में कच्ची जीन-गिनती को बेकार साबित करती हैं।',
         },
       ],
       concepts: [
@@ -536,6 +614,10 @@ const suite: CourseStudySuite = {
           id: 'dse57_u4_c1',
           name: 'Neuroconstructivism and Probabilistic Epigenesis',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Sylvain Sirois, Mark Johnson और उनके साथियों (2008) का **Neuroconstructivism** कहता है कि दिमाग का विकास पहले से बने कंक्रीट की सुरंग जैसा नहीं है, बल्कि एक नदी द्वारा पहाड़ काटकर घाटी बनाने जैसा है — जो पानी और चट्टान के लगातार मेल से बनता है। बच्चा एक खाली स्लेट भी नहीं है और न ही जन्मजात पक्के modules से भरा डिब्बा; दिमाग अनुभव के साथ खुद को गढ़ता है।',
+          simpleDeepHi:
+            'इस मॉडल के चार मुख्य स्तंभ हैं: बच्चा **proactive** होता है (आसपास के संकेतों को खुद ढूंढता है), **partial representations** (अधूरे, संदर्भ से जुड़े पैटर्न धीरे-धीरे पक्के होते हैं), दो-तरफा **probabilistic epigenesis**, और **chronotopy** (दिमागी बदलाव का सही समय उतना ही ज़रूरी है जितना उसकी जगह)।',
           layer1_whatIsIt:
             'Neuroconstructivism—synthesized by Sylvain Sirois, Michael Spratling, Michael Thomas, Gert Westermann, Denis Mareschal, and Mark Johnson (2008)—proposes that cognitive development is the progressive construction of mental representations through experience-dependent brain development. Rejecting both blank-slate empiricism and genetically pre-wired innate modules, it relies on “probabilistic epigenesis”: genes do not dictate finished modules; instead, genetic activity, neural firing, behavior, and environment continuously reshape one another.',
           layer2_whyItMattersAndAnalogy:
@@ -553,6 +635,10 @@ const suite: CourseStudySuite = {
           id: 'dse57_u4_c2',
           name: 'Encellment, Embrainment, Embodiment, and Interactive Specialization',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'आंखों वाला हिस्सा देखना और कानों वाला हिस्सा सुनना कैसे सीखता है? Nativist सोचता है कि जन्म से ही उन पर ’आंखों के लिए’ का टैग लगा है, जबकि रीवायरिंग के प्रयोग दिखाते हैं कि अगर आंखों के संकेत किसी दूसरे हिस्से में जाएं तो वह भी देखना सीख सकता है! Sirois et al. (2008) इसे चार परतों — **encellment, embrainment, embodiment, ensocialment** — से समझाते हैं।',
+          simpleDeepHi:
+            'इन चार परतों का क्रम यूं काम करता है: **Encellment** (न्यूरॉन्स का अपने पड़ोसी कोशिकाओं के रसायन से ढलना), **Embrainment** (**interactive specialization** के ज़रिए दिमागी क्षेत्रों का आपसी मुकाबला व तालमेल), **Embodiment** (हाथ-पैर और शरीर की गति का अनुभव बदलना), और **Ensocialment** (माता-पिता, भाषा और समाज का ढांचा जो सीखने को दिशा देता है)।',
           layer1_whatIsIt:
             'Sirois et al. (2008) identify nested levels of biological constraint that sculpt the developing mind: *encellment* (how each neuron develops in response to neighboring cells), *embrainment* (how brain regions co-develop through two-way connections with other brain regions), *embodiment* (how a growing body filters perception and guides action), and *ensocialment* (how physical and social environments shape experience). Together, these produce *interactive specialization* rather than isolated innate modules.',
           layer2_whyItMattersAndAnalogy:
@@ -570,6 +656,10 @@ const suite: CourseStudySuite = {
           id: 'dse57_u4_c3',
           name: 'Why the Gene Counting Argument Fails: Gene Concepts & Genotype–Phenotype Mapping',
           tier: 'Expert',
+          simpleBasicsHi:
+            'अक्सर कहा जाता है कि सिर्फ 20,000–25,000 जीन से सैकड़ों मानसिक modules कैसे बनेंगे? Plaisance, Reydon और Elgin (2012) बताते हैं कि यह वैसी ही गलती है जैसे कोई कहे कि 26 अक्षरों से लाखों अलग किताबें नहीं लिखी जा सकतीं या पियानो की 88 चाबियों से अनगिनत धुनें नहीं बज सकतीं! असल में **gene counting argument** दोनों पक्षों (समर्थक और विरोधी) के गलत ’blueprint’ मॉडल की वजह से फेल होता है।',
+          simpleDeepHi:
+            'वे तीन गंभीर कमियां उजागर करते हैं: पहला, **molecular gene** (DNA का टुकड़ा) और **evolutionary gene** को आपस में मिला देना; दूसरा, **pleiotropy** (एक जीन कई काम करे), **polygeny** (कई जीन मिलकर एक लक्षण बनाएं) और gene regulatory networks (GRNs) के जटिल **many-to-many** रिश्ते को नज़रअंदाज़ करना; और तीसरा, यह समझना कि जीन गिनती फेल होने का मतलब genetic determinism की जीत भी नहीं है।',
           layer1_whatIsIt:
             'Anti-modularists frequently use the “gene counting argument”: humans have only about 20,000–25,000 protein-coding genes, far too few to encode hundreds or thousands of distinct innate cognitive modules, so massive modularity must be biologically impossible. Kathryn Plaisance, Thomas Reydon, and Mehmet Elgin (2012) prove this argument fails completely—not because massive modularity is definitely true, but because the argument relies on a naive one-gene-to-one-trait assumption and conflates distinct biological concepts of the “gene.”',
           layer2_whyItMattersAndAnalogy:

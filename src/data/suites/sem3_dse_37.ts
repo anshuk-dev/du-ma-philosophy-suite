@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'For centuries, modern thinkers promised one grand storyline: use science and universal reason, and humanity will steadily march toward single answers about truth, progress, and justice. Yet the twentieth century witnessed world wars, colonial violence, and mass media turning life into endless advertisements and screens. Postmodern philosophy asks what happens when we stop believing in one tidy master narrative. Far from saying ’anything goes,’ thinkers like Lyotard, Derrida, Foucault, Baudrillard, and feminist critics ask how language slips, how power shapes who counts as ’normal,’ and whether we can still fight injustice after letting go of absolute, one-size-fits-all foundations.',
+    simpleOverviewHi:
+      'सदियों से आधुनिक चिंतकों ने एक सीधा और सुनहरा सपना दिखाया था: विज्ञान और सार्वभौमिक तर्क (**Reason**) का हाथ थाम लो, तो पूरी इंसानियत सच, तरक्की और इंसाफ के एक ही पक्के रास्ते पर आगे बढ़ जाएगी। लेकिन बीसवीं सदी ने विश्व युद्ध, औपनिवेशिक हिंसा और विज्ञापनों व स्क्रीन में डूबी दुनिया देखी। **Postmodernism** यही पूछता है कि जब हम एक ही बंधी-बंधाई महाकथा (**master narrative**) पर भरोसा करना छोड़ दें, तो क्या बचता है? इसका मतलब यह बिल्कुल नहीं कि ’सब कुछ चलता है’—बल्कि **Lyotard, Derrida, Foucault, Baudrillard** और **feminist** आलोचक पूछते हैं कि भाषा कैसे फिसलती है, ताकत किसे ’नॉर्मल’ ठहराती है, और बिना पक्की नींव के भी नाइंसाफी से कैसे लड़ा जा सकता है।',
     whatIsIt:
       '**Postmodernism (`DU DSE 37 / CBCS PHIL 402`, 4 Credits)** investigates the radical twentieth-century philosophical interrogation of **Enlightenment universalism, representational truth, sovereign subjectivity, consumer-media culture, and grand historical metanarratives**. Far from being a monolithic manifesto declaring “anything goes,” postmodern philosophy—spanning **Lyotard, Rorty, Derrida, Foucault, Jameson, Deleuze & Guattari, Baudrillard, Fraser & Nicholson, and Antonio & Kellner**—dismantles the picture of a detached, neutral Reason mirroring a pre-given objective world, asking instead how truth-claims, subjects, images, and social criticism are produced inside language, power-relations, and late-capitalist media.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Unit 1 establishes the philosophical terrain of postmodernism—tracing its intellectual lineage from Nietzsche’s critique of truth through post-structuralism (**Paul Sheehan 2006**, *“Postmodernism and Philosophy”*, pp. 20–42), dissecting **Jean-François Lyotard**’s aesthetic and political war on totality (**1993**, *“Answering the Question: What is Postmodernism?”*, pp. 38–46), and examining **Richard Rorty**’s neo-pragmatist displacement of metaphysical *Objectivity* by communal *Solidarity* (**1985**, *“Solidarity or Objectivity?”*, pp. 167–180).',
       simpleIntro:
         'People throw around the word ’postmodern’ for everything from quirky buildings to viral memes, often accusing it of claiming there is no truth at all. This opening unit clears up that confusion by looking at what postmodern philosophers actually say. Instead of simply coming ’after’ the modern world like a new calendar page, postmodernism questions the Enlightenment dream that one universal rulebook fits every human culture. We examine Jean-François Lyotard’s suspicion of grand master-stories, and Richard Rorty’s proposal that we swap cold ’objective certainty’ for honest human solidarity.',
+      simpleIntroHi:
+        'अजीब इमारतों से लेकर वायरल मीम्स तक लोग हर चीज़ को ’postmodern’ कह देते हैं, और अक्सर इल्ज़ाम लगाते हैं कि यह सच को ही नकारता है। यह शुरुआती unit इस गलतफहमी को साफ करती है। कैलेंडर के किसी नए पन्ने की तरह आधुनिकता के ’बाद’ आने के बजाय, **postmodernism** **Enlightenment** के उस घमंड पर सवाल उठाता है कि एक ही नियम-किताब पूरी दुनिया के लिए सही बैठती है। यहां हम **Sheehan**, **Lyotard** के **metanarratives** पर संदेह, और **Rorty** के **Objectivity** बनाम **Solidarity** के प्रस्ताव को समझते हैं।',
       readingGuides: [
         {
           citation: 'Sheehan (2006); Lyotard (1993); Rorty (1985) [part 1]',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Sheehan traces how postmodernism grew out of earlier thinkers who doubted that pure reason could explain everything. Lyotard warns against ’grand narratives’—giant all-explaining stories like total progress—urging respect for small, local voices and what cannot easily be forced into one tidy box.',
           deepInsight:
             'Sheehan situates postmodern philosophy in the post-Kantian critique of Enlightenment foundationalism, while Lyotard redefines the postmodern not chronologically but as the recurrent nascent edge of the modern, invoking Kant’s sublime to mount a ’war on totality’ against unifying metanarratives.',
+          simpleTakeawayHi:
+            '**Sheehan (2006)** दिखाते हैं कि **postmodernism** कोई अचानक आया फैशन नहीं, बल्कि खुद आधुनिक दर्शन के भीतर चली आ रही आत्म-आलोचना से निकला है। **Lyotard (1993)** हमें उन बड़ी ’महाकथाओं’ (**grand narratives**) से सावधान करते हैं जो हर चीज़ को एक ही खांचे में बंद कर देती हैं, और छोटे व अनकहे पहलुओं का सम्मान करने को कहते हैं।',
+          deepInsightHi:
+            '**Sheehan** **postmodern** चिंतन को **Nietzsche** से लेकर **structuralism** और **post-structuralism** तक **Enlightenment foundationalism** की आलोचना में रखते हैं। वहीं **Lyotard** **postmodern** को समय के क्रम में ’आधुनिक के बाद’ नहीं बल्कि आधुनिक के ही बार-बार उभरने वाले नए मोड़ (**nascent modern**) के रूप में परिभाषित करते हैं, और **Kant** के **Sublime** के सहारे सर्वसत्तावादी **totality** के खिलाफ युद्ध छेड़ते हैं।',
         },
         {
           citation: 'Rorty (1985), Solidarity or Objectivity? (pp. 167–180)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Rorty suggests we stop chasing a god’s-eye view of ’absolute objectivity’ outside human history. Instead, truth-seeking works better when seen as building wider ’solidarity’—listening carefully, comparing notes, and widening our community of conversation rather than claiming one final mirror of reality.',
           deepInsight:
             'Rorty defends anti-foundationalist pragmatism against both metaphysical realism and crude relativism, arguing that ’objectivity’ should be redescribed as unforced intersubjective agreement (’ethnocentrism’ in a self-critical, ever-expanding sense) rather than correspondence to a non-human essence.',
+          simpleTakeawayHi:
+            '**Rorty (1985)** सलाह देते हैं कि हम इंसानी इतिहास से बाहर खड़े होकर ’भगवान जैसी शुद्ध **Objectivity**’ खोजने की ज़िद छोड़ दें। सच की तलाश को एक बड़ी मानवीय **solidarity** बनाने की तरह देखना बेहतर है—जहां हम एक-दूसरे की बात ध्यान से सुनें, अनुभव मिलाएं और अपनी बातचीत के दायरे को और खुला बनाएं।',
+          deepInsightHi:
+            '**Rorty** **anti-foundationalist pragmatism** के ज़रिए **metaphysical realism** और सस्ते **relativism** दोनों का खंडन करते हैं। उनके अनुसार **objectivity** का मतलब किसी गैर-इंसानी सार से हूबहू मेल खाना नहीं, बल्कि बिना ज़बरदस्ती के बनी **intersubjective agreement**—यानी एक आत्म-आलोचनात्मक और लगातार फैलती हुई **ethnocentric solidarity** है।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Paul Sheehan (2006): Philosophical Genealogy of Postmodernism and the Critique of Enlightenment',
           tier: 'Basic',
+          simpleBasicsHi:
+            'सोचिए एक विशाल अदालत जिसकी नींव को हर कोई अटल मानता है: अंदर जज ’सार्वभौमिक तर्क’ से फैसले सुना रहे हैं और मान रहे हैं कि भाषा बिना किसी मिलावट के सच दिखाती है। **Paul Sheehan (2006)** बताते हैं कि **postmodernism** कोई बाहर का हमला नहीं, बल्कि खुद आधुनिक दर्शन के अंदर से उठी वह आवाज़ है जिसने इस अदालत की नींव पर सवाल खड़े किए—जिसकी शुरुआत **Friedrich Nietzsche** ने की थी।',
+          simpleDeepHi:
+            '**Sheehan** (2006, pp. 20–42) यह सफर चार कड़ियों में जोड़ते हैं: (1) **Nietzsche** का प्रहार, जिन्होंने शाश्वत सत्यों को ’भूले हुए रूपकों (**metaphors**) की चलती-फिरती फौज’ कहा; (2) **Structuralism**, जिसने व्यक्ति के अहं (**subject**) को भाषा के ढांचे के अधीन कर दिया; (3) **Post-structuralism**, जिसने खुद उन ढांचों को अस्थिर साबित किया; और (4) **Enlightenment Reason** की सर्वांगीण आलोचना।',
           layer1_whatIsIt:
             'In *“Postmodernism and Philosophy”* (*Cambridge Companion to Postmodernism*, 2006, pp. 20–42), **Paul Sheehan** argues that postmodernism is not an anti-philosophical fad born in 1970s art galleries, but the culmination of a **self-critical counter-tradition within modern philosophy itself**. Beginning with **Friedrich Nietzsche**’s assault on metaphysical truth and moral certainty, passing through **Heidegger**’s destruction of Western ontology and **structuralism**’s shift from consciousness to linguistic systems, **post-structuralist / postmodern philosophy** challenges three pillars of the **Enlightenment project**: sovereign rational subjectivity, transparent representational language, and inevitable historical progress.',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Jean-François Lyotard (1993): The Postmodern as Nascent Modern, the Sublime, and War on Totality',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'कला की दुनिया में दो चित्रकार सोचिए: एक पुरानी जानी-पहचानी तस्वीर बनाता है ताकि दर्शक आराम से ताली बजाएं (**realism/consensus**), और दूसरा बिल्कुल नए और बेचैन कर देने वाले प्रयोग करता है क्योंकि कुछ बातें पुराने खांचों में समाती ही नहीं। **Jean-François Lyotard (1993)** **Habermas** की आम-सहमति वाली मांग को ठुकराते हैं और कहते हैं कि **postmodern** वह बेचैन नई शुरुआत है जो हर चीज़ को एक पूरी इकाई (**totality**) में बांधने का विरोध करती है।',
+          simpleDeepHi:
+            '**Lyotard** (*What is Postmodernism?*, 1993, pp. 38–46) साफ करते हैं कि **postmodern** कोई नया युग नहीं, बल्कि आधुनिक के भीतर छिपा उसका जन्मजात नयापन (**nascent state**, व्याकरण में *future anterior*) है। वे **Kant** के **Sublime** का सहारा लेते हैं—जो अनकही व असीम चीज़ की ओर इशारा करता है—और **Proust** की अतीत-परस्ती के मुकाबले **Joyce** के भाषाई प्रयोग (**novatio**) की सराहना करते हुए **’war on totality’** का ऐलान करते हैं।',
           layer1_whatIsIt:
             'In *“Answering the Question: What is Postmodernism?”* (*Postmodernism: A Reader*, 1993, pp. 38–46—originally the 1982 appendix to *The Postmodern Condition*), **Jean-François Lyotard** rejects both calls for a comforting “return to realism” and **Jürgen Habermas**’s demand to complete the Enlightenment via consensual unity. For Lyotard, the **postmodern** is not the chronological sequel *after* modernism; it is **that part of the modern that puts forward the unpresentable in presentation itself**, operating in the grammatical paradox of the **future anterior (*post-modo*)** and waging a relentless **war on totality**.',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Richard Rorty (1985): Solidarity vs. Objectivity and Anti-Foundationalist Pragmatism',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'एक मध्ययुगीन यात्री की कल्पना कीजिए जो सीधे ईश्वर के शाश्वत मन से जुड़ना चाहता है, और दूसरी तरफ एक नागरिक जो अपने पड़ोसियों के साथ मिलकर एक बेहतर और न्यायपूर्ण शहर बनाना चाहता है। **Richard Rorty (1985)** कहते हैं कि पारंपरिक दर्शन उस यात्री की तरह गैर-इंसानी **Objectivity** के पीछे भागता रहा, जबकि व्यावहारिक रास्ता यह है कि हम अपने लोगों और फिर पूरी इंसानियत के बीच खुली **Solidarity** बनाएं।',
+          simpleDeepHi:
+            '**Rorty** (1985, pp. 167–180) **Realists** (जो *solidarity* को *objectivity* और **correspondence theory of truth** पर टिकाते हैं) और **Pragmatists** (जो *objectivity* को खुद *solidarity* की उपज मानते हैं) में फर्क करते हैं। उन पर ’हर राय बराबर है’ वाला आरोप गलत है; वे **frank ethnocentrism** मानते हैं—हम अपने ही समुदाय के मानकों से शुरू करते हैं, पर जिज्ञासा और सहिष्णुता से उन्हें हमेशा दूसरों के लिए खुला रखते हैं।',
           layer1_whatIsIt:
             'In *“Solidarity or Objectivity?”* (*Relativism: Interpretation and Confrontation*, 1985, pp. 167–180), American neo-pragmatist **Richard Rorty** divides human efforts to make sense of life into two irreconcilable strategies: seeking **Objectivity** (trying to step outside one’s historical community to mirror an ahistorical, nonhuman “Reality as it is in itself”) versus seeking **Solidarity** (making sense of one’s existence by telling the story of one’s contribution to a concrete human community). Rorty urges philosophy to abandon **realist Objectivity** as a secularized substitute for theology and embrace **pragmatist Solidarity**.',
           layer2_whyItMattersAndAnalogy:
@@ -223,6 +247,8 @@ const suite: CourseStudySuite = {
         'Unit 2 enters the methodological engine room of postmodern philosophy through two canonical 1982 texts: **Jacques Derrida**’s deconstructive essay **“Différance”** (*Margins of Philosophy*, trans. Alan Bass, Ch. 1), which destabilizes presence, speech, and logocentrism; and **Michel Foucault**’s **“The Subject and Power”** (*Critical Inquiry* 8(4): 777–795), which reframes his entire oeuvre around subjectivation, Christian pastoral power vs. the modern state, and power-relations as agonistic freedom.',
       simpleIntro:
         'Look up any word in a dictionary: each definition just sends you to more words, which send you to still more words, never reaching one frozen root meaning. And think about how a school, hospital, or social media feed gently trains you how to act without using chains. This unit explores two heavyweight philosophical inquiries of postmodernism. Jacques Derrida shows how meaning always shifts through differences and delays, while Michel Foucault investigates how modern power doesn’t merely say ’no’—it quietly shapes who we think we are.',
+      simpleIntroHi:
+        'शब्दकोश में कोई भी शब्द खोलकर देखिए: हर शब्द का मतलब दूसरे शब्दों की तरफ भेजता है, और वे शब्द आगे के शब्दों की तरफ—कहीं एक जमी हुई अंतिम जड़ नहीं मिलती। और सोचिए कि स्कूल, अस्पताल या सोशल मीडिया बिना किसी ज़ंजीर के कैसे धीरे-धीरे हमें सिखा देते हैं कि क्या ’नॉर्मल’ है। इस unit में हम दो दिग्गज विचारकों को पढ़ते हैं: **Jacques Derrida** भाषा के लगातार खिसकते अर्थ (**différance**) को खोलते हैं, और **Michel Foucault** दिखाते हैं कि आधुनिक सत्ता सिर्फ ’ना’ नहीं कहती, बल्कि हमें एक खास तरह का **subject** बनाती है।',
       readingGuides: [
         {
           citation: 'Derrida (1982); Foucault (1982)',
@@ -230,6 +256,10 @@ const suite: CourseStudySuite = {
             'Derrida’s idea of ’différance’ means words get their sense by differing from other words and endlessly postponing any final anchor—so meaning stays open to fresh reading. Foucault shows power isn’t only a king giving orders; modern power works like a caring shepherd, classifying us into ’healthy,’ ’normal,’ or ’deviant’ so we police ourselves.',
           deepInsight:
             'Derrida’s différance deconstructs the ’metaphysics of presence,’ showing spatial differentiation and temporal deferral undermine self-identical origins. Foucault’s ’The Subject and Power’ analyzes three modes of objectification alongside pastoral power, redefining power as an agonistic field of strategic action upon possible actions rather than mere prohibition.',
+          simpleTakeawayHi:
+            '**Derrida** के शब्द **’différance’** का मतलब है कि शब्दों को उनका अर्थ दूसरे शब्दों से अलग होने (**differing**) और अंतिम मतलब को लगातार आगे टालते रहने (**deferring**) से मिलता है—इसलिए अर्थ कभी एक जगह लॉक नहीं होता। **Foucault** दिखाते हैं कि ताकत सिर्फ किसी राजा के हुक्म तक सीमित नहीं; आधुनिक ताकत एक देखभाल करने वाले चरवाहे (**pastoral power**) की तरह काम करती है, जो हमें ’स्वस्थ’, ’सामान्य’ या ’पागल’ की श्रेणियों में बांटकर खुद पर नज़र रखना सिखाती है।',
+          deepInsightHi:
+            '**Derrida** ने **différance** के ज़रिए पश्चिमी दर्शन के **metaphysics of presence** को तोड़ा, और दिखाया कि स्थानिक **differentiation** व समयगत **deferral** किसी भी आत्म-पूर्ण मूल की संभावना खत्म कर देते हैं। वहीं **Foucault** के *The Subject and Power* में **objectification** के तीन तरीकों और **pastoral power** का विश्लेषण मिलता है, जहां **power** को महज़ दमन नहीं बल्कि मुक्त कर्ताओं के संभावित कदमों पर **action upon actions** और **agonistic** संघर्ष के रूप में परिभाषित किया गया है।',
         },
       ],
       concepts: [
@@ -237,6 +267,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Derrida’s Différance: Spatial Differing, Temporal Deferring, and the Critique of Presence',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'शब्दकोश में ’पेड़’ देखिए—वह कहेगा ’लकड़ी वाला पौधा’; ’पौधा’ देखिए—तो कहेगा ’जीवित वनस्पति’, और यह सिलसिला कभी खत्म नहीं होता! **Jacques Derrida (1982)** फ्रेंच शब्द *différence* के *e* को *a* से बदलकर **différance** शब्द बनाते हैं। मज़े की बात यह है कि बोलने में दोनों बिल्कुल एक जैसे सुनाई देते हैं और फर्क सिर्फ लिखने में दिखता है—इसी से वे दिखाते हैं कि कोई भी शब्द अकेला और पूरा नहीं होता।',
+          simpleDeepHi:
+            '**Derrida** (*Margins of Philosophy*, 1982) दो बातें तोड़ते हैं: पहला, बोलने को लिखने से ऊंचा मानने वाला **phonocentrism**; और दूसरा, **metaphysics of presence** (यह भ्रम कि सच कहीं ठोस रूप में तुरंत मौजूद है)। फ्रेंच क्रिया *différer* में दोनों अर्थ हैं: जगह में अलग होना (**spatial differing**) और समय में टलते जाना (**temporal deferring**)। इसलिए **différance** न कोई साधारण शब्द है न कोई ईश्वर-जैसी जड़—बल्कि हर अर्थ पिछले निशानों (**trace**) के खेल से ही बनता है।',
           layer1_whatIsIt:
             'In his landmark 1968 lecture published in *Margins of Philosophy* (**1982**, Ch. 1), **Jacques Derrida** replaces the *e* in the French *différence* with an *a*—coining ***différance***—to name the hidden condition of all meaning, language, and consciousness. Spoken aloud, *différence* and *différance* sound **identical** in French; the silent *a* exists *only in writing*, quietly refuting **phonocentrism** (the privilege of living voice over dead writing). Substantively, *différance* fuses two meanings of the French verb *différer*: **(1) spatial differing** (not being identical, spacing) and **(2) temporal deferring** (postponement, detour, temporization).',
           layer2_whyItMattersAndAnalogy:
@@ -254,6 +288,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Foucault’s “The Subject and Power”: Three Modes of Objectification and Pastoral Power',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'आमतौर पर हम सोचते हैं कि ताकत (**power**) किसी मध्ययुगीन राजा जैसी होती है जो चिल्लाए ’इसका सिर काट दो!’—यानी सिर्फ दबाने वाली चीज़। लेकिन **Michel Foucault (1982)** अपने मशहूर लेख *The Subject and Power* में चौंकाने वाली बात कहते हैं कि उनके पूरे शोध का केंद्र सिर्फ सत्ता नहीं, बल्कि यह समझना था कि हम इंसान कैसे एक **’subject’** (कर्त्ता भी, और किसी के अधीन भी) बनते हैं—अस्पतालों, स्कूलों और सरकारी फाइलों के बीच।',
+          simpleDeepHi:
+            '**Foucault** (1982, pp. 777–785) दिखाते हैं कि इंसान तीन तरीकों से **subject** में ढलता है: (a) विज्ञान के ज़रिए (जैसे भाषाविज्ञान या अर्थशास्त्र), (b) **dividing practices** से (स्वस्थ/पागल, अच्छा/अपराधी में बांटकर), और (c) खुद को पहचानने के तरीकों से (जैसे sexuality के ज़रिए)। इसके साथ ही चर्च की **pastoral power** (जहां चरवाहा हर भेड़ के मन का हाल जानकर उसकी भलाई करता है) आधुनिक राज्य में ढलकर एक साथ **individualizing** और **totalizing** बन गई है।',
           layer1_whatIsIt:
             'In his pivotal 1982 essay *“The Subject and Power”* (*Critical Inquiry* 8(4): 777–795), **Michel Foucault** makes an astonishing retrospective declaration: **“It is not power, but the subject, which is the general theme of my research.”** Instead of building an abstract political theory of Sovereignty, Foucault traces the historical practices through which human beings are turned into **subjects** (*subjectivation*—meaning both *subject to someone else by control* and *tied to one’s own identity by conscience/self-knowledge*), diagnosing how medieval Christian **pastoral power** mutated into the modern state’s simultaneously **individualizing and totalizing** governance.',
           layer2_whyItMattersAndAnalogy:
@@ -271,6 +309,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Foucault on Power-Relations, Strategy, and Agonistic Freedom',
           tier: 'Expert',
+          simpleBasicsHi:
+            'किसी कैदी को लोहे की ज़ंजीरों से बांधकर कालकोठरी में डाल देना, और दूसरी तरफ परीक्षा का सिलेबस, क्रेडिट स्कोर या नौकरी की सीढ़ी बनाना—इन दोनों में बहुत फर्क है! पहली चीज़ सीधी शारीरिक हिंसा है, जहां कैदी कुछ कर ही नहीं सकता। **Foucault** कहते हैं कि असली **power-relations** दूसरी जगह काम करते हैं—जहां सामने वाला आज़ाद हो और उसके सामने विकल्प मौजूद हों, पर ताकत उसके कदमों को एक खास दिशा में मोड़ दे (**conduct of conduct**)।',
+          simpleDeepHi:
+            '**Foucault** (1982, pp. 785–795) **power-relations** को भौतिक क्षमता और शुद्ध संवाद से अलग करते हुए कहते हैं कि सत्ता हमेशा **action upon the actions of others** है। हैरानी की बात यह है कि सत्ता के लिए सामने वाले की आज़ादी (**freedom**) पहली शर्त है—जहां पूरी तरह गुलामी या बेड़ियां हों वहां सत्ता नहीं, सिर्फ हिंसा बचती है। इसलिए सत्ता और प्रतिरोध के बीच हमेशा एक जीवंत खींचतान (**agonism** / permanent provocation) चलती रहती है।',
           layer1_whatIsIt:
             'In the second half of *“The Subject and Power”* (pp. 785–795), **Michel Foucault** answers the crucial analytic question: **How is power actually exercised?** Rejecting both naive legalism (*power as possession/consent*) and crude coercion theory (*power as sheer physical force*), Foucault defines a **power relationship** as **a mode of action upon the actions of others** (*“to govern, in this sense, is to structure the possible field of action of others”*). Crucially, **power exists only over free subjects**—turning social life into a perpetual **agonism** rather than static domination.',
           layer2_whyItMattersAndAnalogy:
@@ -379,6 +421,8 @@ const suite: CourseStudySuite = {
         'Unit 3 examines how postmodernism reshapes culture, media aesthetics, desire, and late capitalism through three landmark interventions: **Fredric Jameson**’s Marxist-cultural analysis **“Transformations of the Image in Postmodernity”** (*The Cultural Turn*, 1998, pp. 93–135), **Gilles Deleuze & Félix Guattari**’s anti-hierarchical **“Introduction: Rhizome”** (*A Thousand Plateaus*, 1987, pp. 1–25), and **Jean Baudrillard**’s semiotic apocalypse **“Simulacra and Simulations”** (1981, pp. 365–376; cf. 1994).',
       simpleIntro:
         'Think of a theme park town that feels cleaner and more exciting than any real historic village, or an AI-edited photo that people prefer over an unretouched face. In a world saturated by screens, brands, and copies, what happens to ’the real thing’? This unit turns to postmodernism and culture. We explore Jean Baudrillard’s claim that simulations now come before reality itself, Fredric Jameson’s view that dizzying consumer images reflect late global capitalism, and Deleuze and Guattari’s image of the ’rhizome’—a sprawling ginger root growing sideways with no single trunk.',
+      simpleIntroHi:
+        'किसी ऐसे थीम पार्क के बारे में सोचिए जो किसी भी असली ऐतिहासिक गांव से ज़्यादा साफ और रोमांचक लगे, या एक AI-फिल्टर वाली फोटो जिसे लोग असली चेहरे से ज़्यादा पसंद करें। जब हर तरफ स्क्रीन, ब्रांड और नकल की भरमार हो, तो ’असली चीज़’ का क्या होता है? यह unit संस्कृति में **postmodernism** को देखती है: **Jean Baudrillard** बताते हैं कि आज नकल (**simulacra**) असल से आगे निकल गई है, **Fredric Jameson** इस चमकीली सतही दुनिया को देर के पूंजीवाद (**late capitalism**) से जोड़ते हैं, और **Deleuze & Guattari** सीधे पेड़ के बजाय फैलती हुई जड़ (**rhizome**) की तरह सोचने का न्योता देते हैं।',
       readingGuides: [
         {
           citation: 'Jameson (1998); Deleuze & Guattari (1987); Baudrillard (1981)',
@@ -386,6 +430,10 @@ const suite: CourseStudySuite = {
             'Baudrillard warns we live in ’hyperreality,’ where polished copies and media illusions replace actual life—like preferring filtered images to real messiness. Jameson links this shallow dazzle of recycled images to modern consumer capitalism. Deleuze and Guattari propose thinking like a sprawling root web (’rhizome’) rather than a rigid top-down tree.',
           deepInsight:
             'Baudrillard charts four stages of the image culminating in the ’precession of simulacra,’ where signs refer only to other signs. Jameson diagnoses postmodern image-saturation and ’waning of affect’ as the cultural logic of late capitalism, while Deleuze and Guattari counter arborescent hierarchies with rhizomatic multiplicity and deterritorialization.',
+          simpleTakeawayHi:
+            '**Baudrillard** चेताते हैं कि हम **’hyperreality’** में जी रहे हैं, जहां चमकदार नकल और मीडिया के भ्रम असली जीवन की जगह ले लेते हैं—जैसे असली उलझनों के बजाय फिल्टर वाली छवि चुनना। **Jameson** दोहराए जाने वाले इन सतही चित्रों की बाढ़ को आधुनिक **consumer capitalism** की संस्कृति से जोड़ते हैं। **Deleuze और Guattari** ऊपर से नीचे जाने वाले सख्त पेड़ की तरह नहीं, बल्कि चारों तरफ फैलने वाले अदरक या घास के जाल (**rhizome**) की तरह सोचने का सुझाव देते हैं।',
+          deepInsightHi:
+            '**Baudrillard** छवि के चार चरणों से गुजरते हुए **precession of simulacra** तक पहुंचते हैं, जहां संकेत सिर्फ दूसरे संकेतों को ही दर्शाते हैं और **Real** गायब हो जाता है। **Jameson** इसे **late capitalism** के सांस्कृतिक तर्क के रूप में पढ़ते हुए गहराई के मॉडलों के टूटने, **waning of affect** और **pastiche** की बात करते हैं; जबकि **Deleuze और Guattari** **arborescent** वर्चस्व के खिलाफ **rhizomatic multiplicity** और **deterritorialization** को रखते हैं।',
         },
       ],
       concepts: [
@@ -393,6 +441,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Jean Baudrillard (1981): Precession of Simulacra, Hyperreality, and the Murder of the Real',
           tier: 'Basic',
+          simpleBasicsHi:
+            'बोर्हेस की एक मशहूर कहानी में सम्राट के नक्शानवीसों ने राज्य का इतना बड़ा नक्शा बनाया कि उसने असली ज़मीन को इंच-इंच ढक लिया। **Jean Baudrillard (1981)** कहते हैं कि आज कहानी उल्टी हो गई है: पहले नक्शा आता है और असली ज़मीन उसके नीचे सड़कर गायब हो जाती है! मीडिया, विज्ञापन और सिमुलेशन से बनी यह नई बनावटी पर असली से भी ज़्यादा असली लगने वाली दुनिया ही **Hyperreality** है।',
+          simpleDeepHi:
+            '**Baudrillard** (*Simulacra and Simulations*, pp. 365–376) छवि के चार पड़ाव बताते हैं: (1) गहरी असलियत की सच्ची तस्वीर, (2) असलियत को विकृत करना, (3) असलियत की गैरहाजिरी को छिपाना, और (4) **pure simulacrum**—जिसका किसी भी असली चीज़ से कोई रिश्ता ही नहीं रहता। वे कहते हैं कि **Disneyland** इसलिए बनाया गया ताकि बाकी पूरा अमेरिका हमें ’असली’ लगे, जबकि असल में पूरा समाज ही एक **hyperreal** सिमुलेशन बन चुका है।',
           layer1_whatIsIt:
             'In *“Simulacra and Simulations”* (*Post-Structuralism, Reconstruction, Postmodernism*, 1981, pp. 365–376; cf. *Simulacra and Simulation*, 1994), **Jean Baudrillard** argues that contemporary media society has crossed a threshold beyond mere illusion or ideology. Classical representation assumed a stable **real world** copied faithfully or falsely by signs. In postmodern **simulation**, signs no longer copy an independent reality: **the map precedes the territory** (**the precession of simulacra**), generating **hyperreality**—models more real, vivid, and compelling than reality itself.',
           layer2_whyItMattersAndAnalogy:
@@ -410,6 +462,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Fredric Jameson (1998): Transformations of the Image, the Waning of Affect, and Late Capitalism',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'वैन गॉग की ’किसान के जूते’ वाली पेंटिंग देखिए—उसमें गरीबी, मेहनत और एक गहरे दुख की अंदरूनी दुनिया महसूस होती है (**depth model**)। अब एंडी वॉरहोल के चमकदार, फ्लैट प्रिंट वाले जूते देखिए—चकाचौंध है पर भीतर कोई गहरा दर्द या रहस्य नहीं! **Fredric Jameson (1998)** कहते हैं कि यह सतही चमक कोई संयोग नहीं, बल्कि **late capitalism** के दौर की अपनी संस्कृति है, जहां गहरी भावनाएं मुरझा गई हैं (**waning of affect**)।',
+          simpleDeepHi:
+            '**Jameson** (1998, pp. 93–135) आधुनिकता के चार गहरे मॉडल (सारांश/दिखावा, दमन, प्रामाणिकता, संकेत/अर्थ) के ढहने की बात करते हैं। पैरोडी की जगह अब **pastiche** (बिना व्यंग्य के पुरानी शैलियों की खाली नकल) ने ले ली है और खुद छवि एक बिकने वाला उत्पाद (**commodity spectacle**) बन गई है। ऐसे उलझे हुए वैश्विक पूंजीवाद में इंसान फिर से अपनी दिशा समझ सके, इसके लिए **Jameson** **cognitive mapping** की ज़रूरत बताते हैं।',
           layer1_whatIsIt:
             'In *“Transformations of the Image in Postmodernity”* (*The Cultural Turn*, 1998, pp. 93–135; extending *Postmodernism, or, the Cultural Logic of Late Capitalism*, 1991), Marxist theorist **Fredric Jameson** refuses to detach postmodern aesthetics from political economy. Postmodernism is neither a stylistic accident nor a pure triumph of liberated signs; it is the **cultural dominant of late (multinational) capitalism**. Specifically, in postmodernity the **visual image** swallows critique, depth, and historical memory—producing a **waning of affect**, **pastiche** (blank imitation without satirical sting), and the complete **commodification of culture** (*“Culture has become the very air we breathe”*).',
           layer2_whyItMattersAndAnalogy:
@@ -427,6 +483,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Deleuze and Guattari (1987): The Rhizome, Multiplicity, and Deterritorialization',
           tier: 'Expert',
+          simpleBasicsHi:
+            'एक विशाल बरगद या ओक के पेड़ की तुलना घास या अदरक (**rhizome**) की जड़ से कीजिए। पेड़ में एक मुख्य तना होता है, एक पक्का केंद्र होता है, और सारी टहनियां ऊपर-नीचे एक तय क्रम में बंधी होती हैं। लेकिन अदरक या इंटरनेट के हाइपरलिंक्स की कोई एक जड़ या केंद्र नहीं होता—वह कहीं से भी फूटकर कहीं भी जुड़ सकता है! **Deleuze और Guattari (1987)** ज्ञान और समाज को इसी खुले **rhizome** की तरह देखने का रास्ता देते हैं।',
+          simpleDeepHi:
+            '**Deleuze & Guattari** (*A Thousand Plateaus*, pp. 1–25) पश्चिमी दर्शन के **arborescent (tree)** मॉडल को खारिज कर **rhizome** के छह सिद्धांत रखते हैं: **Connection**, **Heterogeneity**, **Multiplicity**, **Asignifying Rupture** (टूटने पर कहीं और से फिर उग आना), और नकल वाली **Tracing** के मुकाबले खुली **Cartography**। ततैया और ऑर्किड फूल के उदाहरण से वे दिखाते हैं कि नकल के बजाय दोनों मिलकर आपस में **deterritorialization** और नया जुड़ाव रचते हैं।',
           layer1_whatIsIt:
             'In the famed opening chapter (*“Introduction: Rhizome”*, pp. 1–25) of *A Thousand Plateaus: Capitalism and Schizophrenia* (1987, trans. Brian Massumi), **Gilles Deleuze and Félix Guattari** attack Western philosophy’s dominant **arborescent (root-tree) model** of knowledge, books, and identity—which always begins from a central trunk, branches into rigid binary logic, and subordinates multiplicity to the One. In its place, they propose the **rhizome** (like ginger, crabgrass, or subterranean tuber networks): an **acentered, non-hierarchical multiplicity** with no single root or summit, operating through lateral connections, **asignifying ruptures**, **cartography**, and **deterritorialization**.',
           layer2_whyItMattersAndAnalogy:
@@ -534,6 +594,8 @@ const suite: CourseStudySuite = {
         'Unit 4 stages the decisive political and ethical reckoning of postmodern philosophy: **Nancy Fraser and Linda J. Nicholson** (*“Social Criticism without Philosophy: An Encounter Between Feminism and Postmodernism,”* 1990, pp. 19–38) negotiate a non-essentialist alliance between feminist social critique and anti-foundationalist postmodernism, while **Robert J. Antonio and Douglas Kellner** (*“Future of Social Theory and the Limits of Postmodern Critique,”* 1995, pp. 127–152) rescue reconstructive democratic social theory from extreme postmodern relativism and political paralysis.',
       simpleIntro:
         'Here is the sharpest question facing postmodernism: if we toss out universal truth and grand historical theories, how can feminists, anti-racists, or workers say that oppression is genuinely wrong everywhere—not just one local viewpoint among many? This final unit explores how social critics respond. Nancy Fraser and Linda Nicholson show how feminism can critique deep injustices without needing old-fashioned ’eternal essences,’ while Robert Antonio and Douglas Kellner warn that extreme postmodern skepticism risks paralyzing real political solidarity.',
+      simpleIntroHi:
+        'अब **Postmodernism** के सामने सबसे तीखा राजनीतिक सवाल आता है: अगर हम हर सार्वभौमिक सच और बड़े ऐतिहासिक सिद्धांत को कूड़ेदान में डाल दें, तो फिर नारीवादी, दलित या मज़दूर आंदोलन यह कैसे कह पाएंगे कि शोषण हर जगह गलत है—न कि सिर्फ एक स्थानीय नज़रिया? यह आखिरी unit सामाजिक आलोचना का जवाब खोजती है। **Fraser और Nicholson** बताती हैं कि नारीवाद और postmodernism साथ मिलकर बिना किसी अटल ’स्त्री स्वभाव’ के भी बड़े पैमाने पर पितृसत्ता से लड़ सकते हैं, जबकि **Antonio और Kellner** चेताते हैं कि हद से ज़्यादा संदेह असली राजनीति को पंगु बना देता है।',
       readingGuides: [
         {
           citation: 'Fraser & Nicholson (1990); Antonio & Kellner (1995)',
@@ -541,6 +603,10 @@ const suite: CourseStudySuite = {
             'Fraser and Nicholson argue feminism and postmodernism make good partners: you can fight sexism seriously by studying concrete historical institutions without pretending all women share one timeless essence. Antonio and Kellner caution that rejecting every shared standard goes too far—social movements still need solid analysis to challenge real power.',
           deepInsight:
             'Fraser and Nicholson advocate ’postmodern-feminist’ social criticism—large-scale yet historically situated, non-foundationalist theory capable of diagnosing structural patriarchy without essentialism. Antonio and Kellner critique extreme poststructuralist fatalism, proposing a reconstructive critical theory that retains empirical, normative grounding for democratic social transformation.',
+          simpleTakeawayHi:
+            '**Fraser और Nicholson (1990)** मानती हैं कि नारीवाद और postmodernism बेहतरीन साथी बन सकते हैं: आप यह दिखावा किए बिना कि दुनिया की सारी औरतों का एक ही शाश्वत स्वभाव है, ठोस ऐतिहासिक संस्थाओं में छिपे लैंगिक भेदभाव से गंभीरता से लड़ सकते हैं। वहीं **Antonio और Kellner (1995)** सावधान करते हैं कि हर साझा पैमाने को खारिज करना बहुत आगे निकल जाना है—समाज बदलने के लिए ठोस विश्लेषण और नैतिक ज़मीन जरूरी है।',
+          deepInsightHi:
+            '**Fraser और Nicholson** **postmodern-feminist** सामाजिक आलोचना की वकालत करती हैं—जो बड़े पैमाने के ढांचों (जैसे **structural patriarchy**) की जांच करे, पर ऐतिहासिक रूप से स्थानीय और **non-foundationalist** बनी रहे, बिना किसी **essentialism** में फंसे। दूसरी ओर **Antonio और Kellner** अतिवादी **poststructuralist fatalism** की कमियां गिनवाकर एक **reconstructive critical theory** पेश करते हैं, जो लोकतांत्रिक बदलाव के लिए अनुभवजन्य और नैतिक आधार बचाए रखती है।',
         },
       ],
       concepts: [
@@ -548,6 +614,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Fraser & Nicholson (1990): Social Criticism Without Philosophy—Historicizing Feminism and Postmodernism',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'मान लीजिए एक डॉक्टर किसी महामारी की जांच करना चाहता है—क्या उसे इसके लिए पहले ’सार्वभौमिक मानव प्रकृति’ का कोई अटल धर्मग्रंथ लिखना जरूरी है? बिल्कुल नहीं! **Nancy Fraser और Linda Nicholson (1990)** कहती हैं कि **Lyotard** बड़े दर्शन से डरकर हर बड़े सामाजिक विश्लेषण पर ही रोक लगा देते हैं, जबकि पुराने नारीवाद की गलती यह थी कि उसने हर जगह ’औरत’ का एक ही पक्का खांचा मान लिया। दोनों की कमियां सुधारकर वे ऐतिहासिक और लचीली आलोचना पेश करती हैं।',
+          simpleDeepHi:
+            '**Fraser & Nicholson** (1990, pp. 19–38) दोतरफा सुधार करती हैं: वे **Lyotard** के इस भ्रम को तोड़ती हैं कि हर **macro-social theory** एक तानाशाह **metanarrative** ही होती है, और नारीवादी सिद्धांतों के उन **quasi-metanarratives** (जैसे हर समाज में मातृत्व या शोषण का एक ही रूप मान लेना) की भी आलोचना करती हैं। उनकी **postmodern-feminist** आलोचना **pragmatic, fallibilistic** और एक बुनी हुई चादर (**tapestry**) की तरह अलग-अलग धागों—जाति, वर्ग, लिंग—को जोड़कर देखती है।',
           layer1_whatIsIt:
             'In their landmark 1990 essay *“Social Criticism without Philosophy: An Encounter Between Feminism and Postmodernism”* (*Feminism/Postmodernism*, pp. 19–38), **Nancy Fraser and Linda J. Nicholson** critique **both** sides of an apparent impasse to forge a stronger hybrid: **postmodern-feminist theory**. They admire **Lyotard**’s rejection of foundationalist Philosophy (claiming timeless, universal, ahistorical truth), yet reject Lyotard’s blanket ban on *all* large historical narratives, which would strip feminism of the macro-structural tools needed to diagnose pervasive sexism. Conversely, they diagnose how 1970s–80s feminist theories often relapsed into **ahistorical “quasi-metanarratives” and gender essentialism**—proposing instead a **non-universalist, comparative, historically specific, tapestry-like** social criticism.',
           layer2_whyItMattersAndAnalogy:
@@ -565,6 +635,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Antonio & Kellner (1995): The Limits of Extreme Postmodern Critique and the Rescue of Social Theory',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'कल्पना कीजिए इमारत के कुछ इंस्पेक्टर पुराने नक्शों की खामियां और पक्षपात पकड़ लेते हैं—यह एक अच्छा काम है। लेकिन एक अतिवादी इंस्पेक्टर कह दे: ’चूंकि कोई नक्शा परफेक्ट नहीं, इसलिए अब इमारत की जांच या मरम्मत करना ही बेकार है!’ **Robert Antonio और Douglas Kellner (1995)** यही बात अतिवादी **postmodernism** के बारे में कहते हैं: वे इसके उपयोगी सबक तो स्वीकार करते हैं, पर हर सच और बड़े विश्लेषण को नकारने की इसकी ज़िद का विरोध करते हैं।',
+          simpleDeepHi:
+            '**Antonio & Kellner** (1995, pp. 127–152) अतिवादी **postmodern critique** की चार सीमाएं दिखाते हैं: (1) यह Marx, Weber, Dewey और Frankfurt School जैसी पूरी आधुनिक सामाजिक परंपरा का मज़ाक भरा सरलीकरण करती है; (2) **anti-representationalism** के नाम पर ठोस सामाजिक सबूतों से कट जाती है; (3) **macro** आर्थिक व संस्थागत शक्तियों को अनदेखा करती है; और (4) अपने **normative deficit** के चलते यह बताने में नाकाम रहती है कि कोई न्यायपूर्ण समाज क्यों बेहतर है।',
           layer1_whatIsIt:
             'In *“Future of Social Theory and the Limits of Postmodern Critique”* (*Postmodernism and Social Inquiry*, 1995, pp. 127–152), sociologists and critical theorists **Robert J. Antonio and Douglas Kellner** deliver a balanced, uncompromising audit of the postmodern turn in social theory. While welcoming **constructive postmodern insights** (exposing Enlightenment eurocentrism, linguistic mediation, marginalized differences, and media power), they launch a devastating critique of **“extreme postmodernism”** (exemplified by **Baudrillard** and radicalized **Lyotard**)—arguing that dissolving truth, macro-society, empirical inquiry, and moral agency leaves social theory **politically fatalistic and incapable of democratic critique**.',
           layer2_whyItMattersAndAnalogy:
@@ -582,6 +656,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Reconstructive Critical Theory: Navigating Between Foundationalism and Postmodern Fatalism',
           tier: 'Expert',
+          simpleBasicsHi:
+            'बीच समुद्र में तैरते **Otto Neurath** के जहाज को याद कीजिए: नाविक पूरे जहाज को किनारे ले जाकर शून्य से नई नींव नहीं रख सकते, पर वे निराश होकर समुद्र में कूद भी नहीं जाते—बल्कि तैरते हुए ही एक-एक तख्ता बदलकर जहाज को मजबूत बनाते हैं! यही पूरे **DSE 37** का निचोड़ है: न तो हमें अटल ’भगवान-जैसी नींव’ (**Foundationalism**) चाहिए और न ही अतिवादी चुप्पी, बल्कि सुधार योग्य ठोस आलोचना और लोकतांत्रिक एकजुटता चाहिए।',
+          simpleDeepHi:
+            '**Fraser & Nicholson**, **Antonio & Kellner**, **Rorty** और **Foucault** को साथ रखकर यह **reconstructive critical social theory** तीन विकल्पों को तौलती है: पुराने **Foundationalism** के सार्वभौमिक दावों और अतिवादी **postmodern quietism** दोनों से बचते हुए, यह **fallible macro-history**, **intersectional** विश्लेषण, और **democratic solidarity** को जोड़ती है ताकि बिना तानाशाही के वास्तविक अन्याय से लड़ा जा सके।',
           layer1_whatIsIt:
             'Bringing Units 1–4 into synthesis, **reconstructive critical social theory** (**Fraser & Nicholson 1990; Antonio & Kellner 1995**, conversing with **Rorty 1985** and **Foucault 1982**) defines the mature post-postmodern horizon of social criticism: **rejecting metaphysical foundationalism and essentialism while refusing to surrender macro-institutional critique, empirical truth-claims, or normative democratic solidarity**. It proves that critique does not require God’s-eye **Philosophy** (*Unit 1/4*) to distinguish emancipation from domination.',
           layer2_whyItMattersAndAnalogy:

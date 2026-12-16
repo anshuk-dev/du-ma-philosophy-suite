@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Suppose you find a wallet stuffed with cash on an empty street. Should you return it because an honest person naturally does so, because lying or stealing breaks a universal duty, or because returning it prevents someone else’s misery? Philosophical ethics steps back from social customs to ask what truly makes an action right or a human life admirable. This course begins with two classic Western frameworks: Aristotle’s focus on building good character for human flourishing and Kant’s focus on moral duty and self-chosen reason. Next, it tests utilitarianism, the idea that rightness means maximizing overall happiness, along with sharp objections about personal integrity. In Unit 3, Nietzsche and feminist care ethicist Annette Baier challenge cold, abstract moral rules altogether. Finally, Unit 4 brings Indian traditions into the conversation—Buddhist loving-kindness, Jain non-harm, and the Bhagavad Gītā’s call to act wholeheartedly without selfish attachment.',
+    simpleOverviewHi:
+      'मान लीजिए सुनसान सड़क पर आपको नोटों से भरा एक बटुआ मिलता है। क्या आपको उसे इसलिए लौटाना चाहिए कि एक ईमानदार इंसान की आदत ही ऐसी होती है, या इसलिए कि चोरी न करना एक सार्वभौम कर्तव्य है, या फिर इसलिए कि लौटाने से किसी दूसरे का बड़ा दुख टलेगा? **Ethics** सामाजिक रीति-रिवाज़ों से ऊपर उठकर यही पूछती है कि किसी काम को सही और जीवन को बेहतर क्या बनाता है। इस course में हम पहले **Aristotle** (अच्छे चरित्र और *Eudaimonia*) और **Kant** (नैतिक कर्तव्य और *Autonomy*) को पढ़ते हैं; फिर **Utilitarianism** में **J. S. Mill** और **Bernard Williams** की बहस देखते हैं; तीसरे unit में **Nietzsche** और **Annette Baier** आम नैतिक नियमों को चुनौती देते हैं; और अंत में **Indian Ethics** (बौद्ध *Mettā*, जैन *Ahiṃsā*, और *Bhagavad Gītā* का *Niṣkāma Karma*) का गहरा दर्शन समझते हैं।',
     whatIsIt:
       'Philosophical Ethics is the rigorous inquiry into the rational foundations, criteria, and lived practice of moral value—asking not merely what societies happen to praise or forbid, but *what actually makes an action right or wrong, a character admirable or corrupt, and a human life genuinely worth living*. Across classical and modern traditions, philosophers locate moral authority in dramatically different anchors: **cultivated excellence of character (*aretē*)** aiming at human flourishing (*eudaimonia*) in Aristotle; **pure practical reason’s self-legislated moral law** (*Autonomie*) in Kant; **impartial maximization of qualitative happiness** in J. S. Mill; and **non-attached duty, harmlessness, and boundless goodwill** (*niṣkāma karma*, *ahiṃsā*, *mettā*) in Indian ethics. Yet ethics also turns fiercely self-critical: Bernard Williams challenges whether impersonal consequentialism destroys personal integrity, Friedrich Nietzsche unmasks universalist morality as a symptom of herd-fear, and Annette Baier exposes how justice-only theories overlook human vulnerability, care, and trust.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Unit 1 pairs the two towering paradigms of Western normative theory through primary texts. Part A examines Aristotle’s *Nicomachean Ethics* (W. D. Ross trans., revised Ackrill & Urmson: `1094a–1096a10`, `1097a15–1100a10`, `1102a–1109b28`), tracing the hierarchy of ends, political science as architectonic, the Function (*ergon*) Argument for *eudaimonia*, the soul’s division, moral habituation (*ethos*), the craft–virtue distinction, and virtue as a *hexis* lying in a mean relative to us (*meson pros hēmas*). Part B turns to Immanuel Kant’s *Critique of Practical Reason* (Mary J. Gregor ed.: Preface, Introduction, Analytic Ch. 2, Dialectic Ch. 2 §§I–VI), covering freedom as *Schlussstein*, the *ratio essendi* / *ratio cognoscendi* thesis, the *Methodenparadox*, the Categories of Freedom, the *Typik* of judgment, the Antinomy of Practical Reason, and the Postulates of Immortality and God securing the Highest Good.',
       simpleIntro:
         'When we admire someone, do we praise their steady character or their strict obedience to moral rules? This unit pairs two giants who answer differently. Aristotle starts from a simple question: what is a good human life? Just as a good knife cuts well, a good human lives by exercising reason and building balanced habits until courage and generosity feel second nature—achieving eudaimonia, or deep flourishing. Immanuel Kant turns the spotlight inward to moral duty. For him, true morality cannot depend on luck, rewards, or passing moods; it rests on autonomy, our rational power to give ourselves a moral law valid for everyone, even when doing the right thing feels hard.',
+      simpleIntroHi:
+        'जब हम किसी की तारीफ करते हैं, तो क्या हम उसके सधे हुए अच्छे चरित्र की तारीफ करते हैं या नियमों के पक्के पालन की? इस unit में दो बड़े विचारक अलग-अलग जवाब देते हैं। **Aristotle** एक सीधे सवाल से शुरू करते हैं: एक अच्छा मानवीय जीवन क्या है? जैसे अच्छा चाकू ठीक से काटता है, वैसे ही अच्छा इंसान बुद्धि और संतुलित आदतों के ज़रिए साहस और उदारता को अपना स्वभाव बनाकर **Eudaimonia** (गहरी सार्थकता/flourishing) पाता है। वहीं **Immanuel Kant** कर्तव्य पर ज़ोर देते हैं: असली नैतिकता नसीब, इनाम या मूड पर नहीं, बल्कि **Autonomy**—यानी खुद को एक सार्वभौम नैतिक नियम देने की तार्किक आज़ादी—पर टिकी होती है।',
       readingGuides: [
         {
           citation: 'Aristotle, Nicomachean Ethics (Books I & II selections, trans. W. D. Ross)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Aristotle argues that every human activity aims at some good, and the ultimate goal is eudaimonia—a deeply fulfilled, flourishing life, not just a fleeting good mood. Just as you learn to play guitar by practicing daily, you become brave or fair by repeatedly choosing the balanced middle path between cowardice and recklessness until good character becomes a settled habit.',
           deepInsight:
             'Aristotle’s ergon (function) argument grounds flourishing in rational activity of the soul in accordance with virtue (aretē). Moral virtue is a hexis (stable disposition) formed through ethos (habituation) and guided by practical wisdom to hit the mesotēs—the mean relative to our situation, not an arithmetical midpoint—bridging natural temperament and reasoned choice.',
+          simpleTakeawayHi:
+            'Aristotle कहते हैं कि हर मानवीय काम का कोई लक्ष्य होता है, और सबसे ऊँचा लक्ष्य **Eudaimonia** है—यानी एक पूरी तरह खिलता हुआ सार्थक जीवन, न कि बस पल भर की खुशी। जैसे रोज़ अभ्यास से कोई अच्छा गिटार बजाना सीखता है, वैसे ही बार-बार कायरता और लापरवाही के बीच का संतुलित रास्ता चुनकर हम साहसी और न्यायप्रिय चरित्र बनाते हैं।',
+          deepInsightHi:
+            'Aristotle का **ergon** (function) argument मानवीय सार्थकता को सद्गुण (**aretē**) के अनुसार आत्मा की विवेकपूर्ण सक्रियता में स्थापित करता है। नैतिक गुण कोई जन्मजात भाव नहीं बल्कि अभ्यास (**ethos**) से बना एक स्थिर स्वभाव (**hexis**) है, जो व्यावहारिक बुद्धि की मदद से स्थिति के अनुसार सही मध्य बिंदु (**mesotēs**) पकड़ता है।',
         },
         {
           citation: 'Immanuel Kant, Critique of Practical Reason (Preface, Analytic Ch. 2, Dialectic Ch. 2 §§I–VI, trans. Mary J. Gregor)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Kant insists that morality is about doing your duty out of pure respect for reason, never just chasing happiness. Imagine returning borrowed money not to avoid a lawsuit, but simply because breaking promises could never work as a universal rule. Yet Kant also shows that moral striving still needs hope that virtue and happiness can eventually align.',
           deepInsight:
             'Kant’s Methodenparadox reverses standard ethics: the concept of the good is derived from the moral law, not vice versa. Through the Typik of pure practical judgment, the law of nature acts as a model for testing maxims. In the Dialectic, the Antinomy of Practical Reason—how virtue produces the Highest Good—prompts the postulates of freedom, immortality, and God.',
+          simpleTakeawayHi:
+            'Kant ज़ोर देते हैं कि नैतिकता केवल सुख के पीछे भागने का नाम नहीं, बल्कि तर्क के प्रति सम्मान से अपना कर्तव्य निभाना है। उधार पैसे मुकदमे के डर से नहीं, बल्कि इसलिए लौटाने चाहिए क्योंकि वादा तोड़ना कभी सबका नियम नहीं बन सकता। फिर भी Kant दिखाते हैं कि नैतिक संघर्ष को यह उम्मीद चाहिए कि सद्गुण और सुख अंत में मेल खा सकें।',
+          deepInsightHi:
+            'Kant का **Methodenparadox** पुरानी नैतिकता को उलट देता है: ’अच्छा क्या है’ यह नैतिक नियम से तय होता है, न कि पहले कोई अच्छा लक्ष्य चुनकर नियम बनाया जाता है। **Typik** के ज़रिए प्रकृति का नियम कसौटी बनता है, और *Dialectic* में **Highest Good** की समस्या हमें स्वतंत्रता, अमरता और ईश्वर को व्यावहारिक आधार (**postulates**) के रूप में मानने की ओर ले जाती है।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Aristotle on Eudaimonia and the Function (Ergon) Argument',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Aristotle के लिए **Eudaimonia** का मतलब केवल मज़ा या अस्थायी खुशमिज़ाजी नहीं, बल्कि एक संपूर्ण और सार्थक मानवीय जीवन (*human flourishing*) है। इसे समझने के लिए वे **Function (Ergon) Argument** देते हैं: हर चीज़ का एक खास काम होता है (जैसे आँख का देखना); इंसान का खास काम उसकी **तार्किक बुद्धि** से काम लेना है। इसलिए बुद्धि के साथ सद्गुण (**Aretē**) से भरा सक्रिय जीवन जीना ही *Eudaimonia* है।',
+          simpleDeepHi:
+            'Aristotle बताते हैं कि अगर हर चीज़ किसी दूसरी चीज़ के लिए ही चुनी जाए (पैसा आराम के लिए, आराम स्टेटस के लिए), तो इच्छाओं का अंत नहीं होगा। इसलिए *Eudaimonia* सबसे पूर्ण (*teleion*) और आत्मनिर्भर (*autarkes*) अंतिम लक्ष्य है—जो केवल आनंद, मान-सम्मान या धन से नहीं, बल्कि पूरे जीवनकाल में विवेकपूर्ण कर्मों से प्राप्त होता है।',
           layer1_whatIsIt:
             '*Eudaimonia* (traditionally rendered "happiness" or, more accurately, **human flourishing / living well and doing well**, *eu zēn kai eu prattein*) is for Aristotle the ultimate, self-sufficient end of all human action (*NE* I.4, I.7). Through the **Function (*ergon*) Argument**, Aristotle defines *eudaimonia* not as a passive feeling or fleeting mood, but as **an activity of soul in accordance with virtue (*psychēs energeia kat’ aretēn*)**, and if there are multiple virtues, in accordance with the best and most complete, across a complete life (`1098a16–20`).',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Moral Virtue as Hexis, Habituation (Ethos), and the Mean Relative to Us (Mesotēs)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '*Nicomachean Ethics* Book II में Aristotle समझाते हैं कि सिर्फ किताबें पढ़कर कोई तैराक या अच्छा इंसान नहीं बनता—अच्छे काम बार-बार करने (**Habituation / Ethos**) से नैतिक गुण (**Hexis**) हमारी आदत और चरित्र बन जाते हैं। साथ ही हर सद्गुण दो अतियों के बीच का संतुलन (**Mean / Mesotēs**) होता है: जैसे साहस, कायरता (कमी) और दुस्साहस (ज़्यादती) के बीच का रास्ता है।',
+          simpleDeepHi:
+            'ध्यान देने की बात है कि यह **Mesotēs** कोई गणित का फिक्स बीच का नंबर नहीं, बल्कि *हमारी स्थिति के सापेक्ष* (**relative to us**) होता है—जिसे एक व्यावहारिक बुद्धि वाला इंसान (**Phronimos**) तय करता है। साथ ही अच्छा काम करने के लिए कर्ता को पूरी समझ, उसी अच्छे काम के लिए खुद की पसंद, और अडिग स्वभाव के साथ काम करना चाहिए; और हत्या, चोरी या ईर्ष्या जैसी चीज़ों में कोई संतुलन या ’मध्य’ नहीं होता।',
           layer1_whatIsIt:
             'In *Nicomachean Ethics* Book II (`1103a14–1109b28`), Aristotle defines moral virtue (*ēthikē aretē*) as **"a state of character concerned with choice, lying in a mean, i.e., the mean relative to us, this being determined by a rational principle (*logos*), and by that principle by which the person of practical wisdom (*phronimos*) would determine it"** (`1106b36–1107a2`: *hexis prohairetikē, en mesotēti ousa tē pros hēmas*).',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Kant’s Moral Law, Methodenparadox, Autonomy, and Typik',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Kant के पहले हर नैतिक सिद्धांत ने पहले कोई आकर्षक लक्ष्य (जैसे सुख या स्वर्ग) चुना और फिर कहा कि ’इसे पाने के नियम मानो’। Kant अपने **Methodenparadox** में इसे उलट देते हैं: पहले शुद्ध तर्क का **Moral Law** (जो **Autonomy** से आता है, न कि डर या लालच यानी *Heteronomy* से) आता है, और उसी से तय होता है कि अच्छा क्या है। किसी नियम को जाँचने के लिए वे पूछते हैं: क्या यह प्रकृति के एक सार्वभौम कानून जैसा चल सकता है (**Typik**)?',
+          simpleDeepHi:
+            '*Critique of Practical Reason* में Kant स्पष्ट करते हैं कि नैतिक नियम हमारे भीतर एक अटल तथ्य (**Faktum der Vernunft**) की तरह मौजूद है। यहाँ स्वतंत्रता (**Freedom**) पूरे तंत्र की चाबी (*Schlussstein*) है: स्वतंत्रता नैतिक नियम के अस्तित्व का आधार (*ratio essendi*) है, जबकि नैतिक नियम हमें अपनी स्वतंत्रता को जानने का माध्यम (*ratio cognoscendi*) देता है। *Typik* हमें अनुभववाद और अंध-रहस्यवाद दोनों से बचाता है।',
           layer1_whatIsIt:
             'In the *Critique of Practical Reason* (Preface, Introduction, and Analytic Ch. 2, `Ak. 5:3–16`, `5:57–71`), Kant establishes that pure reason *is* practical by itself—determining the will unconditionally through the **Moral Law** (*Faktum der Vernunft*, autonomy) rather than empirical inclination (heteronomy)—and executes his **Paradox of Method (*Methodenparadox*)**: **moral good (*das Gute*) and evil (*das Böse*) cannot be defined prior to the moral law, but must be derived strictly *after* and *by means of* the moral law** (`Ak. 5:62–65`).',
           layer2_whyItMattersAndAnalogy:
@@ -134,6 +158,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c4',
           name: 'Highest Good, Antinomy of Practical Reason, and the Postulates (§§I–VI)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Kant के *Dialectic* में एक बड़ी पहेली उठती है: नैतिक नियम कहता है कि हमें **Highest Good (*Das höchste Gut*)**—यानी सद्गुण (**Virtue**) और उसके ठीक अनुपात में सुख (**Happiness**)—को बढ़ावा देना चाहिए। लेकिन इस दुनिया में ईमानदार लोग अक्सर दुख झेलते हैं और बेईमान मज़े करते हैं! अगर यह लक्ष्य नामुमकिन लगे, तो क्या नैतिकता बेमानी हो जाएगी (**Antinomy of Practical Reason**)?',
+          simpleDeepHi:
+            'ग्रीक विचारकों ने सद्गुण और सुख को जबरन एक ही मान लिया था, पर Kant दिखाते हैं कि इनका संबंध कारण-कार्य का है। इस विरोधाभास को वे व्यावहारिक बुद्धि की प्रधानता (**Primacy of Practical Reason**) और तीन **Postulates** से सुलझाते हैं: पूर्ण पवित्रता के अनंत सफर (*progressus in infinitum*) के लिए **Immortality** और सद्गुण के अनुसार सुख के न्यायपूर्ण मेल के लिए **God** का होना नैतिक रूप से आवश्यक मान लिया जाता है—बिना *Autonomy* को नुकसान पहुँचाए।',
           layer1_whatIsIt:
             'In the Dialectic of Pure Practical Reason, Ch. 2 §§I–VI (`Ak. 5:110–134`), Kant confronts a structural tension: the Moral Law commands us to promote the **Highest Good (*das höchste Gut*)**—not merely **virtue** as the *supreme* good (*supremum*), but **virtue combined with happiness in exact proportion to morality** as the *complete* good (*consummatum*, `Ak. 5:110–111`). Because nature’s mechanical laws cannot guarantee that virtue causes happiness, practical reason faces an **Antinomy**, resolved only by postulating **Freedom, Immortality of the Soul, and the Existence of God**.',
           layer2_whyItMattersAndAnalogy:
@@ -254,6 +282,8 @@ const suite: CourseStudySuite = {
         'Unit 2 examines the classical architecture of utilitarianism and its deepest twentieth-century existential critique. Part A focuses on John Stuart Mill’s *Utilitarianism* (Mary Warnock ed., Chapters 2 & 3), analyzing his defense of the Greatest Happiness Principle through **qualitative hedonism** and the **Competent Judges test**, the distinction between rule of action and motive, **secondary principles** (the Nautical Almanac analogy), and **external vs. internal sanctions** anchored in humanity’s natural social feelings. Part B turns to Bernard Williams’s *Morality: An Introduction to Ethics* (Chapter 11, "Utilitarianism"), investigating his critique of value commensurability, Mill’s unstable deviation from strict hedonism, the erasure of tragic moral remainder, **negative responsibility**, and the threat impersonal consequentialism poses to **personal integrity** and authentic moral agency.',
       simpleIntro:
         'Almost everyone agrees that reducing suffering and increasing happiness matters. Utilitarianism turns that everyday instinct into a complete moral rule: the right act is always the one that produces the greatest net happiness for everyone affected. First, John Stuart Mill refines this idea by arguing that intellectual and moral joys outweigh cheap thrills, and that deeply ingrained feelings of conscience keep us fair. Then, Bernard Williams asks a troubling counter-question: if a system demands that we ignore our own deepest commitments and special loyalties just to optimize a global happiness score, does it ask us to give up our very integrity as human beings?',
+      simpleIntroHi:
+        'यह बात लगभग हर कोई मानता है कि दुख कम करना और सुख बढ़ाना अच्छी चीज़ है। **Utilitarianism** इसी आम समझ को पूरा नैतिक कानून बना देता है: वही काम सही है जो प्रभावित होने वाले सभी लोगों के लिए सबसे ज़्यादा कुल खुशी लाए। इस unit में पहले **John Stuart Mill** इस सिद्धांत को बचाते हुए कहते हैं कि बौद्धिक और नैतिक सुख सस्ते शारीरिक मज़े से ऊँचे होते हैं और हमारा अंतर्मन (*conscience*) हमें निष्पक्ष रखता है। फिर **Bernard Williams** एक तीखा सवाल पूछते हैं: अगर कोई प्रणाली हमसे कहे कि कुल खुशी का स्कोर बढ़ाने के लिए अपने गहरे निजी मूल्यों और रिश्तों को भी कुर्बान कर दो, तो क्या वह हमारी **Personal Integrity** ही नहीं छीन लेती?',
       readingGuides: [
         {
           citation: 'John Stuart Mill, Utilitarianism (Chapters 2 & 3)',
@@ -261,6 +291,10 @@ const suite: CourseStudySuite = {
             'Mill defends utilitarianism against the charge that it reduces humans to pleasure-seeking pigs. He argues that some pleasures are higher in quality—anyone who has experienced both reading rich poetry and mindlessly scrolling prefers the deeper satisfaction. We follow everyday rules like honesty as reliable shortcuts to general welfare, backed by both social expectations and our own conscience.',
           deepInsight:
             'Mill’s qualitative hedonism introduces the competent judges test to rank pleasures without abandoning utility, while Chapter 2 treats common moral rules as secondary principles distilled from collective human experience. Chapter 3 distinguishes external sanctions (social praise, law, divine fear) from the internal sanction—a cultivated feeling of unity with others—explaining how utilitarian obligation gains motivational grip.',
+          simpleTakeawayHi:
+            'Mill *Utilitarianism* को इस ताने से बचाते हैं कि यह इंसान को बस सुख खोजने वाला जानवर बना देता है। वे दिखाते हैं कि कुछ सुख गुणवत्ता में कहीं ऊँचे होते हैं—जिसने कविता पढ़ने और बिना सोचे स्क्रॉल करने दोनों का अनुभव किया हो, वह गहरे बौद्धिक सुख को ही चुनेगा। ईमानदारी जैसे आम नियम सदियों के अनुभव से बने शॉर्टकट हैं, जिन्हें सामाजिक दबाव और हमारा अंतर्मन दोनों सहारा देते हैं।',
+          deepInsightHi:
+            'Mill का **qualitative hedonism** उपयोगिता को छोड़े बिना सुखों का दर्जा तय करने के लिए **competent judges test** लाता है, और आम नैतिक नियमों को मानवता के सामूहिक अनुभव से निकले **secondary principles** मानता है। अध्याय 3 में वे बाहरी दबावों (*external sanctions*) से अलग एक आंतरिक प्रेरणा—दूसरों के साथ एकता की भावना (*internal sanction*)—को नैतिक जिम्मेदारी की जड़ बताते हैं।',
         },
         {
           citation: 'Bernard Williams, Morality: An Introduction to Ethics (Chapter 11, Utilitarianism)',
@@ -268,6 +302,10 @@ const suite: CourseStudySuite = {
             'Williams argues that utilitarianism makes morality weirdly impersonal. Suppose someone forces you to shoot one innocent person or else they will shoot twenty. Utilitarianism treats the outcome as purely your responsibility either way, ignoring that you have your own moral projects and clean hands to protect. By turning every value into a single happiness currency, it flattens real moral loss.',
           deepInsight:
             'Williams targets consequentialism’s doctrine of negative responsibility—holding agents equally accountable for what they allow others to do—and its requirement of universal commensurability. In famous dilemma cases, even when an agent chooses the lesser evil, genuine moral remainder persists; demanding pure impartial optimization alienates an agent from the ground projects that constitute personal integrity.',
+          simpleTakeawayHi:
+            'Williams कहते हैं कि utilitarianism नैतिकता को अजीब तरह से बेजान और गैर-निजी बना देता है। सोचिए कोई बंदूकधारी आपसे कहे कि एक निर्दोष को मारो वरना वह बीस को मारेगा—utilitarianism दोनों स्थितियों में पूरे नतीजे की जिम्मेदारी बराबर आपके सिर मढ़ देता है, यह भुलाकर कि आपकी अपनी ज़िंदगी और अपने सिद्धांत भी मायने रखते हैं। हर चीज़ को एक ’सुख के तराज़ू’ पर तौलने से असली नैतिक नुकसान मिट जाता है।',
+          deepInsightHi:
+            'Williams परिणामवाद की **negative responsibility** (आप दूसरों को जो करने देते हैं उसके लिए भी उतने ही जिम्मेदार हैं) और हर मूल्य को एक ही पैमाने पर मापने (**commensurability**) पर हमला करते हैं। मुश्किल दुविधाओं में कम बुरे विकल्प को चुनने पर भी एक वास्तविक **moral remainder** (नैतिक पीड़ा/क्षति) बचा रहता है; और शुद्ध निष्पक्षता की माँग कर्ता को उसके बुनियादी **ground projects** और *integrity* से काट देती है।',
         },
       ],
       concepts: [
@@ -275,6 +313,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Mill’s Qualitative Hedonism and the Competent Judges Test',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Bentham ने कहा था कि अगर बराबर खुशी मिले तो ’पुश-पिन’ (एक बच्चों का खेल) कविता जितना ही अच्छा है—जिस पर आलोचकों ने कहा कि यह तो सूअरों का दर्शन है! **J. S. Mill** इसे सुधारते हुए **Qualitative Hedonism** लाते हैं: सुख सिर्फ मात्रा (*quantity*) से नहीं, बल्कि गुणवत्ता (*quality*) से भी मापा जाता है। दोनों तरह के सुखों को आज़मा चुके समझदार लोग (**Competent Judges**) हमेशा ऊँचे बौद्धिक और नैतिक सुख को चुनते हैं।',
+          simpleDeepHi:
+            'इसी वजह से Mill कहते हैं कि ’असंतुष्ट सुकरात होना संतुष्ट मूर्ख होने से बेहतर है’। अगर कोई व्यक्ति बाद में सस्ते मज़ों की तरफ चला भी जाए, तो यह कमज़ोर इच्छाशक्ति (*weakness of will*) या ऊँचे सुखों को महसूस करने की क्षमता खो देने की वजह से होता है—न कि इस वजह से कि निचले सुख ज़्यादा कीमती हैं।',
           layer1_whatIsIt:
             'In Chapter 2 of *Utilitarianism* ("What Utilitarianism Is"), J. S. Mill defends the Greatest Happiness Principle—that actions are right in proportion as they tend to promote happiness (pleasure and absence of pain), wrong as they tend to produce the reverse—by replacing Bentham’s purely quantitative calculus with **qualitative hedonism**: some kinds of pleasure (intellectual, imaginative, moral) are **intrinsically more valuable in kind (*quality*)** than bodily pleasures, independent of mere quantity.',
           layer2_whyItMattersAndAnalogy:
@@ -292,6 +334,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Impartiality, Secondary Principles, and the Sanctions of Utility',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'आलोचक पूछते हैं: ’क्या हम रोटी खरीदते वक्त भी पूरी दुनिया के नतीजों का हिसाब जोड़ें? और हम दूसरों की खुशी की परवाह क्यों करें?’ Mill पहले सवाल का शानदार जवाब देते हैं: जैसे नाविक हर रोज़ नए सिरे से तारों का गणित नहीं लगाते बल्कि पहले से बनी **Nautical Almanac** देखकर चलते हैं, वैसे ही हम सदियों से आज़माए **Secondary Principles** (सच बोलना, चोरी न करना) का इस्तेमाल करते हैं। और निष्पक्षता के लिए इंसान में दूसरों से जुड़ाव की प्राकृतिक चाह (**Desire for Unity**) होती है।',
+          simpleDeepHi:
+            'Mill *Rule of Action* (क्या करना सही है = खुशी बढ़ाना) और *Motive* (दिल की भावना) को अलग रखते हैं, और रोज़मर्रा की त्वरित स्वार्थी चालाकी (*expediency*) को असली *Utility* से अलग करते हैं। अध्याय 3 में बाहरी दबावों (कानून, समाज, ईश्वर का डर) के बजाय वे **Conscience** (अंतःकरण) की आंतरिक पीड़ा और इंसानों के साथ एकता के सामाजिक भाव को सबसे मज़बूत आधार बताते हैं।',
           layer1_whatIsIt:
             'In Chapters 2 and 3 of *Utilitarianism*, Mill shields the theory from practical unworkability and motivational skepticism through three pillars: **(1) Impartiality** (requiring the agent to weigh their own happiness no more than another’s, like a "disinterested and benevolent spectator"); **(2) Secondary Principles** (accumulated moral rules acting like pre-calculated navigational tables so agents need not calculate consequences before every act); and **(3) External and Internal Sanctions** (especially conscience rooted in humanity’s natural social feelings).',
           layer2_whyItMattersAndAnalogy:
@@ -309,6 +355,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Bernard Williams’s Structural Critique: Attractions, Commensurability, and Moral Remainder',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Bernard Williams पूछते हैं कि दो सौ साल से utilitarianism इतना आकर्षक क्यों लगता है? क्योंकि यह पेचीदा नैतिक संकटों को बिना किसी अंधविश्वास के एक साफ गणित जैसा दिखाता है। लेकिन इसकी सबसे बड़ी कमज़ोरी **Commensurability** का भ्रम है—यानी यह मानना कि दोस्ती, कला, न्याय और आइसक्रीम की खुशी सबको एक ही ’यूटीलिटी’ सिक्के में नापा जा सकता है।',
+          simpleDeepHi:
+            'Williams चार आकर्षण गिनते हैं (गैर-अलौकिक, कम शर्तें, **empirical**, गणना योग्य), पर दिखाते हैं कि Mill का *qualitative* सुधार खुद इसकी गणनात्मक एकता को तोड़ देता है। इसके अलावा जब किसी दुखद परिस्थिति में दो कर्तव्य टकराते हैं और हम कम बुरा रास्ता चुनते हैं, तब भी एक सच्चा नुकसान और पछतावा (**Moral Remainder**) बचा रहता है—जिसे utilitarian हिसाब किताब में मिटा देता है।',
           layer1_whatIsIt:
             'In Chapter 11 ("Utilitarianism") of *Morality: An Introduction to Ethics* (1972), Bernard Williams probes why utilitarianism looks uniquely rational and scientific—before arguing that its demand for **universal value commensurability** distorts human goods, forces Mill’s qualitative revision into incoherence, and falsely eliminates tragic **moral conflict and remainder**.',
           layer2_whyItMattersAndAnalogy:
@@ -326,6 +376,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c4',
           name: 'Negative Responsibility, Impersonal Consequentialism, and Personal Integrity',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Williams का सबसे गहरा हमला **Negative Responsibility** और **Personal Integrity** पर है। Utilitarianism मानता है कि मैं अपने हाथों से जो करता हूँ और जो मैं किसी दूसरे के बुरे काम को रोकने के लिए नहीं कर पाता, दोनों की जिम्मेदारी मुझ पर बराबर है। इससे किसी डॉक्टर या माता-पिता के अपने जीवन के मूल उद्देश्य (**Ground Projects**) भी सिर्फ दुनिया के एक बड़े हिसाब में मोहरों की तरह इस्तेमाल हो सकते हैं।',
+          simpleDeepHi:
+            'ध्यान रहे, Williams का मतलब यह नहीं है कि इंसान स्वार्थी होकर अपने ’हाथ साफ’ (*clean hands*) रखने के लिए दूसरों को मरने दे। असल मुद्दा **Alienation** का है: अगर नैतिकता मुझसे माँग करे कि मैं अपने उन गहरे लक्ष्यों और प्रतिबद्धताओं से खुद को अलग कर लूँ जो मुझे ’मैं’ बनाते हैं, ताकि मैं सिर्फ एक तटस्थ ’दुनिया का प्रबंधक’ बन जाऊँ, तो वह मेरी *Integrity* पर सीधा हमला है।',
           layer1_whatIsIt:
             'At the core of Williams’s critique in *Morality* Ch. 11 lies the clash between **impersonal consequentialism** and **personal integrity**. Because consequentialism values states of affairs impersonally and embraces **negative responsibility**—holding an agent just as responsible for outcomes others bring about when the agent could have prevented them as for what the agent directly *does*—it requires agents to abandon their deepest identity-defining **projects and commitments** whenever doing so produces a slightly better aggregate outcome.',
           layer2_whyItMattersAndAnalogy:
@@ -444,6 +498,8 @@ const suite: CourseStudySuite = {
         'Unit 3 confronts standard Western normative theories—Kantian universalism, Rawlsian contractarian justice, and utilitarianism—through two diametrically opposed radical critiques. Part A explores Friedrich Nietzsche’s *Beyond Good and Evil* (Modern Library 1954 reprint, Parts 5 & 7: "The Natural History of Morals" `§§186–203` and "Our Virtues" `§§214–239`), tracing his demand for a *typology of morals*, his unmasking of European ethics as **herd-animal morality** (*Heerdenthier-Moral*) born of fear, his assault on utilitarianism’s worship of comfort and abolition of suffering (`§225`), and his call for **new philosophers**, rank-order (*Rangordnung*), and **honesty (*Redlichkeit*)** (connecting cleanly to master/slave valuation in `§260` and life-affirming fate). Part B examines Annette Baier’s *"The Need for More than Justice"* (*Contemporary Moral Problems*, pp. 89–96), analyzing her feminist care-ethics critique of Kantian and Rawlsian justice-only models and showing how asymmetric dependency, emotional responsiveness, and **appropriate trust** must complement rights and fairness.',
       simpleIntro:
         'What if standard moral theories—virtue, duty, and utility alike—all share hidden blind spots? This unit turns to two sharp critics from very different angles. Friedrich Nietzsche looks at European morality like an anthropologist studying a tribe: he suspects that praising meekness and equality began as a clever survival strategy by the weak to tame the bold, dulling human excellence. A century later, feminist philosopher Annette Baier examines modern justice-centered ethics and finds it shaped by an incomplete male model of independent strangers signing contracts—forgetting that every human begins life helpless, sustained by care, vulnerability, and well-placed trust.',
+      simpleIntroHi:
+        'क्या हो अगर सद्गुण, कर्तव्य और उपयोगिता—ये तीनों मानक नैतिक सिद्धांत—कुछ गहरी कमजोरियाँ साझा करते हों? इस unit में हम दो अलग दिशाओं से आए तीखे आलोचकों को पढ़ते हैं। **Friedrich Nietzsche** यूरोपीय नैतिकता को एक मानवविज्ञानी की तरह परखते हैं: वे शक करते हैं कि दया, विनम्रता और बराबरी को अच्छा मानने की शुरुआत शायद कमज़ोर लोगों की एक चाल थी ताकि वे ताकतवर और असाधारण लोगों को काबू में रख सकें। एक सदी बाद, नारीवादी दार्शनिक **Annette Baier** दिखाती हैं कि न्याय पर टिकी आधुनिक नैतिकता अकेले, समझौता करने वाले वयस्क अजनबियों के मॉडल पर बनी है—यह भूलकर कि हर इंसान असहाय बचपन में **Care** और **Trust** के सहारे बड़ा होता है।',
       readingGuides: [
         {
           citation: 'Friedrich Nietzsche, Beyond Good and Evil (Parts 5 & 7)',
@@ -451,6 +507,10 @@ const suite: CourseStudySuite = {
             'Nietzsche asks us to stop treating modern values like pity and conformity as timeless truths and instead inspect their psychological roots. Often, what people call good is just herd-animal safety that fears anyone bold or original. In place of comfortable moralizing, Nietzsche champions Redlichkeit—unflinching intellectual honesty—and the courage to create higher, life-affirming standards.',
           deepInsight:
             'In Parts 5 and 7, Nietzsche conducts a natural history of morals, diagnosing herd morality and egalitarianism as anti-natural tools that level excellence into mediocrity. Against hedonistic comfort, he prizes spiritualized cruelty toward one’s own illusions and Redlichkeit (probity) as the last surviving virtue needed to propel a revaluation of values beyond conventional good and evil.',
+          simpleTakeawayHi:
+            'Nietzsche कहते हैं कि दया और सबको एक जैसा मानने जैसे आधुनिक मूल्यों को शाश्वत सच मानना बंद करो और उनकी मनोवैज्ञानिक जड़ें देखो। अक्सर जिसे लोग ’अच्छा’ कहते हैं वह केवल झुंड की सुरक्षा (**herd-animal morality**) है जो किसी भी मौलिक या साहसी इंसान से डरती है। आरामदायक उपदेशों की जगह वे **Redlichkeit** (खुद से बिना झूठ बोले ईमानदारी) और ऊँचे मानक गढ़ने का साहस मांगते हैं।',
+          deepInsightHi:
+            'Parts 5 और 7 में Nietzsche नैतिकता का एक प्राकृतिक इतिहास (*natural history of morals*) लिखते हैं, जो झुंड-नैतिकता और सबको एक बराबर तौलने (**egalitarianism**) को उत्कृष्टता को दबाकर औसत दर्जे में बदलने वाला औज़ार बताता है। सुखवादी आराम के खिलाफ वे अपने भ्रमों के प्रति कठोर आत्म-अनुशासन और **Redlichkeit** को मूल्यों के पुनर्मूल्यांकन (*revaluation of values*) की कुंजी मानते हैं।',
         },
         {
           citation: 'Annette Baier, The Need for More Than Justice (2000)',
@@ -458,6 +518,10 @@ const suite: CourseStudySuite = {
             'Baier points out that theories built around equal rights and fair contracts work poorly inside families and friendships, where people are unequal and deeply dependent—like a parent caring for a newborn. Justice protects us from strangers, yet human society would collapse without care, affection, and knowing whom we can safely trust.',
           deepInsight:
             'Engaging Carol Gilligan’s care perspective against Rawlsian and Kantian justice frameworks, Baier critiques the fiction of autonomous, mutually disinterested contractors. Moral theory must account for asymmetric power, dependency, and relational moral agency, replacing pure rule-compliance with an ethics of appropriate trust and sustained care that grounds justice itself.',
+          simpleTakeawayHi:
+            'Baier बताती हैं कि बराबर के अधिकारों और निष्पक्ष अनुबंधों (*contracts*) पर बनी नैतिकता परिवारों और दोस्ती के बीच ठीक से काम नहीं करती, जहाँ लोग बराबरी पर नहीं बल्कि एक-दूसरे पर निर्भर होते हैं—जैसे एक नवजात शिशु अपनी माँ पर। न्याय हमें अजनबियों से तो बचाता है, लेकिन समाज असल में देखभाल (*care*), स्नेह और सही **Trust** के बिना चल ही नहीं सकता।',
+          deepInsightHi:
+            'Carol Gilligan के *care perspective* को Rawls और Kant के न्याय-ढाँचे के सामने रखकर Baier स्वायत्त, एक-दूसरे से बेपरवाह अनुबंधकर्ताओं की कल्पना की आलोचना करती हैं। एक पूर्ण नैतिक सिद्धांत को असमान शक्ति, निर्भरता और संबंधपरक एजेंसी को समझना होगा, जहाँ केवल नियमों के बजाय उचित **trust** और निरंतर **care** न्याय की भी नींव बनते हैं।',
         },
       ],
       concepts: [
@@ -465,6 +529,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Nietzsche’s Natural History of Morals and Herd-Animal Morality',
           tier: 'Basic',
+          simpleBasicsHi:
+            '*Beyond Good and Evil* के Part 5 में Nietzsche कहते हैं कि Kant या Mill जैसे दार्शनिकों ने अपनी ही स्थानीय यूरोपीय नैतिकता को पूरी दुनिया का नियम मान लिया, बिना यह पूछे कि अलग-अलग नैतिकताएँ पैदा कैसे हुईं। वे दिखाते हैं कि आधुनिक ’समानता और करुणा’ वाली नैतिकता असल में **Herd-Animal Morality** (झुंड की नैतिकता) है, जिसकी जड़ में **डर** छिपा है—झुंड हर उस असाधारण व्यक्ति से डरता है जो अलग और ताकतवर दिखता है।',
+          simpleDeepHi:
+            'Nietzsche कहते हैं कि पहले नैतिकताओं की तुलना और उनका मनोवैज्ञानिक इतिहास (**Typology**) देखा जाना चाहिए (§186)। वे बताते हैं कि हर नैतिकता भीतर की भावनाओं की भाषा होती है (§187) और महान संस्कृतियाँ लंबे अनुशासन और दबाव से बनती हैं, न कि आसान आज़ादी से (§188)। इस औसत दर्जे की भीड़-नैतिकता से बाहर निकलने के लिए वे भविष्य के ’नए दार्शनिकों’ (§203) का आह्वान करते हैं।',
           layer1_whatIsIt:
             'In Part 5 of *Beyond Good and Evil* ("The Natural History of Morals," `§§186–203`), Friedrich Nietzsche refuses to invent another "rational foundation" for morality; instead, he treats existing moralities as psychological and historical phenomena—exposing modern European universalist ethics (Christian, Kantian, utilitarian, democratic) as **herd-animal morality (*Heerdenthier-Moral*)** driven by fear of whatever rises above the average.',
           layer2_whyItMattersAndAnalogy:
@@ -482,6 +550,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Our Virtues, Anti-Hedonism, Redlichkeit, and Revaluation of Values',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Part 7 (’Our Virtues’) में Nietzsche दो बड़ी बातें कहते हैं: एक, सभी पर एक जैसे नियम लागू करना ऊँचे लोगों के साथ अन्याय है क्योंकि गुणों में एक **Order of Rank (*Rangordnung*)** होता है। दूसरा, वे सुखवाद और *Utilitarianism* की निंदा करते हैं जो दुनिया से हर दुख मिटाकर सिर्फ आराम चाहते हैं—जबकि हर बड़ी कला और विचार **महान पीड़ा** की भट्ठी में ही तपकर निकलता है (§225)।',
+          simpleDeepHi:
+            'पारंपरिक दया या विनम्रता के बजाय Nietzsche मुक्त आत्माओं का सबसे असली सद्गुण **Redlichkeit** (निडर बौद्धिक ईमानदारी, §227) को मानते हैं—जिसके लिए इंसान को अपने ही आरामदायक भ्रमों के प्रति एक किस्म की ’आंतरिक कठोरता’ अपनानी पड़ती है (§§229–230)। यही रास्ता पारंपरिक ’अच्छे और बुरे’ से आगे **Revaluation of Values** (Master बनाम Slave मूल्यांकन, §260) तक जाता है।',
           layer1_whatIsIt:
             'In Part 7 of *Beyond Good and Evil* ("Our Virtues," `§§214–239`), Nietzsche attacks the very idea of universally binding virtues (`§221`), condemns hedonism and utilitarianism for seeking the **abolition of suffering** (`§225`), identifies **intellectual honesty (*Redlichkeit*, `§227`)** and disciplined inner cruelty (`§§229–230`) as the defining virtues of free spirits, and prepares the genealogical contrast between noble and slavish valuations.',
           layer2_whyItMattersAndAnalogy:
@@ -499,6 +571,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Annette Baier’s Feminist Care Critique of Justice-Only Ethics',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Annette Baier, Carol Gilligan के विचारों को आगे बढ़ाते हुए Kant और John Rawls जैसे उदारवादी न्याय-सिद्धांतों के चार बड़े अंधे बिंदु (**Blind Spots**) दिखाती हैं: ये सिद्धांत मानते हैं कि समाज बराबर के, आज़ाद और सेहतमंद वयस्कों का एक क्लब है! लेकिन असल दुनिया में बीमार बुजुर्ग, बच्चे और थके हुए देखभाल करने वाले कहाँ गए? बचपन और परिवार के वे रिश्ते हमारी पसंद के *contract* से नहीं बनते, फिर भी उन्हीं पर पूरा समाज टिका होता है।',
+          simpleDeepHi:
+            'Baier दिखाती हैं कि सिर्फ न्याय पर चलने वाली नैतिकता ठंडी और न्यूनतम होती है (’बस दूसरे को नुकसान मत पहुँचाओ’) और अनदेखे घरेलू श्रम तथा महिलाओं की देखभाल को छिपा लेती है—जबकि खुद Rawls का *sense of justice* भी बचपन में मिले प्यार और देखभाल के बिना पैदा नहीं हो सकता। Kant की भावशून्य दूरी के उलट वे David Hume की तरह भावना और सहानुभूति को नैतिकता के केंद्र में लाती हैं।',
           layer1_whatIsIt:
             'In *"The Need for More than Justice"* (*Contemporary Moral Problems*, pp. 89–96), Annette C. Baier builds on psychologist Carol Gilligan’s distinction between the **justice perspective** and the **care perspective** to expose four structural blind spots in the dominant Western liberal tradition (Plato, Locke, Kant, and John Rawls): treating moral agents as equal, independent, voluntary contractors erases **inequality, infant/elderly dependency, uncompensated care labor, and moral emotion**.',
           layer2_whyItMattersAndAnalogy:
@@ -516,6 +592,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c4',
           name: 'Vulnerability, Relational Moral Agency, and Appropriate Trust Beyond Justice',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Baier न्याय को खत्म करने की बात नहीं करतीं; उनका प्रस्ताव **’More than Justice’** का एक संतुलन है। अकेला न्याय ठंडा है और असमानता को नहीं देखता; पर अकेली देखभाल (*pure care*) भी खतरनाक हो सकती है क्योंकि उसमें अपनों के प्रति पक्षपात या देखभाल करने वालों (अक्सर महिलाओं) का शोषण हो सकता है। इसलिए वे इन दोनों को जोड़ने के लिए **Appropriate Trust** (सही और गैर-शोषणकारी भरोसा) को बुनियाद बनाती हैं।',
+          simpleDeepHi:
+            'इस रचनात्मक जोड़ (**synthesis**) में नैतिक कर्ता कोई अकेला अजनबी नहीं, बल्कि एक संबंधपरक व्यक्ति (**’second person’**) है जो दूसरों के साथ रिश्ते में बड़ा होता है। Baier दिखाती हैं कि न्याय हमें भरोसा टूटने पर बचाता है, जबकि देखभाल और भरोसा ही यह तय करते हैं कि किन रिश्तों में न्याय की ज़रूरत क्यों पड़ती है—दोनों मिलकर ही एक पूर्ण मानवीय नैतिकता बनाते हैं।',
           layer1_whatIsIt:
             'Baier’s constructive thesis in *"The Need for More than Justice"* is **integrative, not abolitionist**: neither justice alone nor pure care alone suffices. Pure care without justice breeds favoritism, parochialism, paternalism, and caregiver exploitation; pure justice without care is cold, unstable, and parasitical. Baier proposes **appropriate trust** (non-exploitative, morally decent trust among interdependent "second persons") as the overarching concept capable of uniting **care’s responsiveness** with **justice’s fairness**.',
           layer2_whyItMattersAndAnalogy:
@@ -634,6 +714,8 @@ const suite: CourseStudySuite = {
         'Unit 4 explores three towering Indian ethical frameworks where moral action is inseparable from mental purification and liberation (*nibbāna* / *mokṣa*). First, the Pāli Buddhist **Karaṇīya Mettā Sutta** (Khp 9 / Sn 1.8, Piya Tan 1987) sets out preparatory moral virtues and boundless loving-kindness (*mettā*)—radiating like a mother protecting her only child toward all beings, framing the fourfold **Brahmavihāra** (*mettā, karuṇā, muditā, upekkhā*). Second, Umāsvāti’s Jaina **Tattvārtha Sūtra** (Chapter 6, Nathmal Tatia trans. 2007) analyzes **āsrava** (karmic influx) through activity (*yoga*) and passions (*kaṣāya*), grounding strict non-violence (*ahiṃsā*), compassion (*anukampā*), and the vows (*mahāvrata* and *aṇuvrata*) in precise psychological causality. Third, the **Bhagavad Gītā** with Śaṅkarācārya’s *Bhāṣya* (A. Mahadeva Sastri trans. 1901: `2.20`, `2.47–50`, `5.7–12`) weaves the metaphysics of the immortal *Ātman*, **niṣkāma karma** (*samatvaṃ yoga ucyate*, *yogaḥ karmasu kauśalam*), and selfless dedication (*brahmaṇy ādhāya karmāṇi*) into an integrated soteriology of **sattva-śuddhi** (mental purification) leading to steadfast liberation.',
       simpleIntro:
         'Ethics in Indian philosophy is never merely a puzzle about abstract principles; it is a disciplined training of attention, emotion, and action. This unit explores three distinct Indian visions of ethical life. In the Buddhist Karaṇīya Mettā Sutta, ethics grows outward from steady kindness toward every breathing creature, like a mother guarding her only child. In Jain philosopher Umāsvāti’s Tattvārtha Sūtra, careless passions literally stain and weigh down the soul, making ahiṃsā (non-harm) an exact science of mental and bodily restraint. Finally, the Bhagavad Gītā asks how to act boldly in a messy world without letting selfish craving hijack your peace.',
+      simpleIntroHi:
+        'भारतीय दर्शन में **Ethics** केवल कागज़ी सिद्धांतों की बहस नहीं, बल्कि हमारे ध्यान, भावना और कर्म को संवारने का सधा हुआ अभ्यास है। इस आखिरी unit में हम तीन अलग भारतीय नैतिक दृष्टियाँ देखते हैं। बौद्ध **Karaṇīya Mettā Sutta** में नैतिकता हर प्राणी के प्रति निस्वार्थ मैत्री (*Mettā*) से फैलती है—जैसे एक माँ अपने इकलौते बच्चे की रक्षा करती है। जैन विचारक Umāsvāti के **Tattvārtha Sūtra** में गुस्सा और लोभ जैसे विकार आत्मा पर धूल की तरह कर्म चिपकाते हैं, जिससे **Ahiṃsā** और संयम का सटीक विज्ञान बनता है। और **Bhagavad Gītā** सिखाती है कि कठिन जिम्मेदारियों से भागे बिना, फल की चिंता छोड़े (**Niṣkāma Karma**) कैसे काम किया जाए।',
       readingGuides: [
         {
           citation: 'Karaṇīya Mettā Sutta (trans. Piya Tan, Khp 9 / Sn 1.8)',
@@ -641,6 +723,10 @@ const suite: CourseStudySuite = {
             'This short Buddhist discourse teaches that genuine goodwill begins with simple daily integrity—being gentle, honest, and easy to satisfy. From that calm foundation, you intentionally radiate mettā (loving-kindness) to all beings, near and far, visible and unseen, wishing them safety and happiness as naturally as a mother protects her single child.',
           deepInsight:
             'The sutta outlines a progression from preparatory moral conduct (sīla—humility, contentment, non-deception) to cultivating the first brahmavihāra (sublime attitude) of boundless mettā. Practicing unconditional friendliness dismantles ego-boundaries and anger, serving both as ethical safeguard and contemplative preparation for insight beyond rebirth.',
+          simpleTakeawayHi:
+            'यह छोटा बौद्ध सूत्र सिखाता है कि सच्ची भलाई रोज़मर्रा के सरल आचरण—विनम्रता, ईमानदारी और संतोष—से शुरू होती है। इसी शांत ज़मीन से आप चारों दिशाओं के हर प्राणी (चाहे पास हो या दूर, दिखता हो या अनदेखा) के प्रति **Mettā** (मैत्री/करुणा) फैलाते हैं, ठीक वैसे ही जैसे एक माँ जान की बाज़ी लगाकर अपने इकलौते बच्चे की हिफाज़त करती है।',
+          deepInsightHi:
+            'यह सुत्त प्रारंभिक आचार (**sīla**—ईमानदारी, सरलता, अहिंसा) से पहले **brahmavihāra** यानी असीम **mettā** के ध्यान तक की क्रमबद्ध यात्रा दिखाता है। बिना शर्त मैत्री का अभ्यास अहंकार की दीवारें और द्वेष (*byārosanā*) मिटाता है, जिससे यह नैतिक सुरक्षा के साथ-साथ अंतिम शांति (*nibbāna*) की तैयारी भी बनता है।',
         },
         {
           citation: 'Umāsvāti, Tattvārtha Sūtra (Chapter 6, trans. Nathmal Tatia)',
@@ -648,6 +734,10 @@ const suite: CourseStudySuite = {
             'Umāsvāti treats ethical behavior like keeping a clean room free of sticky dust. Whenever we act out of anger, pride, deceit, or greed, our thoughts and actions pull subtle karma particles onto the soul. Practicing restraint, truthfulness, and ahiṃsā—careful non-harm toward all life—stops that spiritual buildup at the door.',
           deepInsight:
             'Chapter 6 systematizes the Jain mechanics of āsrava (karmic influx) triggered by yoga (vibrations of mind, speech, and body). The decisive determinant of karmic bondage is intention driven by the four kaṣāyas (passions: anger, pride, deceit, greed), making subtle vigilance in non-violence (ahiṃsā) both an ethical norm and an ontological purification.',
+          simpleTakeawayHi:
+            'Umāsvāti नैतिक आचरण को कुछ ऐसे समझाते हैं जैसे धूल से अपने घर को साफ रखना। जब भी हम गुस्से, घमंड, छल या लालच में आते हैं, तो हमारे मन, वाणी और शरीर के काम आत्मा पर सूक्ष्म कर्म-कण चिपका देते हैं। इसलिए सावधानी से चलना, सच बोलना और हर जीव के प्रति **Ahiṃsā** (अहिंसा) रखना उस आध्यात्मिक गंदगी को दरवाज़े पर ही रोक देता है।',
+          deepInsightHi:
+            'अध्याय 6 जैन धर्म के **āsrava** (कर्म का प्रवाह) के तंत्र को **yoga** (मन, वचन, काय की क्रिया) से जोड़ता है। कर्म का बंधन मुख्य रूप से चार **kaṣāyas** (क्रोध, मान, माया, लोभ) से प्रेरित भाव पर निर्भर करता है, जिससे **ahiṃsā** का सूक्ष्म अभ्यास एक साथ नैतिक नियम और आत्मा की शुद्धि का उपाय बन जाता है।',
         },
         {
           citation: 'Bhagavad Gītā (2.20, 2.47–50, 5.7–12) with Śaṅkara’s Commentary (trans. A. Mahadeva Sastri)',
@@ -655,6 +745,10 @@ const suite: CourseStudySuite = {
             'Facing a painful moral crisis, Arjuna is told by Krishna not to run away from responsibility, nor to obsess over winning or losing. Instead, do your rightful duty with steady focus while letting go of anxious attachment to the payoff. When your ego steps back, work itself becomes peaceful rather than exhausting.',
           deepInsight:
             'Across 2.20, 2.47–50, and 5.7–12, the Gītā grounds niṣkāma karma (desireless action) in the metaphysical immutability of the Ātman (self) that neither slays nor is slain. In Śaṅkara’s Advaita commentary, acting without ego-agency (5.7–12) purifies the mind (citta-śuddhi), harmonizing active engagement with ultimate liberation through non-dual knowledge.',
+          simpleTakeawayHi:
+            'गहरे नैतिक संकट में खड़े अर्जुन से कृष्ण कहते हैं कि जिम्मेदारी छोड़कर भागो मत, और न ही जीत-हार के नतीजे के पीछे पागल हो। इसके बजाय, फल की बेचैन उम्मीद छोड़कर पूरे ध्यान से अपना कर्तव्य निभाओ। जब आपका अहंकार पीछे हट जाता है, तो काम खुद ही बोझ के बजाय आंतरिक शांति का रास्ता बन जाता है।',
+          deepInsightHi:
+            'श्लोक 2.20, 2.47–50 और 5.7–12 में गीता **niṣkāma karma** (निष्काम कर्म) को **Ātman** की अमर और निर्विकार प्रकृति (जो न मारती है न मारी जाती है) पर टिकाती है। Śaṅkara अपने अद्वैत भाष्य में दिखाते हैं कि कर्तापन के अहंकार के बिना काम करने से मन की शुद्धि (**citta-śuddhi**) होती है, जो सक्रिय जीवन और ज्ञान-मुक्ति के बीच सेतु बनती है।',
         },
       ],
       concepts: [
@@ -662,6 +756,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Karaṇīya Mettā Sutta: Preparatory Conduct and Cultivation of Brahmavihāras',
           tier: 'Basic',
+          simpleBasicsHi:
+            '*Karaṇīya Mettā Sutta* (Sn 1.8) बताता है कि शांति (*Nibbāna*) चाहने वाले को पहले रोज़मर्रा के 15 गुण अपनाने चाहिए—जैसे सीधा और सच्चा होना (*ujū*), विनम्र (*mudu*) होना, कम चीज़ों में संतुष्ट रहना और छोटा-सा भी गलत काम न करना। फिर एक दीपक की तरह हर दिशा में सभी प्राणियों—कमज़ोर हों या ताकतवर, लंबे हों या छोटे—के लिए **Mettā** (गहरी मैत्री) फैलानी चाहिए।',
+          simpleDeepHi:
+            'इस सुत्त की सबसे मशहूर उपमा है: जैसे एक माँ अपने इकलौते बच्चे की रक्षा अपनी जान पर खेलकर करती है, वैसे ही हर प्राणी के लिए असीम प्रेम रखना। चलने, खड़े होने, बैठने या लेटने—हर स्थिति में इस जागरूकता को बनाए रखना थेरवाद परंपरा के चार **Brahmavihāras** (*Mettā, Karuṇā, Muditā, Upekkhā*) की शुरुआत करता है और भेदभाव को जड़ से काटता है।',
           layer1_whatIsIt:
             'The *Karaṇīya Mettā Sutta* ("Discourse on What Should Be Done by Way of Loving-Kindness," Khp 9 = Sn 1.8) outlines the moral foundation and meditative radiation of **mettā** (boundless loving-kindness/goodwill) for one aiming at peace (*santaṃ padaṃ* = *nibbāna*). In Theravāda practice, *mettā* inaugurates the four **Brahmavihāras** ("sublime/divine abidings" or *appamaññā*, immeasurables): **mettā** (loving-kindness), **karuṇā** (compassion), **muditā** (sympathetic joy), and **upekkhā** (equanimity).',
           layer2_whyItMattersAndAnalogy:
@@ -679,6 +777,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Umāsvāti’s Tattvārtha Sūtra (Ch. 6): Yoga, Kaṣāya, Āsrava, and Ahiṃsā Ethics',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '*Tattvārtha Sūtra* के छठे अध्याय में Umāsvāti बताते हैं कि हमारे शरीर, वाणी और मन की गति (**Yoga**) से कर्म के कण आत्मा की ओर आते हैं—इसे **Āsrava** कहते हैं। इसे ऐसे समझिए कि खिड़की खोलने से धूल घर में आती है; पर वह धूल दीवारों पर चिपकेगी या उड़ जाएगी, यह इस बात पर निर्भर है कि दीवारों पर चार विकारों (**Kaṣāyas**—क्रोध, मान, माया, लोभ) का तेल लगा है या नहीं!',
+          simpleDeepHi:
+            'सूत्र 6.4 के अनुसार *Kaṣāya* सहित कर्म से लंबा बंधन (**Sāmparāyika Āsrava**) होता है, जबकि बिना विकार के सहज क्रिया (**Īryāpatha**) से कर्म तुरंत झड़ जाते हैं। अच्छे भाव (*śubha*) से *Puṇya* और बुरे से *Pāpa* आता है। सूत्र 6.7 कर्म-प्रवाह की तीव्रता तय करने वाले चार कारण बताता है, जो आगे **Ahiṃsā** और पांच *Vratas* (व्रतों) की व्यावहारिक नैतिकता को मज़बूत आधार देते हैं।',
           layer1_whatIsIt:
             'In Chapter 6 of the *Tattvārtha Sūtra* ("That Which Is," trans. Nathmal Tatia 2007), Umāsvāti systematically explains **āsrava** (the **influx of subtle karmic matter into the soul**) as the causal pivot between ethics and bondage: activity of body, speech, and mind (**yoga**, `6.1–2`) opens the channel for karma, while **passions (*kaṣāya*)** determine whether that influx binds the soul in transmigration (*sāmparāyika*) or passes harmlessly without bondage (*īryāpatha*, `6.4`).',
           layer2_whyItMattersAndAnalogy:
@@ -696,6 +798,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Immutability of Ātman and Niṣkāma Karma in Bhagavad Gītā (2.20, 2.47–50)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '*Bhagavad Gītā* के दूसरे अध्याय में कृष्ण दो गहरी बातों को जोड़ते हैं: पहले (`2.20`) वे बताते हैं कि शरीर के गिरने पर भी **Ātman** (आत्मा) अजन्मा, शाश्वत और अमर है—उसमें कोई बदलाव नहीं आता। फिर (`2.47–50`) वे **Niṣkāma Karma** का प्रसिद्ध सूत्र देते हैं: आपका अधिकार सिर्फ कर्म करने पर है, उसके फल पर नहीं; सफलता-असफलता में समभाव (**Samatvam**) रखना ही असली योग और काम करने की कुशलता (*karmasu kauśalam*) है।',
+          simpleDeepHi:
+            'Śaṅkara के *Bhāṣya* के साथ देखें तो `2.20` आत्मा को शरीर के छह विकारों (जन्म, वृद्धि, क्षय आदि) से परे दिखाकर कर्ता के डर और मोह को काटता है। श्लोक `2.47–50` न केवल निष्क्रियता (*akarma*) से रोकता है, बल्कि फल की लालच से काम करने वालों को बेचारा (*kṛpaṇāḥ phalahetavaḥ*) बताता है—समभाव से किया कर्म अच्छे-बुरे दोनों बंधनों से ऊपर उठ जाता है।',
           layer1_whatIsIt:
             'At the ethical turning point of the *Bhagavad Gītā*, Krṣṇa pairs the metaphysical immortality of the Self (**`2.20`**: *Ātman* is unborn, eternal, changeless, unslain when the body falls) with **niṣkāma karma / karma-yoga** (**`2.47–50`**): one’s moral competence (*adhikāra*) extends **strictly to action (*karma*), never to its fruits (*phala*)**, cultivating equanimity (**samatvaṃ yoga ucyate**, `2.48`) and "skill in action" (**yogaḥ karmasu kauśalam**, `2.50`) rather than cowardly inaction (*akarma*).',
           layer2_whyItMattersAndAnalogy:
@@ -713,6 +819,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c4',
           name: 'Actionless Purity Within Action: Bhagavad Gītā 5.7–12 and Śaṅkara’s Advaita Synthesis',
           tier: 'Expert',
+          simpleBasicsHi:
+            '*Gītā* `5.7–12` में कृष्ण दिखाते हैं कि एक व्यक्ति समाज के बीच सक्रिय रहते हुए भी कर्मों के दाग से कैसे बचा रह सकता है: ठीक वैसे ही जैसे **कमल का पत्ता पानी में रहकर भी गीला नहीं होता** (*padmapatram ivāmbhasā*, `5.10`)। इसके लिए वह सब जीवों में एक ही आत्मा देखता है और मानता है कि देखना-सुनना-चलना केवल इंद्रियों का काम है, ’मैं’ कुछ नहीं कर रहा (`5.8–9`)।',
+          simpleDeepHi:
+            'Śaṅkara इस हिस्से में *Karma-yoga* और *Jñāna-niṣṭhā* का सुंदर तालमेल बैठाते हैं: साधक बिना ’मेरेपन’ के अहंकार के केवल मन की शुद्धि (**Sattva-śuddhi / Ātma-śuddhi**, `5.11`) के लिए कर्म करता है और सब कुछ ब्रह्म को समर्पित कर देता है। फल की आसक्ति छोड़कर किया गया कर्म शुद्ध चित्त के माध्यम से ज्ञान और स्थायी शांति (**Naiṣṭhikī śānti**, `5.12`) तक ले जाता है।',
           layer1_whatIsIt:
             'In *Bhagavad Gītā* `5.7–12`, Kṛṣṇa demonstrates how an engaged actor remains utterly untainted by karmic stain—like a **lotus leaf untouched by water (*padmapatram ivāmbhasā*, `5.10`)**—by acting without egoistic ownership (`5.7, 5.11`), recognizing that sensory functions belong solely to nature rather than the Self (`5.8–9`), dedicating all actions to Brahman (`5.10`), and working solely for **self-purification (*ātma-śuddhaye*, `5.11`)** to attain **steadfast peace (*śāntim naiṣṭhikīm*, `5.12`)**.',
           layer2_whyItMattersAndAnalogy:

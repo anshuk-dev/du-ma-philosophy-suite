@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Every day we interpret things without even realizing it—a friend’s short text message, a line in a poem, a judge’s reading of the Constitution, or a historical letter from centuries ago. Why do two thoughtful readers so often pull completely different meanings from the exact same words? This course explores philosophical hermeneutics—the art and philosophy of interpretation. Starting from its roots in deciphering sacred and legal texts, we ask a deeper question: is interpretation just a trick for uncovering an author’s hidden intention, or is understanding actually part of how human beings exist in the world? Across four units, we trace the clash between skeptical unmasking, respectful dialogue with tradition, and critical unmasking of power.',
+    simpleOverviewHi:
+      'हम हर दिन बिना सोचे-समझे चीज़ों का मतलब निकालते रहते हैं—कभी किसी दोस्त का छोटा सा मैसेज, कभी कविता की कोई लाइन, कभी जज का संविधान पढ़ना, तो कभी सदियों पुरानी कोई चिट्ठी। लेकिन सोचिए, एक ही वाक्य पढ़कर दो समझदार लोग बिल्कुल अलग मतलब क्यों निकाल लेते हैं? यह कोर्स **Philosophical Hermeneutics** यानी व्याख्या और समझ (interpretation) की philosophy को सामने रखता है। चार units में हम देखते हैं कि कैसे यह विधा धार्मिक और कानूनी texts समझने से शुरू होकर इंसान के जीने के तरीके (**Dasein** और **Linguisticality**) तक पहुंची, और फिर **Hermeneutics of Suspicion** (Marx, Nietzsche, Freud), **Hermeneutics of Restoration** (Gadamer, Ricœur), और **Habermas** की **Ideology-Critique** के बीच कैसे गहरी बहस चलती है।',
     whatIsIt:
       'Philosophical Hermeneutics—DU M.A. Elective DSE 34—investigates the nature, conditions, and conflicts of **interpretation**. Beginning from the ancient art of deciphering sacred texts, laws, and classical literature, twentieth-century Continental philosophy transformed hermeneutics from a technical manual of reading rules into a fundamental inquiry into human existence itself: how we understand historical traditions, decode masked desires and power relations, mediate between structural explanation and existential meaning, and emancipate communicative reason from hidden ideology.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Drawing on **Richard E. Palmer**’s *Hermeneutics: Interpretation Theory in Schleiermacher, Dilthey, Heidegger, and Gadamer* (1969, pp. 17–59), this unit lays the historical and conceptual groundwork of the discipline. It investigates the ancient Greek roots of *hermēneuein* and *hermēneia* through the figure of **Hermes**; charts **six modern definitions** marking the evolution of hermeneutics; and traces the paradigm shift from **methodological epistemology** (Schleiermacher’s general art of understanding and Dilthey’s foundation for the *Geisteswissenschaften*) to **ontological hermeneutics** (Heidegger’s analytic of *Dasein* and Gadamer’s historical linguisticality).',
       simpleIntro:
         'Named after Hermes, the winged Greek messenger who carried gods’ words to mortals and translated them so humans could grasp them, hermeneutics literally means making the foreign understandable. Before we analyze complex theories, this opening unit asks what interpretation really involves. Is it just a toolbox of rules for reading old books accurately, or is every human experience—from reading a law to understanding a joke—already shaped by interpretation? We trace six distinct meanings of hermeneutics and see how modern philosophy shifted interpretation from a study skill to a core feature of human existence.',
+      simpleIntroHi:
+        'ग्रीक कहानी के पंखों वाले दूत **Hermes** देवताओं के कठिन संदेश इंसानों तक उनकी भाषा में पहुंचाते थे—यहीं से **Hermeneutics** शब्द आया है, जिसका सीधा मतलब है अनजान बात को समझने लायक बनाना। इस शुरुआती unit में हम पूछते हैं कि व्याख्या करना असल में क्या है: क्या यह पुरानी किताबें पढ़ने के कुछ नियमों का toolbox है, या हर इंसान का अनुभव ही interpretation से बनता है? यहां हम **Palmer** के बताए छह आधुनिक अर्थों को समझते हैं और देखते हैं कि कैसे समझना सिर्फ एक study skill नहीं, बल्कि हमारे होने (**being-in-the-world**) का बुनियादी हिस्सा बन गया।',
       readingGuides: [
         {
           citation: 'Palmer (1969), Hermeneutics, pp. 17–59',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Palmer traces the word ’hermeneutics’ back to the Greek messenger god Hermes and shows it covers three everyday acts: speaking aloud, explaining a puzzle, and translating a foreign tongue. He maps six ways thinkers have defined interpretation, culminating in the idea that understanding is not just a technique—it is how humans live in language.',
           deepInsight:
             'Palmer charts the historical shift from philological, biblical, and legal exegesis toward Schleiermacher’s general art of understanding and Dilthey’s Geisteswissenschaften methodology, before highlighting Heidegger’s ontological turn—where Verstehen (understanding) becomes an existential structure of Dasein rather than merely a scientific method.',
+          simpleTakeawayHi:
+            '**Palmer (1969)** दिखाते हैं कि **hermeneutics** शब्द **Hermes** से जुड़ा है और इसके तीन रोज़मर्रा के काम हैं: बात को ज़ोर से कहना (**saying**), पहेली को खोलकर समझाना (**explaining**), और अनजान भाषा का अनुवाद करना (**translating**)। आगे वे इसके छह ऐतिहासिक मतलब बताते हैं, जो इस नतीजे पर पहुंचते हैं कि समझना सिर्फ एक technique नहीं, बल्कि भाषा के अंदर जीने का इंसानी तरीका है।',
+          deepInsightHi:
+            '**Palmer** साफ दिखाते हैं कि कैसे hermeneutics पहले biblical और philological **exegesis** थी, फिर **Schleiermacher** के यहां सामान्य linguistic understanding की कला बनी और **Dilthey** के लिए **Geisteswissenschaften** (human sciences) का method बनी। लेकिन **Heidegger** ने इसमें **ontological turn** लाया—जहां **Verstehen** (understanding) किसी detached subject की वैज्ञानिक विधि न रहकर **Dasein** का बुनियादी अस्तित्व-ढांचा बन जाता है।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Hermes and the Three Roots of Hermēneuein: Saying, Explaining, Translating',
           tier: 'Basic',
+          simpleBasicsHi:
+            '**Palmer** बताते हैं कि ग्रीक क्रिया **hermēneuein** (व्याख्या करना) और संज्ञा **hermēneia** दूत-देवता **Hermes** से जुड़ी हैं, जो देवताओं और इंसानों के बीच का फासला पाटते थे। जैसे कोई संगीतकार पुराने कागज़ पर छपे सुरों को पढ़कर उन्हें आवाज़ देता है, उनकी बनावट समझाता है और आज के श्रोताओं के लिए आसान बनाता है—वैसे ही **hermēneuein** के तीन काम हैं: **saying** (कहना), **explaining** (समझाना), और **translating** (अनुवाद करना)।',
+          simpleDeepHi:
+            'असली गहराई यह है कि **Aristotle** के *Peri Hermēneias* और classical philology के हवाले से **Palmer** दिखाते हैं कि ये तीनों कदम एक चढ़ता हुआ क्रम बनाते हैं। बोलना (**Aussagen**) भी मन के विचार को बाहर लाकर पहली interpretation करता है, explanation तर्क की कड़ी जोड़ता है, और translation दो अलग दुनियाओं के बीच अर्थ का पुल बनाता है—यानी बिना interpretation के कोई अर्थ जिंदा ही नहीं होता।',
           layer1_whatIsIt:
             'In the opening chapters of *Hermeneutics* (pp. 17–32), Richard E. Palmer grounds interpretation theory in the Greek verb **hermēneuein** (“to interpret”) and noun **hermēneia** (“interpretation”), both linked symbolically to **Hermes**, the winged messenger-god who carried divine decrees across the boundary between gods and mortals. Far from meaning only “reading books silently,” *hermēneuein* carries three fundamental senses: **(1) to say/express aloud, (2) to explain rationally, and (3) to translate across languages or worlds.**',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Palmer’s Six Modern Definitions of Hermeneutics',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**Hermeneutics** समय के साथ सिर्फ चर्च की किताबें पढ़ने के नियमों से निकलकर पूरी Continental philosophy का बड़ा हिस्सा कैसे बनी? इसे समझने के लिए **Palmer** छह सीढ़ियों की तरह छह परिभाषाएं देते हैं—जैसे कैमरे को पहले एक खिड़की पर ज़ूम करें, फिर पूरी इमारत, फिर शहर, और आखिर में देखने के तरीके पर ही। शुरुआत **biblical exegesis** और **philological method** से हुई, और आगे चलकर यह पूरे मानव जीवन और प्रतीकों को समझने तक फैल गई।',
+          simpleDeepHi:
+            '**Palmer** इन छह पड़ावों को एक साफ ऐतिहासिक क्रम में रखते हैं: (1) **Biblical exegesis** (जैसे Dannhauer का *Hermeneutica sacra*), (2) **General philological methodology**, (3) **Schleiermacher** का सभी भाषाई समझ का विज्ञान, (4) **Dilthey** का **Geisteswissenschaften** (human sciences) के लिए method, (5) **Heidegger** की **Dasein** वाली **phenomenology of understanding**, और (6) **Paul Ricœur** का **symbol systems** और double-meaning की व्याख्या वाला दृष्टिकोण।',
           layer1_whatIsIt:
             'To map how "hermeneutics" expanded from a specialized church tool into a central Continental philosophy, Palmer (pp. 33–45) distinguishes **six historically successive definitions** of modern hermeneutics: (1) theory of biblical exegesis, (2) general philological methodology, (3) science of all linguistic understanding, (4) methodological foundation of the human sciences (*Geisteswissenschaften*), (5) phenomenology of *Dasein* and existential understanding, and (6) systems of interpretation (recollection vs. iconoclastic suspicion).',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'The Ontological Turn: From Methodological Verstehen to Dasein and Linguisticality',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'समझना सीखना बिल्कुल तैरना सीखने जैसा है: क्या आप सूखी ज़मीन पर तैरने की physics की किताब पढ़कर पानी में उतरते हैं, या पानी में उतरकर ही तैरना समझते हैं? **Schleiermacher** और **Dilthey** की **methodological hermeneutics** समझ को बाहर से लगाई जाने वाली एक technique मानती है। इसके उलट **Heidegger** और **Gadamer** की **ontological hermeneutics** कहती है कि हम पहले से ही भाषा और दुनिया के बीच रहते हुए हर वक्त कुछ न कुछ समझ ही रहे होते हैं।',
+          simpleDeepHi:
+            'इस **ontological turn** की मुख्य बहस यह है कि **Schleiermacher** ने **hermeneutic circle** (पूरे वाक्य से हिस्सा समझना और हिस्से से पूरा वाक्य) को लेखक के मन में उतरने का psychological method बनाया, और **Dilthey** ने **Erklären** (natural science की व्याख्या) से अलग **Verstehen** को आधार दिया। लेकिन **Heidegger** ने Subject–Object की दीवार तोड़कर दिखाया कि **Verstehen** और **Linguisticality** इंसान के **being-in-the-world** की बुनियादी शर्त हैं, कोई बाहरी औज़ार नहीं।',
           layer1_whatIsIt:
             'In pages 46–59 of *Hermeneutics*, Palmer tracks the revolutionary divide between **methodological hermeneutics** (Schleiermacher and Dilthey, who ask *how* a knowing subject secures valid historical knowledge) and **philosophical/ontological hermeneutics** (Heidegger and Gadamer, who ask *what kind of being* we already are such that understanding occurs at all). For Heidegger and Gadamer, understanding is not a tool we pick up in a library; it is the fundamental way human existence unfolds in language and history.',
           layer2_whyItMattersAndAnalogy:
@@ -218,6 +238,8 @@ const suite: CourseStudySuite = {
         'This unit examines the paradigm coined by **Paul Ricœur** in *Freud and Philosophy: An Essay on Interpretation* (1970, pp. 20–36): the **hermeneutics of suspicion** (*école du soupçon*), pioneered by **Karl Marx, Friedrich Nietzsche, and Sigmund Freud** to decipher the hidden illusions of conscious self-transparency. To evaluate both the power and the limits of suspicious reading, the unit pairs Ricœur with **David Stewart**’s critical essay *“The Hermeneutics of Suspicion”* (*Literature and Theology*, 1989, pp. 296–307) and **Rita Felski**’s postcritical intervention *“Critique and the Hermeneutics of Suspicion”* (*M/C Journal*, 2011).',
       simpleIntro:
         'Suppose someone smiles warmly and offers you ’friendly advice,’ yet you sense a hidden motive underneath—maybe insecurity, jealousy, or a wish to control you. You don’t just take their words at face value; you read between the lines for disguised forces. This unit explores what Paul Ricœur famously called the ’hermeneutics of suspicion.’ We meet the three great ’masters of suspicion’—Marx, Nietzsche, and Freud—who argued that surface meanings often hide class interests, power drives, or unconscious desires, and we ask whether relentless suspicion ever goes too far.',
+      simpleIntroHi:
+        'मान लीजिए कोई आपसे बहुत मीठी मुस्कान के साथ ’दोस्ताना सलाह’ दे रहा है, लेकिन आपको अंदर से लगता है कि इसके पीछे जलन, डर या आप पर काबू पाने की चाह छिपी है। तब आप सिर्फ शब्दों के ऊपर-ऊपर का मतलब नहीं लेते, बल्कि उनके पीछे छिपी ताकत को पढ़ते हैं। इसी को **Paul Ricœur** ने **Hermeneutics of Suspicion** कहा है। इस unit में हम **Marx, Nietzsche और Freud** से मिलते हैं जिन्होंने हमारी सतही सोच पर शक किया, और **Stewart** व **Felski** के ज़रिए पूछते हैं कि क्या हर बात पर शक करना कभी हद से बाहर भी जा सकता है।',
       readingGuides: [
         {
           citation: 'Ricœur (1970); Stewart (1989); Felski (2011)',
@@ -225,6 +247,10 @@ const suite: CourseStudySuite = {
             'Ricœur divides interpretation into two instincts: trusting a message to reveal deeper truth, or suspecting it hides a secret motive—as Marx saw economics, Nietzsche saw power, and Freud saw unconscious wishes behind our ideals. Stewart probes the risks of endless distrust, while Felski asks if literary critics rely too much on suspicion and miss joy or wonder.',
           deepInsight:
             'Ricœur situates Freud alongside Marx and Nietzsche in dismantling naive Cartesian consciousness, distinguishing demystification from restorative recollection of meaning. Stewart diagnoses the self-undermining paradoxes of universal suspicion, while Felski spearheads ’postcritique,’ questioning critique’s default stance of detachment and mastery.',
+          simpleTakeawayHi:
+            '**Ricœur (1970)** व्याख्या के दो बड़े रास्तों में फर्क करते हैं: एक रास्ता भरोसे से प्रतीकों के गहरे सच को सुनता है, और दूसरा शक करता है कि मीठे शब्दों के पीछे कोई छिपा स्वार्थ है—जैसे **Marx** ने अर्थव्यवस्था, **Nietzsche** ने ताकत की चाह, और **Freud** ने दबे हुए **unconscious** को पकड़ा। **Stewart (1989)** पूछते हैं कि जब हर बात पर शक किया जाए तो खुद शक करने वाले की बात का भरोसा क्या बचता है, और **Felski (2011)** चेतावनी देती हैं कि सिर्फ शक करते रहने से हम साहित्य की खुशी और हैरानी खो देते हैं।',
+          deepInsightHi:
+            '**Ricœur** दिखाते हैं कि **Marx, Nietzsche और Freud** ने **Descartes** के उस भरोसे को तोड़ा कि हमें अपनी ही **consciousness** का पूरा और साफ पता होता है, और उन्होंने **demystification** को अर्थ की **restorative recollection** से अलग किया। आगे **Stewart** universal suspicion के self-undermining विरोधाभास उजागर करते हैं, जबकि **Felski** **postcritique** की वकालत करते हुए हर चीज़ को जासूस की तरह शक की नज़र से देखने की आदत पर सवाल उठाती हैं।',
         },
       ],
       concepts: [
@@ -232,6 +258,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Ricœur’s Polarity: Recollection of Meaning vs. Exercise of Suspicion',
           tier: 'Basic',
+          simpleBasicsHi:
+            '**Ricœur** अपनी किताब *Freud and Philosophy* में कहते हैं कि आज व्याख्या की दुनिया दो विपरीत ध्रुवों के बीच बंटी है—इसी को वे **’conflict of interpretations’** कहते हैं। एक तरफ है **recollection of meaning** (भरोसा और ध्यान से सुनना), जैसे कोई मंदिर की मूर्ति या सपने को देखकर पूछे कि इसके ज़रिए कौन-सा गहरा सच खुद को दिखा रहा है। दूसरी तरफ है **exercise of suspicion** (शक की नज़र), जो पूछता है कि इन प्रतीकों के पीछे कौन-सा झूठ या डर छिपा है।',
+          simpleDeepHi:
+            '**Ricœur** इस टकराव को तीन बिंदुओं से स्पष्ट करते हैं: (1) हर दोहरे अर्थ वाला **symbol** (जैसे अपराधबोध, मिथक या सपना) एक तरफ अर्थ की गहराई दिखा सकता है, तो दूसरी तरफ सच को ढकने का पर्दा भी बन सकता है; (2) **Phenomenology of religion** प्रतीकों के संदेश (*kerygma*) को दोबारा सुनकर **second naïveté** पाना चाहती है, जबकि **demystification** भ्रम के जाल को तोड़ती है; और (3) Ricœur के मुताबिक ये दोनों सिर्फ दुश्मन नहीं, बल्कि मानव समझ के दो ज़रूरी पहलू हैं।',
           layer1_whatIsIt:
             'In Book I, Chapter 2 of *Freud and Philosophy* (pp. 20–36), Paul Ricœur observes that contemporary hermeneutics is torn between two rival poles—not one unified method, but a **"conflict of interpretations."** On one side stands **hermeneutics as recollection or restoration of meaning** (*trust/faith*), which listens patiently to symbols and texts assuming they speak a truth richer than our present categories; on the other stands **hermeneutics as exercise of suspicion** (*demystification*), which treats immediate consciousness as a disguised mask concealing deeper forces.',
           layer2_whyItMattersAndAnalogy:
@@ -249,6 +279,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'The Three Masters of Suspicion: Marx, Nietzsche, and Freud',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**Ricœur** ने **Karl Marx, Friedrich Nietzsche और Sigmund Freud** को **’three masters of suspicion’** कहा है। यूं तो इन तीनों के विचार आपस में बहुत अलग थे, लेकिन तीनों ने **Descartes** की एक बहुत बड़ी मान्याता को हिला दिया। Descartes को दुनिया पर शक था, पर लगता था कि ’मैं अपने मन के अंदर क्या सोच रहा हूं, यह मुझे बिल्कुल साफ पता है।’ इन तीनों ने कहा: नहीं, हमारी अपनी सोच (**consciousness**) भी हमें धोखा देती है और असली वजह कहीं नीचे दबी होती है।',
+          simpleDeepHi:
+            'तीनों की **suspicion** का निशाना एक ही **false consciousness** है, मगर हथियार अलग हैं: **Marx** दिखाते हैं कि नैतिक और कानूनी विचार **class interest** और आर्थिक ढांचे को छिपाते हैं (**ideology critique**); **Nietzsche** **genealogy** से दिखाते हैं कि ऊंचे आदर्शों के पीछे **will to power** और कमज़ोरी की प्रतिक्रिया काम करती है; और **Freud** **psychoanalysis** से बताते हैं कि हमारे सपने और नैतिक नियम दबी हुई **repressed desires** का बदला हुआ रूप हैं—और तीनों का लक्ष्य सोच को खत्म करना नहीं, बल्कि उसे भ्रम से आज़ाद कर गहरा करना है।',
           layer1_whatIsIt:
             'In his celebrated diagnosis (*Freud and Philosophy*, pp. 32–36), Ricœur groups **Karl Marx, Friedrich Nietzsche, and Sigmund Freud** together as the **"three masters of suspicion."** Despite bitter disagreements among themselves—economic materialism vs. aristocratic genealogy vs. psychoanalytic drive theory—all three overthrow René Descartes’s founding confidence in self-transparent consciousness: *doubt about things* must now expand into **doubt about consciousness itself** (*false consciousness*).',
           layer2_whyItMattersAndAnalogy:
@@ -266,6 +300,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Dilemmas of Suspicion & Postcritique: Stewart (1989) and Felski (2011)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'मान लीजिए एक सुरक्षा गार्ड को नकली नोट पकड़ने की इतनी आदत हो जाए कि वह शादी के कार्ड और कविता को भी नकली सबूत की तरह देखने लगे—तो उसकी होशियारी एक तरह की बीमारी बन जाती है। **David Stewart (1989)** और **Rita Felski (2011)** यही सवाल **Hermeneutics of Suspicion** से पूछते हैं। क्या हर विचार को ’भ्रम’ या ’ताकत का खेल’ बताना खुद एक अनजाना नियम नहीं बन जाता, और क्या पढ़ाई-लिखाई में सिर्फ जासूस बनकर कमियां ढूंढने से सुंदरता और जुड़ाव खो नहीं जाते?',
+          simpleDeepHi:
+            '**Stewart (1989)** तीन गहरे पेंच निकालते हैं: (a) **Asymmetry of Authority**—शक करने वाला खुद को बाकी लोगों से ऊपर मान बैठता है; (b) **Self-referential paradox**—अगर हर विश्वास के पीछे छिपा स्वार्थ है, तो खुद शक के सिद्धांत पर भी वही नियम क्यों न लागू हो? वहीं **Felski (2011)** **’Critique’** को एक खास मिज़ाज और detective रवैये की तरह पकड़ती हैं और **Postcritique** सुझाती हैं, ताकि साहित्य और समाज को पढ़ने में भरोसा, भावना, और रचनात्मक जुड़ाव भी वापस आ सके।',
           layer1_whatIsIt:
             'Unit 2 balances Ricœur’s classic statement with two decisive critical evaluations. **David Stewart** (*“The Hermeneutics of Suspicion,”* 1989, pp. 296–307) probes the epistemological and theological tensions of suspicion—asking how an interpreter who unmasks every belief as distorted avoids turning suspicion into an unexamined dogma. **Rita Felski** (*“Critique and the Hermeneutics of Suspicion,”* 2011) examines how literary and cultural studies transformed Ricœur’s phrase into routine academic **"critique,"** naturalizing a skeptical, detective-like mood that sidelines attachment, beauty, and trust.',
           layer2_whyItMattersAndAnalogy:
@@ -374,6 +412,8 @@ const suite: CourseStudySuite = {
         'Counterbalancing Unit 2’s hermeneutics of suspicion, this unit investigates the **hermeneutics of restoration** through two landmark texts: **Hans-Georg Gadamer**’s *Truth and Method* (2004, pp. 157–161), where Gadamer rejects Schleiermacher’s Romantic ideal of reconstructing a dead historical past in favor of **Hegelian integration** within living historical consciousness (*Wirkungsgeschichte* and *Horizontverschmelzung*); and **Paul Ricœur**’s *“What Is a Text? Explanation and Understanding”* (2016, Ch. 5, pp. 107–126), which overcomes Dilthey’s split between natural-scientific explanation (*Erklären*) and humanistic understanding (*Verstehen*) through **textual distanciation**, structuralist mediation, and existential **appropriation** (*Aneignung*).',
       simpleIntro:
         'If suspicion looks for hidden tricks behind words, another approach asks us to listen generously so a text from another time or culture can genuinely teach us something. Can we ever step completely outside our own era and read Shakespeare or ancient Indian classics with a totally blank mind? This unit explores the ’hermeneutics of restoration.’ We learn why Hans-Georg Gadamer thinks our inherited biases are not just blindfolds—they are the very starting point that lets us understand anything at all—and how Paul Ricœur unites detached structural analysis with living personal insight.',
+      simpleIntroHi:
+        'अगर शक हर शब्द के पीछे चाल ढूंढता है, तो दूसरा रास्ता यह कहता है कि हम खुले मन से सुनें ताकि पुराने ज़माने या किसी दूसरी संस्कृति का text हमें कुछ नया सिखा सके। लेकिन क्या हम अपने आज के दौर से पूरी तरह बाहर निकलकर बिना किसी पूर्वधारणा के Shakespeare या प्राचीन ग्रंथ पढ़ सकते हैं? इस unit में हम **Hermeneutics of Restoration** को समझते हैं—जहां **Gadamer** बताते हैं कि हमारी पहले से बनी समझ (**prejudice/Vorurteil**) कोई बंधन नहीं बल्कि समझने की पहली सीढ़ी है, और **Ricœur** दिखाते हैं कि ढांचे की वैज्ञानिक जांच और दिल से अपनाना दोनों साथ चलते हैं।',
       readingGuides: [
         {
           citation: 'Gadamer (2004), Truth and Method; Ricœur (2016), What Is a Text?',
@@ -381,6 +421,10 @@ const suite: CourseStudySuite = {
             'Gadamer argues we cannot erase our own historical background like wiping a chalkboard; instead, understanding happens when our present questions meet a text’s past world in a shared conversation—a ’fusion of horizons.’ Ricœur adds that analyzing a text’s grammar and structure helps guard against misreading before we let its message speak to our lives.',
           deepInsight:
             'Gadamer critiques Schleiermacher’s psychological reconstruction in favor of Hegelian historical integration, introducing Wirkungsgeschichte (effective history) and rehabilitating prejudice as enabling pre-understanding. Ricœur resolves Dilthey’s dualism between Erklären (causal/structural explanation) and Verstehen (empathetic understanding) through the dialectic of distanciation and appropriation.',
+          simpleTakeawayHi:
+            '**Gadamer (2004)** कहते हैं कि हम अपने इतिहास और सोच को स्लेट की तरह पोंछकर अतीत में नहीं जा सकते; असली समझ तब होती है जब हमारे आज के सवाल और किसी पुराने text की दुनिया आपस में बातचीत करें—इसे वे **’fusion of horizons’** कहते हैं। **Ricœur (2016)** जोड़ते हैं कि किसी लिखित text के शब्दों और ढांचे का विश्लेषण (**explanation**) हमें गलतफहमी से बचाता है, ताकि हम फिर उसके संदेश को अपने जीवन में उतार सकें (**appropriation**)।',
+          deepInsightHi:
+            '**Gadamer** ने **Schleiermacher** की psychological **Rekonstruktion** को खारिज करके **Hegelian integration** को अपनाया, और **Wirkungsgeschichte** (effective history) तथा **Vorurteil** (enabling pre-understanding) की भूमिका को फिर से स्थापित किया। दूसरी तरफ **Ricœur** ने *What Is a Text?* में **Dilthey** के **Erklären** बनाम **Verstehen** वाले अलगाव को तोड़ा और दिखाया कि लेखन से पैदा होने वाली **distanciation** ही structural explanation और जीवंत **appropriation** के बीच पुल बनाती है।',
         },
       ],
       concepts: [
@@ -388,6 +432,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Gadamer’s Critique of Schleiermacher: Reconstruction vs. Hegelian Integration',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'सोचिए आज के समय में Bach का संगीत या Plato की *Republic* पढ़ने के दो तरीके हैं। पहला तरीका (**Schleiermacher’s reconstruction**) कहता है कि पुराने कपड़े पहनकर उस ज़माने में लौटने की नकल करो और आज की हर बात भूल जाओ—जैसे किसी चीज़ को म्यूज़ियम के कांच में बंद कर दिया जाए। **Gadamer** इस तरीके को बेजान बताते हैं और **Hegel** के **integration** का रास्ता चुनते हैं: अतीत के काम को आज के हमारे सवालों और जीवन के साथ जोड़कर समझना ही उसे सच में जिंदा रखना है।',
+          simpleDeepHi:
+            '**Gadamer** (*Truth and Method*, pp. 157–161) बताते हैं कि **Schleiermacher** की **Rekonstruktion** यह मान लेती है कि कला या text अपने मूल संदर्भ से टूटने पर मुरझा जाता है, इसलिए हमें हूबहू पुराने माहौल और लेखक के मन को दोबारा गढ़ना होगा। लेकिन **Gadamer** तर्क देते हैं कि अतीत को ज्यों का त्यों दोहराना नामुमकिन और बेमतलब है; **Hegelian Integration** के मुताबिक, ऐतिहासिक दूरी को मिटाए बिना उसे चिंतनशील ढंग से अपने वर्तमान क्षितिज में पिरोना ही सच्ची ऐतिहासिक समझ है।',
           layer1_whatIsIt:
             'In the concise, pivotal passage of *Truth and Method* prescribed for this unit (pp. 157–161, *"The Questionableness of Romantic Hermeneutics"*), Hans-Georg Gadamer contrasts two rival models of how we restore meaning from the past: **Schleiermacher’s "reconstruction"** (*Rekonstruktion*) versus **Hegel’s "integration"** (*Integration*). Gadamer rejects the dream of stepping back into an author’s extinct historical world like rebuilding a ruined monument, endorsing instead Hegel’s thesis that historical life restores the past only by *thoughtfully mediating it with our own present*.',
           layer2_whyItMattersAndAnalogy:
@@ -405,6 +453,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Effective History (Wirkungsgeschichte), Prejudice, and Fusion of Horizons',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अगर हम अपने समय से बाहर नहीं निकल सकते, तो क्या हर कोई text का मनमाना मतलब निकाल लेगा? **Gadamer** कहते हैं, बिल्कुल नहीं—और इसके लिए तीन चीज़ें बताते हैं। पहला, **Vorurteil (prejudice)** यानी पहले से बनी समझ, जो दीवार नहीं बल्कि खिड़की है जिससे हम दुनिया देखते हैं। दूसरा, **Wirkungsgeschichte (effective history)** यानी इतिहास का असर जो हम पर पहले से काम कर रहा है। तीसरा, **Fusion of Horizons (Horizontverschmelzung)**—जब हमारे आज के नज़रिए और पुराने text के नज़रिए के बीच संवाद होकर एक बड़ा साझा क्षितिज बनता है।',
+          simpleDeepHi:
+            '**Gadamer** ने Enlightenment के उस ’prejudice against prejudice’ को चुनौती दी, जो मानता था कि सिर्फ बिना किसी पूर्व-मान्यता के ही सच दिखता है। उनके मुताबिक हमारी पूर्व-समझ हमारे ऐतिहासिक अस्तित्व (**Wirkungsgeschichte**) की देन है, और **historically effected consciousness** इसे दबाती नहीं बल्कि पहचानती है। जब हम किसी text से सवाल पूछते हैं और उसकी बात सुनते हैं, तो प्रश्न और उत्तर के इसी खेल में दोनों **horizons** आपस में घुलकर नया अर्थ रचते हैं।',
           layer1_whatIsIt:
             'If Gadamer rejects stepping outside history to reconstruct a museum past, how is faithful understanding possible without subjective arbitrariness? Gadamer grounds restoration in three interlocking concepts: **(1) Prejudice (*Vorurteil*)** as an enabling pre-judgment rather than pure error; **(2) Effective History (*Wirkungsgeschichte*)**, the reality that tradition silently shapes our own questions before we even begin interpreting; and **(3) Fusion of Horizons (*Horizontverschmelzung*)**, the dialogical event in which the reader’s historical horizon expands to meet and integrate the horizon of the text.',
           layer2_whyItMattersAndAnalogy:
@@ -422,6 +474,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Ricœur’s “What Is a Text?”: Overcoming Explanation (Erklären) vs. Understanding (Verstehen)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'आम बातचीत में अगर दोस्त की बात समझ न आए, तो आप तुरंत पूछ लेते हैं कि ’भाई, तुम्हारा क्या मतलब है?’ लेकिन जब बात कागज़ पर लिख दी जाती है (**text**), तो लेखक सामने नहीं रहता—इस दूरी को **Paul Ricœur** **distanciation** कहते हैं। वे दिखाते हैं कि अब हमें **Dilthey** की तरह वैज्ञानिक जांच (**Erklären**) और मानवीय समझ (**Verstehen**) को अलग-अलग दुश्मन नहीं मानना चाहिए; बल्कि पहले text के ढांचे और भाषा को ध्यान से परखना ही उसे दिल से समझने का रास्ता खोलता है।',
+          simpleDeepHi:
+            '**Ricœur** (*What Is a Text?*, pp. 107–126) के मुताबिक, लेखन बोलचाल की आम स्थिति को बदलकर text को लेखक के मूल इरादे और शुरुआती श्रोताओं से आज़ाद कर देता है। इस **distanciation** की वजह से ही पाठक पहले **structural/semiotic explanation (Erklären)** से text के अंदरूनी रिश्तों को समझता है, और फिर **appropriation** के ज़रिए उस **world of the text** को अपने सामने खोलता है—इस तरह **Erklären** और **Verstehen** एक ही व्याख्या-चक्र के दो चरण बन जाते हैं।',
           layer1_whatIsIt:
             'In Chapter 5 of *Hermeneutics and the Human Sciences* (*“What Is a Text? Explanation and Understanding,”* 2016, pp. 107–126), Paul Ricœur stages a decisive reconciliation inside the hermeneutics of restoration. Rejecting Wilhelm Dilthey’s rigid dualism between natural-scientific **explanation (*Erklären*)** and humanistic **understanding (*Verstehen*)**, Ricœur shows that **writing** creates **distanciation**—freeing the text from its author’s immediate psyche so it can undergo objective **structural explanation** on its way toward existential **appropriation (*Aneignung*)**.',
           layer2_whyItMattersAndAnalogy:
@@ -530,6 +586,8 @@ const suite: CourseStudySuite = {
         'This unit shifts from restorative hermeneutics to Frankfurt School **Critical Theory**, engaging **Jürgen Habermas**’s *Knowledge and Human Interests* (1968, pp. 1–43) alongside **J. M. Connolly, R. Bubner, and E. Matthews**’s *Essays in Hermeneutics and Critical Theory* (1991). It explores Habermas’s critique of **positivist scientism and objectivism**; his tripartite theory of **knowledge-constitutive interests** (technical, practical/hermeneutic, and emancipatory); and the celebrated **Gadamer–Habermas debate** over whether hermeneutic tradition can adequately critique ideology, labor, and systematically distorted communication.',
       simpleIntro:
         'Suppose you admire a beloved cultural tradition, yet a critic points out that its language quietly justifies unfairness or silences poorer voices. How do we tell the difference between respectful listening and blindly accepting inherited power? This final unit brings us to the famous clash between Gadamer and Jürgen Habermas. Habermas challenges pure science’s claim to total neutrality, showing that every kind of knowledge is steered by a human interest—controlling nature, reaching mutual understanding, or freeing people from domination—and debates whether dialogue alone can spot hidden oppression.',
+      simpleIntroHi:
+        'मान लीजिए आपको कोई पुरानी परंपरा बहुत प्यारी है, लेकिन कोई आलोचक दिखाता है कि उस परंपरा की भाषा चुपचाप गरीबों या कमज़ोरों के साथ नाइंसाफी को सही ठहराती है। तब हम कैसे तय करें कि कहां परंपरा की बात सम्मान से सुननी है और कहां उसके भीतर छिपी ताकत का विरोध करना है? इस आखिरी unit में हम **Gadamer** और **Jürgen Habermas** की मशहूर बहस पढ़ते हैं। **Habermas** बताते हैं कि कोई भी ज्ञान या विज्ञान पूरी तरह तटस्थ नहीं होता—हर ज्ञान के पीछे कोई न कोई इंसानी मकसद (**interest**) काम करता है, और छिपी हुई गुलामी को तोड़ने के लिए सिर्फ बातचीत नहीं, बल्कि **critique** भी चाहिए।',
       readingGuides: [
         {
           citation: 'Habermas (1968), Knowledge and Human Interests; Connolly, Bubner & Matthews (1991)',
@@ -537,6 +595,10 @@ const suite: CourseStudySuite = {
             'Habermas argues that science is never purely detached; human inquiry always serves one of three goals—building tools (technical), getting along with others (practical), or exposing unfair constraints (emancipatory). The debate volume shows Gadamer trusting ongoing conversation inside tradition, while Habermas insists we also need outside critique to catch disguised power.',
           deepInsight:
             'In Knowledge and Human Interests (pp. 1–43), Habermas attacks positivist scientism and objectivism by grounding epistemology in three transcendental knowledge-constitutive interests. Connolly, Bubner, and Matthews examine the Gadamer–Habermas exchange: whether critical theory requires a quasi-universal standard of undistorted communication or remains embedded within historical hermeneutic traditions.',
+          simpleTakeawayHi:
+            '**Habermas (1968)** कहते हैं कि विज्ञान कभी पूरी तरह बिना मकसद के नहीं होता; इंसान जो भी खोज करता है वह तीन में से किसी एक लक्ष्य के लिए होती है—चीज़ों पर काबू पाना (**technical**), लोगों के बीच तालमेल बनाना (**practical**), या दमन और झूठ से आज़ादी पाना (**emancipatory**)। वहीं **Connolly, Bubner & Matthews (1991)** की बहस दिखाती है कि **Gadamer** परंपरा के अंदर की बातचीत पर भरोसा करते हैं, जबकि **Habermas** जोर देते हैं कि भाषा में छिपी ताकत को पकड़ने के लिए बाहर से **ideology-critique** ज़रूरी है।',
+          deepInsightHi:
+            '*Knowledge and Human Interests* (pp. 1–43) में **Habermas** ने **positivist scientism** और **objectivism** पर हमला करते हुए दिखाया कि हर ज्ञान की जड़ें तीन **transcendental knowledge-constitutive interests** में होती हैं। **Connolly, Bubner & Matthews (1991)** में यह गहरा सवाल उभरता है कि क्या critical theory को बिना-दबाव वाले संवाद (**ideal speech**) का एक अर्ध-सार्वभौमिक पैमाना चाहिए, या फिर वह भी ऐतिहासिक **hermeneutic traditions** के अंदर ही बंधी रहती है।',
         },
       ],
       concepts: [
@@ -544,6 +606,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Habermas’s Critique of Positivist Scientism and Objectivism (KHI pp. 1–43)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'कल्पना कीजिए एक फोटोग्राफर दावा करे कि ’मेरा कैमरा बिना किसी लेंस, एंगल या चलाने वाले के सीधे नग्न सच की फोटो खींचता है!’ **Habermas** कहते हैं कि आधुनिक **positivism** और विज्ञान भी ऐसा ही झूठा दावा करते हैं, जिसे वे **objectivism** और **scientism** कहते हैं। उनकी किताब *Knowledge and Human Interests* के मुताबिक, आधुनिक दर्शन ने ज्ञान के बड़े सवाल (**Erkenntnistheorie**) को सिकोड़कर सिर्फ विज्ञान के नियमों (**Wissenschaftstheorie**) तक सीमित कर दिया और यह भुला दिया कि ज्ञान के पीछे इंसान की अपनी ज़रूरतें छिपी हैं।',
+          simpleDeepHi:
+            '**Habermas** (pp. 1–43) दिखाते हैं कि **Kant** ने पूछा था कि ज्ञान कैसे संभव है, और **Hegel** ने चेतना के ऐतिहासिक विकास को इसमें जोड़ा—लेकिन बाद के **positivism** ने इस आत्म-चिंतन (**self-reflection**) को पूरी तरह छोड़ दिया। **Scientism** यह मान बैठा कि विज्ञान ही ज्ञान का एकमात्र पैमाना है, और **objectivism** ने यह भ्रम फैलाया कि तथ्य किसी इंसानी नज़रिए के बिना ही मौजूद हैं—जबकि असल में यही सोच हमारे ज्ञान को बनाने वाले **human interests** पर पर्दा डालती है।',
           layer1_whatIsIt:
             'In the opening chapters of *Knowledge and Human Interests* (pp. 1–43), Jürgen Habermas diagnoses a deep amnesia in modern philosophy: **positivism** collapsed the broad philosophical *theory of knowledge* (*Erkenntnistheorie*) into a narrow *theory of science* (*Wissenschaftstheorie*). By proclaiming that science is the sole legitimate form of knowledge (**scientism**) and that facts stand completely detached from human purposes (**objectivism**), positivism hides the concrete human interests—work, communication, and freedom—that make scientific and interpretive knowledge possible.',
           layer2_whyItMattersAndAnalogy:
@@ -561,6 +627,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'The Three Knowledge-Constitutive Interests: Technical, Practical, Emancipatory',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'समाज के सामने तीन बिल्कुल अलग तरह के काम होते हैं: (1) बाढ़ रोकने वाला पुल बनाना, जिसके लिए प्रकृति के नियम और नियंत्रण चाहिए (**Technical Interest**); (2) संविधान या किसी समुदाय की परंपरा को समझकर लोगों में सहमति बनाना (**Practical Interest**); और (3) पुराने अंधविश्वास, डर या सत्ता के दबाव से खुद को और समाज को आज़ाद करना (**Emancipatory Interest**)। **Habermas** कहते हैं कि इंसान के ज्ञान की हर शाखा इन्हीं तीन बुनियादी **knowledge-constitutive interests** से चलती है।',
+          simpleDeepHi:
+            '**Habermas** जीवन के माध्यम, रुचि और विज्ञान के बीच एक सटीक तीन-स्तरीय नक्शा खींचते हैं: (1) **Labor** → **Technical Interest** → **Empirical-Analytic Sciences** (नियंत्रण और भविष्यवाणी के लिए); (2) **Interaction** → **Practical Interest** → **Historical-Hermeneutic Sciences** (साझा समझ और संवाद के लिए); और (3) **Power/Domination** → **Emancipatory Interest** → **Critical Social Sciences & Psychoanalysis**, जहां **self-reflection** से इंसान दबे हुए बंधनों को पहचानकर आज़ादी पाता है।',
           layer1_whatIsIt:
             'Against the illusion of interest-free science, Habermas identifies three **knowledge-constitutive interests** (*erkenntnisleitende Interessen*) structuring all human inquiry: **(1) Technical Interest** driving the *empirical-analytic sciences* toward predictive control over nature; **(2) Practical Interest** driving the *historical-hermeneutic sciences* toward mutual intersubjective understanding and shared action; and **(3) Emancipatory Interest** driving *critically oriented sciences* (like psychoanalysis and ideology-critique) toward autonomy and freedom from unacknowledged domination through **self-reflection** (*Selbstreflexion*).',
           layer2_whyItMattersAndAnalogy:
@@ -578,6 +648,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'The Gadamer–Habermas Debate: Tradition vs. Ideology-Critique (Connolly, Bubner & Matthews 1991)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'मान लीजिए दो कैदी एक ऐसी अदालत में बहस कर रहे हैं जिसकी भाषा में सिर्फ जेलर की तारीफ करने वाले शब्द ही मौजूद हैं। **Gadamer** कहेंगे कि बगावत की बात कहने के लिए भी आपको अपनी संस्कृति और भाषा का ही सहारा लेना होगा (**universality of hermeneutics**)। लेकिन **Habermas** चेताते हैं कि जब भाषा के अंदर ही ताकत और शोषण घुल चुका हो, तो सिर्फ परंपरा पर भरोसा करना खतरनाक है—हमें बाहर के पैमाने और **ideology-critique** की ज़रूरत पड़ेगी।',
+          simpleDeepHi:
+            '**Connolly, Bubner & Matthews (1991)** में इस **Gadamer–Habermas debate** के चार मुख्य मोड़ दिखते हैं: **Habermas** **Gadamer** पर **linguistic idealism** और परंपरा की सत्ता पर हद से ज़्यादा भरोसे का आरोप लगाते हैं, और **psychoanalysis** की तर्ज पर **depth hermeneutics** व **Ideal Speech Situation** का विचार रखते हैं। जवाब में **Gadamer** पूछते हैं कि बिना किसी ऐतिहासिक परंपरा के बाहर खड़ा ’expert’ आलोचक खुद को सही कैसे साबित करेगा—क्या critique भी संवाद का ही एक रूप नहीं है?',
           layer1_whatIsIt:
             'Examined in detail in *Essays in Hermeneutics and Critical Theory* (Connolly, Bubner & Matthews, 1991), the **Gadamer–Habermas debate** is the defining confrontation of twentieth-century German philosophy. Gadamer defends the **universality of hermeneutics**: all understanding, including scientific critique, unfolds inside linguistically mediated tradition (*Wirkungsgeschichte*). Habermas counters with **critical depth hermeneutics**: language itself can serve as a medium of **domination and systematically distorted communication**, demanding an external/counterfactual critique of ideology grounded in labor, power, and the **ideal speech situation**.',
           layer2_whyItMattersAndAnalogy:

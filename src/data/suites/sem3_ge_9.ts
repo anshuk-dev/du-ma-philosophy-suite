@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'How do big moral ideas like justice, duty, and rights help when we face messy real-world emergencies? This course takes ethical reasoning out of the ivory tower and puts it to work on four urgent fronts. First, we ask how applied ethics actually works: do we apply strict rules from the top down, or learn case by case from real situations? Second, we test whether "business ethics" is a contradiction in terms, or essential to trustworthy organizations. Third, we examine climate change—why global warming breaks ordinary ideas of blame, and what Indian ecological wisdom adds. Finally, we explore how diverse democracies can build genuine toleration and equality—drawing on Indian pluralism alongside modern human rights.',
+    simpleOverviewHi:
+      'न्याय, कर्तव्य और अधिकार जैसे बड़े नैतिक विचार असल जिंदगी की उलझी हुई मुसीबतों में कैसे काम आते हैं? यह course ethics को किताबों से निकालकर चार बड़े वास्तविक मोर्चों पर परखता है। सबसे पहले हम सीखते हैं कि applied ethics काम कैसे करती है—क्या हम ऊपर से बने-बनाए नियम थोपते हैं या असली मामलों से सीखकर नियम तराशते हैं। फिर हम देखते हैं कि क्या ’business ethics’ सचमुच मुमकिन है या सिर्फ दिखावा, इसके बाद climate change की नैतिक उलझन और भारतीय पर्यावरणीय समझ को परखते हैं। अंत में हम सीखते हैं कि विविधता भरे समाज में सच्ची toleration, समानता और human rights कैसे बनते हैं।',
     whatIsIt:
       '**Applied Ethics (`DU GE 9 / CBCS PHIL 225`)** investigates how moral philosophy confronts concrete crises across four interlocking domains: the **epistemic methodology of applied ethics itself** (`Beauchamp`, `Gert`), **corporate purpose and organizational integrity** (`Duska`, `Bishop`), **climate disruption and ecological consciousness** (`Jamieson`, `Lal`), and **pluralistic human rights, equality, and political toleration** (`Peetush`, `Boxill & Boxill`, `Majumdar`). Rather than treating applied ethics as a passive checklist or an abstract appendage to pure theory, GE 9 asks how moral judgment actually operates when principles collide, markets distort values, global emissions scatter causation across generations, and culturally diverse democracies seek deeper foundations for mutual respect than fragile political truces.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines what makes ethics genuinely “applied” and how theoretical principles interact with concrete practical judgment through **Tom L. Beauchamp (2003)** (*“The Nature of Applied Ethics”*, in *A Companion to Applied Ethics*, pp. 1–16) and **Bernard Gert (1984)** (*“Moral Theory and Applied Ethics”*, *The Monist* 67(4): 532–548), enriched by **James Rachels (2012)**, **Rajendra Prasad (2010)**, and **Shashi Motilal (2015a)**. Covers top-down deductivism, bottom-up casuistry, specification and balancing, reflective equilibrium, and common morality as a public system of rules and ideals.',
       simpleIntro:
         'When a doctor, judge, or policy advisor faces a brand-new dilemma—say, how to allocate scarce ICU beds—how do they reason ethically? Do they start with one giant rulebook and apply it mechanically, or study real cases and adjust their principles along the way? This unit examines the toolkit of applied ethics itself. Tom Beauchamp shows how practical judgment balances big moral principles with real-life facts through specification and careful weighing. Alongside him, Bernard Gert argues that morality isn’t an elitist puzzle—it is a shared public system of clear rules and optional ideals that every reasonable person already understands.',
+      simpleIntroHi:
+        'जब किसी doctor या judge के सामने बिल्कुल नया संकट आए—जैसे कम ICU beds किसे दिए जाएं—तो वह सही फैसला कैसे करता है? क्या वह किसी बड़ी किताब से एक बना-बनाया नियम निकालकर मशीन की तरह लगा देता है, या हर मामले की बारीकियों को देखकर सिद्धांतों को तराशता है? इस unit में Tom Beauchamp दिखाते हैं कि practical judgment कैसे बड़े सिद्धांतों को ’specification’ और ’balancing’ के जरिए असल जीवन से जोड़ती है। वहीं Bernard Gert कहते हैं कि morality कोई रहस्यमयी पहेली नहीं, बल्कि सबकी समझ में आने वाला एक सार्वजनिक नियम-तंत्र (common morality) है।',
       readingGuides: [
         {
           citation: 'Beauchamp (2003) — The Nature of Applied Ethics',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Beauchamp shows that neither pure theory nor gut reaction works alone. Like a judge weighing past court cases alongside written laws, ethicists use "specification" (tailoring broad principles like "do no harm" to specific medical or business situations) and "balancing" (deciding which duty carries more weight when two good values collide).',
           deepInsight:
             'Beauchamp mediates between top-down deductivism and bottom-up casuistry via Rawlsian reflective equilibrium. Recognizing that general norms underdetermine complex cases, he advances "specification" to narrow abstract principles into action-guiding rules, paired with structured "balancing" to resolve norm-conflicts coherently—demonstrating that applied ethics enriches theoretical ethics rather than merely applying pre-packaged axioms.',
+          simpleTakeawayHi:
+            'Beauchamp बताते हैं कि न तो सिर्फ किताबी सिद्धांत काफी हैं और न सिर्फ दिल की आवाज। जैसे एक judge लिखित कानून के साथ पुराने कोर्ट केसों को भी देखता है, वैसे ही ethicist ’specification’ (बड़े नियम को किसी खास स्थिति के हिसाब से बारीक बनाना) और ’balancing’ (जब दो अच्छे मूल्य टकराएं तो तय करना कि किसे ज्यादा वजन दें) का इस्तेमाल करता है।',
+          deepInsightHi:
+            'Beauchamp ऊपर से थोपे जाने वाले top-down deductivism और सिर्फ केसों पर टिके bottom-up casuistry के बीच Rawlsian reflective equilibrium के जरिए रास्ता निकालते हैं। चूंकि सामान्य नियम जटिल केसों में अधूरे पड़ते हैं, इसलिए वे specification और balancing की व्यवस्थित प्रक्रिया रखते हैं—यह दिखाते हुए कि applied ethics सिर्फ सिद्धांत लागू नहीं करती, बल्कि खुद moral theory को भी निखारती है।',
         },
         {
           citation: 'Gert (1984) — Moral Theory and Applied Ethics',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Gert argues that everyday people don’t need a philosophy PhD to tell right from wrong—real morality works like traffic rules everyone knows and agrees on, such as "don’t lie, steal, or cause pain." He carefully separates strict rules you must obey from noble ideals like charity, which deserve praise without being mandatory.',
           deepInsight:
             'Gert conceptualizes "common morality" as an informal public system rational agents endorse to minimize harm. By sharply distinguishing moral rules (strictly enforceable prohibitions whose violation requires public justification) from moral ideals (supererogatory encouragement to prevent or relieve evil), he prevents applied ethics from collapsing into either rigid absolutism or exhausting utilitarian maximization.',
+          simpleTakeawayHi:
+            'Gert कहते हैं कि सही-गलत समझने के लिए किसी philosophy PhD की जरूरत नहीं—असली morality ट्रैफिक नियमों जैसी एक सार्वजनिक व्यवस्था है जिसे हर समझदार इंसान जानता है, जैसे ’झूठ मत बोलो, चोरी मत करो, दर्द मत दो’। वे अनिवार्य moral rules (जिन्हें मानना ही होगा) और सुंदर moral ideals (जैसे दान या सेवा, जो सराहनीय हैं पर जबरदस्ती नहीं) के बीच साफ फर्क करते हैं।',
+          deepInsightHi:
+            'Gert ’common morality’ को एक ऐसे अनौपचारिक public system के रूप में रखते हैं जिसे हर rational agent नुकसान कम करने के लिए स्वीकार करता है। सख्ती से लागू होने वाले moral rules (जिन्हें तोड़ने पर सार्वजनिक कारण देना पड़ता है) और supererogatory moral ideals के बीच स्पष्ट विभाजन करके वे applied ethics को कठोर absolutism या थका देने वाले utilitarian maximization से बचाते हैं।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Top-Down Deductivism vs. Bottom-Up Casuistry and Reflective Equilibrium (Beauchamp 2003)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Tom Beauchamp बताते हैं कि applied ethics कोई गणित का formula नहीं है कि ऊपर से एक बड़ा सिद्धांत (जैसे Kant या Mill) लिया, उसमें केस की बात डाली और जवाब निकल आया। इसे वे top-down ’engineering model’ कहते हैं जो असली दुनिया में फेल हो जाता है। दूसरी तरफ सिर्फ पुराने केसों के सहारे चलना (casuistry) भी बिना दिशा के भटक सकता है।',
+          simpleDeepHi:
+            'Beauchamp इन दोनों चरम रास्तों—deductivism और अराजक casuistry—को छोड़कर दोतरफा Reflective Equilibrium अपनाते हैं। इसमें हम बड़े नैतिक सिद्धांतों और असली केसों के सहज फैसलों के बीच लगातार तालमेल बिठाते हैं, और जब कोई केस नया मोड़ दिखाता है तो अपने नियम की समझ को भी सुधारते हैं।',
           layer1_whatIsIt:
             'In *“The Nature of Applied Ethics”* (`2003, pp. 1–16`), **Tom L. Beauchamp** defines **applied ethics** as the philosophical investigation of specific moral issues in private and public life—such as clinical medicine, business, environment, and social justice—requiring judgment rather than passive rule-recitation. He maps three competing methodological paradigms: **top-down models (deductivism)**, **bottom-up models (inductivism/casuistry)**, and **coherentist reflective equilibrium** combining both.',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Specification and Balancing as Tools of Practical Judgment (Beauchamp 2003)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '’मरीज की बात गुप्त रखो’ और ’तीसरे व्यक्ति को बड़े खतरे से बचाओ’—ये दोनों नियम सही हैं, पर तब क्या होगा जब कोई खतरनाक संक्रामक मरीज अपने साथी को सच बताने से मना कर दे? ऐसे टकराव में हम दो औजार लगाते हैं: Specification (सामान्य नियम में ’कब, किससे, किस शर्त पर’ जोड़कर उसे बारीक बनाना) और Balancing (दोनों कर्तव्यों में किसका वजन ज्यादा है, यह तौलना)।',
+          simpleDeepHi:
+            'Beauchamp (Henry Richardson के आधार पर) दिखाते हैं कि सामान्य नियम open-textured और prima facie होते हैं। Specification नियम की गुंजाइश को संगत तरीके से संकरा करता है ताकि टकराव कम हो, और जब फिर भी दो prima facie कर्तव्य टकराएं तो Balancing कम से कम नुकसान (least-infringement) और ठोस कारणों के साथ फैसला करवाती है।',
           layer1_whatIsIt:
             'To bridge abstract moral principles and concrete dilemmas without arbitrary intuitionism, **Beauchamp (2003)** (drawing on Henry Richardson) highlights two disciplined operations: **specification**—narrowing the indeterminate scope of a general norm by adding explicit contextual conditions (*who, what, where, when, why, by what means*)—and **balancing**—determining which *prima facie* norm carries greater moral weight in a specific conflict.',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Common Morality as a Public System: Rules vs. Ideals (Gert 1984; Prasad 2010)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Bernard Gert कहते हैं कि moral philosopher कोई जादूगर नहीं जो अचानक कहे कि ’अरे, कल से ईमानदारी बुरी हो गई!’ बल्कि वह उस common morality का नक्शा बनाता है जिसे हर समझदार इंसान पहले से जानता है और चाहता है कि बाकी सब भी उस पर चलें। जैसे ट्रैफिक नियम सबके लिए साफ होते हैं, वैसे ही morality भी एक सार्वजनिक व्यवस्था है।',
+          simpleDeepHi:
+            'Gert इस public system को दो हिस्सों में बांटते हैं: Moral Rules (नुकसान न पहुंचाने वाले नियम, जिन्हें तोड़ना दंडनीय है और अपवाद के लिए impartial public justification चाहिए) और Moral Ideals (दुख दूर करने या भलाई करने की प्रेरणा, जो प्रशंसनीय है पर हर पल अनिवार्य नहीं)। इससे नैतिकता व्यावहारिक और तर्कसंगत बनी रहती है।',
           layer1_whatIsIt:
             'In *“Moral Theory and Applied Ethics”* (`The Monist, 1984, pp. 532–548`), **Bernard Gert** argues that applied ethicists routinely misunderstand what a moral theory can do. Morality is not a secret mathematical formula for discovering esoteric truths; it is a **public system of universal rules and ideals** (*common morality*) already understood by rational persons, and moral theory’s true task is to clarify that system’s structure and **justified exceptions**.',
           layer2_whyItMattersAndAnalogy:
@@ -221,6 +245,8 @@ const suite: CourseStudySuite = {
         'Explores the philosophical relationship between commerce, corporate purpose, and moral values through **Ronald F. Duska (2000)** (*“Business Ethics: Oxymoron or Good Business?”*, *Business Ethics Quarterly* 10(1): 111–129) and **William H. Bishop (2013)** (*“The Role of Ethics in 21st Century Organizations”*, *Journal of Business Ethics* 118(3): 635–637), integrated with **Rajendra Prasad (2010)** on moral commitment and course themes of **whistleblowing, CSR, governance ethics, and ethical leadership**.',
       simpleIntro:
         'You have probably heard the old joke that "business ethics" is a contradiction in terms—like "jumbo shrimp." After all, if a company’s main job is making profit, doesn’t caring about morality just get in the way? This unit tackles that cynicism head-on. Ronald Duska exposes two mistakes: thinking business is an amoral jungle, and thinking companies should be honest only because "good ethics brings higher sales." Then William Bishop looks inside twenty-first-century organizations, showing how clear leadership, fair governance, and genuine social responsibility build lasting trust that benefits employees, customers, and society alike.',
+      simpleIntroHi:
+        'आपने वह पुराना मजाक सुना होगा कि ’business ethics’ अपने आप में एक विरोधाभास है—क्योंकि व्यापार का काम तो सिर्फ मुनाफा कमाना है! यह unit इस संदेह का सीधा जवाब देती है। Ronald Duska दो बड़ी गलतियों की पोल खोलते हैं: पहली, यह सोचना कि व्यापार बिना नैतिक नियमों का जंगल है; और दूसरी, यह कहना कि कंपनियों को ईमानदार सिर्फ इसलिए होना चाहिए क्योंकि ’ईमानदारी से मुनाफा बढ़ता है’। इसके बाद William Bishop दिखाते हैं कि 21वीं सदी की कंपनियों में ऊपर से सही leadership और अंदरूनी ethical culture ही असली भरोसा बनाती है।',
       readingGuides: [
         {
           citation: 'Duska (2000) — Business Ethics: Oxymoron or Good Business?',
@@ -228,6 +254,10 @@ const suite: CourseStudySuite = {
             'Duska dismantles two common myths. First, business isn’t a lawless war zone—no company could survive a day without basic trust, honesty, and kept promises. Second, saying "be ethical because it pays" gets morality backwards: if you only play fair when it boosts profits, you’ll cheat the moment cheating becomes cheaper.',
           deepInsight:
             'Duska refutes the amoral "business ethics is an oxymoron" skepticism by showing markets presuppose background moral norms like promise-keeping and non-deception. Equally, he critiques instrumental "ethics pays" reductionism: subordinating moral duty to profit maximization destroys genuine moral motivation and fails whenever misconduct proves lucrative, demanding instead intrinsic corporate purpose aligned with human flourishing.',
+          simpleTakeawayHi:
+            'Duska दो झूठे मिथक तोड़ते हैं। पहला, व्यापार कोई बिना नियम का जंगल नहीं है—अगर वादा निभाने और सच बोलने की बुनियाद न हो तो कोई भी बाजार एक दिन नहीं टिक सकता। दूसरा, ’ईमानदारी से फायदा होता है इसलिए ईमानदार बनो’ कहना बात को उल्टा पकड़ना है: अगर आप सिर्फ मुनाफे के लिए ईमानदार हैं, तो जिस दिन बेईमानी सस्ती पड़ेगी उस दिन आप धोखा दे देंगे।',
+          deepInsightHi:
+            'Duska ’business ethics is an oxymoron’ वाले संदेह को यह दिखाकर खारिज करते हैं कि बाजार खुद विश्वास और गैर-धोखाधड़ी जैसे नैतिक नियमों पर टिका है। साथ ही वे ’ethics pays’ के instrumental reductionism की आलोचना करते हैं: नैतिकता को ROI का औजार बना देने से सच्ची नैतिक प्रेरणा नष्ट हो जाती है और लाभ न होने पर वह टूट जाती है; इसलिए व्यापार का असली telos समाज को उपयोगी वस्तुएं और सेवाएं देना है।',
         },
         {
           citation: 'Bishop (2013) — The Role of Ethics in 21st Century Organizations',
@@ -235,6 +265,10 @@ const suite: CourseStudySuite = {
             'Bishop shifts the spotlight from lone "bad apples" to workplace culture. When leaders reward shortcuts and silence doubts, decent employees drift into misconduct. By contrast, when organizations weave clear values into hiring, transparent governance, and community responsibility, ethical behavior becomes everyday habit rather than an awkward afterthought.',
           deepInsight:
             'Bishop frames organizational ethics as a structural property of corporate governance rather than individual compliance alone. Integrating executive tone, transparent accountability mechanisms, stakeholder trust, and Corporate Social Responsibility (CSR), he argues that sustainable twenty-first-century institutions require embedding normative integrity directly into strategic decision-making and everyday organizational culture.',
+          simpleTakeawayHi:
+            'Bishop ध्यान को सिर्फ ’बुरे कर्मचारियों’ से हटाकर पूरे दफ्तर के माहौल (workplace culture) की ओर मोड़ते हैं। जब कंपनी के बड़े नेता खुद शॉर्टकट को इनाम दें और सवाल पूछने वालों को चुप कराएं, तो अच्छे लोग भी गलत रास्ते पर फिसल जाते हैं। इसके उलट, जब पारदर्शिता, सही governance और समाज के प्रति जिम्मेदारी रोजमर्रा की आदत बन जाएं, तो नैतिक काम स्वाभाविक हो जाता है।',
+          deepInsightHi:
+            'Bishop organizational ethics को सिर्फ व्यक्तिगत compliance की जगह corporate governance का एक ढांचागत गुण मानते हैं। वे executive tone, पारदर्शी accountability, whistleblower सुरक्षा, stakeholder विश्वास और सच्ची Corporate Social Responsibility (CSR) को जोड़कर दिखाते हैं कि 21वीं सदी के टिकाऊ संस्थानों को अपनी रणनीति और संस्कृति में नैतिकता रचानी होगी।',
         },
       ],
       concepts: [
@@ -242,6 +276,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Refuting the “Business Ethics Is an Oxymoron” Skepticism (Duska 2000)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Ronald Duska कहते हैं कि ’business ethics एक मजाक है’ यह सोच इस गलतफहमी से आती है कि व्यापार का इकलौता मकसद पैसा छापना है। जरा अस्पताल या स्कूल से तुलना कीजिए: अस्पताल को चलने के लिए बिल और पैसे चाहिए, पर कोई पागल ही कहेगा कि डॉक्टरी का असली मकसद बिल बढ़ाना है! ठीक वैसे ही मुनाफा व्यापार के जिंदा रहने की शर्त है, उसका असली सामाजिक मकसद नहीं।',
+          simpleDeepHi:
+            'Duska Aristotelian नजरिए से इस संदेह का जवाब देते हैं: व्यापार का असली telos (सामाजिक उद्देश्य) लोगों के जीवन को बेहतर बनाने वाले goods और services देना है, और मुनाफा सिर्फ एक scorecard या जरूरी ईंधन है। इसके अलावा कोई भी बाजार खुद promise-keeping और trust जैसे बुनियादी नैतिक नियमों के बिना चल ही नहीं सकता।',
           layer1_whatIsIt:
             'In *“Business Ethics: Oxymoron or Good Business?”* (`2000, pp. 111–129`), **Ronald F. Duska** confronts the cynical joke that “business ethics” is a contradiction in terms—like “military intelligence” or “jumbo shrimp.” He proves this skepticism rests on a fatal confusion between **the genuine social purpose of business** (providing useful goods and services for human flourishing) and **profit** (an essential survival mechanism and performance metric, never the sole intrinsic end).',
           layer2_whyItMattersAndAnalogy:
@@ -259,6 +297,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Critique of Instrumental “Ethics Pays” Reductionism (Duska 2000)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'कई लोग भोलेपन में कहते हैं, ’अच्छी ethics अच्छी कमाई कराती है (ethics pays)!’ Duska इसे भी खतरनाक बताते हैं। मान लीजिए कोई दोस्त सिर्फ तब तक वफादार रहे जब तक आपकी दोस्ती से उसके करियर को फायदा हो, और नुकसान दिखते ही साथ छोड़ दे—तो क्या वह सच्चा दोस्त था? ऐसे ही जो कंपनी सिर्फ बदनामी के डर से खराब दवा वापस ले, वह नैतिक नहीं बल्कि सिर्फ चतुर है।',
+          simpleDeepHi:
+            'Duska ’Good ethics is good business’ के दो अर्थ अलग करते हैं: अगर इसका मतलब यह है कि नैतिक होने से हमेशा ज्यादा ROI मिलेगा, तो यह बात सच नहीं है क्योंकि कभी-कभी ईमानदारी में नुकसान भी उठाना पड़ता है। वे दोनों अतियों—amoral profit-egoism और स्वार्थी ’ethics pays’ सोच—को नकारते हैं क्योंकि नैतिक कर्तव्य तब भी लागू होता है जब मुनाफा घटे।',
           layer1_whatIsIt:
             'Having refuted the cynic who says business and ethics conflict, **Duska (2000)** turns his sharpest critique against the *naive optimist* who defends corporate morality with the slogan **“Good ethics is good business”** (meaning: be ethical because it boosts profits, stock price, and brand image). Duska warns that reducing ethics to a profit-maximizing tool destroys authentic ethics.',
           layer2_whyItMattersAndAnalogy:
@@ -276,6 +318,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Organizational Ethical Culture, Leadership, Governance & CSR (Bishop 2013)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'William Bishop समझाते हैं कि अगर कोई कंपनी लॉबी में ’Integrity First’ का बड़ा पोस्टर लगाए, पर अंदर managers को 90% bonus सिर्फ किसी भी कीमत पर sales target पूरा करने पर दे और सवाल उठाने वालों को सजा दे, तो हर कर्मचारी तुरंत समझ जाता है कि असली नियम क्या है। इसलिए समस्या सिर्फ एक-दो लोगों की नहीं, बल्कि पूरे संगठन के ढांचे की होती है।',
+          simpleDeepHi:
+            'Bishop के अनुसार 21वीं सदी के संगठनों में नैतिकता चार मजबूत खंभों पर टिकती है: ऊपर से सही ethical leadership और मिसाल, पारदर्शी governance और accountability, सच बोलने वालों (whistleblowers) की सुरक्षा, और दिखावे की PR से आगे बढ़कर सच्ची Corporate Social Responsibility (CSR)।',
           layer1_whatIsIt:
             'In *“The Role of Ethics in 21st Century Organizations”* (`Journal of Business Ethics, 2013, pp. 635–637`), **William H. Bishop** shifts focus from individual psychology to **institutional architecture**. Writing in the aftermath of 21st-century corporate scandals and financial crises, he argues that sustainable ethical conduct requires **embedded ethical culture, authentic leadership modeling, transparent governance, and stakeholder accountability**—never cosmetic compliance manuals.',
           layer2_whyItMattersAndAnalogy:
@@ -380,6 +426,8 @@ const suite: CourseStudySuite = {
         'Investigates why global climate change confronts humanity with an unprecedented moral crisis rather than a purely scientific or economic puzzle, pairing **Dale Jamieson (1993)** (*“Ethics, Public Policy, and Global Warming”*, in *Applied Ethics: A Reader*, pp. 313–328) with **Vinay Lal (2015)** (*“Climate Change: Insights from Hinduism”*, *Journal of the American Academy of Religion* 83(2): 388–406), contextualized by **Vandana Shiva (2009)** on environmental justice and **Shashi Motilal (2015b)** on sustainable development obligations.',
       simpleIntro:
         'If someone dumps toxic waste into a neighbor’s well, the harm is obvious and we know who is responsible. Climate change is trickier: turning on your air conditioner or driving to class feels tiny, yet billions of tiny choices together disrupt monsoons, raise seas, and endanger poor communities first. In this unit, Dale Jamieson shows why global warming breaks our usual habit of blaming one clear wrongdoer—and why cold economic cost-benefit math cannot solve a moral crisis. Then Vinay Lal draws on Hindu ecological traditions to critique both reckless Western consumerism and complacent climate denial at home.',
+      simpleIntroHi:
+        'अगर कोई पड़ोसी के कुएं में जहर डाल दे तो नुकसान भी साफ है और दोषी भी। लेकिन climate change बिल्कुल अलग पहेली है: आपका AC चलाना या गाड़ी से कॉलेज जाना छोटा काम लगता है, पर करोड़ों ऐसी छोटी आदतें मिलकर मानसून बिगाड़ती हैं और सबसे पहले गरीब समुदायों को खतरे में डालती हैं। इस unit में Dale Jamieson बताते हैं कि global warming हमारे पुराने दोष और सजा वाले नियमों को कैसे तोड़ती है और क्यों अर्थशास्त्र का cost-benefit हिसाब इसे नहीं सुलझा सकता। फिर Vinay Lal हिंदू पर्यावरणीय परंपरा से उपभोक्तावाद और खोखले दिखावे दोनों की आलोचना करते हैं।',
       readingGuides: [
         {
           citation: 'Jamieson (1993) — Ethics, Public Policy, and Global Warming',
@@ -387,6 +435,10 @@ const suite: CourseStudySuite = {
             'Jamieson uses a vivid puzzle: nobody sets out to melt glaciers when they buy groceries or drive to work, yet collective emissions hurt millions of strangers in the future. Standard economics tries to price human suffering in dollars, which hides deep questions of fairness—so tackling climate change demands shared moral values and bold policy.',
           deepInsight:
             'Jamieson demonstrates that anthropogenic climate change exceeds classical moral paradigms built around proximate, intentional harms between identifiable individuals. Critiquing neoclassical cost-benefit analysis for monetizing irreplaceable ecological and intergenerational losses, he argues for global climate justice, structural institutional change, and a deliberate shift in public values toward restraint and solidarity.',
+          simpleTakeawayHi:
+            'Jamieson एक सीधा सवाल रखते हैं: जब हम बाजार से सामान लाते हैं या कार चलाते हैं तो किसी का इरादा ग्लेशियर पिघलाने का नहीं होता, फिर भी सबका मिलाजुला धुआं भविष्य के करोड़ों लोगों को चोट पहुंचाता है। परंपरागत अर्थशास्त्र इंसानी दुख और प्रकृति की कीमत रुपयों-पैसों में आंकने की कोशिश करता है, जिससे न्याय के बड़े सवाल छुप जाते हैं—इसलिए इसके लिए नए साझा मूल्यों और साहसी नीतियों की जरूरत है।',
+          deepInsightHi:
+            'Jamieson दिखाते हैं कि मानव-जनित जलवायु परिवर्तन हमारी पुरानी moral responsibility (जहाँ एक स्पष्ट कर्ता पास के शिकार को जानबूझकर नुकसान पहुंचाता है) से बाहर निकल जाता है। Neoclassical cost-benefit analysis की आलोचना करते हुए वे बताते हैं कि ऐसा पर्यावरणीय और पीढ़ियों का नुकसान जिसकी भरपाई नहीं हो सकती, उसे बाजार की कीमत में नहीं ढाला जा सकता, इसलिए वैश्विक climate justice और सार्वजनिक मूल्यों में बदलाव अनिवार्य है।',
         },
         {
           citation: 'Lal (2015) — Climate Change: Insights from Hinduism',
@@ -394,6 +446,10 @@ const suite: CourseStudySuite = {
             'Lal points out a paradox: Hindu texts revere sacred rivers, trees, and animals, yet modern cities in India often pollute rivers and chase endless consumption just like the West. Instead of boasting about ancient verses or trusting only high-tech fixes, he urges reviving genuine humility, simplicity, and reverence for nature in daily life.',
           deepInsight:
             'Lal evaluates Hindu ecological resources—such as non-dual interconnectedness, sacred geography, and dharmic restraint—while sharply critiquing both technocratic climate optimism and romantic nationalist complacency that cites scripture while ignoring real-world pollution. True Indic ecological ethics, he contends, requires translating metaphysical non-violence and cosmic kinship into concrete critiques of consumerist growth.',
+          simpleTakeawayHi:
+            'Vinay Lal एक कड़वा सच दिखाते हैं: हिंदू ग्रंथों में नदियों, पेड़ों और धरती को पवित्र माना गया है, फिर भी आधुनिक भारत के शहर नदियां प्रदूषित करते हैं और पश्चिम जैसी अंधी दौड़ में शामिल हैं। सिर्फ पुराने श्लोकों पर गर्व करने या किसी चमत्कारी नई तकनीक के भरोसे बैठने के बजाय वे रोजमर्रा के जीवन में सादगी, संयम और प्रकृति के प्रति सच्चा सम्मान जगाने पर जोर देते हैं।',
+          deepInsightHi:
+            'Lal हिंदू परंपरा के पर्यावरणीय तत्वों—जैसे अद्वैत जुड़ाव, पवित्र भूगोल और धार्मिक संयम—को परखते हुए दो चीजों पर तीखा प्रहार करते हैं: तकनीकी climate optimism और वह खोखला सांस्कृतिक राष्ट्रवाद जो प्राचीन ग्रंथों का हवाला तो देता है पर असल प्रदूषण को अनदेखा करता है। सच्ची भारतीय पर्यावरणीय ethics के लिए अहिंसा और ब्रह्मांडीय रिश्ते को अनियंत्रित उपभोग की आलोचना में बदलना होगा।',
         },
       ],
       concepts: [
@@ -401,6 +457,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Why Global Warming Breaks Classical Moral Responsibility (Jamieson 1993)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Dale Jamieson कहते हैं कि हमारी आम नैतिक समझ तब काम करती है जब कोई एक इंसान जानबूझकर किसी दूसरे का नुकसान करे—जैसे किसी ने गुस्से में आपकी गाड़ी का शीशा तोड़ दिया। लेकिन दो अरब लोगों का रोज दफ्तर जाना और बिजली इस्तेमाल करना किसी बुरे इरादे से नहीं होता, फिर भी पचास साल बाद तटीय इलाकों में बाढ़ आ सकती है। ऐसे में हमारा पुराना नैतिक अलार्म बजता ही नहीं।',
+          simpleDeepHi:
+            'Jamieson चार कारण बताते हैं जिनसे हमारी classical moral responsibility टूट जाती है: कारण का अरबों छोटे कामों में बंट जाना (dispersed agency), बुरे इरादे का न होना, नुकसान का पूरी दुनिया में फैलना और असर का आने वाली पीढ़ियों पर पड़ना। इसलिए climate crisis से निपटने के लिए व्यक्ति-केंद्रित सोच से आगे बढ़कर नई सामूहिक नैतिक जिम्मेदारी गढ़नी होगी।',
           layer1_whatIsIt:
             'In *“Ethics, Public Policy, and Global Warming”* (`1993, pp. 313–328`), **Dale Jamieson** argues that anthropogenic climate change is fundamentally a **new moral problem** that our inherited common-sense ethics struggles even to recognize. Traditional morality evolved around **clear, localized individual harms** (Person A intentionally steals Person B’s bicycle right now); climate change, by contrast, involves billions of ordinary, non-malicious actions whose cumulative emissions harm unnamed strangers and future generations decades later.',
           layer2_whyItMattersAndAnalogy:
@@ -418,6 +478,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Critique of Economic Cost-Benefit Reductionism & Global Climate Justice (Jamieson 1993; Shiva 2009; Motilal 2015b)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'मान लीजिए कोई अर्थशास्त्री यह तय करे कि एक तटीय गांव को बचाया जाए या कोयले का कारखाना लगाया जाए—और वह गरीब गांव की झोपड़ियों की कम बाजार कीमत की तुलना कारखाने के मुनाफे से कर दे! Jamieson और Vandana Shiva बताते हैं कि पैसे पर टिकी यह cost-benefit math गरीबों और भविष्य की पीढ़ियों के साथ हमेशा नाइंसाफी करती है क्योंकि प्रकृति और मानव जीवन बिकाऊ चीज नहीं हैं।',
+          simpleDeepHi:
+            'Jamieson (1993), Vandana Shiva (2009) और Motilal (2015b) को जोड़ने पर बाजार-केंद्रित climate नीति की तीन कमियां उजागर होती हैं: कीमतों में न तौली जा सकने वाली चीजों का जबरन मूल्यांकन (incommensurability) और भविष्य की पीढ़ियों को सस्ता मान लेना (discounting), अमीर व गरीब देशों के बीच भारी असमानता, तथा गलत साधनों से टिकाऊ लक्ष्य न मिल पाना। इसका हल वैश्विक climate justice और गैर-आर्थिक नैतिक मूल्यों में है।',
           layer1_whatIsIt:
             '**Jamieson (1993)** warns against handing climate policy over to narrow **economic cost-benefit analysis (CBA)**—which reduces forests, species, island cultures, and future human lives to discounted monetary prices—arguing instead for **non-economic moral values** of equity, humility, and planetary stewardship. **Vandana Shiva (2009)** (*Soil Not Oil*) and **Shashi Motilal (2015b)** reinforce this critique from the Global South, exposing how fossil-capitalist inequalities offload climate ruin onto vulnerable agrarian and poor communities.',
           layer2_whyItMattersAndAnalogy:
@@ -435,6 +499,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Hindu Ecological Consciousness vs. Technocratic & Nationalist Complacency (Vinay Lal 2015)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'सोचिए एक तरफ कोई अमीर व्यक्ति बड़ी गाड़ी चलाकर थोड़ा सा ’carbon offset’ शुल्क दे दे और खुद को पर्यावरण-प्रेमी मान ले, और दूसरी तरफ कोई कहे कि ’हमारे पुरखे तो तीन हजार साल से नदियों की पूजा करते आए हैं’—पर शहर का गंदा नाला उसी नदी में गिरने दे! Vinay Lal इन दोनों दिखावों को बेनकाब करते हैं और गांधीजी की सादगी व भारतीय संयम की तरफ लौटने को कहते हैं।',
+          simpleDeepHi:
+            'Lal (2015) भारतीय परंपरा से bhūmi (पवित्र धरती), ṛta (प्राकृतिक व्यवस्था), prakṛti और aparigraha (गैर-संग्रह) जैसे गहरे विचार सामने लाते हैं जो प्रकृति को सिर्फ उपभोग की वस्तु नहीं मानते। साथ ही वे दोनों खतरों से सावधान करते हैं: न तो सिर्फ high-tech उपाय काफी हैं, और न ही अतीत के गुणगान वाला वह eco-nationalism जो आज की पर्यावरणीय तबाही पर आंखें मूंद ले।',
           layer1_whatIsIt:
             'In *“Climate Change: Insights from Hinduism”* (`JAAR, 2015, pp. 388–406`), **Vinay Lal** explores how Indic cosmological and Gandhian resources—such as ***Bhūmi*** (sacred Earth), ***ṛta*** (cosmic moral-natural order), ***prakṛti***, ***karma***, and ***aparigraha*** (non-possessiveness)—offer radical alternatives to limitless industrial growth, while fiercely critiquing **both** Western technocratic “green fixes” **and** contemporary Hindu triumphalism that boasts of ancient eco-wisdom while chasing consumerist hyper-growth.',
           layer2_whyItMattersAndAnalogy:
@@ -539,6 +607,8 @@ const suite: CourseStudySuite = {
         'Examines pluralistic foundations for human rights, equality, and political toleration beyond Eurocentric assumptions through **Ashwani Peetush (2015)** (*“Human Rights and Political Toleration in India: Multiplicity, Self and Interconnectedness”*, in *Human Rights: India and the West*, pp. 205–228), paired with **Bernard Boxill & Jan Boxill (2003)** (*“Affirmative Action”*, *Companion to Applied Ethics*, pp. 118–127) and **M. Majumdar (2010)** (*“‘Moral Obligation’ to Fight for the Prevention of Greater Calamity: A Debate between Sādharana Dharma and Sva Dharma”*, pp. 293–314).',
       simpleIntro:
         'How can millions of people with wildly different languages, castes, religions, and beliefs live together not just without fighting, but with genuine mutual respect? In many Western theories, "toleration" sounds like gritting your teeth and putting up with neighbors you dislike. This final unit explores a richer vision grounded in Indian philosophy. Ashwani Peetush draws on Jain many-sidedness (anekāntavāda), Advaita Vedānta’s shared self, and the Sikh balance of spiritual and worldly justice (mirī-pīrī) to argue for a welcoming, dialogical pluralism—connecting this to real debates over equality, human rights, and affirmative action.',
+      simpleIntroHi:
+        'अलग-अलग भाषा, जाति, धर्म और विचारों वाले करोड़ों लोग एक साथ सिर्फ बिना लड़े नहीं, बल्कि सच्चे आपसी सम्मान के साथ कैसे रह सकते हैं? कई पश्चिमी सिद्धांतों में ’toleration’ का मतलब लगता है कि आप जिसे पसंद नहीं करते, उसे बस दांत भींचकर बर्दाश्त कर लें। यह आखिरी unit भारतीय दर्शन से एक ज्यादा गहरा रास्ता दिखाती है। Ashwani Peetush जैन दर्शन के anekāntavāda, अद्वैत वेदांत के साझा आत्म-भाव और सिख परंपरा के mirī-pīrī के सहारे संवाद वाला बहुलवाद (dialogical pluralism) गढ़ते हैं—और इसे समानता, human rights और affirmative action से जोड़ते हैं।',
       readingGuides: [
         {
           citation: 'Peetush (2015) — Human Rights and Political Toleration in India',
@@ -546,6 +616,10 @@ const suite: CourseStudySuite = {
             'Peetush contrasts "cold" toleration—leaving people alone because you’re too tired to fight—with warm curiosity rooted in Indian thought. Because Jain philosophy says truth has many angles, Advaita sees one spirit in everyone, and Sikh teaching links faith with defending justice, diversity isn’t a threat to fear; it’s a shared conversation that strengthens equality.',
           deepInsight:
             'Peetush moves beyond minimalist Western modus vivendi toleration toward a dialogical, thick pluralism rooted in Indic ontologies. Drawing on Jain anekāntavāda (epistemic humility before multifaceted truth), Advaita’s relational interconnectedness, and Sikh mirī-pīrī (uniting spiritual wisdom with temporal justice), he grounds universal human rights, caste equality, and affirmative action in non-Western philosophical foundations.',
+          simpleTakeawayHi:
+            'Peetush ’ठंडी सहनशीलता’ (लड़-लड़कर थकने के बाद एक-दूसरे को झेल लेना) और भारतीय विचारों से निकली ’गर्मजोशी भरी जिज्ञासा’ के बीच फर्क करते हैं। क्योंकि जैन विचार मानता है कि सच के कई पहलू हैं, अद्वैत हर किसी में एक ही चेतना देखता है, और सिख परंपरा आध्यात्मिकता को न्याय की रक्षा से जोड़ती है—इसलिए विविधता डरने की चीज नहीं, बल्कि आपसी संवाद और बराबरी की ताकत बनती है।',
+          deepInsightHi:
+            'Peetush पश्चिमी उदारवाद के न्यूनतम modus vivendi toleration से आगे बढ़कर भारतीय metaphysics पर आधारित dialogical, thick pluralism खड़ा करते हैं। जैन anekāntavāda (बहुआयामी सत्य के प्रति बौद्धिक विनम्रता), अद्वैत के परस्पर जुड़ाव और सिख mirī-pīrī (आध्यात्मिक विवेक और सांसारिक न्याय का संगम) की मदद से वे सार्वभौमिक human rights, जातिगत समानता और affirmative action को गैर-पश्चिमी दार्शनिक आधार देते हैं।',
         },
       ],
       concepts: [
@@ -553,6 +627,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Beyond Western Modus Vivendi: Indic Foundations for Political Toleration (Peetush 2015)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'फर्क सोचिए दो थके हुए मुक्केबाजों में—जो दोनों खून से लथपथ होकर इसलिए लड़ना बंद कर देते हैं कि अब ताकत नहीं बची—और दो संगीतकारों में जो सचमुच मानते हैं कि अलग-अलग राग मिलकर ही संगीत की पूरी खूबसूरती दिखाते हैं। Ashwani Peetush कहते हैं कि पश्चिमी toleration अक्सर पहले वाले समझौते (modus vivendi) जैसी है, जबकि भारतीय परंपरा दूसरे वाले गहरे सम्मान की जमीन देती है।',
+          simpleDeepHi:
+            'Peetush इस यूरोपीय दावे को चुनौती देते हैं कि human rights और political toleration सिर्फ Locke और पश्चिमी उदारवाद की देन हैं। वे दिखाते हैं कि अलग-अलग सभ्यताओं के पास अपने आंतरिक दार्शनिक स्रोत हैं—जो सिर्फ डर या मजबूरी के युद्धविराम से आगे बढ़कर दूसरे के अंतर को सम्मान के साथ समझने का सकारात्मक आधार देते हैं।',
           layer1_whatIsIt:
             'In *“Human Rights and Political Toleration in India: Multiplicity, Self and Interconnectedness”* (`2015, pp. 205–228`), **Ashwani Peetush** challenges the widespread narrative that **human rights and political toleration** are uniquely Western liberal achievements exported to a supposedly intolerant East. Rather than grounding toleration merely in post-war exhaustion (**Hobbesian *modus vivendi***) or privatized state neutrality (**Lockean secularism**), Indian traditions articulate positive, substantive moral grounds for pluralism.',
           layer2_whyItMattersAndAnalogy:
@@ -570,6 +648,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Multiplicity, Relational Self, and Dialogical Courage: Anekāntavāda, Advaita & Sikh Mirī-Pīrī (Peetush 2015)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'हाथी और अंधों की मशहूर कहानी याद कीजिए—कोई सूंड छूकर रस्सी कहता है, कोई पैर छूकर खंभा। कट्टर सोच कहती है ’सिर्फ मैं सही हूँ, बाकी सब दुश्मन हैं’, जबकि जैन दर्शन का anekāntavāda सिखाता है कि सच इतना बड़ा है कि हर नजरिया उसका एक हिस्सा देख पाता है। इसी के साथ उपनिषदों का आपसी जुड़ाव और सिख परंपरा की mirī-pīrī (सच और न्याय के लिए खड़े होने का साहस) मिल जाते हैं।',
+          simpleDeepHi:
+            'Peetush भारतीय बहुलवाद के तीन खंभे रखते हैं: (1) जैन anekāntavāda और syādvāda, जो संकीर्ण हठ को तोड़ते हैं (पर यह अंधे relativism जैसा नहीं कि कुछ भी सच है); (2) अद्वैत/उपनिषदिक आत्म-जुड़ाव (interconnectedness), जो दूसरे को पराया मानने के बजाय रिश्ता बनाता है; और (3) सिख mirī-pīrī और गुरु तेग बहादुर जैसी संवाद की हिम्मत, जो दूसरों के धर्म और विवेक की रक्षा भी अपना कर्तव्य मानती है।',
           layer1_whatIsIt:
             'To substantiate India’s positive architecture for pluralism and human rights, **Peetush (2015)** reconstructs three complementary Indic philosophical pillars: **(1) Jaina *anekāntavāda*** (*non-one-sidedness / multiplicity of truth*); **(2) Upaniṣadic / Advaitic interconnectedness of self**; and **(3) Sikh *mirī-pīrī* and dialogical courage** linking spiritual equality with active defense of others’ conscience.',
           layer2_whyItMattersAndAnalogy:
@@ -587,6 +669,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Equality, Affirmative Action, and Sādhāraṇa Dharma vs. Svadharma (Boxill & Boxill 2003; Majumdar 2010)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'सोचिए 400 मीटर की दौड़ में एक धावक के पैरों में पहले 300 मीटर तक जंजीर बंधी रही, और फिर जंजीर खोलकर कहा जाए कि ’अब सब बराबर हैं, कोई खास मदद नहीं मिलेगी!’ तो क्या वह दौड़ निष्पक्ष होगी? Bernard और Jan Boxill इसी उदाहरण से समझाते हैं कि सिर्फ कानूनी सहनशीलता काफी नहीं, ऐतिहासिक अन्याय झेलने वालों के लिए समान अवसर और affirmative action क्यों जरूरी हैं।',
+          simpleDeepHi:
+            'Unit 4 में Boxill & Boxill (2003) affirmative action के दो पक्ष रखते हैं: अतीत के अन्याय की भरपाई (backward-looking compensatory justice) और भविष्य में बराबरी व विविधता से ऊंच-नीच तोड़ना (forward-looking)। इसी के साथ Majumdar (2010) दिखाते हैं कि भारतीय नैतिकता में जब संकट या अन्याय खड़ा हो, तो संकीर्ण भूमिकागत svadharma के ऊपर सबकी मानवता वाला sādhāraṇa dharma लागू होता है।',
           layer1_whatIsIt:
             'Toleration without structural equality leaves historic victims trapped at the margins. Linking Unit 4’s *Creating Equality* theme via Suggested Readings, **Bernard Boxill and Jan Boxill (2003)** (*“Affirmative Action”*, pp. 118–127) evaluate **backward-looking (compensatory)** and **forward-looking (equal-opportunity/diversity)** justifications for preferential policies, while **M. Majumdar (2010)** (*“Moral Obligation to Fight for the Prevention of Greater Calamity”*, pp. 293–314) examines when universal human duty (**sādhāraṇa dharma**) must override narrow station-duties (**svadharma**).',
           layer2_whyItMattersAndAnalogy:

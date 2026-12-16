@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'What keeps a human being going when everything comfortable—home, health, status, or loved ones—is suddenly stripped away? This skill-based course introduces Logotherapy, the meaning-centered approach to therapy founded by Viennese psychiatrist and Holocaust survivor Viktor E. Frankl. Known as the Third Viennese School of Psychotherapy (after Freud’s focus on pleasure and Adler’s focus on power), Logotherapy argues that our deepest human drive is the "will to meaning"—the hunger to matter and serve something beyond ourselves. Across two practical units, you will first explore Frankl’s existential philosophy of freedom, responsibility, and suffering, and then practice concrete counseling techniques like humor-based Paradoxical Intention, Dereflection, and Socratic dialogue.',
+    simpleOverviewHi:
+      'जब किसी इंसान के पास से हर आराम की चीज—घर, सेहत, पद या अपने—अचानक छिन जाएं, तब उसे जीने की हिम्मत क्या देती है? यह skill-based course Logotherapy को समझाता है, जिसे वियना के psychiatrist और Holocaust survivor Viktor E. Frankl ने शुरू किया। इसे ’Third Viennese School of Psychotherapy’ कहा जाता है—क्योंकि Freud ने ’will to pleasure’ और Adler ने ’will to power’ को मुख्य माना, जबकि Frankl कहते हैं कि इंसान की सबसे गहरी भूख ’will to meaning’ है, यानी अपने जीवन का कोई सार्थक मकसद पाना। दो व्यावहारिक units में आप पहले freedom, responsibility और दुख में अर्थ खोजने का दर्शन पढ़ेंगे, और फिर Paradoxical Intention, Dereflection व Socratic dialogue जैसी counseling तकनीकें सीखेंगे।',
     whatIsIt:
       '**Logotherapy (`DU SBC 8`, 2 Credits, New in NEP 2025–26)** introduces **Viktor E. Frankl’s** meaning-centered psychology and existential analysis—widely known as the **Third Viennese School of Psychotherapy** (after Sigmund Freud’s psychoanalysis and Alfred Adler’s individual psychology). Rooted in the Greek *logos* (“meaning”), Logotherapy holds that the primary motivational force in human existence is neither pleasure nor power, but the **will to meaning**: the uniquely human capacity to discover concrete, situational purpose through action, love, and—when confronted with unalterable fate—the **freedom of attitude** chosen toward unavoidable suffering.',
     whyItMatters:
@@ -62,12 +64,18 @@ const suite: CourseStudySuite = {
         'Establishes the historical, philosophical, and clinical architecture of **Viktor E. Frankl’s Logotherapy (`2006 [1946]; 1988 [1969]`)**—from his Viennese training and **Holocaust survival** to the **Third Viennese School**, philosophical grounding in **existentialism** (`Sartre, Heidegger, Marcel`), **phenomenology** (`Husserl`), and **philosophical anthropology** (`Scheler`), core concepts (**will-to-meaning, noölogical dimension, existential vacuum, Tragic Triad, three meaning pathways**), and Unit 1 **Practice** (*phenomenological listening, value clarification, identifying meaning voids, responsibility audit, choice-mapping, and meaning journaling*).',
       simpleIntro:
         'Have you ever noticed that chasing happiness directly often leaves you feeling oddly empty—what Frankl calls an "existential vacuum"? This unit unpacks the big ideas behind Logotherapy. Drawing on his survival in Nazi concentration camps and European existential thinkers, Frankl argues that while we cannot always control pain, guilt, or loss, we always hold a quiet inner freedom: choosing our attitude toward what happens. You will learn how humans can discover meaning in three everyday ways—creating or contributing work, experiencing love and beauty, and facing unavoidable hardship with dignity—while practicing empathetic listening.',
+      simpleIntroHi:
+        'क्या आपने कभी गौर किया है कि सीधे-सीधे खुशी के पीछे भागने से कई बार मन और ज्यादा खाली लगने लगता है—जिसे Frankl ’existential vacuum’ कहते हैं? यह unit Logotherapy के बुनियादी विचारों को समझाती है। नाजी concentration camps के भयानक अनुभवों और यूरोपीय अस्तित्ववादी दर्शन से सीखकर Frankl कहते हैं कि हम हमेशा दुख, अपराध या मौत को रोक नहीं सकते, लेकिन जो कुछ हमारे साथ हो रहा है उसके प्रति अपना नजरिया चुनने की अंदरूनी आजादी हमारे पास हमेशा रहती है। इस unit में आप अर्थ खोजने के तीन रास्तों—कुछ रचने, किसी से जुड़ने/प्यार करने, और न टाली जा सकने वाली पीड़ा को गरिमा से झेलने—के साथ empathetic listening भी सीखेंगे।',
       readingGuides: [],
       concepts: [
         {
           id: 'u1_c1',
           name: 'Viktor E. Frankl, the Third Viennese School & Will to Meaning vs. Pleasure and Power',
           tier: 'Basic',
+          simpleBasicsHi:
+            'मान लीजिए कोई इंसान बार-बार आईने के सामने खड़ा होकर पूछे—’क्या मैं अभी खुश हुआ? क्या लोग मेरी तारीफ कर रहे हैं?’ जितना ज्यादा वह सीधे खुशी या ताकत के पीछे भागेगा, उतना ही बेचैन और खोखला महसूस करेगा। Viktor Frankl कहते हैं कि खुशी का पीछा नहीं किया जा सकता, वह तो तब अपने आप पीछे चली आती है जब आप खुद को किसी बड़े मकसद या किसी इंसान की सेवा में लगा देते हैं।',
+          simpleDeepHi:
+            'वियना के पहले दो स्कूलों से अलग—Freud का will to pleasure और Adler का will to power—Frankl की Logotherapy (Third Viennese School) ’will to meaning’ को इंसान की मूल प्रेरणा मानती है। concentration camps (Auschwitz, Dachau) के अपने अनुभव और बाद की किताबों (2006 [1946]; 1988 [1969]) में वे दिखाते हैं कि जब जीवन में अर्थ की भूख अधूरी रह जाती है, तभी नशे, सत्ता या सुख की अंधी दौड़ जरूरत से ज्यादा बढ़ जाती है।',
           layer1_whatIsIt:
             'Founded by Viennese neurologist and psychiatrist **Viktor E. Frankl (`1905–1997`)** and refined through the crucible of Nazi concentration camps (*Auschwitz, Dachau*; narrated in *Man’s Search for Meaning*, `2006 [1946]`, and systematized in *The Will to Meaning*, `1988 [1969]`), **Logotherapy** (`Greek: logos = meaning`) constitutes the **Third Viennese School of Psychotherapy**. Unlike **Sigmund Freud’s** psychoanalysis (*driven by the **will to pleasure** / libido*) and **Alfred Adler’s** individual psychology (*driven by the **will to power** / overcoming inferiority*), Logotherapy posits that humanity’s primary, irreducible motivational force is the **will to meaning**—our fundamental orientation toward finding concrete purpose beyond mere instinctual gratification or status.',
           layer2_whyItMattersAndAnalogy:
@@ -85,6 +93,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Philosophical Foundations: Existentialism, Husserlian Phenomenology & Schelerian Anthropology',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'किसी कविता से पाठक के प्यार को समझने के लिए अगर कोई सिर्फ कागज की स्याही के अणु नापे या पाठक की आंख का ढांचा देखे, तो वह असली बात चूक जाएगा—क्योंकि पढ़ना पाठक और दुनिया के बीच का एक जीवंत रिश्ता है। इसी तरह Logotherapy कोई सतही self-help नहीं, बल्कि तीन गहरे यूरोपीय दर्शनों पर खड़ी एक मजबूत इमारत है जो इंसान को सिर्फ रसायनों या आदतों का पुतला नहीं मानती।',
+          simpleDeepHi:
+            'Logotherapy तीन दार्शनिक स्तंभों से जुड़ती है: (1) Existentialism (Sartre, Heidegger, Marcel), जो इंसान की आजादी, जिम्मेदारी और प्रामाणिक जुड़ाव को दिखाता है; (2) Edmund Husserl की Phenomenology, जो consciousness की intentionality और पूर्वाग्रह अलग रखने (bracketing) का तरीका देती है; और (3) Max Scheler का दर्शन, जो personhood और self-transcendence सिखाता है—यानी अर्थ मनगढ़ंत कल्पना नहीं बल्कि वास्तविक स्थिति में खोजा जाता है।',
           layer1_whatIsIt:
             'Logotherapy is not pop-psychology; it stands explicitly on three European philosophical pillars outlined in Unit 1: **(1) Existentialism** (`Sartre, Heidegger, Marcel`), grounding human **freedom, responsibility, and authenticity**; **(2) Phenomenology** (`Edmund Husserl`), supplying the concepts of **intentionality** (*consciousness is always consciousness-of-something*) and fidelity to **lived experience** via **bracketing (`epoché`)**; and **(3) Philosophical Anthropology** (`Max Scheler` & Frankl), conceiving human **personhood** as irreducibly spiritual and defined by **self-transcendence** toward objective values rather than closed biological drives.',
           layer2_whyItMattersAndAnalogy:
@@ -102,6 +114,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Noölogical Dimension, Existential Vacuum, Tragic Triad & Three Pathways to Meaning',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'सोचिए एक होनहार छात्र जिसका शरीर भी स्वस्थ है (somatic) और मन में कोई पुराना डर भी नहीं है (psychic), फिर भी हर सप्ताहांत वह इस सवाल से सुन्न पड़ जाता है कि ’इस सबका क्या मतलब है?’ Frankl इसे ’existential vacuum’ कहते हैं। इसे दूर करने के तीन रास्ते हैं: कोई अच्छा काम या रचना करना (Creative), किसी इंसान या खूबसूरती को दिल से महसूस करना (Experiential), और न बदल सकने वाले दुख में भी हिम्मत वाला नजरिया चुनना (Attitudinal)।',
+          simpleDeepHi:
+            'Frankl मानव अस्तित्व को तीन स्तरों में देखते हैं—somatic, psychic और खास मानवीय noölogical स्तर (जहाँ freedom of attitude, conscience और values रहते हैं)। अंदरूनी इच्छाएं हमें धक्का देती हैं, पर अर्थ हमें आगे खींचते हैं। जब इंसान Tragic Triad (suffering, guilt, death) से टकराता है, तब भी ये तीन pathways—Creative, Experiential और Attitudinal values—जिंदगी में रोशनी जगाए रखते हैं।',
           layer1_whatIsIt:
             'Frankl maps human existence across three dimensions—**somatic** (*biological*), **psychic** (*emotional/conditioning*), and **noölogical** (`noös = mind/spirit`, the distinctively human realm of **freedom of attitude, conscience, and values**). When the will to meaning goes unmet, people fall into an **existential vacuum** (*experienced as **existential frustration**, boredom, or **“Sunday neurosis”***), sometimes generating **noögenic neurosis** (*distress born in value-conflict rather than repressed drives*). To counter both everyday emptiness and the **Tragic Triad** (**pain/suffering, guilt, death**), Logotherapy identifies **three pathways to meaning**: **Creative values**, **Experiential values**, and **Attitudinal values**.',
           layer2_whyItMattersAndAnalogy:
@@ -119,6 +135,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c4',
           name: 'Unit 1 Practice: Phenomenological Listening, Value Clarification, Meaning Voids & Responsibility Mapping',
           tier: 'Expert',
+          simpleBasicsHi:
+            'जब कोई परेशान छात्र कहे कि ’मैं परीक्षा में फेल हो गया और खुद को बेकार समझता हूँ’, तो अक्सर सुनने वाला तुरंत या तो उस पर कोई लेबल चिपका देता है (’तुम बहुत तनाव लेते हो’) या नसीहत देने लगता है (’अच्छे नंबर लाओ ताकि अच्छी नौकरी मिले’)। Unit 1 का व्यावहारिक हिस्सा सिखाता है कि पहले चुपचाप, बिना जज किए सामने वाले के अनुभव को उसी की भाषा में कैसे सुना जाए।',
+          simpleDeepHi:
+            'Unit 1B Practice में चार ठोस अभ्यास कराए जाते हैं: 10 मिनट के Phenomenological Interview में Husserlian epoché (अपनी राय और सलाह को किनारे रखना) का अभ्यास; instrumental बनाम intrinsic values की पहचान; जीवन की कहानी में ’meaning voids’ को खोजना; और Responsibility Audit के जरिए यह अलग करना कि जीवन में क्या हमारे बस से बाहर है (unchosen facticity) और कहाँ हमारी असली response-ability शुरू होती है।',
           layer1_whatIsIt:
             'Unit 1’s **Practice module (`7.5 hours`)** operationalizes Logotherapy’s philosophical foundations into concrete interpersonal and self-reflective competencies: **(1) Phenomenological Listening & Description** (*bracketing therapist assumptions during a 1-on-1 10-minute phenomenological interview*); **(2) Value Clarification** (*distinguishing **instrumental vs. intrinsic values** via the **“Moments of Meaning”** worksheet*); **(3) Identifying Meaning Voids** (*spotting existential frustration in client narratives via group vignette analysis*); and **(4) Responsibility & Freedom Skill Practice** (*conducting a **Responsibility Audit**, **Choice-Mapping**, and a **weekly meaning journal***).',
           layer2_whyItMattersAndAnalogy:
@@ -223,6 +243,8 @@ const suite: CourseStudySuite = {
         'Translates Logotherapy’s foundations into signature clinical and educational interventions: **Paradoxical Intention** (*distancing, humor, freedom of stance against anxiety and compulsions*), **Dereflection** (*shifting intentionality outward against hyper-reflection and performance panic*), **Socratic Dialogue** (`Elisabeth Lukas 1998`, *uncovering latent logo-anchors vs. CBT cognitive-distortion disputation*), and **Meaning in Suffering** (`Paul T. P. Wong 2016, pp. 221–246`, *attitudinal values, tragic optimism, and ethical limits against toxic positivity*), alongside applications to **education, counselling, trauma/grief, and workplaces** (`Yalom 1980; Schulenberg 2021; Batthyány 2017`) and Unit 2 **Practice** (*role-plays, labs, peer practicums, meaning reconstruction, and a 10–15 minute mini-counselling micro-session*).',
       simpleIntro:
         'Ideas alone don’t calm a racing mind at two in the morning—you need practical tools. This hands-on unit brings Logotherapy into real counseling and everyday stress. Ever tried forcing yourself to fall asleep, only to become wide awake from trying too hard? Frankl’s "Paradoxical Intention" uses gentle humor to break that anxiety loop by playfully wishing for the very symptom you fear. "Dereflection" shifts obsessive self-watching outward toward people or tasks you care about. Alongside Elisabeth Lukas and Paul Wong, you will also learn Socratic questioning to help people in crisis rediscover their own values safely and ethically.',
+      simpleIntroHi:
+        'रात के दो बजे जब दिमाग बेकाबू दौड़ रहा हो, तब सिर्फ बड़े विचार काम नहीं आते—असली टूल्स चाहिए। यह व्यावहारिक unit Logotherapy को सीधे counseling और रोजमर्रा के तनाव में उतारती है। क्या कभी आपने खुद को जबरदस्ती सुलाने की कोशिश की और इसी कोशिश में पूरी नींद उड़ गई? Frankl की ’Paradoxical Intention’ हल्के हंसी-मजाक से डर के इस चक्र को तोड़ती है। वहीं ’Dereflection’ खुद को घूरने की आदत से ध्यान हटाकर बाहर के कामों या लोगों की तरफ मोड़ती है। साथ ही Elisabeth Lukas और Paul Wong सिखाते हैं कि मुश्किल हालात में Socratic सवालों और सुरक्षित नैतिक सीमाओं के साथ लोगों को अर्थ खोजने में मदद कैसे की जाए।',
       readingGuides: [
         {
           citation: 'Frankl (1946/2006, 1969/1988), Lukas (1998), & Wong (2016) — Foundations & Methods of Logotherapy',
@@ -230,6 +252,10 @@ const suite: CourseStudySuite = {
             'Frankl shows from prison-camp survival and clinical work that people endure tremendous hardship when they hold onto a clear "why." Lukas turns these insights into gentle everyday tools—like laughing at nervous blushing or shifting attention away from constant self-worry—while Wong updates meaning-centered counseling for modern grief, trauma, and cross-cultural care.',
           deepInsight:
             'Together, these texts operationalize Frankl’s noölogical dimension—the distinctly human capacity for self-detachment and self-transcendence. Paradoxical Intention breaks anticipatory anxiety feedback loops via humorous exaggeration, while Dereflection counters hyper-reflection by redirecting attention outward. Lukas contrasts open-ended logotherapeutic Socratic dialogue with directive CBT disputation, and Wong integrates existential meaning-making with empirical positive psychology for crisis intervention.',
+          simpleTakeawayHi:
+            'Frankl अपने कैद के दिनों और क्लीनिक के अनुभव से दिखाते हैं कि जब किसी के पास जीने का साफ ’क्यों’ हो, तो वह कठिन से कठिन हालात भी सह लेता है। Lukas इन विचारों को रोजमर्रा के प्यारे तरीकों में बदलती हैं—जैसे घबराहट पर हंस देना या लगातार खुद की चिंता करने के बजाय ध्यान किसी और काम में लगाना—जबकि Wong इन्हें आधुनिक शोक, trauma और अलग-अलग संस्कृतियों के हिसाब से अपडेट करते हैं।',
+          deepInsightHi:
+            'ये सभी ग्रंथ Frankl की noölogical क्षमता—यानी self-detachment और self-transcendence—को व्यावहारिक तकनीकों में बदलते हैं। Paradoxical Intention हास्यपूर्ण अतिशयोक्ति से anticipatory anxiety का चक्र तोड़ती है, जबकि Dereflection ध्यान को बाहर मोड़कर hyper-reflection को शांत करती है। Lukas खुले logotherapeutic Socratic dialogue को निर्देशात्मक CBT विवाद से अलग करती हैं, और Wong संकट के लिए existential अर्थ को positive psychology से जोड़ते हैं।',
         },
       ],
       concepts: [
@@ -237,6 +263,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Paradoxical Intention: Self-Detachment, Humor & Breaking Anticipatory Anxiety Loops',
           tier: 'Basic',
+          simpleBasicsHi:
+            'कल्पना कीजिए आप बर्फीली सड़क पर कार चलाते हुए स्टीयरिंग को कसकर पकड़े हैं और घबराकर चिल्ला रहे हैं—’गाड़ी फिसलनी नहीं चाहिए, बिल्कुल नहीं!’ इसी डर और कसावट से गाड़ी और तेजी से फिसल जाती है। घबराहट वाले कई लक्षण जैसे हाथ कांपना, पसीना आना या नींद न आना इसी डर के चक्र (anticipatory anxiety) से बढ़ते हैं—और Paradoxical Intention इसे हल्की हंसी से तोड़ती है।',
+          simpleDeepHi:
+            'Paradoxical Intention (Frankl; Lukas 1998) में व्यक्ति अपनी self-detachment की क्षमता और humor का उपयोग करते हुए खेल-खेल में ठीक उसी अनैच्छिक लक्षण की इच्छा करता है जिससे वह डरता है (जैसे, ’आज मैं दुनिया को दिखा दूंगा कि कितना शानदार पसीना बहा सकता हूँ!’)। इससे ’hyper-intention’ तुरंत ढीली पड़ती है और डर का चक्र टूट जाता है—हालाँकि self-harm या आत्महत्या जैसे जोखिम में इसका प्रयोग सख्त मना है।',
           layer1_whatIsIt:
             '**Paradoxical Intention** (`Frankl 2006; 1988; Lukas 1998`) is Logotherapy’s signature intervention for **anticipatory anxiety, phobias, insomnia, and obsessive-compulsive struggles**. Instead of battling a feared involuntary symptom (`blushing, trembling, stuttering, sleeplessness`) with grim willpower—which ironically triggers the very symptom feared—the client is collaboratively invited to **wish for, intend, or humorously exaggerate the feared symptom** for a brief period (`e.g., “Let me show everyone how spectacularly I can sweat today!”`), mobilizing the uniquely human noölogical capacity for **self-detachment and humor**.',
           layer2_whyItMattersAndAnalogy:
@@ -254,6 +284,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Dereflection: Overcoming Hyper-Reflection & Over-Attention via Self-Transcendence',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'कनखजूरे की मशहूर कहानी याद कीजिए: जब उससे पूछा गया कि वह अपने सौ पैरों को एक साथ कैसे चलाता है, तो वह अपने पैरों को गौर से गिनने लगा—और तुरंत लड़खड़ाकर गिर पड़ा! ठीक वैसे ही नींद आना, मंच पर सहज बोलना या खुशी महसूस करना ऐसी स्वाभाविक बातें हैं जो खुद को लगातार घूरने (hyper-reflection) और जबरदस्ती करने (hyper-intention) से बिगड़ जाती हैं।',
+          simpleDeepHi:
+            'Dereflection (Frankl 1988; Lukas 1998) इसी self-surveillance के रोग को ठीक करती है। इंसान की मौलिक self-transcendence का सहारा लेकर यह ध्यान को अपनी कमियों या प्रदर्शन पर टिकी नजर से हटाकर बाहर किसी सार्थक काम, व्यक्ति या जिम्मेदारी पर मोड़ देती है—ताकि स्वाभाविक प्रक्रियाएं फिर से सहज ढंग से काम कर सकें।',
           layer1_whatIsIt:
             'Whereas Paradoxical Intention tackles *anticipatory fear*, **Dereflection** (`Frankl 1988; Lukas 1998`) treats disorders fueled by **hyper-reflection** (*compulsive self-observation, over-monitoring one’s own body or performance*) and **hyper-intention** (*forcing spontaneous natural functions like sleep, joy, creativity, or sexual intimacy*). Grounded in **self-transcendence** and **Husserlian intentionality**, Dereflection gently **withdraws obsessive spotlight-attention from the self** and redirects it **outward toward a meaningful partner, task, or value**.',
           layer2_whyItMattersAndAnalogy:
@@ -271,6 +305,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Socratic Dialogue in Logotherapy vs. CBT Disputation (Elisabeth Lukas 1998)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'मान लीजिए एक छात्र कहता है, ’मेरा thesis रिजेक्ट हो गया—मेरी जिंदगी बेकार है।’ एक आम CBT counselor उसके इस गलत विचार के खिलाफ सबूत जुटाकर बहस करेगा कि पूरी जिंदगी बेकार नहीं है। वहीं Logotherapy की Socratic Dialogue (Elisabeth Lukas) दाई की तरह कोमल सवाल पूछती है ताकि छात्र खुद अपने भीतर छिपे उन मूल्यों और ’logo-anchors’ को पहचान ले जो अभी भी मायने रखते हैं।',
+          simpleDeepHi:
+            'Lukas (1998) की logotherapeutic Socratic dialogue और CBT questioning में अहम फर्क है: CBT empirical falsity दिखाकर cognitive distortions को सुधारती है, जबकि Logotherapy तब भी साथ देती है जब दर्दनाक सच्चाई सौ प्रतिशत असली हो (जैसे कोई बड़ा नुकसान)। यह व्यक्ति की छिपी हुई धारणाओं को सामने लाकर उसमें मौजूद intrinsic meaning और जिम्मेदारी को जगाती है।',
           layer1_whatIsIt:
             'In Logotherapy—systematized brilliantly by Frankl’s foremost clinical heir **Elisabeth Lukas (`1998`, *Logotherapy: The Search for Meaning*)**—**Socratic Dialogue** is a gentle, maieutic (*“midwife”*) art of **philosophical questioning** designed to help clients **uncover tacit assumptions, clarify authentic values, and discover latent “logo-anchors”** (*forgotten strengths, past moral stands, unfulfilled meanings*) already alive inside their own conscience. Unlike **CBT-style questioning**, which challenges “irrational cognitive distortions” against objective truth/utility standards, logotherapeutic Socratic Dialogue **evokes existential responsibility and inner meaning** without lecturing or imposing the therapist’s worldview.',
           layer2_whyItMattersAndAnalogy:
@@ -288,6 +326,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c4',
           name: 'Meaning in Suffering, Ethical Limits & Applied Contexts (Wong 2016; Yalom 1980; Schulenberg 2021; Batthyány 2017)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'किसी गहरे शोक या अन्याय से गुजरते इंसान से यह कहना कि ’जो होता है अच्छे के लिए होता है, बस मुस्कुराओ!’ बेहद संवेदनहीन और क्रूर बात (’toxic positivity’) है। इसके उलट यह कहना कि ’इस नुकसान को कोई नहीं मिटा सकता, फिर भी आप इसमें गरिमा और करुणा के साथ कैसे खड़े रह सकते हैं?’—इंसान को असली हिम्मत देता है।',
+          simpleDeepHi:
+            'Paul Wong (2016) की Meaning-Centered Counselling and Therapy (MCCT) और ’tragic optimism’ कड़वी हकीकत को स्वीकार करते हुए दुख में attitudinal values खोजती हैं, जिसे शिक्षा, शोक, trauma और दफ्तरों में अपनाया जाता है। पर इसकी नैतिक सीमा बिल्कुल साफ है: Logotherapy कभी टाली जा सकने वाली पीड़ा को सही नहीं ठहराती (पहले उसे काम करके दूर करना चाहिए) और न ही पीड़ित को दोष देती है।',
           layer1_whatIsIt:
             'Logotherapy’s most demanding and controversial frontier is **Meaning in Suffering**: cultivating **attitudinal values** and **tragic optimism** (`Frankl 2006; Paul T. P. Wong 2016, pp. 221–246`) to reframe unavoidable tragedy into resilience, dignity, and compassionate action. **Wong (`2016`)** integrates Frankl into **Meaning-Centered Counselling and Therapy (MCCT)**—a **person-centered, existential positive psychology** helping people in acute crisis (`grief, trauma, terminal illness`) balance realism about darkness with meaning reconstruction. Simultaneously, Unit 2 mandates strict **ethical limits** against **toxic positivity, spiritual bypassing, and victim-blaming**, while extending practice to **education, counselling, trauma/grief, existential anxiety (`Yalom 1980`), and workplace/organizational life (`Schulenberg 2021; Batthyány 2017`)**.',
           layer2_whyItMattersAndAnalogy:

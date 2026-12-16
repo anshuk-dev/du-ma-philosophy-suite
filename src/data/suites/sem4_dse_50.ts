@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'When someone steps on your foot on a crowded train by accident versus on purpose, why do you react so differently? Early Buddhism builds its entire moral philosophy around that simple insight: morality begins in intention (cetanā). Good and harmful actions leave real moral ripples (kamma), shaping both character and future suffering—yet ethical conduct (sīla) is never a joyless list of rules or harsh self-punishment; it is practical training for a kinder, clearer mind. Across four units, you read early Pāli discourses and monastic law, test whether Buddhist ethics fits modern Western labels like virtue ethics or utilitarianism, enjoy lively Jātaka moral tales, and apply Buddhist principles to modern dilemmas like euthanasia and eating meat.',
+    simpleOverviewHi:
+      'सोचिए, भीड़ भरी ट्रेन में अगर कोई गलती से आपके पैर पर पैर रख दे बनाम जानबूझकर दबा दे, तो आपका गुस्सा बिल्कुल अलग क्यों होता है? Early Buddhism अपनी पूरी moral philosophy इसी सीधी बात से शुरू करता है: अच्छाई या बुराई की शुरुआत आपकी **intention (`cetanā`)** से होती है। हमारे जानबूझकर किए गए काम (`kamma`) मन और चरित्र पर गहरे असर छोड़ते हैं, लेकिन **ethical conduct (`sīla`)** कोई बोझिल नियमों की लिस्ट या शरीर को सताने वाली सज़ा नहीं है — यह मन को साफ़, शांत और करुणामय बनाने की practical training है। इन चार units में आप सबसे पहले शुरुआती Pāli texts और monastic law पढ़ेंगे, फिर देखेंगे कि क्या Buddhist ethics को Western labels जैसे Virtue Ethics या Consequentialism में फिट किया जा सकता है, तीसरे unit में Jātaka की दिलचस्प कहानियों से नैतिक सीख समझेंगे, और आखिर में euthanasia तथा vegetarianism जैसे आधुनिक सवालों पर Buddhist नजरिया परखेंगे।',
     whatIsIt:
       '**Ethics in Buddhism (`DU DSE 50 / CBCS PHIL 312`, 4 Credits)** investigates how early Pāli Buddhism constructs a rigorous moral philosophy anchored in **intention (`cetanā`), moral causation (`kamma`), disciplined conduct (`sīla`), social reciprocity, and transformative compassion (`karuṇā` / `mettā`)**, and how those canonical commitments engage both modern metaethical classification (`virtue ethics, consequentialism, deontology`) and urgent contemporary bioethical and dietary controversies (`euthanasia` and `vegetarianism`).',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Explores early Buddhist moral foundations in the *Dīgha Nikāya* (`Walshe 1987`: Suttas 1, 2, 5, 8, 17, 22, 26, 27, 31) and monastic legal-ethical casuistry in the *Vinaya Piṭaka* (`Horner 1969`, Parts 1 & 2: *Pārājika* III and *Pācittiya* I, II, X, XI, XXIII, XXXIV).',
       simpleIntro:
         'Imagine two extreme mistakes people make about being ’good’: either going through empty outward rituals without changing your heart, or starving and torturing your body thinking pain buys holiness. In the Dīgha Nikāya (’Long Discourses’), the Buddha rejects both extremes—teaching moral training (sīla) as gentle, clear-eyed care for speech, livelihood, and social fairness, including how rulers should fight poverty rather than just punish crime, and how lay householders owe mutual care to parents, teachers, friends, and workers. Paired with the Vinaya Piṭaka’s monastic rules, you see how intention (cetanā) decides guilt—making Buddhist law surprisingly subtle and humane.',
+      simpleIntroHi:
+        'अच्छा इंसान बनने के नाम पर लोग अक्सर दो बड़ी गलतियाँ करते हैं: या तो दिल बदले बिना सिर्फ बाहरी rituals दोहराते हैं, या फिर शरीर को भूखा रखकर और सताकर सोचते हैं कि दर्द से पवित्रता मिलती है। *Dīgha Nikāya* में Buddha इन दोनों चरम रास्तों को नकारते हैं और **moral training (`sīla`)** को सीधी, समझदारी भरी देखभाल के रूप में दिखाते हैं — सही बोलना, सही कमाई करना, और ऐसा समाज बनाना जहाँ राजा सिर्फ सज़ा न दे बल्कि गरीबी मिटाकर अपराध की जड़ खत्म करे। इसमें घर-परिवार के आपसी रिश्तों (`Sigālovāda Sutta`) और *Vinaya Piṭaka* के नियमों को मिलाकर आप देखते हैं कि बौद्ध कानून में **intention (`cetanā`)** ही सबसे बड़ा पैमाना है कि किसी को दोषी माना जाए या नहीं।',
       readingGuides: [
         {
           citation: 'Walshe, M. (trans.) (1987) — The Long Discourses of the Buddha (Dīgha Nikāya)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Across these nine rich dialogues, the Buddha mocks empty animal sacrifices and extreme self-starvation, arguing instead that true nobility comes from clean conduct and kindness—not high birth. He even outlines fair government that prevents poverty and gives lay families a practical mutual-care guide (Sigālovāda Sutta).',
           deepInsight:
             'Reading DN 1, 2, 5, 8, 17, 22, 26, 27, and 31 together reveals how early Buddhism integrates sīla into the soteriological path while constructing a comprehensive social ethic—critiquing Brahmanical ritualism and caste-essentialism (DN 27) and grounding political legitimacy in welfare distribution (DN 26) and reciprocal household duties (DN 31).',
+          simpleTakeawayHi:
+            'इन नौ *Dīgha Nikāya* संवादों में Buddha जानवरों की बलि और शरीर को सताने वाली कठोर तपस्या का मज़ाक उड़ाते हुए साफ कहते हैं कि असली श्रेष्ठता जन्म या जाति से नहीं, बल्कि अच्छे आचरण और करुणा से आती है। वे यह भी बताते हैं कि एक न्यायपूर्ण सरकार को गरीबी दूर करके अपराध रोकना चाहिए और *Sigālovāda Sutta* में आम लोगों के लिए माता-पिता, गुरु, दोस्तों और कामगारों के प्रति आपसी कर्तव्यों का practical रास्ता दिखाते हैं।',
+          deepInsightHi:
+            '*DN 1, 2, 5, 8, 17, 22, 26, 27*, और *31* को साथ पढ़ने पर दिखता है कि शुरुआती Buddhism किस तरह **sīla** को सिर्फ व्यक्तिगत मुक्ति (**nibbāna**) की सीढ़ी नहीं बनाता, बल्कि एक पूरा **social ethic** खड़ा करता है। एक तरफ यह ब्राह्मणवादी ritualism और जन्म-आधारित जाति (`DN 27`) पर सीधा सवाल उठाता है, तो दूसरी तरफ राजा की वैधता को **welfare distribution (`DN 26`)** और घर-परिवार की आपसी ज़िम्मेदारियों (`DN 31`) से जोड़ता है।',
         },
         {
           citation: 'Horner, I. B. (trans.) (1969) — The Book of Discipline (Vinaya Piṭaka)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'The Buddha’s monastic rulebook reads like real courtroom case law: why does intentionally taking human life (Pārājika III) end monastic membership, whereas accidentally causing harm does not? Exploring rules on lying, gossip, and injury shows how heavily early Buddhist jurisprudence weighs state of mind and premeditation.',
           deepInsight:
             'Examining Pārājika III and selected Pācittiya offenses demonstrates how Vinaya casuistry operationalizes cetanā (volition) as the decisive criterion of moral culpability—distinguishing deliberate intention, negligence, and accident while regulating monastic truthfulness, non-harm, and communal harmony.',
+          simpleTakeawayHi:
+            '*Vinaya Piṭaka* के भिक्षु-नियम पढ़ते हुए ऐसा लगता है जैसे आप किसी असली अदालत की case law पढ़ रहे हों: जैसे जानबूझकर किसी इंसान की जान लेना (*Pārājika III*) संघ से हमेशा के लिए बाहर कर देता है, लेकिन अनजाने में हुई दुर्घटना पर ऐसा नहीं होता। झूठ, चुगली और नुकसान से जुड़े नियमों को देखकर साफ समझ आता है कि शुरुआती Buddhist jurisprudence व्यक्ति की मानसिक स्थिति और इरादे को कितना बड़ा वजन देती है।',
+          deepInsightHi:
+            '*Pārājika III* और चुने हुए *Pācittiya* अपराधों का विश्लेषण दिखाता है कि *Vinaya* की केस-आधारित न्याय प्रणाली **cetanā (volition)** को नैतिक और कानूनी दोष तय करने की मुख्य कसौटी बनाती है। यह जानबूझकर किए गए अपराध, लापरवाही और शुद्ध दुर्घटना (`anāpatti`) के बीच बारीक फर्क करती है, ताकि भिक्षु संघ में सच, non-harm और आपसी तालमेल बना रहे।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Sīla, Soteriology & Critique of Ritual and Extreme Asceticism (`DN 1, 2, 5, 8, 22`)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'शुरुआती *Dīgha Nikāya* (`Walshe 1987`) में **sīla** (नैतिक आचरण) कोई फालतू नियम या दिखावटी रस्म नहीं, बल्कि पूरे Buddhist रास्ते की नींव है जो हमें **paññā (wisdom)** और **nibbāna** तक ले जाती है। इसे ऐसे समझिए जैसे किसी microscope से बारीक चीज़ देखने से पहले उसके tripod को स्थिर करना पड़ता है — अगर मन झूठ, लालच और क्रोध से हिल रहा हो तो meditation (`samādhi`) में सच साफ नहीं दिख सकता।',
+          simpleDeepHi:
+            'पाँचों मुख्य *Dīgha Nikāya* सूत्तों (`DN 1, 2, 5, 8, 22`) में **sīla** एक क्रमिक ढांचे में काम करता है: *DN 1* और *2* में छोटे, मध्यम और बड़े नैतिक संयम (*Cūḷa-, Majjhima-, Mahā-sīla*) हैं, *DN 5* में हिंसक Vedic बलि की जगह बिना खून-खराबे के दान और नैतिक जीवन को असली यज्ञ बताया गया है, *DN 8* में बाहरी शरीर-कष्ट के बजाय मन की शुद्धि को ऊँचा रखा गया है, और *DN 22* में **Eightfold Path** की नैतिकता को mindfulness से जोड़ा गया है।',
           layer1_whatIsIt:
             'In the early *Dīgha Nikāya* (`Walshe 1987`), **sīla** (moral virtue/disciplined conduct) is not an optional add-on or external ritual code, but the indispensable ethical bedrock of the entire Buddhist path toward wisdom (**paññā**) and liberation (**nibbāna**), explicitly displacing both violent Vedic blood sacrifices (`DN 5`) and extreme bodily self-mortification (`DN 8`).',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Political, Anti-Caste & Lay Household Ethics (`DN 17, 26, 27, 31`)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अक्सर लोग सोचते हैं कि शुरुआती Buddhism सिर्फ जंगल में रहने वाले भिक्षुओं की बात करता था, लेकिन `DN 17, 26, 27, 31` आम समाज, राजनीति और घर-गृहस्थी के लिए एक पूरा नैतिक मॉडल देते हैं। मान लीजिए किसी शहर में चोरी बढ़ रही है — कम समझ वाला राजा सिर्फ बड़ी जेलें बनाएगा, जबकि समझदार शासक पूछेगा कि लोग भूख और गरीबी की वजह से चोरी करने पर मजबूर क्यों हुए (`DN 26`)।',
+          simpleDeepHi:
+            'ये चार सूत्त मिलकर शुरुआती बौद्ध **socio-ethical architecture** बनाते हैं: *DN 17* में आदर्श **cakkavatti** राजा बिना डंडे या हथियार (`adaṇḍena asatthena`) धर्म से राज करता है, *DN 26* में अपराध की जड़ राज्य द्वारा गरीबों को संसाधन न देने में दिखाई गई है, *DN 27* (*Aggañña Sutta*) राजा के चुनाव (*Mahāsammata*) और जन्म के बजाय कर्म से श्रेष्ठता की बात करता है, और *DN 31* (*Sigālovāda*) में छह दिशाओं के रूप में आम गृहस्थों के आपसी कर्तव्य तय हैं।',
           layer1_whatIsIt:
             'Contrary to the stereotype that early Buddhism cared only for forest monks, the *Dīgha Nikāya* (`DN 17, 26, 27, 31`) articulates a comprehensive **social, political, and lay household ethic**: kingship is legitimated by moral righteousness and poverty alleviation, caste status is redefined by ethical conduct rather than birth, and laypeople sustain harmonious society through the reciprocal duties of the **Six Directions (`cha disā`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Vinaya Jurisprudence: Pārājika III, Pācittiya Rules & Intention (`Cetanā`)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '*Vinaya Piṭaka* (`Horner 1969`) में नैतिकता आम कहावतों से आगे बढ़कर असली **case-law jurisprudence (`Pātimokkha` + `Suttavibhaṅga`)** बन जाती है, जहाँ हर नियम किसी असली घटना (`vatthu`) से निकलता है। जैसे अगर किसी भिक्षु के हाथ से अनजाने में ईंट गिरने से किसी की मौत हो जाए, तो कानून देखता है कि क्या उसके मन में मारने की **intention (`cetanā`)** थी या नहीं।',
+          simpleDeepHi:
+            '**Horner (1969, Parts 1 & 2)** में हर अपराध की बारीक शर्तें तय हैं: **Pārājika III** में सिर्फ जानबूझकर (`sañcicca`) इंसान की जान लेना, हथियार देना या मरने की तारीफ करके आत्महत्या के लिए उकसाना ही स्थायी निष्कासन लाता है। इसी तरह **Pācittiya** नियम (`I–II` झूठ और अपमान, `X–XI` ज़मीन खोदना और पौधों को नुकसान, `XXIII` और `XXXIV` भिक्षुणियों को उपदेश और भिक्षा लेने की मर्यादा) इरादे, लापरवाही और **non-offense (`anāpatti`)** अपवादों को स्पष्ट अलग करते हैं।',
           layer1_whatIsIt:
             'In the *Vinaya Piṭaka* (`Horner 1969`, Parts 1 & 2), monastic ethics shifts from broad moral ideals to **concrete case-law jurisprudence (`Pātimokkha` + `Suttavibhaṅga`)**, where every rule arises from a concrete misstep (`vatthu`), defines exact mental and physical conditions of culpability—centered on **intention (`cetanā`)**—and enumerates explicit **non-offense clauses (`anāpatti`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -225,6 +249,8 @@ const suite: CourseStudySuite = {
         'Examines the origins, sociology, and philosophical status of early Buddhist *kamma* as moral determinism (`Verma 1963`, *Philosophy East and West* XIII.1, pp. 25–47) alongside the contemporary metaethical classification debate (`Gowans 2015`, *Buddhist Moral Philosophy*, Ch. 6).',
       simpleIntro:
         'We throw around the word ’karma’ lightly today—’oh, that’s just bad karma!’—yet early Buddhism meant something remarkably serious and personal: your deliberate choices shape your mind and destiny far more than stars, luck, or inherited caste. Does that mean Buddhism treats karma like an iron trap with zero freedom, or an empowering call to change today’s intentions? In this unit, V. P. Verma examines the historical and social power of early Buddhist moral causation, while Christopher Gowans tests how Buddhist ethics compares with famous Western moral frameworks—asking whether it acts like virtue ethics, consequentialism, or rule-based duty.',
+      simpleIntroHi:
+        'आजकल लोग बड़ी आसानी से कह देते हैं — ’अरे, ये तो बस उसका bad karma है!’ — लेकिन शुरुआती Buddhism में **kamma** का मतलब कहीं ज़्यादा गंभीर और व्यक्तिगत था: सितारों, किस्मत या जन्म की जाति से ज़्यादा आपकी आज की जानबूझकर की गई सोच और काम आपका भविष्य बनाते हैं। मगर यहाँ एक बड़ा सवाल उठता है: क्या **kamma** का मतलब यह है कि सब कुछ पहले से तय है और इंसान के हाथ में कोई आज़ादी नहीं, या यह हमें आज बेहतर चुनाव करने की ताकत देता है? इस unit में V. P. Verma शुरुआती बौद्ध **moral determinism** के सामाजिक और ऐतिहासिक पहलू परखते हैं, और Christopher Gowans जांचते हैं कि Buddhist ethics पश्चिमी moral theories — जैसे Virtue Ethics, Consequentialism या Deontology — से कहाँ मिलती और कहाँ अलग होती है।',
       readingGuides: [
         {
           citation: 'Verma, V. P. (1963) — Early Buddhist Philosophy of Moral Determinism',
@@ -232,6 +258,10 @@ const suite: CourseStudySuite = {
             'V. P. Verma traces how early Buddhism turned older ideas of ritual sacrifice into a deeply moral law: every intentional deed carries weight, regardless of your social rank. Yet he also asks tough questions—can strict karmic thinking accidentally excuse social inequality, or does it empower ordinary people to rewrite their futures?',
           deepInsight:
             'Verma analyzes the ethicization of kamma from Brāhmaṇa ritualism to volitional psychology, framing it as a non-fatalistic ’moral determinism’ balanced by present agency. Crucially, he highlights sociological tensions—how kamma legitimized egalitarian moral merit against caste while sometimes softening structural critique of worldly hierarchy.',
+          simpleTakeawayHi:
+            'V. P. Verma दिखाते हैं कि शुरुआती Buddhism ने पुरानी बलि और रस्मों वाली सोच को बदलकर एक ऐसा नैतिक नियम बनाया जहाँ आपकी सामाजिक जाति नहीं, बल्कि हर जानबूझकर किया गया कर्म मायने रखता है। साथ ही वे एक तीखा सवाल भी उठाते हैं: क्या सख्त **kamma** की सोच अनजाने में समाज की गरीबी या गैर-बराबरी को पिछले जन्म का फल मानकर जायज़ ठहराने का खतरा पैदा करती है, या फिर आम लोगों को अपना भविष्य खुद बदलने की ताकत देती है?',
+          deepInsightHi:
+            'Verma बताते हैं कि Buddhism ने कर्म को ब्राह्मणवादी कर्मकांड से निकालकर **volitional psychology (`cetanā → vipāka`)** बनाया, जिसे वे एक गैर-नियतिवादी **moral determinism** कहते हैं जहाँ वर्तमान के चुनाव की आज़ादी बनी रहती है। वे इसका दोहरा सामाजिक तनाव भी उजागर करते हैं: एक ओर इसने जन्म-आधारित जाति के खिलाफ समान नैतिक योग्यता को मज़बूत किया, तो दूसरी ओर सांसारिक ऊँच-नीच के खिलाफ संरचनात्मक विद्रोह को कभी-कभी नरम भी किया।',
         },
         {
           citation: 'Gowans, C. W. (2015) — Buddhist Moral Philosophy (Ch. 6, Part I)',
@@ -239,6 +269,10 @@ const suite: CourseStudySuite = {
             'Western philosophers love sorting moral theories into three boxes: doing your duty (deontology), chasing the best results (consequentialism), or building good character (virtue ethics). Gowans tests Buddhism against all three boxes—showing where it looks strikingly like Aristotle’s virtue ethics and where it also cares deeply about outcomes and precepts.',
           deepInsight:
             'In the first half of Chapter 6, Gowans evaluates contemporary metaethical classifications of Buddhist ethics, comparing Damien Keown’s Aristotelian virtue-ethics reading with consequentialist and deontological interpretations of the Five Precepts and bodhisattva compassion.',
+          simpleTakeawayHi:
+            'पश्चिमी दार्शनिक नैतिक सिद्धांतों को तीन खानों में बांटते हैं: नियम-कर्तव्य निभाना (**Deontology**), बेहतर नतीजे लाना (**Consequentialism**), या अच्छा चरित्र बनाना (**Virtue Ethics**)। Gowans Buddhist नैतिकता को इन तीनों खानों में रखकर परखते हैं और दिखाते हैं कि यह कई जगह Aristotle के **Virtue Ethics** जैसी लगती है, मगर साथ ही दुख कम करने और Five Precepts जैसे नियमों को भी गंभीरता से लेती है।',
+          deepInsightHi:
+            'Chapter 6 के पहले हिस्से में Gowans आधुनिक विद्वानों की **metaethical classifications** की तुलना करते हैं — खासकर Damien Keown की Aristotelian **Virtue Ethics** व्याख्या बनाम Five Precepts और Bodhisattva करुणा की **Consequentialist** और **Deontological** व्याख्याओं के बीच के तनाव को समझाते हैं।',
         },
         {
           citation: 'Gowans, C. W. (2015) — Buddhist Moral Philosophy (Ch. 6, cont.)',
@@ -246,6 +280,10 @@ const suite: CourseStudySuite = {
             'Why does Buddhism resist fitting neatly into any single Western label? Gowans concludes that Buddhist morality is best understood on its own terms—as a therapeutic, medical path aimed directly at uprooting greed, hatred, and delusion so both you and other beings suffer less.',
           deepInsight:
             'Completing Chapter 6, Gowans argues against forcing Buddhist moral philosophy into rigid Western taxonomies, showing how its unified focus on overcoming dukkha (suffering) and cultivating wholesome mental states (kuśala) integrates character formation, compassionate consequence, and non-negotiable moral constraints.',
+          simpleTakeawayHi:
+            'आखिर Buddhist ethics किसी एक पश्चिमी खांचे में पूरी तरह फिट क्यों नहीं होती? Gowans नतीजा निकालते हैं कि इसे इसकी अपनी शर्तों पर समझना बेहतर है — एक ऐसे इलाज या **therapeutic path** के रूप में, जिसका सीधा मकसद लोभ, द्वेष और मोह को जड़ से मिटाकर अपने और सभी जीवों के **dukkha** को कम करना है।',
+          deepInsightHi:
+            'Chapter 6 को पूरा करते हुए Gowans तर्क देते हैं कि Buddhist moral philosophy को कठोर पश्चिमी वर्गीकरण में बांधना ठीक नहीं, क्योंकि इसमें **dukkha** मिटाने और **kuśala (wholesome mental states)** बढ़ाने का लक्ष्य चरित्र निर्माण, करुणामय परिणाम और अटल नैतिक सीमाओं — तीनों को एक साथ जोड़ देता है।',
         },
       ],
       concepts: [
@@ -253,6 +291,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Kamma as Ethicized Moral Determinism & Volition (`Verma 1963`)',
           tier: 'Basic',
+          simpleBasicsHi:
+            '**V. P. Verma (1963)** बताते हैं कि शुरुआती Buddhism ने **moral determinism (`kamma-vāda`)** का एक क्रांतिकारी सिद्धांत दिया: इंसान की किस्मत न अंधे भाग्य से चलती है और न ही किसी पुरोहित की रस्मों से, बल्कि उसके अपने इरादे वाले कामों के नैतिक नतीजे से। उस समय की दो मशहूर सोच — पहली, ’सब कुछ देवताओं या यज्ञ से तय होता है’ (Vedic) और दूसरी, ’सब पहले से पक्का है, मेहनत बेकार है’ (Ājīvika fatalism) — दोनों को Buddha ने साफ खारिज कर दिया।',
+          simpleDeepHi:
+            '**Verma (1963, pp. 25–47)** के अनुसार Buddhism ने कर्म को तीन तरीकों से अलग किया: पहला, उसने **यज्ञ (`yajña`)** की यांत्रिक शुद्धता के बजाय **ethicization** किया यानी **cetanā** को केंद्र में रखा; दूसरा, उसने *pubbekatahetuvāda* (सब कुछ पिछले जन्म के कारण ही है) की निष्क्रिय सोच को नकारा; और तीसरा, **niyativāda (fatalism)** के विपरीत वर्तमान पुरुषार्थ और चरित्र बदलने की आज़ादी बचाए रखी।',
           layer1_whatIsIt:
             'In his landmark study (*“The Origins and Sociology of the Early Buddhist Philosophy of Moral Determinism”*, 1963), **V. P. Verma** argues that early Buddhism forged a revolutionary doctrine of **moral determinism (`kamma-vāda`)**: human destiny is governed neither by blind cosmic fate nor by mechanical Vedic sacrificial rituals, but by the **inexorable moral law of intentional action (`cetanā`) and its ripening fruit (`vipāka`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -270,6 +312,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Sociological Dimensions & Ideological Tensions of Kamma (`Verma 1963`)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'सिद्धांत से आगे बढ़कर **Verma (1963)** *kamma* का सामाजिक असर जांचते हैं। जैसे समाज में meritocracy के दो चेहरे होते हैं: एक तरफ यह कहना कि ’ऊँची जाति से कुछ नहीं होता, सिर्फ आपका चरित्र मायने रखता है’ दबे हुए लोगों को आज़ादी देता है; लेकिन दूसरी तरफ अगर लोग मान लें कि ’जो गरीब या परेशान है वह अपने पिछले कर्म भुगत रहा है’, तो अन्याय के खिलाफ सवाल पूछना कमज़ोर पड़ सकता है।',
+          simpleDeepHi:
+            '**Verma (1963)** का दो-तरफा **sociological analysis** दिखाता है कि जन्म-आधारित *varṇa-vyavasthā* के खिलाफ Buddhism ने नैतिक योग्यता को सबके लिए बराबर खोला (*DN 27*, *Vāseṭṭha Sutta*)। मगर साथ ही, जब समाज की मौजूदा गैर-बराबरी को पिछले जन्म के **kamma-vipāka** से जोड़ा गया, तो जब तक उसमें सक्रिय **karuṇā** न जुड़े, तब तक यह विचार अनजाने में मौजूदा सामाजिक ढांचे को सही ठहराने का जोखिम भी रखता था।',
           layer1_whatIsIt:
             'Beyond abstract metaphysics, **V. P. Verma (1963)** conducts a **sociological interrogation** of early Buddhist *kamma*, showing how the doctrine simultaneously functioned as a **radical anti-caste equalizer** empowering individual moral agency and, paradoxically, risked **legitimating social inequality** by explaining present status through past-life merit.',
           layer2_whyItMattersAndAnalogy:
@@ -287,6 +333,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Classifying Buddhist Ethics: Virtue Ethics, Consequentialism or Deontology? (`Gowans 2015, Ch. 6`)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Chapter 6 में **Christopher W. Gowans (2015)** पूछते हैं कि Buddhist ethics को पश्चिमी खांचों — **Virtue Ethics**, **Consequentialism**, या **Deontology** — में कैसे रखा जाए। इसे समझना ऐसा है जैसे कोई कमल के फूल को सिर्फ ’कैक्टस’ या ’बरगद’ के खाने में फिट करने की कोशिश करे: इसमें नियमों की सख्ती Deontology जैसी है, दुख घटाने की चिंता Consequentialism जैसी है, और मन को सुधारने पर ज़ोर Virtue Ethics जैसा है।',
+          simpleDeepHi:
+            '**Gowans (2015, Ch. 6)** तीन प्रमुख विद्वानों की बहस दिखाते हैं: Charles Goodman की **welfare/character consequentialism** जो सब जीवों के दुख कम करने को मुख्य मानती है; Damien Keown की Aristotelian **Virtue Ethics** जहाँ **nibbāna** में मन के गुण खुद-ब-खुद साध्य हैं; और **Deontology** जो Five Precepts की स्पष्ट मर्यादाओं पर ज़ोर देती है — और अंततः Gowans इन्हें एक अनूठे **therapeutic path** के रूप में देखते हैं।',
           layer1_whatIsIt:
             'In Chapter 6 of *Buddhist Moral Philosophy: An Introduction* (`2015`), **Christopher W. Gowans** evaluates the major contemporary scholarly debate over how to **classify Buddhist ethics** within Western normative categories: is Buddhism best understood as **Virtue Ethics**, **Consequentialism**, **Deontology**, or a sui generis hybrid that resists neat reduction?',
           layer2_whyItMattersAndAnalogy:
@@ -395,6 +445,8 @@ const suite: CourseStudySuite = {
         'Studies narrative ethics and the multi-life moral career of the Bodhisatta across nine canonical *Jātaka* stories (`Cowell 1990`: Stories 18, 50, 62, 75, 91, 196, 278, 316, 342) and **Naomi Appleton’s (2010)** analysis in *Jātaka Stories in Theravāda Buddhism* (Chapter 2).',
       simpleIntro:
         'Long before textbooks on ethics existed, people learned right from wrong by listening to unforgettable stories—like a clever monkey saving its troop, or a gentle hare leaping into a fire to feed a hungry traveler. The Jātakas are hundreds of lively tales of the Buddha’s past lives as animals, kings, and merchants. At first glance they look like charming fables, yet Naomi Appleton shows something deeper: they trace how a future Buddha (Bodhisatta) slowly practices extraordinary perfections (pāramīs) like generosity and patience across lifetimes—raising a thorny puzzle about ordinary everyday kindness versus heroic, superhuman self-sacrifice.',
+      simpleIntroHi:
+        'नैतिकता की किताबें लिखे जाने से बहुत पहले, लोग यादगार कहानियों के ज़रिए सही-गलत सीखते थे — जैसे एक समझदार बंदर का अपने झुंड को बचाना, या एक दयालु खरगोश का भूखे मुसाफिर को खाना देने के लिए आग में कूद जाना। **Jātakas** Buddha के पिछले जन्मों की सैकड़ों जीवंत कहानियाँ हैं जिनमें वे कभी जानवर, कभी राजा और कभी व्यापारी बने। पहली नज़र में ये बच्चों की नीतिकथाएं लगती हैं, लेकिन Naomi Appleton दिखाती हैं कि इनका असली मकसद एक **Bodhisatta** के कई जन्मों तक **pāramīs (perfections)** — जैसे दान और धैर्य — को निखारने की लंबी यात्रा दिखाना है, जिससे आम इंसान की रोज़मर्रा की भलाई और इस असाधारण त्याग के बीच एक दिलचस्प फर्क खड़ा होता है।',
       readingGuides: [
         {
           citation: 'Cowell, E. B. (ed.) (1990) — The Jātaka Stories (Selected Tales)',
@@ -402,6 +454,10 @@ const suite: CourseStudySuite = {
             'Through nine vivid tales—featuring grateful animals, foolish greed, calm courage under torture, and the famous Hare offering itself to feed a beggar—these stories teach practical wisdom far better than dry lectures, showing how steady kindness and honesty outlast cunning and pride.',
           deepInsight:
             'Reading stories 18, 50, 62, 75, 91, 196, 278, 342, and 316 demonstrates how narrative ethics conveys kamma, compassion, non-retaliation (khanti), and sacrificial generosity (dāna-pāramī), blending folktale motifs with Buddhist pedagogical frames (paccuppannavatthu and samodhāna).',
+          simpleTakeawayHi:
+            'इन नौ मशहूर **Jātaka** कहानियों में — जहाँ कभी कृतज्ञ जानवर, कभी लालची जुआरी, कभी यातना सहते हुए शांत रहने वाले साधु, और कभी भूखे याचक के लिए खुद को अर्पित करने वाला खरगोश दिखते हैं — सूखे उपदेशों के बजाय कहानी के ज़रिए सिखाया गया है कि स्थिर दया, सच और ईमानदारी हमेशा चालाकी और घमंड पर भारी पड़ती हैं।',
+          deepInsightHi:
+            'कहानी `18, 50, 62, 75, 91, 196, 278, 342`, और `316` दिखाती हैं कि **narrative ethics** किस तरह *kamma*, करुणा, अक्रोध (**khanti**), और त्यागपूर्ण दान (**dāna-pāramī**) को लोककथाओं के सांचे में ढालकर पेश करती है — और बौद्ध परंपरा के पांच-चरणीय फ्रेम (**paccuppannavatthu** से **samodhāna**) में पिरोती है।',
         },
         {
           citation: 'Appleton, N. (2010) — Jātaka Stories in Theravāda Buddhism (Ch. 2)',
@@ -409,6 +465,10 @@ const suite: CourseStudySuite = {
             'Are the Jātakas just simple moral fables for kids—’be nice or bad luck follows’? Naomi Appleton says no: their real point is showing the long, tough training path of a Bodhisatta perfecting virtues over countless lives, which inspires ordinary readers without expecting everyone to copy extreme sacrifices right away.',
           deepInsight:
             'Appleton distinguishes mundane karmic morality (ordinary kamma ethics) from the supererogatory Bodhisatta trajectory oriented toward pāramī perfection. She shows how Theravāda compilers used Jātaka framing narratives to bridge everyday lay virtue with admiration for the Buddha’s extraordinary cosmic preparation.',
+          simpleTakeawayHi:
+            'क्या Jātaka सिर्फ बच्चों जैसी सीधी कहानियाँ हैं कि ’अच्छे बनो वरना बुरा फल मिलेगा’? Naomi Appleton कहती हैं नहीं: इनका बड़ा उद्देश्य यह दिखाना है कि एक **Bodhisatta** अनगिनत जन्मों में कैसे कठिन प्रशिक्षण से अपने गुणों को निखारता है — जो आम पाठकों को प्रेरित तो करता है, लेकिन उनसे तुरंत ऐसे चरम बलिदान की उम्मीद नहीं करता।',
+          deepInsightHi:
+            'Appleton साधारण **kamma ethics** (रोज़मर्रा की नैतिक सीख) और **supererogatory Bodhisatta trajectory** (जो **pāramī** की पराकाष्ठा की ओर बढ़ती है) के बीच स्पष्ट लकीर खींचती हैं। वे बताती हैं कि Theravāda संकलकों ने Jātaka के फ्रेम का उपयोग करके आम गृहस्थ के सदाचार को Buddha की असाधारण पूर्व-तैयारी के प्रति श्रद्धा से जोड़ा।',
         },
       ],
       concepts: [
@@ -416,6 +476,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Narrative Ethics & Moral Pedagogy in the Nine Prescribed Jātakas (`Cowell 1990`)',
           tier: 'Basic',
+          simpleBasicsHi:
+            '**Jātakas (`Cowell 1990`)** 547 पूर्व-जन्म कहानियाँ हैं जो *kamma* और *sīla* के सूखे नियमों को रोमांचक नैतिक नाटक बना देती हैं। जैसे किसी गांव वाले से सिर्फ यह कहना कि ’बलि देना पहला नियम तोड़ना है’ असरदार नहीं होता, लेकिन **Matakabhatta Jātaka (`18`)** में जब बलि का बकरा हंसकर बताता है कि एक पुरानी बलि के कारण वह खुद 500 बार कट चुका है, तो बात सीधे दिल में उतर जाती है।',
+          simpleDeepHi:
+            'निर्धारित नौ Jātakas के नैतिक केंद्र को ऐसे समझें: `18` (*Matakabhatta*) और `50` (*Dummedha*) पशु-बलि का विरोध और अहिंसक उपाय दिखाते हैं; `62` (*Aṇḍabhūta*) और `91` (*Litta*) धोखे और लालच (ज़हरीले पासे) की नाकामी दिखाते हैं; `75` (*Maccha*) सच के संकल्प (*saccakiriyā*) से बारिश लाता है; `196` (*Valāhassa*) और `342` (*Vānara*) समझदारी से संकट से बचाते हैं; `278` (*Mahisa*) धैर्य (**khanti**) सिखाता है और `316` (*Sasa*) खरगोश का चरम **dāna-pāramī** दिखाता है।',
           layer1_whatIsIt:
             'The **Jātakas** (`Cowell 1990`) are 547 birth-stories recounting the **past lives of Gotama Buddha as a Bodhisatta** (human, god, or animal), transforming abstract *kamma* and *sīla* rules into vivid moral dramas attacking animal sacrifice (`18, 50`), deceit and greed (`91, 196`), anger (`278`), and selfishness (`316`) while celebrating truthfulness (`75`), vigilance (`196`), and wisdom (`342`).',
           layer2_whyItMattersAndAnalogy:
@@ -433,6 +497,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Appleton (2010, Ch. 2): Narrating the Bodhisatta Path & Pāramīs',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**Naomi Appleton (2010, Ch. 2)** कहती हैं कि अगर आप खरगोश (`316`) या भैंसे (`278`) की कहानी को अलग-थलग पढ़ेंगे तो वे सिर्फ प्यारी लोककथा लगेंगी, लेकिन असल में पूरा *Jātakaṭṭhavaṇṇanā* संग्रह **Bodhisatta** के कई जन्मों में **ten perfections (`pāramī`)** साधकर बुद्ध बनने की एक जुड़ी हुई जीवनी है।',
+          simpleDeepHi:
+            '**Appleton (2010, Ch. 2)** के अनुसार हर गद्य Jātaka पाँच-चरणीय ढांचे से वर्तमान और अतीत को जोड़ता है: *(a) Paccuppannavatthu* (Buddha के समय की वर्तमान घटना), *(b) Atītavatthu* (पूर्व-जन्म की कहानी), *(c) Gāthā* (मूल कविता वाली गाथाएं), *(d) Veyyākaraṇa* (शब्दों का मतलब समझाना), और *(e) Samodhāna* (पात्रों की पहचान कि अतीत का नायक ही आज का Buddha है)।',
           layer1_whatIsIt:
             'In Chapter 2 of *Jātaka Stories in Theravāda Buddhism* (`2010`), **Naomi Appleton** demonstrates that the *Jātakaṭṭhavaṇṇanā* is not merely a collection of disjointed moral fables (`“karma tales”`), nor purely folklore, but a unified **biographical narrative of the Bodhisatta’s multi-life quest for Buddhahood** through the cultivation of the **ten perfections (`pāramīs`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -450,6 +518,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Ordinary Kamma Ethics vs. Supererogatory Bodhisatta Perfection',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Cowell की कहानियों को **Appleton (2010)** के साथ रखने पर एक बड़ा नैतिक फर्क साफ दिखता है — जैसे सड़क पर लाल बत्ती का पालन करना हर किसी के लिए ज़रूरी नियम है, जबकि जलती इमारत में कूदकर जान बचाना किसी हीरो का असाधारण काम है। वैसे ही बलि न देना (`50`) या बेईमानी न करना (`91`) सबके लिए आम नियम हैं, लेकिन *Sasa Jātaka (`316`)* में आग में कूदना आम लोगों के लिए अनिवार्य नियम नहीं है।',
+          simpleDeepHi:
+            'Unit 3 नैतिकता के दो स्तर अलग करता है: पहला स्तर **baseline sīla and kamma lessons** (`18, 50, 91, 196`) का है जिन्हें सीधे अपने जीवन में अपनाना है; दूसरा स्तर **supererogatory Bodhisatta heroism** (`316 Sasa`) का है जो **dāna-pāramī** के आदर्श से हमें उदार बनने की प्रेरणा देता है, न कि आत्म-हानि को हर किसी का कर्तव्य बनाता है।',
           layer1_whatIsIt:
             'Comparing Cowell’s prescribed stories with **Appleton (2010, Ch. 2)** exposes a fascinating ethical tension inside the *Jātakas*: stories teaching **ordinary baseline morality** (`anti-sacrifice, honesty, avoiding greed` in *18, 50, 91*) stand beside stories of **supererogatory *Bodhisatta* heroism** (`316 Sasa`), forcing interpreters to distinguish **acts to imitate literally** from **perfections to revere**.',
           layer2_whyItMattersAndAnalogy:
@@ -558,6 +630,8 @@ const suite: CourseStudySuite = {
         'Applies canonical Pāli and commentarial Buddhist ethics to modern bioethics and animal ethics via **Damien Keown (1999)** on **euthanasia** (*“Attitudes to Euthanasia in the Vinaya and Commentary”*, *JBE* 6, 260–270) and **James J. Stewart (2010)** on **vegetarianism and diet** (*“The Question of Vegetarianism and Diet in Pāli Buddhism”*, *JBE* 17, 101–140).',
       simpleIntro:
         'Ancient texts can feel distant until real modern dilemmas land on the table: if someone is dying in unbearable pain and begs a doctor to end their life, what would early Buddhist ethics say? And if Buddhism teaches kindness to all creatures, why didn’t the Buddha forbid monks from eating meat altogether? In this final unit, contemporary scholars apply Pāli texts to two fierce modern debates. Damien Keown examines euthanasia—separating compassionate motive from deliberate killing—while James J. Stewart untangles the surprising rules on vegetarianism and meat-eating in the early Pāli canon.',
+      simpleIntroHi:
+        'पुराने धार्मिक ग्रंथ तब तक दूर के लगते हैं जब तक वे आज की असली उलझनों से न टकराएं: अगर कोई लाइलाज बीमारी के असहनीय दर्द में डॉक्टर से अपनी ज़िंदगी खत्म करने की भीख मांगे, तो शुरुआती बौद्ध नैतिकता क्या कहेगी? और अगर Buddhism हर जीव से प्रेम सिखाता है, तो Buddha ने भिक्षुओं के लिए मांस खाना पूरी तरह बंद क्यों नहीं किया? इस आखिरी unit में दो आधुनिक विद्वान Pāli texts को इन्हीं तीखे सवालों पर लागू करते हैं — Damien Keown **euthanasia** में दयालु भावना और जान लेने के इरादे का फर्क समझाते हैं, जबकि James J. Stewart **vegetarianism** और *tikoti-parisuddha* नियम की गुत्थी सुलझाते हैं।',
       readingGuides: [
         {
           citation: 'Keown, D. (1999) — Attitudes to Euthanasia in the Vinaya',
@@ -565,6 +639,10 @@ const suite: CourseStudySuite = {
             'Suppose a monk urges a suffering patient to welcome death out of pity. Damien Keown shows that under Vinaya law (Pārājika III), even a compassionate motive does not excuse intentionally causing or encouraging death—yet Buddhism fully supports stopping useless, painful medical machines and offering gentle care while letting death arrive naturally.',
           deepInsight:
             'Analyzing Vinaya commentaries on Pārājika III, Keown distinguishes compassionate motive from lethal intention (cetanā to kill), arguing that early Buddhist ethics treats life as a basic good incompatible with active euthanasia or assisted suicide, while ethically permitting withdrawal of futile life-support (’letting die’) alongside palliative care.',
+          simpleTakeawayHi:
+            'मान लीजिए कोई भिक्षु बहुत दर्द से तड़प रहे बीमार साथी पर तरस खाकर कहे कि ’मर जाना ही बेहतर है’। Damien Keown दिखाते हैं कि *Vinaya* नियम (*Pārājika III*) के तहत दयालु मकसद होने पर भी जानबूझकर किसी की मौत कराना या मौत की तारीफ करना बिल्कुल मना है — हालांकि बिना काम की दर्दनाक मशीनें हटाकर और दर्द कम करके प्राकृतिक मृत्यु को स्वीकार करना पूरी तरह सही माना गया है।',
+          deepInsightHi:
+            '*Pārājika III* और उसकी टीका *Samantapāsādikā* का विश्लेषण करके Keown **compassionate motive** और **lethal intention (`vadhaka-cetanā`)** में फर्क करते हैं। उनके अनुसार शुरुआती Buddhism जीवन को एक बुनियादी अच्छाई मानता है जो **active euthanasia** या assisted suicide को नकारता है, जबकि बेकार life-support हटाने (’letting die’) और **palliative care** की नैतिक अनुमति देता है।',
         },
         {
           citation: 'Stewart, J. J. (2010) — Vegetarianism and Diet in Pāli Buddhism',
@@ -572,6 +650,10 @@ const suite: CourseStudySuite = {
             'Many people assume all Buddhists must be vegetarian, yet early Pāli monks could eat meat if it met three rules: they did not see, hear, or suspect the animal was killed specially for them! Stewart traces this puzzle—including why the Buddha turned down his rival Devadatta’s demand for strict monastic vegetarianism.',
           deepInsight:
             'Stewart examines the tikoti-parisuddha (’threefold pure’) meat rule alongside the ’Devadatta paradox,’ showing how early Pāli texts balanced ahiṃsā (non-harm) against mendicant dependence on lay alms and anti-ascetic moderation—while tracing tension between canonical permissions and contemporary Buddhist vegetarian arguments.',
+          simpleTakeawayHi:
+            'बहुत से लोग मानते हैं कि हर बौद्ध शाकाहारी होता है, लेकिन शुरुआती Pāli ग्रंथों में भिक्षु तब मांस खा सकते थे जब तीन शर्तें पूरी हों (*tikoti-parisuddha*): उन्होंने जानवर को अपने लिए कटते न देखा हो, न सुना हो और न ही ऐसा शक हो! Stewart इस पहेली की पड़ताल करते हैं कि Buddha ने अपने प्रतिद्वंद्वी Devadatta की सख्त शाकाहार वाली मांग क्यों ठुकरा दी और आज के बाजार दौर में बौद्ध नैतिकता शाकाहार की तरफ कैसे झुकती है।',
+          deepInsightHi:
+            'Stewart **tikoti-parisuddha** नियम और ’Devadatta paradox’ के जरिए दिखाते हैं कि शुरुआती संघ ने **ahiṃsā** और भिक्षुओं के आम दान पर निर्भर रहने तथा अति-तपस्या से बचने के बीच कैसे संतुलन बनाया — और साथ ही दिखाते हैं कि आज के कमर्शियल मीट बाज़ार में करुणा और *ahiṃsā* का तर्क नैतिक शाकाहार के पक्ष में क्यों मज़बूत पड़ता है।',
         },
       ],
       concepts: [
@@ -579,6 +661,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Keown (1999): Euthanasia, Pārājika III & Compassionate Motive vs. Lethal Intention',
           tier: 'Basic',
+          simpleBasicsHi:
+            '**Damien Keown (1999)** *Pārājika III* और *Samantapāsādikā* टीका के आधार पर साफ करते हैं कि शुरुआती बौद्ध कानून **active euthanasia** और assisted suicide को सख्ती से मना करता है, चाहे मकसद दर्द से तड़पते मरीज पर दया करना ही क्यों न हो। बहुत से लोग सोचते हैं कि **karuṇā (compassion)** किसी को दर्द से छुड़ाने के लिए मौत देने की इजाज़त देगी, लेकिन Keown दिखाते हैं कि भला इरादा भी मारने की मंशा को सही नहीं ठहरा सकता।',
+          simpleDeepHi:
+            '**Keown (1999, pp. 260–270)** मूल *Vinaya* मामलों से दिखाते हैं कि बीमार भिक्षुओं के सामने मौत की तारीफ करने (*’तुम गुणी हो, मरने के बाद स्वर्ग पाओगे’*) पर भी **Pārājika III** लगता है क्योंकि वहाँ **vadhaka-cetanā (lethal intention)** मौजूद है। यहाँ बुनियादी नैतिक नियम यह है कि **compassionate motive** कभी भी जीवन समाप्त करने की जानबूझकर बनाई गई **intention** को शुद्ध नहीं कर सकता।',
           layer1_whatIsIt:
             'In *“Attitudes to Euthanasia in the Vinaya and Commentary”* (`1999`), **Damien Keown** examines *Pārājika* III and Buddhaghosa’s *Samantapāsādikā* commentary to prove that early Buddhist monastic law **strictly forbids active euthanasia and assisted suicide**, even when motivated by seemingly compassionate pity for an agonizingly ill patient.',
           layer2_whyItMattersAndAnalogy:
@@ -596,6 +682,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Palliative Care, Withdrawing Treatment & Letting Die (`Keown 1999`)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'हालाँकि **active euthanasia** मना है, **Keown (1999)** यह भी दिखाते हैं कि Buddhism हर हालत में बेकार तरीके से सांसें खींचते रहने को ज़रूरी नहीं मानता। दो मेडिकल फैसलों में फर्क देखिए: दिल रोकने के लिए ज़हरीला इंजेक्शन देना (जहाँ मौत ही लक्ष्य है) बनाम एक बेकार हो चुकी वेंटिलेटर मशीन बंद करके दर्द की दवा देते हुए प्राकृतिक मौत आने देना।',
+          simpleDeepHi:
+            '**Keown (1999)** का यह **Middle Path** मारने और ’letting die’ के बीच सूक्ष्म फर्क करता है: *Pārājika III* के तहत अगर डॉक्टर या देखभाल करने वाला **curative or comfort intention** से दर्द कम करने वाली दवा देता है या व्यर्थ इलाज रोकता है, तो प्राकृतिक मृत्यु का सिर्फ अंदाज़ा (*foreseen side-effect*) होने से कोई दोष नहीं लगता (`anāpatti`) क्योंकि वहाँ **vadhaka-cetanā** नहीं है।',
           layer1_whatIsIt:
             'While banning active euthanasia, **Keown (1999)** shows that the *Vinaya* and *Samantapāsādikā* do **not** require futile life-prolongation at all costs: withdrawing extraordinary treatment or giving adequate pain relief—where **death is foreseen as natural or a side-effect rather than intended (`vadhaka-cetanā`)**—is morally permissible in Buddhism.',
           layer2_whyItMattersAndAnalogy:
@@ -613,6 +703,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Stewart (2010): Vegetarianism, Tikoti-Parisuddha Meat & The Devadatta Paradox',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '**James J. Stewart (2010)** इस हैरानी भरे सवाल से शुरू करते हैं कि अगर Buddhism हर जीव की हत्या से मना करता है (`Precept 1`) और **mettā** सिखाता है, तो भिक्षुओं के लिए मांस क्यों नहीं रोका गया? जवाब भिक्षु-जीवन की व्यावहारिकता में है: भिक्षु दान पर जीते थे और घरवालों के बचाए खाने में से जो मिलता, उसे बिना नखरे के स्वीकार करते थे — बस तीन शर्तों के साथ।',
+          simpleDeepHi:
+            '**Stewart (2010, pp. 101–140)** *Jīvaka Sutta (MN 55)* का **tikoti-parisuddha** नियम समझाते हैं: मांस तभी शुद्ध है जब वह अपने लिए कटता न देखा (*adiṭṭha*), न सुना (*asuta*), और न शक किया (*aparisaṅkita*) गया हो। Buddha ने Devadatta की अनिवार्य शाकाहार मांग को संघ तोड़ने वाली अति-तपस्या मानकर ठुकराया, लेकिन Stewart जोड़ते हैं कि आज के सुपरमार्केट दौर में पैसों से मांस खरीदना सीधे हत्या की मांग बढ़ाता है, इसलिए आधुनिक बौद्धों के लिए **ethical vegetarianism** *ahiṃsā* और *mettā* के ज़्यादा करीब है।',
           layer1_whatIsIt:
             'In *“The Question of Vegetarianism and Diet in Pāli Buddhism”* (`2010`), **James J. Stewart** investigates why early Pāli texts **permit monks to eat meat under the threefold-purity rule (`tikoti-parisuddha`)** and reject **Devadatta’s** demand for mandatory vegetarianism—yet nonetheless contain profound **ahiṃsā, mettā, and karuṇā** resources supporting **ethical vegetarianism today**.',
           layer2_whyItMattersAndAnalogy:

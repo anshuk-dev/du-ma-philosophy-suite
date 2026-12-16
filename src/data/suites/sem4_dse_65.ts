@@ -10,6 +10,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Everyday speech runs on "if" sentences: "If it rains, the match is cancelled," or "If Oswald hadn’t shot Kennedy, someone else would have." They seem totally ordinary until logic tries to pin down when an "if... then" statement is true! Standard logic treats "If A, then B" as true whenever A is false—meaning "If the moon is made of cheese, then 2+2=5" comes out logically true! Clearly something goes badly wrong when formal logic meets natural conversation. Across four units, this course tests four big attempts to make sense of conditionals: Paul Grice’s conversational rules, Frank Jackson’s probability-based assertibility, Robert Stalnaker’s possible-world scenarios, and Dorothy Edgington’s bold claim that conditionals aren’t really true or false at all—they express hypothetical degrees of confidence.',
+    simpleOverviewHi:
+      'रोज़मर्रा की बातचीत में हम बार-बार "अगर... तो..." वाले sentences बोलते हैं—जैसे "अगर बारिश हुई, तो मैच cancel हो जाएगा" या "अगर Oswald ने Kennedy को गोली नहीं मारी होती, तो किसी और ने मारी होती।" सुनने में ये एकदम सीधे लगते हैं, लेकिन जब formal logic तय करने बैठता है कि कोई conditional कब सच (true) होगा, तो बड़ी गड़बड़ हो जाती है! Standard logic कहता है कि "If A, then B" (A ⊃ B) तब भी सच है जब A झूठा हो—यानी "अगर चांद पनीर का बना है, तो 2+2=5" भी logically सच निकलता है! इस course के चार units में हम इस gap को समझने की चार बड़ी कोशिशें पढ़ेंगे: Paul Grice के conversational rules, Frank Jackson की conditional probability पर आधारित assertibility, Robert Stalnaker के possible worlds scenarios, और Dorothy Edgington का यह bold विचार कि conditionals सच या झूठ नहीं होते, बल्कि हमारी hypothetical confidence को दिखाते हैं।',
     whatIsIt:
       'DSE 65 investigates one of the most persistent puzzles in philosophy of language and philosophical logic: what do ordinary conditional sentences of the form “If A, then B” mean, and under what conditions are they true, assertible, or rationally credible? Classical propositional logic identifies “if... then...” with the truth-functional material conditional (A ⊃ B, equivalent to ¬A ∨ B). Yet natural-language reasoning immediately resists this identification: we do not ordinarily accept “If the moon is made of green cheese, then Caesar crossed the Rubicon” simply because its antecedent is false, nor do we treat “If Oswald didn’t kill Kennedy, someone else did” and “If Oswald hadn’t killed Kennedy, someone else would have” as interchangeable. Across post-1950s analytic philosophy, four rival research programmes emerged to resolve this tension—ordinary-language critique and Gricean pragmatics, probabilistic assertibility defenses of the material hook, possible-world semantics for indicative and counterfactual conditionals, and non-truth-conditional suppositional theories.',
     whyItMatters:
@@ -59,6 +61,8 @@ const suite: CourseStudySuite = {
         'Examines the classical truth-functional analysis of “If P, then Q” as material implication (P ⊃ Q), the paradoxes of material implication, P. F. Strawson’s ordinary-language critique (1952, pp. 78–90), M. Clark’s defence of truth-functional factual conditionals in “Ifs and hooks” (1971), and H. P. Grice’s pragmatic defence of the material conditional via conversational implicature (1989, pp. 22–40 & 58–85).',
       simpleIntro:
         'In your first logic class, you learn a surprising rule for "If A, then B": it is false ONLY when A is true and B is false, and automatically true whenever A is false! That creates wild paradoxes—it makes "If I am a billionaire, then pigs fly" sound true just because I am not a billionaire. Can we fix this gap between textbook logic and normal English? P. F. Strawson thinks the textbook rule simply misses how real people argue. Paul Grice replies with a clever defense: the textbook rule IS right, and we just sound weird saying "If A, then B" when we already know A is false because it breaks everyday rules of helpful conversation.',
+      simpleIntroHi:
+        'Logic की पहली class में एक चौंकाने वाला rule सिखाया जाता है: "If A, then B" सिर्फ तभी झूठा (false) होता है जब A सच हो और B झूठा—बाकी जब भी A झूठा हो, यह अपने-आप सच मान लिया जाता है! इसी rule से अजीब paradoxes पैदा होते हैं, जैसे अगर मैं billionaire नहीं हूं तो "अगर मैं billionaire हूं, तो सूअर उड़ते हैं" भी सच कहलाएगा। क्या textbook logic और आम बोलचाल के बीच की यह दूरी मिट सकती है? P. F. Strawson मानते हैं कि textbook rule असल बातचीत के तरीके को पकड़ ही नहीं पाता, जबकि Paul Grice कहते हैं कि textbook rule तो बिल्कुल सही है—बस झूठे A के साथ "If A, then B" बोलना अजीब इसलिए लगता है क्योंकि वह मददगार बातचीत (Cooperative Principle) के rules तोड़ता है।',
       readingGuides: [
         {
           citation: 'Strawson, P. F. (1952). Truth Functional Constants and Ordinary Words (Introduction to Logical Theory).',
@@ -66,6 +70,10 @@ const suite: CourseStudySuite = {
             'P. F. Strawson warns against forcing crisp courtroom logic symbols onto messy everyday English words. When we say "If it rains, the streets get wet," we mean there is a genuine connection or reason linking rain to wetness—not merely that "it isn’t raining" happens to be a fact in the universe.',
           deepInsight:
             'Strawson critiques truth-functional reductionism by arguing that ordinary indicative "if" requires a non-truth-functional ground or inferential link between antecedent and consequent. Treating "if" as the material conditional (A ⊃ B) collapses crucial semantic distinctions and generates the paradoxes of material implication.',
+          simpleTakeawayHi:
+            'P. F. Strawson समझाते हैं कि आम बोलचाल के messy और लचीले शब्दों पर courtroom जैसी सख्त logic symbols थोपना गलत है। जब हम कहते हैं "अगर बारिश होगी, तो सड़कें गीली होंगी," तो हमारा मतलब होता है कि बारिश और गीलेपन के बीच कोई असली reason या connection है—न कि बस यह कि "अभी बारिश नहीं हो रही" है।',
+          deepInsightHi:
+            'Strawson truth-functional reductionism की आलोचना करते हुए दिखाते हैं कि आम indicative "if" में antecedent और consequent के बीच एक non-truth-functional ground या inferential link जरूरी होता है। "If" को material conditional (A ⊃ B) मान लेने से ज़रूरी semantic फर्क मिट जाते हैं और paradoxes of material implication पैदा होते हैं।',
         },
         {
           citation: 'Grice, H. P. (1989). Logic and Conversation & Indicative Conditionals (Studies in the Way of Words).',
@@ -73,6 +81,10 @@ const suite: CourseStudySuite = {
             'Paul Grice defends textbook logic using conversational etiquette! Suppose I know my keys are in my pocket, yet I tell you, "If my keys aren’t in my pocket, they’re on Mars." Technically true, says Grice—just terribly misleading, because helpful speakers shouldn’t give weaker, confusing hints when they already know the stronger direct truth.',
           deepInsight:
             'Grice separates semantic truth-conditions (identifying "if" with A ⊃ B) from pragmatic conversational implicature governed by the Cooperative Principle and Maxim of Quantity. His "Indirectness Condition" explains why asserting "If A, B" implicates non-truth-functional evidence connecting A and B without changing the underlying truth-table semantics.',
+          simpleTakeawayHi:
+            'Paul Grice बातचीत के नियमों (conversational etiquette) से textbook logic का बचाव करते हैं! मान लीजिए मुझे पता है कि मेरी चाबियां जेब में हैं, फिर भी मैं कहूं "अगर मेरी चाबियां जेब में नहीं हैं, तो वे मंगल ग्रह पर हैं"—Grice के मुताबिक यह technically सच है, लेकिन गुमराह करने वाला है। मददगार इंसान जब सीधा सच जानता है, तो वह कमजोर और उलझाने वाला hint नहीं देता।',
+          deepInsightHi:
+            'Grice semantic truth-conditions (जहां "if" का अर्थ A ⊃ B है) को pragmatic conversational implicature से अलग करते हैं, जो Cooperative Principle और Maxim of Quantity से चलते हैं। उनकी "Indirectness Condition" बताती है कि "If A, B" बोलने से A और B को जोड़ने वाले non-truth-functional evidence का संकेत मिलता है, बिना मूल truth-table semantics को बदले।',
         },
         {
           citation: 'Clark, M. (1971). Ifs and Hooks.',
@@ -80,6 +92,10 @@ const suite: CourseStudySuite = {
             'Wait—can Grice’s politeness rules really rescue the textbook "hook" symbol (A ⊃ B)? Michael Clark argues no! Even when a speaker follows every rule of honesty and helpfulness, calling "If Germany wins the World Cup, the sun will vanish" true just because Germany lost still clashes deeply with what English speakers actually mean.',
           deepInsight:
             'Clark challenges Grice’s pragmatic rescue of the material conditional by testing embedded contexts, negations, and unasserted beliefs. He shows that speakers reject paradoxical material conditionals as genuinely false—not merely conversationally odd—even in private thought where Cooperative-Principle maxims of assertion do not apply.',
+          simpleTakeawayHi:
+            'क्या Grice की बातचीत की शालीनता वाले rules सचमुच textbook के "hook" symbol (A ⊃ B) को बचा सकते हैं? Michael Clark कहते हैं—नहीं! अगर जर्मनी World Cup हार गया हो, तो "अगर जर्मनी World Cup जीतेगा, तो सूरज गायब हो जाएगा" को सच मान लेना आम English speakers की समझ से सीधी टक्कर खाता है, चाहे बोलने वाला कितना भी ईमानदार और मददगार क्यों न हो।',
+          deepInsightHi:
+            'Clark Grice के pragmatic बचाव को embedded contexts, negations और अनबोले beliefs पर परखकर चुनौती देते हैं। वे दिखाते हैं कि लोग paradoxical material conditionals को सिर्फ बातचीत में अजीब नहीं मानते, बल्कि मन ही मन सचमुच झूठा मानते हैं—जहां Cooperative-Principle के assertion maxims लागू ही नहीं होते।',
         },
       ],
       concepts: [
@@ -87,6 +103,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'The Truth-Functional Account (A ⊃ B) and Ordinary Usage',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Truth-functional account के मुताबिक आम वाक्य "If A, then B" की truth-conditions बिल्कुल classical material conditional A ⊃ B (यानी ¬(A ∧ ¬B) या ¬A ∨ B) जैसी होती हैं। आसान शब्दों में, यह सिर्फ एक ही हाल में झूठा (false) होता है जब A सच हो और B झूठा—बाकी तीनों combinations में यह सच (true) माना जाता है। इससे logic काफी आसान हो जाता है, क्योंकि सिर्फ A और B के सच-झूठ से पूरे वाक्य का सच-झूठ तय हो जाता है।',
+          simpleDeepHi:
+            'P. F. Strawson की किताब Introduction to Logical Theory (1952) में truth-functional constants (¬, ∧, ∨, ⊃) की तुलना रोज़मर्रा के शब्दों (not, and, or, if... then...) से की गई है। Strawson मानते हैं कि "If A, then B" बोलने वाला यह मानता है कि अगर A सच है तो B झूठा नहीं हो सकता, लेकिन वे तर्क देते हैं कि जब A झूठा हो या दोनों के बीच कोई कारण-संबंध न हो, तो A ⊃ B की truth-table हमारी आम समझ से टकराती है।',
           layer1_whatIsIt:
             'On the truth-functional account of conditionals, an indicative sentence “If A, then B” has the exact same truth-conditions as the classical material conditional A ⊃ B (equivalently ¬(A ∧ ¬B) or ¬A ∨ B). It is false when A is true and B is false, and true in the remaining three truth-value combinations.',
           layer2_whyItMattersAndAnalogy:
@@ -106,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Paradoxes of Material Implication and “Ifs and Hooks”',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Paradoxes of material implication वे अजीब नतीजे हैं जो A ⊃ B की truth-table से तो सही निकलते हैं, लेकिन आम भाषा में बिल्कुल बेतुके लगते हैं—जैसे सिर्फ ¬A से (या सिर्फ B से) "If A, then B" निकाल लेना। मान लीजिए डॉक्टर कहे, "क्योंकि मरीज़ ने ज़हर नहीं खाया (¬A), इसलिए अगर उसने ज़हर खाया तो वह गायब हो गई (A ⊃ B)"—तो हर कोई इस तर्क को गलत कहेगा। यही अजीब नतीजे conditionals के हर नए सिद्धांत को जन्म देते हैं।',
+          simpleDeepHi:
+            'A ⊃ B ≡ ¬A ∨ B से चार मुख्य anomalies निकलती हैं: (1) False antecedent: ¬A ⊢ A ⊃ B; (2) True consequent: B ⊢ A ⊃ B; (3) Disjunction-to-conditional: ¬A ∨ B ⊢ A ⊃ B; और (4) Negated conditional equivalence: ¬(A ⊃ B) ⊢ A ∧ ¬B। Michael Clark दिखाते हैं कि यह दिक्कत केवल बोलने की नहीं, बल्कि सोच और negation में भी दिखती है, क्योंकि जब ¬A सच हो तो A ⊃ B और A ⊃ ¬B दोनों एक साथ सच हो जाते हैं।',
           layer1_whatIsIt:
             'The paradoxes of material implication are classically valid inferences involving A ⊃ B that sound absurd or invalid when translated into ordinary English “If A, then B” sentences—most famously, inferring “If A, then B” solely from ¬A, or solely from B.',
           layer2_whyItMattersAndAnalogy:
@@ -125,6 +149,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Gricean Conversational Implicature and the Indirectness Condition',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'H. P. Grice (1989) truth-functional "if" को बचाने के लिए शब्द के literal मतलब (semantics) और बातचीत के असर (pragmatics) को अलग कर देते हैं। मान लीजिए आपने Priya को library में जाते देखा है, फिर भी आप कहें "वो या तो library में है या café में"—आपका वाक्य technically सच है, पर गुमराह करने वाला है क्योंकि आपने पूरी बात छिपाई। इसी तरह, जब कोई सिर्फ ¬A जानकर "If A, B" बोलता है, तो वाक्य सच होते हुए भी बातचीत के नियम तोड़ता है।',
+          simpleDeepHi:
+            'Grice के Cooperative Principle में चार maxims हैं—Quantity, Quality, Relation और Manner। "Indicative conditionals" में वे Indirectness Condition जोड़ते हैं: "If A, B" बोलना तभी सही (assertible) है जब speaker के पास सीधे ¬A या B बोलने का पक्का आधार न हो और A से B को जोड़ने वाला कोई non-truth-functional ground हो। चूंकि यह conversational implicature cancellable और non-detachable होती है, इसलिए literal अर्थ A ⊃ B ही रहता है।',
           layer1_whatIsIt:
             'H. P. Grice defends the truth-functional meaning of “if” by separating what a conditional literally says (A ⊃ B) from what uttering it conversationally implicates under rational rules of communication (most notably, that the speaker lacks sufficient grounds to assert ¬A or B outright and has a non-truth-functional ground connecting A to B).',
           layer2_whyItMattersAndAnalogy:
@@ -229,6 +257,8 @@ const suite: CourseStudySuite = {
         'Traces the debate over whether pairing material truth-conditions with a tailored theory of conditional assertion can save the original truth-functional account: Frank Jackson’s conventional-implicature and robustness theory (1979), K. A. Appiah’s critique of Jackson on the material conditional (1984), and Adam Rieger’s “simple theory of conditionals” (2006).',
       simpleIntro:
         'Grice tried saving the simple textbook "if" by blaming conversation rules—yet critics kept finding cases where Grice’s rules didn’t explain why we reject weird conditionals. Frank Jackson stepped in with a fresh upgrade: maybe an "if" sentence keeps the simple textbook truth-table, EXCEPT you are only entitled to assert "If A, then B" when B stays likely even after imagining A is true (what logicians call high conditional probability, P(B given A)). That explains why "If the sun explodes, then grass is green" feels silly to say—even if both parts are true, they aren’t connected! In this unit, Kwame Anthony Appiah challenges Jackson’s fix, while Adam Rieger tries a simpler rescue.',
+      simpleIntroHi:
+        'Grice ने बातचीत के नियमों से "If A, B" को बचाने की कोशिश की, लेकिन आलोचकों ने कई ऐसे मामले दिखाए जहां Grice के नियम काम नहीं करते। तब Frank Jackson एक नया सुधार लाए: मान लीजिए कि "if" वाक्य की truth-table वही पुरानी textbook वाली (A ⊃ B) है, लेकिन आप "If A, then B" तभी बोल सकते हैं जब A को मान लेने के बाद भी B के होने की probability ज्यादा रहे—जिसे conditional probability P(B | A) कहते हैं। यही बताता है कि "अगर सूरज फट गया, तो घास हरी है" बोलना क्यों अजीब लगता है, भले ही दोनों हिस्से अलग-अलग सच हों। इस unit में Kwame Anthony Appiah Jackson के इस समाधान पर सवाल उठाते हैं, जबकि Adam Rieger पुरानी theory को और सरल तरीके से बचाने की कोशिश करते हैं।',
       readingGuides: [
         {
           citation: 'Jackson, F. (1979). On Assertion and Indicative Conditionals.',
@@ -236,6 +266,10 @@ const suite: CourseStudySuite = {
             'Why can’t I say "If I win the lottery, I’ll stay broke" even if I’m 99% sure I’ll lose and stay broke? Frank Jackson says asserting "If A, B" signals something extra: even if A surprises you and turns out true, you’d still bet on B. Technically, the conditional must remain robust when you learn A.',
           deepInsight:
             'Jackson keeps material truth-conditions (A ⊃ B) while replacing Grice’s Quantity story with a conventional assertibility condition: P(B | A) must be high (Adams’ Thesis), guaranteeing "robustness" of P(A ⊃ B) with respect to learning A. This explains why low P(B | A) ruins assertibility even when P(A ⊃ B) is near 1.',
+          simpleTakeawayHi:
+            'मैं यह क्यों नहीं कह सकता कि "अगर मैं lottery जीत गया, तो मैं कंगाल ही रहूंगा," भले ही मुझे 99% यकीन हो कि मैं हारूंगा और कंगाल ही रहूंगा? Frank Jackson बताते हैं कि "If A, B" बोलने के लिए सिर्फ P(A ⊃ B) का ज्यादा होना काफी नहीं, बल्कि A सच निकल आने पर भी आपकी दांव लगाने की हिम्मत यानी robustness बनी रहनी चाहिए।',
+          deepInsightHi:
+            'Jackson material truth-conditions (A ⊃ B) को बचाए रखते हुए Grice की Quantity वाली कहानी की जगह एक conventional assertibility condition रखते हैं: P(B | A) का ऊंचा होना (Adams’ Thesis), जो A को जानने के बाद भी P(A ⊃ B) की robustness सुनिश्चित करता है। इससे साफ होता है कि P(A ⊃ B) के 1 के करीब होने पर भी कम P(B | A) वाक्य को बोलने लायक क्यों नहीं छोड़ता।',
         },
         {
           citation: 'Appiah, K. (1984). Jackson on the Material Conditional.',
@@ -243,6 +277,10 @@ const suite: CourseStudySuite = {
             'Kwame Anthony Appiah spots a snag in Jackson’s clever compromise. If "If A, B" really just meant the textbook truth-table, then believing "If A, B" should match how likely that truth-table is to be true—yet our minds simply don’t judge "if" statements that way! Appiah shows Jackson’s assertibility rule pulls apart from the truth-table he claims to defend.',
           deepInsight:
             'Appiah presses Lewis’s Triviality-style and probabilistic tensions against Jackson: separating truth-conditions (which make P(A ⊃ B) high whenever P(¬A) is high) from assertibility conditions (requiring high P(B | A)) leaves unexplained why internal belief—and not merely public speech—tracks conditional probability rather than material truth.',
+          simpleTakeawayHi:
+            'Kwame Anthony Appiah Jackson के इस चतुर समझौते में एक बड़ी खामी पकड़ते हैं। अगर "If A, B" का असली मतलब सचमुच textbook की truth-table होता, तो उस वाक्य पर हमारा भरोसा (belief) भी उस truth-table की probability के हिसाब से चलता—पर हमारा दिमाग कभी ऐसे काम नहीं करता! Appiah दिखाते हैं कि Jackson का assertibility rule उनकी अपनी मानी हुई truth-table से बिल्कुल अलग दिशा में जाता है।',
+          deepInsightHi:
+            'Appiah Jackson के खिलाफ Lewis के Triviality-जैसे और probabilistic तनाव सामने रखते हैं: truth-conditions (जहां P(¬A) बड़ा होने पर P(A ⊃ B) खुद बढ़ जाता है) को assertibility conditions (जहां उच्च P(B | A) चाहिए) से अलग करने पर यह रहस्य अनसुलझा रह जाता है कि निजी सोच और belief भी material truth के बजाय conditional probability को ही क्यों पकड़ते हैं।',
         },
         {
           citation: 'Rieger, A. (2006). A Simple Theory of Conditionals.',
@@ -250,6 +288,10 @@ const suite: CourseStudySuite = {
             'After seeing so many fancy theories trip over themselves, Adam Rieger asks: what if we keep things clean and simple? He argues a few small tweaks to how we think about falsity and relevance can save the classic material account from paradoxes without needing exotic possible worlds or giving up truth altogether.',
           deepInsight:
             'Rieger defends a rehabilitated material/simple conditional theory against both Stalnaker’s possible-worlds semantics and Edgington’s non-factualism, analyzing how relevance expectations, falsity intuitions when antecedents fail, and truth-value judgments interact in ordinary reasoning without sacrificing classical truth-functional elegance or compositionality.',
+          simpleTakeawayHi:
+            'इतनी सारी जटिल theories को आपस में उलझते देख Adam Rieger पूछते हैं: क्यों न चीजों को साफ और सरल रखा जाए? वे तर्क देते हैं कि अगर हम falsity और relevance की अपनी कुछ आम आदतों को ठीक से समझ लें, तो बिना exotic possible worlds या सच-झूठ छोड़े ही classic material account को paradoxes से बचाया जा सकता है।',
+          deepInsightHi:
+            'Rieger Stalnaker के possible-worlds semantics और Edgington के non-factualism दोनों के मुकाबले एक सुधरा हुआ simple material theory पेश करते हैं। वे दिखाते हैं कि relevance की उम्मीदें, झूठे antecedent पर falsity का अहसास, और truth-value judgments बिना classical truth-functional compositionality खोए भी समझाए जा सकते हैं।',
         },
       ],
       concepts: [
@@ -257,6 +299,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Jackson’s Assertibility Theory, Conditional Probability, and Robustness',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Frank Jackson (1979) Equivalence Thesis—कि "If P, then Q" की truth-conditions P ⊃ Q जैसी ही हैं—को एक नए नियम से बचाते हैं। उदाहरण के लिए, "अगर जुलाई में दिल्ली में बर्फ पड़ी, तो मैच खेला जाएगा" में जुलाई में बर्फ पड़ने की संभावना लगभग शून्य है, इसलिए Pr(P ⊃ Q) करीब 1 है—पर आप यह वाक्य तब तक नहीं बोल सकते जब तक बर्फ पड़ने की हालत में भी मैच होने की conditional probability Pr(Q | P) ज्यादा न हो। इसी टिके रहने को वे robustness कहते हैं।',
+          simpleDeepHi:
+            'Jackson (1979) का तर्क तीन कदमों में चलता है: पहले वे दिखाते हैं कि Grice की conversational implicature cancel हो सकती है, जबकि कम Pr(Q | P) वाले वाक्य की गड़बड़ी cancel नहीं होती—इसलिए यह conventional rule है। दूसरे, assertibility Pr(P ⊃ Q) पर नहीं बल्कि P मानने पर उसकी robustness यानी Pr(P ⊃ Q | P) = Pr(Q | P) पर टिकती है। तीसरे, इस तरह material truth-conditions और Adams’ Thesis एक साथ बैठ जाते हैं।',
           layer1_whatIsIt:
             'Frank Jackson (1979) defends the Equivalence Thesis—that indicative “If P, then Q” has the truth-conditions of P ⊃ Q—by proposing that its assertibility is governed not by Pr(P ⊃ Q), nor by Gricean conversational implicature, but by a conventional rule requiring high conditional probability Pr(Q | P), explained as the robustness of P ⊃ Q with respect to P.',
           layer2_whyItMattersAndAnalogy:
@@ -276,6 +322,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Appiah’s Critique of Jackson on the Material Conditional',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'K. A. Appiah (1984) Jackson के इस दोहरे मॉडल की कड़ी आलोचना करते हैं। मान लीजिए कोई कहे कि एक thermometer असल में हवा का pressure मापता है, बस एक rule है कि उसे तभी पढ़ना है जब वह कमरे के temperature से मेल खाए—तो आप कहेंगे कि pressure वाली बात तो बेकार की सजावट बन गई! Appiah के मुताबिक, Jackson के मॉडल में भी material truth-conditions (A ⊃ B) दिमाग के किसी काम की नहीं रह जातीं।',
+          simpleDeepHi:
+            'Appiah तीन मोर्चों पर हमला करते हैं: (1) Semantic–epistemic disconnect—वाक्य में विश्वास की डिग्री Pr(A ⊃ B) और उसे बोलने या स्वीकारने की डिग्री Pr(B | A) अलग-अलग हो जाती हैं; (2) Private thought—मन में हम बिना कुछ बोले ही paradoxes को खारिज करते हैं, जहां conventional assertion rules लागू नहीं होते; और (3) Probability के नियमों के साथ तनाव, जो दिखाता है कि material truth-condition सिर्फ नाम मात्र की रह जाती है।',
           layer1_whatIsIt:
             'In “Jackson on the material conditional” (1984), K. A. Appiah challenges Jackson’s effort to salvage the Equivalence Thesis (that “If A, then B” has material truth-conditions A ⊃ B) by bolting on a conventional-implicature condition of robustness.',
           layer2_whyItMattersAndAnalogy:
@@ -295,6 +345,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Rieger’s “Simple Theory” and Saving the Material Account',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Adam Rieger (2006) "A simple theory of conditionals" में पुरानी material implication वाली theory को फिर से मजबूत करते हैं। हर अजीब वाक्य को देखकर possible worlds या नई probability spaces जैसी भारी मशीन बनाने के बजाय, वे पूछते हैं कि क्या सबसे सरल engine—classical A ⊃ B और थोड़ी सी pragmatics—ज्यादा बेहतर और व्यवस्थित नहीं है।',
+          simpleDeepHi:
+            'Rieger (2006) इस आम राय को चुनौती देते हैं कि Stalnaker–Lewis या Adams/Edgington ने material conditional को खत्म कर दिया है। वे दो आधार रखते हैं: पहले, semantic parsimony और classical inference rules (जैसे Modus Ponens और Contraction) को बचाए रखना; दूसरे, यह समझाना कि लोग ¬A होने पर कब वाक्य को झूठा महसूस करते हैं और कब pragmatics से relevance तय करते हैं।',
           layer1_whatIsIt:
             'Adam Rieger’s “A simple theory of conditionals” (2006) revives and defends the classical material-conditional analysis of indicative conditionals against possible-world and probabilistic rivals, arguing that a minimal material semantics coupled with pragmatic explanation remains superior on grounds of theoretical simplicity and systematicity.',
           layer2_whyItMattersAndAnalogy:
@@ -399,6 +453,8 @@ const suite: CourseStudySuite = {
         'Transitions from truth-functional to intensional possible-world semantics for conditionals: Robert Stalnaker’s “Indicative conditionals” (1975)—introducing the selection function f(A, w), the conversational context set, and “reasonable inference”—and Kai von Fintel’s “Subjunctive conditionals” (2012), covering counterfactual semantics, modal horizons, and fake past tense.',
       simpleIntro:
         'Instead of stretching a flat truth-table, what if evaluating "If A, then B" works like running a mental simulation? Picture changing as little as possible about our real world just to make A true, and then looking to see whether B happens there! That is Robert Stalnaker’s famous "possible worlds" picture. It works brilliantly for both real-world indicative ifs ("If the butler didn’t do it, the gardener did") and backward-looking "what-might-have-been" counterfactuals ("If the Titanic had carried more lifeboats, fewer people would have died"). This unit unpacks Stalnaker’s selection rule and Kai von Fintel’s guide to how tense and grammar mark imaginary worlds.',
+      simpleIntroHi:
+        'सपाट truth-table को खींचने-तानने के बजाय, क्या हो अगर "If A, then B" को समझने का तरीका एक mental simulation चलाने जैसा हो? कल्पना कीजिए कि आप हमारी असली दुनिया में कम-से-कम बदलाव करके A को सच बनाते हैं, और फिर देखते हैं कि वहां B होता है या नहीं! यही Robert Stalnaker की मशहूर "possible worlds" वाली तस्वीर है। यह न सिर्फ असली दुनिया के indicative "ifs" ("अगर butler ने यह नहीं किया, तो माली ने किया") बल्कि बीते हुए समय के "क्या-होता-अगर" counterfactuals ("अगर Titanic में ज्यादा lifeboats होतीं, तो कम लोग मरते") को भी खूबसूरती से समझाती है। इस unit में हम Stalnaker के selection rule और Kai von Fintel द्वारा tense व grammar के इस खेल को समझेंगे।',
       readingGuides: [
         {
           citation: 'Stalnaker, R. (1975). Indicative Conditionals.',
@@ -406,6 +462,10 @@ const suite: CourseStudySuite = {
             'How do you test "If I drop this mug, it will break"? Robert Stalnaker says your mind jumps to the closest imagined scenario where you drop the mug—keeping gravity and tiled floors the same—and checks whether it shatters! For indicative ifs, you look first inside the pool of scenarios your conversation still treats as live possibilities.',
           deepInsight:
             'Stalnaker models conditionals via a selection function f(A, w) picking the closest A-world to w (written A > B), governed by a pragmatic constraint: for indicative conditionals, if A is compatible with the shared context set, f(A, w) must stay inside that context set—elegantly explaining the gap between indicative and subjunctive conditionals.',
+          simpleTakeawayHi:
+            'आप यह कैसे जांचते हैं कि "अगर मैं यह कप गिरा दूंगा, तो यह टूट जाएगा"? Robert Stalnaker कहते हैं कि आपका दिमाग सबसे करीबी काल्पनिक स्थिति (closest possible world) में जाता है जहां आपने कप गिराया—जहां gravity और फर्श वैसे ही हैं—और देखता है कि कप टूटता है या नहीं! Indicative "ifs" के लिए आप पहले उन संभावनाओं के दायरे (context set) में खोजते हैं जिन्हें बातचीत अभी खुला मान रही है।',
+          deepInsightHi:
+            'Stalnaker conditionals को selection function f(A, w) से जोड़ते हैं जो world w के सबसे करीब का A-world चुनता है (A > B)। वे इसमें एक pragmatic constraint जोड़ते हैं: अगर A बातचीत के shared context set के साथ compatible है, तो f(A, w) को उसी context set के अंदर रहना होगा—जिससे indicative और subjunctive conditionals का फर्क साफ निकल आता है।',
         },
         {
           citation: 'von Fintel, K. (2012). Subjunctive Conditionals.',
@@ -413,6 +473,10 @@ const suite: CourseStudySuite = {
             'Look closely at "If you left tomorrow, you would miss the party." Why do we use the past-tense word "left" for tomorrow? Kai von Fintel explains this "fake past tense" signals we are stepping outside facts we take for granted into counterfactual territory, and traces how linguists model those imaginary scenarios cleanly.',
           deepInsight:
             'von Fintel surveys variably strict possible-worlds semantics (Stalnaker/Lewis) alongside premise-semantics and ordering-source analyses for counterfactuals, explaining why counterfactual morphology ("fake past" tense and modal auxiliaries) systematically widens the modal domain beyond the speaker’s live epistemic context set into non-actual possibilities.',
+          simpleTakeawayHi:
+            'ध्यान से देखें: "If you left tomorrow, you would miss the party" में "tomorrow" के लिए past tense का शब्द "left" क्यों आया है? Kai von Fintel बताते हैं कि यह "fake past tense" इशारा करता है कि हम मानी हुई हकीकतों से बाहर निकलकर counterfactual कल्पना की दुनिया में जा रहे हैं, और दिखाते हैं कि linguists ऐसे काल्पनिक scenarios को कैसे model करते हैं।',
+          deepInsightHi:
+            'von Fintel counterfactuals के लिए variably strict possible-worlds semantics (Stalnaker/Lewis) के साथ premise-semantics और Kratzer के ordering-source analyses को जोड़ते हैं। वे समझाते हैं कि counterfactual morphology ("fake past" tense और modal auxiliaries) जानबूझकर modal domain को speaker के live epistemic context set से बाहर गैर-हकीकी संभावनाओं तक फैलाती है।',
         },
       ],
       concepts: [
@@ -420,6 +484,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Stalnaker’s Selection Function Semantics (A > B)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Robert Stalnaker के possible-worlds semantics में "If A, then B" (जिसे A > B लिखते हैं) कोई truth-table वाला फलन नहीं है। यह हमारी दुनिया w में तभी सच होता है जब w से सबसे मिलती-जुलती वह काल्पनिक दुनिया f(A, w) जिसमें A सच है, वहां B भी सच हो। इसीलिए "अगर मैं गिलास गिराऊं तो वह टूटेगा" सच लगता है, जबकि "वह कबूतर बन जाएगा" झूठा—भले ही मैंने गिलास गिराया ही न हो!',
+          simpleDeepHi:
+            'Stalnaker (1975; 1968) selection function f(A, w) पर कुछ पक्के नियम लगाते हैं: (1) Success—चुनी गई दुनिया f(A, w) में A सच होना चाहिए; (2) Centering—अगर हमारी असली दुनिया w में पहले से A सच है, तो f(A, w) खुद w ही होगा; और (3) Similarity/Ordering—f(A, w) बाकी सभी A-worlds की तुलना में w के सबसे करीब होना चाहिए, जिससे false-antecedent वाले paradoxes अपने-आप खत्म हो जाते हैं।',
           layer1_whatIsIt:
             'On Robert Stalnaker’s possible-worlds semantics, “If A, then B” (written A > B) is not truth-functional; instead, it is true at world w if and only if B is true at f(A, w)—the unique closest (most similar) possible world to w in which A is true.',
           layer2_whyItMattersAndAnalogy:
@@ -439,6 +507,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'The Context Set, Pragmatic Constraint, and Reasonable Inference',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Stalnaker (1975) के अनुसार context set उन सभी possible worlds का समूह है जो बातचीत में सबके द्वारा मानी गई बातों (presuppositions) से मेल खाते हैं—जैसे जासूसों के पास मौजूद "live suspect pool"। जब कोई indicative conditional बोलता है ("अगर Oswald ने Kennedy को नहीं मारा, तो किसी और ने मारा"), तो हम इसी pool के अंदर सबसे करीबी दुनिया देखते हैं जहां Oswald ने गोली नहीं चलाई—और क्योंकि इस pool में Kennedy की हत्या तो पक्की है, वहां कोई और ही कातिल निकलता है।',
+          simpleDeepHi:
+            'Stalnaker का यह pragmatic constraint बताता है कि अगर antecedent A context set के साथ compatible हो, तो f(A, w) को context set के अंदर ही रहना होगा। इसी से तीन बातें साफ होती हैं: indicative बनाम subjunctive (Oswald/Kennedy) का फर्क, disjunctive syllogism जैसा "reasonable inference" बिना semantic validity तोड़े कैसे चलता है, और बातचीत के common ground का अपडेट होना।',
           layer1_whatIsIt:
             'In Stalnaker (1975), the context set is the set of possible worlds compatible with everything taken for granted (presupposed) in a conversation. For an indicative conditional, a pragmatic constraint requires that if the antecedent A is compatible with the context set, the selected world f(A, w) must lie inside the context set.',
           layer2_whyItMattersAndAnalogy:
@@ -458,6 +530,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Subjunctive Conditionals, Counterfactuals, and Fake Past Tense',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Kai von Fintel (2012) "Subjunctive conditionals" में "अगर Oswald ने Kennedy को न मारा होता, तो कोई और मार देता" जैसे counterfactuals को समझते हैं। जैसे "If Maya were here tomorrow, she would help us" में कल की बात के लिए भी "were" जैसा past tense लगता है! यह "fake past tense" असल समय नहीं, बल्कि यह दिखाता है कि हम असली मानी हुई दुनिया से दूर हटकर एक काल्पनिक स्थिति सोच रहे हैं।',
+          simpleDeepHi:
+            'von Fintel (2012) Stalnaker, Lewis और Angelika Kratzer के restrictor analysis को मिलाते हुए तीन पहलू समझाते हैं: (1) Subjunctives variably strict modal necessity (□→) की तरह काम करते हैं; (2) "Fake past" tense modal horizon को वर्तमान context set से बाहर फैलाता है; और (3) Subjunctive में ¬A (कि A झूठा है) कोई semantic entailment नहीं बल्कि अक्सर एक conversational/pragmatic संकेत होता है।',
           layer1_whatIsIt:
             'In “Subjunctive conditionals” (2012), Kai von Fintel examines counterfactual/subjunctive conditionals (e.g., “If Oswald hadn’t shot Kennedy, someone else would have”), synthesizing possible-worlds semantics (Stalnaker–Lewis–Kratzer) with linguistic puzzles about “fake” past-tense morphology and modal domain restriction.',
           layer2_whyItMattersAndAnalogy:
@@ -562,6 +638,8 @@ const suite: CourseStudySuite = {
         'Examines radical non-truth-conditional alternatives and their structural challenges: Dorothy Edgington’s “Do conditionals have truth-conditions?” (1986) and “What if? Questions about conditionals” (2003), defending the suppositional/probabilistic account; and Max Kölbel’s “Edgington on compounds of conditionals” (2000), pressing the embedding and quantification critique.',
       simpleIntro:
         'All three approaches so far tried to say when "If A, then B" is true or false. Now Dorothy Edgington asks a radical question: what if ordinary conditionals don’t have truth-conditions at all? Think about saying, "If it rains tomorrow, I’ll stay home." You aren’t stating an objective fact about the universe; you are making a conditional plan—supposing rain, and measuring your confidence in staying home! That explains why conditional probabilities feel so natural—and yet creates a brain-teasing problem: if "if" sentences aren’t true or false, how can we stick them inside longer sentences like "Either if A then B, or if C then D"? Max Kölbel tests whether Edgington’s bold view survives that challenge.',
+      simpleIntroHi:
+        'अब तक के तीनों सिद्धांत यह तय करने की कोशिश कर रहे थे कि "If A, then B" कब सच या झूठ होता है। अब Dorothy Edgington एक एकदम अलग और bold सवाल पूछती हैं: क्या हो अगर आम conditionals के पास कोई truth-conditions हों ही नहीं? जब आप कहते हैं "अगर कल बारिश हुई, तो मैं घर पर रहूंगा," तो आप दुनिया का कोई objective fact नहीं बता रहे—आप बस बारिश मानकर (suppose करके) घर पर रहने का अपना प्लान या confidence बता रहे हैं! इससे conditional probability एकदम स्वाभाविक बनती है, पर एक नई मुश्किल खड़ी होती है: अगर "if" वाक्य सच या झूठ नहीं हैं, तो उन्हें "Either if A then B, or if C then D" जैसे बड़े वाक्यों में कैसे जोड़ा जाता है? Max Kölbel इसी चुनौती को परखते हैं।',
       readingGuides: [
         {
           citation: 'Edgington, D. (1986). Do Conditionals Have Truth-Conditions?',
@@ -569,6 +647,10 @@ const suite: CourseStudySuite = {
             'Building on David Lewis’s famous mathematical proof that no truth-condition matches conditional probability across every case, Dorothy Edgington bites the bullet: indicative conditionals simply aren’t true-or-false claims! Instead, saying "If A, B" expresses how strongly you expect B once you suppose A—just like conditional bets or plans.',
           deepInsight:
             'Edgington weaponizes Lewis’s Triviality Results to reject all truth-conditional semantics (material and Stalnakerian alike) in favor of the Suppositional Theory (Adams’ Thesis): acceptability equals conditional credence P(B | A), treating "if" as a non-propositional operator governing hypothetical belief revision rather than truth-apt assertion.',
+          simpleTakeawayHi:
+            'David Lewis के मशहूर गणितीय नतीजों के बाद कि कोई भी truth-condition हर हालत में conditional probability से मेल नहीं खा सकती, Dorothy Edgington साफ कहती हैं: आम indicative conditionals सच-झूठ के दावे ही नहीं हैं! "If A, B" कहना एक शर्त वाली योजना या दांव (conditional bet) की तरह है—A को मान लेने पर आप B की कितनी उम्मीद रखते हैं।',
+          deepInsightHi:
+            'Edgington Lewis के Triviality Results को हथियार बनाकर material और Stalnakerian दोनों तरह के truth-conditional semantics को खारिज करती हैं और Suppositional Theory (Adams’ Thesis) अपनाती हैं: किसी conditional की acceptability उसकी conditional credence P(B | A) के बराबर है, और "if" एक truth-apt proposition के बजाय hypothetical belief revision का operator है।',
         },
         {
           citation: 'Edgington, D. (2003). What If? Questions About Conditionals.',
@@ -576,6 +658,10 @@ const suite: CourseStudySuite = {
             'In this crystal-clear overview, Dorothy Edgington shows how suppositional thinking unifies everyday uncertainty, conditional commands ("If he calls, hang up!"), and reasoning about what might have been. Even when you later learn the "if" part was false, your conditional judgment still reveals how you connected reasons to outcomes.',
           deepInsight:
             'Edgington refines non-truth-conditional suppositionalism across both indicative and counterfactual cases, clarifying how epistemic modals, Ramsey-test belief updating, and conditional probability coherence explain valid conditional inference (such as uncertain modus ponens and conditional proof) without invoking hidden propositional truth-values.',
+          simpleTakeawayHi:
+            'इस साफ-सुथरे लेख में Dorothy Edgington दिखाती हैं कि suppositional सोच हमारी रोज़मर्रा की अनिश्चितता, शर्त वाले आदेशों ("अगर वो फोन करे, तो काट देना!") और "क्या होता अगर" वाली सोच को एक साथ जोड़ती है। बाद में आपको पता चल भी जाए कि "if" वाला हिस्सा झूठा था, तब भी आपका conditional फैसला दिखाता है कि आप कारणों और नतीजों को कैसे जोड़ते हैं।',
+          deepInsightHi:
+            'Edgington indicative और counterfactual दोनों के लिए non-truth-conditional suppositionalism को निखारती हैं। वे दिखाती हैं कि epistemic modals, Ramsey-test के जरिए belief updating और conditional probability की coherence बिना किसी छिपे propositional truth-value के भी uncertain modus ponens और conditional proof जैसे तर्क समझा सकती है।',
         },
         {
           citation: 'Kölbel, M. (2000). Edgington on Compounds of Conditionals.',
@@ -583,6 +669,10 @@ const suite: CourseStudySuite = {
             'Here is the catch for Edgington’s view: in English we easily say things like "Every student will pass if they study" or "Either if A then B, or if C then D." If an "if" sentence isn’t true or false, how do "every" and "or" combine them? Max Kölbel tests Edgington’s fixes and shows where her theory faces hard limits.',
           deepInsight:
             'Kölbel presses the Frege–Geach / embedding problem against Edgington’s non-factualism, examining quantified conditionals ("∀x (Fx → Gx)") and Boolean compounds of conditionals. He argues Edgington’s metalinguistic/truth-value-gap workarounds struggle to preserve compositional semantics across arbitrary logical embeddings.',
+          simpleTakeawayHi:
+            'Edgington के सिद्धांत के सामने एक पेच है: आम भाषा में हम आसानी से कहते हैं "जो भी छात्र पढ़ेगा, वह पास होगा" या "या तो अगर A तो B, या अगर C तो D"। अगर "if" वाक्य सच या झूठ नहीं है, तो "every" या "or" जैसे शब्द उन्हें कैसे जोड़ते हैं? Max Kölbel Edgington के दिए गए उपायों की जांच करके उनकी सीमाएं दिखाते हैं।',
+          deepInsightHi:
+            'Kölbel Edgington के non-factualism पर Frege–Geach / embedding problem उठाते हैं, खासकर quantified conditionals (∀x (Fx → Gx)) और conditionals के Boolean compounds पर। वे तर्क देते हैं कि Edgington के metalinguistic और truth-value-gap वाले कामचलाऊ उपाय मनचाहे logical embeddings में compositional semantics को बचाए रखने में जूझते हैं।',
         },
       ],
       concepts: [
@@ -590,6 +680,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Edgington’s Non-Truth-Conditional Suppositional Theory',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Dorothy Edgington (1986, 2003) का मानना है कि आम indicative conditionals कोई सच या झूठ बयान करने वाले propositions नहीं होते। मान लीजिए आपने शर्त लगाई: "अगर कल बारिश हुई तो मैच cancel होगा, 100 रुपये की शर्त"—अगर बारिश नहीं हुई, तो कोई नहीं जीतता या हारता, शर्त बस रद्द हो जाती है! इसी तरह "If A, then B" कहने का मतलब है A को मानकर (suppose करके) B पर अपना भरोसा Pr(B | A) जताना।',
+          simpleDeepHi:
+            'Edgington (1986) दोनों तरह की truth-conditional theories पर दो कसौटियां आजमाती हैं: (1) Credence Equation (Adams’s Thesis), जहां किसी समझदार इंसान का "If A, B" पर भरोसा Pr(B | A) के बराबर होता है; और (2) David Lewis के Triviality Results, जो गणित से साबित करते हैं कि कोई भी ऐसा proposition नहीं हो सकता जिसकी probability हर belief state में Pr(B | A) के बराबर रहे—इसलिए conditionals non-truth-conditional हैं।',
           layer1_whatIsIt:
             'Dorothy Edgington (1986, 2003) argues that ordinary indicative conditionals do not have truth-conditions at all—they do not state propositions that are true or false. Instead, uttering or believing “If A, then B” is a suppositional act: judging or expressing confidence in B under the supposition of A, measured by conditional probability Pr(B | A).',
           layer2_whyItMattersAndAnalogy:
@@ -609,6 +703,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: '“What If?” Suppositional Reasoning and Epistemic Uncertainty',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '"What if?" (2003) में Edgington दिखाती हैं कि इंसान अनिश्चित हालात में सत्य-असत्य की तालिका नहीं देखता, बल्कि मन में simulation चलाता है। जब आप दोस्त से पूछते हैं "अगर ट्रेन cancel हो गई, तो क्या तुम बस लोगे?" या आदेश देते हैं "अगर अलार्म बजे, तो बाहर निकल जाना," तो साफ दिखता है कि ये कोई सच-झूठ बताने वाले वाक्य नहीं, बल्कि किसी supposition के तहत सोचे गए सवाल और निर्देश हैं।',
+          simpleDeepHi:
+            'Edgington (2003) suppositionalism के पक्ष में तीन सबूत देती हैं: (1) Conditional questions और imperatives जिनका कोई truth-value नहीं होता; (2) Psychology के "defective truth-table" प्रयोग, जहां लोग झूठे antecedent वाले "if" को सच कहने के बजाय "irrelevant / void" मानते हैं; और (3) Uncertain modus ponens जैसी inference rules जो probabilistically coherent रहती हैं।',
           layer1_whatIsIt:
             'In “What if? Questions about conditionals” (2003), Edgington extends her suppositional account to cognitive psychology, conditional questions, and human hypothetical reasoning, showing how agents navigate uncertainty by mentally simulating “what if A?” rather than evaluating truth-tables or distant worlds.',
           layer2_whyItMattersAndAnalogy:
@@ -628,6 +726,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Kölbel on Compounds of Conditionals and Quantification',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Max Kölbel (2000) Edgington से एक सीधा सवाल पूछते हैं—जिसे Frege–Geach embedding problem कहते हैं। आप एक अकेले नियम "अगर यहां गाड़ी खड़ी की, तो जुर्माना लगेगा" को बिना सच-झूठ के समझा सकते हैं, लेकिन "हर वो गाड़ी मालिक जो एक घंटे से ज्यादा रुकेगा, अगर यहां पार्क करेगा तो जुर्माना देगा" या दो अलग-अलग शर्तों के "and" को कैसे समझाएंगे? यहीं पर बिना truth-values के अर्थ जोड़ना मुश्किल हो जाता है।',
+          simpleDeepHi:
+            'Kölbel (2000) दिखाते हैं कि Edgington सरल negations ("Not (if A, B)" को "If A, ¬B" के रूप में) और एक ही antecedent वाली iterations को तो जैसे-तैसे संभाल लेती हैं, लेकिन अलग-अलग antecedents वाले conditionals के conjunctions और quantified conditionals (∀x (if Fx, Gx)) में compositional semantics का बड़ा gap सामने आ जाता है।',
           layer1_whatIsIt:
             'In “Edgington on compounds of conditionals” (2000), Max Kölbel tests Edgington’s non-truth-conditional expressivism against the Frege–Geach embedding problem, arguing that while Edgington sketches ad hoc treatments of negations, disjunctions, and iterated conditionals, her framework breaks down on conjunctions of conditionals and quantified conditionals.',
           layer2_whyItMattersAndAnalogy:

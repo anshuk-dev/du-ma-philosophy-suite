@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Pinch your arm and you feel a sharp sting; listen to a favorite song and you feel sudden joy. Inside your skull, however, scientists only find electrical impulses and wet gray brain cells. Philosophy of Mind (Western) confronts one of life’s deepest puzzles: how do vivid feelings, beliefs, and conscious experiences fit inside a physical universe? First, we compare dualism (mind and body are distinct) with physicalism (everything is fundamentally physical), including computer-like functionalism. Next, we ask how thoughts can actually move your hand if physics already explains every muscle twitch. Then we meet two bold extremes: eliminativism (common-sense beliefs are flawed myths) and panpsychism (mind-like qualities exist everywhere). Finally, we weigh emergentism and quantum consciousness claims.',
+    simpleOverviewHi:
+      'हाथ पर चुटकी काटते ही आपको तेज दर्द महसूस होता है, और कोई पसंदीदा गाना सुनते ही खुशी की लहर दौड़ जाती है। लेकिन आपकी खोपड़ी के अंदर वैज्ञानिकों को सिर्फ बिजली के झटके और गीली धूसर कोशिकाएं (neurons) ही मिलती हैं। **Philosophy of Mind (Western)** जीवन की इसी सबसे बड़ी पहेली से जूझती है: भौतिक दुनिया के अंदर सजीव एहसास, विश्वास और चेतना कैसे फिट बैठते हैं? इस course की चार units में हम पहले **Dualism** और **Physicalism** (साथ ही कंप्यूटर जैसे **Functionalism**) की तुलना करते हैं; फिर **Mental Causation** की समस्या देखते हैं, **Eliminativism** और **Panpsychism** के दो विपरीत रास्तों पर चलते हैं, और अंत में **Emergentism**, **Biological Naturalism** तथा **Quantum Consciousness** के दावों को परखते हैं।',
     whatIsIt:
       'Philosophy of Mind (Western)—DU M.A. Elective DSE 2—tackles humanity’s most intimate enigma: **how conscious experience, beliefs, pains, and desires fit inside a physical universe governed by neurobiology and fundamental physics**. Spanning **Cartesian Dualism, Physicalism, Functionalism, Jaegwon Kim’s Mental Causation Exclusion Problem, Churchland’s Eliminativism, Russellian Panpsychism, Strong Emergentism, Searle’s Biological Naturalism, and Quantum-Consciousness debates**, this paper traces the full dialectical map of contemporary mind science.',
     whyItMatters:
@@ -62,12 +64,18 @@ const suite: CourseStudySuite = {
         'This unit maps the foundational battleground between **Dualism** and **Physicalism** via **Howard Robinson (2023)** (*SEP*: Substance vs. Property Dualism and classical arguments), **Andreas Elpidorou (2018)** (*Topoi*: **Hempel’s Dilemma**, Supervenience, and the definition of Physicalism), and **Jerry Fodor (1981)** (*Scientific American*: historic arc from dualism and behaviorism to functionalist software).',
       simpleIntro:
         'When you decide to lift a coffee cup, did an invisible non-physical mind push your physical arm, or is your mind simply your brain at work? This unit introduces the classic clash between dualism—the view championed since Descartes that mind and matter are fundamentally different—and physicalism, the modern view that everything rests on physical stuff. Using Howard Robinson’s map of dualisms, Andreas Elpidorou’s analysis of physicalism (and Hempel’s Dilemma: does ’physical’ mean today’s incomplete physics or some unknown future physics?), and Jerry Fodor’s classic survey, we trace how philosophers moved from behaviorism and brain-identity toward functionalism: treating the mind like software running on brain hardware.',
+      simpleIntroHi:
+        'जब आप कॉफी का कप उठाने का फैसला करते हैं, तो क्या किसी अदृश्य अभौतिक मन ने आपके हाथ को धक्का दिया, या आपका मन खुद आपके दिमाग के काम करने का ही एक तरीका है? यह unit **Dualism** (Descartes की वह सोच कि मन और शरीर बिल्कुल अलग हैं) और **Physicalism** (कि सब कुछ भौतिक तत्वों पर टिका है) की सीधी भिड़ंत से शुरू होती है। **Howard Robinson**, **Andreas Elpidorou** (और **Hempel’s Dilemma**) तथा **Jerry Fodor** के ज़रिए हम देखते हैं कि कैसे विचारक behaviorism और brain-identity से आगे बढ़कर **Functionalism**—यानी दिमाग के hardware पर चलने वाले software—तक पहुँचे।',
       readingGuides: [],
       concepts: [
         {
           id: 'u1_c1',
           name: 'Varieties of Dualism & Classic Mind–Body Arguments (Robinson 2023; Fodor 1981)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'मन के दर्शन में **Dualism** मानता है कि मानसिक अनुभव पूरी तरह भौतिक पदार्थ में नहीं समा सकते। इसके दो बड़े रूप हैं: **Substance Dualism** (जहाँ मन और शरीर दो बिल्कुल अलग चीज़ें हैं, जैसे मशीन पर बैठा कोई अदृश्य भूत) और **Property Dualism** (जहाँ एक ही भौतिक दिमाग है, पर उसके पास कुछ ऐसे अनुभव वाले गुण—**qualia**—हैं जिन्हें भौतिकी नहीं पकड़ पाती)।',
+          simpleDeepHi:
+            'Howard Robinson (2023) दिखाते हैं कि **Substance Dualism** को राजकुमारी Elisabeth का सबसे बड़ा सवाल अटकाता है: बिना आकार-भार वाली आत्मा भौतिक न्यूरॉन्स को धक्का कैसे दे सकती है? वहीं **Property Dualism** अक्सर **Epiphenomenalism** के खतरे में फंस जाता है—यानी दिमाग तो एहसास पैदा करे, पर आपका दर्द या विचार कभी शरीर के काम पर असर न डाल सके।',
           layer1_whatIsIt:
             'In philosophy of mind, **Dualism** denies that mentality reduces cleanly to physical matter alone—holding that mind and body (or mental properties and physical brain states) belong to fundamentally distinct ontological kinds (**Howard Robinson 2023**). It divides principally into **(1) Substance Dualism** (Descartes’s two distinct substances: spatially extended body *res extensa* vs. non-spatial thinking mind *res cogitans*) and **(2) Property Dualism** (holding there is *only one* physical brain-substance, yet it generates **irreducibly non-physical conscious properties / qualia**).',
           layer2_whyItMattersAndAnalogy:
@@ -85,6 +93,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Defining Physicalism Cleanly: Supervenience & Hempel’s Dilemma (Elpidorou 2018)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**Physicalism** कहता है कि ’सब कुछ भौतिक है या भौतिक पर टिका है।’ लेकिन जब कोई कहे कि ’दुनिया में सब कुछ **Physics** तय करती है’, तो तुरंत **Hempel’s Dilemma** सामने आता है: आपका मतलब **आज की physics** से है (जो अभी अधूरी है, इसलिए यह दावा झूठा होगा), या **भविष्य की पूरी physics** से (जिसके बारे में अभी कुछ पता ही नहीं, तो शायद उसमें चेतना भी जुड़ जाए)?',
+          simpleDeepHi:
+            'Andreas Elpidorou (2018) इसके दो हल समझाते हैं: पहला, **Via Negativa** (भविष्य की physics को इस तरह समझना कि उसमें कोई बुनियादी मानसिक तत्व या भूत शामिल नहीं है); और दूसरा, यह समझना कि केवल **Global Supervenience** (कि भौतिक बदलने पर मानसिक बदले) काफी नहीं है, बल्कि मन को भौतिक पर **grounding / realization** से टिकना होगा।',
           layer1_whatIsIt:
             'In *"Introduction: The Character of Physicalism"* (*Topoi* 37, 2018, pp. 435–455), **Andreas Elpidorou** examines how physicalists even *formulate* their core slogan—**"Everything is physical (or grounded in / determined by the physical)"**—without turning it into an immediate falsehood or vacuous truism. Two formidable obstacles govern this challenge: formulating the right **dependence relation** (**Supervenience** vs. **Grounding / Identity**) and surviving **Hempel’s Dilemma** (`what counts as "physical"?`).',
           layer2_whyItMattersAndAnalogy:
@@ -102,6 +114,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Fodor (1981): From Behaviorism & Type-Identity to Functionalist Software',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Jerry Fodor (1981) बताते हैं कि बीसवीं सदी का **Physicalism** तीन चरणों से गुजरा: पहले **Logical Behaviorism** ने कहा मन केवल बाहरी व्यवहार है, पर वह मन के अंदरूनी विचारों के जाल को नहीं पकड़ पाया। फिर **Type-Identity** ने कहा दर्द बराबर C-fibers का जलना है, लेकिन दूसरे ग्रह के जीव अलग दिमाग से भी दर्द महसूस कर सकते हैं! तब आया **Functionalism**, जो मन को दिमाग के hardware पर चलने वाले **software** जैसा देखता है।',
+          simpleDeepHi:
+            'Fodor साफ करते हैं कि **Behaviorism** विश्वास और इच्छा के आपसी तालमेल (**belief-desire holism**) से टूटता है (छाता उठाना इस पर भी निर्भर है कि आप भीगना चाहते हैं या नहीं)। वहीं **Functionalism** मानसिक अवस्था को उसके **causal role** (input–state–output) से परिभाषित करता है और **token physicalism** के ज़रिए विविध जीवों में मन को संभव मानता है—भले ही **qualia** (दर्द के असली एहसास) पर यह अभी भी जूझता है।',
           layer1_whatIsIt:
             'In his lucid classic *"The Mind-Body Problem"* (*Scientific American* 244(1), 1981, pp. 114–123), Jerry Fodor charts why **Physicalism** shifted across twentieth-century philosophy through three competing models: **(1) Logical Behaviorism** (reducing mind purely to outer stimulus–response), **(2) Central-State Type Identity** (*mind = brain tissue*), and **(3) Functionalism**—Fodor’s revolutionary insight that mental states are defined by their **causal computational role** (*software*), allowing identical minds to run on **radically different physical hardware**.',
           layer2_whyItMattersAndAnalogy:
@@ -194,12 +210,18 @@ const suite: CourseStudySuite = {
         'This unit dissects **what mental states are** and **whether non-reductive minds can actually cause physical bodily actions** through **Hilary Putnam’s** pathbreaking critiques (*"The Nature of Mental States"* & *"Brains and Behavior"* in Chalmers) and **Jaegwon Kim’s** classic **"The Many Problems of Mental Causation"** (*Mind in a Physical World*, 2000, pp. 28–56).',
       simpleIntro:
         'Suppose a Stoic ’Super-Spartan’ feels terrible pain inside yet never winces or cries out—does that prove mental states aren’t just outward behavior? Hilary Putnam thought so! He also pointed out multiple realizability: both humans (made of neurons) and hypothetical octopuses or silicon robots can feel pain or compute beliefs, proving mental states depend on functional roles rather than one specific brain chemical. Yet Jaegwon Kim raises a razor-sharp headache: if every physical movement in your arm already has a complete physical cause in your brain, what causal work is left for a non-reductive mental state without overstuffing reality? This is the famous exclusion problem of mental causation.',
+      simpleIntroHi:
+        'मान लीजिए कोई बेहद सख्त ’Super-Spartan’ अंदर से भयंकर दर्द महसूस कर रहा है, पर वह न कराहता है और न चेहरे पर शिकन लाता है—क्या इससे साबित नहीं होता कि मन सिर्फ बाहरी व्यवहार नहीं है? **Hilary Putnam** ने इसी से Behaviorism को गिराया, और **Multiple Realizability** के तर्क से दिखाया कि इंसान और ऑक्टोपस या रोबोट अलग बनावट के बावजूद एक ही मानसिक काम कर सकते हैं। लेकिन तभी **Jaegwon Kim** एक बड़ी मुश्किल खड़ी कर देते हैं: अगर आपके हाथ के हर हिलने का पूरा कारण पहले से ही दिमाग की भौतिक गति में मौजूद है, तो अलग मानसिक कारण के लिए क्या जगह बची?',
       readingGuides: [],
       concepts: [
         {
           id: 'u2_c1',
           name: 'Putnam’s Critique of Logical Behaviorism: "Super-Spartans" & Perfect Actors',
           tier: 'Basic',
+          simpleBasicsHi:
+            '**Hilary Putnam** ने ’Super-Spartans’ की अनोखी कहानी से **Logical Behaviorism** (कि ’दर्द’ का मतलब ही कराहना या चोट सहलाना है) पर हमला किया। सोचिए एक ऐसे समाज की कल्पना करें जहाँ लोग बचपन से इस तरह प्रशिक्षित हों कि भयानक दर्द में भी वे बिल्कुल शांत मुस्कुराते रहें और कोई हरकत न करें—क्या आप कहेंगे कि उन्हें दर्द हो ही नहीं रहा? बिल्कुल नहीं!',
+          simpleDeepHi:
+            'Putnam ’पोलियो के वायरस और उसके लक्षण’ की उपमा देते हैं: जैसे बुखार या लकवा पोलियो का लक्षण है, खुद वायरस नहीं (तभी तो बिना लक्षण के भी वायरस हो सकता है), वैसे ही रोना-चीखना दर्द का बाहरी संकेत है, खुद **pain** नहीं। इससे वह behaviorist दावा भी टूट जाता है जो इसे केवल छिपे **dispositions** से बचाने की कोशिश करता है।',
           layer1_whatIsIt:
             'In *"Brains and Behavior"* (*Chalmers #7*), Hilary Putnam launches an unforgettable thought-experiment assault on **Analytical / Logical Behaviorism** (the doctrine claiming *"pain"* literally *means* nothing more than a behavioral disposition to wince, groan, and nurse wounds). Imagine a society of heroic **"Super-Spartans"** trained over generations to endure scorching pain with stony poker-faces and zero outward groans (`refuting "pain entails wincing"`)—alongside **"Perfect Actors"** faking flawless groans while feeling zero pain inside!',
           layer2_whyItMattersAndAnalogy:
@@ -217,6 +239,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Putnam’s Multiple Realizability Argument & Turing-Machine Functionalism',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Putnam ने **Multiple Realizability** से **Type-Identity Theory** (’हर दर्द सिर्फ मानव जैसी C-fibers की गतिविधि है’) को भी गिराया। सोचिए एक पीतल की चाबी वाली घड़ी, एक क्वार्ट्ज डिजिटल घड़ी और एक परमाणु घड़ी—तीनों अलग सामग्री से बनी हैं, फिर भी तीनों सचमुच समय बताती हैं! ठीक वैसे ही इंसान, ऑक्टोपस या एलियन बिल्कुल अलग दिमाग होने पर भी एक जैसा **pain** महसूस कर सकते हैं।',
+          simpleDeepHi:
+            'Putnam **Pain = C-fibers** जैसी प्राकृतिक पहचान को खारिज करके **Turing-Machine / Probabilistic Automaton Functionalism** रखते हैं, जहाँ कोई मानसिक अवस्था अपने **causal-functional role** से पहचानी जाती है, न कि अपने रासायनिक पदार्थ से। हालांकि आगे चलकर इस मॉडल को **China Brain** (जहाँ पूरा देश मिलकर न्यूरॉन्स जैसा काम करे पर क्या उसमें चेतना होगी?) और **Kim’s Exclusion** से कड़ी चुनौती मिलती है।',
           layer1_whatIsIt:
             'In *"The Nature of Mental States"* (*orig. "Psychological Predicates"*, Chalmers #11), Hilary Putnam formulates the **most influential anti-reductionist argument of the twentieth century**: **Multiple Realizability**. Even if every human pain correlates with mammalian **C-fiber firing**, declaring **Pain = C-fiber stimulation** (*Mind–Brain Type-Identity Theory*) commits an impossible empirical gamble—because **octopuses, reptiles, hypothetical silicon Martians, or alien AI** can realize the **exact same functional pain-state** inside utterly unrelated chemical or electronic hardware!',
           layer2_whyItMattersAndAnalogy:
@@ -234,6 +260,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Jaegwon Kim (2000): The Exclusion / Supervenience Problem of Mental Causation',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '**Jaegwon Kim** (2000) **Non-Reductive Physicalism** के भीतर छिपा एक तीखा विरोधाभास उजागर करते हैं। मान लीजिए आपका मन चाहा (`M`: सिरदर्द की गोली लेना) और आपका हाथ उठा (`P*`)। लेकिन **Causal Closure of Physics** कहती है कि हाथ उठने के लिए आपके दिमाग की पिछली भौतिक स्थिति (`P`) अकेले 100% काफी थी! तो अगर `P` ने पूरा काम खुद कर दिया, तो फिर गैर-भौतिक `M` ने क्या किया?',
+          simpleDeepHi:
+            'Kim दिखाते हैं कि तीन प्यारी मान्यताएं—**Supervenience**, **Causal Closure**, और **Exclusion Axiom** (एक घटना के दो अलग-अलग पूरे पर्याप्त कारण नहीं हो सकते, वरना **overdetermination** होगा)—एक साथ नहीं रह सकतीं। नतीजा यह कि या तो `M` केवल निष्क्रिय दर्शक (**Epiphenomenalism**) रह जाता है, या हमें मान लेना होगा कि मानसिक अवस्थाएं अपने भौतिक **realizers** में **Functional Reduction** से समा जाती हैं।',
           layer1_whatIsIt:
             'In *"The Many Problems of Mental Causation"* (*Mind in a Physical World*, MIT Press, 2000, pp. 28–56), Jaegwon Kim exposes a devastating logical crisis trapping **Non-Reductive Physicalism** (the dominant orthodoxy born from Davidson, Fodor, and Putnam!). Non-reductive physicalists want **three comforting things at once**: **(1)** minds **supervene** on physical brains without being reducible to brain states (`Mental ≠ Physical`), **(2)** physical reality is **causally closed**, AND **(3)** mental desires/pains genuinely **cause** physical actions (`My headache makes me grab aspirin!`). Kim’s famous **Supervenience / Causal Exclusion Argument** proves **you CANNOT keep all three without either *reducing* mind to physics OR surrendering mental causation to *Epiphenomenalism*!**',
           layer2_whyItMattersAndAnalogy:
@@ -327,12 +357,18 @@ const suite: CourseStudySuite = {
         'This unit explores two bold extremes born when both dualism and standard physicalism seem deadlocked: **Paul Churchland’s Eliminative Materialism** (*"The Evolving Fortunes of Eliminative Materialism"*, 2007, pp. 160–181—abandoning **Folk Psychology** like phlogiston for neurocomputational vectors) and **Philip Goff’s Panpsychism** (*"Panpsychism"*, *Blackwell Companion to Consciousness*, 2017, pp. 106–124—placing consciousness inside the intrinsic nature of physical matter while facing the **Combination Problem**).',
       simpleIntro:
         'Every day we say things like ’Maya opened the fridge because she believed milk was inside and desired tea.’ What if that entire everyday ’folk psychology’ is as mistaken as blaming fever on evil spirits? Paul Churchland’s eliminative materialism argues that future neuroscience may discard beliefs and desires altogether rather than neatly matching them to brain states. Moving in the exact opposite direction, Philip Goff defends panpsychism: perhaps Galileo left consciousness out when he stripped reality down to math, and basic matter itself carries simple proto-conscious qualities on the inside. Together, these bold extremes force us to rethink what science leaves out.',
+      simpleIntroHi:
+        'हम हर दिन कहते हैं, ’माया ने फ्रिज खोला क्योंकि उसे लगा अंदर दूध है और वह चाय पीना चाहती थी।’ क्या हो अगर ’विश्वास’ और ’इच्छा’ वाली यह पूरी आम समझ (**folk psychology**) उतनी ही गलत निकले जैसे कभी लोग बुखार को बुरी आत्मा का असर मानते थे? **Paul Churchland** का **Eliminative Materialism** कहता है कि भविष्य का neuroscience इन शब्दों को कूड़े में फेंक देगा। इसके ठीक उलट, **Philip Goff** **Panpsychism** का बचाव करते हैं: शायद Galileo ने दुनिया को सिर्फ गणित में नापकर चेतना को बाहर छोड़ दिया था, और पदार्थ के सबसे छोटे कणों के भीतर भी अनुभव का एक बुनियादी पहलू मौजूद है।',
       readingGuides: [],
       concepts: [
         {
           id: 'u3_c1',
           name: 'Paul Churchland: Eliminative Materialism & Collapse of Folk Psychology (2007)',
           tier: 'Basic',
+          simpleBasicsHi:
+            '**Paul Churchland** (2007) दावा करते हैं कि हमारी रोजमर्रा की **Folk Psychology** (’विश्वास, इच्छा, डर’) कोई पत्थर की लकीर नहीं, बल्कि एक बहुत पुरानी और नाकाम वैज्ञानिक थ्योरी है। याद कीजिए पहले लोग आग जलने को ’Phlogiston’ नाम के काल्पनिक पदार्थ से समझाते थे, पर ऑक्सीजन की खोज के बाद रसायन विज्ञान ने उस शब्द को जोड़ने के बजाय पूरी तरह हटा (**eliminate**) दिया—Churchland के अनुसार दिमाग का विज्ञान भी यही करेगा।',
+          simpleDeepHi:
+            'Churchland **Folk Psychology** की तीन बड़ी कमियाँ गिनते हैं: यह नींद, सीखने, मानसिक रोग या Alzheimer’s पर कुछ नहीं बता पाती; यह 2,500 सालों से एक जगह अटकी हुई है; और यह **neural network / vector coding** की भाषा से बिल्कुल मेल नहीं खाती। जब आलोचक कहते हैं कि ’Churchland का यह विश्वास रखना ही उनके सिद्धांत को झूठा साबित करता है’, तो वे इसे ’vitalism’ की पुरानी गलती जैसा बताकर खारिज कर देते हैं।',
           layer1_whatIsIt:
             'In *"The Evolving Fortunes of Eliminative Materialism"* (2007, pp. 160–181; plus Suggested Reading #10), Paul Churchland champions **Eliminative Materialism (EM)**: the startling hypothesis that our everyday common-sense framework of **"beliefs," "desires," "hopes," and "propositional attitudes" (Folk Psychology)** is *not* an indisputable eternal bedrock, nor even smoothly *reducible* to brain neurons—it is a **deeply flawed, stagnant, prescientific empirical theory** destined to be **eliminated and replaced wholesale** by mature **computational neuroscience**, just as **caloric fluid**, **phlogiston**, and **witchcraft** vanished from chemistry and medicine!',
           layer2_whyItMattersAndAnalogy:
@@ -350,6 +386,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Philip Goff (2017): Panpsychism, Galileo’s Error & Russellian Monism',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'क्या **Panpsychism** का मतलब यह है कि आपकी कॉफी का मग या सड़क का पत्थर भी बैठकर अपने बिल की चिंता कर रहा है? **Philip Goff** (2017) साफ कहते हैं—बिल्कुल नहीं! **Panpsychism** बस यह मानता है कि ब्रह्मांड के सबसे छोटे बुनियादी कणों में बेहद सरल, कच्चा अनुभव (**proto-experience**) होता है, और जब वे कण दिमाग की तरह जटिल ढंग से जुड़ते हैं, तो हमारी गहरी चेतना बनती है।',
+          simpleDeepHi:
+            'Goff **Russellian Panpsychism** के पक्ष में ’Galileo’s Error’ और Eddington–Russell का **Intrinsic Nature Argument** रखते हैं: आधुनिक गणितीय भौतिकी केवल यह बताती है कि कण बाहर से एक-दूसरे के साथ क्या *करते* हैं (relational/dispositional structure), पर यह नहीं बताती कि वे अपने *भीतर* क्या हैं। चेतना उसी पदार्थ की **intrinsic nature** है—हालांकि इसके सामने यह बड़ी चुनौती आती है कि छोटे अनुभव जुड़कर एक बड़ा अनुभव कैसे बनते हैं (**Combination Problem**)।',
           layer1_whatIsIt:
             'In *"Panpsychism"* (*Blackwell Companion to Consciousness*, 2017, pp. 106–124), **Philip Goff** revives one of philosophy’s oldest radical solutions to consciousness: **Panpsychism**—the view that **consciousness (phenomenal experience / proto-experience) is a fundamental and ubiquitous feature of the physical universe**, present in simple micro-forms right down at the level of fundamental physics (**electrons, quarks**), out of which human and animal brains organize rich conscious life.',
           layer2_whyItMattersAndAnalogy:
@@ -367,6 +407,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Eliminativism vs. Panpsychism: The Subjectivity–Science Crossroads',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'एक साथ रखे जाने पर **Churchland** और **Goff** एक ही मोड़ के दो बिल्कुल उल्टे रास्ते दिखाते हैं: दिमाग के भौतिक समीकरणों और हमारे भीतर के सजीव एहसास में फर्क देखकर Churchland भीतर के एहसास की कहानी को झूठा बताकर छोड़ देते हैं, जबकि Goff इस एहसास को सबसे पक्का सच मानकर खुद भौतिक विज्ञान की समझ को भीतर से बड़ा करना चाहते हैं।',
+          simpleDeepHi:
+            'दोनों के बीच तीन तीखे टकराव हैं: (1) **First-person datum** पर—Goff चेतना के होने को Descartes से भी ज्यादा अटल सच मानते हैं, जबकि Churchland इसे खराब मानचित्र कहते हैं; (2) **Science के दायरे** पर—Churchland सिर्फ third-person neurocomputation को अंतिम मानते हैं, जबकि Goff कहते हैं कि भौतिकी **intrinsic nature** पर चुप है; और (3) दोनों के खतरे—एक ओर **Elimination** की अवास्तविकता, दूसरी ओर **Combination Problem**।',
           layer1_whatIsIt:
             'Placed together in DU DSE 2 Unit 3, **Paul Churchland’s Eliminative Materialism** and **Philip Goff’s Panpsychism** represent **diametrically opposite diagnoses of the Explanatory Gap**: facing the glaring mismatch between objective brain equations and subjective consciousness, **Churchland** sacrifices folk subjectivity to neurocomputational objectivity (**"There are no folk mental sentences—only neural vector spaces!"**), whereas **Goff** rewrites physics’ ontology around universal subjectivity (**"There is no purely insentient matter—physics describes only the outer behavior of experiential reality!"**).',
           layer2_whyItMattersAndAnalogy:
@@ -459,12 +503,18 @@ const suite: CourseStudySuite = {
         'This unit examines cutting-edge scientific and naturalistic approaches to consciousness: **Gerald Vision’s (2017)** rigorous taxonomy of **Emergentism** (*Weak vs. Strong Emergence* & **downward causation**), **John R. Searle’s (2007)** **Biological Naturalism** (*"Dualism Revisited"*, dismantling Descartes’s false *mental/physical* dichotomy to honor **first-person subjectivity** naturally inside brains), and **Valia Allori’s (2021)** philosophy-of-physics critique of **Quantum Mechanics and Consciousness**.',
       simpleIntro:
         'Water is wet and flows, even though no single hydrogen or oxygen atom is ’wet’ on its own. Could consciousness similarly emerge when billions of neurons interact in complex ways? Gerald Vision distinguishes modest ’weak’ emergence (surprising patterns explained by lower parts) from dramatic ’strong’ emergence (brand-new powers exerting downward causation back onto neurons). John Searle proposes biological naturalism: consciousness is simply a real biological feature caused by brain processes, much like digestion—neither mysterious ghost-dualism nor crude reductionism. Finally, Valia Allori tests trendy claims linking consciousness to quantum mechanics, separating genuine physics from speculative leaps.',
+      simpleIntroHi:
+        'पानी गीला होता है और बहता है, जबकि हाइड्रोजन या ऑक्सीजन के किसी एक अकेले परमाणु में कोई ’गीलापन’ नहीं होता। क्या ठीक इसी तरह अरबों न्यूरॉन्स के आपस में जुड़ने पर चेतना ’उभर’ (**emerge**) सकती है? **Gerald Vision** इस मामूली **Weak Emergence** को चमत्कारी **Strong Emergence** से अलग करते हैं। फिर **John Searle** **Biological Naturalism** देते हैं—जैसे पेट खाना पचाता है, वैसे ही दिमाग एक प्राकृतिक प्रक्रिया से चेतना पैदा करता है। अंत में **Valia Allori** quantum physics और चेतना को जोड़ने वाले लोकप्रिय दावों की सच्चाई जांचती हैं।',
       readingGuides: [],
       concepts: [
         {
           id: 'u4_c1',
           name: 'Gerald Vision (2017): Weak vs. Strong Emergentism & Downward Causation',
           tier: 'Basic',
+          simpleBasicsHi:
+            '**Gerald Vision** (2017) समझाते हैं कि सिर्फ यह कह देना कि दिमाग से चेतना ’emerge’ होती है, तब तक खाली शब्द है जब तक हम **Weak** और **Strong Emergentism** में फर्क न करें। **Weak Emergence** ट्रैफिक जाम या पानी के गीलेपन जैसा है—देखने में नया लगता है, पर नीचे के नियमों से ही पूरा समझा जा सकता है। **Strong Emergence** का मतलब होगा एक ऐसी बिल्कुल नई ताकत का पैदा होना जो नीचे के न्यूरॉन्स को भी नया आदेश (**downward causation**) दे सके।',
+          simpleDeepHi:
+            'Vision दोनों के लिए कड़े पैमाने रखते हैं: **Weak Emergence** सिद्धांत में निचले स्तर के पूरे ज्ञान से समझाया जा सकता है (epistemically surprising पर ontologically reducible), जबकि **Strong Emergence** किसी भी आदर्श सिद्धांत से भी निचले हिस्से से निकाला नहीं जा सकता (**non-deducible**)। हालांकि Strong Emergence के साथ **downward causation** सीधे **Causal Closure of Physics** से टकराने का खतरा उठाता है।',
           layer1_whatIsIt:
             'In *"Emergentism"* (*Blackwell Companion to Consciousness*, 2017, pp. 337–348), **Gerald Vision** clarifies why calling consciousness `"emergent"` from complex neural networks solves nothing unless we cleanly separate **Weak (Epistemic) Emergence** from **Strong (Ontological) Emergence**. Weak emergence merely surprises us (*unexpected global patterns strictly deducible from lower parts*); **Strong Emergence** insists complex wholes generate **wholly novel, irreducible properties carrying genuine *downward causation*** unpredicted even by ideal physics of isolated particles!',
           layer2_whyItMattersAndAnalogy:
@@ -482,6 +532,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'John Searle (2007): "Dualism Revisited" & Biological Naturalism',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**John Searle** (2007) कहते हैं कि **Dualism** और **Eliminativism** दोनों एक ही पुरानी भूल के शिकार हैं—यह मानना कि अगर कोई चीज़ सिर्फ भीतर महसूस होती है (**subjective**), तो वह सच में वैज्ञानिक या भौतिक नहीं हो सकती! Searle एक गिलास पानी का उदाहरण देते हैं: पानी का बहना ऊपर के स्तर का एक असली गुण है जो नीचे के `H₂O` अणुओं से ही पैदा होता है; ठीक वैसे ही **Biological Naturalism** कहता है कि दिमाग की प्रक्रियाएं चेतना को पैदा करती हैं।',
+          simpleDeepHi:
+            'Searle **ontologically subjective** (यानी जिसका होना केवल किसी के अनुभव करने पर निर्भर हो, जैसे दर्द) और **epistemically objective** (जिसे विज्ञान से सच या झूठ जांचा जा सके) में बड़ा फर्क करते हैं। उनके अनुसार दिमाग में चेतना का **causal reduction** तो मुमकिन है (दिमाग ही इसे पैदा और स्थित करता है), लेकिन इसकी वजह से हमारे पहले-व्यक्ति के अनुभव का **ontological elimination** नहीं किया जा सकता।',
           layer1_whatIsIt:
             'In *"Dualism Revisited"* (*Journal of Physiology* 101, 2007, pp. 169–178), **John R. Searle** argues that nearly a century of Western philosophy of mind—including **Cartesian Dualism, Behaviorism, Computational Functionalism, and Eliminativism**—got trapped inside **the exact same disastrous mistake inherited from Descartes**: assuming **"objective physical reality"** and **"first-person subjective consciousness"** are mutually exclusive categories! Replacing both poles with **Biological Naturalism**, Searle holds consciousness is **caused entirely by lower-level neurobiological brain processes** and **realized right inside the brain** as a natural higher-level feature—precisely like **digestion** in stomachs or **liquidity** in water!',
           layer2_whyItMattersAndAnalogy:
@@ -499,6 +553,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Valia Allori (2021): Quantum Mechanics and Consciousness Critically Assessed',
           tier: 'Expert',
+          simpleBasicsHi:
+            'आजकल कई लोकप्रिय किताबें कहती हैं, ’Quantum physics साबित करती है कि इंसान की चेतना ही लहरों को ठोस दुनिया में बदलती है!’ भौतिक विज्ञानी और दार्शनिक **Valia Allori** (2021) एक सीधा नियम याद दिलाती हैं: ’दो अलग रहस्यों (Quantum Mechanics + Consciousness) को आपस में चिपका देने से वे एक-दूसरे का हल नहीं बन जाते!’ वे Wigner और Penrose के दावों को सख्त विज्ञान की कसौटी पर परखती हैं।',
+          simpleDeepHi:
+            'Allori दिखाती हैं कि **Quantum Measurement Problem** के कारण ही Wigner की **consciousness-collapse** और Penrose–Hameroff की **Orch-OR** (microtubules) थ्योरी जन्मी। लेकिन आधुनिक **Bohmian mechanics, GRW** और **Decoherence** बिना किसी ’चेतन दर्शक’ की मदद के ही measurement की समस्या हल कर देते हैं—और वैसे भी quantum स्तर की अनिश्चितता यह नहीं समझाती कि लाल रंग या दर्द *कैसा महसूस होता है* (`qualia`)।',
           layer1_whatIsIt:
             'In *"Contemporary Echoes of the World Soul: Quantum Mechanics and Consciousness"* (2021, in Wilberding *World Soul*, pp. 320–342), physicist-philosopher **Valia Allori** turns a rigorous scientific magnifying glass onto the recurring modern dream linking **Quantum Mechanics (`QM`)** to **Consciousness**—evaluating **Wigner-style observer-collapse claims, Penrose–Hameroff’s microtubule *Orch-OR*, and David Bohm’s pilot-wave holism** against clean **realist quantum foundations (`GRW / Bohmian Mechanics / Many-Worlds`)**.',
           layer2_whyItMattersAndAnalogy:

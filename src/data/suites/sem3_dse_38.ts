@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Why do giraffes have long necks, why do worker bees sacrifice themselves for the hive, and does ’human nature’ even exist as one fixed blueprint? Biology reveals astonishing facts about life, yet behind those facts lie tough philosophical puzzles that microscopes alone cannot settle. This course explores the philosophy of biology—asking what scientists really mean by ’natural selection,’ ’design,’ ’genes,’ and ’altruism.’ Across four units, we trace Darwin’s core logic, ask whether evolution selects whole groups or selfish genes, discover why modern genetics makes a single ’gene for X’ hard to pin down, and test whether human behavior can be reduced purely to biology.',
+    simpleOverviewHi:
+      'जिराफ की गर्दन इतनी लंबी क्यों होती है, मधुमक्खियां छत्ते को बचाने के लिए अपनी जान क्यों दे देती हैं, और क्या ’इंसानी फितरत’ (**human nature**) नाम का कोई एक पक्का खांचा होता भी है? जीवविज्ञान हमें जीवन के हैरतअंगेज तथ्य देता है, लेकिन उनके पीछे कई दार्शनिक पहेलियां छिपी हैं जिन्हें अकेला माइक्रोस्कोप नहीं सुलझा सकता। यह कोर्स **Philosophy of Biology** की पड़ताल करता है—जहां हम समझते हैं कि **Natural Selection**, **Design**, **Genes**, और **Altruism** का असली मतलब क्या है। चार units में हम **Darwin** के तर्क, **units of selection**, आधुनिक जेनेटिक्स में ’जीन’ की उलझन, और **reductionism** व इंसान की प्रकृति से जुड़ी बहसों को देखते हैं।',
     whatIsIt:
       '**Philosophy of Biology (`DU DSE 38 / CBCS PHIL 320`, 4 Credits)** investigates the foundational concepts, explanatory strategies, and metaphysical implications of modern evolutionary and molecular biology. Far from merely repeating textbook genetics, the course asks four deep philosophical questions: *(1)* What kind of causal process is **natural selection**, and why does biology require **population thinking** rather than physics-style universal laws? *(2)* At what **levels** (`gene, organism, group`) does selection act, when is a trait a genuine **adaptation** versus an architectural constraint, and can Darwinian biology make sense of **biological design and function** without an intelligent designer? *(3)* After genomics and **Evo-Devo**, **are there still unitary “genes”**, and are population genetics equations (`Hardy–Weinberg`) causal forces or statistical summaries? *(4)* Can classical biology **reduce** to molecular chemistry, does evolutionary lineage thinking dismantle essentialist **“human nature”**, and how can **altruism** evolve in a competitive Darwinian world?',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Maps the relationship between philosophy and biology (**Peter Godfrey-Smith 2014**, *Philosophy of Biology*, pp. 1–10), reconstructs **Charles Darwin’s (1876)** classical mechanism of natural selection (*The Origin of Species*, Ch. 4), and analyzes **Ernst Mayr (1986)** and **Christopher Stephens** (*“Natural Selection”*, pp. 111–127) on population thinking, the fitness tautology objection, probabilistic propensity, and selection versus genetic drift.',
       simpleIntro:
         'Everyone knows the slogan ’survival of the fittest,’ yet that simple phrase hides deep traps. If ’the fittest’ just means ’whoever happened to survive,’ then ’survival of the fittest’ only says ’survivors survive’—an empty circle! This unit unpacks how philosophy of biology sharpens Darwin’s great idea. Starting from Darwin’s own clear comparison between farm breeding and wild nature, we examine what turns any collection of organisms into a genuine ’Darwinian population,’ how random chance (’genetic drift’) differs from selection, and whether ’fitness’ is a real tendency or just a bookkeeping score.',
+      simpleIntroHi:
+        '’Survival of the fittest’ यानी सबसे योग्य की जीत—यह नारा हर कोई जानता है, पर इसमें एक बड़ा जाल छिपा है। अगर ’सबसे योग्य’ का मतलब ही ’जो बच गया’ है, तो यह नारा बस इतना कहता है कि ’बचने वाले बचते हैं’—जो बिल्कुल गोल-मोल बात हो जाएगी! इस unit में हम देखते हैं कि **philosophy of biology** कैसे **Darwin** के महान विचार को पैना बनाती है। हम **Godfrey-Smith**, **Darwin** के कबूतर-पालन और प्रकृति की तुलना, **Mayr** के दो-चरणीय चुनाव, और **Stephens** के **fitness propensity** व **genetic drift** को समझते हैं।',
       readingGuides: [
         {
           citation: 'Godfrey-Smith (2014); Darwin (1876); Mayr (1986) / Stephens',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Godfrey-Smith shows why biology doesn’t fit neat physics-style universal laws—it studies messy, historically shaped living populations. Darwin explains natural selection by comparing nature’s slow, silent sifting to a pigeon breeder picking prized traits. Mayr and Stephens clarify how fitness works like a weighted coin’s tendency, distinct from lucky flips.',
           deepInsight:
             'Godfrey-Smith differentiates philosophy of biology from general philosophy of science via population thinking and historical contingency. Darwin’s Origin Ch. 4 models variation, heritability, and differential reproduction, while Mayr’s two-step selection account and Stephens’ propensity interpretation of fitness distinguish causal selection from stochastic genetic drift.',
+          simpleTakeawayHi:
+            '**Godfrey-Smith (2014)** बताते हैं कि जीवविज्ञान भौतिकी के साफ-सुथरे सार्वभौमिक नियमों में नहीं बंधता—यह बदलती और इतिहास से गढ़ी आबादी का अध्ययन करता है। **Darwin (1876)** **natural selection** को ऐसे समझाते हैं जैसे कोई कबूतर पालने वाला खास गुणों वाले पक्षी चुनता है, बस प्रकृति यह काम धीमे और चुपचाप करती है। **Mayr** और **Stephens** साफ करते हैं कि **fitness** किसी भारी सिक्के के झुकने की संभावना जैसी प्रवृत्ति है, न कि सिर्फ एक बार उछालने का तुक्का।',
+          deepInsightHi:
+            '**Godfrey-Smith** **population thinking** और **historical contingency** के ज़रिए **philosophy of biology** को भौतिकी-केंद्रित **philosophy of science** से अलग करते हैं। **Darwin** के *Origin* Ch. 4 में **variation, heritability** और **differential reproduction** का मॉडल है, जबकि **Mayr** की **two-step selection** प्रक्रिया और **Stephens** की **propensity interpretation of fitness** कारणभूत **selection** को संयोगवश **genetic drift** से अलग करते हैं।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Peter Godfrey-Smith (2014): Philosophy of Biology vs. General Philosophy of Science',
           tier: 'Basic',
+          simpleBasicsHi:
+            'एक ऐसे दर्ज़ी की कल्पना कीजिए जिसने जिंदगी भर सिर्फ पत्थर की मूर्तियों के लिए सूट सिले हैं—जहां हर इलेक्ट्रॉन एक जैसा और नियम अटल हैं (भौतिकी जैसा **philosophy of science**)। जब वह दर्ज़ी किसी उगते और बदलते जंगल (जीवविज्ञान) को सूट पहनाने जाता है, तो हर सिलाई फट जाती है! **Peter Godfrey-Smith (2014)** बताते हैं कि जीवविज्ञान का दर्शन सिर्फ रटने या भौतिकी के नियम थोपने का नाम नहीं, बल्कि जीवविज्ञान के अपने अनोखे विचारों को साफ करने का तरीका है।',
+          simpleDeepHi:
+            '**Godfrey-Smith** (2014, pp. 1–10) इस विषय के तीन काम गिनवाते हैं: (1) जीवविज्ञान के अंदर के रूपकों—जैसे **design, selection, information, altruism**—की छानबीन करना; (2) सिर्फ भौतिकी से बने विज्ञान के नियमों को सुधारकर **population thinking** और ऐतिहासिक संयोग को जगह देना; और (3) विकासवाद से दिमाग, नैतिकता और **human nature** की दार्शनिक गुत्थियां सुलझाना।',
           layer1_whatIsIt:
             'In the opening chapter of *Philosophy of Biology* (`2014, pp. 1–10`), **Peter Godfrey-Smith** explains that philosophy of biology is NOT just memorizing textbook biology, nor merely forcing biology into rigid rules borrowed from physics. Instead, philosophers engage biology in **three distinct modes**: *(1)* **Philosophy *of* biology** (`clarifying foundational concepts inside biology, such as fitness, gene, species, and function`), *(2)* **General philosophy of science informed by biology** (`testing accounts of laws, causation, and reduction against a science built on history and variation`), and *(3)* **Using biology to illuminate broad philosophical puzzles** (`human nature, ethics, free will, and mind`).',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Charles Darwin (1876): Chapter 4 Logic of Natural Selection & Darwinian Populations',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'किसान और कबूतर पालने वाले कुछ ही दशकों में कमाल की नस्लें तैयार कर लेते हैं—थोड़ी चौड़ी पूंछ वाले पक्षी चुनकर उन्हीं का प्रजनन कराते हैं (**Artificial Selection**)। **Charles Darwin** (*Origin*, Ch. 4) पूछते हैं: जब यही छंटाई बिना किसी इंसान या कारीगर के, लाखों सालों तक प्रकृति के सीमित संसाधनों के बीच अपने-आप चलती रहे तो क्या होगा? अगर जीवों में अंतर (**variation**) हो, वह बच्चों में जाए (**heredity**), और कुछ ज़्यादा संतान छोड़ें (**differential reproduction**), तो बिना किसी डिजाइनर के जटिल अंग और नई प्रजातियां बन जाती हैं।',
+          simpleDeepHi:
+            '**Darwin (1876, Ch. 4)** चार कड़ियों को जोड़ते हैं: **Artificial Selection** इंसान की पसंद के हिसाब से चलती है, पर **Natural Selection** बिना रुके पूरे जीवन के हर छोटे फायदे पर काम करती है; **Struggle for Existence** सिर्फ लड़ने नहीं बल्कि सीमित साधनों में **differential reproductive success** को बताता है; इसमें **Sexual Selection** (साथी चुनने की होड़) जुड़ती है; और **Divergence of Character** दिखाती है कि कैसे अलग-अलग राह पकड़कर एक मूल पेड़ से कई प्रजातियां फूटती हैं।',
           layer1_whatIsIt:
             'In Chapter 4 (*“Natural Selection; or the Survival of the Fittest”*) of the 6th edition of *The Origin of Species* (`1876`), **Charles Darwin** articulates how complex biological order and speciation arise **without conscious design** whenever three core conditions hold across a population: *(1)* **Phenotypic variation** among individuals, *(2)* **Heritability** (`offspring resemble parents`), and *(3)* **Differential survival and reproductive success** driven by the **struggle for existence** under scarce resources.',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Ernst Mayr (1986) & Christopher Stephens: Two-Step Selection, Fitness Propensity & Genetic Drift',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'कुछ आलोचकों ने कहा कि ’survival of the fittest’ तो एक खाली चक्र है—क्योंकि जो बचा वही ’fittest’ कहलाया! **Ernst Mayr (1986)** और **Christopher Stephens** इसे दो तरह से तोड़ते हैं: पहला, प्रकृति दो कदमों में चलती है—अंधे बदलाव (**blind variation**) और फिर माहौल की कसौटी पर गैर-तुक्का छंटाई (**non-random sorting**)। दूसरा, **fitness** असली नतीजा नहीं, बल्कि किसी भारी सिक्के के ’हेड्स’ आने की संभावना (**propensity**) जैसी ताकत है—जिससे असली चुनाव और महज़ किस्मत वाले बदलाव (**genetic drift**) का फर्क साफ हो जाता है।',
+          simpleDeepHi:
+            '**Mayr** **essentialism** को नकारकर **Population Thinking** लाते हैं, जहां हर व्यक्ति की विविधता ही असली हकीकत है। **Stephens** (pp. 111–127) **Propensity Interpretation of Fitness** से दिखाते हैं कि अगर एक जैसे जुड़वां में से एक पर संयोग से बिजली गिर जाए, तो इसका मतलब यह नहीं कि वह कम ’fit’ था—उसकी संभावित सफलता (**expected offspring**) एक जैसी थी; इस तरह **causal selection** और **stochastic genetic drift** के बीच साफ लकीर खिंचती है।',
           layer1_whatIsIt:
             'Synthesizing **Ernst Mayr’s (1986)** classic essay *“Natural Selection: The Philosopher and the Biologist”* and **Christopher Stephens’s** *“Natural Selection”* (`pp. 111–127`), this concept solves three sharp philosophical puzzles: *(1)* **Mayr’s Two-Step Structure** (`random generation of variation vs. non-random selective sorting`) and **Population Thinking**; *(2)* **The Tautology Objection** against *“survival of the fittest”* and its rescue via the **Propensity Interpretation of Fitness**; and *(3)* separating **Natural Selection** (`causal fitness differences`) from **Genetic Drift** (`random sampling error`).',
           layer2_whyItMattersAndAnalogy:
@@ -210,6 +230,8 @@ const suite: CourseStudySuite = {
         'Examines the hierarchy of evolutionary actors via **Samir Okasha (2008)** (*“The Units and Levels of Selection”*, pp. 138–156), evaluates the scope and limits of adaptationism through **Richard C. Lewontin (1978)** (*“Adaptation”*, *Scientific American* 239(3): 212–230), and clarifies the problem of teleology, artifact analogies, and biological function via **Tim Lewens (2005)** (*“The Problems of Biological Design”*, pp. 177–192).',
       simpleIntro:
         'Look at an eagle’s eye or a spider’s web: they seem crafted by a master engineer, yet evolution has no conscious designer. How do we tell when a trait—like a bird’s bright tail or even the human chin—was genuinely shaped for a job, versus simply tagging along as an accidental byproduct? This unit tackles biological ’design’ and the famous question: what does natural selection actually act on—genes, whole organisms, or entire groups? We explore multi-level selection, warn against lazy ’just-so’ evolutionary stories, and ask how natural purpose makes sense without a literal creator.',
+      simpleIntroHi:
+        'बाज़ की आंख या मकड़ी के जाले को देखिए—लगता है जैसे किसी मास्टर इंजीनियर ने बनाया हो, पर विकासवाद में कोई सोचने वाला इंजीनियर है ही नहीं! फिर हम यह कैसे तय करें कि कोई अंग—जैसे पक्षी के चमकीले पंख या इंसान की ठुड्डी—सच में किसी काम के लिए गढ़ा गया (**adaptation**) है, या बस विकास के दौरान साथ में मुफ्त चिपक आया? यह unit जैविक ’डिजाइन’ और इस बड़ी बहस को टटोलती है कि प्रकृति आखिर चुनती किसे है: जीन को, पूरे जीव को, या पूरे समूह को?',
       readingGuides: [
         {
           citation: 'Okasha (2008); Lewontin (1978); Lewens (2005)',
@@ -217,6 +239,10 @@ const suite: CourseStudySuite = {
             'Okasha asks who wins in evolution—individual bees, selfish genes, or the whole hive—showing selection can pull in opposite directions at different levels. Lewontin warns that not every trait is an optimal design; some features just come along for the developmental ride. Lewens shows how we talk of ’design’ without needing a literal designer.',
           deepInsight:
             'Okasha formalizes the units-and-levels debate (replicators vs. vehicles; MLS1 vs. MLS2 group selection). Lewontin critiques naive adaptationism and engineering optimality by highlighting developmental constraints, pleiotropy, and spandrels, while Lewens analyzes etiological and teleosemantic accounts of naturalized biological function and artifact analogies.',
+          simpleTakeawayHi:
+            '**Okasha (2008)** पूछते हैं कि विकास की दौड़ में असली खिलाड़ी कौन है—स्वार्थी जीन, अकेली मधुमक्खी, या पूरा छत्ता—और दिखाते हैं कि अलग-अलग स्तरों पर चुनाव उल्टी दिशा में भी खींच सकता है। **Lewontin (1978)** चेताते हैं कि हर अंग को ’सबसे बढ़िया डिजाइन’ मान लेना भूल है; कई गुण सिर्फ शरीर बनने की मजबूरी से आ जाते हैं। **Lewens (2005)** समझाते हैं कि बिना भगवान या कारीगर के भी हम जीवविज्ञान में ’डिजाइन’ और ’मकसद’ की बात कैसे करते हैं।',
+          deepInsightHi:
+            '**Okasha** **units-and-levels** विवाद को स्पष्ट करते हुए **replicators vs. vehicles/interactors** और **MLS1** बनाम **MLS2 group selection** में फर्क करते हैं। **Lewontin** **developmental constraints, pleiotropy** और **spandrels** के सहारे अड़ियल **pan-adaptationism** की आलोचना करते हैं, जबकि **Lewens** **selected-effects (etiological)** और **causal-role** सिद्धांतों के ज़रिए **naturalized biological function** और **artifact analogy** की सीमाएं परखते हैं।',
         },
       ],
       concepts: [
@@ -224,6 +250,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Samir Okasha (2008): Units and Levels of Selection (Replicators, Vehicles & MLS1 vs. MLS2)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'आठ चप्पू चलाने वालों की एक नाव की दौड़ सोचिए (**Richard Dawkins** का उदाहरण): क्या हमें यह देखना चाहिए कि कौन-सा अकेला चप्पू सबसे तेज़ चलता है (**gene’s-eye view**), या कौन-सी पूरी नाव पहले पहुंचती है (**organism/group view**)? अगर कोई एक चप्पू चलाने वाला बाकी साथियों को धक्का देकर खुद चमकना चाहे, तो पूरी नाव डूब भी सकती है! **Samir Okasha (2008)** इसी तरह **Replicator** (जो कॉपी होता है, जैसे जीन) और **Interactor** (जो माहौल से लड़ता है, जैसे जीव या समूह) को अलग करते हैं।',
+          simpleDeepHi:
+            '**Okasha** (2008, pp. 138–156) **Multi-Level Selection** को दो बिल्कुल अलग रूपों में बांटते हैं: **MLS1** में समूह की **fitness** महज़ उसके सदस्यों की औसत संतानों से नापी जाती है (और खुद जीव को ही फोकस बनाया जाता है), जबकि **MLS2** में समूह खुद एक इकाई बनकर नए समूह (जैसे नई मधुमक्खी कॉलोनियां) पैदा करता है। इससे ’जीन बनाम समूह’ की कई पुरानी गलतफहमियां बिना झगड़े के साफ हो जाती हैं।',
           layer1_whatIsIt:
             'In *“The Units and Levels of Selection”* (`2008, pp. 138–156`), **Samir Okasha** dissects one of biology’s fiercest debates: **when natural selection operates, *who* is competing and *whose* fitness is being maximized—the gene (`Dawkins`), the individual organism (`classical Darwin`), or the group/colony (`Wynne-Edwards; Sober & Wilson`)?** Okasha brings razor clarity by separating **replicators vs. interactors** and distinguishing two fundamentally different forms of group selection: **Multilevel Selection 1 (`MLS1`)** and **Multilevel Selection 2 (`MLS2`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -241,6 +271,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Richard C. Lewontin (1978): Adaptation, Engineering Optimality & Developmental Constraints',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'किसी पुराने गिरजाघर में गोल गुंबद को चार मेहराबों पर टिकाने पर बीच में तिकोनी खाली जगहें (**spandrels**) अपने-आप बन जाती हैं—बाद में कलाकार वहां सुंदर तस्वीरें बना देते हैं, पर वे जगहें चित्रकारी के लिए नहीं बनी थीं, बल्कि निर्माण की ज्यामिति से खुद आ गई थीं! **Richard Lewontin (1978)** यही बात जीवों के बारे में कहते हैं: शरीर के हर अंग को ’चतुर अनुकूलन’ (**adaptation**) मत मान लीजिए—कई गुण तो **developmental constraints** या आनुवंशिक जुड़ाव की देन होते हैं।',
+          simpleDeepHi:
+            '**Lewontin** (1978, pp. 212–230) बताते हैं कि **engineering optimality models** यह मान लेते हैं कि पर्यावरण एक खाली समस्या देता है और जीव बस उसे हल करता है। वे **pan-adaptationism** पर हमला करते हुए **pleiotropy** (एक जीन का कई काम करना), **allometry** (एक हिस्से के बढ़ने से दूसरे का खुद बढ़ जाना) और **genetic drift** को सामने रखते हैं—और याद दिलाते हैं कि जीव खुद भी अपना पर्यावरण (**niche construction**) गढ़ते हैं।',
           layer1_whatIsIt:
             'In his landmark *Scientific American* essay *“Adaptation”* (`1978, 239(3): 212–230`), evolutionary geneticist **Richard C. Lewontin** explains how biologists analyze **adaptations**—traits shaped by natural selection to solve environmental challenges (`engineering optimality models`)—while simultaneously launching a devastating critique against **naive pan-adaptationism** (`assuming every anatomical feature must be an optimal solution carved by selection`).',
           layer2_whyItMattersAndAnalogy:
@@ -258,6 +292,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Tim Lewens (2005): The Problems of Biological Design & Naturalized Function',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'समुद्र तट पर पड़ा एक पाना (**wrench**) और उसके बगल में उगा एक ऑर्किड फूल—दोनों देखने में किसी मकसद के लिए बने लगते हैं। जीवविज्ञानी अक्सर फूल या दिल को ऐसे समझते हैं मानो किसी इंजीनियर ने बनाया हो (**Design Stance**)। **Tim Lewens (2005)** पूछते हैं कि जब प्रकृति में कोई कारीगर है ही नहीं, तो हम यह क्यों कहते हैं कि ’दिल खून पंप करने के *लिए* बना है’?।',
+          simpleDeepHi:
+            '**Lewens** (2005, pp. 177–192) दिखाते हैं कि **artifact analogy** अंगों को समझने में मदद करती है, पर प्रकृति चतुर इंजीनियर नहीं बल्कि पुराने पुर्ज़ों से काम चलाने वाली **tinkerer** है। वे **biological function** के दो बड़े सिद्धांतों की तुलना करते हैं: **Selected-Effects / Etiological Theory** (दिल का काम खून पंप करना इसलिए है क्योंकि इसी काम ने पुरखों को बचाया—जो **malfunction** भी समझाता है) बनाम **Causal-Role Theory** (बिना इतिहास के, मौजूदा सिस्टम में उसका योगदान)।',
           layer1_whatIsIt:
             'In *“The Problems of Biological Design”* (`2005, pp. 177–192`), **Tim Lewens** examines a central paradox at the heart of Darwinism: biologists persistently talk in **design-like, teleological terms** (`the heart is *for* pumping blood; wings are *designed* for flight`), even after Darwin expelled William Paley’s literal Divine Watchmaker! Lewens investigates both the power and traps of **artifact/design analogies** and evaluates the two leading philosophical accounts of **biological function**: **Selected-Effects (`Etiological`) Function** vs. **Causal-Role (`Cummins`) Function**.',
           layer2_whyItMattersAndAnalogy:
@@ -358,6 +396,8 @@ const suite: CourseStudySuite = {
         'Interrogates the ontology of the gene in post-genomic molecular biology via **John Dupré (2005)** (*“Are There Genes?”*, pp. 193–210), examines whether evolutionary developmental biology constitutes a new evolutionary paradigm via **Michael Ruse (2008)** (*“Evo-devo: A New Evolutionary Paradigm”*, pp. 105–124), and analyzes the mathematical architecture and causal metaphysics of **population genetics** through **Christopher Stephens (2008)** (*“Population Genetics”*, pp. 119–137).',
       simpleIntro:
         'Headlines love announcing ’Scientists find the gene for risk-taking!’ or ’the gene for happiness!’ Yet when molecular biologists peer closely at DNA, strands get cut, spliced, edited, and read differently depending on the cell’s environment. Does a neat, bead-on-a-string ’gene’ even exist? This unit examines genes, development, and population mathematics. We ask why some philosophers doubt there is one single thing called ’the gene,’ how ’evo-devo’ shows body-building rules steer evolution as much as mutations do, and whether population genetics describes real forces or just statistical summaries.',
+      simpleIntroHi:
+        'अखबारों की सुर्खियां अक्सर चिल्लाती हैं: ’वैज्ञानिकों ने जोखिम लेने वाला जीन खोजा!’ या ’खुशी का जीन मिल गया!’ लेकिन जब वैज्ञानिक असल DNA को करीब से देखते हैं, तो उसके टुकड़े कटते, जुड़ते और कोशिका के माहौल के हिसाब से अलग-अलग तरीके से पढ़े जाते हैं। क्या मोतियों की माला जैसा कोई एक साफ-सुथरा ’जीन’ मौजूद भी है? यह unit **genes**, भ्रूण के विकास (**Evo-Devo**), और **population genetics** के गणित की जांच करती है कि विकास असली ताकतों से चलता है या बस आंकड़ों का जोड़-घटाव है।',
       readingGuides: [
         {
           citation: 'Dupré (2005); Ruse (2008); Stephens (2008)',
@@ -365,6 +405,10 @@ const suite: CourseStudySuite = {
             'Dupré shows DNA is so tangled—pieces get cut, swapped, and reused in multiple ways—that there is no single tidy bead called ’a gene.’ Ruse explains ’evo-devo’: evolution works less like swapping random car parts and more like adjusting shared body-building switches. Stephens shows how population math tracks trait shifts across generations.',
           deepInsight:
             'Dupré argues for molecular pluralism over classical Mendelian-molecular reduction due to alternative splicing, overlapping reading frames, and epigenetic regulation. Ruse contrasts Evo-Devo modularity and developmental plasticity with the Modern Synthesis, while Stephens examines Hardy–Weinberg equilibrium and the causalist versus statisticalist debate over evolutionary forces.',
+          simpleTakeawayHi:
+            '**Dupré (2005)** दिखाते हैं कि DNA इतना उलझा हुआ है—उसके हिस्से कटते, अदल-बदल होते और कई कामों में दोबारा इस्तेमाल होते हैं—कि ’एक जीन’ नाम का कोई साफ-सुथरा दाना नहीं बचता। **Ruse (2008)** **’Evo-Devo’** समझाते हैं: विकास कार के पुर्ज़े बदलने जैसा नहीं, बल्कि शरीर बनाने वाले साझा स्विचों को घुमाने जैसा है। **Stephens (2008)** बताते हैं कि आबादी का गणित पीढ़ियों में बदलाव कैसे नापता है।',
+          deepInsightHi:
+            '**Dupré** **alternative splicing**, **overlapping reading frames** और **epigenetic regulation** के आधार पर **classical-molecular reduction** के खिलाफ **molecular pluralism** का पक्ष लेते हैं। **Ruse** **Evo-Devo** की **modularity** और **probabilistic epigenesis** की तुलना **Modern Synthesis** से करते हैं, जबकि **Stephens** **Hardy–Weinberg equilibrium** और विकासवादी बलों पर **causalist vs. statisticalist** बहस को खोलते हैं।',
         },
       ],
       concepts: [
@@ -372,6 +416,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'John Dupré (2005): “Are There Genes?” — Molecular Fragmentation & Pluralism',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'पुराने वैज्ञानिक सोचते थे कि जीनोम एक साफ-सुथरी किताबों की अलमारी है: 42 नंबर की किताब (’नीली आंख वाला जीन’) निकालो और एक तय चीज़ बना लो। लेकिन **Human Genome Project** के बाद पता चला कि DNA किसी रीमिक्स स्टूडियो जैसा है, जहां एक ही हिस्से को काट-छांटकर कई प्रोटीन बनते हैं! **John Dupré (2005)** पूछते हैं कि ऐसे में ’जीन’ नाम की कोई एक एकीकृत भौतिक चीज़ बची भी है या नहीं।',
+          simpleDeepHi:
+            '**Dupré** (*Are There Genes?*, 2005, pp. 193–210) दिखाते हैं कि **Mendelian gene (Gene-P)**, जो दिखने वाले गुणों से अनुमानित इकाई थी, और **molecular DNA sequence** के बीच कोई सीधा 1-से-1 रिश्ता नहीं है। **Alternative splicing**, **overlapping genes**, और **epigenetic** नियंत्रण के चलते ’जीन’ कोई एक तय प्राकृतिक किस्म (**natural kind**) नहीं, बल्कि संदर्भ के हिसाब से बदलती एक **pluralistic functional category** बन गया है।',
           layer1_whatIsIt:
             'In his provocative essay *“Are There Genes?”* (`2005, pp. 193–210`), philosopher of biology **John Dupré** investigates a shocking outcome of the Human Genome Project: **the neat textbook picture—*“one stretch of DNA = one gene = one protein = one visible trait”*—collapsed completely under molecular scrutiny!** Dupré argues there is **no single, unified natural kind corresponding to “the gene”** at the molecular level, advocating instead **process-oriented pluralism (*promiscuous realism*)**.',
           layer2_whyItMattersAndAnalogy:
@@ -389,6 +437,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Michael Ruse (2008): Evo-Devo, Modularity & Probabilistic Epigenesis vs. The Modern Synthesis',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'कार बनाने वाली दो फैक्ट्रियां सोचिए। पुरानी **Modern Synthesis** बस फैक्ट्री के गेट के बाहर खड़ी रहकर गिनती थी कि अंदर कितना कच्चा माल (**mutations**) गया और बाहर कितनी कारें निकलीं—अंदर असेंबली लाइन में क्या हो रहा है, इस पर ध्यान नहीं दिया। **Michael Ruse (2008)** बताते हैं कि **Evo-Devo (Evolutionary Developmental Biology)** फैक्ट्री के अंदर का वह **black box** खोलती है और देखती है कि भ्रूण के नियम ही विकास की दिशा तय करते हैं।',
+          simpleDeepHi:
+            '**Ruse** (2008, pp. 105–124) **Hox genes** और **deep homology** (कीड़ों से लेकर इंसानों तक शरीर की बनावट चलाने वाले एक जैसे स्विच), **modularity** और **probabilistic epigenesis** के माध्यम से दिखाते हैं कि विकास को सिर्फ जीन-आवृत्तियों की गिनती से नहीं समझा जा सकता। फिर भी **Ruse** का निष्कर्ष संतुलित है: **Evo-Devo** डार्विनवाद का कोई पूर्ण **Kuhnian** तख्तापलट नहीं, बल्कि उसे गहरा और समृद्ध करने वाला विस्तार है।',
           layer1_whatIsIt:
             'In *“Evo-devo: A New Evolutionary Paradigm”* (`2008, pp. 105–124`), **Michael Ruse** evaluates whether **Evolutionary Developmental Biology (`Evo-Devo`)** triggers a full **Kuhnian scientific revolution** overturning the **Darwinian Modern Synthesis (`1930s–1950s` population genetics)**, or instead fills a glaring gap inside it by opening the **“black box” of embryonic development** (`showing how shared genetic toolkits, modularity, and probabilistic epigenesis channel what forms can evolve`).',
           layer2_whyItMattersAndAnalogy:
@@ -406,6 +458,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Christopher Stephens (2008): Population Genetics, Hardy–Weinberg & Causal vs. Statisticalist Debate',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'भौतिकी में न्यूटन का जड़त्व का नियम कहता है कि जब तक कोई बाहरी धक्का न लगे, चीज़ वैसे ही चलती रहेगी। जीवविज्ञान में **Hardy–Weinberg Equilibrium (`p² + 2pq + q² = 1`)** बिल्कुल वही **zero-force baseline** है! यह दिखाता है कि अगर कोई बाहर की ताकत न हो, तो सिर्फ प्रजनन से जीन का अनुपात कभी नहीं बदलता—और जब वह बदलता है, तब **selection** या **drift** जैसी वजहें पकड़ में आती हैं।',
+          simpleDeepHi:
+            '**Christopher Stephens** (2008, pp. 119–137) पहले **Hardy–Weinberg** की पांच आदर्श शर्तें (बड़ी आबादी, कोई mutation/migration/selection नहीं, यादृच्छिक संयोग) समझाते हैं। फिर वे उस गहरी दार्शनिक बहस को उठाते हैं कि क्या **selection** और **drift** सच में आबादी को धकेलने वाली **causal forces** (**Sober/Stephens**) हैं, या फिर वे सिर्फ व्यक्तिगत जन्म-मरण का एक गणितीय सारांश भर हैं—जिसे **Matthen & Ariew** का **Statisticalism** कहते हैं।',
           layer1_whatIsIt:
             'In *“Population Genetics”* (`2008, pp. 119–137`), **Christopher Stephens** explains the mathematical core of evolutionary biology: **modeling how allele and genotype frequencies shift across generations** relative to the **Hardy–Weinberg Equilibrium (`HWE`)** baseline, and resolving a subtle metaphysical dispute between **Causal/Dynamical (“Forces”) theorists (`Sober, Stephens`)** and **Statisticalists (`Matthen & Ariew, Walsh`)** over whether selection and drift are genuine *causes* or mere mathematical summaries.',
           layer2_whyItMattersAndAnalogy:
@@ -506,6 +562,8 @@ const suite: CourseStudySuite = {
         'Analyzes the **reductionism vs. antireductionism** debate in molecular and evolutionary biology via **Alexander Rosenberg (1998)** (*“Reductionism (and Antireductionism) in Biology”*, pp. 120–138), critiques essentialist accounts of **human nature** through **David L. Hull (1998)** (*“On Human Nature”*, pp. 383–397), and distinguishes **evolutionary biological altruism** from **psychological altruism** via **Alexander Rosenberg (1998)** (*“Altruism: Theoretical Contexts”*, pp. 448–458).',
       simpleIntro:
         'Can everything about living cells—and even human kindness or ’human nature’—eventually be boiled down to chemistry and physics? And if evolution favors survivors, why would anyone risk their life to save a stranger? This final unit tackles reductionism, human nature, and altruism. We explore why biology resists being collapsed completely into chemistry, why David Hull argues human beings have no single fixed ’essence’ (variation is normal, not a flaw!), and how evolutionary ’altruism’ about passing on copies differs sharply from genuine psychological caring.',
+      simpleIntroHi:
+        'क्या एक जीवित कोशिका की हर बात—और यहां तक कि इंसान की दयालुता या ’मानव स्वभाव’—को आखिरकार रसायन और भौतिकी में घटाया जा सकता है? और अगर विकासवाद सिर्फ जीतने वालों को बचाता है, तो कोई इंसान किसी अजनबी को बचाने के लिए अपनी जान क्यों खतरे में डाल देता है? इस आखिरी unit में हम **reductionism**, **human nature**, और **altruism** के बीच के गहरे फर्क समझते हैं—कि क्यों जीवविज्ञान रसायन में पूरी तरह नहीं घुलता, क्यों इंसान की कोई एक तय ’फितरत’ नहीं होती, और जीन वाला स्वार्थ मन के स्वार्थ से कैसे अलग है।',
       readingGuides: [
         {
           citation: 'Rosenberg (1998a); Hull (1998); Rosenberg (1998b)',
@@ -513,6 +571,10 @@ const suite: CourseStudySuite = {
             'Rosenberg asks whether biology is just complicated chemistry, noting that the same biological job—like a wing—can be built from very different materials, resisting easy reduction. Hull argues there is no single ’true blueprint’ of human nature; species are historical families full of natural variety. Rosenberg separates helping driven by genes from caring from the heart.',
           deepInsight:
             'Rosenberg evaluates reductionism via supervenience and multiple realizability, weighing physicalist reduction against explanatory autonomy. Hull’s anti-essentialist ’species-as-individuals’ thesis demolishes typological human-nature concepts, while Rosenberg’s second essay distinguishes biological/reproductive altruism (kin and reciprocal selection) from psychological motivational altruism.',
+          simpleTakeawayHi:
+            '**Rosenberg (1998a)** पूछते हैं कि क्या जीवविज्ञान महज़ पेचीदा रसायन है, और बताते हैं कि एक ही जैविक काम—जैसे उड़ने वाला पंख—बिल्कुल अलग चीज़ों से बन सकता है, इसलिए रसायन में सीधे अनुवाद करना मुश्किल है। **Hull (1998)** कहते हैं कि इंसान का कोई एक अटल ’असली ब्लूप्रिंट’ नहीं होता; प्रजातियां विविधताओं से भरी ऐतिहासिक परिवार की तरह हैं। दूसरे लेख में **Rosenberg (1998b)** जीन वाली मदद और दिल से की गई निस्वार्थ सेवा में फर्क करते हैं।',
+          deepInsightHi:
+            '**Rosenberg** जीवविज्ञान में **physicalism/supervenience** और **multiple realizability** के आधार पर **Nagelian bridge-law reduction** की सीमाएं तौलते हैं। **Hull** अपनी **species-as-individuals (S-A-I)** थीसिस से **essentialist human nature** को ध्वस्त करते हैं, जबकि **Rosenberg** का दूसरा निबंध **biological/reproductive altruism (kin & reciprocal selection)** को **psychological motivational altruism** से साफ अलग करता है।',
         },
       ],
       concepts: [
@@ -520,6 +582,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Alexander Rosenberg (1998): Reductionism, Supervenience & Multiple Realizability in Biology',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अर्थशास्त्र में ’पैसा’ शब्द सोचिए: क्या आप महंगाई के नियम को कपास और कागज़ के रासायनिक समीकरणों में बदल सकते हैं? बिल्कुल नहीं—क्योंकि पैसा कागज़, धातु के सिक्के या डिजिटल नंबर किसी भी रूप में हो सकता है (**Multiple Realizability**)! **Alexander Rosenberg (1998)** यही बताते हैं कि जीवन में कोई जादुई ताकत भले न हो, फिर भी उड़ने वाले पंख या आनुवंशिक गुण इतने अलग-अलग अणुओं से बनते हैं कि जीवविज्ञान के नियम रसायन में गायब नहीं हो सकते।',
+          simpleDeepHi:
+            '**Rosenberg** (1998, pp. 120–138) दो चीज़ों में फर्क करते हैं: **Ontological Physicalism / Supervenience** (बिना भौतिक बदलाव के कोई जैविक बदलाव नहीं होता—जिसे सब मानते हैं) बनाम **Nagelian Bridge-Law Reduction** (जहां हर जैविक नियम का एक तय आणविक नियम से तार्किक अनुवाद हो जाए)। **Many–many mapping** और **Kitcher** की **explanatory autonomy** दिखाती हैं कि विकासवादी संदर्भ के बिना सिर्फ रसायन किसी जैविक घटना का असली मतलब नहीं समझा सकता।',
           layer1_whatIsIt:
             'In *“Reductionism (and Antireductionism) in Biology”* (`1998, pp. 120–138`), **Alexander Rosenberg** asks whether higher-level biological theories—especially **classical Mendelian genetics (`laws of segregation and dominance`)** and **evolutionary biology**—can be logically derived from (**reduced to**) **molecular biochemistry and physics**. Rosenberg unpacks why classical **Nagelian Theory Reduction** fails dramatically due to **multiple realizability (`many–many mapping`)**, even while most biologists remain **physicalists (`accepting ontological supervenience`)**!',
           layer2_whyItMattersAndAnalogy:
@@ -537,6 +603,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'David L. Hull (1998): “On Human Nature” — Species as Individuals & Anti-Essentialism',
           tier: 'Expert',
+          simpleBasicsHi:
+            'सोने के हर परमाणु में—चाहे आज हो या किसी दूसरे ग्रह पर—हमेशा 79 प्रोटॉन ही होते हैं (**natural kind essence**)। लेकिन **रोमन साम्राज्य** या **गंगा नदी** का क्या? वे समय में बहने वाली एक ऐतिहासिक पहचान हैं जिनका कोई एक अटल नुस्खा नहीं! **David Hull (1998)** कहते हैं कि इंसान (*Homo sapiens*) सोने जैसा नहीं, बल्कि एक ऐतिहासिक नदी जैसा है—इसलिए कोई एक तय, न बदलने वाली **’human nature’** होती ही नहीं।',
+          simpleDeepHi:
+            '**Hull** (1998, pp. 383–397) **Ghiselin–Hull Species-as-Individuals (S-A-I)** सिद्धांत के तहत बताते हैं कि प्रजातियां आम वर्ग नहीं, बल्कि एक ऐतिहासिक वंश-परंपरा (**spatiotemporal lineage**) के हिस्से हैं। इसलिए इंसानों के बीच दिखने वाली विविधता किसी आदर्श मॉडल से ’भटकन’ नहीं बल्कि खुद प्रजाति का बुनियादी सच है; किसी भी गुण का ’सभी इंसानों में होना और सिर्फ इंसानों में होना’ नामुमकिन है।',
           layer1_whatIsIt:
             'In his incisive essay *“On Human Nature”* (`1998, pp. 383–397`), **David L. Hull** delivers an evolutionary knockout blow to traditional philosophical and religious notions of an immutable, universal **“human nature”**. Extending the **Ghiselin–Hull Species-as-Individuals (`S-A-I`) thesis**, Hull argues that biological species—including *Homo sapiens*—are **spatiotemporally bounded historical lineages (`individuals`), NOT timeless natural kinds (`defined by shared universal essences`)**. Therefore, variation is intrinsic to being human, and no single biological essence separates “normal” humans from “defective” deviations.',
           layer2_whyItMattersAndAnalogy:
@@ -554,6 +624,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Alexander Rosenberg (1998): Biological/Evolutionary Altruism vs. Psychological Altruism',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'जब मधुमक्खी भालू को डंक मारकर छत्ते को बचाती है तो खुद तुरंत मर जाती है! इस पर लोगों को लगा कि फिर ’स्वार्थी जीन’ वाले डार्विनवाद में परोपकार कैसे टिकेगा, और कई किताबों ने कह दिया कि इंसान के मन में भी सच्चा प्यार नहीं होता। **Alexander Rosenberg (1998)** इस बड़ी गलतफहमी को दूर करते हुए **Biological Altruism** (प्रजनन के नुकसान-फायदे का हिसाब) को **Psychological Altruism** (दिल से दूसरों की भलाई चाहना) से बिल्कुल अलग कर देते हैं।',
+          simpleDeepHi:
+            '**Rosenberg** (1998, pp. 448–458) दिखाते हैं कि **biological altruism** **W. D. Hamilton** के **Kin Selection (`rB > C`)**, **reciprocal altruism**, और **group selection (MLS1)** से बिना किसी विरोधाभास के फैल सकता है। और उससे भी अहम: जीन स्तर पर ’स्वार्थी’ गणना होना बिल्कुल यह साबित नहीं करता कि इंसान के मन में सिर्फ स्वार्थी इरादे होते हैं—दिल से परवाह करना (मनोवैज्ञानिक परोपकार) अपनी अलग हकीकत रखता है।',
           layer1_whatIsIt:
             'In *“Altruism: Theoretical Contexts”* (`1998, pp. 448–458`), **Alexander Rosenberg** clears up one of philosophy’s greatest terminological muddles by separating **Evolutionary (`Biological`) Altruism** from **Psychological (`Vernacular`) Altruism**. **Biological altruism** is strictly about **reproductive fitness arithmetic**: a behavior that *lowers the actor’s own expected offspring* while *raising another’s* (`applicable even to brainless bacteria, plants, or sterile bees!`). **Psychological altruism** concerns **conscious internal motives**: acting out of *ultimate desire for another’s well-being* rather than selfish calculation.',
           layer2_whyItMattersAndAnalogy:

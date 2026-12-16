@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Almost every morning you wake up feeling sure that the same ’you’ who went to sleep last night is still inside your head, running the show. Buddhism makes one of the boldest, most counterintuitive claims in world philosophy: that fixed, permanent inner owner—called ātman in Sanskrit or attā in Pāli—does not actually exist. Instead of a solid inner driver, there is only a fast-moving river of thoughts, feelings, bodily processes, and memories flowing together through cause and effect. Across four units, this course takes you from the Buddha’s earliest discourses on ’no-self’ (anattā) and conditioned consciousness to fierce inner-Buddhist debates, and finally to lively modern clashes between neuroscience, analytical philosophy, and classical Nyāya critics.',
+    simpleOverviewHi:
+      'लगभग हर सुबह आप यह पक्का मानते हुए उठते हैं कि रात को सोने वाला वही ’आप’ आज भी आपके सिर के अंदर बैठकर सब संभाल रहा है। बौद्ध दर्शन दुनिया के सबसे साहसी और चौंकाने वाले दावों में से एक करता है: ऐसा कोई स्थायी, हमेशा रहने वाला भीतरी मालिक—जिसे संस्कृत में ātman या पालि में attā कहते हैं—असल में है ही नहीं। किसी ठोस ड्राइवर के बजाय, यहाँ केवल विचारों, भावनाओं, शारीरिक प्रक्रियाओं और यादों की एक तेज़ बहती नदी है जो कारण और असर (cause and effect) के सहारे एक साथ बहती रहती है। चार units में यह course आपको बुद्ध के शुरुआती ’अनात्म’ (anattā) उपदेशों से लेकर बौद्ध संप्रदायों के बीच की तीखी बहसों, और अंत में neuroscience, analytic philosophy व Nyāya आलोचकों के आधुनिक टकराव तक ले जाता है।',
     whatIsIt:
       'Debates on Self in Buddhism—DU M.A. Elective **DSE 46**—investigates one of the boldest and most fiercely contested theses in global philosophy: the Buddhist denial of a permanent, autonomous, unitary self (**anattā / anātman**). Far from being a simple slogan (*“you do not exist”*), the Buddhist no-self teaching spans early Pāli Nikāya psychology, the mind–body problem, intra-Buddhist controversies over **persons (*pudgala*)** versus **selves (*ātman*)**, soteriological puzzles about **nirvāṇa** and **ownerless consciousness**, and **Vasubandhu**’s Abhidharma causal-continuum (*santāna*) metaphysics alongside contemporary analytic and Brahmanical critiques.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'This unit introduces the philosophical foundations of the early Buddhist *anattā* (no-self) doctrine through **Y. Karunadasa** (*Early Buddhist Teachings*, Chapter 4) and **Steven Collins** (*Selfless Persons*, Chapter 2)—unpacking the three marks of existence (*tilakkhaṇa*), dependent origination (*paṭiccasamuppāda*) as the Middle Way between eternalism and annihilationism, the five-aggregate (*pañcakkhandha*) analysis, the Brahmanical *ātman* backdrop, and the Buddha’s strategic silence toward Vacchagotta.',
       simpleIntro:
         'Think of a flame burning on a candle all night: is it the exact same piece of fire at midnight as at sunset, or a continuous process of new wax and oxygen burning moment by moment? Early Buddhism treats your sense of ’self’ the same way. Rejecting both the belief in an eternal, unchanging soul (eternalism) and the cynical view that death simply erases everything morally (annihilationism), the Buddha taught dependent arising (paṭiccasamuppāda)—that everything emerges from conditions. You analyze how our experience breaks into five shifting bundles (aggregates) and why the Buddha sometimes stayed silent when asked flatly whether a ’self’ exists.',
+      simpleIntroHi:
+        'रात भर जलती एक मोमबत्ती की लौ के बारे में सोचिए: क्या आधी रात की लौ बिल्कुल वही चीज़ है जो शाम को जली थी, या वह हर पल नए मोम और हवा से जलती एक लगातार प्रक्रिया है? शुरुआती बौद्ध दर्शन आपके ’स्वयं’ (self) के एहसास को ऐसे ही देखता है। न तो हमेशा रहने वाली अमर आत्मा (eternalism) को मानकर और न ही यह कहकर कि मृत्यु सब कुछ मिटा देती है (annihilationism), बुद्ध ने प्रतीत्यसमुत्पाद (paṭiccasamuppāda) सिखाया—कि सब कुछ शर्तों पर निर्भर होकर पैदा होता है। आप समझते हैं कि हमारा अनुभव पाँच बदलते समूहों (aggregates) में कैसे बंटता है और बुद्ध ने यह सीधा सवाल पूछने पर चुप्पी क्यों साधी कि ’क्या आत्मा है?’',
       readingGuides: [
         {
           citation: 'Karunadasa, Y. (2018) — Early Buddhist Teachings (Chapter 4)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Early Buddhism says everything we experience shares three marks (tilakkhaṇa): it changes constantly, cannot bring lasting satisfaction if clung to, and lacks a permanent owner (anattā). Splitting experience into five shifting bundles—body, feelings, perceptions, mental habits, and awareness—shows there is no hidden little controller sitting behind them.',
           deepInsight:
             'Karunadasa unpacks the Anattalakkhaṇa Sutta’s diagnostic strategy alongside paṭiccasamuppāda (dependent origination): because each of the five aggregates (pañcakkhandha) is impermanent and conditioned, none qualifies as a self-sufficient controller (ātman). No-self thus charts a metaphysical Middle Way between Brahmanical eternalism and materialist annihilationism.',
+          simpleTakeawayHi:
+            'शुरुआती बौद्ध दर्शन कहता है कि हम जो कुछ भी अनुभव करते हैं उसमें तीन लक्षण (tilakkhaṇa) होते हैं: वह लगातार बदलता है (anicca), उससे चिपकने पर स्थायी सुख नहीं मिल सकता (dukkha), और उसका कोई स्थायी मालिक नहीं है (anattā)। अनुभव को पांच बदलती परतों—शरीर, भावना, पहचान, मानसिक आदत और बोध—में बाँटकर देखने से दिखता है कि उनके पीछे कोई छोटा-सा कंट्रोलर नहीं बैठा है।',
+          deepInsightHi:
+            'Karunadasa Anattalakkhaṇa Sutta की जांच-पड़ताल की रणनीति को paṭiccasamuppāda (dependent origination) के साथ जोड़कर समझाते हैं: क्योंकि पांचों स्कंध (pañcakkhandha) अनित्य और शर्तों के अधीन हैं, इसलिए उनमें से कोई भी आत्म-निर्भर नियंत्रक (ātman) नहीं हो सकता। इस प्रकार अनात्म सिद्धांत ब्राह्मणवादी शाश्वतवाद (eternalism) और भौतिकवादी उच्छेदवाद (annihilationism) के बीच एक दार्शनिक मध्य मार्ग तैयार करता है।',
         },
         {
           citation: 'Collins, S. (1982) — Selfless Persons (Chapter 2)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'If there is no permanent soul, why did the Buddha still say things like ’I walked to the village’ or refuse to answer Vacchagotta’s yes-or-no question about the self? Steven Collins explains that everyday pronouns are just handy conventional labels (vohāra)—and staying silent prevented listeners from slipping into harmful extremes.',
           deepInsight:
             'Contextualizing early Pāli teachings against Upaniṣadic ātman metaphysics and Śramaṇic skepticism, Collins distinguishes pragmatic conventional speech (vohāra) from ontological commitment. He demonstrates that the Buddha’s silence to Vacchagotta was pedagogical, not agnostic—avoiding both eternalist reification and nihilistic despair.',
+          simpleTakeawayHi:
+            'अगर कोई स्थायी आत्मा नहीं है, तो बुद्ध फिर भी ’मैं गाँव गया’ जैसे वाक्य क्यों बोलते थे, या Vacchagotta के ’हाँ या ना’ वाले सवाल का जवाब देने से क्यों रुक गए? Steven Collins समझाते हैं कि ’मैं’ या ’तुम’ जैसे शब्द रोज़मर्रा के काम चलाने वाले आसान लेबल (vohāra) हैं—और चुप रहने से सुनने वाले गलत और नुकसानदेह सिरों पर फिसलने से बच गए।',
+          deepInsightHi:
+            'शुरुआती पालि शिक्षाओं को उपनिषदों की ātman तत्वमीमांसा और श्रमण संदेहवाद के संदर्भ में रखते हुए, Collins व्यावहारिक लौकिक भाषा (vohāra) और तात्विक प्रतिबद्धता (ontological commitment) के बीच अंतर स्पष्ट करते हैं। वे दिखाते हैं कि Vacchagotta के सामने बुद्ध की चुप्पी अज्ञेयवाद नहीं बल्कि एक शैक्षणिक (pedagogical) कदम था—ताकि न तो शाश्वत आत्मा की जड़ पकड़ बने और न ही शून्यवादी निराशा।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Tilakkhaṇa and Paṭiccasamuppāda: The Middle Way Beyond Eternalism and Annihilationism',
           tier: 'Basic',
+          simpleBasicsHi:
+            'शुरुआती बौद्ध दर्शन हर बनी हुई चीज़ के तीन सार्वभौमिक निशान (tilakkhaṇa) बताता है: Anicca (सब बदल रहा है), Dukkha (बदलती चीज़ों से चिपकने पर बेचैनी होती है), और Anattā (कोई स्थायी मालिक या आत्मा नहीं है)। मोमबत्ती की लौ की तरह, आधी रात की आग न तो शाम की आग से बिल्कुल वही एक ठोस चीज़ है और न ही उससे एकदम कटी हुई है—यह बस कारणों के जुड़ने (paṭiccasamuppāda) का एक निरंतर प्रवाह है।',
+          simpleDeepHi:
+            'Karunadasa दिखाते हैं कि किस तरह Anicca → Dukkha → Anattā एक सख्त तर्क-शृंखला में जुड़े हैं। Paṭiccasamuppāda के ज़रिए बुद्ध दो चरम मतों को खारिज करते हैं: Sassatavāda (eternalism—कि अंदर कोई न बदलने वाली आत्मा है) और Ucchedavāda (annihilationism—कि सब कुछ अचानक बिना कारण नष्ट हो जाता है), और बिना किसी स्थायी पदार्थ के कारण-कार्य की निरंतरता साबित करते हैं।',
           layer1_whatIsIt:
             'Early Buddhism characterizes all conditioned phenomena (*saṅkhārā*) by three universal marks (**tilakkhaṇa**): **anicca** (impermanence), **dukkha** (unsatisfactoriness/suffering), and **anattā** (non-self). Grounded in **paṭiccasamuppāda** (dependent origination—“this being, that arises; with the cessation of this, that ceases”), the Buddha charts a philosophical **Middle Way (*majjhimā paṭipadā*)** that rejects both **sassatavāda** (eternalism: an unchanging immortal soul) and **ucchedavāda** (annihilationism: total extinction of a real individual at death).',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'The Five Aggregates (Pañcakkhandha) and the Anattalakkhaṇa Critique',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'किसी ’मैं’ के पीछे कोई ठोस आत्मा ढूंढने के बजाय बौद्ध दर्शन इंसान को पाँच लगातार बदलते समूहों (pañcakkhandha) में खोलता है—जैसे प्याज़ के छिलके उतारते जाएँ तो अंदर कोई ठोस लकड़ी का बीज नहीं निकलता। ये पाँच स्कंध हैं: rūpa (शरीर), vedanā (सुख-दुख की अनुभूति), saññā (पहचान), saṅkhāra (इच्छाएं और मानसिक आदतें), और viññāṇa (बोध/चेतना)।',
+          simpleDeepHi:
+            'Anattalakkhaṇa Sutta (SN 22.59) इन पांचों स्कंधों पर दो कसौटियाँ लगाता है: पहला, ’नियंत्रण’ (अगर शरीर या मन मेरा आत्मा होता, तो मैं उसे अपनी मर्ज़ी से बूढ़ा या बीमार होने से रोक लेता), और दूसरा, ’स्थायित्व’ (जो अनित्य है वह आत्मा नहीं हो सकता)। इसलिए हर स्कंध के बारे में कहा जाता है ’यह मेरा नहीं है’ (n’etaṃ mama)—और यहाँ तक कि ’sabbe dhammā anattā’ कहकर निर्वाण को भी स्व-रहित बताया गया है।',
           layer1_whatIsIt:
             'Rather than positing an inner self behind experience, early Buddhism analyzes everything a human being ordinarily calls “I” or “person” into **five dynamic aggregates (*pañcakkhandha*)**: (1) **rūpa** (material form/body), (2) **vedanā** (hedonic feeling—pleasant, unpleasant, neutral), (3) **saññā** (perception/recognition), (4) **saṅkhāra** (volitional formations/mental dispositions), and (5) **viññāṇa** (consciousness/discriminative awareness). In the *Anattalakkhaṇa Sutta* (SN 22.59), the Buddha systematically shows that each aggregate lacks selfhood.',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Collins on the Brahmanical Backdrop, Conventional Speech (Vohāra), and the Vacchagotta Silence',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Steven Collins बताते हैं कि ’anattā’ का विचार उपनिषदों के ’ātman–Brahman’ सिद्धांत के खिलाफ़ एक व्यावहारिक और उपचारात्मक जवाब था। रोज़ की ज़िंदगी में बुद्ध का ’मैं’ या ’तुम’ बोलना केवल बोलचाल की सुविधा (vohāra) है; और जब Vacchagotta ने सीधे पूछा कि आत्मा है या नहीं, तो बुद्ध इसलिए चुप रहे जैसे कोई डॉक्टर भूत से डरे मरीज़ को उलझन से बचाने के लिए ’हाँ’ या ’ना’ में न फँसे।',
+          simpleDeepHi:
+            'Collins के अनुसार SN 44.10 में बुद्ध की चुप्पी बेहद सोची-समझी थी: अगर वे कहते ’आत्मा है’, तो यह उपनिषदिक eternalism का समर्थन और ’sabbe dhammā anattā’ का खंडन होता; और अगर वे कहते ’आत्मा नहीं है’, तो उलझा हुआ Vacchagotta इसे अपनी पुरानी ’मैं’ की पहचान के अचानक मिट जाने (annihilationism) जैसा समझकर घबरा जाता।',
           layer1_whatIsIt:
             'In *Selfless Persons* (Chapter 2), **Steven Collins** situates the *anattā* doctrine within its late-Vedic and Upaniṣadic social-religious landscape (*ātman* as cosmic–microcosmic ritual essence and eternal *Brahman*), arguing that early Pāli Buddhism treats *anattā* primarily as a **therapeutic and conceptual strategy** rather than a dogmatic counter-metaphysics. Words like *“I,” “person,”* and *“self”* remain valid within **conventional usage (*vohāra / sammuti*)**, yet in **SN 44.10**, when the wanderer Vacchagotta asks directly *“Does the self exist?”* or *“Does the self not exist?”*, the Buddha refuses both answers with **noble silence**.',
           layer2_whyItMattersAndAnalogy:
@@ -225,6 +249,8 @@ const suite: CourseStudySuite = {
         'This unit examines how early Pāli Buddhism analyzes consciousness and mental faculties—without turning mind into an immaterial soul or reducing it to physical matter—drawing on **Y. Karunadasa** (*Early Buddhist Teachings*, Chapter 5) and **Peter Harvey** (*“The Mind–Body Relationship in Pāli Buddhism: A Philosophical Investigation,”* *Asian Philosophy*, 1993), alongside canonical texts such as **MN 38** (*Mahātaṇhāsaṅkhaya Sutta*).',
       simpleIntro:
         'If there is no permanent soul sitting inside you, then what is your mind? When a monk named Sāti claimed that the same single consciousness travels unchanged from lifetime to lifetime like a passenger switching buses, the Buddha strongly corrected him. Consciousness (viññāṇa) is not a solid ghost riding inside the body; it sparks into existence only when sense organs meet objects, just as fire depends on wood or grass. In this unit, you distinguish subtle Pāli terms for mind—citta (emotional heart-mind), mano (thinking intellect), and viññāṇa (sensory awareness)—and explore how Buddhism avoids reducing mind to dead matter without inventing an immaterial soul.',
+      simpleIntroHi:
+        'अगर आपके भीतर कोई स्थायी आत्मा नहीं बैठी है, तो फिर आपका ’मन’ क्या है? जब Sāti नाम के एक भिक्षु ने यह दावा किया कि एक ही चेतना बिना बदले इस जन्म से अगले जन्म में ऐसे जाती है जैसे कोई यात्री एक बस से उतरकर दूसरी में चढ़ता है, तो बुद्ध ने उसे कड़ाई से सुधारा। चेतना (viññāṇa) शरीर के अंदर बैठा कोई ठोस भूत नहीं है; यह तो केवल तब चमकती है जब इंद्रियाँ अपने विषयों से मिलती हैं—ठीक वैसे ही जैसे आग लकड़ी या घास के आधार पर जलती है। इस unit में आप मन के लिए पालि के तीन सूक्ष्म शब्दों—citta, mano और viññāṇa—का फर्क समझते हैं और देखते हैं कि बौद्ध दर्शन न तो मन को मृत पदार्थ में घटाता है और न ही कोई अमर आत्मा मानता है।',
       readingGuides: [
         {
           citation: 'Karunadasa, Y. (2018) — Early Buddhist Teachings (Chapter 5)',
@@ -232,6 +258,10 @@ const suite: CourseStudySuite = {
             'In English we lump everything under ’mind,’ but early Buddhism uses three rich terms: citta (your emotional tone and attitude), mano (your coordinating thinking organ), and viññāṇa (bare awareness of sights, sounds, or thoughts). Like a fire named after its fuel, awareness arises moment by moment from conditions—refuting Sāti’s idea of a soul-like consciousness.',
           deepInsight:
             'Analyzing Majjhima Nikāya 38 (Mahātaṇhāsaṅkhaya Sutta) and overlapping psychological vocabulary (citta, mano, viññāṇa), Karunadasa demonstrates that early Buddhism treats consciousness as strictly conditioned (paṭiccasamuppanna) and momentary rather than an enduring substance—blocking any covert return of ātman as a permanent transmigrating witness.',
+          simpleTakeawayHi:
+            'English में हम हर चीज़ को सिर्फ ’mind’ कह देते हैं, लेकिन शुरुआती बौद्ध दर्शन तीन गहरे शब्दों का इस्तेमाल करता है: citta (आपका भावनात्मक मिज़ाज और दिल-मन), mano (विचारों को जोड़ने वाला चिंतन-अंग), और viññāṇa (रूप, आवाज़ या विचार का सीधा बोध)। ईंधन से पहचान पाने वाली आग की तरह, चेतना शर्तों से पल-पल पैदा होती है—जो Sāti के आत्मा जैसी स्थायी चेतना के विचार को खारिज करती है।',
+          deepInsightHi:
+            'Majjhima Nikāya 38 (Mahātaṇhāsaṅkhaya Sutta) और मन की समानांतर शब्दावली (citta, mano, viññāṇa) का विश्लेषण करते हुए, Karunadasa दिखाते हैं कि शुरुआती बौद्ध दर्शन चेतना को पूरी तरह शर्तों से उत्पन्न (paṭiccasamuppanna) और क्षणिक मानता है, न कि किसी स्थायी पदार्थ के रूप में—ताकि ātman किसी चुपके से आने वाले स्थायी साक्षी के रूप में वापस न लौट सके।',
         },
         {
           citation: 'Harvey, P. (1993) — The Mind–Body Relationship in Pāli Buddhism',
@@ -239,6 +269,10 @@ const suite: CourseStudySuite = {
             'Modern Western thought often traps us between two options: either the mind is an immaterial ghost inside a machine (dualism), or the mind is nothing more than chemical brain fizz (physicalism). Peter Harvey shows that early Pāli Buddhism slips past both traps, viewing mind and body as distinct yet deeply intertwined, mutually conditioning processes.',
           deepInsight:
             'Harvey reconstructs the early Buddhist nāma–rūpa (mentality–materiality) model as an interactive process pluralism rather than Cartesian substance dualism or reductive physicalism. While consciousness requires bodily bases in ordinary life and shapes physical karmic outcomes, its qualitative continuity across rebirths resists strict brain-identity reduction.',
+          simpleTakeawayHi:
+            'आधुनिक पश्चिमी चिंतन अक्सर हमें दो विकल्पों के बीच फँसा देता है: या तो मन एक मशीन में बैठा अभौतिक भूत है (dualism), या मन दिमाग के रसायनों की उछाल से ज़्यादा कुछ नहीं है (physicalism)। Peter Harvey दिखाते हैं कि शुरुआती पालि बौद्ध दर्शन इन दोनों जालों से बचकर मन और शरीर को अलग-अलग पर गहराई से जुड़ी, एक-दूसरे को प्रभावित करने वाली प्रक्रियाओं के रूप में देखता है।',
+          deepInsightHi:
+            'Harvey शुरुआती बौद्ध दर्शन के nāma–rūpa (मानसिकता–भौतिकता) मॉडल को Cartesian substance dualism या reductive physicalism के बजाय एक interactive process pluralism के रूप में सामने रखते हैं। जहाँ सामान्य जीवन में चेतना को शारीरिक आधार की ज़रूरत होती है और वह भौतिक कर्मफल को आकार देती है, वहीं पुनर्जन्म के पार इसकी गुणात्मक निरंतरता सख्त brain-identity reduction को नकारती है।',
         },
       ],
       concepts: [
@@ -246,6 +280,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Analysing the Mind: Citta, Mano, Viññāṇa and the Mental Aggregates',
           tier: 'Basic',
+          simpleBasicsHi:
+            'शुरुआती पालि ग्रंथ मन के लिए तीन शब्द प्रयोग करते हैं—Citta (भावनात्मक और संकल्प वाला मन), Mano (पांच इंद्रियों के डेटा और विचारों को जोड़ने वाली छठी संज्ञा-इंद्रिय), और Viññāṇa (विषयों का भेद करने वाला बोध)। किसी विश्वविद्यालय में ’प्रशासन’, ’कक्षा’ और ’परीक्षा’ तीन अलग भूत नहीं बल्कि एक ही शिक्षा-प्रक्रिया के तीन काम हैं; वैसे ही ये तीनों बदलती मानसिक धारा के अलग-अलग पहलू हैं।',
+          simpleDeepHi:
+            'Karunadasa दिखाते हैं कि Nikāyas (जैसे SN 12.61) citta, mano और viññāṇa को एक ही बेचैन, पल-पल बदलने वाली मानसिक धारा के रूप में एक साथ रखते हैं। इनमें से कोई भी अमर या स्वतंत्र आत्मा नहीं है, बल्कि vedanā, saññā और saṅkhāra जैसे मानसिक कारकों (cetasikas) के साथ मिलकर पल-पल काम करने वाली कार्यात्मक प्रक्रियाएँ हैं।',
           layer1_whatIsIt:
             'Early Pāli texts refer to mind using three overlapping yet functionally nuanced terms—**citta** (the affective, volitional mind-set or heart-mind), **mano** (mind as the sixth internal cognitive faculty coordinating sensory data and concepts), and **viññāṇa** (discriminative consciousness or bare awareness of objects)—alongside the mental factors **vedanā** (feeling), **saññā** (perception), and **cetanā / saṅkhāra** (intention/volition). Crucially, *citta, mano,* and *viññāṇa* do **not** name three separate soul-parts or a permanent thinker; they denote shifting **functional moments** of a dynamic process.',
           layer2_whyItMattersAndAnalogy:
@@ -263,6 +301,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Conditioned Consciousness (Viññāṇa) and the Refutation of Sāti in MN 38',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'MN 38 में भिक्षु Sāti ने कहा कि ’यही एक चेतना बिना बदले पुनर्जन्म में घूमती है।’ बुद्ध ने इसे सिरे से खारिज करते हुए आग और ईंधन का उदाहरण दिया: जैसे लकड़ी से जलने वाली आग को ’लकड़ी की आग’ और घास से जलने वाली को ’घास की आग’ कहते हैं—कोई एक अलग ’Fire-Substance’ एक जगह से दूसरी जगह नहीं कूदती—वैसे ही आँख और रूप के मिलने पर ही दृश्य-चेतना (cakkhu-viññāṇa) पैदा होती है।',
+          simpleDeepHi:
+            'Karunadasa और Harvey स्पष्ट करते हैं कि Sāti की गलती एक सूक्ष्म eternalism थी—उसने शरीर को तो आत्मा नहीं माना, पर viññāṇa को ही नया नाम देकर ātman जैसा यात्री बना दिया। बुद्ध का नियम ’aññatra paccayā natthi viññāṇassa sambhavo’ (बिना शर्त के चेतना का कोई जन्म नहीं) साबित करता है कि साँसारिक चेतना हमेशा कारणों पर निर्भर (paṭiccasamuppanna) होती है।',
           layer1_whatIsIt:
             'In the *Mahātaṇhāsaṅkhaya Sutta* (**MN 38**), a monk named Sāti claims the Buddha taught that *“it is this same consciousness (*viññāṇa*) that runs and wanders through the round of rebirths, not another.”* The Buddha fiercely rebukes this view as a fundamental distortion, establishing instead that **viññāṇa is dependently arisen (*paṭiccasamuppanna*)**—apart from specific conditions, there is **no origination of consciousness whatsoever**.',
           layer2_whyItMattersAndAnalogy:
@@ -280,6 +322,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Peter Harvey on the Mind–Body Relationship: Beyond Dualism and Physicalism',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Peter Harvey बताते हैं कि बौद्ध दर्शन में मन (nāma/viññāṇa) और शरीर (rūpa) का रिश्ता पश्चिमी दर्शन के दोनों प्रचलित खाँचों में फिट नहीं होता। न तो यह Descartes का Dualism है (दो बिल्कुल अलग पदार्थ) और न ही आज का Physicalism (कि मन बस दिमाग के रसायन हैं); बल्कि यह SN 12.67 में बताए गए एक-दूसरे का सहारा लेकर खड़ी सरकंडे की दो गठरियों (two sheaves of reeds) जैसा है—एक हटे तो दूसरी गिर जाए।',
+          simpleDeepHi:
+            'Harvey तीन पश्चिमी सिद्धांतों को खारिज करते हैं: बौद्ध दर्शन physicalism नहीं है (क्योंकि वह ’taṃ jīvaṃ taṃ sarīraṃ’—आत्मा और शरीर एक हैं—को नकारता है और मानता है कि मानसिक cetanā शरीर को प्रभावित करती है); यह Cartesian dualism नहीं है (क्योंकि कोई स्वतंत्र आत्मा-पदार्थ नहीं); और न ही यह शुद्ध idealism है। यह viññāṇa और nāmarūpa की पारस्परिक प्रक्रियागत निर्भरता (reciprocal process-dependence) है।',
           layer1_whatIsIt:
             'In his classic paper *“The Mind–Body Relationship in Pāli Buddhism: A Philosophical Investigation”* (*Asian Philosophy*, 1993), **Peter Harvey** demonstrates that Pāli Buddhism’s account of **nāma** (mental processes), **rūpa** (bodily materiality), and **viññāṇa** (consciousness) fits **none** of the standard Western boxes: it is neither **Cartesian substance dualism**, nor **reductive physicalism / identity theory**, nor **epiphenomenalism**, nor **idealist monism**. Instead, it defends a **non-substantialist, reciprocally conditioned process-pluralism** (*nāmarūpa ↔ viññāṇa*).',
           layer2_whyItMattersAndAnalogy:
@@ -388,6 +434,8 @@ const suite: CourseStudySuite = {
         'This unit explores major doctrinal and contemporary philosophical debates on **persons versus selves** and **no-self and liberation**, grounded in **Mark Siderits & Antonia LoLordo** (*“Persons and Selves in Buddhist Philosophy,”* 2019) and **Miri Albahari** (*“Nirvana and Ownerless Consciousness,”* 2011). It covers the **Two Truths**, **Abhidharma Reductionism**, the **Pudgalavāda** controversy, **Madhyamaka** anti-essentialism, and whether *nirvāṇa* entails sheer cessation or **ownerless witness-consciousness**.',
       simpleIntro:
         'Wait—if there is no real ’self,’ then who signs a lease, keeps a promise, or deserves praise and blame? Later Buddhist thinkers argued fiercely about how to reconcile everyday personhood with ultimate no-self. Some, called Personalists (Pudgalavādins), insisted a ’person’ exists in a mysterious middle way—neither identical to the aggregates nor separate from them. Others, like Abhidharma reductionists, replied that ’person’ is just a useful nickname for connected mental and physical events, like calling a cluster of trees a ’forest.’ Today, thinkers even ask whether deep meditation reveals an ’ownerless’ awareness without a personal ego.',
+      simpleIntroHi:
+        'रुकिए—अगर कोई असली ’स्वयं’ (self) है ही नहीं, तो फिर किराये का समझौता कौन करता है, वादा कौन निभाता है, या तारीफ़ और सज़ा का हकदार कौन बनता है? बाद के बौद्ध चिंतकों में इस बात पर ज़ोरदार बहस हुई कि रोज़मर्रा के ’व्यक्ति’ (person) और परम ’अनात्म’ के बीच तालमेल कैसे बिठाया जाए। कुछ लोग, जिन्हें Personalists (Pudgalavādins) कहा गया, अड़े रहे कि ’व्यक्ति’ किसी अनोखे बीच के रूप में मौजूद है—न तो स्कंधों जैसा और न उनसे अलग। वहीं Abhidharma के reductionists ने जवाब दिया कि ’व्यक्ति’ बस जुड़े हुए मानसिक और भौतिक घटनाओं का एक आसान नाम है, जैसे पेड़ों के झुंड को ’जंगल’ कह दिया जाता है। आज के चिंतक यह भी पूछते हैं कि क्या गहरे ध्यान में बिना निजी अहं वाली कोई ’ownerless’ चेतना अनुभव होती है।',
       readingGuides: [
         {
           citation: 'Siderits, M., & LoLordo, A. (2019) — Persons and Selves in Buddhist Philosophy',
@@ -395,6 +443,10 @@ const suite: CourseStudySuite = {
             'Think of a chariot: there is no extra magic ’chariot-spirit’ hiding alongside the wheels, axle, and frame—yet saying ’bring the chariot’ works fine in daily life. Siderits and LoLordo show how Buddhists distinguish an imaginary absolute ’self’ (rejected) from a practical, causally connected ’person’ (useful for ethics and law).',
           deepInsight:
             'Mapping Abhidharma reductionism against Pudgalavāda (’Personalism’) and Madhyamaka anti-essentialism, Siderits and LoLordo articulate Buddhist ’non-reductive’ vs. ’reductive’ accounts of conventional personhood (prajñapti-sat). They clarify why denying an ultimate metaphysical self preserves rather than destroys moral agency and diachronic responsibility.',
+          simpleTakeawayHi:
+            'एक रथ के बारे में सोचिए: पहियों, धुरी और ढाँचे के अलावा कोई जादुई ’रथ-आत्मा’ नहीं बैठी होती—फिर भी रोज़मर्रा की ज़िंदगी में ’रथ लाओ’ कहना बिल्कुल सही काम करता है। Siderits और LoLordo दिखाते हैं कि बौद्ध कैसे एक काल्पनिक निरपेक्ष ’आत्मा’ (जिसे वे खारिज करते हैं) और एक व्यावहारिक, कारण-कार्य से जुड़े ’व्यक्ति’ (जो नैतिकता और कानून के लिए ज़रूरी है) के बीच फर्क करते हैं।',
+          deepInsightHi:
+            'Abhidharma reductionism को Pudgalavāda (’Personalism’) और Madhyamaka anti-essentialism के सामने रखते हुए, Siderits और LoLordo व्यावहारिक व्यक्ति-सत्ता (prajñapti-sat) के बौद्ध ’non-reductive’ बनाम ’reductive’ खाँचों को स्पष्ट करते हैं। वे समझाते हैं कि किसी परम तात्विक आत्मा से इनकार करना नैतिक कर्तापन और समय के साथ चलने वाली ज़िम्मेदारी को नष्ट करने के बजाय सुरक्षित रखता है।',
         },
         {
           citation: 'Albahari, M. (2011) — Nirvana and Ownerless Consciousness',
@@ -402,6 +454,10 @@ const suite: CourseStudySuite = {
             'Usually we feel like a little ’me’ sitting behind our eyes, craving good feelings and pushing away bad ones. Miri Albahari argues that Buddhism does not deny awareness itself; rather, it exposes the illusion that awareness has a personal owner. When craving (taṇhā) ends in Nirvana, pure, spacious witness-consciousness shines without an ego claiming it.',
           deepInsight:
             'Albahari challenges strict Abhidharma bundle theories by proposing an Advaita-resonant interpretation of early Pāli Nikāyas: what anattā negates is the bounded, craving-driven ’self-illusion,’ leaving an unconditioned, ’ownerless’ witness-consciousness (akin to nibbānic awareness) that illuminates experience without personal identification.',
+          simpleTakeawayHi:
+            'आमतौर पर हमें लगता है कि आँखों के पीछे एक छोटा-सा ’मैं’ बैठा है जो अच्छे अनुभवों को पकड़ना चाहता है और बुरे अनुभवों को दूर धकेलता है। Miri Albahari तर्क देती हैं कि बौद्ध दर्शन खुद जागरूकता (awareness) को नहीं नकारता; बल्कि वह इस भ्रम को उजागर करता है कि जागरूकता का कोई निजी मालिक है। जब निर्वाण में तृष्णा (taṇhā) खत्म होती है, तो बिना किसी अहं के दावा किए एक शुद्ध, विशाल witness-consciousness चमक उठती है।',
+          deepInsightHi:
+            'Albahari शुरुआती पालि निकयों की एक Advaita से मिलती-जुलती व्याख्या पेश करके सख्त Abhidharma bundle theories को चुनौती देती हैं: उनके अनुसार anattā उस सीमित, तृष्णा-चालित ’self-illusion’ को नकारता है, जिससे एक अशर्त, ’ownerless’ witness-consciousness बचती है जो बिना निजी पहचान बनाए अनुभव को प्रकाशित करती है।',
         },
       ],
       concepts: [
@@ -409,6 +465,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Persons vs. Selves and Abhidharma Reductionism (Siderits & LoLordo)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Mark Siderits और Antonia LoLordo दो शब्दों में बड़ा फर्क करते हैं: ’Self’ (ātman) का मतलब है कोई अनबदलने वाला, टुकड़ों से मुक्त हमेशा रहने वाला मालिक, जिसे बौद्ध पूरी तरह खारिज करते हैं; जबकि ’Person’ (pudgala) वह व्यावहारिक व्यक्ति है जो समाज में ज़िम्मेदारी उठाता है। मिलिंदपन्ह के रथ की तरह, पहियों और धुरी से अलग कोई रथ नहीं है, फिर भी काम चलाने के लिए ’रथ’ नाम बिल्कुल उपयोगी है।',
+          simpleDeepHi:
+            'Abhidharma Reductionism दो सत्य (Two Truths) मानता है: परम सत्य (paramārtha-sat) में केवल छोटे, अविभाज्य और कारण-सक्षम तत्व (dharmas) ही वास्तविक हैं; जबकि रथ, घर या ’व्यक्ति’ केवल व्यावहारिक नामकरण (saṃvṛti / prajñapti-sat) हैं। इसके बावजूद कार्य-कारण की श्रृंखला (causal continuity) बने रहने के कारण नैतिकता और कर्म-जिम्मेदारी पूरी तरह सुरक्षित रहती है।',
           layer1_whatIsIt:
             'In *“Persons and Selves in Buddhist Philosophy”* (2019), **Mark Siderits and Antonia LoLordo** sharpen a decisive conceptual distinction: a **self (*ātman*)** is an enduring, unitary, non-composite metaphysical substance serving as the ultimate owner of experiences, whereas a **person (*pudgala*)** is a practical, socially and morally accountable continuant across time. Mainstream Buddhist **Abhidharma Reductionism** holds that **selves do not exist at all**, while **persons exist conventionally (*saṃvṛti-sat*)**—not ultimately (*paramārtha-sat*)—being wholly reducible to impersonal causal series of *skandha*s.',
           layer2_whyItMattersAndAnalogy:
@@ -426,6 +486,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'The Pudgalavāda Controversy and Madhyamaka Anti-Essentialism',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'सभी प्राचीन बौद्ध Abhidharma की इस बात से सहमत नहीं थे! ’Pudgalavādins’ (Personalists) नाम के एक बड़े बौद्ध संप्रदाय ने कहा कि अगर केवल क्षणिक टुकड़े ही असली हैं और ’व्यक्ति’ सिर्फ नाम है, तो कर्म, याददाश्त और मुक्ति कौन भोगेगा? जैसे ईंटों के ढेर से अलग ’घर’ में रहने की असली क्षमता होती है, वैसे ही उन्होंने माना कि pudgala न तो पांच स्कंधों के बिल्कुल बराबर है और न उनसे एकदम अलग।',
+          simpleDeepHi:
+            'Siderits और LoLordo यहाँ तीन बौद्ध मतों की तुलना करते हैं: Abhidharma (व्यक्ति केवल नाम है, dharmas परम सत्य हैं); Pudgalavāda (भारहार सूत्र के आधार पर pudgala को वास्तविक पर ’avācya’—स्कंधों से न अभिन्न न भिन्न, जैसे आग और ईंधन—मानता है); और Madhyamaka (जो Nāgārjuna के ज़रिए कहता है कि खुद dharmas का भी कोई स्वतंत्र स्वभाव या svabhāva नहीं है—सब कुछ śūnyatā है)।',
           layer1_whatIsIt:
             'Not all ancient Buddhists accepted Abhidharma Reductionism! A major heterodox school, the **Pudgalavādins** (*Personalists*, e.g. Vātsīputrīyas and Saṃmitīyas), argued that to preserve karma, memory, and liberation without falling into *ucchedavāda*, one must recognize a real **person (*pudgala*)** that is **neither identical with nor wholly different from** the five aggregates (*avācya* / ineffable relation). Meanwhile, **Madhyamaka** (Nāgārjuna, Candrakīrti) attacked both *Pudgalavāda* and Abhidharma foundationalism—arguing that **not even *dharmas* possess ultimate intrinsic nature (*svabhāva*)**, because persons and *dharmas* alike are **empty (*śūnya*)** and dependently co-designated.',
           layer2_whyItMattersAndAnalogy:
@@ -443,6 +507,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Miri Albahari on Nirvana, Taṇhā, and Ownerless Witness-Consciousness',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Miri Albahari उस आम विचार को चुनौती देती हैं कि परिनिर्वाण का मतलब चेतना का पूरी तरह बुझ जाना है। खुले आकाश और एक रंगीन खिड़की के फ्रेम का अंतर सोचिए: हम आमतौर पर अपनी तृष्णा (taṇhā) और ’यह मेरा है’ (upādāna) की खिड़की से देखते हैं और समझते हैं कि आकाश हमारे फ्रेम की संपत्ति है। अगर वह अहं का फ्रेम टूट जाए, तो खालीपन नहीं बचता—बल्कि बिना मालिक वाला खुला आकाश चमकता है।',
+          simpleDeepHi:
+            'Albahari के अनुसार बौद्ध अनात्म सिद्धांत वास्तव में ’ownerless witness-consciousness’ के खिलाफ़ नहीं, बल्कि केवल अपहृत ’personal ownership’ के भ्रम के खिलाफ़ है। जब upādāna और taṇhā मिट जाते हैं, तो यह बिना सीमा की साक्षी-चेतना ही निर्वाण है—हालांकि पारंपरिक पालि और Abhidharma के reductionist विद्वान इस Advaita-समान व्याख्या से तीखी असहमति रखते हैं।',
           layer1_whatIsIt:
             'In *“Nirvana and Ownerless Consciousness”* (2011), **Miri Albahari** challenges the standard reductionist view that *parinirvāṇa* (final liberation) is sheer cessation of all consciousness. Distinguishing the illusory **bounded personal self**—fabricated by craving (**taṇhā**) and ego-clinging (**upādāna** / “mine-making”)—from **unconditioned witness-consciousness**, Albahari argues that *nirvāṇa* can be understood philosophically as **ownerless consciousness**: awareness stripped completely of any personal owner, ego-perspective, or conditioned identification.',
           layer2_whyItMattersAndAnalogy:
@@ -551,6 +619,8 @@ const suite: CourseStudySuite = {
         'This unit moves to the sharpest classical and contemporary philosophical confrontations over no-self: **Vasubandhu**’s Abhidharma metaphysics of **selfless minds** reconstructed by **Monima Chadha** (*Selfless Minds*, 2023, Chapter 2), and **Jonardon Ganeri**’s critical interrogation of the Buddhist no-self doctrine (*“Buddhist No-Self: An Analysis and Critique,”* 2016) from the standpoint of first-person subjectivity, cross-modal perceptual synthesis (*pratisandhāna*), and classical Nyāya critiques.',
       simpleIntro:
         'Even if you accept that there is no permanent soul, nagging puzzles remain: how can I remember what happened to me yesterday, or notice both a melody and a cup of coffee at the exact same moment, if my mind is just a stream of momentary flickers? In this final unit, contemporary analytic philosophers test Buddhist no-self against its toughest critics. Monima Chadha defends the great Indian thinker Vasubandhu’s picture of selfless minds—showing how memory and present unity work without even a tiny ’minimal self.’ Then Jonardon Ganeri voices the rival Nyāya school’s sharpest objection: can selfless moments truly explain unified experience?',
+      simpleIntroHi:
+        'अगर आप यह मान भी लें कि कोई स्थायी आत्मा नहीं है, तब भी परेशान करने वाली पहेलियाँ बची रहती हैं: अगर मेरा मन सिर्फ पल-पल चमकने वाली चिंगारियों की एक धारा है, तो मुझे कल की बात कैसे याद रहती है, या मैं एक ही पल में गाना सुनते हुए कॉफी का स्वाद कैसे महसूस कर पाता हूँ? इस अंतिम unit में समकालीन analytic philosophers बौद्ध अनात्म सिद्धांत को उसके सबसे कड़े आलोचकों के सामने परखते हैं। Monima Chadha महान भारतीय चिंतक वसुबंधु के selfless minds के चित्र का बचाव करती हैं—दिखाते हुए कि बिना किसी छोटे से ’minimal self’ के भी याददाश्त और वर्तमान अनुभव की एकता कैसे काम करती है। फिर Jonardon Ganeri प्रतिद्वंद्वी Nyāya संप्रदाय का सबसे तीखा सवाल उठाते हैं: क्या स्व-रहित क्षण सच में भीतर से जुड़े हुए अनुभव की व्याख्या कर सकते हैं?',
       readingGuides: [
         {
           citation: 'Chadha, M. (2023) — Selfless Minds (Chapter 2)',
@@ -558,6 +628,10 @@ const suite: CourseStudySuite = {
             'Critics say you need at least a tiny ’minimal self’ to glue yesterday’s memories to today’s thoughts and hold sight and sound together right now. Drawing on Vasubandhu, Monima Chadha argues that causal chains of mental events do all that gluing on their own—memories pass along like runners handing off a baton without one immortal runner.',
           deepInsight:
             'Chadha reconstructs Vasubandhu’s Abhidharmakośabhāṣya critique of both Brahmanical ātman and Pudgalavāda, bringing it into dialogue with contemporary phenomenology and cognitive science. She demonstrates how causal continuity (santāna) and episodic memory traces (vāsanā) explain diachronic and synchronic unity without positing even a minimal experiential subject.',
+          simpleTakeawayHi:
+            'आलोचकों का कहना है कि कल की यादों को आज के विचारों से जोड़ने और अभी आँख-कान के अनुभव को साथ बाँधने के लिए कम से कम एक छोटा-सा ’minimal self’ तो चाहिए। वसुबंधु के आधार पर Monima Chadha तर्क देती हैं कि मानसिक घटनाओं की कारण-शृंखलाएँ यह सारा जोड़ने का काम खुद कर लेती हैं—यादें रिले रेस के धावकों की तरह एक से दूसरे तक डंडा आगे बढ़ाती हैं, बिना किसी एक अमर धावक के।',
+          deepInsightHi:
+            'Chadha वसुबंधु द्वारा Abhidharmakośabhāṣya में की गई ब्राह्मणवादी ātman और Pudgalavāda की आलोचना को समकालीन phenomenology और cognitive science के साथ संवाद में लाती हैं। वे दिखाती हैं कि कैसे कारण-निरंतरता (santāna) और यादों के संस्कार (vāsanā) बिना किसी न्यूनतम अनुभवात्मक कर्ता (minimal experiential subject) को माने भी समय-पार और एक-साथ अनुभव की एकता (diachronic & synchronic unity) समझा सकते हैं।',
         },
         {
           citation: 'Ganeri, J. (2016) — Buddhist No-Self: An Analysis and Critique',
@@ -565,6 +639,10 @@ const suite: CourseStudySuite = {
             'Suppose I hear thunder and immediately remember lightning a second ago, feeling ’that same one who saw it now hears it.’ Jonardon Ganeri channels India’s realist Nyāya school to challenge Buddhism: if each thought dies instantly without an enduring subject linking them (pratisandhāna), how can experience ever feel owned and unified from the inside?',
           deepInsight:
             'Ganeri scrutinizes classical Buddhist reductionism through Nyāya counterarguments (especially Vātsyāyana and Uddyotakara on synthesis, pratisandhāna, and cross-modal recognition). Evaluating whether purely impersonal causal series can account for first-person subjectivity and epistemic ownership, he pinpoints the core philosophical stalemate between Nyāya substance-owners and Buddhist bundle theories.',
+          simpleTakeawayHi:
+            'मान लीजिए मैं अभी गरज सुनता हूँ और तुरंत एक सेकंड पहले देखी बिजली को याद करता हूँ—यह महसूस करते हुए कि ’जिसने बिजली देखी थी, उसी ने गरज सुनी।’ Jonardon Ganeri भारत के यथार्थवादी Nyāya संप्रदाय के ज़रिए बौद्ध दर्शन को चुनौती देते हैं: अगर हर विचार बिना किसी जोड़ने वाले स्थायी कर्ता (pratisandhāna) के तुरंत मिट जाता है, तो अनुभव कभी भीतर से अपना और एकजुट कैसे महसूस हो सकता है?',
+          deepInsightHi:
+            'Ganeri शास्त्रीय बौद्ध reductionism की परीक्षा Nyāya के प्रतिवादों (विशेषकर वात्स्यायन और उद्योतकर द्वारा संश्लेषण, प्रतिसंधान और इंद्रिय-पार पहचान पर दिए तर्कों) के ज़रिए करते हैं। यह जांचते हुए कि क्या पूरी तरह निर्वैयक्तिक कारण-शृंखलाएँ प्रथम-पुरुष व्यक्तिपरकता (first-person subjectivity) और ज्ञानगत स्वामित्व को समझा सकती हैं, वे Nyāya के पदार्थ-स्वामियों और बौद्ध bundle theories के बीच के मुख्य दार्शनिक गतिरोध को चिह्नित करते हैं।',
         },
       ],
       concepts: [
@@ -572,6 +650,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Vasubandhu’s Abhidharma Critique of Ātman and Pudgala',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अपने Abhidharmakośabhāṣya के नौवें अध्याय में वसुबंधु बाहरी लोगों की स्थायी आत्मा (ātman) और बौद्ध Personalists के pudgala—दोनों का कड़ा खंडन करते हैं। गिरते हुए dominoes की कतार या रिले रेस सोचिए: पहला ब्लॉक हज़ारवें ब्लॉक को गिराता है बिना किसी अदृश्य ’Domino-Ghost’ के जो पहले से आखिरी तक दौड़े। वैसे ही हर मानसिक क्षण अपना असर अगले क्षण (santāna) को सौंपकर चला जाता है।',
+          simpleDeepHi:
+            'वसुबंधु का तर्क दो पैरों पर खड़ा है: पहला, प्रमाण-परीक्षा—जो परम सत्य (dravya-sat) है वह या तो प्रत्यक्ष (pratyakṣa) से दिखे या अनुमान (anumāna) से सिद्ध हो, और ātman या pudgala इनमें से किसी से सिद्ध नहीं होते। दूसरा, वे Pudgalavāda को दुविधा में घेरते हैं: अगर pudgala शर्तों से बंधा है तो वह पांच स्कंधों से अलग नहीं, और अगर शर्तों से परे है तो वह एक निष्क्रिय, बेकार ātman जैसा बन जाता है।',
           layer1_whatIsIt:
             'In the monumental ninth chapter (*Pudgalaviniścaya* / “Refutation of the Theory of a Self”) of the *Abhidharmakośabhāṣya*, **Vasubandhu** delivers the classic Abhidharma refutation of **both** the non-Buddhist eternal soul (**ātman**) and the Buddhist Personalists’ **pudgala**. Using strict epistemological criteria—perception (**pratyakṣa**) and inference (**anumāna**)—Vasubandhu argues that neither an *ātman* nor an ineffable *pudgala* is ever perceived or needed to explain action, memory, or rebirth; all human life runs via a **causally continuous stream (*santāna*) of momentary aggregates**. ',
           layer2_whyItMattersAndAnalogy:
@@ -589,6 +671,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Monima Chadha on Selfless Minds: Memory, Synchronic Unity, and Rejecting Minimal Self',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Monima Chadha वसुबंधु का बचाव उन आधुनिक phenomenologists (जैसे Dan Zahavi और Galen Strawson) से करती हैं जो कहते हैं कि हर अनुभव में कम से कम ’मेरे लिए होने’ (’for-me-ness’ / minimal self) का एहसास ज़रूर होता है। वे दो कलाकारों का उदाहरण देती हैं जो एक साझा स्टूडियो फोल्डर में स्केच छोड़कर एक ही पेंटिंग पूरी करते हैं—कलाकार B को कलाकार A ही होने की ज़रूरत नहीं, बस A के छोड़े हुए निशान (vāsanā) काफी हैं।',
+          simpleDeepHi:
+            'Chadha वसुबंधु के तीन समाधान रखती हैं: समय के पार याददाश्त के लिए किसी एक स्थायी याद रखने वाले के बजाय एक ही मानसिक धारा (santāna) में बीजों/संस्कारों (bīja/vāsanā) का संचार; एक ही पल में आवाज़ और रंग साथ महसूस करने (synchronic unity) के लिए citta और मानसिक कारकों (caittas) का साथ-साथ पैदा होना; और यह कि गहरे ध्यान और अनुभव में भी किसी ’minimal self’ की आवश्यकता नहीं पड़ती।',
           layer1_whatIsIt:
             'In *Selfless Minds: A Contemporary Perspective on Vasubandhu’s Metaphysics* (2023, Chapter 2), **Monima Chadha** defends Vasubandhu against both ancient Brahmanical critics and contemporary phenomenologists (like **Dan Zahavi** and **Galen Strawson**). Chadha argues that Vasubandhu provides a rigorous **no-self phenomenology**: experiences do not possess even a “minimal self” or thin subjective **“for-me-ness”**; rather, **memory (*smṛti*), synchronic unity, and agency** arise naturally from causal relations among impersonal mental states (*citta* and *caitta*) within a *santāna*.',
           layer2_whyItMattersAndAnalogy:
@@ -606,6 +692,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Jonardon Ganeri’s Critique of Buddhist No-Self: Subjectivity, Pratisandhāna, and Nyāya Challenges',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Jonardon Ganeri मान लेते हैं कि बौद्धों ने आसमान में बैठी किसी अपरिवर्तनीय आत्मा (substance-ātman) का तो सफल खंडन कर दिया, लेकिन क्या उन्होंने एक देखने-समझने वाले ’दृष्टिकोण’ (first-person subjectivity) को भी खारिज कर दिया? जैसे किसी तैलचित्र को सिर्फ रंग के अणुओं की सूची (’4 ग्राम नीला, 2 ग्राम पीला’) बताकर समझाना उस ’vantage point’ को गायब कर देता है जहाँ से पूरी तस्वीर दिखाई देती है।',
+          simpleDeepHi:
+            'Ganeri वत्स्यायन और उद्योतकर के Nyāya तर्कों को सामने रखकर तीन गंभीर सवाल उठाते हैं: पहला, pratisandhāna—आँख से देखे और हाथ से छुए एक ही घड़े को ’वही एक’ पहचानने के लिए एक जोड़ने वाला आधार चाहिए; दूसरा, ’from-the-inside’ याददाश्त और सिर्फ सूचना मिलने में फर्क; और तीसरा, तार्किक कर्तापन (rational agency) जहाँ व्यक्ति पिछली गलतियों से सीखकर तर्क बदलता है—जो strict reductionism के सामने बड़ी चुनौती बना रहता है।',
           layer1_whatIsIt:
             'In *“Buddhist No-Self: An Analysis and Critique”* (2016), **Jonardon Ganeri** subjects the Buddhist no-self thesis—especially in its strict Abhidharma/reductionist forms—to rigorous philosophical scrutiny alongside classical **Nyāya** objections (Vātsyāyana, Uddyotakara) and contemporary philosophy of mind. Ganeri argues that while Buddhism decisively refutes an inflated, eternal metaphysical **soul-substance (*ātman*)**, strict impersonal reductionism struggles to explain three vital first-personal phenomena: **subjective point of view**, **cross-modal and diachronic synthesis (*pratisandhāna*)**, and **normative rational agency**.',
           layer2_whyItMattersAndAnalogy:

@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Why do moments of freedom—graduating, changing careers, or facing a major loss—often trigger sudden dread rather than relief? Existential Philosophy and Therapeutic Practice connects big European thinkers like Kierkegaard, Sartre, and Heidegger directly to the real counselling room. Instead of treating anxiety or emptiness purely as a brain glitch to silence, existential therapy treats them as honest signals that you are wrestling with life’s deepest realities: mortality, freedom, loneliness, and the search for meaning. In Unit 1, you explore core pillars from Viktor Frankl, Rollo May, and Irvin Yalom, alongside reflective dialogues and journaling. In Unit 2, you practice concrete therapeutic skills—deep listening, Emmy van Deurzen’s four-world assessment, working gently with silence and paradox, and ethical peer-triad supervision.',
+    simpleOverviewHi:
+      'आजादी के पल—जैसे कॉलेज खत्म होना, करियर बदलना या किसी अपने को खोना—अक्सर राहत के बजाय अचानक घबराहट या खालीपन क्यों जगाते हैं? Existential Philosophy and Therapeutic Practice Kierkegaard, Sartre और Heidegger जैसे बड़े यूरोपीय विचारकों को सीधे counselling के कमरे से जोड़ती है। बेचैनी या खालीपन को सिर्फ ’दिमाग की खराबी’ मानकर दबाने के बजाय, existential therapy उन्हें ईमानदार संकेत मानती है कि आप जिंदगी की सबसे गहरी सच्चाइयों—मृत्यु, आजादी, अकेलापन और अर्थ की खोज—से जूझ रहे हैं। Unit 1 में आप Viktor Frankl, Rollo May और Irvin Yalom के मुख्य स्तंभों के साथ संवाद और journaling करते हैं। Unit 2 में आप ठोस थेरेपी कौशल—गहरा सुनना, Emmy van Deurzen का four-world आकलन, खामोशी और विरोधाभास के साथ काम करना, तथा peer-triad supervision—का सीधा अभ्यास करते हैं।',
     whatIsIt:
       '**Existential Philosophy and Therapeutic Practice (`DU SBC 7`, CBCS PHIL 441, 2 Credits)** bridges **19th–20th century European existential ontology** (`Kierkegaard, Nietzsche, Heidegger, Sartre`) with **applied clinical psychotherapy and experiential counselling craft** (`Viktor Frankl, Rollo May, Irvin Yalom, Emmy van Deurzen`). Rather than treating despair, anxiety, or alienation solely as biochemical glitches to medicate away, SBC 7 explores how human distress frequently arises when an embodied agent confronts the **ineliminable structures of human existence**—finitude, freedom, isolation, and the burden of creating meaning—and teaches students concrete relational micro-skills, phenomenological assessment, and triad supervision.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Traces existential psychotherapy’s philosophical lineage (**Kierkegaard, Nietzsche, Heidegger, Sartre** `2007, pp. 17–55`; **Betty Cannon 1991**), distinguishes philosophical ontology from clinical psychotherapy, and examines the core existential frameworks of **Viktor Frankl** (`2006, pp. 65–96`), **Irvin Yalom** (`1980, pp. 3–42`), **Rollo May** (`1983, pp. 23–52`), and **Emmy van Deurzen**, culminating in presence and authenticity in the therapeutic encounter.',
       simpleIntro:
         'Most therapy asks how to fix broken childhood habits or quiet anxious thoughts. Existential therapy pauses and asks a deeper question: what if your uneasiness is not a malfunction at all, but an honest wake-up call about being alive? Jean-Paul Sartre reminds us that unlike a paper-cutter designed for one job, humans exist first and define who we are through our choices—which makes freedom feel dizzying. Viktor Frankl shows how purpose sustains survival even in the darkest trauma, while Irvin Yalom and Rollo May trace how facing death, isolation, freedom, and meaninglessness shapes human struggle and healing.',
+      simpleIntroHi:
+        'ज्यादातर थेरेपी यह पूछती है कि बचपन की टूटी आदतों को कैसे सुधारें या घबराहट वाले विचारों को कैसे शांत करें। Existential therapy थोड़ा ठहरकर एक गहरा सवाल पूछती है: क्या हो अगर आपकी बेचैनी कोई मशीन की खराबी नहीं, बल्कि जिंदा होने का एक ईमानदार संदेश हो? Jean-Paul Sartre याद दिलाते हैं कि किसी पहले से बने चाकू की तरह नहीं, बल्कि इंसान पहले पैदा होता है और फिर अपने फैसलों से अपनी पहचान बनाता है—जिससे आजादी थोड़ी चकराने वाली लगती है। Viktor Frankl दिखाते हैं कि भयानक यातना में भी जीने का मकसद इंसान को थामे रखता है, जबकि Irvin Yalom और Rollo May मौत, अकेलेपन, आजादी और अर्थहीनता से उपजने वाले संघर्ष और उपचार को समझाते हैं।',
       readingGuides: [
         {
           citation: 'Sartre (2007), Existentialism Is a Humanism (pp. 17–55)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Unlike a smartphone built with an instruction manual beforehand, humans arrive on earth first and write our own meaning through what we choose to do—what Sartre calls "existence precedes essence." That freedom brings real anguish because we cannot blame fate or excuse ourselves with "I had no choice" (bad faith). Every choice says what we think humans ought to be.',
           deepInsight:
             'Sartre defends existentialism against charges of quietism and relativism by articulating radical human freedom ("existence precedes essence"), responsibility, anguish, and bad faith (mauvaise foi). Bridging philosophy and clinical metatheory (as extended in Betty Cannon’s Sartrean psychoanalysis), Sartre frames neurotic defense as flight from freedom rather than deterministic drive conflict.',
+          simpleTakeawayHi:
+            'किसी स्मार्टफोन के विपरीत जो पहले से लिखे instruction manual के साथ आता है, इंसान पहले दुनिया में आता है और फिर अपने कामों से अपना अर्थ गढ़ता है—जिसे Sartre ’existence precedes essence’ कहते हैं। यह आजादी सच्ची घबराहट (anguish) लाती है क्योंकि हम किस्मत को दोष नहीं दे सकते और ’मेरे पास कोई रास्ता नहीं था’ जैसा बहाना (bad faith) नहीं बना सकते। हमारा हर फैसला बताता है कि हम इंसानियत को कैसा देखना चाहते हैं।',
+          deepInsightHi:
+            'Sartre (2007, pp. 17–55) अस्तित्ववाद को निष्क्रियता और मनमानेपन के आरोपों से बचाते हुए मूलभूत मानव स्वतंत्रता, जिम्मेदारी, anguish और bad faith (mauvaise foi) को स्पष्ट करते हैं। दर्शन को नैदानिक सिद्धांत से जोड़ते हुए (जैसा Betty Cannon के Sartrean psychoanalysis में दिखता है), वे न्यूरोटिक बचाव को दबी हुई इच्छाओं के टकराव के बजाय आजादी से भागने की कोशिश बताते हैं।',
         },
         {
           citation: 'Frankl (2006), Man’s Search for Meaning (pp. 65–96)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Surviving Nazi concentration camps taught psychiatrist Viktor Frankl a profound truth: when everything else is stripped away, humans can still choose their attitude toward suffering. Instead of chasing endless pleasure or power, we need a genuine "will to meaning"—found through work, love, or quiet courage—otherwise an empty "existential vacuum" creeps in.',
           deepInsight:
             'Frankl grounds logotherapy in the "will to meaning" as humanity’s primary motivational force, contrasting it with Freudian pleasure and Adlerian power drives. Diagnosing modern "existential vacuum" and noögenic neurosis, he distinguishes tragic optimism from denial, showing how meaning is discovered through creative, experiential, and attitudinal values even under extreme suffering.',
+          simpleTakeawayHi:
+            'नाजी यातना शिविरों से जिंदा बचने के बाद मनोचिकित्सक Viktor Frankl ने एक गहरी सच्चाई देखी: जब इंसान से सब कुछ छीन लिया जाए, तब भी वह तय कर सकता है कि वह अपने दुख का सामना किस रवैये से करेगा। लगातार सुख या ताकत के पीछे भागने के बजाय हमें एक सच्चे ’will to meaning’ की जरूरत होती है—जो काम, प्यार या शांत हिम्मत से मिलता है—वरना भीतर एक खोखला ’existential vacuum’ भर जाता है।',
+          deepInsightHi:
+            'Frankl (2006, pp. 65–96) logotherapy की नींव ’will to meaning’ पर रखते हैं, जो Freud के आनंद सिद्धांत और Adler की शक्ति की चाह से अलग है। आधुनिक ’existential vacuum’ और noögenic neurosis का विश्लेषण करते हुए वे दुख से इनकार के बजाय ’tragic optimism’ पेश करते हैं, जहां सृजन, अनुभव और दृष्टिकोण (attitudinal values) से अर्थ खोजा जाता है।',
         },
         {
           citation: 'Yalom (1980), Existential Psychotherapy (pp. 3–42)',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'Every human being—whether in therapy or not—quietly collides with four inescapable facts of life: we will die, we are responsible for our choices, we are ultimately alone inside our own skin, and the universe hands us no guaranteed meaning. Yalom shows how deep psychological anxiety often grows out of dodging these four "ultimate concerns."',
           deepInsight:
             'Yalom systematizes existential psychotherapy as a dynamic conflict model analogous to psychoanalysis, yet driven by confrontation with four "ultimate givens"—death, freedom, isolation, and meaninglessness—rather than repressed instinctual drives. Pages 3–42 establish how unconscious defenses against existential anxiety generate everyday clinical symptoms.',
+          simpleTakeawayHi:
+            'हर इंसान—चाहे वह थेरेपी में हो या न हो—जिंदगी के चार न टाले जा सकने वाले सच से टकराता है: हम मरेंगे, अपने फैसलों के जिम्मेदार खुद हैं, अपनी त्वचा के भीतर अंततः अकेले हैं, और ब्रह्मांड हमें कोई पक्का तैयार अर्थ नहीं थमाता। Yalom दिखाते हैं कि गहरी मानसिक घबराहट अक्सर इन चार ’ultimate concerns’ से मुंह मोड़ने की वजह से पैदा होती है।',
+          deepInsightHi:
+            'Yalom (1980, pp. 3–42) existential psychotherapy को मनोविश्लेषण की तरह एक गतिशील संघर्ष मॉडल के रूप में गढ़ते हैं, लेकिन इसकी जड़ दबी हुई प्रवृत्तियों के बजाय चार ’ultimate givens’—मृत्यु, स्वतंत्रता, अलगाव और अर्थहीनता—से टकराव में होती है। वे दिखाते हैं कि इन अस्तित्वगत चिंताओं के खिलाफ अनजान बचाव (defenses) कैसे रोज के लक्षण पैदा करते हैं।',
         },
         {
           citation: 'May (1983), The Discovery of Being (pp. 23–52)',
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
             'When therapists reduce a suffering person to a checklist of symptoms or a broken machine, something vital gets lost. Rollo May insists therapy starts with genuine human presence: sitting beside someone’s fear of losing meaning (ontological anxiety) without rushing to slap a quick label on it, helping them reclaim their own voice and vitality.',
           deepInsight:
             'May introduces European existential phenomenology (Kierkegaard, Heidegger, Binswanger) into American clinical psychology, critiquing reductive medicalized and behaviorist models. Distinguishing normal "ontological anxiety"—the tension inherent in growth and confronting non-being—from crippling neurotic anxiety, he anchors healing in authentic presence and personal agency.',
+          simpleTakeawayHi:
+            'जब थेरेपिस्ट किसी दुखी इंसान को सिर्फ लक्षणों की सूची या टूटी मशीन समझ बैठते हैं, तो सबसे जरूरी चीज छूट जाती है। Rollo May जोर देते हैं कि थेरेपी की शुरुआत सच्ची मानवीय उपस्थिति (presence) से होती है: बिना तुरंत कोई लेबल चिपकाए किसी इंसान के जीवन-अर्थ खोने के डर (ontological anxiety) के साथ बैठना, ताकि वह अपनी आवाज और जीवंतता वापस पा सके।',
+          deepInsightHi:
+            'May (1983, pp. 23–52) यूरोपीय existential phenomenology (Kierkegaard, Heidegger, Binswanger) को अमेरिकी क्लिनिकल मनोविज्ञान में लाते हुए यांत्रिक मेडिकल मॉडल की आलोचना करते हैं। वे विकास और अनस्तित्व के बोध से जुड़ी सामान्य ’ontological anxiety’ को पंगु बना देने वाली neurotic anxiety से अलग करते हैं और उपचार को प्रमाणिक उपस्थिति पर टिकाते हैं।',
         },
         {
           citation: 'Practical Activity 1: Reflective Dialogue on Authentic Existence',
@@ -97,6 +117,10 @@ const suite: CourseStudySuite = {
             'What does "being yourself" really mean when friends, family, and social media constantly pull you in different directions? In this open group dialogue, students move past abstract slogans to share concrete moments where they felt either genuinely true to themselves or pressured into playing a false script.',
           deepInsight:
             'Translating Heideggerian Eigentlichkeit (authenticity) and Sartrean mauvaise foi into experiential inquiry, this guided dialogue trains learners to distinguish conformist social absorption (das Man) from self-authored commitment, sharpening phenomenological self-awareness prior to clinical interviewing.',
+          simpleTakeawayHi:
+            'जब दोस्त, परिवार और सोशल मीडिया हर समय आपको अलग-अलग दिशाओं में खींचते हों, तो सच में ’खुद होना’ (authenticity) क्या होता है? इस खुली समूह चर्चा में छात्र किताबी नारों से आगे बढ़कर अपने ऐसे असली अनुभव साझा करते हैं जब उन्होंने खुद को सच्चा महसूस किया या किसी झूठी भूमिका के दबाव में दबे महसूस किया।',
+          deepInsightHi:
+            'Heidegger की Eigentlichkeit (प्रमाणिकता) और Sartre की mauvaise foi को जीवंत अनुभव में उतारते हुए यह संवाद छात्रों को भीड़ में घुल जाने (das Man) और स्वयं चुने गए संकल्प के बीच का फर्क पहचानने का अभ्यास कराता है, जिससे साक्षात्कार से पहले उनकी आत्म-समझ तेज होती है।',
         },
         {
           citation: 'Practical Activity 2: Discussion of Case Vignettes & Historical Backgrounds',
@@ -104,6 +128,10 @@ const suite: CourseStudySuite = {
             'Real clients rarely walk into therapy saying, "I have an existential crisis"—they talk about insomnia, breakup panic, or feeling numb at work. Reading realistic case stories alongside historical therapy examples helps you spot the deeper questions of mortality, regret, or freedom hiding underneath everyday complaints.',
           deepInsight:
             'Analyzing clinical vignettes alongside the European-American lineage of existential psychotherapy builds diagnostic fluency: learners practice differentiating existential-phenomenological formulation from purely biomedical or behavioral symptom-tracking while respecting cultural and historical context.',
+          simpleTakeawayHi:
+            'असली क्लाइंट थेरेपी में आकर यह नहीं कहते कि ’मुझे अस्तित्वगत संकट है’—वे नींद न आने, ब्रेकअप की घबराहट या काम पर सुन्न महसूस करने की बात करते हैं। असली जैसी केस कहानियों और थेरेपी के इतिहास को साथ पढ़ने से आपको रोज की शिकायतों के नीचे छुपे मृत्यु, पछतावे या आजादी के गहरे सवाल पहचानने में मदद मिलती है।',
+          deepInsightHi:
+            'ऐतिहासिक परंपरा के साथ क्लिनिकल केस विनेट्स का विश्लेषण छात्रों में निदानात्मक सूझ पैदा करता है: वे सांस्कृतिक व ऐतिहासिक संदर्भ का सम्मान करते हुए existential-phenomenological समझ को शुद्ध बायोमेडिकल लक्षण-ट्रैकिंग से अलग करना सीखते हैं।',
         },
         {
           citation: 'Practical Activity 3: Role-Plays on Responsibility & Decision-Making',
@@ -111,6 +139,10 @@ const suite: CourseStudySuite = {
             'It is easy to nod when reading Sartre, yet far harder when a friend begs you to tell them what career or partner to pick! Through safe role-plays, students practice resisting the urge to rescue or give bossy advice—instead helping someone own their own decision and its tradeoffs.',
           deepInsight:
             'These structured role-plays operationalize existential responsibility in clinical interaction, demonstrating how therapists gently challenge determinism and externalizing excuses without becoming judgmental, thereby preserving client autonomy and facilitating courageous choice-making.',
+          simpleTakeawayHi:
+            'Sartre को पढ़ते समय सिर हिलाना आसान है, लेकिन जब कोई दोस्त गिड़गिड़ाकर पूछे कि वह कौन सा करियर या साथी चुने, तो बहुत मुश्किल होती है! सुरक्षित role-plays के जरिए छात्र दूसरों को बचाने या हुकुम जैसी सलाह देने की आदत रोकते हैं—और इसके बजाय सामने वाले को उसके खुद के फैसले व उसके नफा-नुकसान की जिम्मेदारी संभालने में मदद करते हैं।',
+          deepInsightHi:
+            'ये संरचित role-plays संवाद में अस्तित्वगत जिम्मेदारी को साधते हैं, और दिखाते हैं कि थेरेपिस्ट बिना निर्णय थोपे या आलोचना किए कैसे क्लाइंट के भागने वाले बहानों को चुनौती देकर उसकी स्वायत्तता और साहसी चुनाव को जगाता है।',
         },
         {
           citation: 'Practical Activity 4: Reflective Journaling — "My Most Significant Life Choice"',
@@ -118,6 +150,10 @@ const suite: CourseStudySuite = {
             'Before sitting beside another person’s tough crossroads, you need to understand your own. Writing privately about a turning-point choice you once made—what you risked, what doors closed forever, and how it shaped you—builds honest self-knowledge and real empathy for clients facing uncertainty.',
           deepInsight:
             'Using autobiographical phenomenological reflection, this exercise confronts learners firsthand with the interplay of freedom, limitation, guilt, and irreversibility in lived decision-making—preventing intellectualized detachment when encountering clients’ existential dread.',
+          simpleTakeawayHi:
+            'किसी दूसरे के मुश्किल चौराहे के पास बैठने से पहले आपको खुद का चौराहा समझना जरूरी है। अपने जीवन के किसी बड़े मोड़ वाले फैसले के बारे में निजी तौर पर लिखना—आपने क्या जोखिम उठाया, कौन से दरवाजे हमेशा के लिए बंद हुए और उसने आपको कैसे बदला—अनिश्चितता से जूझ रहे लोगों के लिए ईमानदार आत्म-ज्ञान और सच्ची संवेदना बनाता है।',
+          deepInsightHi:
+            'आत्मकथात्मक चिंतन के जरिए यह अभ्यास छात्रों को सीधे जीवंत निर्णयों में शामिल स्वतंत्रता, सीमा, अपराधबोध और अपरिवर्तनीयता से रूबरू कराता है, ताकि वे क्लाइंट की बेचैनी के सामने केवल किताबी या दूर बैठे बुद्धिजीवी न बने रहें।',
         },
         {
           citation: 'Practical Activity 5: Practicing Micro-Skills (Active Listening & Socratic Questioning)',
@@ -125,6 +161,10 @@ const suite: CourseStudySuite = {
             'Good therapists do not interrupt with quick fixes; they listen so carefully that clients finally hear themselves think. In pairs, you practice mirroring feelings accurately and asking gentle, open-ended Socratic questions—like "What makes this matter so deeply to you?"—that open new space instead of shutting conversation down.',
           deepInsight:
             'Integrating Carl Rogers’s empathic attunement with Socratic elenchus, this micro-skill drill trains phenomenological bracketing (epoché): suspending premature clinical interpretation so open-ended inquiry draws out the client’s implicit worldview and unexamined assumptions.',
+          simpleTakeawayHi:
+            'अच्छे थेरेपिस्ट तुरंत नुस्खे बताकर बात नहीं काटते; वे इतने ध्यान से सुनते हैं कि क्लाइंट आखिरकार खुद को सोचते हुए सुन पाता है। जोड़ियों में आप भावनाओं को सही ढंग से वापस आईना दिखाने और नरम, खुले Socratic सवाल—जैसे ’आपके लिए इसमें सबसे गहरा क्या मायने रखता है?’—पूछने का अभ्यास करते हैं जो बातचीत को बंद करने के बजाय नया रास्ता खोलते हैं।',
+          deepInsightHi:
+            'Carl Rogers की सहानुभूतिपूर्ण मौजूदगी को Socratic जांच से जोड़ते हुए यह अभ्यास phenomenological bracketing (epoché) सिखाता है: जल्दबाजी वाली व्याख्या को रोककर ऐसे खुले सवाल पूछना जिनसे क्लाइंट की अनकही जीवन-दृष्टि सामने आए।',
         },
       ],
       concepts: [
@@ -132,6 +172,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Sartre (2007), Kierkegaard & Heidegger: Existence Precedes Essence, Anguish & Bad Faith',
           tier: 'Basic',
+          simpleBasicsHi:
+            'एक पेपर-कटर को बनाने से पहले कारीगर के मन में उसका काम और आकार तय होता है, लेकिन इंसान के मामले में उल्टा होता है: ’existence precedes essence’ (Sartre 2007)। मान लीजिए कोई अभिनेता बिना किसी स्क्रिप्ट या डायरेक्टर के खाली मंच पर आ जाए—हम में से ज्यादातर लोग डरकर झूठे लेबल (’मेरा स्वभाव ही ऐसा है’, ’मेरे बचपन ने मुझे मजबूर किया’) चिपका लेते हैं, जिसे Sartre ’bad faith’ कहते हैं।',
+          simpleDeepHi:
+            'इस नींव के चार हिस्से हैं: 19वीं सदी में Kierkegaard (संभावनाओं के आगे आने वाली घबराहट और despair) व Nietzsche; Heidegger का ’Dasein’ और ’Being-toward-death’ (अपनी मृत्यु के बोध से जीवन को सच्चा जीना); Sartre की त्रयी—anguish, abandonment और bad faith (जिम्मेदारी से भागना); तथा Betty Cannon (1991), जो मानसिक लक्षणों को दबे आवेगों के बजाय किसी इंसान के चुने हुए ’fundamental project’ का हिस्सा मानती हैं।',
           layer1_whatIsIt:
             'Existential philosophy begins with a radical inversion of classical metaphysics: for a human being, **existence precedes essence** (`Jean-Paul Sartre, Existentialism is a Humanism, 2007, pp. 17–55`). Unlike a paper-knife designed in a craftsman’s mind before manufacture, humans first show up in the world—existing, choosing, encountering limits—and **define who they are through free projects**. That radical freedom is shadowed by **Kierkegaardian anxiety (`the dizziness of freedom`) and despair**, **Heideggerian `Dasein` confronting mortality (`Being-toward-death`)**, and Sartre’s trio of **anguish, abandonment, and despair**—alongside the constant temptation of **bad faith (`mauvaise foi`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -149,6 +193,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Irvin Yalom (1980, pp. 3–42): The Four Ultimate Givens of Existence & Dynamic Conflict',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'सोचिए कोई व्यक्ति काम के पागलपन या परफेक्ट दिखने का बड़ा किला बना ले, फिर भी भीतर की बेचैनी न जाए। Irvin Yalom (1980, pp. 3–42) कहते हैं कि मौत को देखना सीधे सूरज की तरफ देखने जैसा है—इंसान ज्यादा देर नहीं झेल सकता, पर वह डर हमारी अंदरूनी सोच को चलाता रहता है। उनके मुताबिक हमारे मानसिक संघर्ष चार बड़े सच (Death, Freedom, Isolation, Meaninglessness) से भागने पर पैदा होते हैं।',
+          simpleDeepHi:
+            'Yalom Freud के मॉडल (’दबा हुआ आवेग → चिंता → बचाव’) की जगह अस्तित्वगत सूत्र रखते हैं: ’Awareness of an Ultimate Concern → Existential Anxiety → Defense’। वे खास तौर पर अलग करते हैं कि ’existential isolation’ (अपने अस्तित्व और फैसलों के भीतर अकेले होने का सच) सामान्य सामाजिक अकेलेपन या दो लोगों के झगड़े से बिल्कुल अलग है।',
           layer1_whatIsIt:
             'In the opening manifesto of *Existential Psychotherapy* (1980, pp. 3–42), psychiatrist **Irvin D. Yalom** builds a rigorous clinical model analogous to Freudian psychodynamics yet rooted in existence itself. Instead of locating inner conflict in repressed instincts (`Freud`) or internalized parents (`object relations`), Yalom defines existential psychotherapy as a **dynamic approach focusing on concerns rooted in the individual’s existence**—specifically the confrontation with **Four Ultimate Concerns (Givens of Existence)**: **Death, Freedom, Isolation, and Meaninglessness**.',
           layer2_whyItMattersAndAnalogy:
@@ -166,6 +214,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Viktor Frankl (2006, pp. 65–96) & Rollo May (1983, pp. 23–52): Will to Meaning, Existential Vacuum & Ontological Anxiety',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'रविवार की दोपहर जब दफ्तर का शोर थमता है, तो एक इंसान को अचानक अजीब सा खालीपन घेर लेता है जिसे भरने के लिए वह बिना सोचे फोन स्क्रॉल करता है—Viktor Frankl (2006) इसे ’Sunday neurosis’ और व्यापक ’existential vacuum’ कहते हैं। वे बताते हैं कि इंसान को सबसे ज्यादा सुख या ताकत नहीं, बल्कि अर्थ (will to meaning) चाहिए। वहीं Rollo May (1983) कहते हैं कि हर बेचैनी बीमारी नहीं है।',
+          simpleDeepHi:
+            'Frankl की Logotherapy (pp. 65–96) अर्थ पाने के तीन रास्ते बताती है: रचनात्मक काम (creative), गहरा प्यार या अनुभव (experiential), और न बदल सकने वाले दुख के प्रति सही नजरिया चुनना (attitudinal values)। साथ ही वे अर्थ की कमी से उपजी ’noögenic neurosis’ और आगे बढ़ाने वाले ’noö-dynamics’ का फर्क करते हैं। उधर Rollo May (pp. 23–52) विकास के लिए जरूरी ’ontological anxiety’ को पंगु बनाने वाली ’neurotic anxiety’ से अलग करते हैं।',
           layer1_whatIsIt:
             'Two towering clinician-philosophers anchor Unit 1’s bridge between suffering and agency: **Viktor E. Frankl** (*Man’s Search for Meaning*, 2006, pp. 65–96) founds **Logotherapy (`logos = meaning`)**, arguing humanity’s primary motivational drive is the **will to meaning** rather than Freud’s *will to pleasure* or Adler’s *will to power*; meanwhile, **Rollo May** (*The Discovery of Being*, 1983, pp. 23–52) introduces European **Daseinanalysis** to American psychology, defining **ontological (normal) anxiety** as the healthy encounter with threatened existence and freedom, distinct from **neurotic anxiety** that shrinks our world to avoid responsibility.',
           layer2_whyItMattersAndAnalogy:
@@ -183,6 +235,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c4',
           name: 'Philosophical vs. Psychotherapeutic Existentialism & The Authentic Therapeutic Encounter',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'तैराकी के भौतिक विज्ञान पर शानदार किताब पढ़ना (philosophical ontology) और किसी अनुभवी कोच के साथ गहरे पानी में उतरना (psychotherapeutic encounter) दो अलग बातें हैं। अगर कोई थेरेपिस्ट रोते हुए क्लाइंट को Heidegger पर भारी लेक्चर देने लगे, तो वह बुरी थेरेपी होगी! अस्तित्वगत थेरेपी दार्शनिक समझ को मानवीय मौजूदगी (authentic presence) में उतारने का काम करती है।',
+          simpleDeepHi:
+            'दोनों के बीच तीन साफ फर्क हैं: दर्शन सार्वभौमिक मानवीय संरचनाओं की तार्किक व्याख्या करता है, जबकि थेरेपी एक विशेष व्यक्ति की अटकन (stuckness) खोलकर चुनने की क्षमता बढ़ाती है; साधन के रूप में एक के पास तर्क हैं तो दूसरे के पास जीवंत संबंध। साथ ही Simone de Beauvoir याद दिलाती हैं कि सच्ची आजादी में दूसरों की आजादी को चाहना भी शामिल है, और थेरेपी में मौजूदगी का मतलब बिना सोचे कुछ भी बोल देना नहीं है।',
           layer1_whatIsIt:
             'Although existential therapy draws its concepts from philosophy, **philosophical existentialism and psychotherapeutic existentialism are not identical enterprises**. Academic existential philosophy (`Kierkegaard, Nietzsche, Heidegger, Sartre`) investigates universal ontological structures of human being (`freedom, thrownness, mortality, ambiguity`) through phenomenology and critical essays; **existential psychotherapy (`Frankl, May, Yalom, van Deurzen`)** translates those insights into a **lived relational encounter** characterized by **presence, authenticity, and phenomenological curiosity**, helping specific suffering persons reclaim agency within concrete relationships.',
           layer2_whyItMattersAndAnalogy:
@@ -286,6 +342,8 @@ const suite: CourseStudySuite = {
         'Translates existential philosophy into practical clinical craft: phenomenological assessment of **“stuckness” across Emmy van Deurzen’s Four Worlds** (`2002, pp. 45–91`), relational micro-skills and **“fellow-traveler” immediacy** (`Irvin Yalom 2002, pp. 1–50`), core techniques (**silence, metaphor, confrontation, paradox**), integration with other modalities (`Cooper 2016`), **triad practicum & group supervision**, and ethical navigation of existential crises (`Laing, Camus, Beauvoir`).',
       simpleIntro:
         'Understanding existential philosophy in your head is only half the journey; sitting across from a hurting human being takes steady presence, tact, and practical craft. Emmy van Deurzen maps how people get stuck across four overlapping dimensions of life—body and surroundings, relationships, inner self-image, and ultimate beliefs. Irvin Yalom strips away the stiff white-coat doctor pose, urging therapists to meet clients warmly as "fellow travelers" sharing the same fragile human journey. Alongside these two texts, six hands-on practicum activities develop triad counselling, video reflection, deep silence, and ethical supervision.',
+      simpleIntroHi:
+        'अस्तित्वगत दर्शन को दिमाग में समझ लेना आधा सफर है; किसी टूटे हुए इंसान के सामने बैठने के लिए शांत मौजूदगी, संवेदनशीलता और व्यावहारिक कौशल चाहिए। Emmy van Deurzen दिखाती हैं कि लोग जीवन के चार जुड़े हुए आयामों—शरीर व माहौल, रिश्ते, निजी पहचान, और गहरे मूल्य या विश्वास—में कहां अटकते हैं। Irvin Yalom डॉक्टर वाले सख्त सफेद कोट की दूरी हटाकर थेरेपिस्ट से कहते हैं कि वे क्लाइंट से उसी fragile मानवीय सफर के ’fellow travelers’ (सहयात्री) की तरह मिलें। इन दोनों किताबों के साथ छह व्यावहारिक अभ्यास triad counselling, वीडियो विश्लेषण, गहरी खामोशी और नैतिक supervision की कला सिखाते हैं।',
       readingGuides: [
         {
           citation: 'van Deurzen (2002), Existential Counselling and Psychotherapy in Practice (pp. 45–91)',
@@ -293,6 +351,10 @@ const suite: CourseStudySuite = {
             'Why does someone feel totally stuck even when life looks fine on paper? Emmy van Deurzen maps human living onto four connected worlds: physical health and surroundings (Umwelt), social relationships (Mitwelt), private inner identity (Eigenwelt), and guiding values or spiritual beliefs (Überwelt). Exploring all four helps therapist and client spot exactly where life feels blocked.',
           deepInsight:
             'van Deurzen operationalizes Binswanger’s fourfold dimensional ontology (Umwelt, Mitwelt, Eigenwelt, Überwelt) into a structured existential assessment framework. Rather than pathologizing emotional pain, she teaches practitioners to map paradoxes, polarities, and values-conflicts across all four domains of lived existence.',
+          simpleTakeawayHi:
+            'कागज पर सब कुछ ठीक दिखने के बावजूद कोई इंसान पूरी तरह अटका हुआ क्यों महसूस करता है? Emmy van Deurzen मानव जीवन को चार जुड़ी हुई दुनियाओं में रखती हैं: शरीर व भौतिक माहौल (Umwelt), सामाजिक रिश्ते (Mitwelt), निजी भीतरी पहचान (Eigenwelt), और जीवन के बड़े मूल्य या आस्था (Überwelt)। इन चारों को देखने से थेरेपिस्ट और क्लाइंट साफ पकड़ पाते हैं कि जिंदगी कहां रुकी हुई है।',
+          deepInsightHi:
+            'van Deurzen (2002, pp. 45–91) Binswanger के चार आयामों (Umwelt, Mitwelt, Eigenwelt, Überwelt) को एक व्यवस्थित existential assessment ढांचे में ढालती हैं। भावनात्मक पीड़ा को बीमारी करार देने के बजाय वे अभ्यासियों को सिखाती हैं कि जीवन के चारों स्तरों पर मौजूद विरोधाभासों और मूल्यों के टकराव का नक्शा कैसे बनाएं।',
         },
         {
           citation: 'Yalom (2002), The Gift of Therapy (pp. 1–50)',
@@ -300,6 +362,10 @@ const suite: CourseStudySuite = {
             'Forget the cold, silent analyst sitting behind a clipboard pretending to have life all figured out. Yalom warmly advises new therapists to treat clients as "fellow travelers" facing the same human uncertainties, pay close attention to what happens right here in the room between them, and use honest self-disclosure carefully only when it helps the client grow.',
           deepInsight:
             'Yalom distills decades of clinical wisdom into accessible therapeutic principles: relational equality ("fellow travelers"), working in the "here-and-now" interpersonal immediacy of the session as a social microcosm, and disciplined transparency—subordinating rigid technique to genuine human encounter.',
+          simpleTakeawayHi:
+            'एक ठंडे, चुपचाप क्लिपबोर्ड के पीछे बैठे ऐसे विश्लेषक को भूल जाइए जो दिखाता है कि उसे जिंदगी के सारे जवाब पता हैं। Yalom नए थेरेपिस्टों को प्यार से सलाह देते हैं कि क्लाइंट को उसी मानवीय अनिश्चितता से गुजरते ’fellow travelers’ की तरह देखें, कमरे के भीतर अभी क्या हो रहा है (here-and-now) उस पर ध्यान दें, और जरूरत पड़ने पर ईमानदार self-disclosure का इस्तेमाल केवल क्लाइंट की मदद के लिए करें।',
+          deepInsightHi:
+            'Yalom (2002, pp. 1–50) दशकों के क्लिनिकल अनुभव को सहज सिद्धांतों में पिरोते हैं: बराबरी का मानवीय रिश्ता (’fellow travelers’), सत्र के भीतर घटने वाली तात्कालिकता (’here-and-now’ as social microcosm), और अनुशासित पारदर्शिता—जहां मशीनी तकनीक के बजाय सच्चे मानवीय मिलन को सबसे ऊपर रखा जाता है।',
         },
         {
           citation: 'Practical Activity 1: Case Formulation & Presentation',
@@ -307,6 +373,10 @@ const suite: CourseStudySuite = {
             'How do you organize a client’s tangled story into a clear, compassionate picture without shrinking them to a diagnostic label? Presenting structured case formulations helps students weave together a person’s daily struggles, relationships, and deepest values so therapy stays focused, humane, and respectful.',
           deepInsight:
             'Moving beyond symptom-checklist categorization, learners synthesize phenomenological assessment (including van Deurzen’s four worlds) into coherent existential case formulations—identifying core existential givens, protective illusions, and emerging possibilities for authentic action.',
+          simpleTakeawayHi:
+            'बिना किसी इंसान को किसी बीमारी के छोटे से लेबल में सिकोड़ें, आप उसकी उलझी हुई कहानी को एक साफ और संवेदनशील तस्वीर में कैसे सजाएंगे? व्यवस्थित case formulation प्रस्तुत करने से छात्र किसी व्यक्ति के रोज के संघर्ष, रिश्तों और सबसे गहरे मूल्यों को जोड़ना सीखते हैं ताकि थेरेपी सही दिशा में, मानवीय और सम्मानजनक बनी रहे।',
+          deepInsightHi:
+            'लक्षणों की सूची से आगे बढ़कर छात्र van Deurzen के चार लोकों सहित phenomenological assessment को सुसंगत existential case formulations में जोड़ते हैं—जिसमें मुख्य अस्तित्वगत सवाल, सुरक्षात्मक भ्रम और प्रमाणिक बदलाव की संभावनाएं पहचानी जाती हैं।',
         },
         {
           citation: 'Practical Activity 2: Dyadic Sessions on Presence & Deep Listening',
@@ -314,6 +384,10 @@ const suite: CourseStudySuite = {
             'Try sitting quietly with someone for three full minutes while really listening—no checking your watch, no planning your clever reply, no rushing to comfort them away from sadness. Dyadic practice builds calm emotional stamina so silence feels safe and welcoming rather than awkward.',
           deepInsight:
             'Pairwise practicum cultivates therapeutic presence (Dasein-with) and comfort with non-verbal silence, demonstrating how unhurried phenomenological attention allows unspoken grief, ambivalence, and bodily tension to surface without defensive therapist intervention.',
+          simpleTakeawayHi:
+            'बिना घड़ी देखे, बिना कोई चालाक जवाब सोचे और बिना सामने वाले के दुख को तुरंत बहलाने की जल्दबाजी किए तीन पूरे मिनट किसी के साथ चुपचाप सचमुच सुनते हुए बैठकर देखिए। जोड़ियों (dyadic) का यह अभ्यास शांत भावनात्मक धैर्य बढ़ाता है ताकि खामोशी अजीब लगने के बजाय सुरक्षित और स्वागत भरी लगे।',
+          deepInsightHi:
+            'दो लोगों का यह अभ्यास therapeutic presence (Dasein-with) और बिना शब्दों वाली खामोशी के साथ सहज रहना सिखाता है—यह दिखाते हुए कि बिना जल्दबाजी वाला ध्यान किस तरह अनकहे दुख, दुविधा और शारीरिक तनाव को बाहर आने देता है।',
         },
         {
           citation: 'Practical Activity 3: Video Analysis of Existential Therapy Sessions',
@@ -321,6 +395,10 @@ const suite: CourseStudySuite = {
             'Watching master therapists on video lets you hit pause and study every subtle turning point: notice when a gentle metaphor opens a tough conversation, when a well-timed question lands, or when a therapist steps back and lets an important silence breathe.',
           deepInsight:
             'Frame-by-frame observation of recorded clinical sessions links abstract theory to micro-interactional timing—evaluating how seasoned existential practitioners deploy confrontation, paradox, metaphor, and immediacy while maintaining relational safety.',
+          simpleTakeawayHi:
+            'वीडियो पर अनुभवी थेरेपिस्टों को काम करते देखने से आप pause दबाकर हर बारीक मोड़ का अध्ययन कर सकते हैं: देखिए कब एक कोमल रूपक (metaphor) कठिन बातचीत का ताला खोल देता है, कब एक सटीक सवाल असर करता है, या कब थेरेपिस्ट पीछे हटकर एक जरूरी खामोशी को सांस लेने देता है।',
+          deepInsightHi:
+            'रिकॉर्ड किए गए सत्रों का बारीक अवलोकन किताबी सिद्धांत को बातचीत के सटीक समय (micro-interactional timing) से जोड़ता है—जहां छात्र परखते हैं कि वरिष्ठ अभ्यासी संबंधों की सुरक्षा बनाए रखते हुए confrontation, paradox और immediacy का उपयोग कैसे करते हैं।',
         },
         {
           citation: 'Practical Activity 4: Triad Practice with Instructor Feedback',
@@ -328,6 +406,10 @@ const suite: CourseStudySuite = {
             'Working in groups of three—one speaker, one listener-therapist, and one careful observer—gives you immediate, encouraging feedback from real eyes in the room. With your instructor guiding nearby, you safely test techniques like gentle challenge or clarifying hidden values while building real confidence.',
           deepInsight:
             'Supervised triad simulations replicate real clinical complexity under controlled conditions, integrating immediate observer feedback on ethical boundaries, power dynamics, empathic resonance, and modality-specific existential interventions.',
+          simpleTakeawayHi:
+            'तीन लोगों के समूह—एक बोलने वाला, एक सुनने वाला थेरेपिस्ट और एक ध्यान से देखने वाला observer—में काम करने से आपको कमरे की असली आंखों से तुरंत हौसला और सुझाव मिलता है। शिक्षक के मार्गदर्शन में आप बिना किसी खतरे के कोमल चुनौती देने या छुपे मूल्य साफ करने जैसी तकनीकों का अभ्यास करते हुए असली आत्मविश्वास बनाते हैं।',
+          deepInsightHi:
+            'निरीक्षित triad simulations नियंत्रित माहौल में वास्तविक क्लिनिकल जटिलता पैदा करते हैं, और नैतिक सीमाओं, सत्ता के संतुलन, सहानुभूति तथा अस्तित्वगत हस्तक्षेपों पर observer के माध्यम से तुरंत फीडबैक देते हैं।',
         },
         {
           citation: 'Practical Activity 5: Peer Supervision & Feedback Logs',
@@ -335,6 +417,10 @@ const suite: CourseStudySuite = {
             'No good therapist works alone in a bubble; talking honestly with peers prevents blind spots and burnout. Keeping structured feedback logs after practice sessions teaches you to catch when your own personal biases or anxieties get triggered—turning small mistakes into steady professional growth.',
           deepInsight:
             'Structured peer supervision and reflective logging institutionalize ethical self-monitoring and countertransference awareness, reinforcing that collaborative accountability is indispensable when working with crisis, suicidality, or extreme ontological distress.',
+          simpleTakeawayHi:
+            'कोई भी अच्छा थेरेपिस्ट अकेले बंद कमरे में काम नहीं करता; साथियों से ईमानदार बातचीत हमें अपनी अंधी गलतियों (blind spots) और थकान से बचाती है। अभ्यास सत्रों के बाद structured feedback logs लिखने से आप पकड़ पाते हैं कि कब आपकी अपनी निजी चिंताएं या पक्षपात बीच में आ रहे हैं—जिससे छोटी गलतियां लगातार पेशेवर निखार में बदलती हैं।',
+          deepInsightHi:
+            'व्यवस्थित peer supervision और reflective logging नैतिक आत्म-निगरानी तथा countertransference की समझ को मजबूत करते हैं, और याद दिलाते हैं कि संकट या गहरे अस्तित्वगत तनाव के समय साझा जवाबदेही बेहद जरूरी है।',
         },
         {
           citation: 'Practical Activity 6: Reflective Paper — "My Existential Journey through the Course"',
@@ -342,6 +428,10 @@ const suite: CourseStudySuite = {
             'At the end of the term, you step back and write honestly about how these ideas touched your own life—what old assumptions got shaken, how your view of anxiety or purpose shifted, and how you want to listen to people differently going forward.',
           deepInsight:
             'This capstone synthesis integrates theoretical mastery with personal phenomenology, requiring students to evaluate how existential ontology, clinical methodology, and practicum experience reshaped their understanding of suffering, ethics, and therapeutic vocation.',
+          simpleTakeawayHi:
+            'कोर्स के आखिर में आप थोड़ा पीछे हटकर ईमानदारी से लिखते हैं कि इन विचारों ने खुद आपकी जिंदगी को कैसे छुआ—आपकी कौन सी पुरानी धारणाएं हिलीं, बेचैनी या मकसद को देखने का नजरिया कैसे बदला, और आगे आप लोगों की बातें किस नए ढंग से सुनना चाहते हैं।',
+          deepInsightHi:
+            'यह अंतिम संकलन सैद्धांतिक समझ को व्यक्तिगत अनुभव से जोड़ता है, जहां छात्रों को यह मूल्यांकन करना होता है कि अस्तित्वगत दर्शन, क्लिनिकल पद्धति और व्यावहारिक अभ्यास ने दुख, नैतिकता और सेवा के प्रति उनकी दृष्टि को कैसे नया आकार दिया।',
         },
       ],
       concepts: [
@@ -349,6 +439,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Emmy van Deurzen (2002, pp. 45–91): Existential Assessment & “Stuckness” Across the Four Worlds',
           tier: 'Basic',
+          simpleBasicsHi:
+            'किसी दुखी इंसान को सिर्फ ’Major Depressive Disorder’ जैसे स्थिर लेबल में फिट करने के बजाय Emmy van Deurzen (2002, pp. 45–91) चार दिशाओं वाले एक कंपास जैसा आकलन करती हैं। अगर कोई ग्रेजुएट कहे कि उसे नींद नहीं आती और वह अपनी नौकरी से नफरत करता है, तो वे देखती हैं कि वह शरीर (Umwelt), रिश्तों (Mitwelt), खुद के प्रति नजरिए (Eigenwelt) या जीवन के बड़े मूल्यों (Überwelt) में किस विरोधाभास के बीच फंसा है।',
+          simpleDeepHi:
+            'van Deurzen के चारों लोक अपने खास द्वंद्वों से चलते हैं: Umwelt (भौतिक दुनिया: जीवन/सुख बनाम मृत्यु/सीमाएं), Mitwelt (सामाजिक दुनिया: जुड़ाव/स्वीकार बनाम अकेलापन/बहिष्कार), Eigenwelt (निजी आत्म-बोध: ताकत/पहचान बनाम कमजोरी/बदलाव), और Überwelt (मूल्य और विश्वदृष्टि—जिसमें धार्मिक के साथ-साथ नास्तिक या राजनीतिक आदर्श भी शामिल हैं)। थेरेपिस्ट इन्हीं ध्रुवों के बीच ’stuckness’ को समझता है।',
           layer1_whatIsIt:
             'Rather than reducing a suffering person to a static DSM diagnostic label (`“Major Depressive Disorder”`), **Emmy van Deurzen** (*Existential Counselling and Psychotherapy in Practice*, 2002, pp. 45–91) conducts a **phenomenological existential assessment** across **Four Interlocking Worlds (Dimensions of Existence)**: the physical (**`Umwelt`**), social (**`Mitwelt`**), personal (**`Eigenwelt`**), and spiritual/worldview (**`Überwelt`**). Every dimension holds inescapable **paradoxical tensions** (`life vs. death, belonging vs. isolation, integrity vs. disintegration, meaning vs. absurdity`). Client **“stuckness”** occurs when someone denies one pole of a paradox (`refusing grief, rejecting conflict, or clinging rigidly to certainty`) instead of navigating the dynamic tension between poles.',
           layer2_whyItMattersAndAnalogy:
@@ -366,6 +460,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Irvin Yalom (2002, pp. 1–50): “Fellow Travelers”, Here-and-Now Immediacy & Self-Disclosure',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'एक तरफ कोई दूर बैठा जज हो जो चश्मे के ऊपर से फाइल देख रहा हो, और दूसरी तरफ एक अनुभवी पहाड़ी गाइड हो जो आपके साथ ही एक रस्सी से बंधा चढ़ाई कर रहा हो। Irvin Yalom (2002, pp. 1–50) कहते हैं कि थेरेपिस्ट और क्लाइंट ’fellow travelers’ हैं क्योंकि दुख, बुढ़ापा और मौत दोनों पर बराबर लागू होते हैं। वे लेबल चिपकाने के बजाय कमरे में ’here-and-now’ पर ध्यान देने की सलाह देते हैं।',
+          simpleDeepHi:
+            'Yalom की चार क्लिनिकल सूझें हैं: बराबरी वाली संवेदनशीलता (’fellow travelers’), व्यक्ति की अनोखी कहानी को मेडिकल लेबल से ऊपर रखना, ’Here-and-Now Immediacy’ (बाहर की कहानी के बजाय इस वक्त क्लाइंट और थेरेपिस्ट के बीच हो रहे व्यवहार यानी process को देखना), और केवल क्लाइंट की हिम्मत व विकास के लिए सोच-समझकर की गई self-disclosure।',
           layer1_whatIsIt:
             'In *The Gift of Therapy* (2002, pp. 1–50), **Irvin Yalom** distills decades of clinical wisdom into accessible relational principles grounded in one signature image: **therapists and clients are “fellow travelers”** (*echoing Rilke’s reminder that we are all in the same human predicament*). Instead of hiding behind an all-knowing diagnostic pedestal, the existential therapist uses **here-and-now immediacy** (`treating the live therapeutic relationship as a real-time social microcosm`), avoids rigid **diagnostic stereotyping**, and practices **disciplined therapist self-disclosure** strictly in the service of the client’s growth.',
           layer2_whyItMattersAndAnalogy:
@@ -383,6 +481,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Applied Existential Techniques: Silence, Metaphor, Confrontation, Paradox & Modality Integration',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'किसी रोते हुए दोस्त पर तुरंत सलाहों की बौछार (’जर्नल लिखो! अच्छा सोचो!’) करने से जो असली दर्द बाहर आना था, वह दब जाता है। हालांकि existential therapy किताब की तरह बंधे नुस्खों से बचती है, फिर भी यह चार दमदार तरीकों को सिखाती है: Therapeutic Silence (सुनने की खुली जगह), Metaphor (क्लाइंट की अपनी छवियों को खोलना), Confrontation (बहानेबाजी को प्यार से आईना दिखाना) और Paradox।',
+          simpleDeepHi:
+            'Unit 2 इन चारों के साथ modality integration भी सिखाती है: Silence कोई रूखी सजा नहीं बल्कि गहरे भाव उभरने की जगह है; Metaphor क्लाइंट की अनकही सच्चाई को छूता है; Confrontation Sartre के bad faith को चुनौती देता है; और Paradox में Frankl की paradoxical intention व dereflection आती हैं। Mick Cooper (2016) दिखाते हैं कि अस्तित्ववाद एक दार्शनिक नजरिया होने के नाते CBT या psychodynamic तरीकों के साथ भी जुड़ सकता है।',
           layer1_whatIsIt:
             'Existential therapy famously resists cookbook technique manuals—yet Unit 2 trains students in four potent, phenomenologically grounded clinical moves—**Silence, Metaphor, Confrontation, and Paradox**—while clarifying how existential philosophy integrates coherently with **other therapeutic modalities** (`CBT, psychodynamic, person-centered`; **Mick Cooper 2016**; **Schneider & Krug 2010**). Rather than imposing tricks *onto* passive clients, each move invites deeper experiential awareness and freedom.',
           layer2_whyItMattersAndAnalogy:
@@ -400,6 +502,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c4',
           name: 'Triad Practicum, Existential Crises, R. D. Laing & Clinical Ethics',
           tier: 'Expert',
+          simpleBasicsHi:
+            'कोई भी इंसान सिर्फ किताब पढ़कर जाज संगीत नहीं सीखता, जब तक वह साथियों के साथ बजाए और अपनी रिकॉर्डिंग न सुने। इसी तरह Triad Practicum (Therapist, Client, Observer) और peer feedback logs छात्रों को असल अभ्यास देते हैं। साथ ही वे सीखते हैं कि गंभीर अस्तित्वगत संकट (जब जिंदगी का अर्थ हिल जाए) और तुरंत मेडिकल या जान बचाने वाले हस्तक्षेप (emergency) के बीच कब रेखा खींचनी है।',
+          simpleDeepHi:
+            'Triad में थेरेपिस्ट अनिश्चितता के साथ ठहरने का अभ्यास करता है और observer प्रक्रिया की बारीकियां पकड़ता है। सैद्धांतिक स्तर पर R. D. Laing (1976) की ’ontological insecurity’ और Albert Camus (2013) का यह विचार जुड़ता है कि जीवन की बेमतलबी (absurdity) का जवाब आत्महत्या नहीं, बल्कि जागरूक विद्रोह (revolt) है। नैतिक नियम बिल्कुल साफ है: क्लाइंट पर अपना अर्थ कभी न थोपें, पर आत्म-हानि के तत्काल खतरे में उसकी सुरक्षा सबसे पहले करें।',
           layer1_whatIsIt:
             'Unit 2 grounds theory in **experiential supervision and ethical responsibility**: students practice inside **Practicum Triads (`Therapist, Client, Observer`)** supported by **guided peer feedback logs**; learn to distinguish **existential crises** (`ruptures of meaning, mortality shock, ontological insecurity`) from acute medical emergencies; and uphold **existential clinical ethics**—honoring client autonomy (`Beauvoir 2015`) without abandoning vulnerable persons in despair (`Camus 2013; R. D. Laing 1976`).',
           layer2_whyItMattersAndAnalogy:

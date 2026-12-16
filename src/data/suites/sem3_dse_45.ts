@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'When someone steps into a position of public trust—as a civil servant, doctor, engineer, or manager—private goodwill is no longer enough. How do personal conscience, psychology, and public rules meet when real power is on the line? This course connects classic moral philosophy with everyday public service and workplace realities. First, we build a moral toolkit from Western ethical theories and Indian traditions like dharma (ethical duty) and niṣkāma karma (selfless action). Next, we study why people form biased attitudes, how moral reasoning matures, and why emotional intelligence matters for leaders. Then, we examine honesty, accountability, and global climate ethics in government, finishing with real workplace dilemmas like whistleblowing and conflicts of interest.',
+    simpleOverviewHi:
+      'जब कोई इंसान public trust वाली कुर्सी पर बैठता है—जैसे civil servant, doctor, engineer या manager—तो सिर्फ अच्छी नीयत काफी नहीं होती। असली ताकत और जिम्मेदारी के वक्त personal conscience, psychology और public rules आपस में कैसे मिलते हैं? यह course classic moral philosophy को रोजमर्रा की public service और workplace की असली चुनौतियों से जोड़ता है। पहले हम Western ethical theories और Indian traditions जैसे dharma और niṣkāma karma से एक moral toolkit बनाते हैं, फिर समझते हैं कि attitude, prejudice और emotional intelligence किसी leader के फैसलों को कैसे shape करते हैं। आखिर में हम government में honesty, accountability, climate ethics और workplace में whistleblowing व conflict of interest जैसे मुद्दों को समझते हैं।',
     whatIsIt:
       'Ethics in Public Life investigates how classical moral philosophy, empirical moral psychology, and institutional governance converge whenever private conscience meets public power. Rather than treating ethics as an abstract parlor game about isolated dilemmas, this course traces an unbroken continuum from **human agency**—how intention, means, consequences, freedom, and *dharma* constitute moral action—through **moral psychology**—how attitudes, prejudices, developmental stages of justice reasoning, and emotional intelligence shape real decisions—into **public governance and professional workplaces**, where administrators, policy-makers, engineers, and corporate actors wield discretion affecting millions of lives and future generations.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Unit 1 establishes the philosophical foundations of moral agency across Western and Indian traditions. Drawing on James and Stuart Rachels (*The Elements of Moral Philosophy*, Chs. 1, 8, 9, 10, 12, 13), it articulates the “minimum conception of morality” (reason and impartiality) and evaluates utilitarianism, Kantian categorical imperatives and autonomy, social contract theory, and Aristotelian virtue ethics toward a modest pluralist synthesis. Turning to Jadunath Sinha (*A Manual of Ethics*, Chs. 4 & 20), it dissects the psychological anatomy of voluntary action—separating desire, wish, will, motive, intention, means, and consequences—and grounds moral consciousness and responsibility in self-determined freedom. Finally, through K. N. Tiwari (*Classical Indian Ethical Thought*, Chs. 8 & 10) alongside Majumdar (2010) and Shastri (2015), it examines *dharma* (*sādhāraṇa* vs. *svadharma*), the four *puruṣārthas*, and the *Bhagavad Gītā*’s twin ideals of *niṣkāma karma* and *lokasaṅgraha*.',
       simpleIntro:
         'Suppose you see a shortcut at work that helps a friend but bends a fair rule—how do you decide what’s right? This unit lays the foundations of moral judgment. James and Stuart Rachels explain what all serious ethics shares: careful reasoning and treating everyone’s interests fairly, comparing duty-based rules, consequences, and good character. Jadunath Sinha sharpens our understanding of free choice by separating inner motives from outward actions. Finally, K. N. Tiwari introduces Indian ethical wisdom: balancing universal human duties (sādhāraṇa dharma) with personal roles (svadharma), acting without selfish attachment, and working for the welfare of the whole world (lokasaṅgraha).',
+      simpleIntroHi:
+        'मान लीजिए office में कोई shortcut दिख रहा है जिससे आपके दोस्त का फायदा हो सकता है, लेकिन एक fair rule टूटता है—आप कैसे तय करेंगे कि क्या सही है? यह unit नैतिक फैसले की बुनियाद रखती है। James और Stuart Rachels बताते हैं कि हर गंभीर ethics में दो बातें पक्की होती हैं: ठोस reason और सबके प्रति impartiality। साथ ही Jadunath Sinha समझाते हैं कि नैतिक जिम्मेदारी सिर्फ free, voluntary action पर बनती है, और K. N. Tiwari भारतीय नजरिए से sādhāraṇa dharma, svadharma, niṣkāma karma और lokasaṅgraha का रास्ता दिखाते हैं।',
       readingGuides: [
         {
           citation: 'Rachels & Rachels (2019), Sinha (1973), & Tiwari (1998) — Moral Theory, Action, and Indian Ethics',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'The Rachels text shows that ethics starts with two simple habits: give good reasons and avoid playing favorites. Sinha clarifies that you are morally judged on choices you knowingly and freely make—not accidents. Tiwari adds Indian insights: pursuing wealth and pleasure must stay anchored by dharma (duty), acting sincerely without obsessing over personal rewards, for everyone’s shared good.',
           deepInsight:
             'This unit integrates metaethical clarity, action theory, and comparative normativity. Rachels’s "minimum conception of morality" grounds debates across utilitarianism, Kantian deontology, and virtue ethics. Sinha analyzes voluntary action through desire, motive, intention, and responsibility. Tiwari bridges the puruṣārthas (four life-aims) with Gītā ethics: harmonizing universal sādhāraṇa dharma and role-specific svadharma through niṣkāma karma (desireless duty) aimed at lokasaṅgraha (world-maintenance).',
+          simpleTakeawayHi:
+            'Rachels और Rachels सिखाते हैं कि ethics की शुरुआत दो सीधी आदतों से होती है—अच्छे reasons देना और बिना किसी पक्षपात के सबके हित को बराबर तौलना। Sinha साफ करते हैं कि हमारी moral judgment उन्हीं कामों पर लागू होती है जो हम सोच-समझकर और आज़ादी से करते हैं, न कि अनजाने हादसों पर। तिवारी जोड़ते हैं कि पैसा (artha) और खुशी (kāma) कमाते वक्त भी dharma का दायरा और बिना स्वार्थ के सबकी भलाई (lokasaṅgraha) हमेशा याद रखनी चाहिए।',
+          deepInsightHi:
+            'यह unit metaethical clarity, action theory और comparative normativity को एक साथ जोड़ती है। Rachels का ’minimum conception of morality’ Utilitarianism, Kantian deontology और Virtue Ethics के बीच बहस की जमीन बनाता है। Sinha desire, motive, intention और self-determinism के जरिए voluntary action को परखते हैं, जबकि Tiwari चार puruṣārthas और Gītā के niṣkāma karma को जोड़कर दिखाते हैं कि role-specific svadharma और universal sādhāraṇa dharma मिलकर lokasaṅgraha को कैसे साधते हैं।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Minimum Conception of Morality and Comparative Western Frameworks',
           tier: 'Basic',
+          simpleBasicsHi:
+            'James और Stuart Rachels के मुताबिक हर सही moral theory के पीछे एक ’minimum conception of morality’ होती है—यानी अपने काम को भावनाओं या आदत से नहीं, बल्कि सबसे अच्छे reasons से चलाना और हर प्रभावित इंसान के हित को बराबर महत्व देना (impartiality)। जैसे खेल के मैदान में एक अच्छा referee अपने दोस्त की टीम को गलत फायदा नहीं देता, वैसे ही public life में moral agent सिर्फ अपनी पसंद या group loyalty से ऊपर उठकर सोचता है।',
+          simpleDeepHi:
+            'Rachels तीन बड़ी Western theories को इसी कसौटी पर परखते हैं: Utilitarianism सिर्फ consequences और सबकी बराबर happiness देखता है, Kantian deontology Universal Law और human autonomy पर जोर देती है कि किसी को सिर्फ साधन (mere means) न बनाया जाए, और Virtue Ethics अच्छे character को केंद्र में रखती है। आखिर में Ch. 13 में वे एक pluralist approach की ओर बढ़ते हैं जहाँ reason, impartiality, duties, consequences और virtues सब अपनी-अपनी जगह काम करते हैं।',
           layer1_whatIsIt:
             'James and Stuart Rachels (*The Elements of Moral Philosophy*, Ch. 1) define the **minimum conception of morality** as a baseline core that every plausible moral theory must honor: **the effort to guide one’s conduct by reason**—doing what there are the best reasons for doing—while **giving equal weight to the interests of each individual affected by one’s action** (**impartiality**). Across Chapters 8–13, the major Western theories represent competing ways of elaborating this shared core: **Utilitarianism** (Ch. 8) maximizes impartial overall happiness; **Kantian Deontology** (Chs. 9–10) grounds inviolable moral rules and respect for rational persons in autonomy; and **Virtue Ethics** (Ch. 12) shifts focus from isolated rule-following to enduring excellences of character (*aretē*).',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Determinants of Voluntary Action: Motive, Intention, Means, Freedom, and Responsibility',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Jadunath Sinha साफ कहते हैं कि moral praise या blame सिर्फ voluntary actions पर लागू होता है—यानी वे काम जो एक सोचने-समझने वाला इंसान पूरी जागरूकता और मर्जी से करता है, न कि reflexes या मजबूरी में। उदाहरण के लिए, अगर दो लोग flood relief fund में पैसे दें—एक सचमुच पीड़ितों की मदद के लिए और दूसरा सिर्फ publicity और tax फायदे के लिए—तो बाहर से काम एक जैसा दिखने पर भी अंदर की वजह (motive और intention) अलग होने से उनका moral value बदल जाता है।',
+          simpleDeepHi:
+            'Sinha voluntary action को तीन चरणों में बांटते हैं: mental stage (spring of action से end का idea बनना), bodily action और outer consequence। वे motive (अंदर की प्रेरक इच्छा) और intention (लक्ष्य + चुना गया means + पहले से दिखने वाले effects) में बारीक फर्क करते हैं, और freedom के मामले में hard determinism और capricious indeterminism दोनों को नकारकर self-determinism को सही ठहराते हैं जहाँ इंसान का अपना character ही उसके चुनाव तय करता है।',
           layer1_whatIsIt:
             'In Jadunath Sinha’s *A Manual of Ethics* (Chs. 4 & 20), **moral judgment attaches strictly to voluntary (*volitional*) actions** of self-conscious rational agents—never to involuntary reflexes, instincts, or purely external physical events. Dissecting the inner anatomy of voluntary action (Ch. 4), Sinha distinguishes **motive** (the moving desire/feeling that prompts action toward an end) from **intention** (the complete cognitive plan encompassing **both the chosen end and the selected means**, together with foreseen consequences), and grounds **moral responsibility** (Ch. 20) in **self-determined freedom** (*self-determinism*) rather than either fatalistic determinism or lawless indeterminism.',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Indian Ethics: Dharma (Sādhāraṇa vs. Svadharma), Puruṣārthas, Niṣkāma Karma, and Lokasaṅgraha',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'K. N. Tiwari बताते हैं कि भारतीय परंपरा में dharma का मतलब सिर्फ पूजा-पाठ नहीं, बल्कि वह नैतिक व्यवस्था है जो पूरे समाज को थामे रखती है। इसमें चार puruṣārthas (dharma, artha, kāma, mokṣa) का संतुलन है—मतलब पैसा (artha) और सुख-इच्छाएं (kāma) बुरी नहीं हैं, बस उन पर dharma का नियंत्रण होना चाहिए। जैसे नदी के दोनों किनारों के बिना पानी बाढ़ बन जाता है, वैसे ही dharma के बिना सत्ता और पैसा भटकाव लाते हैं।',
+          simpleDeepHi:
+            'Tiwari और भारतीय ग्रंथ दो तरह के dharma बताते हैं: sādhāraṇa dharma (जैसे ahiṃsā, satya, asteya, compassion जो सब पर लागू हैं) और svadharma (अपने रोल और स्थिति की खास जिम्मेदारी)। जब इंसान फल की egoistic चिंता छोड़कर samatva भाव से अपना कर्तव्य करता है (niṣkāma karma), तो उसका काम सिर्फ निजी स्वार्थ नहीं बल्कि lokasaṅgraha—यानी पूरे समाज और दुनिया की भलाई—का हिस्सा बन जाता है।',
           layer1_whatIsIt:
             'As expounded in K. N. Tiwari’s *Classical Indian Ethical Thought* (Chs. 8 & 10), classical Indian ethics embeds public and personal duty within a cosmic-moral order (**dharma**, from root *dhṛ*, “that which sustains and upholds”) and an integral theory of four human aims (**puruṣārthas**: *dharma*, *artha*, *kāma*, *mokṣa*). It balances **universal duties binding all humans regardless of station (*sādhāraṇa dharma*)** with **station- and role-specific duties (*svadharma* / *varṇāśrama-dharma*)**, culminating in the *Bhagavad Gītā*’s ethic of **niṣkāma karma** (dedicated action performed without selfish attachment to fruits) oriented toward **lokasaṅgraha** (the welfare, cohesion, and uplift of the world).',
           layer2_whyItMattersAndAnalogy:
@@ -218,6 +238,8 @@ const suite: CourseStudySuite = {
         'Unit 2 shifts from abstract moral standards to the psychological machinery governing how human beings perceive, feel, stereotype, reason, and act in moral situations. Through Daniel Katz’s landmark functional theory (*“The Functional Approach to the Study of Attitudes”*, *Public Opinion Quarterly* 24(2): 163–204), it dissects attitude components (affective, cognitive, behavioral) and the four motivational functions—utilitarian/adjustive, ego-defensive, value-expressive, and knowledge—explaining how stereotypes and prejudice crystallize and why persuasion must match an attitude’s underlying function. Through Lawrence Kohlberg (*Essays on Moral Development*, Vol. I, Part 3), it charts six developmental stages across Pre-conventional, Conventional, and Post-conventional moral reasoning. Finally, through Daniel Goleman (*Emotional Intelligence*, Parts 2 & 3), it demonstrates why cognitive IQ and rule-knowledge fail without emotional self-awareness, impulse regulation, empathy, and relational skill.',
       simpleIntro:
         'Knowing what is right on paper is one thing; actually doing it when peer pressure, prejudice, or stress kicks in is quite another. Why do smart people sometimes stick stubbornly to unfair beliefs, or panic under pressure? This unit explores the psychology behind moral behavior. Daniel Katz explains why our attitudes stick around—they protect our ego, express our identity, or simplify a messy world. Lawrence Kohlberg traces how our sense of fairness grows from fearing punishment to principled justice. Finally, Daniel Goleman shows how emotional intelligence—knowing your own feelings and reading others’—helps public leaders stay calm, empathetic, and fair.',
+      simpleIntroHi:
+        'कागज पर सही और गलत जानना आसान है, लेकिन जब दोस्तों का दबाव, पूर्वाग्रह या तनाव सामने आए, तब सही काम करना मुश्किल हो जाता है। आखिर समझदार लोग भी कई बार गलत बातों पर क्यों अड़ जाते हैं, या संकट में आपा क्यों खो बैठते हैं? यह unit moral behavior के पीछे की psychology को खोलती है। Daniel Katz बताते हैं कि हमारे attitudes क्यों आसानी से नहीं बदलते, Lawrence Kohlberg समझाते हैं कि सही-गलत की समझ डर से शुरू होकर principles तक कैसे बढ़ती है, और Daniel Goleman दिखाते हैं कि अच्छे leader के लिए Emotional Intelligence (EQ) उतना ही जरूरी है जितना IQ।',
       readingGuides: [
         {
           citation: 'Katz (1960), Kohlberg (1981), & Goleman (1995) — Attitudes, Moral Stages, and Emotional Intelligence',
@@ -225,6 +247,10 @@ const suite: CourseStudySuite = {
             'Katz shows that you can’t change someone’s prejudice with facts alone if that prejudice makes them feel safe or respected in their group. Kohlberg maps how children grow from obeying out of fear to caring about universal fairness. Goleman explains that managing your own anger and truly listening to others is just as vital for good leadership as IQ.',
           deepInsight:
             'These psychological frameworks illuminate the gap between moral cognition and public conduct. Katz’s functional theory classifies attitudes by instrumental, ego-defensive, value-expressive, and knowledge roles—explaining why persuasion must match underlying motives. Kohlberg’s six cognitive-developmental stages anchor justice reasoning from preconventional obedience to postconventional universal principles, while Goleman supplements rationalistic ethics with self-regulation, empathy, and affective competence.',
+          simpleTakeawayHi:
+            'Katz समझाते हैं कि अगर किसी का पूर्वाग्रह (prejudice) उसके ego को बचाता है या उसके group में इज्जत दिलाता है, तो सिर्फ आंकड़े दिखाने से उसका नजरिया नहीं बदलेगा। Kohlberg बताते हैं कि इंसान बचपन में सजा के डर से नियम मानता है, फिर समाज की इज्जत के लिए, और आखिर में universal justice के सिद्धांतों पर सोचने लगता है। Goleman जोड़ते हैं कि गुस्से पर काबू रखना और दूसरों के दर्द को समझना (empathy) leadership के लिए तेज दिमाग जितना ही जरूरी है।',
+          deepInsightHi:
+            'ये तीनों psychological frameworks बताते हैं कि नैतिक समझ और असल व्यवहार के बीच गैप क्यों आता है। Katz की functional theory attitudes को instrumental, ego-defensive, value-expressive और knowledge functions में बांटती है, ताकि बदलाव सही जड़ पर चोट करे। Kohlberg के छह cognitive-developmental stages नैतिक तर्क को preconventional obedience से postconventional universal principles तक ले जाते हैं, जबकि Goleman rational ethics के साथ self-regulation और empathy की affective competence जोड़ते हैं।',
         },
       ],
       concepts: [
@@ -232,6 +258,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Katz’s Functional Theory of Attitudes, Belief Systems, and Prejudice',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Daniel Katz के अनुसार attitude किसी चीज, इंसान या विचार के प्रति हमारी पक्की पसंद-नापसंद है, जिसमें तीन हिस्से होते हैं: feeling (affect), belief (cognition) और काम करने की आदत (behavior)। मान लीजिए दो लोग एक जैसी policy का विरोध करते हैं—एक इसलिए कि उसे अपना promotion रुकने का डर है, और दूसरा इसलिए कि वह अपने अंदर के असुरक्षित ego को बचा रहा है। बाहर से दोनों की राय एक है, पर भीतर की वजह बिल्कुल अलग है।',
+          simpleDeepHi:
+            'Katz की Functional Theory कहती है कि हर attitude कोई न कोई काम करता है: Utilitarian function (फायदे पाना, नुकसान टालना), Ego-Defensive function (अपने डर या कमजोरी को छुपाने के लिए दूसरों पर prejudice थोपना), Value-Expressive function (अपनी identity और values दिखाना) और Knowledge function (दुनिया को जल्दी समझने के लिए stereotypes बना लेना)। इसलिए किसी गलत attitude को बदलने के लिए पहले उसका असली psychological function पहचानना जरूरी है, वरना सिर्फ facts देना बेकार जाता है।',
           layer1_whatIsIt:
             'In *“The Functional Approach to the Study of Attitudes”* (1960), Daniel Katz defines an **attitude** as the predisposition of an individual to evaluate a symbol, object, or aspect of the world in a favorable or unfavorable manner, integrating **affective (feeling)**, **cognitive (belief)**, and **behavioral (action-tendency)** components into organized value/belief systems. Katz’s decisive breakthrough is asking **not merely *what* attitudes people hold, but *what psychological need* holding them serves**—identifying four functions: **Utilitarian (Adjustive)**, **Ego-Defensive**, **Value-Expressive**, and **Knowledge**.',
           layer2_whyItMattersAndAnalogy:
@@ -249,6 +279,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Kohlberg’s Six Stages of Moral Development and Justice Reasoning',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Lawrence Kohlberg कहते हैं कि सही-गलत समझने की हमारी क्षमता एक तय क्रम में तीन बड़े स्तरों (और छह stages) से होकर बढ़ती है। उदाहरण के लिए, तीन अफसर रिश्वत लेने से मना करते हैं: पहला इसलिए कि CCTV कैमरा पकड़ लेगा (Pre-conventional), दूसरा इसलिए कि नियम तोड़ने से system टूट जाएगा (Conventional), और तीसरा इसलिए कि इंसान की गरिमा और न्याय बिकाऊ नहीं हैं (Post-conventional)। काम एक ही है, लेकिन सोच का स्तर बिल्कुल अलग है।',
+          simpleDeepHi:
+            'Kohlberg की cognitive-developmental theory के छह stages इस प्रकार हैं: Level I (Pre-conventional) में Stage 1 सजा से बचने और Stage 2 आपसी लेन-देन पर टिकता है; Level II (Conventional) में Stage 3 दूसरों की अच्छी नजर में बने रहने और Stage 4 Law-and-Order निभाने पर चलता है; और Level III (Post-conventional) में Stage 5 Social Contract व rights को देखता है, जबकि Stage 6 universal ethical principles और justice की कसौटी पर नियम को भी परखता है।',
           layer1_whatIsIt:
             'In *Essays on Moral Development: Vol. I* (Part 3, 1981), Lawrence Kohlberg advances a cognitive-developmental theory holding that moral judgment matures through an **invariant, universal sequence of six stages grouped into three levels**: **Pre-conventional** (Stages 1–2: external punishment and instrumental exchange), **Conventional** (Stages 3–4: interpersonal approval and social-system law-and-order), and **Post-conventional / Principled** (Stages 5–6: social contract rights and universal ethical principles of justice). Crucially, Kohlberg grades *the underlying structure of moral reasoning* (“why?”), not the surface yes/no verdict.',
           layer2_whyItMattersAndAnalogy:
@@ -266,6 +300,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Daniel Goleman’s Emotional Intelligence in Moral Psychology and Public Leadership',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Daniel Goleman साबित करते हैं कि सिर्फ ऊँचा IQ या किताबों के नियम याद होना किसी अफसर को अच्छा इंसान या अच्छा leader नहीं बनाता—इसके लिए Emotional Intelligence (EQ) चाहिए। सोचिए एक ऐसा administrator जो exam में topper रहा हो, लेकिन संकट के समय गुस्से से फट पड़े या बाढ़ पीड़ितों का दुख ही न समझ पाए। जब गुस्सा या डर दिमाग पर हावी हो जाए (amygdala hijack), तो सारी समझदारी धरी रह जाती है।',
+          simpleDeepHi:
+            'Goleman EQ के पांच हिस्सों में moral leadership की जड़ देखते हैं: Self-Awareness (अपने गुस्से या bias को उसी पल पहचानना), Self-Regulation (impulse पर काबू रखकर शांत फैसला लेना), Motivation (काम के प्रति सच्ची लगन), Empathy (दूसरों की भावना महसूस करना, जो moral altruism की नींव है) और Social Skill (रिश्तों और टीम को सही दिशा देना)। यही EQ संकट के वक्त ’amygdala hijack’ को रोककर principled action को संभव बनाता है।',
           layer1_whatIsIt:
             'In *Emotional Intelligence* (1995, Parts 2 & 3), Daniel Goleman demonstrates that cognitive intellect (IQ) and abstract moral rules alone cannot secure ethical conduct or effective public leadership without **Emotional Intelligence (EQ)**: the capacity to recognize, understand, regulate, and constructively channel emotions in oneself and others across five core domains—**Self-Awareness**, **Self-Regulation (Managing Emotions)**, **Self-Motivation**, **Empathy**, and **Social Skill (Handling Relationships)**.',
           layer2_whyItMattersAndAnalogy:
@@ -372,6 +410,8 @@ const suite: CourseStudySuite = {
         'Unit 3 brings ethical theory and moral psychology into the heart of public administration, civic institutions, and planetary public policy. Anchored in Patrick J. Sheeran (*Ethics in Public Administration: A Philosophical Approach*, Chs. 1, 4, 5, 6, 10), it challenges the myth of “value-neutral” bureaucracy, defining core public values—**integrity, empathy, impartiality, honesty, and accountability**—and analyzing administrative discretion, institutional corruptibility, and the twin pillars (structural rules + virtuous character) for strengthening ethical governance. Complementing Sheeran, Dale Jamieson (*“Ethics, Public Policy, and Global Warming”*, 1993, pp. 313–328) exposes why global environmental crises exceed traditional individualist ethics of localized intentional harm, demanding new collective public-value paradigms, further enriched by Rajendra Prasad (2010), Ashwani Peetush (2015), and M. Shastri (2015).',
       simpleIntro:
         'Imagine a district officer choosing who receives disaster relief, or a policymaker deciding how to cut carbon emissions. Unlike private friendships, public power affects thousands of strangers at once. This unit examines ethics inside government and public policy. Patrick Sheeran breaks down the core virtues that keep institutions trustworthy—integrity, impartiality, empathy, and accountability—and warns how unchecked discretion can quietly open the door to corruption. Then Dale Jamieson tackles climate change, showing why our old rules about "person A harming person B" break down when billions of everyday habits slowly warm the entire planet, demanding courageous public values instead.',
+      simpleIntroHi:
+        'कल्पना कीजिए एक district officer तय कर रहा है कि आपदा राहत किस गांव को पहले मिले, या एक policymaker सोच रहा है कि carbon emissions कैसे घटाए जाएं। निजी जिंदगी के उलट, public power एक साथ हजारों अनजान लोगों की जिंदगी पर असर डालती है। यह unit government और public policy के भीतर की ethics को परखती है। Patrick Sheeran बताते हैं कि integrity, impartiality, empathy और accountability जैसे values ही institutions को भरोसेमंद रखते हैं और बिना निगरानी की मनमानी (discretion) से भ्रष्टाचार जन्म लेता है। इसके बाद Dale Jamieson दिखाते हैं कि climate change हमारे पुराने नैतिक नियमों को कैसे तोड़ देता है।',
       readingGuides: [
         {
           citation: 'Sheeran (2007) & Jamieson (1993) — Public Administration Ethics and Climate Responsibility',
@@ -379,6 +419,10 @@ const suite: CourseStudySuite = {
             'Sheeran argues that public officials carry a double duty: follow fair procedures without playing favorites, yet show human empathy toward vulnerable citizens—and stay transparent so power doesn’t rot into corruption. Jamieson explains why global warming confuses our moral instincts: driving one car seems harmless, yet together we injure future generations, meaning individual guilt isn’t enough without bold public policy.',
           deepInsight:
             'Sheeran bridges deontological rule-fidelity and Aristotelian virtue within bureaucratic discretion, showing how institutional checks and cultivated integrity counteract administrative corruptibility. Jamieson exposes a structural crisis in moral philosophy: classical ethics presupposes identifiable individual perpetrators and localized harms, whereas climate change is collective, diffuse, and intergenerational—requiring value-transformation and collective public institutions over purely individualistic moralism.',
+          simpleTakeawayHi:
+            'Sheeran समझाते हैं कि सरकारी अफसरों की दोहरी जिम्मेदारी होती है—नियमों को बिना पक्षपात के लागू करना, लेकिन साथ ही कमजोर लोगों के प्रति empathy दिखाना और पारदर्शी रहना ताकि ताकत भ्रष्टाचार में न बदले। Jamieson बताते हैं कि global warming हमारे सामान्य नैतिक अंदाज को उलझा देती है: एक कार चलाना छोटा सा काम लगता है, पर करोड़ों लोगों की ऐसी आदतें भविष्य की पीढ़ियों को नुकसान पहुंचाती हैं, इसलिए सिर्फ निजी अपराधबोध से काम नहीं चलेगा, मजबूत public policy और values बदलने होंगे।',
+          deepInsightHi:
+            'Sheeran bureaucratic discretion के भीतर नियम-पालन (deontological rule-fidelity) और Aristotelian character virtue को जोड़ते हैं, यह दिखाते हुए कि संस्थागत जांच और नैतिक integrity मिलकर administrative corruptibility को रोकते हैं। वहीं Jamieson moral philosophy के एक ढांचागत संकट को सामने लाते हैं: पारंपरिक ethics साफ दिखने वाले एक व्यक्ति और स्थानीय नुकसान पर टिकी थी, जबकि climate change collective, फैला हुआ और intergenerational संकट है जिसके लिए नई institutional और value-driven सोच चाहिए।',
         },
       ],
       concepts: [
@@ -386,6 +430,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Foundational Public Values: Integrity, Impartiality, Empathy, Honesty, and Accountability',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Patrick Sheeran के मुताबिक public administration सिर्फ मशीन की तरह फाइलें आगे बढ़ाने का काम नहीं है, बल्कि यह जनता के भरोसे (public trusteeship) पर टिका है। अगर एक अफसर नियम का पक्का है लेकिन बुजुर्ग पेंशनर से बेरुखी से बात करे तो उसमें empathy नहीं है; अगर वह दोस्तों को ठेका दे दे तो उसमें impartiality और integrity नहीं है। इसलिए integrity, impartiality, honesty, empathy और accountability—ये पांचों गुण साथ चलें तभी अच्छा शासन बनता है।',
+          simpleDeepHi:
+            'Sheeran इस पुरानी सोच को खारिज करते हैं कि प्रशासक सिर्फ ’value-neutral’ मशीन होते हैं जो बिना सोचे नेताओं के आदेश लागू करते हैं। चूंकि हर कानून में कुछ खाली जगह और discretion होता है, इसलिए असल कामकाज में integrity (निजी व सार्वजनिक जीवन में सिद्धांतों की एकरूपता), probity (सिर्फ कानूनी सही होने से आगे बढ़कर नैतिक ईमानदारी), empathy और accountability ही प्रशासन को जनहित में टिकाए रखते हैं।',
           layer1_whatIsIt:
             'Drawing on Patrick J. Sheeran (*Ethics in Public Administration*, Chs. 1, 4, 5, 6), public governance is never a purely mechanical execution of statutes; it rests on foundational **public values** that define democratic trusteeship: **Integrity** (wholeness and consistency between ethical principles and action across public and private spheres), **Impartiality / Neutrality** (non-partisan, fair treatment of all citizens without fear or favor), **Honesty** (truthfulness and transparency in public records and communication), **Empathy** (compassionate responsiveness to vulnerable citizens behind policy files), and **Accountability** (answerability to citizens, law, and moral standards for both decisions and omissions).',
           layer2_whyItMattersAndAnalogy:
@@ -403,6 +451,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Corruptibility, Administrative Discretion, and Strengthening Ethical Conduct',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Sheeran बताते हैं कि corruption सिर्फ नोटों के लिफाफे लेना नहीं है, बल्कि जनता के दिए पद, अधिकार या संसाधन का अपने, परिवार या किसी खास गुट के फायदे के लिए गलत इस्तेमाल करना है। जैसे किसी कमजोर बांध में छेद बंद करने के लिए सिर्फ चेतावनी का बोर्ड लगा देना काफी नहीं होता, वैसे ही सिर्फ कड़े कानून बना देने से भ्रष्टाचार खत्म नहीं होता जब तक system के अंदर छिपी loopholes और मनमानी (unchecked discretion) खुली रहें।',
+          simpleDeepHi:
+            'Sheeran corruptibility की जड़ तीन बातों के मेल में देखते हैं: बहुत ज्यादा अनियंत्रित discretion, कम transparency और कमजोर accountability। इसका इलाज सिर्फ एक तरफ से नहीं हो सकता—इसके लिए बाहर से संस्थागत transparency और सख्त निगरानी चाहिए, और अंदर से अफसरों में principled reasoned discretion, नैतिक चरित्र और ऊपर से सही leadership की जरूरत होती है।',
           layer1_whatIsIt:
             'In Chapters 4, 6, and 10 of *Ethics in Public Administration*, Patrick J. Sheeran defines public **corruption** as the **abuse or subversion of entrusted public authority, discretion, or resources for private, familial, or partisan gain**, and **corruptibility** as the institutional and psychological vulnerability that normalizes such abuse. Strengthening ethical governance requires an integrated **two-pronged architecture**: **external institutional safeguards** (transparency, conflict-of-interest rules, independent audits, whistleblower protection) combined with **internal moral agency** (virtue formation, principled discretion, and ethical leadership).',
           layer2_whyItMattersAndAnalogy:
@@ -420,6 +472,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Dale Jamieson’s Global Warming Critique: Exceeding Individualist Ethics via Public Values',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Dale Jamieson कहते हैं कि global warming सिर्फ विज्ञान या अर्थशास्त्र की समस्या नहीं है, बल्कि हमारी रोजमर्रा की morality के लिए एक बड़ा संकट है। अगर कोई जानबूझकर किसी की साइकिल चुरा ले तो दोषी, इरादा और पीड़ित साफ दिखते हैं। लेकिन कार चलाना, AC चलाना या बिजली इस्तेमाल करना कोई बुरा इरादा नहीं है—फिर भी करोड़ों लोगों की ये सामान्य आदतें दशकों बाद तटीय गांवों और आने वाली पीढ़ियों को खतरे में डाल देती हैं।',
+          simpleDeepHi:
+            'Jamieson चार कदमों में तर्क रखते हैं: पहला, सिर्फ cost-benefit analysis (CBA) या तकनीकी जुगाड़ से यह संकट हल नहीं हो सकता क्योंकि गहरी अनिश्चितता और ऐसा नुकसान जिसकी भरपाई न हो सके, उसे पैसे में नहीं तौला जा सकता। दूसरा, हमारी पारंपरिक ethics (जो direct, intentional और local harm पर बनी थी) इस diffuse और intergenerational समस्या पर फेल हो जाती है; इसलिए हमें भविष्य के प्रति न्याय, कम उपभोग और सामूहिक public values विकसित करने होंगे।',
           layer1_whatIsIt:
             'In his seminal essay *“Ethics, Public Policy, and Global Warming”* (*Applied Ethics: A Reader*, 1993, pp. 313–328), Dale Jamieson argues that global climate change represents **not merely a scientific or economic policy challenge, but a profound crisis for inherited everyday morality**. Our classical moral paradigm—modeled on **an identifiable individual intentionally inflicting immediate, localized harm upon an identifiable victim**—breaks down when confronted by anthropogenic climate change, forcing humanity to construct new **global, intergenerational, and institution-centered public values**.',
           layer2_whyItMattersAndAnalogy:
@@ -526,6 +582,8 @@ const suite: CourseStudySuite = {
         'Unit 4 applies ethical theory and governance probity to professions, corporations, and modern workplaces. Grounded in R. S. Naagarazan (*A Textbook on Professional Ethics and Human Values*, Chs. 1, 2, 5), it links personal **human values** (integrity, work ethic, civic virtue, caring, honesty, empathy, character) to structured **professional ethics**—covering types of inquiry (normative, conceptual, factual), moral autonomy, engineering/professional roles, ethical dilemmas, **codes of conduct**, **conflicts of interest**, **confidentiality**, **whistleblowing**, **safety and risk**, and **corporate social responsibility (CSR)** across fields (engineering, business, medicine, law, media, and technology). It deepens workplace theory via Robert C. Solomon (*“Corporate Roles, Personal Virtues”*, 1993, pp. 201–221) on Aristotelian corporate community and Bernard & Jan Boxill (*“Affirmative Action”*, 2003, pp. 118–127) on workplace justice.',
       simpleIntro:
         'Almost all of us will spend years working inside teams, hospitals, companies, or offices. What should you do if your boss asks you to hide a safety flaw, or if a client offers an expensive "thank-you" gift that compromises your judgment? This final unit brings philosophy straight into the modern workplace. R. S. Naagarazan explores what makes a profession ethical—combining personal human values with clear professional codes. We tackle tough real-world choices: navigating conflicts of interest, protecting confidential trust, knowing when to blow the whistle on wrongdoing, and understanding why businesses owe genuine care to their surrounding communities.',
+      simpleIntroHi:
+        'हममें से ज्यादातर लोग किसी टीम, अस्पताल, कंपनी या दफ्तर में काम करेंगे। अगर आपका बॉस किसी safety defect को छुपाने को कहे, या कोई client महंगा तोहफा देकर फैसले को प्रभावित करना चाहे, तो आप क्या करेंगे? यह आखिरी unit philosophy को सीधे आधुनिक workplace में लाती है। R. S. Naagarazan बताते हैं कि एक सच्चा professional बनने के लिए technical skill के साथ human values और ethical codes कैसे जुड़ते हैं—चाहे बात conflict of interest की हो, confidentiality की, या whistleblowing और corporate social responsibility (CSR) की।',
       readingGuides: [
         {
           citation: 'Naagarazan (2006) — Professional Ethics and Human Values',
@@ -533,6 +591,10 @@ const suite: CourseStudySuite = {
             'Being a true professional means more than technical skill—it means putting public safety and honesty ahead of easy profit. Naagarazan walks through everyday workplace tests: turning down gifts that buy bias, keeping private records safe, speaking up ethically as a whistleblower when lives are at risk, and treating companies as good neighbors through social responsibility.',
           deepInsight:
             'Naagarazan grounds professional ethics in the interplay between internal moral autonomy and external codes of conduct. Rather than reducing workplace ethics to legal compliance, he integrates Aristotelian character virtues with concrete institutional dilemmas—conflicts of interest, confidentiality, justified whistleblowing, and corporate social responsibility (CSR)—framing professions as moral communities accountable to public trust.',
+          simpleTakeawayHi:
+            'सच्चा professional होने का मतलब सिर्फ डिग्री या हुनर नहीं, बल्कि आसान मुनाफे के बजाय लोगों की सुरक्षा और ईमानदारी को आगे रखना है। Naagarazan दफ्तर की असली परीक्षाओं से गुजरते हैं—जैसे पक्षपात खरीदने वाले तोहफों को मना करना, गोपनीय जानकारी सुरक्षित रखना, जब जान या समाज को खतरा हो तो हिम्मत से whistleblowing करना, और कंपनियों को समाज का जिम्मेदार पड़ोसी समझना।',
+          deepInsightHi:
+            'Naagarazan professional ethics को अंदरूनी moral autonomy और बाहरी codes of conduct के तालमेल पर टिकाते हैं। वे workplace ethics को सिर्फ कानूनी नियम मानने तक सीमित न रखकर Aristotelian character virtues और संस्थागत दुविधाओं—conflicts of interest, confidentiality, justified whistleblowing और CSR—को जोड़ते हैं, ताकि हर पेशा public trust के प्रति जवाबदेह moral community बने।',
         },
       ],
       concepts: [
@@ -540,6 +602,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Human Values, Professional Moral Autonomy, and Codes of Conduct',
           tier: 'Basic',
+          simpleBasicsHi:
+            'R. S. Naagarazan कहते हैं कि बेहतरीन software engineer या doctor भी बड़ा नुकसान कर सकता है अगर उसके पास human values (सच्चाई, integrity, caring, courage) न हों। Technical ज्ञान सिर्फ यह बताता है कि ’हम यह बना सकते हैं या नहीं’, लेकिन यह नहीं बताता कि ’क्या लोगों की सुरक्षा के लिए हमें ऐसा करना चाहिए?’ काम सिर्फ तनख्वाह पाने की मजबूरी नहीं, बल्कि अच्छी work ethic और civic virtue के साथ समाज को योगदान देने का जरिया है।',
+          simpleDeepHi:
+            'Naagarazan professional ethics को तीन तरह की जांच (Normative, Conceptual, Factual inquiry) से समझते हैं और बताते हैं कि एक मजबूत professional अपनी moral autonomy—यानी स्वतंत्र नैतिक विवेक—कभी नहीं खोता। बाहरी Codes of Conduct मार्गदर्शन और सहारा देने के लिए बहुत जरूरी हैं, लेकिन वे कभी इंसान की अपनी conscience का विकल्प नहीं बन सकते।',
           layer1_whatIsIt:
             'In *A Textbook on Professional Ethics and Human Values* (Chs. 1 & 2), R. S. Naagarazan grounds workplace competence in **human values** (truth, integrity, work ethic, civic virtue, caring, respect for others, courage, empathy, and character) and defines **professional ethics** as the morally justified standards guiding specialized practitioners who hold public trust. Rather than passive rule-obedience, mature professionalism cultivates **moral autonomy**—the skill and habit of thinking independently about moral issues using **normative, conceptual, and factual inquiry**—supported (but never replaced) by **professional codes of conduct**.',
           layer2_whyItMattersAndAnalogy:
@@ -557,6 +623,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Workplace Dilemmas: Conflicts of Interest, Confidentiality, Whistleblowing, and Risk',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'सोचिए एक bridge engineer को वेल्डिंग में जानलेवा कमी दिखे, उसका बॉस bonus बचाने के लिए चुप रहने को कहे, और स्टील सप्लायर उसका अपना रिश्तेदार निकले—तो कई workplace दुविधाएं एक साथ फूट पड़ती हैं। ऐसे में पहले conflict of interest को पहचानकर खुद को फैसले से अलग (recuse) करना पड़ता है, और अगर बड़े सार्वजनिक नुकसान का खतरा हो तो गोपनीयता की सामान्य सीमा से ऊपर उठकर सच बोलना (whistleblowing) जरूरी हो जाता है।',
+          simpleDeepHi:
+            'Naagarazan हर दुविधा के साफ नियम देते हैं: Conflict of Interest तीन तरह का होता है—Actual, Potential और Apparent (जहाँ बाहर वालों को भी शक हो), जिनका हल disclosure और recusal है। Confidentiality एक prima facie duty है जो गंभीर सार्वजनिक खतरे की स्थिति में टूट सकती है; और Whistleblowing तभी नैतिक रूप से सही होती है जब नुकसान गंभीर हो, ठोस सबूत हों, अंदरूनी रास्ते आजमाए जा चुके हों और बोलने से बदलाव की वास्तविक उम्मीद हो।',
           layer1_whatIsIt:
             'In Chapters 2 and 5, R. S. Naagarazan analyzes the recurring ethical flashpoints across engineering, business, medicine, law, and public-sector workplaces: **Conflicts of Interest** (when personal, financial, or familial interests compromise—or reasonably appear to compromise—impartial professional judgment), **Confidentiality** (fiduciary duty to protect proprietary or client/patient information), **Whistleblowing** (disclosing serious illegal, unsafe, or fraudulent organizational practices to internal or external authorities), and **Occupational Safety, Risk, and Informed Consent** (managing uncertain hazards transparently rather than imposing hidden dangers on workers or the public).',
           layer2_whyItMattersAndAnalogy:
@@ -574,6 +644,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Corporate Community, Aristotelian Virtue, and CSR Across Professions',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अगर कोई manager सोचे कि ’घर पर मैं दयालु और ईमानदार हूँ, पर दफ्तर की कुर्सी पर चालाकी और धोखा जरूरी है’, तो वह अपने ही जीवन को दो विरोधी हिस्सों में बांट रहा है। Robert C. Solomon और Naagarazan इस सोच को गलत ठहराते हैं कि ’business is business’ और वहां ethics की जगह नहीं है। जैसे सांस लेने के लिए oxygen जरूरी है पर जीने का मकसद सिर्फ सांस लेना नहीं है, वैसे ही मुनाफा (profit) व्यापार को जिंदा रखने के लिए जरूरी है, लेकिन व्यापार का असली मकसद समाज की सेवा और भरोसा बनाना है।',
+          simpleDeepHi:
+            'Solomon Aristotelian virtue ethics के जरिए business में individualist atomism और role-divorce की आलोचना करते हैं और कंपनी को एक human community मानते हैं जहाँ corporate role और personal virtue साथ चलते हैं। इसी में Naagarazan का CSR, environmental व cyber ethics और moral leadership जुड़ता है, जिससे मुनाफे के साथ-साथ समाज और पर्यावरण के प्रति जिम्मेदारी भी पेशेवर जीवन का अभिन्न हिस्सा बनती है।',
           layer1_whatIsIt:
             'Synthesizing R. S. Naagarazan (Ch. 5 on global corporate issues, environmental/cyber ethics, and moral leadership) with Robert C. Solomon (*“Corporate Roles, Personal Virtues: An Aristotelian Approach to Business Ethics”*, 1993, pp. 201–221), contemporary workplace ethics rejects the myth that business and professions are amoral jungles (“business is business”). Instead, Solomon conceives the corporation as a **human community** of shared practices whose members thrive when **corporate roles align with Aristotelian personal virtues** (honesty, fairness, trustworthiness, toughness tempered by compassion), reinforced by **Corporate Social Responsibility (CSR)** toward workers, communities, and the environment.',
           layer2_whyItMattersAndAnalogy:

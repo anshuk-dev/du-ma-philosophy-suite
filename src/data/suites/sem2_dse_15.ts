@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Right now, silent squiggles on a screen make you think about apples, fairness, or future plans—yet your skull holds only wet neurons firing electrical pulses. How do physical brains build flexible mental building blocks called concepts, connect those inner symbols to real things in the outside world, and combine them into endless brand-new thoughts? Concepts and Language of Thought bridges classic philosophy of mind with cutting-edge cognitive neuroscience. Unit 1 lays out the basic puzzles: what concepts are, how they differ from loose stereotypes, and how babies grow brand-new concepts from scratch. Unit 2 tests competing blueprints for how concepts are formatted, from networks to visual syntax. Unit 3 dives into evolutionary theories of meaning and asks whether science even needs traditional concepts. Unit 4 explores the dramatic return of Jerry Fodor’s Language of Thought across logic, geometry, and brain imaging.',
+    simpleOverviewHi:
+      'इस वक्त स्क्रीन पर दिख रही शांत आकृतियाँ आपके दिमाग में सेब, न्याय या भविष्य के प्लान के ख्याल जगा रही हैं — जबकि आपकी खोपड़ी के अंदर तो सिर्फ गीले neurons हैं जो बिजली के छोटे झटके भेज रहे हैं। आखिर भौतिक दिमाग ’Concepts’ नाम की लचीली मानसिक ईंटें कैसे बनाता है, उन्हें बाहर की असली चीज़ों से कैसे जोड़ता है और उनसे अनगिनत नए विचार कैसे गढ़ता है? यह कोर्स Philosophy of Mind को आधुनिक Cognitive Neuroscience से जोड़ता है। Unit 1 में बुनियादी सवाल हैं कि Concepts क्या होते हैं, वे आम Stereotypes से कैसे अलग हैं और छोटे बच्चे नए Concepts कैसे गढ़ते हैं (Quinian Bootstrapping)। Unit 2 में Concepts के फॉर्मेट — नेटवर्क से लेकर विज़ुअल ग्रामर तक — की जांच होती है। Unit 3 में Teleosemantics (विकासवादी अर्थ) और Unit 4 में Jerry Fodor के Language of Thought (Mentalese) की ज़बरदस्त वापसी और 2025 के ब्रेन-स्कैन सबूत आते हैं।',
     whatIsIt:
       '**Concepts and Language of Thought (`DU DSE 15`, CBCS Crosswalk `PHIL 429`, 4 Credits)** investigates the internal architecture of thinking minds: **what are concepts, how do neural states acquire semantic content about external things, and why does systematic thought require structured symbolic syntax (`a Language of Thought / Mentalese`)?** Uniting classic philosophical foundations (**Jerry Fodor 1985, 1989**; **Fodor & Pylyshyn 2015**; **Laurence & Margolis 1999, 2024**; **Georges Rey 1999**; **Ruth Millikan 2017**; **Karen Neander 2017**; **Nicholas Shea 2018, 2024**) with contemporary cognitive neuroscience (**Donald Hebb 1949**; **Susan Carey 2009, 2011**; **Yousif & Brannon 2025**; **Revencu, Pajot & Dehaene 2025**; **Sablé-Meyer et al. 2022, 2025**; **Quilty-Dunn, Porot & Mandelbaum 2023**; **Kean et al. 2025**), the course also opens an illuminating comparative bridge to Indian linguistic-cognitive theory (**Pāṇini’s `Aṣṭādhyāyī`** and **Bhartṛhari’s `Vākyapadīya`**).',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Lays the neuro-evolutionary and philosophical foundations of cognitive science via **Hebb (1949)**, **Huxley (1953)**, **Fodor (1985)**, **Laurence & Margolis (1999, Ch. 1 §§1–5)**, **Rey (1999)**, **Carey (2009 Ch. 1 / 2011 BBS)**, and **Shea (2024, Preface & Ch. 1)**.',
       simpleIntro:
         'Notice how a thermostat reacts reliably to heat without having a clue what temperature means, whereas a toddler learns dog and soon grasps every dog is an animal. What makes a mental state a genuine concept—a reusable building block of thought? Unit 1 starts with pioneers like Donald Hebb and Julian Huxley exploring how brains organize behavior, then turns to Jerry Fodor’s witty guide explaining why psychology takes thoughts and beliefs seriously. Laurence and Margolis map the core debates alongside Georges Rey’s sharp warning not to confuse real concepts with handy stereotypes (like thinking all birds fly). Finally, Susan Carey and Nicholas Shea show how infants bootstrap new concepts and how concepts anchor real minds.',
+      simpleIntroHi:
+        'ध्यान दीजिए कि एक थर्मोस्टेट भी गर्मी पर प्रतिक्रिया देता है, पर उसे ’तापमान’ का कोई अंदाज़ा नहीं होता, जबकि एक छोटा बच्चा ’कुत्ता’ सीखते ही समझ जाता है कि हर कुत्ता एक जानवर है। आखिर किसी मानसिक अवस्था को एक असली Concept — सोचने की दोबारा इस्तेमाल होने वाली ईंट — क्या बनाता है? Unit 1 की शुरुआत Donald Hebb और Julian Huxley से होती है जो बताते हैं कि दिमाग व्यवहार को कैसे संगठित करता है, फिर Jerry Fodor समझाते हैं कि मनोविज्ञान विश्वासों और इच्छाओं को गंभीरता से क्यों लेता है। इसके बाद Laurence & Margolis प्रमुख बहसें समझाते हैं, Georges Rey Concepts और Stereotypes के फर्क पर चेतावनी देते हैं, और Susan Carey व Nicholas Shea दिखाते हैं कि बच्चे नए Concepts कैसे बनाते हैं।',
       readingGuides: [
         {
           citation: 'D. O. Hebb, The Organization of Behavior (Introduction & Chapter 1, 1949)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Long before modern brain scanners, psychologist Donald Hebb asked a foundational question: how can physical nerve cells firing inside a skull support thinking, memory, and attention instead of simple knee-jerk reflexes? He proposed that repeated experiences wire neurons into cooperative cell assemblies that stay active even after an object leaves view.',
           deepInsight:
             'Hebb’s neuropsychological manifesto breaks away from rigid stimulus-response behaviorism, arguing that intelligent behavior requires autonomous central processes mediating between input and output. His cell-assembly hypothesis—neurons that fire together wire together—anticipates distributed connectionist representations and bridges neurophysiology with representational cognitive architecture.',
+          simpleTakeawayHi:
+            'आधुनिक ब्रेन स्कैनर आने से बहुत पहले मनोवैज्ञानिक Donald Hebb ने एक बुनियादी सवाल पूछा: खोपड़ी के अंदर फायर होने वाली भौतिक नसें सिर्फ घुटने के झटके जैसी reflex हरकत के बजाय सोचना, याद रखना और ध्यान देना कैसे संभालती हैं? उन्होंने सुझाया कि बार-बार के अनुभव से neurons आपस में जुड़कर ’Cell Assemblies’ बना लेते हैं जो चीज़ के सामने से हटने के बाद भी सक्रिय रहती हैं।',
+          deepInsightHi:
+            'Hebb का यह तंत्रिका-मनोवैज्ञानिक घोषणापत्र कठोर stimulus-response व्यवहारवाद को तोड़ता है और तर्क देता है कि बुद्धिमान व्यवहार के लिए इनपुट व आउटपुट के बीच काम करने वाली स्वायत्त केंद्रीय प्रक्रियाएँ (autonomous central processes) ज़रूरी हैं। उनकी cell-assembly परिकल्पना — जो neurons साथ फायर होते हैं वे साथ जुड़ जाते हैं — आगे के distributed connectionist मॉडलों की नींव रखती है।',
         },
         {
           citation: 'Julian Huxley, The Development of Mental Activity in Evolution in Action (Ch. 4, 1953)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Huxley steps back along the evolutionary timeline to trace how awareness grew from simple reactions in early creatures into full-blown human thinking. Unlike animals bound tightly to immediate survival triggers, humans use language and shared symbols to pass accumulated ideas across generations—turning biological evolution into cultural growth.',
           deepInsight:
             'Huxley situates conceptual thought within evolutionary continuity, marking the transition from perceptual-affective responsiveness in non-human animals to cumulative symbolic abstraction in humans. Mind emerges not as a Cartesian anomaly, but as an adaptive central organ of coordination enabling detached planning and transgenerational knowledge transmission.',
+          simpleTakeawayHi:
+            'Huxley विकास की लंबी समय-रेखा पर पीछे जाकर दिखाते हैं कि कैसे शुरुआती जीवों की सीधी प्रतिक्रियाओं से इंसान की पूरी सोच विकसित हुई। जो जानवर सिर्फ तुरंत जीवित रहने की ज़रूरतों से बँधे होते हैं, उनसे अलग इंसान भाषा और साझा प्रतीकों की मदद से विचारों को पीढ़ी-दर-पीढ़ी आगे बढ़ाते हैं — और जैविक विकास को सांस्कृतिक विकास में बदल देते हैं।',
+          deepInsightHi:
+            'Huxley वैचारिक सोच को विकासवादी निरंतरता के भीतर रखते हैं, और गैर-मानवीय जीवों की संवेदी-भावात्मक प्रतिक्रिया से इंसान के संचयी प्रतीकात्मक अमूर्त चिंतन (symbolic abstraction) तक के बदलाव को दिखाते हैं। मन किसी Cartesian चमत्कार के रूप में नहीं, बल्कि समन्वय के एक अनुकूली केंद्र के रूप में उभरता है जो दूर की योजना बनाना संभव बनाता है।',
         },
         {
           citation: 'Jerry A. Fodor, Fodor’s Guide to Mental Representation (1985)',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'In a playful, brisk tour, Fodor defends everyday commonsense psychology—explaining actions through what someone believes and desires. If you carry an umbrella because you believe it will rain, your brain must literally store symbols that stand for rain and interact sensibly, just like lines of code running inside a smart computer.',
           deepInsight:
             'Fodor maps the Representational Theory of Mind (RTM) against eliminativism, behaviorism, and bare functionalism. Propositional attitudes (believing that P, desiring that P) are analyzed as computational relations to internal mental representations carrying semantic content—laying down the conceptual vocabulary for contemporary cognitive science.',
+          simpleTakeawayHi:
+            'एक हल्के-फुल्के और तेज़ टूर में Fodor रोज़मर्रा के आम मनोविज्ञान का बचाव करते हैं — यानी किसी के काम को उसके विश्वासों और इच्छाओं से समझाना। अगर आप छाता इसलिए ले जाते हैं क्योंकि आपको लगता है बारिश होगी, तो आपके दिमाग में सचमुच ऐसे प्रतीक होने चाहिए जो ’बारिश’ को दर्शाएं और स्मार्ट कंप्यूटर कोड की तरह आपस में जुड़कर काम करें।',
+          deepInsightHi:
+            'Fodor Representational Theory of Mind (RTM) का पक्ष eliminativism, व्यवहारवाद और कोरे functionalism के खिलाफ लेते हैं। उनके अनुसार propositional attitudes (यह मानना कि P, यह चाहना कि P) आंतरिक मानसिक प्रतिनिधित्वों (mental representations) के साथ कम्प्यूटेशनल संबंध हैं जिनमें अर्थ होता है — और यही आधुनिक संज्ञानात्मक विज्ञान की बुनियादी शब्दावली तय करता है।',
         },
         {
           citation: 'Stephen Laurence and Eric Margolis, Concepts and Cognitive Science (1999)',
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
             'Think of this as a clear field guide to everything philosophers and psychologists argue about concepts. Do concepts work like strict dictionary checklists, fuzzy family averages, or tiny mini-theories about the world? Laurence and Margolis lay out each leading view and test where each model shines or stumbles.',
           deepInsight:
             'Laurence and Margolis systematically categorize architectural models of concepts—Classical definitional theories, Prototype/Exemplar statistical models, Theory-Theory, Neoclassical containment views, and Conceptual Atomism—evaluating each framework against five core desiderata: scope of categorization, compositionality, publicity across thinkers, acquisition plausibility, and epistemic stability.',
+          simpleTakeawayHi:
+            'इसे इस बात की साफ फील्ड गाइड समझिए कि दार्शनिक और मनोवैज्ञानिक Concepts के बारे में किस बात पर बहस करते हैं। क्या Concepts किसी सख्त शब्दकोश की चेकलिस्ट की तरह काम करते हैं, धुंधले औसत उदाहरणों (prototypes) की तरह, या दुनिया के बारे में छोटे-छोटे सिद्धांतों (mini-theories) की तरह? Laurence और Margolis हर प्रमुख मॉडल को सामने रखकर परखते हैं कि वह कहाँ चमकता है और कहाँ लड़खड़ाता है।',
+          deepInsightHi:
+            'Laurence और Margolis Concepts के ढाँचागत मॉडलों — Classical परिभाषात्मक सिद्धांत, Prototype/Exemplar सांख्यिकीय मॉडल, Theory-Theory, Neoclassical containment विचार और Conceptual Atomism — को पांच कसौटियों पर व्यवस्थित रूप से परखते हैं: वर्गीकरण की क्षमता, compositionality, सार्वजनिक साझापन, सीखने की संभावना और ज्ञान संबंधी स्थिरता।',
         },
         {
           citation: 'Georges Rey, Concepts and Stereotypes (1999)',
@@ -97,6 +117,10 @@ const suite: CourseStudySuite = {
             'Tell someone to picture a bird, and they immediately imagine a robin—even though penguins and ostriches are birds too! Rey warns cognitive scientists not to mix up useful everyday stereotypes with actual concepts. Stereotypes help us guess fast, yet true concepts determine what things really belong in the category.',
           deepInsight:
             'Rey draws a sharp boundary between epistemic heuristics (stereotypes or prototypes used for rapid identification) and metaphysical/semantic competence (concepts). Challenging prototype theories that reduce concepts to similarity clusters, Rey shows why prototype averages fail compositionality (pet fish) and collapse when superficial appearances diverge from real underlying kinds.',
+          simpleTakeawayHi:
+            'किसी से ’पक्षी’ की कल्पना करने को कहें, तो वह तुरंत गौरैया या रॉबिन सोचेगा — भले ही पेंगुइन और शुतुरमुर्ग भी पक्षी ही हैं! Rey संज्ञानात्मक वैज्ञानिकों को आगाह करते हैं कि वे रोज़मर्रा के कामचलाऊ Stereotypes को असली Concepts न समझ लें। Stereotypes हमें तेज़ी से अंदाज़ा लगाने में मदद करते हैं, जबकि असली Concepts तय करते हैं कि वास्तव में उस श्रेणी में क्या आता है।',
+          deepInsightHi:
+            'Rey ज्ञान संबंधी शॉर्टकट (epistemic heuristics — तेज़ पहचान के लिए प्रोटोटाइप या स्टीरियोटाइप) और शब्दार्थ/तात्विक योग्यता (concepts) के बीच साफ लकीर खींचते हैं। Concepts को केवल समानता के समूहों में बदलने वाले prototype सिद्धांतों को चुनौती देते हुए वे दिखाते हैं कि प्रोटोटाइप औसत compositionality (जैसे ’pet fish’) में फेल हो जाते हैं और तब टूटते हैं जब बाहरी शक्ल असली प्रकार से अलग हो।',
         },
         {
           citation: 'Susan Carey, The Origin of Concepts (Ch. 1, 2009) / BBS Précis (2011)',
@@ -104,6 +128,10 @@ const suite: CourseStudySuite = {
             'How can a baby born without math or language grow into a child who understands fractions and atoms? Carey shows babies start life with a compact toolkit of built-in core cognition—spotting objects, small numbers, and helpful agents—and then perform Quinian bootstrapping, weaving words and metaphors together to leap into brand-new conceptual powers.',
           deepInsight:
             'Carey bridges empiricist learning and Fodorian radical nativism via developmental discontinuity. Starting from domain-specific core cognition (innate, encapsulated perceptual-conceptual analyzers for objects, number, and agency), children construct genuinely more expressive conceptual systems—like positive integers from parallel individuation and counting lists—through Quinian bootstrapping across symbols and analogies.',
+          simpleTakeawayHi:
+            'बिना गणित या भाषा के पैदा हुआ एक शिशु आगे चलकर भिन्न (fractions) और परमाणु (atoms) समझने वाला बच्चा कैसे बन जाता है? Carey दिखाती हैं कि बच्चे जन्म से एक छोटी ’Core Cognition’ किट (चीज़ों, छोटी संख्याओं और मददगार एजेंटों को पहचानने की क्षमता) लेकर आते हैं और फिर Quinian Bootstrapping — शब्दों और रूपकों को जोड़कर बिल्कुल नई वैचारिक ताकतों तक छलांग लगाने — का इस्तेमाल करते हैं।',
+          deepInsightHi:
+            'Carey विकासात्मक असातत्य (developmental discontinuity) के माध्यम से अनुभववादी सीखने और Fodor के कट्टर nativism के बीच पुल बनाती हैं। जन्मजात, सीमित Core Cognition प्रणालियों (वस्तु, संख्या, एजेंसी) से शुरू होकर बच्चे शब्दों की सूची और सादृश्यों के ज़रिए Quinian bootstrapping करके वास्तव में अधिक समृद्ध वैचारिक प्रणालियाँ — जैसे गिनती के शब्दों से पूर्णांक — गढ़ लेते हैं।',
         },
         {
           citation: 'Nicholas Shea, Concepts at the Interface (Preface & Chapter 1, 2024)',
@@ -111,6 +139,10 @@ const suite: CourseStudySuite = {
             'Shea offers a fresh, grounded view of concepts right at the crossroads of philosophy and neuroscience. Instead of treating concepts as mysterious Platonic meanings floating outside our heads, he sees them as practical mental files linking automatic sensory habits with conscious reasoning, language, and flexible problem-solving.',
           deepInsight:
             'Shea frames concepts as representations operating at the interface between sub-personal perceptual/action systems and personal-level domain-general reasoning. By contrasting containment models against inferential and informational accounts, Shea develops a pluralistic, empirically tractable taxonomy tying neural coding formats to cognitive flexibility.',
+          simpleTakeawayHi:
+            'Shea दर्शन और न्यूरोसाइंस के चौराहे पर Concepts की एक ताज़ा और ज़मीनी तस्वीर पेश करते हैं। Concepts को दिमाग से बाहर तैरते रहस्यमय Platonic अर्थों की तरह देखने के बजाय, वे इन्हें व्यावहारिक मानसिक फाइलों की तरह देखते हैं जो स्वचालित संवेदी आदतों को सचेत तर्क, भाषा और लचीली समस्या-समाधान क्षमता से जोड़ती हैं।',
+          deepInsightHi:
+            'Shea Concepts को अचेतन संवेदी/क्रियात्मक प्रणालियों और व्यक्तिगत स्तर के सामान्य तर्क के बीच के ’इंटरफेस’ (interface) पर काम करने वाले प्रतिनिधित्वों के रूप में रखते हैं। Containment मॉडलों की तुलना inferential और सूचनात्मक खातों से करके वे एक बहुलवादी, अनुभवजन्य वर्गीकरण प्रस्तुत करते हैं जो न्यूरल कोडिंग के रूपों को संज्ञानात्मक लचीलेपन से जोड़ता है।',
         },
       ],
       concepts: [
@@ -118,6 +150,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Intelligent Behaviour, Autonomous Central Processes & Propositional Attitudes (Hebb 1949; Huxley 1953; Fodor 1985)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'बुद्धिमान व्यवहार सिर्फ घुटने पर मारने से पैर उछलने जैसी यांत्रिक क्रिया (S → R reflex) नहीं है। Donald Hebb (1949) ने दिखाया कि दिमाग में Autonomous Central Processes (Cell Assemblies) होती हैं जो बिना बाहरी इशारे के भी चलती रहती हैं (जैसे शतरंज का खिलाड़ी चाल चलने से पहले तीन मिनट चुपचाप सोचता है), Julian Huxley (1953) ने इसे मस्तिष्क के विकास से जोड़ा, और Jerry Fodor (1985) ने इन्हें ’Propositional Attitudes’ (विश्वास, इच्छा) की Representational Theory of Mind (RTM) में बदला।',
+          simpleDeepHi:
+            'Fodor के RTM के अनुसार, जब आप विश्वास करते हैं कि ’बारिश होगी’, तो आपके दिमाग में एक असली मानसिक प्रतीक (representation) मौजूद होता है जो कम्प्यूटेशन में हिस्सा लेता है। इस तरह वे उन Anti-Realists (जो सोचते हैं विश्वास बस बाहरी व्यवहार या दिखावा हैं) और कोरे Functionalists को गलत साबित करते हैं, क्योंकि बिना भीतरी मानसिक प्रतीकों के विचारों की तार्किक कड़ी नहीं चल सकती।',
           layer1_whatIsIt:
             'Intelligent behavior is not a mechanical knee-jerk chain of reflexes glued to immediate sensory triggers; it is flexible, goal-directed action guided by **internal mental representations** (**Hebb 1949**) evolved through neural cortical integration (**Huxley 1953**) and theorized in cognitive science as **Propositional Attitudes** (`believing that P`, `desiring that Q`) interpreted realistically via **Functionalism** and the **Representational Theory of Mind (`RTM`)** (**Fodor 1985**).',
           layer2_whyItMattersAndAnalogy:
@@ -135,6 +171,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Containment vs. Inferential Models, Abstract-Concrete & Concept vs. Stereotype (Laurence & Margolis 1999; Rey 1999; Shea 2024)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Unit 1 चार बड़े फर्क साफ करता है: (1) Abstract बनाम Concrete — दर्शन में (Frege) Concept एक अमूर्त अर्थ है जिसे कई लोग समझते हैं, जबकि Cognitive Science में वह दिमाग का एक ठोस हिस्सा (mental particular) है; (2) Containment बनाम Inferential मॉडल (क्या ’BACHELOR’ के अंदर ’UNMARRIED’ सचमुच बंद है या बस उससे जुड़ा अनुमान है); (3) Concept बनाम Stereotype (Rey 1999: पीले चमकते पत्थर को देखकर सोचना ’सोना’ एक कामचलाऊ stereotype है, पर असली concept उसकी परमाणु संख्या 79 है); और (4) Nicholas Shea (2024) के ’Interface’ वाले Concepts जो इंद्रियों को सोच से जोड़ते हैं।',
+          simpleDeepHi:
+            'Laurence & Margolis (1999) और Rey (1999) की चेतावनी बेहद अहम है: अगर आप सिर्फ दिखने वाले गुणों (Stereotypes — जैसे ’पक्षी उड़ते हैं’) को ही असली Concept मान लें, तो नकली सोने (pyrite) और बिना उड़ने वाले पेंगुइन पर आपकी पूरी समझ धराशायी हो जाएगी। इसलिए Concepts को पहचान के शॉर्टकट से अलग करके एक लचीले, plug-and-play मानसिक इंटरफेस की तरह देखना ज़रूरी है।',
           layer1_whatIsIt:
             'Before evaluating competing theories of concepts (`Unit 2`), **Laurence & Margolis (1999, Ch. 1 §§1–5)**, **Georges Rey (1999)**, and **Nicholas Shea (2024, Preface & Ch. 1)** establish four decisive conceptual distinctions: **Mental Particulars vs. Abstract Senses (`Abstract-Concrete`)**, **Containment vs. Inferential conceptual structure**, **Metaphysical Concepts vs. Epistemological Conceptions/Stereotypes (`Rey`)**, and **Concepts as Plug-and-Play Interfaces (`Shea`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -152,6 +192,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Conceptual Development, Core Cognition & Quinian Bootstrapping (Susan Carey 2009, 2011)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Fodor की मशहूर Learning Paradox पूछती है: कोई दिमाग उन शुरुआती विचारों से ज़्यादा जटिल नया Concept भला सीख ही कैसे सकता है जो उसके पास पहले से नहीं हैं? Susan Carey (2009/2011) तीन साल के बच्चे के उदाहरण से जवाब देती हैं: बच्चा पहले बिना मतलब समझे ’एक, दो, तीन, चार...’ एक तुकबंदी की तरह रटता है (placeholders), और फिर अपने जन्मजात Core Cognition (छोटी चीज़ें अलग-अलग पहचानना) को उस रटी हुई गिनती से जोड़कर अचानक ’चार’ और अनंत संख्याओं की असली समझ तक छलांग लगा लेता है — इसी को Quinian Bootstrapping कहते हैं।',
+          simpleDeepHi:
+            'Carey दिखाती हैं कि इंसान (और कुछ जानवर) पैदा होते ही Object-files और Approximate Number System (ANS) जैसी जन्मजात, संवेदी-आधारित Core Cognition लेकर आते हैं। लेकिन ’सकारात्मक पूर्णांक’ या ’भार और घनत्व का फर्क’ जैसे नए विचार पुराने विचारों से सिर्फ जोड़-घटाकर नहीं बनते, बल्कि प्रतीकों को खाली डिब्बों की तरह रखकर और अनुमान (abductive modeling) से जोड़कर एक गुणात्मक छलांग (qualitative discontinuity) से पैदा होते हैं।',
           layer1_whatIsIt:
             'In *The Origin of Concepts* (`2009, Ch. 1`) and her *BBS Précis* (`2011`), **Susan Carey** resolves **Fodor’s Learning Paradox** (`how can a mind ever learn a radically richer concept than the primitives it starts with?`) by pairing innate domain-specific **Core Cognition** systems with a developmental mechanism of genuine conceptual discontinuity: **Quinian Bootstrapping**.',
           layer2_whyItMattersAndAnalogy:
@@ -256,6 +300,8 @@ const suite: CourseStudySuite = {
         'Evaluates competing theories and formats of concepts—Image, Classical, Prototype, Inferential Role, Associative Neural Networks—and examines **Fodor & Pylyshyn (2015, Chs. 1–3)** alongside **Yousif & Brannon (2025)** and **Revencu, Pajot & Dehaene (2025)**.',
       simpleIntro:
         'Once we agree that minds use concepts, what do those concepts actually look like inside the brain’s workshop? Do they work like tidy dictionary definitions, fuzzy prototype snapshots, web-like inferential links, or purely meaningless tags wired directly to objects in the world? Jerry Fodor and Zenon Pylyshyn throw down a bold gauntlet in Minds Without Meanings: concepts have no inner dictionary definitions at all—dog simply locks onto dogs in the world through mental pointing! Then two brand-new studies from 2025 reveal that even visual perception uses surprisingly structured, grammar-like primitives—detecting holes, boundaries, and symmetrical shapes as naturally as words join into sentences.',
+      simpleIntroHi:
+        'जब हम यह मान लेते हैं कि दिमाग Concepts का इस्तेमाल करता है, तो सवाल उठता है कि दिमाग की कार्यशाला में वे Concepts आखिर दिखते कैसे हैं? क्या वे डिक्शनरी की साफ परिभाषाओं जैसे हैं, धुंधली प्रोटोटाइप तस्वीरों जैसे, अनुमान के जाल जैसे, या फिर सीधे बाहर की चीज़ों से जुड़े बिना-अर्थ वाले टैग? Jerry Fodor और Zenon Pylyshyn अपनी किताब ’Minds Without Meanings’ में एक बोल्ड चुनौती फेंकते हैं: Concepts के अंदर कोई डिक्शनरी परिभाषा होती ही नहीं — ’कुत्ता’ शब्द का दिमाग में काम बस बाहर के कुत्तों की तरफ इशारा करना (Reference) है! फिर 2025 के दो बिल्कुल नए वैज्ञानिक अध्ययन दिखाते हैं कि आँखों से देखना भी व्याकरण जैसे नियमों का इस्तेमाल करके छेद, जुड़ाव और समरूप आकारों को वाक्यों की तरह पढ़ता है।',
       readingGuides: [
         {
           citation: 'Jerry A. Fodor and Zenon Pylyshyn, Minds Without Meanings (Chs. 1–3, 2015)',
@@ -263,6 +309,10 @@ const suite: CourseStudySuite = {
             'Fodor and Pylyshyn launch a witty attack on the popular idea that knowing a concept means knowing lots of connected facts or definitions. Instead, they defend pure referentialism: what gives the concept water its meaning is simply its real-world link to water, not private mental associations—even tackling puzzles about unicorns and Morning Star vs. Evening Star.',
           deepInsight:
             'Targeting inferential-role semantics and semantic pragmatism, Fodor and Pylyshyn advocate pure informational atomism (mental symbols lack intrinsic meaning-constituting inferences and mean solely what they refer to). They confront classic challenges—Frege puzzles, empty concepts (unicorn), triangulation, and Plato’s problem of acquisition—via causal-informational mind-world locking.',
+          simpleTakeawayHi:
+            'Fodor और Pylyshyn इस लोकप्रिय विचार पर मज़ाकिया पर तीखा हमला करते हैं कि किसी Concept को जानने का मतलब उससे जुड़े ढेरों तथ्य या परिभाषा जानना है। इसके बजाय वे शुद्ध Referentialism का बचाव करते हैं: ’पानी’ के Concept को उसका अर्थ किसी निजी मानसिक जुड़ाव से नहीं बल्कि असल दुनिया में पानी के साथ उसके सीधे रिश्ते से मिलता है — और इसी से वे यूनिकॉर्न व Morning Star / Evening Star जैसी पहेलियाँ भी सुलझाते हैं।',
+          deepInsightHi:
+            'Inferential-role semantics और semantic pragmatism पर निशाना साधते हुए Fodor और Pylyshyn शुद्ध informational atomism का पक्ष लेते हैं (मानसिक प्रतीकों में कोई आंतरिक अर्थ-निर्माता अनुमान नहीं होते, उनका अर्थ केवल उनके संदर्भ यानी reference से तय होता है)। वे Frege की पहेली, खाली अवधारणाओं (unicorn), triangulation और सीखने की प्लेटो-समस्या का सामना कारण-सूचनात्मक जुड़ाव (mind-world locking) के ज़रिए करते हैं।',
         },
         {
           citation: 'Sami R. Yousif and Elizabeth M. Brannon, Perceiving Topological Relations (2025)',
@@ -270,6 +320,10 @@ const suite: CourseStudySuite = {
             'Long before geometry class, human eyes notice something deeper than exact lengths or angles: whether a dot sits inside or outside a closed ring, or whether two shapes are connected. Yousif and Brannon show that our visual system treats these basic topological links as rapid, core building blocks of seeing.',
           deepInsight:
             'Yousif and Brannon provide empirical evidence that human vision natively encodes topological invariants—containment, connectedness, and holes—independently of metric Euclidean properties. Supporting geometric-primitive accounts of early representation, their findings reveal structured relational primitives operating spontaneously prior to explicit linguistic or mathematical training.',
+          simpleTakeawayHi:
+            'ज्यामिति (geometry) की क्लास से बहुत पहले ही हमारी आँखें सही लंबाई या कोणों से भी ज़्यादा गहरी बात पकड़ लेती हैं: कोई बिंदु एक बंद घेरे के अंदर है या बाहर, या दो आकार आपस में जुड़े हैं या नहीं। Yousif और Brannon दिखाते हैं कि हमारा visual system इन बुनियादी Topological रिश्तों को देखने की तेज़, मूल ईंटों के रूप में इस्तेमाल करता है।',
+          deepInsightHi:
+            'Yousif और Brannon अनुभवजन्य प्रमाण देते हैं कि मानव दृष्टि Euclidean मीट्रिक गुणों से स्वतंत्र रूप से topological invariants — जैसे घिरा होना (containment), जुड़ाव (connectedness) और छेद (holes) — को स्वाभाविक रूप से कोड करती है। शुरुआती प्रतिनिधित्व के ज्यामितीय-मूल सिद्धांतों का समर्थन करते हुए, उनके निष्कर्ष भाषाई या गणितीय प्रशिक्षण से पहले ही काम करने वाले संरचित संबंधपरक आदिम तत्वों को दिखाते हैं।',
         },
         {
           citation: 'Barbu Revencu, Mathias Pajot & Stanislas Dehaene, Representations of Geometric Shapes Have Syntactic Structure (2025)',
@@ -277,6 +331,10 @@ const suite: CourseStudySuite = {
             'When you glance at a complex shape—say, a tilted square sitting inside a circle—your brain does not snap one messy raw photo. Revencu, Pajot, and Dehaene show that vision parses shapes almost like miniature visual sentences, combining basic strokes, symmetries, and repetitions according to hidden structural rules.',
           deepInsight:
             'Testing visual memory and discrimination for geometric patterns, Revencu, Pajot, and Dehaene uncover syntactic compositionality within visual mental representations. Performance tracks minimum description length in a formal geometric language—indicating discrete primitives combined recursively via structural rules rather than unstructured pixel templates or continuous neural vectors.',
+          simpleTakeawayHi:
+            'जब आप किसी जटिल आकार — जैसे एक गोले के अंदर रखे तिरछे चौकोर — पर नज़र डालते हैं, तो आपका दिमाग सिर्फ एक उलझी हुई कच्ची फोटो नहीं खींचता। Revencu, Pajot और Dehaene दिखाते हैं कि हमारी दृष्टि आकारों को छोटे-छोटे visual वाक्यों की तरह पढ़ती है, जो छिपे हुए संरचनात्मक नियमों के मुताबिक बुनियादी लकीरों, समरूपताओं और दोहराव को आपस में जोड़ती है।',
+          deepInsightHi:
+            'ज्यामितीय पैटर्न के लिए दृश्य स्मृति और पहचान का परीक्षण करते हुए Revencu, Pajot और Dehaene दृश्य मानसिक प्रतिनिधित्वों के भीतर syntactic compositionality को उजागर करते हैं। प्रदर्शन एक औपचारिक ज्यामितीय भाषा में minimum description length से मेल खाता है — जो पिक्सेल टेम्प्लेट या कोरे न्यूरल वेक्टर के बजाय नियमों से बार-बार जुड़ने वाले अलग-अलग आदिम तत्वों (discrete primitives) की ओर इशारा करता है।',
         },
       ],
       concepts: [
@@ -284,6 +342,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Classical, Prototype, Image, Inferential Role & Associative Neural Networks (Constraints & Evaluation)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'संज्ञानात्मक विज्ञान Concepts के पाँच मॉडलों को पाँच बड़ी कसौटियों पर परखता है, और हर पुराना मॉडल कहीं न कहीं अटकता है: (1) Image Theory — सेब की तस्वीर बना सकती है पर ’सामान्य त्रिभुज’ (Berkeley की समस्या) या ’न्याय’ की नहीं; (2) Classical Theory — ’BACHELOR’ जैसी पक्की परिभाषाएँ असल में बहुत कम शब्दों की बन पाती हैं; (3) Prototype Theory — यह औसत विशेषताएँ लेती है, पर ’PET FISH’ में फेल होती है क्योंकि पालतू मछली (सुनहरी मछली) न आम पालतू (कुत्ता) जैसी है न आम मछली (सैल्मन) जैसी!',
+          simpleDeepHi:
+            'इसी तरह (4) Inferential Role Semantics (IRS) और (5) Associative Neural Networks को Holism और Systematicity की मार झेलनी पड़ती है: अगर किसी Concept का अर्थ उसके सारे अनुमानों से तय होता है, तो दो अलग-अलग विश्वास रखने वाले लोग कभी एक ही बात नहीं समझ पाएंगे, और सिर्फ सांख्यिकीय जुड़ाव बिना नियमों के नए विचारों की व्यवस्थित रचना (Compositionality) नहीं समझा पाता।',
           layer1_whatIsIt:
             'Cognitive science evaluates candidate concept theories—**Image Theory**, **Classical (Definitional) Theory**, **Prototype Theory**, **Inferential Role Semantics (`IRS`)**, and **Associative Neural Networks**—against five stringent architectural constraints: **Scope (`including abstract/logical concepts`), Categorization/Typicality, Compositionality (`combining parts into novel wholes`), Publicity (`shared across minds`), and Acquisition**.',
           layer2_whyItMattersAndAnalogy:
@@ -301,6 +363,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Fodor & Pylyshyn (2015): Minds Without Meanings (`Pure Referentialism`, `Frege`, `Semantic Pragmatism`, `Triangulation`, `Empty Concepts`, `Plato’s Problem`)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Fodor & Pylyshyn (2015) ’Minds without Meanings’ में एक चौंकाने वाला दावा करते हैं: Concepts के अंदर कोई परिभाषा, ’Sense’ या इस्तेमाल के नियम होते ही नहीं — बाहर की दुनिया से उनका सीधा जुड़ाव (’Reference’) ही उनकी एकमात्र अर्थ-संपत्ति है! जब Oedipus Jocasta से शादी करना चाहता है पर ’अपनी माँ’ से शादी नहीं करना चाहता (Frege’s Puzzle), तो Fodor कहते हैं दोनों शब्द एक ही व्यक्ति की ओर इशारा करते हैं, बस दिमाग के Mentalese में उनके दो अलग वाक्य-टैग (syntax) होने से व्यवहार अलग दिखता है।',
+          simpleDeepHi:
+            'इस मॉडल में Semantic Pragmatism (’सोचना हमेशा किसी काम करने के लिए होता है’) को खारिज करके ’FINSTs’ (यानी बिना Concept के ही आँखों द्वारा चीज़ों पर उंगली रखकर ट्रैक करने की क्षमता) से Perceptual Reference की नींव रखी जाती है। हालांकि यहाँ एक बड़ी पहेली ’Empty Concepts’ (जैसे UNICORN या SANTA, जिनकी बाहर कोई असली चीज़ ही नहीं है) की बनी रहती है कि जब बाहर कोई संदर्भ नहीं तो उनका अर्थ क्या है।',
           layer1_whatIsIt:
             'In *Minds without Meanings* (`2015, Chs. 1–3`), **Jerry Fodor and Zenon Pylyshyn** unleash a revolutionary **“Contrarian Semantics”**: **concepts have NO internal meanings, definitions, senses, or pragmatic use-rules whatsoever**—**Reference** (what symbols pick out in the external world via preconceptual **Perceptual Reference**) is the **sole semantic property of thought**!',
           layer2_whyItMattersAndAnalogy:
@@ -318,6 +384,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Topological Visual Primitives & Visual Syntactic Structure (Yousif & Brannon 2025; Revencu, Pajot & Dehaene 2025)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '2025 के दो बड़े प्रयोग दर्शन की बहसों को सीधे लैब में ले आते हैं। जैसे लंदन या दिल्ली मेट्रो का नक्शा असली दूरी और कोण बिगाड़ देता है, फिर भी आप रास्ता आराम से समझ लेते हैं क्योंकि वह Topology (कौन सी लाइन किससे जुड़ती है, कहाँ T-junction या घेरा है) बचाए रखता है — ठीक वैसे ही Yousif & Brannon (2025) दिखाते हैं कि हमारी आँखें दूरी से ज़्यादा तेजी से topological primitives (T-junctions, crosses, holes) को पकड़ती हैं।',
+          simpleDeepHi:
+            'वहीं Revencu, Pajot & Dehaene (2025) ने भाषा के ’constituency और ambiguity’ टेस्ट को विज़ुअल आकारों पर आज़माकर साबित किया कि इंसान ज्यामितीय आकारों को वाक्यों की तरह भागों और उप-वृक्षों (syntactic subtrees) में तोड़कर याद रखता है — जबकि आज के आधुनिक AI मॉडल (CNNs और Vision Transformers) इस मामले में इंसान की तरह संरचनात्मक नियम नहीं पकड़ पाते।',
           layer1_whatIsIt:
             'Moving directly from philosophical debates into 2025 experimental cognitive science, **Yousif & Brannon (2025, *Psychological Science*)** demonstrate that human vision automatically extracts **non-Euclidean topological relations** (`T-junctions, crosses, holes`) as foundational **visual primitives**, while **Revencu, Pajot & Dehaene (2025 MS)** deploy linguistic **constituency tests** to prove that human mental representations of geometric shapes possess genuine **hierarchical syntactic structure** absent in artificial deep neural networks.',
           layer2_whyItMattersAndAnalogy:
@@ -422,6 +492,8 @@ const suite: CourseStudySuite = {
         'Explores naturalistic **Teleosemantics**, **Historical Etiology**, **Normativity**, and proposals moving beyond classical concepts via **Millikan (2017, Chs. 3 & 13)**, **Neander (2017, Chs. 4 & 8)**, **Shea (2024, Ch. 5 & Varitel 2018)**, and **Laurence & Margolis (2024, Ch. 1)**.',
       simpleIntro:
         'Every thought can be wrong—you can mistake a shadow in the bushes for a bear. Yet plain rocks and puddles never make mistakes! How can physical firing neurons inside your brain possibly get things right or wrong? Unit 3 enters teleosemantics, the evolutionary attempt to ground meaning in biological purpose: just as a heart’s job is pumping blood, a brain state’s job is signaling real features of the environment. Ruth Millikan even proposes retiring the messy word concept in favor of sharper tools—unicepts and unitrackers—while Karen Neander and Nicholas Shea test this against a famous brain-teaser: if lightning accidentally assembled an atom-for-atom replica of you in a swamp with zero evolutionary history, would Swampman have real thoughts?',
+      simpleIntroHi:
+        'हर विचार गलत हो सकता है — आप झाड़ियों में किसी परछाई को भालू समझ सकते हैं। लेकिन पत्थर और गड्ढे कभी गलतियाँ नहीं करते! आखिर आपके दिमाग के अंदर फायर होते भौतिक neurons किसी चीज़ को सही या गलत कैसे दर्शा सकते हैं? Unit 3 ’Teleosemantics’ में उतरती है, जो अर्थ की जड़ें जैविक उद्देश्य (biological purpose) में खोजती है: जैसे दिल का काम खून पंप करना है, वैसे ही दिमाग की किसी अवस्था का काम वातावरण की असली चीज़ का संकेत देना है। Ruth Millikan तो ’concept’ शब्द को ही रिटायर करके उसकी जगह ’unicepts’ और ’unitrackers’ लाने की बात करती हैं, जबकि Karen Neander और Nicholas Shea एक प्रसिद्ध पहेली से इसे परखते हैं: अगर बिजली गिरने से दलदल में आपकी हूबहू कॉपी (Swampman) बन जाए जिसका कोई विकासवादी इतिहास न हो, तो क्या उसके पास असली विचार होंगे?',
       readingGuides: [
         {
           citation: 'Ruth Garrett Millikan, Beyond Concepts (Chapters 3 & 13, 2017)',
@@ -429,6 +501,10 @@ const suite: CourseStudySuite = {
             'Millikan argues that philosophers have tangled themselves up by squeezing wildly different mental tools under the single label concept. Instead, she introduces unitrackers (skills that recognize the same person or food across glimpses, sounds, and smells) and unicepts (personal mental folders gathering facts about them)—linking language signs directly to living reality.',
           deepInsight:
             'Millikan replaces traditional concepts with a teleosemantic functional architecture distinguishing unitrackers (perceptual-cognitive mechanisms tuned to re-identify real-world individuals, kinds, or properties across diverse cues) from unicepts (stored information hubs). Public linguistic terms act as conventionalized perceptual symptoms piggybacking on these biologically grounded tracking systems.',
+          simpleTakeawayHi:
+            'Millikan तर्क देती हैं कि दार्शनिकों ने बिल्कुल अलग-अलग किस्म के मानसिक औज़ारों को एक ही लेबल ’concept’ के नीचे ठूँसकर खुद को उलझा लिया है। इसकी जगह वे Unitrackers (अलग-अलग झलक, आवाज़ और गंध के पार एक ही इंसान या खाने को पहचानने का कौशल) और Unicepts (उनके बारे में जानकारी जमा करने वाले व्यक्तिगत मानसिक फोल्डर) पेश करती हैं — जो भाषा के संकेतों को सीधे जीवित वास्तविकता से जोड़ते हैं।',
+          deepInsightHi:
+            'Millikan पारंपरिक अवधारणाओं की जगह एक teleosemantic कार्यात्मक ढाँचा रखती हैं, जो unitrackers (विविध संकेतों के बीच वास्तविक व्यक्तियों, प्रकारों या गुणों को फिर से पहचानने वाले संज्ञानात्मक तंत्र) को unicepts (संग्रहीत सूचना केंद्रों) से अलग करता है। सार्वजनिक भाषा के शब्द इन जैविक रूप से जमी ट्रैकिंग प्रणालियों पर सवार पारंपरिक संकेतों (symptoms) की तरह काम करते हैं।',
         },
         {
           citation: 'Karen Neander, A Mark of the Mental (Chapters 4 & 8, 2017)',
@@ -436,6 +512,10 @@ const suite: CourseStudySuite = {
             'Neander sharpens how evolution explains mental meaning—what she calls informational teleosemantics. Imagine a frog’s brain firing whenever a small dark dot zips past; because that signal evolved to help catch nutritious flies, it means fly-food even when fooled by a black pebble. She also bravely tackles Swampman, asking whether history is required for genuine thought.',
           deepInsight:
             'Neander articulates a rigorous naturalistic theory of sensory-perceptual content grounded in selected causal-informational functions, separating biological mapping functions from consumer-based alternatives. Confronting Davidson’s Swampman objection, she distinguishes historical etiology for teleological normativity from real-time causal structure, clarifying why evolutionary history remains pivotal for explaining misrepresentation.',
+          simpleTakeawayHi:
+            'Neander यह स्पष्ट करती हैं कि विकासवाद मानसिक अर्थ को कैसे समझाता है — जिसे वे informational teleosemantics कहती हैं। कल्पना कीजिए कि एक मेंढक का दिमाग तब फायर होता है जब कोई छोटा काला बिंदु उड़ता है; चूँकि यह संकेत कीड़े पकड़ने में मदद के लिए विकसित हुआ था, इसलिए इसका मतलब ’मक्खी-भोजन’ है, भले ही कोई काला कंकड़ देखकर मेंढक धोखा खा जाए। वे बहादुरी से Swampman आपत्ति का भी सामना करती हैं कि क्या असली सोच के लिए इतिहास ज़रूरी है।',
+          deepInsightHi:
+            'Neander चयनित कारण-सूचनात्मक कार्यों (selected causal-informational functions) पर आधारित संवेदी-प्रत्यक्ष सामग्री का एक कड़ा प्रकृतिवादी सिद्धांत रखती हैं, और जैविक mapping functions को उपभोक्ता-आधारित (consumer-based) विकल्पों से अलग करती हैं। Davidson की Swampman आपत्ति का सामना करते हुए वे teleological normativity के लिए ऐतिहासिक वंशावली (etiology) को वास्तविक समय की कारण-संरचना से अलग करके समझाती हैं कि गलत प्रतिनिधित्व (misrepresentation) के लिए विकासवादी इतिहास क्यों अहम है।',
         },
         {
           citation: 'Nicholas Shea, Concepts at the Interface (Chapter 5, 2024)',
@@ -443,6 +523,10 @@ const suite: CourseStudySuite = {
             'Can one single evolutionary story explain both how a honeybee’s dance indicates flowers and how a human physicist thinks about quarks? Shea zooms in on simple tracking tags—interface pointers—that sit between automatic perception and flexible conscious reasoning, showing how modern brains gain new meanings during a single lifetime without waiting eons for evolution.',
           deepInsight:
             'Shea develops a refined mapping-function teleosemantics (correlative information plus varitel semantics) that accommodates both phylogenetic selection and ontogenetic learning. By analyzing interface pointers connecting sub-personal representations to explicit propositional thought, Chapter 5 explains how new conceptual content stabilizes dynamically within individual cognitive development.',
+          simpleTakeawayHi:
+            'क्या विकासवाद की एक ही कहानी यह दोनों बातें समझा सकती है कि मधुमक्खी का नाच फूलों का पता कैसे बताता है और एक मानव भौतिक विज्ञानी क्वार्क्स के बारे में कैसे सोचता है? Shea उन सरल ट्रैकिंग टैग्स — ’interface pointers’ — पर ध्यान देते हैं जो स्वचालित देखने और लचीले सचेत तर्क के बीच बैठते हैं, और दिखाते हैं कि आधुनिक दिमाग लाखों साल इंतज़ार किए बिना एक ही जीवनकाल में नए अर्थ कैसे गढ़ लेते हैं।',
+          deepInsightHi:
+            'Shea एक परिष्कृत mapping-function teleosemantics (correlative information + varitel semantics) विकसित करते हैं जो विकासवादी चयन और व्यक्तिगत जीवन में सीखने (ontogenetic learning) दोनों को समेटती है। अचेतन प्रतिनिधित्वों को स्पष्ट तार्किक सोच से जोड़ने वाले interface pointers का विश्लेषण करके अध्याय 5 बताता है कि व्यक्तिगत संज्ञानात्मक विकास के भीतर नया वैचारिक अर्थ कैसे स्थिर होता है।',
         },
         {
           citation: 'Stephen Laurence and Eric Margolis, The Building Blocks of Thought (Ch. 1, 2024)',
@@ -450,6 +534,10 @@ const suite: CourseStudySuite = {
             'Where do our core mental building blocks come from—are they built out of sensory experience like bricks, or do humans inherit an innate starter kit of abstract ideas? Laurence and Margolis launch a fresh defense of rationalist nativism, arguing that rich built-in concepts help explain how children master complex ideas so quickly.',
           deepInsight:
             'Laurence and Margolis revitalize rationalist concept nativism for contemporary cognitive science, challenging neo-empiricist models that reduce thought entirely to sensory-motor reactivation. Examining empirical poverty-of-the-stimulus arguments and innate conceptual structures, Chapter 1 shows how biological endowment scaffolds rapid abstract acquisition without collapsing into simplistic Fodorian extreme nativism.',
+          simpleTakeawayHi:
+            'हमारे दिमाग की बुनियादी ईंटें कहाँ से आती हैं — क्या वे ईंटों की तरह संवेदी अनुभव से बनती हैं, या इंसान अमूर्त विचारों की एक जन्मजात स्टार्टर किट विरासत में लेकर पैदा होते हैं? Laurence और Margolis तार्किक जन्मजातवाद (rationalist nativism) का एक नया बचाव शुरू करते हैं, और तर्क देते हैं कि जन्म से मिले समृद्ध Concepts बताते हैं कि बच्चे इतनी जल्दी जटिल विचार कैसे सीख लेते हैं।',
+          deepInsightHi:
+            'Laurence और Margolis समकालीन संज्ञानात्मक विज्ञान के लिए rationalist concept nativism को नया जीवन देते हैं, और उन नव-अनुभववादी मॉडलों को चुनौती देते हैं जो विचार को पूरी तरह संवेदी-गतिशील पुनर्सक्रियण में समेट देते हैं। Poverty-of-the-stimulus तर्कों और जन्मजात वैचारिक संरचनाओं की जांच करके अध्याय 1 दिखाता है कि जैविक विरासत Fodor के अतिवादी nativism में गिरे बिना तेज़ अमूर्त अधिगम को कैसे सहारा देती है।',
         },
       ],
       concepts: [
@@ -457,6 +545,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Teleosemantics (Three Versions), Biological/Mapping Functions, Historical Etiology & Normativity (Millikan 2017; Neander 2017; Shea 2018/2024)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अगर मेंढक का दिमाग असली मक्खी देखकर भी फायर होता है और वैज्ञानिक के दिखाए नकली काले बिंदु पर भी, तो सिर्फ भौतिक कारण (’जिससे भी फायर हो वही अर्थ है’) से यह नहीं तय हो पाएगा कि वह गलत है या सही — इसे ’Disjunction Problem’ कहते हैं। Teleosemantics इसका हल विकासवादी उद्देश्य से निकालती है: मेंढक की उस अवस्था का प्राकृतिक काम (’Proper Function’) मक्खियों का संकेत देना है क्योंकि इसी ने उसके पूर्वजों को जीवित रखा; इसलिए काले बिंदु पर फायर होना उसकी ’गलती’ (misrepresentation) कहलाएगी!',
+          simpleDeepHi:
+            'यहाँ तीन मुख्य संस्करण हैं: (1) Ruth Millikan की Consumer Biosemantics — अर्थ इस पर निर्भर करता है कि आगे वाला ’उपभोक्ता’ तंत्र (जैसे बीवर की पूँछ की थपथपाहट सुनकर भागने वाला समूह) किस बात के सच होने पर सफल होता है; (2) Karen Neander की Producer Informational Teleosemantics — जो इनपुट साइड की कारण-सूचना और Ch. 8 में analog mapping functions पर ज़ोर देती है; और (3) Nicholas Shea की Varitel Semantics — जो विकासवादी या सीखने के उद्देश्य को स्थिर जानकारी सह-संबंधों के साथ जोड़ती है।',
           layer1_whatIsIt:
             'If **RTM** and **CTM (`Computational Theory of Mind`)** rely on internal symbols, what makes a biological brain state *represent* `"fly"` accurately—and **misrepresent** a black dot as a `"fly"` (**Normativity / Disjunction Problem**)? **Teleosemantics** naturalizes meaning by uniting information with **Historical Etiology (`evolutionary/learning proper functions`)**, branching into **three major versions**: **(1) Consumer Biosemantics (`Ruth Millikan 2017`)**, **(2) Producer / Informational Teleosemantics (`Karen Neander 2017`, adding second-order `Mapping Functions`)**, and **(3) Pluralist Exploitable-Relation `Varitel Semantics` (`Nicholas Shea 2018 / 2024`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -474,6 +566,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Beyond Concepts? Unitrackers, Unicepts, Linguistic Signs & Interface Pointers (Millikan 2017 Chs. 3 & 13; Shea 2024 Ch. 5)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Ruth Millikan (2017) कहती हैं कि पारंपरिक ’concept’ शब्द बेकार की उलझन पैदा करता है। सोचिए आप अपने कुत्ते Fido को कभी झलक से, कभी भौंकने की आवाज़ से और कभी गीले पंजों के निशान से तुरंत पहचान लेते हैं — भले ही आपकी और आपके पड़ोसी की Fido के बारे में धारणाएँ अलग हों। यह पहचान करने वाला जैविक कौशल ’Unitracker’ है, जो जानकारी को एक निजी फोल्डर यानी ’Unicept’ में जमा करता रहता है; और Ch. 13 में भाषा के शब्द भी पीढ़ियों से नकल होकर चलने वाले असली संकेतों की तरह इन्हीं से जुड़ते हैं।',
+          simpleDeepHi:
+            'वहीं Nicholas Shea (2024, Ch. 5) ’Concepts’ को पूरी तरह छोड़ने के बजाय उन्हें वर्किंग मेमोरी के ’Interface Pointers’ के रूप में देखते हैं। ये पॉइंटर्स नीचे के स्वचालित संवेदी और मोटर सिस्टम से जुड़कर ऊपर की सचेत तार्किक सोच को तेज़ी से जानकारी उपलब्ध कराते हैं, जिससे इंसान किसी एक जीवनकाल में ही नए वैज्ञानिक या सामाजिक Concepts सीखकर इस्तेमाल कर सकता है।',
           layer1_whatIsIt:
             'Asking provocatively **“Beyond Concepts?”**, **Ruth Millikan (2017, Chs. 3 & 13)** proposes discarding classical “concepts” (`shared descriptive mental definitions`) in favor of **Unitrackers** (`same-tracking biological skills`) feeding personal **Unicepts** (`data-collecting mental hubs`) plus historical-lineage **Linguistic Signs (`Ch. 13`)**; meanwhile **Nicholas Shea (2024, Ch. 5)** preserves “concepts” specifically as **plug-and-play working-memory interfaces** linking neural subsystems with general thought.',
           layer2_whyItMattersAndAnalogy:
@@ -491,6 +587,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Swampman Thought Experiment & Rationalist Concept Nativism (Neander 2017; Millikan 2017; Laurence & Margolis 2024 Ch. 1)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Donald Davidson का Swampman प्रयोग Teleosemantics की सबसे कड़ी परीक्षा है: मान लीजिए किसी दलदल में पेड़ पर बिजली गिरती है, Karen भाप बन जाती है और ठीक उसी पल संयोग से मरे हुए पत्ते-कीचड़ से Karen के परमाणुओं का एक हूबहू जुड़वाँ ’Swamp-Karen’ बन जाता है। चूँकि इस Swampman का कोई विकासवादी इतिहास या सीखने की वंशावली (Historical Etiology) नहीं है, तो Millikan और Neander को यह कड़वा घूँट पीना (’bite the bullet’) पड़ता है कि पहले पल में Swampman के पास कोई असली अर्थ या विचार नहीं होंगे!',
+          simpleDeepHi:
+            'वे इसका बचाव यह कहकर करते हैं कि मानसिक सामग्री (mental content) पानी या किसी जैविक प्रजाति की तरह एक ऐतिहासिक प्रकार (historical kind) है, न कि केवल तात्कालिक भौतिक बनावट। इसके साथ ही Laurence & Margolis (2024, Ch. 1) ’कोरी स्लेट’ वाले अनुभववाद के खिलाफ Rationalist Concept Nativism को फिर से खड़ा करते हैं ताकि जटिल और अमूर्त मानव विचारों की तेज़ शुरुआत को समझाया जा सके।',
           layer1_whatIsIt:
             'Unit 3 culminates in two profound challenges testing naturalized theories of thought: **(1) Donald Davidson’s Swampman Thought Experiment**—a lightning-forged molecular duplicate possessing zero evolutionary ancestry, testing whether **Historical Etiology** is genuinely necessary for mental representation (**Neander 2017**; **Millikan 2017**)—and **(2) Laurence & Margolis’s (2024, Ch. 1) Rationalist Revival**, overturning premature empiricist obituaries of **innate concepts**.',
           layer2_whyItMattersAndAnalogy:
@@ -595,6 +695,8 @@ const suite: CourseStudySuite = {
         'Examines the **Language of Thought (`LOT / Mentalese`)**, **Productivity & Systematicity**, **Many LoTs**, **Geometric LoT & Parietal Neurobiology**, and **Formal Logic vs. Natural Language** via **Fodor (1989)**, **Mandelbaum et al. (2022)**, **Sablé-Meyer et al. (2022, 2025)**, **Quilty-Dunn, Porot & Mandelbaum (2023)**, and **Kean et al. (2025)**—plus comparative Sanskrit links (**Pāṇini**, **Bhartṛhari**).',
       simpleIntro:
         'Think of a simple sentence: The dog chased the cat. Flip the words—The cat chased the dog—and the meaning flips instantly, because English builds thoughts out of reusable parts arranged by grammar. Half a century ago, Jerry Fodor proposed Mentalese, an internal Language of Thought inside the brain explaining why human thinking is infinitely productive and systematic—a pattern echoing ancient Indian grammarians like Pāṇini and Bhartṛhari! After years when many scientists thought neural networks made Mentalese obsolete, this final unit tracks a stunning comeback: Quilty-Dunn, Porot, and Mandelbaum show that logic, perception, and even animal cognition follow six signature rules of a Language of Thought—and 2025 brain studies prove formal reasoning works independently of spoken language.',
+      simpleIntroHi:
+        'एक आसान सा वाक्य सोचिए: ’कुत्ते ने बिल्ली को दौड़ाया।’ शब्दों को पलट दीजिए — ’बिल्ली ने कुत्ते को दौड़ाया’ — और मतलब तुरंत पलट जाता है, क्योंकि हमारी भाषा व्याकरण से जुड़े हिस्सों से विचार बनाती है। आधी सदी पहले Jerry Fodor ने ’Mentalese’ यानी दिमाग के अंदर चलने वाली एक Language of Thought (LOT) का विचार रखा था — जिसकी झलक प्राचीन भारतीय वैयाकरणों Pāṇini और Bhartṛhari में भी दिखती है! कई सालों तक लोगों ने सोचा कि न्यूरल नेटवर्क्स ने Mentalese को पुराना बना दिया, पर यह आखिरी unit एक शानदार वापसी दिखाती है: Quilty-Dunn, Porot और Mandelbaum दिखाते हैं कि तर्क, दृष्टि और जानवरों की समझ भी LOT के छह साफ लक्षण मानती हैं, और 2025 के ब्रेन-स्कैन साबित करते हैं कि शुद्ध तर्क बोलचाल की भाषा से अलग चलता है।',
       readingGuides: [
         {
           citation: 'Jerry A. Fodor, Why There Still Has to Be a Language of Thought (1989)',
@@ -602,6 +704,10 @@ const suite: CourseStudySuite = {
             'Anyone who can understand John loves Mary automatically understands Mary loves John—your thoughts are systematically linked like Lego bricks, never messy standalone blobs. Fodor argues that plain neural networks lacking grammar-like structure fail to explain this systematicity, insisting real minds must compute over sentence-like mental symbols.',
           deepInsight:
             'Fodor targets classical connectionism with the systematicity and productivity argument: cognitive capacities come in structurally related clusters because thought consists of combinatorial syntactic representations processed by structure-sensitive formal operations. Unless neural networks merely implement a classical symbolic Language of Thought (LOT), they cannot explain why syntactic structure tracks semantic composition.',
+          simpleTakeawayHi:
+            'जो कोई भी ’John loves Mary’ समझ सकता है, वह अपने आप ’Mary loves John’ भी समझ जाता है — आपके विचार लेगो ईंटों की तरह व्यवस्थित रूप से जुड़े होते हैं, न कि अलग-अलग बिखरे धब्बों की तरह। Fodor तर्क देते हैं कि बिना व्याकरण जैसी संरचना वाले साधारण न्यूरल नेटवर्क्स इस Systematicity को नहीं समझा सकते, इसलिए असली दिमागों को वाक्य जैसे मानसिक प्रतीकों पर गणना करनी ही पड़ती है।',
+          deepInsightHi:
+            'Fodor शास्त्रीय connectionism पर systematicity और productivity के तर्क से हमला करते हैं: संज्ञानात्मक क्षमताएँ संरचनात्मक समूहों में इसलिए आती हैं क्योंकि विचार संयोजनात्मक वाक्य-विन्यास वाले प्रतिनिधित्वों (combinatorial syntactic representations) से बनते हैं जिन पर संरचना-संवेदनशील औपचारिक नियम चलते हैं। जब तक न्यूरल नेटवर्क केवल एक शास्त्रीय प्रतीकात्मक LOT को लागू (implement) नहीं करते, वे वाक्य रचना और अर्थ के मेल को नहीं समझा सकते।',
         },
         {
           citation: 'Eric Mandelbaum et al., Problems and Mysteries of the Many Languages of Thought (2022)',
@@ -609,6 +715,10 @@ const suite: CourseStudySuite = {
             'Suppose the brain does use an internal Language of Thought—does it run just one universal Mentalese, or several distinct dialects for sight, movement, memory, and reasoning? This collaborative manifesto lays out open puzzles about how different mental languages translate across each other inside one busy mind.',
           deepInsight:
             'Mandelbaum and coauthors transition from defending a monolithic LOT to investigating plural architectural formats—many Languages of Thought across perceptual, motor, and conceptual domains. They catalog key theoretical mysteries: how distinct format-specific codes interface, what minimal syntax counts as language-like, and how probabilistic inference interacts with discrete symbolic structure.',
+          simpleTakeawayHi:
+            'मान लीजिए दिमाग सचमुच एक आंतरिक Language of Thought चलाता है — तो क्या वह सिर्फ एक ही सार्वभौमिक Mentalese चलाता है, या देखने, चलने, याद रखने और तर्क करने के लिए अलग-अलग मानसिक बोलियाँ हैं? यह साझा घोषणापत्र उन खुले रहस्यों की सूची बनाता है कि कैसे एक व्यस्त मन के भीतर अलग-अलग मानसिक भाषाएँ आपस में अनुवाद करती हैं।',
+          deepInsightHi:
+            'Mandelbaum और उनके सह-लेखक एक एकल LOT के बचाव से आगे बढ़कर संवेदी, मोटर और वैचारिक क्षेत्रों में ’कई Languages of Thought’ के बहुलवादी ढाँचों की जांच करते हैं। वे मुख्य सैद्धांतिक गुत्थियाँ सामने रखते हैं: अलग-अलग प्रारूप-विशिष्ट कोड कैसे जुड़ते हैं, न्यूनतम भाषा-सदृश व्याकरण क्या है, और संभाव्य अनुमान (probabilistic inference) अलग प्रतीकात्मक संरचना से कैसे संवाद करता है।',
         },
         {
           citation: 'Mathias Sablé-Meyer, Kevin Ellis, Joshua Tenenbaum & Stanislas Dehaene (2022)',
@@ -616,6 +726,10 @@ const suite: CourseStudySuite = {
             'Give a person or a baboon simple geometric shapes—squares, triangles, irregular scribbles—and see how fast they spot the odd one out. Humans excel effortlessly at regular shapes like squares and parallel lines, because our brains naturally compress regular shapes into tiny, structured mental recipes—a visual Language of Thought.',
           deepInsight:
             'Sablé-Meyer et al. model human geometric perception via program synthesis in a compact formal Language of Thought containing geometric primitives, repetition, and symmetry operations. While pure convolutional neural networks match baboon sensitivity to low-level visual features, only a symbolic LOT program model accurately predicts human sensitivity to geometric regularity.',
+          simpleTakeawayHi:
+            'किसी इंसान या बबून (लंगूर) को चौकोर, त्रिभुज या टेढ़ी-मेढ़ी आकृतियाँ दीजिए और देखिए कि वे अलग आकृति को कितनी जल्दी पकड़ते हैं। इंसान चौकोर और समानांतर रेखाओं जैसे नियमित आकारों को बड़ी आसानी से पकड़ लेते हैं, क्योंकि हमारा दिमाग उन्हें छोटे, व्यवस्थित मानसिक कोड (’visual Language of Thought’) में संकुचित कर लेता है।',
+          deepInsightHi:
+            'Sablé-Meyer और उनके साथी मानवीय ज्यामितीय समझ को एक औपचारिक Language of Thought में program synthesis के रूप में मॉडल करते हैं जिसमें ज्यामितीय मूल तत्व, दोहराव और समरूपता के नियम होते हैं। जहाँ साधारण convolutional neural networks कम-स्तरीय दृश्य गुणों पर बबूनों से मेल खाते हैं, वहीं केवल एक प्रतीकात्मक LOT प्रोग्राम मॉडल ही ज्यामितीय नियमितता के प्रति मानवीय संवेदनशीलता की सटीक भविष्यवाणी कर पाता है।',
         },
         {
           citation: 'Jake Quilty-Dunn, Nicolas Porot & Eric Mandelbaum, The Best Game in Town (2023)',
@@ -623,6 +737,10 @@ const suite: CourseStudySuite = {
             'Years after critics wrote off Fodor’s Language of Thought as old-fashioned AI, this landmark paper declares it is roaring back across cognitive science. Whether looking at babies tracking hidden toys, adults splitting visual scenes into objects, or rats navigating mazes, six clear traits keep pointing straight toward structured mental sentences.',
           deepInsight:
             'Quilty-Dunn, Porot, and Mandelbaum synthesize empirical evidence across vision, infant cognition, social reasoning, and animal navigation around six diagnostic signatures of LOT: discrete constituents, predicate-argument structure, role-filler independence, abstract conceptual content, logical operators, and inferential promiscuity—demonstrating that modern cognitive neuroscience implicitly relies on LOT-like architectures.',
+          simpleTakeawayHi:
+            'आलोचकों द्वारा Fodor के Language of Thought को पुराना AI कहकर खारिज करने के सालों बाद, यह महत्वपूर्ण शोधपत्र ऐलान करता है कि वह cognitive science में ज़ोरदार वापसी कर रहा है। चाहे छिपे खिलौने खोजते शिशु हों, दृश्य को वस्तुओं में बाँटते वयस्क हों या भूलभुलैया पार करते चूहे — छह स्पष्ट लक्षण लगातार संरचित मानसिक वाक्यों की तरफ इशारा करते हैं।',
+          deepInsightHi:
+            'Quilty-Dunn, Porot और Mandelbaum दृष्टि, शिशु संज्ञान, सामाजिक तर्क और पशु नेविगेशन के अनुभवजन्य प्रमाणों को LOT के छह पहचान चिह्नों में समेटते हैं: discrete constituents, predicate-argument structure, role-filler independence, abstract conceptual content, logical operators और inferential promiscuity — यह दिखाते हुए कि आधुनिक संज्ञानात्मक तंत्रिका विज्ञान अनजाने में ही LOT जैसी संरचनाओं पर निर्भर है।',
         },
         {
           citation: 'Mathias Sablé-Meyer et al., A Geometric Shape Regularity Effect in the Human Brain (2025)',
@@ -630,6 +748,10 @@ const suite: CourseStudySuite = {
             'Building directly on their earlier puzzle about squares versus messy scribbles, this brain-imaging study peeks inside the human cortex while people look at shapes. Specific visual regions respond strongly to how simply a shape can be described in mental code—confirming structured geometric rules live inside neural circuits.',
           deepInsight:
             'Using fMRI and MEG, Sablé-Meyer et al. localize neural correlates of formal symbolic complexity during passive shape perception. Ventral visual and parietal networks track minimum description length under a geometric Language of Thought rather than mere pixel or CNN variance, grounding abstract syntactic primitives in concrete neurobiology.',
+          simpleTakeawayHi:
+            'चौकोर बनाम टेढ़ी-मेढ़ी आकृतियों की अपनी पिछली पहेली को आगे बढ़ाते हुए, यह ब्रेन-इमेजिंग अध्ययन तब मानव कॉर्टेक्स के भीतर झाँकता है जब लोग आकार देख रहे होते हैं। मस्तिष्क के खास दृश्य क्षेत्र इस बात पर तेज़ी से प्रतिक्रिया देते हैं कि किसी आकार को मानसिक कोड में कितनी सरलता से लिखा जा सकता है — जो साबित करता है कि संरचित ज्यामितीय नियम तंत्रिका सर्किट में जीवित हैं।',
+          deepInsightHi:
+            'fMRI और MEG का उपयोग करते हुए Sablé-Meyer और उनके साथी निष्क्रिय आकार-दर्शन के दौरान औपचारिक प्रतीकात्मक जटिलता के तंत्रिका सह-संबंधों (neural correlates) का पता लगाते हैं। Ventral visual और parietal नेटवर्क केवल पिक्सेल या CNN बदलाव के बजाय एक ज्यामितीय Language of Thought के तहत minimum description length को ट्रैक करते हैं, जिससे अमूर्त वाक्य-मूल तत्व ठोस न्यूरोबायोलॉजी में सिद्ध होते हैं।',
         },
         {
           citation: 'Hope Kean et al., The Language of Thought Is Not Language (2025)',
@@ -637,6 +759,10 @@ const suite: CourseStudySuite = {
             'If we have an internal Language of Thought, is it simply silent English or Hindi running in our heads? Kean and colleagues test people solving pure logical puzzles (like if-then arguments) inside MRI scanners and show that the brain’s spoken-language areas stay quiet while a separate reasoning network lights up.',
           deepInsight:
             'Kean et al. dissociate natural-language syntax from non-linguistic formal logical computation using neuroimaging of deductive reasoning. Finding robust activation in the domain-general multiple-demand network alongside minimal engagement of core left-hemisphere language areas, their work demonstrates that a compositional Language of Thought operates independently of natural language.',
+          simpleTakeawayHi:
+            'अगर हमारे पास एक आंतरिक Language of Thought है, तो क्या वह बस हमारे सिर के अंदर चलने वाली चुपचाप अंग्रेजी या हिंदी है? Kean और उनके साथी MRI स्कैनर में लोगों से शुद्ध तार्किक पहेलियाँ (जैसे if-then तर्क) हल करवाकर दिखाते हैं कि दिमाग के बोलचाल वाले हिस्से शांत रहते हैं जबकि एक अलग तर्क नेटवर्क जगमगा उठता है।',
+          deepInsightHi:
+            'Kean और उनके साथी निगमनात्मक तर्क (deductive reasoning) की न्यूरोइमेजिंग से प्राकृतिक भाषा के व्याकरण को गैर-भाषाई औपचारिक तार्किक गणना से अलग करते हैं। बाएँ गोलार्ध के मुख्य भाषा क्षेत्रों की बेहद कम भागीदारी के साथ domain-general multiple-demand network में मज़बूत सक्रियता पाकर उनका शोध साबित करता है कि एक संयोजनात्मक Language of Thought बोलचाल की भाषा से स्वतंत्र काम करता है।',
         },
       ],
       concepts: [
@@ -644,6 +770,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Classical LOT: Productivity, Systematicity & Formal Computation (Fodor 1989) + Comparative Indian Parallels (Pāṇini; Bhartṛhari)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Jerry Fodor (1989) एक बेहद सीधा सवाल पूछते हैं: क्या आप कभी ऐसे किसी इंसान से मिले हैं जो ’John loves Mary’ तो समझ ले, पर ’Mary loves John’ बिल्कुल न समझ पाए? कभी नहीं! इसी Systematicity और अनगिनत नए वाक्य सोचने की ताकत (Productivity — जैसे ’सीता सोचती है कि अर्जुन जानता है कि प्रिया...’) से Fodor साबित करते हैं कि दिमाग में ’Mentalese’ नाम की एक प्रतीकात्मक संरचना होती है। भारतीय परंपरा में Pāṇini के सीमित नियमों से अनंत शब्द बनाना इसी जनरेटिव सिस्टम से मेल खाता है, जबकि Bhartṛhari का Sphoṭa अखंड अर्थ-बोध के साथ इसका सुंदर तुलनात्मक पहलू रखता है।',
+          simpleDeepHi:
+            'Fodor कहते हैं कि अगर साधारण न्यूरल नेटवर्क (Connectionism) इस Systematicity को समझाते भी हैं, तो वह सिर्फ इसलिए कि वे अंदर ही अंदर एक क्लासिकल Language of Thought को ’implement’ (लागू) कर रहे होते हैं — न कि कोई बिल्कुल नया विकल्प दे रहे होते हैं। बिना हिस्से वाले (constituent structure) और बिना Logical Form वाले सिस्टम विचारों की रचनात्मकता नहीं चला सकते।',
           layer1_whatIsIt:
             'In *"Why There Still Has to be a Language of Thought"* (`1989`), **Jerry Fodor** proves that explaining cognitive **Productivity** (`generating unbounded novel thoughts`) and **Systematicity** (`intrinsic mastery linking `aRb` with `bRa``) demands a **combinatorial syntactic architecture (`Mentalese`)** whose formal rules operate over **constituent structure**—a computational insight resonating instructively with **Pāṇini’s generative `Aṣṭādhyāyī`** while contrasting subtly with **Bhartṛhari’s `Vākyapadīya` (`Sphoṭa`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -661,6 +791,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'The Reemergence of LOT: Six Diagnostic Properties & Many Languages of Thought (Quilty-Dunn, Porot & Mandelbaum 2023; Mandelbaum et al. 2022)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '1975 के Fodor ने अक्सर एक ही विशाल केंद्रीय ’Mentalese’ CPU की कल्पना की थी, लेकिन आधुनिक शोध (Mandelbaum et al. 2022) मानता है कि दिमाग में देखने, चलने और तर्क करने के लिए अलग-अलग बोलियाँ यानी ’Many Languages of Thought’ हो सकती हैं। Quilty-Dunn, Porot & Mandelbaum (2023) ने सबूत इकट्ठे करके किसी भी LOT के छह पक्के लक्षण बताए हैं: अलग-अलग हिस्से (Discrete Constituents), कर्ता-क्रिया जैसी बनावट (Predicate-Argument), भूमिका बदलने की आज़ादी (Role-Filler Independence), तार्किक ऑपरेटर (AND/OR/NOT), मुक्त अनुमान (Inferential Promiscuity) और अमूर्त अर्थ (Abstract Content)।',
+          simpleDeepHi:
+            'ये छह लक्षण शिशुओं के खेल, दृश्य वस्तुओं को अलग करने, सामाजिक रिश्तों की समझ और जानवरों के रास्ता खोजने तक में मिलते हैं। इससे यह साफ होता है कि लैब के वास्तविक डेटा को समझने के लिए संज्ञानात्मक विज्ञान को अब भी छोटे-छोटे, नियमों से जुड़ने वाले मानसिक प्रतीकों की सख्त ज़रूरत है।',
           layer1_whatIsIt:
             'In *"The Best Game in Town"* (`2023, BBS`), **Quilty-Dunn, Porot, and Mandelbaum** synthesize cross-disciplinary empirical breakthroughs showing **LOT (`characterized by six core structural hallmarks`)** remains cognitive science’s indispensable framework—while **Mandelbaum et al. (2022, *Cognitive Science*)** update Fodor’s single universal Mentalese into a pluralistic vision: **Many Languages of Thought** across specialized cognitive domains.',
           layer2_whyItMattersAndAnalogy:
@@ -678,6 +812,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Neurobiology of LOT, Geometric Shape Regularity & Non-Linguistic Formal Logic (Sablé-Meyer et al. 2022, 2025; Kean et al. 2025)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Sablé-Meyer और साथियों (2022, 2025) ने पूछा कि कोई छोटा बच्चा टेढ़े-मेढ़े चतुर्भुज के बीच एक झुके हुए ’चौकोर’ या ’आयत’ को झट से क्यों पहचान लेता है, जबकि प्रशिक्षित बबून या बड़े AI (CNN) दोनों में बराबर अटकते हैं? जवाब है: इंसानी दिमाग आकारों को ’Logo-जैसे प्रोग्रामिंग कोड’ में कम से कम लंबाई (Minimum Description Length / MDL) में लिखता है — जो Intraparietal Sulcus नाम के प्रतीकात्मक हिस्से को सक्रिय करता है।',
+          simpleDeepHi:
+            'इसके साथ Hope Kean और साथियों (2025) ने बड़ा भ्रम तोड़ा कि ’शायद Mentalese हमारे मन की बोलचाल की हिंदी/अंग्रेजी ही है।’ उन्होंने दिखाया कि गंभीर aphasia (बोलचाल की भाषा खो चुके मरीज़) वाले लोग भी जटिल औपचारिक तर्क कर लेते हैं, और fMRI में तर्क करते समय भाषा नेटवर्क नहीं बल्कि ’multiple-demand’ तर्क नेटवर्क चलता है — यानी LOT असली बोलचाल की भाषा नहीं, बल्कि उससे अलग एक शुद्ध वैचारिक भाषा है!',
           layer1_whatIsIt:
             'Delivering Unit 4’s decisive neurobiological evidence for LOT, **Sablé-Meyer et al. (2022; 2025 MS)** show humans represent geometric shapes via a **recursive Logo-like mental programming language** driven by **Minimum Description Length (`MDL`)** and localized in **intraparietal/inferior temporal symbolic cortex**, while **Kean et al. (2025 MS)** prove via **fMRI and severe aphasia** that **formal logical reasoning** operates completely independently of the **natural-language network** (`LOT ≠ Natural Language`).',
           layer2_whyItMattersAndAnalogy:

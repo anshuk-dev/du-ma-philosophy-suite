@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Knowing a philosophical theory yourself and helping a room full of diverse students actually grasp it are two very different crafts. Teaching Methodologies in Philosophy turns you from a passive student into a thoughtful educator who blends clear ideas with practical classroom skill. First, you clarify what makes genuine teaching different from propaganda, indoctrination, or mechanical drill, while exploring holistic goals from India’s NEP 2020 alongside inclusive classroom design. Next, you roll up your sleeves with hands-on teaching tools: Socratic questioning, thought experiments, literature-driven moral imagination, clear lesson plans, fair rubrics, and short practice lessons.',
+    simpleOverviewHi:
+      'किसी दार्शनिक सिद्धांत को खुद समझ लेना और अलग-अलग पृष्ठभूमि के विद्यार्थियों से भरे कमरे को उसे सच में समझा पाना—ये दोनों बिल्कुल अलग हुनर हैं। Teaching Methodologies in Philosophy आपको एक चुपचाप सुनने वाले छात्र से एक ऐसे विचारशील शिक्षक में बदलती है जो साफ विचारों को कक्षा के व्यावहारिक कौशल से जोड़ता है। पहले आप यह स्पष्ट करते हैं कि सच्चा शिक्षण प्रचार, अंधे विश्वास थोपने (indoctrination) या मशीनी रटने से अलग कैसे है, और भारत की NEP 2020 के समग्र लक्ष्यों व समावेशी कक्षा की बनावट को समझते हैं। इसके बाद आप कमर कसकर व्यावहारिक औजार अपनाते हैं: Socratic questioning, thought experiments, नैतिक कल्पना जगाने वाला साहित्य, सटीक lesson plans, निष्पक्ष rubrics और छोटे अभ्यास पाठ (micro-teaching)।',
     whatIsIt:
       '**Teaching Methodologies in Philosophy (`DU SBC 11`, NEP 2025–26, 2 Credits)** bridges **philosophical foundations of education** (`R. S. Peters 2010`, `A. N. Whitehead 1929`, `John Dewey 1904`, `Paulo Freire 1970`, `bell hooks 1994`, `S. K. Miller 2024`) with the **practical craft of university and school philosophy teaching**. Rather than treating pedagogy as mechanical classroom tricks, SBC 11 trains postgraduate learners to distinguish genuine philosophical education from propaganda, indoctrination, and rote training, build inclusive Universal Design for Learning (`UDL`) classrooms, facilitate Socratic and literary-imaginative inquiry, design aligned rubrics and assessments, and curate a reflective teaching portfolio.',
     whyItMatters:
@@ -62,12 +64,18 @@ const suite: CourseStudySuite = {
         'Examines what makes philosophy teaching an intellectual, dialogical, and ethical activity (`R. S. Peters 2010`), holistic and Indian Knowledge Systems (`IKS`) aims of education under NEP 2020 (`Whitehead 1929`), student anxieties toward dense abstraction, inclusive pedagogy (`Freire 1970`, `bell hooks 1994`, `UDL`, stereotype threat, disability accommodations), expository vs. dialogical scaffolding (`teaching arguments vs. views`), and ethical integration of digital platforms, OERs, and AI tools.',
       simpleIntro:
         'Think back to the best teacher you ever had—and the worst. One probably sparked your curiosity and respected your questions; the other may have forced you to memorize lines without understanding why they mattered. This unit digs into the philosophy behind good teaching. You separate true education—which builds independent judgment—from propaganda or rote training. You also explore how inclusive classrooms welcome every learner regardless of background, how to guide beginners through tricky primary texts, and how to weave Indian Knowledge Systems and digital tools thoughtfully into modern lessons.',
+      simpleIntroHi:
+        'अपने अब तक के सबसे अच्छे शिक्षक और सबसे खराब शिक्षक को याद कीजिए। एक ने शायद आपकी जिज्ञासा जगाई और आपके सवालों का सम्मान किया होगा; तो दूसरे ने बिना मतलब समझाए सिर्फ लाइनें रटने पर मजबूर किया होगा। यह unit अच्छे शिक्षण के पीछे के दर्शन की गहराई में जाती है। आप सच्ची शिक्षा—जो स्वतंत्र निर्णय लेने की क्षमता बनाती है—को प्रचार या कोरे प्रशिक्षण से अलग करते हैं। आप यह भी सीखते हैं कि कैसे समावेशी कक्षाएं हर पृष्ठभूमि के छात्र का स्वागत करती हैं, नए छात्रों को कठिन मूल ग्रंथों से कैसे जोड़ा जाए, और आधुनिक पाठों में Indian Knowledge Systems तथा digital साधनों को समझदारी से कैसे पिरोया जाए।',
       readingGuides: [],
       concepts: [
         {
           id: 'u1_c1',
           name: 'What Is Teaching? Demarcating Teaching from Propaganda, Indoctrination, and Training (R. S. Peters 2010)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'R. S. Peters की किताब The Concept of Education (2010) में शिक्षण (teaching) सिर्फ जानकारी उड़ेलना या आदत डलवाना नहीं है, बल्कि यह विद्यार्थियों को तर्क और स्वतंत्र सोच से जोड़ने वाली एक सचेत गतिविधि है। चार लोगों के बीच फर्क देखिए: एक शतरंज कोच जो बिना कारण बताए चालें रटवाता है (Training), एक प्रचारक जो गुस्सा भड़काने के लिए तथ्यों को तोड़-मरोड़ता है (Propaganda), एक कट्टर गुरु जो सवाल पूछने पर पाबंदी लगाता है (Indoctrination), और एक दर्शन शिक्षक जो पूछता है "इस बात को गलत साबित करने वाला उदाहरण क्या हो सकता है?" (Teaching)।',
+          simpleDeepHi:
+            'Unit 1 में Peters (2010) का यह चार-तरफा विभाजन बेहद साफ है: असली Teaching में छात्र की जागरूक सहमति (wittingness and voluntariness) होती है और सारे तर्क खुले तौर पर जांच के लिए उपलब्ध रहते हैं। इसके विपरीत Propaganda भावनाओं से खिलवाड़ करता है, Indoctrination बिना सवाल के अंधविश्वास थोपता है, और Training बिना गहरी समझ पैदा किए सिर्फ किसी कौशल को दोहराने तक सीमित रहती है।',
           layer1_whatIsIt:
             'In **R. S. Peters’s** *The Concept of Education* (`2010`, selected chapters), **teaching** is never mere information transfer or behavioral conditioning: it is a purposefully structured **intellectual, dialogical, and ethical activity** aimed at initiating learners into rational standards, conceptual understanding, and independent judgment. Philosophy teaching specifically cultivates **autonomy, critical reflection, and open inquiry**—standing sharply apart from **propaganda**, **indoctrination**, and **training**.',
           layer2_whyItMattersAndAnalogy:
@@ -85,6 +93,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Aims of Education: NEP 2020 Holistic Inquiry, Whitehead’s “Inert Ideas” & Indian Knowledge Systems (IKS)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'आखिर दर्शन की कक्षाओं का असली मकसद क्या है? A. N. Whitehead (1929) ने एक शानदार चेतावनी दी थी कि "inert ideas" (बेजान विचार) किसी अंधेरे तहखाने में बंद डिब्बाबंद राशन की तरह होते हैं—परीक्षा तक ढोने में भारी, असली भूख में बेकार, और पास होते ही फेंक दिए जाने वाले। जब दर्शन को सिर्फ तारीखों और रटे-रटाए नामों की सूची बनाकर पढ़ाया जाता है तो वह मर जाता है; इसके बजाय NEP 2020 और भारतीय ज्ञान परंपरा (IKS) मिलकर जिंदा, बहु-विषयक और नैतिक सोच को बढ़ावा देते हैं।',
+          simpleDeepHi:
+            'Whitehead का सिद्धांत साफ कहता है कि शिक्षा का अर्थ ज्ञान का उपयोग करने की कला सीखना है—विचारों को नए संदर्भों में परखना और जोड़ना जरूरी है। NEP 2020 के समग्र विकास, आलोचनात्मक तर्क और संवाद के लक्ष्यों को IKS की प्राचीन विधियों—जैसे वाद (vāda, सत्य की खोज के लिए बहस) और श्रवण–मनन–निदिध्यासन (सुनना, तर्क से सोचना और गहराई से आत्मसात करना)—से जोड़कर कक्षा को जीवित चिंतन का केंद्र बनाया जाता है।',
           layer1_whatIsIt:
             'What are philosophy classrooms *for*? Synthesizing **A. N. Whitehead’s (1929)** *The Aims of Education and Other Essays* with **NEP 2020** priorities, genuine education cultivates **holistic development, multidisciplinary thinking, critical and ethical reasoning, foundational clarity and communication, and dialogue**—actively drawing on **Indian Knowledge Systems (`IKS`)** while waging war against what Whitehead famously condemned as **“inert ideas”**.',
           layer2_whyItMattersAndAnalogy:
@@ -102,6 +114,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Inclusive Philosophy Classrooms: Freire, bell hooks, Stereotype Threat & Universal Design for Learning (UDL)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'दर्शन की कक्षाएं अक्सर नए छात्रों, पहली पीढ़ी के शिक्षार्थियों और वंचित समुदायों को डरा देती हैं—कठिन शब्दावली, अस्पष्ट बातें, अनदेखे पूर्वाग्रह और खुद को कमतर समझने के डर (stereotype threat) की वजह से। सोचिए किसी "लोकतांत्रिक" दावत की, जहां मेजबान सिर्फ पुरानी लैटिन बोलता हो, कुर्सियां एक ही कद के लोगों के लिए बनी हों और किसी नाम का गलत उच्चारण करने पर हंसी उड़ाई जाए। ऐसे में छात्रों की चुप्पी को उनकी कमजोरी मान लेना गलत है; इसलिए Unit 1 समावेशी शिक्षा के मजबूत उपाय अपनाती है।',
+          simpleDeepHi:
+            'यहां चार प्रमुख सिद्धांत जुड़ते हैं: Paulo Freire (1970) के banking model (छात्र को खाली बर्तन समझना) को नकारना; bell hooks (1994) की Engaged Pedagogy अपनाना जहां सबकी आवाज और अनुभव सुरक्षित रहें; परीक्षा या कक्षा में stereotype threat को पहचानकर भरोसा देना; और Universal Design for Learning (UDL) के तहत जुड़ने (Engagement), समझाने (Representation) और जवाब देने (Expression) के एक से ज्यादा आसान रास्ते पहले से तैयार रखना।',
           layer1_whatIsIt:
             'Philosophy classrooms often intimidate beginners—especially non-majors, first-generation learners, and underrepresented groups—through **extreme abstraction, unfamiliar vocabulary, dense texts, implicit bias, stereotype threat, and unexamined power dynamics**. **Unit 1** answers these barriers by uniting **Paulo Freire’s (1970)** critique of the **banking model**, **bell hooks’s (1994)** **engaged pedagogy**, disability accommodations, and **Universal Design for Learning (`UDL`)**.',
           layer2_whyItMattersAndAnalogy:
@@ -119,6 +135,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c4',
           name: 'Expository vs. Dialogical Modes, Primary-Text Scaffolding & Ethical AI / OER Integration',
           tier: 'Expert',
+          simpleBasicsHi:
+            'अच्छा दर्शन शिक्षण दो तरीकों के बीच सही संतुलन बनाता है: Expository Mode (जहां शिक्षक संदर्भ, परिभाषाएं और रूपरेखा साफ-साफ समझाते हैं) और Dialogical Mode (जहां सवाल-जवाब और काउंटर-उदाहरणों से मिलकर समस्या सुलझाई जाती है)। मान लीजिए कोई पहाड़ी गाइड नए यात्रियों को Spinoza या Śaṅkara का 17वीं सदी का जटिल नक्शा थमाकर या तो दो घंटे सिर्फ अपनी चढ़ाई का भाषण दे, या फिर उन्हें बिना बताए अंधेरे में छोड़ दे—दोनों रास्ते बेकार हैं। गाइड को थोड़ा रास्ता समझाकर फिर साथ चलने की जरूरत होती है।',
+          simpleDeepHi:
+            'इसमें तीन व्यावहारिक नियम काम करते हैं: पहला, सिर्फ "Descartes ने क्या माना" जैसी राय रटवाने के बजाय उनके तर्कों (arguments) को निकालना सिखाना; दूसरा, कठिन मूल ग्रंथों (primary texts) को आसान सीढ़ियों (scaffolding) के साथ पढ़ाना; और तीसरा, Open Educational Resources (OERs) और AI का समझदारी से इस्तेमाल (जैसे concept maps या आसान सारांश बनाना) करते हुए छात्र की स्वतंत्र सोच, शैक्षणिक ईमानदारी और डेटा गोपनीयता की सख्त रक्षा करना।',
           layer1_whatIsIt:
             'Effective philosophy teaching orchestrates a disciplined interplay between **Expository Mode** (`clear structured presentation of historical context, definitions, and roadmap`) and **Dialogical Mode** (`interactive questioning, shared problem-solving, and counterexample testing`), anchored by **teaching arguments rather than mere views**, **reading primary texts in order to teach**, and ethically harnessing **Open Educational Resources (`OERs`), multimedia, and AI tools**.',
           layer2_whyItMattersAndAnalogy:
@@ -219,6 +239,8 @@ const suite: CourseStudySuite = {
         'Equips aspiring philosophy educators with active inquiry methods (`Socratic Method, pictorial argument representation, concept mapping, case studies & thought experiments including Indian examples, Miller 2024 on literature & moral imagination, role-playing, Think-Pair-Share, peer teaching, gamification`), structured lesson planning and classroom management (`handling dominant/silent voices, conflict, time`), constructive alignment of formative vs. summative assessments and rubrics, micro-teaching, and reflective teaching portfolios anchored in `John Dewey (1904)`.',
       simpleIntro:
         'Great philosophy classes do not happen by accident; they are carefully designed before the teacher walks into the room. In this practical unit, you learn how to turn abstract ideas into engaging activities—like thought experiments, concept maps, and stories that stretch students’ moral empathy. Following John Dewey and modern pedagogy, you connect educational theory directly to real lesson plans, fair grading rubrics, and constructive feedback. Finally, you test your own voice through micro-teaching and build a reflective portfolio showing what worked and how to grow.',
+      simpleIntroHi:
+        'शानदार दर्शन कक्षाएं संयोग से नहीं हो जातीं; वे शिक्षक के कमरे में कदम रखने से पहले ही सावधानी से तैयार की जाती हैं। इस व्यावहारिक unit में आप अमूर्त विचारों को दिलचस्प गतिविधियों—जैसे thought experiments, concept maps और ऐसी कहानियों जो छात्रों की नैतिक संवेदनशीलता बढ़ाती हैं—में बदलना सीखते हैं। John Dewey और आधुनिक शिक्षाशास्त्र के रास्ते पर चलते हुए आप सिद्धांत को सीधे lesson plans, निष्पक्ष grading rubrics और मददगार feedback से जोड़ते हैं। अंत में आप micro-teaching के जरिए अपनी शिक्षक वाली आवाज को आजमाते हैं और एक reflective portfolio बनाते हैं जो दिखाता है कि क्या कारगर रहा और आगे कैसे बेहतर बनना है।',
       readingGuides: [
         {
           citation: 'R. S. Peters (2010), The Concept of Education (Selected Chapters)',
@@ -226,6 +248,10 @@ const suite: CourseStudySuite = {
             'Peters clarifies that teaching is not just stuffing facts into heads or training tricks like teaching a dog to sit. Real education passes on things of lasting value in a way that respects the student’s growing ability to think for themselves and understand why an idea matters.',
           deepInsight:
             'Peters’s conceptual analysis establishes three normative criteria for education: transmission of worthwhile content, cognitive perspective (understanding principles rather than isolated skills), and wittingness/voluntariness—demarcating genuine teaching from indoctrination, conditioning, and instrumental training.',
+          simpleTakeawayHi:
+            'Peters स्पष्ट करते हैं कि शिक्षण का मतलब दिमाग में तथ्य ठूंसना या कुत्ते को बैठना सिखाने जैसी आदतें डालना नहीं है। असली शिक्षा स्थायी महत्व की चीजों को इस तरह आगे बढ़ाती है जिससे विद्यार्थी की खुद सोचने की क्षमता का सम्मान हो और वह समझ सके कि कोई विचार क्यों मायने रखता है।',
+          deepInsightHi:
+            'Peters का वैचारिक विश्लेषण शिक्षा के तीन नैतिक मानदंड तय करता है: मूल्यवान सामग्री का हस्तांतरण, सैद्धांतिक समझ (केवल अलग-थलग कौशल के बजाय सिद्धांतों का बोध), और जागरूक स्वैच्छिक भागीदारी—जो सच्चे शिक्षण को indoctrination, conditioning और यंत्रवत प्रशिक्षण से अलग करता है।',
         },
         {
           citation: 'John Dewey (1904), The Relation of Theory to Practice in Education',
@@ -233,6 +259,10 @@ const suite: CourseStudySuite = {
             'Should new teachers spend all their time copying classroom tricks, or studying how human minds learn? Dewey argues both extremes fail: copying tricks produces narrow habits, while pure theory stays disconnected unless tested in practice. Good teachers learn to watch how students actually think in real classrooms.',
           deepInsight:
             'Dewey distinguishes the apprenticeship model (imitation of routine technique) from the laboratory model of teacher preparation. Practical fieldwork should cultivate intellectual habits of diagnostic observation—interpreting student inquiry through educational theory rather than chasing short-term classroom control.',
+          simpleTakeawayHi:
+            'क्या नए शिक्षकों को अपना सारा समय कक्षा की चालाकियां नकल करने में लगाना चाहिए, या यह समझने में कि इंसान का मन कैसे सीखता है? Dewey तर्क देते हैं कि दोनों अतियां नाकाम होती हैं: सिर्फ नकल करने से संकीर्ण आदतें बनती हैं, जबकि व्यावहारिक परीक्षण के बिना कोरा सिद्धांत कटा रहता है। अच्छे शिक्षक यह देखना सीखते हैं कि असली कक्षा में छात्र वास्तव में कैसे सोचते हैं।',
+          deepInsightHi:
+            'Dewey शिक्षक प्रशिक्षण के apprenticeship मॉडल (रोजमर्रा की तकनीकों की नकल) और laboratory मॉडल के बीच स्पष्ट अंतर करते हैं। व्यावहारिक अभ्यास को चाहिए कि वह तुरंत कक्षा नियंत्रण पाने की जल्दबाजी के बजाय, शिक्षा के सिद्धांतों के जरिए छात्रों की सोच को गहराई से परखने की वैज्ञानिक आदत डाले।',
         },
         {
           citation: 'A. N. Whitehead (1929), The Aims of Education and Other Essays',
@@ -240,6 +270,10 @@ const suite: CourseStudySuite = {
             'Whitehead coins a memorable warning against inert ideas—facts memorized for a test that sit dead in the mind without ever connecting to real life. Teaching a few core ideas deeply and letting students play with them beats rushing through a bloated list of disconnected facts.',
           deepInsight:
             'Whitehead’s process philosophy of education frames learning as a rhythmic cycle—romance (wonder), precision (disciplined grammar/analysis), and generalization (creative application)—protesting curricula stuffed with fragmented, utilitarian-deadened propositions.',
+          simpleTakeawayHi:
+            'Whitehead "inert ideas" के खिलाफ एक यादगार चेतावनी देते हैं—ऐसे तथ्य जिन्हें परीक्षा के लिए रटा जाता है और जो असली जिंदगी से जुड़े बिना दिमाग में मरे पड़े रहते हैं। ढेर सारे बिखरे हुए तथ्यों पर तेजी से दौड़ने के बजाय, कुछ मुख्य विचारों को गहराई से पढ़ाना और छात्रों को उनके साथ प्रयोग करने देना कहीं बेहतर है।',
+          deepInsightHi:
+            'Whitehead का शिक्षा का प्रक्रिया-दर्शन सीखने को एक लयबद्ध चक्र—romance (आश्चर्य), precision (अनुशासित विश्लेषण) और generalization (रचनात्मक प्रयोग)—के रूप में देखता है, और उन पाठ्यक्रमों का विरोध करता है जो बेजान और टुकड़ों में बंटे तथ्यों से भरे हैं।',
         },
         {
           citation: 'S. K. Miller (2024), Using Literature to Improve the Moral Imagination',
@@ -247,6 +281,10 @@ const suite: CourseStudySuite = {
             'Dry ethical rules rarely change how we treat people, because we do not feel what others go through. Miller shows how reading rich stories in philosophy class lets students step inside unfamiliar lives, building the moral imagination needed to think fairly and compassionately about tough dilemmas.',
           deepInsight:
             'Miller advances narrative pedagogy in pre-college and undergraduate philosophy, arguing that literary engagement develops empathetic perspective-taking and contextual moral perception—capacities often neglected by purely formal rule-based ethics instruction.',
+          simpleTakeawayHi:
+            'नैतिकता के सूखे नियम शायद ही कभी हमारे व्यवहार को बदलते हैं, क्योंकि हम महसूस नहीं कर पाते कि दूसरे किस दौर से गुजर रहे हैं। Miller दिखाती हैं कि दर्शन की कक्षा में समृद्ध कहानियां पढ़ने से छात्र अनजान जिंदगियों के भीतर झांक पाते हैं, जिससे कठिन दुविधाओं पर निष्पक्ष और दयालु ढंग से सोचने के लिए जरूरी नैतिक कल्पना विकसित होती है।',
+          deepInsightHi:
+            'Miller स्नातक और पूर्व-कॉलेज दर्शन में आख्यान-आधारित शिक्षाशास्त्र (narrative pedagogy) को आगे बढ़ाती हैं, और तर्क देती हैं कि साहित्यिक जुड़ाव सहानुभूतिपूर्ण नजरिए और संदर्भ-आधारित नैतिक समझ को विकसित करता है—ऐसी क्षमताएं जो अक्सर केवल नियम-आधारित नैतिक शिक्षा में छूट जाती हैं।',
         },
         {
           citation: 'bell hooks (1994), Teaching to Transgress (Selected Chapters)',
@@ -254,6 +292,10 @@ const suite: CourseStudySuite = {
             'For bell hooks, a lively classroom is never a place where students sit silently while a professor drones from old notes. Treating teaching as an act of freedom means welcoming students’ real voices, emotions, and life experiences—building trust so everyone takes bold intellectual risks together.',
           deepInsight:
             'Drawing on Freire and Black feminist thought, hooks advances engaged pedagogy: dismantling the mind–body split and authoritarian classroom hierarchy so vulnerability, cultural plurality, and critical dialogue fuel collective liberation.',
+          simpleTakeawayHi:
+            'bell hooks के लिए एक जीवंत कक्षा कभी ऐसी जगह नहीं होती जहां छात्र चुपचाप बैठें और प्रोफेसर पुराने नोट्स से बोलते रहें। शिक्षण को आजादी का कार्य मानने का मतलब है छात्रों की असली आवाजों, भावनाओं और जीवन के अनुभवों का स्वागत करना—ऐसा भरोसा बनाना ताकि हर कोई निडर होकर बौद्धिक जोखिम उठा सके।',
+          deepInsightHi:
+            'Freire और Black feminist चिंतन से जुड़ते हुए hooks engaged pedagogy को आगे बढ़ाती हैं: मन-शरीर के विभाजन और सत्तावादी कक्षा अनुक्रम को तोड़ना ताकि संवेदनशीलता, सांस्कृतिक विविधता और आलोचनात्मक संवाद सामूहिक मुक्ति को गति दें।',
         },
         {
           citation: 'Paulo Freire (1970), Pedagogy of the Oppressed (Selected Chapters)',
@@ -261,6 +303,10 @@ const suite: CourseStudySuite = {
             'Freire asks every teacher a blunt question: are you treating students like empty buckets waiting to be filled, or like curious partners capable of questioning the world? True teaching drops top-down control and invites students to think critically about real problems in their own society.',
           deepInsight:
             'Freire’s critique of banking education underpins critical pedagogy in philosophy: knowledge is co-constructed through problem-posing dialogue and praxis, turning classroom inquiry into conscientization rather than passive reproduction of dominant ideology.',
+          simpleTakeawayHi:
+            'Freire हर शिक्षक से एक सीधा सवाल पूछते हैं: क्या आप छात्रों को भरे जाने वाले खाली घड़ों की तरह देख रहे हैं, या दुनिया पर सवाल उठाने में सक्षम जिज्ञासु साथियों की तरह? सच्चा शिक्षण ऊपर से थोपा गया नियंत्रण छोड़ता है और छात्रों को अपने खुद के समाज की असली समस्याओं पर आलोचनात्मक ढंग से सोचने का न्योता देता है।',
+          deepInsightHi:
+            'Freire की banking education की आलोचना दर्शन में critical pedagogy की नींव रखती है: ज्ञान समस्याएं उठाने वाले संवाद और praxis के जरिए मिलकर गढ़ा जाता है, जिससे कक्षा की खोज दमनकारी विचारधारा की नकल के बजाय चेतना-जागरण (conscientization) बन जाती है।',
         },
       ],
       concepts: [
@@ -268,6 +314,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Active Inquiry Pedagogies: Socratic Method, Thought Experiments, Moral Imagination (Miller 2024) & Concept Mapping',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Unit 2 चुपचाप notes उतारने की जगह सक्रिय दार्शनिक खोज (active inquiry) के कई शानदार औजार देती है। सोचिए कोई तैराकी सिर्फ fluid dynamics की PowerPoint slides देखकर सीखने की कोशिश करे—असंभव है! उसी तरह दर्शन कोई देखने का खेल नहीं बल्कि करने की क्रिया है: flight simulator की तरह thought experiments और S. K. Miller (2024) के साहित्यिक पाठ छात्रों को सुरक्षित माहौल में नैतिक कल्पना (moral imagination) और मुश्किल दुविधाओं को जीकर समझने का मौका देते हैं, जबकि Socratic सवाल, concept maps और Think-Pair-Share सबको सोचने में शामिल करते हैं।',
+          simpleDeepHi:
+            'इस toolkit के आठ व्यावहारिक तरीके एक-दूसरे को पूरा करते हैं: Paul & Elder (2006) की Socratic questioning मान्यताओं और counterexamples को जांचती है; Concept Maps विचारों के ढांचे को आंखों के सामने लाते हैं; Case studies, thought experiments और साहित्यिक कथाएं (Miller 2024) सहानुभूति और तर्क दोनों को तेज करती हैं; और Role-playing, Think-Pair-Share, peer teaching व gamification जैसी विधियां शांत छात्रों को भी सुरक्षित और बराबरी से चर्चा में बोलने का मौका देती हैं।',
           layer1_whatIsIt:
             '**Unit 2** replaces passive note-taking with a rich toolkit of **active philosophical inquiry methods**: the **Socratic Method**, **pictorial representation and concept mapping**, **case studies and thought experiments** (`ethics, metaphysics, Indian examples, and literary moral imagination via S. K. Miller 2024`), **role-playing and improvisation**, **Think-Pair-Share**, **peer teaching**, and **gamification** (`philosophical puzzles, quizzes, simulation games`).',
           layer2_whyItMattersAndAnalogy:
@@ -285,6 +335,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Lesson Plan Architecture, Measurable Outcomes, Reading Selection & Classroom Management',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'बेहतरीन दर्शन कक्षाएं किस्मत से नहीं, बल्कि सोची-समझी lesson planning और समझदारी भरे classroom management से बनती हैं। तुलना कीजिए एक ऐसे orchestra conductor से जिसके पास समय से बंधा संगीत का पर्चा है, बनाम कोई व्यक्ति जो हवा में हाथ हिलाकर उम्मीद करे कि संगीत खुद बज जाएगा। अगर पहले से साफ measurable learning outcomes और समय का सही बंटवारा न हो, तो 50 मिनट की कक्षा में एक ही तेज बोलने वाला छात्र पूरा समय ले जाएगा और बाकी लोग चुपचाप देखते रह जाएंगे।',
+          simpleDeepHi:
+            'इसकी दो मजबूत कड़ियां हैं: पहली, "छात्र Aristotle की कद्र करेंगे" जैसे धुंधले लक्ष्यों के बजाय ठोस action outcomes (जैसे "छात्र Function Argument को दोबारा लिख सकेंगे") तय करना और primary texts के साथ reflection journals, argument reconstructions और mini-dialogues जैसे काम जोड़ना। दूसरी, कक्षा संभालने के लिए Think-Pair-Share का उपयोग, "steelmanning" (विरोधी पक्ष के तर्क को सबसे मजबूत रूप में रखना) सिखाना, और सख्त time-boxing के जरिए सम्मानजनक बहस सुनिश्चित करना।',
           layer1_whatIsIt:
             'Great philosophy sessions rarely happen by accident; they rest on intentional **lesson planning** (`clear measurable learning outcomes, balanced primary vs. secondary readings, purposefully chosen assignments like reflection journals, argument reconstructions, mini-dialogues, and case-based responses`) paired with **classroom management** (`fostering respectful inquiry, balancing dominant and silent voices, moderating conflict, and pacing time`).',
           layer2_whyItMattersAndAnalogy:
@@ -302,6 +356,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Constructive Alignment: Formative vs. Summative Assessment, Rubric Design & Actionable Feedback',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'दर्शन में मूल्यांकन (assessment) सिर्फ आखिरी नंबर देने के लिए नहीं होता। सोचिए एक रसोइए की जो खाना पकाते समय बीच में सूप चखकर कहता है "इसमें थोड़ा नमक और चाहिए" (Formative Assessment—जहां सुधार का मौका है), बनाम एक जज जो रात के खाने के बाद परोसी हुई थाली पर नंबर देता है (Summative Assessment)। और यह भी सोचिए कि बिना सुधार के तरीके बताए किसी छात्र को सिर्फ "बुरा निबंध" लिखकर दे देना कितना बेकार है—इसलिए सही grading rubrics और मददगार feedback बेहद जरूरी हैं।',
+          simpleDeepHi:
+            'Stobart (2008) के अनुसार Unit 2 की मूल्यांकन व्यवस्था चार नियमों पर चलती है: (1) Constructive Alignment—जो कौशल सिखाने का लक्ष्य रखा है, परीक्षा भी ठीक उसी की हो (अगर लक्ष्य आपत्ति खड़ी करना है, तो सिर्फ रट्टा quiz गलत होगा); (2) Formative जांच (minute papers, concept checks) बनाम Summative मूल्यांकन (essays, oral exams, portfolios) में साफ फर्क; (3) तर्क की स्पष्टता, प्रमाण और लेखन को अलग-अलग नापने वाले analytic rubrics; और (4) आगे सुधार के लिए सटीक actionable feedback।',
           layer1_whatIsIt:
             'Assessment in philosophy does far more than assign final grades: properly designed, it **aligns directly with stated learning objectives**, separates **formative assessments** (`ongoing diagnostic checks like dialogues, minute papers, concept checks`) from **summative assessments** (`cumulative evaluations like essays, oral exams, portfolios`), evaluates reasoning transparently via **rubrics**, and delivers **constructive, actionable feedback**.',
           layer2_whyItMattersAndAnalogy:
@@ -319,6 +377,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c4',
           name: 'Dewey (1904) on Theory & Practice, Micro-Teaching & the Reflective Teaching Portfolio',
           tier: 'Expert',
+          simpleBasicsHi:
+            'John Dewey (1904) के प्रसिद्ध लेख "The Relation of Theory to Practice in Education" को Unit 2 के अभ्यास से जोड़ने पर पता चलता है कि अच्छा शिक्षक बनना सिर्फ नकल करने से नहीं आता। सोचिए कोई medical college छात्रों को शरीर रचना (anatomy) सिखाए बिना कहे, "बस दो हफ्ते सीनियर सर्जन के हाथों की नकल करो ताकि आत्मविश्वास दिखे!"—यह कितना खतरनाक होगा। Dewey ठीक यही चेतावनी देते हैं कि सिर्फ classroom की तात्कालिक तरकीबें रटने (apprenticeship) के बजाय, शिक्षक को प्रयोगशाला जैसी सूक्ष्म समझ (laboratory reflection), micro-teaching और एक व्यवस्थित Teaching Portfolio पर काम करना चाहिए।',
+          simpleDeepHi:
+            'Dewey (1904) के apprenticeship और laboratory मॉडल के फर्क को SBC 11 के तीन अभ्यासों से जोड़ा गया है: पहला, 10–15 मिनट की Micro-Teaching प्रस्तुति जहां साथी और शिक्षक rubrics के जरिए सटीक feedback देते हैं; दूसरा, असली कक्षाओं में संवाद चलाने (facilitation) का अभ्यास ताकि छात्रों की सोचने की प्रक्रिया पढ़ी जा सके; और तीसरा, एक संपूर्ण Teaching Portfolio तैयार करना जिसमें शिक्षण दर्शन का बयान, lesson plans, rubrics और आत्म-चिंतन (reflections) शामिल हों।',
           layer1_whatIsIt:
             'Synthesizing **John Dewey’s (1904)** landmark essay *“The Relation of Theory to Practice in Education”* with **Unit 2’s practical capstone**, preparing to teach philosophy demands uniting **micro-teaching** (`10–15 minute focused demonstrations reviewed by rubrics and peers`), **facilitation practice**, and a **professional Teaching Portfolio** (`teaching philosophy statement, lesson plan samples, assessment tools/rubrics, reflection journals, and sample engagement activities`) rooted in continuous **reflective practice**.',
           layer2_whyItMattersAndAnalogy:

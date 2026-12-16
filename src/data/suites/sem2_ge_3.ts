@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'When people think of ancient Indian philosophers, they usually picture bearded male sages—yet some of the sharpest, boldest thinkers in Vedic, Upaniṣadic, and medieval India were women. This course uncovers the overlooked intellectual and spiritual history of Vedic ṛṣikās (female seers) and brahmavādinīs (women dedicated to sacred knowledge and philosophical inquiry). First, we read hymns composed by early Vedic women seers in the Ṛgveda and Yajurveda. Next, we trace how women’s status in Vedic rituals, education, and property laws (strīdhana) shifted over centuries. We then enter high-stakes philosophical debates led by Maitreyī, Gārgī, Umā Haimavatī, and Ubhaya Bhāratī, before concluding with medieval women poet-philosophers—Āṇḍāḷ, Akka Mahādevī, Lal Ded, Mīrābāī, Janābāī, and Kānhopātrā—who turned devotion into radical freedom.',
+    simpleOverviewHi:
+      'जब लोग प्राचीन भारतीय दार्शनिकों के बारे में सोचते हैं, तो ज़्यादातर उनके दिमाग में दाढ़ी वाले पुरुष ऋषियों की तस्वीर आती है—लेकिन वैदिक, उपनिषद और मध्यकालीन भारत के कुछ सबसे तेज़ और निडर विचारक महिलाएं थीं। यह कोर्स वैदिक Ṛṣikās (महिला मंत्र-दृष्टा) और Brahmavādinīs (सत्य और दर्शन की खोज करने वाली विदुषियां) के अनदेखे बौद्धिक इतिहास को सामने लाता है। पहले हम Ṛgveda और Yajurveda में महिलाओं द्वारा रचे गए मंत्र पढ़ते हैं। इसके बाद हम देखते हैं कि वैदिक कर्मकांड, शिक्षा (Upanayana) और संपत्ति के अधिकार (Strīdhana) में महिलाओं की स्थिति सदियों में कैसे बदली। फिर हम Maitreyī, Gārgī, Umā Haimavatī और Ubhaya Bhāratī के तीखे दार्शनिक संवादों में उतरते हैं, और अंत में Āṇḍāḷ, Akka Mahādevī, Lal Ded, Mīrābāī, Janābāī और Kānhopātrā जैसी मध्यकालीन कवयित्री-दार्शनिकों से मिलते हैं जिन्होंने भक्ति को आज़ादी का रास्ता बनाया।',
     whatIsIt:
       '**The Philosophy of Vedic Women (`DU GE 3 / CBCS PHIL 223`, 4 Credits)** investigates the philosophical, liturgical, juridical, and mystical agency of women across classical and medieval Indian traditions. Rather than treating Indian philosophy as an exclusively male scholastic lineage, this paper traces a continuous intellectual current stretching from the early Vedic **ṛṣikās** (*mantra-draṣṭṛs*, direct seers of sacred hymns) and Upaniṣadic **brahmavādinīs** (dialectical seekers and exponents of Brahman), through **Dharmaśāstra** jurisprudence governing ritual co-agency (*sahadharmiṇī*) and property rights (*strīdhana*), down to **medieval Bhakti and Śaiva mystic-philosophers** who forged vernacular philosophies of non-dual realization and social emancipation.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Introduces the foundational category of Vedic women seers (*ṛṣikās*) and philosophical exponents (*brahmavādinīs*) across the **Ṛgveda** (Book 1 Hymns 126 [Romaśā] & 179 [Lopamudrā–Agastya], **Acharya Tulsiram 2013**; Book 5 Hymn 28 [Viśvavārā Ātreyī], **Satavalekar 1985**; alongside Vāk Āmbhṛṇī’s *Devī Sūkta* 10.125 context), the **Yajurveda** (Hymns 5.17 & 3.44–45, **Tulsiram 2013**), **Bṛhadāraṇyaka Upaniṣad 4.5.1** (**Swami Gambhīrānanda 1937**), and **Āśvalāyana Gṛhya Sūtra III.4.4**.',
       simpleIntro:
         'Who composed India’s oldest philosophical and sacred poetry? Surprisingly to many modern readers, dozens of hymns in the Ṛgveda and Yajurveda were authored by women—known as ṛṣikās (inspired seers) and brahmavādinīs (seekers of ultimate truth). This unit introduces these foundational voices. We encounter Romaśā, Lopamudrā, and Viśvavārā Ātreyī speaking confidently about desire, partnership, and cosmic order; Yajurvedic verses affirming shared moral agency; Maitreyī choosing spiritual wisdom over wealth; and ancient domestic manuals confirming women’s right to chant mantras and pursue lifelong philosophical study.',
+      simpleIntroHi:
+        'भारत की सबसे पुरानी दार्शनिक और पवित्र कविता किसने रची? कई लोगों को हैरानी होती है कि Ṛgveda और Yajurveda के कई सूक्त महिलाओं ने रचे थे, जिन्हें Ṛṣikās (सत्य देखने वाली ऋषिकाएं) और Brahmavādinīs कहा जाता है। यह यूनिट इन्हीं बुनियादी आवाज़ों से मिलवाती है: Romaśā, Lopamudrā और Viśvavārā Ātreyī इच्छा, साझेदारी और ब्रह्मांड के नियम (Ṛta) पर बेबाकी से बोलती हैं। इसके साथ Yajurveda में बराबरी की नैतिक जिम्मेदारी, Maitreyī द्वारा धन के बजाय अमरता (Amṛtatva) का चुनाव, और Gṛhya Sūtra में महिला आचार्यों को दिया गया दैनिक सम्मान दिखाई देता है।',
       readingGuides: [
         {
           citation: 'Tulsiram, Acharya (2013) — The Rig-Veda (Mandala 1, Hymns 126 & 179)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'In these vivid early Vedic hymns, women seers Romaśā and Lopamudrā speak openly, assertively, and philosophically. Far from silent figures in the background, Lopamudrā debates her husband Agastya on balancing spiritual discipline with loving partnership—showing women as full participants in early Vedic thought.',
           deepInsight:
             'Ṛgveda 1.126 (Romaśā) and 1.179 (Lopamudrā–Agastya saṃvāda) preserve early female authorship exercising poetic authority and negotiating the tension between ascetic tapas and household fulfillment.',
+          simpleTakeawayHi:
+            'Ṛgveda के इन शुरुआती सूक्तों में Romaśā और Lopamudrā बिल्कुल पीछे खड़ी मौन पात्र नहीं हैं, बल्कि खुलकर और आत्मविश्वास से अपनी बात रखती हैं। Lopamudrā अपने पति Agastya से सीधा संवाद करके पूछती हैं कि कठोर तपस्या (Tapas) और स्नेह भरे गृहस्थ जीवन (Kāma) के बीच संतुलन कैसे बनाया जाए—जो दिखाता है कि शुरुआती वैदिक चिंतन में महिलाओं की पूरी भागीदारी थी।',
+          deepInsightHi:
+            'Ṛgveda 1.126 (Romaśā) और 1.179 (Lopamudrā–Agastya Saṃvāda) शुरुआती दौर की महिला रचनाकारों की काव्यात्मक सत्ता को सुरक्षित रखते हैं। खासकर 1.179 तपस्या और गृहस्थ जीवन की संतुष्टि के बीच के दार्शनिक तनाव को एक बराबरी के संवाद के रूप में पेश करता है।',
         },
         {
           citation: 'Tulsiram, Acharya (2013) — Yajurveda (Hymns 5.17 & 3.44–45)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'These Yajurveda verses show that sacred ritual was originally a shared partnership rather than a solo male performance. Women stand alongside their partners offering prayers for moral steadiness, courage, and shared responsibility in sustaining household and community harmony.',
           deepInsight:
             'Yajurvedic liturgical formulas (5.17, 3.44–45) underscore ritual co-agency and ethical parity within Vedic yajña, providing textual evidence for women’s early ceremonial and mantra competence.',
+          simpleTakeawayHi:
+            'Yajurveda के ये मंत्र साफ बताते हैं कि वैदिक यज्ञ शुरू में सिर्फ पुरुषों का अकेला प्रदर्शन नहीं था, बल्कि पति-पत्नी की साझा भागीदारी थी। महिलाएं अपने साथी के साथ खड़े होकर नैतिक स्थिरता, साहस, और घर व समाज में मेलजोल बनाए रखने की प्रार्थनाओं में बराबर की आवाज उठाती थीं।',
+          deepInsightHi:
+            'Yajurveda के कर्मकांडी मंत्र (5.17, 3.44–45) वैदिक Yajña के भीतर Ritual Co-agency और Ethical Parity को रेखांकित करते हैं। ये श्लोक महिलाओं की शुरुआती मंत्र-योग्यता और सामूहिक प्रायश्चित (Prāyaścitta) में भागीदारी का पक्का पाठ्यात्मक प्रमाण देते हैं।',
         },
         {
           citation: 'Satavalekar, S. D. (1985) — Rigved ka Subodh Bhashya (Mandala 5, Sukta 28)',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'Seer Viśvavārā Ātreyī steps right up to the dawn fire as a priest-poet in her own right, praying not only for cosmic harmony and divine light, but also for healthy, faithful partnership at home. Satavalekar’s clear commentary brings out her blend of lofty vision and everyday care.',
           deepInsight:
             'Satavalekar’s exegesis of RV 5.28 highlights Viśvavārā Ātreyī’s rare status as an active female hotṛ-seer uniting cosmological hymns to Agni with normative ideals of household dharma.',
+          simpleTakeawayHi:
+            'ऋषिका Viśvavārā Ātreyī भोर की अग्नि के सामने एक स्वतंत्र पुरोहित-कवयित्री (Hotṛ) की तरह खड़ी होती हैं। वे न सिर्फ ब्रह्मांडीय व्यवस्था और दिव्य प्रकाश के लिए प्रार्थना करती हैं, बल्कि घर में स्वस्थ, भरोसेमंद और प्रेमपूर्ण रिश्ते की भी कामना करती हैं—और Satavalekar की सरल व्याख्या उनके इस ऊंचे दर्शन और रोज़मर्रा की देखभाल के संगम को निखारती है।',
+          deepInsightHi:
+            'Satavalekar की RV 5.28 पर टीका Viśvavārā Ātreyī के दुर्लभ स्थान को स्पष्ट करती है, जहां वे एक सक्रिय महिला Hotṛ-seer के रूप में Agni की ब्रह्मांडीय स्तुति को गृहस्थ Dharma के आदर्शों के साथ जोड़ती हैं।',
         },
         {
           citation: 'Gambhirananda, Swami (1937) — Bṛhadāraṇyaka Upaniṣad (4.5.1)',
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
             'When her husband Yājñavalkya prepares to divide his property before leaving for forest life, Maitreyī declines riches and asks straight out: can money buy me immortality? This single verse marks her as a brahmavādinī—someone hungry for ultimate truth rather than material comfort.',
           deepInsight:
             'Bṛhadāraṇyaka 4.5.1 introduces Maitreyī’s distinction between instrumental material wealth (vitta) and liberating self-knowledge (amṛtatva), canonizing her as the paradigmatic Upaniṣadic brahmavādinī.',
+          simpleTakeawayHi:
+            'जब Yājñavalkya संन्यास लेकर जंगल जाने से पहले अपनी संपत्ति बांटने की तैयारी करते हैं, तो Maitreyī धन-दौलत लेने से मना कर देती हैं और सीधा सवाल पूछती हैं: क्या पैसे से मुझे अमरता मिल सकती है? यह एक प्रसंग उन्हें असली Brahmavādinī के रूप में स्थापित कर देता है—जो आराम के बजाय परम सत्य की प्यासी हैं।',
+          deepInsightHi:
+            'Bṛhadāraṇyaka Upaniṣad 4.5.1 में Maitreyī साधन रूपी भौतिक संपत्ति (Vitta) और मुक्तिदायक आत्म-ज्ञान (Amṛtatva) के बीच स्पष्ट भेद करती हैं, जिससे वे उपनिषदों की सबसे प्रमुख Brahmavādinī बन जाती हैं।',
         },
         {
           citation: 'Āśvalāyana Gṛhya Sūtra (III.4.4) — Original Lineage Citation',
@@ -97,6 +117,10 @@ const suite: CourseStudySuite = {
             'When ancient students paid daily tribute to great teachers of the past, they did not list only men. This short domestic text famously includes women scholars like Gārgī Vācaknavī, Vaḍavā Prātitheyī, and Sulabhā Maitreyī in the honored lineage of teachers remembered every morning.',
           deepInsight:
             'Āśvalāyana Gṛhya Sūtra III.4.4 preserves crucial liturgical-historical evidence that female philosophers (Gārgī, Vaḍavā, Sulabhā) held canonical ācārya-tier recognition within Vedic tarpaṇa lineages.',
+          simpleTakeawayHi:
+            'जब प्राचीन विद्यार्थी हर सुबह अपने पुराने महान गुरुओं को श्रद्धांजलि (Tarpaṇa) देते थे, तो उनकी सूची में सिर्फ पुरुषों के नाम नहीं होते थे। यह छोटा सा घरेलू सूत्र-ग्रंथ साफ तौर पर Gārgī Vācaknavī, Vaḍavā Prātitheyī और Sulabhā Maitreyī जैसी महिला विद्वानों को आदरणीय गुरुओं की परंपरा में याद करता है।',
+          deepInsightHi:
+            'Āśvalāyana Gṛhya Sūtra III.4.4 एक अहम ऐतिहासिक-कर्मकांडी प्रमाण है कि Gārgī, Vaḍavā और Sulabhā जैसी महिला दार्शनिकों को वैदिक Tarpaṇa परंपरा में Ācārya-स्तर की प्रामाणिक मान्यता प्राप्त थी।',
         },
       ],
       concepts: [
@@ -104,6 +128,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Ṛgvedic Ṛṣikās: Romaśā (1.126), Lopamudrā (1.179) & Viśvavārā Ātreyī (5.28)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'वैदिक परंपरा में Ṛṣi और Ṛṣikā कोई कल्पना से कविता लिखने वाले लेखक नहीं थे, बल्कि वे Mantra-draṣṭṛ थे—यानी जिन्होंने गहरे ध्यान में सत्य को देखा और आगे पहुंचाया। इस यूनिट में हम तीन बड़ी ऋषिकाओं से मिलते हैं: Romaśā (Ṛgveda 1.126) जो अपनी परिपक्व देह और गरिमा को आत्मविश्वास से स्वीकार करती हैं; Lopamudrā (1.179) जो अपने तपस्वी पति से जीवन के सुख और संतुलन पर बहस करती हैं; और Viśvavārā (5.28) जो खुद अग्नि यज्ञ का नेतृत्व करती हैं।',
+          simpleDeepHi:
+            'Tulsiram (2013) और Satavalekar (1985) के जरिए यह साफ दिखता है कि Ṛgveda के शुरुआती Maṇḍalas में ही महिलाएं केवल फुटनोट नहीं बल्कि Śruti की प्रामाणिक निर्माता थीं। Romaśā आत्म-सम्मान, Lopamudrā Tapas व Kāma के तालमेल, और Viśvavārā एक महिला Hotṛ के रूप में गृहस्थ Ṛta और अग्नि के बीच सेतु का प्रतिनिधित्व करती हैं।',
           layer1_whatIsIt:
             'In Vedic orthodoxy, *ṛṣis* are not literary inventors but *mantra-draṣṭṛs* (“seers of eternal truth”); **ṛṣikās** are women who directly intuited and transmitted canonical *śruti* hymns. Unit 1 foregrounds **Romaśā** (*Ṛgveda* 1.126, asserting mature embodied dignity in the first *maṇḍala* itself), **Lopamudrā** (*Ṛgveda* 1.179, challenging her husband Agastya’s one-sided asceticism), and **Viśvavārā Ātreyī** (*Ṛgveda* 5.28, acting as sacrificial *hotṛ* invoking Agni at dawn), illuminated by **Acharya Tulsiram (2013)** and **Śrīpāda Dāmodara Sātavalekar (1985)** alongside the cosmic paradigm of **Vāk Āmbhṛṇī** (*Devī Sūkta*, *RV* 10.125).',
           layer2_whyItMattersAndAnalogy:
@@ -121,6 +149,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Yajurvedic Sūktas of Shared Moral & Sacrificial Agency (Yajurveda 5.17 & 3.44–45)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अगर वैदिक धर्म ने सच में महिलाओं को यज्ञ से बाहर रखा होता, तो पुरोहितों की मुख्य किताब Yajurveda में ऐसे मंत्र न होते जो पति-पत्नी (Dampatī) को साथ मिलकर बोलने और नैतिक जिम्मेदारी उठाने का हक देते। Yajurveda 5.17 समझदारी से भरे संवाद और साझा खुशहाली की बात करता है, जबकि 3.44–45 गांव, जंगल और सभा (Sabhā) में हुई सामूहिक गलतियों के सुधार की प्रार्थना करता है।',
+          simpleDeepHi:
+            'Acharya Tulsiram (2013) की व्याख्या दिखाती है कि Śukla Yajurveda में यज्ञ केवल एक व्यक्ति का काम नहीं, बल्कि दोनों साथियों की Reciprocal Ethical Partnership है। खासकर 3.44–45 में Maruts को आहुति और सामूहिक Prāyaścitta इस बात का सबूत है कि महिला की आवाज़ सार्वजनिक और नैतिक क्षेत्र में पूरी तरह शामिल थी।',
           layer1_whatIsIt:
             'Prescribed via **Acharya Tulsiram’s (2013)** *Yajurveda* translation and commentary, **Śukla Yajurveda (Vājasaneyi Saṃhitā) 5.17** and **3.44–45** establish women’s direct liturgical voice and reciprocal ethical partnership inside Vedic *yajña*. **YV 5.17** celebrates enlightened, harmonious conversation and shared earthly stewardship between man and woman in a peaceful household, while **YV 3.44–45** formulate communal seasonal (*Chāturmāsya* / Marut) offerings and *prāyaścitta* (expiation of collective errors across village, forest, and assembly).',
           layer2_whyItMattersAndAnalogy:
@@ -138,6 +170,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Brahmavādinī Awakening & Lineage Canonization: Maitreyī (Bṛh. Up. 4.5.1) & Āśvalāyana Gṛhya Sūtra III.4.4',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'यहां दो बड़े पाठ महिलाओं को केवल मंत्र गाने वाली से आगे बढ़ाकर संस्थागत दार्शनिक और मान्य गुरु का दर्जा देते हैं। Bṛhadāraṇyaka Upaniṣad 4.5.1 में Yājñavalkya की दो पत्नियों का फर्क दिखता है: Kātyāyanī गृहस्थ ज्ञान (Strīprajñā) में संतुष्ट हैं, जबकि Maitreyī "Brahmavādinī" हैं जो ब्रह्म-ज्ञान चाहती हैं। वहीं Āśvalāyana Gṛhya Sūtra III.4.4 रोज़मर्रा की गुरु-वंदना में महिला आचार्यों का नाम दर्ज करता है।',
+          simpleDeepHi:
+            'किसी कविता का संयोग से बच जाना एक बात है, लेकिन Tarpaṇa की दैनिक सूची में Gārgī Vācaknavī, Vaḍavā Prātītheyī और Sulabhā Maitreyī का नाम शामिल होना Institutional Canonization है। यह साबित करता है कि बाद के Smṛti प्रतिबंधों से पहले भी महिला दार्शनिकों की एक जीवित परंपरा (Lineage) सम्मानित थी।',
           layer1_whatIsIt:
             'Two decisive texts lift Vedic women from poetic singers to institutional philosophers and canonized teachers: **(1) Bṛhadāraṇyaka Upaniṣad 4.5.1 (`Gambhīrānanda 1937`)**, which expressly characterizes Yājñavalkya’s wife **Maitreyī** as a **brahmavādinī** (*“discourser on Brahman”*) as distinct from Kātyāyanī (*strīprajñā*, household-focused); and **(2) Āśvalāyana Gṛhya Sūtra III.4.4**, a classical domestic ritual code prescribing daily water-libations (**ṛṣi-tarpaṇa**) that explicitly venerates **Gārgī Vācaknavī**, **Vaḍavā Prātītheyī**, and **Sulabhā Maitreyī** alongside male Vedic sages and *ācāryas*.',
           layer2_whyItMattersAndAnalogy:
@@ -246,6 +282,8 @@ const suite: CourseStudySuite = {
         'Examines the dual trajectory of women’s standing from Vedic sacrificial co-agency to classical Dharmaśāstra jurisprudence: ritual indispensability and historical decline (**A. S. Altekar 1938**, pp. 238–250; **J. B. Chaudhari 1945**), female *upanayana* and the *Brahmavādinī/Sadyovadhū* division (**Radha Kumud Mookerji 1947**, p. 51; *Atharvaveda* 11.5 context), and women’s property (*strīdhana*), widow inheritance, and legal status across **P. V. Kane** (*History of Dharmaśāstra*, Vol. I Pt. 1, pp. 501–520), **Vijñāneśvara’s *Mitākṣarā*** on **Yājñavalkya Smṛti** (Chapters 3 & 6, ed. **Shashinath Jha 2002**), and **G. B. Dinkar (1854)**.',
       simpleIntro:
         'If early Vedic women composed hymns, led rituals, and studied philosophy, why did later legal texts restrict women’s education and independence? This unit traces that dramatic historical shift across ritual and law. Historians Altekar, Chaudhari, and Mookerji document how women once wore the sacred thread (upanayana) and served as essential ritual partners (sahadharmiṇī) before later rules narrowed those roles. Alongside that decline, however, legal thinkers like Yājñavalkya and commentator Vijñāneśvara carefully protected strīdhana—women’s own rightful property and inheritance.',
+      simpleIntroHi:
+        'अगर शुरुआती वैदिक दौर में महिलाएं मंत्र रचती थीं, यज्ञों में साथ बैठती थीं और दर्शन पढ़ती थीं, तो बाद के कानूनी ग्रंथों में उनकी पढ़ाई और आज़ादी क्यों सिकुड़ती गई? यह यूनिट कर्मकांड और कानून के इतिहास में आए इस बड़े बदलाव को टटोलती है। Altekar, Chaudhari और Mookerji दिखाते हैं कि कभी लड़कियां भी Upanayana (यज्ञोपवीत/शिक्षा संस्कार) करती थीं और पत्नी के बिना यज्ञ अधूरा (Ayajñiya) माना जाता था, पर बाद में कम उम्र में शादी और पुरोहितों के वर्चस्व ने रास्ते बंद कर दिए। इसके बावजूद, Yājñavalkya और टीकाकार Vijñāneśvara जैसे न्यायविदों ने Strīdhana के ज़रिए महिलाओं के संपत्ति के अधिकारों की मजबूती से रक्षा की।',
       readingGuides: [
         {
           citation: 'Altekar, A. S. (1938) — The Position of Women in Hindu Civilization (pp. 238–250)',
@@ -253,6 +291,10 @@ const suite: CourseStudySuite = {
             'Altekar maps the changing fortunes of women across ancient India like a shifting timeline: in early Vedic times, girls received formal Vedic education and women stood equal in rituals; gradually, rising ritual specialization and earlier marriage ages curtailed women’s public scholarly and ceremonial rights.',
           deepInsight:
             'Altekar reconstructs the historical contraction of female upanayana and Vedic eligibility, correlating the decline of brahmavādinī scholarship with Smṛti-era shifts in marriage age and priestly exclusivism.',
+          simpleTakeawayHi:
+            'A. S. Altekar प्राचीन भारत में महिलाओं की बदलती स्थिति को एक टाइमलाइन की तरह सामने रखते हैं: शुरुआती वैदिक काल में लड़कियों को औपचारिक वैदिक शिक्षा मिलती थी और वे यज्ञों में बराबर की भागीदार थीं; लेकिन धीरे-धीरे कर्मकांड के जटिल होने और शादी की उम्र घटने से उनके सार्वजनिक और शैक्षणिक अधिकार सीमित होते गए।',
+          deepInsightHi:
+            'Altekar ऐतिहासिक साक्ष्यों के सहारे महिला Upanayana और वैदिक योग्यता के सिकुड़ने की प्रक्रिया को समझाते हैं। वे Brahmavādinī विद्वत्ता के पतन को Smṛti काल में विवाह की घटती आयु और पुरोहिती एकाधिकार (Priestly Exclusivism) के बढ़ने से जोड़ते हैं।',
         },
         {
           citation: 'Chaudhari, J. B. (1945) — Position of Women in Vedic Ritual',
@@ -260,6 +302,10 @@ const suite: CourseStudySuite = {
             'Even when male priests took center stage, Vedic texts insisted a married man could not properly perform major sacrifices without his wife (patnī) beside him—she was his sahadharmiṇī, partner in sacred duty. Chaudhari gathers the exact ritual evidence showing women’s indispensable ceremonial roles.',
           deepInsight:
             'Chaudhari traces specific liturgical functions assigned to the patnī across Śrauta and Gṛhya texts, demonstrating how mandatory ritual co-agency persisted even as independent female priesthood narrowed.',
+          simpleTakeawayHi:
+            'जब पुरुष पुरोहित मुख्य भूमिका में आ गए, तब भी वैदिक नियम यही कहता था कि कोई विवाहित पुरुष अपनी पत्नी (Patnī) के बिना बड़ा यज्ञ पूरा नहीं कर सकता—वह उसकी Sahadharmiṇī (धर्म की बराबर की साथी) थी। Chaudhari उन सटीक कर्मकांडों को इकट्ठा करते हैं जो यज्ञ में पत्नी की अनिवार्य भूमिका साबित करते हैं।',
+          deepInsightHi:
+            'Chaudhari Śrauta और Gṛhya ग्रंथों में Patnī को सौंपे गए विशिष्ट कर्मकांडीय दायित्वों को चिह्नित करते हैं। वे दिखाते हैं कि स्वतंत्र महिला पुरोहिती कम होने के बावजूद Mandatory Ritual Co-agency कैसे लंबे समय तक बनी रही।',
         },
         {
           citation: 'Mookerji, R. K. (1947) — Ancient Indian Education (p. 51)',
@@ -267,6 +313,10 @@ const suite: CourseStudySuite = {
             'In ancient India, young women had two clear educational paths: brahmavādinīs pursued lifelong philosophy and Vedic study before marrying late or staying scholars, while sadyovadhūs learned essential hymns before marrying young. Mookerji highlights Atharvaveda evidence confirming girls’ equal initiation into learning.',
           deepInsight:
             'Mookerji documents the institutional bifurcation between brahmavādinīs and sadyovadhūs via Atharvaveda 11.5 and Hārīta Smṛti, establishing that female upanayana once grounded serious philosophical training.',
+          simpleTakeawayHi:
+            'प्राचीन भारत में लड़कियों की शिक्षा के दो साफ रास्ते थे: Brahmavādinīs वे थीं जो शादी से पहले या आजीवन दर्शन और वेदों का गहरा अध्ययन करती थीं, और Sadyovadhūs वे थीं जो शादी से पहले ज़रूरी मंत्र सीखती थीं। Mookerji Atharvaveda के प्रमाणों से दिखाते हैं कि लड़कियों को भी शिक्षा का समान संस्कार मिलता था।',
+          deepInsightHi:
+            'Mookerji Atharvaveda 11.5 और Hārīta Smṛti के आधार पर Brahmavādinīs और Sadyovadhūs के संस्थागत विभाजन को स्पष्ट करते हैं, जिससे सिद्ध होता है कि महिला Upanayana कभी गंभीर दार्शनिक प्रशिक्षण की बुनियाद हुआ करता था।',
         },
         {
           citation: 'Kane, P. V. (1990/2006) — History of Dharmaśāstra, Vol. I, Part 1 (pp. 501–520)',
@@ -274,6 +324,10 @@ const suite: CourseStudySuite = {
             'How did ancient Indian lawbooks handle women’s rights to own money, jewelry, and land? P. V. Kane surveys centuries of legal debates showing how jurists defined strīdhana—wealth belonging exclusively to a woman—protecting her economic security within family inheritance systems.',
           deepInsight:
             'Kane analyzes the textual evolution of Yājñavalkya Smṛti and Mitākṣarā jurisprudence, clarifying doctrinal distinctions between patriarchal coparcenary limits and protected female strīdhana autonomy.',
+          simpleTakeawayHi:
+            'प्राचीन भारतीय कानून की किताबों ने महिलाओं के पैसे, गहनों और ज़मीन पर अधिकार को कैसे संभाला? P. V. Kane सदियों की कानूनी बहसों का सर्वेक्षण करके दिखाते हैं कि न्यायविदों ने Strīdhana—यानी केवल महिला की अपनी संपत्ति—को कैसे परिभाषित किया ताकि संयुक्त परिवार व्यवस्था में उसकी आर्थिक सुरक्षा बची रहे।',
+          deepInsightHi:
+            'Kane Yājñavalkya Smṛti और Mitākṣarā न्यायशास्त्र के पाठ्यात्मक विकास का विश्लेषण करते हैं। वे पितृसत्तात्मक संयुक्त परिवार (Coparcenary) की सीमाओं और सुरक्षित महिला Strīdhana स्वायत्तता के बीच के सैद्धांतिक अंतर को स्पष्ट करते हैं।',
         },
         {
           citation: 'Vijñāneśvara (2002, ed. Jha) — Mitākṣarā on Yājñavalkya Smṛti (Chs. 3 & 6)',
@@ -281,6 +335,10 @@ const suite: CourseStudySuite = {
             'While ancient rules could be strict, commentator Vijñāneśvara interpreted Yājñavalkya’s lawbook generously on women’s property—expanding strīdhana to include inherited wealth and affirming a woman’s own control over what was gifted or owed to her.',
           deepInsight:
             'Vijñāneśvara’s Mitākṣarā advances a famously expansive definition of strīdhana and widow succession rights, leveraging hermeneutic interpretation of Yājñavalkya Smṛti to widen women’s legal property standing.',
+          simpleTakeawayHi:
+            'भले ही कुछ प्राचीन नियम सख्त थे, लेकिन बड़े टीकाकार Vijñāneśvara ने महिलाओं की संपत्ति के मामले में Yājñavalkya Smṛti की बहुत उदार व्याख्या की। उन्होंने Strīdhana के दायरे को बढ़ाकर उसमें विरासत में मिली संपत्ति को भी शामिल किया और उपहार या बकाया धन पर महिला का पूरा नियंत्रण माना।',
+          deepInsightHi:
+            'Vijñāneśvara की Mitākṣarā Strīdhana और विधवा के उत्तराधिकार (Widow Succession Rights) की प्रसिद्ध व्यापक व्याख्या प्रस्तुत करती है। वे Yājñavalkya Smṛti के शब्दों की कुशल Hermeneutic व्याख्या से महिलाओं की कानूनी संपत्ति स्थिति को मज़बूत करते हैं।',
         },
         {
           citation: 'Dinkar, G. B. (1854) — Sankshipta Yajnavalkya Smriti (Chs. 3 & 6)',
@@ -288,6 +346,10 @@ const suite: CourseStudySuite = {
             'This concise nineteenth-century digest makes Yājñavalkya’s rules on household duties, inheritance, and property accessible side by side, letting readers trace directly how classical Dharmaśāstra balanced family obligations with recognized legal protections for women.',
           deepInsight:
             'Dinkar’s abridgment clarifies the normative structure of Yājñavalkya’s Vyavahāra chapters, situating strīdhana and maintenance rules within broader classical property-and-succession jurisprudence.',
+          simpleTakeawayHi:
+            'उन्नीसवीं सदी का यह संक्षिप्त संग्रह Yājñavalkya के घरेलू कर्तव्यों, उत्तराधिकार और संपत्ति से जुड़े नियमों को एक साथ सरल रूप में रखता है। इससे छात्र सीधे देख सकते हैं कि शास्त्रीय Dharmaśāstra ने पारिवारिक जिम्मेदारियों और महिलाओं की कानूनी सुरक्षा के बीच संतुलन कैसे बनाया।',
+          deepInsightHi:
+            'Dinkar का यह संक्षिप्त संस्करण Yājñavalkya के Vyavahāra अध्यायों की मानक संरचना को स्पष्ट करता है, और Strīdhana तथा भरण-पोषण (Maintenance) नियमों को व्यापक उत्तराधिकार न्यायशास्त्र के भीतर रखता है।',
         },
       ],
       concepts: [
@@ -295,6 +357,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Ritual Co-Agency (Patnī / Sahadharmiṇī) and Historical Contraction in Vedic Yajña (Altekar 1938; Chaudhari 1945)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Altekar और Chaudhari दिखाते हैं कि शुरुआती वैदिक यज्ञों में पत्नी सिर्फ दर्शक नहीं थी; वह Patnī (यज्ञ की सह-स्वामिनी) और Sahadharmiṇī थी। बिना पत्नी के कोई गृहस्थ व्यक्ति यज्ञ के योग्य ही नहीं (Ayajñiya) माना जाता था। वह Yoktra (पवित्र कमरबंद) बांधती थी, घी देखती थी (Ājyāvekṣaṇa), और Patnī-saṃyāja में आहुति देती थी—जैसे किसी कानूनी कागज़ पर दोनों साझेदारों के हस्ताक्षर ज़रूरी हों।',
+          simpleDeepHi:
+            'Pāṇini के व्याकरण सूत्र (patyur no yajña-saṃyoge) से ही साफ है कि Patnī शब्द का अर्थ ही यज्ञ से जुड़ाव है। लेकिन समय के साथ कम उम्र में विवाह (Child Marriage), संस्कृत शिक्षा से दूरी और पुरुष पुरोहितों के बढ़ते एकाधिकार ने इस बराबरी की साझेदारी को धीरे-धीरे हाशिए पर धकेल दिया।',
           layer1_whatIsIt:
             'Across early *Śrauta* and *Gṛhya* literature analyzed by **A. S. Altekar (1938, pp. 238–250)** and **J. B. Chaudhari (1945)**, a married woman was not a passive spectator at the sacrificial altar—she was **patnī** (literally “co-mistress of the sacrifice”) and **sahadharmiṇī** (“co-performer of sacred duty”). Without a wife beside the *yajamāna* (sacrificer), a man remained **ayajñiya** (ritually disqualified from full solemn *śrauta* sacrifices), necessitating joint consecration (*dīkṣā*), mantra utterance, and shared spiritual merit (*yajña-phala*).',
           layer2_whyItMattersAndAnalogy:
@@ -312,6 +378,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Female Upanayana & Educational Bifurcation: Brahmavādinīs vs. Sadyovadhūs (Mookerji 1947; Atharvaveda 11.5)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Radha Kumud Mookerji (1947) के अनुसार पुराने समय में लड़कियों का भी Upanayana (शिक्षा की शुरुआत का संस्कार) होता था। इसके बाद लड़कियां दो रास्ते चुन सकती थीं: या तो Brahmavādinī बनकर आजीवन दर्शन और वेदों का अध्ययन व अध्यापन करें (जैसे आज की शोधकर्ता), या Sadyovadhū बनकर शादी से पहले बुनियादी शिक्षा और मंत्र सीख लें।',
+          simpleDeepHi:
+            'Atharvaveda 11.5.18 (Brahmacarya Sūkta) साफ कहता है कि Brahmacarya (वैदिक शिक्षा) के ज़रिए ही कन्या योग्य जीवनसाथी पाती है। Hārīta और Yama जैसे प्राचीन स्मृतिकार भी इसकी पुष्टि करते हैं, जिससे साफ होता है कि बाद के प्रतिबंध शुरुआती वैदिक व्यवस्था का हिस्सा नहीं थे।',
           layer1_whatIsIt:
             'In **Ancient Indian Education (1947, p. 51)**, **Radha Kumud Mookerji** recovers the classical bifurcation of educated Vedic women attested by *Hārīta* and *Yama*: prior to later prohibitions, girls underwent **upanayana** (sacred thread initiation into Vedic studentship) and divided into **(1) Brahmavādinīs**—lifelong students and teachers of sacred knowledge (*brahmavidyā*) who wore the *yajñopavīta*, tended sacred fire, and begged alms or studied at home—and **(2) Sadyovadhūs**, who received formal initiation immediately before marriage.',
           layer2_whyItMattersAndAnalogy:
@@ -329,6 +399,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Women’s Property & Succession Rights: Strīdhana, Yājñavalkya Smṛti & Vijñāneśvara’s Mitākṣarā (Kane; Jha 2002; Dinkar 1854)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अगर किसी महिला को सिर्फ शब्दों में "देवी" कहा जाए लेकिन उसके पास अपना पैसा न हो, तो वह कभी सुरक्षित नहीं रह सकती। P. V. Kane, Yājñavalkya Smṛti और Vijñāneśvara की Mitākṣarā दिखाते हैं कि Dharmaśāstra ने Strīdhana (महिला की अपनी निजी संपत्ति) की व्यवस्था क्यों बनाई। इसके तहत शादी के तोहफे, मायके-ससुराल से मिला धन और कमाई पर महिला का अधिकार सुरक्षित रखा गया।',
+          simpleDeepHi:
+            'Vijñāneśvara ने Yājñavalkya के सूत्र में आए "ādi" (इत्यादि) शब्द की उदार व्याख्या करके विरासत में मिली संपत्ति को भी Strīdhana में जोड़ दिया, और उत्तराधिकार की कतार में विधवा (Patnī) व बेटी को दूर के पुरुष रिश्तेदारों (Agnates) से ऊपर रखा—हालांकि अलग-अलग शाखाओं में इस पर कानूनी बहसें चलती रहीं।',
           layer1_whatIsIt:
             'Turning from ritual to civil jurisprudence, the syllabus pairs **P. V. Kane’s *History of Dharmaśāstra* (Vol. I Pt. 1, pp. 501–520)** with **Vijñāneśvara’s *Mitākṣarā*** commentary on **Yājñavalkya Smṛti** (**Chapters 3 & 6**, ed. **Shashinath Jha 2002**; **G. B. Dinkar 1854**). Together these texts chart how Dharmaśāstra balanced patriarchal guardianship doctrines against progressively robust protections for **strīdhana** (women’s exclusive property), marital reciprocity, and the **widow’s priority right of inheritance** (*patnī* inheriting a sonless separated husband’s estate ahead of male agnates).',
           layer2_whyItMattersAndAnalogy:
@@ -437,6 +511,8 @@ const suite: CourseStudySuite = {
         'Examines the crowning philosophical dialogues featuring Vedic and classical women intellectuals: **Maitreyī and Yājñavalkya** (*Bṛhadāraṇyaka Upaniṣad* 2.4 & 4.5, **Devalkar & Deussen 1980**), **Gārgī Vācaknavī and Yājñavalkya** (*Bṛhadāraṇyaka Upaniṣad* 3.6.1, 3.8.3, 3.8.8, **Devalkar & Deussen 1980**), **Umā Haimavatī teaching Indra** (*Kena Upaniṣad* Chs. 3 & 4, **Charles Johnston 1920/2014**), and **Ubhaya Bhāratī’s debate with Ādi Śaṅkarācārya** (**V. R. Bhattacharya 1982**, p. 115; **Mādhava’s *Śaṅkaradigvijaya*** 1865).',
       simpleIntro:
         'Forget polite classroom recitals—Upaniṣadic philosophy thrives on fearless, razor-sharp debate, and women stand right at its center. In this unit, we witness four unforgettable philosophical encounters. Maitreyī pushes Yājñavalkya to reveal why we truly love anyone at all (for the sake of the Self) and why the highest reality defies labels (neti neti—not this, not this). Gārgī Vācaknavī corners Yājñavalkya in front of an entire royal court, relentlessly asking what supports the universe until he warns her not to overreach—and then comes back with two questions sharper than arrows. We also meet Umā Haimavatī teaching humbled male gods in the Kena Upaniṣad, and Ubhaya Bhāratī acting as judge—and fierce debater—against the great Śaṅkarācārya.',
+      simpleIntroHi:
+        'उपनिषदों के दर्शन को कोई शांत कक्षा का पाठ मत समझिए—यह निडर, धारदार बहस (Debate) की दुनिया है, और इसके केंद्र में महिलाएं खड़ी हैं। इस यूनिट में हम चार यादगार दार्शनिक मुठभेड़ों के गवाह बनते हैं। Maitreyī Yājñavalkya से पूछकर यह राज़ खुलवाती हैं कि हम अपनों से प्यार दरअसल भीतर के Ātman के लिए करते हैं और परम सत्य हर लेबल से परे (Neti Neti) है। Gārgī Vācaknavī भरे दरबार में Yājñavalkya से सवालों की झड़ी लगाकर ब्रह्म (Akṣara) की तह तक पहुंचती हैं; Umā Haimavatī घमंडी देवताओं को शिक्षा देती हैं; और Ubhaya Bhāratī महान Śaṅkarācārya को अनुभव के सवाल पर चुनौती देती हैं।',
       readingGuides: [
         {
           citation: 'Deussen, P., & Devalkar, V. M. (1980) — Sixty Upanishads (Maitreyī & Yājñavalkya, Bṛh. Up. 2.4 & 4.5)',
@@ -444,6 +520,10 @@ const suite: CourseStudySuite = {
             'Why do we love a spouse, children, or wealth? In one of philosophy’s deepest dialogues, Yājñavalkya tells Maitreyī we cherish them because the same inner Self (Ātman) shines through all of them—just as salt dissolves invisibly yet flavors every drop of water.',
           deepInsight:
             'The Maitreyī–Yājñavalkya dialogue develops the foundational ātmanaḥ kāmāya non-dual ethics and the salt-in-water metaphor, culminating in neti neti apophatic metaphysics when individual subject–object duality dissolves.',
+          simpleTakeawayHi:
+            'हम अपने जीवनसाथी, बच्चों या धन से प्यार क्यों करते हैं? दर्शन के सबसे गहरे संवादों में से एक में, Yājñavalkya Maitreyī को बताते हैं कि हम उन सबसे प्यार इसलिए करते हैं क्योंकि उन सबके भीतर वही एक Ātman चमक रहा है—ठीक वैसे ही जैसे पानी में घुला नमक दिखाई न देने पर भी हर बूंद को स्वाद देता है।',
+          deepInsightHi:
+            'Maitreyī–Yājñavalkya संवाद Ātmanaḥ Kāmāya के अद्वैत नैतिक सिद्धांत और नमक-जल (Saindhavaghana) की उपमा को विकसित करता है, जो द्वैत (Subject–Object Duality) के मिटने पर Neti Neti के निषेधात्मक तत्वज्ञान (Apophatic Metaphysics) तक पहुंचता है।',
         },
         {
           citation: 'Deussen, P., & Devalkar, V. M. (1980) — Sixty Upanishads (Gārgī & Yājñavalkya, Bṛh. Up. 3.6 & 3.8)',
@@ -451,6 +531,10 @@ const suite: CourseStudySuite = {
             'If water rests on air, air on space, and space on higher worlds, where does the chain finally stop? Gārgī Vācaknavī cross-examines Yājñavalkya like a master logician, pushing him past every cosmic layer until he must name the Imperishable (Akṣara)—before she declares no scholar in the hall can defeat him.',
           deepInsight:
             'Gārgī deploys an infinite-regress (anavasthā) dialectic across cosmic substrates (3.6) and follows up with two epistemological arrow-questions (3.8), compelling Yājñavalkya’s positive-negative definition of the timeless Akṣara.',
+          simpleTakeawayHi:
+            'अगर पानी हवा पर टिका है, हवा अंतरिक्ष पर, और अंतरिक्ष ऊंचे लोकों पर—तो आखिर यह सिलसिला कहां जाकर रुकता है? Gārgī Vācaknavī एक माहिर तर्कशास्त्री की तरह Yājñavalkya से जिरह करती हैं और हर ब्रह्मांडीय परत को पार करते हुए उनसे अविनाशी सत्य (Akṣara) का नाम बुलवा लेती हैं—और अंत में सभा में उनकी श्रेष्ठता घोषित करती हैं।',
+          deepInsightHi:
+            'Gārgī 3.6 में ब्रह्मांडीय आधारों के जरिए अनवस्था (Infinite Regress / Anavasthā) का तर्क चलाती हैं और फिर 3.8 में दो तीखे ज्ञानमीमांसीय "बाण-प्रश्न" दागती हैं, जिससे Yājñavalkya को काल से परे Akṣara की सकारात्मक-नकारात्मक परिभाषा देनी पड़ती है।',
         },
         {
           citation: 'Johnston, C. (1920/2014) — The Mukhya Upanishads (Kena Upaniṣad, Chs. 3–4: Umā & Indra)',
@@ -458,6 +542,10 @@ const suite: CourseStudySuite = {
             'After winning a battle, the proud Vedic gods boast of their strength—until a mysterious radiant spirit appears that neither Fire can burn nor Wind can blow away. Only Indra humbles himself enough to ask, and it is a luminous woman—Umā Haimavatī—who reveals that their power belonged to Brahman all along.',
           deepInsight:
             'Kena Upaniṣad 3–4 subverts patriarchal martial hubris by casting Umā Haimavatī as supreme Brahma-vidyā personified—instructing Indra that finite powers derive entirely from non-objectifiable transcendent consciousness.',
+          simpleTakeawayHi:
+            'एक युद्ध जीतने के बाद घमंडी वैदिक देवता अपनी ताकत पर इतराने लगते हैं—तभी एक रहस्यमयी दिव्य शक्ति (Yakṣa) प्रकट होती है जिसे न अग्नि जला पाती है और न वायु उड़ा पाती है। जब केवल इंद्र विनम्र होकर पूछते हैं, तो एक तेजस्वी स्त्री—Umā Haimavatī—उन्हें बताती हैं कि उनकी सारी शक्ति असल में Brahman की ही थी।',
+          deepInsightHi:
+            'Kena Upaniṣad के अध्याय 3–4 पितृसत्तात्मक युद्ध-अभिमान को उलट देते हैं, जहां Umā Haimavatī को साक्षात Brahma-vidyā के रूप में दिखाकर इंद्र को यह बोध कराया जाता है कि सीमित शक्तियां अज्ञेय परम चेतना से ही आती हैं।',
         },
         {
           citation: 'Bhattacharya, V. R. (1982) — Famous Indian Sages (p. 115: Bhāratī & Śaṅkarācārya)',
@@ -465,6 +553,10 @@ const suite: CourseStudySuite = {
             'When Maṇḍana Miśra and young philosopher Śaṅkarācārya held their legendary debate, Maṇḍana’s learned wife Ubhaya Bhāratī served as impartial judge. Even after her husband lost, she challenged Śaṅkara herself—forcing the celibate monk to admit there is an entire realm of human life and love he did not yet understand.',
           deepInsight:
             'Bhattacharya recounts the Ubhaya Bhāratī episode, showcasing a rare woman philosopher recognized as master of both Vedic śāstra and kāma-śāstra who humbled Advaita’s greatest champion on experiential completeness.',
+          simpleTakeawayHi:
+            'जब Maṇḍana Miśra और युवा दार्शनिक Śaṅkarācārya के बीच ऐतिहासिक शास्त्रार्थ हुआ, तो Maṇḍana की विदुषी पत्नी Ubhaya Bhāratī निष्पक्ष निर्णायक (Judge) बनीं। अपने पति की हार के बाद भी उन्होंने खुद Śaṅkara को चुनौती दी—और संन्यासी Śaṅkara को मानना पड़ा कि जीवन और प्रेम का एक पूरा क्षेत्र अभी उनके अनुभव से बाहर है।',
+          deepInsightHi:
+            'Bhattacharya Ubhaya Bhāratī के इस प्रसंग को सामने रखते हैं, जिसमें वे वैदिक Śāstra और Kāma-śāstra दोनों की विद्वान के रूप में Advaita के सबसे बड़े आचार्य को Experiential Completeness के प्रश्न पर निरुत्तर कर देती हैं।',
         },
         {
           citation: 'Mādhava (1865) — Śaṅkaradigvijaya (Bhāratī & Śaṅkarācārya Debate)',
@@ -472,6 +564,10 @@ const suite: CourseStudySuite = {
             'This classical traditional biography preserves the full drama of Ubhaya Bhāratī’s intellectual courage. Refusing to treat philosophy as dry, bloodless logic divorced from lived emotion, she challenges Śaṅkara with questions on love and household life—demonstrating a woman scholar’s fearless intellectual equality.',
           deepInsight:
             'Mādhava’s Śaṅkaradigvijaya narrates Ubhaya Bhāratī’s dual role as nyāya-arbiter and dialectical challenger, posing a profound critique of pure ascetic intellectualism’s claim to total human knowledge.',
+          simpleTakeawayHi:
+            'यह पारंपरिक जीवनचरित Ubhaya Bhāratī के बौद्धिक साहस को पूरे नाटकीय रूप में पेश करता है। दर्शन को मानवीय भावनाओं से कटे हुए सूखे तर्क की तरह देखने से मना करते हुए, वे प्रेम और गृहस्थ जीवन के सवालों से Śaṅkara को घेरती हैं—और एक महिला विद्वान की निडर बराबरी साबित करती हैं।',
+          deepInsightHi:
+            'Mādhava का Śaṅkaradigvijaya Ubhaya Bhāratī की दोहरी भूमिका—Nyāya-निर्णायक और तार्किक प्रतिद्वंद्वी—का वर्णन करता है, जो शुद्ध संन्यासी बौद्धिकता के संपूर्ण मानव ज्ञान के दावे पर गहरी समीक्षा प्रस्तुत करता है।',
         },
       ],
       concepts: [
@@ -479,6 +575,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Maitreyī–Yājñavalkya Dialogue: Ātmanaḥ Kāmāya, Salt Metaphor & Neti Neti (Bṛhadāraṇyaka 2.4 & 4.5)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Maitreyī धन ठुकराकर पूछती हैं, "जिससे मैं अमर (Amṛtā) न बनूं, उस धन का क्या करूं?" तब Yājñavalkya उन्हें Ātmanaḥ Kāmāya का सिद्धांत समझाते हैं: पति, पत्नी, बच्चे या संपत्ति अपने आप में प्यारे नहीं हैं, बल्कि सबके अंदर मौजूद Ātman के कारण ही प्यारे लगते हैं। जैसे ढोल, शंख या वीणा की आवाज़ को उसके स्रोत के बिना नहीं पकड़ा जा सकता, और पानी में घुला नमक हर जगह मौजूद रहता है, वैसे ही परम चेतना हर जगह है।',
+          simpleDeepHi:
+            'इस संवाद के अंत में एक क्रांतिकारी ज्ञानमीमांसीय प्रश्न उठता है: "Vijñātāram kena vijānīyāt?"—यानी जो सबको जानने वाला (Subject) है, उसे किस चीज़ से जाना जाए? जब कोई दूसरा विषय बचता ही नहीं, तो भाषा सीमित हो जाती है और दर्शन "Neti Neti" (न यह, न यह) की ओर मुड़ जाता है।',
           layer1_whatIsIt:
             'Recorded in two monumental versions in the *Bṛhadāraṇyaka Upaniṣad* (**2.4 and 4.5**, translated in **Devalkar & Deussen 1980**), the **Maitreyī–Yājñavalkya dialogue** begins with Maitreyī’s existential rejection of wealth (*vitta*): *“Of what use is that to me by which I shall not become immortal (*amṛtā*)?”* In response, Yājñavalkya reveals the central Upaniṣadic axis of value and reality: ***ātmanaḥ tu kāmāya sarvaṃ priyaṃ bhavati*** (“Truly, not for the sake of husband, wife, wealth, or gods is anything dear—everything is dear for the sake of the **Self / Ātman** alone”).',
           layer2_whyItMattersAndAnalogy:
@@ -496,6 +596,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Gārgī Vācaknavī–Yājñavalkya Debate: Regress of Substrates & the Imperishable Akṣara (Bṛhadāraṇyaka 3.6 & 3.8)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'राजा जनक की भरी सभा में Gārgī Vācaknavī "ओत-प्रोत" (ताने-बाने की तरह बुने होने) के रूपक से सवाल पूछती हैं: अगर सब कुछ पानी पर टिका है, तो पानी किस पर, हवा किस पर, और देवलोक किस पर टिका है? जब वह Brahmaloka से भी आगे पूछने लगती हैं, तो Yājñavalkya चेतावनी देते हैं (Mātiprākṣīḥ) कि सीमा से बाहर मत पूछो—पर राउंड 2 में Gārgī फिर दो सटीक बाण जैसे सवाल दागती हैं।',
+          simpleDeepHi:
+            'पहले दौर (3.6.1) में वे Ontological Infinite Regress दिखाती हैं; दूसरे दौर (3.8.3 और 3.8.8) में वे पूछती हैं कि भूत, भविष्य और वर्तमान किस पर बुने हैं (उत्तर: Ākāśa), और खुद Ākāśa किस पर टिका है? तब Yājñavalkya को Akṣara (अविनाशी) की व्याख्या करनी पड़ती है, जो न स्थूल है न सूक्ष्म, बल्कि हर व्यवस्था का अंतिम आधार है।',
           layer1_whatIsIt:
             'Set in King Janaka’s grand philosophical symposium (*Bṛhadāraṇyaka Upaniṣad* **3.6.1, 3.8.3, 3.8.8**, **Devalkar & Deussen 1980**), **Gārgī Vācaknavī** conducts the most incisive metaphysical cross-examination in the Upaniṣads. Using the textile metaphor of **warp and woof (*otaṃ ca protaṃ ca*)**, Gārgī pushes Yājñavalkya upward through cosmic elements until he stops her at *Brahmaloka* (**3.6.1**)—only for Gārgī to return in **3.8** armed with “two unfailing arrows” and extract the immortal apophatic definition of **Akṣara** (“The Imperishable”, **3.8.8**).',
           layer2_whyItMattersAndAnalogy:
@@ -513,6 +617,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Umā Haimavatī (Kena Up. 3–4) & Ubhaya Bhāratī’s Debate with Śaṅkarācārya (Śaṅkaradigvijaya; Bhattacharya 1982)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'यहां दो अलग-अलग सदियों की घटनाएं एक ही सच दिखाती हैं: देवराज इंद्र हों या अद्वैत के शिखर आचार्य Śaṅkara, दोनों को अपनी समझ की कमी एक महिला दार्शनिक के सामने ही दिखती है। Kena Upaniṣad (3–4) में Umā Haimavatī इंद्र का घमंड तोड़कर Brahman का ज्ञान देती हैं; वहीं Śaṅkaradigvijaya में Ubhaya Bhāratī पहले निष्पक्ष निर्णायक (Madhyastha) बनती हैं और फिर Ardhāṅginī होने के नाते शास्त्रार्थ में उतरती हैं।',
+          simpleDeepHi:
+            'Ubhaya Bhāratī का तर्क बेहद तीखा था: जब किसी विवाहित पुरुष की आधी देह (Ardhāṅginī) बाकी है, तो केवल पति को हराने से पूरी जीत नहीं होती! फिर वे Kāma-śāstra (प्रेम और गृहस्थ अनुभव) पर प्रश्न उठाकर यह साबित करती हैं कि अकेला संन्यासी तर्क पूरे मानवीय अनुभव का प्रतिनिधित्व नहीं कर सकता।',
           layer1_whatIsIt:
             'This concept unites two commanding female philosophical authorities who humble male cosmic/scholastic pride: **(1) Umā Haimavatī** in **Kena Upaniṣad Chapters 3–4 (`Charles Johnston 1920/2014`)**, who reveals to Indra—after Agni, Vāyu, and Indra himself fail before a mysterious **Yakṣa**—that the unknown power animating all divine faculties is **Brahman**; and **(2) Ubhaya Bhāratī** in **Mādhava’s *Śaṅkaradigvijaya* (1865)** and **V. R. Bhattacharya (1982, p. 115)**, who arbitrates the historic *śāstrārtha* between Maṇḍana Miśra and Ādi Śaṅkarācārya before personally debating Śaṅkara on **Kāma-śāstra** and holistic experiential knowledge.',
           layer2_whyItMattersAndAnalogy:
@@ -621,6 +729,8 @@ const suite: CourseStudySuite = {
         'Traces how the classical Vedic *ṛṣikā* and *brahmavādinī* heritage is reborn across medieval India’s vernacular Bhakti and Śaiva philosophical movements: **Āṇḍāḷ** (*Tiruppāvai*, **V. Rajagopalan**; *Nācciyār Tirumoḻi* context), **Akka Mahādevī** (*Vacanas*, **Vinaya Chaitanya 2017**; *Śūnya Sampādane* context), **Lal Ded / Lallā** (*I, Lalla*, **Ranjit Hoskote 2013**), **Mīrābāī** (**Usha Nilsson 1997**, pp. 1–15), and Vārkarī Sants **Janābāī and Kānhopātrā** (**Sarah Sellergren 1996**, pp. 213–238 [printed as 213–138 in syllabus PDF]).',
       simpleIntro:
         'Centuries after the Upaniṣads, when Sanskrit learning had largely closed its doors to women and lower castes, women across medieval India refused to stay silent. Singing in Tamil, Kannada, Kashmiri, Rajasthani, and Marathi, they turned everyday devotion (bhakti) into breathtaking, rebellious philosophy. This final unit enters their fearless world: Āṇḍāḷ and Mīrābāī claiming divine love above social rules; Akka Mahādevī and Lal Ded stripping away convention to express fearless Śaiva non-dualism; and Janābāī and Kānhopātrā—ordinary working women from marginalized castes—finding unshakeable spiritual equality right at the grindstone.',
+      simpleIntroHi:
+        'उपनिषदों के सदियों बाद, जब संस्कृत शिक्षा के दरवाज़े महिलाओं और निचली जातियों के लिए काफी हद तक बंद हो चुके थे, तब मध्यकालीन भारत की महिलाओं ने चुप बैठने से इनकार कर दिया। तमिल, कन्नड़, कश्मीरी, राजस्थानी और मराठी में गाते हुए उन्होंने रोज़मर्रा की Bhakti को निडर और बगावती दर्शन में बदल दिया। यह आखिरी यूनिट उनकी दुनिया में ले जाती है: Āṇḍāḷ और Mīrābāī सामाजिक नियमों से ऊपर उठकर ईश्वरीय प्रेम का दावा करती हैं; Akka Mahādevī और Lal Ded बाहरी दिखावे को छोड़कर Śaiva अद्वैत जीती हैं; और Janābāī व Kānhopātrā चक्की पीसते हुए आध्यात्मिक बराबरी का ऐलान करती हैं।',
       readingGuides: [
         {
           citation: 'Rajagopalan, V. — Tiruppāvai: Āṇḍāḷ’s Sublime Poetry of Mysticism',
@@ -628,6 +738,10 @@ const suite: CourseStudySuite = {
             'In early medieval Tamil Nadu, young poet-mystic Āṇḍāḷ refused human marriage and declared herself the bride of Viṣṇu. Her radiant Tiruppāvai verses weave waking up village friends at dawn into a joyful philosophy of shared community, divine longing, and spiritual autonomy beyond conventional family expectations.',
           deepInsight:
             'Āṇḍāḷ’s Tiruppāvai channels bridal mysticism (nāyikā-bhāva) in vernacular Tamil to assert female spiritual sovereignty, transforming Śrīvaiṣṇava theology into communal, egalitarian devotion.',
+          simpleTakeawayHi:
+            'तमिलनाडु की युवा कवयित्री-संत Āṇḍāḷ ने किसी इंसान से शादी करने से इनकार कर दिया और खुद को भगवान Viṣṇu की दुल्हन घोषित कर दिया। उनकी Tiruppāvai कविताएं भोर में गांव की सहेलियों को जगाने की कहानी के बहाने साझा समुदाय, ईश्वरीय प्रेम और पारिवारिक बंदिशों से आज़ाद आध्यात्मिक स्वायत्तता का सुंदर दर्शन बुनती हैं।',
+          deepInsightHi:
+            'Āṇḍāḷ की Tiruppāvai तमिल लोकभाषा में Bridal Mysticism (Nāyikā-bhāva) के ज़रिए महिला की आध्यात्मिक संप्रभुता स्थापित करती है और Śrīvaiṣṇava धर्मशास्त्र को सामुदायिक व समतावादी भक्ति में ढालती है।',
         },
         {
           citation: 'Chaitanya, V. (2017) — Songs for Śiva: Vacanas of Akka Mahādevī',
@@ -635,6 +749,10 @@ const suite: CourseStudySuite = {
             'Twelfth-century Kannada poet Akka Mahādevī walked out on a royal husband and even discarded clothing, declaring only Śiva—Lord White as Jasmine—was her true partner. Her raw, jewel-like vacana poems ask why society obsesses over outward appearances when genuine truth lives inside fearless sincerity.',
           deepInsight:
             'Akka Mahādevī’s Vīraśaiva vacanas unite radical anti-patriarchal renunciation with Śaiva non-dualism, dismantling gender binaries and ritual orthodoxy in direct, aphoristic Kannada prose-poetry.',
+          simpleTakeawayHi:
+            'बारहवीं सदी की कन्नड़ कवयित्री Akka Mahādevī ने एक राजा के महल और कपड़ों तक को त्याग दिया, और कहा कि केवल चमेली जैसे सफेद Śiva (Cennamallikārjuna) ही उनके सच्चे साथी हैं। उनके सीधे, हीरे जैसे चमकते Vacana सवाल करते हैं कि समाज बाहरी पहनावे में क्यों उलझा है जब असली सच निडर ईमानदारी में बसता है।',
+          deepInsightHi:
+            'Akka Mahādevī के Vīraśaiva Vacanas पितृसत्ता-विरोधी त्याग को Śaiva Non-dualism से जोड़ते हैं, और सरल कन्नड़ गद्य-काव्य में Gender Binaries और कर्मकांडी रूढ़ियों को तोड़ते हैं।',
         },
         {
           citation: 'Hoskote, R. (2013) — I, Lalla: The Poems of Lal Ded',
@@ -642,6 +760,10 @@ const suite: CourseStudySuite = {
             'Walking the valleys of fourteenth-century Kashmir after leaving an unhappy marriage, Lal Ded (Lallā) sang crisp, four-line vākhs mocking empty temple rituals and narrow sectarianism. She taught that God is neither hidden in stone idols nor far in heaven—truth breathes right inside your own awakened awareness.',
           deepInsight:
             'Hoskote’s translations reveal Lal Ded’s synthesis of Trika Kashmir Śaivism and vernacular egalitarianism, using mystical vākhs to critique priestly externalism and realize non-dual Śiva–śakti consciousness.',
+          simpleTakeawayHi:
+            'एक दुखद शादी छोड़कर चौदहवीं सदी के कश्मीर की वादियों में घूमती हुई Lal Ded (Lallā) ने चार-चार पंक्तियों के तीखे Vākhs गाए, जिनमें उन्होंने खोखले मंदिर के कर्मकांडों और संकीर्ण कट्टरता पर तंज कसा। उन्होंने सिखाया कि ईश्वर न पत्थर की मूर्ति में छुपा है न दूर आसमान में—सत्य आपकी अपनी जागी हुई सांसों और चेतना में बसता है।',
+          deepInsightHi:
+            'Ranjit Hoskote के अनुवाद Lal Ded के अंदर Trika Kashmir Śaivism और लोक समतावाद का अद्भुत संगम दिखाते हैं, जहां वे रहस्यमयी Vākhs के माध्यम से पुरोहिती आडंबर का विरोध करके अद्वैत Śiva–śakti चेतना का अनुभव कराती हैं।',
         },
         {
           citation: 'Nilsson, U. (1997) — Mīrā Bāī (pp. 1–15)',
@@ -649,6 +771,10 @@ const suite: CourseStudySuite = {
             'Born into a royal Rajput family, Mīrābāī defied palace rules, stepped into the streets with ordinary devotees, and sang passionately to Krishna even when relatives allegedly tried to poison her. Usha Nilsson traces how Mīrā’s songs of pure love (premabhakti) became an enduring symbol of women’s courage.',
           deepInsight:
             'Nilsson examines Mīrābāī’s hagiography and vernacular padāvalī, showing how ecstatic premabhakti subverted Rajput patriarchal honor codes and forged trans-caste spiritual solidarity.',
+          simpleTakeawayHi:
+            'एक राजपूत शाही परिवार में जन्मी Mīrābāī ने महल के नियम तोड़े, आम भक्तों के साथ सड़कों पर उतरीं और तब भी Krishna के गीत गाती रहीं जब रिश्तेदारों ने कथित तौर पर उन्हें ज़हर देने की कोशिश की। Usha Nilsson दिखाती हैं कि कैसे Mīrā के Premabhakti के गीत महिलाओं के साहस की अमर मिसाल बन गए।',
+          deepInsightHi:
+            'Nilsson Mīrābāī की जीवनकथा और लोकभाषा की Padāvalī का अध्ययन करती हैं, यह दिखाते हुए कि कैसे उनकी Premabhakti ने राजपूत पितृसत्तात्मक सम्मान संहिता (Kul-marjādā) को चुनौती दी और जाति-पांति से परे आध्यात्मिक एकजुटता बनाई।',
         },
         {
           citation: 'Sellergren, S. (1996) — Janābāī and Kānhopātrā: A Study of Two Women Sants',
@@ -656,6 +782,10 @@ const suite: CourseStudySuite = {
             'Janābāī was a lifelong household servant; Kānhopātrā was born into a courtesan community—both stood at the very bottom of caste and gender ladders. Sellergren shows how their Marathi abhaṅga songs imagine God literally helping Janābāī grind grain and welcoming Kānhopātrā as an equal, turning daily labor into liberation.',
           deepInsight:
             'Sellergren contrasts the Vārkarī sants Janābāī and Kānhopātrā to illuminate subaltern female bhakti: validating domestic toil and stigmatized bodies as sites of direct divine intimacy and anti-caste resistance.',
+          simpleTakeawayHi:
+            'Janābāī जिंदगी भर एक घरेलू सेविका (Dāsī) रहीं और Kānhopātrā एक गणिका (Courtesan) के परिवार में पैदा हुईं—दोनों जाति और लिंग की सीढ़ी में सबसे नीचे थीं। Sarah Sellergren दिखाती हैं कि उनके मराठी Abhaṅgas में भगवान खुद Janābāī के साथ चक्की पीसने आते हैं और Kānhopātrā को बराबरी से अपनाते हैं, जिससे रोज़मर्रा का श्रम ही मुक्ति बन जाता है।',
+          deepInsightHi:
+            'Sellergren वारकरी संतों Janābāī और Kānhopātrā की तुलना करके Subaltern Female Bhakti को उजागर करती हैं: यह परंपरा घरेलू मेहनत और समाज द्वारा कलंकित शरीर को भी सीधे ईश्वरीय सामीप्य और जाति-विरोधी प्रतिरोध का केंद्र बनाती है।',
         },
       ],
       concepts: [
@@ -663,6 +793,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Bridal Mysticism & Anti-Patriarchal Sovereignty: Āṇḍāḷ (Tiruppāvai) & Mīrābāī (Premabhakti)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'जब समाज में एक औरत की पहचान पिता या पति के नाम से तय होती थी, तब यह कहना कि "मेरा एकमात्र सच्चा पति ईश्वर है" कोई डरपोक पलायन नहीं, बल्कि आज़ादी का बहुत बड़ा ऐलान था। Āṇḍāḷ ने Mārkaḻi महीने में Pāvai व्रत के 30 गीतों (Tiruppāvai) में यह रास्ता अपनाया, और सदियों बाद Mīrābāī ने गिरधर गोपाल की Premabhakti से शाही कुल-मर्यादा और जाति की दीवारें तोड़ दीं।',
+          simpleDeepHi:
+            'Rajagopalan और Nilsson (1997) दोनों इस Bridal Mysticism की अलग-अलग परतें दिखाते हैं: Āṇḍāḷ (विशेषकर पद 29) में यह Śrīvaiṣṇava परंपरा के आपसी सेवा भाव (Śeṣatva) को रचता है, जबकि Mīrābāī में यह सीधे राजपूत सत्ता और सामाजिक बहिष्कार के खिलाफ खुला विद्रोह बन जाता है।',
           layer1_whatIsIt:
             'Though separated by centuries and region, Tamil Śrīvaiṣṇava mystic **Āṇḍāḷ** (*Tiruppāvai*, **V. Rajagopalan**; *Nācciyār Tirumoḻi*) and 16th-century Rajasthani poet-philosopher **Mīrābāī** (**Usha Nilsson 1997, pp. 1–15**) share a radical philosophical strategy: **refusing ordinary mortal marriage and patriarchal enclosure by claiming the Supreme Divine (Raṅganātha/Kṛṣṇa) as sole Beloved and Husband**. In *Tiruppāvai*, Āṇḍāḷ converts an ancient maiden rain-and-prosperity rite (*pāvai nonbu*) into a collective cosmic awakening toward *śeṣatva* (joyful service and union with Nārāyaṇa), while Mīrābāī defies Mewar’s royal *kul-marjādā* (clan honor) through fearless public **premabhakti** (love-devotion).',
           layer2_whyItMattersAndAnalogy:
@@ -680,6 +814,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Śaiva Non-Dualism & Radical Renunciation: Akka Mahādevī (Vacanas) & Lal Ded (Vākhs)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अगर कोई भक्ति को मंदिर की दीवारों या कपड़ों से नापे, तो Akka Mahādevī और Lal Ded उन पैमानों को ध्वस्त कर देती हैं। कर्नाटक की Vīraśaiva संत Akka Mahādevī ने राजा कौशिक का महल छोड़कर Digambara (आकाश को वस्त्र मानकर) जीवन अपनाया और अपने Vacanas में केवल Cennamallikārjuna को सच्चा स्वामी कहा; वहीं कश्मीर की Lal Ded ने अपने Vākhs में भीतर की Prāṇa साधना और आत्म-ज्ञान पर ज़ोर दिया।',
+          simpleDeepHi:
+            'Chaitanya (2017) और Hoskote (2013) दोनों के अलग दार्शनिक आधार सामने रखते हैं: Akka Mahādevī का Vīraśaivism नश्वर पति के बजाय अनंत शून्य (Bayalu) से जुड़ाव मानता है, जबकि Lal Ded का Trika Śaivism बाहरी पूजा को नकार कर अपने भीतर Śiva को पहचानने (Recognition) की बात करता है।',
           layer1_whatIsIt:
             'Representing two distinct medieval Śaiva philosophies, **Akka Mahādevī** (*12th-c. Karnataka Vīraśaivism*, **Vinaya Chaitanya 2017, *Songs for Siva***) and **Lal Ded / Lallā** (*14th-c. Kashmir Trika Śaivism*, **Ranjit Hoskote 2013, *I, Lalla***) both walked away from stifling marriages and cast off social clothing/conventions to articulate fierce, non-dual direct realization. Akka Mahādevī sings **vacanas** to **Cennamallikārjuna** (“Lord White as Jasmine”) culminating in Vīraśaiva *bayalu* (Void-Union), while Lal Ded utters **vākhs** rooted in **Kashmiri Śaiva Pratyabhijñā** (inner recognition of Śiva within breath, heart, and cosmos).',
           layer2_whyItMattersAndAnalogy:
@@ -697,6 +835,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Subaltern Vārkarī Philosophy: Janābāī and Kānhopātrā (Sarah Sellergren 1996)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Mīrā या Akka तो महल छोड़कर बाहर निकल सकती थीं—पर एक गरीब नौकरानी (Janābāī) या तिरस्कृत नर्तकी की बेटी (Kānhopātrā) कहां जाती? Janābāī अपनी चक्की (Jāte), झाड़ू और गोबर के काम के पास ही डटी रहीं और अपने Abhaṅgas में गाया कि पंढरपुर के Viṭṭhala खुद आकर उनके साथ आटा पीसते हैं और कपड़ों में जुएं चुनते हैं। वहीं Kānhopātrā ने शाही दबाव से बचने के लिए Viṭṭhala को "Patitapāvana" (गिरों को उठाने वाला) कहकर चुनौती दी।',
+          simpleDeepHi:
+            'Sarah Sellergren (1996) दोनों वारकरी संतों के बीच सूक्ष्म फर्क दिखाती हैं: Janābāī घर के सबसे निचले शारीरिक श्रम को ही Advaita-bhakti का पवित्र मंच बना देती हैं, जबकि Kānhopātrā सामाजिक कलंक और जबरदस्ती के खिलाफ भगवान की नैतिक प्रतिज्ञा की दुहाई देकर समान सम्मान हासिल करती हैं।',
           layer1_whatIsIt:
             'In *“Janabai and Kanhopatra: A Study of Two Women Sants”* (**Sarah Sellergren 1996**, in Anne Feldhaus ed., *Images of Women in Maharashtrian Literature and Religion*, pp. 213–238 [listed as 213–138 in DU PDF]), we encounter two marginalized women inside the Marathi **Vārkarī** *bhakti* movement centered on **Viṭṭhala (Viṭhobā)** of Paṇḍharpur: **Janābāī** (*c. 13th–14th c.*, an orphaned *śūdra* maidservant/*dāsī* in Sant Nāmdev’s household) and **Kānhopātrā** (*15th c.*, a courtesan’s daughter who fled forced patronage into Viṭṭhala’s shrine). Both convert oppressed social existence into daring Marathi **abhaṅgas** that challenge Brahmanical purity norms and patriarchal violence.',
           layer2_whyItMattersAndAnalogy:

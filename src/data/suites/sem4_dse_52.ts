@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Pick up your smartphone for a moment: is it just a neutral plastic hammer you control whenever you want, or does it quietly redesign how you sleep, vote, remember, and treat friends? Philosophy of Technology refuses the lazy slogan that ’tools are neutral and only users matter.’ Across four units, you begin with Martin Heidegger’s famous warning that modern technology treats forests, rivers, and even human attention as ’standing-reserve’ fuel—alongside Andrew Feenberg’s hopeful plan to democratize tech design. Next, you ask whether modern science and engineering have fused into ’technoscience’ and whether experts should rule society. Finally, you examine Albert Borgmann’s push for meaningful rituals over instant convenience, Shannon Vallor’s digital virtues, Don Ihde’s bodily mediation, and Bernard Stiegler’s claim that humans have been shaped by tools from day one.',
+    simpleOverviewHi:
+      'ज़रा एक पल के लिए अपना स्मार्टफोन हाथ में लेकर सोचिए: क्या यह सिर्फ एक प्लास्टिक के हथौड़े जैसा तटस्थ औज़ार है जिसे आप जब चाहें चलाते हैं, या यह चुपचाप तय कर रहा है कि आप कब सोते हैं, किसे वोट देते हैं, क्या याद रखते हैं और दोस्तों से कैसे बात करते हैं? **Philosophy of Technology** इस आसान जुमले को नहीं मानती कि ’औज़ार तो तटस्थ होते हैं, बस इस्तेमाल करने वाले अच्छे-बुरे होते हैं’। इन चार units में आप सबसे पहले **Martin Heidegger** की चेतावनी पढ़ेंगे कि आधुनिक तकनीक जंगल, नदी और इंसानी ध्यान को भी बस खर्च करने वाले ईंधन (`standing-reserve`) में बदल देती है — और इसके जवाब में **Andrew Feenberg** का योजना-पत्र देखेंगे कि आम लोग तकनीकी डिज़ाइन को लोकतांत्रिक बना सकते हैं। फिर आप **technoscience** और विशेषज्ञों के राज (**technocracy**) पर सवाल उठाएंगे, और आखिर में Albert Borgmann, Shannon Vallor, Don Ihde और Bernard Stiegler के साथ समझेंगे कि सुविधा, डिजिटल गुण, शारीरिक अनुभव और हमारी याददाश्त तकनीक से किस तरह बुनी हुई हैं।',
     whatIsIt:
       '**Philosophy of Technology (`DU DSE 52 / CBCS PHIL 434`, 4 Credits)** investigates what technology *is*, how it reshapes scientific inquiry and democratic politics, and how artifacts mediate human perception, moral character, and historical memory. Far from treating technology as a mere collection of neutral tools, the course traces the shift from classical existential critiques (**Martin Heidegger’s** *Gestell*, **Albert Borgmann’s** *device paradigm*) and critical theory (**Andrew Feenberg’s** *technical code*) to contemporary studies of **technoscience** (**Bernadette Bensaude-Vincent & Sacha Loeve**), **technocracy** (**Val Dusek**), **technomoral virtues** (**Shannon Vallor**), **postphenomenology** (**Don Ihde / Peter-Paul Verbeek**), and **originary technicity** (**Bernard Stiegler**).',
     whyItMatters:
@@ -58,6 +60,8 @@ const suite: CourseStudySuite = {
         'Unit 1 examines the definition, conceptualization, and competing theoretical frameworks of technology. Starting from **Val Dusek’s (2006, pp. 26–36)** analytical taxonomy (technology as hardware, rules, and system) and the triadic debate across instrumentalism, determinism/substantivism, and social constructivism, it moves into **Martin Heidegger’s (1977, pp. 3–35)** ontological inquiry into *The Question Concerning Technology* (*alētheia*, *poiēsis*, *Herausfordern*, *Bestand*, and *Gestell*) and **Andrew Feenberg’s (2002, pp. 67–82, 146–153)** *Critical Theory of Technology* (technical codes, formal bias, primary/secondary instrumentalization, and democratic rationalization).',
       simpleIntro:
         'We usually assume technology is just a bag of neutral gadgets: a knife can slice bread or hurt someone, and that’s all there is to it. Yet look how differently you spend evenings now compared to twenty years ago! This opening unit contrasts three big ways of understanding technology—instrumental (neutral tools), substantive (technology has its own runaway logic), and critical (design reflects power, yet can be reshaped). You read Martin Heidegger’s profound essay asking what the ’essence’ of technology truly is, Val Dusek’s clear map of rival theories, and Andrew Feenberg showing how ordinary citizens can push back against unfair ’technical codes.’',
+      simpleIntroHi:
+        'हम आम तौर पर तकनीक को तटस्थ गैजेट्स का एक झोला समझते हैं: चाकू से सब्जी भी काट सकते हैं और किसी को चोट भी पहुंचा सकते हैं, बस इतना ही। लेकिन ज़रा सोचिए कि बीस साल पहले की तुलना में आज आपकी शामें कितनी अलग तरीके से बीतती हैं! यह शुरुआती unit तकनीक को समझने के तीन बड़े नजरियों में फर्क करता है — **instrumental** (तटस्थ औज़ार), **substantive** (तकनीक की अपनी बेकाबू चाल), और **critical** (डिज़ाइन में सत्ता छिपी होती है, पर उसे बदला जा सकता है)। आप Heidegger का गहरा निबंध, Val Dusek का साफ नक्शा, और Feenberg का तरीका पढ़ेंगे कि आम नागरिक गलत **’technical codes’** के खिलाफ कैसे आवाज़ उठा सकते हैं।',
       readingGuides: [
         {
           citation: 'Heidegger, M. (1977) — The Question Concerning Technology',
@@ -65,6 +69,10 @@ const suite: CourseStudySuite = {
             'A wooden windmill lets the wind blow naturally, whereas a hydroelectric dam forces a river to stay on standby as stored kilowatts. Heidegger says modern technology’s true essence is not wires and steel, but a mindset (’Enframing’ / Gestell) that sees the whole world—and even people—only as raw stock waiting to be optimized.',
           deepInsight:
             'Heidegger argues the essence of technology is nothing technological, contrasting ancient poiēsis (bringing-forth) with modern ’challenging-forth,’ which reduces nature to Bestand (’standing-reserve’) under the destiny of Gestell (Enframing). Yet recognizing this framing opens a ’saving power’ through poetic openness rather than Luddite rejection.',
+          simpleTakeawayHi:
+            'लकड़ी की पवनचक्की हवा को अपने हिसाब से बहने देती है, जबकि एक बड़ा हाइड्रोइलेक्ट्रिक बांध नदी को रोककर उससे बिजली का भंडार निचोड़ने पर मजबूर करता है। Heidegger कहते हैं कि आधुनिक तकनीक का असली सार तार और लोहा नहीं, बल्कि एक नजरिया (**Enframing / `Gestell`**) है जो पूरी प्रकृति — और खुद इंसान — को सिर्फ इस्तेमाल होने वाले कच्चे माल के रूप में देखता है।',
+          deepInsightHi:
+            'Heidegger तर्क देते हैं कि तकनीक का सार कोई तकनीकी चीज़ नहीं है; वे प्राचीन **poiēsis** (प्राकृतिक ढंग से प्रकट होना) की तुलना आधुनिक **challenging-forth** से करते हैं जो **Gestell** के तहत दुनिया को **Bestand (`standing-reserve`)** बना देता है। हालांकि इस खतरे को पहचान लेना ही यांत्रिक विरोध से अलग एक **saving power** का रास्ता भी खोलता है।',
         },
         {
           citation: 'Dusek, V. (2006) — Philosophy of Technology: An Introduction (pp. 26–36)',
@@ -72,6 +80,10 @@ const suite: CourseStudySuite = {
             'Do we steer our gadgets, or do our gadgets steer us? Val Dusek maps out the main camps in clear terms: ’instrumentalists’ say tools are neutral helpers; ’determinists’ say machines reshape society on their own; and ’social constructivists’ point out that human politics, profits, and debates influence which designs win out.',
           deepInsight:
             'Dusek introduces foundational taxonomies—instrumental, substantive/determinist, and social-constructivist/critical theories—clarifying how debates over technological autonomy versus human agency frame contemporary ethics, policy, and engineering studies.',
+          simpleTakeawayHi:
+            'क्या हम अपने गैजेट्स को चलाते हैं, या गैजेट्स हमें चलाते हैं? Val Dusek इस बहस के मुख्य खेमों का साफ नक्शा खींचते हैं: **instrumentalists** कहते हैं कि औज़ार तटस्थ मददगार हैं; **determinists** कहते हैं कि मशीनें अपने आप समाज को बदलती हैं; और **social constructivists** दिखाते हैं कि राजनीति, मुनाफा और बहसें तय करती हैं कि कौन-सा डिज़ाइन जीतेगा।',
+          deepInsightHi:
+            'Dusek **instrumental**, **substantive/determinist**, और **social-constructivist/critical** सिद्धांतों का बुनियादी वर्गीकरण समझाते हैं — यह स्पष्ट करते हुए कि तकनीक की अपनी स्वायत्तता बनाम इंसान के चुनाव की बहस आज की नीतियों, नैतिकता और इंजीनियरिंग अध्ययन को कैसे दिशा देती है।',
         },
         {
           citation: 'Feenberg, A. (2002) — Critical Theory of Technology',
@@ -79,6 +91,10 @@ const suite: CourseStudySuite = {
             'If an apartment door is built too narrow for wheelchairs, it silently discriminates without ever passing an explicit rule. Andrew Feenberg calls these hidden social choices ’technical codes’—and argues that technology is neither neutral nor hopeless fate, because workers, patients, and users can push to redesign fairer systems.',
           deepInsight:
             'Bridging Marcuse and science-and-technology studies, Feenberg critiques both neutralist instrumentalism and Heideggerian fatalism. By introducing ’formal bias’ and ’technical code,’ he demonstrates how capitalist power embeds values into efficiency standards—and how ’democratic rationalization’ enables subaltern agency to reshape technical design.',
+          simpleTakeawayHi:
+            'अगर किसी इमारत का दरवाज़ा व्हीलचेयर के लिए बहुत संकरा बनाया जाए, तो वह बिना कोई कानून बनाए ही भेदभाव करता है। Andrew Feenberg इन छिपे हुए सामाजिक फैसलों को **’technical codes’** कहते हैं — और दिखाते हैं कि तकनीक न तो तटस्थ है और न ही अटल किस्मत, क्योंकि मज़दूर, मरीज़ और आम उपयोगकर्ता मिलकर इसे ज़्यादा न्यायपूर्ण तरीके से फिर से डिज़ाइन करवा सकते हैं।',
+          deepInsightHi:
+            'Marcuse और STS को जोड़ते हुए Feenberg तटस्थ **instrumentalism** और Heideggerian निराशावाद दोनों की आलोचना करते हैं। **Formal bias** और **technical code** की अवधारणाओं से वे दिखाते हैं कि पूंजीवादी सत्ता ’efficiency’ के नाम पर अपने मूल्य डिज़ाइन में भरती है — जिसे **democratic rationalization** से बदला जा सकता है।',
         },
       ],
       concepts: [
@@ -86,6 +102,10 @@ const suite: CourseStudySuite = {
           id: 'sem4_dse52_u1_c1',
           name: 'Instrumental, Substantive, and Critical Theories of Technology (Dusek 2006 & Feenberg 2002)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'दार्शनिक तकनीक के सिद्धांतों को दो सवालों पर बांटते हैं: क्या इंसान तकनीक को काबू में रखता है या तकनीक इंसान को (**autonomy**), और क्या तकनीक नैतिक रूप से तटस्थ है या उसमें मूल्य भरे होते हैं (**value-neutrality**)? ’बंदूकें नहीं मारतीं, लोग मारते हैं’ वाला विचार **Instrumentalism** है, जबकि यह सोचना कि स्मार्टफोन या कोयला संयंत्र खुद हमारे जीवन की दिशा तय कर देते हैं, **Substantivism** के करीब जाता है।',
+          simpleDeepHi:
+            '**Dusek (2006, pp. 26–36)** दिखाते हैं कि तकनीक को सिर्फ ’हार्डवेयर’ कहना अधूरा है — एयर ट्रैफिक कंट्रोल और नियमों के बिना हवाई जहाज नहीं उड़ सकता, इसलिए तकनीक में **software/rules** और सामाजिक सिस्टम भी शामिल हैं। इस आधार पर 2×2 मैट्रिक्स में **Instrumentalism** (तटस्थ+नियंत्रित), **Determinism** (तटस्थ+स्वायत्त), **Substantivism** (मूल्य-युक्त+स्वायत्त), और **Critical Theory** (मूल्य-युक्त+परिवर्तनशील) को अलग समझा जा सकता है।',
           layer1_whatIsIt:
             'Philosophers classify views of technology along two axes—**autonomy** (do humans control technology or does it control us?) and **value-neutrality** (is technology morally neutral or inherently value-laden?). **Instrumentalism** treats technology as neutral tools under human control; **Substantivism** sees technology as an autonomous, value-shaping force that overrides human ends; **Critical Theory** (`Feenberg 2002`) argues technology is value-laden yet *not* autonomous, because social struggles shape its very design.',
           layer2_whyItMattersAndAnalogy:
@@ -104,6 +124,10 @@ const suite: CourseStudySuite = {
           id: 'sem4_dse52_u1_c2',
           name: 'Heidegger’s Essence of Technology: Poiēsis, Challenging-Forth, Bestand, and Gestell',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**Martin Heidegger (1977)** का प्रसिद्ध वाक्य है कि ’तकनीक का सार कोई तकनीकी चीज़ नहीं है’। एक पुरानी पवनचक्की या पत्थर का पुल नदी और हवा के साथ तालमेल रखता है, जबकि एक आधुनिक हाइड्रोइलेक्ट्रिक बांध पूरी राइन नदी को बस बिजली बनाने की टंकी में बदल देता है — यही आधुनिक नज़रिया दुनिया को खुलेपन के बजाय सिर्फ उपयोग के लिए तैयार स्टॉक समझता है।',
+          simpleDeepHi:
+            '**Heidegger (1977, pp. 3–35)** के अनुसार ’तकनीक एक साधन है’ यह कहना सतही तौर पर सही (*richtig*) है, लेकिन गहराई से सच (*wahr*) नहीं। तकनीक **alētheia (revealing)** का एक तरीका है: प्राचीन **poiēsis** चीज़ों को खिलने देता था, जबकि आधुनिक **Herausfordern (`challenging-forth`)** **Gestell (Enframing)** के अधीन सब कुछ को **Bestand (`standing-reserve`)** यानी हर समय ऑर्डर पर हाज़िर संसाधन बना देता है।',
           layer1_whatIsIt:
             'In *The Question Concerning Technology* (`1977, pp. 3–35`), **Martin Heidegger** argues that “the essence of technology is by no means anything technological.” Technology is not merely an instrument (`means to an end`) nor a human activity; at a deeper ontological level, it is a **mode of revealing (*alētheia* / unconcealment)**. Modern technology reveals reality not gently like ancient craft (*poiēsis*), but through an aggressive **challenging-forth (*Herausfordern*)** that reduces both nature and humanity to **standing-reserve (*Bestand*)** under the sway of **Enframing (*Gestell*)**.',
           layer2_whyItMattersAndAnalogy:
@@ -122,6 +146,10 @@ const suite: CourseStudySuite = {
           id: 'sem4_dse52_u1_c3',
           name: 'Feenberg’s Technical Code, Formal Bias, and Democratic Rationalization',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '**Andrew Feenberg (2002)** बताते हैं कि कैसे सामाजिक ताकत और राजनीति तकनीक के डिज़ाइन के अंदर ही जम जाती है, जिसे वे **technical code** कहते हैं। 19वीं सदी की फैक्ट्री मशीनों में छोटे लीवर बच्चों की ऊँचाई के हिसाब से लगाए जाते थे, और आज कई वेबसाइट्स डिफॉल्ट रूप से डेटा निकालने के लिए डिज़ाइन होती हैं — भौतिकी के किसी नियम ने ऐसा करने को नहीं कहा, बल्कि मुनाफे और सत्ता के चुनाव ने किया।',
+          simpleDeepHi:
+            '**Feenberg (2002, pp. 67–82, 146–153)** **Instrumentalization Theory** में दो स्तर बताते हैं: **Primary Instrumentalization** प्रकृति के किसी हिस्से को उसके संदर्भ से काटकर उपयोगी गुण निकालता है, और **Secondary Instrumentalization** उसमें सामाजिक-नैतिक मूल्य भरता है। यही प्रक्रिया **formal bias** पैदा करती है जिसे आम नागरिक विरोध और संवाद यानी **Democratic Rationalization** से बदल सकते हैं।',
           layer1_whatIsIt:
             'In *Critical Theory of Technology* (`2002, pp. 67–82, 146–153`), **Andrew Feenberg** develops a non-essentialist alternative to both naive instrumentalism and Heideggerian fatalism. He argues that social values and power relations become congealed inside technical designs as a **technical code**, producing **formal bias** inside seemingly objective standards of “efficiency.” Yet because technologies are **underdetermined**, citizens and workers can contest and redesign them through **democratic (or subversive) rationalization**.',
           layer2_whyItMattersAndAnalogy:
@@ -224,6 +252,8 @@ const suite: CourseStudySuite = {
         'Unit 2 investigates the epistemological, ontological, and political intersections of science and technology. **Bernadette Bensaude-Vincent and Sacha Loeve (2018, pp. 169–186)** challenge the classical hierarchy between pure science and applied technology, developing a rigorous philosophy of **technosciences** grounded in *phenomenotechnique*, object ontologies, and modes of existence. **Val Dusek (2006, pp. 38–52)** analyzes **technocracy**—the historical and philosophical thesis that scientific-technical experts should replace political contestation with neutral administrative optimization.',
       simpleIntro:
         'In old textbooks, ’pure science’ wore a white lab coat discovering nature’s secrets first, while ’technology’ came later as simple engineering applying those formulas. Today—look at gene editing, particle accelerators, or AI labs—you cannot do the science without huge machines, and the machines depend directly on cutting-edge theory! This unit explores that fusion, called ’technoscience.’ Bensaude-Vincent and Loeve explain why modern labs invent new hybrid objects (like synthetic plastics or engineered microbes) rather than merely observing untouched nature, while Val Dusek investigates ’technocracy’—asking what happens to democracy when experts claim only technical specialists should make public decisions.',
+      simpleIntroHi:
+        'पुरानी किताबों में ’शुद्ध विज्ञान’ सफेद कोट पहनकर प्रकृति के राज़ खोजता था, और ’तकनीक’ बाद में इंजीनियरिंग बनकर बस उन फॉर्मूलों को लागू करती थी। आज के दौर में — CRISPR जीन एडिटिंग, पार्टिकल एक्सेलेरेटर या AI लैब्स को देखिए — आप बड़ी मशीनों के बिना विज्ञान नहीं कर सकते, और वे मशीनें सीधे नई थ्योरी पर टिकी हैं! यह unit इसी मेल, यानी **’technoscience’**, की पड़ताल करता है: Bensaude-Vincent और Loeve समझाते हैं कि आधुनिक लैब प्रकृति को सिर्फ देखती नहीं बल्कि नई संकर चीज़ें गढ़ती है, जबकि Val Dusek **’technocracy’** पर सवाल उठाते हैं कि अगर समाज के फैसले सिर्फ विशेषज्ञों के हाथ में दे दिए जाएं तो लोकतंत्र का क्या होगा।',
       readingGuides: [
         {
           citation: 'Bensaude-Vincent, B., & Loeve, S. (2018) — Toward a Philosophy of Technosciences',
@@ -231,6 +261,10 @@ const suite: CourseStudySuite = {
             'Classical physics tried to uncover universal laws in nature, while modern ’technoscience’—think CRISPR or nanomaterials—actively builds new things in order to know them. Knowing and making have fused so tightly that lab objects live double lives as scientific puzzles, commercial patents, and public debates all at once.',
           deepInsight:
             'Rejecting the linear ’applied science’ model, Bensaude-Vincent and Loeve theorize technoscience as an irreducible entanglement of knowing and making. Drawing on Simondon and Latour, they examine the distinctive ontology of technoscientific objects—hybrid entities characterized by iterative design, socio-ecological embeddedness, and multiple modes of existence.',
+          simpleTakeawayHi:
+            'पुरानी भौतिकी प्रकृति में छिपे सार्वभौमिक नियम खोजती थी, जबकि आज का **technoscience** — जैसे नैनोमटेरियल्स या सिंथेटिक बायोलॉजी — किसी चीज़ को जानने के लिए पहले उसे खुद बनाता है। जानना और बनाना आपस में इतने गुंथ गए हैं कि लैब में बनी चीज़ें एक साथ वैज्ञानिक पहेली, कमर्शियल पेटेंट और सार्वजनिक बहस का मुद्दा होती हैं।',
+          deepInsightHi:
+            'सीधे-सादे ’applied science’ मॉडल को नकारते हुए Bensaude-Vincent और Loeve **technoscience** को जानने और बनाने के अटूट मिलन के रूप में समझते हैं। Simondon और Latour के विचारों से वे **technoscientific objects** की खास सत्ता जांचते हैं — जो लगातार डिज़ाइन होने वाली, समाज-पर्यावरण से जुड़ी और कई अस्तित्व-रूपों वाली संकर इकाइयाँ हैं।',
         },
         {
           citation: 'Dusek, V. (2006) — Technocracy (pp. 38–52)',
@@ -238,6 +272,10 @@ const suite: CourseStudySuite = {
             'Should economists, engineers, and algorithms run society instead of messy voters and politicians? Dusek explores ’technocracy’—the dream of rule by technical experts—showing why smart specialists are great at measuring efficiency, yet terrible at deciding deep moral questions about fairness, risk, and what kind of life a community actually wants.',
           deepInsight:
             'Dusek traces the intellectual history of technocracy from Saint-Simon and Veblen to modern managerial governance, analyzing the tension between expert authority and democratic accountability. Exposing how ’value-free’ optimization disguises normative choices, he defends participatory oversight over risk and public infrastructure.',
+          simpleTakeawayHi:
+            'क्या उलझे हुए मतदाताओं और नेताओं की जगह अर्थशास्त्रियों, इंजीनियरों और एल्गोरिद्म को देश चलाना चाहिए? Dusek **technocracy** — यानी तकनीकी विशेषज्ञों के शासन — का विश्लेषण करते हुए दिखाते हैं कि विशेषज्ञ काम की रफ्तार और लागत तो बखूबी नाप सकते हैं, लेकिन न्याय, जोखिम और समाज कैसा होना चाहिए जैसे नैतिक सवालों का फैसला उनके गणित से नहीं हो सकता।',
+          deepInsightHi:
+            'Dusek Saint-Simon और Veblen से लेकर आधुनिक मैनेजरियल शासन तक **technocracy** का इतिहास टटोलते हैं और विशेषज्ञ अधिकार बनाम लोकतांत्रिक जवाबदेही के टकराव को उजागर करते हैं। यह दिखाकर कि ’तटस्थ optimization’ के भीतर मूल्य-आधारित फैसले छिपे होते हैं, वे जोखिम और जन-सुविधाओं पर लोकतांत्रिक निगरानी का बचाव करते हैं।',
         },
       ],
       concepts: [
@@ -245,6 +283,10 @@ const suite: CourseStudySuite = {
           id: 'sem4_dse52_u2_c1',
           name: 'From Applied Science to Technoscience (Bensaude-Vincent & Loeve 2018)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'पारंपरिक **linear model** मानता था कि शुद्ध विज्ञान पहले सच खोजता है (`theoria`) और तकनीक बाद में उसका इस्तेमाल करती है (`techne`)। लेकिन नैनोटेक्नोलॉजी में स्कैनिंग टनलिंग माइक्रोस्कोप (STM) को देखिए: वही मशीन एक साथ परमाणु को *देखती* भी है और उसे *खिसकाकर* नए अणु *बनाती* भी है — यहाँ देखना (विज्ञान) और बनाना (तकनीक) एक ही काम में मिल चुके हैं।',
+          simpleDeepHi:
+            '**Bensaude-Vincent और Loeve (2018)** के अनुसार आधुनिक **technosciences** (जिसे वे बहुवचन में पढ़ते हैं) में **theoria** और **techne** की पुरानी ऊँच-नीच टूट चुकी है। Bachelard के **phenomenotechnique** से प्रेरित होकर वे दिखाते हैं कि प्रयोगशाला के उपकरण पहले से मौजूद प्रकृति की नकल नहीं करते, बल्कि सक्रिय रूप से नई घटनाएं गढ़कर ही उन्हें जानते हैं।',
           layer1_whatIsIt:
             'The classical **linear model** holds that pure science discovers timeless truths (`theoria`), and technology merely applies them afterward (`techne`). **Bensaude-Vincent and Loeve (2018)** argue that in contemporary fields like nanotechnology, synthetic biology, and materials science, **knowing and making are inseparably fused**—not simply because corporations fund science, but epistemologically: scientists *know* reality by intervening in, fabricating, and designing new entities (**technoscience**).',
           layer2_whyItMattersAndAnalogy:
@@ -263,6 +305,10 @@ const suite: CourseStudySuite = {
           id: 'sem4_dse52_u2_c2',
           name: 'Technocracy and the Politics of Technical Expertise (Dusek 2006)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**Technocracy** का सीधा मतलब है इंजीनियरों, वैज्ञानिकों और अर्थशास्त्रियों जैसे विशेषज्ञों का शासन, जो मानते हैं कि राजनीति के झगड़ों को हटाकर समाज को एक कुशल मशीन की तरह चलाया जा सकता है। मान लीजिए एक शहर में बहस है कि गरीब बस्ती तोड़कर हाईवे बने या पब्लिक रेल आए — एक **technocrat** इसे सिर्फ ट्रैफिक और पैसों के गणित से हल करना चाहेगा, मानवीय दुख-सुख और न्याय के सवालों को किनारे रखकर।',
+          simpleDeepHi:
+            '**Val Dusek (2006, pp. 38–52)** Saint-Simon, Thorstein Veblen और आधुनिक सिस्टम-प्रबंधन से **technocracy** की जड़ें जोड़ते हैं। उनकी मुख्य आलोचना यह है कि ’मूल्य-मुक्त’ दिखने वाला तकनीकी हिसाब असल में **fact/value entanglement** छिपाता है, विशेषज्ञों में अपने विषय की **tunnel vision** होती है, और यह लोकतंत्र को कमज़ोर करता है — इसलिए विशेषज्ञों को ऊपर नहीं बल्कि सलाहकार की भूमिका में (*’on tap, not on top’*) रहना चाहिए।',
           layer1_whatIsIt:
             '**Technocracy** literally means “rule by technical experts” (engineers, scientists, economists, and systems analysts). As analyzed by **Val Dusek (2006, pp. 38–52)**, technocratic ideology claims that messy ideological and democratic conflicts should be replaced by objective, scientific-technical management—treating society itself as an engineering system to be optimized for maximum efficiency.',
           layer2_whyItMattersAndAnalogy:
@@ -281,6 +327,10 @@ const suite: CourseStudySuite = {
           id: 'sem4_dse52_u2_c3',
           name: 'Ontology of Technoscientific Objects & Modes of Existence (Bensaude-Vincent & Loeve 2018)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'अगर कोई कार्बन नैनोट्यूब या प्रयोगशाला में बना सिंथेटिक बैक्टीरिया देखें, तो पुराना दर्शन पूछता है: क्या यह एक प्राकृतिक चीज़ है या इंसान का बनाया बेजान औज़ार? **Bensaude-Vincent और Loeve (2018)** कहते हैं कि दोनों खांचे गलत हैं — ये **technoscientific objects** **hybrid** और लगातार बदलती हुई इकाइयाँ हैं जो एक साथ प्रकृति, तकनीक, बाजार और नैतिकता में जीती हैं।',
+          simpleDeepHi:
+            'दोनों लेखिकाएं **Epistemic Reductionism** (तकनीक को सिर्फ थ्योरी का सेवक मानना) और **Social Reductionism** (सब कुछ को सिर्फ बाज़ारी मुनाफा मान लेना) दोनों से बचती हैं। **Simondon** के औज़ारों के विकास और **Latour** के **modes of existence** की मदद से वे दिखाती हैं कि **technoscientific objects** के साथ हमारी ontology खुद नैतिकता और राजनीति से जुड़ जाती है।',
           layer1_whatIsIt:
             'Rather than reducing technoscience to sociological power-plays or lamenting the loss of “pure truth,” **Bensaude-Vincent and Loeve (2018)** propose studying the **distinct ontology of technoscientific objects**—entities like carbon nanotubes, genetically modified organisms, or synthetic polymers—as **relational, open-ended, and value-laden “objects-in-the-making”** that cross nature/culture and epistemology/ethics boundaries.',
           layer2_whyItMattersAndAnalogy:
@@ -383,6 +433,8 @@ const suite: CourseStudySuite = {
         'Unit 3 examines the ethical and political intersections of technology, democracy, and moral character. **Albert Borgmann (1984, pp. 85–101)** analyzes why liberal democracy’s commitment to procedural neutrality inadvertently surrenders substantive questions of the good life to the **device paradigm**, crowding out **focal things and practices**. **Shannon Vallor (2016, pp. 159–187)** turns to virtue ethics—synthesizing Aristotelian, Confucian, and Buddhist traditions—to diagnose how **new social media** shape moral habits and why human flourishing requires cultivating **technomoral virtues**.',
       simpleIntro:
         'Compare heating a wood-burning stove on a winter morning—chopping logs, smelling cedar, gathering the family around the warmth—with tapping an app to bump your hidden thermostat up two degrees. Albert Borgmann notices a quiet trade: modern ’devices’ deliver effortless instant results while stripping away shared skills, focus, and community (’focal practices’). Worse, liberal politics often treats shiny gadgets as harmless private choices, missing how convenience hollowly reorganizes democratic life. Next, Shannon Vallor brings this question right onto your phone screen, asking which everyday digital virtues—like attention, honesty, patience, and empathy—we must rebuild for social media to help us flourish.',
+      simpleIntroHi:
+        'सर्दियों की सुबह लकड़ी काटकर चूल्हे में आग जलाने, देवदार की खुशबू लेने और परिवार के साथ आग के पास बैठने की तुलना, घर में छिपे थर्मोस्टैट को फोन ऐप से दो डिग्री बढ़ाने से कीजिए। **Albert Borgmann** यहाँ एक चुपचाप होने वाले सौदे की ओर इशारा करते हैं: आधुनिक **’devices’** बिना मेहनत के तुरंत नतीजा देते हैं, लेकिन हमारे साझा कौशल, ध्यान और सामुदायिक जुड़ाव (**’focal practices’**) छीन लेते हैं। इससे भी बुरा यह कि उदारवादी राजनीति गैजेट्स को सिर्फ निजी पसंद मानकर अनदेखा कर देती है कि सुविधा ने लोकतंत्र को कैसे खोखला किया है। आगे **Shannon Vallor** इसी सवाल को आपके फोन की स्क्रीन पर लाती हैं, पूछते हुए कि सोशल मीडिया के दौर में हमें ध्यान, ईमानदारी, धैर्य और सहानुभूति जैसे कौन-से डिजिटल गुण फिर से गढ़ने होंगे।',
       readingGuides: [
         {
           citation: 'Borgmann, A. (1984) — Technology and Democracy',
@@ -390,6 +442,10 @@ const suite: CourseStudySuite = {
             'Modern gadgets follow what Borgmann calls the ’device paradigm’: they hide all the messy work behind a smooth plastic button so you consume heat, music, or food effortlessly. Yet losing hands-on ’focal things’—like cooking together or hiking trails—leaves citizens lonely and passive, undermining real democracy.',
           deepInsight:
             'Borgmann contrasts focal things/practices—which engage bodily skill, patience, and communal bonds—with the ’device paradigm’ that splits hidden machinery from effortless commodity. Exposing the irony of liberal neutrality, he argues that treating consumer gadgets as purely private choices quietly forecloses shared democratic deliberation over the good life.',
+          simpleTakeawayHi:
+            'आधुनिक उपकरण Borgmann के **’device paradigm’** पर चलते हैं: वे सारी मेहनत और मशीन को एक चिकने बटन के पीछे छिपा देते हैं ताकि आप बिना किसी प्रयास के गर्मी, संगीत या खाना पा सकें। लेकिन खाना साथ पकाने या पहाड़ चढ़ने जैसी **’focal things’** के खो जाने से नागरिक अकेले और निष्क्रिय उपभोक्ता बन जाते हैं, जिससे असली लोकतंत्र कमज़ोर पड़ता है।',
+          deepInsightHi:
+            'Borgmann **focal things/practices** — जो शारीरिक कौशल, धैर्य और सामुदायिक बंधन मांगते हैं — की तुलना **device paradigm** से करते हैं जो छिपी हुई **machinery** को आसान **commodity** से अलग कर देती है। **Liberal neutrality** की विडंबना दिखाते हुए वे कहते हैं कि उपभोक्ता वस्तुओं को निजी मामला मानने से अच्छे जीवन पर साझा लोकतांत्रिक बहस खत्म हो जाती है।',
         },
         {
           citation: 'Vallor, S. (2016) — New Social Media and Technomoral Virtues',
@@ -397,6 +453,10 @@ const suite: CourseStudySuite = {
             'Scrolling through feeds designed to trigger outrage can quietly train us to become impatient, shallow, and cruel without noticing. Drawing on Aristotle, Confucius, and Buddhism, Shannon Vallor asks not just ’which apps should we ban?’—but ’what kind of human character do our tools cultivate?’—highlighting virtues like genuine empathy and moral attention.',
           deepInsight:
             'Expanding virtue ethics into the digital age, Vallor articulates ’technomoral virtues’ (honesty, self-control, humility, empathy, and moral attention) suited to opaque algorithmic environments. She analyzes how attention-economy architectures erode moral habituation and proposes cultivating deliberate digital character alongside ethical platform design.',
+          simpleTakeawayHi:
+            'गुस्सा भड़काने वाले सोशल मीडिया फीड को लगातार स्क्रॉल करना हमें बिना एहसास हुए ही बेसब्र, उथला और कठोर बना सकता है। Aristotle, Confucius और Buddhism से प्रेरणा लेकर **Shannon Vallor** सिर्फ यह नहीं पूछतीं कि ’कौन-सा ऐप बैन करें?’, बल्कि यह पूछती हैं कि ’हमारे औज़ार हमें किस तरह का इंसान बना रहे हैं?’ — और डिजिटल दौर के लिए **technomoral virtues** सुझाती हैं।',
+          deepInsightHi:
+            'डिजिटल युग में **virtue ethics** को आगे बढ़ाते हुए Vallor ईमानदारी, आत्म-संयम, विनम्रता, सहानुभूति और नैतिक ध्यान जैसे **technomoral virtues** परिभाषित करती हैं। वे बताती हैं कि **attention-economy** के एल्गोरिद्म हमारे नैतिक अभ्यास को कैसे कमज़ोर करते हैं और बेहतर डिज़ाइन के साथ सचेत डिजिटल चरित्र गढ़ने का प्रस्ताव रखती हैं।',
         },
       ],
       concepts: [
@@ -404,6 +464,10 @@ const suite: CourseStudySuite = {
           id: 'sem4_dse52_u3_c1',
           name: 'Borgmann’s Device Paradigm and Focal Things/Practices (Borgmann 1984)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**Albert Borgmann (1984)** कहते हैं कि आधुनिक तकनीक **device paradigm** पर काम करती है: यह हमें मिलने वाली सुविधा (**commodity**, जैसे कमरे की गर्मी) को उसकी जटिल और छिपी हुई **machinery** (जैसे सेंट्रल हीटिंग या पावर ग्रिड) से अलग कर देती है। लकड़ी का चूल्हा या घर का बना खाना (**focal thing**) परिवार को जोड़ता और हुनर सिखाता है, जबकि बटन दबाते ही काम करने वाला उपकरण हमें केवल एक निष्क्रिय उपभोक्ता बना देता है।',
+          simpleDeepHi:
+            '**Borgmann (1984)** के अनुसार एक **thing** (जैसे वायलिन या पगडंडी) को उसके संदर्भ, कौशल और शारीरिक जुड़ाव से अलग नहीं किया जा सकता, जबकि एक **device** की मशीनरी बदलती और छिपी रहती है ताकि बस अंतिम आराम बेचा जा सके। इसका सुधार तकनीक छोड़ने में नहीं, बल्कि जीवन में **Focal Practices** को सचेत जगह देने में है।',
           layer1_whatIsIt:
             'In *Technology and the Character of Contemporary Life* (`1984`), **Albert Borgmann** argues that modern technology operates through a distinctive pattern he calls the **device paradigm**: it splits a **commodity** (the effortless end we consume, like warmth or instant music) from a concealed, complex **machinery** (the furnace, power grid, or streaming server). By making goods instantly, ubiquitously, and effortlessly available, devices displace **focal things and focal practices**—activities like cooking a shared meal, tending a hearth, or playing an acoustic instrument that demand bodily skill, attention, and community.',
           layer2_whyItMattersAndAnalogy:
@@ -422,6 +486,10 @@ const suite: CourseStudySuite = {
           id: 'sem4_dse52_u3_c2',
           name: 'Technology and Democracy: The Irony of Liberal Neutrality (Borgmann 1984)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '*’Technology and Democracy’* में **Borgmann (1984)** उदारवादी लोकतंत्र की एक मज़ेदार विडंबना पकड़ते हैं। मान लीजिए कोई नगर परिषद कहे कि वह ’अच्छे जीवन’ के बारे में पूरी तरह तटस्थ रहेगी और सिर्फ आर्थिक रफ्तार बढ़ाएगी, लेकिन इसके लिए पार्क और लाइब्रेरी हटाकर सिर्फ बड़े हाईवे और मॉल बना दे — तो वह ’तटस्थ’ रहते हुए भी असल में **device paradigm** वाली उपभोक्तावादी संस्कृति को थोप देती है।',
+          simpleDeepHi:
+            '**Borgmann (1984, pp. 85–101)** दिखाते हैं कि Rawls या Mill जैसी **liberal neutrality** जब अच्छा जीवन क्या है इस पर बोलने से बचती है, तो सार्वजनिक जीवन अपने आप तकनीकी उपभोग और बाजार के हवाले हो जाता है। इसके जवाब में वे ऐसे लोकतांत्रिक फैसलों की वकालत करते हैं जो सार्वजनिक पार्कों, कला और साझा **focal spaces** की रक्षा करें।',
           layer1_whatIsIt:
             'In the chapter *“Technology and Democracy”* (`1984, pp. 85–101`), **Borgmann** exposes a profound political paradox: modern liberal democracy claims to remain **neutral about the good life** so citizens can freely choose their own values. Yet by refusing to debate the substantive worth of technological consumption, liberal politics treats the **device paradigm** as a neutral background—allowing technological infrastructure and consumer capitalism to *quietly dictate* what counts as a good life.',
           layer2_whyItMattersAndAnalogy:
@@ -440,6 +508,10 @@ const suite: CourseStudySuite = {
           id: 'sem4_dse52_u3_c3',
           name: 'New Social Media and Technomoral Virtues (Vallor 2016)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '**Shannon Vallor (2016)** Aristotle, Confucianism और Buddhism की **virtue ethics** को सोशल मीडिया पर लागू करती हैं। अपने फोन के नोटिफिकेशन फीड को एक अनदेखे ’moral gym’ या ध्यान के ’junk-food cafeteria’ की तरह देखिए: आप दस प्राइवेसी नियम पढ़ लें, पर अगर एल्गोरिद्म रोज़ गुस्से, तंज और उथली प्रतिक्रियाओं को इनाम दे, तो हमारी सहानुभूति और धैर्य की आदत धीरे-धीरे कमज़ोर पड़ने लगती है।',
+          simpleDeepHi:
+            '**Vallor (2016, pp. 159–187)** तर्क देती हैं कि तेज बदलती तकनीक से पैदा होने वाली **acute technosocial opacity** के कारण पुराने नियम (`deontology`) और भविष्य के नतीजों का गणित (`consequentialism`) हमेशा पिछड़ जाते हैं। इसलिए हमें ईमानदारी, आत्म-नियंत्रण, विनम्रता और **moral attention** जैसे **technomoral virtues** विकसित करने होंगे ताकि तकनीक मानवीय विकास में मददगार बने।',
           layer1_whatIsIt:
             'In *Technology and the Virtues* (`2016, pp. 159–187`), **Shannon Vallor** applies **virtue ethics**—integrating Aristotle, Confucianism, and Buddhism—to **new social media**. Rather than merely asking whether platforms obey abstract rules (`deontology`) or maximize net utility (`consequentialism`), Vallor asks **what kinds of moral character and habits social media cultivate**. To flourish amid rapid, unpredictable technological change (**acute technosocial opacity**), users and designers must nurture **technomoral virtues** such as honesty, empathy, humility, self-control, civic courage, and moral attention.',
           layer2_whyItMattersAndAnalogy:
@@ -541,6 +613,8 @@ const suite: CourseStudySuite = {
         'Unit 4 turns to phenomenology, empirical mediation, and temporal anthropology to ask how technology shapes lived human experience (*Lebenswelt*). **Peter-Paul Verbeek (2001, pp. 119–146)** presents **Don Ihde’s** **postphenomenological** framework (*the empirical turn*), mapping how concrete artifacts co-constitute human subjectivity and world through four relational schemas, **amplification/reduction**, and **multistability**. **Bernard Stiegler (1998, pp. 1–27)** radically rethinks the human–technics relation in the General Introduction to *Technics and Time, 1: The Fault of Epimetheus*, arguing that humanity has no natural essence prior to tools: through **epiphylogenesis**, technics is the constitutive origin of human memory and temporality.',
       simpleIntro:
         'Have you ever worn glasses for so long that you forget they are on your nose—until they smudge? That is technology quietly reshaping how you see the world! In this final unit, you enter the ’empirical turn’ and continental media philosophy to ask how tools weave directly into human perception and memory. Through Peter-Paul Verbeek’s guide to Don Ihde, you map four everyday ways we relate to gadgets—feeling them as body extensions, reading dials, chatting with bots, or ignoring humming air-conditioners in the background. Then Bernard Stiegler goes even further: using the Greek myth of Epimetheus, he argues humans were never ’pure natural creatures’ first—tools invented us just as much as we invented tools.',
+      simpleIntroHi:
+        'क्या आपने कभी गौर किया है कि जब आप लगातार चश्मा पहनते हैं तो आप भूल ही जाते हैं कि वह नाक पर रखा है — जब तक उस पर धूल न जम जाए? यही तकनीक का आपके देखने के तरीके को चुपचाप बदल देना है! इस आखिरी unit में आप **’empirical turn’** और महाद्वीपीय मीडिया दर्शन से पूछते हैं कि औज़ार सीधे हमारे अनुभव और याददाश्त में कैसे बुने होते हैं। Peter-Paul Verbeek के ज़रिए आप **Don Ihde** के चार मानव-औज़ार संबंध सीखते हैं — शरीर का हिस्सा बनना, मीटर पढ़ना, बॉट से बात करना, या पीछे गुनगुनाते एसी की तरह पृष्ठभूमि में रहना। फिर **Bernard Stiegler** Epimetheus के यूनानी मिथक से साबित करते हैं कि इंसान पहले कोई ’शुद्ध प्राकृतिक जीव’ नहीं था; पहले दिन से ही औज़ारों ने हमें गढ़ा है।',
       readingGuides: [
         {
           citation: 'Verbeek, P.-P. (2001) — Don Ihde: The Technological Lifeworld',
@@ -548,6 +622,10 @@ const suite: CourseStudySuite = {
             'Instead of writing sweeping doom-speeches about ’Technology’ in capital letters, Don Ihde looks closely at real things like telescopes, stethoscopes, and thermometers. Verbeek shows Ihde’s four human–tool bonds: embodiment (eyeglasses), hermeneutic reading (a fuel gauge), alterity (talking to a voice assistant), and background hum (a fridge).',
           deepInsight:
             'Exemplifying the ’empirical turn,’ Verbeek reconstructs Ihde’s postphenomenology: technologies are neither neutral intermediaries nor totalizing Gestell, but active mediators co-constituting both subject and world through embodiment, hermeneutic, alterity, and background relations—amplifying some aspects of perception while reducing others.',
+          simpleTakeawayHi:
+            'बड़े अक्षरों में ’Technology’ पर निराशाजनक भाषण देने के बजाय **Don Ihde** असली चीज़ों — जैसे दूरबीन, स्टेथोस्कोप और थर्मामीटर — को करीब से देखते हैं। Verbeek उनके चार रिश्ते समझाते हैं: **embodiment** (चश्मा जो शरीर का हिस्सा लगे), **hermeneutic** (फ्यूल गेज पढ़ना), **alterity** (वॉइस असिस्टेंट से बात करना), और **background** (फ्रिज की हल्की आवाज़)।',
+          deepInsightHi:
+            '**Empirical turn** का उदाहरण पेश करते हुए Verbeek Ihde की **postphenomenology** को सामने रखते हैं: तकनीक न तो तटस्थ माध्यम है और न ही एक अकेला *Gestell*, बल्कि एक सक्रिय **mediator** है जो इन चार संबंधों के जरिए विषय और दुनिया दोनों को सह-निर्मित करती है — अनुभव के कुछ पहलुओं को बढ़ाती (**amplification**) और कुछ को घटाती (**reduction**) है।',
         },
         {
           citation: 'Stiegler, B., Beardsworth, R., & Collins, G. (1998) — The Fault of Epimetheus',
@@ -555,6 +633,10 @@ const suite: CourseStudySuite = {
             'In Greek myth, Epimetheus gave every animal fur, claws, or wings, leaving humans naked and helpless until Prometheus stole fire and tool-craft. Bernard Stiegler reads this myth deeply: unlike animals born with fixed instincts, humans depend on outside tools, writing, and smartphones to carry our memory and make us human.',
           deepInsight:
             'Stiegler challenges metaphysics’ dismissal of technics as secondary supplement, advancing ’originary technicity’: human evolution and temporality co-emerge with externalized memory (’epiphylogenesis’)—from flint tools to digital archives—making technical artifacts the very condition of human consciousness, anticipation, and historical transmission.',
+          simpleTakeawayHi:
+            'यूनानी मिथक में Epimetheus ने सभी जानवरों को फर, पंजे या पंख बांट दिए और इंसान खाली हाथ रह गया, तब Prometheus ने आग और औज़ारों का हुनर चुराकर दिया। **Bernard Stiegler** इस कथा को गहराई से पढ़ते हैं: निश्चित जन्मजात प्रवृत्ति वाले जानवरों के उलट, इंसान अपनी याददाश्त और पहचान संभालने के लिए बाहरी औज़ारों, लिखावट और स्मार्टफोन पर निर्भर रहता है।',
+          deepInsightHi:
+            'Stiegler पश्चिमी दर्शन द्वारा तकनीक को महज़ बाहरी पूरक मानने की प्रवृत्ति को चुनौती देते हुए **originary technicity** का सिद्धांत रखते हैं: मानवीय विकास और समय-बोध पत्थर के औज़ारों से लेकर डिजिटल आर्काइव तक बाहरी याददाश्त (**epiphylogenesis**) के साथ ही पैदा हुए हैं, जिससे तकनीकी वस्तुएं हमारी चेतना और इतिहास की बुनियादी शर्त बन जाती हैं।',
         },
       ],
       concepts: [
@@ -562,6 +644,10 @@ const suite: CourseStudySuite = {
           id: 'sem4_dse52_u4_c1',
           name: 'Don Ihde’s Technological Lifeworld: Four Relations & Mediation (Verbeek 2001)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**Peter-Paul Verbeek (2001)** Don Ihde की **postphenomenology** के चार रोज़मर्रा के मानव-तकनीक संबंध समझाते हैं: चश्मा या अंधे की छड़ी शरीर की तरह पारदर्शी होकर दुनिया दिखाते हैं (**embodiment**); थर्मामीटर या MRI रिपोर्ट हमें संकेतों की तरह पढ़नी पड़ती है (**hermeneutic**); एटीएम या चैटबॉट सामने एक ’दूसरे’ की तरह संवाद करते हैं (**alterity**); और एसी या लाइट का सिस्टम कमरे के माहौल का हिस्सा बनकर पीछे चलता रहता है (**background**)।',
+          simpleDeepHi:
+            '**Verbeek (2001, pp. 119–146)** इनके सूत्र देते हैं: Embodiment `(Human–Technology) → World`, Hermeneutic `Human → (Technology–World)`, Alterity `Human → Technology (–World)`, और Background। हर तकनीकी मध्यस्थता (**mediation**) अनुभव के एक हिस्से को तेज़ (**amplification**) और दूसरे को धुंधला (**reduction**) करती है, और कोई भी औज़ार कई तरीकों से इस्तेमाल होने की क्षमता (**multistability**) रखता है।',
           layer1_whatIsIt:
             'In *“Don Ihde: The Technological Lifeworld”* (`2001, pp. 119–146`), **Peter-Paul Verbeek** explains Ihde’s **postphenomenology**—part of the **“empirical turn”** in philosophy of technology. Rather than treating “Technology” as a single alienating force (`like classical Heidegger or Jaspers`), Ihde studies **concrete artifacts** in the lifeworld, classifying four distinct ways humans relate to the world through technology: **embodiment**, **hermeneutic**, **alterity**, and **background** relations.',
           layer2_whyItMattersAndAnalogy:
@@ -580,6 +666,10 @@ const suite: CourseStudySuite = {
           id: 'sem4_dse52_u4_c2',
           name: 'Stiegler’s Originary Technicity and the Fault of Epimetheus (Stiegler 1998)',
           tier: 'Expert',
+          simpleBasicsHi:
+            '**Bernard Stiegler (1998)** कहते हैं कि अगर आप हर ’कृत्रिम’ औज़ार, शब्द, किताब, घड़ी और स्मार्टफोन को छीलकर उसके नीचे ’शुद्ध प्राकृतिक इंसान’ खोजना चाहें, तो नीचे कोई इंसान बचेगा ही नहीं! Epimetheus की भूल की वजह से इंसान बिना किसी पक्के प्राकृतिक हथियार या तय गुण के पैदा हुआ, इसलिए **tekhnē** (औज़ार और हुनर) ही पहले दिन से हमें इंसान बनाते हैं।',
+          simpleDeepHi:
+            '**Stiegler (1998, pp. 1–27)** बताते हैं कि Plato से ही दर्शन ने जीवित स्मृति के मुकाबले बाहरी तकनीक (*hypomnēsis*) को दबाया। वे दो आम स्मृतियों (जेनेटिक और व्यक्तिगत न्यूरल याददाश्त) के साथ एक तीसरी याददाश्त जोड़ते हैं — **epiphylogenesis**, यानी औज़ारों, किताबों और डिजिटल माध्यमों में बाहर सुरक्षित रखी गई सांस्कृतिक स्मृति, जो इंसान के अतीत और भविष्य की समझ (**temporality**) को संभव बनाती है।',
           layer1_whatIsIt:
             'In the General Introduction to *Technics and Time, 1: The Fault of Epimetheus* (`1998, pp. 1–27`), **Bernard Stiegler** argues that Western philosophy since Plato has repressed **technics (*tekhnē*)**, treating tools as mere external instruments invented *after* a pure human essence already existed. Reading the myth of **Prometheus and Epimetheus** alongside paleoanthropologist **André Leroi-Gourhan**, Stiegler contends that humans are constituted by an **originary default of essence**—and therefore **technics is the condition of human memory, time, and consciousness itself**.',
           layer2_whyItMattersAndAnalogy:
@@ -598,6 +688,10 @@ const suite: CourseStudySuite = {
           id: 'sem4_dse52_u4_c3',
           name: 'Empirical Turn vs. Originary Technicity: Comparing Verbeek/Ihde and Stiegler',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Unit 4 में दो मजबूत तरीकों की तुलना दिखती है: **Ihde और Verbeek (2001)** उन सूक्ष्म वनस्पतिशास्त्रियों की तरह हैं जो अलग-अलग गैजेट्स (जैसे अल्ट्रासाउंड या स्मार्टफोन) को करीब से देखते हैं कि वे हमारे अनुभव को कैसे बदलते हैं; वहीं **Stiegler (1998)** एक लंबे ऐतिहासिक चिंतक की तरह पूछते हैं कि औज़ारों में बाहर संचित हमारी याददाश्त कैसे पूरे मानव समय और संस्कृति को आकार देती है।',
+          simpleDeepHi:
+            'दोनों ही दृष्टिकोण **Heidegger** के एकतरफा निराशावाद (*Gestell*) और पुराने Subject–Object द्वैत को नकारकर **co-constitution** को मानते हैं। फर्क पद्धति का है: Ihde/Verbeek **empirical turn** के तहत स्थानीय स्तर पर **multistable artifacts** की **micro-mediation** का अध्ययन करते हैं, जबकि Stiegler **diachronic epiphylogenesis** के ज़रिए तकनीक और मानवीय समय के ऐतिहासिक संबंध की पड़ताल करते हैं।',
           layer1_whatIsIt:
             'Unit 4 stages a crucial methodological contrast inside contemporary continental/American philosophy of technology. **Ihde and Verbeek (`2001`)** champion the **empirical turn (postphenomenology)**—analyzing how particular artifacts mediate human perception and action in specific lifeworld contexts. **Stiegler (`1998`)** retains a **quasi-transcendental, historical-genealogical** lens—asking how technical exteriorization constitutes human temporality, memory, and cultural disorientation *epoch by epoch*.',
           layer2_whyItMattersAndAnalogy:

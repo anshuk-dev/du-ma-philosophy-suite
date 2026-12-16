@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Why does a detective know an argument is airtight before checking all the facts, while another argument sounds smooth yet hides a trick? Formal logic teaches us to strip away distracting wording and inspect the pure skeleton of reasoning. In this course, we start with truth-functional logic: turning everyday sentences into symbols for ’and,’ ’or,’ and ’if-then’ and testing arguments with truth tables. Next, we learn natural deduction—step-by-step proofs using clear rules and quantifiers like ’all’ and ’some.’ Then we explore modal logic, adding ’necessarily’ and ’possibly’ through possible worlds. Finally, we compare neat formal symbols with nuanced human conversation.',
+    simpleOverviewHi:
+      'एक जासूस सारे सबूत जांचने से पहले ही कैसे जान लेता है कि कोई दलील पक्की है, जबकि दूसरी सुनने में चिकनी लगने पर भी खोखली है? **Formal Logic** हमें वाक्यों के भारी शब्दों को हटाकर तर्क का असली ढांचा देखना सिखाती है। इस course की चार units में हम पहले truth-functional logic सीखते हैं—यानी ’and’, ’or’, ’if-then’ को प्रतीकों में बदलकर truth tables से जांचना। फिर **Natural Deduction** में 18 नियमों और quantifiers (’all’, ’some’) से step-by-step proofs बनाते हैं, **Modal Logic** में ’necessarily’ (□) और ’possibly’ (◇) को possible worlds से समझते हैं, और अंत में औपचारिक संकेतों की तुलना रोजमर्रा की बातचीत से करते हैं।',
     whatIsIt:
       'What is Formal & Philosophical Logic? At its core, logic is the systematic study of valid inference—determining when a conclusion is guaranteed to be true whenever its premises are true, purely in virtue of form rather than empirical guesswork. This paper builds the full logical toolkit in four progressive movements: translating ordinary claims into truth-functional formulas and testing them mechanically with truth tables (Hurley Ch. 6); deriving theorems and conclusions step-by-step inside propositional and predicate natural deduction systems (Hurley Ch. 7–8); expanding classical extensional logic with necessity and possibility across Kripke possible-world frames (Priest Ch. 2–3); and resolving the subtle tensions between austere formal notation and living human conversation, restricted quantifiers, definite descriptions, and proper names (Grice 1989; Borg & Lepore 2001).',
     whyItMatters:
@@ -58,6 +60,8 @@ const suite: CourseStudySuite = {
         'Grounded in Patrick Hurley’s *A Concise Introduction to Logic* (12th ed., Chapter 6), this unit introduces the building blocks of deductive propositional logic: truth-apt statements, validity versus soundness, the five truth-functional connectives (`~`, `·`, `∨`, `⊃`, `≡` / `¬, ∧, ∨, →, ↔`), compound formula parsing, complete truth tables for statement classification and pairwise logical relations, and full as well as indirect (short) truth tables for evaluating argument validity.',
       simpleIntro:
         'Suppose someone says, ’Either the train was late or my watch stopped; the train was on time, so my watch stopped.’ Notice you don’t need to know anything about trains or watches to see why that conclusion must follow if the premises are true! That guarantee is deductive validity. In this unit, you learn to separate valid structure from true facts (soundness), translate English words like ’and,’ ’or,’ ’not,’ and ’if...then’ into exact truth-functional symbols, and build truth tables that mechanically test whether any argument is bulletproof or flawed.',
+      simpleIntroHi:
+        'मान लीजिए कोई कहता है, ’या तो ट्रेन लेट थी या मेरी घड़ी बंद हो गई; ट्रेन तो समय पर थी, इसलिए मेरी घड़ी बंद हो गई।’ गौर कीजिए कि यह बात सच मानने के लिए आपको ट्रेन या घड़ी के बारे में कुछ जानने की ज़रूरत नहीं—तर्क का ढांचा ही इसे पक्का कर देता है! इसी गारंटी को **deductive validity** कहते हैं। इस unit में आप valid ढांचे को सच्चे तथ्यों (**soundness**) से अलग करना, अंग्रेजी शब्दों को exact logical symbols में बदलना, और **truth tables** से किसी भी तर्क की जांच करना सीखते हैं।',
       readingGuides: [
         {
           citation: 'Patrick Hurley (2014) — A Concise Introduction to Logic (12th Ed., Ch. 6)',
@@ -65,6 +69,10 @@ const suite: CourseStudySuite = {
             'Hurley shows step by step how to turn messy English sentences into clean logical formulas using five basic connectors (¬, ∧, ∨, →, ↔). With truth tables, you never have to guess whether an argument works—you simply check every possible true/false combination. If even one row makes all premises true and the conclusion false, the argument fails.',
           deepInsight:
             'Chapter 6 establishes classical bivalent propositional semantics, distinguishing deductive validity (truth-preservation across all valuations) from soundness and classifying formulas into tautologies, contradictions, and contingencies. Hurley’s indirect truth-table method anticipates semantic proof search by hunting directly for countermodels (assignments making premises true and conclusion false) rather than enumerating all 2ⁿ rows.',
+          simpleTakeawayHi:
+            'Hurley आसान कदमों में सिखाते हैं कि पेचीदा अंग्रेजी वाक्यों को पाँच बुनियादी चिह्नों (`¬, ∧, ∨, →, ↔`) से साफ logical formulas में कैसे बदलें। **Truth tables** की मदद से आपको कभी अंदाज़ा नहीं लगाना पड़ता—आप हर संभव True/False जोड़ को जांच सकते हैं। अगर एक भी लाइन में सारे premises True हों और conclusion False आ जाए, तो तर्क तुरंत फेल हो जाता है।',
+          deepInsightHi:
+            'Chapter 6 classical bivalent propositional semantics की नींव रखता है, जहाँ **deductive validity** (सभी valuations में सच बने रहना) को **soundness** से अलग किया जाता है और वाक्यों को tautology, contradiction व contingency में बांटा जाता है। Hurley का **indirect truth-table** तरीका सीधे countermodel खोजने की ओर जाता है ताकि सभी `2ⁿ` rows न लिखनी पड़ें।',
         },
       ],
       concepts: [
@@ -72,6 +80,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Propositions, Deductive Validity, and Soundness',
           tier: 'Basic',
+          simpleBasicsHi:
+            'एक **proposition** वह साफ वाक्य है जो या तो सच (True) हो या झूठ (False)। किसी तर्क को **valid** तब कहते हैं जब यह नामुमकिन हो कि उसके सारे premises सच हों और फिर भी उसका conclusion झूठ निकल आए। इसे एक सीलबंद पाइप की तरह समझिए: **Validity** सिर्फ पाइप के जोड़ों की मजबूती जांचती है, जबकि **Soundness** देखती है कि पाइप मजबूत होने के साथ-साथ उसमें सच का साफ पानी (true premises) भी बह रहा हो।',
+          simpleDeepHi:
+            'Hurley (Ch. 1 & 6.4) में validity पूरी तरह formal और semantic है: तर्क `P₁, ..., Pₙ ⊢ C` तभी valid है जब कोई भी valuation हर `Pᵢ` को `T` और `C` को `F` न दे सके। ध्यान रहे कि एक तर्क बिल्कुल झूठे premises और झूठे conclusion के साथ भी **valid** हो सकता है—बस वह **sound** नहीं होगा; सिर्फ ’True premises + False conclusion’ का मिलना ही तर्क को invalid साबित करता है।',
           layer1_whatIsIt:
             'A proposition (or statement) is a declarative sentence that is determinately either true or false. An argument is deductively valid if and only if it is impossible for all of its premises to be true while its conclusion is false; an argument is sound if and only if it is both valid and all of its premises are actually true.',
           layer2_whyItMattersAndAnalogy:
@@ -89,6 +101,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'The Five Truth-Functional Connectives and Main Operators',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'जब किसी बड़े वाक्य का सच या झूठ उसके छोटे हिस्सों के सच-झूठ पर निर्भर हो, तो उसे **truth-functional** कहते हैं। इसके लिए पाँच मुख्य चिह्न हैं: negation (`~`), conjunction (`·`), inclusive disjunction (`∨`), conditional (`⊃`), और biconditional (`≡`)। रोजमर्रा की भाषा में ’If you study, you pass’ और ’Only if you study, you pass’ बहुत एक जैसे लगते हैं, पर प्रतीक इनका तीर (`⊃`) बिल्कुल उलट देते हैं।',
+          simpleDeepHi:
+            'Hurley (Ch. 6.1–6.2) में सबसे बारीक नियम conditional (`p ⊃ q`) का है: यह केवल एक ही हालत में `F` होता है—जब antecedent `p` तो `T` हो पर consequent `q` `F` हो। इसी तरह translation में ’Q if P’ बनता है `P ⊃ Q`, जबकि ’P only if Q’ बनता है `P ⊃ Q` और ’P unless Q’ का मतलब `~Q ⊃ P` (या `P ∨ Q`) होता है; हर सूत्र की पहचान उसके **main operator** से होती है।',
           layer1_whatIsIt:
             'A compound proposition is truth-functional when its truth value depends solely on the truth values of its atomic components. Hurley formalizes five truth-functional operators: negation (`~` or `¬`), conjunction (`·` or `∧`), inclusive disjunction (`∨`), material conditional (`⊃` or `→`), and material biconditional (`≡` or `↔`), organized unambiguously by parentheses to isolate one main operator.',
           layer2_whyItMattersAndAnalogy:
@@ -106,6 +122,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Truth Tables for Statement Classification and Logical Relations',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '**Truth tables** किसी बड़े तर्क का X-ray करने जैसा है। जब वाक्य में `n` अलग-अलग अक्षर हों, तो `2ⁿ` पंक्तियों में हर संभव True/False की स्थिति लिखकर हम जांचते हैं कि वाक्य हमेशा सच है (**tautology**), हमेशा झूठ है (**contradiction**), या कभी सच और कभी झूठ (**contingent**)। इससे दो वाक्यों के बीच का रिश्ता—जैसे क्या वे एक जैसे हैं (**logically equivalent**) या उल्टे—साफ दिख जाता है।',
+          simpleDeepHi:
+            'Hurley (Ch. 6.3) के मुताबिक, किसी वाक्य के **main operator column** में सारे `T` हों तो **tautologous**, सारे `F` हों तो **self-contradictory**, और मिले-जुले हों तो **contingent** होता है। दो वाक्यों की तुलना में ध्यान रखें: **Contradictory** वे हैं जो हर row में ठीक उल्टे मान लें, जबकि **Inconsistent** वे हैं जो किसी भी एक row में एक साथ `T` न हो सकें (चाहे कभी दोनों एक साथ `F` हों)।',
           layer1_whatIsIt:
             'Truth tables systematically enumerate all `2ⁿ` possible truth-value assignments across `n` distinct atomic letters to classify single statements (tautologous, self-contradictory, or contingent) and compare pairs of statements (logically equivalent, contradictory, consistent, or inconsistent).',
           layer2_whyItMattersAndAnalogy:
@@ -123,6 +143,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c4',
           name: 'Direct and Indirect Truth Tables for Argument Validity',
           tier: 'Expert',
+          simpleBasicsHi:
+            'अगर किसी तर्क में 6 अक्षर हों, तो **direct truth table** में `2⁶ = 64` पंक्तियाँ बनानी पड़ेंगी—जो किसी ताले के सारे नंबर आजमाने जैसा है। **Indirect (short) truth table** स्मार्ट रास्ता अपनाता है: वह सीधे मान लेता है कि सारे premises `T` हैं और conclusion `F` है, और उल्टा हिसाब लगाकर देखता है कि क्या कोई ऐसी संभव स्थिति बन सकती है। अगर कोशिश करने पर contradiction आ जाए, तो तर्क पक्का valid है!',
+          simpleDeepHi:
+            'Hurley (Ch. 6.5) के इस चार-चरणीय तरीके में हम पहले forced values भरते हैं (जैसे अगर `A ⊃ B` को `F` माना है, तो `A` पक्का `T` और `B` पक्का `F` होगा)। अगर कोई भी एक खुली branch बिना किसी contradiction के पूरी हो जाए, तो counterexample मिल गया और तर्क **invalid** है; और अगर हर संभव branch किसी contradiction पर अटक जाए, तो तर्क **valid** साबित हो जाता है।',
           layer1_whatIsIt:
             'A direct truth table tests argument validity by inspecting all `2ⁿ` rows for any counterexample row where every premise is `T` and the conclusion is `F`; the indirect (short) truth table flips this around, assuming `T` for all premises and `F` for the conclusion and attempting to deduce a consistent atomic assignment backwards.',
           layer2_whyItMattersAndAnalogy:
@@ -235,6 +259,8 @@ const suite: CourseStudySuite = {
         'Grounded in Patrick Hurley’s *A Concise Introduction to Logic* (12th ed., Chapters 7 and 8), this unit moves from truth tables to syntactic proof construction: the 18 propositional rules (8 Rules of Implication, 10 Rules of Replacement), Conditional Proof (`CP`), Indirect Proof (`IP`), zero-premise proofs of logical truths, and first-order Predicate Logic (`∀, ∃`) including Change of Quantifier (`CQ`), `UI, UG, EI, EG` restrictions, relational predicates, and identity (`=`).',
       simpleIntro:
         'Truth tables work nicely when an argument has two or three simple ideas, but what if it has ten—requiring over a thousand rows—or talks about ’every student’ and ’some book’? That is where natural deduction shines! Think of it like solving a puzzle or playing chess with eighteen trusted moves: starting from given premises, you unlock new lines step by step until you reach the conclusion. In this unit, you also learn conditional and indirect proofs (’suppose the opposite and watch it crash!’), plus quantifier rules for ’for all’ (∀), ’there exists’ (∃), and identity (=).',
+      simpleIntroHi:
+        'Truth tables दो-तीन वाक्यों के लिए ठीक हैं, पर क्या हो अगर तर्क में दस बातें हों—जिनकी हजार से ज्यादा rows बनेंगी—या उसमें ’every student’ और ’some book’ जैसे शब्द आ जाएं? यहीं **Natural Deduction** काम आती है! इसे शतरंज की 18 पक्की चालों की तरह समझिए: दिए गए premises से शुरू करके आप एक-एक कदम चलते हुए conclusion तक पहुँचते हैं। इस unit में आप **Conditional Proof**, **Indirect Proof** (’उल्टा मानकर टकराव दिखाना’), और **quantifiers (`∀, ∃`)** व **identity (`=`)** के नियम सीखेंगे।',
       readingGuides: [
         {
           citation: 'Patrick Hurley (2014) — A Concise Introduction to Logic (12th Ed., Chs. 7–8)',
@@ -242,6 +268,10 @@ const suite: CourseStudySuite = {
             'Chapter 7 gives you a toolkit of 18 reliable inference and replacement rules, plus smart strategies like Conditional Proof (assume ’if X’ to prove ’then Y’) and Indirect Proof (assume the opposite and derive a contradiction). Chapter 8 adds quantifiers so you can prove arguments involving ’everyone,’ ’someone,’ relationships like ’loves,’ and identity (’the author of Hamlet is Shakespeare’).',
           deepInsight:
             'Hurley Chapters 7–8 present a syntactic natural deduction calculus covering propositional logic and first-order predicate logic with identity (=). Mastering quantifier instantiation and generalization restrictions (UI, UG, EI, EG) exposes the formal machinery behind variable binding, quantifier-scope ambiguities, and relational predicates—bridging syntactic derivability (⊢) with semantic validity (⊨).',
+          simpleTakeawayHi:
+            'Chapter 7 आपको तर्क सिद्ध करने के लिए 18 भरोसेमंद rules का toolkit देता है, साथ में **Conditional Proof** (मान लें `X` सच है और `Y` निकालें) और **Indirect Proof** (उल्टा मानकर contradiction दिखाएं) जैसी स्मार्ट चालें सिखाता है। Chapter 8 इसमें quantifiers जोड़ता है ताकि आप ’हर कोई’, ’कोई एक’, रिश्तों (’loves’) और बराबरी (’Hamlet के लेखक Shakespeare हैं’) वाले तर्क भी हल कर सकें।',
+          deepInsightHi:
+            'Hurley Chapters 7–8 identity (`=`) सहित propositional और first-order predicate logic का एक syntactic **natural deduction** calculus पेश करते हैं। Quantifier rules (**UI, UG, EI, EG**) की पाबंदियों को समझने से variable binding, quantifier-scope की पेचीदगी और relational predicates साफ होते हैं, जो syntactic derivability (**⊢**) को semantic validity (**⊨**) से जोड़ते हैं।',
         },
       ],
       concepts: [
@@ -249,6 +279,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'The 18 Rules: Rules of Implication vs. Rules of Replacement',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Natural deduction में 18 नियमों के दो साफ समूह हैं: पहले **8 Rules of Implication** (`MP, MT, HS, DS, CD, Simp, Conj, Add`), जो एकतरफा हैं और सिर्फ पूरी लाइन पर ही लागू होते हैं—जैसे एक-तरफ चलने वाला एस्केलेटर। दूसरे **10 Rules of Replacement** (`DM, Comm, Assoc, Dist, DN, Trans, Impl, Equiv, Exp, Taut`), जो दो-तरफा हैं और किसी सूत्र के अंदर के छोटे हिस्से को भी बदल सकते हैं।',
+          simpleDeepHi:
+            'Hurley (Ch. 7.1–7.4) में फर्क बहुत सख्त है: आप किसी सूत्र के अंदर छिपे हिस्से पर `Modus Ponens (MP)` या `Simplification (Simp)` नहीं लगा सकते, क्योंकि implication rules एक-तरफा हैं और सिर्फ पूरे main operator पर चलते हैं। वहीं **Replacement rules** logical equivalence (`::`) बताते हैं, इसलिए उन्हें सूत्र के किसी भी subformula के अंदर बेझिझक दोनों दिशाओं में लगाया जा सकता है।',
           layer1_whatIsIt:
             'Natural deduction proves an argument valid by deriving its conclusion line-by-line from premises using 18 truth-preserving rules: 8 one-way Rules of Implication (`MP, MT, HS, DS, CD, Simp, Conj, Add`) that apply strictly to whole lines, and 10 two-way Rules of Replacement (`DM, Comm, Assoc, Dist, DN, Trans, Impl, Equiv, Exp, Taut`) that substitute logically equivalent subformulas anywhere inside a line.',
           layer2_whyItMattersAndAnalogy:
@@ -266,6 +300,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Conditional Proof (CP), Indirect Proof (IP), and Logical Truths',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'कई बार सीधे premises से निष्कर्ष निकालना कठिन होता है, तब **Conditional Proof (CP)** और **Indirect Proof (IP)** काम आते हैं। इन्हें एक temporary sandbox समझिए: `CP` में आपको `A ⊃ C` सिद्ध करना हो, तो आप कुछ देर के लिए `A` मानकर `C` निकाल लेते हैं और बॉक्स बंद करके `A ⊃ C` लिख देते हैं। `IP` में आप लक्ष्य `~C` मानकर एक टकराव (`p · ~p`) दिखा देते हैं, जिससे `C` पक्का सच सिद्ध हो जाता है।',
+          simpleDeepHi:
+            'Hurley (Ch. 7.5–7.7) के scope नियम बहुत साफ हैं: किसी भी indented subproof के अंदर आप बाहरी lines या premises को इस्तेमाल कर सकते हैं, लेकिन एक बार subproof बंद (**discharge**) हो जाए, तो उसके अंदर की किसी लाइन को बाहर दुबारा इस्तेमाल नहीं किया जा सकता। खास बात यह है कि बिना किसी premise के भी सिर्फ `CP` या `IP` से **tautologies / logical truths** सिद्ध किए जा सकते हैं।',
           layer1_whatIsIt:
             'Conditional Proof (`CP`) temporarily assumes the antecedent `A` inside an indented subproof to derive `C`, discharging the subproof to write `A ⊃ C` on the main line. Indirect Proof (`IP`, *reductio ad absurdum*) assumes the negation `~C` of the target conclusion, derives an explicit contradiction `p · ~p`, and discharges the subproof to assert `C` (via `~~C` + `DN`).',
           layer2_whyItMattersAndAnalogy:
@@ -283,6 +321,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Quantifiers, Categorical Translations, and the Four Quantifier Rules',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'जब बात ’सभी इंसान’ (`∀x`) या ’कुछ किताबें’ (`∃x`) की हो, तो साधारण वाक्य कम पड़ते हैं और **Predicate logic** आता है। मान लीजिए `∀x Fx` एक सार्वजनिक नियम है, तो आप इसे किसी पर भी (**UI**) लगा सकते हैं। लेकिन `∃x Fx` एक बंद लिफाफा है जिसमें किसी एक अनजान गवाह का नाम है: **EI** से आप उसे एक बिल्कुल नया कोड-नाम दे सकते हैं, पर उसी नाम से सबके लिए नियम (**UG**) नहीं बना सकते!',
+          simpleDeepHi:
+            'Hurley (Ch. 8.1–8.4) में Aristotelian वर्ग इस तरह लिखा जाता है: **A** = `∀x (Sx ⊃ Px)`, **E** = `∀x (Sx ⊃ ~Px)`, **I** = `∃x (Sx · Px)`, **O** = `∃x (Sx · ~Px)`। नियमों में दो सोने जैसे नियम हैं: (1) **EI** को हमेशा **UI** से पहले करें और सिर्फ एक बिल्कुल नए नाम (fresh constant) पर लगाएं; (2) **UG** सिर्फ किसी ऐसे arbitrary free variable `y` पर लगे जो किसी `EI` या खुले assumption से बंधा न हो।',
           layer1_whatIsIt:
             'Predicate logic decomposes atomic propositions into individual constants (`a, b, ...`), variables (`x, y, ...`), predicates (`Fx`), and universal (`∀x`) or existential (`∃x`) quantifiers. Proofs operate by Change of Quantifier (`CQ`) plus four inference rules—Universal Instantiation (`UI`), Universal Generalization (`UG`), Existential Instantiation (`EI`), and Existential Generalization (`EG`)—strictly bounded against illicit generalization and variable capture.',
           layer2_whyItMattersAndAnalogy:
@@ -300,6 +342,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c4',
           name: 'Relational Predicates, Quantifier Scope, and Identity (=)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'जब दो चीज़ों के बीच रिश्ता दिखाना हो (`Rxy`—जैसे ’x, y से प्यार करता है’), तो **quantifiers का क्रम** बहुत मायने रखता है। फर्क देखिए: ’हर किसी की एक माँ है’ (`∀x ∃y Myx`) बिल्कुल सच है, पर ’कोई एक ही महा-माँ है जो सबकी माँ है’ (`∃y ∀x Myx`) बिल्कुल झूठ है! साथ ही, `=` (identity) का चिह्न बताता है कि दो नाम एक ही व्यक्ति के हैं (जैसे ’The author of Hamlet’)।',
+          simpleDeepHi:
+            'Hurley (Ch. 8.5–8.6) में `∃y ∀x Rxy ⊢ ∀x ∃y Rxy` valid है, लेकिन इसका उल्टा invalid है (**quantifier-shift fallacy**)। साथ ही `∀x ∃y Rxy` से `UI` करते समय `x` की जगह `y` नहीं रख सकते वरना अंदर वाला `∃y` उसे पकड़ लेगा (**variable capture**)। अंत में Russell की तर्ज पर ’The F is G’ को `∃x (Fx · ∀y (Fy ⊃ y = x) · Gx)` लिखा जाता है, और **identity** में **Indiscernibility of Identicals** (substitution) लागू होता है।',
           layer1_whatIsIt:
             'Relational predicate logic extends monadic properties to multi-place relations (`Rxy`), where nested quantifier order (`∀x ∃y Rxy` vs `∃y ∀x Rxy`) dramatically alters truth conditions, and introduces the logical identity symbol `=` governed by reflexivity, symmetry, and the substitution of identicals (Indiscernibility of Identicals).',
           layer2_whyItMattersAndAnalogy:
@@ -415,6 +461,8 @@ const suite: CourseStudySuite = {
         'Grounded in Graham Priest’s *An Introduction to Non-Classical Logic* (2001, Chapters 2 and 3), this unit extends classical logic with the modal operators `□` (necessity) and `◇` (possibility), builds Kripke possible-world interpretations `⟨W, R, ν⟩`, introduces semantic tableaux for basic normal modal logic `K`, classifies extensions (`D, T, B, S4, S5`) via relational frame conditions (`η, ρ, σ, τ, Euclidean`), and explores philosophical interpretations of possible worlds across alethic, epistemic, deontic, and ontological debates.',
       simpleIntro:
         'It happens to be true that there are eight planets in our solar system, yet things could easily have turned out differently. By contrast, 2 + 2 = 4 could never have been false in any imaginable world! Ordinary logic cannot easily capture that difference between possible truth and necessary truth. Modal logic solves this by adding two small operators: a box (□) for ’necessarily’ and a diamond (◇) for ’possibly.’ Using Saul Kripke’s idea of ’possible worlds’ linked by accessibility paths, this unit shows how changing those links creates an entire family of modal logics (K, D, T, B, S4, S5).',
+      simpleIntroHi:
+        'यह सच है कि हमारे सौर मंडल में आठ ग्रह हैं, लेकिन दुनिया आसानी से कुछ अलग भी हो सकती थी; इसके उलट `2 + 2 = 4` किसी भी कल्पित दुनिया में झूठ नहीं हो सकता! साधारण तर्क इस फर्क को नहीं पकड़ पाता। **Modal Logic** इसके लिए दो छोटे चिह्न जोड़ता है: ’necessarily’ के लिए बॉक्स (`□`) और ’possibly’ के लिए हीरा (`◇`)। Saul Kripke के **possible worlds** के नक्शे से हम देखते हैं कि दुनियाएं आपस में कैसे जुड़ती हैं—और जुड़ने के नियम बदलने से **K, D, T, B, S4, S5** जैसे अलग-अलग modal logics बनते हैं।',
       readingGuides: [
         {
           citation: 'Graham Priest (2001) — An Introduction to Non-Classical Logic (Chs. 2–3)',
@@ -422,6 +470,10 @@ const suite: CourseStudySuite = {
             'Priest introduces Kripke’s brilliant picture: ’necessarily true’ means true in every reachable possible world, while ’possibly true’ means true in at least one. Using clear tree-diagrams (tableaux), he shows how tweaking simple rules about how worlds ’see’ each other—like whether a world sees itself—changes which modal arguments count as valid, and applies this to knowledge or duty.',
           deepInsight:
             'Priest Chapters 2–3 develop normal modal logic K via Kripke relational frames (W, R) and semantic tableaux, demonstrating how frame constraints on accessibility R (seriality, reflexivity, symmetry, transitivity) correspond directly to the axiom hierarchy D, T, B, S4, and S5. He also explores non-alethic modalities (epistemic, deontic) and debates between modal realism and ersatzism.',
+          simpleTakeawayHi:
+            'Priest Kripke की शानदार तस्वीर समझाते हैं: ’necessarily true’ का मतलब है हर उस दुनिया में सच होना जहाँ यहाँ से पहुँचा जा सके, और ’possibly true’ का मतलब है कम से कम एक ऐसी दुनिया में सच होना। साफ tree-diagrams (**tableaux**) से वे दिखाते हैं कि अगर दुनियाएं खुद को देख सकें या एक-दूसरे तक रास्ता बना सकें, तो कौन से तर्क सही होंगे—और यही नियम ज्ञान व कर्तव्य पर भी लागू होते हैं।',
+          deepInsightHi:
+            'Priest Chapters 2–3 Kripke relational frames `⟨W, R⟩` और semantic tableaux के ज़रिए normal modal logic **K** बनाते हैं और दिखाते हैं कि accessibility `R` पर शर्तें (seriality, reflexivity, symmetry, transitivity) सीधे **D, T, B, S4, S5** axioms से जुड़ती हैं। साथ ही वे epistemic/deontic modalities और **modal realism** बनाम **ersatzism** की बहस भी रखते हैं।',
         },
       ],
       concepts: [
@@ -429,6 +481,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Modal Operators (□, ◇) and Kripke Possible-World Semantics',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Modal logic में `□A` (’it is necessary that A’) और `◇A` (’it is possible that A’) सिर्फ आज की दुनिया देखकर तय नहीं हो सकते। **Kripke semantics** को एक एयरलाइन रूट मैप समझिए: अलग-अलग शहर **possible worlds (`W`)** हैं और फ्लाइट के एकतरफा रास्ते **accessibility relation (`R`)** हैं। `□A` तब सच होगा जब यहाँ से जाने वाली *हर* फ्लाइट वाले शहर में `A` सच हो, और `◇A` तब जब *कम से कम एक* ऐसे शहर में `A` सच हो।',
+          simpleDeepHi:
+            'Priest (2001, Ch. 2) के अनुसार, एक **K-interpretation** `⟨W, R, ν⟩` होता है जहाँ `wRw′` का मतलब है दुनिया `w` से `w′` accessible है। ध्यान रहे कि एक dead-end दुनिया (जहाँ से आगे कोई दुनिया accessible न हो) पर `□A` **vacuously true** हो जाता है और `◇A` **vacuously false** हो जाता है, और दोहरे नियम से `◇A ≡ ¬□¬A` हमेशा काम करता है।',
           layer1_whatIsIt:
             'Modal logic adds non-truth-functional operators `□` ("it is necessary that") and `◇` ("it is possible that") to classical logic. Because truth at the actual world alone cannot determine what *must* or *could* be the case, Kripke semantics evaluates formulas at a set of possible worlds `W` linked by an accessibility relation `R` inside an interpretation `I = ⟨W, R, ν⟩`.',
           layer2_whyItMattersAndAnalogy:
@@ -446,6 +502,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Basic Normal Modal Logic K and Semantic Tableaux',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**K** (Saul Kripke के नाम पर) सबसे बुनियादी normal modal logic है जिसमें दुनियाओं के रास्तों पर कोई अलग पाबंदी नहीं होती। अनगिनत नक्शे बनाकर चेक करने के बजाय, Priest **semantic tableaux** (tree method) सिखाते हैं—जो मान लेता है कि दुनिया `0` पर premises सच और conclusion झूठ है, और फिर नियम लगाकर देखता है कि कहीं कोई contradiction मिलता है या नहीं।',
+          simpleDeepHi:
+            '**K** system Distribution Axiom `□(A ⊃ B) ⊃ (□A ⊃ □B)` और Necessitation Rule (`⊨ A ⇒ ⊨ □A`) दोनों को मानता है। इसके **tableau** में `◇A, i` या `¬□A, i` खुलने पर एक **नई दुनिया** `j` (`i r j`) बनानी होती है, जबकि `□A, i` पहले से मौजूद किसी भी accessible `j` पर लागू होता है। खास ध्यान: कोई branch तभी बंद (**close**) होती है जब `A, i` और `¬A, i` **एक ही दुनिया `i`** पर मिलें!',
           layer1_whatIsIt:
             '`K` (named after Saul Kripke) is the minimal normal modal logic valid across *all* Kripke interpretations without frame restrictions. It validates the Distribution Axiom `□(A ⊃ B) ⊃ (□A ⊃ □B)` and preserves tautologies under the Necessitation Rule (`⊨ A ⇒ ⊨ □A`), tested algorithmically via Priest’s world-indexed semantic tableaux.',
           layer2_whyItMattersAndAnalogy:
@@ -463,6 +523,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Normal Modal Logics: Frame Constraints and Axiom Hierarchy (D, T, B, S4, S5)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अलग-अलग दार्शनिक ज़रूरतों के हिसाब से हम दुनियाओं के जुड़ने (`R`) पर नियम जोड़ते हैं। जैसे नैतिक कर्तव्य (**deontic**) में ’जो होना चाहिए (`□A`), वह असल में होता ही है (`A`)’ सच नहीं होता क्योंकि लोग नियम तोड़ते हैं, इसलिए वहाँ **T** फेल हो जाता है और हम सिर्फ **D** चुनते हैं। ऐसे ही रास्तों की ज्योमेट्री बदलने से **D, T, B, S4** और **S5** बनते हैं।',
+          simpleDeepHi:
+            'Priest (Ch. 3) के पांच प्रमुख मेल ये हैं: **Seriality (`η`)** (`∀w ∃w′ wRw′`) से **D** (`□A ⊃ ◇A`); **Reflexivity (`ρ`)** (`∀w wRw`) से **T** (`□A ⊃ A`); **Symmetry (`σ`)** जोड़ने से **B** (`A ⊃ □◇A`); **Transitivity (`τ`)** जोड़ने से **S4** (`□A ⊃ □□A`); और तीनों (`ρ + σ + τ`) या equivalence relation से सबसे मजबूत **S5** (`◇A ⊃ □◇A`) बनता है।',
           layer1_whatIsIt:
             'Normal modal logics stronger than `K` arise by restricting the accessibility relation `R` on a Kripke frame `⟨W, R⟩`—such as seriality (`η`), reflexivity (`ρ`), symmetry (`σ`), transitivity (`τ`), or Euclideanism. Each structural constraint on `R` enforces a specific modal axiom schema (`D, T, B, 4, 5`) and adds a corresponding tableau rule.',
           layer2_whyItMattersAndAnalogy:
@@ -480,6 +544,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c4',
           name: 'Interpreting Possible Worlds: Non-Alethic Modalities & Ontological Realism vs. Ersatzism',
           tier: 'Expert',
+          simpleBasicsHi:
+            'एक Kripke नक्शा खाली संगीत की धुन जैसा है—उसे अलग-अलग साज पर बजाया जा सकता है। यही ढांचा **alethic** (तार्किक अनिवार्यता, `S5`), **deontic** (नैतिक कर्तव्य, `D`), **epistemic** (ज्ञान, `T` या `S4`), और **temporal** (समय) के लिए काम आता है। बड़ा दार्शनिक सवाल यह भी है कि ये ’possible worlds’ आखिर हैं क्या: क्या David Lewis की तरह ये सचमुच अलग ब्रह्मांड हैं (**Modal Realism**), या हमारी दुनिया में बने अमूर्त नक्शे (**Ersatzism**)?',
+          simpleDeepHi:
+            'Deontic logic में `OA ⊃ A` (`T`) छोड़कर `OA ⊃ PA` (`D`, ought implies permissible) रखा जाता है; Epistemic logic में ज्ञान के लिए `KA ⊃ A` (`T`) जरूरी है, पर `S4` (`KK`) और `S5` पर बहस रहती है। Ontology में **David Lewis** concrete worlds मानकर modality को ही खत्म करना चाहते हैं, जबकि **Ersatzism** (actualism) इन्हें कहानियों या sets of propositions की तरह मानता है पर इसके लिए primitive consistency माननी पड़ती है।',
           layer1_whatIsIt:
             'Interpreting possible worlds has two philosophical dimensions: (1) specifying *what kind of modality* `□` and `R` model (alethic/metaphysical, epistemic, deontic, or temporal); and (2) deciding the *ontological status* of possible worlds themselves—whether they are concrete physical universes (David Lewis’s Modal Realism), abstract actualist constructions (Ersatzism), or useful fictions (Modal Fictionalism).',
           layer2_whyItMattersAndAnalogy:
@@ -592,6 +660,8 @@ const suite: CourseStudySuite = {
         'Grounded in H. P. Grice’s *"Logic and Conversation"* (*Studies in the Way of Words*, 1989, pp. 22–40) and Emma Borg & Ernie Lepore’s *"Symbolic Logic and Natural Language"* (2001), this unit examines the gap between classical formal symbols and living speech: separating truth-conditional implication from conversational implicature under the Cooperative Principle, upgrading unary unrestricted quantifiers to restricted and generalized quantifiers (`most`, domain restriction), and adjudicating between Russell’s Theory of Definite Descriptions and Kripke’s rigid-designation critique of descriptivism.',
       simpleIntro:
         'If a friend texts, ’I ate some of the cookies,’ you naturally assume they didn’t eat all of them—even though logically, ’all’ includes ’some’! Why does everyday speech routinely mean more than literal logic says? In this final unit, we examine the rocky bridge between clean symbols and living human language. First, Paul Grice explains how unspoken rules of helpful conversation create ’implicatures.’ Then we tackle tricky phrases like ’the present King of France’ (Bertrand Russell’s famous puzzle) and ask whether ordinary names like ’Aristotle’ act like hidden descriptions or point directly to the person across possible worlds (Saul Kripke).',
+      simpleIntroHi:
+        'अगर कोई दोस्त मैसेज करे, ’मैंने कुछ कुकीज़ खाईं,’ तो आप तुरंत समझ जाते हैं कि उसने सारी नहीं खाईं—भले ही logic में ’all’ के अंदर ’some’ आता है! आखिर बोलचाल की भाषा साफ प्रतीकों से ज्यादा मतलब क्यों निकाल लेती है? इस आखिरी unit में हम symbols और इंसान की ज़िंदा भाषा का पुल देखते हैं। **Paul Grice** बताते हैं कि बातचीत के अनकहे नियम कैसे **implicature** पैदा करते हैं; फिर **Bertrand Russell** ’the present King of France’ की पहेली सुलझाते हैं और **Saul Kripke** दिखाते हैं कि असली नाम descriptions से कैसे अलग होते हैं।',
       readingGuides: [
         {
           citation: 'H. P. Grice (1989) ’Logic and Conversation’ & E. Borg & E. Lepore (2001) ’Symbolic Logic and Natural Language’',
@@ -599,6 +669,10 @@ const suite: CourseStudySuite = {
             'Grice rescues formal logic from looking broken by separating what words literally say from what speakers politely imply—like writing a glowing recommendation letter that only praises neat handwriting to hint the candidate lacks talent! Borg and Lepore then show how logicians handle tricky English phrases like ’most’ and ’the King of France’ by uncovering their hidden structure.',
           deepInsight:
             'Grice’s Cooperative Principle and conversational maxims (Quantity, Quality, Relation, Manner) explain conversational implicatures as pragmatic overlays preserving classical truth-functional semantics. Borg and Lepore complement this by surveying generalized quantifiers, restricted quantification, Russell’s Theory of Descriptions (eliminating non-referring terms via existential quantification and scope), and the descriptivism versus Kripkean rigid-designation debate on proper names.',
+          simpleTakeawayHi:
+            'Grice यह अलग करके औपचारिक तर्क को बचा लेते हैं कि शब्द शाब्दिक रूप से क्या कहते हैं और बोलने वाला इशारे में क्या समझाना चाहता है—जैसे किसी सिफारिश पत्र में सिर्फ साफ लिखावट की तारीफ करके यह जताना कि उम्मीदवार काबिल नहीं है! फिर Borg और Lepore दिखाते हैं कि logicians ’most’ और ’the King of France’ जैसे पेचीदा शब्दों का छिपा ढांचा कैसे साफ करते हैं।',
+          deepInsightHi:
+            'Grice का **Cooperative Principle** और बातचीत के चार maxims (**Quantity, Quality, Relation, Manner**) **conversational implicature** को एक pragmatic परत की तरह समझाते हैं जिससे classical semantics सुरक्षित रहती है। Borg और Lepore **generalized quantifiers**, **restricted quantification**, Russell की **Theory of Descriptions**, और **descriptivism** बनाम Kripkean **rigid designation** का पूरा विश्लेषण देते हैं।',
         },
       ],
       concepts: [
@@ -606,6 +680,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Truth-Functional Implication vs. Gricean Conversational Implicature',
           tier: 'Basic',
+          simpleBasicsHi:
+            'जो वाक्य शाब्दिक रूप से कहता है और जो बोलने वाला मकसद से जताता है (**conversational implicature**), दोनों में बड़ा फर्क है। मान लीजिए कोई प्रोफेसर सिफारिश में बस इतना लिखे: ’X की लिखावट सुंदर है और वह समय पर आता है।’ सच में कोई बुराई नहीं लिखी, फिर भी पढ़ने वाला समझ जाता है कि X विषय में कमजोर है—क्योंकि **Grice** के अनुसार बातचीत में हम मानकर चलते हैं कि सामने वाला जरूरत भर की पूरी जानकारी (**Quantity**) दे रहा है।',
+          simpleDeepHi:
+            'Grice (1989) **Modified Occam’s Razor** से formalists और informalists की जंग सुलझाते हैं: ’and’, ’or’, ’some’ के अलग-अलग मतलब बनाने की ज़रूरत नहीं। बातचीत चार maxims (**Quantity, Quality, Relation, Manner**) से चलती है; इनके सहारे निकलने वाला **conversational implicature** हमेशा **calculable** और **cancellable** (’मैंने कुछ खाईं, दरअसल सारी ही खा लीं!’) होता है, जो इसे logical entailment से अलग करता है।',
           layer1_whatIsIt:
             'What a sentence literally *says* (its classical truth-conditional semantics and logical implications) differs sharply from what a speaker *implicates* by uttering it in a cooperative exchange. Grice’s theory of conversational implicature saves classical logical constants (`·`, `∨`, `⊃`, `∀`, `∃`) by explaining ordinary-language divergences as pragmatic inferences drawn from the Cooperative Principle and its four maxims.',
           layer2_whyItMattersAndAnalogy:
@@ -623,6 +701,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Restricted Quantification and Generalized Quantifiers',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Standard logic में हम पूरी दुनिया के बारे में ’सभी’ (`∀x`) या ’कोई’ (`∃x`) कहते हैं। लेकिन जब आप फ्रिज खोलकर कहते हैं, ’सारा दूध खत्म हो गया,’ तो आपका मतलब दुनिया की हर डेयरी से नहीं, बल्कि सिर्फ उस फ्रिज से है (**restricted quantification**)! इसी तरह ’ज्यादातर छात्र पास हुए’ (**Most**) जैसे वाक्य पुराने `∀` और `∃` से लिखे ही नहीं जा सकते, इसलिए **generalized quantifiers** की ज़रूरत पड़ती है।',
+          simpleDeepHi:
+            'Borg & Lepore (2001) दिखाते हैं कि English में `[Every dog] [barks]` एक binary quantifier `Q(A, B)` है जो noun-phrase restrictor `A` और verb-phrase scope `B` को जोड़ता है। इससे दो समस्याएं हल होती हैं: contextual domain restriction ठीक बैठता है, और ’most’ जैसे गैर-FOL determiners को set-theoretic शर्त `|A ∩ B| > |A - B|` से समझा जा सकता है, जो हमेशा **conservativity** (`Q(A, B) ≡ Q(A, A ∩ B)`) मानती है।',
           layer1_whatIsIt:
             'Standard first-order logic uses unary, domain-wide quantifiers (`∀x`, `∃x`) paired awkwardly with truth-functional connectives (`∀x (Fx ⊃ Gx)` vs `∃x (Fx · Gx)`). Natural language instead uses **restricted** and **generalized quantifiers**—binary operators `Q(A, B)` linking a noun-phrase restrictor `A` and verb-phrase scope `B`, enabling contextual domain restriction and non-first-orderizable determiners such as *"most"*.',
           layer2_whyItMattersAndAnalogy:
@@ -640,6 +722,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Russell’s Theory of Definite Descriptions and Scope Ambiguity',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अगर ’The present King of France’ किसी असली इंसान के नाम जैसा होता, तो ’फ्रांस का मौजूदा राजा गंजा है’ कहने के लिए हमें Meinong की तरह किसी काल्पनिक राजा का अस्तित्व मानना पड़ता! **Bertrand Russell** अपनी **Theory of Descriptions** (1905) से इस पहेली को सुलझाते हैं: वे कहते हैं यह कोई नाम नहीं, बल्कि तीन दावों का एक वाक्य है—(1) कोई ऐसा है, (2) वह अकेला है, और (3) वह गंजा है। चूंकि कोई राजा है ही नहीं, पूरा वाक्य सीधे झूठा साबित हो जाता है।',
+          simpleDeepHi:
+            'Russell का सूत्र `∃x (Kx · ∀y (Ky ⊃ y = x) · Bx)` तीन मुश्किलें हल करता है: ’King of France does not exist’ अब `~∃x (...)` बनकर साफ सच हो जाता है। और ’The King of France is *not* bald’ में **scope ambiguity** दिखती है: **wide scope** (`~∃x...`) लगाने पर वाक्य सच होगा, जबकि **narrow scope** (`∃x... ~Bx`) लगाने पर वाक्य झूठा साबित होगा।',
           layer1_whatIsIt:
             'Bertrand Russell’s Theory of Descriptions (*On Denoting*, 1905) analyzes definite descriptions (*"the `F` is `G`"*) not as singular referring names, but as complex quantified phrases asserting existence, uniqueness, and predication: `∃x (Fx · ∀y (Fy ⊃ y = x) · Gx)`. This makes descriptions "incomplete symbols" that vanish upon logical paraphrase and exposes primary- vs secondary-occurrence scope ambiguities under negation and modal verbs.',
           layer2_whyItMattersAndAnalogy:
@@ -657,6 +743,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c4',
           name: 'Proper Names vs. Descriptions: Descriptivism and Kripkean Rigid Designation',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Frege और Russell मानते थे कि ’Aristotle’ जैसे नाम भी असल में छिपे हुए descriptions हैं (जैसे ’सिकंदर के गुरु’)। **Saul Kripke** इसे काटते हुए कहते हैं कि descriptions किसी job title (’भारत के राष्ट्रपति’) जैसे होते हैं जो अलग-अलग कल्पित दुनियाओं में बदल सकते हैं, लेकिन नाम एक पक्के बारकोड (**rigid designator**) जैसा होता है—हर संभव दुनिया में ’Aristotle’ उसी एक इंसान की ओर इशारा करता है, चाहे वह शिक्षक बना हो या न बना हो!',
+          simpleDeepHi:
+            'Kripke के तीन बड़े तर्क हैं: (1) **Modal argument**: ’Aristotle हो सकता है सिकंदर को न पढ़ाते’ सच है, जो बताता है नाम description का समानार्थी नहीं है; (2) **Epistemic / Semantic arguments**: किसी को सिर्फ ’Gödel’ के बारे में गलत बात भी पता हो (कि उसने theorem चुराया), फिर भी उसका शब्द असली Gödel तक पहुँचता है। इसलिए संदर्भ (reference) किसी **causal-historical chain** से जुड़ता है, और `Hesperus = Phosphorus` जैसे सच **necessary a posteriori** होते हैं।',
           layer1_whatIsIt:
             'Frege-Russell Descriptivism treats ordinary proper names (*"Aristotle"*, *"Hesperus"*) as disguised definite descriptions whose sense fixes reference. Saul Kripke (*Naming and Necessity*) refutes descriptivism by showing that proper names are **rigid designators**—terms referring directly to the same individual across all counterfactual possible worlds where that individual exists—whereas ordinary descriptions designate *non-rigidly*.',
           layer2_whyItMattersAndAnalogy:

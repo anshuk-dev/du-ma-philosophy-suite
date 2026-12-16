@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'When someone claims "there is fire on the mountain because I see smoke," how do we know they are right—and when does an argument go wrong? Classical Indian logic (Nyaya and its Buddhist and Jain rivals) did not treat logic as an abstract puzzle detached from real life. It grew out of high-stakes public debates where thinkers had to explain what counts as reliable knowledge, how we infer hidden causes from visible clues, and how language hooks onto reality. Starting with the foundational Nyaya Sutra, this course examines perception, perceptual illusions, five-step reasoning, and classic fallacies. You then meet Buddhist logicians who ground inference in strict exclusion and momentariness, Jain thinkers who argue reality has many valid sides, and Navya-Nyaya masters who forged an ultra-precise logical vocabulary.',
+    simpleOverviewHi:
+      'जब कोई कहता है "पहाड़ पर धुआँ दिख रहा है, इसलिए वहाँ आग है", तो हम कैसे मान लें कि उसकी बात सही है—और कोई तर्क कब गलत रास्ते पर चला जाता है? शास्त्रीय भारतीय तर्कशास्त्र (**Nyāya** और उसके **Buddhist** व **Jain** प्रतिद्वंद्वी) किताबों में बंद कोई सूखी पहेली नहीं था, बल्कि यह सार्वजनिक शास्त्रार्थ और बहस की सभाओं से निकला जहाँ हर किसी को साबित करना पड़ता था कि सही ज्ञान (**Pramāṇa**) क्या है और अनदेखे कारण का अनुमान कैसे लगाया जाए। Unit 1 में हम *Nyāya Sūtra* से बहस के नियम और प्रमाणों का परिचय लेते हैं; Unit 2 में प्रत्यक्ष, भ्रम (**Khyātivāda**), पाँच-कदम वाला अनुमान और तर्कदोष (**Hetvābhāsa**) देखते हैं। फिर Unit 3 में बौद्ध तर्कशास्त्रियों के **Hetucakra** व **Apoha** और जैन धर्म के **Anekāntavāda** व **Syādvāda** से मिलते हैं, और Unit 4 में 14वीं सदी के **Navya-Nyāya** और गंगेश उपाध्याय की अद्भुत सटीक तकनीकी भाषा को समझते हैं।',
     whatIsIt:
       '**Indian Logic (`DU DSE 25 / CBCS PHIL 224`, 4 Credits)** investigates classical and neo-classical Indian *pramāṇa-śāstra* and *nyāya-vidyā*—not as isolated formal calculus divorced from knowledge, but as a rigorous, debate-tested science of valid cognition (*pramā*), inference (*anumāna*), perceptual error (*khyātivāda*), semantic exclusion (*apoha*), perspectival relativism (*anekāntavāda–syādvāda*), and relational meta-language (*Navya-Nyāya*). Tracing the arc from Vedic and Upaniṣadic disputations and Gautama’s *Nyāyasūtra* through Dignāga, Dharmakīrti, and Umāsvāti to Gaṅgeśa Upādhyāya’s *Tattvacintāmaṇi* and Raghunātha Śiromaṇi, the course reveals how rival Indian schools built competing architectures of reason, evidence, and public argumentation.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Traces the emergence and scope of Indian logic (*ānvīkṣikī* / *nyāya-vidyā*) from Vedic and Upaniṣadic dialectical questioning to systematic *pramāṇa* theory in Gautama’s *Nyāya Sūtra* (1.1.1–1.1.25), contextualized through S. C. Chatterjee (1950, pp. 1–113), B. K. Matilal & J. Ganeri (1998, pp. 1–55), and J. N. Mohanty (1998, pp. 113–125). Examines the 16 *padārthas*, the classification of Indian logical traditions by their accepted *pramāṇas*, and the typology of philosophical debates (*vāda*, *jalpa*, *vitaṇḍā*).',
       simpleIntro:
         'Imagine stepping into a classical Indian debate hall where rival schools challenge each other’s beliefs about knowledge and reality. Before anyone can win an argument, they must agree on the ground rules: what counts as valid evidence, and how should an honest debate be run? In this unit, we meet the Nyaya tradition, often called anviksiki—the science of critical inquiry. You learn the sixteen core categories of debate, the four trusted sources of knowledge (from direct perception to reliable testimony), and the crucial difference between seeking truth together versus trying to score cheap debating points.',
+      simpleIntroHi:
+        'कल्पना कीजिए कि आप प्राचीन भारत की एक शास्त्रार्थ सभा में बैठे हैं जहाँ अलग-अलग दर्शन एक-दूसरे की मान्यताओं को चुनौती दे रहे हैं। किसी भी बहस में जीत-हार से पहले सबको कुछ नियम मानने होंगे: सबूत क्या माना जाएगा, और एक ईमानदार बहस कैसे लड़ी जाएगी? इस unit में हम Nyāya परंपरा से मिलते हैं, जिसे **ānvīkṣikī**—यानी अनुभव और शास्त्र के बाद किया जाने वाला आलोचनात्मक चिंतन—कहा जाता है। आप वाद-विवाद के 16 मूल विषय (**padārthas**), ज्ञान के चार भरोसेमंद साधन और सत्य की खोज (**vāda**) तथा सिर्फ जीतने की होड़ (**jalpa**) के बीच का फर्क सीखते हैं।',
       readingGuides: [
         {
           citation: 'Nyāya Sūtra 1.1.1–1.1.25',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'These opening verses of Gautama’s Nyaya Sutra lay out the entire toolkit of rational inquiry. Gautama lists sixteen topics you need to master—from reliable sources of knowledge (perception, inference, comparison, and testimony) to how to spot tricks and fallacies—and insists that clear reasoning ultimately frees us from suffering caused by false beliefs.',
           deepInsight:
             'Nyāya Sūtra 1.1.1–25 establishes anviksiki as an epistemically grounded soteriology: knowing the sixteen padārthas—covering pramāṇas, prameyas, doubt (saṃśaya), purpose (prayojana), examples (dṛṣṭānta), and five-membered reasoning—eliminates mithyā-jñāna (false cognition) and anchors logical inquiry in realist epistemology rather than formal syntax alone.',
+          simpleTakeawayHi:
+            'गौतम के *Nyāya Sūtra* के ये शुरुआती सूत्र तार्किक जांच का पूरा टूलकिट रखते हैं। गौतम ज्ञान के भरोसेमंद साधनों (प्रत्यक्ष, अनुमान, उपमान, शब्द) से लेकर चालबाज़ी और दोष पकड़ने तक 16 विषय गिनवाते हैं—और कहते हैं कि सही ज्ञान हमें झूठी मान्यताओं से पैदा होने वाले दुख से मुक्त करता है।',
+          deepInsightHi:
+            'Nyāya Sūtra 1.1.1–25 ānvīkṣikī को ज्ञानमीमांसा पर टिके मोक्षशास्त्र के रूप में स्थापित करता है: pramāṇas, prameyas, संशय (saṃśaya), प्रयोजन (prayojana), दृष्टांत (dṛṣṭānta) और पंचावयव तर्क जैसे सोलह पदार्थों का तत्त्वज्ञान मिथ्या-ज्ञान को मिटाकर तर्क को केवल औपचारिक नियमों के बजाय यथार्थवादी ज्ञान से जोड़ता है।',
         },
         {
           citation: 'Chatterjee (1950), Matilal & Ganeri (1998) & Mohanty (1998)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'These modern commentators decode how ancient Indian debates actually worked. Bimal Krishna Matilal highlights three distinct debate styles: honest truth-seeking (vada), competitive victory-seeking (jalpa), and pure spoiler attacks that tear down opponents without offering any view of your own (vitanda). Together, they show Indian logic as a living, reasoned dialogue.',
           deepInsight:
             'Chatterjee maps the systematic architecture of Nyāya pramāṇa theory, while Matilal, Ganeri, and Mohanty situate Indian logic within Upaniṣadic dialectics and eristic traditions—showing how debate typologies (vāda, jalpa, vitaṇḍā) regulated rational accountability, epistemic burden of proof, and inter-school philosophical refutation.',
+          simpleTakeawayHi:
+            'ये आधुनिक व्याख्याकार समझाते हैं कि प्राचीन भारत की बहसें असल में कैसे चलती थीं। बिमल कृष्ण मतिलाल बहस के तीन साफ रूप दिखाते हैं: सच खोजने वाली ईमानदार चर्चा (vāda), जीत के लिए लड़ी जाने वाली बहस (jalpa), और बिना अपना पक्ष रखे सिर्फ सामने वाले की बात काटने की कला (vitaṇḍā)—जिससे भारतीय तर्कशास्त्र एक जीवंत संवाद के रूप में सामने आता है।',
+          deepInsightHi:
+            'Chatterjee न्याय की प्रमाण-व्यवस्था की संरचना खींचते हैं, जबकि Matilal, Ganeri और Mohanty भारतीय तर्क को उपनिषदिक संवादों और वाद-परंपरा के बीच रखते हैं—यह दिखाते हुए कि vāda, jalpa और vitaṇḍā के नियमों ने तार्किक जवाबदेही, सबूत का भार (burden of proof) और अंतर-दार्शनिक खंडन को कैसे अनुशासित किया।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Ānvīkṣikī, the 16 Padārthas, and Pramāṇa Epistemology (Nyāya Sūtra 1.1.1–1.1.25)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'प्राचीन भारत में तर्कशास्त्र को **ānvīkṣikī** कहा जाता था—यानी किसी चीज़ को देखने या सुनने के बाद उसकी बारीकी से जांच करने वाला विज्ञान, बिल्कुल एक दूरबीन और अदालत की प्रक्रिया दोनों की तरह। *Nyāya Sūtra* 1.1.1 के अनुसार सोलह विषयों (**padārthas**) का सही ज्ञान (**tattvajñāna**) इंसान को परम कल्याण (**niḥśreyasa**) तक ले जाता है, जिनमें सबसे पहले आते हैं ज्ञान के चार पक्के साधन (**pramāṇas**): **प्रत्यक्ष** (perception), **अनुमान** (inference), **उपमान** (comparison) और **शब्द** (testimony)।',
+          simpleDeepHi:
+            '*NS* 1.1.2 से 1.1.25 तक यह ढांचा गहरा होता है: सही ज्ञान झूठे ज्ञान (*mithyā-jñāna*) को मिटाकर दुख की पूरी कड़ी को उलटे क्रम में तोड़ देता है। इसी खंड में गौतम बताते हैं कि कोई भी जांच तब शुरू होती है जब **संशय (*saṃśaya*)**, स्पष्ट **प्रयोजन (*prayojana*)** और सबके माने हुए **दृष्टांत (*dṛṣṭānta*)** मौजूद हों।',
           layer1_whatIsIt:
             'In classical India, logic is known as **ānvīkṣikī** (“critical inquiry following upon prior observation and scriptural report”) or **nyāya-śāstra** (“the science of reasoned investigation”). *Nyāya Sūtra* 1.1.1 opens by declaring that accurate knowledge (*tattvajñāna*) of sixteen logical-epistemic categories (*padārthas*)—starting with *pramāṇa* (means of valid knowledge) and *prameya* (objects of knowledge) and extending through doubt (*saṃśaya*), example (*dṛṣṭānta*), syllogistic members (*avayava*), counterfactual reasoning (*tarka*), debate forms (*vāda, jalpa, vitaṇḍā*), and fallacies (*hetvābhāsa*)—culminates in the highest good (*niḥśreyasa* / *apavarga*).',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Vedic–Upaniṣadic Roots and Classification of Indian Logical Schools',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'भारतीय तर्कशास्त्र अचानक किसी एक दिन पैदा नहीं हुआ, बल्कि वैदिक यज्ञों की पहेलियों (**brahmodya**), उपनिषदों की सभाओं (**pariṣad**) और प्राचीन आयुर्वेद के ग्रंथ *Caraka-saṃhitā* के बहस-नियमों से विकसित हुआ। अलग-अलग भारतीय दर्शनों को पहचानने का सबसे आसान तरीका यह है कि कौन कितने **pramāṇas** मानता है—जैसे एक जांच एजेंसी सिर्फ CCTV फुटेज (प्रत्यक्ष) मानती है, तो दूसरी सबूत, गवाही और तुलना सबको स्वीकार करती है।',
+          simpleDeepHi:
+            'प्रमाणों की यह सीढ़ी **Cārvāka** (1: केवल प्रत्यक्ष) से शुरू होकर **Vaiśeṣika/Buddhist** (2: प्रत्यक्ष + अनुमान), **Sāṃkhya** (3: + शब्द), **Nyāya** (4: + उपमान), **Prabhākara Mīmāṃsā** (5: + अर्थापत्ति), और अंत में **Bhāṭṭa Mīmāṃsā व Advaita Vedānta** (6: + अनुपलब्धि) तक पहुँचती है।',
           layer1_whatIsIt:
             'Indian logic did not appear full-grown in Gautama’s *Nyāya Sūtra*; it evolved out of Vedic sacrificial disputations (*brahmodya*), Upaniṣadic philosophical dialogues (*pariṣad* debates), early medical diagnostic handbooks (*Caraka-saṃhitā* *vādamārga*), and heterodox Jain and Buddhist councils. Across classical India, schools of logic are systematically classified by **how many *pramāṇas* they admit** (from one to six) and by **their theory of validity (*prāmāṇyavāda*)** and **domain-overlap (*samplava* vs. *vyavasthā*)**.',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'The Three Categories of Debate: Vāda, Jalpa, and Vitaṇḍā (Nyāya Sūtra & Matilal)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'तुलना कीजिए दो वैज्ञानिकों की चर्चा, दो वकीलों की कोर्ट में बहस, और एक ऐसे आलोचक की जो खुद कोई विकल्प न देकर बस दूसरे की बात में छेद निकालता है। *Nyāya Sūtra* भी बहस (**kathā**) के ठीक ऐसे ही तीन रूप बताता है: **Vāda** (गुरु-शिष्य या सच्चे जिज्ञासुओं की सत्य-खोज चर्चा), **Jalpa** (दलीलों और चालबाज़ियों से हर हाल में जीतने की बहस), और **Vitaṇḍā** (बिना अपना पक्ष रखे सिर्फ सामने वाले का खंडन करना)।',
+          simpleDeepHi:
+            '**Vāda** में छल (**chala**) या धोखे की चालें (**jāti**) वर्जित हैं और पांच-कदमों वाले तर्क से सच खोजा जाता है; **Jalpa** में जीत के लिए छल-कपट और हर तरह के हार के बिंदु (**nigrahasthāna**) इस्तेमाल हो सकते हैं; और **Vitaṇḍā** बिना प्रतिपक्ष स्थापित किए केवल खंडन करती है—जिसे बाद में Nāgārjuna और Śrīharṣa ने एक गंभीर दार्शनिक हथियार बना दिया।',
           layer1_whatIsIt:
             'Classical Indian logic formally classifies rational disputation (*kathā*) into three normative genres introduced in Gautama’s 16 *padārthas* (*NS* 1.1.1) and defined in *NS* 1.2.1–1.2.3: **vāda** (cooperative, truth-seeking discussion), **jalpa** (adversarial, victory-seeking debate), and **vitaṇḍā** (purely destructive refutation without advancing a counter-thesis). Together they map the ethics, rhetoric, and epistemic limits of public argumentation.',
           layer2_whyItMattersAndAnalogy:
@@ -225,6 +249,8 @@ const suite: CourseStudySuite = {
         'Examines classical Nyāya’s theories of perception (*pratyakṣa*), perceptual illusion (*khyātivāda*), and inference (*anumāna*) through S. C. Chatterjee (1950, pp. 114–214) and B. K. Matilal (1986, pp. 133–168). Maps the sixfold *sannikarṣa* and *nirvikalpaka/savikalpaka* perception, stages the five-school *khyātivāda* debate (*anyathākhyāti* vs. *akhyāti, ātmakhyāti, asatkhyāti, anirvacanīyakhyāti*), unpacks *svārthānumāna* vs. *parārthānumāna*, the five-membered *pañcāvayava* syllogism, and Gautama’s threefold inference (*pūrvavat, śeṣavat, sāmānyatodṛṣṭa*), and classifies all five *hetvābhāsas*.',
       simpleIntro:
         'Have you ever mistaken a coiled rope in dim light for a snake? Philosophers in India fought intensely over what happens in that split second of error: do you project a memory onto the rope, or see something unreal? Understanding error helps explain how genuine perception and inference work. From there, we trace how Nyaya turns private noticing ("smoke means fire") into a five-step public argument designed to convince anyone, and how we catch bad arguments—like assuming something is true just because it sounds impressive.',
+      simpleIntroHi:
+        'क्या आपने कभी कम रोशनी में पड़ी रस्सी को गलती से साँप समझ लिया है? भारत के दार्शनिकों में इस बात पर ज़बरदस्त बहस हुई कि इस एक पल के भ्रम (**illusion**) में असल में क्या होता है: क्या आप अपनी याद को रस्सी पर थोप देते हैं, या कुछ अवास्तविक देख लेते हैं? इसी गलती को समझकर यह साफ होता है कि सही प्रत्यक्ष और अनुमान कैसे काम करते हैं। फिर हम देखते हैं कि Nyāya कैसे निजी अनुमान ("धुआँ मतलब आग") को एक पाँच-कदम वाले सार्वजनिक सबूत में बदलता है ताकि हर कोई मान जाए, और कैसे **hetvābhāsa** (खोटे तर्क) पकड़े जाते हैं।',
       readingGuides: [
         {
           citation: 'Chatterjee (1950, pp. 114–214) & Matilal (1986, pp. 133–168)',
@@ -232,6 +258,10 @@ const suite: CourseStudySuite = {
             'When you mistake shiny mother-of-pearl for silver, where does the "silver" come from? These readings compare five rival Indian explanations of illusion, alongside Nyaya’s clear five-step proof for explaining an inference to someone else—moving from the claim, through the reason and a familiar real-world example like a kitchen hearth, to a firm conclusion.',
           deepInsight:
             'Chatterjee details Nyāya’s direct realist perception, the fivefold khyātivāda debate (especially Nyāya’s anyathākhyāti vs. Prābhākara akhyāti and Advaita anirvacanīyakhyāti), the svartha/parartha-anumāna distinction, and the pañcāvayava syllogism plus five classic hetvābhāsas (inferential fallacies). Matilal sharpens the epistemic semantics of perceptual error.',
+          simpleTakeawayHi:
+            'जब आप चांदनी रात में चमकती हुई सीप को चाँदी समझ लेते हैं, तो वह "चाँदी" कहाँ से आई? ये पाठ भ्रम को समझाने वाले पाँच विरोधी भारतीय सिद्धांतों की तुलना करते हैं, और साथ ही दूसरे को समझाने के लिए Nyāya का साफ पाँच-कदम वाला सबूत (पांच अवयव) व पाँच क्लासिक तर्क-दोष (hetvābhāsas) दिखाते हैं।',
+          deepInsightHi:
+            'Chatterjee Nyāya के direct realist प्रत्यक्ष सिद्धांत, पाँच प्रकार के khyātivāda (खासकर Nyāya के anyathākhyāti बनाम Prābhākara akhyāti व Advaita के anirvacanīyakhyāti), svārtha/parārtha-anumāna के भेद, pañcāvayava न्यायवाक्य और पाँच hetvābhāsas का बारीकी से विश्लेषण करते हैं, जबकि Matilal भ्रम के ज्ञानमीमांसीय अर्थशास्त्र को तीखा करते हैं।',
         },
       ],
       concepts: [
@@ -239,6 +269,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Nyāya Theory of Perception and the Fivefold Khyātivāda (Illusion Theories)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'चाँदनी रात में समुद्र तट पर एक चमकती सीप (*śukti*) देखकर आप उसे चाँदी (*rajata*) समझकर झुकते हैं—यानी कुछ तो दिख रहा है, पर वहाँ सच में कोई चाँदी नहीं है! भारतीय दर्शन में इस भ्रम को समझाने वाले पांच प्रमुख मत (**Khyātivāda**) हैं: जैसे **Nyāya** का **Anyathākhyāti** कहता है कि सीप भी असली है और कहीं और देखी हुई चाँदी भी असली है, बस हमारी नज़रों ने याददाश्त के ज़रिए दोनों को गलत जोड़ दिया।',
+          simpleDeepHi:
+            'अन्य मत इससे भिन्न हैं: **Mādhyamika (Asatkhyāti)** इसे असत् का दिखना मानता है; **Yogācāra (Ātmakhyāti)** मानता है कि अंदर के मानसिक विचार को ही बाहर समझ लिया गया; **Prābhākara (Akhyāti)** कहता है कि ज्ञान गलत नहीं, बस सीप के प्रत्यक्ष और चाँदी की स्मृति में फर्क करना छूट गया (*vivekāgraha*); और **Advaita (Anirvacanīyakhyāti)** उस पल के लिए एक न सत् न असत् (अनिर्वचनीय) *prātibhāsika* चाँदी की उत्पत्ति मानता है।',
           layer1_whatIsIt:
             'For Nyāya (*NS* 1.1.4; Chatterjee 1950; Matilal 1986, pp. 133–168), valid perception (*pratyakṣa*) arises from sixfold ordinary sense–object contact (**laukika sannikarṣa**) progressing from non-conceptual apprehension (**nirvikalpaka**) to determinate judgment (**savikalpaka**). When perception goes wrong—as when a person sees shiny nacre (*śukti*) and cries *"This is silver!"*—Indian schools divide sharply in **khyātivāda** (theories of perceptual error), with Nyāya defending **anyathākhyāti** (“apprehending a real object as otherwise than it is”).',
           layer2_whyItMattersAndAnalogy:
@@ -256,6 +290,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Pañcāvayava Syllogism, Svārtha vs. Parārtha Anumāna, and Classifications',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'जब आप पहाड़ पर धुआँ देखकर मन ही मन समझ जाते हैं कि "वहाँ आग है", तो यह अपने लिए अनुमान (**Svārthānumāna**) है। लेकिन जब किसी संदेह करने वाले साथी को यकीन दिलाना हो, तो **Parārthānumāna** में बात को पाँच साफ कदमों (**Pañcāvayava**) में रखना होता है: (1) दावा (*Pratijñā*: पहाड़ पर आग है), (2) कारण (*Hetu*: क्योंकि धुआँ है), (3) जाना-पहचाना उदाहरण (*Udāharaṇa*: रसोईघर की तरह जहाँ धुआँ वहाँ आग), (4) वर्तमान में लागू करना (*Upanaya*), और (5) निष्कर्ष (*Nigamana*)।',
+          simpleDeepHi:
+            'इस प्रक्रिया की जान **Vyāpti** (अटूट साथ, जैसे धुएं और आग का नियम) और **Pakṣadharmatā** (पक्ष यानी पहाड़ में हेतु का मौजूद होना) हैं। गौतम इसे तीन प्रकारों में बाँटते हैं: **Pūrvavat** (कारण से कार्य का अनुमान, जैसे काले बादल से बारिश), **Śeṣavat** (कार्य से कारण या बाकी विकल्प काटकर अनुमान), और **Sāmānyatodṛṣṭa** (इंद्रियों से परे चीज़ों, जैसे गति से सूर्य के चलने, का अनुमान)।',
           layer1_whatIsIt:
             'Nyāya defines inference (**anumāna**) as knowledge (*anumiti*) generated by a prior perceptual knowledge (*tat-pūrvakam*, *NS* 1.1.5) via an invariable mark (**liṅga / hetu**). It divides functionally into **svārthānumāna** (inference for oneself) and **parārthānumāna** (demonstrative inference for convincing another, structured in the five-membered **pañcāvayava** syllogism), and historically into Gautama’s triad (**pūrvavat, śeṣavat, sāmānyatodṛṣṭa**) and later Nyāya’s *vyāpti*-based triad (*kevalānvayi, kevalavyatireki, anvayavyatireki*).',
           layer2_whyItMattersAndAnalogy:
@@ -273,6 +311,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'The Five Classic Hetvābhāsas (Fallacies of the Inferential Mark)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'पाश्चात्य तर्क में अक्सर भावनात्मक या वाक्पटुता की गलतियाँ गिनाई जाती हैं, लेकिन भारतीय तर्कशास्त्र में **Hetvābhāsa** का अर्थ है "कारण का दिखावा करने वाला खोटा सबूत"—जो दिखता सही है पर जांचने पर नियम तोड़ता है। जैसे किसी को सिर्फ यह कहकर अपराधी मान लेना कि "वह शहर में था", क्योंकि शहर में तो लाखों निर्दोष लोग भी थे (व्याप्ति की कमी)! ऐसे मुख्य रूप से पांच दोष बताए गए हैं।',
+          simpleDeepHi:
+            'ये पांच **Hetvābhāsas** हैं: (1) **Savyabhicāra / Anaikāntika** (हेतु साध्य के बिना भी पाया जाए—*sādhāraṇa, asādhāraṇa, anupasaṃhārī*); (2) **Viruddha** (जो सिद्ध करना है उसका ठीक उल्टा साबित करे); (3) **Satpratipakṣa** (जब सामने उतना ही दमदार विरोधी तर्क खड़ा हो); (4) **Asiddha** (जब कारण खुद संदिग्ध या आधारहीन हो, जैसे आश्रय या व्याप्यत्व में *upādhi* की वजह से); और (5) **Bādhita** (जब प्रत्यक्ष जैसा कोई मजबूत प्रमाण दावे को सीधे काट दे)।',
           layer1_whatIsIt:
             'A **hetvābhāsa** (“semblance of a reason,” *hetu* + *ābhāsa*) is a defective inferential mark that looks like a valid *hetu* yet fails one of the structural conditions of sound inference—either lacking *vyāpti* (pervasion), contradicting the *sādhya*, facing an equal counter-reason, lacking *pakṣadharmatā* (presence in the subject), or colliding with a stronger *pramāṇa*. Gautama (*NS* 1.2.4) and classical Nyāya codify exactly **five *hetvābhāsas***: *savyabhicāra, viruddha, satpratipakṣa, asiddha,* and *bādhita*.',
           layer2_whyItMattersAndAnalogy:
@@ -381,6 +423,8 @@ const suite: CourseStudySuite = {
         'Explores the two monumental heterodox logical systems of classical India. On the Buddhist side, studies Dignāga’s *Pramāṇasamuccaya* (trans. Masaaki Hattori): the 9-cell *Hetucakra* (pp. 90–115), *trairūpya* and Dharmakīrti’s inference rules (pp. 116–147), the *Apoha* (exclusion) theory of meaning (pp. 29–56), and momentariness/causal logic (*kṣaṇikatva* and *arthakriyākāritva*, tied to H. S. Prasad 2007, Ch. 10, pp. 397–429). On the Jain side, studies Umāsvāti’s *Tattvārthasūtra* (trans. Nathmal Tatia 1985, Ch. 1 pp. 1–49 & *Nayavāda* pp. 90–112) and Satkari Mookerjee’s (1987, pp. 1–155) rigorous philosophical defense of *Anekāntavāda*, *Nayavāda*, and *Syādvāda* (*saptabhaṅgī*).',
       simpleIntro:
         'Not everyone agreed with Nyaya’s solid world of enduring objects and universals. Buddhist philosophers like Dignaga and Dharmakirti argued that everything changes every single moment, and words or concepts only carve out rough exclusions—like "not a non-cow." Meanwhile, Jain logicians offered a remarkably pluralistic twist: because reality is infinitely complex, any single statement captures only one partial angle, so careful thinkers qualify their claims with "in a certain respect." This unit compares these bold Buddhist and Jain alternatives to Nyaya realism.',
+      simpleIntroHi:
+        'हर कोई Nyāya के टिकाऊ पदार्थों और स्थायी जातियों (universals) वाली दुनिया से सहमत नहीं था। **Dignāga** और **Dharmakīrti** जैसे बौद्ध दार्शनिकों ने कहा कि दुनिया में हर चीज़ हर पल बदल रही है (**momentariness**), और शब्द कोई स्थायी सार नहीं दिखाते बल्कि केवल दूसरों को अलग काटकर (**apoha**) काम चलाते हैं। वहीं **Jain** तार्किकों ने एक अनोखा बहुलतावादी मोड़ दिया: वास्तविकता इतनी बहुआयामी है कि कोई एक वाक्य उसका एक ही पहलू पकड़ सकता है, इसलिए समझदार विचारक अपनी बात के आगे "किसी एक दृष्टि से" (**syāt**) जोड़ते हैं। यह unit इन दोनों दमदार विकल्पों को सामने रखती है।',
       readingGuides: [
         {
           citation: 'Hattori (Trans.), Prasad (2007), Tatia (1985) & Mookerjee (1987)',
@@ -388,6 +432,10 @@ const suite: CourseStudySuite = {
             'Dignaga builds a tidy "wheel of nine reasons" (hetucakra) showing exactly when a clue guarantees a conclusion, and argues words mean things by excluding everything else (apoha). Meanwhile, Jain thinkers like Umasvati teach Anekantavada ("many-sidedness"): like people describing different parts of an elephant, partial viewpoints (naya) become false only when claimed as the whole truth.',
           deepInsight:
             'Hattori and Prasad illuminate Dignāga’s hetucakra and Dharmakīrti’s trairūpya (three conditions of a valid mark) alongside apoha nominalism and causal momentariness. Tatia and Mookerjee present the Jain counter-logic of anekāntavāda, nayavāda, and saptabhaṅgī (sevenfold conditional predication, syādvāda), demonstrating how non-absolutism resists rigid bivalent contradictions.',
+          simpleTakeawayHi:
+            'दिङ्नाग "नौ कारणों का चक्र" (Hetucakra) बनाते हैं जो ठीक-ठीक बताता है कि कब कोई निशानी निष्कर्ष को पक्का साबित करती है, और तर्क देते हैं कि शब्द चीजों को बाकी सब से अलग काटकर (apoha) अर्थ देते हैं। वहीं जैन चिंतक उमास्वाति अनेकान्तवाद (Anekāntavāda) सिखाते हैं: जैसे हाथी के अलग-अलग हिस्से छूने वाले लोग अपने-अपने हिस्से का सच बोलते हैं, वैसे ही आंशिक नजरिए (naya) तभी गलत होते हैं जब कोई अपने ही नजरिए को पूरा सच मान ले।',
+          deepInsightHi:
+            'Hattori और Prasad दिङ्नाग के hetucakra व धर्मकीर्ति के trairūpya (वैध हेतु के तीन रूप) को apoha nominalism और क्षणभंगवाद से जोड़कर समझाते हैं। दूसरी ओर Tatia और Mookerjee अनेकान्तवाद, नयवाद और सप्तभंगी (syādvāda) के जैन प्रति-तर्क को रखते हैं, जो दिखाता है कि बहु-आयामी दृष्टिकोण कट्टर द्वैध (bivalent) विरोधाभासों से कैसे बचता है।',
         },
       ],
       concepts: [
@@ -395,6 +443,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Dignāga’s Hetucakra (Wheel of Nine Reasons) and Dharmakīrti’s Trairūpya',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'बौद्ध दार्शनिक दिङ्नाग का **Hetucakra** ("नौ कारणों का पहिया") प्राचीन दुनिया के किसी 3×3 truth-table जैसा है। मान लीजिए जाँच करनी है कि कोई लक्षण (जैसे "उत्पन्न होना" / *kṛtakatva*) किसी गुण ("अनित्य होना" / *anitya*) को साबित करता है या नहीं। यह चक्र दो बातों से सारी संभावनाएं जांचता है: क्या वह लक्षण सभी मिलते-जुलते उदाहरणों (**sapakṣa**) में है, और क्या वह विरोधी उदाहरणों (**vipakṣa**) से पूरी तरह गायब है? इन नौ खानों में से सिर्फ **दो** ही वैध निकलते हैं!',
+          simpleDeepHi:
+            'केवल वही दो स्थितियाँ वैध हैं जहाँ हेतु *सभी* या *कुछ* sapakṣas में हो और किसी भी *vipakṣa* में न हो; बीच का खाना (न sapakṣa में न vipakṣa में) **asādhāraṇa** दोष है। धर्मकीर्ति इसे तीन शर्तों (**Trairūpya**) में कसते हैं और बताते हैं कि वैध हेतु सिर्फ तीन तरह के हो सकते हैं: **Svabhāva** (स्वभाव/पहचान), **Kārya** (कार्य से कारण), और **Anupalabdhi** (अनुपलब्धि से अभाव)।',
           layer1_whatIsIt:
             'Dignāga’s **Hetucakra** (“Wheel of Nine Reasons”) is a 3×3 combinatoric matrix classifying every possible relation between a reason (*hetu*), similar instances (*sapakṣa* — loci known to possess *sādhya*), and dissimilar instances (*vipakṣa* — loci known to lack *sādhya*), assuming *pakṣadharmatā* (the *hetu* is present in *pakṣa*). Only **two** of the nine combinations yield valid inference, directly motivating **trairūpya**—the three necessary and sufficient conditions (*rūpas*) of a valid *hetu* systematized by Dignāga and perfected by Dharmakīrti.',
           layer2_whyItMattersAndAnalogy:
@@ -412,6 +464,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Apoha (Exclusion) Theory of Meaning, Momentariness, and Causal Logic',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'अगर हर एक गाय अनोखी और हर पल बदलने वाली (**svalakṣaṇa**) है और आकाश में कोई स्थायी "गायत्व" नाम की चीज़ नहीं तैर रही, तो हम हज़ारों जानवरों के लिए एक ही शब्द "गाय" कैसे इस्तेमाल करते हैं? दिङ्नाग और धर्मकीर्ति इसका जवाब **Apoha** ("अन्य का निषेध") से देते हैं: जैसे क्लब का बाउंसर सिर्फ गैर-सदस्यों को बाहर रोककर अंदर वालों की पहचान बनाए रखता है, वैसे ही "गाय" शब्द किसी सकारात्मक सार के बजाय **"जो गैर-गाय नहीं है" (*atad-vyāvṛtti*)** की रेखा खींचता है।',
+          simpleDeepHi:
+            'इसी के साथ बौद्ध चिंतक **क्षणभंगवाद** साबित करते हैं: जो भी वास्तविक (*sat*) है, वह किसी न किसी कार्य को करने की क्षमता (**arthakriyākāritva**) रखता है—और कोई स्थायी चीज़ न एक साथ सारे काम कर सकती है न धीरे-धीरे, इसलिए हर असली सत्ता क्षणिक है (*yat sat tat kṣaṇikam*)। यह सही ज्ञान ही आगे चलकर नैतिक स्पष्टता और करुणा की ज़मीन बनता है।',
           layer1_whatIsIt:
             'For Dignāga (*Pramāṇasamuccaya* Ch. 5, Hattori pp. 29–56) and Dharmakīrti, reality consists strictly of unique, momentary particulars (**svalakṣaṇas**) defined by **causal efficacy (*arthakriyākāritva*)**. Because timeless, shared universals (*sāmānya/jāti*) do not exist externally, words and inferential concepts cannot name positive shared essences; instead, **Apoha** (*anyāpoha*, “exclusion of the other”) holds that a word like *"cow"* conveys its meaning negatively—by *excluding everything that is non-cow* (*atad-vyāvṛtti*).',
           layer2_whyItMattersAndAnalogy:
@@ -429,6 +485,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Jain Logic: Anekāntavāda, Nayavāda, and Syādvāda (Saptabhaṅgī)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'हाथी और कुछ नेत्रहीन लोगों की कहानी याद कीजिए—किसी को हाथी खंभे जैसा लगा, किसी को दीवार और किसी को रस्सी। सब अपने-अपने कोण से सही थे, गलती बस यह कहने में थी कि "हाथी *सिर्फ* यही है!" जैन दर्शन का **Anekāntavāda** कहता है कि वास्तविकता अनंत पहलुओं से बनी है—उसमें स्थिरता, जन्म और नाश सब साथ हैं। इसलिए हमारे किसी भी कथन का एक सीमित दृष्टिकोण (**Naya**) होता है, और उसे विनम्रता से **Syāt** ("किसी खास दृष्टि से", न कि "शायद") लगाकर बोलना चाहिए।',
+          simpleDeepHi:
+            'उमास्वाति के *Tattvārthasūtra* (Ch. 1) में पाँच प्रमाण (मति, श्रुत जो *परोक्ष* हैं; और अवधि, मनःपर्याय, केवल जो *प्रत्यक्ष* हैं) और सात **Nayas** बताए गए हैं। यही विनम्र दृष्टि सात-पदीय तर्क—**Saptabhaṅgī (Syādvāda)**—को जन्म देती है (`अस्ति, नास्ति, अस्ति-नास्ति, अवक्तव्य...`), जिससे Advaita के "सिर्फ नित्य" और बौद्धों के "सिर्फ क्षणिक" वाले कट्टरवाद (**ekānta**) के बीच संतुलन बनता है।',
           layer1_whatIsIt:
             'Jain logic (Umāsvāti’s *Tattvārthasūtra* Ch. 1, trans. Tatia 1985; Satkari Mookerjee 1987, pp. 1–155) grounds epistemology in **Anekāntavāda**—the metaphysical doctrine that reality is inherently **many-sided**, combining permanence-in-change (*utpāda–vyaya–dhrauvya*). Because no finite human utterance can capture all infinite facets (*ananta-dharmātmaka*) at once, Jainism pairs **Nayavāda** (the method of partial epistemic standpoints) with **Syādvāda / Saptabhaṅgī** (the sevenfold logic of conditional predication).',
           layer2_whyItMattersAndAnalogy:
@@ -537,6 +597,8 @@ const suite: CourseStudySuite = {
         'Traces the rise of New Logic (*Navya-Nyāya*) from **Gaṅgeśa Upādhyāya’s** monumental *Tattvacintāmaṇi* (14th century Mithilā) to **Raghunātha Śiromaṇi** (15th–16th century Navadvīpa) and later commentators. Masters Navya-Nyāya’s signature analytical metalanguage (*avacchedaka–avacchedya*, *pratiyogī–anuyogī*, *viśeṣaṇa–viśeṣya*, *saṃsarga*), applies it across all four *khaṇḍas* of *Tattvacintāmaṇi* Vols. 1–3 (*Pratyakṣa* via Gopinath Kaviraj & Umesh Mishra 1982 and M. K. Gangopadhyaya 1999; *Anumāna*, *vyāpti-pañcaka*, *siddhāntalakṣaṇa*, *hetvābhāsa* via Umesh Mishra 1984; *Upamāna* & *Śabdakhaṇḍa* via Kalipada Tarkacharya 1959), and assesses Navya-Nyāya’s transformative influence across Indian intellectual traditions.',
       simpleIntro:
         'Around the fourteenth century, a thinker named Gangesa transformed Indian logic forever. Earlier logicians often argued back and forth in ordinary prose, leaving tiny loopholes open for clever opponents to twist. Navya-Nyaya ("New Logic") invented a razor-sharp technical vocabulary—built right inside Sanskrit—that could pin down exact relationships, definitions, and exceptions without ambiguity. Whether defining what makes a logical connection ("wherever there is smoke, there is fire") airtight or dissecting how spoken sentences convey meaning, Gangesa’s method became the gold standard across all Indian philosophical schools.',
+      simpleIntroHi:
+        'लगभग 14वीं सदी में गंगेश उपाध्याय नाम के एक विचारक ने भारतीय तर्कशास्त्र का चेहरा हमेशा के लिए बदल दिया। पहले के तार्किक आम संस्कृत गद्य में बहस करते थे, जिसमें चालाक विरोधी भाषा की छोटी-छोटी अस्पष्टताओं का फायदा उठा लेते थे। **Navya-Nyāya** ("नया तर्कशास्त्र") ने संस्कृत के भीतर ही एक बेहद पैनी और सटीक तकनीकी भाषा गढ़ी, जो हर संबंध, परिभाषा और अपवाद को बिना किसी शक के पिन-पॉइंट कर सकती थी। चाहे यह तय करना हो कि "जहाँ धुआँ वहाँ आग" वाली परिभाषा हर अपवाद से कैसे बचे, या यह कि बोले गए वाक्य से सुनने वाले को अर्थ कैसे मिलता है—गंगेश की पद्धति पूरे भारत के सभी दर्शनों में बहस का स्वर्ण-मानक बन गई।',
       readingGuides: [
         {
           citation: 'Gaṅgeśa, Tattvacintāmaṇi (Kaviraj & Mishra, Gangopadhyaya, Mishra, Tarkacharya)',
@@ -544,6 +606,10 @@ const suite: CourseStudySuite = {
             'Gangesa’s masterpiece systematically tests every definition of perception, inference, comparison, and verbal testimony. Famous for examining—and rejecting—five early attempts to define universal connection (vyapti-pancaka) before offering his own, he gives thinkers a precision toolkit—like adding "as limited by" tags—so arguments cannot be twisted by vague wording.',
           deepInsight:
             'Gangeśa’s Tattvacintāmaṇi inaugurates Navya-Nyāya by deploying relational abstractors (avacchedakatā/delimitor, pratiyogitā/counterpositiveness, anuyogitā) to solve paradoxes of universal pervasion (vyāpti-pañcaka vs. siddhāntalakṣaṇa). Spanning Pratyakṣa, Anumāna, Upamāna, and Śabdakhaṇḍa, his formal rigor reshaped legal, grammatical, and philosophical discourse across India.',
+          simpleTakeawayHi:
+            'गंगेश का महान ग्रंथ *Tattvacintāmaṇi* प्रत्यक्ष, अनुमान, उपमान और शब्द की हर परिभाषा को कसौटी पर कसता है। वे पहले व्याप्ति (universal connection) की पाँच पुरानी परिभाषाओं (**vyāpti-pañcaka**) की बारीकी से जांच कर उन्हें खारिज करते हैं और फिर अपनी सटीक परिभाषा देते हैं—और तार्किकों को "किस हद तक" या "किस संबंध से" बताने वाले टैग देते हैं ताकि कोई शब्दों को तोड़-मरोड़ न सके।',
+          deepInsightHi:
+            'गंगेश का *Tattvacintāmaṇi* संबंध-सूचक पारिभाषिक शब्दों (avacchedakatā, pratiyogitā, anuyogitā) के ज़रिए Navya-Nyāya की शुरुआत करता है ताकि kevalānvayi जैसे गुणों से आने वाले vyāpti-pañcaka के विरोधाभासों को सिद्धान्तलक्षण (siddhāntalakṣaṇa) से सुलझाया जा सके। प्रत्यक्ष, अनुमान, उपमान और शब्दखंड तक फैली उनकी इस शैली ने पूरे भारत में व्याकरण, कानून और दर्शन की भाषा बदल दी।',
         },
       ],
       concepts: [
@@ -551,6 +617,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Origin, Development (Gaṅgeśa to Raghunātha), and Navya-Nyāya Technical Vocabulary',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'आम भाषा में "ज़मीन पर घड़ा नहीं है" कहने पर एक बारीक सवाल उठता है: क्या मिट्टी का घड़ा नहीं है, नीला घड़ा नहीं है, या घड़ा किसी और तरीके से नहीं है? जहाँ पश्चिम ने नए गणितीय चिह्न बनाए, वहीं मिथिला के **गंगेश उपाध्याय** (*Tattvacintāmaṇi*) और बाद में नवद्वीप के **रघुनाथ शिरोमणि** ने संस्कृत के अंदर ही एक अचूक तकनीकी शब्दावली बना दी—जिसे **Navya-Nyāya** कहा जाता है।',
+          simpleDeepHi:
+            'इस भाषा के चार मुख्य औज़ार हैं: जैसे "ज़मीन पर घड़े का अभाव" (*bhūtale ghaṭābhāvaḥ*) में **घड़ा** प्रतियोगी (**pratiyogī**) है, उसमें रहने वाला **घटत्व** उसका अवच्छेदक (**avacchedaka** / सीमा तय करने वाला) है, **ज़मीन** अनुयोगी (**anuyogī** / आधार) है, और **संयोग** वह संबंध है जिससे घड़ा वहां नहीं है। इससे किसी भी कथन की गुंजाइश (scope) 100% साफ हो जाती है।',
           layer1_whatIsIt:
             '**Navya-Nyāya** (“New Logic”) marks a sweeping methodological revolution initiated by **Gaṅgeśa Upādhyāya** (*Tattvacintāmaṇi*) in Mithilā and brought to dazzling ontological and formal heights by **Raghunātha Śiromaṇi** (*Dīdhiti*, *Padārthatattvanirūpaṇa*) in Navadvīpa (Bengal). Rather than organizing philosophy around Gautama’s 16 *padārthas* or Vaiśeṣika’s 7 categories, Navya-Nyāya restructures philosophy around **the four *pramāṇas*** and invents an ultra-precise Sanskrit relational metalanguage built out of **avacchedaka** (limitor), **avacchedya** (delimited), **pratiyogī** (counterpositive), **anuyogī** (substratum), **viśeṣaṇa–viśeṣya** (qualifier–qualificand), and **saṃsarga** (relation) to eliminate every shred of linguistic ambiguity.',
           layer2_whyItMattersAndAnalogy:
@@ -568,6 +638,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Gaṅgeśa on Perception and Inference: Vyāpti-Pañcaka, Siddhāntalakṣaṇa, and Hetvābhāsa',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'गंगेश के सामने दो बड़ी समस्याएं थीं: पहला, पुराने प्रत्यक्ष की परिभाषा "इंद्रियों और वस्तु के संपर्क से पैदा ज्ञान" **ईश्वर** पर लागू नहीं होती थी क्योंकि ईश्वर के पास इंद्रियाँ नहीं हैं—तो गंगेश ने इसे बदलकर **jñānākaraṇakaṃ jñānam** (वह ज्ञान जो किसी दूसरे ज्ञान को माध्यम बनाए बिना सीधा हो) कर दिया। दूसरा, जब वे "अटूट संबंध" (**Vyāpti**) को परिभाषित करने लगे, तो "जो कुछ भी नाम रखने लायक है" (**kevalānvayi**, जिसका कोई अभाव कहीं है ही नहीं) जैसे गुणों पर पुरानी पाँचों परिभाषाएं (**Vyāpti-Pañcaka**) फेल हो गईं!',
+          simpleDeepHi:
+            'गंगेश **Vyāpti-Pañcaka** की सभी पाँच परिभाषाओं को *kevalānvayi* (जैसे *abhidheyatva* या *jñeyatva*) के उदाहरण से काटते हैं, क्योंकि उनमें कोई ऐसी जगह नहीं मिलती जहाँ साध्य न हो। फिर वे अपना अंतिम और अचूक **Siddhāntalakṣaṇa** देते हैं—जिसके ज़रिए सर्वत्र रहने वाले गुणों पर भी बिना किसी विरोधाभास के वैध अनुमान चल पाता है, और हर **Hetvābhāsa** की बिल्कुल सटीक परिभाषा तय होती है।',
           layer1_whatIsIt:
             'In *Tattvacintāmaṇi* Vol. 1 (*Pratyakṣa*, Kaviraj & Mishra 1982; Gangopadhyaya 1999, pp. 1–212) and Vol. 2 (*Anumāna*, Umesh Mishra 1984, pp. 1–458), Gaṅgeśa deploys Navya-Nyāya analysis to solve two foundational crises: **(1)** redefining **perception** (*pratyakṣa*) so it includes *Īśvara*’s eternal, non-sensory perception while refining *nirvikalpaka/savikalpaka* and *sannikarṣa*; and **(2)** replacing the five defective traditional definitions of **vyāpti** (**Vyāpti-pañcaka**) with his invincible **Siddhāntalakṣaṇa** (*conclusive definition of pervasion*).',
           layer2_whyItMattersAndAnalogy:
@@ -585,6 +659,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Gaṅgeśa on Upamāna, Śabdakhaṇḍa, and Navya-Nyāya’s Pan-Indian Influence',
           tier: 'Expert',
+          simpleBasicsHi:
+            'मान लीजिए किसी वनस्पतिशास्त्री ने आपसे कहा कि "जंगली गवय गाय जैसा दिखता है।" फिर जंगल में वैसा ही जानवर देखकर आप अचानक समझ जाते हैं: "अरे, यही वह प्राणी है जिसे **’गवय’** कहते हैं!" *Tattvacintāmaṇi* के तीसरे खंड में गंगेश साबित करते हैं कि यह पहचान न सिर्फ प्रत्यक्ष है न केवल अनुमान, बल्कि **Upamāna** नाम का एक स्वतंत्र प्रमाण है—और इसी तरह भरोसेमंद व्यक्ति का वचन (**Śabda / Āptavākya**) भी एक अलग और स्वतंत्र ज्ञान का स्रोत है।',
+          simpleDeepHi:
+            'गंगेश Mīmāṃsā से अलग तर्क देते हैं कि **Upamāna** का असली फल सादृश्य के ज़रिए शब्द और उसके अर्थ के संबंध (**śaktigraha**) को जानना है, और **Śabdakhaṇḍa** में वे वेदों को ईश्वर-निर्मित (*Īśvara-pauruṣeya*) मानकर *śābdabodha* की चार शर्तें परखते हैं। आगे चलकर Navya-Nyāya की यही सटीक शैली केवल न्याय तक सीमित न रहकर *Advaitasiddhi*, व्याकरण, अलंकारशास्त्र और धर्मशास्त्र तक की भाषा बन गई।',
           layer1_whatIsIt:
             'In *Tattvacintāmaṇi* Vol. 3 (*Upamāna* & *Śabdakhaṇḍa*, ed. Kalipada Tarkacharya 1959, pp. 1–312), Gaṅgeśa defends **upamāna** (analogical identification) and **śabda** (reliable verbal testimony) as autonomous, irreducible *pramāṇas* against Vaiśeṣika and Buddhist attempts to reduce them to perception or inference. He grounds *śabda* in speaker competence (**āpta**) and four syntactic–semantic conditions (**ākāṅkṣā, yogyatā, āsatti, tātparya**), forging a technical methodology that conquered every major Indian intellectual discipline.',
           layer2_whyItMattersAndAnalogy:

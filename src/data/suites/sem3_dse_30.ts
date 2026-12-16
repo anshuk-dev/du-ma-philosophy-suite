@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'People often imagine ancient Indian philosophy was entirely about monks meditating on invisible souls and otherworldly rebirth. That picture misses a bold, rebellious tradition: Indian materialism, known as Lokayata or Carvaka. Because hostile rivals destroyed or silenced their original books, reconstructing this tradition feels like detective work—piecing together fragments quoted inside their opponents’ attacks! This course uncovers how Carvaka thinkers argued that everything comes from four physical elements, that consciousness emerges from the living body rather than an immortal soul, and that direct experience outweighs priestly myths. Across four units, we trace ancient fragments, examine M. N. Roy and Pradeep Gokhale’s reinterpretations, master core Carvaka doctrines, and join modern debates on Indian humanism and atheism.',
+    simpleOverviewHi:
+      'लोग अक्सर मान लेते हैं कि प्राचीन भारतीय दर्शन का मतलब सिर्फ जंगल में बैठकर अदृश्य आत्मा और पुनर्जन्म पर ध्यान लगाने वाले संन्यासी थे। यह तस्वीर एक बेहद साहसी और विद्रोही परंपरा को छिपा देती है: भारतीय भौतिकवाद, जिसे **Lokāyata** या **Cārvāka** कहा जाता है। चूंकि विरोधियों ने उनकी मूल किताबें नष्ट कर दीं या भुला दीं, इसलिए इस परंपरा को समझना किसी जासूसी काम जैसा है—जहाँ विरोधियों के हमलों के भीतर बचे हुए उद्धरणों से असली विचार जोड़ने पड़ते हैं। इस कोर्स के चार units में हम पुराने संदर्भों को इकट्ठा करना सीखते हैं, M. N. Roy और Pradeep Gokhale के नज़रिए से अन्य भारतीय दर्शनों में वैज्ञानिक विचार खोजते हैं, Cārvāka के चार तत्व व ज्ञान-मीमांसा को समझते हैं, और आधुनिक भारतीय मानववाद व नास्तिकता से उनका रिश्ता जोड़ते हैं।',
     whatIsIt:
       '**Indian Materialism (`DU DSE 30`, 4 Credits, New in NEP 2025–26)** reconstructs India’s ancient, classical, and modern **materialist, naturalist, skeptical, and secular-humanist** traditions—chiefly **Lokāyata / Cārvāka**, proto-materialist **Bārhaspatya** and **Svabhāvavāda** currents, and their profound dialectical impact across **Nyāya-Vaiśeṣika, Sāṃkhya, Buddhism, and Vedānta**. Moving past hostile orthodox caricatures that reduced Cārvāka to cynical gluttony, the paper engages primary-source philology and philosophical reconstructions by **K. B. Krishna (2006)**, **Pradeep P. Gokhale (1993, 2017, 2022)**, **M. N. Roy (1940)**, **R. Puligandla**, **Debiprasad Chattopadhyaya (2010, 2020)**, **Ramkrishna Bhattacharya (2013)**, **Ethan Mills (2015)**, and **Ramendra**.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Examines the ancient socio-historical origins of *Lokāyata*, the problem of lost primary texts (*Bṛhaspati Sūtra* fragments), and the reconstruction of materialist currents from hostile *pūrvapakṣa* summaries via **K. B. Krishna (2006)** (*Studies in Hindu Materialism*, Vol. 1, pp. 1–29), alongside the pluralistic taxonomy of *Lokāyata / Cārvāka* sub-traditions articulated by **Pradeep P. Gokhale (2022)** (*“Unity and Diversity in the Lokāyata/Cārvāka Perspective”*, pp. 1–22).',
       simpleIntro:
         'Imagine trying to understand a famous debater when all their own speeches were burned, and the only surviving quotes come from their fiercest enemies mocking them. That is the exact challenge historians face with ancient Indian materialism (Lokayata or Carvaka). Opponents painted them as shallow pleasure-seekers to dismiss them easily. In this unit, we learn how scholars carefully peel away hostile bias—and trace how terms like "Lokayata" (world-centered philosophy), "Carvaka," "Barhaspatya," and "Nastika" (denier of Vedic authority) evolved over centuries.',
+      simpleIntroHi:
+        'कल्पना कीजिए कि आपको एक मशहूर वक्ता के विचारों को समझना हो, लेकिन उसके सारे भाषण जला दिए गए हों और आपके पास सिर्फ उसके सबसे कट्टर दुश्मनों की वे किताबें बची हों जिनमें वे उसका मज़ाक उड़ाते हैं। प्राचीन भारतीय भौतिकवाद (Lokāyata या Cārvāka) के इतिहासकारों के सामने ठीक यही चुनौती है, क्योंकि विरोधियों ने उन्हें सिर्फ उथले भोगवादी बनाकर पेश किया। इस unit में हम सीखते हैं कि विद्वान किस तरह विरोधी पक्षपात को हटाकर असली विचार खोजते हैं और कैसे "Lokāyata", "Cārvāka", "Bārhaspatya" और "Nāstika" जैसे शब्द सदियों में बदले।',
       readingGuides: [
         {
           citation: 'K. B. Krishna (2006) & Pradeep P. Gokhale (2022, pp. 1–22)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'K. B. Krishna shows how to rescue genuine materialist ideas hidden inside hostile rival texts (purvapaksas) instead of swallowing stereotypes whole. Pradeep Gokhale then clarifies that "Carvaka" or "Lokayata" was not one rigid caricature: it covered a rich spectrum of skeptical, naturalist, and down-to-earth thinkers across ancient India.',
           deepInsight:
             'Krishna’s philological-historical method strips away orthodox doxographical distortions to recover proto-materialist Brhaspati fragments. Gokhale maps the semantic evolution and internal diversity of "Lokāyata," "Cārvāka," "Bārhaspatya," and "Nāstika"—distinguishing radical sensory-only skepticism from moderate naturalist branches that accepted everyday empirical inference.',
+          simpleTakeawayHi:
+            'K. B. Krishna दिखाते हैं कि विरोधियों के ग्रंथों (**pūrvapakṣas**) में छिपे असली भौतिकवादी विचारों को बिना उनकी गढ़े हुए मज़ाक में फंसे कैसे बाहर निकाला जाए। वहीं Pradeep Gokhale साफ करते हैं कि "Cārvāka" या "Lokāyata" कोई एक जड़ विचार नहीं था, बल्कि प्राचीन भारत में संदेहवादी, प्रकृतिवादी और व्यावहारिक सोच वाले विचारकों का एक समृद्ध दायरा था।',
+          deepInsightHi:
+            'Krishna की ऐतिहासिक-भाषाई पद्धति रूढ़िवादी संकलनों के विकृत चित्रण को हटाकर प्रारंभिक Bṛhaspati के टुकड़ों को फिर से जोड़ती है। Gokhale "Lokāyata", "Cārvāka", "Bārhaspatya" और "Nāstika" के बदलते अर्थों और आंतरिक विविधता को दिखाते हैं—और केवल प्रत्यक्ष तक सीमित कट्टर संदेहवाद तथा व्यावहारिक अनुभव को मानने वाली उदार प्रकृतिवादी धाराओं में फर्क करते हैं।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Recovering Ancient Lokāyata & Bṛhaspati Fragments from Hostile Pūrvapakṣas (K. B. Krishna 2006)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Nyāya या Advaita Vedānta की तरह **Lokāyata / Cārvāka** की कोई पूरी मूल किताब (सिवाय Jayarāśi Bhaṭṭa की *Tattvopaplavasiṃha* के) आज हमारे पास नहीं बची है। जैसे किसी क्रांतिकारी आंदोलन के सारे पर्चे जला दिए जाएं और सिर्फ अभियोजकों के भाषणों में उनके वाक्य बचे हों, वैसे ही K. B. Krishna (2006) विरोधियों के **pūrvapakṣas** से सावधानी से असली भौतिकवादी विचार वापस खोजते हैं।',
+          simpleDeepHi:
+            'Krishna दिखाते हैं कि यज्ञ, पुरोहितों के लालच और अदृश्य देवताओं पर संदेह के बीज Ṛgveda के शुरुआती संदेहवादी सूक्तों से ही मिलते हैं। ऐतिहासिक भौतिकवाद की पद्धति से वे विभिन्न दर्शनों के उद्धरणों की तुलना करके असली **Bṛhaspati Sūtra** के अंशों को बाद के व्यंग्यात्मक आरोपों से अलग करते हैं।',
           layer1_whatIsIt:
             'Unlike *Nyāya*, *Sāṃkhya*, or *Advaita Vedānta*, whose foundational Sanskrit treatises survived intact across monastic and priestly libraries, the classical materialist school (**Lokāyata / Bārhaspatya / Cārvāka**) possesses almost no surviving independent canonical treatise (save **Jayarāśi Bhaṭṭa’s** *Tattvopaplavasiṃha*, an epistemic-skeptical work). In *Studies in Hindu Materialism* (`2006, Vol. 1, pp. 1–29`), **K. B. Krishna** demonstrates how historians and philosophers must carefully excavate authentic materialist doctrines—including scattered **Bṛhaspati** aphorisms—from early Vedic, Buddhist (*Sāmaññaphala Sutta*), Jaina, epic (*Mahābhārata*), *Arthaśāstra*, and later orthodox *pūrvapakṣa* refutations such as **Mādhavācārya’s** *Sarvadarśanasaṃgraha*.',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Unity and Diversity in the Lokāyata / Cārvāka Perspective (Pradeep P. Gokhale 2022)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Pradeep P. Gokhale (2022) पाठ्यपुस्तकों की उस आदत को तोड़ते हैं जो पूरे **Cārvāka / Lokāyata** को एक ही छोटे-से फॉर्मूले में बांध देती है। जैसे यूरोप के Democritus, Epicurus, Locke और Hume सबको एक ही व्यक्ति मान लेना बेतुका होगा, वैसे ही भारतीय भौतिकवाद में भी एक बुनियादी एकता के साथ बहुत सारी अलग-अलग धाराएं थीं।',
+          simpleDeepHi:
+            'Gokhale के अनुसार उनकी **एकता (Unity)** इस बात में थी कि वे सभी सृष्टिकर्ता ईश्वर (Īśvara), वेदों की स्वतः प्रामाणिकता और परलोक (paraloka) को नकारकर इसी दुनिया (**loka**) को केंद्र में रखते थे। लेकिन उनकी **विविधता (Diversity)** Ajita Keśakambalī, Svabhāvavāda, कट्टर (Dhūrta) बनाम शिक्षित (Suśikṣita जैसे Purandara) और Jayarāśi के संदेहवाद के रूप में साफ दिखती है।',
           layer1_whatIsIt:
             'In the opening chapter of *Cārvāka/Lokāyata: A Philosophical Enquiry* (`2022, pp. 1–22`), **Pradeep P. Gokhale** challenges the textbook habit of treating **Cārvāka / Lokāyata** as a single, monolithic dogma. Instead, Gokhale demonstrates that Indian materialism exhibits both **underlying unity**—a shared commitment to **secular, non-transcendent, anti-Vedic, worldly (*loka*) inquiry**—and **substantive internal diversity** spanning proto-materialist **Bārhaspatya / Svabhāvavāda** naturalism, **Ajita Keśakambalī’s** annihilationist materialism, **Suśikṣita** (`educated/refined`) vs. **Dhūrta** (`cunning/crude`) Cārvākas, and **Jayarāśi Bhaṭṭa’s** radical epistemic skepticism.',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Evolution of the Terms “Lokāyata”, “Cārvāka”, “Bārhaspatya” & “Nāstika”',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'दर्शन में शब्दों का भी अपना राजनीतिक इतिहास होता है—जैसे "Sophist" पहले एक बुद्धिमान शिक्षक को कहते थे लेकिन बाद में वह एक ताना बन गया, या "Epicurean" का अर्थ बदलकर सिर्फ पेटू कर दिया गया। इसी तरह **Lokāyata, Bārhaspatya, Cārvāka** और **Nāstika** शब्दों के मायने भी दो हज़ार सालों में काफी बदल गए।',
+          simpleDeepHi:
+            'शुरुआत में Kauṭilya के *Arthaśāstra* में **Lokāyata** को Sāṃkhya और Yoga के साथ **ānvīkṣikī** (आलोचनात्मक तर्कशास्त्र) का सम्मानजनक हिस्सा माना गया था और इसका अर्थ "आम लोगों में फैला हुआ विश्व-ज्ञान" (*lokeṣu āyataḥ*) था। बाद में **Bārhaspatya** से होते हुए *Sarvadarśanasaṃgraha* तक आते-आते **Cārvāka** को नास्तिकों के सिरमौर के रूप में एक प्रतिद्वंद्वी संप्रदाय बना दिया गया।',
           layer1_whatIsIt:
             'The terminology surrounding Indian materialism evolved dramatically over two millennia. Originally, **Lokāyata** denoted worldly lore, political/natural reasoning (*Kauṭilya’s Arthaśāstra* groups *Lokāyata* alongside *Sāṃkhya* and *Yoga* as **ānvīkṣikī**—critical philosophical inquiry!), or the philosophy **prevalent among ordinary people (`lokeṣu āyataḥ`)**. Over time, orthodox polemicists narrowed **Nāstika** (*denier of Vedic authority / paraloka*) and popularized **Cārvāka** (`etymologically linked either to a mythical teacher or to “sweet/persuasive speech”—cāru-vāk, or “chewing/devouring”—carv`) as labels for anti-Vedic materialism.',
           layer2_whyItMattersAndAnalogy:
@@ -214,6 +234,8 @@ const suite: CourseStudySuite = {
         'Examines how materialist and proto-scientific currents permeate classical Indian philosophical schools—reclaimed against colonial and nationalist “Spiritual India” myths by **M. N. Roy (1940)** (*Materialism*, pp. 124–166)—and evaluates **Pradeep P. Gokhale’s (2022)** thesis (*“Revisiting Indian Philosophy through Cārvāka Perspective”*, pp. 180–198) on how Cārvāka’s empirical, non-supernaturalist challenge forced orthodox and heterodox systems to transform their epistemologies.',
       simpleIntro:
         'Did materialist thinking exist only on the fringes, or did scientific, world-affirming ideas run quietly through India’s other philosophical schools too? Think of schools that analyzed atoms (Vaisesika), natural matter evolving without a creator (Samkhya), or cause-and-effect without an eternal soul (Buddhism). In this unit, M. N. Roy searches India’s classical heritage for early seeds of scientific naturalism, while Pradeep Gokhale flips the usual textbook story—inviting us to look at all of Indian philosophy from the grounded perspective of Carvaka.',
+      simpleIntroHi:
+        'क्या भौतिकवादी सोच सिर्फ भारत के हाशिये पर थी, या भारत की बाकी प्रसिद्ध दार्शनिक परंपराओं में भी विज्ञान और प्रकृति को मानने वाली धाराएं चुपचाप बह रही थीं? ज़रा सोचिए उन परंपराओं के बारे में जिन्होंने परमाणुओं (Vaiśeṣika), बिना ईश्वर के अपने आप बदलने वाली प्रकृति (Sāṃkhya), या बिना अमर आत्मा के कार्य-कारण नियम (Buddhism) का विश्लेषण किया। इस unit में M. N. Roy भारत की शास्त्रीय विरासत में प्रारंभिक वैज्ञानिक प्रकृतिवाद के बीज ढूंढते हैं, जबकि Pradeep Gokhale पूरी भारतीय दार्शनिक कहानी को पलटकर उसे Cārvāka की ज़मीनी नज़र से देखने का आमंत्रण देते हैं।',
       readingGuides: [
         {
           citation: 'M. N. Roy (1940, pp. 124–166) & Pradeep Gokhale (2022, pp. 180–198)',
@@ -221,6 +243,10 @@ const suite: CourseStudySuite = {
             'M. N. Roy argues that Indian philosophy was never purely otherworldly: ancient thinkers made serious early steps toward physics, atomism, and natural causation before spiritual idealism became dominant. Pradeep Gokhale adds that testing major Indian schools against Carvaka’s tough, common-sense questions reveals hidden weaknesses in purely speculative metaphysics.',
           deepInsight:
             'Roy locates proto-scientific materialism across Vaiśeṣika atomism, Sāṃkhya prakṛti-naturalism, and early Buddhist causal analysis, explaining idealism’s later socio-ideological dominance. Gokhale reverses orthodox historiography by treating Cārvāka not as a naive foil, but as a critical epistemic vantage point interrogating speculative ontology across Indian traditions.',
+          simpleTakeawayHi:
+            'M. N. Roy तर्क देते हैं कि भारतीय दर्शन कभी केवल परलोकवादी नहीं था: आध्यात्मिक आदर्शवाद के हावी होने से पहले प्राचीन चिंतकों ने भौतिकी, परमाणुवाद और प्राकृतिक कार्य-कारण की तरफ गंभीर कदम बढ़ाए थे। Pradeep Gokhale जोड़ते हैं कि भारत के बड़े दर्शनों को Cārvāka के सीधे, व्यावहारिक सवालों की कसौटी पर परखने से उनकी कल्पनाशील तत्वमीमांसा की छिपी कमजोरियां साफ दिखती हैं।',
+          deepInsightHi:
+            'Roy Vaiśeṣika के परमाणुवाद, Sāṃkhya के prakṛti-प्रकृतिवाद और प्रारंभिक बौद्ध कार्य-कारण विश्लेषण में proto-scientific materialism खोजते हैं, और बाद में आदर्शवाद के सामाजिक-वैचारिक दबदबे की व्याख्या करते हैं। Gokhale पारंपरिक इतिहासलेखन को उलटकर Cārvāka को एक भोले-भाले प्रतिपक्षी के बजाय एक तीखे epistemic vantage point के रूप में रखते हैं जो बाकी परंपराओं की अटकलों पर सवाल उठाता है।',
         },
       ],
       concepts: [
@@ -228,6 +254,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'M. N. Roy (1940): Retrieving Proto-Scientific Materialism Across Indian Schools',
           tier: 'Basic',
+          simpleBasicsHi:
+            'M. N. Roy (1940) उस आम धारणा को तोड़ते हैं—जिसे यूरोपीय विद्वानों और आध्यात्मिक राष्ट्रवादियों दोनों ने फैलाया—कि भारत सिर्फ माया और मोक्ष में डूबा रहा। जैसे यूरोप का इतिहास Democritus और Galileo को छोड़कर सिर्फ मठ के संतों के सहारे लिखना गलत होगा, वैसे ही भारत में भी **Cārvāka**, प्रारंभिक **Vaiśeṣika** और **Sāṃkhya** में वैज्ञानिक सोच की मजबूत परंपरा थी।',
+          simpleDeepHi:
+            'Roy दिखाते हैं कि Cārvāka का अनुभव आधारित भौतिकवाद, प्रारंभिक **Vaiśeṣika** का **paramāṇu** (परमाणु) सिद्धांत, और बिना ईश्वर वाला **Sāṃkhya** का **prakṛti** सिद्धांत भारत के प्राचीन प्राकृतिक विज्ञान के आधार थे। बाद में पुरोहित और आदर्शवादी दर्शन के सामाजिक वर्चस्व ने इस वैज्ञानिक धारा को दबा दिया।',
           layer1_whatIsIt:
             'In *“Materialism in Indian Philosophy”* (*Materialism: An Outline of the History of Scientific Thought*, `1940, pp. 124–166`), **M. N. Roy** dismantles the dominant stereotype—promoted by both European Orientalists and spiritualist nationalists—that Indian philosophy was eternally obsessed with mysticism, *māyā*, and soul-liberation. Roy demonstrates that ancient India produced vigorous **naturalistic and proto-scientific philosophies**—above all **Cārvāka**, **Vaiśeṣika** physical atomism, and early non-theistic **Sāṃkhya**—which explained the cosmos through **matter, physical law, and sensory reason** long before priestly idealism gained hegemony.',
           layer2_whyItMattersAndAnalogy:
@@ -245,6 +275,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Revisiting Indian Philosophy Through the Cārvāka Perspective (Pradeep P. Gokhale 2022)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Pradeep Gokhale (2022) भारतीय दर्शन की किताबों को देखने का नजरिया ही उलट देते हैं। जिस तरह David Hume के तीखे संदेहवाद ने Immanuel Kant को उनकी "dogmatic slumber" (अंधी नींद) से जगाया, ठीक वैसे ही Gokhale मानते हैं कि **Cārvāka** शास्त्रीय भारतीय दर्शन के "Hume" थे—जिन्होंने बाकी सभी दर्शनों को अपने सिद्धांत सबूतों से साबित करने के लिए मजबूर किया।',
+          simpleDeepHi:
+            'Advaita Vedānta के शिखर से नीचे देखने के बजाय Cārvāka के दृष्टिकोण से देखने पर चार बदलाव आते हैं: पहला, वेदों को मानने या न मानने वाली **Āstika–Nāstika** की कृत्रिम दीवार टूटती है और तर्क की कसौटी ऊपर आती है। साथ ही, दोनों धाराओं (āstika और śramaṇa) के वेदाधारित शब्द प्रमाण, अंधी **vyāpti** और पुनर्जन्म जैसे दावों की सख्त जांच होती है।',
           layer1_whatIsIt:
             'In the culminating chapter of *Cārvāka/Lokāyata: A Philosophical Enquiry* (`2022, pp. 180–198`), **Pradeep P. Gokhale** flips the standard textbook hierarchy upside down. Instead of viewing Indian philosophy from the summit of *Advaita Vedānta* looking down on *Cārvāka* as a crude beginner’s error, Gokhale **revisits the entire landscape of Indian philosophy through the Cārvāka lens**—showing that Cārvāka’s uncompromising **empiricism, naturalism, secularism, and anti-dogmatism** acted as the **critical catalyst** that forced *Nyāya*, *Buddhism*, *Jainism*, and *Vedānta* to justify their claims rationally.',
           layer2_whyItMattersAndAnalogy:
@@ -262,6 +296,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Materialist Strands vs. Idealist Hegemony: Comparing Cārvāka, Vaiśeṣika, Sāṃkhya & Buddhism',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'भारतीय दर्शन में एक महत्वपूर्ण सवाल यह है कि शुद्ध भौतिकवाद (**Cārvāka**) कहाँ खत्म होता है और आंशिक प्रकृतिवाद कहाँ शुरू होता है। इसे एक पट्टी (spectrum) की तरह समझें: एक सिरे पर Cārvāka हैं जो केवल चार भौतिक तत्व और शरीर से पैदा होने वाली चेतना मानते हैं, जबकि **Vaiśeṣika, Sāṃkhya** और **Buddhism** प्रकृति या कार्य-कारण को बहुत गहराई से मानते हुए भी किसी न किसी रूप में आत्मा या कर्म-पुनर्जन्म से जुड़े रहते हैं।',
+          simpleDeepHi:
+            'तुलना करने पर Cārvāka विशुद्ध **four-mahābhūtas** और **bhūtacaitanyavāda** पर टिके रहते हैं। इसके विपरीत Vaiśeṣika अपने paramāṇu भौतिकी के साथ ātman और adṛṣṭa (अदृष्ट) जोड़ता है, Sāṃkhya बिना ईश्वर वाली **prakṛti** के साथ अलग **Puruṣa** मानता है, और बौद्ध धर्म **anātman** मानकर भी कर्म और पुनर्जन्म की धारा को स्वीकार करता है।',
           layer1_whatIsIt:
             'A central question of Unit 2 (*Materialism and Indian Philosophical Schools*) is determining where **strict materialism (*Cārvāka*)** ends and **partial naturalism or anti-substance empiricism** begins across **Vaiśeṣika, Sāṃkhya, and early Buddhism**. While only **Cārvāka** endorses thoroughgoing ontological materialism (`denying all immaterial souls, rebirth, and supernatural destiny`), *Vaiśeṣika* atomism, *Sāṃkhya* *prakṛti*-evolution, and Buddhist *anātman / pratītyasamutpāda* share decisive anti-theistic or naturalistic features that clash with *Advaitic* *māyāvāda* idealism.',
           layer2_whyItMattersAndAnalogy:
@@ -366,6 +404,8 @@ const suite: CourseStudySuite = {
         'Systematically unpacks the three foundational pillars of Cārvāka philosophy—**Ontology/Metaphysics**, **Epistemology (*Pramāṇa-śāstra*)**, and **Ethics (*Puruṣārtha* critique)**—drawing on **R. Puligandla** (*Fundamentals of Indian Philosophy*, pp. 13–22), **Debiprasad Chattopadhyaya (2020)** (*In Defence of Materialism in Ancient India*, pp. 65–85), and **Pradeep P. Gokhale’s (1993)** restatement of *Purandara’s* theory of inference.',
       simpleIntro:
         'What did Carvaka philosophers actually teach about the world, knowledge, and living well? First, reality consists solely of four tangible elements—earth, water, fire, and air—and awareness sparks from their combination, much like intoxication arises when rice, yeast, and water ferment together. Second, they trust direct observation (pratyaksa) and challenge wild leaps into unseen heavens or rebirth. Third, instead of torturing the body for hypothetical next-life rewards, they advocate enjoying honest prosperity (artha) and joy (kama) right here, exposing rituals as a priestly livelihood.',
+      simpleIntroHi:
+        'आखिर Cārvāka दार्शनिक दुनिया, ज्ञान और अच्छे जीवन के बारे में क्या सिखाते थे? पहली बात, संसार सिर्फ चार दिखने-छूने वाले तत्वों—पृथ्वी, जल, अग्नि और वायु—से बना है, और चेतना किसी अमर आत्मा से नहीं बल्कि जीवित शरीर के मेल से वैसे ही पैदा होती है जैसे चावल, पानी और खमीर के मिलने से नशा पैदा होता है। दूसरी बात, वे सीधी नज़र (**pratyakṣa**) पर भरोसा करते हैं और अनदेखे स्वर्ग या अगले जन्म की लंबी छलांगों को खारिज करते हैं; और तीसरी बात, काल्पनिक परलोक के लिए शरीर को सताने के बजाय वे यहीं ईमानदारी से समृद्धि (**artha**) और खुशी (**kāma**) से जीने की वकालत करते हैं।',
       readingGuides: [
         {
           citation: 'Puligandla (pp. 13–22) & Chattopadhyaya (2020, pp. 65–85)',
@@ -373,6 +413,10 @@ const suite: CourseStudySuite = {
             'R. Puligandla summarizes Carvaka’s core ideas cleanly: consciousness belongs to the living body (not a ghost-like soul), and you cannot logically prove invisible realms from what we see. Debiprasad Chattopadhyaya goes deeper into Carvaka ethics, showing their rejection of sacrificial rituals was not selfish greed, but an anti-priestly protest defending ordinary human happiness.',
           deepInsight:
             'Puligandla outlines Cārvāka’s four-element ontology, emergentist consciousness (bhūtacaitanyavāda / deha-ātmavāda), naturalism (svabhāvavāda), and critique of universal concomitance (vyāpti)—contrasted with Purandara’s acceptance of ordinary worldly (laukika) inference. Chattopadhyaya historicizes their artha–kāma humanism as a principled socio-economic critique of brahmanical ritualism.',
+          simpleTakeawayHi:
+            'R. Puligandla Cārvāka के मुख्य विचारों को साफ ढंग से रखते हैं: चेतना जीवित शरीर का गुण है (कोई भूत जैसी आत्मा नहीं), और जो दिखता है उससे अनदेखे लोकों को तर्क से साबित नहीं किया जा सकता। Debiprasad Chattopadhyaya उनकी नैतिकता की गहराई में जाते हैं और दिखाते हैं कि यज्ञ-कर्मकांड का विरोध कोई स्वार्थी लालच नहीं, बल्कि आम इंसान की खुशी बचाने वाला पुरोहित-विरोधी आंदोलन था।',
+          deepInsightHi:
+            'Puligandla Cārvāka के चार-तत्वों वाले तत्वदर्शन, emergent consciousness (**bhūtacaitanyavāda / deha-ātmavāda**), प्रकृतिवाद (**svabhāvavāda**) और सार्वभौमिक व्याप्ति (**vyāpti**) की आलोचना को सामने रखते हैं, साथ ही Purandara द्वारा साधारण सांसारिक अनुमान (**laukika inference**) को मानने का अंतर भी दिखाते हैं। Chattopadhyaya उनके artha–kāma मानववाद को ब्राह्मणवादी कर्मकांड के विरुद्ध एक सिद्धांतनिष्ठ सामाजिक-आर्थिक आलोचना के रूप में देखते हैं।',
         },
       ],
       concepts: [
@@ -380,6 +424,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Cārvāka Ontology: Four Elements, Bhūtacaitanyavāda, Deha-Ātmavāda & Svabhāvavāda',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Cārvāka तत्वमीमांसा चार-तत्वों वाले प्रकृतिवाद (**caturbhūtavāda**) पर टिकी है: पृथ्वी, जल, अग्नि और वायु—वे **ākāśa** (आकाश) को नहीं मानते क्योंकि वह सीधे इंद्रियों से महसूस नहीं होता। जैसे पान का पत्ता, सुपारी और चूना अकेले लाल नहीं होते लेकिन चबाने पर लाल रंग पैदा हो जाता है (**tāmbūla** उदाहरण), या खमीर से नशा बनता है, वैसे ही इन चार तत्वों के खास मेल से शरीर में चेतना (**bhūtacaitanyavāda**) उभरती है।',
+          simpleDeepHi:
+            'Puligandla और Chattopadhyaya के अनुसार इस दर्शन के तीन स्तंभ हैं: अनुभव के बाहर होने से ākāśa को नकारना, शरीर को ही आत्मा मानने वाला **deha-ātmavāda** (शरीर के नष्ट होते ही चेतना समाप्त), और **svabhāvavāda**, जो कहता है कि चीजें किसी ईश्वर या अदृष्ट (adṛṣṭa) से नहीं बल्कि अपने प्राकृतिक स्वभाव से बदलती हैं।',
           layer1_whatIsIt:
             'Cārvāka ontology (**Puligandla, pp. 13–22; Chattopadhyaya 2020, pp. 65–85**) is a thoroughgoing **four-element naturalism (*caturbhūtavāda*)**. Only four perceptible physical elements exist: **earth (*pṛthvī*), water (*ap*), fire (*tejas*), and air (*vāyu*)**—rejecting **ākāśa** (ether/space) because it is imperceptible and inferred rather than sensed. Consciousness (*caitanya*) is neither an eternal soul (*ātman*) nor a sixth substance; under **bhūtacaitanyavāda** and **deha-ātmavāda**, consciousness **emerges** when the four material elements combine in the living human body (*deha*) and vanishes when the body disintegrates.',
           layer2_whyItMattersAndAnalogy:
@@ -397,6 +445,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Cārvāka Epistemology: Pratyakṣa Supremacy, Critique of Vyāpti & Purandara’s Laukika Inference',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Cārvāka ज्ञानमीमांसा कट्टर अनुभववाद से शुरू होती है: केवल प्रत्यक्ष (**pratyakṣa**) ही ज्ञान का सबसे पक्का स्रोत है। मान लीजिए कोई कहे कि "मैंने जब भी धुआं देखा वहां आग थी, इसलिए पूरे ब्रह्मांड में हमेशा और हर जगह धुएं के पीछे आग होगी"—David Hume से दो हज़ार साल पहले Cārvāka पूछते हैं कि बिना सारे भूत और भविष्य के उदाहरण देखे आप ऐसी असीमित **vyāpti** (universal rule) कैसे साबित कर सकते हैं?',
+          simpleDeepHi:
+            'इसी वजह से वे वेदों के शब्द प्रमाण (**śabda**), उपमान और अतींद्रिय विषयों (स्वर्ग, आत्मा, ईश्वर) पर होने वाले अनुमान (**alaukika anumāna**) को खारिज करते हैं—क्योंकि कहीं कोई छिपी शर्त (**upādhi**) नियम को तोड़ सकती है। हालांकि बाद में **Purandara** जैसे सुशिक्षित Cārvāka चिंतक साफ करते हैं कि रोज़मर्रा के कामकाज के लिए **laukika** (सांसारिक, अनुभव पर आधारित) अनुमान पूरी तरह उपयोगी और मान्य है।',
           layer1_whatIsIt:
             'Cārvāka epistemology (**Puligandla, pp. 13–22; Gokhale 1993**) begins with **radical empiricism**: **perception (*pratyakṣa*)** is the sole reliable, primary source of valid knowledge (*pramāṇa*). Consequently, orthodox pillars of trans-empirical knowledge—**verbal testimony (*śabda / Vedic śruti*)**, **comparison (*upamāna*)**, and **deductive-universal inference (*anumāna*)** grounded in unconditional concomitance (**vyāpti**)—are subjected to devastating logical scrutiny. Crucially, **Purandara** (`c. 7th century CE`, discussed in **Gokhale 1993**) nuances this position by **accepting *laukika* (worldly, probability-grounded) inference** while strictly **rejecting *alaukika* (trans-empirical) inference** about heaven, God, or afterlife.',
           layer2_whyItMattersAndAnalogy:
@@ -414,6 +466,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Cārvāka Ethics: Artha & Kāma Humanism vs. Priestly Exploitation (Chattopadhyaya 2020)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'विरोधियों ने Cārvāka को बदनाम करने के लिए कहा कि वे "कर्ज लेकर घी पीने" वाले स्वार्थी भोगवादी थे। ज़रा सोचिए: अगर कोई वसूली करने वाला गरीब किसानों से कहे कि आज भूखे रहकर मुझे सोना दो ताकि तुम्हारे स्वर्गीय दादाजी स्वर्ग में दावत खाएं, और किसान कहे कि "नहीं, पहले यहीं जिंदा लोगों को खिलाओ"—तो क्या किसान लालची कहलाएगा? Debiprasad Chattopadhyaya दिखाते हैं कि Cārvāka नैतिकता ऐसी ही पुरोहिती लूट के खिलाफ एक समझदार मानवीय दर्शन थी।',
+          simpleDeepHi:
+            'Puligandla और Chattopadhyaya के मुताबिक Cārvāka बुद्धिमत्तापूर्ण **artha** और **kāma** का समर्थन करते थे। वे जानते थे कि सुख के साथ दुख मिला होता है—जैसे कोई मछली के कांटों के डर से मछली खाना या भूसी के डर से चावल उगाना नहीं छोड़ता—इसलिए जीवन से भागने के बजाय यहीं समझदारी से सुख पैदा करना और **śrāddha** जैसे पुरोहिती कर्मकांडों का पर्दाफाश करना ही उनकी नीति थी।',
           layer1_whatIsIt:
             'Contrary to orthodox propaganda portraying Cārvākas as reckless hedonists chanting *“borrow money to drink ghee,”* **Debiprasad Chattopadhyaya (2020, *In Defence of Materialism in Ancient India*, pp. 65–85)** and **R. Puligandla (pp. 13–22)** reconstruct authentic Cārvāka ethics as a **rational, this-worldly humanism**. Rejecting the ascetic/otherworldly *puruṣārtha* of **mokṣa** and supernatural *dharma*, Cārvāka affirms **artha** (material well-being/productive wealth) and **kāma** (aesthetic and sensory joy), while fiercely exposing **śrāddha** funerary rites, animal sacrifice, and *varṇa* hierarchy as **priestly economic exploitation**.',
           layer2_whyItMattersAndAnalogy:
@@ -518,6 +574,8 @@ const suite: CourseStudySuite = {
         'Explores contemporary philosophical appropriations of Indian materialism across three axes—**Critique of Idealism**, **Humanism**, and **Rationalism & Atheism**—through **Debiprasad Chattopadhyaya (2010)** (*What is Living and What is Dead in Indian Philosophy*, pp. 282–298), **Ramkrishna Bhattacharya** (*Humanist Thought in Lokāyata* & 2013), and **Ramendra** (*“Rationalism, Humanism and Atheism”* in *Humanism and Atheism in Twentieth Century Indian Thought*).',
       simpleIntro:
         'Does ancient Indian materialism still matter today? Modern Indian thinkers return to Lokayata for inspiration when building secular, scientific, and humanist futures. Debiprasad Chattopadhyaya asks us to separate "what is living" (rational inquiry and world-affirmation) from "what is dead" (caste apology and mysticism) in India’s past. Ramkrishna Bhattacharya combs through ancient manuscripts to rescue genuine humanist verses attributed to Lokayata, while Ramendra connects those classical roots to twentieth-century Indian rationalism, humanism, and atheism.',
+      simpleIntroHi:
+        'क्या प्राचीन भारतीय भौतिकवाद आज भी हमारे लिए मायने रखता है? आधुनिक भारतीय विचारक एक धर्मनिरपेक्ष, वैज्ञानिक और मानववादी भविष्य बनाने के लिए बार-बार **Lokāyata** की तरफ लौटते हैं। Debiprasad Chattopadhyaya हमें सिखाते हैं कि भारत के अतीत में "क्या जीवित है" (तर्क और विज्ञान) और "क्या मृत है" (जातिवाद और अंधविश्वास) को कैसे अलग करें, Ramkrishna Bhattacharya पुराने पांडुलिपियों को खंगालकर असली मानववादी छंद बचाते हैं, और Ramendra उन प्राचीन विचारों को बीसवीं सदी के भारतीय तर्कवाद व नास्तिकता से जोड़ते हैं।',
       readingGuides: [
         {
           citation: 'Chattopadhyaya (2010), Bhattacharya & Ramendra',
@@ -525,6 +583,10 @@ const suite: CourseStudySuite = {
             'Chattopadhyaya urges modern readers to celebrate India’s forgotten rationalists and scientists rather than reducing Indian thought to mysticism. Ramkrishna Bhattacharya carefully verifies ancient Lokayata sayings to show their genuine humanist spirit, while Ramendra traces how those ancient skeptics inspired modern Indian movements for secular ethics, human rights, and fearless reason.',
           deepInsight:
             'Chattopadhyaya’s What is Living and What is Dead sharpens the ideological divide between Lokāyata/Nyāya-Vaiśeṣika proto-science and Vedāntic idealism. Bhattacharya’s philological reconstruction rescues authentic humanist Lokāyata fragments from later distortions, while Ramendra bridges classical Indian materialism to twentieth-century secular humanism and rationalist atheism.',
+          simpleTakeawayHi:
+            'Chattopadhyaya आधुनिक पाठकों से अपील करते हैं कि वे भारतीय दर्शन को सिर्फ रहस्यवाद मानने के बजाय भारत के भुला दिए गए वैज्ञानिकों और तर्कवादियों का सम्मान करें। Ramkrishna Bhattacharya प्राचीन Lokāyata उक्तियों की सटीक जांच करके उनका सच्चा मानववादी चेहरा सामने लाते हैं, जबकि Ramendra दिखाते हैं कि उन्हीं संदेहवादियों ने आधुनिक भारत के धर्मनिरपेक्ष और मानवाधिकार आंदोलनों को प्रेरणा दी।',
+          deepInsightHi:
+            'Chattopadhyaya का *What is Living and What is Dead* Lokāyata/Nyāya-Vaiśeṣika के प्रारंभिक विज्ञान और वेदांतिक आदर्शवाद के बीच की वैचारिक खाई को तीखा करता है। Bhattacharya का philological शोध बाद की विकृतियों से असली मानववादी Lokāyata अंशों को बचाता है, जबकि Ramendra शास्त्रीय भारतीय भौतिकवाद को बीसवीं सदी के secular humanism और rationalist atheism से जोड़ते हैं।',
         },
       ],
       concepts: [
@@ -532,6 +594,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Debiprasad Chattopadhyaya (2010): What is Living and What is Dead in Indian Philosophy',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Debiprasad Chattopadhyaya की प्रसिद्ध किताब *What is Living and What is Dead in Indian Philosophy* (2010) न तो अतीत की अंधी पूजा करती है और न ही पूरी परंपरा को कूड़े में फेंकती है। जैसे आपको खानदानी पुस्तकालय में शानदार खगोलशास्त्र व चिकित्सा की किताबों के साथ दूसरों को डराने वाले जादू-टोने के पन्ने भी मिलें, तो आप केवल काम का विज्ञान बचाएंगे और अंधविश्वास को छोड़ देंगे—यही उनकी कसौटी है।',
+          simpleDeepHi:
+            'Chattopadhyaya समाजशास्त्रीय जड़ पर ध्यान देते हैं: प्राचीन वर्ण व्यवस्था ने हाथ से काम करने वाले कारीगरों, वैद्यों (Caraka) और अनुभववादियों (Lokāyata, Sāṃkhya, Nyāya) को एक तरफ रखा—जो **"What is Living"** यानी धर्मनिरपेक्षता और विज्ञान के जनक थे—और दूसरी तरफ **māyāvāda** के संसार-निषेध, अंधे शब्द प्रमाण और जातिवादी भाग्यवाद को **"What is Dead"** करार दिया।',
           layer1_whatIsIt:
             'Inspired by Benedetto Croce’s famous title on Hegel, **Debiprasad Chattopadhyaya’s** *What is Living and What is Dead in Indian Philosophy* (`2010, pp. 282–298`) refuses both blind worship of ancient India and wholesale dismissal of Indian heritage. Instead, he draws a sharp historical-materialist dividing line inside Indian philosophy: **“What is Living”** comprises India’s **scientific, secular, and materialist traditions** (`Lokāyata`, early non-theistic `Sāṃkhya`, *Caraka’s* empirical medicine, `Nyāya-Vaiśeṣika` logic/atomism, and earth-affirming proto-`Tantra`), whereas **“What is Dead”** consists of **world-denying idealism (`māyāvāda`), priestly ritualism, and caste-legitimating obscurantism**.',
           layer2_whyItMattersAndAnalogy:
@@ -549,6 +615,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Ramkrishna Bhattacharya: Philological Recovery of Humanist Thought in Lokāyata',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'संस्कृत के गहरे जानकार Ramkrishna Bhattacharya (2013) अपने भाषाई शोध से **Lokāyata / Cārvāka** को सदियों की बदनामी से आज़ाद कराते हैं। मान लीजिए किसी ईमानदार नैतिक विचारक के दुश्मनों ने उसके नाम से नकली पर्चे बांट दिए हों कि "चोरी और बेईमानी करो क्योंकि मरने के बाद कुछ नहीं", और सदियों बाद असली दस्तावेज़ मिलने पर पता चले कि उसने तो निडर करुणा और बराबरी की बात कही थी—Bhattacharya ठीक यही फॉरेंसिक काम करते हैं।',
+          simpleDeepHi:
+            'Bhattacharya शुरुआती भौतिकवादियों (**pre-Cārvākas** जैसे Ajita Keśakambalī और Pāyāsi) तथा बाद के शास्त्रीय **Cārvākas** के ऐतिहासिक दौर को साफ अलग करते हैं। वे दिखाते हैं कि "कर्ज लेकर घी पियो" जैसे श्लोक बाद के विरोधियों द्वारा गढ़ी हुई कैरिकेचर हैं, जबकि असली Lokāyata परंपरा एक साहसी, कर्मकांड-विरोधी और जीवन-समर्थक मानववाद थी।',
           layer1_whatIsIt:
             'Through meticulous Sanskrit philology in *“Humanist Thought in Lokāyata”* and *Development of Materialism in India: the pre-Cārvākas and the Cārvākas* (`2013`), **Ramkrishna Bhattacharya** systematically rescues **Cārvāka / Lokāyata** from centuries of moral defamation, establishing its core identity as a **courageous, compassionate, anti-authoritarian humanism**. Bhattacharya proves textually that authentic *Lokāyata* affirmed **human dignity in this life**, rejected **caste and gender exclusion** (`as reflected in anti-Vedic critiques`), and exposed **supernatural fear-mongering**—contrary to fabricated libertine slogans.',
           layer2_whyItMattersAndAnalogy:
@@ -566,6 +636,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Ramendra: Rationalism, Humanism, and Atheism in Twentieth-Century Indian Thought',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Ramendra आधुनिक भारत में **Rationalism, Humanism और Atheism** के आपसी संगम का नक्शा खींचते हैं। आज कई लोग कहते हैं कि "काम में विज्ञान रखो और घर में जाति की कुंडली व चमत्कार मानो"—लेकिन Ramendra दिखाते हैं कि भारत में अंधविश्वास, भाग्यवाद और दैवीय जाति-व्यवस्था सीधे इंसान के सम्मान और बराबरी पर चोट करते हैं, इसलिए सच्ची तर्कशीलता के बिना मानवाधिकार अधूरे हैं।',
+          simpleDeepHi:
+            'Ramendra तीनों अवधारणाओं को स्पष्ट जोड़ते हैं: **Rationalism (Buddhivāda)** यानी सिर्फ सबूत और तर्क से मानना, **Atheism** यानी बिना प्रमाण के ईश्वर को न मानना, और **Humanism** यानी हर इंसान की गरिमा व समानता को सबसे ऊपर रखना। वे दिखाते हैं कि कैसे प्राचीन Lokāyata और प्रारंभिक बौद्ध धर्म की यह धारा आधुनिक काल में M. N. Roy, Periyar और Ambedkar में आकर मिलती है।',
           layer1_whatIsIt:
             'In *“Rationalism, Humanism and Atheism”* (*Humanism and Atheism in Twentieth Century Indian Thought*), **Ramendra** maps the modern philosophical convergence of **materialism, rationalism, humanism, and atheism** in twentieth-century India. Tracing a continuous emancipatory arc from ancient **Lokāyata/Cārvāka** and **early Buddhism** into modern thinkers—especially **M. N. Roy (`Radical Humanism`)**, **Periyar E. V. Ramasamy (`Self-Respect rationalism and atheism`)**, and **B. R. Ambedkar (`rational critique of Hindu śāstras and social humanism`)**—Ramendra shows how rejecting supernatural dogma is inseparable from fighting **caste, patriarchy, and communal superstition**.',
           layer2_whyItMattersAndAnalogy:

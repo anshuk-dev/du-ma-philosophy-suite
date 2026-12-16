@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Stop for a second and try to think a complex thought—like "Next Tuesday I should call my sister before the train leaves"—without using any words in your head at all. Suddenly, it’s hard to tell where language ends and thought begins! This course tackles one of philosophy and cognitive science’s sharpest puzzles: does language merely translate private thoughts we already had, or does it actively build what we are able to think? Unit 1 examines Benjamin Lee Whorf and Ludwig Wittgenstein through George Lakoff and Diane Proudfoot. Unit 2 asks what kind of thinking happens without words in animals, infants, and pre-verbal experience via Lev Vygotsky and Dieter Lohmar. Unit 3 tests bold claims by Peter Carruthers and Donald Davidson that higher, rational thought literally requires language. Finally, Unit 4 explores Andy Clark and Ruth Millikan’s view of words as mental tools and cognitive partners.',
+    simpleOverviewHi:
+      'एक पल रुकिए और बिना दिमाग में एक भी शब्द लाए यह जटिल विचार सोचने की कोशिश कीजिए: ’अगले मंगलवार को ट्रेन छूटने से पहले मुझे अपनी बहन को फोन करना चाहिए।’ अचानक यह बताना मुश्किल हो जाता है कि भाषा कहाँ खत्म होती है और सोच कहाँ शुरू होती है! यह course दर्शन और cognitive science के सबसे तीखे सवाल को उठाता है: क्या **language** बस हमारे पहले से बने निजी विचारों को बोलने का एक ज़रिया है, या फिर यह खुद तय करती है कि हम क्या सोच सकते हैं? Unit 1 में आप Benjamin Lee Whorf और Ludwig Wittgenstein को George Lakoff और Diane Proudfoot के नज़रिए से समझते हैं। Unit 2 Lev Vygotsky और Dieter Lohmar के ज़रिए जानवरों, शिशुओं और बिना शब्दों के अनुभव (non-linguistic thought) को देखता है। Unit 3 में Peter Carruthers और Donald Davidson का तर्क है कि उच्च तार्किक सोच के लिए भाषा ज़रूरी है, और Unit 4 में Andy Clark व Ruth Millikan शब्दों को दिमागी औज़ार और जैविक साझेदार मानते हैं।',
     whatIsIt:
       '**Language and Thought (`DU DSE 58 / CBCS PHIL 422`, 4 Credits)** investigates one of philosophy and cognitive science’s most foundational disputes: **Does human language merely express pre-existing private thoughts, actively shape conceptual categories, or constitutively enable propositional and cross-domain reasoning itself?** Across four tightly linked units, the course brings together **linguistic relativity (`Benjamin Lee Whorf & George Lakoff 1987`)**, **late-Wittgensteinian anti-mentalism (`Diane Proudfoot 2009`)**, **developmental & phenomenological accounts of non-linguistic cognition (`Lev Vygotsky 1986/1934 & Dieter Lohmar 2012`)**, **analytic arguments for linguistic constitution (`Peter Carruthers 2002 & Donald Davidson 1982, 1994`)**, and **biosemantic & extended-cognition models of cognitive augmentation (`Ruth Millikan 2001 & Andy Clark 1998`)**.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Re-examines linguistic relativity and the very framing of the “Does language shape thought?” question through **George Lakoff (1987)** (*“Whorf and Relativism”*, Ch. 18 in *Women, Fire and Dangerous Things*) and **Diane Proudfoot (2009)** (*“Meaning and mind: Wittgenstein’s relevance for the ‘Does Language Shape Thought?’ debate”*, *New Ideas in Psychology*, 27, 163–183).',
       simpleIntro:
         'Does speaking a language with twenty words for snow—or no separate words for "blue" and "green"—actually change how you think and see the world? That famous question comes from Benjamin Lee Whorf, often praised or caricatured as "linguistic relativism." Unit 1 clears away cartoonish misunderstandings of Whorf with cognitive linguist George Lakoff, then brings in Diane Proudfoot’s sharp Wittgensteinian twist: maybe asking "does language shape thought?" already falls into a trap by treating "thought" and "language" like two completely separate boxes inside your skull!',
+      simpleIntroHi:
+        'क्या ऐसी भाषा बोलना जिसमें बर्फ के लिए बीस शब्द हों — या ’नीले’ और ’हरे’ के लिए अलग शब्द ही न हों — सचमुच आपकी सोच और दुनिया देखने के तरीके को बदल देता है? यह मशहूर सवाल Benjamin Lee Whorf से आता है, जिसे अक्सर ’linguistic relativism’ कहकर या तो बहुत बढ़ाया गया या मज़ाक उड़ाया गया। Unit 1 पहले cognitive linguist George Lakoff के साथ Whorf की बेतुकी गलतफहमियों को साफ करता है, और फिर Diane Proudfoot का तीखा Wittgensteinian मोड़ लाता है: शायद ’क्या भाषा सोच को आकार देती है?’ पूछना ही खुद एक जाल है, क्योंकि इसमें हम ’thought’ और ’language’ को खोपड़ी के अंदर दो अलग-अलग डिब्बे मान बैठते हैं!',
       readingGuides: [
         {
           citation: 'Proudfoot, D. (2009) — Meaning and Mind: Wittgenstein & “Does Language Shape Thought?”',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Asking "does language shape thought?" sounds harmless, like asking "does rain soften clay?" Yet Proudfoot shows Wittgenstein would challenge the question itself! If you picture thoughts as invisible mental movies locked inside your head that words later dress up, you’ve already built a false picture. In real life, expressing ourselves in language is part of what thinking looks like.',
           deepInsight:
             'Proudfoot deploys Wittgenstein’s anti-mentalism and rule-following critique to expose a shared Cartesian presupposition uniting both Whorfian relativists and anti-Whorfian Universalists (like Fodor/Pinker): both treat thought and language as distinct internal/external realms capable of causal influence. For Wittgenstein, thinking is not an inner representational accompaniment to speech, dissolving the standard empirical framing of the "shape" debate.',
+          simpleTakeawayHi:
+            '’क्या भाषा सोच को आकार देती है?’ यह सवाल सुनने में उतना ही सीधा लगता है जैसे ’क्या बारिश मिट्टी को नरम करती है?’ लेकिन Proudfoot दिखाती हैं कि Wittgenstein खुद इस सवाल पर ही सवाल उठाएंगे! अगर आप विचारों को दिमाग के अंदर चलती अदृश्य फिल्मों की तरह मानते हैं जिन्हें शब्द बाद में कपड़े पहनाते हैं, तो आपने पहले ही एक झूठी तस्वीर बना ली है। असल ज़िंदगी में भाषा में खुद को व्यक्त करना ही सोचने का एक रूप है।',
+          deepInsightHi:
+            'Proudfoot Wittgenstein के anti-mentalism और rule-following आलोचना का इस्तेमाल करके उस साझा Cartesian मान्यता को उजागर करती हैं जो Whorfian सापेक्षवादियों और anti-Whorfian सार्वभौमवादियों (जैसे Fodor/Pinker) दोनों को जोड़ती है: दोनों सोच और भाषा को अलग-अलग आंतरिक/बाहरी क्षेत्र मानते हैं जिनमें कारण-असर का रिश्ता हो। Wittgenstein के लिए सोचना बोलने के साथ चलने वाली कोई भीतरी प्रतिनिधित्व प्रक्रिया नहीं है, जिससे ’shape’ बहस का मानक ढांचा ही टूट जाता है।',
         },
         {
           citation: 'Lakoff, G. (1987) — Whorf and Relativism (Women, Fire, and Dangerous Things)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Critics mocked Whorf by saying "if a language has no word for X, its speakers can’t even notice X!" Lakoff defends a smarter, fairer reading of Whorf: language doesn’t trap you in an unbreakable prison (linguistic determinism), because people can learn new ideas. Still, everyday grammar and hidden categories gently steer what our minds notice effortlessly—and translating a sentence word-for-word isn’t the same as truly understanding another culture’s conceptual world.',
           deepInsight:
             'Lakoff distinguishes radical linguistic determinism from subtle Whorfian linguistic relativity, emphasizing Whorf’s insight into "covert categories" (cryptotypes) and grammatical habitualization. Critiquing objectivist semantics, Lakoff contrasts mechanical "translation" with deeper "understanding" grounded in "experiential realism," showing how divergent conceptual systems remain mutually intelligible without presupposing a single universal, culture-free Mentalese.',
+          simpleTakeawayHi:
+            'आलोचकों ने Whorf का यह कहकर मज़ाक उड़ाया कि ’अगर किसी भाषा में X के लिए शब्द नहीं है, तो उसके बोलने वाले X को देख ही नहीं सकते!’ Lakoff Whorf का ज़्यादा समझदार और निष्पक्ष बचाव करते हैं: भाषा आपको किसी न टूटने वाली जेल (linguistic determinism) में बंद नहीं करती, क्योंकि लोग नए विचार सीख सकते हैं। फिर भी, रोज़मर्रा का व्याकरण और छिपी श्रेणियां चुपचाप तय करती हैं कि हमारा ध्यान आसानी से किस ओर जाएगा — और किसी वाक्य का शब्द-दर-शब्द अनुवाद करना दूसरी संस्कृति की वैचारिक दुनिया को सचमुच समझने जैसा नहीं होता।',
+          deepInsightHi:
+            'Lakoff कट्टर linguistic determinism और सूक्ष्म Whorfian linguistic relativity के बीच फर्क करते हैं, और ’covert categories’ (cryptotypes) तथा व्याकरणिक आदतों में Whorf की समझ पर ज़ोर देते हैं। Objectivist semantics की आलोचना करते हुए Lakoff यांत्रिक ’translation’ और ’experiential realism’ पर टिकी गहरी ’understanding’ में अंतर करते हैं — यह दिखाते हुए कि अलग-अलग वैचारिक प्रणालियां किसी एक सार्वभौमिक, संस्कृति-मुक्त Mentalese को माने बिना भी एक-दूसरे को समझ सकती हैं।',
         },
       ],
       concepts: [
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Whorfian Linguistic Relativity vs. Determinism & Covert Categories (`Lakoff 1987`)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'George Lakoff (1987, Ch. 18) **Benjamin Lee Whorf** की **linguistic relativity** को सस्ते मज़ाक से बचाते हैं। मानिए पहाड़ पर दो ड्राइवर जा रहे हैं: एक के डैशबोर्ड पर गति के साथ ऊंचाई और ढलान भी दिखती है, दूसरे के पास सिर्फ स्पीडोमीटर है — दोनों को ढलान आंखों से दिख सकती है (कोई **strong linguistic determinism** या अंधापन नहीं), लेकिन एक का ध्यान आदतन अलग चीज़ों पर जाएगा।',
+          simpleDeepHi:
+            'Lakoff दिखाते हैं कि असली Whorfian तर्क सिर्फ शब्दकोश गिनने तक सीमित नहीं, बल्कि भाषा के **grammar और covert categories (cryptotypes)** पर टिका है — जैसे समय, स्थान या संख्या को अलग-अलग भाषाएं कैसे स्वाभाविक रूप से समूहित करती हैं। साथ ही यह सापेक्षवाद हमारे शारीरिक अनुभव (**experiential realism**) के भीतर ही काम करता है।',
           layer1_whatIsIt:
             'In Chapter 18 (*“Whorf and Relativism”*) of *Women, Fire and Dangerous Things* (`1987`), cognitive linguist **George Lakoff** rescues **Benjamin Lee Whorf’s** linguistic relativity hypothesis from decades of straw-man dismissals. Rather than claiming language locks speakers inside an inescapable mental prison (**strong linguistic determinism**), genuine Whorfian **linguistic relativity** holds that **different grammatical and lexical structures—especially subtle, unconscious *covert categories (`cryptotypes`)*—habitually organize attention, categorization, and experiential framing**.',
           layer2_whyItMattersAndAnalogy:
@@ -100,6 +116,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Lakoff (1987): Translation vs. Understanding & Experiential Realism',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Lakoff (1987) **translation** (एक भाषा के वाक्यों के मोटे-मोटे समतुल्य शब्द खोज लेना) और **understanding** (मूल वक्ता की तरह भीतर से उन अवधारणाओं और cognitive models को जीना) के बीच बड़ा फर्क करते हैं। सोचिए किसी उर्दू या संस्कृत कविता में *viraha* (बिछड़ने की तड़प) का गहरा रूपक हो और कोई उसका साधारण अंग्रेजी अनुवाद ’she missed him sadly’ कर दे — मोटे अर्थ में अनुवाद हो गया, पर क्या असली समझ आई? नहीं!',
+          simpleDeepHi:
+            'Lakoff अतिवादी anti-relativism (जो मानता है कि अगर भाषाओं का अनुवाद हो सकता है तो सबका वैचारिक ढांचा एक ही है) को खारिज करते हैं। उनके अनुसार अलग-अलग **cognitive models, prototypes और metaphorical mappings** असली वैचारिक फर्क पैदा करते हैं; फिर भी हमारी साझा मानवीय देह (**Experiential Realism**) हमें एक-दूसरे की प्रणालियां सीखने और समझने देती है।',
           layer1_whatIsIt:
             'A cornerstone of **George Lakoff’s (`1987, Ch. 18`)** defense of Whorfian relativity is his sharp separation between **translation** (`finding rough truth-conditional or functional equivalents across two languages`) and **understanding** (`grasping concepts from the inside using the same embodied cognitive models as native speakers`). Two languages may be *translatable* for practical purposes while still encoding **non-identical conceptual systems**!',
           layer2_whyItMattersAndAnalogy:
@@ -117,6 +137,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Diane Proudfoot (2009): Wittgenstein’s Anti-Mentalism & The “Does Language Shape Thought?” Trap',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Diane Proudfoot (2009) पूछती हैं कि Wittgenstein इस बहस में कहाँ खड़े हैं। एक उदाहरण लीजिए: क्या कोई यह पूछता है कि ’क्या शतरंज के नियम खिलाड़ी के दिमाग में होने वाली अदृश्य मानसिक चालों को आकार देते हैं?’ यह सवाल ही अजीब है क्योंकि ’castling’ या ’checkmate’ दिमाग के अंदर होने वाली कोई भूतहा घटना नहीं है — उसी तरह भाषा के भीतर अभिव्यक्ति ही सोच का रूप है, कोई अलग बाहरी रंग नहीं।',
+          simpleDeepHi:
+            'Proudfoot के तीन मुख्य बिंदु हैं: पहला, शब्द का अर्थ कोई अंदरूनी छवि या **Mentalese symbol** नहीं है; दूसरा, Wittgenstein व्यवहारवादी (behaviorist) नहीं हैं बल्कि **public language-games और normative criteria** की बात करते हैं; और तीसरा, ’क्या भाषा सोच को आकार देती है?’ जैसा प्रश्न अक्सर **Cartesian mentalism** को मानकर चलता है जिसे Wittgenstein जड़ से खत्म कर देते हैं।',
           layer1_whatIsIt:
             'In **“Meaning and mind: Wittgenstein’s relevance for the ‘Does Language Shape Thought?’ debate”** (`2009`), **Diane Proudfoot** argues that mainstream cognitive science often misunderstands **Ludwig Wittgenstein**—either misreading him as a naive linguistic determinist or dismissing him as an obsolete behaviorist. Instead, Wittgenstein’s *Philosophical Investigations* (`1967`) exposes a hidden **mentalist presupposition** inside the very question *“Does language shape thought?”*: the assumption that **thought is a private, inner mental-representation process (`like Mentalese or silent mental images`) causally separate from public language**!',
           layer2_whyItMattersAndAnalogy:
@@ -221,6 +245,8 @@ const suite: CourseStudySuite = {
         'Examines genuine non-linguistic cognition in animals, infants, and adult consciousness via **Lev Vygotsky (1986/1934)** (*Thought and Language*, Ch. 7: *“Thought and Word”*) and **Dieter Lohmar (2012)** (*“Language and non-linguistic thinking”*, *Oxford Handbook of Contemporary Phenomenology*).',
       simpleIntro:
         'A hungry squirrel remembers where it buried acorns; a pre-verbal toddler points excitedly at a dog; an architect sketches shapes in her head before picking a single word. Clearly, plenty of smart thinking happens without speaking out loud! Unit 2 investigates non-linguistic thought from two rich angles. Russian psychologist Lev Vygotsky tracks how babies’ early problem-solving and early babbling start on separate tracks, then fuse—turning spoken social chatter into silent "inner speech." Phenomenologist Dieter Lohmar then peeks into our wordless daydreaming, showing how visual "scenic phantasy" lets us think in vivid situations.',
+      simpleIntroHi:
+        'एक भूखी गिलहरी को याद रहता है कि उसने अखरोट कहाँ दबाए थे; अभी बोलना न सीख पाया बच्चा उत्साह से कुत्ते की ओर उंगली उठाता है; एक आर्किटेक्ट एक भी शब्द चुने बिना दिमाग में आकार बनाता है। साफ है कि बिना मुंह से शब्द निकाले भी खूब स्मार्ट सोच चलती है! Unit 2 बिना भाषा वाली सोच (non-linguistic thought) को दो समृद्ध पहलुओं से देखता है। रूसी मनोवैज्ञानिक Lev Vygotsky ट्रैक करते हैं कि बच्चों में शुरुआती समस्या-समाधान और शुरुआती तुतलाना अलग-अलग पटरियों पर शुरू होते हैं और फिर जुड़कर सामाजिक बातचीत को शांत ’inner speech’ बना देते हैं। फिर phenomenologist Dieter Lohmar दिखाते हैं कि शब्दहीन दिवास्वप्न और ’scenic phantasy’ हमें परिस्थितियों में सोचने देते हैं।',
       readingGuides: [
         {
           citation: 'Lohmar, D. (2012) — Language and Non-Linguistic Thinking',
@@ -228,6 +254,10 @@ const suite: CourseStudySuite = {
             'Have you ever figured out how to pack a tight car trunk—or remembered an awkward meeting—by running a quick silent movie in your imagination without uttering a single word? Dieter Lohmar studies this kind of wordless thinking through phenomenology. Using "scenic phantasy" and typical everyday patterns, humans and animals can weigh options, expect trouble, and solve problems long before language steps in.',
           deepInsight:
             'Drawing on Husserlian phenomenology, Lohmar provides a structural account of non-linguistic thinking centered on "scenic phantasy" (imagistic situational representation) and pre-predicative "empirical types." Demonstrating how perception, memory, and expectation synthesize meaningful anticipations without linguistic syntax, Lohmar explains the cognitive continuity between non-human animals, pre-verbal infants, and adult wordless reasoning.',
+          simpleTakeawayHi:
+            'क्या आपने कभी एक भी शब्द मन में कहे बिना कल्पना में एक तंग कार की डिक्की में सामान फिट करने का तरीका सोचा है — या किसी अटपटी मीटिंग को मूक फिल्म की तरह याद किया है? Dieter Lohmar phenomenology के ज़रिए इस शब्दहीन सोच का अध्ययन करते हैं। ’Scenic phantasy’ और रोज़मर्रा के जाने-पहचाने पैटर्न के सहारे इंसान और जानवर भाषा के आने से बहुत पहले ही विकल्प तौल सकते हैं, परेशानी भांप सकते हैं और समस्याएं सुलझा सकते हैं।',
+          deepInsightHi:
+            'Husserlian phenomenology के आधार पर Lohmar ’scenic phantasy’ (तस्वीरों जैसी परिस्थिति की कल्पना) और pre-predicative ’empirical types’ पर टिकी non-linguistic thinking का ढांचा समझाते हैं। यह दिखाते हुए कि कैसे perception, याददाश्त और उम्मीदें भाषाई व्याकरण के बिना भी सार्थक अनुमान बनाती हैं, Lohmar जानवरों, न बोलने वाले शिशुओं और वयस्क शब्दहीन सोच के बीच गहरी निरंतरता दिखाते हैं।',
         },
         {
           citation: 'Vygotsky, L. (1986/1934) — Thought and Language, Chapter 7',
@@ -235,6 +265,10 @@ const suite: CourseStudySuite = {
             'Watch a four-year-old building a block tower: she talks out loud to herself—"now put the red one here, oops!" Adults stop doing this out loud, yet that helpful voice didn’t vanish; it moved inside to become silent "inner speech." Vygotsky shows how thought and language begin separately in infancy, merge around age two, and pack huge personal meaning (smysl) into tiny shorthand mental phrases.',
           deepInsight:
             'In Chapter 7, Vygotsky traces the ontogenetic convergence of pre-intellectual speech and pre-linguistic thought into verbal thought. Tracing how social speech differentiates into "egocentric speech" and internalizes into "inner speech," he identifies its distinctive syntactic condensation (pure "predication") and semantic primacy of contextual "sense" (smysl) over dictionary "meaning" (znachenie)—revealing thought as an unfolding, dynamic movement rather than static inner speech.',
+          simpleTakeawayHi:
+            'किसी चार साल के बच्चे को ब्लॉक टॉवर बनाते देखिए: वह ज़ोर-ज़ोर से खुद से बात करती है — ’अब लाल वाला यहाँ रखो, अरे गिर गया!’ बड़े लोग ज़ोर से ऐसा करना बंद कर देते हैं, पर वह मददगार आवाज़ गायब नहीं होती; वह भीतर उतरकर शांत ’inner speech’ बन जाती है। Vygotsky दिखाते हैं कि बचपन में सोच और भाषा अलग शुरू होते हैं, लगभग दो साल की उम्र में मिलते हैं, और फिर छोटे-छोटे मानसिक संकेतों में गहरे व्यक्तिगत अर्थ (*smysl*) समेट लेते हैं।',
+          deepInsightHi:
+            'Chapter 7 में Vygotsky पूर्व-बौद्धिक वाणी और पूर्व-भाषायी चिंतन के मौखिक चिंतन में विकासात्मक संगम को दर्ज करते हैं। यह दिखाते हुए कि सामाजिक वाणी कैसे ’egocentric speech’ में बंटती है और ’inner speech’ में आंतरिक होती है, वे इसके विशिष्ट वाक्य-संक्षेपण (शुद्ध ’predication’) और शब्दकोश के अर्थ (*znachenie*) के ऊपर प्रासंगिक भाव (*smysl*) की प्रधानता को पहचानते हैं — और चिंतन को एक स्थिर वाणी के बजाय एक गतिशील प्रक्रिया के रूप में खोलते हैं।',
         },
       ],
       concepts: [
@@ -242,6 +276,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Vygotsky (1986/1934, Ch. 7): Independent Developmental Roots & Merging Curves of Thought and Speech',
           tier: 'Basic',
+          simpleBasicsHi:
+            'सोवियत मनोवैज्ञानिक **Lev Vygotsky** (1986/1934, Ch. 7) न तो यह मानते हैं कि ’सोच = मौन बोलना’ (Watson जैसा व्यवहारवाद) और न ही यह कि शब्द सिर्फ सोच के बाहरी कपड़े हैं। कल्पना कीजिए दो अलग पहाड़ों से दो नदियां निकलती हैं: एक है बिना शब्दों वाली व्यावहारिक समझ (जैसे Köhler के चिंपांज़ी का डंडे से केला उतारना) और दूसरी है बिना बौद्धिक अर्थ वाला सामाजिक बोलना (शिशु की किलकारी) — करीब दो साल की उम्र में ये दोनों नदियां आपस में मिल जाती हैं!',
+          simpleDeepHi:
+            'Vygotsky पुराने मनोविज्ञान के तत्व-विभाजन को गलत बताते हैं (जैसे पानी को हाइड्रोजन और ऑक्सीजन में तोड़ने से आग बुझाने का गुण खत्म हो जाता है)। इसके बजाय वे मौखिक चिंतन की असली इकाई **word meaning** को मानते हैं, जिसमें दोनों गुण मौजूद हैं: **generalization** (वैचारिक सोच) और **communication** (सामाजिक संवाद)।',
           layer1_whatIsIt:
             'In Chapter 7 (*“Thought and Word”*) of *Thought and Language* (`1986/1934`), Soviet psychologist **Lev Vygotsky** rejects both extremes of early 20th-century psychology: **strict identity (`thought = silent speech`, as in behaviorist Watson)** and **total independence (`thought merely wears words like external clothing`)**. Instead, Vygotsky demonstrates empirically that **thought and speech originate from *two distinct developmental roots***—a **pre-linguistic phase in thought** and a **pre-intellectual phase in speech**—which later intersect around age two in humans, transforming both forever!',
           layer2_whyItMattersAndAnalogy:
@@ -259,6 +297,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Vygotsky (1986/1934, Ch. 7): Egocentric Speech → Inner Speech (`Predication`) & `Smysl` vs. `Znachenie`',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'बाहर की बोलचाल अंदरूनी खामोश सोच कैसे बनती है? Piaget मानते थे कि छोटे बच्चों का खुद से बोलना (**egocentric speech**) बड़े होने पर बस गायब हो जाता है, लेकिन Vygotsky ने साबित किया कि यह गायब नहीं होता बल्कि ’भूमिगत’ होकर **inner speech** बन जाता है। जैसे बस स्टॉप पर दो दोस्त 42 नंबर बस आते देख पूरा वाक्य नहीं बोलते बल्कि बस मुस्कुराकर कहते हैं ’आखिरकार!’ — वैसे ही inner speech में विषय (subject) गायब होकर सिर्फ मुख्य काम (**predication**) बचता है।',
+          simpleDeepHi:
+            'Vygotsky विचार से शब्द तक की यात्रा पांच स्तरों में दिखाते हैं — प्रेरणा से शुद्ध विचार, फिर inner speech, फिर बाहरी शब्द। Inner speech की खासियत यह है कि यहाँ एक साथ पूरा विचार शब्दों की कतार में बदलता है और शब्दकोश के तय अर्थ (**znachenie**) के ऊपर संदर्भ व भावना से भरा व्यक्तिगत अर्थ (**smysl**) हावी रहता है।',
           layer1_whatIsIt:
             'How does spoken public language turn into silent private thinking? In **Chapter 7**, **Vygotsky** tracks **egocentric speech** (`children talking aloud to themselves while solving hard tasks`). Contra **Jean Piaget**, who believed egocentric speech simply fades away as kids become socialized, Vygotsky proves empirically that egocentric speech **goes underground to become *inner speech (`vnutrennyaya rech`)* **—a radically compressed, **purely predicative** mental dialect governed by dynamic contextual **sense (`smysl`)** rather than fixed dictionary **meaning (`znachenie`)**!',
           layer2_whyItMattersAndAnalogy:
@@ -276,6 +318,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Dieter Lohmar (2012): Phenomenology of Non-Linguistic Thinking — Scenic Phantasy & Empirical Types',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'जर्मन phenomenologist **Dieter Lohmar** (2012) Husserl के दर्शन से उन दार्शनिकों (जैसे Davidson) को चुनौती देते हैं जो सोच को सिर्फ शब्दों वाले वाक्यों तक सीमित करते हैं। किसी कौवे को धागे से लटका मांस खींचते देखिए, या खुद को बिना मन में एक भी वाक्य बोले कमरे के तंग फर्नीचर को दिमाग में घुमाते हुए देखिए — यहाँ आप **scenic phantasy** (दृश्य कल्पना) के ज़रिए बिना शब्दों के पूरा तर्क कर रहे हैं!',
+          simpleDeepHi:
+            'Lohmar के दो मुख्य Husserlian साधन हैं: पहला **empirical types** (passive synthesis से बने अनुभव के पैटर्न जिनसे हम बिना नाम जाने भी स्थितियां पहचानते हैं), और दूसरा **scenic phantasy** (कल्पना में अलग-अलग संभावनाओं की मूक रिहर्सल करना)। यह जानवरों, शिशुओं और वयस्क शब्दहीन चिंतन के बीच सीधा सेतु बनाती है।',
           layer1_whatIsIt:
             'In **“Language and non-linguistic thinking”** (`2012`), German phenomenologist **Dieter Lohmar** mobilizes **Edmund Husserl’s phenomenology** to challenge analytic philosophers (`like Davidson 1982 in Unit 3`) who equate thinking exclusively with linguistic propositions. Drawing on first-person phenomenological reflection alongside animal and infant cognition, Lohmar shows we routinely perform genuine **non-linguistic thinking**—planning, generalizing, anticipating, and evaluating counterfactual options—via **scenic phantasy (`pictorial/imagistic mental enactments`)** and **pre-linguistic empirical types (`Typen`)**!',
           layer2_whyItMattersAndAnalogy:
@@ -380,6 +426,8 @@ const suite: CourseStudySuite = {
         'Presents the strongest contemporary cognitive-scientific and analytic-philosophical cases claiming language *constitutes* central human thought or rational belief via **Peter Carruthers (2002)** (*“The cognitive functions of language”*, *Behavioral & Brain Sciences*, 25, 657–726), **Donald Davidson (1994/1974)** (*“On the Very Idea of a Conceptual Scheme”*, *PAPA*, 47, 5–20), and **Donald Davidson (1982)** (*“Rational Animals”*, *Dialectica*, 36(4)).',
       simpleIntro:
         'Could a creature with zero language hold genuine beliefs, feel surprised when proven wrong, or combine ideas across completely different subjects? Unit 3 examines two famous arguments saying "no"—that full-blown rational thought is actually built out of language itself. Cognitive philosopher Peter Carruthers argues that while our minds have separate modules (like space, social smarts, and tools), natural language acts as the universal switchboard linking them together. Philosopher Donald Davidson goes even further, claiming you cannot even have beliefs or rational thought without sharing a language with another speaker—and challenging the very idea of completely untranslatable "conceptual schemes."',
+      simpleIntroHi:
+        'क्या ज़रा सी भी भाषा न जानने वाला कोई जीव सच्चे beliefs रख सकता है, गलत साबित होने पर हैरान हो सकता है, या बिल्कुल अलग विषयों के विचारों को आपस में मिला सकता है? Unit 3 दो मशहूर तर्कों की जांच करता है जो कहते हैं ’नहीं’ — यानी पूरी तरह से तार्किक सोच असल में भाषा से ही बनती है। Cognitive philosopher Peter Carruthers कहते हैं कि हालांकि हमारे दिमाग में अलग modules हैं (जैसे जगह, समाज और औज़ार), पर natural language एक सार्वभौमिक switchboard की तरह उन्हें जोड़ती है। दार्शनिक Donald Davidson और आगे जाकर दावा करते हैं कि किसी दूसरे वक्ता के साथ भाषा साझा किए बिना आप beliefs या तार्किक विचार रख ही नहीं सकते — और वे पूरी तरह अन-अनुवाद योग्य ’conceptual schemes’ के विचार को ही चुनौती देते हैं।',
       readingGuides: [
         {
           citation: 'Carruthers, P. (2002) — The Cognitive Functions of Language (BBS, 25, pp. 657–726)',
@@ -387,6 +435,10 @@ const suite: CourseStudySuite = {
             'Suppose a human brain has separate specialist zones—one for navigating rooms, another for spotting colors. Rats struggle to combine "near the blue wall" with "turn left" at the same time; young kids struggle too until they master spatial words like "left of the blue wall"! Carruthers argues natural language isn’t just a walkie-talkie for chatting: it is the mental glue letting separate brain systems combine ideas.',
           deepInsight:
             'Rejecting purely communicative accounts of language, Carruthers defends a "weak" yet constitutive cognitive thesis: within a massively modular mind, natural language sentences (via logical form and inner rehearsal) serve as the central medium integrating outputs across encapsulated domain-specific modules—explaining distinctively human cross-modular reasoning, conscious propositional thought, and flexible planning.',
+          simpleTakeawayHi:
+            'सोचिए दिमाग में अलग-अलग विशेषज्ञ हिस्से हैं — एक कमरा समझने का, दूसरा रंग पहचानने का। चूहे ’नीली दीवार के पास’ और ’बाएं मुड़ना’ दोनों को एक साथ मिलाने में अटक जाते हैं; छोटे बच्चे भी तब तक अटकते हैं जब तक वे ’नीली दीवार के बाईं ओर’ जैसे स्थान वाले शब्द नहीं सीख लेते! Carruthers का तर्क है कि natural language सिर्फ गपशप करने का walkie-talkie नहीं है: यह वह मानसिक गोंद है जो दिमाग की अलग प्रणालियों को विचारों में पिरोती है।',
+          deepInsightHi:
+            'भाषा के सिर्फ बातचीत वाले मॉडल को नकारते हुए Carruthers एक ’कमज़ोर’ पर रचनात्मक cognitive सिद्धांत रखते हैं: एक massively modular मन के भीतर, प्राकृतिक भाषा के वाक्य (logical form और मन में दोहराव के ज़रिए) बंद domain-specific modules के नतीजों को जोड़ने वाले केंद्रीय माध्यम का काम करते हैं — जो खास मानवीय cross-modular तर्क, सचेत propositional thought और लचीली योजना को समझाता है।',
         },
         {
           citation: 'Davidson, D. (1994/1974) — On the Very Idea of a Conceptual Scheme',
@@ -394,6 +446,10 @@ const suite: CourseStudySuite = {
             'People sometimes say two cultures live in completely different "conceptual worlds" so alien they can never understand each other. Donald Davidson dismantles that dramatic claim. To even recognize someone else as having a "scheme" or speaking a language, we already have to translate most of their words and assume they share true beliefs about the everyday world around us.',
           deepInsight:
             'Davidson attacks the "third dogma of empiricism"—the dualism between an organizing "conceptual scheme" and an unorganized "empirical content." Through his Principle of Charity and radical interpretation, he demonstrates that total untranslatability is incoherent: massive agreement in true beliefs about a shared objective world is a transcendental precondition for attributing any beliefs or language at all.',
+          simpleTakeawayHi:
+            'लोग कभी-कभी कहते हैं कि दो संस्कृतियां इतनी अलग ’conceptual worlds’ में रहती हैं कि वे कभी एक-दूसरे को समझ ही नहीं सकतीं। Donald Davidson इस नाटकीय दावे की हवा निकाल देते हैं। किसी दूसरे के पास कोई ’scheme’ होने या उसके कोई भाषा बोलने को पहचानने के लिए भी हमें पहले से उसके ज़्यादातर शब्दों का अनुवाद करना होगा और यह मानना होगा कि वह हमारे चारों ओर की रोज़मर्रा की दुनिया के बारे में सच बातें जानता है।',
+          deepInsightHi:
+            'Davidson ’अनुभववाद की तीसरी बड़ी मान्यता’ (third dogma of empiricism) — यानी सजाने वाली ’conceptual scheme’ और अन-सजे ’empirical content’ के बंटवारे — पर हमला करते हैं। अपने Principle of Charity और radical interpretation के ज़रिए वे साबित करते हैं कि पूर्ण untranslatability बेमानी है: एक साझा वस्तुनिष्ठ दुनिया के बारे में सच्चे विश्वासों पर बड़ी सहमति किसी भी विश्वास या भाषा को मानने की बुनियादी शर्त है।',
         },
         {
           citation: 'Davidson, D. (1982) — Rational Animals (Dialectica, 36[4])',
@@ -401,6 +457,10 @@ const suite: CourseStudySuite = {
             'My dog runs to the door when he hears keys—doesn’t he "believe" I’m coming home? Davidson gives a surprising answer: not in the strict philosophical sense! To truly hold a belief, you must grasp the difference between thinking something is true and being mistaken—which brings "surprise." That grasp of objective truth, Davidson argues, requires "triangulation"—two speakers communicating about a shared world.',
           deepInsight:
             'Davidson argues that non-linguistic animals lack propositional attitudes (beliefs, desires) and rationality because having a belief entails possessing the concept of belief—the capacity to recognize error and surprise. Through "triangulation" (two subjects mutually interacting with each other and a common object), only linguistic communication fixes the determinate content and objectivity required for genuine thought.',
+          simpleTakeawayHi:
+            'मेरा कुत्ता चाबियों की आवाज़ सुनते ही दरवाज़े की तरफ दौड़ता है — क्या उसे ’विश्वास’ (belief) नहीं है कि मैं घर आ रहा हूँ? Davidson एक हैरान करने वाला जवाब देते हैं: सख्त दार्शनिक अर्थ में नहीं! सचमुच कोई belief रखने के लिए आपको यह समझना होगा कि कुछ सच मानने और गलत होने में क्या फर्क है — जिससे ’surprise’ पैदा होता है। Davidson का तर्क है कि वस्तुनिष्ठ सत्य की यह समझ ’triangulation’ यानी दो वक्ताओं के एक साझा दुनिया के बारे में संवाद करने से ही आती है।',
+          deepInsightHi:
+            'Davidson तर्क देते हैं कि गैर-भाषायी जानवरों में propositional attitudes (विश्वास, इच्छाएं) और तार्किकता नहीं होती क्योंकि किसी विश्वास को रखने के लिए ’विश्वास की अवधारणा’ — यानी त्रुटि और आश्चर्य को पहचानने की क्षमता — का होना ज़रूरी है। ’Triangulation’ (दो कर्ताओं का एक-दूसरे और एक साझा वस्तु के साथ पारस्परिक संवाद) के माध्यम से केवल भाषाई संवाद ही सच्चे चिंतन के लिए आवश्यक निश्चित अर्थ और वस्तुनिष्ठता तय करता है।',
         },
       ],
       concepts: [
@@ -408,6 +468,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Peter Carruthers (2002): Natural Language as the Medium of Cross-Modular Thought',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Peter Carruthers (2002) भाषा की **moderate constitutive thesis** पेश करते हैं: हर छोटी सोच को शब्दों की ज़रूरत नहीं (आंख और स्थान वाले modules बिना शब्दों के काम करते हैं), पर अलग-अलग डोमेन को मिलाने वाली सोच भाषा से ही बनती है। इसे **Hermer & Spelke के reorientation प्रयोग** में साफ देखा गया: जब वयस्कों से ज़ोर से शब्द दोहराने (verbal shadowing) को कहा गया ताकि मन की भाषा रुक जाए, तो वे भी चूहों और छोटे बच्चों की तरह ’नीली दीवार’ और ’ज्यामिति’ को जोड़कर कमरा नहीं खोज पाए!',
+          simpleDeepHi:
+            'Carruthers के ढांचे में भाषा सिर्फ बाहरी मॉडेम नहीं, बल्कि **central workspace** है। चूंकि दिमाग के modules आपस में बंद हैं, इसलिए **natural-language Logical Form (LF)** आंतरिक वाणी में वह साझा *lingua franca* बनती है जो अलग-अलग modules के नतीजों को जोड़कर लचीली, गैर-डोमेन-सीमित मानवीय सोच संभव बनाती है।',
           layer1_whatIsIt:
             'In his landmark *Behavioral & Brain Sciences* target article **“The cognitive functions of language”** (`2002`), philosopher of cognitive science **Peter Carruthers** stakes out a bold **moderate constitutive thesis**: contra radical Whorfians, **not all** thinking requires language (`sensory, spatial, and modular systems work fine without words`), yet contra Fodorian Mentalese orthodoxy, **human *non-domain-specific, cross-modular* central thinking—combining geometry with color, folk physics with social mind-reading—is *constitutively realized* in Logical-Form (`LF`) representations of natural language in inner speech!**',
           layer2_whyItMattersAndAnalogy:
@@ -425,6 +489,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Donald Davidson (1982): “Rational Animals” — Belief, Surprise & Linguistic Triangulation',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Donald Davidson (1982) अपनी मशहूर रचना ’Rational Animals’ में एक चौंकाने वाला दावा करते हैं: मानिए एक कुत्ता उस बलूत के पेड़ के नीचे भौंक रहा है जिस पर बिल्ली चढ़ी थी, जबकि बिल्ली चुपचाप छत पर कूद गई। हम कह देते हैं ’कुत्ते को गलत belief है कि बिल्ली पेड़ पर है’ — लेकिन Davidson पूछते हैं कि बिना भाषा के हम कैसे तय करें कि कुत्ते के दिमाग में ’पेड़’ या ’बलूत’ की सटीक अवधारणा है, और क्या उसे ’सही बनाम गलत विश्वास’ का फर्क पता है?',
+          simpleDeepHi:
+            'Davidson की तार्किक कड़ी दो हिस्सों में है: पहला, **Holism और Intensionality** (एक विश्वास के पीछे विश्वासों का पूरा जाल और भाषाई भेद चाहिए); दूसरा, **Belief के लिए Concept of Belief और Surprise** ज़रूरी है, जो केवल **Triangulation** (मैं, तुम और एक साझा बाहरी वस्तु — भाषाई संवाद) से ही बनता है। इसलिए बिना भाषा के पूर्ण propositional thought संभव नहीं।',
           layer1_whatIsIt:
             'In **“Rational Animals”** (`1982`), analytic philosopher **Donald Davidson** mounts one of modern philosophy’s boldest defenses of **linguistic constitution of propositional thought**: although non-linguistic animals clearly feel pain, react to sights, and display clever behavioral discrimination, **a creature *cannot* have genuine *beliefs* (`or desires and intentions`, i.e., propositional attitudes) unless it possesses language!** Why? Because having a belief requires having the **concept of belief** (`knowing a belief can be objectively true OR false`), which only arises through intersubjective **linguistic *triangulation***!',
           layer2_whyItMattersAndAnalogy:
@@ -442,6 +510,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Donald Davidson (1974/1994): “On the Very Idea of a Conceptual Scheme” — Against Scheme–Content Dualism',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Donald Davidson (1974/1994) के निशाने पर वह कट्टर सापेक्षवाद है जो मानता है कि अलग भाषाओं या युगों में ऐसी **conceptual schemes** हो सकती हैं जिनका बिल्कुल अनुवाद न हो सके। सोचिए कोई कहे ’प्राचीन मंगलवासियों की भाषा इतनी अलग है कि उसका एक भी वाक्य अंग्रेजी में अनुवाद नहीं हो सकता!’ — Davidson तुरंत पूछते हैं: अगर कुछ भी अनुवाद नहीं हो सकता, तो आपको पता कैसे चला कि वे बोल ही रहे हैं, न कि कोई अनजाना शोर मचा रहे हैं?',
+          simpleDeepHi:
+            'Davidson **’Third Dogma of Empiricism’ (Scheme–Content Dualism)** को खारिज करते हैं, क्योंकि किसी अमूर्त अनुभव-सामग्री को ’संगठित’ करने की बात ही बेमानी है। **Radical Interpretation** और **Principle of Charity** (कि सामने वाले के ज़्यादातर बुनियादी विश्वास सच ही होंगे) के कारण ’पूरी तरह अन-अनुवाद योग्य conceptual scheme’ का विचार ही असंगत साबित होता है — जो Unit 1 के Lakoff से सीधी टक्कर लेता है।',
           layer1_whatIsIt:
             'In his classic presidential address **“On the Very Idea of a Conceptual Scheme”** (`1974`, reprinted `1994`), **Donald Davidson** targets **radical conceptual relativism** (`associated with Whorf, Kuhn’s paradigms, and Quine’s ontological relativity`) by attacking its hidden foundation: **the “Third Dogma of Empiricism”—the dualism between an organizing *conceptual scheme* (`language/mind`) and an unorganized neutral *empirical content* (`raw sensory world / experience`)**. Davidson proves that **the very notion of a radically *untranslatable* conceptual scheme is incoherent**!',
           layer2_whyItMattersAndAnalogy:
@@ -546,6 +618,8 @@ const suite: CourseStudySuite = {
         'Moves beyond simple either/or binaries (“total independence vs. total constitution”) to study how language **interfaces with and computationally augments** cognition through **Andy Clark (1998)** (*“Magic Words: How Language Augments Human Computation”*, in Carruthers & Boucher, *Language and Thought*, CUP, 162–183) and **Ruth Garrett Millikan (2001)** (*“The language-thought partnership: a bird’s eye view”*, *Language & Communication*, 157–166).',
       simpleIntro:
         'Even if animals can think without words, anyone who has ever scribbled a grocery list, whispered steps aloud while assembling furniture, or talked through a tough choice with a friend knows words supercharge our brains! Unit 4 explores language not as an empty prison or mere telephone wire, but as an active "cognitive augmentation." Andy Clark compares words to crutches, maps, and scratchpads—"external scaffolding" that lets limited biological brains tackle huge problems. Ruth Garrett Millikan closes the course by looking at how language and thought evolved together like longtime partners.',
+      simpleIntroHi:
+        'भले ही जानवर बिना शब्दों के सोच सकते हों, लेकिन जिसने भी कभी किराने की लिस्ट बनाई है, फर्नीचर जोड़ते समय मन में कदम दोहराए हैं, या किसी दोस्त से बात करके मुश्किल फैसला लिया है, वह जानता है कि शब्द हमारे दिमाग को सुपरचार्ज कर देते हैं! Unit 4 भाषा को किसी खाली जेल या टेलीफोन के तार के बजाय एक सक्रिय ’cognitive augmentation’ के रूप में देखता है। Andy Clark शब्दों की तुलना बैसाखी, नक्शे और रफ-कॉपी से करते हैं — ऐसा ’external scaffolding’ जो सीमित जैविक दिमागों को बड़ी समस्याएं हल करने देता है। Ruth Garrett Millikan यह दिखाकर course को पूरा करती हैं कि भाषा और सोच पुराने साझेदारों की तरह साथ-साथ विकसित हुए।',
       readingGuides: [
         {
           citation: 'Millikan, R. G. (2001) — The Language-Thought Partnership',
@@ -553,6 +627,10 @@ const suite: CourseStudySuite = {
             'Philosophers love arguing over which came first—chicken or egg, thought or language? Millikan asks us to zoom out and see them as a biological partnership. Just as our eyes take in light directly from a tree, our ears take in spoken words as a kind of "public perception" of the world—letting us store, track, and verify facts together across whole communities.',
           deepInsight:
             'From a teleosemantic (biosemantic) perspective, Millikan reframes language as a natural biological mechanism for direct perception of distant realities via other minds, rather than mere translation of private Mentalese. By analyzing how "pushmi-pullyu" representations and public linguistic signs co-evolved with conceptual tracking, she dissolves stark dichotomies between linguistic relativism and purely private thought.',
+          simpleTakeawayHi:
+            'दार्शनिकों को यह बहस करना बहुत पसंद है कि पहले क्या आया — मुर्गी या अंडा, सोच या भाषा? Millikan हमें ज़ूम आउट करके दोनों को एक जैविक साझेदारी (biological partnership) के रूप में देखने को कहती हैं। जैसे हमारी आंखें किसी पेड़ से सीधी रोशनी ग्रहण करती हैं, वैसे ही हमारे कान बोले गए शब्दों को दुनिया के ’public perception’ की तरह ग्रहण करते हैं — जिससे हम पूरे समाज में मिलकर तथ्यों को सहेज, परख और संभाल सकते हैं।',
+          deepInsightHi:
+            'Teleosemantic (biosemantic) नज़रिए से Millikan भाषा को निजी Mentalese के कोरे अनुवाद के बजाय दूसरे मस्तिष्कों के माध्यम से दूर की वास्तविकताओं के प्रत्यक्ष बोध की एक प्राकृतिक जैविक प्रक्रिया बताती हैं। यह विश्लेषण करते हुए कि कैसे ’pushmi-pullyu’ निरूपण और सार्वजनिक भाषाई चिह्न वैचारिक ट्रैकिंग के साथ सह-विकसित हुए, वे भाषाई सापेक्षवाद और विशुद्ध निजी चिंतन के बीच के तीखे द्वंद्व को भंग कर देती हैं।',
         },
         {
           citation: 'Clark, A. (1998) — Magic Words: How Language Augments Human Computation',
@@ -560,6 +638,10 @@ const suite: CourseStudySuite = {
             'Why can’t you multiply 478 × 639 purely in your head, yet you nail it easily on paper? Clark shows words work like that scratchpad! In his "supra-communicative" view, language doesn’t just pass messages to friends; words act as mental handles—helping us freeze fuzzy thoughts, focus attention, check our own reasoning, and build complex ideas our bare biological brain couldn’t hold alone.',
           deepInsight:
             'Championing the "supra-communicative" thesis, Clark details six computational roles of public language—including memory augmentation, environmental simplification, path-regularization, and "second-order cognitive dynamics" (making our own thoughts stable objects of reflection and self-criticism). Words become external cognitive scaffolding within an extended mind, upgrading neural networks into hybrid bio-technological thinkers.',
+          simpleTakeawayHi:
+            'आप सिर्फ दिमाग में 478 × 639 का गुणा क्यों नहीं कर पाते, जबकि कागज़ पर आसानी से कर लेते हैं? Clark दिखाते हैं कि शब्द बिल्कुल उसी रफ-कागज़ की तरह काम करते हैं! उनके ’supra-communicative’ विचार में, भाषा सिर्फ दोस्तों तक संदेश नहीं पहुंचाती; शब्द मानसिक हैंडल की तरह काम करते हैं — जो धुंधले विचारों को स्थिर करने, ध्यान केंद्रित करने, अपने तर्क जांचने और ऐसे जटिल विचार रचने में मदद करते हैं जिन्हें अकेला जैविक दिमाग नहीं संभाल सकता।',
+          deepInsightHi:
+            '’Supra-communicative’ सिद्धांत का समर्थन करते हुए Clark सार्वजनिक भाषा की छह संगणकीय भूमिकाओं का विवरण देते हैं — जिनमें स्मृति-संवर्धन, पर्यावरणीय सरलीकरण, पथ-नियमन और ’second-order cognitive dynamics’ (अपने ही विचारों को चिंतन और आत्म-आलोचना की स्थिर वस्तु बनाना) शामिल हैं। शब्द एक extended mind के भीतर बाहरी संज्ञानात्मक मचान बन जाते हैं, जो तंत्रिका नेटवर्क को संकर जैव-तकनीकी विचारकों में बदल देते हैं।',
         },
       ],
       concepts: [
@@ -567,6 +649,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Andy Clark (1998): “Magic Words” — External Cognitive Scaffolding & Supra-Communicative View',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Andy Clark (1998) एक शानदार तीसरा रास्ता निकालते हैं — न तो भाषा को सिर्फ संदेश भेजने वाला तार मानते हैं और न ही यह कहते हैं कि सारी सोच शब्दों में ही होती है। उदाहरण के लिए, हम सिर्फ दिमाग में `7,483 × 926` गुणा नहीं कर सकते, पर कागज़-पेन मिलते ही तेज़ी से कर लेते हैं! Clark के **Supra-Communicative View** में शब्द हमारे जैविक दिमाग (connectionist pattern-matcher) के लिए **external cognitive scaffolding** यानी बाहरी सहारे का काम करते हैं।',
+          simpleDeepHi:
+            'Clark बताते हैं कि हमारा जैविक दिमाग चेहरे पहचानने या गेंद लपकने में तो उस्ताद है, पर लंबी क्रमिक गणना में कमजोर। सार्वजनिक शब्द और लेखन अमूर्त तर्क को ऐसी स्थिर भौतिक चीज़ों में बदल देते हैं जिन्हें हमारी आंख और दिमाग बार-बार पढ़कर, जोड़कर और जांचकर जटिल काम पूरा कर सकते हैं।',
           layer1_whatIsIt:
             'In **“Magic Words: How Language Augments Human Computation”** (`1998`), philosopher of cognitive science **Andy Clark** charts a brilliant third way between **pure communicative views** (`language merely ships ready-made inner thoughts between skulls`) and **strong constitution views** (`all human thought happens in inner sentences`). Treating human brains as **pattern-completing neural networks (`connectionism`)** rather than rigid logic machines, Clark proposes the **Supra-Communicative View**: public spoken and written words operate as **external *cognitive scaffolding*—physical computational tools that extend and transform what biological brains can solve**!',
           layer2_whyItMattersAndAnalogy:
@@ -584,6 +670,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Clark (1998): Six Computational Roles of Words & Second-Order Cognitive Dynamics',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'आखिर ये ’magic words’ हमारे दिमाग को कैसे अपग्रेड करते हैं? Clark (1998) इसके छह तरीके गिनाते हैं — जिनमें एक कमाल का प्रयोग **Thompson, Oden & Boysen (1997)** के चिंपांज़ियों का है: बिना टोकन वाली ट्रेनिंग के चिंपांज़ी यह तो पहचान लेते हैं कि AA और BB समान जोड़ियां हैं, पर उच्च स्तर की तुलना (’क्या [AA, BB] जोड़ी [CD, EF] जैसी है?’) तभी कर पाए जब उन्हें समान/असमान के भौतिक टोकन (लेबल) मिले!',
+          simpleDeepHi:
+            'Clark की **छह भूमिकाएं** हैं: Memory Augmentation, Environmental Simplification, Coordination, Attentional Steering (मंत्र की तरह खुद को टोकना), Relational Labeling (चिंपांज़ी प्रयोग की तरह अमूर्त संबंधों को ठोस नाम देना), और सबसे ऊंची **Second-Order Cognitive Dynamics** — यानी भाषा के ज़रिए अपने खुद के विचारों को जांचने और सुधारने लायक वस्तु बना देना।',
           layer1_whatIsIt:
             'How *specifically* do “magic words” upgrade biological computation? **Andy Clark (`1998`)** catalogs **six concrete computational mechanisms** (`building from memory offloading up to self-directed critique`), culminating in his crown jewel: **Second-Order Cognitive Dynamics**—using public language to turn our **own fleeting thoughts into stable, inspectable objects** so we can audit, debug, and systematically critique our own thinking!',
           layer2_whyItMattersAndAnalogy:
@@ -601,6 +691,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Ruth Garrett Millikan (2001): “The Language-Thought Partnership” — Biosemantics & Public Perception',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Ruth Garrett Millikan (2001) ’भीतरी सोच बनाम बाहरी भाषा’ की पुरानी दीवार को **biosemantics / teleosemantics** से गिरा देती हैं। सोचिए जब एक भरोसेमंद दोस्त आपसे कहे ’बाहर मूसलाधार बारिश हो रही है’, तो क्या आप पहले आवाज़ सुनकर जटिल मानसिक जासूसी से अंदाज़ा लगाते हैं कि उसके मन में क्या होगा? Millikan कहती हैं नहीं — सुनना लगभग देखने जैसा **direct social perception** है, जहाँ शब्द और विचार विकासवादी साझेदार हैं!',
+          simpleDeepHi:
+            'Millikan के मुताबिक भीतरी न्यूरॉन अवस्थाएं और बाहरी वाक्य दोनों ही जैविक **proper functions** (producer–consumer तालमेल) से अर्थ पाने वाले निरूपण हैं। भाषा और अवधारणाएं साथ-साथ विकसित होकर हमें अलग-अलग हालात में चीज़ों की सही पहचान (**substance-concept tracking**) बनाए रखने में मदद करती हैं।',
           layer1_whatIsIt:
             'In **“The language-thought partnership: a bird’s eye view”** (`2001`), naturalist philosopher **Ruth Garrett Millikan** dissolves traditional oppositions between language and thought (`internal Mentalese vs. external words`) via **teleosemantics / biosemantics**. Taking an evolutionary “bird’s eye view,” Millikan argues that **public natural language and inner conceptual thought form a co-evolved cooperative *partnership***: spoken/written language functions as an **evolved external biological representational system**, and comprehending someone’s true sentence is **directly analogous to *perceiving* the world through a social sensory organ**!',
           layer2_whyItMattersAndAnalogy:

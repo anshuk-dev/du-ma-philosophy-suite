@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Almost every major school of Indian philosophy asks the same urgent human question: why do we feel trapped in worry, craving, and dissatisfaction (bondage, or bandha), and is genuine lasting freedom (liberation, or mokṣa) really possible? This course compares India’s primary texts side by side to see how rival schools diagnose the problem and prescribe radically different cures. We start with Cārvāka materialists who laugh off afterlife liberation altogether, and Jainism’s disciplined path of purifying the soul from karmic dust. Next, we study Sāṃkhya-Yoga’s separation of pure awareness from restless matter, Nyāya-Vaiśeṣika’s logic-driven freedom from pain, Mīmāṃsā’s path of sacred duty, and finally Advaita and Viśiṣṭādvaita Vedānta’s debate over pure non-dual knowledge versus loving devotion.',
+    simpleOverviewHi:
+      'भारतीय दर्शन के लगभग हर बड़े school ने एक ही ज़रूरी मानवीय सवाल पूछा है: हम चिंता, लालच और असंतोष (bandha) में जकड़े हुए क्यों महसूस करते हैं, और क्या सच में हमेशा की आज़ादी (liberation, या mokṣa) मिल सकती है? यह course भारत के मूल ग्रंथों को आमने-सामने रखकर देखता है कि अलग-अलग schools इस रोग का क्या कारण और क्या इलाज बताते हैं। पहले हम Cārvāka materialists को पढ़ते हैं जो परलोक की मुक्ति को सिरे से खारिज करते हैं और जैन दर्शन के कर्म-शुद्धि के अनुशासन को समझते हैं; फिर Sāṃkhya-Yoga में शुद्ध चेतना (Puruṣa) को बदलती प्रकृति (Prakṛti) से अलग होते देखते हैं; इसके बाद Nyāya-Vaiśeṣika का तर्क-आधारित दुख-अंत और Mīmāṃsā का कर्म-पथ पढ़ते हैं, और अंत में Śaṅkara के Advaita व Rāmānuja के Viśiṣṭādvaita के बीच ज्ञान बनाम भक्ति की प्रसिद्ध बहस समझते हैं।',
     whatIsIt:
       '**Indian Theories of Liberation (`DU DSE 21`, 4 Credits, New in NEP 2025–26)** is a primary-text comparative inquiry into the twin architectural pillars of classical Indian soteriology: **bondage (`bandha`)** and **liberation (`mokṣa` / `mukti` / `kaivalya` / `apavarga` / `niḥśreyasa`)**. Rather than treating salvation as an unexamined religious faith, classical Indian schools construct rigorous diagnoses linking *what ultimately exists* (metaphysics), *how error arises* (epistemology), *why desire binds* (psychology/karma), and *what contemplative, ethical, or ritual discipline dissolves suffering* (soteriological praxis). Beginning from **Cārvāka’s** materialist rejection of disembodied survival and **Jainism’s** physical-karmic account of omniscience (`Kevala Jñāna`), the course ascends through **Sāṃkhya-Yoga** isolation (`Kaivalya`), **Nyāya-Vaiśeṣika** cessation of pain (`Apavarga`), **Pūrva-Mīmāṃsā’s** ritualized duty (`niṣkāma nitya-karma`), and the monumental Vedāntic clash between **Śaṅkara’s Advaita** (`jñāna-mātra`) and **Rāmānuja’s Viśiṣṭādvaita** (`bhakti-yoga`).',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Frames the universal problem of bondage (*bandha*) and liberation (*mokṣa*) in classical Indian philosophy before pitting two starkly opposed heterodox (*nāstika*) visions against each other: **Cārvāka/Lokāyata materialism** in Mādhava Vidyāraṇya’s *Sarva-Darśana-Saṃgraha* (Ch. 1, pp. 1–8), which reduces consciousness to bodily elements and mocks post-mortem release, and **Jaina soteriology**, which charts the material influx (*āsrava*) and bondage (*bandha*) of karma, the discipline of stoppage (*saṃvara*) and shedding (*nirjarā*) in Umāsvāti’s *Tattvārtha Sūtra* (1.4–1.6, 9.1–9.12), and the inward distinction between conventional (*vyavahāra*) and real (*niścaya*) standpoints leading to *Kevala Jñāna* in Kundakunda’s *Samayasāra* (Chs. 3–4).',
       simpleIntro:
         'If someone promises you ultimate freedom after death, should you trust them—or ask for proof right here in this life? This unit sets up the whole Indian debate on liberation with a bold contrast. First, the Cārvāka materialists challenge every spiritual school at the root: there is no soul surviving death, so real freedom means enjoying and living well today. Then we turn to Jainism, which takes spiritual bondage literally and scientifically—explaining how selfish passions draw subtle karmic particles onto the soul (jīva), and how disciplined restraint and non-violence (saṃvara and nirjarā) set the soul completely free.',
+      simpleIntroHi:
+        'अगर कोई आपसे मरने के बाद पूरी आज़ादी का वादा करे, तो क्या आपको उस पर भरोसा कर लेना चाहिए—या इसी जीवन में सबूत मांगना चाहिए? यह unit मुक्ति (liberation) की पूरी भारतीय बहस की तेज़ शुरुआत करती है। पहले Cārvāka materialists हर आध्यात्मिक परंपरा की जड़ पर सवाल उठाते हैं कि शरीर के बाद कोई आत्मा नहीं बचती, इसलिए आज अच्छा और समझदार जीवन जीना ही असली मुक्ति है; वहीं Jainism (Umāsvāti और Kundakunda) बंधन को सूक्ष्म कर्म-कणों (karma-pudgala) से जोड़कर दिखाता है कि संयम और शुद्ध आत्म-ज्ञान से आत्मा कैसे पूरी तरह मुक्त होती है।',
       readingGuides: [
         {
           citation: 'Mādhava Vidyāraṇya (1882) — Sarva-Darśana-Saṃgraha (Ch. 1: Lokāyata Darśana)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'While other schools chase freedom beyond death, Cārvāka asks: why give up guaranteed joy today for an invisible promise tomorrow? Summarized here by a medieval critic, Lokāyata argues consciousness disappears when the body dissolves—so pleasure balanced with good sense is the only real liberation.',
           deepInsight:
             'Mādhava’s doxographical chapter preserves Cārvāka’s radical empiricism (pratyakṣa-only epistemology) and deha-vāda materialism, subverting Vedic ritualism, karma-rebirth causality, and transcendent soteriology.',
+          simpleTakeawayHi:
+            'जब दूसरे schools मरने के बाद मुक्ति के पीछे भागते हैं, तब Cārvāka पूछता है कि कल के अनदेखे वादे के लिए आज का पक्का सुख कोई क्यों छोड़े? एक मध्ययुगीन आलोचक द्वारा संकलित इस अध्याय में Lokāyata तर्क देता है कि शरीर के नष्ट होते ही चेतना खत्म हो जाती है—इसलिए समझदारी से संतुलित सुख जीना ही असली मुक्ति है।',
+          deepInsightHi:
+            'Mādhava Vidyāraṇya का यह doxographical अध्याय Cārvāka के कट्टर अनुभववाद (pratyakṣa-मात्र प्रमाण) और deha-vāda भौतिकवाद को सुरक्षित रखता है, जो वैदिक कर्मकांड, कर्म-पुनर्जन्म और पारलौकिक मोक्ष को चुनौती देता है।',
         },
         {
           citation: 'Umāsvāti (1994) — Tattvārtha Sūtra (1.4–1.6 & 9.1–9.12)',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Why does Jainism emphasize non-violence and self-control so intensely? Umāsvāti explains that actions driven by anger or greed act like sticky dust clinging to a bright soul. By stopping new karmic inflow (saṃvara) and burning off old karma through patience and discipline (nirjarā), the soul recovers its natural clarity.',
           deepInsight:
             'Umāsvāti codifies the seven (or nine) tattvas of Jaina metaphysics, systematizing āsrava (karmic influx), bandha, saṃvara (stoppage via gupti/samiti), and nirjarā (shedding via tapas) as the causal mechanics of mokṣa.',
+          simpleTakeawayHi:
+            'Jainism अहिंसा और आत्म-संयम पर इतना गहरा ज़ोर क्यों देता है? Umāsvāti समझाते हैं कि गुस्से, लालच या मोह से किए गए काम चिपचिपी धूल की तरह चमकती आत्मा से चिपक जाते हैं। नए कर्मों का आना रोककर (saṃvara) और तप व धैर्य से पुराने कर्म झाड़कर (nirjarā) आत्मा अपनी स्वाभाविक स्पष्टता पा लेती है।',
+          deepInsightHi:
+            'Umāsvāti जैन तत्वमीमांसा के सात (या नौ) tattvas को सूत्रबद्ध करते हैं—जिसमें āsrava (कर्म का प्रवाह), bandha, saṃvara (gupti/samiti के ज़रिए रोक) और nirjarā (तप से क्षय) mokṣa के कारणात्मक तंत्र के रूप में व्यवस्थित हैं।',
         },
         {
           citation: 'Kundakunda — Samayasāra (Chs. 3–4: Path to Self-Purification)',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'In these pivotal chapters, Jain philosopher Kundakunda draws a sharp line between everyday labels and deep truth. From an everyday angle we follow vows and rituals, yet at the deepest level the pure soul was never truly stained by karma—recognizing your own untouched awareness brings instant inner freedom.',
           deepInsight:
             'Kundakunda deploys the two-standpoint doctrine (vyavahāra naya vs. niścaya naya) to distinguish instrumental ethical observance from transcendental self-realization (śuddha-jīva) culminating in kevala-jñāna.',
+          simpleTakeawayHi:
+            'इन महत्वपूर्ण अध्यायों में जैन दार्शनिक Kundakunda रोज़मर्रा के नज़रिए और गहरे सत्य के बीच साफ रेखा खींचते हैं। व्यावहारिक स्तर पर हम व्रत और नियम निभाते हैं, लेकिन सबसे गहरे स्तर पर शुद्ध आत्मा कभी कर्म से दाग़दार हुई ही नहीं थी—अपनी इस अछूती चेतना को पहचानना ही भीतरी मुक्ति लाता है।',
+          deepInsightHi:
+            'Kundakunda दो दृष्टियों के सिद्धांत (vyavahāra naya बनाम niścaya naya) का उपयोग करके साधनात्मक नैतिक आचरण और kevala-jñāna तक ले जाने वाले शुद्ध आत्म-बोध (śuddha-jīva) में फर्क करते हैं।',
         },
         {
           citation: 'Kundakunda (1994, trans. Chakravarti) — Samayasāra (pp. 121–210)',
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
             'Continuing through Chakravarti’s classic translation, Kundakunda unpacks how clinging to mine—my body, my wealth, even my good deeds—keeps us restless. Letting go of inner possessiveness leaves pure, luminous knowing intact, free from fear and craving.',
           deepInsight:
             'Chakravarti’s translation and commentary illuminate Kundakunda’s subtle ontological psychology of karma-free autonomy, clarifying how bhāva-karma (psychic passions) rather than external matter alone drives bondage.',
+          simpleTakeawayHi:
+            'Chakravarti के इस शास्त्रीय अनुवाद के ज़रिए Kundakunda बताते हैं कि ’मेरा’ मानने की आदत—मेरा शरीर, मेरा धन, यहाँ तक कि मेरे पुण्य कर्म—हमें बेचैन रखती है। भीतरी ममत्व को छोड़ देने से शुद्ध, प्रकाशमान ज्ञान अपने मूल रूप में डर और तृष्णा से मुक्त होकर ठहर जाता है।',
+          deepInsightHi:
+            'Chakravarti का अनुवाद और भाष्य Kundakunda के कर्म-मुक्त स्वायत्तता के सूक्ष्म मनोविज्ञान को स्पष्ट करता है, कि बाहरी भौतिक कणों से ज़्यादा भीतर के मानसिक राग-द्वेष (bhāva-karma) ही बंधन का असली इंजन हैं।',
         },
       ],
       concepts: [
@@ -97,6 +117,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'The Indian Soteriological Problematic & Cārvāka’s Materialist Subversion',
           tier: 'Basic',
+          simpleBasicsHi:
+            'लगभग सभी भारतीय दर्शन duḥkha और saṃsāra से मुक्ति (mokṣa) को लक्ष्य मानते हैं, लेकिन Cārvāka (Lokāyata) इस पूरी सहमति को जड़ से चुनौती देता है। वह पूछता है कि क्या किसी ने कभी शरीर से निकलकर अकेली आत्मा को चलते देखा है? जैसे कुछ अनाज मिलाने से शराब में नशा (madya-śakti) अपने आप पैदा होता है, वैसे ही चार भौतिक तत्वों से चेतना बनती है।',
+          simpleDeepHi:
+            'Mādhava के ’Sarva-Darśana-Saṃgraha’ के मुताबिक Cārvāka चार कदमों में रूढ़िवादी मोक्ष को नकारता है: सिर्फ प्रत्यक्ष (pratyakṣa) ही प्रमाण है, आकाश को छोड़कर चार ही भूत हैं, शरीर से अलग कोई आत्मा नहीं (deha-ātmavāda), और मृत्यु (’dehacchedo mokṣaḥ’) ही अंतिम विराम है—इसलिए वैदिक adṛṣṭa के भरोसे वर्तमान सुख नहीं त्यागा जाना चाहिए।',
           layer1_whatIsIt:
             'Across almost all Indian schools (*āstika* and *nāstika* alike), philosophy arises as a response to existential suffering (*duḥkha*) and cyclic bondage (*bandha* / *saṃsāra*), seeking permanent release (*mokṣa*). **Cārvāka (Lokāyata)**, documented in Chapter 1 of Mādhava Vidyāraṇya’s *Sarva-Darśana-Saṃgraha*, disrupts this consensus at its root: rejecting any non-bodily soul (*ātman*), rebirth, *karma*, or transcendent afterlife, it asserts **deha-ātmavāda** (the living physical body endowed with consciousness *is* the self) and treats **mokṣa** either as sheer **bodily dissolution at death (*dehacchedo mokṣaḥ*)** or as intelligent enjoyment of embodied life (*kāma* and *artha*).',
           layer2_whyItMattersAndAnalogy:
@@ -114,6 +138,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Jaina Metaphysics of Bondage & Liberation: Tattvas, Saṃvara, and Nirjarā (TS 1.4–1.6, 9.1–9.12)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Umāsvāti के ’Tattvārtha Sūtra’ में बंधन कोई भ्रम नहीं, बल्कि सूक्ष्म भौतिक कर्म-कणों (karma-pudgala) का चेतन आत्मा (jīva) से असली जुड़ाव है। इसे एक छेद वाली लकड़ी की नाव की तरह समझिए जो गंदे पानी में तैर रही है: नाव को सूखा रखने के लिए पहले छेद बंद करने होंगे (saṃvara) और फिर अंदर जमा पानी बाहर निकालना होगा (nirjarā)।',
+          simpleDeepHi:
+            'सात tattvas (jīva, ajīva, āsrava, bandha, saṃvara, nirjarā, mokṣa) के ढाँचे में नया कर्म-प्रवाह रोकने के लिए छह साधन (gupti, samiti, daśa-dharma, anuprekṣā, parīṣaha-jaya, cāritra) और पुराने कर्म जलाने के लिए बाहरी-भीतरी तप (tapas) बताए गए हैं, जिससे आत्मा संपूर्ण रूप से मुक्त होती है।',
           layer1_whatIsIt:
             'In Umāsvāti’s foundational *Tattvārtha Sūtra* (*TS* 1.4–1.6 & 9.1–9.12), bondage (*bandha*) is neither an illusion (*māyā*) nor mere ignorance, but a literal **admixture of subtle material particles (*karma-pudgala*) with the conscious soul (*jīva*)**. Out of the seven fundamental truths (*tattvas*: *jīva, ajīva, āsrava, bandha, saṃvara, nirjarā, mokṣa*), liberation occurs when the aspirant arrests new karmic inflow (**saṃvara**) through disciplined ethical-mental restraint and burns away past accumulated karma (**nirjarā**) through austerity (*tapas*), realizing the *Ratnatraya* (Right Faith, Right Knowledge, Right Conduct).',
           layer2_whyItMattersAndAnalogy:
@@ -131,6 +159,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Kundakunda’s Two Standpoints (Niścaya vs. Vyavahāra Naya) & Kevala Jñāna (Samayasāra Chs. 3–4)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'जहाँ Umāsvāti बाहरी व्रतों और तप का रास्ता बताते हैं, वहीं Ācārya Kundakunda (’Samayasāra’) भीतर की ओर गहरा मोड़ लाते हैं। मान लीजिए एक कैदी के लोहे की जंजीर (pāpa) उतारकर उसे 24-कैरेट सोने की जंजीर (puṇya) पहना दी जाए—तो क्या वह आज़ाद हो गया? बिल्कुल नहीं, दोनों ही जंजीरें उसे जेल में रखती हैं!',
+          simpleDeepHi:
+            'Kundakunda vyavahāra naya (व्यावहारिक दृष्टि, जहाँ जीव कर्ता और पुण्य-पाप से बँधा दिखता है) और niścaya naya (परमार्थ दृष्टि, जहाँ अमूर्त आत्मा केवल ज्ञान-स्वरूप है) का फर्क करते हैं। शुद्ध उपयोग (śuddha-upayoga) से चारों ghātiyā कर्म नष्ट होने पर Kevala Jñāna और फिर aghātiyā कर्म खत्म होने पर Siddha अवस्था मिलती है।',
           layer1_whatIsIt:
             'While Umāsvāti maps the institutional ladder of vows and austerities, Digambara philosopher **Ācārya Kundakunda** (*Samayasāra*, Chs. 3–4, trans. Chakravarti 1994, pp. 121–210) introduces a radical inward turn through **naya-vāda** (perspectivism). Under the conventional standpoint (**vyavahāra naya**), the empirical soul appears to act, incur auspicious (*puṇya*) or inauspicious (*pāpa*) karma, and practice external rituals. Under the ultimate/real standpoint (**niścaya naya**), the pure **ātman** is sheer knowing-seeing consciousness (*jñāna-darśana-svarūpa*), untouched by material *pudgala*—meaning **even merit (*puṇya*) is a golden chain** that must be transcended via pure self-absorption (*śuddha-upayoga*) to attain **Kevala Jñāna** (omniscience) and *mokṣa*.',
           layer2_whyItMattersAndAnalogy:
@@ -239,6 +271,8 @@ const suite: CourseStudySuite = {
         'Examines classical Indian dualism (*dvaita*) in **Īśvarakṛṣṇa’s *Sāṃkhya Kārikā*** (Kārikās 1–10 and 64–70, trans. Johnston & Jha 1937) and **Patañjali’s *Yoga Sūtras*** (*Vibhūti Pāda* 3.50–3.55 and *Kaivalya Pāda* 4.1–4.34, trans. Satchidananda 1978; Bryant 2009). Both texts define liberation as **Kaivalya**—absolute ontological isolation of pure, witnessing consciousness (**Puruṣa**) from unconscious, three-guṇa-constituted nature (**Prakṛti**)—showing how *Sāṃkhya* achieves release through radical discriminative insight (*viveka-khyāti*, *“nāsmi na me nāham”*) while *Yoga* maps the meditative discipline culminating in *dharmamegha-samādhi*, *kleśa-karma-nivṛtti*, and *guṇānāṃ pratiprasava*.',
       simpleIntro:
         'Have you ever noticed how your thoughts, moods, and body race around nonstop while a quiet witness inside you simply watches it all happen? Sāṃkhya and Yoga build their entire path to freedom around that exact experience. According to both schools, suffering happens because we mistake our pure silent awareness (Puruṣa) for our changing mind and body (Prakṛti). Through crystal-clear insight (viveka) in Sāṃkhya, and eight-limbed mental steadiness in Patañjali’s Yoga, awareness disentangles itself from turmoil—reaching kaivalya, calm unshakeable independence.',
+      simpleIntroHi:
+        'क्या आपने कभी गौर किया है कि जब आपके विचार, मूड और शरीर लगातार भागते रहते हैं, तब आपके भीतर एक शांत साक्षी बस चुपचाप यह सब देख रहा होता है? Sāṃkhya और Yoga मुक्ति का पूरा रास्ता इसी अनुभव पर खड़ा करते हैं। दोनों मानते हैं कि दुख इसलिए है क्योंकि हम अपनी शांत शुद्ध चेतना (Puruṣa) को गलती से अपने बदलते मन और शरीर (Prakṛti) का हिस्सा समझ बैठते हैं। Sāṃkhya में स्पष्ट भेद-ज्ञान (viveka) से और Patañjali के Yoga में गहरे ध्यान से चेतना इस उलझाव से अलग होकर शांत, अडिग स्वतंत्रता—यानी kaivalya—पा लेती है।',
       readingGuides: [
         {
           citation: 'Īśvarakṛṣṇa (1937) — Sāṃkhya Kārikā (Kārikās 1–10 & 64–70)',
@@ -246,6 +280,10 @@ const suite: CourseStudySuite = {
             'Everyone tries quick fixes for pain—medicine, wealth, distractions—yet sorrow keeps returning. Īśvarakṛṣṇa explains that lasting freedom comes from seeing clearly that your true witnessing self (Puruṣa) is distinct from restless nature and mind (Prakṛti). Like an audience member realizing she is not the movie character, suffering loses its grip.',
           deepInsight:
             'Īśvarakṛṣṇa moves from the three types of duḥkha and satkāryavāda causality (1–10) to viveka-khyāti and cakrabhramivat jīvanmukti (64–70): just as a potter’s wheel spins briefly after turning stops, embodied life continues until prārabdha karma exhausts into final kaivalya.',
+          simpleTakeawayHi:
+            'हर कोई दुख दूर करने के लिए दवा, पैसा या मनोरंजन जैसे अस्थायी उपाय आज़माता है, पर दुख फिर लौट आता है। Īśvarakṛṣṇa समझाते हैं कि स्थायी मुक्ति तब मिलती है जब आप साफ देख लें कि आपका असली साक्षी रूप (Puruṣa) बेचैन प्रकृति और मन (Prakṛti) से बिल्कुल अलग है—जैसे फिल्म देखते हुए दर्शक को याद आ जाए कि पर्दे पर घट रही घटना उसकी अपनी नहीं है।',
+          deepInsightHi:
+            'Īśvarakṛṣṇa तीन प्रकार के duḥkha और satkāryavāda कार्य-कारण सिद्धांत (Kārikās 1–10) से आगे बढ़कर viveka-khyāti और cakrabhramivat jīvanmukti (64–70) तक पहुँचते हैं—जहाँ कुम्हार के चाक की तरह पुराने कर्म पूरे होने तक शरीर चलता है और अंततः kaivalya प्राप्त होता है।',
         },
         {
           citation: 'Patañjali (1978) — Yoga Sūtras (3.50–3.55 & 4.1–4.34)',
@@ -253,6 +291,10 @@ const suite: CourseStudySuite = {
             'Knowing philosophically that you are not your anxious thoughts is one thing; actually training the mind to stay steady is another. Patañjali maps the final summit of yoga—where even fascination with superhuman powers fades, clouds of wisdom dissolve leftover habits, and awareness rests peacefully in its own nature (kaivalya).',
           deepInsight:
             'Vibhūti and Kaivalya Pādas detail vivekaja-jñāna, dharmamegha-samādhi, and pratiprasava (involution of the guṇas back into Prakṛti), resolving mind-body entanglement through disciplined cessation of vṛtti-identification.',
+          simpleTakeawayHi:
+            'किताब से यह समझ लेना कि ’मैं अपने घबराए हुए विचारों से अलग हूँ’ एक बात है, लेकिन सच में मन को स्थिर करना दूसरी बात। Patañjali योग के अंतिम शिखर का नक्शा देते हैं—जहाँ चमत्कारिक सिद्धियों का आकर्षण भी छूट जाता है, ज्ञान के बादल (dharmamegha-samādhi) बचे संस्कारों को धो देते हैं, और चेतना अपने स्वरूप में शांत होकर kaivalya पाती है।',
+          deepInsightHi:
+            'Vibhūti और Kaivalya Pāda (3.50–3.55 और 4.1–4.34) में Patañjali vivekaja-jñāna, dharmamegha-samādhi और तीनों गुणों के अपनी जड़ Prakṛti में वापस लौटने (pratiprasava) की सूक्ष्म मनोवैज्ञानिक प्रक्रिया समझाते हैं।',
         },
       ],
       concepts: [
@@ -260,6 +302,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Trividha Duḥkha, Satkāryavāda, and Puruṣa–Prakṛti Dualism (Sāṃkhya Kārikā 1–10)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Sāṃkhya Kārikā की शुरुआत तीन तरह के दुखों (duḥkha-traya) से होती है और यह कहकर होती है कि दवा हो या वैदिक यज्ञ, वे दुख को हमेशा के लिए नहीं मिटा सकते। फिर इसमें कारण-कार्य का सिद्धांत Satkāryavāda (SK 9) क्यों आता है? जैसे दूध को मथकर ही मक्खन निकलता है—पानी या रेत से नहीं—क्योंकि मक्खन दूध में पहले से छिपा था, वैसे ही मुक्ति भी हमारी प्रकृति और चेतना के सही भेद को समझने से निकलती है।',
+          simpleDeepHi:
+            'Īśvarakṛṣṇa 25 tattvas (Vyakta, Avyakta और ज्ञानी Puruṣa) का ढाँचा रखते हैं: ādhyātmika (शारीरिक-मानसिक), ādhibhautika (अन्य प्राणियों से) और ādhidaivika (दैवीय/प्राकृतिक) दुखों का असली इलाज वैदिक हिंसा नहीं बल्कि Satkāryavāda के पांच प्रमाणों पर टिका तत्व-ज्ञान है।',
           layer1_whatIsIt:
             '*Sāṃkhya Kārikā* 1–10 lays the metaphysical groundwork of liberation (*Kaivalya*). Driven by the assault of threefold suffering (**duḥkha-traya**), *Sāṃkhya* rejects temporary worldly remedies and Vedic rituals—which remain impure (*aviśuddhi*), perishable (*kṣaya*), and unequal (*atiśaya*)—proposing instead liberating discrimination among the **manifest world (`vyakta`), unmanifest Primal Nature (`avyakta / Mūlaprakṛti`), and the pure Knower (`jña / Puruṣa`)**, grounded in **Satkāryavāda** (the effect pre-exists subtly in its material cause).',
           layer2_whyItMattersAndAnalogy:
@@ -277,6 +323,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Viveka-Khyāti, Cakrabhramivat Jīvanmukti, and Kaivalya (Sāṃkhya Kārikā 64–70)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Sāṃkhya में मुक्ति (Kaivalya) कोई भौतिक बदलाव नहीं, बल्कि ज्ञान का जागना है: ’मैं यह नहीं हूँ (nāsmi), मेरा कुछ नहीं है (na me), कोई अहंकार-मैं नहीं (nāham)’। लेकिन अगर Puruṣa हमेशा से शुद्ध है तो ज्ञान होने के तुरंत बाद शरीर गिर क्यों नहीं जाता? इसे नर्तकी के मंच से हटने और कुम्हार के घूमते चाक (cakrabhramivat) के उदाहरण से समझाया जाता है।',
+          simpleDeepHi:
+            'जैसे बिजली बंद होने पर भी पंखा या कुम्हार का चाक पुराने वेग से थोड़ी देर घूमता रहता है, वैसे ही prārabdha कर्म के खत्म होने तक ज्ञानी jīvanmukta बना रहता है। उसके बाद Prakṛti अपने साक्षी (prekṣaka) Puruṣa के लिए नाचना बंद कर देती है और हमेशा के लिए एकांतिक-आत्यंतिक Kaivalya मिलता है।',
           layer1_whatIsIt:
             'In *Sāṃkhya Kārikā* 64–70, liberation (**Kaivalya**) is revealed as an epistemological awakening rather than a physical transformation of the soul. Through contemplative practice of the 25 *tattvas*, pure, unerring, absolute discriminative knowledge arises: **“I am not (`nāsmi`), nothing is mine (`na me`), there is no ego-I (`nāham`)”** (*SK* 64). Realizing this distinction, *Puruṣa* abides undisturbed as a pure spectator (*prekṣaka*), *Prakṛti* retires like a dancer whose performance has been seen (*SK* 65–66), the body continues briefly through karmic momentum like a spinning **potter’s wheel (`cakrabhramivat`, *SK* 67)**, and at death *Puruṣa* attains certain and final **Kaivalya** (*SK* 68).',
           layer2_whyItMattersAndAnalogy:
@@ -294,6 +344,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Patañjali’s Path to Kaivalya: Vivekaja-Jñāna, Dharmamegha-Samādhi & Pratiprasava (YS 3.50–3.55, 4.1–4.34)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'क्या आपने कभी गौर किया है कि बुद्धि से यह जानने के बाद भी कि ’मुझे गुस्सा नहीं करना चाहिए’, तनाव आते ही पुरानी आदतें (vāsanās/saṃskāras) हावी हो जाती हैं? Sāṃkhya जहाँ मुक्ति का नक्शा बनाता है, वहीं Patañjali के Yoga Sūtras उन गहरे दबे संस्कारों को जड़ से साफ करने की प्रैक्टिकल तकनीक देते हैं।',
+          simpleDeepHi:
+            'YS 3.50–3.55 में Patañjali कहते हैं कि yogic सिद्धियों से भी वैराग्य (tad-vairāgya) होने पर vivekaja-jñāna और शुद्धता (śuddhi-sāmya) आती है। फिर Kaivalya Pāda (4.1–4.34) में चित्त खुद प्रकाशमान नहीं है (na svābhāsa, 4.19)—यह स्पष्ट होने पर dharmamegha-samādhi (4.29) से kleśa और karma मिटते हैं और गुणों के pratiprasava के साथ citiśakti अपने स्वरूप में ठहर जाती है।',
           layer1_whatIsIt:
             'While *Sāṃkhya* treats intellectual discrimination (*viveka-khyāti*) as sufficient, **Patañjali’s *Yoga Sūtras*** (*Vibhūti Pāda* 3.50–3.55 & *Kaivalya Pāda* 4.1–4.34) supply the psychological and contemplative engineering needed to uproot subconscious *vāsanās* and *kleśas*. Renouncing even yogic omniscience and mastery (*siddhis*, *YS* 3.50–3.51) yields instantaneous **vivekaja-jñāna** (*YS* 3.52–3.54) and parity of purity between *buddhi-sattva* and *Puruṣa* (**Kaivalya**, *YS* 3.55). *Kaivalya Pāda* (4.1–4.34) then explains karma, non-self-luminosity of mind (*YS* 4.19), **dharmamegha-samādhi** (*YS* 4.29), total cessation of afflictions and karmas (**kleśa-karma-nivṛtti**, *YS* 4.30), and the final return of the *guṇas* (**pratiprasava**, *YS* 4.34).',
           layer2_whyItMattersAndAnalogy:
@@ -402,6 +456,8 @@ const suite: CourseStudySuite = {
         'Contrasts two realistic, pluralistic orthodox (*āstika*) soteriologies. First, **Nyāya-Vaiśeṣika’s theory of *Apavarga*** in Gautama’s *Nyāyasūtras* with Vātsyāyana’s *Bhāṣya* & Uddyotakara’s *Vārttika* (`1.1.1–1.1.9` & `4.1.21–4.1.24`, trans. Jha) and Kaṇāda’s *Vaiśeṣika Sūtras* (with Śaṅkara Miśra’s *Upaskāra*, trans. Sinha): dismantling the 5-link *duḥkha–janma–pravṛtti–doṣa–mithyājñāna* chain via *tattvajñāna* of the 16 *padārthas* and 12 *prameyas*, defending divine-karmic order against chance (*animittavāda*), and defining release as absolute cessation of all 21 varieties of pain alongside every specific quality (*viśeṣaguṇa*) of *ātman*. Second, **Pūrva-Mīmāṃsā’s view of *karma*, *codanā*, *adhikāra*, and *mokṣa*** in Jaimini’s *Pūrva-Mīmāṃsā-Sūtras* (`1.1.1–1.1.5` & `6.1.1–6.1.5`, trans. Jha) and Kumārila Bhaṭṭa’s *Ślokavārttika* (*Codanā Sūtra*), charting how Mīmāṃsā moves from *svarga* to liberation through abstaining from desire-driven (*kāmya*) and prohibited (*pratiṣiddha*) acts while performing obligatory (*nitya/naimittika*) rites.',
       simpleIntro:
         'Not every Indian school agrees that liberation feels like bliss or mystical oneness. What if freedom simply means the permanent end of all suffering—even if it looks remarkably sober and logical? This unit pairs three realist orthodox schools. Nyāya argues that false beliefs trigger desire, action, rebirth, and pain—so accurate logic and true knowledge break that chain at the root (apavarga). Vaiśeṣika traces how unseen moral residue (adṛṣṭa) wears out, leaving the soul quiet and quality-free. Finally, Pūrva-Mīmāṃsā contends that liberation comes not from abandoning life, but from faithfully doing required duties without selfish craving.',
+      simpleIntroHi:
+        'हर भारतीय दर्शन यह नहीं मानता कि मुक्ति में कोई अनोखा आनंद या आध्यात्मिक एकाकार महसूस होता है। क्या होगा अगर आज़ादी का सीधा मतलब हर तरह के दुख का हमेशा के लिए खत्म हो जाना हो—भले ही वह अवस्था बिल्कुल शांत और तार्किक दिखे? यह unit तीन यथार्थवादी आस्तिक schools को जोड़ती है। Nyāya दिखाता है कि गलत विश्वास लालच, कर्म और दुख की कड़ियाँ चलाते हैं जिन्हें सही तर्क (pramāṇas) काट सकता है; Vaiśeṣika बताता है कि adṛṣṭa खत्म होने पर आत्मा बिना गुणों के शांत हो जाती है; और Pūrva-Mīmāṃsā मानती है कि निस्वार्थ वैदिक कर्तव्य निभाने से ही मुक्ति मिलती है।',
       readingGuides: [
         {
           citation: 'Jha, G. (1911/1939) — Nyāya-Sūtras of Gautama (1.1.1–9 & 4.1.21–24)',
@@ -409,6 +465,10 @@ const suite: CourseStudySuite = {
             'Why does clear thinking matter spiritually? Gautama’s Nyāya traces suffering like a chain of dominoes: mistaken beliefs cause selfish cravings, which drive careless deeds, rebirth, and pain. Master reliable knowledge (pramāṇas), topple the first domino of false belief, and all suffering permanently ceases (apavarga).',
           deepInsight:
             'Gautama connects the 16 dialectical padārthas directly to nihśreyasa (supreme good), detailing a five-link reverse-cessation chain (duḥkha → janma → pravṛtti → doṣa → mithyājñāna) where pramāṇa-grounded truth severs bondage.',
+          simpleTakeawayHi:
+            'आध्यात्मिक मुक्ति के लिए साफ सोच और तर्क क्यों ज़रूरी हैं? Gautama का Nyāya दुख को एक-दूसरे से गिराती हुई डोमिनोज़ की कतार की तरह देखता है: झूठे विश्वास से राग-द्वेष पैदा होते हैं, उनसे कर्म, फिर जन्म और आखिर में दुख। सही ज्ञान (pramāṇas) से पहला डोमिनो—झूठा ज्ञान—गिरा दीजिए, तो पूरा दुख हमेशा के लिए रुक जाता है (apavarga)।',
+          deepInsightHi:
+            'Gautama 16 तार्किक padārthas के ज्ञान को सीधे सर्वोच्च कल्याण (niḥśreyasa) से जोड़ते हैं। वे पांच-कड़ियों वाली उल्टी समाप्ति श्रृंखला (duḥkha → janma → pravṛtti → doṣa → mithyājñāna) बताते हैं जहाँ प्रमाण-आधारित तत्वज्ञान बंधन काटता है।',
         },
         {
           citation: 'Sinha, N. (1911/1923) — Vaiśeṣika Sūtras of Kaṇāda',
@@ -416,6 +476,10 @@ const suite: CourseStudySuite = {
             'Kaṇāda builds a universe out of real atoms and distinct categories, where the self (ātman) only experiences pleasure and pain when joined to a mind and body. Liberation arrives when unseen karmic momentum (adṛṣṭa) stops pulling the soul into new bodies—leaving the self completely untouched by sorrow.',
           deepInsight:
             'Vaiśeṣika soteriology treats pain, pleasure, and cognition as adventitious qualities (viśeṣa-guṇas) arising from ātman–manas contact; mokṣa occurs when adṛṣṭa ceases generating embodiment, returning the soul to qualityless stillness.',
+          simpleTakeawayHi:
+            'Kaṇāda वास्तविक परमाणुओं और अलग-अलग श्रेणियों से बना एक ब्रह्मांड रखते हैं, जहाँ आत्मा (ātman) को सुख और दुख तभी होते हैं जब वह मन और शरीर से जुड़ी होती है। मुक्ति तब आती है जब अनदेखा कर्म-संस्कार (adṛṣṭa) आत्मा को नए शरीरों में खींचना बंद कर दे—और आत्मा हर दुख से अछूती रह जाए।',
+          deepInsightHi:
+            'Vaiśeṣika मोक्षशास्त्र दुख, सुख और ज्ञान को ātman–manas के संपर्क से पैदा होने वाले आकस्मिक गुण (viśeṣa-guṇas) मानता है; जब adṛṣṭa नया जन्म देना बंद कर देता है, तो आत्मा गुण-रहित शांति में लौट आती है।',
         },
         {
           citation: 'Mīmāṃsā Transition — Mokṣa in Pūrva-Mīmāṃsā (Unit Section)',
@@ -423,6 +487,10 @@ const suite: CourseStudySuite = {
             'Shifting from Nyāya-Vaiśeṣika’s focus on logic and knowledge, the second half of this unit turns to Pūrva-Mīmāṃsā—originally the school of Vedic ritual action. Instead of quitting social and sacred duties to sit in a forest, Mīmāṃsā asks how selfless action itself leads to freedom.',
           deepInsight:
             'This transition marks the classical Indian debate between jñāna-mārga (intellectual-analytical cessation) and karma-mārga, showing how later Mīmāṃsā integrated mokṣa alongside svarga within dharma-centered ritual philosophy.',
+          simpleTakeawayHi:
+            'Nyāya-Vaiśeṣika के तर्क और ज्ञान से आगे बढ़कर इस unit का दूसरा हिस्सा Pūrva-Mīmāṃsā की तरफ मुड़ता है—जो मूल रूप से वैदिक कर्म और कर्तव्य का दर्शन है। घर-बार छोड़कर जंगल में बैठने के बजाय Mīmāṃsā पूछती है कि खुद निस्वार्थ कर्तव्य ही हमें मुक्ति तक कैसे ले जा सकता है।',
+          deepInsightHi:
+            'यह पड़ाव शास्त्रीय भारत की jñāna-mārga और karma-mārga के बीच की बड़ी बहस को दिखाता है, और स्पष्ट करता है कि बाद के मीमांसकों ने धर्म-आधारित कर्म दर्शन में स्वर्ग के साथ मोक्ष को कैसे जोड़ा।',
         },
         {
           citation: 'Mīmāṃsā Primary Texts — Liberation Through Vedic Duty (Section Guide)',
@@ -430,6 +498,10 @@ const suite: CourseStudySuite = {
             'The upcoming readings from Jaimini and Kumārila Bhaṭṭa explain Mīmāṃsā’s clever formula for freedom: avoid selfish wish-fulfilling rituals and forbidden acts so you stop piling up new karma, while faithfully performing daily duties so you incur no sin—letting old karma quietly run out.',
           deepInsight:
             'Later Mīmāṃsakas formulate a negative-privative soteriology: abstaining from kāmya and niṣiddha karmas prevents fresh saṃsāric fruition while obligatory nitya-naimittika duties avert pratyavāya (demerit), allowing exhaustion of past karma.',
+          simpleTakeawayHi:
+            'Jaimini और Kumārila Bhaṭṭa के आने वाले पाठ Mīmāṃsā का एक चतुर सूत्र समझाते हैं: स्वार्थी इच्छाओं वाले अनुष्ठान और निषिद्ध काम छोड़ दो ताकि नया कर्म जमा न हो, और रोज़ के ज़रूरी कर्तव्य बिना स्वार्थ के निभाओ ताकि कोई पाप न लगे—इस तरह पुराना कर्म चुपचाप खत्म हो जाता है।',
+          deepInsightHi:
+            'परवर्ती मीमांसक एक नकारात्मक-निवारक मोक्षशास्त्र (negative-privative soteriology) गढ़ते हैं: kāmya और niṣiddha कर्मों से बचना नए संसार को रोकता है, जबकि nitya-naimittika कर्तव्य pratyavāya (दोष) से बचाते हैं।',
         },
         {
           citation: 'Jha, G. (1942) — Pūrva-Mīmāṃsā-Sūtras of Jaimini (1.1.1–5 & 6.1.1–5)',
@@ -437,6 +509,10 @@ const suite: CourseStudySuite = {
             'Jaimini opens his classic text by defining dharma—right living—through sacred moral injunctions (codanā) rather than guesswork. By clarifying who has the duty and eligibility (adhikāra) to act rightly, Jaimini lays the foundation for treating faithful, unselfish duty as the backbone of human fulfillment.',
           deepInsight:
             'Jaimini’s foundational sūtras anchor dharma in eternal Vedic injunction (codanā-lakṣaṇo ’rtho dharmaḥ) and specify adhikāra criteria, establishing the normative-ritual framework later Mīmāṃsakas adapt for apavarga.',
+          simpleTakeawayHi:
+            'Jaimini अपने प्रसिद्ध ग्रंथ की शुरुआत सही जीवन—dharma—को अंदाज़े के बजाय पवित्र वैदिक आदेशों (codanā) से परिभाषित करके करते हैं। यह स्पष्ट करके कि सही कर्म करने का कर्तव्य और पात्रता (adhikāra) किसकी है, Jaimini निस्वार्थ कर्तव्य को मानवीय सार्थकता की रीढ़ बनाते हैं।',
+          deepInsightHi:
+            'Jaimini के शुरुआती सूत्र dharma को शाश्वत वैदिक विधान (codanā-lakṣaṇo ’rtho dharmaḥ) पर टिकाते हैं और adhikāra के नियम तय करते हैं, जिसे बाद के मीमांसक apavarga के लिए आधार बनाते हैं।',
         },
         {
           citation: 'Kumārila Bhaṭṭa (1978) — Ślokavārttika (Codanā Sūtra)',
@@ -444,6 +520,10 @@ const suite: CourseStudySuite = {
             'Can religious rituals alone force open liberation, or does knowing the self also play a part? Kumārila Bhaṭṭa sharpens Mīmāṃsā’s view: mokṣa is not a brand-new prize you manufacture by doing enough ceremonies—rather, faithful duty clears away obstacles so the self simply ceases to suffer.',
           deepInsight:
             'Kumārila argues against treating mokṣa as a produced effect (kārya) since anything produced is impermanent; instead, selfless compliance with codanā removes karmic bondage without turning liberation into a transient ritual reward.',
+          simpleTakeawayHi:
+            'क्या सिर्फ धार्मिक कर्मकांड करके मुक्ति खरीदी जा सकती है, या आत्म-ज्ञान की भी भूमिका है? Kumārila Bhaṭṭa Mīmāṃsā के पक्ष को पैना करते हुए कहते हैं कि mokṣa कोई नई बनी हुई चीज़ (produced effect) नहीं है—बल्कि ईमानदारी से कर्तव्य निभाना बाधाओं को हटाता है जिससे आत्मा का दुख रुक जाता है।',
+          deepInsightHi:
+            'Kumārila इस बात का खंडन करते हैं कि mokṣa किसी क्रिया से उत्पन्न फल (kārya) है, क्योंकि जो चीज़ बनाई जाती है वह अनित्य होती है। उनके अनुसार codanā का निस्वार्थ पालन कर्मबंधन मिटाकर बिना किसी अस्थायी इनाम के मुक्ति देता है।',
         },
       ],
       concepts: [
@@ -451,6 +531,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Nyāya’s Apavarga: 16 Padārthas, Reverse Cessation Chain & Causality (NS 1.1.1–9, 4.1.21–24)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Gautama के Nyāyasūtras में मुक्ति (niḥśreyasa / apavarga) किसी परम सत्ता में विलीन होना या कोई भारी आनंद नहीं, बल्कि सभी दुखों की हमेशा के लिए पूरी समाप्ति (ātyantika-duḥkha-nivṛtti) है। जैसे जंगल की आग का धुआँ पीटने से आग नहीं बुझती बल्कि पहली चिंगारी बुझानी पड़ती है, वैसे ही झूठे ज्ञान (mithyājñāna) को काटना पड़ता है।',
+          simpleDeepHi:
+            '16 padārthas, 4 pramāṇas और 12 prameyas के तत्वज्ञान से एक उल्टी कड़ी टूटती है: mithyājñāna मिटने पर doṣa (राग-द्वेष), फिर pravṛtti (कर्म), फिर janma और अंततः duḥkha मिट जाता है। NS 4.1.21–24 में Nyāya आकस्मिकता को नकारकर Īśvara और कर्म-फल की व्यवस्था भी सिद्ध करता है।',
           layer1_whatIsIt:
             'In Gautama’s *Nyāyasūtras* (`1.1.1–1.1.9`), liberation—called **niḥśreyasa** (*NS* 1.1.1) and **apavarga** (*NS* 1.1.2, 1.1.9)—is **not** absorption into cosmic Oneness nor sensory bliss, but the **absolute, irreversible cessation of all suffering (*ātyantika-duḥkha-nivṛtti*)**. It is attained when valid means of knowledge (*pramāṇas*: *pratyakṣa, anumāna, upamāna, śabda*) yield true knowledge (*tattvajñāna*) of the 16 *padārthas* and 12 *prameyas*, dismantling the five-link bondage chain in reverse order, within a causally lawful cosmos overseen by *Īśvara* (*NS* 4.1.21–4.1.24).',
           layer2_whyItMattersAndAnalogy:
@@ -468,6 +552,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Vaiśeṣika Liberation: Adṛṣṭa Exhaustion and the Qualityless Ātman (Vaiśeṣika Sūtras)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Vaiśeṣika में ātman को एक शांत घंटे या साफ आसमान की तरह समझिए, और ज्ञान-सुख-दुख को उस आवाज़ की तरह जो तभी बजती है जब मन (manas) और अनदेखा कर्म (adṛṣṭa) रूपी हथौड़ा उस पर टकराता है। Advaita के विपरीत, यहाँ चेतना आत्मा का हमेशा रहने वाला स्वभाव नहीं, बल्कि मन से जुड़ने पर पैदा होने वाला गुण है।',
+          simpleDeepHi:
+            'Kaṇāda और Śaṅkara Miśra दिखाते हैं कि 6 padārthas के तत्वज्ञान से नया adṛṣṭa बनना बंद हो जाता है। जब ātman और manas का जुड़ाव हमेशा के लिए टूट जाता है, तो बुद्धि-सुख-दुख जैसे 9 viśeṣaguṇas गायब हो जाते हैं—आलोचक इसे ’पत्थर जैसी जड़ता’ कहते हैं, पर Vaiśeṣika के लिए यह दुख का बोझ उतर जाना है।',
           layer1_whatIsIt:
             'Complementing Nyāya’s logical epistemology with pluralistic realism, Kaṇāda’s *Vaiśeṣika Sūtras* (read with Śaṅkara Miśra’s *Upaskāra*, trans. N. Sinha 1911/1923) define *niḥśreyasa* (liberation) as the **total cessation of *adṛṣṭa* (unseen merit/demerit) and disconnection of *ātman* from *manas* and future bodies**. Because *Vaiśeṣika* classifies consciousness (*buddhi*), pleasure (*sukha*), and pain (*duḥkha*) as adventitious **specific qualities (`viśeṣaguṇas`)** arising only when an all-pervading *ātman* contacts an atomic internal mind (*manas*), the liberated soul persists eternally in its bare substantial essence (**svarūpa**) wholly devoid of cognition, pleasure, or pain.',
           layer2_whyItMattersAndAnalogy:
@@ -485,6 +573,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Pūrva-Mīmāṃsā: Codanā, Adhikāra, and Mokṣa Through Duty (PMS 1.1.1–5, 6.1.1–5 & Kumārila)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'अगर वैदिक यज्ञ स्वर्ग (svarga) का वादा करते हैं, तो यह कर्मकांड वाला दर्शन पुनर्जन्म से पूरी मुक्ति कैसे समझाता है? इसे एक बैंक खाते की तरह देखिए: अपनी इच्छा पूरी करने वाले kāmya कर्म नया बकाया जोड़ते हैं और गलत (pratiṣiddha) कर्म जुर्माना लगाते हैं—दोनों को छोड़कर बस रोज़ के ज़रूरी कर्तव्य (nitya) निभाइए ताकि पुराना खाता शून्य हो जाए।',
+          simpleDeepHi:
+            'Jaimini (PMS 1.1.1–5, 6.1.1–5) codanā और बिना लेखक वाले शब्द (apauruṣeyatva) से dharma तथा मानव adhikāra तय करते हैं। Kumārila Bhaṭṭa (’Ślokavārttika’) इसमें जोड़ते हैं कि चूँकि उत्पन्न हर वस्तु नाशवान है, इसलिए मोक्ष नित्य कर्तव्य और आत्मज्ञान से मिलने वाली एक ’नकारात्मक/अभाव-रूप’ (negative release) अवस्था है।',
           layer1_whatIsIt:
             'Classical Pūrva-Mīmāṃsā begins not with world-renouncing *mokṣa*, but with **dharma**—solely knowable through timeless, authorless Vedic injunctions (**codanā**, *PMS* 1.1.1–1.1.5)—and human qualification (**adhikāra**) for ritual action yielding supreme joy (**svarga** = *prīti*, *PMS* 6.1.1–6.1.5). Yet later commentators—above all **Kumārila Bhaṭṭa** in his *Ślokavārttika* (*Codanā Sūtra* & *Sambandhākṣepaparihāra*)—develop a full Mīmāṃsā theory of **mokṣa**: abstaining from desire-prompted (*kāmya*) and prohibited (*pratiṣiddha*) deeds while conscientiously performing daily/occasional duties (**nitya** and **naimittika karma**) alongside **ātmajñāna** exhausts past *karma* without generating rebirth, securing eternal freedom from *saṃsāra*.',
           layer2_whyItMattersAndAnalogy:
@@ -593,6 +685,8 @@ const suite: CourseStudySuite = {
         '*(Official PDF Numbering Note: In the source DU syllabus PDF, pp. 114–117, this final unit was mislabeled “Unit 3”; `syllabusCatalog.json` and this module restore the correct `unitNumber: 4`.)* Stages the crowning Vedāntic debate between **Śaṅkara’s Advaita Vedānta** (*Brahmasūtra Bhāṣya* `1.1.4–1.1.5` & `3.2.26–3.2.29`, trans. Gambhīrānanda 1991) and **Rāmānuja’s Viśiṣṭādvaita** (*Śrībhāṣya* `1.1.1–1.1.4`, trans. Raghavachar 1988). For Śaṅkara, *mokṣa* is eternal, unproduced (*siddha*) non-duality with *nirguṇa Brahman*, realized **solely through knowledge (`jñāna`)** dissolving *avidyā* (allowing *jīvanmukti* and demolishing *karma-samuccaya*, Sāṃkhya *Pradhāna*, and *Bhedābheda* dual-aspect analogies). For Rāmānuja, *Brahman* is *saviśeṣa* (*Śrīman Nārāyaṇa*) holding souls (*cit*) and matter (*acit*) as His body (*śarīra–śarīri*), and liberation demands **bhakti** (continuous loving meditation maturing into vision and grace), preserving individual selfhood in eternal blissful communion while rejecting Śaṅkara’s *avidyā* and *jīvanmukti*.',
       simpleIntro:
         'If you ask two great Vedānta philosophers—Śaṅkara and Rāmānuja—what liberation feels like, you get two deeply moving, rival visions. Both look to the Upaniṣads and Brahmasūtras, yet disagree on the ultimate relationship between you and Brahman (infinite reality). For Śaṅkara’s Advaita (non-dualism), you are already Brahman, simply veiled by mistaken identity—so clear knowledge (jñāna) alone lifts the veil, because rituals cannot create what already exists. For Rāmānuja’s Viśiṣṭādvaita (qualified non-dualism), real individuality never vanishes: freedom means loving devotion (bhakti) and surrender to a compassionate, personal God.',
+      simpleIntroHi:
+        'अगर आप Vedānta के दो महान दार्शनिकों—Śaṅkara और Rāmānuja—से पूछें कि मुक्ति कैसी लगती है, तो आपको दो बेहद गहरे पर आपस में टकराते हुए जवाब मिलेंगे। दोनों Upaniṣads और Brahmasūtras को मानते हैं, फिर भी जीव और Brahman के अंतिम रिश्ते पर अलग राय रखते हैं। Śaṅkara के Advaita में आप पहले से ही Brahman हैं, बस अज्ञान का पर्दा पड़ा है—जिसे सिर्फ ज्ञान (jñāna) हटा सकता है। वहीं Rāmānuja के Viśiṣṭādvaita में आपका व्यक्तिगत अस्तित्व नहीं मिटता: सच्ची मुक्ति एक सगुण, करुणामय ईश्वर के प्रति अटूट प्रेम और भक्ति (bhakti) में है।',
       readingGuides: [
         {
           citation: 'Śaṅkara (1991) — Brahmasūtra Bhāṣya (1.1.4–5 & 3.2.26–29)',
@@ -600,6 +694,10 @@ const suite: CourseStudySuite = {
             'Suppose you hunt frantically for your glasses only to realize they are sitting on your own nose—no extra walking creates them, only noticing does. Śaṅkara argues liberation (mokṣa) is already real (siddha), not manufactured by rituals; clear knowledge (jñāna) alone removes the illusion separating us from Brahman.',
           deepInsight:
             'Śaṅkara refutes Mīmāṃsā ritualism and Sāṃkhya pradhāna causality (1.1.4–5), and rejects bhedābheda (difference-and-non-difference) compromises (3.2.26–29), proving mokṣa is non-produced ontological identity revealed strictly by śruti-born jñāna.',
+          simpleTakeawayHi:
+            'मान लीजिए आप पूरा घर छान मारकर अपना चश्मा ढूँढ रहे हैं और अचानक एहसास हो कि वह तो आपकी अपनी नाक पर ही रखा था—तो कोई नई यात्रा चश्मा नहीं बनाती, बस देख लेना काफी होता है। Śaṅkara कहते हैं कि mokṣa पहले से मौजूद सच्चाई (siddha) है, जिसे कर्मकांड से बनाया नहीं जा सकता; सिर्फ स्पष्ट ज्ञान (jñāna) उस भ्रम को हटाता है।',
+          deepInsightHi:
+            'Śaṅkara Mīmāṃsā के कर्मकांड और Sāṃkhya के जड़ pradhāna कारणवाद (1.1.4–5) को खारिज करते हैं, और bhedābheda के समझौतों (3.2.26–29) को तोड़ते हुए साबित करते हैं कि mokṣa श्रुति-जनित ज्ञान से खुलने वाली अद्वैत सत्ता है।',
         },
         {
           citation: 'Rāmānuja (1988) — Śrībhāṣya (1.1.1–4)',
@@ -607,6 +705,10 @@ const suite: CourseStudySuite = {
             'Would anyone actually want liberation if it meant dissolving completely like a drop of salt in the ocean, losing the joy of loving God and others? Rāmānuja insists Brahman possesses real, wonderful qualities (saviśeṣa), and true freedom comes through steady, loving meditation (bhakti) rather than erasing our distinct soul.',
           deepInsight:
             'Rāmānuja critiques Advaita’s nirguṇa Brahman and avidyā-illusionism, interpreting Brahmasūtra 1.1.1–4 to establish saviśeṣa Brahman, śarīra-śarīri (body-soul) non-dualism, and upāsana/bhakti-yoga sustained by divine grace as the true soteriological path.',
+          simpleTakeawayHi:
+            'क्या कोई सच में ऐसी मुक्ति चाहेगा जहाँ वह समुद्र में नमक की डली की तरह पूरी तरह घुलकर खत्म हो जाए और भगवान से प्रेम करने का सुख भी न रहे? Rāmānuja ज़ोर देते हैं कि Brahman अद्भुत गुणों से भरपूर है (saviśeṣa), और सच्ची आज़ादी अपनी अलग पहचान मिटाने में नहीं बल्कि स्थिर, प्रेमपूर्ण भक्ति (upāsana/bhakti) में है।',
+          deepInsightHi:
+            'Rāmānuja Advaita के nirguṇa Brahman और avidyā के मायावाद की आलोचना करते हैं। Brahmasūtra 1.1.1–4 की व्याख्या में वे saviśeṣa Brahman, śarīra-śarīri (शरीर-शरीरी) अद्वैत और ईश्वर की कृपा पर टिके bhakti-yoga को स्थापित करते हैं।',
         },
       ],
       concepts: [
@@ -614,6 +716,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Śaṅkara’s Jñāna-Mātra Soteriology: Siddha Mokṣa vs. Karma & Pradhāna (BSB 1.1.4–1.1.5)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'गले में ही पड़ा सोने का हार भूलकर अगर कोई उसे ढूँढने के लिए पूजा-पाठ करने लगे, तो पूजा से नया हार नहीं बनेगा—बस आईना देखने से अपना हार मिल जाएगा। Śaṅkara ’Brahmasūtra Bhāṣya’ (1.1.4–5) में यही बताते हैं: mokṣa कोई नई बनाई जाने वाली चीज़ (kārya) नहीं, बल्कि पहले से सिद्ध सच (siddha-vastu) है।',
+          simpleDeepHi:
+            'BSB 1.1.4 में Śaṅkara Mīmāṃsā की इस बात को काटते हैं कि हर वेद-वाक्य सिर्फ क्रिया सिखाता है (’Tat Tvam Asi’ वस्तु का स्वरूप बताता है); वे कर्म-ज्ञान समुच्चय को भी नकारते हैं और prārabdha से jīvanmukti मानते हैं। BSB 1.1.5 में वे दिखाते हैं कि जड़ Pradhāna नहीं, बल्कि सचेत (īkṣati) Brahman ही जगत का कारण है।',
           layer1_whatIsIt:
             'In *Brahmasūtra Bhāṣya* `1.1.4` (*Tat tu samanvayāt*) and `1.1.5` (*Īkṣater nāśabdam*), **Ādi Śaṅkara** establishes the bedrock of Advaita liberation: **mokṣa is NOT something newly produced (`kārya / sādhya`) by ritual action, moral effort, or yogic concentration; it is an eternally accomplished reality (`siddha-vastu / pariniṣṭhita-vastu`), identical with one’s own non-dual *Brahman*-nature (`brahmabhāva`), veiled only by beginningless ignorance (`avidyā / adhyāsa`).** Therefore, **knowledge (`jñāna`) alone**—never action (*karma*) nor *jñāna-karma-samuccaya*—removes *avidyā* and reveals liberation.',
           layer2_whyItMattersAndAnalogy:
@@ -631,6 +737,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Jīva–Brahman Identity & Rejection of Bhedābheda Models (Brahmasūtra Bhāṣya 3.2.26–3.2.29)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'मिट्टी के घड़े के अंदर का खाली स्थान (ghaṭākāśa) और बाहर का अनंत आकाश (mahākāśa) देखिए। जब घड़ा फूट जाता है (avidyā ज्ञान से मिटती है), तो क्या घड़े की जगह चलकर बड़े आकाश में मिलने जाती है? नहीं—दीवार हटते ही पता चलता है कि वह हमेशा से वही अनंत आकाश था।',
+          simpleDeepHi:
+            'BSB 3.2.26–29 में Śaṅkara bhedābheda (भेद और अभेद दोनों मानने वाले) के दोनों उदाहरणों—साँप और उसकी कुंडली (ahikuṇḍalavat, 3.2.27) तथा सूर्य और उसके प्रकाश (prakāśāśrayavat, 3.2.28)—का खंडन करते हैं और 3.2.29 में स्पष्ट करते हैं कि जीव और ब्रह्म का फर्क सिर्फ upādhi के कारण दिखता है, असल में शुद्ध abheda है।',
           layer1_whatIsIt:
             'In *Brahmasūtra Bhāṣya* `3.2.26–3.2.29` (Gambhīrānanda pp. 633–640), Śaṅkara determines the precise ontological status of the liberated *jīva* relative to *Brahman*. Upholding **BS 3.2.26** (*Ato ’nantena tathā hi liṅgam* — *“Therefore the soul becomes one with the Infinite, for scripture indicates so”*), Śaṅkara examines and rejects two rival *Bhedābheda* (difference-cum-non-difference) analogies raised in **BS 3.2.27–3.2.28** (*serpent and its coils* and *light and its luminous source*), concluding via **BS 3.2.29** (*Pūrvavad vā*) that duality between *jīva* and *Brahman* is solely an illusion caused by **upādhis** (limiting adjuncts like body–mind), analogous to pot-space (*ghaṭākāśa*) vs. universal space (*mahākāśa*).',
           layer2_whyItMattersAndAnalogy:
@@ -648,6 +758,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Rāmānuja’s Viśiṣṭādvaita: Saviśeṣa Brahman, Bhakti-Yoga & Critique of Advaita (Śrībhāṣya 1.1.1–1.1.4)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Rāmānuja Advaita की इस बात पर मशहूर तंज करते हैं कि ’व्यक्तिगत आत्मा को पूरी तरह मिटाकर मुक्ति पाना सिरदर्द के इलाज के लिए अपना सिर कटवा लेने जैसा है—कोई मीठा बनने के लिए नहीं, बल्कि शक्कर का स्वाद चखने के लिए जीता है!’ उनके Viśiṣṭādvaita में जीव और प्रकृति ईश्वर (Śrīman Nārāyaṇa) के शरीर की तरह हैं।',
+          simpleDeepHi:
+            'Śrībhāṣya 1.1.1–4 में Rāmānuja कर्म और ब्रह्म मीमांसा को एक ही शास्त्र (aikya-śāstra) मानते हैं, जहाँ कर्म से चित्त शुद्ध होकर तेल की अटूट धारा जैसी भक्ति (taila-dhārāvat dhruvānusmṛti) और ईश्वर की कृपा (prasāda) मिलती है। वे saptavidha anupapatti से Advaita की avidyā को खारिज कर ’Tat Tvam Asi’ का अर्थ sāmānādhikaraṇya (सगुण ईश्वर से अंतर्यामी संबंध) करते हैं।',
           layer1_whatIsIt:
             'In *Śrībhāṣya* `1.1.1–1.1.4` (trans. S. S. Raghavachar 1988, pp. 5–20), **Rāmānuja** launches a comprehensive metaphysical and soteriological alternative to Advaita: **Viśiṣṭādvaita (Qualified Non-Dualism)**. Rejecting Śaṅkara’s qualityless (*nirviśeṣa*) *Brahman*, illusory *avidyā*, and embodied *jīvanmukti*, Rāmānuja conceives *Brahman* (*Śrīman Nārāyaṇa*) as **saviśeṣa**—infinitely rich with auspicious attributes (*kalyāṇa-guṇas*) and holding real sentient souls (*cit*) and matter (*acit*) as His inseparable body (**śarīra–śarīri-bhāva**). Liberation (*mokṣa*) is attained not by dry sentence-knowledge, but through **bhakti-yoga** (unbroken loving meditation culminating in divine grace, alongside *prapatti*), preserving distinct individual selfhood forever in blissful communion.',
           layer2_whyItMattersAndAnalogy:

@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Look at the famous duck-rabbit drawing: the lines on the page stay completely identical, yet one second you see a duck looking left, and the next second it flips into a rabbit looking right! In Part II, section xi of his Philosophical Investigations, Ludwig Wittgenstein uses this simple puzzle to unlock deep mysteries about perception, language, mathematics, and human understanding. In Unit 1, you see why "noticing an aspect" sits oddly halfway between passively seeing an object and actively interpreting a clue. Unit 2 shows how Wittgenstein cuts through classic debates between empiricist psychologists and Gestalt theorists. Unit 3 reveals how sudden "aha!" flips happen even in math proofs and rule-following. Finally, Unit 4 explores "aspect-blindness" and "meaning-blindness"—asking what it feels like to truly experience the living soul of a word.',
+    simpleOverviewHi:
+      'मशहूर duck-rabbit तस्वीर को देखिए: कागज़ पर खिंची लकीरें एक मिलीमीटर भी नहीं हिलतीं, फिर भी एक पल आपको बाईं तरफ देखती बत्तख दिखती है और अगले ही पल वह दाईं तरफ देखता खरगोश बन जाती है! *Philosophical Investigations* के Part II, section xi में Ludwig Wittgenstein इसी छोटे से puzzle से perception, भाषा, गणित और इंसानी समझ के गहरे राज़ खोलते हैं। Unit 1 में आप समझते हैं कि किसी aspect का चमकना (noticing an aspect) कैसे निष्क्रिय देखने और सक्रिय सोचने के बीच कहीं ठहरता है। Unit 2 दिखाता है कि Wittgenstein कैसे पुराने empiricist और Gestalt मनोवैज्ञानिकों की बहस से बाहर निकलते हैं। Unit 3 में यही अचानक ’aha!’ वाला अनुभव गणित के proofs और rule-following में दिखता है, और Unit 4 ’aspect-blindness’ व ’meaning-blindness’ के ज़रिए शब्दों के जीवंत एहसास को टटोलता है।',
     whatIsIt:
       '**Wittgenstein on Aspect Perception (`DU DSE 56 / CBCS PHIL 425`, 4 Credits)** investigates one of the most illuminating and enigmatic sections of twentieth-century philosophy: **Part II, section xi of Ludwig Wittgenstein’s *Philosophical Investigations*** (*PI*, pp. 193–217), alongside its early precursor in ***Tractatus Logico-Philosophicus* (5.541–5.5423)**. Starting from deceptive puzzle-pictures like **Jastrow’s duck-rabbit** and the **Necker cube**, Wittgenstein asks how it is possible to say *“I see that it has not changed; and yet I see it differently”*—exposing why perception cannot be reduced to a bare, pre-semantic sensory datum plus an external reference or mental hypothesis, and extending **aspect-seeing (*seeing-as*)** across psychology, philosophy of mathematics, and the lived experience of linguistic meaning.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Maps the foundational text of aspect-perception in **Wittgenstein’s *Philosophical Investigations* Part II, section xi (pp. 193–202)** and its early logical background in ***Tractatus Logico-Philosophicus* (5.541–5.5423)**, integrating **Sandra Laugier (2012)**, **J. Dinishak (2013)**, and **Stephen Mulhall (2001)** to contrast aspect-seeing against the reference-reference model and pre-semantic data.',
       simpleIntro:
         'If someone asks "what do you see?" looking at a fork, you simply say "a fork." Nobody says "right now I’m seeing it as a fork!" Yet with the duck-rabbit picture, suddenly "seeing it as a duck" makes total sense. Unit 1 introduces Wittgenstein’s distinction between ordinary continuous seeing and the flash of "noticing an aspect." Along with commentators like Stephen Mulhall, Sandra Laugier, and Janette Dinishak, you explore how Wittgenstein moved away from his early rigid picture-theory of meaning toward a richer view of how perception, expression, and concepts intertwine.',
+      simpleIntroHi:
+        'अगर कोई मेज़ पर रखे कांटे की तरफ इशारा करके पूछे ’तुम क्या देख रहे हो?’, तो आप सीधे कहते हैं ’एक कांटा’ — कोई यह नहीं कहता कि ’इस वक्त मैं इसे एक कांटे के रूप में देख रहा हूँ!’ लेकिन duck-rabbit तस्वीर में अचानक ’इसे बत्तख के रूप में देखना’ बिल्कुल सही लगता है। Unit 1 साधारण लगातार देखने और अचानक किसी aspect के चमकने (noticing an aspect) के फर्क से शुरू होता है। Stephen Mulhall, Sandra Laugier और Janette Dinishak की मदद से आप देखते हैं कि Wittgenstein कैसे अपनी शुरुआती picture-theory से निकलकर perception, भाषा और जीवन के गहरे रिश्ते तक पहुंचे।',
       readingGuides: [
         {
           citation: 'Wittgenstein, L. (1999) — Philosophical Investigations, Part II, §xi (pp. 193–202)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Wittgenstein begins with two uses of "see": simply pointing at a face, versus suddenly noticing a hidden likeness between two faces—"the dawning of an aspect." Look at the duck-rabbit: nothing in your eye’s raw photo changes when it flips from duck to rabbit, yet your whole way of seeing shifts! It feels half like a visual sight and half like a thought.',
           deepInsight:
             'Wittgenstein introduces aspect-dawning (Aspektwechsel) to disrupt tidy philosophical boundaries between sensation and thought, or passive receptivity and active interpretation. By contrasting "continuous seeing" with "noticing an aspect"—where an internal relation suddenly lights up between objects—he exposes the poverty of mentalist "inner picture" theories of visual experience.',
+          simpleTakeawayHi:
+            'Wittgenstein ’see’ शब्द के दो इस्तेमाल से शुरू करते हैं: सीधे किसी चेहरे की तरफ इशारा करना, बनाम अचानक दो चेहरों में छुपी समानता दिख जाना — जिसे वह ’the dawning of an aspect’ कहते हैं। Duck-rabbit को देखते हुए आपकी आंख की कच्ची तस्वीर में कुछ नहीं बदलता, फिर भी देखने का पूरा अनुभव पलट जाता है! यह अनुभव आधा दिखने जैसा लगता है और आधा एक ख्याल जैसा।',
+          deepInsightHi:
+            'Wittgenstein aspect-dawning (*Aspektwechsel*) को इसलिए लाते हैं ताकि sensation और thought, या निष्क्रिय ग्रहणशीलता और सक्रिय व्याख्या के बीच बनी सख्त दार्शनिक सीमाओं को तोड़ा जा सके। ’Continuous seeing’ और ’noticing an aspect’ — जहाँ वस्तुओं के बीच एक internal relation अचानक चमक उठता है — की तुलना करके वह दृश्य अनुभव के mentalist ’inner picture’ सिद्धांतों की कमजोरी उजागर करते हैं।',
         },
         {
           citation: 'Wittgenstein, L. (2016) — Tractatus Logico-Philosophicus, 5.541–5.5423',
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
             'Way back in his early book, the Tractatus, young Wittgenstein briefly looked at a drawing of a wire cube that can flip forward or backward (the Necker cube). At that time, he treated seeing two different cubes as a neat logic puzzle about two distinct arrangements of facts—long before he realized how rich and surprising everyday perception really is.',
           deepInsight:
             'In Tractatus 5.5423, Wittgenstein uses the Necker cube to illustrate that perceiving a complex fact means seeing its elements stand in specific logical relations—so seeing two different cubes amounts to seeing two distinct facts. Tracing his path from this early logical-atomist model to PI II §xi illuminates how thoroughly he later abandoned rigid object-reference semantics.',
+          simpleTakeawayHi:
+            'अपनी बहुत पुरानी किताब *Tractatus* में भी युवा Wittgenstein ने एक तार के बने घन (Necker cube) की तस्वीर देखी थी जो कभी आगे और कभी पीछे की ओर उभरी दिखती है। उस समय उन्होंने दो अलग-अलग घन दिखने को सिर्फ तार्किक तथ्यों के दो अलग इंतज़ाम की तरह एक साफ-सुथरी logic पहेली मान लिया था — बहुत बाद में उन्हें एहसास हुआ कि रोज़मर्रा का देखना इससे कहीं ज़्यादा गहरा और हैरान करने वाला है।',
+          deepInsightHi:
+            '*Tractatus* 5.5423 में Wittgenstein Necker cube के ज़रिए यह दिखाते हैं कि किसी complex fact को देखने का मतलब उसके तत्वों को खास तार्किक संबंधों में देखना है — इसलिए दो अलग घन दिखना दो अलग तथ्यों को देखने जैसा है। शुरुआती logical-atomist मॉडल से *PI* II §xi तक का उनका सफर बताता है कि उन्होंने बाद में कठोर object-reference semantics को कितनी पूरी तरह छोड़ दिया।',
         },
         {
           citation: 'Laugier, S. (2012) — Aspects, Sense and Perception',
@@ -83,6 +95,10 @@ const suite: CourseStudySuite = {
             'Sandra Laugier connects young Wittgenstein’s cube puzzle to his mature notes on aspect-seeing, showing a huge shift in how he thought about language. Earlier, he believed words simply hooked onto neat facts like labels. Later, he saw that recognizing an aspect—like catching the tone of a joke or seeing a duck in ink lines—depends on our shared human sensitivity and forms of life.',
           deepInsight:
             'Laugier reads Wittgenstein’s trajectory from Tractatus 5.5423 to PI II §xi as an escape from the "reference-reference" model of meaning and perception. Linking Wittgenstein with Cavell and Austin, she argues that aspect-perception reveals how sense (Sinn) is neither a hidden mental item nor bare physical stimulus, but emerges within ordinary expressive practices and attuned human responsiveness.',
+          simpleTakeawayHi:
+            'Sandra Laugier युवा Wittgenstein के cube वाले उदाहरण को उनके बाद के aspect-seeing वाले विचारों से जोड़कर भाषा की सोच में आया बड़ा बदलाव दिखाती हैं। पहले वे मानते थे कि शब्द बस लेबल की तरह तयशुदा तथ्यों से चिपकते हैं। बाद में वे समझ गए कि किसी aspect को पकड़ना — जैसे चुटकुले का लहजा समझना या लकीरों में बत्तख देखना — हमारी साझा इंसानी संवेदनशीलता और जीने के तरीकों (forms of life) पर निर्भर करता है।',
+          deepInsightHi:
+            'Laugier *Tractatus* 5.5423 से *PI* II §xi तक के सफर को अर्थ और बोध के ’reference-reference’ मॉडल से बाहर निकलने के रूप में पढ़ती हैं। Wittgenstein को Cavell और Austin से जोड़ते हुए वह तर्क देती हैं कि aspect-perception दिखाता है कि अर्थ (*Sinn*) न तो कोई छुपी मानसिक चीज़ है और न ही कोरा भौतिक उद्दीपन, बल्कि यह रोज़मर्रा की अभिव्यक्तियों और सधी हुई मानवीय प्रतिक्रियाओं में उभरता है।',
         },
         {
           citation: 'Dinishak, J. (2013) — Wittgenstein on “Noticing an Aspect”',
@@ -90,6 +106,10 @@ const suite: CourseStudySuite = {
             'Why does Wittgenstein care so much about optical illusions when his real topic is language and mind? Dinishak shows that Wittgenstein isn’t trying to compete with eye doctors or psychologists. Instead, he maps the "grammar"—the everyday rules—of how we actually talk about sudden visual realizations, clearing up muddles about what happens inside our heads.',
           deepInsight:
             'Dinishak clarifies the conceptual "grammatical place" of noticing an aspect within Wittgenstein’s broader philosophy of psychology. Resisting causal-empirical readings, she shows how Wittgenstein uses aspect-dawning as an object of comparison to diagnose conceptual confusions between perception, belief, and interpretation—demonstrating that aspect shifts manifest in spontaneous expressive reactions rather than inferential hypotheses.',
+          simpleTakeawayHi:
+            'जब Wittgenstein का असली विषय भाषा और मन है, तो वे optical illusions की इतनी परवाह क्यों करते हैं? Dinishak साफ करती हैं कि Wittgenstein आंखों के डॉक्टरों या मनोवैज्ञानिकों से मुकाबला नहीं कर रहे। इसके बजाय वे उस ’grammar’ — यानी रोज़मर्रा की बातचीत के नियमों — का नक्शा बनाते हैं जिनसे हम अचानक कुछ देख लेने की बात करते हैं, ताकि दिमाग के अंदर क्या हो रहा है इससे जुड़ी उलझनें साफ हो सकें।',
+          deepInsightHi:
+            'Dinishak Wittgenstein के मनोविज्ञान-दर्शन में ’noticing an aspect’ के वैचारिक ’grammatical place’ को स्पष्ट करती हैं। कारण-आधारित प्रयोगवादी व्याख्याओं का विरोध करते हुए वह दिखाती हैं कि Wittgenstein aspect-dawning को तुलना के एक औज़ार के रूप में इस्तेमाल करते हैं ताकि perception, belief और interpretation के बीच की वैचारिक भ्रांतियों को पकड़ा जा सके — यह साबित करते हुए कि aspect बदलाव अनुमान के बजाय सहज अभिव्यक्तियों में दिखते हैं।',
         },
         {
           citation: 'Mulhall, S. (2001) — Seeing Aspects (in Glock, Wittgenstein: A Critical Reader)',
@@ -97,6 +117,10 @@ const suite: CourseStudySuite = {
             'Usually we don’t walk into a kitchen and say "I’m seeing this as a knife"—we just pick it up and spread butter! Mulhall argues that our everyday familiarity with things—what he calls "continuous aspect perception"—runs deeper than rare puzzle drawings. Even ordinary seeing is already soaked in human understanding and practical know-how.',
           deepInsight:
             'Mulhall interprets PI II §xi as revealing that "continuous aspect perception" (regarding-as) characterizes our baseline human relation to the world—paralleling Heidegger’s readiness-to-hand—rather than being a rare optical curiosity. Though critics debate whether continuous seeing blurs Wittgenstein’s subtle boundary between aspect-dawning and ordinary seeing, Mulhall powerfully illuminates how language and perception co-constitute our lived world.',
+          simpleTakeawayHi:
+            'आमतौर पर हम रसोई में जाकर यह नहीं कहते ’मैं इसे चाकू के रूप में देख रहा हूँ’ — हम बस उसे उठाते हैं और मक्खन लगाते हैं! Mulhall का तर्क है कि चीज़ों से हमारी यह रोज़मर्रा की सहज पहचान — जिसे वे ’continuous aspect perception’ कहते हैं — अनोखे puzzle चित्रों से भी ज़्यादा गहरी है। हमारा आम देखना भी पहले से ही इंसानी समझ और व्यावहारिक जानकारी में रचा-बसा होता है।',
+          deepInsightHi:
+            'Mulhall *PI* II §xi की व्याख्या इस रूप में करते हैं कि ’continuous aspect perception’ (regarding-as) किसी दुर्लभ दृष्टि-चमत्कार के बजाय दुनिया के साथ हमारे बुनियादी मानवीय रिश्ते को दर्शाती है — जो Heidegger के readiness-to-hand के करीब है। भले ही आलोचक बहस करते हैं कि क्या इससे aspect-dawning और सामान्य देखने का सूक्ष्म फर्क धुंधला पड़ता है, Mulhall मजबूती से दिखाते हैं कि भाषा और बोध मिलकर हमारी जीवंत दुनिया रचते हैं।',
         },
       ],
       concepts: [
@@ -104,6 +128,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Two Uses of “See”: Continuous Seeing vs. Noticing an Aspect (*PI* II §xi & Mulhall 2001)',
           tier: 'Basic',
+          simpleBasicsHi:
+            '*Philosophical Investigations* Part II, §xi में Wittgenstein ’see’ शब्द के **दो इस्तेमाल** अलग करते हैं: पहला, सीधे किसी चीज़ या रंग की तरफ इशारा करना (’मैं यह चेहरा देख रहा हूँ’), और दूसरा, किसी **aspect का चमकना (*das Aufleuchten eines Aspekts*)**, जैसे duck-rabbit में अचानक बत्तख से खरगोश दिख जाना। हैरानी की बात यह है कि तस्वीर बिल्कुल नहीं बदलती, फिर भी आपको वह बिल्कुल अलग दिखती है — क्योंकि लगातार देखना (continuous seeing) और अचानक aspect पकड़ना दो अलग अनुभव हैं।',
+          simpleDeepHi:
+            'यहाँ *PI* II §xi और Stephen Mulhall (2001) के बीच गहरा संवाद है: Mulhall कहते हैं कि आम ज़िंदगी में भी हम चीज़ों से ’continuous aspect perception’ में जुड़े रहते हैं (जैसे तस्वीर को सीधे चेहरा देखना)। लेकिन Wittgenstein की सख्त grammatical चेतावनी याद रखना ज़रूरी है: हम रोटी काटते वक्त यह नहीं कहते ’मैं इसे कांटे-छुरी के रूप में देख रहा हूँ’ — ’seeing-as’ वहीं मायने रखता है जहाँ किसी तस्वीर में एक नया संबंध या बदलाव चमक सके।',
           layer1_whatIsIt:
             'In the opening pages of ***Philosophical Investigations* Part II, section xi (pp. 193–202)**, Wittgenstein distinguishes **“two uses of the word ‘see’”**: *(1)* reporting an ordinary physical object or property (*“I see this”*—pointing to a drawn face or color), and *(2)* **noticing an aspect (*das Aufleuchten eines Aspekts*)**, as when you suddenly see a likeness between two faces or watch **Jastrow’s duck-rabbit** flip from duck to rabbit while knowing the lines on the paper have not altered at all. **Stephen Mulhall (2001)** sharpens this into a foundational contrast between **aspect-dawning** (the sudden, surprising flip) and **continuous aspect perception** (*stetiges Sehen*—our effortless, unreflective seeing of a picture-rabbit immediately *as* a rabbit without first decoding black marks).',
           layer2_whyItMattersAndAnalogy:
@@ -121,6 +149,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'From *Tractatus* 5.541–5.5423 to *PI* II §xi: Outgrowing the Reference-Reference Model (Laugier 2012)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अपनी शुरुआती किताब *Tractatus* (5.541–5.5423) में Wittgenstein ने **Necker cube** का उदाहरण लेकर कहा था कि एक ही चित्र को दो तरह के घन के रूप में देखना मानो दो अलग तार्किक तथ्यों को देखना है। इसे आप एक museum audio-guide (**reference-reference model**) जैसा मान सकते हैं: एक तरफ मूक वस्तु रखी है और दूसरी तरफ उसका नाम या वाक्य उसकी तरफ इशारा कर रहा है — बाद वाले Wittgenstein इस संकीर्ण तस्वीर को तोड़ देते हैं।',
+          simpleDeepHi:
+            'Sandra Laugier (2012) दिखाती हैं कि *Tractatus* से *PI* II §xi तक का बदलाव कैसे Russell के judgment theory और मानसिक ’inner picture’ को खत्म करता है। पहले Wittgenstein को लगता था कि अर्थ और perception किसी तयशुदा तार्किक ढांचे पर टिके हैं; बाद में उन्हें समझ आया कि aspect और अर्थ (*Sinn*) किसी अंदरूनी चित्र में नहीं, बल्कि हमारी सार्वजनिक अभिव्यक्तियों और जीवन-शैली (forms of life) में बसते हैं।',
           layer1_whatIsIt:
             'In ***Tractatus Logico-Philosophicus* (5.541–5.5423)**, early Wittgenstein tackles propositional attitudes (*“A believes p”*) and ambiguous perception using the **Necker cube**: a flat drawing of a cube whose vertices can be seen either with face *a* in front or face *b* in front. In the *Tractatus*, Wittgenstein still explains this within a **logical-pictorial / reference-reference framework**: to perceive a complex is to perceive that its constituents stand in a particular relation, so we literally see **two different facts**. By ***PI* II §xi**—as **Sandra Laugier (2012)** highlights—later Wittgenstein outgrows this **reference-reference model** (the idea that perception or meaning is a dyadic hookup between an inner representation/sign and an external object/fact) and rejects any pre-semantic “bare datum” waiting to be tagged.',
           layer2_whyItMattersAndAnalogy:
@@ -138,6 +170,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'The Grammatical Place of “Noticing an Aspect” (Dinishak 2013 & *PI* II §xi)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'J. Dinishak (2013) पूछती हैं कि Wittgenstein ’noticing an aspect’ पर इतने पन्ने क्यों खर्च करते हैं। इसे एक जीवविज्ञानी के उदाहरण से समझिए: अगर कोई **platypus** (जो अंडे भी देता है और दूध भी पिलाता है) खोज ले, तो वह उसे ज़बरदस्ती सिर्फ पक्षी या छिपकली मानने के बजाय पूरा वर्गीकरण सुधारता है! इसी तरह ’noticing an aspect’ न तो कोरा संवेदी दिखना है और न ही सोचा-समझा विचार — यह हमारे मन के नक्शे की सीमाएं दिखाता है।',
+          simpleDeepHi:
+            'Dinishak तीन grammatical बातें उभारती हैं: पहली, **Concept-dependence** (रंग बिना नाम जाने भी दिखता है, पर नीम-घन या बत्तख-खरगोश देखने के लिए आकृतियों की समझ और कल्पना चाहिए); दूसरी, देखना इच्छा के अधीन नहीं होता जबकि ’इसे ऐसे देखो’ कहना आंशिक रूप से हमारी सक्रियता व कल्पना मांगता है; और तीसरी, इसका पता हमारी सहज प्रतिक्रियाओं और शब्दों से चलता है, न कि किसी गुप्त मानसिक प्रयोगशाला से।',
           layer1_whatIsIt:
             'In **“Wittgenstein on the place of the concept: ‘Noticing an aspect’” (2013)**, **J. Dinishak** investigates *why* Wittgenstein devotes dozens of dense remarks in *PI* II §xi to locating **noticing an aspect** inside our map of psychological concepts. Dinishak shows that Wittgenstein’s goal is not to build an empirical psychology of visual illusions, nor to solve the duck-rabbit as a mere curiosity, but to map the **concept’s grammatical “place”**: why it sits **uneasily between pure sensory seeing (like seeing color/shape) and pure thinking/interpreting (like forming a hypothesis)**, thereby revealing deep asymmetries across all psychological verbs.',
           layer2_whyItMattersAndAnalogy:
@@ -242,6 +278,8 @@ const suite: CourseStudySuite = {
         'Examines **Wittgenstein’s *Philosophical Investigations* Part II, section xi (pp. 202–213)** alongside **W. H. Stromberg (1980)** and **Gloria Ayob (2009)** to show how Wittgenstein surpasses both **Hermann von Helmholtz’s empiricist unconscious-inference approach** and **Wolfgang Köhler’s Gestalt nativism and isomorphism principle**.',
       simpleIntro:
         'When the duck-rabbit flips, what caused it? One old psychological camp (empiricists like Hermann von Helmholtz) said your brain takes raw meaningless patches of light and rapidly "interprets" them, like a detective solving clues. Another camp (Gestalt psychologists like Wolfgang Köhler) said no—your brain automatically locks onto built-in whole patterns mirroring the physical world. Unit 2 watches Wittgenstein gently step outside both camps, showing why calling aspect-seeing an "interpretation" or a "brain-copy" misses what actually happens when we look.',
+      simpleIntroHi:
+        'जब duck-rabbit पलटता है, तो इसके पीछे क्या कारण होता है? एक पुराने मनोवैज्ञानिक खेमे (Hermann von Helmholtz जैसे empiricists) ने कहा कि दिमाग आंखों से मिले कच्चे रंगों के धब्बों को लेकर जासूस की तरह तुरंत ’interpret’ करता है। दूसरे खेमे (Wolfgang Köhler जैसे Gestalt theorists) ने कहा कि नहीं — दिमाग खुद-ब-खुद पूरे पैटर्न को पकड़ लेता है जो बाहर की चीज़ों की नकल जैसा होता है। Unit 2 दिखाता है कि Wittgenstein कैसे इन दोनों खेमों से बाहर निकल जाते हैं, और साबित करते हैं कि देखने को ’interpretation’ या ’brain-copy’ कहना असली घटना से चूक जाता है।',
       readingGuides: [
         {
           citation: 'Wittgenstein, L. (1984) — Philosophical Investigations, Part II, §xi (pp. 202–213)',
@@ -249,6 +287,10 @@ const suite: CourseStudySuite = {
             'When you interpret a blurred photo, you pause, guess, and weigh evidence: "Maybe that shadow is a cat." Yet when the duck-rabbit flips, you don’t guess—you directly see a rabbit! Wittgenstein points out that calling every act of seeing an "interpretation" stretches the word until it breaks, and criticizes psychological theories that invent invisible mental copies to explain the flip.',
           deepInsight:
             'In these middle pages of PI II §xi, Wittgenstein targets both Helmholtzian unconscious inference and Köhler’s Gestalt theory of a newly emerging "visual organization." Arguing that interpreting means forming a testable hypothesis whereas seeing is an immediate perceptual state, Wittgenstein dissolves the false dilemma between raw sense-data plus cognitive judgment on one hand, and reified inner Gestalt pictures on the other.',
+          simpleTakeawayHi:
+            'जब आप कोई धुंधली फोटो interpret करते हैं, तो आप रुकते हैं, अंदाज़ा लगाते हैं और सबूत तौलते हैं: ’शायद वह परछाईं बिल्ली है।’ लेकिन जब duck-rabbit पलटता है, तो आप अंदाज़ा नहीं लगाते — आपको सीधे खरगोश दिखता है! Wittgenstein साफ करते हैं कि हर बार देखने को ’interpretation’ कहना उस शब्द को इतना खींचना है कि वह टूट जाए, और वे उन सिद्धांतों की आलोचना करते हैं जो दिमाग के अंदर अदृश्य नकलें गढ़ते हैं।',
+          deepInsightHi:
+            '*PI* II §xi के इन मध्य पृष्ठों में Wittgenstein Helmholtz के unconscious inference और Köhler के Gestalt ’visual organization’ सिद्धांत दोनों पर निशाना साधते हैं। यह तर्क देकर कि interpreting का मतलब एक जांचने योग्य hypothesis बनाना है जबकि seeing एक तात्कालिक अवस्था है, वे कच्चे sense-data व संज्ञानात्मक निर्णय बनाम मन में रचे गए आंतरिक Gestalt चित्रों के झूठे द्वंद्व को भंग कर देते हैं।',
         },
         {
           citation: 'Stromberg, W. H. (1980) — Nativism–Empiricism Controversy [Part 1: Framing]',
@@ -256,6 +298,10 @@ const suite: CourseStudySuite = {
             'For over a century, psychologists fought over a classic nature-versus-nurture question about eyesight: are we born with built-in pattern detectors (nativism), or do we learn to piece sensations together through experience (empiricism)? Stromberg sets up how Wittgenstein steps into this fierce scientific standoff—not to pick a winning team, but to expose a mistake both sides share.',
           deepInsight:
             'Stromberg frames the historical impasse between nativist Gestalt psychology and empiricist associationism/Helmholtzian inference. Both traditions presuppose an inner mental theater where either innate physiological structures or learned interpretive hypotheses mediate between bare sensory impressions and meaningful perceptual awareness—setting the stage for Wittgenstein’s grammatical therapy.',
+          simpleTakeawayHi:
+            'सौ से ज़्यादा सालों तक मनोवैज्ञानिक इस classic nature-versus-nurture सवाल पर लड़ते रहे: क्या हम आंखों में जन्मजात pattern detectors लेकर पैदा होते हैं (nativism), या हम अनुभव से छोटे-छोटे संवेदनों को जोड़ना सीखते हैं (empiricism)? Stromberg दिखाते हैं कि Wittgenstein इस तीखे वैज्ञानिक झगड़े में किसी एक टीम को जिताने नहीं उतरते, बल्कि उस एक साझा गलती को पकड़ने उतरते हैं जो दोनों टीमें कर रही थीं।',
+          deepInsightHi:
+            'Stromberg nativist Gestalt मनोविज्ञान और empiricist associationism/Helmholtzian inference के बीच के ऐतिहासिक गतिरोध को सामने रखते हैं। दोनों परंपराएं एक आंतरिक मानसिक रंगमंच मानकर चलती हैं जहाँ या तो जन्मजात शारीरिक संरचनाएं या सीखे हुए व्याख्यात्मक अनुमान कोरे संवेदी प्रभावों और अर्थपूर्ण बोध के बीच मध्यस्थता करते हैं — और यहीं Wittgenstein की grammatical therapy की ज़मीन तैयार होती है।',
         },
         {
           citation: 'Stromberg, W. H. (1980) — Nativism–Empiricism Controversy [Part 2: Critique of Dualism]',
@@ -263,6 +309,10 @@ const suite: CourseStudySuite = {
             'Why did both nativists and empiricists keep talking past each other? Stromberg highlights that both camps assumed our eyes start with flat, meaningless blobs of color that somehow need to be "dressed up" into three-dimensional objects inside the mind. Once you reject that two-step picture of seeing, the whole tug-of-war begins to unravel.',
           deepInsight:
             'Examining the shared conceptual assumptions of the two camps, Stromberg shows how Wittgenstein diagnoses a flawed foundational premise: the myth of raw, uninterpreted sensory data requiring inner cognitive or physiological organization. By analyzing how we actually teach and use perceptual concepts, Wittgenstein reveals that seeing objects is grammatically primary, not reconstructed from bare sense-impressions.',
+          simpleTakeawayHi:
+            'दोनों nativist और empiricist खेमे एक-दूसरे की बात क्यों नहीं समझ पा रहे थे? Stromberg उभारते हैं कि दोनों ही मान बैठे थे कि हमारी आंखें शुरुआत में रंगों के चपटे, बेमतलब धब्बे देखती हैं जिन्हें मन के अंदर सजाकर तीन-आयामी चीज़ें बनाना पड़ता है। जैसे ही आप देखने की इस दो-चरणीय तस्वीर को नकारते हैं, पूरी रस्साकशी खुद ही ढीली पड़ने लगती है।',
+          deepInsightHi:
+            'दोनों पक्षों की साझा वैचारिक मान्यताओं की जांच करते हुए Stromberg दिखाते हैं कि Wittgenstein एक दोषपूर्ण बुनियादी आधार को पकड़ते हैं: कच्चे, अन-व्याख्यायित sensory data का मिथक जिसे आंतरिक संज्ञानात्मक या शारीरिक संगठन की ज़रूरत हो। यह विश्लेषण करके कि हम बोध संबंधी अवधारणाएं कैसे सिखाते और इस्तेमाल करते हैं, Wittgenstein उजागर करते हैं कि चीज़ों को सीधे देखना व्याकरणिक रूप से प्राथमिक है, कोरे प्रभावों से जोड़ा गया निर्माण नहीं।',
         },
         {
           citation: 'Stromberg, W. H. (1980) — Nativism–Empiricism Controversy [Part 3: Outgrowing the Debate]',
@@ -270,6 +320,10 @@ const suite: CourseStudySuite = {
             'In the end, Stromberg explains how Wittgenstein helps us "outgrow" the nativism-versus-empiricism fight altogether. Instead of guessing about hidden mental wiring or unconscious guesses, Wittgenstein asks us to look at how children learn words, recognize faces, and react to pictures in real life—showing perception as a natural skill woven into human culture.',
           deepInsight:
             'Stromberg concludes that PI II §xi (pp. 208–213) dissolves rather than solves the nativism–empiricism controversy by relocating perceptual meaning from hidden brain-isomorphisms or unconscious inferences to public criteria, primitive behavioral reactions, and learned mastery of perceptual concepts within a form of life.',
+          simpleTakeawayHi:
+            'आखिर में Stromberg समझाते हैं कि Wittgenstein हमें nativism बनाम empiricism की लड़ाई से पूरी तरह ’आगे बढ़ना’ (outgrow) सिखाते हैं। छिपी हुई दिमागी वायरिंग या अचेतन अटकलों के बारे में अंदाज़े लगाने के बजाय, Wittgenstein कहते हैं कि देखो बच्चे कैसे शब्द सीखते हैं, चेहरे पहचानते हैं और तस्वीरों पर प्रतिक्रिया देते हैं — देखना एक प्राकृतिक कौशल है जो मानवीय संस्कृति में बुना हुआ है।',
+          deepInsightHi:
+            'Stromberg निष्कर्ष निकालते हैं कि *PI* II §xi (pp. 208–213) nativism–empiricism विवाद को सुलझाने के बजाय भंग कर देता है, क्योंकि यह बोध के अर्थ को छिपे brain-isomorphisms या अचेतन अनुमानों से हटाकर सार्वजनिक मानदंडों, सहज व्यवहारिक प्रतिक्रियाओं और जीवन के रूप के भीतर सीखी गई दक्षता पर ले आता है।',
         },
         {
           citation: 'Ayob, G. (2009) — Köhler’s Isomorphism Principle',
@@ -277,6 +331,10 @@ const suite: CourseStudySuite = {
             'Gestalt pioneer Wolfgang Köhler thought that when you see a duck-rabbit flip, a matching physical pattern in your brain literally rearranges itself—mirroring the shape you see, like a rubber stamp. Ayob walks through Wittgenstein’s sharp pushback: a brain state isn’t a little picture inside your skull, and confusing neural processes with visual meaning leads psychology into a logical dead end.',
           deepInsight:
             'Ayob provides a close reading of Wittgenstein’s critique of Köhler’s principle of psychophysical isomorphism—the hypothesis that phenomenal visual organization mirrors structural electrical fields in the cerebral cortex. Ayob demonstrates why Wittgenstein rejects "inner organization" as a coherent explanatory category for aspect-perception: visual organization is not an additional inner object alongside lines and colors, nor can neural topology explain conceptual seeing-as.',
+          simpleTakeawayHi:
+            'Gestalt के अगुआ Wolfgang Köhler को लगता था कि जब आप duck-rabbit पलटते देखते हैं, तो आपके दिमाग में भी बिल्कुल वैसा ही एक भौतिक पैटर्न खुद को दोबारा सजाता है — मानो रबर की मुहर की तरह। Ayob Wittgenstein के तीखे जवाब को बारीकी से दिखाती हैं: दिमाग की कोई अवस्था खोपड़ी के अंदर रखी छोटी सी तस्वीर नहीं है, और तंत्रिका प्रक्रियाओं को दृश्य अर्थ मान लेना मनोविज्ञान को एक तार्किक बंद गली में ले जाता है।',
+          deepInsightHi:
+            'Ayob Köhler के psychophysical isomorphism सिद्धांत — यानी कि दृश्य संगठन मस्तिष्क के कोर्टेक्स में विद्युत क्षेत्रों की संरचना का प्रतिबिंब है — पर Wittgenstein की आलोचना की सूक्ष्म पड़ताल करती हैं। Ayob दिखाती हैं कि Wittgenstein aspect-perception की व्याख्या के रूप में ’inner organization’ को क्यों खारिज करते हैं: दृश्य संगठन रेखाओं व रंगों के साथ रखा कोई अतिरिक्त आंतरिक पदार्थ नहीं है, और न ही तंत्रिका टोपोलॉजी वैचारिक seeing-as को समझा सकती है।',
         },
       ],
       concepts: [
@@ -284,6 +342,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Helmholtz’s Empiricist Approach vs. Wittgenstein’s Critique of “Interpretation” (*PI* II §xi, pp. 202–213)',
           tier: 'Basic',
+          simpleBasicsHi:
+            '19वीं सदी के empiricist **Hermann von Helmholtz** मानते थे कि आंख पहले प्रकाश के अलग-अलग बिंदुओं को पकड़ती है, और फिर मन पिछले अनुभव से तेज़ **अचेतन अनुमान (*unbewusste Schlüsse*)** लगाकर उन्हें **interpret (*deuten*)** करता है। मानिए कोहरे में आपको एक धुंधला आकार दिखे और आप सोचें ’शायद यह भालू है, या पेड़ का ठूंठ’ — यह *interpretation* है; लेकिन duck-rabbit में आप अंदाज़ा नहीं लगाते, बल्कि सीधे खरगोश देख लेते हैं!',
+          simpleDeepHi:
+            '*PI* II §xi (p. 212) में Wittgenstein Helmholtz के खिलाफ तीन बड़े तर्क देते हैं: पहला, देखना एक अवस्था (**state / *Zustand***) है जबकि व्याख्या करना एक काम या सोच (**action / *Handlung***) है; दूसरा, हर व्याख्या को गलत साबित किया जा सकता है पर aspect-seeing कोई परिकल्पना नहीं है; और तीसरा, इन दोनों के नीचे कोई तटस्थ, अर्थ-हीन कच्चा sense-datum छिपा नहीं बैठा है।',
           layer1_whatIsIt:
             'Classical nineteenth-century sensory empiricism—exemplified by **Hermann von Helmholtz**—analyzes perception into two stages: first, the eye receives **atomistic, pre-semantic retinal sensations** (raw points of light and color); second, the mind performs rapid **unconscious inferences (*unbewusste Schlüsse*)** based on past experience to **interpret (*deuten*)** those raw signals as 3D objects, ducks, or rabbits. In ***PI* II §xi (pp. 202–213)**, Wittgenstein demolishes this model by proving that **seeing an aspect is grammatically *not* an interpretation**!',
           layer2_whyItMattersAndAnalogy:
@@ -301,6 +363,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Köhler’s Gestalt Approach & The Critique of Isomorphism (*PI* II §xi & Ayob 2009)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '**Wolfgang Köhler की Gestalt psychology** ने Helmholtz के टुकड़ों वाले मॉडल के खिलाफ बगावत की और कहा कि हमें पहले छोटे बिंदु नहीं बल्कि पूरा आकार (**wholes precede parts**) दिखता है — जैसे शतरंज का उस्ताद बिखरी लकड़ी नहीं बल्कि सीधे ’तिरछी शह’ देखता है। लेकिन Köhler ने आगे बढ़कर यह मान लिया कि देखने में बदलाव का मतलब दिमाग के cortex में भी बिल्कुल वैसी ही **isomorphism** यानी मिलती-जुलती तस्वीर बनना है।',
+          simpleDeepHi:
+            'Wittgenstein और Gloria Ayob (2009) Köhler की इस **inner-object trap** को पकड़ते हैं: Köhler दृश्य **organization (*Organisation*)** को भी रंग या आकार जैसा कोई अंदरूनी गुण मान बैठते हैं, मानो तस्वीर के ऊपर कोई अदृश्य संगठन चिपका हो। असल बात यह है कि *cortical isomorphism* सिर्फ एक तंत्रिका घटना बता सकती है, यह नहीं कि कोई इंसान एक रेखाचित्र को ’बत्तख’ या ’चेहरे’ की तरह समझने की वैचारिक क्षमता कैसे रखता है।',
           layer1_whatIsIt:
             '**Wolfgang Köhler’s Gestalt psychology** rebelled against Helmholtzian atomism by insisting that **wholes precede parts**: we never experience isolated neutral dots of color and then infer a cube or a face; rather, our perceptual field is **innately and holistically organized** into **figure-ground**, **convex-concave**, and dynamic **Gestalten**. To explain *how* this organization happens, Köhler proposed the **Principle of Psychophysical Isomorphism (*Isomorphie*)**: structured phenomenological experience directly mirrors **topological/electrical field organization in the cerebral cortex**. In ***PI* II §xi (pp. 205–209)** and **Gloria Ayob (2009)**, Wittgenstein applauds Gestalt holism yet sharply criticizes Köhler for treating **“visual organization”** as a ghostly inner property alongside color and shape!',
           layer2_whyItMattersAndAnalogy:
@@ -318,6 +384,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Outgrowing the Nativism–Empiricism Controversy (Stromberg 1980 & *PI* II §xi, pp. 208–213)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'W. H. Stromberg (1980) दिखाते हैं कि Wittgenstein कैसे **Empiricism** (Helmholtz: सीखे हुए अचेतन अनुमान) और **Nativism** (Köhler: जन्मजात दिमागी व्यवस्था) के पूरे झगड़े से ऊपर उठ जाते हैं। यह ऐसा है जैसे दो मैकेनिक लड़ें कि घड़ी वक्त जन्मजात कंपन से बताती है या बैटरी के पुराने अनुभव से — और यह भूल जाएं कि ’वक्त बताना’ पुर्जों के अंदर छिपी कोई चीज़ नहीं, बल्कि हमारा साझा सामाजिक नियम है!',
+          simpleDeepHi:
+            'Stromberg के मुताबिक दोनों खेमों की साझा गलती यह है कि वे देखने को एक छिपी हुई अंदरूनी मशीन की तरह देखते हैं। Wittgenstein इस बहस को हल करने के बजाय पीछे छोड़ देते हैं: aspect-seeing कोई दिमागी नकल या गुप्त अनुमान नहीं, बल्कि **grammatical criteria, वैचारिक पकड़ और सार्वजनिक अभिव्यक्तियों** पर टिका है जिन्हें हम भाषा और व्यवहार में सीखते हैं।',
           layer1_whatIsIt:
             'In **“Wittgenstein and the nativism–empiricism controversy” (1980)**, **W. H. Stromberg** demonstrates how Wittgenstein’s account of aspect-seeing **outgrows** the entire classical tug-of-war between **Empiricism (Helmholtz: experience + learned unconscious inference)** and **Nativism (Köhler/Gestalt: innate cortical organization)**. Rather than picking one causal mechanism over the other, Wittgenstein shifts the battlefield from **hidden internal mechanisms** (whether innate brain fields or rapid learned inferences) to **grammatical criteria in public human practice**: what a perceiver can *do*, *know*, and *express* when confronted with a figure.',
           layer2_whyItMattersAndAnalogy:
@@ -422,6 +492,8 @@ const suite: CourseStudySuite = {
         'Explores how aspect-perception illuminates **novelty, surprise, and necessity in mathematics** and **rule-following** through **Juliet Floyd (2012)** (*“On being surprised: Wittgenstein on aspect perception, logic, and mathematics”*), **Michael Hymers (2021)** (*“Wittgenstein on aspect-recognition in philosophy and mathematics”*), and **James Connelly (2025)** (*“Aspect perception and rule-following in Wittgenstein’s Philosophical Investigations”*).',
       simpleIntro:
         'Think back to the moment a tricky math puzzle suddenly clicked—a scattered pile of numbers or shapes abruptly snapped into a crystal-clear pattern! Unit 3 brings Wittgenstein’s aspect-seeing straight into logic and mathematics. Why can a math proof genuinely surprise us if its conclusion was supposedly locked inside the rules from the start? Through essays by Juliet Floyd, Michael Hymers, and James Connelly, you explore how noticing a new aspect explains mathematical discovery, why proofs feel both inventive and ironclad, and how rule-following itself relies on seeing patterns together.',
+      simpleIntroHi:
+        'उस पल को याद कीजिए जब गणित की कोई मुश्किल पहेली अचानक समझ आ गई — बिखरे हुए नंबर या आकृतियां एक झटके में साफ पैटर्न में बदल गईं! Unit 3 Wittgenstein के aspect-seeing को सीधे logic और mathematics के अंदर ले आता है। अगर गणित के नियम शुरू से तय हैं, तो कोई math proof हमें सचमुच हैरान कैसे कर सकता है? Juliet Floyd, Michael Hymers और James Connelly के निबंधों से आप समझते हैं कि नया aspect दिखना कैसे गणितीय खोज को समझाता है, क्यों proofs हमें नए भी लगते हैं और पक्के भी, और किसी नियम (rule-following) को पकड़ने में पैटर्न देखने की क्या भूमिका है।',
       readingGuides: [
         {
           citation: 'Floyd, J. (2012) — On Being Surprised: Aspect Perception, Logic, and Mathematics',
@@ -429,6 +501,10 @@ const suite: CourseStudySuite = {
             'If 2 + 2 = 4 is a fixed rule, how can a math proof ever feel like a shock or a creative breakthrough? Juliet Floyd shows that solving a proof works just like noticing a hidden face in a puzzle drawing: you rearrange familiar lines and symbols until a brand-new connection flashes into view, leaving you genuinely surprised by what was right in front of you.',
           deepInsight:
             'Floyd connects PI II §xi directly to Wittgenstein’s Remarks on the Foundations of Mathematics, resolving the paradox of mathematical necessity and novelty. Far from reducing math to arbitrary convention or Platonist discovery of pre-existing truths, she shows that a proof reorganizes our conceptual landscape—bringing a new aspect of a rule or figure into focus and forging a fresh normative standard.',
+          simpleTakeawayHi:
+            'अगर 2 + 2 = 4 एक तय नियम है, तो किसी गणितीय proof को देखकर चौंक जाना या कुछ नया खोजने जैसा क्यों लगता है? Juliet Floyd दिखाती हैं कि किसी proof को हल करना बिल्कुल किसी पहेली वाले चित्र में छिपा चेहरा खोजने जैसा है: आप जाने-पहचाने चिह्नों और लकीरों को इस तरह सजाते हैं कि अचानक एक बिल्कुल नया जुड़ाव चमक उठता है, और जो सामने ही रखा था वह आपको हैरान कर देता है।',
+          deepInsightHi:
+            'Floyd *PI* II §xi को सीधे Wittgenstein की *Remarks on the Foundations of Mathematics* से जोड़ती हैं, ताकि गणितीय आवश्यकता और नवीनता के विरोधाभास को सुलझाया जा सके। गणित को मनमानी परंपरा या पहले से मौजूद प्लेटोनिस्ट सत्य की खोज मानने के बजाय वह दिखाती हैं कि एक proof हमारे वैचारिक परिदृश्य को पुनर्गठित करता है — किसी नियम के नए aspect को सामने लाकर एक नया मानक गढ़ता है।',
         },
         {
           citation: 'Connelly, J. (2025) — Aspect Perception and Rule-Following [Author Context]',
@@ -436,6 +512,10 @@ const suite: CourseStudySuite = {
             'When someone writes "2, 4, 6, 8..." how do we all naturally know to say "10" next instead of "100"? James Connelly links Wittgenstein’s famous puzzle about following rules to his later chapters on aspect-seeing, asking what lets human beings catch the same pattern without needing an endless handbook of extra instructions.',
           deepInsight:
             'Connelly situates the rule-following considerations of PI §§138–242 alongside the aspect-perception remarks of PI II §xi, framing a unified inquiry into how normative agreement is sustained without Platonist "rails laid to infinity" or skeptical nihilism.',
+          simpleTakeawayHi:
+            'जब कोई लिखता है ’2, 4, 6, 8...’, तो हम सब अपने-आप ’10’ क्यों बोलते हैं, ’100’ क्यों नहीं? James Connelly नियम मानने (following rules) वाली Wittgenstein की मशहूर पहेली को उनके बाद वाले aspect-seeing के अध्यायों से जोड़ते हैं, और पूछते हैं कि बिना किसी अनंत निर्देश-पुस्तिका के भी इंसान एक ही पैटर्न को कैसे पकड़ लेते हैं।',
+          deepInsightHi:
+            'Connelly *PI* §§138–242 के rule-following विमर्श को *PI* II §xi की aspect-perception टिप्पणियों के बगल में रखते हैं, और यह एकीकृत जांच शुरू करते हैं कि बिना प्लेटोनिस्ट ’अनंत पटरियों’ या संदेहवादी शून्य के भी मानक सहमति कैसे कायम रहती है।',
         },
         {
           citation: 'Connelly, J. (2025) — Aspect Perception and Rule-Following [Publication Framing]',
@@ -443,6 +523,10 @@ const suite: CourseStudySuite = {
             'This recent study re-reads the two halves of Wittgenstein’s Philosophical Investigations side by side. Too often, scholars read the first half (about rules and language) and the back section (about seeing ducks and rabbits) as separate books. Connelly argues they are two windows onto the exact same human capacity.',
           deepInsight:
             'Published in Philosophical Investigations, Connelly’s intervention challenges the long-standing bifurcation in Wittgenstein scholarship between the rule-following sections of Part I and the philosophy of psychology in Part II, showing their structural interdependence.',
+          simpleTakeawayHi:
+            'यह हालिया अध्ययन *Philosophical Investigations* के दोनों हिस्सों को एक साथ रखकर पढ़ता है। अक्सर विद्वान पहले हिस्से (नियम और भाषा) और आखिरी हिस्से (बत्तख और खरगोश देखना) को दो अलग किताबों की तरह पढ़ते हैं। Connelly का तर्क है कि वे एक ही मानवीय क्षमता को देखने की दो खिड़कियां हैं।',
+          deepInsightHi:
+            '*Philosophical Investigations* पर केंद्रित Connelly का यह हस्तक्षेप Wittgenstein के अध्ययन में लंबे समय से चली आ रही इस दरार को चुनौती देता है कि Part I के rule-following और Part II के दर्शन-मनोविज्ञान अलग-अलग हैं, और उनकी संरचनात्मक परस्पर निर्भरता को साबित करता है।',
         },
         {
           citation: 'Connelly, J. (2025) — Aspect Perception: Seeing the Pattern',
@@ -450,6 +534,10 @@ const suite: CourseStudySuite = {
             'Think of learning to continue a musical tune or a number series: you don’t calculate every next step using a giant internal manual; you hear or see "how it goes on." Connelly highlights how noticing an aspect captures that immediate, trained grip on a pattern—an ability that isn’t mechanical guesswork, yet isn’t blind luck either.',
           deepInsight:
             'Connelly argues that grasping a rule in the "flash" of understanding resembles dawning-aspect perception: it exhibits the same fusion of immediacy and conceptual articulation, resisting both causal-dispositionalist reduction and mentalistic "super-interpretations."',
+          simpleTakeawayHi:
+            'किसी संगीत की धुन या नंबरों की कतार को आगे बढ़ाना सीखने की सोचिए: आप हर अगले कदम के लिए दिमाग में कोई भारी-भरकम मैनुअल नहीं खोलते; आप सुनकर या देखकर पकड़ लेते हैं कि ’यह आगे कैसे बढ़ेगा।’ Connelly बताते हैं कि एक झटके में नियम समझ आना उसी तुरंत और सधी हुई aspect-पकड़ जैसा है — न तो यांत्रिक तुक्का, न ही अंधा संयोग।',
+          deepInsightHi:
+            'Connelly तर्क देते हैं कि समझ की ’चमक’ में किसी नियम को पकड़ना dawning-aspect perception जैसा है: इसमें तात्कालिकता और वैचारिक स्पष्टता का वही मेल दिखता है जो कारण-आधारित अपचयनवाद और मानसिक ’सुपर-व्याख्याओं’ दोनों का विरोध करता है।',
         },
         {
           citation: 'Connelly, J. (2025) — Rule-Following Without Endless Rules',
@@ -457,6 +545,10 @@ const suite: CourseStudySuite = {
             'If every rule needed another rule to tell you how to apply it, you would be stuck forever! Connelly shows how Wittgenstein escapes this infinite loop: shared training, natural reactions, and aspect-seeing allow us to recognize "doing the same thing" right on the spot in math and daily life.',
           deepInsight:
             'Addressing the Kripkean skeptical paradox, Connelly contends that aspect-perception clarifies Wittgenstein’s appeal to "blind" obedience and agreement in forms of life—not as unthinking conditioning, but as cultivated perceptual-practical attunement to normative regularities.',
+          simpleTakeawayHi:
+            'अगर हर नियम को यह बताने के लिए एक और नियम चाहिए कि उसे लागू कैसे करना है, तो आप अनंत चक्कर में फंस जाएंगे! Connelly दिखाते हैं कि Wittgenstein इस लूप से कैसे बाहर निकलते हैं: साझा प्रशिक्षण, प्राकृतिक प्रतिक्रियाएं और aspect-seeing हमें गणित और रोज़मर्रा के जीवन में तुरंत पहचानने देते हैं कि ’वही काम दोहराना’ क्या है।',
+          deepInsightHi:
+            'Kripke के संदेहवादी विरोधाभास का जवाब देते हुए Connelly कहते हैं कि aspect-perception Wittgenstein के ’अंधे’ पालन और जीवन-शैली में सहमति के तर्क को साफ करता है — बिना सोचे रटने के रूप में नहीं, बल्कि मानक नियमितताओं के प्रति विकसित संवेदी-व्यावहारिक तालमेल के रूप में।',
         },
         {
           citation: 'Connelly, J. (2025) — Unifying PI Part I and Part II',
@@ -464,6 +556,10 @@ const suite: CourseStudySuite = {
             'Bringing both halves of Wittgenstein’s masterpiece together, Connelly concludes that seeing patterns and using words meaningfully are sister skills. Whether you are reading a street sign, checking a math equation, or spotting a rabbit in a sketch, your mind moves fluidly inside shared human practices.',
           deepInsight:
             'By integrating rule-following and aspect-perception within Philosophical Investigations, Connelly demonstrates how Wittgenstein overcomes rigid empiricist/rationalist divides across both semantics and epistemology—grounding mathematical and linguistic normativity in shared human responsiveness.',
+          simpleTakeawayHi:
+            'Wittgenstein की इस महान किताब के दोनों हिस्सों को जोड़ते हुए Connelly निष्कर्ष निकालते हैं कि पैटर्न देखना और शब्दों का सही इस्तेमाल करना सगी बहनों जैसे कौशल हैं। चाहे आप सड़क का चिह्न पढ़ रहे हों, गणित का समीकरण जांच रहे हों या स्केच में खरगोश ढूंढ रहे हों, आपका मन साझा इंसानी अभ्यासों के भीतर ही लचीले ढंग से काम करता है।',
+          deepInsightHi:
+            '*Philosophical Investigations* के भीतर rule-following और aspect-perception को एक करके Connelly दिखाते हैं कि Wittgenstein semantics और epistemology दोनों में कठोर empiricist/rationalist बंटवारे से बाहर निकल जाते हैं — और गणितीय व भाषायी नियमों की नींव साझा मानवीय संवेदनशीलता में रखते हैं।',
         },
         {
           citation: 'Hymers, M. (2021) — Wittgenstein on Aspect-Recognition [Author & Problem]',
@@ -471,6 +567,10 @@ const suite: CourseStudySuite = {
             'Michael Hymers zooms in on a striking phrase Wittgenstein uses: not just "noticing" an aspect, but recognizing it in philosophy and mathematics. Why does a sharp philosophical example—like comparing language to a toolbox—suddenly clear away years of confusion the same way spotting a triangle inside a hexagon solves a geometry problem?',
           deepInsight:
             'Hymers investigates "aspect-recognition" across Wittgenstein’s philosophical method and philosophy of mathematics, asking how therapeutic comparisons and mathematical proofs alike achieve rational persuasion without deductive coercion.',
+          simpleTakeawayHi:
+            'Michael Hymers एक खास वाक्यांश पर ध्यान देते हैं जो Wittgenstein इस्तेमाल करते हैं: सिर्फ किसी aspect को ’नोटिस करना’ नहीं, बल्कि दर्शन और गणित में उसे ’पहचानना’ (aspect-recognition)। भाषा की तुलना टूलबॉक्स से करने जैसा एक सटीक उदाहरण वर्षों की उलझन को ठीक वैसे ही क्यों साफ कर देता है जैसे किसी षट्भुज के अंदर एक त्रिभुज देख लेने से ज्यामिति का सवाल हल हो जाता है?',
+          deepInsightHi:
+            'Hymers Wittgenstein के दार्शनिक तरीके और गणित-दर्शन में ’aspect-recognition’ की जांच करते हैं, और पूछते हैं कि बिना deductive ज़ोर-ज़बरदस्ती के therapeutic तुलनाएं और गणित के proofs दोनों तार्किक विश्वास कैसे पैदा करते हैं।',
         },
         {
           citation: 'Hymers, M. (2021) — Aspect-Recognition in Philosophy and Mathematics (pp. 71–98)',
@@ -478,6 +578,10 @@ const suite: CourseStudySuite = {
             'Hymers shows that Wittgenstein treats philosophical confusion like staring at a puzzle picture the wrong way. A good philosophical remark doesn’t pile up new hidden facts; it shifts your angle of vision so the knot untangles itself—just as drawing one helpful dotted line across a geometric shape instantly makes a hard theorem obvious.',
           deepInsight:
             'Hymers argues that Wittgenstein’s "perspicuous presentation" (übersichtliche Darstellung) in philosophy and his account of mathematical proof share a common grammar of aspect-recognition: both rearrange already-visible elements to produce a non-inferential shift in conceptual orientation, illuminating necessity without metaphysical dogmatism.',
+          simpleTakeawayHi:
+            'Hymers दिखाते हैं कि Wittgenstein दार्शनिक उलझन को एक पहेली-चित्र को गलत कोण से घूरने जैसा मानते हैं। एक अच्छी दार्शनिक टिप्पणी कोई नए गुप्त तथ्य इकट्ठा नहीं करती; वह आपके देखने का नज़रिया मोड़ देती है ताकि गांठ अपने-आप खुल जाए — ठीक वैसे ही जैसे एक ज्यामितीय आकृति के बीच एक मददगार बिंदुवार रेखा खींचने से कठिन प्रमेय तुरंत साफ हो जाता है।',
+          deepInsightHi:
+            'Hymers तर्क देते हैं कि दर्शन में Wittgenstein की ’perspicuous presentation’ (*übersichtliche Darstellung*) और गणितीय proof का उनका तरीका aspect-recognition के एक ही व्याकरण को साझा करते हैं: दोनों पहले से दिख रहे तत्वों को इस तरह सजाते हैं कि बिना अनुमान के वैचारिक दिशा बदल जाती है और बिना metaphysical हठ के necessity साफ दिखती है।',
         },
       ],
       concepts: [
@@ -485,6 +589,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Novelty, Surprise, and Necessity in Mathematics via Aspect-Seeing (Floyd 2012)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'गणित में एक अनोखी पहेली है: अगर 5 × 5 = 25 या Cantor का diagonal proof कोई बाहर छिपे ग्रह जैसी चीज़ नहीं हैं, बल्कि ज़रूरी नियम हैं, तो फिर कोई proof देखकर हमें इतनी **surprise और novelty** क्यों महसूस होती है? Juliet Floyd (2012) बताती हैं कि proof से पहले सारे चिह्न सामने ही थे, लेकिन proof उन्हें इस तरह सजाता है कि उनके बीच एक नया संबंध — एक नया **aspect** — चमक उठता है।',
+          simpleDeepHi:
+            'Floyd (2012) Platonism (कि हम किसी आसमानी गणितीय वस्तु से टकराते हैं) और कच्चे Empiricism दोनों को नकारती हैं। उनके मुताबिक गणितीय **novelty** चिह्नों के नए पैटर्न (internal relation) को देखने से आती है, और **necessity** तब पक्की होती है जब हम उस proof को आगे के काम के लिए एक **paradigm** या नियम के तौर पर अपना लेते हैं।',
           layer1_whatIsIt:
             'Mathematics poses a classic philosophical puzzle: **if mathematical truths are necessary and non-empirical (not discovered like hidden planets), how can a mathematical proof produce genuine *surprise* and *novelty*?** In **“On being surprised: Wittgenstein on aspect perception, logic, and mathematics” (2012)**, **Juliet Floyd** shows how Wittgenstein resolves this paradox via **aspect-dawning (*Aufleuchten eines Aspekts*)**: a mathematical proof does *not* reveal pre-existing Platonic objects; rather, it **rearranges familiar signs and concepts so that a new *aspect* (internal relation) flashes out**, creating both genuine intellectual surprise and a new normative rule of necessity!',
           layer2_whyItMattersAndAnalogy:
@@ -502,6 +610,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Aspect-Recognition in Philosophy and Mathematics (Hymers 2021)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Michael Hymers (2021) बताते हैं कि **aspect-recognition (*Aspekterkennung*)** सिर्फ गणित में नहीं, बल्कि खुद Wittgenstein के दार्शनिक तरीके में भी काम करती है। जैसे किसी उलझी हुई गांठ को न तो काटने की ज़रूरत होती है और न उसमें कोई गुप्त धागा ढूंढने की — बस उसे थोड़ा सा घुमाकर कोई कह दे ’देखो, दोनों सिरे ऐसे मुड़े हैं’ और गांठ खुल जाती है — यही काम गणित में proof और दर्शन में सही उदाहरण करता है।',
+          simpleDeepHi:
+            'Hymers (2021) दो बातों को जोड़ते हैं: गणित में यह Formalists (सिर्फ चिह्न खिसकाना) और Platonists दोनों से बचाकर दिखाता है कि हम पैटर्न की बाध्यकारी ताकत कैसे देखते हैं; वहीं दर्शन में Wittgenstein की **perspicuous representation (*übersichtliche Darstellung*)** हमें उन भ्रामक तस्वीरों से आज़ाद करती है जो हमारी सोच को बांधे रखती हैं।',
           layer1_whatIsIt:
             'In **“Wittgenstein on aspect-recognition in philosophy and mathematics” (2021)**, **Michael Hymers** widens the lens from surprise to **aspect-recognition** (*Aspekterkennung*) as a unifying model for **both mathematical proof and Wittgenstein’s own philosophical method**. Just as a mathematician recognizes a previously hidden structural connection across numbers or diagrams, a philosopher practicing Wittgensteinian therapy seeks a **perspicuous representation (*übersichtliche Darstellung*)** that lets us **see familiar linguistic usages under a clarifying aspect**, dissolving metaphysical bewilderment without inventing new metaphysical theories.',
           layer2_whyItMattersAndAnalogy:
@@ -519,6 +631,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Aspect Perception and Rule-Following in Mathematics (Connelly 2025)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'James Connelly (2025) किताब के पहले हिस्से (**Rule-Following**, *PI* I §§138–242) और दूसरे हिस्से (**Aspect Perception**, *PI* II §xi) के बीच सीधा पुल बनाते हैं। जैसे पगडंडी पर बने एक तीर के निशान को देखकर कोई संदेहवादी पूछे कि ’तुम्हें कैसे पता तीर की नोक की तरफ जाना है, पंख की तरफ नहीं?’, तो हर नियम को समझाने के लिए एक और नियम ढूंढने से अनंत चक्कर लग जाएगा — हम अभ्यास और प्रशिक्षण से सीधे पैटर्न पकड़ लेते हैं।',
+          simpleDeepHi:
+            'Connelly दिखाते हैं कि *PI* I §201 और *PI* II §xi की संरचना बिल्कुल समानांतर है: जैसे किसी aspect को देखना कोई तर्कसंगत **interpretation (*Deutung*)** नहीं है, वैसे ही किसी नियम को पकड़ना भी अंतहीन व्याख्या नहीं है। दोनों ही साझा अभ्यास (shared practice) के भीतर बनी **trained normative responsiveness** पर टिके हैं।',
           layer1_whatIsIt:
             'In **“Aspect perception and rule-following in Wittgenstein’s *Philosophical Investigations*” (2025)**, **James Connelly** builds a direct bridge between **Part I’s rule-following sections (*PI* I §§138–242)** and **Part II §xi’s aspect-perception**. Why can a rule (like *“+ 2”* generating `1000, 1002, 1004…`) guide us immediately without triggering an infinite regress of interpretations (*PI* I §201)? Connelly argues that **following a rule without interpreting** exhibits the exact conceptual structure of **aspect-seeing without interpreting (*Deuten*)**: we immediately **see the sign as pointing in a determinate normative direction** (*continuous aspect perception*), and when a learner suddenly gets a series (*“Now I can go on!”*), that breakthrough closely parallels **aspect-dawning**.',
           layer2_whyItMattersAndAnalogy:
@@ -623,6 +739,8 @@ const suite: CourseStudySuite = {
         'Examines the closing pages of **Wittgenstein’s *Philosophical Investigations* Part II, section xi (pp. 213–217)** alongside **William Day (2012)** (*“Wanting to say something: Aspect blindness and language”*) and **Edward Minar (2012)** (*“The philosophical significance of meaning-blindness”*)—with supporting insights from **Wenzel (2010)** and **Baz (2012)**—to probe learning to see aspects of words and the deep tension between **aspect/meaning blindness** and **meaning as use (*PI* I §43)**.',
       simpleIntro:
         'Could someone speak flawless English—following every dictionary definition and grammar rule—yet feel totally numb to the flavor, warmth, or music of a word? Wittgenstein invents a thought experiment called "aspect-blindness" (and "meaning-blindness") to test what we would lose. Say the word "bank" ten times fast, or compare "March" (the month) with "march!" (a command): for us, words carry living textures and faces. Unit 4, with essays by William Day and Edward Minar, explores whether this felt "atmosphere" of words clashes with Wittgenstein’s famous rule that "meaning is use"—or deepens it.',
+      simpleIntroHi:
+        'क्या कोई व्यक्ति बिना एक भी व्याकरण की गलती किए धाराप्रवाह अंग्रेजी बोल सकता है — हर शब्दकोश का अर्थ जानते हुए — और फिर भी शब्दों के स्वाद, गर्माहट या संगीत से बिल्कुल अनजान रहे? Wittgenstein इसकी जांच करने के लिए ’aspect-blindness’ (और ’meaning-blindness’) का एक विचार-प्रयोग रचते हैं। ’March!’ (आदेश) और ’March’ (महीना) को बोलकर देखिए, या ’Tuesday is fat and Wednesday is lean’: हमारे लिए शब्दों के अपने जीवंत चेहरे और मिज़ाज होते हैं। Unit 4 में William Day और Edward Minar जांचते हैं कि शब्दों का यह एहसास ’meaning is use’ वाले मशहूर सूत्र से टकराता है या उसे और गहरा बनाता है।',
       readingGuides: [
         {
           citation: 'Wittgenstein, L. (1984) — Philosophical Investigations, Part II, §xi (pp. 213–217)',
@@ -630,6 +748,10 @@ const suite: CourseStudySuite = {
             'What if someone could use the duck-rabbit diagram correctly in a biology test, yet never feel it "flip" from duck to rabbit? Wittgenstein calls that "aspect-blindness." Even stranger, what if someone were "meaning-blind"—unable to feel a word’s personality, like saying "Tuesday is fat and Wednesday is lean," or hearing the punchline shift in a pun? They could still pass instructions, yet miss what makes speech feel alive.',
           deepInsight:
             'Wittgenstein pairs Aspektblindheit with "experiencing the meaning of a word" (Bedeutungserlebnis) in the closing pages of PI II §xi. While insisting that an aspect-blind person would not lack ordinary semantic competence, he reveals how secondary sense (e.g., "fat Wednesday"), poetic resonance, and expressive intonation disclose a deeper aesthetic-existential attachment to language.',
+          simpleTakeawayHi:
+            'सोचिए अगर कोई व्यक्ति बायोलॉजी के टेस्ट में duck-rabbit चित्र का सही इस्तेमाल कर ले, लेकिन उसे वह कभी बत्तख से खरगोश में ’पलटता’ हुआ दिखे ही नहीं? Wittgenstein इसे ’aspect-blindness’ कहते हैं। इससे भी अजीब, क्या हो अगर कोई ’meaning-blind’ हो — जो शब्दों का मिज़ाज महसूस न कर पाए, जैसे ’बुधवार मोटा है और मंगलवार पतला’, या किसी शब्द-खेल का अचानक बदलता मज़ा? वह कामकाजी निर्देश तो मान लेगा, पर भाषा की जीवंतता से चूक जाएगा।',
+          deepInsightHi:
+            'Wittgenstein *PI* II §xi के अंतिम पृष्ठों में *Aspektblindheit* को ’शब्द के अर्थ का अनुभव’ (*Bedeutungserlebnis*) के साथ जोड़ते हैं। यह मानते हुए भी कि aspect-blind व्यक्ति में आम भाषाई समझ की कमी नहीं होगी, वे दिखाते हैं कि secondary sense (जैसे ’मोटा बुधवार’), काव्यात्मक गूंज और अभिव्यक्ति वाला लहजा भाषा के प्रति हमारे गहरे aesthetic और existential जुड़ाव को खोलते हैं।',
         },
         {
           citation: 'Day, W. (2012) — Wanting to Say Something: Aspect Blindness and Language',
@@ -637,6 +759,10 @@ const suite: CourseStudySuite = {
             'Have you ever struggled to put a feeling into words, rejected three phrases because "no, that’s not quite what I meant," and finally lit up when you found the exact word? William Day shows that an aspect-blind speaker would never feel that longing or relief. Learning to speak deeply means caring about finding the right word—not just swapping interchangeable labels.',
           deepInsight:
             'Day bridges Wittgenstein’s remarks on aspect-blindness with Stanley Cavell’s philosophy of voice, examining the phenomenon of "wanting to say something" and the "right word." Day argues that experiencing a word’s physiognomy is not a redundant psychological ornament on top of rule-governed use, but essential to owning one’s words and speaking meaningfully with others.',
+          simpleTakeawayHi:
+            'क्या आपने कभी किसी एहसास को शब्दों में ढालने की कोशिश की है, तीन वाक्यों को यह कहकर खारिज किया है कि ’नहीं, मेरा ठीक यह मतलब नहीं था’, और फिर सटीक शब्द मिलते ही चेहरा खिल उठा हो? William Day दिखाते हैं कि एक aspect-blind वक्ता कभी वह तलाश या राहत महसूस नहीं करेगा। गहराई से बोलने का मतलब सही शब्द की तलाश करना है — न कि बस एक जैसे लेबल बदलना।',
+          deepInsightHi:
+            'Day aspect-blindness पर Wittgenstein की टिप्पणियों को Stanley Cavell के वाणी-दर्शन से जोड़ते हैं, और ’कुछ कहने की चाह’ (*wanting to say something*) तथा ’सही शब्द’ की घटना की पड़ताल करते हैं। Day का तर्क है कि किसी शब्द की आकृति का अनुभव नियम-बद्ध उपयोग के ऊपर कोई फालतू मानसिक सजावट नहीं है, बल्कि अपने शब्दों को अपनाने और दूसरों से सार्थक संवाद करने के लिए बुनियादी है।',
         },
         {
           citation: 'Minar, E. (2012) — The Philosophical Significance of Meaning-Blindness',
@@ -644,6 +770,10 @@ const suite: CourseStudySuite = {
             'Earlier in his book, Wittgenstein famously wrote that "the meaning of a word is its use in the language"—not a ghostly feeling in your head. So why does he suddenly seem to praise "experiencing the meaning of a word" at the end? Edward Minar resolves this apparent contradiction: feeling a word’s soul doesn’t create its dictionary meaning, yet it shapes how deeply we inhabit and share our language.',
           deepInsight:
             'Minar confronts the apparent tension between PI I §43 ("meaning is use") and PI II §xi’s exploration of meaning-blindness and sekundäre Bedeutung (secondary sense). He argues that meaning-blindness exposes the limits of purely instrumental, mechanical views of linguistic competence: while experiential attachments do not ground semantic rules, they reveal how deeply our affective and expressive lives are woven into ordinary language.',
+          simpleTakeawayHi:
+            'अपनी किताब की शुरुआत में Wittgenstein ने मशहूर बात कही थी कि ’शब्द का अर्थ भाषा में उसका उपयोग (use) है’ — न कि दिमाग में बैठी कोई धुंधली भावना। तो फिर अंत में वे अचानक ’शब्द के अर्थ को महसूस करने’ की इतनी बात क्यों करते दिखते हैं? Edward Minar इस विरोधाभास को सुलझाते हैं: शब्द की रूह को महसूस करना उसका शब्दकोश वाला अर्थ नहीं बनाता, पर यह तय करता है कि हम अपनी भाषा में कितने गहरे उतरकर जीते हैं।',
+          deepInsightHi:
+            'Minar *PI* I §43 (’meaning is use’) और *PI* II §xi की meaning-blindness व *sekundäre Bedeutung* (secondary sense) की खोज के बीच के ऊपरी तनाव का सामना करते हैं। वे तर्क देते हैं कि meaning-blindness भाषाई दक्षता के विशुद्ध यांत्रिक और उपकरणवादी दृष्टिकोण की सीमाएं उजागर करती है: यद्यपि अनुभवात्मक जुड़ाव अर्थ के नियमों को आधार नहीं देते, वे दिखाते हैं कि हमारा भावनात्मक और अभिव्यक्तिपूर्ण जीवन आम भाषा में कितनी गहराई से गुंथा है।',
         },
       ],
       concepts: [
@@ -651,6 +781,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Aspect Blindness (*Aspektblindheit*) & Experiencing the Meaning of a Word (*PI* II §xi, pp. 213–217)',
           tier: 'Basic',
+          simpleBasicsHi:
+            '*PI* II §xi (pp. 213–217) के चरम पर Wittgenstein **aspect blindness (*Aspektblindheit*)** की कल्पना करते हैं: ऐसा व्यक्ति जो आंख से सही देखता है, नक्शे पढ़ लेता है, लेकिन उसके लिए कभी duck-rabbit पलटता नहीं। इसी से **meaning blindness** जुड़ती है — जैसे कोई शब्द **’March!’** को दस बार दोहराए (कदमताल, महीना, फिर खाली आवाज़), या Wittgenstein का अनोखा वाक्य **’Wednesday is fat and Tuesday is lean’** — एक meaning-blind व्यक्ति इस जीवंत एहसास से वंचित रहेगा।',
+          simpleDeepHi:
+            'Wittgenstein स्पष्ट करते हैं कि aspect-blindness का रिश्ता ’musical ear’ न होने जैसा है। यहाँ वे **secondary sense** (*’बुधवार मोटा है’*) को सामान्य रूपक (metaphor) से अलग करते हैं: रूपक को आप दूसरे शब्दों में समझा सकते हैं, पर secondary sense का स्वाद केवल उस शब्द के खास इस्तेमाल और उसके **word-physiognomy** से ही जुड़ता है।',
           layer1_whatIsIt:
             'In the climax of ***PI* II §xi (pp. 213–217)**, Wittgenstein introduces a radical thought experiment: **aspect blindness (*Aspektblindheit*)**. Could there exist human beings who perceive objects, read blueprints, copy drawings accurately, and obey verbal orders—yet **cannot** experience an aspect dawning (the duck-rabbit never visually flips for them; they treat it merely as an ambiguous sign meaning either duck or rabbit) and **cannot experience the meaning of a word**? Wittgenstein explicitly compares the aspect-blind person to someone **“lacking a musical ear”** (*PI* II §xi, p. 214): they wouldn’t fail at crude physical survival, yet they would miss the expressive, aesthetic, and **physiognomic** life of pictures, music, and words!',
           layer2_whyItMattersAndAnalogy:
@@ -668,6 +802,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'The Tension Between Meaning-Blindness and “Meaning as Use” (Minar 2012 & *PI* I §43)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'पहली नज़र में लगता है कि *PI* II §xi, *PI* I §43 (**’the meaning of a word is its use’**) से टकरा रहा है। इसे दो पियानोवादकों के उदाहरण से समझिए: दोनों बिल्कुल सही सुर और समय पर एक ही धुन बजाते हैं, पर एक यांत्रिक मशीन जैसा लगता है और दूसरा हर सुर में जान डाल देता है — क्या भाव से बजाने का मतलब यह है कि संगीत सिर्फ कोई अंदरूनी भावना है? बिल्कुल नहीं, पर वह मशीनी नियमों से बड़ा है!',
+          simpleDeepHi:
+            'Edward Minar (2012) इस तनाव को साफ सुलझाते हैं: शब्द को महसूस करना (*Bedeutungserlebnis*) शब्द का अर्थ तय नहीं करता (नदी का किनारा और बैंक अलग उपयोग हैं, कोई गुप्त एहसास नहीं)। इसके बजाय **meaning-blindness**, **meaning-as-use** को रोबोटिक behaviorism बनने से बचाती है और दिखाती है कि शब्दों से हमारा लगाव कितना सहज और अभिव्यक्तिपूर्ण है।',
           layer1_whatIsIt:
             'At first glance, ***PI* II §xi (pp. 213–217)** appears to clash violently with ***PI* I §43**, where Wittgenstein famously declares: *“For a large class of cases—though not for all—in which we employ the word ‘meaning’ it can be defined thus: the meaning of a word is its use in the language.”* If **meaning is public use**, why does Part II spend pages probing *“experiencing the meaning of a word”* and **meaning-blindness**? In **“The philosophical significance of meaning-blindness” (2012)**, **Edward Minar** dissolves this apparent contradiction: Wittgenstein is **neither** retreating to private mental feelings **nor** endorsing mechanical behaviorism; rather, meaning-blindness reveals that **human “use” is not robotic rule-execution—it is a lived, expressive attunement to words**.',
           layer2_whyItMattersAndAnalogy:
@@ -685,6 +823,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Learning to See Aspects of Words & “Wanting to Say Something” (Day 2012 & Baz 2012)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'William Day (2012) और Avner Baz (2012) उस जाने-पहचाने पल की जांच करते हैं जब कोई शब्द ’ज़ुबान की नोक पर’ होता है और आप दोस्त के सुझाए शब्दों को ठुकराते हैं — ’नहीं, यह थोड़ा कठोर है, मुझे कुछ शांत शब्द चाहिए!’ सोचिए, सही शब्द मिलने से पहले ही आपको कैसे पता चल जाता है कि फलां शब्द ठीक नहीं बैठ रहा? यह **wanting to say something (*das Sagen-wollen*)** शब्दों के aspects देखने की क्षमता पर निर्भर करता है।',
+          simpleDeepHi:
+            'Day और Baz दिखाते हैं कि एक **aspect-blind** वक्ता शब्दों को बस बदलने लायक टोकन की तरह इस्तेमाल करेगा; वह कभी शब्दों के चेहरों या उनके सूक्ष्म तालमेल को नहीं पकड़ पाएगा। इस तरह शब्दों के aspect को देखना सिखाता है कि भाषा सिर्फ मशीनी नियम-पालन नहीं, बल्कि जीवंत **human attunement** और संवेदनशीलता है।',
           layer1_whatIsIt:
             'In **“Wanting to say something: Aspect blindness and language” (2012)**, **William Day** examines what happens when we struggle to find the right word—**wanting to say something (*das Sagen-wollen*)**—and why **aspect blindness** cripples that capacity. Far from merely missing visual tricks, an aspect-blind speaker would never feel drawn toward one exact word over a near-synonym, nor understand **learning to see aspects of words** (as emphasized also by **Avner Baz 2012**). Day argues that aspect-seeing reveals the **moral and existential stakes of speech**: speaking meaningfully requires **responsiveness and acknowledgment**, not merely firing off syntactically valid sentences.',
           layer2_whyItMattersAndAnalogy:

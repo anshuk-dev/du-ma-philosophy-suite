@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Why do smart philosophers sometimes argue in circles for centuries? Early twentieth-century analytic thinkers suspected the culprit was language itself: messy everyday grammar tricks our minds into inventing fake mysteries. Analytic Philosophy traces this famous "linguistic turn"—a revolution that traded grand, vague system-building for sharp logical and linguistic clarity. In Unit 1, Bertrand Russell and G. E. Moore start from common sense and careful perception to rebuild knowledge from the ground up. In Unit 2, Gilbert Ryle exposes how misleading sentences conjure up imaginary objects out of thin air. In Unit 3, Rudolf Carnap attacks speculative metaphysics as confused poetry, only for W. V. O. Quine to shake up logical empiricism from within. Finally, Unit 4 walks through Ludwig Wittgenstein’s dramatic self-revision—from treating language as a logical picture of facts to seeing it as living everyday "language-games."',
+    simpleOverviewHi:
+      'क्या आपने कभी सोचा है कि इतने बुद्धिमान philosophers कई बार सदियों तक एक ही बहस में गोल-गोल क्यों घूमते रहते हैं? 20वीं सदी की शुरुआत में Analytic Philosophy के thinkers को लगा कि इसकी असली जड़ खुद हमारी भाषा (language) है—क्योंकि रोज़मर्रा की उलझी हुई grammar हमारे दिमाग में नकली रहस्य पैदा कर देती है। इसी सोच से मशहूर "linguistic turn" आया, जिसने बड़े-बड़े अस्पष्ट सिद्धांतों की जगह साफ logic और linguistic clarity को रखा। Unit 1 में Bertrand Russell और G. E. Moore हमारे आम अनुभव (common sense) और perception से ज्ञान की पक्की बुनियाद रखते हैं, जबकि Unit 2 में Gilbert Ryle दिखाते हैं कि भ्रम फैलाने वाले वाक्य (misleading expressions) हवा में नकली चीज़ें कैसे गढ़ लेते हैं। फिर Unit 3 में Rudolf Carnap पुरानी metaphysics को विज्ञान के भेष में कविता बताकर खारिज करते हैं और W. V. O. Quine अंदर से logical empiricism की नींव हिला देते हैं, और आखिर में Unit 4 में Ludwig Wittgenstein भाषा को एक logical picture मानने से लेकर रोज़मर्रा के "language-games" के रूप में देखने तक का अपना बड़ा बदलाव पेश करते हैं।',
     whatIsIt:
       'Analytic Philosophy—as structured in DU M.A. Core DSC 7—traces the twentieth-century **linguistic turn** that transformed philosophy from speculative system-building into rigorous conceptual, logical, and linguistic clarification. Rather than taking grammatical sentences at face value, **Russell, Moore, Ryle, Carnap, Quine, and early-to-later Wittgenstein** ask how language connects to reality, when apparent metaphysical puzzles are merely syntactic illusions, and how meaning lives within public linguistic practices.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'This unit covers the foundations of early analytic epistemology and ontology in **Bertrand Russell**’s *The Problems of Philosophy* (Chapters I, V, IX) and **G. E. Moore**’s *"A Defence of Common Sense"* (1925; in Baldwin 1993). It examines the split between fleeting **sense-data** and inferred physical objects, **knowledge by acquaintance vs. knowledge by description**, Russell’s Platonic-realist **world of universals**, and Moore’s separation of **certainty regarding common-sense truisms** from disagreements over their **correct philosophical analysis**.',
       simpleIntro:
         'Stare at a wooden table across the room: depending on where you stand and how the light hits it, its color looks brown, glossy white, or dark shadow, and its shape looks trapezoidal rather than rectangular. So what do you actually see right now—the solid table itself, or shifting patches of color and feel called "sense-data"? Bertrand Russell kicks off analytic philosophy by turning simple everyday observation into razor-sharp questions about knowledge, description, and abstract ideas like "redness" or "justice." Alongside him, G. E. Moore defends common-sense truths—like "I have two hands"—against skeptics who try to talk us out of what everyone plainly knows.',
+      simpleIntroHi:
+        'कमरे के दूसरे कोने में रखी एक लकड़ी की मेज़ को ध्यान से देखिए: आप कहाँ खड़े हैं और रोशनी कैसे पड़ रही है, इस हिसाब से उसका रंग भूरा, चमकदार सफ़ेद या गहरी परछाईं जैसा दिखता है, और उसका आकार आयत (rectangle) की जगह टेढ़ा-मेढ़ा (trapezoidal) लगता है। तो असल में आप इस वक्त क्या देख रहे हैं—खुद ठोस मेज़, या फिर रंग और अहसास के बदलते हुए धब्बे जिन्हें "sense-data" कहा जाता है? Bertrand Russell ऐसे ही आम अनुभव से शुरुआत करके knowledge, description और "whiteness" या "justice" जैसे abstract ideas (universals) पर तीखे सवाल उठाते हैं। उनके साथ G. E. Moore खड़े होकर उन skeptics को जवाब देते हैं जो "मेरे पास दो हाथ हैं" जैसी सीधी-सादी common-sense सच्चाइयों पर भी शक करने की कोशिश करते हैं।',
       readingGuides: [
         {
           citation: 'Russell (1971), Problems of Philosophy (Chs. I, V, IX) & Moore (1993), "A Defence of Common Sense"',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Russell separates knowing something directly right in front of you (like seeing a splash of yellow) from knowing something indirectly through facts and descriptions (like knowing who won an ancient battle). He also argues general qualities like "triangularity" are real abstract patterns. Moore anchors everything in plain earth: no clever philosophical paradox is more certain than ordinary truths like "here is my hand."',
           deepInsight:
             'Russell’s early analytic epistemology contrasts direct acquaintance with sense-data and universals against knowledge by description (laying groundwork for his Theory of Descriptions) and defends Platonic-realist universals against resemblance-regress objections. Paired with Moore’s distinction between knowing ordinary truisms with certainty and knowing their correct philosophical analysis, these texts launch British analytic methodology.',
+          simpleTakeawayHi:
+            'Russell सीधी जान-पहचान वाली जानकारी (जैसे सामने पीला रंग देखना, यानी Knowledge by acquaintance) और तथ्यों या description के ज़रिए मिलने वाली जानकारी (जैसे किसी पुरानी लड़ाई के विजेता के बारे में जानना, यानी Knowledge by description) के बीच साफ फर्क करते हैं। वे यह भी मानते हैं कि "triangularity" या "whiteness" जैसे general qualities (Universals) सिर्फ दिमाग के शब्द नहीं, बल्कि असली abstract patterns हैं। वहीं G. E. Moore पैर ज़मीन पर टिकाए रखते हैं: कोई भी चालाक philosophical paradox उन साधारण सच्चाइयों से ज़्यादा पक्का नहीं हो सकता जिन्हें हर कोई जानता है, जैसे "यहाँ मेरा हाथ है।"',
+          deepInsightHi:
+            'Russell की early analytic epistemology में sense-data और universals के साथ direct acquaintance को knowledge by description से अलग किया जाता है (जो आगे उनकी Theory of Descriptions की नींव रखता है), और वे Platonic-realist universals को resemblance-regress के हमलों से बचाते हैं। इसके साथ Moore का यह फर्क कि किसी आम truism को पक्का जानना एक बात है और उसका सही philosophical analysis करना दूसरी बात, ब्रिटिश analytic methodology की शुरुआत करता है।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Appearance, Reality, and Sense-Data (Problems of Philosophy, Ch. I)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Bertrand Russell अपनी किताब *The Problems of Philosophy* के Chapter I में एक साधारण मेज़ या चमकते सिक्के का उदाहरण लेकर पूछते हैं कि सीधे देखने में क्या बिल्कुल पक्का (certain) है। जैसे एक गोल सिक्का ऊपर से गोल दिखता है, किनारे से अंडाकार (elliptical) दिखता है और पीली धूप में सुनहरा लगता है—यानी जो हमें तुरंत दिखता है वह बदलता रहता है। असल चीज़ (Physical table या सिक्का) एक ही है, लेकिन हमारे सामने सीधे आने वाले ये रंग-आकार के अनुभव **Sense-data** हैं, और उन्हें महसूस करने की क्रिया **Sensation** कहलाती है।',
+          simpleDeepHi:
+            'Russell का तर्क perceptual relativity से cautious realism तक जाता है: कोई इस पर शक कर सकता है कि बाहर कोई physical table है भी या हम सपना देख रहे हैं, लेकिन कोई इस पर शक नहीं कर सकता कि वह अभी किसी भूरे रंग के patch का अनुभव कर रहा है (**Epistemic Immunity**)। इसलिए **Sense-datum** (तात्कालिक अनुभव का विषय) और **Physical object** (उसका बाहरी कारण, जिसे हम inference से मानते हैं) एक नहीं हैं।',
           layer1_whatIsIt:
             'In Chapter I of *The Problems of Philosophy*, Bertrand Russell looks closely at an everyday table and asks whether anything in direct observation yields absolute certainty. What appears brown, oblong, cool, and glossy shifts constantly whenever the viewer moves, changes lighting, or wears tinted spectacles—proving that what we **immediately apprehend** are subjective, variable **sense-data** (particular patches of color, sounds, hardnesses), whereas the **"real" physical table** is an inferred external object that causes those shifting appearances.',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Knowledge by Acquaintance vs. Knowledge by Description (Ch. V)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Chapter V में Russell चीज़ों के ज्ञान को दो हिस्सों में बाँटते हैं: **Knowledge by acquaintance** और **Knowledge by description**। उदाहरण के लिए, अगर आप कभी Prime Minister से नहीं मिले हैं या Antarctica नहीं गए हैं, तब भी आप किताबों और खबरों से "Antarctica का सबसे ऊँचा पहाड़" जैसी बातें जानते हैं—यह indirect जानकारी **Knowledge by description** है। इसके उलट, जो रंग, आवाज़ या दर्द आप अभी सीधे महसूस कर रहे हैं, उससे आपका सीधा संपर्क **Knowledge by acquaintance** है।',
+          simpleDeepHi:
+            'Russell सीधे संपर्क (acquaintance) के चार मुख्य क्षेत्र बताते हैं: **Sense-data** (रंग, आवाज़), **Memory** (अभी-अभी बीते sense-data की सीधी याद), **Introspection** (अपनी इच्छाओं और भावनाओं की जागरूकता), और **Universals** (जैसे whiteness या justice)। उनका बुनियादी नियम (**Fundamental Principle**) यह है कि हम जिस किसी भी proposition को समझते हैं, वह पूरी तरह उन्हीं हिस्सों से बना होना चाहिए जिनसे हमारी सीधा acquaintance है।',
           layer1_whatIsIt:
             'In Chapter V of *The Problems of Philosophy*, Russell divides **knowledge of things** into two fundamentally different grades: **(1) Knowledge by acquaintance**, which is direct, immediate cognitive contact with an entity without any intermediary inference or propositional truth; and **(2) Knowledge by description**, which knows an object indirectly via **truths** about it, structured around indefinite (`"a so-and-so"`) or definite (`"the so-and-so"`) descriptive phrases.',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'The World of Universals and the Resemblance Regress (Ch. IX)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'मान लीजिए दिल्ली और लंदन की मेज़ों पर दो सफ़ेद कागज़ रखे हैं, या आप कहते हैं "दिल्ली चेन्नई के उत्तर में (north of) है।" कागज़ तो समय के साथ गल जाएंगे, लेकिन "whiteness" (सफ़ेदी) और "north of" जैसा रिश्ता किसी एक कागज़ या शहर में कैद नहीं है—कई अलग-अलग चीज़ें एक साथ इसमें हिस्सा ले सकती हैं। Russell इन्हें **Universals** कहते हैं: ये खास चीज़ों (**Particulars**) से अलग होते हैं, और समय-जगह से परे सचमुच मौजूद रहते हैं (particulars *exist* करते हैं, जबकि universals **subsist** करते हैं)।',
+          simpleDeepHi:
+            'Chapter IX में Russell **Nominalism** (Berkeley और Hume का मत कि general ideas बस खास छवियों और एक जैसे नामों का समूह हैं) को **Resemblance Regress** के तर्क से हराते हैं। अगर Nominalist कहे कि "सफ़ेदी" कोई universal नहीं बल्कि एक standard सफ़ेद चीज़ से "मिलता-जुलता" (resembles) होना है, तो अलग-अलग जोड़ों में दिखने वाला यह **resemblance** खुद एक universal मान लिया जाएगा—जिससे infinite regress से बचने के लिए कम से कम *resemblance* को तो universal स्वीकार करना ही पड़ता है।',
           layer1_whatIsIt:
             'In Chapter IX (*"The World of Universals"*), Russell resurrects Platonic realism in analytic form: reality contains not only fleeting particular objects (*this* white sheet, *that* moment), but timeless, spaceless, mind-independent **universals**—qualities (like *whiteness*, *justice*) and relations (like *north of*, *resemblance*)—that can be shared identically by many particulars simultaneously.',
           layer2_whyItMattersAndAnalogy:
@@ -127,6 +147,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c4',
           name: 'G. E. Moore’s Defence of Common Sense: Truisms vs. Analysis',
           tier: 'Expert',
+          simpleBasicsHi:
+            'कुछ philosophers दावा करते हैं कि "समय झूठ है" या "कोई पक्के तौर पर नहीं जानता कि बाहरी दुनिया या दूसरे लोगों के मन हैं भी या नहीं।" G. E. Moore अपने लेख *"A Defence of Common Sense"* में इसका सीधा जवाब देते हैं: मैं 100% पक्के यकीन से जानता हूँ कि मेरे पास एक ज़िंदा शरीर है, धरती मेरे जन्म से बहुत पहले से मौजूद थी, और दूसरे लोग भी महसूस करते हैं। मज़ेदार बात यह है कि जो skeptic इसे नकारता है, वह भी खुद "हम लोग" कहकर दूसरे दिमागों के होने को मान ही लेता है।',
+          simpleDeepHi:
+            'Moore यहाँ एक बहुत बारीक फर्क करते हैं: इन साधारण **common-sense truisms** का सच जानना (knowing their **Truth-Value** with certainty) एक बात है, और उनका सही **Philosophical Analysis** कर पाना (जैसे "धरती" या "sense-data" की अंतिम संरचना समझाना) बिल्कुल दूसरी बात है। भला कोई भी दार्शनिक सिद्धांत इस बात से ज़्यादा भरोसेमंद नहीं हो सकता कि मेरे दो हाथ हैं।',
           layer1_whatIsIt:
             'In *"A Defence of Common Sense"* (1925; Baldwin 1993), G. E. Moore confronts philosophical skeptics and speculative idealists (who claim *"Time is unreal"* or *"Nobody knows for certain that external physical things or other minds exist"*) by listing ordinary **common-sense truisms** he claims to know with **100% certainty**—while sharply distinguishing **knowing *that* a common-sense proposition is true** from **knowing its correct philosophical *analysis***.',
           layer2_whyItMattersAndAnalogy:
@@ -228,6 +252,8 @@ const suite: CourseStudySuite = {
         'This unit examines **Ordinary Language Analysis** through **Gilbert Ryle**’s seminal paper *"On Systematically Misleading Expressions"* (1932) and **Herman Cappelen & Matthew McKeever**’s contemporary defense *"In Defense of Ordinary Language Philosophy"* (2022). It explores **the question of grammatical vs. logical form**, Ryle’s exposure of **bogus predicates** and **descriptive-language illusions** that tempt philosophers into inventing phantom entities, and modern debates over whether ordinary linguistic practice provides legitimate evidence for philosophical inquiry.',
       simpleIntro:
         'Suppose a newspaper writes, "Nobody walked down the street today." No one silly enough asks, "Wait—who is this mysterious Mr. Nobody?" Yet in philosophy, grammar tricks us constantly in subtler ways! Saying "unicorns do not exist" or "punctuality is a virtue" makes our minds imagine a shadowy waiting room full of non-existent unicorns or floating things called "punctuality." Gilbert Ryle calls these "systematically misleading expressions": sentences whose surface grammar hides their real logical work. Decades later, Herman Cappelen and Matthew McKeever revisit ordinary-language analysis to defend why paying close attention to everyday speech still matters.',
+      simpleIntroHi:
+        'मान लीजिए अख़बार में लिखा है, "आज सड़क पर कोई नहीं (Nobody) चला।" कोई इतना नादान नहीं होगा कि पूछे, "अरे, ये रहस्यमयी मिस्टर Nobody कौन हैं?" लेकिन philosophy में भाषा की grammar हमें इससे कहीं ज़्यादा चालाकी से धोखा देती है! जब हम कहते हैं "unicorns do not exist" या "punctuality is a virtue", तो हमारा दिमाग हवा में किसी गायब unicorn या "punctuality" नाम की किसी तैरती हुई चीज़ की कल्पना करने लगता है। Gilbert Ryle इन्हें "systematically misleading expressions" कहते हैं—ऐसे वाक्य जिनकी ऊपरी बनावट (surface grammar) उनके असली logical काम को छिपा देती है; और दशकों बाद Herman Cappelen व Matthew McKeever फिर से समझाते हैं कि आज भी रोज़मर्रा की भाषा पर ध्यान देना क्यों ज़रूरी है।',
       readingGuides: [
         {
           citation: 'Ryle (1932), "On Systematically Misleading Expressions" & Cappelen & McKeever (2022)',
@@ -235,6 +261,10 @@ const suite: CourseStudySuite = {
             'Ryle acts like a grammatical detective, showing how ordinary sentences lead smart thinkers into wild illusions. Saying "Mr. Pickwick is a fictional character" sounds like talking about a real man living in a weird "fictional" realm—when really we are just talking about Dickens’s book! Cappelen and McKeever defend this careful everyday-language approach against critics who dismissed it as outdated.',
           deepInsight:
             'Ryle distinguishes grammatical form from underlying logical form, exposing "quasi-ontological," "quasi-Platonic," and misleading descriptive expressions (including definite "the"-phrases) that fabricate spurious metaphysical entities; philosophy’s core task becomes restating misleading expressions into non-misleading paraphrases. Cappelen and McKeever (2022) rehabilitate ordinary language philosophy by defending its methodological relevance against contemporary experimental and formalist critiques.',
+          simpleTakeawayHi:
+            'Ryle एक grammar के जासूस की तरह दिखाते हैं कि साधारण वाक्य कैसे समझदार thinkers को अजीब भ्रम में डाल देते हैं। जैसे "Mr. Pickwick is a fictional character" सुनने में ऐसा लगता है मानो कोई असली आदमी किसी "fictional" दुनिया में बैठा हो—जबकि असल में हम सिर्फ Dickens की किताब के बारे में बात कर रहे हैं! Cappelen और McKeever बाद में उन आलोचकों को जवाब देते हैं जिन्होंने इस रोज़मर्रा की भाषा वाले तरीके (Ordinary Language Philosophy) को पुराना मानकर खारिज कर दिया था।',
+          deepInsightHi:
+            'Ryle वाक्य की grammatical form और उसके असली logical form के बीच फर्क करके "quasi-ontological," "quasi-Platonic," और भ्रामक descriptive expressions (खासकर निश्चित "the"-phrases) को बेनकाब करते हैं जो नकली metaphysical चीज़ें गढ़ती हैं; ऐसे में philosophy का काम ऐसे वाक्यों को साफ non-misleading paraphrases में बदलना बन जाता है। Cappelen और McKeever (2022) आधुनिक experimental और formalist आलोचनाओं के बीच ordinary language philosophy की पद्धति को फिर से मजबूती से खड़ा करते हैं।',
         },
       ],
       concepts: [
@@ -242,6 +272,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'The Question of Form: Grammatical vs. Logical Form (Ryle 1932)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Gilbert Ryle 1932 के अपने लेख *"On Systematically Misleading Expressions"* में बताते हैं कि philosophy की कई उलझनें—जैसे "round square" या "Unpunctuality" जैसी अजीब चीज़ों की तलाश—किसी गहरे ब्रह्मांडीय रहस्य से नहीं, बल्कि वाक्य की ऊपरी बनावट (**Grammatical form**) और उसके असली मतलब (**Logical form**) के बीच तालमेल न होने से पैदा होती हैं। उदाहरण के लिए, "Smith is in the dumps" सुनने में बिल्कुल "Smith is in the library" जैसा लगता है, लेकिन कोई लंदन के नक्शे पर "the dumps" नाम का शहर नहीं खोजता।',
+          simpleDeepHi:
+            'Ryle के अनुसार **systematically misleading expression** वह है जो ऐसे grammatical ढांचे में बंधा हो जो असल तथ्य के अनुकूल नहीं है—जिससे आम बोलने वाले तो शायद धोखा न खाएं, पर philosophers गलत **logical form** मानकर नकली अस्तित्व गढ़ लेते हैं। इसलिए philosophy का मुख्य काम ऐसे भ्रामक वाक्यों को साफ, गैर-भ्रामक **logical paraphrases** में दोबारा कहना है।',
           layer1_whatIsIt:
             'In *"On Systematically Misleading Expressions"* (*Proceedings of the Aristotelian Society*, 1932), Gilbert Ryle argues that many philosophical perplexities—like wondering what sort of shadowy entity *"the round square"* or *"Unpunctuality"* must be—are born not from deep cosmic mysteries, but from a systematic mismatch between an everyday sentence’s **surface grammatical form** and its **real logical form** (what state of affairs actually makes it true or false).',
           layer2_whyItMattersAndAnalogy:
@@ -259,6 +293,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Bogus Predicates: Quasi-Ontological & Quasi-Platonic Illusions (Ryle 1932)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'जब हम कहते हैं "Black swans exist" या "Carnivorous cows do not exist", तो grammar के हिसाब से ये बिल्कुल "Black swans hiss" या "Carnivorous cows do not fly" जैसे लगते हैं। इसी एक जैसी बनावट ने सदियों तक thinkers को धोखा दिया कि **existence** कोई खास गुण (property) है जो किसी चीज़ के पास होता है या नहीं होता—और इसी तरह "Punctuality is a virtue" सुनकर हम गुणों को अलग तैरती हुई चीज़ें मान बैठते हैं।',
+          simpleDeepHi:
+            'Ryle ऐसे दो बड़े वर्गों के **bogus predicates** और **quasi-referential subjects** को paraphrase से तोड़ते हैं: (1) **Quasi-Ontological Statements** (`exists`, `is a fiction`), जहाँ "Satan does not exist" असल में यह कहता है कि "कोई भी चीज़ शैतान वाले गुणों से मेल नहीं खाती" (न कि शैतान नाम की कोई चीज़ अस्तित्व में न होने का गुण रखती है); और (2) **Quasi-Platonic Statements**, जहाँ "Unpunctuality" जैसे abstract subject को हटाकर हम बस देर से आने वाले लोगों की बात करते हैं।',
           layer1_whatIsIt:
             'Ryle diagnoses **bogus predicates** and **quasi-referential subjects** in two classic groups of misleading sentences: **(1) Quasi-Ontological Statements** like *"Carnivorous cows do not exist"* or *"Mr. Baldwin is a reality / Satan is not a reality,"* which make `exists` or `is a reality` look like an ordinary property possessed or lacked by an entity; and **(2) Quasi-Platonic Statements** about universals like *"Unpunctuality is reprehensible"* or *"Virtue is its own reward,"* which disguise general facts about people into stories about abstract personified entities.',
           layer2_whyItMattersAndAnalogy:
@@ -276,6 +314,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Problems with Descriptive Language: "The"-Phrases & Linguistic Refusal',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'तीसरे हिस्से में Ryle "the" से शुरू होने वाले वाक्यांशों (**quasi-descriptive phrases**) को पकड़ते हैं—जैसे "the top of the tree", "the Vice-Chancellor of Oxford", या "Jones hates the thought of going to hospital"। ये सब दिखने में "the postman" जैसे लगते हैं, मानो किसी एक अलग-थलग चीज़ की तरफ इशारा कर रहे हों। लेकिन "पेड़ के ऊपर (the top of the tree) चिड़िया बैठी है" का मतलब पेड़ के अलावा कोई अलग चीज़ होना नहीं है, बल्कि बस इतना है कि चिड़िया पेड़ के बाकी हिस्सों से ज़्यादा ऊंचाई पर है।',
+          simpleDeepHi:
+            'Ryle इन **"the"-phrases** के तीन हिस्से साफ करते हैं: (1) "the top of the tree" या "the equator" जैसे स्थान बताने वाले मुहावरे कोई अतिरिक्त वस्तु नहीं बताते; (2) "the thought of going to hospital" किसी तैरते हुए mental object को नहीं बल्कि बस Jones के सोचने की स्थिति को दिखाता है; और (3) "Poincaré is not the King of France" या "is the Vice-Chancellor" किसी पहचान की बजाय पद या गुणों की अद्वितीयता (uniqueness) का वर्णन करते हैं।',
           layer1_whatIsIt:
             'In the third division of *"On Systematically Misleading Expressions,"* Ryle investigates **quasi-descriptive phrases** beginning with the definite article `"the"` (e.g., *"the top of the tree,"* *"the Vice-Chancellor of Oxford,"* *"the thought of going to hospital,"* *"the meaning of ’x’"*). Though all wear the uniform of **referring to one uniquely named object** (like *"the tallest mountain in Nepal"*), many do **NOT** designate any additional entity alongside the ordinary objects involved!',
           layer2_whyItMattersAndAnalogy:
@@ -293,6 +335,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c4',
           name: 'Cappelen & McKeever (2022): Rehabilitating Ordinary Language Philosophy',
           tier: 'Expert',
+          simpleBasicsHi:
+            'करीब पचास साल से किताबों में यह कहानी सुनाई जाती थी कि पुरानी **Ordinary Language Philosophy (OLP)**—जिसे Ryle, Austin, Strawson और बाद के Wittgenstein ने आगे बढ़ाया—खत्म हो चुकी है, क्योंकि Paul Grice ने साबित कर दिया था कि बातचीत का शिष्टाचार (pragmatics) और शब्द का असली सच (literal truth) दो अलग बातें हैं। 2022 में Herman Cappelen और Matthew McKeever इस कहानी को गलत बताते हैं और दिखाते हैं कि आम भाषा की समझ आज भी दार्शनिक विश्लेषण के लिए बेहद उपयोगी है।',
+          simpleDeepHi:
+            'Cappelen और McKeever (2022) OLP पर लगे तीन बड़े आरोपों—Grice/Searle का **Pragmatics / Assertion Fallacy Objection**, Kripkean semantics से जुड़ा अज्ञान का आरोप, और experimental philosophy की आलोचना—का व्यवस्थित जवाब देते हैं। वे दिखाते हैं कि OLP न तो अंधा dictionary worship है और न ही Gricean भ्रम; बल्कि सामान्य भाषायी समझ (ordinary competence) हमें शुरुआती conceptual diagnostics देती है, जिस पर आधुनिक conceptual engineering भी टिकता है।',
           layer1_whatIsIt:
             'In *"In Defense of Ordinary Language Philosophy"* (*Metaphilosophy* 53, 2022), Herman Cappelen and Matthew McKeever challenge the standard textbook obituary declaring mid-century **Ordinary Language Philosophy (OLP)**—associated with Ryle, Austin, Strawson, and late Wittgenstein—dead and defeated by Gricean pragmatics, Kripkean semantics, and scientific metaphysics. They demonstrate that OLP’s central insights were **widely mischaracterized** and remain indispensable when properly understood alongside contemporary **conceptual engineering**.',
           layer2_whyItMattersAndAnalogy:
@@ -393,6 +439,8 @@ const suite: CourseStudySuite = {
         'This unit examines the rise and internal self-critique of **Logical Empiricism** through two monumental classics: **Rudolf Carnap**’s *"The Elimination of Metaphysics Through Logical Analysis of Language"* (1932; Eng. 1959 in Ayer) and **W. V. O. Quine**’s *"Two Dogmas of Empiricism"* (1951; in Talisse & Aikin 2011). It covers Carnap’s **empirical & syntactic criteria of meaning**, his diagnosis of metaphysics as disguised **Lebensgefühl** (*attitude toward life*), and Quine’s epoch-making demolition of **the analytic–synthetic distinction** and **reductionism** in favor of **holism**.',
       simpleIntro:
         'Can a sentence sound deep and poetic yet actually say nothing verifiable at all? Logical positivist Rudolf Carnap thought so! Taking a fierce swipe at grand metaphysics—especially Martin Heidegger’s famous line "The Nothing itself nothings"—Carnap argued that genuine claims either follow logic or can be checked by sensory observation; grand metaphysical claims merely express life-feelings (Lebensgefühl) disguised as science. Yet just when logical empiricism seemed invincible, W. V. O. Quine dropped a bombshell in "Two Dogmas of Empiricism," arguing that even neat lines between "purely logical truth" and "empirical fact" fall apart under close scrutiny.',
+      simpleIntroHi:
+        'क्या कोई वाक्य सुनने में बहुत गहरा और काव्यात्मक लग सकता है, लेकिन असल में जांचने लायक कोई भी बात न कहता हो? Logical positivist Rudolf Carnap का तो यही मानना था! उन्होंने पुरानी metaphysics पर तीखा हमला बोला—खासकर Martin Heidegger की मशहूर लाइन "The Nothing itself nothings" (Das Nichts selbst nichtet) पर—और कहा कि अर्थपूर्ण बातें या तो तर्क (logic) से चलती हैं या इंद्रियों के अनुभव (sensory observation) से जांची जा सकती हैं; बाकी बड़ी-बड़ी metaphysical बातें सिर्फ जीवन की भावनाओं (**Lebensgefühl**) को विज्ञान के कपड़े पहनाकर पेश करती हैं। लेकिन जब लगा कि logical empiricism को कोई हिला नहीं सकता, तभी W. V. O. Quine ने "Two Dogmas of Empiricism" लिखकर "pure logic" और "empirical fact" की साफ दीवार को ही अंदर से गिरा दिया।',
       readingGuides: [
         {
           citation: 'Carnap (1959), "Elimination of Metaphysics" & Quine (2011), "Two Dogmas of Empiricism"',
@@ -400,6 +448,10 @@ const suite: CourseStudySuite = {
             'Carnap tries to clean house by demanding that meaningful statements either pass logic or link to testable experience—treating dramatic talk about "Nothingness" as confused poetry wearing a lab coat. Then Quine turns that exact sharp test back on Carnap’s own system! Our beliefs face the world like one connected web, not neat separate boxes of "pure definition" and "raw fact."',
           deepInsight:
             'Carnap deploys logical syntax and verificationist criteria of vocabulary and sentence-formation to diagnose metaphysical pseudo-statements—notably Heidegger’s reification of "nothing"—as unscientific expressions of attitude (Lebensgefühl). Quine dismantles empiricism’s two foundational dogmas—the analytic-synthetic distinction (via circularity of synonymy/definition) and reductionism—replacing atomistic verification with confirmational holism.',
+          simpleTakeawayHi:
+            'Carnap सफाई अभियान चलाते हुए मांग रखते हैं कि कोई भी काम का वाक्य या तो logic में सही बैठे या अनुभव से जांचा जा सके—और "Nothingness" जैसी नाटकीय बातों को वे lab coat पहनी हुई उलझी कविता बताते हैं। फिर Quine वही तेज़ जांच खुद Carnap के अपने सिस्टम पर चला देते हैं! Quine कहते हैं कि हमारे विश्वास अलग-अलग डिब्बों ("सिर्फ परिभाषा" बनाम "कच्चा तथ्य") में नहीं बंटे, बल्कि एक जुड़े हुए जाल (web of belief) की तरह एक साथ दुनिया के अनुभव का सामना करते हैं।',
+          deepInsightHi:
+            'Carnap vocabulary और sentence-formation के verificationist व logical syntax मानदंडों से दिखाते हैं कि Heidegger का "nothing" को चीज़ बना देना एक pseudo-statement (Scheinsatz) है जो केवल attitude या Lebensgefühl व्यक्त करता है। इसके बाद Quine empiricism के दो बुनियादी dogmas—analytic-synthetic भेद (synonymy और definition की circularity के जरिए) और reductionism—को तोड़कर confirmational holism की स्थापना करते हैं।',
         },
       ],
       concepts: [
@@ -407,6 +459,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Carnap’s Dual Criterion of Meaningfulness: Vocabulary and Syntax',
           tier: 'Basic',
+          simpleBasicsHi:
+            '1959 के अपने लेख *"The Elimination of Metaphysics Through Logical Analysis of Language"* में Rudolf Carnap आधुनिक symbolic logic का इस्तेमाल यह साबित करने के लिए नहीं करते कि पुरानी metaphysics *गलत* (false) है, बल्कि यह दिखाने के लिए करते हैं कि उसके वाक्य **meaningless pseudo-statements (*Scheinsätze*)** हैं—यानी वे सच या झूठ कुछ भी नहीं कहते। जैसे "मंगलवार का वर्गमूल (square root) बैंगनी है या निंदक?"—यह सवाल झूठा नहीं, बल्कि बेमतलब है क्योंकि "square root" संख्याओं पर लगता है, दिनों पर नहीं।',
+          simpleDeepHi:
+            'Carnap अर्थपूर्ण होने (cognitive meaningfulness) के दो कड़े दरवाज़े रखते हैं: (1) **Lexical / Empirical Criterion**, यानी हर शब्द का syntax तय हो और वह अनुभव के observation-sentences से जुड़ा हो (जिसे "Principle" जैसे अस्पष्ट metaphysical शब्द पार नहीं कर पाते); और (2) **Logical Syntax**, यानी व्याकरण से भले सही दिखे, लेकिन "Caesar is a prime number" जैसे श्रेणी-भ्रम (type confusion) वाले वाक्य **pseudo-statement** बन जाते हैं।',
           layer1_whatIsIt:
             'In *"The Elimination of Metaphysics Through Logical Analysis of Language"* (1959), Rudolf Carnap wields modern symbolic logic not to prove traditional metaphysical doctrines *false* or *uncertain*, but far more radically—to show they are **cognitively meaningless pseudo-statements (*Scheinsätze*)**, sequences of words that convey **no assertion at all**, neither true nor false.',
           layer2_whyItMattersAndAnalogy:
@@ -424,6 +480,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Carnap’s Attack on Heidegger and Metaphysics as "Lebensgefühl"',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Carnap अपने लेख के चरम पर Martin Heidegger के प्रसिद्ध वाक्य **"The Nothing itself nihilates" (*Das Nichts selbst nichtet*)** पर हमला करते हैं। जैसे कोई उदासी और विस्मय महसूस करके अच्छी कविता या संगीत रच दे तो सब उस भावना (**Lebensgefühl**) को महसूस करते हैं, लेकिन कोई उसे lab में नहीं जांचता। Carnap कहते हैं कि metaphysicians ऐसे ही **"musicians without musical ability"** हैं जो जीवन की भावना को नकली तर्क के रूप में पेश करते हैं।',
+          simpleDeepHi:
+            'Carnap दिखाते हैं कि रोज़मर्रा के वाक्य "बाहर कुछ नहीं है" (*Es ist nichts draußen*) का सही तार्किक रूप `¬∃x Outside(x)` है—इसमें "Nothing" किसी नाम या चीज़ का सूचक नहीं, बल्कि एक negative existential quantifier है। Heidegger इस व्याकरण के धोखे में आकर "Nothing" को एक कर्ता (subject) बना देते हैं और उससे "नकारना" (nihilate) जैसा काम करवाते हैं, जो पूरी तरह **logical syntax** का उल्लंघन है।',
           layer1_whatIsIt:
             'In the climax of *"Elimination of Metaphysics,"* Carnap puts his logical microscope onto **Martin Heidegger’s *What Is Metaphysics?*** (*DSC 8* Unit 3!), arguing that Heidegger’s famous formula **"The Nothing itself nihilates"** (*Das Nichts selbst nichtet*) commits textbook quantifier misuse and syntactic violation—before diagnosing *all* metaphysics as **confused music masquerading as science** (**expression of an attitude toward life, *Lebensgefühl***).',
           layer2_whyItMattersAndAnalogy:
@@ -441,6 +501,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Quine’s Critique of the First Dogma: Analyticity & the Intensional Circle',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Carnap जैसे thinkers को **Analytic** (जैसे "कोई कुंवारा शादीशुदा नहीं है", जो सिर्फ शब्दों के मतलब से सच है) और **Synthetic** (जो दुनिया के तथ्यों से सच या झूठ होता है) के बीच एक पक्की दीवार चाहिए थी। लेकिन W. V. O. Quine *"Two Dogmas of Empiricism"* में पूछते हैं: आखिर "bachelor" और "unmarried man" का मतलब एक जैसा (**synonymous**) है, यह बिना गोल-गोल घूमे (circularity के बिना) आप कैसे साबित करेंगे?',
+          simpleDeepHi:
+            'Quine पहले **dogma** (analytic–synthetic split) को परखते हैं और दिखाते हैं कि Kant का "containment" रूपक, dictionary की **definition**, `salva veritate` interchangeability (जो `heart/kidney` जैसे सह-विस्तारी शब्दों या `necessity` पर अटकती है), और Carnap के **semantical rules**—ये सभी analyticity को सुलझाने के बजाय **analyticity, synonymy, definition, और necessity** के एक बंद **Intensional Circle** में ही घूमते रह जाते हैं।',
           layer1_whatIsIt:
             'In *"Two Dogmas of Empiricism"* (1951; Talisse & Aikin 2011), W. V. O. Quine turns empiricism’s scalpel against empiricism’s own foundation, attacking the **first dogma**: the belief in a sharp, objective cleavage between **analytic truths** (truths grounded solely in meanings independently of matters of fact, e.g., *"No bachelor is married"*) and **synthetic truths** (truths grounded in empirical fact, e.g., *"No bachelor is taller than six feet"*).',
           layer2_whyItMattersAndAnalogy:
@@ -458,6 +522,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c4',
           name: 'Quine’s Second Dogma (Reductionism) and Confirmational Holism',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Quine दूसरे **dogma**—**empiricist reductionism**—पर भी वार करते हैं, जो मानता है कि हर एक अकेला वाक्य अपने अलग sensory अनुभव से जोड़ा जा सकता है। Quine कहते हैं कि हमारा ज्ञान अलग-अलग LEGO ईंटों जैसा नहीं है जो एक-एक करके अनुभव से जुड़ें; बल्कि यह एक विशाल जाल (**web of belief**) है, जहाँ किनारे पर हमारे रोज़मर्रा के अनुभव हैं और बीच में physics व logic के नियम—और अनुभव के टकराने पर पूरा जाल एक साथ परीक्षा देता है।',
+          simpleDeepHi:
+            'Quine **Confirmational Holism** रखते हुए दिखाते हैं कि दोनों dogmas असल में एक ही सिक्के के दो पहलू हैं: अगर कोई अकेला वाक्य अपने दम पर अनुभव से जांचा जा सके, तभी हम उसे शुद्ध भाषायी हिस्से और तथ्यात्मक हिस्से में बाँट पाएंगे। लेकिन सच यह है कि **"statements face the tribunal of sense experience as a corporate body"**—यहाँ तक कि अगर अनुभव मजबूर करे, तो केंद्र में बैठे **logic** के नियमों में भी बदलाव किया जा सकता है।',
           layer1_whatIsIt:
             'In the closing two sections (§§5–6) of *"Two Dogmas of Empiricism,"* Quine exposes the hidden root of the analytic–synthetic split: the **second dogma**, **empiricist reductionism**—the belief that every isolated meaningful statement can be translated into (or individually confirmed/disconfirmed by) its own private set of sensory experiences. Rejecting both dogmas at their root, Quine replaces verificationism with **Confirmational Holism** (the *"web of belief"*).',
           layer2_whyItMattersAndAnalogy:
@@ -558,6 +626,8 @@ const suite: CourseStudySuite = {
         'This unit examines the two monumental phases of **Ludwig Wittgenstein**’s philosophy of language: **(1) Early Wittgenstein** in *Tractatus Logico-Philosophicus* (Propositions 1–4, illuminated by **J. L. Zalabardo**’s 2024 *Critical Guide*, Intro & Ch. 2–3)—covering logical atomism, the picture theory of propositions, **logical form**, and **saying vs. showing**; and **(2) Later Wittgenstein** in *Philosophical Investigations* (**§§1–43** meaning as use & language-games, **§§185–202** the rule-following paradox, and **§§243–315** the Private Language Argument and "Beetle in the Box").',
       simpleIntro:
         'Very few philosophers rewrite an entire field once; Ludwig Wittgenstein managed to do it twice—and his second masterpiece ripped up his first! In the early Tractatus, Wittgenstein pictured language as a crystal-clear logical mirror reflecting atomic facts in the world, leaving ethics and deeper meaning outside what can literally be spoken ("shown," not "said"). Years later, in Philosophical Investigations, he saw how cramped that mirror model was. Language is not just pointing at labels; it is a toolbox full of living "language-games"—joking, praying, giving orders—where meaning grows out of shared public rules, never a strictly private diary inside one lone head.',
+      simpleIntroHi:
+        'बहुत कम philosophers किसी विषय को एक बार बदल पाते हैं; Ludwig Wittgenstein ने यह काम दो बार किया—और उनकी दूसरी मशहूर किताब ने उनकी पहली किताब को ही खारिज कर दिया! शुरुआती *Tractatus* में Wittgenstein ने भाषा को एक साफ-सुथरे logical mirror की तरह देखा जो दुनिया के atomic facts को दर्शाती है, और कहा कि जहाँ साफ तथ्य खत्म होते हैं (जैसे ethics या जीवन का गहरा अर्थ), वहाँ हमें चुप रहना चाहिए (उन्हें केवल "दिखाया" जा सकता है, "कहा" नहीं जा सकता)। सालों बाद *Philosophical Investigations* में उन्हें एहसास हुआ कि यह mirror वाला मॉडल बहुत संकरा है: भाषा सिर्फ चीज़ों पर label चिपकाना नहीं, बल्कि एक toolbox है जिसमें हज़ारों तरह के काम—मज़ाक, प्रार्थना, हुक्म—जिंदा "language-games" के रूप में चलते हैं, और इनका अर्थ किसी एक दिमाग की गुप्त डायरी से नहीं बल्कि हमारे साझा सामाजिक नियमों से बनता है।',
       readingGuides: [
         {
           citation: 'Wittgenstein, Tractatus (1–4) & Philosophical Investigations (§§1–43, 185–202, 243–315); Zalabardo (2024)',
@@ -565,6 +635,10 @@ const suite: CourseStudySuite = {
             'Early Wittgenstein treated sentences like miniature blueprints matching facts piece for piece, declaring we must stay silent where clear facts end. Later Wittgenstein realized words work more like tools in a toolbox—a hammer and a tape measure do totally different jobs! Meaning comes from shared everyday practice, and nobody can invent a secret "private language" nobody else could ever check.',
           deepInsight:
             'This culminating unit charts Wittgenstein’s radical transition from Tractarian logical atomism, the picture theory of propositions, and the saying/showing boundary (as illuminated in Zalabardo’s 2024 Critical Guide) to the Philosophical Investigations’ critique of Augustinian naming, meaning as use within language-games (§§1–43), the rule-following paradox anchored in communal custom (§§185–202), and the Private Language Argument (§§243–315) dissolving Cartesian inner privacy via the "beetle in the box."',
+          simpleTakeawayHi:
+            'शुरुआती Wittgenstein वाक्यों को छोटे-छोटे नक्शों (blueprints) की तरह देखते थे जो दुनिया के तथ्यों से टुकड़ा-दर-टुकड़ा मेल खाते हैं, और मानते थे कि साफ तथ्यों से बाहर की बातों पर चुप रहना ही बेहतर है। बाद के Wittgenstein समझ गए कि शब्द एक toolbox के औज़ारों जैसे हैं—हथौड़ा और नापने वाला फीता बिल्कुल अलग काम करते हैं! शब्दों का मतलब हमारी साझा रोज़मर्रा की प्रैक्टिस से निकलता है, और कोई भी व्यक्ति ऐसी गुप्त "private language" नहीं बना सकता जिसे कोई और कभी जांच ही न सके।',
+          deepInsightHi:
+            'यह अंतिम unit Wittgenstein के दो बड़े पड़ावों को जोड़ती है: पहले *Tractatus* का logical atomism, picture theory of propositions, और saying/showing की सीमा (Zalabardo 2024 के अनुसार); और फिर *Philosophical Investigations* में Augustinian naming की आलोचना, language-games के भीतर meaning as use (§§1–43), सामुदायिक प्रैक्टिस में टिका rule-following paradox (§§185–202), तथा "beetle in the box" के ज़रिए Cartesian inner privacy को तोड़ने वाला Private Language Argument (§§243–315)।',
         },
       ],
       concepts: [
@@ -572,6 +646,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Tractarian Picture Theory, Logical Atomism, and Saying vs. Showing (TLP 1–4)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'अपनी पहली किताब *Tractatus Logico-Philosophicus* (1–4) में Wittgenstein कहते हैं कि दुनिया सिर्फ अलग-थलग चीज़ों का ढेर नहीं, बल्कि **तथ्यों (facts / *Tatsachen*)** का पूरा जोड़ है। जैसे अदालत में सड़क दुर्घटना समझाने के लिए मेज़ पर खिलौना गाड़ियों का मॉडल रखा जाता है और उन गाड़ियों की आपसी जगह ही बता देती है कि किसने किसे टक्कर मारी—उसी तरह एक सार्थक वाक्य वास्तविकता की एक **logical picture (*Bild*)** होता है।',
+          simpleDeepHi:
+            '*TLP* 1–4 (Zalabardo 2024 की व्याख्या सहित) में वाक्य और दुनिया के बीच एक साझा **logical form** होता है, जिससे हर **bipolar proposition** सच या झूठ दोनों हो सकता है। इसके उलट **tautologies** कुछ नया न कहने के कारण *sinnlos* (बिना sense वाली) हैं, और **metaphysics या खुद logical form** को शब्दों में कह पाना *unsinnig* (nonsense) है—जिसे सिर्फ **दिखाया (*shown*)** जा सकता है, **कहा (*said*)** नहीं जा सकता।',
           layer1_whatIsIt:
             'In *Tractatus Logico-Philosophicus* (Propositions 1–4, Pears & McGuinness trans., read alongside Zalabardo 2024 Ch. 2–3), early Wittgenstein offers a crystalline theory of **how language hooks onto reality**: a meaningful proposition is a **logical picture** (*Bild*) of reality because the arrangement of its elementary simple names **mirrors the exact arrangement** (*logical form*) of simple objects inside an atomic **state of affairs (*Sachverhalt*)**.',
           layer2_whyItMattersAndAnalogy:
@@ -589,6 +667,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Meaning as Use, Language-Games, and Critique of Augustinian Naming (PI §§1–43)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '*Philosophical Investigations* (§§1–43) की शुरुआत में ही बाद वाले Wittgenstein अपने पुराने नक्शे को तोड़ देते हैं और **Augustinian picture of language** की गलती पकड़ते हैं—यानी यह सोच कि हर शब्द सिर्फ किसी वस्तु का नाम (label) होता है। इसके बजाय वे किराने की दुकान (§1) का उदाहरण देते हैं: किसी ने पर्ची पर लिखा "Five red apples"—दुकानदार "apples" नाम की दराज खोलता है, "red" रंग के चार्ट से मिलाता है, और "1, 2, 3, 4, 5" गिनते हुए सेब निकालता है—तीनों शब्दों का काम बिल्कुल अलग है!',
+          simpleDeepHi:
+            '§§1–43 में **Builders’ Language-Game** (`"Slab!"`, `"Pillar!"`) और **Toolbox** (§11) के उदाहरणों से Wittgenstein दिखाते हैं कि शब्द तभी अर्थपूर्ण होते हैं जब वे हमारे जीवन के किसी **language-game** और **form of life** का हिस्सा बनते हैं। अकेले उंगली से इशारा करना (ostensive definition, §30) भी तभी काम करता है जब भाषा के खेल में पहले से उसकी भूमिका तय हो—यही उनका प्रसिद्ध सूत्र **Meaning as Use (§43)** है।',
           layer1_whatIsIt:
             'Opening *Philosophical Investigations* (**§§1–43**, Anscombe trans.), later Wittgenstein dismantles his own *Tractarian* picture by diagnosing the **Augustinian picture of language**: the seductive assumption that **"every word has a meaning; this meaning is correlated with the word; it is the object for which the word stands."** In its place, he introduces **language-games (*Sprachspiele*)**, the **tool-box analogy**, and his celebrated slogan (`§43`): **"For a *large* class of cases—though not for all—the meaning of a word is its use in the language."**',
           layer2_whyItMattersAndAnalogy:
@@ -606,6 +688,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'The Rule-Following Paradox and Practice (PI §§185–202)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '§§185–202 में Wittgenstein पूछते हैं कि जब कोई नियम (rule) लागू करता है—जैसे "+2" जोड़ते हुए `2, 4, 6... 1000` लिखना—तो क्या तय करता है कि आगे क्या सही है? मान लीजिए एक छात्र 1000 के बाद `1004, 1008` लिख दे और ज़िद करे कि वह "बिल्कुल वही काम" कर रहा है। जैसे जंगल में लगा लकड़ी का तीर का निशान (`→`) अपने आप किसी को उधर चलने के लिए मजबूर नहीं करता, बल्कि हमारी सीखी हुई आदत बताती है कि तीर की नोक की तरफ जाना है, पीछे की तरफ नहीं।',
+          simpleDeepHi:
+            'यहाँ **Rule-Following Paradox (§201)** सामने आता है: कोई भी मानसिक तस्वीर या परिभाषा (interpretation / *Deutung*) अकेले नियम का सही इस्तेमाल तय नहीं कर सकती, क्योंकि हर व्याख्या की एक नई व्याख्या की जा सकती है। Wittgenstein इस पहेली को यह कहकर सुलझाते हैं कि नियम का पालन करना कोई व्याख्या नहीं बल्कि एक साझा सामुदायिक प्रैक्टिस (**Praxis**, §202) और परंपरा है—इसलिए कोई भी नियम पूरी तरह "privately" पालन नहीं किया जा सकता।',
           layer1_whatIsIt:
             'In *Philosophical Investigations* **§§185–202**, Wittgenstein asks what fixes whether someone is correctly **following a rule** (such as `+2`: writing `2, 4, 6, ... 1000`). Suppose a pupil writes `1000` flawlessly, then writes `1004, 1008, 1012`—insisting *"Yes, I *was* doing the same thing!"* Wittgenstein proves that **neither mental formulas, mental pictures, nor past finite examples can fix one unique continuation by themselves**, because every rule-statement can be **interpreted** to fit contradictory behaviors—unless grasping a rule rests on **custom, training, and public practice (`Praxis`, §§198–202)**.',
           layer2_whyItMattersAndAnalogy:
@@ -623,6 +709,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c4',
           name: 'The Private Language Argument & the "Beetle in the Box" (PI §§243–315)',
           tier: 'Expert',
+          simpleBasicsHi:
+            '§§243–315 में Wittgenstein Descartes वाली अंदरूनी दुनिया पर सबसे मशहूर हमला करते हैं—**Private Language Argument (§243)**। कल्पना कीजिए कि हर व्यक्ति के पास एक बंद डिब्बा है (§293), कोई किसी दूसरे के डिब्बे में कभी नहीं झाँक सकता, और सबने अपने डिब्बे के अंदर की चीज़ का नाम **"beetle"** रख दिया है। हो सकता है किसी के डिब्बे में कीड़ा हो, किसी में कुछ और, या किसी का डिब्बा खाली हो—तो सार्वजनिक बातचीत में अंदर क्या है, इसकी कोई भूमिका ही नहीं बचती!',
+          simpleDeepHi:
+            'एक **logically private language** (जिसे सिद्धांत रूप में कोई दूसरा समझ ही न सके, जैसे §258 में अपने निजी दर्द के निशान `S` की डायरी लिखना) असंभव है, क्योंकि वहाँ यह जांचने का कोई पक्का पैमाना नहीं बचता कि याद सही है या गलत—"जो सही लगे वही सही" होने पर "सही" का मतलब ही खत्म हो जाता है। पर §304 में Wittgenstein साफ करते हैं कि वे व्यवहारवाद (behaviorism) नहीं मान रहे: दर्द "न तो कोई अंदरूनी चीज़ (something) है और न ही बिल्कुल कुछ नहीं (nothing)", बल्कि हमारी साझा भाषा में उसकी अभिव्यक्ति मायने रखती है।',
           layer1_whatIsIt:
             'In *Philosophical Investigations* **§§243–315**, Wittgenstein attacks the Cartesian picture of the mind by proving the **impossibility of a logically private language (`§243`)**: a hypothetical language whose words refer strictly to **"what can only be known to the person speaking; to his immediate private sensations,"** such that **"another person cannot understand the language."** Through the **Private Diary (`§258`)** and **Beetle in the Box (`§293`)**, he collapses the *"inner object and name"* model of sensation-language—without denying inner pain or turning into a behaviorist.',
           layer2_whyItMattersAndAnalogy:

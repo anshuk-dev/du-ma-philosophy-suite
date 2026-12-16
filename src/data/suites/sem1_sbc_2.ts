@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Every day, advertisements, politicians, news anchors, and friends try to win us over with clever wording, emotional pressure, or misleading numbers. How can you tell whether someone has given you a solid reason or just dressed up a weak claim in dramatic language? Drawn from Irving Copi and Carl Cohen’s classic logic textbook, this practical course sharpens two everyday defense tools. First, we look closely at language itself: separating neutral facts from emotionally loaded spin, telling real disagreements in belief apart from clashes in attitude, and spotting common informal fallacies like personal attacks or slippery wordplay. Second, we turn to probability—learning what chance really means, how to combine odds without falling for the gambler’s fallacy, and how expected value guides smart choices under uncertainty.',
+    simpleOverviewHi:
+      'हर रोज विज्ञापन, नेता, टीवी एंकर और दोस्त हमें चालाक शब्दों, भावनात्मक दबाव या भटकाने वाले आंकड़ों से मनाने की कोशिश करते हैं। आप कैसे पहचानेंगे कि किसी ने वाकई ठोस वजह दी है या बस कमजोर बात को नाटकीय भाषा में सजाया है? Irving Copi और Carl Cohen की क्लासिक logic किताब से लिया गया यह व्यावहारिक course दो मजबूत औजार सिखाता है। पहले हिस्से में हम भाषा को बारीकी से देखते हैं—तटस्थ तथ्यों को भावनात्मक घुमाव से अलग करना, असली विचार-भेद को पसंद के टकराव से अलग पहचानना, और personal attacks या फिसलते शब्दों वाले informal fallacies पकड़ना। दूसरे हिस्से में हम probability की ओर मुड़ते हैं—यह समझते हुए कि संभावना के नियम कैसे काम करते हैं, gambler’s fallacy से कैसे बचा जाए और अनिश्चितता में expected value स्मार्ट फैसले कैसे कराती है।',
     whatIsIt:
       '**Effective Reasoning in Everyday Life (`DU SBC 2 / CBCS PHIL 218`, 2 Credits)** brings **Irving M. Copi & Carl Cohen’s *Introduction to Logic* (14th ed., Chapters 2, 3, and 14)** straight out of dry lecture halls into everyday legal trials, journalism, political debates, and risk choices. Rather than starting with symbolic calculus, Unit 1 trains students to decode what speakers actually *do* beneath misleading grammatical forms (`Informative, Expressive, Directive` + `Belief vs. Attitude Disagreements`) and diagnose **12 classical Informal Fallacies (`Relevance & Ambiguity`)**; Unit 2 equips everyday life with exact **Probability Calculus (`A Priori, Relative Frequency, Subjective` + `Expected Value`)**.',
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Covers **Irving M. Copi & Carl Cohen (*Introduction to Logic*, 14th ed., Chapters 2 & 3)**: the three basic **Functions of Language**, decoupling **Grammatical Form from Discourse Function**, **Emotive Language**, **Belief vs. Attitude Disagreements**, **7 Fallacies of Relevance**, and **5 Fallacies of Ambiguity**.',
       simpleIntro:
         'Consider the difference between calling someone bold, cautious, or stubborn—all three describe the same behavior, yet each steers how your listener feels about it. Before we even check whether an argument is valid, words can quietly shape our judgment. This unit unpacks the many jobs language performs beyond simply stating facts, shows how arguments stall when two speakers confuse differing opinions with differing feelings, and trains you to catch everyday informal fallacies—from distracting red herrings and unfair character attacks to subtle shifts in word meaning.',
+      simpleIntroHi:
+        'सोचिए किसी व्यक्ति को ’निडर’, ’सावधान’ या ’जिद्दी’ कहने में क्या फर्क है—तीनों एक ही व्यवहार बता सकते हैं, फिर भी हर शब्द सुनने वाले के मन में अलग भावना जगाता है। किसी तर्क की वैधता जांचने से पहले ही शब्द चुपचाप हमारे फैसले को मोड़ सकते हैं। यह unit दिखाता है कि भाषा सिर्फ facts बताने के अलावा और क्या-क्या काम करती है, क्यों बहसें तब अटक जाती हैं जब लोग तथ्यों और भावनाओं के फर्क को उलझा देते हैं, और कैसे आप ध्यान भटकाने वाले red herrings, चरित्र पर हमलों और शब्द-अर्थ के छलावों को पकड़ सकते हैं।',
       readingGuides: [
         {
           citation: 'Copi, I. M., & Cohen, C. (1995). Introduction to Logic (Chs. 2–3).',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Copi and Cohen show that sentences do three main jobs—sharing information, expressing feelings, and directing action—and trouble starts when speakers disguise emotional spin as neutral reporting. They then catalog classic traps in everyday debate, like attacking the person instead of the point, arguing from ignorance, or sliding silently between two meanings of one word.',
           deepInsight:
             'In Chapter 2, Copi and Cohen dissect emotive neutrality and Stevenson-style distinctions between disagreements in belief (factual) and attitude (evaluative), preventing fruitless verbal disputes. Chapter 3 systematizes informal fallacies into relevance errors (ignoratio elenchi, ad hominem, ad ignorantiam) and linguistic ambiguity (equivocation, amphiboly, composition, division).',
+          simpleTakeawayHi:
+            'Copi और Cohen दिखाते हैं कि वाक्य तीन मुख्य काम करते हैं—जानकारी देना, भावनाएं जाहिर करना और काम करने का निर्देश देना—और गड़बड़ तब शुरू होती है जब कोई भावनात्मक घुमाव को तटस्थ खबर की तरह पेश करता है। इसके बाद वे रोज की बहसों के पुराने फंदों की सूची देते हैं, जैसे बात के बजाय व्यक्ति पर हमला करना, सबूत न होने को ही सबूत मान लेना, या एक ही शब्द के दो मतलब चुपचाप बदल देना।',
+          deepInsightHi:
+            'Chapter 2 में Copi और Cohen emotive neutrality तथा Stevenson शैली के disagreements in belief (तथ्यात्मक) और attitude (मूल्यात्मक) के भेद का विश्लेषण करते हैं, जिससे बेकार के verbal disputes से बचा जा सके। Chapter 3 informal fallacies को relevance की गलतियों (ignoratio elenchi, ad hominem, ad ignorantiam) और भाषायी अस्पष्टता (equivocation, amphiboly, composition, division) में व्यवस्थित करता है।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Functions of Language vs. Grammatical Forms & Emotive Neutrality (Copi & Cohen Ch. 2)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Copi और Cohen समझाते हैं कि भाषा सिर्फ किताबों जैसे तथ्य दर्ज करने के लिए नहीं है, बल्कि उसके तीन मुख्य काम (functions) हैं: Informative (सच या झूठ हो सकने वाली जानकारी देना), Expressive (भावनाएं जताने या जगाने के लिए) और Directive (किसी को कोई काम करने या रोकने के लिए कहना)। मजे की बात यह है कि वाक्य का grammatical रूप हमेशा उसके काम से मेल नहीं खाता—जैसे ’क्या दरवाजा खुला नहीं पड़ा है?!’ दिखने में सवाल है, पर असल में यह दरवाजा बंद करने का directive आदेश है।',
+          simpleDeepHi:
+            'इस पाठ में दो सूक्ष्म अंतर पकड़ने होते हैं: पहला, चार grammatical forms (declarative, interrogative, imperative, exclamatory) और तीन functions एक-से नहीं होते, इसलिए असली इरादा संदर्भ से देखना पड़ता है। दूसरा, एक ही बात के लिए emotive charge वाले शब्द (जैसे ’दृढ़’, ’अड़ियल’, ’मूर्खतापूर्ण जिद्दी’) हमारी राय बदल देते हैं; इसलिए किसी तर्क को जांचने से पहले उसकी भावनात्मक परत हटाकर तटस्थ तथ्यात्मक बात निकालनी चाहिए।',
           layer1_whatIsIt:
             'In Chapter 2 of *Introduction to Logic* (**Copi & Cohen 1995/14th ed.**), language is not merely a dry chalkboard recording encyclopedic facts—it performs **three distinct basic functions**: **(1) Informative** (`stating/denying factual propositions capable of truth or falsity`), **(2) Expressive** (`venting or evoking emotions, poetry, pain—neither true nor false!`), and **(3) Directive** (`guiding or preventing overt action via commands/requests`), almost always blended dynamically inside real human speech (`plus Ceremonial/Performative discourse`)!',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Kinds of Agreement and Disagreement: Belief vs. Attitude (Copi & Cohen Ch. 2)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'कई बार एक ही बात जानने वाले दो दोस्त झगड़ पड़ते हैं, और कभी अलग सोच रखने वाले लोग भी एक बात पर राजी दिखते हैं। Copi और Cohen इसे Belief (तथ्य पर सहमति या असहमति) और Attitude (पसंद, मूल्य या भावना पर सहमति या असहमति) में बांटकर सुलझाते हैं—जैसे दोनों दोस्त मानते हों कि ज्यादा मीठा सेहत के लिए खराब है (Agreement in Belief), पर एक फिर भी आइसक्रीम खाना चाहे और दूसरा मना करे (Disagreement in Attitude)।',
+          simpleDeepHi:
+            'तथ्यात्मक और भावनात्मक असहमति के चारों संयोजनों को पहचानने से बहस की सही दवा मिल जाती है: Belief के झगड़े आंकड़ों और सबूत से सुलझते हैं, जबकि Attitude के झगड़ों के लिए नैतिक संवाद या समझौता चाहिए। इसके अलावा एक तीसरी श्रेणी ’Merely Verbal Dispute’ की है, जहां दोनों असल में एक शब्द के अलग-अलग मतलब लेकर लड़ रहे होते हैं और शब्द साफ करते ही झगड़ा खत्म हो जाता है।',
           layer1_whatIsIt:
             'Why do rational people holding identical scientific facts still fight passionately—while bitter enemies agreeing on values fight over newspaper statistics? **Copi & Cohen (Ch. 2)** solve this cleanly by splitting disputes across **two independent axes**: **(1) Belief** (`factual disagreement over what IS empirically true or false`) versus **(2) Attitude** (`evaluative/emotional disagreement favoring or opposing an action/policy`)—creating **four exact conversational states**!',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Fallacies of Relevance (Copi & Cohen Ch. 3): Missing the Logical Point',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Chapter 3 के अनुसार Fallacy सिर्फ कोई झूठा तथ्य नहीं, बल्कि सोचने की ऐसी चालाक गलती है जो पहली नजर में सही लगती है। Fallacies of Relevance तब होते हैं जब दिए गए कारण (premises) नतीजे (conclusion) से तार्किक रूप से जुड़े ही न हों, फिर भी भावना या ध्यान भटकाकर आपको मना लें—जैसे कोई चोर अदालत में कहे कि ’सरकारी वकील खुद कॉलेज में नकल कर चुका है, इसलिए मुझे सजा नहीं मिलनी चाहिए!’',
+          simpleDeepHi:
+            'पाठ्यक्रम की सात प्रमुख Fallacies of Relevance को ठीक से पहचानना जरूरी है: Ad Ignorantiam (सबूत न होने को ही सच या झूठ मान लेना—हालांकि अदालत में ’दोष साबित न होने पर निर्दोष मानना’ इसका वैध अपवाद है), Complex Question, Ad Hominem (व्यक्तिगत या Tu Quoque हमला), False Cause (सिर्फ पहले घटने को कारण मान लेना), Petitio Principii (चक्रवत तर्क), Ad Baculum (डर या धमकी) और Ignoratio Elenchi (मुद्दे से भटककर दूसरा निष्कर्ष निकालना)।',
           layer1_whatIsIt:
             'In Chapter 3 of *Introduction to Logic* (**Copi & Cohen**), a **Fallacy** isn’t simply a false empirical premise (`like "Paris sits in Italy"`), nor a random lie: it is a **psychologically tempting mistake in reasoning**! **Fallacies of Relevance** occur whenever premises **fail to connect logically (`are logically irrelevant`) to the conclusion**, yet trick listeners emotionally (`fear, pity, ignorance, personal mud, loaded assumptions`) into nodding yes!',
           layer2_whyItMattersAndAnalogy:
@@ -127,6 +147,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c4',
           name: 'Fallacies of Ambiguity: Equivocation, Amphiboly, Accent, Composition & Division (Copi Ch. 3)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Relevance के उलट, Fallacies of Ambiguity में भावनाएं नहीं भड़काई जातीं बल्कि शब्दों या वाक्यों के दोहरे मतलब का चुपचाप फायदा उठाकर गलत निष्कर्ष निकाला जाता है। जैसे: ’कुत्ते के कान fuzzy होते हैं; मेरे प्रोफेसर विवरणों में थोड़े fuzzy हैं; इसलिए मेरे प्रोफेसर के कुत्ते जैसे कान हैं!’ यहां एक ही शब्द ’fuzzy’ दो बिल्कुल अलग अर्थों में इस्तेमाल होकर धोखा देता है।',
+          simpleDeepHi:
+            'Copi और Cohen की पांचों Ambiguity गलतियों में साफ फर्क करें: Equivocation (एक शब्द का अर्थ बदलना), Amphiboly (अस्पष्ट व्याकरण या वाक्य-रचना से गलत अर्थ निकालना), Accent (किसी शब्द पर गलत जोर या संदर्भ से काटकर उद्धरण देना), Composition (हिस्सों के गुण को पूरे समूह पर थोप देना—जैसे हर खिलाड़ी अच्छा है तो टीम भी सर्वश्रेष्ठ होगी) और Division (पूरे समूह के गुण को हर हिस्से पर लागू कर देना)।',
           layer1_whatIsIt:
             'Unlike Relevance errors (`which switch emotional subjects`), **Fallacies of Ambiguity (`Copi Ch. 3`)** build arguments that look deductively valid on paper **strictly because key words or grammatical structures shift meaning covertly midway through the argument (`verbal sleight-of-hand`)**—spanning **Equivocation**, **Amphiboly**, **Accent**, **Composition**, and **Division**!',
           layer2_whyItMattersAndAnalogy:
@@ -227,6 +251,8 @@ const suite: CourseStudySuite = {
         'Unpacks quantitative inductive reasoning from **Copi & Cohen (*Introduction to Logic*, Chapter 14)**: the three core **interpretations of probability** (*A Priori / Classical, Relative Frequency, Subjective*), **Probability Calculus** (`Independent & Dependent Conjunction, Exclusive & Joint Disjunction, Negation`), and everyday **Expected Value**.',
       simpleIntro:
         'Suppose a coin lands heads five times in a row—is tails now overdue on the sixth flip? Many people feel sure it is, even though the coin has no memory. Probability is full of surprises like that, and poor intuition about odds leads to bad medical, financial, and legal judgments. This unit explains the three main ways thinkers interpret probability, walks through basic rules for combining chances in step-by-step decisions, and shows how expected value helps weigh risks and rewards sensibly.',
+      simpleIntroHi:
+        'मान लीजिए एक सिक्का लगातार पांच बार heads दिखाता है—तो क्या छठी बार tails आने का पक्का नंबर लग चुका है? बहुत से लोगों को लगता है कि अब तो tails आना ही चाहिए, जबकि सिक्के की कोई याददाश्त नहीं होती। Probability ऐसी ही चौंकाने वाली गलतियों से भरी है, और गलत अंदाजे सेहत, पैसे और कानून में बड़े नुकसान करा सकते हैं। यह unit बताता है कि सोचने वाले लोग probability को किन तीन तरीकों से समझते हैं, कदम-दर-कदम संभावनाएं जोड़ने और गुणा करने के नियम क्या हैं, और expected value जोखिम व फायदे को समझदारी से तौलने में कैसे मदद करती है।',
       readingGuides: [
         {
           citation: 'Copi, I. M., & Cohen, C. (1995). Introduction to Logic (Ch. 14).',
@@ -234,6 +260,10 @@ const suite: CourseStudySuite = {
             'Copi and Cohen break probability down into plain rules anyone can use. They explain three ways we talk about odds—counting equal outcomes like dice, tracking long-run patterns like weather, and measuring personal confidence—then show how to multiply odds for joint events, add odds for alternatives, and calculate expected payoffs.',
           deepInsight:
             'Chapter 14 contrasts classical a priori, relative-frequency, and subjectivist (Bayesian) interpretations of probability, showing how each handles symmetry, empirical reference classes, and single-case credences. Mastery of conjunction/disjunction axioms and expected monetary value lays the formal groundwork for inductive confirmation and rational decision theory.',
+          simpleTakeawayHi:
+            'Copi और Cohen probability को ऐसे आसान नियमों में तोड़ते हैं जिन्हें कोई भी इस्तेमाल कर सकता है। वे संभावना पर बात करने के तीन तरीके समझाते हैं—पासे की तरह बराबर नतीजे गिनना, मौसम की तरह लंबे पैटर्न देखना, और व्यक्तिगत भरोसा नापना—फिर दिखाते हैं कि साथ घटने वाली घटनाओं के लिए गुणा, विकल्पों के लिए जोड़ और expected payoff का हिसाब कैसे लगाया जाए।',
+          deepInsightHi:
+            'Chapter 14 classical a priori, relative-frequency और subjectivist (Bayesian) probability व्याख्याओं की तुलना करता है और दिखाता है कि हर एक symmetry, empirical reference classes और single-case credences को कैसे संभालती है। Conjunction/disjunction के नियमों और expected monetary value पर पकड़ inductive confirmation तथा rational decision theory की औपचारिक बुनियाद रखती है।',
         },
         {
           citation: '4. Teaching Methodology / Activities in the Classroom.',
@@ -241,6 +271,10 @@ const suite: CourseStudySuite = {
             'Logic only sticks when you practice it on messy real life rather than memorizing definitions. Classroom activities turn news articles, debates, and everyday puzzles into a workshop where you dissect real speeches and test your own reasoning.',
           deepInsight:
             'Pedagogically, shifting from passive taxonomy memorization to active rhetorical analysis bridges formal logical competence with real-world critical literacy, forcing students to reconstruct unstated premises in natural language.',
+          simpleTakeawayHi:
+            'Logic सिर्फ परिभाषाएं रटने से नहीं आती, बल्कि असली जिंदगी के उलझे उदाहरणों पर अभ्यास करने से पक्की होती है। कक्षा की गतिविधियां अखबारों की खबरों, बहसों और रोज की पहेलियों को एक workshop बना देती हैं जहां आप असली भाषणों को खोलकर अपनी खुद की समझ परखते हैं।',
+          deepInsightHi:
+            'शैक्षणिक रूप से, निष्क्रिय परिभाषाएं रटने से हटकर सक्रिय rhetorical विश्लेषण की ओर बढ़ना औपचारिक तार्किक क्षमता को वास्तविक critical literacy से जोड़ता है, जिससे विद्यार्थियों को प्राकृतिक भाषा में छिपे अनकहे premises खोजने का अभ्यास मिलता है।',
         },
         {
           citation: 'Exercise on Unit 1.',
@@ -248,6 +282,10 @@ const suite: CourseStudySuite = {
             'This practice block puts Unit 1’s toolkit straight into your hands: spotting hidden emotions in classic passages and catching fallacies before they sneak past you in conversation.',
           deepInsight:
             'Applied drills train discrimination between genuinely fallacious moves and legitimate pragmatic appeals, preventing over-triggering fallacy labels on valid inductive or ethos-based arguments.',
+          simpleTakeawayHi:
+            'यह अभ्यास खंड Unit 1 के औजारों को सीधे आपके हाथ में थमा देता है: पुराने और नए अंशों में छिपी भावनात्मक भाषा पकड़ना और बातचीत में चुपचाप निकल जाने वाली fallacies को तुरंत पहचानना।',
+          deepInsightHi:
+            'व्यावहारिक अभ्यास विद्यार्थियों को सचमुच के दोषपूर्ण तर्कों और वैध व्यावहारिक अपीलों के बीच फर्क करना सिखाते हैं, जिससे वे वैध inductive या विश्वसनीयता-आधारित तर्कों पर भी बेवजह fallacy का ठप्पा न लगाएं।',
         },
         {
           citation: 'Unit 1 Drills: Functions of Language, Disagreements & Fallacies (19 hrs).',
@@ -255,6 +293,10 @@ const suite: CourseStudySuite = {
             'Across nineteen hours of hands-on excerpts, you practice sorting neutral statements from loaded words, telling whether two people disagree about facts or feelings, and spotting classic traps like loaded questions, false causes, circular reasoning, and bullying threats.',
           deepInsight:
             'Structured diagnostics target high-frequency reasoning failures—begging the question (petitio principii), post hoc ergo propter hoc, complex question, and ad baculum—requiring learners to distinguish deductive invalidity from pragmatic irrelevance in authentic texts.',
+          simpleTakeawayHi:
+            'उन्नीस घंटे के इन व्यावहारिक अंशों में आप तटस्थ वाक्यों को भारी-भरकम भावनात्मक शब्दों से अलग करने, तथ्यों बनाम भावनाओं के झगड़े पहचानने और loaded questions, false causes, चक्रीय तर्क तथा धमकियों जैसे फंदों को पकड़ने का अभ्यास करते हैं।',
+          deepInsightHi:
+            'यह व्यवस्थित अभ्यास बार-बार होने वाली तार्किक चूक—जैसे petitio principii, post hoc ergo propter hoc, complex question और ad baculum—पर निशाना साधता है, ताकि विद्यार्थी असली पाठों में deductive अमान्यता और व्यावहारिक अप्रासंगिकता में अंतर कर सकें।',
         },
         {
           citation: 'Exercises on Unit 2: Calculating Probability (11 hrs).',
@@ -262,6 +304,10 @@ const suite: CourseStudySuite = {
             'In eleven hours of probability problem-solving, you move from abstract formulas to working out real odds—combining independent events, dependent draws, and risk-versus-reward gambles.',
           deepInsight:
             'Worked exercises build fluency with conditional dependence (P(A and B) = P(A) × P(B|A)) and non-exclusive disjunction corrections, inoculating students against base-rate neglect and conjunction fallacies.',
+          simpleTakeawayHi:
+            'ग्यारह घंटे के probability सवालों में आप रटे हुए सूत्रों से आगे बढ़कर असली संभावनाएं निकालना सीखते हैं—जैसे स्वतंत्र घटनाओं, एक-दूसरे पर निर्भर कार्ड निकालने, और जोखिम-बनाम-इनाम वाले दांवों का सही हिसाब।',
+          deepInsightHi:
+            'हल किए गए अभ्यास conditional dependence (P(A and B) = P(A) × P(B|A)) और एक साथ घट सकने वाले विकल्पों के सुधार में निपुणता लाते हैं, जिससे विद्यार्थी base-rate neglect और conjunction fallacies से बचते हैं।',
         },
         {
           citation: '5. Assessment Pattern.',
@@ -269,6 +315,10 @@ const suite: CourseStudySuite = {
             'Evaluation follows university examination rules, testing not just whether you can define terms, but whether you can apply reasoning tools cleanly to fresh passages and probability problems.',
           deepInsight:
             'Competency-based assessment reflects the skill-enhancement mandate: evaluating analytical transfer to unseen arguments rather than rote recall of textbook labels.',
+          simpleTakeawayHi:
+            'मूल्यांकन विश्वविद्यालय की परीक्षा नीति के अनुसार होता है, जो सिर्फ यह नहीं देखता कि आप परिभाषाएं याद कर पाए या नहीं, बल्कि यह जांचता है कि नए गद्यांशों और probability के सवालों पर आप अपने औजार कितनी सफाई से चला पाते हैं।',
+          deepInsightHi:
+            'क्षमता-आधारित यह मूल्यांकन skill-enhancement के उद्देश्य को पूरा करता है: इसमें पाठ्यपुस्तक के नाम रटने के बजाय अनदेखे तर्कों पर विश्लेषणात्मक प्रयोग की परख होती है।',
         },
         {
           citation: '6. Mapping with the Next Suggestive Course.',
@@ -276,6 +326,10 @@ const suite: CourseStudySuite = {
             'This course fits cleanly alongside later classes on animal, human, and machine intelligence as well as meta-ethics, building shared skills without repeating topics.',
           deepInsight:
             'Disentangling factual from attitudinal disagreement directly prepares students for non-cognitivist and emotivist debates in Meta-Ethics, while probabilistic reasoning anchors computational accounts of intelligence.',
+          simpleTakeawayHi:
+            'यह course आगे आने वाले विषयों—जैसे जानवर, इंसान और मशीन की intelligence तथा meta-ethics—से बिना किसी दोहराव के सहजता से जुड़ता है और उनकी साझा बुनियाद तैयार करता है।',
+          deepInsightHi:
+            'तथ्यात्मक और मूल्यात्मक असहमति को अलग करना सीधे Meta-Ethics में non-cognitivist और emotivist बहसों की तैयारी कराता है, जबकि probabilistic reasoning कृत्रिम बुद्धिमत्ता में computational intelligence मॉडलों का आधार बनती है।',
         },
         {
           citation: 'Complementary Link: Intelligence (SEC Sem 2) & Meta-Ethics (DSE Sem 2).',
@@ -283,6 +337,10 @@ const suite: CourseStudySuite = {
             'Once you know how emotional language differs from factual claims and how odds guide uncertain bets, you are ready to ask whether moral statements express feelings or facts, and how machines reason under uncertainty.',
           deepInsight:
             'The Copi–Cohen distinction between expressive/emotive meaning and cognitive assertion anticipates Stevenson and Ayer in Meta-Ethics, while probability calculus anticipates Bayesian learning models in AI.',
+          simpleTakeawayHi:
+            'जब आप समझ जाते हैं कि भावनात्मक भाषा तथ्यों से कैसे अलग है और अनिश्चित हालात में odds फैसले कैसे कराते हैं, तो आप यह पूछने के लिए तैयार हो जाते हैं कि नैतिक बातें भावनाएं हैं या तथ्य, और मशीनें अनिश्चितता में कैसे सोचती हैं।',
+          deepInsightHi:
+            'Copi–Cohen का expressive बनाम cognitive अर्थ का अंतर Meta-Ethics में Stevenson और Ayer की जमीन तैयार करता है, जबकि probability calculus सीधे AI में Bayesian learning models से जुड़ता है।',
         },
         {
           citation: '7. Prospective Job Roles.',
@@ -290,6 +348,10 @@ const suite: CourseStudySuite = {
             'Clear reasoning and probability sense pay off immediately outside philosophy classrooms—especially when analyzing arguments fast under time pressure or checking claims in newsrooms.',
           deepInsight:
             'Informal logic and probabilistic literacy transfer directly into civic and media-audit settings where detecting spin, correlation–causation confusion, and misleading statistics is essential.',
+          simpleTakeawayHi:
+            'साफ सोच और संभावनाओं की समझ कक्षा के बाहर भी तुरंत काम आती है—खासकर तब जब समय के दबाव में तेजी से किसी तर्क को परखना हो या newsroom में दावों की सच्चाई जांचनी हो।',
+          deepInsightHi:
+            'Informal logic और probabilistic literacy सीधे नागरिक और मीडिया-जांच के क्षेत्रों में उपयोगी होती है, जहां spin, correlation–causation की गड़बड़ी और भ्रामक आंकड़ों को पकड़ना अनिवार्य है।',
         },
         {
           citation: 'Career Pathways: Competitive Exams (UPSC) & Media/Communication.',
@@ -297,6 +359,10 @@ const suite: CourseStudySuite = {
             'Exams like the UPSC civil services test reading comprehension and logical deduction heavily, while journalism and media careers demand spotting spin, verifying numbers, and writing clear, fair arguments.',
           deepInsight:
             'Applied training in premise reconstruction, fallacy detection, and risk literacy counters institutional misinformation in public administration and mass communication.',
+          simpleTakeawayHi:
+            'UPSC जैसी प्रतियोगी परीक्षाएं reading comprehension और तार्किक निष्कर्ष पर गहरा ध्यान देती हैं, जबकि पत्रकारिता और मीडिया के काम में घुमावदार भाषा पकड़ना, आंकड़े जांचना और साफ व निष्पक्ष तर्क लिखना जरूरी होता है।',
+          deepInsightHi:
+            'Premise reconstruction, fallacy पहचान और जोखिम की समझ पर आधारित यह प्रशिक्षण लोक प्रशासन और जनसंचार में संस्थागत गलत जानकारी का मुकाबला करने में मदद करता है।',
         },
         {
           citation: '9. Suggestive Reading: Almossawi (2014), Van Vleet (2011) & Hacking (2011).',
@@ -304,6 +370,10 @@ const suite: CourseStudySuite = {
             'For extra practice, Almossawi illustrates bad arguments with memorable cartoons, Van Vleet offers a crisp field guide to informal fallacies, and Hacking gives a gentle, deep tour of how probability and inductive logic really work.',
           deepInsight:
             'These supplementary texts expand both pedagogical accessibility (Almossawi’s visual taxonomy, Van Vleet’s concise diagnostics) and philosophical rigor, as Hacking probes foundational puzzles of inductive confirmation and Pascalian expected utility.',
+          simpleTakeawayHi:
+            'अतिरिक्त अभ्यास के लिए Almossawi गलत तर्कों को यादगार कार्टूनों के जरिए दिखाते हैं, Van Vleet informal fallacies की एक छोटी और तेज मार्गदर्शिका देते हैं, और Hacking सरल लेकिन गहरे अंदाज में बताते हैं कि probability और inductive logic असल में कैसे काम करते हैं।',
+          deepInsightHi:
+            'ये सहायक पुस्तकें एक साथ पठनीयता (Almossawi की दृश्य वर्गीकरण शैली, Van Vleet की संक्षिप्त पहचान प्रणाली) और दार्शनिक गहराई बढ़ाती हैं, क्योंकि Hacking inductive confirmation और Pascalian expected utility की बुनियादी पहेलियों की पड़ताल करते हैं।',
         },
       ],
       concepts: [
@@ -311,6 +381,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Three Conceptions of Probability: Classical A Priori, Relative Frequency & Subjective (Copi Ch. 14)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Copi और Cohen बताते हैं कि ’0.5’ या ’1/6’ जैसी probability का असली मतलब तीन अलग तरीकों से समझा जाता है: पहला A Priori (Classical), जहां पासे के छह बराबर हिस्से देखकर बिना फेंके 1/6 मान लेते हैं; दूसरा Relative Frequency, जहां बीमा कंपनी पुराने आंकड़ों से मौत या दुर्घटना की दर गिनती है; और तीसरा Subjective, जहां आप किसी अनोखे मैच या घटना पर अपने भरोसे की डिग्री तय करते हैं।',
+          simpleDeepHi:
+            'इन तीनों सिद्धांतों की अपनी सीमाएं हैं: Classical सिद्धांत तब अटकता है जब पासा टेढ़ा हो या घटनाएं बराबर संभावित न हों (Principle of Indifference की समस्या); Relative Frequency किसी एक अनोखी ऐतिहासिक घटना के लिए सीधा लागू नहीं होता; और Subjective सिद्धांत व्यक्तिगत अंदाजों को तो मानता है पर उन्हें एक-दूसरे के विरुद्ध सुसंगत (coherent) होना जरूरी मानता है।',
           layer1_whatIsIt:
             'In **Chapter 14 of *Introduction to Logic***, **Copi & Cohen** answer *"What do numbers like `0.5` or `1/6` actually mean?"* across **three rival yet complementary interpretations**: **(1) A Priori (`Classical`) Theory** (*favorable equally-likely outcomes ÷ total possible outcomes*, no physical throwing needed — ideal for fair coins/dice!); **(2) Relative Frequency (`Empirical`) Theory** (*long-run observed proportion of actual hits across trials*, ideal for actuarial life-insurance & crooked loaded dice!); and **(3) Subjectivist (`Epistemic/Personal`) Theory** (*rational degree of personal belief calibrated to betting odds*, ideal for unique one-time events like `"Team X wins tomorrow’s final"`!).',
           layer2_whyItMattersAndAnalogy:
@@ -328,6 +402,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'The Probability Calculus: Conjunction Rules (Independent vs. Dependent Events)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'दो घटनाओं के एक साथ घटने की संभावना P(A ∧ B) निकालने के दो तरीके हैं। अगर दोनों घटनाएं Independent हैं—जैसे दो अलग सिक्के उछालना या बैग में लाल गेंद निकालकर वापस रख देना—तो सीधे गुणा करते हैं: P(A) × P(B); लेकिन अगर पहली गेंद वापस न रखी जाए (Dependent), तो दूसरी बार कुल गेंदें कम हो चुकी होती हैं, इसलिए नया conditional chance P(B | A) गुणा करना पड़ता है।',
+          simpleDeepHi:
+            'Probability हमेशा 0 से 1 के बीच रहती है और न घटने की संभावना P(¬E) = 1 − P(E) होती है। परीक्षा या असल सवालों में ’कम से कम एक बार’ (At least one) निकालने का सबसे आसान रास्ता सीधे जोड़ने के बजाय 1 − P(None) इस्तेमाल करना है, जिससे जटिल गिनती की गलतियां खत्म हो जाती हैं।',
           layer1_whatIsIt:
             'How do we compute the chance that **TWO events BOTH occur (`P(A ∧ B)`)**—like tossing **two Heads in a row** OR drawing **two Aces straight off a 52-card deck**? **Copi & Cohen (`Ch. 14`)** establish two exact product rules (`bounded strictly on [0, 1]`): **(1) Independent Conjunction (`P(A ∧ B) = P(A) × P(B)`)** when A’s outcome has zero effect on B’s odds (`coin flips, drawing WITH replacement`), versus **(2) General/Dependent Conjunction (`P(A ∧ B) = P(A) × P(B | A)`)** when A directly alters B’s remaining deck (`drawing WITHOUT replacement`)!',
           layer2_whyItMattersAndAnalogy:
@@ -345,6 +423,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'The Probability Calculus: Disjunction Rules (Mutually Exclusive vs. Non-Exclusive)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'दो में से ’कम से कम एक’ घटना घटने की संभावना P(A ∨ B) निकालते समय लोग अक्सर एक बड़ा झांसा खा जाते हैं। मान लीजिए आपको ताश की गड्डी से King या Spade निकालने की संभावना निकालनी है: अगर आप सीधे 4/52 + 13/52 जोड़ देंगे, तो King of Spades दो बार जुड़ जाएगा! इसलिए सिर्फ एक-दूसरे को रोकने वाली (Mutually Exclusive) घटनाओं को ही सीधे जोड़ते हैं, वरना साझा हिस्सा घटाना पड़ता है।',
+          simpleDeepHi:
+            'सही नियम साफ है: अगर A और B एक साथ घट ही नहीं सकते (जैसे एक ही पासे पर 1 और 6 आना), तो P(A ∨ B) = P(A) + P(B)। लेकिन अगर वे एक ही कोशिश में साथ आ सकते हैं (जैसे King और Spade, या दो सिक्कों पर कम से कम एक Head), तो General Disjunction Rule लागू होता है: P(A) + P(B) − P(A ∧ B), ताकि overlap की दोहरी गिनती न हो।',
           layer1_whatIsIt:
             'How do we compute the chance that **AT LEAST ONE of two events occurs (`P(A ∨ B)`)**—like rolling a **1 OR a 2** on a single die, vs. drawing a **King OR a Spade** from a deck? **Copi & Cohen (`Ch. 14`)** enforce a critical two-rule split: **(1) Mutually Exclusive Disjunction (`P(A ∨ B) = P(A) + P(B)`)** only when A and B **cannot happen simultaneously**; **(2) General Disjunction (`P(A ∨ B) = P(A) + P(B) - P(A ∧ B)`)** whenever A and B **can overlap simultaneously (`or across two separate flips!`)**, subtracting the overlap once so you never double-count!',
           layer2_whyItMattersAndAnalogy:
@@ -362,6 +444,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c4',
           name: 'Expected Value & Rational Risk Decision-Making (Copi & Cohen Ch. 14)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Expected Value (EV) हमें सिखाती है कि किसी लॉटरी, जुए या निवेश में लंबे समय में औसतन फायदा होगा या नुकसान। मान लीजिए 100 रुपये के 1,000 टिकट बिक रहे हैं और एक ही 50,000 रुपये का फोन इनाम में है—तो आपकी जीतने की संभावना सिर्फ 1/1,000 है, यानी टिकट की औसत वापसी केवल 50 रुपये है और हर टिकट पर आपका औसत शुद्ध नुकसान (Negative EV) 50 रुपये का है।',
+          simpleDeepHi:
+            'EV का सूत्र है सभी संभावित नतीजों के गुणनफलों का योग Σ Pᵢ × Vᵢ (जहां लागत घटाकर net value देखना जरूरी है)। कमर्शियल लॉटरी में हमेशा Negative EV होता है, फिर भी समझदार लोग घर या स्वास्थ्य का Insurance इसलिए खरीदते हैं क्योंकि वे औसत पैसे के बजाय भारी तबाही (catastrophic ruin) से बचना चाहते हैं—जिसे diminishing marginal utility कहा जाता है।',
           layer1_whatIsIt:
             'Closing **Chapter 14**, **Copi & Cohen** connect Probability Calculus directly to everyday practical choices—from casino bets and raffle tickets to home warranties and career gambles—via **Expected Value (`EV`)**: the probability-weighted average net payoff across all mutually exclusive outcomes: **EV = Σ P(Outcomeᵢ) × Payoffᵢ** (`minus cost/stake`), revealing mathematically when a tempting gamble runs strictly in the house’s favor!',
           layer2_whyItMattersAndAnalogy:

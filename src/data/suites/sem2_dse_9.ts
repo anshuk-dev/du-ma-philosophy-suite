@@ -9,6 +9,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Why does anything exist at all, and what makes a tree, a dog, or a bronze statue a single real thing rather than a loose heap of parts? Aristotle’s Metaphysics is the foundational investigation into reality at its deepest level—what he calls wisdom or first philosophy. Unit 1 traces how humans climb from raw sensory memories to understanding why things happen, surveying Aristotle’s four causes and his critique of earlier Greek thinkers. Unit 2 asks whether chains of causes could stretch backward forever and introduces Aristotle’s method of starting from tough puzzles—untying mental knots before declaring answers. Unit 3 reveals why the study of being itself requires defending basic logical laws like non-contradiction. Finally, Unit 4 dives into Books Zeta and Eta to ask the centerpiece question: what is primary substance (ousia)—matter, form, or their living union?',
+    simpleOverviewHi:
+      'आखिर कोई चीज़ मौजूद ही क्यों है, और कोई पेड़, कुत्ता या कांसे की मूर्ति अलग-अलग टुकड़ों के ढेर के बजाय एक *असली चीज़* कैसे बनती है? Aristotle की **Metaphysics** वास्तविकता की सबसे गहरी जांच है—जिसे वे ’ज्ञान’ (*Sophía*) या ’प्रथम दर्शन’ (*First Philosophy*) कहते हैं। Unit 1 दिखाता है कि इंसान कच्ची इंद्रिय-यादों से उठकर ’क्यों’ के ज्ञान तक कैसे पहुँचता है, और इसमें **Four Causes** की क्या भूमिका है। Unit 2 बताता है कि कारणों की कड़ी अनंत पीछे नहीं जा सकती और कोई भी जवाब देने से पहले **Aporiai** (पेचीदा गांठों) को समझना ज़रूरी है। Unit 3 में हम देखते हैं कि ’होने’ (*Being*) का अध्ययन तर्क के सबसे बुनियादी नियम—**Law of Non-Contradiction**—के बिना नहीं चल सकता। और Unit 4 (Books Zeta व Eta) उस केंद्रिय सवाल पर पहुँचता है: असली सत्ता (**Ousia / Substance**) क्या है?',
     whatIsIt:
       "**Aristotle's Metaphysics (`DU DSE 9 / CBCS PHIL 211`, 4 Credits)** walks step by step through the foundational architectural books of Western first philosophy—**Books Alpha (`A`), Alpha the Little (`α`), Beta (`B`), Gamma (`Γ`), Zeta (`Z`), and Eta (`H`)** (`W. D. Ross 1934` & `David Bostock Clarendon Press`). Beginning from human wonder (`thauma`) and the quest for **Four Causes (`A`)**, solving the **impossibility of infinite causal regresses (`α`)** and untying the **15 foundational *Aporiai* (`B`)**, Aristotle defends a unified **Science of Being *qua* Being** via ***pros hen* focal unity** alongside the elenctic defense of the **Law of Non-Contradiction (`Γ`)**, culminating in his master-inquiry into **Primary Substance (*Ousia* — Form, Matter & Hylomorphic Actuality in `Z` & `H`)**.",
     whyItMatters:
@@ -62,6 +64,8 @@ const suite: CourseStudySuite = {
         'Traces the cognitive origin of philosophy in **wonder (*thauma*)**, the ladder from sensory experience to **Wisdom (*Sophía*)**, and the historical discovery of the **Four Causes** in **Aristotle’s *Metaphysics* Book Alpha (`A`), Chs. 1, 2, 3, and 10** (`W. D. Ross trans. 1934`).',
       simpleIntro:
         'All human beings by nature desire to know, Aristotle famously begins—pointing out how much we delight just in looking at the world around us. Yet spotting facts is not yet wisdom. A skilled nurse knows that a specific herb often lowers a fever, while a doctor understands why it works inside the body. In Book Alpha, Aristotle traces this ladder from sensory experience up to wisdom, the knowledge of first causes and principles. To explain anything fully, he introduces four basic questions—what it is made of, its shape or structure, what brought it about, and its purpose—and tests how earlier philosophers and Plato tried and partially missed this complete picture.',
+      simpleIntroHi:
+        '’सभी इंसान स्वभाव से जानना चाहते हैं’—Aristotle की *Metaphysics* इसी मशहूर वाक्य से शुरू होती है। लेकिन कुछ तथ्य जान लेना ही ज्ञान नहीं है: एक अनुभवी वैद्य जानता है कि कोई जड़ी-बूटी बुखार उतारती है (*कि* ऐसा होता है), जबकि एक चिकित्सक जानता है कि वह शरीर के भीतर काम *क्यों* करती है। Book Alpha में Aristotle अनुभव से **Sophía** (प्रथम कारणों के ज्ञान) तक की इस सीढ़ी को समझाते हैं, किसी भी चीज़ को पूरी तरह समझने के लिए अपने मशहूर **Four Causes** रखते हैं, और दिखाते हैं कि पुराने ग्रीक विचारकों तथा Plato ने इस पूरी तस्वीर के सिर्फ आधे-अधूरे हिस्से ही पकड़े थे।',
       readingGuides: [
         {
           citation: 'Aristotle, Metaphysics Book Alpha (Chapters 1, 2, 3, and 10, trans. W. D. Ross)',
@@ -69,6 +73,10 @@ const suite: CourseStudySuite = {
             'Aristotle explains how we climb from everyday observation to genuine understanding. Experience tells us that something happens, while wisdom grasps the deeper why. To capture the full story of any object or event, we need four causes—its material stuff, its defining form, what sparked it, and its goal—something earlier thinkers only glimpsed piece by piece.',
           deepInsight:
             'In Book A.1–3 and A.10, Aristotle maps an epistemic ascent from aisthēsis (perception) and empeiria (experience) to technē (craft) and sophía (wisdom of first principles). His fourfold causal framework—material, formal, efficient, and final—serves simultaneously as a systematic taxonomy and a historical critique showing how Presocratic monism and Platonic separation of Forms faltered by neglecting causal integration.',
+          simpleTakeawayHi:
+            'Aristotle समझाते हैं कि हम रोज़मर्रा के अवलोकन से गहरी समझ तक कैसे पहुँचते हैं। अनुभव हमें बताता है *कि* कुछ होता है, जबकि सच्चा ज्ञान गहरा *क्यों* पकड़ता है। किसी भी वस्तु या घटना की पूरी कहानी जानने के लिए हमें चार कारणों—पदार्थ, रूप, बनाने वाला स्रोत, और अंतिम उद्देश्य—की ज़रूरत होती है, जिसे पिछले दार्शनिकों ने केवल टुकड़ों में समझा।',
+          deepInsightHi:
+            'Book A.1–3 और A.10 में Aristotle **aisthēsis** (संवेदन) और **empeiria** (अनुभव) से **technē** (कला/विज्ञान) और **sophía** (प्रथम सिद्धांतों के ज्ञान) तक की **epistemology** रचते हैं। उनका चार-स्तरीय कारण सिद्धांत (*material, formal, efficient, final*) एक साथ व्यवस्थित वर्गीकरण और पहले के विचारकों तथा Plato के अलग *Forms* की आलोचना का माध्यम बनता है।',
         },
       ],
       concepts: [
@@ -76,6 +84,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Book A.1–2: From Perception & Experience (Empeiria) to Wisdom (Sophía)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Book Alpha की शुरुआत में Aristotle ज्ञान की पाँच सीढ़ियाँ दिखाते हैं: जानवरों से साझा इंद्रिय-अनुभव (**Aisthēsis**), उससे बनी याद (**Mnēmē**), कई अनुभवों को जोड़कर बनी व्यावहारिक समझ (**Empeiria**—जो जानती है *कि* यह दवा बुखार उतारती है), नियम और कारण जानने वाली कला/विज्ञान (**Technē / Epistēmē**—जो जानती है *क्यों* और दूसरों को सिखा सकती है), और सबसे ऊपर प्रथम कारणों का स्वतंत्र ज्ञान (**Sophía**)।',
+          simpleDeepHi:
+            '*Sophía* किसी रोटी-कपड़े के फायदे के लिए नहीं, बल्कि आश्चर्य (**Thauma**) से जन्म लेती है और खुद अपने आप के लिए (आज़ाद इंसान की तरह) खोजी जाती है। अनुभवी वैद्य केवल अलग-अलग मामलों में सफल हो सकता है, पर कारण जानने वाला ही असली शिक्षक होता है—और सबसे ऊँचे सार्वभौम कारणों को जानने वाला ही सच्चा दार्शनिक है।',
           layer1_whatIsIt:
             'Opening **Metaphysics Book Alpha (`A.1, 980a21`)** with his famous axiom *"All men by nature desire to know,"* **Aristotle** traces a five-tier epistemic ladder rising out of animal sensation (**aisthēsis**) through **memory (*mnēmē*)**, empirical **experience (*empeiria* — knowing *THAT* cures work across individuals)**, systematic **craft/science (*technē / epistēmē* — knowing *WHY* universally)**, up to supreme **Wisdom (*sophía*)**: disinterested contemplative knowledge of the **most universal first principles and highest causes**, sparked by philosophical **wonder (*thauma*)**!',
           layer2_whyItMattersAndAnalogy:
@@ -93,6 +105,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Book A.3 & A.10: Aristotle’s Four Causes & Historical Critique of Pre-Socratics and Plato',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'अगर आप पूछें कि ’एथेना की यह कांसे की मूर्ति *क्यों* मौजूद है?’, तो Aristotle कहते हैं कि इसके चार जवाब (**Four Causes / Aitiai**) बनते हैं: (1) **Material Cause** (यह किस चीज़ की बनी है—कांसा), (2) **Formal Cause** (इसका रूप और ढाँचा—एथेना का आकार), (3) **Efficient Cause** (किसने इसे ढाला—मूर्तिकार), और (4) **Final Cause** (यह किस उद्देश्य से बनी—शहर या मंदिर के सम्मान के लिए)।',
+          simpleDeepHi:
+            'ग्रीक शब्द *aitia* का मतलब आज के ’धक्का देने वाले कारण’ से ज़्यादा बड़ा है—यानी ’व्याख्या करने वाला हर जिम्मेदार तत्व’। Book A.3 और A.10 में Aristotle पुराने ग्रीक दार्शनिकों को ’तुतलाते हुए अग्रदूत’ बताते हैं: Thales जैसे भौतिकवादियों ने केवल *Material* देखा, Plato ने *Formal* पकड़ा पर उसे दुनिया से अलग कर दिया, पर किसी ने भी इन चारों से बाहर कोई पाँचवाँ कारण कभी नहीं पाया।',
           layer1_whatIsIt:
             'In **Book Alpha Chapters 3 and 10** (`983a24–984b` & `993a11–27`), **Aristotle** presents his master taxonomy of **Four Causes (*aitiai* — "explanatory factors answering WHY")**: **(1) Material Cause** (*that out of which*, e.g. bronze), **(2) Formal Cause** (*essence / logos / blueprint*), **(3) Efficient Cause** (*primary source of change/motion*, e.g. sculptor), and **(4) Final Cause** (*"that for the sake of which"* / *telos*)—auditing every earlier Greek thinker (`Milesians, Anaxagoras, Empedocles, Pythagoreans, Plato`) as *"lisping pioneers"* stumbling toward his complete four-cause framework!',
           layer2_whyItMattersAndAnalogy:
@@ -110,6 +126,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Is Metaphysics Theology or Universal Ontology? Introducing the Book Alpha Tension',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Book A.2 में ही एक बड़ी गुत्थी जन्म लेती है जो पूरी *Metaphysics* में चलती है: Aristotle कहते हैं कि यह सबसे ऊँचा ज्ञान सब कुछ के सबसे सामान्य कारणों को जानता है (यानी **Universal Ontology**), और साथ ही वे इसे ’सबसे दिव्य विज्ञान’ (**Theology**) कहते हैं क्योंकि ईश्वर सब कारणों में पहला है और यह ज्ञान खुद ईश्वर के पास भी होता है। एक ही विषय सबसे आम और सबसे खास दोनों कैसे हो सकता है?',
+          simpleDeepHi:
+            'उदाहरण के लिए, क्या एक ही विभाग पूरी पृथ्वी के सभी जीवों का भी अध्ययन करे और खास तौर पर केवल अंटार्कटिका के पेंगुइन का भी? यही तनाव आगे चलकर Book Beta और फिर Book Gamma में हल होता है—जहाँ Aristotle दिखाते हैं कि सभी प्रकार के ’होने’ (*Being*) अपने केंद्र यानी **Ousia** (और अंततः सबसे श्रेष्ठ, अचल दिव्य सत्ता) से जुड़े होते हैं।',
           layer1_whatIsIt:
             'Right inside **Book Alpha Ch. 2 (`982b–983a`)**, Aristotle drops a provocative double-description setting centuries of commentary ablaze: Wisdom (*First Philosophy*) studies **(1) the most universal first principles of ALL being (`Ontology`)**, *AND* **(2) the highest, most divine unchanging cause (`Theology` — "God is among the causes of all things, and this science belongs pre-eminently to God!")**—launching the classic tension later sharpened across **Book Beta** and **Book Gamma**!',
           layer2_whyItMattersAndAnalogy:
@@ -214,6 +234,8 @@ const suite: CourseStudySuite = {
         'Examines **Aristotle’s** proof blocking infinite causal regresses (`First Principles`), methodological exactness, and his fifteen structural metaphysical knots (**Aporiai**) via **Book Alpha the Little (`α`), Chs. 1–3** and **Book Beta (`B`), All Chapters** (`W. D. Ross trans. 1934`).',
       simpleIntro:
         'Imagine trying to push a freight train that stretches backward infinitely with no locomotive up front—if there is no first mover, nothing could ever start moving. In Book Alpha the Little, Aristotle turns to method and causal order: truth is built collectively across generations, and infinite chains of causes without a first principle make real explanation impossible. Then Book Beta gives us Aristotle’s signature intellectual toolkit: before building a philosophical house, you have to inspect all the tricky puzzles blocking the road. Untying these knots—about whether one science studies all principles or whether universals are real—sets the entire agenda for the rest of the Metaphysics.',
+      simpleIntroHi:
+        'सोचिए कि कोई मालगाड़ी पीछे की तरफ अनंत दूर तक फैली है और आगे कोई इंजन ही नहीं है—अगर कोई पहला चलाने वाला न हो, तो कोई डिब्बा कभी हिल ही नहीं सकता। *Metaphysics* की Book Alpha the Little (**α**) में Aristotle यही दिखाते हैं कि सच को इंसान पीढ़ी-दर-पीढ़ी मिलकर खोजते हैं, और किसी भी कारण की कड़ी में अनंत पीछे जाना असंभव है। फिर Book Beta (**B**) हमें Aristotle की खास दार्शनिक कार्यशैली सिखाती है: घर बनाने से पहले रास्ते के सारे कठिन पेंच (**Aporiai**) और विरोधाभास खोलकर रख दो, क्योंकि उलझन समझे बिना कोई भी अपनी आज़ादी का रास्ता नहीं देख सकता।',
       readingGuides: [
         {
           citation: 'Aristotle, Metaphysics Book Alpha the Little (Chapters 1, 2, and 3, trans. W. D. Ross)',
@@ -221,6 +243,10 @@ const suite: CourseStudySuite = {
             'Aristotle reminds us that philosophy is a team effort across time—even thinkers who got things wrong helped sharpen our questions. He also argues that explanations cannot stretch backward into an endless chain with no beginning, and warns us not to demand mathematical precision when studying messy, living subjects.',
           deepInsight:
             'Book α combines a collaborative epistemology of truth with a rigorous proof in α.2 against infinite causal regresses across all four causal lines: without a first originative source, intermediate links lose explanatory power. Chapter 3 sets methodological boundaries around akribeia (exactness), insisting that standards of rigor must match the immateriality or variability of the subject matter.',
+          simpleTakeawayHi:
+            'Aristotle याद दिलाते हैं कि दर्शन समय के पार चलने वाली एक टीम की मेहनत है—गलत रास्ते पर जाने वाले पुराने विचारकों ने भी हमारी समझ को तेज़ किया। वे यह भी साबित करते हैं कि कारणों की श्रृंखला बिना किसी शुरुआती बिंदु के अनंत नहीं हो सकती, और चेतावनी देते हैं कि हर विषय से गणित जैसी सटीकता (**akribeia**) की उम्मीद न करें।',
+          deepInsightHi:
+            'Book α एक तरफ सच की सामूहिक खोज का सिद्धांत देती है, तो दूसरी तरफ α.2 में चारों कारणों की रेखा में **infinite causal regress** का सख्त खंडन करती है: यदि कोई पहला स्रोत न हो, तो बीच की सारी कड़ियाँ अपनी कारण-शक्ति खो देती हैं। अध्याय 3 में वे **akribeia** (सटीकता) को विषय की प्रकृति के अनुसार तय करने का नियम देते हैं।',
         },
         {
           citation: 'Aristotle, Metaphysics Book Beta (All chapters, trans. W. D. Ross)',
@@ -228,6 +254,10 @@ const suite: CourseStudySuite = {
             'Instead of jumping straight to tidy answers, Aristotle devotes an entire book to listing fifteen tough dilemmas—like whether invisible universals are more real than individual things, or whether perishable and eternal things share the same building blocks. Unless you wrestle with the knots first, you will never know if you are actually free of confusion.',
           deepInsight:
             'Book B deploys the dialectical method of aporiai (perplexities): systematically arguing both sides of foundational metaphysical puzzles before resolving them. These dilemmas expose the core tension running through the treatise—whether first philosophy is a universal ontology of being qua being or a specialized theology of separate, eternal substances—and prefigure the substance inquiries of Books Z and H.',
+          simpleTakeawayHi:
+            'सीधे साफ़-सुथरे जवाब देने के बजाय Aristotle पूरी Book Beta में पंद्रह कठिन दुविधाएँ खड़ी करते हैं—जैसे क्या अनदेखे सामान्य वर्ग (*universals*) अकेली चीज़ों से ज़्यादा असली हैं, या क्या नाशवान और अमर चीज़ों के मूल तत्व एक ही हैं। जब तक आप इन गांठों से खुद नहीं जूझते, तब तक आप पक्के तौर पर नहीं जान सकते कि आपका भ्रम टूटा है या नहीं।',
+          deepInsightHi:
+            'Book B में **aporiai** (दार्शनिक उलझनों) की **dialectical** पद्धति अपनाई गई है: हर मूल सवाल के दोनों पक्षों को बराबर ताकत से रखा जाता है। ये उलझनें इस पूरे ग्रंथ के केंद्रीय तनाव—*being qua being* के सार्वभौम विज्ञान बनाम अलग, शाश्वत सत्ता के धर्मशास्त्र—को खोलती हैं और Books Z व H की जांच की भूमिका बनाती हैं।',
         },
       ],
       concepts: [
@@ -235,6 +265,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Book α.1 & α.3: Collective Truth Discovery & Methodological Exactness (Akribeia)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Book α.1 की शुरुआत में Aristotle कहते हैं कि सच की खोज एक तरफ मुश्किल है और दूसरी तरफ आसान: कोई अकेला इंसान पूरा सच नहीं पाता, लेकिन कोई चौड़े दरवाज़े से चूकता भी नहीं—सब मिलकर थोड़ा-थोड़ा जोड़ते जाते हैं। वे एक प्यारी उपमा देते हैं: जैसे **चमगादड़ की आँखें** दिन के तेज़ सूरज की रोशनी से चौंधिया जाती हैं, वैसे ही हमारी बुद्धि प्रकृति की सबसे स्पष्ट सच्चाइयों के सामने कमजोर पड़ जाती है—दोष सच का नहीं, हमारी आँखों का है!',
+          simpleDeepHi:
+            'इसके साथ α.3 में Aristotle पद्धति की एक ज़रूरी शर्त (**Akribeia / Exactness**) रखते हैं: हर विषय में गणित जैसी सटीकता मत मांगो! गणित अमूर्त और बिना पदार्थ (*matter*) के होता है इसलिए वहाँ 100% सटीक नियम चलते हैं; पर भौतिक विज्ञान और जीवित दुनिया में पदार्थ और बदलाव होता है, इसलिए वहाँ सटीकता विषय के स्वभाव के हिसाब से ही होनी चाहिए।',
           layer1_whatIsIt:
             'Opening **Book Alpha the Little (`α.1, 993a30`)**, Aristotle balances epistemic modesty with collaborative optimism: *"The investigation of the truth is in one way hard, in another easy"*—nobody gets everything right alone, **yet nobody misses the barn door completely (`"who misses a broad doorway?!"`)**, because **cumulative generations add tiny insights into collective philosophy** (*like daylight blinding night-bats’ eyes!*)! Closing in **`α.3` (`995a14`)**, he establishes an enduring rule of philosophical method: **never demand pure mathematical exactness (*akribologia*) where physical matter intervenes—adapt method strictly to each science’s subject matter!**',
           layer2_whyItMattersAndAnalogy:
@@ -252,6 +286,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Book α.2: Proof Rejecting Infinite Causal Regresses Across All Four Causes',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Book α.2 में Aristotle सिद्ध करते हैं कि चारों में से किसी भी कारण की श्रृंखला **अनंत (Infinite)** नहीं हो सकती। मान लीजिए तीन चीज़ें जुड़ी हैं: `हाथ (पहला) → छड़ी (बीच का) → पत्थर (आखिरी)`। छड़ी पत्थर को केवल इसलिए हिलाती है क्योंकि हाथ छड़ी को हिला रहा है। अगर कोई ’पहला’ धक्का देने वाला न हो और सिर्फ बीच की कड़ियाँ अनंत तक हों, तो कोई भी काम शुरू ही नहीं होगा!',
+          simpleDeepHi:
+            'यही तर्क चारों कारणों पर लागू होता है: (1) *Efficient Cause* बिना पहले प्रेरक के रुक जाएगा; (2) *Final Cause* में अगर अंतिम लक्ष्य न हो तो कोई काम क्यों करेगा (अनंत लक्ष्य इच्छा को बेकार कर देंगे); (3) *Material* परिवर्तन के पीछे कोई अचल आधार चाहिए; और (4) *Formal* परिभाषा के शब्दों का भी कोई अंतिम आधार होना चाहिए वरना कुछ भी समझा नहीं जा सकेगा।',
           layer1_whatIsIt:
             'In the intellectual centerpiece of **Book Alpha the Little (`α.2, 994a1–b31`)**, Aristotle delivers a rigorous metaphysical proof demonstrating that **chains of causes CANNOT stretch infinitely backward (`or infinitely forward in species`) across *any* of the Four Causes** (`Material, Efficient, Final, or Formal definition`)—forcing the existence of genuine **First Principles / Un-caused Primary Grounds (*archai*)** so reality and rational knowledge (`epistēmē`) remain possible at all!',
           layer2_whyItMattersAndAnalogy:
@@ -269,6 +307,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Book Beta (B): Method of Aporiai ("Untying the Knot First") & The Great Metaphysical Dilemmas',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Books Gamma और Zeta के उत्तर देने से पहले Aristotle पूरी Book Beta में लगभग **15 Aporiai** (तर्क की गांठें) बाँधते हैं। जैसे कोई जासूस किसी अंधेरी भूलभुलैया से निकलने के लिए पहले सभी बंद दरवाज़ों और दोनों पक्षों के गवाहों की सुनता है, वैसे ही Aristotle कहते हैं कि ’गांठ को देखे बिना उसे खोला नहीं जा सकता’ (*untying the knot first*)।',
+          simpleDeepHi:
+            'इन *Aporiai* के दो बड़े हिस्से हैं: पहले चार सवाल (क्या एक ही विज्ञान चारों कारणों और तर्क के नियमों को पढ़ता है?) का जवाब सीधे **Book Gamma (`Γ`)** देता है। बाकी 5 से 15 तक के सवाल (क्या Plato के *Forms* अलग मौजूद हैं? क्या मूल तत्व *universals* हैं या *particulars*? क्या नाशवान और अमर चीज़ों के सिद्धांत एक हैं?) आगे **Books Zeta और Eta (`Z–H`)** के केंद्र में आते हैं।',
           layer1_whatIsIt:
             'Before presenting positive answers in Books Gamma–Eta, **Aristotle devotes the entire Book Beta (`B`, Chapters 1–6)** solely to staging roughly **fifteen razor-sharp dialectical *Aporiai* ("impasses / tied knots")** arguing *both pro and con* symmetrically across every foundational riddle of metaphysics—declaring upfront (`B.1, 995a27`): **"To progress cleanly, one MUST confront the difficulties first: those who investigate without inspecting the *aporiai* act like walkers who don’t know which direction to step (`never noticing when they find truth anyway!`), whereas untying a knot requires inspecting how the cord lies tangled!"**',
           layer2_whyItMattersAndAnalogy:
@@ -373,6 +415,8 @@ const suite: CourseStudySuite = {
         'Unpacks the founding charter of Ontology—**Science of Being *qua* Being** (*pros hen* focal unity) alongside the elenctic defense of the **Law of Non-Contradiction (`LNC`)** and **Excluded Middle (`LEM`)**—across **Aristotle’s *Metaphysics* Book Gamma (`Γ`), All Chapters** (`W. D. Ross trans. 1934`).',
       simpleIntro:
         'Biology studies living things and geometry studies shapes, so is there a master inquiry that studies simply what it means to be at all? In Book Gamma, Aristotle answers yes: first philosophy examines being as being. Even though healthy describes food, exercise, and complexion in different ways, all of them point back to one central notion of health; likewise, qualities and relations all depend on primary substances. Because this universal science covers everything that exists, it must also defend the most rock-bottom rule of thought and reality: the Law of Non-Contradiction—that the same thing cannot both belong and not belong to the same subject at once. Even anyone who tries to deny it ends up relying on it just to speak meaningfully.',
+      simpleIntroHi:
+        'जीवविज्ञान जीवित प्राणियों को पढ़ता है और ज्यामिति आकारों को—तो क्या ऐसा कोई एक विज्ञान है जो केवल ’होने’ (*Being*—किसी भी चीज़ के अस्तित्व में होने) को पढ़ता हो? Book Gamma में Aristotle कहते हैं: हाँ! इसे ही वे **Being qua Being** का विज्ञान कहते हैं। जैसे ’स्वस्थ’ शब्द खाने, कसरत और चेहरे तीनों के लिए इस्तेमाल होकर भी एक केंद्रीय स्वास्थ्य की ओर इशारा करता है, वैसे ही सभी गुण और रिश्ते एक केंद्र—**Ousia (Substance)**—से जुड़ते हैं। और चूँकि यह विज्ञान हर अस्तित्व को देखता है, इसलिए इसे सोच और हकीकत के सबसे पक्के नियम—**Law of Non-Contradiction**—की रक्षा भी करनी पड़ती है।',
       readingGuides: [
         {
           citation: 'Aristotle, Metaphysics Book Gamma (All chapters, trans. W. D. Ross)',
@@ -380,6 +424,10 @@ const suite: CourseStudySuite = {
             'Aristotle introduces the study of being itself, showing how different kinds of existence hang together around central, concrete things like people and trees. He then defends logic’s anchor—nothing can both be and not be the same way at the same time—not by proving it from something deeper, but by showing that anyone denying it cannot even mean a single definite word.',
           deepInsight:
             'Book Γ resolves the unity of ontology via pros hen (focal) homonymy: all categories of being refer back to ousia (substance). Because first principles hold across all being, metaphysics investigates logical axioms. Aristotle’s elenctic defense of the Law of Non-Contradiction (LNC) and the Law of Excluded Middle (LEM) corners relativists like Protagoras and Heraclitus through performative self-refutation.',
+          simpleTakeawayHi:
+            'Aristotle ’होने मात्र’ (*being itself*) के अध्ययन की शुरुआत करते हैं, दिखाते हुए कि अलग-अलग तरह की चीज़ें पेड़ और इंसान जैसी ठोस सत्ताओं के चारों ओर कैसे जुड़ी हैं। फिर वे तर्क के सबसे पक्के आधार—एक ही चीज़ एक ही समय और एक ही तरीके से दोनों (है और नहीं है) नहीं हो सकती—का बचाव करते हैं, पर इसे किसी और गहरे नियम से साबित नहीं करते, बल्कि दिखाते हैं कि इसे नकारने वाला कोई एक पक्का शब्द भी नहीं बोल सकता।',
+          deepInsightHi:
+            'Book Γ **pros hen** (focal) homonymy के ज़रिए ontology की एकता स्थापित करती है: सत्ता की सभी श्रेणियाँ **ousia** (substance) की ओर लौटती हैं। चूँकि प्रथम सिद्धांत हर अस्तित्व पर लागू होते हैं, इसलिए **Metaphysics** तर्क के स्वयंसिद्धों (**axioms**) की जांच करती है। Aristotle **LNC** और **LEM** का बचाव **elenctic** (प्रदर्शनकारी आत्म-खंडन) विधि से करके Protagoras और Heraclitus को घेरते हैं।',
         },
       ],
       concepts: [
@@ -387,6 +435,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Book Γ.1–2: Science of Being qua Being & Pros Hen ("Focal") Unity',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Book Γ.1 में Aristotle घोषणा करते हैं कि एक विज्ञान है जो **Being as Being** (*To on hē on*) का अध्ययन करता है—जबकि बाकी विज्ञान वास्तविकता का बस एक छोटा टुकड़ा (जैसे सिर्फ संख्या या जीवन) काटते हैं। लेकिन सवाल उठता है कि ’Being’ कोई एक सामान्य वर्ग (*Genus*, जैसे ’पशु’) तो है नहीं, फिर इस पर एक विज्ञान कैसे बने? Γ.2 में वे **’Healthy’ (स्वस्थ)** शब्द की उपमा देते हैं: कसरत, सेब और स्वस्थ शरीर—तीनों अलग अर्थ में ’स्वस्थ’ हैं, पर सबका केंद्र ’शरीर का स्वास्थ्य’ है!',
+          simpleDeepHi:
+            'इसी को **Pros Hen (Focal Meaning)** एकता कहते हैं: गुण, मात्रा, स्थान और समय सब किसी न किसी तरह एक ही केंद्र—**Substance (*Ousia*)**—से जुड़े होने के कारण ’हैं’ कहलाते हैं। इसलिए Being कोई भ्रामक एक-जैसे नाम की चीज़ नहीं, बल्कि *Ousia* पर केंद्रित एक व्यवस्थित नेटवर्क है, और इस तरह Book Beta की पहली चार *Aporiai* में से विज्ञान की एकता का सवाल हल हो जाता है।',
           layer1_whatIsIt:
             'Opening **Metaphysics Book Gamma (`Γ.1, 1003a21`)** boldly: *"There is a science which investigates **Being as Being (*to on hē on*)** and the attributes which belong to this in virtue of its own nature"*—solving **Book Beta’s Aporiai 1–4** in one stroke! Facing a glaring logical hurdle (`Being is NOT one single genus like "Animal", otherwise species differences like "rational" would absurdly fail to be beings!`), **Aristotle (`Γ.2`)** invents **Focal Meaning (`pros hen` homonymy)**: **"Being is spoken of in many ways (`pollachōs legetai`), yet always with reference to ONE central principle — *Substance (Ousia)*!"**',
           layer2_whyItMattersAndAnalogy:
@@ -404,6 +456,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Book Γ.3–4: Why Metaphysics Studies Axioms & The Elenctic Defence of LNC',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Book Γ.3–4 में Aristotle दिखाते हैं कि सबसे निश्चित नियम—**Law of Non-Contradiction (LNC)**: ’एक ही गुण एक ही समय और एक ही संदर्भ में एक ही चीज़ में मौजूद और गैर-मौजूद दोनों नहीं हो सकता’—इसी प्रथम दर्शन का विषय है। लेकिन आप इसे किसी और चीज़ से *सीधे साबित* (*demonstrate*) नहीं कर सकते, वरना अंतहीन सिलसिला चल पड़ेगा (हर चीज़ का सबूत मांगना नासमझी या *lack of paideia* है)। फिर भी आप विरोधी को **Elenchus** (उल्टा फँसाकर) से चुप करा सकते हैं!',
+          simpleDeepHi:
+            'Aristotle की **Elenctic Defence** कमाल की है: वे विरोधी से कहते हैं कि बस *कोई एक निश्चित अर्थ वाला शब्द* बोलो (जैसे ’इंसान’)। जिस पल विरोधी ’इंसान’ शब्द का एक पक्का अर्थ (’दो पैरों वाला प्राणी’) स्वीकार करता है, वह मान लेता है कि उसका मतलब ’इंसान नहीं होना’ या ’जहाज़/सब्ज़ी होना’ नहीं है! अगर हर शब्द का अर्थ उसका उल्टा भी हो, तो सारी बातचीत और सोच ही खत्म हो जाएगी—और ऐसा विरोधी बोलता भी नहीं, बस एक पौधे की तरह चुप खड़ा रह जाता है।',
           layer1_whatIsIt:
             'Answering **Book Beta’s Second *Aporia*** right in **`Γ.3` (`1005a19`)**, Aristotle establishes that **universal logical axioms—especially the "most certain of all principles," the *Law of Non-Contradiction (`LNC`)* (`"The same attribute cannot at the same time belong and not belong to the same subject in the same respect"`)**—belong strictly to **First Philosophy (`because they govern ALL Being *qua* Being, not solely geometry!`)**. Crucially in **`Γ.4`**, seeing that demanding direct deductive `"proof"` of LNC commits circular *petitio principii* (or infinite regress), Aristotle executes an unforgettable **Elenctic (`Refutative`) Proof**: **merely uttering ONE definite meaningful word forces the denier to obey LNC immediately!**',
           layer2_whyItMattersAndAnalogy:
@@ -421,6 +477,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Book Γ.5–8: Refuting Protagoras & Heraclitus + Defending Law of Excluded Middle (LEM)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Book Γ.5–8 में Aristotle समझाते हैं कि Protagoras (’इंसान हर चीज़ का पैमाना है—बीमार को शहद कड़वा और स्वस्थ को मीठा है, तो दोनों सच हैं’) और Heraclitus जैसे विचारक LNC के जाल में क्यों फँसे? क्योंकि उन्होंने **Potentiality (*Dynamis*)** और **Actuality (*Energeia*)** को आपस में मिला दिया! एक चीज़ में एक समय पर दो विपरीत बातें *संभावना* के रूप में तो हो सकती हैं (जैसे पानी ठंडा और गर्म दोनों बन सकता है), पर *हकीकत* में एक साथ दोनों नहीं हो सकतीं।',
+          simpleDeepHi:
+            'Aristotle दिखाते हैं कि Protagoras का सापेक्षवाद खुद को काटता है (अगर हर राय सच है, तो यह राय भी सच होगी कि Protagoras गलत हैं!) और इंद्रिय-अनुभव हमेशा सच नहीं होता। आखिर में Γ.7 **Law of Excluded Middle (LEM)** (’P या not-P के बीच कोई तीसरी स्थिति नहीं’) और सच की मशहूर परिभाषा स्थापित करता है: ’जो है उसे है कहना, और जो नहीं है उसे नहीं कहना ही सच है।’',
           layer1_whatIsIt:
             'Having destroyed denial of LNC, Aristotle uses **Chapters 5–8 of Book Gamma (`Γ.5–8`)** to expose *why* honest thinkers (`Protagoras, Heraclitus, Democritus, Anaxagoras`) stumbled into denying LNC—attributing it to confusing **mere Potentiality (`dynamis`) with Actuality (`energeia`)**, conflating **perception (*aisthēsis*) with truth**, and fearing perpetual **sensory flux**! Turning to **`Γ.7–8`**, he anchors the companion axiom: **Law of Excluded Middle (`LEM`: no intermediate sits between affirming and denying one predicate of one subject)**, condemning both `"Everything is true"` AND `"Everything is false"` as self-refuting!',
           layer2_whyItMattersAndAnalogy:
@@ -525,6 +585,8 @@ const suite: CourseStudySuite = {
         'Dissects **Aristotle’s** deep ontological masterpiece on primary reality—**Substance (*Ousia*)**, **Essence**, the **Rejection of Platonic Universals (`Z.13`)**, **Form as Cause of Unity (`Z.17`)**, and **Hylomorphic Actuality (*Dynamis–Energeia* in `Eta`)**—via **Books Zeta (`Z`) and Eta (`H`)** (`David Bostock 1994 trans. & comm., Clarendon Press`).',
       simpleIntro:
         'Point to a wooden chair, a living cat, or a golden ring, and ask what makes it fundamentally real—an ousia, or primary substance. Is it the raw stuff (wood, flesh, gold), the organizing structure, or some Platonic blueprint floating in heaven? In Book Zeta, Aristotle strips away raw matter in a famous thought experiment, showing that bare stuff with no shape cannot stand on its own as a definite this. Instead, form—the dynamic structure organizing parts into a unified whole, like how arranging B and A makes the syllable BA—takes center stage. Book Eta then ties everything together: matter is potentiality waiting to be shaped, and form is the living actuality that makes them seamlessly one.',
+      simpleIntroHi:
+        'किसी लकड़ी की कुर्सी, एक ज़िंदा बिल्ली या सोने की अंगूठी की ओर इशारा करके पूछिए कि इसे असली चीज़—यानी **Ousia** (Primary Substance)—क्या बनाता है? क्या यह सिर्फ कच्चा माल (लकड़ी, मांस, सोना) है, इसकी बनावट (*Form*), या स्वर्ग में तैरता Plato का कोई अदृश्य मॉडल? Book Zeta में Aristotle एक प्रसिद्ध प्रयोग से कच्चे माल की परतें छीलकर दिखाते हैं कि बिना किसी रूप वाला कोरा पदार्थ खुद खड़ा नहीं हो सकता। इसके बजाय **Form**—जैसे ’B’ और ’A’ अक्षरों को जोड़कर **’BA’** शब्दांश बनाने वाला ढाँचा—असली केंद्र बनकर उभरता है। अंत में Book Eta पदार्थ को **Potentiality** और रूप को **Actuality** बताकर दोनों को एक कर देती है।',
       readingGuides: [
         {
           citation: 'Aristotle, Metaphysics Books Zeta and Eta (All chapters, trans. David Bostock)',
@@ -532,6 +594,10 @@ const suite: CourseStudySuite = {
             'Aristotle tackles the hardest puzzle in metaphysics: what makes an individual thing fundamentally real? If you mentally peel away every property of a bronze statue until only featureless stuff remains, nothing recognizable is left. Nor can general labels floating apart from individuals do the job. Instead, a thing’s living structure (form) unites its raw material into one coherent, active whole.',
           deepInsight:
             'In Books Z and H, Aristotle evaluates four candidates for ousia—essence, universal, genus, and substratum—rejecting bare matter (Z.3) and separated Platonic universals (Z.13). In Z.17, form emerges as the unifying structural cause (exemplified by the syllable BA over letters B and A). Book H resolves the unity of matter and form by equating them with dynamis (potentiality) and energeia (actuality).',
+          simpleTakeawayHi:
+            'Aristotle **Metaphysics** की सबसे कठिन पहेली पर आते हैं: किसी अकेली चीज़ को सचमुच वास्तविक क्या बनाता है? अगर आप मन ही मन किसी कांसे की मूर्ति के सारे गुण—आकार, रंग, वज़न—हटा दें, तो बचा हुआ कोरा पदार्थ कोई पहचानने लायक चीज़ नहीं रहता। न ही चीज़ों से अलग तैरते हुए सामान्य शब्द यह काम कर सकते हैं। बल्कि किसी वस्तु की जीवंत संरचना (**Form**) ही उसके कच्चे माल को एक सक्रिय इकाई में बाँधती है।',
+          deepInsightHi:
+            'Books Z और H में Aristotle **ousia** के चार दावेदारों—*essence*, *universal*, *genus*, और *substratum*—को परखते हैं, और कोरे पदार्थ (Z.3) तथा अलग Platonic universals (Z.13) को खारिज करते हैं। Z.17 में **Form** एक जोड़ने वाले ढाँचागत कारण के रूप में उभरता है (जैसे B और A से बना शब्दांश ’BA’), और Book H पदार्थ-रूप को **dynamis** (संभाव्यता) व **energeia** (वास्तविकता) मानकर उनकी एकता सुलझाता है।',
         },
       ],
       concepts: [
@@ -539,6 +605,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Book Zeta (Z.1–Z.6): Priority of Ousia, Four Candidates & Stripping Bare Matter (`Z.3`)',
           tier: 'Basic',
+          simpleBasicsHi:
+            'Book Zeta की शुरुआत ही इस महा-सवाल से होती है: ’सत्ता (*Being*) क्या है?’—यानी **Ousia (Substance)** क्या है? Aristotle पहले इसकी तीन प्रधानताएँ दिखाते हैं: परिभाषा, ज्ञान और समय/अस्तित्व में *Ousia* सबसे पहले आती है। फिर `Z.3` में वे **Stripping Test** करते हैं: अगर किसी मूर्ति की लंबाई, रंग, वज़न और आकार सब कुछ छील दिया जाए, तो जो कोरा पदार्थ (**Bare Matter**) बचेगा वह कोई निश्चित ’यह’ (**Tode ti**) नहीं रह जाएगा—इसलिए वह मुख्य *Ousia* नहीं हो सकता।',
+          simpleDeepHi:
+            'Aristotle *Ousia* के चार उम्मीदवारों (*Essence, Universal, Genus, Substratum*) में से कोरे आधार को हटाकर **Essence (*To ti ēn einai*)** की ओर मुड़ते हैं। और `Z.6` में वे साबित करते हैं कि कम से कम प्राथमिक सत्ताओं के मामले में कोई चीज़ और उसका *Essence* दो अलग वस्तुएँ नहीं हो सकतीं—वरना Plato के विचारों की तरह अनंत दूरी पैदा हो जाएगी।',
           layer1_whatIsIt:
             'Opening **Book Zeta (`Z.1, 1028b2`)** with his monumental declaration—*"Indeed, the question asked of old and now and always—What is Being?—is simply the question: **What is Substance (*Ousia*)?**"*—Aristotle narrows down the focus of **`Γ.2` (*pros hen*)** sharply! Testing the **four classic candidates for Ousia (`Z.3`)**—**(1) Essence (*to ti ēn einai*)**, **(2) Universal (*katholou*)**, **(3) Genus**, and **(4) Substratum (*hypokeimenon*)**—Aristotle runs a ruthless thought-experiment in **`Z.3` ("Stripping Away")** proving why raw featureless **Matter (*Prime Matter*) CANNOT be primary Substance** (`failing Separability chōriston and Thisness tode ti!`)!',
           layer2_whyItMattersAndAnalogy:
@@ -556,6 +626,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Book Z.13 & Z.17: Refuting Platonic Universals & Unveiling Form as Cause (`"BA"` Syllable)',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '`Z.13` में Aristotle Plato पर सबसे बड़ा वार करते हैं: ’कोई भी **Universal (*Katholou*)** कभी Substance नहीं हो सकता!’ क्योंकि *Ousia* किसी एक खास चीज़ की अपनी निजी पहचान (*idion*) होती है—एक ही चीज़ दस अलग-अलग इंसानों का मुख्य सार एक साथ नहीं बन सकती। फिर `Z.17` में वे पूछते हैं कि जब **’B’** और **’A’** अक्षर मिलकर शब्दांश **’BA’** बनाते हैं, तो ’BA’ सिर्फ ’B’ और ’A’ का ढेर नहीं है—इसमें एक जोड़ने वाली व्यवस्था यानी **Form** है!',
+          simpleDeepHi:
+            'ध्यान रहे कि वह जोड़ने वाला *Form* कोई तीसरा अक्षर या टुकड़ा नहीं है (वरना उसे जोड़ने के लिए एक और चीज़ चाहिए होगी!), बल्कि वह पदार्थ को एक संगठित इकाई बनाने वाला **Cause of Being** है। यहाँ से विद्वानों के बीच यह मशहूर बहस भी जन्म लेती है कि *Z.13* और *Z.17* के बाद Aristotle का *Form* हर व्यक्ति का अलग (*individual form*) है या प्रजाति-स्तर पर साझा (*universal form*)।',
           layer1_whatIsIt:
             'In **Zeta 13 (`1038b8`)**, Aristotle drops a seismic philosophical bombshell against Plato: **"No universal (*katholou*) can be Substance (*Ousia*)!"**—because a substance is **peculiar (`idion`) to its own thing** (`your *ousia* can’t belong identically across ten people simultaneously!`) and designates a definite **"this" (*tode ti*)** rather than a mere shared qualification (**"such"** / *poionde*)! Then pivoting constructively in **Zeta 17 (`1041a–b`)**, Aristotle transforms the entire quest cleanly: ask **"WHY is this pile of bricks a HOUSE, or why are letters B + A the syllable `BA`?"**—proving **Substance is the unifying Formal Cause (`Eidos`) organizing raw material parts into one structured whole!**',
           layer2_whyItMattersAndAnalogy:
@@ -573,6 +647,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'Book Eta (H.1–H.6): Hylomorphic Synthesis & Resolving Matter–Form Unity (Dynamis–Energeia)',
           tier: 'Expert',
+          simpleBasicsHi:
+            'Book Eta (`H.1–6`) में Aristotle **Matter (*Hylē*)**, **Form (*Eidos*)** और उनके जोड़ (**Composite / Synolon**) को स्पष्ट करते हैं। वे बताते हैं कि दरवाज़े की चौखट के ऊपर लगने वाली लकड़ी और नीचे की देहली (*threshold*) में लकड़ी तो एक जैसी है, पर उनका स्थान और कार्य (*Form*) उन्हें अलग चीज़ बनाता है। लेकिन सबसे बड़ा सवाल यह था कि शरीर और आत्मा, या पदार्थ और रूप को आपस में चिपकाने वाला गोंद क्या है?',
+          simpleDeepHi:
+            'Book `H.6` इस पूरी उलझन को एक ही झटके में खत्म कर देता है: पदार्थ और रूप दो अलग चीज़ें हैं ही नहीं जिन्हें किसी बाहर के गोंद से चिपकाया जाए! **Proximate Matter** वही चीज़ **Potentiality (*Dynamis*)** में है, और **Form** वही चीज़ **Actuality (*Energeia*)** में है—जैसे अनगढ़ा कांसा और बना हुआ गोला असल में एक ही वास्तविकता के संभावित और पूर्ण रूप हैं। यही Aristotle का **Hylomorphism** है।',
           layer1_whatIsIt:
             'Rounding out the physical-substance inquiry in **Book Eta (`H`, Chs. 1–6)** (`Bostock 1994`), Aristotle tackles concrete **sensible substances** directly—classifying **Matter (*hylē*), Form (*eidos*), and Composite (*synolon*)** (`H.1`), explaining how distinct qualities (`threshold position, bound ice, evening hour`) emerge when **Form acts as organizing Actualization upon Matter (`H.2`)**, before delivering his dazzling resolution to the unity of composite things AND definitions in **`H.6` (`1045a–b`)**: **Matter is simply *Potentiality (`dynamis`)* and Form is the *Actuality (`energeia`)* of that exact same thing—so asking "what glues Matter to Form?" vanishes cleanly (`"they are ONE thing potentially and actually!"`)**!',
           layer2_whyItMattersAndAnalogy:

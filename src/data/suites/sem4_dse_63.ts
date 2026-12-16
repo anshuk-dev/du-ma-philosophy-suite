@@ -10,6 +10,8 @@ const suite: CourseStudySuite = {
   orientation: {
     simpleOverview:
       'Words feel effortless until you ask how a simple name connects to a real thing in the world. Say "the Morning Star is the Evening Star"—both names point to the planet Venus, yet discovering they match felt like genuine scientific news, whereas "Venus is Venus" tells you nothing! Why? This course unravels the puzzle of how proper names, everyday descriptions ("the tallest mountain"), and words like "I" or "water" latch onto reality. You start with John Stuart Mill and Gottlob Frege on whether names carry hidden meanings or only point. Next, Bertrand Russell, P. F. Strawson, and Keith Donnellan debate what happens when descriptions point to nothing or get used loosely in conversation. Finally, Saul Kripke, Hilary Putnam, and John Perry show why reality outside our heads—science, history, and where we stand—anchors what our words mean.',
+    simpleOverviewHi:
+      'शब्द बोलना तब तक बेहद आसान लगता है जब तक हम यह न पूछ लें कि एक छोटा-सा नाम दुनिया की किसी असली चीज़ से जुड़ता कैसे है! मान लीजिए आप कहते हैं ’Morning Star ही Evening Star है’—दोनों नाम Venus ग्रह की तरफ ही इशारा करते हैं, फिर भी यह जानना कि दोनों एक ही हैं, विज्ञान की बड़ी खबर जैसा लगता है, जबकि ’Venus ही Venus है’ कुछ नया नहीं बताता! ऐसा क्यों? यह course इसी रहस्य को खोलता है कि Proper Names, आम Descriptions (’सबसे ऊँचा पहाड़’) और ’मैं’ या ’पानी’ जैसे शब्द हकीकत को कैसे पकड़ते हैं। शुरुआत में John Stuart Mill और Gottlob Frege भिड़ते हैं कि क्या नामों का कोई छुपा अर्थ होता है या वे बस इशारा करते हैं; फिर Bertrand Russell, P. F. Strawson और Keith Donnellan इस पर बहस करते हैं कि जब नाम या विवरण खाली हों या बातचीत में ढीले-ढाले इस्तेमाल हों तो क्या होता है; और आखिर में Saul Kripke, Hilary Putnam व John Perry दिखाते हैं कि हमारे दिमाग से बाहर की असल दुनिया हमारे शब्दों का अर्थ तय करती है।',
     whatIsIt:
       'DSE 63 investigates the most fundamental bridge between language and reality: how singular terms—proper names (“Aristotle”, “Hesperus”), definite descriptions (“the present King of France”, “the morning star”), natural-kind nouns (“water”), and indexicals (“I”, “now”, “here”)—hook onto objects in the world, carry cognitive significance in thought, and govern the truth-conditions of our statements. At its core lies a century-long philosophical drama: does a name point directly to its bearer like a bare tag (Mill, Kripke), or does it reach its object only via a mediating descriptive sense (Frege, Russell)? And when we use a phrase like “the man drinking a martini,” are we making an existential quantificational claim (Russell), presupposing an object in context (Strawson), or exploiting a pragmatic tool to pick out someone in the room (Donnellan)?',
     whyItMatters:
@@ -59,6 +61,8 @@ const suite: CourseStudySuite = {
         'Examines the foundational debate over what proper names mean: John Stuart Mill’s (1872) distinction between denotation and connotation classifying proper names as non-connotative marks, Gottlob Frege’s (1892/1970) semantic triad of sign, sense (Sinn), and reference (Bedeutung) crafted to solve the puzzle of identity and indirect contexts, and U. Pardey & K. F. Wehmeier’s (2025) revisionist evaluation of cognitive value.',
       simpleIntro:
         'Suppose your friend introduces you to "Clark Kent" and later warns you about "Superman." Even though both names belong to the exact same person, believing "Superman can fly" feels totally different from believing "Clark Kent can fly." If a name’s whole job is just pointing to someone like a luggage tag, how can swapping two tags for the same person change what a sentence tells us? This unit introduces the classic showdown between Mill, who says proper names are pure labels with no dictionary definition, and Frege, who argues every name carries a "sense"—a particular way of presenting the object.',
+      simpleIntroHi:
+        'मान लीजिए आपका दोस्त आपको ’Clark Kent’ से मिलवाता है और बाद में ’Superman’ से सावधान करता है। भले ही दोनों नाम बिल्कुल एक ही व्यक्ति के हैं, फिर भी ’Superman उड़ सकता है’ मानना और ’Clark Kent उड़ सकता है’ मानना बिल्कुल अलग लगता है! अगर नाम का काम सिर्फ किसी सूटकेस पर लगे नाम के टैग की तरह इशारा करना है, तो एक ही व्यक्ति के दो टैग बदलने से वाक्य की जानकारी कैसे बदल जाती है? यह unit Mill (जो कहते हैं Proper Names बिना किसी परिभाषा के सिर्फ लेबल हैं) और Frege (जो कहते हैं हर नाम अपने साथ एक ’Sense’—चीज़ को देखने का एक खास रास्ता—लेकर चलता है) के बीच की क्लासिकल टक्कर को पेश करती है।',
       readingGuides: [
         {
           citation: 'Mill, J. S. (1872). Of Names (A System of Logic, Book I, Ch. II).',
@@ -66,6 +70,10 @@ const suite: CourseStudySuite = {
             'John Stuart Mill compares a proper name to a chalk mark on a door in the Arabian Nights: it picks out one specific house without describing its color or size. Words like "white" or "mother" convey attributes (connotation), whereas proper names like "Dartmouth" simply point to an object (denotation) even if the river dries up.',
           deepInsight:
             'Mill’s distinction between denotation (referent) and connotation (identifying attributes) grounds direct-reference theory: non-connotative singular terms contribute only their bearer to truth-conditions. However, Mill leaves unsolved how two co-referential non-connotative names can differ in informative value inside identity statements or belief attributions.',
+          simpleTakeawayHi:
+            'John Stuart Mill एक Proper Name की तुलना Arabian Nights में दरवाज़े पर लगाए गए चॉक के निशान से करते हैं: वह निशान किसी खास घर की पहचान तो बताता है, पर यह नहीं बताता कि घर बड़ा है या नीला है। ’सफेद’ या ’माँ’ जैसे शब्द गुण भी बताते हैं (Connotation), जबकि ’Dartmouth’ जैसे Proper Names सिर्फ एक चीज़ की तरफ इशारा करते हैं (Denotation)—भले ही बाद में नदी सूख जाए या रास्ता बदल ले।',
+          deepInsightHi:
+            'Mill का Denotation (संकेतित वस्तु) और Connotation (पहचान बताने वाले गुण) के बीच का भेद Direct-Reference Theory की नींव रखता है: बिना connotation वाले singular terms वाक्य की सत्य-शर्तों में सिर्फ अपने धारक (bearer) को जोड़ते हैं। लेकिन Mill यह नहीं समझा पाते कि एक ही वस्तु को बताने वाले दो non-connotative नाम (जैसे Hesperus और Phosphorus) ज्ञान या विश्वास वाले वाक्यों में अलग जानकारी कैसे देते हैं।',
         },
         {
           citation: 'Frege, G. (1892/1970). On Sense and Reference (Über Sinn und Bedeutung).',
@@ -73,6 +81,10 @@ const suite: CourseStudySuite = {
             'Why does "Hesperus is Phosphorus" teach astronomers something exciting, while "Hesperus is Hesperus" is obvious? Gottlob Frege splits meaning in two: reference (Bedeutung) is the actual object you talk about, while sense (Sinn) is the mental spotlight or clue guiding you to it. Two clues can illuminate the same planet differently.',
           deepInsight:
             'Frege resolves the cognitive-significance puzzle by making Sinn an objective, public "mode of presentation" that determines reference (except in opaque indirect-discourse contexts, where words shift to refer to their customary senses). Truth-value serves as the Bedeutung of a whole declarative sentence, preserved under substitution of expressions with identical sense.',
+          simpleTakeawayHi:
+            '’Hesperus ही Phosphorus है’ खगोलशास्त्रियों को कुछ नया क्यों सिखाता है, जबकि ’Hesperus ही Hesperus है’ बिल्कुल घिसी-पिटी बात लगती है? Gottlob Frege अर्थ को दो हिस्सों में बाँटते हैं: Reference (Bedeutung) वह असली चीज़ है जिसके बारे में बात हो रही है, जबकि Sense (Sinn) वह दिमागी स्पॉटलाइट या सुराग है जो हमें उस चीज़ तक ले जाता है। एक ही ग्रह पर दो अलग-अलग सुरागों से रोशनी डाली जा सकती है!',
+          deepInsightHi:
+            'Frege cognitive-significance की पहेली को Sinn के ज़रिए हल करते हैं—जो एक वस्तुनिष्ठ और सार्वजनिक ’mode of presentation’ है और Reference तय करता है (सिवाय अप्रत्यक्ष कथन या belief-contexts के, जहाँ शब्द अपने सामान्य Sinn को ही अपना Reference बना लेते हैं)। पूरे वाक्य का Reference उसका Truth-Value होता है, जो समान Sense वाले हिस्से बदलने पर नहीं बदलता।',
         },
         {
           citation: 'Pardey, U., & Wehmeier, K. F. (2025). Cognitive Value (Frege: Identity Challenges Reflection).',
@@ -80,6 +92,10 @@ const suite: CourseStudySuite = {
             'Teachers often summarize Frege in one neat slogan: same object, different mental descriptions, hence new knowledge. Pardey and Wehmeier slow down and show that Frege’s own idea of "cognitive value" is trickier than standard textbooks claim, pushing us to rethink how identity sentences actually create new insight for thinkers.',
           deepInsight:
             'This revisionist study interrogates standard Neo-Fregean readings of Erkenntniswert (cognitive value), showing how Frege’s shifts between Begriffsschrift (linguistic signs) and "Über Sinn und Bedeutung" (modes of presentation) leave unresolved tensions between epistemic informativeness, logical triviality, and formal identity relations.',
+          simpleTakeawayHi:
+            'अक्सर किताबें Frege को एक छोटे नारे में समेट देती हैं: चीज़ एक, पर उसे सोचने के तरीके दो, इसलिए नया ज्ञान मिला! Pardey और Wehmeier थोड़ा रुककर दिखाते हैं कि खुद Frege का ’Cognitive Value’ (ज्ञान-मूल्य) का विचार आम पाठ्यपुस्तकों से कहीं ज़्यादा पेचीदा है, और हमें दोबारा सोचना होगा कि पहचान वाले वाक्य सचमुच नई समझ कैसे पैदा करते हैं।',
+          deepInsightHi:
+            'यह संशोधनवादी अध्ययन Erkenntniswert (cognitive value) की प्रचलित Neo-Fregean व्याख्या की जांच करता है और दिखाता है कि Begriffsschrift (भाषाई चिह्नों पर ध्यान) से ’Über Sinn und Bedeutung’ (modes of presentation) तक आते-आते Frege के विचारों में epistemic सूचना, तार्किक सामान्यता और औपचारिक पहचान के रिश्तों के बीच अनसुलझे तनाव बने रहते हैं।',
         },
       ],
       concepts: [
@@ -87,6 +103,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c1',
           name: 'Mill on Denotation, Connotation, and Non-Connotative Proper Names',
           tier: 'Basic',
+          simpleBasicsHi:
+            '‘A System of Logic’ (1872) में John Stuart Mill नामों को दो मुख्य खाँचों में बाँटते हैं—Connotative (जो किसी चीज़ को दिखाने के साथ-साथ उसके गुण भी बताए, जैसे ’सफेद’ या ’इंसान’) और Non-Connotative (जो सिर्फ चीज़ की तरफ उंगली उठाए, बिना कोई गुण बताए)। Proper Names इसी दूसरे समूह में आते हैं—जैसे शहर ’Dartmouth’ का नाम तब भी वही रहेगा चाहे नदी का मुहाना अपना रास्ता बदल ले, क्योंकि नाम कोई चॉक के निशान जैसा शुद्ध लेबल है।',
+          simpleDeepHi:
+            'Mill के तीन-चरणीय वर्गीकरण में: (1) Denotation (वस्तु या वर्ग जिस पर नाम लागू हो) और Connotation (वे गुण जिनके आधार पर नाम लागू हो) अलग हैं; (2) सामान्य संज्ञाएँ दोनों करती हैं; पर (3) असली Proper Names सिर्फ denote करते हैं, connote नहीं। यही शुद्ध लेबल वाला सिद्धांत आगे चलकर Frege के सामने Cognitive Significance की पहेली खड़ा करता है।',
           layer1_whatIsIt:
             'In A System of Logic (1872, Book I, Chapter II), John Stuart Mill classifies names along several axes—general vs. singular, concrete vs. abstract, and most crucially, connotative vs. non-connotative. A connotative term denotes a subject and implies (connotes) an attribute (“white” denotes all white things and connotes whiteness; “man” denotes Peter, James, John and connotes animality and rationality). A proper name like “Paul,” “Caesar,” or “Dartmouth,” by contrast, is non-connotative: it denotes an individual directly without implying any attributes as part of its meaning.',
           layer2_whyItMattersAndAnalogy:
@@ -104,6 +124,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c2',
           name: 'Frege’s Sense (Sinn), Reference (Bedeutung), and the Puzzle of Identity',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '‘On Sense and Reference’ (1892) में Gottlob Frege नाम के एक ही काम को दो हिस्सों में तोड़ देते हैं: Reference (Bedeutung)—यानी दुनिया की असली चीज़ या ग्रह Venus; और Sense (Sinn)—यानी उस चीज़ तक पहुँचने का रास्ता या रूप (’सुबह चमकने वाला तारा’ बनाम ’शाम को चमकने वाला तारा’)। जैसे किसी त्रिभुज के केंद्र (centroid) को रेखा a और b के मिलन से भी पाया जा सकता है और b व c के मिलन से भी—जगह एक है, पर रास्ते अलग होने से नया ज्ञान मिलता है।',
+          simpleDeepHi:
+            'Frege साफ करते हैं कि चिह्न (Sign), Sense (Sinn), निजी मानसिक छवि (Vorstellung) और Reference (Bedeutung) चारों अलग हैं। Sinn कोई निजी कल्पना नहीं बल्कि सबके लिए खुला सार्वजनिक रास्ता है (जैसे दूरबीन के लेंस पर बनी छवि जो कई लोग देख सकते हैं, बनाम आँख के भीतर का निजी चित्र)। साथ ही, पूरे वाक्य का Reference उसका Truth-Value होता है और ’वह मानता है कि...’ जैसे indirect contexts में शब्द अपने Sinn को ही Reference बना लेते हैं।',
           layer1_whatIsIt:
             'In “Über Sinn und Bedeutung” (1892; trans. 1970 as “On Sense and Reference”), Gottlob Frege splits what Mill treated as a single relation into two distinct semantic dimensions: every meaningful sign has a Reference (Bedeutung)—the actual object it picks out—and a Sense (Sinn)—the “mode of presentation” (Art des Gegebenseins) through which the object is grasped by a thinker. Two names can point to the exact same object (same Bedeutung) while expressing entirely different senses (different Sinn).',
           layer2_whyItMattersAndAnalogy:
@@ -122,6 +146,10 @@ const suite: CourseStudySuite = {
           id: 'u1_c3',
           name: 'Cognitive Value and the Revisionist Challenge to Fregean Sinn',
           tier: 'Expert',
+          simpleBasicsHi:
+            'U. Pardey और K. F. Wehmeier (2025) इस आसान किस्से पर सवाल उठाते हैं कि ’Hesperus = Phosphorus’ के ज्ञान-मूल्य (Cognitive Value) से सीधे Platonic ’Sinn’ की दुनिया साबित हो जाती है। वे पूछते हैं: क्या हमें नया ज्ञान सचमुच दो अमूर्त Senses को पकड़ने से मिलता है, या फिर इस बात से कि बोलने वाला चिह्नों और अपने ज्ञान को आपस में कैसे जोड़कर सोचता है?',
+          simpleDeepHi:
+            'इनकी संशोधनवादी आलोचना तीन बिंदुओं पर जोर देती है: Frege ने epistemic स्तर (a = b की जानकारी मिलना) से सीधे semantic स्तर (एक नया Sinn मानना) पर छलांग लगा दी; उनकी पुरानी पुस्तक Begriffsschrift और 1892 के पेपर में चिह्नों की भूमिका बदलती है; और ’a = a’ की तुलना में ’a = b’ क्यों सूचनात्मक है, इसे बिना Platonic senses के भी reflection और sign-coordination से समझा जा सकता है।',
           layer1_whatIsIt:
             'In “6 Cognitive Value” (from Frege: Identity Challenges Reflection: A Revisionist View, 2025), U. Pardey and K. F. Wehmeier critically re-examine the exact role of cognitive value (Erkenntniswert) in Frege’s famous opening argument of 1892. Rather than taking Frege’s leap from “a = a is a priori/trivial while a = b is often empirical/informative” to a realm of abstract senses at face value, they probe what “cognitive value” actually tracks and how identity challenges reflection on thought and language.',
           layer2_whyItMattersAndAnalogy:
@@ -226,6 +254,8 @@ const suite: CourseStudySuite = {
         'Tracks the classic mid-century clash between formal-logical analysis and ordinary-language philosophy over definite descriptions (“the F”): Bertrand Russell’s (1905) quantificational elimination of denoting phrases as incomplete symbols, P. F. Strawson’s (1950) pragmatic critique distinguishing expressions from uses and truth-value entailment from presupposition, and Russell’s (1957) pointed defense.',
       simpleIntro:
         'What happens if someone announces, "The present King of France is bald"? There is no King of France right now—so is that sentence false, or does it somehow misfire without being either true or false? This unit stages one of the fiercest debates in twentieth-century philosophy. Bertrand Russell argues that phrases like "the so-and-so" are secretly bundles of logical claims ("There exists a unique person..."), making the sentence plainly false. P. F. Strawson fires back that real speakers don’t use sentences like logic textbooks—when the King doesn’t exist, the question of truth simply never gets off the ground.',
+      simpleIntroHi:
+        'क्या होगा अगर कोई कहे, ’फ़्रांस के मौजूदा राजा गंजे हैं’? आज फ़्रांस में कोई राजा ही नहीं है—तो क्या यह वाक्य सीधे गलत (false) है, या फिर बिना सच-झूठ हुए बेकार हवा में अटक जाता है? यह unit बीसवीं सदी की सबसे तीखी दार्शनिक बहसों में से एक को सामने लाती है। Bertrand Russell कहते हैं कि ’the so-and-so’ जैसे वाक्यांश असल में तीन तार्किक दावों का एक बंडल हैं (’एक अनोखा व्यक्ति मौजूद है...’), जिससे यह वाक्य सीधे झूठा साबित होता है। P. F. Strawson पलटवार करते हैं कि असली बोलने वाले लॉजिक की किताब की तरह नहीं बोलते—जब राजा ही नहीं है, तो सच या झूठ का सवाल खड़ा ही नहीं होता!',
       readingGuides: [
         {
           citation: 'Russell, B. (1905). On Denoting.',
@@ -233,6 +263,10 @@ const suite: CourseStudySuite = {
             'If "the present King of France" has to stand for something in order to mean anything, we’d have to invent ghostly non-existent kings! Bertrand Russell avoids that trap by translating the phrase away: saying "The King of France is bald" really says three plain things—there is a king, only one, and he’s bald. Since nobody is king, it’s simply false.',
           deepInsight:
             'Russell treats definite descriptions as "incomplete symbols" lacking isolated meaning; in logical form, "The F is G" unpacks into an existential quantifier, a uniqueness clause, and a predication: ∃x (Fx ∧ ∀y (Fy → y = x) ∧ Gx). This scope-sensitive machinery cleanly resolves empty descriptions, excluded-middle puzzles, and opaque belief contexts without Meinongian objects.',
+          simpleTakeawayHi:
+            'अगर ’फ़्रांस के मौजूदा राजा’ का अर्थ होने के लिए किसी चीज़ का होना ज़रूरी होता, तो हमें नकली या भुतहे राजाओं की कल्पना करनी पड़ती! Bertrand Russell इस जाल से बचने के लिए इस वाक्यांश का अनुवाद कर देते हैं: ’फ़्रांस के राजा गंजे हैं’ का असली मतलब तीन सीधी बातें हैं—एक राजा है, सिर्फ एक ही राजा है, और वह गंजा है। चूँकि कोई राजा नहीं है, इसलिए पहला हिस्सा ही गलत है और पूरा वाक्य सीधा False है।',
+          deepInsightHi:
+            'Russell Definite Descriptions को ’Incomplete Symbols’ मानते हैं जिनका अकेले कोई अर्थ नहीं होता; उनके तार्किक रूप में ’The F is G’ का विस्तार existential quantifier, uniqueness शर्त और predication में होता है: ∃x (Fx ∧ ∀y (Fy → y = x) ∧ Gx)। यह scope-sensitive तकनीक खाली descriptions, excluded-middle की पहेलियों और belief contexts को बिना Meinongian काल्पनिक वस्तुओं के सुलझाती है।',
         },
         {
           citation: 'Strawson, P. F. (1950). On Referring.',
@@ -240,6 +274,10 @@ const suite: CourseStudySuite = {
             'P. F. Strawson accuses Russell of confusing a sentence printed on a page with a real person speaking in a room. "The table is covered with books" isn’t about the only table in the universe—you use it in context to point to this table. If no king exists, the speaker fails to refer, so the statement is neither true nor false.',
           deepInsight:
             'Strawson separates meaning (a property of expressions/sentences) from referring and truth-value (acts/properties of situated uses). Existence of a unique referent is not asserted as part of truth-conditions, as Russell claimed, but is a pragmatic presupposition required for a statement to have a truth-value at all.',
+          simpleTakeawayHi:
+            'P. F. Strawson Russell पर आरोप लगाते हैं कि उन्होंने कागज़ पर छपे एक वाक्य और कमरे में बात करते हुए किसी असली इंसान को आपस में मिला दिया। जब आप कहते हैं ’मेज़ किताबों से भरी है’, तो आपका मतलब ब्रह्मांड की इकलौती मेज़ नहीं होता—आप संदर्भ से सामने वाली मेज़ की ओर इशारा कर रहे होते हैं। अगर कोई राजा मौजूद नहीं है, तो बोलने वाला इशारा करने में चूक गया, इसलिए कथन न सच है और न झूठ।',
+          deepInsightHi:
+            'Strawson शब्द/वाक्य के अर्थ (expression का नियम) को संदर्भ के अनुसार किए गए Referring और Truth-Value के काम (situated use) से अलग करते हैं। किसी अद्वितीय वस्तु का अस्तित्व वाक्य के भीतर कहा गया दावा (assertion) नहीं है जैसा Russell मानते थे, बल्कि एक Pragmatic Presupposition है जिसके पूरा न होने पर truth-value gap पैदा होता है।',
         },
         {
           citation: 'Russell, B. (1957). Mr. Strawson on Referring.',
@@ -247,6 +285,10 @@ const suite: CourseStudySuite = {
             'Seven years later, Bertrand Russell snaps back at Strawson in a short, sharp reply. He argues that Strawson confuses ordinary conversational habits (like saying "the table" when we mean "this table near me") with the core logic of definite descriptions, and insists that saying "The King of France is wise" truly feels false, not meaningless.',
           deepInsight:
             'Russell defends formal semantic analysis against ordinary-language pragmatics by isolating indexicals ("egocentric particulars") from genuine definite descriptions. He maintains that truth-value gaps conflict with classical logic and everyday intuition whenever empty descriptions appear in plain assertions rather than conversational presupposition failures.',
+          simpleTakeawayHi:
+            'सात साल बाद, Bertrand Russell एक छोटे और तेज़ जवाब में Strawson पर पलटवार करते हैं। उनका कहना है कि Strawson आम बातचीत की आदतों (जैसे ’यह पास वाली मेज़’ के बजाय सिर्फ ’मेज़’ कह देना) को Definite Descriptions के बुनियादी तर्क से मिला देते हैं, और ज़ोर देते हैं कि ’फ़्रांस के राजा बुद्धिमान हैं’ सुनने पर हमें बिल्कुल झूठा (False) लगता है, न कि बेमतलब।',
+          deepInsightHi:
+            'Russell साधारण बोलचाल की pragmatics के मुकाबले औपचारिक semantic विश्लेषण का बचाव करते हुए indexicals (’egocentric particulars’ जैसे ’present’, ’this’) को असली definite descriptions से अलग करते हैं। वे तर्क देते हैं कि सामान्य दावों में खाली descriptions मिलने पर truth-value gaps मान लेना classical logic और हमारे रोज़मर्रा के सही-गलत के बोध दोनों से टकराता है।',
         },
       ],
       concepts: [
@@ -254,6 +296,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c1',
           name: 'Russell’s Theory of Descriptions and Incomplete Symbols',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '‘On Denoting’ (1905) में Bertrand Russell समझाते हैं कि ’फ़्रांस के मौजूदा राजा’ जैसे Definite Descriptions किसी नाम की तरह किसी एक चीज़ को सीधे नहीं दिखाते, बल्कि वे ’Incomplete Symbols’ हैं जो वाक्य का पूरा तार्किक विश्लेषण करने पर गायब हो जाते हैं। जैसे ’Nobody मुझसे तेज़ दौड़ा’ सुनकर यह पूछना मज़ाक होगा कि ’अच्छा, वह Nobody नाम का आदमी कितना तेज़ दौड़ता है?’, वैसे ही ’The King of France’ को कोई नाम समझना गलती है—वह असल में ’कम-से-कम एक है, ज्यादा-से-ज्यादा एक है, और वह ऐसा है’ का मेल है।',
+          simpleDeepHi:
+            'Russell का Contextual Definition तीन बड़ी पहेलियाँ हल करता है: George IV की पहचान वाली पहेली, खाली descriptions में Law of Excluded Middle (’राजा गंजा है या नहीं’ में scope—primary बनाम secondary occurrence—का फर्क), और अस्तित्व से जुड़े नकारात्मक वाक्य (’राजा मौजूद नहीं है’)। Wide scope और narrow scope के फर्क से यह साफ हो जाता है कि ’नहीं’ पूरे वाक्य के बाहर लगा है या अंदर।',
           layer1_whatIsIt:
             'In “On Denoting” (1905), Bertrand Russell argues that definite descriptions like “the present King of France” or “the author of Waverley” are not genuine referring names that stand for objects in a proposition. Instead, they are “incomplete symbols”—expressions that have no meaning on their own in isolation, and disappear entirely when the sentence containing them is translated into its true logical form using existential and universal quantifiers plus identity.',
           layer2_whyItMattersAndAnalogy:
@@ -271,6 +317,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c2',
           name: 'Strawson’s Ordinary-Language Critique: Expression, Use, and Presupposition',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            '‘On Referring’ (1950) में P. F. Strawson एक साइनबोर्ड की मिसाल देते हैं जिस पर लिखा है ’मेयर अंदर हैं’: लकड़ी का वह बोर्ड (expression/sentence) खुद सच या झूठ नहीं होता, वह तो सिर्फ इस्तेमाल करने का एक औज़ार है। जब कोई इंसान किसी खास दिन किसी शहर में उसका इस्तेमाल करता है (Use), तभी बात सच या झूठ बनती है; और अगर वहां कोई मेयर ही न हो, तो औज़ार खराब नहीं होता, बस बात करने का बुनियादी आधार (Presupposition) गिर जाने से Truth-Value Gap आ जाता है।',
+          simpleDeepHi:
+            'Strawson Expression, Use और Utterance के बीच तीन-तरफ़ा भेद करते हैं: शब्द का Meaning हमें यह बताता है कि उसे कैसे इस्तेमाल करना है, जबकि Reference और Truth उस इस्तेमाल के नतीजे हैं। इसलिए Russell यह मानने में गलती करते हैं कि बोलने वाला राजा के होने का दावा कर रहा है; बल्कि वह राजा के होने को पहले से मानकर (presuppose करके) चलता है, जिसके फेल होने पर कथन झूठा नहीं, बल्कि ’neither true nor false’ हो जाता है।',
           layer1_whatIsIt:
             'In “On Referring” (1950), P. F. Strawson attacks Russell’s Theory of Descriptions for mistaking the rules of ordinary referring for formal existential assertions. Strawson draws a fundamental three-way distinction between (A1) a sentence or expression itself, (A2) a use of a sentence or expression, and (A3) an utterance of a sentence or expression. Meaning is a property of the sentence/expression; referring and truth-or-falsity are properties of a particular use of that sentence by a speaker in context.',
           layer2_whyItMattersAndAnalogy:
@@ -288,6 +338,10 @@ const suite: CourseStudySuite = {
           id: 'u2_c3',
           name: 'Russell’s Rejoinder to Strawson and the Egocentric-Particular Charge',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '1957 में Russell सात साल बाद Strawson को करारा जवाब देते हैं: ’आपने इंजन के ब्लूप्रिंट (formal logic) और मंगलवार को पेरिस में चाबी घुमाने वाले ड्राइवर की हालत (indexical context) को मिला दिया!’ Russell कहते हैं कि अगर आप ’present’ (जो एक Egocentric Particular है) हटाकर ’1905 में फ़्रांस के राजा’ कहें, तो संदर्भ बदलने का पूरा नाटक ही खत्म हो जाता है, और तब हर समझदार इंसान मानेगा कि ’1905 में फ़्रांस का राजा बुद्धिमान था’ बिल्कुल झूठा वाक्य है।',
+          simpleDeepHi:
+            'Russell चार वार करते हैं: (1) time-indexed description से egocentricity खत्म करना, (2) सटीक तार्किक भाषा को सैलून की आम बोलचाल से ऊपर रखना, (3) गैर-मौजूद राजा वाले कथन को False मानना, और (4) यह दिखाना कि Strawson का सिद्धांत ’फ़्रांस का राजा मौजूद नहीं है’ जैसे सच्चे negative existential वाक्यों में फँस जाता है क्योंकि खुद बोलने से ही अस्तित्व मान लेने (presupposition) का विरोधाभास खड़ा हो जाता है।',
           layer1_whatIsIt:
             'In “Mr. Strawson on Referring” (1957), Bertrand Russell responds sharply to Strawson’s 1950 paper—seven years later—rejecting every pillar of the ordinary-language critique. Russell charges that Strawson has completely confounded two separate problems: (1) the logical analysis of definite descriptions, and (2) the problem of “egocentric particulars” (indexicals like “I,” “now,” “here,” and tense markers like “present”).',
           layer2_whyItMattersAndAnalogy:
@@ -388,6 +442,8 @@ const suite: CourseStudySuite = {
         'Explores the pragmatics and deeper ontology of referring and presupposition: Keith Donnellan’s (1966) celebrated distinction between attributive and referential uses of definite descriptions—showing where both Russell and Strawson misfire—and P. F. Strawson’s (1959/2025) metaphysical grounding of the subject–predicate distinction and fact-presupposition in Chapter 6 of Individuals.',
       simpleIntro:
         'Imagine you are at a party, point toward a smiling guest holding a martini glass, and whisper, "The man drinking a martini looks very happy." Later you learn his glass actually held plain water! Did you still manage to talk about that specific guest? Keith Donnellan noticed that people use "the so-and-so" in two totally different ways—sometimes to pick out whoever fits the description, and sometimes just as a handy pointer to someone right in front of them. Alongside Strawson’s deeper look at how subjects and predicates anchor our speech in shared physical reality, this unit reveals how speaker intention reshapes reference.',
+      simpleIntroHi:
+        'मान लीजिए आप एक पार्टी में खड़े हैं, मार्टिनी का गिलास पकड़े मुस्कुराते हुए एक मेहमान की तरफ इशारा करके धीरे से कहते हैं, ’मार्टिनी पीने वाला वह आदमी बहुत खुश लग रहा है।’ बाद में पता चलता है कि उसके गिलास में तो सिर्फ सादा पानी था! फिर भी क्या आप उसी खास मेहमान के बारे में बात करने में कामयाब रहे? Keith Donnellan ने पकड़ा कि लोग ’the so-and-so’ का इस्तेमाल दो बिल्कुल अलग तरीकों से करते हैं—कभी उस चीज़ के लिए जो उस वर्णन पर खरी उतरे, और कभी सामने खड़े इंसान की तरफ उंगली दिखाने के एक कामचलाऊ इशारे की तरह। Strawson के इस गहरे विश्लेषण के साथ कि असली चीज़ें हमारे वाक्यों का विषय (Subject) कैसे बनती हैं, यह unit दिखाती है कि बोलने वाले का इरादा reference को कैसे बदलता है।',
       readingGuides: [
         {
           citation: 'Donnellan, K. S. (1966). Reference and Definite Descriptions.',
@@ -395,6 +451,10 @@ const suite: CourseStudySuite = {
             'Keith Donnellan draws a famous line between two uses of "the murderer of Smith." Used attributively (by a detective at a crime scene), it means "whoever did this awful deed." Used referentially (pointing at an odd defendant in court), you successfully mean that person right there even if he turns out to be innocent.',
           deepInsight:
             'Donnellan argues neither Russell nor Strawson accommodates referential uses, where a speaker picks out an intended object despite a misdescription—suggesting a pragmatic/semantic split between speaker’s reference and semantic reference (later pressed by Kripke to defend Russell’s semantics).',
+          simpleTakeawayHi:
+            'Keith Donnellan ’Smith के कातिल’ के दो इस्तेमालों में मशहूर फर्क करते हैं। अगर कोई जासूस लाश देखकर कहे कि ’Smith का कातिल पागल है’ (Attributive use), तो उसका मतलब है ’जिसने भी यह खौफनाक काम किया है’। लेकिन अगर आप अदालत में अजीब बर्ताव करते आरोपी की तरफ इशारा करके वही वाक्य बोलें (Referential use), तो आप सीधे सामने वाले व्यक्ति की बात कर रहे हैं—भले ही बाद में वह निर्दोष निकले!',
+          deepInsightHi:
+            'Donnellan तर्क देते हैं कि न तो Russell और न ही Strawson Referential Uses को पकड़ पाते हैं, जहाँ बोलने वाला गलत description के बावजूद अपने इरादे से सही व्यक्ति तक पहुँच जाता है—जिससे आगे चलकर Speaker’s Reference और Semantic Reference के बीच के फर्क की गहरी बहस (जिसे Kripke ने Russell के बचाव में इस्तेमाल किया) खड़ी होती है।',
         },
         {
           citation: 'Strawson, P. F. (1959/2025). Individuals, Ch. 6: Logical Subjects and Particular Objects.',
@@ -402,6 +462,10 @@ const suite: CourseStudySuite = {
             'Why can we say "Socrates is wise" without trouble, yet feel odd saying "Wisdom is Socratized"? P. F. Strawson explains that concrete things in space and time—people, trees, tables—naturally serve as logical subjects we point to first, because identifying shared physical objects lets us attach descriptions afterward.',
           deepInsight:
             'Strawson grounds the grammatical subject–predicate asymmetry in descriptive metaphysics: identifying particulars presupposes an empirical spatio-temporal framework shared by speaker and hearer (completeness of introduction), explaining why presupposition failure blocks truth-evaluation when a subject-term fails to locate a particular.',
+          simpleTakeawayHi:
+            'हम आसानी से कहते हैं ’सुकरात बुद्धिमान हैं’, पर ’बुद्धिमत्ता सुकराती है’ कहना अजीब क्यों लगता है? P. F. Strawson समझाते हैं कि समय और जगह में मौजूद ठोस चीज़ें—इंसान, पेड़, मेज़—स्वाभाविक रूप से हमारे वाक्यों के पहले Subject बनती हैं, क्योंकि साझा भौतिक दुनिया में पहले किसी चीज़ की पहचान पक्की करना ज़रूरी होता है ताकि उस पर गुण चिपकाए जा सकें।',
+          deepInsightHi:
+            'Strawson व्याकरण के subject–predicate विभाजन की जड़ Descriptive Metaphysics में खोजते हैं: किसी Particular का परिचय देने के लिए बोलने वाले और सुनने वाले के बीच साझा spatio-temporal ढाँचे में एक तथ्य (completeness of introduction) की पूर्व-शर्त होती है—जो बताती है कि जब subject किसी वस्तु को खोजने में नाकाम रहता है तो truth-evaluation क्यों रुक जाता है।',
         },
       ],
       concepts: [
@@ -409,6 +473,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c1',
           name: 'Donnellan’s Attributive vs. Referential Uses of Definite Descriptions',
           tier: 'Intermediate',
+          simpleBasicsHi:
+            'Keith Donnellan (1966) दिखाते हैं कि एक ही वाक्य (’Smith का कातिल पागल है’ या ’मार्टिनी पीने वाला आदमी दार्शनिक है’) दो बिल्कुल अलग तरीकों से बोला जा सकता है। Attributive Use में description ही सब कुछ है (’जो भी मार्टिनी पी रहा हो’), इसलिए पानी होने पर बात फेल हो जाएगी; जबकि Referential Use में description सिर्फ सामने खड़े किसी व्यक्ति को दिखाने का एक कामचलाऊ जरिया है, जो description गलत होने पर भी निशाना सही लगा देता है।',
+          simpleDeepHi:
+            'Donnellan दोनों इस्तेमालों को चार पैमानों पर परखते हैं: Attributive में description अनिवार्य होता है और वक्ता के दिमाग में कोई पहले से तय व्यक्ति नहीं होता, जबकि Referential में description की जगह कोई दूसरा इशारा या नाम भी रखा जा सकता है और गलत विवरण होने पर भी वक्ता उसी व्यक्ति के बारे में सच या झूठ बोलने में सफल हो जाता है।',
           layer1_whatIsIt:
             'In “Reference and Definite Descriptions” (1966), Keith Donnellan shows that the exact same definite description—like “Smith’s murderer is insane”—can be used in two fundamentally different ways. In the attributive use, the speaker asserts something about whoever or whatever fits the description (“whoever murdered Smith is insane”), and the description is essential. In the referential use, the speaker merely uses the description as a handy pointer to enable the audience to pick out a specific individual she already has in mind (e.g., Jones standing in the courtroom dock).',
           layer2_whyItMattersAndAnalogy:
@@ -426,6 +494,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c2',
           name: 'Donnellan’s Dual Critique of Russell and Strawson (Pragmatics vs. Semantics)',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Donnellan अपने इस फर्क से Unit 2 के दोनों दिग्गजों Russell और Strawson को दोनों तरफ से घेरते हैं—मानो दोनों जासूस इस बात पर लड़ रहे हों कि हवाई जहाज़ में बैठने के लिए सही पासपोर्ट होना ज़रूरी है, और इस बात को भूल जाएँ कि कई बार यात्री गलत छपे बोर्डिंग पास से भी गेट पार कर जाते हैं! Russell सिर्फ Attributive को पकड़ते हैं और Referential चूक जाते हैं, जबकि Strawson Referential की कोशिश करके भी यह गलत शर्त लगा देते हैं कि वर्णन का सच होना ज़रूरी है।',
+          simpleDeepHi:
+            'दोनों की दोतरफ़ा कमज़ोरी यह है: Russell हर Definite Description को ∃x(Fx ∧ ...) मान लेने से कभी नहीं समझा सकते कि मार्टिनी की जगह पानी पीने वाले इंसान पर लागू किया गया कथन सच कैसे हो सकता है; वहीं Strawson Attributive इस्तेमाल को अनदेखा करते हैं और Referential में भी F के सच न होने पर बेवजह truth-value gap मान बैठते हैं।',
           layer1_whatIsIt:
             'Donnellan (1966) uses the referential/attributive distinction to construct a pincer critique against both giants of Unit 2: Russell’s Theory of Descriptions captures something close to the *attributive* use yet completely misses the *referential* use, whereas Strawson’s “On Referring” tries to capture *referring* uses yet inherits Russell’s fatal mistake of tying successful reference to the object’s actually satisfying the description.',
           layer2_whyItMattersAndAnalogy:
@@ -443,6 +515,10 @@ const suite: CourseStudySuite = {
           id: 'u3_c3',
           name: 'Strawson’s Metaphysical Grounding of Presupposition and Logical Subjects (Individuals Ch. 6)',
           tier: 'Expert',
+          simpleBasicsHi:
+            '‘Individuals’ के Chapter 6 में Strawson पूछते हैं कि ’सुकरात’ जैसी ठोस चीज़ें (Particulars) ही स्वाभाविक Subject क्यों बनती हैं और ’बुद्धिमत्ता’ जैसे गुण (Universals) Predicate क्यों? घर बनाने की तरह सोचिए: ईंट (Particular) पर बात करने से पहले आपको यह पता करना होता है कि वह दुनिया में कहाँ मौजूद है—यानी किसी Particular के परिचय में हमेशा एक वास्तविक तथ्य (empirical fact) पहले से छुपा रहता है, जबकि किसी Universal को जानने के लिए किसी खास तथ्य की ज़रूरत नहीं।',
+          simpleDeepHi:
+            'Strawson Frege/Ramsey के व्याकरणीय मानदंड (कि Predicate अधूरा/unsaturated होता है) को अपनी श्रेणी वाली शर्त (category criterion) से जोड़ते हैं: किसी Particular को पहचानने वाले पद में हमेशा उसके अस्तित्व का एक empirical presupposition छुपा रहता है। इसी से एक तरफ यह साबित होता है कि Particulars बुनियादी logical subjects हैं, और दूसरी तरफ ’On Referring’ का presupposition वाला नियम भी मजबूत होता है।',
           layer1_whatIsIt:
             'In Chapter 6 of Individuals (“Subject and Predicate (2): Logical Subjects and Particular Objects,” 1959/2025), P. F. Strawson moves beneath surface grammar to ask a deep metaphysical question: why do *particulars* (like Socrates or this table) serve as the paradigm *logical subjects* of propositions, whereas *universals* (like wisdom or redness) serve primarily as *predicates*? Strawson’s answer ties the subject–predicate asymmetry directly to **existential presupposition**: introducing a particular into discourse *presupposes an empirical fact*, whereas introducing a universal as a predicate does not.',
           layer2_whyItMattersAndAnalogy:
@@ -544,6 +620,8 @@ const suite: CourseStudySuite = {
         'Presents the late-twentieth- and twenty-first-century transformation of reference theory: Saul Kripke’s (1980) rigid designation, causal-historical chains, and necessary a posteriori truths; Gareth Evans’s (1973) information-source correction; Hilary Putnam’s (1973) Twin Earth semantic externalism for natural kinds; John Perry’s (1979) problem of the essential indexical; and Graham Stevens’s (2026) synthesis of names, indexicals, and descriptive characters.',
       simpleIntro:
         'Could "water" have turned out to be something other than H2O, or could "Aristotle" have been someone else if we discovered he never taught Alexander the Great? Earlier thinkers believed names were secret checklists of descriptions—so whoever taught Alexander was Aristotle. In this thrilling finale, Saul Kripke shatters that picture: names are "rigid designators" handed down through a chain of speakers like a baton, sticking to the very same person across all imagined worlds. Hilary Putnam then uses "Twin Earth" to prove "meanings just ain’t in the head," while John Perry shows why saying "I" cannot be replaced by any third-person description.',
+      simpleIntroHi:
+        'क्या ’पानी’ कभी H₂O के अलावा कुछ और हो सकता था, या क्या ’Aristotle’ कोई और इंसान हो सकता था अगर पता चलता कि उसने कभी सिकंदर को नहीं पढ़ाया? पहले दार्शनिक मानते थे कि हर नाम descriptions की एक गुप्त चेकलिस्ट है—तो जिसने सिकंदर को पढ़ाया वही Aristotle था। इस रोमांचक आखिरी unit में Saul Kripke इस पूरी तस्वीर को चकनाचूर कर देते हैं: नाम दरअसल ’Rigid Designators’ हैं जो बोलने वालों की एक कड़ी (causal chain) से रिले रेस के डंडे की तरह आगे बढ़ते हैं और हर कल्पित दुनिया में उसी एक व्यक्ति से चिपके रहते हैं। फिर Hilary Putnam ’Twin Earth’ की कहानी से साबित करते हैं कि ’meanings दिमाग में नहीं होते’, और John Perry दिखाते हैं कि किसी तीसरे व्यक्ति के वर्णन से ’मैं’ (I) की जगह नहीं ली जा सकती।',
       readingGuides: [
         {
           citation: 'Kripke, S. (1980). Naming and Necessity (Lectures I & II).',
@@ -551,6 +629,10 @@ const suite: CourseStudySuite = {
             'Suppose we learn tomorrow that Gödel didn’t prove his famous theorem—someone named Schmidt did, and Gödel stole it. When you say "Gödel," you still mean the man Gödel, not the unknown Schmidt! Saul Kripke argues names don’t work like descriptions; they latch onto someone at a naming ceremony and stay locked onto that same person in every "what-if" scenario.',
           deepInsight:
             'Kripke’s modal, epistemic, and semantic arguments dismantle descriptivism: proper names are rigid designators picking out the same individual across all possible worlds where it exists, grounded in causal-historical chains of communication rather than Fregean descriptive senses—yielding necessary a posteriori truths like "Hesperus is Phosphorus."',
+          simpleTakeawayHi:
+            'मान लीजिए कल पता चले कि Gödel ने अपनी मशहूर प्रमेय खुद साबित नहीं की थी—बल्कि Schmidt नाम के किसी अनजान आदमी ने की थी और Gödel ने चुरा ली! फिर भी जब आप ’Gödel’ कहते हैं, तो आपका मतलब वही आदमी Gödel होता है, न कि अनजान Schmidt! Saul Kripke दिखाते हैं कि नाम descriptions के गुच्छे नहीं हैं; वे एक नामकरण के क्षण से जुड़कर हर ’अगर-मगर’ वाली दुनिया में उसी एक व्यक्ति पर टिके रहते हैं।',
+          deepInsightHi:
+            'Kripke के modal, epistemic और semantic तर्क descriptivism को ध्वस्त कर देते हैं: Proper Names वे Rigid Designators हैं जो हर उस संभावित दुनिया (possible world) में उसी व्यक्ति को चुनते हैं जहाँ वह मौजूद है, और यह जुड़ाव Fregean descriptions के बजाय संवाद की causal-historical chain से बनता है—जिससे ’Hesperus ही Phosphorus है’ जैसे Necessary A Posteriori सत्य जन्म लेते हैं।',
         },
         {
           citation: 'Evans, G. (1973). The Causal Theory of Names.',
@@ -558,6 +640,10 @@ const suite: CourseStudySuite = {
             'Pure causal chains have a funny flaw: "Madagascar" originally named part of mainland Africa until Marco Polo accidentally misheard sailors and applied it to the island! Gareth Evans fixes Kripke’s model by showing that a name’s current reference depends not just on an ancient baptism, but on the ongoing dominant cluster of information speakers gather from the object.',
           deepInsight:
             'Evans exposes the problem of reference-shift in pure historical-chain theories and proposes a hybrid causal-information model: a name refers to the dominant source of the community’s body of beliefs (the dossier), preserving anti-descriptivist externalism while accommodating real-world semantic drift.',
+          simpleTakeawayHi:
+            'शुद्ध causal chain में एक मज़ेदार गड़बड़ भी हो सकती है: ’Madagascar’ नाम असल में अफ्रीका के मुख्य हिस्से का था, लेकिन मार्को पोलो ने नाविकों की बात गलत सुनकर वह नाम द्वीप को दे दिया! Gareth Evans Kripke के मॉडल को सुधारते हुए दिखाते हैं कि किसी नाम का आज का संदर्भ सिर्फ पुराने नामकरण पर नहीं, बल्कि उस जानकारी के मुख्य स्रोत पर निर्भर करता है जिसे समाज लगातार उस वस्तु से इकट्ठा करता है।',
+          deepInsightHi:
+            'Evans शुद्ध ऐतिहासिक-श्रृंखला (historical-chain) सिद्धांत में reference-shift की समस्या को उजागर करके एक hybrid causal-information मॉडल देते हैं: कोई नाम समुदाय की जानकारियों के समूह (dossier) के dominant source को बताता है, जिससे anti-descriptivist externalism भी बचा रहता है और असल दुनिया का semantic बदलाव भी समझ आता है।',
         },
         {
           citation: 'Putnam, H. (1973). Meaning and Reference.',
@@ -565,6 +651,10 @@ const suite: CourseStudySuite = {
             'Imagine a Twin Earth identical to ours in every way, except the clear liquid in their lakes isn’t H2O—it’s a completely different chemical, XYZ. Even if someone in 1750 knows zero chemistry and thinks identical thoughts inside her skull, Earth’s "water" means H2O while Twin Earth’s means XYZ. As Hilary Putnam famously concludes: "meanings just ain’t in the head!"',
           deepInsight:
             'Extending rigidity to natural-kind terms, Putnam demonstrates semantic externalism via Twin Earth and the "division of linguistic labor": indexicality to real-world samples plus expert scientific knowledge fixes extension, proving that identical narrow psychological states do not determine identical meanings.',
+          simpleTakeawayHi:
+            'एक ऐसी Twin Earth की कल्पना कीजिए जो हर तरह से हमारी धरती जैसी है, सिवाय इसके कि वहाँ की झीलों का साफ पानी H₂O नहीं बल्कि कोई बिल्कुल अलग रसायन XYZ है। मान लीजिए साल 1750 में किसी को रसायन विज्ञान बिल्कुल नहीं आता और दोनों धरतियों की दो जुड़वाँ महिलाओं के दिमाग में एक जैसे विचार चलते हैं—फिर भी धरती वाली का ’water’ H₂O है और Twin Earth वाली का XYZ! जैसा Hilary Putnam मशहूर तौर पर कहते हैं: ’meanings दिमाग के अंदर नहीं होते!’',
+          deepInsightHi:
+            'Rigidity को natural-kind terms (’पानी’, ’सोना’) तक फैलाते हुए Putnam Twin Earth और ’Division of Linguistic Labor’ के ज़रिए Semantic Externalism साबित करते हैं: बाहरी असल नमूनों से जुड़ाव और विशेषज्ञ वैज्ञानिकों का ज्ञान किसी शब्द का विस्तार (extension) तय करते हैं, न कि दिमाग की अंदरूनी मानसिक अवस्थाएँ।',
         },
         {
           citation: 'Perry, J. (1979). The Problem of the Essential Indexical.',
@@ -572,6 +662,10 @@ const suite: CourseStudySuite = {
             'You follow a trail of spilled sugar down a supermarket aisle, looking for the messy shopper—until you glance in a mirror and realize, "I am making a mess!" Knowing every third-person fact about "John Perry" won’t make you tilt your cart unless you grasp the tiny word "I." Indexicals like "I," "here," and "now" are irreplaceable for action.',
           deepInsight:
             'Perry distinguishes the proposition believed (truth-conditions) from the belief state (cognitive character or role) under which it is held. No impersonal descriptive or Millian proposition can explain rational action without an irreducibly indexical mode of self-location.',
+          simpleTakeawayHi:
+            'सुपरमार्केट में आप गिरी हुई चीनी की कतार का पीछा करते हुए ढूँढ रहे हैं कि किसकी बोरी फटी है—तभी शीशे में अपनी शक्ल देखकर चौंकते हैं: ’अरे, गंदगी तो मैं कर रहा हूँ!’ चाहे आप तीसरे व्यक्ति के तौर पर ’John Perry’ के बारे में हर तथ्य जानते हों, जब तक आप ’मैं’ (I) नहीं समझते, आप अपनी ट्रॉली ठीक नहीं करेंगे। ’मैं’, ’यहाँ’ और ’अभी’ जैसे Indexicals हमारे काम करने के लिए अनमोल हैं।',
+          deepInsightHi:
+            'Perry जिस proposition पर विश्वास किया जाता है (truth-conditions) और जिस belief state (cognitive character या role) के तहत उसे माना जाता है, उन दोनों में साफ फर्क करते हैं। कोई भी निष्पक्ष या Millian proposition किसी इंसान के काम करने (rational action) की वजह नहीं समझा सकता, जब तक उसमें खुद को समय और जगह पर पहचानने वाला indexical न हो।',
         },
         {
           citation: 'Stevens, G. (2026). Names, Indexicals, and Descriptive Characters.',
@@ -579,6 +673,10 @@ const suite: CourseStudySuite = {
             'Are proper names pure tags, or do they work a bit like "I" and "here" by carrying a built-in rule for how to use them in context? Graham Stevens investigates whether names possess "descriptive characters"—quiet rules guiding speakers—without falling back into the old description theories Kripke defeated.',
           deepInsight:
             'Stevens engages contemporary debates over indexicalist and neo-descriptivist semantics for proper names, testing whether Kaplanian character—linguistic rules mapping contexts of utterance to referents—can capture Fregean cognitive significance, bare metalinguistic naming practices, and empty-name discourse while preserving Kripkean modal rigidity across counterfactual worlds.',
+          simpleTakeawayHi:
+            'क्या Proper Names सिर्फ खाली टैग हैं, या वे ’मैं’ और ’यहाँ’ की तरह अपने साथ संदर्भ में इस्तेमाल करने का एक छोटा-सा नियम भी लेकर चलते हैं? Graham Stevens जांचते हैं कि क्या नामों के पास Descriptive Characters—बोलने वालों को रास्ता दिखाने वाले शांत नियम—हो सकते हैं, बिना उन पुरानी description थ्योरीज़ में वापस गिरे जिन्हें Kripke ने हरा दिया था।',
+          deepInsightHi:
+            'Stevens indexicalist और neo-descriptivist semantics की आधुनिक बहस को परखते हैं: क्या Kaplanian ’character’ (जो बोलने के संदर्भ को referent से जोड़ता है) Fregean cognitive significance, धातु-भाषाई नामकरण (metalinguistic naming) और खाली नामों की गुत्थियों को सुलझा सकता है, जबकि अन्य संभावित दुनियाओं में Kripkean modal rigidity भी सुरक्षित रहे।',
         },
       ],
       concepts: [
@@ -586,6 +684,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c1',
           name: 'Kripke’s Rigid Designators, Causal Theory of Reference, and Necessary A Posteriori',
           tier: 'Advanced',
+          simpleBasicsHi:
+            '‘Naming and Necessity’ (1980) में Saul Kripke Frege और Russell के descriptivism को पलटते हुए कहते हैं कि Proper Names दरअसल Rigid Designators हैं—मतलब वे हर संभावित दुनिया (possible world) में ठीक उसी एक व्यक्ति को दिखाते हैं, जबकि ’अमेरिका का राष्ट्रपति’ जैसा description अलग दुनिया में अलग व्यक्ति को दिखा सकता है। किसी बच्चे के नामकरण (initial baptism) से शुरू होकर नाम एक ’pass the baton’ जैसी Causal Chain से हम तक पहुँचता है, चाहे हमें उसके बारे में सही जानकारी याद न भी रहे।',
+          simpleDeepHi:
+            'Kripke तीन वारों से descriptivism (और Searle की cluster theory) को गिराते हैं: (1) Modal Argument (Aristotle बिना दर्शन पढ़ाए भी Aristotle ही रहते); (2) Epistemic Argument (Gödel/Schmidt वाला उदाहरण); और (3) Semantic Argument (Feynman के बारे में कम जानकर भी हम उन्हीं की बात करते हैं)। इसी से वे दिखाते हैं कि ’Hesperus ही Phosphorus है’ और ’पानी H₂O है’ ऐसे सत्य हैं जो अनुभवात्मक (a posteriori) होकर भी हर दुनिया में ज़रूरी (necessary) हैं।',
           layer1_whatIsIt:
             'In Naming and Necessity (1980, Lectures I & II), Saul Kripke overthrows the Frege–Russell descriptivist theory of proper names. Kripke introduces the concept of a rigid designator: a term that designates the exact same individual in every possible world in which that individual exists (whereas a non-rigid or accidental designator, like “the U.S. President in 1970,” picks out Nixon in our world but could have picked out Hubert Humphrey in another). Ordinary proper names (“Nixon,” “Aristotle,” “Hesperus”) are rigid designators, and their reference is fixed not by descriptions inside speakers’ heads, but by an initial baptism passed down through a causal-historical chain of communication.',
           layer2_whyItMattersAndAnalogy:
@@ -603,6 +705,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c2',
           name: 'Evans’s Hybrid Causal Theory and Putnam’s Twin Earth Semantic Externalism',
           tier: 'Advanced',
+          simpleBasicsHi:
+            'Gareth Evans (1973) और Hilary Putnam (1973) दोनों इस बाहरी दुनिया वाले नज़रिए को गहरा करते हैं: Evans दिखाते हैं कि ’Madagascar’ जैसे मामलों में नाम का मतलब सिर्फ बहुत पुराने पहले नामकरण से नहीं, बल्कि आज समुदाय किस असली चीज़ से जानकारी पा रहा है (dominant source) उससे तय होता है। वहीं Putnam अपनी 1750 की Twin Earth कहानी से दिखाते हैं कि दिमाग के भीतर बिल्कुल एक जैसे विचार होने के बावजूद धरती पर ’water’ H₂O और Twin Earth पर XYZ होगा—यानी अर्थ दिमाग के बाहर तय होते हैं।',
+          simpleDeepHi:
+            'Evans अपने Hybrid मॉडल से reference-shift की दिक्कत सुलझाते हैं: असली सवाल यह है कि वक्ता के जानकारियों के पैकेट (dossier) का प्रमुख कारणात्मक स्रोत क्या है। दूसरी ओर Putnam Semantic Externalism के साथ ’Division of Linguistic Labor’ जोड़ते हैं—आम लोग बिना रसायनशास्त्र जाने भी ’सोना’ या ’पानी’ सही बोल पाते हैं क्योंकि समाज में विशेषज्ञों पर भरोसा करके शब्दों की असली पहचान प्रकृति के नमूनों से जुड़ी रहती है।',
           layer1_whatIsIt:
             'Both Gareth Evans (1973) and Hilary Putnam (1973) deepen and refine the causal-externalist turn—Evans by fixing a critical flaw in Kripke’s historical-chain model, and Putnam by extending rigid designation and externalism from proper names to natural-kind common nouns (“water,” “gold,” “tiger”). Evans argues that a name’s referent is determined not by its original baptismal origin alone, but by the *dominant causal source* of the speaker-community’s current body of beliefs/information. Putnam argues via his “Twin Earth” thought experiment that “meanings just ain’t in the head”: internal psychological states do not determine extension.',
           layer2_whyItMattersAndAnalogy:
@@ -621,6 +727,10 @@ const suite: CourseStudySuite = {
           id: 'u4_c3',
           name: 'The Essential Indexical and Descriptive Characters of Names',
           tier: 'Expert',
+          simpleBasicsHi:
+            '‘The Problem of the Essential Indexical’ (1979) में John Perry दिखाते हैं कि ’I’, ’here’ और ’now’ जैसे शब्द काम करने की वजह समझाने के लिए अनिवार्य हैं—जैसे सुपरमार्केट में गिरी चीनी देखकर जब तक आप यह न समझें कि ’मैं गंदगी कर रहा हूँ’, तब तक यह जानना कि ’John Perry गंदगी कर रहा है’ आपको ट्रॉली रोकने पर मजबूर नहीं करेगा। वहीं Graham Stevens (2026) जांचते हैं कि क्या Proper Names में भी संदर्भ से जुड़ा एक छोटा Descriptive Character हो सकता है।',
+          simpleDeepHi:
+            'Perry दिखाते हैं कि पारंपरिक Fregean या Millian propositions अकेले काफी नहीं हैं, क्योंकि एक ही समय कई लोग ’मैं भूखा हूँ’ की समान मानसिक अवस्था (belief state / character) में रहकर अलग-अलग propositions मानते हैं। Stevens (2026) इसी संदर्भ-निर्भर नियम (context → content) को Proper Names पर परखते हैं ताकि संदर्भ में उनकी भूमिका भी दिखे और Kripke की modal rigidity भी बनी रहे।',
           layer1_whatIsIt:
             'In “The Problem of the Essential Indexical” (1979), John Perry demonstrates that indexical expressions (“I,” “here,” “now”) are *essential* to explaining intentional action and belief: replacing “I” with any proper name (“John Perry”) or definite description (“the philosopher with the torn sack”) destroys the psychological explanation of why an agent acts. Extending this bridge between names and indexicals, Graham Stevens’s “Names, indexicals, and descriptive characters” (Synthese, 2026) examines how Kaplanian *character* (context-sensitive descriptive rules) applies to both indexicals and proper names without sacrificing rigid designation.',
           layer2_whyItMattersAndAnalogy:

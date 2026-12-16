@@ -42,9 +42,10 @@ Audited against `00_SYLLABUS_PDF_TO_MD/raw/DU_MA_Philosophy_CBCS_2018_19_Full.ra
    - Re-audited all 103 files: **`0` remaining LaTeX `$` artifacts**.
 2. **Inline Markdown Pairing Audit:**
    - Audited every text field across all 103 `.ts` suites for unclosed `**bold**` markers and odd inline `` `code` `` backticks; resolved all 32 edge cases (`0` remaining markdown pairing errors).
-- **Validation, Export, & Simple-English Syllabus Upgrade (`exit 0` after final edits):**
-  - Enriched all `103` courses (`simpleOverview`) and all `391` units (`simpleIntro` + `978` reading-by-reading `readingGuides`) for the **Basics → Deep Syllabus Reader** in `OverviewSyllabusView.tsx`.
-  - `node scripts/export_suites_to_md.mjs`: Exported all `103` `.md` suites cleanly with `In Simple English` & `Essential Readings` sections.
+- **Validation, Export, Simple-English & Simple-Hindi Bilingual Upgrade (`exit 0` after final edits):**
+  - Enriched all `103` courses (`simpleOverview`), `391` units (`simpleIntro` + `978` reading-by-reading `readingGuides`) for the **Basics → Deep Syllabus Reader** in `OverviewSyllabusView.tsx`.
+  - Added `EN / हिंदी` (`StudyLanguage`) bilingual toggle (`TopBar.tsx`, `storage.ts`, `OverviewSyllabusView.tsx`, `LayeredConceptsView.tsx`) and authored everyday conversational Hindi (`सरल बोलचाल की हिंदी`) keeping all English/Sanskrit conceptual terms intact across **`103 / 103` `simpleOverviewHi`, `391 / 391` `simpleIntroHi`, `978 / 978` reading guide `(simpleTakeawayHi, deepInsightHi)`, and `1,233 / 1,233` concept `(simpleBasicsHi, simpleDeepHi)`** (`0` `$` LaTeX errors, `0` unclosed `**` or backticks).
+  - `npx tsc -b --noEmit`: Passed cleanly (`exit 0`).
   - `npm run validate` (`node scripts/validate-suites.mjs`): Passed `103 / 103` courses (`exit 0`).
   - `npm run build` (`tsc -b && vite build`): Passed with zero TypeScript errors and built code-split chunks.
 
@@ -60,3 +61,5 @@ Audited against `00_SYLLABUS_PDF_TO_MD/raw/DU_MA_Philosophy_CBCS_2018_19_Full.ra
    - Added `hashchange` listener in `src/App.tsx`.
    - Wrapped `stage.diagnosticCheck`, `stage.focus`, `c.name`, `currentQ.topic`, and `d.trapName` in `<RichText />` and fixed literal backticks in `OverviewSyllabusView.tsx` and `sem1_sbc_2.ts`.
    - Post-fix `1440×900` (`#course=sem4_dse_46`) and `390×844` (`#course=sem1_sbc_2`) browser checks confirmed `0` console errors, `0` horizontal overflow, all 6 tabs inside bounds (`1130.41 <= 1133.41` desktop; 4+2 wrapped mobile row `390px`), working live hash routing, and clean `<RichText>` rendering across `dist/`.
+3. **Bilingual Hindi Toggle Audit (`Desktop 1440×900` & `Mobile 390×844`):**
+   - Verified `EN / हिंदी` → `हिंदी + EN` toggle in `TopBar.tsx` and inline switch in `OverviewSyllabusView.tsx` on `sem1_sbc_2` and `sem3_dsc_7` (`#course=sem3_dsc_7`), confirming `0` console errors, `0` horizontal overflow (`1440px` desktop, `390px` mobile), expandable `<details class="bilingual-peek">` English comparisons, and Simple Hindi `.simple-primer-box` blocks inside `LayeredConceptsView.tsx`.
